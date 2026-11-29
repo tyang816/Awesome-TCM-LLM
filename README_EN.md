@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tyang816.github.io/zh/projects/tcm/) [![Project](https://img.shields.io/badge/Project-tyang816.github.io-informational)](https://tyang816.github.io/projects/tcm/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 116 news items, 118 models, 107 surveys, 73 patents, 208 datasets, 473 method papers, 109 open courses, and [487 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 117 news items, 119 models, 112 surveys, 73 patents, 209 datasets, 477 method papers, 117 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tyang816.github.io/projects/tcm/) · [Chinese catalog](https://tyang816.github.io/zh/projects/tcm/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -30,13 +30,13 @@ Same name does not mean the same project. ZhongJingGPT is not the AAAI CMtMedQA 
 
 ## Supervisors
 
-The full list of 487 people is on [Wiki · Supervisors](wiki/People.md), grouped by region, then by university, hospital, or company. Only counts are kept here.
+The full list of 517 people is on [Wiki · Supervisors](wiki/People.md), grouped by region, then by university, hospital, or company. Only counts are kept here.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 395 |
+| Universities | 425 |
 | Industry | 47 |
 | Hospitals | 45 |
 
@@ -57,15 +57,15 @@ The full list of 487 people is on [Wiki · Supervisors](wiki/People.md), grouped
 | Zhejiang | 16 |
 | Anhui | 12 |
 | Fujian | 13 |
-| Jiangxi | 13 |
+| Jiangxi | 17 |
 | Shandong | 20 |
 | Henan | 12 |
 | Hubei | 15 |
 | Hunan | 17 |
 | Guangdong | 30 |
-| Guangxi | 9 |
-| Hainan | 1 |
-| Chongqing | 4 |
+| Guangxi | 13 |
+| Hainan | 16 |
+| Chongqing | 8 |
 | Sichuan | 7 |
 | Guizhou | 13 |
 | Yunnan | 9 |
@@ -73,7 +73,7 @@ The full list of 487 people is on [Wiki · Supervisors](wiki/People.md), grouped
 | Shaanxi | 3 |
 | Gansu | 12 |
 | Qinghai | 15 |
-| Ningxia | 3 |
+| Ningxia | 6 |
 | Xinjiang | 3 |
 | Hong Kong | 9 |
 | Macao | 4 |
@@ -276,8 +276,9 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (12)</summary>
+<summary>Other Hugging Face sizes and GGUF (13)</summary>
 
+- **Dao1 (小道)** — Open Traditional Chinese Medicine large model Dao1-30b-a3b (Chinese name 小道, English name Tao) from the Institute of Medical Philosophy & Future AI (IMPF-AI). [[Model](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **Xinghe** — Xinghe Neijing reasoning model weights. [[Model](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **ZhongJing** — ZhongJing GPT weights. [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLL/ZhongJing-2-1_8b)]
 - **DeepPulse (深度把脉)** — Open-source Traditional Chinese Medicine large-model series from 心语心言 (PneumaAI). The official Hugging Face model pages and README files for PneumaAI/DeepPulse-80B-Instruct-V0. [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)]
@@ -296,10 +297,10 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 ## News
 
 <details>
-<summary>116 items; recent: 国家药监局药审中心发布《中药注射剂上市后 · 中华中医药学会发布《糖尿病经典名方临床应 · 国家药监局、国家卫生健康委、国家中医药局</summary>
+<summary>117 items; recent: 国家药监局药审中心发布《中药注射剂上市后 · 中华中医药学会发布《糖尿病经典名方临床应 · 国家药监局、国家卫生健康委、国家中医药局</summary>
 
 <details>
-<summary>2026 · 79</summary>
+<summary>2026 · 80</summary>
 
 - [2026.11.26] The Center for Drug Evaluation (CDE) of the National Medical Products Administration issued the Basic Technical Requirements for Post-Marketing Research and Evaluation of Tradition… [[Link](https://www.cnpharm.com/c/2026-11-27/1111465.shtml)] [[PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197188.pdf)] [[PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197189.pdf)]
 - [2026.11.21] China Traditional Chinese Medicine News reported on 23 November 2026 (front page) that the Expert Consensus on the Clinical Application of Classic Formulas for Diabetes was release… [[Link](https://www.cntcm.com.cn/content/202611/23/c506829.html)] [[Link](https://www.cacm.org.cn/2026/10/30/41360/)]
@@ -375,6 +376,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - [2026.03.23] NATCM, the National Health Commission, and the National Disease Control and Prevention Administration jointly issued the Basic Norms for TCM Service Management in Township Health C… [[Link](https://www.gov.cn/zhengce/zhengceku/202603/content_7063623.htm)] [[Link](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-03-23/37872.html)] [[Link](https://www.gov.cn/lianbo/202603/content_7063620.htm)]
 - [2026.03.17] China News of Traditional Chinese Medicine reported that on 17 March 2026 Li Haiyan said the Yiyuan TCM model is being tried for case structuring, intelligent inquiry, prescription… [[Link](https://www.cntcm.com.cn/content/202603/20/c501417.html)]
 - [2026.03] Shanghai University of TCM says its formula-syndrome multimodal model was selected as a stage result of a national AI application pilot base. [[Link](https://kjrw.shutcm.edu.cn/2026/0330/c805a172392/page.htm)]
+- [2026.02.28] The Shaanxi Medical Products Administration, Shaanxi Provincial Department of Science and Technology, Shaanxi Provincial Healthcare Security Administration, and Shaanxi Provincial… [[Link](https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/t20260305_3617362.html)] [[Link](https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/P020260305327556527460.doc)] [[Link](https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/P020260305327556666231.doc)] [[Link](https://mpa.shaanxi.gov.cn/jgxx/rcjgxx/202611/t20261127_3729082.html)] [[Link](https://mpa.shaanxi.gov.cn/jgxx/rcjgxx/202611/P020261127602500942473.pdf)]
 - [2026.02] Eight ministries issue the TCM Industry High-Quality Development Plan (2026–2030), calling for AI and knowledge graphs to empower classical formulas and master physicians' prescrip… [[Link](https://www.gov.cn/zhengce/zhengceku/202602/content_7057174.htm)]
 - [2026.01.09] Science and Technology Daily reports that on 9 January Guangdong Provincial Hospital of Chinese Medicine launched a matrix of famous-doctor decision models. [[Link](https://www.stdaily.com/web/gdxw/2026-01/12/content_460323.html)]
 - [2026.01] Xinhua reports that on 24 December 2025 Henan's health commission showed a meridian-assisted diagnosis model and the Yuyao multimodal Shennong materia medica model for herb identif… [[Link](http://www.ha.xinhuanet.com/20260105/b91d84bacd1c46389a007e0cc201962d/c.html)]
@@ -444,13 +446,14 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 ## Surveys
 
 <details>
-<summary>107 surveys, grouped by year</summary>
+<summary>112 surveys, grouped by year</summary>
 
 <details>
-<summary>2026 · 58</summary>
+<summary>2026 · 63</summary>
 
 - [*Frontiers in Pharmacology*] **Wu et al. 2026: Evidence requirements for artificial intelligence-supported phytomedicine discovery: botanical identity, pharmacological validation and translational readiness** Ben Wu and Bin-Sheng He of Changsha Medical University and Yang-Yang Hu of the Second Affiliated Hospital of Hunan University of Chinese Medicine publish a critical narrative revie… [Changsha Medical University, The Second Affiliated Hospital of Hunan University of Chinese Medicine] [[Paper](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1971140/full)] [[PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1971140/pdf)] [[DOI](https://doi.org/10.3389/fphar.2026.1971140)]
 - [*Pharmaceuticals*] **Wu et al. 2026: Applications of Machine Learning in Traditional Chinese Medicine Quality Control: Methods, Progress, and Challenges** Jing-Zhen Wu, Pan Li, Zi-Meng Qi, Xin-Xin Yang (corresponding), and Peng Yu (corresponding) of Changchun University of Chinese Medicine publish a narrative review in Pharmaceutical… [Changchun University of Chinese Medicine] [[Paper](https://www.mdpi.com/1424-8247/19/11/1751)] [[DOI](https://doi.org/10.3390/ph19111751)]
+- [*Frontiers in Public Health*] **Han et al. 2026: Calibrating trust in generative artificial intelligence for clinical communication through Chinese medical humanism** Jiarui Han, Sifan Chen, Mengyu Li, Jintao Shi, Xinxin Pang and Zining Peng published a mini-review in Frontiers in Public Health on calibrating trust in generative artificial intel… [Henan University of Chinese Medicine, Southwest University, Henan University of Chinese Medicine / Henan Provincial Hospital of TCM] [[Link](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2018714/full)] [[PDF](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2018714/pdf)] [[DOI](https://doi.org/10.3389/fpubh.2026.2018714)]
 - [*Frontiers in Pharmacology*] **Deng et al. 2026: 人工智能解码中药复方抗癌机制的进展、挑战与展望** A narrative review in Frontiers in Pharmacology by Yongkang Deng, Zongze Lou, Guozheng Li, Miao Huang, and Guihua Wu of Ganzhou People's Hospital, synthesizing recent AI work on de… [Ganzhou People's Hospital] [[Paper](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1972299/full)] [[DOI](https://doi.org/10.3389/fphar.2026.1972299)]
 - [*Frontiers in Pharmacology*] **Huang 等：以代谢综合征为案例评估人工智能用于中医经典名方研发的技术成熟度** Huang, Jiang, Hu, Ye, Liu and colleagues review the technology readiness of knowledge graphs, large language models, and high-throughput validation for developing classic TCM formu… [[DOI](https://doi.org/10.3389/fphar.2026.1970742)] [[Paper](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1970742/full)]
 - [*Frontiers in Artificial Intelligence and Applications*] **Hu Ziquan：中医药院校学科群建设中的人工智能应用定量系统综述（2023–2025）** Ziquan Hu publishes a quantitative systematic review in Frontiers in Artificial Intelligence and Applications, volume 433, Digitalization and Management Innovation V, pages 730–743… [[DOI](https://doi.org/10.3233/FAIA261138)] [[Paper](https://ebooks.iospress.nl/doi/10.3233/FAIA261138)]
@@ -462,8 +465,11 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - [*Biomedical and Environmental Sciences*] **Jia 等：中西医结合视角下心血管疾病临床决策支持系统的双轨并行与融合创新综述** Jia, Zhang, Tong and colleagues, with corresponding authors Yan Ma, Bing Li, and Huamin Zhang, review clinical decision support systems for cardiovascular disease from an integrati… [[DOI](https://doi.org/10.3967/bes2026.094)] [[Paper](https://www.besjournal.com/en/article/doi/10.3967/bes2026.094)]
 - [*集成技术*] **贺宇翔等 2026：人工智能驱动的中医药现代化：从经验范式到数据智能范式的转变** A review in Journal of Integration Technology (Jicheng Jishu) by He Yuxiang, Tang Ruoning, You Zhifeng, and Zhang Peng of the School of Biomedical Engineering, Shenzhen University… [[Paper](https://jcjs.siat.ac.cn/article/doi/10.12146/j.issn.2095-3135.20260517001)] [[PDF](https://jcjs.siat.ac.cn/cn/article/pdf/preview/10.12146/j.issn.2095-3135.20260517001.pdf)] [[DOI](https://doi.org/10.12146/j.issn.2095-3135.20260517001)]
 - [*Artificial Intelligence in Health*] **Sun, Yu and Gao 2026: Multimodal data-driven intelligent diagnosis in traditional Chinese medicine: Current status and future perspectives** A review in Artificial Intelligence in Health by Jiaqi Sun and Junhong Gao (corresponding) of the Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Science… [[Paper](https://www.accscience.com/journal/AIH/articles/online_first/9246)] [[DOI](https://doi.org/10.36922/AIH026130032)]
+- [*Frontiers in Pharmacology*] **Cai et al. 2026: Artificial intelligence-enabled cross-scale integration of traditional Chinese medicine and biomedicine for sepsis: from mechanisms to delivery** Ying-ying Cai, Yi Luo and Jie Yang published a review in Frontiers in Pharmacology on artificial-intelligence-enabled cross-scale integration of traditional Chinese medicine and bi… [Guangxi University of Chinese Medicine, Clinical Research Center, The Second Affiliated Hospital of Guangxi Medical University] [[Link](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1879407/full)] [[PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1879407/pdf)] [[DOI](https://doi.org/10.3389/fphar.2026.1879407)]
 - [*兰州大学学报(医学版)*] **从大语言模型到智能体（兰州大学学报医学版综述）** Chinese-language systematic review organized around the LLM-to-agent transition for TCM clinical assisted diagnosis and treatment (J. Lanzhou Univ. Med. Sci. 2026;52(4):49-57). [[DOI](https://doi.org/10.13885/j.issn.2097-681X.T20260032)]
+- [*Frontiers in Bioengineering and Biotechnology*] **Wu et al. 2026: Bridging physics and biology in acupuncture: flexible multimodal bioelectronics for decoding the deqi microenvironment** Zhanhao Wu, Yinhu Hu, Lei Song, Juan Jin, Chan Zhu, Yalan Chen, Yiyang Zhang, Jie Zhuang and Gang Xu published a review in Frontiers in Bioengineering and Biotechnology on flexible… [Department of Rehabilitation Medicine, The Second Rehabilitation Hospital of Shanghai, College of Artificial Intelligence for Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine] [[Link](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/full)] [[PDF](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/pdf)] [[DOI](https://doi.org/10.3389/fbioe.2026.1881508)]
 - **Agentic and Knowledge-Grounded LLMs in TCM（预注册）** A review plan registered on OSF in July 2026. It will look at agentic and knowledge-grounded language models in TCM through evidence maps, text mining, and whether they are ready f… [[Link](https://doi.org/10.17605/osf.io/kq8jx)]
+- [*International Journal of Ophthalmology*] **Zhong et al. 2026: Oculomics: advances and perspectives from traditional Chinese medicine to modern multimodal biomarkers** Li-Qin Zhong, Jun-Yu Zhang, Hao Liang and Qing-Hua Peng published a review in International Journal of Ophthalmology on oculomics from TCM ocular diagnosis to modern multimodal bio… [Institute of TCM Diagnostics, Hunan University of Chinese Medicine, Academy of Chinese Medical Sciences, Hunan University of Chinese Medicine] [[Link](https://www.ijo.cn/gjyken/article/abstract/20260722)] [[PDF](https://www.ijo.cn/gjyken/article/pdf/20260722)] [[DOI](https://doi.org/10.18240/ijo.2026.07.22)]
 - [*International Journal of Pattern Recognition and Artificial Intelligence*] **中医大模型关键技术综述（IJPRAI）** Survey of key technologies for TCM LLMs: knowledge organization, aided diagnosis, and clinical decision support (formally published in IJPRAI, World Scientific). [Guangdong Provincial Hospital of Traditional Chinese Medicine, Guangdong University Of Finances and Economics, Guangdong University of Finance] [[DOI](https://doi.org/10.1142/s0218001426590263)]
 - [*Medicine (Baltimore)*] **Yang et al. 2026: Advancements of artificial intelligence in Chinese herbal medicine recommendation: A comprehensive review of data-driven approaches and clinical applications form 2016 to 2025** Meng Yang, Jing Jin, Ya-Li Liu, Long Zhao, Hui Chen, Wei-An Hao, Xin-Yi Ao, Zhi-Lin Ran, Zhi Li, and corresponding author Xin Zhou published a review in Medicine (Baltimore) on dat… [The Affiliated Traditional Chinese Medicine Hospital, Southwest Medical University] [[Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138481/)] [[DOI](https://doi.org/10.1097/MD.0000000000048468)]
 - [*Journal of Integrative Medicine*] **Huang et al. 2026: Integration of traditional Chinese medicine and machine learning: Opportunities, obstacles, and implications for future of healthcare** Huang, Goh, He, Zhang, Dai, Kurniawan, Goh, Wong, Islam and Liang published a review in Journal of Integrative Medicine on integrating traditional Chinese medicine with machine lea… [First Affiliated Hospital of Guangxi University of Chinese Medicine, School of Engineering, Taylor's University, School of Basic Medical Sciences, Guangxi Medical University, School of Electrical Engineering, Guangxi University, School of Renewable Energy, Inner Mongolia University of Technology, College of the Environment and Ecology, Xiamen University, Department of Construction Management, Faculty of Technology Management and Business, Universiti Tun Hussein Onn Malaysia, Faculty of Engineering, Multimedia University, Faculty of Engineering and Built Environment, Universiti Kebangsaan Malaysia, Institute of High-end Equipment Manufacturing, Guangxi Academy of Science] [[Link](https://shdl.mmu.edu.my/15663/)] [[DOI](https://doi.org/10.1016/j.joim.2026.02.004)]
@@ -471,6 +477,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - [*Frontiers in Medicine*] **Nie et al. 2026: Artificial intelligence guided acupuncture decision making and treatment: a review of research** A review in Frontiers in Medicine by Ru Nie, Kaiyue Deng, Jing He, Jialin Jia, Hongye Wang, Shuting Yuan, and Tie Li of the Department of Acupuncture and Tuina, Changchun Universit… [Changchun University of Chinese Medicine] [[Paper](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1752082/full)] [[PDF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1752082/pdf)] [[DOI](https://doi.org/10.3389/fmed.2026.1752082)]
 - [*Integrative Medicine Research*] **Liang et al. 2026: Current practices and methodological challenges in establishing objective performance criteria for single-arm trials in traditional Chinese medicine: A scoping review** Liang, Li, Chai, Han, Wang, Wang, Ma, Shi, Robinson and corresponding authors Fei and Liu published a scoping review in Integrative Medicine Research on objective performance crite… [Clinical Study Center, Affiliated Hospital of Shandong University of Traditional Chinese Medicine, Centre for Evidence-Based Chinese Medicine, Shandong University of Traditional Chinese Medicine, Postdoctoral Research Station, Shandong University of Traditional Chinese Medicine, Department of Pain Management, The Second Qilu Hospital of Shandong University, Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Centre for Evidence-Based Chinese Medicine, Beijing University of Chinese Medicine, School of Medicine, Shandong University of Traditional Chinese Medicine, School of Allied Health and Psychology, Cedarville University, Institute of Health and Social Care, London South Bank University, Centre for Evidence-Based Medicine, Hospital of Chengdu University of Traditional Chinese Medicine, Sichuan Provincial Centre for Evidence-Based Chinese Medicine, Hospital of Chengdu University of Traditional Chinese Medicine] [[PMC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13769208/)] [[DOI](https://doi.org/10.1016/j.imr.2026.101346)]
 - [*Frontiers in Plant Science*] **Han et al. 2026: Artificial intelligence and synthetic biology in traditional Chinese medicine: revolutionizing public health applications** Shanshan Han, Tao Qin, and Zhizhen Feng, of the Shaanxi Key Laboratory of Qinling Ecological Security / Enzyme Engineering Research Center of Shaanxi Province and the Bio-Agricultu… [Shaanxi Academy of Sciences, Bio-Agriculture Institute of Shaanxi Province] [[Paper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1789960/full)] [[PDF](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1789960/pdf)] [[DOI](https://doi.org/10.3389/fpls.2026.1789960)]
+- [*MedComm*] **Yu et al. 2026: Traditional Chinese Medicine Modernization in Diagnosis and Treatment: Utilizing Artificial Intelligence and Nanotechnology** Wenqi Yu, Mengzhen Chen, Xueqi Tan, Xi Wei, Fan Sun, Hua Yan, Xue Xu and Hongcai Shang published a review in MedComm on using artificial intelligence and nanotechnology to moderniz… [Department of Cardiology, Wuhan Asia Heart Hospital Affiliated to Wuhan University of Science and Technology, School of Medicine, Wuhan University of Science and Technology, College of Life Sciences and Health, Wuhan University of Science and Technology, Dongfang Hospital, Beijing University of Chinese Medicine] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12868938/)] [[DOI](https://doi.org/10.1002/mco2.70596)]
 - [*Journal of Pharmaceutical Analysis*] **Ren et al. 2026: Revolutionizing traditional Chinese medicine research: Advancements in traditional machine learning and deep learning for AI-driven applications** Jiahe Ren, Xinyu Shi, Ruiheng Liang, Yi Qin, Xun Gao, Qing Zhang, and corresponding authors Longshan Zhao and Xuefeng Guan, published a review in Journal of Pharmaceutical Analysis… [Shenyang Pharmaceutical University, Jiangsu Ocean University, Lianyungang Affiliated Hospital of Nanjing University of Chinese Medicine] [[Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13756519/)] [[DOI](https://doi.org/10.1016/j.jpha.2026.101572)]
 - [*中医杂志*] **李敬华等 2026：人工智能与大模型算法在中医脾胃病研究中的应用** Li Jinghua, Zu Yaqi, and Liu Zhangyi of the Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences, and Tang Xudong of the Institute of… [[Paper](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/1cd251240f11c183bf5edb07ac392208)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.02.006)]
 - [*Frontiers in Neurology*] **Chan et al. 2026: Integrating machine learning into acupuncture research: a scoping review** A scoping review in Frontiers in Neurology by Wancy Chan, Guan-Jun Huang, Chien-Chen Huang, and Yi-Hung Chen of the Graduate Institute of Acupuncture Science, China Medical Univers… [China Medical University, An Nan Hospital, China Medical University] [[Paper](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1689061/full)] [[PDF](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1689061/pdf)] [[DOI](https://doi.org/10.3389/fneur.2025.1689061)]
@@ -1177,20 +1184,24 @@ Methods, evaluations, and systems only. Named domain LLMs live under Open models
 </details>
 
 <details>
-<summary>Other methods (43): 对齐、提示、专科任务</summary>
+<summary>Other methods (47): 对齐、提示、专科任务</summary>
 
 <details>
-<summary>2026 · 18</summary>
+<summary>2026 · 22</summary>
 
 - [*Frontiers in Public Health*] **Zhou et al. 2026: Evidence and equity in implementing China’s traditional Chinese medicine plan for 2026–2030** Zhou Chongyun, Wang Yifan, Zhang Chuchu, Bai Yichen, Liu Yang and Li Haiyan published a policy brief in Frontiers in Public Health on evidence and equity in implementing China's tr… [Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences, Dongfang Hospital, Beijing University of Chinese Medicine, Monitoring and Statistical Research Center, National Administration of Traditional Chinese Medicine] [[Paper](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2008413/full)] [[DOI](https://doi.org/10.3389/fpubh.2026.2008413)]
 - [*Frontiers in Public Health*] **Wu 2026: Community TCM AI health services for older adults: a public source analysis of three cases and a proposed adherence support framework** Sitong Wu published a Policy and Practice Review in Frontiers in Public Health on community TCM AI health services for older adults. [The Fifth Clinical Medical College, Guangzhou University of Chinese Medicine] [[Paper](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1994698/full)] [[DOI](https://doi.org/10.3389/fpubh.2026.1994698)] [[PDF](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1994698/pdf)]
 - [*Frontiers in Public Health*] **Huang et al. 2026: Effectiveness of an ICT-based Traditional Chinese Medicine Nursing and Health Management Platform for community-dwelling older adults with chronic diseases: a real-world study** Huang, Ni, Huang, Zhao and corresponding author Xu report a real-world prospective cohort evaluation of an ICT-based Traditional Chinese Medicine Nursing and Health Management Plat… [Zhejiang Provincial Hospital of Chinese Medicine] [[Paper](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1983786/full)] [[DOI](https://doi.org/10.3389/fpubh.2026.1983786)] [[PDF](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1983786/pdf)]
 - [*Frontiers in Pharmacology*] **Liang et al. 2026: An interpretable machine-learning model for Traditional Chinese Medicine syndrome differentiation in ischemic stroke using integrated disease–syndrome features** Liang, Ding, Jian, Jia and Lin report an internally validated, interpretable machine-learning model for TCM syndrome differentiation in ischemic stroke in Frontiers in Pharmacology… [Department of Neurology, Deyang Hospital Affiliated Hospital of Chengdu University of Traditional Chinese Medicine, Department of Oncology, Deyang Hospital Affiliated Hospital of Chengdu University of Traditional Chinese Medicine] [[Paper](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1983993/full)] [[DOI](https://doi.org/10.3389/fphar.2026.1983993)] [[PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1983993/pdf)]
+- [*Frontiers in Digital Health*] **Zhou et al. 2026: Machine learning-based prediction model of MASLD severity combined with tongue pulse objectification data** Zhou Lina (the official page lists the first author as 丽娜 周 / citation_author “周, 丽娜”), Xiaoyun Chen, Huiying Li, Xu Zhao and Qing Teng published original research in Frontiers in… [Longhua Hospital, Shanghai University of Traditional Chinese Medicine, Fudan University, Shanghai University of Traditional Chinese Medicine] [[Link](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1754706/abstract)] [[DOI](https://doi.org/10.3389/fdgth.2026.1754706)]
 - [*Frontiers in Digital Health*] **Xu et al. 2026: Digitalized “preventive treatment” in chronic disease control and proactive health: a perspective on integrating TCM wisdom with digital intelligence** Xu, Luo (equal first authors), Hu, Gu, Shen, Xu and corresponding authors Fang and Qiu published a Perspective in Frontiers in Digital Health on digitalized TCM 'preventive treatme… [Quzhou Hospital of Traditional Chinese Medicine, School of Medicine, Quzhou College of Technology] [[Paper](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1883420/full)] [[DOI](https://doi.org/10.3389/fdgth.2026.1883420)] [[PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1883420/pdf)]
+- [*iMeta*] **Li et al. 2026: Artificial intelligence models Traditional Chinese Medicine principles to integrate with biomedicine** Haoran Li, Xingye Cheng, Ziyang Huang, Jingyuan Luo, Qianqian Xu, Qiguang Zhao, Tianchen Guo, Yumeng Zhang, Linda L. D. [Department of Physics, Hong Kong Baptist University, School of Chinese Medicine, Hong Kong Baptist University, Vincent V.C. Woo Chinese Medicine Clinical Research Institute, Hong Kong Baptist University, Centre for Chinese Herbal Medicine Drug Development, Hong Kong Baptist University, School of Biological Sciences, Nanyang Technological University, The Chinese Medicine Hospital of Hong Kong, Center for Interdisciplinary Studies and School of Science, Westlake University, State Key Laboratory for the Modernization of Classical and Famous Prescriptions of Chinese Medicine, Jiangxi University of Chinese Medicine, Institute of Systems Medicine and Health Sciences, Hong Kong Baptist University, Institute of Computational and Theoretical Studies, Hong Kong Baptist University] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13683242/)] [[DOI](https://doi.org/10.1002/imt2.70185)]
+- [*Bioengineering*] **Gou et al. 2026: Research and Application of Tongue Image Segmentation Method Based on Lightweight Deep Learning** Yulin Gou, Ziyang Zhang, Haibei Song and Alan Wang published original research in MDPI Bioengineering comparing lightweight deep-learning models for mobile tongue-image segmentatio… [School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine, Auckland Bioengineering Institute, The University of Auckland, Medical Imaging Research Center, Faculty of Medical and Health Sciences, The University of Auckland] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13701977/)] [[DOI](https://doi.org/10.3390/bioengineering13101201)]
 - [*中医杂志*] **张瀛仁等 2026：基于认知主体性的人工智能中医诊断系统辨证能力阈值阐释与人机协同路径构建** Zhang Yingren, Nan Nan, Hao Wenzhi and Chen Jiaxu published in Journal of Traditional Chinese Medicine a theoretical paper on a proposed 'syndrome-differentiation capability thresh… [[Paper](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/b48bd0ddad3a85e5983c44cb07e79658)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.20.002)]
 - [*Scientific Reports*] **Jiang、Liu、Han：用无监督聚类识别兼夹体质中的症状亚组** Jiang, Liu, and Han apply unsupervised clustering to large-scale Constitution in Chinese Medicine Questionnaire data in order to describe symptom subgroups within mixed TCM constit… [[DOI](https://doi.org/10.1038/s41598-026-74121-2)] [[Paper](https://www.nature.com/articles/s41598-026-74121-2)]
 - [*中医杂志*] **梁锦晓等 2026：人工智能应用与中医学术思想传承的冲突及策略研究** Liang Jinxiao, Li Rui, Zhao Ruixia, Cui Hongyan, Yang Xing, Wang Xuehan, Ren Rui, Jiang Zhongqi and Shao Mingyi published in Journal of Traditional Chinese Medicine a theoretical p… [[Paper](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/d36ef091dbf01c59fb077fe6ce4817c0)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.19.001)]
 - [*Philosophy, Ethics, and Humanities in Medicine*] **Yu、Yap、Amirdabbaghian：世界卫生组织中医标准中脉诊术语的标准化与英译修订** Yu, Yap, and Amirdabbaghian compare English renderings of 49 Chinese pulse-diagnosis terms shared by the 2007 WHO Western Pacific traditional-medicine terminology standard and the… [[DOI](https://doi.org/10.1186/s13010-026-00236-z)] [[Paper](https://link.springer.com/article/10.1186/s13010-026-00236-z)]
+- [*Frontiers in Digital Health*] **Zhang et al. 2026: CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study** Jieyi Zhang, Luqing Wu, Jielong Wu, Xiaoming Han, Lijin Lin, Nengjiang Zhao, Zhihai Zhang, Miaona Cai, Meiqi Chen, Shuyu Yang and Bo Li published original research in Frontiers in… [Center of Integrated Chinese and Western Medicine, The First Affiliated Hospital of Xiamen University, Xiamen ITG Health Technology Co., Ltd., Department of Artificial Intelligence, School of Electrical Engineering and Automation, Xiamen University of Technology] [[Link](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/full)] [[PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/pdf)] [[DOI](https://doi.org/10.3389/fdgth.2026.1923975)]
 - [*Translation Review*] **Beyond the Poetic Bard（中医AI翻译评论）** Beyond the Poetic Bard: a perspective on accuracy, epistemology, and medical-context limits of generative-AI translation of TCM texts (Translation Review). [[DOI](https://doi.org/10.1080/07374836.2026.2679929)]
 - [*Health Information Science and Systems*] **Wang et al. 2026: Construction and application of a traditional Chinese medicine syndrome differentiation and treatment model grounded in knowledge distillation and reinforcement learning** Wang, Sun (equal contribution), Shen, Xie, Xu, Yang, Cheng and Hu report a TCM syndrome-differentiation and treatment model that uses knowledge distillation and DPO reinforcement l… [School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine, Jiangsu Engineering Research Center for Smart Traditional Chinese Medicine Health Services, Tang Zhongying Research Center for Traditional Chinese Medicine Epidemic Diseases, Nanjing University of Chinese Medicine, The First Clinical Medical College, Nanjing University of Chinese Medicine, Jiangsu Provincial Research Institute of Chinese Medicine Schools] [[Paper](https://link.springer.com/article/10.1007/s13755-026-00451-0)] [[DOI](https://doi.org/10.1007/s13755-026-00451-0)]
 - [*Progress in Biochemistry and Biophysics*] **Pathogenesis-reasoning CoT supervision for spleen-stomach disorders** Pathogenesis-reasoning chain-of-thought supervision replacing fixed-label classification for spleen-stomach disease syndrome recognition and multi-dimensional evaluation (Prog. [[Paper](https://www.pibb.ac.cn/pibbcn/article/abstract/20260141)]
@@ -1692,11 +1703,12 @@ Grouped by use. Official sites that are down are marked “site down”; portals
 </details>
 
 <details>
-<summary>Other (3)</summary>
+<summary>Other (4)</summary>
 
 - **TCMNP (tcmnetpharma runtime dataset)** — Runtime dataset for the tcmnetpharma R package (TCMNP v1.3.0). The official Zenodo record, opened in this pass, is titled “tcmnetpharma runtime dataset: multi-source Traditional Ch… [[Zenodo](https://zenodo.org/records/23681367)] [[DOI](https://doi.org/10.5281/zenodo.23681367)] [[Hugging Face](https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data)] [[GitHub](https://github.com/271705024/tcmnetpharma)]
 - **TCM-Flow** — TCM-Flow: A Traditional Chinese Medicine Virtual Screening Dataset, released on Zenodo on 23 October 2026 as version v1 by Ma Shaochen and li xiong. [[Zenodo](https://zenodo.org/records/23600813)] [[DOI](https://doi.org/10.5281/zenodo.23600814)]
 - **EthnoMedOne** — EthnoMedOne v1.0.0, released on Zenodo on 22 October 2026 as version v1 by Shuai Xiaomin of Guizhou University. [[Zenodo](https://zenodo.org/records/23553717)] [[DOI](https://doi.org/10.5281/zenodo.23553718)]
+- **TCM-EviBase** — TCM-EviBase v1.0.0, an openly accessible, evidence-traceable cheminformatics resource for traditional Chinese medicine. The official Zenodo record at https://zenodo. [[Zenodo](https://zenodo.org/records/21398897)] [[DOI](https://doi.org/10.5281/zenodo.21398897)] [[GitHub](https://github.com/TCM-EviBase/TCM-EviBase)]
 
 </details>
 
@@ -1705,7 +1717,7 @@ Grouped by use. Official sites that are down are marked “site down”; portals
 Open courses, lecture series, and other first-hand, verifiable learning links; videos are not downloaded. University, hospital, society, and other systematically organized courses are preferred.
 
 <details>
-<summary>China University MOOC (62)</summary>
+<summary>China University MOOC (64)</summary>
 
 **Beijing University of Chinese Medicine (13)**
 - **北京中医药大学《《内经》概论及脏腑理论与运用》中国大学MOOC课程（翟双庆）** A China University MOOC course, An Introduction to the Neijing and the Theory and Application of the Zang-Fu Organs, taught by Zhai Shuangqing of Beijing University of Chinese Medi… [[Course](https://www.icourse163.org/course/BUCM-1206404805)]
@@ -1767,6 +1779,11 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 - **福建中医药大学《内经选读》中国大学MOOC课程（高嘉骏）** A China University MOOC selected-readings course on the Inner Canon, taught by Gao Jiajun of Fujian University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/FJZYY-1206624802)]
 - **福建中医药大学《小儿推拿学》中国大学MOOC课程（林丽莉）** A China University MOOC course on Paediatric Tuina, taught by Lin Lili of Fujian University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/FJZYY-1206143810)]
 
+**Shandong University of Traditional Chinese Medicine (3)**
+- **山东中医药大学《中医基础理论》中国大学MOOC课程（郑红）** A China University MOOC course on Fundamental Theories of Traditional Chinese Medicine, taught by Zheng Hong of Shandong University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/SDUTCM-1450194213)]
+- **山东中医药大学《中医膏方学》中国大学MOOC课程（范磊等）** Shandong University of Traditional Chinese Medicine open course TCM Herbal Paste Formulas (Gao Fang), taught by Fan Lei, Teng Jialin, Guo Ruihua, Song Yongmei and Zhang Wenyu. [[Course](https://www.icourse163.org/course/SDUTCM-1002857002)] [[Link](https://www.chinaooc.com.cn/course/67afc774225d72705e22c3ac)]
+- **山东中医药大学《实验针灸学》中国大学MOOC课程（张晶）** Shandong University of Traditional Chinese Medicine open course Experimental Acupuncture and Moxibustion, taught by Zhang Jing. [[Course](https://www.icourse163.org/course/SDUTCM-1002860002)] [[Link](https://www.chinaooc.com.cn/course/66d8e5f4711dc30c34a6ee2c)]
+
 **浙江中医药大学 (3)**
 - **浙江中医药大学《中医护理学》中国大学MOOC课程（孙秋华）** A China University MOOC course on TCM Nursing, taught by Sun Qiuhua of Zhejiang Chinese Medical University. [[Course](https://www.icourse163.org/course/ZJZYY-1449634164)]
 - **浙江中医药大学《中西医结合居家护理入门》中国大学MOOC课程（沈翠珍等）** A China University MOOC introductory course on integrated Chinese-Western home nursing, taught by Shen Cuizhen, Shen Qin and Yang Lili of Zhejiang Chinese Medical University. [[Course](https://www.icourse163.org/course/ZJZYY-1206587811)]
@@ -1785,9 +1802,6 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 
 **四川大学 (1)**
 - **四川大学《中医养生与健康》中国大学MOOC课程（夏庆）** A China University MOOC course on TCM Health Cultivation and Health, taught by Xia Qing of Sichuan University. [[Course](https://www.icourse163.org/course/SCU-1207439804)]
-
-**Shandong University of Traditional Chinese Medicine (1)**
-- **山东中医药大学《中医基础理论》中国大学MOOC课程（郑红）** A China University MOOC course on Fundamental Theories of Traditional Chinese Medicine, taught by Zheng Hong of Shandong University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/SDUTCM-1450194213)]
 
 **Chengdu University of Traditional Chinese Medicine (1)**
 - **成都中医药大学《中药学》中国大学MOOC课程（王建）** A China University MOOC course on Chinese materia medica, taught by Wang Jian of Chengdu University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/CDUTCM-1002533010)]
@@ -1838,7 +1852,7 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 </details>
 
 <details>
-<summary>ChinaOOC (20)</summary>
+<summary>ChinaOOC (26)</summary>
 
 **Chengdu University of Traditional Chinese Medicine (6)**
 - **成都中医药大学《中医内科学》国家高等教育智慧教育平台课程（谢春光等）** A national Smart Education Platform / XuetangX open course on Internal Medicine of TCM, taught by Xie Chunguang, Wang Fei, Zhang Yi, Li Shengtao, Yang Han, Sun Honghui, Wang Haison… [[Course](https://www.chinaooc.com.cn/course/6882a86816c43a09c0f96650)] [[Link](https://higher.smartedu.cn/course/6882a86816c43a09c0f96650)]
@@ -1857,11 +1871,23 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 - **中南大学《走近中医（上）》国家高等教育智慧教育平台课程（戴幸平等）** Central South University open course Approaching Chinese Medicine (Part 1), taught by Dai Xingping, Tang Tao, Xu Xia and Zhang Chunhu. [[Course](https://www.chinaooc.com.cn/course/671ad4a616d8a05eedca4000)]
 - **中南大学《走近中医（下）》国家高等教育智慧教育平台课程（戴幸平等）** Central South University open course Approaching Chinese Medicine (Part 2), taught by Dai Xingping, Wang Yang, Wang Dongsheng, Xiong Xingui and Luo Jiekun. [[Course](https://www.chinaooc.com.cn/course/671c1c6116d8a05eedd0728c)] [[Link](https://higher.smartedu.cn/course/671c1c6116d8a05eedd0728c)]
 
-**云南中医药大学 (1)**
+**云南中医药大学 (2)**
 - **云南中医药大学《中医养生学》国家高等教育智慧教育平台课程（周青等）** Yunnan University of Chinese Medicine open course Science of Health Preservation in Chinese Medicine, taught by Zhou Qing, Tai Xiantao, Liu Hong, Pan Ling, Wang Jinjin, Xiao Bing,… [[Course](https://www.chinaooc.com.cn/course/671acf0b16d8a05eedca27d1)]
+- **云南中医药大学《打开金匮门，走进仲景方》国家高等教育智慧教育平台课程（盖沂超等）** Yunnan University of Chinese Medicine open course Opening the Door to the Jingui Yaolue and Entering Zhongjing’s Formulas, taught by Gai Yichao, Wang Yin, Sun Yanhong, Li Ning, Li… [[Course](https://www.chinaooc.com.cn/course/66ce53b1711dc30c3476e5cb)] [[Link](https://www.xueyinonline.com/detail/265689102)]
+
+**Shandong University of Traditional Chinese Medicine (2)**
+- **山东中医药大学《漫漫医海话医史》国家高等教育智慧教育平台课程（张蕾等）** Shandong University of Traditional Chinese Medicine open course A Long Voyage through Medical History, taught by Zhang Lei, Liu Gengsheng, Song Yongmei and Liu Xuhua. [[Course](https://www.chinaooc.com.cn/course/65fb6685bb5c5a8025c2f683)] [[Link](https://www.xueyinonline.com/detail/267358356)]
+- **山东中医药大学《看花识草辨药材》国家高等教育智慧教育平台课程（郭庆梅等）** Shandong University of Traditional Chinese Medicine open course Recognising Flowers and Herbs, Identifying Medicinal Materials, taught by Guo Qingmei, Sun Zhiying, Gao Demin, Bao H… [[Course](https://www.chinaooc.com.cn/course/67b9022a225d72705e4f3d87)] [[Link](https://www.xueyinonline.com/detail/266657421)]
+
+**陕西中医药大学 (2)**
+- **陕西中医药大学《中医食疗学》国家高等教育智慧教育平台课程（辛宝等）** Shaanxi University of Chinese Medicine open course TCM Dietotherapy, taught by Xin Bao, Ren Xiaomei, Qian Wenwen and Teng Chunfeng. [[Course](https://www.chinaooc.com.cn/course/671acb4716d8a05eedca1fe0)]
+- **陕西中医药大学《中药化学》国家高等教育智慧教育平台课程（张化为等）** Shaanxi University of Chinese Medicine open course Chemistry of Chinese Materia Medica, taught by Zhang Huawei, Song Xiaomei, Wang Wei, Deng Chong, Jiang Yi, Huang Wenli, Zhang Don… [[Course](https://www.chinaooc.com.cn/course/671c1c2216d8a05eedd070f5)]
 
 **保山中医药高等专科学校 (1)**
 - **保山中医药高等专科学校《高黎贡山中医药食智慧》国家高等教育智慧教育平台课程（张尹等）** Baoshan College of Traditional Chinese Medicine open course Medical and Dietary Wisdom of the Gaoligong Mountains, taught by Zhang Yin, Yin Jianzhong, Wang Hongyun, Li Zhihui, Duan… [[Course](https://www.chinaooc.com.cn/course/6538482195ac7bc6588c9164)]
+
+**Anhui University of Chinese Medicine (1)**
+- **安徽中医药大学《神农本草经导读》国家高等教育智慧教育平台课程（王德群等）** Anhui University of Chinese Medicine open course A Guided Reading of the Shennong Bencao Jing, taught by Wang Dequn, Qing Zhao and Wang Xingxing. [[Course](https://www.chinaooc.com.cn/course/671c1c8716d8a05eedd0737a)]
 
 **Guangzhou University of Chinese Medicine (1)**
 - **广州中医药大学《黄帝内经Huang Di Nei Jing》国家高等教育智慧教育平台课程（张小虎等）** A Huang Di Nei Jing course from Guangzhou University of Chinese Medicine, taught by Zhang Xiaohu, Su Hong, Liu Shuaishuai and He Liu, recorded on the national Smart Education platf… [[Course](https://www.chinaooc.com.cn/course/67c39496225d72705e821340)] [[Link](https://www.xueyinonline.com/detail/262612907)]

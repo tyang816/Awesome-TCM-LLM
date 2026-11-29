@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tyang816.github.io/zh/projects/tcm/) [![Project](https://img.shields.io/badge/Project-tyang816.github.io-informational)](https://tyang816.github.io/projects/tcm/)
 
-开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 116 条新闻、118 个模型、107 篇综述、73 件专利、208 个数据集、473 篇方法论文、109 门公开课，以及 [487 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
+开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 117 条新闻、119 个模型、112 篇综述、73 件专利、209 个数据集、477 篇方法论文、117 门公开课，以及 [517 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
 
 [项目页](https://tyang816.github.io/projects/tcm/) · [中文项目页](https://tyang816.github.io/zh/projects/tcm/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
 
@@ -30,13 +30,13 @@
 
 ## 导师
 
-完整名单共 487 位，写在 [Wiki · 导师](wiki/People.md)，先按地区，再按高校、医院或公司。这里只保留人数统计。
+完整名单共 517 位，写在 [Wiki · 导师](wiki/People.md)，先按地区，再按高校、医院或公司。这里只保留人数统计。
 
 **按单位类型**
 
 | 分类 | 人数 |
 | --- | ---: |
-| 高校 | 395 |
+| 高校 | 425 |
 | 产业 | 47 |
 | 医院 | 45 |
 
@@ -57,15 +57,15 @@
 | 浙江 | 16 |
 | 安徽 | 12 |
 | 福建 | 13 |
-| 江西 | 13 |
+| 江西 | 17 |
 | 山东 | 20 |
 | 河南 | 12 |
 | 湖北 | 15 |
 | 湖南 | 17 |
 | 广东 | 30 |
-| 广西 | 9 |
-| 海南 | 1 |
-| 重庆 | 4 |
+| 广西 | 13 |
+| 海南 | 16 |
+| 重庆 | 8 |
 | 四川 | 7 |
 | 贵州 | 13 |
 | 云南 | 9 |
@@ -73,7 +73,7 @@
 | 陕西 | 3 |
 | 甘肃 | 12 |
 | 青海 | 15 |
-| 宁夏 | 3 |
+| 宁夏 | 6 |
 | 新疆 | 3 |
 | 香港 | 9 |
 | 澳门 | 4 |
@@ -276,8 +276,9 @@
 </details>
 
 <details>
-<summary>Hugging Face 上的其他尺寸和 GGUF（12）</summary>
+<summary>Hugging Face 上的其他尺寸和 GGUF（13）</summary>
 
+- **小道 (Dao1)** — 医哲未来人工智能研究院（IMPF-AI）开源中医大模型小道（Dao1-30b-a3b）。 [[模型](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **杏核内经推理模型** [[模型](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **仲景** [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLL/ZhongJing-2-1_8b)]
 - **深度把脉 (DeepPulse)** — 心语心言开源中医大模型系列 DeepPulse（深度把脉）。 [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)]
@@ -296,10 +297,10 @@
 ## 新闻
 
 <details>
-<summary>116 条，最近有：国家药监局药审中心发布《中药注射剂上市后 · 中华中医药学会发布《糖尿病经典名方临床应 · 国家药监局、国家卫生健康委、国家中医药局</summary>
+<summary>117 条，最近有：国家药监局药审中心发布《中药注射剂上市后 · 中华中医药学会发布《糖尿病经典名方临床应 · 国家药监局、国家卫生健康委、国家中医药局</summary>
 
 <details>
-<summary>2026 · 79</summary>
+<summary>2026 · 80</summary>
 
 - [2026.11.26] 国家药品监督管理局药品审评中心发布《中药注射剂上市后研究和评价基本技术要求》和《中药注射剂上市后研究和评价申报资料要求》的通告（2026年第58号）。通告写明：为贯彻落实《国家药监局 国家卫生健康委 国家中医药局关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告》（2026年第112号），按照国家药监局部署，药审中心组织制定上述两份文件，… [[中国食品药品网](https://www.cnpharm.com/c/2026-11-27/1111465.shtml)] [[基本技术要求PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197188.pdf)] [[申报资料要求PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197189.pdf)]
 - [2026.11.21] 《中国中医药报》2026年11月23日头版报道，《糖尿病经典名方临床应用专家共识》于2026年11月21日在中华中医药学会糖尿病分会第二十五次中医药糖尿病学术年会上发布。报道写明：该共识由中华中医药学会立项并组织制定，是我国糖尿病领域首部以经典名方为主题的临床应用标准。 [[中国中医药报](https://www.cntcm.com.cn/content/202611/23/c506829.html)] [[中华中医药学会公示](https://www.cacm.org.cn/2026/10/30/41360/)]
@@ -375,6 +376,7 @@
 - [2026.03.23] 国家中医药局、国家卫生健康委、国家疾控局印发《乡镇卫生院 社区卫生服务中心中医药服务管理基本规范》（国中医药医政发〔2026〕2号，成文2026年3月11日），对2003年版乡镇卫生院、社区卫生服务中心两项基本规范进行合并修订。规范共六章，适用于依法设立的乡镇卫生院、社区卫生服务中心，明确中医科和中药房建设、人员配备、服务内容及业务指导等要求。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202603/content_7063623.htm)] [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-03-23/37872.html)] [[新华社报道](https://www.gov.cn/lianbo/202603/content_7063620.htm)]
 - [2026.03.17] 中国中医药报报道，2026年3月17日研讨会上，中医药信息研究所所长李海燕介绍医源中医大模型已用于医案结构化、智能问诊、处方推荐和中成药合理使用等场景。 [[链接](https://www.cntcm.com.cn/content/202603/20/c501417.html)]
 - [2026.03] 上海中医药大学称方证多模态大模型入选医疗领域国家人工智能应用中试基地阶段成果，基座为视觉语言模型 [[链接](https://kjrw.shutcm.edu.cn/2026/0330/c805a172392/page.htm)]
+- [2026.02.28] 陕西省药品监督管理局、陕西省科学技术厅、陕西省医疗保障局、陕西省中医药管理局联合印发《关于开展首批陕西省医疗机构中药制剂“秦药名方”遴选工作的通知》（陕药监函〔2026〕74号）。官方信息公开页写明：索引号116100007197081306/2026-00016，发布机构为省药品监督管理局，成文日期2026-02-28，效力状态为有效，页面刊登时间为202… [[通知全文](https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/t20260305_3617362.html)] [[申报指南](https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/P020260305327556527460.doc)] [[遴选标准](https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/P020260305327556666231.doc)] [[首批遴选结果公示](https://mpa.shaanxi.gov.cn/jgxx/rcjgxx/202611/t20261127_3729082.html)] [[公示附件](https://mpa.shaanxi.gov.cn/jgxx/rcjgxx/202611/P020261127602500942473.pdf)]
 - [2026.02] 工信部等八部门印发《中药工业高质量发展实施方案（2026—2030年）》，明确运用人工智能与知识图谱赋能经典名方与名老中医经验方研发 [[链接](https://www.gov.cn/zhengce/zhengceku/202602/content_7057174.htm)]
 - [2026.01.09] 科技日报报道，1月9日广东省中医院启动名老中医辅助诊疗大模型矩阵；禤国维皮肤病诊疗大模型和心血管病诊疗大模型已投入临床。 [[链接](https://www.stdaily.com/web/gdxw/2026-01/12/content_460323.html)]
 - [2026.01] 新华网报道，2025年12月24日河南健康产业大会上，河南省卫生健康委展示中医经络辅助诊断模型和豫产豫药多模态神农本草大模型，后者用于药材识别、真伪鉴别、成分定量和产地溯源。 [[链接](http://www.ha.xinhuanet.com/20260105/b91d84bacd1c46389a007e0cc201962d/c.html)]
@@ -444,13 +446,14 @@
 ## 综述
 
 <details>
-<summary>107 篇，按年收着</summary>
+<summary>112 篇，按年收着</summary>
 
 <details>
-<summary>2026 · 58</summary>
+<summary>2026 · 63</summary>
 
 - [*Frontiers in Pharmacology*] **Wu et al. 2026: Evidence requirements for artificial intelligence-supported phytomedicine discovery: botanical identity, pharmacological validation and translational readiness** 长沙医学院吴奔、何彬生与湖南中医药大学第二附属医院胡杨洋在 Frontiers in Pharmacology 发表批判性叙述综述。文章讨论人工智能把传统使用记录、植物鉴定、化学轮廓和药理观察连接起来时，并不能自动完成植物药验证，并围绕本草鉴定、药理验证和转化就绪，整理人工智能支持的植物药发现所需要的证据。 [Changsha Medical University，The Second Affiliated Hospital of Hunan University of Chinese Medicine] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1971140/full)] [[PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1971140/pdf)] [[DOI](https://doi.org/10.3389/fphar.2026.1971140)]
 - [*Pharmaceuticals*] **Wu et al. 2026: Applications of Machine Learning in Traditional Chinese Medicine Quality Control: Methods, Progress, and Challenges** 长春中医药大学药学院吴敬祯、李盼、齐子萌、杨鑫鑫（通讯）与创新实践中心于澎（通讯）在 Pharmaceuticals 发表叙述性综述，讨论机器学习在中药质量控制中的方法、进展与挑战。文章覆盖降维、光谱预处理、经典与深度模型及知识驱动融合，并按真伪与产地溯源、代谢组学评价、炮制与生产控制和饮片/制剂一致性评价四类场景整理。 [Changchun University of Chinese Medicine] [[论文](https://www.mdpi.com/1424-8247/19/11/1751)] [[DOI](https://doi.org/10.3390/ph19111751)]
+- [*Frontiers in Public Health*] **Han et al. 2026: Calibrating trust in generative artificial intelligence for clinical communication through Chinese medical humanism** Han Jiarui、Chen Sifan、Li Mengyu、Shi Jintao、Pang Xinxin 与 Peng Zining 在 Frontiers in Public Health 发表迷你综述，讨论如何借助中国医学人文思想校准生成式人工智能在临床沟通中的信任。 [Henan University of Chinese Medicine，Southwest University，Henan University of Chinese Medicine / Henan Provincial Hospital of TCM] [[官方全文](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2018714/full)] [[官方PDF](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2018714/pdf)] [[DOI](https://doi.org/10.3389/fpubh.2026.2018714)]
 - [*Frontiers in Pharmacology*] **Deng et al. 2026: 人工智能解码中药复方抗癌机制的进展、挑战与展望** 赣州市人民医院邓永康、娄宗泽、李国政、黄苗、吴桂华在 Frontiers in Pharmacology 发表叙述性综述，系统整理人工智能用于解码中药复方抗癌机制的近期工作，重点覆盖多味复方及其组合机制，包括机器学习筛选、深度学习活性预测、文献挖掘、网络药理学、分子对接与虚拟筛选，以及多组学整合，并讨论数据不标准、模型可解释性不足、外部验证不够以及中医理论与… [Ganzhou People's Hospital] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1972299/full)] [[DOI](https://doi.org/10.3389/fphar.2026.1972299)]
 - [*Frontiers in Pharmacology*] **Huang 等：以代谢综合征为案例评估人工智能用于中医经典名方研发的技术成熟度** Huang、Jiang、Hu、Ye、Liu 等以代谢综合征为案例，回顾知识图谱、大语言模型和高通量验证三条技术线在中医经典名方精准研发中的就绪程度。作者引用《中医方剂大辞典》第二版约 99,584 个方名条目，并称 2013–2024 年国家药监局年均批准中药新药不足 10 个（合计 77 个）。 [中药经典名方现代化国家重点实验室，南昌大学第二附属医院江西省分子医学重点实验室，江西省科技基础条件平台中心江西省计算中心，江西中医药大学附属医院，中山大学深圳校区生物医学工程学院广东省传感技术与生物医学仪器重点实验室] [[DOI](https://doi.org/10.3389/fphar.2026.1970742)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1970742/full)]
 - [*Frontiers in Artificial Intelligence and Applications*] **Hu Ziquan：中医药院校学科群建设中的人工智能应用定量系统综述（2023–2025）** Hu Ziquan 在 IOS Press 丛书 Frontiers in Artificial Intelligence and Applications 第 433 卷《Digitalization and Management Innovation V》发表定量系统综述（第 730–743 页），纳入 2023–2025 年 372 篇同行评议文献（国… [[DOI](https://doi.org/10.3233/FAIA261138)] [[论文](https://ebooks.iospress.nl/doi/10.3233/FAIA261138)]
@@ -462,8 +465,11 @@
 - [*Biomedical and Environmental Sciences*] **Jia 等：中西医结合视角下心血管疾病临床决策支持系统的双轨并行与融合创新综述** Jia、Zhang、Tong 等，Ma、Li、Zhang Huamin 通讯，在《生物医学与环境科学》2026 年 39 卷 9 期第 1115–1130 页综述心血管疾病临床决策支持系统，并专节讨论中医临床决策支持系统（TCM-CDSS）借助“理法方药”、名医经验和知识图谱，形成从辨证到推荐方药的闭环。 [中国中医科学院中医基础理论研究所，中国中医科学院中医药信息研究所，中国中医科学院中医临床基础医学研究所，中国中医科学院中医药数据中心，北京中医药大学中医学院，中国中医科学院中药研究所] [[DOI](https://doi.org/10.3967/bes2026.094)] [[论文](https://www.besjournal.com/en/article/doi/10.3967/bes2026.094)]
 - [*集成技术*] **贺宇翔等 2026：人工智能驱动的中医药现代化：从经验范式到数据智能范式的转变** 深圳理工大学生物医学工程学院贺宇翔、唐若凝、尤志峰、张鹏，药学院冯志炜，医疗器械产业技术研究院李健，与中国科学院深圳先进技术研究院成文翔、柯丽青等在《集成技术》发表综述。张鹏另有山东中科先进技术有限公司署名。 [深圳理工大学，中国科学院深圳先进技术研究院，山东中科先进技术有限公司] [[论文](https://jcjs.siat.ac.cn/article/doi/10.12146/j.issn.2095-3135.20260517001)] [[PDF](https://jcjs.siat.ac.cn/cn/article/pdf/preview/10.12146/j.issn.2095-3135.20260517001.pdf)] [[DOI](https://doi.org/10.12146/j.issn.2095-3135.20260517001)]
 - [*Artificial Intelligence in Health*] **Sun, Yu and Gao 2026: Multimodal data-driven intelligent diagnosis in traditional Chinese medicine: Current status and future perspectives** 中国中医科学院针灸研究所孙佳琪、高俊虹（通讯）与成都中医药大学智能医学院余郑（通讯）在 Artificial Intelligence in Health 发表综述，讨论中医智能诊断的多模态数据驱动研究。文章不以四诊方法分列叙述，而以视觉、听觉、嗅觉、文本和触觉五种异质数据模态，整理多模态采集、融合方法与临床应用的现状，并分析核心挑战与未来方向。 [中国中医科学院针灸研究所，成都中医药大学智能医学院] [[论文](https://www.accscience.com/journal/AIH/articles/online_first/9246)] [[DOI](https://doi.org/10.36922/AIH026130032)]
+- [*Frontiers in Pharmacology*] **Cai et al. 2026: Artificial intelligence-enabled cross-scale integration of traditional Chinese medicine and biomedicine for sepsis: from mechanisms to delivery** Cai Ying-ying、Luo Yi 与 Yang Jie 在 Frontiers in Pharmacology 发表综述，讨论人工智能如何推动中医药与生物医学在脓毒症研究中的跨尺度整合，涵盖机制解析到给药递送。 [Guangxi University of Chinese Medicine，Clinical Research Center, The Second Affiliated Hospital of Guangxi Medical University] [[官方全文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1879407/full)] [[官方PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1879407/pdf)] [[DOI](https://doi.org/10.3389/fphar.2026.1879407)]
 - [*兰州大学学报(医学版)*] **从大语言模型到智能体（兰州大学学报医学版综述）** 以「大模型→智能体」演进为主线的中医临床辅助诊疗中文系统综述，梳理研究进展、关键问题与方向（兰州大学学报(医学版) 2026;52(4):49-57） [[DOI](https://doi.org/10.13885/j.issn.2097-681X.T20260032)]
+- [*Frontiers in Bioengineering and Biotechnology*] **Wu et al. 2026: Bridging physics and biology in acupuncture: flexible multimodal bioelectronics for decoding the deqi microenvironment** Wu Zhanhao、Hu Yinhu、Song Lei、Jin Juan、Zhu Chan、Chen Yalan、Zhang Yiyang、Zhuang Jie 与 Xu Gang 在 Frontiers in Bioengineering and Biotechnology 发表综述，讨论用柔性多模态生物电子学解码针刺得气微环境。 [Department of Rehabilitation Medicine, The Second Rehabilitation Hospital of Shanghai，College of Artificial Intelligence for Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine] [[官方全文](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/full)] [[官方PDF](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/pdf)] [[DOI](https://doi.org/10.3389/fbioe.2026.1881508)]
 - **Agentic and Knowledge-Grounded LLMs in TCM（预注册）** 2026 年 7 月在 OSF 登记的综述计划，准备从证据图谱、文本挖掘和能不能用到临床上，看中医里的智能体和带知识的大模型。综述还在做。 [[预注册](https://doi.org/10.17605/osf.io/kq8jx)]
+- [*International Journal of Ophthalmology*] **Zhong et al. 2026: Oculomics: advances and perspectives from traditional Chinese medicine to modern multimodal biomarkers** Zhong Li-Qin、Zhang Jun-Yu、Liang Hao 与 Peng Qing-Hua 在 International Journal of Ophthalmology 发表综述，从中医目诊出发讨论眼组学（oculomics）与现代多模态生物标志物。期刊官方摘要页（https://www.ijo。 [Institute of TCM Diagnostics, Hunan University of Chinese Medicine，Academy of Chinese Medical Sciences, Hunan University of Chinese Medicine] [[官方摘要](https://www.ijo.cn/gjyken/article/abstract/20260722)] [[官方PDF](https://www.ijo.cn/gjyken/article/pdf/20260722)] [[DOI](https://doi.org/10.18240/ijo.2026.07.22)]
 - [*International Journal of Pattern Recognition and Artificial Intelligence*] **中医大模型关键技术综述（IJPRAI）** 系统综述中医大模型知识组织、辅助诊断与临床决策支持关键技术（World Scientific IJPRAI正式发表） [Guangdong Provincial Hospital of Traditional Chinese Medicine，Guangdong University Of Finances and Economics，Guangdong University of Finance] [[DOI](https://doi.org/10.1142/s0218001426590263)]
 - [*Medicine (Baltimore)*] **Yang et al. 2026: Advancements of artificial intelligence in Chinese herbal medicine recommendation: A comprehensive review of data-driven approaches and clinical applications form 2016 to 2025** 西南医科大学附属中医医院周鑫（通讯）与 Meng Yang、Jing Jin、Ya-Li Liu、Long Zhao、Hui Chen、Wei-An Hao、Xin-Yi Ao、Zhi-Lin Ran、Zhi Li 在 Medicine (Baltimore) 发表综述，系统回顾 2016–2025 年基于知识图谱、深度学习和混合模型的中药推荐方法，并讨论临… [The Affiliated Traditional Chinese Medicine Hospital, Southwest Medical University] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138481/)] [[DOI](https://doi.org/10.1097/MD.0000000000048468)]
 - [*Journal of Integrative Medicine*] **Huang et al. 2026: Integration of traditional Chinese medicine and machine learning: Opportunities, obstacles, and implications for future of healthcare** Huang Xian、Goh Hui Hwang、He Ting-ting、Zhang Dong-dong、Dai Wei、Kurniawan Tonni Agustiono、Goh Kai Chen、Wong Hin Yong、Islam Mohammad Tariqul 与 Liang Xue 在 Journal of Integrative Medic… [First Affiliated Hospital of Guangxi University of Chinese Medicine，School of Engineering, Taylor's University，School of Basic Medical Sciences, Guangxi Medical University，School of Electrical Engineering, Guangxi University，School of Renewable Energy, Inner Mongolia University of Technology，College of the Environment and Ecology, Xiamen University，Department of Construction Management, Faculty of Technology Management and Business, Universiti Tun Hussein Onn Malaysia，Faculty of Engineering, Multimedia University，Faculty of Engineering and Built Environment, Universiti Kebangsaan Malaysia，Institute of High-end Equipment Manufacturing, Guangxi Academy of Science] [[仓储摘要](https://shdl.mmu.edu.my/15663/)] [[DOI](https://doi.org/10.1016/j.joim.2026.02.004)]
@@ -471,6 +477,7 @@
 - [*Frontiers in Medicine*] **Nie et al. 2026: Artificial intelligence guided acupuncture decision making and treatment: a review of research** 长春中医药大学针灸推拿学院聂茹、邓凯月、何静、贾佳琳、王鸿烨、袁淑婷、李铁在 Frontiers in Medicine 发表综述，按临床流程回顾人工智能在针灸中的应用，覆盖穴位选择标准化、定位辅助、实时安全监测和个性化疗效预测四方面，并讨论现有工作与后续智能针灸系统发展建议。作者指出已有中医人工智能综述多为宽泛概览，较少直接对照针灸临床工作流。 [Changchun University of Chinese Medicine] [[论文](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1752082/full)] [[PDF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1752082/pdf)] [[DOI](https://doi.org/10.3389/fmed.2026.1752082)]
 - [*Integrative Medicine Research*] **Liang et al. 2026: Current practices and methodological challenges in establishing objective performance criteria for single-arm trials in traditional Chinese medicine: A scoping review** 梁诗斌（Shi-Bing Liang）、李赞华、柴倩云、韩梅、王一斐、王汉东、马芊悦、史怡红、Nicola Robinson 与通讯作者费宇彤（Yu-Tong Fei）、刘建平（Jian-Ping Liu）在 Integrative Medicine Research 发表范围综述，考察中医药单臂试验中客观绩效标准（OPC，亦称靶值）的现行做法与方法学挑战。 [Clinical Study Center, Affiliated Hospital of Shandong University of Traditional Chinese Medicine，Centre for Evidence-Based Chinese Medicine, Shandong University of Traditional Chinese Medicine，Postdoctoral Research Station, Shandong University of Traditional Chinese Medicine，Department of Pain Management, The Second Qilu Hospital of Shandong University，Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences，Centre for Evidence-Based Chinese Medicine, Beijing University of Chinese Medicine，School of Medicine, Shandong University of Traditional Chinese Medicine，School of Allied Health and Psychology, Cedarville University，Institute of Health and Social Care, London South Bank University，Centre for Evidence-Based Medicine, Hospital of Chengdu University of Traditional Chinese Medicine，Sichuan Provincial Centre for Evidence-Based Chinese Medicine, Hospital of Chengdu University of Traditional Chinese Medicine] [[PMC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13769208/)] [[DOI](https://doi.org/10.1016/j.imr.2026.101346)]
 - [*Frontiers in Plant Science*] **Han et al. 2026: Artificial intelligence and synthetic biology in traditional Chinese medicine: revolutionizing public health applications** 陕西省科学院生物农业研究所、陕西省秦岭生态安全重点实验室暨陕西省酶工程研究中心韩珊珊、秦涛与冯志珍在 Frontiers in Plant Science 发表综述，讨论人工智能与合成生物学在中医药公共卫生应用中的作用，并指出药用资源不可持续、以及相关产业化与安全方面的挑战。 [Shaanxi Academy of Sciences，Bio-Agriculture Institute of Shaanxi Province] [[论文](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1789960/full)] [[PDF](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1789960/pdf)] [[DOI](https://doi.org/10.3389/fpls.2026.1789960)]
+- [*MedComm*] **Yu et al. 2026: Traditional Chinese Medicine Modernization in Diagnosis and Treatment: Utilizing Artificial Intelligence and Nanotechnology** Yu Wenqi、Chen Mengzhen、Tan Xueqi、Wei Xi、Sun Fan、Yan Hua、Xu Xue 与 Shang Hongcai 在 MedComm 发表综述，讨论人工智能与纳米技术如何助力中医诊疗现代化。 [Department of Cardiology, Wuhan Asia Heart Hospital Affiliated to Wuhan University of Science and Technology，School of Medicine, Wuhan University of Science and Technology，College of Life Sciences and Health, Wuhan University of Science and Technology，Dongfang Hospital, Beijing University of Chinese Medicine] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12868938/)] [[DOI](https://doi.org/10.1002/mco2.70596)]
 - [*Journal of Pharmaceutical Analysis*] **Ren et al. 2026: Revolutionizing traditional Chinese medicine research: Advancements in traditional machine learning and deep learning for AI-driven applications** 沈阳药科大学任佳禾、石欣雨、梁睿恒、秦怡、高勋、张青、赵龙山（通讯）与关雪峰（通讯）在 Journal of Pharmaceutical Analysis 发表综述，讨论传统机器学习与深度学习在中药毒性预测、药效评估、靶向研发、饮片鉴别与分类、真伪与质量验证、质量控制以及处方配伍规律探索中的应用，并归纳应用中的挑战、数据库发展与跨学科合作前景。 [Shenyang Pharmaceutical University，Jiangsu Ocean University，Lianyungang Affiliated Hospital of Nanjing University of Chinese Medicine] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13756519/)] [[DOI](https://doi.org/10.1016/j.jpha.2026.101572)]
 - [*中医杂志*] **李敬华等 2026：人工智能与大模型算法在中医脾胃病研究中的应用** 中国中医科学院中医药信息研究所李敬华、祖雅琪、刘张怡与西苑医院脾胃病研究所唐旭东在《中医杂志》发表文章，系统讨论人工智能与大模型算法在中医脾胃病研究中的应用路径，认为自然语言处理和深度学习可提高文献处理、知识挖掘与临床证据整合效率，并支持诊疗决策、个性化方案生成和疗效预测；同时提出应加强多模态数据融合、跨学科协作和伦理规范。 [中国中医科学院中医药信息研究所，中国中医科学院西苑医院脾胃病研究所] [[论文](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/1cd251240f11c183bf5edb07ac392208)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.02.006)]
 - [*Frontiers in Neurology*] **Chan et al. 2026: Integrating machine learning into acupuncture research: a scoping review** 中国医药大学针灸研究所与附属安南医院 Chan Wancy、Huang Guan-Jun、Huang Chien-Chen、Chen Yi-Hung 在 Frontiers in Neurology 发表范围综述（期刊页标注文章类型为 Systematic Review），梳理 2011–2024 年 PubMed 中针灸与机器学习交叉文献。 [China Medical University，An Nan Hospital, China Medical University] [[论文](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1689061/full)] [[PDF](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1689061/pdf)] [[DOI](https://doi.org/10.3389/fneur.2025.1689061)]
@@ -1177,20 +1184,24 @@
 </details>
 
 <details>
-<summary>其他方法（43）：对齐、提示、专科任务</summary>
+<summary>其他方法（47）：对齐、提示、专科任务</summary>
 
 <details>
-<summary>2026 · 18</summary>
+<summary>2026 · 22</summary>
 
 - [*Frontiers in Public Health*] **Zhou et al. 2026: Evidence and equity in implementing China’s traditional Chinese medicine plan for 2026–2030** 周崇云（Chongyun Zhou）、王一凡、张楚楚、白一晨、刘洋与李海燕在 Frontiers in Public Health 发表政策简报，讨论中国中医药发展“十五五”规划（2026—2030 年）落地中的证据与公平问题。官方全文页摘要写明：扩大供给本身不足以确立健康获益。 [Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences，Dongfang Hospital, Beijing University of Chinese Medicine，Monitoring and Statistical Research Center, National Administration of Traditional Chinese Medicine] [[论文](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2008413/full)] [[DOI](https://doi.org/10.3389/fpubh.2026.2008413)]
 - [*Frontiers in Public Health*] **Wu 2026: Community TCM AI health services for older adults: a public source analysis of three cases and a proposed adherence support framework** 吴思彤（Sitong Wu）在 Frontiers in Public Health 发表政策与实践综述（Policy and Practice Reviews），分析社区面向老年人的中医人工智能健康服务，并提出依从性支持框架。 [The Fifth Clinical Medical College, Guangzhou University of Chinese Medicine] [[论文](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1994698/full)] [[DOI](https://doi.org/10.3389/fpubh.2026.1994698)] [[PDF](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1994698/pdf)]
 - [*Frontiers in Public Health*] **Huang et al. 2026: Effectiveness of an ICT-based Traditional Chinese Medicine Nursing and Health Management Platform for community-dwelling older adults with chronic diseases: a real-world study** 黄欣蕊（Xin-Rui Huang）、倪飞林、黄璐伊、赵鹏坡与通讯作者徐敏（Min Xu）在 Frontiers in Public Health 报告信息化中医护理与健康管理平台（ICT-TCM）用于社区慢性病老年人的真实世界前瞻性队列研究。 [Zhejiang Provincial Hospital of Chinese Medicine] [[论文](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1983786/full)] [[DOI](https://doi.org/10.3389/fpubh.2026.1983786)] [[PDF](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1983786/pdf)]
 - [*Frontiers in Pharmacology*] **Liang et al. 2026: An interpretable machine-learning model for Traditional Chinese Medicine syndrome differentiation in ischemic stroke using integrated disease–syndrome features** 梁任龙（Renlong Liang）、丁恒、简睿、贾迎欣与林敏在 Frontiers in Pharmacology 发表研究，构建并内部验证用于缺血性中风中医辨证的可解释机器学习模型，融合现代临床特征与中医四诊相关特征。 [Department of Neurology, Deyang Hospital Affiliated Hospital of Chengdu University of Traditional Chinese Medicine，Department of Oncology, Deyang Hospital Affiliated Hospital of Chengdu University of Traditional Chinese Medicine] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1983993/full)] [[DOI](https://doi.org/10.3389/fphar.2026.1983993)] [[PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1983993/pdf)]
+- [*Frontiers in Digital Health*] **Zhou et al. 2026: Machine learning-based prediction model of MASLD severity combined with tongue pulse objectification data** 周丽娜（页面显示为丽娜 周 / citation_author“周, 丽娜”）、Chen Xiaoyun、Li Huiying、Zhao Xu 与 Teng Qing 在 Frontiers in Digital Health 发表原创研究，结合舌象、脉象客观化数据建立代谢相关脂肪性肝病（MASLD）严重程度的机器学习预测模型。 [Longhua Hospital, Shanghai University of Traditional Chinese Medicine，Fudan University，Shanghai University of Traditional Chinese Medicine] [[官方摘要](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1754706/abstract)] [[DOI](https://doi.org/10.3389/fdgth.2026.1754706)]
 - [*Frontiers in Digital Health*] **Xu et al. 2026: Digitalized “preventive treatment” in chronic disease control and proactive health: a perspective on integrating TCM wisdom with digital intelligence** 徐慧、罗斌宇（并列第一作者）、胡芬芬、顾坚、沈桂林、徐金钗与通讯作者方芳、邱惠萍在 Frontiers in Digital Health 发表观点文章，讨论将中医“治未病”智慧与数智技术结合、用于慢性病防控与主动健康的数字化框架。官方全文页与开放获取 PDF 摘要写明：该观点提出一个可检验的概念框架，整合多维数据采集、双引擎分析、精准健康画像和个性化干预。 [Quzhou Hospital of Traditional Chinese Medicine，School of Medicine, Quzhou College of Technology] [[论文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1883420/full)] [[DOI](https://doi.org/10.3389/fdgth.2026.1883420)] [[PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1883420/pdf)]
+- [*iMeta*] **Li et al. 2026: Artificial intelligence models Traditional Chinese Medicine principles to integrate with biomedicine** Li Haoran、Cheng Xingye、Huang Ziyang、Luo Jingyuan、Xu Qianqian、Zhao Qiguang、Guo Tianchen、Zhang Yumeng、Zhong Linda L. D。 [Department of Physics, Hong Kong Baptist University，School of Chinese Medicine, Hong Kong Baptist University，Vincent V.C. Woo Chinese Medicine Clinical Research Institute, Hong Kong Baptist University，Centre for Chinese Herbal Medicine Drug Development, Hong Kong Baptist University，School of Biological Sciences, Nanyang Technological University，The Chinese Medicine Hospital of Hong Kong，Center for Interdisciplinary Studies and School of Science, Westlake University，State Key Laboratory for the Modernization of Classical and Famous Prescriptions of Chinese Medicine, Jiangxi University of Chinese Medicine，Institute of Systems Medicine and Health Sciences, Hong Kong Baptist University，Institute of Computational and Theoretical Studies, Hong Kong Baptist University] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13683242/)] [[DOI](https://doi.org/10.1002/imt2.70185)]
+- [*Bioengineering*] **Gou et al. 2026: Research and Application of Tongue Image Segmentation Method Based on Lightweight Deep Learning** Gou Yulin、Zhang Ziyang、Song Haibei 与 Wang Alan 在 MDPI Bioengineering 发表原创研究，比较轻量深度学习模型用于移动端舌象分割。 [School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine，Auckland Bioengineering Institute, The University of Auckland，Medical Imaging Research Center, Faculty of Medical and Health Sciences, The University of Auckland] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13701977/)] [[DOI](https://doi.org/10.3390/bioengineering13101201)]
 - [*中医杂志*] **张瀛仁等 2026：基于认知主体性的人工智能中医诊断系统辨证能力阈值阐释与人机协同路径构建** 张瀛仁、南楠、郝闻致与陈家旭（邮箱 chenjiaxu@hotmail.com）在《中医杂志》发表论文，讨论人工智能中医诊断系统的辨证能力阈值与人机协同路径。期刊官方文章页摘要提出：中医诊断的主体性与经验性决定 AI 中医诊断系统的辨证能力存在阈值，包括技术阈值和理论阈值，即系统因无法复刻医者主体认知、临证感知与人文关怀而形成的临界能力点。 [暨南大学中医学院，北京中医药大学] [[论文](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/b48bd0ddad3a85e5983c44cb07e79658)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.20.002)]
 - [*Scientific Reports*] **Jiang、Liu、Han：用无监督聚类识别兼夹体质中的症状亚组** Jiang、Liu、Han 针对中医兼夹体质组合复杂（文中称 248 种可能组合）的问题，在《中医体质分类与判定》问卷（CCMQ）大规模问卷数据上比较 Likert 原始分与二值化编码，以及 UMAP、t-SNE、PCA 与 K-means、DBSCAN、高斯混合模型等组合。 [北京中医药大学生命科学学院，北京中医药大学管理学院] [[DOI](https://doi.org/10.1038/s41598-026-74121-2)] [[论文](https://www.nature.com/articles/s41598-026-74121-2)]
 - [*中医杂志*] **梁锦晓等 2026：人工智能应用与中医学术思想传承的冲突及策略研究** 梁锦晓、栗蕊、赵瑞霞、崔鸿雁、杨星、王雪寒、任蕤、姜中旗与邵明义（邮箱 shmy1016@163.com）在《中医杂志》发表论文，讨论人工智能应用与中医学术思想传承的冲突及策略。期刊官方文章页摘要提出：现有 AI 模型基于形式逻辑与统计概率的“经典推理”模式，难以适配中医学以象思维、辨证论治为核心的非线性、整体性认知逻辑，可能导致数字化传承中核心精髓被误读。 [河南中医药大学，河南中医药大学第一附属医院] [[论文](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/d36ef091dbf01c59fb077fe6ce4817c0)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.19.001)]
 - [*Philosophy, Ethics, and Humanities in Medicine*] **Yu、Yap、Amirdabbaghian：世界卫生组织中医标准中脉诊术语的标准化与英译修订** Yu、Yap、Amirdabbaghian 比较世界卫生组织 2007 年西太平洋地区传统医学术语国际标准与 2022 年《WHO 中医药国际标准术语》中共有的 49 个中文脉诊术语的英译，将跨版本变化分为保留、扩展和替换三类，并做描述性计数：17 个术语（34.7%）无词汇改动，8 个（16.3%）通过增加英语变体而扩展，24 个被替换。 [马来亚大学语言与语言学学院] [[DOI](https://doi.org/10.1186/s13010-026-00236-z)] [[论文](https://link.springer.com/article/10.1186/s13010-026-00236-z)]
+- [*Frontiers in Digital Health*] **Zhang et al. 2026: CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study** Zhang Jieyi、Wu Luqing、Wu Jielong、Han Xiaoming、Lin Lijin、Zhao Nengjiang、Zhang Zhihai、Cai Miaona、Chen Meiqi、Yang Shuyu 与 Li Bo 在 Frontiers in Digital Health 发表原创研究，报告面向中西医结合糖尿病管理的检索增… [Center of Integrated Chinese and Western Medicine, The First Affiliated Hospital of Xiamen University，Xiamen ITG Health Technology Co., Ltd.，Department of Artificial Intelligence, School of Electrical Engineering and Automation, Xiamen University of Technology] [[官方全文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/full)] [[官方PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/pdf)] [[DOI](https://doi.org/10.3389/fdgth.2026.1923975)]
 - [*Translation Review*] **Beyond the Poetic Bard（中医AI翻译评论）** 讨论生成式AI翻译中医文本的精确性、认识论与医学语境局限（Translation Review） [[DOI](https://doi.org/10.1080/07374836.2026.2679929)]
 - [*Health Information Science and Systems*] **Wang et al. 2026: Construction and application of a traditional Chinese medicine syndrome differentiation and treatment model grounded in knowledge distillation and reinforcement learning** 王鑫宇（Xinyu Wang）、孙晓和（Xiaohe Sun）（并列）以及沈吉龙、谢佳栋、徐毅初、杨涛、程海波与胡孔法在 Health Information Science and Systems 发表研究，构建基于知识蒸馏与强化学习的中医辨证论治模型。官方摘要写明：以 GPT-4o 为教师模型对中医临床医案做知识蒸馏，生成辨证论治指令数据。 [School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine，Jiangsu Engineering Research Center for Smart Traditional Chinese Medicine Health Services，Tang Zhongying Research Center for Traditional Chinese Medicine Epidemic Diseases, Nanjing University of Chinese Medicine，The First Clinical Medical College, Nanjing University of Chinese Medicine，Jiangsu Provincial Research Institute of Chinese Medicine Schools] [[论文](https://link.springer.com/article/10.1007/s13755-026-00451-0)] [[DOI](https://doi.org/10.1007/s13755-026-00451-0)]
 - [*生物化学与生物物理进展*] **病机推理CoT监督（脾胃病）** 以病机推理思维链监督替代固定标签分类，做脾胃病症候表现识别与多维评估（《生物化学与生物物理进展》） [[论文](https://www.pibb.ac.cn/pibbcn/article/abstract/20260141)]
@@ -1692,11 +1703,12 @@
 </details>
 
 <details>
-<summary>其他（3）</summary>
+<summary>其他（4）</summary>
 
 - **TCMNP（tcmnetpharma runtime dataset）** — tcmnetpharma 运行时数据集（TCMNP v1.3.0）。Zenodo 官方记录页写明 Published October 27, 2026，Version 1.3.0，作者为 Zheng, JianXiao，所属 Haihe Laboratory of Modern Chinese Medicine, Tianjin University of… [[Zenodo](https://zenodo.org/records/23681367)] [[DOI](https://doi.org/10.5281/zenodo.23681367)] [[Hugging Face](https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data)] [[GitHub](https://github.com/271705024/tcmnetpharma)]
 - **TCM-Flow** — Ma Shaochen 与 li xiong 在 Zenodo 发布的 TCM-Flow: A Traditional Chinese Medicine Virtual Screening Dataset。记录页标明 2026年10月23日以 v1 公开发布，资源类型为 Dataset，提供 15.4 MB 的 TCM-Flow_Dataset。 [[Zenodo](https://zenodo.org/records/23600813)] [[DOI](https://doi.org/10.5281/zenodo.23600814)]
 - **EthnoMedOne** — 贵州大学 Shuai Xiaomin 在 Zenodo 发布的 EthnoMedOne v1.0.0。记录页说明该数据集整合中国多种民族医药记载，并与标准化化合物、蛋白靶点、疾病、证候、症状及化合物属性等关联；提供 SQLite 库、对应 CSV、文档、来源与映射核查及示例查询。页面明确写明：所报告关联是标准化数据链接，不应理解为实验验证的机制或临床疗效。 [[Zenodo](https://zenodo.org/records/23553717)] [[DOI](https://doi.org/10.5281/zenodo.23553718)]
+- **TCM-EviBase** — TCM-EviBase v1.0.0，可溯源的中医药化学信息学开放资源。 [[Zenodo](https://zenodo.org/records/21398897)] [[DOI](https://doi.org/10.5281/zenodo.21398897)] [[GitHub](https://github.com/TCM-EviBase/TCM-EviBase)]
 
 </details>
 
@@ -1705,7 +1717,7 @@
 本栏收公开课、系列讲座等可核验的一手链接，不下载视频。优先高校、医院、学会或体系完整的课程。
 
 <details>
-<summary>中国大学 MOOC（62）</summary>
+<summary>中国大学 MOOC（64）</summary>
 
 **北京中医药大学（13）**
 - **北京中医药大学《《内经》概论及脏腑理论与运用》中国大学MOOC课程（翟双庆）** 北京中医药大学翟双庆主讲的《《内经》概论及脏腑理论与运用》公开课，在中国大学MOOC开出。课程页写明《内经》比较全面地论述了中医学的思维方法、理论原则和学术思想，构建了中医学理论体系的框架，本课程包含优秀教师视频、注家分析和医案选讲，强调“跟名师，读经典，做临床”。 [北京中医药大学] [[课程](https://www.icourse163.org/course/BUCM-1206404805)]
@@ -1767,6 +1779,11 @@
 - **福建中医药大学《内经选读》中国大学MOOC课程（高嘉骏）** 福建中医药大学高嘉骏主讲的《内经选读》公开课，在中国大学MOOC开出。 [福建中医药大学] [[课程](https://www.icourse163.org/course/FJZYY-1206624802)]
 - **福建中医药大学《小儿推拿学》中国大学MOOC课程（林丽莉）** 福建中医药大学林丽莉主讲的《小儿推拿学》公开课，在中国大学MOOC开出。课程页写明小儿推拿是以中医理论为指导，运用推拿手法作用于小儿体表特定部位或穴位，通过扶正祛邪、调理经脉脏腑、提高机体免疫力达到防病治病的学科。课程结合视频示范介绍常用穴位的定位、功能与应用，以及基础手法和复式手法，治疗篇结合病例讲解疾病诊断与治疗。 [福建中医药大学] [[课程](https://www.icourse163.org/course/FJZYY-1206143810)]
 
+**山东中医药大学（3）**
+- **山东中医药大学《中医基础理论》中国大学MOOC课程（郑红）** 山东中医药大学郑红主讲的《中医基础理论》公开课，在中国大学MOOC开出。页面介绍课程依托该校中医基础理论国家重点学科，系统讲授精气阴阳五行、藏象、精气血津液神、经络与体质，以及病因、发病、病机和防治原则。 [山东中医药大学] [[课程](https://www.icourse163.org/course/SDUTCM-1450194213)]
+- **山东中医药大学《中医膏方学》中国大学MOOC课程（范磊等）** 山东中医药大学范磊、滕佳林、郭瑞华、宋咏梅、张文玉主讲的《中医膏方学》公开课，在中国大学MOOC开出，并由国家高等教育智慧教育平台收录。官方课程页写明膏方是中医常用八种剂型（丸、散、膏、丹、汤、酒、露、锭）之一，有其特殊的制备工艺和处方原则。 [山东中医药大学] [[课程](https://www.icourse163.org/course/SDUTCM-1002857002)] [[智慧高教](https://www.chinaooc.com.cn/course/67afc774225d72705e22c3ac)]
+- **山东中医药大学《实验针灸学》中国大学MOOC课程（张晶）** 山东中医药大学张晶主讲的《实验针灸学》公开课，在中国大学MOOC开出，并由国家高等教育智慧教育平台收录。官方课程页写明本课主要讲授针灸学一系列科学问题的研究现状、研究成果和针灸科学机理，解读如何使针灸治疗取得较理想的疗效，说明针灸为什么能治病。 [山东中医药大学] [[课程](https://www.icourse163.org/course/SDUTCM-1002860002)] [[智慧高教](https://www.chinaooc.com.cn/course/66d8e5f4711dc30c34a6ee2c)]
+
 **浙江中医药大学（3）**
 - **浙江中医药大学《中医护理学》中国大学MOOC课程（孙秋华）** 浙江中医药大学孙秋华主讲的《中医护理学》公开课，在中国大学MOOC开出。课程页写明这是护理学专业的特色必修课，内容包括中医学基本理论、方药与经络腧穴知识、常用中医护理技术、体质辨识与调护、中医养生与临床应用，面向医学院校护理学专业学生和在职护士。 [浙江中医药大学] [[课程](https://www.icourse163.org/course/ZJZYY-1449634164)]
 - **浙江中医药大学《中西医结合居家护理入门》中国大学MOOC课程（沈翠珍等）** 浙江中医药大学沈翠珍、沈勤、杨莉莉主讲的《中西医结合居家护理入门》公开课，在中国大学MOOC开出。课程页介绍常用居家护理技术、居家中医养生保健，以及慢性病和失能失智老人等居家护理知识。 [浙江中医药大学] [[课程](https://www.icourse163.org/course/ZJZYY-1206587811)]
@@ -1785,9 +1802,6 @@
 
 **四川大学（1）**
 - **四川大学《中医养生与健康》中国大学MOOC课程（夏庆）** 四川大学夏庆主讲的《中医养生与健康》公开课，在中国大学MOOC开出。课程页引《黄帝内经》关于阴阳四时的论述，说明课程包括中医养生与文化概论、中医养生方法和常见疾病养生三部分，介绍传统吐气与打坐、衣着情志饮食饮茶睡眠养生、穴位保健，以及祛湿、咳嗽、流感、慢性胃炎、功能性便秘、青春痘、肥胖、痛经、痔疮等的中医调养方法。 [四川大学] [[课程](https://www.icourse163.org/course/SCU-1207439804)]
-
-**山东中医药大学（1）**
-- **山东中医药大学《中医基础理论》中国大学MOOC课程（郑红）** 山东中医药大学郑红主讲的《中医基础理论》公开课，在中国大学MOOC开出。页面介绍课程依托该校中医基础理论国家重点学科，系统讲授精气阴阳五行、藏象、精气血津液神、经络与体质，以及病因、发病、病机和防治原则。 [山东中医药大学] [[课程](https://www.icourse163.org/course/SDUTCM-1450194213)]
 
 **成都中医药大学（1）**
 - **成都中医药大学《中药学》中国大学MOOC课程（王建）** 成都中医药大学王建主讲的《中药学》公开课，在中国大学MOOC开出。课程页面写明其为国家精品在线开放课程认定课程，系统介绍中药学基本理论和常用中药的性能、功效及临床应用。 [成都中医药大学] [[课程](https://www.icourse163.org/course/CDUTCM-1002533010)]
@@ -1838,7 +1852,7 @@
 </details>
 
 <details>
-<summary>中国高校在线开放课程（20）</summary>
+<summary>中国高校在线开放课程（26）</summary>
 
 **成都中医药大学（6）**
 - **成都中医药大学《中医内科学》国家高等教育智慧教育平台课程（谢春光等）** 成都中医药大学谢春光、王飞、张怡、李胜涛、杨晗、孙鸿辉、王海松、王宗勤、殷丽平、伍文彬、暴鹏、李斌、曾进浩主讲的《中医内科学》公开课，在学堂在线开出，并由国家高等教育智慧教育平台收录。 [成都中医药大学] [[课程](https://www.chinaooc.com.cn/course/6882a86816c43a09c0f96650)] [[智慧高教](https://higher.smartedu.cn/course/6882a86816c43a09c0f96650)]
@@ -1857,11 +1871,23 @@
 - **中南大学《走近中医（上）》国家高等教育智慧教育平台课程（戴幸平等）** 中南大学戴幸平、唐涛、徐霞、张春虎主讲的《走近中医（上）》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。官方课程页写明这是面向非中医专业的西医院校学生开设的中医课程，响应教育部、卫生部倡导的线上线下混合精品课程要求而打造，可供西医院校五年制、七年制、八年制及临床医学、麻醉、口腔等专业学生选用，也可供非医学专业学生和中医爱好者学习。 [中南大学] [[课程](https://www.chinaooc.com.cn/course/671ad4a616d8a05eedca4000)]
 - **中南大学《走近中医（下）》国家高等教育智慧教育平台课程（戴幸平等）** 中南大学戴幸平、王杨、王东生、熊新贵、罗杰坤主讲的《走近中医（下）》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。官方课程页写明本课与《走近中医（上）》互相呼应，同样面向非中医专业的西医院校学生打造。 [中南大学] [[课程](https://www.chinaooc.com.cn/course/671c1c6116d8a05eedd0728c)] [[智慧高教](https://higher.smartedu.cn/course/671c1c6116d8a05eedd0728c)]
 
-**云南中医药大学（1）**
+**云南中医药大学（2）**
 - **云南中医药大学《中医养生学》国家高等教育智慧教育平台课程（周青等）** 云南中医药大学周青、邰先桃、刘虹、潘灵、王进进、肖兵、左媛媛、万雪娇、邵梦秋主讲的《中医养生学》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。官方课程页写明本课程在介绍中医学基本常识和相关中医传统文化的基础上，系统介绍中医养生理论原则及中医防治疾病重视养正的内在本质，并从精神养生、饮食养生、房事养生、运动养生、药物养生、经络养生、体质养生、日常起居… [云南中医药大学] [[课程](https://www.chinaooc.com.cn/course/671acf0b16d8a05eedca27d1)]
+- **云南中医药大学《打开金匮门，走进仲景方》国家高等教育智慧教育平台课程（盖沂超等）** 云南中医药大学盖沂超、王寅、孙艳红、李宁、李兴龙、向阳、李兆福、王慧峰主讲的《打开金匮门，走进仲景方》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明《金匮要略》是现存最早诊治杂病的专书，后世誉称“方书之祖”，为中医类专业主干课程。 [云南中医药大学] [[课程](https://www.chinaooc.com.cn/course/66ce53b1711dc30c3476e5cb)] [[学银在线](https://www.xueyinonline.com/detail/265689102)]
+
+**山东中医药大学（2）**
+- **山东中医药大学《漫漫医海话医史》国家高等教育智慧教育平台课程（张蕾等）** 山东中医药大学张蕾、刘更生、宋咏梅、刘旭花主讲的《漫漫医海话医史》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明本课探讨中医学的发生、理论体系形成与发展过程，认识著名医家的历史贡献、重要典籍的价值影响和意义深远的医史事件，并将中医学的重要观点、基本知识和诊治疾病的一般原则贯彻其中。 [山东中医药大学] [[课程](https://www.chinaooc.com.cn/course/65fb6685bb5c5a8025c2f683)] [[学银在线](https://www.xueyinonline.com/detail/267358356)]
+- **山东中医药大学《看花识草辨药材》国家高等教育智慧教育平台课程（郭庆梅等）** 山东中医药大学郭庆梅、孙稚颖、高德民、包华音、宋艳梅主讲的《看花识草辨药材》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明我国中药资源经三次普查有12807种，其中植物药约占87%。 [山东中医药大学] [[课程](https://www.chinaooc.com.cn/course/67b9022a225d72705e4f3d87)] [[学银在线](https://www.xueyinonline.com/detail/266657421)]
+
+**陕西中医药大学（2）**
+- **陕西中医药大学《中医食疗学》国家高等教育智慧教育平台课程（辛宝等）** 陕西中医药大学辛宝、任晓梅、钱文文、滕春凤主讲的《中医食疗学》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录，页面标注为国家级课程。官方课程页的大纲系统讲授食论、识食、辨食、食忌等单元，内容包括中医食疗学的概念与特点，张仲景、孙思邈的食疗思想，五谷、五菜、五果、五畜，食物五味与四时食疗，药食之别与阴阳、发物、配伍，以及饥饱、偏嗜、饮食禁忌、妇幼及患病… [陕西中医药大学] [[课程](https://www.chinaooc.com.cn/course/671acb4716d8a05eedca1fe0)]
+- **陕西中医药大学《中药化学》国家高等教育智慧教育平台课程（张化为等）** 陕西中医药大学张化为、宋小妹、王薇、邓翀、姜祎、黄文丽、张东东、李玉泽主讲的《中药化学》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。官方课程页写明中药化学是以中医药基本理论和临床用药经验为指导，运用化学原理、方法及现代科学技术研究中药化学成分的学科，是中药学及相关专业实践性很强的专业课和专业基础课，主要研究内容包括中药化学成分的结构类型、理化性质… [陕西中医药大学] [[课程](https://www.chinaooc.com.cn/course/671c1c2216d8a05eedd070f5)]
 
 **保山中医药高等专科学校（1）**
 - **保山中医药高等专科学校《高黎贡山中医药食智慧》国家高等教育智慧教育平台课程（张尹等）** 保山中医药高等专科学校张尹、殷建忠、王洪云、李智辉、段安、寸鹏飞、刘衡、董明会、丁国瑜、李青霞、马光宇、张腾、张霓裳、汪艳蛟、徐芳主讲的《高黎贡山中医药食智慧》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。 [保山中医药高等专科学校] [[课程](https://www.chinaooc.com.cn/course/6538482195ac7bc6588c9164)]
+
+**安徽中医药大学（1）**
+- **安徽中医药大学《神农本草经导读》国家高等教育智慧教育平台课程（王德群等）** 安徽中医药大学王德群、庆兆、王星星主讲的《神农本草经导读》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。官方课程页给出的简介是掌握本草命名内涵，学会句读，并覆盖三品、大病之主与主功能等内容。 [安徽中医药大学] [[课程](https://www.chinaooc.com.cn/course/671c1c8716d8a05eedd0737a)]
 
 **广州中医药大学（1）**
 - **广州中医药大学《黄帝内经Huang Di Nei Jing》国家高等教育智慧教育平台课程（张小虎等）** 广州中医药大学张小虎、苏红、刘帅帅、何柳主讲的《黄帝内经Huang Di Nei Jing》公开课，在国家高等教育智慧教育平台登记，开课平台为学银在线，开课状态为开课中。课程介绍《黄帝内经》中的阴阳五行、经络、病因病机、诊治与养生、五运六气，并强调整体观念、恒动观念、五脏功能系统及辨证论治，面向中医研究者、学生和医生，结合病例讨论临床应用。 [广州中医药大学] [[课程](https://www.chinaooc.com.cn/course/67c39496225d72705e821340)] [[学银在线](https://www.xueyinonline.com/detail/262612907)]

@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tyang816.github.io/projects/tcm/
-  updated_at: '2026-11-28'
+  updated_at: '2026-11-29'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -25666,3 +25666,843 @@ items:
     Thinking: 'https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1'
   status: published
   verified_at: '2026-11-28'
+- id: news-202602-shaanxi-qinyao-mingfang
+  name: 陕西省药监局、科技厅、医保局、中医药管理局印发《关于开展首批陕西省医疗机构中药制剂“秦药名方”遴选工作的通知》（陕药监函〔2026〕74号）
+  type: news
+  year: 2026
+  date: '2026.02.28'
+  orgs:
+  - 陕西省药品监督管理局
+  - 陕西省科学技术厅
+  - 陕西省医疗保障局
+  - 陕西省中医药管理局
+  summary_zh: "陕西省药品监督管理局、陕西省科学技术厅、陕西省医疗保障局、陕西省中医药管理局联合印发《关于开展首批陕西省医疗机构中药制剂“秦药名方”遴选工作的通知》（陕药监函〔2026〕74号）。官方信息公开页写明：索引号116100007197081306/2026-00016，发布机构为省药品监督管理局，成文日期2026-02-28，效力状态为有效，页面刊登时间为2026-03-05 08:56，公开属性为主动公开。通知主送各设区市科学技术局、卫生健康委（中医药主管部门）、医疗保障局、市场监督管理局（药监分局）及有关医疗机构和单位，称四部门决定联合组织开展首批“秦药名方”遴选，以落实国办发〔2024〕53号、国办发〔2025〕11号等文件，依托陕西中医药资源优势，建立“秦药名方”品种库，推动经典名方、名老中医方向医疗机构制剂、医疗机构制剂向中药创新药递级转化。工作目标是通过综合评价和遴选，打造一批疗效确切、安全性好、具有陕西特色的医疗机构中药制剂品牌；首批遴选数量计划为5个，并在此基础上建立“秦药名方”培育品种库、实施动态管理。遴选由四部门协同负责，设立遴选工作组，办公室设在省药监局药品注册管理处；主要从中医临床评价、临床使用背景、安全性和有效性评价、质量及药学研究概况、新药成果转化可行性等角度进行评价；医疗机构按附件《申报指南》《遴选标准》自行报名，报名截止日期为2026年3月31日。政策支持包括：支持入选制剂在省内医联体内或医疗机构间调剂使用，并鼓励向省外和境外调剂使用，提供调剂申报“一网通办”全程指导和快速审批；对有新药转化意向的品种实行“主动对接、一品一策、全程跟踪、专班帮扶”，申请新药注册时纳入创新项目重点服务清单，建立检验检测和现场核查快速通道；建立入选制剂纳入医保支付范围的动态调整机制，对已纳入医保并经省级药品监管部门批准在调剂范围内使用的，由医疗保障部门指导相关医疗机构依规纳入医保支付；加大财政资金和科技计划支持，构建“名医—名方—名制剂—名药”转化路径；将符合条件的入选制剂按规定纳入长期处方管理范围；支持在粤港澳大湾区申请注册中药新药。通知还要求铜川市、安康市作为国家中医药传承创新发展试验区先试先行。本次打开了陕西省药监局第一方通知全文页（HTTPS 200，88809字节）及同页可下载的申报指南、遴选标准两个官方DOC附件（分别HTTPS 200，214943字节和62464字节）。申报指南明确：申报单位须为持有有效《医疗机构执业许可证》的省内医疗机构；申报制剂须为本机构依法注册或备案、批准文号或备案号在有效期内，并具备特色性、传承性和原创性；原则上每家医疗机构单次申报不得超过3个；近3年出现质量安全问题、处方含《中国药典》（2025年版）已取消收载药材、存在医保违规记录，或存在知识产权争议、权属不清及需保密项目的，不得申报。同站2026年11月27日另发《关于首批陕西省医疗机构中药制剂“秦药名方”遴选结果的公示》（HTTPS 200），称经申报、资料初评和专家组评审，拟确定清肝利瘿颗粒（北京中医药大学孙思邈医院）、清瘟护肺颗粒（陕西省中医医院）、芪地固肾胶囊（陕西中医药大学附属医院）、脑康灵胶囊（西安中医脑病医院）、化瘀消痹胶囊（西安市第五医院）等5个品种为首批“秦药名方”，另有柔木丹颗粒、醒脑解郁胶囊、补肾活血散结胶囊、葛芪平渴丸、湿热痹合剂、肠通合剂、痔瘘内消丸、三花膏、赣龙抗栓胶囊、痛灵止胶囊等10个品种入选培育品种库；公示期为5个工作日（11月27日至12月4日）。该公示是本通知实施后的结果公示，仍在异议期内，不另作条目。这是四部门联合印发的省级医疗机构中药制剂名方遴选专项通知，有文号、政策支持和官方附件，不是征求意见稿或会议通知。"
+  tags:
+  - policy
+  links:
+    通知全文: 'https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/t20260305_3617362.html'
+    申报指南: 'https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/P020260305327556527460.doc'
+    遴选标准: 'https://mpa.shaanxi.gov.cn/zfxxgk/fdzdgknr/wjtz/sjwj/202603/P020260305327556666231.doc'
+    首批遴选结果公示: 'https://mpa.shaanxi.gov.cn/jgxx/rcjgxx/202611/t20261127_3729082.html'
+    公示附件: 'https://mpa.shaanxi.gov.cn/jgxx/rcjgxx/202611/P020261127602500942473.pdf'
+  status: published
+  verified_at: '2026-11-29'
+- id: surv-yu2026-medcomm-ai-nano
+  name: 'Yu et al. 2026: Traditional Chinese Medicine Modernization in Diagnosis and Treatment: Utilizing Artificial Intelligence and Nanotechnology'
+  type: survey
+  year: 2026
+  date: '2026.02.03'
+  venue: MedComm
+  doi: 10.1002/mco2.70596
+  orgs:
+  - 'Department of Cardiology, Wuhan Asia Heart Hospital Affiliated to Wuhan University of Science and Technology'
+  - 'School of Medicine, Wuhan University of Science and Technology'
+  - 'College of Life Sciences and Health, Wuhan University of Science and Technology'
+  - 'Dongfang Hospital, Beijing University of Chinese Medicine'
+  summary_zh: "Yu Wenqi、Chen Mengzhen、Tan Xueqi、Wei Xi、Sun Fan、Yan Hua、Xu Xue 与 Shang Hongcai 在 MedComm 发表综述，讨论人工智能与纳米技术如何助力中医诊疗现代化。EuropePMC 官方全文 XML（PMC12868938，REST fullTextXML HTTP 200）将文章类型标为 Review，电子出版日期 2026-02-03，卷期为 7 卷 2 期，论文识别号 e70596，许可为 CC BY 4.0。摘要写明：中医诊断偏于主观、机制不够清晰、方剂复杂，使其在现代医学发展中相对滞后；该文首先综述基于机器学习与深度学习的辅助中医诊疗方法，使望闻问切的数据采集更标准、可量化，并支持更客观的辨证与诊断决策；其次全面回顾用于增强中医疗效的纳米技术，包括优化方剂与提高主动靶向；最后讨论人工智能、中医诊断与纳米技术的现有挑战、临床转化与展望。通讯作者为武汉科技大学的 Xu Xue 与北京中医药大学东方医院的 Shang Hongcai。NLM PubMed eutils XML（PMID 41648057，HTTP 200）同样将文献类型标为 Review，并与上述书目一致。Wiley 官方 DOI 页今夜仍为 Cloudflare 挑战页（HTTP 403）；pmc.ncbi.nlm.nih.gov 随后请求出现 reCAPTCHA，未能保存官方 PDF。"
+  tags:
+  - method
+  links:
+    PMC: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12868938/'
+    DOI: 'https://doi.org/10.1002/mco2.70596'
+  status: published
+  verified_at: '2026-11-29'
+- id: surv-zhong2026-oculomics
+  name: 'Zhong et al. 2026: Oculomics: advances and perspectives from traditional Chinese medicine to modern multimodal biomarkers'
+  type: survey
+  year: 2026
+  date: '2026.06.16'
+  venue: International Journal of Ophthalmology
+  doi: 10.18240/ijo.2026.07.22
+  orgs:
+  - 'Institute of TCM Diagnostics, Hunan University of Chinese Medicine'
+  - 'Academy of Chinese Medical Sciences, Hunan University of Chinese Medicine'
+  summary_zh: "Zhong Li-Qin、Zhang Jun-Yu、Liang Hao 与 Peng Qing-Hua 在 International Journal of Ophthalmology 发表综述，从中医目诊出发讨论眼组学（oculomics）与现代多模态生物标志物。期刊官方摘要页（https://www.ijo.cn/gjyken/article/abstract/20260722，经 DOI 解析后 HTTP 200）给出题名、四位作者、2026 年 7 期 1406–1415 页、DOI 10.18240/ijo.2026.07.22，以及完整摘要；页面标注 Received September 27, 2025，Online / citation_date June 16, 2026。摘要指出，眼组学研究眼部生物标志物与全身健康或疾病状态的关系，这一观念与中医目诊强调“目为全身之窗”高度契合；该领域已从传统影像扩展到生化组学（代谢组、蛋白组、转录组等）与电生理评估。作者提出从眼影像、生化检测和电生理评估整合眼部多模态生物标志物的研究框架，并认为将中医目诊与人工智能结合，有望因其非侵入、成本较低而成为更经济的诊断选择。通讯作者为湖南中医药大学中医诊断研究所的 Peng Qing-Hua 与中医药科学院的 Liang Hao。官方 PDF（10 页，HTTP 200，application/pdf）已保存。PubMed（PMID 42382959）将文献类型标为 Review，电子日期 2026-07-18，并补充四位作者单位均在湖南中医药大学。"
+  tags:
+  - method
+  links:
+    官方摘要: 'https://www.ijo.cn/gjyken/article/abstract/20260722'
+    官方PDF: 'https://www.ijo.cn/gjyken/article/pdf/20260722'
+    DOI: 'https://doi.org/10.18240/ijo.2026.07.22'
+  status: published
+  verified_at: '2026-11-29'
+- id: surv-wu2026-deqi-bioelectronics
+  name: 'Wu et al. 2026: Bridging physics and biology in acupuncture: flexible multimodal bioelectronics for decoding the deqi microenvironment'
+  type: survey
+  year: 2026
+  date: '2026.07.24'
+  venue: Frontiers in Bioengineering and Biotechnology
+  doi: 10.3389/fbioe.2026.1881508
+  orgs:
+  - 'Department of Rehabilitation Medicine, The Second Rehabilitation Hospital of Shanghai'
+  - 'College of Artificial Intelligence for Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine'
+  summary_zh: "Wu Zhanhao、Hu Yinhu、Song Lei、Jin Juan、Zhu Chan、Chen Yalan、Zhang Yiyang、Zhuang Jie 与 Xu Gang 在 Frontiers in Bioengineering and Biotechnology 发表综述，讨论用柔性多模态生物电子学解码针刺得气微环境。官方全文页（HTTP 200）与开放获取 PDF（21 页，HTTP 200，application/pdf）将文章类型标为 Review，在线日期 2026-07-08，发表日期 2026-07-24，卷号 14，论文识别号 1881508，许可为 CC BY 4.0。摘要指出，针灸临床标准化仍受经验性触觉反馈和主观得气感觉限制；文中将得气微环境定义为针周局部、随时间变化、机械变形、微血管灌注、生化介质释放与电生理活动相互耦合且可测量的组织域。综述追踪从刚性传感向柔性多模态生物电子学的演进，介绍亚微米电纺纳米网、液态金属与低维碳网络等用于在不干扰触觉的前提下解析行针力学，并支持对组织生物力学、局部血流动力学、生化代谢和电生理信号的实时原位映射。作者还讨论力–免疫轴与迷走–肾上腺环路等机械转导路径，以及用图神经网络、多模态 Transformer 等整合高维数据、审慎构建可计算得气指数，并展望可扩展制造、长期界面稳定、闭环控制、智能机器人和针灸数字孪生。通讯邮箱指向上海中医药大学人工智能学院的 Xu Gang 与上海市第二康复医院的 Zhuang Jie。"
+  tags:
+  - method
+  links:
+    官方全文: 'https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/full'
+    官方PDF: 'https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/pdf'
+    DOI: 'https://doi.org/10.3389/fbioe.2026.1881508'
+  status: published
+  verified_at: '2026-11-29'
+- id: surv-cai2026-sepsis-ai
+  name: 'Cai et al. 2026: Artificial intelligence-enabled cross-scale integration of traditional Chinese medicine and biomedicine for sepsis: from mechanisms to delivery'
+  type: survey
+  year: 2026
+  date: '2026.09.08'
+  venue: Frontiers in Pharmacology
+  doi: 10.3389/fphar.2026.1879407
+  orgs:
+  - Guangxi University of Chinese Medicine
+  - 'Clinical Research Center, The Second Affiliated Hospital of Guangxi Medical University'
+  summary_zh: "Cai Ying-ying、Luo Yi 与 Yang Jie 在 Frontiers in Pharmacology 发表综述，讨论人工智能如何推动中医药与生物医学在脓毒症研究中的跨尺度整合，涵盖机制解析到给药递送。官方全文页（HTTP 200）与开放获取 PDF（13 页，HTTP 200，application/pdf）将文章类型标为 Review，在线日期 2026-08-17，发表日期 2026-09-08，卷号 17，论文识别号 1879407，许可为 CC BY 4.0。摘要指出，脓毒症异质性高、跨尺度病理扰动显著，核心治疗靶点不清、给药效率不足；人工智能可整合高维数据并生成假说。该文综述人工智能驱动的多组学机制解析、纳米递送系统优化化学药与植物药体内行为，以及人工智能辅助纳米载体设计。机制层面，人工智能结合多组学与图神经网络，为精细分子分型及 S100A8/A9、TREM-1 等候选靶点提供计算线索；递送层面，纳米载体有助于克服化学药脱靶毒性与植物药生物利用度不足，病灶酸化、高活性氧、高基质金属蛋白酶表达和 EPR 效应为刺激响应递送提供生物学基础。作者还提出“靶点识别–药物匹配–载体设计–亚型适配”的概念性决策框架。Cai 与 Luo 单位为广西中医药大学，Yang 单位为广西医科大学第二附属医院临床研究中心。"
+  tags:
+  - method
+  links:
+    官方全文: 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1879407/full'
+    官方PDF: 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1879407/pdf'
+    DOI: 'https://doi.org/10.3389/fphar.2026.1879407'
+  status: published
+  verified_at: '2026-11-29'
+- id: surv-han2026-genai-humanism
+  name: 'Han et al. 2026: Calibrating trust in generative artificial intelligence for clinical communication through Chinese medical humanism'
+  type: survey
+  year: 2026
+  date: '2026.11.04'
+  venue: Frontiers in Public Health
+  doi: 10.3389/fpubh.2026.2018714
+  orgs:
+  - Henan University of Chinese Medicine
+  - Southwest University
+  - Henan University of Chinese Medicine / Henan Provincial Hospital of TCM
+  summary_zh: "Han Jiarui、Chen Sifan、Li Mengyu、Shi Jintao、Pang Xinxin 与 Peng Zining 在 Frontiers in Public Health 发表迷你综述，讨论如何借助中国医学人文思想校准生成式人工智能在临床沟通中的信任。官方全文页（HTTP 200）与开放获取 PDF（7 页，HTTP 200，application/pdf）将文章类型标为 Mini Review，在线日期 2026-10-23，发表日期 2026-11-04，卷号 14，论文识别号 2018714，许可为 CC BY 4.0。关键词包括 calibrated trust、Generative artificial intelligence、Traditional Chinese Medicine 等。摘要指出，生成式人工智能已进入患者消息、健康教育和对话式决策支持，但其安抚性语言可能与不准确建议、责任不清和文化不适切的解释并存。该文将信任与感知共情研究、中医沟通研究、医学教育证据与规范性学说加以整合，区分感知共情与关系责任、技术表现与已证实的患者获益；认为仁、诚、整体关照和情境判断等中国医学理念有助于理解专业责任，但其纳入人工智能是否能恢复信任或改善健康结局尚未得到证实。作者提出双重核验思路：认识轨道检查证据、不确定性与安全，关系轨道检查患者理解、文化意义、偏好及获得人工医疗的途径，二者汇合以支持可问责沟通，未解决问题则触发人工复核。评价应优先关注适当依赖、错误识别、患者能动性和公平可及，而不是最大化信任评分。作者单位包括河南中医药大学、西南大学，以及河南中医药大学河南省中医院。"
+  tags:
+  - method
+  links:
+    官方全文: 'https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2018714/full'
+    官方PDF: 'https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2018714/pdf'
+    DOI: 'https://doi.org/10.3389/fpubh.2026.2018714'
+  status: published
+  verified_at: '2026-11-29'
+- id: zhangjy2026-cdtd-agent
+  name: 'Zhang et al. 2026: CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study'
+  type: resource
+  year: 2026
+  date: '2026.09.16'
+  venue: Frontiers in Digital Health
+  doi: 10.3389/fdgth.2026.1923975
+  orgs:
+  - 'Center of Integrated Chinese and Western Medicine, The First Affiliated Hospital of Xiamen University'
+  - 'Xiamen ITG Health Technology Co., Ltd.'
+  - 'Department of Artificial Intelligence, School of Electrical Engineering and Automation, Xiamen University of Technology'
+  summary_zh: "Zhang Jieyi、Wu Luqing、Wu Jielong、Han Xiaoming、Lin Lijin、Zhao Nengjiang、Zhang Zhihai、Cai Miaona、Chen Meiqi、Yang Shuyu 与 Li Bo 在 Frontiers in Digital Health 发表原创研究，报告面向中西医结合糖尿病管理的检索增强多智能体框架 CDTD-Agent，并进行单病例专家评分预试验。官方全文页（HTTP 200）与开放获取 PDF（15 页，HTTP 200，application/pdf）将文章类型标为 Original Research，在线日期 2026-08-21，发表日期 2026-09-16，卷号 8，论文识别号 1923975，许可为 CC BY 4.0。关键词包括 large language models、traditional Chinese medicine、retrieval-augmented generation 与 multi-agent system。作者构建了包含 12 本医学教材、8 部临床指南和 183 例经专家审阅糖尿病病例的领域知识库，并采用 Extract-Retrieve-Reason 工作流。在盲态单病例预试验中，30 名高级专家从八个维度评分 CDTD-Agent、GPT-4o、DeepSeek-V3.2-Exp、Doubao 与两名主治医师的匿名建议。经多重比较校正后，CDTD-Agent 在安全性、检查适宜性、西医治疗适宜性、中医治疗适宜性和证据依从性五个维度显著高于三款通用大模型；西医治疗适宜性差异最大（CDTD-Agent 4.07±0.94，通用模型 1.37–1.60）。事后消融显示，完整框架在八个维度中的七个优于仅骨干模型（Qwen3-235B-A22B）条件。作者明确指出，结果具有情景特异性，不能建立可推广的临床性能，也未分离各组件效应，部署前仍需多病例、重复生成、析因消融、外部和前瞻性验证。第一作者单位为厦门大学附属第一医院中西医结合中心。"
+  tags:
+  - method
+  links:
+    官方全文: 'https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/full'
+    官方PDF: 'https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/pdf'
+    DOI: 'https://doi.org/10.3389/fdgth.2026.1923975'
+  status: published
+  verified_at: '2026-11-29'
+- id: gou2026-tongue-seg-mobile
+  name: 'Gou et al. 2026: Research and Application of Tongue Image Segmentation Method Based on Lightweight Deep Learning'
+  type: resource
+  year: 2026
+  date: '2026.10.15'
+  venue: Bioengineering
+  doi: 10.3390/bioengineering13101201
+  orgs:
+  - 'School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine'
+  - 'Auckland Bioengineering Institute, The University of Auckland'
+  - 'Medical Imaging Research Center, Faculty of Medical and Health Sciences, The University of Auckland'
+  summary_zh: "Gou Yulin、Zhang Ziyang、Song Haibei 与 Wang Alan 在 MDPI Bioengineering 发表原创研究，比较轻量深度学习模型用于移动端舌象分割。EuropePMC 官方全文 XML（PMC13701977，REST fullTextXML HTTP 200）将文章类型标为 Article，电子出版日期 2026-10-15，13 卷 10 期，论文识别号 1201，许可为 CC BY 4.0。摘要写明：智能舌诊需要在资源受限移动设备上实现高精度分割；所评深度学习模型均优于传统方法，平均交并比约提升 9%，推理速度加快两个数量级以上。UNet++ 测试集 mIoU 为 0.9543、Dice 为 0.9764，配对自助法显示其显著优于 BiSeNet、PP-LiteSeg 和 HRNet；BiSeNet 推理最快（310.03 FPS），mPA 最高（0.9766）。PP-LiteSeg 在三款安卓设备上的推理时延为 233–262 毫秒、吞吐量为 3.2–3.4 FPS。作者认为这些结果为移动舌诊的模型选择提供了证据框架。前三位作者单位为成都中医药大学智能医学院，通讯合作者 Wang Alan 单位为奥克兰大学生物工程研究所等。NLM PubMed eutils XML（PMID 42939056，HTTP 200）与上述书目一致。MDPI 官方页今夜仍为 HTTP 403；pmc.ncbi.nlm.nih.gov 随后请求出现 reCAPTCHA，未能保存官方 PDF。"
+  tags:
+  - method
+  links:
+    PMC: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13701977/'
+    DOI: 'https://doi.org/10.3390/bioengineering13101201'
+  status: published
+  verified_at: '2026-11-29'
+- id: li2026-imeta-tcm-es
+  name: 'Li et al. 2026: Artificial intelligence models Traditional Chinese Medicine principles to integrate with biomedicine'
+  type: resource
+  year: 2026
+  date: '2026.10.20'
+  venue: iMeta
+  doi: 10.1002/imt2.70185
+  orgs:
+  - 'Department of Physics, Hong Kong Baptist University'
+  - 'School of Chinese Medicine, Hong Kong Baptist University'
+  - 'Vincent V.C. Woo Chinese Medicine Clinical Research Institute, Hong Kong Baptist University'
+  - 'Centre for Chinese Herbal Medicine Drug Development, Hong Kong Baptist University'
+  - 'School of Biological Sciences, Nanyang Technological University'
+  - The Chinese Medicine Hospital of Hong Kong
+  - 'Center for Interdisciplinary Studies and School of Science, Westlake University'
+  - 'State Key Laboratory for the Modernization of Classical and Famous Prescriptions of Chinese Medicine, Jiangxi University of Chinese Medicine'
+  - 'Institute of Systems Medicine and Health Sciences, Hong Kong Baptist University'
+  - 'Institute of Computational and Theoretical Studies, Hong Kong Baptist University'
+  summary_zh: "Li Haoran、Cheng Xingye、Huang Ziyang、Luo Jingyuan、Xu Qianqian、Zhao Qiguang、Guo Tianchen、Zhang Yumeng、Zhong Linda L. D.、Bian Zhaoxiang、Tang Leihan、Lyu Aiping 与 Tian Liang 在 iMeta 发表通信/快报，报告用人工智能按中医“压缩–展开”逻辑学习中医嵌入空间（TCM-ES），并与生物医学实体对接。NCBI PMC 官方全文页（PMC13683242，HTTP 200，约 185 KB，含完整题名、作者、单位与正文）标注 citation_publication_date 为 2026 Oct 20，Received 2026 Aug 26，Accepted 2026 Oct 6，DOI 10.1002/imt2.70185，许可为 CC BY 4.0。PubMed eutils XML（PMID 42908738，HTTP 200）将文献类型标为 Letter，摘要写明：作者使用 26,339 条符合建模条件的中医方剂记录训练自编码器，量化症状–证候–方剂映射；学得的 TCM-ES 与训练中未使用的传统中医原理相一致；生物医学实体被事后映射到该固定空间，以支持方剂预测、回顾性临床分析和探索性治疗优先级排序。通讯作者为西湖大学的 Tang Leihan、香港浸会大学的 Lyu Aiping 与 Tian Liang。EuropePMC 全文 XML 同样可打开。Wiley 官方 DOI 页今夜仍为 Cloudflare 挑战页；PMC PDF 端点随后出现 reCAPTCHA，未能保存官方 PDF。"
+  tags:
+  - method
+  links:
+    PMC: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13683242/'
+    DOI: 'https://doi.org/10.1002/imt2.70185'
+  status: published
+  verified_at: '2026-11-29'
+- id: zhouln2026-masld-tongue-pulse
+  name: 'Zhou et al. 2026: Machine learning-based prediction model of MASLD severity combined with tongue pulse objectification data'
+  type: resource
+  year: 2026
+  date: '2026.11.04'
+  venue: Frontiers in Digital Health
+  doi: 10.3389/fdgth.2026.1754706
+  orgs:
+  - 'Longhua Hospital, Shanghai University of Traditional Chinese Medicine'
+  - Fudan University
+  - Shanghai University of Traditional Chinese Medicine
+  summary_zh: "周丽娜（页面显示为丽娜 周 / citation_author“周, 丽娜”）、Chen Xiaoyun、Li Huiying、Zhao Xu 与 Teng Qing 在 Frontiers in Digital Health 发表原创研究，结合舌象、脉象客观化数据建立代谢相关脂肪性肝病（MASLD）严重程度的机器学习预测模型。官方摘要页（/abstract，HTTP 200，约 279 KB，含完整题名、作者、单位、摘要与书目元数据）将文章类型标为 Original Research，在线日期 2026-11-04，卷号 8，DOI 10.3389/fdgth.2026.1754706。作者在中国前瞻性纳入 319 例 MASLD 患者，分为轻中度与重度，训练集 223 例、测试集 96 例。单因素分析显示三组舌象参数（舌苔明度、全舌明度、苔厚）和两组脉象参数（紧脉、缓脉）在两组间有显著差异。整合定量舌脉特征与临床、血清学指标的多模态 GBDT 总体表现优于逻辑回归和SVM；虽与仅用临床指标的 GBDT 的 AUC 接近（0.977 vs 0.972，DeLong P=0.703），但多模态模型的马修斯相关系数最高（0.83），并显著改善风险再分类（NRI=1.481，P<0.001）和综合判别（IDI=0.123，P=0.004）。最优多模态 GBDT 的 AUC 为 0.972（95% CI 0.933–1.000），准确率 93%，灵敏度 92%，特异度 93%。作者认为舌脉数据可作为低成本、无创的补充工具，尤其适用于实验室条件有限的场景，并强调需在更大规模多中心队列中外部验证。通讯作者为周丽娜，单位为上海中医药大学附属龙华医院。官方 /full 会落到摘要页，官方 /pdf 今夜返回 HTTP 422，故未能取得开放 PDF。"
+  tags:
+  - method
+  links:
+    官方摘要: 'https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1754706/abstract'
+    DOI: 'https://doi.org/10.3389/fdgth.2026.1754706'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-ahtcm-shennong
+  name: 安徽中医药大学《神农本草经导读》国家高等教育智慧教育平台课程（王德群等）
+  type: resource
+  year: 2026
+  date: '2026.07.21'
+  orgs:
+  - 安徽中医药大学
+  summary_zh: "安徽中医药大学王德群、庆兆、王星星主讲的《神农本草经导读》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。官方课程页给出的简介是掌握本草命名内涵，学会句读，并覆盖三品、大病之主与主功能等内容。页面列出的大纲包括绪论、《神农本草经》序录选读、读懂《神农本草经》第一关（句读关）、神农选药智慧、本草正名，以及上品、中品、下品药物选讲（如茯苓、柴胡、桂枝、龙骨、葛根、芍药、半夏、生姜、乌头、当归等），还有《神农本草经》传承与学术交流研讨。本次打开了国家高等教育智慧教育平台一手课程页，页面向选课人数记为1000+，已开12期；当前学期于2026年7月21日开课，至2027年1月20日结束，状态为开课中，课程周期27周，页面更新日期为2026年11月28日。同课程智慧树课程主页（courseHome/1000000565）亦打开，可见课程运行中、有“去学习”入口，但脚本字段为schoolCourse=true、isRestricteDopening=true；本条以国家平台公开课页为收录依据，不以智慧树校内课限制字段单独否决。页面未见可核验的首开年份，年份暂记为2026。这是高校围绕《神农本草经》的正规经典导读课，与已收录的该校《中药学》《医古文》《走近黄帝内经》不是同一门课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.chinaooc.com.cn/course/671c1c8716d8a05eedd0737a'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-sdutcm-gaofang
+  name: 山东中医药大学《中医膏方学》中国大学MOOC课程（范磊等）
+  type: resource
+  year: 2018
+  date: '2026.09.06'
+  orgs:
+  - 山东中医药大学
+  summary_zh: "山东中医药大学范磊、滕佳林、郭瑞华、宋咏梅、张文玉主讲的《中医膏方学》公开课，在中国大学MOOC开出，并由国家高等教育智慧教育平台收录。官方课程页写明膏方是中医常用八种剂型（丸、散、膏、丹、汤、酒、露、锭）之一，有其特殊的制备工艺和处方原则；课程通过传统制剂工艺、现场制作和处方过程的教学视频，介绍挂旗、滴水成珠、返砂等术语，以及饮片选择、细料加工、药物用量、煎煮方法等成膏关键，并讲解开路方、禁忌、服用注意事项、不适反应处理，以及专病专题中的处方思路与组方配伍。页面列出的大纲包括膏方发展源流（先秦两汉至近现代）、膏方概述（概念、种类、作用与优点）、处方原则、使用方法与禁忌、组成要素（饮片、细料、胶类与辅料、矫味品）、素膏与荤膏制备，以及内科、外科、儿科调养案例和龙砂膏方方略。本次同时打开了中国大学MOOC和国家平台一手课程页。中国大学MOOC的termInfoList自2018年12月30日至2019年3月29日的首期起，共16期，最晚一期为2026年9月6日至2027年1月30日，与国家平台当前学期一致，状态为开课中，课程周期21周；国家平台页面向选课人数记为2万+，页面更新日期为2026年11月28日。首开年份据MOOC学期表记为2018。这是高校正规的膏方专科课程，目录中尚无同名课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.icourse163.org/course/SDUTCM-1002857002'
+    智慧高教: 'https://www.chinaooc.com.cn/course/67afc774225d72705e22c3ac'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-sdutcm-experimental-acu
+  name: 山东中医药大学《实验针灸学》中国大学MOOC课程（张晶）
+  type: resource
+  year: 2018
+  date: '2026.09.15'
+  orgs:
+  - 山东中医药大学
+  summary_zh: "山东中医药大学张晶主讲的《实验针灸学》公开课，在中国大学MOOC开出，并由国家高等教育智慧教育平台收录。官方课程页写明本课主要讲授针灸学一系列科学问题的研究现状、研究成果和针灸科学机理，解读如何使针灸治疗取得较理想的疗效，说明针灸为什么能治病。页面列出的大纲包括绪论（导学、基本研究方法、与传统针灸学的关系），针灸作用理论的科学基础（经脉穴位的现象、探测、结构与功能），针灸作用效应的科学基础（针法、灸法），以及针灸作用效应的基本规律（基本特点、时效规律，以及机能状态、穴位因素、电针刺激参数和时间因素对效应的影响）。本次同时打开了中国大学MOOC和国家平台一手课程页。中国大学MOOC的termInfoList自2018年12月30日至2019年4月25日的首期起，共17期，最晚一期为2026年9月15日至2026年12月31日，与国家平台当前学期一致，状态为开课中，课程周期16周；国家平台页面向选课人数记为2万+，页面更新日期为2026年11月28日。首开年份据MOOC学期表记为2018。这是高校针灸专业基础课，与该校已收录的《中医基础理论》，以及此前已结束、未收的《齐鲁针灸》不是同一门课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.icourse163.org/course/SDUTCM-1002860002'
+    智慧高教: 'https://www.chinaooc.com.cn/course/66d8e5f4711dc30c34a6ee2c'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-ynutcm-jinkui
+  name: 云南中医药大学《打开金匮门，走进仲景方》国家高等教育智慧教育平台课程（盖沂超等）
+  type: resource
+  year: 2020
+  date: '2026.09.01'
+  orgs:
+  - 云南中医药大学
+  summary_zh: "云南中医药大学盖沂超、王寅、孙艳红、李宁、李兴龙、向阳、李兆福、王慧峰主讲的《打开金匮门，走进仲景方》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明《金匮要略》是现存最早诊治杂病的专书，后世誉称“方书之祖”，为中医类专业主干课程；本课围绕原文解析病、证、方药的内在联系，覆盖绪论、脏腑经络先后病、湿病、百合病、中风病、历节病、血痹病、虚劳病、肺痿病、胸痹病、五脏风寒病、痰饮病、水气病、黄疸病、吐衄下血病、肠痈，以及妇人妊娠病、产后病和杂病等篇章，目标是掌握书中21个病种、70首经方及相关杂病诊疗模式，培养辨证论治思维。适宜中医学、中西医临床医学、针灸推拿学、傣医学、康复治疗学等学习者。本次打开了国家平台和学银在线一手课程页：学银在线当前学期页标明进行中、第14次开课，起止日期为2026年9月1日至2027年2月11日，主讲教师为盖沂超（副教授）；国家平台当前学期与之相符，状态为开课中，课程周期24周，页面向选课人数记为2万+，页面更新日期为2026年11月26日。另打开了学银在线更早学期页 https://www.xueyinonline.com/detail/214299176（HTTP 200），标注为第2次开课、已结束，日期为2020年9月1日至2021年1月15日，主讲教师为王寅（教授）。故年份记为2020（以已打开的最早学期为准；第1次开课的精确日期页面未给出）。这是高校《金匮要略》正规经典课，与已收录的河南中医药大学《金匮要略》（王勇）不是同一学校、同一主讲教师的课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.chinaooc.com.cn/course/66ce53b1711dc30c3476e5cb'
+    学银在线: 'https://www.xueyinonline.com/detail/265689102'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-sxtcm-herb-chemistry
+  name: 陕西中医药大学《中药化学》国家高等教育智慧教育平台课程（张化为等）
+  type: resource
+  year: 2026
+  date: '2026.07.21'
+  orgs:
+  - 陕西中医药大学
+  summary_zh: "陕西中医药大学张化为、宋小妹、王薇、邓翀、姜祎、黄文丽、张东东、李玉泽主讲的《中药化学》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。官方课程页写明中药化学是以中医药基本理论和临床用药经验为指导，运用化学原理、方法及现代科学技术研究中药化学成分的学科，是中药学及相关专业实践性很强的专业课和专业基础课，主要研究内容包括中药化学成分的结构类型、理化性质、提取分离、检识和结构测定；课程采用知识单元模式，强调中药化学知识与中医药思维结合，训练运用中药化学知识解决科研和生产实际问题的能力。页面列出的大纲包括绪论，提取和分离方法，糖和苷，苯丙素（香豆素、木脂素），醌类等章节。本次打开了国家高等教育智慧教育平台一手课程页，页面向选课人数记为1000+，已开14期；当前学期于2026年7月21日开课，至2027年1月20日结束，状态为开课中，课程周期27周，页面更新日期为2026年11月27日。页面未见可核验的首开年份，年份暂记为2026。这是高校正规专业基础课，与已收录的天津中医药大学、南京中医药大学《中药化学》不是同一学校、同一主讲教师的课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.chinaooc.com.cn/course/671c1c2216d8a05eedd070f5'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-sxtcm-shiliao
+  name: 陕西中医药大学《中医食疗学》国家高等教育智慧教育平台课程（辛宝等）
+  type: resource
+  year: 2026
+  date: '2026.07.21'
+  orgs:
+  - 陕西中医药大学
+  summary_zh: "陕西中医药大学辛宝、任晓梅、钱文文、滕春凤主讲的《中医食疗学》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录，页面标注为国家级课程。官方课程页的大纲系统讲授食论、识食、辨食、食忌等单元，内容包括中医食疗学的概念与特点，张仲景、孙思邈的食疗思想，五谷、五菜、五果、五畜，食物五味与四时食疗，药食之别与阴阳、发物、配伍，以及饥饱、偏嗜、饮食禁忌、妇幼及患病服药期间的宜忌等。本次打开了国家高等教育智慧教育平台一手课程页，页面向选课人数记为30万+，已开21期；当前学期于2026年7月21日开课，至2027年1月20日结束，状态为开课中，课程周期27周，页面更新日期为2026年11月28日。同课程智慧树课程主页（courseHome/1000006284）亦打开，可见课程运行中、有“去学习”入口，但脚本字段为schoolCourse=true、isRestricteDopening=true；本条以国家平台公开课页为收录依据。页面未见可核验的首开年份，年份暂记为2026。这是高校中医学类正规课程，与已收录的江西中医药大学《营养与食疗学》、贵州中医药大学《中医食疗与肿瘤康复》不是同一学校、同一主讲教师的课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.chinaooc.com.cn/course/671acb4716d8a05eedca1fe0'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-sdutcm-medical-history
+  name: 山东中医药大学《漫漫医海话医史》国家高等教育智慧教育平台课程（张蕾等）
+  type: resource
+  year: 2018
+  date: '2026.09.22'
+  orgs:
+  - 山东中医药大学
+  summary_zh: "山东中医药大学张蕾、刘更生、宋咏梅、刘旭花主讲的《漫漫医海话医史》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明本课探讨中医学的发生、理论体系形成与发展过程，认识著名医家的历史贡献、重要典籍的价值影响和意义深远的医史事件，并将中医学的重要观点、基本知识和诊治疾病的一般原则贯彻其中；另设“鉴往讲堂”，邀请中医药学者、专家及教学名师作医史讲座。页面列出的大纲包括为什么要学习医学史，医药的起源（原始社会卫生保健、医药知识起源、砭石、医巫同源），早期医药卫生知识和实践（甲骨、夏商周药物知识与理论萌芽），中医学术体系的建立（《黄帝内经》《难经》《神农本草经》《伤寒杂病论》，以及马王堆等汉墓资料、扁鹊、仓公诊籍），医学各科的充分发展等。学银在线当前学期页标明进行中、第21期，起止日期为2026年9月22日至2027年3月21日，主讲教师为张蕾（副教授），学时46；国家平台当前学期与之相符，状态为开课中，课程周期26周，页面向选课人数记为3万+，页面更新日期为2026年11月27日。另打开中国大学MOOC同校同名同主讲教师课程页 https://www.icourse163.org/course/SDUTCM-1002853007（HTTP 200），termInfoList首期为2018年10月10日至2019年1月30日，最晚一期仅至2020年11月4日至2021年1月10日，已结束，故当前学期以学银在线/国家平台为准，首开年份据MOOC学期表记为2018。这是高校中医医史正规课程，与已收录的上海中医药大学《中国医学史》不是同一学校、同一主讲教师的课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.chinaooc.com.cn/course/65fb6685bb5c5a8025c2f683'
+    学银在线: 'https://www.xueyinonline.com/detail/267358356'
+  status: published
+  verified_at: '2026-11-29'
+- id: course-sdutcm-medicinal-plants
+  name: 山东中医药大学《看花识草辨药材》国家高等教育智慧教育平台课程（郭庆梅等）
+  type: resource
+  year: 2018
+  date: '2026.09.08'
+  orgs:
+  - 山东中医药大学
+  summary_zh: "山东中医药大学郭庆梅、孙稚颖、高德民、包华音、宋艳梅主讲的《看花识草辨药材》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明我国中药资源经三次普查有12807种，其中植物药约占87%；课程系统讲授药用植物学相关知识，通过图片和视频介绍药用植物各器官尤其花、果实的形态，以及药用植物的分类与特征，以认识常见药用植物、辨识常用药材，并强调这对保证药材来源准确、辨识真伪的意义。页面列出的大纲包括绪论，药用植物的器官形态（根、茎、叶的形态与变态，花的形态与类型、花程式、花序，果实与种子，器官与药材的关系），以及常用药用植物分类与药材（鉴定方法，菌类，被子植物概述，以及桑科、蓼科、毛茛科、木兰科、罂粟科、十字花科、蔷薇科、豆科、芸香科、大戟科、五加科、伞形科、木犀科、萝藦科、唇形科、忍冬科、葫芦科、桔梗科、菊科、禾本科、天南星科、百合科、兰科等主要药用植物及药材，并有校园常见药用植物）。学银在线当前学期页标明进行中，起止日期为2026年9月8日至2027年2月28日；并列出首期为2018年3月7日至2018年7月27日。国家平台当前学期与之相符，状态为开课中，课程周期25周，页面向选课人数记为5000+，已开18期，页面更新日期为2026年11月28日。首开年份据学银在线学期表记为2018。这是高校药用植物学路径的正规本科课程，与已收录的北京、河南中医药大学《中药鉴定学》不是同一学校、同一主讲教师的课程。"
+  tags:
+  - course
+  links:
+    课程: 'https://www.chinaooc.com.cn/course/67b9022a225d72705e4f3d87'
+    学银在线: 'https://www.xueyinonline.com/detail/266657421'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-xie-yiqiang
+  name: 谢毅强
+  type: person
+  year: 2026
+  date: '2025.01.08'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：谢毅强，中共党员，二级教授、博士生导师。长期从事中医药防治内分泌及代谢疾病的临床、科研与教学工作。页面写明，获海南省科技进步一等奖、三等奖各1项，海南省自然科学二等奖1项，中国民族医药协会科技进步一等奖1项，中国民族医药学会科技进步三等奖2项等。先后主持国家自然科学基金5项（含面上项目3项）、海南省课题3项（含重点项目1项），在研经费超300万元，发表论文100余篇，其中SCI收录30余篇；授权及申请发明专利20余项，参编专著（含主编/副主编）20余部。现任教育部高等学校中西医结合类专业教学指导委员会委员、国家自然科学基金评审专家、世界中医药学会联合会内分泌专业委员会副会长、中国中西医结合学会养生学专业委员会副主委、中国民族医药协会黎医药分会会长、海南省中医药学会络病专业委员会主任委员等职务。页面日期为2025-01-08。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.muhn.edu.cn/zyxy/info/1412/8425.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-zhu-ye
+  name: 朱叶
+  type: person
+  year: 2026
+  date: '2026.05.07'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：朱叶，教授，主任医师，博士生导师，全国中医临床优秀人才，全国老中医药专家学术经验继承人。国家中医药管理局高水平中医药重点学科中医肝胆病学学科带头人，海南省南海创新人才。研究领域及方向为中医防治肝胆病、糖尿病及其并发症、黎族医药。主持国家自然科学基金3项、省厅级课题4项，发表论文40余篇，主编2部著作，发明专利5项；获海南省自然科学奖二等奖、海南省教学成果二等奖各1项。兼任海南省中医药学会综合医院中医药工作委员会主任委员、海南省中西医结合学会肝病专业委员会主任委员、华东南肝病联盟副理事长等。页面日期为2026-05-07。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/11545.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-gu-yong
+  name: 顾勇
+  type: person
+  year: 2026
+  date: '2026.05.07'
+  orgs:
+  - 海南医科大学中医学院
+  - 海南省中医院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：顾勇，中共党员，研究员、博士生导师、硕士生导师，海南省中医院临床研究中心主任，科研管理办公室主任，脑病科二区副主任。海南省首批“千人专项”，海南省领军（C类）人才。研究领域及方向为天然产物药理学及心脑血管疾病的发病机制。主持国家自然科学基金4项，省重大科技计划（子课题）和重点研发项目等省级项目6项。以第一作者及通讯作者身份（含共同）发表SCI论文29篇，在Science Translational Medicine等中科院一区杂志发表4篇。页面日期为2026-05-07。博士生导师栏目亦有其条目。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/11595.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-sun-zhao
+  name: 孙曌
+  type: person
+  year: 2026
+  date: '2026.05.07'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：孙曌，九三学社社员，教授，访美学者，博士生导师，海南省高层次人才。研究领域及方向为针刺治疗失眠的神经生物学机制。主持3项国家自然科学基金地区项目、2项省自然科学基金，在CNS等国际期刊发表SCI论文多篇；副主编国家级教材多部；获国家新型专利1项。兼任中国针灸学会三才针法专业委员会副主任委员，教育部高等学校中医学类专业核心课程联盟理事，中国针灸学会神志病专业委员会常务委员、耳穴诊治专业委员会常务委员，海南省针灸学会常务理事，海南省针灸学会埋线美容抗衰专委会主委。页面日期为2026-05-07。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.muhn.edu.cn/zyxy/info/1412/11535.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-tang-songqi
+  name: 唐宋琪
+  type: person
+  year: 2026
+  date: '2026.05.09'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：唐宋琪，教授、博士生导师，海南省拔尖人才。研究领域及方向为中西医结合临床基础研究方法学的构建与评价。先后主持国家自然科学基金项目3项、部省级课题2项，在STTT、Trends Endocrinol Metab等国际期刊发表SCI论文30余篇，总被引1,173次。现任中华中医药学会外治分会常务理事、中国抗癌协会中西医结合癌前病变分会常务委员。页面日期为2026-05-09。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.muhn.edu.cn/zyxy/info/1412/11585.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-xu-qiuling
+  name: 徐秋玲
+  type: person
+  year: 2026
+  date: '2026.05.07'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：徐秋玲，教授，博士生导师，全国第五批中医临床优秀人才，教育部国家公派访问学者，海南省拔尖人才。研究领域及方向为针刺镇痛机理研究。主持国家自然科学基金课题2项、省自然科学基金课题1项，在国际期刊发表SCI论文7篇，获国家发明专利2项，获中国针灸学会科技进步二等奖（第五名）2项，并任中国针灸学会经络分会常务委员、海南省侨联特聘专家。页面日期为2026-05-07。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/11555.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-shen-wei
+  name: 沈巍
+  type: person
+  year: 2026
+  date: '2026.05.18'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：沈巍，针灸推拿学博士，教授，硕士研究生导师，海南省南海创新人才，美国哈佛医学院麻省总院访问学者。中国中医药信息学会睡眠分会常务理事、中国民族医药学会甲状腺病分会常务理事。主讲《针灸学》《刺法灸法学》《实验针灸学》《分子生物学》等课程，2025年获“华佗杯”全国针灸推拿技能大赛优秀指导教师，担任副主编或编委参编《针灸学》《刺法灸法学》《实验针灸学》等多部国家级规划教材，并参与推动“刺法灸法虚拟仿真软件”开发。长期致力于针刺治疗脑病的神经生物机制研究，以第一或通讯作者在CNS Neurosci. Ther、NeuroImage-Clinical等期刊发表十余篇论文，发明专利2项，主持国家自然科学基金项目及海南省自然科学基金等多项课题。2024年被评为海南医科大学优秀研究生导师团队负责人。页面日期为2026-05-18。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/11655.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-liu-tao-muhn
+  name: 刘涛
+  type: person
+  year: 2026
+  date: '2022.08.29'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：刘涛，教授，硕士生导师，中医内科学教研室主任。中国中医科学院、厦门第一医院中西医结合临床专业博士后，北京中医药大学中西医结合基础博士；青年岐黄学者。中国医师协会基础与转化医学委员会常委，中国中西医结合学会教育工作委员会委员。页面写明曾获教育部科技进步一等奖（第12名）、李时珍医药奖（第11名）。主讲承担中医内科学、中医诊断学、中医学导论、热带病中医治疗学概论等课程；主持2项国家自然科学基金、1项海南省自然科学基金，为十四五《中医内科学》规划教材编委、人卫版《历代名医医案选读》编委。页面日期为2022-08-29。因同名者较多，本条id加以学校区分。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/11575.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-yin-dehui
+  name: 尹德辉
+  type: person
+  year: 2026
+  date: '2022.06.08'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：尹德辉，教授，硕士研究生导师，医史文献与养生教研室主任。第四批全国中医临床优秀人才，青年岐黄学者，海南省领军人才，海南省“南海名家”，海南省“515人才工程”第二层次。兼任中华中医药研究促进会各家学说与临床研究分会常务委员、世界中医药联合会亚健康专委会常务理事、中国民族医药学会黎医药分会常务委员。承担中医各家学说、中医养生学、中国医学史等教学工作，主持国家自然科学基金2项、省自然科学基金2项；主编著作2部，主编国家创新教材1部，参编著作及教材15部，发表论文70余篇；获得省科学技术进步三等奖1项、发明专利5项。页面日期为2022-06-08，正文仍使用海南医学院旧称，但页面位于海南医科大学中医学院官方站点。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/11565.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-zhang-zhongyu
+  name: 张中玉
+  type: person
+  year: 2026
+  date: '2026.09.21'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：张中玉，中共党员，副研究员，硕士研究生导师，海南省高层次人才、海南省第一批“南海新星”科技创新人才，海南省中医药学会糖尿病专业委员会常务委员。东北师范大学本硕博连读，获理学博士学位。先后在西南医科大学（讲师）和中山大学孙逸仙纪念医院（博士后）从事教学科研工作。主要致力于中医药防治糖尿病及其并发症的作用机制研究，主持国家级及省部级课题6项，累计发表SCI论文18篇，其中以独立一作（含共一）及通讯作者发表5篇，包括Nature Communications、Journal of Ethnopharmacology等中科院一区及二区杂志3篇。页面日期为2026-09-21。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/12595.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-yu-yangchuan
+  name: 余泱川
+  type: person
+  year: 2026
+  date: '2025.01.08'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：余泱川，男，汉族，博士，副教授。教育经历写明：2002–2007年于海南医学院中医系获中医学学士；2007–2012年于广州中医药大学基础医学院获中医医史文献博士学位（硕博连读），师从国医大师邓铁涛教授学术继承人刘小斌教授；2016年于台北医学大学访学。工作经历写明：2012年至今于海南医科大学任教，讲授《中外医学史》《医古文》《中医文献研究与利用》等课程，研究岭南医学史、海南古代医药卫生史、岭南谪宦医疗生活史及海南地方医学古籍。页面列出教育部人文社会科学研究项目和两项海南省哲学社会科学规划课题，以及2024年专著《海南古代医药卫生史——以人与环境关系为中心》。2020年获中华中医药学会科学技术奖一等奖（排名第五）。页面日期为2025-01-08。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://muhn.edu.cn/zyxy/info/1412/8635.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-ding-zhiguo
+  name: 丁治国
+  type: person
+  year: 2026
+  date: '2026.05.06'
+  orgs:
+  - 海南医科大学中医学院
+  - 海南医科大学
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方博士生导师个人页写明：丁治国，中共党员，主任医师、教授，博士生导师，博士后合作导师。历任北京中医药大学东直门医院（第一临床医学院）副院长、北京中医药大学孙思邈医院（第七临床医学院）院长、北京中医药大学发展规划处处长等职。现任海南医科大学党委常委、副校长。主持国家级、省部级科研项目17项；近五年牵头研发并获批医疗机构制剂9项；获批甲状腺领域的国家发明专利、软件著作权及通过知识产权鉴定的技术秘密17项；代表性科技成果“治疗结节性甲状腺肿和桥本氏甲状腺炎的口服及外用中药验方”成功转让1020万。牵头立项甲状腺疾病相关国际组织标准2项、国家团体标准8项，其中已发布世界中医药学会联合会国际组织标准《国际中医临床实践指南 桥本甲状腺炎》等。发表学术论文100余篇；主编或副主编全国规划教材5部；获得国家级教育成果二等奖1次，北京市教育成果奖一等奖1次、二等奖1次。页面日期为2026-05-06。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.muhn.edu.cn/zyxy/info/1422/10805.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-zhang-aihua-muhn
+  name: 张爱华
+  type: person
+  year: 2026
+  date: '2026.05.07'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方博士生导师个人页写明：张爱华，中共党员，研究员、博士生导师、博士后合作导师。页面列出全球前0.05%顶尖学者（ScholarGPS）、爱思唯尔中国高被引学者、海南省人才团队（疾病代谢机理与治疗效应研究）带头人、英国皇家化学会会士、欧洲科学与艺术院院士等头衔。研究领域及方向为中医药代谢调控与效应靶标研究。主持国家自然科学基金、海南省杰出青年基金等科研项目，在Cell Death Discov、Signal Transduct Target Ther、Cell Insight等期刊发表SCI论文300篇，总被引17500次（Scopus），h指数73；获国家发明专利及软件知识产权65件。获部省级科研一等奖5项等奖励。因同名者较多，本条id加以学校区分。页面日期为2026-05-07。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.muhn.edu.cn/zyxy/info/1422/10855.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-shen-qi
+  name: 沈奇
+  type: person
+  year: 2026
+  date: '2026.05.17'
+  orgs:
+  - 海南医科大学中医学院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方博士生导师个人页写明：沈奇，中共党员，研究员、博士生导师/硕士导师、博士后合作导师，农业部杰出青年农业科学家，“广东特支计划”卫生健康青年拔尖人才。研究领域及方向为药用植物资源开发。主持国家自然科学基金3项，省市级项目10余项；围绕紫苏资源评价、基因组解析与遗传育种研究，在Nat Comm.、Plant Physi.、Plant J.等刊物发表研究论文100余篇，总被引指数1150，H-index 17，2024中国知网高被引学者。出版紫苏专著2本，参编3本；以第一选育人选育紫苏新品种7项，参与选育6项；完成地方标准2项，申报专利7项。页面日期为2026-05-17。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.muhn.edu.cn/zyxy/info/1422/11505.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-lin-tiandong
+  name: 林天东
+  type: person
+  year: 2026
+  date: '2026.05.10'
+  orgs:
+  - 海南医科大学中医学院
+  - 海南省中医院
+  section: 高校
+  summary_zh: "海口。海南医科大学中医学院官方硕士生导师个人页写明：林天东，字世光，男，教授，主任中医师，原海南省中医院院长，第四届国医大师，国务院特殊津贴专家，首届全国名中医，第三、六、七批全国名老中医药学术继承指导老师。首届海南省名中医，全国老年病、不孕不育、黎医药学科带头人，海南省中医院首席中医专家；现兼任中国民族医药学会黎医药分会会长。页面写明从医五十八年，年少师从海南当地名医杨美卿，先后就读于广州中医学院及中国中医科学院，受邓铁涛、陈可冀、王琦等国医大师亲炙，临证善用经方，尤精治不孕不育症。累计发表论文20余篇，主编、合编出版著作71部，研制不孕不育等相关院内中药制剂7种，并获得病毒性肝炎、高血脂症、肿瘤等12项国家发明专利。荣获“中华人民共和国建国70周年‘全国中医药杰出贡献奖’”等。页面日期为2026-05-10。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.muhn.edu.cn/zyxy/info/1412/11525.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-zhuang-jing
+  name: 庄静
+  type: person
+  year: 2026
+  date: '2026.09.15'
+  orgs:
+  - 重庆中医药学院中西医结合学院
+  section: 高校
+  summary_zh: "重庆。重庆中医药学院中西医结合学院官方个人页写明：庄静，教授，主任医师，医学博士，博士后，博士研究生导师，博士后合作导师。国家中医药管理局“青年岐黄学者”，国家中医重点学科（肿瘤科）学科带头人、国家中医优势专科（肿瘤科）专科负责人，全国普通高等学校本科教育教学评估专家，享受省政府特殊津贴专家。现任重庆中医药学院中西医结合学院院长。研究方向为中医药调节免疫抗肿瘤的临床及机制研究。页面写明，先后主持并参与国家科技重大专项、国家自然科学基金面上项目等国家级及省部级课题13项；参与相关成果获山东省科学技术进步奖一等奖、二等奖及中国康复医学会科学技术奖二等奖等省部级和全国性行业奖9项；在Trends Cell Biol、Mol Cancer、Adv Sci等期刊发表SCI及核心期刊论文100余篇，H指数35；授权国家专利5项；兼任重庆中医药学院、澳门科技大学、山东中医药大学等5所高校硕博士研究生导师，培养研究生30余人。页面作者栏日期为2026/09/15。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.cqctcm.edu.cn/zxyjh/2026/0915/c538a10969/page.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-hong-lei
+  name: 洪蕾
+  type: person
+  year: 2026
+  date: '2024.03.12'
+  orgs:
+  - 重庆中医药学院中医学院
+  section: 高校
+  summary_zh: "重庆。重庆中医药学院中医学院官方“名师名家”个人页写明：洪蕾，中共党员，教授，硕士生导师，从事《黄帝内经》与《金匮要略》教学40余年，长期坚持中医临床、科研和文化普及宣传工作。曾在俄罗斯塔甘罗格国际中医药学院从事中医教学和临床工作；多年从事中医药“治未病”延衰防老、养生驻颜的教学、临床及其研究。2012年主讲《中医药文化学》获重庆市教委“精品视频公开课”称号，2013年该课由国家教育部以“中国大学视频公开课”形式开放，2016年出版《中医药文化学》“十三五”规划教材，2021–2022年该课分别获重庆市线上一流课、线上线下一流课称号。页面并列国家中医药管理局中医药文化科普巡讲专家、全国第七批师带徒指导教师、重庆市名中医等职务与称号。页面作者栏日期为2024/03/12。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2678/page.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-liu-huabao
+  name: 刘华宝
+  type: person
+  year: 2026
+  date: '2024.03.12'
+  orgs:
+  - 重庆中医药学院中医学院
+  section: 高校
+  summary_zh: "重庆。重庆中医药学院中医学院官方“名师名家”个人页写明：刘华宝，教授，主任中医师，博士后导师、硕士研究生导师，全国名中医。长期从事中医药治疗肝胆疾病，年门诊量约1.92万人次。牵头创建重庆市首个中医肝病专科，为国家中医药管理局重点专科、重庆市重点学科。页面写明其提出“肝脾两脏一体新说”“肝为气之治新说”“瘀血分度”等理论，并补充鼓胀尿闭证和鼓胀腹痛证的证治规律。牵头国家级课题“重大疑难中西医协作项目—肝纤维化研究”，主持“重庆市中医药防治肝纤维化创新团队项目”，并作为分中心负责人参与多项国家重大专项乙肝肝纤维化研究。出版专著7部，发表学术论文近30余篇，研制柴胡甘露合剂、柔肝宝颗粒、退黄合剂等院内制剂。任教《各家学说》《金匮要略》《温病学》等，培养博士后2名、硕士研究生8名。兼任中国中医药研究促进会中医肝胆病分会会长、中华中医药学会肝胆病分会副主任委员等。页面作者栏日期为2024/03/12。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2677/page.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-ren-yi-cqctcm
+  name: 任毅
+  type: person
+  year: 2026
+  date: '2024.03.12'
+  orgs:
+  - 重庆中医药学院中医学院
+  - 重庆市中医院
+  section: 高校
+  summary_zh: "重庆。重庆中医药学院中医学院官方“名师名家”个人页写明：任毅，教授，重庆市中医院党委委员、副院长，医学博士，中西医结合主任医师，硕士生导师。先后师承国医大师陈可冀院士、全国名中医张西俭、重庆市名中医罗玲、岐黄学者商洪才、长江学者·岐黄学者方邦江。荣获全国抗击新冠肺炎疫情先进个人、中国好医生、重庆“最美医生”等荣誉。长期从事中医内科临床、科研和教学，擅于治疗心肺重症。任教《中医基础理论》《中医急症学》《金匮要略》等。发表中英文论文71篇，主持各级别课题16项，主编参编专著9部，获得国家发明专利2项、实用新型专利10项。首届国家青年岐黄学者，第六批全国老中医药专家学术经验继承人，重庆市中医药学会急诊专业委员会主任委员。目录中已有产业界同名条目 person-ren-yi（中医在线），此为重庆高校医师，故以学校后缀区分，不与前条合并。页面作者栏日期为2024/03/12。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2680/page.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-chen-pan
+  name: 陈攀
+  type: person
+  year: 2026
+  date: '2015.11.16'
+  orgs:
+  - 广西中医药大学壮医药学院
+  section: 高校
+  summary_zh: "南宁。广西中医药大学壮医药学院壮医外治学教研室官方师资个人页写明：陈攀，女，医学博士，教授。主要从事壮医学教学及科研等工作，主讲课程《壮医药线点灸学》。主持及参与各级科研项目30多项，发表学术论文30多篇，出版著作、教材8部。第一副主编参编国家级教材《壮医药线点灸学》获2022年度广西普通本科高校优秀教材奖二等奖；主编专著《壮医外治学》获第二十四届中国西部地区优秀科技图书一等奖、广西优秀科普二等奖。教学改革研究成果获广西高等教育自治区级教学成果一等奖、二等奖各1项。科研成果包括广西科学技术进步奖二等奖1项，以及中国民族医药学会、中国民族医药协会多项科学技术成果奖。页面显示发布时间为2015-11-16 10:35，正文已写入2022–2023年成果，为该学院仍在线的官方个人简介。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_46906'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-fang-gang
+  name: 方刚
+  type: person
+  year: 2026
+  date: '2025.05.16'
+  orgs:
+  - 广西中医药大学壮医药学院
+  section: 高校
+  summary_zh: "南宁。广西中医药大学壮医药学院壮医外治学教研室官方师资个人页写明：方刚，教授/主任医师，博士研究生导师，中药学博士。广西十百千人才工程第二层次人选、广西医学高层次学科带头人（壮西医结合学科）。现任广西中医药大学壮医外治教研室主任、广西高校壮医毒病研究重点实验室主任。中国民族医药学会壮医药分会、瑶医药分会、医养结合分会常务理事。主持承担国家级课题2项、省级课题5项、厅级课题7项、省级教改课题1项；获得广西科技进步奖一等奖、三等奖各1项等。发表SCI论文及核心期刊150多篇，出版专著10余部；专利获得授权30多项，成果转化4项，日本专利2项，获得国家中药1.1创新药临床试验批件2件。页面写明擅长运用中医、壮医、西医结合治疗各类疑难杂症，善于中医、壮医外治技术。页面显示发布时间为2025-05-16 10:40。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_46905'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-wei-yingcai
+  name: 韦英才
+  type: person
+  year: 2026
+  date: '2021.04.30'
+  orgs:
+  - 广西中医药大学壮医药学院
+  section: 高校
+  summary_zh: "南宁。广西中医药大学壮医药学院壮医外治学教研室官方师资个人页写明：韦英才，男，壮族，骨伤主任医师、教授，硕士生导师。原任广西民族医药研究院院长兼广西壮医医院院长。现任广西中医药大学壮医药学院副院长（正处长级）。兼任中国民族医药学会壮医药分会会长等职务。页面所附教研室人员信息表写明：出生于1966年6月，1985–1990年在广西中医学院本科学习，1990–2016年在广西民族医药研究院、广西壮医医院工作并任院长，2017年1月至今任壮医药学院副院长，主讲课程《壮医经筋疗法》。页面写明其提出肌肉解利生理学、横络盛加病因学、因结致痛病理学、摸结定位诊断学、松筋解结治疗学、拉筋排毒养生学等六个学术观点，为国家临床重点专科壮医推拿科的学术带头人。主持国家“十一五”“十二五”支撑课题等10项，获广西科技进步二等奖2项、三等奖1项，国家发明专利1项，编写《实用壮医筋病学》《中国壮医外科学》等专著7部，发表论文28篇。页面显示发布时间为2021-04-30 15:41。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_54191'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-luo-peng
+  name: 罗彭
+  type: person
+  year: 2026
+  date: '2025.05.01'
+  orgs:
+  - 广西中医药大学壮医药学院
+  section: 高校
+  summary_zh: "南宁。广西中医药大学壮医药学院壮医方药学教研室官方师资个人页写明：罗彭，副教授，博士，硕士研究生导师。2000年9月至2004年7月就读于四川大学生命科学学院，获生物科学专业学士学位；2004年9月至2007年7月在同一学院获硕士学位。现工作于壮医方药学教研室，任教研室秘书，主要讲授《壮药资源学》《壮药的鉴别方法》《民族药学专论》等本科生、研究生课程。长期从事壮医药、民族医药相关的教学和科研工作，研究方向为中药和民族药活性成分追踪和药理研究。页面显示发布时间为2025-05-01 18:18。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyfyxjys/szdw3/content_79702'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-zhu-xiangdong
+  name: 朱向东
+  type: person
+  year: 2026
+  orgs:
+  - 宁夏医科大学中医学院
+  section: 高校
+  summary_zh: "银川。宁夏医科大学中医学院官方个人页写明：朱向东，男，回族，中共党员，教授，博士研究生导师，中医学博士、中国中医科学院中医内科学博士后。全国高等中医院校优秀青年，甘肃省青年教师成才奖获得者，甘肃省飞天学者特聘教授，宁夏回族自治区特岗教授，自治区科技创新团队带头人，国家级研究生课程思政教学名师，国家中医药管理局重点学科中医老年病学学科带头人。师从中国科学院院士、国家973首席科学家仝小林，从事糖尿病及其并发症的研究和临床工作，主讲黄帝内经、中医基础理论、方药量效学、中医养生学等课程。主持国家自然科学基金3项，其中面上项目一项，省部级科研项目15项，获省级科技进步奖等奖7项，公开发表学术论文150篇，SCI 6篇，主参编著作15部。页面正文未给出发布日期；官方HTTP响应Last-Modified为2025-09-24。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.nxmu.edu.cn/zyxy/info/1028/1630.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-ma-ke
+  name: 马科
+  type: person
+  year: 2026
+  orgs:
+  - 宁夏医科大学中医学院
+  section: 高校
+  summary_zh: "银川。宁夏医科大学中医学院官方个人页写明：马科，男，回族，教授，主任医师，医学博士，博士研究生导师。2006年毕业于上海中医药大学龙华临床医学院，获临床技能型医学博士学位，主攻恶性肿瘤的中医药治疗和预防。现担任宁夏医科大学中医学院副院长，自治区第十一届政协委员，2018年荣获自治区“塞上名医”称号。系统讲授《中医内科学》《中西医结合导论》《中西医结合急诊内科学》等课程，并讲授研究生选修课及本科选修课《恶性肿瘤的中医药治疗》。页面写明曾获学院授课比赛第一名、第二届全国中医药院校青年教师教学基本功竞赛优秀奖等，并兼任中国民族医药学会肺病分会副会长兼执行秘书长、中华中医药学会免疫学分会常务委员等。页面正文未给出发布日期；官方HTTP响应Last-Modified为2025-09-18。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.nxmu.edu.cn/zyxy/info/1028/1625.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-zhou-bo-nxmu
+  name: 周波
+  type: person
+  year: 2026
+  orgs:
+  - 宁夏医科大学中医学院
+  section: 高校
+  summary_zh: "银川。宁夏医科大学中医学院官方个人页写明：周波，男，汉族，中共党员，博士后，医学博士，教授，副主任医师，硕士研究生导师。现任宁夏医科大学中医学院党委委员、副院长，国家中医药管理局温病学重点学科带头人，自治区级精品课程《温病学》负责人，主要从事中医经典教学和科研工作，临床主攻中医内科杂病的诊治。主持国家自然科学基金项目1项、宁夏“十三五”东西部科技合作项目子课题1项、宁夏自然科学基金项目2项，主编、副主编、参编著作24部，发表学术论文20余篇。兼任世界中医药学联合会中医治未病专业委员会理事、中国中医药研究促进会温病分会常务理事、宁夏中医药学会膏方专业委员会副主任委员、银川市中医药学会副会长等。因同名者较多，本条id加以学校区分。页面正文未给出发布日期；官方HTTP响应Last-Modified为2025-10-10。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://www.nxmu.edu.cn/zyxy/info/1028/1627.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-cheng-shaomin
+  name: 程绍民
+  type: person
+  year: 2026
+  date: '2024.05.18'
+  orgs:
+  - 江西中医药大学中医学院•中医治未病学院
+  section: 高校
+  summary_zh: "南昌。江西中医药大学中医学院•中医治未病学院官方个人页写明：程绍民，中医诊断教研室主任，教授，博士生导师，学校学术委员会委员。入选首批全国中医基础优秀人才、江西省中医药中青年骨干人才、江西省高校中青年骨干教师。兼任中国中西医结合学会诊断专业委员会常务委员、世界中医药学会联合会中医诊断专业委员会常务理事等。主要从事中医证的基础及中医健康管理研究。主持承担国家自然基金项目1项、省级项目9项、厅级项目5项，参与国家自然基金项目2项。出版《〈脉经直指〉点评与临证心得》《中医诊断实验方法学》等著作，主编/参编教材41部，发表论文130余篇。获得第二届“中医药社杯”全国高等中医药院校青年教师基本功竞赛教学设计与教学论文评比一等奖等荣誉。页面日期为2024-05-18。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://jcyxy.jxutcm.edu.cn/info/5161/23461.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-chen-huanwen
+  name: 陈焕文
+  type: person
+  year: 2026
+  date: '2024.05.18'
+  orgs:
+  - 江西中医药大学中医学院•中医治未病学院
+  - 江西中医药大学
+  section: 高校
+  summary_zh: "南昌。江西中医药大学中医学院•中医治未病学院官方个人页写明：陈焕文，江西中医药大学副校长，教授，博士生导师。页面写明其为江西省第一位本土培养的集国家杰青、长江、万人等多个国家级人才荣誉于一身的学者，曾经以第一获奖人荣获江西省自然科学一等奖3项、发明奖一等奖1项，并转化新冠肺炎呼气快检技术等专利。研究领域涉及分析化学（直接质谱分析、穿戴式设备研制）、质谱制备（药物合成）、药物制剂及药理研究（参附汤减毒增效等）。发表SCI论文140余篇，被SCI他引2700余次；已获授权专利23项，其中发明专利9项；主持国家科技部专项基金、国家自然科学基金、瑞士自然科学基金及其它省部级项目20余项。页面日期为2024-05-18。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://jcyxy.jxutcm.edu.cn/info/5161/23481.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-jiang-xiaomin
+  name: 蒋小敏
+  type: person
+  year: 2026
+  date: '2022.09.15'
+  orgs:
+  - 江西中医药大学岐黄国医书院
+  - 江西省中医院
+  section: 高校
+  summary_zh: "南昌。江西中医药大学岐黄国医书院官方个人简介页写明：蒋小敏，女，教授，主任中医师，博士生导师，国家第5批中医药学术经验继承指导老师，江西省名中医。现任江西省中医院国医堂主任，兼任江西中医药大学临床医学院中医临床基础学科组组长，国家中医药管理局重点建设学科伤寒学学科带头人。荣获全国首批杰出女中医、全国优秀中医临床人才、国家首届中医药高等学校教学名师、江西省教学名师等称号。页面写明其坚持一线教学34年，主讲课程为江西省本科精品课程、硕士生优质课程；主持完成多件省部级教研课题，并坚持临床一线，用大量时间和精力开展中医治未病与科普工作，2011年以来一直是国家中医药科学文化宣讲团专家。页面日期为2022-09-15。本次打开了该书院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://qhsy.jxutcm.edu.cn/info/1030/1073.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: person-yang-haiyan-jxutcm
+  name: 杨海燕
+  type: person
+  year: 2026
+  date: '2024.05.18'
+  orgs:
+  - 江西中医药大学中医学院•中医治未病学院
+  section: 高校
+  summary_zh: "南昌。江西中医药大学中医学院•中医治未病学院官方个人页写明：杨海燕，副教授，硕士生导师。入选江西省中医药中青年骨干人才培养计划（第三批）培养对象。兼任中国中西医结合学会诊断专业委员会青年委员、世界中联“中医药文献与流派研究”专业委员会理事等。主要从事中医病证本质及经典方剂干预作用机制研究。主持承担国家自然科学基金项目1项；主持省级项目6项，其中1项为省自然科学基金，3项为省教育厅科技项目，两项为省教改课题。出版《中医临床病证大典》等著作3种，参编《中医诊断学》教材1部，发表论文30余篇。因同名者较多，本条id加以学校区分。页面日期为2024-05-18。本次打开了该学院官方个人主页。"
+  tags:
+  - mentor
+  - university
+  links:
+    主页: 'https://jcyxy.jxutcm.edu.cn/info/5161/23441.htm'
+  status: published
+  verified_at: '2026-11-29'
+- id: hf-dao1
+  name: 小道 (Dao1)
+  type: model_hf
+  year: 2026
+  date: '2026.03.08'
+  doi: 10.57967/hf/7969
+  orgs:
+  - 医哲未来人工智能研究院 (IMPF-AI)
+  - CMLM
+  section: Hugging Face 开源模型（精选）
+  summary_zh: "医哲未来人工智能研究院（IMPF-AI）开源中医大模型小道（Dao1-30b-a3b）。本次打开了 Hugging Face 官方模型页与 raw README，以及模型 API。模型卡写明：模型 ID 为 CMLM/Dao1-30b-a3b，中文名小道，英文名 Tao，基座为 Qwen3-30B-A3B 稀疏混合专家模型（总参数 30B，激活约 3B），经大批量中医古籍与专业文献监督微调，专项能力为中医经典理论、本草方剂、辨证论治与古籍解读，默认非 Thinking 模式，精度 float16。许可为非商业、非医疗研究用途，明确禁止用于临床诊断或处方。模型卡所附 bibtex 题为 Dao1: Achieving Expert-Level Traditional Chinese Medicine Reasoning，作者 Yanlan Kang、Xin Li、Yue Chen、Yide Fang，年份 2025。Hugging Face API 显示 createdAt 为 2026-03-08、lastModified 为 2026-03-10，并给出 DOI 10.57967/hf/7969；仓库含 13 个 safetensors 分片，属独立官方权重发布，不是已有目录模型 ZhongJing 的量化或普通衍生微调。同组织仓库 CMLM/Tao1-30b-a3b 仅有许可证与空卡片、无权重，不另收。"
+  tags:
+  - model
+  - open-weights
+  links:
+    模型: 'https://huggingface.co/CMLM/Dao1-30b-a3b'
+    DOI: 'https://doi.org/10.57967/hf/7969'
+  status: published
+  verified_at: '2026-11-29'
+- id: ds-tcm-evibase
+  name: TCM-EviBase
+  type: dataset
+  year: 2026
+  date: '2026.07.17'
+  doi: 10.5281/zenodo.21398897
+  orgs:
+  - TCM-EviBase
+  summary_zh: "TCM-EviBase v1.0.0，可溯源的中医药化学信息学开放资源。本次用 webFetch 打开了 Zenodo 官方记录页 https://zenodo.org/records/21398897，页面写明 Published July 17, 2026，Version 1.0.0，资源类型为 Dataset，DOI 为 10.5281/zenodo.21398897。页面描述写明，该资源整合药材、化学成分、分子靶点、方剂、疾病与证候的标准化信息，并纳入文献来源的 LC–MS 成分鉴定证据、药理文献、临床不良反应记录，以及化合物水平的 ADME 与毒性相关注释，实验或临床观察到的证据与计算预测分列。本版本归档数据库、源代码和运行时资源，文件合计 204.1 MB，包括 tcm-evibase-database-v1.0.0.zip、tcm-evibase-pmtsp-runtime-v1.0.0.zip、tcm-evibase-source-v1.0.0.zip 及 SHA256SUMS.txt。引文作者为 Li, X.、Huang, W.、Shi, X.、Gao, Y.、Ma, X.、Shi, W.、Zheng, M.、Pan, H.、Shen, H.、Xie, Z.、Wen, C. 与 Huang, L.（2026）。资助信息列出浙江省科技厅 2024C03191 与浙江省重点研发计划 2026C02A1080。此为新的独立数据集，不同于目录已有的 TCM-EviSelect。本机后续直接请求 Zenodo 时返回 403，不以该失败请求作为打开证据；未下载 204 MB 数据文件。"
+  tags:
+  - herbal
+  - database
+  - open-data
+  links:
+    Zenodo: 'https://zenodo.org/records/21398897'
+    DOI: 'https://doi.org/10.5281/zenodo.21398897'
+    GitHub: 'https://github.com/TCM-EviBase/TCM-EviBase'
+  status: published
+  verified_at: '2026-11-29'
