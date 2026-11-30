@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tyang816.github.io/zh/projects/tcm/) [![Project](https://img.shields.io/badge/Project-tyang816.github.io-informational)](https://tyang816.github.io/projects/tcm/)
 
-开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 117 条新闻、119 个模型、112 篇综述、73 件专利、209 个数据集、477 篇方法论文、117 门公开课，以及 [517 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
+开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 122 条新闻、119 个模型、112 篇综述、73 件专利、209 个数据集、478 篇方法论文、117 门公开课，以及 [517 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
 
 [项目页](https://tyang816.github.io/projects/tcm/) · [中文项目页](https://tyang816.github.io/zh/projects/tcm/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
 
@@ -297,19 +297,24 @@
 ## 新闻
 
 <details>
-<summary>117 条，最近有：国家药监局药审中心发布《中药注射剂上市后 · 中华中医药学会发布《糖尿病经典名方临床应 · 国家药监局、国家卫生健康委、国家中医药局</summary>
+<summary>122 条，最近有：甘肃省中医药管理局、省发展改革委印发《甘 · 国家药监局药审中心发布《中药注射剂上市后 · 国家中医药管理局医政司印发《关于做好中医</summary>
 
 <details>
-<summary>2026 · 80</summary>
+<summary>2026 · 85</summary>
 
+- [2026.11.27] 甘肃省中医药管理局、甘肃省发展和改革委员会近日印发《甘肃省中医药发展“十五五”规划》。中国中医药报2026年11月27日报道（来源中国中医药报1版，作者秦宇龙）写明，规划聚焦“事业提质、产业升级、文化铸魂、人才优先、科技引领、开放共享”六大领域，部署“十五五”时期全省中医药高质量发展工作。 [[中国中医药报](https://www.cntcm.com.cn/content/202611/27/c506967.html)] [[甘肃日报](https://gansu.gansudaily.com.cn/system/2026/11/30/031465971.shtml)]
 - [2026.11.26] 国家药品监督管理局药品审评中心发布《中药注射剂上市后研究和评价基本技术要求》和《中药注射剂上市后研究和评价申报资料要求》的通告（2026年第58号）。通告写明：为贯彻落实《国家药监局 国家卫生健康委 国家中医药局关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告》（2026年第112号），按照国家药监局部署，药审中心组织制定上述两份文件，… [[中国食品药品网](https://www.cnpharm.com/c/2026-11-27/1111465.shtml)] [[基本技术要求PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197188.pdf)] [[申报资料要求PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197189.pdf)]
+- [2026.11.26] 国家中医药管理局医政司于2026年11月26日在官网发布《关于做好中医专科护理领域护士培训工作的通知》，页面时间为2026-11-26 11:12:04。通知主送各省（区、市）中医药主管部门医政处、新疆生产建设兵团卫生健康委中医药管理处。 [[官方通知](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-11-26/39261.html)] [[中华中医药学会通知](https://www.cacm.org.cn/2026/11/16/41430/)]
 - [2026.11.21] 《中国中医药报》2026年11月23日头版报道，《糖尿病经典名方临床应用专家共识》于2026年11月21日在中华中医药学会糖尿病分会第二十五次中医药糖尿病学术年会上发布。报道写明：该共识由中华中医药学会立项并组织制定，是我国糖尿病领域首部以经典名方为主题的临床应用标准。 [[中国中医药报](https://www.cntcm.com.cn/content/202611/23/c506829.html)] [[中华中医药学会公示](https://www.cacm.org.cn/2026/10/30/41360/)]
 - [2026.11.20] 国家药品监督管理局、国家卫生健康委员会、国家中医药管理局联合发布《关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告》（2026年第112号）。公告适用于《中华人民共和国药品管理法》（2019年修订）实施前已上市的中药注射剂，共十一条，落款日期为2026年11月20日，写明自发布之日起实施。 [[中国食品药品网](https://www.cnpharm.com/c/2026-11-27/1111457.shtml)]
+- [2026.11.20] 国家卫生健康委、中央社会工作部、中央政法委、中央网信办、国家发展改革委、教育部、公安部、民政部、司法部、财政部、人力资源社会保障部、应急管理部、国务院国资委、广电总局、国家医保局、国家中医药局、国家疾控局、国家药监局、全国总工会、共青团中央、全国妇联、中国残联、全国工商联等23个部门于2026年11月20日印发《全国心理健康和精神卫生“十五五”规划》（国卫医… [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202611/content_7087390.htm)] [[政策解读](https://www.gov.cn/zhengce/202611/content_7087388.htm)] [[中国中医药报](https://www.cntcm.com.cn/content/202611/30/c507008.html)]
 - [2026.11.20] 北京市中医药管理局印发《2026年北京冬季流感中医药防治方案（试行）》。官方通知页标注日期为2026-11-20，来源为北京市中医药管理局；通知主送各区卫生健康委、经开区社会事业局及各中医医疗机构，称近期受寒冷天气影响，本市以流感为主的呼吸道疾病发病率有所上升，部分医疗机构发热门诊诊疗压力增大，经北京市中医药管理局流感专家组讨论，制定印发该方案，请结合实际抓… [[通知全文](https://zyj.beijing.gov.cn/sy/tzgg/202611/t20261125_4957567.html)] [[方案附件](https://zyj.beijing.gov.cn/sy/tzgg/202611/P020261125405579780965.docx)] [[中国中医药报](https://www.cntcm.com.cn/content/202611/27/c506966.html)]
 - [2026.11.19] 国家药品监督管理局药品审评中心发布《培植牛黄研究技术指导原则》（2026年第56号）。通告写明：为支持珍稀濒危中药材替代品的研究和开发利用，指导申请人开展培植牛黄的研究和注册，药审中心组织制定该指导原则，经国家药品监督管理局审查同意后发布，自发布之日起施行；通告落款日期为2026年11月19日。药审中心官网首页将该通告列为2026年11月24日发布。 [[中国食品药品网](https://www.cnpharm.com/c/2026-11-24/1111275.shtml)] [[指导原则PDF](https://www.cnpharm.com/upload/resources/file/2026/11/24/197098.pdf)] [[药审中心首页](https://www.cde.org.cn/)] [[药审中心通告页](https://www.cde.org.cn/main/news/viewInfoCommon/69c8f33ed4f5976c55f519a67340fce4)]
+- [2026.11.19] 商务部、中央宣传部、中央网信办、工业和信息化部、交通运输部、文化和旅游部、中国人民银行、海关总署于2026年11月19日印发《服务贸易发展“十五五”规划》（商服贸发〔2026〕212号）。中国政府网官方文件页写明成文日期为2026年11月19日，发文机关为上述八部门，来源为商务部网站；商务部官网通知页发布时间为2026-11-26 09:12。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202611/content_7087391.htm)] [[规划PDF](https://www.gov.cn/zhengce/zhengceku/202611/P020261126606317070660.pdf)] [[商务部](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_48dd1ca5a38f43bf944c2ba1b2bc522b.html)] [[中国中医药报](https://www.cntcm.com.cn/content/202611/27/c506965.html)]
 - [2026.11.19] 上海市卫生健康委员会、上海市中医药管理局印发《上海市中医药高质量发展实施方案（2026—2030年）》（沪卫中发〔2026〕13号，成文2026年11月16日，上海市卫生健康委员会官网中医药工作栏目发布日期2026年11月19日）。 [[上海市卫生健康委员会](https://wsjkw.sh.gov.cn/zyygz2/20261119/5ddfb74bd99345c5a97619b324230e35.html)] [[政策解读](https://wsjkw.sh.gov.cn/zyygz2/20261124/b3aae808c20f46a19d6372a449948dde.html)]
 - [2026.11.18] 中国中医科学院官网2026年11月18日发布，国家数据局近日在福建厦门举办行业高质量数据集建设链主单位工作任务书签署活动，总结全国高质量数据集与数据标注先行先试阶段成效并部署下一步工作。国家数据局党组书记、局长刘烈宏出席并讲话，局党组成员、副局长夏冰主持会议。中国中医科学院副院长杨洪军代表中医药科研领域高质量数据集建设链主单位参会并签署任务书。 [[中国中医科学院](https://www.cacms.ac.cn/news_dynamic/detail/5733.html)]
 - [2026.11.16] 贵州省中医药管理局、贵州省发展和改革委员会、贵州省卫生健康委员会印发《贵州省中医药振兴发展“十五五”规划》（黔中医药发〔2026〕5号）。贵州省中医药管理局规范性文件库官方通知页标注成文日期、施行日期均为2026年11月16日，文件状态为有效，通知落款日期为2026年11月13日，页面发布时间为2026年11月16日20:25:04。 [[贵州省中医药管理局](https://atcm.guizhou.gov.cn/zwgk/gzhgfxwjsjk/gfxwjsjk/202611/t20261116_91110017.html)] [[规划全文](https://atcm.guizhou.gov.cn/zwgk/gzhgfxwjsjk/gfxwjsjk/202611/P020261116737025948797.docx)] [[政策解读](https://atcm.guizhou.gov.cn/jdhy/zcjd/202611/t20261118_91117164.html)] [[省政府批复报道](https://atcm.guizhou.gov.cn/xwzx/zyyw/202611/t20261112_91101083.html)]
+- [2026.11.16] 河北省医疗保障局、河北省中医药管理局日前印发通知，确定全省中医优势病种目录库（2026版），扩大中医优势病种范围。人民网河北频道2026年11月16日08:49转载《河北日报》报道（记者贾东亮）写明：中医优势病种仍以中医特色治疗为关键治疗方式，不含西医手术操作病例，且中医治疗费用占比（中治率）须达到50%以上。 [[人民网（河北日报）](http://he.people.com.cn/n2/2026/1116/c192235-41751805.html)] [[中国中医药报](https://www.cntcm.com.cn/content/202611/26/c506946.html)]
 - [2026.11.11] 云南省人民政府办公厅印发《云南省中医药振兴发展“十五五”规划》（云政办发〔2026〕46号，成文2026年11月5日，云南省人民政府门户网站2026年11月11日公布）。规划提出到2030年中医药振兴发展取得新成效，实现人人享有中医药服务。 [[云南省人民政府](https://www.yn.gov.cn/zwgk/zcwj/yzfb/202611/t20261111_4383311.html)]
 - [2026.11.10] 湖北省药品监督管理局印发《湖北省医疗机构制剂注册和备案管理细则》（鄂药监发〔2026〕41号）。官方信息公开页写明：发布机构为湖北省药品监督管理局，发文日期2026-11-10，发布日期2026-11-12，文号鄂药监发〔2026〕41号，效力状态为有效，索引号MB1529176/2026-35501。 [[湖北省药监局全文](https://mpa.hubei.gov.cn/zfxxgk/zc/gfwj/202611/t20261112_6083969.shtml)] [[政策解读](https://mpa.hubei.gov.cn/zfxxgk/zc/zcjd_1/202611/t20261112_6083973.shtml)]
 - [2026.11.09] 中新网11月9日报道，第九届进博会上，上海市第七人民医院完成进博会首秀，中医药人工智能中心主任赵铎路演**岐元**中医垂类大模型，现场还有AI面诊智能体与中医教学机器人「小柒」。岐元已于2026年7月发布，本报道写的是进博会展示与对口支援医院应用，不是首次发布。 [[链接](https://www.chinanews.com.cn/jk/2026/11-09/10729099.shtml)]
@@ -1057,13 +1062,14 @@
 </details>
 
 <details>
-<summary>评测论文（83）：基准和考试；要下载评测集走下面「数据集」</summary>
+<summary>评测论文（84）：基准和考试；要下载评测集走下面「数据集」</summary>
 
 <details>
-<summary>2026 · 47</summary>
+<summary>2026 · 48</summary>
 
 - [*arXiv*] **OmniTongue: A Comprehensive MLLM Benchmark for Automated Tongue Diagnosis in Traditional Chinese Medicine** 东北大学徐柳怡、郭云、李树生、张学文、钱一宁、卢安阳等提出面向中医舌诊的多模态大模型评测基准 OmniTongue。论文称其整合1351张经专家核验的舌象与21616条指令对，覆盖16个临床维度、分区标注和66个细粒度标签，用于考察多模态大模型对舌象全局与局部病理特征的理解。作者报告现有多模态大模型仍有明显差距，医学专用模型也未显示稳定的领域优势。 [Northeastern University] [[论文](https://arxiv.org/abs/2611.22652)] [[PDF](https://arxiv.org/pdf/2611.22652)]
 - [*Frontiers in Digital Health*] **Zhou 等：面向临床落地的中医大语言模型评价思考（Perspective）** Zhou、Wang、Zhang、Bai、Sun、Liu、Li 在 Frontiers in Digital Health 发表 Perspective，指出执业资格考题虽便于评测中医大模型，但不能单独证明其可支持临床推理或改善患者照护。 [中国中医科学院中医药信息研究所，北京中医药大学东方医院，国家中医药管理局监测统计中心] [[DOI](https://doi.org/10.3389/fdgth.2026.2009170)] [[论文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/full)]
+- [*Frontiers in Digital Health*] **Zhou et al. 2026: Clinically grounded evaluation of large language models for traditional Chinese medicine** Chongyun Zhou（周崇云）、Yifan Wang、Chuchu Zhang、Yichen Bai、Huajun Sun、Yang Liu 与 Haiyan Li 在 Frontiers in Digital Health 发表观点文章，讨论如何对中医大模型做有临床依据的评价。 [Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences，Dongfang Hospital, Beijing University of Chinese Medicine，Monitoring and Statistical Research Center, National Administration of Traditional Chinese Medicine] [[官方全文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/full)] [[官方PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/pdf)] [[DOI](https://doi.org/10.3389/fdgth.2026.2009170)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13774122/)]
 - [*Frontiers in Medicine*] **LEAF：大模型抽取症状后的多目标进化特征选择与可解释中医呼吸系证候辨证基准（Luo 等）** Luo、Ding、Zhang、Miao、Shi 提出 LEAF 两阶段框架，在公开 TCM-SD 基准的 3,253 条记录、14 种呼吸系证候上，先用大模型抽取 35 项来自公开中医来源的症状本体，再比较 NSGA-II、SPEA2、CMOPSO、NSDE 等四种多目标进化算法做可解释特征选择。文中在三种可替换大模型里将 Qwen2。 [长春中医药大学，长春中医药大学附属医院肺病科] [[DOI](https://doi.org/10.3389/fmed.2026.1990580)] [[论文](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full)]
 - [*Future Internet (MDPI)*] **RAG+LoRA 中医执照考试推理架构** RAG+LoRA生成式架构，构建台湾中医师执照考试11,476题（2005–2025）数据集，准确率61.0%→89.0%+（Future Internet） [Chung Shan Medical University Hospital，Chung Shan Medical University] [[DOI](https://doi.org/10.3390/fi18060280)]
 - [*Scientific Data*] **辨证论治大模型基准数据集** Scientific Data发布的辨证论治基准，用来评估大模型在中医个体化、整体性临床任务上的能力 [中国中医科学院，中国科学院，天津大学] [[DOI](https://doi.org/10.1038/s41597-026-07587-4)]

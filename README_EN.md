@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tyang816.github.io/zh/projects/tcm/) [![Project](https://img.shields.io/badge/Project-tyang816.github.io-informational)](https://tyang816.github.io/projects/tcm/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 117 news items, 119 models, 112 surveys, 73 patents, 209 datasets, 477 method papers, 117 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 122 news items, 119 models, 112 surveys, 73 patents, 209 datasets, 478 method papers, 117 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tyang816.github.io/projects/tcm/) · [Chinese catalog](https://tyang816.github.io/zh/projects/tcm/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -297,19 +297,24 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 ## News
 
 <details>
-<summary>117 items; recent: 国家药监局药审中心发布《中药注射剂上市后 · 中华中医药学会发布《糖尿病经典名方临床应 · 国家药监局、国家卫生健康委、国家中医药局</summary>
+<summary>122 items; recent: 甘肃省中医药管理局、省发展改革委印发《甘 · 国家药监局药审中心发布《中药注射剂上市后 · 国家中医药管理局医政司印发《关于做好中医</summary>
 
 <details>
-<summary>2026 · 80</summary>
+<summary>2026 · 85</summary>
 
+- [2026.11.27] The Gansu Provincial Administration of Traditional Chinese Medicine and the Gansu Provincial Development and Reform Commission have issued the 15th Five-Year Plan for the Developme… [[Link](https://www.cntcm.com.cn/content/202611/27/c506967.html)] [[Link](https://gansu.gansudaily.com.cn/system/2026/11/30/031465971.shtml)]
 - [2026.11.26] The Center for Drug Evaluation (CDE) of the National Medical Products Administration issued the Basic Technical Requirements for Post-Marketing Research and Evaluation of Tradition… [[Link](https://www.cnpharm.com/c/2026-11-27/1111465.shtml)] [[PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197188.pdf)] [[PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197189.pdf)]
+- [2026.11.26] The Department of Medical Administration of the National Administration of Traditional Chinese Medicine posted a notice on 26 November 2026 (page timestamp 11:12:04) on organizing… [[Link](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-11-26/39261.html)] [[Link](https://www.cacm.org.cn/2026/11/16/41430/)]
 - [2026.11.21] China Traditional Chinese Medicine News reported on 23 November 2026 (front page) that the Expert Consensus on the Clinical Application of Classic Formulas for Diabetes was release… [[Link](https://www.cntcm.com.cn/content/202611/23/c506829.html)] [[Link](https://www.cacm.org.cn/2026/10/30/41360/)]
 - [2026.11.20] The National Medical Products Administration (NMPA), the National Health Commission and the National Administration of Traditional Chinese Medicine jointly issued the Announcement… [[Link](https://www.cnpharm.com/c/2026-11-27/1111457.shtml)]
+- [2026.11.20] On 20 November 2026, the National Health Commission and 22 other departments, including the National Administration of Traditional Chinese Medicine, issued the 15th Five-Year Plan… [[Link](https://www.gov.cn/zhengce/zhengceku/202611/content_7087390.htm)] [[Link](https://www.gov.cn/zhengce/202611/content_7087388.htm)] [[Link](https://www.cntcm.com.cn/content/202611/30/c507008.html)]
 - [2026.11.20] The Beijing Municipal Administration of Traditional Chinese Medicine issued the 2026 Beijing Winter Influenza Traditional Chinese Medicine Prevention and Treatment Protocol (Trial)… [[Link](https://zyj.beijing.gov.cn/sy/tzgg/202611/t20261125_4957567.html)] [[Link](https://zyj.beijing.gov.cn/sy/tzgg/202611/P020261125405579780965.docx)] [[Link](https://www.cntcm.com.cn/content/202611/27/c506966.html)]
 - [2026.11.19] The Center for Drug Evaluation (CDE) of the National Medical Products Administration issued the Technical Guiding Principles for Research on Cultivated Bezoar as CDE Announcement N… [[Link](https://www.cnpharm.com/c/2026-11-24/1111275.shtml)] [[PDF](https://www.cnpharm.com/upload/resources/file/2026/11/24/197098.pdf)] [[Link](https://www.cde.org.cn/)] [[Link](https://www.cde.org.cn/main/news/viewInfoCommon/69c8f33ed4f5976c55f519a67340fce4)]
+- [2026.11.19] On 19 November 2026, the Ministry of Commerce and seven other departments issued the 15th Five-Year Plan for the Development of Trade in Services (Shang Fu Mao Fa [2026] No. 212). [[Link](https://www.gov.cn/zhengce/zhengceku/202611/content_7087391.htm)] [[PDF](https://www.gov.cn/zhengce/zhengceku/202611/P020261126606317070660.pdf)] [[Link](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_48dd1ca5a38f43bf944c2ba1b2bc522b.html)] [[Link](https://www.cntcm.com.cn/content/202611/27/c506965.html)]
 - [2026.11.19] The Shanghai Municipal Health Commission and the Shanghai Administration of Traditional Chinese Medicine issued the Implementation Plan for High-Quality Development of Traditional… [[Link](https://wsjkw.sh.gov.cn/zyygz2/20261119/5ddfb74bd99345c5a97619b324230e35.html)] [[Link](https://wsjkw.sh.gov.cn/zyygz2/20261124/b3aae808c20f46a19d6372a449948dde.html)]
 - [2026.11.18] On 18 November 2026, the China Academy of Chinese Medical Sciences reported that the National Data Administration had recently held a signing ceremony in Xiamen, Fujian, for task l… [[Link](https://www.cacms.ac.cn/news_dynamic/detail/5733.html)]
 - [2026.11.16] The Guizhou Provincial Administration of Traditional Chinese Medicine, the Guizhou Provincial Development and Reform Commission, and the Guizhou Provincial Health Commission issued… [[Link](https://atcm.guizhou.gov.cn/zwgk/gzhgfxwjsjk/gfxwjsjk/202611/t20261116_91110017.html)] [[Link](https://atcm.guizhou.gov.cn/zwgk/gzhgfxwjsjk/gfxwjsjk/202611/P020261116737025948797.docx)] [[Link](https://atcm.guizhou.gov.cn/jdhy/zcjd/202611/t20261118_91117164.html)] [[Link](https://atcm.guizhou.gov.cn/xwzx/zyyw/202611/t20261112_91101083.html)]
+- [2026.11.16] The Hebei Provincial Healthcare Security Administration and the Hebei Provincial Administration of Traditional Chinese Medicine have issued a notice establishing the 2026 provincia… [[（）](http://he.people.com.cn/n2/2026/1116/c192235-41751805.html)] [[Link](https://www.cntcm.com.cn/content/202611/26/c506946.html)]
 - [2026.11.11] The General Office of the Yunnan Provincial People's Government issued the Yunnan TCM Revitalization and Development Plan for the 15th Five-Year Plan period (Yun Zheng Ban Fa [2026… [[Link](https://www.yn.gov.cn/zwgk/zcwj/yzfb/202611/t20261111_4383311.html)]
 - [2026.11.10] The Hubei Medical Products Administration issued the Detailed Rules for the Registration and Filing of Medical Institution Preparations in Hubei Province (Hubei MPA Document No. [[Link](https://mpa.hubei.gov.cn/zfxxgk/zc/gfwj/202611/t20261112_6083969.shtml)] [[Link](https://mpa.hubei.gov.cn/zfxxgk/zc/zcjd_1/202611/t20261112_6083973.shtml)]
 - [2026.11.09] China News Service reported on 9 November 2026 that Shanghai Seventh People's Hospital made its first CIIE appearance and presented the Qiyuan TCM model, along with an AI face-diag… [[Link](https://www.chinanews.com.cn/jk/2026/11-09/10729099.shtml)]
@@ -1057,13 +1062,14 @@ Methods, evaluations, and systems only. Named domain LLMs live under Open models
 </details>
 
 <details>
-<summary>Evaluation (83): 基准和考试；要下载评测集走下面「数据集」</summary>
+<summary>Evaluation (84): 基准和考试；要下载评测集走下面「数据集」</summary>
 
 <details>
-<summary>2026 · 47</summary>
+<summary>2026 · 48</summary>
 
 - [*arXiv*] **OmniTongue: A Comprehensive MLLM Benchmark for Automated Tongue Diagnosis in Traditional Chinese Medicine** OmniTongue, a multimodal large-language-model benchmark for automated tongue diagnosis in traditional Chinese medicine, proposed by Liuyi Xu, Yun Guo, Shusheng Li, Xuewen Zhang, Yi… [Northeastern University] [[Paper](https://arxiv.org/abs/2611.22652)] [[PDF](https://arxiv.org/pdf/2611.22652)]
 - [*Frontiers in Digital Health*] **Zhou 等：面向临床落地的中医大语言模型评价思考（Perspective）** Zhou, Wang, Zhang, Bai, Sun, Liu, and Li publish a Perspective in Frontiers in Digital Health arguing that medical licensing-exam questions are convenient but insufficient benchmar… [[DOI](https://doi.org/10.3389/fdgth.2026.2009170)] [[Paper](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/full)]
+- [*Frontiers in Digital Health*] **Zhou et al. 2026: Clinically grounded evaluation of large language models for traditional Chinese medicine** Chongyun Zhou, Yifan Wang, Chuchu Zhang, Yichen Bai, Huajun Sun, Yang Liu and Haiyan Li published a Perspective in Frontiers in Digital Health on clinically grounded evaluation of… [Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences, Dongfang Hospital, Beijing University of Chinese Medicine, Monitoring and Statistical Research Center, National Administration of Traditional Chinese Medicine] [[Link](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/full)] [[PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/pdf)] [[DOI](https://doi.org/10.3389/fdgth.2026.2009170)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13774122/)]
 - [*Frontiers in Medicine*] **LEAF：大模型抽取症状后的多目标进化特征选择与可解释中医呼吸系证候辨证基准（Luo 等）** Luo, Ding, Zhang, Miao, and Shi present LEAF, a two-stage framework evaluated on 3,253 records and 14 respiratory syndromes from the public TCM-SD benchmark. [[DOI](https://doi.org/10.3389/fmed.2026.1990580)] [[Paper](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full)]
 - [*Future Internet (MDPI)*] **RAG+LoRA 中医执照考试推理架构** RAG+LoRA generative architecture with an 11,476-item Taiwan TCM licensing-exam dataset (2005-2025), raising accuracy from 61.0% to 89.0%+ (Future Internet, MDPI). [Chung Shan Medical University Hospital, Chung Shan Medical University] [[DOI](https://doi.org/10.3390/fi18060280)]
 - [*Scientific Data*] **辨证论治大模型基准数据集** Scientific Data benchmark for evaluating syndrome differentiation and treatment in large language models. [[DOI](https://doi.org/10.1038/s41597-026-07587-4)]
