@@ -1577,6 +1577,13 @@ ds-gbt-12346:
     effective on 26 November 2021, under the National Administration of Traditional Chinese Medicine.
     The official full-text disclosure system offers online preview and download. This is the standard
     page, not a separately packaged acupoint table.
+ds-acu361:
+  title_en: Acu361
+  summary_en: 3D coordinates of the 361 WHO standard acupoints (670 points; 309 bilateral codes on both sides,
+    52 on the midline), in millimetres on the skin of the openly licensed Z-Anatomy male body (1,709.5 mm tall).
+    A panel of seven acupuncturists agreed each location point by point. Includes the 14 meridian lines drawn
+    over the skin, 27 B-cun rulers and seven anatomical layers (2,812 named structures), in JSON, CSV and
+    GLB, with an online 3D explorer. Data CC BY-SA 4.0, code MIT.
 ds-gbt-15657:
   summary_en: Current Chinese national standard Classification and codes of diseases and patterns of traditional
     Chinese medicine, issued and effective on 11 October 2021, replacing GB/T 15657-1995, under the National

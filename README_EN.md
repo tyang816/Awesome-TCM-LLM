@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tyang816.github.io/zh/projects/tcm/) [![Project](https://img.shields.io/badge/Project-tyang816.github.io-informational)](https://tyang816.github.io/projects/tcm/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 122 news items, 119 models, 112 surveys, 73 patents, 209 datasets, 478 method papers, 117 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 122 news items, 119 models, 112 surveys, 73 patents, 210 datasets, 478 method papers, 117 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tyang816.github.io/projects/tcm/) · [Chinese catalog](https://tyang816.github.io/zh/projects/tcm/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -1679,7 +1679,7 @@ Grouped by use. Official sites that are down are marked “site down”; portals
 </details>
 
 <details>
-<summary>Knowledge graphs (24)</summary>
+<summary>Knowledge graphs (25)</summary>
 
 - **本草典开放数据** — Bilingual TCM seed data from the Bencao Dian editorial group, released under CC BY-SA 4.0 as directly downloadable JSON. [[Website](https://bencaodian.org/zh/about/data/)] [[Data](https://bencaodian.org/data/v1/herbs.json)]
 - **医宗金鉴知识三元组** — 25,571 knowledge triples extracted from the Golden Mirror of Medicine, covering medicinals, formulas, diseases, acupoints, and theory across 1,105 relation types. [[Dataset](https://doi.org/10.57760/sciencedb.013fv)]
@@ -1687,6 +1687,7 @@ Grouped by use. Official sites that are down are marked “site down”; portals
 - **TCM Disease-Pattern-Symptom-Herb KG v2** — Version 2.0 semantic knowledge graph linking diseases, patterns, symptoms, and herbs, released as node and edge CSV files. [[Dataset](https://zenodo.org/records/18173423)]
 - **LingShu** — Symptom-centric contextual KG bridging TCM and biomedicine (~17.33M entities, ~39.47M relations including triples and contextual quadruples), with a portal for visualization, reaso… [[Paper](https://arxiv.org/abs/2608.20402)] [[Website](http://www.tcmkg.com/)]
 - **Chinese Herbal Efficacy Relations** — Structured herb–efficacy relations converted from classical TCM efficacy wording for knowledge-graph construction, formula-efficacy prediction, and herb–symptom association. [[Dataset](https://zenodo.org/records/18207409)]
+- **Acu361** — 3D coordinates of the 361 WHO standard acupoints (670 points; 309 bilateral codes on both sides, 52 on the midline), in millimetres on the skin of the openly licensed Z-Anatomy mal… [[Zenodo](https://zenodo.org/records/24448794)] [[DOI](https://doi.org/10.5281/zenodo.24448101)] [[GitHub](https://github.com/Elwyn921/Acu361)] [[HF](https://huggingface.co/datasets/EWAN921/Acu361)] [[Website](https://elwyn921.github.io/Acu361/)]
 - **TCM-MKG** — Open multidimensional TCM knowledge graph of terminology, herbal pieces, and medicinal properties. [[Data](https://zenodo.org/records/15395588)] [[Paper](https://doi.org/10.1016/j.jpha.2025.101342)]
 - **OpenTCM-KG** — OpenTCM gynecology classics KG (~48k entities / ~152k relations). [[Code](https://github.com/OpenTCM01/OpenTCM)] [[Paper](https://arxiv.org/abs/2504.20118)]
 - **AcuKG** — Knowledge graph of medical acupuncture assembled from guidelines, literature, trials, and ontology mapping. [[Paper](https://doi.org/10.1093/jamia/ocaf179)]
