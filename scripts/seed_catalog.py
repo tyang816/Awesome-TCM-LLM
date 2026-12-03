@@ -172,7 +172,7 @@ def main(output: Path = OUT, force: bool = False) -> int:
             "description_zh": "开源中医模型、数据、论文、专利精选，也带一点相关中文医疗资源。",
             "description_en": "Curated open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources.",
             "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
-            "portal_url": "https://tyang816.github.io/projects/tcm/",
+            "portal_url": "https://tcmlm.cn/",
             "updated_at": VERIFIED,
             "catalog_version": 1,
         },

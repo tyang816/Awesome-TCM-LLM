@@ -2,11 +2,11 @@
 
 **语言 / Language:** [中文](README.md) | [English](README_EN.md)
 
-![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tyang816.github.io/zh/projects/tcm/) [![Project](https://img.shields.io/badge/Project-tyang816.github.io-informational)](https://tyang816.github.io/projects/tcm/)
+![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
 开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 129 条新闻、119 个模型、115 篇综述、73 件专利、209 个数据集、481 篇方法论文、119 门公开课，以及 [517 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
 
-[项目页](https://tyang816.github.io/projects/tcm/) · [中文项目页](https://tyang816.github.io/zh/projects/tcm/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
+[项目页](https://tcmlm.cn/) · [中文项目页](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
 
 ## 先看这里
 
@@ -1992,5 +1992,5 @@
 
 ---
 
-要搜索或按标签筛，用[项目页](https://tyang816.github.io/zh/projects/tcm/)。说明写在 [Wiki](wiki/Home.md)。
+要搜索或按标签筛，用[项目页](https://tcmlm.cn/)。说明写在 [Wiki](wiki/Home.md)。
 改条目请编辑 `data/catalog.yml`，再运行 `python3 scripts/build_readme.py`，不要直接改这个 README。

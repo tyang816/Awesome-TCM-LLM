@@ -9,11 +9,8 @@ url: "https://github.com/tyang816/Awesome-TCM-LLM"
 repository-code: "https://github.com/tyang816/Awesome-TCM-LLM"
 related-identifiers:
   - type: url
-    value: "https://tyang816.github.io/zh/projects/tcm/"
-    description: "TCM models, data, papers, and patents (Chinese)"
-  - type: url
-    value: "https://tyang816.github.io/projects/tcm/"
-    description: "TCM models, data, papers, and patents (English)"
+    value: "https://tcmlm.cn/"
+    description: "TCM models, data, papers, and patents (official site)"
   - type: url
     value: "https://tyang816.github.io/zh/"
     description: "Author homepage (Chinese)"

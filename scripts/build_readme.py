@@ -25,8 +25,8 @@ WIKI_DIR = ROOT / "wiki"
 
 SITE_ZH = "https://tyang816.github.io/zh/"
 SITE_EN = "https://tyang816.github.io/"
-DEFAULT_PORTAL = "https://tyang816.github.io/projects/tcm/"
-PORTAL_ZH = "https://tyang816.github.io/zh/projects/tcm/"
+DEFAULT_PORTAL = "https://tcmlm.cn/"
+PORTAL_ZH = "https://tcmlm.cn/"
 WIKI_HOME = "https://github.com/tyang816/Awesome-TCM-LLM/wiki"
 
 DATASET_SECTION_ORDER_ZH = [
@@ -472,7 +472,7 @@ def badges() -> str:
         "![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  "
         "![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) "
         f"[![中文门户](https://img.shields.io/badge/中医资源-门户-blue)]({PORTAL_ZH}) "
-        f"[![Project](https://img.shields.io/badge/Project-tyang816.github.io-informational)]({DEFAULT_PORTAL})"
+        f"[![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)]({DEFAULT_PORTAL})"
     )
 
 

@@ -11,4 +11,4 @@
 - [[FAQ]]
 - [[About]]
 
-[GitHub 仓库](https://github.com/tyang816/Awesome-TCM-LLM) · [项目页](https://tyang816.github.io/zh/projects/tcm/)
+[GitHub 仓库](https://github.com/tyang816/Awesome-TCM-LLM) · [项目页](https://tcmlm.cn/)
