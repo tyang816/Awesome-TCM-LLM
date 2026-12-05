@@ -9202,6 +9202,30 @@
       "verified_at": "2026-10-10"
     },
     {
+      "id": "ds-acu361",
+      "name": "Acu361",
+      "type": "dataset",
+      "year": 2026,
+      "section": "知识图谱",
+      "summary_zh": "WHO 2008 标准 361 个经穴（670 个点：309 个双侧穴左右各一，52 个在中线）的三维坐标，单位毫米，标在开源解剖模型 Z-Anatomy 男性人体（身高 1709.5 毫米）的皮肤上。每个位置由七位针灸师组成的专家组逐穴讨论后商定。附 14 条经脉体表连线、27 把骨度尺和七层解剖结构（2812 个命名结构），提供 JSON、CSV、GLB 和在线三维浏览器。数据 CC BY-SA 4.0，代码 MIT。",
+      "tags": [
+        "dataset",
+        "kg"
+      ],
+      "links": {
+        "Zenodo": "https://zenodo.org/records/24448794",
+        "概念DOI": "https://doi.org/10.5281/zenodo.24448101",
+        "GitHub": "https://github.com/Elwyn921/Acu361",
+        "HF": "https://huggingface.co/datasets/EWAN921/Acu361",
+        "网站": "https://elwyn921.github.io/Acu361/"
+      },
+      "orgs": [
+        "普渡大学"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-02"
+    },
+    {
       "id": "ds-gbt-15657",
       "name": "GB/T 15657-2021",
       "type": "dataset",
