@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "items": [
     {
       "id": "news-202609-27",
@@ -35791,6 +35791,191 @@
       },
       "status": "published",
       "verified_at": "2026-12-05"
+    },
+    {
+      "id": "news-202612-tianjin-15th-plan",
+      "name": "天津市卫生健康委、市发展改革委印发《天津市中医药事业发展“十五五”规划》",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.04",
+      "orgs": [
+        "天津市卫生健康委员会",
+        "天津市发展和改革委员会"
+      ],
+      "summary_zh": "天津市卫生健康委、市发展改革委联合印发《天津市中医药事业发展“十五五”规划》。规划提出坚持建设“国内领先、世界知名”中医药强市，明确到2030年与社会主义现代化大都市相适应的中医药服务领域实现全覆盖，部署健全服务体系、增强健康服务能力、深化中西医协同、促进传承创新、建设人才队伍、推动数智化转型升级、加快文化繁荣、深化区域协同开放、提升治理能力和筑牢发展根基等10方面重点任务、40项举措。国家中医药管理局官网“各地动态”2026-12-04列出该消息，并链向局官方微信文章（来源标注为健康天津）。本次打开了该局官方微信第一方报道页和各地动态列表页。天津市政务网政策文件栏目今夜仍可见2025年版流感方案等文件，但未见该专项规划正文或通知页。",
+      "tags": [
+        "policy"
+      ],
+      "links": {
+        "国家中医药局微信": "https://mp.weixin.qq.com/s/GE9gjgAFcTgwH6y7kQbkaw",
+        "各地动态": "http://www.natcm.gov.cn/xinxifabu/gedidongtai/index.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "news-202612-tianjin-influenza-tcm-scheme",
+      "name": "天津市卫生健康委印发《天津市冬春季流感中医药防治方案（2026年版）》",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.01",
+      "orgs": [
+        "天津市卫生健康委员会"
+      ],
+      "summary_zh": "12月1日，天津市卫生健康委印发《天津市冬春季流感中医药防治方案（2026年版）》。国家中医药管理局官方微信刊发的中国中医药报报道（实习记者梁昕）写明：方案结合天津地域气候和近期病例特点，按预防、成人与儿童辨证治疗、恢复期调护及拔罐、刮痧、针刺艾灸、儿童推拿等外治方法作出安排。国家中医药管理局官网“各地动态”2026-12-04列出该消息。本次打开了局官方微信第一方报道页和各地动态列表页。天津政务网政策文件栏目今夜仍列出2025年版方案通知，未见2026年版官方文件页。",
+      "tags": [
+        "policy"
+      ],
+      "links": {
+        "国家中医药局微信": "https://mp.weixin.qq.com/s/exPwbmY-oDkjQKP-VAraJw",
+        "各地动态": "http://www.natcm.gov.cn/xinxifabu/gedidongtai/index.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "news-202612-guizhou-influenza-tcm-scheme",
+      "name": "贵州省中医药管理局、省卫生健康委印发《贵州省流行性感冒中医药防治参考方案（2026年修订版）》",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.02",
+      "orgs": [
+        "贵州省中医药管理局",
+        "贵州省卫生健康委员会"
+      ],
+      "summary_zh": "贵州省中医药管理局、省卫生健康委联合印发《贵州省流行性感冒中医药防治参考方案（2026年修订版）》。省中医药局官网通知页载明成文日期为2026年12月2日，上网时间为2026-12-03，主送各市州卫生健康局（中医药主管部门）、贵安新区社会事业管理局和省有关医疗机构，供临床一线中医师参考。方案参照国家卫生健康委《流行性感冒诊疗方案（2025年版）》中医部分，结合贵州地理环境和人群体质，并融入民族医药特色，给出成人与儿童预防方，以及食疗、足浴、推拿、香佩和健身功法等预防手段；治疗设通用方与分型处方，覆盖轻症、重症及恢复期。本次打开了贵州省中医药管理局第一方通知页（含方案正文）。国家中医药管理局官方微信亦刊有中国中医药报报道。",
+      "tags": [
+        "policy"
+      ],
+      "links": {
+        "通知全文": "https://atcm.guizhou.gov.cn/xwzx/tzgg/202612/t20261203_91171185.html",
+        "国家中医药局微信": "https://mp.weixin.qq.com/s/ThtmP6HEmgpZfWY0aNGksg"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "news-202611-iso-tcm-intl-standards",
+      "name": "市场监管总局网站：我国牵头制定的ISO 24825中草药标准物质通则和ISO/TS 25427杵针器具国际标准发布",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.11.10",
+      "orgs": [
+        "国家市场监督管理总局"
+      ],
+      "summary_zh": "市场监管总局官网2026年11月10日“媒体聚焦”转发中国新闻网消息称，我国牵头制定的ISO 24825《中医药—中草药标准物质建立通则》是全球首个中草药标准物质国际标准，系统构建“标准药材—标准提取物—标准品”全链条规范；ISO/TS 25427《中医药—杵针器具》则为国家级非遗杵针疗法的器具规定了结构、尺寸、材质、重量、硬度和表面粗糙度等指标。报道还写明，市场监管总局等部门将继续围绕中药材、中医器具和中医药信息学等领域推动国际标准转化。本次打开了市场监管总局官网该报道页。ISO官网标准详情页今夜遇到验证页，未能打开。这是国际标准发布进展报道，不是新的国内强制性标准文本。",
+      "tags": [
+        "policy"
+      ],
+      "links": {
+        "市场监管总局": "https://www.samr.gov.cn/xw/mtjj/art/2026/art_991fa3b6bb954b93800cb4e7817fe28b.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "zggs-han2026-cervical-dl-llm",
+      "name": "韩昶晓等：颈椎病中医诊疗深度学习模型与大语言模型的对比分析",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.10",
+      "orgs": [
+        "中国中医科学院望京医院",
+        "数智中医防治骨与关节退行性疾病北京市重点实验室",
+        "北京布雨科技有限公司"
+      ],
+      "venue": "中国骨伤",
+      "doi": "10.12200/j.issn.1003-0034.20251040",
+      "summary_zh": "韩昶晓、伏敏睿、邹金桥、彭博辰、杨光奕、李红桃、刘广伟、卜宪峥、朱立国、冯敏山在《中国骨伤》2026年第39卷第10期发表的研究（DOI 10.12200/j.issn.1003-0034.20251040，页码1005—1011）。通讯作者为冯敏山。文章在100例真实门诊颈椎病病例上比较Transformer多标签深度学习模型与经持续预训练和LoRA微调的Qwen2.5-7B-Instruct大模型：诊断分型准确率分别为93.0%和95.0%，主证准确率分别为89.0%和91.0%，兼证准确率分别为35.0%和67.0%；处方组成Jaccard相似度以深度学习模型更高，个体化专家评分则以微调大模型更高。作者认为标准化任务中深度学习更稳，复杂辨证和个体化诊疗中微调大模型更优。本次打开了《中国骨伤》官网论文页，题名、完整作者署名、单位、年期页码、中英文摘要和DOI齐全。Crossref今夜仍返回404，但DOI解析已指向该官方论文页。",
+      "tags": [
+        "method"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.12200/j.issn.1003-0034.20251040",
+        "论文": "http://www.zggszz.com/zggszzcn/ch/reader/view_abstract.aspx?file_no=20261007"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "surv-guo2026-ai-multimodal-tcm",
+      "name": "Guo等：Advancing the modernization of traditional Chinese medicine through artificial intelligence and multimodal data integration",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.01.26",
+      "orgs": [
+        "The First Affiliated Hospital of Shenzhen University",
+        "Wu Zhengzhi Academician Workstation, Ningbo College of Health Sciences",
+        "Hunan University of Traditional Chinese Medicine"
+      ],
+      "venue": "Chinese Medicine",
+      "doi": "10.1186/s13020-025-01194-y",
+      "summary_zh": "Guo Pengfei、Jiang Mengmeng、Hu Shengquan、Jiang Qianqian、Li Limin、Wu Junhong、Ma Yucui、Wu Zhengzhi在Chinese Medicine发表的综述（DOI 10.1186/s13020-025-01194-y，PMCID PMC12833950，发表日期2026-01-26，CC BY 4.0）。作者单位包括深圳大学第一附属医院、宁波卫生职业技术学院吴正治院士工作站和湖南中医药大学。文章从中医药多尺度数据、研发、诊疗和大语言模型四个维度综述机器学习、深度学习、知识图谱、自然语言处理和LLM的应用，讨论靶点发现、天然产物虚拟筛选、辨证和辅助处方等，并指出数据标准化、质量、结构化与跨学科融合仍是主要挑战。本次打开了PMC官方论文页（题名、作者、单位、摘要、关键词、DOI和开放获取全文PDF）。这与已收录的贺宇翔等《集成技术》综述不是同一篇。",
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-025-01194-y",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12833950/",
+        "PDF": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12833950/pdf/13020_2025_Article_1194.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "arxiv-chen2026-syndrome-synergy-safety",
+      "name": "Chen等：Syndrome, Synergy, and Safety: Structured Reasoning and Knowledge-Driven Alignment for TCM Prescription Generation",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.09.22",
+      "venue": "arXiv",
+      "summary_zh": "Chen Zheng、Du ZhiCheng、Li Haoxuan、Qin Peiwu于2026年9月22日提交的arXiv预印本（arXiv:2609.25755）。文章针对大模型生成中药处方时理法方药推理不可审计、缺乏随证加减的随访调整、以及十八反等配伍禁忌约束不足三个缺口，提出SFT→PG-CoT→Dynamic→K-RL四阶段框架，用范式约束的思维链蒸馏、患者轨迹动态微调和基于确定性药规的DPO对齐。作者报告在12个微调模型和6个零样本基线上，处方质量较零样本基线明显提升，其中7B规模的Mistral-7B在三项中医评价指标上超过零样本GPT-5。本次打开了arXiv摘要页。文中尚未给出同行评议期刊DOI，按预印本收录。",
+      "tags": [
+        "method"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2609.25755",
+        "PDF": "https://arxiv.org/pdf/2609.25755"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "arxiv-wang2026-tcm-visual-diagnosis",
+      "name": "Wang等：Evidence-Based Intelligent Diagnostic and Therapeutic Visualization System with Large Language Models",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.08.28",
+      "venue": "arXiv",
+      "summary_zh": "Wang Yunhan、Wang Yuda、Tu Zhiying、Song Mingqiang、Song Li、Li Kun、Chu Dianhui、Zhang Bolin的arXiv预印本（arXiv:2606.06869，v1于2026-06-05提交，本版本v2于2026-08-28修订）。文章提出面向中医辨证论治的知识增强可视化诊疗系统：以包含241个证型、1263个症状和2485条关系的Neo4j知识图谱为约束，结合精确/语义/模糊/大模型核验的四阶段症状匹配、信息增益驱动的主动问诊，以及AI插图、三维经络穴位模型和循证文献的多模态治法呈现；并报告知识图谱约束使非规范输出下降32%，30例配对评价中诊断信任度等指标有所提升。本次打开了arXiv摘要页。文中尚未给出同行评议期刊DOI，按预印本收录。",
+      "tags": [
+        "method"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2606.06869",
+        "PDF": "https://arxiv.org/pdf/2606.06869"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "id": "course-bszy-acupuncture",
+      "name": "保山中医药高等专科学校《针灸学》国家高等教育智慧教育平台课程（耿樱等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.21",
+      "orgs": [
+        "保山中医药高等专科学校"
+      ],
+      "summary_zh": "保山中医药高等专科学校在国家高等教育智慧教育平台开设《针灸学》课程，开课平台为智慧树，教师包括耿樱、杨淳、赵云龙、张维平、张院宝等。平台页显示开课时间为2026-07-21至2027-01-20，周期27周，状态为开课中，页面更新日期为2026-12-06。课程分基础篇、技能篇等，覆盖针灸学发展简史、经络腧穴总论与十二经脉、奇经八脉、常用经外奇穴、临床定位及毫针等技术内容。这是高校正式建设的在线开放课程，与该校已收录的《高黎贡山中医药食智慧》不是同一门课。本次打开了智慧教育平台第一方课程页。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/671ace5316d8a05eedca2629"
+      },
+      "status": "published",
+      "verified_at": "2026-12-06"
     }
   ]
 }
