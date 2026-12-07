@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "items": [
     {
       "id": "news-202609-27",
@@ -35976,6 +35976,196 @@
       },
       "status": "published",
       "verified_at": "2026-12-06"
+    },
+    {
+      "id": "news-202612-lijiangbin-tcm-data-sharing",
+      "name": "新华社《经济参考报》：厉将斌谈建设中医药高质量数据集、推进数据共享流通利用",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.07",
+      "orgs": [
+        "国家中医药管理局监测统计中心"
+      ],
+      "summary_zh": "新华社《经济参考报》2026年12月7日报道（记者赵月），国家中医药管理局监测统计中心主任厉将斌12月4日在海南博鳌2026新华健康产业高质量发展大会“跨界融合、经典焕新”分论坛上，作题为“建设中医药行业高质量数据集推进数据共享流通利用”的主题分享。报道写明：中医药已积累临床诊疗、名老中医传承、典籍文献和中药资源等数据，但存在“散、乱、差”、难以直接用于人工智能训练等问题；2026年对该中心面向全国133家中医药机构的专项问卷调查显示，仅14家完成数据产品在数据交易所挂牌登记，31家开展数据资产入表探索，29家建立数据资产管理办法，数据流通整体仍处起步阶段。报道归纳机构“不想、不敢、不会流通”的困局，并介绍武汉市中医医院、杭州市中医院等典型实践。厉将斌透露，监测统计中心正牵头推进中医药高质量数据共享流通利用试点建设，目前已有48个项目纳入试点范围。本次打开了经济参考网第一方报道页。这与已收录的2026年11月5日人民网关于数据要素大赛新增中医药独立赛道的访谈不是同一篇报道，不替换原条目。",
+      "tags": [
+        "policy",
+        "data",
+        "ai"
+      ],
+      "links": {
+        "经济参考报": "http://jjckb.xinhuanet.com/20261207/8c3ffe0e14354cf4bae5e5859cbb614e/c.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "news-202612-xinhua-digital-yaogong",
+      "name": "新华社：本草启智，药房上线“数字药工”",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.02",
+      "orgs": [
+        "新华社"
+      ],
+      "summary_zh": "新华社2026年12月2日电（记者田晓航、余佩璇）报道，人工智能和自动化系统正进入中药房、中药生产车间和药材种植端，推动“数字药工”覆盖配伍禁忌筛查、智能调剂、个性化煎煮、封装贴签和全程追溯。报道介绍了北京东华原智慧中药房自动化产线、浙江厚达智慧共享中药房系统用人工智能动态计算加水量等实践，并写明：截至2025年底，山东省建成90家智慧共享中药房，辐射1900余家医疗机构；安徽省县域智慧共享中药房覆盖率达93%以上。报道还述及国药太极涪陵制药厂等“灯塔工厂”和种植端智能农机，并援引中国工程院院士张伯礼及工业和信息化部等六部门《关于推动历史经典产业高质量发展的意见》中关于支持建设智慧药房、加快应用人工智能大模型解析传统工艺原理的部署。本次打开了新华网第一方报道页。这是中药产业数智化落地进展的权威通讯，不是单一企业宣传稿。",
+      "tags": [
+        "policy",
+        "ai"
+      ],
+      "links": {
+        "新华网": "http://www.news.cn/20261202/443ef0441d7c4351992a1718cf5d7847/c.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "news-202611-shanxi-wm-tcm-integration",
+      "name": "山西省卫生健康委、省疾控局印发《山西省综合医院中西医协同融合能力提升行动方案（2026—2030年）》",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.11.23",
+      "orgs": [
+        "山西省卫生健康委员会",
+        "山西省疾病预防控制局"
+      ],
+      "summary_zh": "山西省卫生健康委、省疾病预防控制局印发《山西省综合医院中西医协同融合能力提升行动方案（2026—2030年）》（晋卫中医药综合发〔2026〕2号）。省卫生健康委官网通知页载明成文日期为2026年11月23日，上网时间为2026-12-07，页面含通知和方案正文。方案提出到2027年省级中西医协同“旗舰”医院、科室建设取得阶段性成效，到2030年二级以上公立综合医院设置中医临床科室的比例达到99%，至少建成10个省级“旗舰”医院、50个省级“旗舰”科室，并制定推广约100个中西医结合诊疗方案；同时部署电子病历采集中医诊疗信息、中药药事服务、西学中培养、急危重症协同救治和重点人群服务等任务。通知写明该方案是为贯彻国家卫生健康委、国家中医药局、国家疾控局《综合医院中西医协同能力提升行动方案（2026—2030年）》（国卫医政发〔2026〕16号）等文件。本次打开了山西省卫生健康委第一方通知页。国家层面16号文件今夜未检索到可打开的官方全文页，故暂不单列国家标准文本，本条只收录已核实的山西省实施方案。这与已收录的山西省中医药“十五五”规划不是同一文件。",
+      "tags": [
+        "policy"
+      ],
+      "links": {
+        "通知全文": "https://wjw.shanxi.gov.cn/tzgg/gsgg/202612/t20261207_10280504.shtml"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "surv-li2026-llm-tcm-knowledge-practice",
+      "name": "Li等：Large language models linking traditional Chinese medicine knowledge and clinical practice",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.10.08",
+      "orgs": [
+        "Zhejiang Provincial People's Hospital, Hangzhou Medical College",
+        "Hangzhou Normal University",
+        "Zhejiang University of Technology",
+        "Mayo Clinic",
+        "Jiangxi University of Traditional Chinese Medicine"
+      ],
+      "venue": "Chinese Medicine",
+      "doi": "10.1186/s13020-026-01489-8",
+      "summary_zh": "Chenyue Li、Xiaoli Zhang、Longjun Zhu、Bin Zhu、Chu Chu、Xiaodi Li、Yuening Yao、Yuqun Zeng、Jianlan Zheng在Chinese Medicine发表的综述（DOI 10.1186/s13020-026-01489-8，PMCID PMC13647801，发表日期2026-10-08，CC BY 4.0，文章编号227）。通讯作者为Yuening Yao、Yuqun Zeng和Jianlan Zheng。作者单位包括浙江省人民医院（杭州医学院附属人民医院）肾病中心与转化医学中心、杭州师范大学临床医学院、浙江工业大学药学院、Mayo Clinic人工智能与信息学系，以及江西中医药大学附属医院重症医学科。文章沿数据构建、知识增强与多模态建模、领域训练与微调、评测和咨询/辨证/方药支持、教育与科研等应用场景，综述大语言模型连接中医药知识与临床实践的研究进展，并讨论可解释性、安全性和标准化评测不足等限制。本次打开了PubMed书目记录、Crossref记录和PMC官方论文页（题名、完整作者署名、单位、摘要、关键词和DOI齐全）。这与已收录的Han等Chinese Medicine scoping review、Guo等多模态综述不是同一篇。",
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-026-01489-8",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647801/",
+        "PDF": "https://link.springer.com/content/pdf/10.1186/s13020-026-01489-8.pdf",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42850622/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "mr-wang2026-tcm-llm-eval",
+      "name": "Wang等：Rethinking large language model evaluation in traditional Chinese medicine: toward quality-grounded standards and fine-grained assessment",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.09.10",
+      "orgs": [
+        "北京中医药大学"
+      ],
+      "venue": "Medical Review",
+      "doi": "10.1515/mr-2026-0006",
+      "summary_zh": "Huaiyu Wang、Ji Wang、Qi Wang在Medical Review（2021）2026年第6卷第5期发表的评述（DOI 10.1515/mr-2026-0006，PMCID PMC13690056，页码435—438，电子出版日期2026-09-10）。作者单位为北京中医药大学中医体质与治未病研究院望齐学堂，通讯作者为Huaiyu Wang。文章指出当前中医大模型评测常依赖未加筛选的古籍或网络文本、以单一个案对照专家意见，以及粗粒度对错或Likert打分，难以暴露关键临床错误；并主张以国家标准、行业规范、规划教材、药典和规模化高质量病例形成的共识作为权威知识参照，将辨证论治拆分为可评分的最小单元，优先识别可能导致医疗伤害的关键错误。本次打开了PMC官方论文页和PubMed书目记录（题名、作者、单位、摘要、卷期页码和DOI齐全）。这是方法与评测框架评述，不是系统综述，故按论文资源收录。",
+      "tags": [
+        "method",
+        "benchmark"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1515/mr-2026-0006",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13690056/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42923809/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "course-xmu-acupuncture",
+      "name": "厦门大学《针灸学》国家高等教育智慧教育平台课程（孟宪军）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.09.06",
+      "orgs": [
+        "厦门大学"
+      ],
+      "summary_zh": "厦门大学医学院中医系孟宪军在国家高等教育智慧教育平台开设《针灸学》课程，开课平台为爱课程（中国大学MOOC）。平台页显示开课高校为厦门大学，开课教师为孟宪军，开课时间为2026-09-06至2026-12-28，周期17周，状态为开课中，页面更新日期为2026-12-07。课程面向高校学生、中西医专业医生和针灸爱好者，内容分针灸发展史、十四经穴与经外奇穴、针灸操作方法，以及头面躯体痛症、内妇儿科和五官急症等临床病症治疗四个部分。这是高校正式建设的在线开放课程。本次打开了智慧教育平台第一方课程页。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/66ce5a4f711dc30c3476e8bd"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "course-njutcm-acupuncture",
+      "name": "南京中医药大学《针灸学》中国大学MOOC课程",
+      "type": "resource",
+      "year": 2026,
+      "orgs": [
+        "南京中医药大学"
+      ],
+      "summary_zh": "南京中医药大学在中国大学MOOC（爱课程）开设本科必修课《针灸学》，课程编号NJUTCM-1001754311。官方课程页写明课程覆盖经络腧穴、刺灸方法和针灸治疗，强调床边教学、临床见习实习与实践操作，并列出梁繁荣、王华主编《针灸学》（第十版，十四五规划教材）为指定教材。这是高校正式建设的在线开放课程，与已收录的河南中医药大学、成都中医药大学、保山中医药高等专科学校等《针灸学》课程不是同一门课。本次打开了爱课程第一方课程页。智慧教育平台镜像页今夜请求超时，故不以未打开页面补写教师名单。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/NJUTCM-1001754311"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "course-cacms-tcm-morphology",
+      "name": "张启明《中医形态学》国家高等教育智慧教育平台与学堂在线课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.23",
+      "summary_zh": "《中医形态学》在国家高等教育智慧教育平台和学堂在线开课，开课教师为张启明，开课平台为学堂在线。智慧教育平台课程页显示开课时间为2026-07-23至2027-01-12，周期25周，状态为开课中，页面更新日期为2026-12-07，已有5000人以上选课。课程以五藏十五种功能为线索梳理系统解剖学成果，讨论固定结构与流变结构、功能协同的调控结构和功能节律的关系结构，并设绪论至第七章及期末考试等系统教学内容。平台课程页今夜未列出开课高校。这是体系完整的正式在线课程，不是营销短视频。本次打开了国家高等教育智慧教育平台第一方课程页。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://www.chinaooc.com.cn/course/65aeefdbbb5c5a8025763c2b",
+        "课程镜像": "https://www.chinaooc.com.cn/course/66a033f4711dc30c34ab81bb"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "course-shutcm-decrypt-neijing",
+      "name": "上海中医药大学、北京中医药大学、湖南中医药大学《解密黄帝内经》国家高等教育智慧教育平台课程（王庆其等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.08.01",
+      "orgs": [
+        "上海中医药大学",
+        "北京中医药大学",
+        "湖南中医药大学"
+      ],
+      "summary_zh": "上海中医药大学、北京中医药大学、湖南中医药大学跨校共建的国家级一流课程《解密黄帝内经》，在国家高等教育智慧教育平台开课，开课平台为智慧树，教师为王庆其、熊继柏、翟双庆、胡鸿毅、邹纯朴、陈子杰。智慧教育平台课程页显示开课时间为2026-08-01至2026-12-31，周期22周，状态为开课中，页面更新日期为2026-12-07，已有10万人以上选课。课程覆盖《黄帝内经》的由来与现代意义、天人合一、阴阳五行、精气神、藏象、诊法、发病观、三因制宜和治未病养生等内容。智慧树课程首页亦列出同一教师团队和学校，并显示2026秋冬学期已运行、页面更新于2026-12-07。这是名家参与、体系完整的高校正式课程，与已收录的安徽中医药大学《走近黄帝内经》、各校《内经选读》以及北京中医药大学翟双庆《内经》概论课程不是同一门课。本次打开了智慧教育平台第一方课程页和智慧树课程首页。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/63604cd396788f54b7676b24",
+        "课程镜像": "https://www.chinaooc.com.cn/course/6439d4b3af1f1b5d3ed16dbc",
+        "智慧树": "https://coursehome.zhihuishu.com/courseHome/1000006638"
+      },
+      "status": "published",
+      "verified_at": "2026-12-07"
     }
   ]
 }
