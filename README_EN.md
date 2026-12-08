@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 142 news items, 119 models, 120 surveys, 73 patents, 210 datasets, 490 method papers, 126 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 143 news items, 119 models, 120 surveys, 73 patents, 210 datasets, 490 method papers, 132 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -297,11 +297,12 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 ## News
 
 <details>
-<summary>142 items; recent: 新华社《经济参考报》：厉将斌谈建设中医药 · 天津市卫生健康委、市发展改革委印发《天津 · 贵州省中医药管理局、省卫生健康委印发《贵</summary>
+<summary>143 items; recent: 国家卫生健康委、国家中医药局、国家疾控局 · 新华社《经济参考报》：厉将斌谈建设中医药 · 天津市卫生健康委、市发展改革委印发《天津</summary>
 
 <details>
-<summary>2026 · 105</summary>
+<summary>2026 · 106</summary>
 
+- [2026.12.08] On 8 December 2026 at 11:07, XinhuaNet published the Notice on Issuing the Action Plan for Improving the Capacity of General Hospitals for Integrated Traditional Chinese and Wester… [[Link](https://www.news.cn/politics/20261208/84e69211b409477b845d44c03a907b02/c.html)] [[Link](https://www.news.cn/politics/20261208/035cbb105a534685a09c0bb66a28a262/c.html)]
 - [2026.12.07] Economic Information Daily, a Xinhua News Agency newspaper, reported on 7 December 2026 (reporter Zhao Yue) that Li Jiangbin, director of the Monitoring and Statistics Centre of th… [[Link](http://jjckb.xinhuanet.com/20261207/8c3ffe0e14354cf4bae5e5859cbb614e/c.html)]
 - [2026.12.04] The Tianjin Municipal Health Commission and the Tianjin Municipal Development and Reform Commission jointly issued the 15th Five-Year Plan for the Development of Traditional Chines… [[Link](https://mp.weixin.qq.com/s/GE9gjgAFcTgwH6y7kQbkaw)] [[Link](http://www.natcm.gov.cn/xinxifabu/gedidongtai/index.html)]
 - [2026.12.02] The Guizhou Provincial Administration of Traditional Chinese Medicine and the Guizhou Provincial Health Commission jointly issued the Guizhou Reference Plan for Traditional Chinese… [[Link](https://atcm.guizhou.gov.cn/xwzx/tzgg/202612/t20261203_91171185.html)] [[Link](https://mp.weixin.qq.com/s/ThtmP6HEmgpZfWY0aNGksg)]
@@ -1764,7 +1765,7 @@ Grouped by use. Official sites that are down are marked “site down”; portals
 Open courses, lecture series, and other first-hand, verifiable learning links; videos are not downloaded. University, hospital, society, and other systematically organized courses are preferred.
 
 <details>
-<summary>China University MOOC (65)</summary>
+<summary>China University MOOC (66)</summary>
 
 **Beijing University of Chinese Medicine (13)**
 - **北京中医药大学《《内经》概论及脏腑理论与运用》中国大学MOOC课程（翟双庆）** A China University MOOC course, An Introduction to the Neijing and the Theory and Application of the Zang-Fu Organs, taught by Zhai Shuangqing of Beijing University of Chinese Medi… [[Course](https://www.icourse163.org/course/BUCM-1206404805)]
@@ -1815,8 +1816,9 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 - **广州中医药大学《精讲精学中医基础理论》中国大学MOOC课程（严灿）** A China University MOOC course titled Intensive Study of the Fundamental Theories of Traditional Chinese Medicine, taught by Yan Can of Guangzhou University of Chinese Medicine. [[Course](https://www.icourse163.org/course/GZZYY-1461246162)]
 - **广州中医药大学《走进针灸》中国大学MOOC课程（李敏等）** A China University MOOC introductory course on acupuncture, taught by Li Min, Feng Shulan, Liu Rong, Zhang Liang, Hao Yan and Lin Han of Guangzhou University of Chinese Medicine. [[Course](https://www.icourse163.org/course/GZZYY-1207553806)]
 
-**Jinan University (4)**
+**Jinan University (5)**
 - **暨南大学《中医与诊断—学做自己的医生》中国大学MOOC课程（孙立）** A China University MOOC course, Chinese Medicine and Diagnosis: Learn to Be Your Own Physician, taught by Sun Li of Jinan University. [[Course](https://www.icourse163.org/course/JNU-1001682002)]
+- **暨南大学《中医养生与亚健康防治》国家高等教育智慧教育平台与智慧树课程（孙升云等）** Jinan University offers the course TCM Health Preservation and Sub-health Prevention on the National Smart Education Platform for Higher Education, with Zhihuishu as the offering p… [[Course](https://higher.smartedu.cn/course/69e7f3ca6c1cfb58c38caa3b)] [[Zhihuishu](https://coursehome.zhihuishu.com/courseHome/1000007221)] [[MOOC](https://www.icourse163.org/course/JNU-1002338005)]
 - **暨南大学《中医基础理论》中国大学MOOC课程（陈利国）** A China University MOOC course on Fundamental Theories of Traditional Chinese Medicine, taught by Chen Liguo of Jinan University. [[Course](https://www.icourse163.org/course/JNU-1206450825)]
 - **暨南大学《中药药理学-学做自己的调理师》中国大学MOOC课程（聂红）** A China University MOOC course, Pharmacology of Chinese Medicinals: Learn to Be Your Own Regulator, taught by Nie Hong of Jinan University. [[Course](https://www.icourse163.org/course/JNU-1207127805)]
 - **暨南大学《实用针灸学——经络养生与康复》中国大学MOOC课程（朱明敏等）** A China University MOOC course, Practical Acupuncture: Meridian-Based Health Cultivation and Rehabilitation, taught by Zhang Yimin, Zhu Mingmin, Ma Qingyu, Qing Peng and Zhao Cangh… [[Course](https://www.icourse163.org/course/JNU-1207451803)]
@@ -1878,16 +1880,20 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 </details>
 
 <details>
-<summary>Zhihuishu (5)</summary>
+<summary>Zhihuishu (7)</summary>
 
-**上海中医药大学 (1)**
+**上海中医药大学 (2)**
 - **上海中医药大学、北京中医药大学、湖南中医药大学《解密黄帝内经》国家高等教育智慧教育平台课程（王庆其等）** Shanghai University of Traditional Chinese Medicine, Beijing University of Chinese Medicine and Hunan University of Chinese Medicine jointly offer the national first-class course D… [[Course](https://higher.smartedu.cn/course/63604cd396788f54b7676b24)] [[Link](https://www.chinaooc.com.cn/course/6439d4b3af1f1b5d3ed16dbc)] [[Zhihuishu](https://coursehome.zhihuishu.com/courseHome/1000006638)]
+- **上海中医药大学《中医各家学说》智慧树课程（尚力、严世芸等）** Shanghai University of Traditional Chinese Medicine offers the course Schools of Thought in Traditional Chinese Medicine on Zhihuishu. [[Zhihuishu](https://coursehome.zhihuishu.com/courseHome/1000009018)]
 
 **天津中医药大学 (1)**
 - **天津中医药大学《中药化学》国家高等教育智慧教育平台课程（邓雁如等）** A Chemistry of Chinese Medicines course from Tianjin University of Traditional Chinese Medicine, taught by Deng Yanru, Qiu Feng, Wang Lili, Wang Lining and Zhao Qiduo, recorded on… [[Course](https://www.chinaooc.com.cn/course/671ad0f316d8a05eedca2d0a)] [[Zhihuishu](https://coursehome.zhihuishu.com/courseHome/1000009015/467958/26)]
 
 **Anhui University of Chinese Medicine (1)**
 - **安徽中医药大学《医古文》智慧树课程（卜菲菲、张雪梅、王硕建）** An open Zhihuishu course, Medical Classical Chinese (Yiguwen), offered by Anhui University of Chinese Medicine and taught by Bu Feifei, Zhang Xuemei, and Wang Shuojian. [[Course](https://www.chinaooc.com.cn/course/671ad41616d8a05eedca3bca)] [[Zhihuishu](https://coursehome.zhihuishu.com/courseHome/1000050200/455682/26)]
+
+**Shandong University of Traditional Chinese Medicine (1)**
+- **山东中医药大学《中国传统文化与中医学》智慧树课程（郑红等）** Shandong University of Traditional Chinese Medicine offers the course Chinese Traditional Culture and Traditional Chinese Medicine on Zhihuishu, taught by Zheng Hong, Zhang Qingxia… [[Zhihuishu](https://coursehome.zhihuishu.com/courseHome/1000008201)]
 
 **浙江中医药大学 (1)**
 - **浙江中医药大学《中医妇科学研究进展》公开课（章勤等）** Zhejiang Chinese Medical University offers Advances in TCM Gynecology, taught by Zhang Qin, Zhao Hongli, Wang Suxia, Zhang Yiqun, Fang Xiaohong and Lou Yiyun. [[Link](https://higher.smartedu.cn/course/690528a15345b68214576597)] [[Zhihuishu](https://coursehome.zhihuishu.com/courseHome/1000072941)]
@@ -1910,12 +1916,13 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 </details>
 
 <details>
-<summary>ChinaOOC (27)</summary>
+<summary>ChinaOOC (29)</summary>
 
-**Chengdu University of Traditional Chinese Medicine (6)**
+**Chengdu University of Traditional Chinese Medicine (7)**
 - **成都中医药大学《中医内科学》国家高等教育智慧教育平台课程（谢春光等）** A national Smart Education Platform / XuetangX open course on Internal Medicine of TCM, taught by Xie Chunguang, Wang Fei, Zhang Yi, Li Shengtao, Yang Han, Sun Honghui, Wang Haison… [[Course](https://www.chinaooc.com.cn/course/6882a86816c43a09c0f96650)] [[Link](https://higher.smartedu.cn/course/6882a86816c43a09c0f96650)]
 - **成都中医药大学《中医老年病学》国家高等教育智慧教育平台课程（王飞等）** A national Smart Education Platform / XuetangX open course on TCM Geriatrics, taught by Wang Fei, Wu Wenbin, Yang Han, Zhang Yi, Zeng Jinhao, Chen Xiaomei, Hu Quan, Li Bin, Li Xuep… [[Course](https://www.chinaooc.com.cn/course/6786eb86225d72705e5dc08b)] [[Link](https://higher.smartedu.cn/course/6786eb86225d72705e5dc08b)]
 - **成都中医药大学《中医药学概论》国家高等教育智慧教育平台课程（黄立华等）** Chengdu University of Traditional Chinese Medicine open course Introduction to Chinese Medicine, taught by Huang Lihua, Jiang Miao, Dai Ou, Chen Lin, Song Juxian, Wang Jian, Zhang… [[Course](https://www.chinaooc.com.cn/course/67883d34225d72705e64399c)] [[Link](https://higher.smartedu.cn/course/67883d34225d72705e64399c)]
+- **成都中医药大学《推拿学》国家高等教育智慧教育平台课程（彭德忠等）** Chengdu University of Traditional Chinese Medicine offers the course Tuina (Chinese therapeutic massage) on the National Smart Education Platform for Higher Education, with Xuetang… [[Course](https://www.chinaooc.com.cn/course/66a96cc8711dc30c34d55201)]
 - **成都中医药大学《温病学》国家高等教育智慧教育平台课程（冯全生等）** A national Smart Education Platform / XuetangX open course on Warm Disease (Wenbing), taught by Feng Quansheng, Guo Yinling, Zheng Xiuli, Wang Haozhong, Liu Xiyang, Wang Baojia and… [[Course](https://www.chinaooc.com.cn/course/6786eca3225d72705e5dc3a6)] [[Link](https://higher.smartedu.cn/course/6786eca3225d72705e5dc3a6)]
 - **成都中医药大学《老年护理学》国家高等教育智慧教育平台课程（高静等）** A national Smart Education Platform / XuetangX open course on Geriatric Nursing, taught by Gao Jing, Yang Jing, Wu Chenxi, Bai Dingxi, Yang Xiangyu and Liang Qingfang of Chengdu Un… [[Course](https://www.chinaooc.com.cn/course/6786f0c0225d72705e5dd376)] [[Link](https://higher.smartedu.cn/course/6786f0c0225d72705e5dd376)]
 - **成都中医药大学《走进藏医药》国家高等教育智慧教育平台课程（王天虹、张丹）** Chengdu University of Traditional Chinese Medicine open course Approaching Tibetan Medicine, taught by Wang Tianhong and Zhang Dan. [[Course](https://www.chinaooc.com.cn/course/6786eceb225d72705e5dc493)]
@@ -1962,6 +1969,9 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 **湖北中医药大学 (1)**
 - **湖北中医药大学《伤寒论》国家高等教育智慧教育平台课程（李家庚、梅国强等）** Hubei University of Chinese Medicine open course Treatise on Cold Damage (Shanghan Lun), taught by Li Jiageng, Mei Guoqiang, Cheng Zhaoren, Qiu Mingyi, Liu Songlin, Fan Xun, Tao Ch… [[Course](https://www.chinaooc.com.cn/course/671ad2d216d8a05eedca344d)] [[Link](https://higher.smartedu.cn/course/671ad2d216d8a05eedca344d)]
 
+**湖南中医药大学 (1)**
+- **湖南中医药大学《方剂学解读》国家高等教育智慧教育平台课程（袁振仪等）** Hunan University of Chinese Medicine offers the course Interpreting Formulary Studies (Fangjixue Jiedu) on the National Smart Education Platform for Higher Education, with Zhihuish… [[Course](https://www.chinaooc.com.cn/course/671acfff16d8a05eedca2a37)]
+
 **西南民族大学 (1)**
 - **西南民族大学《中国民族药物学》国家高等教育智慧教育平台课程（刘圆等）** Southwest Minzu University open course Chinese Ethnopharmacology, taught by Liu Yuan, Li Ying, Li Wenbing, Huang Yanfei, Zhang Shaoshan, Yang Zhengming, Zhang Zhifeng and a large t… [[Course](https://www.chinaooc.com.cn/course/68b0cd28d5f9b8b6cf7c981c)]
 
@@ -1974,7 +1984,7 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 </details>
 
 <details>
-<summary>Other platforms (23)</summary>
+<summary>Other platforms (24)</summary>
 
 **湖南中医药大学 (3)**
 - **湖南中医药大学《中医诊断学》国家高等教育智慧教育平台课程（胡志希等）** Hunan University of Chinese Medicine open course Diagnostics of Traditional Chinese Medicine, taught by Hu Zhixi, Liu Wanghua, Jian Weixiong, Li Lin, Liang Hao, Li Jinxia, Ling Zhi… [[Course](https://higher.smartedu.cn/course/671ad15816d8a05eedca2e4e)]
@@ -1988,6 +1998,10 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 **Anhui University of Chinese Medicine (2)**
 - **安徽中医药大学《中药学》国家高等教育智慧教育平台课程（王玉凤等）** A national Smart Education Platform / Zhihuishu open course on Chinese Materia Medica, taught by Wang Yufeng, Li Feng, Yang Qingshan, Luo Mengxi, Tan Hui, Shen Ting, Song Tingting,… [[Course](https://higher.smartedu.cn/course/671ad08d16d8a05eedca2bc4)]
 - **安徽中医药大学《走近黄帝内经》国家高等教育智慧教育平台课程（牛淑平）** A national Smart Education Platform / Zhihuishu general-education open course, Approaching the Huangdi Neijing, taught by Niu Shuping of Anhui University of Chinese Medicine. [[Course](https://higher.smartedu.cn/course/69e7e8a96c1cfb58c38c6e7e)]
+
+**Guangzhou University of Chinese Medicine (2)**
+- **广州中医药大学《伤寒论》国家高等教育智慧教育平台课程（李赛美等）** Guangzhou University of Chinese Medicine offers the course Treatise on Cold Damage (Shanghan Lun) on the National Smart Education Platform for Higher Education, with Xueyin Online… [[Course](https://higher.smartedu.cn/course/65e64e51bb5c5a802567127a)]
+- **广州中医药大学《针灸治疗学》国家高等教育智慧教育平台课程（林涵等）** A national Smart Education Platform / XuetangX open course on Acupuncture Therapeutics, taught by Lin Han, Li Min, Li Yang, Yuan Qing, Xu Yunxiang, Li Jing, Huang Xiuwen and Huang… [[Course](https://higher.smartedu.cn/course/63bde8daaf1f1b5d3ecf6487)]
 
 **浙江中医药大学 (2)**
 - **浙江中医药大学《推拿保健与养生》国家高等教育智慧教育平台课程（吕立江等）** A national Smart Education Platform / Zhihuishu open course on Tuina for Health Care and Cultivation, taught by Lü Lijiang, Xu Li, Xie Yuanjun, Wang Xiaodong, Yao Benshun and Zhu B… [[Course](https://higher.smartedu.cn/course/671acb9516d8a05eedca205b)]
@@ -2008,9 +2022,6 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 
 **厦门大学 (1)**
 - **厦门大学《针灸学》国家高等教育智慧教育平台课程（孟宪军）** Xiamen University offers the MOOC Acupuncture and Moxibustion on the National Smart Education Platform for Higher Education, with iCourse (Chinese University MOOC) as the offering… [[Course](https://higher.smartedu.cn/course/66ce5a4f711dc30c3476e8bd)]
-
-**Guangzhou University of Chinese Medicine (1)**
-- **广州中医药大学《针灸治疗学》国家高等教育智慧教育平台课程（林涵等）** A national Smart Education Platform / XuetangX open course on Acupuncture Therapeutics, taught by Lin Han, Li Min, Li Yang, Yuan Qing, Xu Yunxiang, Li Jing, Huang Xiuwen and Huang… [[Course](https://higher.smartedu.cn/course/63bde8daaf1f1b5d3ecf6487)]
 
 **Chengdu University of Traditional Chinese Medicine (1)**
 - **成都中医药大学《针灸学》国家高等教育智慧教育平台课程（梁繁荣等）** A national Smart Education Platform / XuetangX open course on Acupuncture and Moxibustion, taught by Liang Fanrong, Zeng Fang, Wu Ping, Zhu Yihui, Yang Jie, Zhou Haiyan and Chen Ji… [[Course](https://higher.smartedu.cn/course/66a031c4711dc30c34ab782a)]
