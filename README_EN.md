@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 143 news items, 119 models, 120 surveys, 73 patents, 210 datasets, 490 method papers, 132 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 143 news items, 119 models, 120 surveys, 77 patents, 210 datasets, 490 method papers, 137 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -674,11 +674,14 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide—not a dump of herbal-formula patents.
 
 <details>
-<summary>73 patents, grouped by publication year</summary>
+<summary>77 patents, grouped by publication year</summary>
 
 <details>
-<summary>2026 · 33</summary>
+<summary>2026 · 37</summary>
 
+- [*CN123030661A*] **基于多模型异构融合与知识图谱的中医药文献挖掘系统** The applicant is shown on Google Patents as Air Force Medical University; inventors Miao Cui, Kang Xiaoning, Dong Youfei, Lin Yao, Zhang Huan and Qin Songbai. [[Patent](https://patents.google.com/patent/CN123030661A/zh)]
+- [*CN123143065A*] **基于因果知识图谱的LLM中医辅助诊疗方法、介质和设备** Filed by Xiamen University; inventors Lai Zhaohong, Luo Chengjie, Cai Jiamou, He Jiezhou and Luo Zhiming. The abstract describes constructing a medical causal knowledge graph. [[Patent](https://patents.google.com/patent/CN123143065A/zh)]
+- [*CN122245648B*] **基于知识图谱与大模型双驱动的中医诊疗协同方法** The applicant is shown on Google Patents as Sichuan Futaimei Technology Co ltd; inventor Wang Gang. [Sichuan Futaimei Technology Co ltd] [[Grant](https://patents.google.com/patent/CN122245648B/zh)] [[Publication](https://patents.google.com/patent/CN122245648A/zh)]
 - [*CN122531762A*] **基于生成式模拟医案构建的定制化中医处方推荐大模型** A rule engine enumerates structured TCM features, an LLM turns them into simulated cases, and those cases fine-tune a customized prescription model (published, not granted). [[Patent](https://patents.google.com/patent/CN122531762A/zh)]
 - [*CN122529089A*] **TCM dialogue generation with a large language model and long-term memory** Generates personalized TCM dialogue from a long-term memory bank and user portrait (published, not granted). [Hangzhou Wangchai Technology] [[Patent](https://patents.google.com/patent/CN122529089A/zh)]
 - [*CN122508432A*] **一种面向中医药知识图谱的综合质量评估方法** Sends a small sample to a TCM-tuned large model for a preliminary quality check of a TCM knowledge graph (published, not granted). [[Patent](https://patents.google.com/patent/CN122508432A/zh)]
@@ -699,6 +702,7 @@ TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system p
 - [*CN121436111B*] **一种基于多模态数据融合的中医智能辨证模型训练系统及方法** Organizes diagnosis through symptom chains, pattern-factor scores, logical combinations and contradiction checks. Granted 15 May 2026 and listed Active. [Daan Health Technology Beijing Co ltd] [[Patent](https://patents.google.com/patent/CN121436111B/zh)]
 - [*CN122091073A*] **Multi-task joint optimization for TCM prescription generation** A pretrained LLM predicts herb sequences and herb sets jointly, with extra weight on rare herbs (published, not granted). [Hangzhou Dianzi University] [[Patent](https://eureka.patsnap.com/patent/CN122091073A)]
 - [*CN122050683A*] **一种基于图注意力网络与大语言模型的中药处方生成方法** Herbal prescription generation is cast as multi-label classification, with graph attention and an LLM modeling drug synergy and contraindications. Published on 15 May 2026. [[Patent](https://patents.google.com/patent/CN122050683A/zh)]
+- [*CN121565375B*] **基于知识图谱的中药配方智能推荐与安全监控系统** The applicant is shown on Google Patents as Zhejiang Chinese Medical University; inventors Zhang Xinping, Shi Nan, Shi Senlin and Zhang Shouzhong. [[Grant](https://patents.google.com/patent/CN121565375B/zh)] [[Publication](https://patents.google.com/patent/CN121565375A/zh)]
 - [*CN121862376A*] **Knowledge-graph and LLM system for TCM syndrome-differentiation QA** Chunks classics and cases, extracts a graph, then retrieves local and global keywords for syndrome-differentiation answers (published, not granted). [Nanjing University of Posts and Telecommunications] [[Patent](https://patents.google.com/patent/CN121862376A/zh)]
 - [*CN121687367A*] **Structured evidence-subgraph RAG for TCM herb recommendation** Multi-hop evidence subgraphs plus Hopfield associative retrieval for herb recommendation, with graph constraints against hallucination (published, not granted). [Zhejiang Chinese Medical University] [[Patent](https://patents.google.com/patent/CN121687367A/zh)]
 - [*CN121743505A*] **Knowledge-enhanced generation of TCM case commentaries** Retrieves knowledge-graph subgraphs, then writes case notes along etiology, treatment principles, formulas, and prognosis (published, not granted). [Zhejiang University] [[Patent](https://patents.google.com/patent/CN121743505A/zh)]
@@ -1765,7 +1769,7 @@ Grouped by use. Official sites that are down are marked “site down”; portals
 Open courses, lecture series, and other first-hand, verifiable learning links; videos are not downloaded. University, hospital, society, and other systematically organized courses are preferred.
 
 <details>
-<summary>China University MOOC (66)</summary>
+<summary>China University MOOC (68)</summary>
 
 **Beijing University of Chinese Medicine (13)**
 - **北京中医药大学《《内经》概论及脏腑理论与运用》中国大学MOOC课程（翟双庆）** A China University MOOC course, An Introduction to the Neijing and the Theory and Application of the Zang-Fu Organs, taught by Zhai Shuangqing of Beijing University of Chinese Medi… [[Course](https://www.icourse163.org/course/BUCM-1206404805)]
@@ -1782,7 +1786,8 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 - **北京中医药大学《温病学》中国大学MOOC课程（谷晓红）** A China University MOOC course on warm-disease theory, taught by Gu Xiaohong of Beijing University of Chinese Medicine. The official course page was opened in this pass. [[Course](https://www.icourse163.org/course/BUCM-1474575165)]
 - **北京中医药大学《针灸学导论》中国大学MOOC课程（马文珠）** A China University MOOC introductory course on acupuncture and moxibustion, taught by Ma Wenzhu of Beijing University of Chinese Medicine. [[Course](https://www.icourse163.org/course/BUCM-387004)]
 
-**Nanjing University of Chinese Medicine (10)**
+**Nanjing University of Chinese Medicine (11)**
+- **南京中医药大学《中医内科学》国家高等教育智慧教育平台与中国大学MOOC课程（薛博瑜等）** Nanjing University of Chinese Medicine offers the course TCM Internal Medicine on the National Smart Education Platform for Higher Education, with iCourse (Chinese University MOOC)… [[Course](https://higher.smartedu.cn/course/69b5ce9695df98bb27d648dd)] [[MOOC](https://www.icourse163.org/course/NJUTCM-1001755354)]
 - **南京中医药大学《中医诊断学》中国大学MOOC课程（徐征）** A China University MOOC course on TCM diagnostics, taught by Xu Zheng of Nanjing University of Chinese Medicine. The official course page was opened in this pass. [[Course](https://www.icourse163.org/course/NJUTCM-1463994165)]
 - **南京中医药大学《中药化学》中国大学MOOC课程（陈勇等）** A China University MOOC course on Chemistry of Chinese Medicinals, taught by Chen Peidong, Zhou Guisheng, Wang Honglan, Zhou Junfei, Chen Yong, Gao Mingliang and Liang Qiaoli of Na… [[Course](https://www.icourse163.org/course/NJUTCM-1463949161)]
 - **南京中医药大学《中药学》中国大学MOOC课程（唐德才）** A China University MOOC course on Chinese materia medica, taught by Tang Decai of Nanjing University of Chinese Medicine. [[Course](https://www.icourse163.org/course/NJUTCM-1001752319)]
@@ -1823,16 +1828,17 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 - **暨南大学《中药药理学-学做自己的调理师》中国大学MOOC课程（聂红）** A China University MOOC course, Pharmacology of Chinese Medicinals: Learn to Be Your Own Regulator, taught by Nie Hong of Jinan University. [[Course](https://www.icourse163.org/course/JNU-1207127805)]
 - **暨南大学《实用针灸学——经络养生与康复》中国大学MOOC课程（朱明敏等）** A China University MOOC course, Practical Acupuncture: Meridian-Based Health Cultivation and Rehabilitation, taught by Zhang Yimin, Zhu Mingmin, Ma Qingyu, Qing Peng and Zhao Cangh… [[Course](https://www.icourse163.org/course/JNU-1207451803)]
 
+**Shandong University of Traditional Chinese Medicine (4)**
+- **山东中医药大学《中医基础理论》中国大学MOOC课程（郑红）** A China University MOOC course on Fundamental Theories of Traditional Chinese Medicine, taught by Zheng Hong of Shandong University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/SDUTCM-1450194213)]
+- **山东中医药大学《中医膏方学》中国大学MOOC课程（范磊等）** Shandong University of Traditional Chinese Medicine open course TCM Herbal Paste Formulas (Gao Fang), taught by Fan Lei, Teng Jialin, Guo Ruihua, Song Yongmei and Zhang Wenyu. [[Course](https://www.icourse163.org/course/SDUTCM-1002857002)] [[Link](https://www.chinaooc.com.cn/course/67afc774225d72705e22c3ac)]
+- **山东中医药大学《中药学》国家高等教育智慧教育平台与中国大学MOOC课程（王加锋等）** Shandong University of Traditional Chinese Medicine offers the course Chinese Materia Medica (Zhongyaoxue) on the National Smart Education Platform for Higher Education, with iCour… [[Course](https://higher.smartedu.cn/course/69a0c76f95df98bb27659819)] [[MOOC](https://www.icourse163.org/course/SDUTCM-1450181199)]
+- **山东中医药大学《实验针灸学》中国大学MOOC课程（张晶）** Shandong University of Traditional Chinese Medicine open course Experimental Acupuncture and Moxibustion, taught by Zhang Jing. [[Course](https://www.icourse163.org/course/SDUTCM-1002860002)] [[Link](https://www.chinaooc.com.cn/course/66d8e5f4711dc30c34a6ee2c)]
+
 **Fujian University of Traditional Chinese Medicine (4)**
 - **福建中医药大学《中医健康理念》中国大学MOOC课程（李灿东）** A China University MOOC general-education course on TCM concepts of health, taught by Li Candong of Fujian University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/FJZYY-1205912818)]
 - **福建中医药大学《中医运动疗法--易筋经》中国大学MOOC课程（鄢行辉）** A China University MOOC course on TCM exercise therapy focused on Yijinjing, taught by Yan Xinghui of Fujian University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/FJZYY-1206075802)]
 - **福建中医药大学《内经选读》中国大学MOOC课程（高嘉骏）** A China University MOOC selected-readings course on the Inner Canon, taught by Gao Jiajun of Fujian University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/FJZYY-1206624802)]
 - **福建中医药大学《小儿推拿学》中国大学MOOC课程（林丽莉）** A China University MOOC course on Paediatric Tuina, taught by Lin Lili of Fujian University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/FJZYY-1206143810)]
-
-**Shandong University of Traditional Chinese Medicine (3)**
-- **山东中医药大学《中医基础理论》中国大学MOOC课程（郑红）** A China University MOOC course on Fundamental Theories of Traditional Chinese Medicine, taught by Zheng Hong of Shandong University of Traditional Chinese Medicine. [[Course](https://www.icourse163.org/course/SDUTCM-1450194213)]
-- **山东中医药大学《中医膏方学》中国大学MOOC课程（范磊等）** Shandong University of Traditional Chinese Medicine open course TCM Herbal Paste Formulas (Gao Fang), taught by Fan Lei, Teng Jialin, Guo Ruihua, Song Yongmei and Zhang Wenyu. [[Course](https://www.icourse163.org/course/SDUTCM-1002857002)] [[Link](https://www.chinaooc.com.cn/course/67afc774225d72705e22c3ac)]
-- **山东中医药大学《实验针灸学》中国大学MOOC课程（张晶）** Shandong University of Traditional Chinese Medicine open course Experimental Acupuncture and Moxibustion, taught by Zhang Jing. [[Course](https://www.icourse163.org/course/SDUTCM-1002860002)] [[Link](https://www.chinaooc.com.cn/course/66d8e5f4711dc30c34a6ee2c)]
 
 **浙江中医药大学 (3)**
 - **浙江中医药大学《中医护理学》中国大学MOOC课程（孙秋华）** A China University MOOC course on TCM Nursing, taught by Sun Qiuhua of Zhejiang Chinese Medical University. [[Course](https://www.icourse163.org/course/ZJZYY-1449634164)]
@@ -1904,7 +1910,7 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 </details>
 
 <details>
-<summary>XuetangX (3)</summary>
+<summary>XuetangX (4)</summary>
 
 **Guangzhou University of Chinese Medicine (2)**
 - **广州中医药大学《中医临床思维方法》国家高等教育智慧教育平台课程（杨志敏等）** A Methods of Clinical Thinking in TCM course from Guangzhou University of Chinese Medicine, taught by Yang Zhimin, Gao Yanxiang, Zhou Dengwei and Hu Tianxiang, recorded on the nati… [[Course](https://www.chinaooc.com.cn/course/6786ed95225d72705e5dc6a9)] [[Link](https://next.xuetangx.com/course/gzucm10051004628/31380935)]
@@ -1912,6 +1918,9 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 
 **山西中医药大学 (1)**
 - **山西中医药大学《傅青主女科》理论与方药学堂在线课程（宗惠）** Associate Professor Zong Hui and colleagues at the Department of Gynecology, First Clinical College, Shanxi University of Chinese Medicine, offer the graduate course Theory and For… [[Course](https://www.xuetangx.com/course/sxtcmP10051015795)] [[Link](https://news.sxtcm.edu.cn/info/1212/20671.htm)]
+
+**贵州中医药大学 (1)**
+- **贵州中医药大学《方剂学》国家高等教育智慧教育平台与学堂在线课程（周静等）** Guizhou University of Traditional Chinese Medicine offers the course Formulary Studies (Fangjixue) on the National Smart Education Platform for Higher Education, with XuetangX as t… [[Course](https://higher.smartedu.cn/course/69811ab395df98bb27c3beb3)] [[Link](https://next.xuetangx.com/course/gyctcm10051004018/31379071)]
 
 </details>
 
@@ -1984,16 +1993,17 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 </details>
 
 <details>
-<summary>Other platforms (24)</summary>
+<summary>Other platforms (26)</summary>
+
+**上海中医药大学 (3)**
+- **上海中医药大学《中医骨伤科学》国家高等教育智慧教育平台课程（詹红生等）** Shanghai University of Traditional Chinese Medicine open course TCM Traumatology and Orthopedics, taught by Zhan Hongsheng, Zhang Hu, Shi Ying and Zheng Yuxin. [[Course](https://higher.smartedu.cn/course/6a88d234b44e493c761b387e)]
+- **上海中医药大学《中药学》国家高等教育智慧教育平台课程（杨柏灿等）** Shanghai University of Traditional Chinese Medicine offers the course Chinese Materia Medica (Zhongyaoxue) on the National Smart Education Platform for Higher Education, with PMPH… [[Course](https://higher.smartedu.cn/course/622aca50bee70ef79f43df68)] [[Link](http://www.pmphmooc.com/#/moocDetails?courseID=38812)]
+- **上海中医药大学《揭开中医思维之秘》国家高等教育智慧教育平台课程（张挺等）** Shanghai University of Traditional Chinese Medicine open course Uncovering the Secrets of Chinese Medical Thinking, taught by Zhang Ting, Chen Huijuan and Zhu Lingling. [[Course](https://higher.smartedu.cn/course/671ad06916d8a05eedca2b5b)]
 
 **湖南中医药大学 (3)**
 - **湖南中医药大学《中医诊断学》国家高等教育智慧教育平台课程（胡志希等）** Hunan University of Chinese Medicine open course Diagnostics of Traditional Chinese Medicine, taught by Hu Zhixi, Liu Wanghua, Jian Weixiong, Li Lin, Liang Hao, Li Jinxia, Ling Zhi… [[Course](https://higher.smartedu.cn/course/671ad15816d8a05eedca2e4e)]
 - **湖南中医药大学《中医适宜技术》国家高等教育智慧教育平台课程（刘迈兰等）** A national Smart Education Platform / Zhihuishu open course on TCM Appropriate Techniques, taught by Liu Mailan, Zhang Guoshan, Luo Jian, Li Nan, Tang Yulan, Ouyang Lizhi and Fang… [[Course](https://higher.smartedu.cn/course/643885ceaf1f1b5d3ed1569f)]
 - **湖南中医药大学《手护健康-推拿学精粹》国家高等教育智慧教育平台课程（彭亮等）** A national Smart Education Platform / Zhihuishu open course, Hands Guarding Health: Essentials of Tuina, taught by Peng Liang, Wang Dejun, Chen Chutao, Li Wu, Yu Juan, Yang Zhou, L… [[Course](https://higher.smartedu.cn/course/64388500af1f1b5d3ed149ed)]
-
-**上海中医药大学 (2)**
-- **上海中医药大学《中医骨伤科学》国家高等教育智慧教育平台课程（詹红生等）** Shanghai University of Traditional Chinese Medicine open course TCM Traumatology and Orthopedics, taught by Zhan Hongsheng, Zhang Hu, Shi Ying and Zheng Yuxin. [[Course](https://higher.smartedu.cn/course/6a88d234b44e493c761b387e)]
-- **上海中医药大学《揭开中医思维之秘》国家高等教育智慧教育平台课程（张挺等）** Shanghai University of Traditional Chinese Medicine open course Uncovering the Secrets of Chinese Medical Thinking, taught by Zhang Ting, Chen Huijuan and Zhu Lingling. [[Course](https://higher.smartedu.cn/course/671ad06916d8a05eedca2b5b)]
 
 **Anhui University of Chinese Medicine (2)**
 - **安徽中医药大学《中药学》国家高等教育智慧教育平台课程（王玉凤等）** A national Smart Education Platform / Zhihuishu open course on Chinese Materia Medica, taught by Wang Yufeng, Li Feng, Yang Qingshan, Luo Mengxi, Tan Hui, Shen Ting, Song Tingting,… [[Course](https://higher.smartedu.cn/course/671ad08d16d8a05eedca2bc4)]
@@ -2031,6 +2041,9 @@ Open courses, lecture series, and other first-hand, verifiable learning links; v
 
 **甘肃中医药大学 (1)**
 - **甘肃中医药大学《中医诊断学》国家高等教育智慧教育平台课程（万生芳等）** Gansu University of Chinese Medicine open course Diagnostics of Traditional Chinese Medicine, taught by Wan Shengfang, Jia Yuxin, Li Rongke, Wang Xiaorong, Liang Jianqing and Zhang… [[Course](https://higher.smartedu.cn/course/66219f5fbb5c5a80256b0dcb)]
+
+**Fujian University of Traditional Chinese Medicine (1)**
+- **福建中医药大学《中医基础理论》国家高等教育智慧教育平台与学银在线课程（周丽、纪立金）** Fujian University of Traditional Chinese Medicine offers the course Basic Theory of TCM (online course, 2026. [[Course](https://higher.smartedu.cn/course/66e8b4b5711dc30c34eeed40)] [[Link](https://www.xueyinonline.com/detail/265373870)]
 
 **贵州中医药大学 (1)**
 - **贵州中医药大学《临床中药学（中药学）》国家高等教育智慧教育平台课程（刘顶鼎等）** Guizhou University of Traditional Chinese Medicine open course Clinical Chinese Materia Medica (Chinese Materia Medica), taught by Liu Dingding, Liu Jinzhe, Chen Fang, Li Xuzhao, Z… [[Course](https://higher.smartedu.cn/course/67b7b119225d72705e48e366)]
