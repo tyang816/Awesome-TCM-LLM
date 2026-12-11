@@ -26,6 +26,7 @@ GENERATED_FILES = (
     ROOT / "wiki" / "Datasets.md",
     ROOT / "wiki" / "Benchmarks.md",
     ROOT / "wiki" / "People.md",
+    ROOT / "wiki" / "Expert.md",
 )
 
 ALLOWED_SECTIONS = {
@@ -44,6 +45,16 @@ ALLOWED_SECTIONS = {
     "高校",
     "产业",
     "医院",
+    "临床规范",
+    "标准",
+    "药典与质量规范",
+    "医保与药品目录",
+    "经典名方与制剂",
+    "古籍与医案",
+    "传承与人才",
+    "科研与项目",
+    "民族医药与国际化",
+    "药材与产业",
 }
 
 
@@ -61,6 +72,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Datasets.md": build_readme.build_wiki_datasets(buckets),
         ROOT / "wiki" / "Benchmarks.md": build_readme.build_wiki_benchmarks(buckets),
         ROOT / "wiki" / "People.md": build_readme.build_wiki_people(buckets),
+        ROOT / "wiki" / "Expert.md": build_readme.build_wiki_expert(buckets),
     }
     for path in GENERATED_FILES:
         if not path.exists():

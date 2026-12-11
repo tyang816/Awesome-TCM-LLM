@@ -2,14 +2,14 @@
   "meta": {
     "title": "Awesome-TCM-LLM",
     "title_zh": "开源中医模型、数据、论文、专利",
-    "description_zh": "开源中医模型、数据、论文、专利精选，并收录中医药人工智能导师。",
-    "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors.",
+    "description_zh": "开源中医模型、数据、论文、专利精选，并收录中医药人工智能导师与专家常查资料。",
+    "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "items": [
     {
       "id": "news-202609-27",
@@ -36812,6 +36812,328 @@
       },
       "status": "published",
       "verified_at": "2026-12-11"
+    },
+    {
+      "id": "expert-tcm-standard-system-2025",
+      "name": "中医药标准体系表（2025年版）",
+      "type": "expert",
+      "section": "标准",
+      "year": 2025,
+      "date": "2025.11.26",
+      "orgs": [
+        "国家中医药管理局综合司"
+      ],
+      "summary_zh": "国家中医药管理局综合司印发《中医药标准体系表（2025年版）》（国中医药综法监函〔2025〕269号，成文2025年11月26日），用于指导中医药国家标准、行业标准制修订，按基础、技术、管理、工作四类标准子体系定位紧缺度与优先级。本次打开了四川省中医药管理局转载的国家中医药管理局官网通知全文，以及中国中医药科技发展中心行业动态页。",
+      "tags": [
+        "policy",
+        "standard"
+      ],
+      "links": {
+        "四川省中医药管理局": "https://sctcm.sc.gov.cn/sctcm/gjxwj/2025/12/2/af789446ecb24138a5147ce233c0799e.shtml",
+        "中国中医药科技发展中心": "https://cstdccm.cn/?m=home&c=View&a=index&aid=267"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-gbt-33414-2026-acupoint-paste",
+      "name": "GB/T 33414-2026 穴位贴敷用药规范",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.03.31",
+      "orgs": [
+        "国家市场监督管理总局",
+        "国家标准化管理委员会",
+        "国家中医药局"
+      ],
+      "summary_zh": "推荐性国家标准《穴位贴敷用药规范》（GB/T 33414-2026），2026年3月31日发布、2026年10月1日实施，主管部门与归口为国家中医药局。全国标准信息公共服务平台标准详情页可核验标准号、中英文名称、状态与日期。",
+      "tags": [
+        "standard"
+      ],
+      "links": {
+        "国家标准信息公共服务平台": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6301701FEE180E9FB749CB74DB75D0BB"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-chp-2025-promulgation",
+      "name": "国家药监局 国家卫生健康委关于颁布2025年版《中华人民共和国药典》的公告（2025年第29号）",
+      "type": "expert",
+      "section": "药典与质量规范",
+      "year": 2025,
+      "date": "2025.03.20",
+      "orgs": [
+        "国家药监局",
+        "国家卫生健康委"
+      ],
+      "summary_zh": "国家药监局、国家卫生健康委发布公告（2025年第29号，成文2025年3月20日），颁布2025年版《中华人民共和国药典》。中国政府网国务院部门文件库可打开该公告页面。",
+      "tags": [
+        "policy",
+        "pharmacopoeia"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/zhengce/zhengceku/202503/content_7015682.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-chp-2025-implementation",
+      "name": "国家药监局关于实施2025年版《中华人民共和国药典》有关事宜的公告（2025年第32号）",
+      "type": "expert",
+      "section": "药典与质量规范",
+      "year": 2025,
+      "date": "2025.03.25",
+      "orgs": [
+        "国家药监局"
+      ],
+      "summary_zh": "国家药监局公告（2025年第32号，成文2025年3月25日）明确2025年版《中国药典》自2025年10月1日起实施，并就凡例、品种正文、通用技术要求与指导原则的执行要求作出安排。中国政府网可打开全文。",
+      "tags": [
+        "policy",
+        "pharmacopoeia"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/zhengce/zhengceku/202503/content_7015673.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-nmpa-tcm-standard-management-2024",
+      "name": "中药标准管理专门规定（国家药监局2024年第93号公告）",
+      "type": "expert",
+      "section": "药典与质量规范",
+      "year": 2024,
+      "date": "2024.07.09",
+      "orgs": [
+        "国家药监局"
+      ],
+      "summary_zh": "国家药监局2024年第93号公告发布《中药标准管理专门规定》，自2025年1月1日起施行，对中药标准制定、修订与实施管理作出专门安排。中国政府网国务院公报刊有公告及规定全文。",
+      "tags": [
+        "policy",
+        "pharmacopoeia"
+      ],
+      "links": {
+        "中国政府网国务院公报": "https://www.gov.cn/gongbao/2024/issue_11566/202409/content_6973169.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-tcm-advantage-disease-payment-catalog-2025",
+      "name": "适宜按病种付费的中医优势病种推荐目录",
+      "type": "expert",
+      "section": "医保与药品目录",
+      "year": 2025,
+      "date": "2025.11.10",
+      "orgs": [
+        "国家中医药管理局综合司",
+        "国家医疗保障局办公室"
+      ],
+      "summary_zh": "国家中医药管理局综合司、国家医疗保障局办公室印发适宜按病种付费的中医优势病种推荐目录（国中医药综结合函〔2025〕255号，成文2025年11月10日，国家医保局网站2025年11月28日公布）。请试点地区以推荐目录为基础结合本地实际调整，其他地区可参考。与已收录的按病种付费试点工作通知不是同一文件。国家医保局与国家中医药管理局官网均可打开通知正文。",
+      "tags": [
+        "policy",
+        "insurance"
+      ],
+      "links": {
+        "国家医保局": "https://www.nhsa.gov.cn/art/2025/11/28/art_109_18893.html",
+        "国家中医药管理局": "http://www.natcm.gov.cn/zxyjhyssmzyys/zhengcewenjian/2025-11-25/37314.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-nhsa-tcm-insurance-support-2021",
+      "name": "国家医疗保障局 国家中医药管理局关于医保支持中医药传承创新发展的指导意见（医保函〔2021〕229号）",
+      "type": "expert",
+      "section": "医保与药品目录",
+      "year": 2021,
+      "date": "2021.12.31",
+      "orgs": [
+        "国家医疗保障局",
+        "国家中医药管理局"
+      ],
+      "summary_zh": "两部门印发医保支持中医药传承创新发展的指导意见（医保函〔2021〕229号，国家医保局网站2021年12月31日发布），从医保支付、目录管理、定点医药机构、支付方式改革等方面提出支持中医药服务的政策要求。本次打开了国家医保局政策法规页全文。",
+      "tags": [
+        "policy",
+        "insurance"
+      ],
+      "links": {
+        "国家医保局": "https://www.nhsa.gov.cn/art/2021/12/31/art_37_7718.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-classic-formula-catalog-batch1-2018",
+      "name": "古代经典名方目录（第一批）",
+      "type": "expert",
+      "section": "经典名方与制剂",
+      "year": 2018,
+      "date": "2018.04.13",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "summary_zh": "国家中医药管理局发布《古代经典名方目录（第一批）》（成文2018年4月13日），会同原国家药品监督管理部门制定，用于推动来源于古代经典名方的中药复方制剂研发。中国政府网国务院部门文件库可打开通知并见附件。",
+      "tags": [
+        "policy",
+        "classic-formula"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5429153.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-classic-formula-catalog-batch2-2023",
+      "name": "古代经典名方目录（第二批）",
+      "type": "expert",
+      "section": "经典名方与制剂",
+      "year": 2023,
+      "date": "2023.08.23",
+      "orgs": [
+        "国家中医药管理局",
+        "国家药品监督管理局"
+      ],
+      "summary_zh": "国家中医药管理局、国家药品监督管理局印发《古代经典名方目录（第二批）》（国中医药科技函〔2023〕159号，成文2023年8月23日），附件分汉族医药及藏、蒙、维、傣医药分册。国家药监局官网原文页有反爬拦截，本次核验打开了中国质量新闻网转载的国家药监局网站通知全文及附件清单。",
+      "tags": [
+        "policy",
+        "classic-formula",
+        "ethnic-medicine"
+      ],
+      "links": {
+        "中国质量新闻网": "https://www.cqn.com.cn/zj/content/2023-09/01/content_8975507.htm",
+        "国家药监局原链": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjyp/20230901165919115.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-zhonghua-yizang-first-release-2023",
+      "name": "《中华医藏》首批成果《中华医藏·养生卷》发布",
+      "type": "expert",
+      "section": "古籍与医案",
+      "year": 2023,
+      "date": "2023.07.13",
+      "orgs": [
+        "中国中医科学院",
+        "国家图书馆出版社",
+        "国家中医药管理局"
+      ],
+      "summary_zh": "我国大型中医药古籍整理保护项目《中华医藏》首批成果《中华医藏·养生卷》2023年7月13日在国家图书馆发布，遴选收录74部养生典籍；项目拟影印中医药古籍元典2289种，并列入“中华古籍保护计划”。中国政府网刊发新华社报道，可核验发布事实与项目背景。",
+      "tags": [
+        "ancient-books"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/yaowen/liebiao/202307/content_6891784.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-tcm-talent-opinions-2022",
+      "name": "关于加强新时代中医药人才工作的意见（国中医药人教发〔2022〕4号）",
+      "type": "expert",
+      "section": "传承与人才",
+      "year": 2022,
+      "date": "2022.04.08",
+      "orgs": [
+        "国家中医药局",
+        "教育部",
+        "人力资源社会保障部",
+        "国家卫生健康委"
+      ],
+      "summary_zh": "四部门印发《关于加强新时代中医药人才工作的意见》（国中医药人教发〔2022〕4号，成文2022年4月8日），系统部署院校教育、毕业后教育、继续教育与师承教育有机衔接的中医药人才发展。中国政府网可打开全文。",
+      "tags": [
+        "policy",
+        "talent"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/zhengce/zhengceku/2022-06/23/content_5697348.htm",
+        "政策解读": "http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2022-06-24/26829.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-shicheng-education-measures-2023",
+      "name": "中医药专业技术人员师承教育管理办法",
+      "type": "expert",
+      "section": "传承与人才",
+      "year": 2023,
+      "date": "2023.04.17",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "summary_zh": "国家中医药管理局印发《中医药专业技术人员师承教育管理办法》（国中医药人教函〔2023〕63号，成文2023年4月17日），规范中医药专业技术人员师承教育的组织实施与管理。中国政府网可打开通知及办法全文。",
+      "tags": [
+        "policy",
+        "talent"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/zhengce/zhengceku/202307/content_6889358.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-ethnic-medicine-opinions-2018",
+      "name": "关于加强新时代少数民族医药工作的若干意见（国中医药医政发〔2018〕15号）",
+      "type": "expert",
+      "section": "民族医药与国际化",
+      "year": 2018,
+      "date": "2018.07.12",
+      "orgs": [
+        "国家中医药局",
+        "国家民委",
+        "国家发展改革委",
+        "教育部",
+        "科技部",
+        "财政部",
+        "人力资源社会保障部",
+        "商务部",
+        "文化和旅游部",
+        "国家卫生健康委",
+        "国家医保局",
+        "国家药监局",
+        "国家知识产权局"
+      ],
+      "summary_zh": "十三部门印发《关于加强新时代少数民族医药工作的若干意见》（国中医药医政发〔2018〕15号，成文2018年7月12日），就藏、蒙、维、壮等少数民族医药的服务体系、人才培养、科技创新与产业发展提出政策要求。中国政府网可打开全文。",
+      "tags": [
+        "policy",
+        "ethnic-medicine"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5429167.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "expert-daodi-base-plan-2018-2025",
+      "name": "全国道地药材生产基地建设规划（2018—2025年）",
+      "type": "expert",
+      "section": "药材与产业",
+      "year": 2018,
+      "date": "2018.12.18",
+      "orgs": [
+        "农业农村部",
+        "国家药品监督管理局",
+        "国家中医药管理局"
+      ],
+      "summary_zh": "三部门印发《全国道地药材生产基地建设规划（2018—2025年）》（农农发〔2018〕4号，成文2018年12月18日），推进道地药材基地建设与中药产业高质量发展。中国政府网可打开通知及规划全文。",
+      "tags": [
+        "policy",
+        "herbal"
+      ],
+      "links": {
+        "中国政府网": "https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5443381.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-12"
     }
   ]
 }

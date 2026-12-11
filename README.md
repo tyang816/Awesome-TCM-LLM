@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 148 条新闻、119 个模型、124 篇综述、77 件专利、210 个数据集、490 篇方法论文、143 门公开课，以及 [517 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
+开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 148 条新闻、119 个模型、124 篇综述、77 件专利、210 个数据集、490 篇方法论文、143 门公开课、[14 条专家资料](wiki/Expert.md)，以及 [517 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
 
 [项目页](https://tcmlm.cn/) · [中文项目页](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
 
@@ -25,6 +25,7 @@
 | 写相关工作 | 近两年的 scoping review | 先翻[综述](#综述)，别从单篇模型论文起 |
 | 找公开课 | [学习资料](#学习资料) | 高校公开课和系列讲座，只收可核验的一手链接 |
 | 找导师 | [导师](wiki/People.md) | 完整名单按高校、产业、医院和地区排列 |
+| 找指南、标准、药典、医保目录等 | [专家资料](wiki/Expert.md) | 临床规范、标准、药典、医保、名方、古籍、人才、科研、民族医药、药材产业 |
 
 同名不一定是同一个东西。「仲景」至少有 ZhongJingGPT 和 AAAI 那条 CMtMedQA；TCM-Eval 也不止一套。说不清时看 [Getting Started](wiki/Getting-Started.md)。
 
@@ -473,6 +474,21 @@
 
 
 </details>
+
+## 专家资料
+
+完整列表共 14 条，写在 [Wiki · 专家资料](wiki/Expert.md)。这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。
+
+| 分类 | 数量 |
+| --- | ---: |
+| 标准 | 2 |
+| 药典与质量规范 | 3 |
+| 医保与药品目录 | 2 |
+| 经典名方与制剂 | 2 |
+| 古籍与医案 | 1 |
+| 传承与人才 | 2 |
+| 民族医药与国际化 | 1 |
+| 药材与产业 | 1 |
 
 ## 综述
 

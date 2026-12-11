@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 148 news items, 119 models, 124 surveys, 77 patents, 210 datasets, 490 method papers, 143 open courses, and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 148 news items, 119 models, 124 surveys, 77 patents, 210 datasets, 490 method papers, 143 open courses, [14 expert references](wiki/Expert.md), and [517 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -25,6 +25,7 @@ Recent work has expanded into multimodal models, agents, and clinical reasoning 
 | Write related work | Recent scoping reviews | Skim [Surveys](#surveys) before individual model papers |
 | Find an open course | [Learning Materials](#learning-materials) | University courses and lecture series; first-hand links only |
 | Find a supervisor | [Supervisors](wiki/People.md) | Full list by university, industry, hospital, and region |
+| Find guidelines, standards, pharmacopoeia, insurance lists | [Expert refs](wiki/Expert.md) | Clinical norms, standards, ChP, insurance, formulas, texts, talent, research, ethnic medicine, herbs |
 
 Same name does not mean the same project. ZhongJingGPT is not the AAAI CMtMedQA line, and more than one benchmark is called TCM-Eval. [Getting Started](wiki/Getting-Started.md) if that is confusing.
 
@@ -473,6 +474,21 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 
 </details>
+
+## Expert references
+
+The full list of 14 items is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers.
+
+| Category | Count |
+| --- | ---: |
+| Standards | 2 |
+| Pharmacopoeia & quality | 3 |
+| Insurance & drug lists | 2 |
+| Classic formulas & preparations | 2 |
+| Ancient texts & cases | 1 |
+| Inheritance & talent | 2 |
+| Ethnic medicine & international | 1 |
+| Materia medica & industry | 1 |
 
 ## Surveys
 

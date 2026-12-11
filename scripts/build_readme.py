@@ -658,7 +658,9 @@ def classify_items(items: list[dict]) -> dict[str, list[dict]]:
         kind = entry.get("type")
         tags = tags_of(entry)
         year = year_of(entry)
-        if kind == "news":
+        if kind == "expert":
+            buckets["expert"].append(entry)
+        elif kind == "news":
             buckets["news"].append(entry)
         elif kind == "survey":
             buckets["survey"].append(entry)
@@ -733,6 +735,7 @@ def count_pack(buckets: dict[str, list[dict]]) -> dict[str, int]:
         "courses": len(buckets["course"]),
         "open": sum(1 for e in buckets["model_tcm"] if is_open_weights(e)),
         "people": len(buckets["person"]),
+        "experts": len(buckets.get("expert") or []),
     }
 
 
@@ -792,6 +795,7 @@ def takeaway_block(buckets: dict[str, list[dict]], lang: str) -> list[str]:
             "| 写相关工作 | 近两年的 scoping review | 先翻[综述](#综述)，别从单篇模型论文起 |",
             "| 找公开课 | [学习资料](#学习资料) | 高校公开课和系列讲座，只收可核验的一手链接 |",
             "| 找导师 | [导师](wiki/People.md) | 完整名单按高校、产业、医院和地区排列 |",
+            "| 找指南、标准、药典、医保目录等 | [专家资料](wiki/Expert.md) | 临床规范、标准、药典、医保、名方、古籍、人才、科研、民族医药、药材产业 |",
             "",
             "同名不一定是同一个东西。「仲景」至少有 ZhongJingGPT 和 AAAI 那条 CMtMedQA；TCM-Eval 也不止一套。说不清时看 [Getting Started](wiki/Getting-Started.md)。",
             "",
@@ -814,6 +818,7 @@ def takeaway_block(buckets: dict[str, list[dict]], lang: str) -> list[str]:
         "| Write related work | Recent scoping reviews | Skim [Surveys](#surveys) before individual model papers |",
         "| Find an open course | [Learning Materials](#learning-materials) | University courses and lecture series; first-hand links only |",
         "| Find a supervisor | [Supervisors](wiki/People.md) | Full list by university, industry, hospital, and region |",
+        "| Find guidelines, standards, pharmacopoeia, insurance lists | [Expert refs](wiki/Expert.md) | Clinical norms, standards, ChP, insurance, formulas, texts, talent, research, ethnic medicine, herbs |",
         "",
         "Same name does not mean the same project. ZhongJingGPT is not the AAAI CMtMedQA line, and more than one benchmark is called TCM-Eval. [Getting Started](wiki/Getting-Started.md) if that is confusing.",
         "",
@@ -1159,8 +1164,35 @@ def _unit_label(entry: dict, unit_zh: str, lang: str) -> str:
 
 
 PERSON_SECTION_ORDER = ("高校", "产业", "医院")
+
+EXPERT_SECTION_ORDER = (
+    "临床规范",
+    "标准",
+    "药典与质量规范",
+    "医保与药品目录",
+    "经典名方与制剂",
+    "古籍与医案",
+    "传承与人才",
+    "科研与项目",
+    "民族医药与国际化",
+    "药材与产业",
+)
+EXPERT_SECTION_EN = {
+    "临床规范": "Clinical norms",
+    "标准": "Standards",
+    "药典与质量规范": "Pharmacopoeia & quality",
+    "医保与药品目录": "Insurance & drug lists",
+    "经典名方与制剂": "Classic formulas & preparations",
+    "古籍与医案": "Ancient texts & cases",
+    "传承与人才": "Inheritance & talent",
+    "科研与项目": "Research & programs",
+    "民族医药与国际化": "Ethnic medicine & international",
+    "药材与产业": "Materia medica & industry",
+}
+
 PERSON_SECTION_EN = {"高校": "Universities", "产业": "Industry", "医院": "Hospitals"}
 WIKI_PEOPLE = "wiki/People.md"
+WIKI_EXPERT = "wiki/Expert.md"
 
 
 def _person_counts(people: list[dict]) -> tuple[dict[str, int], dict[str, int]]:
@@ -1229,6 +1261,88 @@ def build_person_section(people: list[dict], lang: str) -> list[str]:
     lines.append("")
     return lines
 
+
+
+def format_expert_line(entry: dict, lang: str) -> str:
+    year = entry.get("year", "")
+    if lang == "en":
+        text = compact_blurb(entry.get("summary_en") or entry.get("name") or "", "en")
+    else:
+        text = compact_blurb(entry.get("summary_zh") or entry.get("name") or "", "zh")
+    name = display_name(entry, lang)
+    line = f"- **{name}** ({year}) — {text}"
+    line += format_links(entry.get("links") or {}, lang)
+    return line
+
+
+def build_expert_section(experts: list[dict], lang: str) -> list[str]:
+    if not experts:
+        return []
+    by_section: dict[str, int] = {}
+    for entry in experts:
+        sec = entry.get("section") or ("其他" if lang == "zh" else "Other")
+        by_section[sec] = by_section.get(sec, 0) + 1
+    sections = [name for name in EXPERT_SECTION_ORDER if by_section.get(name)]
+    sections += [name for name in by_section if name not in sections]
+    if lang == "zh":
+        title = "## 专家资料"
+        intro = (
+            f"完整列表共 {len(experts)} 条，写在 [Wiki · 专家资料]({WIKI_EXPERT})。"
+            "这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、"
+            "经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。"
+        )
+        col_type, col_n = "分类", "数量"
+        label = lambda name: name
+    else:
+        title = "## Expert references"
+        intro = (
+            f"The full list of {len(experts)} items is on [Wiki · Expert references]({WIKI_EXPERT}). "
+            "Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, "
+            "classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers."
+        )
+        col_type, col_n = "Category", "Count"
+        label = lambda name: EXPERT_SECTION_EN.get(name, name)
+    lines = [
+        title,
+        "",
+        intro,
+        "",
+        f"| {col_type} | {col_n} |",
+        "| --- | ---: |",
+    ]
+    for name in sections:
+        lines.append(f"| {label(name)} | {by_section[name]} |")
+    lines.append("")
+    return lines
+
+
+def build_wiki_expert(buckets: dict[str, list[dict]]) -> str:
+    experts = list(buckets.get("expert") or [])
+    by_section: dict[str, list[dict]] = {}
+    for entry in experts:
+        sec = entry.get("section") or "其他"
+        by_section.setdefault(sec, []).append(entry)
+    sections = [name for name in EXPERT_SECTION_ORDER if by_section.get(name)]
+    sections += [name for name in by_section if name not in sections]
+    lines = [
+        "# 专家资料",
+        "",
+        f"共 {len(experts)} 条。按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、"
+        "古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业排列。"
+        "由 scripts/build_readme.py 生成，勿手改。README 专家资料栏只保留概述和数量。",
+        "",
+    ]
+    for sec in sections:
+        items = sorted(
+            by_section[sec],
+            key=lambda x: (year_of(x), x.get("date") or "", x.get("name") or ""),
+            reverse=True,
+        )
+        lines += [f"## {sec}", "", f"{len(items)} 条。", ""]
+        for entry in items:
+            lines.append(format_expert_line(entry, "zh"))
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
 
 def build_news_section(news: list[dict], lang: str) -> list[str]:
     title = "## 新闻" if lang == "zh" else "## News"
@@ -1377,7 +1491,7 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
             f"开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。"
             f"现在大概有 {n['news']} 条新闻、{n['models']} 个模型、{n['surveys']} 篇综述、"
             f"{n['patents']} 件专利、{n['datasets']} 个数据集、{n['papers']} 篇方法论文、"
-            f"{n['courses']} 门公开课，以及 [{n['people']} 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。",
+            f"{n['courses']} 门公开课、[{n['experts']} 条专家资料](wiki/Expert.md)，以及 [{n['people']} 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。",
             "",
             f"[项目页]({portal}) · [中文项目页]({PORTAL_ZH}) · [Wiki](wiki/Home.md) · [主页]({SITE_ZH})",
             "",
@@ -1393,7 +1507,7 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
             f"Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. "
             f"Right now: {n['news']} news items, {n['models']} models, {n['surveys']} surveys, "
             f"{n['patents']} patents, {n['datasets']} datasets, {n['papers']} method papers, "
-            f"{n['courses']} open courses, and [{n['people']} TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).",
+            f"{n['courses']} open courses, [{n['experts']} expert references](wiki/Expert.md), and [{n['people']} TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).",
             "",
             f"[Project page]({portal}) · [Chinese catalog]({PORTAL_ZH}) · [Wiki](wiki/Home.md) · [Homepage]({SITE_EN})",
             "",
@@ -1404,6 +1518,7 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
     lines += build_person_section(buckets.get("person") or [], lang)
     lines += build_model_section(buckets, lang)
     lines += build_news_section(buckets["news"], lang)
+    lines += build_expert_section(buckets.get("expert") or [], lang)
     lines += build_survey_section(buckets["survey"], lang)
     lines += build_patent_section(buckets["patent"], lang)
     lines += build_paper_section(buckets, lang)
@@ -1574,6 +1689,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]]) -> None:
         "Datasets.md": build_wiki_datasets(buckets),
         "Benchmarks.md": build_wiki_benchmarks(buckets),
         "People.md": build_wiki_people(buckets),
+        "Expert.md": build_wiki_expert(buckets),
     }
     for name, text in mapping.items():
         (WIKI_DIR / name).write_text(text, encoding="utf-8")
@@ -1601,7 +1717,7 @@ def main() -> None:
     write_wiki_generated(classify_items(zh_items))
     msg = (
         f"Wrote {README_ZH.relative_to(ROOT)}, {README_EN.relative_to(ROOT)}, "
-        f"{CATALOG_JSON.relative_to(ROOT)}, and wiki/{{Models,Datasets,Benchmarks,People}}.md "
+        f"{CATALOG_JSON.relative_to(ROOT)}, and wiki/{{Models,Datasets,Benchmarks,People,Expert}}.md "
         f"({len(payload['items'])} items; i18n_en={len(i18n_en)})"
     )
     print(msg)
