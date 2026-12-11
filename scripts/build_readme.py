@@ -1165,6 +1165,42 @@ def _unit_label(entry: dict, unit_zh: str, lang: str) -> str:
 
 PERSON_SECTION_ORDER = ("高校", "产业", "医院")
 
+
+RELATED_NEWS_TO_EXPERT_SECTION = {
+    "news-202611-diabetes-classic-formula-consensus": "临床规范",
+    "news-202611-beijing-influenza-tcm-scheme": "临床规范",
+    "news-202611-shandong-respiratory-tcm-scheme": "临床规范",
+    "news-202611-gansu-influenza-tcm-scheme": "临床规范",
+    "news-202612-tianjin-influenza-tcm-scheme": "临床规范",
+    "news-202612-guizhou-influenza-tcm-scheme": "临床规范",
+    "news-202610-tcm-nursing-schemes": "临床规范",
+    "news-202611-cde-cultivated-bezoar-guidance": "科研与项目",
+    "news-202611-cde-tcm-injection-eval-reqs": "科研与项目",
+}
+
+
+def related_news_by_expert_section(items: list[dict]) -> dict[str, list[dict]]:
+    """Map selected existing news entries into expert sections without changing their type."""
+    by_id = {e.get("id"): e for e in published(items)}
+    out: dict[str, list[dict]] = {}
+    for nid, sec in RELATED_NEWS_TO_EXPERT_SECTION.items():
+        entry = by_id.get(nid)
+        if not entry or entry.get("type") != "news":
+            continue
+        out.setdefault(sec, []).append(entry)
+    for sec, rows in out.items():
+        rows.sort(key=lambda x: (year_of(x), x.get("date") or "", x.get("name") or ""), reverse=True)
+    return out
+
+
+def format_expert_related_line(entry: dict, lang: str) -> str:
+    line = format_expert_line(entry, lang)
+    note = "（原在新闻栏）" if lang == "zh" else " (listed under News)"
+    if " — " in line:
+        left, right = line.split(" — ", 1)
+        return f"{left}{note} — {right}"
+    return line + note
+
 EXPERT_SECTION_ORDER = (
     "临床规范",
     "标准",
@@ -1275,30 +1311,36 @@ def format_expert_line(entry: dict, lang: str) -> str:
     return line
 
 
-def build_expert_section(experts: list[dict], lang: str) -> list[str]:
-    if not experts:
-        return []
+def build_expert_section(experts: list[dict], lang: str, all_items: list[dict] | None = None) -> list[str]:
+    related = related_news_by_expert_section(all_items or [])
     by_section: dict[str, int] = {}
     for entry in experts:
         sec = entry.get("section") or ("其他" if lang == "zh" else "Other")
         by_section[sec] = by_section.get(sec, 0) + 1
+    for sec, rows in related.items():
+        by_section[sec] = by_section.get(sec, 0) + len(rows)
+    total = sum(by_section.values())
+    if total == 0:
+        return []
     sections = [name for name in EXPERT_SECTION_ORDER if by_section.get(name)]
     sections += [name for name in by_section if name not in sections]
     if lang == "zh":
         title = "## 专家资料"
         intro = (
-            f"完整列表共 {len(experts)} 条，写在 [Wiki · 专家资料]({WIKI_EXPERT})。"
+            f"完整列表共 {total} 条（含已在新闻栏收录、并在专家资料中交叉列出的条目），写在 [Wiki · 专家资料]({WIKI_EXPERT})。"
             "这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、"
             "经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。"
+            "已在新闻栏的防治方案、共识、护理方案与药审指导原则等，在 Wiki 中按类列出并标注原在新闻栏，不重复建档。"
         )
         col_type, col_n = "分类", "数量"
         label = lambda name: name
     else:
         title = "## Expert references"
         intro = (
-            f"The full list of {len(experts)} items is on [Wiki · Expert references]({WIKI_EXPERT}). "
+            f"The full list of {total} items (including selected News entries cross-listed here) is on [Wiki · Expert references]({WIKI_EXPERT}). "
             "Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, "
-            "classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers."
+            "classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. "
+            "Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records."
         )
         col_type, col_n = "Category", "Count"
         label = lambda name: EXPERT_SECTION_EN.get(name, name)
@@ -1316,31 +1358,40 @@ def build_expert_section(experts: list[dict], lang: str) -> list[str]:
     return lines
 
 
-def build_wiki_expert(buckets: dict[str, list[dict]]) -> str:
+def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> str:
     experts = list(buckets.get("expert") or [])
-    by_section: dict[str, list[dict]] = {}
+    related = related_news_by_expert_section(all_items or [])
+    by_section: dict[str, list[tuple[dict, str]]] = {}
     for entry in experts:
         sec = entry.get("section") or "其他"
-        by_section.setdefault(sec, []).append(entry)
+        by_section.setdefault(sec, []).append((entry, "expert"))
+    for sec, rows in related.items():
+        for entry in rows:
+            by_section.setdefault(sec, []).append((entry, "news"))
     sections = [name for name in EXPERT_SECTION_ORDER if by_section.get(name)]
     sections += [name for name in by_section if name not in sections]
+    total = sum(len(v) for v in by_section.values())
     lines = [
         "# 专家资料",
         "",
-        f"共 {len(experts)} 条。按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、"
+        f"共 {total} 条（其中 type: expert {len(experts)} 条；另将已在新闻栏收录的相关正式文件按类交叉列出，不重复建档）。"
+        "按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、"
         "古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业排列。"
         "由 scripts/build_readme.py 生成，勿手改。README 专家资料栏只保留概述和数量。",
         "",
     ]
     for sec in sections:
-        items = sorted(
-            by_section[sec],
-            key=lambda x: (year_of(x), x.get("date") or "", x.get("name") or ""),
+        rows = by_section[sec]
+        rows.sort(
+            key=lambda pair: (year_of(pair[0]), pair[0].get("date") or "", pair[0].get("name") or ""),
             reverse=True,
         )
-        lines += [f"## {sec}", "", f"{len(items)} 条。", ""]
-        for entry in items:
-            lines.append(format_expert_line(entry, "zh"))
+        lines += [f"## {sec}", "", f"{len(rows)} 条。", ""]
+        for entry, kind in rows:
+            if kind == "news":
+                lines.append(format_expert_related_line(entry, "zh"))
+            else:
+                lines.append(format_expert_line(entry, "zh"))
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
@@ -1479,6 +1530,7 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
         items = [apply_i18n(i, i18n_en) for i in items]
     buckets = classify_items(items)
     n = count_pack(buckets)
+    n['experts'] = len(buckets.get('expert') or []) + sum(len(v) for v in related_news_by_expert_section(items).values())
 
     if lang == "zh":
         header = [
@@ -1518,7 +1570,7 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
     lines += build_person_section(buckets.get("person") or [], lang)
     lines += build_model_section(buckets, lang)
     lines += build_news_section(buckets["news"], lang)
-    lines += build_expert_section(buckets.get("expert") or [], lang)
+    lines += build_expert_section(buckets.get("expert") or [], lang, items)
     lines += build_survey_section(buckets["survey"], lang)
     lines += build_patent_section(buckets["patent"], lang)
     lines += build_paper_section(buckets, lang)
@@ -1682,14 +1734,14 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
     return "\n".join(lines)
 
 
-def write_wiki_generated(buckets: dict[str, list[dict]]) -> None:
+def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> None:
     WIKI_DIR.mkdir(exist_ok=True)
     mapping = {
         "Models.md": build_wiki_models(buckets),
         "Datasets.md": build_wiki_datasets(buckets),
         "Benchmarks.md": build_wiki_benchmarks(buckets),
         "People.md": build_wiki_people(buckets),
-        "Expert.md": build_wiki_expert(buckets),
+        "Expert.md": build_wiki_expert(buckets, all_items),
     }
     for name, text in mapping.items():
         (WIKI_DIR / name).write_text(text, encoding="utf-8")
@@ -1714,7 +1766,7 @@ def main() -> None:
         encoding="utf-8",
     )
     zh_items = catalog.get("items") or []
-    write_wiki_generated(classify_items(zh_items))
+    write_wiki_generated(classify_items(zh_items), zh_items)
     msg = (
         f"Wrote {README_ZH.relative_to(ROOT)}, {README_EN.relative_to(ROOT)}, "
         f"{CATALOG_JSON.relative_to(ROOT)}, and wiki/{{Models,Datasets,Benchmarks,People,Expert}}.md "

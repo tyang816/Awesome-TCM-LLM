@@ -28377,3 +28377,84 @@ items:
     中国政府网: https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5443381.htm
   status: published
   verified_at: '2026-12-12'
+- id: expert-tcm-95-advantage-pathways-2018
+  name: 95个中医优势病种中医临床路径和中医诊疗方案（2018年版）
+  type: expert
+  section: 临床规范
+  year: 2018
+  date: 2018.12.01
+  orgs:
+  - 国家中医药管理局
+  - 中华中医药学会
+  summary_zh: 国家中医药管理局持续推进临床路径管理，委托中华中医药学会组织专家制订风温肺热病（重症肺炎）等95个中医优势病种的中医临床路径和中医诊疗方案（2018年版）。国家中医药管理局官网官方微信栏目2019年1月24日发布专题介绍并列出病种清单。版本记为2018年版。
+  tags:
+  - guideline
+  - clinical-pathway
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/hudongjiaoliu/guanfangweixin/2019-01-25/8909.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-natcm-tcm-modernization-2025-suggestions
+  name: 国家重点研发计划“中医药现代化”重点专项2025年度项目建议征集通知
+  type: expert
+  section: 科研与项目
+  year: 2025
+  date: 2025.02.10
+  orgs:
+  - 国家中医药管理局科技司
+  summary_zh: 国家中医药管理局科技司印发公开征集国家重点研发计划“中医药现代化”重点专项2025年度项目建议的通知（国中医药科技中医便函〔2025〕15号，成文2025年2月10日，官网2025-02-13发布）。项目建议围绕中医原创理论诠释与创新、经典与经验传承、防治疾病临床价值提升、产业关键技术攻关四大任务。本次打开了国家中医药管理局科技司工作动态页全文。
+  tags:
+  - policy
+  - research-funding
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/kejisi/gongzuodongtai/2025-02-13/35832.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-itmctr-registry
+  name: 国际传统医学临床试验注册平台（ITMCTR）
+  type: expert
+  section: 科研与项目
+  year: 2026
+  date: 2026.12.12
+  orgs:
+  - 国际传统医学临床试验注册平台
+  summary_zh: 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。
+  tags:
+  - clinical-trial
+  - registry
+  links:
+    官网: https://itmctr.ccebtcm.org.cn/
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-cacm-paozhi-2026-cfp
+  name: 中华中医药学会中药炮制分会2026年学术年会征文通知
+  type: expert
+  section: 科研与项目
+  year: 2026
+  date: 2026.08.21
+  orgs:
+  - 中华中医药学会
+  summary_zh: 中华中医药学会发布《关于中华中医药学会中药炮制分会2026年学术年会的征文通知》（中会学术发〔2026〕237号，发布日期2026年8月21日）。会议拟定2026年11月13日—15日在昆明召开，征文涵盖特色炮制技术、民族炮制、人工智能在炮制装备中的应用、饮片产业创新等，仅收摘要。学会官网可打开通知全文。
+  tags:
+  - conference
+  - cfp
+  links:
+    中华中医药学会: https://www.cacm.org.cn/2026/08/21/40803/
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-nsfc-2026-guide
+  name: 2026年度国家自然科学基金项目指南
+  type: expert
+  section: 科研与项目
+  year: 2026
+  date: 2026.01.19
+  orgs:
+  - 国家自然科学基金委员会
+  summary_zh: 国家自然科学基金委员会发布《2026年度国家自然科学基金项目指南》专题页（项目指南栏目标注日期2026-01-19），含改革举措、申请规定、各科学部资助领域、面上/青年/地区/重点等项目类型说明及申请代码。基金委官网可打开该指南导航页。
+  tags:
+  - research-funding
+  links:
+    国家自然科学基金委员会: https://www.nsfc.gov.cn/p1/2931/3971/3972/qy2026.html
+    项目指南栏目: https://www.nsfc.gov.cn/p1/3381/2824/zntg.html
+  status: published
+  verified_at: '2026-12-12'

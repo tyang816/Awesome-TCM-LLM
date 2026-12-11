@@ -72,7 +72,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Datasets.md": build_readme.build_wiki_datasets(buckets),
         ROOT / "wiki" / "Benchmarks.md": build_readme.build_wiki_benchmarks(buckets),
         ROOT / "wiki" / "People.md": build_readme.build_wiki_people(buckets),
-        ROOT / "wiki" / "Expert.md": build_readme.build_wiki_expert(buckets),
+        ROOT / "wiki" / "Expert.md": build_readme.build_wiki_expert(buckets, catalog.get("items") or []),
     }
     for path in GENERATED_FILES:
         if not path.exists():
