@@ -28268,14 +28268,15 @@ items:
   orgs:
   - 国家中医药管理局
   - 国家药品监督管理局
-  summary_zh: 国家中医药管理局、国家药品监督管理局印发《古代经典名方目录（第二批）》（国中医药科技函〔2023〕159号，成文2023年8月23日），附件分汉族医药及藏、蒙、维、傣医药分册。国家药监局官网原文页有反爬拦截，本次核验打开了中国质量新闻网转载的国家药监局网站通知全文及附件清单。
+  summary_zh: 国家中医药管理局、国家药品监督管理局印发《古代经典名方目录（第二批）》（国中医药科技函〔2023〕159号，成文2023年8月23日），附件分汉族医药及藏、蒙、维、傣医药分册。国家药监局官网原文页有反爬拦截；国家中医药管理局官网科技司工作动态页（2023-09-01）刊发同一通知全文，并列出汉族医药及藏、蒙、维、傣医药分册附件，2026-12-12 已打开核验，列为一手链接。
   tags:
   - policy
   - classic-formula
   - ethnic-medicine
   links:
-    中国质量新闻网: https://www.cqn.com.cn/zj/content/2023-09/01/content_8975507.htm
+    国家中医药管理局: http://www.natcm.gov.cn/kejisi/gongzuodongtai/2023-09-01/31743.html
     国家药监局原链: https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjyp/20230901165919115.html
+    中国质量新闻网转载: https://www.cqn.com.cn/zj/content/2023-09/01/content_8975507.htm
   status: published
   verified_at: '2026-12-12'
 - id: expert-zhonghua-yizang-first-release-2023
@@ -28456,5 +28457,472 @@ items:
   links:
     国家自然科学基金委员会: https://www.nsfc.gov.cn/p1/2931/3971/3972/qy2026.html
     项目指南栏目: https://www.nsfc.gov.cn/p1/3381/2824/zntg.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-aids-tcm-scheme-2026
+  name: 《艾滋病中医诊疗方案（2026版）》
+  type: expert
+  section: 临床规范
+  year: 2026
+  date: 2026.09.07
+  orgs:
+  - 国家中医药管理局综合司
+  - 国家卫生健康委员会办公厅
+  summary_zh: 国家中医药局综合司、国家卫生健康委办公厅印发《艾滋病中医诊疗方案（2026版）》（国中医药综医政发〔2026〕3号，成文2026年8月6日，官网发布2026年9月7日），通知要求各省结合实际参照执行，以进一步发挥中医药特色优势、提高艾滋病诊疗临床疗效。国家中医药管理局官网政策文件页可打开通知全文，并附方案 PDF。此前目录未收录。
+  tags:
+  - clinical-guideline
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-09-07/38700.html
+    方案PDF: http://www.natcm.gov.cn/d/file/p/2026/09-07/20b589c490c826d64dd5a24bd1ce1dbe.pdf
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-tcm-national-industry-standard-measures-2025
+  name: 《中医药国家（行业）标准管理办法》
+  type: expert
+  section: 标准
+  year: 2025
+  date: 2025.11.05
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局印发《中医药国家（行业）标准管理办法》（国中医药法监发〔2025〕8号，成文2025年10月25日，官网发布2025年11月5日），系对《中医药标准管理办法》的修订，适用于中医药国家标准、行业标准的制定、实施和监督，规范立项、起草、审查、批准发布、复审等环节。国家中医药管理局官网政策文件页可打开通知及办法全文。此前目录已收《中医药标准体系表（2025年版）》，未收本办法。
+  tags:
+  - standard
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-05/37194.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-zyt-syndrome-diagnosis-efficacy-2025
+  name: 《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准
+  type: expert
+  section: 标准
+  year: 2025
+  date: 2025.11.26
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准（通告成文2025年11月11日，官网发布2025年11月26日），包括 ZY/T 1.1—2025 中医内科病证诊断与疗效评价规范 第1部分：哮病、ZY/T 1.2—2025 第2部分：中风、ZY/T 1.3—2025 第3部分：眩晕、ZY/T 3.1—2025 中医妇科病证诊断与疗效评价规范 第1部分：痛经、ZY/T 4.1—2025 中医儿科病证诊断与疗效评价规范 第1部分：小儿哮喘，自发布之日起施行。官网通告页可打开，并附5项标准 PDF。此前目录未收录这5项行业标准。
+  tags:
+  - standard
+  - clinical-guideline
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-26/37324.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-tcm-standardization-action-plan-2024
+  name: 《中医药标准化行动计划（2024—2026年）》
+  type: expert
+  section: 标准
+  year: 2024
+  date: 2024.07.31
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局印发《中医药标准化行动计划（2024—2026年）》（国中医药法监函〔2024〕116号，成文2024年6月17日，官网发布2024年7月31日），部署中医药标准化工作的总体要求与重点任务。国家中医药管理局官网政策文件页可打开通知及计划全文。此前目录已收《中医药标准体系表（2025年版）》，未收本行动计划。
+  tags:
+  - standard
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2024-07-30/34574.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-nhsa-drug-catalog-2026
+  name: 《国家基本医疗保险、生育保险和工伤保险药品目录》及《商业健康保险创新药品目录》（2026年）
+  type: expert
+  section: 医保与药品目录
+  year: 2026
+  date: 2026.11.14
+  orgs:
+  - 国家医疗保障局
+  - 人力资源社会保障部
+  summary_zh: 国家医保局、人力资源社会保障部印发《国家基本医疗保险、生育保险和工伤保险药品目录》以及《商业健康保险创新药品目录》（2026年）（医保发〔2026〕29号，发布日期2026年11月14日）。新版药品目录自2027年1月1日起正式执行，2025年版目录同时废止；通知并规定，各省医保部门自行增补的民族药、中药饮片和医疗机构制剂应按规定向国家医保局备案后执行，前期未备案的应于2026年底前提交，未备案的2027年3月1日起不再予以支付。国家医保局官网可打开通知全文，并附两份目录 PDF。此前目录未收录。
+  tags:
+  - insurance
+  - policy
+  links:
+    国家医疗保障局: https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
+    药品目录PDF: https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=95cee7b0c6544c0390fd4263456b5afd.pdf
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-zhonghua-yizang-neike-2026
+  name: 《中华医藏·内科卷》发布
+  type: expert
+  section: 古籍与医案
+  year: 2026
+  date: 2026.11.25
+  orgs:
+  - 国家中医药管理局
+  - 南京中医药大学
+  summary_zh: 国家中医药管理局官网2026年11月25日发布消息，《中华医藏·内科卷》图书发布会在南京举行，继《养生卷》《丛书卷》《温病卷》《藏医药卷》之后取得阶段性成果。《中华医藏》是在“中华古籍保护计划”框架下实施的中医药古籍再生性保护项目；《内科卷》由南京中医药大学陈仁寿教授团队编纂，收录宋金至清末珍善本、孤本医籍61种，成书66册，分为通论、专病两部分，涵盖中风、虚劳、血证等10余类病症。此前目录仅收2023年首批成果《养生卷》。
+  tags:
+  - ancient-books
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/kejisi/gongzuodongtai/2026-11-25/39249.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-tcm-continuing-education-measures-2026
+  name: 《中医药继续教育管理办法（试行）》
+  type: expert
+  section: 传承与人才
+  year: 2026
+  date: 2026.02.25
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局印发《中医药继续教育管理办法（试行）》（国中医药人教函〔2026〕22号，成文2026年2月11日，官网发布2026年2月25日），规范中医药继续教育活动。办法规定中医药继续教育实行学分制，中医药专业技术人员每年至少应获得25学分（不少于90学时）；学分授予涵盖国家和省级中医药主管部门公布的继续教育项目、省级及以上人才培养专项、师承教育、进修学习等。国家中医药管理局官网可打开通知及办法全文，并有政策解读页。此前目录未收录。
+  tags:
+  - education
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2026-02-25/37722.html
+    政策解读: http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2026-02-25/37723.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-tcm-physician-residency-training-2024
+  name: 《中医医师规范化培训实施办法》及培训标准（2023版）
+  type: expert
+  section: 传承与人才
+  year: 2024
+  date: 2024.01.26
+  orgs:
+  - 国家中医药管理局
+  - 国家卫生健康委员会
+  - 教育部
+  summary_zh: 国家中医药局、国家卫生健康委、教育部印发《中医医师规范化培训实施办法》《中医医师规范化培训标准（2023版）》《中医类别全科医生规范化培训标准（2023版）》（官网发布2024年1月26日），对原《中医住院医师规范化培训实施办法（试行）》等文件进行修订，改革完善中医医师规范化培训模式，促进中医专硕研究生培养与中医医师规范化培训衔接。国家中医药管理局官网可打开通知，并有修订情况解读说明页。此前目录未收录。
+  tags:
+  - education
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2024-01-26/33151.html
+    解读说明: http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2024-01-26/33152.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-iit-tcm-clinical-research-measures-2025
+  name: 《医疗卫生机构开展研究者发起的中医药临床研究管理办法》
+  type: expert
+  section: 科研与项目
+  year: 2025
+  date: 2025.11.24
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局印发《医疗卫生机构开展研究者发起的中医药临床研究管理办法》（国中医药科技函〔2025〕261号，成文2025年11月17日，官网发布2025年11月24日），旨在规范医疗卫生机构开展的研究者发起的中医药临床研究，完善中医药临床研究管理体系，提高研究质量。国家中医药管理局官网可打开通知，办法全文以附件 docx 提供，并有政策解读页（2025-12-10）。此前目录未收录。
+  tags:
+  - clinical-research
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-11-24/37303.html
+    办法附件: http://www.natcm.gov.cn/d/file/p/2025/12-10/3f0ef0c66b3472c0c665351cdd488b2e.docx
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-tcm-research-integrity-2025
+  name: 《国家中医药管理局关于进一步加强中医药科研诚信建设的通知》
+  type: expert
+  section: 科研与项目
+  year: 2025
+  date: 2025.04.15
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局印发《关于进一步加强中医药科研诚信建设的通知》（国中医药科技函〔2025〕46号，官网发布2025年4月15日），依据《关于进一步加强科研诚信建设的若干意见》和《医学科研诚信和相关行为规范》，提出建立国家中医药管理局统筹、省级中医药主管部门负责、各类中医药科研单位共同参与的科研诚信共治机制，明确单位主体责任。国家中医药管理局官网可打开通知全文。此前目录未收录。
+  tags:
+  - research-integrity
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-04-15/36129.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-natcm-key-lab-measures-2025
+  name: 《国家中医药管理局重点实验室管理办法》
+  type: expert
+  section: 科研与项目
+  year: 2025
+  date: 2025.02.13
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局印发《国家中医药管理局重点实验室管理办法》（国中医药科技函〔2024〕249号，成文2024年11月22日，官网发布2025年2月13日），为落实《中医药振兴发展重大工程实施方案》、加强中医药科技创新体系建设而制定。国家中医药管理局官网可打开通知，办法全文以附件 docx 提供。此前目录未收录。
+  tags:
+  - research-platform
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-02-13/35839.html
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-who-stag-tcim-meeting-2026
+  name: WHO传统医学战略与技术咨询组（STAG-TCIM）证据与监管会议
+  type: expert
+  section: 民族医药与国际化
+  year: 2026
+  date: 2026.12.07
+  orgs:
+  - 世界卫生组织
+  summary_zh: 世界卫生组织官网2026年12月7日发布消息，WHO传统、补充和整合医学战略与技术咨询组（STAG-TCIM）于2026年12月2日在土耳其安塔利亚召开会议，为落实《WHO全球传统医学战略（2025—2034）》提供指导；会议有来自14个国家的16名专家参加。专家建议WHO制定传统医学临床实践指南编写指导，建议将草药纳入WHO全球基准评估工具并在六个区域试点，并呼吁加强对传统医学从业人员分类与资质的国际认可；专家还欢迎WHO提出的14项全球战略进展监测指标草案。WHO官网英文消息页可打开。此前目录未收录。
+  tags:
+  - international
+  - who
+  links:
+    WHO: https://www.who.int/news/item/07-12-2026-traditional-medicine-experts-chart-path-for-stronger-evidence-and-regulation-at-who-advisory-meeting
+  status: published
+  verified_at: '2026-12-12'
+- id: expert-paozhi-heritage-base-measures-2024
+  name: 中药炮制技术传承基地建设管理办法及建设标准
+  type: expert
+  section: 药材与产业
+  year: 2024
+  date: 2024.09.14
+  orgs:
+  - 国家中医药管理局
+  summary_zh: 国家中医药管理局印发《国家中医药管理局中药炮制技术传承基地建设管理办法》及《国家中医药管理局中药炮制技术传承基地建设标准》（国中医药科技函〔2024〕152号，官网发布2024年9月14日），进一步加强中药炮制技术传承基地建设。国家中医药管理局官网可打开通知，两份附件以 docx 提供。此前目录未收录。
+  tags:
+  - processing
+  - inheritance
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/kejisi/zhengcewenjian/2024-09-14/34884.html
+  status: published
+  verified_at: '2026-12-12'
+- id: surv-tu2026-digital-acupuncture
+  name: 'Tu et al. 2026: Publication growth and limited late-stage evidence in digital and intelligent acupuncture and moxibustion: a four-database systematic review'
+  type: survey
+  year: 2026
+  date: 2026.12.11
+  venue: Frontiers in Digital Health
+  doi: 10.3389/fdgth.2026.1971781
+  orgs:
+  - 江西中医药大学
+  - 江西中医药大学附属医院
+  summary_zh: 'Tu Houshu、Hong Jing、Zhu Daocheng、Ouyang Xilin、He Ling、Ye Jing 等在 Frontiers in Digital Health 发表系统综述《Publication growth and limited late-stage evidence in digital and intelligent acupuncture and moxibustion: a four-database systematic review》（DOI 10.3389/fdgth.2026.1971781），2026年11月27日在线发表，2026年12月11日正式出版。作者单位包括江西中医药大学及其附属医院等。研究于2026年8月1日检索 Web of Science、Scopus、PubMed 和 IEEE Xplore，将文献计量图谱与“感知—决策—执行—评价”框架及 M0—M4 证据成熟度分级结合；扩展语料682篇，其中链—成熟度队列485篇，413篇（85.2%）处于 M1—M2，56篇（11.5%）处于 M3—M4；结论认为发表量快速增长，但多数技术仍处于原型或内部验证阶段。Frontiers 官方论文页可打开，并提供开放获取 PDF。此前目录未收录。'
+  tags:
+  - survey
+  - acupuncture
+  - digital-health
+  links:
+    论文: https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1971781/full
+    PDF: https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1971781/pdf
+    DOI: https://doi.org/10.3389/fdgth.2026.1971781
+  status: published
+  verified_at: '2026-12-12'
+- id: surv-song2026-llm-traditional-medicine
+  name: 'Song et al. 2026: Evidence Mapping of Large Language Models in Traditional Medicine: A Scoping Review'
+  type: survey
+  year: 2026
+  date: 2026.11.11
+  venue: Frontiers in Medicine
+  doi: 10.3389/fmed.2026.1972397
+  orgs:
+  - 韩国韩医学研究院（KIOM）
+  - Woosuk University
+  - Gachon University
+  summary_zh: 'Song Eunhye、Ang Lin、Oh Yongtaek 在 Frontiers in Medicine 发表范围综述《Evidence Mapping of Large Language Models in Traditional Medicine: A Scoping Review》（DOI 10.3389/fmed.2026.1972397），2026年11月11日在线发表；页面注明最终排版版本将随后发布。作者来自韩国韩医学研究院（KIOM）、Woosuk University 和 Gachon University。研究检索 PubMed、Embase、Web of Science、Scopus 和 Cochrane Library（截至2026年5月12日），纳入53项研究，其中86.8%发表于2025—2026年，83.0%来自中国，88.7%聚焦中医药；模型或系统开发占71.7%。直接人工评价模型输出的研究占26.4%，明确进行幻觉测试的占5.7%，实证安全评估占22.6%；没有研究完成前瞻性临床评价、临床工作流验证或常规部署。Frontiers 官方论文页可打开。此前目录未收录。'
+  tags:
+  - survey
+  - llm
+  - traditional-medicine
+  links:
+    论文: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1972397/full
+    DOI: https://doi.org/10.3389/fmed.2026.1972397
+  status: published
+  verified_at: '2026-12-12'
+- id: surv-honghuisi2026-multimodal-kg
+  name: 洪慧斯等：基于多模态深度学习的中医学术知识图谱应用研究综述
+  type: survey
+  year: 2026
+  date: '2026.09'
+  venue: 时珍国医国药
+  doi: 10.70976/j.1008-0805.SZGYGY-2026-1729
+  orgs:
+  - 广州中医药大学第十临床医学院
+  - 广州中医药大学
+  - 南方医科大学
+  summary_zh: 洪慧斯、袁一鸣、谢智荣、陈景杨、罗韵怡、赖云锋、龙文磊、黄建龙、门韶洋在《时珍国医国药》2026年第37卷第17期第3381—3386页（Crossref 记录出版日期 2026-09-01）发表综述《基于多模态深度学习的中医学术知识图谱应用研究综述》（英文题名 A review on the application of multimodal deep learning in TCM academic knowledge graphs，DOI 10.70976/j.1008-0805.SZGYGY-2026-1729）。英文摘要称，该文围绕中医药智能化传承需求，按问题溯源、技术解构、应用落地、体系形成与未来策略的逻辑，系统回顾2015—2025年多模态深度学习与中医学术知识图谱融合研究，从图谱构建技术、临床应用路径和技术支撑体系多维度解构，构建涵盖指标、方法、特征的三维应用体系，并针对数据不规范、算法适配不足等问题提出方向。基金包括国家自然科学基金面上项目（82575258）等。国家科技期刊平台官方论文页可打开。此前目录未收录。
+  tags:
+  - survey
+  - knowledge-graph
+  - multimodal
+  links:
+    论文: https://opaj.napstic.cn/periodicalArticle/0120261000517674
+    DOI: https://doi.org/10.70976/j.1008-0805.SZGYGY-2026-1729
+  status: published
+  verified_at: '2026-12-12'
+- id: surv-zhaoxinyan2026-ai-tcm-paradigm
+  name: 赵新妍等：人工智能在中医领域的发展及挑战:从数据驱动到人机协同的数智化新范式
+  type: survey
+  year: 2026
+  venue: 环球中医药
+  doi: 10.3969/j.issn.1674-1749.2026.06.002
+  orgs:
+  - 北京中医药大学东直门医院
+  summary_zh: '赵新妍、张秉睿、沈洋在《环球中医药》2026年第19卷第6期第1150—1157页发表《人工智能在中医领域的发展及挑战:从数据驱动到人机协同的数智化新范式》（英文题名 The development and challenges of artificial intelligence in the field of traditional Chinese medicine: a new digital-intelligent paradigm from data-driven to human-machine collaboration，DOI 10.3969/j.issn.1674-1749.2026.06.002）。作者单位为北京中医药大学东直门医院。英文摘要称，文章探讨人工智能在中医领域的应用、挑战与发展方向，分析大语言模型、知识图谱等技术与中医整体观念和辨证论治的结合，重点关注中医垂类大模型构建、中医思维计算化和诊疗设备客观化，分析数据标准化、算法可解释性、人机协同机制缺失等核心问题，并提出基础层、技术层、应用层、支撑层的分层实施路径。国家科技期刊平台官方论文页可打开。此前目录未收录。'
+  tags:
+  - survey
+  - ai
+  - llm
+  links:
+    论文: https://opaj.napstic.cn/periodicalArticle/0120260702012447
+    DOI: https://doi.org/10.3969/j.issn.1674-1749.2026.06.002
+  status: published
+  verified_at: '2026-12-12'
+- id: surv-mengqingqi2026-digital-syndrome
+  name: 孟庆琦等：数智融合:人工智能在中医辨证论治体系中的应用现状与展望
+  type: survey
+  year: 2026
+  venue: 分析测试学报
+  doi: 10.12452/j.fxcsxb.26012203
+  orgs:
+  - 东北大学
+  summary_zh: '孟庆琦、王丰、何大阔、侯悦在《分析测试学报》2026年第45卷第6期第1151—1160页发表综述《数智融合:人工智能在中医辨证论治体系中的应用现状与展望》（英文题名 Digital-Intellectual Integration: Current Application Status and Prospects of Artificial Intelligence in the Traditional Chinese Medicine Syndrome Differentiation and Treatment System，DOI 10.12452/j.fxcsxb.26012203）。作者来自东北大学。英文摘要称，该综述系统梳理人工智能推动中医辨证论治从经验传承走向数据与知识双驱动的核心路径：通过多模态技术实现四诊信息客观融合，利用时序建模与知识增强捕捉证候动态演变，基于“方证对应”智能计算实现处方推荐、生成与优化，并结合网络药理学分析配伍机制；同时指出数据质量、模型可解释性和临床验证方面的局限。国家科技期刊平台官方论文页可打开。此前目录未收录。'
+  tags:
+  - survey
+  - ai
+  - syndrome-differentiation
+  links:
+    论文: https://opaj.napstic.cn/periodicalArticle/0120260700702698
+    DOI: https://doi.org/10.12452/j.fxcsxb.26012203
+  status: published
+  verified_at: '2026-12-12'
+- id: course-gzucm-internal
+  name: 广州中医药大学《中医内科学》国家高等教育智慧教育平台与学堂在线课程（吴伟等）
+  type: resource
+  year: 2026
+  date: 2026.07.23
+  orgs:
+  - 广州中医药大学
+  summary_zh: 广州中医药大学吴伟、彭锐、杨晓军、李培武、詹少锋主讲的《中医内科学》公开课，在学堂在线开出，并由国家高等教育智慧教育平台收录。平台课程页显示1000人以上选课，页面更新日期为2026年12月10日；当前学期为2026年7月23日至2027年1月12日，周期25周，状态为开课中。课程简介称中医内科学是中医学、针灸推拿学、中西医临床医学等专业的主要课程，内容分为总论、各论，各论介绍8个系统53个常见病证的概念、病因病机、诊断与鉴别诊断、辨证论治、预防调护等。与已收录的南京、成都、辽宁中医药大学《中医内科学》不是同一门课。本次打开了国家高等教育智慧教育平台课程页的官方镜像站 chinaooc.com.cn 课程页。未下载视频。
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/687eb7ea16c43a09c0e58cb1
+    学堂在线: https://next.xuetangx.com/course/gzucm62011003937/31378997
+  status: published
+  verified_at: '2026-12-12'
+- id: course-lnutcm-acupuncture
+  name: 辽宁中医药大学《针灸学》国家高等教育智慧教育平台课程（于本性等）
+  type: resource
+  year: 2026
+  date: 2026.08.21
+  orgs:
+  - 辽宁中医药大学
+  summary_zh: 辽宁中医药大学于本性、苏妆、王淑娟、刘丽莎、成泽东主讲的《针灸学》公开课，由针灸推拿学院针灸学教研室承担，在学银在线开出，并由国家高等教育智慧教育平台收录。平台课程页显示1000人以上选课，页面更新日期为2026年12月11日；当前学期为2026年8月21日至2027年2月15日；学银在线课程页显示当前为第14期，第1期为2020年2月11日至7月31日。课程总学时108，其中线上72学时、线下实训36学时，4学分；线上课程分上、中、下三篇，分别论述经络腧穴理论、刺法灸法技术和针灸治疗应用；选用梁繁荣、王华主编《针灸学》。与已收录的南京、成都、河南中医药大学等《针灸学》不是同一门课。本次打开了 chinaooc.com.cn 镜像课程页和学银在线课程页。未下载视频。
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/69c5b0a295df98bb272a954b
+    学银在线: https://www.xueyinonline.com/detail/265788174
+  status: published
+  verified_at: '2026-12-12'
+- id: course-cpu-tcm-basics
+  name: 中国药科大学《中医基础理论》国家高等教育智慧教育平台与智慧树课程（柴程芝等）
+  type: resource
+  year: 2026
+  date: 2026.07.21
+  orgs:
+  - 中国药科大学
+  summary_zh: 中国药科大学柴程芝、王秋、赵志英、耿义红、邓雪阳主讲的《中医基础理论》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。平台课程页页面更新日期为2026年12月11日；当前学期为2026年7月21日至2027年1月20日，周期27周，状态为开课中。课程简介称该课从整体观角度介绍脏腑的基本生理功能、病理变化及相互联系，系统阐释疾病发生及预防治疗的基本原理；大纲包括绪论、中医学的哲学观（阴阳学说、五行学说）、中医学的生命观（藏象学说）等章节，并列出各节授课教师。这是药学类高校面向本科生的中医基础课程，体系完整。本次打开了 chinaooc.com.cn 镜像课程页。未下载视频。
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/68018286b836e5522a7be593
+  status: published
+  verified_at: '2026-12-12'
+- id: patent-cn123219506a
+  name: 面向中医问答的分层知识检索与依据增强生成方法和系统
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123219506A
+  orgs:
+  - Lanzhou University
+  summary_zh: 申请人在 Google Patents 上显示为 Lanzhou University，发明人胡淑娟、黄建平、朱钰钊、丁玮琦、郝子涵、胡潇潇、牛军强。摘要：涉及中医信息处理技术领域；接收用户查询与角色标识并识别意图，在处方剂量请求时转换病因病机检索查询并生成回答约束，经同义词库转换术语检索查询后执行多路检索并动态调整各检索路权重融合得到初始检索结果，按文献来源聚类分组选取证据片段形成候选证据集并经知识图谱补充关联文献证据，计算置信度并标注证据谱系生成结构化证据包，依据回答约束、证据状态与用户角色确定输出策略并生成问答结果，以实现检索路径自适应加权与证据可溯源的结构化输出。Google Patents 显示2026年10月28日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN123219506A/zh
+  status: published
+  verified_at: '2026-12-12'
+- id: patent-cn123033770a
+  name: 一种基于病脉证治链的中医古籍知识表示方法及其实现方案
+  type: patent
+  year: 2026
+  date: '2026.11'
+  venue: CN123033770A
+  orgs:
+  - Beijing University of Chinese Medicine
+  summary_zh: 申请人在 Google Patents 上显示为 Beijing University of Chinese Medicine，发明人陶晓华、邱月华、罗亚敏、侯鉴宸。摘要：将固定顺序链式结构作为知识表示核心，完整表达“辨病→平脉→析证→定治”的诊疗逻辑；链式结构节点内部嵌入层级属性；引入大语言模型四轮依次调用策略和示例提示，确保标引效率与一致性；引入三重完整性校验机制确保病、脉、证、治四要素完整和顺序正确；引入 Kappa 系数质量控制机制确保结果可重复。Google Patents 显示2026年9月29日申请、2026年11月3日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN123033770A/zh
+  status: published
+  verified_at: '2026-12-12'
+- id: patent-cn123095420a
+  name: 基于中医药君臣佐使推理的处方配伍解析方法及相关设备
+  type: patent
+  year: 2026
+  date: '2026.11'
+  venue: CN123095420A
+  orgs:
+  - Guangdong Provincial Laboratory Of Traditional Chinese Medicine
+  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine，发明人梁勇、刘晓英、安佳一、周华、刘良。摘要：对待解析处方的药材名称、剂量、炮制信息和证候信息标准化生成处方对象；从中药配伍知识图谱检索药性、归经、功效、病机、治则、治法及配伍关系；根据剂量占比、药性契合度和归经匹配度计算综合评分，并结合药材功效与主症、核心病机的关系确定君臣佐使角色；将处方对象、知识数据和药物角色结果输入大语言模型，形成绑定知识溯源索引的病机配伍推理链，生成配伍理论文本并进行缺陷检测和一致性校验。Google Patents 显示2026年10月19日申请、2026年11月13日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN123095420A/zh
+  status: published
+  verified_at: '2026-12-12'
+- id: patent-cn123161775a
+  name: 基于路径正则化与关系门控的中医处方生成方法及系统
+  type: patent
+  year: 2026
+  date: '2026.11'
+  venue: CN123161775A
+  orgs:
+  - Sun Yat-sen University
+  summary_zh: 申请人在 Google Patents 上显示为 Sun Yat-sen University，发明人赖剑煌、杨晨民、王昌栋、谢晓华。摘要：基于真实案例中医睡眠相关病历数据，构建涵盖患者、就诊记录、睡眠共病类别、中医证候、舌脉表现及中药的知识图谱；采用自监督的路径正则化与关系门控 TransE 方法进行表征学习；将患者临床特征映射至嵌入空间，检索候选中药与相似病例，智能体调用路径证据、禁忌检查等工具进行推理，生成可解释的中医处方推荐。Google Patents 显示2026年9月1日申请、2026年11月24日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN123161775A/zh
+  status: published
+  verified_at: '2026-12-12'
+- id: patent-cn122967898a
+  name: 一种基于知识图谱双轨增强检索的针灸处方生成方法
+  type: patent
+  year: 2026
+  date: '2026.10'
+  venue: CN122967898A
+  orgs:
+  - South China University of Technology
+  summary_zh: 申请人在 Google Patents 上显示为 South China University of Technology，发明人文贵华、李颖琳。摘要：构建针灸知识图谱，基于标准化症状执行主方锚定检索和随症加减规则检索，分别获得治疗方案级主方证据和症状触发的加减配穴证据；对候选穴位重排与补充后，将参考信息、候选穴位信息与患者医案共同输入处方生成模型，生成初始针灸处方，再经处方后编辑模块删补优化穴位。摘要称其可降低大语言模型生成幻觉，减少关键穴位遗漏和不合理配穴。Google Patents 显示2026年9月16日申请、2026年10月23日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN122967898A/zh
+  status: published
+  verified_at: '2026-12-12'
+- id: patent-cn122840264b
+  name: 证候知识图谱驱动的中医智能体构建方法及系统
+  type: patent
+  year: 2026
+  date: '2026.11'
+  venue: CN122840264B
+  orgs:
+  - Xuzhou Medical College
+  summary_zh: 申请人在 Google Patents 上显示为 Xuzhou Medical College，发明人李书艳、张志明、靳晓杰、庄轶皓、田旭东、李彦龙、梁夏丽、宋泊明、赵岩。摘要：属于中医信息学与人工智能领域；通过多源证候数据本体对齐、带时间边和证据属性的异构证候图构建、证据区间传播及时序分层记忆更新，结合模拟回答分支和受约束的下一问求解，并利用不可变图谱事件日志回放校验和快照回退生成证候排序及推理路径，实现证候推理、动态多轮问诊和结果追溯的一体化处理。Google Patents 时间线显示2026年8月31日申请、2026年9月29日公开 A 文本、2026年11月24日授权并公布 B 文本，状态 Active。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    授权: https://patents.google.com/patent/CN122840264B/zh
+    公开: https://patents.google.com/patent/CN122840264A/zh
+  status: published
+  verified_at: '2026-12-12'
+- id: patent-cn122635498a
+  name: 一种基于LangGraph与MCP的多智能体协同中医知识上下文共享方法
+  type: patent
+  year: 2026
+  date: '2026.08'
+  venue: CN122635498A
+  orgs:
+  - Qiyuan Miaohe Medical Technology Sichuan Co ltd
+  summary_zh: 申请人在 Google Patents 上显示为 Qiyuan Miaohe Medical Technology Sichuan Co ltd，发明人尤虎、王聚和、李海涛、姜海涛、谭云电、杨立。摘要：构建基于 LangGraph 的全局状态图，定义共享的智能体状态对象作为数据总线；基于 MCP 标准将体检报告解析、中医体质辨证、经方膏方知识库封装为标准化服务端；配置数据预处理、体质辨识、辨证论治及方剂推荐与安全校验等多个智能体作为图节点协同工作，设置监督节点进行一致性校验，最终生成自然语言报告。Google Patents 显示2026年6月2日申请、2026年8月25日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN122635498A/zh
   status: published
   verified_at: '2026-12-12'

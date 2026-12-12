@@ -5900,3 +5900,59 @@ expert-cacm-paozhi-2026-cfp:
   summary_en: CACM call for abstracts for the 2026 Annual Meeting of the TCM Processing Branch (中会学术发〔2026〕237号, posted 21 Aug 2026).
 expert-nsfc-2026-guide:
   summary_en: NSFC Guide to Programs 2026 (guide portal dated 19 Jan 2026), covering application rules and funding streams.
+expert-aids-tcm-scheme-2026:
+  summary_en: NATCM General Office and NHC General Office issued the TCM Diagnosis and Treatment Protocol for AIDS (2026 edition) (国中医药综医政发〔2026〕3号, posted 7 Sep 2026), with the protocol PDF attached.
+expert-tcm-national-industry-standard-measures-2025:
+  summary_en: NATCM Measures for the Administration of National (Industry) Standards of TCM (国中医药法监发〔2025〕8号, posted 5 Nov 2025), a revision of the earlier TCM standards measures.
+expert-zyt-syndrome-diagnosis-efficacy-2025:
+  summary_en: NATCM released five TCM industry standards (ZY/T 1.1–1.3, 3.1, 4.1—2025) on diagnosis and efficacy evaluation of TCM internal, gynecological and pediatric syndromes (posted 26 Nov 2025).
+expert-tcm-standardization-action-plan-2024:
+  summary_en: NATCM Action Plan for TCM Standardization (2024–2026) (国中医药法监函〔2024〕116号, posted 31 Jul 2024).
+expert-nhsa-drug-catalog-2026:
+  summary_en: NHSA and MOHRSS notice (医保发〔2026〕29号, 14 Nov 2026) issuing the 2026 National Basic Medical Insurance Drug Catalog, effective 1 Jan 2027, with filing rules for provincially added ethnic medicines, TCM decoction pieces and hospital preparations.
+expert-zhonghua-yizang-neike-2026:
+  summary_en: 'Release of 《中华医藏·内科卷》, compiled by Chen Renshou’s team at Nanjing University of Chinese Medicine: 61 rare editions in 66 volumes (NATCM, 25 Nov 2026).'
+expert-tcm-continuing-education-measures-2026:
+  summary_en: NATCM Measures for the Administration of TCM Continuing Education (Trial) (国中医药人教函〔2026〕22号, posted 25 Feb 2026); TCM professionals need at least 25 credits (90 hours) per year.
+expert-tcm-physician-residency-training-2024:
+  summary_en: NATCM, NHC and MOE issued the revised TCM Physician Standardized Training Implementation Measures and the 2023 training standards (posted 26 Jan 2024).
+expert-iit-tcm-clinical-research-measures-2025:
+  summary_en: NATCM Measures for Investigator-Initiated TCM Clinical Research in Medical Institutions (国中医药科技函〔2025〕261号, posted 24 Nov 2025).
+expert-tcm-research-integrity-2025:
+  summary_en: NATCM notice on further strengthening research integrity in TCM (国中医药科技函〔2025〕46号, 15 Apr 2025).
+expert-natcm-key-lab-measures-2025:
+  summary_en: NATCM Measures for the Administration of NATCM Key Laboratories (国中医药科技函〔2024〕249号, posted 13 Feb 2025).
+expert-who-stag-tcim-meeting-2026:
+  summary_en: WHO STAG-TCIM met in Antalya on 2 Dec 2026 to guide implementation of the WHO Global Traditional Medicine Strategy 2025–2034, including guidance on TCIM clinical practice guidelines (WHO, 7 Dec 2026).
+expert-paozhi-heritage-base-measures-2024:
+  summary_en: NATCM measures and construction standards for TCM processing (paozhi) technique inheritance bases (国中医药科技函〔2024〕152号, 14 Sep 2024).
+surv-tu2026-digital-acupuncture:
+  summary_en: 'Tu et al., Frontiers in Digital Health (published 11 Dec 2026): four-database systematic review of digital and intelligent acupuncture and moxibustion, finding publication growth but mostly prototype or internal-validation evidence.'
+surv-song2026-llm-traditional-medicine:
+  summary_en: 'Song, Ang and Oh, Frontiers in Medicine (online 11 Nov 2026): scoping review and evidence map of 53 studies on generative LLMs in traditional medicine, finding limited evidence on reliability, safety and clinical implementation.'
+surv-honghuisi2026-multimodal-kg:
+  summary_en: 'Hong Huisi et al., Lishizhen Medicine and Materia Medica Research 2026, 37(17): review of multimodal deep learning applied to TCM academic knowledge graphs for intelligent inheritance (2015–2025).'
+surv-zhaoxinyan2026-ai-tcm-paradigm:
+  summary_en: 'Zhao Xinyan et al., Global Traditional Chinese Medicine 2026, 19(6): review of AI in TCM, covering LLMs, knowledge graphs and a layered path from data-driven to human–machine collaborative paradigms.'
+surv-mengqingqi2026-digital-syndrome:
+  summary_en: 'Meng Qingqi et al., Journal of Instrumental Analysis 2026, 45(6): review of AI in the TCM syndrome differentiation and treatment system, from multimodal four-diagnosis fusion to prescription recommendation and generation.'
+course-gzucm-internal:
+  summary_en: Guangzhou University of Chinese Medicine 《中医内科学》 open course on XuetangX, mirrored on chinaooc.com.cn (Wu Wei et al.); current term 23 Jul 2026 – 12 Jan 2027.
+course-lnutcm-acupuncture:
+  summary_en: Liaoning University of Traditional Chinese Medicine 《针灸学》 open course on Xueyin Online, mirrored on chinaooc.com.cn (Yu Benxing et al.); current term 21 Aug 2026 – 15 Feb 2027.
+course-cpu-tcm-basics:
+  summary_en: China Pharmaceutical University 《中医基础理论》 open course on Zhihuishu, mirrored on chinaooc.com.cn (Chai Chengzhi et al.); current term 21 Jul 2026 – 20 Jan 2027.
+patent-cn123219506a:
+  summary_en: 'Lanzhou University application (published 4 Dec 2026): hierarchical knowledge retrieval and evidence-enhanced generation for TCM question answering.'
+patent-cn123033770a:
+  summary_en: 'Beijing University of Chinese Medicine application (published 3 Nov 2026): chain-structured knowledge representation of TCM classics along the disease–pulse–syndrome–treatment chain, using multi-round LLM calls.'
+patent-cn123095420a:
+  summary_en: 'Guangdong Provincial Laboratory of TCM application (published 13 Nov 2026): formula compatibility analysis via sovereign-minister-assistant-courier reasoning with a compatibility knowledge graph and an LLM.'
+patent-cn123161775a:
+  summary_en: 'Sun Yat-sen University application (published 24 Nov 2026): TCM prescription generation with path regularization and relation-gated knowledge graph learning, with an agent calling path evidence and contraindication checks.'
+patent-cn122967898a:
+  summary_en: 'South China University of Technology application (published 23 Oct 2026): acupuncture prescription generation with dual-track knowledge-graph enhanced retrieval.'
+patent-cn122840264b:
+  summary_en: 'Xuzhou Medical University granted patent (granted and published 24 Nov 2026): syndrome knowledge graph-driven TCM agent for syndrome reasoning and multi-turn consultation.'
+patent-cn122635498a:
+  summary_en: 'Qiyuan Miaohe Medical Technology application (published 25 Aug 2026): multi-agent TCM knowledge context sharing based on LangGraph and MCP.'
