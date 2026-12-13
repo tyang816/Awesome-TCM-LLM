@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tcmlm.cn/
-  updated_at: '2026-12-12'
+  updated_at: '2026-12-13'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -28926,3 +28926,135 @@ items:
     公开: https://patents.google.com/patent/CN122635498A/zh
   status: published
   verified_at: '2026-12-12'
+- id: surv-zengyuxiu2026-llm-tcm-technologies
+  name: '曾玉秀等 2026: 大语言模型在中医领域使用的技术及研究应用'
+  type: survey
+  year: 2026
+  date: '2026.07'
+  venue: 中国实验方剂学杂志
+  doi: 10.13422/j.cnki.syfjx.20251011
+  orgs:
+  - 成都中医药大学
+  summary_zh: 曾玉秀、赵琼、席崇程、冯全生在《中国实验方剂学杂志》2026年第32卷第14期发表综述《大语言模型在中医领域使用的技术及研究应用》（50-59页，DOI 10.13422/j.cnki.syfjx.20251011），期刊文章页显示更新时间2026-06-18；作者单位为成都中医药大学，栏目为“中医特色理论交叉前沿”。文章概述基于Transformer架构的大语言模型发展进程，梳理中医药大语言模型的研究进展，总结构建中医药大语言模型的主要过程及所用技术，归纳中医药大语言模型的主要应用场景和研究探索，并分析高质量数据构建、评估方法、可解释性、多模态融合和中医处方推荐模型开发等方面的挑战。期刊官方文章页可打开，PDF全文可公开下载。此前目录未收录。
+  tags:
+  - survey
+  - llm
+  - chinese-review
+  links:
+    论文: https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20251011
+    DOI: https://doi.org/10.13422/j.cnki.syfjx.20251011
+  status: published
+  verified_at: '2026-12-13'
+- id: surv-liujiayao2026-digital-intelligence-tcm-health
+  name: '刘佳瑶、何丰耀 2026: 数智技术赋能中医药健康服务：应用现状、内在桎梏与突破路径'
+  type: survey
+  year: 2026
+  date: '2026.12'
+  venue: 新疆师范大学学报（自然科学版）
+  orgs:
+  - 西安财经大学统计与数据科学学院
+  - 广东省中医院海南医院
+  summary_zh: 刘佳瑶、何丰耀在《新疆师范大学学报（自然科学版）》2026年第45卷第4期发表《数智技术赋能中医药健康服务：应用现状、内在桎梏与突破路径》（52-60页），期刊文章页显示网络出版日期2026/08/31、出版日期2026/12/25；作者单位为西安财经大学统计与数据科学学院和广东省中医院海南医院。文章系统梳理数智技术在政策体系、中医药智慧医疗、健康管理、传承教育和产业智控等领域的应用现状，指出技术适配性不足、健康数据治理失范、复合型人才短缺以及政策激励与健康价值脱钩等困境，并从技术攻关、数据治理、人才培养和政策设计四个维度提出突破路径。期刊官方文章页可打开，PDF全文可公开下载；页面未给出DOI。此前目录未收录。
+  tags:
+  - survey
+  - digital-health
+  - chinese-review
+  links:
+    论文: https://cjournal.hep.com.cn/1008-9659/CN/1301128571204989557
+    PDF: https://cjournal.hep.com.cn/1008-9659/CN/PDF/Y2026/V45/I4/52
+  status: published
+  verified_at: '2026-12-13'
+- id: expert-caam-modern-acupuncture-anesthesia-standard-2026
+  name: 团体标准《现代针刺麻醉技术规范》（T/CAAM 0080-2026）
+  type: expert
+  section: 标准
+  year: 2026
+  date: 2026.11.04
+  orgs:
+  - 中国针灸学会
+  - 上海中医药大学附属岳阳中西医结合医院
+  summary_zh: 上海中医药大学官网科技新闻（发布时间2026.11.08）报道，11月4日中国针灸学会正式印发通知，由附属岳阳中西医结合医院牵头起草的团体标准《现代针刺麻醉技术规范》（T/CAAM 0080-2026）获批发布，将于2027年1月31日正式施行。报道称该标准系统规范术前评估、术中精准干预、术后快速康复等核心诊疗环节，明确统一的临床操作技术标准；牵头人为岳阳中西医结合医院首席专家、中国针灸学会针刺麻醉分会主任委员周嘉教授。中国中医药网2026-11-13亦有报道。本条以起草单位所在高校官方新闻为一手来源；未找到中国针灸学会官网的标准文本页。此前目录未收录。
+  tags:
+  - standard
+  - acupuncture
+  - group-standard
+  links:
+    上海中医药大学: https://www.shutcm.edu.cn/2026/1108/c6665a177338/page.htm
+    中国中医药网报道: https://www.cntcm.com.cn/content/202611/13/c506669.html
+  status: published
+  verified_at: '2026-12-13'
+- id: course-gzucm-ent
+  name: 广州中医药大学《中医耳鼻喉科学》国家高等教育智慧教育平台与学堂在线课程（刘蓬等）
+  type: resource
+  year: 2026
+  date: 2026.07.23
+  orgs:
+  - 广州中医药大学
+  summary_zh: 广州中医药大学刘蓬、李迎春、何伟平、徐慧贤、郭华民、刘春松、王建慧主讲的《中医耳鼻喉科学》公开课，在学堂在线开出，并由国家高等教育智慧教育平台收录。平台课程页显示3万+人选课，页面更新日期为2026/12/13；当前学期为2026/07/23至2027/01/12，周期25周，状态为开课中。课程简介称主讲人刘蓬教授为全国中医药行业高等教育规划教材《中医耳鼻喉科学》主编；大纲分第1章总论（绪论、发展简史、耳鼻喉的结构与功能、整体观等）、耳部常见疾病（耳胀、脓耳、耳聋、耳鸣、耳眩晕）、鼻部常见疾病（伤风鼻塞、鼻窒、鼻鼽、鼻渊、鼻槁）、喉部常见疾病（喉痹、乳蛾、梅核气、鼾眠、喉瘖、口疮）及结束语、期末考试。此前目录未收录中医耳鼻喉科学课程。本次打开了chinaooc.com.cn镜像课程页。未下载视频。
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/687eb41716c43a09c0e582fb
+    学堂在线: https://next.xuetangx.com/course/gzucm10011001847/31377834
+  status: published
+  verified_at: '2026-12-13'
+- id: course-zcmu-medical-history
+  name: 浙江中医药大学《带你穿越中国医学史》国家高等教育智慧教育平台课程（郑洪等）
+  type: resource
+  year: 2026
+  date: 2026.08.01
+  orgs:
+  - 浙江中医药大学
+  summary_zh: 浙江中医药大学郑洪、张孙彪、黄雪莲、吴小明、陈凯佳主讲的《带你穿越中国医学史》公开课，在浙江省高等学校在线开放课程共享平台开出，并由国家高等教育智慧教育平台收录。平台课程页显示5000+人选课，页面更新日期为2026/12/13；当前学期为2026/08/01至2027/01/31，周期27周，状态为开课中。课程共30个教学微视频、6章节、习题200道，30学时、2学分；内容分为遥望先秦、回到秦汉、经历晋唐、感受宋金元、景仰明清、见证近现代六个模块，配套教材为郑洪主编《新编中国医学史》（中国中医药出版社，2023）。与已收录的上海中医药大学《中国医学史》不是同一门课。本次打开了chinaooc.com.cn镜像课程页。未下载视频。
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/66c9151e711dc30c3464e446
+    浙江省高等学校在线开放课程共享平台: https://www.zjooc.cn/course/8a221187a03ccb9101a06655da821d53
+  status: published
+  verified_at: '2026-12-13'
+- id: patent-cn123224283a
+  name: 一种应用脑机接口技术的针灸刺激引导辅助康复系统及方法
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123224283A
+  orgs:
+  - Zhejiang Chinese Medical University
+  summary_zh: 申请人在 Google Patents 上显示为 Zhejiang Chinese Medical University，发明人肖永涛、李凡。摘要：实时采集患者脑电信号，结合运动想象范式解码运动意图，并分析脑电特征的对称性、稳定性及伪迹占比，判断脑电信号质量与神经状态可靠性；不可靠时基于自适应规则引擎生成初步刺激参数，结合短期反馈及历史相似状态治疗成功率评估修正必要性，采用多目标贝叶斯优化或强化学习策略输出最优刺激参数序列，控制针灸刺激设备执行自适应刺激引导，形成闭环调控。Google Patents 显示2026年11月4日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN123224283A/zh
+  status: published
+  verified_at: '2026-12-13'
+- id: patent-cn123224429a
+  name: 一种面向中医药机制分析的多模态知识图谱补全方法及系统
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123224429A
+  orgs:
+  - Zhejiang Lover Health Science and Technology Development Co Ltd
+  summary_zh: 申请人在 Google Patents 上显示为 Zhejiang Lover Health Science and Technology Development Co Ltd，发明人徐文建、程志鹏、张丽娟、杨成德、李玉、张蕾。摘要：获取中医药多模态知识图谱中实体的多模态融合表示并进行粗粒度候选检索；构建候选感知提示，通过多模态前缀适配器将头实体融合表示、关系表示和候选实体表示投影为软前缀令牌，与提示令牌嵌入拼接后输入大语言模型进行隐层语义推理；提取候选实体前缀位置的上下文表示，通过语义评分头计算语义相关性分数并对候选实体重排序，得到补全结果，用于中医药药理分析与智能服务。Google Patents 显示2026年11月4日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN123224429A/zh
+  status: published
+  verified_at: '2026-12-13'
+- id: patent-cn123224398a
+  name: 一种中医推拿手法数据采集与智能评估系统和方法
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123224398A
+  orgs:
+  - HUZHOU CHINESE MEDICINE HOSPITAL
+  summary_zh: 申请人在 Google Patents 上显示为 HUZHOU CHINESE MEDICINE HOSPITAL，发明人朱成林、王娅玲、徐晶、张敏、韩海风。摘要：系统包括依次通信连接的采集层、边缘层、传输层、云端层、应用层和管理层；云端层根据推拿数据构建三维人体数字孪生模型并将推拿过程映射可视化，应用层构建推拿智能评估模型，根据映射数据对推拿过程进行评估。摘要称其能够量化中医推拿手法，便于传承、培训新人和规范化操作。Google Patents 显示2026年7月27日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  tags:
+  - patent
+  links:
+    公开: https://patents.google.com/patent/CN123224398A/zh
+  status: published
+  verified_at: '2026-12-13'

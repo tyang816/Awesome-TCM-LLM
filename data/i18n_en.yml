@@ -5956,3 +5956,19 @@ patent-cn122840264b:
   summary_en: 'Xuzhou Medical University granted patent (granted and published 24 Nov 2026): syndrome knowledge graph-driven TCM agent for syndrome reasoning and multi-turn consultation.'
 patent-cn122635498a:
   summary_en: 'Qiyuan Miaohe Medical Technology application (published 25 Aug 2026): multi-agent TCM knowledge context sharing based on LangGraph and MCP.'
+surv-zengyuxiu2026-llm-tcm-technologies:
+  summary_en: 'Zeng Yuxiu, Zhao Qiong, Xi Chongcheng and Feng Quansheng (Chengdu University of TCM), review in 《中国实验方剂学杂志》 2026, 32(14): 50-59, DOI 10.13422/j.cnki.syfjx.20251011: technologies used to build TCM large language models, application scenarios, and challenges in data, evaluation, interpretability, multimodal fusion and prescription recommendation.'
+surv-liujiayao2026-digital-intelligence-tcm-health:
+  summary_en: 'Liu Jiayao and He Fengyao, 《新疆师范大学学报（自然科学版）》 2026, 45(4): 52-60: review of digital-intelligence technologies in TCM health services (policy, smart care, health management, education, industry), current barriers and paths forward.'
+expert-caam-modern-acupuncture-anesthesia-standard-2026:
+  summary_en: 'Group standard T/CAAM 0080-2026 《现代针刺麻醉技术规范》 approved and issued by the China Association of Acupuncture-Moxibustion on 4 Nov 2026, led by Yueyang Hospital of Integrated TCM and Western Medicine (SHUTCM); effective 31 Jan 2027. Source: SHUTCM official news, 8 Nov 2026.'
+course-gzucm-ent:
+  summary_en: Guangzhou University of Chinese Medicine 《中医耳鼻喉科学》 open course on XuetangX, mirrored on chinaooc.com.cn (Liu Peng et al.); current term 23 Jul 2026 – 12 Jan 2027.
+course-zcmu-medical-history:
+  summary_en: Zhejiang Chinese Medical University 《带你穿越中国医学史》 open course on the Zhejiang higher-education online course platform, mirrored on chinaooc.com.cn (Zheng Hong et al.); 30 videos in six modules; current term 1 Aug 2026 – 31 Jan 2027.
+patent-cn123224283a:
+  summary_en: 'Zhejiang Chinese Medical University application (published 4 Dec 2026): brain–computer-interface-guided acupuncture stimulation for rehabilitation, with closed-loop parameter optimization.'
+patent-cn123224429a:
+  summary_en: 'Zhejiang Lover Health Science and Technology Development Co Ltd application (published 4 Dec 2026): multimodal knowledge graph completion for TCM mechanism analysis using LLM prefix adaptation.'
+patent-cn123224398a:
+  summary_en: 'Huzhou Chinese Medicine Hospital application (published 4 Dec 2026): TCM tuina manipulation data collection and intelligent assessment with a 3D digital twin.'
