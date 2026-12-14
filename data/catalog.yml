@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tcmlm.cn/
-  updated_at: '2026-12-13'
+  updated_at: '2026-12-14'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -29058,3 +29058,175 @@ items:
     公开: https://patents.google.com/patent/CN123224398A/zh
   status: published
   verified_at: '2026-12-13'
+- id: news-202612-inner-mongolia-15th-plan
+  name: '内蒙古自治区卫生健康委印发《内蒙古自治区“十五五”中医药（蒙医药）高质量发展规划》'
+  type: news
+  year: 2026
+  date: '2026.12.10'
+  orgs:
+  - '内蒙古自治区卫生健康委员会'
+  summary_zh: '内蒙古自治区卫生健康委员会印发《内蒙古自治区“十五五”中医药（蒙医药）高质量发展规划》（内卫中（蒙）综合发〔2026〕8号，成文日期2026-12-09，官网发布时间2026-12-10），规划文本以附件形式公开。规划提出到2030年建成“体系完善、特色鲜明、创新驱动、产业兴旺、文化繁荣、治理高效”的中医药（蒙医药）高质量发展体系，列出每千人口中医类别执业医师数、中医类总诊疗人次占比等10项主要发展指标；部署完善服务体系、提升健康服务能力、推动中西医深度结合、人才队伍建设、传承与创新、中药（蒙药）产业、文化繁荣与保护利用、数智化赋能与标准化建设、改革与治理、保障措施等方面任务。其中提出实施“人工智能＋中医药”行动，建立一批中医药人工智能高质量数据集，推动中医药古籍数字化保护、古籍数字图书馆和传统知识整理数据库建设，并支持通辽市作为国家中医优势病种按病种付费试点地区先行先试。国家中医药管理局官网“各地动态”于2026-12-14列出《内蒙古自治区“十五五”中医药（蒙医药）高质量发展规划》印发。本次打开了内蒙古自治区卫生健康委官网通知页并读取了附件全文。此前目录未收录内蒙古专项中医药“十五五”规划。'
+  tags:
+  - policy
+  links:
+    内蒙古自治区卫生健康委: https://wjw.nmg.gov.cn/zfxxgk/fdzzgknr/wjzt/202612/t20261210_2988633.html
+    规划附件: https://wjw.nmg.gov.cn/zfxxgk/fdzzgknr/wjzt/202612/P020261210371134489548.wps
+    国家中医药局各地动态: http://www.natcm.gov.cn/xinxifabu/gedidongtai/
+  status: published
+  verified_at: '2026-12-14'
+- id: surv-xiaguiyang2026-multidisciplinary-tcm-modernization
+  name: '夏桂阳等 2026: 守正融新：多学科交叉驱动中医药现代化的突破与展望'
+  type: survey
+  year: 2026
+  date: '2026.11.13'
+  venue: '科学通报'
+  doi: '10.1360/CSB-2026-0976'
+  orgs:
+  - '北京中医药大学东直门医院'
+  - '中国医学科学院药用植物研究所'
+  - '中国生物技术发展中心'
+  - '中华中医药学会'
+  summary_zh: '夏桂阳、董政起、方子寒、张霄潇在《科学通报》2026年第71卷第35期“中医与现代科学的交叉融合：理论创新与技术发展专题”发表评述《守正融新：多学科交叉驱动中医药现代化的突破与展望》（7923-7934页，DOI 10.1360/CSB-2026-0976），网络版发表日期2026-11-13；作者单位包括北京中医药大学东直门医院、中国医学科学院药用植物研究所、中国生物技术发展中心和中华中医药学会。文章系统梳理近十年多学科交叉技术推动中医药现代化的重要突破，围绕理论阐释、临床验证、药效解析、资源保障四个层面分析现代科技如何将中医药经验转化为可检验的证据，并结合临床精准定位与循证评价、类器官芯片、系统与空间多组学、人工智能与大数据等新技术讨论未来突破潜力。SciEngine 期刊 PDF 全文可公开下载。此前目录未收录。'
+  tags:
+  - survey
+  - chinese-review
+  - multidisciplinary
+  links:
+    论文: https://www.sciengine.com/doi/10.1360/CSB-2026-0976
+    DOI: https://doi.org/10.1360/CSB-2026-0976
+    PDF: https://www.sciengine.com/doi/pdf/9753F7D5829C4634A704C47A84CFD82D
+  status: published
+  verified_at: '2026-12-14'
+- id: surv-lihuanmei2026-federated-multimodal-tcm-emergency
+  name: 'Li H 等 2026: 面向中医急诊的联邦与多模态AI框架：架构、挑战与未来方向'
+  type: survey
+  year: 2026
+  date: '2026.11.26'
+  venue: 'Frontiers in Medicine'
+  doi: '10.3389/fmed.2026.1966457'
+  orgs:
+  - '广州中医药大学第二附属医院（广东省中医院）'
+  - '广州中医药大学'
+  - '广州市急救医疗指挥中心'
+  - '广州中医药大学第一附属医院'
+  summary_zh: 'Huanmei Li、Lin Guo、Sheng Wang 等在 Frontiers in Medicine 发表综述（Review）“A federated and multimodal AI framework for TCM emergency care: architecture, challenges, and future directions”（DOI 10.3389/fmed.2026.1966457，2026-11-26 发表，CC BY 4.0 开放获取）；第一作者单位为广州中医药大学第二附属医院（广东省中医院）急诊科。文章针对中医急诊诊断主观性强、数据基础分散、现有AI应用多为单任务试点等问题，综述相关AI技术并提出一个融合多模态中医与生物医学数据的联邦、边云协同框架，包括多模态数据采集、边缘计算、云原生处理、联邦多中心训练和临床决策支持五层，并讨论中医急诊辨证、危重症早期预警、处方优化与安全评估、远程协作以及跨区域真实世界证据的合规路径。期刊全文页与PDF可公开打开。此前目录未收录。'
+  tags:
+  - survey
+  - multimodal
+  - federated-learning
+  - emergency
+  links:
+    论文: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1966457/full
+    DOI: https://doi.org/10.3389/fmed.2026.1966457
+    PDF: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1966457/pdf
+  status: published
+  verified_at: '2026-12-14'
+- id: course-ynucm-tcm-nursing-basics
+  name: '云南中医药大学《中医护理学基础》国家高等教育智慧教育平台与智慧树课程（钱凤娥等）'
+  type: resource
+  year: 2026
+  date: '2026.07.21'
+  orgs:
+  - '云南中医药大学'
+  summary_zh: '云南中医药大学钱凤娥、毕怀梅、毕立雄、张琳、杨龄、李潇、王雨、赵洁主讲的《中医护理学基础》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录（护理学类）。平台课程页显示5000+人选课，页面更新日期为2026/12/13；当前学期为2026/07/21至2027/01/20，周期27周，状态为开课中。课程涵盖方药基础知识、一般护理方法、常用中医护理技术和常用穴位；大纲分绪论、方药的基础知识、一般护理（病情观察、生活起居、情志、饮食、用药护理）、常用中医护理技术（灸法、拔罐法、耳穴埋籽法、刮痧法、敷贴法、热熨法）和穴位五章。与已收录的浙江中医药大学《中医护理学》不是同一门课。本次打开了chinaooc.com.cn镜像课程页。未下载视频。'
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/653845ae95ac7bc6588c73ff
+    智慧树: https://coursehome.zhihuishu.com/courseHome/1000004165/460122/26
+  status: published
+  verified_at: '2026-12-14'
+- id: course-cdutcm-osteology-english
+  name: '成都中医药大学《Osteology and Traumatology of Traditional Chinese Medicine（中医骨伤科）》英文慕课（余常等）'
+  type: resource
+  year: 2026
+  date: '2026.07.24'
+  orgs:
+  - '成都中医药大学'
+  summary_zh: '成都中医药大学余常、余洋、蒋雷鸣、林砚铭、徐正东、胡一梅、周毅、陈震、卢冰主讲的英文慕课《Osteology and Traumatology of Traditional Chinese Medicine（中医骨伤科）》，在学堂在线开出，并由国家高等教育智慧教育平台收录。平台课程页显示1万+人选课，页面更新日期为2026/12/14；当前学期为2026/07/24至2027/01/14，周期25周，状态为开课中。课程面向中医学、针灸推拿学等专业本科生，内容包括损伤的病因与临床表现、四诊与各部位检查、骨伤科常见损伤及治疗方法；大纲按10周编排，涵盖损伤概论、内治法与外治法、手法、小夹板与石膏固定、骨折与脱位概论、肩肘腕髋膝踝及脊柱相关损伤等22个单元，并设期中、期末测试。与已收录的北京中医药大学、上海中医药大学《中医骨伤科学》中文课程不是同一门课。本次打开了chinaooc.com.cn镜像课程页。未下载视频。'
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/68d1c4a8a9f4619f8f576785
+    学堂在线: https://next.xuetangx.com/course/cdutcm10021003848intl/31396545
+  status: published
+  verified_at: '2026-12-14'
+- id: course-csmu-chinese-materia-medica
+  name: '长沙医学院《中药学》国家高等教育智慧教育平台与学银在线课程（薛丽君等）'
+  type: resource
+  year: 2026
+  date: '2026.09.01'
+  orgs:
+  - '长沙医学院'
+  summary_zh: '长沙医学院薛丽君、熊瑛、刘美平、王泽涛、向忠军、吴曙琳主讲的《中药学》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录（中药学类）。平台课程页显示1万+人选课，页面更新日期为2026/12/11；当前学期为2026/09/01至2027/03/01，周期26周，状态为开课中。课程介绍中药的起源和发展、性能、配伍、用药禁忌、用法用量及各类常用中药的药性、功效与应用，适用于中医学、针灸推拿学、中药学专业本科生；大纲按总论、解表药、清热药、泻下药、祛风湿药、化湿药、利水渗湿药、温里药、理气药、消食药、止血药、活血化瘀药、化痰止咳平喘药、安神药、平肝熄风药、开窍药、补虚药、收涩药等章节编排。与已收录的南京中医药大学、成都中医药大学《中药学》不是同一门课。本次打开了chinaooc.com.cn镜像课程页。未下载视频。'
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/6621a3bbbb5c5a80256b36a3
+    学银在线: https://www.xueyinonline.com/detail/266191946
+  status: published
+  verified_at: '2026-12-14'
+- id: course-seu-tcm-health-preservation-methods
+  name: '东南大学《中医养生方法学》国家高等教育智慧教育平台与学堂在线课程（王长松）'
+  type: resource
+  year: 2026
+  date: '2026.07.23'
+  orgs:
+  - '东南大学'
+  summary_zh: '东南大学王长松主讲的《中医养生方法学》公开课，在学堂在线开出，并由国家高等教育智慧教育平台收录（中医学类）。平台课程页显示10万+人选课，页面更新日期为2026/12/14；当前学期为2026/07/23至2027/01/12，周期25周，状态为开课中。课程面向高校各专业本科生及研究生，重点讲解精神养生、睡眠养生、饮食养生、药膳养生和运动养生等方法；大纲分导论、精神养生法、睡眠养生法、饮食养生法、药膳养生法、运动养生法（含八段锦、五禽戏、太极拳）六章并设期末考试。本次通过网页读取打开了chinaooc.com.cn镜像课程页。未下载视频。'
+  tags:
+  - course
+  links:
+    课程: https://www.chinaooc.com.cn/course/6a5e9b2ab44e493c768f8c54
+  status: published
+  verified_at: '2026-12-14'
+- id: patent-cn123224327a
+  name: '一种基于知识图谱和多智能体的中医妇科分诊方法及系统'
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: 'CN123224327A'
+  orgs:
+  - 'Anhui University of Traditional Chinese Medicine'
+  summary_zh: '申请人在 Google Patents 上显示为 Anhui University of Traditional Chinese Medicine（安徽中医药大学），发明人方芳、吕鸣、潘旭、胡继礼、谷宗运、邵光明。摘要：构建包含辨证要素及有向关系的中医妇科知识图谱；由问题分析智能体预处理用户主诉，输出风险分级标签、域外术语命中标记和语义锚点集合；由路由分诊智能体执行互斥分流，急诊时输出就医指引，域外或缺乏锚定时调用网络检索，否则执行图谱推理；由图谱推理智能体以语义锚点为起点执行粗粒度召回和细粒度精选的多跳遍历；由评估优化智能体对标准化诊疗回复进行质量评估和证据约束下优化。Google Patents 显示2026年8月21日申请、2026年12月4日公开，状态 Pending。上一晚该页面多次返回503未能核实，本次已打开 Google Patents 公开页。'
+  tags:
+  - patent
+  - kg
+  - agent
+  links:
+    公开: https://patents.google.com/patent/CN123224327A/zh
+  status: published
+  verified_at: '2026-12-14'
+- id: patent-cn123224298a
+  name: '一种用于中医兼杂体质的识别方法'
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: 'CN123224298A'
+  orgs:
+  - 'Shanghai University of Traditional Chinese Medicine'
+  summary_zh: '申请人在 Google Patents 上显示为 Shanghai University of Traditional Chinese Medicine（上海中医药大学），发明人刘慧琳、李福凤、钱鹏、洪文顺。摘要：采集不同受试者的面诊图像、舌诊图像和问诊数据并标注体质状态构建数据集；多模态识别模型包括特征提取模块、特征融合模块和双头分类器，分别提取面诊、舌诊和问诊特征表示并拼接融合，双头分类器输出主要体质类型和次要体质类型；训练后用于兼杂体质的在线检测。Google Patents 显示2026年9月14日申请、2026年12月4日公开，状态 Pending。上一晚该页面多次返回503未能核实，本次已打开 Google Patents 公开页。'
+  tags:
+  - patent
+  - multimodal
+  links:
+    公开: https://patents.google.com/patent/CN123224298A/zh
+  status: published
+  verified_at: '2026-12-14'
+- id: patent-cn123223089a
+  name: '一种附着多模态信息的三维舌体数字模型的生成方法及系统'
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: 'CN123223089A'
+  orgs:
+  - 'Shaanxi Qinling Qiyao Collaborative Innovation Center Co ltd'
+  summary_zh: '申请人在 Google Patents 上显示为 Shaanxi Qinling Qiyao Collaborative Innovation Center Co ltd（陕西秦岭七药协同创新中心有限公司），发明人王珊、郭子湖、王亚楠、粱瑞萍、陈冲、王永华。摘要：获取舌体三维三角网格模型，同步采集同源高清二维舌面图像与高光谱图像并标定相机刚性变换，将二维图像、高光谱数据与三维模型多模态配准建立映射查找表，为模型顶点附着颜色与光谱反射率属性，输出携带顶点坐标、颜色、标准化颜色及光谱反射率的三维舌体数字模型文件，用于形成标准化、可量化的舌象数字模型。Google Patents 显示2026年9月16日申请、2026年12月4日公开，状态 Pending。上一晚该页面多次返回503未能核实，本次已打开 Google Patents 公开页。'
+  tags:
+  - patent
+  - multimodal
+  - tongue
+  links:
+    公开: https://patents.google.com/patent/CN123223089A/zh
+  status: published
+  verified_at: '2026-12-14'
