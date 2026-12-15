@@ -5992,3 +5992,31 @@ patent-cn123224298a:
   summary_en: 'Shanghai University of Traditional Chinese Medicine application (published 4 Dec 2026): multimodal recognition of combined TCM constitution types from face, tongue and inquiry data.'
 patent-cn123223089a:
   summary_en: 'Shaanxi Qinling Qiyao Collaborative Innovation Center application (published 4 Dec 2026): 3D tongue digital model carrying color and hyperspectral reflectance information.'
+paper-zhaoxinyu2026-tcm-cmagent:
+  summary_en: 'Zhao Xinyu, Li Jiawei and Kan Hongxing (Anhui University of Chinese Medicine), Journal of Nanjing University of Traditional Chinese Medicine 2026, 42(11): 1754-1769, DOI 10.14148/j.issn.1672-0482.2026.1754: TCM-CMagent, a multi-agent, retrieval-augmented TCM diagnosis and prescription agent system built on Qwen2.5 models.'
+rs-maning2026-mongolian-medicine-kg-llm:
+  summary_en: 'Ma Ning et al. (Baotou Medical College), Research Square preprint posted 14 Dec 2026, DOI 10.21203/rs.3.rs-10931425/v1: pattern-guided LLM pipeline (LoRA-tuned Qwen3, InternLM3, GLM-4) building a Mongolian medicine medication knowledge graph with uncertainty-aware relation filtering.'
+surv-wangmao2026-gut-brain-tcm-neurodegeneration:
+  summary_en: 'Wang Mao et al. (Henan University of Chinese Medicine; Institute of Medicinal Plant Development, CAMS), 《科学通报》 2026, 71(35): 7950-7966, DOI 10.1360/CSB-2026-0978, online 27 Oct 2026: review of gut–brain-axis mechanisms of TCM and natural-product interventions in neurodegenerative diseases.'
+surv-changyongxin2026-molecular-reconfiguration-tcm:
+  summary_en: 'Chang Yongxin, Bai Chunli and Fang Ye (Dalian Institute of Chemical Physics, CAS), Bulletin of Chinese Academy of Sciences 2026, 41(11): 2292-2304, DOI 10.3724/j.issn.1000-3045.20260520002: proposes “molecular reconfiguration” for developing new Chinese medicines using multi-omics, systems pharmacology and AI.'
+course-xmu-tcm-health-preservation:
+  summary_en: Xiamen University 《中医养生》 open course on China University MOOC, mirrored on chinaooc.com.cn (Chen Shaodong et al.); listed term 26 Feb – 26 May 2025 (ended).
+course-fjzyy-health-informatics:
+  summary_en: Fujian University of Traditional Chinese Medicine 《健康信息学》 open course on China University MOOC, mirrored on chinaooc.com.cn (Huang Zhihui); covers TCM informatization, AI-assisted TCM diagnosis and syndrome-element differentiation; current term 7 Sep – 18 Dec 2026.
+course-sdmu-acupuncture-tuina:
+  summary_en: Shandong Medical University 《针灸推拿学》 open course on China University MOOC, mirrored on chinaooc.com.cn (Ma Hong et al.); meridians, acupoints, needling, moxibustion, cupping and tuina; current term 7 Sep – 28 Dec 2026.
+course-jnu-diagnostics-chinese-medicine-english:
+  summary_en: Jinan University English course 《Diagnostics in Chinese Medicine》 on XuetangX, mirrored on chinaooc.com.cn (Sun Li, Chen Jiaxu et al.); ten units on TCM basics and diagnostic methods; current term 24 Jul 2026 – 14 Jan 2027.
+patent-cn123244424a:
+  summary_en: 'Shanghai University of Traditional Chinese Medicine application (published 8 Dec 2026): recognizing TCM “spirit” (shen) categories from eye-movement and facial-luster features in facial video.'
+patent-cn123072746b:
+  summary_en: 'Guangdong Provincial Hospital of Traditional Chinese Medicine granted patent (published 8 Dec 2026): coronary heart disease risk grading from inspection (wangzhen) indicators with syndrome-element interpretability.'
+patent-cn123244413a:
+  summary_en: 'Sanliwu Wisdom (Beijing) Medical Technology application (published 8 Dec 2026): tongue-surface and sublingual-vein image fusion for syndrome diagnosis, improving blood-stasis pattern recognition.'
+patent-cn123240287a:
+  summary_en: 'Hunan Zhongzhi Micromedicine Technology application (published 8 Dec 2026): locating and correcting cross-modal conflicts among tongue, pulse and symptom evidence in TCM syndrome analysis.'
+patent-cn123244386a:
+  summary_en: 'Zhongzhijing Cloud Health (Hebei) AI Technology application (published 8 Dec 2026): dual-version classical-formula TCM syndrome-differentiation consultation system in the TCM large-model field, with retrieval-first hallucination control.'
+patent-cn123244192a:
+  summary_en: 'Guangzhou Yujia Biotechnology application (published 8 Dec 2026): heterogeneous knowledge graph and graph neural network prediction of multi-target synergy of TCM compound formulas against tumors.'

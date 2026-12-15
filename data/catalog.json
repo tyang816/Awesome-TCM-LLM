@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-15",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "items": [
     {
       "id": "news-202609-27",
@@ -38242,6 +38242,320 @@
       },
       "status": "published",
       "verified_at": "2026-12-14"
+    },
+    {
+      "id": "paper-zhaoxinyu2026-tcm-cmagent",
+      "name": "赵欣雨等 2026: 基于多智能体协作与检索增强的中医诊疗智能体系统研究（TCM-CMagent）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.11.10",
+      "venue": "南京中医药大学学报",
+      "doi": "10.14148/j.issn.1672-0482.2026.1754",
+      "orgs": [
+        "安徽中医药大学医药信息工程学院",
+        "安徽中医药大学新安医学与中医药现代化研究所"
+      ],
+      "summary_zh": "赵欣雨、李嘉伟、阚红星在《南京中医药大学学报》2026年第42卷第11期“中医药智能化研究”栏目发表《基于多智能体协作与检索增强的中医诊疗智能体系统研究》（1754-1769页，DOI 10.14148/j.issn.1672-0482.2026.1754，收稿日期2026-03-27）；作者单位为安徽中医药大学医药信息工程学院、新安医学与中医药现代化研究所。针对通用大语言模型用于中医时准确性、规范性和可解释性不足的问题，构建中医诊疗智能体系统 TCM-CMagent：用 Qwen2.5-32B-Instruct 对用户病症做语义提纯和标准化，用 text-embedding-v1 实现检索增强以调用中医专业知识库，以 Qwen2.5-7B-Instruct 为底座设计诊断与开方智能体，通过结构化交互完成从病症输入到诊断结论和安全用药方剂输出的流程。论文报告系统在 Precision、Recall 和 BLEU 等指标上优于所选对比模型，并能输出结构化诊断结果、中药处方及安全提示。期刊官网文章页和PDF全文可公开打开。此前目录未收录。",
+      "tags": [
+        "paper",
+        "agent",
+        "rag"
+      ],
+      "links": {
+        "论文": "https://xb.njucm.edu.cn/cn/article/doi/10.14148/j.issn.1672-0482.2026.1754",
+        "DOI": "https://doi.org/10.14148/j.issn.1672-0482.2026.1754",
+        "PDF": "https://xb.njucm.edu.cn/cn/article/pdf/preview/10.14148/j.issn.1672-0482.2026.1754.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "rs-maning2026-mongolian-medicine-kg-llm",
+      "name": "Ma N 等：基于大语言模型技术的蒙医用药知识图谱构建与评估（Research Square 预印本）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.14",
+      "venue": "Research Square（预印本）",
+      "doi": "10.21203/rs.3.rs-10931425/v1",
+      "orgs": [
+        "包头医学院",
+        "包头医学院第一附属医院"
+      ],
+      "summary_zh": "Ma Ning、Liu Liang、Wang Tong、Ao Yunlong、Lv Fenglong、Li Jiaqi 在预印本平台 Research Square 发布的研究（DOI 10.21203/rs.3.rs-10931425/v1，发布日期2026-12-14，CC BY 4.0），作者单位为包头医学院及包头医学院第一附属医院。研究提出模式引导的大语言模型流程构建蒙医用药知识图谱（MMKG）：对 Qwen3-8B、InternLM3-8B、GLM-4-9B 三个开源模型做 LoRA 微调，训练数据来自12部蒙医典籍中提取的970例临床医案；结合蒙医本体和803条标准词表（MMSL），用思维链提示与检索增强生成从医案中抽取规范化三元组，并引入不确定性量化算法建模间接的症状—药物关联。摘要报告图谱含1816个节点、12032条边；微调后三模型平均实体F1由0.078提升至0.726；严格与宽松三元组精确率分别为0.872和0.953；下游图谱增强问答试验中幻觉减少29%，回答准确率由73.8%提升至89.6%。Research Square 论文页与PDF可公开打开。此条为预印本，按目录既有预印本惯例收录。此前目录未收录。",
+      "tags": [
+        "paper",
+        "preprint",
+        "kg",
+        "ethnic-medicine"
+      ],
+      "links": {
+        "预印本": "https://www.researchsquare.com/article/rs-10931425/v1",
+        "DOI": "https://doi.org/10.21203/rs.3.rs-10931425/v1",
+        "PDF": "https://www.researchsquare.com/article/rs-10931425/latest.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "surv-wangmao2026-gut-brain-tcm-neurodegeneration",
+      "name": "王卯等 2026: 肠–脑轴：中药及天然产物干预神经退行性疾病的新靶点与新机制",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.10.27",
+      "venue": "科学通报",
+      "doi": "10.1360/CSB-2026-0978",
+      "orgs": [
+        "河南中医药大学中医药科学院",
+        "中国医学科学院药用植物研究所"
+      ],
+      "summary_zh": "王卯、王一鑫、贾志浩、付宇航、罗云、孙晓波在《科学通报》2026年第71卷第35期“中医与现代科学的交叉融合：理论创新与技术发展专题”发表评述《肠–脑轴: 中药及天然产物干预神经退行性疾病的新靶点与新机制》（7950-7966页，DOI 10.1360/CSB-2026-0978），网络版发表日期2026-10-27；作者单位为河南中医药大学中医药科学院和中国医学科学院药用植物研究所。文章围绕阿尔茨海默病、帕金森病、肌萎缩侧索硬化症等神经退行性疾病中的肠–脑轴异常，梳理中药复方、天然产物及其活性成分通过调节肠道菌群、微生物代谢物、免疫炎症和神经内分泌信号进行干预的研究进展，并分析因果验证、物质基础解析、临床转化和个体差异等方面的问题。SciEngine 期刊PDF全文可公开下载。与昨晚收录的同专题评述《守正融新》不是同一篇文章。此前目录未收录。",
+      "tags": [
+        "survey",
+        "chinese-review"
+      ],
+      "links": {
+        "论文": "https://www.sciengine.com/doi/10.1360/CSB-2026-0978",
+        "DOI": "https://doi.org/10.1360/CSB-2026-0978",
+        "PDF": "https://www.sciengine.com/doi/pdf/D5661825CFA24A189010FA72BDDA060C"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "surv-changyongxin2026-molecular-reconfiguration-tcm",
+      "name": "常永新、白春礼、方晔 2026: 分子重构中药新药创制",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.11",
+      "venue": "中国科学院院刊",
+      "doi": "10.3724/j.issn.1000-3045.20260520002",
+      "orgs": [
+        "中国科学院大连化学物理研究所",
+        "中国科学院化学研究所"
+      ],
+      "summary_zh": "常永新、白春礼、方晔在《中国科学院院刊》2026年第41卷第11期“学科发展”栏目发表《分子重构中药新药创制》（2292-2304页，DOI 10.3724/j.issn.1000-3045.20260520002）；作者单位为中国科学院大连化学物理研究所植物化学与天然药物全国重点实验室和中国科学院化学研究所。文章提出“分子重构中药新药创制”理念：在疾病网络约束下对中药药效分子集合、协同关系、剂量比例和体内暴露进行系统层面的重新组织与优化，沿用传统配伍原则，以多组学、系统药理学、人工智能和中药物质基础系统解析为支撑，从经典方剂、临床经验方和天然产物资源中识别关键药效分子及其协同关系，构建“方—证—靶—分子”多维关联网络。修改稿收到日期为2026-11-12。SciEngine 期刊PDF全文可公开下载。此前目录未收录。",
+      "tags": [
+        "survey",
+        "chinese-review",
+        "drug-discovery"
+      ],
+      "links": {
+        "论文": "https://www.sciengine.com/doi/10.3724/j.issn.1000-3045.20260520002",
+        "DOI": "https://doi.org/10.3724/j.issn.1000-3045.20260520002",
+        "PDF": "https://www.sciengine.com/doi/pdf/42F3E45CA6AB4B8CA906D74665E03544"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "course-xmu-tcm-health-preservation",
+      "name": "厦门大学《中医养生》国家高等教育智慧教育平台与中国大学MOOC课程（陈少东等）",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.02.26",
+      "orgs": [
+        "厦门大学"
+      ],
+      "summary_zh": "厦门大学陈少东、张绍良、赖鹏华主讲的《中医养生》在线开放课程，在中国大学MOOC（爱课程）开出，并由国家高等教育智慧教育平台收录（中医学类）。平台课程页显示3万+人选课，页面更新日期为2026/12/15；页面所列开课时间为2025/02/26至2025/05/26，周期13周，状态为已结课。课程从日常生活常见养生问题入手，内容包括中医养生漫谈、四季与时辰养生、饮食养生、女性养生和养生杂谈，面向中医专业本科生、研究生、临床医师及中医爱好者。本次打开了chinaooc.com.cn镜像课程页。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://www.chinaooc.com.cn/course/67ba501e225d72705e5597ef",
+        "中国大学MOOC": "https://www.icourse163.org/course/XMU-1457870192"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "course-fjzyy-health-informatics",
+      "name": "福建中医药大学《健康信息学》国家高等教育智慧教育平台与中国大学MOOC课程（黄至辉）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.09.07",
+      "orgs": [
+        "福建中医药大学"
+      ],
+      "summary_zh": "福建中医药大学黄至辉主讲的《健康信息学》公开课，在中国大学MOOC（爱课程）开出，并由国家高等教育智慧教育平台收录（中医学类）。平台课程页显示1000+人选课，页面更新日期为2026/12/15；当前学期为2026/09/07至2026/12/18，周期15周，状态为开课中。课程以《黄帝内经》等中国古代医学的发展演变为出发点，共设置6讲：导论、健康信息学在中医药信息化的应用（含望诊、舌诊、问诊、脉诊收集健康信息，人工智能技术在中医辅助诊疗的应用，中医药数字化的发展）、健康信息与健康大数据、健康信息学的可视化技术（含医学知识图谱）、中医证素辨证原理与健康危险因素评估、基因健康信息学。本次打开了chinaooc.com.cn镜像课程页。未下载视频。",
+      "tags": [
+        "course",
+        "informatics"
+      ],
+      "links": {
+        "课程": "https://www.chinaooc.com.cn/course/69656ccd28f09a0af5e44e6a",
+        "中国大学MOOC": "https://www.icourse163.org/course/FJZYY-1206067805"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "course-sdmu-acupuncture-tuina",
+      "name": "山东医药大学《针灸推拿学》国家高等教育智慧教育平台与中国大学MOOC课程（马红等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.09.07",
+      "orgs": [
+        "山东医药大学"
+      ],
+      "summary_zh": "山东医药大学马红、翟佳丽、潘静主讲的《针灸推拿学》公开课，在中国大学MOOC（爱课程）开出，并由国家高等教育智慧教育平台收录（中医学类）。平台课程页显示1万+人选课，页面更新日期为2026/12/15；当前学期为2026/09/07至2026/12/28，周期16周，状态为开课中。课程重点阐述刺法、灸法、拔罐、推拿等操作方法，并讲解临床常见疾病的针灸推拿治疗；大纲包括经络总论、腧穴总论、经络与腧穴各论（十二经脉、督脉、任脉、经外奇穴）、刺法灸法、推拿手法和常见疾病的针灸推拿治疗。本次打开了chinaooc.com.cn镜像课程页。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://www.chinaooc.com.cn/course/6a96024cb44e493c7664e4b3",
+        "中国大学MOOC": "https://www.icourse163.org/course/BZYXY-1461810171"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "course-jnu-diagnostics-chinese-medicine-english",
+      "name": "暨南大学《Diagnostics in Chinese Medicine（中医诊断学）》英文课程（孙立、陈家旭等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.24",
+      "orgs": [
+        "暨南大学"
+      ],
+      "summary_zh": "暨南大学孙立、陈家旭、谢慧珺、薛飞飞、李晓娟主讲的英文课程《Diagnostics in Chinese Medicine（中医诊断学）》，在学堂在线开出，并由国家高等教育智慧教育平台收录（中医学类）。平台课程页显示1000+人选课，页面更新日期为2026/12/15；当前学期为2026/07/24至2027/01/14，周期25周，状态为开课中。课程介绍称其为首批国家级精品在线开放课程，面向无中医基础的学习者，共10个单元：前一部分讲阴阳五行、藏象、气血津液、病因等中医基础理论，后一部分讲问诊、望诊、舌诊、脉诊、闻诊和按诊等中医诊断方法。本次打开了chinaooc.com.cn镜像课程页。未下载视频。",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程": "https://www.chinaooc.com.cn/course/678ed96a225d72705e840449",
+        "学堂在线": "https://next.xuetangx.com/course/jnu10051000164intl/31396175"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "patent-cn123244424a",
+      "name": "一种基于面部视频眼动特征的中医神识别方法",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123244424A",
+      "orgs": [
+        "Shanghai University of Traditional Chinese Medicine"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Shanghai University of Traditional Chinese Medicine（上海中医药大学），发明人李元昊、李福凤、郑智远、钱鹏、刘慧琳。摘要：采集不同受试者的面部视频，从中提取多个眼动特征和面部光泽特征，将眼动特征划分为全局时长、眨眼行为、眼部形态和眼球运动四个维度，利用数据统计学方法构建四个维度眼动特征、面部光泽特征与神类别概率值之间的函数关系式，据此计算用户对应的神类别概率值，实现中医“神”类别的判定。Google Patents 显示2026年9月17日申请、2026年12月8日公开，状态 Pending。",
+      "tags": [
+        "patent",
+        "multimodal"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123244424A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "patent-cn123072746b",
+      "name": "基于望诊的冠心病风险等级评估方法、装置、设备及介质",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123072746B",
+      "orgs": [
+        "Guangdong Provincial Hospital of Traditional Chinese Medicine"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Guangdong Provincial Hospital of Traditional Chinese Medicine（广东省中医院），发明人邹旭、尚宝令、周袁申、王侠、陈笑银、原嘉民、于俏、孙海娇。摘要：基于望诊指标构建望诊特征向量；将人群语境特征向量输入逻辑回归模型生成冠心病验前概率，并据此生成每个望诊指标在各等级的等级似然比；根据望诊特征与证素之间的稀疏连接结构推断各证素存在概率，生成证素概率向量和证型概率分布；以验前概率为起点融合各望诊指标等级似然比得到校准后验概率；以证素与证型结果为共享表征参数，结合校准后验概率进行多任务联合训练，生成冠心病风险等级评估结果，以提高风险评估准确性和中医辨证可解释性。Google Patents 显示2026年10月13日申请、2026年12月8日授权公告，状态 Active。",
+      "tags": [
+        "patent",
+        "diagnosis"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123072746B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "patent-cn123244413a",
+      "name": "基于舌象图像的数据处理方法及装置、存储介质",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123244413A",
+      "orgs": [
+        "Sanliwu Wisdom Beijing Medical Technology Co ltd"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Sanliwu Wisdom Beijing Medical Technology Co ltd（叁陆伍智慧（北京）医疗科技有限公司），发明人杨洪磊、刘思奇、黄海。摘要：采集包含舌面图像和舌下络脉图像的舌象图像，分别提取舌面特征向量和舌下络脉特征向量并融合为舌象融合特征向量；据此生成初始证型置信度，用舌面特征生成基础证型诊断数据，用舌下络脉特征生成血瘀专项诊断数据，再综合生成完整诊断数据，以解决仅用舌面图像对血瘀类证型识别精度低的问题。Google Patents 显示2026年7月29日申请、2026年12月8日公开，状态 Pending。",
+      "tags": [
+        "patent",
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123244413A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "patent-cn123240287a",
+      "name": "一种多模态中医证候证据冲突定位与校正方法及系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123240287A",
+      "orgs": [
+        "Hunan Zhongzhi Micromedicine Technology Co ltd"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Hunan Zhongzhi Micromedicine Technology Co ltd（湖南中智微医科技有限公司），发明人左建友。摘要：获取同一分析任务的舌象图像、脉象波形和症状文本，提取特征形成含证候要素支持信息、原始位置索引和局部质量结果的证据记录；比较跨模态证据对同一或相反证候要素的支持方向形成冲突记录；依据冲突记录核查局部质量，暂停不合格证据参与汇总，保留质量合格且可共存的证据；复采数据到达后匹配原证据并更新状态、重算冲突记录，输出证候辅助分析数据。Google Patents 显示2026年9月23日申请、2026年12月8日公开，状态 Pending。",
+      "tags": [
+        "patent",
+        "multimodal",
+        "syndrome"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123240287A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "patent-cn123244386a",
+      "name": "一种同源双版本经方辅助辨证咨询系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123244386A",
+      "orgs": [
+        "Zhongzhijing Cloud Health Hebei Artificial Intelligence Technology Co ltd"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Zhongzhijing Cloud Health Hebei Artificial Intelligence Technology Co ltd（仲之景云健康（河北）人工智能科技有限公司），发明人王连杰。摘要称该系统属于中医药大模型技术领域，包括统一内核知识库、推理模块、权限隔离控制模块、时序健康档案模块和医案回灌模块；内核知识库存储经方典籍与可溯源医案，采用检索优先机制抑制AI幻觉；权限隔离模块区分线上大众咨询版（锁定诊断与方剂输出，仅做科普评估并引导面诊）和线下医师工作站版（开放辨证参考输出，处方决策权归属医师）；时序健康档案区分主客观体征权重并做六经标签时序漂移校正，医师审核后的医案可回灌知识库。Google Patents 显示2026年9月7日申请、2026年12月8日公开，状态 Pending。",
+      "tags": [
+        "patent",
+        "llm",
+        "rag"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123244386A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "patent-cn123244192a",
+      "name": "一种中药复方抗肿瘤多靶点协同预测方法及系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123244192A",
+      "orgs": [
+        "Guangzhou Yujia Biotechnology Co ltd"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Guangzhou Yujia Biotechnology Co ltd（广州誉嘉生物科技有限公司），发明人廖军华。摘要：获取中药复方、指定肿瘤及相关图谱数据和肿瘤多组学数据构建异构知识图谱；基于肿瘤多组学数据确定靶点的肿瘤条件信息及条件表示；在遮蔽待预测成分—靶点关系边的情况下按路径状态转移规则进行图神经网络消息传播；预测成分—靶点关联并生成多成分—多靶点候选组合，经非线性瓶颈融合并结合证据完整性和冗余惩罚得到协同预测排序，并输出解释路径。Google Patents 显示2026年10月9日申请、2026年12月8日公开，状态 Pending。",
+      "tags": [
+        "patent",
+        "kg"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123244192A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-15"
     }
   ]
 }
