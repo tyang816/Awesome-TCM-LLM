@@ -6020,3 +6020,43 @@ patent-cn123244386a:
   summary_en: 'Zhongzhijing Cloud Health (Hebei) AI Technology application (published 8 Dec 2026): dual-version classical-formula TCM syndrome-differentiation consultation system in the TCM large-model field, with retrieval-first hallucination control.'
 patent-cn123244192a:
   summary_en: 'Guangzhou Yujia Biotechnology application (published 8 Dec 2026): heterogeneous knowledge graph and graph neural network prediction of multi-target synergy of TCM compound formulas against tumors.'
+news-202612-qinghai-ethnic-medicine-insurance:
+  summary_en: 'Qinghai Provincial Healthcare Security Administration press conference (reported 14 Dec 2026 on the Qinghai government site): 324 of 360 ethnic-medicine service items, 156 ethnic medicines and a Tibetan/Mongolian hospital-preparation insurance list are covered by medical insurance.'
+paper-panlibin2026-crm-tongue-coating-metabolites-gc:
+  summary_en: 'Pan Libin et al. (Zhejiang Cancer Hospital; Beijing and Nanjing Universities of Chinese Medicine), Cell Reports Medicine 2026, 7(12): 103195, DOI 10.1016/j.xcrm.2026.103195, online 4 Dec 2026: multicenter prospective study using tongue-coating metabolites and machine learning for non-invasive gastric cancer diagnosis.'
+surv-zhaoyanan2026-tcm-equipment-clinical-translation:
+  summary_en: 'Zhao Yanan et al. (Institute of Acupuncture and Moxibustion, CACMS), 《科学通报》 2026, 71(35): 7976-7984, DOI 10.1360/CSB-2026-0998: review of policy drivers and a four-step path (evidence, standards, scenarios, insurance) for clinical translation of TCM diagnostic and therapeutic devices.'
+surv-sunlan2026-acupuncture-physical-biomedicine:
+  summary_en: 'Sun Lan, Zhu Haohan and Rong Peijing (Institute of Basic Research in Clinical Medicine, CACMS), 《科学通报》 2026, 71(35): 7935-7949, DOI 10.1360/CSB-2026-0936: review of the scientific basis of acupuncture regulation from a physical-biomedicine perspective.'
+surv-lizhaoyang2026-xiang-thinking-research-paradigm:
+  summary_en: 'Li Zhaoyang et al. (Guang''anmen Hospital, CACMS; Beijing University of Chinese Medicine), 《科学通报》 2026, 71(35): 7967-7975, DOI 10.1360/CSB-2026-0995: discussion of reconstructing TCM basic-research paradigms from the perspective of Xiang (image) thinking.'
+surv-luoweikang2026-nano-self-assembly-innovative-tcm:
+  summary_en: 'Luo Weikang and Wang Yang (Xiangya Hospital, Central South University), 《科学通报》 2026, 71(35): 7896-7901, DOI 10.1360/CSB-2026-0980: perspective on developing innovative Chinese medicines via direct nano-self-assembly of TCM components.'
+course-jxutcm-paozhi:
+  summary_en: Jiangxi University of Chinese Medicine 《中药炮制学》 (TCM processing) open course on Zhihuishu, listed on higher.smartedu.cn as a first-class course (Zhong Lingyun, Gong Qianfeng et al.); current term 21 Jul 2026 – 20 Jan 2027.
+course-gzucm-gynecology:
+  summary_en: Guizhou University of Traditional Chinese Medicine 《中医妇科学》 open course on XuetangX, listed on higher.smartedu.cn (Zhang Fan et al.); ten chapters on TCM gynecology; current term 23 Jul 2026 – 12 Jan 2027.
+course-cdutcm-gynecology:
+  summary_en: Chengdu University of Traditional Chinese Medicine 《中医妇科学》 open course on XuetangX, listed on higher.smartedu.cn (Hu Xiang et al.); general and disease-specific parts in 6 chapters and 38 sections; current term 23 Jul 2026 – 12 Jan 2027.
+course-lnutcm-herb-identification:
+  summary_en: Liaoning University of Traditional Chinese Medicine 《中药鉴定学》 (Chinese materia medica identification) open course on Xueyin Online, listed on chinaooc.com.cn (Zhang Hui, Wang Tianmin); current term 1 Sep 2026 – 10 Feb 2027.
+course-gzutcm-paozhi:
+  summary_en: Guizhou University of Traditional Chinese Medicine 《中药炮制学》 (TCM processing) open course on Xueyin Online, listed on higher.smartedu.cn (Wang Jianke et al.); listed term 18 Feb – 15 Aug 2025 (ended).
+course-zcmu-ai-smart-tcm:
+  summary_en: Zhejiang Chinese Medical University 《人工智能与智慧中医药》 training course on Zhihuishu, listed on higher.smartedu.cn (Lai Xiaobo); six chapters on AI for TCM diagnosis, intelligent herbal manufacturing, TCM robots, clinical decision support and smart pharmacies; no course dates shown.
+patent-cn123244467a:
+  summary_en: 'Yinrunkang (Shenzhen) Technology application (published 8 Dec 2026): joint TCM constitution assessment combining wearable physiological baselines with tongue, face and questionnaire data.'
+patent-cn123243422a:
+  summary_en: 'Shanghai Fourth People''s Hospital application (published 8 Dec 2026): task-driven multi-representation learning on tongue images to classify insomnia with anxiety versus insomnia.'
+patent-cn123224338a:
+  summary_en: 'Peking University application (published 4 Dec 2026): developing TCM syndrome diagnostic scales from expert questionnaires and clinical case datasets validated against a virtual gold standard.'
+patent-cn123199411a:
+  summary_en: 'Guangdong Provincial Laboratory of Traditional Chinese Medicine application (published 1 Dec 2026): TCM terminology normalization using a hierarchical lexicon of herb, syndrome, four-diagnosis and regulatory terms.'
+patent-cn123198829a:
+  summary_en: 'Guangdong Provincial Laboratory of Traditional Chinese Medicine application (published 1 Dec 2026): private deployment and security protection of an agent for hospital TCM preparation work, with knowledge-graph compatibility analysis.'
+expert-natcm-advantage-specialty-nursing-indicators-2026:
+  summary_en: 'NATCM General Office notice issuing the capacity assessment indicators for national TCM advantage specialties (nursing), posted 16 Dec 2026 (signed 1 Dec 2026): five first-level indicators covering specialty basis, service capacity, inheritance and team building, research, and demonstration.'
+expert-zyt-11-2026-wilson-disease-tcm:
+  summary_en: NATCM announcement (signed 14 Oct 2026) releasing the TCM industry standard ZY/T 11—2026 《肝豆状核变性中医诊疗规范》 (TCM diagnosis and treatment specification for hepatolenticular degeneration).
+expert-liaoning-marine-tcm-processing-standard-2026:
+  summary_en: Liaoning Medical Products Administration released and implemented the Liaoning marine TCM decoction-piece processing standards for a first batch of 25 items on 10 Dec 2026 (reported by Liaoning Daily on the provincial government site).

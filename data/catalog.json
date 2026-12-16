@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-16",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
     {
       "id": "news-202609-27",
@@ -38556,6 +38556,453 @@
       },
       "status": "published",
       "verified_at": "2026-12-15"
+    },
+    {
+      "id": "news-202612-qinghai-ethnic-medicine-insurance",
+      "name": "青海省医疗保障局新闻发布会：360项民族医服务项目中324项纳入医保支付",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.14",
+      "orgs": [
+        "青海省医疗保障局"
+      ],
+      "summary_zh": "青海省人民政府网2026年12月14日刊发青海日报报道（记者王菲菲）：12月7日青海省医疗保障局举行“办好民生实事 增进民生福祉”专场新闻发布会。报道写明，青海省在国家医保药品目录96种民族药基础上增补省级藏蒙药60种，可报销民族药达156种；在全国率先出台并持续优化藏蒙医院制剂医保目录，收录531种、3200个藏蒙院内制剂，将202种中药制剂、150种藏药饮片等纳入医保支付；全省360项民族医服务项目中已有324项纳入医保支付，占比达到90%。国家中医药管理局官网“各地动态”于2026-12-16列出“青海省有九成少数民族医药服务纳入医保”。本次打开了青海省人民政府网页面。此前目录未收录。",
+      "tags": [
+        "news",
+        "insurance",
+        "ethnic-medicine"
+      ],
+      "links": {
+        "青海省人民政府网": "http://www.qinghai.gov.cn/msfw/system/2026/12/14/030114684.shtml",
+        "国家中医药局各地动态": "http://www.natcm.gov.cn/xinxifabu/gedidongtai/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "paper-panlibin2026-crm-tongue-coating-metabolites-gc",
+      "name": "Pan L 等 2026：舌苔代谢物用于胃癌诊断——大规模多中心前瞻性研究（Cell Reports Medicine）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Cell Reports Medicine",
+      "doi": "10.1016/j.xcrm.2026.103195",
+      "orgs": [
+        "浙江省肿瘤医院",
+        "北京中医药大学",
+        "南京中医药大学"
+      ],
+      "summary_zh": "Libin Pan、Jing Zhao、Lingbin Du 等在 Cell Reports Medicine 发表《Tongue coating metabolites as a tool for the diagnosis of gastric cancer: A large-scale, multicenter prospective study》（第7卷第12期，文章号103195，DOI 10.1016/j.xcrm.2026.103195，2026-12-04在线发表，2026-12-15刊于第12期，开放获取，CC BY-NC-ND 4.0）。通讯作者包括南京中医药大学/江苏省中医院程海波、北京中医药大学郑燕飞，以及浙江省肿瘤医院程向东、袁莉。研究采用非靶向代谢组学，以舌苔代谢物构建基于机器学习的胃癌诊断模型，摘要称该模型优于常规血清肿瘤标志物；与舌象图像的多模态整合及简化代谢物组合的靶向验证进一步支持其临床潜力；机制分析提示舌苔菌群可能参与D-泛酸生成，功能实验显示D-泛酸可促进胃癌进展。期刊官网全文页可打开。前两晚因出版商页面不可读暂缓，今晚已核实。此前目录未收录。",
+      "tags": [
+        "paper",
+        "tongue",
+        "multimodal",
+        "clinical"
+      ],
+      "links": {
+        "论文": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00612-9",
+        "DOI": "https://doi.org/10.1016/j.xcrm.2026.103195",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43139029/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "surv-zhaoyanan2026-tcm-equipment-clinical-translation",
+      "name": "赵亚楠等 2026：政策驱动与价值重塑：中医诊疗设备临床转化的路径探析",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.10.27",
+      "venue": "科学通报",
+      "doi": "10.1360/CSB-2026-0998",
+      "orgs": [
+        "中国中医科学院针灸研究所",
+        "南京中医药大学附属医院",
+        "中国中医科学院中医临床基础医学研究所"
+      ],
+      "summary_zh": "赵亚楠、赵丹、李少源、吴文忠、荣培晶在《科学通报》2026年第71卷第35期“中医与现代科学的交叉融合：理论创新与技术发展专题”发表评述《政策驱动与价值重塑: 中医诊疗设备临床转化的路径探析》（7976-7984页，DOI 10.1360/CSB-2026-0998），网络版发表日期2026-10-27；作者单位为中国中医科学院针灸研究所、吉林体育学院运动健康技术学院、南京中医药大学附属医院和中国中医科学院中医临床基础医学研究所。文章指出中医诊疗设备是中医药现代化的重要载体，长期面临标准缺失、疗效评价体系不健全、临床应用场景模糊、医保准入困难等转化瓶颈；从政策分析出发阐释转化的内生动力与外压推力，提出“循证验证–标准引领–场景落地–医保突破”的四步转化路径，并展望数智技术赋能下中医诊疗设备的发展前景。SciEngine 期刊PDF全文可公开下载。此前目录未收录。",
+      "tags": [
+        "survey",
+        "chinese-review",
+        "clinical",
+        "policy"
+      ],
+      "links": {
+        "论文": "https://www.sciengine.com/doi/10.1360/CSB-2026-0998",
+        "DOI": "https://doi.org/10.1360/CSB-2026-0998"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "surv-sunlan2026-acupuncture-physical-biomedicine",
+      "name": "孙岚等 2026：物理生物医学视域下针灸调控的科学基础",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.09.08",
+      "venue": "科学通报",
+      "doi": "10.1360/CSB-2026-0936",
+      "orgs": [
+        "中国中医科学院中医临床基础医学研究所"
+      ],
+      "summary_zh": "孙岚、朱浩瀚、荣培晶在《科学通报》2026年第71卷第35期“中医与现代科学的交叉融合：理论创新与技术发展专题”发表评述《物理生物医学视域下针灸调控的科学基础》（7935-7949页，DOI 10.1360/CSB-2026-0936），网络版发表日期2026-09-08；作者单位为中国中医科学院中医临床基础医学研究所。文章从物理生物医学视角梳理针灸相关物理信号的产生特征及其向生物效应转化的关键过程：手法针刺、艾灸和电针分别通过针—组织界面的形变与摩擦、热能传递及电脉冲输入，在穴位局部形成以机械、热和电为主的复合物理刺激；刺激经结缔组织和细胞外基质传递，通过Piezo型机械敏感离子通道、TRPV通道等被细胞感知，转化为Ca2+内流、活性介质释放及神经免疫调节等生物学事件，再由初级传入纤维编码并在脊髓、脑干及丘脑—边缘系统—皮层网络中整合。SciEngine 期刊PDF全文可公开下载。此前目录未收录。",
+      "tags": [
+        "survey",
+        "chinese-review",
+        "acupuncture"
+      ],
+      "links": {
+        "论文": "https://www.sciengine.com/doi/10.1360/CSB-2026-0936",
+        "DOI": "https://doi.org/10.1360/CSB-2026-0936"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "surv-lizhaoyang2026-xiang-thinking-research-paradigm",
+      "name": "李兆阳等 2026：象思维视域下中医药基础科研范式重构路径刍议",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.11.20",
+      "venue": "科学通报",
+      "doi": "10.1360/CSB-2026-0995",
+      "orgs": [
+        "中国中医科学院广安门医院",
+        "北京中医药大学"
+      ],
+      "summary_zh": "李兆阳、唐程、薛崇祥、刘源鸿、李青伟、仝小林、王涵在《科学通报》2026年第71卷第35期“中医与现代科学的交叉融合：理论创新与技术发展专题”发表评述《象思维视域下中医药基础科研范式重构路径刍议》（7967-7975页，DOI 10.1360/CSB-2026-0995），网络版发表日期2026-11-20；作者单位包括北京中医药大学研究生院、中国中医科学院广安门医院代谢病研究所、北京中医药大学北京中医药研究院、浙江大学医学院附属第二医院和北京中医药大学中药学院。文章认为当前中医药基础科研的结构性瓶颈体现为还原论范式对中医体系的碎片化解构，以及传统理论概念与现代科学语言之间的转化鸿沟，主张重新确立中医思维对基础科研的主导地位；提出象思维“观象—比象—意象—抽象”的认知链路可为中医药基础科研提供从自然现象到科学假说、再到实验验证的原创路径。SciEngine 期刊PDF全文可公开下载。此前目录未收录。",
+      "tags": [
+        "survey",
+        "chinese-review",
+        "perspective"
+      ],
+      "links": {
+        "论文": "https://www.sciengine.com/doi/10.1360/CSB-2026-0995",
+        "DOI": "https://doi.org/10.1360/CSB-2026-0995"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "surv-luoweikang2026-nano-self-assembly-innovative-tcm",
+      "name": "罗伟康、王杨 2026：从纳米直接自组装解读创新中药研发",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.11.13",
+      "venue": "科学通报",
+      "doi": "10.1360/CSB-2026-0980",
+      "orgs": [
+        "中南大学湘雅医院"
+      ],
+      "summary_zh": "罗伟康、王杨在《科学通报》2026年第71卷第35期“中医与现代科学的交叉融合：理论创新与技术发展专题”发表观点文章《从纳米直接自组装解读创新中药研发》（7896-7901页，DOI 10.1360/CSB-2026-0980），网络版发表日期2026-11-13；作者单位为中南大学湘雅医院中西医结合科、中医药交叉研究中心等。文章梳理中药药效物质的研究演进历程，指出常规活性成分筛选与纳米级物质成分鉴定仍属于对天然存在物质的被动发现，难以实现主动设计、性能可调的定制化创新中药研发；在前期方剂纳米体发现、组分中药体系构建的基础上，探讨基于中药组分的纳米直接自组装构建创新中药的研究路径。SciEngine 期刊PDF全文可公开下载。此前目录未收录。",
+      "tags": [
+        "survey",
+        "chinese-review",
+        "herbal"
+      ],
+      "links": {
+        "论文": "https://www.sciengine.com/doi/10.1360/CSB-2026-0980",
+        "DOI": "https://doi.org/10.1360/CSB-2026-0980"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "course-jxutcm-paozhi",
+      "name": "江西中医药大学《中药炮制学》国家高等教育智慧教育平台与智慧树课程（钟凌云、龚千锋等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.21",
+      "orgs": [
+        "江西中医药大学"
+      ],
+      "summary_zh": "江西中医药大学《中药炮制学》公开课，在智慧树开出，由国家高等教育智慧教育平台收录（中药学类），页面标注“一流课程”。平台课程页显示1万+人选课，页面更新日期为2026/12/16；当前学期为2026/07/21至2027/01/20，周期27周，状态为开课中。开课教师包括钟凌云、龚千锋、于欢、祝婧、黄艺、张金莲、王文凯、颜冬梅、叶喜德、陈泣。课程大纲从绪论、中药炮制的基础理论（炮制药性理论、辅料作用理论、生熟异用理论）、樟树帮与建昌帮地方传统炮制特色、炮制与临床疗效，讲到炮制对药性及化学成分的影响，以及净选、切制、炒法、炙法、煅法、蒸煮燀法、复制法、发酵发芽法、制霜法等各类炮制工艺。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "herbal"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/671aceaf16d8a05eedca26e6"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "course-gzucm-gynecology",
+      "name": "贵州中医药大学《中医妇科学》国家高等教育智慧教育平台与学堂在线课程（张帆等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.23",
+      "orgs": [
+        "贵州中医药大学"
+      ],
+      "summary_zh": "贵州中医药大学《中医妇科学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录（中医学类）。平台课程页显示5000+人选课，页面更新日期为2026/12/15；当前学期为2026/07/23至2027/01/12，周期25周，状态为开课中。开课教师包括张帆、曹俊岩、程力、刘璇、游方、胡成凤、刘小古、易华娅、张丽。课程大纲共十章：绪言、女性一生各期的生理特点、女性生殖生理、妇科疾病的病因病机、妇科疾病的诊断要点、带下病、月经病（月经先期、后期、过多、过少、经期延长、绝经前后诸证、闭经、痛经）、妇科杂病（癥瘕、子宫脱垂、不孕症、急性盆腔炎）、妊娠病（妊娠恶阻、异位妊娠、胎漏与胎动不安、滑胎）、产后病，并设课程考核。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "clinical"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/65aeefa9bb5c5a8025763a95"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "course-cdutcm-gynecology",
+      "name": "成都中医药大学《中医妇科学》国家高等教育智慧教育平台与学堂在线课程（胡翔等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.23",
+      "orgs": [
+        "成都中医药大学"
+      ],
+      "summary_zh": "成都中医药大学《中医妇科学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录（中医学类）。平台课程页显示3万+人选课，页面更新日期为2026/12/15；当前学期为2026/07/23至2027/01/12，周期25周，状态为开课中。开课教师包括胡翔、胡心伟、黄叶芳、朱鸿秋、王静、尹巧芝。课程简介称内容包括总论（中医妇科学导论、发展历史、月经的产生与调节、中医妇科四诊特点、外治法和临证思维等）和各论（月经病、带下病、妊娠病、产后病、杂病等），共计6章38节；适用于中医学、中西医结合专业本科及长学制学生。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "clinical"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/63e2d249af1f1b5d3ecf950e"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "course-lnutcm-herb-identification",
+      "name": "辽宁中医药大学《中药鉴定学》国家高等教育智慧教育平台与学银在线课程（张慧、王添敏）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.09.01",
+      "orgs": [
+        "辽宁中医药大学"
+      ],
+      "summary_zh": "辽宁中医药大学张慧、王添敏主讲的《中药鉴定学》公开课，在学银在线开出，由国家高等教育智慧教育平台收录（中药学类）。平台课程页显示少于1000人选课，页面更新日期为2026/12/14；当前学期为2026/09/01至2027/02/10，周期24周，状态为开课中。课程大纲按药材类别编排：总论，根及根茎类、茎木类、皮类、叶类、花类、果实种子类、全草类、藻菌地衣类、树脂类、其他类和动物类中药，最后为药材鉴别要点总结；涉及人参、三七、黄连、甘草、黄芪、当归、川贝母、冬虫夏草、地龙、全蝎、水蛭等常用药材的鉴别。本次打开了 chinaooc.com.cn 镜像课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "herbal"
+      ],
+      "links": {
+        "课程": "https://www.chinaooc.com.cn/course/67c639bb225d72705e8ec980"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "course-gzutcm-paozhi",
+      "name": "贵州中医药大学《中药炮制学》国家高等教育智慧教育平台与学银在线课程（王建科等）",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.02.18",
+      "orgs": [
+        "贵州中医药大学"
+      ],
+      "summary_zh": "贵州中医药大学《中药炮制学》公开课，在学银在线开出，由国家高等教育智慧教育平台收录（中药学类）。平台课程页显示1000+人选课，页面更新日期为2026/12/15；所列学期为2025/02/18至2025/08/15，周期26周，状态为已结课。开课教师包括王建科、李玮、林昶、迮薇薇、吴珊珊、侯晓杰。课程简介称以现代科学方法探讨炮制原理、改进炮制工艺、制订饮片质量标准，教学视频从理论推入实践，每章设测试题库并提供完整课件下载。课程大纲包括绪论、炮制与临床疗效、炮制基础理论、炮制目的及对药物的影响、分类、常用辅料、饮片包装贮藏与质量控制、净选加工、饮片切制、炒法、炙法、煅法、蒸煮燀法、复制法、发酵发芽法、制霜法、水飞法与煨法等。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "herbal"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/66c12de0711dc30c3440f339"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "course-zcmu-ai-smart-tcm",
+      "name": "浙江中医药大学《人工智能与智慧中医药》国家高等教育智慧教育平台与智慧树培训课程（赖小波）",
+      "type": "resource",
+      "year": 2026,
+      "orgs": [
+        "浙江中医药大学"
+      ],
+      "summary_zh": "浙江中医药大学赖小波主讲的《人工智能与智慧中医药》课程，在智慧树开出，由国家高等教育智慧教育平台“人工智能综合能力提升培训”栏目收录，课程类型为“人工智能+X”特色交叉，所属分类 AI+农林医药。课程简介称课程介绍机器学习、深度学习、数据分析等人工智能核心技术及其在中医诊断、个性化治疗、药材鉴别、智能制造等方面的应用。课程大纲六章：中医药人工智能概述；中医智能诊断（面诊、体质辨识）；中药智能化（智能制造、自动化煎煮）；中医智能机器人（名老中医活态传承数字孪生机器人、智能针灸机器人）；中医临床智能辅助决策（IgA肾病预后预测、中医处方推荐）；人工智能助推中医药发展新质生产力（智慧药房、四诊革新与辅助诊疗案例）。页面未列出开课日期，故不标注日期。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "ai"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/agc3/69b2809bf74ce762ce35219d?type=training"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "patent-cn123244467a",
+      "name": "一种中西医融合的中医体质联合判定方法及系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123244467A",
+      "orgs": [
+        "Yinrunkang Shenzhen Technology Co ltd"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Yinrunkang Shenzhen Technology Co ltd（银润康（深圳）科技有限公司），发明人潘国瑞、晏世林等。摘要：对智能穿戴设备采集的生理数据做清洗与聚合，在滚动时间窗口内以用户自身历史数据构建个人基线，逐指标输出偏高、偏低、正常或数据不足的偏离判定；同时由舌象图像、面象图像解析特征，与问诊量表三源加权融合，得到含主体质、次体质、各体质得分与置信度的初步体质判定；两侧结果在判定层融合，按关联矩阵将偏离转化为支持、反对、中性或无法评价的证据并按等级加权，以一致性度量可信度，据此修正体质得分并输出结论。Google Patents 显示2026年9月19日申请、2026年12月8日公开，状态 Pending。此前目录未收录，属补漏。",
+      "tags": [
+        "patent",
+        "multimodal",
+        "clinical"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123244467A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "patent-cn123243422a",
+      "name": "一种基于任务驱动多表示学习的舌象焦虑与失眠分类方法",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123243422A",
+      "orgs": [
+        "Shanghai Fourth People's Hospital Affiliated To Tongji University"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Shanghai Fourth People's Hospital (Shanghai Fourth People's Hospital Affiliated To Tongji University)（上海市第四人民医院/同济大学附属上海市第四人民医院），发明人林煌斌。摘要：获取用户舌象图像并输入任务驱动多表示学习网络，得到失眠伴焦虑与失眠概率。网络包括舌体解析与分区模块（分割提取舌体掩膜并定位舌尖关键点）、任务驱动异构表示生成模块（生成至少两种异构信息表示）、表示编码模块、概念预测模块（输出各舌象概念分数）和标签专属融合模块（对概念分数差异化融合）。摘要称该方法提高失眠伴焦虑与失眠的分类准确率，并提供可审核的决策依据。Google Patents 显示2026年8月17日申请、2026年12月8日公开，状态 Pending。此前目录未收录，属补漏。",
+      "tags": [
+        "patent",
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123243422A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "patent-cn123224338a",
+      "name": "中医证候诊断量表研制方法及系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123224338A",
+      "orgs": [
+        "Peking University",
+        "Chongqing Big Data Research Institute Of Peking University"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Chongqing Big Data Research Institute Of Peking University 与 Peking University（北京大学重庆大数据研究院、北京大学），发明人周晓华、蒋萍、刘开元、邰芊琛、林承晓、李洋。摘要：获取目标证候的专家问卷数据集、第一临床病例数据集和第二临床病例数据集；对专家问卷数据集和第一临床病例数据集内多个临床表现条目进行有效性验证，确定目标有效临床表现条目组成目标证候的诊断量表；依据第二临床病例数据集确定虚拟金标准数据集，并利用其对诊断量表进行验证。摘要称其解决相关中医证候诊断量表研制准确性差、诊断效能不足的问题。Google Patents 显示2026年10月30日申请、2026年12月4日公开，状态 Pending。此前目录未收录，属补漏。",
+      "tags": [
+        "patent",
+        "syndrome",
+        "evaluation"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123224338A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "patent-cn123199411a",
+      "name": "基于分层词库的术语归一化方法、装置、设备及存储介质",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123199411A",
+      "orgs": [
+        "Guangdong Provincial Laboratory Of Traditional Chinese Medicine"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、安佳一、刘晓英、周华、刘良、姚允达。摘要：基于中医药权威典籍和制剂申报政策构建包含药材层、证候层、四诊层和法规术语层的分层词库，按层分区存储标准术语与变体表述；对多源医药数据进行实体抽取并按分区双约束原则与分层词库匹配；基于多重匹配算法计算变体表述与标准术语的相似度，选取相似度最高的标准术语作为映射术语，建立包含溯源信息的术语归一化报告，以实现中医药术语的规范统一。Google Patents 显示2026年10月19日申请、2026年12月1日公开，状态 Pending。此前目录未收录，属补漏。",
+      "tags": [
+        "patent",
+        "data"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123199411A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "patent-cn123198829a",
+      "name": "一种医疗机构制剂智能体私有部署及安全防护方法及系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12",
+      "venue": "CN123198829A",
+      "orgs": [
+        "Guangdong Provincial Laboratory Of Traditional Chinese Medicine"
+      ],
+      "summary_zh": "申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、刘晓英、安佳一、周华、刘良。摘要：在隔离网络环境中获取未脱敏的原始临床业务数据，通过单向数据传输设备传输并阻断反向数据传输；基于预设的中医药知识图谱对脱敏临床数据进行配伍分析与特征筛选，得到候选处方特征数据集；对候选处方特征数据集进行关联性指标分析，得到可视化疗效评估报告数据；据此将制剂业务分析任务拆解为多个逻辑推理子任务并依次执行，得到制剂业务分析数据。Google Patents 显示2026年10月19日申请、2026年12月1日公开，状态 Pending。此前目录未收录，属补漏。",
+      "tags": [
+        "patent",
+        "agent",
+        "kg"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123198829A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "expert-natcm-advantage-specialty-nursing-indicators-2026",
+      "name": "国家中医药管理局综合司关于印发《国家中医优势专科（护理学）能力评估指标》的通知",
+      "type": "expert",
+      "section": "临床规范",
+      "year": 2026,
+      "date": "2026.12.16",
+      "orgs": [
+        "国家中医药管理局综合司"
+      ],
+      "summary_zh": "国家中医药管理局综合司印发《国家中医优势专科（护理学）能力评估指标》，官网标注发布时间2026-12-16 15:25，通知落款日期2026年12月1日，主送各省、自治区、直辖市中医药主管部门，新疆生产建设兵团卫生健康委，中国中医科学院和北京中医药大学。通知称按照《国家中医优势专科建设管理办法》有关要求，为做好国家中医优势专科（护理学）建设评估制定该指标，请各地对照加强能力建设并做好建设成效评估。指标体系含5个一级指标：专科基础（专科设置与建设、护理人员配置、全院护理人员系统接受中医药知识和技能培训比例、护理信息化建设）、服务能力（特级/一级护理占用床日数、优势病种中医护理方案、中医护理技术开展、中医护理门诊、康复护理、延续性护理等）、学术传承和队伍建设、科研创新、示范引领（专科联盟、基层帮扶、质控中心、护理方案指南标准推广等），并附各项指标说明。国家中医药管理局官网政策文件页可打开通知及指标全文。此前目录未收录。",
+      "tags": [
+        "clinical",
+        "nursing",
+        "policy"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-12-16/39395.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "expert-zyt-11-2026-wilson-disease-tcm",
+      "name": "中医药行业标准《肝豆状核变性中医诊疗规范》（ZY/T 11—2026）",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.10.14",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "summary_zh": "国家中医药管理局发布《国家中医药管理局关于发布〈肝豆状核变性中医诊疗规范〉中医药行业标准的通告》，通告成文日期2026年10月14日，官网标注时间2026-10-16。通告发布中医药行业标准 ZY/T 11—2026《肝豆状核变性中医诊疗规范》，自发布之日起施行，附件包括标准文本及外文版。国家中医药管理局官网政策法规与监督司工作动态页可打开通告。此前目录未收录。",
+      "tags": [
+        "standard",
+        "clinical"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-10-16/38922.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "expert-liaoning-marine-tcm-processing-standard-2026",
+      "name": "辽宁省药品监督管理局发布实施《辽宁省海洋中药饮片炮制规范》（首批25个品种）",
+      "type": "expert",
+      "section": "药典与质量规范",
+      "year": 2026,
+      "date": "2026.12.10",
+      "orgs": [
+        "辽宁省药品监督管理局",
+        "大连医科大学",
+        "大连大学"
+      ],
+      "summary_zh": "辽宁省人民政府网2026年12月11日刊发辽宁日报报道：12月10日，由辽宁省药监局主办、大连医科大学和大连大学承办的辽宁省海洋中药饮片炮制规范发布会在大连召开，正式发布实施辽宁省海洋中药饮片炮制规范，海参等首批25个品种规范从即日起实施。报道称该规范是全国首部省级海洋中药饮片炮制规范，填补了辽宁海洋中药饮片标准空白；省药监局今年牵头整合10家产学研用单位，于7月启动海洋药物标准编制工作。本次打开了辽宁省人民政府网页面。此前目录未收录。",
+      "tags": [
+        "pharmacopoeia",
+        "standard",
+        "herbal"
+      ],
+      "links": {
+        "辽宁省人民政府网": "https://www.ln.gov.cn/web/ywdt/tjdt/2026121113133989624/index.shtml",
+        "中国食品药品网": "https://www.cnpharm.com/c/2026-12-11/1112430.shtml"
+      },
+      "status": "published",
+      "verified_at": "2026-12-16"
     }
   ]
 }
