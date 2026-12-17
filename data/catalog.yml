@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tcmlm.cn/
-  updated_at: '2026-12-16'
+  updated_at: '2026-12-17'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -29821,3 +29821,211 @@ items:
     中国食品药品网: https://www.cnpharm.com/c/2026-12-11/1112430.shtml
   status: published
   verified_at: '2026-12-16'
+- id: paper-hanfangfang2026-cpmadr-net-adr
+  name: Han F 等 2026：CPMADR-Net——融合处方剂量与多跳路径的中成药不良反应预测（Pharmaceuticals）
+  type: resource
+  year: 2026
+  date: 2026.12.07
+  venue: Pharmaceuticals
+  doi: 10.3390/ph19121954
+  orgs:
+  - 广东药科大学
+  - 北京中医药大学
+  summary_zh: '韩芳芳（Fangfang Han）、刘景新（Jingxin Liu）、吴嘉瑞（Jiarui Wu）、蔡永铭（Yongming Cai）在 Pharmaceuticals 2026年第19卷第12期发表《CPMADR-Net: Predicting Adverse Drug Reactions of Chinese Patent Medicines by Integrating Prescription Dose and Multi-Hop Paths》（文章号1954，DOI 10.3390/ph19121954），2026年12月7日发表，开放获取（CC BY）。作者单位为广东药科大学医药信息工程学院和北京中医药大学中药学院。论文提出用于中成药—不良反应（ADR）关联预测的深度学习框架 CPMADR-Net：在融合文本语义与化学结构的双模态节点表示基础上，引入剂量感知异构图编码器（DA-HG Encoder），按剂量对边加权并自适应调节边强度，以减少对长尾、低度数中成药的漏检；并引入路径增强融合头（PE-Fusion Head），结合成分路径双侧注意力与相似性增强的链接预测，支持事后基于图的证据追溯。作者用多源公开数据构建覆盖255种配伍与剂量信息完整的中成药、171种不良反应的异构图；五折交叉验证、1:1平衡设置下 AUC 0.9347、PR-AUC 0.9340、F1 0.8722、MCC 0.7487，优于10个基线模型；低度数长尾中成药的召回率由0.3657提高到0.6977。MDPI 期刊页面与官方 PDF 可打开。此前目录未收录。'
+  tags:
+  - paper
+  - safety
+  - herbal
+  - graph-neural-network
+  links:
+    论文: https://www.mdpi.com/1424-8247/19/12/1954
+    PDF: https://www.mdpi.com/1424-8247/19/12/1954/pdf
+    DOI: https://doi.org/10.3390/ph19121954
+  status: published
+  verified_at: '2026-12-17'
+- id: surv-chenshucheng2026-dl-constitution-classification
+  name: Chen S 等 2026：深度学习用于中医体质分类的诊断准确性与跨情境异质性系统综述与荟萃分析（eCMTA）
+  type: survey
+  year: 2026
+  date: 2026.12.16
+  venue: Evidence-Based Chinese Medicine and Technology Assessment
+  doi: 10.26599/eCMTA.2026.9570050
+  orgs:
+  - 香港理工大学
+  - 芝加哥大学
+  - 香港中文大学
+  - Virginia University of Integrative Medicine
+  summary_zh: 'Shu-cheng Chen、Wing-fai Yeung、Wing-yan Shih、Hao-xun Du、Qing-ling Yang、Han Li、Jing Qin、Li-xing Lao 在 Evidence-Based Chinese Medicine and Technology Assessment（清华大学出版社）发表系统综述与荟萃分析《Diagnostic accuracy and cross-context heterogeneity of deep learning for traditional Chinese medicine constitution classification: a systematic review and meta-analysis》（2026年第2卷，文章号9570050，DOI 10.26599/eCMTA.2026.9570050），SciOpen 标注2026年12月16日在线发表（Online First），开放获取（CC BY）。作者检索8个中英文数据库2010年1月至2025年12月的研究，纳入35项研究，其中28项发表于2022年以后，24项以图像为输入；各体质类型汇总敏感度在0.138至0.844之间，特异度在0.891至0.967之间，平和质敏感度最低（0.138）而特异度最高（0.967）；异质性显著，外部验证少，报告不完整。结论认为基于深度学习的中医体质分类技术上可行，但现有证据尚不能确立其临床可靠性或独立使用的成熟度，未来需重视可复现的体质定义、透明标注、标准化数据治理和多中心外部验证。研究在 PROSPERO 注册（CRD420261276844）。SciOpen 期刊页面与 PDF 全文可打开。此前目录未收录。'
+  tags:
+  - survey
+  - constitution
+  - deep-learning
+  - evaluation
+  links:
+    论文: https://www.sciopen.com/article/10.26599/eCMTA.2026.9570050
+    PDF: https://www.sciopen.com/local/article_pdf/10.26599/eCMTA.2026.9570050.pdf
+    DOI: https://doi.org/10.26599/eCMTA.2026.9570050
+  status: published
+  verified_at: '2026-12-17'
+- id: course-shutcm-pediatric-tuina
+  name: 上海中医药大学《小儿推拿学》国家高等教育智慧教育平台与智慧树课程（冯燕华、房敏、金义成等）
+  type: resource
+  year: 2026
+  date: 2026.07.21
+  orgs:
+  - 上海中医药大学
+  summary_zh: 上海中医药大学《小儿推拿学》公开课，在智慧树开出，由国家高等教育智慧教育平台收录，页面标注“一流课程”。开课教师包括冯燕华、房敏、金义成、陈志伟、刘鲲鹏、张昊、沈一菁、储宇舟、王成、姚斐、孔令军。当前学期为2026/07/21至2027/01/20，状态为开课中。课程简介介绍小儿推拿是在儿童未病、生病和康复过程中可使用的中医外治法；课程大纲从绪论讲起。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - tuina
+  - pediatrics
+  links:
+    课程: https://higher.smartedu.cn/course/69e7e68b6c1cfb58c38c687b
+  status: published
+  verified_at: '2026-12-17'
+- id: course-njutcm-gynecology
+  name: 南京中医药大学《中医妇科学》国家高等教育智慧教育平台与中国大学MOOC课程（谈勇等）
+  type: resource
+  year: 2023
+  date: 2023.09.11
+  orgs:
+  - 南京中医药大学
+  summary_zh: 南京中医药大学《中医妇科学》公开课，在中国大学MOOC（爱课程）开出，由国家高等教育智慧教育平台收录，页面标注“一流课程”。开课教师包括谈勇、任青玲、周惠芳、夏亲华、刘音吟、洪艳丽等。课程简介称课程在国医大师夏桂成教授带领下不断完善，中医妇科学是中医学专业的临床主干课程，内容涉及理论、临床、女性生殖器官解剖与生理、正常妊娠与分娩、妇科检查等。大纲以国医大师夏桂成教授《苦学中医做一位妇产科良医》为课程思政导论，随后为绪论、女性生殖系统解剖与生理、妇科疾病的病因病机与诊断概要等章节。平台所列学期为2023/09/11至2024/01/30，状态为已结课。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - gynecology
+  links:
+    课程: https://higher.smartedu.cn/course/650b72ea374ed23bd7560ca7
+  status: published
+  verified_at: '2026-12-17'
+- id: course-jxutcm-pharmaceutics
+  name: 江西中医药大学《中药药剂学》国家高等教育智慧教育平台与智慧树课程（杨明、伍振峰等）
+  type: resource
+  year: 2026
+  date: 2026.07.21
+  orgs:
+  - 江西中医药大学
+  summary_zh: 江西中医药大学《中药药剂学》公开课，在智慧树开出，由国家高等教育智慧教育平台收录，页面标注“一流课程”。开课教师包括杨明、伍振峰、关志宇、韩飞、黄潇、郑琴、管咏梅、梁新丽、熊耀坤、王芳、刘婧、胡鹏翼等。当前学期为2026/07/21至2027/01/20，状态为开课中。课程简介称中药药剂学是以中医药理论为指导，研究中药药剂的配制理论、生产技术、质量控制与合理应用的综合性应用技术学科，是中药类专业的主干课程。大纲共九章，从绪论开始。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - herbal
+  - pharmaceutics
+  links:
+    课程: https://higher.smartedu.cn/course/69e7e58e6c1cfb58c38c6609
+  status: published
+  verified_at: '2026-12-17'
+- id: course-cdutcm-herb-pharmacology
+  name: 成都中医药大学《中药药理学》国家高等教育智慧教育平台与学堂在线课程（彭成、曾南等）
+  type: resource
+  year: 2026
+  date: 2026.07.23
+  orgs:
+  - 成都中医药大学
+  summary_zh: 成都中医药大学《中药药理学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录，页面标注“一流课程”。开课教师包括彭成、曾南、徐世军、饶朝龙、刘蓉、莫书蓉、王平、徐海波。当前学期为2026/07/23至2027/01/03，状态为开课中。课程简介介绍中药药理学研究中药与机体相互作用及其规律，是指导临床合理用药和中药新药研发的重要环节；大纲包括绪论、中药药性（四气、五味等）等章节。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - herbal
+  - pharmacology
+  links:
+    课程: https://higher.smartedu.cn/course/6a5e9b35b44e493c768f8c6e
+  status: published
+  verified_at: '2026-12-17'
+- id: course-cdutcm-herb-chemistry
+  name: 成都中医药大学《中药化学》国家高等教育智慧教育平台与学堂在线课程（郭力等）
+  type: resource
+  year: 2026
+  date: 2026.07.23
+  orgs:
+  - 成都中医药大学
+  summary_zh: 成都中医药大学《中药化学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录，页面标注“一流课程”。开课教师包括郭力、叶强、潘晓丽、熊亮、刘菲、陈鸿平、黄维、彭腾、谭玉柱、刘友平。当前学期为2026/07/23至2027/01/12，状态为开课中。课程简介介绍中药化学运用化学及物理学方法研究中药化学成分，并提到该校肖崇厚教授参与编写了我国第一部高等院校规划教材《中药化学》。大纲包括绪论、中药有效成分研究的一般方法、黄酮类化合物、萜类和挥发油、甾体类化合物、生物碱等章节。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - herbal
+  - chemistry
+  links:
+    课程: https://higher.smartedu.cn/course/6a5e9ceeb44e493c768f8fdf
+  status: published
+  verified_at: '2026-12-17'
+- id: course-zcmu-orthopedics
+  name: 浙江中医药大学《中医骨伤科学》国家高等教育智慧教育平台与智慧树课程（童培建等）
+  type: resource
+  year: 2026
+  date: 2026.07.21
+  orgs:
+  - 浙江中医药大学
+  summary_zh: 浙江中医药大学《中医骨伤科学》公开课，在智慧树开出，由国家高等教育智慧教育平台收录，页面标注“一流课程”。开课教师包括童培建、卢建华、章建华、刘迅、刘福存、杜文喜、何帮剑、吕帅洁。当前学期为2026/07/21至2027/01/20，状态为开课中。课程简介称该课程适用于中医学和针灸推拿学专业，介绍中医骨伤基础理论（发展简史、骨伤病分类与病因病机、临床检查、治疗方法）、临床理论（骨折、脱位、筋伤）和临床操作技能。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - orthopedics
+  links:
+    课程: https://higher.smartedu.cn/course/6a29d7f286debac74e1c7bb3
+  status: published
+  verified_at: '2026-12-17'
+- id: course-hbtcm-acupuncture
+  name: 湖北中医药大学《针灸学》国家高等教育智慧教育平台与智慧树课程（王华、梁凤霞等）
+  type: resource
+  year: 2026
+  date: 2026.07.21
+  orgs:
+  - 湖北中医药大学
+  summary_zh: 湖北中医药大学《针灸学》公开课，在智慧树开出，由国家高等教育智慧教育平台收录。开课教师包括王华、梁凤霞、周华、吴松、李佳、陈丽、郝青。当前学期为2026/07/21至2027/01/20，状态为开课中。课程简介称课程讲授针灸基础理论（经络与腧穴）、针灸技术和方法以及针灸临床诊治常见疾病；大纲从绪论（针灸学发展简史、对外传播）开始，随后为经络总论、腧穴总论（腧穴命名与分类、特定穴）等章节。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - acupuncture
+  links:
+    课程: https://higher.smartedu.cn/course/6a2b27aa86debac74e23a9e6
+  status: published
+  verified_at: '2026-12-17'
+- id: patent-cn123244515a
+  name: 一种面向中草药领域知识挖掘的残差校准早退与主动深度推理方法及系统
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123244515A
+  orgs:
+  - Infinitus China Co Ltd
+  - Chinese University of Hong Kong, Shenzhen
+  summary_zh: 申请人在 Google Patents 上显示为 Infinitus China Co Ltd（无限极（中国）有限公司）与 Chinese University of Hong Kong, Shenzhen（香港中文大学（深圳）），发明人黄宪达、于思聪、左华丽、尹然、陈洁华等。摘要：获取中草药领域输入序列，利用注意力神经网络前向推理，在编码器预设候选退出层或解码器候选主动深度处提取候选隐藏状态；经残差共识校准得到校正输出、校准置信分数和残差风险；当校准置信分数达到阈值且残差风险不超过阈值时接受该位置。编码器接受时依据校正输出生成中草药实体识别、功效抽取、证候分类等任务结果并终止后续层；解码器接受时确定实际主动深度，依据首层至该深度真实执行层产生的缓存生成结构化中草药知识记录或实体清单。Google Patents 显示2026年11月6日申请、2026年12月8日公开，状态 Pending。此前目录未收录。
+  tags:
+  - patent
+  - extract
+  - herbal
+  links:
+    公开: https://patents.google.com/patent/CN123244515A/zh
+  status: published
+  verified_at: '2026-12-17'
+- id: expert-hubei-hospital-preparation-specification-2026
+  name: 湖北省药品监督管理局关于颁布实施《湖北省医疗机构制剂规范》（2026年版）的公告
+  type: expert
+  section: 经典名方与制剂
+  year: 2026
+  date: 2026.12.10
+  orgs:
+  - 湖北省药品监督管理局
+  summary_zh: 湖北省药品监督管理局发布《关于颁布实施〈湖北省医疗机构制剂规范〉（2026年版）的公告》，官网发布时间2026-12-10 10:53，落款2026年12月8日。公告称根据《湖北省药品标准管理法》，该规范经编写委员会审议通过，自2027年6月1日起实施；规范是湖北省药品标准的重要组成部分，是辖区内医疗机构制剂研制、生产、经营、使用和监督管理相关单位应当遵循的法定技术标准，主要包括凡例、品种正文、附录，凡例和附录未概括的内容除另有规定外按现行版《中国药典》执行。公告还规定了新旧版本衔接、制剂名称修订过渡、同名异方与同方异名品种处理，以及实施前已受理尚未完成审评的注册或备案申请的处理，附件为品名目次。湖北省药监局官网页面可打开。此前目录未收录。
+  tags:
+  - hospital-preparation
+  - standard
+  - pharmacopoeia
+  links:
+    湖北省药品监督管理局: https://mpa.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/qtwj/202612/t20261210_6144212.shtml
+  status: published
+  verified_at: '2026-12-17'
+- id: expert-hubei-tcm-hospital-preparation-filing-guide-2026
+  name: 湖北省药品监督管理局发布《湖北省医疗机构中药制剂申报技术指南》
+  type: expert
+  section: 经典名方与制剂
+  year: 2026
+  date: 2026.12.11
+  orgs:
+  - 湖北省药品监督管理局
+  - 湖北省药品监督管理局药品审评检查中心
+  summary_zh: 湖北省药品监督管理局发布《关于发布〈湖北省医疗机构中药制剂申报技术指南〉的公告》，官网发布时间2026-12-11 15:54，落款2026年12月11日。公告称为进一步规范湖北省医疗机构制剂注册和备案管理，省局组织编制该技术指南，自2027年3月1日起施行，由省局药品审评检查中心负责实施中的技术指导。附件指南由湖北省药品监督管理局药品审评检查中心编写，适用于在湖北省境内申请医疗机构中药制剂注册、应用传统工艺配制中药制剂备案等事宜，内容包括法规依据、申报资料项目和申报资料技术要求（制剂名称及命名依据、处方组成与来源及理论依据、配制工艺研究、质量研究、质量标准及起草说明、稳定性试验、药效学与毒理学资料、临床试验方案与总结等），并附参考文献和附件。官网页面及附件 .doc 全文可下载。此前目录未收录。
+  tags:
+  - hospital-preparation
+  - regulation
+  links:
+    湖北省药品监督管理局: https://mpa.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/qtwj/202612/t20261211_6145268.shtml
+    指南全文DOC: https://mpa.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/qtwj/202612/P020261211575354938566.doc
+  status: published
+  verified_at: '2026-12-17'
