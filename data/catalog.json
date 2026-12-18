@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "items": [
     {
       "id": "news-202609-27",
@@ -39271,6 +39271,477 @@
       },
       "status": "published",
       "verified_at": "2026-12-17"
+    },
+    {
+      "id": "paper-wuq2026-tcm-structure-aware-case-retrieval",
+      "name": "Wu Q 等 2026：面向中医临床医案相似病例检索的结构感知临床证据检索框架（JMIR Med Inform）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.16",
+      "venue": "JMIR Medical Informatics",
+      "doi": "10.2196/99934",
+      "orgs": [
+        "中国中医科学院中医基础理论研究所",
+        "中国中医科学院中医药信息研究所"
+      ],
+      "summary_zh": "Wu Q、Lu Y、Tong X、Tang Z、Xu S（中国中医科学院中医基础理论研究所等）在 JMIR Medical Informatics 发表《A Structure-Aware Clinical Evidence Retrieval Framework for Similar-Case Search in Traditional Chinese Medicine Clinical Case Records: Development and Evaluation Study》（DOI 10.2196/99934，PMCID PMC13876305），2026年12月16日发表，开放获取。针对中医临床医案中舌象、脉象等简短组合式自由文本叙事难以标准化复用和相似病例检索的问题，提出结构感知临床证据检索框架并完成开发与评估。EuropePMC 与 DOI 页面可打开。此前目录未收录。",
+      "tags": [
+        "paper",
+        "rag",
+        "clinical",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2196/99934",
+        "PMC": "https://europepmc.org/articles/PMC13876305"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "paper-chenchisheng2026-tcm-pulse-age-reanalysis",
+      "name": "Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.17",
+      "venue": "arXiv",
+      "orgs": [
+        "Chi-Sheng Chen 等"
+      ],
+      "summary_zh": "Chi-Sheng Chen、Yi-Wei Liao、Kang-Lin Hsieh、Wei-An Hou、Sheng-Chieh Huang 在 arXiv 提交《Does the Pulse Know Your Age? A Subject-Level, Covariate-Controlled Re-analysis of a Public TCM Pulse-Diagnosis Dataset》（arXiv:2612.27769，2026年12月17日）。论文针对此前用于血管年龄估计的公开中医桡动脉脉诊数据集及其高 R² 报告，采用受试者级交叉验证与协变量控制方法开展重分析，检验数据泄露与混杂因素对中医脉诊机器学习评测的影响。arXiv 摘要页与 PDF 全文可打开。此前目录未收录。",
+      "tags": [
+        "paper",
+        "pulse",
+        "evaluation",
+        "multimodal"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2612.27769",
+        "PDF": "https://arxiv.org/pdf/2612.27769.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "paper-zhangz2026-foundation-tongue-diagnosis",
+      "name": "Zhang Z 等 2026：基于基础模型与真实世界数据的人工智能中医舌诊框架构建（JTCM）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.05",
+      "venue": "Journal of Traditional Chinese Medicine",
+      "orgs": [
+        "北京大学公共卫生学院",
+        "北京大学重庆大数据研究院"
+      ],
+      "summary_zh": "Zhang Z、Jiang C、Qiao L、Yu Z、Wang W（北京大学公共卫生学院、北京大学重庆大数据研究院等）在 Journal of Traditional Chinese Medicine 发表《Construction of an artificial intelligence tongue diagnosis framework based on foundation model and real-world data》（PMCID PMC13878438），2026年12月5日在线公开。研究结合视觉基础模型与真实世界临床数据，构建面向中医舌象识别与辅助诊断的人工智能舌诊框架。EuropePMC 页面可打开。此前目录未收录。",
+      "tags": [
+        "paper",
+        "tongue",
+        "multimodal",
+        "clinical"
+      ],
+      "links": {
+        "PMC": "https://europepmc.org/articles/PMC13878438"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "paper-xiongw2026-classical-formula-screening",
+      "name": "Xiong W 等 2026：基于三链三融框架的古代经典名方新药研发智能筛选模型研究（JTCM）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.05",
+      "venue": "Journal of Traditional Chinese Medicine",
+      "orgs": [
+        "江西中医药大学计算机学院",
+        "江西服装学院"
+      ],
+      "summary_zh": "Xiong W、Chen S、Cheng X、Yang M、Zhou X（江西中医药大学计算机学院等）在 Journal of Traditional Chinese Medicine 发表《Research on an intelligent screening model for new drug development from classical formulas based on the triple-chain and triple-integration framework》（PMCID PMC13878434），2026年12月5日在线公开。论文面向古代经典名方新药研发，提出基于“三链三融”框架的智能筛选模型。EuropePMC 页面可打开。此前目录未收录。",
+      "tags": [
+        "paper",
+        "formula",
+        "drug-discovery"
+      ],
+      "links": {
+        "PMC": "https://europepmc.org/articles/PMC13878434"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "surv-pangeyan2026-tcm-llm-to-agent-lzu",
+      "name": "潘格言、周雪忠等 2026：中医临床辅助诊疗技术发展与展望：从大语言模型到智能体（兰州大学学报·医学版）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.08.14",
+      "venue": "兰州大学学报（医学版）",
+      "doi": "10.13885/j.issn.2097-681X.T20260032",
+      "orgs": [
+        "北京交通大学",
+        "中国中医科学院广安门医院",
+        "中国中医科学院中医药数据中心",
+        "首都医科大学附属北京中医医院"
+      ],
+      "summary_zh": "潘格言、董鑫、唐聚贤、张润顺、张磊、刘保延、郭伟、曲志成、诸强、王瑞平、林威、周雪忠在《兰州大学学报（医学版）》2026年第52卷第4期（49–57页）发表综述《中医临床辅助诊疗技术发展与展望：从大语言模型到智能体》（DOI 10.13885/j.issn.2097-681X.T20260032，2026年8月14日出版）。文章系统梳理以辨证论治决策支持为核心的中医临床辅助诊疗技术从大语言模型向智能体演进的技术脉络、关键挑战与临床应用展望。中国高校科技期刊集群平台一手页面可打开。此前目录未收录。",
+      "tags": [
+        "survey",
+        "llm",
+        "agent",
+        "clinical"
+      ],
+      "links": {
+        "论文": "https://cjournal.hep.com.cn/1000-2812/CN/10.13885/j.issn.2097-681X.T20260032",
+        "DOI": "https://doi.org/10.13885/j.issn.2097-681X.T20260032"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "surv-zhaoj2026-tcm-new-drugs-regulatory-apsb",
+      "name": "Zhao J 等 2026：监管科学与政策重构双轮驱动：中国中药与天然药物新药注册监管进展评述（2021–2025）（APSB）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.05.29",
+      "venue": "Acta Pharmaceutica Sinica B",
+      "doi": "10.1016/j.apsb.2026.05.027",
+      "orgs": [
+        "国家纳米科学中心"
+      ],
+      "summary_zh": "Zhao J、Zhang Q、Chen S、Chen C、Yang C（国家纳米科学中心等）在 Acta Pharmaceutica Sinica B 发表评述综述《Dual-driven by regulatory science and policy reconstruction: Traditional Chinese medicine (TCM) new drugs accelerate development—A critical review of highlights in registration and regulation of TCM and natural medicine new drugs in China (2021–2025)》（DOI 10.1016/j.apsb.2026.05.027，PMCID PMC13366319），2026年5月29日发表，开放获取。文章系统总结2021–2025年中国中药监管科学与注册政策重构如何加速中药及天然药物新药研发与审评审批。EuropePMC 与 DOI 页面可打开。此前目录未收录。",
+      "tags": [
+        "survey",
+        "regulation",
+        "drug-discovery",
+        "policy"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.apsb.2026.05.027",
+        "PMC": "https://europepmc.org/articles/PMC13366319"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "surv-dus2026-biosensors-tcm-chinmed",
+      "name": "Du S 等 2026：生物传感器在中医药研究中的应用系统综述（Chinese Medicine）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.06.08",
+      "venue": "Chinese Medicine",
+      "doi": "10.1186/s13020-026-01417-w",
+      "orgs": [
+        "中国中医科学院中医药健康产业研究所"
+      ],
+      "summary_zh": "Du S、Zhang F、Yan X、Huang L、Wang Z（中国中医科学院中医药健康产业研究所等）在 Chinese Medicine 发表系统综述《Application of biosensors in research of traditional Chinese medicine: a systematic review》（DOI 10.1186/s13020-026-01417-w，PMCID PMC13245035），2026年6月8日发表，开放获取。文章系统综述生物传感器在中医药活性成分检测、质量控制与作用机制研究中的应用进展与挑战。EuropePMC 与 DOI 页面可打开。此前目录未收录。",
+      "tags": [
+        "survey",
+        "herbal",
+        "quality-control"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-026-01417-w",
+        "PMC": "https://europepmc.org/articles/PMC13245035"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "bench-tcwmsdt-2026",
+      "name": "TCWMSDT：面向脾胃病中西医辨证论治任务的大模型多维度评测框架",
+      "type": "dataset",
+      "section": "评测基准",
+      "year": 2026,
+      "orgs": [
+        "DYJG-research"
+      ],
+      "summary_zh": "TCWMSDT（Traditional Chinese and Western Medicine Benchmark for Syndrome Differentiation Task）是开源（Apache-2.0）大模型评测框架，聚焦脾胃病中西医辨证论治任务，支持10个诊疗维度评测、选项打乱3轮评估以降低位置偏差、API 与本地模型双模式接入、基于 LLM-as-Judge 的病因病机复杂维度评测以及思维链完整性分析，并生成 HTML 评测报告。GitHub 一手仓库页面与 README 可打开。此前目录未收录。",
+      "tags": [
+        "benchmark",
+        "evaluation",
+        "syndrome-differentiation",
+        "llm"
+      ],
+      "links": {
+        "GitHub": "https://github.com/DYJG-research/TCWMSDT"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "course-hactcm-formula-mooc",
+      "name": "河南中医药大学《方剂学》中国大学MOOC公开课",
+      "type": "resource",
+      "year": 2026,
+      "orgs": [
+        "河南中医药大学"
+      ],
+      "summary_zh": "河南中医药大学在中国大学MOOC（爱课程）开设的《方剂学》公开课，系统讲授方剂学基础理论、配伍规律与各类代表方剂的组成、功用、主治及临床应用。本次打开了中国大学MOOC一手课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "formula"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/HACTCM-1001795011"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "course-hactcm-shanghanlun-mooc",
+      "name": "河南中医药大学《伤寒论》中国大学MOOC国家精品在线开放课程",
+      "type": "resource",
+      "year": 2026,
+      "orgs": [
+        "河南中医药大学"
+      ],
+      "summary_zh": "河南中医药大学在中国大学MOOC（爱课程）开设的《伤寒论》国家精品在线开放课程，围绕六经辨证论治体系与理法方药综合运用，分绪论、六经病证治、霍乱病、阴阳易差后劳复证治等部分系统讲授。本次打开了中国大学MOOC一手课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "classics"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/HACTCM-1002126014"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "course-xmu-acupuncture-mooc",
+      "name": "厦门大学《针灸学》中国大学MOOC国家精品在线开放课程",
+      "type": "resource",
+      "year": 2026,
+      "orgs": [
+        "厦门大学"
+      ],
+      "summary_zh": "厦门大学在中国大学MOOC（爱课程）开设的《针灸学》国家精品在线开放课程，以中医基础理论为指导并结合现代解剖生理学成果，围绕经络腧穴理论与刺灸方法系统讲授针灸防治疾病规律。本次打开了中国大学MOOC一手课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "acupuncture"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/XMU-1002010028"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "course-sdyydx-tcm-diagnostics-mooc",
+      "name": "山东医药大学《中医诊断学》中国大学MOOC公开课",
+      "type": "resource",
+      "year": 2026,
+      "orgs": [
+        "山东医药大学"
+      ],
+      "summary_zh": "山东医药大学在中国大学MOOC（爱课程）开设的《中医诊断学》智慧慕课，面向中医学专业核心课程需求，系统讲授望、闻、问、切四诊及常用辨证方法的基本理论与临床辨证思维。本次打开了中国大学MOOC一手课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "diagnostics"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/BZYXY-1473684162"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-natcm-zyt-9-standards-2026",
+      "name": "国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第4部分：痛风》等9项中医药行业标准（ZY/T 1.4—2026 等）",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.12.18",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "summary_zh": "国家中医药管理局政策法规与监督司于2026年12月18日发布通告，正式发布并施行9项中医药行业标准：ZY/T 1.4—2026（内科·痛风）、ZY/T 2.1—2026（外科·肠痈）、ZY/T 4.2—2026（儿科·小儿感冒）、ZY/T 4.3—2026（儿科·小儿水肿）、ZY/T 6.1—2026（耳鼻喉科·暴聋）、ZY/T 7.1—2026（肛肠科·内痔）、ZY/T 7.2—2026（肛肠科·混合痔）、ZY/T 7.3—2026（肛肠科·肛漏）及 ZY/T 8.1—2026（皮肤科·白疕）。国家中医药管理局官网通告页可打开，并附全部9项行业标准 PDF 全文链接。此前目录未收录。",
+      "tags": [
+        "standard",
+        "clinical"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-18/39413.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-nhc-natcm-flu-guideline-2025",
+      "name": "国家卫生健康委办公厅、国家中医药局综合司印发《流行性感冒诊疗方案（2025年版）》",
+      "type": "expert",
+      "section": "临床规范",
+      "year": 2025,
+      "date": "2025.01.22",
+      "orgs": [
+        "国家卫生健康委办公厅",
+        "国家中医药管理局综合司"
+      ],
+      "summary_zh": "国家卫生健康委办公厅、国家中医药局综合司于2025年1月20日印发、1月22日在国家中医药管理局官网公布《流行性感冒诊疗方案（2025年版）》，指导各级各类医疗机构规范化、同质化开展流行性感冒中西医结合与中医辨证救治工作。官网页面可打开并附方案全文 PDF 链接。此前目录未收录。",
+      "tags": [
+        "clinical",
+        "guideline"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2025-01-22/35759.html",
+        "PDF": "http://www.natcm.gov.cn/d/file/p/2025/01-22/3a82a918cf087f5b44fe87ac6ef750d1.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-nhc-natcm-nipah-guideline-2026",
+      "name": "国家卫生健康委办公厅、国家中医药局综合司印发《尼帕病毒病诊疗方案（2026年版）》（国卫办医急函〔2026〕132号）",
+      "type": "expert",
+      "section": "临床规范",
+      "year": 2026,
+      "date": "2026.04.23",
+      "orgs": [
+        "国家卫生健康委办公厅",
+        "国家中医药管理局综合司"
+      ],
+      "summary_zh": "国家卫生健康委办公厅、国家中医药局综合司联合印发《关于印发尼帕病毒病诊疗方案（2026年版）的通知》（国卫办医急函〔2026〕132号），国家中医药管理局医政司官网2026年4月23日公布，提供规范化诊疗方案及全文 PDF 附件。官网页面可打开。此前目录未收录。",
+      "tags": [
+        "clinical",
+        "guideline"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-23/37985.html",
+        "PDF": "http://www.natcm.gov.cn/d/file/p/2026/04-23/4c5904effeab63e9c71925476f7ebfb7.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-nhsa-natcm-drg-pilot-regions-2026",
+      "name": "国家医保局办公室、国家中医药局综合司关于确定中医优势病种按病种付费试点地区的通知（医保办函〔2026〕4号）",
+      "type": "expert",
+      "section": "医保与药品目录",
+      "year": 2026,
+      "date": "2026.01.29",
+      "orgs": [
+        "国家医疗保障局办公室",
+        "国家中医药管理局综合司"
+      ],
+      "summary_zh": "国家医保局办公室、国家中医药局综合司于2026年1月29日发布《关于确定中医优势病种按病种付费试点地区的通知》（医保办函〔2026〕4号），在2025年试点工作部署基础上正式确定中医优势病种按病种付费试点地区名单。国家医保局官网政策法规页可打开。此前目录未收录。",
+      "tags": [
+        "insurance",
+        "policy"
+      ],
+      "links": {
+        "国家医疗保障局": "https://www.nhsa.gov.cn/art/2026/1/29/art_104_19507.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-nhsa-4th-cpm-alliance-procurement-2026",
+      "name": "第四批全国中成药联盟采购开标：覆盖28个采购组89种临床常用药品",
+      "type": "expert",
+      "section": "医保与药品目录",
+      "year": 2026,
+      "date": "2026.05.01",
+      "orgs": [
+        "国家医疗保障局"
+      ],
+      "summary_zh": "国家医疗保障局2026年5月1日发布医保动态：第四批全国中成药联盟采购于4月30日在武汉开标产生拟中选结果，纳入28个采购组89种临床常用中成药（含西黄丸、银丹心脑通软胶囊、感冒清热颗粒等），全国4万余家医药机构报量，243家企业310个产品拟中选，并引入GMP、药监质检及上市后研究评价加分项。国家医保局官网页面可打开。此前目录未收录。",
+      "tags": [
+        "insurance",
+        "procurement",
+        "herbal"
+      ],
+      "links": {
+        "国家医疗保障局": "https://www.nhsa.gov.cn/art/2026/5/1/art_14_20397.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-shanghai-traditional-tcm-prep-filing-2026",
+      "name": "上海市药品监督管理局印发《上海市医疗机构应用传统工艺配制中药制剂备案管理办法》（沪药监规〔2026〕1号）",
+      "type": "expert",
+      "section": "经典名方与制剂",
+      "year": 2026,
+      "date": "2026.02.02",
+      "orgs": [
+        "上海市药品监督管理局"
+      ],
+      "summary_zh": "上海市药品监督管理局于2026年1月16日印发、2月2日公开发布《上海市医疗机构应用传统工艺配制中药制剂备案管理办法》（沪药监规〔2026〕1号），规范上海市医疗机构传统工艺配制中药制剂的备案管理，促进医疗机构中药制剂向中药新药转化。上海市人民政府官网一手页面可打开全文。此前目录未收录。",
+      "tags": [
+        "hospital-preparation",
+        "regulation"
+      ],
+      "links": {
+        "上海市人民政府": "https://cdn.shanghai.gov.cn/nw12344/20260202/6d18fda1ae984973af9360425b0524a0.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-nkrdp-tcm-inheritance-2026",
+      "name": "国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南征求意见",
+      "type": "expert",
+      "section": "科研与项目",
+      "year": 2026,
+      "date": "2026.12.01",
+      "orgs": [
+        "国家中医药管理局",
+        "中国科学技术大学"
+      ],
+      "summary_zh": "国家中医药管理局主责的国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南（征求意见稿）于2026年12月初在国家科技管理信息系统公共服务平台公开征求意见，相关高校科研通知页面（中国科学技术大学2026-12-01）可核验公开公示渠道与征求意见要求。此前目录未收录。",
+      "tags": [
+        "research",
+        "grant",
+        "policy"
+      ],
+      "links": {
+        "中国科学技术大学通知": "http://jcyx.ustc.edu.cn/2026/1202/c27507a761486/page.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-tibetan-sibu-yidian-symposium-2026",
+      "name": "第二届《四部医典》暨曼唐研究国际学术研讨会在拉萨举办（藏医药国际交流）",
+      "type": "expert",
+      "section": "民族医药与国际化",
+      "year": 2026,
+      "date": "2026.08.20",
+      "orgs": [
+        "新华社"
+      ],
+      "summary_zh": "新华社拉萨2026年8月20日电：第二届《四部医典》暨曼唐研究国际学术研讨会在西藏拉萨举办，来自中国、英国、德国、奥地利、蒙古国及尼泊尔等国200余名专家学者围绕藏医药历史溯源、理论体系、80幅曼唐非遗载体与活态传承开展国际研讨。新华网一手报道页面可打开。此前目录未收录。",
+      "tags": [
+        "ethnic-medicine",
+        "tibetan-medicine",
+        "international"
+      ],
+      "links": {
+        "新华网": "https://www.news.cn/20260820/2b201830689f4499a7e59acdd3342932/c.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "expert-yunnan-15th5-tcm-herbs-plan-2026",
+      "name": "云南省人民政府印发《云南省“十五五”中药材产业发展规划》",
+      "type": "expert",
+      "section": "药材与产业",
+      "year": 2026,
+      "date": "2026.09.29",
+      "orgs": [
+        "云南省人民政府"
+      ],
+      "summary_zh": "云南省人民政府于2026年9月27日印发、9月29日在省政府门户网站公开《云南省“十五五”中药材产业发展规划》。规划提出依托云南156种道地药材（全国第一）与“云药”产业集群优势，贯彻落实《中药工业高质量发展实施方案（2026—2030年）》与《中医药振兴发展“十五五”规划》，推进中药材良种培育、标准化种植与全产业链高质量发展。云南省人民政府门户网站全文可打开。此前目录未收录。",
+      "tags": [
+        "herbs",
+        "industry",
+        "policy"
+      ],
+      "links": {
+        "云南省人民政府": "https://www.yn.gov.cn/zzms/zxwj/202609/t20260930_4341213.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-18"
     }
   ]
 }

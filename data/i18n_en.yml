@@ -5973,19 +5973,19 @@ patent-cn123224429a:
 patent-cn123224398a:
   summary_en: 'Huzhou Chinese Medicine Hospital application (published 4 Dec 2026): TCM tuina manipulation data collection and intelligent assessment with a 3D digital twin.'
 news-202612-inner-mongolia-15th-plan:
-  summary_en: 'The Inner Mongolia Health Commission issued the 15th Five-Year Plan for High-Quality Development of Traditional Chinese (Mongolian) Medicine (issued 10 Dec 2026, document Nei Wei Zhong (Meng) Zonghe Fa [2026] No. 8). It sets 2030 goals and ten indicators, and covers service systems, integrated TCM–Western medicine, talent, inheritance and innovation, the Mongolian medicine industry, culture, digital and intelligent enablement (including an “AI + TCM” action and TCM AI datasets) and governance. Listed by NATCM local updates on 14 Dec 2026.'
+  summary_en: The Inner Mongolia Health Commission issued the 15th Five-Year Plan for High-Quality Development of Traditional Chinese (Mongolian) Medicine (issued 10 Dec 2026, document Nei Wei Zhong (Meng) Zonghe Fa [2026] No. 8). It sets 2030 goals and ten indicators, and covers service systems, integrated TCM–Western medicine, talent, inheritance and innovation, the Mongolian medicine industry, culture, digital and intelligent enablement (including an “AI + TCM” action and TCM AI datasets) and governance. Listed by NATCM local updates on 14 Dec 2026.
 surv-xiaguiyang2026-multidisciplinary-tcm-modernization:
   summary_en: 'Xia Guiyang, Dong Zhengqi, Fang Zihan and Zhang Xiaoxiao, 《科学通报》 (Chinese Science Bulletin) 2026, 71(35): 7923-7934, DOI 10.1360/CSB-2026-0976, online 13 Nov 2026: review of a decade of multidisciplinary breakthroughs in TCM modernization across theory, clinical validation, pharmacodynamics and resource security, and prospects for AI, big data, organoid chips and multi-omics.'
 surv-lihuanmei2026-federated-multimodal-tcm-emergency:
-  summary_en: 'Li H et al. (Guangdong Provincial Hospital of Chinese Medicine and others), Frontiers in Medicine, 26 Nov 2026, DOI 10.3389/fmed.2026.1966457, open access review proposing a federated, edge-cloud, multimodal AI framework for TCM emergency care, covering syndrome differentiation, early warning, prescription optimization and remote collaboration.'
+  summary_en: Li H et al. (Guangdong Provincial Hospital of Chinese Medicine and others), Frontiers in Medicine, 26 Nov 2026, DOI 10.3389/fmed.2026.1966457, open access review proposing a federated, edge-cloud, multimodal AI framework for TCM emergency care, covering syndrome differentiation, early warning, prescription optimization and remote collaboration.
 course-ynucm-tcm-nursing-basics:
-  summary_en: 'Yunnan University of Chinese Medicine 《中医护理学基础》 open course on Zhihuishu, mirrored on chinaooc.com.cn (Qian Feng’e et al.); current term 21 Jul 2026 – 20 Jan 2027.'
+  summary_en: Yunnan University of Chinese Medicine 《中医护理学基础》 open course on Zhihuishu, mirrored on chinaooc.com.cn (Qian Feng’e et al.); current term 21 Jul 2026 – 20 Jan 2027.
 course-cdutcm-osteology-english:
-  summary_en: 'Chengdu University of TCM English MOOC 《Osteology and Traumatology of Traditional Chinese Medicine（中医骨伤科）》 on XuetangX, mirrored on chinaooc.com.cn (Yu Chang et al.); current term 24 Jul 2026 – 14 Jan 2027.'
+  summary_en: Chengdu University of TCM English MOOC 《Osteology and Traumatology of Traditional Chinese Medicine（中医骨伤科）》 on XuetangX, mirrored on chinaooc.com.cn (Yu Chang et al.); current term 24 Jul 2026 – 14 Jan 2027.
 course-csmu-chinese-materia-medica:
-  summary_en: 'Changsha Medical University 《中药学》 open course on Xueyin Online, mirrored on chinaooc.com.cn (Xue Lijun et al.); current term 1 Sep 2026 – 1 Mar 2027.'
+  summary_en: Changsha Medical University 《中药学》 open course on Xueyin Online, mirrored on chinaooc.com.cn (Xue Lijun et al.); current term 1 Sep 2026 – 1 Mar 2027.
 course-seu-tcm-health-preservation-methods:
-  summary_en: 'Southeast University 《中医养生方法学》 open course on XuetangX, mirrored on chinaooc.com.cn (Wang Changsong); six chapters on TCM health-preservation methods; current term 23 Jul 2026 – 12 Jan 2027.'
+  summary_en: Southeast University 《中医养生方法学》 open course on XuetangX, mirrored on chinaooc.com.cn (Wang Changsong); six chapters on TCM health-preservation methods; current term 23 Jul 2026 – 12 Jan 2027.
 patent-cn123224327a:
   summary_en: 'Anhui University of Traditional Chinese Medicine application (published 4 Dec 2026): knowledge-graph and multi-agent TCM gynecology triage with emergency safety blocking.'
 patent-cn123224298a:
@@ -6084,3 +6084,45 @@ expert-hubei-hospital-preparation-specification-2026:
   summary_en: Hubei Medical Products Administration announcement promulgating the Hubei hospital preparation specification (2026 edition), posted 10 Dec 2026 (signed 8 Dec 2026), effective 1 Jun 2027.
 expert-hubei-tcm-hospital-preparation-filing-guide-2026:
   summary_en: Hubei Medical Products Administration announcement releasing the technical guide for filing Hubei hospital TCM preparations, posted 11 Dec 2026, effective 1 Mar 2027.
+paper-wuq2026-tcm-structure-aware-case-retrieval:
+  summary_en: 'Wu Q et al. (JMIR Med Inform, 16 Dec 2026, OA, PMC13876305): Structure-aware clinical evidence retrieval framework for similar-case search in TCM clinical case records.'
+paper-chenchisheng2026-tcm-pulse-age-reanalysis:
+  summary_en: 'Chen C et al. (arXiv:2612.27769, 17 Dec 2026): Subject-level, covariate-controlled re-analysis of a public TCM radial pulse-diagnosis dataset for vascular-age estimation.'
+paper-zhangz2026-foundation-tongue-diagnosis:
+  summary_en: 'Zhang Z et al. (J Tradit Chin Med, 5 Dec 2026, PMC13878438): Artificial intelligence tongue diagnosis framework built on a foundation model and real-world clinical data.'
+paper-xiongw2026-classical-formula-screening:
+  summary_en: 'Xiong W et al. (J Tradit Chin Med, 5 Dec 2026, PMC13878434): Intelligent screening model for new drug development from classical TCM formulas based on a triple-chain and triple-integration framework.'
+surv-pangeyan2026-tcm-llm-to-agent-lzu:
+  summary_en: 'Pan G, Zhou X et al. (J Lanzhou Univ Med Sci, Aug 2026): Chinese review on TCM clinical decision support evolving from large language models to intelligent agents.'
+surv-zhaoj2026-tcm-new-drugs-regulatory-apsb:
+  summary_en: 'Zhao J et al. (Acta Pharm Sin B, 29 May 2026, OA, PMC13366319): Critical review of registration and regulation of TCM and natural medicine new drugs in China (2021–2025).'
+surv-dus2026-biosensors-tcm-chinmed:
+  summary_en: 'Du S et al. (Chinese Medicine, 8 Jun 2026, OA, PMC13245035): Systematic review on biosensor applications in traditional Chinese medicine research.'
+bench-tcwmsdt-2026:
+  summary_en: 'TCWMSDT: Open-source (Apache-2.0) multi-dimensional LLM benchmark for Traditional Chinese and Western Medicine syndrome differentiation in spleen and stomach diseases.'
+course-hactcm-formula-mooc:
+  summary_en: Henan University of Chinese Medicine Formula Science (Fangjixue) open course on China University MOOC.
+course-hactcm-shanghanlun-mooc:
+  summary_en: Henan University of Chinese Medicine Treatise on Cold Damage (Shanghan Lun) National Quality Open Course on China University MOOC.
+course-xmu-acupuncture-mooc:
+  summary_en: Xiamen University Acupuncture and Moxibustion National Quality Open Course on China University MOOC.
+course-sdyydx-tcm-diagnostics-mooc:
+  summary_en: Shandong Medical University TCM Diagnostics open course on China University MOOC.
+expert-natcm-zyt-9-standards-2026:
+  summary_en: NATCM announcement (18 Dec 2026) releasing 9 TCM industry standards (ZY/T 1.4–2026 to ZY/T 8.1–2026) on diagnosis and efficacy evaluation across internal, surgical, pediatric, ENT, anorectal, and dermatological conditions.
+expert-nhc-natcm-flu-guideline-2025:
+  summary_en: NHC and NATCM Influenza Diagnosis and Treatment Protocol (2025 Edition), issued Jan 2025 with official PDF.
+expert-nhc-natcm-nipah-guideline-2026:
+  summary_en: NHC and NATCM Nipah Virus Disease Diagnosis and Treatment Protocol (2026 Edition), issued 23 Apr 2026 with official PDF.
+expert-nhsa-natcm-drg-pilot-regions-2026:
+  summary_en: NHSA and NATCM notice (29 Jan 2026) designating pilot regions for DRG/case-based payment of TCM-advantaged diseases.
+expert-nhsa-4th-cpm-alliance-procurement-2026:
+  summary_en: NHSA update (1 May 2026) on the 4th National Chinese Patent Medicine Alliance Procurement covering 89 commonly used medicines across 28 groups.
+expert-shanghai-traditional-tcm-prep-filing-2026:
+  summary_en: Shanghai MPA Administrative Measures for Filing Hospital TCM Preparations Made by Traditional Processes (2 Feb 2026).
+expert-nkrdp-tcm-inheritance-2026:
+  summary_en: Public consultation on the 2026 National Key R&D Program "TCM Inheritance and Innovation Research" special project guide (Dec 2026).
+expert-tibetan-sibu-yidian-symposium-2026:
+  summary_en: 2nd International Symposium on the Four Medical Tantras (Sibu Yidian) and Tibetan Medical Thangka held in Lhasa, 20 Aug 2026 (Xinhua).
+expert-yunnan-15th5-tcm-herbs-plan-2026:
+  summary_en: Yunnan Provincial Government 15th Five-Year Plan for the Chinese Medicinal Materials Industry (29 Sep 2026).
