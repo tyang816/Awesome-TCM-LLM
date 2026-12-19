@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tcmlm.cn/
-  updated_at: '2026-12-18'
+  updated_at: '2026-12-19'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -30395,3 +30395,451 @@ items:
     云南省人民政府: https://www.yn.gov.cn/zzms/zxwj/202609/t20260930_4341213.html
   status: published
   verified_at: '2026-12-18'
+- id: news-202612-smart-tcm-hospital-pilot-midterm
+  name: 智慧中医医院试点项目中期推进交流会在南京召开
+  type: news
+  year: 2026
+  date: 2026.12.18
+  orgs:
+  - 国家中医药管理局规划财务司
+  summary_zh: 国家中医药管理局规划财务司工作动态，官网发布时间2026-12-18 08:56。近日，智慧中医医院试点项目中期推进交流会在江苏南京召开，国家中医药局党组成员、副局长王思成出席并讲话。会议指出，智慧中医医院试点项目旨在加快推进数智赋能中医药传承创新发展；强调要落实中医药振兴发展“十五五”规划任务，以提升中医临床诊疗能力、改善群众就医体验为导向推进智慧中医医院建设，持续筑牢行业数智底座，完善基础性和共性标准规范，强化赋能人才传承与技术创新，抓好实践应用场景落地。财政部社保司、国家中医药局相关司局、中国中医科学院、北京中医药大学、各省级中医药主管部门及127家试点单位负责同志参加。国家中医药管理局官网页面可打开。此前目录未收录。
+  tags:
+  - news
+  - digital-health
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/guicaisi/gongzuodongtai/2026-12-18/39406.html
+  status: published
+  verified_at: '2026-12-19'
+- id: news-202607-hangzhou-declaration-ai-tcm
+  name: 《人工智能中医药全球发展杭州宣言》在 Journal of Integrative Medicine 刊发
+  type: news
+  year: 2026
+  date: 2026.07.27
+  orgs:
+  - 浙江中医药大学
+  - 世界中医药学会联合会
+  summary_zh: Fan XH（樊晓辉）、Li Y、Lai XB（赖小波）、Zhang JH（张俊华）、Chen KX（陈凯先）、Zhang BL（张伯礼）等在 Journal of Integrative Medicine 2026年第24卷第5期631–633页发表《Hangzhou declaration on the global development of artificial intelligence in traditional Chinese medicine》（DOI 10.1016/j.joim.2026.07.010，EuropePMC 首发日期2026-07-27，文献类型为 Editorial）。文章指出人工智能赋能中医药仍处于起步阶段，面临理论兼容、数据质量、科学评价、算法透明、伦理治理、标准化、跨学科培养和国际协调等挑战；宣言提出守正创新、临床价值与患者安全优先、强化伦理治理、完善数据标准与科学评价、促进跨学科协作、推进国际标准、弥合数字鸿沟、培养国际化人才等原则共识。EuropePMC 记录与 PubMed 摘要可读取；出版商页面从本机访问被重定向。此前目录未收录。
+  tags:
+  - news
+  - ai
+  - policy
+  - ethics
+  links:
+    DOI: https://doi.org/10.1016/j.joim.2026.07.010
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42580989/
+  status: published
+  verified_at: '2026-12-19'
+- id: paper-yuanli2026-tongue-imaging-gastric-cancer
+  name: Yuan L 等 2026：基于舌象成像与舌苔微生物标志物的胃癌无创检测（Gastroenterology）
+  type: resource
+  year: 2026
+  date: 2026.12.17
+  venue: Gastroenterology
+  doi: 10.1053/j.gastro.2026.11.025
+  orgs:
+  - 浙江省肿瘤医院
+  - 中国科学院杭州医学研究所
+  - 华大基因研究院
+  - 西湖大学
+  summary_zh: Li Yuan（袁莉）等在 Gastroenterology 在线发表《Noninvasive detection of gastric cancer using tongue imaging and tongue-coating microbial biomarkers》（DOI 10.1053/j.gastro.2026.11.025，PMID 43205724），EuropePMC 首发日期2026-12-17，非开放获取。作者单位包括浙江省肿瘤医院中西医结合科及上消化道肿瘤研究中心、华大基因研究院、西湖大学人工智能与生物医学图像分析实验室等。研究为多中心、多阶段设计：舌象成像模型基于16个中心13928名参与者数据开发，并在50348人的医院筛查队列和20653人的社区筛查项目中外部验证；基于4470人舌苔宏基因组测序建立10菌种微生物模型，并在5291名无症状个体中外部验证，进一步开发10菌种 qPCR 检测板。医院与社区队列中舌象模型灵敏度分别为66.2%和60.2%，特异度分别为71.8%和77.4%；社区项目中微生物模型灵敏度72.3%、特异度77.2%，双阳性时阳性预测值升至9.7%。结论认为舌象成像与舌苔微生物标志物可作为胃癌风险分层与分诊的无创手段。EuropePMC 记录与 Crossref 元数据可读取。此前目录未收录。
+  tags:
+  - paper
+  - tongue
+  - multimodal
+  - clinical
+  - screening
+  links:
+    DOI: https://doi.org/10.1053/j.gastro.2026.11.025
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43205724/
+  status: published
+  verified_at: '2026-12-19'
+- id: paper-sunjh2026-mcg-hgt-ingredient-target
+  name: Sun J 等 2026：MCG-HGT——用于中药成分—靶点相互作用预测的多模态异质图学习（Phytomedicine）
+  type: resource
+  year: 2026
+  date: 2026.12.11
+  venue: Phytomedicine
+  doi: 10.1016/j.phymed.2026.159027
+  orgs:
+  - 福州大学化学学院
+  - 吉林医药学院
+  summary_zh: 'Jiehui Sun、Jiao Wang 等（福州大学化学学院、吉林医药学院等）在 Phytomedicine 第164卷发表《MCG-HGT: Multimodal heterogeneous graph learning for herbal ingredient–target interaction prediction》（文章号159027，DOI 10.1016/j.phymed.2026.159027，PMID 43186489），EuropePMC 首发日期2026-12-11。针对中药成分—靶点相互作用（ITI）证据稀疏、异质且以未标注而非确证阴性样本为主的问题，提出多模态对比门控异质图 Transformer MCG-HGT：融合冻结的预训练分子与蛋白表示、相似性增强异质图、残差门控关系感知传播、门控双线性打分与对比排序，在三个基准数据集上评估随机配对、单端冷启动和严格归纳双冷启动设置，并通过消融、时间验证与可解释性案例分析评估稳健性。PubMed 摘要与 EuropePMC、Crossref 记录可读取。此前目录未收录。'
+  tags:
+  - paper
+  - graph
+  - drug-discovery
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1016/j.phymed.2026.159027
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43186489/
+  status: published
+  verified_at: '2026-12-19'
+- id: paper-liziang2026-five-flavor-etongue-ml
+  name: Li Z 等 2026：基于电子舌图谱与 SHAP 分析的中药五味分类集成机器学习框架（Chinese Medicine）
+  type: resource
+  year: 2026
+  date: 2026.06.04
+  venue: Chinese Medicine
+  doi: 10.1186/s13020-026-01399-9
+  orgs:
+  - 山西中医药大学
+  summary_zh: Ziang Li、Xianglong Meng（孟祥龙）等（山西中医药大学）在 Chinese Medicine 2026年第21卷发表《An integrated machine learning framework for TCM five-flavor classification based on E-tongue profiling and SHAP analysis》（文章号159，DOI 10.1186/s13020-026-01399-9，PMCID PMC13235049），2026年6月4日发表，开放获取（CC BY）。针对五味判别依赖主观感官评价、标准化与可重复性受限的问题，使用电子舌采集84批炮制饮片的多通道传感响应，构建双策略集成学习框架：异质堆叠模型用于五味识别，投票集成用于强度分级，并用 SHAP 评估可解释性。EuropePMC 记录与 Crossref 元数据可读取。此前目录未收录。
+  tags:
+  - paper
+  - machine-learning
+  - quality-control
+  - herbal
+  links:
+    DOI: https://doi.org/10.1186/s13020-026-01399-9
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13235049/
+  status: published
+  verified_at: '2026-12-19'
+- id: surv-liuht2026-ligand-fishing-chm
+  name: Liu H 等 2026：中药配体垂钓：策略、应用与未来展望（Chinese Medicine）
+  type: survey
+  year: 2026
+  date: 2026.12.17
+  venue: Chinese Medicine
+  doi: 10.1186/s13020-026-01555-1
+  orgs:
+  - 赣南医科大学药学院
+  - 赣州市人民医院
+  - 郑州大学第一附属医院
+  summary_zh: 'Haitao Liu、Zheng Wei、Haibo Hu、Xiangjian Zhong、Donghui Peng、Hao Huang、Bin Hu（赣南医科大学、赣州市人民医院等）在 Chinese Medicine 2026年第21卷第1期发表综述《Ligand fishing for Chinese herbal medicines: strategies, applications and future perspectives》（文章号249，DOI 10.1186/s13020-026-01555-1，PMCID PMC13879177），2026年12月17日发表，开放获取（CC BY）。文章总结配体垂钓（ligand fishing）这一靶向亲和筛选策略的技术框架，包括离线与在线模式、固定化载体及垂钓后的鉴定与验证方法；讨论其在代谢性疾病、炎症与免疫调节、神经退行性与神经精神疾病、心血管与抗凝相关疾病及肿瘤相关活性成分筛选中的应用，并单独讨论中药复方配体垂钓的方法学挑战，以及控制非特异性吸附、计算辅助筛选、多靶点配体垂钓和整合生物学验证等提高筛选可靠性的策略。Springer Nature 一手文章页可打开，标注 Review、Open access。此前目录未收录。'
+  tags:
+  - survey
+  - drug-discovery
+  - herbal
+  links:
+    论文: https://cmjournal.biomedcentral.com/articles/10.1186/s13020-026-01555-1
+    DOI: https://doi.org/10.1186/s13020-026-01555-1
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13879177/
+  status: published
+  verified_at: '2026-12-19'
+- id: surv-jinliang2026-charcoal-drug-carbon-dots
+  name: Jin L 等 2026：炭药来源碳点：连接中药与先进纳米诊疗的桥梁（iMetaOmics）
+  type: survey
+  year: 2026
+  date: 2026.12.17
+  venue: iMetaOmics
+  doi: 10.1002/imo2.70162
+  orgs:
+  - 浙江中医药大学
+  - 上海中医药大学
+  - 南京医科大学
+  summary_zh: 'Liang Jin、Junyang Shao 等（浙江中医药大学、上海中医药大学、南京医科大学等）在 iMetaOmics 发表综述《Carbon dots from charcoal drugs: A bridge between Chinese herbal and advanced nanotheranostics》（DOI 10.1002/imo2.70162，PMCID PMC13879725），2026年12月17日在线发表（Online ahead of print），开放获取（CC BY）。文章围绕中药炭药来源的碳点，讨论其作为连接传统中药与先进纳米诊疗的桥梁。PMC 一手文章页可打开，显示期刊、日期与作者单位；EuropePMC 标注为 review-article。此前目录未收录。'
+  tags:
+  - survey
+  - herbal
+  - nanomedicine
+  links:
+    DOI: https://doi.org/10.1002/imo2.70162
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13879725/
+  status: published
+  verified_at: '2026-12-19'
+- id: surv-wangxx2026-rna-modification-networks-tcm
+  name: Wang X 等 2026：中医药中的 RNA 修饰网络：系统药理学与精准治疗的分子框架（Pharmacological Research）
+  type: survey
+  year: 2026
+  date: 2026.12.05
+  venue: Pharmacological Research
+  doi: 10.1016/j.phrs.2026.109804
+  orgs:
+  - 湖北中医药大学药学院
+  - 湖北江夏实验室
+  - 中国科学院武汉病毒研究所
+  summary_zh: 'Xiaoxue Wang、Caiyun Shang、Xueqian Liu、Heng Zhang、Jingyi Zhu、Fang Zhang、Haojie Hao（湖北中医药大学药学院、湖北江夏实验室等）在 Pharmacological Research 第234卷发表综述《RNA modification networks in traditional Chinese medicine: A molecular framework for systems pharmacology and precision therapeutics》（文章号109804，DOI 10.1016/j.phrs.2026.109804，PMID 43143214），EuropePMC 首发日期2026-12-05。文章提出以 RNA 修饰网络作为连接中医整体观与协同基因调控程序的分子框架，综合近年关于中药活性成分与复方调控多种 RNA 修饰的证据，讨论多节点协同、修饰交互、非编码 RNA 相互作用和信号通路整合等网络层面效应，并展望多组学、单细胞与空间技术、人工智能和先进疾病模型对机制发现与临床转化的推动作用。PubMed 摘要与 EuropePMC、Crossref 记录可读取。此前目录未收录。'
+  tags:
+  - survey
+  - pharmacology
+  - systems-biology
+  links:
+    DOI: https://doi.org/10.1016/j.phrs.2026.109804
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43143214/
+  status: published
+  verified_at: '2026-12-19'
+- id: surv-xuhaiyu2026-tcm-digital-human
+  name: 许海玉、杨洪军等 2026：中医药数字人：中药整合药理学2.0的创新引擎（中国中药杂志）
+  type: survey
+  year: 2026
+  venue: 中国中药杂志
+  doi: 10.19540/j.cnki.cjcmm.20260522.401
+  orgs:
+  - 辽宁中医药大学
+  - 辽宁何氏医学院人工智能与大数据学院
+  - 中国中医科学院中药研究所
+  - 中国中医科学院
+  summary_zh: '许海玉、李森、滕丹、张明波、赵彦辉、王萍、杨洪军在《中国中药杂志》2026年第51卷第16期4517–4536页发表《中医药数字人：中药整合药理学2.0的创新引擎》（英文题名 TCM digital human: an innovation engine driving TCM integrative pharmacology 2.0，DOI 10.19540/j.cnki.cjcmm.20260522.401）。文章针对现有中药整合药理学研究存在静态分析视角、时空信息不足、跨器官协同调控机制不清等局限，提出“中医药数字人”概念：以整合药理学研究范式为指导，借鉴虚拟细胞和虚拟生理人系统，融合人工智能与多尺度建模方法，构建从虚拟细胞、虚拟器官到数字人的具有中医药特色的可计算虚拟生命系统，为中医药理论的数字化表征和方剂效应机制的科学阐释提供支撑。国家科技期刊平台一手文章页可打开，含作者、单位、摘要与关键词。此前目录未收录，前晚日志列为后续补漏候选。'
+  tags:
+  - survey
+  - ai
+  - pharmacology
+  - digital-human
+  links:
+    论文: https://opaj.napstic.cn/periodicalArticle/0120260903164033
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20260522.401
+  status: published
+  verified_at: '2026-12-19'
+- id: patent-cn123277786a
+  name: 一种基于证候锚点与药理靶点的中药组方筛选方法及系统
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123277786A
+  orgs:
+  - 江西中医药大学
+  summary_zh: 申请人在 Google Patents 上显示为 Jiangxi University of Traditional Chinese Medicine（江西中医药大学），发明人徐焕华、杨昕、杨明、青贤等。摘要：构建候选药材池并标注结构化属性，将中医证候参数化为多维辨证要素向量，依次执行证候适配筛选、药理证据筛选、多维加权精排与君臣佐使分配，输出中药组方，并进行剂型适配评价、权重专家校准与鲁棒性验证、数据口径实时复算及人机交互终选；使组方筛选可复现、可解释、可审计，输出满足配伍禁忌与剂量药典区间约束的君臣佐使结构化组方。Google Patents 显示2026年11月10日申请、2026年12月11日公开，状态 Pending。此前目录未收录。
+  tags:
+  - patent
+  - prescription
+  - herbal
+  links:
+    公开: https://patents.google.com/patent/CN123277786A/zh
+  status: published
+  verified_at: '2026-12-19'
+- id: patent-cn123277580a
+  name: 一种基于固本调和策略的中医处方生成方法及系统
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123277580A
+  orgs:
+  - 南京中医药大学
+  summary_zh: 申请人在 Google Patents 上显示为 Nanjing University of Chinese Medicine（南京中医药大学），发明人胡孔法、杨涛、徐忆初、张孟健等。摘要：获取中医临床病例数据，构建包含症状描述与中药处方的数据集；将中医处方生成建模为条件序列生成问题，采用自回归生成骨干建模症状输入到处方序列的条件分布；训练阶段设置固本调和通道，对解码端目标序列输入嵌入进行干净路径与噪声路径的混合采样，通过时间步条件调制和去噪损失引导模型学习结构稳定的处方表示；推理阶段关闭该通道，采用标准自回归解码输出预测处方及置信度。旨在不改变推理流程的前提下提升处方生成的核心药群稳定性、局部加减可控性和输入扰动鲁棒性。Google Patents 显示2026年11月10日申请、2026年12月11日公开，状态 Pending。此前目录未收录。
+  tags:
+  - patent
+  - prescription
+  - generation
+  links:
+    公开: https://patents.google.com/patent/CN123277580A/zh
+  status: published
+  verified_at: '2026-12-19'
+- id: patent-cn123277661a
+  name: 一种基于多模态大模型的中医问诊辨证辅助决策系统及方法
+  type: patent
+  year: 2026
+  date: '2026.12'
+  venue: CN123277661A
+  orgs:
+  - 湖南中医药高等专科学校
+  summary_zh: 申请人在 Google Patents 上显示为 Hunan Traditional Chinese Medical College（湖南中医药高等专科学校），发明人肖笑枭、刘芳、陈研焰、方格等。摘要：系统包括多模态采集与预处理、辨证知识库与辨证要素图构建、表象层特征提取与预判、表象层矛盾检测与仲裁、内在本质核验、特异性指征锁定与鉴别决策、证据整合与受控推理及辅助决策输出等模块；将四诊指征划分为外在表现层与内在本质层，通过跨模态矛盾检测与仲裁获取表象结论，采用预置本质判据计算双向证伪分以识别真寒假热等证候真假并区分寒热错杂，结合特异性指征软锁定与鉴别决策图定向求证，最终由大模型按辨证次第进行受控推理。Google Patents 显示2026年10月30日申请、2026年12月11日公开，状态 Pending。此前目录未收录。
+  tags:
+  - patent
+  - multimodal
+  - llm
+  - syndrome-differentiation
+  links:
+    公开: https://patents.google.com/patent/CN123277661A/zh
+  status: published
+  verified_at: '2026-12-19'
+- id: patent-cn123142873a
+  name: 中医药文本信息处理方法、装置、终端设备及存储介质
+  type: patent
+  year: 2026
+  date: '2026.11'
+  venue: CN123142873A
+  orgs:
+  - 中医药广东省实验室
+  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、安佳一、刘晓英、周华等。摘要：构建临床术语与国标标准术语之间的异体映射词条以及中医药术语多向网状关联图谱；对中医药自由文本进行修正和拆分得到诊疗文本，通过疗效分析标签进行实体识别生成实体列表；以术语关联图谱为基础，结合预设诊疗关系作为约束边界进行实体关联推理，生成多实体诊疗逻辑链；按预设字段存储实体关系数据并生成制剂疗效分析数据集。旨在挖掘存量中医药自由文本价值，提升中医药病历信息处理的标准化水平。Google Patents 显示2026年10月19日申请、2026年11月20日公开，状态 Pending。此前目录未收录。
+  tags:
+  - patent
+  - extract
+  - nlp
+  links:
+    公开: https://patents.google.com/patent/CN123142873A/zh
+  status: published
+  verified_at: '2026-12-19'
+- id: course-njutcm-tuina-manipulation-mooc
+  name: 南京中医药大学《推拿手法学》中国大学MOOC课程（李守栋、吴云川等）
+  type: resource
+  year: 2026
+  date: 2026.12.09
+  orgs:
+  - 南京中医药大学
+  summary_zh: 南京中医药大学《推拿手法学》公开课，在爱课程（中国大学MOOC）开出，由国家高等教育智慧教育平台收录。开课教师为李守栋、王建珠、徐勰、王宇航、吴云川，学科专业为医学·中医学类。当前学期为2026/12/09至2027/01/04（4周），状态为开课中。课程简介说明其为针灸推拿学专业必修课，讲授推拿手法的基本概念、操作方法、动作要领和临床应用；大纲基础篇包括绪论、中国推拿手法简史、基础理论与知识，以及摆动类、摩擦类、挤压类、叩击类、振动类、运动关节类等基本手法和成人推拿复式手法。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - tuina
+  links:
+    课程: https://higher.smartedu.cn/course/6b19def0b44e493c765230af
+  status: published
+  verified_at: '2026-12-19'
+- id: course-bucm-qigong-intro-mooc
+  name: 北京中医药大学《中医气功学导论》中国大学MOOC课程（魏玉龙、李弘飞等）
+  type: resource
+  year: 2026
+  date: 2026.09.05
+  orgs:
+  - 北京中医药大学
+  summary_zh: 北京中医药大学《中医气功学导论》公开课，在爱课程（中国大学MOOC）开出，由国家高等教育智慧教育平台收录。开课教师包括魏玉龙、张海波、李弘飞、姚琴、吕嘉轩、朱莉莉、孙冬梅。当前学期为2026/09/05至2026/12/27（17周），状态为开课中。课程简介介绍气功的历史源流与医、道、儒、佛、武等流派，说明《中医气功学》研究中医药领域内气功学术的历史发展、基础理论、操作技能及临床应用，课程面向中医药各专业本科生、研究生、留学生及国内外气功爱好者。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - qigong
+  links:
+    课程: https://higher.smartedu.cn/course/6a99fb2eb44e493c767afb35
+  status: published
+  verified_at: '2026-12-19'
+- id: course-gzucm-jinsanzhen-mooc
+  name: 广州中医药大学《岭南针灸流派——靳三针疗法》中国大学MOOC课程（王澍欣）
+  type: resource
+  year: 2026
+  date: 2026.09.23
+  orgs:
+  - 广州中医药大学
+  summary_zh: 广州中医药大学《岭南针灸流派——靳三针疗法》公开课，在爱课程（中国大学MOOC）开出，由国家高等教育智慧教育平台收录。开课教师为王澍欣，课程简介介绍庄礼兴教授为靳三针疗法流派代表性传承人。所列学期为2026/09/23至2026/12/11（12周），状态为已结课。课程内容包括靳三针疗法源流、靳三针穴组、靳三针操作手法与靳三针临床应用四部分，共16学时、5个章节，面向本科及研究生、临床医生和针灸爱好者。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - acupuncture
+  - school-lineage
+  links:
+    课程: https://higher.smartedu.cn/course/6a989cfeb44e493c767399b7
+  status: published
+  verified_at: '2026-12-19'
+- id: course-gzucm-schools-cases
+  name: 广州中医药大学《中医各家学说及医案选》国家高等教育智慧教育平台与学银在线课程（刘成丽等）
+  type: resource
+  year: 2026
+  date: 2026.07.28
+  orgs:
+  - 广州中医药大学
+  summary_zh: 广州中医药大学《中医各家学说及医案选》公开课，在学银在线开出，由国家高等教育智慧教育平台收录。开课教师为刘成丽、黄子天、王伟彪、陈凯佳。当前学期为2026/07/28至2027/01/28（27周），状态为开课中。课程简介说明其为中医专业后期提高性质课程，内容包括绪言、医学流派概论、宋金元明清时期各家学说选讲和近现代名中医医案导读，精选刘完素、张元素、张从正、李杲、朱震亨、张介宾、吴有性、叶桂、王清任、唐宗海、王泰林等11位代表性医家。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - schools
+  - cases
+  links:
+    课程: https://higher.smartedu.cn/course/6a6929f4b44e493c768fc1fc
+  status: published
+  verified_at: '2026-12-19'
+- id: course-ynucm-tuina-manipulation
+  name: 云南中医药大学《推拿手法学》国家高等教育智慧教育平台与智慧树课程（李冬梅等）
+  type: resource
+  year: 2026
+  date: 2026.07.21
+  orgs:
+  - 云南中医药大学
+  summary_zh: 云南中医药大学《推拿手法学》公开课，在智慧树开出，由国家高等教育智慧教育平台收录。开课教师为李冬梅、李志宏、郝敬红、张粲、何梅光。当前学期为2026/07/21至2027/01/20，状态为开课中。课程简介说明推拿手法学研究推拿手法的术式结构、动作要领、技能训练、作用机制及临床应用规律，教学内容包括理论知识与手法操作训练；大纲从推拿手法学概述、发展简史、基础理论讲起。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - tuina
+  links:
+    课程: https://higher.smartedu.cn/course/69e7ed7f6c1cfb58c38c8510
+  status: published
+  verified_at: '2026-12-19'
+- id: course-cdutcm-needling-moxibustion-techniques
+  name: 成都中医药大学《刺法灸法学》国家高等教育智慧教育平台与学堂在线课程（赵凌、李瑛等）
+  type: resource
+  year: 2026
+  date: 2026.07.23
+  orgs:
+  - 成都中医药大学
+  summary_zh: 成都中医药大学《刺法灸法学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录。开课教师包括赵凌、李瑛、张虹、郑晖、陈洪沛、周思远、郑倩华、孙铭声、陈颖。当前学期为2026/07/23至2027/01/12（25周），状态为开课中。课程简介说明刺法灸法学是经络腧穴学和针灸治疗学的桥梁课程，分为毫针刺法，灸法、拔罐法、特种针具刺法、特定部位刺法和古代医籍论刺灸法共6个部分。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - acupuncture
+  links:
+    课程: https://higher.smartedu.cn/course/6a5e9ceab44e493c768f8fd4
+  status: published
+  verified_at: '2026-12-19'
+- id: course-cdutcm-meridians-acupoints
+  name: 成都中医药大学《经络腧穴学》国家高等教育智慧教育平台与学堂在线课程（曾芳、梁繁荣等）
+  type: resource
+  year: 2026
+  date: 2026.07.23
+  orgs:
+  - 成都中医药大学
+  summary_zh: 成都中医药大学《经络腧穴学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录。开课教师包括曾芳、梁繁荣、武平、周海燕、杨洁、诸毅晖、陈姣、李政杰、杨莎、孙睿睿。当前学期为2026/07/23至2027/01/12（25周），状态为开课中。课程简介说明其为针灸推拿专业必修的专业基础课程，由成都中医药大学针灸基础教研室开设，2008年成为四川省精品课程；视频分为经络腧穴总论和各论两部分，介绍十二经脉和奇经八脉的循行以及重点腧穴的定位和主治。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - acupuncture
+  - meridians
+  links:
+    课程: https://higher.smartedu.cn/course/6a5e9c1ab44e493c768f8e29
+  status: published
+  verified_at: '2026-12-19'
+- id: course-cdutcm-bone-setting
+  name: 成都中医药大学《中医正骨学》国家高等教育智慧教育平台与学堂在线课程（黄勇、樊效鸿等）
+  type: resource
+  year: 2026
+  date: 2026.07.23
+  orgs:
+  - 成都中医药大学
+  summary_zh: 成都中医药大学《中医正骨学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录。开课教师包括黄勇、朱明双、邱恒、林砚铭、樊效鸿、周毅、陈日高。当前学期为2026/07/23至2027/01/12（25周），状态为开课中。课程简介说明其为中医专业主干课程，系统讲授中医骨伤科学基础理论和常见病辨证论治规律，介绍骨伤科主要内治法、外治法、操作技能及急诊处理原则，适用于中医学、针灸学、运动康复学等专业本科生。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。
+  tags:
+  - course
+  - orthopedics
+  links:
+    课程: https://higher.smartedu.cn/course/6a5e9c90b44e493c768f8f11
+  status: published
+  verified_at: '2026-12-19'
+- id: expert-natcm-tcm-medical-technique-manual-2026
+  name: 国家中医药管理局综合司关于印发《中医医疗技术手册（2026版）》的通知（国中医药综医政函〔2026〕212号）
+  type: expert
+  section: 临床规范
+  year: 2026
+  date: 2026.09.30
+  orgs:
+  - 国家中医药管理局综合司
+  summary_zh: 国家中医药管理局综合司印发《中医医疗技术手册（2026版）》（国中医药综医政函〔2026〕212号），落款2026年9月17日，官网发布时间2026-09-30 15:34，主动公开。通知称，为进一步规范中医医疗技术临床应用、保障医疗质量与安全，国家中医药管理局组织专家对《中医医疗技术手册（2013普及版）》进行修订，形成《中医医疗技术手册（2026版）》，印发给各省份中医药主管部门供临床使用推广；附件为手册 PDF 全文（638页）。国家中医药管理局官网通知页可打开，附件 PDF 本次已下载并核验。此前目录未收录。
+  tags:
+  - clinical
+  - technical-specification
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/yizhengsi/gongzuodongtai/2026-09-30/38831.html
+    附件PDF: http://www.natcm.gov.cn/d/file/p/2026/11-19/a456a4ccc946e8c944baf922cb957c61.pdf
+  status: published
+  verified_at: '2026-12-19'
+- id: expert-iso-20255-2026-epimedium
+  name: ISO 20255:2026《中医药－淫羊藿》（Traditional Chinese medicine — Epimedium herb）国际标准
+  type: expert
+  section: 标准
+  year: 2026
+  date: 2026.09.28
+  orgs:
+  - 国际标准化组织（ISO/TC 249/SC 1）
+  - 国药集团同济堂（贵州）制药有限公司（牵头编制）
+  summary_zh: 国际标准 ISO 20255:2026《Traditional Chinese medicine — Epimedium brevicornu, Epimedium sagittatum, Epimedium pubescens, and Epimedium koreanum herb》由 ISO/TC 249/SC 1 归口，2026年9月28日发布（阶段 60.60），规定野生和栽培淫羊藿药材的最低要求与检验方法，适用于国际贸易中作为天然药物销售和使用的淫羊藿药材，包括中药材和饮片。中国中药控股有限公司（港交所股份代号570）2026年12月18日在港交所披露易发布自愿公告，称其附属国药集团同济堂（贵州）制药有限公司牵头编制的 ISO 20255:2026《中医药－淫羊藿》国际标准近期正式发布。本次下载并阅读了港交所披露易公告 PDF（2页），并通过标准目录站 genorma 核对标准名称、发布日期与范围；ISO 官网页面从本机访问返回人机校验页。此前目录未收录。
+  tags:
+  - standard
+  - iso
+  - herbal
+  links:
+    港交所披露易公告: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801471.pdf
+    标准目录（genorma）: https://genorma.com/en/standards/iso-20255-2026
+  status: published
+  verified_at: '2026-12-19'
+- id: expert-natcm-cuba-mou-traditional-medicine-2026
+  name: 国家中医药管理局与古巴公共卫生部签署传统医药领域合作谅解备忘录
+  type: expert
+  section: 民族医药与国际化
+  year: 2026
+  date: 2026.12.18
+  orgs:
+  - 国家中医药管理局国际合作司（港澳台办公室）
+  - 古巴共和国公共卫生部
+  summary_zh: 国家中医药管理局国际合作司工作动态，官网发布时间2026-12-18 18:23。2026年12月15日，国家中医药管理局副局长黄璐琦与古巴公共卫生部副部长胡利奥·格拉在古巴哈瓦那共同签署《中华人民共和国国家中医药管理局与古巴共和国公共卫生部关于传统医药领域合作的谅解备忘录》。双方将在传统医药领域开展合作，交流政策法规信息，实施“新时代神农尝百草”行动，支持教育培训、科研创新与产业合作，共同开发药用植物资源。国家中医药管理局官网页面可打开。此前目录未收录。
+  tags:
+  - international-cooperation
+  - policy
+  links:
+    国家中医药管理局: http://www.natcm.gov.cn/guohesi/gongzuodongtai/2026-12-18/39416.html
+  status: published
+  verified_at: '2026-12-19'
+- id: expert-beijing-7th-shicheng-list-2026
+  name: 北京市中医药管理局关于公布第七批北京市级中医药专家学术经验继承工作指导老师及学术继承人名单的通知（京中医药科字〔2026〕87号）
+  type: expert
+  section: 传承与人才
+  year: 2026
+  date: 2026.10.26
+  orgs:
+  - 北京市中医药管理局
+  summary_zh: 北京市中医药管理局发布《关于公布第七批北京市级中医药专家学术经验继承工作指导老师及学术继承人名单的通知》（京中医药科字〔2026〕87号），官网日期2026-10-26。通知称根据继承人遴选工作通知（京中医药科字〔2026〕60号），已完成指导老师和继承人的选配，确定马堃等200名同志为第七批北京市级中医药专家学术经验继承工作指导老师，王俊文等399名同志为学术继承人，继承人统一进岗时间不得迟于2026年10月30日；附件为名单（.doc）。北京市中医药管理局官网通知公告页可打开。此前目录未收录。
+  tags:
+  - inheritance
+  - talent
+  - apprenticeship
+  links:
+    北京市中医药管理局: https://zyj.beijing.gov.cn/sy/tzgg/202610/t20261028_4921592.html
+  status: published
+  verified_at: '2026-12-19'
