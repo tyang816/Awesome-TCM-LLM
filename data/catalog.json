@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-20",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "items": [
     {
       "id": "news-202609-27",
@@ -40315,6 +40315,540 @@
       },
       "status": "published",
       "verified_at": "2026-12-19"
+    },
+    {
+      "id": "news-202612-hkbu-lzu-ace-imed",
+      "name": "香港浸会大学与兰州大学联合发布「人工智能驱动的中西医协作临床证据平台」（ACE-iMed）",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.16",
+      "orgs": [
+        "香港浸会大学",
+        "兰州大学"
+      ],
+      "summary_zh": "香港浸会大学中医药学院卞兆祥教授团队与兰州大学世界卫生组织指南实施与知识转化合作中心陈耀龙教授团队联合发布首个以临床问题为导向的人工智能驱动中西医协作临床证据平台 ACE-iMed（AI-empowered Clinical Evidence for Integrated Chinese-Western Medicine）。平台首阶段聚焦慢性腰背痛、类风湿关节炎、特应性皮炎、银屑病、原发性痛经、围绝经期综合征、中风康复及抑郁症等8种常见疾病，涵盖逾120个核心临床问题，通过人工智能整合超过12万份中英文文献，支持繁中、简中与英文三语问答与证据总结。香港浸会大学官网新闻稿（2026年12月16日）可打开。此前目录未收录。",
+      "tags": [
+        "news",
+        "ai",
+        "platform",
+        "evidence-based"
+      ],
+      "links": {
+        "新闻稿": "https://www.hkbu.edu.hk/zh_cn/whats-new/press-release/2026/1216-hkbu-launches-evidence-platform-for-integrated-chinese-western-medicine-to-break-down-language-barriers-support-clinical-practice-and-research-and-advance-the-internationalisation-of-chinese-medicine.html",
+        "平台": "https://www.aceimed.org/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-zhangb2026-acupuncture-aphasia-mri-rct",
+      "name": "Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.17",
+      "venue": "Chinese Medicine",
+      "doi": "10.1186/s13020-026-01482-1",
+      "orgs": [
+        "北京中医药大学东直门医院"
+      ],
+      "summary_zh": "Zhang B、Chang J、Li X、Huang X 等（北京中医药大学东直门医院神经内科等）在 Chinese Medicine 2026年第21卷发表《Acupuncture improves the recovery and language network reorganization in post-stroke non-fluent aphasia: a multicenter RCT and multimodal MRI study》（文章号250，DOI 10.1186/s13020-026-01482-1，PMCID PMC13878932），2026年12月17日发表，开放获取。研究通过多中心随机对照试验结合多模态磁共振成像，验证针灸对卒中后非流利性失语症的临床疗效，并揭示针灸促进大脑语言网络功能与结构重组的神经影像学机制。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "paper",
+        "acupuncture",
+        "multimodal",
+        "rct"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-026-01482-1",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878932/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-ruanyq2026-xinkeshu-multimodal-spr",
+      "name": "Ruan YQ 等 2026：融合多模态分析与表面等离子体共振精准筛选中药复方活性成分——以心可舒为例（Journal of Ethnopharmacology）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.18",
+      "venue": "Journal of Ethnopharmacology",
+      "doi": "10.1016/j.jep.2026.122818",
+      "orgs": [
+        "中国医学科学院药用植物研究所"
+      ],
+      "summary_zh": "Ruan YQ、Li JR、Bao SM、Zhong MQ 等（中国医学科学院药用植物研究所等）在 Journal of Ethnopharmacology 发表《Integrating Multimodal Analysis and Surface Plasmon Resonance for Precise Screening of Functional Constituents in Traditional Chinese formulas: A Case Study of Xin-Ke-Shu》（文章号122818，DOI 10.1016/j.jep.2026.122818），2026年12月18日在线发表。针对心可舒等标准化中药复方药效物质基础解析难题，研究将多模态分析与表面等离子体共振（SPR）亲和筛选结合，实现对复方功能活性成分的精准识别与验证。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "paper",
+        "multimodal",
+        "herbal",
+        "pharmacology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122818"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-leeh2026-acupoint-dysmenorrhea-xai",
+      "name": "Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.15",
+      "venue": "Complementary Therapies in Medicine",
+      "doi": "10.1016/j.ctim.2026.103520",
+      "orgs": [
+        "圆光大学韩医学院"
+      ],
+      "summary_zh": "Lee H、Park SH、Lee IS、Park SY 等（韩国圆光大学韩医学院）在 Complementary Therapies in Medicine 2026年第104卷发表《Beyond frequency: Disentangling acupoint usage and analgesic efficacy in primary dysmenorrhea using network science and explainable machine learning》（文章号103520，DOI 10.1016/j.ctim.2026.103520），2026年12月15日发表。研究突破以往仅按频次或中心性挖掘选穴规律的局限，结合复杂网络分析与可解释机器学习，量化原发性痛经针灸处方中腧穴配伍与镇痛临床结局之间的关联。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "paper",
+        "acupuncture",
+        "machine-learning",
+        "explainability"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ctim.2026.103520"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-lih2026-junchenzuoshi-network-pharma",
+      "name": "Li H 等 2026：基于君臣佐使启发的网络药理学框架解析胃肠癌术后多模式镇痛与逆向筛选中药成分（Journal of Pain Research）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.12",
+      "venue": "Journal of Pain Research",
+      "doi": "10.2147/jpr.s659305",
+      "orgs": [
+        "南京中医药大学附属医院"
+      ],
+      "summary_zh": "Li H、Wang G、Ge M、Jiang Z 等（南京中医药大学附属医院药学部）在 Journal of Pain Research 2026年第19卷发表《A Jun-Chen-Zuo-Shi-Inspired Network Pharmacology Framework for Interpreting Multimodal Analgesia and Reverse Screening TCM-Derived Ingredients After Gastrointestinal Cancer Surgery》（文章号659305，DOI 10.2147/jpr.s659305，PMCID PMC13863318），2026年12月12日发表，开放获取。研究将中医“君臣佐使”配伍理论引入网络药理学建模，用于解析胃肠肿瘤术后多模式镇痛机制并逆向筛选潜在中药活性成分。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "paper",
+        "network-pharmacology",
+        "herbal",
+        "formula"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/jpr.s659305",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863318/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-cuiy2026-tcm-injections-stroke-rwe-ml",
+      "name": "Cui Y 等 2026：辅助中药注射剂与缺血性卒中后90天再入院及死亡率关联——结合机器学习的真实世界研究（Frontiers in Pharmacology）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.11.26",
+      "venue": "Frontiers in Pharmacology",
+      "doi": "10.3389/fphar.2026.1825999",
+      "orgs": [
+        "山西中医药大学"
+      ],
+      "summary_zh": "Cui Y、Zhi P、Xue G、Yuan K 等（山西中医药大学等）在 Frontiers in Pharmacology 2026年第17卷发表《Association of adjunctive traditional Chinese medicine injections with 90-day readmission and mortality after ischemic stroke: a real-world evidence study incorporating machine learning》（文章号1825999，DOI 10.3389/fphar.2026.1825999，PMCID PMC13852703），2026年11月26日发表，开放获取。研究基于大规模真实世界临床数据并结合机器学习方法，评估辅助使用中药注射剂与缺血性脑卒中患者90天再入院及死亡风险之间的关联。EuropePMC 记录及 Frontiers 开放获取全文 PDF 可读取。此前目录未收录。",
+      "tags": [
+        "paper",
+        "machine-learning",
+        "real-world-evidence",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2026.1825999",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852703/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-yangn2026-tongue-diagnosis-cirrhosis-ml",
+      "name": "Yang N 等 2026：基于机器学习与神经网络的中医舌诊肝硬化风险预测探索性研究（Technology and Health Care）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.11.19",
+      "venue": "Technology and Health Care",
+      "doi": "10.1177/09287329261505389",
+      "orgs": [
+        "山东中医药大学"
+      ],
+      "summary_zh": "Yang N、Cheng W、Fa L、Yu J 等（山东中医药大学中医学院）在 Technology and Health Care 发表《Application of artificial intelligence in traditional Chinese medicine: An exploratory study of a tongue diagnosis model based on machine learning and neural networks for cirrhosis risk prediction》（DOI 10.1177/09287329261505389），2026年11月19日在线发表。研究结合机器学习与神经网络构建中医舌诊分析模型，探索基于舌象特征无创预测肝硬化风险的可行性。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "paper",
+        "tongue-diagnosis",
+        "machine-learning",
+        "ai"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/09287329261505389"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-gaoc2026-insomnia-tcm-syndromes-multiomics-ml",
+      "name": "Gao C 等 2026：转录组学、血清代谢组-脂质组整合与机器学习识别慢性失眠中医证候关键基因与分子特征（Biomedicines）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.11.02",
+      "venue": "Biomedicines",
+      "doi": "10.3390/biomedicines14112513",
+      "orgs": [
+        "中国中医科学院医学实验中心"
+      ],
+      "summary_zh": "Gao C、Jiao Y、Zhao X 等（中国中医科学院医学实验中心）在 Biomedicines 2026年第14卷第11期发表《Transcriptomic Analysis, Serum Metabolomic-Lipidomic Integration and Machine Learning Identify Key Genes and Distinct Molecular Signatures of TCM Syndromes in Chronic Insomnia》（文章号2513，DOI 10.3390/biomedicines14112513，PMCID PMC13800184），2026年11月2日发表，开放获取。研究整合转录组、血清代谢组与脂质组多组学数据并应用机器学习，识别慢性失眠不同中医证候的关键基因与客观分子标志物。EuropePMC 记录及 MDPI 开放获取全文 PDF 可读取。此前目录未收录。",
+      "tags": [
+        "paper",
+        "machine-learning",
+        "syndrome",
+        "multi-omics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/biomedicines14112513",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13800184/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "surv-huod2026-ai-ginseng-research",
+      "name": "Huo D 等 2026：人工智能在人参栽培、质量评价与药理研究中的应用综述（Phytomedicine）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.12.08",
+      "venue": "Phytomedicine",
+      "doi": "10.1016/j.phymed.2026.159012",
+      "orgs": [
+        "吉林农业大学中药材学院"
+      ],
+      "summary_zh": "Huo D、Liu J、Zhang L、Liu D 等（吉林农业大学中药材学院等）在 Phytomedicine 2026年第164卷发表综述《Artificial intelligence in ginseng research: applications in cultivation, quality assessment, and pharmacological investigation》（文章号159012，DOI 10.1016/j.phymed.2026.159012），2026年12月8日发表。综述系统梳理人工智能与机器学习技术在人参种植栽培管理、无损质量评价与产地溯源、以及活性成分药理机制解析中的最新进展与挑战。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "survey",
+        "ai",
+        "herbal",
+        "quality-control"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.phymed.2026.159012"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "surv-zouz2026-chm-radiation-intestinal-injury",
+      "name": "Zou Z 等 2026：中药防治放射性肠损伤的肠道菌群-代谢物-宿主轴机制综述（Phytotherapy Research）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.12.17",
+      "venue": "Phytotherapy Research",
+      "doi": "10.1002/ptr.70577",
+      "orgs": [
+        "绵阳市中心医院",
+        "电子科技大学医学院"
+      ],
+      "summary_zh": "Zou Z、Liu H、Yang Y、Shi Z 等（电子科技大学医学院附属绵阳市中心医院等）在 Phytotherapy Research 发表综述《Traditional Chinese Herbal Medicine for Radiation-Induced Intestinal Injury: The Gut Microbiota-Metabolite-Host Axis》（DOI 10.1002/ptr.70577），2026年12月17日在线发表。综述系统总结中药单味药、有效成分及复方通过调控肠道菌群-代谢物-宿主互作轴防治放疗所致急慢性放射性肠损伤的作用机制与转化前景。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "survey",
+        "herbal",
+        "pharmacology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/ptr.70577"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "surv-guany2026-chm-exosome-nanovesicles-gi",
+      "name": "Guan Y 等 2026：中药源外泌体样纳米囊泡用于胃肠道疾病治疗综述（Discover Nano）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.12.11",
+      "venue": "Discover Nano",
+      "doi": "10.1186/s11671-026-05145-w",
+      "orgs": [
+        "南京中医药大学金陵临床医学院"
+      ],
+      "summary_zh": "Guan Y、Li J、Wu M、Xiang D 等（南京中医药大学金陵临床医学院）在 Discover Nano 2026年第21卷发表综述《Chinese herbal medicine-derived exosome-like nanovesicles as emerging therapeutics for gastrointestinal diseases》（文章号693，DOI 10.1186/s11671-026-05145-w，PMCID PMC13862697），2026年12月11日发表，开放获取。综述梳理中药来源外泌体样纳米囊泡的提取表征、活性载荷及在炎症性肠病、胃肠道肿瘤等消化系统疾病中的治疗潜力与递送优势。EuropePMC 记录可读取。此前目录未收录。",
+      "tags": [
+        "survey",
+        "herbal",
+        "nanomedicine"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s11671-026-05145-w",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862697/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "surv-xul2026-tcm-carbon-dots-nanomedicines",
+      "name": "Xu L 等 2026：中药源碳点作为自生成纳米药物的形成、药理机制与治疗应用综述（Molecules）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Molecules",
+      "doi": "10.3390/molecules31234473",
+      "orgs": [
+        "西悉尼大学"
+      ],
+      "summary_zh": "Xu L、Li X、Ye J（西悉尼大学健康科学学院）在 Molecules 2026年第31卷第23期发表综述《Traditional Chinese Medicine-Derived Carbon Dots as Self-Generated Nanomedicines: Formation, Pharmacological Mechanisms, and Therapeutic Applications》（文章号4473，DOI 10.3390/molecules31234473，PMCID PMC13860711），2026年12月4日发表，开放获取。综述系统阐述中药材、炮制品及活性成分在热解等过程中自生成碳点（TCM-CDs）的形成机理、药理活性及生物医学治疗应用。EuropePMC 记录及 MDPI 开放获取全文 PDF 可读取。此前目录未收录。",
+      "tags": [
+        "survey",
+        "herbal",
+        "nanomedicine"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/molecules31234473",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860711/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "patent-wo2026124215a1",
+      "name": "一种基于大模型的中医辅助诊疗系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.06",
+      "venue": "WO2026124215A1",
+      "orgs": [
+        "清华大学",
+        "博奥生物"
+      ],
+      "summary_zh": "PCT 国际专利申请 PCT/CN2025/137760（公开号 WO2026124215A1），申请人在 Google Patents 上显示为清华大学（Tsinghua University）与博奥生物（CapitalBio Corp），发明人刘遥峰、侯佩云、张彩丽、程京。专利涉及一种基于大模型的中医辅助诊疗系统（IPC 分类 G06N3/02、G06N3/0455、G16H）。Google Patents 显示优先权日2024年12月10日、申请日2025年11月26日、2026年6月18日公开，状态 Pending。此前目录未收录。",
+      "tags": [
+        "patent",
+        "llm",
+        "diagnosis"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/WO2026124215A1/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "course-hbucm-acupuncture-preventive",
+      "name": "湖北中医药大学《针灸治未病》国家高等教育智慧教育平台与智慧树课程（王华、梁凤霞等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.21",
+      "orgs": [
+        "湖北中医药大学"
+      ],
+      "summary_zh": "湖北中医药大学《针灸治未病》公开课，在智慧树开出，由国家高等教育智慧教育平台收录，选课人数逾1万。开课教师包括王华、梁凤霞、杜艳军、周华、吴松、刘建民等。当前学期为2026/07/21至2027/01/20（27周），状态为开课中。课程从治未病思想形成入手，系统讲授针灸治未病理论体系、养生保健与亚健康调理技术以及临床常见病预防康复方案。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "acupuncture"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/690525425345b68214574e83"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "course-sxtcm-acupuncture-moxibustion-en",
+      "name": "陕西中医药大学《Acupuncture and Moxibustion》国家高等教育智慧教育平台与学堂在线课程（屈红艳、王瑞辉等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.24",
+      "orgs": [
+        "陕西中医药大学"
+      ],
+      "summary_zh": "陕西中医药大学英文公开课《Acupuncture and Moxibustion》，在学堂在线开出，由国家高等教育智慧教育平台收录。开课教师包括屈红艳、王瑞辉、李璐、赵丽娟。当前学期为2026/07/24至2027/01/14（25周），状态为开课中，面向中医学专业学生及国际学习者系统讲授针灸理论与临床应用。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "acupuncture",
+        "english"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/62444568781b7f817fed1b26"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "course-hljucm-tcm-basic-theory-ru",
+      "name": "黑龙江中医药大学《中医基础理论俄文版》国家高等教育智慧教育平台与学堂在线一流课程（胡丽玲、周妍妍等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.23",
+      "orgs": [
+        "黑龙江中医药大学"
+      ],
+      "summary_zh": "黑龙江中医药大学《中医基础理论俄文版（Основы традиционной китайской медицины）》国家级一流课程，在学堂在线开出，由国家高等教育智慧教育平台收录，选课人数5000+。开课教师包括胡丽玲、周妍妍、袁福、李全、徐雪娇等。当前学期为2026/07/23至2027/01/12（25周），状态为开课中，面向俄语区及国际学习者系统讲授中医基础理论。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "tcm-theory",
+        "international"
+      ],
+      "links": {
+        "课程": "https://higher.smartedu.cn/course/687eba3816c43a09c0e593e9"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "course-fjzyy-meridian-wellness",
+      "name": "福建中医药大学《经络养生与文化》中国大学MOOC课程（郑美凤等）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "福建中医药大学"
+      ],
+      "summary_zh": "福建中医药大学《经络养生与文化》中国大学MOOC公开课，由郑美凤教授团队主讲。课程设置17个知识单元，以经络为主线，讲授经络医学基本架构、时空信息与医易关系，并结合艾灸、耳穴等实践方法阐释中医经络养生理念。本次打开了 icourse163.org 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "acupuncture",
+        "meridian"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/FJZYY-1205915820"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "course-fjzyy-diagnostics",
+      "name": "福建中医药大学《中医诊断学》中国大学MOOC课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "福建中医药大学"
+      ],
+      "summary_zh": "福建中医药大学《中医诊断学》中国大学MOOC本科专业主干课程，系统讲授望、闻、问、切四诊诊法，八纲辨证、病性辨证、脏腑辨证等辨证方法，以及诊断综合运用和中医病历书写。本次打开了 icourse163.org 课程页。未下载视频。此前目录未收录。",
+      "tags": [
+        "course",
+        "diagnostics"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/FJZYY-1206696807"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "expert-natcm-grassroots-tcm-tech-manual-2026",
+      "name": "国家中医药管理局综合司关于印发《基层中医适宜技术手册》的通知（国中医药综医政发〔2026〕4号）",
+      "type": "expert",
+      "section": "临床规范",
+      "year": 2026,
+      "date": "2026.10.15",
+      "orgs": [
+        "国家中医药管理局综合司"
+      ],
+      "summary_zh": "国家中医药管理局综合司印发《基层中医适宜技术手册》（国中医药综医政发〔2026〕4号，落款2026年9月21日，官网2026年10月15日发布），旨在推进医疗卫生强基工程中医药行动实施，提升基层常见病、多发病中医诊疗水平与服务能力；通知附《基层中医适宜技术手册(2026版)》官方全文 PDF（260页）。国家中医药管理局官网通知页及附件 PDF 均可打开。此前目录未收录。",
+      "tags": [
+        "clinical-guideline",
+        "grassroots",
+        "manual"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/yizhengsi/gongzuodongtai/2026-10-15/38892.html",
+        "PDF": "http://www.natcm.gov.cn/d/file/p/2026/11-12/df9a50a3df5d82ffb4c4560100fc63d7.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "expert-iso-21300-2026-cmm",
+      "name": "ISO 21300:2026《中医药－中药材规范指南》（Traditional Chinese medicine — Guidelines and specification for Chinese materia medica）",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.11",
+      "orgs": [
+        "国际标准化组织（ISO/TC 249）"
+      ],
+      "summary_zh": "国际标准 ISO 21300:2026（第2版，Stage 60.60，2026年11月发布）由 ISO/TC 249 归口，规定中药材规范的通用指南，适用于将中药材划分为不同类别并制定相应质量规范。ISO 官网标准详情页（standard/91414）可打开。此前目录未收录。",
+      "tags": [
+        "standard",
+        "iso",
+        "herbal"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/91414.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "expert-natcm-nmpa-88-classical-formulas-draft-2026",
+      "name": "国家中医药局综合司、国家药监局综合司关于公开征求《古代经典名方关键信息表（“茵陈蒿汤”等88首方剂）（征求意见稿）》意见的通知",
+      "type": "expert",
+      "section": "经典名方与制剂",
+      "year": 2026,
+      "date": "2026.10.20",
+      "orgs": [
+        "国家中医药管理局综合司",
+        "国家药品监督管理局综合司"
+      ],
+      "summary_zh": "国家中医药局综合司与国家药监局综合司于2026年10月20日联合发布通知，公开征求《古代经典名方关键信息表（“茵陈蒿汤”等88首方剂）（征求意见稿）》及编制说明意见，以推进古代经典名方中药复方制剂简化注册审批。通知附4份官方 PDF，涵盖“茵陈蒿汤”等59首汉族经典名方（70页）、“三味蔷薇散”等10首藏医药方剂、“苦参七味汤”等10首蒙医药方剂及“依提尔非里夏塔热”等9首维医药方剂。国家中医药管理局官网通知页及附件 PDF 均可打开。此前目录未收录。",
+      "tags": [
+        "classical-formula",
+        "policy",
+        "registration"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/kejisi/gongzuodongtai/2026-10-20/38981.html",
+        "PDF": "http://www.natcm.gov.cn/d/file/p/2026/10-20/59ba50ffa907f4c39f9feacfc4d90813.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "expert-hunan-shicheng-exam-2026",
+      "name": "湖南省中医药管理局关于开展2026年度全省传统医学师承和确有专长人员医师资格考核考试工作的通知",
+      "type": "expert",
+      "section": "传承与人才",
+      "year": 2026,
+      "date": "2026.07.14",
+      "orgs": [
+        "湖南省中医药管理局"
+      ],
+      "summary_zh": "湖南省中医药管理局于2026年7月14日发布通知（索引号430S00/2026-038548），依据原卫生部令第52号组织开展2026年度全省传统医学师承和确有专长人员医师资格考核考试工作，明确师承人员（连续跟师学习满3年、公证师承合同）、指导老师资质（15年以上临床或副主任医师以上）及确有专长人员（临床实践满5年）的报考条件与申报材料要求。湖南省中医药管理局官网通知页可打开。此前目录未收录。",
+      "tags": [
+        "inheritance",
+        "talent",
+        "apprenticeship",
+        "licensure"
+      ],
+      "links": {
+        "湖南省中医药管理局": "https://tcm.hunan.gov.cn/xxgk/tzgg/202607/t20260714_34026467.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
+    },
+    {
+      "id": "expert-gbt-46946-2025-tibetan-disease-en-2026",
+      "name": "《藏医疾病分类与代码》（GB/T 46946-2025）国家标准外文版正式发布",
+      "type": "expert",
+      "section": "民族医药与国际化",
+      "year": 2026,
+      "date": "2026.10.18",
+      "orgs": [
+        "青海省卫生健康委员会",
+        "国家中医药管理局"
+      ],
+      "summary_zh": "2026年10月18日，在2026世界传统医药大会传统医药标准论坛上，由青海省牵头编译的《藏医疾病分类与代码》（GB/T 46946-2025）国家标准外文版正式在京发布。作为我国首个民族医药领域国家标准外文版，该标准依托百部藏医经典古籍，系统规范3036条藏医疾病术语的英文命名与释义，并精准对标世界卫生组织 ICD-11 国际编码体系。青海日报2026年10月23日权威报道页可打开。此前目录未收录。",
+      "tags": [
+        "ethnic-medicine",
+        "tibetan-medicine",
+        "standard",
+        "international"
+      ],
+      "links": {
+        "青海日报": "https://epaper.tibet3.com/qhrb/html/202610/23/content_289029.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-20"
     }
   ]
 }
