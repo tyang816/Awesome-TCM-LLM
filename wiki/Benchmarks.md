@@ -4,6 +4,7 @@
 
 ## 评测集
 
+- **CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）** — 哈尔滨工业大学（深圳）陈清财团队与中山大学附属第八医院于2026年12月发布的中文医疗大模型系统评测基准，包含19个子数据集（含中医与中文临床任务、121种罕见病诊疗数据），分显性知识挖掘、隐性知识应用与医学伦理评测三大递进任务族，CC BY 4.0开源。 [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** — TCM-EviSelect 是面向中医问答证据选择的公开标注数据集。Zenodo 记录页（v1）写明由 Zhang, Peihua（Hebei Finance University，联系人）、Li, Xiangmeng（Affiliated Hospital of Hebei University）与 Hao, Bin（College of traditio… [[Zenodo](https://zenodo.org/records/24035358)] [[概念DOI](https://doi.org/10.5281/zenodo.24035357)] [[版本DOI](https://doi.org/10.5281/zenodo.24035358)]
 - **TCM-RobustSDT** — 中医临床推理LLM鲁棒性基准数据集（Figshare） [[数据集](https://doi.org/10.6084/m9.figshare.33054974)]
 - **大模型辨证论治评测基准** — Scientific Data发布的辨证论治基准，用来评估大模型的中医临床应用能力 [[论文](https://doi.org/10.1038/s41597-026-07587-4)]

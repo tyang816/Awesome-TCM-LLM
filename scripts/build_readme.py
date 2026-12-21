@@ -240,12 +240,20 @@ def emit_courses_by_org(items: list[dict], lang: str) -> list[str]:
     return lines
 
 
+WIKI_NEWS = "wiki/News.md"
+WIKI_SURVEYS = "wiki/Surveys.md"
+WIKI_PATENTS = "wiki/Patents.md"
+WIKI_PAPERS = "wiki/Papers.md"
+WIKI_DATASETS = "wiki/Datasets.md"
+WIKI_COURSES = "wiki/Courses.md"
+
+
 def build_course_section(courses: list[dict], lang: str) -> list[str]:
     title = "## 学习资料" if lang == "zh" else "## Learning Materials"
     intro = (
-        "本栏收公开课、系列讲座等可核验的一手链接，不下载视频。优先高校、医院、学会或体系完整的课程。"
+        f"本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 {len(courses)} 门，写在 [Wiki · 学习资料]({WIKI_COURSES})，按平台与高校分组；也可在 [项目页]({PORTAL_ZH}) 检索。"
         if lang == "zh"
-        else "Open courses, lecture series, and other first-hand, verifiable learning links; videos are not downloaded. University, hospital, society, and other systematically organized courses are preferred."
+        else f"Open courses and lecture series with verifiable first-hand links (no videos downloaded). Full list of {len(courses)} courses is on [Wiki · Learning Materials]({WIKI_COURSES}) and searchable on the [project page]({PORTAL_ZH})."
     )
     lines = [title, "", intro, ""]
     if not courses:
@@ -266,27 +274,16 @@ def build_course_section(courses: list[dict], lang: str) -> list[str]:
             known.append(zh)
     known.append("其他平台")
 
-    for zh in known:
+    parts = []
+    for zh in known + [k for k in by_platform if k not in known]:
         items = by_platform.get(zh) or []
         if not items:
             continue
         heading = zh if lang == "zh" else platform_en.get(zh, zh)
-        summary = (
-            f"{heading}（{len(items)}）"
-            if lang == "zh"
-            else f"{heading} ({len(items)})"
-        )
-        lines += fold(summary, emit_courses_by_org(items, lang))
-    for zh, items in by_platform.items():
-        if zh in known or not items:
-            continue
-        heading = zh if lang == "zh" else platform_en.get(zh, zh)
-        summary = (
-            f"{heading}（{len(items)}）"
-            if lang == "zh"
-            else f"{heading} ({len(items)})"
-        )
-        lines += fold(summary, emit_courses_by_org(items, lang))
+        parts.append(f"{heading}（{len(items)}）" if lang == "zh" else f"{heading} ({len(items)})")
+    if parts:
+        sep = " · "
+        lines += [f"- **平台分布**：{sep.join(parts)}" if lang == "zh" else f"- **By platform**: {sep.join(parts)}", ""]
     return lines
 
 
@@ -1395,110 +1392,109 @@ def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | No
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
+PAPER_SPECS = [
+    ("agent", "Agent", "Agents", "问诊流程、多智能体"),
+    ("multimodal", "多模态 / 四诊", "Multimodal", "舌、面、脉"),
+    ("rag_kg", "RAG / 知识图谱", "RAG / knowledge graphs", "检索和医案、方剂图谱"),
+    ("prescription", "处方 / 组方", "Prescription", "荐药、组方、药对"),
+    ("extract", "抽取 / 编码器", "Extraction / PLM", "NER、关系抽取、BERT 类编码器"),
+    ("eval", "评测论文", "Evaluation", "基准和考试；要下载评测集走「数据集」"),
+    ("tool", "平台 / 工具", "Platforms / tools", "编目、门户、可运行工具"),
+    ("method", "其他方法", "Other methods", "对齐、提示、专科任务"),
+    ("history", "更早的工作", "Before LLMs", "专家系统、舌脉、本体、早期编码器"),
+]
+
+
 def build_news_section(news: list[dict], lang: str) -> list[str]:
     title = "## 新闻" if lang == "zh" else "## News"
-    teaser = bold_teaser(news, 3)
-    summary = (
-        f"{len(news)} 条，最近有：{teaser}"
+    intro = (
+        f"完整列表共 {len(news)} 条，写在 [Wiki · 新闻]({WIKI_NEWS})，按时间倒序收着；这里列最近 5 条。"
         if lang == "zh"
-        else f"{len(news)} items; recent: {teaser}"
+        else f"Full list of {len(news)} items is on [Wiki · News]({WIKI_NEWS}); latest 5 below."
     )
-    return [title, ""] + fold(summary, emit_list(news, lang, format_news_line))
+    lines = [title, "", intro, ""]
+    lines += [format_news_line(e, lang) for e in news[:5]]
+    lines.append("")
+    return lines
 
 
 def build_survey_section(surveys: list[dict], lang: str) -> list[str]:
     title = "## 综述" if lang == "zh" else "## Surveys"
-    summary = (
-        f"{len(surveys)} 篇，按年收着"
+    intro = (
+        f"完整列表共 {len(surveys)} 篇，写在 [Wiki · 综述]({WIKI_SURVEYS})，按年份收着；这里列最近 5 篇。"
         if lang == "zh"
-        else f"{len(surveys)} surveys, grouped by year"
+        else f"Full list of {len(surveys)} surveys is on [Wiki · Surveys]({WIKI_SURVEYS}); latest 5 below."
     )
-    return [title, ""] + fold(summary, emit_list(surveys, lang, format_resource_line))
+    lines = [title, "", intro, ""]
+    lines += [format_resource_line(e, lang) for e in surveys[:5]]
+    lines.append("")
+    return lines
 
 
 def build_patent_section(patents: list[dict], lang: str) -> list[str]:
     title = "## 专利" if lang == "zh" else "## Patents"
     intro = (
-        "收中医大模型、知识图谱、RAG、智能问诊与处方推荐等系统专利，不限中国；不收中药组方、制剂专利全集。"
+        f"收中医大模型、知识图谱、RAG、智能问诊与处方推荐等系统专利，不限中国；完整列表共 {len(patents)} 件，写在 [Wiki · 专利]({WIKI_PATENTS})；这里列最近 5 件。"
         if lang == "zh"
-        else "TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide—not a dump of herbal-formula patents."
+        else f"TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide. Full list of {len(patents)} patents is on [Wiki · Patents]({WIKI_PATENTS}); latest 5 below."
     )
-    summary = (
-        f"{len(patents)} 件，按公开年收着"
-        if lang == "zh"
-        else f"{len(patents)} patents, grouped by publication year"
-    )
-    return [title, "", intro, ""] + fold(summary, emit_list(patents, lang, format_resource_line))
+    lines = [title, "", intro, ""]
+    lines += [format_resource_line(e, lang) for e in patents[:5]]
+    lines.append("")
+    return lines
 
 
 def build_paper_section(buckets: dict[str, list[dict]], lang: str) -> list[str]:
-    specs = [
-        ("agent", "Agent", "Agents", "问诊流程、多智能体"),
-        ("multimodal", "多模态 / 四诊", "Multimodal", "舌、面、脉"),
-        ("rag_kg", "RAG / 知识图谱", "RAG / knowledge graphs", "检索和医案、方剂图谱"),
-        ("prescription", "处方 / 组方", "Prescription", "荐药、组方、药对"),
-        ("extract", "抽取 / 编码器", "Extraction / PLM", "NER、关系抽取、BERT 类编码器"),
-        ("eval", "评测论文", "Evaluation", "基准和考试；要下载评测集走下面「数据集」"),
-        ("tool", "平台 / 工具", "Platforms / tools", "编目、门户、可运行工具"),
-        ("method", "其他方法", "Other methods", "对齐、提示、专科任务"),
-        ("history", "更早的工作", "Before LLMs", "专家系统、舌脉、本体、早期编码器"),
-    ]
     title = "## 论文" if lang == "zh" else "## Papers"
+    total = sum(len(buckets.get(k) or []) for k, *_ in PAPER_SPECS)
     intro = (
-        "这里只收方法、评测和系统论文。发布了领域大模型的条目在「开源模型」，不在这里重复。"
+        f"收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 {total} 篇，写在 [Wiki · 论文]({WIKI_PAPERS})，也可在 [项目页]({PORTAL_ZH}) 按标签筛选。"
         if lang == "zh"
-        else "Methods, evaluations, and systems only. Named domain LLMs live under Open models."
+        else f"Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of {total} papers is on [Wiki · Papers]({WIKI_PAPERS}) and searchable on the [project page]({PORTAL_ZH})."
     )
     lines = [title, "", intro, ""]
-    for key, zh, en, hint in specs:
+    for key, zh, en, hint in PAPER_SPECS:
         items = buckets.get(key) or []
         if not items:
             continue
         heading = zh if lang == "zh" else en
-        summary = (
-            f"{heading}（{len(items)}）：{hint}"
+        lines.append(
+            f"- **{heading}**（{len(items)}）：{hint}"
             if lang == "zh"
-            else f"{heading} ({len(items)}): {hint}"
+            else f"- **{heading}** ({len(items)})"
         )
-        body = (
-            emit_decades(items, lang, format_resource_line)
-            if key == "history"
-            else emit_list(items, lang, format_resource_line)
-        )
-        lines += fold(summary, body)
+    lines.append("")
     return lines
 
 
 def build_dataset_section(datasets: list[dict], lang: str) -> list[str]:
     title = "## 数据集" if lang == "zh" else "## Datasets"
-    intro = (
-        "按用途点开。官网挂了的标「官网已挂」，门户在但核心功能不通的标「服务异常」，都仍收论文/镜像；想对一下评测集，看 [Datasets](wiki/Datasets.md) 和 [Benchmarks](wiki/Benchmarks.md)。"
-        if lang == "zh"
-        else "Grouped by use. Official sites that are down are marked “site down”; portals that are up but broken are marked “site issue”. Both stay listed with the paper or a mirror. For a longer note on benches, see [Datasets](wiki/Datasets.md) and [Benchmarks](wiki/Benchmarks.md)."
-    )
-    lines = [title, "", intro, ""]
     by_section: dict[str, list[dict]] = defaultdict(list)
     for entry in datasets:
         section = entry.get("section") or "其他"
         if section == HF_SECTION:
             continue
         by_section[section].append(entry)
-
+    total = sum(len(v) for v in by_section.values())
+    intro = (
+        f"完整列表共 {total} 个，写在 [Wiki · 数据集]({WIKI_DATASETS}) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页]({PORTAL_ZH}) 检索。"
+        if lang == "zh"
+        else f"Full list of {total} datasets is on [Wiki · Datasets]({WIKI_DATASETS}) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page]({PORTAL_ZH})."
+    )
+    lines = [title, "", intro, ""]
     seen = set()
-    for section in DATASET_SECTION_ORDER_ZH:
+    parts = []
+    for section in DATASET_SECTION_ORDER_ZH + [s for s in by_section if s not in DATASET_SECTION_ORDER_ZH]:
+        if section in seen:
+            continue
         entries = by_section.get(section) or []
         if not entries:
             continue
         seen.add(section)
         heading = section if lang == "zh" else SECTION_EN.get(section, section)
-        summary = f"{heading}（{len(entries)}）" if lang == "zh" else f"{heading} ({len(entries)})"
-        lines += fold(summary, [format_dataset_line(e, lang) for e in entries])
-    for section, entries in by_section.items():
-        if section in seen:
-            continue
-        heading = section if lang == "zh" else SECTION_EN.get(section, section)
-        summary = f"{heading}（{len(entries)}）" if lang == "zh" else f"{heading} ({len(entries)})"
-        lines += fold(summary, [format_dataset_line(e, lang) for e in entries])
+        parts.append(f"{heading}（{len(entries)}）" if lang == "zh" else f"{heading} ({len(entries)})")
+    if parts:
+        lines += [f"- **分类统计**：{' · '.join(parts)}" if lang == "zh" else f"- **By category**: {' · '.join(parts)}", ""]
     return lines
 
 
@@ -1734,6 +1730,97 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
     return "\n".join(lines)
 
 
+def build_wiki_news(buckets: dict[str, list[dict]]) -> str:
+    news = buckets.get("news") or []
+    lines = [
+        "# 新闻",
+        "",
+        f"共 {len(news)} 条，按时间倒序排列。",
+        "",
+    ]
+    lines += emit_list(news, "zh", format_news_line)
+    lines += ["", "返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
+    return "\n".join(lines)
+
+
+def build_wiki_surveys(buckets: dict[str, list[dict]]) -> str:
+    surveys = buckets.get("survey") or []
+    lines = [
+        "# 综述",
+        "",
+        f"共 {len(surveys)} 篇，按年份排列。",
+        "",
+    ]
+    lines += emit_list(surveys, "zh", format_resource_line)
+    lines += ["", "返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
+    return "\n".join(lines)
+
+
+def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
+    patents = buckets.get("patent") or []
+    lines = [
+        "# 专利",
+        "",
+        f"共 {len(patents)} 件，按公开年份排列。",
+        "",
+    ]
+    lines += emit_list(patents, "zh", format_resource_line)
+    lines += ["", "返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
+    return "\n".join(lines)
+
+
+def build_wiki_papers(buckets: dict[str, list[dict]]) -> str:
+    total = sum(len(buckets.get(k) or []) for k, *_ in PAPER_SPECS)
+    lines = [
+        "# 论文",
+        "",
+        f"共 {total} 篇，按研究方向与年份排列（领域大模型见 [[Models]]）。",
+        "",
+    ]
+    for key, zh, _en, hint in PAPER_SPECS:
+        items = buckets.get(key) or []
+        if not items:
+            continue
+        lines += [f"## {zh}（{len(items)}）", "", hint, ""]
+        if key == "history":
+            lines += emit_decades(items, "zh", format_resource_line)
+        else:
+            lines += emit_list(items, "zh", format_resource_line)
+        lines.append("")
+    lines += ["返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
+    return "\n".join(lines)
+
+
+def build_wiki_courses(buckets: dict[str, list[dict]]) -> str:
+    courses = buckets.get("course") or []
+    lines = [
+        "# 学习资料",
+        "",
+        f"共 {len(courses)} 门公开课与教学资料（仅收一手公开页面，不下载视频）。",
+        "",
+    ]
+    by_platform: dict[str, list[dict]] = defaultdict(list)
+    for entry in courses:
+        zh, _en = course_platform(entry)
+        by_platform[zh].append(entry)
+    known = []
+    seen = set()
+    for _host, zh, _en in COURSE_PLATFORM_RULES:
+        if zh not in seen:
+            seen.add(zh)
+            known.append(zh)
+    known.append("其他平台")
+    for zh in known + [k for k in by_platform if k not in known]:
+        items = by_platform.get(zh) or []
+        if not items:
+            continue
+        lines += [f"## {zh}（{len(items)}）", ""]
+        lines += emit_courses_by_org(items, "zh")
+        lines.append("")
+    lines += ["返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
+    return "\n".join(lines)
+
+
 def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> None:
     WIKI_DIR.mkdir(exist_ok=True)
     mapping = {
@@ -1742,6 +1829,11 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "Benchmarks.md": build_wiki_benchmarks(buckets),
         "People.md": build_wiki_people(buckets),
         "Expert.md": build_wiki_expert(buckets, all_items),
+        "News.md": build_wiki_news(buckets),
+        "Surveys.md": build_wiki_surveys(buckets),
+        "Patents.md": build_wiki_patents(buckets),
+        "Papers.md": build_wiki_papers(buckets),
+        "Courses.md": build_wiki_courses(buckets),
     }
     for name, text in mapping.items():
         (WIKI_DIR / name).write_text(text, encoding="utf-8")

@@ -43795,6 +43795,581 @@
       ],
       "section": "科研与项目",
       "summary_zh": "国家中医药管理局于2024年5月27日印发修订后的《中医药科技成果登记管理办法》，规范中医药科研成果登记范围、审核流程、信息共享与转化应用。"
+    },
+    {
+      "id": "bench-cmed-eval-2026",
+      "name": "CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）",
+      "type": "dataset",
+      "section": "评测基准",
+      "year": 2026,
+      "date": "2026.12.10",
+      "venue": "arXiv:2612.16947",
+      "orgs": [
+        "哈尔滨工业大学（深圳）",
+        "中山大学附属第八医院"
+      ],
+      "summary_zh": "哈尔滨工业大学（深圳）陈清财团队与中山大学附属第八医院于2026年12月发布的中文医疗大模型系统评测基准，包含19个子数据集（含中医与中文临床任务、121种罕见病诊疗数据），分显性知识挖掘、隐性知识应用与医学伦理评测三大递进任务族，CC BY 4.0开源。",
+      "tags": [
+        "benchmark",
+        "eval",
+        "llm",
+        "chinese-medical"
+      ],
+      "links": {
+        "论文": "https://arxiv.org/abs/2612.16947",
+        "PDF": "https://arxiv.org/pdf/2612.16947.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "paper-du-2026-bmjopen-hf-tcm-kap",
+      "name": "Du L 等 2026：心力衰竭患者疾病自我管理与中医药辅助治疗知信行（KAP）中国横断面研究（BMJ Open）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.16",
+      "venue": "BMJ Open",
+      "orgs": [
+        "BMJ Open"
+      ],
+      "summary_zh": "Du L、Ren Y、Shang H、Wang S 等发表于 BMJ Open 的中国横断面临床研究（PMC13879404），系统评估心力衰竭患者在疾病自我管理及中医药作为辅助治疗融合应用中的知识、态度与实践（KAP）现状及影响因素。",
+      "tags": [
+        "paper",
+        "clinical",
+        "tcm"
+      ],
+      "links": {
+        "论文": "https://doi.org/10.1136/bmjopen-2025-114428",
+        "PMC": "https://europepmc.org/article/PMC/PMC13879404"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "paper-tan-2026-chinmed-feixin-hph",
+      "name": "Tan J 等 2026：肺心汤通过 p53/HIF-1α 通路抑制肺动脉平滑肌细胞糖酵解缓解低氧性肺动脉高压（Chinese Medicine）",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12.14",
+      "venue": "Chinese Medicine",
+      "orgs": [
+        "Chinese Medicine"
+      ],
+      "summary_zh": "Tan J、Cao X、Dai A 等发表于 Chinese Medicine 的开放获取研究论文（PMC13866317），揭示中药复方肺心汤（Feixin decoction）通过调控 p53/HIF-1α 信号通路抑制肺动脉平滑肌细胞糖酵解、改善肺血管重构及缓解低氧性肺动脉高压的作用机制。",
+      "tags": [
+        "paper",
+        "formula",
+        "pharmacology"
+      ],
+      "links": {
+        "论文": "https://doi.org/10.1186/s13020-026-01530-w",
+        "PMC": "https://europepmc.org/article/PMC/PMC13866317"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "survey-yang-2026-copd-tcm-gut-lung",
+      "name": "Yang M 等 2026：中医药与慢性阻塞性肺疾病肠-肺轴机制、证据图谱与转化路径综述（Int J Chron Obstruct Pulmon Dis）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.12.11",
+      "venue": "International Journal of Chronic Obstructive Pulmonary Disease",
+      "orgs": [
+        "International Journal of Chronic Obstructive Pulmonary Disease"
+      ],
+      "summary_zh": "Yang M、Wu F、Hu J 发表于 Int J Chron Obstruct Pulmon Dis 的开放获取综述（PMC13872289），系统梳理中医药干预慢性阻塞性肺疾病（COPD）肠-肺轴的菌群与免疫调控机制、临床证据图谱及临床转化路线图。",
+      "tags": [
+        "survey",
+        "clinical",
+        "microbiota"
+      ],
+      "links": {
+        "论文": "https://doi.org/10.2147/copd.s647122",
+        "PMC": "https://europepmc.org/article/PMC/PMC13872289"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "survey-fu-2026-fphar-tcm-wound-healing",
+      "name": "Fu Q 等 2026：中医药促进创面愈合的活性代谢物、分子机制与外用制剂转化综述（Frontiers in Pharmacology）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Frontiers in Pharmacology",
+      "orgs": [
+        "Frontiers in Pharmacology"
+      ],
+      "summary_zh": "Fu Q、Zhou H、Che H 等发表于 Frontiers in Pharmacology 的开放获取综述（PMC13874776），系统总结中药活性成分在慢性难愈合创面（如糖尿病足溃疡）炎症、增殖与重塑阶段的作用机制及外用制剂转化进展。",
+      "tags": [
+        "survey",
+        "pharmacology",
+        "tcm"
+      ],
+      "links": {
+        "论文": "https://doi.org/10.3389/fphar.2026.1964502",
+        "PMC": "https://europepmc.org/article/PMC/PMC13874776"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "survey-fan-2026-cpr-tdna-tcm",
+      "name": "Fan J 等 2026：四面体DNA纳米结构作为中药抗炎治疗双功能递送平台综述（Cell Proliferation）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.11.29",
+      "venue": "Cell Proliferation",
+      "orgs": [
+        "Cell Proliferation"
+      ],
+      "summary_zh": "Fan J、Fang C、Zuo T 等发表于 Cell Proliferation 的开放获取综述（PMC13816461），探讨四面体DNA纳米结构（TDNs）如何突破中药活性成分水溶性差和生物利用度低等瓶颈，构建兼具载体与协同抗炎效应的中药双功能递送平台。",
+      "tags": [
+        "survey",
+        "pharmacology",
+        "nanomedicine"
+      ],
+      "links": {
+        "论文": "https://doi.org/10.1111/cpr.70307",
+        "PMC": "https://europepmc.org/article/PMC/PMC13816461"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "survey-wang-2026-chinmed-tcm-notch-ibd",
+      "name": "Wang Y 等 2026：中医药调控炎症性肠病 Notch 信号通路的恢复性抑制与情境精细调节综述（Chinese Medicine）",
+      "type": "survey",
+      "year": 2026,
+      "date": "2026.11.18",
+      "venue": "Chinese Medicine",
+      "orgs": [
+        "Chinese Medicine"
+      ],
+      "summary_zh": "Wang Y、Zhou J、Liu Y 等发表于 Chinese Medicine 的开放获取综述（PMC13783980），系统阐释中医药在溃疡性结肠炎等炎症性肠病中对 Notch 信号通路的双向精细调控机制与肠道黏膜屏障修复作用。",
+      "tags": [
+        "survey",
+        "pharmacology",
+        "tcm"
+      ],
+      "links": {
+        "论文": "https://doi.org/10.1186/s13020-026-01503-z",
+        "PMC": "https://europepmc.org/article/PMC/PMC13783980"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "patent-cn123299704a",
+      "name": "基于超图与多视图融合的中药推荐方法及系统",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.12.15",
+      "venue": "CN123299704A",
+      "orgs": [
+        "北京大学",
+        "北京博雅全健智算科技有限公司"
+      ],
+      "summary_zh": "申请人为北京大学、北京博雅全健智算科技有限公司，发明人刘宏志、郭晓爽、栗琳、丁亮、吴中海（2026年10月10日申请，2026年12月15日公开）。基于症状共现超图、中药共现超图及症状-中药二部图结合中药属性嵌入进行多视图融合，生成潜在证候表征并输出中药推荐结果，缓解处方高阶信息丢失和低频中药表示稀疏问题。",
+      "tags": [
+        "patent",
+        "prescription",
+        "kg"
+      ],
+      "links": {
+        "公开": "https://patents.google.com/patent/CN123299704A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "news-202612-lancang-mekong-tm",
+      "name": "2026澜湄地区传统医药合作大会在柬埔寨金边举行",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.21",
+      "orgs": [
+        "新华社"
+      ],
+      "summary_zh": "新华社2026年12月21日金边报道，2026澜湄地区传统医药合作大会在柬埔寨金边举行，柬埔寨卫生部大臣及澜湄六国传统医药专家齐聚一堂，深化区域传统医药交流合作与临床实践互鉴。",
+      "tags": [
+        "international",
+        "policy"
+      ],
+      "links": {
+        "链接": "https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "news-202612-namibia-tcm-30y",
+      "name": "中国援助纳米比亚医疗队派遣30周年：以中医针灸为纽带架起中纳友谊长桥",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.20",
+      "orgs": [
+        "新华社"
+      ],
+      "summary_zh": "新华社2026年12月20日报道，自1996年首批中国援纳米比亚医疗队协助卡图图拉医院建立中医针灸科室以来，30年间累计派出17批医疗队，以中医针灸诊疗服务当地患者、促进中纳传统医学交流。",
+      "tags": [
+        "international",
+        "acupuncture"
+      ],
+      "links": {
+        "链接": "https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "news-202612-natcm-42k-tcm-halls",
+      "name": "国家中医药管理局答复十四届全国人大四次会议第0129号建议：全国已建成4.2万个基层中医馆、覆盖率超97%",
+      "type": "news",
+      "year": 2026,
+      "date": "2026.12.15",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "summary_zh": "国家中医药管理局2026年12月15日公开答复十四届全国人大四次会议第0129号建议，披露截至目前全国乡镇卫生院和社区卫生服务中心已设置中医馆4.2万个，覆盖率达97%以上，并持续推进中医馆服务能力提升与中医阁建设。",
+      "tags": [
+        "policy",
+        "grassroots"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39353.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "course-hactcm-shanghanlun-zhengji",
+      "name": "河南中医药大学《伤寒论症机辨治》中国大学MOOC课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "河南中医药大学"
+      ],
+      "summary_zh": "河南中医药大学在中国大学MOOC开设的《伤寒论症机辨治》公开课程，围绕《伤寒论》六经辨证、症机分析与经方临床应用展开系统讲授。已核验 icourse163.org 一手课程页，未下载视频。",
+      "tags": [
+        "course",
+        "classics",
+        "shanghanlun"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/HACTCM-1003366030"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "course-xmu-jinkuiyaolue",
+      "name": "厦门大学《金匮要略》中国大学MOOC课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "厦门大学"
+      ],
+      "summary_zh": "厦门大学在中国大学MOOC开设的《金匮要略》公开课程，系统讲解张仲景杂病辨证论治理论体系与经典方药临床运用。已核验 icourse163.org 一手课程页，未下载视频。",
+      "tags": [
+        "course",
+        "classics",
+        "jinkui"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/SDU-1205884801"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "course-sdyydx-shanghanlun",
+      "name": "山东医药大学《伤寒论》中国大学MOOC课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "山东医药大学"
+      ],
+      "summary_zh": "山东医药大学在中国大学MOOC开设的《伤寒论》公开课程，系统讲授太阳、阳明、少阳、太阴、少阴、厥阴六经辨证论治核心条文与方证要点。已核验 icourse163.org 一手课程页，未下载视频。",
+      "tags": [
+        "course",
+        "classics",
+        "shanghanlun"
+      ],
+      "links": {
+        "课程": "https://www.icourse163.org/course/BZYXY-1473656163"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "course-cdutcm-tcm-internal-medicine",
+      "name": "成都中医药大学《中医内科学》学堂在线课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "成都中医药大学"
+      ],
+      "summary_zh": "成都中医药大学在学堂在线开设的《中医内科学》四川省精品在线开放课程，以“十二五”国家规划教材《中医内科学》为蓝本系统讲授中医内科常见病证的病因病机、辨证论治与临证要点。已核验 xuetangx.com 一手课程页，未下载视频。",
+      "tags": [
+        "course",
+        "internal-medicine"
+      ],
+      "links": {
+        "课程": "https://www.xuetangx.com/course/CDUTCM10051001447/29592765"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "course-gzucm-tcm-principles-methods",
+      "name": "广州中医药大学《中医的理与法》学堂在线课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "广州中医药大学"
+      ],
+      "summary_zh": "广州中医药大学在学堂在线开设的《中医的理与法》公开课程，通过《黄帝内经》阐释中医之理、通过《中医诊断学》阐释中医之法，面向本科专业与中医爱好者系统建立中医理法思维。已核验 xuetangx.com 一手课程页，未下载视频。",
+      "tags": [
+        "course",
+        "tcm-theory",
+        "diagnostics"
+      ],
+      "links": {
+        "课程": "https://www.xuetangx.com/course/GZUCM10051001302/29592983"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "course-njucm-neijing-wuyunliuqi",
+      "name": "南京中医药大学《〈内经〉五运六气气化理论与临床应用》学堂在线课程",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.12",
+      "orgs": [
+        "南京中医药大学"
+      ],
+      "summary_zh": "南京中医药大学在学堂在线开设的经典临床创新课程，贯通中医四大经典与各家学说，系统讲授五运六气气化理论、司天方、六经气化方、温病疫病理论及气化体质临床应用。已核验 xuetangx.com 一手课程页，未下载视频。",
+      "tags": [
+        "course",
+        "classics",
+        "neijing"
+      ],
+      "links": {
+        "课程": "https://www.xuetangx.com/course/njucmP1005008453/16911180"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "person-weng-weiliang",
+      "name": "翁维良",
+      "type": "person",
+      "section": "医院",
+      "orgs": [
+        "中国中医科学院西苑医院"
+      ],
+      "summary_zh": "第四届国医大师，中国中医科学院西苑医院首席研究员、博士生导师。师承郭士魁、赵锡武、岳美中，深耕中医心血管重症与疑难病诊疗60余年，提出“治心必通瘀”学术思想并总结“活血化瘀十二法”。",
+      "tags": [
+        "supervisor",
+        "clinical-master",
+        "cardiology"
+      ],
+      "links": {
+        "主页": "https://www.cacms.ac.cn/news_dynamic/detail/1728.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "year": 2022
+    },
+    {
+      "id": "person-liu-jiaxiang",
+      "name": "刘嘉湘",
+      "type": "person",
+      "section": "医院",
+      "orgs": [
+        "上海中医药大学附属龙华医院"
+      ],
+      "summary_zh": "第三届国医大师，上海中医药大学附属龙华医院终身教授、主任医师、博士生导师，我国中医肿瘤学科创始人。1972年率先系统提出中医“扶正治癌”学术体系，深耕肺癌、胃癌、肝癌等恶性肿瘤中西医结合临床与科研50余年。",
+      "tags": [
+        "supervisor",
+        "clinical-master",
+        "oncology"
+      ],
+      "links": {
+        "主页": "https://syls.shutcm.edu.cn/2017/1205/c928a150193/page.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "year": 2023
+    },
+    {
+      "id": "expert-natcm-5-industry-standards-draft-2026",
+      "name": "国家中医药管理局关于征求《中医内科病证诊断与疗效评价规范 第5部分：喘病（征求意见稿）》等5项中医药行业标准意见的通知",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.12.14",
+      "venue": "国家中医药管理局 政策法规与监督司",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "summary_zh": "国家中医药管理局政策法规与监督司2026年12月14日发布公开征求意见通知，涵盖喘病、痫病、不孕症、颈椎病、腰椎间盘突出症5项修订中医药行业标准征求意见稿及编制说明（征求意见截止2027年1月13日）。",
+      "tags": [
+        "standard",
+        "policy"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-14/39349.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "expert-cacm-group-standard-2026",
+      "name": "中华中医药学会关于中华中医药学会团体标准申报工作安排的通知（中会标准发〔2026〕240号）",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.08.24",
+      "venue": "中华中医药学会",
+      "orgs": [
+        "中华中医药学会"
+      ],
+      "summary_zh": "中华中医药学会2026年8月24日印发团体标准申报工作安排通知（中会标准发〔2026〕240号），围绕《中医药振兴发展“十五五”规划》与《中医药标准化行动计划（2024—2026年）》，明确以临床、教学、科研、产业需求为导向并强化真实数据支撑的团体标准立项要求。",
+      "tags": [
+        "standard",
+        "group-standard"
+      ],
+      "links": {
+        "中华中医药学会": "https://www.cacm.org.cn/2026/08/24/40877/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "expert-nhsa-decoction-coding-2026",
+      "name": "国家医疗保障局办公室关于修订《医保药品中药饮片编码规则和方法》的通知（医保办函〔2025〕138号）",
+      "type": "expert",
+      "section": "医保与药品目录",
+      "year": 2026,
+      "date": "2026.01.10",
+      "venue": "国家医疗保障局",
+      "orgs": [
+        "国家医疗保障局"
+      ],
+      "summary_zh": "国家医疗保障局2026年1月10日公开发布《关于修订〈医保药品中药饮片编码规则和方法〉的通知》（医保办函〔2025〕138号），升级中药饮片医保编码体系，实现道地药材产地与生产企业等信息一码标识。",
+      "tags": [
+        "insurance",
+        "standard",
+        "decoction-pieces"
+      ],
+      "links": {
+        "国家医疗保障局": "https://www.nhsa.gov.cn/art/2026/1/10/art_109_19311.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "expert-nhsa-decoction-traceability-2025",
+      "name": "国家医疗保障局《中药饮片追溯码编码规则（征求意见稿）》公开征求意见",
+      "type": "expert",
+      "section": "药材与产业",
+      "year": 2025,
+      "date": "2025.12.23",
+      "venue": "国家医疗保障局",
+      "orgs": [
+        "国家医疗保障局"
+      ],
+      "summary_zh": "国家医疗保障局2025年12月23日就《中药饮片追溯码编码规则（征求意见稿）》公开征求意见，推动中药饮片纳入全国统一药品追溯体系，实现生产流通使用全流程“一物一码、全程可溯”。",
+      "tags": [
+        "traceability",
+        "herb-industry",
+        "standard"
+      ],
+      "links": {
+        "国家医疗保障局": "https://www.nhsa.gov.cn/art/2025/12/23/art_113_19117.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "expert-zhonghua-yizang-tibetan-2026",
+      "name": "《中华医藏·藏医药卷》出版发行（收录藏医药古籍94种）",
+      "type": "expert",
+      "section": "古籍与医案",
+      "year": 2026,
+      "date": "2026.04.27",
+      "venue": "中国古籍保护网 / 国家古籍保护中心",
+      "orgs": [
+        "国家图书馆（国家古籍保护中心）",
+        "中国中医科学院中医药信息研究所",
+        "西藏自治区藏医院"
+      ],
+      "summary_zh": "国家重大基础文化工程《中华医藏》标志性成果《中华医藏·藏医药卷》于2026年4月在京发布，由西藏自治区藏医院、西南民族大学、青海省藏医药研究院联合编撰，系统影印整理收录历代藏医药经典古籍94种。",
+      "tags": [
+        "classics",
+        "tibetan-medicine",
+        "ancient-books"
+      ],
+      "links": {
+        "中国古籍保护网": "https://www.nlc.cn/pcab/xctg/bd/20260427_2652640.shtml"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "expert-zhenjiu-gudian-juzhen-2025",
+      "name": "大型中医古籍整理项目《针灸古典聚珍》（全42册）出版",
+      "type": "expert",
+      "section": "古籍与医案",
+      "year": 2025,
+      "date": "2025.01.13",
+      "venue": "中国科学技术出版社 / 新华网",
+      "orgs": [
+        "中国科学技术出版社",
+        "中国中医科学院"
+      ],
+      "summary_zh": "历时三十年编纂的国家出版基金与古籍整理出版项目《针灸古典聚珍》（王雪苔主编，黄龙祥、王宗欣副主编，全42册）由中国科学技术出版社出版，采用古籍图版影印与点校排印对照并附眉批，系统梳理中国针灸古籍文献与学术史脉络。",
+      "tags": [
+        "classics",
+        "acupuncture",
+        "ancient-books"
+      ],
+      "links": {
+        "新华网": "http://www.news.cn/health/20250113/3a738716e51c474f97d7d8127c612c29/c.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "expert-natcm-ethnic-medicine-reply-2026",
+      "name": "国家中医药管理局关于十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号）：促进中医药及少数民族医药规范发展",
+      "type": "expert",
+      "section": "民族医药与国际化",
+      "year": 2026,
+      "date": "2026.12.15",
+      "venue": "国家中医药管理局",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "summary_zh": "国家中医药管理局2026年12月15日公开发布对十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号），系统介绍少数民族医药特色品种与优势病种科研专项资助、传承创新中心建设以及院内制剂备案与调剂使用等规范发展举措。",
+      "tags": [
+        "ethnic-medicine",
+        "policy"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39355.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21"
     }
   ]
 }

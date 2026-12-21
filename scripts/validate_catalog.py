@@ -27,6 +27,11 @@ GENERATED_FILES = (
     ROOT / "wiki" / "Benchmarks.md",
     ROOT / "wiki" / "People.md",
     ROOT / "wiki" / "Expert.md",
+    ROOT / "wiki" / "News.md",
+    ROOT / "wiki" / "Surveys.md",
+    ROOT / "wiki" / "Patents.md",
+    ROOT / "wiki" / "Papers.md",
+    ROOT / "wiki" / "Courses.md",
 )
 
 ALLOWED_SECTIONS = {
@@ -73,6 +78,11 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Benchmarks.md": build_readme.build_wiki_benchmarks(buckets),
         ROOT / "wiki" / "People.md": build_readme.build_wiki_people(buckets),
         ROOT / "wiki" / "Expert.md": build_readme.build_wiki_expert(buckets, catalog.get("items") or []),
+        ROOT / "wiki" / "News.md": build_readme.build_wiki_news(buckets),
+        ROOT / "wiki" / "Surveys.md": build_readme.build_wiki_surveys(buckets),
+        ROOT / "wiki" / "Patents.md": build_readme.build_wiki_patents(buckets),
+        ROOT / "wiki" / "Papers.md": build_readme.build_wiki_papers(buckets),
+        ROOT / "wiki" / "Courses.md": build_readme.build_wiki_courses(buckets),
     }
     for path in GENERATED_FILES:
         if not path.exists():
