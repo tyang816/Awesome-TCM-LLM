@@ -1,10 +1,10 @@
 # 专家资料
 
-共 65 条（其中 type: expert 56 条；另将已在新闻栏收录的相关正式文件按类交叉列出，不重复建档）。按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业排列。由 scripts/build_readme.py 生成，勿手改。README 专家资料栏只保留概述和数量。
+共 86 条（其中 type: expert 77 条；另将已在新闻栏收录的相关正式文件按类交叉列出，不重复建档）。按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业排列。由 scripts/build_readme.py 生成，勿手改。README 专家资料栏只保留概述和数量。
 
 ## 临床规范
 
-14 条。
+17 条。
 
 - **国家中医药管理局综合司关于印发《国家中医优势专科（护理学）能力评估指标》的通知** (2026) — 国家中医药管理局综合司印发《国家中医优势专科（护理学）能力评估指标》，官网标注发布时间2026-12-16 15:25，通知落款日期2026年12月1日，主送各省、自治区、直辖市中医药主管部门，新疆生产建设兵团卫生健康委，中国中医科学院和北京中医药大学。 [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-12-16/39395.html)]
 - **贵州省中医药管理局、省卫生健康委印发《贵州省流行性感冒中医药防治参考方案（2026年修订版）》** (2026)（原在新闻栏） — 贵州省中医药管理局、省卫生健康委联合印发《贵州省流行性感冒中医药防治参考方案（2026年修订版）》。省中医药局官网通知页载明成文日期为2026年12月2日，上网时间为2026-12-03，主送各市州卫生健康局（中医药主管部门）、贵安新区社会事业管理局和省有关医疗机构，供临床一线中医师参考。 [[通知全文](https://atcm.guizhou.gov.cn/xwzx/tzgg/202612/t20261203_91171185.html)] [[国家中医药局微信](https://mp.weixin.qq.com/s/ThtmP6HEmgpZfWY0aNGksg)]
@@ -19,11 +19,14 @@
 - **《艾滋病中医诊疗方案（2026版）》** (2026) — 国家中医药局综合司、国家卫生健康委办公厅印发《艾滋病中医诊疗方案（2026版）》（国中医药综医政发〔2026〕3号，成文2026年8月6日，官网发布2026年9月7日），通知要求各省结合实际参照执行，以进一步发挥中医药特色优势、提高艾滋病诊疗临床疗效。国家中医药管理局官网政策文件页可打开通知全文，并附方案 PDF。此前目录未收录。 [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-09-07/38700.html)] [[方案PDF](http://www.natcm.gov.cn/d/file/p/2026/09-07/20b589c490c826d64dd5a24bd1ce1dbe.pdf)]
 - **国家卫生健康委办公厅、国家中医药局综合司印发《尼帕病毒病诊疗方案（2026年版）》（国卫办医急函〔2026〕132号）** (2026) — 国家卫生健康委办公厅、国家中医药局综合司联合印发《关于印发尼帕病毒病诊疗方案（2026年版）的通知》（国卫办医急函〔2026〕132号），国家中医药管理局医政司官网2026年4月23日公布，提供规范化诊疗方案及全文 PDF 附件。官网页面可打开。此前目录未收录。 [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-23/37985.html)] [[PDF](http://www.natcm.gov.cn/d/file/p/2026/04-23/4c5904effeab63e9c71925476f7ebfb7.pdf)]
 - **国家卫生健康委办公厅、国家中医药局综合司印发《流行性感冒诊疗方案（2025年版）》** (2025) — 国家卫生健康委办公厅、国家中医药局综合司于2025年1月20日印发、1月22日在国家中医药管理局官网公布《流行性感冒诊疗方案（2025年版）》，指导各级各类医疗机构规范化、同质化开展流行性感冒中西医结合与中医辨证救治工作。官网页面可打开并附方案全文 PDF 链接。此前目录未收录。 [[国家中医药管理局](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2025-01-22/35759.html)] [[PDF](http://www.natcm.gov.cn/d/file/p/2025/01-22/3a82a918cf087f5b44fe87ac6ef750d1.pdf)]
+- **国家中医药管理局关于加快推进中医优势专科建设的意见** (2024) — 国家中医药管理局于2024年12月11日发布指导意见，部署国家与区域中医优势专科布局、临床诊疗方案优化、循证能力提升与专科人才培养。 [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2024-12-11/35436.html)]
+- **关于印发综合医院中医药工作指南（2024版）的通知** (2024) — 国家中医药管理局等部门于2024年9月19日印发《综合医院中医药工作指南（2024版）》，规范综合医院中医临床科室建设、中西医协同诊疗机制与中药房管理，附官方全文 PDF。 [[国家中医药管理局](http://www.natcm.gov.cn/zxyjhyssmzyys/zhengcewenjian/2024-09-19/34895.html)] [[PDF](http://www.natcm.gov.cn/d/file/p/2024/09-19/9e532f35cba27320f98b5b762afa6636.pdf)]
+- **关于加快推进县级中医医院高质量发展的意见** (2024) — 国家中医药管理局等部门于2024年9月12日发布意见，提出加强县级中医医院专科建设、基层中医适宜技术推广、信息化水平提升与人才队伍建设的具体举措。 [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2024-09-12/34860.html)]
 - **95个中医优势病种中医临床路径和中医诊疗方案（2018年版）** (2018) — 国家中医药管理局持续推进临床路径管理，委托中华中医药学会组织专家制订风温肺热病（重症肺炎）等95个中医优势病种的中医临床路径和中医诊疗方案（2018年版）。国家中医药管理局官网官方微信栏目2019年1月24日发布专题介绍并列出病种清单。版本记为2018年版。 [[国家中医药管理局](http://www.natcm.gov.cn/hudongjiaoliu/guanfangweixin/2019-01-25/8909.html)]
 
 ## 标准
 
-10 条。
+11 条。
 
 - **国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第4部分：痛风》等9项中医药行业标准（ZY/T 1.4—2026 等）** (2026) — 国家中医药管理局政策法规与监督司于2026年12月18日发布通告，正式发布并施行9项中医药行业标准：ZY/T 1.4—2026（内科·痛风）、ZY/T 2.1—2026（外科·肠痈）、ZY/T 4.2—2026（儿科·小儿感冒）、ZY/T 4.3—2026（儿科·小儿水肿）、ZY/T 6.1—2026（耳鼻喉科·暴聋）、ZY/T 7。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-18/39413.html)]
 - **团体标准《现代针刺麻醉技术规范》（T/CAAM 0080-2026）** (2026) — 上海中医药大学官网科技新闻（发布时间2026.11.08）报道，11月4日中国针灸学会正式印发通知，由附属岳阳中西医结合医院牵头起草的团体标准《现代针刺麻醉技术规范》（T/CAAM 0080-2026）获批发布，将于2027年1月31日正式施行。报道称该标准系统规范术前评估、术中精准干预、术后快速康复等核心诊疗环节，明确统一的临床操作技术标准。 [[上海中医药大学](https://www.shutcm.edu.cn/2026/1108/c6665a177338/page.htm)] [[中国中医药网报道](https://www.cntcm.com.cn/content/202611/13/c506669.html)]
@@ -34,13 +37,15 @@
 - **中医药标准体系表（2025年版）** (2025) — 国家中医药管理局综合司印发《中医药标准体系表（2025年版）》（国中医药综法监函〔2025〕269号，成文2025年11月26日），用于指导中医药国家标准、行业标准制修订，按基础、技术、管理、工作四类标准子体系定位紧缺度与优先级。 [[四川省中医药管理局](https://sctcm.sc.gov.cn/sctcm/gjxwj/2025/12/2/af789446ecb24138a5147ce233c0799e.shtml)] [[中国中医药科技发展中心](https://cstdccm.cn/?m=home&c=View&a=index&aid=267)]
 - **《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准** (2025) — 国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准（通告成文2025年11月11日，官网发布2025年11月26日），包括 ZY/T 1.1—2025 中医内科病证诊断与疗效评价规范 第1部分：哮病、ZY/T 1.2—2025 第2部分：中风、ZY/T 1.3—2025 第3部分：眩晕、ZY/T 3。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-26/37324.html)]
 - **《中医药国家（行业）标准管理办法》** (2025) — 国家中医药管理局印发《中医药国家（行业）标准管理办法》（国中医药法监发〔2025〕8号，成文2025年10月25日，官网发布2025年11月5日），系对《中医药标准管理办法》的修订，适用于中医药国家标准、行业标准的制定、实施和监督，规范立项、起草、审查、批准发布、复审等环节。国家中医药管理局官网政策文件页可打开通知及办法全文。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-05/37194.html)]
+- **国家中医药管理局关于印发《中医医院信息与数字化建设规范（2024版）》的通知** (2024) — 国家中医药管理局于2024年12月13日印发《中医医院信息与数字化建设规范（2024版）》，明确中医医院电子病历、数据标准、智慧医疗与人工智能辅助应用建设要求。 [[国家中医药管理局](http://www.natcm.gov.cn/guicaisi/zhengcewenjian/2024-12-13/35452.html)]
 - **《中医药标准化行动计划（2024—2026年）》** (2024) — 国家中医药管理局印发《中医药标准化行动计划（2024—2026年）》（国中医药法监函〔2024〕116号，成文2024年6月17日，官网发布2024年7月31日），部署中医药标准化工作的总体要求与重点任务。国家中医药管理局官网政策文件页可打开通知及计划全文。此前目录已收《中医药标准体系表（2025年版）》，未收本行动计划。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2024-07-30/34574.html)]
 
 ## 药典与质量规范
 
-4 条。
+5 条。
 
 - **辽宁省药品监督管理局发布实施《辽宁省海洋中药饮片炮制规范》（首批25个品种）** (2026) — 辽宁省人民政府网2026年12月11日刊发辽宁日报报道：12月10日，由辽宁省药监局主办、大连医科大学和大连大学承办的辽宁省海洋中药饮片炮制规范发布会在大连召开，正式发布实施辽宁省海洋中药饮片炮制规范，海参等首批25个品种规范从即日起实施。报道称该规范是全国首部省级海洋中药饮片炮制规范，填补了辽宁海洋中药饮片标准空白。 [[辽宁省人民政府网](https://www.ln.gov.cn/web/ywdt/tjdt/2026121113133989624/index.shtml)] [[中国食品药品网](https://www.cnpharm.com/c/2026-12-11/1112430.shtml)]
+- **国家中医药局 国家卫生健康委关于印发《医院中药饮片管理规范（2026版）》的通知** (2026) — 国家中医药局与国家卫生健康委于2026年4月16日联合印发《医院中药饮片管理规范（2026版）》，对医疗机构中药饮片采购、验收、储存、调剂与煎煮质量管理作出系统规范。 [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-16/37948.html)]
 - **国家药监局关于实施2025年版《中华人民共和国药典》有关事宜的公告（2025年第32号）** (2025) — 国家药监局公告（2025年第32号，成文2025年3月25日）明确2025年版《中国药典》自2025年10月1日起实施，并就凡例、品种正文、通用技术要求与指导原则的执行要求作出安排。中国政府网可打开全文。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202503/content_7015673.htm)]
 - **国家药监局 国家卫生健康委关于颁布2025年版《中华人民共和国药典》的公告（2025年第29号）** (2025) — 国家药监局、国家卫生健康委发布公告（2025年第29号，成文2025年3月20日），颁布2025年版《中华人民共和国药典》。中国政府网国务院部门文件库可打开该公告页面。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202503/content_7015682.htm)]
 - **中药标准管理专门规定（国家药监局2024年第93号公告）** (2024) — 国家药监局2024年第93号公告发布《中药标准管理专门规定》，自2025年1月1日起施行，对中药标准制定、修订与实施管理作出专门安排。中国政府网国务院公报刊有公告及规定全文。 [[中国政府网国务院公报](https://www.gov.cn/gongbao/2024/issue_11566/202409/content_6973169.html)]
@@ -86,7 +91,7 @@
 
 ## 科研与项目
 
-10 条。
+25 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
 - **国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南征求意见** (2026) — 国家中医药管理局主责的国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南（征求意见稿）于2026年12月初在国家科技管理信息系统公共服务平台公开征求意见，相关高校科研通知页面（中国科学技术大学2026-12-01）可核验公开公示渠道与征求意见要求。此前目录未收录。 [[中国科学技术大学通知](http://jcyx.ustc.edu.cn/2026/1202/c27507a761486/page.htm)]
@@ -95,9 +100,24 @@
 - **中华中医药学会中药炮制分会2026年学术年会征文通知** (2026) — 中华中医药学会发布《关于中华中医药学会中药炮制分会2026年学术年会的征文通知》（中会学术发〔2026〕237号，发布日期2026年8月21日）。会议拟定2026年11月13日—15日在昆明召开，征文涵盖特色炮制技术、民族炮制、人工智能在炮制装备中的应用、饮片产业创新等，仅收摘要。学会官网可打开通知全文。 [[中华中医药学会](https://www.cacm.org.cn/2026/08/21/40803/)]
 - **2026年度国家自然科学基金项目指南** (2026) — 国家自然科学基金委员会发布《2026年度国家自然科学基金项目指南》专题页（项目指南栏目标注日期2026-01-19），含改革举措、申请规定、各科学部资助领域、面上/青年/地区/重点等项目类型说明及申请代码。基金委官网可打开该指南导航页。 [[国家自然科学基金委员会](https://www.nsfc.gov.cn/p1/2931/3971/3972/qy2026.html)] [[项目指南栏目](https://www.nsfc.gov.cn/p1/3381/2824/zntg.html)]
 - **《医疗卫生机构开展研究者发起的中医药临床研究管理办法》** (2025) — 国家中医药管理局印发《医疗卫生机构开展研究者发起的中医药临床研究管理办法》（国中医药科技函〔2025〕261号，成文2025年11月17日，官网发布2025年11月24日），旨在规范医疗卫生机构开展的研究者发起的中医药临床研究，完善中医药临床研究管理体系，提高研究质量。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-11-24/37303.html)] [[办法附件](http://www.natcm.gov.cn/d/file/p/2025/12-10/3f0ef0c66b3472c0c665351cdd488b2e.docx)]
+- **Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured in Summer"（NCT06777472）** (2025) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06777472，登记/启动时间 2025.07），研究主题为“Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06777472)]
 - **《国家中医药管理局关于进一步加强中医药科研诚信建设的通知》** (2025) — 国家中医药管理局印发《关于进一步加强中医药科研诚信建设的通知》（国中医药科技函〔2025〕46号，官网发布2025年4月15日），依据《关于进一步加强科研诚信建设的若干意见》和《医学科研诚信和相关行为规范》，提出建立国家中医药管理局统筹、省级中医药主管部门负责、各类中医药科研单位共同参与的科研诚信共治机制，明确单位主体责任。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-04-15/36129.html)]
 - **《国家中医药管理局重点实验室管理办法》** (2025) — 国家中医药管理局印发《国家中医药管理局重点实验室管理办法》（国中医药科技函〔2024〕249号，成文2024年11月22日，官网发布2025年2月13日），为落实《中医药振兴发展重大工程实施方案》、加强中医药科技创新体系建设而制定。国家中医药管理局官网可打开通知，办法全文以附件 docx 提供。此前目录未收录。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-02-13/35839.html)]
 - **国家重点研发计划“中医药现代化”重点专项2025年度项目建议征集通知** (2025) — 国家中医药管理局科技司印发公开征集国家重点研发计划“中医药现代化”重点专项2025年度项目建议的通知（国中医药科技中医便函〔2025〕15号，成文2025年2月10日，官网2025-02-13发布）。项目建议围绕中医原创理论诠释与创新、经典与经验传承、防治疾病临床价值提升、产业关键技术攻关四大任务。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/gongzuodongtai/2025-02-13/35832.html)]
+- **Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women and the Analysis of Microstructural White Matter Alterations: a Non-inferiority Single-blind Randomized Controlled Trial（NCT06967909）** (2025) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06967909，登记/启动时间 2025.01.01），研究主题为“Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women a… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06967909)]
+- **国家中医药管理局关于印发《中医药科技成果登记管理办法（修订）》的通知** (2024) — 国家中医药管理局于2024年5月27日印发修订后的《中医药科技成果登记管理办法》，规范中医药科研成果登记范围、审核流程、信息共享与转化应用。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2024-05-27/34152.html)]
+- **Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled Trial（NCT05799586）** (2023) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05799586，登记/启动时间 2023.08.01），研究主题为“Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled T… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT05799586)]
+- **Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advanced Colorectal Cancer Who Failed to Receive Multi-line Treatment（NCT05897749）** (2023) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05897749，登记/启动时间 2023.06.16），研究主题为“Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advan… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT05897749)]
+- **The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis（NCT06173882）** (2022) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06173882，登记/启动时间 2022.08.01），研究主题为“The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06173882)]
+- **The Construction of Precision Medicine in Chinese Medicine（NCT04434924）** (2020) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT04434924，登记/启动时间 2020.06.24），研究主题为“The Construction of Precision Medicine in Chinese Medicine”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04434924)]
+- **The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial（NCT03091634）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03091634，登记/启动时间 2017.05.06），研究主题为“The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a M… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03091634)]
+- **Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial（NCT03169504）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03169504，登记/启动时间 2017.05），研究主题为“Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Contro… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03169504)]
+- **Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study（NCT02996604）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02996604，登记/启动时间 2017.01），研究主题为“Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02996604)]
+- **Acupuncture for Diabetic Gastroparalysis: a Randomized Controlled Trial（NCT02594397）** (2015) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02594397，登记/启动时间 2015.12），研究主题为“Acupuncture for Diabetic Gastroparalysis: a Randomized Controlled Trial”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02594397)]
+- **Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke（NCT01806233）** (2013) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT01806233，登记/启动时间 2013.03），研究主题为“Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT01806233)]
+- **Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement（NCT02087462）** (2012) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02087462，登记/启动时间 2012.01），研究主题为“Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02087462)]
+- **Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicine Treatment and Application（NCT01486186）** (2011) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT01486186，登记/启动时间 2011.12），研究主题为“Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicin… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT01486186)]
+- **Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life in Patients With Advanced Cancer（NCT00964314）** (2009) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT00964314，登记/启动时间 2009.02），研究主题为“Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT00964314)]
 
 ## 民族医药与国际化
 
@@ -111,8 +131,9 @@
 
 ## 药材与产业
 
-3 条。
+4 条。
 
 - **云南省人民政府印发《云南省“十五五”中药材产业发展规划》** (2026) — 云南省人民政府于2026年9月27日印发、9月29日在省政府门户网站公开《云南省“十五五”中药材产业发展规划》。规划提出依托云南156种道地药材（全国第一）与“云药”产业集群优势，贯彻落实《中药工业高质量发展实施方案（2026—2030年）》与《中医药振兴发展“十五五”规划》，推进中药材良种培育、标准化种植与全产业链高质量发展。 [[云南省人民政府](https://www.yn.gov.cn/zzms/zxwj/202609/t20260930_4341213.html)]
+- **国务院办公厅关于提升中药质量促进中医药产业高质量发展的意见** (2025) — 国务院办公厅于2025年3月20日印发文件，围绕中药材规范化种植、中药全产业链质量标准升级、科技创新与现代中医药产业高质量发展提出顶层部署。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-03-20/36037.html)]
 - **中药炮制技术传承基地建设管理办法及建设标准** (2024) — 国家中医药管理局印发《国家中医药管理局中药炮制技术传承基地建设管理办法》及《国家中医药管理局中药炮制技术传承基地建设标准》（国中医药科技函〔2024〕152号，官网发布2024年9月14日），进一步加强中药炮制技术传承基地建设。国家中医药管理局官网可打开通知，两份附件以 docx 提供。此前目录未收录。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2024-09-14/34884.html)]
 - **全国道地药材生产基地建设规划（2018—2025年）** (2018) — 三部门印发《全国道地药材生产基地建设规划（2018—2025年）》（农农发〔2018〕4号，成文2018年12月18日），推进道地药材基地建设与中药产业高质量发展。中国政府网可打开通知及规划全文。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5443381.htm)]

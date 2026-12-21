@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "items": [
     {
       "id": "news-202609-27",
@@ -40849,6 +40849,2952 @@
       },
       "status": "published",
       "verified_at": "2026-12-20"
+    },
+    {
+      "id": "paper-traditional-chinese-medicine-2008-e0652043",
+      "name": "Traditional Chinese medicine",
+      "type": "resource",
+      "year": 2008,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s0140-6736(08)61354-9",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18930523/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2008.10.18",
+      "doi": "10.1016/s0140-6736(08)61354-9",
+      "venue": "The Lancet",
+      "orgs": [
+        "Chinese University of Hong Kong",
+        "China Academy of Chinese Medical Sciences",
+        "Wellcome Trust Centre for the History of Medicine",
+        "University College London"
+      ],
+      "summary_zh": "Jin-Ling Tang、Baoyan Liu、Kan-Wen Ma 等于 2008.10.18 发表在 The Lancet 的中医药研究论文，围绕“Traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777",
+      "name": "The New Face of Traditional Chinese Medicine",
+      "type": "resource",
+      "year": 2003,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1126/science.299.5604.188",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/12522228/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2003.01.09",
+      "doi": "10.1126/science.299.5604.188",
+      "venue": "Science",
+      "summary_zh": "Dennis Normile 等于 2003.01.09 发表在 Science 的中医药研究论文，围绕“The New Face of Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-ayurveda-and-traditional-chinese-medicine-a-comp-2005-f41f4381",
+      "name": "Ayurveda and Traditional Chinese Medicine: A Comparative Overview",
+      "type": "survey",
+      "year": 2005,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/ecam/neh140",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/16322803/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297513/",
+        "PDF": "https://downloads.hindawi.com/journals/ecam/2005/629537.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2005.01.01",
+      "doi": "10.1093/ecam/neh140",
+      "venue": "Evidence-based Complementary and Alternative Medicine",
+      "orgs": [
+        "Savitribai Phule Pune University",
+        "National Botanical Research Institute"
+      ],
+      "summary_zh": "Bhushan Patwardhan、Dnyaneshwar Warude、Palpu Pushpangadan、Narendra Bhatt 等于 2005.01.01 发表在 Evidence-based Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“Ayurveda and Traditional Chinese Medicine: A Comparative Overview”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
+      "name": "Progress in traditional Chinese medicine",
+      "type": "survey",
+      "year": 1995,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s0165-6147(00)89019-7",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/7652926/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "1995.06.01",
+      "doi": "10.1016/s0165-6147(00)89019-7",
+      "venue": "Trends in Pharmacological Sciences",
+      "orgs": [
+        "Liverpool John Moores University"
+      ],
+      "summary_zh": "Kelvin Chan 等于 1995.06.01 发表在 Trends in Pharmacological Sciences 的中医药综述论文，围绕“Progress in traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
+      "name": "The quest for modernisation of traditional Chinese medicine",
+      "type": "survey",
+      "year": 2013,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/1472-6882-13-132",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23763836/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3689083/",
+        "PDF": "https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2013.06.13",
+      "doi": "10.1186/1472-6882-13-132",
+      "venue": "BMC Complementary and Alternative Medicine",
+      "orgs": [
+        "King's College London",
+        "University of Graz",
+        "University of Cambridge",
+        "Hong Kong Baptist University",
+        "Université libre de Bruxelles"
+      ],
+      "summary_zh": "Qihe Xu、Rudolf Bauer、Bruce M. Hendry、Tai‐Ping Fan、Zhongzhen Zhao、Pierre Duez等 等于 2013.06.13 发表在 BMC Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“The quest for modernisation of traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-in-covid-19-2021-f067988c",
+      "name": "Traditional Chinese medicine in COVID-19",
+      "type": "survey",
+      "year": 2021,
+      "tags": [
+        "survey",
+        "covid-19"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.apsb.2021.09.008",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34567957/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8450055/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2021.09.19",
+      "doi": "10.1016/j.apsb.2021.09.008",
+      "venue": "Acta Pharmaceutica Sinica B",
+      "orgs": [
+        "Tianjin University of Traditional Chinese Medicine",
+        "China Academy of Chinese Medical Sciences",
+        "Institute of Chinese Materia Medica",
+        "First Teaching Hospital of Tianjin University of Traditional Chinese Medicine",
+        "University of Oxford"
+      ],
+      "summary_zh": "Ming Lyu、Guanwei Fan、Guangxu Xiao、Taiyi Wang、Dong Wu Xu、Jie Gao等 等于 2021.09.19 发表在 Acta Pharmaceutica Sinica B 的中医药综述论文，围绕“Traditional Chinese medicine in COVID-19”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-traditional-chinese-medicine-for-dementia-2021-981307d1",
+      "name": "Traditional Chinese medicine for dementia",
+      "type": "resource",
+      "year": 2021,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/alz.12258",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33682261/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2021.03.07",
+      "doi": "10.1002/alz.12258",
+      "venue": "Alzheimer's & Dementia",
+      "orgs": [
+        "Dalian Medical University",
+        "First Affiliated Hospital of Dalian Medical University",
+        "Shenzhen Second People's Hospital",
+        "University of Electronic Science and Technology of China",
+        "Sichuan Academy of Medical Sciences & Sichuan Provincial People's Hospital"
+      ],
+      "summary_zh": "Song Li、Zhengzhi Wu、Weidong Le 等于 2021.03.07 发表在 Alzheimer's & Dementia 的中医药研究论文，围绕“Traditional Chinese medicine for dementia”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-the-development-of-traditional-chinese-medicine-2021-22073e17",
+      "name": "The development of traditional Chinese medicine",
+      "type": "resource",
+      "year": 2021,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jtcms.2021.11.002",
+        "PDF": "https://www.sciencedirect.com/science/article/pii/S2095754821000909/pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2021.11.01",
+      "doi": "10.1016/j.jtcms.2021.11.002",
+      "venue": "Journal of Traditional Chinese Medical Sciences",
+      "orgs": [
+        "Beijing University of Chinese Medicine"
+      ],
+      "summary_zh": "Danning Ma、Shanshan Wang、Yu Shi、Shenglou Ni、Minke Tang、Anlong Xu 等于 2021.11.01 发表在 Journal of Traditional Chinese Medical Sciences 的中医药研究论文（开放获取），围绕“The development of traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73",
+      "name": "Traditional Chinese medicine in the Chinese health care system",
+      "type": "resource",
+      "year": 2008,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.healthpol.2008.09.003",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18947898/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7114631/",
+        "PDF": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7114631/pdf/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2008.10.28",
+      "doi": "10.1016/j.healthpol.2008.09.003",
+      "venue": "Health Policy",
+      "orgs": [
+        "New York Institute of Technology"
+      ],
+      "summary_zh": "Judy Xu、Yang Yue 等于 2008.10.28 发表在 Health Policy 的中医药研究论文（开放获取），围绕“Traditional Chinese medicine in the Chinese health care system”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-artemisinin-a-miracle-of-traditional-chinese-med-2015-1e264fdd",
+      "name": "Artemisinin, a miracle of traditional Chinese medicine",
+      "type": "survey",
+      "year": 2015,
+      "tags": [
+        "survey",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1039/c5np00133a",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26561737/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2015.12.19",
+      "doi": "10.1039/c5np00133a",
+      "venue": "Natural Product Reports",
+      "orgs": [
+        "China Pharmaceutical University",
+        "State Key Laboratory of Natural Medicine",
+        "State Key Laboratory of Pharmaceutical Biotechnology",
+        "Nanjing University"
+      ],
+      "summary_zh": "Ling Yi Kong、Ren Xiang Tan 等于 2015.12.19 发表在 Natural Product Reports 的中医药综述论文，围绕“Artemisinin, a miracle of traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-traditional-chinese-medicine-in-treatment-of-met-2008-f5f0e0cb",
+      "name": "Traditional Chinese Medicine in Treatment of Metabolic Syndrome",
+      "type": "resource",
+      "year": 2008,
+      "tags": [
+        "paper",
+        "syndrome"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2174/187153008784534330",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18537696/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2467395/",
+        "PDF": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2467395/pdf/nihms50544.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2008.06.01",
+      "doi": "10.2174/187153008784534330",
+      "venue": "Endocrine Metabolic & Immune Disorders - Drug Targets",
+      "orgs": [
+        "Pennington Biomedical Research Center",
+        "Louisiana State University System"
+      ],
+      "summary_zh": "Jun Yin、Hanjie Zhang、Jianping Ye 等于 2008.06.01 发表在 Endocrine Metabolic & Immune Disorders - Drug Targets 的中医药研究论文（开放获取），围绕“Traditional Chinese Medicine in Treatment of Metabolic Syndrome”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-traditional-chinese-medicine-in-the-treatment-of-2001-e000b536",
+      "name": "Traditional Chinese Medicine in the Treatment of Diabetes",
+      "type": "resource",
+      "year": 2001,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2337/diaspect.14.3.154",
+        "PDF": "https://diabetesjournals.org/spectrum/article-pdf/14/3/154/557531/0154.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2001.08.01",
+      "doi": "10.2337/diaspect.14.3.154",
+      "venue": "Diabetes Spectrum",
+      "summary_zh": "Maggie B. Covington 等于 2001.08.01 发表在 Diabetes Spectrum 的中医药研究论文（开放获取），围绕“Traditional Chinese Medicine in the Treatment of Diabetes”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-metabolomics-towards-understanding-traditional-c-2010-0c5f2d31",
+      "name": "Metabolomics: Towards Understanding Traditional Chinese Medicine",
+      "type": "survey",
+      "year": 2010,
+      "tags": [
+        "survey",
+        "omics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1055/s-0030-1250542",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/21058239/",
+        "PDF": "https://www.thieme-connect.de/products/ejournals/pdf/10.1055/s-0030-1250542.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2010.11.05",
+      "doi": "10.1055/s-0030-1250542",
+      "venue": "Planta Medica",
+      "orgs": [
+        "Heilongjiang University of Chinese Medicine"
+      ],
+      "summary_zh": "Aihua Zhang、Hui Juan Sun、Zhigang Wang、Wenjun Sun、Ping Wang、Xijun Wang 等于 2010.11.05 发表在 Planta Medica 的中医药综述论文（开放获取），围绕“Metabolomics: Towards Understanding Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-psychiatry-in-traditional-chinese-medicine-1981-384e8ef4",
+      "name": "Psychiatry in Traditional Chinese Medicine",
+      "type": "resource",
+      "year": 1981,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1192/bjp.138.5.429",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/7025950/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "1981.05.01",
+      "doi": "10.1192/bjp.138.5.429",
+      "venue": "The British Journal of Psychiatry",
+      "summary_zh": "Xiehe Liu 等于 1981.05.01 发表在 The British Journal of Psychiatry 的中医药研究论文，围绕“Psychiatry in Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-and-infertility-2008-42867b20",
+      "name": "Traditional Chinese medicine and infertility",
+      "type": "survey",
+      "year": 2008,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/gco.0b013e3282f88e22",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18460933/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2008.05.06",
+      "doi": "10.1097/gco.0b013e3282f88e22",
+      "venue": "Current Opinion in Obstetrics & Gynecology",
+      "orgs": [
+        "Kaohsiung Chang Gung Memorial Hospital",
+        "Yale University"
+      ],
+      "summary_zh": "Sheng‐Teng Huang、Annie Pei-Chun Chen 等于 2008.05.06 发表在 Current Opinion in Obstetrics & Gynecology 的中医药综述论文，围绕“Traditional Chinese medicine and infertility”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8",
+      "name": "The Relationship between Traditional Chinese Medicine and Modern Medicine",
+      "type": "resource",
+      "year": 2013,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2013/153148",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23983772/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3745867/",
+        "PDF": "https://downloads.hindawi.com/journals/ecam/2013/153148.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2013.01.01",
+      "doi": "10.1155/2013/153148",
+      "venue": "Evidence-based Complementary and Alternative Medicine",
+      "orgs": [
+        "Fudan University",
+        "Huashan Hospital"
+      ],
+      "summary_zh": "Jingcheng Dong 等于 2013.01.01 发表在 Evidence-based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“The Relationship between Traditional Chinese Medicine and Modern Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09",
+      "name": "Review of randomised controlled trials of traditional Chinese medicine",
+      "type": "survey",
+      "year": 1999,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/bmj.319.7203.160",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/10406751/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC28166/",
+        "PDF": "https://www.bmj.com/content/bmj/319/7203/160.full.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "1999.07.17",
+      "doi": "10.1136/bmj.319.7203.160",
+      "venue": "BMJ",
+      "orgs": [
+        "Chinese University of Hong Kong",
+        "University of Exeter"
+      ],
+      "summary_zh": "Jih‐Luh Tang、S.-Y. Zhan、Edzard Ernst 等于 1999.07.17 发表在 BMJ 的中医药综述论文（开放获取），围绕“Review of randomised controlled trials of traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
+      "name": "AI empowering traditional Chinese medicine?",
+      "type": "survey",
+      "year": 2024,
+      "tags": [
+        "survey",
+        "ai"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1039/d4sc04107k",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39355231/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11440359/",
+        "PDF": "https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc04107k"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.10.23",
+      "doi": "10.1039/d4sc04107k",
+      "venue": "Chemical Science",
+      "orgs": [
+        "Peking University",
+        "Sun Yat-sen University",
+        "Asia University",
+        "China Medical University Hospital"
+      ],
+      "summary_zh": "Zhilin Song、Guanxing Chen、Calvin Yu‐Chian Chen 等于 2024.10.23 发表在 Chemical Science 的中医药综述论文（开放获取），围绕“AI empowering traditional Chinese medicine?”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba",
+      "name": "Use frequency of traditional Chinese medicine in Taiwan",
+      "type": "resource",
+      "year": 2007,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/1472-6963-7-26",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17319950/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1810531/",
+        "PDF": "https://bmchealthservres.biomedcentral.com/counter/pdf/10.1186/1472-6963-7-26"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2007.02.23",
+      "doi": "10.1186/1472-6963-7-26",
+      "venue": "BMC Health Services Research",
+      "orgs": [
+        "Taipei Veterans General Hospital",
+        "National Yang Ming University",
+        "National Chengchi University",
+        "China Medical University"
+      ],
+      "summary_zh": "Fang-Pey Chen、Tzeng‐Ji Chen、Yen‐Ying Kung、Yu‐Chun Chen、Li‐Fang Chou、Fan-Jou Chen等 等于 2007.02.23 发表在 BMC Health Services Research 的中医药研究论文（开放获取），围绕“Use frequency of traditional Chinese medicine in Taiwan”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828",
+      "name": "Traditional Chinese Medicine and Immune Regulation",
+      "type": "survey",
+      "year": 2012,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s12016-012-8332-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22826112/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2012.07.24",
+      "doi": "10.1007/s12016-012-8332-0",
+      "venue": "Clinical Reviews in Allergy & Immunology",
+      "orgs": [
+        "University of Science and Technology of China"
+      ],
+      "summary_zh": "Hongdi Ma、Yanru Deng、Zhigang Tian、Zhe-Xiong Lian 等于 2012.07.24 发表在 Clinical Reviews in Allergy & Immunology 的中医药综述论文，围绕“Traditional Chinese Medicine and Immune Regulation”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8",
+      "name": "Applications of Network Pharmacology in Traditional Chinese Medicine Research",
+      "type": "survey",
+      "year": 2020,
+      "tags": [
+        "survey",
+        "network-pharmacology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2020/1646905",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32148533/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7042531/",
+        "PDF": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2020/1646905"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2020.01.01",
+      "doi": "10.1155/2020/1646905",
+      "venue": "Evidence-based Complementary and Alternative Medicine",
+      "orgs": [
+        "Zhejiang Chinese Medical University"
+      ],
+      "summary_zh": "Zhuchen Zhou、Bing Chen、Simiao Chen、Minqiu Lin、Ying Chen、Shan Jin等 等于 2020.01.01 发表在 Evidence-based Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“Applications of Network Pharmacology in Traditional Chinese Medicine Research”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0",
+      "name": "From traditional Chinese medicine to rational cancer therapy",
+      "type": "survey",
+      "year": 2007,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.molmed.2007.07.001",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17644431/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2007.07.18",
+      "doi": "10.1016/j.molmed.2007.07.001",
+      "venue": "Trends in Molecular Medicine",
+      "orgs": [
+        "German Cancer Research Center",
+        "Simon Fraser University",
+        "Johannes Gutenberg University Mainz"
+      ],
+      "summary_zh": "Thomas Efferth、Paul C. H. Li、V. Badireenath Konkimalla、Bernd Kaina 等于 2007.07.18 发表在 Trends in Molecular Medicine 的中医药综述论文，围绕“From traditional Chinese medicine to rational cancer therapy”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49",
+      "name": "Anticancer Properties of Traditional Chinese Medicine",
+      "type": "resource",
+      "year": 2017,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2174/1386207320666170116141818",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28093974/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2017.09.07",
+      "doi": "10.2174/1386207320666170116141818",
+      "venue": "Combinatorial Chemistry & High Throughput Screening",
+      "orgs": [
+        "Fujian University of Traditional Chinese Medicine"
+      ],
+      "summary_zh": "Zhaokun Yan、Zijun Lai、Jiumao Lin 等于 2017.09.07 发表在 Combinatorial Chemistry & High Throughput Screening 的中医药研究论文，围绕“Anticancer Properties of Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+      "name": "What has traditional Chinese medicine delivered for modern medicine?",
+      "type": "survey",
+      "year": 2018,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1017/erm.2018.3",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29747718/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2018.05.11",
+      "doi": "10.1017/erm.2018.3",
+      "venue": "Expert Reviews in Molecular Medicine",
+      "orgs": [
+        "National University of Singapore",
+        "China Academy of Chinese Medical Sciences",
+        "Institute of Chinese Materia Medica"
+      ],
+      "summary_zh": "Jigang Wang、Yin‐Kwan Wong、Fulong Liao 等于 2018.05.11 发表在 Expert Reviews in Molecular Medicine 的中医药综述论文，围绕“What has traditional Chinese medicine delivered for modern medicine?”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8",
+      "name": "Traditional Chinese medicine and separation science",
+      "type": "survey",
+      "year": 2008,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/jssc.200800134",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18615809/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2008.06.01",
+      "doi": "10.1002/jssc.200800134",
+      "venue": "Journal of Separation Science",
+      "orgs": [
+        "Central South University",
+        "Xiangya Hospital Central South University"
+      ],
+      "summary_zh": "Shao Liu、Lunzhao Yi、Yi‐Zeng Liang 等于 2008.06.01 发表在 Journal of Separation Science 的中医药综述论文，围绕“Traditional Chinese medicine and separation science”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-the-integration-of-traditional-chinese-medicine-2003-67f817bd",
+      "name": "The integration of traditional Chinese medicine and Western medicine",
+      "type": "resource",
+      "year": 2003,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1017/s106279870300022x"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2003.05.01",
+      "doi": "10.1017/s106279870300022x",
+      "venue": "European Review",
+      "orgs": [
+        "Xiyuan Hospital"
+      ],
+      "summary_zh": "C Keji、Hao Xu 等于 2003.05.01 发表在 European Review 的中医药研究论文，围绕“The integration of traditional Chinese medicine and Western medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-metabolomics-and-traditional-chinese-medicine-2014-1fa9a2c6",
+      "name": "Metabolomics and traditional Chinese medicine",
+      "type": "survey",
+      "year": 2014,
+      "tags": [
+        "survey",
+        "omics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.trac.2014.06.007"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2014.07.18",
+      "doi": "10.1016/j.trac.2014.06.007",
+      "venue": "TrAC Trends in Analytical Chemistry",
+      "orgs": [
+        "Dalian Institute of Chemical Physics",
+        "Chinese Academy of Sciences"
+      ],
+      "summary_zh": "Chunxiu Hu、Guowang Xu 等于 2014.07.18 发表在 TrAC Trends in Analytical Chemistry 的中医药综述论文，围绕“Metabolomics and traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde",
+      "name": "Traditional Chinese medicine network pharmacology: theory, methodology and application",
+      "type": "survey",
+      "year": 2013,
+      "tags": [
+        "survey",
+        "network-pharmacology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s1875-5364(13)60037-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23787177/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2013.03.01",
+      "doi": "10.1016/s1875-5364(13)60037-0",
+      "venue": "Chinese Journal of Natural Medicines",
+      "orgs": [
+        "Tsinghua University"
+      ],
+      "summary_zh": "Shao Li、Bo Zhang 等于 2013.03.01 发表在 Chinese Journal of Natural Medicines 的中医药综述论文，围绕“Traditional Chinese medicine network pharmacology: theory, methodology and application”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+      "name": "Syndrome differentiation in modern research of traditional Chinese medicine",
+      "type": "survey",
+      "year": 2012,
+      "tags": [
+        "survey",
+        "syndrome"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2012.01.033",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22322251/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2012.02.01",
+      "doi": "10.1016/j.jep.2012.01.033",
+      "venue": "Journal of Ethnopharmacology",
+      "orgs": [
+        "China Academy of Chinese Medical Sciences",
+        "The University of Sydney",
+        "Western Sydney University"
+      ],
+      "summary_zh": "Miao Jiang、Cheng Chang Lu、Chi Zhang、Jing Yang、Yong Tan、Aiping Lü等 等于 2012.02.01 发表在 Journal of Ethnopharmacology 的中医药综述论文，围绕“Syndrome differentiation in modern research of traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565",
+      "name": "Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine",
+      "type": "resource",
+      "year": 2011,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2174/138920011798062328",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/21892916/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2011.11.21",
+      "doi": "10.2174/138920011798062328",
+      "venue": "Current Drug Metabolism",
+      "orgs": [
+        "Johannes Gutenberg University Mainz"
+      ],
+      "summary_zh": "Thomas Efferth、Bernd Kaina 等于 2011.11.21 发表在 Current Drug Metabolism 的中医药研究论文，围绕“Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b",
+      "name": "Safety Surveillance of Traditional Chinese Medicine: Current and Future",
+      "type": "survey",
+      "year": 2015,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s40264-014-0250-z",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25647717/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4348117/",
+        "PDF": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4348117/pdf/nihms660655.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2015.02.01",
+      "doi": "10.1007/s40264-014-0250-z",
+      "venue": "Drug Safety",
+      "orgs": [
+        "Yale University"
+      ],
+      "summary_zh": "Shwu-Huey Liu、Wu‐Chang Chuang、Wing Lam、Zaoli Jiang、Yung‐Chi Cheng 等于 2015.02.01 发表在 Drug Safety 的中医药综述论文（开放获取），围绕“Safety Surveillance of Traditional Chinese Medicine: Current and Future”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8",
+      "name": "Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment",
+      "type": "survey",
+      "year": 2019,
+      "tags": [
+        "survey",
+        "network-pharmacology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2019.00123",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30846939/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6393382/",
+        "PDF": "https://www.frontiersin.org/articles/10.3389/fphar.2019.00123/pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2019.02.21",
+      "doi": "10.3389/fphar.2019.00123",
+      "venue": "Frontiers in Pharmacology",
+      "orgs": [
+        "Huazhong University of Science and Technology"
+      ],
+      "summary_zh": "Runzhi Zhang、Xue Hai Zhu、Hong Bai、Kang Ning 等于 2019.02.21 发表在 Frontiers in Pharmacology 的中医药综述论文（开放获取），围绕“Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-repurposing-traditional-chinese-medicine-as-a-th-2026-95074445",
+      "name": "Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1080/14786419.2026.2776595",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43216119/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.19",
+      "doi": "10.1080/14786419.2026.2776595",
+      "venue": "Natural product research",
+      "summary_zh": "Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-ethical-challenges-of-traditional-chinese-medici-2026-6274339b",
+      "name": "Ethical challenges of Traditional Chinese Medicine nursing in general hospitals",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/09697330261517359",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43194332/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.15",
+      "doi": "10.1177/09697330261517359",
+      "venue": "Nursing ethics",
+      "summary_zh": "Bian J、Cao L、Jia Y 等于 2026.12.15 发表在 Nursing ethics 的中医药研究论文，围绕“Ethical challenges of Traditional Chinese Medicine nursing in general hospitals”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-regulation-of-intestinal-microbiota-enhancement-2026-cf0e2228",
+      "name": "Regulation of intestinal microbiota enhancement of immune mechanisms by traditional Chinese medicine polysaccharides",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "论文": "https://europepmc.org/article/PMC/PMC13856850",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856850/",
+        "PDF": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13856850/pdf/?tool=EBI"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.12",
+      "venue": "Frontiers in immunology",
+      "summary_zh": "Ma H、Sun D、Lei Z、Liu S、Guo J、He Z等 等于 2026.12.12 发表在 Frontiers in immunology 的中医药综述论文（开放获取），围绕“Regulation of intestinal microbiota enhancement of immune mechanisms by traditional Chinese medicine polysaccharides”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-evidence-and-equity-in-implementing-chinas-tradi-2026-1d9742de",
+      "name": "Evidence and equity in implementing China’s traditional Chinese medicine plan for 2026–2030",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "论文": "https://europepmc.org/article/PMC/PMC13856305",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856305/",
+        "PDF": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13856305/pdf/?tool=EBI"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.12",
+      "venue": "Frontiers in public health",
+      "summary_zh": "Zhou C、Wang Y、Zhang C、Bai Y、Liu Y、Li H 等于 2026.12.12 发表在 Frontiers in public health 的中医药研究论文（开放获取），围绕“Evidence and equity in implementing China’s traditional Chinese medicine plan for 2026–2030”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-traditional-chinese-medicine-in-ckd-myths-facts-2026-5fd55d51",
+      "name": "Traditional Chinese medicine in CKD: myths, facts, and evidence",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/ndt/gfag247",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42931903/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.26",
+      "doi": "10.1093/ndt/gfag247",
+      "venue": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "summary_zh": "Chen Q、Liang Y、Bai J、Chen Z、Zhou J 等于 2026.10.26 发表在 Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association 的中医药研究论文，围绕“Traditional Chinese medicine in CKD: myths, facts, and evidence”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-research-and-practice-of-narrative-nursing-in-tr-2026-dc150d0e",
+      "name": "Research and Practice of Narrative Nursing in Traditional Chinese Medicine",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3881/j.issn.1000-503x.17517",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42808240/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.01",
+      "doi": "10.3881/j.issn.1000-503x.17517",
+      "venue": "Zhongguo yi xue ke xue yuan xue bao. Acta Academiae Medicinae Sinicae",
+      "summary_zh": "Ren PN、Pei XL、Xing YF、Guan L、Gao QQ、Meng XH等 等于 2026.10.01 发表在 Zhongguo yi xue ke xue yuan xue bao. Acta Academiae Medicinae Sinicae 的中医药综述论文，围绕“Research and Practice of Narrative Nursing in Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-exploring-factors-influencing-patient-selection-2026-8b7d4895",
+      "name": "Exploring Factors Influencing Patient Selection of Traditional Chinese Medicine in China",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/ppa.s617707",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43075481/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792257/",
+        "PDF": "https://europepmc.org/articles/PMC13792257?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.19",
+      "doi": "10.2147/ppa.s617707",
+      "venue": "Patient preference and adherence",
+      "summary_zh": "Zhao L、Yu J、Taghvatalab S、Qin L 等于 2026.11.19 发表在 Patient preference and adherence 的中医药研究论文（开放获取），围绕“Exploring Factors Influencing Patient Selection of Traditional Chinese Medicine in China”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-recent-advances-in-polymeric-nanosystems-for-del-2026-37cbf443",
+      "name": "Recent Advances in Polymeric Nanosystems for Delivery of Traditional Chinese Medicine and Their Biomedical Applications",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1021/acs.bioconjchem.6c00608",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43146878/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.01",
+      "doi": "10.1021/acs.bioconjchem.6c00608",
+      "venue": "Bioconjugate chemistry",
+      "summary_zh": "Zheng Y、Zhang Z、Wang H、Zhou H、Zhang Z、Liu Y 等于 2026.12.01 发表在 Bioconjugate chemistry 的中医药综述论文，围绕“Recent Advances in Polymeric Nanosystems for Delivery of Traditional Chinese Medicine and Their Biomedical Applications”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-relationship-between-annual-gnomon-shadow-variat-2026-6b244182",
+      "name": "Relationship between annual gnomon shadow variation and the Yin-Yang model in Traditional Chinese Medicine",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "论文": "https://europepmc.org/article/PMC/PMC13878433",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878433/",
+        "PDF": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878433/pdf/?tool=EBI"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.05",
+      "venue": "Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan",
+      "summary_zh": "MA Y、GAO W、LI R、HUANG D、XIE Q 等于 2026.12.05 发表在 Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan 的中医药研究论文（开放获取），围绕“Relationship between annual gnomon shadow variation and the Yin-Yang model in Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-bridging-mechanistic-evidence-and-clinical-persp-2026-da3204cf",
+      "name": "Bridging mechanistic evidence and clinical perspectives: traditional Chinese medicine in Menière's disease",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fneur.2026.1915230",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42979115/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728475/",
+        "PDF": "https://europepmc.org/articles/PMC13728475?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.20",
+      "doi": "10.3389/fneur.2026.1915230",
+      "venue": "Frontiers in neurology",
+      "summary_zh": "Ye S、Zhu Z 等于 2026.10.20 发表在 Frontiers in neurology 的中医药综述论文（开放获取），围绕“Bridging mechanistic evidence and clinical perspectives: traditional Chinese medicine in Menière's disease”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-neuropeptides-in-immunometabolism-and-neuroinfla-2026-1097af12",
+      "name": "Neuropeptides in Immunometabolism and Neuroinflammation: Insights from Traditional Chinese Medicine",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1159/nen/advag008",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42862796/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.12",
+      "doi": "10.1159/nen/advag008",
+      "venue": "Neuroendocrinology",
+      "summary_zh": "Wu CH、Cheng CF、Nguyen TKN、Su LY、Lee MC、Chuang WC 等于 2026.10.12 发表在 Neuroendocrinology 的中医药综述论文，围绕“Neuropeptides in Immunometabolism and Neuroinflammation: Insights from Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-exosomes-a-potential-approach-to-enhance-the-the-2026-5df43ff5",
+      "name": "Exosomes, a potential approach to enhance the therapeutic effects of traditional Chinese medicine",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s1875-5364(26)61220-4",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42951497/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.01",
+      "doi": "10.1016/s1875-5364(26)61220-4",
+      "venue": "Chinese journal of natural medicines",
+      "summary_zh": "Huang T、Wang Z、Zhao Y、Fang W 等于 2026.11.01 发表在 Chinese journal of natural medicines 的中医药综述论文，围绕“Exosomes, a potential approach to enhance the therapeutic effects of traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-in-lung-cancer-mana-2026-658dfb88",
+      "name": "Traditional Chinese Medicine in Lung Cancer Management: Molecular Mechanisms and Synergistic Therapies",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1142/s0192415x26500898",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43095797/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.26",
+      "doi": "10.1142/s0192415x26500898",
+      "venue": "The American journal of Chinese medicine",
+      "summary_zh": "Xu Z、Duan Y、Wen K、Sun J、Li P 等于 2026.11.26 发表在 The American journal of Chinese medicine 的中医药综述论文，围绕“Traditional Chinese Medicine in Lung Cancer Management: Molecular Mechanisms and Synergistic Therapies”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-positioning-traditional-chinese-medicine-in-iga-2026-289b79ff",
+      "name": "Positioning Traditional Chinese Medicine in IgA Vasculitis: From Immunopathology to Syndrome Differentiation-A Narrative Review",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey",
+        "syndrome"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/jaa.s640091",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43169515/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13854149/",
+        "PDF": "https://europepmc.org/articles/PMC13854149?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.06",
+      "doi": "10.2147/jaa.s640091",
+      "venue": "Journal of asthma and allergy",
+      "summary_zh": "Yang S、Li H、Yong Y、Zhao Q、Wang J 等于 2026.12.06 发表在 Journal of asthma and allergy 的中医药综述论文（开放获取），围绕“Positioning Traditional Chinese Medicine in IgA Vasculitis: From Immunopathology to Syndrome Differentiation-A Narrative Review”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-bridging-the-gut-brain-axis-and-alzheimer-s-dise-2026-5b29dba0",
+      "name": "Bridging the Gut-Brain Axis and Alzheimer's Disease: Role of Gut Microbiota and Traditional Chinese Medicine",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/jir.s658916",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43152047/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843519/",
+        "PDF": "https://europepmc.org/articles/PMC13843519?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.03",
+      "doi": "10.2147/jir.s658916",
+      "venue": "Journal of inflammation research",
+      "summary_zh": "Lu J、Tang X、Xu H、Guan Y、Han S、Li H 等于 2026.12.03 发表在 Journal of inflammation research 的中医药综述论文（开放获取），围绕“Bridging the Gut-Brain Axis and Alzheimer's Disease: Role of Gut Microbiota and Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-genome-wide-methylation-study-on-subtypes-of-dep-2026-95a8cc2a",
+      "name": "Genome-wide methylation study on subtypes of depressive disorder based on Traditional Chinese Medicine syndrome differentiation",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "syndrome",
+        "omics"
+      ],
+      "links": {
+        "论文": "https://europepmc.org/article/PMC/PMC13878430",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878430/",
+        "PDF": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878430/pdf/?tool=EBI"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.05",
+      "venue": "Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan",
+      "summary_zh": "BI X、ZHANG X、YU T、HU L、LIU F、JIANG X等 等于 2026.12.05 发表在 Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan 的中医药研究论文（开放获取），围绕“Genome-wide methylation study on subtypes of depressive disorder based on Traditional Chinese Medicine syndrome differentiation”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-artificial-intelligence-empowering-innovation-in-2026-0029525a",
+      "name": "Artificial intelligence empowering innovation in traditional Chinese medicine",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "ai",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.chmed.2026.08.003",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42948749/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712340/",
+        "PDF": "https://europepmc.org/articles/PMC13712340?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.08.18",
+      "doi": "10.1016/j.chmed.2026.08.003",
+      "venue": "Chinese herbal medicines",
+      "summary_zh": "Chen W、Chen S 等于 2026.08.18 发表在 Chinese herbal medicines 的中医药研究论文（开放获取），围绕“Artificial intelligence empowering innovation in traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-systematic-review-of-traditional-chinese-medicin-2026-6ce32ec8",
+      "name": "Systematic review of traditional Chinese medicine in treatment of dizziness",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.chmed.2026.08.008",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42948396/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712348/",
+        "PDF": "https://europepmc.org/articles/PMC13712348?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.08.22",
+      "doi": "10.1016/j.chmed.2026.08.008",
+      "venue": "Chinese herbal medicines",
+      "summary_zh": "McMahon C、Zaslawski C、Vigar V、Hannan N、Gerontakos S、Schloss J 等于 2026.08.22 发表在 Chinese herbal medicines 的中医药综述论文（开放获取），围绕“Systematic review of traditional Chinese medicine in treatment of dizziness”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-endometriosis-associated-pain-and-traditional-ch-2026-d803ec27",
+      "name": "Endometriosis-Associated Pain and Traditional Chinese Medicine- Derived Pharmacological Leads: A Narrative Review",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2174/0115665240525540261120044524",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43145921/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.30",
+      "doi": "10.2174/0115665240525540261120044524",
+      "venue": "Current molecular medicine",
+      "summary_zh": "Guo J、Wang Z、Shi Y、Zhao D、Wu XH、Yang DX 等于 2026.11.30 发表在 Current molecular medicine 的中医药综述论文，围绕“Endometriosis-Associated Pain and Traditional Chinese Medicine- Derived Pharmacological Leads: A Narrative Review”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-for-regulating-repr-2026-018ab023",
+      "name": "Traditional Chinese Medicine for Regulating Reproductive Aging: Pharmacological Activities and Mechanisms",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/dddt.s639353",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42953779/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13715846/",
+        "PDF": "https://europepmc.org/articles/PMC13715846?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.24",
+      "doi": "10.2147/dddt.s639353",
+      "venue": "Drug design, development and therapy",
+      "summary_zh": "Liu J、Zhao QH、Jiang HT、Dai XW、Yang JZ、Gu JN等 等于 2026.10.24 发表在 Drug design, development and therapy 的中医药综述论文（开放获取），围绕“Traditional Chinese Medicine for Regulating Reproductive Aging: Pharmacological Activities and Mechanisms”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-traditional-chinese-medicine-for-insomnia-depres-2026-192a3884",
+      "name": "Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1001/jamanetworkopen.2026.49482",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43203478/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883116/",
+        "PDF": "https://europepmc.org/articles/PMC13883116?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.01",
+      "doi": "10.1001/jamanetworkopen.2026.49482",
+      "venue": "JAMA network open",
+      "summary_zh": "Yu DJ、Tang HT、Fang H、Zhou K、Chan NY、Yu AP等 等于 2026.12.01 发表在 JAMA network open 的中医药研究论文（开放获取），围绕“Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-a-bibliometric-and-visualization-analysis-of-tra-2026-20ee0327",
+      "name": "A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "论文": "https://europepmc.org/article/PMC/PMC13878575",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/",
+        "PDF": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.18",
+      "venue": "Frontiers in medicine",
+      "summary_zh": "Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-investigation-of-supramolecular-self-assembly-in-2027-d88e0074",
+      "name": "Investigation of supramolecular self-assembly in traditional Chinese medicine by computer simulations",
+      "type": "resource",
+      "year": 2027,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.bpc.2026.107714",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42815324/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.09.26",
+      "doi": "10.1016/j.bpc.2026.107714",
+      "venue": "Biophysical chemistry",
+      "summary_zh": "Mengke S、Weishuo R、Xingxing D、Qing Z、Mingyue J、Xinhui P等 等于 2026.09.26 发表在 Biophysical chemistry 的中医药研究论文，围绕“Investigation of supramolecular self-assembly in traditional Chinese medicine by computer simulations”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-modulates-immune-ho-2026-efdf1736",
+      "name": "Traditional Chinese medicine modulates immune homeostasis through the gut microbiota-microbial metabolite axis",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fimmu.2026.1969658",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43047780/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13774982/",
+        "PDF": "https://europepmc.org/articles/PMC13774982?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.03",
+      "doi": "10.3389/fimmu.2026.1969658",
+      "venue": "Frontiers in immunology",
+      "summary_zh": "Yang S、Zhang T、Guo J、Teng C、Sun W、Sun D等 等于 2026.11.03 发表在 Frontiers in immunology 的中医药综述论文（开放获取），围绕“Traditional Chinese medicine modulates immune homeostasis through the gut microbiota-microbial metabolite axis”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-as-a-promising-ther-2026-3096ba51",
+      "name": "Traditional Chinese Medicine as a Promising Therapeutic Strategy for the Treatment of Osteomyelitis: A Focus on Cellular Pyroptosis",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/jir.s646105",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43069916/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13789291/",
+        "PDF": "https://europepmc.org/articles/PMC13789291?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.18",
+      "doi": "10.2147/jir.s646105",
+      "venue": "Journal of inflammation research",
+      "summary_zh": "Zhao Y、Zhang G、Lin X、Jiang Z、Luo C、Chen G等 等于 2026.11.18 发表在 Journal of inflammation research 的中医药综述论文（开放获取），围绕“Traditional Chinese Medicine as a Promising Therapeutic Strategy for the Treatment of Osteomyelitis: A Focus on Cellular Pyroptosis”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-and-epigenetics-an-2026-aa0c46d4",
+      "name": "Traditional Chinese medicine and epigenetics: an ethnopharmacological review of botanical drugs and plant metabolites",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey",
+        "omics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2026.1973612",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43115624/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817447/",
+        "PDF": "https://europepmc.org/articles/PMC13817447?pdf=render"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.16",
+      "doi": "10.3389/fphar.2026.1973612",
+      "venue": "Frontiers in pharmacology",
+      "summary_zh": "Chen H、Li Q、Chen H、Lin J、Wang Y 等于 2026.11.16 发表在 Frontiers in pharmacology 的中医药综述论文（开放获取），围绕“Traditional Chinese medicine and epigenetics: an ethnopharmacological review of botanical drugs and plant metabolites”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-regulating-lipid-metabolism-in-cancer-the-therap-2026-11d067b0",
+      "name": "Regulating Lipid Metabolism in Cancer: The Therapeutic Potential of Traditional Chinese Medicine",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/ptr.70461",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42790933/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.09.25",
+      "doi": "10.1002/ptr.70461",
+      "venue": "Phytotherapy research : PTR",
+      "summary_zh": "Gao Y、Huang H、Wei X、Wang X、Xie W、Qiu X等 等于 2026.09.25 发表在 Phytotherapy research : PTR 的中医药综述论文，围绕“Regulating Lipid Metabolism in Cancer: The Therapeutic Potential of Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-ameliorates-ulcerat-2026-69c75622",
+      "name": "Traditional Chinese medicine ameliorates ulcerative colitis through multi-target regulation of the NLRP3 inflammasome: A systematic review",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122685",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43067535/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43067535/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.21",
+      "doi": "10.1016/j.jep.2026.122685",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Li X、Ma D、Wang Y、Bai M、Zhou Y、Li Y等 等于 2026.11.21 发表在 Journal of ethnopharmacology 的中医药综述论文，围绕“Traditional Chinese medicine ameliorates ulcerative colitis through multi-target regulation of the NLRP3 inflammasome: A systematic review”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-shaoyao-gancao-decoction-alleviates-renal-fibros-2026-a90da417",
+      "name": "Shaoyao gancao decoction alleviates renal fibrosis by disrupting the NETs-EMT positive feedback loop through glycyrrhizic acid and paeoniflorin",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122680",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43057498/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43057498/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.19",
+      "doi": "10.1016/j.jep.2026.122680",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Liu X、Zhao Y、Gao X、Guo Y、Huang Y、Li Y等 等于 2026.11.19 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Shaoyao gancao decoction alleviates renal fibrosis by disrupting the NETs-EMT positive feedback loop through glycyrrhizic acid and paeoniflorin”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-danggui-buxue-decoction-is-associated-with-reduc-2026-33d42736",
+      "name": "Danggui Buxue decoction is associated with reduced diabetic kidney injury and tubulointerstitial fibrosis alongside modulation of GSK--3β/CCND1 signaling",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122677",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43057495/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43057495/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.19",
+      "doi": "10.1016/j.jep.2026.122677",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Huo J、Wang X、Fang C、Ding C、Li Z、Wang T等 等于 2026.11.19 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Danggui Buxue decoction is associated with reduced diabetic kidney injury and tubulointerstitial fibrosis alongside modulation of GSK--3β/CCND1 signaling”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-huanglian-jiedu-decoction-an-ethnopharmacologica-2026-09753593",
+      "name": "Huanglian Jiedu decoction: An ethnopharmacological perspective on molecular mechanisms and clinical applications in inflammatory diseases",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122651",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43039304/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43039304/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.16",
+      "doi": "10.1016/j.jep.2026.122651",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Li G、Liu Y、Li Q、Yang K、Wang Z、Wang L等 等于 2026.11.16 发表在 Journal of ethnopharmacology 的中医药综述论文，围绕“Huanglian Jiedu decoction: An ethnopharmacological perspective on molecular mechanisms and clinical applications in inflammatory diseases”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-gancao-xiexin-decoction-ameliorates-experimental-2026-4ff90325",
+      "name": "Gancao xiexin decoction ameliorates experimental colitis and reduces colonic CD4(+) tissue-resident memory T-cell accumulation",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122671",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43039302/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43039302/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.16",
+      "doi": "10.1016/j.jep.2026.122671",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Wu J、Hu Y、He J、Wu J、Zhang Z、Ren G等 等于 2026.11.16 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Gancao xiexin decoction ameliorates experimental colitis and reduces colonic CD4(+) tissue-resident memory T-cell accumulation”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-mechanism-of-sini-decoction-and-its-self-assembl-2026-aa691294",
+      "name": "Mechanism of Sini Decoction and its self-assembled component in improving doxorubicin-induced cardiomyopathy",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122576",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43008876/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43008876/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.10",
+      "doi": "10.1016/j.jep.2026.122576",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Liu Y、Pu Z、Chen X、Peng Y、Peng C、Li X 等于 2026.11.10 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Mechanism of Sini Decoction and its self-assembled component in improving doxorubicin-induced cardiomyopathy”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-traditional-chinese-medicine-interventions-for-h-2026-27d7dc0f",
+      "name": "Traditional Chinese medicine interventions for hyperhomocysteinemia-associated vascular injury: an evidence-mapped, mitochondria-centered review",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122620",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43008875/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43008875/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.10",
+      "doi": "10.1016/j.jep.2026.122620",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Xie H、Zhang W、Wang Y、Sun Z、Bai M、Xiao J等 等于 2026.11.10 发表在 Journal of ethnopharmacology 的中医药综述论文，围绕“Traditional Chinese medicine interventions for hyperhomocysteinemia-associated vascular injury: an evidence-mapped, mitochondria-centered review”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-zhenwu-decoction-improves-myocardial-energy-meta-2026-b3911b74",
+      "name": "Zhenwu decoction improves myocardial energy metabolism and mitochondrial integrity in pressure overload-induced heart failure partly through AMP-activated protein kinase signaling",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122605",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43008873/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43008873/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.11",
+      "doi": "10.1016/j.jep.2026.122605",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Liu C、Zhang Z、Wang Y、Sun S、Meng T、Li C等 等于 2026.11.11 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Zhenwu decoction improves myocardial energy metabolism and mitochondrial integrity in pressure overload-induced heart failure partly through AMP-activated protein kinase signaling”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-integrative-multi-omics-reveals-differential-mec-2026-5f708f0a",
+      "name": "Integrative multi-omics reveals differential mechanisms of four TCM formulations in treating insomnia via syndrome-compound-metabolite association networks",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "syndrome",
+        "omics",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122598",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42994575/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42994575/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.06",
+      "doi": "10.1016/j.jep.2026.122598",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Sun P、Yan S、Li S、Zhou Y、Liu Z、Cai J等 等于 2026.11.06 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Integrative multi-omics reveals differential mechanisms of four TCM formulations in treating insomnia via syndrome-compound-metabolite association networks”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-screening-of-quality-markers-of-chinese-medicine-2026-bfecaf75",
+      "name": "Screening of quality markers of Chinese medicine preparation by combining biomimetic extracted substances and peak-cutting strategy: Jingu Tongxiao Pills as a case",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jpba.2026.117756",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/43072047/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43072047/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.07",
+      "doi": "10.1016/j.jpba.2026.117756",
+      "venue": "Journal of pharmaceutical and biomedical analysis",
+      "summary_zh": "Yang Z、Qiao X、Li X、Xu X、Sun S、Liu X等 等于 2026.10.07 发表在 Journal of pharmaceutical and biomedical analysis 的中医药研究论文，围绕“Screening of quality markers of Chinese medicine preparation by combining biomimetic extracted substances and peak-cutting strategy: Jingu Tongxiao Pills as a case”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-gegen-qinlian-decoction-alleviates-dss-induced-c-2026-1b0595b1",
+      "name": "Gegen qinlian decoction alleviates DSS-induced colitis through modulation of intestinal stem cell homeostasis and M1 macrophage polarization",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122594",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42977005/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42977005/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.03",
+      "doi": "10.1016/j.jep.2026.122594",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Wang M、Yang X、Ji N、Wang X、Cheng Y、Liu Z等 等于 2026.11.03 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Gegen qinlian decoction alleviates DSS-induced colitis through modulation of intestinal stem cell homeostasis and M1 macrophage polarization”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-exploring-the-therapeutic-role-of-chinses-herbal-2026-a438efd9",
+      "name": "Exploring the therapeutic role of Chinses herbal medicine in the recurrence rate of uterine fibroids after conservative surgery: a systematic review and meta-analysis",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.121203",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42962945/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42962945/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.30",
+      "doi": "10.1016/j.jep.2026.121203",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Liu Z、Liu Y、Li S、Zhang X、Qiang R、Jin F等 等于 2026.10.30 发表在 Journal of ethnopharmacology 的中医药综述论文，围绕“Exploring the therapeutic role of Chinses herbal medicine in the recurrence rate of uterine fibroids after conservative surgery: a systematic review and meta-analysis”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-ewm-critic-vikor-framework-reveals-mechanistic-i-2026-a7c3d9e7",
+      "name": "EWM-CRITIC-VIKOR framework reveals mechanistic insights of Buyang Huanwu Decoction in ischemic stroke with experimental validation",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122471",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42962944/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42962944/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.30",
+      "doi": "10.1016/j.jep.2026.122471",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Qiao R、Liu C、Pan X、Tian Q、He F 等于 2026.10.30 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“EWM-CRITIC-VIKOR framework reveals mechanistic insights of Buyang Huanwu Decoction in ischemic stroke with experimental validation”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-banxia-xiexin-decoction-attenuates-ethanol-induc-2026-af7ba1dd",
+      "name": "Banxia Xiexin decoction attenuates ethanol-induced acute gastric mucosal injury and gastric dysmotility: an integrated pharmacological and transcriptomic study",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122581",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42957109/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42957109/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.29",
+      "doi": "10.1016/j.jep.2026.122581",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Zhang F、Gu J、Li Y、Zhang Y、Ge F、Zhang D等 等于 2026.10.29 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Banxia Xiexin decoction attenuates ethanol-induced acute gastric mucosal injury and gastric dysmotility: an integrated pharmacological and transcriptomic study”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-integrative-network-pharmacology-machine-learnin-2026-07e2b638",
+      "name": "Integrative network pharmacology, machine learning, and experimental validation identify the TLR4/NF-κB/NLRP3 axis as a potential mechanism underlying the therapeutic effects of Lingguizhugan decoction in Alzheimer's disease",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "ai",
+        "network-pharmacology",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122517",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42957107/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42957107/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.29",
+      "doi": "10.1016/j.jep.2026.122517",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Hu D、Li D、He L、Mao S、Zhu YA、Chen X等 等于 2026.10.29 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Integrative network pharmacology, machine learning, and experimental validation identify the TLR4/NF-κB/NLRP3 axis as a potential mechanism underlying the therapeutic effects of Lingguizhugan decoction in Alzheimer's disease”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-integrated-uplc-q-tof-and-serum-pharmacological-2026-3704fa70",
+      "name": "Integrated UPLC-Q-TOF and serum pharmacological analysis: Yinchenhao decoction alleviates alcoholic steatohepatitis via inhibition of COX-2/PI3K/Akt and suppression of M1 macrophage polarization",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122545",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42957106/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42957106/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.30",
+      "doi": "10.1016/j.jep.2026.122545",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Wen J、Zeng Q、Wang Y、Chen T、Xie S、Kuang S等 等于 2026.10.30 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Integrated UPLC-Q-TOF and serum pharmacological analysis: Yinchenhao decoction alleviates alcoholic steatohepatitis via inhibition of COX-2/PI3K/Akt and suppression of M1 macrophage polarization”展开系统研究与分析。"
+    },
+    {
+      "id": "surv-mechanisms-of-traditional-chinese-medicine-deriv-2026-08489544",
+      "name": "Mechanisms of traditional Chinese medicine-derived active components in the treatment of Alzheimer's disease: A comprehensive review",
+      "type": "survey",
+      "year": 2026,
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122574",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42933739/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42933739/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.27",
+      "doi": "10.1016/j.jep.2026.122574",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Tian Y、Guo J、Lin X、Zhang F、Xie J、Hou X等 等于 2026.10.27 发表在 Journal of ethnopharmacology 的中医药综述论文，围绕“Mechanisms of traditional Chinese medicine-derived active components in the treatment of Alzheimer's disease: A comprehensive review”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-tao-he-cheng-qi-decoction-protects-against-sepsi-2026-dc26b4ce",
+      "name": "Tao-He-Cheng-Qi decoction protects against sepsis-associated acute lung injury by modulating gut microbiota and succinate-associated pulmonary macrophage polarization",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122520",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42906799/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42906799/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.21",
+      "doi": "10.1016/j.jep.2026.122520",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Huo W、Hou X、Huang Y、Li Z、Chen X、Feng J等 等于 2026.10.21 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Tao-He-Cheng-Qi decoction protects against sepsis-associated acute lung injury by modulating gut microbiota and succinate-associated pulmonary macrophage polarization”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-integrated-serum-pharmacochemistry-network-pharm-2026-e79bcccd",
+      "name": "Integrated serum pharmacochemistry , network pharmacology, untargeted metabolomics and experimental validation to explore the mechanism of Wenjian Qigong Decoction in the treatment of polycystic ovary syndrome",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "network-pharmacology",
+        "syndrome",
+        "omics",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.122542",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/42901065/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42901065/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.20",
+      "doi": "10.1016/j.jep.2026.122542",
+      "venue": "Journal of ethnopharmacology",
+      "summary_zh": "Wang X、Liu C、Zhang Z、Huang Y、Liu Z、Song Y等 等于 2026.10.20 发表在 Journal of ethnopharmacology 的中医药研究论文，围绕“Integrated serum pharmacochemistry , network pharmacology, untargeted metabolomics and experimental validation to explore the mechanism of Wenjian Qigong Decoction in the treatment of polycystic ovary syndrome”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-efficacy-of-acupuncture-as-an-adjunctive-treatme-2024-a7768deb",
+      "name": "Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol",
+      "type": "resource",
+      "year": 2024,
+      "tags": [
+        "paper",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-024-04412-6",
+        "PDF": "https://link.springer.com/content/pdf/10.1186/s12906-024-04412-6.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.03.07",
+      "doi": "10.1186/s12906-024-04412-6",
+      "venue": "BMC Complementary Medicine and Therapies",
+      "summary_zh": "Liuyang Huang、Sha Yang、Guixing Xu、Qin Luo、Chunyan Yang、Hao Tian等 等于 2024.03.07 发表在 BMC Complementary Medicine and Therapies 的中医药研究论文（开放获取），围绕“Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-a-randomized-controlled-clinical-trial-of-combin-2019-9348e66d",
+      "name": "A Randomized, Controlled Clinical Trial of Combining Therapy with Traditional Chinese Medicine-Based Psychotherapy and Chinese Herbal Medicine for Menopausal Women with Moderate to Serious Mood Disorder",
+      "type": "resource",
+      "year": 2019,
+      "tags": [
+        "paper",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2019/9581087",
+        "PDF": "http://downloads.hindawi.com/journals/ecam/2019/9581087.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2019.01.06",
+      "doi": "10.1155/2019/9581087",
+      "venue": "Evidence-Based Complementary and Alternative Medicine",
+      "orgs": [
+        "Department of Gynecology, The Second Affiliated Hospital of Guangzhou University of Traditional Chinese Medicine, Guangzhou 510120, China",
+        "Guangzhou University of Traditional Chinese Medicine of Postdoctoral Scientific Research, Guangzhou 510120, China",
+        "China Integrated Chinese and Western Medicine Hospital of Zhuhai, Zhuhai 510120, China",
+        "The Second Clinical Medicine School of Guangzhou University of Chinese, Guangzhou 510120, China"
+      ],
+      "summary_zh": "Yuyan Zeng、Xuchun Huang、Changqian Chen、Guangning Nie、Xiaojing Cao、Jiju Wang等 等于 2019.01.06 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“A Randomized, Controlled Clinical Trial of Combining Therapy with Traditional Chinese Medicine-Based Psychotherapy and Chinese Herbal Medicine for Menopausal Women with Moderate to Serious Mood Disorder”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-mining-important-herb-combinations-of-traditiona-2022-2d48ade4",
+      "name": "Mining Important Herb Combinations of Traditional Chinese Medicine against Hypertension Based on the Symptom-Herb Network Combined with Network Pharmacology",
+      "type": "resource",
+      "year": 2022,
+      "tags": [
+        "paper",
+        "network-pharmacology",
+        "herb"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/5850899",
+        "PDF": "http://downloads.hindawi.com/journals/ecam/2022/5850899.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2022.03.22",
+      "doi": "10.1155/2022/5850899",
+      "venue": "Evidence-Based Complementary and Alternative Medicine",
+      "orgs": [
+        "Shandong University of Traditional Chinese Medicine, Jinan, China",
+        "The Second Hospital, Shandong University of Traditional Chinese Medicine, Jinan, China"
+      ],
+      "summary_zh": "Zhenhai Sun、Yunsheng Xu、Wenrong An、Siling Bi、Sai Xu、Rui Zhang等 等于 2022.03.22 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“Mining Important Herb Combinations of Traditional Chinese Medicine against Hypertension Based on the Symptom-Herb Network Combined with Network Pharmacology”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-the-effect-of-tcm-syndrome-type-and-western-medi-2022-c94b2f67",
+      "name": "The Effect of TCM Syndrome Type and Western Medicine Detection on Patients with Hypertension and Diabetes Mellitus",
+      "type": "resource",
+      "year": 2022,
+      "tags": [
+        "paper",
+        "syndrome"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/2430806",
+        "PDF": "http://downloads.hindawi.com/journals/ecam/2022/2430806.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2022.07.22",
+      "doi": "10.1155/2022/2430806",
+      "venue": "Evidence-Based Complementary and Alternative Medicine",
+      "orgs": [
+        "Department of Traditional Chinese Medicine, Guangdong Second Provincial General Hospital, Guangzhou 510317, China"
+      ],
+      "summary_zh": "Ruqin Chen、Min Zhang、Yanqing Zhang 等于 2022.07.22 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“The Effect of TCM Syndrome Type and Western Medicine Detection on Patients with Hypertension and Diabetes Mellitus”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-analysis-of-factors-influencing-hospitalization-2024-6dbd9dbd",
+      "name": "Analysis of factors influencing hospitalization cost of patients with distal radius fractures: an empirical study based on public traditional Chinese medicine hospitals in two cities, China",
+      "type": "resource",
+      "year": 2024,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12913-024-10953-w",
+        "PDF": "https://link.springer.com/content/pdf/10.1186/s12913-024-10953-w.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.05.09",
+      "doi": "10.1186/s12913-024-10953-w",
+      "venue": "BMC Health Services Research",
+      "summary_zh": "Mengen Chen、Jingyu Yang、Haojia Hou、Baozhu Zheng、Shiji Xia、Yuhan Wang等 等于 2024.05.09 发表在 BMC Health Services Research 的中医药研究论文（开放获取），围绕“Analysis of factors influencing hospitalization cost of patients with distal radius fractures: an empirical study based on public traditional Chinese medicine hospitals in two cities, China”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-from-evidence-based-traditional-chinese-medicine-2023-9b537642",
+      "name": "From evidence-based traditional Chinese medicine to digital-intelligent traditional Chinese medicine: a focus on standards evaluating the clinical efficacy of traditional Chinese medicine",
+      "type": "resource",
+      "year": 2023,
+      "tags": [
+        "paper",
+        "ai"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/gscm.0000000000000006"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2023.10",
+      "doi": "10.1097/gscm.0000000000000006",
+      "venue": "Guidelines and Standards of Chinese Medicine",
+      "orgs": [
+        "School of the Integrated Traditional Chinese and Western Medicine, Hunan University of Chinese Medicine, Changsha, Hunan, China",
+        "Key Laboratory of Chinese Internal Medicine of Ministry of Education, Dongzhimen Hospital, Beijing University of Chinese Medicine, Beijing, China"
+      ],
+      "summary_zh": "Xiaowei Zhang、Hongcai Shang 等于 2023.10 发表在 Guidelines and Standards of Chinese Medicine 的中医药研究论文，围绕“From evidence-based traditional Chinese medicine to digital-intelligent traditional Chinese medicine: a focus on standards evaluating the clinical efficacy of traditional Chinese medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-top-10-academic-advances-in-traditional-chinese-2026-8a357ffa",
+      "name": "Top 10 academic advances in traditional Chinese medicine in 2025",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/st9.0000000000000133"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.06.17",
+      "doi": "10.1097/st9.0000000000000133",
+      "venue": "Science of Traditional Chinese Medicine",
+      "summary_zh": "China Association of Chinese Medicine 等于 2026.06.17 发表在 Science of Traditional Chinese Medicine 的中医药研究论文，围绕“Top 10 academic advances in traditional Chinese medicine in 2025”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-effect-of-transcutaneous-electrical-acupoint-sti-2023-75094588",
+      "name": "Effect of transcutaneous electrical acupoint stimulation on remifentanil dosage during craniotomy aneurysm clipping: a prospective, randomized controlled study",
+      "type": "resource",
+      "year": 2023,
+      "tags": [
+        "paper",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-023-04297-x",
+        "PDF": "https://link.springer.com/content/pdf/10.1186/s12906-023-04297-x.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2023.12.13",
+      "doi": "10.1186/s12906-023-04297-x",
+      "venue": "BMC Complementary Medicine and Therapies",
+      "summary_zh": "Bingyu Wang、Guanfa Peng、Li Chen、Mingling Guo、Jianshun Zhou、Yingying Liu等 等于 2023.12.13 发表在 BMC Complementary Medicine and Therapies 的中医药研究论文（开放获取），围绕“Effect of transcutaneous electrical acupoint stimulation on remifentanil dosage during craniotomy aneurysm clipping: a prospective, randomized controlled study”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-similarities-between-big-data-and-traditional-ch-2014-88a0cc70",
+      "name": "Similarities between “Big Data” and Traditional Chinese Medicine information",
+      "type": "resource",
+      "year": 2014,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s0254-6272(15)30056-x"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2014.08",
+      "doi": "10.1016/s0254-6272(15)30056-x",
+      "venue": "Journal of Traditional Chinese Medicine",
+      "summary_zh": "Meng Cui、Haiyan Li、Xueqin Hu 等于 2014.08 发表在 Journal of Traditional Chinese Medicine 的中医药研究论文，围绕“Similarities between “Big Data” and Traditional Chinese Medicine information”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-deepseek-empowering-traditional-chinese-medicine-2025-956b9256",
+      "name": "DeepSeek empowering traditional Chinese medicine: driving the intelligent innovation of traditional medicine",
+      "type": "resource",
+      "year": 2025,
+      "tags": [
+        "paper",
+        "llm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.dcmed.2025.03.001"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2025.03",
+      "doi": "10.1016/j.dcmed.2025.03.001",
+      "venue": "Digital Chinese Medicine",
+      "summary_zh": "Junfeng YAN 等于 2025.03 发表在 Digital Chinese Medicine 的中医药研究论文，围绕“DeepSeek empowering traditional Chinese medicine: driving the intelligent innovation of traditional medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-classification-of-interventions-in-traditional-c-2018-b90214fd",
+      "name": "Classification of interventions in Traditional Chinese Medicine",
+      "type": "resource",
+      "year": 2018,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jtcm.2018.04.003"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2018.04",
+      "doi": "10.1016/j.jtcm.2018.04.003",
+      "venue": "Journal of Traditional Chinese Medicine",
+      "summary_zh": "Deng Hongyong、Clive E Adams、Farhad Shokraneh、Liang Shanghua 等于 2018.04 发表在 Journal of Traditional Chinese Medicine 的中医药研究论文，围绕“Classification of interventions in Traditional Chinese Medicine”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-effect-of-acupuncture-on-functional-connectivity-2015-0c733b81",
+      "name": "Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration",
+      "type": "resource",
+      "year": 2015,
+      "tags": [
+        "paper",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2015/646872",
+        "PDF": "http://downloads.hindawi.com/journals/ecam/2015/646872.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "doi": "10.1155/2015/646872",
+      "venue": "Evidence-Based Complementary and Alternative Medicine",
+      "orgs": [
+        "Medical Information Engineering, Anhui University of Chinese Medicine, Hefei, Anhui 230012, China",
+        "Laboratory of Digital Medical Imaging, Medical Imaging Center, The First Affiliated Hospital of Anhui University of Chinese Medicine, Hefei, Anhui 230031, China",
+        "Department of Biomedical Engineering, Kyung Hee University, Yongin 446701, Republic of Korea"
+      ],
+      "summary_zh": "Hongli Wu、Hongxing Kan、Chuanfu Li、Kyungmo Park、Yifang Zhu、Abdalla Z. Mohamed等 等于 2015 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-scent-for-vent-exploring-traditional-chinese-med-2026-cfb7bf25",
+      "name": "Scent for Vent: Exploring Traditional Chinese Medicine Scents on Driving Fatigue in Autonomous Vehicles",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper"
+      ],
+      "links": {
+        "论文": "https://arxiv.org/abs/2611.35887",
+        "arXiv": "https://arxiv.org/abs/2611.35887",
+        "PDF": "https://arxiv.org/pdf/2611.35887v1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.26",
+      "venue": "arXiv",
+      "summary_zh": "Liang Luo、Nengyue Su、Yu Gu、Jiuyi Wang、Fuji Ren 等于 2026.11.26 发表在 arXiv 的中医药研究论文（开放获取），围绕“Scent for Vent: Exploring Traditional Chinese Medicine Scents on Driving Fatigue in Autonomous Vehicles”展开系统研究与分析。"
+    },
+    {
+      "id": "paper-mratts-an-mr-based-acupoint-therapy-training-sys-2026-99891cbc",
+      "name": "MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "acupuncture"
+      ],
+      "links": {
+        "论文": "https://arxiv.org/abs/2603.23445",
+        "arXiv": "https://arxiv.org/abs/2603.23445",
+        "PDF": "https://arxiv.org/pdf/2603.23445v1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.03.24",
+      "venue": "arXiv",
+      "summary_zh": "Jiacheng Liu、Bohan Chen、Qian Wang、Weichao Song、Fangfei Ye、Liang Zhou等 等于 2026.03.24 发表在 arXiv 的中医药研究论文（开放获取），围绕“MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards”展开系统研究与分析。"
+    },
+    {
+      "id": "hf-traditional-chinese-medicine-agent-2025-14dd6cab",
+      "name": "Releer/Traditional_Chinese_Medicine_Agent",
+      "type": "model_hf",
+      "year": 2025,
+      "tags": [
+        "model",
+        "agent",
+        "huggingface"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2025.09.07",
+      "orgs": [
+        "Releer"
+      ],
+      "section": "Hugging Face 开源模型（精选）",
+      "summary_zh": "Hugging Face 开源的中医药智能体模型仓库（2025年9月更新），面向中医问诊与诊疗辅助任务。"
+    },
+    {
+      "id": "ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b",
+      "name": "Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da",
+      "type": "dataset",
+      "year": 2026,
+      "tags": [
+        "dataset",
+        "network-pharmacology",
+        "herb"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.04",
+      "orgs": [
+        "Zenodo-ML"
+      ],
+      "summary_zh": "TCMNetPharma（TCMNP v1.3.0）多源中医药网络药理学运行时数据集，发布于 Hugging Face（2026年12月），涵盖中药成分、靶点与通路关联数据。",
+      "section": "中药组方 / 提取物"
+    },
+    {
+      "id": "ds-xsw22-traditional-chinese-medicine-dataset-pretr-2026-67a6c607",
+      "name": "xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain",
+      "type": "dataset",
+      "year": 2026,
+      "tags": [
+        "dataset",
+        "pretrain"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.06.10",
+      "orgs": [
+        "xsw22"
+      ],
+      "summary_zh": "面向大语言模型预训练的中医药中文语料数据集，发布于 Hugging Face（2026年6月）。",
+      "section": "原始书籍 / 预训练语料"
+    },
+    {
+      "id": "ds-xihao1-traditional-chinese-medicine-knowledge-2025-1f0cb393",
+      "name": "xihao1/Traditional-Chinese-Medicine-Knowledge",
+      "type": "dataset",
+      "year": 2025,
+      "tags": [
+        "dataset",
+        "knowledge"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2025.07.11",
+      "orgs": [
+        "xihao1"
+      ],
+      "summary_zh": "整理自中医药基础理论与临床知识的结构化中医知识数据集，发布于 Hugging Face（2025年7月）。",
+      "section": "公开资料整理"
+    },
+    {
+      "id": "ds-lynricsy-traditionalchinesemedicine-benchmark-2025-aae872ba",
+      "name": "Lynricsy/TraditionalChineseMedicine-Benchmark",
+      "type": "dataset",
+      "year": 2025,
+      "tags": [
+        "dataset",
+        "benchmark",
+        "exam"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2025.07.04",
+      "orgs": [
+        "Lynricsy"
+      ],
+      "summary_zh": "中医药考试与专业能力评测基准数据集，发布于 Hugging Face（2025年7月），可用于评估大模型中医知识掌握水平。",
+      "section": "评测基准"
+    },
+    {
+      "id": "ds-sylvanl-traditional-chinese-medicine-exam-2024-84b5fa10",
+      "name": "SylvanL/Traditional-Chinese-Medicine-Exam",
+      "type": "dataset",
+      "year": 2024,
+      "tags": [
+        "dataset",
+        "exam"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Exam"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.10.25",
+      "orgs": [
+        "SylvanL"
+      ],
+      "summary_zh": "中医执业与专业考试题库数据集，发布于 Hugging Face（2024年10月），适用于中医药问答微调与考试评测。",
+      "section": "考试数据集"
+    },
+    {
+      "id": "ds-baai-industrycorpus2-medicine-health-psychology-2024-8156cad3",
+      "name": "BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine",
+      "type": "dataset",
+      "year": 2024,
+      "tags": [
+        "dataset",
+        "pretrain",
+        "corpus"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.09.15",
+      "orgs": [
+        "北京智源人工智能研究院（BAAI）"
+      ],
+      "summary_zh": "北京智源人工智能研究院（BAAI）IndustryCorpus2 行业语料库中的中医药专题子集（2024年9月发布），适用于中医药大模型预训练与领域适应。",
+      "section": "原始书籍 / 预训练语料"
+    },
+    {
+      "id": "hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a",
+      "name": "Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029",
+      "type": "model_hf",
+      "year": 2026,
+      "tags": [
+        "model",
+        "llm",
+        "huggingface"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.17",
+      "orgs": [
+        "Xxiao2023"
+      ],
+      "section": "Hugging Face 开源模型（精选）",
+      "summary_zh": "基于 Qwen3.5-9B-Instruct 面向中医药领域继续预训练（CPT）的开源中医大模型（2026年11月发布）。"
+    },
+    {
+      "id": "repo-kiang-tcml-2020-cdb6ca77",
+      "name": "kiang/tcml",
+      "type": "dataset",
+      "year": 2020,
+      "tags": [
+        "dataset",
+        "herb",
+        "license"
+      ],
+      "links": {
+        "代码": "https://github.com/kiang/tcml"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2020.01.21",
+      "orgs": [
+        "kiang"
+      ],
+      "summary_zh": "开源归档中国台湾地区卫生福利部门中药许可证数据库（Traditional Chinese Medicine License database）的历史与结构化记录。",
+      "section": "公开资料整理"
+    },
+    {
+      "id": "repo-liulun0826-oss-tcm-chain-2026-12069b47",
+      "name": "liulun0826-oss/TCM-Chain",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "llm",
+        "benchmark",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/liulun0826-oss/TCM-Chain"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.07.15",
+      "orgs": [
+        "liulun0826-oss"
+      ],
+      "summary_zh": "TCM-Chain 论文官方开源实现，提供面向可解释中医推理的大规模评测基准与神经符号基线方法。"
+    },
+    {
+      "id": "repo-lowryyyy-guizhi-tang-heterogeneous-graph-learnin-2026-769b5d37",
+      "name": "Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "kg",
+        "herb",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.17",
+      "orgs": [
+        "Lowryyyy"
+      ],
+      "summary_zh": "面向桂枝汤等精选归类中医知识图谱的异构图学习基准研究数据与分析代码仓库。"
+    },
+    {
+      "id": "repo-xli-025-sushanaidd-2026-bbf07fc9",
+      "name": "xli-025/SushanAIDD",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "agent",
+        "herb",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/xli-025/SushanAIDD"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.10.16",
+      "orgs": [
+        "xli-025"
+      ],
+      "summary_zh": "SushanAIDD 开源复现材料仓库，面向中医药领域的智能体自动化药物发现（Agent-Automated Drug Discovery）工作流。"
+    },
+    {
+      "id": "repo-able034-tcmseek-web-frontend-2026-28cfdd39",
+      "name": "Able034/TCMSeek-Web-Frontend",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "kg",
+        "ai",
+        "tool",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/Able034/TCMSeek-Web-Frontend"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.05.18",
+      "orgs": [
+        "Able034"
+      ],
+      "summary_zh": "TCMSeek 中医药数据平台前端开源仓库，支持中医知识图谱检索与 AI 辅助分析。"
+    },
+    {
+      "id": "repo-11010tianyi-awesome-traditional-chinese-medicine-2026-e68abb8f",
+      "name": "11010tianyi/awesome-Traditional_Chinese_medicine",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "network-pharmacology",
+        "herb",
+        "tool",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/11010tianyi/awesome-Traditional_Chinese_medicine"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.11",
+      "orgs": [
+        "11010tianyi"
+      ],
+      "summary_zh": "开源中医药知识检索、方剂分析、网络药理学与可视化原型工具仓库。"
+    },
+    {
+      "id": "repo-exrff-host-targets-for-six-traditional-chinese-m-2026-b1884873",
+      "name": "exrff/host-targets-for-six-traditional-Chinese-medicine-formulas",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "network-pharmacology",
+        "herb",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/exrff/host-targets-for-six-traditional-Chinese-medicine-formulas"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.02",
+      "orgs": [
+        "exrff"
+      ],
+      "summary_zh": "六种中药方剂宿主靶点功能注释与相似性检验论文的公开代码仓库。"
+    },
+    {
+      "id": "repo-l114514sh-cmyk-thz-tcm-dualview-manifold-2026-33b9a042",
+      "name": "l114514sh-cmyk/THz-TCM-DualView-Manifold",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "ai",
+        "herb",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/l114514sh-cmyk/THz-TCM-DualView-Manifold"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.11.20",
+      "orgs": [
+        "l114514sh-cmyk"
+      ],
+      "summary_zh": "面向中药材太赫兹时域光谱（THz-TDS）鉴别与跨基质验证的 Dual-View SW-MCUVE-Manifold 开源实现。"
+    },
+    {
+      "id": "repo-onanaona-provenance-tcm-graphrag-2026-864ad1c1",
+      "name": "ONANAONA/provenance-tcm-graphrag",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "llm",
+        "kg",
+        "benchmark",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/ONANAONA/provenance-tcm-graphrag"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.09",
+      "orgs": [
+        "ONANAONA"
+      ],
+      "summary_zh": "可溯源多源 GraphRAG 中医透明问诊研究的官方代码、评测基准与实验产物仓库。"
+    },
+    {
+      "id": "repo-skyfiredao-oh-my-tcmpowers-2026-e0a66c13",
+      "name": "skyfiredao/oh-my-tcmpowers",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "llm",
+        "agent",
+        "tool",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/skyfiredao/oh-my-tcmpowers"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.04.02",
+      "orgs": [
+        "skyfiredao"
+      ],
+      "summary_zh": "面向中医方剂、证候、脉象与穴位分析的开源 AI 技能集与智能体编排框架。"
+    },
+    {
+      "id": "repo-zskyai-rlhgt-2026-db198eb8",
+      "name": "zskyai/RLHGT",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "paper",
+        "kg",
+        "ai",
+        "herb",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/zskyai/RLHGT"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.12.08",
+      "orgs": [
+        "zskyai"
+      ],
+      "summary_zh": "基于强化学习引导异构图 Transformer（RLHGT）的中药成分-药材-靶点关联预测开源代码仓库。"
+    },
+    {
+      "id": "repo-dataclinictcm-zhongyaochat-2026-2871641f",
+      "name": "DataClinicTCM/ZhongyaoChat",
+      "type": "resource",
+      "year": 2026,
+      "tags": [
+        "llm",
+        "kg",
+        "tool",
+        "code"
+      ],
+      "links": {
+        "代码": "https://github.com/DataClinicTCM/ZhongyaoChat",
+        "主页": "https://dataclinictcm-zhongyaochat.share.connect.posit.cloud/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.09.14",
+      "orgs": [
+        "DataClinicTCM"
+      ],
+      "summary_zh": "ZhongyaoChat 开源可溯源 GraphRAG 平台，面向中医药文献挖掘与循证问答。"
+    },
+    {
+      "id": "repo-pinellia7ternata-tcm-symptom-ontology-v4-10-2026-d92753b6",
+      "name": "Pinellia7ternata/TCM-Symptom-Ontology-v4.10",
+      "type": "dataset",
+      "year": 2026,
+      "tags": [
+        "dataset",
+        "kg",
+        "ontology"
+      ],
+      "links": {
+        "代码": "https://github.com/Pinellia7ternata/TCM-Symptom-Ontology-v4.10"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.09.16",
+      "orgs": [
+        "Pinellia7ternata"
+      ],
+      "summary_zh": "中医症状本体（TCM-SO v4.10）大规模中英双语 OWL 2 本体仓库，涵盖 1,758 个中医症状类及 31 个临床维度。",
+      "section": "知识图谱"
+    },
+    {
+      "id": "expert-trial-lu-acupuncture-and-moxibustion-treatment-on-isch-2013-55876d7e",
+      "name": "Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke（NCT01806233）",
+      "type": "expert",
+      "year": 2013,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT01806233"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2013.03",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Shanghai University of Traditional Chinese Medicine"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT01806233，登记/启动时间 2013.03），研究主题为“Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke”。"
+    },
+    {
+      "id": "expert-trial-effect-of-acupuncture-on-patients-with-chronic-o-2017-0d3aba46",
+      "name": "Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial（NCT03169504）",
+      "type": "expert",
+      "year": 2017,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT03169504"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2017.05",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Henan University of Traditional Chinese Medicine"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03169504，登记/启动时间 2017.05），研究主题为“Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial”。"
+    },
+    {
+      "id": "expert-trial-clinical-study-on-the-effect-of-brucea-javanica-2023-479cacf7",
+      "name": "Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advanced Colorectal Cancer Who Failed to Receive Multi-line Treatment（NCT05897749）",
+      "type": "expert",
+      "year": 2023,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05897749"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2023.06.16",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Guang'anmen Hospital of China Academy of Chinese Medical Sciences"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05897749，登记/启动时间 2023.06.16），研究主题为“Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advanced Colorectal Cancer Who Failed to Receive Multi-line Treatment”。"
+    },
+    {
+      "id": "expert-trial-prospective-study-with-rct-designed-for-evaluati-2009-a780326e",
+      "name": "Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life in Patients With Advanced Cancer（NCT00964314）",
+      "type": "expert",
+      "year": 2009,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT00964314"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2009.02",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Ministry of Science and Technology of the People´s Republic of China"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT00964314，登记/启动时间 2009.02），研究主题为“Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life in Patients With Advanced Cancer”。"
+    },
+    {
+      "id": "expert-trial-detection-and-intervention-on-mild-moderate-chro-2011-6ba26904",
+      "name": "Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicine Treatment and Application（NCT01486186）",
+      "type": "expert",
+      "year": 2011,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT01486186"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2011.12",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Henan University of Traditional Chinese Medicine"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT01486186，登记/启动时间 2011.12），研究主题为“Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicine Treatment and Application”。"
+    },
+    {
+      "id": "expert-trial-acupuncture-for-functional-dyspepsia-a-functiona-2017-59dccf5b",
+      "name": "Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study（NCT02996604）",
+      "type": "expert",
+      "year": 2017,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT02996604"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2017.01",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Chengdu University of Traditional Chinese Medicine"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02996604，登记/启动时间 2017.01），研究主题为“Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study”。"
+    },
+    {
+      "id": "expert-trial-the-therapeutic-effect-and-standardization-of-mo-2022-32faa5b3",
+      "name": "The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis（NCT06173882）",
+      "type": "expert",
+      "year": 2022,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06173882"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2022.08.01",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Henan University of Traditional Chinese Medicine"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06173882，登记/启动时间 2022.08.01），研究主题为“The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis”。"
+    },
+    {
+      "id": "expert-trial-traditional-chinese-medicine-health-preservation-2023-0d120f6c",
+      "name": "Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled Trial（NCT05799586）",
+      "type": "expert",
+      "year": 2023,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05799586"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2023.08.01",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05799586，登记/启动时间 2023.08.01），研究主题为“Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled Trial”。"
+    },
+    {
+      "id": "expert-trial-acupuncture-for-diabetic-gastroparalysis-a-rando-2015-9ee19ba8",
+      "name": "Acupuncture for Diabetic Gastroparalysis: a Randomized Controlled Trial（NCT02594397）",
+      "type": "expert",
+      "year": 2015,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT02594397"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2015.12",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "The First Affiliated Hospital of Hunan University of Traditional Chinese Medicine"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02594397，登记/启动时间 2015.12），研究主题为“Acupuncture for Diabetic Gastroparalysis: a Randomized Controlled Trial”。"
+    },
+    {
+      "id": "expert-trial-electroacupuncture-for-sciatica-due-to-intervert-2012-0cde8ee4",
+      "name": "Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement（NCT02087462）",
+      "type": "expert",
+      "year": 2012,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT02087462"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2012.01",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Chengdu University of Traditional Chinese Medicine"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02087462，登记/启动时间 2012.01），研究主题为“Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement”。"
+    },
+    {
+      "id": "expert-trial-the-construction-of-precision-medicine-in-chines-2020-5b697d6c",
+      "name": "The Construction of Precision Medicine in Chinese Medicine（NCT04434924）",
+      "type": "expert",
+      "year": 2020,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT04434924"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2020.06.24",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "China Medical University Hospital"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT04434924，登记/启动时间 2020.06.24），研究主题为“The Construction of Precision Medicine in Chinese Medicine”。"
+    },
+    {
+      "id": "expert-trial-the-efficacy-and-safety-of-the-xue-fu-zhu-yu-cap-2017-fb5ae78d",
+      "name": "The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial（NCT03091634）",
+      "type": "expert",
+      "year": 2017,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT03091634"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2017.05.06",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Guang'anmen Hospital of China Academy of Chinese Medical Sciences"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03091634，登记/启动时间 2017.05.06），研究主题为“The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial”。"
+    },
+    {
+      "id": "expert-trial-effectiveness-of-tai-chi-and-acupuncture-in-the-2025-01fe6267",
+      "name": "Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women and the Analysis of Microstructural White Matter Alterations: a Non-inferiority Single-blind Randomized Controlled Trial（NCT06967909）",
+      "type": "expert",
+      "year": 2025,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06967909"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2025.01.01",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "The Hong Kong Polytechnic University"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06967909，登记/启动时间 2025.01.01），研究主题为“Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women and the Analysis of Microstructural White Matter Alterations: a Non-inferiority Single-blind Randomized Controlled Trial”。"
+    },
+    {
+      "id": "expert-trial-clinical-study-on-reducing-exacerbations-of-asth-2025-0f9ac01c",
+      "name": "Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on \"Winter Disease Cured in Summer\"（NCT06777472）",
+      "type": "expert",
+      "year": 2025,
+      "tags": [
+        "clinical-trial",
+        "rct",
+        "tcm"
+      ],
+      "links": {
+        "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06777472"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2025.07",
+      "venue": "ClinicalTrials.gov",
+      "orgs": [
+        "Cuiling Feng"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06777472，登记/启动时间 2025.07），研究主题为“Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on \"Winter Disease Cured in Summer\"”。"
+    },
+    {
+      "id": "expert-2026-2026-93187431",
+      "name": "国家中医药局 国家卫生健康委关于印发《医院中药饮片管理规范（2026版）》的通知",
+      "type": "expert",
+      "year": 2026,
+      "tags": [
+        "policy",
+        "quality-standard",
+        "herb"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-16/37948.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2026.04.16",
+      "venue": "国家中医药管理局 政策文件",
+      "orgs": [
+        "国家中医药管理局",
+        "国家卫生健康委员会"
+      ],
+      "section": "药典与质量规范",
+      "summary_zh": "国家中医药局与国家卫生健康委于2026年4月16日联合印发《医院中药饮片管理规范（2026版）》，对医疗机构中药饮片采购、验收、储存、调剂与煎煮质量管理作出系统规范。"
+    },
+    {
+      "id": "expert-zcwj-36037-2025-86069b51",
+      "name": "国务院办公厅关于提升中药质量促进中医药产业高质量发展的意见",
+      "type": "expert",
+      "year": 2025,
+      "tags": [
+        "policy",
+        "industry",
+        "herb"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-03-20/36037.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2025.03.20",
+      "venue": "国家中医药管理局 政策文件",
+      "orgs": [
+        "国务院办公厅",
+        "国家中医药管理局"
+      ],
+      "section": "药材与产业",
+      "summary_zh": "国务院办公厅于2025年3月20日印发文件，围绕中药材规范化种植、中药全产业链质量标准升级、科技创新与现代中医药产业高质量发展提出顶层部署。"
+    },
+    {
+      "id": "expert-2024-2024-bf2ceb9c",
+      "name": "国家中医药管理局关于印发《中医医院信息与数字化建设规范（2024版）》的通知",
+      "type": "expert",
+      "year": 2024,
+      "tags": [
+        "policy",
+        "standard",
+        "digital-tcm"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/guicaisi/zhengcewenjian/2024-12-13/35452.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.12.13",
+      "venue": "国家中医药管理局 政策文件",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "section": "标准",
+      "summary_zh": "国家中医药管理局于2024年12月13日印发《中医医院信息与数字化建设规范（2024版）》，明确中医医院电子病历、数据标准、智慧医疗与人工智能辅助应用建设要求。"
+    },
+    {
+      "id": "expert-zcwj-35436-2024-42c247b5",
+      "name": "国家中医药管理局关于加快推进中医优势专科建设的意见",
+      "type": "expert",
+      "year": 2024,
+      "tags": [
+        "policy",
+        "clinical-guideline"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2024-12-11/35436.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.12.11",
+      "venue": "国家中医药管理局 政策文件",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "section": "临床规范",
+      "summary_zh": "国家中医药管理局于2024年12月11日发布指导意见，部署国家与区域中医优势专科布局、临床诊疗方案优化、循证能力提升与专科人才培养。"
+    },
+    {
+      "id": "expert-2024-2024-108c74bb",
+      "name": "关于印发综合医院中医药工作指南（2024版）的通知",
+      "type": "expert",
+      "year": 2024,
+      "tags": [
+        "policy",
+        "clinical-guideline"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/zxyjhyssmzyys/zhengcewenjian/2024-09-19/34895.html",
+        "PDF": "http://www.natcm.gov.cn/d/file/p/2024/09-19/9e532f35cba27320f98b5b762afa6636.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.09.19",
+      "venue": "国家中医药管理局 政策文件",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "section": "临床规范",
+      "summary_zh": "国家中医药管理局等部门于2024年9月19日印发《综合医院中医药工作指南（2024版）》，规范综合医院中医临床科室建设、中西医协同诊疗机制与中药房管理，附官方全文 PDF。"
+    },
+    {
+      "id": "expert-zcwj-34860-2024-f0a7256d",
+      "name": "关于加快推进县级中医医院高质量发展的意见",
+      "type": "expert",
+      "year": 2024,
+      "tags": [
+        "policy",
+        "clinical-guideline",
+        "grassroots"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2024-09-12/34860.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.09.12",
+      "venue": "国家中医药管理局 政策文件",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "section": "临床规范",
+      "summary_zh": "国家中医药管理局等部门于2024年9月12日发布意见，提出加强县级中医医院专科建设、基层中医适宜技术推广、信息化水平提升与人才队伍建设的具体举措。"
+    },
+    {
+      "id": "expert-zcwj-34152-2024-0ed42267",
+      "name": "国家中医药管理局关于印发《中医药科技成果登记管理办法（修订）》的通知",
+      "type": "expert",
+      "year": 2024,
+      "tags": [
+        "policy",
+        "research-management"
+      ],
+      "links": {
+        "国家中医药管理局": "http://www.natcm.gov.cn/kejisi/zhengcewenjian/2024-05-27/34152.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-21",
+      "date": "2024.05.27",
+      "venue": "国家中医药管理局 政策文件",
+      "orgs": [
+        "国家中医药管理局"
+      ],
+      "section": "科研与项目",
+      "summary_zh": "国家中医药管理局于2024年5月27日印发修订后的《中医药科技成果登记管理办法》，规范中医药科研成果登记范围、审核流程、信息共享与转化应用。"
     }
   ]
 }
