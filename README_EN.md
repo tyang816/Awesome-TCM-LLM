@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 228 datasets, 615 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 228 datasets, 627 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -350,17 +350,17 @@ TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system p
 
 ## Papers
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 615 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 627 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (27)
-- **Multimodal** (59)
+- **Multimodal** (61)
 - **RAG / knowledge graphs** (93)
-- **Prescription** (53)
+- **Prescription** (55)
 - **Extraction / PLM** (11)
-- **Evaluation** (90)
+- **Evaluation** (93)
 - **Platforms / tools** (12)
-- **Other methods** (102)
-- **Before LLMs** (168)
+- **Other methods** (104)
+- **Before LLMs** (171)
 
 ## Datasets
 

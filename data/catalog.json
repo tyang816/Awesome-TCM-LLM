@@ -46098,6 +46098,274 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "license_note": "仅列题录与链接，复用条件请查出版方"
+    },
+    {
+      "id": "paper-pmid-41953554",
+      "name": "Advancing from Compliance to Innovation in Medical Education: a strategic roadmap for MEUs in colleges of Korean medicine based on FGI",
+      "title_zh": "韩医学院如何规划 AI 教学与质量改进",
+      "type": "resource",
+      "year": 2026,
+      "venue": "J Pharmacopuncture",
+      "doi": "10.3831/kpi.2026.29.1.106",
+      "summary_zh": "研究访谈了 12 家机构的相关人员，把教学管理分为满足认证要求、发展师资与质控、引入 AI 三个阶段。文章提供组织建设方案，未检验某个教学模型的效果。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3831/kpi.2026.29.1.106",
+        "Europe PMC": "https://europepmc.org/article/MED/41953554"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY-NC"
+    },
+    {
+      "id": "paper-pmid-41756384",
+      "name": "Machine learning-based prediction of herbal medicine response in functional dyspepsia: protocol for a randomized, assessor-blinded, multicenter trial",
+      "title_zh": "用机器学习预测消化不良患者对方药的反应能否经受临床检验",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Front Med (Lausanne)",
+      "doi": "10.3389/fmed.2026.1716891",
+      "summary_zh": "试验方案计划在两家韩医医院招募 100 人，检验模型在三种方剂之间预测个体反应的能力。文章介绍随机分组和评估者设盲方法，尚无试验结果。",
+      "tags": [
+        "protocol",
+        "prescription",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2026.1716891",
+        "Europe PMC": "https://europepmc.org/article/MED/41756384"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY"
+    },
+    {
+      "id": "paper-pmid-42134197",
+      "name": "Predicting depression in middle-aged adults using kidney deficiency questionnaire: an exploratory machine learning study",
+      "title_zh": "韩医肾虚问卷给抑郁筛查模型增加了哪些信息",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Explore (NY)",
+      "doi": "10.1016/j.explore.2026.103449",
+      "summary_zh": "研究使用 1,000 人的基线资料，结合肾虚问卷、社会支持和身体质量指数，预测受试者是否达到抑郁量表阈值。预测目标是量表分组，临床诊断还需单独评估。",
+      "tags": [
+        "clinical",
+        "evaluation",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.explore.2026.103449",
+        "Europe PMC": "https://europepmc.org/article/MED/42134197"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY-NC-ND"
+    },
+    {
+      "id": "paper-pmid-39897574",
+      "name": "Discovering the key symptoms for identifying patterns in functional dyspepsia patients: Doctor's decision and machine learning",
+      "title_zh": "韩医师和随机森林在辨证时看重的症状是否一致",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2024.101115",
+      "summary_zh": "研究把 21 名功能性消化不良患者的资料交给三名医生，再将医师指出的关键症状与随机森林的特征排序对照。样本较小，适合了解如何比较两套判断依据。",
+      "tags": [
+        "evaluation",
+        "clinical",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2024.101115",
+        "Europe PMC": "https://europepmc.org/article/MED/39897574"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY-NC-ND"
+    },
+    {
+      "id": "paper-pmid-41103915",
+      "name": "Integrating artificial intelligence into Korean medicine: Insights from neural and pulse signal analysis",
+      "title_zh": "神经信号和脉搏信号怎样帮助研究韩医辨证",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2025.101257",
+      "summary_zh": "这篇讨论文章关注不同医生对同一证候判断不一致的问题，讨论神经和脉搏信号能否提供可重复测量的信息。阅读时应区分作者提出的方向与引用研究的结果。",
+      "tags": [
+        "perspective",
+        "pulse",
+        "multimodal",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2025.101257",
+        "Europe PMC": "https://europepmc.org/article/MED/41103915",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41103915/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY-NC-ND"
+    },
+    {
+      "id": "paper-pmid-40004602",
+      "name": "Pattern Identification in Patients with Functional Dyspepsia Using Brain-Body Bio-Signals: Protocol of a Clinical Trial for AI Algorithm Development",
+      "title_zh": "用脑活动、脉搏和心电信号研究功能性消化不良辨证",
+      "type": "resource",
+      "year": 2025,
+      "venue": "J Clin Med",
+      "doi": "10.3390/jcm14041072",
+      "summary_zh": "研究方案拟将脑活动、脉搏波、皮肤电反应和心电图与韩医师辨证结果配对，用于开发预测算法。文章说明计划如何采集和比较信号，未报告模型准确率。",
+      "tags": [
+        "protocol",
+        "pulse",
+        "multimodal",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/jcm14041072",
+        "Europe PMC": "https://europepmc.org/article/MED/40004602",
+        "期刊": "https://www.mdpi.com/2077-0383/14/4/1072"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY"
+    },
+    {
+      "id": "paper-pmid-39518385",
+      "name": "Development of a Short-Form Hwa-Byung Symptom Scale Using Machine Learning Approaches",
+      "title_zh": "机器学习如何帮助缩短韩国火病症状量表",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Diagnostics (Basel)",
+      "doi": "10.3390/diagnostics14212419",
+      "summary_zh": "研究用 500 名韩国成年人的问卷比较不同题目组合，从原来的 15 项中筛出心理和躯体症状各一项。该研究的结论适用于这份问卷的精简任务。",
+      "tags": [
+        "evaluation",
+        "clinical",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/diagnostics14212419",
+        "Europe PMC": "https://europepmc.org/article/MED/39518385"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY"
+    },
+    {
+      "id": "paper-pmid-37443508",
+      "name": "A prospective observational study of optimal acupoint selection on patients with functional gastrointestinal disorders",
+      "title_zh": "如何记录韩医门诊辨证与选穴的关系",
+      "type": "resource",
+      "year": 2023,
+      "venue": "Medicine (Baltimore)",
+      "doi": "10.1097/md.0000000000034316",
+      "summary_zh": "作者计划在 15 家韩医诊所建立观察登记，分析功能性胃肠病不同证型与选穴记录之间的关系。此文是研究方案，未给出穴位优劣的结论。",
+      "tags": [
+        "protocol",
+        "acupuncture",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/md.0000000000034316",
+        "Europe PMC": "https://europepmc.org/article/MED/37443508"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY"
+    },
+    {
+      "id": "paper-pmid-36852049",
+      "name": "Compound-level identification of sasang constitution type-specific personalized herbal medicine using data science approach",
+      "title_zh": "方药的成分信息能否反映韩医四象分类",
+      "type": "resource",
+      "year": 2023,
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2023.e13692",
+      "summary_zh": "论文比较五种分类器，研究方药的成分信息能否区分四象类别，并用聚类检查哪些成分常一起出现。研究对象是方药记录中的分类关系。",
+      "tags": [
+        "herbal",
+        "prescription",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.heliyon.2023.e13692",
+        "Europe PMC": "https://europepmc.org/article/MED/36852049",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36852049/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY-NC-ND"
+    },
+    {
+      "id": "paper-pmid-36358954",
+      "name": "A Machine Learning Approach for Recommending Herbal Formulae with Enhanced Interpretability and Applicability",
+      "title_zh": "韩医方剂推荐模型怎样解释候选排序",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Biomolecules",
+      "doi": "10.3390/biom12111604",
+      "summary_zh": "研究结合多中心数据与既往病例，用 LIME 解释哪些症状影响排序。在症状记录不完整的病例中，首选命中率为 35%，前三候选包含原处方的比例为 89%。命中原处方与疗效是两个不同问题。",
+      "tags": [
+        "prescription",
+        "evaluation",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/biom12111604",
+        "Europe PMC": "https://europepmc.org/article/MED/36358954",
+        "期刊": "https://www.mdpi.com/2218-273X/12/11/1604"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY"
+    },
+    {
+      "id": "paper-pmid-36359575",
+      "name": "Comparison of Concordance between Chuna Manual Therapy Diagnostic Methods (Palpation, X-ray, Artificial Intelligence Program) in Lumbar Spine: An Exploratory, Cross-Sectional Clinical Study",
+      "title_zh": "韩医推拿评估中触诊、读片与 AI 辅助读片的一致性",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Diagnostics (Basel)",
+      "doi": "10.3390/diagnostics12112732",
+      "summary_zh": "这项 100 人的横断面研究比较腰椎触诊、专家和非专家读片，以及非专家使用 AI 辅助读片时的判断一致性。研究评估的是观察者之间的判断差异。",
+      "tags": [
+        "evaluation",
+        "multimodal",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/diagnostics12112732",
+        "Europe PMC": "https://europepmc.org/article/MED/36359575"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY"
+    },
+    {
+      "id": "paper-pmid-33665087",
+      "name": "Machine learning-based prediction of Sasang constitution types using comprehensive clinical information and identification of key features for diagnosis",
+      "title_zh": "哪些特征影响韩医四象体质分类",
+      "type": "resource",
+      "year": 2021,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2020.100668",
+      "summary_zh": "研究用多中心资料比较四种分类方法。身体测量、性格和寒热信息对分类影响较大，表现最好的模型平均 F1 约为 0.60，表明该任务仍有较大的误差。",
+      "tags": [
+        "evaluation",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2020.100668",
+        "Europe PMC": "https://europepmc.org/article/MED/33665087"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC: CC BY-NC-ND"
     }
   ]
 }

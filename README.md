@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 161 条新闻、125 个模型、201 篇综述、109 件专利、228 个数据集、615 篇方法论文、192 门公开课、[101 条专家资料](wiki/Expert.md)，以及 [519 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
+开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 161 条新闻、125 个模型、201 篇综述、109 件专利、228 个数据集、627 篇方法论文、192 门公开课、[101 条专家资料](wiki/Expert.md)，以及 [519 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
 
 [项目页](https://tcmlm.cn/) · [中文项目页](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
 
@@ -350,17 +350,17 @@
 
 ## 论文
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 615 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 627 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（27）：问诊流程、多智能体
-- **多模态 / 四诊**（59）：舌、面、脉
+- **多模态 / 四诊**（61）：舌、面、脉
 - **RAG / 知识图谱**（93）：检索和医案、方剂图谱
-- **处方 / 组方**（53）：荐药、组方、药对
+- **处方 / 组方**（55）：荐药、组方、药对
 - **抽取 / 编码器**（11）：NER、关系抽取、BERT 类编码器
-- **评测论文**（90）：基准和考试；要下载评测集走「数据集」
+- **评测论文**（93）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（12）：编目、门户、可运行工具
-- **其他方法**（102）：对齐、提示、专科任务
-- **更早的工作**（168）：专家系统、舌脉、本体、早期编码器
+- **其他方法**（104）：对齐、提示、专科任务
+- **更早的工作**（171）：专家系统、舌脉、本体、早期编码器
 
 ## 数据集
 

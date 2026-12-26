@@ -6623,3 +6623,39 @@ surv-pmid-41508193:
 surv-pmid-39099369:
   name_en: Application scenario design and prospect of generative artificial intelligence (AI) in intelligent manufacturing and supply chain of traditional Chinese medicine
   summary_en: This review maps generative AI tasks to batch records, quality reports and supplier files. Its examples cover field extraction, semantic search and drafting, with proposed uses distinguished from deployed systems.
+paper-pmid-41953554:
+  name_en: 'Advancing from Compliance to Innovation in Medical Education: a strategic roadmap for MEUs in colleges of Korean medicine based on FGI'
+  summary_en: Focus groups across 12 institutions informed a plan for Korean medicine education units. The proposed stages cover accreditation, faculty development and quality control, then AI integration.
+paper-pmid-41756384:
+  name_en: 'Machine learning-based prediction of herbal medicine response in functional dyspepsia: protocol for a randomized, assessor-blinded, multicenter trial'
+  summary_en: This randomized trial protocol plans to enroll 100 people at two Korean medicine hospitals to assess predicted responses to three formulas. It describes allocation and assessor blinding, with outcomes still to be collected.
+paper-pmid-42134197:
+  name_en: 'Predicting depression in middle-aged adults using kidney deficiency questionnaire: an exploratory machine learning study'
+  summary_en: Using baseline data from 1,000 adults, the study combines a Korean medicine questionnaire with social support and body mass index to predict a depression screening threshold. The outcome is a scale score category.
+paper-pmid-39897574:
+  name_en: 'Discovering the key symptoms for identifying patterns in functional dyspepsia patients: Doctor''s decision and machine learning'
+  summary_en: Three practitioners reviewed 21 functional dyspepsia cases. The authors compared the symptoms they prioritized with feature importance from random forests, illustrating a small-sample approach to comparing decision criteria.
+paper-pmid-41103915:
+  name_en: 'Integrating artificial intelligence into Korean medicine: Insights from neural and pulse signal analysis'
+  summary_en: This commentary considers whether neural and pulse signals can add reproducible measurements to pattern identification. It discusses earlier evidence and directions for future research.
+paper-pmid-40004602:
+  name_en: 'Pattern Identification in Patients with Functional Dyspepsia Using Brain-Body Bio-Signals: Protocol of a Clinical Trial for AI Algorithm Development'
+  summary_en: The protocol proposes matching brain activity, pulse waves, skin conductance and ECG data with clinicians’ pattern assessments. It defines a data collection plan for a future classifier.
+paper-pmid-39518385:
+  name_en: Development of a Short-Form Hwa-Byung Symptom Scale Using Machine Learning Approaches
+  summary_en: Using survey data from 500 Korean adults, the researchers compared item subsets and reduced a 15-item Hwa-byung scale to one psychological and one physical symptom item.
+paper-pmid-37443508:
+  name_en: A prospective observational study of optimal acupoint selection on patients with functional gastrointestinal disorders
+  summary_en: A prospective registry protocol plans to study links between pattern assessments and recorded point selections across 15 Korean medicine clinics. It does not report comparative outcomes.
+paper-pmid-36852049:
+  name_en: Compound-level identification of sasang constitution type-specific personalized herbal medicine using data science approach
+  summary_en: Five classifiers examine whether chemical profiles of herbal medicines distinguish Sasang categories. Clustering explores which components occur together across the records.
+paper-pmid-36358954:
+  name_en: A Machine Learning Approach for Recommending Herbal Formulae with Enhanced Interpretability and Applicability
+  summary_en: The study uses LIME to explain rankings. In cases with incomplete symptom records, the recorded prescription ranked first 35% of the time and in the top three 89% of the time. These metrics measure agreement with records.
+paper-pmid-36359575:
+  name_en: 'Comparison of Concordance between Chuna Manual Therapy Diagnostic Methods (Palpation, X-ray, Artificial Intelligence Program) in Lumbar Spine: An Exploratory, Cross-Sectional Clinical Study'
+  summary_en: This cross-sectional study of 100 participants compares agreement across lumbar palpation, expert and non-expert radiograph readings, and AI-assisted readings by non-experts in Chuna assessment.
+paper-pmid-33665087:
+  name_en: Machine learning-based prediction of Sasang constitution types using comprehensive clinical information and identification of key features for diagnosis
+  summary_en: Four classifiers were compared on multicenter Sasang records. Body measurements, personality and cold–heat information contributed to classification. The best model’s mean F1 was about 0.60.
