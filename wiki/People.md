@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 606 份人物档案。已单列 268 份校方导师依据，其中博士生导师 155 份、硕士生导师 113 份。每人只列一个核到的层次，可能还具备其他资格。
+共 608 份人物档案。已单列 269 份校方导师依据，其中博士生导师 155 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 268 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 269 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@
 | 重庆 | 西南大学 | [李莉](https://cis.swu.edu.cn/info/1184/4082.htm) | — |
 | 重庆 | 重庆中医药学院中医学院 | — | [任毅](https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2680/page.htm) · [刘华宝](https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2677/page.htm) · [洪蕾](https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2678/page.htm) |
 | 重庆 | 重庆中医药学院中西医结合学院 | [庄静](https://www.cqctcm.edu.cn/zxyjh/2026/0915/c538a10969/page.htm) | — |
-| 四川 | 成都中医药大学 | — | [张鹏飞](https://dzy.cmc.edu.cn/info/1061/2697.htm) · [王德贤](https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm) · [谭超群](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550) |
+| 四川 | 成都中医药大学 | — | [叶莹](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347) · [张鹏飞](https://dzy.cmc.edu.cn/info/1061/2697.htm) · [王德贤](https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm) · [谭超群](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550) |
 | 贵州 | 贵州中医药大学 | — | [江洪](https://yaoxue.gzy.edu.cn/info/1383/3020.htm) · [肖巧巧](https://yaoxue.gzy.edu.cn/info/1458/3695.htm) · [胡成刚](https://yaoxue.gzy.edu.cn/info/1458/3599.htm) · [郭正红](https://yaoxue.gzy.edu.cn/info/1458/3571.htm) |
 | 贵州 | 贵阳道生健康产业有限公司 | — | [张建锋](https://yaoxue.gzy.edu.cn/info/1458/3562.htm) |
 | 云南 | 云南中医药大学 | [张超](https://dym.ynucm.edu.cn/info/1011/1049.htm) · [钱子刚](https://dym.ynucm.edu.cn/info/1011/1049.htm) | — |
@@ -996,9 +996,9 @@
 
 <a name="catalog-topic-23"></a>
 
-## 四川（9）
+## 四川（11）
 
-### 成都中医药大学（9）
+### 成都中医药大学（10）
 
 - **温川飙** 成都中医药大学博士生导师。团队建设中医药 AI 模型高质量数据集，并做中医药人工智能 AIGC；数据集入选人工智能医疗器械揭榜挂帅。 [成都中医药大学] [[招生](https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds)] [[新闻](https://www.cdutcm.edu.cn/info/1074/138321.htm)] [[论坛](https://www.cdutcm.edu.cn/info/1074/136241.htm)]
 - **陈伟** 成都中医药大学讲席教授。团队发布中药全产业链大模型本草智库，覆盖药材基因、成分靶点和知识图谱。 [成都中医药大学] [[新闻](https://www.cdutcm.edu.cn/info/1080/4591.htm)]
@@ -1009,6 +1009,11 @@
 - **张艺** 成都。成都中医药大学民族医药学术传承创新研究中心博士生导师。主持西南少数民族医药文献数据库，对象包括藏、傣、彝、苗等文献，团队建成藏医药古籍和《四部医典》地理信息平台。 [成都中医药大学] [[主页](https://www.cdutcm.edu.cn/info/1080/52121.htm)] [[新闻](http://hgxy.hunnu.edu.cn/info/1175/5651.htm)]
 - **张鹏飞** 成都医学院导师页列为成都中医药大学副研究员。方向包括中医药机器学习、多模态数据融合和医工交叉。 [成都中医药大学智能医学学院] [硕导 · 核查 2026-12-26](https://dzy.cmc.edu.cn/info/1061/2697.htm) [[主页](https://dzy.cmc.edu.cn/info/1061/2697.htm)]
 - **谭超群** 学院研究生师资页列在中医药人工智能方向。具有工学背景，研究中药与人工智能的交叉应用。 [成都中医药大学智能医学学院] [硕导 · 核查 2026-12-26](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550) [[主页](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550)]
+- [*成都中医药大学*] **叶莹** 校方列为中医临床基础方向硕士生导师。研究仲景辨证思维和中医文本处理，参与病历语料标注与中医文本信息抽取综述。 [成都中医药大学] [硕导 · 核查 2026-12-27](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347) [[导师主页](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347)] [[病历语料论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7132896/)] [[信息抽取综述](https://pubmed.ncbi.nlm.nih.gov/35600940/)]
+
+### 成都信息工程大学（1）
+
+- [*成都信息工程大学*] **王亚强** 研究如何从医生自由书写的病历里识别症状，关注如何用少量人工标注训练模型。学校还介绍了他负责的中西医资料对照项目。 [成都信息工程大学] [[学院英文页](https://rjgcxyen.cuit.edu.cn/info/1003/1568.htm)] [[学校项目报道](https://www.cuit.edu.cn/info/1007/15889.htm)] [[病历语料论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7132896/)] [[信息抽取综述](https://pubmed.ncbi.nlm.nih.gov/35600940/)]
 
 <a name="catalog-topic-24"></a>
 

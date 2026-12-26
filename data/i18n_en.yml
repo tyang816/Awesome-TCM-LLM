@@ -640,7 +640,7 @@ hf-tcmchat:
   summary_en: TCMChat weights.
 hf-zhongjing:
   title_en: ZhongJing
-  summary_en: Both listings contain adapter weights. Check each base model separately. The 13B repository requires access steps. The smaller variant has moved to CMLM.
+  summary_en: The 13B release requires access approval. ZhongJing 2 uses a LoRA file for Qwen1.5-1.8B-Chat. Three listings have matching weight, configuration and README identifiers and count as one release.
 hf-medchatzh:
   title_en: medchatzh
   summary_en: Baichuan-7B weights adapted for Chinese medicine consultations. The project notice limits use to non-commercial research.
@@ -924,7 +924,7 @@ tcmd:
 bsg-qa:
   summary_en: Intelligent QA system for TCM based on a BSG deep-learning model (prescription and materia medica cases).
 acubert:
-  summary_en: ACUBERT for meridian entity recognition and classification in acupuncture indication knowledge bases.
+  summary_en: The study drew 54,593 distinct entities from 82 acupuncture books for meridian classification and compared ACUBERT with support vector machines and random forests.
 fcst-tcm-aug:
   summary_en: Knowledge augmentation for TCM LLMs — a graph built from ~100k classical formulas preserving prescription structure.
   orgs_en:
@@ -972,9 +972,9 @@ kg-tcm-re-2016:
 tcmpr-2022:
   summary_en: Herb-symptom knowledge graph (~18k entities / ~100k relations) plus subnetwork term mapping and a CNN for prescription recommendation.
 tcm-clinical-ner:
-  summary_en: Fine-grained entity-recognition corpus built from TCM clinical records.
+  summary_en: Three annotators worked through five rounds on 10,197 clinical record fragments, using 13 types in four groups. The mean agreement of 0.936 measures consistency among people.
 tcm-symptom-ner:
-  summary_en: Supervised methods for symptom name recognition in free-text TCM clinical records.
+  summary_en: The authors compared labelling schemes and sequence classifiers for finding symptom names in free-text chief complaints. The paper appeared online in 2013 and in volume 47 in 2014.
 surv-han2026:
   summary_en: The review searched seven databases through May 2025 and included 27 studies, 21 in English and six in Chinese. Ten addressed knowledge queries, 13 diagnostic assistance and four benchmarking. A Word supplement accompanies the review.
 surv-yao2026:
@@ -1628,7 +1628,7 @@ acukg:
 kampobench:
   summary_en: 'Physician-reviewed Kampo consultation benchmark: 74 scenarios and 310 dialogue-level criteria, scoring application rather than exam recall.'
 tkm-cpx-agent:
-  summary_en: LLM plus retrieval-augmented generation and multimodal cues to automate traditional Korean medicine CPX scenarios; validated by 10 experts.
+  summary_en: A language model, retrieval and multimodal cues generated Korean medicine examination scenarios. Ten experts rated the scenarios 4.61 out of 5 on average.
 sdt-treat-bench:
   summary_en: Scientific Data benchmark for evaluating syndrome differentiation and treatment in large language models.
 tcm-llm-practice-cm:
@@ -1646,7 +1646,7 @@ acu-cases-kg:
 acu-llm-eswa:
   summary_en: Studies compensation mechanisms of large language models in acupuncture clinical decision-making.
 acu-llm-jmir:
-  summary_en: Compares ChatGPT, DeepSeek, and physician-generated acupuncture treatment plans.
+  summary_en: Blinded experts assessed five sets of acupuncture plans from physicians, ChatGPT and DeepSeek, including language differences between Chinese and English prompts. The scores concern the plans.
 tcm-instr-ft-dlut:
   summary_en: Instruction fine-tuning of large language models for TCM.
 tcm-syndrome-ft:
@@ -2049,7 +2049,7 @@ anderation-incompat:
 tcm-lbd-adverse:
   summary_en: Literature-based search for TCM alternatives that may lessen adverse reactions of western drugs, with depression treatment as the case.
 kemre:
-  summary_en: Knowledge-enhanced relation extraction from Chinese medicine instruction texts.
+  summary_en: KeMRE combines sentences from medicine instructions with external knowledge to classify relations. Check which evidence appears in the text itself.
 tcm-ml-safety:
   summary_en: Random-forest safety scoring of 127 bioactive compounds from 24 herbs, drawn from TCMSP, TCMID, PubChem, and ChEMBL, with separate weights for FDA, EMA, and CFDA priorities.
 biobert-hdi:
@@ -2114,7 +2114,7 @@ ds-tcm-term-enzh:
   summary_en: The team consolidated 16,189 records from a publisher, WHO Western Pacific and WFCMS into 8,975 terms in 56 categories. Version 2 has four listed creators. The paper lists six authors.
 ds-km-exam:
   name_en: Korean medicine examination data for healthy adults
-  summary_en: The study documents a multi-year collection of Korean medicine examinations in healthy adults. The authors cite privacy restrictions and require requests to the corresponding author.
+  summary_en: The protocol covers 11,036 healthy adults at six Korean hospitals. Access to participant records requires contacting the corresponding author.
 tcm-symptom-norm:
   summary_en: Automatically maps symptom names in TCM electronic records onto a unified terminology, so mining can use clinical records rather than only manually extracted formulas.
 tcm-symptom-norm-ccis:
@@ -2160,7 +2160,7 @@ ds-herb-hetnet:
   name_en: Heterogeneous networks of Chinese medicines
   summary_en: The Dryad record links heterogeneous network data to the companion paper. Cite version 6 of the 2024 data deposit independently of the later journal article.
 surv-team-ehr-standards:
-  summary_en: Scoping review of English reports from January 2016 to March 2026 on how Korean medicine, TCM, and Kampo concepts are mapped into mainstream health-informatics standards.
+  summary_en: The review included 10 studies from 16,763 records, seven on Chinese and three on Korean medicine. Its English-language scope limits conclusions about Kampo.
 surv-acupoint-dl:
   summary_en: Review of deep-learning acupoint localization, grouped by body region, architecture, strategy, and image modality, including datasets and metrics.
 surv-acupoint-cad:
@@ -2331,11 +2331,11 @@ tcmlm-pr:
 tcmpcsd-bert:
   summary_en: Identifies TCM syndrome types from free text in electronic records of people with pancreatic cancer. JMIR Formative Research, 2025.
 dg-spantcm:
-  summary_en: Recognizes nested entities in traditional Chinese medicine electronic medical records, such as a symptom and the body site it belongs to. Scientific Reports, 2025.
+  summary_en: A symptom phrase can contain a shorter anatomical term. DG-SpanTCM detects nested spans and addresses class imbalance in electronic records.
 tcm-ner-distill:
-  summary_en: Knowledge distillation for named-entity recognition in traditional Chinese medicine, moving the skill into a smaller model. Scientific Reports, 2026.
+  summary_en: A teacher model transferred entity knowledge to a smaller system. TBTC reached 77.01% F1 on StudentDataset, 6.67 percentage points above its counterpart without distillation.
 tcm-span-ds-ner:
-  summary_en: Span-level named-entity extraction for traditional Chinese medicine, trained with distant supervision. JMIR Medical Informatics, 2021.
+  summary_en: Terms can be missing from automatic labels. The method periodically filters likely false negatives and reports 77.34% F1 on a manually annotated evaluation set.
 gam-tcm-cdss:
   summary_en: Validation of an artificial-intelligence assistive diagnostic system for traditional Chinese medicine. JMIR Medical Informatics, 2020.
 cpm-rx-monitor:
@@ -2349,7 +2349,7 @@ dhhngdp-dosage:
 imgateway-hdi:
   summary_en: Evidence-based monographs of Chinese herb–drug interactions for a clinical decision-support database. Evidence-Based Chinese Medicine and Technology Assessment, 2026.
 ccrin-tcm-emr:
-  summary_en: Joint named-entity and relation extraction for traditional Chinese medicine clinical text, with a character-level convolutional recurrent network. Artificial Intelligence in Medicine, 2026.
+  summary_en: The model predicts terms and relations in the same pass. The authors tested it on NYT and TCM-cases. Only the latter represents TCM cases.
 lip-color-svm:
   summary_en: Classifies lip color for traditional Chinese medicine inspection with multi-class support vector machines. BMC Complementary and Alternative Medicine, 2012.
 face-control-transformer:
@@ -8059,7 +8059,7 @@ hf-nycu-tcm-sd-reranker:
   - NYCU-CGI-LLM
 hf-cmll-zhongjing-3-v2:
   name_en: ZhongJing 3 1.5B V2 (CMLL)
-  summary_en: V2 is based on Qwen2.5-1.5B-Instruct. The original gated release and V2 each list two distinct weight shards. The DOI identifies the earlier release.
+  summary_en: V2 is based on Qwen2.5-1.5B-Instruct. The original gated release and V2 each list two distinct weight shards. The DOI identifies the earlier release. A third party lists a Q8_0 conversion.
   orgs_en:
   - CMLL
 hf-cmll-zhongjing-2:
@@ -8079,7 +8079,7 @@ hf-attenunet-tongue:
   - Jiahao123
 hf-cptlight-shennong:
   name_en: SHENNONG traditional medicine text models
-  summary_en: The authors report tuning the 1.5B model on 88,082 examples of traditional medicine and describe scoring limitations for a 200-question test. The smaller 0.5B release is separate.
+  summary_en: The authors report tuning the 1.5B model on 88,082 examples of traditional medicine and describe scoring limitations for a 200-question test. The smaller 0.5B release is separate. A third party lists 12 GGUF files including F16.
   orgs_en:
   - cptlight
 hf-bazaar-medicinal-plant:
@@ -9726,3 +9726,43 @@ patent-jp7807836b2:
 patent-jp7807837b2:
   summary_en: The proposal uses a time-frequency image of the pulse. Its Japanese title matches grant 7807836, but the application and family identifiers differ.
   name_en: Matching pulse spectrograms to Kampo candidates
+paper-pmid-22101128:
+  summary_en: The study starts from free-text records and evaluates individual processing steps alongside the final classification. Online publication was in 2011 and the issue appeared in 2012.
+  name_en: A framework and its empirical study of automatic diagnosis of traditional Chinese medicine utilizing raw free-text clinical records
+paper-pmid-38727475:
+  summary_en: Three rounds of expert consultation reduced 175 candidate indicators to 73. Six Korean hospitals collected data from 11,036 healthy adults over four years.
+  name_en: Establishment of a Dataset for the Traditional Korean Medicine Examination in Healthy Adults
+paper-pmid-29065612:
+  summary_en: A sentence classifier precedes a medication name tagger. The authors report F1 scores of 93.5% for traditional Chinese drug names and 91.7% for Western drug names.
+  name_en: A Novel Approach towards Medical Entity Recognition in Chinese Clinical Text
+paper-pmid-36248956:
+  summary_en: MT-CGAN addresses term recognition with limited annotations across different kinds of TCM literature. Compare source genres and entity classes separately.
+  name_en: A Multigranularity Text Driven Named Entity Recognition CGAN Model for Traditional Chinese Medicine Literatures
+paper-pmid-38303474:
+  summary_en: The authors model text and entities with a heterogeneous graph and BERT. On a TCM relation extraction dataset they report 86.99% precision and 87.40% F1.
+  name_en: A study on pharmaceutical text relationship extraction based on heterogeneous graph neural networks
+survey-pmid-35600940:
+  summary_en: The review covers information extraction from TCM texts in 2010–2021, highlighting limited reference annotations, inconsistent terminology and overlapping relation types.
+  name_en: 'Information Extraction from the Text Data on Traditional Chinese Medicine: A Review on Tasks, Challenges, and Methods from 2010 to 2021'
+person-cuit-wang-yaqiang:
+  summary_en: Studies symptom recognition and weak supervision for clinical text. His university also documents a project on aligning Chinese and Western medical information.
+  orgs_en:
+  - Chengdu University of Information Technology
+  name_en: Yaqiang Wang
+person-cdutcm-ye-ying:
+  summary_en: The faculty profile lists a master’s supervisor in clinical foundations of Chinese medicine. Her work spans classical reasoning, corpus annotation and information extraction.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  name_en: Ying Ye
+ds-chengdu-ner-fragments:
+  summary_en: The 10,197 records are fragments of clinical notes. The paper reports 13 entity types, 1,104 entities and 67,799 tokens. Contact the corresponding author with a reasonable request.
+  name_en: Chengdu fine-grained TCM clinical record fragments
+ds-dg-spantcm-retrospective:
+  summary_en: This retrospective corpus supports nested entity recognition. Access is subject to institutional and privacy agreements and requires a request to the corresponding author. CMeEE is separate.
+  name_en: DG-SpanTCM retrospective records for nested entities
+ds-tcm-ner-three-banks:
+  summary_en: The three corpora cover herbs, formulas and cases. The annotations are not posted publicly. Academic researchers can request access. Code, configurations and experiment settings also require contacting the authors.
+  name_en: HerbBank, FormulaBank and CaseBank corpora
+ds-acu-ikd:
+  summary_en: The authors used terms from acupuncture texts to study meridian assignment. The article links to a sign-in page. Registration, export conditions and model weight access remain unverified.
+  name_en: ACU-IKD acupuncture indication knowledge base

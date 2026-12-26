@@ -13,19 +13,19 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 408 | 获取条件 Access 408 · 许可备注 Licence notes 408 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 412 | 获取条件 Access 412 · 许可备注 Licence notes 412 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 148 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 223 | 同族号 222 | 族号待查 1 |
-| [人物 · People](People.md) | 606 | 单列校方导师依据 268 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 955 | 附代码 65 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 228 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [人物 · People](People.md) | 608 | 单列校方导师依据 269 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 960 | 附代码 65 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 229 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 222 patents. 268 profiles have separate supervision evidence. 43 of 43 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 222 patents. 269 profiles have separate supervision evidence. 43 of 43 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -77,7 +77,7 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 30</summary>
+<summary>使用前需核对发布页 · Check with the provider · 31</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
@@ -98,6 +98,7 @@ Each entry has access and rights notes. Some require an application or have only
 | 标准化舌象病理标注数据集 | 2026-12-26 |  [[论文](https://arxiv.org/abs/2507.18288)] [[数据](https://doi.org/10.5061/dryad.1c59zw48r)] [[代码](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset)] [[期刊论文](https://doi.org/10.62762/bish.2026.303296)] [[期刊配套项目](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)] |
 | tw-tcm | — |  [[数据集](https://huggingface.co/datasets/minyichen/tw-tcm)] |
 | 中医典籍与教材文本 · 21 份 Markdown | 2026-12-26 |  [[数据集](https://huggingface.co/datasets/wobure/zhongyi-books)] |
+| ACU-IKD 针灸适应证知识库 | 2026-12-27 |  [[论文](https://doi.org/10.1093/database/baae083)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11363959/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39213389/)] |
 | 中药植物基因组数据库 2.0 | 2026-12-27 |  [[网站](https://cbcb.cdutcm.edu.cn/TCMPG2/)] [[DOI](https://doi.org/10.48130/mpb-0024-0004)] [[TCMPG v1](https://doi.org/10.1093/hr/uhac060)] [[PubMed 初版](https://pubmed.ncbi.nlm.nih.gov/35591924/)] [[初版全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9113410/)] |
 | 中医证候标准化数据库 | 2026-12-27 |  [[网站](http://tcmssd.ratcm.cn/)] [[DOI](https://doi.org/10.1016/j.phymed.2024.155486)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38471316/)] |
 | Tianchi 532222 · ABL-TCM Table 6 | 2026-12-27 |  [[天池](https://tianchi.aliyun.com/competition/entrance/532222)] [[复现说明](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md)] [[划分索引](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/main/new_data/split_indices.json)] [[论文](https://doi.org/10.1109/access.2024.3454278)] |

@@ -1376,6 +1376,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('从论文提取关系', 'Extract relations from papers')} | "
                      f"[TFDR]({tfdr}) · [MHDR]({mhdr}) | "
                      f"[{t('方剂与单味药语料对照', 'Compare formula and herb corpora')}]({guide}) |")
+    clinical = index.get("tcm-clinical-ner", {}).get("links", {}).get("DOI")
+    nested = index.get("dg-spantcm", {}).get("links", {}).get("DOI")
+    if clinical and nested:
+        guide = "data/research/2026-12-27-clinical-text-and-versions.md"
+        lines.append(f"| {t('从病历中找出术语', 'Recognise clinical terms')} | "
+                     f"[{t('人工标注', 'Annotation')}]({clinical}) · [DG-SpanTCM]({nested}) | "
+                     f"[{t('比较标注方法和数据申请条件', 'Compare tasks and data access')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

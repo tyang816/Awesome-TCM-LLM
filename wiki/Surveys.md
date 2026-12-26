@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 228 篇，按年份排列。
+共 229 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -111,7 +111,7 @@
 - [*Communications in Computer and Information Science (Springer)*] **多模态大模型驱动舌脉面诊智能化综述（Springer 书章）** 唯一以「多模态LLM×四诊感知」为题的综述性文本，覆盖舌/脉/面诊智能化（Springer CCIS 会议书章，评审强度低于期刊） [Chinese Academy of Social Sciences，Institute of Ethnology and Anthropology，University of Chinese Academy of Social Sciences] [[DOI](https://doi.org/10.1007/978-981-95-7299-1_15)]
 - [*中华中医药学刊*] **人工智能赋能中医数字化诊断：现状与挑战（中华中医药学刊）** 短文，写人工智能在中医数字化诊断里能做什么，也写了数据质量、说得清说不清、以及和中医理论怎么接上。刊在《中华中医药学刊》。 [[DOI](https://doi.org/10.13193/j.issn.1673-7717.2026.01.004)]
 - [*Chinese Medicine*] **中医为何需要可解释人工智能** 认为中医人工智能的障碍不只是预测分数，而是数据驱动模型和证候、病机这类理论推理对不上，所以需要可解释性。 [[DOI](https://doi.org/10.1186/s13020-026-01455-4)]
-- [*Healthcare*] **东亚传统医学如何进入国际卫生信息标准** 范围综述：检索 2016 年 1 月至 2026 年 3 月的英文文献，看韩医、中医和汉方概念怎样映射进主流卫生信息标准。 [[DOI](https://doi.org/10.3390/healthcare14183011)]
+- [*Healthcare*] **东亚传统医学如何进入国际卫生信息标准** 研究从 16,763 条记录中选出 10 项研究，7 项涉及中医，3 项涉及韩医。检索限于英文资料，不能据此推断日本汉方没有相关工作。 [[DOI](https://doi.org/10.3390/healthcare14183011)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42793550/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13606419/)]
 - [*Zhongguo Zhen Jiu*] **人工智能如何参与针灸基础研究** 从文献整理到实验资料分析梳理人工智能可以参与的环节。适合按研究阶段检索方法，引用时注意在线与卷期年份的区别。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41558714/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20250131-k0002)]
 - [*Integrative Medicine Research*] **Yao et al. 2026: LLM 与循证中医整合（Scoping Review）** PRISMA scoping review，纳入 12 篇（2022-11 至 2026-01），覆盖 LLM 循证中医的证据生成、合成与转化 [University of Geneva，中国医学科学院，Gansu University of Traditional Chinese Medicine，Lanzhou University] [[DOI](https://doi.org/10.1016/j.imr.2026.101349)]
 - [*Journal of Pharmaceutical Analysis*] **Xu et al. 2026: 基于 LLM 的中医智能问答系统综述** 中医智能问答系统谱系综述（KG-QA→LLM-QA、RAG） [天津大学，Tianjin haihe hospital] [[DOI](https://doi.org/10.1016/j.jpha.2025.101406)]
@@ -228,10 +228,11 @@
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 4</summary>
+<summary>2022 · 5</summary>
 
 - [*Frontiers in Pharmacology*] **人工智能在补充替代医学中的应用：系统性范围综述** Chu、Youn 通讯等按 JBI 和 PRISMA-ScR 梳理人工智能在补充替代医学中的应用，检索三个英文库，终选 32 篇，主要涉及针灸、舌唇诊和草药。这是系统性范围综述，不是元分析。正文、流程图和表 1 的计数不完全一致。未见新代码或新数据。许可为 CC BY。 [仁川 Daecheong Public Health Subcenter，庆熙大学研究生院，圆光大学韩医学院，韩国韩医药振兴院，庆熙大学韩医学院预防医学科] [[DOI](https://doi.org/10.3389/fphar.2022.826044)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.826044/full)]
 - [*Am J Chin Med*] **中医机器学习方法的系统综述** 综述按功能把机器学习分成四类，梳理八个应用方向。适合先从要解决的问题出发，再找到可比较的算法。 [[DOI](https://doi.org/10.1142/s0192415x22500045)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34931589/)]
+- [*Evidence-Based Complementary and Alternative Medicine*] **Information Extraction from the Text Data on Traditional Chinese Medicine: A Review on Tasks, Challenges, and Methods from 2010 to 2021** 综述对照 2010 至 2021 年中医文本信息抽取研究，梳理了人工标注不足、同一概念写法不一和多类关系并存等问题。 [[DOI](https://doi.org/10.1155/2022/1679589)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35600940/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9122692/)]
 - [*Crit Rev Biomed Eng*] **自动舌诊图像处理的难点与研究方法** 这篇综述从普通成像设备出发，整理图像处理方法及自动化流程的难点。适合了解不同设备和环境如何影响后续建模。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35997110/)] [[DOI](https://doi.org/10.1615/critrevbiomedeng.2022044392)]
 - [*Chin Med*] **人工智能与针灸交叉研究的早期综述** 这篇综述梳理截至发表时的研究方向，适合作为了解后续定位、机器人和决策支持研究的起点。 [[DOI](https://doi.org/10.1186/s13020-022-00636-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35765020/)]
 
