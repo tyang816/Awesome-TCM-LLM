@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 815 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+共 814 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
 [Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
 
@@ -336,7 +336,7 @@
 - [*KSII Transactions on Internet and Information Systems*] **GAT+LLM TCM Prescription Generation** 图注意力网络与LLM结合的中医处方智能生成模型（KSII TIIS正式发表） [[DOI](https://doi.org/10.3837/tiis.2026.05.006)]
 - [*Aging and Disease*] **Precious3GPT 用于中药来源抗衰老配方的筛选与设计** Galkin、Ren、Zhavoronkov 通讯。发表于 Aging and Disease 的计算概念验证，用 Precious3GPT 生成的衰老组学签名与 BATMAN-TCM2 交叉，筛选或设计中药抗衰老配方，并公开多智能体流程与数据集。跨物种分析得到 13 个基因和 34 个多组织化合物，华山五子丹含其中 20 个。 [Insilico Medicine AI Limited（阿布扎比），Insilico Medicine Hong Kong Ltd.（香港科学园），Insilico Medicine Shanghai Ltd.（上海）] [[DOI](https://doi.org/10.14336/AD.2024.1697)] [[论文](https://www.aginganddisease.org/EN/10.14336/AD.2024.1697)] [[代码](https://github.com/Insilico-org/TCMxPlore)]
 - [*世界科学技术-中医药现代化*] **知识蒸馏中医辨证论治模型** 以 GPT-4o 为教师，从中医医案蒸馏辨证论治指令，再对 Qwen2.5-7B 做 LoRA 监督微调。论文报告推理过程更可读，同时保住处方推荐精度。未给独立品牌名，也未见公开权重。 [南京中医药大学人工智能与信息技术学院，南京大学信息管理学院，江苏省中医流派研究院] [[DOI](https://doi.org/10.11842/wst.20250422007)]
-- [*arXiv*] **理法方药对齐的中医处方生成** 四阶段对齐处方生成：补可审计的理法方药推理、随证加减，以及十八反等禁忌 [清华大学] [[论文](https://arxiv.org/abs/2609.25755)]
+- [*arXiv*] **理法方药对齐的中医处方生成** 论文把处方生成拆成可检查的推理步骤，分别考查随访时如何调整方案和模型能否识别配伍冲突。文中的模型测试不能替代临床验证。 [清华大学] [[论文](https://arxiv.org/abs/2609.25755)] [[DOI](https://doi.org/10.48550/arXiv.2609.25755)]
 - [*Expert Systems with Applications*] **异构网络预测中药毒性** 用异构网络预测中药毒性。 [[DOI](https://doi.org/10.1016/j.eswa.2025.129969)]
 - [*CCIS*] **多阶段学习的中医处方推荐大模型** 用多阶段学习训练面向中医处方推荐的大语言模型 [厦门大学] [[DOI](https://doi.org/10.1007/978-981-92-0291-1_11)]
 - [*Evidence-Based Chinese Medicine and Technology Assessment*] **中西药相互作用专论库** 为临床决策支持库整理有证据的中西药相互作用专论。2026 年发表。 [[DOI](https://doi.org/10.26599/ecmta.2026.9570040)] [[网站](https://www.imgateway.net)]
@@ -489,7 +489,7 @@ NER、关系抽取、BERT 类编码器
 - [*arXiv*] **TongueDx2** 舌诊深度学习设计空间系统消融研究（20+模型版本），含5109图像/976专家标注 [[论文](https://arxiv.org/abs/2607.28148)]
 - [*arXiv*] **TCMQA** 论文报告38,279题和101名执业医师；当前HF数据卡为qa 33,872题、医师标注5,250题（102名医师、15,151次作答）。两个配置不可直接相加为独立题数，使用时需固定公开版本。CC BY-NC-SA 4.0。 [[论文](https://arxiv.org/abs/2609.33014)] [[数据集](https://huggingface.co/datasets/TechTCM/TCMQA)]
 - [*Frontiers in Artificial Intelligence*] **TCMI-F-6D** 中医信息学跨学科基础能力六维基准 [安徽中医药大学] [[DOI](https://doi.org/10.3389/frai.2026.1780967)] [[代码](https://github.com/123adf-dev/TCMI-F-6D-Benchmark)]
-- [*arXiv*] **TCMClinicalReason-Bench** 用2000份多中心电子病历，检验模型能否按病例证据完成从病因病机、证候、治则到处方的推理 [南京中医药大学] [[论文](https://arxiv.org/abs/2610.04215)]
+- [*arXiv*] **TCMClinicalReason-Bench** 这篇预印本分别考查回答是否有病例依据、各步推理是否一致。作者比较七个模型，报告的跨步骤逻辑一致性为 60.8% 至 66.8%。这一分数不能当作诊疗准确率。 [南京中医药大学] [[论文](https://arxiv.org/abs/2610.04215)] [[代码](https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench)] [[版本说明](https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/README.md)]
 - [*ICIC 2026*] **TCMBenchEval** 基于真实临床医案的LLM中医评测基准 [汕头大学] [[DOI](https://doi.org/10.1007/978-981-92-3498-1_1)]
 - [*WISE 2025*] **TCM-Eval (WISE 2025)** 天津大学、天津大学福州国际联合学院、天津中医药大学及其第一附属医院、天津大学国际工程师学院合作的多维中医评测框架；与智明堂TCM-Eval（arXiv 2511.07148）同名但为不同工作 [天津大学，天津大学福州国际联合学院，天津中医药大学，天津中医药大学第一附属医院，天津大学国际工程师学院] [[DOI](https://doi.org/10.1007/978-981-95-7251-9_15)]
 - [*Scientific Data*] **TCM-BEST4SDT** TCM-BEST4SDT 把 300 份辨证论治案例与知识、伦理、安全三类各 100 道题放在同一基准中。论文、评测代码和数据版本分别列出。 [中国中医科学院，中国科学院，天津大学] [[DOI](https://doi.org/10.1038/s41597-026-07587-4)] [[预印本](https://arxiv.org/abs/2512.02816)] [[代码](https://github.com/DYJG-research/TCM-BEST4SDT)] [[数据集](https://doi.org/10.6084/m9.figshare.30615956.v8)]
@@ -537,7 +537,7 @@ NER、关系抽取、BERT 类编码器
 - [*Frontiers in Pharmacology*] **中医临床指南遵循评估** LLM遵循中医临床实践指南的内容分析评估 [兰州大学] [[DOI](https://doi.org/10.3389/fphar.2025.1649041)]
 - [*CCL 2025*] **TCM-TBOSD 辨证论治评测** CCL 2025 评测任务。齐鲁工业大学（山东省科学院）与山东中医药大学附属医院用脱敏病历做成 TCM-TBOSD，1500 条，覆盖 10 种证型、4 种疾病、381 味药。处方字段是药名列表，论文写明不包括剂量。仓库有基线代码和数据使用保密承诺书，病例表没有直接放在文件列表里。 [齐鲁工业大学（山东省科学院），山东中医药大学附属医院] [[论文](https://aclanthology.org/2025.ccl-2.45/)] [[PDF](https://aclanthology.org/2025.ccl-2.45.pdf)] [[代码](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation)]
 - [*NeurIPS 2025*] **TCM-Ladder** 中医多模态问答基准，含 52,169 个问答对，并包含图像、音频和视频数据（NeurIPS 2025）。 [[论文](https://arxiv.org/abs/2505.24063)] [[代码](https://github.com/orangeshushu/TCM-Ladder)] [[HF](https://huggingface.co/datasets/timzzyus/TCM-Ladder)] [[榜单](https://tcmladder.com)] [[正式发表](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf)]
-- [*arXiv*] **TCM-5CEval** 五维中医评测，含来自 30 门课程的 2,260 道题；对选择题进行选项循环置换，以检验回答对选项位置的敏感性。 [[论文](https://arxiv.org/abs/2511.13169)]
+- [*arXiv*] **TCM-5CEval** 在 TCM-3CEval 的三个维度上增加中药与方剂、针灸推拿等非药物疗法。研究者把每道单选题的五个选项轮换位置，看模型能否在同一道题上保持答案一致。 [[论文](https://arxiv.org/abs/2511.13169)] [[全文](https://arxiv.org/html/2511.13169v1)] [[评测](https://medbench.opencompass.org.cn/home)]
 - [*npj Digital Medicine*] **TCM LLM针灸诊疗能力评估** 7个通用LLM与执业针灸师对照的真实病例评估（辨证/选穴/针法/方药），高影响力临床测评研究 [[DOI](https://doi.org/10.1038/s41746-025-01845-2)]
 - [*JMIR Formative Research*] **Performance Assessment of ChatGPT-4.0 and ChatGLM Series in Traditional Chinese Medicine for Metabolic Associated Fatty Liver Disease: Comparative Study** 作者把87例经中医治疗的代谢相关脂肪性肝病病历交给ChatGPT-4.0、ChatGLM4、带知识库的ChatGLM4和ChatGLM3-6B，比较辨证论治、中西医概念混淆和治疗方案文本。 [Second Military Medical University，Chinese People's Liberation Army] [[DOI](https://doi.org/10.2196/66503)]
 - [*arXiv*] **New Snow Tablets（新雪片）** 揭示通用与中医专用LLM依赖药名猜测成分的系统缺陷 [[论文](https://arxiv.org/abs/2504.03786)]
@@ -634,7 +634,7 @@ NER、关系抽取、BERT 类编码器
 
 <a name="catalog-topic-8"></a>
 
-## 其他方法（129）
+## 其他方法（128）
 
 对齐、提示、专科任务
 
@@ -646,7 +646,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2026 · 75</summary>
+<summary>2026 · 74</summary>
 
 - [*BMJ Open*] **Du L 等 2026：心力衰竭患者疾病自我管理与中医药辅助治疗知信行（KAP）中国横断面研究（BMJ Open）** Du L、Ren Y、Shang H、Wang S 等发表于 BMJ Open 的中国横断面临床研究（PMC13879404），系统评估心力衰竭患者在疾病自我管理及中医药作为辅助治疗融合应用中的知识、态度与实践（KAP）现状及影响因素。 [BMJ Open] [[论文](https://doi.org/10.1136/bmjopen-2025-114428)] [[PMC](https://europepmc.org/article/PMC/PMC13879404)]
 - [*Complementary Therapies in Medicine*] **Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine）** Lee H、Park SH、Lee IS、Park SY 等（韩国圆光大学韩医学院）在 Complementary Therapies in Medicine 2026年第104卷发表《Beyond frequency: Disentangling acupoint usage and analgesic efficacy in primary dysmen… [圆光大学韩医学院] [[DOI](https://doi.org/10.1016/j.ctim.2026.103520)]
@@ -696,7 +696,6 @@ NER、关系抽取、BERT 类编码器
 - [*中国骨伤*] **韩昶晓等：颈椎病中医诊疗深度学习模型与大语言模型的对比分析** 韩昶晓、伏敏睿、邹金桥、彭博辰、杨光奕、李红桃、刘广伟、卜宪峥、朱立国、冯敏山在《中国骨伤》2026年第39卷第10期发表的研究（DOI 10.12200/j.issn.1003-0034.20251040，页码1005—1011）。通讯作者为冯敏山。 [中国中医科学院望京医院，数智中医防治骨与关节退行性疾病北京市重点实验室，北京布雨科技有限公司] [[DOI](https://doi.org/10.12200/j.issn.1003-0034.20251040)] [[论文](http://www.zggszz.com/zggszzcn/ch/reader/view_abstract.aspx?file_no=20261007)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42988397/)]
 - [*中医杂志*] **梁锦晓等 2026：人工智能应用与中医学术思想传承的冲突及策略研究** 梁锦晓、栗蕊、赵瑞霞、崔鸿雁、杨星、王雪寒、任蕤、姜中旗与邵明义（邮箱 shmy1016@163.com）在《中医杂志》发表论文，讨论人工智能应用与中医学术思想传承的冲突及策略。期刊官方文章页摘要提出：现有 AI 模型基于形式逻辑与统计概率的“经典推理”模式，难以适配中医学以象思维、辨证论治为核心的非线性、整体性认知逻辑，可能导致数字化传承中核心精髓被误读。 [河南中医药大学，河南中医药大学第一附属医院] [[论文](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/d36ef091dbf01c59fb077fe6ce4817c0)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.19.001)]
 - [*Philosophy, Ethics, and Humanities in Medicine*] **Yu、Yap、Amirdabbaghian：世界卫生组织中医标准中脉诊术语的标准化与英译修订** Yu、Yap、Amirdabbaghian 比较世界卫生组织 2007 年西太平洋地区传统医学术语国际标准与 2022 年《WHO 中医药国际标准术语》中共有的 49 个中文脉诊术语的英译，将跨版本变化分为保留、扩展和替换三类，并做描述性计数：17 个术语（34.7%）无词汇改动，8 个（16.3%）通过增加英语变体而扩展，24 个被替换。 [马来亚大学语言与语言学学院] [[DOI](https://doi.org/10.1186/s13010-026-00236-z)] [[论文](https://link.springer.com/article/10.1186/s13010-026-00236-z)]
-- [*arXiv*] **Chen等：Syndrome, Synergy, and Safety: Structured Reasoning and Knowledge-Driven Alignment for TCM Prescription Generation** Chen Zheng、Du ZhiCheng、Li Haoxuan、Qin Peiwu于2026年9月22日提交的arXiv预印本（arXiv:2609.25755）。文章针对大模型生成中药处方时理法方药推理不可审计、缺乏随证加减的随访调整、以及十八反等配伍禁忌约束不足三个缺口，提出SFT→PG-CoT→Dynamic→K-RL四阶段框架，用范式约束的思维链… [[arXiv](https://arxiv.org/abs/2609.25755)] [[PDF](https://arxiv.org/pdf/2609.25755)]
 - [*Zenodo*] **汉方方剂分类与睡眠研究的两层假说（日英预印本）** 作者比较七个汉方方剂，提出一种解释失眠相关证候的假说。日英两版合并列出。预印本没有提供临床疗效验证，不作诊疗依据。 [[English DOI](https://doi.org/10.5281/zenodo.22824378)] [[日本語 DOI](https://doi.org/10.5281/zenodo.22824470)]
 - [*Frontiers in Digital Health*] **Zhang et al. 2026: CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study** Zhang Jieyi、Wu Luqing、Wu Jielong、Han Xiaoming、Lin Lijin、Zhao Nengjiang、Zhang Zhihai、Cai Miaona、Chen Meiqi、Yang Shuyu 与 Li Bo 在 Frontiers in Digital Health 发表原创研究，报告面向中西医结合糖尿病管理的检索增… [Center of Integrated Chinese and Western Medicine, The First Affiliated Hospital of Xiamen University，Xiamen ITG Health Technology Co., Ltd.，Department of Artificial Intelligence, School of Electrical Engineering and Automation, Xiamen University of Technology] [[官方全文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/full)] [[官方PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/pdf)] [[DOI](https://doi.org/10.3389/fdgth.2026.1923975)]
 - [*中华中医药学刊*] **中国临床肿瘤学会中西医结合专家委员会：《恶性胸腔积液中西医结合诊治专家共识》** 中国临床肿瘤学会（CSCO）中西医结合专家委员会在《中华中医药学刊》2026年第44卷第9期（251—258页）发布《恶性胸腔积液中西医结合诊治专家共识》（DOI 10.13193/j.issn.1673-7717.2026.09.047）。 [中国临床肿瘤学会中西医结合专家委员会] [[DOI](https://doi.org/10.13193/j.issn.1673-7717.2026.09.047)] [[论文](https://castjournals.cast.org.cn/joweb/zhzyyxk/CN/10.13193/j.issn.1673-7717.2026.09.047)] [[英文页](https://castjournals.cast.org.cn/joweb/zhzyyxk/EN/10.13193/j.issn.1673-7717.2026.09.047)]

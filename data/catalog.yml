@@ -1015,20 +1015,38 @@ items:
   related_ids:
   - ds-tcm-3c
   - person-tang-wenchao
+  - tcm-5ceval
 - id: tcm-5ceval
   name: TCM-5CEval
   year: 2025
   venue: arXiv
-  summary_zh: 五维中医评测，含来自 30 门课程的 2,260 道题；对选择题进行选项循环置换，以检验回答对选项位置的敏感性。
+  summary_zh: 在 TCM-3CEval 的三个维度上增加中药与方剂、针灸推拿等非药物疗法。研究者把每道单选题的五个选项轮换位置，看模型能否在同一道题上保持答案一致。
   tags:
   - benchmark
   links:
     论文: https://arxiv.org/abs/2511.13169
+    全文: https://arxiv.org/html/2511.13169v1
+    评测: https://medbench.opencompass.org.cn/home
   type: resource
   status: published
   verified_at: '2026-12-26'
   related_ids:
   - ds-tcm-5c
+  - person-tang-wenchao
+  - tcm-3ceval
+  paper_title: 'TCM-5CEval: Extended Deep Evaluation Benchmark for LLM''s Comprehensive Clinical Research Competence in Traditional Chinese Medicine'
+  doi: 10.48550/arxiv.2511.13169
+  first_author: Tianai Huang
+  authors:
+  - Tianai Huang
+  - Jiayuan Chen
+  - Lu Lu
+  - Pengcheng Chen
+  - Tianbin Li
+  - Bing Han
+  - Wenchao Tang
+  - Jie Xu
+  - Ming Li
 - id: tcm-best4sdt
   name: TCM-BEST4SDT
   year: 2026
@@ -4091,15 +4109,18 @@ items:
   related_ids:
   - tcm-3ceval
   - person-tang-wenchao
+  - ds-tcm-5c
 - id: ds-tcm-5c
   name: TCM-5CEval
   section: 评测基准
   title_zh: TCM-5CEval 五维中医深度评测
-  summary_zh: 五维中医评测，含来自 30 门课程的 2,260 道题；对选择题进行选项循环置换，以检验回答对选项位置的敏感性。
+  summary_zh: 从 30 门课程选出 2,260 道题，分为基础知识 270 道、经典理解 628 道、临床决策 534 道、中药与方剂 485 道、非药物疗法 343 道。论文建议向 MedBench 团队或通讯作者申请。
   tags:
   - benchmark
   links:
     论文: https://arxiv.org/abs/2511.13169
+    获取说明: https://arxiv.org/html/2511.13169v1
+    评测: https://medbench.opencompass.org.cn/home
   type: dataset
   year: 2025
   venue: arXiv
@@ -4107,6 +4128,16 @@ items:
   verified_at: '2026-12-26'
   related_ids:
   - tcm-5ceval
+  - ds-tcm-3c
+  access: restricted
+  license_note: The preprint directs access requests to MedBench or a corresponding author. No licence for bulk reuse of the question bank was verified.
+  access_checked_at: '2026-12-26'
+  question_counts:
+    TCM-Exam: 270
+    TCM-LitQA: 628
+    TCM-MRCD: 534
+    TCM-CMM: 485
+    TCM-ClinNPT: 343
 - id: ds-best4sdt
   name: TCM-BEST4SDT
   section: 评测基准
@@ -4850,7 +4881,7 @@ items:
   type: dataset
   year: 2025
   section: 临床结构化 / 处方
-  summary_zh: 从已发表文献中抽取的针灸选穴索引，按症状检索。每条记录附出处和证据类型（研究、典籍、网页、无来源），并记录原文的施治方式（针刺、电针、艾灸、指压等）和疗程。匿名使用，无需账号，提供 MCP 服务器和 REST API。数据库对十一条规范的偏离率登记表以 CC BY 4.0 公开。站内另售付费指南。
+  summary_zh: 按症状找针灸文献中的选穴记录，可回查出处和证据类型。AcuiQ 原创说明标注 CC BY 4.0。协议汇编可署名分析，但条款限制整库或大部分记录再发布，引用文献的权利另核。
   tags:
   - tool
   - prescription
@@ -4860,8 +4891,12 @@ items:
     MCP: https://acuiq.com/api/mcp
     API: https://acuiq.com/openapi.json
     数据: https://acuiq.com/wiki/research/conformance
+    条款: https://acuiq.com/terms
   status: published
-  verified_at: '2026-11-14'
+  verified_at: '2026-12-26'
+  access: public-portal
+  license_note: AcuiQ terms dated 2026-12-03 distinguish original prose, compilation and cited sources. Do not apply the prose licence to the whole database.
+  access_checked_at: '2026-12-26'
 - id: ds-tcm-qg
   name: TCM-QG
   type: dataset
@@ -5529,14 +5564,17 @@ items:
   - Dalian University
   section: 中药组方 / 提取物
   title_zh: TCMSP 中药系统药理学数据库
-  summary_zh: 查中药成分、靶点和疾病关系的药理学库，也给 ADME 参数。网站上现在同时放着旧版 2.3 和新版 9.0.1，关系表可以下载。
+  summary_zh: TCMSP 同时列出旧版 2.3 和新平台。引用药材、成分、靶点或疾病关系时应说明使用哪个版本。旧版数据表的许可不能直接套用于新平台全部功能。
   tags:
   - corpus
   links:
     网站: https://www.tcmsp-e.com/tcmsp.php
     DOI: https://doi.org/10.1186/1758-2946-6-13
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  access: public-portal
+  license_note: The portal confirms legacy availability. Do not assume legacy table terms cover all current services or third-party material.
+  access_checked_at: '2026-12-26'
 - id: ds-tcmid
   name: TCMID 2.0
   type: dataset
@@ -5962,7 +6000,7 @@ items:
   - Korea Research Institute of Bioscience and Biotechnology
   section: 中药组方 / 提取物
   title_zh: TM-MC 东北亚传统药物成分库
-  summary_zh: 韩国韩医学研究院从文献抽取的东北亚药材和化合物库。2015 年初版约 536 种药材，2024 年的 2.0 扩到约 3.4 万个化合物。旧网址写明数据和服务已迁到 tm-mc.kr。
+  summary_zh: 韩国韩医学研究院 TM-MC 2.0 整理中日韩药典所载药材的化学成分。2026 年 6 月 15 日的下载页分列药材、成分、蛋白、疾病和方剂关系，可按研究问题选表。
   tags:
   - corpus
   - east-asian-tm
@@ -5971,8 +6009,13 @@ items:
     原网站: http://informatics.kiom.re.kr/compound/
     DOI: https://doi.org/10.1186/s12906-015-0758-5
     2.0论文: https://doi.org/10.1186/s12906-023-04331-y
+    下载: https://tm-mc.kr/download.jsp
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: Downloadable tables were listed. Article access does not establish database redistribution or training rights.
+  access_checked_at: '2026-12-26'
+  version: '2.0'
 - id: ds-cmb
   name: CMB
   type: dataset
@@ -6290,7 +6333,7 @@ items:
   - Chiba University
   section: 东亚传统医学
   title_zh: KNApSAcK KAMPO 汉方处方与生药库
-  summary_zh: 奈良先端大整理的汉方公开库（约1581处方、278生药），生命科学数据库档案可下载
+  summary_zh: 日本生命科学数据库档案列出 1,581 种汉方与 278 种生药的关系。引用数据请选择档案 DOI。馆方标注日本版 CC BY-SA 2.1，使用时须保留指定署名。
   tags:
   - corpus
   - herbal
@@ -6298,8 +6341,16 @@ items:
   links:
     数据集: https://dbarchive.biosciencedbc.jp/data/knapsack-kampo/
     DOI: https://doi.org/10.1093/pcp/pcr165
+    数据 DOI: https://doi.org/10.18908/lsdba.nbdc01343-000
+    说明: https://dbarchive.biosciencedbc.jp/jp/knapsack-kampo/desc.html
+    下载: https://dbarchive.biosciencedbc.jp/jp/knapsack-kampo/download.html
+    条款: https://dbarchive.biosciencedbc.jp/jp/knapsack-kampo/lic.html
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The LSDB archive specifies CC BY-SA 2.1 Japan with a required credit. The paper and database have different identifiers.
+  access_checked_at: '2026-12-26'
+  doi: 10.18908/lsdba.nbdc01343-000
 - id: ds-km-embedding
   name: Korean Medicine Embedding Dataset
   type: dataset
@@ -8395,17 +8446,25 @@ items:
   year: 2026
   section: 知识图谱
   title_zh: 本草典开放数据（本草、方剂、证型、腧穴）
-  summary_zh: 本草典编辑部发布的双语中医药种子数据，CC BY-SA 4.0，可直接下载 JSON。2026年4月17日生成的 v1 写明本草365条、方剂112条、证型84条、腧穴208条，另有经络、舌脉和关系图谱。同一页的覆盖说明写标准本草约530味中已收335味。这是编辑项目词表，不是国家标准。
+  summary_zh: 本草典提供双语 JSON、字段说明和校验值。v1 文件清单列 365 条本草、112 首方剂和 208 个腧穴。同页另有 335 味的覆盖统计，引用时应说明取自哪张表。编辑数据采用 CC BY-SA 4.0，代码另用 MIT。
   tags:
   - dataset
   - kg
   links:
     网站: https://bencaodian.org/zh/about/data/
     数据: https://bencaodian.org/data/v1/herbs.json
+    许可: https://bencaodian.org/zh/about/license/
   orgs:
   - 本草典编辑部
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The project assigns CC BY-SA 4.0 to its editorial content and data, and MIT to application code.
+  access_checked_at: '2026-12-26'
+  version: v1
+  release_date: '2026-04-17'
+  declared_licenses:
+  - cc-by-sa-4.0
 - id: ds-tcmpg
   name: TCMPG 2.0
   type: dataset
@@ -8504,7 +8563,7 @@ items:
   type: dataset
   year: 2018
   section: 东亚传统医学
-  summary_zh: 富山大学和汉医药学综合研究所维护的汉方作用机制库，整合处方、生药、天然化合物与靶蛋白，含已知相互作用和对接预测。关于页当前统计为汉方298首、生药180种、天然化合物3002个、蛋白或基因62906个、对接结果3063505条。2018年 Scientific Reports 论文为首篇描述；站点新闻写明2021年7月15日改版。
+  summary_zh: KampoDB 列出 298 首汉方、180 种生药和 3,002 个天然化合物。查询关联时应区分已有文献记录与计算预测。CC BY-SA 4.0 仅适用于该库原创数据。
   tags:
   - dataset
   - herbal
@@ -8514,11 +8573,15 @@ items:
     关于: https://wakanmoview.inm.u-toyama.ac.jp/kampo/about/
     DOI: https://doi.org/10.1038/s41598-018-29516-1
     PubMed: https://pubmed.ncbi.nlm.nih.gov/30046160/
+    许可: https://wakanmoview.inm.u-toyama.ac.jp/kampo/about/#copyright
   orgs:
   - University of Toyama
   - Institute of Natural Medicine
   status: published
   verified_at: '2026-12-26'
+  access: public-portal
+  license_note: KampoDB applies CC BY-SA 4.0 to original data only. Consult the individual source databases for imported records.
+  access_checked_at: '2026-12-26'
 - id: ds-mpdb-nibn
   name: 药用植物综合信息数据库 (MPDB)
   type: dataset
@@ -8565,7 +8628,7 @@ items:
   type: dataset
   year: 2000
   section: 东亚传统医学
-  summary_zh: 富山大学和汉医药学综合研究所民族药物资料馆的生药标本库。首页表格写明和汉药461种、8942点，日文公开始于2000年4月；同站另有英文和汉药以及尤纳尼、泰药、阿育吠陀、印度尼西亚生药分库。最终更新说明为2018年3月30日的第7版。站点这次返回 503，研究所门户仍列出这个地址。
+  summary_zh: 富山大学民族药物资料馆按药材种类和标本件数分别统计。和汉药栏有 461 种、8,942 件，另列泰药、尤纳尼等分库。使用标本图像要向馆方申请，改变用途须再次申请。
   tags:
   - dataset
   - herbal
@@ -8573,12 +8636,16 @@ items:
   - dead-site
   links:
     网站: https://ethmed.toyama-wakan.net/
+    条款: https://www.inm.u-toyama.ac.jp/mmmw/permission.html
   orgs:
   - University of Toyama
   - Institute of Natural Medicine
   - Museum of Materia Medica
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  access: public-portal
+  license_note: The museum requires advance permission and credit for images. A different purpose requires another application.
+  access_checked_at: '2026-12-26'
 - id: ds-ktkp-tm
   name: KTKP Traditional Medicine
   type: dataset
@@ -8605,23 +8672,27 @@ items:
   type: dataset
   year: 2016
   section: 东亚传统医学
-  summary_zh: 韩国韩医药振兴院的韩医药素材银行。2016年1月1日由天然物物质银行与韩方生物素材银行合并而成。药材检索页现有 691 条，字段有药材名、异名、学名、基原植物和反应酶。
+  summary_zh: 韩国韩医药振兴院的材料目录列出 691 条药材记录，支持按名称和索引检索，可查看异名、学名与基原植物。复制发布或向第三方提供资料前应核对机构许可。
   tags:
   - dataset
   - herbal
   - east-asian-tm
   links:
     药材目录: https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11
+    条款: https://kminfra.nikom.or.kr/nikom/html.do?menu_idx=111
   orgs:
   - National Institute for Korean Medicine Development
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  access: public-portal
+  license_note: The NIKOM service terms restrict copying for other purposes, publication and third-party provision without prior permission.
+  access_checked_at: '2026-12-26'
 - id: ds-kmcric
   name: KMCRIC
   type: dataset
   year: 2013
   section: 东亚传统医学
-  summary_zh: 庆熙大学韩医药融合研究信息中心的数据门户。数据中心页列出循证韩医文献库（收录2010年起的系统评价、随机对照试验和机制研究）、基于 Natural Standard 的韩药相互作用库、依据2008年WHO西太区标准穴位制作的取穴视频，以及庆熙大学与忠北大学药学院合作的生药更新库。中心长介绍写明2013年起任该中心所长。
+  summary_zh: 庆熙大学 KMCRIC 将循证韩医文献、药物相互作用和标准经穴分开检索。循证库介绍列出 2010 年起的系统综述、随机对照试验和机制研究。批量获取权限待核。
   tags:
   - dataset
   - corpus
@@ -8629,17 +8700,21 @@ items:
   links:
     数据中心: https://www.kmcric.com/database/data_main
     中心介绍: https://www.kmcric.com/about/head_of_centre
+    条款: https://www.kmcric.com/etc/agreement
   orgs:
   - Kyung Hee University
   - Chungbuk National University
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-26'
+  access: public-portal
+  license_note: The public overview and terms entry were checked. No blanket permission for bulk or third-party database reuse was verified.
+  access_checked_at: '2026-12-26'
 - id: ds-nwipb-tibetan-mm
   name: 藏药材资源数据库
   type: dataset
   year: 2022
   section: 中药组方 / 提取物
-  summary_zh: 中国科学院西北高原生物研究所藏药研究重点实验室公开的藏药材名录（藏医）。页面为学名、拉丁名、药材名和药用部位表，并写明共15页；条目链接路径为2022年3–4月。这是药材名录，不是成分–靶点库。
+  summary_zh: 中国科学院西北高原生物研究所按学名、拉丁名、药材名和药用部位列出藏药材。可以用来核对同名异物与基原，批量导出和复用许可待核。
   tags:
   - dataset
   - herbal
@@ -8649,7 +8724,10 @@ items:
   - Northwest Institute of Plateau Biology, Chinese Academy of Sciences
   - Key Laboratory of Tibetan Medicine Research
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-26'
+  access: public-portal
+  license_note: The institute provides a public listing. No general redistribution licence was verified.
+  access_checked_at: '2026-12-26'
 - id: ds-sowa-rigpa-mm
   name: Sowa Rigpa Materia Medica Dataset
   type: dataset
@@ -9900,17 +9978,31 @@ items:
   venue: arXiv
   orgs:
   - 南京中医药大学
-  summary_zh: 用2000份多中心电子病历，检验模型能否按病例证据完成从病因病机、证候、治则到处方的推理
+  summary_zh: 这篇预印本分别考查回答是否有病例依据、各步推理是否一致。作者比较七个模型，报告的跨步骤逻辑一致性为 60.8% 至 66.8%。这一分数不能当作诊疗准确率。
   tags:
   - benchmark
   - evaluation
   - reasoning
   links:
     论文: https://arxiv.org/abs/2610.04215
+    代码: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench
+    版本说明: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/README.md
   status: published
   verified_at: '2026-12-26'
   related_ids:
   - ds-tcm-clinical-reason
+  paper_title: 'TCMClinicalReason-Bench: Can Language Models Reason from Pathogenesis to Prescription over Real-World Clinical Cases?'
+  doi: 10.48550/arxiv.2610.04215
+  first_author: Jirui Dai
+  authors:
+  - Jirui Dai
+  - Chenkai Zhang
+  - Yan Jia
+  - Yukai Wang
+  - Ruiyang He
+  - Changyong Luo
+  - Zhi Liu
+  repository_revision: a9861606e41ccb03a1f2f485452016db9fec2253
 - id: tcm-rx-sss
   name: 理法方药对齐的中医处方生成
   type: resource
@@ -9918,14 +10010,23 @@ items:
   venue: arXiv
   orgs:
   - 清华大学
-  summary_zh: 四阶段对齐处方生成：补可审计的理法方药推理、随证加减，以及十八反等禁忌
+  summary_zh: 论文把处方生成拆成可检查的推理步骤，分别考查随访时如何调整方案和模型能否识别配伍冲突。文中的模型测试不能替代临床验证。
   tags:
   - prescription
   - reasoning
   links:
     论文: https://arxiv.org/abs/2609.25755
+    DOI: https://doi.org/10.48550/arXiv.2609.25755
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  doi: 10.48550/arxiv.2609.25755
+  paper_title: 'Syndrome, Synergy, and Safety: Structured Reasoning and Knowledge-Driven Alignment for TCM Prescription Generation'
+  authors:
+  - Zheng Chen
+  - ZhiCheng Du
+  - Haoxuan Li
+  - Peiwu Qin
+  first_author: Zheng Chen
 - id: tcmscience
   name: TCMScience
   type: resource
@@ -10022,15 +10123,27 @@ items:
   title_zh: 从病机到处方的真实病历推理基准
   orgs:
   - 南京中医药大学
-  summary_zh: 2000份多中心电子病历，检验模型能否按病例证据完成从病因病机到处方的推理
+  summary_zh: 项目公开 2,000 份测试输入。每份回答分七部分，须用同一种语言提交全部结果。参考答案未公开，由项目组统一评分。数据集标注限非商业研究。
   tags:
   - benchmark
   links:
     论文: https://arxiv.org/abs/2610.04215
+    数据集: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/data
+    版本说明: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/README.md
+    代码: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/code
+    申请表: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/form
+    许可: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/LICENSE
   status: published
   verified_at: '2026-12-26'
   related_ids:
   - tcm-clinical-reason
+  access: public-files
+  license_note: The dataset README declares CC BY-NC 4.0 for non-commercial research. Reference labels remain private. Verify consent and source rights separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-nc-4.0
+  source_revision: a9861606e41ccb03a1f2f485452016db9fec2253
+  listed_files: 1
 - id: ds-kampobench
   name: KampoBench
   type: dataset
@@ -14536,7 +14649,7 @@ items:
   year: 2025
   venue: Nucleic Acids Research
   section: 中药组方 / 提取物
-  summary_zh: 天然产物的实验活性库。这一版有天然产物 204023 个、来源生物 48940 个、靶点 8764 个、活性记录 1048756 条，活性数值来自 ChEMBL 和文献。物种来源接过 TCM-ID、TCMID、TCMSP、TM-MC 等库。2026 年更新的论文在 2025 年 11 月登在 Nucleic Acids Research。
+  summary_zh: NPASS 下载页分列 2026 版和两个旧版。可按研究需要选择天然产物、物种来源、活性记录和文献索引。复现实验时应写明版本，外部数据库字段的权利另核。
   tags:
   - tool
   - herbal
@@ -14544,8 +14657,13 @@ items:
     网站: https://bidd.group/NPASS/
     说明: https://bidd.group/NPASS/about.php
     DOI: https://doi.org/10.1093/nar/gkaf1196
+    下载: https://bidd.group/NPASS/downloadnpass.html
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: A public download list was verified. A general licence covering redistribution of all tables and third-party fields was not confirmed.
+  access_checked_at: '2026-12-26'
+  version: NPASS-2026
 - id: ds-zhongyishijia
   name: 中医世家
   type: dataset
@@ -15431,7 +15549,7 @@ items:
   name: 数字中医校书郎（CMETA）
   type: dataset
   year: 2026
-  summary_zh: 既有资源补录（首发年份未确认）。中医善本协作校订平台，列有伤寒论多版本、金匮和古今医案按，界面提供Markdown/TXT导出与图文对照。需Google登录；本轮核验公开说明和导出界面，未测试登录后导出。原创校订成果CC BY 4.0，外部影像另行授权。
+  summary_zh: 平台支持把《伤寒论》《金匮要略》等底本影像与文字并排校读，可选择保留页界或转换异体字。界面要求使用 Google 登录，导出权限与每种底本的使用范围仍需核对。
   tags:
   - corpus
   - classics
@@ -15439,16 +15557,18 @@ items:
   links:
     网站: https://cmeta.lctseng.csie.org/
   status: published
-  verified_at: '2026-11-05'
+  verified_at: '2026-12-26'
   section: 原始书籍 / 预训练语料
   access: login-required
   year_basis: 本轮核验年；页面未明确数字资源首发年
   evidence_level: primary-page
+  license_note: A visible export control does not establish reuse rights. See the in-app copyright and data access section and check the source edition.
+  access_checked_at: '2026-12-26'
 - id: ds-jicheng
   name: 中医笈成
   type: dataset
   year: 2009
-  summary_zh: 中医药古籍整理项目，按医经、诊法、本草、医方、医案等分类，提供全文检索、公开GitLab版本库与原始文件下载入口。公有领域文本的筛选、标点等编辑成果声明CC0，自创介绍页面CC BY 4.0；图片与个别页面另查。
+  summary_zh: 可按医经、方书和医案等分类检索并追溯版本。项目对公有领域古籍所做的编排、标点和附注采用 CC0，自撰介绍等用 CC BY 4.0。图片和个别资料须另查。
   tags:
   - corpus
   - classics
@@ -15458,11 +15578,13 @@ items:
     下载: https://jicheng.tw/tcm/download.html
     许可: https://jicheng.tw/tcm/copyright.html
   status: published
-  verified_at: '2026-11-05'
+  verified_at: '2026-12-26'
   section: 原始书籍 / 预训练语料
   access: public-source-downloads
   year_basis: 来源页面明确的项目或数字化年份
   evidence_level: primary-page
+  license_note: Jicheng distinguishes CC0 editorial work on public-domain texts and CC BY 4.0 original writing. Individual entries, editions and images may differ.
+  access_checked_at: '2026-12-26'
 - id: ds-aeam-classics
   name: 东亚医学协会医学古典文本
   type: dataset
@@ -15506,7 +15628,7 @@ items:
   name: 中医药智慧数字图书馆
   type: dataset
   year: 2026
-  summary_zh: 既有资源补录（首发年份未确认）。中国中医科学院中医药信息研究所门户，提供民国图书、民国再版古籍、影印珍善本、民族医药图书和期刊检索。首页与分类入口可访问，设注册登录；未验证全文访问权限和批量下载。
+  summary_zh: 从中国中医科学院图书馆的书目入口可分别查民国图书、古籍影印本、民族医药书和期刊。网站设有登录入口，是否能阅读某本书的全文需逐本核对。
   tags:
   - corpus
   - classics
@@ -15514,11 +15636,13 @@ items:
   links:
     网站: https://tsg.cintcm.cn/
   status: published
-  verified_at: '2026-11-05'
+  verified_at: '2026-12-26'
   section: 原始书籍 / 预训练语料
   access: catalog-public-fulltext-unverified
   year_basis: 本轮核验年；页面未明确数字资源首发年
   evidence_level: primary-page
+  license_note: The public catalogue does not establish full-text access or a reuse licence. Consult the library and rights holder by edition.
+  access_checked_at: '2026-12-26'
 - id: ds-nlc-smart-classics
   name: 中华古籍智慧化服务平台
   type: dataset
@@ -15558,24 +15682,29 @@ items:
   name: 京都大学富士川文库数字古医书
   type: dataset
   year: 2018
-  summary_zh: 京都大学古医书数字馆藏，含和汉医书及医学史资料；官方说明2018年4月完成数字化公开，并介绍与庆应义塾大学的IIIF联合展示。适合版本、影像及OCR研究，不能把馆藏部册数当成已清洗中医文本数。
+  summary_zh: 京都大学富士川文库收有和汉医书。与庆应藏本对读时要记录馆名、书名、卷次和图像编号。京都馆方按收藏单位规定用图条件，部分图像需注明馆藏、网页链接和改动情况。
   tags:
   - classics
   - multimodal
   - east-asian-tm
   links:
     网站: https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa
+    条款: https://rmda.kulib.kyoto-u.ac.jp/reuse
   status: published
-  verified_at: '2026-11-05'
+  verified_at: '2026-12-26'
   section: 东亚传统医学
   access: digital-images-per-item-terms
   year_basis: 来源页面明确的项目或数字化年份
   evidence_level: primary-page
+  license_note: Check the holding unit and item-specific terms on Kyoto’s reuse page. Do not transfer these terms to Keio copies.
+  access_checked_at: '2026-12-26'
+  related_ids:
+  - ds-keio-fujikawa-medical-books
 - id: ds-shutcm-rare-classics
   name: 上海中医药大学馆藏古籍库
   type: dataset
   year: 2026
-  summary_zh: 既有资源补录（首发年份未确认）。学校图书馆介绍馆藏古籍高清扫描库，善本扫描分辨率高于600 DPI。官方入口明确校内校园网或校外VPN访问，适合底本影像核验；属机构资源，不是公开下载语料。
+  summary_zh: 上海中医药大学图书馆介绍的馆藏古籍库提供善本高清影像，部分扫描分辨率超过 600 DPI。需按校方要求通过校园网或 VPN 访问，引用影像还要核对馆方条件。
   tags:
   - classics
   - multimodal
@@ -15583,11 +15712,13 @@ items:
   links:
     说明: https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96
   status: published
-  verified_at: '2026-11-05'
+  verified_at: '2026-12-26'
   section: 原始书籍 / 预训练语料
   access: campus-or-vpn
   year_basis: 本轮核验年；页面未明确数字资源首发年
   evidence_level: primary-page
+  license_note: Institutional access does not establish a licence for bulk copying, machine learning or republication.
+  access_checked_at: '2026-12-26'
 - id: patent-cn121281871a
   name: 基于医学大语言模型多智能体的中医药临床数据自动化处理系统
   type: patent
@@ -20804,18 +20935,19 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 上海中医药大学中医药人工智能学院教授。研究针刺手法的传感测量、中医药信息分析与大模型评测。参与 TCM-3CEval 基准建设，校方报道列为共同通讯作者。
+  summary_zh: 上海中医药大学中医药人工智能学院教授。研究针刺手法的传感测量和中医大模型评测。校方报道列为 TCM-3CEval 共同通讯作者，TCM-5CEval 预印本也将他列入通讯作者。
   orgs:
   - 上海中医药大学中医药人工智能学院
   tags:
   - mentor
   - university
   links:
-    主页: https://zt.shutcm.edu.cn/2021/1019/c3352a137223/page.htm
+    项目介绍: https://zt.shutcm.edu.cn/2021/1019/c3352a137223/page.htm
     2027 招生目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
     2026 博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf
     团队研究: https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm
     评测论文: https://doi.org/10.1038/s43856-026-01631-5
+    五维评测: https://arxiv.org/html/2511.13169v1
   status: published
   verified_at: '2026-12-26'
   supervision_level: doctoral
@@ -20826,6 +20958,7 @@ items:
   related_ids:
   - tcm-3ceval
   - ds-tcm-3c
+  - tcm-5ceval
 - id: person-liu-tangyi
   name: 刘堂义
   type: person
@@ -30279,7 +30412,9 @@ items:
     arXiv: https://arxiv.org/abs/2609.25755
     PDF: https://arxiv.org/pdf/2609.25755
   status: published
-  verified_at: '2026-12-06'
+  verified_at: '2026-12-26'
+  doi: 10.48550/arxiv.2609.25755
+  same_publication_as: tcm-rx-sss
 - id: arxiv-wang2026-tcm-visual-diagnosis
   name: Wang等：Evidence-Based Intelligent Diagnostic and Therapeutic Visualization System with Large Language Models
   type: resource
@@ -38338,16 +38473,18 @@ items:
   section: 东亚传统医学
   orgs:
   - 日本东邦大学
-  summary_zh: 日本冈山额田家旧藏共 43 种、275 册，2009 年完成数字化。书目可直达《本草纲目》《灵枢》和《伤寒论辨正》等影像，适合比对版本与版式。
+  summary_zh: 日本东邦大学额田文库将 43 种、275 册医学书数字化，可查看《本草纲目》《灵枢》等书影。比较不同版本时建议记录卷册和图号，复制图像的条件须向馆方核实。
   tags:
   - classics
   - east-asian-tm
   - multimodal
   links:
     网站: https://www.toho-u.ac.jp/archives/nukada_bunko/index.html
-  license_note: 影像使用条件请按馆方要求核查
+  license_note: The public image catalogue is available. Confirm reuse by item with Toho University.
   status: published
   verified_at: '2026-12-26'
+  access: digital-images-per-item-terms
+  access_checked_at: '2026-12-26'
 - id: ds-keio-fujikawa-medical-books
   name: 庆应义塾大学富士川文库古医书
   type: dataset
@@ -38356,7 +38493,7 @@ items:
   section: 东亚传统医学
   orgs:
   - 日本庆应义塾大学
-  summary_zh: 庆应公开的 997 册影像来自本校所藏部分。与京都大学分藏的书可通过两校自 2018 年试行的 IIIF 联合展示对读，引用时应保留所在馆和索书号。
+  summary_zh: 庆应义塾大学公开富士川文库中的 997 册图像，目录可查书名、年代、版本和索书号。与京都大学分藏部分可用 IIIF 对读，两校图像的使用条件分别核查。
   tags:
   - classics
   - east-asian-tm
@@ -38364,9 +38501,13 @@ items:
   links:
     网站: https://dcollections.lib.keio.ac.jp/ja/koisho
     分藏说明: https://dcollections.lib.keio.ac.jp/en/koisho/explanation
-  license_note: 影像使用条件请按馆方要求核查
+  license_note: The listed volumes are viewable. Confirm reproduction and redistribution with Keio. Kyoto’s image terms do not cover this collection.
   status: published
   verified_at: '2026-12-26'
+  access: digital-images-per-item-terms
+  access_checked_at: '2026-12-26'
+  related_ids:
+  - ds-fujikawa-digital
 - id: ds-kiom-mediclassics-guide
   name: 韩医古典数据库 Mediclassics 检索指南
   type: dataset
@@ -38375,7 +38516,7 @@ items:
   section: 东亚传统医学
   orgs:
   - 韩国韩医学研究院
-  summary_zh: 可对读汉字原文、韩译与校勘注，检索可扩展异体字和药名别称。2026 年条款限定个人非商业浏览，研究采集、批量使用、再分发和 AI 用途须事先取得书面许可。
+  summary_zh: 可对照韩医典籍汉字原文、韩译和校勘注。2026 年 6 月的数据库条款限定个人非商业浏览，研究采集、批量使用、再发布和 AI 用途须先获书面批准。
   tags:
   - classics
   - east-asian-tm
@@ -38384,9 +38525,11 @@ items:
     指南: https://info.mediclassics.kr/document/guide/mediclassics-guide
     条款: https://info.mediclassics.kr/document/guide/license
     机构: https://kiom.re.kr/board.es?bid=0002&mid=a10205000000
-  license_note: 仅限个人非商业浏览，研究采集和 AI 使用等须事先获得书面许可
+  license_note: KIOM’s 2026-06-29 terms allow ordinary personal non-commercial browsing. Prior written approval is required for research collection, AI, bulk use and redistribution. The guide footer does not license the database.
   status: published
   verified_at: '2026-12-26'
+  access: public-reading
+  access_checked_at: '2026-12-26'
 - id: expert-bnf-france-chine-botanique
   name: 法国国家图书馆中法交流专题中的本草图谱
   type: expert

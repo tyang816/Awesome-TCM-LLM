@@ -61,6 +61,16 @@ SECTION_EN = {
 }
 
 LINK_LABEL_EN = {
+    "全文": "Full text",
+    "五维评测": "Five-domain benchmark",
+    "团队研究": "Team research",
+    "数据 DOI": "Dataset DOI",
+    "校方报道": "University report",
+    "版本说明": "Version notes",
+    "申请表": "Application forms",
+    "项目介绍": "Project overview",
+    "2026 博士目录": "2026 doctoral catalogue",
+    "2027 招生目录": "2027 admissions catalogue",
     "候选来源": "Candidate records",
     "功效数据": "Efficacy annotations",
     "同作者方剂表": "Formula table by the same authors",

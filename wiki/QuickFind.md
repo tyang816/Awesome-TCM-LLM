@@ -69,7 +69,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（59）
+## 附代码的研究（60）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -101,6 +101,7 @@
 | 2026 | TCM-Agent | [代码](<https://github.com/AITCM/TCM-Agent>) · [论文](<https://doi.org/10.1016/j.jpha.2026.101581>) |
 | 2026 | TCM-BEST4SDT | [代码](<https://github.com/DYJG-research/TCM-BEST4SDT>) · [数据](<https://doi.org/10.6084/m9.figshare.30615956.v8>) · [论文](<https://doi.org/10.1038/s41597-026-07587-4>) |
 | 2026 | tcm-cli | [代码](<https://github.com/tigerneil/tcm-cli>) |
+| 2026 | TCMClinicalReason-Bench | [代码](<https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench>) · [论文](<https://arxiv.org/abs/2610.04215>) |
 | 2026 | TCM-DiffRAG | [代码](<https://github.com/LiJianmin6706/Tcm_Diff_RAG>) · [论文](<https://doi.org/10.3389/fmed.2026.1804478>) |
 | 2026 | TCMDATA | [代码](<https://github.com/YuLab-SMU/TCMDATA>) · [论文](<https://doi.org/10.1016/j.cmp.2026.09.003>) |
 | 2026 | TCMI-F-6D | [代码](<https://github.com/123adf-dev/TCMI-F-6D-Benchmark>) · [论文](<https://doi.org/10.3389/frai.2026.1780967>) |
@@ -137,7 +138,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（301）
+## 数据版本与访问（317）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -156,6 +157,7 @@
 | 2026 | 东亚医学协会针灸经络图版库 · 公开图像目录 | [记录](<https://aeam.jp/keiraku/>) |
 | 2026 | 根尖周炎文献中的 49 张中药处方 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/gybscbscfm/1>) · [出处](<https://doi.org/10.17632/gybscbscfm.1>) |
 | 2026 | 白泽中医药基原鉴定图像数据集 · V2 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.41638>) |
+| 2026 | 本草典开放数据（本草、方剂、证型、腧穴） · v1 · 文件可见 | [记录](<https://bencaodian.org/zh/about/data/>) |
 | 2026 | TCM-BEST4SDT 辨证论治及知识、伦理与安全评测 · v8 · 文件可见 | [记录](<https://github.com/DYJG-research/TCM-BEST4SDT>) · [出处](<https://doi.org/10.1038/s41597-026-07587-4>) |
 | 2026 | 牛津藏《皮肤新编》与中英医名表转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24147444>) |
 | 2026 | 千叶大学藏《仲景十二法考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25419493>) |
@@ -253,6 +255,7 @@
 | 2026 | TCM-AQA61 / CME-AQA 针灸推拿动作质量评估 · 公开下载 | [记录](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) · [出处](<https://arxiv.org/abs/2606.28104>) |
 | 2026 | 胆石症中医证候代谢组 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-025-06537-w>) |
 | 2026 | tc_medical_base · 634fed80 · 需确认访问条件 | [记录](<https://huggingface.co/datasets/huckiyang/tc_medical_base>) · [版本](<https://huggingface.co/datasets/huckiyang/tc_medical_base/tree/634fed80112bcd351394346fa7d5d0c87244bcb5>) |
+| 2026 | 从病机到处方的真实病历推理基准 · a9861606 · 文件可见 | [记录](<https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/data>) · [出处](<https://arxiv.org/abs/2610.04215>) |
 | 2026 | 中医药行业数据分类分级研究资料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=OA_33356ce11d2242bf9edecbb23cbb5081>) · [出处](<https://doi.org/10.57760/sciencedb.dmh.01052>) |
 | 2026 | 中医药与抑郁研究的文献计量资料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=55a1199b58574567be39e3925c80e045>) · [出处](<https://doi.org/10.57760/sciencedb.014wh>) |
 | 2026 | TCM-DiagCommit · 文件可见 | [记录](<https://github.com/Ethan-ai637/TCM-DiagCommit/tree/main/data>) · [出处](<https://arxiv.org/abs/2610.37243>) |
@@ -312,6 +315,7 @@
 | 2026 | 中医药古籍 OCR · 10 份样本，9 个书名 · bb0be8d8 · 仅样本或子集 | [记录](<https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10>) · [版本](<https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10/tree/bb0be8d84f9177653a8f81a71744713242f8afc0>) |
 | 2026 | TCM-SO 中医症状本体 · 4.14 · 文件可见 | [记录](<https://github.com/Pinellia7ternata/TCM-Symptom-Ontology-v4.10>) |
 | 2025 | AcuGRL 穴位与疾病表型关系图 · 10.21227/k31k-0335 · 核对发布页 | [记录](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) · [出处](<https://doi.org/10.21227/k31k-0335>) |
+| 2025 | AcuiQ · 公开入口 | [记录](<https://acuiq.com>) |
 | 2025 | 针灸知识图谱 · 文件可见 | [记录](<https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture>) · [出处](<https://doi.org/10.1093/jamia/ocaf179>) |
 | 2025 | 针刺提插与捻转的三维动作追踪数据 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | AcuSim · 10.5061/dryad.zs7h44jkz · 核对发布页 | [记录](<https://doi.org/10.1038/s41597-025-04934-9>) |
@@ -322,6 +326,7 @@
 | 2025 | 肝病症状与证候对照数据 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/pxz9nmhhy9/1>) · [出处](<https://doi.org/10.17632/pxz9nmhhy9.1>) |
 | 2025 | Lynricsy/TraditionalChineseMedicine-Benchmark · 38da87cf · 说明与示例 | [记录](<https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark>) · [版本](<https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark/tree/38da87cf971588d886c608feefc94c8bb4a6867b>) |
 | 2025 | MetaAcuPoint · v1.0 · 文件受限 | [记录](<https://doi.org/10.3390/healthcare13233093>) |
+| 2025 | NPASS · NPASS-2026 · 文件可见 | [记录](<https://bidd.group/NPASS/>) · [出处](<https://doi.org/10.1093/nar/gkaf1196>) |
 | 2025 | 中药产品中文评论与情感分类 · 6b2b55d9 · 公开记录 | [记录](<https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment>) · [版本](<https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment/tree/6b2b55d97dd3b99b917aa637da501357f7b8adc0>) |
 | 2025 | OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系） · 核对发布页 | [记录](<https://github.com/OpenTCM01/OpenTCM>) · [出处](<https://arxiv.org/abs/2504.20118>) |
 | 2025 | 足部穴位标记数据 · V1 · 访问受限 | [记录](<https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c>) · [出处](<https://doi.org/10.57760/sciencedb.23717>) |
@@ -329,6 +334,7 @@
 | 2025 | TCM Knowledge Q&A · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00565>) |
 | 2025 | ShizhenGPT 多模态指令微调数据（文本/视觉/语音/ECG 等，论文 Table 3 合计约 31.1 万条） · 718596f0 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT/tree/718596f04350cc6c4c7735f8d62899a5a1649cb8>) |
 | 2025 | SYD_NK 内科证候测试集 · a8cddf74 · 文件可见 | [记录](<https://huggingface.co/datasets/XiaoEnn/Syndrome_Differentiation_NK_test>) · [版本](<https://huggingface.co/datasets/XiaoEnn/Syndrome_Differentiation_NK_test/tree/a8cddf74010d7c7cb2566d92dc0c984d7396787a>) |
+| 2025 | TCM-5CEval 五维中医深度评测 · 访问受限 | [记录](<https://arxiv.org/abs/2511.13169>) |
 | 2025 | Chinese Drug Name Overreliance Set · 6807c381 · 文件可见 | [记录](<https://huggingface.co/datasets/med-llm/tcm-llm-overrely-on-names>) · [版本](<https://huggingface.co/datasets/med-llm/tcm-llm-overrely-on-names/tree/6807c381b039bb3fdf1a0b2686ad9aa07191e336>) |
 | 2025 | TCM-Eval 动态可扩展中医评测基准 · 公开入口 | [记录](<https://arxiv.org/abs/2511.07148>) |
 | 2025 | TCM-FD 人脸图像多任务标注 · 项目目录 | [记录](<https://ieee-dataport.org/documents/tcm-facial-diagnosis-tcm-fd-dataset>) · [出处](<https://doi.org/10.21227/t0e9-ws87>) |
@@ -414,6 +420,7 @@
 | 2022 | CBLUE 中文生物医学语言理解评测 · 核对发布页 | [记录](<https://aclanthology.org/2022.acl-long.544/>) |
 | 2022 | 中文医疗社区问答与知识图谱 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00066>) |
 | 2022 | IMCS-21 智能医疗问诊对话 · 文件可见 | [记录](<https://doi.org/10.1093/bioinformatics/btac817>) |
+| 2022 | 藏药材资源数据库 · 公开入口 | [记录](<https://nwipb.cas.cn/zy/zyc/index.html>) |
 | 2022 | 2 型糖尿病湿热证辨识数据和算法 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.7053152>) · [出处](<https://doi.org/10.1016/j.heliyon.2023.e13289>) |
 | 2022 | 治法–处方与药材剂量表 · 文件可见 | [记录](<https://github.com/lin-haust/TCM-prescription-datasets>) |
 | 2022 | TCM-SD 中医辨证评测基准 · 文件可见 | [记录](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034>) · [出处](<https://aclanthology.org/2022.ccl-1.80/>) |
@@ -434,16 +441,26 @@
 | 2019 | webMedQA 在线医疗咨询问答 · 文件可见 | [记录](<https://doi.org/10.1186/s12911-019-0761-8>) |
 | 2018 | cMedQA2 中文社区医疗问答 · 2.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA2>) |
 | 2018 | 京都大学富士川文库数字古医书 · 逐件核权 | [记录](<https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa>) |
+| 2018 | KampoDB · 公开入口 | [记录](<https://wakanmoview.inm.u-toyama.ac.jp/kampo/>) · [出处](<https://doi.org/10.1038/s41598-018-29516-1>) |
+| 2018 | 庆应义塾大学富士川文库古医书 · 逐件核权 | [记录](<https://dcollections.lib.keio.ac.jp/ja/koisho>) |
 | 2018 | TCM-PD / PTM 方剂–症状推荐集 · 文件可见 | [记录](<https://doi.org/10.1109/TKDE.2017.2787158>) |
 | 2018 | TCMID 2.0 中医药整合数据库 · 核对发布页 | [记录](<https://zenodo.org/records/8066910>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/>) |
 | 2018 | 700 项中医药古籍文本 · 文件可见 | [记录](<https://github.com/xiaopangxia/TCM-Ancient-Books>) |
 | 2017 | 葡语针灸诊断与选穴一致性资料 · 1 · 文件可见 | [记录](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) · [出处](<https://doi.org/10.17632/kbgsnjtbvy.1>) |
 | 2017 | cMedQA v1 中文社区医疗问答 · 1.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA>) · [出处](<https://doi.org/10.3390/app7080767>) |
+| 2016 | 韩医古典数据库 Mediclassics 检索指南 · 在线阅读 | [记录](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) |
+| 2016 | 韩医药素材银行药材目录 (KMMB) · 公开入口 | [记录](<https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11>) |
+| 2015 | TM-MC 东北亚传统药物成分库 · 2.0 · 文件可见 | [记录](<https://tm-mc.kr>) · [出处](<https://doi.org/10.1186/s12906-015-0758-5>) |
 | 2014 | 模拟针刺实验的感觉评分与生理信号 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) · [出处](<https://doi.org/10.6084/m9.figshare.1094881.v1>) |
+| 2014 | TCMSP 中药系统药理学数据库 · 公开入口 | [记录](<https://www.tcmsp-e.com/tcmsp.php>) · [出处](<https://doi.org/10.1186/1758-2946-6-13>) |
+| 2013 | KMCRIC · 公开入口 | [记录](<https://www.kmcric.com/database/data_main>) |
+| 2012 | KNApSAcK KAMPO 汉方处方与生药库 · 文件可见 | [记录](<https://dbarchive.biosciencedbc.jp/data/knapsack-kampo/>) · [出处](<https://doi.org/10.1093/pcp/pcr165>) |
 | 2012 | 药用植物综合信息数据库 (MPDB) · 公开入口 | [记录](<https://mpdb.nibn.go.jp/>) |
 | 2009 | 中医笈成 · 公开下载 | [记录](<https://jicheng.tw/tcm/book/>) |
+| 2009 | 东邦大学额田文库数字古医书 · 逐件核权 | [记录](<https://www.toho-u.ac.jp/archives/nukada_bunko/index.html>) |
 | 2008 | WHO 西太平洋区标准针灸穴位定位 · 在线阅读 | [记录](<https://iris.who.int/handle/10665/353407>) |
 | 2007 | EKAT · 在线阅读 | [记录](<https://www.jsom.or.jp/ebm/ekat/>) |
+| 2000 | ETHMEDmmm · 公开入口 | [记录](<https://ethmed.toyama-wakan.net/>) |
 
 <a name="catalog-topic-4"></a>
 

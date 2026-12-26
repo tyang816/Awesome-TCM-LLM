@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 361 | 获取条件 Access 301 · 许可备注 Licence notes 300 | 缺访问说明 60 · 缺许可备注 61 |
+| [数据 · Data](Datasets.md) | 361 | 获取条件 Access 317 · 许可备注 Licence notes 318 | 缺访问说明 44 · 缺许可备注 43 |
 | [模型与产品 · Models](Models.md) | 147 | HF 目录 41 条，41 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 158 | 同族号 157 | 族号待查 1 |
 | [人物 · People](People.md) | 598 | 单列校方导师依据 264 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 815 | 附代码 59 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 814 | 附代码 60 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 227 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -52,26 +52,21 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 69 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 48 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-69 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+48 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 52</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 39</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
-| [本草典开放数据（本草、方剂、证型、腧穴）](<https://bencaodian.org/zh/about/data/>) | `ds-bencaodian` |
-| [从病机到处方的真实病历推理基准](<https://arxiv.org/abs/2610.04215>) | `ds-tcm-clinical-reason` |
 | [TCM4NSCLC](<https://doi.org/10.1038/s41597-026-07912-x>) | `ds-tcm4nsclc` |
 | [古今医案云平台](<https://www.yiankb.com/>) | `ds-yiankb` |
 | [中医世家](<https://www.zysjw.com.cn/>) | `ds-zhongyishijia` |
-| [AcuiQ](<https://acuiq.com>) | `ds-acuiq` |
 | [ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）](<https://arxiv.org/abs/2507.15275>) | `ds-chimed2` |
 | [古代经典名方关键信息表](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) | `ds-classic-formula-key` |
 | [中成药公开数据集（RAG-CPMF）](<https://gitee.com/tcmdoc/cpm>) | `ds-cpm` |
-| [NPASS](<https://bidd.group/NPASS/>) | `ds-npass` |
-| [TCM-5CEval 五维中医深度评测](<https://arxiv.org/abs/2511.13169>) | `ds-tcm-5c` |
 | [BATMAN-TCM 2.0 中药成分–靶点注释库](<http://bionet.ncpsb.org.cn/batman-tcm/>) | `ds-batman-tcm` |
 | [CMAUP 有用植物集体分子活性库](<https://www.bidd.group/CMAUP/>) | `ds-cmaup` |
 | [国医典藏（中国中医古籍数字资源库）](<https://gydc-v4.cintcm.cn/>) | `ds-gydc` |
@@ -84,7 +79,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [HIT 2.0 草药成分靶点库](<http://hit2.badd-cao.net/>) | `ds-hit` |
 | [LTM-TCM 中西医分子表型链接库](<https://doi.org/10.1016/j.phrs.2022.106185>) | `ds-ltm-tcm` |
 | [国家中医药古籍数字图书馆](<http://www.cintcm.com/>) | `ds-ntcm-ancient-lib` |
-| [藏药材资源数据库](<https://nwipb.cas.cn/zy/zyc/index.html>) | `ds-nwipb-tibetan-mm` |
 | [TCM-NER 中药说明书实体识别（OpenKG / CHIP）](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=86819>) | `ds-tcm-ner` |
 | [TCM-QG 中医文献问题生成（CHIP2020）](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=86895>) | `ds-tcm-qg` |
 | [SuperTCM 中药生物文化数据库](<https://doi.org/10.1016/j.biopha.2021.112315>) | `ds-supertcm` |
@@ -93,31 +87,24 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [ICD-11 传统医学病情补充章](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) | `ds-icd11-tm` |
 | [中医药知识服务平台](<https://www.tcmkb.cn/>) | `ds-tcmkb` |
 | [傣药基原植物数据库](<https://espc.cubg.cn/daim/index/index.html>) | `ds-dai-medicinal-plants` |
-| [KampoDB](<https://wakanmoview.inm.u-toyama.ac.jp/kampo/>) | `ds-kampodb` |
 | [TCMAnalyzer 中药化学信息学分析平台](<https://doi.org/10.1021/acs.jcim.7b00549>) | `ds-tcmanalyzer` |
 | [YaTCM 中药方剂–成分–靶点库](<https://doi.org/10.1016/j.csbj.2018.11.002>) | `ds-yatcm` |
 | [香港浸会大学中药方剂图像数据库](<https://library.hkbu.edu.hk/electronic/libdbs/cmfid/>) | `ds-hkbu-cmfid` |
 | [TCM-Mesh 中药网络药理学分析库](<https://doi.org/10.1038/s41598-017-03039-7>) | `ds-tcm-mesh` |
-| [韩医药素材银行药材目录 (KMMB)](<https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11>) | `ds-nikom-kmmb` |
 | [CEMTDD 中国少数民族传统药物数据库](<https://doi.org/10.18632/oncotarget.3789>) | `ds-cemtdd` |
-| [TM-MC 东北亚传统药物成分库](<https://tm-mc.kr>) | `ds-tm-mc` |
-| [TCMSP 中药系统药理学数据库](<https://www.tcmsp-e.com/tcmsp.php>) | `ds-tcmsp` |
 | [CVDHD 心血管病本草数据库](<https://doi.org/10.1186/1758-2946-5-51>) | `ds-cvdhd` |
 | [香港浸会大学中药材图像数据库](<https://library.hkbu.edu.hk/electronic/libdbs/mmd/>) | `ds-hkbu-cmmid` |
-| [KMCRIC](<https://www.kmcric.com/database/data_main>) | `ds-kmcric` |
-| [KNApSAcK KAMPO 汉方处方与生药库](<https://dbarchive.biosciencedbc.jp/data/knapsack-kampo/>) | `ds-knapsack-kampo` |
 | [TradMPD](<https://dentomed.toyama-wakan.net/en/>) | `ds-tradmpd` |
 | [TCM Database@Taiwan 中药三维结构库](<https://doi.org/10.1371/journal.pone.0015939>) | `ds-tcm-taiwan` |
 | [TCMGeneDIT 中药–基因–疾病文本挖掘库](<https://doi.org/10.1186/1472-6882-8-58>) | `ds-tcmgenedit` |
 | [KTKP Traditional Medicine](<https://koreantk.com/ktkp2014/about/introduction.page>) | `ds-ktkp-tm` |
 | [OASIS 韩国传统医学信息门户](<https://oasis.kiom.re.kr/>) | `ds-oasis-kiom` |
-| [ETHMEDmmm](<https://ethmed.toyama-wakan.net/>) | `ds-ethmedmmm` |
 | [中华医典（商业电子丛书，第6版为网页版）](<https://www.zhyd1999.com/>) | `ds-zhonghuayidian` |
 
 </details>
 
 <details>
-<summary>只缺获取方式 · Access missing · 8</summary>
+<summary>只缺获取方式 · Access missing · 5</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
@@ -125,27 +112,19 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [中药植物基因组数据库 2.0](<https://cbcb.cdutcm.edu.cn/TCMPG2/>) | `ds-tcmpg` |
 | [DCABM-TCM 中药入血成分与代谢物库](<http://bionet.ncpsb.org.cn/dcabm-tcm/>) | `ds-dcabm-tcm` |
 | [SymMap 2.0 症状映射中医药数据库](<http://www.symmap.org/>) | `ds-symmap` |
-| [庆应义塾大学富士川文库古医书](<https://dcollections.lib.keio.ac.jp/ja/koisho>) | `ds-keio-fujikawa-medical-books` |
-| [韩医古典数据库 Mediclassics 检索指南](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) | `ds-kiom-mediclassics-guide` |
-| [东邦大学额田文库数字古医书](<https://www.toho-u.ac.jp/archives/nukada_bunko/index.html>) | `ds-toho-nukada-bunko` |
 | [TCM-ID 中医药信息数据库（NUS BIDD）](<https://www.bidd.group/TCMID/>) | `ds-tcm-id` |
 
 </details>
 
 <details>
-<summary>只缺许可备注 · Licence note missing · 9</summary>
+<summary>只缺许可备注 · Licence note missing · 4</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
-| [中医药智慧数字图书馆](<https://tsg.cintcm.cn/>) | `ds-cintcm-smart-library` |
-| [数字中医校书郎（CMETA）](<https://cmeta.lctseng.csie.org/>) | `ds-cmeta` |
 | [中国哲学书电子化计划·黄帝内经](<https://ctext.org/huangdi-neijing>) | `ds-ctext-neijing` |
 | [广安门医院慢性胃炎数据集](<https://www.cntcm.com.cn/content/202609/24/c505607.html>) | `ds-gam-chronic-gastritis` |
 | [汉派中医骨伤诊疗数据集](<https://www.cntcm.com.cn/content/202610/16/c505880.html>) | `ds-hanpai-orthopaedics` |
 | [中华古籍智慧化服务平台](<https://guji.nlc.cn/>) | `ds-nlc-smart-classics` |
-| [上海中医药大学馆藏古籍库](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) | `ds-shutcm-rare-classics` |
-| [京都大学富士川文库数字古医书](<https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa>) | `ds-fujikawa-digital` |
-| [中医笈成](<https://jicheng.tw/tcm/book/>) | `ds-jicheng` |
 
 </details>
 
