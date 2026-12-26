@@ -48767,3 +48767,904 @@ items:
     GGUF: https://huggingface.co/Jingfenglin/TCMquestion
   status: published
   verified_at: '2026-12-26'
+- id: ds-kyoto-iji-waku-montowa
+  name: Iji waku montōwa · Kyoto transcription
+  title_zh: 京都藏《医事或问答话》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24725839
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 京都藏本把诊脉、人体构造等问题写成问答，还用片假名记录荷兰语。可比较同一个概念的汉字写法与外来语读音。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24725839
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00022834
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24725838
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫事或問答話(京都大學藏本)轉錄與假名註記
+  shelfmark: RB00022834
+  source_canvases: 49
+  transcription_topic: 医学问答与外来词
+- id: ds-kyoto-igaku-bengai
+  name: Igaku bengai · Kyoto transcription
+  title_zh: 京都藏《医学辨害》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24699716
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 1681 年刊本共十三册。保留汉文旁的假名和训点，适合研究机器怎样识别正文、读音和阅读顺序。疑字需回看原图。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24699716
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.3.0
+  concept_doi: 10.5281/zenodo.24652828
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫學辨害(1681)全本轉錄與訓點資料
+  shelfmark: RB00000903
+  source_canvases: 766
+  transcription_topic: 古籍识读与标注
+- id: ds-kyoto-ika-taigyo-yoran
+  name: Ika taigyō yōran · Kyoto transcription
+  title_zh: 京都藏《医家大业要览》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24711476
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 1705 年刊本分天、地、人三册，汇集脉学、脏腑和证候条文。可按卷比较术语和原有训读。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24711476
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.1
+  concept_doi: 10.5281/zenodo.24710986
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫家大業要覽(1705)轉錄與訓點資料
+  shelfmark: RB00019862
+  source_canvases: 86
+  transcription_topic: 术语与分类
+- id: ds-kyoto-iho-naigaishu
+  name: Ihō naigaishū · Kyoto transcription
+  title_zh: 京都藏《医方内外集》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812522
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 写本把图、正文、眉批和小字放在同一页。可测试版面识别，注意转录中标出的疑字与缺漏。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812522
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001162
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.2.0
+  concept_doi: 10.5281/zenodo.24531868
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫方內外集(京都大學 RB00001162,寫本)轉錄
+  shelfmark: RB00001162
+  source_canvases: 44
+  transcription_topic: 古籍识读与标注
+- id: ds-kyoto-shoni-ian
+  name: Shōni ian · Kyoto transcription
+  title_zh: 京都藏《小儿医案》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24764461
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 儿科写本混排病候描述、病例和附注，卷末还保留传抄题记。可用于辨认不同类型的段落。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24764461
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003232
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24764460
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 小兒醫案(京都大學藏寫本)轉錄
+  shelfmark: RB00003232
+  source_canvases: 53
+  transcription_topic: 医案与叙事
+- id: ds-kyoto-honcho-hokon-irinden
+  name: Honchō hōkon irinden · Kyoto transcription
+  title_zh: 京都藏《本朝方今医林传》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24727529
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 又题《海内医林传》，序于 1828 年。可从医家名录核对别号、师承和著作，重建当时的学术联系。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24727529
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005189
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24727528
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 本朝方今醫林傳(海內醫林傳,京都大學藏本)轉錄
+  shelfmark: RB00005189
+  source_canvases: 29
+  transcription_topic: 医家与书目
+- id: ds-kyoto-kogo-ian-kaishu
+  name: Kōgo ian kaishū · Kyoto transcription
+  title_zh: 京都藏《庚午医案会集》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812456
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 分条记录病情和医者观察。转录保留原图定位及缺漏标记，适合比较医案的分段方式。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812456
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.2.0
+  concept_doi: 10.5281/zenodo.24531811
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 庚午醫案會集(京都大學 RB00002360,寫本)轉錄
+  shelfmark: RB00002360
+  source_canvases: 21
+  transcription_topic: 医案与叙事
+- id: ds-kyoto-igaku-shokanshu
+  name: Igaku shōkanshū · Kyoto transcription
+  title_zh: 京都藏《医学小鉴集》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812477
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 脉诊图、药名别称、饮食条目和朱笔旁注并存。可把图中文字与正文分开识别，再核对原图。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812477
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000871
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.2.0
+  concept_doi: 10.5281/zenodo.24531827
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫學小鑑集(京都大學 RB00000871,寫本)轉錄
+  shelfmark: RB00000871
+  source_canvases: 41
+  transcription_topic: 古籍识读与标注
+- id: ds-kyoto-ijutsu-kikigaki
+  name: Ijutsu kikigaki · Kyoto transcription
+  title_zh: 京都藏《医术闻书》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24765285
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 卷内题作《药种能毒并制法》。药名旁的小字读音可用于核对汉字、片假名和不同药名写法。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24765285
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001015
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24765284
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫術聞書(京都大學藏寫本)轉錄
+  shelfmark: RB00001015
+  source_canvases: 19
+  transcription_topic: 术语与分类
+- id: ds-kyoto-ika-zokudan
+  name: Ika zokudan · Kyoto transcription
+  title_zh: 京都藏《医家俗谈》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24724546
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 两卷抄本用汉字和片假名讨论医学流派、病名及照护。可比较医家怎样用通俗语言解释专门概念。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24724546
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000913
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.1
+  concept_doi: 10.5281/zenodo.24724413
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫家俗談(京都大學藏抄本)轉錄與假名註記
+  shelfmark: RB00000913
+  source_canvases: 101
+  transcription_topic: 医学问答与外来词
+- id: ds-kyoto-ika-meisu
+  name: Ika meisū · Kyoto transcription
+  title_zh: 京都藏《医家名数》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24728317
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 1752 年刊本按数字归纳术语和引文，分为五类。可追踪同一术语的类别、释义和引书。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24728317
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000919
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24728316
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫家名數(京都大學藏本)轉錄
+  shelfmark: RB00000919
+  source_canvases: 113
+  transcription_topic: 术语与分类
+- id: ds-princeton-zuanxiu-yixue-rumen
+  name: Zuan xiu yi xue ru men · Princeton 1775 transcription
+  title_zh: 普林斯顿藏《纂修医学入门》转录本
+  type: dataset
+  section: 原始书籍 / 预训练语料
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24733381
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 普林斯顿藏 1775 年刊本，六卷十二册。可从分卷转录检索四诊和本草名词，引用时要核对缺字标记。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24733381
+    馆藏原书: https://catalog.princeton.edu/catalog/9940941083506421
+    IIIF: https://figgy.princeton.edu/concern/scanned_resources/2b4d1201-ebcf-424c-8c66-671c42306b1e/manifest
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.1
+  concept_doi: 10.5281/zenodo.24731696
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 纂修醫學入門(普林斯頓 C83/1846,1775)轉錄
+  shelfmark: C83/1846
+  source_canvases: 410
+  transcription_topic: 术语与分类
+- id: ds-kyoto-igaku-shiyosho
+  name: Igaku shiyōshō · Kyoto transcription
+  title_zh: 京都藏《医学至要抄》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24733546
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 1699 年刊本收经脉图、穴名和十四经说明。可对照图中标签与正文，发现同名异写。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24733546
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.1
+  concept_doi: 10.5281/zenodo.24723256
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫學至要抄(1699 年刊本)轉錄與假名註記
+  shelfmark: RB00000874
+  source_canvases: 116
+  transcription_topic: 古籍识读与标注
+- id: ds-kyoto-iho-kenroku
+  name: Ihō kenroku · Kyoto transcription
+  title_zh: 京都藏《医方验录》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24765199
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 内题《医方集录》。条目带有引书和双行小注，适合把方名、出处和注文拆开检索。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24765199
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001138
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24765198
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫方驗錄(京都大學藏寫本)轉錄
+  shelfmark: RB00001138
+  source_canvases: 39
+  transcription_topic: 医家与书目
+- id: ds-tokyo-iji-hokan
+  name: Iji hōkan · Tokyo 1771 transcription
+  title_zh: 东京大学藏《医事报简》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24765495
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 东京大学藏 1771 年刊本，上下两册。书信中保留不同医者对同一病例的判断，可按写信人和事件顺序梳理。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24765495
+    馆藏原书: https://kokusho.nijl.ac.jp/biblio/100273175
+    IIIF: https://kokusho.nijl.ac.jp/biblio/100273175/manifest
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24765494
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫事報簡(1771 年東京大學藏刊本)上下冊轉錄
+  shelfmark: '100273175'
+  source_canvases: 56
+  transcription_topic: 医学问答与外来词
+- id: ds-kyoto-ika-satoshigusa
+  name: Ika satoshigusa · Kyoto transcription
+  title_zh: 京都藏《医家さとし草》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24733930
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 内题《医喻》，由医者口授、门人笔录，序于 1833 年。可比较书中面向医家和病家两类读者的表达。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24733930
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000906
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24733929
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫家さとし草(醫喩,京都大學藏本)轉錄
+  shelfmark: RB00000906
+  source_canvases: 23
+  transcription_topic: 医学问答与外来词
+- id: ds-kyoto-ippondo-iji-setsuyaku
+  name: Ippondō iji setsuyaku · Kyoto transcription
+  title_zh: 京都藏《一本堂医事说约》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24712331
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 乾坤两册带有 1808 年序。正文附训点，部分栏位标有缺漏。可对照原图研究汉文的日语读序。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24712331
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000467
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24712330
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 一本堂醫事說約(1808 年序)轉錄與訓點資料
+  shelfmark: RB00000467
+  source_canvases: 81
+  transcription_topic: 古籍识读与标注
+- id: ds-kyoto-iji-ryakusetsu
+  name: Iji ryakusetsu · Kyoto transcription
+  title_zh: 京都藏《医事略说》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24765368
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 藤田大信 1808 年医论，讨论古方及吉益东洞等人的学说。朱墨校订和旁注可帮助区分正文与后加意见。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24765368
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001032
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24765367
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫事略説(1808 年京都大學藏寫本)轉錄
+  shelfmark: RB00001032
+  source_canvases: 32
+  transcription_topic: 医家与书目
+- id: ds-princeton-yixue-qimeng-huibian
+  name: Yi xue qi meng hui bian · Princeton 1666 transcription
+  title_zh: 普林斯顿藏《医学启蒙汇编》转录本
+  type: dataset
+  section: 原始书籍 / 预训练语料
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24733372
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 普林斯顿藏 1666 年刊本，六卷十二册。正文与便于背诵的歌诀并列，可比较同一概念在两种文体中的写法。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24733372
+    馆藏原书: https://catalog.princeton.edu/catalog/9939240113506421
+    IIIF: https://figgy.princeton.edu/concern/scanned_resources/045766c4-a87b-494e-963a-ac1289433055/manifest
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.1
+  concept_doi: 10.5281/zenodo.24731007
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫學啓蒙彙編(普林斯頓 TC83/3068,1666)轉錄
+  shelfmark: TC83/3068
+  source_canvases: 641
+  transcription_topic: 术语与分类
+- id: ds-kyoto-irin-mogyu
+  name: Irin mōgyū · Kyoto transcription
+  title_zh: 京都藏《医林蒙求》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24706460
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 1805 年刊本三册。可对照标点、训读和分册文字，发布者另标出一处局部缺漏。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24706460
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001220
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24706459
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫林蒙求(1805)轉錄與訓點資料
+  shelfmark: RB00001220
+  source_canvases: 160
+  transcription_topic: 古籍识读与标注
+- id: ds-kyoto-honcho-shojaku-mokuroku
+  name: Honchō shojaku mokuroku · Kyoto transcription
+  title_zh: 京都藏《本朝书籍目录·医书部》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24727855
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 衣关顺庵编本汇集多种旧书目中的医书条目。可把书名、出处和不同目录中的异名关联起来。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24727855
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005188
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24727854
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 本朝書籍目錄(醫書部,衣關順菴編本)轉錄
+  shelfmark: RB00005188
+  source_canvases: 13
+  transcription_topic: 医家与书目
+- id: ds-kyoto-iwa-emi
+  name: Iwa · Emi Sanpaku transcription
+  title_zh: 京都藏《医话·惠美三白口授》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24763850
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 门人笔记保留儿科、妇科和杂症的口述病例。可区分病情叙述与医者评论，局部缺漏已有标记。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24763850
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001224
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24763849
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫話(惠美三白口授,京都大學藏抄本)轉錄
+  shelfmark: RB00001224
+  source_canvases: 22
+  transcription_topic: 医案与叙事
+- id: ds-kyoto-igaku-mogyu-chukai
+  name: Igaku mōgyū chūkai · Kyoto transcription
+  title_zh: 京都藏《医学蒙求注解》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24707663
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 四字短题串联医家、书名和引文，另有注文、训点。京都藏图在跋文中途结束，引用末尾时须查其他版本。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24707663
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000904
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24707662
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫學蒙求註解(1743 年序)轉錄與訓點資料
+  shelfmark: RB00000904
+  source_canvases: 122
+  transcription_topic: 医家与书目
+- id: ds-kyoto-teno-idan
+  name: Tenō idan · Kyoto transcription
+  title_zh: 京都藏《转翁医谭》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24765922
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 附《抱神堂医话》卷六。医者的往诊记录写到既往诊治和后续变化，适合按时间梳理事件。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24765922
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00004263
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24765921
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 轉翁醫譚(附抱神堂醫話卷六)轉錄
+  shelfmark: RB00004263
+  source_canvases: 26
+  transcription_topic: 医案与叙事
+- id: ds-kyoto-kenno-ian
+  name: Kennō ian · Kyoto transcription
+  title_zh: 京都藏《悬囊医案》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24730874
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 高取忠的四十一则医案还保留地点、赠诗和一幅带文字的腹形图。可研究文本、地点和插图之间的联系。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24730874
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002320
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24730873
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 懸囊醫案(京都大學藏本)轉錄
+  shelfmark: RB00002320
+  source_canvases: 32
+  transcription_topic: 医案与叙事
+- id: ds-kyoto-ian-gakuho
+  name: Ian gakuho · Kyoto transcription
+  title_zh: 京都藏《医案学步》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24763456
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 自笔稿三册包含两册《译文》和一册《射覆原文》。适合研究医案改写与段落对应，不能直接假定逐句对齐。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24763456
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013357
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24763455
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫案學步(京都大學藏自筆稿)轉錄
+  shelfmark: RB00013357
+  source_canvases: 148
+  transcription_topic: 医案与叙事
+- id: ds-kyoto-ian-keimo
+  name: Ian keimō · Kyoto transcription
+  title_zh: 京都藏《医案启蒙》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24763965
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 从医案与治验的区别讲到求诊书信和写作范例，卷末列有称谓。可研究怎样划分人物、书信和病例段落。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24763965
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000827
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24763964
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫案啓蒙(京都大學藏刊本)轉錄
+  shelfmark: RB00000827
+  source_canvases: 21
+  transcription_topic: 医案与叙事
+- id: ds-kyoto-isho-zakki
+  name: Isho zakki · Kyoto transcription
+  title_zh: 京都藏《医书杂记》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24787735
+  access: open
+  license_note: Layered rights. CC BY 4.0 covers eligible original notes and arrangement only. Separate terms apply to source text and scans.
+  access_checked_at: '2026-12-26'
+  summary_zh: 写本按原图定位到 537 个文字单元，标有六处缺漏。署名许可只覆盖本版自有说明和编排，底本及图像另核。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24787735
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001022
+    馆藏条款: https://rmda.kulib.kyoto-u.ac.jp/reuse
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.3.0
+  concept_doi: 10.5281/zenodo.24774079
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 醫書雜記(京都大學 RB00001022, 寫本)轉錄
+  shelfmark: RB00001022
+  source_canvases: 36
+  transcription_topic: 古籍识读与标注
+- id: ds-kyoto-sukeyuki-iwa
+  name: Sukeyuki iwa · Kyoto transcription
+  title_zh: 京都藏《祐之医话》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24766116
+  access: open
+  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 1857 年抄记，把医者生平、往诊和病家照护写在一起。可从有名有姓的人物和事件练习叙事分段。
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24766116
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003653
+  status: published
+  verified_at: '2026-12-26'
+  version: 0.1.0
+  concept_doi: 10.5281/zenodo.24766115
+  listed_files: 1
+  year_basis: 对应转录版本的发布年
+  source_title: 祐之醫話(1857 年抄記京都大學藏本)轉錄
+  shelfmark: RB00003653
+  source_canvases: 33
+  transcription_topic: 医案与叙事

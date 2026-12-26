@@ -8,7 +8,7 @@
 
 文件数按发布页计，含说明、代码和压缩包。公开题录不保证可以下载。许可标签可能分别适用于标注、代码或其他文件，使用前请核对原页。
 
-[公开资料整理](#catalog-topic-1) · [中药组方 / 提取物](#catalog-topic-2) · [临床结构化 / 处方](#catalog-topic-3) · [通用中文医疗](#catalog-topic-4) · [东亚传统医学](#catalog-topic-5) · [原始书籍 / 预训练语料](#catalog-topic-6) · [评测基准](#catalog-topic-7) · [考试数据集](#catalog-topic-8) · [指令/对话数据集](#catalog-topic-9) · [知识图谱](#catalog-topic-10) · [其他](#catalog-topic-11) · [语料/指令](#catalog-topic-12)
+[公开资料整理](#catalog-topic-1) · [中药组方 / 提取物](#catalog-topic-2) · [临床结构化 / 处方](#catalog-topic-3) · [通用中文医疗](#catalog-topic-4) · [东亚传统医学](#catalog-topic-5) · [原始书籍 / 预训练语料](#catalog-topic-6) · [评测基准](#catalog-topic-7) · [考试数据集](#catalog-topic-8) · [指令/对话数据集](#catalog-topic-9) · [知识图谱](#catalog-topic-10) · [其他](#catalog-topic-11) · [语料/指令](#catalog-topic-12) · [古医籍 AI 辅助转录](#catalog-topic-13)
 
 <a name="catalog-topic-1"></a>
 
@@ -384,5 +384,67 @@
 - **TCM-YIAN 中医医案结构化抽取** · `访问受限` — 面向医案信息抽取的指令微调数据。10 月 2 日登记的版本限制访问，公开说明未列病例数、抽取字段或训练测试划分。 [[DOI](https://doi.org/10.5281/zenodo.23096666)]
 - **TCM-m3 检索训练数据** · `公开记录` — 同一发布者提供的向量检索资料，文件为 retrieval_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。 [[数据集](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[相关模型](https://huggingface.co/cduoduo/TCM-m3)]
 - **TCM-Rerank-v2-m3 排序训练数据** · `公开记录` — 同一发布者提供的候选重排序资料，文件为 reranker_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。 [[数据集](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[相关模型](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
+
+<a name="catalog-topic-13"></a>
+
+## 古医籍 AI 辅助转录
+
+按研究任务找版本。幅数指发布者记录的原图数量。同一页可能含多则医案，也可能有缺字。引用请对照馆藏，转录版和原图的许可分别核对。
+
+[医案与叙事 (8)](#texts-1) · [医家与书目 (5)](#texts-2) · [术语与分类 (5)](#texts-3) · [古籍识读与标注 (7)](#texts-4) · [医学问答与外来词 (4)](#texts-5)
+
+<a name="texts-1"></a>
+
+### 医案与叙事
+
+- **京都藏《庚午医案会集》转录本** · v0.2.0 · 21 幅 · `公开记录` · `列出 1 个文件` — 分条记录病情和医者观察。转录保留原图定位及缺漏标记，适合比较医案的分段方式。 [[DOI](https://doi.org/10.5281/zenodo.24812456)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360)]
+- **京都藏《转翁医谭》转录本** · v0.1.0 · 26 幅 · `公开记录` · `列出 1 个文件` — 附《抱神堂医话》卷六。医者的往诊记录写到既往诊治和后续变化，适合按时间梳理事件。 [[DOI](https://doi.org/10.5281/zenodo.24765922)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00004263)]
+- **京都藏《祐之医话》转录本** · v0.1.0 · 33 幅 · `公开记录` · `列出 1 个文件` — 1857 年抄记，把医者生平、往诊和病家照护写在一起。可从有名有姓的人物和事件练习叙事分段。 [[DOI](https://doi.org/10.5281/zenodo.24766116)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003653)]
+- **京都藏《小儿医案》转录本** · v0.1.0 · 53 幅 · `公开记录` · `列出 1 个文件` — 儿科写本混排病候描述、病例和附注，卷末还保留传抄题记。可用于辨认不同类型的段落。 [[DOI](https://doi.org/10.5281/zenodo.24764461)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003232)]
+- **京都藏《医话·惠美三白口授》转录本** · v0.1.0 · 22 幅 · `公开记录` · `列出 1 个文件` — 门人笔记保留儿科、妇科和杂症的口述病例。可区分病情叙述与医者评论，局部缺漏已有标记。 [[DOI](https://doi.org/10.5281/zenodo.24763850)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001224)]
+- **京都藏《医案启蒙》转录本** · v0.1.0 · 21 幅 · `公开记录` · `列出 1 个文件` — 从医案与治验的区别讲到求诊书信和写作范例，卷末列有称谓。可研究怎样划分人物、书信和病例段落。 [[DOI](https://doi.org/10.5281/zenodo.24763965)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000827)]
+- **京都藏《医案学步》转录本** · v0.1.0 · 148 幅 · `公开记录` · `列出 1 个文件` — 自笔稿三册包含两册《译文》和一册《射覆原文》。适合研究医案改写与段落对应，不能直接假定逐句对齐。 [[DOI](https://doi.org/10.5281/zenodo.24763456)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013357)]
+- **京都藏《悬囊医案》转录本** · v0.1.0 · 32 幅 · `公开记录` · `列出 1 个文件` — 高取忠的四十一则医案还保留地点、赠诗和一幅带文字的腹形图。可研究文本、地点和插图之间的联系。 [[DOI](https://doi.org/10.5281/zenodo.24730874)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002320)]
+
+<a name="texts-2"></a>
+
+### 医家与书目
+
+- **京都藏《医事略说》转录本** · v0.1.0 · 32 幅 · `公开记录` · `列出 1 个文件` — 藤田大信 1808 年医论，讨论古方及吉益东洞等人的学说。朱墨校订和旁注可帮助区分正文与后加意见。 [[DOI](https://doi.org/10.5281/zenodo.24765368)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001032)]
+- **京都藏《医方验录》转录本** · v0.1.0 · 39 幅 · `公开记录` · `列出 1 个文件` — 内题《医方集录》。条目带有引书和双行小注，适合把方名、出处和注文拆开检索。 [[DOI](https://doi.org/10.5281/zenodo.24765199)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001138)]
+- **京都藏《本朝书籍目录·医书部》转录本** · v0.1.0 · 13 幅 · `公开记录` · `列出 1 个文件` — 衣关顺庵编本汇集多种旧书目中的医书条目。可把书名、出处和不同目录中的异名关联起来。 [[DOI](https://doi.org/10.5281/zenodo.24727855)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005188)]
+- **京都藏《本朝方今医林传》转录本** · v0.1.0 · 29 幅 · `公开记录` · `列出 1 个文件` — 又题《海内医林传》，序于 1828 年。可从医家名录核对别号、师承和著作，重建当时的学术联系。 [[DOI](https://doi.org/10.5281/zenodo.24727529)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005189)]
+- **京都藏《医学蒙求注解》转录本** · v0.1.0 · 122 幅 · `公开记录` · `列出 1 个文件` — 四字短题串联医家、书名和引文，另有注文、训点。京都藏图在跋文中途结束，引用末尾时须查其他版本。 [[DOI](https://doi.org/10.5281/zenodo.24707663)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000904)]
+
+<a name="texts-3"></a>
+
+### 术语与分类
+
+- **京都藏《医术闻书》转录本** · v0.1.0 · 19 幅 · `公开记录` · `列出 1 个文件` — 卷内题作《药种能毒并制法》。药名旁的小字读音可用于核对汉字、片假名和不同药名写法。 [[DOI](https://doi.org/10.5281/zenodo.24765285)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001015)]
+- **普林斯顿藏《纂修医学入门》转录本** · v0.1.1 · 410 幅 · `公开记录` · `列出 1 个文件` — 普林斯顿藏 1775 年刊本，六卷十二册。可从分卷转录检索四诊和本草名词，引用时要核对缺字标记。 [[DOI](https://doi.org/10.5281/zenodo.24733381)] [[馆藏原书](https://catalog.princeton.edu/catalog/9940941083506421)] [[IIIF](https://figgy.princeton.edu/concern/scanned_resources/2b4d1201-ebcf-424c-8c66-671c42306b1e/manifest)]
+- **普林斯顿藏《医学启蒙汇编》转录本** · v0.1.1 · 641 幅 · `公开记录` · `列出 1 个文件` — 普林斯顿藏 1666 年刊本，六卷十二册。正文与便于背诵的歌诀并列，可比较同一概念在两种文体中的写法。 [[DOI](https://doi.org/10.5281/zenodo.24733372)] [[馆藏原书](https://catalog.princeton.edu/catalog/9939240113506421)] [[IIIF](https://figgy.princeton.edu/concern/scanned_resources/045766c4-a87b-494e-963a-ac1289433055/manifest)]
+- **京都藏《医家名数》转录本** · v0.1.0 · 113 幅 · `公开记录` · `列出 1 个文件` — 1752 年刊本按数字归纳术语和引文，分为五类。可追踪同一术语的类别、释义和引书。 [[DOI](https://doi.org/10.5281/zenodo.24728317)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000919)]
+- **京都藏《医家大业要览》转录本** · v0.1.1 · 86 幅 · `公开记录` · `列出 1 个文件` — 1705 年刊本分天、地、人三册，汇集脉学、脏腑和证候条文。可按卷比较术语和原有训读。 [[DOI](https://doi.org/10.5281/zenodo.24711476)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862)]
+
+<a name="texts-4"></a>
+
+### 古籍识读与标注
+
+- **京都藏《医方内外集》转录本** · v0.2.0 · 44 幅 · `公开记录` · `列出 1 个文件` — 写本把图、正文、眉批和小字放在同一页。可测试版面识别，注意转录中标出的疑字与缺漏。 [[DOI](https://doi.org/10.5281/zenodo.24812522)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001162)]
+- **京都藏《医学小鉴集》转录本** · v0.2.0 · 41 幅 · `公开记录` · `列出 1 个文件` — 脉诊图、药名别称、饮食条目和朱笔旁注并存。可把图中文字与正文分开识别，再核对原图。 [[DOI](https://doi.org/10.5281/zenodo.24812477)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000871)]
+- **京都藏《医书杂记》转录本** · v0.3.0 · 36 幅 · `公开记录` · `列出 1 个文件` — 写本按原图定位到 537 个文字单元，标有六处缺漏。署名许可只覆盖本版自有说明和编排，底本及图像另核。 [[DOI](https://doi.org/10.5281/zenodo.24787735)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001022)] [[馆藏条款](https://rmda.kulib.kyoto-u.ac.jp/reuse)]
+- **京都藏《医林蒙求》转录本** · v0.1.0 · 160 幅 · `公开记录` · `列出 1 个文件` — 1805 年刊本三册。可对照标点、训读和分册文字，发布者另标出一处局部缺漏。 [[DOI](https://doi.org/10.5281/zenodo.24706460)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001220)]
+- **京都藏《一本堂医事说约》转录本** · v0.1.0 · 81 幅 · `公开记录` · `列出 1 个文件` — 乾坤两册带有 1808 年序。正文附训点，部分栏位标有缺漏。可对照原图研究汉文的日语读序。 [[DOI](https://doi.org/10.5281/zenodo.24712331)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000467)]
+- **京都藏《医学至要抄》转录本** · v0.1.1 · 116 幅 · `公开记录` · `列出 1 个文件` — 1699 年刊本收经脉图、穴名和十四经说明。可对照图中标签与正文，发现同名异写。 [[DOI](https://doi.org/10.5281/zenodo.24733546)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874)]
+- **京都藏《医学辨害》转录本** · v0.3.0 · 766 幅 · `公开记录` · `列出 1 个文件` — 1681 年刊本共十三册。保留汉文旁的假名和训点，适合研究机器怎样识别正文、读音和阅读顺序。疑字需回看原图。 [[DOI](https://doi.org/10.5281/zenodo.24699716)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903)]
+
+<a name="texts-5"></a>
+
+### 医学问答与外来词
+
+- **东京大学藏《医事报简》转录本** · v0.1.0 · 56 幅 · `公开记录` · `列出 1 个文件` — 东京大学藏 1771 年刊本，上下两册。书信中保留不同医者对同一病例的判断，可按写信人和事件顺序梳理。 [[DOI](https://doi.org/10.5281/zenodo.24765495)] [[馆藏原书](https://kokusho.nijl.ac.jp/biblio/100273175)] [[IIIF](https://kokusho.nijl.ac.jp/biblio/100273175/manifest)]
+- **京都藏《医家俗谈》转录本** · v0.1.1 · 101 幅 · `公开记录` · `列出 1 个文件` — 两卷抄本用汉字和片假名讨论医学流派、病名及照护。可比较医家怎样用通俗语言解释专门概念。 [[DOI](https://doi.org/10.5281/zenodo.24724546)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000913)]
+- **京都藏《医家さとし草》转录本** · v0.1.0 · 23 幅 · `公开记录` · `列出 1 个文件` — 内题《医喻》，由医者口授、门人笔录，序于 1833 年。可比较书中面向医家和病家两类读者的表达。 [[DOI](https://doi.org/10.5281/zenodo.24733930)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000906)]
+- **京都藏《医事或问答话》转录本** · v0.1.0 · 49 幅 · `公开记录` · `列出 1 个文件` — 京都藏本把诊脉、人体构造等问题写成问答，还用片假名记录荷兰语。可比较同一个概念的汉字写法与外来语读音。 [[DOI](https://doi.org/10.5281/zenodo.24725839)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00022834)]
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

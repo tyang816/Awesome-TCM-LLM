@@ -136,7 +136,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（239）
+## 数据版本与访问（268）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -180,14 +180,40 @@
 | 2026 | 医师修订的汉方问诊基准 · 1.3.0 · 访问受限 | [记录](<https://doi.org/10.64898/2026.10.07.26365005>) |
 | 2026 | 韩医领域嵌入对比学习数据 · 8fa43049 · 文件可见 | [记录](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset>) · [版本](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset/tree/8fa43049611a0e5010816c0059068def4f03b745>) |
 | 2026 | 韩医证候与疼痛灾难化量表的语义对齐 · 10.5281/zenodo.22972963 · 文件可见 | [记录](<https://zenodo.org/records/22972963>) · [出处](<https://doi.org/10.5281/zenodo.22972963>) |
+| 2026 | 京都藏《本朝方今医林传》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24727529>) |
 | 2026 | 京都藏《本朝医书目录》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733358>) |
+| 2026 | 京都藏《本朝书籍目录·医书部》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24727855>) |
+| 2026 | 京都藏《医案学步》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24763456>) |
+| 2026 | 京都藏《医案启蒙》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24763965>) |
+| 2026 | 京都藏《医学辨害》转录本 · 0.3.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24699716>) |
+| 2026 | 京都藏《医学蒙求注解》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24707663>) |
+| 2026 | 京都藏《医学至要抄》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733546>) |
+| 2026 | 京都藏《医学小鉴集》转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24812477>) |
+| 2026 | 京都藏《医方验录》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765199>) |
+| 2026 | 京都藏《医方内外集》转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24812522>) |
+| 2026 | 京都藏《医事略说》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765368>) |
+| 2026 | 京都藏《医事或问答话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24725839>) |
+| 2026 | 京都藏《医术闻书》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765285>) |
+| 2026 | 京都藏《医家名数》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24728317>) |
+| 2026 | 京都藏《医家さとし草》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733930>) |
 | 2026 | 京都藏《医家七要》附《脉候编》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733947>) |
+| 2026 | 京都藏《医家大业要览》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24711476>) |
+| 2026 | 京都藏《医家俗谈》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24724546>) |
+| 2026 | 京都藏《一本堂医事说约》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24712331>) |
+| 2026 | 京都藏《医林蒙求》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24706460>) |
 | 2026 | 京都藏《医书目录稿本》四册转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24726305>) |
+| 2026 | 京都藏《医书杂记》转录本 · 0.3.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24787735>) |
+| 2026 | 京都藏《医话·惠美三白口授》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24763850>) |
+| 2026 | 京都藏《悬囊医案》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24730874>) |
+| 2026 | 京都藏《庚午医案会集》转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24812456>) |
 | 2026 | 京都藏《古今医书目录》四卷转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24729351>) |
 | 2026 | 京都藏《左传医事拔钞》转录本 · 0.3.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24785296>) |
 | 2026 | 京都藏《跻寿馆学规》与《医庠诸生局学规》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24725954>) |
 | 2026 | 京都藏《大须真福寺所藏故纸中涉医事者抄写》转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24442277>) |
+| 2026 | 京都藏《小儿医案》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24764461>) |
 | 2026 | 京都藏《松斋医话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765637>) |
+| 2026 | 京都藏《祐之医话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24766116>) |
+| 2026 | 京都藏《转翁医谭》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765922>) |
 | 2026 | LingLanMedBench 多任务中医评测基准 · ce9d6819 · 文件可见 | [记录](<https://github.com/TCMAI-BJTU/LingLan>) · [版本](<https://huggingface.co/datasets/TCMLLM/LingLan/tree/ce9d6819df59691b20916ac18554fec46cbf761d>) · [出处](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | Meridian Bridge 双语表 · 408 条腧穴资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24518852>) |
 | 2026 | Meridian Bridge 双语表 · 213 条方剂资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24546818>) |
@@ -201,6 +227,8 @@
 | 2026 | 中华古籍智慧化服务平台 · 公开入口 | [记录](<https://guji.nlc.cn/>) |
 | 2026 | Open-CRC-TCM 结直肠癌中医多模态研究资料 · e786fbb6 · 核对发布页 | [记录](<https://huggingface.co/datasets/huangrende/Open-CRC-TCM>) · [版本](<https://huggingface.co/datasets/huangrende/Open-CRC-TCM/tree/e786fbb6ee711c73e5a7347d5d43dac4a80139d7>) |
 | 2026 | 病机思维链证候识别数据 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.35044>) |
+| 2026 | 普林斯顿藏《医学启蒙汇编》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733372>) |
+| 2026 | 普林斯顿藏《纂修医学入门》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733381>) |
 | 2026 | TCM Medical Case Commentary Generation · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00679>) |
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
 | 2026 | ShizhenGPT 语料的第三方检索索引 · 3bb655ac · 文件可见 | [记录](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt>) · [版本](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt/tree/3bb655ac777eacb675c60349ae6078e57175f53f>) |
@@ -247,6 +275,7 @@
 | 2026 | TCMProof 智能体推理评测与运行记录 · 1.9.6 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.23729476>) |
 | 2026 | 带执业医师参照的中医考试基准（公开版与论文口径不同） · a0f39cf0 · 文件可见 | [记录](<https://huggingface.co/datasets/TechTCM/TCMQA>) · [出处](<https://arxiv.org/abs/2609.33014>) |
 | 2026 | TCMTheoryEval 六经辨证评测 · 1.0.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.22660878>) |
+| 2026 | 东京大学藏《医事报简》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765495>) |
 | 2026 | Tongue-FLD 舌照与超声分组研究资料 · 核对发布页 | [记录](<https://github.com/MLDMXM2017/HSM-TDF>) |
 | 2026 | TongueBench · 10.5281/zenodo.20701289 · 文件可见 | [记录](<https://zenodo.org/records/20701288>) · [出处](<https://doi.org/10.3389/frai.2026.1943004>) |
 | 2026 | TriCM-DF Acupuncture Corpus · 30b1137c · 文件可见 | [记录](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF>) · [版本](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF/tree/30b1137cebb50f206d402972c90ef7ea43fcea5c>) |

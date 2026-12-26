@@ -8278,3 +8278,90 @@ paper-tcmllm-pr-2024:
 hf-jingfenglin-tcmquestion:
   name_en: TCMquestion fine-tuning · Q8_0 GGUF
   summary_en: The uploader reports adapting a DeepSeek 8B model with TCM instruction data. One Q8_0 file is listed. The exact base release, dataset owner and independent evaluation are unspecified.
+ds-kyoto-iji-waku-montowa:
+  title_en: Iji waku montōwa · Kyoto transcription
+  summary_en: A medical dialogue combines pulse terminology and anatomy with phonetic renderings of Dutch words. Compare written forms with their katakana readings.
+ds-kyoto-igaku-bengai:
+  title_en: Igaku bengai · Kyoto transcription
+  summary_en: Thirteen volumes from 1681 preserve kana and reading marks alongside classical Chinese. Test reading order and check doubtful characters against the scan.
+ds-kyoto-ika-taigyo-yoran:
+  title_en: Ika taigyō yōran · Kyoto transcription
+  summary_en: The three books of this 1705 edition group passages on pulses, organs and signs. Compare terminology and reading marks across volumes.
+ds-kyoto-iho-naigaishu:
+  title_en: Ihō naigaishū · Kyoto transcription
+  summary_en: Diagrams, body text, upper notes and small script share a page. Use the linked transcription to evaluate layout analysis and inspect marked omissions.
+ds-kyoto-shoni-ian:
+  title_en: Shōni ian · Kyoto transcription
+  summary_en: A paediatric manuscript mixes descriptions, cases and notes. Copyists’ inscriptions help distinguish the history of the copy from the case narratives.
+ds-kyoto-honcho-hokon-irinden:
+  title_en: Honchō hōkon irinden · Kyoto transcription
+  summary_en: Also titled Kainai irinden, this directory has an 1828 preface. Look up aliases, teachers and works to trace historical scholarly networks.
+ds-kyoto-kogo-ian-kaishu:
+  title_en: Kōgo ian kaishū · Kyoto transcription
+  summary_en: Case entries separate observations from the course of illness. Source locations and omission markers support checks of case boundaries.
+ds-kyoto-igaku-shokanshu:
+  title_en: Igaku shōkanshū · Kyoto transcription
+  summary_en: Pulse diagrams appear alongside drug aliases, dietary entries and red annotations. Compare labels in diagrams with the surrounding prose.
+ds-kyoto-ijutsu-kikigaki:
+  title_en: Ijutsu kikigaki · Kyoto transcription
+  summary_en: The inner title differs from the catalogue title. Small phonetic glosses help map historical drug names between kanji and katakana.
+ds-kyoto-ika-zokudan:
+  title_en: Ika zokudan · Kyoto transcription
+  summary_en: Two manuscript volumes mix kanji and katakana in discussions of medical schools, terminology and care. Study how specialist concepts are explained.
+ds-kyoto-ika-meisu:
+  title_en: Ika meisū · Kyoto transcription
+  summary_en: This 1752 edition arranges terms and quotations by number in five groups. Connect a term to its category, definition and cited source.
+ds-princeton-zuanxiu-yixue-rumen:
+  title_en: Zuan xiu yi xue ru men · Princeton 1775 transcription
+  summary_en: A 1775 Princeton copy in six juan and twelve physical books. Search for terms from the four examinations and materia medica, checking gaps against the source.
+ds-kyoto-igaku-shiyosho:
+  title_en: Igaku shiyōshō · Kyoto transcription
+  summary_en: Meridian diagrams, point names and prose in the 1699 edition support alignment of labels with variant spellings in the text.
+ds-kyoto-iho-kenroku:
+  title_en: Ihō kenroku · Kyoto transcription
+  summary_en: The internal title reads Ihō shūroku. Distinguish entry headings, cited works and double-line notes when indexing the manuscript.
+ds-tokyo-iji-hokan:
+  title_en: Iji hōkan · Tokyo 1771 transcription
+  summary_en: A 1771 University of Tokyo copy in two books. The letters report differing judgements of one case and invite analysis by speaker and chronology.
+ds-kyoto-ika-satoshigusa:
+  title_en: Ika satoshigusa · Kyoto transcription
+  summary_en: A pupil recorded these oral teachings, also titled Iyu. Compare passages addressed to practitioners and families in the copy with an 1833 preface.
+ds-kyoto-ippondo-iji-setsuyaku:
+  title_en: Ippondō iji setsuyaku · Kyoto transcription
+  summary_en: Two books with an 1808 preface carry reading marks on classical Chinese. Consult the images for column gaps when reconstructing Japanese reading order.
+ds-kyoto-iji-ryakusetsu:
+  title_en: Iji ryakusetsu · Kyoto transcription
+  summary_en: Fujita’s 1808 essays discuss medical schools including the ideas of Yoshimasu Tōdō. Marginal notes and corrections help identify later interventions.
+ds-princeton-yixue-qimeng-huibian:
+  title_en: Yi xue qi meng hui bian · Princeton 1666 transcription
+  summary_en: This 1666 Princeton copy spans six juan in twelve books. Compare explanations in prose with mnemonic verses for the same concepts.
+ds-kyoto-irin-mogyu:
+  title_en: Irin mōgyū · Kyoto transcription
+  summary_en: Three books printed in 1805 preserve punctuation and reading aids. The edition marks a local gap that needs checking for text alignment.
+ds-kyoto-honcho-shojaku-mokuroku:
+  title_en: Honchō shojaku mokuroku · Kyoto transcription
+  summary_en: A medical bibliography compiled from earlier catalogues. Compare titles across lists and trace each entry to its source bibliography.
+ds-kyoto-iwa-emi:
+  title_en: Iwa · Emi Sanpaku transcription
+  summary_en: Students recorded oral accounts of paediatric, gynaecological and other cases. Separate case histories from commentary and review marked gaps.
+ds-kyoto-igaku-mogyu-chukai:
+  title_en: Igaku mōgyū chūkai · Kyoto transcription
+  summary_en: Paired four-character headings link physicians, books and quotations. The Kyoto images end during the postface, so check other copies for the ending.
+ds-kyoto-teno-idan:
+  title_en: Tenō idan · Kyoto transcription
+  summary_en: Visit narratives include prior consultations and later changes. Trace their order and distinguish the appended sixth volume of Hōshindō iwa.
+ds-kyoto-kenno-ian:
+  title_en: Kennō ian · Kyoto transcription
+  summary_en: Takatori’s 41 cases include place names, verse and a labelled abdominal drawing. Link locations and images to the relevant narratives.
+ds-kyoto-ian-gakuho:
+  title_en: Ian gakuho · Kyoto transcription
+  summary_en: An autograph comprises two books of translations and one of source passages. Check alignment at passage level before assuming sentence pairs.
+ds-kyoto-ian-keimo:
+  title_en: Ian keimō · Kyoto transcription
+  summary_en: A primer distinguishes case genres and includes consultation letters, writing examples and terms of address. Use it to examine roles and document structure.
+ds-kyoto-isho-zakki:
+  title_en: Isho zakki · Kyoto transcription
+  summary_en: The transcription maps 537 units to scans and marks six gaps. CC BY covers eligible original notes and arrangement only. Check text and image rights separately.
+ds-kyoto-sukeyuki-iwa:
+  title_en: Sukeyuki iwa · Kyoto transcription
+  summary_en: An 1857 copy combines biography with visit accounts and family care. Use named figures and events to segment the narrative.

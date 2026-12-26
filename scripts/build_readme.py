@@ -126,6 +126,7 @@ LINK_LABEL_EN = {
     "配套工具": "Companion tool",
     "WHO 原书": "WHO publication",
     "馆藏原书": "Library copy",
+    "馆藏条款": "Library terms",
     "书目": "Bibliography",
     "论文": "Paper",
     "更正": "Correction",
@@ -566,7 +567,7 @@ def format_news_line(entry: dict, lang: str) -> str:
     return line
 
 
-def format_dataset_line(entry: dict, lang: str) -> str:
+def format_dataset_line(entry: dict, lang: str, edition: str = "") -> str:
     title = display_name(entry, lang)
     blurb = entry_blurb(entry, lang)
     mark = issue_mark(entry, lang)
@@ -575,7 +576,8 @@ def format_dataset_line(entry: dict, lang: str) -> str:
         extra = f" — {blurb}"
     elif blurb and blurb != title:
         extra = f" — {blurb}"
-    return f"- **{title}**{mark}{access_label(entry, lang)}{extra}{format_links(entry.get('links'), lang)}"
+    version = f" · {edition}" if edition else ""
+    return f"- **{title}**{version}{mark}{access_label(entry, lang)}{extra}{format_links(entry.get('links'), lang)}"
 
 
 def lang_switcher(lang: str) -> str:
@@ -2134,12 +2136,25 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
     """Use the same canonical records, section order and anchor numbers for both editions."""
     zh = lang == "zh"
     datasets = buckets["dataset"]
+    topics = {
+        "医案与叙事": "Case histories and narrative",
+        "医家与书目": "Physicians and bibliographies",
+        "术语与分类": "Terminology and classification",
+        "古籍识读与标注": "Document recognition and annotation",
+        "医学问答与外来词": "Medical dialogue and borrowed terms",
+    }
+    editions: dict[str, list[dict]] = defaultdict(list)
     by_section: dict[str, list[dict]] = defaultdict(list)
     for entry in datasets:
         section = entry.get("section") or "其他"
         if section == HF_SECTION:
             continue
-        by_section[section].append(entry if zh else apply_i18n(entry, i18n or {}))
+        record = entry if zh else apply_i18n(entry, i18n or {})
+        topic = entry.get("transcription_topic")
+        if topic in topics:
+            editions[topic].append(record)
+        else:
+            by_section[section].append(record)
     lines = [
         "# 数据集 · Datasets",
         "",
@@ -2156,7 +2171,7 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
             "",
             "[中文](Datasets.md) · English",
             "",
-            f"Browse {sum(map(len, by_section.values()))} datasets and catalogues by topic. "
+            f"Browse {sum(map(len, by_section.values())) + sum(map(len, editions.values()))} datasets and catalogues by topic. "
             "For task-specific test sets, see [Benchmarks](Benchmarks.md).",
             "",
             "File counts include documentation, code and archives. A public listing may have restricted files. "
@@ -2172,6 +2187,24 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
         lines += [f"## {heading}", ""]
         lines.extend(format_dataset_line(entry, lang) for entry in entries)
         lines.append("")
+    if editions:
+        lines += [
+            "## 古医籍 AI 辅助转录" if zh else "## AI-assisted medical transcriptions", "",
+            "按研究任务找版本。幅数指发布者记录的原图数量。同一页可能含多则医案，也可能有缺字。引用请对照馆藏，转录版和原图的许可分别核对。"
+            if zh else "Find editions by research task. Counts refer to source images reported by depositors. Check uncertain readings against the scans and verify rights for each layer separately.",
+            "",
+        ]
+        groups = [(i, k, k if zh else v) for i, (k, v) in enumerate(topics.items(), 1) if editions.get(k)]
+        lines += [" · ".join(f"[{name} ({len(editions[k])})](#texts-{i})" for i, k, name in groups), ""]
+        for i, topic, label in groups:
+            lines += [f'<a name="texts-{i}"></a>', "", f"### {label}", ""]
+            for entry in editions[topic]:
+                count = entry.get("source_canvases")
+                edition = f"v{entry['version']}" if entry.get("version") else ""
+                if count:
+                    edition += f" · {count} 幅" if zh else f" · {count} images"
+                lines.append(format_dataset_line(entry, lang, edition))
+            lines.append("")
     return render_catalog_page(lines, lang)
 
 

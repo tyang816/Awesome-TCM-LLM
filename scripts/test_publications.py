@@ -6,6 +6,21 @@ import build_readme
 from validate_catalog import dataset_alias_matches, validate_publications, validate_related_ids
 
 
+class TranscriptionIndexTests(unittest.TestCase):
+    def test_each_edition_once_with_stable_navigation(self):
+        entry = dict(id="one", type="dataset", name="Book", links={"DOI": "https://doi.org/10.1234/book"},
+                     transcription_topic="医案与叙事", version="0.3.1", source_canvases=12)
+        other = dict(id="two", type="dataset", name="Other", links={}, transcription_topic="unknown")
+        for lang, count in (("zh", "12 幅"), ("en", "12 images")):
+            page = build_readme.build_wiki_datasets({"dataset": [entry, other]}, lang)
+            self.assertEqual(page.count("10.1234/book"), 1)
+            self.assertIn("Other", page)
+            self.assertIn("v0.3.1 · " + count, page)
+            self.assertIn("](#texts-1)", page)
+            self.assertIn('<a name="texts-1"></a>', page)
+            self.assertNotIn("#texts-2", page)
+
+
 class PaperIdentityTests(unittest.TestCase):
     def setUp(self):
         self.paper = dict(id="main", type="survey", doi="10.1234/AbC", year=2020, tags=[])

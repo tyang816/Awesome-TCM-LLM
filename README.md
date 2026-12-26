@@ -2,12 +2,12 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,733 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,762 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
 | **查论文** | [论文与工具 813](wiki/Papers.md) · [综述 227](wiki/Surveys.md) · [附代码 58](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 315](wiki/Datasets.md) · [版本与访问 239](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **找数据** | [完整目录 344](wiki/Datasets.md) · [版本与访问 268](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 147](wiki/Models.md) · [中医权重入口 52](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 597](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
@@ -311,9 +311,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 315 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 344 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（46） · 中药组方 / 提取物（47） · 临床结构化 / 处方（24） · 通用中文医疗（15） · 东亚传统医学（38） · 原始书籍 / 预训练语料（24） · 评测基准（49） · 考试数据集（10） · 指令/对话数据集（23） · 知识图谱（32） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（46） · 中药组方 / 提取物（47） · 临床结构化 / 处方（24） · 通用中文医疗（15） · 东亚传统医学（65） · 原始书籍 / 预训练语料（26） · 评测基准（49） · 考试数据集（10） · 指令/对话数据集（23） · 知识图谱（32） · 其他（4） · 语料/指令（3）
 
 
 </details>

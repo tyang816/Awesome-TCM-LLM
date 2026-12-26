@@ -4,11 +4,11 @@
 
 [中文](Datasets.md) · English
 
-Browse 315 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
+Browse 344 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
 
 File counts include documentation, code and archives. A public listing may have restricted files. Check the terms for each component at the source.
 
-[Curated lists](#catalog-topic-1) · [Formula / extract databases](#catalog-topic-2) · [Clinical structured / prescription sets](#catalog-topic-3) · [General Chinese medical data](#catalog-topic-4) · [East Asian traditional medicine](#catalog-topic-5) · [Books / pretraining corpora](#catalog-topic-6) · [Benchmarks](#catalog-topic-7) · [Exam datasets](#catalog-topic-8) · [Instruction / dialogue datasets](#catalog-topic-9) · [Knowledge graphs](#catalog-topic-10) · [Other](#catalog-topic-11) · [Retrieval training corpora](#catalog-topic-12)
+[Curated lists](#catalog-topic-1) · [Formula / extract databases](#catalog-topic-2) · [Clinical structured / prescription sets](#catalog-topic-3) · [General Chinese medical data](#catalog-topic-4) · [East Asian traditional medicine](#catalog-topic-5) · [Books / pretraining corpora](#catalog-topic-6) · [Benchmarks](#catalog-topic-7) · [Exam datasets](#catalog-topic-8) · [Instruction / dialogue datasets](#catalog-topic-9) · [Knowledge graphs](#catalog-topic-10) · [Other](#catalog-topic-11) · [Retrieval training corpora](#catalog-topic-12) · [AI-assisted medical transcriptions](#catalog-topic-13)
 
 <a name="catalog-topic-1"></a>
 
@@ -384,5 +384,67 @@ File counts include documentation, code and archives. A public listing may have 
 - **TCM-YIAN for structured extraction from TCM case histories** · `restricted` — Instruction data for extracting structured information from case histories. The October 2 record has restricted files and does not specify case counts, fields or splits. [[DOI](https://doi.org/10.5281/zenodo.23096666)]
 - **TCM-m3 retrieval data** · `public record` — The publisher lists retrieval_data.jsonl for this task. The dataset card does not establish the original sources or splits. [[Dataset](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[Related model](https://huggingface.co/cduoduo/TCM-m3)]
 - **TCM-Rerank-v2-m3 reranking data** · `public record` — The publisher lists reranker_data.jsonl for this task. The dataset card does not establish the original sources or splits. [[Dataset](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[Related model](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
+
+<a name="catalog-topic-13"></a>
+
+## AI-assisted medical transcriptions
+
+Find editions by research task. Counts refer to source images reported by depositors. Check uncertain readings against the scans and verify rights for each layer separately.
+
+[Case histories and narrative (8)](#texts-1) · [Physicians and bibliographies (5)](#texts-2) · [Terminology and classification (5)](#texts-3) · [Document recognition and annotation (7)](#texts-4) · [Medical dialogue and borrowed terms (4)](#texts-5)
+
+<a name="texts-1"></a>
+
+### Case histories and narrative
+
+- **Kōgo ian kaishū · Kyoto transcription** · v0.2.0 · 21 images · `public record` · `1 file listed` — Case entries separate observations from the course of illness. Source locations and omission markers support checks of case boundaries. [[DOI](https://doi.org/10.5281/zenodo.24812456)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360)]
+- **Tenō idan · Kyoto transcription** · v0.1.0 · 26 images · `public record` · `1 file listed` — Visit narratives include prior consultations and later changes. Trace their order and distinguish the appended sixth volume of Hōshindō iwa. [[DOI](https://doi.org/10.5281/zenodo.24765922)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00004263)]
+- **Sukeyuki iwa · Kyoto transcription** · v0.1.0 · 33 images · `public record` · `1 file listed` — An 1857 copy combines biography with visit accounts and family care. Use named figures and events to segment the narrative. [[DOI](https://doi.org/10.5281/zenodo.24766116)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003653)]
+- **Shōni ian · Kyoto transcription** · v0.1.0 · 53 images · `public record` · `1 file listed` — A paediatric manuscript mixes descriptions, cases and notes. Copyists’ inscriptions help distinguish the history of the copy from the case narratives. [[DOI](https://doi.org/10.5281/zenodo.24764461)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003232)]
+- **Iwa · Emi Sanpaku transcription** · v0.1.0 · 22 images · `public record` · `1 file listed` — Students recorded oral accounts of paediatric, gynaecological and other cases. Separate case histories from commentary and review marked gaps. [[DOI](https://doi.org/10.5281/zenodo.24763850)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001224)]
+- **Ian keimō · Kyoto transcription** · v0.1.0 · 21 images · `public record` · `1 file listed` — A primer distinguishes case genres and includes consultation letters, writing examples and terms of address. Use it to examine roles and document structure. [[DOI](https://doi.org/10.5281/zenodo.24763965)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000827)]
+- **Ian gakuho · Kyoto transcription** · v0.1.0 · 148 images · `public record` · `1 file listed` — An autograph comprises two books of translations and one of source passages. Check alignment at passage level before assuming sentence pairs. [[DOI](https://doi.org/10.5281/zenodo.24763456)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013357)]
+- **Kennō ian · Kyoto transcription** · v0.1.0 · 32 images · `public record` · `1 file listed` — Takatori’s 41 cases include place names, verse and a labelled abdominal drawing. Link locations and images to the relevant narratives. [[DOI](https://doi.org/10.5281/zenodo.24730874)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002320)]
+
+<a name="texts-2"></a>
+
+### Physicians and bibliographies
+
+- **Iji ryakusetsu · Kyoto transcription** · v0.1.0 · 32 images · `public record` · `1 file listed` — Fujita’s 1808 essays discuss medical schools including the ideas of Yoshimasu Tōdō. Marginal notes and corrections help identify later interventions. [[DOI](https://doi.org/10.5281/zenodo.24765368)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001032)]
+- **Ihō kenroku · Kyoto transcription** · v0.1.0 · 39 images · `public record` · `1 file listed` — The internal title reads Ihō shūroku. Distinguish entry headings, cited works and double-line notes when indexing the manuscript. [[DOI](https://doi.org/10.5281/zenodo.24765199)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001138)]
+- **Honchō shojaku mokuroku · Kyoto transcription** · v0.1.0 · 13 images · `public record` · `1 file listed` — A medical bibliography compiled from earlier catalogues. Compare titles across lists and trace each entry to its source bibliography. [[DOI](https://doi.org/10.5281/zenodo.24727855)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005188)]
+- **Honchō hōkon irinden · Kyoto transcription** · v0.1.0 · 29 images · `public record` · `1 file listed` — Also titled Kainai irinden, this directory has an 1828 preface. Look up aliases, teachers and works to trace historical scholarly networks. [[DOI](https://doi.org/10.5281/zenodo.24727529)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005189)]
+- **Igaku mōgyū chūkai · Kyoto transcription** · v0.1.0 · 122 images · `public record` · `1 file listed` — Paired four-character headings link physicians, books and quotations. The Kyoto images end during the postface, so check other copies for the ending. [[DOI](https://doi.org/10.5281/zenodo.24707663)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000904)]
+
+<a name="texts-3"></a>
+
+### Terminology and classification
+
+- **Ijutsu kikigaki · Kyoto transcription** · v0.1.0 · 19 images · `public record` · `1 file listed` — The inner title differs from the catalogue title. Small phonetic glosses help map historical drug names between kanji and katakana. [[DOI](https://doi.org/10.5281/zenodo.24765285)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001015)]
+- **Zuan xiu yi xue ru men · Princeton 1775 transcription** · v0.1.1 · 410 images · `public record` · `1 file listed` — A 1775 Princeton copy in six juan and twelve physical books. Search for terms from the four examinations and materia medica, checking gaps against the source. [[DOI](https://doi.org/10.5281/zenodo.24733381)] [[Library copy](https://catalog.princeton.edu/catalog/9940941083506421)] [[IIIF](https://figgy.princeton.edu/concern/scanned_resources/2b4d1201-ebcf-424c-8c66-671c42306b1e/manifest)]
+- **Yi xue qi meng hui bian · Princeton 1666 transcription** · v0.1.1 · 641 images · `public record` · `1 file listed` — This 1666 Princeton copy spans six juan in twelve books. Compare explanations in prose with mnemonic verses for the same concepts. [[DOI](https://doi.org/10.5281/zenodo.24733372)] [[Library copy](https://catalog.princeton.edu/catalog/9939240113506421)] [[IIIF](https://figgy.princeton.edu/concern/scanned_resources/045766c4-a87b-494e-963a-ac1289433055/manifest)]
+- **Ika meisū · Kyoto transcription** · v0.1.0 · 113 images · `public record` · `1 file listed` — This 1752 edition arranges terms and quotations by number in five groups. Connect a term to its category, definition and cited source. [[DOI](https://doi.org/10.5281/zenodo.24728317)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000919)]
+- **Ika taigyō yōran · Kyoto transcription** · v0.1.1 · 86 images · `public record` · `1 file listed` — The three books of this 1705 edition group passages on pulses, organs and signs. Compare terminology and reading marks across volumes. [[DOI](https://doi.org/10.5281/zenodo.24711476)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862)]
+
+<a name="texts-4"></a>
+
+### Document recognition and annotation
+
+- **Ihō naigaishū · Kyoto transcription** · v0.2.0 · 44 images · `public record` · `1 file listed` — Diagrams, body text, upper notes and small script share a page. Use the linked transcription to evaluate layout analysis and inspect marked omissions. [[DOI](https://doi.org/10.5281/zenodo.24812522)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001162)]
+- **Igaku shōkanshū · Kyoto transcription** · v0.2.0 · 41 images · `public record` · `1 file listed` — Pulse diagrams appear alongside drug aliases, dietary entries and red annotations. Compare labels in diagrams with the surrounding prose. [[DOI](https://doi.org/10.5281/zenodo.24812477)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000871)]
+- **Isho zakki · Kyoto transcription** · v0.3.0 · 36 images · `public record` · `1 file listed` — The transcription maps 537 units to scans and marks six gaps. CC BY covers eligible original notes and arrangement only. Check text and image rights separately. [[DOI](https://doi.org/10.5281/zenodo.24787735)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001022)] [[Library terms](https://rmda.kulib.kyoto-u.ac.jp/reuse)]
+- **Irin mōgyū · Kyoto transcription** · v0.1.0 · 160 images · `public record` · `1 file listed` — Three books printed in 1805 preserve punctuation and reading aids. The edition marks a local gap that needs checking for text alignment. [[DOI](https://doi.org/10.5281/zenodo.24706460)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001220)]
+- **Ippondō iji setsuyaku · Kyoto transcription** · v0.1.0 · 81 images · `public record` · `1 file listed` — Two books with an 1808 preface carry reading marks on classical Chinese. Consult the images for column gaps when reconstructing Japanese reading order. [[DOI](https://doi.org/10.5281/zenodo.24712331)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000467)]
+- **Igaku shiyōshō · Kyoto transcription** · v0.1.1 · 116 images · `public record` · `1 file listed` — Meridian diagrams, point names and prose in the 1699 edition support alignment of labels with variant spellings in the text. [[DOI](https://doi.org/10.5281/zenodo.24733546)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874)]
+- **Igaku bengai · Kyoto transcription** · v0.3.0 · 766 images · `public record` · `1 file listed` — Thirteen volumes from 1681 preserve kana and reading marks alongside classical Chinese. Test reading order and check doubtful characters against the scan. [[DOI](https://doi.org/10.5281/zenodo.24699716)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903)]
+
+<a name="texts-5"></a>
+
+### Medical dialogue and borrowed terms
+
+- **Iji hōkan · Tokyo 1771 transcription** · v0.1.0 · 56 images · `public record` · `1 file listed` — A 1771 University of Tokyo copy in two books. The letters report differing judgements of one case and invite analysis by speaker and chronology. [[DOI](https://doi.org/10.5281/zenodo.24765495)] [[Library copy](https://kokusho.nijl.ac.jp/biblio/100273175)] [[IIIF](https://kokusho.nijl.ac.jp/biblio/100273175/manifest)]
+- **Ika zokudan · Kyoto transcription** · v0.1.1 · 101 images · `public record` · `1 file listed` — Two manuscript volumes mix kanji and katakana in discussions of medical schools, terminology and care. Study how specialist concepts are explained. [[DOI](https://doi.org/10.5281/zenodo.24724546)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000913)]
+- **Ika satoshigusa · Kyoto transcription** · v0.1.0 · 23 images · `public record` · `1 file listed` — A pupil recorded these oral teachings, also titled Iyu. Compare passages addressed to practitioners and families in the copy with an 1833 preface. [[DOI](https://doi.org/10.5281/zenodo.24733930)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000906)]
+- **Iji waku montōwa · Kyoto transcription** · v0.1.0 · 49 images · `public record` · `1 file listed` — A medical dialogue combines pulse terminology and anatomy with phonetic renderings of Dutch words. Compare written forms with their katakana readings. [[DOI](https://doi.org/10.5281/zenodo.24725839)] [[Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00022834)]
 
 [Home](../README_EN.md) · [Topics](Topics.md) · [Quick lookup](QuickFind.md) · [Coverage](Coverage.md)
