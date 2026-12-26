@@ -9335,22 +9335,45 @@ items:
   orgs:
   - 北京交通大学
   - 天士力
-  summary_zh: 论文研究如何将中医药知识编码到灵丹模型中，用于临床推理任务。可对照项目提供的基础模型和处方推荐版，另见同期独立项目 TCMLLM-PR 的处方推荐研究。
+  summary_zh: 灵丹在 Baichuan2-13B-Base 上继续训练。研究把结构化中医知识改写成语句，并比较训练时药名顺序对处方推荐结果的影响。可查论文全文和两种权重。
   tags:
   - reasoning
   links:
     DOI: https://doi.org/10.1093/jamia/ocae087
     代码: https://github.com/TCMAI-BJTU/LingdanLLM
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39038795/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11339528/
   status: published
   verified_at: '2026-12-26'
   related_ids:
   - lingdan
+  - hf-lingdan
   - paper-tcmllm-pr-2024
+  - person-zhou-xuezhong
   doi: 10.1093/jamia/ocae087
   volume: '31'
   issue: '9'
   pages: 2019-2029
   paper_title: 'Lingdan: enhancing encoding of traditional Chinese medicine knowledge for clinical reasoning tasks with large language models'
+  first_author: Rui Hua
+  authors:
+  - Rui Hua
+  - Xin Dong
+  - Yu Wei
+  - Zixin Shu
+  - Pengcheng Yang
+  - Yunhui Hu
+  - Shuiping Zhou
+  - He Sun
+  - Kaijing Yan
+  - Xijun Yan
+  - Kai Chang
+  - Xiaodong Li
+  - Yuning Bai
+  - Runshun Zhang
+  - Wenjia Wang
+  - Xuezhong Zhou
+  base_model: Baichuan2-13B-Base
 - id: tcm-prompt-npj
   name: 中医场景中医疗大模型的提示词效应
   type: resource
@@ -15484,7 +15507,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京交通大学计算机学院教授、博士生导师、人工智能系系主任。做中医药知识图谱、大语言模型和临床人工智能，团队发布灵丹、灵丹-V2。
+  summary_zh: 北京交通大学教授、博士生导师。研究中医药人工智能、真实世界数据挖掘和网络医学。团队分别开展灵丹的知识编码与 TCMLLM-PR 的处方推荐研究，另有灵丹 V2。
   orgs:
   - 北京交通大学计算机学院
   tags:
@@ -15494,8 +15517,17 @@ items:
     主页: https://faculty.bjtu.edu.cn/8029/
     论文: https://arxiv.org/abs/2610.14705
     代码: https://github.com/TCMAI-BJTU/Lingdan-V2
+    JAMIA: https://doi.org/10.1093/jamia/ocae087
+    TCMLLM-PR: https://doi.org/10.1016/j.dcmed.2025.01.007
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://faculty.bjtu.edu.cn/8029/
+  supervision_checked_at: '2026-12-26'
+  related_ids:
+  - lingdan-jamia
+  - paper-tcmllm-pr-2024
+  - patent-cn114141361b
 - id: person-hu-kongfa
   name: 胡孔法
   type: person
@@ -48725,7 +48757,7 @@ items:
   tags:
   - paper
   - prescription
-  summary_zh: TCMLLM-PR 研究中医处方推荐。论文报告从 8 类来源整理出 68,654 条指令微调样本。作者项目说明使用 ChatGLM，并注明大量数据由模型生成。公开示例不能作为诊疗依据。
+  summary_zh: TCMLLM-PR 用 P-Tuning v2 微调 ChatGLM-6B。论文比较了八类来源的 68,654 条样本，分别报告同来源测试和跨来源迁移结果。示例限研究使用。
   links:
     论文: https://doi.org/10.1016/j.dcmed.2025.01.007
     ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2589377725000072
@@ -48737,6 +48769,27 @@ items:
   year_basis: Crossref 纸本卷期，2024 年 12 月
   related_ids:
   - lingdan-jamia
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+  orgs:
+  - 北京交通大学
+  - 中国中医科学院
+  authors:
+  - Tian Haoyu
+  - Yang Kuo
+  - Dong Xin
+  - Zhao Chenxi
+  - Ye Mingwei
+  - Wang Hongyan
+  - Liu Yiming
+  - Hu Minjie
+  - Zhu Qiang
+  - Yu Jian
+  - Zhang Lei
+  - Zhou Xuezhong
+  first_author: Tian Haoyu
+  base_model: ChatGLM-6B
+  training_method: P-Tuning v2
 - id: hf-jingfenglin-tcmquestion
   name: TCMquestion 中医问答微调 · Q8_0
   type: model_hf
@@ -49668,3 +49721,100 @@ items:
   shelfmark: RB00003653
   source_canvases: 33
   transcription_topic: 医案与叙事
+- id: person-yang-kuo-bjtu
+  name: 杨扩
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京交通大学
+  summary_zh: 北京交通大学助理研究员，参与 TCMLLM-PR 和中医药数据挖掘研究。教师主页列有人工智能等硕士招生专业和联合指导博士生的经历，具体名额以当年目录为准。
+  tags:
+  - university
+  - mentor
+  links:
+    主页: https://faculty.bjtu.edu.cn/9815/
+    TCMLLM-PR: https://doi.org/10.1016/j.dcmed.2025.01.007
+    专利: https://patents.google.com/patent/CN114141361B/zh
+  status: published
+  verified_at: '2026-12-26'
+  year_basis: 学校教师名录的查阅年份
+  license_note: Public academic profile and publication metadata. Listed programmes and co-supervision do not establish current vacancies or independent doctoral supervision.
+  related_ids:
+  - paper-tcmllm-pr-2024
+  - patent-cn114141361b
+- id: patent-cn114141361b
+  name: 基于症状术语映射与深度学习的中医处方推荐方法
+  type: patent
+  year: 2022
+  venue: CN114141361B
+  date: 2022.12.06
+  application_number: CN202111468442.5A
+  patent_family_id: '80387976'
+  priority_date: '2021-12-03'
+  filing_date: '2021-12-03'
+  publication_date: '2022-03-04'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - Beijing Jiaotong University
+  summary_zh: 将不同写法的症状词映射到统一术语，再用神经网络给候选药名排序。可与大模型处方推荐论文对照方法，不代表同一个模型。
+  tags:
+  - patent
+  - prescription
+  links:
+    授权: https://patents.google.com/patent/CN114141361B/zh
+    公开: https://patents.google.com/patent/CN114141361A/zh
+  license_note: Public bibliographic information only. A grant publication does not establish the current legal status. Check the issuing office for scope and status.
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+- id: patent-cn115376658b
+  name: 一种基于深度神经网络的融合表型和分子信息的中药处方人工智能评价方法
+  type: patent
+  year: 2025
+  venue: CN115376658B
+  date: 2025.08.19
+  application_number: CN202110736888.5A
+  patent_family_id: '84058443'
+  priority_date: '2021-03-02'
+  filing_date: '2021-06-30'
+  publication_date: '2022-11-22'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - Tsinghua University
+  - Yijishan Hospital of Wannan Medical College
+  summary_zh: 把诊断表述与药物的分子信息分别编码，再结合两类特征评价处方。此处按授权文本所列申请号著录。
+  tags:
+  - patent
+  - prescription
+  links:
+    授权: https://patents.google.com/patent/CN115376658B/zh
+    公开: https://patents.google.com/patent/CN115376658A/zh
+  license_note: Public bibliographic information only. A grant publication does not establish the current legal status. Check the issuing office for scope and status.
+  status: published
+  verified_at: '2026-12-26'
+- id: preprint-kampo-insomnia-omn
+  name: 汉方方剂分类与睡眠研究的两层假说（日英预印本）
+  type: resource
+  year: 2026
+  date: 2026.09.18
+  venue: Zenodo
+  paper_title: 'The Two-Layer Structure of Yin-Qi Function in Insomnia: An OMN™ Hypothesis Integrating Kampo Formula Differentiation with Modern Sleep Neuroscience'
+  title_ja: 不眠における陰氣機能の二層構造——漢方処方の証分類と現代睡眠神経科学を統合するOMN™仮説
+  doi: 10.5281/zenodo.22824378
+  concept_doi: 10.5281/zenodo.22824377
+  edition_doi_ja: 10.5281/zenodo.22824470
+  concept_doi_ja: 10.5281/zenodo.22824469
+  summary_zh: 作者比较七个汉方方剂，提出一种解释失眠相关证候的假说。日英两版合并列出。预印本没有提供临床疗效验证，不作诊疗依据。
+  links:
+    English DOI: https://doi.org/10.5281/zenodo.22824378
+    日本語 DOI: https://doi.org/10.5281/zenodo.22824470
+  tags:
+  - paper
+  - preprint
+  - east-asian-tm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Both versions list CC BY 4.0 on Zenodo. Hypothesis preprint, not evidence of clinical efficacy.

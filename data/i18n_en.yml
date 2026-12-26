@@ -1582,7 +1582,8 @@ surv-dcmed2026-diagnosis:
 tcm-llm-eval-gscm:
   summary_en: Builds a clinical-practice evaluation for TCM large language models, arguing that Western medical benchmarks do not fit.
 lingdan-jamia:
-  summary_en: The study investigates TCM knowledge encoding for clinical reasoning with Lingdan. The authors provide base and prescription-recommendation releases. TCMLLM-PR is a separate study.
+  summary_en: The authors turn structured knowledge into prose for continued pretraining of Baichuan2-13B-Base. The prescription experiment tests how shuffling herb order during training affects the results.
+  title_en: 'Lingdan: enhancing encoding of traditional Chinese medicine knowledge for clinical reasoning tasks with large language models'
 tcm-prompt-npj:
   summary_en: Evaluates 16 models on TCM and shows that prompt effects depend on the model, which complicates reliable deployment.
 tcm-llm-mechanism-jbhi:
@@ -2397,7 +2398,7 @@ person-fan-xiaohui:
   - Zhejiang Chinese Medical University
 person-zhou-xuezhong:
   name_en: Xuezhong Zhou
-  summary_en: Professor, doctoral supervisor, and chair of the Department of Artificial Intelligence at Beijing Jiaotong University. Works on TCM knowledge graphs, large language models, and clinical AI; the group released Lingdan and Lingdan-V2.
+  summary_en: Professor and doctoral supervisor at Beijing Jiaotong University. Research covers Chinese medicine AI, real-world data mining and network medicine. His team studies Lingdan and TCMLLM-PR as distinct projects.
   orgs_en:
   - School of Computer Science and Technology, Beijing Jiaotong University
 person-hu-kongfa:
@@ -8274,7 +8275,10 @@ ds-tcmindex-herb3-01:
   name_en: TCM Index · Literature on herbs, CYP2D6 and NSAIDs
   summary_en: The topic reports N=1,500. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
 paper-tcmllm-pr-2024:
-  summary_en: TCMLLM-PR studies prescription recommendation. The paper reports 68,654 instruction examples from eight sources. Project documentation describes ChatGLM and notes extensive synthetic data. Research use only.
+  summary_en: The authors adapted ChatGLM-6B with P-Tuning v2. They report within-source tests and transfer experiments using 68,654 examples from eight sources. The project restricts use to research.
+  orgs_en:
+  - Beijing Jiaotong University
+  - China Academy of Chinese Medical Sciences
 hf-jingfenglin-tcmquestion:
   name_en: TCMquestion fine-tuning · Q8_0 GGUF
   summary_en: The uploader reports adapting a DeepSeek 8B model with TCM instruction data. One Q8_0 file is listed. The exact base release, dataset owner and independent evaluation are unspecified.
@@ -8365,3 +8369,17 @@ ds-kyoto-isho-zakki:
 ds-kyoto-sukeyuki-iwa:
   title_en: Sukeyuki iwa · Kyoto transcription
   summary_en: An 1857 copy combines biography with visit accounts and family care. Use named figures and events to segment the narrative.
+person-yang-kuo-bjtu:
+  name_en: Kuo Yang
+  orgs_en:
+  - Beijing Jiaotong University
+  summary_en: Assistant research fellow working on TCMLLM-PR and Chinese medicine data mining. The profile lists master’s programmes including AI and describes joint doctoral supervision. Check the current admissions catalogue.
+patent-cn114141361b:
+  title_en: Mapping symptom terminology for prescription recommendation
+  summary_en: The method maps symptom expressions to a shared vocabulary and ranks candidate herbs using a neural network. This document describes a separate method from the LLM studies.
+patent-cn115376658b:
+  title_en: Combining phenotype and molecular information to assess Chinese medicine prescriptions
+  summary_en: The method encodes diagnostic descriptions and drug features, then combines them to assess prescriptions. The application number follows the grant record.
+preprint-kampo-insomnia-omn:
+  title_en: 'The Two-Layer Structure of Yin-Qi Function in Insomnia: An OMN™ Hypothesis Integrating Kampo Formula Differentiation with Modern Sleep Neuroscience'
+  summary_en: Hypothesis preprint comparing seven Kampo formulas. The Japanese and English editions are listed together. No clinical efficacy is established.

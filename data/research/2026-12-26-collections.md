@@ -40,3 +40,22 @@ Each edition was checked against its Zenodo latest-version endpoint and a librar
 | `ds-kyoto-ian-keimo` 京都藏《医案启蒙》转录本 | [0.1.0](https://doi.org/10.5281/zenodo.24763965) | [RB00000827](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000827) | 21 |
 | `ds-kyoto-isho-zakki` 京都藏《医书杂记》转录本 | [0.3.0](https://doi.org/10.5281/zenodo.24787735) | [RB00001022](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001022) | 36 |
 | `ds-kyoto-sukeyuki-iwa` 京都藏《祐之医话》转录本 | [0.1.0](https://doi.org/10.5281/zenodo.24766116) | [RB00003653](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003653) | 33 |
+
+## 从论文核对研究人员和专利 / Following papers to people and patents
+
+从作者项目和期刊核对两项研究的作者顺序、模型和使用条件。北交大教师名录列出杨扩及周雪忠的相关成果。仅对有明确校方导师身份说明的周雪忠补列博导依据，杨扩页面单列硕士专业与联合指导经历。未推断当前名额或师生关系。
+
+The studies use different base models. The project, institutional and journal records support research links. A joint supervision entry does not confirm independent doctoral admissions.
+
+- [北交大杨扩](https://faculty.bjtu.edu.cn/9815/) · [周雪忠](https://faculty.bjtu.edu.cn/8029/) · [JAMIA](https://doi.org/10.1093/jamia/ocae087) · [Digital Chinese Medicine](https://doi.org/10.1016/j.dcmed.2025.01.007)
+- CN114141361A/B 同族 80387976，申请号与学校名录一致。CN115376658A/B 同族 84058443，按公示文献登记。教师名录中相近题名列的申请号另待核验，未据此建立个人关联。The second title has a conflicting application number in the faculty list and is not linked to a person.
+- CN114564959A/B 同族 81712300，暂列通用中文临床信息抽取线索。CN123299704A 本次仍无可核实的同族号。No inferred family IDs.
+- 汉方预印本的[日文记录](https://doi.org/10.5281/zenodo.22824470)另有自己的总 DOI，同时声明与[英文稿](https://doi.org/10.5281/zenodo.22824378)的版本关系。Two language editions count as one hypothesis preprint.
+
+- `person-yang-kuo-bjtu` [杨扩](https://faculty.bjtu.edu.cn/9815/)
+- `patent-cn114141361b` [基于症状术语映射与深度学习的中医处方推荐方法](https://patents.google.com/patent/CN114141361B/zh)
+- `patent-cn115376658b` [一种基于深度神经网络的融合表型和分子信息的中药处方人工智能评价方法](https://patents.google.com/patent/CN115376658B/zh)
+- `preprint-kampo-insomnia-omn` [汉方方剂分类与睡眠研究的两层假说（日英预印本）](https://doi.org/10.5281/zenodo.22824378)
+- `lingdan-jamia` [灵丹 JAMIA：面向临床推理的中医知识编码](https://doi.org/10.1093/jamia/ocae087)
+- `paper-tcmllm-pr-2024` [TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine](https://doi.org/10.1016/j.dcmed.2025.01.007)
+- `person-zhou-xuezhong` [周雪忠](https://faculty.bjtu.edu.cn/8029/)
