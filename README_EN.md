@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 225 datasets, 612 method papers, 192 open courses, [97 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 228 datasets, 612 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -313,7 +313,7 @@ Full list of 161 items is on [Wiki · News](wiki/News.md); latest 5 below.
 
 ## Expert references
 
-The full list of 97 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
+The full list of 101 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
 
 | Category | Count |
 | --- | ---: |
@@ -322,8 +322,8 @@ The full list of 97 items (including selected News entries cross-listed here) is
 | Pharmacopoeia & quality | 5 |
 | Insurance & drug lists | 6 |
 | Classic formulas & preparations | 6 |
-| Ancient texts & cases | 4 |
-| Inheritance & talent | 6 |
+| Ancient texts & cases | 6 |
+| Inheritance & talent | 8 |
 | Research & programs | 27 |
 | Ethnic medicine & international | 8 |
 | Materia medica & industry | 5 |
@@ -364,9 +364,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 
 ## Datasets
 
-Full list of 225 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 228 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (10) · Formula / extract databases (47) · Clinical structured / prescription sets (14) · General Chinese medical data (14) · East Asian traditional medicine (21) · Books / pretraining corpora (20) · Benchmarks (37) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (26) · Other (4)
+- **By category**: Curated lists (10) · Formula / extract databases (47) · Clinical structured / prescription sets (14) · General Chinese medical data (14) · East Asian traditional medicine (24) · Books / pretraining corpora (20) · Benchmarks (37) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (26) · Other (4)
 
 ## Learning Materials
 

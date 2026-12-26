@@ -35137,3 +35137,132 @@ items:
     专利: https://patents.google.com/patent/CN120579560B/zh
   status: published
   verified_at: '2026-12-26'
+- id: ds-toho-nukada-bunko
+  name: 东邦大学额田文库数字古医书
+  type: dataset
+  year: 2009
+  year_basis: 馆方公布数字化年份
+  section: 东亚传统医学
+  orgs:
+  - 日本东邦大学
+  summary_zh: 日本冈山额田家旧藏共 43 种、275 册，2009 年完成数字化。书目可直达《本草纲目》《灵枢》和《伤寒论辨正》等影像，适合比对版本与版式。
+  tags:
+  - classics
+  - east-asian-tm
+  - multimodal
+  links:
+    网站: https://www.toho-u.ac.jp/archives/nukada_bunko/index.html
+  license_note: 影像使用条件请按馆方要求核查
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-keio-fujikawa-medical-books
+  name: 庆应义塾大学富士川文库古医书
+  type: dataset
+  year: 2018
+  year_basis: 与京都大学联合展示试行年份
+  section: 东亚传统医学
+  orgs:
+  - 日本庆应义塾大学
+  summary_zh: 庆应公开的 997 册影像来自本校所藏部分。与京都大学分藏的书可通过两校自 2018 年试行的 IIIF 联合展示对读，引用时应保留所在馆和索书号。
+  tags:
+  - classics
+  - east-asian-tm
+  - multimodal
+  links:
+    网站: https://dcollections.lib.keio.ac.jp/ja/koisho
+    分藏说明: https://dcollections.lib.keio.ac.jp/en/koisho/explanation
+  license_note: 影像使用条件请按馆方要求核查
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-kiom-mediclassics-guide
+  name: 韩医古典数据库 Mediclassics 检索指南
+  type: dataset
+  year: 2016
+  year_basis: 使用指南发布年份，许可另查 2026 年条款
+  section: 东亚传统医学
+  orgs:
+  - 韩国韩医学研究院
+  summary_zh: 可对读汉字原文、韩译与校勘注，检索可扩展异体字和药名别称。2026 年条款限定个人非商业浏览，研究采集、批量使用、再分发和 AI 用途须事先取得书面许可。
+  tags:
+  - classics
+  - east-asian-tm
+  - restricted-access
+  links:
+    指南: https://info.mediclassics.kr/document/guide/mediclassics-guide
+    条款: https://info.mediclassics.kr/document/guide/license
+    机构: https://kiom.re.kr/board.es?bid=0002&mid=a10205000000
+  license_note: 仅限个人非商业浏览，研究采集和 AI 使用等须事先获得书面许可
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-bnf-france-chine-botanique
+  name: 法国国家图书馆中法交流专题中的本草图谱
+  type: expert
+  year: 2026
+  year_basis: 数字专题核验年，非古籍出版年
+  section: 古籍与医案
+  orgs:
+  - 法国国家图书馆
+  summary_zh: 法语专题将 1655 年版《本草纲目》与 1781 年出版的中国药用植物彩图集列在一起。适合按版本追查植物图像的来源，图版与药名的对应仍要逐项核实。
+  tags:
+  - classics
+  - herbal
+  - multimodal
+  links:
+    链接: https://heritage.bnf.fr/france-chine/botanique
+  license_note: 各数字馆藏的使用条件分别核对
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-wellcome-lung-channel-woodcut
+  name: 英国 Wellcome 馆藏十七世纪手太阴肺经木刻图
+  type: expert
+  year: 2026
+  year_basis: 数字馆藏核验年，非作品创作年
+  section: 古籍与医案
+  orgs:
+  - Wellcome Collection
+  summary_zh: 馆藏记录展示经脉走向及带文字的穴位标记，可用作古图文识别的单幅样例。馆方对这件作品标注 Public Domain Mark，其他图版须逐件核对。
+  tags:
+  - classics
+  - acupuncture
+  - multimodal
+  links:
+    链接: https://wellcomecollection.org/works/w3kgurqw
+  license_note: Public Domain Mark 仅对应此馆藏作品
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-ufsc-auriculoterapia-sus
+  name: 巴西基层医务人员耳穴疗法培训方案
+  type: expert
+  year: 2016
+  year_basis: 校方所述首期培训年份
+  section: 传承与人才
+  orgs:
+  - 巴西圣卡塔琳娜联邦大学
+  summary_zh: 葡萄牙语项目页介绍五个远程模块共 75 学时，另有 5 学时面授。培训面向巴西统一卫生系统在职人员，公开可查的是课程安排和资格要求。
+  tags:
+  - education
+  - acupuncture
+  links:
+    链接: https://auriculoterapiasus.ufsc.br/informacoes-gerais/
+  license_note: 课程介绍公开，参训资格受限
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-uchile-me08091-2026
+  name: 智利大学医学院中医整合医学选修课大纲
+  type: expert
+  year: 2026
+  year_basis: 课程大纲学期年份
+  section: 传承与人才
+  orgs:
+  - 智利大学医学院
+  summary_zh: 2026 年第一学期西班牙语大纲列出舌诊、脉诊、针灸和头针等学习目标。可据此比较海外医学院的课程内容与学时安排，页面提供教学大纲。
+  tags:
+  - education
+  - acupuncture
+  - tongue
+  - pulse
+  links:
+    大纲: https://dpi.med.uchile.cl/programa/api/pdf.php?curso=ME08091&periodof=2026.1
+  license_note: 仅链接校方课程大纲，使用条件见学校说明
+  status: published
+  verified_at: '2026-12-26'

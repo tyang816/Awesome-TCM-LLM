@@ -6578,3 +6578,24 @@ expert-nhc-ai-health-scenarios-2024:
 pat-cn120579560b:
   name_en: Normalizing symptom terms in classical Chinese medicine texts with an LLM
   summary_en: The patent describes separating compound symptom expressions before matching them against a controlled vocabulary. The publication number distinguishes it from similarly titled applications.
+ds-toho-nukada-bunko:
+  name_en: Nukada Collection of medical books at Toho University
+  summary_en: The family collection includes 43 works in 275 volumes. The digitized catalog links to editions of Bencao Gangmu, Lingshu and commentaries on Shanghan Lun for page-level comparisons.
+ds-keio-fujikawa-medical-books:
+  name_en: Keio University’s Fujikawa medical book collection
+  summary_en: Keio lists 997 digitized volumes from its holdings. The 2018 joint IIIF project connects these with the portion held at Kyoto. Keep the holding library and shelf mark with each citation.
+ds-kiom-mediclassics-guide:
+  name_en: KIOM Mediclassics search and reading guide
+  summary_en: The guide explains variant-character and synonym searches and how to compare source passages with Korean translations and textual notes. The 2026 terms require prior written approval for research collection, bulk use, redistribution and AI use.
+expert-bnf-france-chine-botanique:
+  name_en: Chinese materia medica in the BnF France–China botany collection
+  summary_en: The French guide links a 1655 edition of Bencao Gangmu and an illustrated Chinese medicinal plant album published in 1781. Check the edition and labels before pairing a plate with a plant name.
+expert-wellcome-lung-channel-woodcut:
+  name_en: A seventeenth-century Chinese lung channel woodcut at Wellcome Collection
+  summary_en: This woodcut pairs a channel diagram with printed labels for individual points. The collection applies a Public Domain Mark to this work. Other images need their own rights checks.
+expert-ufsc-auriculoterapia-sus:
+  name_en: UFSC auriculotherapy training for primary care workers in Brazil
+  summary_en: The Portuguese program description sets out 75 hours across five distance modules plus five hours in person. Enrollment is limited to active workers in Brazil’s Unified Health System (SUS).
+expert-uchile-me08091-2026:
+  name_en: University of Chile syllabus for integrative Chinese medicine (ME08091)
+  summary_en: The Spanish syllabus for the first semester of 2026 lists tongue and pulse assessment, acupuncture and scalp acupuncture. It documents teaching objectives and contact hours for curriculum comparisons.
