@@ -179,7 +179,7 @@ zmt-m1:
   orgs_en:
   - Beihang University
 baize-tcm:
-  summary_en: ICMM Baize TCM QA models on Qwen3 (0.6B/8B) with ~157k LoRA-tuning examples.
+  summary_en: Baize combines Qwen3-based TCM dialogue models with a versioned corpus. A third-party conversion page lists twelve GGUF files to compare by size and runtime support.
   name_en: Baize-TCM-LLM
   orgs_en:
   - Institute of Chinese Materia Medica, CACMS
@@ -628,7 +628,7 @@ hf-shennong:
   summary_en: ShenNong-TCM-LLM weights.
 hf-shizhengpt:
   title_en: ShizhenGPT
-  summary_en: ShizhenGPT multimodal weight series.
+  summary_en: Five publisher releases. For two third-party VL mirrors all four 7B and fourteen 32B weight shard names and LFS identifiers match the original releases.
 hf-tcmchat:
   title_en: TCMChat
   summary_en: TCMChat weights.
@@ -1093,7 +1093,7 @@ surv-wang2025-med-llm-sys:
 surv-yao2026-ai-hospitals:
   summary_en: Adjacent ACL 2026 survey of workflow-level multi-agent clinical systems with a four-layer evaluation stack; no TCM coverage but methodologically isomorphic process-evaluation claims.
 zhongjing-cmtmedqa:
-  summary_en: 'ZhongJing (CMtMedQA line, Yang et al.): a TCM LLM distinct from the Kang-line ZhongJingGPT—full CPT+SFT+RLHF pipeline on Ziya-LLaMA-13B over ~70K real multi-turn doctor-patient dialogues (AAAI 2024).'
+  summary_en: Chinese medical dialogue project based on Ziya-LLaMA-13B. The authors separately list a base checkpoint, dialogue tuning and preference-training adapters, and a reward model. CMtMedQA covers general medical consultations.
 race-align:
   summary_en: 'RACE-Align: retrieval-augmented, CoT-style DPO alignment of a compact Qwen3-1.7B for TCM reasoning. arXiv PDF authors at ShanghaiTech, Henan University, and Liaoning University of TCM.'
   orgs_en:
@@ -2304,7 +2304,7 @@ breast-tcm-nn:
 ggn-tcm-risk:
   summary_en: Assesses how pulmonary ground-glass nodules may progress, combining imaging with traditional Chinese medicine symptoms. Journal of Integrative Medicine, 2026.
 tcm-qwen25-7b-sft:
-  summary_en: A traditional Chinese medicine supervised-fine-tuning checkpoint of Qwen2.5-7B. The weights are full safetensors files under Apache-2.0, uploaded in October 2026.
+  summary_en: TCM fine-tuning of Qwen2.5-7B. The original repository provides full weights. A third party lists twelve GGUF files.
 qwen35-9b-tcm-cpt:
   summary_en: 'Full weights after continued pretraining of Qwen3.5-9B on traditional Chinese medicine: one bfloat16 safetensors file of about 17.9 GB, Apache-2.0, uploaded in July 2026. The model card still calls this stage a LoRA, but the repository has no separate adapter file.'
 tcm-constitution-gguf:
@@ -7939,17 +7939,17 @@ hf-nycu-tcm-sd-reranker:
   - NYCU-CGI-LLM
 hf-cmll-zhongjing-3-v2:
   name_en: ZhongJing 3 1.5B V2 (CMLL)
-  summary_en: TCM language model based on Qwen2.5-1.5B-Instruct. Both weight shards are listed. Check the model card for restrictions on commercial and medical uses.
+  summary_en: V2 is based on Qwen2.5-1.5B-Instruct. The original gated release and V2 each list two distinct weight shards. The DOI identifies the earlier release.
   orgs_en:
   - CMLL
 hf-cmll-zhongjing-2:
   name_en: ZhongJing 2 releases by CMLL
-  summary_en: The 1.8B releases are labelled merged and 4bit. The 0.5B LoRA requires Qwen1.5-0.5B-Chat. Equivalence to files under the separate CMLM account has not been verified.
+  summary_en: The 1.8B releases include merged, 4-bit and GGUF options. Two 0.5B LoRA releases require Qwen1.5-0.5B-Chat and have different top-level adapter files. Training checkpoints are not counted separately.
   orgs_en:
   - CMLL
 hf-vit-384-tongue-features:
   name_en: ViT-384 for tongue features
-  summary_en: Multi-label image classification for cracks, red dots and tooth marks on the tongue. The card does not specify an independent test set.
+  summary_en: Three distinct checkpoints classify tongue cracks, red dots and tooth marks. The two segmented-image variants use ViT Base patch 16 and Large patch 32. No common independent test set was verified.
   orgs_en:
   - e1010101
 hf-attenunet-tongue:
@@ -8236,3 +8236,9 @@ person-mu-xiaohong:
   summary_en: The doctoral listing in Chinese traumatology includes medical engineering and AI research alongside neural repair.
   orgs_en:
   - Beijing University of Chinese Medicine
+hf-tcmp-plant-resnet:
+  name_en: Medicinal plant image classification · 300-class ResNet
+  summary_en: The two 300-class image classifiers have identical weight identifiers. One provides preprocessing settings and the other model code. The demo uses a separate checkpoint whose equivalence is unconfirmed.
+hf-cmll-zhongjing-13b-merged:
+  name_en: ZhongjingGPT1 13B merged release by CMLL
+  summary_en: The gated CMLL repository lists 15 weight shards. CMLM also lists a similarly named adapter. Equivalence has not been established.

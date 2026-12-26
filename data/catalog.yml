@@ -1261,7 +1261,7 @@ items:
 - id: baize-tcm
   name: 白泽 (Baize-TCM-LLM)
   year: 2025
-  summary_zh: 中国中医科学院中药研究所基于Qwen3的中医问答模型系列（0.6B/8B），约15.7万条语料LoRA微调
+  summary_zh: 白泽以 Qwen3 为底座，提供中医问答模型和分版本语料库。第三方转换页列出 12 个 GGUF 文件，适合按文件大小和运行环境筛选。
   orgs:
   - 中国中医科学院中药研究所
   tags:
@@ -1270,9 +1270,19 @@ items:
   links:
     模型: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model
     数据集: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
+    GGUF: https://huggingface.co/mradermacher/Baize-Traditional-Chinese-Medicine-Large-Language-Model-GGUF
   type: resource
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  derived_releases:
+  - repo: mradermacher/Baize-Traditional-Chinese-Medicine-Large-Language-Model-GGUF
+    revision: f8599a2bb09bca92e897ba878bb52b7fdfccfdd8
+    format: GGUF
+    files: 12
+    declared_license: apache-2.0
+    checked_at: '2026-12-26'
+  related_ids:
+  - ds-baize-corpus
 - id: zhifangdantai
   name: 知方丹台 (ZhiFangDanTai)
   year: 2026
@@ -4890,6 +4900,22 @@ items:
     weight_files: 14
   source_revision: e6b41ad7a2badb3754ca1f86d6941de77c367847
   license_note: HF metadata for FreedomIntelligence/ShizhenGPT-7B-LLM lists apache-2.0. Check upstream terms separately.
+  summary_zh: 保留原团队发布的 5 个版本。另核对了两个第三方视觉语言模型入口，其中 7B 的 4 个分片、32B 的 14 个分片均与原发布页的同名权重标识逐一一致。
+  verified_mirrors:
+  - repo: shingjian/ShizhenGPT-7B-VL
+    revision: 7dc2bc1fb20b0dc9138a99b6b37fa6661ccc3e17
+    of: FreedomIntelligence/ShizhenGPT-7B-VL
+    source_revision: f3a2f0985690c69f2cf60aca49f180c1da783541
+    matching_weight_files: 4
+    checked_at: '2026-12-26'
+    basis: LFS SHA-256 and filenames
+  - repo: zxcvbnmpf1010/ShizhenGPT-32B-VL
+    revision: e55e80b241de45eea287ab0b58767a1c7268b78d
+    of: FreedomIntelligence/ShizhenGPT-32B-VL
+    source_revision: c31c8dc075f0dd8c6eaa53f51406a6b42357595c
+    matching_weight_files: 14
+    checked_at: '2026-12-26'
+    basis: LFS SHA-256 and filenames
 - id: hf-tcmchat
   name: TCMChat
   title_zh: TCMChat
@@ -4919,6 +4945,7 @@ items:
   links:
     ZhongjingGPT1_13B: https://huggingface.co/CMLM/ZhongjingGPT1_13B
     ZhongJing-2-1.8B: https://huggingface.co/CMLM/ZhongJing-2-1_8b
+    CMLL 13B merge: https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2026
@@ -4945,6 +4972,8 @@ items:
   source_revision: 305d040d71bb401682c3464339f3d2bed8733d91
   license_note: HF metadata for CMLM/ZhongjingGPT1_13B lists other. Check upstream terms separately.
   summary_zh: 列出的两个版本都提供增量权重，需核对各自的底座。13B 页面要求先满足访问条件，较小版本链接已更新至 CMLM。
+  related_ids:
+  - hf-cmll-zhongjing-13b-merged
 - id: hf-medchatzh
   name: medchatzh
   title_zh: MedChatZH
@@ -6384,7 +6413,7 @@ items:
   name: 仲景（CMtMedQA 线，Yang et al.）
   year: 2024
   venue: AAAI
-  summary_zh: 与 Kang 系 ZhongJingGPT 同名不同源的中医大模型：Ziya-LLaMA-13B 全流程 CPT+SFT+RLHF，基于约 7 万条真实多轮医患对话 CMtMedQA（AAAI 2024；注意与 Tsinghua Sci Technol 的 ZhongJingGPT 无作者与工件交集）
+  summary_zh: 中文医学对话模型，基于 Ziya-LLaMA-13B。可分别查继续预训练的底座、多轮对话微调、偏好训练和奖励模型。CMtMedQA 包含约 7 万条医患对话，范围覆盖一般医疗问答。
   orgs:
   - 华东师范大学等
   tags:
@@ -6394,9 +6423,43 @@ items:
   links:
     论文: https://doi.org/10.1609/aaai.v38i17.29907
     arXiv: https://arxiv.org/abs/2308.03549
+    代码: https://github.com/SupritYoung/Zhongjing
+    数据集: https://huggingface.co/datasets/Suprit/CMtMedQA
+    模型: https://huggingface.co/Suprit/Zhongjing-LLaMA-base
+    SFT / PPO: https://huggingface.co/Suprit/Zhongjing-LLaMA-lora
+    Reward: https://huggingface.co/Suprit/Zhongjing-LLaMA-reward-v1
   type: resource
   status: published
-  verified_at: '2026-08-08'
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-cmtmedqa
+  hf_releases:
+  - repo: Suprit/Zhongjing-LLaMA-base
+    revision: 1b53d10b830b864d88032ae467016f8a1d7ba239
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: Zhongjing base
+    weight_files: 1
+    declared_license: mit
+  - repo: Suprit/Zhongjing-LLaMA-lora
+    revision: 324816c72d8a0152a7cf608360dd19d07c3375d4
+    checked_at: '2026-12-26'
+    gated: false
+    listing: adapter
+    short_label: SFT / PPO
+    weight_files: 4
+    declared_license: mit
+  - repo: Suprit/Zhongjing-LLaMA-reward-v1
+    revision: 8fa1e6e6ff216b4336b8d3664cb8b6d5d2569df3
+    checked_at: '2026-12-26'
+    gated: false
+    listing: adapter
+    short_label: Reward
+    weight_files: 1
+    declared_license: apache-2.0
+  license_note: Suprit lists MIT for base and LoRA, Apache-2.0 for the reward listing. Check underlying model terms separately.
+  source_revision: 1b53d10b830b864d88032ae467016f8a1d7ba239
 - id: race-align
   name: RACE-Align
   year: 2025
@@ -11721,6 +11784,8 @@ items:
     数据 v2: https://doi.org/10.6084/m9.figshare.29432726.v2
     数据 v1: https://doi.org/10.6084/m9.figshare.29432726.v1
     文件目录: https://figshare.com/articles/dataset/TCMP-300/29432726
+    识别演示: https://huggingface.co/spaces/winycg/TCMPRecognition
+    相关模型: https://huggingface.co/winycg/TCMP_CLS_MODEL
   status: published
   verified_at: '2026-12-26'
   access: public-files
@@ -11730,6 +11795,8 @@ items:
   revision_url: https://github.com/winycg/TCMP-300/tree/aebe5296fadd51e9ee75cc91dfd826f5146e09f1
   dataset_doi: 10.6084/m9.figshare.29432726.v2
   dataset_version: '2'
+  related_ids:
+  - hf-tcmp-plant-resnet
 - id: ds-tcm-chole-metab
   name: 胆石症中医证候代谢组
   type: dataset
@@ -14603,14 +14670,22 @@ items:
   type: resource
   year: 2026
   venue: Hugging Face
-  summary_zh: 基于 Qwen2.5-7B 的中医监督微调权重，模型文件是完整的 safetensors，许可 Apache-2.0。2026 年 10 月上传。
+  summary_zh: 基于 Qwen2.5-7B 的中医问答微调模型。原仓库提供完整权重，另有第三方提供的 12 种 GGUF 文件。
   tags:
   - model
   - open-weights
   links:
     模型: https://huggingface.co/Xxiao2023/TCM-Qwen2.5-7B-SFT-V1
+    GGUF: https://huggingface.co/mradermacher/TCM-Qwen2.5-7B-SFT-V1-GGUF
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  derived_releases:
+  - repo: mradermacher/TCM-Qwen2.5-7B-SFT-V1-GGUF
+    revision: 4785646bfffbe842142dd0dce722dff644375f69
+    format: GGUF
+    files: 12
+    declared_license: apache-2.0
+    checked_at: '2026-12-26'
 - id: qwen35-9b-tcm-cpt
   name: Qwen3.5-9B 中医继续预训练
   type: resource
@@ -45498,14 +45573,24 @@ items:
     listing: weights
     weight_files: 2
     short_label: 1.5B V2
-  license_note: Custom conditions in the model card restrict commercial and medical uses. Check the separate licence file and base model.
+  - repo: CMLL/ZhongJing-3-1_5b
+    revision: 5e6322c72fb85444f889d284631a2e30e114b512
+    checked_at: '2026-12-26'
+    gated: auto
+    listing: weights
+    short_label: 1.5B original
+    weight_files: 2
+    doi: 10.57967/hf/4751
+  license_note: Custom conditions in the model card restrict commercial and medical uses. Check the separate licence file and base model. The original 1.5B is gated and has no confirmed usage licence in its public metadata.
   access: public-weights
-  summary_zh: 以 Qwen2.5-1.5B-Instruct 为底座的中医语言模型，两个权重分片齐全。模型卡限制商业和医疗用途，需先查看授权条款。
+  summary_zh: V2 以 Qwen2.5-1.5B-Instruct 为底座。早期 1.5B 需先确认访问条件。两版各列两个分片，文件标识不同。DOI 对应早期版本。
   tags:
   - model
   - qa
   links:
     1.5B V2: https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2
+    早期版本 DOI: https://doi.org/10.57967/hf/4751
+    1.5B original: https://huggingface.co/CMLL/ZhongJing-3-1_5b
   status: published
   verified_at: '2026-12-26'
 - id: hf-cmll-zhongjing-2
@@ -45544,9 +45629,25 @@ items:
     weight_files: 1
     short_label: 0.5B LoRA
     declared_license: other
-  license_note: Hub lists other. The two 1.8B cards restrict commercial and medical uses. Check the 0.5B terms independently.
+  - repo: CMLL/ZhongJing-2-1_8b-GGUF
+    revision: dd034b056cdf8b146d09ee290677ef6679218bee
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: 1.8B GGUF
+    weight_files: 2
+    declared_license: other
+  - repo: CMLL/ZhongJing-2-0_5b2
+    revision: 5561d3aba3e0acbbd829710c06a5f8b9f759b1dd
+    checked_at: '2026-12-26'
+    gated: false
+    listing: adapter
+    short_label: 0.5B LoRA 2
+    weight_files: 1
+    declared_license: other
+  license_note: Hub metadata lists other. Check each version separately. The 1.8B cards specify restrictions on commercial and medical use.
   access: public-weights
-  summary_zh: 1.8B 有合并版和标为 4bit 的版本。0.5B 只列出增量权重，需配合 Qwen1.5-0.5B-Chat。CMLM 账号下另有发布，文件未作等同性比对。
+  summary_zh: 1.8B 可查合并版、4bit 版和 GGUF 文件。0.5B 的两组 LoRA 需要配合 Qwen1.5-0.5B-Chat，主权重文件不同。仓库中的训练中间版本未单列。
   tags:
   - model
   - qa
@@ -45554,6 +45655,8 @@ items:
     1.8B merge: https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge
     1.8B 4bit: https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit
     0.5B LoRA: https://huggingface.co/CMLL/ZhongJing-2-0_5b1
+    1.8B GGUF: https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF
+    0.5B LoRA 2: https://huggingface.co/CMLL/ZhongJing-2-0_5b2
   status: published
   verified_at: '2026-12-26'
 - id: hf-vit-384-tongue-features
@@ -45575,15 +45678,33 @@ items:
     listing: weights
     weight_files: 1
     short_label: ViT-384
-  license_note: No licence confirmed from Hub metadata. Confirm permission before reuse.
+  - repo: e1010101/vit-384-tongue-image-segmented-augmented
+    revision: ce2bc43cd31e6c7bbe614ae730517ba655109d55
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: ViT Base 16 · augmented
+    weight_files: 1
+    declared_license: apache-2.0
+  - repo: e1010101/vit-384-large-patch-tongue-image-segmented
+    revision: 3203aca91c6bc4ec3e43d1805896764868de3f94
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: ViT Large 32
+    weight_files: 1
+    declared_license: apache-2.0
+  license_note: The two segmented-image variants list Apache-2.0. No licence was confirmed for the original checkpoint. Verify image rights separately.
   access: public-weights
-  summary_zh: 一张舌照可同时标出裂纹、红点和齿痕。模型卡仅说明三个特征，未给出可用于验证的独立测试集。
+  summary_zh: 三个版本均用于辨识裂纹、红点和齿痕。新增的两款分别以 ViT Base 16 和 ViT Large 32 为底座。三份权重不同，未确认同一独立测试集上的表现。
   tags:
   - model
   - tongue
   - multimodal
   links:
     ViT-384: https://huggingface.co/e1010101/vit-384-tongue-image
+    ViT Base 16 · augmented: https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented
+    ViT Large 32: https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented
   status: published
   verified_at: '2026-12-26'
 - id: hf-attenunet-tongue
@@ -47815,3 +47936,85 @@ items:
   supervision_checked_at: '2026-12-26'
   supervision_source_year: 2027
   supervision_source_page: 10
+- id: hf-tcmp-plant-resnet
+  name: 中药植物图像分类 · 300 类 ResNet
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - winycg
+  year: 2025
+  date: 2025.03.27
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 645540e930b37a6babd725a60d01d49a5c110a7d
+  hf_releases:
+  - repo: winycg/TCMP_CLS_MODEL
+    revision: 645540e930b37a6babd725a60d01d49a5c110a7d
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: TCMP CLS
+    weight_files: 1
+    declared_license: apache-2.0
+  - repo: winycg/TCM-resnet50d
+    revision: 9b2ff5bc6f86fa625557bf6890e9cc8749e76948
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: TCM ResNet50d
+    weight_files: 1
+  license_note: TCMP_CLS_MODEL lists Apache-2.0. The other repository does not specify a licence in its metadata. Verify terms separately for the data, code and weights.
+  access: public-weights
+  access_checked_at: '2026-12-26'
+  summary_zh: 发布者提供两个 300 类图像分类入口，权重文件标识相同。一个含图像预处理配置，另一个附模型代码。另列项目演示，尚未确认演示与这两份权重完全一致。
+  tags:
+  - model
+  - herbal
+  - multimodal
+  links:
+    TCMP CLS: https://huggingface.co/winycg/TCMP_CLS_MODEL
+    TCM ResNet50d: https://huggingface.co/winycg/TCM-resnet50d
+    识别演示: https://huggingface.co/spaces/winycg/TCMPRecognition
+    项目说明: https://github.com/winycg/TCMP-300
+    配套资料: https://doi.org/10.6084/m9.figshare.29432726.v2
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-tcmp-300
+  weight_identity:
+    file: pytorch_model.bin
+    sha256: 125264387a1bb1ea6a624cd4e8e6ca5c65f1ea876827f37624461dcebdcd4414
+    basis: Hub LFS metadata
+- id: hf-cmll-zhongjing-13b-merged
+  name: 仲景 GPT1 13B · CMLL 合并版
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - CMLL
+  year: 2025
+  date: 2025.02.13
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: a96f8540b7d23a7c72e66ded2b534a065577864c
+  hf_releases:
+  - repo: CMLL/ZhongjingGPT1_13B_merge
+    revision: a96f8540b7d23a7c72e66ded2b534a065577864c
+    checked_at: '2026-12-26'
+    gated: auto
+    listing: weights
+    short_label: 13B merge
+    weight_files: 15
+  license_note: Gated listing. No licence confirmed from public metadata. Review access and usage conditions with the publisher.
+  access: gated
+  access_checked_at: '2026-12-26'
+  summary_zh: 发布页列出 15 个权重分片，需要先确认访问条件。CMLM 另有同名增量权重，不能据此推断两者参数完全一致。
+  tags:
+  - model
+  - qa
+  links:
+    13B merge: https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge
+    CMLM LoRA: https://huggingface.co/CMLM/ZhongjingGPT1_13B
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - hf-zhongjing

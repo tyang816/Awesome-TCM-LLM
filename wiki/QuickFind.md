@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（48）
+## 中医模型与权重（51）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -40,26 +40,29 @@
 | 2025 | 白泽 (Baize-TCM-LLM) | [Baize-Traditional-Chinese-Medicine-Large-Language-Model](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model>) · [V3 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit>) · [V3 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit>) · [V2 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit>) · [V2 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit>) · [V1 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit>) · [V1 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit>) · [数据](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3>) |
 | 2025 | 扁仓 (BianCang) | [BianCang-Qwen2.5-7B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct>) · [BianCang-Qwen2.5-14B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B-Instruct>) · [Qwen2-7B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B>) · [Qwen2-7B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B-Instruct>) · [Qwen2.5-7B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B>) · [Qwen2.5-14B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B>) · [代码](<https://github.com/QLU-NLP/BianCang>) · [论文](<https://arxiv.org/abs/2411.11027>) |
 | 2025 | AttenUNet 舌体分割 | [AttenUNet](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet>) · [YC split](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split>) |
-| 2025 | 仲景 3 · 1.5B V2（CMLL） | [1.5B V2](<https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2>) |
+| 2025 | 仲景 GPT1 13B · CMLL 合并版 | [13B merge（需授权）](<https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge>) |
+| 2025 | 仲景 3 · 1.5B V2（CMLL） | [1.5B V2](<https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2>) · [1.5B original（需授权）](<https://huggingface.co/CMLL/ZhongJing-3-1_5b>) |
 | 2025 | 深度把脉 (DeepPulse) | [DeepPulse-80B-Instruct-V0.1](<https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1>) · [DeepPulse-80B-Thinking-V0.1](<https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1>) |
 | 2025 | DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调 | [模型](<https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM>) · [训练数据](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset>) |
 | 2025 | NYCU 中医证型检索 · Qwen3 Embedding | [0.6B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD>) · [4B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD>) · [代码](<https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel>) |
 | 2025 | NYCU 中医证型重排 · Qwen3 Reranker | [0.6B Reranker](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD>) · [代码](<https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel>) |
 | 2025 | TCM-m3 中医检索向量模型 | [模型](<https://huggingface.co/cduoduo/TCM-m3>) · [检索数据](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
 | 2025 | TCM-Rerank-v2-m3 中医检索重排序 | [模型](<https://huggingface.co/cduoduo/TCM-Rerank-v2-m3>) · [排序数据](<https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset>) |
+| 2025 | 中药植物图像分类 · 300 类 ResNet | [TCMP CLS](<https://huggingface.co/winycg/TCMP_CLS_MODEL>) · [TCM ResNet50d](<https://huggingface.co/winycg/TCM-resnet50d>) |
 | 2025 | ShizhenGPT | [ShizhenGPT-7B-LLM](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-LLM>) · [ShizhenGPT-7B-VL](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-VL>) · [ShizhenGPT-7B-Omni](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni>) · [ShizhenGPT-32B-LLM](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-LLM>) · [ShizhenGPT-32B-VL](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-VL>) · [代码](<https://github.com/FreedomIntelligence/ShizhenGPT>) · [数据](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT>) · [论文](<https://aclanthology.org/2026.findings-emnlp.2037/>) |
 | 2025 | TCM-VisResolve (TCM-VR) | [模型](<https://huggingface.co/dylanyang963/TCM-VR>) · [论文](<https://doi.org/10.1109/BIBM66473.2025.11356679>) |
 | 2025 | ViTCM-LLM | [模型](<https://huggingface.co/Mark-CHAE/ViTCM-LLM>) · [代码](<https://github.com/jw-chae/ViTCM_LLM>) · [论文](<https://doi.org/10.1109/bibm66473.2025.11357113>) |
 | 2024 | ChatTCM | [ChatTCM-7B-Pretrain](<https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain>) · [数据](<https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Dataset-Pretrain>) |
 | 2024 | ChatTCM全参SFT版 | [ChatTCM-7B-SFT](<https://huggingface.co/SylvanL/ChatTCM-7B-SFT>) |
-| 2024 | 仲景 2 · CMLL 发布版本 · 含独立与增量权重 | [1.8B merge](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge>) · [1.8B 4bit](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit>) · [0.5B LoRA](<https://huggingface.co/CMLL/ZhongJing-2-0_5b1>) |
+| 2024 | 仲景 2 · CMLL 发布版本 · 含独立与增量权重 | [1.8B merge](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge>) · [1.8B 4bit](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit>) · [0.5B LoRA](<https://huggingface.co/CMLL/ZhongJing-2-0_5b1>) · [1.8B GGUF](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF>) · [0.5B LoRA 2](<https://huggingface.co/CMLL/ZhongJing-2-0_5b2>) |
 | 2024 | TCMConverse-14B-SFT | [模型](<https://huggingface.co/cduoduo/TCMConverse-14B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | TCMConverse-4B-SFT | [模型](<https://huggingface.co/cduoduo/TCMConverse-4B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | TCMConverse-7B-SFT | [模型](<https://huggingface.co/cduoduo/TCMConverse-7B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
-| 2024 | ViT-384 舌象特征识别 | [ViT-384](<https://huggingface.co/e1010101/vit-384-tongue-image>) |
+| 2024 | ViT-384 舌象特征识别 | [ViT-384](<https://huggingface.co/e1010101/vit-384-tongue-image>) · [ViT Base 16 · augmented](<https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented>) · [ViT Large 32](<https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented>) |
 | 2024 | TCMLLM / 灵丹 (Lingdan) | [Lingdan-13B-Base](<https://huggingface.co/TCMLLM/Lingdan-13B-Base>) · [Lingdan-13B-PR](<https://huggingface.co/TCMLLM/Lingdan-13B-PR>) · [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
 | 2024 | MedChatZH | [MedChatZH](<https://huggingface.co/tyang816/MedChatZH>) · [代码](<https://github.com/tyang816/MedChatZH>) · [数据](<https://huggingface.co/datasets/tyang816/MedChatZH>) · [论文](<https://doi.org/10.1016/j.compbiomed.2024.108290>) |
 | 2024 | TCMChat | [TCMChat-600k](<https://huggingface.co/ZJUFanLab/TCMChat-600k>) · [代码](<https://github.com/ZJUFanLab/TCMChat>) · [数据](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k>) · [论文](<https://doi.org/10.1016/j.phrs.2024.107530>) |
+| 2024 | 仲景（CMtMedQA 线，Yang et al.） · 含独立与增量权重 | [Zhongjing base](<https://huggingface.co/Suprit/Zhongjing-LLaMA-base>) · [SFT / PPO](<https://huggingface.co/Suprit/Zhongjing-LLaMA-lora>) · [Reward](<https://huggingface.co/Suprit/Zhongjing-LLaMA-reward-v1>) · [代码](<https://github.com/SupritYoung/Zhongjing>) · [数据](<https://huggingface.co/datasets/Suprit/CMtMedQA>) · [论文](<https://doi.org/10.1609/aaai.v38i17.29907>) |
 | 2023 | 五种中药图像分类示例 | [Classifier](<https://huggingface.co/Bazaar/cv_chinese_medicine_classification>) |
 | 2023 | 神农大模型 (ShenNong-TCM-LLM) · 增量权重 | [ShenNong-TCM-LLM](<https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM>) · [代码](<https://github.com/michael-wzhu/ShenNong-TCM-LLM>) · [数据](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset>) |
 
