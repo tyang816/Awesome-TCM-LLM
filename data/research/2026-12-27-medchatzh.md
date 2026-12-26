@@ -21,6 +21,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* 172 (2024), 108290 · [Pu
 
 **使用范围**  [作者说明](https://github.com/tyang816/MedChatZH)将模型、数据和衍生物限定在非商业研究用途。发布平台标注 Apache-2.0，其他用途请先与作者确认。
 
+## 后续研究怎样引用 MedChatZH？
+
+| 想了解什么 | 在原文里看哪里 |
+| --- | --- |
+| 为什么要把读医书和学问答分成两步？ | [Xu 等的中医问答综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC13091288/)讨论了古籍文风与现代对话的差别。搜索 MedChatZH 可定位到微调方法。 |
+| 古籍怎样进入模型训练？ | [Xiang 等的古籍与知识图谱综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC12502320/)把 MedChatZH 列入古籍处理方法对照表，可对照其他团队如何处理文言材料。 |
+| 怎样对照训练方法与评测指标？ | [Guo 等的综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC12833950/)在表 9 列出基础模型、训练阶段和对话指标。[Li 等的综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC13647801/)分别列出数据集与模型，可按参考文献 54 找到作者发布页。 |
+| 后来的模型怎样讨论这条路线？ | [DFGLM-TCM 论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/)在参考文献 19 对应的段落回顾了 MedChatZH 的继续预训练和指令微调。 |
+
+这些段落介绍或归纳了 MedChatZH。若要比较性能，还需核实测试集、模型版本、提示词和评分办法是否一致。
+
 ## English
 
 **Research question.** How can a Chinese dialogue model learn to answer questions in traditional Chinese medicine consultations? The team continued pretraining Baichuan-7B on books and then fine-tuned it on medical instructions. The [paper](https://pubmed.ncbi.nlm.nih.gov/38503097/) reports better results than several Chinese dialogue baselines on a real medical dialogue dataset.
@@ -33,5 +44,16 @@ Yang Tan et al. · *Computers in Biology and Medicine* 172 (2024), 108290 · [Pu
 | Evaluate a quantized version | [Third-party GGUF files](https://huggingface.co/mradermacher/MedChatZH-GGUF/tree/bb7b87081c935615cdae5dc896058bfa5f818c96) | Specify file, runtime, prompt template, decoding settings and evaluation split. Report results separately for each conversion. |
 
 **Reuse.** The [authors](https://github.com/tyang816/MedChatZH) limit models, data and derivatives to non-commercial research. The Hub lists Apache-2.0. Check with the authors before any other use.
+
+### How later studies cite MedChatZH
+
+| Question | Where to look |
+| --- | --- |
+| Why separate book pretraining from dialogue training? | [Xu et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13091288/) discuss how the style of medical texts differs from modern dialogue. Search for MedChatZH in the discussion of fine-tuning. |
+| How do teams prepare classical texts? | [Xiang et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12502320/) include MedChatZH in a table comparing approaches to processing classical medical texts. |
+| Which training stages and metrics are reported? | Table 9 in [Guo et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12833950/) lists the base model, training stages and dialogue metrics. [Li et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13647801/) list datasets and models separately. Look for reference 54 and the project links. |
+| How do later model builders describe this approach? | The [DFGLM-TCM paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/) describes MedChatZH’s continued pretraining and instruction tuning in the paragraph citing reference 19. |
+
+These passages describe the project. Before comparing scores, check the evaluation split, model revision, prompts and scoring protocol.
 
 核查日期 2026-12-27 · Checked against publication metadata, project documentation and file listings. No model inference or data download was performed.

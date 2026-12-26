@@ -363,8 +363,14 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn("[BibTeX](data/citations/medchatzh.bib)", first)
             self.assertIn("[RIS](data/citations/medchatzh.ris)", first)
             guide = "data/research/2026-12-27-medchatzh.md"
-            self.assertIn(guide, first)
+            target = guide if lang == "zh" else guide + "#english"
+            self.assertIn(f"]({target})", first)
             body = (root / guide).read_text(encoding="utf-8")
+            zh_notes, en_notes = body.split("## English\n")
+            for article in ("PMC13091288", "PMC12502320", "PMC12833950", "PMC13647801", "PMC13523272"):
+                link = f"https://pmc.ncbi.nlm.nih.gov/articles/{article}/"
+                self.assertIn(link, zh_notes)
+                self.assertIn(link, en_notes)
             for value in ("model.safetensors", "pytorch_model.bin", "MedChatZH_valid.json", paper["doi"]):
                 self.assertIn(value, body)
             self.assertIn("https://tcmlm.cn/items/medchatzh/", first)
