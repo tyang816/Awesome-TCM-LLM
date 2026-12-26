@@ -178,8 +178,8 @@
 
 ### 北京交通大学（2）
 
-- **周雪忠** 北京交通大学教授、博士生导师。研究中医药人工智能、真实世界数据挖掘和网络医学。团队分别开展灵丹的知识编码与 TCMLLM-PR 的处方推荐研究，另有灵丹 V2。 [北京交通大学计算机学院] [博导 · 核查 2026-12-26](https://faculty.bjtu.edu.cn/8029/) [[主页](https://faculty.bjtu.edu.cn/8029/)] [[论文](https://arxiv.org/abs/2610.14705)] [[代码](https://github.com/TCMAI-BJTU/Lingdan-V2)] [[JAMIA](https://doi.org/10.1093/jamia/ocae087)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)]
-- **杨扩** 北京交通大学助理研究员，参与 TCMLLM-PR 和中医药数据挖掘研究。教师主页列有人工智能等硕士招生专业和联合指导博士生的经历，具体名额以当年目录为准。 [北京交通大学] [[主页](https://faculty.bjtu.edu.cn/9815/)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)] [[专利](https://patents.google.com/patent/CN114141361B/zh)]
+- **周雪忠** 北京交通大学教授、博士生导师，研究中医药人工智能、网络医学和真实世界数据。可从 SymMap 查看症状映射，从 HTINet2 了解图谱预测，再对读 TCMLLM-PR 和 PrescDRL 的处方任务。 [北京交通大学计算机学院] [博导 · 核查 2026-12-26](https://faculty.bjtu.edu.cn/8029/) [[主页](https://faculty.bjtu.edu.cn/8029/)] [[论文](https://arxiv.org/abs/2610.14705)] [[代码](https://github.com/TCMAI-BJTU/Lingdan-V2)] [[JAMIA](https://doi.org/10.1093/jamia/ocae087)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)]
+- **杨扩** 北京交通大学助理研究员，研究中药处方推荐、药物与靶点预测及中医知识组织。参与 PrescDRL、HTINet2 和 TCMLLM-PR。校方列有硕士招生专业与联合指导博士生经历，具体名额请查当年目录。 [北京交通大学] [[主页](https://faculty.bjtu.edu.cn/9815/)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)] [[专利](https://patents.google.com/patent/CN114141361B/zh)]
 
 ### 北京大学（2）
 

@@ -2,17 +2,17 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,277 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,291 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
 | **Research** | [Papers and tools 1085](wiki/Papers.md) · [Surveys 230](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 474](wiki/Datasets_EN.md) · [Versions and access 474](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 149](wiki/Models.md) · [TCM checkpoints 55](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Models** | [Models and products 151](wiki/Models.md) · [TCM checkpoints 57](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 616](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 237](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 249](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 111](wiki/Topics.md#catalog-topic-2) · [Pulse signals 31](wiki/Topics.md#catalog-topic-3) · [Acupuncture 100](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
 
@@ -245,7 +245,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (44)</summary>
+<summary>Other Hugging Face sizes and GGUF (46)</summary>
 
 - **ZhiWei-TCM 0.8B** · `public weights` — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **ZhiWei-TCM 27B** · `public weights` — ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -270,6 +270,8 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **Medicinal plant image classification · 300-class ResNet** · `public weights` — Both model listings point to the same weight file. The demo loads a different checkpoint, resizes the short edge to 256 and uses a 224-pixel centre crop for 300-way ResNet-50 class… [[TCMP CLS](https://huggingface.co/winycg/TCMP_CLS_MODEL)] [[TCM ResNet50d](https://huggingface.co/winycg/TCM-resnet50d)] [[Recognition demo](https://huggingface.co/spaces/winycg/TCMPRecognition)] [[Documentation](https://github.com/winycg/TCMP-300)] [[Companion resources](https://doi.org/10.6084/m9.figshare.29432726.v2)] [[Link](https://huggingface.co/spaces/winycg/TCMPRecognition/blob/204d8c4fdf8eb75b2456b1ec23b017d059b9d354/app.py)]
 - **TCMquestion fine-tuning · Q8_0 GGUF** · `public weights` — The uploader reports adapting a DeepSeek 8B model with TCM instruction data. One Q8_0 file is listed. [[GGUF](https://huggingface.co/Jingfenglin/TCMquestion)]
 - **zhongyi315** · `public adapter` — A rank-16 LoRA update for TCM questions, pattern identification and formula analysis. It requires the matching DeepSeek-R1-Distill-Llama-8B base. [[Model](https://huggingface.co/yyxa9/zhongyi315)] [[LoRA](https://huggingface.co/yyxa9/zhongyi315/blob/6a2fa3df4c286fb4ac1936bb2d3af826b6d428ce/adapter_config.json)]
+- **Zhongyi Zhengli · LoRA weights for Qwen2.5-3B-Instruct** · `public adapter` — The repository root lists about 240 MB of LoRA weights. Its configuration points to Qwen2.5-3B-Instruct. Loading requires the base model. [[Model](https://huggingface.co/yyxa9/zhongyizhengliu)] [[Link](https://huggingface.co/yyxa9/zhongyizhengliu/tree/244db96c908f1e1aaa86f175c57983fa67594e32)]
+- **Zhongyi Zhengli · Qwen2.5-3B model shards** · `files listed` — The card describes a TCM fine-tune of Qwen2.5-3B-Instruct. Two model shards total about 6.17 GB. Output equivalence with the author’s smaller LoRA release has not been established. [[Model](https://huggingface.co/yyxa9/zhongyizhengliu2)] [[Link](https://huggingface.co/yyxa9/zhongyizhengliu2/tree/305e08518fafceca93e3842490de253f54df73f2)]
 - **AttenUNet tongue segmentation** · `public weights` — Segments the tongue region in photographs. Both releases list the architecture and weights. The YC split example names file 29, while its repository lists only file 25. [[AttenUNet](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet)] [[YC split](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split)]
 - **DeepSeek-R1-Distill-Qwen-7B with ShenNong instruction data** · `public weights` — The main release names ShenNong data. Each of two releases lists an adapter and four PyTorch shards. Only one shard matches. A third party provides twelve GGUF files. [[Model](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM)] [[Training data](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)] [[7B -50](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50)] [[GGUF](https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF)]
 - **ZhongjingGPT1 13B merged release by CMLL** · `gated` — The gated CMLL release lists 15 BF16 shards and a Baichuan configuration. Its tokenizer file matches CMLM’s 13B listing. The exact delta used in the merge remains unverified. [[13B merge](https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge)] [[CMLM LoRA](https://huggingface.co/CMLM/ZhongjingGPT1_13B)]
@@ -450,7 +452,7 @@ The full list of 141 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 237 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 249 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

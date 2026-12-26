@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（55）
+## 中医模型与权重（57）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -52,6 +52,8 @@
 | 2025 | TCM-m3 中医检索向量模型 | [TCM-m3](<https://huggingface.co/cduoduo/TCM-m3>) · [检索数据](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
 | 2025 | TCM-Rerank-v2-m3 中医检索重排序 | [TCM-Rerank-v2-m3](<https://huggingface.co/cduoduo/TCM-Rerank-v2-m3>) · [排序数据](<https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset>) |
 | 2025 | 中药植物图像分类 · 300 类 ResNet | [TCMP CLS](<https://huggingface.co/winycg/TCMP_CLS_MODEL>) · [TCM ResNet50d](<https://huggingface.co/winycg/TCM-resnet50d>) |
+| 2025 | 中医正理 · Qwen2.5-3B 增量权重 · 增量权重 | [zhongyizhengliu](<https://huggingface.co/yyxa9/zhongyizhengliu>) |
+| 2025 | 中医正理 · Qwen2.5-3B 两分片版 | [zhongyizhengliu2](<https://huggingface.co/yyxa9/zhongyizhengliu2>) |
 | 2025 | zhongyi315 中医问答与辨证分析微调权重 · 增量权重 | [zhongyi315](<https://huggingface.co/yyxa9/zhongyi315>) |
 | 2025 | ShizhenGPT | [ShizhenGPT-7B-LLM](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-LLM>) · [ShizhenGPT-7B-VL](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-VL>) · [ShizhenGPT-7B-Omni](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni>) · [ShizhenGPT-32B-LLM](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-LLM>) · [ShizhenGPT-32B-VL](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-VL>) · [代码](<https://github.com/FreedomIntelligence/ShizhenGPT>) · [数据](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT>) · [论文](<https://aclanthology.org/2026.findings-emnlp.2037/>) |
 | 2025 | TCM-VisResolve (TCM-VR) | [模型](<https://huggingface.co/dylanyang963/TCM-VR>) · [论文](<https://doi.org/10.1109/BIBM66473.2025.11356679>) |

@@ -2494,7 +2494,7 @@ person-fan-xiaohui:
   - Zhejiang Chinese Medical University
 person-zhou-xuezhong:
   name_en: Xuezhong Zhou
-  summary_en: Professor and doctoral supervisor at Beijing Jiaotong University. Research covers Chinese medicine AI, real-world data mining and network medicine. His team studies Lingdan and TCMLLM-PR as distinct projects.
+  summary_en: Professor and doctoral supervisor at Beijing Jiaotong University working on TCM informatics, network medicine and real-world data. Follow SymMap and HTINet2 for representation methods, then compare the prescription tasks in TCMLLM-PR and PrescDRL.
   orgs_en:
   - School of Computer Science and Technology, Beijing Jiaotong University
 person-hu-kongfa:
@@ -8520,10 +8520,11 @@ person-yang-kuo-bjtu:
   name_en: Kuo Yang
   orgs_en:
   - Beijing Jiaotong University
-  summary_en: Assistant research fellow working on TCMLLM-PR and Chinese medicine data mining. The profile lists master’s programmes including AI and describes joint doctoral supervision. Check the current admissions catalogue.
+  summary_en: Assistant research fellow at Beijing Jiaotong University working on prescription recommendation, target prediction and TCM knowledge representation. The university lists master’s programmes and joint doctoral supervision. Confirm openings in the current catalogue.
 patent-cn114141361b:
   title_en: Mapping symptom terminology for prescription recommendation
   summary_en: The method maps symptom expressions to a shared vocabulary and ranks candidate herbs using a neural network. This document describes a separate method from the LLM studies.
+  name_en: Symptom mapping and neural prescription recommendation
 patent-cn115376658b:
   title_en: Combining phenotype and molecular information to assess Chinese medicine prescriptions
   summary_en: The method encodes diagnostic descriptions and drug features, then combines them to assess prescriptions. The application number follows the grant record.
@@ -10511,3 +10512,45 @@ ds-hit-tcmio-mhgnn:
 tool-htinet2:
   summary_en: The repository documents graph embeddings, training and evaluation. Match names to identifiers and preserve the authors’ training, validation and test files when reproducing results.
   name_en: HTINet2 research code
+patent-cn119170091b:
+  summary_en: The method draws on disease–gene and symptom–gene associations to prioritise candidate links between syndromes and genes.
+  name_en: Predicting syndrome–gene links through transfer learning
+patent-cn119207726b:
+  summary_en: The system aligns clinical record descriptions with concepts in a TCM ontology and combines information from multiple graphs for syndrome prediction.
+  name_en: Syndrome prediction using multiple graphs and an ontology
+patent-cn113779265a:
+  summary_en: The application describes a graph of herbal properties and uses paths through symptoms to compare terms. The application publication was verified.
+  name_en: Mapping symptom concepts using a herb–symptom network
+patent-cn114564959b:
+  summary_en: The method combines character representations, context and label sequences to identify clinical phenotypes. Its general clinical labels need review for TCM-specific use.
+  name_en: Fine-grained identification of Chinese clinical phenotypes
+patent-cn116110594b:
+  summary_en: The method links medical entities and relationships to supporting literature. It is a general informatics reference for evidence fields in TCM graphs.
+  name_en: Assessing medical knowledge graphs using literature links
+patent-kr102044079b1:
+  summary_en: Searches can include or exclude specified herbs or formulas and filter by dosage form, ingredient count and textual source.
+  name_en: Searching Korean medicine prescriptions
+patent-kr102517537b1:
+  summary_en: Two models process the same consultation information. Their outputs are combined into prescription information. Compare what each model contributes.
+  name_en: Machine learning for Korean medicine prescription information
+patent-kr102916960b1:
+  summary_en: The system represents symptom and prescription records as experience for reinforcement learning. Check how it defines states, choices and rewards.
+  name_en: Reinforcement learning for Korean medicine prescription information
+patent-kr102861442b1:
+  summary_en: The system generates candidates from initial responses and herbal relationships, then narrows them through further questions. A Korean grant and a US application publication belong to this family.
+  name_en: Staged consultation for selecting herbal prescription candidates
+patent-kr103027911b1:
+  summary_en: A model first selects a school of Korean medicine from symptoms, then uses that school’s model to generate prescription suggestions. The two decisions need separate assessment.
+  name_en: Symptom-based recommendation by school of Korean medicine
+patent-kr20240164277a:
+  summary_en: The application describes a model trained on Korean medicine information to analyse user inputs. This entry covers an application publication.
+  name_en: A diagnostic support device based on Korean medicine
+patent-cn116312973b:
+  summary_en: The first model identifies multiple medicinal materials in an image. Another model uses those predictions for formula matching. The two stages have different error sources.
+  name_en: Image-based identification and herbal formula matching
+hf-yyxa9-zhongyizhengliu:
+  summary_en: The repository root lists about 240 MB of LoRA weights. Its configuration points to Qwen2.5-3B-Instruct. Loading requires the base model. The training checkpoint is part of the same release.
+  name_en: Zhongyi Zhengli · LoRA weights for Qwen2.5-3B-Instruct
+hf-yyxa9-zhongyizhengliu2:
+  summary_en: The card describes a TCM fine-tune of Qwen2.5-3B-Instruct. Two model shards total about 6.17 GB. Output equivalence with the author’s smaller LoRA release has not been established.
+  name_en: Zhongyi Zhengli · Qwen2.5-3B model shards

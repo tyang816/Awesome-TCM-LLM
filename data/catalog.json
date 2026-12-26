@@ -22709,7 +22709,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "北京交通大学教授、博士生导师。研究中医药人工智能、真实世界数据挖掘和网络医学。团队分别开展灵丹的知识编码与 TCMLLM-PR 的处方推荐研究，另有灵丹 V2。",
+      "summary_zh": "北京交通大学教授、博士生导师，研究中医药人工智能、网络医学和真实世界数据。可从 SymMap 查看症状映射，从 HTINet2 了解图谱预测，再对读 TCMLLM-PR 和 PrescDRL 的处方任务。",
       "orgs": [
         "北京交通大学计算机学院"
       ],
@@ -22742,7 +22742,12 @@
         "paper-pmid-41947916",
         "paper-pmid-41333020",
         "paper-prescdrl-2024",
-        "tcm-ftp"
+        "tcm-ftp",
+        "patent-cn119170091b",
+        "patent-cn119207726b",
+        "patent-cn113779265a",
+        "patent-cn114564959b",
+        "patent-cn116110594b"
       ]
     },
     {
@@ -67880,7 +67885,7 @@
       "orgs": [
         "北京交通大学"
       ],
-      "summary_zh": "北京交通大学助理研究员，参与 TCMLLM-PR 和中医药数据挖掘研究。教师主页列有人工智能等硕士招生专业和联合指导博士生的经历，具体名额以当年目录为准。",
+      "summary_zh": "北京交通大学助理研究员，研究中药处方推荐、药物与靶点预测及中医知识组织。参与 PrescDRL、HTINet2 和 TCMLLM-PR。校方列有硕士招生专业与联合指导博士生经历，具体名额请查当年目录。",
       "tags": [
         "university",
         "mentor"
@@ -67905,7 +67910,12 @@
         "paper-pmid-30867892",
         "paper-pmid-29589568",
         "paper-pmid-30380087",
-        "paper-prescdrl-2024"
+        "paper-prescdrl-2024",
+        "patent-cn119170091b",
+        "patent-cn119207726b",
+        "patent-cn113779265a",
+        "patent-cn114564959b",
+        "patent-cn116110594b"
       ]
     },
     {
@@ -67931,7 +67941,9 @@
       ],
       "links": {
         "授权": "https://patents.google.com/patent/CN114141361B/zh",
-        "公开": "https://patents.google.com/patent/CN114141361A/zh"
+        "公开": "https://patents.google.com/patent/CN114141361A/zh",
+        "周雪忠校方目录": "https://faculty.bjtu.edu.cn/8029/",
+        "杨扩校方目录": "https://faculty.bjtu.edu.cn/9815/"
       },
       "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
       "status": "published",
@@ -67947,6 +67959,12 @@
           "date": "2022-03-04",
           "source": "https://patents.google.com/patent/CN114141361A/zh"
         }
+      ],
+      "inventors": [
+        "董鑫",
+        "周雪忠",
+        "郑毅",
+        "杨扩"
       ]
     },
     {
@@ -89542,6 +89560,635 @@
       "related_ids": [
         "paper-pmid-39175133",
         "ds-symmap"
+      ]
+    },
+    {
+      "id": "patent-cn119170091b",
+      "status": "published",
+      "summary_zh": "先从疾病与基因、症状与基因的关系中学习，再把这两类信息用于排列证候相关基因候选。",
+      "verified_at": "2026-12-27",
+      "name": "融合元路径语义依赖与迁移学习的证候基因关系预测方法",
+      "type": "patent",
+      "venue": "CN119170091B",
+      "year": 2025,
+      "date": "2025.09.19",
+      "application_number": "CN202410996685.3A",
+      "priority_date": "2024-07-24",
+      "filing_date": "2024-07-24",
+      "publication_date": "2024-12-20",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "93879242",
+      "orgs": [
+        "Beijing Jiaotong University"
+      ],
+      "tags": [
+        "patent",
+        "syndrome"
+      ],
+      "links": {
+        "CN119170091B": "https://patents.google.com/patent/CN119170091B/zh",
+        "CN119170091A": "https://patents.google.com/patent/CN119170091A/zh"
+      },
+      "inventors": [
+        "周雪忠",
+        "杨扩"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "family_members": [
+        {
+          "publication": "CN119170091A",
+          "application_number": "CN202410996685.3A",
+          "date": "2024-12-20",
+          "source": "https://patents.google.com/patent/CN119170091A/zh"
+        }
+      ],
+      "related_ids": [
+        "person-yang-kuo-bjtu",
+        "person-zhou-xuezhong"
+      ]
+    },
+    {
+      "id": "patent-cn119207726b",
+      "status": "published",
+      "summary_zh": "把电子病历中的描述和中医知识库里的概念联系起来，再对照多张图中的信息预测证候。",
+      "verified_at": "2026-12-27",
+      "name": "融合多图卷积与本体知识的证候预测方法及系统",
+      "type": "patent",
+      "venue": "CN119207726B",
+      "year": 2025,
+      "date": "2025.09.30",
+      "application_number": "CN202411112467.5A",
+      "priority_date": "2024-08-14",
+      "filing_date": "2024-08-14",
+      "publication_date": "2024-12-27",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "94062525",
+      "orgs": [
+        "Beijing Jiaotong University"
+      ],
+      "tags": [
+        "patent",
+        "syndrome"
+      ],
+      "links": {
+        "CN119207726B": "https://patents.google.com/patent/CN119207726B/zh",
+        "CN119207726A": "https://patents.google.com/patent/CN119207726A/zh"
+      },
+      "inventors": [
+        "杨扩",
+        "周雪忠",
+        "董鑫",
+        "赵辰羲"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "family_members": [
+        {
+          "publication": "CN119207726A",
+          "application_number": "CN202411112467.5A",
+          "date": "2024-12-27",
+          "source": "https://patents.google.com/patent/CN119207726A/zh"
+        }
+      ],
+      "related_ids": [
+        "person-yang-kuo-bjtu",
+        "person-zhou-xuezhong"
+      ]
+    },
+    {
+      "id": "patent-cn113779265a",
+      "status": "published",
+      "summary_zh": "把中药的属性和功效等信息组织成图谱，通过与症状有关的路径比较不同术语的含义。本次核到申请公开文本。",
+      "verified_at": "2026-12-27",
+      "name": "药症关系网络构建与概念映射方法及系统",
+      "type": "patent",
+      "venue": "CN113779265A",
+      "year": 2021,
+      "date": "2021.12.10",
+      "application_number": "CN202111037815.3A",
+      "priority_date": "2021-09-06",
+      "filing_date": "2021-09-06",
+      "publication_date": "2021-12-10",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "78841187",
+      "orgs": [
+        "Beijing Jiaotong University"
+      ],
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "CN113779265A": "https://patents.google.com/patent/CN113779265A/zh"
+      },
+      "inventors": [
+        "周雪忠",
+        "杨扩",
+        "郑毅",
+        "董鑫",
+        "夏佳楠"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "related_ids": [
+        "person-yang-kuo-bjtu",
+        "person-zhou-xuezhong"
+      ]
+    },
+    {
+      "id": "patent-cn114564959b",
+      "status": "published",
+      "summary_zh": "先给病历中的字编码，再利用前后文和标签顺序识别表型。属于通用中文病历处理方法，转用于中医术语时仍需核对标签。",
+      "verified_at": "2026-12-27",
+      "name": "中文临床表型细粒度命名实体识别方法及系统",
+      "type": "patent",
+      "venue": "CN114564959B",
+      "year": 2024,
+      "date": "2024.07.05",
+      "application_number": "CN202210041524.XA",
+      "priority_date": "2022-01-14",
+      "filing_date": "2022-01-14",
+      "publication_date": "2022-05-31",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "81712300",
+      "orgs": [
+        "Beijing Jiaotong University"
+      ],
+      "tags": [
+        "patent",
+        "informatics"
+      ],
+      "links": {
+        "CN114564959B": "https://patents.google.com/patent/CN114564959B/zh",
+        "CN114564959A": "https://patents.google.com/patent/CN114564959A/zh"
+      },
+      "inventors": [
+        "周雪忠",
+        "杨扩",
+        "邹群盛",
+        "程闯",
+        "舒梓心"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "family_members": [
+        {
+          "publication": "CN114564959A",
+          "application_number": "CN202210041524.XA",
+          "date": "2022-05-31",
+          "source": "https://patents.google.com/patent/CN114564959A/zh"
+        }
+      ],
+      "related_ids": [
+        "person-yang-kuo-bjtu",
+        "person-zhou-xuezhong"
+      ]
+    },
+    {
+      "id": "patent-cn116110594b",
+      "status": "published",
+      "summary_zh": "研究一张医学图谱里的实体和关系各有哪些文献支持。属于通用医学知识组织方法，可供中医图谱设计证据字段时参考。",
+      "verified_at": "2026-12-27",
+      "name": "基于关联文献的医学知识图谱的知识评价方法及系统",
+      "type": "patent",
+      "venue": "CN116110594B",
+      "year": 2024,
+      "date": "2024.05.07",
+      "application_number": "CN202211541515.3A",
+      "priority_date": "2022-12-02",
+      "filing_date": "2022-12-02",
+      "publication_date": "2023-05-12",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "86255135",
+      "orgs": [
+        "Beijing Jiaotong University"
+      ],
+      "tags": [
+        "patent",
+        "informatics"
+      ],
+      "links": {
+        "CN116110594B": "https://patents.google.com/patent/CN116110594B/zh",
+        "CN116110594A": "https://patents.google.com/patent/CN116110594A/zh"
+      },
+      "inventors": [
+        "花睿",
+        "周雪忠",
+        "舒梓心",
+        "杨扩"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "family_members": [
+        {
+          "publication": "CN116110594A",
+          "application_number": "CN202211541515.3A",
+          "date": "2023-05-12",
+          "source": "https://patents.google.com/patent/CN116110594A/zh"
+        }
+      ],
+      "related_ids": [
+        "person-yang-kuo-bjtu",
+        "person-zhou-xuezhong"
+      ]
+    },
+    {
+      "id": "patent-kr102044079b1",
+      "status": "published",
+      "summary_zh": "支持指定必须出现或排除的药材和处方，还可按剂型、药味数及出处继续筛选。",
+      "verified_at": "2026-12-27",
+      "name": "韩医处方检索方法与装置",
+      "type": "patent",
+      "venue": "KR102044079B1",
+      "year": 2019,
+      "date": "2019.11.12",
+      "application_number": "KR1020170183845A",
+      "priority_date": "2017-12-29",
+      "filing_date": "2017-12-29",
+      "publication_date": "2019-07-09",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "67260945",
+      "orgs": [
+        "주식회사 버키"
+      ],
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "KR102044079B1": "https://patents.google.com/patent/KR102044079B1/ko",
+        "KR20190081365A": "https://patents.google.com/patent/KR20190081365A/ko"
+      },
+      "inventors": [
+        "전상호"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "source_title": "한의학 처방을 검색하기 위한 방법 및 장치",
+      "family_members": [
+        {
+          "publication": "KR20190081365A",
+          "application_number": "KR1020170183845A",
+          "date": "2019-07-09",
+          "source": "https://patents.google.com/patent/KR20190081365A/ko"
+        }
+      ],
+      "related_ids": [
+        "patent-kr102517537b1",
+        "patent-kr102861442b1"
+      ]
+    },
+    {
+      "id": "patent-kr102517537b1",
+      "status": "published",
+      "summary_zh": "将同一份问诊信息交给两个学习模型，再把两组结果汇总为处方参考信息。可以比较模型的输入与输出如何分工。",
+      "verified_at": "2026-12-27",
+      "name": "用机器学习整理韩医处方信息",
+      "type": "patent",
+      "venue": "KR102517537B1",
+      "year": 2023,
+      "date": "2023.04.03",
+      "application_number": "KR1020200100225A",
+      "priority_date": "2020-08-11",
+      "filing_date": "2020-08-11",
+      "publication_date": "2022-02-18",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "80495148",
+      "orgs": [
+        "정민찬"
+      ],
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "KR102517537B1": "https://patents.google.com/patent/KR102517537B1/ko",
+        "KR20220019928A": "https://patents.google.com/patent/KR20220019928A/ko"
+      },
+      "inventors": [
+        "정민찬"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "source_title": "머신러닝을 이용한 한의학 처방 정보 제공 방법 및 장치",
+      "family_members": [
+        {
+          "publication": "KR20220019928A",
+          "application_number": "KR1020200100225A",
+          "date": "2022-02-18",
+          "source": "https://patents.google.com/patent/KR20220019928A/ko"
+        }
+      ],
+      "related_ids": [
+        "patent-kr102044079b1",
+        "patent-kr102916960b1",
+        "patent-kr102861442b1",
+        "patent-kr103027911b1",
+        "patent-kr20240164277a",
+        "patent-cn116312973b"
+      ]
+    },
+    {
+      "id": "patent-kr102916960b1",
+      "status": "published",
+      "summary_zh": "把症状和处方记录整理成强化学习使用的样本。阅读时可分别核对状态、可选处方与奖励的定义。",
+      "verified_at": "2026-12-27",
+      "name": "用强化学习提供韩医处方信息",
+      "type": "patent",
+      "venue": "KR102916960B1",
+      "year": 2026,
+      "date": "2026.01.27",
+      "application_number": "KR1020220187840A",
+      "priority_date": "2022-05-13",
+      "filing_date": "2022-12-28",
+      "publication_date": "2023-11-21",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "88982035",
+      "orgs": [
+        "(주)헬리큐어"
+      ],
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "KR102916960B1": "https://patents.google.com/patent/KR102916960B1/ko",
+        "KR20230159233A": "https://patents.google.com/patent/KR20230159233A/ko"
+      },
+      "inventors": [
+        "양웅모",
+        "김미혜",
+        "박환효"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "source_title": "강화학습 기반 처방 정보 제공 방법 및 그 시스템",
+      "family_members": [
+        {
+          "publication": "KR20230159233A",
+          "application_number": "KR1020220187840A",
+          "date": "2023-11-21",
+          "source": "https://patents.google.com/patent/KR20230159233A/ko"
+        }
+      ],
+      "related_ids": [
+        "patent-kr102517537b1"
+      ]
+    },
+    {
+      "id": "patent-kr102861442b1",
+      "status": "published",
+      "summary_zh": "先根据问诊信息和药材的联系找出候选，再补充问题缩小范围。韩国授权公告与美国申请公开文本属于同一专利族。",
+      "verified_at": "2026-12-27",
+      "name": "结合分步问诊筛选韩药处方的装置与方法",
+      "type": "patent",
+      "venue": "KR102861442B1",
+      "year": 2025,
+      "date": "2025.09.22",
+      "application_number": "KR1020220130286A",
+      "priority_date": "2022-10-12",
+      "filing_date": "2022-10-12",
+      "publication_date": "2024-04-19",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "90626799",
+      "orgs": [
+        "주식회사 정인적방연구소"
+      ],
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "KR102861442B1": "https://patents.google.com/patent/KR102861442B1/ko",
+        "KR20240050653A": "https://patents.google.com/patent/KR20240050653A/ko",
+        "US20240127920A1": "https://patents.google.com/patent/US20240127920A1/en"
+      },
+      "inventors": [
+        "노의준"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "source_title": "한방 처방을 위한 문진 및 처방 장치와 방법",
+      "family_members": [
+        {
+          "publication": "KR20240050653A",
+          "application_number": "KR1020220130286A",
+          "date": "2024-04-19",
+          "source": "https://patents.google.com/patent/KR20240050653A/ko"
+        },
+        {
+          "publication": "US20240127920A1",
+          "application_number": "US18/379,143",
+          "date": "2024-04-18",
+          "source": "https://patents.google.com/patent/US20240127920A1/en"
+        }
+      ],
+      "related_ids": [
+        "patent-kr102044079b1",
+        "patent-kr102517537b1"
+      ]
+    },
+    {
+      "id": "patent-kr103027911b1",
+      "status": "published",
+      "summary_zh": "系统先根据症状选择学派，再调用相应学派的推荐模型。需要把选择学派和选择处方这两项判断分开看。",
+      "verified_at": "2026-12-27",
+      "name": "按症状与韩医学派推荐处方的方法和系统",
+      "type": "patent",
+      "venue": "KR103027911B1",
+      "year": 2026,
+      "date": "2026.10.02",
+      "application_number": "KR1020230097619A",
+      "priority_date": "2023-07-26",
+      "filing_date": "2023-07-26",
+      "publication_date": "2025-02-04",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "94604998",
+      "orgs": [
+        "한국 한의학 연구원"
+      ],
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "KR103027911B1": "https://patents.google.com/patent/KR103027911B1/ko",
+        "KR20250016961A": "https://patents.google.com/patent/KR20250016961A/ko"
+      },
+      "inventors": [
+        "예상준",
+        "장호",
+        "이상훈"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "source_title": "증상 기반 한의학파별 처방 추천 방법 및 시스템",
+      "family_members": [
+        {
+          "publication": "KR20250016961A",
+          "application_number": "KR1020230097619A",
+          "date": "2025-02-04",
+          "source": "https://patents.google.com/patent/KR20250016961A/ko"
+        }
+      ],
+      "related_ids": [
+        "patent-kr102517537b1"
+      ]
+    },
+    {
+      "id": "patent-kr20240164277a",
+      "status": "published",
+      "summary_zh": "申请描述将韩医知识用于训练人工智能模型，再根据使用者的信息生成分析结果。本轮仅核到申请公开。",
+      "verified_at": "2026-12-27",
+      "name": "基于韩医知识训练的辅助分析装置",
+      "type": "patent",
+      "venue": "KR20240164277A",
+      "year": 2024,
+      "date": "2024.11.19",
+      "application_number": "KR1020230061981A",
+      "priority_date": "2023-05-12",
+      "filing_date": "2023-05-12",
+      "publication_date": "2024-11-19",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "93670477",
+      "orgs": [
+        "채호진",
+        "이상덕"
+      ],
+      "tags": [
+        "patent",
+        "syndrome"
+      ],
+      "links": {
+        "KR20240164277A": "https://patents.google.com/patent/KR20240164277A/ko"
+      },
+      "inventors": [
+        "채호진",
+        "이상덕"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "source_title": "한의학적 진단을 수행하는 장치",
+      "related_ids": [
+        "patent-kr102517537b1"
+      ]
+    },
+    {
+      "id": "patent-cn116312973b",
+      "status": "published",
+      "summary_zh": "先从图像识别多种药材，再把识别结果交给方剂匹配模型。评测时可以分别检查药材识别错误和后续匹配错误。",
+      "verified_at": "2026-12-27",
+      "name": "智能中药药方配置方法、设备以及计算机存储介质",
+      "type": "patent",
+      "venue": "CN116312973B",
+      "year": 2026,
+      "date": "2026.10.16",
+      "application_number": "CN202310053969.4A",
+      "priority_date": "2023-02-03",
+      "filing_date": "2023-02-03",
+      "publication_date": "2023-06-23",
+      "family_checked_at": "2026-12-27",
+      "patent_family_id": "86834951",
+      "orgs": [
+        "Sichuan University"
+      ],
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "CN116312973B": "https://patents.google.com/patent/CN116312973B/zh",
+        "CN116312973A": "https://patents.google.com/patent/CN116312973A/zh"
+      },
+      "inventors": [
+        "温江华"
+      ],
+      "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
+      "family_members": [
+        {
+          "publication": "CN116312973A",
+          "application_number": "CN202310053969.4A",
+          "date": "2023-06-23",
+          "source": "https://patents.google.com/patent/CN116312973A/zh"
+        }
+      ],
+      "related_ids": [
+        "patent-kr102517537b1"
+      ]
+    },
+    {
+      "id": "hf-yyxa9-zhongyizhengliu",
+      "status": "published",
+      "summary_zh": "仓库根目录提供一份约 240 MB 的增量权重，配置指向 Qwen2.5-3B-Instruct，运行时还需原模型。另有训练中间文件，不能按多个独立模型计数。",
+      "verified_at": "2026-12-27",
+      "name": "中医正理 · Qwen2.5-3B 增量权重",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "yyxa9"
+      ],
+      "source_revision": "244db96c908f1e1aaa86f175c57983fa67594e32",
+      "year": 2025,
+      "date": "2025.03.10",
+      "year_basis": "发布仓库修订时间",
+      "tags": [
+        "model",
+        "lora"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/yyxa9/zhongyizhengliu",
+        "版本目录": "https://huggingface.co/yyxa9/zhongyizhengliu/tree/244db96c908f1e1aaa86f175c57983fa67594e32"
+      },
+      "access": "public-adapter",
+      "access_checked_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "yyxa9/zhongyizhengliu",
+          "revision": "244db96c908f1e1aaa86f175c57983fa67594e32",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "declared_license": "apache-2.0",
+          "listing": "adapter",
+          "weight_files": 1
+        }
+      ],
+      "reported_bytes": 239536272,
+      "license_note": "The card lists Apache 2.0. Verify terms for the base model and training data separately. Training sources and independent test results were not established.",
+      "related_ids": [
+        "hf-yyxa9-zhongyizhengliu2"
+      ]
+    },
+    {
+      "id": "hf-yyxa9-zhongyizhengliu2",
+      "status": "published",
+      "summary_zh": "发布页说明以 Qwen2.5-3B-Instruct 做中医知识微调。目录中有两份模型分片和索引，合计约 6.17 GB。和同作者的增量权重分开记录，尚未验证两者输出是否相同。",
+      "verified_at": "2026-12-27",
+      "name": "中医正理 · Qwen2.5-3B 两分片版",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "yyxa9"
+      ],
+      "source_revision": "305e08518fafceca93e3842490de253f54df73f2",
+      "year": 2025,
+      "date": "2025.03.10",
+      "year_basis": "发布仓库修订时间",
+      "tags": [
+        "model"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/yyxa9/zhongyizhengliu2",
+        "版本目录": "https://huggingface.co/yyxa9/zhongyizhengliu2/tree/305e08518fafceca93e3842490de253f54df73f2"
+      },
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "yyxa9/zhongyizhengliu2",
+          "revision": "305e08518fafceca93e3842490de253f54df73f2",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "declared_license": "apache-2.0",
+          "listing": "weights",
+          "weight_files": 2
+        }
+      ],
+      "reported_bytes": 6171927000,
+      "license_note": "The card lists Apache 2.0. Verify terms for the base model and training data separately. Training sources and independent test results were not established.",
+      "related_ids": [
+        "hf-yyxa9-zhongyizhengliu"
       ]
     }
   ]
