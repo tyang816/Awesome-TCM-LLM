@@ -7253,3 +7253,36 @@ expert-kyoto-rb00000539:
   summary_en: The catalogue distinguishes the lecturer 吉益南涯 from the note taker 伊藤祐義. This four-part manuscript is a record of teaching.
   orgs_en:
   - Kyoto University Library
+paper-pmid-42366780:
+  name_en: 'Accuracy of Kampo Diagnostic Support System: Comparison With Certified Physicians of the Japan Society for Oriental Medicine'
+  summary_en: This two-hospital study involved 20 participants. Agreement differed across pattern axes and formula choices. Its small sample limits generalisation.
+paper-pmid-38100393:
+  name_en: GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors
+  summary_en: The study compared prompting strategies on the Korean licensing examination. A 2025 correction concerns authorship details. Exam scores do not establish clinical competence.
+paper-pmid-35598353:
+  name_en: 'A prediction model of qi stagnation: A prospective observational study referring to two existing models'
+  summary_en: The prospective study enrolled 1,194 participants. Its random forest used cases in which physicians and both existing scores agreed, an important selection constraint.
+paper-pmid-29961935:
+  name_en: Clinical Reasoning in Kampo Education for Teaching Kampo Beginners
+  summary_en: The authors tested a staged introduction to Kampo reasoning in team-based classes. Distinguish learner confidence from demonstrated performance.
+paper-pmid-31331566:
+  name_en: 'Prediction of deficiency-excess pattern in Japanese Kampo medicine: Multi-centre data collection'
+  summary_en: Random forests compared important questionnaire and examination features across six clinics, then examined shared predictors for a combined model.
+paper-pmid-35569769:
+  name_en: 'KAMPOmics: A framework for multidisciplinary and comprehensive research on Japanese traditional medicine'
+  summary_en: A conceptual framework linking Kampo research across disciplines and scales, useful for mapping evidence types to research questions.
+paper-pmid-34661849:
+  name_en: Formula features and Kampo deficiency–excess categories in a cheminformatics study
+  summary_en: This work studies associations between formula features and traditional pattern categories. It appeared online in 2021 and in a 2022 issue.
+paper-pmid-26499965:
+  name_en: Informatics framework of traditional Sino-Japanese medicine (Kampo) unveiled by factor analysis
+  summary_en: A multivariate study of formula and pattern information that provides an earlier point of comparison for subsequent machine learning studies.
+paper-pmid-43240287:
+  name_en: 'TCM-IntelliGraph: An end-to-end LLM-agent framework for interpretable network pharmacology'
+  summary_en: The paper distinguishes language-model interpretation from retrieved database evidence and discusses traceability and reliability of the resulting responses.
+paper-pmid-39404192:
+  name_en: Pathway-based prediction of the therapeutic effects and mode of action of custom-made multiherbal medicines
+  summary_en: This computational study examines representations of multi-herb formulas. Interpret its predictions separately from clinical observations.
+paper-pmid-34941072:
+  name_en: 'Comparison of concordance between chuna manual therapy diagnosis methods (palpation, X-ray, artificial intelligence program) in lumbar spine: An exploratory, cross-sectional, prospective observational study protocol'
+  summary_en: This 2021 protocol describes planned observer comparisons and assessment methods under KCT0006707. The linked 2022 article reports findings on this topic.

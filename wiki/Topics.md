@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 智能体 · Agents（46）
+## 智能体 · Agents（47）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | 2026 | 研究 | MACAT | [论文](<https://arxiv.org/abs/2606.01276>) |
 | 2026 | 研究 | MAGR-TCM：知识图谱驱动的多智能体中医妇科居家问诊与分诊模型（Lv 等） | [论文](<https://link.springer.com/article/10.1186/s13020-026-01485-y>) · [DOI](<https://doi.org/10.1186/s13020-026-01485-y>) |
 | 2026 | 模型 | 岐元 | [来源](<https://finance.sina.com.cn/jjxw/2026-07-26/doc-inikassr0678770.shtml>) |
+| 2026 | 研究 | TCM-IntelliGraph 如何追踪大模型回答中的数据库依据 | [DOI](<https://doi.org/10.1016/j.compbiolchem.2026.109656>) |
 | 2026 | 研究 | 赵欣雨等 2026: 基于多智能体协作与检索增强的中医诊疗智能体系统研究（TCM-CMagent） | [论文](<https://xb.njucm.edu.cn/cn/article/doi/10.14148/j.issn.1672-0482.2026.1754>) · [DOI](<https://doi.org/10.14148/j.issn.1672-0482.2026.1754>) |
 | 2026 | 研究 | 灵医多智能体协作研究原型 | [代码](<https://github.com/gstaryu/LingYi>) |
 | 2026 | 工具 | skyfiredao/oh-my-tcmpowers | [代码](<https://github.com/skyfiredao/oh-my-tcmpowers>) |

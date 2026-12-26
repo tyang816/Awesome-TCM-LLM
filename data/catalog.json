@@ -1219,11 +1219,12 @@
       "links": {
         "论文": "https://arxiv.org/abs/2506.01252",
         "代码": "https://github.com/Wayyuanyuan/MTCMB",
-        "正式发表": "https://doi.org/10.1038/s41597-026-07967-w"
+        "正式发表": "https://doi.org/10.1038/s41597-026-07967-w",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43052320/"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-29"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "opentcm",
@@ -1437,11 +1438,12 @@
         "ScienceDirect": "https://www.sciencedirect.com/science/article/pii/S1043661824004754",
         "代码": "https://github.com/ZJUFanLab/TCMChat",
         "模型": "https://huggingface.co/ZJUFanLab/TCMChat-600k",
-        "数据集": "https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k"
+        "数据集": "https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39617279/"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "vitcm-llm",
@@ -1605,11 +1607,12 @@
         "论文": "https://arxiv.org/abs/2411.11027",
         "代码": "https://github.com/QLU-NLP/BianCang",
         "模型": "https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct",
-        "DOI": "https://doi.org/10.1109/jbhi.2025.3612415"
+        "DOI": "https://doi.org/10.1109/jbhi.2025.3612415",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40991600/"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-02",
+      "verified_at": "2026-12-26",
       "venue": "IEEE Journal of Biomedical and Health Informatics"
     },
     {
@@ -9586,14 +9589,15 @@
       "links": {
         "网站": "https://wakanmoview.inm.u-toyama.ac.jp/kampo/",
         "关于": "https://wakanmoview.inm.u-toyama.ac.jp/kampo/about/",
-        "DOI": "https://doi.org/10.1038/s41598-018-29516-1"
+        "DOI": "https://doi.org/10.1038/s41598-018-29516-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30046160/"
       },
       "orgs": [
         "University of Toyama",
         "Institute of Natural Medicine"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "ds-mpdb-nibn",
@@ -10891,10 +10895,11 @@
         "kg"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1016/j.neunet.2026.108812"
+        "DOI": "https://doi.org/10.1016/j.neunet.2026.108812",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41830874/"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "acukg",
@@ -10950,10 +10955,11 @@
         "multimodal"
       ],
       "links": {
-        "DOI": "https://doi.org/10.3233/shti260671"
+        "DOI": "https://doi.org/10.3233/shti260671",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42175339/"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "sdt-treat-bench",
@@ -16632,10 +16638,11 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.2196/58897",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939018/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939018/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40106227/"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "jingfang-name-nn",
@@ -36122,10 +36129,11 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.12200/j.issn.1003-0034.20251040",
-        "论文": "http://www.zggszz.com/zggszzcn/ch/reader/view_abstract.aspx?file_no=20261007"
+        "论文": "http://www.zggszz.com/zggszzcn/ch/reader/view_abstract.aspx?file_no=20261007",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42988397/"
       },
       "status": "published",
-      "verified_at": "2026-12-06"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "surv-guo2026-ai-multimodal-tcm",
@@ -46543,7 +46551,8 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3390/diagnostics12112732",
-        "Europe PMC": "https://europepmc.org/article/MED/36359575"
+        "Europe PMC": "https://europepmc.org/article/MED/36359575",
+        "同题方案": "https://doi.org/10.1097/md.0000000000028177"
       },
       "status": "published",
       "verified_at": "2026-12-26",
@@ -51087,6 +51096,245 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "doi": "10.82748/rb00000539"
+    },
+    {
+      "id": "paper-pmid-42366780",
+      "name": "Accuracy of Kampo Diagnostic Support System: Comparison With Certified Physicians of the Japan Society for Oriental Medicine",
+      "title_zh": "KAMPO365 的判断与汉方专科医生有多一致",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Tokai J Exp Clin Med",
+      "summary_zh": "两家医院共 20 人参加研究。系统与医生在虚实、寒热及方剂选择上的一致率不同，适合查阅不同任务如何分别评分。小样本结果不宜外推。",
+      "tags": [
+        "evaluation",
+        "kampo"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42366780/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms."
+    },
+    {
+      "id": "paper-pmid-38100393",
+      "name": "GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors",
+      "title_zh": "GPT-4 在韩国韩医师资格考试中的表现",
+      "type": "resource",
+      "year": 2023,
+      "venue": "PLOS Digit Health",
+      "summary_zh": "研究比较多种提示方式下的考试成绩。论文于 2025 年更正作者姓名和研究者标识，引用时应采用更正后的署名。考试表现不能代替临床评价。",
+      "tags": [
+        "llm",
+        "benchmark",
+        "exam"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38100393/",
+        "DOI": "https://doi.org/10.1371/journal.pdig.0000416",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/",
+        "更正": "https://doi.org/10.1371/journal.pdig.0001000"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1371/journal.pdig.0000416"
+    },
+    {
+      "id": "paper-pmid-35598353",
+      "name": "A prediction model of qi stagnation: A prospective observational study referring to two existing models",
+      "title_zh": "汉方气滞判断的参考标准与预测模型",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Comput Biol Med",
+      "summary_zh": "前瞻性观察纳入 1,194 人。研究者以医生判断与两种既有评分一致的样本为参照，比较随机森林与原有评分。筛选一致样本会影响结果适用范围。",
+      "tags": [
+        "kampo",
+        "classification"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35598353/",
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2022.105619"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1016/j.compbiomed.2022.105619"
+    },
+    {
+      "id": "paper-pmid-29961935",
+      "name": "Clinical Reasoning in Kampo Education for Teaching Kampo Beginners",
+      "title_zh": "如何向初学者讲授汉方临床推理",
+      "type": "resource",
+      "year": 2018,
+      "venue": "Tokai J Exp Clin Med",
+      "summary_zh": "作者在团队学习课堂中试用一种分步讲授汉方推理的方法。适合查教学流程和学习者反馈，学习信心与实际能力应分别评价。",
+      "tags": [
+        "kampo",
+        "education"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29961935/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms."
+    },
+    {
+      "id": "paper-pmid-31331566",
+      "name": "Prediction of deficiency-excess pattern in Japanese Kampo medicine: Multi-centre data collection",
+      "title_zh": "六家日本汉方门诊的虚实判断研究",
+      "type": "resource",
+      "year": 2019,
+      "venue": "Complement Ther Med",
+      "summary_zh": "研究用问卷和体征建立随机森林，比较六家门诊各自最重要的输入，再分析不同中心共有的特征。适合查阅多中心特征筛选设计。",
+      "tags": [
+        "kampo",
+        "classification"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31331566/",
+        "DOI": "https://doi.org/10.1016/j.ctim.2019.07.003"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1016/j.ctim.2019.07.003"
+    },
+    {
+      "id": "paper-pmid-35569769",
+      "name": "KAMPOmics: A framework for multidisciplinary and comprehensive research on Japanese traditional medicine",
+      "title_zh": "KAMPOmics 如何组织跨学科汉方证据",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Gene",
+      "summary_zh": "介绍如何把来源和尺度不同的汉方研究资料放在同一框架下讨论。可用于梳理资料类型和研究问题之间的对应关系。",
+      "tags": [
+        "kampo",
+        "informatics"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35569769/",
+        "DOI": "https://doi.org/10.1016/j.gene.2022.146555"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1016/j.gene.2022.146555"
+    },
+    {
+      "id": "paper-pmid-34661849",
+      "name": "Formula features and Kampo deficiency–excess categories in a cheminformatics study",
+      "title_zh": "汉方虚实分类与方剂特征的相关性分析",
+      "type": "resource",
+      "year": 2022,
+      "venue": "J Nat Med",
+      "summary_zh": "研究比较方剂特征与传统虚实分类之间的关系。论文在 2021 年在线发表，期刊卷期为 2022 年。",
+      "tags": [
+        "kampo",
+        "classification",
+        "herbal"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34661849/",
+        "DOI": "https://doi.org/10.1007/s11418-021-01577-z"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1007/s11418-021-01577-z"
+    },
+    {
+      "id": "paper-pmid-26499965",
+      "name": "Informatics framework of traditional Sino-Japanese medicine (Kampo) unveiled by factor analysis",
+      "title_zh": "用因子分析梳理汉方处方与证候关系",
+      "type": "resource",
+      "year": 2016,
+      "venue": "J Nat Med",
+      "summary_zh": "研究将方剂及相关证候描述转为可以比较的数据，借助多变量分析观察资料中的结构，适合与后来的机器学习研究对照。",
+      "tags": [
+        "kampo",
+        "herbal",
+        "informatics"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26499965/",
+        "DOI": "https://doi.org/10.1007/s11418-015-0946-0",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4662717/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1007/s11418-015-0946-0"
+    },
+    {
+      "id": "paper-pmid-43240287",
+      "name": "TCM-IntelliGraph: An end-to-end LLM-agent framework for interpretable network pharmacology",
+      "title_zh": "TCM-IntelliGraph 如何追踪大模型回答中的数据库依据",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Comput Biol Chem",
+      "summary_zh": "论文讨论如何把语言模型对问题的理解和数据库检索结果分开记录。可重点查看回答能否回溯到证据，以及系统如何评价可靠性。",
+      "tags": [
+        "llm",
+        "agent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43240287/",
+        "DOI": "https://doi.org/10.1016/j.compbiolchem.2026.109656"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1016/j.compbiolchem.2026.109656"
+    },
+    {
+      "id": "paper-pmid-39404192",
+      "name": "Pathway-based prediction of the therapeutic effects and mode of action of custom-made multiherbal medicines",
+      "title_zh": "汉方复方预测研究中的数据表示",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Mol Inform",
+      "summary_zh": "这项计算研究讨论如何表示多味药组成的复方，并比较模型输出与已有资料。阅读时需区分预测结果和临床观察。",
+      "tags": [
+        "kampo",
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39404192/",
+        "DOI": "https://doi.org/10.1002/minf.202400108"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1002/minf.202400108"
+    },
+    {
+      "id": "paper-pmid-34941072",
+      "name": "Comparison of concordance between chuna manual therapy diagnosis methods (palpation, X-ray, artificial intelligence program) in lumbar spine: An exploratory, cross-sectional, prospective observational study protocol",
+      "title_zh": "韩医推拿评估中触诊、读片与 AI 辅助读片的研究方案",
+      "type": "resource",
+      "year": 2021,
+      "venue": "Medicine (Baltimore)",
+      "summary_zh": "2021 年发表的方案，预先列出观察者、检查方式和一致性比较计划。注册号 KCT0006707。另附 2022 年同主题研究的结果论文。",
+      "tags": [
+        "evaluation",
+        "multimodal",
+        "protocol"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34941072/",
+        "DOI": "https://doi.org/10.1097/md.0000000000028177",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8701932/",
+        "同题结果": "https://doi.org/10.3390/diagnostics12112732"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "doi": "10.1097/md.0000000000028177",
+      "publication_type": "protocol"
     }
   ]
 }
