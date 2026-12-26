@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（105）
+## 舌像 · Tongue imaging（107）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -85,7 +85,9 @@
 | 2025 | 数据 | 舌像分割和分类研究资料 | [DOI](<https://doi.org/10.5281/zenodo.15240589>) |
 | 2025 | 数据 | 模拟舌象特征 · 乳腺癌六种证候分类 | [DOI](<https://doi.org/10.5281/zenodo.17066415>) |
 | 2025 | 模型 | AttenUNet 舌体分割 | [来源](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet>) |
+| 2025 | 研究 | 综述注册方案 · 心血管疾病研究中的人工智能舌诊 | [DOI](<https://doi.org/10.17605/osf.io/uwp45>) |
 | 2025 | 研究 | HPA-UNet 如何细化舌体边缘 | [DOI](<https://doi.org/10.1109/jbhi.2024.3446623>) |
+| 2025 | 研究 | 如何从舌下图像中提取静脉特征 | [DOI](<https://doi.org/10.1109/tnb.2024.3462461>) |
 | 2025 | 研究 | 用跨模态注意力对齐舌照和文字描述 | [DOI](<https://doi.org/10.3389/fphys.2025.1580985>) |
 | 2025 | 研究 | SSC-Net 同时分割舌体和识别舌象标签 | [DOI](<https://doi.org/10.1177/20552076251343696>) |
 | 2025 | 研究 | GA-TongueNet 的复杂背景舌体分割 | [DOI](<https://doi.org/10.3389/fphys.2025.1617647>) |
@@ -212,12 +214,15 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（90）
+## 针灸 · Acupuncture（93）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
+| 2026 | 数据 | 卵巢功能不全针灸综述 · 研究结局表 | [DOI](<https://doi.org/10.5281/zenodo.25530297>) |
+| 2026 | 数据 | 卒中后平衡功能针灸综述 · 筛选与分析代码 | [DOI](<https://doi.org/10.5281/zenodo.23487426>) |
 | 2026 | 数据 | 针灸文献中的穴位信息在综述中保留了多少 | [DOI](<https://doi.org/10.5281/zenodo.23833690>) |
 | 2026 | 数据 | 疼痛随机试验中的针灸方案知识图谱 | [DOI](<https://doi.org/10.5281/zenodo.24710767>) |
+| 2026 | 数据 | 针灸疼痛试验 · 大模型抽取信息的核查材料 | [DOI](<https://doi.org/10.5281/zenodo.24741451>) |
 | 2026 | 数据 | 针刺手法视频标注与教学评估表 | [DOI](<https://doi.org/10.6084/m9.figshare.31878754.v1>) · [原站](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) |
 | 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 408 条腧穴资料 | [DOI](<https://doi.org/10.5281/zenodo.24518852>) |
@@ -337,7 +342,7 @@
 | 2025 | 研究 | 针灸临床决策支持系统怎样评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241128-0007>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40670162/>) |
 | 2025 | 综述 | 评估药物–草药相互作用的人工智能工具 | [DOI](<https://doi.org/10.3390/ph18030282>) |
 | 2025 | 综述 | 肿瘤治疗中的草药–化学药相互作用 | [DOI](<https://doi.org/10.1186/s13020-025-01156-4>) |
-| 2025 | 研究 | 图注意力网络预测中药相互作用 | [DOI](<https://doi.org/10.1038/s41598-025-00725-9>) |
+| 2025 | 研究 | 图注意力网络预测中药相互作用 | [DOI](<https://doi.org/10.1038/s41598-025-00725-9>) · [代码](<https://github.com/dooliu/DGAT4TCMDDI>) |
 | 2025 | 研究 | 可解释图神经网络量化中药配伍 | [论文](<https://arxiv.org/abs/2411.11474>) · [DOI](<https://doi.org/10.1016/j.jpha.2025.101342>) |
 | 2024 | 研究 | 中药肝损伤不良反应的风险信号 | [论文](<https://zgywjj.magtechjournal.com/EN/10.19803/j.1672-8629.20230779>) |
 | 2024 | 研究 | 质谱机器学习预测中药毒性 | [DOI](<https://doi.org/10.1021/acs.analchem.4c05311>) |

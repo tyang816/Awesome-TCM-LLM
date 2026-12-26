@@ -17954,17 +17954,18 @@
         "1.1.0": "https://doi.org/10.5281/zenodo.22173180",
         "旧版页面": "https://zenodo.org/records/22173180",
         "候选来源": "https://doi.org/10.5281/zenodo.25014086",
-        "处理工具": "https://doi.org/10.5281/zenodo.25030799"
+        "处理工具": "https://doi.org/10.5281/zenodo.25030799",
+        "版本页面": "https://zenodo.org/records/25010167"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "orgs": [
         "南京中医药大学"
       ],
       "source_revision": "10.5281/zenodo.25010167",
       "access": "public-files",
       "license_note": "CC BY 4.0 covers only materials the depositors can license. Consult the third-party notices for TCMSP and external reference values.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "declared_licenses": [
         "cc-by-4.0"
       ],
@@ -17977,7 +17978,43 @@
       "previous_release": "10.5281/zenodo.22173180",
       "doi": "10.5281/zenodo.25010167",
       "concept_doi": "10.5281/zenodo.22173179",
-      "release_date": "2026-12-09"
+      "release_date": "2026-12-09",
+      "source_title": "TCM-QM: Density functional theory descriptors for traditional Chinese medicine molecules",
+      "date": "2026.12.09",
+      "authors": [
+        "Ni, Shiru",
+        "Li, Xiong",
+        "Shen, Yuanhao",
+        "Zhou, Zuojian",
+        "Hu, Chenjun",
+        "Zhang, Chi",
+        "Yang, Wenxu",
+        "Ji, Yuchen",
+        "Bian, Guoqiang",
+        "Yang, Tao"
+      ],
+      "listed_file_names": [
+        "orca_out_3196.tar.gz.sha256",
+        "orca_out_3196_manifest.csv",
+        "orca_out_3196_parts_README.txt",
+        "orca_out_3196_parts_manifest.csv",
+        "orca_out_3196.tar.gz.part001",
+        "orca_out_3196.tar.gz.part002",
+        "orca_out_3196.tar.gz.part003",
+        "orca_out_3196.tar.gz.part004",
+        "orca_out_3196.tar.gz.part005",
+        "tcm_qm_revision_data_v1.2.0.zip.part004",
+        "TCM-QM_core_v1.2.0.zip.sha256",
+        "TCM-QM_core_v1.2.0.zip",
+        "tcm_qm_revision_data_v1.2.0.zip.part001",
+        "tcm_qm_revision_data_v1.2.0_parts_manifest.csv",
+        "tcm_qm_revision_data_v1.2.0.zip.part002",
+        "tcm_qm_revision_data_v1.2.0_parts_README.txt",
+        "tcm_qm_revision_data_v1.2.0.zip.part006",
+        "tcm_qm_revision_data_v1.2.0.zip.part003",
+        "tcm_qm_revision_data_v1.2.0.zip.part007",
+        "tcm_qm_revision_data_v1.2.0.zip.part005"
+      ]
     },
     {
       "id": "ds-hwtcm-sft-v1",
@@ -19296,25 +19333,45 @@
       "year": 2024,
       "venue": "Data in Brief",
       "section": "知识图谱",
-      "summary_zh": "这份异构网络资料可从 Dryad 追溯到配套论文。数据为第 6 版，2024 年发布，论文后来发表。引用时请分别列出数据和论文的 DOI。",
+      "summary_zh": "Dryad 第 6 版列出七份关系表和一份说明。可以从药材查成分、靶点、症状或功效，也能比较药材之间、症状之间和靶点之间的联系。请按关系表选择节点和统计单位。",
       "tags": [
         "kg",
         "herbal"
       ],
       "links": {
         "论文": "https://doi.org/10.1016/j.dib.2024.110962",
-        "数据存档": "https://doi.org/10.5061/dryad.wh70rxwx9"
+        "数据存档": "https://doi.org/10.5061/dryad.wh70rxwx9",
+        "版本详情": "https://datadryad.org/api/v2/versions/316543/files"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "access": "open",
       "license_note": "Dryad and DataCite identify CC0 1.0 for this deposit. Check third-party sources separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "doi": "10.5061/dryad.wh70rxwx9",
       "version": "v6",
       "release_date": "2024-09-13",
       "declared_licenses": [
         "cc0-1.0"
+      ],
+      "authors": [
+        "Parastoo Fathi",
+        "Nasrollah Moghaddam Charkari"
+      ],
+      "date": "2024.09.13",
+      "listed_files": 8,
+      "listed_file_names": [
+        "herb_compound.csv",
+        "herb_efficiacy.csv",
+        "Herb_target.csv",
+        "herb-symptom.csv",
+        "herbherb.csv",
+        "README.md",
+        "sym-sym.csv",
+        "target_target.csv"
+      ],
+      "related_ids": [
+        "paper-pmid-39957729"
       ]
     },
     {
@@ -20276,16 +20333,38 @@
       "type": "resource",
       "year": 2025,
       "venue": "Scientific Reports",
-      "summary_zh": "用图注意力网络预测中药之间的相互作用，用来提前发现配伍风险。",
+      "summary_zh": "模型从分子结构中提取特征，预测两种中药成分之间的相互作用。论文公开了代码和三份数据表。模型的分类结果需要和真实用药观察分开解读。",
       "tags": [
         "herbal",
         "safety"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1038/s41598-025-00725-9"
+        "DOI": "https://doi.org/10.1038/s41598-025-00725-9",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12119937/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40436979/",
+        "代码": "https://github.com/dooliu/DGAT4TCMDDI",
+        "数据目录": "https://github.com/dooliu/DGAT4TCMDDI/tree/f6df1710491706dd72b6efd478e36411d1cb3dca/data"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "doi": "10.1038/s41598-025-00725-9",
+      "paper_title": "Drug-drug interaction prediction of traditional Chinese medicine based on graph attention networks",
+      "authors": [
+        "Bin Yang",
+        "Dan Song",
+        "Yadong Li",
+        "Jinglong Wang"
+      ],
+      "first_author": "Bin Yang",
+      "pmid": "40436979",
+      "date": "2025.05.28",
+      "volume": "15",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check article, repository and source data permissions separately.",
+      "related_ids": [
+        "tool-dgat4tcmddi"
+      ]
     },
     {
       "id": "tcm-ms-tox",
@@ -55148,7 +55227,7 @@
       "year": 2025,
       "venue": "BMC Complement Med Ther",
       "doi": "10.1186/s12906-025-04853-7",
-      "summary_zh": "论文使用 192 张商业图库图像和 73 张临床图像研究自动监测。评估时要分开考虑两类图像的来源和画面差异。",
+      "summary_zh": "研究使用 192 张商业图库图像和 73 张临床图像。五个公开附件分别展示五折训练表现。若要获取研究数据，需要按论文说明向通讯作者申请。",
       "tags": [
         "acupuncture",
         "multimodal",
@@ -55156,11 +55235,36 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1186/s12906-025-04853-7",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40102810/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40102810/",
+        "Europe PMC": "https://europepmc.org/article/MED/40102810",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11917098/",
+        "补充图集": "https://doi.org/10.6084/m9.figshare.c.7726054.v1",
+        "训练图 1": "https://doi.org/10.6084/m9.figshare.28621843.v1",
+        "训练图 2": "https://doi.org/10.6084/m9.figshare.28621846.v1",
+        "训练图 3": "https://doi.org/10.6084/m9.figshare.28621849.v1",
+        "训练图 4": "https://doi.org/10.6084/m9.figshare.28621852.v1",
+        "训练图 5": "https://doi.org/10.6084/m9.figshare.28621855.v1"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.",
+      "paper_title": "Developing a deep learning model for the automated monitoring of acupuncture needle insertion: enhancing safety in traditional acupuncture practices",
+      "first_author": "Shun-Ku Lin",
+      "authors": [
+        "Shun-Ku Lin",
+        "Chien-Kun Su",
+        "Melnard Rome C Mercado",
+        "Syu-Jyun Peng"
+      ],
+      "pmid": "40102810",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "date": "2025.03.18",
+      "volume": "25",
+      "issue": "1",
+      "article_number": "108",
+      "data_access": "request-from-author"
     },
     {
       "id": "paper-pmid-40030421",
@@ -62237,7 +62341,7 @@
       "doi": "10.5281/zenodo.23096666",
       "access": "restricted",
       "license_note": "CC BY-NC 4.0 listed on the restricted deposit. Do not transfer the licence of the earlier unavailable deposit.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "面向医案信息抽取的指令微调数据。10 月 2 日登记的版本限制访问，公开说明未列病例数、抽取字段或训练测试划分。",
       "tags": [
         "corpus",
@@ -62245,11 +62349,17 @@
         "extraction"
       ],
       "links": {
-        "DOI": "https://doi.org/10.5281/zenodo.23096666"
+        "DOI": "https://doi.org/10.5281/zenodo.23096666",
+        "版本页面": "https://zenodo.org/records/23096666",
+        "系列": "https://doi.org/10.5281/zenodo.23053182"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "concept_doi": "10.5281/zenodo.23053182"
+      "verified_at": "2026-12-27",
+      "concept_doi": "10.5281/zenodo.23053182",
+      "source_title": "TCM-YIAN: an instruction-tuning dataset for end-to-end structured extraction of traditional Chinese medicine medical cases",
+      "authors": [
+        "Zhao, Kaijie"
+      ]
     },
     {
       "id": "ds-who-terminology-80-variants",
@@ -67660,14 +67770,15 @@
       "venue": "Zenodo",
       "year": 2026,
       "summary_zh": "研究团队在 2025 年 7 月 18 日保存的候选表，含 6,542 个 TCMSP 编号，对应 6,527 个不同的 PubChem 编号。可追溯药材名称和候选来源，最终数据另列。数据库和单条内容分别有许可说明。",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "links": {
         "版本 DOI": "https://doi.org/10.5281/zenodo.25014086",
-        "研究数据": "https://doi.org/10.5281/zenodo.25010167"
+        "研究数据": "https://doi.org/10.5281/zenodo.25010167",
+        "版本页面": "https://zenodo.org/records/25014086"
       },
       "access": "public-files",
       "license_note": "DataCite lists ODbL 1.0. The deposit cites the legacy TCMSP notice for ODbL 1.0 on the database and DbCL 1.0 on individual contents.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "related_ids": [
         "ds-tcm-qm"
       ],
@@ -67679,7 +67790,17 @@
       "declared_licenses": [
         "odbl-1.0"
       ],
-      "listed_files": 1
+      "listed_files": 1,
+      "source_title": "TCMSP candidate source records for TCM-QM (18 July 2025 snapshot)",
+      "date": "2026.12.09",
+      "authors": [
+        "Ni, Shiru",
+        "Li, Xiong",
+        "Yang, Tao"
+      ],
+      "listed_file_names": [
+        "tcmsp_candidate_source_records_2025-07-18.zip"
+      ]
     },
     {
       "id": "tool-tcm-qm-processing",
@@ -67695,13 +67816,14 @@
       "summary_zh": "用于整理计算输出、核对表格和重现论文中的分析。Zenodo 条目版本为 1.0.0，说明提到的研究脚本为 1.1.2。条目标注 MIT，文件当前受限。",
       "links": {
         "版本记录": "https://doi.org/10.5281/zenodo.25030799",
-        "配套数据": "https://doi.org/10.5281/zenodo.25010167"
+        "配套数据": "https://doi.org/10.5281/zenodo.25010167",
+        "版本页面": "https://zenodo.org/records/25030799"
       },
       "related_ids": [
         "ds-tcm-qm"
       ],
-      "verified_at": "2026-12-26",
-      "access_checked_at": "2026-12-26",
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27",
       "access": "restricted-files",
       "license_note": "The software metadata lists MIT. File access remains restricted.",
       "doi": "10.5281/zenodo.25030799",
@@ -67710,6 +67832,11 @@
       "release_date": "2026-12-10",
       "declared_licenses": [
         "mit"
+      ],
+      "source_title": "TCM-QM data processing tools",
+      "date": "2026.12.10",
+      "authors": [
+        "Ni, Shiru"
       ]
     },
     {
@@ -72111,7 +72238,8 @@
       "links": {
         "DOI": "https://doi.org/10.6084/m9.figshare.31136233.v2",
         "版本说明": "https://figshare.com/articles/dataset/Image_dataset_of_toxic_Chinese_herbal_medicines/31136233",
-        "评测代码": "https://github.com/shaozigang/tcm-39class-yolo-lta"
+        "评测代码": "https://github.com/shaozigang/tcm-39class-yolo-lta",
+        "第 1 版": "https://doi.org/10.6084/m9.figshare.31136233.v1"
       },
       "access": "public-files",
       "access_checked_at": "2026-12-27",
@@ -72121,7 +72249,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "tool-chm39-attention"
-      ]
+      ],
+      "date": "2026.01.23"
     },
     {
       "id": "tool-chm39-attention",
@@ -72136,7 +72265,7 @@
         "Shao, Zigang"
       ],
       "source_title": "No reproducible accuracy gain from lightweight attention modules in fine-grained classification of 39 toxic Chinese herbal medicines: code and analysis artefacts",
-      "summary_zh": "从图像库筛出 39 类植物来源药材，训练、验证、测试分别用 1,981、634、636 张。存档含 12 次实验的指标和置信区间，可检验注意力模块的提升是否稳定。",
+      "summary_zh": "研究选用 39 类植物来源药材，训练、验证、测试分别用 1,981、634、636 张图。作者用不同随机种子复查后，早先一次实验中的准确率提升未能稳定重现。",
       "tags": [
         "tool",
         "multimodal",
@@ -72146,13 +72275,21 @@
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.22153695",
         "代码": "https://github.com/shaozigang/tcm-39class-yolo-lta",
-        "原始图像": "https://doi.org/10.6084/m9.figshare.31136233"
+        "原始图像": "https://doi.org/10.6084/m9.figshare.31136233",
+        "版本页面": "https://zenodo.org/records/22153695"
       },
       "license_note": "MIT on the research software. Source images are not bundled and have separate terms.",
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
         "ds-chm-figshare-31136233"
+      ],
+      "access_checked_at": "2026-12-27",
+      "date": "2026.08.29",
+      "access": "public-files",
+      "listed_files": 1,
+      "listed_file_names": [
+        "shaozigang/tcm-39class-yolo-lta-v1.0.0.zip"
       ]
     },
     {
@@ -83766,6 +83903,739 @@
       "license_note": "Bibliographic references to the published application and grant. Check the national register for current rights and claims.",
       "related_ids": [
         "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "ds-ctcmd-figshare",
+      "status": "published",
+      "summary_zh": "Figshare 登记了三个版本。第 2 版的 data.zip 约 22 MB，第 3 版约 2.41 GB。简介没有列出样本数或字段，不能只凭文件名判断两版内容一致。",
+      "verified_at": "2026-12-27",
+      "type": "dataset",
+      "name": "CTCMD · 中医药资料归档的三个版本",
+      "source_title": "CTCMD",
+      "section": "公开资料整理",
+      "authors": [
+        "Liming Gao"
+      ],
+      "year": 2022,
+      "date": "2022.08.02",
+      "venue": "Figshare",
+      "version": "3",
+      "doi": "10.6084/m9.figshare.20219069.v3",
+      "concept_doi": "10.6084/m9.figshare.20219069",
+      "tags": [
+        "archive",
+        "versioning"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "DataCite lists MIT for v3. The Figshare API returns no named license. Confirm the terms with the depositor before reuse.",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.20219069.v3",
+        "文件目录": "https://figshare.com/articles/dataset/a_Comprehensive_Dataset_of_Traditional_Chinese_Medicine/20219069",
+        "第 2 版": "https://doi.org/10.6084/m9.figshare.20219069.v2",
+        "第 1 版": "https://doi.org/10.6084/m9.figshare.20219069.v1"
+      },
+      "listed_file_names": [
+        "data.zip"
+      ],
+      "listed_files": 1
+    },
+    {
+      "id": "expert-gb-t-42465-2023",
+      "status": "published",
+      "summary_zh": "这项标准说明人类生物样本的中医信息应记录哪些元数据、数据元属性和代码，适合查字段含义和交换规则。ScienceDB 第 3 版对应标准说明，不计为患者样本库。",
+      "verified_at": "2026-12-27",
+      "name": "GB/T 42465-2023 人类生物样本中医信息基本数据集",
+      "standard_number": "GB/T 42465-2023",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.09.07",
+      "effective_date": "2023-09-07",
+      "venue": "国家标准",
+      "tags": [
+        "standard",
+        "metadata"
+      ],
+      "access": "catalog-public-fulltext-unverified",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public catalogue information only. The ScienceDB record and national standard text have separate terms.",
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2000B8A8FBE1738FB42933E5485ECFEF",
+        "ScienceDB": "https://www.scidb.cn/detail?dataSetId=8f89203acd13463ba9dbcff56ef4ed68",
+        "资料登记": "https://doi.org/10.57760/sciencedb.nbsdc.00023"
+      },
+      "registration_doi": "10.57760/sciencedb.nbsdc.00023",
+      "registration_version": "V3"
+    },
+    {
+      "id": "ds-tcm-chromatography-32011",
+      "status": "published",
+      "summary_zh": "登记说明涉及 15 批样品，记录薄层色谱的颜色、位置和强度，也记录液相色谱与质谱信号。研究目标是从多种测量中筛选区分度较高的质量特征。",
+      "verified_at": "2026-12-27",
+      "type": "dataset",
+      "name": "中药质量研究 · 色谱和质谱特征表",
+      "source_title": "Multidimensional chromatographic fingerprint fusion with machine learning: Entropy-based feature evaluation for TCM quality marker discovery",
+      "authors": [
+        "Gaimei She",
+        "Jiamu Ma"
+      ],
+      "year": 2025,
+      "date": "2025.11.24",
+      "venue": "ScienceDB",
+      "section": "中药组方 / 提取物",
+      "tags": [
+        "quality-control",
+        "machine-learning"
+      ],
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "DataCite lists CC BY-NC 4.0. Individual file access and third-party terms remain unverified.",
+      "version": "V1",
+      "doi": "10.57760/sciencedb.32011",
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.32011",
+        "登记页": "https://www.scidb.cn/detail?dataSetId=610adebf44274e64b5fd6994db5e9e20",
+        "研究论文": "https://doi.org/10.1016/j.talanta.2026.129500"
+      },
+      "related_ids": [
+        "paper-pmid-41643291"
+      ]
+    },
+    {
+      "id": "ds-tcm-quality-33227",
+      "status": "published",
+      "summary_zh": "这份登记与一篇机器学习论文相连。研究者比较不同工艺条件下的提取率和芍药苷含量。两个指标用于评价制备过程，不能用来判断患者疗效。",
+      "verified_at": "2026-12-27",
+      "type": "dataset",
+      "name": "中药复方提取工艺与质量指标研究资料",
+      "source_title": "Machine Learning-Driven Optimization of Extraction Process and Development of Quality Standards for Traditional Chinese Medicine (TCM) Formulae in Primary Liver Cancer",
+      "authors": [
+        "Leilei Gong"
+      ],
+      "year": 2025,
+      "date": "2025.12.09",
+      "venue": "ScienceDB",
+      "section": "中药组方 / 提取物",
+      "tags": [
+        "quality-control",
+        "machine-learning"
+      ],
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "DataCite lists CC0 1.0. Individual file access and third-party terms remain unverified.",
+      "version": "V1",
+      "doi": "10.57760/sciencedb.33227",
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.33227",
+        "登记页": "https://www.scidb.cn/detail?dataSetId=de396e16c2894455ae1898e0900506f5",
+        "研究论文": "https://doi.org/10.1039/d5ra09650b"
+      },
+      "related_ids": [
+        "paper-pmid-41668791"
+      ]
+    },
+    {
+      "id": "paper-pmid-41643291",
+      "status": "published",
+      "summary_zh": "不同测量中的信号可能重叠。研究者把多种色谱和质谱数据放在一起，用信息熵评估特征，考察哪些信息有助于分辨样品。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.talanta.2026.129500",
+      "type": "resource",
+      "name": "Multidimensional chromatographic fingerprint fusion with machine learning: Entropy-based feature evaluation for TCM quality marker discovery",
+      "paper_title": "Multidimensional chromatographic fingerprint fusion with machine learning: Entropy-based feature evaluation for TCM quality marker discovery",
+      "title_zh": "怎样从多种色谱信号中找出中药质量标志物",
+      "first_author": "Jiamu Ma",
+      "authors": [
+        "Jiamu Ma",
+        "Fang Lv",
+        "Letian Ying",
+        "Yongqi Yang",
+        "Yuqing Yang",
+        "Xiaodan Qi",
+        "Jianling Yao",
+        "Yu Cao",
+        "Lingzi Wu",
+        "Wanzhu Wang",
+        "Jiaqian Xing",
+        "Xinru Wu",
+        "Juan Qin",
+        "Yan Zhang",
+        "Gaimei She"
+      ],
+      "pmid": "41643291",
+      "tags": [
+        "quality-control",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.talanta.2026.129500",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41643291/",
+        "Europe PMC": "https://europepmc.org/article/MED/41643291",
+        "ScienceDB": "https://doi.org/10.57760/sciencedb.32011"
+      },
+      "year": 2026,
+      "venue": "Talanta",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "date": "2026.02.02",
+      "volume": "303",
+      "article_number": "129500",
+      "related_ids": [
+        "ds-tcm-chromatography-32011"
+      ]
+    },
+    {
+      "id": "paper-pmid-41668791",
+      "status": "published",
+      "summary_zh": "研究将正交实验与机器学习结合，分别对提取率和芍药苷含量建模。比较时应分别看两个指标的预测误差，以及验证集是否来自独立批次。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1039/d5ra09650b",
+      "type": "resource",
+      "name": "Machine learning-driven optimization of extraction process and development of quality standards for traditional Chinese medicine (TCM) formulae in primary liver cancer",
+      "paper_title": "Machine learning-driven optimization of extraction process and development of quality standards for traditional Chinese medicine (TCM) formulae in primary liver cancer",
+      "title_zh": "优化中药复方提取时如何选评价指标",
+      "first_author": "Xing Gao",
+      "authors": [
+        "Xing Gao",
+        "Leilei Gong",
+        "Xinyue Zhang",
+        "Yanxi Chen",
+        "Zhongyuan Guo",
+        "Hong Yang"
+      ],
+      "pmid": "41668791",
+      "tags": [
+        "quality-control",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1039/d5ra09650b",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41668791/",
+        "Europe PMC": "https://europepmc.org/article/MED/41668791",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12885118/",
+        "ScienceDB": "https://doi.org/10.57760/sciencedb.33227"
+      },
+      "year": 2026,
+      "venue": "RSC Adv",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2026.02.09",
+      "volume": "16",
+      "issue": "9",
+      "pages": "7992-8007",
+      "related_ids": [
+        "ds-tcm-quality-33227"
+      ]
+    },
+    {
+      "id": "paper-pmid-39957729",
+      "status": "published",
+      "summary_zh": "论文逐张解释异构网络。以药材和症状为例，1,254 个药材节点与 1,027 个症状节点之间有 16,739 条关系。不同网络的节点会重复出现，不能简单加总。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.dib.2024.110962",
+      "type": "resource",
+      "name": "Comprehensive dataset of heterogeneous network structures in traditional chinese medicine research",
+      "paper_title": "Comprehensive dataset of heterogeneous network structures in traditional chinese medicine research",
+      "title_zh": "怎样把药材、症状和靶点组织成网络",
+      "first_author": "Parastoo Fathi",
+      "authors": [
+        "Parastoo Fathi",
+        "Nasrollah Moghaddam Charkari"
+      ],
+      "pmid": "39957729",
+      "tags": [
+        "kg",
+        "herbal",
+        "database"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.dib.2024.110962",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39957729/",
+        "Europe PMC": "https://europepmc.org/article/MED/39957729",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827087/",
+        "数据存档": "https://doi.org/10.5061/dryad.wh70rxwx9"
+      },
+      "year": 2024,
+      "venue": "Data Brief",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2024.09.26",
+      "volume": "57",
+      "article_number": "110962",
+      "related_ids": [
+        "ds-herb-hetnet"
+      ]
+    },
+    {
+      "id": "paper-pmid-39288059",
+      "status": "published",
+      "summary_zh": "拍到的画面常包含舌头和周围组织。研究先定位舌下静脉，再提取特征和分类。阅读时可分别检查静脉边界是否准确、后续分类是否稳定。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1109/tnb.2024.3462461",
+      "type": "resource",
+      "name": "A Novel Framework for Tongue Feature Extraction Framework Based on Sublingual Vein Segmentation",
+      "paper_title": "A Novel Framework for Tongue Feature Extraction Framework Based on Sublingual Vein Segmentation",
+      "title_zh": "如何从舌下图像中提取静脉特征",
+      "first_author": "Xiaohua Wan",
+      "authors": [
+        "Xiaohua Wan",
+        "Yulong Hu",
+        "Dehui Qiu",
+        "Juan Zhang",
+        "Xiaotong Wang",
+        "Fa Zhang",
+        "Bin Hu"
+      ],
+      "pmid": "39288059",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/tnb.2024.3462461",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39288059/",
+        "Europe PMC": "https://europepmc.org/article/MED/39288059"
+      },
+      "year": 2025,
+      "venue": "IEEE Trans Nanobioscience",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "24",
+      "issue": "3",
+      "pages": "269-279"
+    },
+    {
+      "id": "paper-pmid-42322934",
+      "status": "published",
+      "summary_zh": "研究对 17 批共 3,670 份样本分别拍摄断面和侧面，涉及 2 个品种和 7 个产地。对比光谱和纹理特征时，先核对训练和测试是否按批次分开。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.saa.2026.128271",
+      "type": "resource",
+      "name": "Hyperspectral geographical origin identification of Bupleurum via spatial-spectral features based on adaptive weighted quaternion zernike moments",
+      "paper_title": "Hyperspectral geographical origin identification of Bupleurum via spatial-spectral features based on adaptive weighted quaternion zernike moments",
+      "title_zh": "柴胡品种和产地怎样从图像中区分",
+      "first_author": "Wa Jin",
+      "authors": [
+        "Wa Jin",
+        "Shenao Fan",
+        "Wei Xu",
+        "Lijiao Zu",
+        "Shi Qiu",
+        "Yanjun Zhang",
+        "Xinghu Fu",
+        "Ying Zhang"
+      ],
+      "pmid": "42322934",
+      "tags": [
+        "multimodal",
+        "quality-control",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.saa.2026.128271",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42322934/",
+        "Europe PMC": "https://europepmc.org/article/MED/42322934"
+      },
+      "year": 2026,
+      "venue": "Spectrochim Acta A Mol Biomol Spectrosc",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "date": "2026.06.16",
+      "volume": "363",
+      "issue": "Pt 1",
+      "article_number": "128271"
+    },
+    {
+      "id": "ds-tcm-ai-intention",
+      "status": "published",
+      "summary_zh": "调查收到 513 份完整答卷，去掉 64 份患者答卷后分析 449 名医务人员的回应。归档含问卷分析用数据、字段说明和代码。调查记录的是使用意愿，无法据此得出实际使用率。",
+      "verified_at": "2026-12-27",
+      "name": "医务人员使用中医 AI 辅助诊断的意愿",
+      "source_title": "Cultural compatibility and healthcare professionals' intention to use artificial intelligence-assisted diagnosis in traditional Chinese medicine: A cross-sectional study",
+      "authors": [
+        "Mingkun Yue"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.08.20",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "survey",
+        "ai",
+        "adoption"
+      ],
+      "section": "公开资料整理",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.22030247",
+        "文件目录": "https://zenodo.org/records/22030247",
+        "系列": "https://doi.org/10.5281/zenodo.22030246"
+      },
+      "doi": "10.5281/zenodo.22030247",
+      "concept_doi": "10.5281/zenodo.22030246",
+      "listed_file_names": [
+        "Data_dictionary.xlsx",
+        "Analysis_code.py",
+        "TCM_AI_deidentified_dataset.csv"
+      ],
+      "listed_files": 3
+    },
+    {
+      "id": "ds-herbal-radial-zones",
+      "status": "published",
+      "summary_zh": "归档含 767 张横切面图像，其中 667 张有专家标注的形成层位置。另有去背景输入图、区域掩膜、五折划分和留出集。可比较模型关注的区域与专家标记是否一致。",
+      "verified_at": "2026-12-27",
+      "name": "药材横切面图像与专家标注的形成层位置",
+      "source_title": "Herbal Medicine Cross-Section Dataset: Four Polygonaceae Species with Pharmacopoeia-Based Zone Masks",
+      "authors": [
+        "Min-Woo Kim",
+        "Yu-Jin Jeon",
+        "Yea-Jin Park",
+        "Chi-Won Choi",
+        "Su-Min Chin",
+        "Minhyeok Jang",
+        "Dae-Hyun Jung"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.11.03",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "herbal",
+        "multimodal",
+        "segmentation"
+      ],
+      "section": "中药组方 / 提取物",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23913572",
+        "文件目录": "https://zenodo.org/records/23913572",
+        "系列": "https://doi.org/10.5281/zenodo.23913571"
+      },
+      "doi": "10.5281/zenodo.23913572",
+      "concept_doi": "10.5281/zenodo.23913571",
+      "listed_file_names": [
+        "herbal_cross_section_dataset_v1.zip"
+      ],
+      "listed_files": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "ds-tcm-ai-scoping-audit",
+      "status": "published",
+      "summary_zh": "四个附件记录了怎样在 PubMed 找论文、排除不符合条件的研究、提取数值并复算结果。适合追查一条结论依赖哪些文献和筛选决定。",
+      "verified_at": "2026-12-27",
+      "name": "中医人工智能范围综述 · 检索、筛选和复算",
+      "source_title": "Supplemental Digital Content 2–5 for \"Evaluated contributions of artificial intelligence to traditional Chinese medicine: a scoping review of PubMed-indexed literature\"",
+      "authors": [
+        "Kun Yuan Hsiao",
+        "Li-Ying Chang"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.11.27",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "review",
+        "ai",
+        "code"
+      ],
+      "section": "公开资料整理",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24581766",
+        "文件目录": "https://zenodo.org/records/24581766",
+        "系列": "https://doi.org/10.5281/zenodo.24581765"
+      },
+      "doi": "10.5281/zenodo.24581766",
+      "concept_doi": "10.5281/zenodo.24581765",
+      "listed_file_names": [
+        "SDC_4_Extraction_and_appraisal.zip",
+        "SDC_3_Eligibility.zip",
+        "SDC_5_Results_data_and_code.zip",
+        "SDC_2_Search_records.zip"
+      ],
+      "listed_files": 4
+    },
+    {
+      "id": "ds-acupuncture-pain-trial-links",
+      "status": "published",
+      "summary_zh": "题录涉及试验链接和大模型提取的信息如何核查。11 月 25 日和 12 月 2 日两份归档属于同一系列，后一份文件名带 v2。公开目录未说明样本数和核查准确率。",
+      "verified_at": "2026-12-27",
+      "name": "针灸疼痛试验 · 大模型抽取信息的核查材料",
+      "source_title": "Verifying trial links and language model-extracted facts in acupuncture trials for pain",
+      "authors": [
+        "song"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.12.02",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "llm",
+        "acupuncture",
+        "verification"
+      ],
+      "section": "公开资料整理",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24741451",
+        "文件目录": "https://zenodo.org/records/24741451",
+        "系列": "https://doi.org/10.5281/zenodo.24520583",
+        "11 月版": "https://doi.org/10.5281/zenodo.24520584"
+      },
+      "doi": "10.5281/zenodo.24741451",
+      "concept_doi": "10.5281/zenodo.24520583",
+      "listed_file_names": [
+        "Acupuncture_Pain_trial_verification_analysis_v2.zip"
+      ],
+      "listed_files": 1
+    },
+    {
+      "id": "ds-herb-insomnia-trial-design",
+      "status": "published",
+      "summary_zh": "主表按 28 个字段整理 37 项可公开阅读的随机试验，另列 10 项中文研究。归档含字段表、偏倚判断、检索和统计脚本。主表和补充组要分别核对。",
+      "verified_at": "2026-12-27",
+      "name": "失眠中药试验 · 研究设计与偏倚评估资料",
+      "source_title": "Coded dataset, codebook, statistical analysis plan and scripts for: Attribution-enabling designs were not observed in 37 open-access randomized trials of herbal medicine for insomnia: a meta-epidemiological study",
+      "authors": [
+        "Yongxin Yang"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.12.16",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "review",
+        "study-design",
+        "code"
+      ],
+      "section": "公开资料整理",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.25295682",
+        "文件目录": "https://zenodo.org/records/25295682",
+        "系列": "https://doi.org/10.5281/zenodo.25295681"
+      },
+      "doi": "10.5281/zenodo.25295682",
+      "concept_doi": "10.5281/zenodo.25295681",
+      "listed_file_names": [
+        "codebook.md",
+        "s1_search_screen.py",
+        "metaepi_analysis.py",
+        "metaepi_coding_final.csv",
+        "rob2_domain_coding_ADJUDICATED.csv",
+        "metaepi_coding_cn_supp.csv",
+        "pubmed_query.txt",
+        "SUPPLEMENT_S1_SEARCH.md",
+        "included_trials_oa.csv",
+        "SUPPLEMENT_S2_PRISMA.md",
+        "SAP.md",
+        "README.md"
+      ],
+      "listed_files": 12
+    },
+    {
+      "id": "ds-acu-stroke-balance-meta",
+      "status": "published",
+      "summary_zh": "整理了 165 条筛选记录，其中 84 项随机试验纳入汇总，涉及 6,593 名受试者。资料按研究提取数据，并提供 Python 分析代码。",
+      "verified_at": "2026-12-27",
+      "name": "卒中后平衡功能针灸综述 · 筛选与分析代码",
+      "source_title": "Dataset and analysis code for: Acupuncture for balance dysfunction after stroke: a systematic review and meta-analysis",
+      "authors": [
+        "Qian Zhang",
+        "Xinting Sun"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.10.20",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "review",
+        "acupuncture",
+        "code"
+      ],
+      "section": "公开资料整理",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC0 1.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23487426",
+        "文件目录": "https://zenodo.org/records/23487426",
+        "系列": "https://doi.org/10.5281/zenodo.23487425"
+      },
+      "doi": "10.5281/zenodo.23487426",
+      "concept_doi": "10.5281/zenodo.23487425",
+      "listed_file_names": [
+        "Meta26_Minor3_deposit.zip"
+      ],
+      "listed_files": 1,
+      "version": "1.0"
+    },
+    {
+      "id": "ds-acu-poi-trial-outcomes",
+      "status": "published",
+      "summary_zh": "18 项随机试验整理成 216 行。同一项试验可以按比较组、结局和随访时间拆成多行，统计独立试验数时应先按研究编号去重。",
+      "verified_at": "2026-12-27",
+      "name": "卵巢功能不全针灸综述 · 研究结局表",
+      "source_title": "Study-level dataset for a systematic review and meta-analysis of acupuncture versus hormone replacement therapy for premature ovarian insufficiency",
+      "authors": [
+        "Gao Huawei"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.12.22",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "acupuncture",
+        "review",
+        "outcomes"
+      ],
+      "section": "公开资料整理",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.25530297",
+        "文件目录": "https://zenodo.org/records/25530297",
+        "系列": "https://doi.org/10.5281/zenodo.25530296"
+      },
+      "doi": "10.5281/zenodo.25530297",
+      "concept_doi": "10.5281/zenodo.25530296",
+      "listed_file_names": [
+        "E2.csv",
+        "All_included_studies.csv",
+        "Total_effective_rate.csv",
+        "study_level_data.xlsx",
+        "Excluded_records.csv",
+        "FSH.csv",
+        "README.md"
+      ],
+      "listed_files": 7
+    },
+    {
+      "id": "ds-masld-tcm-outcomes",
+      "status": "published",
+      "summary_zh": "题录列出按研究编码的结局资料、字段字典和分析代码。公开目录只列出一个压缩包。收录试验数量和具体字段仍需核查。",
+      "verified_at": "2026-12-27",
+      "name": "代谢相关脂肪性肝病中医试验 · 结局报告资料",
+      "source_title": "Outcome definition and reporting in TCM trials for MASLD: coded study-level dataset, data dictionary and analysis code",
+      "authors": [
+        "Zehui Chen"
+      ],
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.11.04",
+      "year_basis": "Zenodo 归档日期",
+      "venue": "Zenodo",
+      "tags": [
+        "outcomes",
+        "review",
+        "code"
+      ],
+      "section": "公开资料整理",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0. Check source study and third-party material terms separately.",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23934545",
+        "文件目录": "https://zenodo.org/records/23934545",
+        "系列": "https://doi.org/10.5281/zenodo.23934544"
+      },
+      "doi": "10.5281/zenodo.23934545",
+      "concept_doi": "10.5281/zenodo.23934544",
+      "listed_file_names": [
+        "Zenodo_upload_20261103.zip"
+      ],
+      "listed_files": 1
+    },
+    {
+      "id": "paper-osf-uwp45",
+      "status": "published",
+      "summary_zh": "计划系统整理人工智能舌诊在心血管疾病研究中的应用，核查各项研究如何评价性能和方法质量。当前记录用于对照综述计划与日后发表的结果。",
+      "verified_at": "2026-12-27",
+      "name": "综述注册方案 · 心血管疾病研究中的人工智能舌诊",
+      "type": "resource",
+      "venue": "OSF Registries",
+      "source_title": "Artificial Intelligence-Assisted Tongue Diagnosis for Cardiovascular Diseases: Evidence from a Systematic Review",
+      "year": 2025,
+      "date": "2025.06.18",
+      "authors": [
+        "Tian Jingting"
+      ],
+      "publication_status": "registration",
+      "publication_type": "protocol",
+      "tags": [
+        "ai",
+        "protocol",
+        "tongue"
+      ],
+      "doi": "10.17605/osf.io/uwp45",
+      "links": {
+        "DOI": "https://doi.org/10.17605/osf.io/uwp45",
+        "注册页": "https://osf.io/uwp45/"
+      },
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "DataCite lists CC BY 4.0 for the registration. Original studies have their own terms."
+    },
+    {
+      "id": "tool-dgat4tcmddi",
+      "status": "published",
+      "summary_zh": "论文仓库公开了三个 CSV 文件，分别演示怎样在同一份数据上训练和测试，以及怎样换一份数据测试。复核跨数据集表现时，需要先检查训练和测试是否含有相同的分子。",
+      "verified_at": "2026-12-27",
+      "name": "DGAT4TCMDDI · 中药成分相互作用预测代码和数据",
+      "type": "resource",
+      "year": 2025,
+      "year_basis": "配套论文发表年份",
+      "tags": [
+        "tool",
+        "code",
+        "graph",
+        "herbal"
+      ],
+      "venue": "GitHub",
+      "links": {
+        "代码": "https://github.com/dooliu/DGAT4TCMDDI",
+        "固定版本": "https://github.com/dooliu/DGAT4TCMDDI/tree/f6df1710491706dd72b6efd478e36411d1cb3dca",
+        "数据目录": "https://github.com/dooliu/DGAT4TCMDDI/tree/f6df1710491706dd72b6efd478e36411d1cb3dca/data"
+      },
+      "source_revision": "f6df1710491706dd72b6efd478e36411d1cb3dca",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "GitHub displays MIT for the repository. Confirm terms for the three data files and their source databases separately.",
+      "related_ids": [
+        "tcm-ddi-gat"
       ]
     }
   ]

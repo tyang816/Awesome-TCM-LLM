@@ -2166,8 +2166,8 @@ ds-tcmtoxdb:
 ds-metaacupoint:
   summary_en: MetaAcuPoint uses synthetic hand images and annotations for localisation research. Zenodo restricts the files even though the record has a licence label.
 ds-herb-hetnet:
-  name_en: Heterogeneous networks of Chinese medicines
-  summary_en: The Dryad record links heterogeneous network data to the companion paper. Cite version 6 of the 2024 data deposit independently of the later journal article.
+  name_en: Heterogeneous TCM networks · Seven relation tables
+  summary_en: Dryad version 6 lists seven tables and a README. Four tables link herbs to compounds, targets, symptoms or efficacy. Three describe relationships within herbs, symptoms or targets. Choose the unit of analysis per table.
 surv-team-ehr-standards:
   summary_en: The review included 10 studies from 16,763 records, seven on Chinese and three on Korean medicine. Its English-language scope limits conclusions about Kampo.
 surv-acupoint-dl:
@@ -2278,7 +2278,8 @@ an-ihp:
 ihp-cikm:
   summary_en: A supervised learning framework for incompatible herb pairs, a 2018 conference paper in the same line as the later IHPreten model.
 tcm-ddi-gat:
-  summary_en: Graph attention networks predict interactions among traditional Chinese medicines.
+  summary_en: The study uses molecular graphs to predict interactions between herbal constituents. It links to code and three data tables. These predictions alone cannot establish how patients respond to a combination.
+  name_en: Predicting interactions between herbal constituents with two graph attention networks
 tcm-ms-tox:
   summary_en: Machine learning uses mass spectra to predict toxicity. Check sample definitions and toxicity labels when comparing studies. First online in 2024, assigned to volume 97 in 2025.
 tcm-cv-tox:
@@ -7175,8 +7176,8 @@ paper-pmid-40708787:
   name_en: A YOLOv11-based AI system for keypoint detection of auricular acupuncture points in traditional Chinese medicine
   summary_en: Five YOLOv11 sizes from nano to extra large are compared on auricular keypoint detection. The paper gives a common task for studying model scale and localization error.
 paper-pmid-40102810:
-  name_en: 'Developing a deep learning model for the automated monitoring of acupuncture needle insertion: enhancing safety in traditional acupuncture practices'
-  summary_en: A YOLOv8 monitoring study uses 192 commercial stock images and 73 clinical images. The difference in image sources is important when interpreting validation results.
+  name_en: Monitoring acupuncture needles in images
+  summary_en: The study uses 192 stock images and 73 clinical images. Five TIFF supplements show training performance by fold. The paper directs requests for study data to the corresponding author.
 paper-pmid-40030421:
   name_en: Exploring an Innovative Deep Learning Solution for Acupuncture Point Localization on the Weak Feature Body Surface of the Human Back
   summary_en: The study uses self-attention to capture global image features for localization on the back, where visible landmarks may be sparse.
@@ -9072,7 +9073,7 @@ ds-chm-figshare-31136233:
 tool-chm39-attention:
   name_en: CHM-39 · lightweight attention benchmark
   title_en: CHM-39 · lightweight attention benchmark
-  summary_en: The study selected 39 plant classes and used 1,981 training, 634 validation and 636 test images. Metrics from twelve runs and bootstrap intervals let readers assess whether gains were reproducible.
+  summary_en: The benchmark splits 39 plant-derived classes into 1,981 training, 634 validation and 636 test images. The authors report that the apparent single-run accuracy gain did not persist across random seeds.
   orgs_en: []
 paper-herb-attention-2018:
   name_en: Chinese Herbal Recognition based on Competitive Attentional Fusion of Multi-hierarchies Pyramid Features
@@ -10152,3 +10153,60 @@ patent-cn115050481b:
 patent-cn119517319b:
   summary_en: The method standardizes symptom and herb names, represents symptoms in context and combines several relationships to rank candidate herbs. The application and grant provide separate claim texts.
   name_en: Herb ranking with symptom semantics and residual attention
+ds-ctcmd-figshare:
+  summary_en: Figshare lists three releases. The file named data.zip grows from about 22 MB in version 2 to 2.41 GB in version 3. The landing description gives no sample count or schema.
+  name_en: CTCMD · Figshare release history
+expert-gb-t-42465-2023:
+  summary_en: The standard describes metadata, data element attributes and codes for TCM information attached to human biological samples. The ScienceDB record documents a standard and supplies no verified patient cohort.
+  name_en: GB/T 42465-2023 · TCM information for human biological samples
+ds-tcm-chromatography-32011:
+  summary_en: The description covers 15 batches with colour and intensity measurements from thin-layer chromatography and mass spectrometry signals. The research question is which features best distinguish samples.
+  name_en: Quality markers · Chromatography and mass spectrometry features
+ds-tcm-quality-33227:
+  summary_en: The record links to a study of extraction yield and paeoniflorin content under different processing conditions. These outcomes concern preparation quality and cannot establish patient benefit.
+  name_en: Extraction and quality measures for a herbal formula
+paper-pmid-41643291:
+  summary_en: The study combines chromatographic and mass spectrometry measurements and uses entropy to assess how much individual features help distinguish samples.
+  name_en: Learning quality markers from chromatographic signals
+paper-pmid-41668791:
+  summary_en: The study combines an orthogonal design with machine learning for extraction yield and paeoniflorin content. Compare prediction errors separately and check whether batches are independent.
+  name_en: Predicting two quality measures for formula extraction
+paper-pmid-39957729:
+  summary_en: The paper describes several networks. One contains 1,254 herbs, 1,027 symptoms and 16,739 links. A node can appear in several networks, so summing node counts would overcount entities.
+  name_en: Connecting herbs, symptoms and targets in heterogeneous networks
+paper-pmid-39288059:
+  summary_en: The pipeline isolates sublingual veins before feature extraction and classification. Evaluate boundary quality separately from downstream classification.
+  name_en: Extracting vein features from sublingual images
+paper-pmid-42322934:
+  summary_en: The study images cross-sections and side surfaces of 3,670 samples from 17 batches, two varieties and seven origins. Check batch separation before comparing spectral and texture features.
+  name_en: Recognizing Bupleurum varieties and origins with hyperspectral imaging
+ds-tcm-ai-intention:
+  summary_en: The survey retained 449 healthcare professionals from 513 complete responses after excluding 64 patients. Data, a dictionary and code document stated intentions. Actual adoption was not measured.
+  name_en: Clinicians’ intentions to use AI-assisted TCM diagnosis
+ds-herbal-radial-zones:
+  summary_en: Of 767 cross-section images, 667 have expert cambium annotations. The release includes background-removed inputs, region masks, five folds and a holdout set for comparing model attention with expert landmarks.
+  name_en: Herbal cross-sections and cambium annotations
+ds-tcm-ai-scoping-audit:
+  summary_en: Four supplements cover PubMed searches, eligibility decisions, appraisal, extracted outcomes and Python analysis. Follow a reported number back to the studies selected for the review.
+  name_en: TCM AI scoping review · Screening and reproducibility
+ds-acupuncture-pain-trial-links:
+  summary_en: The record concerns trial links and facts extracted by language models. Two deposits share a series. The 2 December archive carries v2 in its filename. The listing gives no verified sample count or extraction accuracy.
+  name_en: Acupuncture trials for pain · Checking facts extracted by language models
+ds-herb-insomnia-trial-design:
+  summary_en: The main table codes 37 open-access randomized trials across 28 fields. Ten Chinese-language studies form a separate supplement. The archive includes a codebook, bias judgments and analysis scripts.
+  name_en: Trial design and bias assessment in herbal insomnia studies
+ds-acu-stroke-balance-meta:
+  summary_en: The release covers 165 screened records and 84 included randomized trials involving 6,593 participants. It provides study-level extractions and Python analysis code.
+  name_en: Post-stroke balance review · Screening and analysis code
+ds-acu-poi-trial-outcomes:
+  summary_en: Eighteen randomized trials yield 216 rows across comparisons, outcomes and time points. Group by study identifier before counting independent trials.
+  name_en: Acupuncture review in ovarian insufficiency · Outcome tables
+ds-masld-tcm-outcomes:
+  summary_en: The record names study-level outcomes, a dictionary and analysis code for TCM trials in metabolic dysfunction-associated steatotic liver disease. The listing shows one archive. Trial counts and field definitions remain to be checked.
+  name_en: Outcome reporting in MASLD trials of TCM
+paper-osf-uwp45:
+  summary_en: The registered systematic review plans to compare performance measures and methodological quality in AI tongue-imaging studies of cardiovascular disease. Use it to check the scope of any later publication.
+  name_en: Review protocol · AI tongue diagnosis in cardiovascular research
+tool-dgat4tcmddi:
+  summary_en: The repository lists three CSV files and examples for within-dataset and cross-dataset evaluation. Check whether compounds occur in both training and evaluation sets before interpreting transfer performance.
+  name_en: DGAT4TCMDDI · Code and three data tables
