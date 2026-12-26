@@ -15402,13 +15402,38 @@ items:
   type: resource
   year: 2025
   venue: Bulletin of the World Health Organization
-  summary_zh: 讨论国际疾病分类体系里传统医学数据仍然缺失的问题。
+  summary_zh: 文章讨论 ICD-11 第 26 章允许在常规诊断之外另记传统医学病证。各地是否记录、如何编码，会影响研究者能从常规数据中看到哪些信息。
   tags:
   - evaluation
+  - standards
   links:
     DOI: https://doi.org/10.2471/blt.25.293540
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41180267/
+    Europe PMC: https://europepmc.org/article/MED/41180267
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12578526/
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  doi: 10.2471/blt.25.293540
+  paper_title: International Statistical Classification of Diseases and data gaps in traditional medicine
+  title_zh: 国际疾病分类与传统医学数据缺口
+  first_author: Ye-Seul Lee
+  authors:
+  - Ye-Seul Lee
+  - Yangmu Huang
+  - Jon Wardle
+  - Claudia M Witt
+  - Myeong Soo Lee
+  pmid: '41180267'
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: The article lists CC BY 3.0 IGO. Check terms for separate materials and data.
+  date: 2025.10.14
+  volume: '103'
+  issue: '11'
+  pages: 744-746
+  related_ids:
+  - person-uzh-claudia-witt
 - id: shanghan-gcn
   name: 《伤寒论》异构图与图卷积表示
   type: resource
@@ -48033,15 +48058,25 @@ items:
   - 韩国韩医学研究院
   year: 2026
   year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
-  summary_zh: 用光流研究舌体运动随时间的变化，也研究舌象的昼夜变化与图像颜色条件。
+  summary_zh: 韩国韩医学研究院研究员。参与用语音和面部特征研究四象体质，也研究舌象随拍摄时段的变化、皮肤测量和腹诊量化。
   tags:
   - researcher
   - university
   links:
     研究院成果页: https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402
+    韩文成果目录: https://kiom.re.kr/organization/department/0553?d=D00071&mid=a10103020402
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  related_ids:
+  - paper-pmid-22529874
+  - paper-pmid-22899890
+  - paper-pmid-23843888
+  - paper-pmid-24422750
+  - paper-pmid-24868237
+  - paper-pmid-30402119
+  - paper-pmid-38930077
+  - paper-pmid-42513399
 - id: person-kiom-0698
   name: 장현철
   type: person
@@ -68054,6 +68089,7 @@ items:
   - paper-pmid-41182266
   - paper-pmid-38799120
   - paper-pmid-43219639
+  - blt-tm-data-gap
 - id: paper-pmid-38578291
   status: published
   summary_zh: Claudia M. Witt、Sandro Graca 和 Ye-Seul Lee 合写的短文，刊于 2024 年 4 月，页码 316 至 318。适合与次年学会小组的研究建议对读。PubMed 未列摘要。
@@ -68301,3 +68337,877 @@ items:
     gated: false
     listing: data-files
     declared_license: cc-by-nc-4.0
+- id: patent-kr101049473b1
+  status: published
+  summary_zh: 记录受试者看见视觉刺激后的脑电变化，再比较信号峰值的比例。专利描述的是分类方法，未据此核实人群中的准确率。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 用脑电反应区分四象体质
+  year: 2011
+  date: 2011.07.15
+  orgs:
+  - 한국 한의학 연구원
+  tags:
+  - patent
+  - signal
+  - east-asian-tm
+  links:
+    KR101049473B1: https://patents.google.com/patent/KR101049473B1/ko
+    KR20110057575A: https://patents.google.com/patent/KR20110057575A/ko
+  patent_family_id: '44393184'
+  application_number: KR1020090114036A
+  priority_date: '2009-11-24'
+  filing_date: '2009-11-24'
+  publication_date: '2011-07-15'
+  family_checked_at: '2026-12-27'
+  original_title: 뇌파 분석을 통한 사상체질 구분방법
+  venue: KR101049473B1
+  inventors:
+  - 황동욱
+  - 김근호
+  - 이재철
+  - 김종열
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  family_members:
+  - publication: KR20110057575A
+    application_number: KR1020090114036A
+    date: '2011-06-01'
+    source: https://patents.google.com/patent/KR20110057575A/ko
+- id: patent-kr100926771b1
+  status: published
+  summary_zh: 先按体质统计不同语音特征的分布，再用非参数统计方法区分类型。可对照后续录音质量控制专利，了解输入差异。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 用语音特征分布区分四象体质
+  year: 2009
+  date: 2009.11.16
+  orgs:
+  - 한국 한의학 연구원
+  tags:
+  - patent
+  - voice
+  - east-asian-tm
+  links:
+    KR100926771B1: https://patents.google.com/patent/KR100926771B1/ko
+  patent_family_id: '41605040'
+  application_number: KR1020090042062A
+  priority_date: '2009-05-14'
+  filing_date: '2009-05-14'
+  publication_date: '2009-11-16'
+  family_checked_at: '2026-12-27'
+  original_title: 음성 분석을 통한 사상체질 구분 방법
+  venue: KR100926771B1
+  inventors:
+  - 강재환
+  - 김종열
+  - 이혜정
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  related_ids:
+  - patent-kr101265841b1
+  - patent-cn119446189a
+- id: patent-kr100902087b1
+  status: published
+  summary_zh: 装置接收身高和体质资料，再按背部定位结果控制滚轮。可查阅同一申请的公开文本与授权公告。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 按体型定位背俞穴的按摩装置
+  year: 2009
+  date: 2009.06.09
+  orgs:
+  - 한국 한의학 연구원
+  tags:
+  - patent
+  - acupuncture
+  - east-asian-tm
+  links:
+    KR100902087B1: https://patents.google.com/patent/KR100902087B1/ko
+    KR20090027271A: https://patents.google.com/patent/KR20090027271A/ko
+  patent_family_id: '40694908'
+  application_number: KR1020070092365A
+  priority_date: '2007-09-12'
+  filing_date: '2007-09-12'
+  publication_date: '2009-06-09'
+  family_checked_at: '2026-12-27'
+  original_title: 체질별 배수혈 자극 안마 방법 및 장치
+  venue: KR100902087B1
+  inventors:
+  - 김종열
+  - 이전
+  - 이유정
+  - 유현희
+  - 이시우
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  family_members:
+  - publication: KR20090027271A
+    application_number: KR1020070092365A
+    date: '2009-03-17'
+    source: https://patents.google.com/patent/KR20090027271A/ko
+- id: patent-kr100960893b1
+  status: published
+  summary_zh: 先把人脸几何模型与各类参考模型按特征点对齐，再比较深度方向的距离总和，选出最接近的参考模型。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 对齐三维面部模型后比较四象体质
+  year: 2010
+  date: 2010.06.04
+  orgs:
+  - 한국 한의학 연구원
+  tags:
+  - patent
+  - multimodal
+  - east-asian-tm
+  links:
+    KR100960893B1: https://patents.google.com/patent/KR100960893B1/ko
+    KR20100002800A: https://patents.google.com/patent/KR20100002800A/ko
+  patent_family_id: '41812790'
+  application_number: KR1020080062834A
+  priority_date: '2008-06-30'
+  filing_date: '2008-06-30'
+  publication_date: '2010-06-04'
+  family_checked_at: '2026-12-27'
+  original_title: 사상 체질 구분을 위한 3차원 영상 비교 방법
+  venue: KR100960893B1
+  inventors:
+  - 김근호
+  - 김종열
+  - 최은지
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  family_members:
+  - publication: KR20100002800A
+    application_number: KR1020080062834A
+    date: '2010-01-07'
+    source: https://patents.google.com/patent/KR20100002800A/ko
+- id: patent-kr100902575b1
+  status: published
+  summary_zh: 文献提出用虹膜颜色、纹理与局部特征把图像分为四类。专利文本不能证明这些特征可用于临床判断。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 用虹膜图像划分四象体质的专利
+  year: 2009
+  date: 2009.06.11
+  orgs:
+  - 박성일
+  tags:
+  - patent
+  - multimodal
+  - east-asian-tm
+  links:
+    KR100902575B1: https://patents.google.com/patent/KR100902575B1/ko
+  patent_family_id: '40982702'
+  application_number: KR1020070127407A
+  priority_date: '2007-12-10'
+  filing_date: '2007-12-10'
+  publication_date: '2009-06-11'
+  family_checked_at: '2026-12-27'
+  original_title: 홍채를 촬영한 이미지를 4타입으로 분류하는 홍채 이미지 분석방법
+  venue: KR100902575B1
+  inventors:
+  - 박성일
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+- id: patent-kr101341067b1
+  status: published
+  summary_zh: 研究对象是声门振动周期内各阶段的时长，需要相应的波形记录。普通语音录音无法直接提供专利所述的测量条件。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 从声门波形提取四象体质分类特征
+  year: 2013
+  date: 2013.12.11
+  orgs:
+  - 상지대학교산학협력단
+  tags:
+  - patent
+  - voice
+  - east-asian-tm
+  links:
+    KR101341067B1: https://patents.google.com/patent/KR101341067B1/ko
+    KR20130075255A: https://patents.google.com/patent/KR20130075255A/ko
+  patent_family_id: '48989175'
+  application_number: KR1020110143560A
+  priority_date: '2011-12-27'
+  filing_date: '2011-12-27'
+  publication_date: '2013-12-11'
+  family_checked_at: '2026-12-27'
+  original_title: 성문파형을 이용한 사상체질 진단 방법
+  venue: KR101341067B1
+  inventors:
+  - 유준상
+  - 홍은혜
+  - 이상석
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  family_members:
+  - publication: KR20130075255A
+    application_number: KR1020110143560A
+    date: '2013-07-05'
+    source: https://patents.google.com/patent/KR20130075255A/ko
+- id: patent-kr101265841b1
+  status: published
+  summary_zh: 系统检查指定词句录音的声学参数，低于阈值时提示重录。用途是把好录音质量关，体质分类是后续任务。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 韩医声诊录音的质量检查与重录提示
+  year: 2013
+  date: 2013.05.20
+  orgs:
+  - 한국 한의학 연구원
+  tags:
+  - patent
+  - voice
+  - east-asian-tm
+  links:
+    KR101265841B1: https://patents.google.com/patent/KR101265841B1/ko
+    KR20130025080A: https://patents.google.com/patent/KR20130025080A/ko
+  patent_family_id: '48176863'
+  application_number: KR1020110088394A
+  priority_date: '2011-09-01'
+  filing_date: '2011-09-01'
+  publication_date: '2013-05-20'
+  family_checked_at: '2026-12-27'
+  original_title: 음성기록 피드백 시스템 및 방법
+  venue: KR101265841B1
+  inventors:
+  - 김근호
+  - 김영수
+  - 이유정
+  - 김종열
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  family_members:
+  - publication: KR20130025080A
+    application_number: KR1020110088394A
+    date: '2013-03-11'
+    source: https://patents.google.com/patent/KR20130025080A/ko
+  related_ids:
+  - patent-kr100926771b1
+- id: patent-cn119446189a
+  status: published
+  summary_zh: 申请公开文本将元音、关键词转成梅尔频谱图，再交给 Transformer 分类。引用列表中收录了韩国的四象体质语音分析专利。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 用 Transformer 分析元音和关键词的中医声诊方法
+  year: 2025
+  date: 2025.02.14
+  orgs:
+  - Guangzhou University of Traditional Chinese Medicine
+  tags:
+  - patent
+  - voice
+  - model
+  links:
+    CN119446189A: https://patents.google.com/patent/CN119446189A/zh
+  patent_family_id: '94519827'
+  application_number: CN202411625467.5A
+  priority_date: '2024-11-14'
+  filing_date: '2024-11-14'
+  publication_date: '2025-02-14'
+  family_checked_at: '2026-12-27'
+  original_title: 一种基于Transformer的中医声诊体质辨识模型及方法
+  venue: CN119446189A
+  inventors:
+  - 门韶洋
+  - 文晓冰
+  - 古小灵
+  - 陈绿洁
+  - 刘沣毅
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  related_ids:
+  - patent-kr100926771b1
+- id: paper-pmid-22529874
+  status: published
+  summary_zh: 从元音和句子中提取频带比例、强度等特征，减少变量之间的重复信息，再按年龄和性别讨论分组判别。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2012/831543
+  type: resource
+  name: Study of a vocal feature selection method and vocal properties for discriminating four constitution types
+  paper_title: Study of a vocal feature selection method and vocal properties for discriminating four constitution types
+  title_zh: 四象体质研究怎样筛选声音特征
+  first_author: Keun Ho Kim
+  authors:
+  - Keun Ho Kim
+  - Boncho Ku
+  - Namsik Kang
+  - Young-Su Kim
+  - Jun-Su Jang
+  - Jong Yeol Kim
+  pmid: '22529874'
+  tags:
+  - voice
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2012/831543
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22529874/
+    Europe PMC: https://europepmc.org/article/MED/22529874
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3313581/
+  year: 2012
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2012.03.19
+  volume: '2012'
+  article_number: '831543'
+  related_ids:
+  - person-kiom-0553
+  - paper-pmid-23843888
+  - paper-pmid-24422750
+  - paper-pmid-24062794
+- id: paper-pmid-22899890
+  status: published
+  summary_zh: 研究对 514 人的声音和面部特征建模。不同年龄、性别组的 AUC 为 0.64 至 0.89，不能只拿最高一组代表整个样本。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2012/818607
+  type: resource
+  name: A new method of diagnosing constitutional types based on vocal and facial features for personalized medicine
+  paper_title: A new method of diagnosing constitutional types based on vocal and facial features for personalized medicine
+  title_zh: 合并声音与面部特征后，分类效果有多大差异
+  first_author: Bum Ju Lee
+  authors:
+  - Bum Ju Lee
+  - Boncho Ku
+  - Kihyun Park
+  - Keun Ho Kim
+  - Jong Yeol Kim
+  pmid: '22899890'
+  tags:
+  - multimodal
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2012/818607
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22899890/
+    Europe PMC: https://europepmc.org/article/MED/22899890
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3415144/
+  year: 2012
+  venue: J Biomed Biotechnol
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2012.07.31
+  volume: '2012'
+  article_number: '818607'
+  related_ids:
+  - person-kiom-0553
+  - paper-pmid-21423637
+  - paper-pmid-24422750
+- id: paper-pmid-23843888
+  status: published
+  summary_zh: 研究纳入 298 名 50 岁及以上女性，以两名韩医师的独立评价为参照，用回归模型整合多种信息。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2013/879420
+  type: resource
+  name: 'The concept of sasang health index and constitution-based health assessment: an integrative model with computerized four diagnosis methods'
+  paper_title: 'The concept of sasang health index and constitution-based health assessment: an integrative model with computerized four diagnosis methods'
+  title_zh: 把面色、脉象、声音和问卷合成一个健康指数
+  first_author: Jaeuk U Kim
+  authors:
+  - Jaeuk U Kim
+  - Boncho Ku
+  - Young-Min Kim
+  - Jun-Hyeong Do
+  - Jun-Su Jang
+  - Eunsu Jang
+  - Young Ju Jeon
+  - Keun Ho Kim
+  - Jong Yeol Kim
+  pmid: '23843888'
+  tags:
+  - multimodal
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2013/879420
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23843888/
+    Europe PMC: https://europepmc.org/article/MED/23843888
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3694382/
+  year: 2013
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2013.06.12
+  volume: '2013'
+  article_number: '879420'
+  related_ids:
+  - person-kiom-0553
+  - paper-pmid-22529874
+  - paper-pmid-21423637
+  - paper-pmid-28664044
+  - paper-pmid-24422750
+  - paper-pmid-30154907
+- id: paper-pmid-24422750
+  status: published
+  summary_zh: 111 名 50 至 70 岁健康女性参与测量。研究比较不同身体部位的出汗与皮肤力学特征，解读时需注意年龄和性别范围。
+  verified_at: '2026-12-27'
+  doi: 10.1186/1472-6882-14-24
+  type: resource
+  name: Constitution-specific features of perspiration and skin visco-elasticity in SCM
+  paper_title: Constitution-specific features of perspiration and skin visco-elasticity in SCM
+  title_zh: 皮肤水分和黏弹性怎样用于四象体质研究
+  first_author: Young-Min Kim
+  authors:
+  - Young-Min Kim
+  - Boncho Ku
+  - Chang Jin Jung
+  - Jaeuk U Kim
+  - Young Ju Jeon
+  - Keun Ho Kim
+  - Jong Yeol Kim
+  pmid: '24422750'
+  tags:
+  - signal
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1186/1472-6882-14-24
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24422750/
+    Europe PMC: https://europepmc.org/article/MED/24422750
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3897972/
+  year: 2014
+  venue: BMC Complement Altern Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2014.01.15
+  volume: '14'
+  article_number: '24'
+  related_ids:
+  - person-kiom-0553
+  - paper-pmid-22529874
+  - paper-pmid-22899890
+  - paper-pmid-23843888
+- id: paper-pmid-24868237
+  status: published
+  summary_zh: 研究招募 454 名老年人，其中睡眠问题组 52 人，另一组 402 人。该研究适合用来讨论类别不均衡及重复采集。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2014/323645
+  type: resource
+  name: Color distribution differences in the tongue in sleep disorder
+  paper_title: Color distribution differences in the tongue in sleep disorder
+  title_zh: 老年人睡眠分组与舌色分布
+  first_author: Chang Jin Jung
+  authors:
+  - Chang Jin Jung
+  - Ji Ho Nam
+  - Young Ju Jeon
+  - Keun Ho Kim
+  pmid: '24868237'
+  tags:
+  - tongue
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2014/323645
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24868237/
+    Europe PMC: https://europepmc.org/article/MED/24868237
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4020389/
+  year: 2014
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2014.04.28
+  volume: '2014'
+  article_number: '323645'
+  related_ids:
+  - person-kiom-0553
+  - paper-pmid-30402119
+  - paper-pmid-38930077
+- id: paper-pmid-30402119
+  status: published
+  summary_zh: 单中心研究招募 89 人，最终比较寒证 20 人和热证 30 人。研究结合舌象、身体测量与血液指标，并调整年龄、性别和收缩压。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2018/2754195
+  type: resource
+  name: Association of Cold-Heat Patterns with Tongue Features, Body Composition, Anthropometric Indices, and Blood Parameters in Tae-Eum Type
+  paper_title: Association of Cold-Heat Patterns with Tongue Features, Body Composition, Anthropometric Indices, and Blood Parameters in Tae-Eum Type
+  title_zh: 太阴人寒热分组与舌象等指标的关联
+  first_author: Jihye Kim
+  authors:
+  - Jihye Kim
+  - Soo Jung Park
+  - Jiwon Yoon
+  - Bum Ju Lee
+  - Keun Ho Kim
+  pmid: '30402119'
+  tags:
+  - tongue
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2018/2754195
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30402119/
+    Europe PMC: https://europepmc.org/article/MED/30402119
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6196881/
+  year: 2018
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2018.10.08
+  volume: '2018'
+  article_number: '2754195'
+  related_ids:
+  - person-kiom-0553
+  - paper-pmid-24868237
+- id: paper-pmid-38930077
+  status: published
+  summary_zh: 15 名健康参与者按时段多次拍摄舌象。作者用 24 小时余弦曲线分析变化，提示比较舌象模型时应同时检查拍摄时间。
+  verified_at: '2026-12-27'
+  doi: 10.3390/jcm13123549
+  type: resource
+  name: Circadian Rhythms in Tongue Features
+  paper_title: Circadian Rhythms in Tongue Features
+  title_zh: 采集时间如何影响舌象特征
+  first_author: Jihye Kim
+  authors:
+  - Jihye Kim
+  - Woosu Choi
+  - Keun Ho Kim
+  - Dong-Hyun Nam
+  pmid: '38930077'
+  tags:
+  - tongue
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.3390/jcm13123549
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38930077/
+    Europe PMC: https://europepmc.org/article/MED/38930077
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11204453/
+  year: 2024
+  venue: J Clin Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2024.06.17
+  volume: '13'
+  issue: '12'
+  article_number: '3549'
+  related_ids:
+  - person-kiom-0553
+  - paper-pmid-24868237
+- id: paper-pmid-42513399
+  status: published
+  summary_zh: 纳入 63 名功能性消化不良患者和 60 名健康对照。研究按问卷分寒证组，提取压力、几何和颜色特征，使用嵌套十折交叉验证。
+  verified_at: '2026-12-27'
+  doi: 10.3390/jcm15145485
+  type: resource
+  name: Quantitative Assessment of Abdominal Physical Features Associated with Cold Pattern
+  paper_title: Quantitative Assessment of Abdominal Physical Features Associated with Cold Pattern
+  title_zh: 用压力和深度测量研究腹部特征与寒证分组
+  first_author: Keun Ho Kim
+  authors:
+  - Keun Ho Kim
+  - Jun-Su Jang
+  - Seok-Jae Ko
+  - Jae-Woo Park
+  pmid: '42513399'
+  tags:
+  - evaluation
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.3390/jcm15145485
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42513399/
+    Europe PMC: https://europepmc.org/article/MED/42513399
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13411751/
+  year: 2026
+  venue: J Clin Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2026.07.13
+  volume: '15'
+  issue: '14'
+  article_number: '5485'
+  related_ids:
+  - person-kiom-0553
+- id: paper-pmid-24062794
+  status: published
+  summary_zh: 研究按帧建模语音，用 10 人每人 50 段录音检查重复性。这个实验可用于看同一人多次录音的波动，跨人群准确率需另查。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2013/920384
+  type: resource
+  name: 'Recent progress in voice-based sasang constitutional medicine: improving stability of diagnosis'
+  paper_title: 'Recent progress in voice-based sasang constitutional medicine: improving stability of diagnosis'
+  title_zh: 同一个人录音 50 次，四象分类结果稳定吗
+  first_author: Jun-Su Jang
+  authors:
+  - Jun-Su Jang
+  - Young-Su Kim
+  - Boncho Ku
+  - Jong Yeol Kim
+  pmid: '24062794'
+  tags:
+  - voice
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2013/920384
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24062794/
+    Europe PMC: https://europepmc.org/article/MED/24062794
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3770004/
+  year: 2013
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2013.08.26
+  volume: '2013'
+  article_number: '920384'
+  related_ids:
+  - paper-pmid-22529874
+- id: paper-pmid-25780710
+  status: published
+  summary_zh: 作者梳理主观听辨与客观语音检查的区别，讨论韩医研究中声学测量的用途及仍需补充的临床证据。
+  verified_at: '2026-12-27'
+  doi: 10.3831/kpi.2014.17.027
+  type: resource
+  name: Objective and subjective voice examination in korean medicine
+  paper_title: Objective and subjective voice examination in korean medicine
+  title_zh: 韩医如何比较听诊判断与声学测量
+  first_author: Junsang Yu
+  authors:
+  - Junsang Yu
+  pmid: '25780710'
+  tags:
+  - voice
+  - east-asian-tm
+  - survey
+  links:
+    DOI: https://doi.org/10.3831/kpi.2014.17.027
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25780710/
+    Europe PMC: https://europepmc.org/article/MED/25780710
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4332016/
+  year: 2014
+  venue: J Pharmacopuncture
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC for the article. Check the publisher and separate data and code terms before reuse.
+  volume: '17'
+  issue: '3'
+  pages: 57-61
+- id: paper-pmid-21423637
+  status: published
+  summary_zh: 研究分析 911 人的二维面部图像，比较面部宽度、眼部尺寸等指标与体重指数的关系，并评估联合分类。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2011/749209
+  type: resource
+  name: Body mass index and facial cues in sasang typology for young and elderly persons
+  paper_title: Body mass index and facial cues in sasang typology for young and elderly persons
+  title_zh: 体重指数与面部比例会怎样影响四象研究
+  first_author: Duong Duc Pham
+  authors:
+  - Duong Duc Pham
+  - Jun-Hyeong Do
+  - Boncho Ku
+  - Hae Jung Lee
+  - Honggie Kim
+  - Jong Yeol Kim
+  pmid: '21423637'
+  tags:
+  - multimodal
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2011/749209
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21423637/
+    Europe PMC: https://europepmc.org/article/MED/21423637
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3057559/
+  year: 2011
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2011.02.22
+  volume: '2011'
+  article_number: '749209'
+  related_ids:
+  - paper-pmid-22899890
+  - paper-pmid-23843888
+  - paper-pmid-28664044
+  - paper-pmid-30154907
+- id: paper-pmid-28664044
+  status: published
+  summary_zh: 研究纳入 19 个地点的 1,464 名参与者，使用正面和侧面照片，检验校正拍摄距离后哪些面部特征仍有差异。
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.imr.2012.09.003
+  type: resource
+  name: Analysis of Sasang constitutional types using facial features with compensation for photographic distance
+  paper_title: Analysis of Sasang constitutional types using facial features with compensation for photographic distance
+  title_zh: 拍摄距离会影响面部特征的比较吗
+  first_author: Jun-Hyeong Do
+  authors:
+  - Jun-Hyeong Do
+  - Boncho Ku
+  - Jun-Su Jang
+  - Honggie Kim
+  - Jong Yeol Kim
+  pmid: '28664044'
+  tags:
+  - multimodal
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2012.09.003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28664044/
+    Europe PMC: https://europepmc.org/article/MED/28664044
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5481682/
+  year: 2012
+  venue: Integr Med Res
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2012.10.16
+  volume: '1'
+  issue: '1'
+  pages: 26-35
+  related_ids:
+  - paper-pmid-23843888
+  - paper-pmid-21423637
+  - paper-pmid-28332849
+  - paper-pmid-30154907
+  - paper-pmid-31601901
+- id: paper-pmid-28332849
+  status: published
+  summary_zh: 10 位专家根据 174 人的标准化照片独立判断，论文报告观察者一致率为 2.9%。这个比例衡量专家间一致性，不能当作模型准确率。
+  verified_at: '2026-12-27'
+  doi: 10.1089/acm.2016.0325
+  type: resource
+  name: Can We Determine Sasang Constitutional Body Type Merely by Facial Inspection?
+  paper_title: Can We Determine Sasang Constitutional Body Type Merely by Facial Inspection?
+  title_zh: 只看面部照片，专家判断有多一致
+  first_author: Seung Chul Rhee
+  authors:
+  - Seung Chul Rhee
+  - Hyo-Sang Bae
+  - Yung-Seop Lee
+  - Rahil Hwang
+  pmid: '28332849'
+  tags:
+  - evaluation
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1089/acm.2016.0325
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28332849/
+    Europe PMC: https://europepmc.org/article/MED/28332849
+  year: 2017
+  venue: J Altern Complement Med
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  date: 2017.02.22
+  volume: '23'
+  issue: '5'
+  pages: 370-379
+  related_ids:
+  - paper-pmid-28664044
+- id: paper-pmid-30154907
+  status: published
+  summary_zh: 研究比较 127 名日本参与者和 716 名韩国参与者的面下部、眼部等特征。两组样本量相差较大，需另行检验跨地区泛化表现。
+  verified_at: '2026-12-27'
+  doi: 10.1155/2018/6950216
+  type: resource
+  name: Analysis of Facial Features according to Sasang Types between Native Japanese and Native Korean Populations
+  paper_title: Analysis of Facial Features according to Sasang Types between Native Japanese and Native Korean Populations
+  title_zh: 韩国和日本样本中的面部特征比较
+  first_author: Lin Ang
+  authors:
+  - Lin Ang
+  - Jong Yeol Kim
+  - Jeongyun Lee
+  pmid: '30154907'
+  tags:
+  - multimodal
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1155/2018/6950216
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30154907/
+    Europe PMC: https://europepmc.org/article/MED/30154907
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6092985/
+  year: 2018
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  volume: '2018'
+  article_number: '6950216'
+  related_ids:
+  - paper-pmid-23843888
+  - paper-pmid-21423637
+  - paper-pmid-28664044
+- id: paper-pmid-31601901
+  status: published
+  summary_zh: 基于两个韩国队列的 1,926 和 5,643 份样本，研究考察 15 个面部指标随年龄的变化。可作为体质影像分析中检查年龄影响的参考。
+  verified_at: '2026-12-27'
+  doi: 10.1038/s41598-019-51121-z
+  type: resource
+  name: The age distribution of facial metrics in two large Korean populations
+  paper_title: The age distribution of facial metrics in two large Korean populations
+  title_zh: 两个韩国队列中的面部指标与年龄
+  first_author: Hae-Young Lee
+  authors:
+  - Hae-Young Lee
+  - Seongwon Cha
+  - Hyo-Jeong Ban
+  - In-Young Kim
+  - Bo-Reum Park
+  - Ig-Jae Kim
+  - Kyung-Won Hong
+  pmid: '31601901'
+  tags:
+  - multimodal
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.1038/s41598-019-51121-z
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31601901/
+    Europe PMC: https://europepmc.org/article/MED/31601901
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6786987/
+  year: 2019
+  venue: Sci Rep
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2019.10.10
+  volume: '9'
+  issue: '1'
+  article_number: '14564'
+  related_ids:
+  - paper-pmid-28664044
+- id: paper-pmid-39253696
+  status: published
+  summary_zh: 作者讨论数据少、类别分布不均和模型难以解释时如何设计实验，并介绍大语言模型的研究用途与数据共享问题。
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.imr.2024.101067
+  type: resource
+  name: A practical guide to implementing artificial intelligence in traditional East Asian medicine research
+  paper_title: A practical guide to implementing artificial intelligence in traditional East Asian medicine research
+  title_zh: 东亚传统医学研究怎样开展人工智能实验
+  first_author: Hyojin Bae
+  authors:
+  - Hyojin Bae
+  - Sa-Yoon Park
+  - Chang-Eop Kim
+  pmid: '39253696'
+  tags:
+  - evaluation
+  - east-asian-tm
+  - survey
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2024.101067
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39253696/
+    Europe PMC: https://europepmc.org/article/MED/39253696
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11381867/
+  year: 2024
+  venue: Integr Med Res
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2024.07.07
+  volume: '13'
+  issue: '3'
+  article_number: '101067'

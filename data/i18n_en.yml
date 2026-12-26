@@ -2191,7 +2191,8 @@ stc-nf:
 syndrome-criteria-apply:
   summary_en: 'A Delphi guideline for judging whether TCM syndrome diagnostic criteria are usable: 5 domains and 25 items, scored on a 5-point scale. Domains are accessibility, readability, implementability, acceptability, and overall evaluation.'
 blt-tm-data-gap:
-  summary_en: Discusses data gaps for traditional medicine in the International Statistical Classification of Diseases.
+  summary_en: The authors discuss optional dual coding under ICD-11 Chapter 26. Differences in what health systems record affect the visibility of traditional medicine in routine data.
+  name_en: ICD-11 and gaps in traditional medicine data
 shanghan-gcn:
   summary_en: Builds a heterogeneous graph of the Treatise on Febrile Diseases and learns node representations with a graph convolutional network.
 shanghan-textmine:
@@ -7904,7 +7905,7 @@ person-kiom-1290:
   - Korea Institute of Oriental Medicine
 person-kiom-0553:
   name_en: Keun Ho Kim
-  summary_en: Studies tongue motion over time with optical flow, daily variation in tongue features and image colour conditions.
+  summary_en: A Korea Institute of Oriental Medicine researcher whose work spans voice and face analysis in Sasang research, time-of-day variation in tongue images, skin measurements and quantitative abdominal examination.
   orgs_en:
   - Korea Institute of Oriental Medicine
 person-kiom-0698:
@@ -10230,3 +10231,85 @@ paper-pmid-41053877:
 ds-sm-tongue-original512:
   summary_en: The publisher describes 2,155 tongue images at 512 × 512 with expert masks and overlays. The archive also lists 20 Memory-SAM retrieval examples and has a checksum file. Verify participant permissions and split boundaries before reuse.
   name_en: SM-Tongue Original512 · Expert tongue masks
+patent-kr101049473b1:
+  summary_en: The method compares ratios of EEG peaks after visual stimuli. No population-level classification accuracy was verified from the patent.
+  name_en: EEG responses in Sasang classification
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+patent-kr100926771b1:
+  summary_en: The method compares the distributions of voice features across Sasang types using nonparametric statistics. A later recording patent addresses variability in the input.
+  name_en: Voice feature distributions for Sasang classification
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+patent-kr100902087b1:
+  summary_en: Height and constitution are entered as inputs. The device uses estimated back-shu positions to control its rollers. Both application and grant publications are indexed.
+  name_en: Locating back-shu points for a massage device
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+patent-kr100960893b1:
+  summary_en: The method aligns a facial surface to reference models at landmarks and compares summed depth differences to find the closest reference.
+  name_en: Landmark alignment for 3D Sasang face comparison
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+patent-kr100902575b1:
+  summary_en: The patent proposes four groups based on iris colour, texture and local image features. Its publication provides no clinical validation of these criteria.
+  name_en: A patent on iris images for Sasang grouping
+patent-kr101341067b1:
+  summary_en: The method uses timing within a glottal cycle. The acquisition setup matters when comparing these measurements with features from ordinary speech recordings.
+  name_en: Glottal waveform features for Sasang classification
+patent-kr101265841b1:
+  summary_en: The system checks acoustic variables on prescribed words and sentences and can request another recording. Its immediate output is a quality decision upstream of classification.
+  name_en: Recording quality feedback for Korean medicine voice assessment
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+patent-cn119446189a:
+  summary_en: The application describes converting vowel and keyword recordings to mel spectrograms for Transformer classification. Its citations include a Korean Sasang voice patent.
+  name_en: Transformer inputs for TCM voice-based constitution analysis
+paper-pmid-22529874:
+  summary_en: The study selects features from vowels and a sentence, reduces redundancy among variables and considers age and sex when specifying discriminant models.
+  name_en: Choosing voice features for Sasang analysis
+paper-pmid-22899890:
+  summary_en: Across 514 participants, models combining facial and vocal features yielded AUCs of 0.64 to 0.89 across age and sex groups. The upper bound is for a subgroup.
+  name_en: Combining voice and facial features across groups
+paper-pmid-23843888:
+  summary_en: The study combined appearance, pulse, voice and questionnaire features in a regression model for 298 women aged 50 or older. Two practitioners independently assessed health status.
+  name_en: A health index combining complexion, pulse, voice and questionnaires
+paper-pmid-24422750:
+  summary_en: Researchers compared perspiration and skin mechanics across body sites in 111 healthy women aged 50–70. The restricted population matters for interpretation.
+  name_en: Skin moisture and viscoelasticity in Sasang research
+paper-pmid-24868237:
+  summary_en: The 454 older participants were split into groups of 52 and 402 according to sleep status. The study illustrates unequal group sizes and repeat acquisition.
+  name_en: Tongue colour distributions across sleep groups
+paper-pmid-30402119:
+  summary_en: The single-centre study recruited 89 people and analysed 20 in the cold group and 30 in the heat group. It considered tongue, body and blood measurements with adjustment for age, sex and systolic pressure.
+  name_en: Tongue features and cold–heat groups in Tae-Eum participants
+paper-pmid-38930077:
+  summary_en: Fifteen healthy volunteers provided repeated tongue images. The authors fitted 24-hour cosine curves, highlighting acquisition time as a variable when comparing image models.
+  name_en: Time of day and tongue features
+paper-pmid-42513399:
+  summary_en: The study enrolled 63 patients with functional dyspepsia and 60 controls. It used questionnaire labels, pressure, shape and colour measurements and nested tenfold cross-validation.
+  name_en: Abdominal pressure and depth features in cold-pattern research
+paper-pmid-24062794:
+  summary_en: The authors modelled speech frame by frame and tested repeatability with 50 recordings per person from ten speakers. Accuracy on new populations is a separate question.
+  name_en: How stable are results across 50 recordings per speaker?
+paper-pmid-25780710:
+  summary_en: The authors discuss listening-based judgements and measured acoustic variables in Korean medicine and identify gaps in clinical evidence.
+  name_en: Comparing listening and acoustic measurement in Korean medicine
+paper-pmid-21423637:
+  summary_en: The authors analysed two-dimensional facial images of 911 participants and evaluated classification using facial proportions alongside body mass index.
+  name_en: Body mass index and facial proportions in Sasang research
+paper-pmid-28664044:
+  summary_en: Frontal and profile images from 1,464 people at 19 sites were used to investigate how adjusting for camera distance affects facial feature comparisons.
+  name_en: Accounting for camera distance in face comparisons
+paper-pmid-28332849:
+  summary_en: Ten experts assessed standardized photographs of 174 individuals. The authors report 2.9% inter-observer concordance. This measures agreement among raters, distinct from model accuracy.
+  name_en: How consistently do experts classify faces from photographs?
+paper-pmid-30154907:
+  summary_en: The authors compared lower-face and eye measurements in 127 Japanese and 716 Korean participants. Group sizes differ substantially and cross-region generalization needs separate testing.
+  name_en: Comparing facial features in Japanese and Korean samples
+paper-pmid-31601901:
+  summary_en: The study examines 15 facial measurements across age groups in two Korean cohorts of 1,926 and 5,643 samples. It provides context for checking age effects in constitution studies.
+  name_en: Age and facial measurements in two Korean cohorts
+paper-pmid-39253696:
+  summary_en: The guide discusses study design under data scarcity, class imbalance and interpretability constraints, with sections on large language models and data sharing.
+  name_en: Practical AI methods for traditional East Asian medicine research

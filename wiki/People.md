@@ -1283,7 +1283,7 @@
 - **예상준** 研究中医药文献的自动标注与证据分级。以第一作者发表方剂和单味药两套疾病关系语料，另有用深度学习判断论文研究证据等级的工作。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502)] [[研究院名录](https://kiom.re.kr/organization/department/0699?d=D00072&mid=a10604020502)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 - **구현희** 从韩文医学古籍与文献史切入，研究包括用韩文字母记录的传统医学文本。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0873?d=D00072&mid=a20103020502)]
 - **서수민** 关注基于诊断和辨证信息的多模态模拟患者，另有聊天机器人睡眠记录和个人健康数据研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1290?d=D00072&mid=a20103020502)]
-- **김근호** 用光流研究舌体运动随时间的变化，也研究舌象的昼夜变化与图像颜色条件。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402)]
+- **김근호** 韩国韩医学研究院研究员。参与用语音和面部特征研究四象体质，也研究舌象随拍摄时段的变化、皮肤测量和腹诊量化。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402)] [[韩文成果目录](https://kiom.re.kr/organization/department/0553?d=D00071&mid=a10103020402)]
 - **장현철** 从文献关系抽取到 TM-MC 2.0 药材数据库，另有对话式健康日志采集研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0698?d=D00072&mid=a20103020502)]
 - **김철** 研究韩药材信息追踪、传统处方文献证据整理及 K-herb 网络分析系统。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0409?d=D00072&mid=a20103020502)]
 - **정창진** 成果包括结合影像和自主神经指标的机器学习研究，以及桡动脉脉搏测量变异因素分析。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202)]
