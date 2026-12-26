@@ -3,7 +3,7 @@
 import unittest
 
 import build_readme
-from validate_catalog import dataset_alias_matches, validate_publications, validate_related_ids
+from validate_catalog import validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
 
 
 class TranscriptionIndexTests(unittest.TestCase):
@@ -304,8 +304,30 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("Reviews](Surveys.md) | 1", page)
         self.assertIn("Studies and tools](Papers.md) | 0", page)
 
+    def test_conversion_table_separates_auxiliary_files_and_validates_origin(self):
+        source = "team/StudyModel"
+        row = dict(base_repo=source, repo="converter/StudyModel-GGUF", revision="d" * 40,
+                   variant="GGUF", gguf_files=8, auxiliary_files=2)
+        record = dict(id="study", hf_releases=[{"repo": source}], gguf_conversions=[row])
+        errors = []
+        validate_conversions(record, errors)
+        self.assertFalse(errors)
+        table = "\n".join(build_readme.conversion_table([record]))
+        self.assertIn("6 + 2", table)
+        self.assertIn("converter/StudyModel-GGUF/tree/" + "d" * 40, table)
+        self.assertEqual(build_readme.conversion_table([{"id": "other"}]), [])
+        for change in (dict(base_repo="unverified/StudyModel"), dict(revision="main"),
+                       dict(repo=source), dict(auxiliary_files=8), dict(variant="unknown")):
+            errors = []
+            validate_conversions(dict(record, gguf_conversions=[dict(row, **change)]), errors)
+            self.assertTrue(errors)
+        errors = []
+        validate_conversions(dict(record, gguf_conversions=[row, row]), errors)
+        self.assertTrue(errors)
+
     def test_dataset_release_links_distinguish_sources_tools_and_derivatives(self):
-        labels = ["候选来源", "旧版页面", "处理工具", "配套数据", "来源", "衍生数据", "功效数据", "同作者方剂表"]
+        labels = ["候选来源", "旧版页面", "处理工具", "配套数据", "来源", "衍生数据", "功效数据", "同作者方剂表",
+                  "同族记录", "国家中医药管理局", "期刊", "权重", "相关论文", "配套资料", "DPO 说明", "PPO 说明"]
         links = {label: f"https://example.org/{i}" for i, label in enumerate(labels)}
         translated = build_readme.format_links(links, "en")
         self.assertNotIn("[[Link]", translated)

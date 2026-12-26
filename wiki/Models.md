@@ -4,7 +4,7 @@
 
 按研究任务选择模型，再核对底座、权重和使用条件。配套资源见[数据集](Datasets.md)和[评测基准](Benchmarks.md)。
 
-[怎么选](#catalog-topic-1) · [开源权重](#catalog-topic-2) · [论文或产品向（无公开权重）](#catalog-topic-3) · [通用中文医疗模型](#catalog-topic-4) · [闭源中文医疗产品](#catalog-topic-5) · [日韩汉方 / 韩医](#catalog-topic-6) · [Hugging Face 精选](#catalog-topic-7)
+[怎么选](#catalog-topic-1) · [开源权重](#catalog-topic-2) · [论文或产品向（无公开权重）](#catalog-topic-3) · [通用中文医疗模型](#catalog-topic-4) · [闭源中文医疗产品](#catalog-topic-5) · [日韩汉方 / 韩医](#catalog-topic-6) · [Hugging Face 精选](#catalog-topic-7) · [第三方 GGUF 转换 · Third-party conversions](#catalog-topic-8)
 
 <a name="catalog-topic-1"></a>
 
@@ -19,7 +19,7 @@
 | 当底座继续微调 | 同系列 Base / Instruct，以及通用中文医疗模型 |
 | 只做对照实验 | 通用中文医疗栏（华佗、孙思邈等） |
 
-中医专用 71 · 其中开源权重 22 · 通用医疗 30 · 闭源产品 4 · 日韩 1 · HF 精选 41。
+中医专用 71 · 其中开源权重 22 · 通用医疗 30 · 闭源产品 4 · 日韩 1 · HF 精选 42。
 
 <a name="catalog-topic-2"></a>
 
@@ -172,6 +172,7 @@
 - **小道 (Dao1)** — 医哲未来人工智能研究院（IMPF-AI）开源中医大模型小道（Dao1-30b-a3b）。 [[模型](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **杏核内经推理模型** [[模型](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **仲景** — 列出的两个版本都提供增量权重，需核对各自的底座。13B 页面要求先满足访问条件，较小版本链接已更新至 CMLM。 [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLM/ZhongJing-2-1_8b)] [[CMLL 13B merge](https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge)]
+- **ABL-TCM 中医实体识别实验权重** — 不同目录对应论文中的 BERT、BiLSTM 和对照实验，列出 24 个参数文件。复算表 3 至表 6 还需向作者申请测试数据。权重标注 CC BY-NC 4.0，代码另用 MIT。 [[权重](https://huggingface.co/henry1211/ABL-TCM)] [[代码](https://github.com/Zshiner/ABL-TCM)] [[论文](https://doi.org/10.1109/access.2024.3454278)]
 - **深度把脉 (DeepPulse)** — 心语心言开源中医大模型系列 DeepPulse（深度把脉）。 [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)]
 - **NYCU 中医证型重排 · Qwen3 Reranker** · `权重可见` — 拿到候选证型后，按与病例的相关程度重新排序。发布页列出 0.6B 权重。项目文档中的 4B 训练示例没有对应的公开权重链接。 [[0.6B Reranker](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD)] [[代码](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **NYCU 中医证型检索 · Qwen3 Embedding** · `权重可见` — 把病例和证型转成可比较的向量，用来找出相关证型。0.6B 版有一个权重文件，4B 版分两片。项目另附训练和检索评估说明。 [[0.6B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD)] [[4B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD)] [[代码](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
@@ -199,5 +200,38 @@
 - **ChatTCM** [[ChatTCM-7B-Pretrain](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain)]
 - **五种中药图像分类示例** · `权重可见` — 页面展示百合、党参、枸杞、槐花、金银花的样图和分类权重，未交代如何划分训练集与测试集。 [[模型](https://huggingface.co/Bazaar/cv_chinese_medicine_classification)]
 - **神农** [[ShenNong-TCM-LLM](https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM)]
+
+<a name="catalog-topic-8"></a>
+
+## 第三方 GGUF 转换 · Third-party conversions
+
+<a name="gguf-conversions"></a>
+
+按转换者的模型卡核对来源。点原模型查使用条件，点版本查看文件。转换版没有单独计为新模型。MedChatZH 项目限定非商业研究，转换者的标签不能替代原项目说明。
+
+The source column follows each converter’s model card. Check upstream terms before use. MedChatZH specifies non-commercial research. File lists were checked without running models.
+
+文件数按模型文件与辅助文件分列。辅助文件包括视觉投影和量化用的统计矩阵。同页文件可能是不同精度的可选版本。
+
+Counts show model files + auxiliary files (vision projectors or importance matrices). A directory can contain several alternative precisions.
+
+| 原模型 · Source | 转换者与类型 · Converter | 版本 · Revision | 文件 · Files |
+| --- | --- | --- | ---: |
+| [MedChatZH](https://huggingface.co/tyang816/MedChatZH) | mradermacher · GGUF | [bb7b8708](https://huggingface.co/mradermacher/MedChatZH-GGUF/tree/bb7b87081c935615cdae5dc896058bfa5f818c96) | 12 |
+| [Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base) | mradermacher · GGUF | [554ef29e](https://huggingface.co/mradermacher/Lingdan-13B-Base-GGUF/tree/554ef29e665742ad61737a9392ab4643b9843c9a) | 12 |
+| [Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR) | mradermacher · GGUF | [f29d330e](https://huggingface.co/mradermacher/Lingdan-13B-PR-GGUF/tree/f29d330eca0acb7d2b6036405e3b68a1e0f2ce11) | 11 |
+| [Lingdan-14B-Base](https://huggingface.co/TCMLLM/Lingdan-14B-Base) | mradermacher · GGUF | [3cad3c2b](https://huggingface.co/mradermacher/Lingdan-14B-Base-GGUF/tree/3cad3c2b02681fec6a7694e33606090b7b844c42) | 11 |
+| [Lingdan-14B-SFT](https://huggingface.co/TCMLLM/Lingdan-14B-SFT) | mradermacher · GGUF | [28c4f163](https://huggingface.co/mradermacher/Lingdan-14B-SFT-GGUF/tree/28c4f163476d864bf4d1a2e8b042f23c11a12402) | 11 |
+| [Lingdan-4B-Base](https://huggingface.co/TCMLLM/Lingdan-4B-Base) | mradermacher · GGUF | [88c6d472](https://huggingface.co/mradermacher/Lingdan-4B-Base-GGUF/tree/88c6d472176e6389d8d8fe5cb5f37bbf9c9dda45) | 12 |
+| [Lingdan-4B-R1](https://huggingface.co/TCMLLM/Lingdan-4B-R1) | mradermacher · GGUF | [ae5a10cc](https://huggingface.co/mradermacher/Lingdan-4B-R1-GGUF/tree/ae5a10ccf911b443372e0d09b62ff81c42bc8759) | 12 |
+| [Lingdan-8B-Base](https://huggingface.co/TCMLLM/Lingdan-8B-Base) | mradermacher · GGUF | [ac344587](https://huggingface.co/mradermacher/Lingdan-8B-Base-GGUF/tree/ac344587760d734e5ba5e109a212b44f5438ce1a) | 12 |
+| [Lingdan-8B-R1](https://huggingface.co/TCMLLM/Lingdan-8B-R1) | mradermacher · GGUF | [15d4daed](https://huggingface.co/mradermacher/Lingdan-8B-R1-GGUF/tree/15d4daed482ce1bec4039fcf1b0c4c323e2022bf) | 12 |
+| [ShizhenGPT-32B-LLM](https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-LLM) | vipstars · Q8_0 | [ec3cb1aa](https://huggingface.co/vipstars/ShizhenGPT-32B-LLM-Q8_0-GGUF/tree/ec3cb1aa25fac9dd47fb8a856bf9d24eaf3255a0) | 1 |
+| [ShizhenGPT-32B-VL](https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-VL) | mradermacher · GGUF | [177a83ed](https://huggingface.co/mradermacher/ShizhenGPT-32B-VL-GGUF/tree/177a83ed28b426041822d33e65706feeae7cb749) | 11 + 2 |
+| [ShizhenGPT-32B-VL](https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-VL) | mradermacher · iMatrix | [9340fca7](https://huggingface.co/mradermacher/ShizhenGPT-32B-VL-i1-GGUF/tree/9340fca74de5de0ad3aa8b7599913a2a547cba45) | 23 + 1 |
+| [ShizhenGPT-7B-LLM](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-LLM) | mradermacher · GGUF | [57738a23](https://huggingface.co/mradermacher/ShizhenGPT-7B-LLM-GGUF/tree/57738a23e5ef7ca769693747861e71637553fcb7) | 12 |
+| [ShizhenGPT-7B-LLM](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-LLM) | mradermacher · iMatrix | [d952e5c6](https://huggingface.co/mradermacher/ShizhenGPT-7B-LLM-i1-GGUF/tree/d952e5c6c197dd3e74b408c36de073fad8589a4f) | 24 + 1 |
+| [ShizhenGPT-7B-VL](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-VL) | mradermacher · GGUF | [d595e670](https://huggingface.co/mradermacher/ShizhenGPT-7B-VL-GGUF/tree/d595e670f45b67fca55c9da96ae5eb220def2e4b) | 12 + 2 |
+| [ShizhenGPT-7B-VL](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-VL) | mradermacher · iMatrix | [adf299aa](https://huggingface.co/mradermacher/ShizhenGPT-7B-VL-i1-GGUF/tree/adf299aa1b5191c3acd1de81dcfff86fce127d65) | 24 + 1 |
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

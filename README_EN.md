@@ -2,13 +2,13 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,783 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,789 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 814](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 60](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Research** | [Papers and tools 819](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 61](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 361](wiki/Datasets_EN.md) · [Versions and access 317](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 147](wiki/Models.md) · [TCM checkpoints 52](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Models** | [Models and products 148](wiki/Models.md) · [TCM checkpoints 53](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 598](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
@@ -194,7 +194,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>2023 · 20</summary>
 
 - [*arXiv*] **Qilin-Med** Multi-stage Chinese medical LLM (CPT+SFT+DPO on Baichuan-7B) releasing the ~3GB ChiMed corpus, optionally with RAG. [Peking University, Hong Kong University of Science and Technology (Guangzhou) et al.] [[Paper](https://arxiv.org/abs/2310.09089)] [[Code](https://github.com/williamliujl/Qilin-Med)] [[Dataset](https://huggingface.co/datasets/williamliu/ChiMed)]
-- [*arXiv*] **BenCao (formerly HuaTuo)** BenCao, first called HuaTuo, is an instruction-tuned medical model from HIT SCIR, trained with Chinese medical knowledge. The 2023 paper is HuaTuo. [Harbin Institute of Technology] [[Paper](https://arxiv.org/abs/2304.06975)] [[Link](https://arxiv.org/abs/2309.04175)] [[Link](https://doi.org/10.1145/3686807)] [[Code](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese)]
+- [*arXiv*] **BenCao (formerly HuaTuo)** BenCao, first called HuaTuo, is an instruction-tuned medical model from HIT SCIR, trained with Chinese medical knowledge. The 2023 paper is HuaTuo. [Harbin Institute of Technology] [[Paper](https://arxiv.org/abs/2304.06975)] [[Related paper](https://arxiv.org/abs/2309.04175)] [[Journal](https://doi.org/10.1145/3686807)] [[Code](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese)]
 - **BianQue-2** Second BianQue open consultation model with stronger multi-turn questioning; a common CMB baseline. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Code](https://github.com/scutcyr/BianQue)] [[Model](https://huggingface.co/scutcyr/BianQue-2)]
 - [*arXiv*] **BianQue** General Chinese health dialogue model trained on instructions and multi-turn consultations to ask follow-up questions. Version 1.0 provides weights and sample conversations. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Code](https://github.com/scutcyr/BianQue)] [[Paper](https://arxiv.org/abs/2310.15896)] [[1.0](https://huggingface.co/scutcyr/BianQue-1.0)]
 - **孙思邈 (Sunsimiao)** Sunsimiao Chinese medical LLM; Sunsimiao-7B fine-tuned from Qwen2-7B on curated medical data, reaching 30B-level SOTA on CMB-Exam. [[Code](https://github.com/X-D-Lab/Sunsimiao)]
@@ -237,7 +237,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (41)</summary>
+<summary>Other Hugging Face sizes and GGUF (42)</summary>
 
 - **ZhiWei-TCM 0.8B** — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **ZhiWei-TCM 27B** — ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -253,12 +253,13 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **Dao1 (小道)** — Open Traditional Chinese Medicine large model Dao1-30b-a3b (Chinese name 小道, English name Tao) from the Institute of Medical Philosophy & Future AI (IMPF-AI). [[Model](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **Xinghe** — Xinghe Neijing reasoning model weights. [[Model](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **ZhongJing** — Both listings contain adapter weights. Check each base model separately. The 13B repository requires access steps. The smaller variant has moved to CMLM. [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLM/ZhongJing-2-1_8b)] [[CMLL 13B merge](https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge)]
+- **ABL-TCM experiment checkpoints** — The 24 files span BERT, BiLSTM and comparison runs. Recomputing tables 3–6 requires test data from the authors. Weights use CC BY-NC 4.0 and code uses MIT. [[Weights](https://huggingface.co/henry1211/ABL-TCM)] [[Code](https://github.com/Zshiner/ABL-TCM)] [[Paper](https://doi.org/10.1109/access.2024.3454278)]
 - **DeepPulse (深度把脉)** — Open-source Traditional Chinese Medicine large-model series from 心语心言 (PneumaAI). The official Hugging Face model pages and README files for PneumaAI/DeepPulse-80B-Instruct-V0. [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)]
 - **NYCU Qwen3 Reranker for TCM-SD** · `public weights` — Reranks candidate syndromes for a case. The publisher lists 0.6B weights. The project shows a 4B training example, but we found no matching 4B release in that account. [[0.6B Reranker](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD)] [[Code](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **NYCU Qwen3 Embedding for TCM-SD** · `public weights` — Embeds cases and syndrome descriptions for first-stage retrieval. The 0.6B release lists one weight file and the 4B release lists two shards. [[0.6B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD)] [[4B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD)] [[Code](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **Releer/Traditional_Chinese_Medicine_Agent** — The repository lists retrieval and application code for a Chinese medicine agent. No standalone model weights were identified in the file listing. [[Model](https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent)]
 - **ZhongJing 3 1.5B V2 (CMLL)** · `public weights` — V2 is based on Qwen2.5-1.5B-Instruct. The original gated release and V2 each list two distinct weight shards. The DOI identifies the earlier release. [[1.5B V2](https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2)] [[Earlier release DOI](https://doi.org/10.57967/hf/4751)] [[1.5B original](https://huggingface.co/CMLL/ZhongJing-3-1_5b)]
-- **Medicinal plant image classification · 300-class ResNet** · `public weights` — The two 300-class image classifiers have identical weight identifiers. One provides preprocessing settings and the other model code. [[TCMP CLS](https://huggingface.co/winycg/TCMP_CLS_MODEL)] [[TCM ResNet50d](https://huggingface.co/winycg/TCM-resnet50d)] [[Recognition demo](https://huggingface.co/spaces/winycg/TCMPRecognition)] [[Documentation](https://github.com/winycg/TCMP-300)] [[Link](https://doi.org/10.6084/m9.figshare.29432726.v2)]
+- **Medicinal plant image classification · 300-class ResNet** · `public weights` — The two 300-class image classifiers have identical weight identifiers. One provides preprocessing settings and the other model code. [[TCMP CLS](https://huggingface.co/winycg/TCMP_CLS_MODEL)] [[TCM ResNet50d](https://huggingface.co/winycg/TCM-resnet50d)] [[Recognition demo](https://huggingface.co/spaces/winycg/TCMPRecognition)] [[Documentation](https://github.com/winycg/TCMP-300)] [[Companion resources](https://doi.org/10.6084/m9.figshare.29432726.v2)]
 - **TCMquestion fine-tuning · Q8_0 GGUF** · `public weights` — The uploader reports adapting a DeepSeek 8B model with TCM instruction data. One Q8_0 file is listed. [[GGUF](https://huggingface.co/Jingfenglin/TCMquestion)]
 - **AttenUNet tongue segmentation** · `public weights` — Segments the tongue region in photographs. Both releases list the architecture and weights. The YC split example names file 29, while its repository lists only file 25. [[AttenUNet](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet)] [[YC split](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split)]
 - **DeepSeek-R1-Distill-Qwen-7B with ShenNong instruction data** — The main release names ShenNong data. Each of two releases lists an adapter and four PyTorch shards. Only one shard matches. A third party provides twelve GGUF files. [[Model](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM)] [[Training data](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)] [[7B -50](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50)] [[GGUF](https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF)]
@@ -270,7 +271,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **BianCang** — Compare base and instruction releases for Qwen2 7B, Qwen2.5 7B and Qwen2.5 14B. Training state files do not count as model shards. [[Qwen2.5-7B-Instruct](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct)] [[Qwen2.5-14B-Instruct](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B-Instruct)] [[Qwen2-7B](https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B)] [[Qwen2-7B-Instruct](https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B-Instruct)] [[Qwen2.5-7B](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B)] [[Qwen2.5-14B](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B)]
 - **TCMConverse-14B-SFT** — Qwen2.5-14B-Instruct fine-tuned for TCM conversations, with 8 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly. [[Model](https://huggingface.co/cduoduo/TCMConverse-14B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-7B-SFT** — Qwen2.5-7B-Instruct fine-tuned for TCM conversations, with 4 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly. [[Model](https://huggingface.co/cduoduo/TCMConverse-7B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
-- **TCMConverse-4B-SFT** — Qwen1.5-4B-Chat fine-tuned on TCM_19W. The SFT release lists two shards. Only part of the training data is linked. [[Model](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)] [[DPO](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment)] [[PPO](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment)]
+- **TCMConverse-4B-SFT** — Qwen1.5-4B-Chat fine-tuned on TCM_19W. The SFT release lists two shards. Only part of the training data is linked. [[Model](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)] [[DPO notes](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment)] [[PPO notes](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment)]
 - **ViT-384 for tongue features** · `public weights` — Three distinct checkpoints classify tongue cracks, red dots and tooth marks. The two segmented-image variants use ViT Base patch 16 and Large patch 32. [[ViT-384](https://huggingface.co/e1010101/vit-384-tongue-image)] [[ViT Base 16 · augmented](https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented)] [[ViT Large 32](https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented)] [[Related images](https://huggingface.co/datasets/e1010101/tongue-images-384)]
 - **ZhongJing 2 releases by CMLL** · `public weights` — The 1.8B releases include merged, 4-bit and GGUF options. Two 0.5B LoRA releases require Qwen1.5-0.5B-Chat and have different top-level adapter files. [[1.8B merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)] [[1.8B 4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit)] [[0.5B LoRA](https://huggingface.co/CMLL/ZhongJing-2-0_5b1)] [[1.8B GGUF](https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF)] [[0.5B LoRA 2](https://huggingface.co/CMLL/ZhongJing-2-0_5b2)]
 - **medchatzh** — Baichuan-7B weights adapted for Chinese medicine consultations. The project notice limits use to non-commercial research. [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[Code](https://github.com/tyang816/MedChatZH)] [[Related paper](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
@@ -283,6 +284,8 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 </details>
 
+[Third-party GGUF conversions by source model](wiki/Models.md#gguf-conversions)
+
 
 </details>
 
@@ -291,17 +294,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 814 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 819 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (98)
-- **RAG / knowledge graphs** (97)
+- **RAG / knowledge graphs** (98)
 - **Prescription** (65)
 - **Extraction / PLM** (13)
 - **Evaluation** (101)
 - **Platforms / tools** (13)
-- **Other methods** (128)
-- **Before LLMs** (271)
+- **Other methods** (129)
+- **Before LLMs** (274)
 
 
 </details>
@@ -440,10 +443,10 @@ The full list of 134 items (including selected News entries cross-listed here) i
 [Browse 158 patent records and family links](wiki/Patents.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** Patent by Peking University and Beijing Boya Quanjian Intelligent Computing Technology Co., Ltd. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
-- [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Link](https://patents.google.com/patent/CN123277786A/en)]
-- [*CN123277661A*] **一种基于多模态大模型的中医问诊辨证辅助决策系统及方法** CN123277661A (Hunan Traditional Chinese Medical College, published 11 Dec 2026): multimodal large-model TCM consultation and syndrome-differentiation decision-support system. Family 102346346 [[Publication](https://patents.google.com/patent/CN123277661A/zh)] [[Link](https://patents.google.com/patent/CN123277661A/en)]
-- [*CN123277580A*] **一种基于固本调和策略的中医处方生成方法及系统** CN123277580A (Nanjing University of Chinese Medicine, published 11 Dec 2026): TCM prescription generation method and system based on a stability-oriented denoising strategy. Family 102367310 [[Publication](https://patents.google.com/patent/CN123277580A/zh)] [[Link](https://patents.google.com/patent/CN123277580A/en)]
-- [*CN123244413A*] **基于舌象图像的数据处理方法及装置、存储介质** Sanliwu Wisdom (Beijing) Medical Technology application (published 8 Dec 2026): tongue-surface and sublingual-vein image fusion for syndrome diagnosis, improving blood-stasis patte… [Sanliwu Wisdom Beijing Medical Technology Co ltd] Family 102238108 [[Publication](https://patents.google.com/patent/CN123244413A/zh)] [[Link](https://patents.google.com/patent/CN123244413A/en)]
+- [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]
+- [*CN123277661A*] **一种基于多模态大模型的中医问诊辨证辅助决策系统及方法** CN123277661A (Hunan Traditional Chinese Medical College, published 11 Dec 2026): multimodal large-model TCM consultation and syndrome-differentiation decision-support system. Family 102346346 [[Publication](https://patents.google.com/patent/CN123277661A/zh)] [[Patent family](https://patents.google.com/patent/CN123277661A/en)]
+- [*CN123277580A*] **一种基于固本调和策略的中医处方生成方法及系统** CN123277580A (Nanjing University of Chinese Medicine, published 11 Dec 2026): TCM prescription generation method and system based on a stability-oriented denoising strategy. Family 102367310 [[Publication](https://patents.google.com/patent/CN123277580A/zh)] [[Patent family](https://patents.google.com/patent/CN123277580A/en)]
+- [*CN123244413A*] **基于舌象图像的数据处理方法及装置、存储介质** Sanliwu Wisdom (Beijing) Medical Technology application (published 8 Dec 2026): tongue-surface and sublingual-vein image fusion for syndrome diagnosis, improving blood-stasis patte… [Sanliwu Wisdom Beijing Medical Technology Co ltd] Family 102238108 [[Publication](https://patents.google.com/patent/CN123244413A/zh)] [[Patent family](https://patents.google.com/patent/CN123244413A/en)]
 
 
 </details>
@@ -457,9 +460,9 @@ Full list of 161 items is on [Wiki · News](wiki/News.md); latest 5 below.
 
 - [2026.12.21] Xinhua reported on Dec 21, 2026 that traditional medicine experts from Lancang-Mekong countries convened in Phnom Penh to advance regional collaboration and exchange of traditional… [[Link](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
 - [2026.12.20] Xinhua reported on Dec 20, 2026 that over 30 years since 1996, 17 Chinese medical teams have supported acupuncture services at Katutura Hospital in Namibia. [[Link](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]
-- [2026.12.18] NATCM mid-term progress meeting on the smart TCM hospital pilot projects held in Nanjing (18 Dec 2026), attended by 127 pilot institutions. [[Link](http://www.natcm.gov.cn/guicaisi/gongzuodongtai/2026-12-18/39406.html)]
+- [2026.12.18] NATCM mid-term progress meeting on the smart TCM hospital pilot projects held in Nanjing (18 Dec 2026), attended by 127 pilot institutions. [[NATCM](http://www.natcm.gov.cn/guicaisi/gongzuodongtai/2026-12-18/39406.html)]
 - [2026.12.16] Hong Kong Baptist University and Lanzhou University launched ACE-iMed (2026-12-16), an AI-empowered clinical evidence platform for integrated Chinese-Western medicine covering 8 co… [[Press](https://www.hkbu.edu.hk/zh_cn/whats-new/press-release/2026/1216-hkbu-launches-evidence-platform-for-integrated-chinese-western-medicine-to-break-down-language-barriers-support-clinical-practice-and-research-and-advance-the-internationalisation-of-chinese-medicine.html)] [[Platform](https://www.aceimed.org/)]
-- [2026.12.15] On Dec 15, 2026, NATCM disclosed in its reply to NPC Proposal No. 0129 that 42,000 TCM clinics (Zhongyiguan) have been established across township health centers and community heal… [[Link](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39353.html)]
+- [2026.12.15] On Dec 15, 2026, NATCM disclosed in its reply to NPC Proposal No. 0129 that 42,000 TCM clinics (Zhongyiguan) have been established across township health centers and community heal… [[NATCM](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39353.html)]
 
 
 </details>

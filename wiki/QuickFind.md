@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（52）
+## 中医模型与权重（53）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | 2026 | Fu-TCM-27B | [模型](<https://huggingface.co/fudanxai/Fu-TCM-27B>) · [数据](<https://huggingface.co/datasets/fudanxai/Fu_TCM>) · [论文](<https://arxiv.org/abs/2610.38333>) |
 | 2026 | Fu-TCM-9B | [模型](<https://huggingface.co/fudanxai/Fu-TCM-9B>) · [数据](<https://huggingface.co/datasets/fudanxai/Fu_TCM>) |
+| 2026 | ABL-TCM 中医实体识别实验权重 | [ABL-TCM](<https://huggingface.co/henry1211/ABL-TCM>) · [代码](<https://github.com/Zshiner/ABL-TCM>) · [论文](<https://doi.org/10.1109/access.2024.3454278>) |
 | 2026 | Qwen3-8B 中医体质与基础理论 LoRA | [模型](<https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora>) |
 | 2026 | Qwen3-8B 中药学问答 LoRA · 含独立与增量权重 | [LoRA](<https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora>) · [GGUF](<https://huggingface.co/chenhaodev/tcm-qwen3-8b-gguf>) |
 | 2026 | SHENNONG 神农 · 传统医药文本模型 | [1.5B](<https://huggingface.co/cptlight/shennong-1.5b-sft>) · [0.5B](<https://huggingface.co/cptlight/shennong-0.5b-sft>) · [代码](<https://github.com/cptlight/shennong>) |
@@ -69,7 +70,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（60）
+## 附代码的研究（61）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -123,6 +124,7 @@
 | 2024 | Chinese-LLaVA-Med | [代码](<https://github.com/BUAADreamer/Chinese-LLaVA-Med>) |
 | 2024 | 灵丹 JAMIA：面向临床推理的中医知识编码 | [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
 | 2024 | ViHerbQA 越南传统草药问答模型 | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
+| 2024 | ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine | [代码](<https://github.com/Zshiner/ABL-TCM>) · [论文](<https://doi.org/10.1109/access.2024.3454278>) |
 | 2024 | TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine | [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
 | 2024 | PresRecRF | [代码](<https://github.com/2020MEAI/PresRecRF>) · [论文](<https://doi.org/10.1016/j.phymed.2024.156116>) |
 | 2024 | PresRecST | [代码](<https://github.com/2020MEAI/PresRecST>) · [论文](<https://doi.org/10.1093/jamia/ocae066>) |

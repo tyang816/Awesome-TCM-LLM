@@ -1599,7 +1599,7 @@ acugpt-agent:
 llm-sdat:
   summary_en: A knowledge-informed LLM framework for TCM syndrome differentiation.
 acukg:
-  summary_en: A knowledge graph of medical acupuncture built with entity recognition, relation extraction, and ontology mapping.
+  summary_en: AcuKG organises 1,839 entities and 11,527 relations. The authors map them to 1,836 standard concepts across three ontologies. Entity and concept counts differ.
 kampobench:
   summary_en: 'Physician-reviewed Kampo consultation benchmark: 74 scenarios and 310 dialogue-level criteria, scoring application rather than exam recall.'
 tkm-cpx-agent:
@@ -8441,3 +8441,16 @@ ds-tcm-qm-source-snapshot:
   summary_en: The 18 July 2025 snapshot links 6,542 TCMSP identifiers to 6,527 distinct PubChem IDs. Check ODbL 1.0 for the database and DbCL 1.0 for its contents.
 tool-tcm-qm-processing:
   summary_en: Tools for validating tables and reproducing analyses. Record v1.0.0 describes scripts from v1.1.2. The metadata lists MIT, but files are restricted.
+paper-abl-tcm-ner:
+  summary_en: This study checks entity labels against domain knowledge. Code and weights are separate. Request the data from the authors and review their correction notes in section 9.
+hf-abl-tcm:
+  title_en: ABL-TCM experiment checkpoints
+  summary_en: The 24 files span BERT, BiLSTM and comparison runs. Recomputing tables 3–6 requires test data from the authors. Weights use CC BY-NC 4.0 and code uses MIT.
+paper-tm-mc-2015:
+  summary_en: The original team manually reviewed chromatographic papers to connect 536 medicinal materials with about 14,000 compounds. Compare this baseline with TM-MC 2.0.
+paper-tm-mc-2024:
+  summary_en: The update reports 635 materials, 34,107 compound records and 21,306 identified unique compounds. Its 5,075 prescriptions reduce to 2,393 distinct names.
+paper-kampodb-2018:
+  summary_en: The 2018 release covered 42 Kampo formulas, 54 crude drugs and 1,230 constituents. Known and predicted targets were reported separately. The current portal has expanded.
+paper-knapsack-family-2012:
+  summary_en: This family overview describes species–metabolite links. For Kampo formulas and crude drugs, use the separate KAMPO archive and its own DOI.

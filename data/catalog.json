@@ -2627,6 +2627,74 @@
           "declared_license": "apache-2.0",
           "short_label": "14B-Base"
         }
+      ],
+      "gguf_conversions": [
+        {
+          "repo": "mradermacher/Lingdan-14B-Base-GGUF",
+          "revision": "3cad3c2b02681fec6a7694e33606090b7b844c42",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-14B-Base",
+          "gguf_files": 11,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/Lingdan-14B-SFT-GGUF",
+          "revision": "28c4f163476d864bf4d1a2e8b042f23c11a12402",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-14B-SFT",
+          "gguf_files": 11,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/Lingdan-4B-Base-GGUF",
+          "revision": "88c6d472176e6389d8d8fe5cb5f37bbf9c9dda45",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-4B-Base",
+          "gguf_files": 12,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/Lingdan-4B-R1-GGUF",
+          "revision": "ae5a10ccf911b443372e0d09b62ff81c42bc8759",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-4B-R1",
+          "gguf_files": 12,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/Lingdan-8B-Base-GGUF",
+          "revision": "ac344587760d734e5ba5e109a212b44f5438ce1a",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-8B-Base",
+          "gguf_files": 12,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/Lingdan-8B-R1-GGUF",
+          "revision": "15d4daed482ce1bec4039fcf1b0c4c323e2022bf",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-8B-R1",
+          "gguf_files": 12,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        }
       ]
     },
     {
@@ -6574,6 +6642,30 @@
       "summary_zh": "13B 底座与处方推荐版各列 3 个权重分片。使用时核对仓库版本和模型用途。",
       "related_ids": [
         "lingdan"
+      ],
+      "gguf_conversions": [
+        {
+          "repo": "mradermacher/Lingdan-13B-Base-GGUF",
+          "revision": "554ef29e665742ad61737a9392ab4643b9843c9a",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-13B-Base",
+          "gguf_files": 12,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/Lingdan-13B-PR-GGUF",
+          "revision": "f29d330eca0acb7d2b6036405e3b68a1e0f2ce11",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "TCMLLM/Lingdan-13B-PR",
+          "gguf_files": 11,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        }
       ]
     },
     {
@@ -6695,6 +6787,85 @@
           "checked_at": "2026-12-26",
           "basis": "LFS SHA-256 and filenames"
         }
+      ],
+      "gguf_conversions": [
+        {
+          "repo": "mradermacher/ShizhenGPT-32B-VL-GGUF",
+          "revision": "177a83ed28b426041822d33e65706feeae7cb749",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "FreedomIntelligence/ShizhenGPT-32B-VL",
+          "gguf_files": 13,
+          "auxiliary_files": 2,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/ShizhenGPT-32B-VL-i1-GGUF",
+          "revision": "9340fca74de5de0ad3aa8b7599913a2a547cba45",
+          "checked_at": "2026-12-26",
+          "variant": "iMatrix",
+          "base_repo": "FreedomIntelligence/ShizhenGPT-32B-VL",
+          "gguf_files": 24,
+          "auxiliary_files": 1,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/ShizhenGPT-7B-LLM-GGUF",
+          "revision": "57738a23e5ef7ca769693747861e71637553fcb7",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "FreedomIntelligence/ShizhenGPT-7B-LLM",
+          "gguf_files": 12,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/ShizhenGPT-7B-LLM-i1-GGUF",
+          "revision": "d952e5c6c197dd3e74b408c36de073fad8589a4f",
+          "checked_at": "2026-12-26",
+          "variant": "iMatrix",
+          "base_repo": "FreedomIntelligence/ShizhenGPT-7B-LLM",
+          "gguf_files": 25,
+          "auxiliary_files": 1,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/ShizhenGPT-7B-VL-GGUF",
+          "revision": "d595e670f45b67fca55c9da96ae5eb220def2e4b",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "FreedomIntelligence/ShizhenGPT-7B-VL",
+          "gguf_files": 14,
+          "auxiliary_files": 2,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "mradermacher/ShizhenGPT-7B-VL-i1-GGUF",
+          "revision": "adf299aa1b5191c3acd1de81dcfff86fce127d65",
+          "checked_at": "2026-12-26",
+          "variant": "iMatrix",
+          "base_repo": "FreedomIntelligence/ShizhenGPT-7B-VL",
+          "gguf_files": 25,
+          "auxiliary_files": 1,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        },
+        {
+          "repo": "vipstars/ShizhenGPT-32B-LLM-Q8_0-GGUF",
+          "revision": "ec3cb1aa25fac9dd47fb8a856bf9d24eaf3255a0",
+          "checked_at": "2026-12-26",
+          "variant": "Q8_0",
+          "base_repo": "FreedomIntelligence/ShizhenGPT-32B-LLM",
+          "gguf_files": 1,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        }
       ]
     },
     {
@@ -6807,7 +6978,20 @@
         "medchatzh",
         "ds-medchatzh"
       ],
-      "summary_zh": "中医问诊模型权重，基于 Baichuan-7B。项目声明限非商业研究使用。"
+      "summary_zh": "中医问诊模型权重，基于 Baichuan-7B。项目声明限非商业研究使用。",
+      "gguf_conversions": [
+        {
+          "repo": "mradermacher/MedChatZH-GGUF",
+          "revision": "bb7b87081c935615cdae5dc896058bfa5f818c96",
+          "checked_at": "2026-12-26",
+          "variant": "GGUF",
+          "base_repo": "tyang816/MedChatZH",
+          "gguf_files": 12,
+          "auxiliary_files": 0,
+          "declared_license": "apache-2.0",
+          "evidence": "model-card-and-file-list"
+        }
+      ]
     },
     {
       "id": "hf-baize",
@@ -7739,7 +7923,11 @@
       "access": "public-files",
       "license_note": "Downloadable tables were listed. Article access does not establish database redistribution or training rights.",
       "access_checked_at": "2026-12-26",
-      "version": "2.0"
+      "version": "2.0",
+      "related_ids": [
+        "paper-tm-mc-2015",
+        "paper-tm-mc-2024"
+      ]
     },
     {
       "id": "ds-cmb",
@@ -8146,7 +8334,10 @@
       "access": "public-files",
       "license_note": "The LSDB archive specifies CC BY-SA 2.1 Japan with a required credit. The paper and database have different identifiers.",
       "access_checked_at": "2026-12-26",
-      "doi": "10.18908/lsdba.nbdc01343-000"
+      "doi": "10.18908/lsdba.nbdc01343-000",
+      "related_ids": [
+        "paper-knapsack-family-2012"
+      ]
     },
     {
       "id": "ds-km-embedding",
@@ -11030,7 +11221,10 @@
       "verified_at": "2026-12-26",
       "access": "public-portal",
       "license_note": "KampoDB applies CC BY-SA 4.0 to original data only. Consult the individual source databases for imported records.",
-      "access_checked_at": "2026-12-26"
+      "access_checked_at": "2026-12-26",
+      "related_ids": [
+        "paper-kampodb-2018"
+      ]
     },
     {
       "id": "ds-mpdb-nibn",
@@ -12403,21 +12597,44 @@
       "orgs": [
         "中国中医科学院"
       ],
-      "summary_zh": "用实体识别、关系抽取和本体映射，把针灸指南、文献和临床试验整理成知识图谱",
+      "summary_zh": "针灸知识图谱将指南、论文和临床试验中的信息关联起来。论文报告 1,839 个实体、11,527 条关系，映射至三个本体中的 1,836 个标准概念。实体条数和标准概念数应分开看。",
       "tags": [
         "kg"
       ],
       "links": {
         "DOI": "https://doi.org/10.1093/jamia/ocaf179",
         "数据集": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844574/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844574/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41124298/"
       },
       "status": "published",
       "verified_at": "2026-12-26",
       "related_ids": [
         "ds-acukg"
       ],
-      "doi": "10.1093/jamia/ocaf179"
+      "doi": "10.1093/jamia/ocaf179",
+      "paper_title": "AcuKG: a comprehensive knowledge graph for medical acupuncture",
+      "authors": [
+        "Yiming Li",
+        "Xueqing Peng",
+        "Suyuan Peng",
+        "Jianfu Li",
+        "Donghong Pei",
+        "Qin Zhang",
+        "Yiwei Lu",
+        "Yan Hu",
+        "Fang Li",
+        "Li Zhou",
+        "Yongqun He",
+        "Cui Tao",
+        "Hua Xu",
+        "Na Hong"
+      ],
+      "first_author": "Yiming Li",
+      "volume": "33",
+      "pages": "359-370",
+      "year_basis": "按在线发表年列出，期刊卷期为 2026 年",
+      "issue_year": 2026
     },
     {
       "id": "kampobench",
@@ -64401,6 +64618,246 @@
       "declared_licenses": [
         "mit"
       ]
+    },
+    {
+      "id": "paper-abl-tcm-ner",
+      "type": "resource",
+      "name": "ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine",
+      "paper_title": "ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine",
+      "doi": "10.1109/access.2024.3454278",
+      "authors": [
+        "Zongyao Zhao",
+        "Yong Tang",
+        "Zhitao Cheng",
+        "Yanlin Leng",
+        "Liling Tang"
+      ],
+      "first_author": "Zongyao Zhao",
+      "volume": "12",
+      "venue": "IEEE Access",
+      "year": 2024,
+      "tags": [
+        "ner",
+        "method",
+        "nlp"
+      ],
+      "summary_zh": "研究怎样从中医文本识别实体，并用已有知识检查训练标签。作者分别公开了复现脚本和模型参数，训练与测试数据要另行申请。复现前请查仓库第九节关于论文更正的说明。",
+      "links": {
+        "DOI": "https://doi.org/10.1109/access.2024.3454278",
+        "代码": "https://github.com/Zshiner/ABL-TCM",
+        "权重": "https://huggingface.co/henry1211/ABL-TCM",
+        "版本说明": "https://github.com/Zshiner/ABL-TCM/tree/4e73dd776f5f716c52026aef84520a51ba8b854d"
+      },
+      "related_ids": [
+        "hf-abl-tcm"
+      ],
+      "license_note": "Crossref lists CC BY-NC-ND 4.0 for the article. The code README states MIT, the model card specifies CC BY-NC 4.0, and the dataset is by request.",
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "repository_revision": "4e73dd776f5f716c52026aef84520a51ba8b854d",
+      "pages": "126232-126243"
+    },
+    {
+      "id": "hf-abl-tcm",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "tags": [
+        "model",
+        "open-weights",
+        "ner"
+      ],
+      "name": "ABL-TCM",
+      "title_zh": "ABL-TCM 中医实体识别实验权重",
+      "year": 2026,
+      "year_basis": "权重仓库创建年份，论文发表于 2024 年",
+      "links": {
+        "权重": "https://huggingface.co/henry1211/ABL-TCM",
+        "代码": "https://github.com/Zshiner/ABL-TCM",
+        "论文": "https://doi.org/10.1109/access.2024.3454278"
+      },
+      "source_revision": "dbc371f1c834d6381716b88c6c7d1fa33b97c57d",
+      "verified_at": "2026-12-26",
+      "summary_zh": "不同目录对应论文中的 BERT、BiLSTM 和对照实验，列出 24 个参数文件。复算表 3 至表 6 还需向作者申请测试数据。权重标注 CC BY-NC 4.0，代码另用 MIT。",
+      "license_note": "The Hugging Face model card lists CC BY-NC 4.0. The code repository lists MIT. Test data must be requested from the authors.",
+      "related_ids": [
+        "paper-abl-tcm-ner"
+      ],
+      "hf_releases": [
+        {
+          "repo": "henry1211/ABL-TCM",
+          "revision": "dbc371f1c834d6381716b88c6c7d1fa33b97c57d",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "declared_license": "cc-by-nc-4.0",
+          "listing": "weights",
+          "weight_files": 24
+        }
+      ],
+      "status": "published"
+    },
+    {
+      "id": "paper-tm-mc-2015",
+      "type": "resource",
+      "name": "TM-MC: a database of medicinal materials and chemical compounds in Northeast Asian traditional medicine",
+      "paper_title": "TM-MC: a database of medicinal materials and chemical compounds in Northeast Asian traditional medicine",
+      "doi": "10.1186/s12906-015-0758-5",
+      "authors": [
+        "Sang-Kyun Kim",
+        "SeJin Nam",
+        "Hyunchul Jang",
+        "Anna Kim",
+        "Jeong-Ju Lee"
+      ],
+      "first_author": "Sang-Kyun Kim",
+      "volume": "15",
+      "venue": "BMC Complementary and Alternative Medicine",
+      "year": 2015,
+      "tags": [
+        "east-asian-tm",
+        "herbal",
+        "kg"
+      ],
+      "summary_zh": "研究者人工阅读色谱分析文献，整理 536 种药材与约 1.4 万个化合物的关系。查旧研究用到哪批记录时，可将初版规模与 2.0 版分开比较。",
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-015-0758-5",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4495939/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26156871/",
+        "网站": "https://tm-mc.kr/"
+      },
+      "related_ids": [
+        "ds-tm-mc",
+        "paper-tm-mc-2024"
+      ],
+      "license_note": "Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.",
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-tm-mc-2024",
+      "type": "resource",
+      "name": "TM-MC 2.0: an enhanced chemical database of medicinal materials in Northeast Asian traditional medicine",
+      "paper_title": "TM-MC 2.0: an enhanced chemical database of medicinal materials in Northeast Asian traditional medicine",
+      "doi": "10.1186/s12906-023-04331-y",
+      "authors": [
+        "Sang-Kyun Kim",
+        "Myung-Ku Lee",
+        "Ho Jang",
+        "Jeong-Ju Lee",
+        "Sanghun Lee",
+        "Yunji Jang",
+        "Hyunchul Jang",
+        "Anna Kim"
+      ],
+      "first_author": "Sang-Kyun Kim",
+      "volume": "24",
+      "venue": "BMC Complementary Medicine and Therapies",
+      "year": 2024,
+      "tags": [
+        "east-asian-tm",
+        "herbal",
+        "kg"
+      ],
+      "summary_zh": "新版论文列出 635 种药材、34,107 条化合物记录，其中 21,306 个完成识别和去重。5,075 条处方按名称去重后为 2,393 个。比较不同数据库前要先确认统计口径。",
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-023-04331-y",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10790428/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38229051/",
+        "网站": "https://tm-mc.kr/",
+        "下载": "https://tm-mc.kr/download.jsp"
+      },
+      "related_ids": [
+        "ds-tm-mc",
+        "paper-tm-mc-2015"
+      ],
+      "license_note": "Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.",
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-kampodb-2018",
+      "type": "resource",
+      "name": "KampoDB, database of predicted targets and functional annotations of natural medicines",
+      "paper_title": "KampoDB, database of predicted targets and functional annotations of natural medicines",
+      "doi": "10.1038/s41598-018-29516-1",
+      "authors": [
+        "Ryusuke Sawada",
+        "Michio Iwata",
+        "Masahito Umezaki",
+        "Yoshihiko Usui",
+        "Toshikazu Kobayashi",
+        "Takaki Kubono",
+        "Shusaku Hayashi",
+        "Makoto Kadowaki",
+        "Yoshihiro Yamanishi"
+      ],
+      "first_author": "Ryusuke Sawada",
+      "volume": "8",
+      "venue": "Scientific Reports",
+      "year": 2018,
+      "tags": [
+        "east-asian-tm",
+        "herbal",
+        "kg"
+      ],
+      "summary_zh": "论文介绍 2018 年的 KampoDB，当时有 42 首汉方、54 种生药及 1,230 个成分。论文将已知靶点与模型预测结果分开报告。当前网站的数量已变化。",
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41598-018-29516-1",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6060122/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30046160/",
+        "网站": "https://wakanmoview.inm.u-toyama.ac.jp/kampo/",
+        "关于": "https://wakanmoview.inm.u-toyama.ac.jp/kampo/about/"
+      },
+      "related_ids": [
+        "ds-kampodb"
+      ],
+      "license_note": "Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.",
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-knapsack-family-2012",
+      "type": "resource",
+      "name": "KNApSAcK Family Databases: Integrated Metabolite–Plant Species Databases for Multifaceted Plant Research",
+      "paper_title": "KNApSAcK Family Databases: Integrated Metabolite–Plant Species Databases for Multifaceted Plant Research",
+      "doi": "10.1093/pcp/pcr165",
+      "authors": [
+        "Farit Mochamad Afendi",
+        "Taketo Okada",
+        "Mami Yamazaki",
+        "Aki Hirai-Morita",
+        "Yukiko Nakamura",
+        "Kensuke Nakamura",
+        "Shun Ikeda",
+        "Hiroki Takahashi",
+        "Md. Altaf-Ul-Amin",
+        "Latifah K. Darusman",
+        "Kazuki Saito",
+        "Shigehiko Kanaya"
+      ],
+      "first_author": "Farit Mochamad Afendi",
+      "volume": "53",
+      "venue": "Plant and Cell Physiology",
+      "year": 2012,
+      "tags": [
+        "east-asian-tm",
+        "herbal",
+        "kg"
+      ],
+      "summary_zh": "这篇论文介绍 KNApSAcK 系列如何关联物种与代谢物。查日本汉方处方和生药关系时，请另查 KAMPO 分库与数据库 DOI。整套数据库的规模不等同于一个分库的记录数。",
+      "links": {
+        "DOI": "https://doi.org/10.1093/pcp/pcr165",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22123792/",
+        "数据 DOI": "https://doi.org/10.18908/lsdba.nbdc01343-000"
+      },
+      "related_ids": [
+        "ds-knapsack-kampo"
+      ],
+      "license_note": "Article reuse terms were not confirmed. The separate KAMPO archive specifies CC BY-SA 2.1 Japan.",
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "first_published_year": 2011,
+      "year_basis": "2011 年在线发表，2012 年编入期刊卷期",
+      "pages": "e1-e1"
     }
   ]
 }

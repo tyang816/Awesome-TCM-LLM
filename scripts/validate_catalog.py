@@ -190,6 +190,23 @@ def validate_publications(items: list[dict], errors: list[str]) -> None:
             seen[doi] = item_id
 
 
+def validate_conversions(item: dict, errors: list[str]) -> None:
+    """Match a converter’s declared base to an existing release for this entry."""
+    sources = {r.get("repo") for r in item.get("hf_releases", [])}
+    seen = set()
+    for row in item.get("gguf_conversions", []):
+        repo = row.get("repo", "")
+        base = row.get("base_repo")
+        n, aux = row.get("gguf_files"), row.get("auxiliary_files")
+        if (base not in sources or repo in sources or repo in seen
+                or not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo)
+                or not re.fullmatch(r"[0-9a-f]{40}", row.get("revision", ""))
+                or row.get("variant") not in {"GGUF", "iMatrix", "Q8_0"}
+                or type(n) is not int or type(aux) is not int or not 0 <= aux < n):
+            errors.append(f"{item.get('id')}: invalid third-party conversion {repo!r}")
+        seen.add(repo)
+
+
 def validate_catalog_navigation(path: Path, markdown: str, errors: list[str]) -> None:
     """Check the links in generated topic and year indexes without network calls."""
     anchors = re.findall(r'<a name="(catalog-[^"]+)"></a>', markdown)
@@ -307,6 +324,7 @@ def main() -> int:
                 errors.append(f"{patent['id']}: check patent application number and publication date")
 
     for item in items:
+        validate_conversions(item, errors)
         for release in item.get("hf_releases", []):
             slug = release.get("repo", "")
             base = "https://huggingface.co/" + ("datasets/" if item.get("type") == "dataset" else "")

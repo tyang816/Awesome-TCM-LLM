@@ -61,6 +61,14 @@ SECTION_EN = {
 }
 
 LINK_LABEL_EN = {
+    "同族记录": "Patent family",
+    "国家中医药管理局": "NATCM",
+    "期刊": "Journal",
+    "权重": "Weights",
+    "相关论文": "Related paper",
+    "配套资料": "Companion resources",
+    "DPO 说明": "DPO notes",
+    "PPO 说明": "PPO notes",
     "全文": "Full text",
     "五维评测": "Five-domain benchmark",
     "团队研究": "Team research",
@@ -1407,6 +1415,11 @@ def build_model_section(buckets: dict[str, list[dict]], lang: str) -> list[str]:
             else f"Other Hugging Face sizes and GGUF ({len(hf)})"
         )
         lines += fold(summary, [format_dataset_line(e, lang) for e in hf])
+    conversions = conversion_table([*tcm, *hf])
+    if conversions:
+        text = ("第三方 GGUF 转换与原模型对照" if lang == "zh"
+                else "Third-party GGUF conversions by source model")
+        lines += [f"[{text}](wiki/Models.md#gguf-conversions)", ""]
     return lines
 
 
@@ -2109,6 +2122,44 @@ def _wiki_list(entries: list[dict], lang: str = "zh") -> list[str]:
     return [format_resource_line(i, lang) for i in entries]
 
 
+def conversion_table(entries: list[dict]) -> list[str]:
+    """Compare pinned public conversion directories without inflating model counts."""
+    rows = []
+    for entry in entries:
+        for release in entry.get("gguf_conversions", []):
+            base = release["base_repo"]
+            name = base.split("/")[-1]
+            repo = release["repo"]
+            revision = release["revision"]
+            origin = f"https://huggingface.co/{base}"
+            url = f"https://huggingface.co/{repo}/tree/{revision}"
+            mode = release["variant"]
+            auxiliary = release["auxiliary_files"]
+            totals = str(release["gguf_files"] - auxiliary)
+            if auxiliary:
+                totals += f" + {auxiliary}"
+            rows.append((name.casefold() != "medchatzh", name.casefold(), mode,
+                         f"| [{name}]({origin}) | {repo.split('/')[0]} · {mode} | "
+                         f"[{revision[:8]}]({url}) | {totals} |"))
+    if not rows:
+        return []
+    return [
+        "", "## 第三方 GGUF 转换 · Third-party conversions", "",
+        '<a name="gguf-conversions"></a>', "",
+        "按转换者的模型卡核对来源。点原模型查使用条件，点版本查看文件。转换版没有单独计为新模型。"
+        "MedChatZH 项目限定非商业研究，转换者的标签不能替代原项目说明。", "",
+        "The source column follows each converter’s model card. Check upstream terms before use. "
+        "MedChatZH specifies non-commercial research. File lists were checked without running models.", "",
+        "文件数按模型文件与辅助文件分列。辅助文件包括视觉投影和量化用的统计矩阵。"
+        "同页文件可能是不同精度的可选版本。", "",
+        "Counts show model files + auxiliary files (vision projectors or importance matrices). "
+        "A directory can contain several alternative precisions.", "",
+        "| 原模型 · Source | 转换者与类型 · Converter | 版本 · Revision | 文件 · Files |",
+        "| --- | --- | --- | ---: |",
+        *(item[3] for item in sorted(rows)),
+    ]
+
+
 def build_wiki_models(buckets: dict[str, list[dict]]) -> str:
     tcm = buckets["model_tcm"]
     general = buckets["model_general"]
@@ -2150,6 +2201,7 @@ def build_wiki_models(buckets: dict[str, list[dict]]) -> str:
     lines += ["", "## Hugging Face 精选", ""]
     for entry in hf:
         lines.append(format_dataset_line(entry, "zh"))
+    lines += conversion_table([*tcm, *hf])
     return render_catalog_page(lines)
 
 
