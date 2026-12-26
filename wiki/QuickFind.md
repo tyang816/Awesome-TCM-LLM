@@ -100,7 +100,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（47）
+## 数据版本与访问（57）
 
 这里只列记录过版本或获取条件的数据。开放浏览和允许再分发需要分别确认。
 
@@ -112,6 +112,7 @@
 | 2026 | 针灸与溃疡性结肠炎咨询的五模型评分资料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) · [出处](<https://doi.org/10.57760/sciencedb.014xy>) |
 | 2026 | 东亚医学协会医学古典文本 · 公开文本 | [记录](<https://aeam.jp/koten/>) |
 | 2026 | 东亚医学协会针灸经络图版库 · 公开图像目录 | [记录](<https://aeam.jp/keiraku/>) |
+| 2026 | 根尖周炎文献中的 49 张中药处方 · 公开记录 | [记录](<https://data.mendeley.com/datasets/gybscbscfm/1>) · [出处](<https://doi.org/10.17632/gybscbscfm.1>) |
 | 2026 | 白泽中医药基原鉴定图像数据集 · V2 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.41638>) |
 | 2026 | 千叶大学藏《医学玄旨》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25432088>) |
 | 2026 | 千叶大学藏《脉学辑要》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25465224>) |
@@ -119,15 +120,18 @@
 | 2026 | 中医药智慧数字图书馆 · 可查目录 | [记录](<https://tsg.cintcm.cn/>) |
 | 2026 | 数字中医校书郎（CMETA） · 需登录 | [记录](<https://cmeta.lctseng.csie.org/>) |
 | 2026 | 中国哲学书电子化计划·黄帝内经 · 在线阅读 | [记录](<https://ctext.org/huangdi-neijing>) |
+| 2026 | CWF 症状、疾病和中药编码验证子集 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/d2j42jc3js/1>) · [出处](<https://doi.org/10.17632/d2j42jc3js.1>) |
 | 2026 | EviTCM 可追溯证据的中医药知识图谱 · 1.0.0 · 暂未开放 | [记录](<https://doi.org/10.5281/zenodo.25009493>) |
 | 2026 | FreqYOLO 舌苔目标检测代码与图像资料 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.35236300>) |
 | 2026 | Fu_TCM · 有公开文件 | [记录](<https://huggingface.co/datasets/fudanxai/Fu_TCM>) |
 | 2026 | 广安门医院慢性胃炎数据集 · 机构或授权 | [记录](<https://www.cntcm.com.cn/content/202609/24/c505607.html>) |
 | 2026 | 汉派中医骨伤诊疗数据集 · 授权使用 | [记录](<https://www.cntcm.com.cn/content/202610/16/c505880.html>) |
 | 2026 | 医师修订的汉方问诊基准 · 1.3.0 · 访问受限 | [记录](<https://doi.org/10.64898/2026.10.07.26365005>) |
+| 2026 | MTCMB 中医多任务评测基准（知识/推理/安全） · 核对发布页 | [记录](<https://github.com/Wayyuanyuan/MTCMB>) · [出处](<https://doi.org/10.1038/s41597-026-07967-w>) |
 | 2026 | 中华古籍智慧化服务平台 · 公开入口 | [记录](<https://guji.nlc.cn/>) |
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
 | 2026 | 上海中医药大学馆藏古籍库 · 校园访问 | [记录](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) |
+| 2026 | SQRCD 方剂区分与反事实评测资料 · 核对发布页 | [记录](<https://zenodo.org/records/22103254>) · [出处](<https://doi.org/10.5281/zenodo.22103254>) |
 | 2026 | 中药多语名称与属性对照样本（50 条） · 核对发布页 | [记录](<https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample>) |
 | 2026 | TCM Ancient-to-Modern Open Metadata · 说明与示例 | [记录](<https://huggingface.co/datasets/xs12345/TCM-Ancient-Modern-Open>) |
 | 2026 | TCM-Andrology-EMR · 注意伦理限制 | [记录](<https://huggingface.co/datasets/johnson/TCM-Andrology-EMR>) |
@@ -136,8 +140,10 @@
 | 2026 | 带执业医师参照的中医考试基准（公开版与论文口径不同） · 有公开文件 | [记录](<https://huggingface.co/datasets/TechTCM/TCMQA>) · [出处](<https://arxiv.org/abs/2609.33014>) |
 | 2026 | TCMTheoryEval 六经辨证评测 · 1.0.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.22660878>) |
 | 2026 | 两版 WHO 标准中的 49 个脉诊术语中英对照 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21858469>) |
+| 2026 | 赵汉青门诊处方（2025） · 核对发布页 | [记录](<https://doi.org/10.5281/zenodo.21947836>) |
 | 2026 | Zhiyu’an 中药处方风险筛查教学评测 · 1.0.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25556646>) |
 | 2025 | 针刺提插与捻转的三维动作追踪数据 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
+| 2025 | 肝病症状与证候对照数据 · 公开记录 | [记录](<https://data.mendeley.com/datasets/pxz9nmhhy9/1>) · [出处](<https://doi.org/10.17632/pxz9nmhhy9.1>) |
 | 2025 | 中药产品中文评论与情感分类 · 公开记录 | [记录](<https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment>) |
 | 2025 | 20 味常用中药知识图谱 · V3 · 核对发布页 | [记录](<https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8>) · [出处](<https://doi.org/10.57760/sciencedb.21294>) |
 | 2025 | TCM-Rerank-v2-m3 排序训练数据 · 公开记录 | [记录](<https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset>) |
@@ -146,11 +152,15 @@
 | 2025 | 舌像分割和分类研究资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.15240589>) |
 | 2024 | 中医专业词汇自定义词典 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.14758>) |
 | 2024 | 泰国传统医学 Tri-Dhat 舌像分类资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.12525502>) |
+| 2023 | 丹参根系扫描图像与统计分析材料 · 公开记录 | [记录](<https://zenodo.org/records/8151629>) · [出处](<https://doi.org/10.5281/zenodo.8151629>) |
 | 2023 | 黑龙江中药材种植面积历史数据（1957–1983） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.iga.00564>) |
 | 2023 | 黑龙江主要中药材品种与别名表（1979–1984） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.iga.00566>) |
 | 2023 | 食物染色和非染色舌苔对照图像 · V2 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) · [出处](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) |
+| 2023 | TongueImage 复杂背景舌体分割资料 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) · [出处](<https://doi.org/10.17632/ch5j8c8vg3.1>) |
 | 2022 | 2 型糖尿病湿热证辨识数据和算法 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.7053152>) · [出处](<https://doi.org/10.1016/j.heliyon.2023.e13289>) |
 | 2021 | 12 类药用花卉图像分类数据 · 2 · 核对发布页 | [记录](<https://doi.org/10.17632/r3z6vp396m.2>) · [出处](<https://doi.org/10.1016/j.dib.2021.107655>) |
+| 2021 | 上海中药使用量统计（第 2 版） · 公开记录 | [记录](<https://data.mendeley.com/datasets/m6454dskd5/2>) · [出处](<https://doi.org/10.17632/m6454dskd5.2>) |
+| 2019 | 舌象、声音与脉象联合体质辨识配套数据 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) · [出处](<https://doi.org/10.1016/j.eujim.2019.04.001>) |
 | 2018 | 京都大学富士川文库数字古医书 · 逐件核权 | [记录](<https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa>) |
 | 2009 | 中医笈成 · 公开下载 | [记录](<https://jicheng.tw/tcm/book/>) |
 

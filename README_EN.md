@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,427 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
+**2,435 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
 | **Research** | [Papers and tools 715](wiki/Papers.md) · [Surveys 214](wiki/Surveys.md) · [With code 53](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 257](wiki/Datasets.md) · [Versions and access 47](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Datasets** | [All datasets 265](wiki/Datasets.md) · [Versions and access 57](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 132](wiki/Models.md) · [TCM checkpoints 21](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 534](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 130](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 6](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 46](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 37](wiki/Topics.md#catalog-topic-2) · [Pulse signals 11](wiki/Topics.md#catalog-topic-3) · [Acupuncture 48](wiki/Topics.md#catalog-topic-4) · [Safety 49](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 46](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 39](wiki/Topics.md#catalog-topic-2) · [Pulse signals 12](wiki/Topics.md#catalog-topic-3) · [Acupuncture 48](wiki/Topics.md#catalog-topic-4) · [Safety 49](wiki/Topics.md#catalog-topic-5)
 
 Collections overlap. The website updates separately and some details require sign-in. Check each source license before reuse.
 
@@ -283,9 +283,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 257 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 265 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (19) · Formula / extract databases (47) · Clinical structured / prescription sets (16) · General Chinese medical data (14) · East Asian traditional medicine (27) · Books / pretraining corpora (20) · Benchmarks (46) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (30) · Other (4) · Retrieval training corpora (2)
+- **By category**: Curated lists (22) · Formula / extract databases (47) · Clinical structured / prescription sets (20) · General Chinese medical data (14) · East Asian traditional medicine (27) · Books / pretraining corpora (20) · Benchmarks (47) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (30) · Other (4) · Retrieval training corpora (2)
 
 
 </details>

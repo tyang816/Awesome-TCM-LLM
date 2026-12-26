@@ -7184,3 +7184,27 @@ ds-tcm-m3-retrieval:
 ds-tcm-m3-reranker:
   name_en: TCM-Rerank-v2-m3 reranking data
   summary_en: The publisher lists reranker_data.jsonl for this task. The dataset card does not establish the original sources or splits.
+ds-tongueimage-complex:
+  name_en: TongueImage materials for tongue segmentation
+  summary_en: The page describes segmentation in complex scenes without reporting counts for original images or masks. Check file contents and the noncommercial licence before reuse.
+ds-sqrcd-counterfactual:
+  name_en: SQRCD counterfactual benchmark for formula discrimination
+  summary_en: Version 4 links evaluation code, configurations, derived results and de-identified agreement statistics. Restricted third-party exports and raw reviewer workbooks are excluded. Check terms by component.
+ds-constitution-tap-measures:
+  name_en: Tongue, voice and pulse indices for constitution classification
+  summary_en: Companion data for the 2019 study of combined indices. The landing page offers downloads while registry metadata retains an embargo flag. Raw audio, images and waveforms are unconfirmed.
+ds-liver-symptoms-syndromes:
+  name_en: Liver disease symptoms and TCM patterns
+  summary_en: The depositor reports 11,250 diagnostic records across separate symptom and pattern sheets. Verify how rows link across sheets before counting distinct people.
+ds-cwf-validation:
+  name_en: CWF validation subset for symptoms, diseases and herbs
+  summary_en: The public deposit is a validation subset with coded symptoms, diseases and herbs. The authors require an academic request for the full dataset and graph. The collection size is not the download size.
+ds-apical-literature-49:
+  name_en: Forty-nine prescriptions abstracted from the apical periodontitis literature
+  summary_en: The authors extracted 49 formulas from 47 studies, with standardised herb names and routes of administration. This collection describes published studies rather than longitudinal patient visits.
+ds-shanghai-consumption:
+  name_en: Shanghai Chinese medicine utilisation data, version 2
+  summary_en: Version 2 reports annual consumption, days of use and average daily use for 16 selected medicines and for the broader collection. Preserve the geographic and sampling context.
+ds-danshen-root-scans:
+  name_en: Danshen root scans and analysis materials
+  summary_en: The deposit links root scans used for image-based phenotyping and a separate statistical analysis archive. Distinguish the scans from derived measurements.

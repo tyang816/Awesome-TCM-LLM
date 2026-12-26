@@ -61,7 +61,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（37）
+## 舌像 · Tongue imaging（39）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | 2024 | 研究 | 拍摄后如何自动检查舌像质量 | [DOI](<https://doi.org/10.3233/thc-248018>) |
 | 2024 | 研究 | 从 1,149 张舌像提取特征研究中医体质分类 | [DOI](<https://doi.org/10.3233/thc-240128>) |
 | 2023 | 数据 | 食物染色和非染色舌苔对照图像 | [论文](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) · [DOI](<https://doi.org/10.57760/sciencedb.j00001.00822>) · [原站](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) |
+| 2023 | 数据 | TongueImage 复杂背景舌体分割资料 | [DOI](<https://doi.org/10.17632/ch5j8c8vg3.1>) · [数据](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) |
 | 2023 | 研究 | 日本汉方舌诊教学中的颜色判断测试 | [DOI](<https://doi.org/10.3389/fmedt.2023.1050909>) |
 | 2023 | 综述 | 从校色到辨证的舌像 AI 方法综述 | [DOI](<https://doi.org/10.1177/20552076231191044>) |
 | 2022 | 研究 | TongueCaps 用胶囊网络区分舌色 | [DOI](<https://doi.org/10.3390/diagnostics12030653>) |
@@ -99,13 +100,14 @@
 | 2021 | 研究 | 日本舌诊教学图像库与在线练习系统 | [DOI](<https://doi.org/10.3389/fmedt.2021.760542>) |
 | 2020 | 研究 | TISNet 的舌体分割与边缘误差评估 | [DOI](<https://doi.org/10.1155/2020/6029258>) |
 | 2020 | 研究 | TDCCN 分两步校正中医舌像颜色 | [论文](<https://www.mdpi.com/2076-3417/10/5/1784>) · [DOI](<https://doi.org/10.3390/app10051784>) |
+| 2019 | 数据 | 舌象、声音与脉象联合体质辨识配套数据 | [论文](<https://doi.org/10.1016/j.eujim.2019.04.001>) · [DOI](<https://doi.org/10.17632/cxtph3tjsg.1>) · [数据](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) |
 | 2019 | 研究 | 手机舌像在不同光源下如何校色 | [DOI](<https://doi.org/10.1016/j.cmpb.2017.12.029>) |
 | 2015 | 研究 | 用几何特征定义五种舌形 | [DOI](<https://doi.org/10.1155/2015/897580>) |
 | 2010 | 研究 | 不同相机拍出的舌像如何统一颜色 | [DOI](<https://doi.org/10.1109/titb.2010.2076378>) |
 
 <a name="catalog-topic-3"></a>
 
-## 脉象 · Pulse signals（11）
+## 脉象 · Pulse signals（12）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -119,6 +121,7 @@
 | 2025 | 研究 | 怎样比较脉搏波形分组和医师判断 | [DOI](<https://doi.org/10.2147/jmdh.s551150>) |
 | 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
 | 2023 | 研究 | 中医病历的切诊描述怎样标注和抽取 | [论文](<https://aclanthology.org/2023.ccl-1.31/>) |
+| 2019 | 数据 | 舌象、声音与脉象联合体质辨识配套数据 | [论文](<https://doi.org/10.1016/j.eujim.2019.04.001>) · [DOI](<https://doi.org/10.17632/cxtph3tjsg.1>) · [数据](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) |
 | 2015 | 研究 | 用机器学习比较不同人群的脉搏波形 | [DOI](<https://doi.org/10.1155/2015/859192>) |
 
 <a name="catalog-topic-4"></a>

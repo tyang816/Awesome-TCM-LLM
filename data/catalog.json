@@ -4885,13 +4885,17 @@
       "links": {
         "数据集": "https://github.com/Wayyuanyuan/MTCMB",
         "论文": "https://arxiv.org/abs/2506.01252",
-        "正式发表": "https://doi.org/10.1038/s41597-026-07967-w"
+        "正式发表": "https://doi.org/10.1038/s41597-026-07967-w",
+        "数据存档": "https://zenodo.org/records/20465629"
       },
       "type": "dataset",
       "year": 2026,
       "venue": "Scientific Data",
       "status": "published",
-      "verified_at": "2026-10-29"
+      "verified_at": "2026-12-26",
+      "source_revision": "10.5281/zenodo.20465629",
+      "license_note": "Zenodo deposit lists CC BY 4.0. Check the original source materials separately.",
+      "access": "check-provider"
     },
     {
       "id": "ds-tcm-3c",
@@ -14679,10 +14683,11 @@
         "multimodal"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1016/j.eujim.2019.04.001"
+        "DOI": "https://doi.org/10.1016/j.eujim.2019.04.001",
+        "研究数据": "https://data.mendeley.com/datasets/cxtph3tjsg/1"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "pulse-rater-agreement",
@@ -15194,10 +15199,14 @@
       ],
       "links": {
         "数据集": "https://doi.org/10.5281/zenodo.21947836",
-        "代码": "https://github.com/zhhqtt/zhao-hanqing-tcm-dataset-2025"
+        "代码": "https://github.com/zhhqtt/zhao-hanqing-tcm-dataset-2025",
+        "v1.3.1": "https://zenodo.org/records/21973162"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26",
+      "source_revision": "10.5281/zenodo.21973162",
+      "license_note": "Zenodo v1.3.1 lists CC BY 4.0. Respect data protection requirements.",
+      "access": "check-provider"
     },
     {
       "id": "ds-tcmcpd",
@@ -50626,6 +50635,206 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "access": "open"
+    },
+    {
+      "id": "ds-tongueimage-complex",
+      "name": "TongueImage 复杂背景舌体分割资料",
+      "type": "dataset",
+      "year": 2023,
+      "date": "2023.08.22",
+      "section": "公开资料整理",
+      "venue": "Mendeley Data",
+      "doi": "10.17632/ch5j8c8vg3.1",
+      "source_revision": "1",
+      "access": "check-provider",
+      "license_note": "CC BY-NC 3.0",
+      "summary_zh": "发布者仅说明用于复杂环境下的舌体分割，没有在介绍里列出原图和标注数量。请先核对文件构成，许可限非商业使用。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation"
+      ],
+      "links": {
+        "数据集": "https://data.mendeley.com/datasets/ch5j8c8vg3/1",
+        "DOI": "https://doi.org/10.17632/ch5j8c8vg3.1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "ds-sqrcd-counterfactual",
+      "name": "SQRCD 方剂区分与反事实评测资料",
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.08.27",
+      "section": "评测基准",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.22103254",
+      "source_revision": "4",
+      "access": "check-provider",
+      "license_note": "Multiple notices including GPL-3.0 and CC BY 4.0. Confirm terms per component.",
+      "summary_zh": "第 4 版提供评测代码、配置、派生结果和去标识的标注一致性资料。受限的第三方原始库和评审工作表不在包内，代码与数据许可需分开查。",
+      "tags": [
+        "benchmark",
+        "evaluation",
+        "herbal"
+      ],
+      "links": {
+        "数据集": "https://zenodo.org/records/22103254",
+        "DOI": "https://doi.org/10.5281/zenodo.22103254"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "ds-constitution-tap-measures",
+      "name": "舌象、声音与脉象联合体质辨识配套数据",
+      "type": "dataset",
+      "year": 2019,
+      "date": "2019.04.07",
+      "section": "临床结构化 / 处方",
+      "venue": "Mendeley Data",
+      "doi": "10.17632/cxtph3tjsg.1",
+      "source_revision": "1",
+      "access": "check-provider",
+      "license_note": "Mendeley Data lists CC BY 4.0. The registry still carries an embargo flag and a 2019 availability date.",
+      "summary_zh": "与 2019 年同名体质研究直接关联。数据页列有下载入口，注册元数据仍保留曾经的限期开放标记。未核实是否包含原始音频、图像或波形。",
+      "tags": [
+        "multimodal",
+        "tongue",
+        "pulse",
+        "constitution"
+      ],
+      "links": {
+        "数据集": "https://data.mendeley.com/datasets/cxtph3tjsg/1",
+        "DOI": "https://doi.org/10.17632/cxtph3tjsg.1",
+        "论文": "https://doi.org/10.1016/j.eujim.2019.04.001"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "ds-liver-symptoms-syndromes",
+      "name": "肝病症状与证候对照数据",
+      "type": "dataset",
+      "year": 2025,
+      "date": "2025.03.16",
+      "section": "临床结构化 / 处方",
+      "venue": "Mendeley Data",
+      "doi": "10.17632/pxz9nmhhy9.1",
+      "source_revision": "1",
+      "access": "open",
+      "license_note": "CC BY 4.0 per repository metadata.",
+      "summary_zh": "发布页列出 11,250 条诊断记录，症状和证候分别放在两张工作表。复用前需要确认两表如何关联，记录数不能直接作患者数。",
+      "tags": [
+        "clinical",
+        "syndrome"
+      ],
+      "links": {
+        "数据集": "https://data.mendeley.com/datasets/pxz9nmhhy9/1",
+        "DOI": "https://doi.org/10.17632/pxz9nmhhy9.1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "ds-cwf-validation",
+      "name": "CWF 症状、疾病和中药编码验证子集",
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.06.23",
+      "section": "临床结构化 / 处方",
+      "venue": "Mendeley Data",
+      "doi": "10.17632/d2j42jc3js.1",
+      "source_revision": "1",
+      "access": "sample",
+      "license_note": "CC BY 4.0 on the public deposit. Full resource by academic request.",
+      "summary_zh": "公开部分是验证子集，涉及症状、疾病和中药编码。发布方说明完整数据与知识图谱需要学术申请，页面所述整体规模不能当作下载量。",
+      "tags": [
+        "clinical",
+        "herbal",
+        "knowledge-graph"
+      ],
+      "links": {
+        "数据集": "https://data.mendeley.com/datasets/d2j42jc3js/1",
+        "DOI": "https://doi.org/10.17632/d2j42jc3js.1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "ds-apical-literature-49",
+      "name": "根尖周炎文献中的 49 张中药处方",
+      "type": "dataset",
+      "year": 2026,
+      "date": "2026.12.04",
+      "section": "临床结构化 / 处方",
+      "venue": "Mendeley Data",
+      "doi": "10.17632/gybscbscfm.1",
+      "source_revision": "1",
+      "access": "open",
+      "license_note": "CC BY 4.0 per repository metadata.",
+      "summary_zh": "作者从 47 项研究整理出 49 方，标明给药途径并统一药名。可研究文献用词与方剂共现，不能把文献汇总当作连续门诊记录。",
+      "tags": [
+        "herbal",
+        "prescription",
+        "literature"
+      ],
+      "links": {
+        "数据集": "https://data.mendeley.com/datasets/gybscbscfm/1",
+        "DOI": "https://doi.org/10.17632/gybscbscfm.1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "ds-shanghai-consumption",
+      "name": "上海中药使用量统计（第 2 版）",
+      "type": "dataset",
+      "year": 2021,
+      "date": "2021.01.06",
+      "section": "公开资料整理",
+      "venue": "Mendeley Data",
+      "doi": "10.17632/m6454dskd5.2",
+      "source_revision": "2",
+      "access": "open",
+      "license_note": "CC BY 4.0 per repository metadata.",
+      "summary_zh": "提供 16 种中药及总体用药情况的年度用量、用药天数和日均用量指标。适合比较统计口径，分析时应保留地区和样本范围。",
+      "tags": [
+        "herbal",
+        "statistics"
+      ],
+      "links": {
+        "数据集": "https://data.mendeley.com/datasets/m6454dskd5/2",
+        "DOI": "https://doi.org/10.17632/m6454dskd5.2"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "ds-danshen-root-scans",
+      "name": "丹参根系扫描图像与统计分析材料",
+      "type": "dataset",
+      "year": 2023,
+      "date": "2023.07.16",
+      "section": "公开资料整理",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.8151629",
+      "source_revision": "10.5281/zenodo.8151629",
+      "access": "open",
+      "license_note": "CC BY 4.0 per repository metadata.",
+      "summary_zh": "提供丹参根系扫描图及统计分析材料。可追踪从扫描图像到根系表型指标的关系，使用时应区分原始扫描和分析结果。",
+      "tags": [
+        "herbal",
+        "multimodal",
+        "imaging"
+      ],
+      "links": {
+        "数据集": "https://zenodo.org/records/8151629",
+        "DOI": "https://doi.org/10.5281/zenodo.8151629"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
     }
   ]
 }
