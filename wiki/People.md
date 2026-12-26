@@ -510,11 +510,11 @@
 
 ### 同济大学（1）
 
-- **王昊奋** 同济大学特聘研究员、博士生导师。做知识图谱与对话系统，并指导中医大模型仲景。 [同济大学] [博导 · 核查 2026-12-26](https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm) [[主页](https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm)] [[代码](https://github.com/pariskang/CMLM-ZhongJing)]
+- **王昊奋** 同济大学特聘研究员、博士生导师。做知识图谱与对话系统，并指导中医大模型仲景。 [同济大学] [博导 · 核查 2026-12-26](https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm) [[主页](https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm)] [[代码](https://github.com/pariskang/CMLM-ZhongJing)] [[仲景论文](https://doi.org/10.26599/TST.2025.9010046)]
 
 ### 复旦大学（1）
 
-- **张文强** 复旦大学计算机学院研究员、博士生导师。指导中医大模型仲景 GPT，并做中医诊疗机器人。 [复旦大学计算机学院] [博导 · 核查 2026-12-26](https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm) [[主页](https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm)]
+- **张文强** 复旦大学计算机学院研究员、博士生导师。指导中医大模型仲景 GPT，并做中医诊疗机器人。 [复旦大学计算机学院] [博导 · 核查 2026-12-26](https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm) [[主页](https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm)] [[仲景项目](https://github.com/pariskang/CMLM-ZhongJing)]
 
 <a name="catalog-topic-10"></a>
 
@@ -666,7 +666,7 @@
 
 ### 福耀科技大学（1）
 
-- **朱正忠** 福耀科技大学教授、博士生导师。做健康与中医大模型，仲景 GPT 共同通讯作者。 [福耀科技大学] [博导 · 核查 2026-12-26](https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm) [[主页](https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm)]
+- **朱正忠** 福耀科技大学计算与人工智能学院教授、博士生导师，研究智能医疗与大语言模型。学院确认他是 ZhongJingGPT 共同通讯作者，论文署名为 William Cheng-Chung Chu。 [福耀科技大学] [博导 · 核查 2026-12-26](https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm) [[主页](https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm)] [[校方报道](https://cs.fyust.edu.cn/info/1881/4641.htm)] [[论文](https://doi.org/10.26599/TST.2025.9010046)] [[仲景项目](https://github.com/pariskang/CMLM-ZhongJing)]
 
 <a name="catalog-topic-14"></a>
 

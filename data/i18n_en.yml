@@ -151,7 +151,14 @@ renshu-ai:
   summary_en: FastAPI + LangGraph multi-agent TCM consultation system combining GraphRAG and DeepSeek-TCM.
   name_en: RenShu-AI
 zhongjing:
-  summary_en: ZhongJingGPT is an expert-knowledge-guided TCM model. It combines domain fine-tuning with ideas from cognitive psychology and builds instructions for several TCM settings. It appeared in Tsinghua Science and Technology in July 2026.
+  summary_en: The team turned expert consultation strategies into instructions and evaluated information gathering across turns. Published online on 13 July 2026 and assigned to volume 32, issue 1 (2027).
+  name_en: ZhongJingGPT
+  orgs_en:
+  - Fuyao University of Science and Technology
+  - Fudan University
+  - Tongji University
+  - Longhua Hospital, Shanghai University of Traditional Chinese Medicine
+  - Inner Mongolia Medical University
 tianyi:
   summary_en: 7.6-billion-parameter TCM LLM from NJUCM et al. with reading–clinic–apprenticeship training stages, TCMEval, and real-world validation (Information Fusion, February 2026).
   name_en: Tianyi
@@ -424,7 +431,7 @@ ds-knapsack-kampo:
   summary_en: The archive links 1,581 Kampo formulas and 278 crude drugs. Cite the database DOI and retain the credit specified by the archive under CC BY-SA 2.1 Japan.
 ds-km-embedding:
   title_en: Korean Medicine Embedding Dataset
-  summary_en: Query–positive–negatives (~113k pairs) built from Korean-medicine terms and an ontology, for embedding fine-tunes such as BGE-M3.
+  summary_en: Each of 113,299 semantic instances has three forms in Hangeul, Hanja and parallel text. Splitting by instance before pooling the forms gives 271,917 training rows.
 ds-oasis-kiom:
   title_en: OASIS (KIOM)
   summary_en: KIOM brings articles, medicinal materials and prescriptions together in one portal. Use the Korean title to locate the original publication. KIOM lists OASIS as a search service. Full-text access depends on the publication.
@@ -487,7 +494,7 @@ dfglm-tcm:
   - Beijing University of Chinese Medicine
   - Zhipu AI
 shennong-tcm-llm:
-  summary_en: ShenNong-TCM-LLM, the first TCM large language model, released with the ShenNong_TCM_Dataset and open weights.
+  summary_en: ShenNong builds prompts around entities from a TCM knowledge graph and uses generated instructions to tune LLaMA. Code, data and delta weights are separate releases.
 tcm-nvwa:
   summary_en: 'A TCM training stack on Ziya-LLaMA-13B: continued pretraining, supervised fine-tuning, a reward model, and RLAIF. The repository includes part of the pretraining, question-answer, and reward data. The weights are not released on their own.'
 huangdi:
@@ -558,7 +565,7 @@ ds-tcm-text-exams:
   summary_en: Recent TCM licensure / graduate-exam text benchmark.
 ds-neijing-sft:
   title_en: neijing-sft-v1.2
-  summary_en: ~2,009 Neijing-related instruction samples for Xinghe, with thinking/output fields.
+  summary_en: The Xinghe 1.2 data listing contains a single JSONL file without an explicit licence tag. The count of 570 and licence on v3 apply only to v3.
 ds-baize-corpus:
   title_en: Baize TCM question–answer corpus V1–V3
   summary_en: The publisher reports 4,735 QA pairs for V1, 10,578 in the V2 description and 157,438 for V3. Versions may overlap. V3 lists two data files.
@@ -574,7 +581,8 @@ ds-medchatzh:
   summary_en: The authors describe 764k medical instruction dialogues and a 2M mixed set. The sets may overlap. The project notice limits use to non-commercial research.
 ds-shennong:
   title_en: ShenNong_TCM_Dataset
-  summary_en: ShenNong TCM instruction dataset.
+  summary_en: The authors report over 110,000 instructions generated from a TCM knowledge graph. Seven listings share the same v0.2 file identifier. One carries a conflicting licence tag.
+  name_en: ShenNong_TCM_Dataset v0.2
 ds-shizhen-sft:
   title_en: TCM-Instruction-Tuning-ShizhenGPT
   summary_en: ShizhenGPT multimodal SFT data (text/vision/speech/ECG etc.; ~311k items total per paper Table 3).
@@ -631,7 +639,7 @@ hf-lingdan:
   summary_en: The Lingdan 13B base and prescription-recommendation releases each list three weight shards.
 hf-shennong:
   title_en: ShenNong-TCM-LLM
-  summary_en: ShenNong-TCM-LLM weights.
+  summary_en: A rank-16 LoRA release for LLaMA. The model card links to the v0.2 instruction set and describes how the team generated it.
 hf-shizhengpt:
   title_en: ShizhenGPT
   summary_en: Five publisher releases. For two third-party VL mirrors all four 7B and fourteen 32B weight shard names and LFS identifiers match the original releases.
@@ -640,7 +648,8 @@ hf-tcmchat:
   summary_en: TCMChat weights.
 hf-zhongjing:
   title_en: ZhongJing
-  summary_en: The 13B release requires access approval. ZhongJing 2 uses a LoRA file for Qwen1.5-1.8B-Chat. Three listings have matching weight, configuration and README identifiers and count as one release.
+  summary_en: The gated 13B release supplies a 1.67 MB delta for Baichuan2-13B-Chat. The 1.8B release uses Qwen1.5-1.8B-Chat. Three listings share the same 1.8B delta.
+  name_en: ZhongJingGPT 13B and ZhongJing 2 1.8B
 hf-medchatzh:
   title_en: medchatzh
   summary_en: Baichuan-7B weights adapted for Chinese medicine consultations. The project notice limits use to non-commercial research.
@@ -1626,7 +1635,7 @@ llm-sdat:
 acukg:
   summary_en: AcuKG organises 1,839 entities and 11,527 relations. The authors map them to 1,836 standard concepts across three ontologies. Entity and concept counts differ.
 kampobench:
-  summary_en: 'Physician-reviewed Kampo consultation benchmark: 74 scenarios and 310 dialogue-level criteria, scoring application rather than exam recall.'
+  summary_en: The preprint assesses consultation dialogues across 74 Japanese scenarios with 310 rubric criteria. Evaluation code and restricted benchmark files have different access conditions.
 tkm-cpx-agent:
   summary_en: A language model, retrieval and multimodal cues generated Korean medicine examination scenarios. Ten experts rated the scenarios 4.61 out of 5 on average.
 sdt-treat-bench:
@@ -3221,8 +3230,8 @@ person-lyu-lei:
   orgs_en:
   - Henan University of Technology
 person-zhu-zhengzhong:
-  name_en: Zhengzhong Zhu
-  summary_en: Professor and doctoral supervisor at Fuyao University of Science and Technology. Co-corresponding author of Zhongjing GPT, working on health and TCM models.
+  name_en: William Cheng-Chung Chu
+  summary_en: Professor and doctoral supervisor at Fuyao University of Science and Technology. The school identifies him as a co-corresponding author of ZhongJingGPT. His publication name is William Cheng-Chung Chu.
   orgs_en:
   - Fuyao University of Science and Technology
 person-wang-yiqin:
@@ -8361,7 +8370,7 @@ hf-tcmp-plant-resnet:
   summary_en: Both model listings point to the same weight file. The demo loads a different checkpoint, resizes the short edge to 256 and uses a 224-pixel centre crop for 300-way ResNet-50 classification. Loaded parameters have not been compared.
 hf-cmll-zhongjing-13b-merged:
   name_en: ZhongjingGPT1 13B merged release by CMLL
-  summary_en: The gated CMLL repository lists 15 weight shards. CMLM also lists a similarly named adapter. Equivalence has not been established.
+  summary_en: The gated CMLL release lists 15 BF16 shards and a Baichuan configuration. Its tokenizer file matches CMLM’s 13B listing. The exact delta used in the merge remains unverified.
 ds-e1010101-tongue-images:
   name_en: Tongue images and three feature labels · seven preprocessing variants
   summary_en: The base train/validation/test sizes are 746/214/106 and the segmented sizes are 619/181/94. Label order and patient-level independence are unconfirmed. Do not sum these variants.
@@ -9766,3 +9775,12 @@ ds-tcm-ner-three-banks:
 ds-acu-ikd:
   summary_en: The authors used terms from acupuncture texts to study meridian assignment. The article links to a sign-in page. Registration, export conditions and model weight access remain unverified.
   name_en: ACU-IKD acupuncture indication knowledge base
+ds-neijing-sft-v3:
+  summary_en: The card reports 570 instructions, split into 370 academic scenarios across 41 chapters, 50 definitions and 150 model identity prompts. Keep the groups separate when evaluating reasoning.
+  name_en: Xinghe Neijing SFT v3
+hf-cnupo23-korean-medicine:
+  summary_en: The publisher merged a LoRA fine-tune into Qwen3.8-27B after training on 159,498 Korean medicine text pairs. The card reports validation loss. Generation scores by test category are pending.
+  name_en: Korean medicine Qwen3.8-27B by cnupo23
+ds-km-classics-qa:
+  summary_en: The publisher describes 200,325 pairs in 28 categories, with 159,498 for training, 20,216 for validation and 20,611 for testing. No standalone data release was verified.
+  name_en: Korean medicine and historical sources QA collection

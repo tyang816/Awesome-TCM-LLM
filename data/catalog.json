@@ -1650,9 +1650,13 @@
       "name": "仲景 (ZhongJing)",
       "year": 2026,
       "venue": "Tsinghua Science and Technology",
-      "summary_zh": "专家知识引导的中医大模型 ZhongJingGPT。它把领域微调和认知心理学放在一起，做了多种场景的中医知识指令。2026 年 7 月发表在 Tsinghua Science and Technology。",
+      "summary_zh": "研究把中医专家整理的问诊思路写进指令，并比较多轮问诊的信息收集情况。论文于 2026 年 7 月 13 日在线发表，编入 2027 年第 32 卷第 1 期。",
       "orgs": [
-        "福耀科技大学，健康长三角研究院，复旦大学，同济大学"
+        "福耀科技大学",
+        "复旦大学",
+        "同济大学",
+        "上海中医药大学附属龙华医院",
+        "内蒙古医科大学"
       ],
       "tags": [
         "model",
@@ -1661,11 +1665,46 @@
       "links": {
         "论文": "https://doi.org/10.26599/TST.2025.9010046",
         "代码": "https://github.com/pariskang/CMLM-ZhongJing",
-        "模型": "https://huggingface.co/CMLM/ZhongjingGPT1_13B"
+        "模型": "https://huggingface.co/CMLM/ZhongjingGPT1_13B",
+        "校方报道": "https://cs.fyust.edu.cn/info/1881/4641.htm"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-27",
+      "paper_title": "ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine",
+      "doi": "10.26599/tst.2025.9010046",
+      "authors": [
+        "Yanlan Kang",
+        "Yang Chang",
+        "Sunsi Wu",
+        "Xuening Wu",
+        "Yuqi Jiao",
+        "Jiyuan Fu",
+        "Qingshan Ma",
+        "Yide Fang",
+        "Yue Chen",
+        "Xue Zhao",
+        "Xukun Zhang",
+        "Jingyi Zhu",
+        "Xiyu Liu",
+        "Yan Wang",
+        "Haofen Wang",
+        "William Cheng-Chung Chu",
+        "Wenqiang Zhang"
+      ],
+      "first_author": "Yanlan Kang",
+      "date": "2026.07.13",
+      "year_basis": "在线出版日期",
+      "issue_year": 2027,
+      "volume": "32",
+      "issue": "1",
+      "pages": "199-217",
+      "related_ids": [
+        "person-zhu-zhengzhong",
+        "person-wang-haofen",
+        "person-zhang-wenqiang",
+        "hf-zhongjing"
+      ]
     },
     {
       "id": "tianyi",
@@ -4306,7 +4345,7 @@
       "id": "shennong-tcm-llm",
       "name": "神农大模型 (ShenNong-TCM-LLM)",
       "year": 2023,
-      "summary_zh": "首个中医药大规模语言模型\"神农\"，配套 ShenNong_TCM_Dataset 指令数据与开源权重",
+      "summary_zh": "神农团队从中医知识图谱选择实体，再用模型生成指令，最后微调 LLaMA。代码、数据与增量权重分别发布。",
       "orgs": [
         "华东师范大学"
       ],
@@ -4321,7 +4360,11 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-07-19"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "ds-shennong",
+        "hf-shennong"
+      ]
     },
     {
       "id": "tcm-nvwa",
@@ -6225,28 +6268,33 @@
       "year": 2026,
       "section": "指令/对话数据集",
       "title_zh": "黄帝内经SFT指令集",
-      "summary_zh": "杏核配套约2009条内经相关指令数据，含thinking/output字段",
+      "summary_zh": "v1.2 与杏核 1.2 模型配套。该数据页列出一份 JSONL 文件，未独立注明许可。请勿把 v3 公布的 570 条或其许可套到此版。",
       "tags": [
         "sft",
         "ancient-books"
       ],
       "links": {
-        "数据集": "https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2"
+        "数据集": "https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2",
+        "v3": "https://huggingface.co/datasets/zsyjsld/neijing-sft-v3"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "zsyjsld/neijing-sft-v1.2",
           "revision": "75ba812677835672720b8047b228e6443cacd49c",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files"
         }
       ],
       "source_revision": "75ba812677835672720b8047b228e6443cacd49c",
       "license_note": "HF metadata for zsyjsld/neijing-sft-v1.2 has no specific licence tag. Check upstream terms separately.",
-      "access": "public-files"
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-neijing-sft-v3"
+      ]
     },
     {
       "id": "ds-baize-corpus",
@@ -6439,30 +6487,93 @@
       "name": "ShenNong_TCM_Dataset",
       "section": "指令/对话数据集",
       "title_zh": "中医药指令数据集 ShenNong_TCM_Dataset",
-      "summary_zh": "中医药指令数据集 ShenNong_TCM_Dataset",
+      "summary_zh": "项目依据中医知识图谱生成 11 万余条指令。v0.2 的同一数据文件出现在 7 个目录中，其中一处许可标签不同。请按原发布页核对来源。",
       "tags": [
         "sft"
       ],
       "links": {
-        "数据集": "https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset"
+        "数据集": "https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset",
+        "生成方法": "https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM",
+        "知识图谱": "https://github.com/ywjawmw/TCM_KG"
       },
       "type": "dataset",
       "year": 2023,
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "michaelwzhu/ShenNong_TCM_Dataset",
           "revision": "7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "data-files"
         }
       ],
       "source_revision": "7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718",
-      "license_note": "HF metadata for michaelwzhu/ShenNong_TCM_Dataset lists apache-2.0. Check upstream terms separately.",
-      "access": "public-files"
+      "license_note": "The original dataset card lists Apache-2.0. A mirror lists AFL-3.0 for the same data file. Use the original source to check terms and verify underlying rights separately.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "source_file": {
+        "filename": "ChatMed_TCM-v0.2.json",
+        "size_bytes": 110482165,
+        "lfs_sha256": "9021c29d476a21bd316eab37410b9134b2bdc464dcb9d215fb58e23269b9a2ab"
+      },
+      "matching_releases": [
+        {
+          "repo": "ticoAg/ShenNong_TCM_Dataset",
+          "revision": "d5d5b88bc68a686f0503e225e0ae199d9a0af01f",
+          "matches": "michaelwzhu/ShenNong_TCM_Dataset",
+          "files_compared": 1,
+          "checked_at": "2026-12-27",
+          "declared_license": "apache-2.0"
+        },
+        {
+          "repo": "Walter0915/shennong",
+          "revision": "cb208f55f8a6ddcebda7b9f5cfcb74dd51c674cf",
+          "matches": "michaelwzhu/ShenNong_TCM_Dataset",
+          "files_compared": 1,
+          "checked_at": "2026-12-27",
+          "declared_license": "afl-3.0"
+        },
+        {
+          "repo": "daichao007/ShenNong_TCM_Dataset",
+          "revision": "72255ae8c4ee0e4efc58da9f47bb594d4be6e3e9",
+          "matches": "michaelwzhu/ShenNong_TCM_Dataset",
+          "files_compared": 1,
+          "checked_at": "2026-12-27",
+          "declared_license": "apache-2.0"
+        },
+        {
+          "repo": "aswqe8462/ShenNong_TCM_Dataset",
+          "revision": "09f7c3b4b90496c5e1e62a88b959b8f65bf481f3",
+          "matches": "michaelwzhu/ShenNong_TCM_Dataset",
+          "files_compared": 1,
+          "checked_at": "2026-12-27",
+          "declared_license": "apache-2.0"
+        },
+        {
+          "repo": "Wang-clairfy/ShenNong_TCM_Dataset",
+          "revision": "ff0f980a1ee2f726302c417b24655d98eb417c45",
+          "matches": "michaelwzhu/ShenNong_TCM_Dataset",
+          "files_compared": 1,
+          "checked_at": "2026-12-27",
+          "declared_license": "apache-2.0"
+        },
+        {
+          "repo": "XiaoxinT0612/ShenNong_TCM_Dataset",
+          "revision": "b4c1d13610bf3b7505b12ff0303ac4e54ad79214",
+          "matches": "michaelwzhu/ShenNong_TCM_Dataset",
+          "files_compared": 1,
+          "checked_at": "2026-12-27",
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "related_ids": [
+        "hf-shennong",
+        "ds-chatmed-kg",
+        "shennong-tcm-llm"
+      ]
     },
     {
       "id": "ds-shizhen-sft",
@@ -6724,12 +6835,15 @@
       "type": "dataset",
       "year": 2023,
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "access": "public-files",
       "license_note": "No data licence confirmed on the project page. Check original sources separately.",
       "access_checked_at": "2026-12-26",
       "repository_revision": "f6d5401274c16806ec76800fff995cbd920c218f",
-      "revision_url": "https://github.com/ywjawmw/TCM_KG/tree/f6d5401274c16806ec76800fff995cbd920c218f"
+      "revision_url": "https://github.com/ywjawmw/TCM_KG/tree/f6d5401274c16806ec76800fff995cbd920c218f",
+      "related_ids": [
+        "ds-shennong"
+      ]
     },
     {
       "id": "ds-tcm-ner",
@@ -7147,7 +7261,8 @@
       "name": "ShenNong-TCM-LLM",
       "title_zh": "神农",
       "links": {
-        "ShenNong-TCM-LLM": "https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM"
+        "ShenNong-TCM-LLM": "https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM",
+        "训练数据": "https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset"
       },
       "type": "model_hf",
       "section": "Hugging Face 开源模型（精选）",
@@ -7157,12 +7272,12 @@
         "model"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "michaelwzhu/ShenNong-TCM-LLM",
           "revision": "e2c08ef328a1b965ac7058cb60f44479e5e732ef",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "adapter",
@@ -7170,7 +7285,14 @@
         }
       ],
       "source_revision": "e2c08ef328a1b965ac7058cb60f44479e5e732ef",
-      "license_note": "HF metadata for michaelwzhu/ShenNong-TCM-LLM lists apache-2.0. Check upstream terms separately."
+      "license_note": "HF metadata for michaelwzhu/ShenNong-TCM-LLM lists apache-2.0. Check upstream terms separately.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "神农基于 LLaMA，发布的是秩为 16 的 LoRA 增量权重。模型卡列出配套的神农 v0.2 指令数据和生成方法。",
+      "access": "public-files",
+      "related_ids": [
+        "ds-shennong",
+        "shennong-tcm-llm"
+      ]
     },
     {
       "id": "hf-shizhengpt",
@@ -7381,11 +7503,13 @@
         "ZhongJing-2-1.8B": "https://huggingface.co/CMLM/ZhongJing-2-1_8b",
         "CMLL 13B merge": "https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge",
         "yanderong · 1.8B": "https://huggingface.co/yanderong/ZhongJing-2-1_8b/tree/e784380badf95bab4c1a8136de28aad3f6f49b91",
-        "gptgreatwall · 1.8B": "https://huggingface.co/gptgreatwall/ZhongJing-2-1_8b/tree/b0121b0d1289f9bc75b5e48ac56bc406e5be79e4"
+        "gptgreatwall · 1.8B": "https://huggingface.co/gptgreatwall/ZhongJing-2-1_8b/tree/b0121b0d1289f9bc75b5e48ac56bc406e5be79e4",
+        "项目说明": "https://github.com/pariskang/CMLM-ZhongJing",
+        "13B DOI": "https://doi.org/10.57967/hf/4831"
       },
       "type": "model_hf",
       "section": "Hugging Face 开源模型（精选）",
-      "year": 2026,
+      "year": 2025,
       "tags": [
         "open-weights",
         "model"
@@ -7396,27 +7520,32 @@
         {
           "repo": "CMLM/ZhongjingGPT1_13B",
           "revision": "305d040d71bb401682c3464339f3d2bed8733d91",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": "auto",
           "declared_license": "other",
           "listing": "adapter",
-          "weight_files": 1
+          "weight_files": 1,
+          "base_model": "baichuan-inc/Baichuan2-13B-Chat",
+          "license_name": "tcm-license",
+          "adapter_bytes": 1665761
         },
         {
           "repo": "CMLM/ZhongJing-2-1_8b",
           "revision": "4174d2755677b5fb3f9339ba6a31cb31d8f4052e",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "other",
           "listing": "adapter",
-          "weight_files": 1
+          "weight_files": 1,
+          "base_model": "Qwen/Qwen1.5-1.8B-Chat"
         }
       ],
       "source_revision": "305d040d71bb401682c3464339f3d2bed8733d91",
-      "license_note": "HF metadata for CMLM/ZhongjingGPT1_13B lists other. Check upstream terms separately.",
-      "summary_zh": "13B 版需先确认访问条件。仲景 2 的 1.8B 版提供增量权重，需配合 Qwen1.5-1.8B-Chat。三处目录的权重、配置和说明文件标识一致，按同一个版本计。",
+      "license_note": "The 13B model card names tcm-license and requires prior permission for commercial and clinical uses. The 1.8B card has its own terms. Check each base separately.",
+      "summary_zh": "13B 版需先接受访问条件。它提供约 1.67 MB 的增量权重，配合 Baichuan2-13B-Chat 使用。1.8B 版搭配 Qwen1.5-1.8B-Chat，三处目录对应同一份增量。",
       "related_ids": [
-        "hf-cmll-zhongjing-13b-merged"
+        "hf-cmll-zhongjing-13b-merged",
+        "zhongjing"
       ],
       "matching_releases": [
         {
@@ -7433,7 +7562,10 @@
           "checked_at": "2026-12-27",
           "files_compared": 3
         }
-      ]
+      ],
+      "access_checked_at": "2026-12-27",
+      "year_basis": "两处 CMLM 发布页均于 2025 年 8 月 6 日更新",
+      "access": "mixed"
     },
     {
       "id": "hf-medchatzh",
@@ -8951,7 +9083,7 @@
       "year": 2026,
       "section": "东亚传统医学",
       "title_zh": "韩医领域嵌入对比学习数据",
-      "summary_zh": "从韩医术语与本体构造的query–positive–negatives（约11.3万对），用于BGE-M3等检索微调",
+      "summary_zh": "113,299 个语义样本各有韩文、汉字、韩汉并列三种写法。先按语义分训练、验证和测试集，再合并三种写法得到 271,917 条训练记录。",
       "tags": [
         "sft",
         "east-asian-tm"
@@ -8960,12 +9092,12 @@
         "数据集": "https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "cnupo23/korean-medicine-embedding-dataset",
           "revision": "8fa43049611a0e5010816c0059068def4f03b745",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "data-files"
@@ -8973,7 +9105,8 @@
       ],
       "source_revision": "8fa43049611a0e5010816c0059068def4f03b745",
       "license_note": "HF metadata for cnupo23/korean-medicine-embedding-dataset lists apache-2.0. Check upstream terms separately.",
-      "access": "public-files"
+      "access": "public-files",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-oasis-kiom",
@@ -13423,17 +13556,32 @@
       "type": "resource",
       "year": 2026,
       "venue": "medRxiv",
-      "summary_zh": "医师修订的汉方问诊基准：74个问诊场景、310条对话级评分标准，评的是问诊应用而不是考试得分",
+      "summary_zh": "预印本按 74 个日语汉方问诊场景和 310 条评分标准评估多轮对话。评测程序与受限题库分别发布，结果不能当成执业资格考试成绩。",
       "tags": [
         "benchmark",
         "evaluation",
         "east-asian-tm"
       ],
       "links": {
-        "DOI": "https://doi.org/10.64898/2026.10.07.26365005"
+        "DOI": "https://doi.org/10.64898/2026.10.07.26365005",
+        "版本记录": "https://doi.org/10.5281/zenodo.23129442",
+        "评测代码": "https://github.com/medicalcloud/kampobench"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "ds-kampobench"
+      ],
+      "paper_title": "From examinations to consultations: a physician-reviewed Japanese benchmark for large language models in traditional Kampo medicine",
+      "doi": "10.64898/2026.10.07.26365005",
+      "authors": [
+        "Hideaki Takata",
+        "Yoshinao Harada",
+        "Hiroki Inoue",
+        "Kazushi Uneda",
+        "Tetsuhiro Yoshino",
+        "Tatsuya Nogami"
+      ]
     },
     {
       "id": "tkm-cpx-agent",
@@ -14089,12 +14237,16 @@
         "评测代码": "https://github.com/medicalcloud/kampobench"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.5281/zenodo.23129442",
       "version": "1.3.0",
       "access": "restricted",
-      "license_note": "cc-by-4.0",
-      "concept_doi": "10.5281/zenodo.22899889"
+      "license_note": "Zenodo names CC BY 4.0 and marks release 1.3.0 files as restricted. Follow the authors’ request to avoid reposting benchmark questions.",
+      "concept_doi": "10.5281/zenodo.22899889",
+      "related_ids": [
+        "kampobench"
+      ],
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-acukg",
@@ -24132,13 +24284,17 @@
         "university"
       ],
       "links": {
-        "主页": "https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm"
+        "主页": "https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm",
+        "仲景项目": "https://github.com/pariskang/CMLM-ZhongJing"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "doctoral",
       "supervision_source": "https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "zhongjing"
+      ]
     },
     {
       "id": "person-wang-haofen",
@@ -24156,13 +24312,17 @@
       ],
       "links": {
         "主页": "https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm",
-        "代码": "https://github.com/pariskang/CMLM-ZhongJing"
+        "代码": "https://github.com/pariskang/CMLM-ZhongJing",
+        "仲景论文": "https://doi.org/10.26599/TST.2025.9010046"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "doctoral",
       "supervision_source": "https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "zhongjing"
+      ]
     },
     {
       "id": "person-lai-xiaobo",
@@ -25359,7 +25519,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "福耀科技大学教授、博士生导师。做健康与中医大模型，仲景 GPT 共同通讯作者。",
+      "summary_zh": "福耀科技大学计算与人工智能学院教授、博士生导师，研究智能医疗与大语言模型。学院确认他是 ZhongJingGPT 共同通讯作者，论文署名为 William Cheng-Chung Chu。",
       "orgs": [
         "福耀科技大学"
       ],
@@ -25368,13 +25528,23 @@
         "university"
       ],
       "links": {
-        "主页": "https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm"
+        "主页": "https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm",
+        "校方报道": "https://cs.fyust.edu.cn/info/1881/4641.htm",
+        "论文": "https://doi.org/10.26599/TST.2025.9010046",
+        "仲景项目": "https://github.com/pariskang/CMLM-ZhongJing"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "doctoral",
       "supervision_source": "https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "name_variants": [
+        "William Cheng-Chung Chu",
+        "Zhengzhong Zhu"
+      ],
+      "related_ids": [
+        "zhongjing"
+      ]
     },
     {
       "id": "person-wang-yiqin",
@@ -64246,7 +64416,7 @@
         {
           "repo": "CMLL/ZhongjingGPT1_13B_merge",
           "revision": "a96f8540b7d23a7c72e66ded2b534a065577864c",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": "auto",
           "listing": "weights",
           "short_label": "13B merge",
@@ -64255,8 +64425,8 @@
       ],
       "license_note": "Gated listing. No licence confirmed from public metadata. Review access and usage conditions with the publisher.",
       "access": "gated",
-      "access_checked_at": "2026-12-26",
-      "summary_zh": "发布页列出 15 个权重分片，需要先确认访问条件。CMLM 另有同名增量权重，不能据此推断两者参数完全一致。",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "CMLL 列出 15 份 BF16 权重分片，配置指向百川。它与 CMLM 的 13B 版使用相同的分词文件。没有公开合并记录能证明两者使用同一份微调权重。",
       "tags": [
         "model",
         "qa"
@@ -64266,7 +64436,7 @@
         "CMLM LoRA": "https://huggingface.co/CMLM/ZhongjingGPT1_13B"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "hf-zhongjing"
       ]
@@ -78050,6 +78220,116 @@
       "status": "published",
       "related_ids": [
         "acubert"
+      ]
+    },
+    {
+      "id": "ds-neijing-sft-v3",
+      "status": "published",
+      "summary_zh": "作者列出 570 条《黄帝内经》相关指令，含 370 个学术情景、50 条核心定义和 150 条模型身份设定。只有第一组涉及 41 篇原文的情景推演。",
+      "verified_at": "2026-12-27",
+      "name": "杏核《黄帝内经》指令集 v3",
+      "type": "dataset",
+      "section": "指令/对话数据集",
+      "tags": [
+        "sft",
+        "ancient-books"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/zsyjsld/neijing-sft-v3",
+        "v1.2": "https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2"
+      },
+      "license_note": "The v3 card lists Apache-2.0. Check the source edition and any third-party inputs separately.",
+      "year": 2026,
+      "date": "2026.07.01",
+      "source_revision": "7e98625a0479fec9785304e81501264893ca1143",
+      "year_basis": "主要发布页的修订时间",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "zsyjsld/neijing-sft-v3",
+          "revision": "7e98625a0479fec9785304e81501264893ca1143",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "declared_license": "apache-2.0",
+          "listing": "data-files"
+        }
+      ],
+      "related_ids": [
+        "ds-neijing-sft"
+      ]
+    },
+    {
+      "id": "hf-cnupo23-korean-medicine",
+      "status": "published",
+      "summary_zh": "发布者在 Qwen3.8-27B 上用韩医文本问答做微调，再合并权重。训练用 159,498 条。模型卡只报告验证损失，尚无按题型划分的测试结果。",
+      "verified_at": "2026-12-27",
+      "name": "韩医文本问答 · cnupo23 的 Qwen3.8-27B 合并版",
+      "type": "model_hf",
+      "venue": "Hugging Face",
+      "orgs": [
+        "cnupo23"
+      ],
+      "section": "Hugging Face 开源模型（精选）",
+      "tags": [
+        "model",
+        "qa",
+        "east-asian-tm"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/cnupo23/qwen3.8-27b-kiom",
+        "底座": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
+      "license_note": "The model card specifies Apache-2.0. Check conditions on the base and underlying material separately. This listing does not establish institutional endorsement.",
+      "year": 2026,
+      "date": "2026.12.09",
+      "source_revision": "be5bf572c032c24c84da9523902d6d2c4975f8db",
+      "year_basis": "主要发布页的修订时间",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "cnupo23/qwen3.8-27b-kiom",
+          "revision": "be5bf572c032c24c84da9523902d6d2c4975f8db",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "declared_license": "apache-2.0",
+          "listing": "weights",
+          "weight_files": 13,
+          "base_model": "Qwen/Qwen3.8-27B",
+          "shards": 12,
+          "auxiliary_weights": 1
+        }
+      ],
+      "related_ids": [
+        "ds-km-classics-qa"
+      ]
+    },
+    {
+      "id": "ds-km-classics-qa",
+      "status": "published",
+      "summary_zh": "模型卡说明共有 200,325 条问答、28 类题目。训练、验证、测试分别为 159,498、20,216 和 20,611 条。未找到独立数据下载页。",
+      "verified_at": "2026-12-27",
+      "name": "韩医药与古文献问答集 · 模型卡统计",
+      "name_variants": [
+        "한의약 및 고문헌 종합 데이터"
+      ],
+      "year": 2026,
+      "year_basis": "模型卡记录年份",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "tags": [
+        "qa",
+        "east-asian-tm"
+      ],
+      "links": {
+        "数据说明": "https://huggingface.co/cnupo23/qwen3.8-27b-kiom"
+      },
+      "license_note": "The weights and underlying data have separate terms. No independent data licence or public download verified.",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-cnupo23-korean-medicine"
       ]
     }
   ]

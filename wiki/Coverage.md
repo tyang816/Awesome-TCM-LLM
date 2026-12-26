@@ -13,8 +13,8 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 412 | 获取条件 Access 412 · 许可备注 Licence notes 412 | 缺访问说明 0 · 缺许可备注 0 |
-| [模型与产品 · Models](Models.md) | 148 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
+| [数据 · Data](Datasets.md) | 414 | 获取条件 Access 414 · 许可备注 Licence notes 414 | 缺访问说明 0 · 缺许可备注 0 |
+| [模型与产品 · Models](Models.md) | 149 | HF 目录 44 条，44 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 223 | 同族号 222 | 族号待查 1 |
 | [人物 · People](People.md) | 608 | 单列校方导师依据 269 | 按年度核招生目录及团队变动 |
 | [论文与工具 · Studies and tools](Papers.md) | 960 | 附代码 65 | 补正式版、撤稿与更正 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 222 patents. 269 profiles have separate supervision evidence. 43 of 43 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 222 patents. 269 profiles have separate supervision evidence. 44 of 44 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -77,11 +77,12 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 31</summary>
+<summary>使用前需核对发布页 · Check with the provider · 32</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
 | FreqYOLO 舌苔目标检测代码与图像资料 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)] |
+| 韩医药与古文献问答集 · 模型卡统计 | 2026-12-27 |  [[数据说明](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] |
 | MTCMB 中医多任务评测基准（知识/推理/安全） | — |  [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)] [[数据存档](https://zenodo.org/records/20465629)] |
 | Open-CRC-TCM 结直肠癌中医多模态研究资料 | — |  [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)] |
 | SQRCD 方剂区分与反事实评测资料 | — |  [[数据集](https://zenodo.org/records/22103254)] [[DOI](https://doi.org/10.5281/zenodo.22103254)] |

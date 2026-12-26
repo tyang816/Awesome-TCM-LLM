@@ -227,6 +227,7 @@
 - **京都藏《韩客治验》转录本** · `可查目录` — 1749 年刊本收朝鲜通信使一行的病例、致谢信及日朝医官问答，可区分患者经历和医者讨论。 [[DOI](https://doi.org/10.5281/zenodo.24400771)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001686)] [[IIIF](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001686/manifest.json)] [[发布版本](https://github.com/poplolioi11/kyoto-rb00001686-kankaku-chigen/releases/tag/v0.2.0)]
 - **牛津藏《皮肤新编》与中英医名表转录本** · `公开记录` · `列出 1 个文件` — 1874 年广州刊本，牛津馆藏号 Sinica 1790。转录保留中英医名、原表位置与疑读处，适合查晚清译名。未附原图，尚未完成人工双校。 [[DOI](https://doi.org/10.5281/zenodo.24147444)] [[馆藏原书](https://digital.bodleian.ox.ac.uk/objects/82eb7f9d-ea3e-4f71-a835-74f2c5164161/)] [[书目](https://east-asian.bodleian.ox.ac.uk/catalog/volume_1541)]
 - **韩医证候与疼痛灾难化量表的语义对齐** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 将量表的不同维度与韩医证候概念进行语义比较，提供图谱、对齐结果和审计记录。匹配结果供提出研究假设，不能说明两种概念在临床上等价。 [[DOI](https://doi.org/10.5281/zenodo.22972963)] [[发布页](https://zenodo.org/records/22972963)] [[各版记录](https://doi.org/10.5281/zenodo.20589259)]
+- **韩医药与古文献问答集 · 模型卡统计** · `核对发布页` — 模型卡说明共有 200,325 条问答、28 类题目。训练、验证、测试分别为 159,498、20,216 和 20,611 条。未找到独立数据下载页。 [[数据说明](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)]
 - **日本汉方与其他用药的共同报告分析** · `访问受限` · `CC BY 4.0` — 研究整理日本自发报告库中的共同报告信号，涉及分析代码、词表和补充表。两个版本同属一项，文件均受限。共同报告频次不能用作发生率或因果证据。 [[DOI](https://doi.org/10.5281/zenodo.25513132)] [[发布页](https://zenodo.org/records/25513132)] [[前一版](https://doi.org/10.5281/zenodo.25476631)] [[各版记录](https://doi.org/10.5281/zenodo.25218755)]
 - **东亚医学协会针灸经络图版库** · `公开图像目录` — 按经络横向比较不同年代的图版。目录列出王执中、滑伯仁、张介宾等五组来源，时间从 1220 年到 1950 年。图版与底本的使用条件应逐件核查。 [[网站](https://aeam.jp/keiraku/)]
 - **东亚医学协会医学古典文本** · `可查目录` — 日本东亚医学协会的古典文本目录。可按书名查《素问》《灵枢》《金匮要略》《难经》等。引用前需再查底本、转录方式与具体版本。 [[网站](https://aeam.jp/koten/)] [[原始文件](https://aeam.jp/wp/wp-content/uploads/2024/03/shanghanlun.pdf)]
@@ -235,7 +236,7 @@
 - **TibMed-CSP 藏医病历结构化与术语对照** · `文件可见` · `CC BY 4.0` · `列出 2 个文件` — 发布说明列出藏医文本结构化的参考实现、模型检查点和 4,826 份记录，分两个压缩包。此处仅收题录，未检查个体记录或确认可用授权。 [[版本 DOI](https://doi.org/10.5281/zenodo.24151220)]
 - **千叶大学藏《脉诀简略》数字转录本** · `公开记录` — 1680 年刊本以汉字和片假名解释脉诊术语，目录题名与卷首题名不同。转录者保留异名并记录夹页正反面的位置。AI 辅助转录未完成人工通校，原图需另查馆藏。 [[DOI](https://doi.org/10.5281/zenodo.25646808)] [[原书目录](https://kokusho.nijl.ac.jp/biblio/300055146)] [[馆藏](https://alc.chiba-u.jp/c-arc/koisho/)]
 - **千叶大学藏《脉学辑要》数字转录本** · `公开记录` — 三卷合订，序署 1795 年。转录本把脉名、历代医家引文及编者按语与原图位置对应，便于核查引文出处。AI 辅助转录仍有疑读，馆藏影像没有随附。 [[DOI](https://doi.org/10.5281/zenodo.25465224)] [[原书目录](https://kokusho.nijl.ac.jp/biblio/300054564)] [[馆藏](https://alc.chiba-u.jp/c-arc/koisho/)]
-- **韩医领域嵌入对比学习数据** · `文件可见` — 从韩医术语与本体构造的query–positive–negatives（约11.3万对），用于BGE-M3等检索微调 [[数据集](https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset)]
+- **韩医领域嵌入对比学习数据** · `文件可见` — 113,299 个语义样本各有韩文、汉字、韩汉并列三种写法。先按语义分训练、验证和测试集，再合并三种写法得到 271,917 条训练记录。 [[数据集](https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset)]
 - **医师修订的汉方问诊基准** · `访问受限` — 日语汉方问诊评测包含 74 个场景和 310 条评分标准。参考回答由模型起草、医师修订，不宜当作医师独立答题基线。1.3.0 版代码可查，Zenodo 文件当前受限。 [[论文](https://doi.org/10.64898/2026.10.07.26365005)] [[版本记录](https://doi.org/10.5281/zenodo.23129442)] [[评测代码](https://github.com/medicalcloud/kampobench)]
 - **日本 JADER 汉方共同报告分组统计** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 按利尿剂类别整理 2,538 份符合研究标准的自发报告。存档含汇总计数和核验脚本。共同报告情况不能用来计算用药者的实际风险或证明因果关系。 [[版本 DOI](https://doi.org/10.5281/zenodo.25384209)]
 - **千叶大学藏《医学玄旨》数字转录本** · `公开记录` — 1728 年刊本分上下两册，包含脉诊和医学图式。转录者把文字定位到 69 幅原图，另标存疑字和作者名异文。AI 辅助转录尚未完成全文人工校订，原图请查馆藏。 [[DOI](https://doi.org/10.5281/zenodo.25432088)] [[原书目录](https://kokusho.nijl.ac.jp/biblio/300055451)] [[馆藏](https://alc.chiba-u.jp/c-arc/koisho/)]
@@ -369,8 +370,9 @@
 
 ## 指令/对话数据集
 
+- **杏核《黄帝内经》指令集 v3** · `文件可见` — 作者列出 570 条《黄帝内经》相关指令，含 370 个学术情景、50 条核心定义和 150 条模型身份设定。只有第一组涉及 41 篇原文的情景推演。 [[数据集](https://huggingface.co/datasets/zsyjsld/neijing-sft-v3)] [[v1.2](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)]
 - **HSQ-TD（健身气功指令微调数据集）** · `公开记录` · `CC BY-NC-SA 4.0` — 数据登记页介绍了健身气功相关的 57,843 条微调指令。样本由教材和文献整理而来，复用前需区分数据集许可和原始教材权利。 [[数据集](https://doi.org/10.57760/sciencedb.35843)]
-- **黄帝内经SFT指令集** · `文件可见` — 杏核配套约2009条内经相关指令数据，含thinking/output字段 [[数据集](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)]
+- **黄帝内经SFT指令集** · `文件可见` — v1.2 与杏核 1.2 模型配套。该数据页列出一份 JSONL 文件，未独立注明许可。请勿把 v3 公布的 570 条或其许可套到此版。 [[数据集](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)] [[v3](https://huggingface.co/datasets/zsyjsld/neijing-sft-v3)]
 - **TriCM-DF Acupuncture Corpus** · `文件可见` — 面向中医大模型的专家审核指令语料，在针灸子领域按共识、专家经验和感知三个维度发布；仓库公开文本表，图像和视频文件不随包提供。 [[数据集](https://huggingface.co/datasets/Shutcm-TCME/TriCMDF)]
 - **TCMNSCLC 非小细胞肺癌中医推理真实世界数据集** · `需确认访问条件` — TCMNSCLC 也称 TCM4NSCLC。共 3,790 条就诊记录，按训练、验证和测试分为 3,032、379 和 379 条。重复就诊可能来自同一人。引用时请分开注明论文与数据版本。 [[数据集](https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC)] [[DOI](https://doi.org/10.5281/zenodo.21027568)] [[研究论文](https://doi.org/10.1038/s41597-026-07912-x)] [[平台 DOI](https://doi.org/10.57967/hf/7948)] [[存档说明](https://zenodo.org/records/21027568)]
 - **TCM Medical Case Commentary Generation** · `访问受限` — 面向中医医案评注生成任务。发布方说明包括 510 条标准化原始医案以及配套评注，数据登记为受限访问。 [[数据集](https://doi.org/10.57760/sciencedb.j00133.00679)]
@@ -388,7 +390,7 @@
 - **TCM_19W_DataSet-SFT (part)** · `仅样本或子集` — 数据卡写明这是非网络来源的高质量中医指令微调数据的一部分，仓库文件为 TCM19W_Part1.json。 [[数据集](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMChat-dataset-600k 中药知识问答与推荐指令数据** · `文件可见` [[数据集](https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k)]
 - **中国药典指令数据集** · `文件可见` — 扁仓项目单列的药典任务目录，覆盖知识问答和处方书写。题目源自《中国药典》一部，原书和派生数据的使用条件需分别确认。 [[数据](https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM)] [[论文](https://arxiv.org/abs/2411.11027)]
-- **中医药指令数据集 ShenNong_TCM_Dataset** · `文件可见` [[数据集](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
+- **中医药指令数据集 ShenNong_TCM_Dataset** · `文件可见` — 项目依据中医知识图谱生成 11 万余条指令。v0.2 的同一数据文件出现在 7 个目录中，其中一处许可标签不同。请按原发布页核对来源。 [[数据集](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)] [[生成方法](https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM)] [[知识图谱](https://github.com/ywjawmw/TCM_KG)]
 - **MedChatZH 中医问诊数据集** · `文件可见` — 项目分别列出约 76.4 万条医学指令对话和 200 万条医学与通用混合对话。两组可能重合。项目声明限非商业研究使用。 [[代码](https://github.com/tyang816/MedChatZH)] [[数据集](https://huggingface.co/datasets/tyang816/MedChatZH)] [[配套论文](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
 - **中文医疗在线问诊数据集 ChatMed_Consult_Dataset（110,113 条）** · `文件可见` — 中文在线问诊数据，110,113 条。问题来自问诊网站，回答是 GPT-3.5 写的。 [[数据集](https://huggingface.co/datasets/michaelwzhu/ChatMed_Consult_Dataset)]
 - **CMtMedQA 仲景真实多轮医患对话（约 7 万条）** · `文件可见` — 项目报告约 7 万条中文医患多轮对话。另列千条测试题，其中 200 条涉及医疗问答安全。用于研究追问与对话评估，覆盖一般医学，不能当作纯中医语料。 [[数据集](https://huggingface.co/datasets/Suprit/CMtMedQA)] [[项目说明](https://github.com/SupritYoung/Zhongjing)] [[配套论文](https://doi.org/10.1609/aaai.v38i17.29907)]
