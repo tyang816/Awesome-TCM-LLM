@@ -6796,3 +6796,27 @@ ds-acupuncture-motion-cfa:
 ds-tongue-segmentation-ml-zenodo:
   name_en: Dataset---Research on Tongue Image Segmentation and Classification Methods Based on Deep Learning and Machine Learning
   summary_en: This tongue segmentation and classification record lists one file. Image counts, annotation format and training splits are unspecified, so the metadata alone cannot support a benchmark comparison.
+paper-pmid-20840903:
+  name_en: An optimized tongue image color correction scheme
+  summary_en: The authors compare regression and neural mapping methods, then check color consistency on a color chart and tongue images from different devices.
+paper-tdccn-tongue-color:
+  name_en: 'TDCCN: A Two-Phase Deep Color Correction Network for Traditional Chinese Medicine Tongue Images'
+  summary_en: TDCCN first maps captured colors to a standard illumination reference, then addresses perceptual differences in a second stage.
+paper-pmid-41295098:
+  name_en: A Deep Regression Model for Tongue Image Color Correction Based on CNN
+  summary_en: TococoNet learns from five simulated color casts and combines features across image scales. The evaluation concerns image fidelity and color difference.
+paper-pmid-41601873:
+  name_en: 'Tongue image analysis for accurate prediction of nutritional risk screening in cancer patients during radiochemotherapy: a feature selection network and aliasing attention mechanism approach'
+  summary_en: The authors used 672 tongue images from 470 participants to study nutritional risk scores. The article appeared online in January 2026. The April correction addresses affiliations.
+paper-pmid-36873141:
+  name_en: Application of machine learning in Chinese medicine differentiation of dampness-heat pattern in patients with type 2 diabetes mellitus
+  summary_en: The study compares six learning approaches against practitioner labels using 1,021 questionnaire samples from ten sites. A separately licensed Zenodo record lists data and code.
+paper-pmid-40847552:
+  name_en: 'Predicting acupuncture efficacy for neck pain based on functional connectivity features: a machine learning study'
+  summary_en: The study uses a support vector machine and pretreatment functional connectivity to examine differences in response among 80 participants. Figshare lists four supporting documents and no raw scans.
+paper-pmid-27145869:
+  name_en: In silico identification of anti-cancer compounds and plants from traditional Chinese medicine database
+  summary_en: The authors prioritize compounds in a Chinese medicine database using chemical structure and screening records. Refer to the corrected compound column in Table 1 before reusing the rankings.
+paper-pmid-28418441:
+  name_en: An integrated anti-arrhythmic target network of compound Chinese medicine Wenxin Keli revealed by combined machine learning and molecular pathway analysis
+  summary_en: The study combines predicted compound–target associations with pathway information to prioritize hypotheses about Wenxin Keli. Consult the journal correction alongside the original article.

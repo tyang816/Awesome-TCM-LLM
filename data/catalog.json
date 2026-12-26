@@ -47419,6 +47419,186 @@
       "access": "open",
       "license_note": "Zenodo record: CC BY 4.0. Check any file-specific terms separately.",
       "concept_doi": "10.5281/zenodo.15240588"
+    },
+    {
+      "id": "paper-pmid-20840903",
+      "name": "An optimized tongue image color correction scheme",
+      "title_zh": "不同相机拍出的舌像如何统一颜色",
+      "type": "resource",
+      "year": 2010,
+      "venue": "IEEE Trans Inf Technol Biomed",
+      "doi": "10.1109/titb.2010.2076378",
+      "summary_zh": "研究比较多项式回归、岭回归、支持向量回归和神经网络等方法，再用色卡和舌像检查不同相机的颜色偏差。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/titb.2010.2076378",
+        "Europe PMC": "https://europepmc.org/article/MED/20840903"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Metadata only. The index does not specify a reuse license. See IEEE terms."
+    },
+    {
+      "id": "paper-tdccn-tongue-color",
+      "name": "TDCCN: A Two-Phase Deep Color Correction Network for Traditional Chinese Medicine Tongue Images",
+      "title_zh": "TDCCN 分两步校正中医舌像颜色",
+      "type": "resource",
+      "year": 2020,
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app10051784",
+      "summary_zh": "研究把色偏分成两部分。第一步让照片接近标准照明条件下的颜色，第二步再调整人眼感受到的色差。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/app10051784",
+        "论文": "https://www.mdpi.com/2076-3417/10/5/1784"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Article: CC BY 4.0. Check the source images separately."
+    },
+    {
+      "id": "paper-pmid-41295098",
+      "name": "A Deep Regression Model for Tongue Image Color Correction Based on CNN",
+      "title_zh": "TococoNet 用卷积网络校正舌像偏色",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Journal of Imaging",
+      "doi": "10.3390/jimaging11110381",
+      "summary_zh": "同一舌像在不同拍摄条件下颜色会变。研究模拟五种常见偏色，用编码器和解码器融合不同尺度的图像特征，再比较校正前后的色差。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/jimaging11110381",
+        "Europe PMC": "https://europepmc.org/article/MED/41295098"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Underlying image permissions are separate."
+    },
+    {
+      "id": "paper-pmid-41601873",
+      "name": "Tongue image analysis for accurate prediction of nutritional risk screening in cancer patients during radiochemotherapy: a feature selection network and aliasing attention mechanism approach",
+      "title_zh": "用舌像研究放化疗期间的营养风险评分",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Frontiers in Nutrition",
+      "doi": "10.3389/fnut.2025.1752250",
+      "summary_zh": "研究使用 470 名受试者的 672 张舌像，考察能否从图像估计营养风险评分。期刊于 2026 年 1 月在线发表，4 月更正部分作者单位。",
+      "tags": [
+        "tongue",
+        "clinical",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fnut.2025.1752250",
+        "Europe PMC": "https://europepmc.org/article/MED/41601873",
+        "更正": "https://doi.org/10.3389/fnut.2026.1846974"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the paper. No permission to redistribute patient images is inferred."
+    },
+    {
+      "id": "paper-pmid-36873141",
+      "name": "Application of machine learning in Chinese medicine differentiation of dampness-heat pattern in patients with type 2 diabetes mellitus",
+      "title_zh": "从问卷信息辨识 2 型糖尿病湿热证",
+      "type": "resource",
+      "year": 2023,
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2023.e13289",
+      "summary_zh": "研究汇集十家医疗机构的 1,021 份有效样本，比较六种机器学习方法与医师辨证结果的一致程度。数据和代码另见同名 Zenodo 记录。",
+      "tags": [
+        "syndrome",
+        "machine-learning",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.heliyon.2023.e13289",
+        "Europe PMC": "https://europepmc.org/article/MED/36873141",
+        "数据集": "https://doi.org/10.5281/zenodo.7053152"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Article: CC BY-NC-ND per Europe PMC. Zenodo record: CC BY 4.0."
+    },
+    {
+      "id": "paper-pmid-40847552",
+      "name": "Predicting acupuncture efficacy for neck pain based on functional connectivity features: a machine learning study",
+      "title_zh": "用治疗前脑功能连接研究颈痛针灸反应",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Annals of Medicine",
+      "doi": "10.1080/07853890.2025.2548388",
+      "summary_zh": "研究以 80 名颈痛受试者的脑功能连接特征训练支持向量机，考察针灸后的反应差异。Figshare 列出四份补充文档，未列出原始影像文件。",
+      "tags": [
+        "acupuncture",
+        "machine-learning",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1080/07853890.2025.2548388",
+        "Europe PMC": "https://europepmc.org/article/MED/40847552",
+        "补充材料": "https://doi.org/10.6084/m9.figshare.29972938.v1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Article: CC BY-NC per Europe PMC. Figshare v1 supplementary documents: CC BY 4.0."
+    },
+    {
+      "id": "paper-pmid-27145869",
+      "name": "In silico identification of anti-cancer compounds and plants from traditional Chinese medicine database",
+      "title_zh": "从中药数据库筛选候选化合物",
+      "type": "resource",
+      "year": 2016,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/srep25462",
+      "summary_zh": "研究按化学结构和已有筛选记录对中药数据库里的化合物排序。引用表 1 前需查看勘误，原表的化合物一列有误。计算筛选仅提供候选线索。",
+      "tags": [
+        "herbal",
+        "history",
+        "cheminformatics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/srep25462",
+        "Europe PMC": "https://europepmc.org/article/MED/27145869",
+        "更正": "https://doi.org/10.1038/srep34972"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check the database terms separately."
+    },
+    {
+      "id": "paper-pmid-28418441",
+      "name": "An integrated anti-arrhythmic target network of compound Chinese medicine Wenxin Keli revealed by combined machine learning and molecular pathway analysis",
+      "title_zh": "用机器学习梳理稳心颗粒的候选靶点",
+      "type": "resource",
+      "year": 2017,
+      "venue": "Molecular BioSystems",
+      "doi": "10.1039/c7mb00003k",
+      "summary_zh": "研究把机器学习预测的成分与靶点关系和通路信息放在一起，分析哪些关联值得进一步研究。引用时请同时核对期刊更正。",
+      "tags": [
+        "herbal",
+        "history",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1039/c7mb00003k",
+        "Europe PMC": "https://europepmc.org/article/MED/28418441",
+        "更正": "https://doi.org/10.1039/c7mb90035j"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Metadata only for the article. RSC lists CC BY 3.0 for the correction."
     }
   ]
 }
