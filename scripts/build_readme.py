@@ -642,10 +642,26 @@ def compact_model_links(entry: dict, lang: str) -> str:
         if entry.get("id") == "medchatzh"
         else ((paper, labels[0]), (weight, labels[1]), (code, labels[2]), (data, labels[3]))
     )
+    publication = first_link(links, ("正式发表", "Published"))
+    if publication and publication != paper:
+        label = labels[0]
+        if paper and "arxiv.org/" in paper.lower():
+            label = "预印本" if lang == "zh" else "Preprint"
+        ordered = (
+            (publication, "正式发表" if lang == "zh" else "Published"),
+            (paper, label),
+            *ordered[1:],
+        )
+    extras = (
+        (links.get("预训练数据"), "预训练数据" if lang == "zh" else "Pretraining data"),
+        (first_link(links, ("指令数据", "SFT数据")), "指令数据" if lang == "zh" else "SFT data"),
+    )
     parts = []
-    for url, label in ordered:
-        if url:
+    seen = set()
+    for url, label in (*ordered, *extras):
+        if url and url not in seen:
             parts.append(f"[{label}]({url})")
+            seen.add(url)
     return " · ".join(parts) if parts else "—"
 
 

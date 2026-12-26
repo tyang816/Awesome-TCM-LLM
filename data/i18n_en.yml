@@ -117,7 +117,7 @@ opentcm:
 rag-cpmf:
   summary_en: Multi-LLM verification + RAG for Chinese patent medicine recommendation, with a living public CPM dataset.
 shizhengpt:
-  summary_en: Multimodal TCM LLM supporting the four diagnoses (inspection, auscultation-olfaction, inquiry, palpation).
+  summary_en: ShizhenGPT combines text, images, audio and physiological signals. The paper reports examination and visual tasks for TCM. Both the 2025 preprint and 2026 EMNLP Findings publication are linked.
   orgs_en:
   - The Chinese University of Hong Kong, Shenzhen et al.
 tcm-llm-acu-eval:
@@ -6689,3 +6689,39 @@ paper-pmid-35392154:
 paper-pmid-34671408:
   name_en: Natural Language Processing Algorithms for Normalizing Expressions of Synonymous Symptoms in Traditional Chinese Medicine
   summary_en: The authors compare generation and classification approaches for mapping symptom synonyms to standard expressions. A BERT classifier performed best among the four models on the study data.
+ds-tcmphal:
+  name_en: 'TCMPHal: A Large-scale Dataset for Hallucination Detection in Traditional Chinese Medicine Pharmacy'
+  summary_en: TCMPHal contains 10,000 TCM pharmacy questions and answers with hallucination labels. The study compares baseline, knowledge-assisted and search-assisted settings. The repository provides data and scripts. Data reuse terms remain unconfirmed.
+ccl25-tcm-augmentation:
+  name_en: 'CCL25-Eval Task 9: Few-shot data augmentation for TCM pattern identification and prescription generation'
+  summary_en: This system report combines lexical augmentation and controlled text generation before LoRA fine-tuning. It reports separate scores for pattern and disease identification and for prescription recommendation.
+ccl25-tcm-retrieval:
+  name_en: 'CCL25-Eval Task 9: Retrieval-augmented language models for pattern identification and prescription generation'
+  summary_en: Three tuned models vote on disease and pattern labels. For the prescription task, retrieval supplies a candidate set. The report separates the training procedures used for the two tasks.
+ccl25-tcm-instruction:
+  name_en: 'CCL25-Eval Task 9: Instruction tuning for disease and pattern identification and herbal prescription generation'
+  summary_en: This submission uses Qwen2.5-7B-Instruct and Qwen3-4B. A validation split guides the training duration before LoRA fine-tuning on the full training set for the shared tasks.
+ccl25-tcm-multitask:
+  name_en: 'System Report for CCL25-Eval Task 9: Leveraging Chain-of-Thought and Multi-task Learning for Optimized Traditional Chinese Medicine Diagnosis and Treatment'
+  summary_en: This shared-task system reuses context across pattern identification, disease classification and prescription generation. It describes how examples from the three stages are combined for multitask training.
+paclic-viherbqa:
+  name_en: 'ViHerbQA: A Robust QA Model for Vietnamese Traditional Herbal Medicine'
+  summary_en: The team used 745 articles to generate over 200,000 question–answer pairs for ViT5 in open- and closed-book settings. The project lists MIT for its code and asks researchers to contact the authors for data.
+ccl23-tcm-palpation:
+  name_en: On Corpus Construction and Joint Modeling for Clinical Pulse Feeling and Palpation Information Extraction and Lexical Analysis of Traditional Chinese Medicine
+  summary_en: The study builds annotation guidelines for palpation findings, word segmentation and part-of-speech tagging using over 10,000 clinical records. A shared encoder links the three tasks.
+rocling22-tcm-ner:
+  name_en: RoBERTa-based Traditional Chinese Medicine Named Entity Recognition Model
+  summary_en: The authors annotate medicine and disease names in 1,097 articles and compare language models for entity recognition. The paper explains how name lists support span labeling.
+ccl22-tcm-four-diagnostics:
+  name_en: Four Diagnostic Description Extraction in Clinical Records of Traditional Chinese Medicine with Batch Data Oversampling
+  summary_en: The researchers adapt a language model to unlabeled clinical notes, then oversample infrequent categories in training batches. The paper reports extraction performance for rare categories separately.
+coling18-t-know:
+  name_en: 'T-Know: a Knowledge Graph-based Question Answering and Information Retrieval System for Traditional Chinese Medicine'
+  summary_en: T-Know extracts relations from sources including classics, textbooks and guidelines. It supports follow-up questions and maps search terms to medical vocabulary. Availability of the original demo is unconfirmed.
+bionlp12-tcm-symptom-names:
+  name_en: A Preliminary Work on Symptom Name Recognition from Free-Text Clinical Records of Traditional Chinese Medicine using Conditional Random Fields and Reasonable Features
+  summary_en: This study uses conditional random fields to identify symptom names in free-text Chinese medicine records. It examines how lexical and positional features affect recognition.
+bionlp11-thaiherbminer:
+  name_en: 'ThaiHerbMiner: A Thai Herbal Medicine Mining and Visualizing Tool'
+  summary_en: ThaiHerbMiner uses herb names to find PubMed records and visualize relations mined from the texts. It illustrates how to explore links between Thai herbal knowledge and biomedical literature.

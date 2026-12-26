@@ -1266,8 +1266,8 @@
       "id": "shizhengpt",
       "name": "ShizhenGPT",
       "year": 2025,
-      "venue": "arXiv",
-      "summary_zh": "中医多模态大模型，支持望闻问切",
+      "venue": "arXiv 2025 / Findings of EMNLP 2026",
+      "summary_zh": "模型结合文本、图像、声音与生理信号。论文报告了中医资格考试及药材和望诊图像评测。保留 2025 年预印本，另附 2026 年正式论文。",
       "orgs": [
         "香港中文大学(深圳)等"
       ],
@@ -1281,11 +1281,13 @@
         "代码": "https://github.com/FreedomIntelligence/ShizhenGPT",
         "模型": "https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni",
         "预训练数据": "https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT",
-        "指令数据": "https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT"
+        "指令数据": "https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT",
+        "正式发表": "https://aclanthology.org/2026.findings-emnlp.2037/"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-07-19"
+      "verified_at": "2026-12-26",
+      "doi": "10.18653/2026.findings-emnlp.2037"
     },
     {
       "id": "tcm-llm-acu-eval",
@@ -46580,6 +46582,265 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "license_note": "Europe PMC: CC BY"
+    },
+    {
+      "id": "ds-tcmphal",
+      "name": "TCMPHal",
+      "title_zh": "TCMPHal 中药学问答幻觉检测数据集",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "LREC",
+      "summary_zh": "作者公开 1 万组带幻觉标注的中药学问答，并比较了直接回答、提供知识和引入搜索结果三种条件。仓库含数据和检测脚本，页面未明确数据复用许可。",
+      "tags": [
+        "dataset",
+        "benchmark",
+        "llm",
+        "safety"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2026.lrec-1.552/",
+        "数据与代码": "https://github.com/hanninaa/TCMP",
+        "会议": "https://lrec.elra.info/lrec2026-main-552"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "section": "评测基准",
+      "doi": "10.63317/2889b9sdvrsm",
+      "license_note": "仓库未明确数据复用许可，请向发布者确认。"
+    },
+    {
+      "id": "ccl25-tcm-augmentation",
+      "name": "CCL25-Eval任务9系统报告:中医辨证辨病及处方生成中的少样本数据增强方法",
+      "title_zh": "少量已标注病历怎样扩展成训练样本",
+      "type": "resource",
+      "year": 2025,
+      "venue": "CCL 2025 Eval",
+      "summary_zh": "参赛团队用两种方式扩展已有样本，一种改写词语，另一种让模型按要求生成文本。随后用 LoRA 微调，分别评估辨证辨病和处方推荐两项任务。",
+      "tags": [
+        "llm",
+        "prescription"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2025.ccl-2.41/",
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "related_ids": [
+        "tcm-tbosd"
+      ]
+    },
+    {
+      "id": "ccl25-tcm-retrieval",
+      "name": "CCL25-Eval任务9系统报告:一种面向中医辨证与处方生成任务的检索增强大模型方法",
+      "title_zh": "三个模型投票和相似病例检索各能解决什么问题",
+      "type": "resource",
+      "year": 2025,
+      "venue": "CCL 2025 Eval",
+      "summary_zh": "团队让三个模型投票判断病名和证型，再从相似记录中检索候选处方。论文分别说明两项任务的训练方式，可与同一评测中的直接生成方法对照。",
+      "tags": [
+        "rag",
+        "llm",
+        "prescription"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2025.ccl-2.42/",
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "related_ids": [
+        "tcm-tbosd"
+      ]
+    },
+    {
+      "id": "ccl25-tcm-instruction",
+      "name": "CCL25-Eval 任务9系统报告:基于大模型及指令微调方法的中医辨证辨病及中药处方生成研究",
+      "title_zh": "将辨证辨病与处方生成分开微调",
+      "type": "resource",
+      "year": 2025,
+      "venue": "CCL 2025 Eval",
+      "summary_zh": "参赛报告用 Qwen2.5-7B-Instruct 和 Qwen3-4B 分别探索两项任务，先在验证集上比较训练轮数，再利用完整训练集微调。适合查看小模型如何适配这项评测。",
+      "tags": [
+        "llm",
+        "prescription"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2025.ccl-2.43/",
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "related_ids": [
+        "tcm-tbosd"
+      ]
+    },
+    {
+      "id": "ccl25-tcm-multitask",
+      "name": "System Report for CCL25-Eval Task 9: Leveraging Chain-of-Thought and Multi-task Learning for Optimized Traditional Chinese Medicine Diagnosis and Treatment",
+      "title_zh": "把辨证、辨病和处方生成串成多轮对话",
+      "type": "resource",
+      "year": 2025,
+      "venue": "CCL 2025 Eval",
+      "summary_zh": "团队把三个阶段放入同一段对话，后续阶段沿用前面的判断。论文还说明如何合并三项任务的训练样本，适合研究前一步错误对后续输出的影响。",
+      "tags": [
+        "reasoning",
+        "llm",
+        "prescription"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2025.ccl-2.44/",
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "related_ids": [
+        "tcm-tbosd"
+      ]
+    },
+    {
+      "id": "paclic-viherbqa",
+      "name": "ViHerbQA: A Robust QA Model for Vietnamese Traditional Herbal Medicine",
+      "title_zh": "ViHerbQA 越南传统草药问答模型",
+      "type": "resource",
+      "year": 2024,
+      "venue": "PACLIC 2024",
+      "summary_zh": "作者从 745 篇草药文章生成逾 20 万组问答，用 ViT5 比较提供参考资料和仅凭模型回答两种场景。项目代码标注 MIT，获取数据需要联系作者。",
+      "tags": [
+        "llm",
+        "herbal",
+        "southeast-asian-tm"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2024.paclic-1.45/",
+        "代码": "https://github.com/queenley/ViHerbQA"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "MIT applies to the code. Dataset available by request."
+    },
+    {
+      "id": "ccl23-tcm-palpation",
+      "name": "中医临床切诊信息抽取与词法分析语料构建及联合建模方法(On Corpus Construction and Joint Modeling for Clinical Pulse Feeling and Palpation Information Extraction and Lexical Analysis of Traditional Chinese Medicine)",
+      "title_zh": "中医病历的切诊描述怎样标注和抽取",
+      "type": "resource",
+      "year": 2023,
+      "venue": "CCL 2023",
+      "summary_zh": "研究以一万多条中医临床记录为基础，同时标注切诊信息、分词和词性，并在三个任务间共享编码器。可用来比较不同标注任务怎样相互补充。",
+      "tags": [
+        "extract",
+        "pulse",
+        "nlp"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2023.ccl-1.31/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。"
+    },
+    {
+      "id": "rocling22-tcm-ner",
+      "name": "RoBERTa-based Traditional Chinese Medicine Named Entity Recognition Model",
+      "title_zh": "从中文文章中识别中药名和疾病名",
+      "type": "resource",
+      "year": 2022,
+      "venue": "ROCLING 2022",
+      "summary_zh": "团队整理 1,097 篇文章，标注药名和疾病名的起止位置，再比较多种语言模型。论文可用于了解药名词表怎样与实体识别任务结合。",
+      "tags": [
+        "extract",
+        "nlp",
+        "herbal"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2022.rocling-1.8/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。"
+    },
+    {
+      "id": "ccl22-tcm-four-diagnostics",
+      "name": "基于批数据过采样的中医临床记录四诊描述抽取方法(Four Diagnostic Description Extraction in Clinical Records of Traditional Chinese Medicine with Batch Data Oversampling)",
+      "title_zh": "怎样减少模型漏掉少见的四诊描述",
+      "type": "resource",
+      "year": 2022,
+      "venue": "CCL 2022",
+      "summary_zh": "研究先用未标注病历让模型熟悉中医用语，再让少见类别更频繁地出现在训练批次里。实验分别检查了少见类别和整体的抽取表现。",
+      "tags": [
+        "extract",
+        "nlp"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/2022.ccl-1.55/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。"
+    },
+    {
+      "id": "coling18-t-know",
+      "name": "T-Know: a Knowledge Graph-based Question Answering and Information Retrieval System for Traditional Chinese Medicine",
+      "title_zh": "T-Know 中医知识图谱问答与检索系统",
+      "type": "resource",
+      "year": 2018,
+      "venue": "COLING 2018",
+      "summary_zh": "研究把医籍、教材和指南中的关系整理成图谱。用户可提问或继续追问，检索时系统还会将日常说法转换为医学术语。论文介绍系统设计，未核实在线演示是否仍可使用。",
+      "tags": [
+        "kg",
+        "tool"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/C18-2004/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。"
+    },
+    {
+      "id": "bionlp12-tcm-symptom-names",
+      "name": "A Preliminary Work on Symptom Name Recognition from Free-Text Clinical Records of Traditional Chinese Medicine using Conditional Random Fields and Reasonable Features",
+      "title_zh": "早期中医病历研究如何识别症状名称",
+      "type": "resource",
+      "year": 2012,
+      "venue": "BioNLP 2012",
+      "summary_zh": "研究用条件随机场从自由书写的病历中找出症状名称，比较字词和位置等特征对识别结果的影响。可作为今天评估病历信息抽取方法的早期对照。",
+      "tags": [
+        "extract",
+        "nlp",
+        "history"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/W12-2428/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "ACL materials before 2016: CC BY-NC-SA 3.0. Check separately for underlying data."
+    },
+    {
+      "id": "bionlp11-thaiherbminer",
+      "name": "ThaiHerbMiner: A Thai Herbal Medicine Mining and Visualizing Tool",
+      "title_zh": "ThaiHerbMiner 泰国草药文献关系可视化",
+      "type": "resource",
+      "year": 2011,
+      "venue": "BioNLP 2011",
+      "summary_zh": "系统以泰国草药名称检索 PubMed 文献，再从文字中提取关系并可视化。它展示了一种跨语言传统医药资料整理方法，文献关联仍需回到原文核查。",
+      "tags": [
+        "herbal",
+        "tool",
+        "history",
+        "southeast-asian-tm"
+      ],
+      "links": {
+        "论文": "https://aclanthology.org/W11-0225/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "ACL materials before 2016: CC BY-NC-SA 3.0. Check separately for underlying data."
     }
   ]
 }

@@ -178,6 +178,7 @@
 - **WHO TCM Terminology LLM Evaluation Set** — 用于评估大模型充当中医术语评价者的数据，DataCite 说明含 376 条来自 2022 年 WHO 中医国际标准术语的术语对照。 [[数据集](https://zenodo.org/records/21852353)]
 - **TongueBench** — 2,694 张舌象、22 个标签；比较 9 个多模态模型、3 种提示策略及重复输出稳定性，配有图像数据和推理/评分示例。 [[DOI](https://doi.org/10.3389/frai.2026.1943004)] [[代码](https://github.com/mengyiha/TongueBench-Open)] [[数据集](https://zenodo.org/records/20701288)]
 - **TCWMSDT：面向脾胃病中西医辨证论治任务的大模型多维度评测框架** — TCWMSDT（Traditional Chinese and Western Medicine Benchmark for Syndrome Differentiation Task）是开源（Apache-2。 [[GitHub](https://github.com/DYJG-research/TCWMSDT)]
+- **TCMPHal 中药学问答幻觉检测数据集** — 作者公开 1 万组带幻觉标注的中药学问答，并比较了直接回答、提供知识和引入搜索结果三种条件。仓库含数据和检测脚本，页面未明确数据复用许可。 [[论文](https://aclanthology.org/2026.lrec-1.552/)] [[数据与代码](https://github.com/hanninaa/TCMP)] [[会议](https://lrec.elra.info/lrec2026-main-552)]
 - **从病机到处方的真实病历推理基准** — 2000份多中心电子病历，检验模型能否按病例证据完成从病因病机到处方的推理 [[论文](https://arxiv.org/abs/2610.04215)]
 - **TCM-DiagCommit** — 基于 TCM-SD 的 1,834 个源病例、148 个证候标签，构造 23,842 条任务记录；以固定三阶段信息披露评测证候辨别、证据利用及作出/延缓诊断的决策，提供数据和评分代码。 [[论文](https://arxiv.org/abs/2610.37243)] [[代码](https://github.com/Ethan-ai637/TCM-DiagCommit)] [[数据集](https://github.com/Ethan-ai637/TCM-DiagCommit/tree/main/data)]
 - **TCM-BEST4SDT 辨证论治及知识、伦理与安全评测** — 600 条评测样本：300 条辨证论治病例，以及中医基础知识、医学伦理和内容安全各 100 题；涵盖 27 个评价维度。 [[数据集](https://github.com/DYJG-research/TCM-BEST4SDT)] [[论文](https://arxiv.org/abs/2512.02816)] [[正式发表](https://doi.org/10.1038/s41597-026-07587-4)]

@@ -23,6 +23,7 @@
 - **TongueBench** — 2,694 张舌象、22 个标签；比较 9 个多模态模型、3 种提示策略及重复输出稳定性，配有图像数据和推理/评分示例。 [[DOI](https://doi.org/10.3389/frai.2026.1943004)] [[代码](https://github.com/mengyiha/TongueBench-Open)] [[数据集](https://zenodo.org/records/20701288)]
 - **TCWMSDT：面向脾胃病中西医辨证论治任务的大模型多维度评测框架** — TCWMSDT（Traditional Chinese and Western Medicine Benchmark for Syndrome Differentiation Task）是开源（Apache-2。 [[GitHub](https://github.com/DYJG-research/TCWMSDT)]
 - **带执业医师参照的中医考试基准（公开版与论文口径不同）** — 论文报告38,279题和101名执业医师；当前HF数据卡为qa 33,872题、医师标注5,250题（102名医师、15,151次作答）。两个配置不可直接相加为独立题数，使用时需固定公开版本。CC BY-NC-SA 4.0。 [[论文](https://arxiv.org/abs/2609.33014)] [[数据集](https://huggingface.co/datasets/TechTCM/TCMQA)]
+- **TCMPHal 中药学问答幻觉检测数据集** — 作者公开 1 万组带幻觉标注的中药学问答，并比较了直接回答、提供知识和引入搜索结果三种条件。仓库含数据和检测脚本，页面未明确数据复用许可。 [[论文](https://aclanthology.org/2026.lrec-1.552/)] [[数据与代码](https://github.com/hanninaa/TCMP)] [[会议](https://lrec.elra.info/lrec2026-main-552)]
 - **TCMDI** — 用机器学习预测中药—西药禁忌相互作用的基准。 [[数据集](https://github.com/hellowangqian/TCMDI)]
 - **从病机到处方的真实病历推理基准** — 2000份多中心电子病历，检验模型能否按病例证据完成从病因病机到处方的推理 [[论文](https://arxiv.org/abs/2610.04215)]
 - **TCM4NSCLC** — 来自一位资深中医门诊的 3,790 条非小细胞肺癌病例记录，包含重复就诊，用于辨证、处方及真实世界研究。 [[论文](https://doi.org/10.1038/s41597-026-07912-x)]
