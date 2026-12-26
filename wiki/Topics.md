@@ -218,7 +218,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（100）
+## 针灸 · Acupuncture（101）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -244,6 +244,7 @@
 | 2026 | 研究 | 利用面部关键点研究穴位图像定位 | [DOI](<https://doi.org/10.19852/j.cnki.jtcm.2026.03.013>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42365420/>) |
 | 2026 | 研究 | 手部穴位定位如何减少对体表标记的依赖 | [DOI](<https://doi.org/10.3390/s26175552>) |
 | 2026 | 研究 | 用计算机视觉比较不同经验组的艾灸动作 | [DOI](<https://doi.org/10.13703/j.0255-2930.20260311-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42744631/>) |
+| 2026 | 研究 | 疼痛门诊如何把证候评分与选穴记录对上 | [DOI](<https://doi.org/10.1097/md.0000000000050804>) |
 | 2026 | 研究 | 从 91 篇研究回查针灸数据库的记录缺口 | [DOI](<https://doi.org/10.13703/j.0255-2930.20251225-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/43039829/>) |
 | 2026 | 综述 | From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture | [DOI](<https://doi.org/10.13703/j.0255-2930.20250825-k0003>) |
 | 2026 | 研究 | 怎样把韩医指南中的共同推荐画成网络 | [DOI](<https://doi.org/10.1177/19336586261496162>) |

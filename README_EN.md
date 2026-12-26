@@ -2,11 +2,11 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,291 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,319 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1085](wiki/Papers.md) · [Surveys 230](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Research** | [Papers and tools 1109](wiki/Papers.md) · [Surveys 234](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 474](wiki/Datasets_EN.md) · [Versions and access 474](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 151](wiki/Models.md) · [TCM checkpoints 57](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
@@ -14,7 +14,7 @@
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 249](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 111](wiki/Topics.md#catalog-topic-2) · [Pulse signals 31](wiki/Topics.md#catalog-topic-3) · [Acupuncture 100](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 111](wiki/Topics.md#catalog-topic-2) · [Pulse signals 31](wiki/Topics.md#catalog-topic-3) · [Acupuncture 101](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
 
 Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in.
 
@@ -80,10 +80,10 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 | **ViTCM-LLM** | 2025 | Tsinghua Shenzhen International Graduate School | MM · RAG | [Paper](https://doi.org/10.1109/bibm66473.2025.11357113) · [Weights](https://huggingface.co/Mark-CHAE/ViTCM-LLM) · [Code](https://github.com/jw-chae/ViTCM_LLM) |
 | **TCM-VisResolve (TCM-VR)** | 2025 | Yunnan Minzu University | MM | [Paper](https://doi.org/10.1109/BIBM66473.2025.11356679) · [Weights](https://huggingface.co/dylanyang963/TCM-VR) |
 | **ShizhenGPT** | 2025 | The Chinese University of Hong Kong | MM | [Published](https://aclanthology.org/2026.findings-emnlp.2037/) · [Preprint](https://arxiv.org/abs/2508.14706) · [Weights](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni) · [Code](https://github.com/FreedomIntelligence/ShizhenGPT) · [Pretraining data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT) · [SFT data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT) |
+| **MedChatZH** | 2024 | East China University of Science and Technology | The team continued pretraining Baich… | [Paper](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Code](https://github.com/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Data](https://huggingface.co/datasets/tyang816/MedChatZH) |
 | **Lingdan** | 2024 | Beijing Jiaotong University | Lingdan studies TCM knowledge encodi… | [Paper](https://doi.org/10.1093/jamia/ocae087) · [Weights](https://huggingface.co/TCMLLM/Lingdan-13B-Base) · [Code](https://github.com/TCMAI-BJTU/LingdanLLM) |
 | **仲景（CMtMedQA 线，Yang et al.）** | 2024 | — | Chinese medical dialogue project bas… | [Paper](https://doi.org/10.1609/aaai.v38i17.29907) · [Weights](https://huggingface.co/Suprit/Zhongjing-LLaMA-base) · [Code](https://github.com/SupritYoung/Zhongjing) · [Data](https://huggingface.co/datasets/Suprit/CMtMedQA) |
 | **TCMChat** | 2024 | — | Generative TCM LLM built via pre-tra… | [Paper](https://doi.org/10.1016/j.phrs.2024.107530) · [Weights](https://huggingface.co/ZJUFanLab/TCMChat-600k) · [Code](https://github.com/ZJUFanLab/TCMChat) · [Data](https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k) |
-| **MedChatZH** | 2024 | East China University of Science and Technology | The team continued pretraining Baich… | [Paper](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Code](https://github.com/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Data](https://huggingface.co/datasets/tyang816/MedChatZH) |
 | **ChatTCM** | 2024 | — | SylvanL open TCM LLM (Qwen2-7B conti… | [Weights](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain) · [Pretraining data](https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Dataset-Pretrain) · [SFT data](https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Dataset-SFT) |
 | **神农大模型 (ShenNong-TCM-LLM)** | 2023 | — | ShenNong builds prompts around entit… | [Weights](https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM) · [Code](https://github.com/michael-wzhu/ShenNong-TCM-LLM) · [Data](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset) |
 
@@ -95,7 +95,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <details>
 <summary>2026 · 15</summary>
 
-- [*Chinese Medicine*] **DFGLM-TCM** DFGLM-TCM separates general knowledge from practitioner experience. It uses a 22 GB corpus, roughly 5,000 outpatient records and 2,000 reviewed augmented cases. [Beijing University of Chinese Medicine, Zhipu AI] [[DOI](https://doi.org/10.1186/s13020-026-01512-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42665833/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/)] [[Link](https://doi.org/10.6084/m9.figshare.33384091.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8681263.v1)]
+- [*Chinese Medicine*] **DFGLM-TCM** DFGLM-TCM separates general knowledge from practitioner experience. It uses a 22 GB corpus, roughly 5,000 outpatient records and 2,000 reviewed augmented cases. [Beijing University of Chinese Medicine, Zhipu AI] [[DOI](https://doi.org/10.1186/s13020-026-01512-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42665833/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/)] [[Link](https://doi.org/10.6084/m9.figshare.33384091.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8681263.v1)] [[Europe PMC](https://europepmc.org/article/MED/42665833)]
 - [*Chinese Medicine*] **GastroTCM** The team adapted Llama3-8B for TCM gastroenterology using about 20 million tokens. The paper evaluates single and multi-turn answers and tests how retrieval affects unsupported sta… [Tsinghua University, China-Japan Friendship Hospital] [[Paper](https://link.springer.com/article/10.1186/s13020-025-01295-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/)] [[DOI](https://doi.org/10.1186/s13020-025-01295-8)]
 - [*Digital Chinese Medicine*] **QingNangTCM** GLM-4-9B-Chat adapted with P-Tuning v2 for TCM question answering and clinical reasoning; trained with the 100,000-entry QnTCM_Dataset. [Hebei North University] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.002)]
 - [*ISCTIS 2026*] **Tongue–face multimodal fusion diagnosis** Tongue–face multimodal feature fusion with LLM-driven intelligent TCM diagnosis. [Xiamen University of Technology] [[DOI](https://doi.org/10.1109/ISCTIS70043.2026.11572361)]
@@ -117,6 +117,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>2025 · 22</summary>
 
 - [*Chinese Medicine*] **TCM-DS** TCM-DS combines low-rank tuning and retrieval for formula recommendations. The methods name DeepSeek-LLM-7B while the abstract names DeepSeek R1. [Macau University of Science and Technology] [[DOI](https://doi.org/10.1186/s13020-025-01249-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41243110/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12621383/)] [[Link](https://doi.org/10.6084/m9.figshare.30633005.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8150720.v1)]
+- [*Computers in Biology and Medicine*] **TCM-KLLaMA** KG-fused LLM for intelligent TCM formula generation. PubMed 40056842 lists Zhejiang Gongshang University and Hangzhou First People's Hospital (Westlake University School of Medicin… [Zhejiang Gongshang University, Hangzhou First People's Hospital, Westlake University School of Medicine] [[DOI](https://doi.org/10.1016/j.compbiomed.2025.109887)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40056842)] [[Europe PMC](https://europepmc.org/article/MED/40056842)]
 - **薪火中国药** Xinhuo Zhongguoyao is an education TCM model led by Beijing University of Chinese Medicine for study, teaching, research, administration, and international communication, and it re… [[Website](https://www.bucm.edu.cn/xwgl/6762cbff37ae4939829bbd3efae96225.htm)] [[Website](https://www.bucm.edu.cn/bzyyw/1c0b0fe535764fcc886c87b560caa0ee.htm)] [[News](https://www.beijing.gov.cn/fuwu/lqfw/gggs/202604/t20260423_4605343.html)]
 - [*arXiv*] **ZMT-M1** The team fine-tuned DeepSeek-R1 on questions paired with reasoning and evaluated it on TCM-Eval. Version 2 reports 96.26 in Table 4, 96.32 in the introduction and 96. [Beihang University, Beijing Zhimingtang Technology Co., Ltd., Beijing Zhiyan AI Technology Co., Ltd., Guangzhou University of Chinese Medicine] [[Paper](https://arxiv.org/abs/2511.07148)] [[Platform](https://tcmeval.bamaidical.com)] [[arXiv v2](https://arxiv.org/html/2511.07148v2)] [[TCM-PQ-Exam](https://tcmeval.bamaidical.com/leaderboard)]
 - [*Chinese Medicine*] **XuanHuGPT** ChatGLM2-6B adapted to TCM using parameter-efficient fine-tuning with LoRA and P-Tuning v2. [Hebei North University] [[DOI](https://doi.org/10.1186/s13020-025-01200-3)]
@@ -130,7 +131,6 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **伊尹中医经典大模型** The Yiyin classic TCM model from Zhongyi Online is trained on medical canons and classical prescriptions, shows its syndrome-reasoning steps, and supports primary-care clinics in S… [[News](https://www.cntcm.com.cn/content/202509/17/c284139.html)]
 - **任度·素问** Rendu Suwen is Transn's TCM model on its Rendu base and moH architecture, offering proactive consultation, syndrome analysis, and formula suggestions, and it passed CAICT's TCM lar… [[Website](https://www.transn.com/about_us/consult/article/1965645664716955649)]
 - **中医横琴 (Hengqin-R1)** Hengqin-R1 is the Guangdong Provincial Laboratory of TCM's vertical reasoning model, combining fine-tuning, reinforcement learning, and a knowledge graph for syndrome reasoning, co… [[Website](https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3807664.html)] [[Website](https://www.gzucm.edu.cn/info/1621/109561.htm)]
-- [*Computers in Biology and Medicine*] **TCM-KLLaMA** KG-fused LLM for intelligent TCM formula generation. PubMed 40056842 lists Zhejiang Gongshang University and Hangzhou First People's Hospital (Westlake University School of Medicin… [Zhejiang Gongshang University, Hangzhou First People's Hospital, Westlake University School of Medicine] [[DOI](https://doi.org/10.1016/j.compbiomed.2025.109887)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40056842)]
 - [*arXiv*] **RACE-Align** RACE-Align: retrieval-augmented, CoT-style DPO alignment of a compact Qwen3-1.7B for TCM reasoning. [ShanghaiTech University, Henan University, Liaoning University of Traditional Chinese Medicine] [[arXiv](https://arxiv.org/abs/2506.02726)]
 - [*IEEE ICIP 2025*] **MCM** Multi-agent collaborative multimodal TCM diagnosis framework (IEEE ICIP 2025). [Shanghai Computer Software Technology Development Center] [[Code](https://github.com/JerryMazeyu/MCM)] [[Published](https://doi.org/10.1109/icip55913.2025.11084334)]
 - [*arXiv*] **Ladder-base (GRPO-TCM)** First GRPO reinforcement-learning-aligned TCM LLM, from the TCM-Ladder team. arXiv PDF authors at University of Missouri and Shanghai University of TCM et al. [University of Missouri, Shanghai University of Traditional Chinese Medicine et al.] [[Paper](https://arxiv.org/abs/2510.17402)]
@@ -306,17 +306,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1085 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1109 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
-- **Multimodal** (113)
-- **RAG / knowledge graphs** (111)
-- **Prescription** (73)
+- **Multimodal** (115)
+- **RAG / knowledge graphs** (113)
+- **Prescription** (75)
 - **Extraction / PLM** (16)
 - **Evaluation** (120)
 - **Platforms / tools** (12)
-- **Other methods** (167)
-- **Before LLMs** (445)
+- **Other methods** (178)
+- **Before LLMs** (452)
 
 
 </details>
@@ -338,7 +338,7 @@ Full list of 474 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 230 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 234 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]

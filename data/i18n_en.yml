@@ -75,7 +75,7 @@ qwen-tcm-dia:
 tcm-agent:
   summary_en: LLM multi-agent system for network pharmacology and herbal discovery.
 tcm-diffrag:
-  summary_en: Syndrome-differentiation RAG with a general KG, a personalized KG, and chain-of-thought.
+  summary_en: TCM-DiffRAG combines general TCM and patient-specific knowledge graphs. Three test sets compare base models with retrieval-assisted reasoning.
 tonguevlm:
   summary_en: Multimodal VLM for TCM tongue diagnosis, description generation, and constitution reasoning. JMIR page blocked; OpenAlex lists HFUT and Anhui University of Chinese Medicine et al.
   orgs_en:
@@ -709,7 +709,7 @@ tcmi-f-6d:
   orgs_en:
   - Anhui University of Chinese Medicine
 jinsanzhen-kg:
-  summary_en: Knowledge graph + LLM QA tool for the Jin San Zhen acupuncture school.
+  summary_en: The team screened 191 studies from 2016–2025 and used four monographs to organize Jin San Zhen point combinations in a knowledge graph and question-answering tool.
   name_en: Jin San Zhen KG-QA
   orgs_en:
   - Guangzhou University of Chinese Medicine
@@ -746,7 +746,7 @@ tcm-ai-tutor-eval:
   orgs_en:
   - Beijing University of Chinese Medicine
 tcm-exam-llm-eval:
-  summary_en: Systematic comparison of large-scale vs lightweight LLMs on TCM exam questions.
+  summary_en: The authors evaluated 11 models on 801 textbook questions in Chinese and English with zero-shot and few-shot prompts, examining trade-offs for smaller models.
   name_en: Large vs lightweight LLMs on TCM exams
   orgs_en:
   - First Affiliated Hospital of Henan University
@@ -878,7 +878,7 @@ ds-tcmnsclc:
 eswa-acu-llm-diagnosis:
   summary_en: Taming LLMs for acupuncture & moxibustion diagnosis, with generation quality evaluated at the semantic-similarity level.
 sdt-thinking-llm:
-  summary_en: Method-development study evaluating and improving LLMs' TCM syndrome-differentiation thinking ability.
+  summary_en: The study separates pathogenesis inference, pattern inference and diagnostic suggestions. Comparing scores with other benchmarks requires aligning these stages.
 gen-syndi:
   summary_en: Knowledge-guided generative-AI framework for dual education of syndrome differentiation and disease diagnosis.
 hengqin-ra:
@@ -996,7 +996,7 @@ surv-han2026:
 surv-yao2026:
   summary_en: PRISMA scoping review (12 studies, 2022-11 to 2026-01) on integrating LLMs with evidence-based Chinese medicine.
 surv-xu2026:
-  summary_en: Review of intelligent TCM question-answering systems based on LLMs (KG-QA to LLM-QA and RAG).
+  summary_en: The review traces knowledge graph question answering, language models and retrieval. MedChatZH illustrates staged training across classical texts and modern dialogue.
 surv-chens2026:
   summary_en: Narrative review on the next step of LLMs in TCM — multimodality, agents, and clinical translation.
 surv-guop2026:
@@ -1012,13 +1012,13 @@ surv-chen2025:
 surv-guo2025:
   summary_en: Survey plus empirical analysis of whether GPTs can accelerate intelligent TCM diagnosis and treatment.
 surv-shataer2025:
-  summary_en: State-of-the-art review scanning TCM LLM application scenarios (care, education, translation, research).
+  summary_en: A narrative review organizes TCM language model applications by consultation, education, translation and research, with examples and limitations.
 surv-zhang2025:
   summary_en: Short survey and outlook on TCM LLM models and tasks.
 surv-meng2025:
-  summary_en: Review of large models and virtual cells aiding modern analysis of stroke treatment with TCM formulas.
+  summary_en: A review of stroke research examines how language models organize herbal information and how virtual cell models can support hypothesis generation.
 surv-wangl2025:
-  summary_en: Overview of AI-driven TCM diagnostic models (four-diagnosis objectification, pattern differentiation).
+  summary_en: This review examines measurement in the four TCM examinations and AI for pattern classification. Compare acquisition equipment and label definitions across studies.
 surv-yip2025:
   summary_en: Review of LLMs in integrative medicine — progress, challenges, and opportunities.
 surv-li2024:
@@ -10554,3 +10554,118 @@ hf-yyxa9-zhongyizhengliu:
 hf-yyxa9-zhongyizhengliu2:
   summary_en: The card describes a TCM fine-tune of Qwen2.5-3B-Instruct. Two model shards total about 6.17 GB. Output equivalence with the author’s smaller LoRA release has not been established.
   name_en: Zhongyi Zhengli · Qwen2.5-3B model shards
+paper-pmid-42760645:
+  name_en: 'Pattern-related profiles of acupuncture points for pain management: A retrospective study of outpatient data from Korean medicine clinics'
+  title_en: 'Pattern-related profiles of acupuncture points for pain management: A retrospective study of outpatient data from Korean medicine clinics'
+  summary_en: Records from 423 outpatients link point selection with three pattern scales. Case mix and practitioner preferences may influence those associations.
+paper-pmid-30283707:
+  name_en: Statues and Improvement of Electronic Medical Record System in Traditional Korean Medicine
+  title_en: Statues and Improvement of Electronic Medical Record System in Traditional Korean Medicine
+  summary_en: A 2017 online survey separates hospital and clinic uptake of electronic records and documents usability and terminology barriers reported by Korean medicine practitioners.
+paper-pmid-29296572:
+  name_en: Feasibility study of structured diagnosis methods for functional dyspepsia in Korean medicine clinics
+  title_en: Feasibility study of structured diagnosis methods for functional dyspepsia in Korean medicine clinics
+  summary_en: Two expert rounds selected five questionnaires and one basic assessment. A feasibility study then examined compliance with structured documentation for functional dyspepsia.
+paper-pmid-28986811:
+  name_en: 'Analysis of Herbal Medicine Prescriptions for Patients in An Academic Korean Medical Hospital: A Cross Sectional Study of Electronic Medical Records (2010-2013)'
+  title_en: 'Analysis of Herbal Medicine Prescriptions for Patients in An Academic Korean Medical Hospital: A Cross Sectional Study of Electronic Medical Records (2010-2013)'
+  summary_en: This single-hospital study classified prescriptions from Pusan National University Korean Medicine Hospital between March 2010 and February 2013 and counted formula use.
+paper-pmid-41850640:
+  name_en: Integrated Database of Materia Medica (IDMM), a consolidated cross-cultural resource for data-driven research in traditional medicine
+  title_en: Integrated Database of Materia Medica (IDMM), a consolidated cross-cultural resource for data-driven research in traditional medicine
+  summary_en: IDMM distinguishes parts of a species and uses WCVP and PubChem to reconcile botanical names and chemical identifiers across five medical traditions.
+paper-pmid-41953557:
+  name_en: 'Bridging Theory and Practice: a qualitative study on electronic charting and health systems science in Korean medicine education in alignment with KAS2022'
+  title_en: 'Bridging Theory and Practice: a qualitative study on electronic charting and health systems science in Korean medicine education in alignment with KAS2022'
+  summary_en: Focus groups with 19 Korean medicine students examined structured history-taking and terminology after charting standardized cases on paper and electronically.
+paper-pmid-41445003:
+  name_en: 'Temporal trends in the prescription of traditional Japanese herbal (Kampo) medicines to pregnant women: analysis of an administrative hospital database in Japan'
+  title_en: 'Temporal trends in the prescription of traditional Japanese herbal (Kampo) medicines to pregnant women: analysis of an administrative hospital database in Japan'
+  summary_en: A study of administrative records from Japanese acute-care hospitals describes trends in Kampo prescribing during pregnancy from 2014 to 2023. Prescriptions do not establish consumption.
+paper-pmid-36360781:
+  name_en: 'Weight Control Registry Using Korean Medicine: A Protocol for a Prospective Registry Study'
+  title_en: 'Weight Control Registry Using Korean Medicine: A Protocol for a Prospective Registry Study'
+  summary_en: A prospective weight management registry protocol describes eligibility, participant characteristics and planned follow-up in Korean medicine. It contains no treatment outcomes.
+paper-pmid-32713918:
+  name_en: Outpatient Prescriptions of Kampo Formulations in Japan
+  title_en: Outpatient Prescriptions of Kampo Formulations in Japan
+  summary_en: JMDC claims from April 2017 to March 2018 show how outpatient Kampo prescribing and co-prescribing varied across formulations.
+surv-pmid-24701241:
+  name_en: Pattern classification in kampo medicine
+  title_en: Pattern classification in kampo medicine
+  summary_en: This historical review traces Kampo pattern classification from early texts through Yoshimasu Tōdō and explains the correspondence between patterns and formulas.
+paper-pmid-27314865:
+  name_en: 'Utilization Patterns of Korean Medicine: An Analysis of the National Health Insurance Cohort Database from 2002 to 2013'
+  title_en: 'Utilization Patterns of Korean Medicine: An Analysis of the National Health Insurance Cohort Database from 2002 to 2013'
+  summary_en: A national insurance sample cohort covers 778,506 users of Korean medicine. Demographic comparisons distinguish individuals from visits.
+paper-pmid-42204582:
+  name_en: 'Epigenetic precision diagnostics of traditional Chinese medicine (TCM) syndrome differentiation: a pilot study of atrial fibrillation with qi-yin deficiency syndrome based on 5-hydroxymethylcytosine signatures in extracellular vesicle DNA from plasma'
+  title_en: 'Epigenetic precision diagnostics of traditional Chinese medicine (TCM) syndrome differentiation: a pilot study of atrial fibrillation with qi-yin deficiency syndrome based on 5-hydroxymethylcytosine signatures in extracellular vesicle DNA from plasma'
+  summary_en: Two cohorts in a prospective single-center study examine epigenetic features for classifying qi and yin deficiency in atrial fibrillation.
+paper-pmid-42272668:
+  name_en: Study on diagnostic models for insomnia and gastralgia with Liver-Spleen Disharmony Syndrome based on machine learning
+  title_en: Study on diagnostic models for insomnia and gastralgia with Liver-Spleen Disharmony Syndrome based on machine learning
+  summary_en: Structured scales from 575 patients with insomnia or gastric pain informed exploratory classification models. Independent external validation remains necessary.
+paper-pmid-42415497:
+  name_en: AI-Assisted Literature Mining Reveals Spatiotemporal Heterogeneity and Progression Trajectories of Traditional Chinese Medicine Syndromes in Coronary Heart Disease in China
+  title_en: AI-Assisted Literature Mining Reveals Spatiotemporal Heterogeneity and Progression Trajectories of Traditional Chinese Medicine Syndromes in Coronary Heart Disease in China
+  summary_en: The authors mined syndrome combinations across 651 publications from 2000 to 2023, examining geographic and temporal differences in coronary heart disease reports.
+paper-pmid-42812431:
+  name_en: 'From disease to syndrome pattern: a study on the differentiation of traditional Chinese medicine syndrome patterns in asthma using multi-omics characterization'
+  title_en: 'From disease to syndrome pattern: a study on the differentiation of traditional Chinese medicine syndrome patterns in asthma using multi-omics characterization'
+  summary_en: An exploratory asthma study compares molecular profiles with TCM patterns across patients and controls. Interpret the reported groupings in light of cohort selection.
+paper-pmid-41309680:
+  name_en: A supported decision-making model for idiopathic pulmonary fibrosis based on feature screening and optimized neural network
+  title_en: A supported decision-making model for idiopathic pulmonary fibrosis based on feature screening and optimized neural network
+  summary_en: A study of 956 cases uses mean impact values to rank symptoms for a pattern classification model in idiopathic pulmonary fibrosis.
+surv-pmid-43078680:
+  name_en: Research on multimodal medical data fusion and application based on large-scale models
+  title_en: Research on multimodal medical data fusion and application based on large-scale models
+  summary_en: A review of foundation models and multimodal medical data fusion discusses how information from the four TCM examinations can be represented alongside other measurements.
+paper-pmid-40593010:
+  name_en: Predictive model of ulcerative colitis syndrome with ensemble learning and interpretability methods
+  title_en: Predictive model of ulcerative colitis syndrome with ensemble learning and interpretability methods
+  summary_en: The study compares ensemble methods for pattern prediction using 8,078 records from Dongfang Hospital spanning 2006–2019. Record counts need not equal unique patient counts.
+paper-pmid-42116770:
+  name_en: '[Paradigm breakthrough in postgraduate training of acupuncture professional master''s degree in modern AI-driven medical scenes]'
+  title_en: '[Paradigm breakthrough in postgraduate training of acupuncture professional master''s degree in modern AI-driven medical scenes]'
+  summary_en: A curricular proposal discusses AI in postgraduate acupuncture education and practical training. Learning outcomes require separate evaluation.
+paper-pmid-40669043:
+  name_en: 'A Machine Learning Approach to Differentiate Cold and Hot Syndrome in Viral Pneumonia Integrating Traditional Chinese Medicine and Modern Medicine: Machine Learning Model Development and Validation'
+  title_en: 'A Machine Learning Approach to Differentiate Cold and Hot Syndrome in Viral Pneumonia Integrating Traditional Chinese Medicine and Modern Medicine: Machine Learning Model Development and Validation'
+  summary_en: The authors compare eight algorithms for cold and heat pattern classification in viral pneumonia using TCM features, conventional measures and their combination.
+paper-pmid-40964125:
+  name_en: '[Depression Syndrome Typing and Medication Pattern Analysis Through Unsupervised Clustering Combined With Latent Structure Dual Analysis]'
+  title_en: '[Depression Syndrome Typing and Medication Pattern Analysis Through Unsupervised Clustering Combined With Latent Structure Dual Analysis]'
+  summary_en: The authors use clustering and latent structure analysis to summarize 4,434 prescriptions drawn from 3,537 publications on depression into nine groups.
+surv-pmid-42388248:
+  name_en: 'A roadmap for medical large language models: a review of foundations, applications, and challenges'
+  title_en: 'A roadmap for medical large language models: a review of foundations, applications, and challenges'
+  summary_en: The review discusses MedChatZH in conversational settings and distinguishes syndrome reasoning from prescription audit. References 248, 249 and 252 lead to the three papers.
+paper-pmid-41377689:
+  name_en: 'Deep learning approach for objective differentiation of kidney deficiency syndrome in reproductive age females: a tongue-face fusion model'
+  title_en: 'Deep learning approach for objective differentiation of kidney deficiency syndrome in reproductive age females: a tongue-face fusion model'
+  summary_en: Parallel image networks process 376 paired tongue and face photographs from 182 positive and 194 comparison cases to study kidney deficiency pattern classification.
+surv-pmid-40486280:
+  name_en: A review of recent artificial intelligence for traditional medicine
+  title_en: A review of recent artificial intelligence for traditional medicine
+  summary_en: This review surveys AI for traditional medicine. Its question-answering discussion lists the MedChatZH base model, task and project resources.
+paper-pmid-38974044:
+  name_en: Possible opportunities and challenges for traditional Chinese medicine research in 2035
+  title_en: Possible opportunities and challenges for traditional Chinese medicine research in 2035
+  summary_en: A brief report discusses opportunities and challenges for large language models in Chinese medicine research and development, citing MedChatZH among related studies.
+paper-pmid-42889100:
+  name_en: 'Harmonizing Vietnamese traditional and western medicine: a digital health blueprint and the IMKE architectural framework'
+  title_en: 'Harmonizing Vietnamese traditional and western medicine: a digital health blueprint and the IMKE architectural framework'
+  summary_en: This Vietnamese digital health proposal outlines an Integrative Medicine Knowledge Engine linking text mining, knowledge organization and clinical queries. It describes an architecture.
+paper-pmid-42884426:
+  name_en: 'Individuality in Visual Representation of Pulse: A Comprehensive Analysis'
+  title_en: 'Individuality in Visual Representation of Pulse: A Comprehensive Analysis'
+  summary_en: This wearable signal study visualizes phase–amplitude coupling and compares pulse features with reference breathing and heart rates. It does not validate a TCM pattern classifier.
+paper-pmid-42368280:
+  name_en: 'Efficacy and safety of sini powder combined with Xiaoxianxiong decoction for adolescent depression with liver qi stagnation and phlegm-heat obstruction syndrome: a randomized controlled trial'
+  title_en: 'Efficacy and safety of sini powder combined with Xiaoxianxiong decoction for adolescent depression with liver qi stagnation and phlegm-heat obstruction syndrome: a randomized controlled trial'
+  summary_en: The single-center study enrolled 60 adolescents. Its bibliography cites TCMEval-SDT. Clinical inclusion criteria and AI benchmark evaluations address different questions.
+surv-pmid-40687718:
+  name_en: Application of artificial intelligence-assisted Traditional Chinese medicine formula granules in bone and joint degenerative diseases in the field of holistic health
+  summary_en: Retracted on 27 January 2026. Kept out of the active index to prevent accidental reimport.
