@@ -6386,3 +6386,117 @@ expert-zhenjiu-gudian-juzhen-2025:
 expert-natcm-ethnic-medicine-reply-2026:
   name_en: NATCM Reply to NPC Proposal No. 2031 on Promoting Standardized Development of TCM and Ethnic Minority Medicine
   summary_en: Published by NATCM on Dec 15, 2026 (Guozhongyiyao Jianzi [2026] No. 16), outlining special R&D funding for ethnic minority medicines, innovation centers, and hospital preparation filing/dispensing regulations.
+paper-pmid-42705563:
+  name_en: Large language model-driven knowledge graph learning for herb-macromolecule interaction prediction and functional analysis
+  summary_en: LLM-HTI combines language representations with a medical knowledge graph to rank candidate herb associations for further study.
+paper-pmid-42649519:
+  name_en: 'ShenNongDiet: a medicine diet recommendation system based on graph-semantic hybrid retrieval and evidence constraint generation'
+  summary_en: ShenNongDiet uses graph reasoning and semantic search to retrieve dietary references and flag ingredient constraints.
+paper-pmid-41826748:
+  name_en: 'Translating the Intranslatable: Traditional Chinese Medicine, Large Language Models, and the Philosophy of Medical Meaning'
+  summary_en: The authors examine how translating concepts such as qi and shen into biomedical equivalents can obscure their original context.
+paper-pmid-40470052:
+  name_en: 'KGSD-Net: a knowledge graph syndrome differentiation network for syndrome classification'
+  summary_en: KGSD-Net combines an LLM-assisted knowledge base with graph embeddings to classify syndromes in electronic medical records.
+paper-pmid-42948416:
+  name_en: 'Discovery of Q-Markers in traditional Chinese medicine based on machine learning: Application and verification in Xiaoyao Heji'
+  summary_en: A case study uses multiple data sources and machine learning to prioritize candidate quality markers for a formula derived from Xiaoyao San.
+paper-pmid-41158176:
+  name_en: 'Knowledge graph for traditional Chinese medicine diagnosis and treatment of diabetic retinopathy: design, construction, and applications'
+  summary_en: This disease-specific graph organizes information from publications and medical records on traditional care for diabetic retinopathy.
+paper-pmid-41895302:
+  name_en: A Knowledge Graph-Driven Hypergeometric Efficacy Prediction Model for Classical Traditional Chinese Herbal Formulas
+  summary_en: The study uses a graph and hypergeometric enrichment to infer efficacy labels for classical formulas. These labels do not measure patient outcomes.
+surv-pmid-39315188:
+  name_en: 'Uncovering the scientific landscape: A bibliometric and Visualized Analysis of artificial intelligence in Traditional Chinese Medicine'
+  summary_en: A bibliometric study maps publication patterns and research themes to support literature searches in TCM and AI.
+paper-pmid-39165116:
+  name_en: 'HerbMet: Enhancing metabolomics data analysis for accurate identification of Chinese herbal medicines using deep learning'
+  summary_en: HerbMet examines how to handle small samples and many metabolomic features when distinguishing Chinese herbal materials.
+paper-pmid-38857077:
+  name_en: 'Explainable AI Method for Tinnitus Diagnosis via Neighbor-Augmented Knowledge Graph and Traditional Chinese Medicine: Development and Validation Study'
+  summary_en: The authors augment a knowledge graph with neighboring entities to study interpretable decision support for tinnitus.
+paper-pmid-38698802:
+  name_en: 'NB-TCM-CHM: Image dataset of the Chinese herbal medicine fruits and its application in classification through deep learning'
+  summary_en: This data paper describes expert annotation and classification of medicinal fruits, including 3,384 web images in 20 categories. Check image rights before reuse.
+paper-pmid-38221564:
+  name_en: Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine
+  summary_en: The authors formulate Chinese medicine diagnosis as text generation and incorporate graph knowledge into a Transformer.
+paper-pmid-37324451:
+  name_en: The construction of a TCM knowledge graph and application of potential knowledge discovery in diabetic kidney disease by integrating diagnosis and treatment guidelines and real-world clinical data
+  summary_en: A knowledge graph connects guidance documents and routine clinical records for knowledge discovery in diabetic kidney disease.
+paper-pmid-36053574:
+  name_en: 'Leveraging Representation Learning for the Construction and Application of a Knowledge Graph for Traditional Chinese Medicine: Framework Development Study'
+  summary_en: An early study of representation learning for graphs derived from Chinese medicine practitioners’ records.
+surv-pmid-33763146:
+  name_en: A Review on Different Kinds of Artificial Intelligence Solutions in TCM Syndrome Differentiation Application
+  summary_en: A historical review of expert systems, neural networks, data mining and multivariate analysis for syndrome differentiation.
+surv-pmid-42743664:
+  name_en: 'From convolutional neural networks to large foundation models: A systematic review of deep learning for intelligent tongue diagnosis'
+  summary_en: A systematic review organizes tongue imaging methods by task and model family, from convolutional networks to foundation models.
+paper-pmid-22732024:
+  name_en: Digitalizing traditional chinese medicine pulse diagnosis with artificial neural network
+  summary_en: An early neural network system for digital pulse assessment provides historical context for signal-based studies.
+paper-pmid-16092327:
+  name_en: The bi-elliptical deformable contour and its application to automated tongue segmentation in Chinese medicine
+  summary_en: The authors model tongue boundaries with deformable elliptical contours, providing a pre-deep-learning segmentation reference.
+paper-pmid-15490827:
+  name_en: Computerized tongue diagnosis based on Bayesian networks
+  summary_en: A historical example of Bayesian networks for probabilistic interpretation of tongue image features.
+paper-pmid-43208884:
+  name_en: 'A vision-based projection and laser guidance system for back acupoint localization: system design and evaluation'
+  summary_en: The study evaluates back acupoint localization at both the image model and integrated projection system levels.
+paper-pmid-42740172:
+  name_en: Sparse Image Registration-Based Marker-Free Hand Acupoint Localization Using TCM Template Queries
+  summary_en: A template-based study investigates sparse image registration for marker-free localization on hand images.
+paper-pmid-40933308:
+  name_en: Structure-guided deep learning for back acupoint localization via bone-measuring constraints
+  summary_en: The study combines anatomical proportional measurements with a visual network for back acupoint localization.
+paper-pmid-38498747:
+  name_en: Skin Conductance-Based Acupoint and Non-Acupoint Recognition Using Machine Learning
+  summary_en: A machine learning study classifies skin conductance measurements from acupoint and comparison locations.
+paper-pmid-39577557:
+  name_en: 'TCM-ADIP: A Multidimensional Database Linking Traditional Chinese Medicine to Functional Brain Zones of Alzheimer''s Disease'
+  summary_en: TCM-ADIP describes links between historical formula records, ingredient annotations and brain regions studied in Alzheimer’s disease.
+paper-pmid-36508783:
+  name_en: 'MRTCM: A comprehensive dataset for probabilistic risk assessment of metals and metalloids in traditional Chinese medicine'
+  summary_en: MRTCM describes a data resource and computational framework for probabilistic assessment of metals and metalloids in medicinal materials.
+paper-pmid-32680474:
+  name_en: 'WHO Trial Registration Data Set (TRDS) extension for traditional Chinese medicine 2020: recommendations, explanation, and elaboration'
+  summary_en: The authors explain the 2020 TCM extension of the WHO trial registration dataset, with examples for checking record completeness.
+paper-pmid-42368505:
+  name_en: Protocol for a Radial Pulse-Based Vascular Age Index Integrated with Traditional Korean Medicine Pulse Diagnosis
+  summary_en: This protocol describes a vascular age index using radial pulse signals and Korean medicine pulse assessment. It does not establish performance.
+paper-pmid-43126290:
+  name_en: Self-reported large language model use and hallucination experiences among Korean medicine doctors in a cross-sectional survey
+  summary_en: A survey asks Korean medicine doctors about LLM use and perceived hallucinations. Self-reported experiences cannot establish the model error rate.
+paper-pmid-41286823:
+  name_en: 'Comparing AI chatbot simulation and peer role-play for OSCE preparation: a pilot randomized controlled trial'
+  summary_en: A pilot trial with 19 final-year Korean medicine students compares chatbot simulations with peer role-play for OSCE preparation.
+paper-pmid-41295105:
+  name_en: Evaluating Feature-Based Homography Pipelines for Dual-Camera Registration in Acupoint Annotation
+  summary_en: The study compares registration methods for infrared and visible images used in acupoint annotation.
+paper-pmid-40988766:
+  name_en: Identification of auricular acupoints using a convolutional neural network
+  summary_en: This study tests a convolutional network on three ear landmarks using photographs from 39 people and practitioner annotations.
+paper-pmid-40896349:
+  name_en: 'Using artificial intelligence for the development of a living evidence map: The pharmacopuncture example'
+  summary_en: The paper presents an AI-assisted workflow for maintaining a living map of research on pharmacopuncture in Korean medicine.
+paper-pmid-40896350:
+  name_en: 'Use and perception of generative artificial intelligence in traditional Korean medicine education: A cross-sectional survey of undergraduate students in Korea'
+  summary_en: A single-college survey compares general and subject-specific use of generative AI among Korean medicine undergraduates.
+paper-pmid-39525633:
+  name_en: 'Machine learning model for predicting the cold-heat pattern in Kampo medicine: a multicenter prospective observational study'
+  summary_en: A prospective study across six sites evaluates cold and heat pattern prediction in Kampo outpatients. Read it alongside the 2026 correction.
+paper-pmid-39592902:
+  name_en: 'Accurate Acupoint Localization in 2D Hand Images: Evaluating HRNet and ResNet Architectures for Enhanced Detection Performance'
+  summary_en: The study compares HRNet and ResNet for locating acupoints in two-dimensional hand images in a Korean medicine setting.
+paper-pmid-37442993:
+  name_en: Development of a novel drug information provision system for Kampo medicine using natural language processing technology
+  summary_en: A Japanese natural language classifier matches questions to drug information for 33 Kampo formulations in the Japanese Pharmacopoeia.
+paper-pmid-36642513:
+  name_en: 'Machine Learning-based Models for Outpatient Prescription of Kampo Formulations: An Analysis of a Health Insurance Claims Database'
+  summary_en: Using separate years of claims data for training and testing, the study examines factors associated with prescriptions of ten Kampo formulations.
+surv-pmid-39944111:
+  name_en: Exploring the potential of acupuncture practice education using artificial intelligence
+  summary_en: A review of AI-assisted acupuncture education covers point selection and practical skills training.

@@ -6,10 +6,10 @@
     "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-26",
     "catalog_version": 1
   },
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-26",
   "items": [
     {
       "id": "news-202609-27",
@@ -44370,6 +44370,781 @@
       },
       "status": "published",
       "verified_at": "2026-12-21"
+    },
+    {
+      "id": "paper-pmid-42705563",
+      "name": "Large language model-driven knowledge graph learning for herb-macromolecule interaction prediction and functional analysis",
+      "title_zh": "LLM-HTI 如何把中药知识图谱用于关联预测",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Int J Biol Macromol",
+      "doi": "10.1016/j.ijbiomac.2026.154371",
+      "summary_zh": "研究把中西医知识图谱与大模型表示结合，预测药材和生物大分子之间的候选关联。图谱预测仍需实验验证。",
+      "tags": [
+        "kg",
+        "llm",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ijbiomac.2026.154371",
+        "Europe PMC": "https://europepmc.org/article/MED/42705563"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-42649519",
+      "name": "ShenNongDiet: a medicine diet recommendation system based on graph-semantic hybrid retrieval and evidence constraint generation",
+      "title_zh": "神农膳食 ShenNongDiet 如何检索药膳依据",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Chin Med",
+      "doi": "10.1186/s13020-026-01505-x",
+      "summary_zh": "研究将药膳书籍整理成知识图谱，用图谱推理和语义检索寻找候选依据，同时记录食材搭配限制。",
+      "tags": [
+        "rag",
+        "kg",
+        "llm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-026-01505-x",
+        "Europe PMC": "https://europepmc.org/article/MED/42649519"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-41826748",
+      "name": "Translating the Intranslatable: Traditional Chinese Medicine, Large Language Models, and the Philosophy of Medical Meaning",
+      "title_zh": "大语言模型翻译中医术语时会丢失哪些含义",
+      "type": "resource",
+      "year": 2026,
+      "venue": "J Med Humanit",
+      "doi": "10.1007/s10912-026-10019-4",
+      "summary_zh": "论文以气、神、风等术语说明，直接换成现代医学词汇可能丢失原文的关系和语境。适合设计古籍翻译评价问题。",
+      "tags": [
+        "llm",
+        "translation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s10912-026-10019-4",
+        "Europe PMC": "https://europepmc.org/article/MED/41826748"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-40470052",
+      "name": "KGSD-Net: a knowledge graph syndrome differentiation network for syndrome classification",
+      "title_zh": "KGSD-Net 怎样从病历和知识图谱识别证候",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Front Med (Lausanne)",
+      "doi": "10.3389/fmed.2025.1555781",
+      "summary_zh": "研究用大模型整理中医知识，再把图谱中的关联编码为特征，用于电子病历的证候分类。",
+      "tags": [
+        "kg",
+        "llm",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2025.1555781",
+        "Europe PMC": "https://europepmc.org/article/MED/40470052"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-42948416",
+      "name": "Discovery of Q-Markers in traditional Chinese medicine based on machine learning: Application and verification in Xiaoyao Heji",
+      "title_zh": "用机器学习筛选中药复方的质量标志物",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Chin Herb Med",
+      "doi": "10.1016/j.chmed.2026.08.020",
+      "summary_zh": "以逍遥散衍生复方为例，作者整合多种筛选策略和化合物信息，对候选质量标志物排序。",
+      "tags": [
+        "herbal",
+        "quality"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.chmed.2026.08.020",
+        "Europe PMC": "https://europepmc.org/article/MED/42948416"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-41158176",
+      "name": "Knowledge graph for traditional Chinese medicine diagnosis and treatment of diabetic retinopathy: design, construction, and applications",
+      "title_zh": "糖尿病视网膜病变中医诊疗知识图谱",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Int J Ophthalmol",
+      "doi": "10.18240/ijo.2025.11.01",
+      "summary_zh": "研究将文献和病历中的诊疗信息映射到同一套实体与关系，展示专病知识图谱的设计与应用。",
+      "tags": [
+        "kg",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.18240/ijo.2025.11.01",
+        "Europe PMC": "https://europepmc.org/article/MED/41158176"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-41895302",
+      "name": "A Knowledge Graph-Driven Hypergeometric Efficacy Prediction Model for Classical Traditional Chinese Herbal Formulas",
+      "title_zh": "怎样用知识图谱表示古方的多层功效",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Methods Inf Med",
+      "doi": "10.1055/a-2841-4549",
+      "summary_zh": "作者将病、证与方药等信息连接起来，用超几何富集分析推断古方的主要功效标签。标签预测无法说明患者疗效。",
+      "tags": [
+        "kg",
+        "herbal",
+        "prescription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1055/a-2841-4549",
+        "Europe PMC": "https://europepmc.org/article/MED/41895302"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "surv-pmid-39315188",
+      "name": "Uncovering the scientific landscape: A bibliometric and Visualized Analysis of artificial intelligence in Traditional Chinese Medicine",
+      "title_zh": "中医人工智能研究主题如何变化",
+      "type": "survey",
+      "year": 2024,
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2024.e37439",
+      "summary_zh": "这项文献计量研究通过发文和研究主题分布梳理中医 AI 发展，用于寻找相关工作和检索关键词。",
+      "tags": [
+        "survey",
+        "bibliometrics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.heliyon.2024.e37439",
+        "Europe PMC": "https://europepmc.org/article/MED/39315188"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-39165116",
+      "name": "HerbMet: Enhancing metabolomics data analysis for accurate identification of Chinese herbal medicines using deep learning",
+      "title_zh": "HerbMet 如何利用代谢组数据鉴别中药材",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Phytochem Anal",
+      "doi": "10.1002/pca.3437",
+      "summary_zh": "面对样本少、特征多的代谢组数据，研究考察用于药材鉴别的数据处理和建模方法。",
+      "tags": [
+        "herbal",
+        "quality"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/pca.3437",
+        "Europe PMC": "https://europepmc.org/article/MED/39165116"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-38857077",
+      "name": "Explainable AI Method for Tinnitus Diagnosis via Neighbor-Augmented Knowledge Graph and Traditional Chinese Medicine: Development and Validation Study",
+      "title_zh": "中医耳鸣研究如何解释知识图谱模型的判断",
+      "type": "resource",
+      "year": 2024,
+      "venue": "JMIR Med Inform",
+      "doi": "10.2196/57678",
+      "summary_zh": "作者借助邻居信息扩展知识图谱，研究如何为耳鸣辅助判断提供可追溯的关联依据。",
+      "tags": [
+        "kg",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2196/57678",
+        "Europe PMC": "https://europepmc.org/article/MED/38857077"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-38698802",
+      "name": "NB-TCM-CHM: Image dataset of the Chinese herbal medicine fruits and its application in classification through deep learning",
+      "title_zh": "NB-TCM-CHM 中药果实图像与分类实验",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Data Brief",
+      "doi": "10.1016/j.dib.2024.110405",
+      "summary_zh": "数据论文介绍中药果实图像的收集和专家标注。其中一组含 20 类、3,384 张网络图片，复用前需核查图像来源和许可。",
+      "tags": [
+        "multimodal",
+        "herbal",
+        "dataset"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.dib.2024.110405",
+        "Europe PMC": "https://europepmc.org/article/MED/38698802"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-38221564",
+      "name": "Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine",
+      "title_zh": "用知识图谱增强 Transformer 生成中医诊断文本",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Chin J Integr Med",
+      "doi": "10.1007/s11655-023-3612-5",
+      "summary_zh": "作者把诊断标签选择改写为文本生成任务，考察引入图谱知识后模型怎样表达诊断。",
+      "tags": [
+        "kg",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11655-023-3612-5",
+        "Europe PMC": "https://europepmc.org/article/MED/38221564"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-37324451",
+      "name": "The construction of a TCM knowledge graph and application of potential knowledge discovery in diabetic kidney disease by integrating diagnosis and treatment guidelines and real-world clinical data",
+      "title_zh": "糖尿病肾病中医知识图谱如何对照指南与临床记录",
+      "type": "resource",
+      "year": 2023,
+      "venue": "Front Pharmacol",
+      "doi": "10.3389/fphar.2023.1147677",
+      "summary_zh": "研究合并诊疗指南和真实世界临床资料，从图谱中查找已有知识与临床记录之间的联系。",
+      "tags": [
+        "kg",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2023.1147677",
+        "Europe PMC": "https://europepmc.org/article/MED/37324451"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-36053574",
+      "name": "Leveraging Representation Learning for the Construction and Application of a Knowledge Graph for Traditional Chinese Medicine: Framework Development Study",
+      "title_zh": "从中医诊疗记录构建知识图谱和学习实体表示",
+      "type": "resource",
+      "year": 2022,
+      "venue": "JMIR Med Inform",
+      "doi": "10.2196/38414",
+      "summary_zh": "研究探索如何把医师记录中的诊疗关系转为可供计算的向量，便于回查相关记录。",
+      "tags": [
+        "kg",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2196/38414",
+        "Europe PMC": "https://europepmc.org/article/MED/36053574"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "surv-pmid-33763146",
+      "name": "A Review on Different Kinds of Artificial Intelligence Solutions in TCM Syndrome Differentiation Application",
+      "title_zh": "从专家系统到神经网络的中医辨证方法综述",
+      "type": "survey",
+      "year": 2021,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2021/6654545",
+      "summary_zh": "综述比较专家系统、神经网络、数据挖掘及多变量分析在中医辨证中的应用，可用于追溯早期方法。",
+      "tags": [
+        "survey",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2021/6654545",
+        "Europe PMC": "https://europepmc.org/article/MED/33763146"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "surv-pmid-42743664",
+      "name": "From convolutional neural networks to large foundation models: A systematic review of deep learning for intelligent tongue diagnosis",
+      "title_zh": "从卷积网络到基础模型的智能舌诊系统综述",
+      "type": "survey",
+      "year": 2026,
+      "venue": "Artif Intell Med",
+      "doi": "10.1016/j.artmed.2026.103514",
+      "summary_zh": "按技术阶段与具体任务梳理舌诊图像研究，便于分别查找舌体分割、特征识别和后续判断的方法。",
+      "tags": [
+        "survey",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.artmed.2026.103514",
+        "Europe PMC": "https://europepmc.org/article/MED/42743664"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-22732024",
+      "name": "Digitalizing traditional chinese medicine pulse diagnosis with artificial neural network",
+      "title_zh": "早期人工神经网络如何将中医脉诊数字化",
+      "type": "resource",
+      "year": 2012,
+      "venue": "Telemed J E Health",
+      "doi": "10.1089/tmj.2011.0204",
+      "summary_zh": "这项早期研究开发并考察了利用人工神经网络处理脉诊信号的系统，适合与后来的时序模型对照。",
+      "tags": [
+        "history",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/tmj.2011.0204",
+        "Europe PMC": "https://europepmc.org/article/MED/22732024"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-16092327",
+      "name": "The bi-elliptical deformable contour and its application to automated tongue segmentation in Chinese medicine",
+      "title_zh": "用双椭圆可变轮廓自动分割舌体",
+      "type": "resource",
+      "year": 2005,
+      "venue": "IEEE Trans Med Imaging",
+      "doi": "10.1109/tmi.2005.850552",
+      "summary_zh": "研究用双椭圆轮廓表示不同舌体形状，适合作为深度学习普及前的舌像分割方法参考。",
+      "tags": [
+        "history",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/tmi.2005.850552",
+        "Europe PMC": "https://europepmc.org/article/MED/16092327"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-15490827",
+      "name": "Computerized tongue diagnosis based on Bayesian networks",
+      "title_zh": "用贝叶斯网络研究计算机舌诊",
+      "type": "resource",
+      "year": 2004,
+      "venue": "IEEE Trans Biomed Eng",
+      "doi": "10.1109/tbme.2004.831534",
+      "summary_zh": "这篇早期研究用贝叶斯网络组织舌象特征与分类结果之间的概率关系。",
+      "tags": [
+        "history",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/tbme.2004.831534",
+        "Europe PMC": "https://europepmc.org/article/MED/15490827"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-43208884",
+      "name": "A vision-based projection and laser guidance system for back acupoint localization: system design and evaluation",
+      "title_zh": "背部穴位定位的视觉投影系统如何验证",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Technol Health Care",
+      "doi": "10.1177/09287329261515559",
+      "summary_zh": "系统先定位背部区域，再通过视觉投影和激光引导显示位置。研究区分模型定位误差和设备整体误差。",
+      "tags": [
+        "multimodal",
+        "acupuncture",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/09287329261515559",
+        "Europe PMC": "https://europepmc.org/article/MED/43208884"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-42740172",
+      "name": "Sparse Image Registration-Based Marker-Free Hand Acupoint Localization Using TCM Template Queries",
+      "title_zh": "手部穴位定位如何减少对体表标记的依赖",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Sensors (Basel)",
+      "doi": "10.3390/s26175552",
+      "summary_zh": "研究用手部模板和稀疏图像配准估计穴位位置，讨论不同手形和有限标注下的定位问题。",
+      "tags": [
+        "multimodal",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/s26175552",
+        "Europe PMC": "https://europepmc.org/article/MED/42740172"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-40933308",
+      "name": "Structure-guided deep learning for back acupoint localization via bone-measuring constraints",
+      "title_zh": "把骨度分寸约束用于背部穴位定位",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Front Physiol",
+      "doi": "10.3389/fphys.2025.1662104",
+      "summary_zh": "模型引入骨度分寸提供的相对位置约束，研究传统测量方法与视觉网络如何配合。",
+      "tags": [
+        "multimodal",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphys.2025.1662104",
+        "Europe PMC": "https://europepmc.org/article/MED/40933308"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-38498747",
+      "name": "Skin Conductance-Based Acupoint and Non-Acupoint Recognition Using Machine Learning",
+      "title_zh": "皮肤电导信号能否区分穴位与非穴位",
+      "type": "resource",
+      "year": 2024,
+      "venue": "IEEE J Biomed Health Inform",
+      "doi": "10.1109/jbhi.2024.3378211",
+      "summary_zh": "研究使用机器学习比较两类采样位置的皮肤电导信号，考察分类表现及其适用范围。",
+      "tags": [
+        "multimodal",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/jbhi.2024.3378211",
+        "Europe PMC": "https://europepmc.org/article/MED/38498747"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-39577557",
+      "name": "TCM-ADIP: A Multidimensional Database Linking Traditional Chinese Medicine to Functional Brain Zones of Alzheimer's Disease",
+      "title_zh": "TCM-ADIP 如何连接古方资料与脑区研究",
+      "type": "resource",
+      "year": 2025,
+      "venue": "J Mol Biol",
+      "doi": "10.1016/j.jmb.2024.168874",
+      "summary_zh": "数据库论文介绍阿尔茨海默病相关的古籍方药资料、成分信息与脑区研究关联。可用于查询假设的来源。",
+      "tags": [
+        "herbal",
+        "tool"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jmb.2024.168874",
+        "Europe PMC": "https://europepmc.org/article/MED/39577557"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-36508783",
+      "name": "MRTCM: A comprehensive dataset for probabilistic risk assessment of metals and metalloids in traditional Chinese medicine",
+      "title_zh": "MRTCM 中药材金属与类金属风险研究数据",
+      "type": "resource",
+      "year": 2023,
+      "venue": "Ecotoxicol Environ Saf",
+      "doi": "10.1016/j.ecoenv.2022.114395",
+      "summary_zh": "文章介绍用于评估中药材中金属和类金属暴露风险的数据组织方法与计算平台。",
+      "tags": [
+        "herbal",
+        "dataset",
+        "quality"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ecoenv.2022.114395",
+        "Europe PMC": "https://europepmc.org/article/MED/36508783"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-32680474",
+      "name": "WHO Trial Registration Data Set (TRDS) extension for traditional Chinese medicine 2020: recommendations, explanation, and elaboration",
+      "title_zh": "中医药临床试验注册字段如何扩展",
+      "type": "resource",
+      "year": 2020,
+      "venue": "BMC Med Res Methodol",
+      "doi": "10.1186/s12874-020-01077-w",
+      "summary_zh": "论文说明中医药试验如何补充注册信息，并给出字段解释。适合设计研究数据字典和检查资料完整度。",
+      "tags": [
+        "history",
+        "reporting"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12874-020-01077-w",
+        "Europe PMC": "https://europepmc.org/article/MED/32680474"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-42368505",
+      "name": "Protocol for a Radial Pulse-Based Vascular Age Index Integrated with Traditional Korean Medicine Pulse Diagnosis",
+      "title_zh": "韩医脉诊与桡动脉信号结合的研究方案",
+      "type": "resource",
+      "year": 2026,
+      "venue": "J Pharmacopuncture",
+      "doi": "10.3831/kpi.2026.29.2.155",
+      "summary_zh": "作者提出把桡动脉脉搏信号与韩医脉诊结合，研究血管年龄指标。论文报告研究方案，尚不能据此判断效果。",
+      "tags": [
+        "multimodal",
+        "east-asian-tm",
+        "protocol"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3831/kpi.2026.29.2.155",
+        "Europe PMC": "https://europepmc.org/article/MED/42368505"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-43126290",
+      "name": "Self-reported large language model use and hallucination experiences among Korean medicine doctors in a cross-sectional survey",
+      "title_zh": "韩医师怎样使用大模型，又遇到过哪些错误回答",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Complement Ther Med",
+      "doi": "10.1016/j.ctim.2026.103510",
+      "summary_zh": "横断面调查记录韩医师使用大模型及遇到虚构内容的自述。读者要区分使用者报告和独立测得的模型错误率。",
+      "tags": [
+        "llm",
+        "safety",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ctim.2026.103510",
+        "Europe PMC": "https://europepmc.org/article/MED/43126290"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-41286823",
+      "name": "Comparing AI chatbot simulation and peer role-play for OSCE preparation: a pilot randomized controlled trial",
+      "title_zh": "韩医学生用对话机器人练习临床技能考试",
+      "type": "resource",
+      "year": 2025,
+      "venue": "BMC Med Educ",
+      "doi": "10.1186/s12909-025-08308-y",
+      "summary_zh": "试点随机研究将 19 名毕业年级韩医学生分组，比较聊天模拟和同伴角色扮演两种备考方式。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12909-025-08308-y",
+        "Europe PMC": "https://europepmc.org/article/MED/41286823"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-41295105",
+      "name": "Evaluating Feature-Based Homography Pipelines for Dual-Camera Registration in Acupoint Annotation",
+      "title_zh": "如何对齐红外和可见光图像中的穴位标注",
+      "type": "resource",
+      "year": 2025,
+      "venue": "J Imaging",
+      "doi": "10.3390/jimaging11110388",
+      "summary_zh": "研究比较双摄像头图像的配准流程，关注跨视角对齐及不同标注者的差异。",
+      "tags": [
+        "multimodal",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/jimaging11110388",
+        "Europe PMC": "https://europepmc.org/article/MED/41295105"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-40988766",
+      "name": "Identification of auricular acupoints using a convolutional neural network",
+      "title_zh": "卷积神经网络如何在耳部照片中定位穴位",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2025.101226",
+      "summary_zh": "研究用 39 人的耳部图像评估三个耳穴的定位，并与韩医从业者的标注对照。",
+      "tags": [
+        "multimodal",
+        "acupuncture",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2025.101226",
+        "Europe PMC": "https://europepmc.org/article/MED/40988766"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-40896349",
+      "name": "Using artificial intelligence for the development of a living evidence map: The pharmacopuncture example",
+      "title_zh": "如何用 AI 持续更新韩医药针研究证据图",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2025.101217",
+      "summary_zh": "论文介绍如何把文献筛选和整理工作接入持续更新的证据图，供追踪韩医药针研究。",
+      "tags": [
+        "tool",
+        "acupuncture",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2025.101217",
+        "Europe PMC": "https://europepmc.org/article/MED/40896349"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-40896350",
+      "name": "Use and perception of generative artificial intelligence in traditional Korean medicine education: A cross-sectional survey of undergraduate students in Korea",
+      "title_zh": "韩医学生怎样把生成式 AI 用到专业学习中",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2025.101216",
+      "summary_zh": "对比学生平时使用生成式 AI 与专门学习韩医时的使用情况和满意度，样本来自单一院校。",
+      "tags": [
+        "education",
+        "llm",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2025.101216",
+        "Europe PMC": "https://europepmc.org/article/MED/40896350"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-39525633",
+      "name": "Machine learning model for predicting the cold-heat pattern in Kampo medicine: a multicenter prospective observational study",
+      "title_zh": "日本汉方寒热模式预测的多中心前瞻研究",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Front Pharmacol",
+      "doi": "10.3389/fphar.2024.1412593",
+      "summary_zh": "六家机构参与的观察研究以汉方初诊资料考察寒热模式识别。阅读时请同时查看期刊在 2026 年发布的更正。",
+      "tags": [
+        "clinical",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2024.1412593",
+        "Europe PMC": "https://europepmc.org/article/MED/39525633",
+        "更正": "https://doi.org/10.3389/fphar.2026.1789439"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-39592902",
+      "name": "Accurate Acupoint Localization in 2D Hand Images: Evaluating HRNet and ResNet Architectures for Enhanced Detection Performance",
+      "title_zh": "在二维手部照片中比较两种穴位定位网络",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Curr Med Imaging",
+      "doi": "10.2174/0115734056315235240820080406",
+      "summary_zh": "论文比较 HRNet 和 ResNet 在手部图像中的定位表现，为韩医视觉标注研究提供对照。",
+      "tags": [
+        "multimodal",
+        "acupuncture",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2174/0115734056315235240820080406",
+        "Europe PMC": "https://europepmc.org/article/MED/39592902"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-37442993",
+      "name": "Development of a novel drug information provision system for Kampo medicine using natural language processing technology",
+      "title_zh": "用日语自然语言处理查询汉方用药信息",
+      "type": "resource",
+      "year": 2023,
+      "venue": "BMC Med Inform Decis Mak",
+      "doi": "10.1186/s12911-023-02230-3",
+      "summary_zh": "研究以日本药局方收载的 33 个汉方制剂为对象，利用自然语言分类器把日语问题匹配到药品信息。",
+      "tags": [
+        "tool",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12911-023-02230-3",
+        "Europe PMC": "https://europepmc.org/article/MED/37442993"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "paper-pmid-36642513",
+      "name": "Machine Learning-based Models for Outpatient Prescription of Kampo Formulations: An Analysis of a Health Insurance Claims Database",
+      "title_zh": "用日本医保数据研究汉方门诊处方模式",
+      "type": "resource",
+      "year": 2024,
+      "venue": "J Epidemiol",
+      "doi": "10.2188/jea.je20220089",
+      "summary_zh": "研究按年份分开训练与测试数据，分析与十种常用汉方制剂处方相关的因素。",
+      "tags": [
+        "prescription",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2188/jea.je20220089",
+        "Europe PMC": "https://europepmc.org/article/MED/36642513"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "surv-pmid-39944111",
+      "name": "Exploring the potential of acupuncture practice education using artificial intelligence",
+      "title_zh": "人工智能如何用于针灸操作教学",
+      "type": "survey",
+      "year": 2025,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2025.101123",
+      "summary_zh": "综述梳理选穴和操作训练中的 AI 教学工具，适合查找实训任务与教学研究。",
+      "tags": [
+        "survey",
+        "acupuncture",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2025.101123",
+        "Europe PMC": "https://europepmc.org/article/MED/39944111"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
     }
   ]
 }
