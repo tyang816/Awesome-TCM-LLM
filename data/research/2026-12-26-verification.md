@@ -182,3 +182,45 @@ Checked public file listings, declared licences and shard numbering. A file list
 - `ds-zhongjing-omni` [ds-zhongjing-omni](https://github.com/pariskang/ZhongJing-OMNI)
 - `ds-tcm-tongue` [ds-tcm-tongue](https://doi.org/10.62762/bish.2026.303296)
 - `ds-tongue-bish` [ds-tongue-bish](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)
+
+## 数据标准、术语版本与日本资料库
+
+查 ISO、国家标准全文公开系统和全国标准信息公共服务平台，收录 6 份 ISO 文件、17 份中国标准或指导性技术文件，核对 5 份已有标准的替代关系。GB/T 42467 本轮覆盖第 1 至 9 部分。另复核日本医学古籍、经络图版、汉方研究摘要与药用植物图鉴的 4 个入口。
+
+- 标准的发布日期、实施日期、确认年份分开记录。中外相近主题未直接推定等同采用。表内未列实施日期的文件只据发布机构题录描述。
+- Standards entries provide catalogue links, scope and version notes. No full texts are included. Check the issuer for amendments and access conditions.
+
+| 目录 ID | 发布机构题录 | 实施日期 | 替代版本 |
+| --- | --- | --- | --- |
+| `expert-iso-ts-16601-2026` | [ISO/TS 16601:2026 中医临床研究的 PICO 信息模型](https://www.iso.org/standard/84649.html) | — | — |
+| `expert-iso-ts-18790-1-2015` | [ISO/TS 18790-1:2015 中医药信息标准描述与分类](https://www.iso.org/standard/63381.html) | — | — |
+| `expert-iso-ts-22558-2019` | [ISO/TS 22558:2019 中医药数据集的分类与编码](https://www.iso.org/standard/73437.html) | — | — |
+| `expert-iso-ts-5346-2022` | [ISO/TS 5346:2022 中医临床决策支持系统的概念关系](https://www.iso.org/standard/81136.html) | — | — |
+| `expert-iso-ts-16277-1-2015` | [ISO/TS 16277-1:2015 中日韩传统医学临床发现的分类结构](https://www.iso.org/standard/56044.html) | — | — |
+| `expert-iso-22894-2020` | [ISO 22894:2020 中医脉搏波形记录格式](https://www.iso.org/standard/74088.html) | — | — |
+| `expert-gb-t-38327-2019` | [GB/T 38327-2019 健康信息学 中医药数据集分类](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4D629E067D549CCEB3567AAF60CAC82A) | 2020-07-01 | — |
+| `expert-gb-t-38324-2019` | [GB/T 38324-2019 健康信息学 中医药学语言系统语义网络框架](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2232EE282778781129324CBCA2567988) | 2020-07-01 | — |
+| `expert-gb-t-46940-2025` | [GB/T 46940-2025 中医药 中医临床术语系统分类框架](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=422C459E72161A195B68B2DAF45EC791) | 2026-04-01 | — |
+| `expert-gb-t-42410-2023` | [GB/T 42410-2023 健康信息学 中医药信息标准特征描述框架](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FE3F4BFC45142B6B23411649F507D56D) | 2023-03-17 | — |
+| `expert-gb-t-20348-2026` | [GB/T 20348-2026 中医基础理论术语](https://std.samr.gov.cn//gb/search/gbDetailed?id=4E64ADE731018554E06397BE0A0AB633) | 2026-07-01 | GB/T 20348-2006 |
+| `expert-gb-t-40670-2021` | [GB/T 40670-2021 中医药学主题词表编制规则](https://std.samr.gov.cn/gb/search/gbDetailed?id=CE1E6A1DD56258F6E05397BE0A0A68DF) | 2021-10-11 | — |
+| `expert-gb-z-112-2026` | [GB/Z 112-2026 中医药 中西医结合临床术语系统分类框架](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FD1825357CDE255B6247162D58D2D4A4) | — | — |
+| `expert-gb-t-42467-1-2023` | [GB/T 42467.1-2023 中医临床名词术语 第1部分：内科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9AB223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-47335-1-2026` | [GB/T 47335.1-2026 中医药 诊断词汇 第1部分：舌象](https://std.samr.gov.cn/gb/search/gbDetailed?id=4E64ADE7310E8554E06397BE0A0AB633) | 2026-07-01 | — |
+| `expert-gb-t-42467-2-2023` | [GB/T 42467.2-2023 中医临床名词术语 第2部分：外科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F99B223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-42467-3-2023` | [GB/T 42467.3-2023 中医临床名词术语 第3部分：皮肤科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9BB223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-42467-4-2023` | [GB/T 42467.4-2023 中医临床名词术语 第4部分：肛肠科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9CB223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-42467-5-2023` | [GB/T 42467.5-2023 中医临床名词术语 第5部分：骨伤科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9FB223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-42467-6-2023` | [GB/T 42467.6-2023 中医临床名词术语 第6部分：妇科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9EB223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-42467-7-2023` | [GB/T 42467.7-2023 中医临床名词术语 第7部分：儿科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA0B223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-42467-8-2023` | [GB/T 42467.8-2023 中医临床名词术语 第8部分：眼科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9DB223E05397BE0A0AE533) | 2023-03-17 | — |
+| `expert-gb-t-42467-9-2023` | [GB/T 42467.9-2023 中医临床名词术语 第9部分：耳鼻喉科学](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA2B223E05397BE0A0AE533) | 2023-03-17 | — |
+| `ds-gbt-12346` | [GB/T 12346-2021](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73ADD430EE05397BE0A0A206B) | 2021-11-26 | GB/T 12346-2006 |
+| `ds-gbt-15657` | [GB/T 15657-2021](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=CE1E6A1DD54558F6E05397BE0A0A68DF) | 2021-10-11 | GB/T 15657-1995 |
+| `ds-gbt-16751-1` | [GB/T 16751.1-2023](https://std.samr.gov.cn//gb/search/gbDetailed?id=F78920661011B223E05397BE0A0AE533) | 2023-03-17 | GB/T 16751.1-1997 |
+| `ds-gbt-16751-2` | [GB/T 16751.2-2021](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73A31430EE05397BE0A0A206B) | 2021-11-26 | GB/T 16751.2-1997 |
+| `ds-gbt-16751-3` | [GB/T 16751.3-2023](https://std.samr.gov.cn/gb/search/gbDetailed?id=n4DC0jaTmtU%3D&mode=p) | 2023-03-17 | GB/T 16751.3-1997 |
+| `ds-aeam-classics` | [东亚医学协会医学古典文本](https://aeam.jp/koten/) | — | — |
+| `ds-aeam-meridian-images` | [东亚医学协会针灸经络图版库](https://aeam.jp/keiraku/) | — | — |
+| `ds-ekat` | [EKAT](https://www.jsom.or.jp/ebm/ekat/) | — | — |
+| `ds-mpdb-nibn` | [药用植物综合信息数据库 (MPDB)](https://mpdb.nibn.go.jp/) | — | — |

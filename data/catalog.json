@@ -10036,20 +10036,27 @@
       "year": 2021,
       "section": "知识图谱",
       "title_zh": "经穴名称与定位",
-      "summary_zh": "现行国家标准《经穴名称与定位》，2021年11月26日发布并实施，主管部门为国家中医药局。国家标准全文公开系统提供在线预览和下载。这是标准全文页，不是单独打包的穴位词表。",
+      "summary_zh": "按名称和定位查经穴。对比穴位定位图像集时，先核对标注依据的版次。2021-11-26 实施，替代 GB/T 12346-2006。",
       "tags": [
         "dataset",
         "kg"
       ],
       "links": {
-        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=397548AE7248D3D87DD15E0AB8107185"
+        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=397548AE7248D3D87DD15E0AB8107185",
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73ADD430EE05397BE0A0A206B"
       },
       "orgs": [
         "国家中医药局",
         "国家标准化管理委员会"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "standard_number": "GB/T 12346-2021",
+      "replaces": "GB/T 12346-2006",
+      "effective_date": "2021-11-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "SAMR catalogue entry. Check the source for full-text access and reuse."
     },
     {
       "id": "ds-acu361",
@@ -10095,20 +10102,27 @@
       "year": 2021,
       "section": "知识图谱",
       "title_zh": "中医病证分类与代码",
-      "summary_zh": "现行国家标准《中医病证分类与代码》，2021年10月11日发布并实施，替代 GB/T 15657-1995，主管部门为国家中医药局。国家标准全文公开系统提供在线预览和下载。这是标准全文页，不是独立的机器可读代码包。",
+      "summary_zh": "用于核对中医病证分类和代码。历史编码应标明所用版本。2021-10-11 实施，替代 GB/T 15657-1995。",
       "tags": [
         "dataset",
         "kg"
       ],
       "links": {
-        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=41FD9D06E5BE4F84EA1D8D07101BED2C"
+        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=41FD9D06E5BE4F84EA1D8D07101BED2C",
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=CE1E6A1DD54558F6E05397BE0A0A68DF"
       },
       "orgs": [
         "国家中医药局",
         "国家标准化管理委员会"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "standard_number": "GB/T 15657-2021",
+      "replaces": "GB/T 15657-1995",
+      "effective_date": "2021-10-11",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "SAMR catalogue entry. Check the source for full-text access and reuse."
     },
     {
       "id": "ds-gbt-16751-1",
@@ -10117,20 +10131,27 @@
       "year": 2023,
       "section": "知识图谱",
       "title_zh": "中医临床诊疗术语 第1部分：疾病",
-      "summary_zh": "现行国家标准《中医临床诊疗术语 第1部分：疾病》，2023年3月17日发布并实施，主管部门为国家中医药局。国家标准全文公开系统提供在线预览和下载。证候部分和治法部分另有独立全文页。",
+      "summary_zh": "疾病名称分册。整理病历时可将疾病名和证候名分开校对。2023-03-17 实施，替代 GB/T 16751.1-1997。",
       "tags": [
         "dataset",
         "kg"
       ],
       "links": {
-        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7377FB06FF43DC321BB6A4BF7DAA7F39"
+        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7377FB06FF43DC321BB6A4BF7DAA7F39",
+        "标准详情": "https://std.samr.gov.cn//gb/search/gbDetailed?id=F78920661011B223E05397BE0A0AE533"
       },
       "orgs": [
         "国家中医药局",
         "国家标准化管理委员会"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "standard_number": "GB/T 16751.1-2023",
+      "replaces": "GB/T 16751.1-1997",
+      "effective_date": "2023-03-17",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "SAMR catalogue entry. Check the source for full-text access and reuse."
     },
     {
       "id": "ds-gbt-16751-2",
@@ -10139,20 +10160,27 @@
       "year": 2021,
       "section": "知识图谱",
       "title_zh": "中医临床诊疗术语 第2部分：证候",
-      "summary_zh": "现行国家标准《中医临床诊疗术语 第2部分：证候》，2021年11月26日发布并实施。国家标准全文公开系统提供在线预览和下载。这是证候术语标准页，不是独立词表数据包。",
+      "summary_zh": "证候分册。可用于比较模型输出与数据集所用的证候名称。2021-11-26 实施，替代 GB/T 16751.2-1997。",
       "tags": [
         "dataset",
         "kg"
       ],
       "links": {
-        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C71A9DAD24CB1252F12439D1F045DA6A"
+        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C71A9DAD24CB1252F12439D1F045DA6A",
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73A31430EE05397BE0A0A206B"
       },
       "orgs": [
         "国家中医药局",
         "国家标准化管理委员会"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "standard_number": "GB/T 16751.2-2021",
+      "replaces": "GB/T 16751.2-1997",
+      "effective_date": "2021-11-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "SAMR catalogue entry. Check the source for full-text access and reuse."
     },
     {
       "id": "ds-gbt-16751-3",
@@ -10161,20 +10189,27 @@
       "year": 2023,
       "section": "知识图谱",
       "title_zh": "中医临床诊疗术语 第3部分：治法",
-      "summary_zh": "现行国家标准《中医临床诊疗术语 第3部分：治法》，2023年3月17日发布并实施。国家标准全文公开系统提供在线预览和下载。这是治法术语标准页，不是独立词表数据包。",
+      "summary_zh": "治法分册。标注研究资料时，可与疾病、证候分册分开索引。2023-03-17 实施，替代 GB/T 16751.3-1997。",
       "tags": [
         "dataset",
         "kg"
       ],
       "links": {
-        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E8BBBAB76E1AF1498C5DA5DFBB2194EC"
+        "网站": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E8BBBAB76E1AF1498C5DA5DFBB2194EC",
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=n4DC0jaTmtU%3D&mode=p"
       },
       "orgs": [
         "国家中医药局",
         "国家标准化管理委员会"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "standard_number": "GB/T 16751.3-2023",
+      "replaces": "GB/T 16751.3-1997",
+      "effective_date": "2023-03-17",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "SAMR catalogue entry. Check the source for full-text access and reuse."
     },
     {
       "id": "ds-sofda",
@@ -10374,7 +10409,7 @@
       "type": "dataset",
       "year": 2012,
       "section": "东亚传统医学",
-      "summary_zh": "医薬基盤·健康·营养研究所药用植物资源研究中心的汉方与生药综合图鉴。首页写明收录药用植物、生药、成分与基因、栽培和内部形态，并对国内流通的模型生药做了实测；页脚版权为2012–2025，资助来自厚生劳动科学研究费。另有可打开的汉方处方列表和日本药局方收载生药列表。",
+      "summary_zh": "日本药用植物综合图鉴，提供植物、生药和成分等信息的检索入口。可区分常规图鉴记录与馆方另列的代表性生药测量资料。",
       "tags": [
         "dataset",
         "herbal",
@@ -10390,7 +10425,10 @@
         "Research Center for Medicinal Plant Resources"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "access": "public-portal",
+      "license_note": "Public search portal. Confirm conditions for images and data separately."
     },
     {
       "id": "ds-ekat",
@@ -10398,7 +10436,7 @@
       "type": "dataset",
       "year": 2007,
       "section": "东亚传统医学",
-      "summary_zh": "日本东洋医学会EBM委员会的汉方治疗证据报告。官网写明2007年起免费公开并持续更新，把在售汉方制剂的随机对照试验和荟萃分析做成结构化摘要；煎剂因品质不明不收，试验限于1986年以后、与市售制剂同品质者。有日文版和英文版，大韩韩医学会另有韩语译本。",
+      "summary_zh": "日本东洋医学会整理汉方随机对照试验和荟萃分析。结构化摘要通常一项试验一页，可查研究设计、结局、安全性记录及摘录者评论。收录范围有制剂和年代限制。",
       "tags": [
         "dataset",
         "corpus",
@@ -10411,7 +10449,10 @@
         "Japan Society for Oriental Medicine"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "access": "public-reading",
+      "license_note": "The society describes free public access. This does not confirm bulk redistribution rights."
     },
     {
       "id": "ds-ethmedmmm",
@@ -19050,7 +19091,7 @@
       "name": "东亚医学协会医学古典文本",
       "type": "dataset",
       "year": 2026,
-      "summary_zh": "既有资源补录（首发年份未确认）。官方目录提供素问、灵枢、伤寒论、金匮要略、神农本草经、难经、扁鹊仓公传七类经典入口。抽查伤寒论为可提取文字的79页PDF，说明赵开美本底本；各文本版本与再利用条款需分别确认。",
+      "summary_zh": "日本东亚医学协会的古典文本目录。可按书名查《素问》《灵枢》《金匮要略》《难经》等。引用前需再查底本、转录方式与具体版本。",
       "tags": [
         "corpus",
         "classics",
@@ -19061,18 +19102,20 @@
         "原始文件": "https://aeam.jp/wp/wp-content/uploads/2024/03/shanghanlun.pdf"
       },
       "status": "published",
-      "verified_at": "2026-11-05",
+      "verified_at": "2026-12-26",
       "section": "东亚传统医学",
-      "access": "public-pdf-text",
+      "access": "catalog-public-fulltext-unverified",
       "year_basis": "本轮核验年；页面未明确数字资源首发年",
-      "evidence_level": "primary-page"
+      "evidence_level": "primary-page",
+      "access_checked_at": "2026-12-26",
+      "license_note": "Public index. Check transcription and edition terms for each work."
     },
     {
       "id": "ds-aeam-meridian-images",
       "name": "东亚医学协会针灸经络图版库",
       "type": "dataset",
       "year": 2026,
-      "summary_zh": "既有资源补录（首发年份未确认）。按经脉并列展示十四经发挥、针灸资生经、类经图翼、经穴汇解和经络研究图版，可用于版本比较和针灸图文资料检索。是历史图版入口，非已标注视觉问答集；未确认统一批量下载及训练许可。",
+      "summary_zh": "按经络横向比较不同年代的图版。目录列出王执中、滑伯仁、张介宾等五组来源，时间从 1220 年到 1950 年。图版与底本的使用条件应逐件核查。",
       "tags": [
         "classics",
         "multimodal",
@@ -19082,11 +19125,13 @@
         "网站": "https://aeam.jp/keiraku/"
       },
       "status": "published",
-      "verified_at": "2026-11-05",
+      "verified_at": "2026-12-26",
       "section": "东亚传统医学",
       "access": "public-image-index",
       "year_basis": "本轮核验年；页面未明确数字资源首发年",
-      "evidence_level": "primary-page"
+      "evidence_level": "primary-page",
+      "access_checked_at": "2026-12-26",
+      "license_note": "Index visible. Reproduction rights for plates remain unverified."
     },
     {
       "id": "ds-cintcm-smart-library",
@@ -54630,6 +54675,515 @@
       "license_note": "The repository lists Apache-2.0. This is a code reference only. No licence is inferred for images or annotations.",
       "status": "published",
       "verified_at": "2026-12-26"
+    },
+    {
+      "id": "expert-iso-ts-16601-2026",
+      "name": "ISO/TS 16601:2026 中医临床研究的 PICO 信息模型",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.02",
+      "standard_number": "ISO/TS 16601:2026",
+      "summary_zh": "按研究对象、干预、比较和结局整理中医临床研究。用模型抽取文献证据时，可据此检查漏掉了哪一类字段。",
+      "tags": [
+        "standard",
+        "nlp",
+        "evaluation"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/84649.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts."
+    },
+    {
+      "id": "expert-iso-ts-18790-1-2015",
+      "name": "ISO/TS 18790-1:2015 中医药信息标准描述与分类",
+      "type": "expert",
+      "section": "标准",
+      "year": 2015,
+      "date": "2015.05",
+      "standard_number": "ISO/TS 18790-1:2015",
+      "summary_zh": "提供描述标准的共同概念。适合整理标准目录，比较不同规范涉及的业务范围与信息对象。ISO 于 2022 年确认这一版。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/63381.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts."
+    },
+    {
+      "id": "expert-iso-ts-22558-2019",
+      "name": "ISO/TS 22558:2019 中医药数据集的分类与编码",
+      "type": "expert",
+      "section": "标准",
+      "year": 2019,
+      "date": "2019.07",
+      "standard_number": "ISO/TS 22558:2019",
+      "summary_zh": "用于中医药数据资源分类和编码。做跨库目录时，可比较各库的分类单位和登记方式。发布方明确将日本汉方排除在该文件范围外。",
+      "tags": [
+        "standard",
+        "informatics",
+        "classification"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/73437.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts."
+    },
+    {
+      "id": "expert-iso-ts-5346-2022",
+      "name": "ISO/TS 5346:2022 中医临床决策支持系统的概念关系",
+      "type": "expert",
+      "section": "标准",
+      "year": 2022,
+      "date": "2022.06",
+      "standard_number": "ISO/TS 5346:2022",
+      "summary_zh": "说明临床决策支持中的概念类别及关系约束。适合校对知识表示。ISO 明确排除 AI 诊疗系统的设计与管理，不能据此评价模型安全性。",
+      "tags": [
+        "standard",
+        "kg",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/81136.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts."
+    },
+    {
+      "id": "expert-iso-ts-16277-1-2015",
+      "name": "ISO/TS 16277-1:2015 中日韩传统医学临床发现的分类结构",
+      "type": "expert",
+      "section": "标准",
+      "year": 2015,
+      "date": "2015.05",
+      "standard_number": "ISO/TS 16277-1:2015",
+      "summary_zh": "可查三种传统医学如何组织临床发现。它给出部分概念的分类结构，逐词翻译和术语定义需另找对应词表。ISO 于 2026 年确认这一版。",
+      "tags": [
+        "standard",
+        "glossary",
+        "east-asian-tm"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/56044.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts."
+    },
+    {
+      "id": "expert-iso-22894-2020",
+      "name": "ISO 22894:2020 中医脉搏波形记录格式",
+      "type": "expert",
+      "section": "标准",
+      "year": 2020,
+      "date": "2020.03",
+      "standard_number": "ISO 22894:2020",
+      "summary_zh": "给出医学波形编码规则在中医脉搏信号上的应用范围。比较不同设备的数据时，可先核对记录格式，再讨论信号处理。ISO 于 2026 年确认这一版。",
+      "tags": [
+        "standard",
+        "pulse",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/74088.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts."
+    },
+    {
+      "id": "expert-gb-t-38327-2019",
+      "name": "GB/T 38327-2019 健康信息学 中医药数据集分类",
+      "type": "expert",
+      "section": "标准",
+      "year": 2019,
+      "date": "2019.12.10",
+      "standard_number": "GB/T 38327-2019",
+      "summary_zh": "做中医数据目录时可用来核查一项数据集如何归类。可并读 ISO/TS 22558 的适用范围。公开系统提示该页不提供全文阅读。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4D629E067D549CCEB3567AAF60CAC82A"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2020-07-01"
+    },
+    {
+      "id": "expert-gb-t-38324-2019",
+      "name": "GB/T 38324-2019 健康信息学 中医药学语言系统语义网络框架",
+      "type": "expert",
+      "section": "标准",
+      "year": 2019,
+      "date": "2019.12.10",
+      "standard_number": "GB/T 38324-2019",
+      "summary_zh": "给构建中医药语义网络的研究提供框架参考。整理知识图谱时，可用来复查节点类型和关系命名。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2232EE282778781129324CBCA2567988"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2020-07-01"
+    },
+    {
+      "id": "expert-gb-t-46940-2025",
+      "name": "GB/T 46940-2025 中医药 中医临床术语系统分类框架",
+      "type": "expert",
+      "section": "标准",
+      "year": 2025,
+      "date": "2025.12.31",
+      "standard_number": "GB/T 46940-2025",
+      "summary_zh": "关注临床术语系统如何分类。用于跨库对齐时，可先比较类别边界，再逐词核对。2026 年 4 月实施。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=422C459E72161A195B68B2DAF45EC791"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2026-04-01"
+    },
+    {
+      "id": "expert-gb-t-42410-2023",
+      "name": "GB/T 42410-2023 健康信息学 中医药信息标准特征描述框架",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42410-2023",
+      "summary_zh": "用于整理信息标准本身的特征。制作可搜索的标准目录时，可对照检查不同来源的描述字段。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FE3F4BFC45142B6B23411649F507D56D"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-20348-2026",
+      "name": "GB/T 20348-2026 中医基础理论术语",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.03.31",
+      "standard_number": "GB/T 20348-2026",
+      "summary_zh": "2026 年 7 月实施，替代 GB/T 20348-2006。用旧版术语标注的语料应保留原版号，以便回查概念差异。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CD9F14D738093AED0C76FE33A1ACB702",
+        "标准详情": "https://std.samr.gov.cn//gb/search/gbDetailed?id=4E64ADE731018554E06397BE0A0AB633"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2026-07-01",
+      "replaces": "GB/T 20348-2006"
+    },
+    {
+      "id": "expert-gb-t-40670-2021",
+      "name": "GB/T 40670-2021 中医药学主题词表编制规则",
+      "type": "expert",
+      "section": "标准",
+      "year": 2021,
+      "date": "2021.10.11",
+      "standard_number": "GB/T 40670-2021",
+      "summary_zh": "供编制主题词表和整理检索词使用。检索论文时，可区分规范主题词、作者关键词与研究者自拟的同义表达。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DD15D9D892C32A7665A9396D870FD308",
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=CE1E6A1DD56258F6E05397BE0A0A68DF"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2021-10-11"
+    },
+    {
+      "id": "expert-gb-z-112-2026",
+      "name": "GB/Z 112-2026 中医药 中西医结合临床术语系统分类框架",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.01.04",
+      "standard_number": "GB/Z 112-2026",
+      "summary_zh": "国家标准化指导性技术文件。用于参考中西医结合临床术语的类别设置，具体词义和对应关系仍须逐项核对。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FD1825357CDE255B6247162D58D2D4A4"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts."
+    },
+    {
+      "id": "expert-gb-t-42467-1-2023",
+      "name": "GB/T 42467.1-2023 中医临床名词术语 第1部分：内科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.1-2023",
+      "summary_zh": "中医临床名词术语系列的内科学分册。整理内科病历时可与疾病、证候和治法三份临床诊疗术语标准对照。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=036B34CB8913DADF375D34AD1664C9B2",
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9AB223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-47335-1-2026",
+      "name": "GB/T 47335.1-2026 中医药 诊断词汇 第1部分：舌象",
+      "type": "expert",
+      "section": "标准",
+      "year": 2026,
+      "date": "2026.03.31",
+      "standard_number": "GB/T 47335.1-2026",
+      "summary_zh": "为舌象术语提供核对入口。合并不同舌照数据集前，宜按术语回查各自的分类定义，避免直接按标签编号拼接。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=369784A51660276390A717F144F37400",
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=4E64ADE7310E8554E06397BE0A0AB633"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2026-07-01"
+    },
+    {
+      "id": "expert-gb-t-42467-2-2023",
+      "name": "GB/T 42467.2-2023 中医临床名词术语 第2部分：外科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.2-2023",
+      "summary_zh": "外科学分册。用于整理外科病名与操作名称时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F99B223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-42467-3-2023",
+      "name": "GB/T 42467.3-2023 中医临床名词术语 第3部分：皮肤科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.3-2023",
+      "summary_zh": "皮肤科学分册。用于整理皮损描述与疾病名称时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9BB223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-42467-4-2023",
+      "name": "GB/T 42467.4-2023 中医临床名词术语 第4部分：肛肠科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.4-2023",
+      "summary_zh": "肛肠科学分册。用于整理局部体征与病名时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9CB223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-42467-5-2023",
+      "name": "GB/T 42467.5-2023 中医临床名词术语 第5部分：骨伤科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.5-2023",
+      "summary_zh": "骨伤科学分册。用于整理损伤部位与病名时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9FB223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-42467-6-2023",
+      "name": "GB/T 42467.6-2023 中医临床名词术语 第6部分：妇科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.6-2023",
+      "summary_zh": "妇科学分册。用于整理妇科症状与病名时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9EB223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-42467-7-2023",
+      "name": "GB/T 42467.7-2023 中医临床名词术语 第7部分：儿科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.7-2023",
+      "summary_zh": "儿科学分册。用于整理儿科病证与年龄表述时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA0B223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-42467-8-2023",
+      "name": "GB/T 42467.8-2023 中医临床名词术语 第8部分：眼科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.8-2023",
+      "summary_zh": "眼科学分册。用于整理眼部体征与病名时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9DB223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
+    },
+    {
+      "id": "expert-gb-t-42467-9-2023",
+      "name": "GB/T 42467.9-2023 中医临床名词术语 第9部分：耳鼻喉科学",
+      "type": "expert",
+      "section": "标准",
+      "year": 2023,
+      "date": "2023.03.17",
+      "standard_number": "GB/T 42467.9-2023",
+      "summary_zh": "耳鼻喉科学分册。用于整理耳、鼻、咽喉部位与症状时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。",
+      "tags": [
+        "standard",
+        "glossary"
+      ],
+      "links": {
+        "标准详情": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA2B223E05397BE0A0AE533"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Official catalogue metadata and an original reading guide only. Consult the issuing body for access and reuse of standard texts.",
+      "effective_date": "2023-03-17"
     }
   ]
 }

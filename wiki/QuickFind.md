@@ -120,7 +120,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（165）
+## 数据版本与访问（172）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -132,7 +132,7 @@
 | 2026 | 疼痛随机试验中的针灸方案知识图谱 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24710767>) |
 | 2026 | 针刺手法视频标注与教学评估表 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) · [出处](<https://doi.org/10.6084/m9.figshare.31878754.v1>) |
 | 2026 | 针灸与溃疡性结肠炎咨询的五模型评分资料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) · [出处](<https://doi.org/10.57760/sciencedb.014xy>) |
-| 2026 | 东亚医学协会医学古典文本 · 公开文本 | [记录](<https://aeam.jp/koten/>) |
+| 2026 | 东亚医学协会医学古典文本 · 可查目录 | [记录](<https://aeam.jp/koten/>) |
 | 2026 | 东亚医学协会针灸经络图版库 · 公开图像目录 | [记录](<https://aeam.jp/keiraku/>) |
 | 2026 | 根尖周炎文献中的 49 张中药处方 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/gybscbscfm/1>) · [出处](<https://doi.org/10.17632/gybscbscfm.1>) |
 | 2026 | 白泽中医药基原鉴定图像数据集 · V2 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.41638>) |
@@ -268,6 +268,8 @@
 | 2023 | CMtMedQA 仲景真实多轮医患对话（约 7 万条） · 20ad72ce · 文件可见 | [记录](<https://huggingface.co/datasets/Suprit/CMtMedQA>) · [版本](<https://huggingface.co/datasets/Suprit/CMtMedQA/tree/20ad72ce62bfa4ffb7a6f79740b6e42405fd195d>) |
 | 2023 | 丹参根系扫描图像与统计分析材料 · 10.5281/zenodo.8151629 · 公开记录 | [记录](<https://zenodo.org/records/8151629>) · [出处](<https://doi.org/10.5281/zenodo.8151629>) |
 | 2023 | DISC-Med-SFT 医疗对话指令数据 · b10eedfc · 文件可见 | [记录](<https://huggingface.co/datasets/Flmc/DISC-Med-SFT>) · [版本](<https://huggingface.co/datasets/Flmc/DISC-Med-SFT/tree/b10eedfc23530ebe257a149b00db73c4162fbfc3>) · [出处](<https://arxiv.org/abs/2308.14346>) |
+| 2023 | 中医临床诊疗术语 第1部分：疾病 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7377FB06FF43DC321BB6A4BF7DAA7F39>) |
+| 2023 | 中医临床诊疗术语 第3部分：治法 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E8BBBAB76E1AF1498C5DA5DFBB2194EC>) |
 | 2023 | 黑龙江中药材种植面积历史数据（1957–1983） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.iga.00564>) |
 | 2023 | 黑龙江主要中药材品种与别名表（1979–1984） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.iga.00566>) |
 | 2023 | Huatuo-26M 大规模中文医疗问答 · 90ce6169 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite/tree/90ce61699e90568db82cdce4c4035c6918d70aa6>) · [出处](<https://aclanthology.org/2025.findings-naacl.211/>) |
@@ -283,6 +285,9 @@
 | 2022 | 明清浙江医家与学术传承数据库 · V3 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8e2a5a3742f24d60abaf0262a0fd7a4c>) · [出处](<https://doi.org/10.57760/sciencedb.j00001.00461>) |
 | 2021 | 中医体质量表计分代码 · 1.0 · 文件可见 | [记录](<https://zenodo.org/records/4431679>) · [出处](<https://doi.org/10.5281/zenodo.4431679>) |
 | 2021 | 12 类药用花卉图像分类数据 · 2 · 核对发布页 | [记录](<https://doi.org/10.17632/r3z6vp396m.2>) · [出处](<https://doi.org/10.1016/j.dib.2021.107655>) |
+| 2021 | 经穴名称与定位 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=397548AE7248D3D87DD15E0AB8107185>) |
+| 2021 | 中医病证分类与代码 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=41FD9D06E5BE4F84EA1D8D07101BED2C>) |
+| 2021 | 中医临床诊疗术语 第2部分：证候 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C71A9DAD24CB1252F12439D1F045DA6A>) |
 | 2021 | 上海中药使用量统计（第 2 版） · 2 · 公开记录 | [记录](<https://data.mendeley.com/datasets/m6454dskd5/2>) · [出处](<https://doi.org/10.17632/m6454dskd5.2>) |
 | 2021 | 中医药中英术语数据集 · V2 · 核对发布页 | [记录](<https://doi.org/10.11922/csdata.2021.0009.zh>) |
 | 2020 | 中医失眠医案的机器学习研究资料 · 10.21227/bws0-nm98 · 核对发布页 | [记录](<https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine>) · [出处](<https://doi.org/10.21227/bws0-nm98>) |
@@ -290,7 +295,9 @@
 | 2018 | 京都大学富士川文库数字古医书 · 逐件核权 | [记录](<https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa>) |
 | 2018 | TCMID 2.0 中医药整合数据库 · 核对发布页 | [记录](<https://zenodo.org/records/8066910>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/>) |
 | 2014 | 模拟针刺实验的感觉评分与生理信号 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) · [出处](<https://doi.org/10.6084/m9.figshare.1094881.v1>) |
+| 2012 | 药用植物综合信息数据库 (MPDB) · 公开入口 | [记录](<https://mpdb.nibn.go.jp/>) |
 | 2009 | 中医笈成 · 公开下载 | [记录](<https://jicheng.tw/tcm/book/>) |
+| 2007 | EKAT · 在线阅读 | [记录](<https://www.jsom.or.jp/ebm/ekat/>) |
 
 <a name="catalog-topic-4"></a>
 

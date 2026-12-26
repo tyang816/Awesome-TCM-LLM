@@ -1426,18 +1426,18 @@ ds-icd11-tm:
 ds-who-acupoint:
   summary_en: WHO Regional Office for the Western Pacific standard for acupuncture point locations, published in 2008 and reprinted in 2009. The IRIS record states the surface-location method and 361 points for teaching, research, clinical service, publication, and academic exchange, and provides the English PDF. Experts from China, Japan, and Korea joined the location consensus. The record page is public.
 ds-gbt-12346:
-  summary_en: Current Chinese national standard Nomenclature and location of meridian points, issued and effective on 26 November 2021, under the National Administration of Traditional Chinese Medicine. The official full-text disclosure system offers online preview and download. This is the standard page, not a separately packaged acupoint table.
+  summary_en: Check the edition used for acupoint names and locations when comparing landmark datasets. Effective 2021-11-26, replacing GB/T 12346-2006.
 ds-acu361:
   title_en: Acu361
   summary_en: 3D coordinates of the 361 WHO standard acupoints (670 points; 309 bilateral codes on both sides, 52 on the midline), in millimetres on the skin of the openly licensed Z-Anatomy male body (1,709.5 mm tall). A panel of seven acupuncturists agreed each location point by point. Includes the 14 meridian lines drawn over the skin, 27 B-cun rulers and seven anatomical layers (2,812 named structures), in JSON, CSV and GLB, with an online 3D explorer. Data CC BY-SA 4.0, code MIT.
 ds-gbt-15657:
-  summary_en: Current Chinese national standard Classification and codes of diseases and patterns of traditional Chinese medicine, issued and effective on 11 October 2021, replacing GB/T 15657-1995, under the National Administration of Traditional Chinese Medicine. The official full-text disclosure system offers online preview and download. This is the standard page, not a standalone machine-readable code package.
+  summary_en: A reference for pattern and disease codes. Retain the version attached to historical codes. Effective 2021-10-11, replacing GB/T 15657-1995.
 ds-gbt-16751-1:
-  summary_en: 'Current national standard Clinic terminology of traditional Chinese medical diagnosis and treatment — Part 1: Diseases, issued and effective on 17 March 2023, under the National Administration of Traditional Chinese Medicine. The official full-text disclosure system offers online preview and download. Syndrome and therapeutic-method parts have their own full-text pages.'
+  summary_en: The disease terminology volume helps separate disease names from pattern terms in records. Effective 2023-03-17, replacing GB/T 16751.1-1997.
 ds-gbt-16751-2:
-  summary_en: 'Current national standard Clinic terminology of traditional Chinese medical diagnosis and treatment — Part 2: Syndromes/patterns, issued and effective on 26 November 2021. The official full-text disclosure system offers online preview and download. This is the syndrome-terminology standard page, not a separate vocabulary dump.'
+  summary_en: The pattern volume provides a reference for comparing model and dataset terminology. Effective 2021-11-26, replacing GB/T 16751.2-1997.
 ds-gbt-16751-3:
-  summary_en: 'Current national standard Clinic terminology of traditional Chinese medical diagnosis and treatment — Part 3: Therapeutic methods, issued and effective on 17 March 2023. The official full-text disclosure system offers online preview and download. This is the therapeutic-method standard page, not a separate vocabulary dump.'
+  summary_en: Index treatment method terms separately from the volumes on diseases and patterns. Effective 2023-03-17, replacing GB/T 16751.3-1997.
 ds-sofda:
   summary_en: Syndrome-ontology platform built by the Institute of Chinese Materia Medica, CACMS, and collaborators. The iMeta 2023 paper describes 319 curated syndromes, 8,045 diseases, and 1,359 formulas, linked to genes, diseases, and formulas. The paper page checks out; the front page currently shows no readable syndrome content. It shares the tcmip.cn host with ETCM but is a separate syndrome system. No anonymous full-database mirror was found.
 ds-bencaodian:
@@ -1455,9 +1455,9 @@ ds-tradmpd:
 ds-kampodb:
   summary_en: Kampo mechanism database maintained by the Institute of Natural Medicine, University of Toyama. It links formulas, crude drugs, natural compounds, and target proteins, including known interactions and docking predictions. The about page currently lists 298 Kampo formulas, 180 crude drugs, 3,002 natural compounds, 62,906 proteins or genes, and 3,063,505 docking results. The 2018 Scientific Reports paper is the citation; the site news records a renewal on 15 July 2021.
 ds-mpdb-nibn:
-  summary_en: Comprehensive medicinal-plant database of the NIBIOHN Research Center for Medicinal Plant Resources. The home page describes medicinal plants, crude drugs, constituents and genes, cultivation, and internal morphology, plus measured data for representative crude drugs in Japanese circulation. The footer copyright is 2012–2025, funded by a MHLW research grant. Separate Kampo-formula and Japanese Pharmacopoeia crude-drug lists are online.
+  summary_en: A Japanese reference for medicinal plants, crude drugs and constituents. It distinguishes general reference entries from measurements for selected materials.
 ds-ekat:
-  summary_en: Evidence Reports of Kampo Treatment, a structured-abstract database from the Japan Society for Oriental Medicine EBM committee. The site says it has been free and updated since 2007. It covers RCTs and meta-analyses of Kampo products still on the market, limited to reports since 1986 that used the same quality as marketed products; decoctions are excluded because product quality is unknown. Japanese and English editions are provided, and the Association of Korean Medicine has a Korean translation.
+  summary_en: The Japanese society provides structured summaries of Kampo trials and meta-analyses. Check study design, outcomes, safety reporting and reviewer comments. Formulation and date criteria limit coverage.
 ds-ethmedmmm:
   summary_en: Ethnomedicine specimen database of the Museum of Materia Medica at the University of Toyama. The home-page table lists 461 kinds and 8,942 Japanese–Chinese crude-drug specimens, opened in Japanese in April 2000. The same site also has an English crude-drug list and separate Unani, Thai, Ayurvedic, and Indonesian collections. The latest note is a version-7 rebuild on 30 March 2018. The site returned 503 on this check; the institute portal still lists the address.
 ds-ktkp-tm:
@@ -2313,9 +2313,9 @@ ds-cmeta:
 ds-jicheng:
   summary_en: A TCM classics project begun in 2009 with searchable canonical, diagnostic, materia-medica, formula and case texts, a public GitLab collection and source downloads. Editorial work on public-domain texts is declared CC0; original explanatory pages are CC BY 4.0, with image/page exceptions.
 ds-aeam-classics:
-  summary_en: Previously existing resource; original launch year unconfirmed. The association’s official index links seven medical classics. A checked Shanghan Lun PDF has 79 extractable-text pages and identifies its Zhao Kaimei edition basis. Edition and reuse terms must be checked per text.
+  summary_en: A Japanese association index to classical texts including Suwen, Lingshu and Nanjing. Verify the source edition and transcription before citing.
 ds-aeam-meridian-images:
-  summary_en: Previously existing resource; original launch year unconfirmed. Historical meridian illustrations from five works are arranged side by side by meridian. Useful for edition comparison and image/text source discovery; this is not an annotated VQA dataset, and bulk-download/training rights are unverified.
+  summary_en: The index compares meridian illustrations across five sources dated from 1220 to 1950, including Wang Zhizhong and Zhang Jiebin. Check the edition and each image before reuse.
 ds-cintcm-smart-library:
   summary_en: Previously existing resource; original launch year unconfirmed. CACMS’s library portal indexes Republican-era books and journals, reprinted classics, rare-book facsimiles and ethnic-medicine books. The homepage and category links are accessible with registration/login available; full-text entitlements and bulk downloads are unverified.
 ds-nlc-smart-classics:
@@ -7453,3 +7453,72 @@ ds-tongue-fld:
 tongue-phenotyping-pipeline:
   name_en: Digital tongue phenotyping scripts
   summary_en: Visual analysis code and dependency list. The project mentions a study with 6,719 images. Only the software is indexed here. Dataset provenance and model availability need independent checks. The year records this review.
+expert-iso-ts-16601-2026:
+  name_en: ISO/TS 16601:2026 · PICO model for TCM clinical studies
+  summary_en: Defines categories and attributes for extracting population, intervention, comparison and outcome data. Useful when auditing missing fields in automated evidence extraction.
+expert-iso-ts-18790-1-2015:
+  name_en: ISO/TS 18790-1:2015 · Profiling and classifying TCM informatics standards
+  summary_en: Provides common concepts for describing and aligning informatics standards. ISO records a 2022 confirmation of this edition.
+expert-iso-ts-22558-2019:
+  name_en: ISO/TS 22558:2019 · Classification of TCM datasets
+  summary_en: Covers classification and coding of TCM datasets for resource inventories and integration. ISO explicitly excludes Japanese Kampo from this specification.
+expert-iso-ts-5346-2022:
+  name_en: ISO/TS 5346:2022 · Concept relations in TCM clinical decision support
+  summary_en: Describes categories and relationship constraints for knowledge representation in decision support. ISO excludes the design and management of AI diagnosis and treatment.
+expert-iso-ts-16277-1-2015:
+  name_en: ISO/TS 16277-1:2015 · Clinical findings in Chinese, Japanese and Korean traditional medicine
+  summary_en: A framework for a subset of clinical findings in three traditions. Individual definitions and translations require separate vocabularies. ISO records a 2026 confirmation.
+expert-iso-22894-2020:
+  name_en: ISO 22894:2020 · TCM pulse waveform format
+  summary_en: Applies medical waveform encoding rules to pulse recordings. Compare formats before comparing signal-processing pipelines. ISO records a 2026 confirmation.
+expert-gb-t-38327-2019:
+  name_en: GB/T 38327-2019 · Classifying TCM datasets
+  summary_en: Useful when assigning categories to datasets. Compare the stated scope of ISO/TS 22558. The public catalogue flags the text as unavailable there.
+expert-gb-t-38324-2019:
+  name_en: GB/T 38324-2019 · Semantic network for a TCM language system
+  summary_en: A reference for a TCM language system. Graph curators can use it when reviewing entity types and relation names.
+expert-gb-t-46940-2025:
+  name_en: GB/T 46940-2025 · Categories for a TCM clinical terminology system
+  summary_en: A framework for comparing clinical terminology categories before matching terms across sources. Effective April 2026.
+expert-gb-t-42410-2023:
+  name_en: GB/T 42410-2023 · Describing TCM information standards
+  summary_en: A reference for profiling informatics standards and comparing descriptive fields across standards catalogues.
+expert-gb-t-20348-2026:
+  name_en: GB/T 20348-2026 · Fundamental concepts in TCM
+  summary_en: Replaces GB/T 20348-2006 from July 2026. Preserve the edition used for earlier corpus annotations when comparing terms.
+expert-gb-t-40670-2021:
+  name_en: GB/T 40670-2021 · Building a TCM thesaurus
+  summary_en: Useful for thesaurus construction and literature searches. Distinguish controlled terms from author keywords and query expansions.
+expert-gb-z-112-2026:
+  name_en: GB/Z 112-2026 · Clinical terminology for integrated Chinese and Western medicine
+  summary_en: A guidance document for categories in integrated clinical terminology. Check individual term meanings and mappings separately.
+expert-gb-t-42467-1-2023:
+  name_en: GB/T 42467.1-2023 · Internal medicine terminology
+  summary_en: The internal medicine part of the clinical terminology series. Compare it with the separate standards on diseases, patterns and treatment methods.
+expert-gb-t-47335-1-2026:
+  name_en: GB/T 47335.1-2026 · Tongue appearance vocabulary
+  summary_en: Use the terminology reference to compare label meanings across tongue image datasets before aligning numeric class IDs.
+expert-gb-t-42467-2-2023:
+  name_en: GB/T 42467.2-2023 · Surgery terminology
+  summary_en: The surgery volume provides a reference for indexing disease and procedure names. Preserve the part number when combining specialty vocabularies.
+expert-gb-t-42467-3-2023:
+  name_en: GB/T 42467.3-2023 · Dermatology terminology
+  summary_en: The dermatology volume provides a reference for indexing lesion descriptions and condition names. Preserve the part number when combining specialty vocabularies.
+expert-gb-t-42467-4-2023:
+  name_en: GB/T 42467.4-2023 · Coloproctology terminology
+  summary_en: The coloproctology volume provides a reference for indexing local signs and disease names. Preserve the part number when combining specialty vocabularies.
+expert-gb-t-42467-5-2023:
+  name_en: GB/T 42467.5-2023 · Orthopaedics and traumatology terminology
+  summary_en: The orthopaedics and traumatology volume provides a reference for indexing injury sites and condition names. Preserve the part number when combining specialty vocabularies.
+expert-gb-t-42467-6-2023:
+  name_en: GB/T 42467.6-2023 · Gynaecology terminology
+  summary_en: The gynaecology volume provides a reference for indexing symptom descriptions and condition names. Preserve the part number when combining specialty vocabularies.
+expert-gb-t-42467-7-2023:
+  name_en: GB/T 42467.7-2023 · Paediatrics terminology
+  summary_en: The paediatrics volume provides a reference for indexing condition names and age descriptions. Preserve the part number when combining specialty vocabularies.
+expert-gb-t-42467-8-2023:
+  name_en: GB/T 42467.8-2023 · Ophthalmology terminology
+  summary_en: The ophthalmology volume provides a reference for indexing ocular findings and condition names. Preserve the part number when combining specialty vocabularies.
+expert-gb-t-42467-9-2023:
+  name_en: GB/T 42467.9-2023 · Otorhinolaryngology terminology
+  summary_en: The otorhinolaryngology volume provides a reference for indexing anatomical sites and symptoms. Preserve the part number when combining specialty vocabularies.
