@@ -503,7 +503,7 @@
 
 ### 上海师范大学外国语学院（1）
 
-- [*上海师范大学外国语学院*] **李照国** 长期研究中医典籍英译和术语标准化，出版《黄帝内经》等译著。2014 年高校讲座介绍其为翻译学博士生导师。2020 年上师大报道回顾了其教学与翻译工作，近期招生待查。 [上海师范大学外国语学院] [[校方报道](https://www.shnu.edu.cn/f5/a0/c16a718240/page.htm)] [[术语工作](https://www.shnu.edu.cn/66/76/c26528a616054/page.htm)] [[指导资格资料](https://www.xiyou.edu.cn/info/2105/49894.htm)] [[校友档案](https://xiaoqing.xisu.edu.cn/info/1022/1058.htm)] [[系列论文](https://pubmed.ncbi.nlm.nih.gov/26006033/)]
+- [*上海师范大学外国语学院*] **李照国** 研究中医典籍英译和术语标准化，曾在上海外国语大学从事翻译学博士后研究，后任教于上海师范大学。这里可查常用句英译和两套国际术语资料的分篇对照。2014 年校方讲座介绍其为博士生导师，当前招生待核。 [上海师范大学外国语学院] [[校方报道](https://www.shnu.edu.cn/f5/a0/c16a718240/page.htm)] [[术语工作](https://www.shnu.edu.cn/66/76/c26528a616054/page.htm)] [[指导资格资料](https://www.xiyou.edu.cn/info/2105/49894.htm)] [[校友档案](https://xiaoqing.xisu.edu.cn/info/1022/1058.htm)] [[系列论文](https://pubmed.ncbi.nlm.nih.gov/26006033/)]
 
 ### 上海道生医疗科技有限公司（1）
 

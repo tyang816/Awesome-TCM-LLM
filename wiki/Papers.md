@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 1036 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+共 1050 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
 [Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
 
@@ -853,7 +853,7 @@ NER、关系抽取、BERT 类编码器
 
 <a name="catalog-topic-9"></a>
 
-## 更早的工作（415）
+## 更早的工作（429）
 
 专家系统、舌脉、本体、早期编码器
 
@@ -1014,7 +1014,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2010s · 168</summary>
+<summary>2010s · 173</summary>
 
 - [*PLOS Computational Biology*] **用机器学习预测中药归经** Wang、Tang 通讯等从 TCMID 收集 646 味中药及其成分的分子指纹和 ADME 特征，分别在中药水平和化合物水平预测归经。摘要最高准确率为 0.83；表 2 中化合物水平随机森林的最高平衡准确率为 0.67。代码印在 GitHub。许可为 CC BY。 [赫尔辛基大学医学院，华东理工大学药学院，赫尔辛基大学生命科学研究所] [[DOI](https://doi.org/10.1371/journal.pcbi.1007249)] [[论文](https://doi.org/10.1371/journal.pcbi.1007249)] [[代码](https://github.com/herb-medicne/meridian-prediction)]
 - [*Sci Rep*] **两个韩国队列中的面部指标与年龄** 基于两个韩国队列的 1,926 和 5,643 份样本，研究考察 15 个面部指标随年龄的变化。可作为体质影像分析中检查年龄影响的参考。 [[DOI](https://doi.org/10.1038/s41598-019-51121-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31601901/)] [[Europe PMC](https://europepmc.org/article/MED/31601901)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6786987/)]
@@ -1156,6 +1156,8 @@ NER、关系抽取、BERT 类编码器
 - [*BMC Complementary and Alternative Medicine*] **面像、体型、声音和问卷融合的四象体质辨识** 研究从 23 家机构收集 2,973 人的面像、体型、声音和问卷信息，分别建模再融合。论文明确记录临床资料存入 KCMB。测试集男性准确率为 64.0%，女性为 55.2%。 [Korea Institute of Oriental Medicine] [[DOI](https://doi.org/10.1186/1472-6882-12-85)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22762505/)] [[研究方法](https://link.springer.com/article/10.1186/1472-6882-12-85)]
 - [*Bioinformation*] **基于结构相似的中药心血管毒性预测软件** 按化学结构相似性做软件，预测中药的心血管毒性。 [[DOI](https://doi.org/10.6026/973206300080110)]
 - [*BMC Complementary and Alternative Medicine*] **唇色的中医望诊分类** 用多类支持向量机，按唇色做中医望诊。2012 年发表。 [[DOI](https://doi.org/10.1186/1472-6882-12-127)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **关于 WHO 传统医学国际分类术语的建议** 作者针对 WHO 传统医学国际分类项目中的术语提出建议。做版本研究时可比较建议发表时间和正式文件日期。 [[DOI](https://doi.org/10.3736/jcim20120117)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22237283/)] [[Europe PMC](https://europepmc.org/article/MED/22237283)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **临床中医术语的英译问题** 文章讨论临床场景中的术语英译。可用作设计翻译评测的线索，区分单个词条和完整临床语境。 [[DOI](https://doi.org/10.3736/jcim20120516)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22587983/)] [[Europe PMC](https://europepmc.org/article/MED/22587983)]
 - [*Evid Based Complement Alternat Med*] **自动舌诊系统与医师判读的一致性** 20 名参与者间隔一小时拍摄两组舌照。研究分别考察系统重复分析、同一医师复读和不同判读者之间的一致性。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22924055/)] [[DOI](https://doi.org/10.1155/2012/505063)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3424603/)]
 - [*Evidence-Based Complementary and Alternative Medicine*] **只看体型能分清不同四象体质吗？** 研究从 23 家机构招募 2,677 人，用体型指标分别建模。不同类别预测表现差异明显，阅读时要看各类结果和概率分组。 [[DOI](https://doi.org/10.1155/2012/398759)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22792124/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3389671/)]
 - [*Plant and Cell Physiology*] **KNApSAcK Family Databases: Integrated Metabolite–Plant Species Databases for Multifaceted Plant Research** 这篇论文介绍 KNApSAcK 系列如何关联物种与代谢物。查日本汉方处方和生药关系时，请另查 KAMPO 分库与数据库 DOI。整套数据库的规模不等同于一个分库的记录数。 [[DOI](https://doi.org/10.1093/pcp/pcr165)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22123792/)] [[数据 DOI](https://doi.org/10.18908/lsdba.nbdc01343-000)]
@@ -1175,7 +1177,9 @@ NER、关系抽取、BERT 类编码器
 - [*PLoS ONE*] **drugCIPHER（Zhao、李梢）：关联药理空间与基因组空间的药物靶点推断框架** Zhao、李梢提出 drugCIPHER，用线性回归把药物治疗／化学相似性与蛋白质相互作用网络上的接近度关联起来，以在全基因组尺度推断药物靶点。这是 2010 年一般药理学方法，被后续中医药综述引用，不能与本站 TCMSP 或 2026 年 DeepTCM 合并。 [清华大学自动化系，教育部生物信息学重点实验室，清华大学信息科学与技术国家实验室（TNLIST）] [[DOI](https://doi.org/10.1371/journal.pone.0011764)] [[论文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011764)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20668676/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2909904/)]
 - [*Chinese Medicine*] **语义网用于中医药数据协调（社论）** Cheung 通讯、Chen。2010 年发表于 Chinese Medicine 的社论，主张用语义网表示并协调中西医数据。文中引用 DartGrid，并写中国中医科学院本体有 8,000 余类、50,000 余实例，与本站已有 2007 年系统论文自报数字不同。这是短篇社论，没有新数据或评测。许可为 CC BY 2.0。 [耶鲁大学医学院医学信息学中心，浙江大学计算机学院] [[DOI](https://doi.org/10.1186/1749-8546-5-2)] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/1749-8546-5-2)]
 - [*BMC Complementary and Alternative Medicine*] **冠心病问诊的多标签学习** 用多标签学习给冠心病的中医问诊诊断建模。2010 年发表。 [[DOI](https://doi.org/10.1186/1472-6882-10-37)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **从 WHO 疾病分类到 ISO 中医药标准** 文章讨论 WHO 疾病分类与 ISO/TC 249 工作涉及的中医术语问题。引用时要注明这是 2010 年对标准化进程的讨论。 [[DOI](https://doi.org/10.3736/jcim20101013)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20939992/)] [[Europe PMC](https://europepmc.org/article/MED/20939992)]
 - [*BMC Bioinformatics*] **中医病历症状名自动规范化** 把中医电子病历里的症状名自动规范到统一术语，以便从病历而不是只从手工整理的方剂里做挖掘。 [[DOI](https://doi.org/10.1186/1471-2105-11-40)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医专科名称的英译** 讨论中医各专科的英文名称。做多语种机构目录时，可用它核查专科名称与疾病名称在译法上的区别。 [[DOI](https://doi.org/10.3736/jcim20101214)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21144465/)] [[Europe PMC](https://europepmc.org/article/MED/21144465)]
 - [*Guang Pu Xue Yu Guang Pu Fen Xi*] **舌尖反射光谱与神经网络分类** 2010 年的中文研究从舌尖采集反射光谱，做归一化后交给三层神经网络分类。可与使用普通彩色照片的研究比较输入信号和样本划分。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21137413/)]
 - [*Journal of Biomedical Informatics*] **Text mining for traditional Chinese medical knowledge discovery: a survey** 中医文本挖掘方法与语料资源的早期系统综述。 [北京交通大学，University of Bradford，中国医学科学院] [[DOI](https://doi.org/10.1016/j.jbi.2010.01.002)]
 - [*Bioinformatics*] **传统韩医药材本体的早期设计** 论文介绍药材学名、使用部位和传统术语之间的关联。可作为跨语言药材名称映射的早期案例，文中旧版下载地址待核。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20647520/)] [[DOI](https://doi.org/10.1093/bioinformatics/btq424)]
@@ -1184,11 +1188,12 @@ NER、关系抽取、BERT 类编码器
 - [*EURASIP J. Adv. Signal Process.*] **Classification of Pulse Waveforms Using Edit Distance with Real Penalty** ERP 编辑距离应对脉波局部时移的经典波形分类。 [哈尔滨工业大学] [[DOI](https://doi.org/10.1155/2010/303140)]
 - [*IEEE Trans Inf Technol Biomed*] **不同相机拍出的舌像如何统一颜色** 研究比较多项式回归、岭回归、支持向量回归和神经网络等方法，再用色卡和舌像检查不同相机的颜色偏差。 [[DOI](https://doi.org/10.1109/titb.2010.2076378)] [[Europe PMC](https://europepmc.org/article/MED/20840903)]
 - [*Evidence-based complementary and alternative medicine : eCAM*] **A Milestone in Codifying the Wisdom of Traditional Oriental Medicine: TCM, Kampo, TKM, TVM-WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region** 作者介绍 WHO 西太区术语资料编制背景，并解释统一用词怎样帮助跨语种检索。文章讨论 2007 年出版的词表，按 2010 年卷期收录。 [[DOI](https://doi.org/10.1093/ecam/nen083)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19124553/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2887335/)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **1995 年和 1997 年中医临床术语国标的英译** 对照 1995 年、1997 年两份国家标准涉及的中医临床诊疗术语，讨论怎样翻译。可与后来的国际术语资料分开核查。 [[DOI](https://doi.org/10.3736/jcim20101115)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21078276/)] [[Europe PMC](https://europepmc.org/article/MED/21078276)]
 
 </details>
 
 <details>
-<summary>2000s · 35</summary>
+<summary>2000s · 44</summary>
 
 - [*Evidence-Based Complementary and Alternative Medicine*] **用面部几何特征区分四象体质** 从面部照片提取距离、角度和距离比，用来区分四象体质。摘要给出的特征规模是距离 1225 项、角度 61250 项、距离比 749700 项。面像没有公开。 [Korea Institute of Oriental Medicine] [[DOI](https://doi.org/10.1093/ecam/nep065)]
 - [*IEEE CSIE*] **Syndrome Differentiation in Intelligent TCM Diagnosis System** 区间值直觉模糊集用于智能中医辨证决策。 [Xiamen University] [[DOI](https://doi.org/10.1109/csie.2009.782)]
@@ -1196,6 +1201,12 @@ NER、关系抽取、BERT 类编码器
 - [*Health Policy*] **Traditional Chinese medicine in the Chinese health care system** Judy Xu、Yang Yue 等于 2008.10.28 发表在 Health Policy 的中医药研究论文（开放获取），围绕“Traditional Chinese medicine in the Chinese health care system”展开系统研究与分析。 [New York Institute of Technology] [[DOI](https://doi.org/10.1016/j.healthpol.2008.09.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18947898/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7114631/)] [[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC7114631/pdf/)]
 - [*The Lancet*] **Traditional Chinese medicine** Jin-Ling Tang、Baoyan Liu、Kan-Wen Ma 等于 2008.10.18 发表在 The Lancet 的中医药研究论文，围绕“Traditional Chinese medicine”展开系统研究与分析。 [Chinese University of Hong Kong，China Academy of Chinese Medical Sciences，Wellcome Trust Centre for the History of Medicine，University College London] [[DOI](https://doi.org/10.1016/s0140-6736(08)61354-9)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18930523/)]
 - [*Endocrine Metabolic & Immune Disorders - Drug Targets*] **Traditional Chinese Medicine in Treatment of Metabolic Syndrome** Jun Yin、Hanjie Zhang、Jianping Ye 等于 2008.06.01 发表在 Endocrine Metabolic & Immune Disorders - Drug Targets 的中医药研究论文（开放获取），围绕“Traditional Chinese Medicine in Treatment of Metabolic Sy… [Pennington Biomedical Research Center，Louisiana State University System] [[DOI](https://doi.org/10.2174/187153008784534330)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18537696/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2467395/)] [[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC2467395/pdf/nihms50544.pdf)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医常用句英译（6）** 中医常用句英译系列第 6 篇，刊于 2008 年第 6 期第 654 至 657 页。可按同一期刊的连续六篇追踪整句译法。 [[DOI](https://doi.org/10.3736/jcim20080622)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18559249/)] [[Europe PMC](https://europepmc.org/article/MED/18559249)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医常用句英译（5）** 中医常用句英译系列第 5 篇，刊于 2008 年第 5 期第 545 至 549 页。可按同一期刊的连续六篇追踪整句译法。 [[DOI](https://doi.org/10.3736/jcim20080522)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18471424/)] [[Europe PMC](https://europepmc.org/article/MED/18471424)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医常用句英译（4）** 中医常用句英译系列第 4 篇，刊于 2008 年第 4 期第 433 至 436 页。可按同一期刊的连续六篇追踪整句译法。 [[DOI](https://doi.org/10.3736/jcim20080421)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18405616/)] [[Europe PMC](https://europepmc.org/article/MED/18405616)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医常用句英译（3）** 中医常用句英译系列第 3 篇，刊于 2008 年第 3 期第 320 至 323 页。可按同一期刊的连续六篇追踪整句译法。 [[DOI](https://doi.org/10.3736/jcim20080320)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18334157/)] [[Europe PMC](https://europepmc.org/article/MED/18334157)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医常用句英译（2）** 中医常用句英译系列第 2 篇，刊于 2008 年第 2 期第 213 至 216 页。可按同一期刊的连续六篇追踪整句译法。 [[DOI](https://doi.org/10.3736/jcim20080222)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18241662/)] [[Europe PMC](https://europepmc.org/article/MED/18241662)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医常用句英译（1）** 中医常用句英译系列第 1 篇，刊于 2008 年第 1 期第 107 至 110 页。可按同一期刊的连续六篇追踪整句译法。 [[DOI](https://doi.org/10.3736/jcim20080120)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18184556/)] [[Europe PMC](https://europepmc.org/article/MED/18184556)]
 - [*IEEE ITME*] **Traditional Chinese medical diagnosis based on fuzzy and certainty reasoning** 多层模糊筛选+多智能体协作诊断（MADHS）原型。 [Memorial University of Newfoundland] [[DOI](https://doi.org/10.1109/itme.2008.4743874)]
 - [*BMC Complementary and Alternative Medicine*] **TCMGeneDIT: a database for associated traditional Chinese medicine, gene and disease information using text mining** TCMGeneDIT 通过文献挖掘建立中药、基因和疾病的关联。文章展示了文本证据和数据库知识如何汇到同一个入口。 [[DOI](https://doi.org/10.1186/1472-6882-8-58)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18854039/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584015/)]
 - [*WWW* (demo/industrial)*] **Information retrieval and knowledge discovery on the semantic web of traditional Chinese m** 大规模中医语义网与草药—药物相互作用图谱挖掘。 [浙江大学] [[DOI](https://doi.org/10.1145/1367497.1367668)]
@@ -1204,6 +1215,9 @@ NER、关系抽取、BERT 类编码器
 - [*IEEE BMEI*] **Building Clinical Data Warehouse for Traditional Chinese Medicine Knowledge Discovery** 结构化病历驱动的中医临床数据仓库与 OLAP/挖掘平台。 [北京交通大学，中国医学科学院，Guang’anmen Hospital，北京中医药大学] [[DOI](https://doi.org/10.1109/bmei.2008.83)]
 - [*BMC Bioinformatics*] **面向中医药的语义电子科研** Chen 通讯等报告基于本体、语义视图和网格服务的中医药电子科研系统，工具包括 DartMapping、DartSearch、DartQuery 和 DartFlow。作者自报本体有两万余类、十万实例，系统接入 50 余个数据库和 800 个服务。这是系统描述，没有独立定量评测。许可为 CC BY 2.0。 [浙江大学计算机学院，中国中医科学院] [[DOI](https://doi.org/10.1186/1471-2105-8-S3-S6)] [[论文](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-8-S3-S6)]
 - [*BMC Health Services Research*] **Use frequency of traditional Chinese medicine in Taiwan** Fang-Pey Chen、Tzeng‐Ji Chen、Yen‐Ying Kung、Yu‐Chun Chen、Li‐Fang Chou、Fan-Jou Chen等 等于 2007.02。 [Taipei Veterans General Hospital，National Yang Ming University，National Chengchi University，China Medical University] [[DOI](https://doi.org/10.1186/1472-6963-7-26)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17319950/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1810531/)] [[PDF](https://bmchealthservres.biomedcentral.com/counter/pdf/10.1186/1472-6963-7-26)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **回看自己的中医英译** 作者回顾自己以往的中医英译，讨论其中值得反思的地方。可用来寻找同一译者在不同时期调整译法的线索。 [[DOI](https://doi.org/10.3736/jcim20070528)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17854571/)] [[Europe PMC](https://europepmc.org/article/MED/17854571)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医词语何时采用音译** 两位作者讨论中医词语的音译。比较译例时，可分别记录拼音、释义和使用场合。 [[DOI](https://doi.org/10.3736/jcim20070623)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17997953/)] [[Europe PMC](https://europepmc.org/article/MED/17997953)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医英译中的句子结构** 研究中医句子译成英语时怎样组织成分。可与后续六篇常用句研究一起阅读，比较句法和术语两个层面。 [[DOI](https://doi.org/10.3736/jcim20070326)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17498502/)] [[Europe PMC](https://europepmc.org/article/MED/17498502)]
 - [*WFCMS*] **世界中联《中医基本名词术语中英对照国际标准》** 世界中联介绍，第一版在 2007 年发布，第二版于 2013 年通过审议。修订说明列出 13 类 5,447 条，包含中文名、拼音、英文对应词及中英文定义。 [[第二版审议说明](https://www.wfcms.org/show/21/1419.html)]
 - [*World Health Organization*] **WHO 西太区传统医学术语** WHO 西太区于 2007 年出版的传统医学术语资料。电子版 ISBN 9789290612487，正文 356 页。做跨版本比较时，应先核对地区、语种和收词范围。 [[网站](https://iris.who.int/handle/10665/206952)] [[PDF](https://iris.who.int/server/api/core/bitstreams/24400634-2d52-4dde-bbb1-d28ee2c6fd42/content)]
 - [*Comput Med Imaging Graph*] **高光谱舌图与支持向量机分类** 关注光照和拍摄姿态对普通彩色照片的影响。研究引入高光谱成像与支持向量机，在两组受试者中进行比较。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17920813/)] [[DOI](https://doi.org/10.1016/j.compmedimag.2007.07.008)]

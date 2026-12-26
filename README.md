@@ -2,11 +2,11 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**3,218 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**3,232 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 1036](wiki/Papers.md) · [综述 230](wiki/Surveys.md) · [附代码 70](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **查论文** | [论文与工具 1050](wiki/Papers.md) · [综述 230](wiki/Surveys.md) · [附代码 70](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **找数据** | [完整目录 470](wiki/Datasets.md) · [版本与访问 470](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 149](wiki/Models.md) · [中医权重入口 55](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
@@ -304,7 +304,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1036 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1050 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（28）：问诊流程、多智能体
 - **多模态 / 四诊**（113）：舌、面、脉
@@ -314,7 +314,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **评测论文**（118）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（12）：编目、门户、可运行工具
 - **其他方法**（160）：对齐、提示、专科任务
-- **更早的工作**（415）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（429）：专家系统、舌脉、本体、早期编码器
 
 
 </details>

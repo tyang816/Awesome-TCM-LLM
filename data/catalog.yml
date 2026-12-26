@@ -58281,6 +58281,9 @@ items:
   year_basis: PubMed 卷期年。在线日期及跨库日期另核。
   related_ids:
   - person-li-zhaoguo-shnu
+  language: chi
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: person-li-zhaoguo-shnu
   type: person
   name: 李照国
@@ -58295,7 +58298,7 @@ items:
   tags:
   - mentor
   - university
-  summary_zh: 长期研究中医典籍英译和术语标准化，出版《黄帝内经》等译著。2014 年高校讲座介绍其为翻译学博士生导师。2020 年上师大报道回顾了其教学与翻译工作，近期招生待查。
+  summary_zh: 研究中医典籍英译和术语标准化，曾在上海外国语大学从事翻译学博士后研究，后任教于上海师范大学。这里可查常用句英译和两套国际术语资料的分篇对照。2014 年校方讲座介绍其为博士生导师，当前招生待核。
   verified_at: '2026-12-27'
   license_note: Public professional profile and research activities. Confirm current affiliation and openings with the institution.
   status: published
@@ -58367,6 +58370,20 @@ items:
   - paper-pmid-25609373
   - paper-pmid-25797644
   - paper-pmid-26006033
+  - paper-pmid-18184556
+  - paper-pmid-18241662
+  - paper-pmid-18334157
+  - paper-pmid-18405616
+  - paper-pmid-18471424
+  - paper-pmid-18559249
+  - paper-pmid-17498502
+  - paper-pmid-17854571
+  - paper-pmid-17997953
+  - paper-pmid-20939992
+  - paper-pmid-21078276
+  - paper-pmid-21144465
+  - paper-pmid-22237283
+  - paper-pmid-22587983
 - id: person-amin-amirdabbaghian-um
   type: person
   name: Amin Amirdabbaghian
@@ -58585,7 +58602,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的总论用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的总论术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58611,6 +58628,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: chi
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-18664362
   type: resource
   name: 中医术语对照 · 阴阳
@@ -58623,7 +58643,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的阴阳用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的阴阳术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58649,6 +58669,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: chi
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-18782549
   type: resource
   name: 中医术语对照 · 五行
@@ -58661,7 +58684,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的五行用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的五行术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58687,6 +58710,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: chi
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-18847551
   type: resource
   name: 中医术语对照 · 精神气血津液
@@ -58699,7 +58725,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的精神气血津液用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的精神气血津液术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58725,6 +58751,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: chi
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-18990351
   type: resource
   name: 中医术语对照 · 脏腑
@@ -58738,7 +58767,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的脏腑用语。PubMed 的 DOI 年份与卷期不符，按题名和页码采用 Crossref 的 2008 年登记。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的脏腑术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58765,6 +58794,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: chi
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19063852
   type: resource
   name: 中医术语对照 · 经络
@@ -58777,7 +58809,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的经络用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的经络术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58803,6 +58835,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: chi
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19134463
   type: resource
   name: 中医术语对照 · 形体
@@ -58815,7 +58850,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的形体用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的形体术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58842,6 +58877,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19216866
   type: resource
   name: 中医术语对照 · 五官
@@ -58854,7 +58892,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的五官用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的五官术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58881,6 +58919,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19284962
   type: resource
   name: 中医术语对照 · 病因（1）
@@ -58893,7 +58934,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的病因用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的病因术语。本主题共收录 2 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58919,6 +58960,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19361371
   type: resource
   name: 中医术语对照 · 病因（2）
@@ -58931,7 +58975,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的病因用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的病因术语。本主题共收录 2 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58957,6 +59001,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19435566
   type: resource
   name: 中医术语对照 · 病机（1）
@@ -58969,7 +59016,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的病机用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的病机术语。本主题共收录 4 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -58996,6 +59043,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19583944
   type: resource
   name: 中医术语对照 · 病机（2）
@@ -59008,7 +59058,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的病机用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的病机术语。本主题共收录 4 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59035,6 +59085,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19615326
   type: resource
   name: 中医术语对照 · 病机（3）
@@ -59047,7 +59100,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的病机用语。同题第 3 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的病机术语。本主题共收录 4 篇，这是第 3 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59073,6 +59126,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19671421
   type: resource
   name: 中医术语对照 · 病机（4）
@@ -59085,7 +59141,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的病机用语。同题第 4 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的病机术语。本主题共收录 4 篇，这是第 4 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59111,6 +59167,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19747447
   type: resource
   name: 中医术语对照 · 诊断（1）
@@ -59123,7 +59182,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的诊断用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的诊断术语。本主题共收录 7 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59149,6 +59208,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19828113
   type: resource
   name: 中医术语对照 · 诊断（2）
@@ -59161,7 +59223,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的诊断用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的诊断术语。本主题共收录 7 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59187,6 +59249,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-19912744
   type: resource
   name: 中医术语对照 · 诊断（3）
@@ -59198,7 +59263,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的诊断用语。PubMed 登记的 DOI 在 Crossref 未检出，请先用 PMID 定位。同题第 3 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的诊断术语。本主题共收录 7 篇，这是第 3 篇。本篇的 DOI 尚未核实，请用 PMID 19912744 查找。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59225,6 +59290,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20015445
   type: resource
   name: 中医术语对照 · 诊断（4）
@@ -59237,7 +59305,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的诊断用语。同题第 4 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的诊断术语。本主题共收录 7 篇，这是第 4 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59263,6 +59331,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20082767
   type: resource
   name: 中医术语对照 · 诊断（5）
@@ -59275,7 +59346,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的诊断用语。同题第 5 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的诊断术语。本主题共收录 7 篇，这是第 5 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59301,6 +59372,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20141744
   type: resource
   name: 中医术语对照 · 诊断（6）
@@ -59313,7 +59387,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的诊断用语。同题第 6 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的诊断术语。本主题共收录 7 篇，这是第 6 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59339,6 +59413,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20226154
   type: resource
   name: 中医术语对照 · 诊断（7）
@@ -59351,7 +59428,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的诊断用语。同题第 7 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的诊断术语。本主题共收录 7 篇，这是第 7 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59377,6 +59454,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20388483
   type: resource
   name: 中医术语对照 · 八纲辨证（1）
@@ -59389,7 +59469,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的八纲辨证用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的八纲辨证术语。本主题共收录 3 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59415,6 +59495,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20456851
   type: resource
   name: 中医术语对照 · 八纲辨证（2）
@@ -59427,7 +59510,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的八纲辨证用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的八纲辨证术语。本主题共收录 3 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59453,6 +59536,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20550884
   type: resource
   name: 中医术语对照 · 八纲辨证（3）
@@ -59465,7 +59551,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的八纲辨证用语。同题第 3 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的八纲辨证术语。本主题共收录 3 篇，这是第 3 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59491,6 +59577,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20619147
   type: resource
   name: 中医术语对照 · 病因辨证
@@ -59503,7 +59592,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的病因辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的病因辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59529,6 +59618,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20727337
   type: resource
   name: 中医术语对照 · 气血辨证
@@ -59541,7 +59633,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的气血辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的气血辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59567,6 +59659,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-20836982
   type: resource
   name: 中医术语对照 · 津液辨证
@@ -59579,7 +59674,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的津液辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的津液辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59605,6 +59700,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-21288460
   type: resource
   name: 中医术语对照 · 心病辨证
@@ -59617,7 +59715,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的心病辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的心病辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59643,6 +59741,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-21419088
   type: resource
   name: 中医术语对照 · 肺病辨证
@@ -59651,11 +59752,12 @@ items:
   links:
     DOI: https://doi.org/10.3736/jcim20110316
     PubMed: https://pubmed.ncbi.nlm.nih.gov/21419088/
+    Crossref: https://api.crossref.org/works/10.3736/jcim20110316
   tags:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的肺病辨证用语。依据 Crossref 的题名、卷期和页码补入 DOI。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的肺病辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59682,6 +59784,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-21486560
   type: resource
   name: 中医术语对照 · 脾病辨证
@@ -59694,7 +59799,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的脾病辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的脾病辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59720,6 +59825,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-21565147
   type: resource
   name: 中医术语对照 · 胃肠辨证
@@ -59732,7 +59840,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的胃肠辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的胃肠辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59758,6 +59866,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-21669175
   type: resource
   name: 中医术语对照 · 肝胆辨证
@@ -59766,11 +59877,12 @@ items:
   links:
     DOI: https://doi.org/10.3736/jcim20110617
     PubMed: https://pubmed.ncbi.nlm.nih.gov/21669175/
+    Crossref: https://api.crossref.org/works/10.3736/jcim20110617
   tags:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的肝胆辨证用语。PubMed 末页为 692，Crossref 为 693，纸本待查。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的肝胆辨证术语。末页在两个数据库中分别记为 692 和 693，需对照期刊原件。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59797,6 +59909,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-21749834
   type: resource
   name: 中医术语对照 · 肾与膀胱辨证
@@ -59809,7 +59924,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的肾与膀胱辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的肾与膀胱辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59835,6 +59950,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-21849155
   type: resource
   name: 中医术语对照 · 脏腑兼病辨证
@@ -59843,11 +59961,12 @@ items:
   links:
     DOI: https://doi.org/10.3736/jcim20110816
     PubMed: https://pubmed.ncbi.nlm.nih.gov/21849155/
+    Crossref: https://api.crossref.org/works/10.3736/jcim20110816
   tags:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的脏腑兼病辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的脏腑兼病辨证术语。公开索引中的摘要与题名不符，这里只按题录介绍。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59873,6 +59992,10 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
+  verification_note: Europe PMC displays an abstract about a different topic. It was excluded from the summary. Title and pages match Crossref.
 - id: paper-pmid-21906530
   type: resource
   name: 中医术语对照 · 其他证型（1）
@@ -59885,7 +60008,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的其他证型用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的其他证型术语。本主题共收录 2 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59911,6 +60034,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22015199
   type: resource
   name: 中医术语对照 · 其他证型（2）
@@ -59923,7 +60049,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的其他证型用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的其他证型术语。本主题共收录 2 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59950,6 +60076,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22088595
   type: resource
   name: 中医术语对照 · 六经辨证
@@ -59962,7 +60091,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的六经辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的六经辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -59989,6 +60118,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22152780
   type: resource
   name: 中医术语对照 · 卫气营血辨证（1）
@@ -60001,7 +60133,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的卫气营血辨证用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的卫气营血辨证术语。本主题共收录 2 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60027,6 +60159,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22313891
   type: resource
   name: 中医术语对照 · 卫气营血辨证（2）
@@ -60039,7 +60174,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的卫气营血辨证用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的卫气营血辨证术语。本主题共收录 2 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60065,6 +60200,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22409927
   type: resource
   name: 中医术语对照 · 三焦辨证
@@ -60077,7 +60215,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的三焦辨证用语。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的三焦辨证术语。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60103,6 +60241,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22500722
   type: resource
   name: 中医术语对照 · 内科（1）
@@ -60115,7 +60256,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60141,6 +60282,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22704423
   type: resource
   name: 中医术语对照 · 内科（2）
@@ -60153,7 +60297,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60179,6 +60323,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22805091
   type: resource
   name: 中医术语对照 · 内科（3）
@@ -60191,7 +60338,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 3 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 3 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60217,6 +60364,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22883413
   type: resource
   name: 中医术语对照 · 内科（4）
@@ -60229,7 +60379,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 4 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 4 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60255,6 +60405,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-22979939
   type: resource
   name: 中医术语对照 · 内科（5）
@@ -60267,7 +60420,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 5 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 5 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60294,6 +60447,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-23073203
   type: resource
   name: 中医术语对照 · 内科（6）
@@ -60306,7 +60462,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 6 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 6 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60332,6 +60488,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-23158951
   type: resource
   name: 中医术语对照 · 内科（7）
@@ -60344,7 +60503,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 7 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 7 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60371,6 +60530,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-23257147
   type: resource
   name: 中医术语对照 · 内科（8）
@@ -60383,7 +60545,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的内科用语。同题第 8 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的内科术语。本主题共收录 8 篇，这是第 8 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60410,6 +60572,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-23464649
   type: resource
   name: 中医术语对照 · 外科（1）
@@ -60422,7 +60587,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的外科用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的外科术语。本主题共收录 4 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60449,6 +60614,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-23506696
   type: resource
   name: 中医术语对照 · 外科（2）
@@ -60461,7 +60629,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的外科用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的外科术语。本主题共收录 4 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60487,6 +60655,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-23867248
   type: resource
   name: 中医术语对照 · 外科（3）
@@ -60499,7 +60670,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的外科用语。同题第 3 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的外科术语。本主题共收录 4 篇，这是第 3 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60525,6 +60696,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-24063784
   type: resource
   name: 中医术语对照 · 外科（4）
@@ -60537,7 +60711,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的外科用语。同题第 4 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的外科术语。本主题共收录 4 篇，这是第 4 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60563,6 +60737,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-24666679
   type: resource
   name: 中医术语对照 · 妇产科（1）
@@ -60575,7 +60752,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的妇产科用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的妇产科术语。本主题共收录 3 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60601,6 +60778,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-25074891
   type: resource
   name: 中医术语对照 · 妇产科（2）
@@ -60613,7 +60793,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的妇产科用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的妇产科术语。本主题共收录 3 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60639,6 +60819,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-25292346
   type: resource
   name: 中医术语对照 · 妇产科（3）
@@ -60651,7 +60834,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的妇产科用语。同题第 3 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的妇产科术语。本主题共收录 3 篇，这是第 3 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60677,6 +60860,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-25609373
   type: resource
   name: 中医术语对照 · 儿科（1）
@@ -60689,7 +60875,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的儿科用语。同题第 1 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的儿科术语。本主题共收录 3 篇，这是第 1 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60715,6 +60901,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-25797644
   type: resource
   name: 中医术语对照 · 儿科（2）
@@ -60727,7 +60916,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的儿科用语。同题第 2 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的儿科术语。本主题共收录 3 篇，这是第 2 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60753,6 +60942,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-26006033
   type: resource
   name: 中医术语对照 · 儿科（3）
@@ -60765,7 +60957,7 @@ items:
   - glossary
   - translation
   - history
-  summary_zh: 对照 WHO 西太区与世界中联两套术语资料中的儿科用语。同题第 3 篇。
+  summary_zh: 对照 WHO 西太区与世界中联两套资料里的儿科术语。本主题共收录 3 篇，这是第 3 篇。
   verified_at: '2026-12-27'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
@@ -60792,6 +60984,9 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+  language: eng
+  access: public-record
+  access_checked_at: '2026-12-27'
 - id: person-kiom-10069
   name: 장호
   year: 2026
@@ -69252,3 +69447,486 @@ items:
     application_number: KR1020070096690A
     date: '2009-03-25'
     source: https://patents.google.com/patent/KR20090030957A/ko
+- id: paper-pmid-18184556
+  status: published
+  summary_zh: 中医常用句英译系列第 1 篇，刊于 2008 年第 1 期第 107 至 110 页。可按同一期刊的连续六篇追踪整句译法。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20080120
+  type: resource
+  name: 中医常用句英译（1）
+  paper_title: 'Discussion on English translation of commonly used sentences in traditional Chinese medicine: part one'
+  title_zh: 中医常用句英译（1）
+  first_author: Zhao-Guo Li
+  authors:
+  - Zhao-Guo Li
+  pmid: '18184556'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20080120
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18184556/
+    Europe PMC: https://europepmc.org/article/MED/18184556
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '6'
+  issue: '1'
+  pages: 107-110
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  translation_part: 1
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-18241662
+  status: published
+  summary_zh: 中医常用句英译系列第 2 篇，刊于 2008 年第 2 期第 213 至 216 页。可按同一期刊的连续六篇追踪整句译法。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20080222
+  type: resource
+  name: 中医常用句英译（2）
+  paper_title: 'Discussion on English translation of commonly used sentences in traditional Chinese medicine: part two'
+  title_zh: 中医常用句英译（2）
+  first_author: Zhao-Guo Li
+  authors:
+  - Zhao-Guo Li
+  pmid: '18241662'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20080222
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18241662/
+    Europe PMC: https://europepmc.org/article/MED/18241662
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '6'
+  issue: '2'
+  pages: 213-216
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  translation_part: 2
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-18334157
+  status: published
+  summary_zh: 中医常用句英译系列第 3 篇，刊于 2008 年第 3 期第 320 至 323 页。可按同一期刊的连续六篇追踪整句译法。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20080320
+  type: resource
+  name: 中医常用句英译（3）
+  paper_title: 'Discussion on English translation of commonly used sentences in traditional Chinese medicine: part three'
+  title_zh: 中医常用句英译（3）
+  first_author: Zhao-Guo Li
+  authors:
+  - Zhao-Guo Li
+  pmid: '18334157'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20080320
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18334157/
+    Europe PMC: https://europepmc.org/article/MED/18334157
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '6'
+  issue: '3'
+  pages: 320-323
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  translation_part: 3
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-18405616
+  status: published
+  summary_zh: 中医常用句英译系列第 4 篇，刊于 2008 年第 4 期第 433 至 436 页。可按同一期刊的连续六篇追踪整句译法。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20080421
+  type: resource
+  name: 中医常用句英译（4）
+  paper_title: 'Discussion on English translation of commonly used sentences in traditional Chinese medicine: part four'
+  title_zh: 中医常用句英译（4）
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  pmid: '18405616'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20080421
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18405616/
+    Europe PMC: https://europepmc.org/article/MED/18405616
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '6'
+  issue: '4'
+  pages: 433-436
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  translation_part: 4
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-18471424
+  status: published
+  summary_zh: 中医常用句英译系列第 5 篇，刊于 2008 年第 5 期第 545 至 549 页。可按同一期刊的连续六篇追踪整句译法。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20080522
+  type: resource
+  name: 中医常用句英译（5）
+  paper_title: 'Discussion on English translation of commonly used sentences in traditional Chinese medicine: part five'
+  title_zh: 中医常用句英译（5）
+  first_author: Zhao-Guo Li
+  authors:
+  - Zhao-Guo Li
+  pmid: '18471424'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20080522
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18471424/
+    Europe PMC: https://europepmc.org/article/MED/18471424
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '6'
+  issue: '5'
+  pages: 545-549
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  translation_part: 5
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-18559249
+  status: published
+  summary_zh: 中医常用句英译系列第 6 篇，刊于 2008 年第 6 期第 654 至 657 页。可按同一期刊的连续六篇追踪整句译法。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20080622
+  type: resource
+  name: 中医常用句英译（6）
+  paper_title: 'Discussion on English translation of commonly used sentences in traditional Chinese medicine: part six'
+  title_zh: 中医常用句英译（6）
+  first_author: Zhao-Guo Li
+  authors:
+  - Zhao-Guo Li
+  pmid: '18559249'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20080622
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18559249/
+    Europe PMC: https://europepmc.org/article/MED/18559249
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '6'
+  issue: '6'
+  pages: 654-657
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  translation_part: 6
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-17498502
+  status: published
+  summary_zh: 研究中医句子译成英语时怎样组织成分。可与后续六篇常用句研究一起阅读，比较句法和术语两个层面。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20070326
+  type: resource
+  name: 中医英译中的句子结构
+  paper_title: Sentence structure in English translation of traditional Chinese medicine
+  title_zh: 中医英译中的句子结构
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  pmid: '17498502'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20070326
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17498502/
+    Europe PMC: https://europepmc.org/article/MED/17498502
+  year: 2007
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '5'
+  issue: '3'
+  pages: 355-358
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-17854571
+  status: published
+  summary_zh: 作者回顾自己以往的中医英译，讨论其中值得反思的地方。可用来寻找同一译者在不同时期调整译法的线索。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20070528
+  type: resource
+  name: 回看自己的中医英译
+  paper_title: Self-criticism on the English translation of traditional Chinese medicine
+  title_zh: 回看自己的中医英译
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  pmid: '17854571'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20070528
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17854571/
+    Europe PMC: https://europepmc.org/article/MED/17854571
+  year: 2007
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '5'
+  issue: '5'
+  pages: 598-603
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: eng
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-17997953
+  status: published
+  summary_zh: 两位作者讨论中医词语的音译。比较译例时，可分别记录拼音、释义和使用场合。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20070623
+  type: resource
+  name: 中医词语何时采用音译
+  paper_title: Transliteration in English translation of traditional Chinese medicine
+  title_zh: 中医词语何时采用音译
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  - Xiang-min Li
+  pmid: '17997953'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20070623
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17997953/
+    Europe PMC: https://europepmc.org/article/MED/17997953
+  year: 2007
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '5'
+  issue: '6'
+  pages: 712-714
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-20939992
+  status: published
+  summary_zh: 文章讨论 WHO 疾病分类与 ISO/TC 249 工作涉及的中医术语问题。引用时要注明这是 2010 年对标准化进程的讨论。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20101013
+  type: resource
+  name: 从 WHO 疾病分类到 ISO 中医药标准
+  paper_title: 'Issues on international standardization of traditional Chinese medical terminologies: from WHO/ICD-11 to ISO/TC249'
+  title_zh: 从 WHO 疾病分类到 ISO 中医药标准
+  first_author: Zhao-Guo Li
+  authors:
+  - Zhao-Guo Li
+  pmid: '20939992'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20101013
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/20939992/
+    Europe PMC: https://europepmc.org/article/MED/20939992
+  year: 2010
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '8'
+  issue: '10'
+  pages: 989-996
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-21078276
+  status: published
+  summary_zh: 对照 1995 年、1997 年两份国家标准涉及的中医临床诊疗术语，讨论怎样翻译。可与后来的国际术语资料分开核查。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20101115
+  type: resource
+  name: 1995 年和 1997 年中医临床术语国标的英译
+  paper_title: A discussion of English translation of 1995 and 1997 Chinese National Standards of Traditional Chinese Medical Terminologies for Clinical Diagnosis and Treatment
+  title_zh: 1995 年和 1997 年中医临床术语国标的英译
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  pmid: '21078276'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20101115
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21078276/
+    Europe PMC: https://europepmc.org/article/MED/21078276
+  year: 2010
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '8'
+  issue: '11'
+  pages: 1090-1096
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-21144465
+  status: published
+  summary_zh: 讨论中医各专科的英文名称。做多语种机构目录时，可用它核查专科名称与疾病名称在译法上的区别。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20101214
+  type: resource
+  name: 中医专科名称的英译
+  paper_title: Studies on English translation of the titles of traditional Chinese medicine specialties
+  title_zh: 中医专科名称的英译
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  pmid: '21144465'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20101214
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21144465/
+    Europe PMC: https://europepmc.org/article/MED/21144465
+  year: 2010
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '8'
+  issue: '12'
+  pages: 1199-1206
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-22237283
+  status: published
+  summary_zh: 作者针对 WHO 传统医学国际分类项目中的术语提出建议。做版本研究时可比较建议发表时间和正式文件日期。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20120117
+  type: resource
+  name: 关于 WHO 传统医学国际分类术语的建议
+  paper_title: Some suggestions on WHO/ICTM terminologies
+  title_zh: 关于 WHO 传统医学国际分类术语的建议
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  pmid: '22237283'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20120117
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22237283/
+    Europe PMC: https://europepmc.org/article/MED/22237283
+  year: 2012
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '10'
+  issue: '1'
+  pages: 114-116
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: paper-pmid-22587983
+  status: published
+  summary_zh: 文章讨论临床场景中的术语英译。可用作设计翻译评测的线索，区分单个词条和完整临床语境。
+  verified_at: '2026-12-27'
+  doi: 10.3736/jcim20120516
+  type: resource
+  name: 临床中医术语的英译问题
+  paper_title: Issues on translation of terms in traditional Chinese medicine clinical practice
+  title_zh: 临床中医术语的英译问题
+  first_author: Zhao-guo Li
+  authors:
+  - Zhao-guo Li
+  pmid: '22587983'
+  tags:
+  - translation
+  - history
+  - glossary
+  links:
+    DOI: https://doi.org/10.3736/jcim20120516
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22587983/
+    Europe PMC: https://europepmc.org/article/MED/22587983
+  year: 2012
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '10'
+  issue: '5'
+  pages: 591-596
+  journal_title: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  language: chi
+  related_ids:
+  - person-li-zhaoguo-shnu

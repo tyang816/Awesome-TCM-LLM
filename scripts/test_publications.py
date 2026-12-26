@@ -588,6 +588,27 @@ class QuickFindTests(unittest.TestCase):
 
 
 class TerminologyNavigationTests(unittest.TestCase):
+    def test_terminology_ris_preserves_authors_and_uncertainty(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        catalog = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))
+        index = {x["id"]: x for x in catalog["items"]}
+        papers = build_readme.terminology_papers(index)
+        text = build_readme.terminology_ris(papers)
+        self.assertEqual(text, (root / "data/citations/tcm-translation.ris").read_text(encoding="utf-8"))
+        self.assertEqual(text.count("TY  - JOUR"), len(papers))
+        self.assertEqual(text.count("ER  -"), len(papers))
+        self.assertEqual(len({x["pmid"] for x in papers}), len(papers))
+        self.assertGreaterEqual(len(papers), 73)
+        self.assertIn("AU  - Liu, Xi-ru", text)
+        self.assertNotIn("DO  - 10.3736/jcim20091113", text)
+        self.assertIn("AN  - 19912744", text)
+        self.assertIn("DO  - 10.3736/jcim20081119", text)
+        with self.assertRaises(ValueError):
+            build_readme.terminology_ris([papers[0], papers[0]])
+
+
     def test_translation_datasets_are_distinct(self):
         entries = [{"id": "ds-who-terminology-80-variants", "links": {"DOI": "https://example.org/choice"}},
                    {"id": "ds-tcm-terminology-variation-six-models",

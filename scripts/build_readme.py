@@ -2561,6 +2561,42 @@ def is_terminology_article(entry: dict) -> bool:
     return isinstance(series, dict) and series.get("id") == TERMINOLOGY_SERIES
 
 
+def terminology_papers(index: dict[str, dict]) -> list[dict]:
+    """Use the curated byline links, never a surname search."""
+    author = index.get("person-li-zhaoguo-shnu", {})
+    return sorted(
+        (index[key] for key in author.get("related_ids", [])
+         if key in index and index[key].get("pmid") and index[key].get("paper_title")
+         and "glossary" in index[key].get("tags", [])),
+        key=lambda x: (x["year"], int(x["issue"]), x["pmid"]),
+    )
+
+
+def terminology_ris(papers: list[dict]) -> str:
+    """Export dated journal records. Unconfirmed DOI strings stay in notes."""
+    lines = []
+    seen = set()
+    for x in papers:
+        if x["pmid"] in seen:
+            raise ValueError(f"Duplicate terminology PMID {x['pmid']}")
+        seen.add(x["pmid"])
+        lines.extend(["TY  - JOUR", "TI  - " + x["paper_title"]])
+        for author in x["authors"]:
+            given, family = author.rsplit(" ", 1)
+            lines.append(f"AU  - {family}, {given}")
+        first, _, last = x["pages"].partition("-")
+        for tag, value in [
+            ("JO", x.get("journal_title") or x["venue"]), ("PY", x["year"]),
+            ("VL", x["volume"]), ("IS", x["issue"]), ("SP", first), ("EP", last),
+            ("LA", x.get("language")), ("DO", x.get("doi")), ("AN", x["pmid"]),
+            ("DB", "PubMed"), ("UR", x["links"]["PubMed"]), ("N1", x.get("verification_note")),
+        ]:
+            if value:
+                lines.append(f"{tag}  - {value}")
+        lines.extend(["ER  - ", ""])
+    return "\n".join(lines).replace("ER  - \n", "ER  -\n")
+
+
 def build_terminology(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
     """Group linked experiments by question and the historical series by subject."""
     index = catalog_index(buckets)
@@ -2622,14 +2658,23 @@ def build_terminology(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
                     f"{len(papers)} articles by subject and part. Open each PMID for the full title and byline."),
                   "", t("[版本核查与页码差异]", "[Version and pagination notes]") +
                   "(../data/research/2026-12-27-terminology-and-supplements.md)", ""])
+    bibliography = terminology_papers(index)
+    if bibliography:
+        lines.extend([
+            t(f"[下载 {len(bibliography)} 篇题录 · RIS]", f"[Download {len(bibliography)} records · RIS]") +
+            "(../data/citations/tcm-translation.ris)" +
+            t(" · [作者与相关研究](https://tcmlm.cn/items/person-li-zhaoguo-shnu/)（需登录）",
+              " · [Author and related work](https://tcmlm.cn/items/person-li-zhaoguo-shnu/) (sign-in)"),
+            "", t("按卷期和页码定位各篇。语言列指原文语言。没有核实的 DOI 不写入引用字段。",
+                  "Use volume, issue and pages to locate each part. Language identifies the article text. Unconfirmed DOIs are omitted from the DOI field."), ""])
     last = None
     for paper in papers:
         meta = paper["series"]
         group = meta["category_en" if english else "category"]
         if group != last:
-            lines += [f"### {group}", "", t("| 主题 | 年份 | 卷（期） | PMID | 原文登记 |",
-                                              "| Subject | Year | Volume (issue) | PMID | Record |"),
-                      "| --- | --- | --- | --- | --- |"]
+            lines += [f"### {group}", "", t("| 主题 | 年份 | 卷（期）· 页码 | 语言 | PMID | 原文登记 |",
+                                              "| Subject | Year | Volume (issue) · Pages | Language | PMID | Record |"),
+                      "| --- | --- | --- | --- | --- | --- |"]
             last = group
         subject = meta["subject_en" if english else "subject"]
         if meta.get("part"):
@@ -2638,7 +2683,25 @@ def build_terminology(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
         if paper.get("verification_note"):
             doi += t(" · 有核查说明", " · See notes")
         pmid = link(paper["id"], paper["pmid"], "PubMed")
-        lines.append(f"| {subject} | {paper['year']} | {paper['volume']} ({paper['issue']}) | {pmid} | {doi} |")
+        pages = paper.get("pages", "").replace("-", "–")
+        language = {"chi": t("中文", "Chinese"), "eng": t("英文", "English")}.get(paper.get("language"), "—")
+        lines.append(f"| {subject} | {paper['year']} | {paper['volume']} ({paper['issue']}) · {pages} | {language} | {pmid} | {doi} |")
+    extra = [x for x in bibliography if not is_terminology_article(x)]
+    if extra:
+        lines.extend(["", t("## 从术语到整句", "## From terms to complete sentences"), "",
+                      t("同一作者的其他论文。常用句六篇按刊期排列，和上面的两套术语对照分开。",
+                        "Related papers by the same author. The six papers on sentences are listed by issue, separately from the comparison series."), "",
+                      t("| 论文 | 年份 | 卷（期）· 页码 | 出处 |",
+                        "| Article | Year | Volume (issue) · Pages | Sources |"), "| --- | --- | --- | --- |"])
+        for x in extra:
+            name = x["paper_title"] if english else x.get("title_zh", x["name"])
+            pmid = link(x["id"], x["pmid"], "PubMed")
+            doi = link(x["id"], "DOI", "DOI")
+            detail = f"{x['volume']} ({x['issue']}) · {x['pages'].replace('-', '–')}"
+            lines.append(f"| {name} | {x['year']} | {detail} | {pmid} · {doi} |")
+        lines.extend(["", t("### 引用前核对", "### Before citing"), "",
+                      t("PMID 21849155 的题名和页码对应脏腑兼病辨证。欧洲文献库的摘要谈的是别的主题，没有用它概括研究结论。",
+                        "The title and pages of PMID 21849155 match combined visceral disorders. An unrelated abstract in Europe PMC was excluded."), ""])
     return render_catalog_page(lines, lang)
 
 
@@ -2741,6 +2804,8 @@ def main() -> None:
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    bibliography = terminology_papers({item["id"]: item for item in payload["items"]})
+    (ROOT / "data/citations/tcm-translation.ris").write_text(terminology_ris(bibliography), encoding="utf-8", newline="\n")
     zh_items = catalog.get("items") or []
     page_count = write_wiki_generated(classify_items(zh_items), zh_items, i18n_en)
     msg = (
