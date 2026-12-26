@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 615 份人物档案。已单列 270 份校方导师依据，其中博士生导师 156 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
+共 616 份人物档案。已单列 270 份校方导师依据，其中博士生导师 156 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -1346,7 +1346,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（21）
+## 其他（22）
 
 ### Western Sydney University（6）
 
@@ -1401,5 +1401,9 @@
 ### 爱丁堡大学（1）
 
 - [*爱丁堡大学*] **Francis Xiatian Zhang** CME-AQA 第一作者，在杜伦大学攻读博士期间由 Hubert P. H. Shum 指导。个人主页列出其后在爱丁堡大学的研究岗位，可从项目查数据与代码。 [爱丁堡大学] [[个人主页](https://francisxzhang.github.io/)] [[博士论文致谢](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5)] [[课题组档案](https://www.hubertshum.com/ppl_francisxiatianzhang.htm)] [[论文](https://doi.org/10.1109/TNSRE.2026.3705649)] [[代码](https://github.com/FrancisXZhang/cme-aqa)]
+
+### 苏黎世大学医学院（1）
+
+- **Claudia M. Witt** 苏黎世大学医学院教授，研究数字健康、人工智能和整合医学。她参与了针灸研究中的 AI 方法讨论、开放科学研究和期刊编辑调查，可沿论文查到不同角色对 AI 工具的看法。 [苏黎世大学医学院] [[大学主页](https://whoiswho-umzh.uzh.ch/people/claudia-witt)] [[数字社会研究](https://www.dsi.uzh.ch/en/people/directors/cwitt.html)] [[医院德文简介](https://www.usz.ch/team/claudia-witt/)] [[针灸与 AI](https://pubmed.ncbi.nlm.nih.gov/38578291/)] [[学会建议](https://pubmed.ncbi.nlm.nih.gov/41182266/)]
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

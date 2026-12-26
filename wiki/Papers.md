@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 1016 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+共 1020 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
 [Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
 
@@ -205,7 +205,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## RAG / 知识图谱（103）
+## RAG / 知识图谱（104）
 
 检索和医案、方剂图谱
 
@@ -254,11 +254,12 @@
 </details>
 
 <details>
-<summary>2025 · 37</summary>
+<summary>2025 · 38</summary>
 
 - [*Front Pharmacol*] **TCMRGAT 如何分析卒中相关方剂** 研究从古今文献整理 2,301 首卒中相关方剂，将药物、代谢物和功效连成图。在类别平衡的数据上，模型准确率为 0.843，AUC 为 0.853。阅读结果时还要查看类别不平衡时的表现。 [[DOI](https://doi.org/10.3389/fphar.2025.1570094)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41409597/)] [[Europe PMC](https://europepmc.org/article/MED/41409597)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705623/)]
 - [*CIKM 2025*] **TCM-HEDPR** TCM-HEDPR 先学习症状之间的关系，再用知识图谱和药物配伍信息推荐方剂。作者在两个公开数据集和一个临床数据集上评估推荐结果。正式论文收录于 CIKM 2025，第 4066 至 4075 页。 [[DOI](https://doi.org/10.1145/3746252.3761428)] [[预印本](https://arxiv.org/abs/2509.23560)] [[PDF](https://arxiv.org/pdf/2509.23560)]
 - [*Journal of Translational Medicine*] **DHerbKB：面向慢性肾脏病饮食管理与毒性中药控制的知识库** Wang、Yuan 通讯、Chen 通讯等构建 DHerbKB，整合慢性肾脏病饮食原则与毒性中药信息，并提供在线推荐系统。纳入 8,725 种食物营养数据和多类毒性中药条目。128 次非专业用户评估为作者自报的可用性检查。系统地址为 https://dherbkb.hywanglab.org.cn/。许可为 CC BY-NC-ND 4.0。 [北京中医药大学王琦书院、国家中医体质与治未病研究院，北京中医药大学中医学院，南京中医药大学人工智能与信息技术学院，河海大学计算机与软件学院，中国中医科学院中药研究所，北京大学第一医院肾内科，浙江中医药大学附属宁波市中医院，香港大学玛丽医院肾脏科] [[DOI](https://doi.org/10.1186/s12967-025-07178-8)] [[论文](https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-025-07178-8)] [[系统](https://dherbkb.hywanglab.org.cn/)]
+- [*Chin Med*] **针灸与类风湿关节炎研究中的网络分析和机器学习** 研究者整理已有数据库中的关联，结合网络结构和机器学习寻找值得后续验证的线索。论文附有 2 张图片、3 份文档和 5 份表格。附件按一项研究整理，不能用数量推算独立试验数。 [[DOI](https://doi.org/10.1186/s13020-025-01209-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41053877/)] [[Europe PMC](https://europepmc.org/article/MED/41053877)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12502209/)] [[附件合集](https://doi.org/10.6084/m9.figshare.c.8074113.v1)] [[附件 1](https://doi.org/10.6084/m9.figshare.30292131.v1)] [[附件 2](https://doi.org/10.6084/m9.figshare.30292137.v1)] [[附件 3](https://doi.org/10.6084/m9.figshare.30292143.v1)] [[附件 4](https://doi.org/10.6084/m9.figshare.30292146.v1)] [[附件 5](https://doi.org/10.6084/m9.figshare.30292149.v1)] [[附件 6](https://doi.org/10.6084/m9.figshare.30292152.v1)] [[附件 7](https://doi.org/10.6084/m9.figshare.30292155.v1)] [[附件 8](https://doi.org/10.6084/m9.figshare.30292158.v1)] [[附件 9](https://doi.org/10.6084/m9.figshare.30292161.v1)] [[附件 10](https://doi.org/10.6084/m9.figshare.30292164.v1)]
 - [*上海中医药杂志*] **融合大语言模型与知识图谱的抑郁症中西医结合智能问答系统** 谭平、刘惠娜通讯、韦昌法通讯。发表于《上海中医药杂志》2025 年 59 卷第 7 期的方法论文，把《抑郁症中西医结合诊疗指南》做成 303 个实体、436 条关系的 Neo4j 知识图谱，再用模板匹配与 ChatGLM4 生成可溯源回答。20 道问题的 5 位专家总体评分为模板匹配 64.25、单独 ChatGLM4 80.25、融合系统 83.63。 [湖南中医药大学信息科学与工程学院，湖南中医药大学医学院，湖南省智慧中医工程技术研究中心] [[DOI](https://doi.org/10.16305/j.1007-1334.2025.z20240925004)] [[论文](https://shzyyzz.shzyyzz.com/zh/article/doi/10.16305/j.1007-1334.2025.z20240925004/)]
 - [*世界科学技术-中医药现代化*] **阿尔茨海默病指南知识库问答（ChatGLM3）** 用 LangChain 把 ChatGLM3-6B 接到本地库，库含中国中西医结合学会、中华医学会认证的阿尔茨海默病诊疗指南、规范和教科书。相对裸 ChatGLM3-6B，事实准确性 Win 88.09%、完整性 Win 85.71%。 [湖南中医药大学信息科学与工程学院] [[DOI](https://doi.org/10.11842/wst.20240329007)]
 - [*世界科学技术-中医药现代化*] **监督微调结合检索增强的中医知识问答** 以 ChatGLM3 为基座，用 PissA 做监督微调并接 RAG。文中模型 BLEU 14.5830、ROUGE-1 34.6730；接入 RAG 后中医题库推理 F 值 0.6398，高于 ChatGLM3 基线 0.2654。 [南京中医药大学人工智能与信息技术学院，南京大学信息管理学院，江苏省中医流派研究院] [[DOI](https://doi.org/10.11842/wst.20241121002)]
@@ -569,6 +570,7 @@ NER、关系抽取、BERT 类编码器
 <summary>2025 · 27</summary>
 
 - [*arXiv*] **Conveying Imagistic Thinking in Traditional Chinese Medicine Translation: A Prompt Engineering and LLM-Based Evaluation Framework** 作者用《黄帝内经》四段原文比较不同英译方法。两种模型模拟三类读者，从五个角度打分。结果只反映模型评分，不能代替真实读者的理解测试。请引用 2511.23059，重复上传的另一份已撤回。 [[论文](https://arxiv.org/abs/2511.23059)] [[修订版](https://arxiv.org/abs/2511.23059v2)] [[DOI](https://doi.org/10.48550/arxiv.2511.23059)]
+- [*J Integr Complement Med*] **针灸研究学会工作组对人工智能研究的建议** 针灸研究学会人工智能与数字健康小组发表的建议文章，共 11 名作者。2025 年 10 月在线发表，收录于 12 月卷期。核对具体建议请查第 1012 至 1020 页。 [[DOI](https://doi.org/10.1177/27683605251389440)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41182266/)] [[Europe PMC](https://europepmc.org/article/MED/41182266)] [[苏黎世大学题录](https://doi.org/10.5167/uzh-281546)]
 - [*Computers in Biology and Medicine*] **用《伤寒论》检验八纲表里辨证** 研究从《伤寒论》提取症状与方剂记录，比较八纲中哪些信息能跨情境复用。作者发现，表里分类能用较少的信息概括不同症状。研究依据是古籍记录，未做前瞻性临床验证。 [[DOI](https://doi.org/10.1016/j.compbiomed.2025.111081)] [[预印本](https://arxiv.org/abs/2409.19531)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40946676/)]
 - [*OSF Registries*] **Review protocol · Evidence-based TCM and language models** 计划梳理大模型在循证中医药中的研究范围。注册页可核对选题与时间，研究结果另查。 [[DOI](https://doi.org/10.17605/osf.io/ztbd5)] [[登记页](https://osf.io/ztbd5/)] [[项目](https://osf.io/a5hg3)]
 - [*Expert Systems with Applications*] **针灸大模型驯化与生成评估 (Taming LLMs for Acupuncture)** 面向针灸推拿诊断的大模型驯化方法，并在语义相似度层面评估生成质量 [[DOI](https://doi.org/10.1016/j.eswa.2024.125920)]
@@ -594,7 +596,6 @@ NER、关系抽取、BERT 类编码器
 - [*Medical Acupuncture*] **上海中医药大学如何现场评估留学生针灸操作？** 教师按准备、操作和反馈三个阶段使用观察量表。文章介绍现场反馈如何融入教学，AI 仅列为今后可探索的方向。 [[DOI](https://doi.org/10.1089/acu.2024.0119)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40151438/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11937811/)]
 - [*Front Physiol*] **用跨模态注意力对齐舌照和文字描述** 把同一案例的舌照和文字分别编码，再由注意力模块建立关联。读者可重点核对文字描述是否已经包含分类线索，以及模型如何拆分训练和测试样本。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40342857/)] [[DOI](https://doi.org/10.3389/fphys.2025.1580985)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12059375/)]
 - [*The Electronic Library*] **Contemporary technological value of ancient Chinese medical books: an empirical patent citation analysis using large language models** 该文用大语言模型识别专利引文中的中医实体并分类引用意图；72.9%的专利引用知识融合程度低，《温病条辨》的技术影响排在所评古籍首位。 [Wuhan University，China Academy of Chinese Medical Sciences，Nanjing University] [[DOI](https://doi.org/10.1108/el-06-2025-0221)]
-- [*J Integr Complement Med*] **针灸研究学会人工智能与数字健康小组的建议文章** 期刊题录确认了发布小组、年份和 DOI。本次数据库记录未附摘要，仅列研究建议文章入口，具体建议需查原文。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41182266/)] [[DOI](https://doi.org/10.1177/27683605251389440)]
 
 </details>
 
@@ -653,7 +654,7 @@ NER、关系抽取、BERT 类编码器
 
 <a name="catalog-topic-8"></a>
 
-## 其他方法（156）
+## 其他方法（159）
 
 对齐、提示、专科任务
 
@@ -665,7 +666,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2026 · 85</summary>
+<summary>2026 · 86</summary>
 
 - [*BMJ Open*] **Du L 等 2026：心力衰竭患者疾病自我管理与中医药辅助治疗知信行（KAP）中国横断面研究（BMJ Open）** Du L、Ren Y、Shang H、Wang S 等发表于 BMJ Open 的中国横断面临床研究（PMC13879404），系统评估心力衰竭患者在疾病自我管理及中医药作为辅助治疗融合应用中的知识、态度与实践（KAP）现状及影响因素。 [BMJ Open] [[论文](https://doi.org/10.1136/bmjopen-2025-114428)] [[PMC](https://europepmc.org/article/PMC/PMC13879404)]
 - [*Complementary Therapies in Medicine*] **Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine）** Lee H、Park SH、Lee IS、Park SY 等（韩国圆光大学韩医学院）在 Complementary Therapies in Medicine 2026年第104卷发表《Beyond frequency: Disentangling acupoint usage and analgesic efficacy in primary dysmen… [圆光大学韩医学院] [[DOI](https://doi.org/10.1016/j.ctim.2026.103520)]
@@ -721,6 +722,7 @@ NER、关系抽取、BERT 类编码器
 - [*Zenodo*] **汉方方剂分类与睡眠研究的两层假说（日英预印本）** 作者比较七个汉方方剂，提出一种解释失眠相关证候的假说。日英两版合并列出。预印本没有提供临床疗效验证，不作诊疗依据。 [[English DOI](https://doi.org/10.5281/zenodo.22824378)] [[日本語 DOI](https://doi.org/10.5281/zenodo.22824470)]
 - [*Frontiers in Digital Health*] **Zhang et al. 2026: CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study** Zhang Jieyi、Wu Luqing、Wu Jielong、Han Xiaoming、Lin Lijin、Zhao Nengjiang、Zhang Zhihai、Cai Miaona、Chen Meiqi、Yang Shuyu 与 Li Bo 在 Frontiers in Digital Health 发表原创研究，报告面向中西医结合糖尿病管理的检索增… [Center of Integrated Chinese and Western Medicine, The First Affiliated Hospital of Xiamen University，Xiamen ITG Health Technology Co., Ltd.，Department of Artificial Intelligence, School of Electrical Engineering and Automation, Xiamen University of Technology] [[官方全文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/full)] [[官方PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923975/pdf)] [[DOI](https://doi.org/10.3389/fdgth.2026.1923975)]
 - [*中华中医药学刊*] **中国临床肿瘤学会中西医结合专家委员会：《恶性胸腔积液中西医结合诊治专家共识》** 中国临床肿瘤学会（CSCO）中西医结合专家委员会在《中华中医药学刊》2026年第44卷第9期（251—258页）发布《恶性胸腔积液中西医结合诊治专家共识》（DOI 10.13193/j.issn.1673-7717.2026.09.047）。 [中国临床肿瘤学会中西医结合专家委员会] [[DOI](https://doi.org/10.13193/j.issn.1673-7717.2026.09.047)] [[论文](https://castjournals.cast.org.cn/joweb/zhzyyxk/CN/10.13193/j.issn.1673-7717.2026.09.047)] [[英文页](https://castjournals.cast.org.cn/joweb/zhzyyxk/EN/10.13193/j.issn.1673-7717.2026.09.047)]
+- [*Integr Med Res*] **传统与整合医学期刊编辑如何使用人工智能** 研究团队向 115 种期刊的编委发出 5,119 份邀请，217 人完成符合条件的问卷。约七成受访者熟悉 AI 工具，超过六成未曾在编辑工作中使用聊天机器人。结果只描述参与调查的编辑。 [[DOI](https://doi.org/10.1016/j.imr.2026.101403)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43219639/)] [[Europe PMC](https://europepmc.org/article/MED/43219639)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889336/)]
 - [*arXiv*] **Wang等：Evidence-Based Intelligent Diagnostic and Therapeutic Visualization System with Large Language Models** Wang Yunhan、Wang Yuda、Tu Zhiying、Song Mingqiang、Song Li、Li Kun、Chu Dianhui、Zhang Bolin的arXiv预印本（arXiv:2606.06869，v1于2026-06-05提交，本版本v2于2026-08-28修订）。 [[arXiv](https://arxiv.org/abs/2606.06869)] [[PDF](https://arxiv.org/pdf/2606.06869)]
 - [*Chinese herbal medicines*] **Artificial intelligence empowering innovation in traditional Chinese medicine** Chen W、Chen S 等于 2026.08.18 发表在 Chinese herbal medicines 的中医药研究论文（开放获取），围绕“Artificial intelligence empowering innovation in traditional Chinese medicine”展开系统研究与分析。 [[DOI](https://doi.org/10.1016/j.chmed.2026.08.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42948749/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13712340/)] [[PDF](https://europepmc.org/articles/PMC13712340?pdf=render)]
 - [*Translation Review*] **Beyond the Poetic Bard（中医AI翻译评论）** 讨论生成式AI翻译中医文本的精确性、认识论与医学语境局限（Translation Review） [[DOI](https://doi.org/10.1080/07374836.2026.2679929)]
@@ -795,8 +797,9 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2024 · 23</summary>
+<summary>2024 · 25</summary>
 
+- [*Integr Med Res*] **传统与整合医学怎样共享研究资料** 文章讨论如何用共享平台、透明报告和协作机制让其他团队复核传统、补充与整合医学研究。作者把开放数据与人工智能结合列为未来方向。 [[DOI](https://doi.org/10.1016/j.imr.2024.101047)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38799120/)] [[Europe PMC](https://europepmc.org/article/MED/38799120)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11127209/)]
 - [*BMC Health Services Research*] **Analysis of factors influencing hospitalization cost of patients with distal radius fractures: an empirical study based on public traditional Chinese medicine hospitals in two cities, China** Mengen Chen、Jingyu Yang、Haojia Hou、Baozhu Zheng、Shiji Xia、Yuhan Wang等 等于 2024.05.09 发表在 BMC Health Services Research 的中医药研究论文（开放获取），围绕“Analysis of factors influencing hospitalizati… [[DOI](https://doi.org/10.1186/s12913-024-10953-w)] [[PDF](https://link.springer.com/content/pdf/10.1186/s12913-024-10953-w.pdf)]
 - [*BMC Complementary Medicine and Therapies*] **Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol** Liuyang Huang、Sha Yang、Guixing Xu、Qin Luo、Chunyan Yang、Hao Tian等 等于 2024.03.07 发表在 BMC Complementary Medicine and Therapies 的中医药研究论文（开放获取），围绕“Efficacy of acupuncture as an adjuncti… [[DOI](https://doi.org/10.1186/s12906-024-04412-6)] [[PDF](https://link.springer.com/content/pdf/10.1186/s12906-024-04412-6.pdf)]
 - [*Studies in Health Technology and Informatics*] **将 OMOP 通用数据模型应用于传统东亚医学数据集的可行性** Jiyun Cha、Eun Kyoung Ahn、Young-Heum Yoon、Man Young Park。发表于 Studies in Health Technology and Informatics 2024 年、MEDINFO 2023 论文集第 1349–1351 页的 3 页会议短文，从面瘫、痛经和中风的韩医临床指南抽取条目并映射到 OMOP… [韩国韩医学研究院，韩国韩医药振兴院] [[DOI](https://doi.org/10.3233/SHTI231189)] [[论文](https://ebooks.iospress.nl/doi/10.3233/SHTI231189)]
@@ -818,6 +821,7 @@ NER、关系抽取、BERT 类编码器
 - [*PeerJ Computer Science*] **Enhancing traditional Chinese medical named entity recognition with Dyn-Att Net: a dynamic attention approach** Dyn-Att Net 用并行结构结合上下文和序列特征，比较不同模型组合对中医术语识别的影响。作者发现简单堆叠模型也可能降低成绩。 [[DOI](https://doi.org/10.7717/peerj-cs.2022)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39669466/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11636975/)]
 - [*한약정보연구회지*] **Development of a Deep Learning Model to Predict the Evidence Levels of Research Papers Addressing Herbal Medicine Formula** 作者用四种微调模型判断方剂研究论文的证据等级。SciBERT 在这组实验中表现最好，按类别平均的 F1 为 89.11%，按样本统计的微平均 F1 为 94.59%。 [[期刊题录](https://www.earticle.net/Article/A458813)] [[卷期目录](https://kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000003794&volIsseId=VOL000172924)]
 - [*Digital Chinese Medicine*] **BSG 中医智能问答** 基于 BSG 深度学习模型的中医智能问答系统（方剂与中药实例） [Hunan University of Traditional Chinese Medicine，Central South University] [[DOI](https://doi.org/10.1016/j.dcmed.2024.04.006)]
+- [*J Integr Complement Med*] **人工智能与针灸研究的交叉议题** Claudia M. Witt、Sandro Graca 和 Ye-Seul Lee 合写的短文，刊于 2024 年 4 月，页码 316 至 318。适合与次年学会小组的研究建议对读。PubMed 未列摘要。 [[DOI](https://doi.org/10.1089/jicm.2024.0109)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38578291/)] [[Europe PMC](https://europepmc.org/article/MED/38578291)] [[苏黎世大学题录](https://doi.org/10.5167/uzh-259812)]
 - [*IEEE Access*] **ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine** 研究利用已有知识检查症状标注。主实验和表 6 的数据来源不同，前者向作者申请，后者来自天池。作者在项目第 9 节列出更正依据，期刊更正记录待独立核查。 [[DOI](https://doi.org/10.1109/access.2024.3454278)] [[代码](https://github.com/Zshiner/ABL-TCM)] [[权重](https://huggingface.co/henry1211/ABL-TCM)] [[版本说明](https://github.com/Zshiner/ABL-TCM/tree/4e73dd776f5f716c52026aef84520a51ba8b854d)] [[数据统计](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/results/data_stats.md)] [[另一评测集](https://tianchi.aliyun.com/competition/entrance/532222)] [[作者更正说明](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md#9-evidence-for-the-published-correction)]
 - [*Artificial Intelligence in Medicine*] **A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts** TCMERE 在整份医案中同时识别实体与关系。论文报告两项 F1 分别为 90.70% 和 76.14%。训练脚本位于项目子目录，未确认公开的实验语料。 [[DOI](https://doi.org/10.1016/j.artmed.2024.102915)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38936309/)] [[项目目录](https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26)] [[代码](https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26/TCMERE/TCMERE-main)]
 

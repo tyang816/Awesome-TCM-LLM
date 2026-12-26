@@ -2,19 +2,19 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**3,187 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**3,192 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 1016](wiki/Papers.md) · [综述 230](wiki/Surveys.md) · [附代码 70](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **查论文** | [论文与工具 1020](wiki/Papers.md) · [综述 230](wiki/Surveys.md) · [附代码 70](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **找数据** | [完整目录 469](wiki/Datasets.md) · [版本与访问 469](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 149](wiki/Models.md) · [中医权重入口 55](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
-| **找导师** | [按地区与机构 615](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **找导师** | [按地区与机构 616](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 228](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 8](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 107](wiki/Topics.md#catalog-topic-2) · [脉象 31](wiki/Topics.md#catalog-topic-3) · [针灸 93](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 107](wiki/Topics.md#catalog-topic-2) · [脉象 31](wiki/Topics.md#catalog-topic-3) · [针灸 95](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
 
 GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。
 
@@ -304,16 +304,16 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1016 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1020 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（28）：问诊流程、多智能体
 - **多模态 / 四诊**（113）：舌、面、脉
-- **RAG / 知识图谱**（103）：检索和医案、方剂图谱
+- **RAG / 知识图谱**（104）：检索和医案、方剂图谱
 - **处方 / 组方**（70）：荐药、组方、药对
 - **抽取 / 编码器**（16）：NER、关系抽取、BERT 类编码器
 - **评测论文**（116）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（12）：编目、门户、可运行工具
-- **其他方法**（156）：对齐、提示、专科任务
+- **其他方法**（159）：对齐、提示、专科任务
 - **更早的工作**（402）：专家系统、舌脉、本体、早期编码器
 
 
@@ -352,13 +352,13 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 615 份人物档案，其中 270 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 616 份人物档案，其中 270 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 
 | 分类 | 人数 |
 | --- | ---: |
-| 高校 | 520 |
+| 高校 | 521 |
 | 产业 | 47 |
 | 医院 | 48 |
 
@@ -405,7 +405,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 新加坡 | 3 |
 | 美国 | 1 |
 | 澳大利亚 | 1 |
-| 其他 | 21 |
+| 其他 | 22 |
 
 
 </details>

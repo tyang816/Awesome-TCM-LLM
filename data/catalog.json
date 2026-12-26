@@ -61510,24 +61510,53 @@
     },
     {
       "id": "paper-pmid-41182266",
-      "name": "Artificial Intelligence in Acupuncture: Recommendations from the Society for Acupuncture Research Special Interest Group Artificial Intelligence and Digital Health",
-      "title_zh": "针灸研究学会人工智能与数字健康小组的建议文章",
+      "name": "Artificial Intelligence in Acupuncture: Recommendations from the Society for Acupuncture Research Special Interest Group Artificial Intelligence and Digital Health",
+      "title_zh": "针灸研究学会工作组对人工智能研究的建议",
       "type": "resource",
       "year": 2025,
       "venue": "J Integr Complement Med",
       "doi": "10.1177/27683605251389440",
-      "summary_zh": "期刊题录确认了发布小组、年份和 DOI。本次数据库记录未附摘要，仅列研究建议文章入口，具体建议需查原文。",
+      "summary_zh": "针灸研究学会人工智能与数字健康小组发表的建议文章，共 11 名作者。2025 年 10 月在线发表，收录于 12 月卷期。核对具体建议请查第 1012 至 1020 页。",
       "tags": [
         "acupuncture",
-        "evaluation"
+        "evaluation",
+        "ai"
       ],
       "links": {
+        "DOI": "https://doi.org/10.1177/27683605251389440",
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41182266/",
-        "DOI": "https://doi.org/10.1177/27683605251389440"
+        "Europe PMC": "https://europepmc.org/article/MED/41182266",
+        "苏黎世大学题录": "https://doi.org/10.5167/uzh-281546"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "paper_title": "Artificial Intelligence in Acupuncture: Recommendations from the Society for Acupuncture Research Special Interest Group Artificial Intelligence and Digital Health",
+      "first_author": "Claudia M Witt",
+      "authors": [
+        "Claudia M Witt",
+        "Casey Murphy",
+        "Sandro Graca",
+        "Christa Angell",
+        "Megan K Gale",
+        "Chun Sing Lam",
+        "Vitaly Napadow",
+        "Ryosuke Izawa",
+        "Sungwon Woo",
+        "Suzanna M Zick",
+        "Ye-Seul Lee"
+      ],
+      "pmid": "41182266",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "date": "2025.10.24",
+      "volume": "31",
+      "issue": "12",
+      "pages": "1012-1020",
+      "related_ids": [
+        "person-uzh-claudia-witt"
+      ]
     },
     {
       "id": "survey-pmid-41558714",
@@ -84637,6 +84666,299 @@
       "related_ids": [
         "tcm-ddi-gat"
       ]
+    },
+    {
+      "id": "person-uzh-claudia-witt",
+      "status": "published",
+      "summary_zh": "苏黎世大学医学院教授，研究数字健康、人工智能和整合医学。她参与了针灸研究中的 AI 方法讨论、开放科学研究和期刊编辑调查，可沿论文查到不同角色对 AI 工具的看法。",
+      "verified_at": "2026-12-27",
+      "name": "Claudia M. Witt",
+      "type": "person",
+      "orgs": [
+        "苏黎世大学医学院"
+      ],
+      "section": "高校",
+      "year": 2026,
+      "tags": [
+        "researcher",
+        "university",
+        "acupuncture",
+        "ai"
+      ],
+      "links": {
+        "大学主页": "https://whoiswho-umzh.uzh.ch/people/claudia-witt",
+        "数字社会研究": "https://www.dsi.uzh.ch/en/people/directors/cwitt.html",
+        "医院德文简介": "https://www.usz.ch/team/claudia-witt/",
+        "针灸与 AI": "https://pubmed.ncbi.nlm.nih.gov/38578291/",
+        "学会建议": "https://pubmed.ncbi.nlm.nih.gov/41182266/"
+      },
+      "related_ids": [
+        "paper-pmid-38578291",
+        "paper-pmid-41182266",
+        "paper-pmid-38799120",
+        "paper-pmid-43219639"
+      ]
+    },
+    {
+      "id": "paper-pmid-38578291",
+      "status": "published",
+      "summary_zh": "Claudia M. Witt、Sandro Graca 和 Ye-Seul Lee 合写的短文，刊于 2024 年 4 月，页码 316 至 318。适合与次年学会小组的研究建议对读。PubMed 未列摘要。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1089/jicm.2024.0109",
+      "type": "resource",
+      "name": "Artificial Intelligence and Acupuncture: A Data-Driven Synergy",
+      "paper_title": "Artificial Intelligence and Acupuncture: A Data-Driven Synergy",
+      "title_zh": "人工智能与针灸研究的交叉议题",
+      "first_author": "Claudia M Witt",
+      "authors": [
+        "Claudia M Witt",
+        "Sandro Graca",
+        "Ye-Seul Lee"
+      ],
+      "pmid": "38578291",
+      "tags": [
+        "acupuncture",
+        "ai"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/jicm.2024.0109",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38578291/",
+        "Europe PMC": "https://europepmc.org/article/MED/38578291",
+        "苏黎世大学题录": "https://doi.org/10.5167/uzh-259812"
+      },
+      "year": 2024,
+      "venue": "J Integr Complement Med",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "30",
+      "issue": "4",
+      "pages": "316-318",
+      "related_ids": [
+        "person-uzh-claudia-witt"
+      ]
+    },
+    {
+      "id": "paper-pmid-38799120",
+      "status": "published",
+      "summary_zh": "文章讨论如何用共享平台、透明报告和协作机制让其他团队复核传统、补充与整合医学研究。作者把开放数据与人工智能结合列为未来方向。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.imr.2024.101047",
+      "type": "resource",
+      "name": "Open science practices in traditional, complementary, and integrative medicine research: A path to enhanced transparency and collaboration",
+      "paper_title": "Open science practices in traditional, complementary, and integrative medicine research: A path to enhanced transparency and collaboration",
+      "title_zh": "传统与整合医学怎样共享研究资料",
+      "first_author": "Jeremy Y Ng",
+      "authors": [
+        "Jeremy Y Ng",
+        "L Susan Wieland",
+        "Myeong Soo Lee",
+        "Jian-Ping Liu",
+        "Claudia M Witt",
+        "David Moher",
+        "Holger Cramer"
+      ],
+      "pmid": "38799120",
+      "tags": [
+        "open-science",
+        "data-sharing"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2024.101047",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38799120/",
+        "Europe PMC": "https://europepmc.org/article/MED/38799120",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11127209/"
+      },
+      "year": 2024,
+      "venue": "Integr Med Res",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2024.05.09",
+      "volume": "13",
+      "issue": "2",
+      "article_number": "101047",
+      "related_ids": [
+        "person-uzh-claudia-witt"
+      ]
+    },
+    {
+      "id": "paper-pmid-43219639",
+      "status": "published",
+      "summary_zh": "研究团队向 115 种期刊的编委发出 5,119 份邀请，217 人完成符合条件的问卷。约七成受访者熟悉 AI 工具，超过六成未曾在编辑工作中使用聊天机器人。结果只描述参与调查的编辑。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.imr.2026.101403",
+      "type": "resource",
+      "name": "Perceptions of artificial intelligence in the editorial and peer review process: A cross-sectional survey of traditional, complementary, and integrative medicine journal editors",
+      "paper_title": "Perceptions of artificial intelligence in the editorial and peer review process: A cross-sectional survey of traditional, complementary, and integrative medicine journal editors",
+      "title_zh": "传统与整合医学期刊编辑如何使用人工智能",
+      "first_author": "Jeremy Y Ng",
+      "authors": [
+        "Jeremy Y Ng",
+        "Daivat Bhavsar",
+        "Malvika Krishnamurthy",
+        "Neha Dhanvanthry",
+        "Daniel Fry",
+        "Ji Woo Kim",
+        "Amelia King",
+        "Jaimie Lai",
+        "Anthony Makwanda",
+        "Priscilla Olugbemiro",
+        "Jeel Patel",
+        "Insha Virani",
+        "Ella Ying",
+        "Kingsley Yong",
+        "Abdullah Zaidi",
+        "Jasmine Zouhair",
+        "Myeong Soo Lee",
+        "Ye-Seul Lee",
+        "Tanuja M Nesari",
+        "Thomas Ostermann",
+        "Claudia M Witt",
+        "Linda Zhong",
+        "Holger Cramer"
+      ],
+      "pmid": "43219639",
+      "tags": [
+        "survey",
+        "publishing",
+        "ai"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2026.101403",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43219639/",
+        "Europe PMC": "https://europepmc.org/article/MED/43219639",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889336/"
+      },
+      "year": 2026,
+      "venue": "Integr Med Res",
+      "year_basis": "期刊在线发表日期",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.",
+      "volume": "16",
+      "issue": "1",
+      "article_number": "101403",
+      "date": "2026.08.31",
+      "issue_year": 2027,
+      "related_ids": [
+        "person-uzh-claudia-witt"
+      ]
+    },
+    {
+      "id": "paper-pmid-41053877",
+      "status": "published",
+      "summary_zh": "研究者整理已有数据库中的关联，结合网络结构和机器学习寻找值得后续验证的线索。论文附有 2 张图片、3 份文档和 5 份表格。附件按一项研究整理，不能用数量推算独立试验数。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/s13020-025-01209-8",
+      "type": "resource",
+      "name": "Potential mechanisms of acupuncture treatment for rheumatoid arthritis: a study based on network topology and machine learning",
+      "paper_title": "Potential mechanisms of acupuncture treatment for rheumatoid arthritis: a study based on network topology and machine learning",
+      "title_zh": "针灸与类风湿关节炎研究中的网络分析和机器学习",
+      "first_author": "Feiyang Li",
+      "authors": [
+        "Feiyang Li",
+        "Zhen Liu",
+        "Yuan Xu",
+        "Yi Guo",
+        "Zhifang Xu",
+        "Gongming Yuan",
+        "Jiyu Zhao",
+        "Peiyun Li",
+        "Rui Wang",
+        "Julie Howatson",
+        "Xue Li",
+        "Yongming Guo",
+        "Yinan Gong"
+      ],
+      "pmid": "41053877",
+      "tags": [
+        "acupuncture",
+        "machine-learning",
+        "kg"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-025-01209-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41053877/",
+        "Europe PMC": "https://europepmc.org/article/MED/41053877",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502209/",
+        "附件合集": "https://doi.org/10.6084/m9.figshare.c.8074113.v1",
+        "附件 1": "https://doi.org/10.6084/m9.figshare.30292131.v1",
+        "附件 2": "https://doi.org/10.6084/m9.figshare.30292137.v1",
+        "附件 3": "https://doi.org/10.6084/m9.figshare.30292143.v1",
+        "附件 4": "https://doi.org/10.6084/m9.figshare.30292146.v1",
+        "附件 5": "https://doi.org/10.6084/m9.figshare.30292149.v1",
+        "附件 6": "https://doi.org/10.6084/m9.figshare.30292152.v1",
+        "附件 7": "https://doi.org/10.6084/m9.figshare.30292155.v1",
+        "附件 8": "https://doi.org/10.6084/m9.figshare.30292158.v1",
+        "附件 9": "https://doi.org/10.6084/m9.figshare.30292161.v1",
+        "附件 10": "https://doi.org/10.6084/m9.figshare.30292164.v1"
+      },
+      "year": 2025,
+      "venue": "Chin Med",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2025.10.07",
+      "volume": "20",
+      "issue": "1",
+      "article_number": "164",
+      "supplement_files": [
+        {
+          "number": 1,
+          "doi": "10.6084/m9.figshare.30292131.v1",
+          "filename": "13020_2025_1209_MOESM1_ESM.jpeg"
+        },
+        {
+          "number": 2,
+          "doi": "10.6084/m9.figshare.30292137.v1",
+          "filename": "13020_2025_1209_MOESM2_ESM.jpeg"
+        },
+        {
+          "number": 3,
+          "doi": "10.6084/m9.figshare.30292143.v1",
+          "filename": "13020_2025_1209_MOESM3_ESM.docx"
+        },
+        {
+          "number": 4,
+          "doi": "10.6084/m9.figshare.30292146.v1",
+          "filename": "13020_2025_1209_MOESM4_ESM.docx"
+        },
+        {
+          "number": 5,
+          "doi": "10.6084/m9.figshare.30292149.v1",
+          "filename": "13020_2025_1209_MOESM5_ESM.docx"
+        },
+        {
+          "number": 6,
+          "doi": "10.6084/m9.figshare.30292152.v1",
+          "filename": "13020_2025_1209_MOESM6_ESM.xlsx"
+        },
+        {
+          "number": 7,
+          "doi": "10.6084/m9.figshare.30292155.v1",
+          "filename": "13020_2025_1209_MOESM7_ESM.xlsx"
+        },
+        {
+          "number": 8,
+          "doi": "10.6084/m9.figshare.30292158.v1",
+          "filename": "13020_2025_1209_MOESM8_ESM.xlsx"
+        },
+        {
+          "number": 9,
+          "doi": "10.6084/m9.figshare.30292161.v1",
+          "filename": "13020_2025_1209_MOESM9_ESM.xlsx"
+        },
+        {
+          "number": 10,
+          "doi": "10.6084/m9.figshare.30292164.v1",
+          "filename": "13020_2025_1209_MOESM10_ESM.xlsx"
+        }
+      ],
+      "collection_doi": "10.6084/m9.figshare.c.8074113.v1"
     }
   ]
 }

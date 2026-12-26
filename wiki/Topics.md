@@ -214,7 +214,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（93）
+## 针灸 · Acupuncture（95）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -269,8 +269,9 @@
 | 2025 | 研究 | 把骨度分寸约束用于背部穴位定位 | [DOI](<https://doi.org/10.3389/fphys.2025.1662104>) |
 | 2025 | 研究 | 基于三维动作采集的量化评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241209-0002>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40954048/>) |
 | 2025 | 研究 | 用时间序列模型研究针刺动作轨迹 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250117-0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40954051/>) |
+| 2025 | 研究 | 针灸与类风湿关节炎研究中的网络分析和机器学习 | [DOI](<https://doi.org/10.1186/s13020-025-01209-8>) |
 | 2025 | 研究 | 用深度相机和超声记录研究手法差异 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250117-0002>) |
-| 2025 | 研究 | 针灸研究学会人工智能与数字健康小组的建议文章 | [DOI](<https://doi.org/10.1177/27683605251389440>) |
+| 2025 | 研究 | 针灸研究学会工作组对人工智能研究的建议 | [DOI](<https://doi.org/10.1177/27683605251389440>) |
 | 2025 | 研究 | 如何对齐红外和可见光图像中的穴位标注 | [DOI](<https://doi.org/10.3390/jimaging11110388>) |
 | 2025 | 综述 | 人工智能如何用于针灸操作教学 | [DOI](<https://doi.org/10.1016/j.imr.2025.101123>) |
 | 2025 | 综述 | 穴位自动定位研究如何构建数据和评价误差 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241002-k0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40369913/>) |
@@ -280,6 +281,7 @@
 | 2024 | 研究 | Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol | [DOI](<https://doi.org/10.1186/s12906-024-04412-6>) |
 | 2024 | 研究 | 耳部图像如何自动划分区域 | [DOI](<https://doi.org/10.7507/1001-5515.202309010>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38403611/>) |
 | 2024 | 研究 | 皮肤电导信号能否区分穴位与非穴位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3378211>) |
+| 2024 | 研究 | 人工智能与针灸研究的交叉议题 | [DOI](<https://doi.org/10.1089/jicm.2024.0109>) |
 | 2024 | 研究 | 在二维手部照片中比较两种穴位定位网络 | [DOI](<https://doi.org/10.2174/0115734056315235240820080406>) |
 | 2024 | 研究 | 比较解剖标志与姿态估计两种图像定位方法 | [DOI](<https://doi.org/10.3389/fnbot.2024.1484038>) |
 | 2024 | 研究 | 从 Acusynth 提取募穴与背俞穴共现关系 | [DOI](<https://doi.org/10.1089/acu.2024.0048>) |

@@ -8015,8 +8015,8 @@ survey-pmid-35997110:
   name_en: 'Challenges and Solutions in Automated Tongue Diagnosis Techniques: A Review'
   summary_en: The review discusses image processing for accessible capture devices and limitations of automated tongue analysis under different conditions.
 paper-pmid-41182266:
-  name_en: 'Artificial Intelligence in Acupuncture: Recommendations from the Society for Acupuncture Research Special Interest Group Artificial Intelligence and Digital Health'
-  summary_en: The journal record identifies the special interest group and DOI. No abstract was available in the retrieved index. Consult the article for individual recommendations.
+  name_en: AI in acupuncture · Research group recommendations
+  summary_en: Eleven authors contributed recommendations from the Society for Acupuncture Research special interest group on AI and digital health. The article appeared online in October 2025 and in the December issue on pages 1012–1020.
 survey-pmid-41558714:
   name_en: '[Application prospect of artificial intelligence in basic research of acupuncture and moxibustion]'
   summary_en: This review organises AI methods by research stage, including literature work and experimental analysis. The online and issue years differ.
@@ -10210,3 +10210,20 @@ paper-osf-uwp45:
 tool-dgat4tcmddi:
   summary_en: The repository lists three CSV files and examples for within-dataset and cross-dataset evaluation. Check whether compounds occur in both training and evaluation sets before interpreting transfer performance.
   name_en: DGAT4TCMDDI · Code and three data tables
+person-uzh-claudia-witt:
+  summary_en: A professor at the University of Zurich Faculty of Medicine, Witt studies digital health and AI in integrative care. Her publications address acupuncture research, open science and editorial uses of AI.
+  name_en: Claudia M. Witt · University of Zurich
+  orgs_en:
+  - University of Zurich Faculty of Medicine
+paper-pmid-38578291:
+  summary_en: Claudia M. Witt, Sandro Graca and Ye-Seul Lee wrote this short 2024 article on AI and acupuncture. Read pages 316–318 alongside the 2025 recommendations. PubMed supplies no abstract.
+  name_en: AI and acupuncture · A perspective from three researchers
+paper-pmid-38799120:
+  summary_en: The authors discuss shared platforms, transparent reporting and collaboration in traditional, complementary and integrative medicine. Combining open data with AI is proposed as a future direction.
+  name_en: Open science in traditional and integrative medicine
+paper-pmid-43219639:
+  summary_en: Across 115 journals, 5,119 invitations yielded 217 eligible responses. About 70% of respondents knew about AI tools, while over 60% had never used chatbots for editorial work. The results describe respondents only.
+  name_en: How journal editors in traditional and integrative medicine use AI
+paper-pmid-41053877:
+  summary_en: The study combines network analysis and machine learning to explore associations in existing databases. Its supplements comprise two images, three documents and five spreadsheets. These are files from a single study.
+  name_en: Network analysis and machine learning in acupuncture research on rheumatoid arthritis
