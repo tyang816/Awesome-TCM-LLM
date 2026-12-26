@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,811 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,820 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -10,9 +10,9 @@
 | **Datasets** | [All datasets 365](wiki/Datasets_EN.md) · [Versions and access 333](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 149](wiki/Models.md) · [TCM checkpoints 54](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 599](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **People** | [By region and institution 601](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 170](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 177](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 103](wiki/Topics.md#catalog-topic-2) · [Pulse signals 30](wiki/Topics.md#catalog-topic-3) · [Acupuncture 69](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
 
@@ -343,15 +343,15 @@ Full list of 227 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 599 faculty and researcher profiles](wiki/People.md) by region and institution. 266 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 601 faculty and researcher profiles](wiki/People.md) by region and institution. 268 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 505 |
+| Universities | 506 |
 | Industry | 47 |
-| Hospitals | 47 |
+| Hospitals | 48 |
 
 **By region**
 
@@ -371,7 +371,7 @@ Full list of 227 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Anhui | 12 |
 | Fujian | 13 |
 | Jiangxi | 17 |
-| Shandong | 30 |
+| Shandong | 32 |
 | Henan | 12 |
 | Hubei | 16 |
 | Hunan | 17 |
@@ -441,7 +441,7 @@ The full list of 134 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 170 patent records and family links](wiki/Patents.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 177 patent records and family links](wiki/Patents.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** Patent by Peking University and Beijing Boya Quanjian Intelligent Computing Technology Co., Ltd. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

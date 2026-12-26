@@ -24,3 +24,30 @@ Eight teams appear in the organizers’ table. We matched four public reports by
 - `ccl25-tcm-retrieval` [CCL25-Eval任务9系统报告:一种面向中医辨证与处方生成任务的检索增强大模型方法](https://aclanthology.org/2025.ccl-2.42/)
 - `ccl25-tcm-instruction` [CCL25-Eval 任务9系统报告:基于大模型及指令微调方法的中医辨证辨病及中药处方生成研究](https://aclanthology.org/2025.ccl-2.43/)
 - `ccl25-tcm-multitask` [System Report for CCL25-Eval Task 9: Leveraging Chain-of-Thought and Multi-task Learning for Optimized Traditional Chinese Medicine Diagnosis and Treatment](https://aclanthology.org/2025.ccl-2.44/)
+
+## 2. 从评测追到研究团队与专利 / People and patent families
+
+[论文首页](https://aclanthology.org/2025.ccl-2.45.pdf)与[齐鲁工业大学报道](https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm)可交叉核对合作单位和人员。鹿文鹏、管红娇、王怡斐是任务总结作者。[李运伦](https://kycxtd.sdutcm.edu.cn/lylkycxtd/tdsxkxj.htm)参加扁仓研讨会，未列为这篇论文的作者。公开研讨方向不代表数据已经发布或已经完成临床验证。
+
+The overview identifies task authors. The workshop report documents participation in planning, not authorship, model validation or a dataset release.
+
+- `person-wang-yifei-sdutcm` [王怡斐](https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm)
+- `person-li-yunlun-sdutcm` [李运伦](https://kycxtd.sdutcm.edu.cn/lylkycxtd/tdsxkxj.htm)
+- `person-lu-wenpeng` [鹿文鹏](https://nlp.qlu.edu.cn/wenpeng_lu/)
+- `person-guan-hongjiao` [管红娇](http://jsxb.scsc.cn/introlist_76/794.html)
+
+[团队专利目录](https://nlp.qlu.edu.cn/wenpeng_lu/)第 9 项和 CN121117287B 可交叉核对鹿文鹏、管红娇的发明人身份。该申请与任务共享研究人员，未核实是否使用同一批病例。国际公布 WO2023029500A1 与中国公开、授权文本属于同一组。
+
+Seven new families and two existing families were checked by application number, priority, family identifier and publication dates. The documents are technical descriptions. No clinical or legal conclusion is inferred.
+
+- `patent-cn121117287b` 基于语义驱动和舌象补全的草药推荐方法和系统 · [CN121117287B](https://patents.google.com/patent/CN121117287B/zh) / [CN121117287A](https://patents.google.com/patent/CN121117287A/zh)
+- `patent-cn108182967a` 用舌苔图像特征预测药材 · [CN108182967A](https://patents.google.com/patent/CN108182967A/zh)
+- `patent-cn116682536a` 改进 Bert4Rec 的中医药方推荐方法 · [CN116682536A](https://patents.google.com/patent/CN116682536A/zh)
+- `patent-cn116884567a` 结合舌象特征与处方库检索的中药推荐 · [CN116884567A](https://patents.google.com/patent/CN116884567A/zh)
+- `patent-cn117216407b` 中药饮片开立辅助系统 · [CN117216407B](https://patents.google.com/patent/CN117216407B/zh) / [CN117216407A](https://patents.google.com/patent/CN117216407A/zh)
+- `patent-cn122177413a` 结合四诊信息、知识图谱和大模型的辅助分析 · [CN122177413A](https://patents.google.com/patent/CN122177413A/zh)
+- `patent-wo2023029500a1` 分别分析舌苔与舌质的图像推荐系统 · [WO2023029500A1](https://patents.google.com/patent/WO2023029500A1/en) / [CN113707305A](https://patents.google.com/patent/CN113707305A/zh) / [CN113707305B](https://patents.google.com/patent/CN113707305B/zh)
+- `pat-cn120913769` 基于多模态大模型的中医舌诊药饮推荐方法 · [专利](https://patents.google.com/patent/CN120913769B/zh) / [CN120913769A](https://patents.google.com/patent/CN120913769A/zh)
+- `pat-cn120913881` 基于多模态中医大语言模型的数据分析方法、系统、终端及介质 · [CN120913881B](https://patents.google.com/patent/CN120913881B/zh) / [CN120913881A](https://patents.google.com/patent/CN120913881A/zh)
+
+待核查 CN121725975B。背景提到中药，现阶段需进一步确认专利核心方案与中医任务的关系。Mention in prior art alone was insufficient for inclusion.

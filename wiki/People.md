@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 599 份人物档案。已单列 266 份校方导师依据，其中博士生导师 154 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
+共 601 份人物档案。已单列 268 份校方导师依据，其中博士生导师 155 份、硕士生导师 113 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 266 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 268 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -43,9 +43,9 @@
 | 福建 | 福耀科技大学 | [朱正忠](https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm) | — |
 | 江西 | 江西中医药大学 | — | [叶青](https://jsj.jxutcm.edu.cn/info/1036/1277.htm) · [张鹤林](https://jsj.jxutcm.edu.cn/info/1071/1977.htm) · [朱彦陈](https://jsj.jxutcm.edu.cn/info/1071/1917.htm) · [章新友](https://jsj.jxutcm.edu.cn/info/1071/1913.htm) · [聂斌](https://jsj.jxutcm.edu.cn/info/1071/1921.htm) |
 | 山东 | 哈尔滨工业大学（威海） | [初佃辉](https://software.hit.edu.cn/12762/list.htm) | — |
-| 山东 | 山东中医药大学 | [任健](https://zyxyx.sdutcm.edu.cn/info/1075/5703.htm) · [刘静](https://zxxy.sdutcm.edu.cn/info/1109/2433.htm) · [曹慧](https://zxxy.sdutcm.edu.cn/info/1086/1972.htm) · [魏本征](https://zxxy.sdutcm.edu.cn/info/1109/2430.htm) | [丛金玉](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [刘坤孟](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [司兴勇](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [孙兆才](https://medai.sdutcm.edu.cn/tdcy/zxcy1/szc.htm) · [张兴坊](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [张魁星](https://medai.sdutcm.edu.cn/tdcy/zxcy1/zkx.htm) · [徐云峰](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [徐琬梨](https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm) · [李紫薇](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [王田虎](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [王苹苹](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [生慧](https://zxxy.sdutcm.edu.cn/info/1109/2445.htm) · [魏国辉](https://zxxy.sdutcm.edu.cn/info/1109/2437.htm) · [魏德健](https://zxxy.sdutcm.edu.cn/info/1087/1725.htm) |
+| 山东 | 山东中医药大学 | [任健](https://zyxyx.sdutcm.edu.cn/info/1075/5703.htm) · [刘静](https://zxxy.sdutcm.edu.cn/info/1109/2433.htm) · [曹慧](https://zxxy.sdutcm.edu.cn/info/1086/1972.htm) · [李运伦](https://kycxtd.sdutcm.edu.cn/lylkycxtd/tdsxkxj.htm) · [魏本征](https://zxxy.sdutcm.edu.cn/info/1109/2430.htm) | [丛金玉](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [刘坤孟](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [司兴勇](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [孙兆才](https://medai.sdutcm.edu.cn/tdcy/zxcy1/szc.htm) · [张兴坊](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [张魁星](https://medai.sdutcm.edu.cn/tdcy/zxcy1/zkx.htm) · [徐云峰](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [徐琬梨](https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm) · [李紫薇](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [王田虎](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [王苹苹](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) · [生慧](https://zxxy.sdutcm.edu.cn/info/1109/2445.htm) · [魏国辉](https://zxxy.sdutcm.edu.cn/info/1109/2437.htm) · [魏德健](https://zxxy.sdutcm.edu.cn/info/1087/1725.htm) |
 | 山东 | 山东大学 | [臧恒昌](https://kltredp.sdu.edu.cn/rcpy/PItdjj.htm) | — |
-| 山东 | 齐鲁工业大学 | [王英龙](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm) · [鹿文鹏](https://nlp.qlu.edu.cn/wenpeng_lu/) | — |
+| 山东 | 齐鲁工业大学 | [王英龙](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm) · [鹿文鹏](https://nlp.qlu.edu.cn/wenpeng_lu/) | [管红娇](https://nlp.qlu.edu.cn/2026/0201/c12219a272202/page.htm) |
 | 河南 | 河南中医药大学 | [冯素香](https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm) · [吴嘉瑞](https://yjsy.hactcm.edu.cn/images/Userfiles/file_20250506_6388212460132763432631524.pdf#page=1) · [车志英](https://zyxy.hactcm.edu.cn/info/2008/27315.htm) | [王常海](https://zyxy.hactcm.edu.cn/info/1110/2735.htm) · [许玉龙](https://glxy.hactcm.edu.cn/info/1062/10540.htm) |
 | 湖北 | 湖北中医药大学 | [沈绍武](https://xxy.hbucm.edu.cn/info/1491/11342.htm) | [付文娇](https://xxy.hbucm.edu.cn/info/1491/11792.htm) · [常健](https://xxy.hbucm.edu.cn/info/1491/14162.htm) · [常凯](https://xxy.hbucm.edu.cn/info/1491/11312.htm) · [王艳](https://xxy.hbucm.edu.cn/info/1491/11332.htm) · [管华](https://xxy.hbucm.edu.cn/info/1491/11322.htm) · [肖勇](https://xxy.hbucm.edu.cn/info/1491/11282.htm) · [肖瑞](https://xxy.hbucm.edu.cn/info/1491/11802.htm) · [胡芳](https://xxy.hbucm.edu.cn/info/1491/11352.htm) · [蔡晓鸿](https://xxy.hbucm.edu.cn/info/1491/11302.htm) · [解丹](https://xxy.hbucm.edu.cn/info/1491/11262.htm) · [马利](https://xxy.hbucm.edu.cn/info/1491/11252.htm) |
 | 湖南 | 湖南中医药大学 | [丁长松](https://xxgc.hnucm.edu.cn/info/1036/2522.htm) · [严承](https://xxgc.hnucm.edu.cn/info/1036/3989.htm) · [刘密](https://zjtn.hnucm.edu.cn/info/1101/2793.htm) · [周小青](https://zyxy.hnucm.edu.cn/info/1124/4872.htm) · [晏峻峰](https://xxgc.hnucm.edu.cn/info/1036/2517.htm) | [刘青萍](https://xxgc.hnucm.edu.cn/info/1036/3985.htm) · [李阳](https://xxgc.hnucm.edu.cn/info/1036/6061.htm) · [肖晓霞](https://xxgc.hnucm.edu.cn/info/1036/3987.htm) · [韦昌法](https://xxgc.hnucm.edu.cn/info/1036/3990.htm) |
@@ -693,9 +693,9 @@
 
 <a name="catalog-topic-15"></a>
 
-## 山东（30）
+## 山东（32）
 
-### 山东中医药大学（21）
+### 山东中医药大学（22）
 
 - **魏本征** 山东中医药大学教授、博士生导师，医学信息工程学院院长。主持医学人工智能、中医图像分析和智慧诊疗。 [山东中医药大学医学信息工程学院] [博导 · 核查 2026-12-26](https://zxxy.sdutcm.edu.cn/info/1109/2430.htm) [[主页](https://zxxy.sdutcm.edu.cn/info/1109/2430.htm)]
 - **生慧** 山东中医药大学副教授、硕士生导师，医学信息工程学院副院长。研究医疗健康大数据与中医药智能化。 [山东中医药大学医学信息工程学院] [硕导 · 核查 2026-12-26](https://zxxy.sdutcm.edu.cn/info/1109/2445.htm) [[主页](https://zxxy.sdutcm.edu.cn/info/1109/2445.htm)]
@@ -718,17 +718,19 @@
 - **王苹苹** 副教授，研究中西医结合影像分析、模式识别和智能系统。青岛中医药科学院的导师目录列出医学影像与机器学习方向。 [山东中医药大学医学人工智能研究中心] [硕导 · 核查 2026-12-26](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) [[院所名录](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm)]
 - **王田虎** 院所硕导名录列为教授，侧重嵌入式健康设备和生物光子学，列出医学人工智能与智能装备两个方向。 [山东中医药大学青岛中医药科学院] [硕导 · 核查 2026-12-26](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) [[院所名录](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm)]
 - **张兴坊** 副教授，研究微纳光子学信息处理和传感器件。院所目录将其列在医学智能装备方向，可从这里找仪器与测量研究。 [山东中医药大学青岛中医药科学院] [硕导 · 核查 2026-12-26](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm) [[院所名录](https://qdacm.sdutcm.edu.cn/info/1129/1572.htm)]
+- **李运伦** 教授、博士生导师，研究高血压中医证候标准化及心血管病。校方记录了他参与扁仓升级研讨会的情况，讨论内容涉及主动问诊和多模态舌象资料。 [山东中医药大学] [博导 · 核查 2026-12-27](https://kycxtd.sdutcm.edu.cn/lylkycxtd/tdsxkxj.htm) [[导师介绍](https://kycxtd.sdutcm.edu.cn/lylkycxtd/tdsxkxj.htm)] [[研讨会](https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm)] [[研究生院](https://yjs.sdutcm.edu.cn/info/1159/3923.htm)]
 
-### 齐鲁工业大学（3）
-
-- **鹿文鹏** 齐鲁工业大学（山东省科学院）教授、博士生导师，自然语言处理与认知计算团队负责人。做医疗大语言模型与智能体，团队发布扁仓中医大模型。 [齐鲁工业大学（山东省科学院）] [博导 · 核查 2026-12-26](https://nlp.qlu.edu.cn/wenpeng_lu/) [[主页](https://nlp.qlu.edu.cn/wenpeng_lu/)] [[论文](https://arxiv.org/abs/2411.11027)] [[代码](https://github.com/QLU-NLP/BianCang)]
-- **王英龙** 齐鲁工业大学（山东省科学院）教授、博士生导师。做医学人工智能与高性能计算，与团队发布扁仓中医大模型。 [齐鲁工业大学（山东省科学院）] [博导 · 核查 2026-12-26](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm) [[主页](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm)] [[代码](https://github.com/QLU-NLP/BianCang)]
-- **管红娇** 齐鲁工业大学副教授、硕士生导师。研究医疗大模型，并参与扁仓的辨证与处方评测。 [齐鲁工业大学（山东省科学院）] [[论文](http://jsxb.scsc.cn/introlist_76/794.html)]
-
-### 山东中医药大学附属医院（2）
+### 山东中医药大学附属医院（3）
 
 - **邓华亮** 山东中医药大学附属医院院长。主持省级智汇岐黄大模型，面向名医经验和基层诊疗。 [山东中医药大学附属医院] [[新闻](http://ccpd.china.com.cn/2026-04/17/content_43401621.html)]
 - **齐向华** 济南。山东中医药大学附属医院博士生导师。创立系统辨证脉学，并牵头智能化脉诊仪。 [山东中医药大学附属医院] [[主页](https://www.sdutcm.edu.cn/info/1003/9618.htm)]
+- **王怡斐** 校方在扁仓联合研讨会报道中将王怡斐列为临床研究中心主任、副主任医师。她参与 CCL 2025 中医辨证与处方评测，署名单位为山东中医药大学附属医院。 [山东中医药大学附属医院] [[校方报道](https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm)] [[评测论文](https://aclanthology.org/2025.ccl-2.45/)] [[论文署名](https://aclanthology.org/2025.ccl-2.45.pdf)]
+
+### 齐鲁工业大学（3）
+
+- **鹿文鹏** 教授、博士生导师，带领齐鲁工业大学团队研发扁仓。是 CCL 2025 中医评测总结的通讯作者，也参与了结合症状与舌象预测药名的发明。校方主页列有课题、学生培养和毕业去向。 [齐鲁工业大学（山东省科学院）] [博导 · 核查 2026-12-26](https://nlp.qlu.edu.cn/wenpeng_lu/) [[主页](https://nlp.qlu.edu.cn/wenpeng_lu/)] [[论文](https://arxiv.org/abs/2411.11027)] [[代码](https://github.com/QLU-NLP/BianCang)] [[评测论文](https://aclanthology.org/2025.ccl-2.45/)] [[授权公告](https://patents.google.com/patent/CN121117287B/zh)] [[合作记录](https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm)]
+- **王英龙** 齐鲁工业大学（山东省科学院）教授、博士生导师。做医学人工智能与高性能计算，与团队发布扁仓中医大模型。 [齐鲁工业大学（山东省科学院）] [博导 · 核查 2026-12-26](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm) [[主页](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm)] [[代码](https://github.com/QLU-NLP/BianCang)]
+- **管红娇** 副教授、硕士生导师，研究医疗信息处理和大语言模型。参与中医辨证与药名推荐评测，也是舌象补全和草药推荐专利的发明人之一。校方在论文报道中列出她指导的硕士生。 [齐鲁工业大学（山东省科学院）] [硕导 · 核查 2026-12-27](https://nlp.qlu.edu.cn/2026/0201/c12219a272202/page.htm) [[论文](http://jsxb.scsc.cn/introlist_76/794.html)] [[校方介绍](https://nlp.qlu.edu.cn/2026/0201/c12219a272202/page.htm)] [[评测论文](https://aclanthology.org/2025.ccl-2.45/)] [[授权公告](https://patents.google.com/patent/CN121117287B/zh)] [[团队专利目录](https://nlp.qlu.edu.cn/wenpeng_lu/)]
 
 ### 华润东阿阿胶（1）
 

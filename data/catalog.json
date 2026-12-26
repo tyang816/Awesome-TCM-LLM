@@ -12033,7 +12033,7 @@
       "year": 2026,
       "date": "2026.06.12",
       "venue": "CN120913881B",
-      "summary_zh": "用舌象、语音和问诊文本训练多模态中医大模型，输出初步中医分析。2026年6月12日授权。",
+      "summary_zh": "这项申请比较舌照、语音与问诊文本三类输入，再把它们交给多模态模型。可对照同一申请的公开与授权文本。",
       "orgs": [
         "深圳心语心言智能技术有限公司"
       ],
@@ -12042,12 +12042,32 @@
         "multimodal"
       ],
       "links": {
-        "专利": "https://eureka.patsnap.com/patent/CN120913881B"
+        "专利": "https://eureka.patsnap.com/patent/CN120913881B",
+        "CN120913881B": "https://patents.google.com/patent/CN120913881B/zh",
+        "CN120913881A": "https://patents.google.com/patent/CN120913881A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25",
+      "verified_at": "2026-12-27",
       "patent_family_id": "97547278",
-      "application_number": "CN202511042984.4A"
+      "application_number": "CN202511042984.4A",
+      "priority_date": "2025-07-28",
+      "filing_date": "2025-07-28",
+      "publication_date": "2026-06-12",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于多模态中医大语言模型的数据分析方法、系统、终端及介质",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "family_members": [
+        {
+          "publication": "CN120913881A",
+          "application_number": "CN202511042984.4A",
+          "date": "2025-11-07",
+          "source": "https://patents.google.com/patent/CN120913881A/zh"
+        }
+      ],
+      "inventors": [
+        "万军",
+        "秦兴德"
+      ]
     },
     {
       "id": "news-202512-30",
@@ -12262,7 +12282,7 @@
       "year": 2026,
       "date": "2026.05.29",
       "venue": "CN120913769B",
-      "summary_zh": "用大模型根据舌象生成病症描述并推荐药饮。2025年11月7日公开，2026年5月29日授权。",
+      "summary_zh": "方案用 BLIP-2 提取舌象信息，再由语言模型生成描述并匹配药饮。2025 年公开，2026 年公布授权文本。",
       "orgs": [
         "天大智图（天津）科技有限公司",
         "桂林电子科技大学"
@@ -12273,12 +12293,36 @@
         "prescription"
       ],
       "links": {
-        "专利": "https://patents.google.com/patent/CN120913769B/zh"
+        "专利": "https://patents.google.com/patent/CN120913769B/zh",
+        "CN120913769A": "https://patents.google.com/patent/CN120913769A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25",
+      "verified_at": "2026-12-27",
       "patent_family_id": "97550999",
-      "application_number": "CN202511060346.5A"
+      "application_number": "CN202511060346.5A",
+      "priority_date": "2025-07-30",
+      "filing_date": "2025-07-30",
+      "publication_date": "2026-05-29",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于多模态大模型的中医舌诊药饮推荐方法",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "family_members": [
+        {
+          "publication": "CN120913769A",
+          "application_number": "CN202511060346.5A",
+          "date": "2025-11-07",
+          "source": "https://patents.google.com/patent/CN120913769A/zh"
+        }
+      ],
+      "inventors": [
+        "杨巨成",
+        "王天元",
+        "贾勇哲",
+        "徐大为",
+        "刘建征",
+        "许明乐",
+        "王嫄"
+      ]
     },
     {
       "id": "pat-cn122508432",
@@ -18794,7 +18838,8 @@
         "ccl25-tcm-instruction",
         "ccl25-tcm-multitask",
         "person-lu-wenpeng",
-        "person-guan-hongjiao"
+        "person-guan-hongjiao",
+        "person-wang-yifei-sdutcm"
       ],
       "anthology_id": "2025.ccl-2.45"
     },
@@ -20945,7 +20990,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "齐鲁工业大学（山东省科学院）教授、博士生导师，自然语言处理与认知计算团队负责人。做医疗大语言模型与智能体，团队发布扁仓中医大模型。",
+      "summary_zh": "教授、博士生导师，带领齐鲁工业大学团队研发扁仓。是 CCL 2025 中医评测总结的通讯作者，也参与了结合症状与舌象预测药名的发明。校方主页列有课题、学生培养和毕业去向。",
       "orgs": [
         "齐鲁工业大学（山东省科学院）"
       ],
@@ -20956,13 +21001,22 @@
       "links": {
         "主页": "https://nlp.qlu.edu.cn/wenpeng_lu/",
         "论文": "https://arxiv.org/abs/2411.11027",
-        "代码": "https://github.com/QLU-NLP/BianCang"
+        "代码": "https://github.com/QLU-NLP/BianCang",
+        "评测论文": "https://aclanthology.org/2025.ccl-2.45/",
+        "授权公告": "https://patents.google.com/patent/CN121117287B/zh",
+        "合作记录": "https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "doctoral",
       "supervision_source": "https://nlp.qlu.edu.cn/wenpeng_lu/",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "tcm-tbosd",
+        "patent-cn121117287b",
+        "person-li-yunlun-sdutcm"
+      ],
+      "license_note": "Only public institutional roles, research activities and sources are listed. No current student openings or reuse rights inferred."
     },
     {
       "id": "person-zhang-junhua",
@@ -25069,7 +25123,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "齐鲁工业大学副教授、硕士生导师。研究医疗大模型，并参与扁仓的辨证与处方评测。",
+      "summary_zh": "副教授、硕士生导师，研究医疗信息处理和大语言模型。参与中医辨证与药名推荐评测，也是舌象补全和草药推荐专利的发明人之一。校方在论文报道中列出她指导的硕士生。",
       "orgs": [
         "齐鲁工业大学（山东省科学院）"
       ],
@@ -25078,10 +25132,22 @@
         "university"
       ],
       "links": {
-        "论文": "http://jsxb.scsc.cn/introlist_76/794.html"
+        "论文": "http://jsxb.scsc.cn/introlist_76/794.html",
+        "校方介绍": "https://nlp.qlu.edu.cn/2026/0201/c12219a272202/page.htm",
+        "评测论文": "https://aclanthology.org/2025.ccl-2.45/",
+        "授权公告": "https://patents.google.com/patent/CN121117287B/zh",
+        "团队专利目录": "https://nlp.qlu.edu.cn/wenpeng_lu/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "tcm-tbosd",
+        "patent-cn121117287b"
+      ],
+      "license_note": "Only public institutional roles, research activities and sources are listed. No current student openings or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://nlp.qlu.edu.cn/2026/0201/c12219a272202/page.htm",
+      "supervision_checked_at": "2026-12-27"
     },
     {
       "id": "person-qiao-tie",
@@ -66123,6 +66189,352 @@
         "validation": 200,
         "test": 500
       }
+    },
+    {
+      "id": "patent-cn121117287b",
+      "type": "patent",
+      "name": "基于语义驱动和舌象补全的草药推荐方法和系统",
+      "year": 2026,
+      "venue": "CN121117287B",
+      "date": "2026.02.06",
+      "tags": [
+        "patent",
+        "tongue",
+        "prescription",
+        "multimodal"
+      ],
+      "summary_zh": "当病例中的舌象信息不完整时，这项方案先处理图像偏差并补充缺失信息，再结合症状文字预测药名。公开与授权文本对应同一件申请。",
+      "links": {
+        "CN121117287B": "https://patents.google.com/patent/CN121117287B/zh",
+        "CN121117287A": "https://patents.google.com/patent/CN121117287A/zh",
+        "校方专利目录": "https://nlp.qlu.edu.cn/wenpeng_lu/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "97945186",
+      "application_number": "CN202511662496.3A",
+      "priority_date": "2025-11-13",
+      "filing_date": "2025-11-13",
+      "publication_date": "2026-02-06",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于语义驱动和舌象补全的草药推荐方法和系统",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "family_members": [
+        {
+          "publication": "CN121117287A",
+          "application_number": "CN202511662496.3A",
+          "date": "2025-12-12",
+          "source": "https://patents.google.com/patent/CN121117287A/zh"
+        }
+      ],
+      "inventors": [
+        "鹿文鹏",
+        "李一硕",
+        "张维玉",
+        "任晓强",
+        "管红娇",
+        "郑超群",
+        "王聪"
+      ],
+      "orgs": [
+        "Qilu University of Technology",
+        "National Supercomputing Center in Jinan"
+      ],
+      "related_ids": [
+        "person-lu-wenpeng",
+        "person-guan-hongjiao"
+      ]
+    },
+    {
+      "id": "patent-cn108182967a",
+      "type": "patent",
+      "name": "用舌苔图像特征预测药材",
+      "year": 2018,
+      "venue": "CN108182967A",
+      "date": "2018.06.19",
+      "tags": [
+        "patent",
+        "tongue",
+        "prescription"
+      ],
+      "summary_zh": "华南理工大学的申请把舌苔图像特征和药材编号分别转换为向量，再由神经网络学习对应关系。适合追溯早期舌象分类与推荐方法。",
+      "links": {
+        "CN108182967A": "https://patents.google.com/patent/CN108182967A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "62545940",
+      "application_number": "CN201711338966.6A",
+      "priority_date": "2017-12-14",
+      "filing_date": "2017-12-14",
+      "publication_date": "2018-06-19",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于深度神经网络的中医药材推荐方法",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "inventors": [
+        "文贵华",
+        "王科文"
+      ],
+      "orgs": [
+        "South China University of Technology"
+      ]
+    },
+    {
+      "id": "patent-cn116682536a",
+      "type": "patent",
+      "name": "改进 Bert4Rec 的中医药方推荐方法",
+      "year": 2023,
+      "venue": "CN116682536A",
+      "date": "2023.09.01",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "summary_zh": "华东师范大学的方案从症状集合和中药集合中遮蔽部分条目，再训练模型恢复它们。可以比较推荐系统怎样利用无顺序的输入。",
+      "links": {
+        "CN116682536A": "https://patents.google.com/patent/CN116682536A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "87788164",
+      "application_number": "CN202310539523.2A",
+      "priority_date": "2023-05-12",
+      "filing_date": "2023-05-12",
+      "publication_date": "2023-09-01",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于改进Bert4Rec的中医药方推荐方法",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "inventors": [
+        "岳文静",
+        "王晓玲",
+        "王乙乔",
+        "梅忆寒"
+      ],
+      "orgs": [
+        "East China Normal University"
+      ]
+    },
+    {
+      "id": "patent-cn116884567a",
+      "type": "patent",
+      "name": "结合舌象特征与处方库检索的中药推荐",
+      "year": 2023,
+      "venue": "CN116884567A",
+      "date": "2023.10.13",
+      "tags": [
+        "patent",
+        "tongue",
+        "prescription"
+      ],
+      "summary_zh": "电子科技大学的申请把舌照特征与已有处方库结合起来。文本还讨论剂量信息，不能直接拿它和只预测药名的任务比较。",
+      "links": {
+        "CN116884567A": "https://patents.google.com/patent/CN116884567A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "88256314",
+      "application_number": "CN202310871027.7A",
+      "priority_date": "2023-07-17",
+      "filing_date": "2023-07-17",
+      "publication_date": "2023-10-13",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于舌象特征的中药处方推荐方法",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "inventors": [
+        "钟利",
+        "张云",
+        "刘勇国",
+        "兰刚",
+        "朱嘉静",
+        "李巧勤"
+      ],
+      "orgs": [
+        "University of Electronic Science and Technology of China"
+      ]
+    },
+    {
+      "id": "patent-cn117216407b",
+      "type": "patent",
+      "name": "中药饮片开立辅助系统",
+      "year": 2024,
+      "venue": "CN117216407B",
+      "date": "2024.04.02",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "summary_zh": "方案从以往的饮片记录中学习输入顺序，在医生录入时提示候选项。应将录入辅助与从零生成整张处方分开比较。",
+      "links": {
+        "CN117216407B": "https://patents.google.com/patent/CN117216407B/zh",
+        "CN117216407A": "https://patents.google.com/patent/CN117216407A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "89037338",
+      "application_number": "CN202311386197.2A",
+      "priority_date": "2023-10-24",
+      "filing_date": "2023-10-24",
+      "publication_date": "2024-04-02",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种中药饮片的辅助开立方法、装置、设备及可读介质",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "family_members": [
+        {
+          "publication": "CN117216407A",
+          "application_number": "CN202311386197.2A",
+          "date": "2023-12-12",
+          "source": "https://patents.google.com/patent/CN117216407A/zh"
+        }
+      ],
+      "inventors": [
+        "鲁嵒",
+        "金林",
+        "刘智红",
+        "郭如意"
+      ],
+      "orgs": [
+        "Beijing Tongrentang Internet Hospital Management Co ltd"
+      ]
+    },
+    {
+      "id": "patent-cn122177413a",
+      "type": "patent",
+      "name": "结合四诊信息、知识图谱和大模型的辅助分析",
+      "year": 2026,
+      "venue": "CN122177413A",
+      "date": "2026.06.09",
+      "tags": [
+        "patent",
+        "tongue",
+        "multimodal",
+        "llm"
+      ],
+      "summary_zh": "舌象、面部图像和脉象先转换为结构化信息，再与主诉一起交给知识图谱和大模型分析。可跟踪图像和文字在哪一步汇合。",
+      "links": {
+        "CN122177413A": "https://patents.google.com/patent/CN122177413A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "100018149",
+      "application_number": "CN202610261672.0A",
+      "priority_date": "2026-03-05",
+      "filing_date": "2026-03-05",
+      "publication_date": "2026-06-09",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于深度学习的中医四诊辅助诊断方法、装置和设备",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "inventors": [
+        "段文强",
+        "李卫民"
+      ],
+      "orgs": [
+        "Wuhan Yixuan Technology Co ltd"
+      ]
+    },
+    {
+      "id": "patent-wo2023029500a1",
+      "type": "patent",
+      "name": "分别分析舌苔与舌质的图像推荐系统",
+      "year": 2023,
+      "venue": "WO2023029500A1",
+      "date": "2023.03.09",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "summary_zh": "先检查输入图像，再分开处理舌苔和舌质区域。国际公布与中国申请公开和授权文本共享优先权，按一组统计。",
+      "links": {
+        "WO2023029500A1": "https://patents.google.com/patent/WO2023029500A1/en",
+        "CN113707305A": "https://patents.google.com/patent/CN113707305A/zh",
+        "CN113707305B": "https://patents.google.com/patent/CN113707305B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "78656901",
+      "application_number": "PCT/CN2022/087522",
+      "priority_date": "2021-08-30",
+      "filing_date": "2022-04-18",
+      "publication_date": "2023-03-09",
+      "family_checked_at": "2026-12-27",
+      "original_title": "Health scheme recommendation method and apparatus based on deep learning, and device and medium",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "family_members": [
+        {
+          "publication": "CN113707305A",
+          "application_number": "CN202111005735.XA",
+          "date": "2021-11-26",
+          "source": "https://patents.google.com/patent/CN113707305A/zh"
+        },
+        {
+          "publication": "CN113707305B",
+          "application_number": "CN202111005735.XA",
+          "date": "2024-07-19",
+          "source": "https://patents.google.com/patent/CN113707305B/zh"
+        }
+      ],
+      "inventors": [
+        "蓝龙辉"
+      ],
+      "orgs": [
+        "Kang Jian Information Technology Shenzhen Co Ltd"
+      ]
+    },
+    {
+      "id": "person-wang-yifei-sdutcm",
+      "name": "王怡斐",
+      "orgs": [
+        "山东中医药大学附属医院"
+      ],
+      "type": "person",
+      "section": "医院",
+      "year": 2026,
+      "year_basis": "校方资料核查年",
+      "summary_zh": "校方在扁仓联合研讨会报道中将王怡斐列为临床研究中心主任、副主任医师。她参与 CCL 2025 中医辨证与处方评测，署名单位为山东中医药大学附属医院。",
+      "tags": [
+        "researcher",
+        "hospital"
+      ],
+      "links": {
+        "校方报道": "https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm",
+        "评测论文": "https://aclanthology.org/2025.ccl-2.45/",
+        "论文署名": "https://aclanthology.org/2025.ccl-2.45.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "license_note": "Only public institutional roles, research activities and sources are listed. No current student openings or reuse rights inferred.",
+      "related_ids": [
+        "tcm-tbosd"
+      ]
+    },
+    {
+      "id": "person-li-yunlun-sdutcm",
+      "name": "李运伦",
+      "orgs": [
+        "山东中医药大学"
+      ],
+      "type": "person",
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "校方资料核查年",
+      "summary_zh": "教授、博士生导师，研究高血压中医证候标准化及心血管病。校方记录了他参与扁仓升级研讨会的情况，讨论内容涉及主动问诊和多模态舌象资料。",
+      "tags": [
+        "mentor",
+        "university"
+      ],
+      "links": {
+        "导师介绍": "https://kycxtd.sdutcm.edu.cn/lylkycxtd/tdsxkxj.htm",
+        "研讨会": "https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm",
+        "研究生院": "https://yjs.sdutcm.edu.cn/info/1159/3923.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "license_note": "Only public institutional roles, research activities and sources are listed. No current student openings or reuse rights inferred.",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://kycxtd.sdutcm.edu.cn/lylkycxtd/tdsxkxj.htm",
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "person-lu-wenpeng"
+      ]
     }
   ]
 }

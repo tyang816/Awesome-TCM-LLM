@@ -1543,7 +1543,7 @@ pat-cn120299726:
 pat-cn120148827:
   summary_en: A pretrained large model fuses TCM syndrome knowledge with a Western pathology graph and proposes cardiovascular decisions that include Western drugs, Chinese herbal formulas, and non-drug measures. Published on 13 June 2025 and not yet granted.
 pat-cn120913881:
-  summary_en: Trains a multimodal TCM large model on tongue images, speech, and inquiry text, then outputs a preliminary TCM analysis. Granted on 12 June 2026.
+  summary_en: The proposed model uses tongue images, speech and interview text. The application and grant share a single filing.
 news-202512-30:
   summary_en: Guang'anmen Hospital reports that Guangyi Qizhi completed national deep-synthesis algorithm filing and describes itself as the first TCM hospital to do so.
 news-202510-30:
@@ -1565,7 +1565,7 @@ pat-cn121460113:
 pat-cn121562809:
   summary_en: Chunks TCM text, plans multi-hop paths on a knowledge graph, and trains a large model to generate a TCM question bank (published, not granted).
 pat-cn120913769:
-  summary_en: A multimodal model turns a tongue image into a condition description and a medicinal-drink recommendation. Published on 7 November 2025 and granted on 29 May 2026.
+  summary_en: The system uses BLIP-2 to encode tongue images before language generation and beverage matching. The application appeared in 2025 and the grant in 2026.
 pat-cn122508432:
   summary_en: Sends a small sample to a TCM-tuned large model for a preliminary quality check of a TCM knowledge graph (published, not granted).
 pat-cn119069137:
@@ -2442,7 +2442,7 @@ person-wang-xin:
   - College of Intelligence and Computing, Tianjin University
 person-lu-wenpeng:
   name_en: Wenpeng Lu
-  summary_en: Professor and doctoral supervisor at Qilu University of Technology (Shandong Academy of Sciences), leading the NLP and cognitive computing group. Works on medical LLMs and agents and released the TCM model BianCang.
+  summary_en: Professor and doctoral supervisor who led BianCang. Corresponding author of the Task 9 overview and a named inventor on a patent combining symptoms with tongue images. His university profile documents student outcomes.
   orgs_en:
   - Qilu University of Technology (Shandong Academy of Sciences)
 person-zhang-junhua:
@@ -3392,7 +3392,7 @@ person-deng-hualiang:
   - Affiliated Hospital of Shandong University of Traditional Chinese Medicine
 person-guan-hongjiao:
   name_en: Hongjiao Guan
-  summary_en: Associate professor and master's supervisor at Qilu University of Technology. Works on medical language models and BianCang evaluation for syndrome differentiation and prescriptions.
+  summary_en: Associate professor and master’s supervisor researching medical language models. Guan co-authored the Task 9 overview and is an inventor on the tongue-image completion patent. A team announcement documents supervision.
   orgs_en:
   - Qilu University of Technology (Shandong Academy of Sciences)
 person-qiao-tie:
@@ -8563,3 +8563,58 @@ ds-tcm-tbosd:
   orgs_en:
   - Qilu University of Technology (Shandong Academy of Sciences)
   - Affiliated Hospital of Shandong University of Traditional Chinese Medicine
+patent-cn121117287b:
+  name_en: Herb recommendation using semantic features and tongue image completion
+  title_en: Herb recommendation using semantic features and tongue image completion
+  summary_en: The proposed system addresses bias and missing tongue image information before combining it with symptom text to predict herbs. Both publications refer to a single Chinese filing.
+  orgs_en:
+  - Qilu University of Technology
+  - National Supercomputing Center in Jinan
+patent-cn108182967a:
+  name_en: Predicting herb labels from tongue coating images
+  title_en: Predicting herb labels from tongue coating images
+  summary_en: The application maps tongue coating features and herb codes into vectors and trains a neural network to relate the two.
+  orgs_en:
+  - South China University of Technology
+patent-cn116682536a:
+  name_en: Modified Bert4Rec for TCM herb sets
+  title_en: Modified Bert4Rec for TCM herb sets
+  summary_en: East China Normal University proposes masking and encoding symptom and herb sets to adapt a recommendation model to prescriptions.
+  orgs_en:
+  - East China Normal University
+patent-cn116884567a:
+  name_en: Retrieving prescription records using tongue features
+  title_en: Retrieving prescription records using tongue features
+  summary_en: The filing combines image features with a prescription collection. It also discusses dosage, which is outside herb-list-only benchmarks.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+patent-cn117216407b:
+  name_en: Assisting the entry of Chinese herbal prescriptions
+  title_en: Assisting the entry of Chinese herbal prescriptions
+  summary_en: The system uses prior records to suggest entries as a clinician types. This is a prescription entry aid, a distinct task from generating an entire list.
+  orgs_en:
+  - Beijing Tongrentang Internet Hospital Management Co ltd
+patent-cn122177413a:
+  name_en: Four-examination information, knowledge graphs and language models
+  title_en: Four-examination information, knowledge graphs and language models
+  summary_en: The application structures tongue, facial and pulse observations and combines them with a complaint narrative, a knowledge graph and a language model.
+  orgs_en:
+  - Wuhan Yixuan Technology Co ltd
+patent-wo2023029500a1:
+  name_en: Separate analysis of tongue coating and body for health recommendations
+  title_en: Separate analysis of tongue coating and body for health recommendations
+  summary_en: The proposed system checks a photograph before processing the coating and tongue body separately. One family links the PCT publication to the Chinese application and grant.
+  orgs_en:
+  - Kang Jian Information Technology Shenzhen Co Ltd
+person-wang-yifei-sdutcm:
+  name_en: Yifei Wang
+  title_en: Yifei Wang
+  summary_en: The university identified Wang as a clinical research centre director and associate chief physician at the BianCang workshop. The Task 9 overview lists her at the affiliated hospital.
+  orgs_en:
+  - Affiliated Hospital of Shandong University of Traditional Chinese Medicine
+person-li-yunlun-sdutcm:
+  name_en: Yunlun Li
+  title_en: Yunlun Li
+  summary_en: Professor and doctoral supervisor studying cardiovascular disease and standardisation of hypertension patterns. Li took part in the BianCang planning workshop on interview design and multimodal data.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine

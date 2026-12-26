@@ -2,11 +2,11 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 170 条题录，按主文献的公开或公告年份排列。已核对 169 条的同族编号，另有 1 条待核对。
+共 177 条题录，按主文献的公开或公告年份排列。已核对 176 条的同族编号，另有 1 条待核对。
 
-按主文献编号统计　CN 118 · KR 24 · US 12 · JP 6 · WO 5 · TW 3 · AU 1 · PL 1
+按主文献编号统计　CN 124 · KR 24 · US 12 · JP 6 · WO 6 · TW 3 · AU 1 · PL 1
 
-含同族链接可查到 259 个不同的文献号　CN 144 · KR 36 · US 33 · WO 13 · JP 12 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+含同族链接可查到 272 个不同的文献号　CN 156 · KR 36 · US 33 · WO 14 · JP 12 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 Publication numbers include linked family members. Search for a publication or family ID below. Each family counts once in the catalogue.
 
@@ -17,7 +17,7 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2026"></a>
 
 <details>
-<summary>2026 · 72</summary>
+<summary>2026 · 74</summary>
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 申请人为北京大学、北京博雅全健智算科技有限公司，发明人刘宏志、郭晓爽、栗琳、丁亮、吴中海（2026年10月10日申请，2026年12月15日公开）。基于症状共现超图、中药共现超图及症状-中药二部图结合中药属性嵌入进行多视图融合，生成潜在证候表征并输出中药推荐结果，缓解处方高阶信息丢失和低频中药表示稀疏问题。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 申请人在 Google Patents 上显示为 Jiangxi University of Traditional Chinese Medicine（江西中医药大学），发明人徐焕华、杨昕、杨明、青贤等。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]
@@ -64,10 +64,11 @@ Publication numbers include linked family members. Search for a publication or f
 - [*CN122364665A*] **一种基于大语言模型的中医古籍症状标准化处理方法** 用大语言模型从中医古籍切片识别候选症状，并映射到标准症状语义场完成术语标准化（公开，未授权） [黑龙江中医药大学] 同族 100429479 [[专利](https://patents.google.com/patent/CN122364665A/zh)]
 - [*CN122245713A*] **基于大语言模型的中医智能问诊方法及系统** 从多模态问诊数据解析问诊意图，再用双路径检索中医知识，生成问诊结果（公开，未授权） [深圳市蓝宇飞扬科技有限公司] 同族 100131570 [[专利](https://patents.google.com/patent/CN122245713A/zh)]
 - [*WO2026124215A1*] **一种基于大模型的中医辅助诊疗系统** PCT 国际专利申请 PCT/CN2025/137760（公开号 WO2026124215A1），申请人在 Google Patents 上显示为清华大学（Tsinghua University）与博奥生物（CapitalBio Corp），发明人刘遥峰、侯佩云、张彩丽、程京。 [清华大学，博奥生物] 同族 100052371 [[公开](https://patents.google.com/patent/WO2026124215A1/zh)] [[同族记录](https://patents.google.com/patent/WO2026124215A1/en)] [[CN122201701A](https://patents.google.com/patent/CN122201701A/en)]
-- [*CN120913881B*] **基于多模态中医大语言模型的数据分析方法、系统、终端及介质** 用舌象、语音和问诊文本训练多模态中医大模型，输出初步中医分析。2026年6月12日授权。 [深圳心语心言智能技术有限公司] 同族 97547278 [[专利](https://eureka.patsnap.com/patent/CN120913881B)]
+- [*CN120913881B*] **基于多模态中医大语言模型的数据分析方法、系统、终端及介质** 这项申请比较舌照、语音与问诊文本三类输入，再把它们交给多模态模型。可对照同一申请的公开与授权文本。 [深圳心语心言智能技术有限公司] 同族 97547278 [[专利](https://eureka.patsnap.com/patent/CN120913881B)] [[CN120913881B](https://patents.google.com/patent/CN120913881B/zh)] [[CN120913881A](https://patents.google.com/patent/CN120913881A/zh)]
+- [*CN122177413A*] **结合四诊信息、知识图谱和大模型的辅助分析** 舌象、面部图像和脉象先转换为结构化信息，再与主诉一起交给知识图谱和大模型分析。可跟踪图像和文字在哪一步汇合。 [Wuhan Yixuan Technology Co ltd] 同族 100018149 [[CN122177413A](https://patents.google.com/patent/CN122177413A/zh)]
 - [*CN122135923A*] **辅助诊断结果和参考处方生成方法、装置、介质及计算机设备** 病历和诊疗思路各走向量与文本两路，四路召回后融合排序，由大模型生成中医诊断、证型、西医诊断和中药处方。2026年6月2日公开，尚未授权。 [浙江固生智能科技有限公司] 同族 99946486 [[专利](https://eureka.patsnap.com/patent/CN122135923A)]
 - [*CN122135936A*] **一种面向中医方剂推荐的知识图谱大模型问答方法及系统** 用中文指令大语言模型编码病历语义，与动态中医知识图谱的图向量做门控融合，推荐方剂并生成问答结果（公开，未授权） [北京科技大学] 同族 99946910 [[专利](https://patents.google.com/patent/CN122135936A/zh)]
-- [*CN120913769B*] **基于多模态大模型的中医舌诊药饮推荐方法** 用大模型根据舌象生成病症描述并推荐药饮。2025年11月7日公开，2026年5月29日授权。 [天大智图（天津）科技有限公司，桂林电子科技大学] 同族 97550999 [[专利](https://patents.google.com/patent/CN120913769B/zh)]
+- [*CN120913769B*] **基于多模态大模型的中医舌诊药饮推荐方法** 方案用 BLIP-2 提取舌象信息，再由语言模型生成描述并匹配药饮。2025 年公开，2026 年公布授权文本。 [天大智图（天津）科技有限公司，桂林电子科技大学] 同族 97550999 [[专利](https://patents.google.com/patent/CN120913769B/zh)] [[CN120913769A](https://patents.google.com/patent/CN120913769A/zh)]
 - [*CN122117314A*] **一种基于大语言模型的智能针灸诊断Agent系统及诊断方法** 针灸知识库 + 图谱 + 向量检索 + 重排序，LLM 智能体分类问题并主动追问（公开，未授权） [河南工业大学] 同族 99881649 [[专利](https://eureka.patsnap.com/patent/CN122117314A)]
 - [*CN122091073A*] **一种基于多任务联合优化的中药处方生成方法与装置** 预训练大模型做自回归处方序列 + 草药集合预测，照顾低频药（公开，未授权） [杭州电子科技大学] 同族 99858398 [[专利](https://eureka.patsnap.com/patent/CN122091073A)]
 - [*CN122050861A*] **基于大模型结合双通道检索的中医智慧诊疗平台构建方法** LLM+中医知识图谱双通道检索，面向名医经验传承与处方生成（公开，未授权） [上海中医药大学附属岳阳中西医结合医院，上海市皮肤病医院] 同族 99729173 [[专利](https://patents.google.com/patent/CN122050861A/zh)]
@@ -83,6 +84,7 @@ Publication numbers include linked family members. Search for a publication or f
 - [*CN121562809A*] **一种基于动态语义分块、知识图谱与多跳路径规划的中医大语言模型AI题库智能生成方法及系统** 对中医文本做语义分块和知识图谱多跳路径，再训练大语言模型生成中医题库（公开，未授权） [北京安戈普罗科技有限公司] 同族 98796443 [[专利](https://patents.google.com/patent/CN121562809A/zh)]
 - [*CN121524286A*] **一种心血管疾病的基于针灸诊疗知识图谱的智能问答系统** 构建心血管疾病针灸诊疗知识图谱，结构化查询结果交云端大语言模型润色；查不到时由大语言模型直接作答并提示仅供参考。 [天津中医药大学第一附属医院，江汉大学] 同族 98732689 [[专利](https://patents.google.com/patent/CN121524286A/zh)] [[同族记录](https://patents.google.com/patent/CN121524286A/en)]
 - [*CN121506450A*] **基于多模态数据融合的中医智能诊断系统及方法** 终端分别采集舌部图像和手部生物电信号。系统把两类特征归一化后一起送入证型分类模型。 [Yishuotang Hebei Xiong'an Technology Co ltd] 同族 98664522 [[CN121506450A](https://patents.google.com/patent/CN121506450A/zh)]
+- [*CN121117287B*] **基于语义驱动和舌象补全的草药推荐方法和系统** 当病例中的舌象信息不完整时，这项方案先处理图像偏差并补充缺失信息，再结合症状文字预测药名。公开与授权文本对应同一件申请。 [Qilu University of Technology，National Supercomputing Center in Jinan] 同族 97945186 [[CN121117287B](https://patents.google.com/patent/CN121117287B/zh)] [[CN121117287A](https://patents.google.com/patent/CN121117287A/zh)] [[校方专利目录](https://nlp.qlu.edu.cn/wenpeng_lu/)]
 - [*CN121480736A*] **基于知识蒸馏与强化学习的肿瘤中医智能处方推荐方法及系统** GPT-4o 教师蒸馏 Qwen 学生，再 DPO，做可解释的肿瘤中医处方（公开，未授权） [南京中医药大学] 同族 98624632 [[专利](https://patents.google.com/patent/CN121480736A/zh)]
 - [*CN121460056A*] **一种基于人工智能的方剂配制方法、系统、介质和设备** 用大语言模型从医案实体判定病名与证型并生成初步方剂，再由大语言模型评分，未达标则按结构化建议重新生成。 [中国计量大学] 同族 98588111 [[专利](https://patents.google.com/patent/CN121460056A/zh)] [[同族记录](https://patents.google.com/patent/CN121460056A/en)]
 - [*CN121460113A*] **一种基于中医语言大模型的中医智能分析方法及系统** 用LoRA微调得到中医语言大模型，按证型和主诉输出方剂（公开，未授权） [杭州轩岐智能科技有限公司，浙江中医药大学附属第三医院，北京航空航天大学] 同族 98576310 [[专利](https://patents.google.com/patent/CN121460113A/zh)]
@@ -138,7 +140,7 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2024"></a>
 
 <details>
-<summary>2024 · 19</summary>
+<summary>2024 · 20</summary>
 
 - [*CN119149754A*] **基于大模型和知识图谱的中医药方剂配伍方法及装置** 中医药大模型与知识图谱协同做方剂配伍（公开，未授权） [天津大学，天大智图（天津）科技] 同族 93809237 [[专利](https://patents.google.com/patent/CN119149754A/zh)]
 - [*CN119069137A*] **利用AI大模型进行舌象分析的方法及装置** 在中医舌诊场景用AI大模型按体质、症状和综合解读做舌象分析（公开，未授权） [深圳伯德睿捷健康科技有限公司] 同族 93633026 [[专利](https://patents.google.com/patent/CN119069137A/zh)]
@@ -157,6 +159,7 @@ Publication numbers include linked family members. Search for a publication or f
 - [*CN118098506A*] **一种基于大语言模型的针灸辅助诊疗和模型评价的方法** 用标注症状和穴位操作的数据微调ChatGLM3-6B，输出针灸方案，并用句子相似度评价生成结果（公开，未授权） [东北大学] 同族 91141986 [[专利](https://patents.google.com/patent/CN118098506A/zh)]
 - [*CN118070907A*] **一种基于大语言模型的中医客服回复系统** 用同义词增广中医资料并训练Transformer大语言模型，微调后解析客户请求并生成回复；该申请于2024-07-09授权为CN118070907B [卓世智星（天津）科技有限公司] 同族 91102162 [[专利](https://patents.google.com/patent/CN118070907A/zh)]
 - [*US20240138771A1*] **从反向脉波识别可用信号区间** 先识别反向脉波，再限定用于判断脉象的信号范围，重点是信号筛选。 [友达光电] 同族 86887761 [[专利](https://patents.google.com/patent/US20240138771A1/en)] [[CN116327156B](https://patents.google.com/patent/CN116327156B/zh)] [[TWI838937B](https://patents.google.com/patent/TWI838937B/zh)]
+- [*CN117216407B*] **中药饮片开立辅助系统** 方案从以往的饮片记录中学习输入顺序，在医生录入时提示候选项。应将录入辅助与从零生成整张处方分开比较。 [Beijing Tongrentang Internet Hospital Management Co ltd] 同族 89037338 [[CN117216407B](https://patents.google.com/patent/CN117216407B/zh)] [[CN117216407A](https://patents.google.com/patent/CN117216407A/zh)]
 - [*CN117786590A*] **以大语言模型为先验的智能中医系统** 先用语言模型整理问诊文本，再提取语义信息，用于分析证候和病因。文献于 2024 年 3 月 29 日公开。 [上海源庐加佳信息科技有限公司] 同族 90397018 [[专利](https://patents.google.com/patent/CN117786590A/zh)]
 - [*CN117493579A*] **一种基于大语言模型的中医知识图谱构建方法** 用大语言模型从中医文本抽取命名实体和实体关系，按相似度融合后生成中医知识图谱（公开，未授权） [同济大学] 同族 89668816 [[专利](https://patents.google.com/patent/CN117493579A/zh)]
 
@@ -165,13 +168,16 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 5</summary>
+<summary>2023 · 8</summary>
 
+- [*CN116884567A*] **结合舌象特征与处方库检索的中药推荐** 电子科技大学的申请把舌照特征与已有处方库结合起来。文本还讨论剂量信息，不能直接拿它和只预测药名的任务比较。 [University of Electronic Science and Technology of China] 同族 88256314 [[CN116884567A](https://patents.google.com/patent/CN116884567A/zh)]
 - [*KR20230141175A*] **基于机器学习的经穴位置识别系统及方法** 把不同部位的人体图像转换到统一尺度，再用卷积网络学习图像与标准经穴位置之间的对应关系。 [부경대학교 산학협력단] 同族 88292304 [[KR20230141175A](https://patents.google.com/patent/KR20230141175A/ko)] [[KR102687411B1](https://patents.google.com/patent/KR102687411B1/ko)]
+- [*CN116682536A*] **改进 Bert4Rec 的中医药方推荐方法** 华东师范大学的方案从症状集合和中药集合中遮蔽部分条目，再训练模型恢复它们。可以比较推荐系统怎样利用无顺序的输入。 [East China Normal University] 同族 87788164 [[CN116682536A](https://patents.google.com/patent/CN116682536A/zh)]
 - [*CN116680412A*] **一种基于知识图谱的中医处方推荐方法** 从医案描述出发，把病情、体质、药性和功效放到同一张知识图谱中，用图卷积和多头注意力对候选处方排序。 [Henan University of Science and Technology] 同族 87786931 [[CN116680412A](https://patents.google.com/patent/CN116680412A/zh)] [[US20240412838A1](https://patents.google.com/patent/US20240412838A1/en)] [[CN116680412B](https://patents.google.com/patent/CN116680412B/zh)]
 - [*TW202329877A*] **用三色光在桡动脉处采集脉象** 依次采集红光、红外光和绿光的光电容积脉搏波，便于与压力传感器路线对照。 [宏正自動科技股份有限公司] 同族 86670246 [[专利](https://patents.google.com/patent/TW202329877A/zh)] [[CN116548915B](https://patents.google.com/patent/CN116548915B/zh)] [[JP7542047B2](https://patents.google.com/patent/JP7542047B2/ja)] [[TWI790907B](https://patents.google.com/patent/TWI790907B/zh)]
 - [*KR20230099938A*] **从临床资料中学习辨证分组** 文献介绍用自动编码器提取特征，再通过聚类研究证型分组。附同族后续文本，可对照方法表述。 [경희대학교 산학협력단] 同族 87159231 [[专利](https://patents.google.com/patent/KR20230099938A/ko)] [[KR102766044B1](https://patents.google.com/patent/KR102766044B1/en)]
 - [*PL242569B1*] **无线电刺激装置与穴位定位** 介绍多点电极、电子开关和无线装置如何配合进行位置识别与显示。可从波兰文本追到对应的欧洲和国际公开记录。 [Wroclaw Medical University] 同族 77613575 [[专利](https://patents.google.com/patent/PL242569B1/en)] [[EP4114513A4](https://patents.google.com/patent/EP4114513A4/en)] [[WO2021177845A1](https://patents.google.com/patent/WO2021177845A1/en)] [[PL433134A1](https://patents.google.com/patent/PL433134A1/en)]
+- [*WO2023029500A1*] **分别分析舌苔与舌质的图像推荐系统** 先检查输入图像，再分开处理舌苔和舌质区域。国际公布与中国申请公开和授权文本共享优先权，按一组统计。 [Kang Jian Information Technology Shenzhen Co Ltd] 同族 78656901 [[WO2023029500A1](https://patents.google.com/patent/WO2023029500A1/en)] [[CN113707305A](https://patents.google.com/patent/CN113707305A/zh)] [[CN113707305B](https://patents.google.com/patent/CN113707305B/zh)]
 
 </details>
 
@@ -222,9 +228,10 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2018"></a>
 
 <details>
-<summary>2018 · 2</summary>
+<summary>2018 · 3</summary>
 
 - [*CN108553081A*] **一种基于舌苔图像的诊断系统** 把拍摄环境和图像一起记录，用成对的数据训练模型，研究环境差异对舌苔图像判读的影响。 [BOE Technology Group Co Ltd] 同族 63529578 [[CN108553081A](https://patents.google.com/patent/CN108553081A/zh)] [[US20190200918A1](https://patents.google.com/patent/US20190200918A1/en)] [[US11471095B2](https://patents.google.com/patent/US11471095B2/en)] [[CN108553081B](https://patents.google.com/patent/CN108553081B/zh)]
+- [*CN108182967A*] **用舌苔图像特征预测药材** 华南理工大学的申请把舌苔图像特征和药材编号分别转换为向量，再由神经网络学习对应关系。适合追溯早期舌象分类与推荐方法。 [South China University of Technology] 同族 62545940 [[CN108182967A](https://patents.google.com/patent/CN108182967A/zh)]
 - [*TW201806551A*] **脉搏信号分解和频谱量化** 把一段脉搏信号拆成多组特征，分别投影到频谱并量化。可据此追踪早期脉象特征工程。 [華邦電子股份有限公司] 同族 58766134 [[专利](https://patents.google.com/patent/TW201806551A/zh)] [[TWI573562B](https://patents.google.com/patent/TWI573562B/zh)]
 
 </details>
