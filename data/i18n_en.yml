@@ -2251,7 +2251,8 @@ tcm-tbosd:
 tcm-dili-signals:
   summary_en: Uses adverse-reaction monitoring data to look for new risk signals and susceptibility factors in traditional Chinese medicine–induced liver injury. The journal page publishes the article and does not release case rows.
 sasang-fusion:
-  summary_en: KIOM fused face images, body shape, voice, and questionnaires from 2,973 patients at 23 Korean-medicine clinics to classify Sasang constitution. Test accuracy was 64.0% for men and 55.2% for women. The images and questionnaires are not publicly posted.
+  summary_en: The study collected data from 2,973 people across 23 clinics. Separate models for face, body shape, voice and questionnaires were combined. The paper documents storage in KCMB. Test accuracy was 64.0% for men and 55.2% for women.
+  name_en: Development of an integrated Sasang constitution diagnosis method using face, body shape, voice, and questionnaire information
 sasang-face-geom:
   summary_en: Selects distances, angles, and distance ratios from facial photographs to distinguish Sasang constitution. The abstract counts 1,225 distance features, 61,250 angle features, and 749,700 ratio features. The photographs are not public.
 constitution-body-image:
@@ -6638,7 +6639,7 @@ paper-pmid-32680474:
   summary_en: The authors explain the 2020 TCM extension of the WHO trial registration dataset, with examples for checking record completeness.
 paper-pmid-42368505:
   name_en: Protocol for a Radial Pulse-Based Vascular Age Index Integrated with Traditional Korean Medicine Pulse Diagnosis
-  summary_en: This protocol describes a vascular age index using radial pulse signals and Korean medicine pulse assessment. It does not establish performance.
+  summary_en: The protocol plans bilateral radial pulse recordings and comparisons with traditional pulse features and vascular measures. Performance estimates await validation.
 paper-pmid-43126290:
   name_en: Self-reported large language model use and hallucination experiences among Korean medicine doctors in a cross-sectional survey
   summary_en: A survey asks Korean medicine doctors about LLM use and perceived hallucinations. Self-reported experiences cannot establish the model error rate.
@@ -6821,16 +6822,16 @@ paper-pmid-37443508:
   summary_en: A prospective registry protocol plans to study links between pattern assessments and recorded point selections across 15 Korean medicine clinics. It does not report comparative outcomes.
 paper-pmid-36852049:
   name_en: Compound-level identification of sasang constitution type-specific personalized herbal medicine using data science approach
-  summary_en: Five classifiers examine whether chemical profiles of herbal medicines distinguish Sasang categories. Clustering explores which components occur together across the records.
+  summary_en: Five classifiers and clustering were applied to compound information to study herbal categories. The unit of analysis is the herb. No patient classification follows from this result.
 paper-pmid-36358954:
   name_en: A Machine Learning Approach for Recommending Herbal Formulae with Enhanced Interpretability and Applicability
-  summary_en: The study uses LIME to explain rankings. In cases with incomplete symptom records, the recorded prescription ranked first 35% of the time and in the top three 89% of the time. These metrics measure agreement with records.
+  summary_en: The team selected 973 KDC patients and evaluated the model separately on 23 published cases. LIME identifies features contributing to individual predictions. The outcome concerns prescribing patterns.
 paper-pmid-36359575:
   name_en: 'Comparison of Concordance between Chuna Manual Therapy Diagnostic Methods (Palpation, X-ray, Artificial Intelligence Program) in Lumbar Spine: An Exploratory, Cross-Sectional Clinical Study'
   summary_en: Among 100 participants, expert readers had the highest within-group agreement, followed by non-experts with AI. The comparison measures agreement among readers and cannot establish standalone AI accuracy.
 paper-pmid-33665087:
   name_en: Machine learning-based prediction of Sasang constitution types using comprehensive clinical information and identification of key features for diagnosis
-  summary_en: Four classifiers were compared on multicenter Sasang records. Body measurements, personality and cold–heat information contributed to classification. The best model’s mean F1 was about 0.60.
+  summary_en: The authors compared four classifiers in cross-validation. Extremely randomized trees achieved an overall F1 of 0.60 ± 0.060. Feature importance describes model use, with external performance still to be tested.
 paper-pmid-42253198:
   name_en: A Multimodal Deep Learning Model for Objective Identification of Sub-health Status in Traditional Chinese Medicine
   summary_en: The study compares a three-image classifier with a version that uses Qwen2.5 and structured prompts to incorporate expert knowledge. Tongue, face and thermal images came from 1,389 participants.
@@ -7974,7 +7975,7 @@ paper-pmid-20647520:
   summary_en: An early Korean medicine ontology connects scientific names, plant parts and traditional terms. The legacy file address needs a separate availability check.
 paper-pmid-36142090:
   name_en: Machine Learning Applications for the Development of a Questionnaire to Identify Sasang Constitution Typology
-  summary_en: The study groups 47 selected questionnaire items into six clusters using similarity measures. It addresses redundancy and survey design in Sasang constitutional medicine.
+  summary_en: The authors used feature selection, hierarchical clustering and multiple correspondence analysis to study the questionnaire. The six clusters describe 47 selected questions.
 paper-pmid-40342857:
   name_en: 'Cross-modal attention model integrating tongue images and descriptions: a novel intelligent TCM approach for pathological organ diagnosis'
   summary_en: Image and text encoders are connected by cross-modal attention. Check whether descriptions reveal class labels and how examples were split for testing.
@@ -8267,7 +8268,8 @@ paper-pmid-34190462:
 paper-pmid-33628316:
   summary_en: Compares six machine learning approaches in 2,871 participants to study the contribution of Sasang constitution to metabolic syndrome prediction.
 paper-pmid-36360589:
-  summary_en: An exploratory Sasang constitution study uses feature networks, participant networks and entropy ranking to examine associations among variables.
+  summary_en: The study distinguishes a feature network from a patient network. Statistical and entropy ranking inform the analysis of separation between groups. The findings are exploratory.
+  name_en: Exploratory Analysis of the Sasang Constitution by Combining Network Analysis and Information Entropy
 paper-pmid-35400163:
   summary_en: Protocol for a systematic review of Sasang constitution and metabolic risk. It specifies international and Korean databases and selection rules without pooled results.
 pat-jp2015016268a:
@@ -9921,3 +9923,30 @@ person-wku-woo-hyeonjun:
   name_en: Hyeonjun Woo
   orgs_en:
   - Wonkwang University
+paper-pmid-27087820:
+  summary_en: The authors counted co-occurrences in 92 prescriptions from the Pung chapter of Donguibogam. Table 1 gives frequencies and Table 2 reviews evidence for 13 candidates. These are research leads.
+  name_en: 'An Analysis of the Combination Frequencies of Constituent Medicinal Herbs in Prescriptions for the Treatment of Stroke in Korean Medicine: Determination of a Group of Candidate Prescriptions for Universal Use'
+paper-pmid-26875630:
+  summary_en: The authors compared a MEDLINE subject-heading search with random selection. Similarities among publications cannot establish clinical interchangeability.
+  name_en: 'A data mining approach to selecting herbs with similar efficacy: Targeted selection methods based on medical subject headings (MeSH)'
+paper-pmid-31970024:
+  summary_en: A survey compares clinicians’ needs with available electronic chart functions. The authors identify terminology, prescription coding, preparation and units as prerequisites for interoperability.
+  name_en: Trends and Future Direction of the Clinical Decision Support System in Traditional Korean Medicine
+paper-pmid-25887924:
+  summary_en: The 2015 description covers 3,711 participants from 24 clinics, including questionnaires and physical measurements. Eligibility limits generalization. Counts refer to the reported period.
+  name_en: Constitutional multicenter bank linked to Sasang constitutional phenotypic data
+paper-pmid-22792124:
+  summary_en: A study of 2,677 participants across 23 clinics fitted body-shape models by sex. Class performance varied, making the class-specific and probability-stratified results particularly useful.
+  name_en: Predicting sasang constitution using body-shape information
+paper-pmid-24200041:
+  summary_en: Researchers kept sentence recordings from 2,341 speakers, extracted 21 features and applied LASSO. Comparisons with a longer recording protocol illustrate the trade-off between input length and performance.
+  name_en: A practical approach to Sasang constitutional diagnosis using vocal features
+paper-pmid-29317897:
+  summary_en: The revision of the 2012 approach changes variable selection and accounts for age and class balance in data splitting. Reported gains concern sensitivity in specific subgroups.
+  name_en: Modification of the Integrated Sasang Constitutional Diagnostic Model
+ds-kiom-kcmb:
+  summary_en: The KCMB report describes 3,711 people at 24 sites. An earlier fusion study documents storage in KCMB and reports 2,973 people at 23 sites. The populations must be counted separately. Individual records were not verified as public.
+  name_en: Korea Constitutional Multicenter Bank (KCMB)
+ds-kdc-formula-study:
+  summary_en: This study selected 973 patients and 54 symptoms from a 2013–2015 observational study at ten clinics. The paper requires KDC and KIOM committee permission. Current intake is unverified.
+  name_en: KDC cohort for formula prediction

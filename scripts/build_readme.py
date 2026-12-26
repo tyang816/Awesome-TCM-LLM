@@ -1391,6 +1391,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[{t('东医宝鉴', 'Donguibogam')}]({classical}) · "
                      f"[{t('韩医检索', 'Korean retrieval')}]({retrieval}) | "
                      f"[{t('比较语料、版本与评测', 'Compare corpora, releases and tasks')}]({guide}) |")
+    training = index.get("paper-pmid-42319862", {}).get("links", {}).get("DOI")
+    readers = index.get("paper-pmid-36359575", {}).get("links", {}).get("DOI")
+    if training and readers:
+        guide = "data/research/2026-12-27-rehabilitation-and-cohorts.md"
+        lines.append(f"| {t('评估针灸与推拿训练', 'Assess acupuncture and Tuina training')} | "
+                     f"[CME-AQA]({training}) · [{t('读片一致性', 'Reader agreement')}]({readers}) | "
+                     f"[{t('核对文件、样本和评分', 'Files, cohorts and measures')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

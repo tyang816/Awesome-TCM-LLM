@@ -20034,7 +20034,7 @@
       "type": "resource",
       "year": 2012,
       "venue": "BMC Complementary and Alternative Medicine",
-      "summary_zh": "韩国韩医学研究院在 23 家韩医诊所收集 2973 名患者的面像、体型、声音和问卷，分别建四象体质模型后再融合。测试集男性准确率 64.0%，女性 55.2%。图像和问卷没有公开下载。",
+      "summary_zh": "研究从 23 家机构收集 2,973 人的面像、体型、声音和问卷信息，分别建模再融合。论文明确记录临床资料存入 KCMB。测试集男性准确率为 64.0%，女性为 55.2%。",
       "tags": [
         "multimodal"
       ],
@@ -20042,10 +20042,29 @@
         "Korea Institute of Oriental Medicine"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/1472-6882-12-85"
+        "DOI": "https://doi.org/10.1186/1472-6882-12-85",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22762505/",
+        "研究方法": "https://link.springer.com/article/10.1186/1472-6882-12-85"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "paper_title": "Development of an integrated Sasang constitution diagnosis method using face, body shape, voice, and questionnaire information",
+      "authors": [
+        "Jun-Hyeong Do",
+        "Eunsu Jang",
+        "Boncho Ku",
+        "Jun-Su Jang",
+        "Honggie Kim",
+        "Jong Yeol Kim"
+      ],
+      "first_author": "Jun-Hyeong Do",
+      "pmid": "22762505",
+      "doi": "10.1186/1472-6882-12-85",
+      "first_publication_date": "2012-07-04",
+      "related_ids": [
+        "ds-kiom-kcmb",
+        "paper-pmid-29317897"
+      ]
     },
     {
       "id": "sasang-face-geom",
@@ -50556,23 +50575,40 @@
     {
       "id": "paper-pmid-42368505",
       "name": "Protocol for a Radial Pulse-Based Vascular Age Index Integrated with Traditional Korean Medicine Pulse Diagnosis",
-      "title_zh": "韩医脉诊与桡动脉信号结合的研究方案",
+      "title_zh": "把脉象与血管年龄指标放在一起研究的方案",
       "type": "resource",
       "year": 2026,
-      "venue": "J Pharmacopuncture",
+      "venue": "Journal of Pharmacopuncture",
       "doi": "10.3831/kpi.2026.29.2.155",
-      "summary_zh": "作者提出把桡动脉脉搏信号与韩医脉诊结合，研究血管年龄指标。论文报告研究方案，尚不能据此判断效果。",
+      "summary_zh": "作者计划在同一次观察中记录双侧桡动脉信号，对照传统脉诊特征和血管指标。文章描述后续验证计划，尚不能提供指标性能。",
       "tags": [
         "multimodal",
         "east-asian-tm",
-        "protocol"
+        "protocol",
+        "pulse"
       ],
       "links": {
         "DOI": "https://doi.org/10.3831/kpi.2026.29.2.155",
-        "Europe PMC": "https://europepmc.org/article/MED/42368505"
+        "Europe PMC": "https://europepmc.org/article/MED/42368505",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42368505/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13303343/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "paper_title": "Protocol for a Radial Pulse-Based Vascular Age Index Integrated with Traditional Korean Medicine Pulse Diagnosis",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Hyun-Joo Oh",
+        "Jun-Sang Yu"
+      ],
+      "first_author": "Hyun-Joo Oh",
+      "pmid": "42368505",
+      "first_publication_date": "2026-06-01",
+      "license_note": "Europe PMC article tag: CC BY-NC. Underlying texts, software and data require separate checks.",
+      "volume": "29",
+      "issue": "2",
+      "pages": "155-161",
+      "publication_type": "protocol"
     },
     {
       "id": "paper-pmid-43126290",
@@ -52160,48 +52196,90 @@
     {
       "id": "paper-pmid-36852049",
       "name": "Compound-level identification of sasang constitution type-specific personalized herbal medicine using data science approach",
-      "title_zh": "方药的成分信息能否反映韩医四象分类",
+      "title_zh": "药材成分信息能否区分四象用药类别？",
       "type": "resource",
       "year": 2023,
       "venue": "Heliyon",
       "doi": "10.1016/j.heliyon.2023.e13692",
-      "summary_zh": "论文比较五种分类器，研究方药的成分信息能否区分四象类别，并用聚类检查哪些成分常一起出现。研究对象是方药记录中的分类关系。",
+      "summary_zh": "作者从成分资料出发比较五种分类方法，并用聚类检查类别之间的相似性。分析对象是药材及其分类，不能据此判断患者的体质。",
       "tags": [
         "herbal",
         "prescription",
-        "east-asian-tm"
+        "east-asian-tm",
+        "classification"
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.heliyon.2023.e13692",
         "Europe PMC": "https://europepmc.org/article/MED/36852049",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36852049/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36852049/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9957892/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY-NC-ND"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC article tag: CC BY-NC-ND. Underlying texts, software and data require separate checks.",
+      "paper_title": "Compound-level identification of sasang constitution type-specific personalized herbal medicine using data science approach",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Sa-Yoon Park",
+        "Young Woo Kim",
+        "Yu Rim Song",
+        "Seon Been Bak",
+        "Young Pyo Jang",
+        "Il-Kon Kim",
+        "Ji-Hwan Kim",
+        "Chang-Eop Kim"
+      ],
+      "first_author": "Sa-Yoon Park",
+      "pmid": "36852049",
+      "first_publication_date": "2023-02-13",
+      "volume": "9",
+      "issue": "2",
+      "pages": "e13692"
     },
     {
       "id": "paper-pmid-36358954",
       "name": "A Machine Learning Approach for Recommending Herbal Formulae with Enhanced Interpretability and Applicability",
-      "title_zh": "韩医方剂推荐模型怎样解释候选排序",
+      "title_zh": "韩医处方预测模型学到了哪些症状线索？",
       "type": "resource",
       "year": 2022,
       "venue": "Biomolecules",
       "doi": "10.3390/biom12111604",
-      "summary_zh": "研究结合多中心数据与既往病例，用 LIME 解释哪些症状影响排序。在症状记录不完整的病例中，首选命中率为 35%，前三候选包含原处方的比例为 89%。命中原处方与疗效是两个不同问题。",
+      "summary_zh": "作者从 KDC 资料中筛出 973 人，用症状和四象体质预测处方，并另选 23 份发表病例评估。LIME 解释单次预测所依赖的特征，未验证用药效果。",
       "tags": [
         "prescription",
         "evaluation",
-        "east-asian-tm"
+        "east-asian-tm",
+        "classification"
       ],
       "links": {
         "DOI": "https://doi.org/10.3390/biom12111604",
         "Europe PMC": "https://europepmc.org/article/MED/36358954",
-        "期刊": "https://www.mdpi.com/2218-273X/12/11/1604"
+        "期刊": "https://www.mdpi.com/2218-273X/12/11/1604",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36358954/",
+        "方法和申请条件": "https://www.mdpi.com/2218-273X/12/11/1604",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9687459/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "paper_title": "A Machine Learning Approach for Recommending Herbal Formulae with Enhanced Interpretability and Applicability",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Won-Yung Lee",
+        "Youngseop Lee",
+        "Siwoo Lee",
+        "Young Woo Kim",
+        "Ji-Hwan Kim"
+      ],
+      "first_author": "Won-Yung Lee",
+      "pmid": "36358954",
+      "first_publication_date": "2022-10-31",
+      "volume": "12",
+      "issue": "11",
+      "pages": "1604",
+      "related_ids": [
+        "ds-kdc-formula-study"
+      ]
     },
     {
       "id": "paper-pmid-36359575",
@@ -52259,23 +52337,43 @@
     {
       "id": "paper-pmid-33665087",
       "name": "Machine learning-based prediction of Sasang constitution types using comprehensive clinical information and identification of key features for diagnosis",
-      "title_zh": "哪些特征影响韩医四象体质分类",
+      "title_zh": "哪些临床信息对四象体质分类更有用？",
       "type": "resource",
       "year": 2021,
-      "venue": "Integr Med Res",
+      "venue": "Integrative Medicine Research",
       "doi": "10.1016/j.imr.2020.100668",
-      "summary_zh": "研究用多中心资料比较四种分类方法。身体测量、性格和寒热信息对分类影响较大，表现最好的模型平均 F1 约为 0.60，表明该任务仍有较大的误差。",
+      "summary_zh": "作者用交叉验证比较四类分类器，极端随机树的总体 F1 为 0.60 ± 0.060。特征重要性描述模型用到了哪些信息，外部人群的表现还需另测。",
       "tags": [
         "evaluation",
-        "east-asian-tm"
+        "east-asian-tm",
+        "classification"
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.imr.2020.100668",
-        "Europe PMC": "https://europepmc.org/article/MED/33665087"
+        "Europe PMC": "https://europepmc.org/article/MED/33665087",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33665087/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7903349/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY-NC-ND"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC article tag: CC BY-NC-ND. Underlying texts, software and data require separate checks.",
+      "paper_title": "Machine learning-based prediction of Sasang constitution types using comprehensive clinical information and identification of key features for diagnosis",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Sa-Yoon Park",
+        "Musun Park",
+        "Won-Yung Lee",
+        "Choong-Yeol Lee",
+        "Ji-Hwan Kim",
+        "Siwoo Lee",
+        "Chang-Eop Kim"
+      ],
+      "first_author": "Sa-Yoon Park",
+      "pmid": "33665087",
+      "first_publication_date": "2020-09-30",
+      "volume": "10",
+      "issue": "3",
+      "pages": "100668"
     },
     {
       "id": "paper-pmid-42253198",
@@ -60872,16 +60970,17 @@
     {
       "id": "paper-pmid-36142090",
       "name": "Machine Learning Applications for the Development of a Questionnaire to Identify Sasang Constitution Typology",
-      "title_zh": "四象体质问卷的机器学习选题研究",
+      "title_zh": "四象体质问卷怎样筛选和归类题目？",
       "type": "resource",
       "year": 2022,
-      "venue": "Int J Environ Res Public Health",
+      "venue": "International Journal of Environmental Research and Public Health",
       "doi": "10.3390/ijerph191811820",
-      "summary_zh": "研究用相似度比较筛选出的 47 个问卷条目，并将它们分成六组。重点是减少题目重复、改进问卷设计。",
+      "summary_zh": "研究先从问卷筛选 47 个关键条目，再按相似度分为六组，结合层次聚类和多重对应分析解释题目之间的关系。六组指题目分组。",
       "tags": [
         "east-asian-tm",
         "machine-learning",
-        "evaluation"
+        "evaluation",
+        "classification"
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36142090/",
@@ -60889,8 +60988,21 @@
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9517306/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "paper_title": "Machine Learning Applications for the Development of a Questionnaire to Identify Sasang Constitution Typology",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Soon Mi Kim",
+        "Jeongkun Ryu",
+        "Eunhye Olivia Park"
+      ],
+      "first_author": "Soon Mi Kim",
+      "pmid": "36142090",
+      "first_publication_date": "2022-09-19",
+      "volume": "19",
+      "issue": "18",
+      "pages": "11820"
     },
     {
       "id": "paper-pmid-40342857",
@@ -63869,15 +63981,16 @@
     {
       "id": "paper-pmid-36360589",
       "name": "Exploratory Analysis of the Sasang Constitution by Combining Network Analysis and Information Entropy",
-      "title_zh": "用网络和信息熵分析四象体质",
+      "title_zh": "用网络和信息熵看四象体质特征如何聚集",
       "type": "resource",
       "year": 2022,
-      "venue": "Healthcare (Basel)",
+      "venue": "Healthcare",
       "doi": "10.3390/healthcare10112248",
-      "summary_zh": "研究分别构建特征关系网与人群关系网，再比较体质类别和临床特征的关联，适合查找探索性分析方法。",
+      "summary_zh": "研究分别建立特征网络和患者网络。先用统计量和信息熵排列特征，再观察不同人群的分离程度。网络聚集属于探索性结果。",
       "tags": [
         "constitution",
-        "east-asian-tm"
+        "east-asian-tm",
+        "classification"
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36360589/",
@@ -63885,8 +63998,23 @@
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9690606/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "paper_title": "Exploratory Analysis of the Sasang Constitution by Combining Network Analysis and Information Entropy",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Won-Yung Lee",
+        "Sang Hyuk Kim",
+        "Siwoo Lee",
+        "Young Woo Kim",
+        "Ji-Hwan Kim"
+      ],
+      "first_author": "Won-Yung Lee",
+      "pmid": "36360589",
+      "first_publication_date": "2022-11-10",
+      "volume": "10",
+      "issue": "11",
+      "pages": "2248"
     },
     {
       "id": "paper-pmid-35400163",
@@ -78673,7 +78801,8 @@
         "paper-pmid-27058606",
         "paper-pmid-29296561",
         "paper-pmid-29583014",
-        "paper-pmid-31275404"
+        "paper-pmid-31275404",
+        "paper-pmid-27087820"
       ]
     },
     {
@@ -78719,7 +78848,8 @@
         "paper-pmid-31275404",
         "paper-pmid-32742921",
         "paper-pmid-34064891",
-        "paper-pmid-35516161"
+        "paper-pmid-35516161",
+        "paper-pmid-27087820"
       ]
     },
     {
@@ -80163,6 +80293,328 @@
         "person-wku-lee-jung-han",
         "paper-pmid-34941072",
         "paper-pmid-36359575"
+      ]
+    },
+    {
+      "id": "paper-pmid-27087820",
+      "status": "published",
+      "summary_zh": "作者从风门筛选 92 首方，统计药材组合出现次数，再查现代文献。表一列组合频次，表二梳理 13 味候选药材的研究线索，疗效仍需另行验证。",
+      "verified_at": "2026-12-27",
+      "name": "An Analysis of the Combination Frequencies of Constituent Medicinal Herbs in Prescriptions for the Treatment of Stroke in Korean Medicine: Determination of a Group of Candidate Prescriptions for Universal Use",
+      "title_zh": "《东医宝鉴》风门的 92 首方怎样做共现统计？",
+      "paper_title": "An Analysis of the Combination Frequencies of Constituent Medicinal Herbs in Prescriptions for the Treatment of Stroke in Korean Medicine: Determination of a Group of Candidate Prescriptions for Universal Use",
+      "type": "resource",
+      "year": 2016,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "Evidence-Based Complementary and Alternative Medicine",
+      "authors": [
+        "Byeong Cheol Yun",
+        "Seung Bin Pae",
+        "Yoo Kyoung Han",
+        "Moo Jin Choi",
+        "Byung Tae Choi",
+        "Hwa Kyoung Shin",
+        "Jin Ung Baek"
+      ],
+      "first_author": "Byeong Cheol Yun",
+      "tags": [
+        "east-asian-tm",
+        "extract"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2016/2674014",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27087820/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4818814/"
+      },
+      "pmid": "27087820",
+      "doi": "10.1155/2016/2674014",
+      "first_publication_date": "2016-03-20",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "volume": "2016",
+      "pages": "2674014",
+      "related_ids": [
+        "ds-donguibogam-editions",
+        "person-pnu-baek-jin-ung"
+      ]
+    },
+    {
+      "id": "paper-pmid-26875630",
+      "status": "published",
+      "summary_zh": "作者按医学主题词筛选文献，比较按主题检索与随机选取的结果。研究考察的是检索表现，文献相似不能直接支持临床替代。",
+      "verified_at": "2026-12-27",
+      "name": "A data mining approach to selecting herbs with similar efficacy: Targeted selection methods based on medical subject headings (MeSH)",
+      "title_zh": "如何用 MEDLINE 主题词比较药材文献？",
+      "paper_title": "A data mining approach to selecting herbs with similar efficacy: Targeted selection methods based on medical subject headings (MeSH)",
+      "type": "resource",
+      "year": 2016,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "Journal of Ethnopharmacology",
+      "authors": [
+        "Sang-Jun Yea",
+        "BoSeok Seong",
+        "Yunji Jang",
+        "Chul Kim"
+      ],
+      "first_author": "Sang-Jun Yea",
+      "tags": [
+        "east-asian-tm",
+        "retrieval"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2016.02.007",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26875630/"
+      },
+      "pmid": "26875630",
+      "doi": "10.1016/j.jep.2016.02.007",
+      "first_publication_date": "2016-02-10",
+      "license_note": "Europe PMC article tag: CC BY-NC-ND. Underlying texts, software and data require separate checks.",
+      "volume": "182",
+      "pages": "27-34"
+    },
+    {
+      "id": "paper-pmid-31970024",
+      "status": "published",
+      "summary_zh": "研究同时调查医生的需求和病历软件已有的功能。作者指出跨系统比较处方前，需统一术语、组方编码、制备方法和计量单位。",
+      "verified_at": "2026-12-27",
+      "name": "Trends and Future Direction of the Clinical Decision Support System in Traditional Korean Medicine",
+      "title_zh": "韩医电子病历要怎样记录处方才能支持检索？",
+      "paper_title": "Trends and Future Direction of the Clinical Decision Support System in Traditional Korean Medicine",
+      "type": "resource",
+      "year": 2019,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "Journal of Pharmacopuncture",
+      "authors": [
+        "Hyun-Kyung Sung",
+        "Boyung Jung",
+        "Kyeong Han Kim",
+        "Soo-Hyun Sung",
+        "Angela-Dong-Min Sung",
+        "Jang-Kyung Park"
+      ],
+      "first_author": "Hyun-Kyung Sung",
+      "tags": [
+        "east-asian-tm",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3831/kpi.2019.22.035",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31970024/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6970576/"
+      },
+      "pmid": "31970024",
+      "doi": "10.3831/kpi.2019.22.035",
+      "first_publication_date": "2019-12-31",
+      "license_note": "Europe PMC article tag: CC BY-NC. Underlying texts, software and data require separate checks.",
+      "volume": "22",
+      "issue": "4",
+      "pages": "260-268"
+    },
+    {
+      "id": "paper-pmid-25887924",
+      "status": "published",
+      "summary_zh": "2015 年建库论文报告 24 家机构、3,711 名参与者。问卷与体格测量等资料经过去标识处理。选入条件会影响样本构成，数字只对应论文所述阶段。",
+      "verified_at": "2026-12-27",
+      "name": "Constitutional multicenter bank linked to Sasang constitutional phenotypic data",
+      "title_zh": "韩国多中心四象体质资料库 KCMB 收录了什么？",
+      "paper_title": "Constitutional multicenter bank linked to Sasang constitutional phenotypic data",
+      "type": "resource",
+      "year": 2015,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "BMC Complementary and Alternative Medicine",
+      "authors": [
+        "Hee-Jeong Jin",
+        "Younghwa Baek",
+        "Ho-Seok Kim",
+        "Jonghyang Ryu",
+        "Siwoo Lee"
+      ],
+      "first_author": "Hee-Jeong Jin",
+      "tags": [
+        "east-asian-tm",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-015-0553-3",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25887924/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378550/"
+      },
+      "pmid": "25887924",
+      "doi": "10.1186/s12906-015-0553-3",
+      "first_publication_date": "2015-03-10",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "volume": "15",
+      "pages": "46",
+      "related_ids": [
+        "ds-kiom-kcmb"
+      ]
+    },
+    {
+      "id": "paper-pmid-22792124",
+      "status": "published",
+      "summary_zh": "研究从 23 家机构招募 2,677 人，用体型指标分别建模。不同类别预测表现差异明显，阅读时要看各类结果和概率分组。",
+      "verified_at": "2026-12-27",
+      "name": "Predicting sasang constitution using body-shape information",
+      "title_zh": "只看体型能分清不同四象体质吗？",
+      "paper_title": "Predicting sasang constitution using body-shape information",
+      "type": "resource",
+      "year": 2012,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "Evidence-Based Complementary and Alternative Medicine",
+      "authors": [
+        "Eunsu Jang",
+        "Jun-Hyeong Do",
+        "Heejeong Jin",
+        "Kihyun Park",
+        "Boncho Ku",
+        "Siwoo Lee",
+        "Jong Yeol Kim"
+      ],
+      "first_author": "Eunsu Jang",
+      "tags": [
+        "east-asian-tm",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2012/398759",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22792124/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3389671/"
+      },
+      "pmid": "22792124",
+      "doi": "10.1155/2012/398759",
+      "first_publication_date": "2012-06-25",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "volume": "2012",
+      "pages": "398759"
+    },
+    {
+      "id": "paper-pmid-24200041",
+      "status": "published",
+      "summary_zh": "研究分析 2,341 人的录音，只取句子部分，先提取 21 个特征，再用 LASSO 筛选。可对照较长录音方案，检查简化输入对测试表现的影响。",
+      "verified_at": "2026-12-27",
+      "name": "A practical approach to Sasang constitutional diagnosis using vocal features",
+      "title_zh": "缩短录音后能否保留四象分类线索？",
+      "paper_title": "A practical approach to Sasang constitutional diagnosis using vocal features",
+      "type": "resource",
+      "year": 2013,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "BMC Complementary and Alternative Medicine",
+      "authors": [
+        "Jun-Su Jang",
+        "Boncho Ku",
+        "Young-Su Kim",
+        "Jiho Nam",
+        "Keun Ho Kim",
+        "Jong Yeol Kim"
+      ],
+      "first_author": "Jun-Su Jang",
+      "tags": [
+        "east-asian-tm",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/1472-6882-13-307",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24200041/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4226254/"
+      },
+      "pmid": "24200041",
+      "doi": "10.1186/1472-6882-13-307",
+      "first_publication_date": "2013-11-07",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "volume": "13",
+      "pages": "307"
+    },
+    {
+      "id": "paper-pmid-29317897",
+      "status": "published",
+      "summary_zh": "研究回看 2012 年融合方法，重新筛选变量，并考虑年龄和类别分布来划分样本。文中重点报告部分亚组的灵敏度变化，不能当作全体准确率。",
+      "verified_at": "2026-12-27",
+      "name": "Modification of the Integrated Sasang Constitutional Diagnostic Model",
+      "title_zh": "四象体质融合模型如何修订？",
+      "paper_title": "Modification of the Integrated Sasang Constitutional Diagnostic Model",
+      "type": "resource",
+      "year": 2017,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "Evidence-Based Complementary and Alternative Medicine",
+      "authors": [
+        "Jiho Nam",
+        "Jun-Su Jang",
+        "Honggie Kim",
+        "Jong Yeol Kim",
+        "Jun-Hyeong Do"
+      ],
+      "first_author": "Jiho Nam",
+      "tags": [
+        "east-asian-tm",
+        "classification",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2017/9180159",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29317897/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5727843/"
+      },
+      "pmid": "29317897",
+      "doi": "10.1155/2017/9180159",
+      "first_publication_date": "2017-11-27",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "volume": "2017",
+      "pages": "9180159",
+      "related_ids": [
+        "sasang-fusion"
+      ]
+    },
+    {
+      "id": "ds-kiom-kcmb",
+      "status": "published",
+      "summary_zh": "KCMB 的 2015 年报告涵盖 24 家机构、3,711 人。2012 年四种信息融合论文另报 23 家、2,973 人，两组数字对应不同研究范围。未核实参与者级数据下载。",
+      "verified_at": "2026-12-27",
+      "name": "Korea Constitutional Multicenter Bank (KCMB)",
+      "title_zh": "韩国多中心四象体质资料库",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2015,
+      "year_basis": "建库论文发表年",
+      "access": "paper-only",
+      "access_checked_at": "2026-12-27",
+      "tags": [
+        "east-asian-tm",
+        "clinical",
+        "multimodal"
+      ],
+      "links": {
+        "建库论文": "https://doi.org/10.1186/s12906-015-0553-3",
+        "融合研究": "https://link.springer.com/article/10.1186/1472-6882-12-85"
+      },
+      "license_note": "Public documentation only. No participant-level access or reuse terms confirmed.",
+      "related_ids": [
+        "paper-pmid-25887924",
+        "sasang-fusion"
+      ]
+    },
+    {
+      "id": "ds-kdc-formula-study",
+      "status": "published",
+      "summary_zh": "研究使用 2013 至 2015 年十家机构的观察资料，筛选后分析 973 人和 54 项症状。申请需获 KDC 和韩国韩医学研究院相关委员会许可，当前受理情况待核。",
+      "verified_at": "2026-12-27",
+      "name": "KDC formula prediction cohort",
+      "title_zh": "韩医处方预测研究的 KDC 样本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2022,
+      "year_basis": "样本分析发表年",
+      "access": "request-from-author",
+      "access_checked_at": "2026-12-27",
+      "tags": [
+        "clinical",
+        "east-asian-tm"
+      ],
+      "links": {
+        "数据申请说明": "https://www.mdpi.com/2218-273X/12/11/1604",
+        "研究论文": "https://pubmed.ncbi.nlm.nih.gov/36358954/"
+      },
+      "license_note": "Reasonable request through the authors with KDC and KIOM committee permission, per the 2022 article. Access to individual data is unverified.",
+      "related_ids": [
+        "paper-pmid-36358954"
       ]
     }
   ]
