@@ -2,19 +2,19 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,495 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,504 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 726](wiki/Papers.md) · [综述 214](wiki/Surveys.md) · [附代码 53](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 283](wiki/Datasets.md) · [版本与访问 163](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **查论文** | [论文与工具 735](wiki/Papers.md) · [综述 214](wiki/Surveys.md) · [附代码 55](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 283](wiki/Datasets.md) · [版本与访问 165](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 135](wiki/Models.md) · [中医权重入口 39](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 544](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 138](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 7](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 41](wiki/Topics.md#catalog-topic-2) · [脉象 12](wiki/Topics.md#catalog-topic-3) · [针灸 52](wiki/Topics.md#catalog-topic-4) · [安全评价 50](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 51](wiki/Topics.md#catalog-topic-2) · [脉象 12](wiki/Topics.md#catalog-topic-3) · [针灸 52](wiki/Topics.md#catalog-topic-4) · [安全评价 50](wiki/Topics.md#catalog-topic-5)
 
 分类有交叉。网站独立更新，部分详情需登录。下载前请核对原发布方的许可。
 
@@ -78,7 +78,7 @@
 - **岐元** **岐元**是上海中医药大学附属第七人民医院的中医垂类大模型，采用预训练、领域微调和专家强化学习，支持生成式病历和名老中医 Agent 数字孪生。 [上海中医药大学附属第七人民医院] [[新闻](https://finance.sina.com.cn/jjxw/2026-07-26/doc-inikassr0678770.shtml)]
 - [*Information Fusion*] **天医 (Tianyi)** 南京中医药大学等提出 7.6B 参数中医大模型，按读书—临证—跟师多阶段训练，配套TCMEval评测与真实世界验证（Information Fusion 2026年2月） [南京中医药大学] [[正式发表](https://doi.org/10.1016/j.inffus.2025.103663)] [[论文](https://arxiv.org/abs/2505.13156)] [[新闻](https://blog.sciencenet.cn/blog-279293-1501581.html)]
 - **华族本草** **华族本草**是贵州医科大学中药全国重点实验室牵头的民族药大模型，以数智岐黄和 Qwen 为底座，融合多民族医药古籍与知识图谱，覆盖成分筛选、配伍、质控和教学。 [贵州医科大学，中药功效成分发掘与利用全国重点实验室] [[官网](https://www.gmc.edu.cn/info/1059/30300.htm)] [[新闻](https://www.news.cn/tech/20260804/f973d6fa9de640328fec0194c63335a3/c.html)]
-- [*JMIR Medical Informatics*] **TongueVLM** 中医舌诊多模态大模型，支持舌象描述生成与体质推理。JMIR 页被拦截，OpenAlex 记录作者单位为合肥工业大学与安徽中医药大学等 [合肥工业大学，安徽中医药大学等] [[论文](https://doi.org/10.2196/87237)] [[JMIR](https://medinform.jmir.org/2026/1/e87237)]
+- [*JMIR Medical Informatics*] **TongueVLM** 中医舌诊多模态大模型，支持舌象描述生成与体质推理。JMIR 页被拦截，OpenAlex 记录作者单位为合肥工业大学与安徽中医药大学等 [合肥工业大学，安徽中医药大学等] [[论文](https://doi.org/10.2196/87237)] [[JMIR](https://medinform.jmir.org/2026/1/e87237)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41818740/)]
 - [*APWeb-WAIM 2025*] **TCM-R1** 通过GRPO增强中医推理能力的大模型 [西南大学] [[论文](https://link.springer.com/chapter/10.1007/978-981-95-5640-3_21)]
 - [*世界科学技术-中医药现代化*] **TCM Classic-Translator（中医古籍今译）** 用《黄帝内经》《伤寒论》等文言—白话平行语料，对 DeepSeek、Qwen、Baichuan 做 LoRA 微调并融合注释，得到 TCM Classic-Translator。BLEU-4、ROUGE-1、ROUGE-2、ROUGE-L 分别为 39.3534、55.0474、35.8099、54.6551。 [中国中医科学院中医药信息研究所，南京中医药大学人工智能与信息技术学院] [[DOI](https://doi.org/10.11842/wst.20250916005)]
 - [*Digital Chinese Medicine*] **Qwen-TCM-Dia** 基于 Qwen2.5 的中医泄泻专科模型，以两阶段 LoRA 完成领域续训和思维链指令微调，连接症状、病机、治法与方药。 [首都医科大学附属北京中医医院，北京中医药大学等] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.003)]
@@ -266,17 +266,17 @@
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 726 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 735 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（28）：问诊流程、多智能体
-- **多模态 / 四诊**（88）：舌、面、脉
+- **多模态 / 四诊**（90）：舌、面、脉
 - **RAG / 知识图谱**（94）：检索和医案、方剂图谱
 - **处方 / 组方**（63）：荐药、组方、药对
 - **抽取 / 编码器**（13）：NER、关系抽取、BERT 类编码器
-- **评测论文**（95）：基准和考试；要下载评测集走「数据集」
+- **评测论文**（96）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（12）：编目、门户、可运行工具
 - **其他方法**（118）：对齐、提示、专科任务
-- **更早的工作**（215）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（221）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -288,7 +288,7 @@
 
 完整列表共 283 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（30） · 中药组方 / 提取物（47） · 临床结构化 / 处方（22） · 通用中文医疗（15） · 东亚传统医学（29） · 原始书籍 / 预训练语料（21） · 评测基准（48） · 考试数据集（10） · 指令/对话数据集（23） · 知识图谱（32） · 其他（4） · 语料/指令（2）
+- **分类统计**：公开资料整理（31） · 中药组方 / 提取物（47） · 临床结构化 / 处方（22） · 通用中文医疗（15） · 东亚传统医学（29） · 原始书籍 / 预训练语料（21） · 评测基准（47） · 考试数据集（10） · 指令/对话数据集（23） · 知识图谱（32） · 其他（4） · 语料/指令（2）
 
 
 </details>

@@ -62,13 +62,14 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（41）
+## 舌像 · Tongue imaging（51）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
 | 2026 | 数据 | FreqYOLO 舌苔目标检测代码与图像资料 | [DOI](<https://doi.org/10.6084/m9.figshare.35236300>) |
 | 2026 | 数据 | 三位医师标注的 1,194 张多标签舌像 | [DOI](<https://doi.org/10.57760/sciencedb.11000>) · [原站](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) |
 | 2026 | 数据 | TCM-YOLO 舌诊研究的临床资料目录 | [DOI](<https://doi.org/10.5281/zenodo.19480854>) |
+| 2026 | 数据 | Tongue-FLD 舌照与超声分组研究资料 | [来源](<https://github.com/MLDMXM2017/HSM-TDF>) |
 | 2026 | 模型 | 舌照分类模型文件（somtamrich 发布） | [模型](<https://huggingface.co/somtamrich/tcm-tongue-classification-model>) |
 | 2026 | 模型 | 华佗视觉模型的舌图增量权重 | [模型](<https://huggingface.co/wwabc/tongue-diagnosis-lora>) |
 | 2026 | 研究 | Pan L 等 2026：舌苔代谢物用于胃癌诊断——大规模多中心前瞻性研究（Cell Reports Medicine） | [论文](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00612-9>) · [DOI](<https://doi.org/10.1016/j.xcrm.2026.103195>) |
@@ -77,6 +78,7 @@
 | 2026 | 研究 | 舌像、面像和热成像加入专家经验后，分类结果怎样变化 | [DOI](<https://doi.org/10.2174/0113862073484389260528213445>) |
 | 2026 | 研究 | Yuan L 等 2026：基于舌象成像与舌苔微生物标志物的胃癌无创检测（Gastroenterology） | [DOI](<https://doi.org/10.1053/j.gastro.2026.11.025>) |
 | 2026 | 研究 | Zhang Z 等 2026：基于基础模型与真实世界数据的人工智能中医舌诊框架构建（JTCM） | [来源](<https://europepmc.org/articles/PMC13878438>) |
+| 2026 | 工具 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
 | 2025 | 数据 | 舌像分割和分类研究资料 | [DOI](<https://doi.org/10.5281/zenodo.15240589>) |
 | 2025 | 研究 | HPA-UNet 如何细化舌体边缘 | [DOI](<https://doi.org/10.1109/jbhi.2024.3446623>) |
 | 2025 | 研究 | SSC-Net 同时分割舌体和识别舌象标签 | [DOI](<https://doi.org/10.1177/20552076251343696>) |
@@ -86,27 +88,35 @@
 | 2025 | 综述 | 从舌面到舌下静脉的图像分析综述 | [DOI](<https://doi.org/10.1186/s13020-025-01242-7>) |
 | 2024 | 数据 | 泰国传统医学 Tri-Dhat 舌像分类资料 | [DOI](<https://doi.org/10.5281/zenodo.12525502>) |
 | 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
+| 2024 | 研究 | 舌图像特征与超声分组的对照研究 | [DOI](<https://doi.org/10.1007/s11655-023-3616-1>) |
 | 2024 | 研究 | RTC_TongueNet 在两套图像上的舌体分割对比 | [DOI](<https://doi.org/10.1177/20552076241242773>) |
 | 2024 | 研究 | 拍摄后如何自动检查舌像质量 | [DOI](<https://doi.org/10.3233/thc-248018>) |
 | 2024 | 研究 | 从 1,149 张舌像提取特征研究中医体质分类 | [DOI](<https://doi.org/10.3233/thc-240128>) |
 | 2023 | 数据 | 食物染色和非染色舌苔对照图像 | [论文](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) · [DOI](<https://doi.org/10.57760/sciencedb.j00001.00822>) · [原站](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) |
 | 2023 | 数据 | TongueImage 复杂背景舌体分割资料 | [DOI](<https://doi.org/10.17632/ch5j8c8vg3.1>) · [数据](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) |
 | 2023 | 研究 | 日本汉方舌诊教学中的颜色判断测试 | [DOI](<https://doi.org/10.3389/fmedt.2023.1050909>) |
+| 2023 | 研究 | 舌体分割模型的比较与操作演示 | [DOI](<https://doi.org/10.3791/65140>) |
 | 2023 | 综述 | 从校色到辨证的舌像 AI 方法综述 | [DOI](<https://doi.org/10.1177/20552076231191044>) |
 | 2022 | 研究 | TongueCaps 用胶囊网络区分舌色 | [DOI](<https://doi.org/10.3390/diagnostics12030653>) |
 | 2022 | 研究 | 舌像和当天的血压记录怎样用于同一项预测任务 | [DOI](<https://doi.org/10.1155/2022/9372807>) |
 | 2022 | 研究 | 怎样在舌像上定位点刺并区分所在区域 | [DOI](<https://doi.org/10.1155/2022/5899975>) |
+| 2022 | 研究 | ResNet34 舌图分类与人机问答 | [DOI](<https://doi.org/10.1016/j.cmpb.2022.107096>) |
 | 2022 | 研究 | 用多任务学习评估舌像采集质量 | [DOI](<https://doi.org/10.3389/fphys.2022.966214>) |
 | 2022 | 工具 | 在安卓设备上识别舌体与提取特征 | [DOI](<https://doi.org/10.3390/diagnostics12102451>) |
 | 2022 | 研究 | 图像修复怎样影响舌质老嫩分类 | [DOI](<https://doi.org/10.1155/2022/6066640>) |
 | 2021 | 研究 | LSM-SEC 用对称性和轮廓约束分割舌体 | [DOI](<https://doi.org/10.1155/2021/6370526>) |
+| 2021 | 研究 | 舌面瘀点的自动定位与识别 | [DOI](<https://doi.org/10.1109/embc46164.2021.9630066>) |
 | 2021 | 研究 | 日本舌诊教学图像库与在线练习系统 | [DOI](<https://doi.org/10.3389/fmedt.2021.760542>) |
 | 2020 | 研究 | TISNet 的舌体分割与边缘误差评估 | [DOI](<https://doi.org/10.1155/2020/6029258>) |
+| 2020 | 研究 | 用属性分组识别样本不足的体质类别 | [DOI](<https://doi.org/10.1016/j.artmed.2020.101951>) |
 | 2020 | 研究 | TDCCN 分两步校正中医舌像颜色 | [论文](<https://www.mdpi.com/2076-3417/10/5/1784>) · [DOI](<https://doi.org/10.3390/app10051784>) |
 | 2019 | 数据 | 舌象、声音与脉象联合体质辨识配套数据 | [论文](<https://doi.org/10.1016/j.eujim.2019.04.001>) · [DOI](<https://doi.org/10.17632/cxtph3tjsg.1>) · [数据](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) |
 | 2019 | 研究 | 手机舌像在不同光源下如何校色 | [DOI](<https://doi.org/10.1016/j.cmpb.2017.12.029>) |
 | 2015 | 研究 | 用几何特征定义五种舌形 | [DOI](<https://doi.org/10.1155/2015/897580>) |
 | 2010 | 研究 | 不同相机拍出的舌像如何统一颜色 | [DOI](<https://doi.org/10.1109/titb.2010.2076378>) |
+| 2010 | 研究 | 舌尖反射光谱与神经网络分类 | [来源](<https://pubmed.ncbi.nlm.nih.gov/21137413/>) |
+| 2007 | 研究 | 高光谱舌图与支持向量机分类 | [DOI](<https://doi.org/10.1016/j.compmedimag.2007.07.008>) |
+| 2005 | 研究 | 从舌照颜色和纹理中筛选分类特征 | [DOI](<https://doi.org/10.1142/s0192415x05003466>) |
 
 <a name="catalog-topic-3"></a>
 

@@ -412,15 +412,17 @@ items:
   name: MMIR-TCM
   year: 2026
   venue: arXiv
-  summary_zh: 记忆增强的多模态舌诊与临床决策框架，提出 MedTCM 数据集与 TDEU 评测指标
+  summary_zh: 先定位舌体，再用视觉语言模型结合检索到的信息完成分析。项目页列出 MedTCM 和 TDEU 的设计，核查时仍标注代码待发布。
   tags:
   - multimodal
   - benchmark
   links:
     论文: https://arxiv.org/abs/2607.01814
+    项目说明: https://github.com/jw-chae/MMIR-TCM
   type: resource
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  license_note: The project mentions MIT. Implementation availability and data reuse require separate confirmation.
 - id: qwen-tcm-dia
   name: Qwen-TCM-Dia
   year: 2026
@@ -482,10 +484,12 @@ items:
   links:
     论文: https://doi.org/10.2196/87237
     JMIR: https://medinform.jmir.org/2026/1/e87237
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41818740/
   align_note: 主链 DOI，JMIR 备选
   type: resource
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  doi: 10.2196/87237
 - id: xinghe
   name: 杏核 (Xinghe)
   year: 2026
@@ -3957,7 +3961,7 @@ items:
   - Beijing Technology and Business University
   section: 评测基准
   title_zh: 标准化舌象病理标注数据集
-  summary_zh: 6719张标准化舌象、20类病理多标签公开数据集，含检测基线
+  summary_zh: 共 6,719 张舌照，训练、验证和测试分别为 5,594、572、553 张。两个项目介绍都写 21 类，实际清单各列 20 个名称，编号 0–19。最后两项 xinfeiao 与 xinfeitu 的顺序相反，复用前先核对标注映射。期刊说明标注可免费用于学术研究。
   tags:
   - benchmark
   - multimodal
@@ -3965,8 +3969,17 @@ items:
     论文: https://arxiv.org/abs/2507.18288
     数据: https://doi.org/10.5061/dryad.1c59zw48r
     代码: https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset
+    期刊论文: https://doi.org/10.62762/bish.2026.303296
+    期刊配套项目: https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: The journal article is CC BY 4.0. Its availability statement describes free academic use of annotations. Check image, code and label terms separately.
+  image_split:
+    train: 5594
+    validation: 572
+    test: 553
 - id: ds-tcm-vision
   name: TCM-Vision-Benchmark
   section: 评测基准
@@ -4031,12 +4044,13 @@ items:
   name: ZhongJing-OMNI
   section: 评测基准
   title_zh: ZhongJing-OMNI 中医多模态评测（含舌诊）
-  summary_zh: 中医多模态评测项目，涉及舌诊。当前文件列表只有说明或演示材料，没有可核实的完整评测集。
+  summary_zh: 项目页说明了选择题、开放问答、医案和舌照问答四种任务。可看题目形式和读取示例。公开文件列表中未核实完整题库，不能据此认定可下载全量评测集。
   tags:
   - benchmark
   - multimodal
   links:
     数据集: https://huggingface.co/datasets/CMLM/ZhongJing-OMNI
+    项目说明: https://github.com/pariskang/ZhongJing-OMNI
   type: dataset
   year: 2024
   status: published
@@ -4051,6 +4065,7 @@ items:
   source_revision: 532cdb4c26aedab99d4f64d32249c1df51e349c7
   license_note: HF metadata for CMLM/ZhongJing-OMNI lists mit. Check upstream terms separately.
   access: metadata-and-examples
+  access_checked_at: '2026-12-26'
 - id: ds-med-exam
   name: Medical-LLMs-Chinese-Exam
   section: 考试数据集
@@ -6726,6 +6741,7 @@ items:
 - id: hist-2021-automatic-construction-of-ch
   links:
     DOI: https://doi.org/10.1109/tcyb.2019.2909925
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31059462/
   name: Automatic Construction of Chinese Herbal Prescriptions From Tongue Images Using CNNs and A
   status: published
   summary_zh: 舌象→方剂端到端生成，引入治法主题辅助损失。
@@ -6737,8 +6753,9 @@ items:
   orgs:
   - South China University of Technology
   - Guangdong General Hospital
-  verified_at: '2026-08-08'
+  verified_at: '2026-12-26'
   year: 2021
+  doi: 10.1109/tcyb.2019.2909925
 - id: hist-2022-deep-learning-multi-label-to
   links:
     DOI: https://doi.org/10.1155/2022/3384209
@@ -11377,13 +11394,15 @@ items:
   type: resource
   year: 2026
   venue: Lecture Notes in Computer Science Medical Image Computing and Computer Assisted Interventi
-  summary_zh: 用多模态大模型做区域感知的双向循证舌诊。
+  summary_zh: CycleTCM 将舌体图像拆成七个视角，结合区域特征与多模态模型给出的证据。项目页说明预处理和训练步骤，复现需要自行准备图像和标签。
   tags:
   - multimodal
   links:
     DOI: https://doi.org/10.1007/978-3-032-38098-2_44
+    代码: https://github.com/NJU-MedAI-Lab/CycleTCM
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  license_note: Public research project and source listing. Verify code and data terms independently.
 - id: ai-tongue-abdominal
   name: 'AI Tongue Diagnosis: Expert System with LLMs for Abdominal Disease Detection Through Mobile App'
   type: resource
@@ -11505,14 +11524,27 @@ items:
   year: 2026
   venue: BISH
   section: 评测基准
-  summary_zh: 带病理标注的中医舌象图像集，用于降低人工舌诊的主观性。
+  summary_zh: 保留期刊入口，与 TCM-Tongue 合并检索。作者有重合，图像总数、三组划分和标签名称相符，末两项顺序有差异。未逐文件核对。
   tags:
   - benchmark
   - multimodal
   links:
     论文: https://doi.org/10.62762/bish.2026.303296
+    期刊配套项目: https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: The journal article is CC BY 4.0. Its availability statement describes free academic use of annotations. Check image, code and label terms separately.
+  same_dataset_as: ds-tcm-tongue
+  image_split:
+    train: 5594
+    validation: 572
+    test: 553
+  dataset_match:
+    source: https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset
+    target_source: https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset
+    review_note: Overlapping authors, identical split counts and label set. Last two labels appear in opposite order. Files not compared.
 - id: ds-tcm-ms2link
   name: TCM-MS2Link
   type: dataset
@@ -22759,9 +22791,10 @@ items:
   links:
     DOI: https://doi.org/10.3389/fphys.2025.1527751
     论文: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1527751/full
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40352152/
   doi: 10.3389/fphys.2025.1527751
   status: published
-  verified_at: '2026-11-12'
+  verified_at: '2026-12-26'
 - id: hist-2010-drugcipher
   name: drugCIPHER（Zhao、李梢）：关联药理空间与基因组空间的药物靶点推断框架
   type: resource
@@ -26232,8 +26265,9 @@ items:
   links:
     论文: https://www.xiahepublishing.com/2310-8819/JCTH-2025-00631
     DOI: https://doi.org/10.14218/JCTH.2025.00631
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42181845/
   status: published
-  verified_at: '2026-11-27'
+  verified_at: '2026-12-26'
 - id: li2026-bingzheng-intelligent
   name: 李新龙等 2026：从疾病“模糊性与精确性”再议病证结合模式下中医智能辨证的思路
   type: resource
@@ -42286,5 +42320,192 @@ items:
   - classification
   links:
     模型: https://huggingface.co/somtamrich/tcm-tongue-classification-model
+  status: published
+  verified_at: '2026-12-26'
+- id: paper-pmid-38051474
+  name: Noninvasive Diagnostic Technique for Nonalcoholic Fatty Liver Disease Based on Features of Tongue Images
+  title_zh: 舌图像特征与超声分组的对照研究
+  type: resource
+  year: 2024
+  venue: Chin J Integr Med
+  summary_zh: 研究以超声检查分组，标注者在不了解其他临床信息的情况下记录舌图特征。阅读时可查样本纳入、清洗和盲法标注的区别。2023 年在线，按 2024 年卷期收录。
+  tags:
+  - tongue
+  - multimodal
+  - machine-learning
+  - imaging
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38051474/
+    DOI: https://doi.org/10.1007/s11655-023-3616-1
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+  doi: 10.1007/s11655-023-3616-1
+- id: paper-pmid-37125807
+  name: Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application
+  title_zh: 舌体分割模型的比较与操作演示
+  type: resource
+  year: 2023
+  venue: J Vis Exp
+  summary_zh: 比较多种图像分割模型。可对照像素准确率、召回率和平均交并比的不同含义，并关注复杂拍摄环境下的限制。PubMed 将这项工作列为视频资料。
+  tags:
+  - tongue
+  - multimodal
+  - evaluation
+  - imaging
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37125807/
+    DOI: https://doi.org/10.3791/65140
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+  doi: 10.3791/65140
+- id: paper-pmid-36191350
+  name: Human-computer interaction based health diagnostics using ResNet34 for tongue image classification
+  title_zh: ResNet34 舌图分类与人机问答
+  type: resource
+  year: 2022
+  venue: Comput Methods Programs Biomed
+  summary_zh: 把标准化拍摄、图像分类和视觉问答连在一起。阅读时可分开看图像模型预测了什么，以及交互问题提供了哪些额外信息。
+  tags:
+  - tongue
+  - multimodal
+  - machine-learning
+  - evaluation
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36191350/
+    DOI: https://doi.org/10.1016/j.cmpb.2022.107096
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+  doi: 10.1016/j.cmpb.2022.107096
+- id: paper-pmid-34891960
+  name: An Automatic Petechia Dots Detection Method on Tongue
+  title_zh: 舌面瘀点的自动定位与识别
+  type: resource
+  year: 2021
+  venue: Annu Int Conf IEEE Eng Med Biol Soc
+  summary_zh: 先用 OpenCV 的斑点检测方法找出候选区域，再用支持向量机区分候选。作者在 128 张临床舌照上测试，任务是定位局部特征。
+  tags:
+  - tongue
+  - multimodal
+  - imaging
+  - machine-learning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34891960/
+    DOI: https://doi.org/10.1109/embc46164.2021.9630066
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+  doi: 10.1109/embc46164.2021.9630066
+- id: paper-pmid-34756217
+  name: Grouping attributes zero-shot learning for tongue constitution recognition
+  title_zh: 用属性分组识别样本不足的体质类别
+  type: resource
+  year: 2020
+  venue: Artif Intell Med
+  summary_zh: 针对样本少和类别不均衡，把中医领域的属性知识引入零样本学习。可查属性如何分组，以及模型如何关联图像和类别。
+  tags:
+  - tongue
+  - multimodal
+  - machine-learning
+  - evaluation
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34756217/
+    DOI: https://doi.org/10.1016/j.artmed.2020.101951
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+  doi: 10.1016/j.artmed.2020.101951
+- id: paper-pmid-21137413
+  name: '[Rapid diagnosis of fatty liver by glossoscopy based on spectrometry]'
+  title_zh: 舌尖反射光谱与神经网络分类
+  type: resource
+  year: 2010
+  venue: Guang Pu Xue Yu Guang Pu Fen Xi
+  summary_zh: 2010 年的中文研究从舌尖采集反射光谱，做归一化后交给三层神经网络分类。可与使用普通彩色照片的研究比较输入信号和样本划分。
+  tags:
+  - tongue
+  - multimodal
+  - imaging
+  - machine-learning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21137413/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+- id: paper-pmid-17920813
+  name: Classification of hyperspectral medical tongue images for tongue diagnosis
+  title_zh: 高光谱舌图与支持向量机分类
+  type: resource
+  year: 2007
+  venue: Comput Med Imaging Graph
+  summary_zh: 关注光照和拍摄姿态对普通彩色照片的影响。研究引入高光谱成像与支持向量机，在两组受试者中进行比较。
+  tags:
+  - tongue
+  - multimodal
+  - imaging
+  - machine-learning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17920813/
+    DOI: https://doi.org/10.1016/j.compmedimag.2007.07.008
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+  doi: 10.1016/j.compmedimag.2007.07.008
+- id: paper-pmid-16355442
+  name: Computerized diagnosis from tongue appearance using quantitative feature classification
+  title_zh: 从舌照颜色和纹理中筛选分类特征
+  type: resource
+  year: 2005
+  venue: Am J Chin Med
+  summary_zh: 2005 年的研究用三组舌照提取颜色和纹理指标，再筛选与分组有关的特征。适合了解深度学习普及前的舌图量化方法。
+  tags:
+  - tongue
+  - multimodal
+  - machine-learning
+  - imaging
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/16355442/
+    DOI: https://doi.org/10.1142/s0192415x05003466
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
+  doi: 10.1142/s0192415x05003466
+- id: ds-tongue-fld
+  name: Tongue-FLD 舌照与超声分组研究资料
+  type: dataset
+  year: 2026
+  year_basis: 项目页核查年份，首次发布年份待核
+  venue: GitHub
+  section: 公开资料整理
+  summary_zh: 项目说明列出 5,717 个样本，三组分别有 3,690、1,512 和 515 个。可查看作者如何处理类别不均衡。HM-TDF 和 HSM-TDF 两个仓库的队列与分组说明相同，合为一项。原始图像和复用许可待核。
+  tags:
+  - tongue
+  - multimodal
+  - clinical
+  - machine-learning
+  links:
+    HSM-TDF: https://github.com/MLDMXM2017/HSM-TDF
+    HM-TDF: https://github.com/MLDMXM2017/HM-TDF
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: The repositories describe a cohort and ethical review. Permission to redistribute or reuse images was not confirmed.
+  status: published
+  verified_at: '2026-12-26'
+- id: tongue-phenotyping-pipeline
+  name: 舌图数字表型分析脚本
+  type: resource
+  year: 2026
+  year_basis: 项目页核查年份，首次发布年份待核
+  venue: GitHub
+  summary_zh: 按舌面特征整理可视化分析代码与环境依赖。作者说明关联 6,719 张图的研究，目录只将此处作为工具入口。原始数据、训练权重和作者关系要分别核对。
+  tags:
+  - tool
+  - tongue
+  - multimodal
+  links:
+    代码: https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping
+  license_note: The repository lists Apache-2.0. This is a code reference only. No licence is inferred for images or annotations.
   status: published
   verified_at: '2026-12-26'

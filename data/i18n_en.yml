@@ -66,7 +66,7 @@ gastro-tcm:
   - Tsinghua University
   - China-Japan Friendship Hospital et al.
 mmir-tcm:
-  summary_en: Memory-augmented multimodal tongue diagnosis and clinical decision framework; proposes MedTCM dataset and TDEU metric.
+  summary_en: A segmentation stage precedes multimodal retrieval and analysis. The project describes MedTCM and TDEU. Its release note still lists the code as forthcoming.
 qwen-tcm-dia:
   summary_en: Qwen2.5-based model for TCM diarrhea care, using two-stage LoRA for continued domain pretraining and chain-of-thought instruction tuning across symptoms, pathogenesis, treatment principles, and prescriptions.
   orgs_en:
@@ -534,7 +534,7 @@ ds-tcm-ladder:
   title_en: TCM-Ladder
 ds-tcm-tongue:
   title_en: TCM-Tongue
-  summary_en: 6,719 standardized tongue images with 20-class multi-label pathology annotations and detection baselines.
+  summary_en: The split is 5,594 training, 572 validation and 553 test images. Both repositories mention 21 classes but enumerate 20 labels numbered 0–19. The last two names, xinfeiao and xinfeitu, appear in opposite orders. Verify the mapping before reuse. The journal mentions academic use of annotations.
 ds-tcm-vision:
   title_en: TCM-Vision-Benchmark
   summary_en: TCM vision benchmark (herb recognition / inspection, ~7k items).
@@ -544,7 +544,7 @@ ds-tcmeval-sdt:
   summary_en: 'TCMEval-SDT: a benchmark of 300 syndrome-diagnosis cases (web, classical texts, hospital records) for evaluating TCM syndrome-differentiation reasoning, with FAIR metadata (Sci. Data 2025).'
 ds-zhongjing-omni:
   title_en: ZhongJing-OMNI
-  summary_en: A TCM evaluation project. The repository listing contains documentation or demo assets without identifiable benchmark data files.
+  summary_en: The project describes multiple choice, open answers, cases and tongue image QA. Examples show the intended format. A complete downloadable question bank has not been confirmed.
 ds-med-exam:
   title_en: Medical-LLMs-Chinese-Exam
   summary_en: Chinese medical exam evaluation for medical LLMs.
@@ -1852,7 +1852,7 @@ nsclc-cot-ft:
 fine-med-mental:
   summary_en: Fine-Med-Mental-T&P used DeepSeek-V3 to draft and Qwen3-32B to rewrite answers, screening 16,000 theory instructions from textbooks and guidelines and 4,000 practice instructions from more than 600 real case seeds, for 20,000 instruction pairs on traditional Chinese medicine mental disorders.
 tongue-mllm-region:
-  summary_en: A multimodal large-model method for region-aware, bidirectional evidence-based tongue diagnosis.
+  summary_en: CycleTCM processes seven views with regional visual features and multimodal evidence. The repository documents preprocessing and training. Reproduction requires a separate dataset and labels.
 ai-tongue-abdominal:
   summary_en: A mobile tongue-diagnosis expert system that uses large language models to detect abdominal disease.
 km-rag-jmir:
@@ -1870,7 +1870,7 @@ ds-tcm-chole-metab:
 ds-tcm-tx-atlas:
   summary_en: Harmonized transcriptomic atlas of traditional Chinese medicine perturbations, assembled from public treatment experiments.
 ds-tongue-bish:
-  summary_en: Tongue-image dataset with pathological annotations for AI-assisted TCM diagnosis.
+  summary_en: Journal entry grouped with TCM-Tongue after comparing overlapping authors, split counts and label names. The last two labels are reversed in the descriptions. No file-level comparison was made.
 ds-tcm-ms2link:
   summary_en: AI-ready dataset joining curated herb–compound links (TCM-MolLink) with MS/MS spectra.
 ds-tcm-qa-sdb:
@@ -7423,3 +7423,33 @@ hf-somtamrich-tongue-classification:
   summary_en: The title identifies tongue classification. The listing contains best_model.pt and minimal licence information. The architecture, label definitions, training provenance and results are not documented.
   orgs_en:
   - somtamrich
+paper-pmid-38051474:
+  name_en: Noninvasive Diagnostic Technique for Nonalcoholic Fatty Liver Disease Based on Features of Tongue Images
+  summary_en: Ultrasound defined the comparison groups. The image annotators did not see the other clinical data. The paper appeared online in 2023 and is catalogued under its 2024 journal issue.
+paper-pmid-37125807:
+  name_en: Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application
+  summary_en: This video article compares tongue segmentation using pixel accuracy, recall and mean intersection over union. It discusses challenges under less controlled imaging conditions.
+paper-pmid-36191350:
+  name_en: Human-computer interaction based health diagnostics using ResNet34 for tongue image classification
+  summary_en: The authors combine standardised imaging, ResNet34 classification and visual question answering. Separating these components helps identify the role of user interaction.
+paper-pmid-34891960:
+  name_en: An Automatic Petechia Dots Detection Method on Tongue
+  summary_en: Candidate dots are detected with OpenCV and filtered with a support vector machine. The authors report a localisation test on 128 clinical tongue images.
+paper-pmid-34756217:
+  name_en: Grouping attributes zero-shot learning for tongue constitution recognition
+  summary_en: The study uses grouped domain attributes in zero-shot recognition. It examines the impact of limited examples and uneven representation across constitution categories.
+paper-pmid-21137413:
+  name_en: '[Rapid diagnosis of fatty liver by glossoscopy based on spectrometry]'
+  summary_en: A 2010 Chinese paper studies normalised reflectance spectra from the tongue tip with a three-layer network. Its input signals differ from those of RGB photograph studies.
+paper-pmid-17920813:
+  name_en: Classification of hyperspectral medical tongue images for tongue diagnosis
+  summary_en: This early comparison uses hyperspectral images and a support vector machine to study illumination and pose issues in RGB tongue photography. The experiment compares two groups.
+paper-pmid-16355442:
+  name_en: Computerized diagnosis from tongue appearance using quantitative feature classification
+  summary_en: The authors extract colour and texture measurements from three groups of digital images and select features for classification. The 2005 study illustrates an earlier approach to quantitative image analysis.
+ds-tongue-fld:
+  name_en: Tongue-FLD cohort and classification projects
+  summary_en: The repositories describe the same cohort of 5,717 examples in three groups of 3,690, 1,512 and 515. Both address class imbalance. Access to images and terms remain unverified. The year reflects this review.
+tongue-phenotyping-pipeline:
+  name_en: Digital tongue phenotyping scripts
+  summary_en: Visual analysis code and dependency list. The project mentions a study with 6,719 images. Only the software is indexed here. Dataset provenance and model availability need independent checks. The year records this review.

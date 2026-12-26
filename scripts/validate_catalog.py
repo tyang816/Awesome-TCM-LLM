@@ -98,6 +98,28 @@ def publication_doi(item: dict) -> str:
     return ""
 
 
+def dataset_alias_matches(item: dict, target: dict | None) -> bool:
+    """Allow either a shared registry concept or a documented manual comparison."""
+    if (not target or item.get("type") != "dataset" or target.get("type") != "dataset"
+            or target.get("same_dataset_as") or item.get("id") == target.get("id")):
+        return False
+    if item.get("concept_doi") or target.get("concept_doi"):
+        return bool(item.get("concept_doi") and item["concept_doi"] == target.get("concept_doi")
+                    and item.get("doi") and target.get("doi") and item["doi"] != target["doi"])
+    # Some projects publish the same split in two repositories without a concept DOI.
+    # Do not infer identity automatically from titles, sample counts or paper DOIs.
+    evidence = item.get("dataset_match")
+    if not isinstance(evidence, dict) or not evidence.get("review_note"):
+        return False
+    a, b = evidence.get("source"), evidence.get("target_source")
+    split = item.get("image_split")
+    return bool(a and b and a != b and a in item.get("links", {}).values()
+                and b in target.get("links", {}).values()
+                and isinstance(split, dict) and split == target.get("image_split")
+                and set(split) == {"train", "validation", "test"}
+                and all(type(n) is int and n > 0 for n in split.values()))
+
+
 def validate_publications(items: list[dict], errors: list[str]) -> None:
     """Keep old IDs resolvable, but require one public listing per paper DOI."""
     # An archived withdrawal remains a guard against adding the paper again under a new ID.
@@ -125,10 +147,7 @@ def validate_publications(items: list[dict], errors: list[str]) -> None:
         if "same_dataset_as" in item:
             ref = item["same_dataset_as"]
             target = by_id.get(ref) if isinstance(ref, str) else None
-            if (not target or item.get("type") != "dataset" or target.get("type") != "dataset"
-                    or target.get("same_dataset_as") or not item.get("concept_doi")
-                    or target.get("concept_doi") != item["concept_doi"]
-                    or not item.get("doi") or not target.get("doi") or item["doi"] == target["doi"]):
+            if not dataset_alias_matches(item, target):
                 errors.append(f"{item_id}: invalid same_dataset_as target {ref!r}")
         if "same_publication_as" in item:
             ref = item["same_publication_as"]

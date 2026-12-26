@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,495 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,504 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 726](wiki/Papers.md) · [Surveys 214](wiki/Surveys.md) · [With code 53](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 283](wiki/Datasets.md) · [Versions and access 163](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 735](wiki/Papers.md) · [Surveys 214](wiki/Surveys.md) · [With code 55](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 283](wiki/Datasets.md) · [Versions and access 165](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 135](wiki/Models.md) · [TCM checkpoints 39](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 544](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 138](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 7](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 41](wiki/Topics.md#catalog-topic-2) · [Pulse signals 12](wiki/Topics.md#catalog-topic-3) · [Acupuncture 52](wiki/Topics.md#catalog-topic-4) · [Safety 50](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 51](wiki/Topics.md#catalog-topic-2) · [Pulse signals 12](wiki/Topics.md#catalog-topic-3) · [Acupuncture 52](wiki/Topics.md#catalog-topic-4) · [Safety 50](wiki/Topics.md#catalog-topic-5)
 
 Collections overlap. The website updates separately and some details require sign-in. Check each source license before reuse.
 
@@ -78,7 +78,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **岐元** Qiyuan is the Seventh People's Hospital of Shanghai's TCM model, trained with pretraining, domain fine-tuning, and expert reinforcement learning, for generative records and famous-… [[News](https://finance.sina.com.cn/jjxw/2026-07-26/doc-inikassr0678770.shtml)]
 - [*Information Fusion*] **Tianyi** 7.6-billion-parameter TCM LLM from NJUCM et al. with reading–clinic–apprenticeship training stages, TCMEval, and real-world validation (Information Fusion, February 2026). [Nanjing University of Chinese Medicine] [[Published](https://doi.org/10.1016/j.inffus.2025.103663)] [[Paper](https://arxiv.org/abs/2505.13156)] [[News](https://blog.sciencenet.cn/blog-279293-1501581.html)]
 - **华族本草** Huazu Bencao is an ethnic-medicine model led by Guizhou Medical University, using Shuzhi Qihuang and Qwen to connect multi-ethnic classics and a knowledge graph across ingredient s… [[Website](https://www.gmc.edu.cn/info/1059/30300.htm)] [[News](https://www.news.cn/tech/20260804/f973d6fa9de640328fec0194c63335a3/c.html)]
-- [*JMIR Medical Informatics*] **TongueVLM** Multimodal VLM for TCM tongue diagnosis, description generation, and constitution reasoning. JMIR page blocked; OpenAlex lists HFUT and Anhui University of Chinese Medicine et al. [Hefei University of Technology, Anhui University of Chinese Medicine et al.] [[Paper](https://doi.org/10.2196/87237)] [[JMIR](https://medinform.jmir.org/2026/1/e87237)]
+- [*JMIR Medical Informatics*] **TongueVLM** Multimodal VLM for TCM tongue diagnosis, description generation, and constitution reasoning. JMIR page blocked; OpenAlex lists HFUT and Anhui University of Chinese Medicine et al. [Hefei University of Technology, Anhui University of Chinese Medicine et al.] [[Paper](https://doi.org/10.2196/87237)] [[JMIR](https://medinform.jmir.org/2026/1/e87237)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41818740/)]
 - [*APWeb-WAIM 2025*] **TCM-R1** TCM LLM with GRPO-enhanced reasoning. [Southwest University] [[Paper](https://link.springer.com/chapter/10.1007/978-981-95-5640-3_21)]
 - [*世界科学技术-中医药现代化*] **TCM Classic-Translator（中医古籍今译）** TCM Classic-Translator is a LoRA model for classical-to-modern TCM translation, trained on Huangdi Neijing and Shanghan Lun parallels with commentary augmentation. [[DOI](https://doi.org/10.11842/wst.20250916005)]
 - [*Digital Chinese Medicine*] **Qwen-TCM-Dia** Qwen2.5-based model for TCM diarrhea care, using two-stage LoRA for continued domain pretraining and chain-of-thought instruction tuning across symptoms, pathogenesis, treatment pr… [Beijing Hospital of TCM, Capital Medical University, Beijing University of Chinese Medicine et al.] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.003)]
@@ -266,17 +266,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 726 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 735 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
-- **Multimodal** (88)
+- **Multimodal** (90)
 - **RAG / knowledge graphs** (94)
 - **Prescription** (63)
 - **Extraction / PLM** (13)
-- **Evaluation** (95)
+- **Evaluation** (96)
 - **Platforms / tools** (12)
 - **Other methods** (118)
-- **Before LLMs** (215)
+- **Before LLMs** (221)
 
 
 </details>
@@ -288,7 +288,7 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 
 Full list of 283 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (30) · Formula / extract databases (47) · Clinical structured / prescription sets (22) · General Chinese medical data (15) · East Asian traditional medicine (29) · Books / pretraining corpora (21) · Benchmarks (48) · Exam datasets (10) · Instruction / dialogue datasets (23) · Knowledge graphs (32) · Other (4) · Retrieval training corpora (2)
+- **By category**: Curated lists (31) · Formula / extract databases (47) · Clinical structured / prescription sets (22) · General Chinese medical data (15) · East Asian traditional medicine (29) · Books / pretraining corpora (21) · Benchmarks (47) · Exam datasets (10) · Instruction / dialogue datasets (23) · Knowledge graphs (32) · Other (4) · Retrieval training corpora (2)
 
 
 </details>

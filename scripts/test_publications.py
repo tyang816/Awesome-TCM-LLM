@@ -3,7 +3,7 @@
 import unittest
 
 import build_readme
-from validate_catalog import validate_publications
+from validate_catalog import dataset_alias_matches, validate_publications
 
 
 class PaperIdentityTests(unittest.TestCase):
@@ -55,6 +55,26 @@ class PaperIdentityTests(unittest.TestCase):
                       dict(self.legacy, tags=["model"]), dict(self.legacy, tags=["course"])):
             self.assertEqual(self.errors(self.paper, other), [])
 
+
+
+class DatasetIdentityTests(unittest.TestCase):
+    def test_same_split_needs_two_sources_and_review(self):
+        split = dict(train=55, validation=5, test=6)
+        a, b = "https://example.org/a", "https://example.org/b"
+        first = dict(id="first", type="dataset", links={"source": a}, image_split=split)
+        other = dict(first, id="other", links={"source": b}, same_dataset_as="first")
+        self.assertFalse(dataset_alias_matches(other, first))
+        other["dataset_match"] = dict(source=b, target_source=a, review_note="Two project pages compared")
+        self.assertTrue(dataset_alias_matches(other, first))
+        self.assertFalse(dataset_alias_matches(other, dict(first, image_split=dict(split, test=7))))
+        self.assertFalse(dataset_alias_matches(other, dict(first, links={"source": b})))
+        self.assertFalse(dataset_alias_matches(other, dict(first, concept_doi="10.1/other")))
+
+    def test_registry_alias_needs_distinct_releases(self):
+        first = dict(id="main", type="dataset", concept_doi="10.1/repo", doi="10.1/v1")
+        other = dict(first, id="alias", same_dataset_as="main", doi="10.1/v2")
+        self.assertTrue(dataset_alias_matches(other, first))
+        self.assertFalse(dataset_alias_matches(other, dict(first, doi=other["doi"])))
 
 
 class QuickFindTests(unittest.TestCase):

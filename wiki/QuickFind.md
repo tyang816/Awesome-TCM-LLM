@@ -56,7 +56,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（53）
+## 附代码的研究（55）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -90,6 +90,8 @@
 | 2026 | TCM-DiffRAG | [代码](<https://github.com/LiJianmin6706/Tcm_Diff_RAG>) · [论文](<https://doi.org/10.3389/fmed.2026.1804478>) |
 | 2026 | TCMDATA | [代码](<https://github.com/YuLab-SMU/TCMDATA>) · [论文](<https://doi.org/10.1016/j.cmp.2026.09.003>) |
 | 2026 | TCMI-F-6D | [代码](<https://github.com/123adf-dev/TCMI-F-6D-Benchmark>) · [论文](<https://doi.org/10.3389/frai.2026.1780967>) |
+| 2026 | MLLM-Enhanced Region-Aware Bidirectional Evidence-Based Model for Tongue Diagnosis | [代码](<https://github.com/NJU-MedAI-Lab/CycleTCM>) · [论文](<https://doi.org/10.1007/978-3-032-38098-2_44>) |
+| 2026 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
 | 2026 | UniTCM | [代码](<https://doi.org/10.5281/zenodo.21711675>) |
 | 2026 | 吴鞠通温病技能 | [代码](<https://github.com/jangviktor-web/wujutong>) |
 | 2025 | OpenTCM | [代码](<https://github.com/OpenTCM01/OpenTCM>) · [论文](<https://arxiv.org/abs/2504.20118>) |
@@ -118,7 +120,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（163）
+## 数据版本与访问（165）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -199,6 +201,7 @@
 | 2026 | TCMProof 智能体推理评测与运行记录 · 1.9.6 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.23729476>) |
 | 2026 | 带执业医师参照的中医考试基准（公开版与论文口径不同） · a0f39cf0 · 文件可见 | [记录](<https://huggingface.co/datasets/TechTCM/TCMQA>) · [出处](<https://arxiv.org/abs/2609.33014>) |
 | 2026 | TCMTheoryEval 六经辨证评测 · 1.0.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.22660878>) |
+| 2026 | Tongue-FLD 舌照与超声分组研究资料 · 核对发布页 | [记录](<https://github.com/MLDMXM2017/HSM-TDF>) |
 | 2026 | TongueBench · 10.5281/zenodo.20701289 · 文件可见 | [记录](<https://zenodo.org/records/20701288>) · [出处](<https://doi.org/10.3389/frai.2026.1943004>) |
 | 2026 | TriCM-DF Acupuncture Corpus · 30b1137c · 文件可见 | [记录](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF>) · [版本](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF/tree/30b1137cebb50f206d402972c90ef7ea43fcea5c>) |
 | 2026 | 英国针灸师培训需求调查 · 10.5258/soton/d3948 · 核对发布页 | [记录](<https://eprints.soton.ac.uk/511722/>) · [出处](<https://doi.org/10.1016/j.eujim.2026.102670>) |
@@ -228,6 +231,7 @@
 | 2025 | TCM-m3 检索训练数据 · 9df87f1b · 公开记录 | [记录](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
 | 2025 | TCM-MKG 中医药多维知识图谱 · 公开记录 | [记录](<https://zenodo.org/records/15395588>) · [出处](<https://doi.org/10.1016/j.jpha.2025.101342>) |
 | 2025 | TCM-Text-Exams 近年中医执业/考研真题文本基准 · fb0a6e45 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927>) |
+| 2025 | 标准化舌象病理标注数据集 · 核对发布页 | [记录](<https://doi.org/10.5061/dryad.1c59zw48r>) · [出处](<https://arxiv.org/abs/2507.18288>) |
 | 2025 | TCM-Vision-Benchmark 中医视觉评测（药材识别/望诊等，约 7k 题） · 86871c8f · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark/tree/86871c8fb48f0a678efe839cebe1936ed4dcf495>) |
 | 2025 | 中药处方审核评测基准 · v3 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.29651261.v3>) · [出处](<https://doi.org/10.1038/s41597-025-06387-6>) |
 | 2025 | TCMLE · 39e92cda · 文件可见 | [记录](<https://huggingface.co/datasets/Bolin97/TCMLE>) · [版本](<https://huggingface.co/datasets/Bolin97/TCMLE/tree/39e92cda586860c29a0ee00e4e29e15aedabb359>) |

@@ -148,3 +148,37 @@ Checked public file listings, declared licences and shard numbering. A file list
 | `lingdan-v2` | [TCMLLM/Lingdan-14B-Base](https://huggingface.co/TCMLLM/Lingdan-14B-Base/tree/15735d9e71903ec5a977db12224b772451b07544) | 6 weights | apache-2.0 |
 | `hf-chenhaodev-tcm-qwen3-8b-lora` | [chenhaodev/tcm-qwen3-8b-lora](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora/tree/b097e797705988e444bfc87fc3427f69771f4c86) | 1 adapter | apache-2.0 |
 | `hf-chenhaodev-tcm-qwen3-8b-lora` | [chenhaodev/tcm-qwen3-8b-gguf](https://huggingface.co/chenhaodev/tcm-qwen3-8b-gguf/tree/9adbdffcd0dcdd08c472ec48e7e2c53e5ce306c4) | 3 weights | apache-2.0 |
+
+## 舌象研究、数据划分和可复现性
+
+按舌图分割、光谱、舌诊问答、视觉语言模型和图像分类检索 PubMed。用 Europe PMC 交叉核对 13 个 PMID 的题名、期刊、年份和 DOI。8 篇补录，5 篇已在库。另加 1 个工具和 1 项队列资料。项目页未明确首发时间的两项按核查年列示。
+
+- [预印本](https://arxiv.org/abs/2507.18288)与[期刊论文](https://www.icck.org/article/abs/bish.2026.303296)作者有重合。比较[原项目](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset)和[期刊所列项目](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)，各自列出 5,594、572、553 张，合计 6,719 张。两页均写 21 类，但清单只列出 20 个名称，末两项顺序不同。按同一队列合并检索，保留两个 ID，不能据此断言标注或文件完全相同。
+- 两个 Tongue-FLD 仓库的 5,717 个样本按同一项目计。两个图像项目之间不作合并。未下载图像、标签或患者资料。
+- MMIR-TCM 的项目说明和 CycleTCM 的代码入口分列。ZhongJing-OMNI的题库完整度仍待确认。
+- Grouped image collections at the cohort level using author overlap, public project descriptions and matching split counts. Label order differs, and no files were compared. Metadata and full data availability are tracked separately.
+
+### 新收录
+
+- `paper-pmid-38051474` [Noninvasive Diagnostic Technique for Nonalcoholic Fatty Liver Disease Based on Features of Tongue Images](https://pubmed.ncbi.nlm.nih.gov/38051474/)
+- `paper-pmid-37125807` [Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application](https://pubmed.ncbi.nlm.nih.gov/37125807/)
+- `paper-pmid-36191350` [Human-computer interaction based health diagnostics using ResNet34 for tongue image classification](https://pubmed.ncbi.nlm.nih.gov/36191350/)
+- `paper-pmid-34891960` [An Automatic Petechia Dots Detection Method on Tongue](https://pubmed.ncbi.nlm.nih.gov/34891960/)
+- `paper-pmid-34756217` [Grouping attributes zero-shot learning for tongue constitution recognition](https://pubmed.ncbi.nlm.nih.gov/34756217/)
+- `paper-pmid-21137413` [[Rapid diagnosis of fatty liver by glossoscopy based on spectrometry]](https://pubmed.ncbi.nlm.nih.gov/21137413/)
+- `paper-pmid-17920813` [Classification of hyperspectral medical tongue images for tongue diagnosis](https://pubmed.ncbi.nlm.nih.gov/17920813/)
+- `paper-pmid-16355442` [Computerized diagnosis from tongue appearance using quantitative feature classification](https://pubmed.ncbi.nlm.nih.gov/16355442/)
+- `ds-tongue-fld` [Tongue-FLD 舌照与超声分组研究资料](https://github.com/MLDMXM2017/HSM-TDF)
+- `tongue-phenotyping-pipeline` [舌图数字表型分析脚本](https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping)
+
+### 已有条目的依据
+
+- `lu2026-tongue-mafld-fusion` [lu2026-tongue-mafld-fusion](https://pubmed.ncbi.nlm.nih.gov/42181845/)
+- `tonguevlm` [tonguevlm](https://pubmed.ncbi.nlm.nih.gov/41818740/)
+- `tonguenet` [tonguenet](https://pubmed.ncbi.nlm.nih.gov/40352152/)
+- `hist-2021-automatic-construction-of-ch` [hist-2021-automatic-construction-of-ch](https://pubmed.ncbi.nlm.nih.gov/31059462/)
+- `mmir-tcm` [mmir-tcm](https://github.com/jw-chae/MMIR-TCM)
+- `tongue-mllm-region` [tongue-mllm-region](https://github.com/NJU-MedAI-Lab/CycleTCM)
+- `ds-zhongjing-omni` [ds-zhongjing-omni](https://github.com/pariskang/ZhongJing-OMNI)
+- `ds-tcm-tongue` [ds-tcm-tongue](https://doi.org/10.62762/bish.2026.303296)
+- `ds-tongue-bish` [ds-tongue-bish](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)
