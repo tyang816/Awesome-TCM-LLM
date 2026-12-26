@@ -142,7 +142,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（332）
+## 数据版本与访问（333）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -348,6 +348,7 @@
 | 2025 | TCM-Rerank-v2-m3 排序训练数据 · 54a637ec · 公开记录 | [记录](<https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset>) |
 | 2025 | TCM-m3 检索训练数据 · 9df87f1b · 公开记录 | [记录](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
 | 2025 | TCM-MKG 中医药多维知识图谱 · 公开记录 | [记录](<https://zenodo.org/records/15395588>) · [出处](<https://doi.org/10.1016/j.jpha.2025.101342>) |
+| 2025 | 中医辨证辨病与处方推荐评测数据 · 访问受限 | [记录](<https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md>) |
 | 2025 | TCM-Text-Exams 近年中医执业/考研真题文本基准 · fb0a6e45 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927>) |
 | 2025 | 标准化舌象病理标注数据集 · 核对发布页 | [记录](<https://doi.org/10.5061/dryad.1c59zw48r>) · [出处](<https://arxiv.org/abs/2507.18288>) |
 | 2025 | TCM-Vision-Benchmark 中医视觉评测（药材识别/望诊等，约 7k 题） · 86871c8f · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark/tree/86871c8fb48f0a678efe839cebe1936ed4dcf495>) |

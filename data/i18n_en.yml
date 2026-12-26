@@ -2182,7 +2182,11 @@ ds-classic-formula-key:
   name_en: Official reference tables for classical formulas
   summary_en: Official key-information tables for ancient classic formulas, not patient records. The notices cover 7 formulas in 2020, 25 including Zhuye Shigao Tang in 2023, and 43 including Xuanfu Daizhe Tang in 2025. The 2025 table gives source, processing, and gram doses. In Xuanfu Daizhe Tang, licorice is dry-fried (41.40 g) and pinellia is Qing Ban Xia (34.50 g). The decoction uses 2000 mL of water, reduces to 1200 mL, removes the marc, boils again to 600 mL, and is taken warm at 200 mL three times a day.
 tcm-tbosd:
-  summary_en: 'CCL 2025 shared task. Qilu University of Technology and the Affiliated Hospital of Shandong University of Traditional Chinese Medicine built TCM-TBOSD from de-identified records: 1,500 cases, 10 syndromes, 4 diseases, and 381 herbs. The prescription field lists herb names and, as the paper states, excludes doses. The repository has baseline code and a confidentiality form; the case table is not in the file listing.'
+  summary_en: The report defines a 10-pattern, 4-disease and 381-herb benchmark. Task 1 averages two accuracies. Task 2 measures herb overlap and list size. It does not test dosing or clinical benefit. Table 2 lists eight teams.
+  name_en: TCM-TBOSD · CCL 2025 Task 9 overview
+  orgs_en:
+  - Qilu University of Technology (Shandong Academy of Sciences)
+  - Affiliated Hospital of Shandong University of Traditional Chinese Medicine
 tcm-dili-signals:
   summary_en: Uses adverse-reaction monitoring data to look for new risk signals and susceptibility factors in traditional Chinese medicine–induced liver injury. The journal page publishes the article and does not release case rows.
 sasang-fusion:
@@ -6759,16 +6763,24 @@ ds-tcmphal:
   summary_en: A hallucination detection collection of 10,000 annotated pharmacy QA examples. The project lists an archive and scripts to compare direct answers, supplied knowledge and search-assisted answers.
 ccl25-tcm-augmentation:
   name_en: 'CCL25-Eval Task 9: Few-shot data augmentation for TCM pattern identification and prescription generation'
-  summary_en: This system report combines lexical augmentation and controlled text generation before LoRA fine-tuning. It reports separate scores for pattern and disease identification and for prescription recommendation.
+  summary_en: Starting from 800 training cases, Xinjiang University expanded disease, pattern and herb examples separately before fine-tuning HuatuoGPT2-7B. Table 5 compares variants with and without augmentation.
+  orgs_en:
+  - Xinjiang University
 ccl25-tcm-retrieval:
   name_en: 'CCL25-Eval Task 9: Retrieval-augmented language models for pattern identification and prescription generation'
-  summary_en: Three tuned models vote on disease and pattern labels. For the prescription task, retrieval supplies a candidate set. The report separates the training procedures used for the two tasks.
+  summary_en: Dalian University of Technology votes across three models and retrieves candidate lists for herb prediction. Table 4 reports 0.4705 on validation. Use 0.4632 for the second task on leaderboard B.
+  orgs_en:
+  - Dalian University of Technology
 ccl25-tcm-instruction:
   name_en: 'CCL25-Eval Task 9: Instruction tuning for disease and pattern identification and herbal prescription generation'
-  summary_en: This submission uses Qwen2.5-7B-Instruct and Qwen3-4B. A validation split guides the training duration before LoRA fine-tuning on the full training set for the shared tasks.
+  summary_en: Ganxi Cancer Hospital fine-tuned all parameters of Qwen2.5-7B-Instruct for diagnosis and used LoRA on Qwen3-4B for herb lists. The byline follows the Chinese proceedings and first page of the paper.
+  orgs_en:
+  - Ganxi Cancer Hospital
 ccl25-tcm-multitask:
   name_en: 'System Report for CCL25-Eval Task 9: Leveraging Chain-of-Thought and Multi-task Learning for Optimized Traditional Chinese Medicine Diagnosis and Treatment'
-  summary_en: This shared-task system reuses context across pattern identification, disease classification and prescription generation. It describes how examples from the three stages are combined for multitask training.
+  summary_en: Yunnan University used one Qwen2.5-7B-Instruct model for three stages of a dialogue. The error analysis groups cases by earlier mistakes to examine their association with the final herb list.
+  orgs_en:
+  - Yunnan University
 paclic-viherbqa:
   name_en: 'ViHerbQA: A Robust QA Model for Vietnamese Traditional Herbal Medicine'
   summary_en: The team used 745 articles to generate over 200,000 question–answer pairs for ViT5 in open- and closed-book settings. The project lists MIT for its code and asks researchers to contact the authors for data.
@@ -8544,3 +8556,10 @@ ds-hkbu-cmsd:
   title_en: HKBU Chinese Medicine Specimen Database
   summary_en: This bilingual catalogue focuses on specimens, varieties and authentication. Keep plant species, medicinal parts and physical specimens separate. The search service requested browser verification, so the current record count remains unverified.
   orgs_en: *id001
+ds-tcm-tbosd:
+  name_en: TCM-TBOSD dataset
+  title_en: TCM-TBOSD dataset
+  summary_en: The organizers describe 800 training, 200 unlabelled validation and 500 withheld test records. During the contest applicants had to sign a confidentiality agreement. Non-profit research only. Post-event access is unconfirmed.
+  orgs_en:
+  - Qilu University of Technology (Shandong Academy of Sciences)
+  - Affiliated Hospital of Shandong University of Traditional Chinese Medicine

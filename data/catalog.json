@@ -18756,7 +18756,7 @@
       "type": "resource",
       "year": 2025,
       "venue": "CCL 2025",
-      "summary_zh": "CCL 2025 评测任务。齐鲁工业大学（山东省科学院）与山东中医药大学附属医院用脱敏病历做成 TCM-TBOSD，1500 条，覆盖 10 种证型、4 种疾病、381 味药。处方字段是药名列表，论文写明不包括剂量。仓库有基线代码和数据使用保密承诺书，病例表没有直接放在文件列表里。",
+      "summary_zh": "怎样比较四篇参赛方法？先看辨证与辨病的平均准确率，再看药名列表的重合度和长度。评测有 10 种证型、4 种疾病、381 味药。它没有评估剂量或疗效。表 2 列出八队的 B 榜分数。",
       "tags": [
         "benchmark",
         "evaluation",
@@ -18769,10 +18769,34 @@
       "links": {
         "论文": "https://aclanthology.org/2025.ccl-2.45/",
         "PDF": "https://aclanthology.org/2025.ccl-2.45.pdf",
-        "代码": "https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation"
+        "代码": "https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation",
+        "申请说明": "https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md",
+        "会议目录": "https://cips-cl.org/static/anthology/CCL-2025/CCL2025.html"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "paper_title": "CCL25-Eval任务9总结报告：中医辨证辨病及中药处方生成评测",
+      "authors": [
+        "王聪",
+        "赵直倬",
+        "李一硕",
+        "管红娇",
+        "王怡斐",
+        "李振宇",
+        "鹿文鹏"
+      ],
+      "pages": "376–386",
+      "license_note": "Bibliographic data and original commentary only. The competition data require a separate application and are limited to non-commercial research.",
+      "related_ids": [
+        "ds-tcm-tbosd",
+        "ccl25-tcm-augmentation",
+        "ccl25-tcm-retrieval",
+        "ccl25-tcm-instruction",
+        "ccl25-tcm-multitask",
+        "person-lu-wenpeng",
+        "person-guan-hongjiao"
+      ],
+      "anthology_id": "2025.ccl-2.45"
     },
     {
       "id": "tcm-dili-signals",
@@ -50775,21 +50799,44 @@
       "type": "resource",
       "year": 2025,
       "venue": "CCL 2025 Eval",
-      "summary_zh": "参赛团队用两种方式扩展已有样本，一种改写词语，另一种让模型按要求生成文本。随后用 LoRA 微调，分别评估辨证辨病和处方推荐两项任务。",
+      "summary_zh": "新疆大学以 800 份训练记录为起点，分别增强疾病、证型和处方样本，再微调 HuatuoGPT2-7B。表 5 比较去掉数据增强或部分增强方法后，两项分数怎样变化。",
       "tags": [
         "llm",
         "prescription"
       ],
       "links": {
         "论文": "https://aclanthology.org/2025.ccl-2.41/",
-        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/",
+        "PDF": "https://aclanthology.org/2025.ccl-2.41.pdf",
+        "会议目录": "https://cips-cl.org/static/anthology/CCL-2025/CCL2025.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic data and original commentary only. The competition data require a separate application and are limited to non-commercial research.",
       "related_ids": [
         "tcm-tbosd"
-      ]
+      ],
+      "orgs": [
+        "新疆大学"
+      ],
+      "authors": [
+        "左梓呈",
+        "任佳敏",
+        "吐尔地·托合提"
+      ],
+      "paper_title": "CCL25-Eval任务9系统报告:中医辨证辨病及处方生成中的少样本数据增强方法",
+      "pages": "347–354",
+      "anthology_id": "2025.ccl-2.41",
+      "evaluation": {
+        "benchmark": "tcm-tbosd",
+        "split": "B",
+        "table": 2,
+        "team_label": "Team.5",
+        "task1": "0.5530",
+        "task2": "0.4515",
+        "overall": "0.5022",
+        "source": "https://aclanthology.org/2025.ccl-2.45.pdf"
+      }
     },
     {
       "id": "ccl25-tcm-retrieval",
@@ -50798,7 +50845,7 @@
       "type": "resource",
       "year": 2025,
       "venue": "CCL 2025 Eval",
-      "summary_zh": "团队让三个模型投票判断病名和证型，再从相似记录中检索候选处方。论文分别说明两项任务的训练方式，可与同一评测中的直接生成方法对照。",
+      "summary_zh": "大连理工大学用三种模型投票判断疾病和证型，再为药名列表检索相似病例。表 4 的 0.4705 来自验证集。对照其他队伍时，应使用 B 榜第二项的 0.4632。",
       "tags": [
         "rag",
         "llm",
@@ -50806,14 +50853,41 @@
       ],
       "links": {
         "论文": "https://aclanthology.org/2025.ccl-2.42/",
-        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/",
+        "PDF": "https://aclanthology.org/2025.ccl-2.42.pdf",
+        "会议目录": "https://cips-cl.org/static/anthology/CCL-2025/CCL2025.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic data and original commentary only. The competition data require a separate application and are limited to non-commercial research.",
       "related_ids": [
         "tcm-tbosd"
-      ]
+      ],
+      "orgs": [
+        "大连理工大学"
+      ],
+      "authors": [
+        "康益扬",
+        "姚佳琪",
+        "吕腾啸",
+        "徐博",
+        "罗凌",
+        "孙媛媛",
+        "林鸿飞"
+      ],
+      "paper_title": "CCL25-Eval任务9系统报告:一种面向中医辨证与处方生成任务的检索增强大模型方法",
+      "pages": "355–362",
+      "anthology_id": "2025.ccl-2.42",
+      "evaluation": {
+        "benchmark": "tcm-tbosd",
+        "split": "B",
+        "table": 2,
+        "team_label": "Team.3",
+        "task1": "0.5710",
+        "task2": "0.4632",
+        "overall": "0.5171",
+        "source": "https://aclanthology.org/2025.ccl-2.45.pdf"
+      }
     },
     {
       "id": "ccl25-tcm-instruction",
@@ -50822,21 +50896,43 @@
       "type": "resource",
       "year": 2025,
       "venue": "CCL 2025 Eval",
-      "summary_zh": "参赛报告用 Qwen2.5-7B-Instruct 和 Qwen3-4B 分别探索两项任务，先在验证集上比较训练轮数，再利用完整训练集微调。适合查看小模型如何适配这项评测。",
+      "summary_zh": "赣西肿瘤医院分别训练两种模型。辨证辨病对 Qwen2.5-7B-Instruct 做全参数微调，预测药名则用 Qwen3-4B 做 LoRA 微调。作者按中文会议目录及原文首页核对。",
       "tags": [
         "llm",
         "prescription"
       ],
       "links": {
         "论文": "https://aclanthology.org/2025.ccl-2.43/",
-        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/",
+        "PDF": "https://aclanthology.org/2025.ccl-2.43.pdf",
+        "会议目录": "https://cips-cl.org/static/anthology/CCL-2025/CCL2025.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic data and original commentary only. The competition data require a separate application and are limited to non-commercial research.",
       "related_ids": [
         "tcm-tbosd"
-      ]
+      ],
+      "orgs": [
+        "赣西肿瘤医院"
+      ],
+      "authors": [
+        "李南书"
+      ],
+      "paper_title": "CCL25-Eval 任务9系统报告:基于大模型及指令微调方法的中医辨证辨病及中药处方生成研究",
+      "pages": "363–368",
+      "anthology_id": "2025.ccl-2.43",
+      "evaluation": {
+        "benchmark": "tcm-tbosd",
+        "split": "B",
+        "table": 2,
+        "team_label": "Team.1",
+        "task1": "0.6480",
+        "task2": "0.4259",
+        "overall": "0.5369",
+        "source": "https://aclanthology.org/2025.ccl-2.45.pdf"
+      },
+      "byline_note": "Byline and Chinese title checked against the CIPS programme and PDF p. 363. The ACL listing has a different author string. The English heading on p. 363 refers to a different task."
     },
     {
       "id": "ccl25-tcm-multitask",
@@ -50845,7 +50941,7 @@
       "type": "resource",
       "year": 2025,
       "venue": "CCL 2025 Eval",
-      "summary_zh": "团队把三个阶段放入同一段对话，后续阶段沿用前面的判断。论文还说明如何合并三项任务的训练样本，适合研究前一步错误对后续输出的影响。",
+      "summary_zh": "云南大学将辨证、辨病、生成药名列表串成多轮对话，用同一个 Qwen2.5-7B-Instruct 处理。论文按前两步的对错分组，检查早期判断失误时，最后一步会受到什么影响。",
       "tags": [
         "reasoning",
         "llm",
@@ -50853,14 +50949,37 @@
       ],
       "links": {
         "论文": "https://aclanthology.org/2025.ccl-2.44/",
-        "任务说明": "https://aclanthology.org/2025.ccl-2.45/"
+        "任务说明": "https://aclanthology.org/2025.ccl-2.45/",
+        "PDF": "https://aclanthology.org/2025.ccl-2.44.pdf",
+        "会议目录": "https://cips-cl.org/static/anthology/CCL-2025/CCL2025.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "仅列会议题录和公开链接。数据、模型及程序的复用请分别核对。",
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic data and original commentary only. The competition data require a separate application and are limited to non-commercial research.",
       "related_ids": [
         "tcm-tbosd"
-      ]
+      ],
+      "orgs": [
+        "云南大学"
+      ],
+      "authors": [
+        "Jian Zhang",
+        "Wei Zhu",
+        "Zhiwen Tang"
+      ],
+      "paper_title": "System Report for CCL25-Eval Task 9: Leveraging Chain-of-Thought and Multi-task Learning for Optimized Traditional Chinese Medicine Diagnosis and Treatment",
+      "pages": "369–375",
+      "anthology_id": "2025.ccl-2.44",
+      "evaluation": {
+        "benchmark": "tcm-tbosd",
+        "split": "B",
+        "table": 2,
+        "team_label": "Team.8",
+        "task1": "0.5390",
+        "task2": "0.4189",
+        "overall": "0.4789",
+        "source": "https://aclanthology.org/2025.ccl-2.45.pdf"
+      }
     },
     {
       "id": "paclic-viherbqa",
@@ -65964,6 +66083,46 @@
       "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
       "status": "published",
       "verified_at": "2026-12-27"
+    },
+    {
+      "id": "ds-tcm-tbosd",
+      "name": "TCM-TBOSD",
+      "type": "dataset",
+      "title_zh": "中医辨证辨病与处方推荐评测数据",
+      "year": 2025,
+      "venue": "CCL 2025 Eval",
+      "section": "评测基准",
+      "summary_zh": "1,500 份脱敏病历分为训练 800、验证 200、测试 500。主办方要求提交保密承诺书，供非营利科研使用。按比赛说明，验证集不带标签，测试集不公开。赛后能否申请仍需确认。",
+      "orgs": [
+        "齐鲁工业大学（山东省科学院）",
+        "山东中医药大学附属医院"
+      ],
+      "tags": [
+        "benchmark",
+        "evaluation",
+        "prescription"
+      ],
+      "links": {
+        "申请说明": "https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md",
+        "任务论文": "https://aclanthology.org/2025.ccl-2.45/",
+        "评测代码": "https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "access": "restricted",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Competition rules require a signed confidentiality agreement and limit use to non-profit research. No commercial use. The test split is withheld. Post-event availability unconfirmed.",
+      "repository_revision": "963e075696566a5d63d7cd929424582fdf2e46e9",
+      "revision_url": "https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md",
+      "related_ids": [
+        "tcm-tbosd"
+      ],
+      "record_count": 1500,
+      "splits": {
+        "train": 800,
+        "validation": 200,
+        "test": 500
+      }
     }
   ]
 }
