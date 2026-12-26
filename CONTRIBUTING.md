@@ -2,6 +2,8 @@
 
 感谢关注 [Awesome-TCM-LLM](https://github.com/tyang816/Awesome-TCM-LLM)！
 
+[分类总览](wiki/Home.md) · [全球检索与核验方法](wiki/Discovery.md) · [历史检索记录](data/research/)
+
 ## 如何添加资源
 
 **单一数据源**：请修改 [`data/catalog.yml`](data/catalog.yml)，不要只改 `README.md`。
@@ -10,14 +12,12 @@
 2. 本地运行：
 
 ```bash
+python3 -m pip install -r requirements.txt
 python3 scripts/build_readme.py
+python3 scripts/validate_catalog.py
 ```
 
-会同时生成：
-
-- 中文 [`README.md`](README.md) 与英文 [`README_EN.md`](README_EN.md)（默认只展开开源模型表，其余栏目折叠）
-- [`data/catalog.json`](data/catalog.json)（项目页用）
-- Wiki 生成页 [`wiki/Models.md`](wiki/Models.md)、[`wiki/Datasets.md`](wiki/Datasets.md)、[`wiki/Benchmarks.md`](wiki/Benchmarks.md)、[`wiki/People.md`](wiki/People.md)（导师完整名单在此，README 导师栏只保留概述和人数）、[`wiki/Expert.md`](wiki/Expert.md)（专家资料完整列表在此，README 只保留概述和数量）
+构建会更新中英文 README、机器可读的 [catalog.json](data/catalog.json)，以及模型、数据集、评测、导师、专家资料、新闻、综述、专利、论文、课程十个[分类页](wiki/Home.md)。校验会核对结构、日期、翻译覆盖与生成内容。
 
 英文摘要维护在 [`data/i18n_en.yml`](data/i18n_en.yml)（按条目 `id`），新增资源时请一并补上。**不要手改 README**，下次生成会被覆盖。
 

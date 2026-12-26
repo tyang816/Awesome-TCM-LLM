@@ -1861,7 +1861,7 @@ def main() -> None:
     write_wiki_generated(classify_items(zh_items), zh_items)
     msg = (
         f"Wrote {README_ZH.relative_to(ROOT)}, {README_EN.relative_to(ROOT)}, "
-        f"{CATALOG_JSON.relative_to(ROOT)}, and wiki/{{Models,Datasets,Benchmarks,People,Expert}}.md "
+        f"{CATALOG_JSON.relative_to(ROOT)}, and 10 catalog pages under wiki/ "
         f"({len(payload['items'])} items; i18n_en={len(i18n_en)})"
     )
     print(msg)

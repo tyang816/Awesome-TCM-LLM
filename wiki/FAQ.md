@@ -2,11 +2,11 @@
 
 ## 为什么打开 README 几乎看不到列表？
 
-默认只展开开源权重表，避免条目铺满一屏。点「新闻 / 综述 / 专利 / 论文 / 数据集 / 学习资料」标题即可；条目多的栏里再点年份或高校。导师完整名单不在 README 里，见下一问。
+首页保留模型表、分类概览与导航。可在[完整目录](Home.md)中进入十个分类页。
 
 ## 为什么 README 里没有完整导师名单？
 
-导师名单比较长，放进 README 会超过 GitHub 首页大约 500 KB 的渲染上限。完整名单在 [[People]]，README「导师」栏只保留概述和人数统计。
+导师名单比较长，放进 README 会超过 GitHub 首页大约 500 KB 的渲染上限。完整名单在 [People](People.md)，README「导师」栏只保留概述和人数统计。
 
 ## 为什么 README 里找不到某篇按年份排的论文？
 
@@ -32,10 +32,6 @@
 
 仓库 Settings → Features → Wikis。首次可建空白 Home，再按 [PUBLISH.md](https://github.com/tyang816/Awesome-TCM-LLM/blob/main/wiki/PUBLISH.md) 把 `wiki/` 推到 `*.wiki.git`。未打开前，用仓库内 `wiki/*.md` 即可预览。
 
-## survey/ 目录是什么？
-
-综述投稿工作区，不替代本清单。论文写完可以回流 catalog；不要把 catalog 倒灌进手稿当参考文献库。
-
 ## 我可以只提交英文或只提交中文吗？
 
-可以先补中文 `summary_zh` 开 PR，但请尽量同时写 `i18n_en.yml`，否则英文 README 会缺摘要。
+若只有标题或原始链接，可以提交 Issue。收录时需补齐中文和英文摘要，运行校验后再合并。

@@ -6,14 +6,14 @@ README 首屏「先看这里」是结论；本页把理由写全。
 
 | 你的任务 | 下一步 |
 | --- | --- |
-| 本地跑一个中医问答 / 辨证模型 | 先看 **MedChatZH**（问诊）或扁仓 / 仲景；[[Models]] 开源权重表里优先 **代码 + 权重 + 数据** 三件套 |
+| 本地跑一个中医问答 / 辨证模型 | 先看 **MedChatZH**（问诊）或扁仓 / 仲景；[Models](Models.md) 开源权重表里优先 **代码 + 权重 + 数据** 三件套 |
 | 做舌诊、面诊、多模态 | 模型标签含 `multimodal`；数据看 TCM-Ladder、舌象集、ZhongJing-OMNI |
-| 搭问诊 / 处方 Agent | README「智能体」栏 + GraphRAG 系统，不要只 fine-tune 一个 7B |
-| 报数字、做对比实验 | [[Benchmarks]]，先分清「考试回忆」和「辨证/临床」 |
-| 写相关工作 / 开题 | README 综述栏（近两年打开，更早折叠） |
-| 查相关专利 | README 专利栏（只收模型 / KG-QA / RAG 问诊等相关件） |
+| 搭问诊 / 处方 Agent | [论文](Papers.md)中的智能体与知识检索研究，核对工具调用方式 |
+| 报数字、做对比实验 | [Benchmarks](Benchmarks.md)，先分清「考试回忆」和「辨证/临床」 |
+| 写相关工作 / 开题 | [综述](Surveys.md)，按发表年份选择 |
+| 查相关专利 | [专利](Patents.md)（只收模型 / KG-QA / RAG 问诊等相关件） |
 | 继续预训练 | 数据集「原始书籍 / 预训练语料」 |
-| 找中医药人工智能导师 | [[People]]（完整名单；README「导师」栏仅概述和人数），先按地区，再按高校、医院或公司 |
+| 找中医药人工智能导师 | [People](People.md)（完整名单；README「导师」栏仅概述和人数），先按地区，再按高校、医院或公司 |
 | 找公开课或系列讲座 | README「学习资料」，按平台和高校点开 |
 
 ## 2. 开源权重怎么挑（经验规则）
@@ -37,4 +37,4 @@ README 首屏「先看这里」是结论；本页把理由写全。
 - 只用执业考试准确率论证临床能力
 - 在 README 里手改一条（下次生成会被覆盖）
 
-接下来：[[Models]] · [[Datasets]] · [[Contributing]]
+接下来：[Models](Models.md) · [Datasets](Datasets.md) · [Contributing](Contributing.md)

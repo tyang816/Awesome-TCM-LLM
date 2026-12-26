@@ -10,11 +10,12 @@
 
 ```bash
 python3 scripts/build_readme.py
+python3 scripts/validate_catalog.py
 ```
 
-4. 提交：`catalog.yml`、`i18n_en.yml`、`catalog.json`、`README.md`、`README_EN.md`，以及若有变更的 `wiki/Models.md`、`wiki/Datasets.md`、`wiki/Benchmarks.md`、`wiki/People.md`。
+4. 对照生成差异，提交两个 YAML、生成的 JSON、中英文 README 和本轮确有改动的分类页。完整目录见[导航](Home.md)。检索及去重方法见[检索指南](Discovery.md)。
 
-不要只改 README。生成脚本会按 [[Taxonomy]] 重排专栏和折叠块。
+不要只改 README。生成脚本会按 [Taxonomy](Taxonomy.md) 重排专栏和折叠块。
 
 ## 写一条好摘要
 

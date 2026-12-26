@@ -12,8 +12,8 @@
 | `dataset` | 数据集 | 用 `section` 再分栏 |
 | `model_hf` | 开源模型 · HF 折叠 | 精选 Hugging Face 权重，可与 resource 模型互补 |
 | `patent` | 专利 | 中医大模型、知识图谱问答、RAG 问诊等公开专利，不限中国；`venue` 写公开号 |
-| `expert` | 专家资料（README 概述；完整列表见 Wiki [[Expert]]） | 诊疗指南/共识、标准、药典与质量、医保目录、经典名方与制剂、古籍医案、传承人才、科研项目、民族医药与国际化、药材产业。用 `section` 分十类，不进论文栏 |
-| `person` | 导师（README 概述；完整名单见 Wiki [[People]]） | 中医药与人工智能交叉的高校、科研机构、产业、医院导师或研发负责人。`section` 只用 `高校` / `产业` / `医院`。完整名单在 Wiki 里先按地区，再按高校、医院或公司排列 |
+| `expert` | 专家资料（README 概述；完整列表见 Wiki [Expert](Expert.md)） | 诊疗指南/共识、标准、药典与质量、医保目录、经典名方与制剂、古籍医案、传承人才、科研项目、民族医药与国际化、药材产业。用 `section` 分十类，不进论文栏 |
+| `person` | 导师（README 概述；完整名单见 Wiki [People](People.md)） | 中医药与人工智能交叉的高校、科研机构、产业、医院导师或研发负责人。`section` 只用 `高校` / `产业` / `医院`。完整名单在 Wiki 里先按地区，再按高校、医院或公司排列 |
 
 ## 决定 resource 落点的顺序
 
@@ -94,7 +94,7 @@
   verified_at: '2026-08-16'
 ```
 
-英文摘要写到 `data/i18n_en.yml`，键为同一 `id`。完整流程见 [[Contributing]]。
+英文摘要写到 `data/i18n_en.yml`，键为同一 `id`。完整流程见 [Contributing](Contributing.md)。
 
 
 ## expert.section
