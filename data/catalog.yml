@@ -41377,3 +41377,476 @@ items:
   status: published
   verified_at: '2026-12-26'
   license_note: Public institutional profile. Link and original summary only.
+- id: ds-insomnia-ml-ieee
+  name: 中医失眠医案的机器学习研究资料
+  type: dataset
+  year: 2020
+  section: 临床结构化 / 处方
+  venue: IEEE DataPort
+  doi: 10.21227/bws0-nm98
+  source_revision: 10.21227/bws0-nm98
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-4.0
+  summary_zh: 作者报告汇集一位医师的 654 例失眠医案，用于分析诊疗记录中的规律。该数字来自研究说明，原始医案的开放范围待核。
+  tags:
+  - clinical
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.21227/bws0-nm98
+    发布页: https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-esul-span-evaluation
+  name: 中药功效术语切分与概念匹配评估
+  type: dataset
+  year: 2026
+  section: 评测基准
+  venue: Zenodo
+  doi: 10.5281/zenodo.25221188
+  source_revision: 10.5281/zenodo.25221188
+  access: public-files
+  access_checked_at: '2026-12-26'
+  license_note: CC BY 4.0 for tables and MIT for scripts. Original source texts excluded.
+  declared_licenses:
+  - cc-by-4.0
+  - mit
+  version: 1.0.0
+  listed_files: 1
+  summary_zh: 同一批 180 对表达按不同粒度切分，比较概念映射结果。可查字符偏移、图谱节点与复现脚本，评估表不含原文。表格和脚本分别使用 CC BY 4.0 和 MIT。
+  tags:
+  - evaluation
+  - nlp
+  - kg
+  - herbal
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25221188
+    发布页: https://zenodo.org/records/25221188
+    各版记录: https://doi.org/10.5281/zenodo.25221187
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-acupuncture-skill-video-tables
+  name: 针刺手法视频标注与教学评估表
+  type: dataset
+  year: 2026
+  section: 公开资料整理
+  venue: Figshare
+  doi: 10.6084/m9.figshare.31878754.v1
+  source_revision: 10.6084/m9.figshare.31878754.v1
+  access: public-files
+  access_checked_at: '2026-12-26'
+  license_note: DataCite lists CC BY 4.0. Confirm terms on Figshare for each file.
+  declared_licenses:
+  - cc-by-4.0
+  version: '1'
+  listed_files: 4
+  summary_zh: 四份表分列内部建模、外部验证和两类手法教学结果。可以核对训练与验证的区别，发布清单未确认提供原始视频。
+  tags:
+  - acupuncture
+  - multimodal
+  - evaluation
+  links:
+    DOI: https://doi.org/10.6084/m9.figshare.31878754.v1
+    发布页: https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-acugrl
+  name: AcuGRL 穴位与疾病表型关系图
+  type: dataset
+  year: 2025
+  section: 知识图谱
+  venue: IEEE DataPort
+  doi: 10.21227/k31k-0335
+  source_revision: 10.21227/k31k-0335
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-4.0
+  summary_zh: 研究把穴位和疾病表型组织成异构图，用于学习节点表示。可从 IEEE 题录追踪图构建方法，图文件及权重需另核。
+  tags:
+  - acupuncture
+  - kg
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.21227/k31k-0335
+    发布页: https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-uk-acupuncture-delphi
+  name: 英国针灸师培训需求调查
+  type: dataset
+  year: 2026
+  section: 公开资料整理
+  venue: University of Southampton
+  doi: 10.5258/soton/d3948
+  source_revision: 10.5258/soton/d3948
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: No reuse licence confirmed in the registry. Check the provider.
+  summary_zh: 南安普敦大学登记的德尔菲调查，聚焦针灸师在支持健康行为改变方面的培训需求。附研究论文，调查材料的使用条件待核。
+  tags:
+  - acupuncture
+  - education
+  links:
+    DOI: https://doi.org/10.5258/soton/d3948
+    发布页: https://eprints.soton.ac.uk/511722/
+    论文: https://doi.org/10.1016/j.eujim.2026.102670
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-phantom-acupuncture-signals
+  name: 模拟针刺实验的感觉评分与生理信号
+  type: dataset
+  year: 2014
+  section: 公开资料整理
+  venue: Figshare
+  doi: 10.6084/m9.figshare.1094881.v1
+  source_revision: 10.6084/m9.figshare.1094881.v1
+  access: public-files
+  access_checked_at: '2026-12-26'
+  license_note: DataCite lists CC BY 4.0. Confirm terms on Figshare for each file.
+  declared_licenses:
+  - cc-by-4.0
+  version: '1'
+  listed_files: 1
+  summary_zh: 实验资料说明列出基线表、针感和三类生理测量，包括心率、皮肤电导及瞳孔大小。可据此核对主观记录和仪器信号的区别。
+  tags:
+  - acupuncture
+  - multimodal
+  links:
+    DOI: https://doi.org/10.6084/m9.figshare.1094881.v1
+    发布页: https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-korean-pattern-pain-alignment
+  name: 韩医证候与疼痛灾难化量表的语义对齐
+  type: dataset
+  year: 2026
+  section: 东亚传统医学
+  venue: Zenodo
+  doi: 10.5281/zenodo.22972963
+  source_revision: 10.5281/zenodo.22972963
+  access: public-files
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 1
+  summary_zh: 将量表的不同维度与韩医证候概念进行语义比较，提供图谱、对齐结果和审计记录。匹配结果供提出研究假设，不能说明两种概念在临床上等价。
+  tags:
+  - east-asian-tm
+  - kg
+  - nlp
+  - syndrome
+  links:
+    DOI: https://doi.org/10.5281/zenodo.22972963
+    发布页: https://zenodo.org/records/22972963
+    各版记录: https://doi.org/10.5281/zenodo.20589259
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-kampo-jader-reporting
+  name: 日本汉方与其他用药的共同报告分析
+  type: dataset
+  year: 2026
+  section: 东亚传统医学
+  venue: Zenodo
+  doi: 10.5281/zenodo.25513132
+  source_revision: 10.5281/zenodo.25513132
+  access: restricted
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-4.0. Verify scope with the provider. Zenodo restricts file access. No underlying JADER reports redistributed.
+  declared_licenses:
+  - cc-by-4.0
+  summary_zh: 研究整理日本自发报告库中的共同报告信号，涉及分析代码、词表和补充表。两个版本同属一项，文件均受限。共同报告频次不能用作发生率或因果证据。
+  tags:
+  - east-asian-tm
+  - safety
+  - restricted-access
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25513132
+    发布页: https://zenodo.org/records/25513132
+    前一版: https://doi.org/10.5281/zenodo.25476631
+    各版记录: https://doi.org/10.5281/zenodo.25218755
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-usc-don-baker-korean-medicine
+  name: Don Baker 讲座《韩医的过去与现在》
+  type: expert
+  year: 2018
+  section: 传承与人才
+  venue: USC Digital Library
+  doi: 10.25549/pck-c86-46
+  source_revision: 10.25549/pck-c86-46
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: No reuse licence confirmed in the registry. Check the provider.
+  summary_zh: 南加州大学数字图书馆收录的韩国学讲座，介绍韩医的历史与现代发展。讲座举办于 2014 年，目录年份按 2018 年的馆藏登记记录，播放条件待核。
+  tags:
+  - east-asian-tm
+  - lecture
+  - history
+  links:
+    DOI: https://doi.org/10.25549/pck-c86-46
+    馆藏: https://digitallibrary.usc.edu/asset-management/2A3BF1OL69L1E
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-tcm-data-grading
+  name: 中医药行业数据分类分级研究资料
+  type: dataset
+  year: 2026
+  section: 公开资料整理
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.dmh.01052
+  source_revision: 10.57760/sciencedb.dmh.01052
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-nc-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-nc-4.0
+  version: V1
+  summary_zh: 从产业链各环节术语不一致的问题出发，介绍行业数据分类、分级和管理方法。登记说明以学位研究为主，训练集和代码的具体范围待核。
+  tags:
+  - classification
+  - nlp
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.dmh.01052
+    发布页: https://www.scidb.cn/detail?dataSetId=OA_33356ce11d2242bf9edecbb23cbb5081
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-syndrome-scale-oncology
+  name: 肿瘤研究使用的中医证候积分表
+  type: dataset
+  year: 2026
+  section: 临床结构化 / 处方
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.xbyxb.00200
+  source_revision: 10.57760/sciencedb.xbyxb.00200
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc0-1.0. Verify scope with the provider.
+  declared_licenses:
+  - cc0-1.0
+  version: V1
+  summary_zh: 可查一项研究如何定义和记录证候评分。使用前应对照原研究人群、评价时点和计分规则，不能当作通用诊断标准。
+  tags:
+  - clinical
+  - syndrome
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.xbyxb.00200
+    发布页: https://www.scidb.cn/detail?dataSetId=e26b47dcf53242689e511de2a037544c
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-zhejiang-historical-physicians
+  name: 明清浙江医家与学术传承数据库
+  type: dataset
+  year: 2022
+  section: 公开资料整理
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.j00001.00461
+  source_revision: 10.57760/sciencedb.j00001.00461
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc0-1.0. Verify scope with the provider.
+  declared_licenses:
+  - cc0-1.0
+  version: V3
+  summary_zh: 按文献整理 1368 至 1912 年间的浙江医家资料。第 3 版列出 Excel 和 XML 两种格式，可查医家、著作与学术流派，另附数据论文。
+  tags:
+  - historical-data
+  - database
+  - classics
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.j00001.00461
+    发布页: https://www.scidb.cn/detail?dataSetId=8e2a5a3742f24d60abaf0262a0fd7a4c
+    数据论文: https://doi.org/10.11922/11-6035.csd.2022.0043.zh
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-chinese-community-kg-qa
+  name: 中文医疗社区问答与知识图谱
+  type: dataset
+  year: 2022
+  section: 通用中文医疗
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.j00133.00066
+  source_revision: 10.57760/sciencedb.j00133.00066
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-sa-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-sa-4.0
+  version: V1
+  summary_zh: 发布说明列出社区问答、知识图谱和训练代码。面向一般中文医疗问题，适合用来比较引入图谱前后的问答流程，具体中医内容占比待核。
+  tags:
+  - general-medical
+  - kg
+  - corpus
+  - tool
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.j00133.00066
+    发布页: https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-tcm-depression-bibliometrics
+  name: 中医药与抑郁研究的文献计量资料
+  type: dataset
+  year: 2026
+  section: 公开资料整理
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.014wh
+  source_revision: 10.57760/sciencedb.014wh
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-4.0. Verify scope with the provider. Check upstream Web of Science terms for bibliographic records.
+  declared_licenses:
+  - cc-by-4.0
+  version: V1
+  summary_zh: 汇集 2012 至 2026 年 WoS 核心合集中的英文论文与综述，检索截至 2026 年 9 月 27 日。附检索式和中英说明，适合追查筛选范围和研究主题变化。
+  tags:
+  - corpus
+  - bibliometrics
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.014wh
+    发布页: https://www.scidb.cn/detail?dataSetId=55a1199b58574567be39e3925c80e045
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-gynecology-symptom-synonyms
+  name: 中医妇科专科症状同义词表
+  type: dataset
+  year: 2025
+  section: 公开资料整理
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.25613
+  source_revision: 10.57760/sciencedb.25613
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-nc-sa-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-nc-sa-4.0
+  version: V1
+  summary_zh: 将崩漏、闭经、不孕和痛经四类文献中的症状表达对应到首选词。可做术语归一化评测，范围不含通用舌象、脉象描述。
+  tags:
+  - glossary
+  - nlp
+  - syndrome
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.25613
+    发布页: https://www.scidb.cn/detail?dataSetId=ae0eabd45b64455bb55c2828fa158021
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-formulas-174-structure
+  name: 174 首经典方剂结构表与预测结果
+  type: dataset
+  year: 2025
+  section: 中药组方 / 提取物
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.25857
+  source_revision: 10.57760/sciencedb.25857
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-nc-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-nc-4.0
+  version: V1
+  summary_zh: 原表从方剂学教材选方，按 2020 年版《中国药典》统一药名和计量单位。另一份记录给出超几何分布模型的预测值，不能当作实测疗效。
+  tags:
+  - prescription
+  - herbal
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.25857
+    发布页: https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105
+    预测结果: https://doi.org/10.57760/sciencedb.25859
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-tcm-scholars-publications-40
+  name: 40 位中医药学者的论文题录
+  type: dataset
+  year: 2023
+  section: 公开资料整理
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.j00133.00189
+  source_revision: 10.57760/sciencedb.j00133.00189
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-nc-sa-4.0. Verify scope with the provider. Check upstream Web of Science terms for bibliographic records.
+  declared_licenses:
+  - cc-by-nc-sa-4.0
+  version: V1
+  summary_zh: 按学者整理截至 2022 年 8 月的 WoS 论文信息，每表 72 个字段，包括作者、关键词、机构和引用。可用于核查合作发表，不能据此推定师生关系或招生资格。
+  tags:
+  - bibliometrics
+  - corpus
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.j00133.00189
+    发布页: https://www.scidb.cn/detail?dataSetId=eee808a2506f4322a10774f2ba95523c
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-tcm-group-standards-qa
+  name: 中医药团体标准知识问答集
+  type: dataset
+  year: 2024
+  section: 指令/对话数据集
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.j00133.00455
+  source_revision: 10.57760/sciencedb.j00133.00455
+  access: restricted
+  access_checked_at: '2026-12-26'
+  license_note: No reuse licence confirmed in the registry. Check the provider. Restricted access. Check third-party standards separately.
+  version: V1
+  summary_zh: 发布方从有全文的团体标准整理了 3,000 对问答。可追踪问题构建方法和标准来源。文件受限，标准原文的使用条件需单独确认。
+  tags:
+  - corpus
+  - restricted-access
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.j00133.00455
+    发布页: https://www.scidb.cn/detail?dataSetId=0b210e2e1ec04dc5bf243b3aa1fe6067
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-chronic-cough-abstracts
+  name: 中医药慢性咳嗽研究摘要语料
+  type: dataset
+  year: 2024
+  section: 原始书籍 / 预训练语料
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.j00133.00391
+  source_revision: 10.57760/sciencedb.j00133.00391
+  access: open
+  access_checked_at: '2026-12-26'
+  license_note: No reuse licence confirmed in the registry. Check the provider.
+  version: V1
+  summary_zh: 语料来自论文摘要，用于主题建模。分析时统计的是文献中的主题和词语，不能据此推算患者人数。
+  tags:
+  - corpus
+  - nlp
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.j00133.00391
+    发布页: https://www.scidb.cn/detail?dataSetId=ec1b16a2e48a4273af9b056e23ecce15
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-herb-kg-expansion-review
+  name: 中药功效图谱推断关系与专家复核
+  type: dataset
+  year: 2026
+  section: 知识图谱
+  venue: Zenodo
+  doi: 10.5281/zenodo.25444495
+  source_revision: 10.5281/zenodo.25444495
+  access: public-files
+  access_checked_at: '2026-12-26'
+  license_note: DataCite record lists cc-by-4.0. Verify scope with the provider.
+  declared_licenses:
+  - cc-by-4.0
+  version: v2.0
+  listed_files: 9
+  summary_zh: 初评从 20,591 条推断关系中抽取 100 条，由三位临床专家独立评价。第 2 版补充逐条评分和统计汇总，可对照机器推断和人工判断的差异。
+  tags:
+  - herbal
+  - kg
+  - evaluation
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25444495
+    发布页: https://zenodo.org/records/25444495
+    第 1 版: https://doi.org/10.5281/zenodo.22088806
+  status: published
+  verified_at: '2026-12-26'

@@ -7315,3 +7315,63 @@ person-wang-tianhu:
 person-zhang-xingfang:
   name_en: Zhang Xingfang
   summary_en: Listed for master’s supervision. This associate professor studies micro- and nanophotonic information processing and sensor devices. The directory lists intelligent medical equipment.
+ds-insomnia-ml-ieee:
+  name_en: Machine learning on TCM insomnia cases
+  summary_en: The study describes 654 insomnia cases from one practitioner. The count comes from the study description. Access to individual records is unconfirmed.
+ds-esul-span-evaluation:
+  name_en: ESUL phrase segmentation and concept mapping
+  summary_en: Compares different span boundaries on 180 paired examples. The deposit lists text-free offsets, graph exports and reproduction code. Tables use CC BY 4.0 and scripts use MIT.
+ds-acupuncture-skill-video-tables:
+  name_en: Acupuncture skill annotations and teaching outcomes
+  summary_en: Four tables separate internal development, external validation and teaching outcomes for two techniques. Availability of the original videos is unconfirmed.
+ds-acugrl:
+  name_en: AcuGRL acupoint and phenotype graph
+  summary_en: The study represents acupoints and disease phenotypes as a heterogeneous graph. Check IEEE DataPort for the graph files and any model weights.
+ds-uk-acupuncture-delphi:
+  name_en: UK Delphi study of training needs in acupuncture
+  summary_en: A University of Southampton deposit for a Delphi study of training needs in supporting health behaviour change. The study is linked separately. Reuse terms need checking.
+ds-phantom-acupuncture-signals:
+  name_en: Phantom acupuncture sensations and physiological signals
+  summary_en: The description lists baseline information, sensation data, heart rate, skin conductance and pupil size. These allow comparison of subjective and instrument-based measures.
+ds-korean-pattern-pain-alignment:
+  name_en: Semantic alignment of Korean medicine patterns and pain constructs
+  summary_en: Knowledge graphs, alignment results and audit files accompany a semantic comparison of pain scale domains and Korean medicine patterns. Matches are hypotheses, not evidence of clinical equivalence.
+ds-kampo-jader-reporting:
+  name_en: Kampo co-reporting analysis in JADER
+  summary_en: Two releases share a concept DOI. The restricted deposits describe dictionaries, code and summaries for Japanese adverse event co-reports. Reporting patterns cannot establish causation or incidence.
+expert-usc-don-baker-korean-medicine:
+  name_en: Don Baker on Korean medicine past and present
+  summary_en: A 2014 lecture on the history and contemporary practice of Korean medicine. The catalogue uses the USC Digital Library deposit year of 2018. Playback access is unverified.
+ds-tcm-data-grading:
+  name_en: Classification and grading of TCM industry data
+  summary_en: A thesis-related deposit on data classification and governance across the TCM supply chain. The description does not establish which training files or code are included.
+ds-syndrome-scale-oncology:
+  name_en: TCM pattern rating scale in an oncology study
+  summary_en: The study describes how pattern scores were recorded. Check the population, timing and scoring rules before comparison. The scale is study-specific.
+ds-zhejiang-historical-physicians:
+  name_en: Zhejiang physicians and scholarly traditions, 1368–1912
+  summary_en: The third release describes Excel and XML records about historical physicians in Zhejiang, their writings and scholarly schools. The accompanying data paper is linked.
+ds-chinese-community-kg-qa:
+  name_en: Chinese medical community QA and knowledge graph
+  summary_en: The deposit describes community questions, graph data and training code for general Chinese medical QA. The share of TCM-specific examples is unknown.
+ds-tcm-depression-bibliometrics:
+  name_en: Bibliometric records on TCM and depression
+  summary_en: Covers English articles and reviews in the Web of Science Core Collection from 2012 through 27 September 2026. Includes a search strategy and bilingual documentation for auditing study selection.
+ds-gynecology-symptom-synonyms:
+  name_en: Synonym mapping for TCM gynaecology symptoms
+  summary_en: Maps alternate expressions to preferred terms for four gynaecological conditions. It targets specialty terminology and excludes general tongue and pulse descriptions.
+ds-formulas-174-structure:
+  name_en: 174 classical formulas and separate prediction results
+  summary_en: The table standardises textbook formula names and units using the 2020 Chinese Pharmacopoeia. A separate deposit reports hypergeometric model predictions. These scores are not observed outcomes.
+ds-tcm-scholars-publications-40:
+  name_en: Bibliographies of 40 TCM researchers
+  summary_en: The publication tables cover 40 researchers through August 2022. Each has 72 fields including authorship, affiliations and citations. Co-authorship does not prove supervision or current recruitment.
+ds-tcm-group-standards-qa:
+  name_en: Questions and answers on TCM association standards
+  summary_en: The deposit describes 3,000 question and answer pairs derived from standards with available full text. Access is restricted. Consult the original standards for separate terms.
+ds-chronic-cough-abstracts:
+  name_en: Abstracts of TCM studies on chronic cough
+  summary_en: Research abstracts collected for topic modelling. The observations are papers and their vocabulary. They do not represent individual patients.
+ds-herb-kg-expansion-review:
+  name_en: Expert review of inferred herb–effect graph relations
+  summary_en: Three clinicians independently assessed an initial sample of 100 out of 20,591 inferred links. Version 2 adds item ratings and statistical summaries for comparing graph inferences with human judgements.

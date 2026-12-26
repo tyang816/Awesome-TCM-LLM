@@ -127,13 +127,15 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（48）
+## 针灸 · Acupuncture（52）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
 | 2026 | 数据 | 针灸文献中的穴位信息在综述中保留了多少 | [DOI](<https://doi.org/10.5281/zenodo.23833690>) |
 | 2026 | 数据 | 疼痛随机试验中的针灸方案知识图谱 | [DOI](<https://doi.org/10.5281/zenodo.24710767>) |
+| 2026 | 数据 | 针刺手法视频标注与教学评估表 | [DOI](<https://doi.org/10.6084/m9.figshare.31878754.v1>) · [原站](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) |
 | 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
+| 2026 | 数据 | 英国针灸师培训需求调查 | [论文](<https://doi.org/10.1016/j.eujim.2026.102670>) · [DOI](<https://doi.org/10.5258/soton/d3948>) · [原站](<https://eprints.soton.ac.uk/511722/>) |
 | 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
 | 2026 | 研究 | MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards | [论文](<https://arxiv.org/abs/2603.23445>) |
 | 2026 | 研究 | 卷积神经网络如何在耳部照片中定位穴位 | [DOI](<https://doi.org/10.1016/j.imr.2025.101226>) |
@@ -150,6 +152,7 @@
 | 2026 | 综述 | 针灸安全管理中的 AI 研究综述 | [DOI](<https://doi.org/10.3389/fmed.2026.1959255>) |
 | 2026 | 综述 | 孙岚等 2026：物理生物医学视域下针灸调控的科学基础 | [论文](<https://www.sciengine.com/doi/10.1360/CSB-2026-0936>) · [DOI](<https://doi.org/10.1360/CSB-2026-0936>) |
 | 2026 | 综述 | Tu et al. 2026: Publication growth and limited late-stage evidence in digital and intelligent acupuncture and moxibustion: a four-database systematic review | [论文](<https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1971781/full>) · [DOI](<https://doi.org/10.3389/fdgth.2026.1971781>) |
+| 2025 | 数据 | AcuGRL 穴位与疾病表型关系图 | [DOI](<https://doi.org/10.21227/k31k-0335>) · [原站](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) |
 | 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | 研究 | 艾灸机器人教学中的学生参与度调查 | [DOI](<https://doi.org/10.1186/s12909-025-06669-y>) |
 | 2025 | 研究 | 背部图像特征不明显时如何评估定位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3511128>) |
@@ -179,13 +182,15 @@
 | 2021 | 研究 | 用视频时序特征研究动作识别 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210154>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/34190449/>) |
 | 2019 | 研究 | 从历史记录中学习症状与选穴的关系 | [DOI](<https://doi.org/10.1007/s11684-017-0582-z>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
+| 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
 
 <a name="catalog-topic-5"></a>
 
-## 安全评价 · Safety（49）
+## 安全评价 · Safety（50）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
+| 2026 | 数据 | 日本汉方与其他用药的共同报告分析 | [DOI](<https://doi.org/10.5281/zenodo.25513132>) · [原站](<https://zenodo.org/records/25513132>) |
 | 2026 | 数据 | 中药化学成分毒性实验库 | [数据](<https://doi.org/10.57760/sciencedb.015ml>) |
 | 2026 | 数据 | TCMPHal 中药学问答幻觉检测数据集 | [论文](<https://aclanthology.org/2026.lrec-1.552/>) |
 | 2026 | 数据 | TCMToxDB | [论文](<https://doi.org/10.1093/database/baag019>) · [原站](<https://www.sdu-idea.cn/TCMToxDB>) |

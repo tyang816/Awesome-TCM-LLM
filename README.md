@@ -2,19 +2,19 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,464 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,484 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
 | **查论文** | [论文与工具 726](wiki/Papers.md) · [综述 214](wiki/Surveys.md) · [附代码 53](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 264](wiki/Datasets.md) · [版本与访问 144](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **找数据** | [完整目录 283](wiki/Datasets.md) · [版本与访问 163](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 132](wiki/Models.md) · [中医权重入口 36](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 544](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 130](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 7](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 39](wiki/Topics.md#catalog-topic-2) · [脉象 12](wiki/Topics.md#catalog-topic-3) · [针灸 48](wiki/Topics.md#catalog-topic-4) · [安全评价 49](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 39](wiki/Topics.md#catalog-topic-2) · [脉象 12](wiki/Topics.md#catalog-topic-3) · [针灸 52](wiki/Topics.md#catalog-topic-4) · [安全评价 50](wiki/Topics.md#catalog-topic-5)
 
 分类有交叉。网站独立更新，部分详情需登录。下载前请核对原发布方的许可。
 
@@ -283,9 +283,9 @@
 <summary>数据集</summary>
 
 
-完整列表共 264 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 283 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（22） · 中药组方 / 提取物（46） · 临床结构化 / 处方（20） · 通用中文医疗（14） · 东亚传统医学（27） · 原始书籍 / 预训练语料（20） · 评测基准（47） · 考试数据集（10） · 指令/对话数据集（22） · 知识图谱（30） · 其他（4） · 语料/指令（2）
+- **分类统计**：公开资料整理（30） · 中药组方 / 提取物（47） · 临床结构化 / 处方（22） · 通用中文医疗（15） · 东亚传统医学（29） · 原始书籍 / 预训练语料（21） · 评测基准（48） · 考试数据集（10） · 指令/对话数据集（23） · 知识图谱（32） · 其他（4） · 语料/指令（2）
 
 
 </details>
@@ -386,7 +386,7 @@
 <summary>专家资料</summary>
 
 
-完整列表共 110 条（含已在新闻栏收录、并在专家资料中交叉列出的条目），写在 [Wiki · 专家资料](wiki/Expert.md)。这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。已在新闻栏的防治方案、共识、护理方案与药审指导原则等，在 Wiki 中按类列出并标注原在新闻栏，不重复建档。
+完整列表共 111 条（含已在新闻栏收录、并在专家资料中交叉列出的条目），写在 [Wiki · 专家资料](wiki/Expert.md)。这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。已在新闻栏的防治方案、共识、护理方案与药审指导原则等，在 Wiki 中按类列出并标注原在新闻栏，不重复建档。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -396,7 +396,7 @@
 | 医保与药品目录 | 6 |
 | 经典名方与制剂 | 6 |
 | 古籍与医案 | 15 |
-| 传承与人才 | 8 |
+| 传承与人才 | 9 |
 | 科研与项目 | 27 |
 | 民族医药与国际化 | 8 |
 | 药材与产业 | 5 |

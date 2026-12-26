@@ -63,3 +63,32 @@
 | `ds-acusim` | [10.5061/dryad.zs7h44jkz](https://doi.org/10.5061/dryad.zs7h44jkz) | check-provider | cc0-1.0 |
 | `ds-tcm-term-enzh` | [10.57760/sciencedb.j00001.00213](https://doi.org/10.57760/sciencedb.j00001.00213) | check-provider | cc-by-4.0 |
 | `ds-tcmid` | [Zenodo](https://zenodo.org/records/8066910) | check-provider | 见发布方说明 |
+
+## 中英数据登记、日韩传统医学与馆藏
+
+按中医、针灸、韩医、汉方相关词检查 DataCite 返回的 184 个不同 DOI，对 28 条候选调取登记详情，逐项与旧目录、概念 DOI 和版本关系比对。这一批新增 19 项数据、1 项讲座。分批检索存在截断，数字不能外推为全球资源量。
+
+- DataCite、ScienceDB、IEEE DataPort、Figshare 与 Zenodo 的题录、许可和文件权限分列。以登记页为据的资料未逐件验证下载。南安普敦大学与南加州大学的馆藏访问待复核。
+- 日本汉方报告分析与图谱专家复核各自保留两个版本。174 首方剂的原表和预测结果是不同 DOI，作为一个研究入口提供。未提取原始报告、题库、个人资料或标准全文。
+- Checked release relationships across registries. File visibility, permitted reuse and sample counts are separate. UK and US library access still needs verification.
+
+- `ds-insomnia-ml-ieee` [中医失眠医案的机器学习研究资料](https://doi.org/10.21227/bws0-nm98)
+- `ds-esul-span-evaluation` [中药功效术语切分与概念匹配评估](https://doi.org/10.5281/zenodo.25221188)
+- `ds-acupuncture-skill-video-tables` [针刺手法视频标注与教学评估表](https://doi.org/10.6084/m9.figshare.31878754.v1)
+- `ds-acugrl` [AcuGRL 穴位与疾病表型关系图](https://doi.org/10.21227/k31k-0335)
+- `ds-uk-acupuncture-delphi` [英国针灸师培训需求调查](https://doi.org/10.5258/soton/d3948)
+- `ds-phantom-acupuncture-signals` [模拟针刺实验的感觉评分与生理信号](https://doi.org/10.6084/m9.figshare.1094881.v1)
+- `ds-korean-pattern-pain-alignment` [韩医证候与疼痛灾难化量表的语义对齐](https://doi.org/10.5281/zenodo.22972963)
+- `ds-kampo-jader-reporting` [日本汉方与其他用药的共同报告分析](https://doi.org/10.5281/zenodo.25513132)
+- `expert-usc-don-baker-korean-medicine` [Don Baker 讲座《韩医的过去与现在》](https://doi.org/10.25549/pck-c86-46)
+- `ds-tcm-data-grading` [中医药行业数据分类分级研究资料](https://doi.org/10.57760/sciencedb.dmh.01052)
+- `ds-syndrome-scale-oncology` [肿瘤研究使用的中医证候积分表](https://doi.org/10.57760/sciencedb.xbyxb.00200)
+- `ds-zhejiang-historical-physicians` [明清浙江医家与学术传承数据库](https://doi.org/10.57760/sciencedb.j00001.00461)
+- `ds-chinese-community-kg-qa` [中文医疗社区问答与知识图谱](https://doi.org/10.57760/sciencedb.j00133.00066)
+- `ds-tcm-depression-bibliometrics` [中医药与抑郁研究的文献计量资料](https://doi.org/10.57760/sciencedb.014wh)
+- `ds-gynecology-symptom-synonyms` [中医妇科专科症状同义词表](https://doi.org/10.57760/sciencedb.25613)
+- `ds-formulas-174-structure` [174 首经典方剂结构表与预测结果](https://doi.org/10.57760/sciencedb.25857)
+- `ds-tcm-scholars-publications-40` [40 位中医药学者的论文题录](https://doi.org/10.57760/sciencedb.j00133.00189)
+- `ds-tcm-group-standards-qa` [中医药团体标准知识问答集](https://doi.org/10.57760/sciencedb.j00133.00455)
+- `ds-chronic-cough-abstracts` [中医药慢性咳嗽研究摘要语料](https://doi.org/10.57760/sciencedb.j00133.00391)
+- `ds-herb-kg-expansion-review` [中药功效图谱推断关系与专家复核](https://doi.org/10.5281/zenodo.25444495)
