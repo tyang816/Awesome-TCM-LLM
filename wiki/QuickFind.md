@@ -100,12 +100,13 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（42）
+## 数据版本与访问（47）
 
 这里只列记录过版本或获取条件的数据。开放浏览和允许再分发需要分别确认。
 
 | 年份 | 资料 | 直接打开 |
 | --- | --- | --- |
+| 2026 | 中医经典全文语料（内经/伤寒/金匮/温病等 115 部） · 核对发布页 | [记录](<https://huggingface.co/datasets/wangekxy/classical-tcm-canon>) |
 | 2026 | 针灸文献中的穴位信息在综述中保留了多少 · 1.2 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.23833690>) |
 | 2026 | 疼痛随机试验中的针灸方案知识图谱 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24710767>) |
 | 2026 | 针灸与溃疡性结肠炎咨询的五模型评分资料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) · [出处](<https://doi.org/10.57760/sciencedb.014xy>) |
@@ -127,6 +128,7 @@
 | 2026 | 中华古籍智慧化服务平台 · 公开入口 | [记录](<https://guji.nlc.cn/>) |
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
 | 2026 | 上海中医药大学馆藏古籍库 · 校园访问 | [记录](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) |
+| 2026 | 中药多语名称与属性对照样本（50 条） · 核对发布页 | [记录](<https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample>) |
 | 2026 | TCM Ancient-to-Modern Open Metadata · 说明与示例 | [记录](<https://huggingface.co/datasets/xs12345/TCM-Ancient-Modern-Open>) |
 | 2026 | TCM-Andrology-EMR · 注意伦理限制 | [记录](<https://huggingface.co/datasets/johnson/TCM-Andrology-EMR>) |
 | 2026 | TCM-YOLO 舌诊研究的临床资料目录 · 访问受限 | [记录](<https://doi.org/10.5281/zenodo.19480854>) |
@@ -136,7 +138,10 @@
 | 2026 | 两版 WHO 标准中的 49 个脉诊术语中英对照 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21858469>) |
 | 2026 | Zhiyu’an 中药处方风险筛查教学评测 · 1.0.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25556646>) |
 | 2025 | 针刺提插与捻转的三维动作追踪数据 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
+| 2025 | 中药产品中文评论与情感分类 · 公开记录 | [记录](<https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment>) |
 | 2025 | 20 味常用中药知识图谱 · V3 · 核对发布页 | [记录](<https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8>) · [出处](<https://doi.org/10.57760/sciencedb.21294>) |
+| 2025 | TCM-Rerank-v2-m3 排序训练数据 · 公开记录 | [记录](<https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset>) |
+| 2025 | TCM-m3 检索训练数据 · 公开记录 | [记录](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
 | 2025 | TCM-MKG 中医药多维知识图谱 · 公开记录 | [记录](<https://zenodo.org/records/15395588>) · [出处](<https://doi.org/10.1016/j.jpha.2025.101342>) |
 | 2025 | 舌像分割和分类研究资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.15240589>) |
 | 2024 | 中医专业词汇自定义词典 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.14758>) |

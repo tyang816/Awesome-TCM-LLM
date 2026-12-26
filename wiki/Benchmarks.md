@@ -13,7 +13,7 @@
 - **MLEC-QA 中医试题答案复核记录** — 第三方复核了中医测试部分 3,087 道题，并单列争议和暂缓使用的题目。可用来追踪答案分歧，不能把复核结果当作官方勘误。 [[数据集](https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1)]
 - **CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）** — 哈尔滨工业大学（深圳）陈清财团队与中山大学附属第八医院于2026年12月发布的中文医疗大模型系统评测基准，包含19个子数据集（含中医与中文临床任务、121种罕见病诊疗数据），分显性知识挖掘、隐性知识应用与医学伦理评测三大递进任务族，CC BY 4.0开源。 [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** — TCM-EviSelect 是面向中医问答证据选择的公开标注数据集。Zenodo 记录页（v1）写明由 Zhang, Peihua（Hebei Finance University，联系人）、Li, Xiangmeng（Affiliated Hospital of Hebei University）与 Hao, Bin（College of traditio… [[Zenodo](https://zenodo.org/records/24035358)] [[概念DOI](https://doi.org/10.5281/zenodo.24035357)] [[版本DOI](https://doi.org/10.5281/zenodo.24035358)]
-- **TCM-RobustSDT** — 中医临床推理LLM鲁棒性基准数据集（Figshare） [[数据集](https://doi.org/10.6084/m9.figshare.33054974)]
+- **TCM-RobustSDT** — 分别评估单次就诊和连续病历中的中医临床推理。项目给出 8 项单次就诊指标和 6 项连续病历指标，并公布自动评分模型及使用说明。 [[数据集](https://doi.org/10.6084/m9.figshare.33054974)] [[项目](https://github.com/DYJG-research/TCM-RobustSDT)] [[评分模型](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)]
 - **大模型辨证论治评测基准** — Scientific Data发布的辨证论治基准，用来评估大模型的中医临床应用能力 [[论文](https://doi.org/10.1038/s41597-026-07587-4)]
 - **病理标注舌象数据集** — 带病理标注的中医舌象图像集，用于降低人工舌诊的主观性。 [[论文](https://doi.org/10.62762/bish.2026.303296)]
 - **病机思维链证候识别数据** — 在病机推理思维链监督下构建的证候表现识别数据，含结构化病案、金标准证候标签和模型预测。 [[数据集](https://doi.org/10.57760/sciencedb.35044)]

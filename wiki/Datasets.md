@@ -4,7 +4,7 @@
 
 数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。不同任务可查[评测基准](Benchmarks.md)。页面会标出无法访问的官网或服务异常的入口。
 
-[公开资料整理](#catalog-topic-1) · [中药组方 / 提取物](#catalog-topic-2) · [临床结构化 / 处方](#catalog-topic-3) · [通用中文医疗](#catalog-topic-4) · [东亚传统医学](#catalog-topic-5) · [原始书籍 / 预训练语料](#catalog-topic-6) · [评测基准](#catalog-topic-7) · [考试数据集](#catalog-topic-8) · [指令/对话数据集](#catalog-topic-9) · [知识图谱](#catalog-topic-10) · [其他](#catalog-topic-11)
+[公开资料整理](#catalog-topic-1) · [中药组方 / 提取物](#catalog-topic-2) · [临床结构化 / 处方](#catalog-topic-3) · [通用中文医疗](#catalog-topic-4) · [东亚传统医学](#catalog-topic-5) · [原始书籍 / 预训练语料](#catalog-topic-6) · [评测基准](#catalog-topic-7) · [考试数据集](#catalog-topic-8) · [指令/对话数据集](#catalog-topic-9) · [知识图谱](#catalog-topic-10) · [其他](#catalog-topic-11) · [语料/指令](#catalog-topic-12)
 
 <a name="catalog-topic-1"></a>
 
@@ -12,8 +12,10 @@
 
 - **TCM Index 中医药专题资料导航** — 按主题汇集统计表与专题入口，提供多语种说明。使用前应回到各专题核对样本单位、来源和计算方法。 [[数据集](https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub)]
 - **TCMLens 中医古籍版本目录** — 六条版本记录提供中日文检索词及馆藏入口，适合引用前核对底本。元数据许可不覆盖链接指向的影印件。 [[数据集](https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions)]
+- **中药多语名称与属性对照样本（50 条）** — 公开 JSON 样本含中、英、拉丁名称以及性味、归经等字段，适合测试术语对齐。只统计可见的 50 条，许可限制商业使用。 [[数据集](https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample)]
 - **针灸临床实践指南数据集** — 把针灸临床实践指南整理成数据集，以便在临床上直接使用。 [[论文](https://doi.org/10.1038/s41597-026-08112-3)]
 - **两版 WHO 标准中的 49 个脉诊术语中英对照** — 研究者整理 2007 年与 2022 年标准中共有的 49 个术语，并把英译变化分为保留、扩展、替换三类。适合核对旧译和新译，引用规范条文时仍需查原标准。 [[DOI](https://doi.org/10.5281/zenodo.21858469)] [[配套论文](https://doi.org/10.1186/s13010-026-00236-z)]
+- **中药产品中文评论与情感分类** — 数据卡列出 259 种产品的 234,879 条评论，按九比一分为训练和验证集。可用于研究类别失衡和消费评价，评论情感不能用来判断疗效。 [[数据集](https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment)]
 - **xihao1/Traditional-Chinese-Medicine-Knowledge** — 整理自中医药基础理论与临床知识的结构化中医知识数据集，发布于 Hugging Face（2025年7月）。 [[数据集](https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge)]
 - **舌像分割和分类研究资料** — 发布页将研究任务列为舌像分割与分类，提供一个文件。页面未说明图像数量、标注格式或训练集划分，暂不能据此复现评测。 [[DOI](https://doi.org/10.5281/zenodo.15240589)]
 - **针刺提插与捻转的三维动作追踪数据** — 研究者在大鼠实验中记录提插、捻转的三维轨迹，并整理行为测量和机器学习结果。这是动物实验。DataCite 列出 CC BY 4.0，Figshare 的许可栏为空，复用前需确认。 [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)]
@@ -164,10 +166,10 @@
 - **中医药智慧数字图书馆** — 既有资源补录（首发年份未确认）。中国中医科学院中医药信息研究所门户，提供民国图书、民国再版古籍、影印珍善本、民族医药图书和期刊检索。首页与分类入口可访问，设注册登录；未验证全文访问权限和批量下载。 [[网站](https://tsg.cintcm.cn/)]
 - **上海中医药大学馆藏古籍库** — 既有资源补录（首发年份未确认）。学校图书馆介绍馆藏古籍高清扫描库，善本扫描分辨率高于600 DPI。官方入口明确校内校园网或校外VPN访问，适合底本影像核验；属机构资源，不是公开下载语料。 [[说明](https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96)]
 - **tc_medical_base** — 五部中医典籍的条文级语料共 3569 条，并带有 sentence-BERT 向量，书目为宋本伤寒论、桂林古本伤寒杂病论、金匮玉函经、金匮要略方论和傅青主女科。 [[数据集](https://huggingface.co/datasets/huckiyang/tc_medical_base)]
-- **中医经典全文语料（内经/伤寒/金匮/温病等 115 部）** — 中医经典全文数字化语料：内经、难经、伤寒论、金匮要略及温病经典 [[数据集](https://huggingface.co/datasets/wangekxy/classical-tcm-canon)]
+- **中医经典全文语料（内经/伤寒/金匮/温病等 115 部）** — 主库 v1 收录 115 部中医典籍，提供 Parquet 文件。另附同一发布者的十个分类样本入口，每个页面只提供三部作品的样本，完整版需另行授权。 [[数据集](https://huggingface.co/datasets/wangekxy/classical-tcm-canon)] [[方书](https://huggingface.co/datasets/wangekxy/tcm-formulary)] [[医案](https://huggingface.co/datasets/wangekxy/tcm-case-records)] [[本草](https://huggingface.co/datasets/wangekxy/tcm-materia-medica)] [[针灸](https://huggingface.co/datasets/wangekxy/tcm-acupuncture-classics)] [[医集](https://huggingface.co/datasets/wangekxy/tcm-collected-works)] [[诊断](https://huggingface.co/datasets/wangekxy/tcm-diagnostics)] [[妇儿](https://huggingface.co/datasets/wangekxy/tcm-gynecology-pediatrics)] [[工具书](https://huggingface.co/datasets/wangekxy/tcm-reference-compendia)] [[养生](https://huggingface.co/datasets/wangekxy/tcm-health-cultivation)] [[外科](https://huggingface.co/datasets/wangekxy/tcm-external-surgical)]
 - **Tao-Shanghan-Corpus** — 可下载的《伤寒论》文献语料，把条文、注文和异文分开。2026 年 8 月 11 日发布的 1.0 版有条文记录 681 条，其中正条文 398 条，对齐的历史注文 2958 条，异文 616 条。许可是 CC BY 4.0。 [[DOI](https://doi.org/10.5281/zenodo.21889089)] [[数据](https://zenodo.org/records/21889089)]
 - **TCM Ancient-to-Modern Open Metadata** — 古文今译受控语料的公开元数据伴随集：9,610条索引、固定切分、版本登记与哈希，以及10条独立编写的示例译文。实验古文、现代参考译文和教师推理轨迹不公开；不能将元数据当成9,610对可训练平行文本。 [[数据集](https://huggingface.co/datasets/xs12345/TCM-Ancient-Modern-Open)] [[代码](https://github.com/xiesi1234/R1-TCM-Translator)]
-- **ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文 3.8B、附录 3.84B）** — ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文写 3.8B tokens，附录写 3.84B tokens） [[数据集](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT)]
+- **ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文 3.8B、附录 3.84B）** — ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文写 3.8B tokens，附录写 3.84B tokens） [[数据集](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT)] [[第三方教材子集](https://huggingface.co/datasets/A1C/TCM_Book_Corpus)]
 - **ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）** [[论文](https://arxiv.org/abs/2507.15275)]
 - **BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine** — 北京智源人工智能研究院（BAAI）IndustryCorpus2 行业语料库中的中医药专题子集（2024年9月发布），适用于中医药大模型预训练与领域适应。 [[数据集](https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine)]
 - **国医典藏（中国中医古籍数字资源库）** — 中国中医科学院中医药信息研究所/图书馆的中医古籍图文库，现行入口为第4版站点。公开介绍收录先秦至清末民国医药典籍，可见口径为2500余种至3000余种，支持基本、高级和后控检索以及图文对照。校园网或注册查阅，不是公开批量下载。 [[网站](https://gydc-v4.cintcm.cn/)]
@@ -183,7 +185,7 @@
 
 - **CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）** — 哈尔滨工业大学（深圳）陈清财团队与中山大学附属第八医院于2026年12月发布的中文医疗大模型系统评测基准，包含19个子数据集（含中医与中文临床任务、121种罕见病诊疗数据），分显性知识挖掘、隐性知识应用与医学伦理评测三大递进任务族，CC BY 4.0开源。 [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** — TCM-EviSelect 是面向中医问答证据选择的公开标注数据集。Zenodo 记录页（v1）写明由 Zhang, Peihua（Hebei Finance University，联系人）、Li, Xiangmeng（Affiliated Hospital of Hebei University）与 Hao, Bin（College of traditio… [[Zenodo](https://zenodo.org/records/24035358)] [[概念DOI](https://doi.org/10.5281/zenodo.24035357)] [[版本DOI](https://doi.org/10.5281/zenodo.24035358)]
-- **TCM-RobustSDT** — 中医临床推理LLM鲁棒性基准数据集（Figshare） [[数据集](https://doi.org/10.6084/m9.figshare.33054974)]
+- **TCM-RobustSDT** — 分别评估单次就诊和连续病历中的中医临床推理。项目给出 8 项单次就诊指标和 6 项连续病历指标，并公布自动评分模型及使用说明。 [[数据集](https://doi.org/10.6084/m9.figshare.33054974)] [[项目](https://github.com/DYJG-research/TCM-RobustSDT)] [[评分模型](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)]
 - **大模型辨证论治评测基准** — Scientific Data发布的辨证论治基准，用来评估大模型的中医临床应用能力 [[论文](https://doi.org/10.1038/s41597-026-07587-4)]
 - **病理标注舌象数据集** — 带病理标注的中医舌象图像集，用于降低人工舌诊的主观性。 [[论文](https://doi.org/10.62762/bish.2026.303296)]
 - **病机思维链证候识别数据** — 在病机推理思维链监督下构建的证候表现识别数据，含结构化病案、金标准证候标签和模型预测。 [[数据集](https://doi.org/10.57760/sciencedb.35044)]
@@ -285,7 +287,7 @@
 - **Chinese Herbal Efficacy Relations** — 把中药传统功效从自然语言整理成可计算的药–功效关系，DataCite 说明用途包括知识图谱构建、方剂功效预测和药–症关联。 [[数据集](https://zenodo.org/records/18207409)]
 - **Acu361** — WHO 2008 标准 361 个经穴（670 个点：309 个双侧穴左右各一，52 个在中线）的三维坐标，单位毫米，标在开源解剖模型 Z-Anatomy 男性人体（身高 1709.5 毫米）的皮肤上。每个位置由七位针灸师组成的专家组逐穴讨论后商定。 [[Zenodo](https://zenodo.org/records/24448794)] [[概念DOI](https://doi.org/10.5281/zenodo.24448101)] [[GitHub](https://github.com/Elwyn921/Acu361)] [[HF](https://huggingface.co/datasets/EWAN921/Acu361)] [[网站](https://elwyn921.github.io/Acu361/)]
 - **疼痛随机试验中的针灸方案知识图谱** — 这份图谱按随机试验中的分组追踪针灸方案，方便区分同一研究里各组接受了什么干预。发布页列出一个压缩包，未说明试验总数或图谱规模。 [[DOI](https://doi.org/10.5281/zenodo.24710767)]
-- **TCM-MKG 中医药多维知识图谱** — TCM-MKG 汇集 30 多个来源，连接中医术语、饮片和药性。图谱可用于核对方剂关系。保留论文原有数据入口，另附 2026 年 10 月发布的版本，该版限非商业使用。 [[数据](https://zenodo.org/records/15395588)] [[论文](https://doi.org/10.1016/j.jpha.2025.101342)] [[2026 版](https://doi.org/10.5281/zenodo.23202835)]
+- **TCM-MKG 中医药多维知识图谱** — TCM-MKG 汇集 30 多个来源，连接中医术语、饮片和药性。图谱可用于核对方剂关系。保留论文原有数据入口，另附 2026 年 10 月发布的版本，该版限非商业使用。 [[数据](https://zenodo.org/records/15395588)] [[论文](https://doi.org/10.1016/j.jpha.2025.101342)] [[2026 版](https://doi.org/10.5281/zenodo.23202835)] [[第三方图格式](https://huggingface.co/datasets/JX-Lab/TCM-MKG)]
 - **OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系）** [[代码](https://github.com/OpenTCM01/OpenTCM)] [[论文](https://arxiv.org/abs/2504.20118)]
 - **20 味常用中药知识图谱** — 中国中医科学院中医药信息所整理了中药、功效、症状、证候与疾病之间的关系。作者说明中提供申请使用的途径，登记许可含非商业限制。 [[DOI](https://doi.org/10.57760/sciencedb.21294)] [[发布页](https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8)]
 - **针灸知识图谱** — 综合针灸知识图谱，来源包括指南、PubMed、临床试验和本体映射 [[论文](https://doi.org/10.1093/jamia/ocaf179)]
@@ -313,5 +315,12 @@
 - **TCM-Flow** — Ma Shaochen 与 li xiong 在 Zenodo 发布的 TCM-Flow: A Traditional Chinese Medicine Virtual Screening Dataset。记录页标明 2026年10月23日以 v1 公开发布，资源类型为 Dataset，提供 15.4 MB 的 TCM-Flow_Dataset。 [[Zenodo](https://zenodo.org/records/23600813)] [[DOI](https://doi.org/10.5281/zenodo.23600814)]
 - **EthnoMedOne** — 贵州大学 Shuai Xiaomin 在 Zenodo 发布的 EthnoMedOne v1.0.0。记录页说明该数据集整合中国多种民族医药记载，并与标准化化合物、蛋白靶点、疾病、证候、症状及化合物属性等关联；提供 SQLite 库、对应 CSV、文档、来源与映射核查及示例查询。页面明确写明：所报告关联是标准化数据链接，不应理解为实验验证的机制或临床疗效。 [[Zenodo](https://zenodo.org/records/23553717)] [[DOI](https://doi.org/10.5281/zenodo.23553718)]
 - **TCM-EviBase** — TCM-EviBase v1.0.0，可溯源的中医药化学信息学开放资源。 [[Zenodo](https://zenodo.org/records/21398897)] [[DOI](https://doi.org/10.5281/zenodo.21398897)] [[GitHub](https://github.com/TCM-EviBase/TCM-EviBase)]
+
+<a name="catalog-topic-12"></a>
+
+## 语料/指令
+
+- **TCM-m3 检索训练数据** — 同一发布者提供的向量检索资料，文件为 retrieval_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。 [[数据集](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[相关模型](https://huggingface.co/cduoduo/TCM-m3)]
+- **TCM-Rerank-v2-m3 排序训练数据** — 同一发布者提供的候选重排序资料，文件为 reranker_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。 [[数据集](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[相关模型](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

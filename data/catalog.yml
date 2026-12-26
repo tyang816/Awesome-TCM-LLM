@@ -3586,10 +3586,12 @@ items:
   - multimodal
   links:
     数据集: https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT
+    第三方教材子集: https://huggingface.co/datasets/A1C/TCM_Book_Corpus
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  license_note: A1C identifies this as a reformatted subset. Check the source text rights separately.
 - id: sylvanl-pretrain
   name: Traditional-Chinese-Medicine-Dataset-Pretrain
   summary_zh: 非网络来源高质量中医预训练数据集（约 1GB），含临床案例、名家典籍、医学百科等，99% 简体中文
@@ -3605,17 +3607,30 @@ items:
   verified_at: '2026-10-24'
 - id: classical-tcm-canon
   name: classical-tcm-canon
-  summary_zh: 中医经典全文数字化语料：内经、难经、伤寒论、金匮要略及温病经典
+  summary_zh: 主库 v1 收录 115 部中医典籍，提供 Parquet 文件。另附同一发布者的十个分类样本入口，每个页面只提供三部作品的样本，完整版需另行授权。
   section: 原始书籍 / 预训练语料
   title_zh: 中医经典全文语料（内经/伤寒/金匮/温病等 115 部）
   tags:
   - corpus
   links:
     数据集: https://huggingface.co/datasets/wangekxy/classical-tcm-canon
+    方书: https://huggingface.co/datasets/wangekxy/tcm-formulary
+    医案: https://huggingface.co/datasets/wangekxy/tcm-case-records
+    本草: https://huggingface.co/datasets/wangekxy/tcm-materia-medica
+    针灸: https://huggingface.co/datasets/wangekxy/tcm-acupuncture-classics
+    医集: https://huggingface.co/datasets/wangekxy/tcm-collected-works
+    诊断: https://huggingface.co/datasets/wangekxy/tcm-diagnostics
+    妇儿: https://huggingface.co/datasets/wangekxy/tcm-gynecology-pediatrics
+    工具书: https://huggingface.co/datasets/wangekxy/tcm-reference-compendia
+    养生: https://huggingface.co/datasets/wangekxy/tcm-health-cultivation
+    外科: https://huggingface.co/datasets/wangekxy/tcm-external-surgical
   type: dataset
   year: 2026
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  source_revision: b0d3f91b90554350363e1dd86fba30f0f5d8abfd
+  license_note: Main card lists other. The related collections offer limited samples with separate terms for full access.
+  access: check-provider
 - id: ds-chimed2
   name: ChiMed 2.0
   section: 原始书籍 / 预训练语料
@@ -4102,6 +4117,7 @@ items:
     数据: https://zenodo.org/records/15395588
     论文: https://doi.org/10.1016/j.jpha.2025.101342
     2026 版: https://doi.org/10.5281/zenodo.23202835
+    第三方图格式: https://huggingface.co/datasets/JX-Lab/TCM-MKG
   type: dataset
   year: 2025
   status: published
@@ -4458,16 +4474,19 @@ items:
   year: 2026
   venue: Figshare
   date: '2026.07'
-  summary_zh: 中医临床推理LLM鲁棒性基准数据集（Figshare）
+  summary_zh: 分别评估单次就诊和连续病历中的中医临床推理。项目给出 8 项单次就诊指标和 6 项连续病历指标，并公布自动评分模型及使用说明。
   section: 评测基准
   tags:
   - benchmark
   - robustness
   links:
     数据集: https://doi.org/10.6084/m9.figshare.33054974
+    项目: https://github.com/DYJG-research/TCM-RobustSDT
+    评分模型: https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B
   type: dataset
   status: published
-  verified_at: '2026-08-03'
+  verified_at: '2026-12-26'
+  license_note: Check Figshare data terms independently of the evaluation code and model.
 - id: tcm-prescription-hybrid-retrieval
   name: Hybrid Retrieval + Re-ranking TCM Prescription Generation
   year: 2026
@@ -38920,3 +38939,243 @@ items:
   status: published
   verified_at: '2026-12-26'
   license_note: Link to public academic information with an original summary. No recruitment or reuse rights inferred.
+- id: hf-tcm-rm-qwen3-8b
+  name: TCM-RM-Qwen3-8B 中医临床推理评分模型
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - DYJG-research
+  year: 2026
+  date: 2026.07.24
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: a465f7ff7f6e9edd8e61e9577022f81d6a639f1e
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: TCM-RobustSDT 团队用它给缺少专家标准答案的开放题评分。配套项目列出评分规则和评测任务，可用于复查自动评分与专家判断的差异。
+  tags:
+  - model
+  - benchmark
+  - evaluation
+  links:
+    模型: https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B
+    评测代码: https://github.com/DYJG-research/TCM-RobustSDT
+    评测数据: https://doi.org/10.6084/m9.figshare.33054974
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-deepseek-r1-qwen-tcm-jasonxt
+  name: DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - jasonXT
+  year: 2025
+  date: 2025.02.26
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 46c81e80481ed4455ebdc7e1d7d01308d49fdebc
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 发布者使用神农中医指令数据微调。仓库有增量权重及四个 PyTorch 分片。复现时先区分所用文件和底座，示例问答无法替代独立测评。
+  tags:
+  - model
+  - qa
+  links:
+    模型: https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM
+    训练数据: https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-tcmconverse-4b-sft
+  name: TCMConverse-4B-SFT
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - cduoduo
+  year: 2024
+  date: 2024.11.16
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 5797aa82c8e0a6f83d1d36cef754fa8cfbcce761
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 以 Qwen1.5-4B-Chat 为底座做中医问答微调，共 2 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。
+  tags:
+  - model
+  - qa
+  links:
+    模型: https://huggingface.co/cduoduo/TCMConverse-4B-SFT
+    部分训练数据: https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-tcmconverse-7b-sft
+  name: TCMConverse-7B-SFT
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - cduoduo
+  year: 2024
+  date: 2024.11.16
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: eebb5bd7647dd314e1f6d7e41730bfa3e30f7a57
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 以 Qwen2.5-7B-Instruct 为底座做中医问答微调，共 4 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。
+  tags:
+  - model
+  - qa
+  links:
+    模型: https://huggingface.co/cduoduo/TCMConverse-7B-SFT
+    部分训练数据: https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-tcmconverse-14b-sft
+  name: TCMConverse-14B-SFT
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - cduoduo
+  year: 2024
+  date: 2024.11.18
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 442780948f0443195693661ad77431880020654b
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 以 Qwen2.5-14B-Instruct 为底座做中医问答微调，共 8 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。
+  tags:
+  - model
+  - qa
+  links:
+    模型: https://huggingface.co/cduoduo/TCMConverse-14B-SFT
+    部分训练数据: https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-tcm-m3
+  name: TCM-m3 中医检索向量模型
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - cduoduo
+  year: 2025
+  date: 2025.01.19
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 09aba1cbd3adaa108004e2b86ec30a7cbe1de6ff
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 把问题和资料编码为向量，供中医文献检索。与同一作者的重排序模型配合时，先由它找出候选段落，再对候选排序。
+  tags:
+  - model
+  - rag
+  - retrieval
+  links:
+    模型: https://huggingface.co/cduoduo/TCM-m3
+    检索数据: https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset
+    排序模型: https://huggingface.co/cduoduo/TCM-Rerank-v2-m3
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-tcm-rerank-v2-m3
+  name: TCM-Rerank-v2-m3 中医检索重排序
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - cduoduo
+  year: 2025
+  date: 2025.01.19
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 9f71792ed48bc43441ab7dcd3486c072e18cad4a
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 对问题与候选文本的相关性重新评分。可与 TCM-m3 配合比较排序前后的证据命中情况。发布页未提供完整训练细节。
+  tags:
+  - model
+  - rag
+  - retrieval
+  links:
+    模型: https://huggingface.co/cduoduo/TCM-Rerank-v2-m3
+    排序数据: https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset
+    向量模型: https://huggingface.co/cduoduo/TCM-m3
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-openmodels-herbal-sentiment
+  name: 中药产品中文评论与情感分类
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - OpenModels
+  year: 2025
+  date: 2025.08.25
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 6b2b55d97dd3b99b917aa637da501357f7b8adc0
+  license_note: Repository metadata lists mit. Check the upstream terms separately.
+  summary_zh: 数据卡列出 259 种产品的 234,879 条评论，按九比一分为训练和验证集。可用于研究类别失衡和消费评价，评论情感不能用来判断疗效。
+  tags:
+  - nlp
+  - classification
+  - herbal
+  links:
+    数据集: https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment
+  status: published
+  verified_at: '2026-12-26'
+  access: open
+- id: ds-structured-herbs-50
+  name: 中药多语名称与属性对照样本（50 条）
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - AdamGoldman
+  year: 2026
+  date: 2026.03.15
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 1a72c31bd449b545d3d07abea10a005f7cf81188
+  license_note: Repository metadata lists cc-by-nc-4.0. Check the upstream terms separately.
+  summary_zh: 公开 JSON 样本含中、英、拉丁名称以及性味、归经等字段，适合测试术语对齐。只统计可见的 50 条，许可限制商业使用。
+  tags:
+  - herbal
+  - terminology
+  links:
+    数据集: https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample
+  status: published
+  verified_at: '2026-12-26'
+  access: sample
+- id: ds-tcm-m3-retrieval
+  name: TCM-m3 检索训练数据
+  type: dataset
+  section: 语料/指令
+  venue: Hugging Face
+  orgs:
+  - cduoduo
+  year: 2025
+  date: 2025.01.19
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 9df87f1b4320fc75e2eac9dcb50a65c2653c817d
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 同一发布者提供的向量检索资料，文件为 retrieval_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。
+  tags:
+  - rag
+  - retrieval
+  links:
+    数据集: https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset
+    相关模型: https://huggingface.co/cduoduo/TCM-m3
+  status: published
+  verified_at: '2026-12-26'
+  access: open
+- id: ds-tcm-m3-reranker
+  name: TCM-Rerank-v2-m3 排序训练数据
+  type: dataset
+  section: 语料/指令
+  venue: Hugging Face
+  orgs:
+  - cduoduo
+  year: 2025
+  date: 2025.01.19
+  year_basis: 所引版本在 Hugging Face 的更新日
+  source_revision: 54a637ec64e1a0874fea4e616defab2d8e367258
+  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
+  summary_zh: 同一发布者提供的候选重排序资料，文件为 reranker_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。
+  tags:
+  - rag
+  - retrieval
+  links:
+    数据集: https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset
+    相关模型: https://huggingface.co/cduoduo/TCM-Rerank-v2-m3
+  status: published
+  verified_at: '2026-12-26'
+  access: open

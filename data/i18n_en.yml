@@ -500,7 +500,7 @@ shizhen-pretrain:
 sylvanl-pretrain:
   summary_en: High-quality TCM pretraining dataset from non-Internet sources (~1GB; clinical cases, classics, encyclopedia), 99% simplified Chinese.
 classical-tcm-canon:
-  summary_en: 'Full-text digitizations of the TCM canon: Neijing, Nanjing, Shanghan Lun, Jingui Yaolue and warm-disease classics.'
+  summary_en: The v1 collection lists 115 works in Parquet format. Ten related collections each offer a three-work sample. The publisher requires separate permission for their full versions.
 ds-linglan:
   title_en: LingLanMedBench
   summary_en: 'LingLanMedBench (formerly LingLanMiDian): 25,620 expert-verified items across 13 subtasks and five domains. Each subtask has a 400-item Hard subset selected from its full set.'
@@ -1028,7 +1028,7 @@ tcmiies:
 survey-agentic-tcm-osf:
   summary_en: A review plan registered on OSF in July 2026. It will look at agentic and knowledge-grounded language models in TCM through evidence maps, text mining, and whether they are ready for clinical use. The review is still underway.
 ds-tcm-robustsdt:
-  summary_en: 'TCM-RobustSDT: a robustness benchmark dataset for LLM clinical reasoning in TCM (Figshare).'
+  summary_en: The benchmark evaluates TCM reasoning on single visits and longitudinal records with eight and six metrics respectively. The project links evaluation code and a reward model.
 tcm-prescription-hybrid-retrieval:
   summary_en: Hybrid retrieval with re-ranking to enhance LLM-based TCM prescription generation (Springer CCIS conference paper).
 deeptcm:
@@ -7151,3 +7151,36 @@ person-yoon-changwoog-khu:
 person-takayama-shin:
   name_en: Shin Takayama
   summary_en: A specially appointed professor of Kampo and integrative medicine. The faculty directory lists publications and the department describes clinical research and medical education.
+hf-tcm-rm-qwen3-8b:
+  name_en: TCM-RM-Qwen3-8B reward model
+  summary_en: This Qwen3-8B reward model scores open-ended TCM-RobustSDT criteria without expert reference answers. The project documents the scoring rubrics.
+hf-deepseek-r1-qwen-tcm-jasonxt:
+  name_en: DeepSeek-R1-Distill-Qwen-7B with ShenNong instruction data
+  summary_en: The author reports fine-tuning with ShenNong. The repository lists adapter files and four PyTorch shards. The illustrated examples are not an independent evaluation.
+hf-tcmconverse-4b-sft:
+  name_en: TCMConverse-4B-SFT
+  summary_en: Qwen1.5-4B-Chat fine-tuned for TCM conversations, with 2 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly.
+hf-tcmconverse-7b-sft:
+  name_en: TCMConverse-7B-SFT
+  summary_en: Qwen2.5-7B-Instruct fine-tuned for TCM conversations, with 4 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly.
+hf-tcmconverse-14b-sft:
+  name_en: TCMConverse-14B-SFT
+  summary_en: Qwen2.5-14B-Instruct fine-tuned for TCM conversations, with 8 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly.
+hf-tcm-m3:
+  name_en: TCM-m3 retrieval encoder
+  summary_en: This encoder supports first-stage retrieval of TCM passages. The same publisher provides a separate reranker for the retrieved shortlist.
+hf-tcm-rerank-v2-m3:
+  name_en: TCM-Rerank-v2-m3
+  summary_en: This model reorders retrieved TCM passages. Compare results before and after reranking the TCM-m3 shortlist. Training details on the model card are sparse.
+ds-openmodels-herbal-sentiment:
+  name_en: Chinese herbal product reviews for sentiment analysis
+  summary_en: The card reports 234,879 reviews of 259 products with a 90/10 training and validation split. Consumer sentiment is not evidence of efficacy.
+ds-structured-herbs-50:
+  name_en: Structured multilingual sample of 50 herbs
+  summary_en: The public JSON sample has 50 records with Chinese, English and Latin names and traditional attributes. The sample carries a noncommercial licence.
+ds-tcm-m3-retrieval:
+  name_en: TCM-m3 retrieval data
+  summary_en: The publisher lists retrieval_data.jsonl for this task. The dataset card does not establish the original sources or splits.
+ds-tcm-m3-reranker:
+  name_en: TCM-Rerank-v2-m3 reranking data
+  summary_en: The publisher lists reranker_data.jsonl for this task. The dataset card does not establish the original sources or splits.
