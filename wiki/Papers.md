@@ -1,13 +1,13 @@
 # 论文
 
-共 605 篇，按研究方向与年份排列（领域大模型见 [[Models]]）。
+共 612 篇，按研究方向与年份排列（领域大模型见 [[Models]]）。
 
-## Agent（24）
+## Agent（27）
 
 问诊流程、多智能体
 
 <details>
-<summary>2026 · 16</summary>
+<summary>2026 · 17</summary>
 
 - [*Chinese Medicine*] **MAGR-TCM：知识图谱驱动的多智能体中医妇科居家问诊与分诊模型（Lv 等）** Lv、Pan、Li、Hu、Xu、Jin、Fang 等提出 MAGR-TCM，在专家监督下从 741 份高质量医案抽取知识图谱（文中称 10,231 个实体、32,051 条关系），并以四个智能体组成的检索增强生成框架，试图从口语化主诉重建中医“病–证–法–方–药”推理链，用于妇科居家健康咨询与分诊。 [安徽中医药大学医药信息工程学院，安徽中医药大学中医学院，安徽中医药大学中西医结合学院] [[DOI](https://doi.org/10.1186/s13020-026-01485-y)] [[论文](https://link.springer.com/article/10.1186/s13020-026-01485-y)]
 - [*南京中医药大学学报*] **赵欣雨等 2026: 基于多智能体协作与检索增强的中医诊疗智能体系统研究（TCM-CMagent）** 赵欣雨、李嘉伟、阚红星在《南京中医药大学学报》2026年第42卷第11期“中医药智能化研究”栏目发表《基于多智能体协作与检索增强的中医诊疗智能体系统研究》（1754-1769页，DOI 10.14148/j.issn.1672-0482.2026.1754，收稿日期2026-03-27）。 [安徽中医药大学医药信息工程学院，安徽中医药大学新安医学与中医药现代化研究所] [[论文](https://xb.njucm.edu.cn/cn/article/doi/10.14148/j.issn.1672-0482.2026.1754)] [[DOI](https://doi.org/10.14148/j.issn.1672-0482.2026.1754)] [[PDF](https://xb.njucm.edu.cn/cn/article/pdf/preview/10.14148/j.issn.1672-0482.2026.1754.pdf)]
@@ -16,6 +16,7 @@
 - [*arXiv*] **Evidence-Based TCM Visualization Diagnosis System** 以症状—证候知识图谱、症状匹配和信息增益策略进行主动问诊，配合诊疗可视化；问诊策略展示以案例为主。 [[论文](https://arxiv.org/abs/2606.06869)]
 - [*arXiv*] **DeepTCM1.0** 基于DeepSeek V3.2的11专家多智能体，解析中药复方机制（桂枝汤验证）；Research Square后上到arXiv [广州中医药大学，Chinese Medicine Guangdong Laboratory (Hengqin)，Changzhi Medical College] [[论文](https://arxiv.org/abs/2608.18103)] [[预印本](https://doi.org/10.21203/rs.3.rs-9844166/v1)]
 - [*arXiv*] **DeepRoot** 多智能体把《神农本草经》建成可核验Neo4j图谱再做治疗推理，代码与评测脚本已开源 [[论文](https://arxiv.org/abs/2606.15931)] [[代码](https://github.com/CarlisleMa/deeprootv1)]
+- [*GitHub*] **灵医多智能体协作研究原型** 按问诊、辨证、方剂和本草分工组织多个模块，并加入配伍规则检查。适合分析模块协作与规则触发条件，未作临床验证。 [gstaryu] [[代码](https://github.com/gstaryu/LingYi)]
 - **skyfiredao/oh-my-tcmpowers** 面向中医方剂、证候、脉象与穴位分析的开源 AI 技能集与智能体编排框架。 [skyfiredao] [[代码](https://github.com/skyfiredao/oh-my-tcmpowers)]
 - [*Studies in Health Technology and Informatics*] **韩医CPX场景自动生成** 用大模型和检索增强，加上多模态临床线索，自动生成韩医标准化病人CPX场景并给出量化反馈；10名专家验证 [韩国韩医学研究院] [[DOI](https://doi.org/10.3233/shti260671)]
 - [*arXiv*] **TCMScience** 中医科研发现智能体，把语言模型提案与执行、发布权限分开，避免不同证据类型混推 [[论文](https://arxiv.org/abs/2610.24601)]
@@ -29,8 +30,10 @@
 </details>
 
 <details>
-<summary>2025 · 7</summary>
+<summary>2025 · 9</summary>
 
+- [*GitHub*] **APUS 医疗问答 MCP 服务** 项目用 MCP 连接医疗问答服务，包含中医问答入口。可查工具的调用方式，后端使用权限和模型权重需另行确认。 [quafulz] [[代码](https://github.com/quafulz/apus-medical-mcp-server)]
+- [*GitHub*] **灵枢智联多模态中医智能体** 以 LangChain 组织多智能体协作，把古籍资料处理与多模态问诊结合起来。可用于研究不同模块怎样传递信息。 GitHub 元数据未标明许可。 [LiangRichard13] [[代码](https://github.com/LiangRichard13/LingshuSmartLink)]
 - [*arXiv*] **经方 (Jingfang)** 多智能体中医问诊与辨证论治系统，结合十问歌引导问诊、证候判别模型和双阶段处方检索。 [[论文](https://arxiv.org/abs/2502.04345)]
 - [*中医杂志*] **基于雅意大模型的中医智能预问诊** 刘奕清、李迎、杨洪军等用 DeepSpeed ZeRO-3 微调 YAYI 2-30B，并用症状关系带权无向图做智能体辨证。模拟测试里，执业医师题正确率 94.09%，执业中药师 78.00%，症状术语 87.50%，经络 68.80%。临床测试辨证准确率 88.33%，问诊轮次和时间少于主治医师。2025年第 66 卷第 9 期 895–900 页。 [中国中医科学院医学实验中心，中国科学院自动化研究所，天津中科闻歌科技有限公司，中国中医科学院中医基础理论研究所] [[DOI](https://doi.org/10.13288/j.11-2166/r.2025.09.005)] [[论文](https://link.cnki.net/doi/10.13288/j.11-2166/r.2025.09.005)]
 - **仁术AI (RenShu-AI)** FastAPI + LangGraph 多智能体中医问诊系统，融合 GraphRAG 与 DeepSeek-TCM [[代码](https://github.com/yanlinPeng-code/RenShu-AI)]
@@ -136,12 +139,12 @@
 </details>
 
 
-## RAG / 知识图谱（91）
+## RAG / 知识图谱（93）
 
 检索和医案、方剂图谱
 
 <details>
-<summary>2026 · 33</summary>
+<summary>2026 · 35</summary>
 
 - **Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning** 面向桂枝汤等精选归类中医知识图谱的异构图学习基准研究数据与分析代码仓库。 [Lowryyyy] [[代码](https://github.com/Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning)]
 - [*Research Square（预印本）*] **Ma N 等：基于大语言模型技术的蒙医用药知识图谱构建与评估（Research Square 预印本）** Ma Ning、Liu Liang、Wang Tong、Ao Yunlong、Lv Fenglong、Li Jiaqi 在预印本平台 Research Square 发布的研究（DOI 10.21203/rs.3.rs-10931425/v1，发布日期2026-12-14，CC BY 4.0），作者单位为包头医学院及包头医学院第一附属医院。 [包头医学院，包头医学院第一附属医院] [[预印本](https://www.researchsquare.com/article/rs-10931425/v1)] [[DOI](https://doi.org/10.21203/rs.3.rs-10931425/v1)] [[PDF](https://www.researchsquare.com/article/rs-10931425/latest.pdf)]
@@ -154,10 +157,12 @@
 - [*世界科学技术-中医药现代化*] **基于 Agent 前后处理技术中医问诊模型幻觉的研究（松果问诊）** 《世界科学技术-中医药现代化》刊发研究，以团队自研“松果问诊”模型为对象，构建基于 Agent 的前后双阶段方法，试图降低中医智能问诊大模型的幻觉并提高糖尿病领域的辨证准确性与可解释性。官方摘要页写明：前处理用知识蒸馏（教师模型 LLaMA2-70B、学生模型 DeepSeek-LLM-7B）结合中医十问歌采集症状。 [[论文](http://author.wst.ac.cn/zyyxdh/article/abstract/20260103001)]
 - [*BMC Bioinformatics*] **LLM-H2G：融合大模型语义的超图对比学习草药–疾病关联预测（Zhang 等）** Zhang、Yin、Wu、Yao、Yang、Cui、Li、Hu Pengwei、Hu Lun 提出 LLM-H2G，把草药、化合物、蛋白质和疾病放入增强异构超图，用大模型对实体名做语义编码，再以 InfoNCE 目标与结构表示对齐。 [中国科学院新疆理化技术研究所，中国科学院大学，新疆师范大学计算机科学技术学院] [[DOI](https://doi.org/10.1186/s12859-026-06652-4)] [[论文](https://link.springer.com/article/10.1186/s12859-026-06652-4)]
 - **DataClinicTCM/ZhongyaoChat** ZhongyaoChat 开源可溯源 GraphRAG 平台，面向中医药文献挖掘与循证问答。 [DataClinicTCM] [[代码](https://github.com/DataClinicTCM/ZhongyaoChat)] [[主页](https://dataclinictcm-zhongyaochat.share.connect.posit.cloud/)]
+- [*GitHub*] **中医药知识图谱问答与科普生成工具** 用图数据库组织中医药知识，再通过检索为回答和科普草稿提供材料。可用于检查生成内容与检索材料的一致性。 GitHub 元数据未标明许可。 [Wbbbbjikjgo] [[代码](https://github.com/Wbbbbjikjgo/TCM-Knowledge-Graph)]
 - [*Communications in Computer and Information Science (Springer)*] **Hybrid Retrieval + Re-ranking TCM Prescription Generation** 混合检索+重排序增强LLM的中医处方生成（Springer CCIS会议论文） [齐鲁工业大学，Shandong University，Shandong Academy of Sciences，山东中医药大学] [[论文](https://doi.org/10.1007/978-981-92-3563-6_21)]
 - **Able034/TCMSeek-Web-Frontend** TCMSeek 中医药数据平台前端开源仓库，支持中医知识图谱检索与 AI 辅助分析。 [Able034] [[代码](https://github.com/Able034/TCMSeek-Web-Frontend)]
 - [*中医杂志*] **李新龙等 2026：从疾病“模糊性与精确性”再议病证结合模式下中医智能辨证的思路** 李新龙、王速临、闫东宁、赵欣然与张根明（邮箱 zhanggenming@163.com）在《中医杂志》发表论文，讨论病证结合模式下中医智能辨证的思路。期刊官方文章页摘要提出：症状信息的模糊性在缺乏约束的症证直接推理中易被放大，传统中医疾病概念难以作为高稳定性先验。 [北京中医药大学东直门医院，国家中医药管理局中医师资格认证中心，北京中医药大学东方医院] [[论文](https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/8ec65e47df61cdcdb030992d9e33bbfe)] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.07.001)]
 - [*BMC Medical Informatics and Decision Making*] **将韩医院电子病历转换到 OMOP CDM：方法与意义** Park、Lee 通讯等把圆光大学光州韩医院电子病历转到 OMOP CDM 5.3，建成含 88,449 名患者的 WKTKM 库，并为韩医药特有概念扩展 KIOM 术语。患者数据不能公开；ETL 代码在 GitHub，映射规则在补充材料。这是方法学概念验证，不是疗效试验。许可为 CC BY 4.0。 [韩国韩医学研究院，韩国韩医药振兴院韩医药大数据中心，庆熙大学姜东医院，圆光大学韩医学院] [[DOI](https://doi.org/10.1186/s12911-026-03418-z)] [[论文](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-026-03418-z)] [[代码](https://github.com/ManYoungPark/KCDM_OMOP)]
+- [*GitHub*] **中药处方推荐研究原型** 项目说明如何连接药材、方剂、症状和证型信息，并用语言模型生成候选建议。这里只收录研究方法，未验证临床适用性。 GitHub 元数据未标明许可。 [xiamhshuamg] [[代码](https://github.com/xiamhshuamg/Traditional-Chinese-Medicine-Q-A-System)]
 - [*Health Information Science and Systems*] **LDComKG: an LLM-powered dual-enhanced framework for community-aware knowledge graph completion in traditional Chinese medicine** 南京中医药大学曾星、王紫妍、柴静娴等提出 LDComKG，用大语言模型从中医古籍非结构化文本中自动抽取实体与关系以构建知识图谱，再结合 Leiden 社区发现和 GraphSAGE 节点表示，用于链接预测与图谱补全。作者报告在标注的古代医籍数据集上，GPT-4o-mini 配置下准确率 93.33%、F1 93.69%、AUC 95。 [Nanjing University of Chinese Medicine，Nanjing Hospital of Chinese Medicine affiliated to Nanjing University of Chinese Medicine] [[论文](https://link.springer.com/article/10.1007/s13755-026-00429-y)] [[DOI](https://doi.org/10.1007/s13755-026-00429-y)]
 - [*Frontiers in Medicine*] **靳三针知识图谱问答 (Jin San Zhen KG-QA)** 靳三针针灸流派知识图谱+大模型问答工具 [广州中医药大学] [[DOI](https://doi.org/10.3389/fmed.2026.1755583)]
 - [*兰州大学学报(医学版)*] **融合知识图谱与大语言模型的中医证据构建方法** 张雪芹、文天才等从数智循证视角提出融合知识图谱与大语言模型的中医多源证据结构化、分级整合与动态更新方法，并在既有证据生态系统平台上作可行性说明。 [中国中医科学院] [[DOI](https://doi.org/10.13885/j.issn.2097-681X.T20260017)] [[论文](https://cjournal.hep.com.cn/1000-2812/CN/10.13885/j.issn.2097-681X.T20260017)]
@@ -256,7 +261,7 @@
 </details>
 
 
-## 处方 / 组方（51）
+## 处方 / 组方（52）
 
 荐药、组方、药对
 
@@ -310,8 +315,9 @@
 </details>
 
 <details>
-<summary>2024 · 6</summary>
+<summary>2024 · 7</summary>
 
+- [*GitHub*] **用 InternLM2 微调中药问答模型的示例** 以常用中药资料为例说明如何准备训练环境并微调问答模型。这里收录代码示例，未验证独立成品权重。 [kofancy2023] [[代码](https://github.com/kofancy2023/internlm2-chat-cmed)]
 - [*Analytical Chemistry*] **质谱机器学习预测中药毒性** 用质谱和机器学习预测中药毒性。 [[DOI](https://doi.org/10.1021/acs.analchem.4c05311)]
 - [*Computer Methods in Biomechanics and Biomedical Engineering*] **复方煎煮时长分类** 按多维特征给中药复方的煎煮时长做分类。2024 年发表。 [[DOI](https://doi.org/10.1080/10255842.2024.2302225)]
 - [*IEEE BIBM*] **TCM-FTP** 面向中药处方预测的大模型微调方法 [香港科技大学，北京交通大学，中国中医科学院，河南中医药大学] [[DOI](https://doi.org/10.1109/BIBM62325.2024.10822451)]
@@ -624,7 +630,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 
-## 更早的工作（167）
+## 更早的工作（168）
 
 专家系统、舌脉、本体、早期编码器
 
@@ -702,7 +708,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2010s · 72</summary>
+<summary>2010s · 73</summary>
 
 - [*PLOS Computational Biology*] **用机器学习预测中药归经** Wang、Tang 通讯等从 TCMID 收集 646 味中药及其成分的分子指纹和 ADME 特征，分别在中药水平和化合物水平预测归经。摘要最高准确率为 0.83；表 2 中化合物水平随机森林的最高平衡准确率为 0.67。代码印在 GitHub。许可为 CC BY。 [赫尔辛基大学医学院，华东理工大学药学院，赫尔辛基大学生命科学研究所] [[DOI](https://doi.org/10.1371/journal.pcbi.1007249)] [[论文](https://doi.org/10.1371/journal.pcbi.1007249)] [[代码](https://github.com/herb-medicne/meridian-prediction)]
 - [*Evidence-Based Complementary and Alternative Medicine*] **A Randomized, Controlled Clinical Trial of Combining Therapy with Traditional Chinese Medicine-Based Psychotherapy and Chinese Herbal Medicine for Menopausal Women with Moderate to Serious Mood Disorder** Yuyan Zeng、Xuchun Huang、Changqian Chen、Guangning Nie、Xiaojing Cao、Jiju Wang等 等于 2019.01.06 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“A Randomized,… [Department of Gynecology, The Second Affiliated Hospital of Guangzhou University of Traditional Chinese Medicine, Guangzhou 510120, China，Guangzhou University of Traditional Chinese Medicine of Postdoctoral Scientific Research, Guangzhou 510120, China，China Integrated Chinese and Western Medicine Hospital of Zhuhai, Zhuhai 510120, China，The Second Clinical Medicine School of Guangzhou University of Chinese, Guangzhou 510120, China] [[DOI](https://doi.org/10.1155/2019/9581087)] [[PDF](http://downloads.hindawi.com/journals/ecam/2019/9581087.pdf)]
@@ -724,6 +730,7 @@ NER、关系抽取、BERT 类编码器
 - [*CISP-BMEI*] **Constitution Identification of Tongue Image Based on CNN** CNN 舌象体质辨识，对比传统手工特征 ML。 [Beijing University of Technology] [[DOI](https://doi.org/10.1109/cisp-bmei.2018.8633075)]
 - [*Journal of Biomedical Semantics*] **自动构建中文症状知识库** Ruan 通讯等从八个医疗网站、三个中文百科站点和上海曙光医院 25 万份电子病历自动构建中文症状知识库，并链接到 UMLS。结果部分报告 135,485 个实体和 26,821 个症状（含 3,968 个中医症状）；结论写成 135,484。电子病历条件随机场只给出精确率。知识库以关联开放数据发布。许可为 CC BY 4.0。 [华东理工大学，上海曙光医院] [[DOI](https://doi.org/10.1186/s13326-017-0145-x)] [[论文](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0145-x)]
 - [*Combinatorial Chemistry & High Throughput Screening*] **Anticancer Properties of Traditional Chinese Medicine** Zhaokun Yan、Zijun Lai、Jiumao Lin 等于 2017.09.07 发表在 Combinatorial Chemistry & High Throughput Screening 的中医药研究论文，围绕“Anticancer Properties of Traditional Chinese Medicine”展开系统研究与分析。 [Fujian University of Traditional Chinese Medicine] [[DOI](https://doi.org/10.2174/1386207320666170116141818)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28093974/)]
+- [*GitHub*] **OpenCV 舌像与视频处理早期示例** 早期 C++ 和 OpenCV 示例，记录舌像研究的环境及编译步骤。依赖版本较旧，适合查阅传统视觉处理方法。 [acharzuo] [[代码](https://github.com/acharzuo/opencv_tongue)]
 - [*InTech*] **妊娠禁忌中药概述** 书中一章，概述妊娠期间禁用的中药。 [[DOI](https://doi.org/10.5772/67066)]
 - [*Artificial Intelligence in Medicine*] **中医养生知识图谱 (Yu et al. 2017)** 整合术语、文献与数据库的大规模中医养生知识图谱，支持检索、可视化与推荐 [北京中医药大学，中国中医科学院] [[DOI](https://doi.org/10.1016/j.artmed.2017.04.001)]
 - [*Nucleic Acids Research*] **PharmMapper** 上传一个分子的三维结构，反查它可能落到哪些蛋白上。2017 年这一版扩到 23236 个蛋白，含 16159 个可成药药效团模型和 51431 个可配体药效团模型，序列聚类用的是 2016 年 1 月 1 日的 PDB 快照。中药成分只有结构、还没有实验靶点时可以用。 [[网站](https://www.lilab-ecust.cn/pharmmapper/)] [[说明](https://www.lilab-ecust.cn/pharmmapper/help.php)] [[DOI](https://doi.org/10.1093/nar/gkx374)]

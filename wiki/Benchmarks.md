@@ -4,6 +4,7 @@
 
 ## 评测集
 
+- **MLEC-QA 中医试题答案复核记录** — 第三方复核了中医测试部分 3,087 道题，并单列争议和暂缓使用的题目。可用来追踪答案分歧，不能把复核结果当作官方勘误。 [[数据集](https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1)]
 - **CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）** — 哈尔滨工业大学（深圳）陈清财团队与中山大学附属第八医院于2026年12月发布的中文医疗大模型系统评测基准，包含19个子数据集（含中医与中文临床任务、121种罕见病诊疗数据），分显性知识挖掘、隐性知识应用与医学伦理评测三大递进任务族，CC BY 4.0开源。 [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** — TCM-EviSelect 是面向中医问答证据选择的公开标注数据集。Zenodo 记录页（v1）写明由 Zhang, Peihua（Hebei Finance University，联系人）、Li, Xiangmeng（Affiliated Hospital of Hebei University）与 Hao, Bin（College of traditio… [[Zenodo](https://zenodo.org/records/24035358)] [[概念DOI](https://doi.org/10.5281/zenodo.24035357)] [[版本DOI](https://doi.org/10.5281/zenodo.24035358)]
 - **TCM-RobustSDT** — 中医临床推理LLM鲁棒性基准数据集（Figshare） [[数据集](https://doi.org/10.6084/m9.figshare.33054974)]
@@ -24,7 +25,7 @@
 - **TCM-AQA61 / CME-AQA 针灸推拿动作质量评估** — 针灸和推拿各 61 名受试者的第一人称、第三人称同步视频。两位有经验的中医物理治疗师各自评估全部受试者，再讨论达成一致。配套跨视角评估框架 CME-AQA。 [[论文](https://arxiv.org/abs/2606.28104)] [[DOI](https://doi.org/10.1109/TNSRE.2026.3705649)] [[代码](https://github.com/FrancisXZhang/cme-aqa)] [[数据](https://researchdata.durham.ac.uk/collections/r1jm214p229)]
 - **TCM Term Prompt-Language Responses** — 18 个中医术语在 6 个通用模型、中英马来三种提示语言、各 3 次运行下生成的 972 条模型回答，并附 WHO 2007 与 2022 术语参照。 [[数据集](https://zenodo.org/records/22208549)]
 - **MTCMB 中医多任务评测基准（知识/推理/安全）** — 中医多任务评测基准，12 个数据集、7,100 个样本，覆盖知识、推理、方剂与安全任务（Scientific Data 2026）。 [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)]
-- **LingLanMedBench 多任务中医评测基准** — LingLanMedBench（原 LingLanMiDian）：5 大域、13 个子任务，共 25,620 条专家核验样本；每个子任务从完整集内选取 400 条构成 Hard 子集。 [[数据集](https://github.com/TCMAI-BJTU/LingLan)] [[论文](https://arxiv.org/abs/2602.01779v2)]
+- **LingLanMedBench 多任务中医评测基准** — LingLanMedBench（原 LingLanMiDian）：5 大域、13 个子任务，共 25,620 条专家核验样本；每个子任务从完整集内选取 400 条构成 Hard 子集。 [[数据集](https://github.com/TCMAI-BJTU/LingLan)] [[论文](https://arxiv.org/abs/2602.01779v2)] [[Hugging Face](https://huggingface.co/datasets/TCMLLM/LingLan)]
 - **医师修订的汉方问诊基准** — 74个汉方问诊场景、310条对话级评分标准，由持证汉方医师修订 [[论文](https://doi.org/10.64898/2026.10.07.26365005)]
 - **Cross-linguistic TCM Formula Names** — 中医方剂名称的跨语言对照表，覆盖中文、日本汉方、韩国韩医和英文，Zenodo 说明依据台湾官方方剂书和常用临床文献整理，文件为 xlsx。 [[数据集](https://zenodo.org/records/18724305)]
 - **Lynricsy/TraditionalChineseMedicine-Benchmark** — 中医药考试与专业能力评测基准数据集，发布于 Hugging Face（2025年7月），可用于评估大模型中医知识掌握水平。 [[数据集](https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark)]

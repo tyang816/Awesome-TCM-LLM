@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 156 条新闻、121 个模型、201 篇综述、108 件专利、220 个数据集、605 篇方法论文、192 门公开课、[93 条专家资料](wiki/Expert.md)，以及 [519 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
+开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 156 条新闻、125 个模型、201 篇综述、108 件专利、225 个数据集、612 篇方法论文、192 门公开课、[93 条专家资料](wiki/Expert.md)，以及 [519 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
 
 [项目页](https://tcmlm.cn/) · [中文项目页](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
 
@@ -277,9 +277,13 @@
 </details>
 
 <details>
-<summary>Hugging Face 上的其他尺寸和 GGUF（15）</summary>
+<summary>Hugging Face 上的其他尺寸和 GGUF（19）</summary>
 
+- **知微 ZhiWei-TCM 0.8B** — 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
+- **知微 ZhiWei-TCM 27B** — 基于 Qwen3.5-27B 的中医模型，发布页列出两个 BF16 权重分片。可与同系列 0.8B 版对照规模和使用条件。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)]
 - **Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029** — 基于 Qwen3.5-9B-Instruct 面向中医药领域继续预训练（CPT）的开源中医大模型（2026年11月发布）。 [[模型](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029)]
+- **Qwen3-8B 中药学问答 LoRA** — 中药学知识问答的增量权重，需要另备 Qwen3-8B 底座。模型卡说明了教材来源，复用前还需核对相应权利。 [[模型](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora)]
+- **Qwen3-8B 中医体质与基础理论 LoRA** — 侧重体质分类和中医基础理论。发布的是增量权重，运行需配套 Qwen3-8B，训练材料与模型文件的权限应分别核对。 [[模型](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora)]
 - **小道 (Dao1)** — 医哲未来人工智能研究院（IMPF-AI）开源中医大模型小道（Dao1-30b-a3b）。 [[模型](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **杏核内经推理模型** [[模型](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **仲景** [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLL/ZhongJing-2-1_8b)]
@@ -346,23 +350,23 @@
 
 ## 论文
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 605 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 612 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
-- **Agent**（24）：问诊流程、多智能体
+- **Agent**（27）：问诊流程、多智能体
 - **多模态 / 四诊**（58）：舌、面、脉
-- **RAG / 知识图谱**（91）：检索和医案、方剂图谱
-- **处方 / 组方**（51）：荐药、组方、药对
+- **RAG / 知识图谱**（93）：检索和医案、方剂图谱
+- **处方 / 组方**（52）：荐药、组方、药对
 - **抽取 / 编码器**（11）：NER、关系抽取、BERT 类编码器
 - **评测论文**（90）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（11）：编目、门户、可运行工具
 - **其他方法**（102）：对齐、提示、专科任务
-- **更早的工作**（167）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（168）：专家系统、舌脉、本体、早期编码器
 
 ## 数据集
 
-完整列表共 220 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 225 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（8） · 中药组方 / 提取物（47） · 临床结构化 / 处方（13） · 通用中文医疗（14） · 东亚传统医学（21） · 原始书籍 / 预训练语料（19） · 评测基准（37） · 考试数据集（9） · 指令/对话数据集（22） · 知识图谱（26） · 其他（4）
+- **分类统计**：公开资料整理（10） · 中药组方 / 提取物（47） · 临床结构化 / 处方（14） · 通用中文医疗（14） · 东亚传统医学（21） · 原始书籍 / 预训练语料（20） · 评测基准（37） · 考试数据集（10） · 指令/对话数据集（22） · 知识图谱（26） · 其他（4）
 
 ## 学习资料
 

@@ -6500,3 +6500,51 @@ paper-pmid-36642513:
 surv-pmid-39944111:
   name_en: Exploring the potential of acupuncture practice education using artificial intelligence
   summary_en: A review of AI-assisted acupuncture education covers point selection and practical skills training.
+hf-zhiwei-tcm-08b:
+  name_en: ZhiWei-TCM 0.8B
+  summary_en: A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0.
+hf-zhiwei-tcm-27b:
+  name_en: ZhiWei-TCM 27B
+  summary_en: The publisher lists two BF16 weight shards for this Qwen3.5-based TCM model. Compare its size and intended use with the 0.8B release. The model card lists CC BY-NC-SA 4.0.
+hf-chenhaodev-tcm-qwen3-8b-lora:
+  name_en: Chinese materia medica Q&A LoRA for Qwen3-8B
+  summary_en: A parameter update for materia medica questions. It needs the Qwen3-8B base model. Check the source textbook rights separately.
+hf-chenhaodev-tcm-constitution-8b:
+  name_en: TCM constitution and theory LoRA for Qwen3-8B
+  summary_en: This LoRA covers constitution classification and basic theory and requires Qwen3-8B. Check the source materials separately.
+ds-mlec-qa-tcm-answer-audit:
+  name_en: MLEC-QA TCM answer audit
+  summary_en: An independent audit of 3,087 questions separates disputed and quarantined entries. The annotations are unofficial.
+ds-open-crc-tcm:
+  name_en: Open-CRC-TCM multimodal research collection
+  summary_en: A colorectal cancer research collection with separate configurations for cases, dialogue, reference retrieval, questions and graphs. Terms vary by component.
+ds-tcmlens-classics-editions:
+  name_en: TCMLens Chinese Medical Classics Editions
+  summary_en: Six edition records connect multilingual search labels with holding institutions. Scan rights are separate from the metadata license.
+ds-shizhengpt-derived-kb:
+  name_en: Third-party retrieval index for ShizhenGPT source materials
+  summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
+ds-tcmindex-hub:
+  name_en: TCM Index multilingual topic directory
+  summary_en: A multilingual directory linking topic reports and tables. Check each report for its source and unit of analysis.
+repo-lingshu-smart-link:
+  name_en: LingshuSmartLink
+  summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
+repo-wbbbbjikjgo-tcm-kg:
+  name_en: TCM knowledge graph Q&A and educational writing
+  summary_en: A graph-backed retrieval project for questions and educational drafts. Compare each generated statement with the retrieved material. No license was identified in the repository metadata.
+repo-xiamhshuamg-tcm-qa:
+  name_en: Graph-assisted formula recommendation prototype
+  summary_en: A research prototype combines a graph of herbs, formulas, symptoms and patterns with a language model. Clinical suitability has not been established here. No license was identified in the repository metadata.
+repo-apus-medical-mcp:
+  name_en: APUS medical MCP server
+  summary_en: An MCP connector for medical and TCM question answering. Access to the underlying service and its weights requires separate checks.
+repo-internlm2-chat-cmed:
+  name_en: InternLM2 Chinese herb fine-tuning example
+  summary_en: An InternLM2 example covering environment setup and tuning for questions about common medicinal materials. Standalone weights were not verified.
+repo-opencv-tongue:
+  name_en: OpenCV tongue image and video example
+  summary_en: An early C++ and OpenCV example with notes on building a tongue imaging application against older dependencies.
+repo-gstaryu-lingyi:
+  name_en: LingYi multi-agent prototype
+  summary_en: The project separates interview, pattern assessment, formula and herb roles and adds a rule check. Clinical performance was not verified.

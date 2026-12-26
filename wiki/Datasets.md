@@ -4,6 +4,8 @@
 
 ## 公开资料整理
 
+- **TCM Index 中医药专题资料导航** — 按主题汇集统计表与专题入口，提供多语种说明。使用前应回到各专题核对样本单位、来源和计算方法。 [[数据集](https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub)]
+- **TCMLens 中医古籍版本目录** — 六条版本记录提供中日文检索词及馆藏入口，适合引用前核对底本。元数据许可不覆盖链接指向的影印件。 [[数据集](https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions)]
 - **针灸临床实践指南数据集** — 把针灸临床实践指南整理成数据集，以便在临床上直接使用。 [[论文](https://doi.org/10.1038/s41597-026-08112-3)]
 - **xihao1/Traditional-Chinese-Medicine-Knowledge** — 整理自中医药基础理论与临床知识的结构化中医知识数据集，发布于 Hugging Face（2025年7月）。 [[数据集](https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge)]
 - **中成药公开数据集（RAG-CPMF）** — RAG-CPMF配套的持续更新大规模中成药公开数据 [[数据](https://gitee.com/tcmdoc/cpm)] [[论文](https://doi.org/10.1016/j.phrs.2025.107883)]
@@ -65,6 +67,7 @@
 
 ## 临床结构化 / 处方
 
+- **Open-CRC-TCM 结直肠癌中医多模态研究资料** — 项目按病案、对话、古籍检索、试题和知识图谱等用途划分子集。各部分采用不同授权，获取与复用需要逐项核对。 [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)]
 - **赵汉青门诊处方（2025）** — 赵汉青 2025 年中医内科门诊的去标识处方：122 名患者、335 张处方、5951 条药味记录，每味药有克剂量。初诊 75 张、复诊 260 张。给药途径以口服汤剂为主（315 张），另有冲服 8 张、外洗 8 张、外用 4 张。每日两次 333 张，每日三次 2 张。 [[数据集](https://doi.org/10.5281/zenodo.21947836)] [[代码](https://github.com/zhhqtt/zhao-hanqing-tcm-dataset-2025)]
 - **胆石症中医证候代谢组** — 胆石症患者肝郁气滞与肝胆湿热两种证候的血清和尿液代谢组数据。 [[论文](https://doi.org/10.1038/s41597-025-06537-w)]
 - **汉派中医骨伤诊疗数据集** — 武汉市中医医院数据产品；报道包含16.8万条结构化诊疗数据、3600个经验方与汉派骨伤辨证思维链，已在湖北数据流通平台完成交易。仅核验发布报道，未发现可匿名批量下载的数据包。 [[新闻](https://www.cntcm.com.cn/content/202610/16/c505880.html)]
@@ -122,6 +125,7 @@
 
 ## 原始书籍 / 预训练语料
 
+- **ShizhenGPT 语料的第三方检索索引** — 第三方将已有语料整理为全文、向量和图像检索索引，附处理说明。引用时应同时标明原始语料及加工版本。 [[数据集](https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt)]
 - **xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain** — 面向大语言模型预训练的中医药中文语料数据集，发布于 Hugging Face（2026年6月）。 [[数据集](https://huggingface.co/datasets/xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain)]
 - **数字中医校书郎（CMETA）** — 既有资源补录（首发年份未确认）。中医善本协作校订平台，列有伤寒论多版本、金匮和古今医案按，界面提供Markdown/TXT导出与图文对照。需Google登录；本轮核验公开说明和导出界面，未测试登录后导出。原创校订成果CC BY 4.0，外部影像另行授权。 [[网站](https://cmeta.lctseng.csie.org/)]
 - **中国哲学书电子化计划·黄帝内经** — 既有资源补录（首发年份未确认）。黄帝内经章节化全文与相关底本入口，可定位素问篇章并关联影印馆藏。页面英文译文标注AI及用户来源，不能作为专家审定英译金标准；本轮未核验批量导出许可。 [[网站](https://ctext.org/huangdi-neijing)]
@@ -159,7 +163,7 @@
 - **TCM-AQA61 / CME-AQA 针灸推拿动作质量评估** — 针灸和推拿各 61 名受试者的第一人称、第三人称同步视频。两位有经验的中医物理治疗师各自评估全部受试者，再讨论达成一致。配套跨视角评估框架 CME-AQA。 [[论文](https://arxiv.org/abs/2606.28104)] [[DOI](https://doi.org/10.1109/TNSRE.2026.3705649)] [[代码](https://github.com/FrancisXZhang/cme-aqa)] [[数据](https://researchdata.durham.ac.uk/collections/r1jm214p229)]
 - **TCM Term Prompt-Language Responses** — 18 个中医术语在 6 个通用模型、中英马来三种提示语言、各 3 次运行下生成的 972 条模型回答，并附 WHO 2007 与 2022 术语参照。 [[数据集](https://zenodo.org/records/22208549)]
 - **MTCMB 中医多任务评测基准（知识/推理/安全）** — 中医多任务评测基准，12 个数据集、7,100 个样本，覆盖知识、推理、方剂与安全任务（Scientific Data 2026）。 [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)]
-- **LingLanMedBench 多任务中医评测基准** — LingLanMedBench（原 LingLanMiDian）：5 大域、13 个子任务，共 25,620 条专家核验样本；每个子任务从完整集内选取 400 条构成 Hard 子集。 [[数据集](https://github.com/TCMAI-BJTU/LingLan)] [[论文](https://arxiv.org/abs/2602.01779v2)]
+- **LingLanMedBench 多任务中医评测基准** — LingLanMedBench（原 LingLanMiDian）：5 大域、13 个子任务，共 25,620 条专家核验样本；每个子任务从完整集内选取 400 条构成 Hard 子集。 [[数据集](https://github.com/TCMAI-BJTU/LingLan)] [[论文](https://arxiv.org/abs/2602.01779v2)] [[Hugging Face](https://huggingface.co/datasets/TCMLLM/LingLan)]
 - **Lynricsy/TraditionalChineseMedicine-Benchmark** — 中医药考试与专业能力评测基准数据集，发布于 Hugging Face（2025年7月），可用于评估大模型中医知识掌握水平。 [[数据集](https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark)]
 - **TongueProjectTCM Color Classification** — TongueProjectTCM 舌图像颜色分类数据，数据卡列出图像和整数标签，训练集 807 条、验证集 121 条。 [[数据集](https://huggingface.co/datasets/TongueProjectTCM/color-classification-opensource)]
 - **TongueDx 远程舌诊多标签数据集** — 面向远程舌诊的公开图像集：5109 张、4650 名受试者，8 个二分类舌象属性（淡、边尖红、红点、瘀斑、裂纹、齿痕、厚苔、黄苔），并带年龄和性别。仓库可下。与后续消融论文 TongueDx2 不是同一篇。 [[数据集](https://github.com/tonguedx/tonguedx)] [[论文](https://arxiv.org/abs/2501.03053)]
@@ -184,6 +188,7 @@
 
 ## 考试数据集
 
+- **MLEC-QA 中医试题答案复核记录** — 第三方复核了中医测试部分 3,087 道题，并单列争议和暂缓使用的题目。可用来追踪答案分歧，不能把复核结果当作官方勘误。 [[数据集](https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1)]
 - **带执业医师参照的中医考试基准（公开版与论文口径不同）** — 论文报告38,279题和101名执业医师；当前HF数据卡为qa 33,872题、医师标注5,250题（102名医师、15,151次作答）。两个配置不可直接相加为独立题数，使用时需固定公开版本。CC BY-NC-SA 4.0。 [[论文](https://arxiv.org/abs/2609.33014)] [[数据集](https://huggingface.co/datasets/TechTCM/TCMQA)]
 - **TCMLE** — 中医执业医师与执业助理医师资格考试题库共 7956 题，其中助理医师 2700 题、执业医师 5256 题，含真题和模拟题。 [[数据集](https://huggingface.co/datasets/Bolin97/TCMLE)]
 - **TCM-Text-Exams 近年中医执业/考研真题文本基准** [[数据集](https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams)]

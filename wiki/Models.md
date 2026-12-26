@@ -13,7 +13,7 @@
 | 当底座继续微调 | 同系列 Base / Instruct，以及通用中文医疗模型 |
 | 只做对照实验 | 通用中文医疗栏（华佗、孙思邈等） |
 
-中医专用 71 · 其中开源权重 21 · 通用医疗 30 · 闭源产品 4 · 日韩 1 · HF 精选 15。
+中医专用 71 · 其中开源权重 21 · 通用医疗 30 · 闭源产品 4 · 日韩 1 · HF 精选 19。
 
 ## 开源权重
 
@@ -140,7 +140,11 @@
 
 ## Hugging Face 精选
 
+- **知微 ZhiWei-TCM 0.8B** — 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
+- **知微 ZhiWei-TCM 27B** — 基于 Qwen3.5-27B 的中医模型，发布页列出两个 BF16 权重分片。可与同系列 0.8B 版对照规模和使用条件。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)]
 - **Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029** — 基于 Qwen3.5-9B-Instruct 面向中医药领域继续预训练（CPT）的开源中医大模型（2026年11月发布）。 [[模型](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029)]
+- **Qwen3-8B 中药学问答 LoRA** — 中药学知识问答的增量权重，需要另备 Qwen3-8B 底座。模型卡说明了教材来源，复用前还需核对相应权利。 [[模型](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora)]
+- **Qwen3-8B 中医体质与基础理论 LoRA** — 侧重体质分类和中医基础理论。发布的是增量权重，运行需配套 Qwen3-8B，训练材料与模型文件的权限应分别核对。 [[模型](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora)]
 - **小道 (Dao1)** — 医哲未来人工智能研究院（IMPF-AI）开源中医大模型小道（Dao1-30b-a3b）。 [[模型](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **杏核内经推理模型** [[模型](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **仲景** [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLL/ZhongJing-2-1_8b)]

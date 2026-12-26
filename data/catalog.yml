@@ -3635,9 +3635,10 @@ items:
   links:
     数据集: https://github.com/TCMAI-BJTU/LingLan
     论文: https://arxiv.org/abs/2602.01779v2
+    Hugging Face: https://huggingface.co/datasets/TCMLLM/LingLan
   type: dataset
   status: published
-  verified_at: '2026-10-29'
+  verified_at: '2026-12-26'
 - id: ds-tcm-aqa61
   name: TCM-AQA61
   type: dataset
@@ -34662,5 +34663,302 @@ items:
   links:
     DOI: https://doi.org/10.1016/j.imr.2025.101123
     Europe PMC: https://europepmc.org/article/MED/39944111
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-zhiwei-tcm-08b
+  name: 知微 ZhiWei-TCM 0.8B
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - JayShen0507
+  license_note: cc-by-nc-sa-4.0
+  source_revision: fd4f2c5d0ceacfc52c2419b423c03bd44a3ff007
+  year: 2026
+  date: 2026.12.25
+  summary_zh: 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。
+  tags:
+  - model
+  - open-weights
+  links:
+    模型: https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-zhiwei-tcm-27b
+  name: 知微 ZhiWei-TCM 27B
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - JayShen0507
+  license_note: cc-by-nc-sa-4.0
+  source_revision: a67392af9d0116c945057879ebc476069993a06c
+  year: 2026
+  date: 2026.12.24
+  summary_zh: 基于 Qwen3.5-27B 的中医模型，发布页列出两个 BF16 权重分片。可与同系列 0.8B 版对照规模和使用条件。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。
+  tags:
+  - model
+  - open-weights
+  links:
+    模型: https://huggingface.co/JayShen0507/ZhiWei-TCM-27B
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-chenhaodev-tcm-qwen3-8b-lora
+  name: Qwen3-8B 中药学问答 LoRA
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - chenhaodev
+  license_note: apache-2.0
+  source_revision: b097e797705988e444bfc87fc3427f69771f4c86
+  year: 2026
+  date: 2026.09.11
+  summary_zh: 中药学知识问答的增量权重，需要另备 Qwen3-8B 底座。模型卡说明了教材来源，复用前还需核对相应权利。
+  tags:
+  - model
+  - lora
+  - herbal
+  links:
+    模型: https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora
+  status: published
+  verified_at: '2026-12-26'
+- id: hf-chenhaodev-tcm-constitution-8b
+  name: Qwen3-8B 中医体质与基础理论 LoRA
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - chenhaodev
+  license_note: apache-2.0
+  source_revision: fa4c5f11d5323bb9539db4457c924f31f2db9638
+  year: 2026
+  date: 2026.09.11
+  summary_zh: 侧重体质分类和中医基础理论。发布的是增量权重，运行需配套 Qwen3-8B，训练材料与模型文件的权限应分别核对。
+  tags:
+  - model
+  - lora
+  links:
+    模型: https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-mlec-qa-tcm-answer-audit
+  name: MLEC-QA 中医试题答案复核记录
+  type: dataset
+  section: 考试数据集
+  venue: Hugging Face
+  orgs:
+  - agent-embassy
+  license_note: mit
+  source_revision: 26463d80453a1ffeb5304e2b672dd41f67e1bc74
+  year: 2026
+  date: 2026.12.25
+  summary_zh: 第三方复核了中医测试部分 3,087 道题，并单列争议和暂缓使用的题目。可用来追踪答案分歧，不能把复核结果当作官方勘误。
+  tags:
+  - benchmark
+  - evaluation
+  links:
+    数据集: https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-open-crc-tcm
+  name: Open-CRC-TCM 结直肠癌中医多模态研究资料
+  type: dataset
+  section: 临床结构化 / 处方
+  venue: Hugging Face
+  orgs:
+  - huangrende
+  license_note: 请逐项核对发布方与上游许可
+  source_revision: e786fbb6ee711c73e5a7347d5d43dac4a80139d7
+  year: 2026
+  date: 2026.12.24
+  summary_zh: 项目按病案、对话、古籍检索、试题和知识图谱等用途划分子集。各部分采用不同授权，获取与复用需要逐项核对。
+  tags:
+  - clinical
+  - multimodal
+  - rag
+  links:
+    数据集: https://huggingface.co/datasets/huangrende/Open-CRC-TCM
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-tcmlens-classics-editions
+  name: TCMLens 中医古籍版本目录
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMLens
+  license_note: cc0-1.0
+  source_revision: 07d945db63095435f80aa1e53098554c7d572c4d
+  year: 2026
+  date: 2026.12.11
+  summary_zh: 六条版本记录提供中日文检索词及馆藏入口，适合引用前核对底本。元数据许可不覆盖链接指向的影印件。
+  tags:
+  - corpus
+  - bibliography
+  links:
+    数据集: https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-shizhengpt-derived-kb
+  name: ShizhenGPT 语料的第三方检索索引
+  type: dataset
+  section: 原始书籍 / 预训练语料
+  venue: Hugging Face
+  orgs:
+  - wulezhi
+  license_note: 请逐项核对发布方与上游许可
+  source_revision: 3bb655ac777eacb675c60349ae6078e57175f53f
+  year: 2026
+  date: 2026.10.04
+  summary_zh: 第三方将已有语料整理为全文、向量和图像检索索引，附处理说明。引用时应同时标明原始语料及加工版本。
+  tags:
+  - rag
+  - corpus
+  - multimodal
+  links:
+    数据集: https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-tcmindex-hub
+  name: TCM Index 中医药专题资料导航
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  license_note: cc-by-4.0
+  source_revision: feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9
+  year: 2026
+  date: 2026.12.25
+  summary_zh: 按主题汇集统计表与专题入口，提供多语种说明。使用前应回到各专题核对样本单位、来源和计算方法。
+  tags:
+  - herbal
+  - tool
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  status: published
+  verified_at: '2026-12-26'
+- id: repo-lingshu-smart-link
+  name: 灵枢智联多模态中医智能体
+  type: resource
+  venue: GitHub
+  orgs:
+  - LiangRichard13
+  license_note: 未在仓库元数据中确认许可
+  year: 2025
+  date: 2025.04.18
+  summary_zh: 以 LangChain 组织多智能体协作，把古籍资料处理与多模态问诊结合起来。可用于研究不同模块怎样传递信息。 GitHub 元数据未标明许可。
+  tags:
+  - agent
+  - multimodal
+  links:
+    代码: https://github.com/LiangRichard13/LingshuSmartLink
+  status: published
+  verified_at: '2026-12-26'
+- id: repo-wbbbbjikjgo-tcm-kg
+  name: 中医药知识图谱问答与科普生成工具
+  type: resource
+  venue: GitHub
+  orgs:
+  - Wbbbbjikjgo
+  license_note: 未在仓库元数据中确认许可
+  year: 2026
+  date: 2026.08.09
+  summary_zh: 用图数据库组织中医药知识，再通过检索为回答和科普草稿提供材料。可用于检查生成内容与检索材料的一致性。 GitHub 元数据未标明许可。
+  tags:
+  - kg
+  - rag
+  - tool
+  links:
+    代码: https://github.com/Wbbbbjikjgo/TCM-Knowledge-Graph
+  status: published
+  verified_at: '2026-12-26'
+- id: repo-xiamhshuamg-tcm-qa
+  name: 中药处方推荐研究原型
+  type: resource
+  venue: GitHub
+  orgs:
+  - xiamhshuamg
+  license_note: 未在仓库元数据中确认许可
+  year: 2026
+  date: 2026.03.07
+  summary_zh: 项目说明如何连接药材、方剂、症状和证型信息，并用语言模型生成候选建议。这里只收录研究方法，未验证临床适用性。 GitHub 元数据未标明许可。
+  tags:
+  - prescription
+  - kg
+  - llm
+  links:
+    代码: https://github.com/xiamhshuamg/Traditional-Chinese-Medicine-Q-A-System
+  status: published
+  verified_at: '2026-12-26'
+- id: repo-apus-medical-mcp
+  name: APUS 医疗问答 MCP 服务
+  type: resource
+  venue: GitHub
+  orgs:
+  - quafulz
+  license_note: Apache-2.0
+  year: 2025
+  date: 2025.04.29
+  summary_zh: 项目用 MCP 连接医疗问答服务，包含中医问答入口。可查工具的调用方式，后端使用权限和模型权重需另行确认。
+  tags:
+  - agent
+  - tool
+  links:
+    代码: https://github.com/quafulz/apus-medical-mcp-server
+  status: published
+  verified_at: '2026-12-26'
+- id: repo-internlm2-chat-cmed
+  name: 用 InternLM2 微调中药问答模型的示例
+  type: resource
+  venue: GitHub
+  orgs:
+  - kofancy2023
+  license_note: GPL-3.0
+  year: 2024
+  date: 2024.02.28
+  summary_zh: 以常用中药资料为例说明如何准备训练环境并微调问答模型。这里收录代码示例，未验证独立成品权重。
+  tags:
+  - tool
+  - herbal
+  - llm
+  links:
+    代码: https://github.com/kofancy2023/internlm2-chat-cmed
+  status: published
+  verified_at: '2026-12-26'
+- id: repo-opencv-tongue
+  name: OpenCV 舌像与视频处理早期示例
+  type: resource
+  venue: GitHub
+  orgs:
+  - acharzuo
+  license_note: Apache-2.0
+  year: 2017
+  date: 2017.05.19
+  summary_zh: 早期 C++ 和 OpenCV 示例，记录舌像研究的环境及编译步骤。依赖版本较旧，适合查阅传统视觉处理方法。
+  tags:
+  - multimodal
+  - history
+  links:
+    代码: https://github.com/acharzuo/opencv_tongue
+  status: published
+  verified_at: '2026-12-26'
+- id: repo-gstaryu-lingyi
+  name: 灵医多智能体协作研究原型
+  type: resource
+  venue: GitHub
+  orgs:
+  - gstaryu
+  license_note: Apache-2.0
+  year: 2026
+  date: 2026.04.05
+  summary_zh: 按问诊、辨证、方剂和本草分工组织多个模块，并加入配伍规则检查。适合分析模块协作与规则触发条件，未作临床验证。
+  tags:
+  - agent
+  - prescription
+  - safety
+  links:
+    代码: https://github.com/gstaryu/LingYi
   status: published
   verified_at: '2026-12-26'

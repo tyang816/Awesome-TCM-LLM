@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 156 news items, 121 models, 201 surveys, 108 patents, 220 datasets, 605 method papers, 192 open courses, [93 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 156 news items, 125 models, 201 surveys, 108 patents, 225 datasets, 612 method papers, 192 open courses, [93 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -277,9 +277,13 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (15)</summary>
+<summary>Other Hugging Face sizes and GGUF (19)</summary>
 
+- **ZhiWei-TCM 0.8B** — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
+- **ZhiWei-TCM 27B** — The publisher lists two BF16 weight shards for this Qwen3.5-based TCM model. Compare its size and intended use with the 0.8B release. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)]
 - **Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029** — Open-source TCM LLM continually pretrained (CPT) from Qwen3.5-9B-Instruct for Traditional Chinese Medicine tasks (Nov 2026). [[Model](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029)]
+- **Chinese materia medica Q&A LoRA for Qwen3-8B** — A parameter update for materia medica questions. It needs the Qwen3-8B base model. Check the source textbook rights separately. [[Model](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora)]
+- **TCM constitution and theory LoRA for Qwen3-8B** — This LoRA covers constitution classification and basic theory and requires Qwen3-8B. Check the source materials separately. [[Model](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora)]
 - **Dao1 (小道)** — Open Traditional Chinese Medicine large model Dao1-30b-a3b (Chinese name 小道, English name Tao) from the Institute of Medical Philosophy & Future AI (IMPF-AI). [[Model](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **Xinghe** — Xinghe Neijing reasoning model weights. [[Model](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **ZhongJing** — ZhongJing GPT weights. [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLL/ZhongJing-2-1_8b)]
@@ -346,23 +350,23 @@ TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system p
 
 ## Papers
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 605 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 612 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
-- **Agents** (24)
+- **Agents** (27)
 - **Multimodal** (58)
-- **RAG / knowledge graphs** (91)
-- **Prescription** (51)
+- **RAG / knowledge graphs** (93)
+- **Prescription** (52)
 - **Extraction / PLM** (11)
 - **Evaluation** (90)
 - **Platforms / tools** (11)
 - **Other methods** (102)
-- **Before LLMs** (167)
+- **Before LLMs** (168)
 
 ## Datasets
 
-Full list of 220 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 225 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (8) · Formula / extract databases (47) · Clinical structured / prescription sets (13) · General Chinese medical data (14) · East Asian traditional medicine (21) · Books / pretraining corpora (19) · Benchmarks (37) · Exam datasets (9) · Instruction / dialogue datasets (22) · Knowledge graphs (26) · Other (4)
+- **By category**: Curated lists (10) · Formula / extract databases (47) · Clinical structured / prescription sets (14) · General Chinese medical data (14) · East Asian traditional medicine (21) · Books / pretraining corpora (20) · Benchmarks (37) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (26) · Other (4)
 
 ## Learning Materials
 
