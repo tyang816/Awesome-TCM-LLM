@@ -4,7 +4,7 @@
 
 [中文](Datasets.md) · English
 
-Browse 469 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
+Browse 470 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
 
 File counts include documentation, code and archives. A public listing may have restricted files. Check the terms for each component at the source.
 
@@ -350,6 +350,7 @@ File counts include documentation, code and archives. A public listing may have 
 
 - **CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models** · `project catalogue` — The Chinese medical benchmark spans 15 task types and 19 subsets. Its repository lists code covering extraction, applied knowledge and medical ethics. [[Paper](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)] [[Code](https://github.com/zhaozhao436/CMed-Eval)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** · `annotations only` · `CC BY 4.0` · `1 file listed` — The deposit lists 26,432 training pairs and 4,978 development pairs for evidence selection. [[Zenodo](https://zenodo.org/records/24035358)] [[Concept DOI](https://doi.org/10.5281/zenodo.24035357)] [[Version DOI](https://doi.org/10.5281/zenodo.24035358)]
+- **SM-Tongue Original512 · Expert tongue masks** · `check consent and usage rights` — The publisher describes 2,155 tongue images at 512 × 512 with expert masks and overlays. The archive also lists 20 Memory-SAM retrieval examples and has a checksum file. [[Dataset](https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512)]
 - **SQRCD counterfactual benchmark for formula discrimination** · `check provider` — Version 4 links evaluation code, configurations, derived results and de-identified agreement statistics. Restricted third-party exports and raw reviewer workbooks are excluded. [[Dataset](https://zenodo.org/records/22103254)] [[DOI](https://doi.org/10.5281/zenodo.22103254)]
 - **English translation choices for 80 WHO TCM terms** · `public record` · `1 file listed` — Supplementary Table S1 lists 80 terms with candidate translations, the selection, its rationale and the stated response to a context shift. [[DOI](https://doi.org/10.5281/zenodo.21783713)] [[Paper](https://doi.org/10.1075/term.00097.yu)] [[Link](https://zenodo.org/records/21783713)] [[WHO 2007](https://iris.who.int/handle/10665/206952)] [[WHO 2022](https://www.who.int/publications/i/item/9789240042322)]
 - **TCM-RobustSDT** · `files listed` · `CC BY 4.0` · `137 files listed` — The benchmark evaluates TCM reasoning on single visits and longitudinal records with eight and six metrics respectively. The project links evaluation code and a reward model. [[Dataset](https://doi.org/10.6084/m9.figshare.33054974)] [[Project](https://github.com/DYJG-research/TCM-RobustSDT)] [[Scoring model](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)] [[Version DOI](https://doi.org/10.6084/m9.figshare.33054974.v2)]
@@ -505,8 +506,8 @@ File counts include documentation, code and archives. A public listing may have 
 ## Retrieval training corpora
 
 - **TCM-YIAN for structured extraction from TCM case histories** · `restricted` — Instruction data for extracting structured information from case histories. The October 2 record has restricted files and does not specify case counts, fields or splits. [[DOI](https://doi.org/10.5281/zenodo.23096666)] [[Link](https://zenodo.org/records/23096666)] [[Link](https://doi.org/10.5281/zenodo.23053182)]
-- **TCM-m3 retrieval data** · `public record` — The publisher lists retrieval_data.jsonl for this task. The dataset card does not establish the original sources or splits. [[Dataset](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[Related model](https://huggingface.co/cduoduo/TCM-m3)]
-- **TCM-Rerank-v2-m3 reranking data** · `public record` — The publisher lists reranker_data.jsonl for this task. The dataset card does not establish the original sources or splits. [[Dataset](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[Related model](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
+- **TCM-m3 retrieval data** · `files listed` — The publisher lists retrieval_data.jsonl for this task. The dataset card does not establish the original sources or splits. [[Dataset](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[Related model](https://huggingface.co/cduoduo/TCM-m3)]
+- **TCM-Rerank-v2-m3 reranking data** · `files listed` — The publisher lists reranker_data.jsonl for this task. The dataset card does not establish the original sources or splits. [[Dataset](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[Related model](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
 
 <a name="catalog-topic-13"></a>
 

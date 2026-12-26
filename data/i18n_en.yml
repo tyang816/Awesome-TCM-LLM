@@ -207,7 +207,7 @@ jingfang:
 chinese-llava-med:
   summary_en: Chinese medical multimodal LLM based on the LLaVA architecture, with the llava-med-zh-eval benchmark and open 7B weights.
 medchatzh:
-  summary_en: The team continued pretraining Baichuan-7B on Chinese medicine books, then fine-tuned it on medical instructions and evaluated it on real consultation dialogues.
+  summary_en: The team continued pretraining Baichuan-7B on Chinese medicine books and then fine-tuned it on medical instructions. The paper reports better results than several Chinese dialogue models on a real-world medical dialogue dataset.
   orgs_en:
   - East China University of Science and Technology
 lingdan:
@@ -652,7 +652,7 @@ hf-zhongjing:
   name_en: ZhongJingGPT 13B and ZhongJing 2 1.8B
 hf-medchatzh:
   title_en: medchatzh
-  summary_en: Baichuan-7B weights adapted for Chinese medicine consultations. The project notice limits use to non-commercial research.
+  summary_en: The authors list two weight shards based on Baichuan-7B. A third party lists 12 GGUF files. The paper does not establish how each quantization performs. Project terms restrict use to non-commercial research.
 hf-baize:
   title_en: Baize
   summary_en: The publisher provides 16-bit and 4-bit releases for each of V1, V2 and V3. Compare quantisation within a generation and check training data terms separately.
@@ -10227,3 +10227,6 @@ paper-pmid-43219639:
 paper-pmid-41053877:
   summary_en: The study combines network analysis and machine learning to explore associations in existing databases. Its supplements comprise two images, three documents and five spreadsheets. These are files from a single study.
   name_en: Network analysis and machine learning in acupuncture research on rheumatoid arthritis
+ds-sm-tongue-original512:
+  summary_en: The publisher describes 2,155 tongue images at 512 × 512 with expert masks and overlays. The archive also lists 20 Memory-SAM retrieval examples and has a checksum file. Verify participant permissions and split boundaries before reuse.
+  name_en: SM-Tongue Original512 · Expert tongue masks

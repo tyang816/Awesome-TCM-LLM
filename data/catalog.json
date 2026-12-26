@@ -2633,7 +2633,7 @@
       "name": "MedChatZH",
       "year": 2024,
       "venue": "Computers in Biology and Medicine",
-      "summary_zh": "以 Baichuan-7B 为基础，先用中医书籍继续预训练，再用医疗对话指令微调，最后用真实问诊对话评估回答。",
+      "summary_zh": "团队先用中医书籍继续训练 Baichuan-7B，再用医疗对话指令微调。在真实医疗对话数据集上，论文报告 MedChatZH 的表现优于多款中文对话模型。",
       "orgs": [
         "华东理工大学"
       ],
@@ -6469,12 +6469,12 @@
       "type": "dataset",
       "year": 2023,
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "tyang816/MedChatZH",
           "revision": "c3ec8b78a39f103e8b608a44d092baea00485769",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "data-files"
@@ -6486,7 +6486,8 @@
       "related_ids": [
         "medchatzh",
         "hf-medchatzh"
-      ]
+      ],
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-shennong",
@@ -6578,7 +6579,8 @@
       "related_ids": [
         "hf-shennong",
         "ds-chatmed-kg",
-        "shennong-tcm-llm"
+        "shennong-tcm-llm",
+        "hf-deepseek-r1-qwen-tcm-jasonxt"
       ]
     },
     {
@@ -6907,7 +6909,9 @@
       "related_ids": [
         "tool-tcm-sd-group-eval",
         "leaf-tcm",
-        "ds-leaf-tcm-features"
+        "ds-leaf-tcm-features",
+        "hf-nycu-tcm-sd-embedding",
+        "hf-nycu-tcm-sd-reranker"
       ]
     },
     {
@@ -7032,12 +7036,12 @@
         "GGUF": "https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "zsyjsld/Xinghe1.2-9B",
           "revision": "e2efac2f264a344c4f57d45853d478f958ef702f",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7046,7 +7050,7 @@
         {
           "repo": "zsyjsld/Xinghe1.2-9B-GGUF",
           "revision": "83ebe44589a4a849a039e57b453b87d02d379ffa",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7054,7 +7058,9 @@
         }
       ],
       "source_revision": "e2efac2f264a344c4f57d45853d478f958ef702f",
-      "license_note": "HF metadata for zsyjsld/Xinghe1.2-9B lists apache-2.0. Check upstream terms separately."
+      "license_note": "HF metadata for zsyjsld/Xinghe1.2-9B lists apache-2.0. Check upstream terms separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-biancang",
@@ -7076,12 +7082,12 @@
         "model"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "QLU-NLP/BianCang-Qwen2.5-7B-Instruct",
           "revision": "cd3e86142ed04a6d2d40b262e8bf36c3c3b267bc",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4
@@ -7089,7 +7095,7 @@
         {
           "repo": "QLU-NLP/BianCang-Qwen2.5-14B-Instruct",
           "revision": "78359910883acb5e87779cccf5c31bb9c63625f7",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 6
@@ -7097,7 +7103,7 @@
         {
           "repo": "QLU-NLP/BianCang-Qwen2-7B",
           "revision": "abf08a86ac938bc6936e86568dbff6dc66868bd3",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -7106,7 +7112,7 @@
         {
           "repo": "QLU-NLP/BianCang-Qwen2-7B-Instruct",
           "revision": "8dac58922a449ce100c8a40d907f5fc8f73836b4",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -7115,7 +7121,7 @@
         {
           "repo": "QLU-NLP/BianCang-Qwen2.5-7B",
           "revision": "48819bd7671b6733cb6d3c44a141057cf96ed194",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -7124,7 +7130,7 @@
         {
           "repo": "QLU-NLP/BianCang-Qwen2.5-14B",
           "revision": "2a815e1b15d6dc6b3030e56750d75c632786541a",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 6,
@@ -7133,7 +7139,9 @@
       ],
       "source_revision": "cd3e86142ed04a6d2d40b262e8bf36c3c3b267bc",
       "license_note": "No specific licence confirmed for the four additional releases. Verify upstream rights.",
-      "summary_zh": "按底座整理 Qwen2 的 7B 与 Qwen2.5 的 7B、14B 三组模型。每组都列出基础版和指令版。训练日志与优化器状态未计作权重。"
+      "summary_zh": "按底座整理 Qwen2 的 7B 与 Qwen2.5 的 7B、14B 三组模型。每组都列出基础版和指令版。训练日志与优化器状态未计作权重。",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-chattcm",
@@ -7150,12 +7158,12 @@
         "model"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "SylvanL/ChatTCM-7B-Pretrain",
           "revision": "a3257079370fea7ac3c7743a1490b457411d6d71",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7163,7 +7171,9 @@
         }
       ],
       "source_revision": "a3257079370fea7ac3c7743a1490b457411d6d71",
-      "license_note": "HF metadata for SylvanL/ChatTCM-7B-Pretrain lists apache-2.0. Check upstream terms separately."
+      "license_note": "HF metadata for SylvanL/ChatTCM-7B-Pretrain lists apache-2.0. Check upstream terms separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-chattcm-sft",
@@ -7181,12 +7191,12 @@
         "模型": "https://huggingface.co/SylvanL/ChatTCM-7B-SFT"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "SylvanL/ChatTCM-7B-SFT",
           "revision": "af1efcad5902405f98a062734ee9f1cf5b4ebebe",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7194,7 +7204,9 @@
         }
       ],
       "source_revision": "af1efcad5902405f98a062734ee9f1cf5b4ebebe",
-      "license_note": "HF metadata for SylvanL/ChatTCM-7B-SFT lists apache-2.0. Check upstream terms separately."
+      "license_note": "HF metadata for SylvanL/ChatTCM-7B-SFT lists apache-2.0. Check upstream terms separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-lingdan",
@@ -7213,12 +7225,12 @@
         "model"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "TCMLLM/Lingdan-13B-Base",
           "revision": "eba505414b932dcac1c4060c4dd08fe14b7ca759",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7227,7 +7239,7 @@
         {
           "repo": "TCMLLM/Lingdan-13B-PR",
           "revision": "cc7e1c0fd159b5e143cd9f46c3b9fa34f12662fd",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7263,7 +7275,9 @@
           "declared_license": "apache-2.0",
           "evidence": "model-card-and-file-list"
         }
-      ]
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-shennong",
@@ -7322,12 +7336,12 @@
         "model"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "FreedomIntelligence/ShizhenGPT-7B-LLM",
           "revision": "e6b41ad7a2badb3754ca1f86d6941de77c367847",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7336,7 +7350,7 @@
         {
           "repo": "FreedomIntelligence/ShizhenGPT-7B-VL",
           "revision": "f3a2f0985690c69f2cf60aca49f180c1da783541",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7345,7 +7359,7 @@
         {
           "repo": "FreedomIntelligence/ShizhenGPT-7B-Omni",
           "revision": "eba6bb64df2712c856a4b905e4fa4835eb558e4d",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7354,7 +7368,7 @@
         {
           "repo": "FreedomIntelligence/ShizhenGPT-32B-LLM",
           "revision": "770d87629a28661e9416de28e94d6ff96479f954",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7363,7 +7377,7 @@
         {
           "repo": "FreedomIntelligence/ShizhenGPT-32B-VL",
           "revision": "c31c8dc075f0dd8c6eaa53f51406a6b42357595c",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7471,7 +7485,9 @@
           "declared_license": "apache-2.0",
           "evidence": "model-card-and-file-list"
         }
-      ]
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-tcmchat",
@@ -7488,12 +7504,12 @@
         "model"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "ZJUFanLab/TCMChat-600k",
           "revision": "fe48b0658edca575ffac004d7de18b9883a8d59d",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7501,7 +7517,9 @@
         }
       ],
       "source_revision": "fe48b0658edca575ffac004d7de18b9883a8d59d",
-      "license_note": "HF metadata for ZJUFanLab/TCMChat-600k lists apache-2.0. Check upstream terms separately."
+      "license_note": "HF metadata for ZJUFanLab/TCMChat-600k lists apache-2.0. Check upstream terms separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-zhongjing",
@@ -7583,7 +7601,8 @@
       "links": {
         "medchatzh": "https://huggingface.co/tyang816/MedChatZH",
         "代码": "https://github.com/tyang816/MedChatZH",
-        "配套论文": "https://pubmed.ncbi.nlm.nih.gov/38503097/"
+        "配套论文": "https://pubmed.ncbi.nlm.nih.gov/38503097/",
+        "第三方 GGUF": "https://huggingface.co/mradermacher/MedChatZH-GGUF"
       },
       "type": "model_hf",
       "section": "Hugging Face 开源模型（精选）",
@@ -7593,12 +7612,12 @@
         "model"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "tyang816/MedChatZH",
           "revision": "7f285beb0fdceb2c7358e1a27d43b1277c35d2ab",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7611,12 +7630,12 @@
         "medchatzh",
         "ds-medchatzh"
       ],
-      "summary_zh": "中医问诊模型权重，基于 Baichuan-7B。项目声明限非商业研究使用。",
+      "summary_zh": "作者发布的 Baichuan-7B 微调权重分为两片。另有第三方提供 12 个 GGUF 文件。论文评测不能直接代表各量化版的表现。项目限定非商业研究用途。",
       "gguf_conversions": [
         {
           "repo": "mradermacher/MedChatZH-GGUF",
           "revision": "bb7b87081c935615cdae5dc896058bfa5f818c96",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "variant": "GGUF",
           "base_repo": "tyang816/MedChatZH",
           "gguf_files": 12,
@@ -7624,7 +7643,9 @@
           "declared_license": "apache-2.0",
           "evidence": "model-card-and-file-list"
         }
-      ]
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-baize",
@@ -7647,12 +7668,12 @@
         "V1 · 4bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model",
           "revision": "7520dc083543cc1eab851cfed61e70d0a89df03e",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -7661,7 +7682,7 @@
         {
           "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit",
           "revision": "37b71b7aa8ff309b148fccd8803028b7b3a435f8",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -7671,7 +7692,7 @@
         {
           "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit",
           "revision": "7b15a2683f7a0eb2ae99b09c48c7db4e2d33a3db",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 2,
@@ -7681,7 +7702,7 @@
         {
           "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit",
           "revision": "38e38f6b4fd9e38e09bffbc91b4129713d7b2532",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -7691,7 +7712,7 @@
         {
           "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit",
           "revision": "f37afea3e4961a286d706c1b77cab33da1b1c937",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 2,
@@ -7701,7 +7722,7 @@
         {
           "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit",
           "revision": "7ea983ed794dcdd9d1af4f1a73b3043d166fd14c",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -7711,7 +7732,7 @@
         {
           "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit",
           "revision": "40ac0af787b47b1b626167632cc20e01e21f4bd4",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 2,
@@ -7721,7 +7742,9 @@
       ],
       "source_revision": "7520dc083543cc1eab851cfed61e70d0a89df03e",
       "license_note": "The six versioned repositories list Apache-2.0. Check the corpus separately.",
-      "summary_zh": "同一发布方提供 V1、V2、V3 各自的 16 位与 4 位版本。可先固定代际再比较模型大小和量化差异，训练语料与权重分开核对。"
+      "summary_zh": "同一发布方提供 V1、V2、V3 各自的 16 位与 4 位版本。可先固定代际再比较模型大小和量化差异，训练语料与权重分开核对。",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "pcdh-tcm",
@@ -7837,7 +7860,7 @@
       },
       "type": "dataset",
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.",
       "source_revision": "10.6084/m9.figshare.33054974.v2",
       "access": "public-files",
@@ -7846,7 +7869,10 @@
         "cc-by-4.0"
       ],
       "version": "v2",
-      "listed_files": 137
+      "listed_files": 137,
+      "related_ids": [
+        "hf-tcm-rm-qwen3-8b"
+      ]
     },
     {
       "id": "tcm-prescription-hybrid-retrieval",
@@ -15486,7 +15512,7 @@
         "数据集": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "venue": "Hugging Face",
       "orgs": [
         "cduoduo"
@@ -15495,7 +15521,7 @@
         {
           "repo": "cduoduo/TCM_19W_DataSet-SFT",
           "revision": "ce24eb8819aa86316ae70e398864fd16d7c8a817",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "data-files"
@@ -15503,7 +15529,13 @@
       ],
       "source_revision": "ce24eb8819aa86316ae70e398864fd16d7c8a817",
       "license_note": "HF metadata for cduoduo/TCM_19W_DataSet-SFT lists apache-2.0. Check upstream terms separately.",
-      "access": "sample"
+      "access": "sample",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-tcmconverse-4b-sft",
+        "hf-tcmconverse-7b-sft",
+        "hf-tcmconverse-14b-sft"
+      ]
     },
     {
       "id": "ds-tw-tcm-cot",
@@ -39195,12 +39227,12 @@
         "Thinking": "https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "PneumaAI/DeepPulse-80B-Instruct-V0.1",
           "revision": "d042a278557ea3d84512cf39043c4defe4a42e39",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -39209,7 +39241,7 @@
         {
           "repo": "PneumaAI/DeepPulse-80B-Thinking-V0.1",
           "revision": "af26eafbce9fbfd9ff0e6c10f2cf61a1ebb586ce",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "weights",
@@ -39217,7 +39249,9 @@
         }
       ],
       "source_revision": "d042a278557ea3d84512cf39043c4defe4a42e39",
-      "license_note": "HF metadata for PneumaAI/DeepPulse-80B-Instruct-V0.1 lists apache-2.0. Check upstream terms separately."
+      "license_note": "HF metadata for PneumaAI/DeepPulse-80B-Instruct-V0.1 lists apache-2.0. Check upstream terms separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "news-202602-shaanxi-qinyao-mingfang",
@@ -40381,19 +40415,21 @@
         "DOI": "https://doi.org/10.57967/hf/7969"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "CMLM/Dao1-30b-a3b",
           "revision": "931d85072cd42c9e002ff69eb5dc1a2adbe3dca3",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 13
         }
       ],
       "source_revision": "931d85072cd42c9e002ff69eb5dc1a2adbe3dca3",
-      "license_note": "HF metadata for CMLM/Dao1-30b-a3b has no specific licence tag. Check upstream terms separately."
+      "license_note": "HF metadata for CMLM/Dao1-30b-a3b has no specific licence tag. Check upstream terms separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-tcm-evibase",
@@ -48518,7 +48554,7 @@
         "模型": "https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "date": "2025.09.07",
       "orgs": [
         "Releer"
@@ -48529,14 +48565,16 @@
         {
           "repo": "Releer/Traditional_Chinese_Medicine_Agent",
           "revision": "d7c8d36c0ee776baae9670aab94e4639b6b7d056",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "project"
         }
       ],
       "source_revision": "d7c8d36c0ee776baae9670aab94e4639b6b7d056",
-      "license_note": "HF metadata for Releer/Traditional_Chinese_Medicine_Agent lists apache-2.0. Check upstream terms separately."
+      "license_note": "HF metadata for Releer/Traditional_Chinese_Medicine_Agent lists apache-2.0. Check upstream terms separately.",
+      "access": "public-source-downloads",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b",
@@ -48763,7 +48801,7 @@
         "模型": "https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "date": "2026.11.17",
       "orgs": [
         "Xxiao2023"
@@ -48774,14 +48812,16 @@
         {
           "repo": "Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029",
           "revision": "7c660c1793e1811a68bb2af4b121c442476af171",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4
         }
       ],
       "source_revision": "7c660c1793e1811a68bb2af4b121c442476af171",
-      "license_note": "HF metadata for Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029 has no specific licence tag. Check upstream terms separately."
+      "license_note": "HF metadata for Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029 has no specific licence tag. Check upstream terms separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "repo-kiang-tcml-2020-cdb6ca77",
@@ -51130,7 +51170,23 @@
         "模型": "https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "JayShen0507/ZhiWei-TCM-0.8B",
+          "revision": "fd4f2c5d0ceacfc52c2419b423c03bd44a3ff007",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 3,
+          "declared_license": "cc-by-nc-sa-4.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-zhiwei-tcm-27b"
+      ]
     },
     {
       "id": "hf-zhiwei-tcm-27b",
@@ -51156,7 +51212,44 @@
         "LoRA": "https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "JayShen0507/ZhiWei-TCM-27B",
+          "revision": "a67392af9d0116c945057879ebc476069993a06c",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "cc-by-nc-sa-4.0",
+          "short_label": "27B"
+        },
+        {
+          "repo": "JayShen0507/ZhiWei-TCM-27B-GGUF",
+          "revision": "23b72369a8cfdfb8fae93db20e1b31ae37941fb2",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 5,
+          "short_label": "GGUF",
+          "declared_license": "cc-by-nc-sa-4.0"
+        },
+        {
+          "repo": "JayShen0507/ZhiWei-TCM-27B-LoRA",
+          "revision": "67334c97d2d8bb771c5f036b92723a0ff87e7dfe",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "adapter",
+          "weight_files": 2,
+          "short_label": "LoRA",
+          "declared_license": "cc-by-nc-sa-4.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-zhiwei-tcm-08b"
+      ]
     },
     {
       "id": "hf-chenhaodev-tcm-qwen3-8b-lora",
@@ -51182,12 +51275,12 @@
         "GGUF": "https://huggingface.co/chenhaodev/tcm-qwen3-8b-gguf"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "chenhaodev/tcm-qwen3-8b-lora",
           "revision": "b097e797705988e444bfc87fc3427f69771f4c86",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "adapter",
           "weight_files": 1,
@@ -51197,13 +51290,18 @@
         {
           "repo": "chenhaodev/tcm-qwen3-8b-gguf",
           "revision": "9adbdffcd0dcdd08c472ec48e7e2c53e5ce306c4",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 3,
           "declared_license": "apache-2.0",
           "short_label": "GGUF"
         }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-chenhaodev-tcm-constitution-8b"
       ]
     },
     {
@@ -51228,7 +51326,23 @@
         "模型": "https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "chenhaodev/tcm-constitution-qwen3-8b-lora",
+          "revision": "fa4c5f11d5323bb9539db4457c924f31f2db9638",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "adapter",
+          "weight_files": 1,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access": "public-adapter",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-chenhaodev-tcm-qwen3-8b-lora"
+      ]
     },
     {
       "id": "ds-mlec-qa-tcm-answer-audit",
@@ -56569,7 +56683,23 @@
         "评测数据": "https://doi.org/10.6084/m9.figshare.33054974"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "DYJG-research/TCM-RM-Qwen3-8B",
+          "revision": "a465f7ff7f6e9edd8e61e9577022f81d6a639f1e",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm-robustsdt"
+      ]
     },
     {
       "id": "hf-deepseek-r1-qwen-tcm-jasonxt",
@@ -56597,12 +56727,12 @@
         "GGUF": "https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "jasonXT/DeepSeek-R1-Qwen-7B-TCM",
           "revision": "46c81e80481ed4455ebdc7e1d7d01308d49fdebc",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "7B main",
@@ -56613,7 +56743,7 @@
         {
           "repo": "jasonXT/DeepSeek-R1-Qwen-7B-TCM-50",
           "revision": "e9cf928cbe4a0a745bfedc1c8f2d22a8624b11d0",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "7B -50",
@@ -56624,13 +56754,18 @@
         {
           "repo": "mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF",
           "revision": "8687ae422d6d394ff9c2a494855e6f9bec1bd415",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "GGUF",
           "weight_files": 12,
           "declared_license": "apache-2.0"
         }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-shennong"
       ]
     },
     {
@@ -56659,12 +56794,12 @@
         "PPO 说明": "https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_hf_notes": [
         {
           "repo": "cduoduo/TCMConverse-4B-SFT-DPO-Alignment",
           "revision": "edc7773a673779faccc7f449f7ee97f39c0f29c0",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "metadata-only",
           "weight_files": 0,
@@ -56674,13 +56809,29 @@
         {
           "repo": "cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment",
           "revision": "ee420b24921bc64d2029d88d742a28f6513349a2",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "metadata-only",
           "weight_files": 0,
           "short_label": "PPO",
           "declared_license": "apache-2.0"
         }
+      ],
+      "hf_releases": [
+        {
+          "repo": "cduoduo/TCMConverse-4B-SFT",
+          "revision": "5797aa82c8e0a6f83d1d36cef754fa8cfbcce761",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm19w-sft-part"
       ]
     },
     {
@@ -56707,7 +56858,23 @@
         "部分训练数据": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "cduoduo/TCMConverse-7B-SFT",
+          "revision": "eebb5bd7647dd314e1f6d7e41730bfa3e30f7a57",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm19w-sft-part"
+      ]
     },
     {
       "id": "hf-tcmconverse-14b-sft",
@@ -56733,7 +56900,23 @@
         "部分训练数据": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "cduoduo/TCMConverse-14B-SFT",
+          "revision": "442780948f0443195693661ad77431880020654b",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 8,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm19w-sft-part"
+      ]
     },
     {
       "id": "hf-tcm-m3",
@@ -56761,7 +56944,24 @@
         "排序模型": "https://huggingface.co/cduoduo/TCM-Rerank-v2-m3"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "cduoduo/TCM-m3",
+          "revision": "09aba1cbd3adaa108004e2b86ec30a7cbe1de6ff",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm-m3-retrieval",
+        "hf-tcm-rerank-v2-m3"
+      ]
     },
     {
       "id": "hf-tcm-rerank-v2-m3",
@@ -56789,7 +56989,24 @@
         "向量模型": "https://huggingface.co/cduoduo/TCM-m3"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "cduoduo/TCM-Rerank-v2-m3",
+          "revision": "9f71792ed48bc43441ab7dcd3486c072e18cad4a",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm-m3-reranker",
+        "hf-tcm-m3"
+      ]
     },
     {
       "id": "ds-openmodels-herbal-sentiment",
@@ -56906,8 +57123,22 @@
         "相关模型": "https://huggingface.co/cduoduo/TCM-m3"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "access": "open"
+      "verified_at": "2026-12-27",
+      "access": "public-files",
+      "hf_releases": [
+        {
+          "repo": "cduoduo/TCM-m3-SFT-dataset",
+          "revision": "9df87f1b4320fc75e2eac9dcb50a65c2653c817d",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "data-files",
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-tcm-m3"
+      ]
     },
     {
       "id": "ds-tcm-m3-reranker",
@@ -56933,8 +57164,22 @@
         "相关模型": "https://huggingface.co/cduoduo/TCM-Rerank-v2-m3"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "access": "open"
+      "verified_at": "2026-12-27",
+      "access": "public-files",
+      "hf_releases": [
+        {
+          "repo": "cduoduo/TCM-Rerank-v2-m3-SFT-dataset",
+          "revision": "54a637ec64e1a0874fea4e616defab2d8e367258",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "data-files",
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "hf-tcm-rerank-v2-m3"
+      ]
     },
     {
       "id": "ds-tongueimage-complex",
@@ -58910,7 +59155,7 @@
         {
           "repo": "XenonAesir/BianCang-Reasoner-7B-Instruct",
           "revision": "a4283ce4ff7d1034ef22c44e195c776bd2816f64",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -58929,7 +59174,8 @@
         "模型": "https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-wwabc-tongue-vision",
@@ -58948,7 +59194,7 @@
         {
           "repo": "wwabc/tongue-diagnosis-lora",
           "revision": "056c26e52d3d3156dedf705d1ab74d7b0fdedbd3",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "adapter",
           "weight_files": 1
@@ -58967,7 +59213,8 @@
         "模型": "https://huggingface.co/wwabc/tongue-diagnosis-lora"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-somtamrich-tongue-classification",
@@ -58986,7 +59233,7 @@
         {
           "repo": "somtamrich/tcm-tongue-classification-model",
           "revision": "f0432348728c8197df8100cccee4ce85654e2216",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -59006,7 +59253,8 @@
         "模型": "https://huggingface.co/somtamrich/tcm-tongue-classification-model"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-38051474",
@@ -61886,7 +62134,7 @@
         {
           "repo": "NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD",
           "revision": "4ed7b94b7fd008138022f665e36cf5aa43761582",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -61895,7 +62143,7 @@
         {
           "repo": "NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD",
           "revision": "58ac8e56d9f2e47dd203286eb0fdc1d139b46c4d",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 2,
@@ -61917,7 +62165,12 @@
         "TCM-SD": "https://github.com/Borororo/ZY-BERT"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm-sd",
+        "hf-nycu-tcm-sd-reranker"
+      ]
     },
     {
       "id": "hf-nycu-tcm-sd-reranker",
@@ -61936,7 +62189,7 @@
         {
           "repo": "NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD",
           "revision": "3764c4b22f5b36316df7fa98701904de54e8c3af",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -61957,7 +62210,12 @@
         "TCM-SD": "https://github.com/Borororo/ZY-BERT"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-tcm-sd",
+        "hf-nycu-tcm-sd-embedding"
+      ]
     },
     {
       "id": "hf-cmll-zhongjing-3-v2",
@@ -61976,7 +62234,7 @@
         {
           "repo": "CMLL/ZhongJing-3-1_5b_V2",
           "revision": "fc631fd976b195099905d86ff5707002bf4c1d9c",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 2,
@@ -61985,7 +62243,7 @@
         {
           "repo": "CMLL/ZhongJing-3-1_5b",
           "revision": "5e6322c72fb85444f889d284631a2e30e114b512",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": "auto",
           "listing": "weights",
           "short_label": "1.5B original",
@@ -62019,7 +62277,8 @@
           "auxiliary_files": 0,
           "evidence": "model-card-and-file-list"
         }
-      ]
+      ],
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-cmll-zhongjing-2",
@@ -62038,7 +62297,7 @@
         {
           "repo": "CMLL/ZhongJing-2-1_8b-merge",
           "revision": "e04f3c823353953f7cd3225624dc8d4dba016fd5",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 2,
@@ -62048,7 +62307,7 @@
         {
           "repo": "CMLL/ZhongJing-2-1_8b-4bit",
           "revision": "bd470f933958954fcfb8fcc631fd6285171da8ec",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 2,
@@ -62058,7 +62317,7 @@
         {
           "repo": "CMLL/ZhongJing-2-0_5b1",
           "revision": "30c199d4897681c310ae85f94a25567e1a4e6dde",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "adapter",
           "weight_files": 1,
@@ -62068,7 +62327,7 @@
         {
           "repo": "CMLL/ZhongJing-2-1_8b-GGUF",
           "revision": "dd034b056cdf8b146d09ee290677ef6679218bee",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "1.8B GGUF",
@@ -62078,7 +62337,7 @@
         {
           "repo": "CMLL/ZhongJing-2-0_5b2",
           "revision": "5561d3aba3e0acbbd829710c06a5f8b9f759b1dd",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "adapter",
           "short_label": "0.5B LoRA 2",
@@ -62101,7 +62360,8 @@
         "0.5B LoRA 2": "https://huggingface.co/CMLL/ZhongJing-2-0_5b2"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-vit-384-tongue-features",
@@ -62120,7 +62380,7 @@
         {
           "repo": "e1010101/vit-384-tongue-image",
           "revision": "ec543434385f545b1a22fc89fbad8d4abbd1105a",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -62129,7 +62389,7 @@
         {
           "repo": "e1010101/vit-384-tongue-image-segmented-augmented",
           "revision": "ce2bc43cd31e6c7bbe614ae730517ba655109d55",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "ViT Base 16 · augmented",
@@ -62139,7 +62399,7 @@
         {
           "repo": "e1010101/vit-384-large-patch-tongue-image-segmented",
           "revision": "3203aca91c6bc4ec3e43d1805896764868de3f94",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "ViT Large 32",
@@ -62162,10 +62422,11 @@
         "相关图像": "https://huggingface.co/datasets/e1010101/tongue-images-384"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "ds-e1010101-tongue-images"
-      ]
+      ],
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-attenunet-tongue",
@@ -62184,7 +62445,7 @@
         {
           "repo": "Jiahao123/tongue_segmentation_attenunet",
           "revision": "c661223d740e702d4d8a7e749e58a48ec2e19a83",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -62194,7 +62455,7 @@
         {
           "repo": "Jiahao123/tongue_segmentation_attenunet_YC_split",
           "revision": "768482cc868c04a9b9acbeed24768835a4294d00",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -62215,7 +62476,8 @@
         "YC split": "https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-cptlight-shennong",
@@ -62234,7 +62496,7 @@
         {
           "repo": "cptlight/shennong-1.5b-sft",
           "revision": "6ace62d7ce633598dbdd49110a9f02daf290cd4e",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 4,
@@ -62244,7 +62506,7 @@
         {
           "repo": "cptlight/shennong-0.5b-sft",
           "revision": "ad18af24b54d314141cd65d0da64a3b486a42074",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -62280,7 +62542,8 @@
           "evidence": "model-card-and-file-list",
           "declared_license": "apache-2.0"
         }
-      ]
+      ],
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-bazaar-medicinal-plant",
@@ -62299,7 +62562,7 @@
         {
           "repo": "Bazaar/cv_chinese_medicine_classification",
           "revision": "435fc3bcef355f141e25d6ee00ef847be8d888b8",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -62318,7 +62581,8 @@
         "模型": "https://huggingface.co/Bazaar/cv_chinese_medicine_classification"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "hf-qihuang-lsan",
@@ -62337,7 +62601,7 @@
         {
           "repo": "zw1223/qihuang-ai-model",
           "revision": "0d5c31d17e80324dda58ba83e9d4aa6b6fb5e9a5",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "weight_files": 1,
@@ -62356,7 +62620,8 @@
         "LSAN": "https://huggingface.co/zw1223/qihuang-ai-model"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-tcm-yian-structured",
@@ -64990,7 +65255,7 @@
         {
           "repo": "winycg/TCMP_CLS_MODEL",
           "revision": "645540e930b37a6babd725a60d01d49a5c110a7d",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "TCMP CLS",
@@ -65000,7 +65265,7 @@
         {
           "repo": "winycg/TCM-resnet50d",
           "revision": "9b2ff5bc6f86fa625557bf6890e9cc8749e76948",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "TCM ResNet50d",
@@ -65009,7 +65274,7 @@
       ],
       "license_note": "TCMP_CLS_MODEL lists Apache-2.0. The other repository does not specify a licence in its metadata. Verify terms separately for the data, code and weights.",
       "access": "public-weights",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "两个仓库列出的模型文件标识相同。在线演示加载另一份检查点，先把短边缩放到 256 像素，再从中心裁出 224 像素的正方形，最后用 ResNet-50 区分 300 类植物。尚未比对加载后的参数。",
       "tags": [
         "model",
@@ -65100,7 +65365,7 @@
         {
           "repo": "e1010101/tongue-images-384",
           "revision": "5fdf03fe4958f3027cc87abce34f0712ecdafc99",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "384",
@@ -65114,7 +65379,7 @@
         {
           "repo": "e1010101/tongue-images-384-segmented",
           "revision": "a2775d05c03ef313d1376c8085f1fb609ee9da4f",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "分割",
@@ -65128,7 +65393,7 @@
         {
           "repo": "e1010101/tongue-images-384-segmented-augmented",
           "revision": "d57eef9beb140be84b91b20704d9c2f5bf6b1c54",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "分割与增强",
@@ -65142,7 +65407,7 @@
         {
           "repo": "e1010101/tongue-images-384-augmented",
           "revision": "ba44fdcf3bb334a1e33d0ea247d334587e88988f",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "增强",
@@ -65156,7 +65421,7 @@
         {
           "repo": "e1010101/tongue-images-nosplit",
           "revision": "8e5d8d488b36fd5d82107b82ebdc2cf2f25f6b06",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "未划分",
@@ -65168,7 +65433,7 @@
         {
           "repo": "e1010101/tongue-images-nosplit-segmented",
           "revision": "abb68841c2175574d276f665fe328444bc3f3e2d",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "未划分与分割",
@@ -65180,7 +65445,7 @@
         {
           "repo": "e1010101/tongue-images-nosplit-cropped",
           "revision": "2a8dc7121e77fda4cbd21cda46f7dab7a56e3db5",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "未划分与裁剪",
@@ -65192,7 +65457,7 @@
       ],
       "license_note": "No licence, consent or redistribution terms were verified for these images. Metadata reference only. Do not assume the related model licences extend to images.",
       "access": "public-files-with-documented-ethics-gaps",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "基础版分为 746 条训练、214 条验证、106 条测试。分割版为 619、181、94 条。另有增强、裁剪和未划分版本。标签向量长度为 3，未证实标签顺序、患者去重或授权范围。",
       "tags": [
         "tongue",
@@ -65208,7 +65473,7 @@
         "未划分与裁剪": "https://huggingface.co/datasets/e1010101/tongue-images-nosplit-cropped"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "hf-vit-384-tongue-features"
       ]
@@ -65743,7 +66008,7 @@
         {
           "repo": "Jingfenglin/TCMquestion",
           "revision": "c6788cc26dbb372855a2ee0d91387944d2225e10",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "weights",
           "short_label": "GGUF",
@@ -65752,7 +66017,7 @@
       ],
       "license_note": "No licence confirmed. The dataset name alone cannot establish provenance or reuse rights.",
       "access": "public-weights",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "发布者称使用 DeepSeek 8B 和中医指令数据微调。目录列出一个 Q8_0 文件。未指明底座的精确版本、数据发布者或独立评测结果。",
       "tags": [
         "model",
@@ -65762,7 +66027,7 @@
         "GGUF": "https://huggingface.co/Jingfenglin/TCMquestion"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27"
     },
     {
       "id": "ds-kyoto-iji-waku-montowa",
@@ -67944,14 +68209,16 @@
         {
           "repo": "henry1211/ABL-TCM",
           "revision": "dbc371f1c834d6381716b88c6c7d1fa33b97c57d",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "cc-by-nc-4.0",
           "listing": "weights",
           "weight_files": 24
         }
       ],
-      "status": "published"
+      "status": "published",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-tm-mc-2015",
@@ -68810,7 +69077,8 @@
         "LoRA": "https://huggingface.co/yyxa9/zhongyi315/blob/6a2fa3df4c286fb4ac1936bb2d3af826b6d428ce/adapter_config.json"
       },
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-avdd-tcmi-2026",
@@ -84959,6 +85227,44 @@
         }
       ],
       "collection_doi": "10.6084/m9.figshare.c.8074113.v1"
+    },
+    {
+      "id": "ds-sm-tongue-original512",
+      "status": "published",
+      "summary_zh": "发布者称收录 2,155 张 512 × 512 舌照，配专家勾画的舌体边界和叠加图。另附 20 个 Memory-SAM 检索示例及压缩包校验文件。复用前需核对受试者授权与数据划分。",
+      "verified_at": "2026-12-27",
+      "name": "SM-Tongue Original512 舌体分割标注",
+      "type": "dataset",
+      "section": "评测基准",
+      "orgs": [
+        "chunmao1127"
+      ],
+      "venue": "Hugging Face",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512"
+      },
+      "license_note": "The data card lists CC BY-NC 4.0 and describes anonymized filenames. Confirm permitted uses, consent and participant separation before reuse.",
+      "year": 2026,
+      "date": "2026.09.15",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "10579261b9774c56ae43778195d3da368b694dc2",
+      "access": "public-files-with-documented-ethics-gaps",
+      "access_checked_at": "2026-12-27",
+      "hf_releases": [
+        {
+          "repo": "chunmao1127/SM-Tongue-Public-Original512",
+          "revision": "10579261b9774c56ae43778195d3da368b694dc2",
+          "checked_at": "2026-12-27",
+          "gated": false,
+          "listing": "data-files",
+          "declared_license": "cc-by-nc-4.0"
+        }
+      ]
     }
   ]
 }

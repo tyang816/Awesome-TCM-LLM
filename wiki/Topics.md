@@ -62,13 +62,14 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（107）
+## 舌像 · Tongue imaging（108）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
 | 2026 | 数据 | FreqYOLO 舌苔目标检测代码与图像资料 | [DOI](<https://doi.org/10.6084/m9.figshare.35236300>) |
 | 2026 | 数据 | FTongue-4 巴基斯坦手机舌照 | [DOI](<https://doi.org/10.5281/zenodo.25425230>) |
 | 2026 | 数据 | 三位医师标注的 1,194 张多标签舌像 | [DOI](<https://doi.org/10.57760/sciencedb.11000>) · [原站](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) |
+| 2026 | 数据 | SM-Tongue Original512 舌体分割标注 | [数据](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512>) |
 | 2026 | 数据 | TCM-YOLO 舌诊研究的临床资料目录 | [DOI](<https://doi.org/10.5281/zenodo.19480854>) |
 | 2026 | 数据 | Tongue-FLD 舌照与超声分组研究资料 | [来源](<https://github.com/MLDMXM2017/HSM-TDF>) |
 | 2026 | 模型 | 舌照分类模型文件（somtamrich 发布） | [模型](<https://huggingface.co/somtamrich/tcm-tongue-classification-model>) |
