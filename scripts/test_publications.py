@@ -3,7 +3,43 @@
 import unittest
 
 import build_readme
-from validate_catalog import validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
+from validate_catalog import validate_kyoto_records, validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
+
+
+class KyotoHoldingTests(unittest.TestCase):
+    def setUp(self):
+        base = "https://rmda.kulib.kyoto-u.ac.jp/"
+        self.item = dict(id="ds-kyoto-example", status="published", library_record_id="RB00012345",
+                         shelfmark="A/1", source_canvases=4, source_doi="10.82748/rb00012345",
+                         doi="10.5281/zenodo.102", concept_doi="10.5281/zenodo.101", version="1.0",
+                         links={"book": base + "item/rb00012345",
+                                "iiif": base + "iiif/metadata_manifest/RB00012345/manifest.json",
+                                "doi": "https://doi.org/10.5281/zenodo.102"})
+
+    def check(self, *items):
+        errors = []
+        validate_kyoto_records(list(items), errors)
+        return errors
+
+    def test_three_distinct_identifiers(self):
+        self.assertEqual(self.check(self.item), [])
+        self.assertTrue(self.check(dict(self.item, concept_doi=self.item["doi"])))
+        self.assertTrue(self.check(dict(self.item, source_doi=self.item["doi"])))
+
+    def test_grouped_handlist(self):
+        record = dict(id="expert-kyoto-rb00012345", status="published", links=self.item["links"],
+                      holdings=[self.item], holding_ids=["RB00012345"])
+        self.assertEqual(self.check(record), [])
+        self.assertTrue(self.check(dict(record, holding_ids=["RB00012346"])))
+
+    def test_repeated_concept(self):
+        self.assertTrue(self.check(self.item, dict(self.item, id="ds-kyoto-another")))
+
+    def test_manifest_and_file_counts(self):
+        self.assertTrue(self.check(dict(self.item, source_canvases=0)))
+        self.assertTrue(self.check(dict(self.item, listed_files=2, listed_file_names=["a.zip"])))
+        links = dict(self.item["links"], iiif="https://example.org/wrong/manifest.json")
+        self.assertTrue(self.check(dict(self.item, links=links)))
 
 
 class PatentLinkTests(unittest.TestCase):
@@ -362,10 +398,10 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn(rb, entry["links"]["IIIF"])
             self.assertNotEqual(entry["doi"], entry["concept_doi"])
             self.assertNotEqual(entry["doi"], entry["source_doi"])
-            if entry["links"]["IIIF"] in table:
-                row, = [s for s in table.splitlines() if entry["links"]["IIIF"] in s]
-                self.assertIn(f"| {entry['shelfmark']} | [{entry['source_canvases']}]", row)
-                self.assertIn(f"[{entry['version']}](https://doi.org/{entry['doi']})", row)
+            self.assertIn(entry["links"]["IIIF"], table)
+            row, = [s for s in table.splitlines() if entry["links"]["IIIF"] in s]
+            self.assertIn(f"| {entry['shelfmark']} | [{entry['source_canvases']}]", row)
+            self.assertIn(f"[{entry['version']}](https://doi.org/{entry['doi']})", row)
         for filename in ("README.md", "README_EN.md"):
             page = (root / filename).read_text(encoding="utf-8")
             self.assertLess(page.index("MedChatZH"), page.index(guide))

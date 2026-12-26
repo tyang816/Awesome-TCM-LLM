@@ -44707,6 +44707,7 @@ items:
     馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002406
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
     DOI: https://doi.org/10.82748/rb00002406
+    图幅清单 RB00002406: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002406/manifest.json
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44736,6 +44737,8 @@ items:
   links:
     馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002953
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    图幅清单 RB00002953: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002953/manifest.json
+    藏本 RB00002953: https://doi.org/10.82748/rb00002953
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44766,6 +44769,10 @@ items:
     第一藏本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013647
     第二藏本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013648
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    图幅清单 RB00013647: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013647/manifest.json
+    藏本 RB00013647: https://doi.org/10.82748/rb00013647
+    图幅清单 RB00013648: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013648/manifest.json
+    藏本 RB00013648: https://doi.org/10.82748/rb00013648
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44798,6 +44805,7 @@ items:
     馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013384
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
     DOI: https://doi.org/10.82748/rb00013384
+    图幅清单 RB00013384: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013384/manifest.json
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44829,6 +44837,12 @@ items:
     1839 年本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003125
     1856 年本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003126
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    图幅清单 RB00003127: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003127/manifest.json
+    藏本 RB00003127: https://doi.org/10.82748/rb00003127
+    图幅清单 RB00003125: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003125/manifest.json
+    藏本 RB00003125: https://doi.org/10.82748/rb00003125
+    图幅清单 RB00003126: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003126/manifest.json
+    藏本 RB00003126: https://doi.org/10.82748/rb00003126
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44869,6 +44883,7 @@ items:
     馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005153
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
     DOI: https://doi.org/10.82748/rb00005153
+    图幅清单 RB00005153: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005153/manifest.json
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44898,6 +44913,8 @@ items:
   links:
     馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013378
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    图幅清单 RB00013378: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013378/manifest.json
+    藏本 RB00013378: https://doi.org/10.82748/rb00013378
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44926,6 +44943,7 @@ items:
     馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003434
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
     DOI: https://doi.org/10.82748/rb00003434
+    图幅清单 RB00003434: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003434/manifest.json
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -44956,6 +44974,7 @@ items:
     馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000539
     使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
     DOI: https://doi.org/10.82748/rb00000539
+    图幅清单 RB00000539: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000539/manifest.json
   license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
   status: published
   verified_at: '2026-12-27'
@@ -49343,8 +49362,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24726305
   access: open
-  license_note: CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 按时代和类别查书名、作者、卷数及版本。摘录唐宋书目和朝鲜《医方类聚》中的记录，适合追查同一部医书在不同地区的著录。
   tags:
   - classics
@@ -49354,6 +49373,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24726305
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013358
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013358/manifest.json
+    发布版本: https://github.com/poplolioi11/isho-mokuroku-kohon-kyoto-rb00013358/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00013358
+    版本记录: https://zenodo.org/records/24726305
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -49365,6 +49387,8 @@ items:
   library_record_id: RB00013358
   source_doi: 10.82748/rb00013358
   source_canvases: 152
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-honcho-isho
   name: Honchō isho mokuroku · Catalogue of Japanese medical books · Transcription
   title_zh: 京都藏《本朝医书目录》转录本
@@ -49375,8 +49399,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24733358
   access: open
-  license_note: CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 多纪元简编写的日本医书目录稿，涉及本草、针灸、养生等门类。部分条目注明残卷、题签和异本，另有朝鲜医书简目。
   tags:
   - classics
@@ -49386,6 +49410,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24733358
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005182
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005182/manifest.json
+    发布版本: https://github.com/poplolioi11/honcho-isho-mokuroku-kyoto-rb00005182/releases/tag/v0.1.1
+    馆藏 DOI: https://doi.org/10.82748/rb00005182
+    版本记录: https://zenodo.org/records/24733358
   status: published
   verified_at: '2026-12-27'
   version: 0.1.1
@@ -49399,6 +49426,8 @@ items:
   source_canvases: 32
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-kokon-isho
   name: Kokon isho mokuroku · Medical books past and present · Transcription
   title_zh: 京都藏《古今医书目录》四卷转录本
@@ -49477,8 +49506,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24733947
   access: open
-  license_note: CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 同册保存诊察文献和脉候记录。可比较四诊相关术语、汉字与片假名的写法，以及作者如何引用前人记述。
   tags:
   - classics
@@ -49488,6 +49517,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24733947
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000449
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000449/manifest.json
+    发布版本: https://github.com/poplolioi11/ika-shichiyo-kyoto-rb00000449/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000449
+    版本记录: https://zenodo.org/records/24733947
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -49501,6 +49533,8 @@ items:
   source_canvases: 20
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-shosai-iwa
   name: Shōsai iwa · Medical notes from Edo · Transcription
   title_zh: 京都藏《松斋医话》转录本
@@ -49511,8 +49545,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24765637
   access: open
-  license_note: CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 1852 年江户刊本。以医者笔记记录请诊、出诊、诊金与贫困病家的照护，可用于研究近世日本的医患关系。
   tags:
   - classics
@@ -49522,6 +49556,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24765637
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003198
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003198/manifest.json
+    发布版本: https://github.com/poplolioi11/shosai-iwa-kyoto-rb00003198/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003198
+    版本记录: https://zenodo.org/records/24765637
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -49535,6 +49572,8 @@ items:
   source_canvases: 42
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-seijukan-gakki
   name: Seijukan gakki and Ishō shoseikyoku gakki · Transcription
   title_zh: 京都藏《跻寿馆学规》与《医庠诸生局学规》转录本
@@ -51666,8 +51705,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24725839
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 京都藏本把诊脉、人体构造等问题写成问答，还用片假名记录荷兰语。可比较同一个概念的汉字写法与外来语读音。
   tags:
   - classics
@@ -51678,6 +51717,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24725839
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00022834
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00022834/manifest.json
+    发布版本: https://github.com/poplolioi11/iji-waku-montowa-kyoto-rb00022834/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00022834
+    版本记录: https://zenodo.org/records/24725839
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -51690,6 +51732,8 @@ items:
   transcription_topic: 医学问答与外来词
   library_record_id: RB00022834
   source_doi: 10.82748/rb00022834
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-igaku-bengai
   name: Igaku bengai · Kyoto transcription
   title_zh: 京都藏《医学辨害》转录本
@@ -51700,8 +51744,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24699716
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 1681 年刊本共十三册。保留汉文旁的假名和训点，适合研究机器怎样识别正文、读音和阅读顺序。疑字需回看原图。
   tags:
   - classics
@@ -51712,6 +51756,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24699716
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json
+    发布版本: https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/releases/tag/v0.3.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000903
+    版本记录: https://zenodo.org/records/24699716
   status: published
   verified_at: '2026-12-27'
   version: 0.3.0
@@ -51726,6 +51773,8 @@ items:
   source_doi: 10.82748/rb00000903
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-ika-taigyo-yoran
   name: Ika taigyō yōran · Kyoto transcription
   title_zh: 京都藏《医家大业要览》转录本
@@ -51736,8 +51785,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24711476
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 1705 年刊本分天、地、人三册，汇集脉学、脏腑和证候条文。可按卷比较术语和原有训读。
   tags:
   - classics
@@ -51748,6 +51797,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24711476
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00019862/manifest.json
+    发布版本: https://github.com/poplolioi11/ika-taigyo-yoran-kyoto-rb00019862/releases/tag/v0.1.1
+    馆藏 DOI: https://doi.org/10.82748/rb00019862
+    版本记录: https://zenodo.org/records/24711476
   status: published
   verified_at: '2026-12-27'
   version: 0.1.1
@@ -51760,6 +51812,8 @@ items:
   transcription_topic: 术语与分类
   library_record_id: RB00019862
   source_doi: 10.82748/rb00019862
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-iho-naigaishu
   name: Ihō naigaishū · Kyoto transcription
   title_zh: 京都藏《医方内外集》转录本
@@ -51770,8 +51824,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24812522
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 写本把图、正文、眉批和小字放在同一页。可测试版面识别，注意转录中标出的疑字与缺漏。
   tags:
   - classics
@@ -51782,6 +51836,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24812522
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001162
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001162/manifest.json
+    发布版本: https://github.com/poplolioi11/iho-naigai-shu/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001162
+    版本记录: https://zenodo.org/records/24812522
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -51796,6 +51853,8 @@ items:
   source_doi: 10.82748/rb00001162
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-shoni-ian
   name: Shōni ian · Kyoto transcription
   title_zh: 京都藏《小儿医案》转录本
@@ -51806,8 +51865,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24764461
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 儿科写本混排病候描述、病例和附注，卷末还保留传抄题记。可用于辨认不同类型的段落。
   tags:
   - classics
@@ -51818,6 +51877,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24764461
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003232
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003232/manifest.json
+    发布版本: https://github.com/poplolioi11/shoni-ian-kyoto-rb00003232/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003232
+    版本记录: https://zenodo.org/records/24764461
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -51832,6 +51894,8 @@ items:
   source_doi: 10.82748/rb00003232
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-honcho-hokon-irinden
   name: Honchō hōkon irinden · Kyoto transcription
   title_zh: 京都藏《本朝方今医林传》转录本
@@ -51842,8 +51906,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24727529
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 又题《海内医林传》，序于 1828 年。可从医家名录核对别号、师承和著作，重建当时的学术联系。
   tags:
   - classics
@@ -51854,6 +51918,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24727529
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005189
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005189/manifest.json
+    发布版本: https://github.com/poplolioi11/honcho-hokon-irinden-kyoto-rb00005189/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005189
+    版本记录: https://zenodo.org/records/24727529
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -51868,6 +51935,8 @@ items:
   source_doi: 10.82748/rb00005189
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-kogo-ian-kaishu
   name: Kōgo ian kaishū · Kyoto transcription
   title_zh: 京都藏《庚午医案会集》转录本
@@ -51878,8 +51947,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24812456
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 分条记录病情和医者观察。转录保留原图定位及缺漏标记，适合比较医案的分段方式。
   tags:
   - classics
@@ -51890,6 +51959,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24812456
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002360/manifest.json
+    发布版本: https://github.com/poplolioi11/kogo-ian-kaishu/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002360
+    版本记录: https://zenodo.org/records/24812456
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -51904,6 +51976,8 @@ items:
   source_doi: 10.82748/rb00002360
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-igaku-shokanshu
   name: Igaku shōkanshū · Kyoto transcription
   title_zh: 京都藏《医学小鉴集》转录本
@@ -51914,8 +51988,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24812477
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 脉诊图、药名别称、饮食条目和朱笔旁注并存。可把图中文字与正文分开识别，再核对原图。
   tags:
   - classics
@@ -51926,6 +52000,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24812477
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000871
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000871/manifest.json
+    发布版本: https://github.com/poplolioi11/igaku-shokanshu/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000871
+    版本记录: https://zenodo.org/records/24812477
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -51940,6 +52017,8 @@ items:
   source_doi: 10.82748/rb00000871
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-ijutsu-kikigaki
   name: Ijutsu kikigaki · Kyoto transcription
   title_zh: 京都藏《医术闻书》转录本
@@ -51950,8 +52029,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24765285
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 卷内题作《药种能毒并制法》。药名旁的小字读音可用于核对汉字、片假名和不同药名写法。
   tags:
   - classics
@@ -51962,6 +52041,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24765285
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001015
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001015/manifest.json
+    发布版本: https://github.com/poplolioi11/ijutsu-kikigaki-kyoto-rb00001015/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001015
+    版本记录: https://zenodo.org/records/24765285
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -51976,6 +52058,8 @@ items:
   source_doi: 10.82748/rb00001015
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-ika-zokudan
   name: Ika zokudan · Kyoto transcription
   title_zh: 京都藏《医家俗谈》转录本
@@ -51986,8 +52070,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24724546
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 两卷抄本用汉字和片假名讨论医学流派、病名及照护。可比较医家怎样用通俗语言解释专门概念。
   tags:
   - classics
@@ -51998,6 +52082,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24724546
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000913
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000913/manifest.json
+    发布版本: https://github.com/poplolioi11/ika-zokudan-kyoto-rb00000913/releases/tag/v0.1.1
+    馆藏 DOI: https://doi.org/10.82748/rb00000913
+    版本记录: https://zenodo.org/records/24724546
   status: published
   verified_at: '2026-12-27'
   version: 0.1.1
@@ -52012,6 +52099,8 @@ items:
   source_doi: 10.82748/rb00000913
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-ika-meisu
   name: Ika meisū · Kyoto transcription
   title_zh: 京都藏《医家名数》转录本
@@ -52022,8 +52111,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24728317
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 1752 年刊本按数字归纳术语和引文，分为五类。可追踪同一术语的类别、释义和引书。
   tags:
   - classics
@@ -52034,6 +52123,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24728317
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000919
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000919/manifest.json
+    发布版本: https://github.com/poplolioi11/ika-meisu-kyoto-rb00000919/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000919
+    版本记录: https://zenodo.org/records/24728317
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52048,6 +52140,8 @@ items:
   source_doi: 10.82748/rb00000919
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-princeton-zuanxiu-yixue-rumen
   name: Zuan xiu yi xue ru men · Princeton 1775 transcription
   title_zh: 普林斯顿藏《纂修医学入门》转录本
@@ -52089,8 +52183,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24733546
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 1699 年刊本收经脉图、穴名和十四经说明。可对照图中标签与正文，发现同名异写。
   tags:
   - classics
@@ -52101,6 +52195,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24733546
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000874/manifest.json
+    发布版本: https://github.com/poplolioi11/igaku-shiyosho-kyoto-rb00000874/releases/tag/v0.1.1
+    馆藏 DOI: https://doi.org/10.82748/rb00000874
+    版本记录: https://zenodo.org/records/24733546
   status: published
   verified_at: '2026-12-27'
   version: 0.1.1
@@ -52115,6 +52212,8 @@ items:
   source_doi: 10.82748/rb00000874
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-iho-kenroku
   name: Ihō kenroku · Kyoto transcription
   title_zh: 京都藏《医方验录》转录本
@@ -52125,8 +52224,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24765199
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 内题《医方集录》。条目带有引书和双行小注，适合把方名、出处和注文拆开检索。
   tags:
   - classics
@@ -52137,6 +52236,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24765199
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001138
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001138/manifest.json
+    发布版本: https://github.com/poplolioi11/iho-kenroku-kyoto-rb00001138/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001138
+    版本记录: https://zenodo.org/records/24765199
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52151,6 +52253,8 @@ items:
   source_doi: 10.82748/rb00001138
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-tokyo-iji-hokan
   name: Iji hōkan · Tokyo 1771 transcription
   title_zh: 东京大学藏《医事报简》转录本
@@ -52193,8 +52297,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24733930
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 内题《医喻》，由医者口授、门人笔录，序于 1833 年。可比较书中面向医家和病家两类读者的表达。
   tags:
   - classics
@@ -52205,6 +52309,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24733930
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000906
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000906/manifest.json
+    发布版本: https://github.com/poplolioi11/ika-satoshigusa-kyoto-rb00000906/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000906
+    版本记录: https://zenodo.org/records/24733930
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52219,6 +52326,8 @@ items:
   source_doi: 10.82748/rb00000906
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-ippondo-iji-setsuyaku
   name: Ippondō iji setsuyaku · Kyoto transcription
   title_zh: 京都藏《一本堂医事说约》转录本
@@ -52229,8 +52338,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24712331
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 乾坤两册带有 1808 年序。正文附训点，部分栏位标有缺漏。可对照原图研究汉文的日语读序。
   tags:
   - classics
@@ -52241,6 +52350,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24712331
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000467
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000467/manifest.json
+    发布版本: https://github.com/poplolioi11/ippondo-iji-setsuyaku-kyoto-rb00000467/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000467
+    版本记录: https://zenodo.org/records/24712331
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52255,6 +52367,8 @@ items:
   source_doi: 10.82748/rb00000467
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-iji-ryakusetsu
   name: Iji ryakusetsu · Kyoto transcription
   title_zh: 京都藏《医事略说》转录本
@@ -52265,8 +52379,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24765368
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 藤田大信 1808 年医论，讨论古方及吉益东洞等人的学说。朱墨校订和旁注可帮助区分正文与后加意见。
   tags:
   - classics
@@ -52277,6 +52391,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24765368
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001032
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001032/manifest.json
+    发布版本: https://github.com/poplolioi11/iji-ryakusetsu-kyoto-rb00001032/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001032
+    版本记录: https://zenodo.org/records/24765368
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52291,6 +52408,8 @@ items:
   source_doi: 10.82748/rb00001032
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-princeton-yixue-qimeng-huibian
   name: Yi xue qi meng hui bian · Princeton 1666 transcription
   title_zh: 普林斯顿藏《医学启蒙汇编》转录本
@@ -52332,8 +52451,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24706460
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 1805 年刊本三册。可对照标点、训读和分册文字，发布者另标出一处局部缺漏。
   tags:
   - classics
@@ -52344,6 +52463,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24706460
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001220
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001220/manifest.json
+    发布版本: https://github.com/poplolioi11/irin-mogyu-kyoto-rb00001220/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001220
+    版本记录: https://zenodo.org/records/24706460
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52358,6 +52480,8 @@ items:
   source_doi: 10.82748/rb00001220
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-honcho-shojaku-mokuroku
   name: Honchō shojaku mokuroku · Kyoto transcription
   title_zh: 京都藏《本朝书籍目录·医书部》转录本
@@ -52368,8 +52492,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24727855
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 衣关顺庵编本汇集多种旧书目中的医书条目。可把书名、出处和不同目录中的异名关联起来。
   tags:
   - classics
@@ -52380,6 +52504,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24727855
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005188
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005188/manifest.json
+    发布版本: https://github.com/poplolioi11/honcho-shojaku-mokuroku-medical-books-kyoto-rb00005188/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005188
+    版本记录: https://zenodo.org/records/24727855
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52394,6 +52521,8 @@ items:
   source_doi: 10.82748/rb00005188
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-iwa-emi
   name: Iwa · Emi Sanpaku transcription
   title_zh: 京都藏《医话·惠美三白口授》转录本
@@ -52404,8 +52533,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24763850
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 门人笔记保留儿科、妇科和杂症的口述病例。可区分病情叙述与医者评论，局部缺漏已有标记。
   tags:
   - classics
@@ -52416,6 +52545,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24763850
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001224
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001224/manifest.json
+    发布版本: https://github.com/poplolioi11/iwa-emi-sanpaku-kyoto-rb00001224/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001224
+    版本记录: https://zenodo.org/records/24763850
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52430,6 +52562,8 @@ items:
   source_doi: 10.82748/rb00001224
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-igaku-mogyu-chukai
   name: Igaku mōgyū chūkai · Kyoto transcription
   title_zh: 京都藏《医学蒙求注解》转录本
@@ -52440,8 +52574,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24707663
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 四字短题串联医家、书名和引文，另有注文、训点。京都藏图在跋文中途结束，引用末尾时须查其他版本。
   tags:
   - classics
@@ -52452,6 +52586,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24707663
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000904
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000904/manifest.json
+    发布版本: https://github.com/poplolioi11/igaku-mogyu-chukai-kyoto-rb00000904/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000904
+    版本记录: https://zenodo.org/records/24707663
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52466,6 +52603,8 @@ items:
   source_doi: 10.82748/rb00000904
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-teno-idan
   name: Tenō idan · Kyoto transcription
   title_zh: 京都藏《转翁医谭》转录本
@@ -52476,8 +52615,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24765922
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 附《抱神堂医话》卷六。医者的往诊记录写到既往诊治和后续变化，适合按时间梳理事件。
   tags:
   - classics
@@ -52488,6 +52627,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24765922
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00004263
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004263/manifest.json
+    发布版本: https://github.com/poplolioi11/teno-idan-kyoto-rb00004263/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00004263
+    版本记录: https://zenodo.org/records/24765922
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52502,6 +52644,8 @@ items:
   source_doi: 10.82748/rb00004263
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-kenno-ian
   name: Kennō ian · Kyoto transcription
   title_zh: 京都藏《悬囊医案》转录本
@@ -52512,8 +52656,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24730874
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 高取忠的四十一则医案还保留地点、赠诗和一幅带文字的腹形图。可研究文本、地点和插图之间的联系。
   tags:
   - classics
@@ -52524,6 +52668,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24730874
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002320
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002320/manifest.json
+    发布版本: https://github.com/poplolioi11/kenno-ian-kyoto-rb00002320/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002320
+    版本记录: https://zenodo.org/records/24730874
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52538,6 +52685,8 @@ items:
   source_doi: 10.82748/rb00002320
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-ian-gakuho
   name: Ian gakuho · Kyoto transcription
   title_zh: 京都藏《医案学步》转录本
@@ -52548,8 +52697,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24763456
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 自笔稿三册包含两册《译文》和一册《射覆原文》。适合研究医案改写与段落对应，不能直接假定逐句对齐。
   tags:
   - classics
@@ -52560,6 +52709,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24763456
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013357
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013357/manifest.json
+    发布版本: https://github.com/poplolioi11/ian-gakuho-kyoto-rb00013357/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00013357
+    版本记录: https://zenodo.org/records/24763456
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52572,6 +52724,8 @@ items:
   transcription_topic: 医案与叙事
   library_record_id: RB00013357
   source_doi: 10.82748/rb00013357
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-ian-keimo
   name: Ian keimō · Kyoto transcription
   title_zh: 京都藏《医案启蒙》转录本
@@ -52582,8 +52736,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24763965
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 从医案与治验的区别讲到求诊书信和写作范例，卷末列有称谓。可研究怎样划分人物、书信和病例段落。
   tags:
   - classics
@@ -52594,6 +52748,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24763965
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000827
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000827/manifest.json
+    发布版本: https://github.com/poplolioi11/ian-keimo-kyoto-rb00000827/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000827
+    版本记录: https://zenodo.org/records/24763965
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52608,6 +52765,8 @@ items:
   source_doi: 10.82748/rb00000827
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-isho-zakki
   name: Isho zakki · Kyoto transcription
   title_zh: 京都藏《医书杂记》转录本
@@ -52618,8 +52777,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24787735
   access: open
-  license_note: Layered rights. CC BY 4.0 covers eligible original notes and arrangement only. Separate terms apply to source text and scans.
-  access_checked_at: '2026-12-26'
+  license_note: Layered rights. Check which editorial contributions qualify for CC BY 4.0. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 写本按原图定位到 537 个文字单元，标有六处缺漏。署名许可只覆盖本版自有说明和编排，底本及图像另核。
   tags:
   - classics
@@ -52631,6 +52790,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001022
     馆藏条款: https://rmda.kulib.kyoto-u.ac.jp/reuse
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001022/manifest.json
+    馆藏 DOI: https://doi.org/10.82748/rb00001022
+    版本记录: https://zenodo.org/records/24787735
   status: published
   verified_at: '2026-12-27'
   version: 0.3.0
@@ -52645,6 +52806,8 @@ items:
   source_doi: 10.82748/rb00001022
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-sukeyuki-iwa
   name: Sukeyuki iwa · Kyoto transcription
   title_zh: 京都藏《祐之医话》转录本
@@ -52655,8 +52818,8 @@ items:
   venue: Zenodo
   doi: 10.5281/zenodo.24766116
   access: open
-  license_note: The depositor lists CC BY 4.0 for this edition. Check rights for the underlying text and source images separately.
-  access_checked_at: '2026-12-26'
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  access_checked_at: '2026-12-27'
   summary_zh: 1857 年抄记，把医者生平、往诊和病家照护写在一起。可从有名有姓的人物和事件练习叙事分段。
   tags:
   - classics
@@ -52667,6 +52830,9 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24766116
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003653
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003653/manifest.json
+    发布版本: https://github.com/poplolioi11/sukeyuki-iwa-kyoto-rb00003653/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003653
+    版本记录: https://zenodo.org/records/24766116
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -52681,6 +52847,8 @@ items:
   source_doi: 10.82748/rb00003653
   related_ids:
   - ds-fujikawa-digital
+  authors:
+  - Chen-Yu Chu
 - id: person-yang-kuo-bjtu
   name: 杨扩
   type: person
@@ -54863,8 +55031,8 @@ items:
   date: 2026.12.15
   venue: Zenodo
   doi: 10.5281/zenodo.25230881
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 1846 年刊本按症候、医案判断等主题收词。189 组日语旁训可追溯到原词，另有 81 幅附 1774 年本的局部对读。
   tags:
@@ -54879,6 +55047,8 @@ items:
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000833/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00000833-ian-ruigo-1846/releases/tag/v0.2.0
     对读本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000832
+    馆藏 DOI: https://doi.org/10.82748/rb00000833
+    版本记录: https://zenodo.org/records/25230881
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -54892,6 +55062,11 @@ items:
   source_canvases: 199
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00000833-ian-ruigo-1846-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002347
   name: Xing yi ba shi tu · Kyoto transcription
   title_zh: 京都藏《行医八事图》转录本
@@ -54901,8 +55076,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24763564
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 丁雄飞把望、闻、问、切和时间、地点等并列，附可填写的图式。适合用来追溯早期医案表格如何设计。
   tags:
@@ -54916,6 +55091,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002347
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002347/manifest.json
     发布版本: https://github.com/poplolioi11/xing-yi-ba-shi-tu-kyoto-rb00002347/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002347
+    版本记录: https://zenodo.org/records/24763564
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -54929,6 +55106,11 @@ items:
   source_canvases: 12
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - xing-yi-ba-shi-tu-kyoto-rb00002347-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00003472
   name: Shinkyoku zusetsu · Kyoto transcription
   title_zh: 京都藏《诊极图说》转录本
@@ -54938,8 +55120,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24405227
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 转录保留彩绘腹图的图题和定位，部分文字省录。馆目记两卷两册，书内另见上、中、下卷题，做图文对照时宜保留两套编号。
   tags:
@@ -54952,6 +55134,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003472
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003472/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00003472-shinkyoku-zusetsu/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003472
+    版本记录: https://zenodo.org/records/24405227
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -54965,6 +55149,11 @@ items:
   source_canvases: 38
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00003472-shinkyoku-zusetsu-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00003939
   name: Sorai Sensei sonanhyō · Kyoto transcription
   title_zh: 京都藏《徂徕先生素难评》转录本
@@ -54974,8 +55163,8 @@ items:
   date: 2026.11.20
   venue: Zenodo
   doi: 10.5281/zenodo.24399087
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 荻生徂徕借篇名、引文和异文讨论《素问》《难经》的成书。可把原评与编者大埜通明的辨异分开检索。
   tags:
@@ -54989,6 +55178,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003939
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003939/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00003939-sorai-sonanhyo/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003939
+    版本记录: https://zenodo.org/records/24399087
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55002,6 +55193,11 @@ items:
   source_canvases: 32
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00003939-sorai-sonanhyo-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00001243
   name: Kōtsū settsū dō, with In'yō ekibyō bengo · Kyoto transcription
   title_zh: 京都藏《㽲痛切痛同》转录本
@@ -55011,8 +55207,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24403308
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 首篇考辨几种腹痛用字，附篇追查《伤寒论》病名异文。两篇署记分别为 1851 年和 1849 年。
   tags:
@@ -55025,6 +55221,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001243
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001243/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00001243-kotsu-settsu-do/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001243
+    版本记录: https://zenodo.org/records/24403308
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55038,6 +55236,11 @@ items:
   source_canvases: 8
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00001243-kotsu-settsu-do-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002629
   name: Kontei kangoryōkō · Kyoto transcription
   title_zh: 京都藏《今定汉五量考》转录本
@@ -55047,8 +55250,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24783337
-  access: catalog-public-fulltext-unverified
-  license_note: CC BY 4.0 covers original editorial description and arrangement. Source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: Layered rights. Check which editorial contributions qualify for CC BY 4.0. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 小岛尚真考察古医籍的容量单位。此版只转录馆方第 3 至 8 幅，共 6 幅，全册索引有 10 幅。
   tags:
@@ -55061,6 +55264,8 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24783337
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002629
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002629/manifest.json
+    馆藏 DOI: https://doi.org/10.82748/rb00002629
+    版本记录: https://zenodo.org/records/24783337
   status: published
   verified_at: '2026-12-27'
   version: 0.2.1
@@ -55075,6 +55280,11 @@ items:
   related_ids:
   - ds-fujikawa-digital
   transcription_scope: 3–8 of 10
+  listed_files: 1
+  listed_file_names:
+  - kontei-kangoryoko-kyoto-rb00002629-v0.2.1.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00005493
   name: Yakurō shūji tekiyō · Kyoto transcription
   title_zh: 京都藏《药笼修治摘要》转录本
@@ -55084,8 +55294,8 @@ items:
   date: 2026.12.04
   venue: Zenodo
   doi: 10.5281/zenodo.24812762
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 抄记署 1810 年。方名、口诀和索引分层记录，437 个单元可以回到 14 幅原图核字。
   tags:
@@ -55098,6 +55308,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005493
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005493/manifest.json
     发布版本: https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005493
+    版本记录: https://zenodo.org/records/24812762
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55111,6 +55323,11 @@ items:
   source_canvases: 14
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00005493-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00003269
   name: Shōfūsha yakushōroku · Kyoto transcription
   title_zh: 京都藏《松风舍药症录》转录本
@@ -55120,8 +55337,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24764073
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 开头谈药材产地与辨识，后文夹有病例和另贴的药名、儿科及饮食条目。可比较正文和附页的写法。
   tags:
@@ -55135,6 +55352,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003269
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003269/manifest.json
     发布版本: https://github.com/poplolioi11/shofusha-yakushoroku-kyoto-rb00003269/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003269
+    版本记录: https://zenodo.org/records/24764073
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55148,6 +55367,11 @@ items:
   source_canvases: 19
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - shofusha-yakushoroku-kyoto-rb00003269-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00001189
   name: Iyaku hikki · Kyoto transcription
   title_zh: 京都藏《医约笔记》转录本
@@ -55157,8 +55381,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24764736
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 卷首按方名、药名分列，后段记录外科病候，保留栏侧改字。适合对照原写和修订后的词形。
   tags:
@@ -55172,6 +55396,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001189
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001189/manifest.json
     发布版本: https://github.com/poplolioi11/iyaku-hikki-kyoto-rb00001189/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001189
+    版本记录: https://zenodo.org/records/24764736
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55185,6 +55411,11 @@ items:
   source_canvases: 21
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - iyaku-hikki-kyoto-rb00001189-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00001686
   name: Kankaku chigen · Kyoto transcription
   title_zh: 京都藏《韩客治验》转录本
@@ -55194,8 +55425,8 @@ items:
   date: 2026.11.20
   venue: Zenodo
   doi: 10.5281/zenodo.24400771
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 1749 年刊本收朝鲜通信使一行的病例、致谢信及日朝医官问答，可区分患者经历和医者讨论。
   tags:
@@ -55208,6 +55439,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001686
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001686/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00001686-kankaku-chigen/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001686
+    版本记录: https://zenodo.org/records/24400771
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55221,6 +55454,11 @@ items:
   source_canvases: 25
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00001686-kankaku-chigen-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00000824
   name: Ian · Kyoto transcription
   title_zh: 京都藏《医案》转录本
@@ -55230,8 +55468,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24403029
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 首例始于 1789 年，抄写题记为 1837 年。书中保留复诊与医者转述，适合比较诊察时间和抄录时间。
   tags:
@@ -55244,6 +55482,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000824
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000824/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00000824-ian/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000824
+    版本记录: https://zenodo.org/records/24403029
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55257,6 +55497,11 @@ items:
   source_canvases: 22
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00000824-ian-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00004575
   name: Nangai sensei chikenroku · Kyoto transcription
   title_zh: 京都藏《南涯先生治验录》转录本
@@ -55266,8 +55511,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24403913
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 卷首交代选案原则，再录吉益南涯诊治经历。可与《成迹录》按病程和叙述者对读。
   tags:
@@ -55280,6 +55525,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00004575
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004575/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00004575-nangai-chikenroku/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00004575
+    版本记录: https://zenodo.org/records/24403913
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55294,6 +55541,11 @@ items:
   related_ids:
   - ds-fujikawa-digital
   - ds-kyoto-rb00000295
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00004575-nangai-chikenroku-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00000295
   name: Seisekiroku · Kyoto transcription
   title_zh: 京都藏《成迹录》转录本
@@ -55303,8 +55555,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24404825
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 中川壶山辑录吉益南涯医案，两卷本有 1821 年序。医案和卷末检方、序跋各有用途，宜分别检索。
   tags:
@@ -55317,6 +55569,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000295
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000295/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00000295-seisekiroku/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000295
+    版本记录: https://zenodo.org/records/24404825
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55331,6 +55585,11 @@ items:
   related_ids:
   - ds-fujikawa-digital
   - ds-kyoto-rb00004575
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00000295-seisekiroku-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00004270
   name: Tenkankyō keikenhen · Kyoto transcription
   title_zh: 京都藏《癫痫狂经验编》转录本
@@ -55340,8 +55599,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24404218
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 1819 年刊本并列家属观察、病程与医者判断。检索时保留原书病名，避免直接套用现代诊断分类。
   tags:
@@ -55354,6 +55613,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00004270
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004270/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00004270-tenkankyo-keikenhen/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00004270
+    版本记录: https://zenodo.org/records/24404218
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55367,6 +55628,11 @@ items:
   source_canvases: 29
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00004270-tenkankyo-keikenhen-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00004060
   name: Dan'itan · Kyoto transcription
   title_zh: 京都藏《断医谭》转录本
@@ -55376,8 +55642,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24406713
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 抄本讨论辨证时的主次、轻重和病症分类。卷首的 1918 年是馆藏印记，成书和抄写年代待考。
   tags:
@@ -55390,6 +55656,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00004060
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004060/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00004060-danitan/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00004060
+    版本记录: https://zenodo.org/records/24406713
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55403,6 +55671,11 @@ items:
   source_canvases: 21
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00004060-danitan-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00001888
   name: Kyūgai ninshin chiken · Kyoto transcription
   title_zh: 京都藏《宫外妊娠治验》转录本
@@ -55412,8 +55685,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24409900
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 1854 年署记的一则病例附手绘图，记录医者会商与家属意愿，可用于研究当时如何书写医患沟通。
   tags:
@@ -55426,6 +55699,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001888
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001888/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00001888-kyugai-ninshin-chiken/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001888
+    版本记录: https://zenodo.org/records/24409900
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55439,6 +55714,11 @@ items:
   source_canvases: 24
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00001888-kyugai-ninshin-chiken-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00001552
   name: Gagyū ian, Ian · Kyoto transcription
   title_zh: 京都藏《卧牛医案·医案篇》转录本
@@ -55448,8 +55728,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24410001
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 只收《卧牛医案》内署 1815 年的〈医案〉，共 45 栏，位于馆方第 24 幅左半至第 26 幅左半。
   tags:
@@ -55462,6 +55742,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001552
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001552/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00001552-gagyu-ian/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001552
+    版本记录: https://zenodo.org/records/24410001
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55476,6 +55758,11 @@ items:
   related_ids:
   - ds-fujikawa-digital
   transcription_scope: 24L–26L of 52, essay only
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00001552-gagyu-ian-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00003516
   name: Jinjutsu rōchiken · Kyoto transcription
   title_zh: 京都藏《仁术楼治验·上卷》转录本
@@ -55485,8 +55772,8 @@ items:
   date: 2026.11.21
   venue: Zenodo
   doi: 10.5281/zenodo.24410248
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 京都仅藏上卷。主篇对应第 4 幅左半至第 13 幅左半，另有函套、印记和空叶的定位信息。
   tags:
@@ -55499,6 +55786,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003516
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003516/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00003516-jinjutsu-rochiken/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003516
+    版本记录: https://zenodo.org/records/24410248
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55513,6 +55802,11 @@ items:
   related_ids:
   - ds-fujikawa-digital
   transcription_scope: 4L–13L of 21, main text
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00003516-jinjutsu-rochiken-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00001837
   name: Gishi ian · Kyoto transcription
   title_zh: 京都藏《宜子医案》转录本
@@ -55522,8 +55816,8 @@ items:
   date: 2026.11.22
   venue: Zenodo
   doi: 10.5281/zenodo.24441551
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 按病候和人群编排个案与复诊记录。假名夹注、页下方名和朱笔训点有助于区分正文与阅读标记。
   tags:
@@ -55535,6 +55829,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001837
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001837/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00001837-gishi-ian/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001837
+    版本记录: https://zenodo.org/records/24441551
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55548,6 +55844,11 @@ items:
   source_canvases: 50
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00001837-gishi-ian-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00001285
   name: Eiroku tōsairoku · Kyoto transcription
   title_zh: 京都藏《永禄投剂录》转录本
@@ -55557,8 +55858,8 @@ items:
   date: 2026.12.04
   venue: Zenodo
   doi: 10.5281/zenodo.24812207
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 病例和投方记载中保留小字、圈记等版面线索。1,346 个单元可回查 63 幅馆藏图像。
   tags:
@@ -55571,6 +55872,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001285
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001285/manifest.json
     发布版本: https://github.com/poplolioi11/eiroku-tozairoku-kyoto-rb00001285/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001285
+    版本记录: https://zenodo.org/records/24812207
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55584,6 +55887,11 @@ items:
   source_canvases: 63
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00001285-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002421
   name: Kōbyō ryōhō hidensho · Kyoto transcription
   title_zh: 京都藏《口病疗法秘传书》转录本
@@ -55593,8 +55901,8 @@ items:
   date: 2026.12.04
   venue: Zenodo
   doi: 10.5281/zenodo.24812284
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 写本记录口腔病候的历史分类。483 个单元对应 23 幅图，便于回看病名原字。
   tags:
@@ -55607,6 +55915,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002421
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002421/manifest.json
     发布版本: https://github.com/poplolioi11/koubyou-ryouhou-hidensho-kyoto-rb00002421/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002421
+    版本记录: https://zenodo.org/records/24812284
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55620,6 +55930,11 @@ items:
   source_canvases: 23
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002421-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002476
   name: Gokinsai hōku · Kyoto transcription
   title_zh: 京都藏《眼科五禽斋方矩》转录本
@@ -55629,8 +55944,8 @@ items:
   date: 2026.12.04
   venue: Zenodo
   doi: 10.5281/zenodo.24812225
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 馆目署福田经德撰，正文分上下卷。1,273 个单元定位到 69 幅图，可以按卷比较术语。
   tags:
@@ -55643,6 +55958,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002476
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002476/manifest.json
     发布版本: https://github.com/poplolioi11/gokinsai-hoku-kyoto-rb00002476/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002476
+    版本记录: https://zenodo.org/records/24812225
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55656,6 +55973,11 @@ items:
   source_canvases: 69
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002476-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002530
   name: Kodamaryū meryōhō · Kyoto transcription
   title_zh: 京都藏《儿玉流目疗法》转录本
@@ -55665,8 +55987,8 @@ items:
   date: 2026.12.04
   venue: Zenodo
   doi: 10.5281/zenodo.24812239
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 儿玉流眼科写本保留眼病的历史说法。568 个单元可回查 26 幅图，适合与其他眼科写本对读。
   tags:
@@ -55679,6 +56001,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002530
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002530/manifest.json
     发布版本: https://github.com/poplolioi11/kodama-ryu-meryoho-kyoto-rb00002530/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002530
+    版本记录: https://zenodo.org/records/24812239
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55692,6 +56016,11 @@ items:
   source_canvases: 26
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002530-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002091
   name: Kusaka gyokugan ichiryū · Kyoto transcription
   title_zh: 京都藏《日下玉眼一流》转录本
@@ -55701,8 +56030,8 @@ items:
   date: 2026.12.04
   venue: Zenodo
   doi: 10.5281/zenodo.25220247
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 眼科写本保留图例题记和器具名称。转录将 230 个单元定位到 16 幅图，适合核对图题与术语。
   tags:
@@ -55715,6 +56044,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002091
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002091/manifest.json
     发布版本: https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002091
+    版本记录: https://zenodo.org/records/25220247
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55729,6 +56060,11 @@ items:
   related_ids:
   - ds-fujikawa-digital
   manifest_note: The catalogue and manifest use different hosts for the same record. Follow the library link.
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002091-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00003245
   name: Shōni shobyō chihōroku · Kyoto transcription
   title_zh: 京都藏《小儿诸病治法录》转录本
@@ -55738,8 +56074,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24764552
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 馆目署盐濑公祐撰，由初生儿条目展开。小字引文与原墨圈记可用于识别抄本中的引用边界。
   tags:
@@ -55753,6 +56089,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003245
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003245/manifest.json
     发布版本: https://github.com/poplolioi11/shoni-shobyo-chiho-kyoto-rb00003245/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003245
+    版本记录: https://zenodo.org/records/24764552
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55766,6 +56104,11 @@ items:
   source_canvases: 18
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - shoni-shobyo-chiho-kyoto-rb00003245-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002361
   name: Kōkoku ikei · Kyoto transcription
   title_zh: 京都藏《皇国医系》转录本
@@ -55775,8 +56118,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24763099
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 按家系、师承和著作追溯日本医家。馆目记 1863 年，序与刊记署 1861 年，引用时宜注明所据。
   tags:
@@ -55790,6 +56133,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002361
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002361/manifest.json
     发布版本: https://github.com/poplolioi11/kokoku-ikei-kyoto-rb00002361/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002361
+    版本记录: https://zenodo.org/records/24763099
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55803,6 +56148,11 @@ items:
   source_canvases: 53
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kokoku-ikei-kyoto-rb00002361-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002362
   name: Kōkoku irinden · Kyoto transcription
   title_zh: 京都藏《皇国医林传》转录本
@@ -55812,8 +56162,8 @@ items:
   date: 2026.11.26
   venue: Zenodo
   doi: 10.5281/zenodo.24552379
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 一卷抄本兼录家世、师承、任职与碑志，附言署 1822 年。馆目与题署的人名用字有差异。
   tags:
@@ -55824,6 +56174,8 @@ items:
     DOI: https://doi.org/10.5281/zenodo.24552379
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002362
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002362/manifest.json
+    馆藏 DOI: https://doi.org/10.82748/rb00002362
+    版本记录: https://zenodo.org/records/24552379
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -55837,6 +56189,11 @@ items:
   source_canvases: 28
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00002362-kokoku-irinden-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00005183
   name: Honchō iseki · Kyoto transcription
   title_zh: 京都藏《本朝医迹》转录本
@@ -55846,8 +56203,8 @@ items:
   date: 2026.12.02
   venue: Zenodo
   doi: 10.5281/zenodo.24727376
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 十二卷五册，引用史书、日记和系图。可沿引文核对医家任官经历、家系和著述。
   tags:
@@ -55861,6 +56218,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005183
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005183/manifest.json
     发布版本: https://github.com/poplolioi11/honcho-iseki-kyoto-rb00005183/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005183
+    版本记录: https://zenodo.org/records/24727376
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55874,6 +56233,11 @@ items:
   source_canvases: 761
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - honcho-iseki-kyoto-rb00005183-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00000922
   name: Ikan shintai · Kyoto transcription
   title_zh: 京都藏《医官进退》转录本
@@ -55883,8 +56247,8 @@ items:
   date: 2026.12.02
   venue: Zenodo
   doi: 10.5281/zenodo.24724843
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 乾坤两册按日期记医官任免、待遇和差遣，所见条目跨 1681 至 1786 年，可整理人物任职时间线。
   tags:
@@ -55898,6 +56262,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000922
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000922/manifest.json
     发布版本: https://github.com/poplolioi11/ikan-shintai-kyoto-rb00000922/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000922
+    版本记录: https://zenodo.org/records/24724843
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55911,6 +56277,11 @@ items:
   source_canvases: 153
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - ikan-shintai-kyoto-rb00000922-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00000923
   name: Ikan seido kō · Kyoto transcription
   title_zh: 京都藏《医官制度考》转录本
@@ -55920,8 +56291,8 @@ items:
   date: 2026.12.02
   venue: Zenodo
   doi: 10.5281/zenodo.24725103
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 汇集职名、位阶、任用与医学教育材料。另一本所署的 1850 年成稿记需与此本的年代区分。
   tags:
@@ -55935,6 +56306,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000923
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000923/manifest.json
     发布版本: https://github.com/poplolioi11/ikan-seido-ko-kyoto-rb00000923/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000923
+    版本记录: https://zenodo.org/records/24725103
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55948,6 +56321,11 @@ items:
   source_canvases: 57
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - ikan-seido-ko-kyoto-rb00000923-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00002850
   name: Jikii rekimei, Geka · Kyoto transcription
   title_zh: 京都藏《直医历名·外科》转录本
@@ -55957,8 +56335,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24762844
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 表格并列外科医者姓名、任职、家督与俸给，夹有朱墨异动记录。适合测试表格识别和跨栏关联。
   tags:
@@ -55971,6 +56349,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002850
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002850/manifest.json
     发布版本: https://github.com/poplolioi11/jikii-rekimei-geka-kyoto-rb00002850/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002850
+    版本记录: https://zenodo.org/records/24762844
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -55984,6 +56364,11 @@ items:
   source_canvases: 20
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - jikii-rekimei-geka-kyoto-rb00002850-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00000914
   name: Igakukan sho-nyūyō koyakechō · Kyoto transcription
   title_zh: 京都藏《医学馆诸入用小译帐》转录本
@@ -55993,8 +56378,8 @@ items:
   date: 2026.12.02
   venue: Zenodo
   doi: 10.5281/zenodo.24725679
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 逐月记医学馆用纸、燃料和工钱等开支与结余。主要年份推定为 1792 年，尚需与历日核对。
   tags:
@@ -56008,6 +56393,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000914
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000914/manifest.json
     发布版本: https://github.com/poplolioi11/igakukan-ledger-kyoto-rb00000914/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000914
+    版本记录: https://zenodo.org/records/24725679
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -56021,6 +56408,11 @@ items:
   source_canvases: 116
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - igakukan-ledger-kyoto-rb00000914-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00013359
   name: Isui yakuhan shomoku kōhon · Kyoto transcription
   title_zh: 京都藏《医粹约范书目稿本》转录本
@@ -56030,8 +56422,8 @@ items:
   date: 2026.12.02
   venue: Zenodo
   doi: 10.5281/zenodo.24727646
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 1827 年自笔稿保存两套序和分类书目，还有未读标记。可研究家塾如何选书及调整课程阅读次序。
   tags:
@@ -56045,6 +56437,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013359
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013359/manifest.json
     发布版本: https://github.com/poplolioi11/kyoto-rb00013359-isui-yakuhan-preface/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00013359
+    版本记录: https://zenodo.org/records/24727646
   status: published
   verified_at: '2026-12-27'
   version: 0.2.0
@@ -56056,6 +56450,11 @@ items:
   shelfmark: 7-02/イ/3貴
   source_doi: 10.82748/rb00013359
   source_canvases: 31
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00013359-isui-yakuhan-preface-v0.2.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: ds-kyoto-rb00000578
   name: Konzan Gotō Sensei ōfuku shokan · Kyoto transcription
   title_zh: 京都藏《艮山后藤先生往复书简》转录本
@@ -56065,8 +56464,8 @@ items:
   date: 2026.12.03
   venue: Zenodo
   doi: 10.5281/zenodo.24763689
-  access: catalog-public-fulltext-unverified
-  license_note: The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.
+  access: public-files
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
   access_checked_at: '2026-12-27'
   summary_zh: 后藤艮山等人的往返信札和短论保留训点、朱笔批记，可从往来文字区分引经、辩论和后人批注。
   tags:
@@ -56080,6 +56479,8 @@ items:
     馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000578
     IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000578/manifest.json
     发布版本: https://github.com/poplolioi11/konzan-goto-correspondence-kyoto-rb00000578/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000578
+    版本记录: https://zenodo.org/records/24763689
   status: published
   verified_at: '2026-12-27'
   version: 0.1.0
@@ -56093,6 +56494,11 @@ items:
   source_canvases: 40
   related_ids:
   - ds-fujikawa-digital
+  listed_files: 1
+  listed_file_names:
+  - konzan-goto-correspondence-kyoto-rb00000578-v0.1.0.zip
+  authors:
+  - Chen-Yu Chu
 - id: paper-pmid-43162197
   name: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
   paper_title: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
@@ -64497,3 +64903,1393 @@ items:
   license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
   inventors:
   - 曹征
+- id: ds-kyoto-rb00000469
+  status: published
+  summary_zh: 中川壶山分十一章讨论诊察、读书和医者责任。刊本序和自跋所署年份不同。
+  verified_at: '2026-12-27'
+  name: Medical ethics and learning · Kyoto transcription
+  title_zh: 京都藏《医道》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.20
+  venue: Zenodo
+  doi: 10.5281/zenodo.24395906
+  concept_doi: 10.5281/zenodo.24395740
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 醫道(1828 序,京都大學 イ/243)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00000469
+  source_doi: 10.82748/rb00000469
+  shelfmark: イ/243
+  source_canvases: 33
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24395906
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000469
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000469/manifest.json
+    馆藏 DOI: https://doi.org/10.82748/rb00000469
+    版本记录: https://zenodo.org/records/24395906
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00000469-ido-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002935
+  status: published
+  summary_zh: 松下见林记述古林见宜的行医、授徒与刊书经历。此篇与李梃《习医规格》合订，馆方按前一部书编目。
+  verified_at: '2026-12-27'
+  name: A physician’s biography bound with Shūi kikaku · Kyoto transcription
+  title_zh: 京都藏《见宜翁医按》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.20
+  venue: Zenodo
+  doi: 10.5281/zenodo.24399747
+  concept_doi: 10.5281/zenodo.24399667
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 見宜翁醫按(1759 年求板,京都大學 シ/124)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002935
+  source_doi: 10.82748/rb00002935
+  shelfmark: シ/124
+  source_canvases: 49
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24399747
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002935
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002935/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00002935-kengio-ian/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002935
+    版本记录: https://zenodo.org/records/24399747
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00002935-kengio-ian-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00000830
+  status: published
+  summary_zh: 1843 年刊本对照医者自记和交给病家的文书，收录称谓与书信范例，附片假名医语解释。
+  verified_at: '2026-12-27'
+  name: Writing medical cases for different readers · Kyoto transcription
+  title_zh: 京都藏《医按辨》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.20
+  venue: Zenodo
+  doi: 10.5281/zenodo.24400469
+  concept_doi: 10.5281/zenodo.24400367
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 醫按辨(1843 年,京都大學 イ/5)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00000830
+  source_doi: 10.82748/rb00000830
+  shelfmark: イ/5
+  source_canvases: 29
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24400469
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000830
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000830/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00000830-ianben/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000830
+    版本记录: https://zenodo.org/records/24400469
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00000830-ianben-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00001002
+  status: published
+  summary_zh: 抄本把有关人体和脉候的问答、图记与一则病例编在一起，保留就诊经过和医者往来。
+  verified_at: '2026-12-27'
+  name: Medical questions with an appended case · Kyoto transcription
+  title_zh: 京都藏《医事难问附治验一条》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.21
+  venue: Zenodo
+  doi: 10.5281/zenodo.24402741
+  concept_doi: 10.5281/zenodo.24402652
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 醫事難問附治驗一條(江戶醫籍抄本,京都大學 イ/165)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00001002
+  source_doi: 10.82748/rb00001002
+  shelfmark: イ/165
+  source_canvases: 16
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24402741
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001002
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001002/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00001002-iji-nanmon/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001002
+    版本记录: https://zenodo.org/records/24402741
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00001002-iji-nanmon-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00005029
+  status: published
+  summary_zh: 森直方对读古书中癫、痫、狂的用法，讨论当时如何记录不同表现。卷末署 1846 年。
+  verified_at: '2026-12-27'
+  name: Changing meanings of three historical terms · Kyoto transcription
+  title_zh: 京都藏《辨癫痫狂》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.21
+  venue: Zenodo
+  doi: 10.5281/zenodo.24403675
+  concept_doi: 10.5281/zenodo.24403625
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 辨癲癇狂(1846 年卷末署記,京都大學 ヘ/27)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00005029
+  source_doi: 10.82748/rb00005029
+  shelfmark: ヘ/27
+  source_canvases: 9
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24403675
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005029
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005029/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00005029-bentenkankyo/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005029
+    版本记录: https://zenodo.org/records/24403675
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00005029-bentenkankyo-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00005046
+  status: published
+  summary_zh: 福岛芳翁口述，中川壶山记录。医谈中保留病人语言、饮食、动作以及昼夜变化等观察。
+  verified_at: '2026-12-27'
+  name: Oral accounts recorded by Nakagawa · Kyoto transcription
+  title_zh: 京都藏《芳翁医谈》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.21
+  venue: Zenodo
+  doi: 10.5281/zenodo.24404044
+  concept_doi: 10.5281/zenodo.24403889
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 芳翁醫談(1796 年跋,京都大學 ホ/154)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00005046
+  source_doi: 10.82748/rb00005046
+  shelfmark: ホ/154
+  source_canvases: 36
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24404044
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005046
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005046/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00005046-ho-o-idan/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005046
+    版本记录: https://zenodo.org/records/24404044
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00005046-ho-o-idan-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00003851
+  status: published
+  summary_zh: 大桥尚因先讨论历史病名，治验部分又收录自述与病例，适合比较概念解释和具体叙事。
+  verified_at: '2026-12-27'
+  name: Historical disease terms and case narratives · Kyoto transcription
+  title_zh: 京都藏《疝癥积聚编》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.21
+  venue: Zenodo
+  doi: 10.5281/zenodo.24404967
+  concept_doi: 10.5281/zenodo.24404920
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 疝癥積聚編(1787 年刊本,京都大學 セ/167)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00003851
+  source_doi: 10.82748/rb00003851
+  shelfmark: セ/167
+  source_canvases: 37
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24404967
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003851
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003851/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00003851-sencho-sekishuhen/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003851
+    版本记录: https://zenodo.org/records/24404967
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00003851-sencho-sekishuhen-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00001001
+  status: published
+  summary_zh: 桃井安贞记录吉益东洞的医学问答。卷末注明二十五章及 1846 年的抄写时间。
+  verified_at: '2026-12-27'
+  name: Yoshimasu Tōdō’s teaching dialogues · Kyoto transcription
+  title_zh: 京都藏《医事答问》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.21
+  venue: Zenodo
+  doi: 10.5281/zenodo.24406194
+  concept_doi: 10.5281/zenodo.24406181
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 醫事答問(1846 年謄寫題記,京都大學 イ/389)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00001001
+  source_doi: 10.82748/rb00001001
+  shelfmark: イ/389
+  source_canvases: 19
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24406194
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001001
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001001/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00001001-iji-tomon/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001001
+    版本记录: https://zenodo.org/records/24406194
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00001001-iji-tomon-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00005563
+  status: published
+  summary_zh: 手绘图册保留局部图、连续编号、原笔题记和日语旁释。馆方另以《疡科图录》著录。
+  verified_at: '2026-12-27'
+  name: Captions and illustrations in a surgical album · Kyoto transcription
+  title_zh: 京都藏《疡科方之内（疡科图录）》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.21
+  venue: Zenodo
+  doi: 10.5281/zenodo.24410548
+  concept_doi: 10.5281/zenodo.24410543
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 瘍科方之內〔瘍科圖錄〕(一圖署1855年,京都大學 ヨ/144)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00005563
+  source_doi: 10.82748/rb00005563
+  shelfmark: ヨ/144
+  source_canvases: 54
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24410548
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005563
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005563/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00005563-yoka-zuroku/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005563
+    版本记录: https://zenodo.org/records/24410548
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00005563-yoka-zuroku-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002628
+  status: published
+  summary_zh: 同册前段用汉文论述历史病候，后面另附日文短篇，保留两种书写方式。
+  verified_at: '2026-12-27'
+  name: A medical manuscript in literary Chinese and Japanese · Kyoto transcription
+  title_zh: 京都藏《今时医谈热痫略钞》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.22
+  venue: Zenodo
+  doi: 10.5281/zenodo.24440356
+  concept_doi: 10.5281/zenodo.24440082
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  authors:
+  - Chen-Yu Chu
+  source_title: 今時醫談熱癇略鈔(京都大學富士川文庫 コ/132)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002628
+  source_doi: 10.82748/rb00002628
+  shelfmark: コ/132
+  source_canvases: 18
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24440356
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002628
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002628/manifest.json
+    发布版本: https://github.com/poplolioi11/kyoto-rb00002628-konji-idan-netsukan/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002628
+    版本记录: https://zenodo.org/records/24440356
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00002628-konji-idan-netsukan-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002130
+  status: published
+  summary_zh: 主体按病证组织讨论，册末另合订一封致青木松伯子的书信，保留医家之间的问答。
+  verified_at: '2026-12-27'
+  name: A manuscript with an appended medical letter · Kyoto transcription
+  title_zh: 京都藏《桑原先生病因考》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24783410
+  concept_doi: 10.5281/zenodo.24531839
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 桑原先生病因考(京都大學 RB00002130,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002130
+  source_doi: 10.82748/rb00002130
+  shelfmark: ク/22
+  source_canvases: 22
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24783410
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002130
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002130/manifest.json
+    发布版本: https://github.com/poplolioi11/kuwabara-sensei-byoin-ko/releases/tag/v0.1.1
+    馆藏 DOI: https://doi.org/10.82748/rb00002130
+    版本记录: https://zenodo.org/records/24783410
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.1
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kuwabara-byoin-kyoto-rb00002130-v0.1.1.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002345
+  status: published
+  summary_zh: 清川梧阴杂记包含地方见闻、物产和医家相关记载。适合考察医者阅读背景，医学内容只占一部分。
+  verified_at: '2026-12-27'
+  name: Regional knowledge in a physician’s notebook · Kyoto transcription
+  title_zh: 京都藏《梧阴杂记余》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812593
+  concept_doi: 10.5281/zenodo.24537595
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 梧陰雜記餘(京都大學 RB00002345,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002345
+  source_doi: 10.82748/rb00002345
+  shelfmark: コ/5
+  source_canvases: 37
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812593
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002345
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002345/manifest.json
+    发布版本: https://github.com/poplolioi11/goin-zakkiyo/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002345
+    版本记录: https://zenodo.org/records/24812593
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002345-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00003348
+  status: published
+  summary_zh: 抄本汇集不同医说和术语，保留独立标目与小字，可追索摘引、归类和传抄方式。
+  verified_at: '2026-12-27'
+  name: Headings and annotations in collected medical opinions · Kyoto transcription
+  title_zh: 京都藏《诸说纷纷录》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812642
+  concept_doi: 10.5281/zenodo.24544718
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 諸說紛紛錄(京都大學 RB00003348,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00003348
+  source_doi: 10.82748/rb00003348
+  shelfmark: シ/227
+  source_canvases: 24
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812642
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003348
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003348/manifest.json
+    发布版本: https://github.com/poplolioi11/shosetsu-funpunroku/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003348
+    版本记录: https://zenodo.org/records/24812642
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00003348-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00000920
+  status: published
+  summary_zh: 山田业广于 1872 年考辨《左传》中的医缓、医和两则记载。正文与夹注呈现医家如何重读中国史籍。
+  verified_at: '2026-12-27'
+  name: A Japanese reading of two cases in the Zuo Tradition · Kyoto transcription
+  title_zh: 京都藏《医缓医和医案考证》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.11.26
+  venue: Zenodo
+  doi: 10.5281/zenodo.24552223
+  concept_doi: 10.5281/zenodo.24552197
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  authors:
+  - Chen-Yu Chu
+  source_title: 醫緩醫和醫案攷證(1872,京都大學 イ/380)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00000920
+  source_doi: 10.82748/rb00000920
+  shelfmark: イ/380
+  source_canvases: 24
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24552223
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000920
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000920/manifest.json
+    馆藏 DOI: https://doi.org/10.82748/rb00000920
+    版本记录: https://zenodo.org/records/24552223
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kyoto-rb00000920-ikan-iwa-ian-kosho-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002512
+  status: published
+  summary_zh: 这册马书记录马匹病候、照护与知识传承，可用来研究东亚兽医史和相关术语。
+  verified_at: '2026-12-27'
+  name: A veterinary manuscript of the Kodama school · Kyoto transcription
+  title_zh: 京都藏《儿玉流大灌顶之秘传马书》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812356
+  concept_doi: 10.5281/zenodo.24633186
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 兒玉流大灌頂之秘傳馬書(京都大學 RB00002512,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002512
+  source_doi: 10.82748/rb00002512
+  shelfmark: コ/58
+  source_canvases: 34
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812356
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002512
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002512/manifest.json
+    发布版本: https://github.com/poplolioi11/kodama-horse-manual-kyoto-rb00002512/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002512
+    版本记录: https://zenodo.org/records/24812356
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002512-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00004310
+  status: published
+  summary_zh: 抄本外题另作《东翁蛭田先生产传十七条》，条列内容可供研究产科知识如何在不同题名下流传。
+  verified_at: '2026-12-27'
+  name: An obstetric manuscript with two titles · Kyoto transcription
+  title_zh: 京都藏《东翁蛭田先生产法秘术》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812324
+  concept_doi: 10.5281/zenodo.24633203
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 東翁蛭田先生產法秘術(京都大學 RB00004310,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00004310
+  source_doi: 10.82748/rb00004310
+  shelfmark: ト/198
+  source_canvases: 14
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812324
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00004310
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004310/manifest.json
+    发布版本: https://github.com/poplolioi11/hiruta-sanpo-hijutsu-kyoto-rb00004310/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00004310
+    版本记录: https://zenodo.org/records/24812324
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00004310-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002451
+  status: published
+  summary_zh: 书中以章节记录病候观察，正文旁有日文小字、红笔批注，卷首还保留荷兰语书目题识。
+  verified_at: '2026-12-27'
+  name: Multilingual notes and red annotations · Kyoto transcription
+  title_zh: 京都藏《孔乐实症考学》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812181
+  concept_doi: 10.5281/zenodo.24650934
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 孔樂實症考學(京都大學 RB00002451,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002451
+  source_doi: 10.82748/rb00002451
+  shelfmark: コ/212
+  source_canvases: 111
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812181
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002451
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002451/manifest.json
+    发布版本: https://github.com/poplolioi11/koraku-jissho-kogaku-kyoto-rb00002451/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002451
+    版本记录: https://zenodo.org/records/24812181
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002451-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002635
+  status: published
+  summary_zh: 川崎元养把观察记录、治验、读书摘录与另纸字训编入一册，兼用汉文和假名。
+  verified_at: '2026-12-27'
+  name: A physician’s collected notes and excerpts · Kyoto transcription
+  title_zh: 京都藏《岁集壬戌杂记》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24789381
+  concept_doi: 10.5281/zenodo.24651028
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 歲集壬戌雜記(京都大學 RB00002635,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002635
+  source_doi: 10.82748/rb00002635
+  shelfmark: サ/4
+  source_canvases: 54
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24789381
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002635
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002635/manifest.json
+    发布版本: https://github.com/poplolioi11/saishu-jinjutsu-zakki-kyoto-rb00002635/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002635
+    版本记录: https://zenodo.org/records/24789381
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002635-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00003765
+  status: published
+  summary_zh: 权田直助评论《医范提纲》，也提到合信《全体新论》。书中保留汉字夹片假名的引文与论辩。
+  verified_at: '2026-12-27'
+  name: A Japanese debate about Western medical texts · Kyoto transcription
+  title_zh: 京都藏《西洋医说辨》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24726515
+  concept_doi: 10.5281/zenodo.24726514
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 西洋毉説辨(京都大學二冊本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00003765
+  source_doi: 10.82748/rb00003765
+  shelfmark: セ/96
+  source_canvases: 92
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24726515
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003765
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003765/manifest.json
+    发布版本: https://github.com/poplolioi11/seiyo-isetsuben-kyoto-rb00003765/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003765
+    版本记录: https://zenodo.org/records/24726515
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - seiyo-isetsuben-kyoto-rb00003765-v0.1.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00003872
+  status: published
+  summary_zh: 小林脩以汉字和片假名分条记下病候分类与文献引证，可用于比较外科术语的历史写法。
+  verified_at: '2026-12-27'
+  name: Historical terminology in a Japanese surgical text · Kyoto transcription
+  title_zh: 京都藏《疮科医谭》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24733299
+  concept_doi: 10.5281/zenodo.24733298
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 瘡科醫譚(京都大學藏本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00003872
+  source_doi: 10.82748/rb00003872
+  shelfmark: ソ/49
+  source_canvases: 36
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24733299
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003872
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003872/manifest.json
+    发布版本: https://github.com/poplolioi11/soka-itan-kyoto-rb00003872/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00003872
+    版本记录: https://zenodo.org/records/24733299
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - soka-itan-kyoto-rb00003872-v0.1.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00003668
+  status: published
+  summary_zh: 大石良英译录四则病例，保留按日观察和后续记录，可研究西医术语译入日本医籍的方式。
+  verified_at: '2026-12-27'
+  name: Four translated case narratives · Kyoto transcription
+  title_zh: 京都藏《西医毘私格弗先生治验四条》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.24733508
+  concept_doi: 10.5281/zenodo.24733443
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 西醫毘私格弗先生治驗四條(京都大學藏本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00003668
+  source_doi: 10.82748/rb00003668
+  shelfmark: チ/10
+  source_canvases: 16
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24733508
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003668
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003668/manifest.json
+    发布版本: https://github.com/poplolioi11/bisukofu-four-case-histories-kyoto-rb00003668/releases/tag/v0.1.1
+    馆藏 DOI: https://doi.org/10.82748/rb00003668
+    版本记录: https://zenodo.org/records/24733508
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.1
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - bisukofu-four-case-histories-kyoto-rb00003668-v0.1.1.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00001225
+  status: published
+  summary_zh: 加藤寿白 1768 年刊行的孕产小册用连绵假名配汉字小注，可考察当时的家庭观念与书写习惯。
+  verified_at: '2026-12-27'
+  name: Kana and marginal notes in an eighteenth-century booklet · Kyoto transcription
+  title_zh: 京都藏《安産いはたをひ》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24765015
+  concept_doi: 10.5281/zenodo.24764660
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 安産いはたをひ(京都大學藏刊本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00001225
+  source_doi: 10.82748/rb00001225
+  shelfmark: イ/350
+  source_canvases: 25
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24765015
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001225
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001225/manifest.json
+    发布版本: https://github.com/poplolioi11/iwataobi-kyoto-rb00001225/releases/tag/v0.1.1
+    馆藏 DOI: https://doi.org/10.82748/rb00001225
+    版本记录: https://zenodo.org/records/24765015
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.1
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - iwataobi-kyoto-rb00001225-v0.1.1.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00001755
+  status: published
+  summary_zh: 池田晋的医论以问答讨论医书查考和诊察观察，另记若干未具名病例。自序署 1813 年。
+  verified_at: '2026-12-27'
+  name: Questions on reading and clinical observation · Kyoto transcription
+  title_zh: 京都藏《闲窗医谈》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24765834
+  concept_doi: 10.5281/zenodo.24765833
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 閑窗醫談(京都大學藏寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00001755
+  source_doi: 10.82748/rb00001755
+  shelfmark: カ/323
+  source_canvases: 27
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24765834
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001755
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001755/manifest.json
+    发布版本: https://github.com/poplolioi11/kanso-idan-kyoto-rb00001755/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001755
+    版本记录: https://zenodo.org/records/24765834
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - kanso-idan-kyoto-rb00001755-v0.1.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00004993
+  status: published
+  summary_zh: 喜多村直宽记述幕末医家如何比较汉医与西医，涉及合信译著和横滨求医经历。
+  verified_at: '2026-12-27'
+  name: Learning and translating Chinese and Western medicine · Kyoto transcription
+  title_zh: 京都藏《柄烛医谈》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24766470
+  concept_doi: 10.5281/zenodo.24766469
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 柄燭醫談(1867 年序京都大學藏寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00004993
+  source_doi: 10.82748/rb00004993
+  shelfmark: ヘ/30
+  source_canvases: 26
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24766470
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00004993
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004993/manifest.json
+    发布版本: https://github.com/poplolioi11/heishoku-idan-kyoto-rb00004993/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00004993
+    版本记录: https://zenodo.org/records/24766470
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - heishoku-idan-kyoto-rb00004993-v0.1.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00000487
+  status: published
+  summary_zh: 后藤艮山以圈记分隔随笔，记载不同年龄患者的就诊、照护与医者会商。
+  verified_at: '2026-12-27'
+  name: Case boundaries in a physician’s essays · Kyoto transcription
+  title_zh: 京都藏《医疗随笔》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.03
+  venue: Zenodo
+  doi: 10.5281/zenodo.24773573
+  concept_doi: 10.5281/zenodo.24773572
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: '[醫療隨筆](京都大學藏寫本)轉錄'
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00000487
+  source_doi: 10.82748/rb00000487
+  shelfmark: イ/429
+  source_canvases: 21
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24773573
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000487
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000487/manifest.json
+    发布版本: https://github.com/poplolioi11/iryo-zuihitsu-kyoto-rb00000487/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000487
+    版本记录: https://zenodo.org/records/24773573
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - iryo-zuihitsu-kyoto-rb00000487-v0.1.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00002533
+  status: published
+  summary_zh: 抄本用分条文字和图说记录江户时期的中风观念，适合研究病名分类与图文传承。
+  verified_at: '2026-12-27'
+  name: Illustrations and historical categories of stroke · Kyoto transcription
+  title_zh: 京都藏《五中风治法极秘传》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812398
+  concept_doi: 10.5281/zenodo.24774085
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 五中風治法極秘傳(京都大學 RB00002533,1819 年寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00002533
+  source_doi: 10.82748/rb00002533
+  shelfmark: コ/62
+  source_canvases: 13
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812398
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002533
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002533/manifest.json
+    发布版本: https://github.com/poplolioi11/gochufu-chiho-gokuhiden-kyoto-rb00002533/releases/tag/v0.3.0
+    馆藏 DOI: https://doi.org/10.82748/rb00002533
+    版本记录: https://zenodo.org/records/24812398
+  license_note: Layered rights. Check which editorial contributions qualify for CC BY 4.0. Source texts and library images have separate terms.
+  version: 0.3.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00002533-v0.3.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00001282
+  status: published
+  summary_zh: 抄本按病候和主题编排，兼有汉字、正文假名及行旁书写，保留不同层次的阅读提示。
+  verified_at: '2026-12-27'
+  name: Main text and side writing in a medical notebook · Kyoto transcription
+  title_zh: 京都藏《永知英笔记》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812070
+  concept_doi: 10.5281/zenodo.24774091
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 永知英筆記(京都大學 RB00001282,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00001282
+  source_doi: 10.82748/rb00001282
+  shelfmark: エ/9
+  source_canvases: 26
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812070
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00001282
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001282/manifest.json
+    发布版本: https://github.com/poplolioi11/eichiei-hikki-kyoto-rb00001282/releases/tag/v0.3.0
+    馆藏 DOI: https://doi.org/10.82748/rb00001282
+    版本记录: https://zenodo.org/records/24812070
+  license_note: Layered rights. Check which editorial contributions qualify for CC BY 4.0. Source texts and library images have separate terms.
+  version: 0.3.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00001282-v0.3.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00005825
+  status: published
+  summary_zh: 书中记录原老柳的医谈与见闻。馆方著者栏列井村敦，检索时要区分讲述者和著录责任人。
+  verified_at: '2026-12-27'
+  name: Recorded teachings and cases with distinct attributions · Kyoto transcription
+  title_zh: 京都藏《老柳原先生医谈并治验》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812171
+  concept_doi: 10.5281/zenodo.24774109
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 老柳原先生醫談並治驗(京都大學 RB00005825,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00005825
+  source_doi: 10.82748/rb00005825
+  shelfmark: ロ/30
+  source_canvases: 45
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812171
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005825
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005825/manifest.json
+    发布版本: https://github.com/poplolioi11/roryugen-idan-chiken-kyoto-rb00005825/releases/tag/v0.3.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005825
+    版本记录: https://zenodo.org/records/24812171
+  license_note: Layered rights. Check which editorial contributions qualify for CC BY 4.0. Source texts and library images have separate terms.
+  version: 0.3.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00005825-v0.3.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00005402
+  status: published
+  summary_zh: 写本保留医事对谈、病例见闻和旁记。转录有少数略录栏，查引文时要回看对应书影。
+  verified_at: '2026-12-27'
+  name: Medical conversations and abbreviated passages · Kyoto transcription
+  title_zh: 京都藏《磨尼欠对谈录》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.24812712
+  concept_doi: 10.5281/zenodo.24774123
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  authors:
+  - Chen-Yu Chu
+  source_title: 磨尼欠對談錄(京都大學 RB00005402,寫本)轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00005402
+  source_doi: 10.82748/rb00005402
+  shelfmark: モ/6
+  source_canvases: 69
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24812712
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005402
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005402/manifest.json
+    发布版本: https://github.com/poplolioi11/monikke-taidanroku-kyoto-rb00005402/releases/tag/v0.3.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005402
+    版本记录: https://zenodo.org/records/24812712
+  license_note: Layered rights. Check which editorial contributions qualify for CC BY 4.0. Source texts and library images have separate terms.
+  version: 0.3.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - KYOTO-RB00005402-v0.3.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00005813
+  status: published
+  summary_zh: 井并显庵的写本兼用汉字、片假名、双行细注和行旁小字。封面另题《労際虚労門秘書》。
+  verified_at: '2026-12-27'
+  name: Double-line notes in an 1848 manuscript · Kyoto transcription
+  title_zh: 京都藏《労際虚労门》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.26
+  venue: Zenodo
+  doi: 10.5281/zenodo.25650674
+  concept_doi: 10.5281/zenodo.25650673
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 《労際虚労門》轉錄(京都大学附属図書館 富士川文庫,嘉永元年寫本)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00005813
+  source_doi: 10.82748/rb00005813
+  shelfmark: ロ/16
+  source_canvases: 41
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25650674
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005813
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005813/manifest.json
+    发布版本: https://github.com/poplolioi11/rosai-kyoromon-kyoto-rb00005813/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005813
+    版本记录: https://zenodo.org/records/25650674
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - rosai-kyoromon-kyoto-rb00005813-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00005860
+  status: published
+  summary_zh: 馆方著者栏仅写门人笔记。抄本记录医案和诊察见闻，正文夹片假名，栏上另有短注。
+  verified_at: '2026-12-27'
+  name: Medical cases recorded by an unnamed pupil · Kyoto transcription
+  title_zh: 京都藏《和田恭仲先生记闻》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.27
+  venue: Zenodo
+  doi: 10.5281/zenodo.25664080
+  concept_doi: 10.5281/zenodo.25664079
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 《和田恭仲先生記聞》轉錄(京都大学附属図書館 富士川文庫,年代未詳寫本)
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00005860
+  source_doi: 10.82748/rb00005860
+  shelfmark: ワ/32
+  source_canvases: 24
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25664080
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005860
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005860/manifest.json
+    发布版本: https://github.com/poplolioi11/wada-kyochu-sensei-kibun-kyoto-rb00005860/releases/tag/v0.2.0
+    馆藏 DOI: https://doi.org/10.82748/rb00005860
+    版本记录: https://zenodo.org/records/25664080
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.2.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - wada-kyochu-sensei-kibun-kyoto-rb00005860-v0.2.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00000936
+  status: published
+  summary_zh: 1679 年京都刊本，四册汉文带日文训点，涉及经穴、脉学、本草与《难经》解释。
+  verified_at: '2026-12-27'
+  name: Reading marks in four volumes of medical teaching · Kyoto transcription
+  title_zh: 京都藏《医教正意》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24711377
+  concept_doi: 10.5281/zenodo.24711376
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 醫教正意(1679)轉錄與訓點資料
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00000936
+  source_doi: 10.82748/rb00000936
+  shelfmark: イ/114
+  source_canvases: 215
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24711377
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000936
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000936/manifest.json
+    发布版本: https://github.com/poplolioi11/ikyo-seii-kyoto-rb00000936/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00000936
+    版本记录: https://zenodo.org/records/24711377
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - ikyo-seii-kyoto-rb00000936-v0.1.0.zip
+  related_ids:
+  - ds-fujikawa-digital
+- id: ds-kyoto-rb00019895
+  status: published
+  summary_zh: 画旁姓名和汉文赞辞记录编者对历代医家的评价。1687 年刊刻，此藏本另收次年序。
+  verified_at: '2026-12-27'
+  name: Portrait captions and eulogies of physicians · Kyoto transcription
+  title_zh: 京都藏《医仙图赞》转录本
+  type: dataset
+  section: 东亚传统医学
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24712118
+  concept_doi: 10.5281/zenodo.24712117
+  tags:
+  - classics
+  - east-asian-tm
+  - ancient-books
+  - ai-transcription
+  - ocr
+  authors:
+  - Chen-Yu Chu
+  source_title: 醫仙圖讃(1687–1688)圖讚轉錄
+  year_basis: 转录版本发布年，原书年代另查馆藏记录
+  library_record_id: RB00019895
+  source_doi: 10.82748/rb00019895
+  shelfmark: 7-01/イ/1
+  source_canvases: 31
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24712118
+    馆藏原书: https://rmda.kulib.kyoto-u.ac.jp/item/rb00019895
+    IIIF: https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00019895/manifest.json
+    发布版本: https://github.com/poplolioi11/isen-zusan-kyoto-rb00019895/releases/tag/v0.1.0
+    馆藏 DOI: https://doi.org/10.82748/rb00019895
+    版本记录: https://zenodo.org/records/24712118
+  license_note: The deposit lists CC BY 4.0. Check its scope for editorial contributions. Source texts and library images have separate terms.
+  version: 0.1.0
+  access_checked_at: '2026-12-27'
+  access: public-files
+  listed_files: 1
+  listed_file_names:
+  - isen-zusan-kyoto-rb00019895-v0.1.0.zip

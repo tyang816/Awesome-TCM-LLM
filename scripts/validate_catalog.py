@@ -152,6 +152,46 @@ def dataset_alias_matches(item: dict, target: dict | None) -> bool:
                 and all(type(n) is int and n > 0 for n in split.values()))
 
 
+def validate_kyoto_records(items: list[dict], errors: list[str]) -> None:
+    """Keep the library holding, deposited edition and edition family distinct."""
+    concepts = {}
+    for item in items:
+        key = item["id"]
+        if item.get("status") != "published" or not key.startswith(("ds-kyoto-", "expert-kyoto-rb")):
+            continue
+        urls = {u.lower().replace("/en/item/", "/item/") for u in item.get("links", {}).values()}
+        edition = key.startswith("ds-")
+        holdings = [item] if edition else item.get("holdings", [])
+        ids = [h.get("library_record_id") for h in holdings]
+        if not edition and (not ids or ids != item.get("holding_ids") or len(ids) != len(set(ids))):
+            errors.append(f"{key}: check grouped Kyoto holding identifiers")
+        for h in holdings:
+            rb = h.get("library_record_id", "")
+            if not re.fullmatch(r"RB\d{8}", rb):
+                errors.append(f"{key}: invalid Kyoto identifier")
+                continue
+            base = "https://rmda.kulib.kyoto-u.ac.jp/"
+            expected = {base + "item/" + rb.lower(), base + "iiif/metadata_manifest/" + rb.lower() + "/manifest.json"}
+            if not expected <= urls or h.get("source_doi") != "10.82748/" + rb.lower():
+                errors.append(f"{key}: check library DOI, catalogue and manifest against {rb}")
+            count = h.get("source_canvases")
+            if not h.get("shelfmark") or type(count) is not int or count < 1:
+                errors.append(f"{key}: missing shelfmark or canvas count for {rb}")
+        if not edition:
+            continue
+        doi = item.get("doi", "")
+        concept = item.get("concept_doi", "")
+        if (not item.get("version") or not re.fullmatch(r"10\.5281/zenodo\.\d+", concept)
+                or not re.fullmatch(r"10\.5281/zenodo\.\d+", doi)
+                or doi == concept or "https://doi.org/" + doi not in urls):
+            errors.append(f"{key}: check edition, DOI and Zenodo concept DOI")
+        if concept and concepts.setdefault(concept, key) != key:
+            errors.append(f"{key}: also indexed by {concepts[concept]} under the same concept DOI")
+        names = item.get("listed_file_names")
+        if names is not None and (not names or len(names) != len(set(names)) or len(names) != item.get("listed_files")):
+            errors.append(f"{key}: check deposited file names and count")
+
+
 def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
     """A publication can appear under only one record, including cross-border variants."""
     owners = {}
@@ -381,6 +421,7 @@ def main() -> int:
 
     validate_publications(items, errors)
     validate_related_ids(items, errors)
+    validate_kyoto_records(items, errors)
     item_ids = set(ids)
     missing_i18n = sorted(
         item["id"] for item in items
