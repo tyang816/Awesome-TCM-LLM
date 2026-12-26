@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 544 份人物档案。已单列 168 份校方导师依据，其中博士生导师 86 份、硕士生导师 82 份。每人只列一个核到的层次，可能还具备其他资格。
+共 584 份人物档案。已单列 191 份校方导师依据，其中博士生导师 109 份、硕士生导师 82 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击下表姓名查看导师依据。机构按人物档案归类，实际招生单位可能不同。历史资料不代表当前在岗或当年有招生名额。
 
 <details>
-<summary>按地区和机构查看 168 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 191 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | 甘肃 | 甘肃中医药大学药学院 | [任远](https://yxx.gszy.edu.cn/show/id/1315.html) · [晋玲](https://yxx.gszy.edu.cn/show/id/1339.html) · [李成义](https://yxx.gszy.edu.cn/show/id/1376.html) · [李越峰](https://yxx.gszy.edu.cn/show/id/1292.html) · [王引权](https://yxx.gszy.edu.cn/show/id/1362.html) · [邓毅](https://yxx.gszy.edu.cn/show/id/1279.html) · [邵晶](https://yxx.gszy.edu.cn/show/id/2612.html) · [邸多隆](https://yxx.gszy.edu.cn/show/id/1561.html) · [郭玫](https://yxx.gszy.edu.cn/show/id/1393.html) · [靳晓杰](https://yxx.gszy.edu.cn/html/cid/83.html?page=1) · [魏舒畅](https://yxx.gszy.edu.cn/show/id/1568.html) | — |
 | 青海 | 青海大学 | [仁青东主](https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm) · [李先加](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm) · [贡却坚赞](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm) | [普措多杰](https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm) · [索南才旦](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm) |
 | 新疆 | 新疆大学 | — | [夏静静](https://imm.xju.edu.cn/info/1059/1372.htm) |
+| 澳门 | 澳门科技大学 | [于丽丽](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [于希](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) · [伍建林](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [吴其标](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [孙志广](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [张康](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [徐友华](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李健维](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李婷](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李煜](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [杨观虎](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [梁秋语](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [武密山](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [王珏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [罗培](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [范竞](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [蒙梓棋](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [邵乐](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈卫平](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈敏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [韩子天](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [颜培宇](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [黄琛](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) | — |
 
 </details>
 
@@ -1140,17 +1141,38 @@
 
 <a name="catalog-topic-33"></a>
 
-## 澳门（4）
+## 澳门（25）
+
+### 澳门科技大学（23）
+
+- **韩子天** 澳门科技大学教授。药食同源方剂推荐大模型 TCM-DS 的通讯作者。 [澳门科技大学] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[主页](https://fie.must.edu.mo/id-848/person/view/id-448.html)] [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/CV_HON_CHI_TIN.pdf)]
+- **李婷** 澳门科技大学中药质量研究国家重点实验室教授、人工智能跨学科应用研究院副院长。把人工智能用于中药机制和药物发现。 [澳门科技大学] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[简介](https://wm-fs2.must.edu.mo/group1/M00/0B/62/rBCDo2ohKsOAL4esAAMyNfTO-Ng912.pdf)] [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/LiTing_TC.pdf)]
+- **范竞** 将动态生理信号的复杂度分析和人工智能用于中医体质研究，也研究针灸与慢性疼痛。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0A/E1/rBCDo2nhrxeAIfkRAAa6f0aC0yM975.pdf)]
+- **李煜** 用机器学习研究方剂选药规律，另有针药结合与澳门中医药文化传播方向。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0B/CB/rBCDo2pde7OADWJPAASQXfp4SeY388.pdf)]
+- **张康** 校方博士名录列出人工智能与遗传学等方向。适合查找中医药学院中从事跨学科计算研究的团队。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/06/8C/rBCDpGbw7u2AdEPSAAfB172fWr8165.pdf)]
+- **于希** 中药学博士项目列出人工智能辅助的中药质量快速评价，也涉及质量安全与递送体系。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)]
+- **梁秋语** 研究中医药理论的跨文化翻译和传播实践。适合从概念翻译角度查找双语中医术语研究。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/LiangQiuYu_TC.pdf)]
+- **于丽丽** 研究辨证方法、体质与慢性病防治。可从校方目录查看中医学和中西医结合两个项目的方向描述。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E4%BA%8E%E4%B8%BD%E4%B8%BDCV.pdf)]
+- **王珏** 研究中西医结合内科和循证医学，校方还列出肿瘤耐药相关课题。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0C/1C/rBCDo2qRTbOAUeDmAAVvVyshIEA975.pdf)]
+- **伍建林** 研究药食同源材料的成分分析和功能评价，也关注疾病诊断与代谢研究中的分析方法。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/08/AD/rBCDo2iHOuCAN4pkAAd_iiccGOI779.pdf)]
+- **孙志广** 围绕消化系统疾病开展中西医结合研究，兼顾临床问题和中药药效物质研究。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E5%AD%99%E5%BF%97%E5%B9%BF%E5%B1%A5%E5%8E%86-%E7%B0%A1.pdf)]
+- **吴其标** 研究胸肺疾病和肿瘤的中西医结合问题，校方同时列出临床和实验研究方向。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0B/01/rBCDo2nxXZ2AbjznAAWNQuOr8Xk806.pdf)]
+- **陈卫平** 关注中药药性和配伍规律，兼有中医学基础和中西医结合研究方向。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)]
+- **杨观虎** 主要线索是针灸镇痛研究。读者可从博士课程名录追查院系与研究方向。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E6%9D%A8%E8%A7%82%E8%99%8E%E5%B1%A5%E5%8E%86-%E7%B0%A1.pdf)]
+- **颜培宇** 研究针灸与机体调节的关系，也关注中药复方与肿瘤相关研究。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E9%A1%8F%E5%9F%B9%E5%AE%87.pdf)]
+- **陈敏** 研究针灸的临床效果及机制，同时关注经典方药的肿瘤研究。请按院校和项目区分同名作者。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0A/FC/rBCDpGnvKtiAe003AAmEfWowqRY406.pdf)]
+- **武密山** 关注复方开发和临床转化，涉及心脑血管疾病与风湿骨病。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/WuMiShan_TC.pdf)]
+- **徐友华** 研究中药与糖尿病并发症，以及天然药物在心脑血管疾病中的相关问题。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0B/AF/rBCDpGpPDVGAGfFiAAieNceM8H4034.pdf)]
+- **罗培** 关注中药与缺血性心脏病研究，校方也列出可视化方法在药物研究中的应用。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/05/A5/rBCDpGaYfxSAFQ_FAAPc8cVBoFs695.pdf)]
+- **李健维** 研究中西药制剂和中药超分子体系，适合查找药剂学方向的博士项目。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)]
+- **邵乐** 院校将研究方向列为中医药与重大内科疾病。具体病种和在研课题需再查近期成果。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86-%E9%82%B5%E4%B9%90.pdf)]
+- **黄琛** 研究高通量数据分析及肿瘤预后特征。校方中药学名录亦用繁体姓氏“黃”。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/HuangChen_%E7%B0%A1.pdf)]
+- **蒙梓棋** 中医学博士名录列出认知、行为与神经药理学方向，涉及早年经历与神经科学的交叉研究。 [澳门科技大学中医药学院] [博导 · 2026-12-26](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/Olivia_Monteiro_CHN_ENG_CV_SP.pdf)]
 
 ### 澳门大学（2）
 
 - **路嘉宏** 澳门大学中华医药研究院副教授、副院长。用人工智能筛选抗阿尔茨海默病的中药小分子。 [澳门大学中华医药研究院] [[新闻](https://www.um.edu.mo/zh-hant/news-and-press-releases/presss-release/detail/63849/)]
 - **胡元佳** 澳门大学中华医药研究院教授。用网络药理鉴定中药质控标志物，并用神经网络生成分子库。 [澳门大学中华医药研究院] [[主页](https://repository.um.edu.mo/profile/yuanjiahu)]
-
-### 澳门科技大学（2）
-
-- **韩子天** 澳门科技大学教授。药食同源方剂推荐大模型 TCM-DS 的通讯作者。 [澳门科技大学] [[主页](https://fie.must.edu.mo/id-848/person/view/id-448.html)]
-- **李婷** 澳门科技大学中药质量研究国家重点实验室教授、人工智能跨学科应用研究院副院长。把人工智能用于中药机制和药物发现。 [澳门科技大学] [[简介](https://wm-fs2.must.edu.mo/group1/M00/0B/62/rBCDo2ohKsOAL4esAAMyNfTO-Ng912.pdf)]
 
 <a name="catalog-topic-34"></a>
 
@@ -1174,12 +1196,16 @@
 
 <a name="catalog-topic-35"></a>
 
-## 日本（4）
+## 日本（10）
 
-### 千叶大学（2）
+### 千叶大学（6）
 
 - **中口俊哉** 千叶大学前沿医工学中心教授，研究医疗图像分析。校方访谈展示了团队开发的 TIAS 舌象采集装置及舌色分析工作。 [千叶大学前沿医工学中心] [[主页](https://www.cfme.chiba-u.jp/en/staff/detail.php?index=nakaguchi)] [[论坛](https://www.m.chiba-u.jp/class/wakan/tongue2021/)] [[舌诊设备](https://www.cn.chiba-u.jp/story_230104/)]
 - **并木隆雄** 千叶大学特任教授。主持汉方舌诊图像研究，推动舌诊相关国际标准。 [千叶大学] [[主页](https://www.m.chiba-u.jp/class/wakan/outline/staff.html)] [[论坛](https://www.m.chiba-u.jp/class/wakan/tongue2021/)]
+- **平崎能郎** 和汉诊疗学副教授，校方列有汉方专科与指导医经历及肿瘤相关生药研究方向。临床指导医称号与研究生招生资格分开核查。 [日本千叶大学和汉诊疗学讲座] [[团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html)]
+- **齋藤江里子** 校方列为特任助教，具有外科与小儿外科专科背景。可从科室页面核对和汉诊疗团队成员及经历。 [日本千叶大学和汉诊疗学讲座] [[团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html)]
+- **鈴木昌彦** 校方经历列有前沿医工学中心与骨科背景，2025 年列入和汉诊疗科。可追踪医工交叉与康复研究。 [日本千叶大学和汉诊疗学讲座] [[团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html)]
+- **根津雅彦** 科室公开经历涵盖血液肿瘤科与和汉诊疗科，可从团队名录核对转入时间。 [日本千叶大学和汉诊疗学讲座] [[团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html)]
 
 ### 东北大学（1）
 
@@ -1189,9 +1215,35 @@
 
 - **川锅伊晃** 北里大学北里研究所医院副部长。用机器学习量化汉方舌象，并建立健康人舌象数据库。 [北里大学北里研究所医院] [[主页](https://nrid.nii.ac.jp/en/nrid/1000040445523/)]
 
+### 富山大学和漢医薬学総合研究所（1）
+
+- **小泉桂一** 富山。富山大学和汉医药学综合研究所教授。研究所官方个人页写明：英文名为 Koizumi Keiichi；所属研究開発部门・未病分野／产官学连携部门；专门分野为和汉医药学、生物制剂学、未病学；学位为博士（药学）。 [富山大学和漢医薬学総合研究所] [[主页](https://www.inm.u-toyama.ac.jp/resercher/koizumi/)] [[研究者档案](https://u-toyama.elsevierpure.com/ja/persons/keiichi-koizumi)]
+
+### 東海大学医学部（1）
+
+- **野上達也** 神奈川。東海大学医学部専門診療学系漢方医学教授、博士（医学）。学校官方教員・研究者ガイド写明：研究关键词为传统医学、漢方医学；日本东洋医学会理事、和汉医药学会理事。学部漢方医学科室介绍页写明：1973年生，1998年毕业于富山医科药科大学医学部，2010年获博士学位，2020年任准教授，2025年任教授；为日本东洋医学会漢方专门医・指导医。 [東海大学医学部] [[主页](https://www.u-tokai.ac.jp/facultyguide/faculty/4480/)] [[研究科](https://www.med.u-tokai.ac.jp/grad_school/teacher/nogami_tatsuya/)] [[科室](https://kampo.med.u-tokai.ac.jp/staff.html)]
+
 <a name="catalog-topic-36"></a>
 
-## 韩国（6）
+## 韩国（21）
+
+### 韩国韩医学研究院（15）
+
+- **소지호** 成果页列有使用机器学习分析中药研究数据的工作，也涉及四象体质与健康评估设备。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1387?d=D00071&mid=a20103020402)]
+- **손윤희** 关注聊天机器人如何采集日常健康记录。成果包括睡眠日志与穿戴设备数据对照，以及韩医数据去标识化研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10062?d=D00072&mid=a20103020502)]
+- **김지혜** 成果涉及舌象特征在一天中的变化与桡动脉脉搏波。适合追踪采集时间对数字化四诊研究的影响。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1462?d=D00071&mid=a20103020402)]
+- **성보석** 研究成果覆盖韩药材数据库和移动采集工具，也涉及将传统知识引入 K-herb 网络分析系统。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1109?d=D00072&mid=a20103020502)]
+- **이명구** 可从成果页追踪东北亚传统药材数据库 TM-MC 2.0 及成分信息的计算研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10117?d=D00072&mid=a20103020502)]
+- **김대혁** 研究目录列有舌体和舌苔颜色参考标准及韩医数据集建设，适合查找颜色测量和标注的依据。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1918?d=D00071&mid=a20103020402)]
+- **전영주** 研究脉搏波测量和信号分析，成果页可查动脉波形研究及脉象相关分类工作。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0851?d=D00071&mid=a20103020402)]
+- **안은경** 涉及电子病历中的用药记录分析、四象体质与睡眠研究，以及基于真实世界数据的研究方法。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10245?d=D00072&mid=a20103020502)]
+- **예상준** 研究成果包括文献中的方剂与疾病关系标注语料，以及用深度学习预测研究证据等级。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502)]
+- **구현희** 从韩文医学古籍与文献史切入，研究包括用韩文字母记录的传统医学文本。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0873?d=D00072&mid=a20103020502)]
+- **서수민** 关注基于诊断和辨证信息的多模态模拟患者，另有聊天机器人睡眠记录和个人健康数据研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1290?d=D00072&mid=a20103020502)]
+- **김근호** 用光流研究舌体运动随时间的变化，也研究舌象的昼夜变化与图像颜色条件。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402)]
+- **장현철** 从文献关系抽取到 TM-MC 2.0 药材数据库，另有对话式健康日志采集研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0698?d=D00072&mid=a20103020502)]
+- **김철** 研究韩药材信息追踪、传统处方文献证据整理及 K-herb 网络分析系统。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0409?d=D00072&mid=a20103020502)]
+- **정창진** 成果包括结合影像和自主神经指标的机器学习研究，以及桡动脉脉搏测量变异因素分析。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202)]
 
 ### 庆熙大学（3）
 
@@ -1242,7 +1294,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（18）
+## 其他（16）
 
 ### Western Sydney University（6）
 
@@ -1273,10 +1325,6 @@
 
 - **白伟民** 安顿健康创始人、董事长。发布七诊合参中医机器人和中医大模型。 [安顿健康] [[新闻](https://www.xinhuanet.com/finance/20260720/f6a8625c1be4412d9c311a232c7a35fa/c.html)]
 
-### 富山大学和漢医薬学総合研究所（1）
-
-- **小泉桂一** 富山。富山大学和汉医药学综合研究所教授。研究所官方个人页写明：英文名为 Koizumi Keiichi；所属研究開発部门・未病分野／产官学连携部门；专门分野为和汉医药学、生物制剂学、未病学；学位为博士（药学）。 [富山大学和漢医薬学総合研究所] [[主页](https://www.inm.u-toyama.ac.jp/resercher/koizumi/)] [[研究者档案](https://u-toyama.elsevierpure.com/ja/persons/keiichi-koizumi)]
-
 ### 広島大学病院漢方診療センター（1）
 
 - **小川恵子** 广岛。広島大学病院漢方診療センター教授，学位为名古屋大学博士（医学）。学校研究者総覧官方页写明英文名 KEIKO OGAWA，Last Updated :2026/11/05；页面列出2026年本科及硕士、博士课程授课任务。 [広島大学病院漢方診療センター] [[主页](https://seeds.office.hiroshima-u.ac.jp/profile/ja.bae84918205fbaba520e17560c007669.html)] [[研究室](https://www.hiroshima-u.ac.jp/med/research/lab/hospital/Kampo_Medicine)]
@@ -1284,9 +1332,5 @@
 ### 智赋岐黄（1）
 
 - **李坤** 智赋岐黄创始人、董事长。负责四诊仪和天功中医人工智能大模型。 [智赋岐黄] [[新闻](http://business.china.com.cn/2025-12/16/content_43307776.shtml)]
-
-### 東海大学医学部（1）
-
-- **野上達也** 神奈川。東海大学医学部専門診療学系漢方医学教授、博士（医学）。学校官方教員・研究者ガイド写明：研究关键词为传统医学、漢方医学；日本东洋医学会理事、和汉医药学会理事。学部漢方医学科室介绍页写明：1973年生，1998年毕业于富山医科药科大学医学部，2010年获博士学位，2020年任准教授，2025年任教授；为日本东洋医学会漢方专门医・指导医。 [東海大学医学部] [[主页](https://www.u-tokai.ac.jp/facultyguide/faculty/4480/)] [[研究科](https://www.med.u-tokai.ac.jp/grad_school/teacher/nogami_tatsuya/)] [[科室](https://kampo.med.u-tokai.ac.jp/staff.html)]
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

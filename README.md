@@ -2,7 +2,7 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,535 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,575 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | **找数据** | [完整目录 283](wiki/Datasets.md) · [版本与访问 205](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 135](wiki/Models.md) · [中医权重入口 39](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
-| **找导师** | [按地区与机构 544](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **找导师** | [按地区与机构 584](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 146](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 7](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
@@ -314,13 +314,13 @@
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 544 份人物档案，其中 168 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 584 份人物档案，其中 191 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 
 | 分类 | 人数 |
 | --- | ---: |
-| 高校 | 450 |
+| 高校 | 490 |
 | 产业 | 47 |
 | 医院 | 47 |
 
@@ -360,14 +360,14 @@
 | 宁夏 | 6 |
 | 新疆 | 3 |
 | 香港 | 11 |
-| 澳门 | 4 |
+| 澳门 | 25 |
 | 台湾 | 7 |
-| 日本 | 4 |
-| 韩国 | 6 |
+| 日本 | 10 |
+| 韩国 | 21 |
 | 新加坡 | 3 |
 | 美国 | 1 |
 | 澳大利亚 | 1 |
-| 其他 | 18 |
+| 其他 | 16 |
 
 
 </details>

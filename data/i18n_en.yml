@@ -7561,3 +7561,203 @@ pat-kr101265849b1:
   summary_en: A grid overlay on the preview guides positioning during capture. The document describes alignment before recording, a separate stage from later image cropping.
   orgs_en:
   - Korea Institute of Oriental Medicine
+person-fan-jing-must:
+  name_en: Fan Jing
+  summary_en: Studies AI and physiological signal complexity for constitution analysis, alongside acupuncture and chronic pain.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-li-yu-must:
+  name_en: Li Yu
+  summary_en: Studies patterns in formula composition with machine learning, integrated acupuncture research and the communication of TCM culture in Macao.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-zhang-kang-must:
+  name_en: Zhang Kang
+  summary_en: The doctoral roster lists AI and genetics. The profile is an entry point to interdisciplinary computational work within the faculty.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-yu-xi-must:
+  name_en: Yu Xi
+  summary_en: The doctoral programme lists AI-assisted rapid quality assessment of Chinese medicines, safety and delivery systems.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-liang-qiuyu-must:
+  name_en: Liang Qiuyu
+  summary_en: Studies the translation and communication of Chinese medicine theory across cultures, relevant to bilingual terminology research.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-yu-lili-must:
+  name_en: Yu Lili
+  summary_en: Studies pattern identification, constitution and chronic disease research. The linked doctoral rosters describe the programme contexts.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-wang-jue-must:
+  name_en: Wang Jue
+  summary_en: Works on integrative internal medicine and evidence-based research, with cancer treatment resistance among the listed topics.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-wu-jianlin-must:
+  name_en: Wu Jianlin
+  summary_en: Studies composition and evaluation of materials used as both foods and medicines, with related work in analytical methods and metabolism.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-sun-zhiguang-must:
+  name_en: Sun Zhiguang
+  summary_en: Combines clinical research on digestive conditions with studies of the constituents of Chinese medicines.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-wu-qibiao-must:
+  name_en: Wu Qibiao
+  summary_en: Works on integrative approaches to thoracic disease and oncology, with clinical and experimental research listed by the faculty.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-chen-weiping-must:
+  name_en: Chen Weiping
+  summary_en: Studies traditional medicinal properties and formula combinations across Chinese and integrative medicine.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-yang-guanhu-must:
+  name_en: Yang Guanhu
+  summary_en: The doctoral programme lists acupuncture and pain research. The directory provides the faculty and programme context.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-yan-peiyu-must:
+  name_en: Yan Peiyu
+  summary_en: Studies acupuncture and physiological regulation alongside research on complex herbal formulas in oncology.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-chen-min-must:
+  name_en: Chen Min
+  summary_en: Studies acupuncture outcomes and mechanisms and classical formulas in oncology. Use affiliation and programme to disambiguate the name.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-wu-mishan-must:
+  name_en: Wu Mishan
+  summary_en: Works on translating multi-herb formulas into clinical research in cardiovascular, cerebrovascular and rheumatic conditions.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-xu-youhua-must:
+  name_en: Xu Youhua
+  summary_en: Studies Chinese medicines in diabetes complications and natural products in cardiovascular and cerebrovascular research.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-luo-pei-must:
+  name_en: Luo Pei
+  summary_en: Studies Chinese medicines in ischaemic heart disease. The faculty also lists visualisation methods in drug research.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-li-jianwei-must:
+  name_en: Li Jianwei
+  summary_en: Works on pharmaceutical formulations and supramolecular systems in Chinese medicine.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-shao-le-must:
+  name_en: Shao Le
+  summary_en: The faculty lists Chinese medicine and major internal medicine conditions. Specific projects need confirmation from recent publications.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-huang-chen-must:
+  name_en: Huang Chen
+  summary_en: Studies large-scale data analysis and prognostic features in oncology. The faculty also uses the traditional surname character 黃.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-meng-ziqi-must:
+  name_en: Meng Ziqi
+  summary_en: The doctoral roster lists cognitive and behavioural neuroscience, neuropharmacology and the study of early life experiences.
+  orgs_en:
+  - Faculty of Chinese Medicine, Macau University of Science and Technology
+person-kiom-1387:
+  name_en: Ji Ho So
+  summary_en: The publication list covers machine learning applied to herbal medicine research, Sasang constitution and assessment devices.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-10062:
+  name_en: Yun Hee Son
+  summary_en: Studies chatbot collection of daily health records. Listed work compares sleep logs with wearable measurements and addresses de-identification of Korean medicine records.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-1462:
+  name_en: Jihye Kim
+  summary_en: Listed studies examine daily variation in tongue features and radial pulse waves, relevant to the timing of digital measurements.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-1109:
+  name_en: Bo Seok Seong
+  summary_en: The institute links work on medicinal material databases, mobile collection tools and the integration of traditional knowledge in K-herb network analysis.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-10117:
+  name_en: Myung Ku Lee
+  summary_en: The institute lists work on the TM-MC 2.0 database for Northeast Asian medicinal materials and computational study of constituent information.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-1918:
+  name_en: Dae Hyeok Kim
+  summary_en: The listed work includes reference standards for tongue body and coating colours and development of Korean medicine datasets.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-0851:
+  name_en: Young Ju Jeon
+  summary_en: Works on pulse waveform measurement and analysis. The institute lists arterial signal studies and classification research.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-10245:
+  name_en: Eun Kyoung Ahn
+  summary_en: The listed work covers medication records, Sasang constitution and sleep research, and real-world evidence methods.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-0699:
+  name_en: Sang Jun Yea
+  summary_en: The institute lists an annotated corpus of formula and disease relations and a deep learning model for predicting research evidence levels.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-0873:
+  name_en: Hyun Hee Ku
+  summary_en: Studies the history of Korean texts, including a medical classic recorded in the vernacular script.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-1290:
+  name_en: Su Min Seo
+  summary_en: The research list includes multimodal simulated patients with pattern information, chatbot sleep logs and person-generated health data.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-0553:
+  name_en: Keun Ho Kim
+  summary_en: Studies tongue motion over time with optical flow, daily variation in tongue features and image colour conditions.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-0698:
+  name_en: Hyun Chul Jang
+  summary_en: Listed work spans relation extraction, the TM-MC 2.0 database and collection of daily health records using conversational tools.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-0409:
+  name_en: Chul Kim
+  summary_en: Studies traceability of medicinal materials, literature evidence for traditional formulas and the K-herb network analysis system.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-1237:
+  name_en: Chang Jin Jung
+  summary_en: Listed studies combine imaging and autonomic measurements in prediction research and analyse variation in radial pulse measurements.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-chiba-yoshiro-hirasaki:
+  name_en: Yoshiro Hirasaki
+  summary_en: An associate professor with Kampo clinical training responsibilities and a focus on crude drug research in oncology. Clinical instruction does not establish graduate supervision.
+  orgs_en:
+  - Department of Japanese Oriental Medicine, Chiba University
+person-chiba-eriko-saito:
+  name_en: Eriko Saito
+  summary_en: A specially appointed assistant professor with surgical and paediatric surgery training on the Kampo department roster.
+  orgs_en:
+  - Department of Japanese Oriental Medicine, Chiba University
+person-chiba-masahiko-suzuki:
+  name_en: Masahiko Suzuki
+  summary_en: The biography connects orthopaedics and rehabilitation with the Center for Frontier Medical Engineering and a 2025 appointment in Kampo care.
+  orgs_en:
+  - Department of Japanese Oriental Medicine, Chiba University
+person-chiba-masahiko-nezu:
+  name_en: Masahiko Nezu
+  summary_en: The department biography documents work in haematological oncology and the transition to Kampo care.
+  orgs_en:
+  - Department of Japanese Oriental Medicine, Chiba University

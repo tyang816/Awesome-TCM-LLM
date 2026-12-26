@@ -57,6 +57,13 @@ class PaperIdentityTests(unittest.TestCase):
 
 
 
+class InstitutionTests(unittest.TestCase):
+    def test_research_institute_and_japanese_university_regions(self):
+        for name, region in [("韩国韩医学研究院", "韩国"), ("富山大学和漢医薬学総合研究所", "日本"),
+                             ("澳门科技大学中医药学院", "澳门"), ("東海大学医学部", "日本")]:
+            self.assertEqual(build_readme._region_of([name], ""), region)
+
+
 class DatasetReviewTests(unittest.TestCase):
     def test_missing_fields_count_distinct_records_and_preserve_source(self):
         entry = dict(id="a", name="A | B", links={"数据集": "https://example.org/a"})

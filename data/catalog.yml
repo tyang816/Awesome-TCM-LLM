@@ -17273,8 +17273,15 @@ items:
   - university
   links:
     主页: https://fie.must.edu.mo/id-848/person/view/id-448.html
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/CV_HON_CHI_TIN.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
 - id: person-lu-jiahong
   name: 路嘉宏
   type: person
@@ -18648,8 +18655,15 @@ items:
   - university
   links:
     简介: https://wm-fs2.must.edu.mo/group1/M00/0B/62/rBCDo2ohKsOAL4esAAMyNfTO-Ng912.pdf
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/LiTing_TC.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
 - id: person-xu-dong-missouri
   name: 徐东
   type: person
@@ -43318,3 +43332,801 @@ items:
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
   orgs:
   - 韩国韩医学研究院
+- id: person-fan-jing-must
+  name: 范竞
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 将动态生理信号的复杂度分析和人工智能用于中医体质研究，也研究针灸与慢性疼痛。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/0A/E1/rBCDo2nhrxeAIfkRAAa6f0aC0yM975.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-li-yu-must
+  name: 李煜
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 用机器学习研究方剂选药规律，另有针药结合与澳门中医药文化传播方向。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/0B/CB/rBCDo2pde7OADWJPAASQXfp4SeY388.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-zhang-kang-must
+  name: 张康
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 校方博士名录列出人工智能与遗传学等方向。适合查找中医药学院中从事跨学科计算研究的团队。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/06/8C/rBCDpGbw7u2AdEPSAAfB172fWr8165.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-yu-xi-must
+  name: 于希
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 中药学博士项目列出人工智能辅助的中药质量快速评价，也涉及质量安全与递送体系。
+  tags:
+  - supervisor
+  - university
+  links:
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-liang-qiuyu-must
+  name: 梁秋语
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究中医药理论的跨文化翻译和传播实践。适合从概念翻译角度查找双语中医术语研究。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/LiangQiuYu_TC.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-yu-lili-must
+  name: 于丽丽
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究辨证方法、体质与慢性病防治。可从校方目录查看中医学和中西医结合两个项目的方向描述。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/%E4%BA%8E%E4%B8%BD%E4%B8%BDCV.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-wang-jue-must
+  name: 王珏
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究中西医结合内科和循证医学，校方还列出肿瘤耐药相关课题。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/0C/1C/rBCDo2qRTbOAUeDmAAVvVyshIEA975.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-wu-jianlin-must
+  name: 伍建林
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究药食同源材料的成分分析和功能评价，也关注疾病诊断与代谢研究中的分析方法。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/08/AD/rBCDo2iHOuCAN4pkAAd_iiccGOI779.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-sun-zhiguang-must
+  name: 孙志广
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 围绕消化系统疾病开展中西医结合研究，兼顾临床问题和中药药效物质研究。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/%E5%AD%99%E5%BF%97%E5%B9%BF%E5%B1%A5%E5%8E%86-%E7%B0%A1.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-wu-qibiao-must
+  name: 吴其标
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究胸肺疾病和肿瘤的中西医结合问题，校方同时列出临床和实验研究方向。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/0B/01/rBCDo2nxXZ2AbjznAAWNQuOr8Xk806.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-chen-weiping-must
+  name: 陈卫平
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 关注中药药性和配伍规律，兼有中医学基础和中西医结合研究方向。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-yang-guanhu-must
+  name: 杨观虎
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 主要线索是针灸镇痛研究。读者可从博士课程名录追查院系与研究方向。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/%E6%9D%A8%E8%A7%82%E8%99%8E%E5%B1%A5%E5%8E%86-%E7%B0%A1.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-yan-peiyu-must
+  name: 颜培宇
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究针灸与机体调节的关系，也关注中药复方与肿瘤相关研究。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/%E9%A1%8F%E5%9F%B9%E5%AE%87.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-chen-min-must
+  name: 陈敏
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究针灸的临床效果及机制，同时关注经典方药的肿瘤研究。请按院校和项目区分同名作者。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/0A/FC/rBCDpGnvKtiAe003AAmEfWowqRY406.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-wu-mishan-must
+  name: 武密山
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 关注复方开发和临床转化，涉及心脑血管疾病与风湿骨病。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/WuMiShan_TC.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-xu-youhua-must
+  name: 徐友华
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究中药与糖尿病并发症，以及天然药物在心脑血管疾病中的相关问题。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/0B/AF/rBCDpGpPDVGAGfFiAAieNceM8H4034.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-luo-pei-must
+  name: 罗培
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 关注中药与缺血性心脏病研究，校方也列出可视化方法在药物研究中的应用。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://wm-fs2.must.edu.mo/group1/M00/05/A5/rBCDpGaYfxSAFQ_FAAPc8cVBoFs695.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-li-jianwei-must
+  name: 李健维
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究中西药制剂和中药超分子体系，适合查找药剂学方向的博士项目。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-shao-le-must
+  name: 邵乐
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 院校将研究方向列为中医药与重大内科疾病。具体病种和在研课题需再查近期成果。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86-%E9%82%B5%E4%B9%90.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-huang-chen-must
+  name: 黄琛
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究高通量数据分析及肿瘤预后特征。校方中药学名录亦用繁体姓氏“黃”。
+  tags:
+  - supervisor
+  - university
+  links:
+    中西医结合博士名录: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/HuangChen_%E7%B0%A1.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-meng-ziqi-must
+  name: 蒙梓棋
+  type: person
+  section: 高校
+  orgs:
+  - 澳门科技大学中医药学院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 中医学博士名录列出认知、行为与神经药理学方向，涉及早年经历与神经科学的交叉研究。
+  tags:
+  - supervisor
+  - university
+  links:
+    中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+    中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
+    校方资料: https://www.must.edu.mo/images/FC/files/Olivia_Monteiro_CHN_ENG_CV_SP.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  supervision_source: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
+  supervision_level: doctoral
+  supervision_checked_at: '2026-12-26'
+- id: person-kiom-1387
+  name: 소지호
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 成果页列有使用机器学习分析中药研究数据的工作，也涉及四象体质与健康评估设备。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/1387?d=D00071&mid=a20103020402
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-10062
+  name: 손윤희
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 关注聊天机器人如何采集日常健康记录。成果包括睡眠日志与穿戴设备数据对照，以及韩医数据去标识化研究。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/10062?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-1462
+  name: 김지혜
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 成果涉及舌象特征在一天中的变化与桡动脉脉搏波。适合追踪采集时间对数字化四诊研究的影响。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/1462?d=D00071&mid=a20103020402
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-1109
+  name: 성보석
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究成果覆盖韩药材数据库和移动采集工具，也涉及将传统知识引入 K-herb 网络分析系统。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/1109?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-10117
+  name: 이명구
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 可从成果页追踪东北亚传统药材数据库 TM-MC 2.0 及成分信息的计算研究。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/10117?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-1918
+  name: 김대혁
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究目录列有舌体和舌苔颜色参考标准及韩医数据集建设，适合查找颜色测量和标注的依据。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/1918?d=D00071&mid=a20103020402
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-0851
+  name: 전영주
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究脉搏波测量和信号分析，成果页可查动脉波形研究及脉象相关分类工作。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/0851?d=D00071&mid=a20103020402
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-10245
+  name: 안은경
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 涉及电子病历中的用药记录分析、四象体质与睡眠研究，以及基于真实世界数据的研究方法。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/10245?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-0699
+  name: 예상준
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究成果包括文献中的方剂与疾病关系标注语料，以及用深度学习预测研究证据等级。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-0873
+  name: 구현희
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 从韩文医学古籍与文献史切入，研究包括用韩文字母记录的传统医学文本。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/0873?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-1290
+  name: 서수민
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 关注基于诊断和辨证信息的多模态模拟患者，另有聊天机器人睡眠记录和个人健康数据研究。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/1290?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-0553
+  name: 김근호
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 用光流研究舌体运动随时间的变化，也研究舌象的昼夜变化与图像颜色条件。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-0698
+  name: 장현철
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 从文献关系抽取到 TM-MC 2.0 药材数据库，另有对话式健康日志采集研究。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/0698?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-0409
+  name: 김철
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 研究韩药材信息追踪、传统处方文献证据整理及 K-herb 网络分析系统。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/0409?d=D00072&mid=a20103020502
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-kiom-1237
+  name: 정창진
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 成果包括结合影像和自主神经指标的机器学习研究，以及桡动脉脉搏测量变异因素分析。
+  tags:
+  - researcher
+  - university
+  links:
+    研究院成果页: https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-chiba-yoshiro-hirasaki
+  name: 平崎能郎
+  type: person
+  section: 高校
+  orgs:
+  - 日本千叶大学和汉诊疗学讲座
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 和汉诊疗学副教授，校方列有汉方专科与指导医经历及肿瘤相关生药研究方向。临床指导医称号与研究生招生资格分开核查。
+  tags:
+  - researcher
+  - university
+  links:
+    团队名录: https://www.m.chiba-u.jp/class/wakan/outline/staff.html
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-chiba-eriko-saito
+  name: 齋藤江里子
+  type: person
+  section: 高校
+  orgs:
+  - 日本千叶大学和汉诊疗学讲座
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 校方列为特任助教，具有外科与小儿外科专科背景。可从科室页面核对和汉诊疗团队成员及经历。
+  tags:
+  - researcher
+  - university
+  links:
+    团队名录: https://www.m.chiba-u.jp/class/wakan/outline/staff.html
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-chiba-masahiko-suzuki
+  name: 鈴木昌彦
+  type: person
+  section: 高校
+  orgs:
+  - 日本千叶大学和汉诊疗学讲座
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 校方经历列有前沿医工学中心与骨科背景，2025 年列入和汉诊疗科。可追踪医工交叉与康复研究。
+  tags:
+  - researcher
+  - university
+  links:
+    团队名录: https://www.m.chiba-u.jp/class/wakan/outline/staff.html
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+- id: person-chiba-masahiko-nezu
+  name: 根津雅彦
+  type: person
+  section: 高校
+  orgs:
+  - 日本千叶大学和汉诊疗学讲座
+  year: 2026
+  year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
+  summary_zh: 科室公开经历涵盖血液肿瘤科与和汉诊疗科，可从团队名录核对转入时间。
+  tags:
+  - researcher
+  - university
+  links:
+    团队名录: https://www.m.chiba-u.jp/class/wakan/outline/staff.html
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional directory. Name, professional affiliation and original research summary only.

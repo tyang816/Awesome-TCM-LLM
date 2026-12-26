@@ -64,3 +64,54 @@ Japanese, Korean and English patent searches. Family membership follows the repr
 | [KR101265849B1](https://patents.google.com/patent/KR101265849B1/en) | `pat-kr101265849b1` | KR1020120073169A | 48666513 | — |
 
 待查公开号（尚无完整同族依据）　JP2025068199A、JP2015016268A、US20170258336A1、KR20200022106A、KR102794450B1、KR20230099938A、KR20190129342A、KR20190001382A、KR20140058806A、KR101033295B1。
+
+## 博士项目与日韩团队 · Doctoral programmes and research teams
+
+- 澳门科技大学中药学、中医学、中西医结合三个博士项目交叉核对。依院校名录列出 21 份新档案，为两位已有人物补院系列名依据。中文姓名配检索用拼音，不能仅按拼音并人。未把名录当作当年招生公告，亦未依据教师简历推测学生去向。
+- 韩国韩医学研究院检索 KM Data、Digital Health、KM AI Convergence 等团队，查阅 23 个机构页面。以官方页面姓名及论文题目为据，按人员编号去重，选取 15 份可核对姓名与研究主题的档案。千叶大学和汉诊疗学名录新增 4 人。两组均不按研究生导师统计。
+- The Macao faculty lists doctoral supervision separately by programme. KIOM and Chiba entries document research affiliations and published work only. Romanised names support discovery. Confirm current roles and openings with the institution.
+
+| 档案 | 姓名 | 正式来源 |
+| --- | --- | --- |
+| `person-fan-jing-must` | 范竞 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-li-yu-must` | 李煜 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-zhang-kang-must` | 张康 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) |
+| `person-yu-xi-must` | 于希 | [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-liang-qiuyu-must` | 梁秋语 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-yu-lili-must` | 于丽丽 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-wang-jue-must` | 王珏 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-wu-jianlin-must` | 伍建林 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-sun-zhiguang-must` | 孙志广 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-wu-qibiao-must` | 吴其标 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-chen-weiping-must` | 陈卫平 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-yang-guanhu-must` | 杨观虎 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-yan-peiyu-must` | 颜培宇 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) |
+| `person-chen-min-must` | 陈敏 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-wu-mishan-must` | 武密山 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-xu-youhua-must` | 徐友华 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-luo-pei-must` | 罗培 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-li-jianwei-must` | 李健维 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-shao-le-must` | 邵乐 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-huang-chen-must` | 黄琛 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-meng-ziqi-must` | 蒙梓棋 | [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-kiom-1387` | 소지호 | [研究院成果页](https://kiom.re.kr/organizationEng/department/1387?d=D00071&mid=a20103020402) |
+| `person-kiom-10062` | 손윤희 | [研究院成果页](https://kiom.re.kr/organizationEng/department/10062?d=D00072&mid=a20103020502) |
+| `person-kiom-1462` | 김지혜 | [研究院成果页](https://kiom.re.kr/organizationEng/department/1462?d=D00071&mid=a20103020402) |
+| `person-kiom-1109` | 성보석 | [研究院成果页](https://kiom.re.kr/organizationEng/department/1109?d=D00072&mid=a20103020502) |
+| `person-kiom-10117` | 이명구 | [研究院成果页](https://kiom.re.kr/organizationEng/department/10117?d=D00072&mid=a20103020502) |
+| `person-kiom-1918` | 김대혁 | [研究院成果页](https://kiom.re.kr/organizationEng/department/1918?d=D00071&mid=a20103020402) |
+| `person-kiom-0851` | 전영주 | [研究院成果页](https://kiom.re.kr/organizationEng/department/0851?d=D00071&mid=a20103020402) |
+| `person-kiom-10245` | 안은경 | [研究院成果页](https://kiom.re.kr/organizationEng/department/10245?d=D00072&mid=a20103020502) |
+| `person-kiom-0699` | 예상준 | [研究院成果页](https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502) |
+| `person-kiom-0873` | 구현희 | [研究院成果页](https://kiom.re.kr/organizationEng/department/0873?d=D00072&mid=a20103020502) |
+| `person-kiom-1290` | 서수민 | [研究院成果页](https://kiom.re.kr/organizationEng/department/1290?d=D00072&mid=a20103020502) |
+| `person-kiom-0553` | 김근호 | [研究院成果页](https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402) |
+| `person-kiom-0698` | 장현철 | [研究院成果页](https://kiom.re.kr/organizationEng/department/0698?d=D00072&mid=a20103020502) |
+| `person-kiom-0409` | 김철 | [研究院成果页](https://kiom.re.kr/organizationEng/department/0409?d=D00072&mid=a20103020502) |
+| `person-kiom-1237` | 정창진 | [研究院成果页](https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202) |
+| `person-chiba-yoshiro-hirasaki` | 平崎能郎 | [团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html) |
+| `person-chiba-eriko-saito` | 齋藤江里子 | [团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html) |
+| `person-chiba-masahiko-suzuki` | 鈴木昌彦 | [团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html) |
+| `person-chiba-masahiko-nezu` | 根津雅彦 | [团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html) |
+| `person-han-zitian` | 韩子天 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+| `person-li-ting-must` | 李婷 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
