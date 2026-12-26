@@ -4,7 +4,7 @@
 
 [English](Terminology_EN.md)
 
-[先选要比较的问题](#catalog-topic-1) · [对照原始标准](#catalog-topic-2) · [术语对照系列](#catalog-topic-3) · [从术语到整句](#catalog-topic-4)
+[先选要比较的问题](#catalog-topic-1) · [对照原始标准](#catalog-topic-2) · [术语对照系列](#catalog-topic-3) · [从术语到整句](#catalog-topic-4) · [从问诊到术语抽取](#catalog-topic-5)
 
 <a name="catalog-topic-1"></a>
 
@@ -146,5 +146,17 @@
 ### 引用前核对
 
 PMID 21849155 的题名和页码对应脏腑兼病辨证。欧洲文献库的摘要谈的是别的主题，没有用它概括研究结论。
+
+<a name="catalog-topic-5"></a>
+
+## 从问诊到术语抽取
+
+| 研究问题 | 原始出处 | 核对要点 |
+| --- | --- | --- |
+| 中医问诊模型怎样训练？ | [MedChatZH](https://doi.org/10.1016/j.compbiomed.2024.108290) · [对话数据](https://huggingface.co/datasets/tyang816/MedChatZH) · [权重](https://huggingface.co/tyang816/MedChatZH) | 先看书籍训练和对话微调各做了什么。下列研究可独立对读，不能据此推断模型用过这些语料。 |
+| 怎样标出一句话里的症状？ | [标注指南](https://doi.org/10.6084/m9.figshare.12097455.v1) · [证候示例](https://doi.org/10.6084/m9.figshare.12097461.v1) · [多标签抽取](https://doi.org/10.3934/mbe.2024017) | 先画出词的边界，再比较标签。两份公开附件不包含完整病历语料。 |
+| 不同写法怎样对齐到同一标准名？ | [相似度](https://doi.org/10.1186/1471-2105-11-40) · [候选排序](https://doi.org/10.1016/j.jbi.2021.103718) · [STC-NF](https://doi.org/10.2196/85825) | 排进前三名和只答一次就选对，衡量的是两件事。还要看原句里有几个症状。 |
+| 怎样把针灸文献整理成图谱？ | [TemplateFC](https://doi.org/10.3389/fdata.2024.1346958) · [AcuKG](https://doi.org/10.1093/jamia/ocaf179) · [ISO/TS 16843-6](https://www.iso.org/standard/81368.html) · [标准应用](https://doi.org/10.13703/j.0255-2930.20211204-k0004) | 先比较收录范围，再看实体和关系。最后一篇明确使用了第 6 部分。 |
+| 专利里的中药和关系怎样抽取？ | [TPSCRE](https://doi.org/10.11925/infotech.2096-3467.2024.0679) · [ScienceDB V2](https://doi.org/10.57760/sciencedb.10118) | 两项 F1 要分开读。复现前还需核对论文使用的数据版本和划分。 |
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

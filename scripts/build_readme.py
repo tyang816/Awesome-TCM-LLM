@@ -2702,6 +2702,42 @@ def build_terminology(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
         lines.extend(["", t("### 引用前核对", "### Before citing"), "",
                       t("PMID 21849155 的题名和页码对应脏腑兼病辨证。欧洲文献库的摘要谈的是别的主题，没有用它概括研究结论。",
                         "The title and pages of PMID 21849155 match combined visceral disorders. An unrelated abstract in Europe PMC was excluded."), ""])
+    applications = [
+        (t("中医问诊模型怎样训练？", "How is a consultation model trained?"),
+         [("medchatzh", "MedChatZH", "论文"), ("ds-medchatzh", t("对话数据", "Dialogues"), "数据集"),
+          ("hf-medchatzh", t("权重", "Weights"), "medchatzh")],
+         t("先看书籍训练和对话微调各做了什么。下列研究可独立对读，不能据此推断模型用过这些语料。",
+           "Compare training on books with tuning on dialogues. The studies below are independent reading suggestions, with no implication of shared training data.")),
+        (t("怎样标出一句话里的症状？", "How are symptoms annotated?"),
+         [("ds-chengdu-ner-supplements", t("标注指南", "Guide"), "标注指南"),
+          ("ds-chengdu-ner-supplements", t("证候示例", "Examples"), "证候示例"),
+          ("paper-pmid-38303427", t("多标签抽取", "Multi-label extraction"), "DOI")],
+         t("先画出词的边界，再比较标签。两份公开附件不包含完整病历语料。",
+           "Compare span boundaries before labels. The two supplements do not provide the complete clinical corpus.")),
+        (t("不同写法怎样对齐到同一标准名？", "How do variants map to a standard term?"),
+         [("tcm-symptom-norm", t("相似度", "Similarity"), "DOI"),
+          ("paper-pmid-33631381", t("候选排序", "Ranking"), "DOI"), ("stc-nf", "STC-NF", "DOI")],
+         t("排进前三名和只答一次就选对，衡量的是两件事。还要看原句里有几个症状。",
+           "Distinguish a top-three hit from one correct answer. Check how many symptoms a phrase can express.")),
+        (t("怎样把针灸文献整理成图谱？", "How are acupuncture graphs built?"),
+         [("paper-pmid-38650693", "TemplateFC", "DOI"), ("acukg", "AcuKG", "DOI"),
+          ("expert-iso-ts-16843-6-2022", "ISO/TS 16843-6", "ISO"), ("paper-pmid-36633243", t("标准应用", "Implementation"), "DOI")],
+         t("先比较收录范围，再看实体和关系。最后一篇明确使用了第 6 部分。",
+           "Compare scope before node and edge counts. The last paper explicitly applies Part 6.")),
+        (t("专利里的中药和关系怎样抽取？", "How are entities and relations extracted from patents?"),
+         [("paper-tpscre-2025", "TPSCRE", "DOI"), ("ds-tpscre-v2", "ScienceDB V2", "DOI")],
+         t("两项 F1 要分开读。复现前还需核对论文使用的数据版本和划分。",
+           "Read the two F1 scores separately. Check the exact data version and splits before replication.")),
+    ]
+    rendered = []
+    for question, sources, hint in applications:
+        refs = [link(*args) for args in sources]
+        if all(refs):
+            rendered.append(f"| {question} | {' · '.join(refs)} | {hint} |")
+    if rendered:
+        lines.extend([t("## 从问诊到术语抽取", "## From consultation to term extraction"), "",
+                      t("| 研究问题 | 原始出处 | 核对要点 |", "| Question | Original sources | What to check |"),
+                      "| --- | --- | --- |", *rendered, ""])
     return render_catalog_page(lines, lang)
 
 

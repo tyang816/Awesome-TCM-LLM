@@ -1090,7 +1090,8 @@ surv-liu2026-dl-jim:
 surv-hong2025-ml-jpa:
   summary_en: Review of machine-learning integration into TCM along diagnostic objectification and mechanism-elucidation lines (J. Pharm. Anal. 2025;15(8):101157).
 surv-xiang2025-kg-classics:
-  summary_en: Challenges-and-prospects review of knowledge-graph construction over ancient TCM classics, first to frame multi-agent convergence in this area (Chin. Med. 2025;20:168).
+  summary_en: The review discusses variant names, terminology alignment and knowledge graphs for classical texts. It considers retrieval and collaboration between agents as directions for addressing ambiguous terms.
+  name_en: 'Integrating knowledge graphs with ancient Chinese medicine classics: challenges and future prospects of multi-agent system convergence'
 surv-chen2026-ai-empowers:
   summary_en: 'Single-author perspective on AI for TCM innovation: classics mining, diagnosis standardization, drug R&D cycles (J. Integr. Med. 2026).'
 surv-chen2026-standardization:
@@ -1634,6 +1635,7 @@ llm-sdat:
   summary_en: A knowledge-informed LLM framework for TCM syndrome differentiation.
 acukg:
   summary_en: AcuKG organises 1,839 entities and 11,527 relations. The authors map them to 1,836 standard concepts across three ontologies. Entity and concept counts differ.
+  name_en: 'AcuKG: a comprehensive knowledge graph for medical acupuncture'
 kampobench:
   summary_en: The preprint assesses consultation dialogues across 74 Japanese scenarios with 310 rubric criteria. Evaluation code and restricted benchmark files have different access conditions.
 tkm-cpx-agent:
@@ -2125,7 +2127,8 @@ ds-km-exam:
   name_en: Korean medicine examination data for healthy adults
   summary_en: The protocol covers 11,036 healthy adults at six Korean hospitals. Access to participant records requires contacting the corresponding author.
 tcm-symptom-norm:
-  summary_en: Automatically maps symptom names in TCM electronic records onto a unified terminology, so mining can use clinical records rather than only manually extracted formulas.
+  summary_en: The authors compare similarity in symptom wording with similarity in associated remedies. Combining both signals improved name matching over either signal alone in their records.
+  name_en: Automatic symptom name normalization in clinical records of traditional Chinese medicine
 tcm-symptom-norm-ccis:
   summary_en: Automated methods for normalizing symptom names in traditional Chinese medicine records.
 tcm-symptom-fine:
@@ -2176,6 +2179,7 @@ surv-acupoint-cad:
   summary_en: Systematic review of traditional algorithms and deep learning for acupoint localization across anatomical regions.
 chest-bi-fhir:
   summary_en: For chest bi syndrome and coronary heart disease, a FHIR and SNOMED CT data system with 9 subsets and 352 elements, 42.6% of them TCM-specific, plus a 128-rule trigger engine. A prospective controlled study enrolled 972 people.
+  name_en: 'Intelligent data governance and quality control for chest Bi syndrome/coronary heart disease across the prevention-treatment-rehabilitation continuum: integrating a standardized framework, adversarially-optimized trigger engine, and domain-adaptive AI'
 gbt-iso-18668:
   summary_en: Compares the Chinese national coding standard GB/T 31774-2015 with ISO 18668 parts 1–4 for Chinese medicines.
 gbt-12346-interpret:
@@ -2187,7 +2191,8 @@ icd11-ch26-supplement:
 pipe-11:
   summary_en: PIPE-11 organises traditional medicine categories, patterns and prescription literature in an application. The paper describes one approach to implementing the ICD-11 chapter.
 stc-nf:
-  summary_en: 'Split-then-concatenate normalization of TCM symptom terms from electronic records: 12 fine-grained semantic labels, three named-entity recognizers, and a two-stage deep-learning model.'
+  summary_en: STC-NF splits symptom expressions into 12 semantic categories and recombines matched standard terms. It correctly normalised 180 of 197 single-meaning and 311 of 369 multiple-meaning examples.
+  name_en: 'Symptom Terminology Normalization in Traditional Chinese Medicine: Development and Evaluation of a 2-Stage Deep Learning Framework Based on Fine-Grained Semantic Classification'
 syndrome-criteria-apply:
   summary_en: 'A Delphi guideline for judging whether TCM syndrome diagnostic criteria are usable: 5 domains and 25 items, scored on a 5-point scale. Domains are accessibility, readability, implementability, acceptability, and overall evaluation.'
 blt-tm-data-gap:
@@ -2212,7 +2217,8 @@ tcmkd:
 tcm-bert-cnn-sd:
   summary_en: BERT and a convolutional network that map symptoms to multiple syndromes, using expert knowledge from public guidelines and textbooks and ten-fold cross-validation.
 acu-gnn-bert:
-  summary_en: Models symptom–acupoint compatibility with a heterogeneous graph and a fine-tuned BERT, for acupoint recommendation.
+  summary_en: The authors combine a heterogeneous graph of symptoms and acupoints with fine-tuned BERT to predict point combinations. Matching a reference set and demonstrating a treatment effect require different evidence.
+  name_en: Modeling symptom-acupoint interactions via a heterogeneous graph learning framework for intelligent acupoint recommendation
 t2fal-face-acu:
   summary_en: A two-stage detector and regressor that localizes facial acupoints on multi-pose infrared thermal images, using bone-proportional cun and TCM anatomical rules.
 ds-tcm-tox-exp:
@@ -6702,7 +6708,7 @@ ds-shizhengpt-derived-kb:
   summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
 ds-tcmindex-hub:
   name_en: TCM Index multilingual topic directory
-  summary_en: Six topics were located at review time. Each provides aggregate tables and multilingual text derived from project descriptions. The three DOIs identify the hub. Cite each topic by name and revision as well.
+  summary_en: The Zenodo descriptor reports four corpora and 30,324 topics overall. Six topic repositories were checked individually on Hugging Face. Cite each topic by its own name and revision.
 repo-lingshu-smart-link:
   name_en: LingshuSmartLink
   summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
@@ -10360,3 +10366,69 @@ paper-pmid-22237283:
 paper-pmid-22587983:
   summary_en: The paper discusses clinical terminology in translation. It offers a starting point for comparing isolated terms with their use in complete clinical contexts.
   name_en: Translating terms used in TCM clinical practice
+paper-pmid-33631381:
+  summary_en: A classifier filters candidate terms using 24 functional categories. An attention model then ranks matches. The authors report Hit@1 of 0.821 and Hit@3 of 0.953.
+  name_en: Ranking standard symptom names with hierarchical semantics
+paper-pmid-38303427:
+  summary_en: A symptom ontology and a knowledge graph inform a BERT, BiLSTM and CRF pipeline. Multi-label classification accounts for dependencies among symptom labels in the same text.
+  name_en: Multi-label symptom extraction with an ontology
+paper-pmid-38650693:
+  summary_en: TemplateFC identifies entities in modern publications and rules extract relations. The graph has 10,346 entities and 40,919 relations. Compare its sources and extraction method with AcuKG.
+  name_en: Prompt learning for an acupuncture and tuina graph
+paper-pmid-35272414:
+  summary_en: The authors discuss three approaches to identifying terms and outline a workflow covering preprocessing, sequence labelling, training and evaluation. The workflow is a proposal for work on acupuncture papers.
+  name_en: Identifying terms in clinical acupuncture papers
+paper-pmid-36075607:
+  summary_en: The paper distinguishes a point on the skin from a spatial representation of an acupoint. It separates class membership, interior–exterior pairing, location and mapping.
+  name_en: Representing meridians and acupoints in an ontology
+paper-pmid-40369928:
+  summary_en: Using the Foundational Model of Anatomy and TCMLS, the authors describe how to model anatomical entities and attributes for points on the hand Taiyin lung meridian. This is a worked example.
+  name_en: Acupoint anatomy using the lung meridian as an example
+paper-pmid-36633243:
+  summary_en: The authors use Protégé to represent acupuncture effects in animal experiments and clinical trials. Their implementation reports 199 classes, 1,108 instances and 5,123 axioms.
+  name_en: An ontology of acupuncture effects based on ISO/TS 16843-6:2022
+paper-pmid-28883193:
+  summary_en: Experts fill out spreadsheet templates that generate an OWL ontology. Queries in SPARQL and description logic test whether the representation can retrieve the constituents of herbal formulas.
+  name_en: Expert2OWL for Chinese herbal medicine
+paper-pmid-25129379:
+  summary_en: The paper reviews earlier analyses of clinical terms and describes a path from an abstract classification to a formal representation that multiple systems can share.
+  name_en: Reconstructing clinical terminology with ontologies
+paper-pmid-28844210:
+  summary_en: The authors distinguish three periods through translators and events. The references lead to a review of English editions of the Huang Di Nei Jing and comparisons of two terminology standards.
+  name_en: History of English translation standards for TCM terms
+paper-pmid-41126295:
+  summary_en: Two groups of 42 readers evaluated foreignising and domesticating approaches to Russian translation of the Nan Jing. Outcomes include terminological precision and preservation of cultural specificity.
+  name_en: Russian translations of terminology in the Nan Jing
+paper-pmid-28578485:
+  summary_en: The authors discuss the role of government in terminology development for publication, teaching and international scholarly exchange. This is a perspective on the standardisation process.
+  name_en: Government involvement in Chinese medicine terminology
+paper-pmid-28088255:
+  summary_en: This review compares 13 English versions identified by the authors at the time. Use it as a starting point for checking translators, publication dates and the sections covered.
+  name_en: Thirteen English translations of the Huang Di Nei Jing
+expert-iso-16843-1-2025:
+  summary_en: Start here when distinguishing an acupuncture point from its name, identifier and location in a terminology database. The withdrawn ISO/TS 16843-1:2016 is linked for historical references.
+  name_en: ISO 16843-1:2025 · Categorial structures for acupuncture · Acupuncture points
+expert-iso-16843-2-2025:
+  summary_en: Use this part when indexing terms for needling procedures. Point names and locations belong to a separate modelling question covered by Part 1. The withdrawn ISO/TS 16843-2:2015 is linked for historical references.
+  name_en: ISO 16843-2:2025 · Categorial structures for acupuncture · Needling
+expert-iso-ts-16843-3-2017:
+  summary_en: Covers the concept structure for moxibustion. Useful for separating terms for moxibustion from those for needling when indexing literature.
+  name_en: ISO/TS 16843-3:2017 · Categorial structures for acupuncture · Moxibustion
+expert-iso-ts-16843-4-2017:
+  summary_en: Consult this part for channel concepts. Keeping channels and points in separate records helps preserve relationships between them when indexing texts. A revision project is listed separately. Check the edition before citing.
+  name_en: ISO/TS 16843-4:2017 · Categorial structures for acupuncture · Channels
+expert-iso-ts-16843-5-2019:
+  summary_en: Covers terminology for cupping. Separate indexing of cupping methods makes technique-specific searches possible in collections of acupuncture literature.
+  name_en: ISO/TS 16843-5:2019 · Categorial structures for acupuncture · Cupping
+expert-iso-ts-16843-6-2022:
+  summary_en: Use this part to describe concepts for acupuncture effects. A linked implementation shows how researchers used it to structure observations in an ontology. A revision project is listed separately. Check the edition before citing.
+  name_en: ISO/TS 16843-6:2022 · Categorial structures for acupuncture · Acupuncture effects
+paper-tpscre-2025:
+  summary_en: TPSCRE jointly extracts entities and relations in Chinese herbal medicine patents. The authors report F1 scores of 94.71% and 87.56% on their own dataset. The exact experimental release needs verification.
+  name_en: TPSCRE for joint extraction of entities and relations in Chinese herbal medicine patents
+ds-tpscre-v2:
+  summary_en: ScienceDB lists 72 files totalling 1,065,240,672 bytes in TPSCRE V2 under CC0 1.0. File counts do not indicate the number of patents, annotations or training examples.
+  name_en: TPSCRE V2 · Chinese herbal medicine patent text resources
+ds-chengdu-ner-supplements:
+  summary_en: The collection provides annotation guidelines and context examples for ten common syndromes. Access to the 10,197 clinical fragments described in the paper is handled separately.
+  name_en: Annotation guide and context examples for Chinese medicine clinical NER

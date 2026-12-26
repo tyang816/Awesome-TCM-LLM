@@ -588,6 +588,16 @@ class QuickFindTests(unittest.TestCase):
 
 
 class TerminologyNavigationTests(unittest.TestCase):
+    def test_consultation_and_extraction_links_require_all_sources(self):
+        entries = [{"id": key, "links": {field: f"https://example.org/{key}"}}
+                   for key, field in [("medchatzh", "论文"), ("ds-medchatzh", "数据集"),
+                                      ("hf-medchatzh", "medchatzh")]]
+        for lang in ("zh", "en"):
+            page = build_readme.build_terminology({"resource": entries}, lang)
+            for entry in entries:
+                self.assertIn("https://example.org/" + entry["id"], page)
+            self.assertNotIn("MedChatZH", build_readme.build_terminology({"resource": entries[:2]}, lang))
+
     def test_terminology_ris_preserves_authors_and_uncertainty(self):
         import json
         from pathlib import Path

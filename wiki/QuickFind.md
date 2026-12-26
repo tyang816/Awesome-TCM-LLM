@@ -151,7 +151,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（470）
+## 数据版本与访问（472）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -512,6 +512,7 @@
 | 2024 | 泰国传统医学 Tri-Dhat 舌像分类资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.12525502>) |
 | 2024 | Tianchi 532222 · ABL-TCM Table 6 · 4e73dd77 · 核对发布页 | [记录](<https://tianchi.aliyun.com/competition/entrance/532222>) · [出处](<https://doi.org/10.1109/access.2024.3454278>) |
 | 2024 | 手机舌照与 2 型糖尿病分组数据 · V2 · 公开记录 | [记录](<https://data.mendeley.com/datasets/hyb44jf936/2>) · [出处](<https://doi.org/10.17632/hyb44jf936.2>) |
+| 2024 | TPSCRE 中药专利文本研究资料 V2 · 核对发布页 | [记录](<https://www.scidb.cn/detail?dataSetId=e9c545b78cce49dc81436a015430ac4c>) · [出处](<https://doi.org/10.57760/sciencedb.10118>) |
 | 2024 | Taiwan TCM Examination MCQ · b259f647 · 文件可见 | [记录](<https://huggingface.co/datasets/Liavan/Traditional-Chinese-Medicine-Multiple_choice_question>) · [版本](<https://huggingface.co/datasets/Liavan/Traditional-Chinese-Medicine-Multiple_choice_question/tree/b259f647616365baa17bfde6dc1bf9761d4f9f65>) |
 | 2024 | VietMedKG · 文件可见 | [记录](<https://github.com/HySonLab/VietMedKG>) · [出处](<https://doi.org/10.1145/3744740>) |
 | 2024 | ZhongJing-OMNI 中医多模态评测（含舌诊） · 532cdb4c · 说明与示例 | [记录](<https://huggingface.co/datasets/CMLM/ZhongJing-OMNI>) · [版本](<https://huggingface.co/datasets/CMLM/ZhongJing-OMNI/tree/532cdb4c26aedab99d4f64d32249c1df51e349c7>) |
@@ -574,6 +575,7 @@
 | 2021 | SuperTCM 中药生物文化数据库 · 仅核到论文 | [记录](<https://doi.org/10.1016/j.biopha.2021.112315>) · [出处](<https://europepmc.org/article/MED/34656056>) |
 | 2021 | 中医药中英术语数据集 · V2 · 核对发布页 | [记录](<https://doi.org/10.11922/csdata.2021.0009.zh>) |
 | 2020 | 成都中医病历片段细粒度标注语料 · 向作者申请 | [记录](<https://doi.org/10.1186/s12911-020-1079-2>) |
+| 2020 | 成都中医临床实体标注指南与证候示例 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.c.4930026.v1>) · [出处](<https://doi.org/10.1186/s12911-020-1079-2>) |
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
 | 2020 | 中医失眠医案的机器学习研究资料 · 10.21227/bws0-nm98 · 核对发布页 | [记录](<https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine>) · [出处](<https://doi.org/10.21227/bws0-nm98>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |

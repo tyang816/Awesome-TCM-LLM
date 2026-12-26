@@ -55,7 +55,7 @@
 | 2025 | 工具 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
 | 2025 | 工具 | APUS 医疗问答 MCP 服务 | [代码](<https://github.com/quafulz/apus-medical-mcp-server>) |
 | 2025 | 研究 | 灵枢智联多模态中医智能体 | [代码](<https://github.com/LiangRichard13/LingshuSmartLink>) |
-| 2025 | 综述 | 古籍知识图谱×多智能体融合综述（Chin Med） | [DOI](<https://doi.org/10.1186/s13020-025-01226-7>) |
+| 2025 | 综述 | 中医古籍知识图谱与多智能体研究综述 | [DOI](<https://doi.org/10.1186/s13020-025-01226-7>) |
 | 2025 | 研究 | 中药化合物检索智能体 | [DOI](<https://doi.org/10.3390/info16070543>) |
 | 2024 | 研究 | Development of an LLM-based CPX Practicing Chatbot for Korean Medicine Education: Implementation of Automated Scoring and Feedback Generation Framework | [DOI](<https://doi.org/10.13048/jkm.24067>) |
 | 2024 | 研究 | Pilot Development of a 'Clinical Performance Examination (CPX) Practicing Chatbot' Utilizing Prompt Engineering | [DOI](<https://doi.org/10.13048/jkm.24013>) |
@@ -218,7 +218,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（95）
+## 针灸 · Acupuncture（100）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -265,6 +265,7 @@
 | 2025 | 研究 | 用深度学习监测针具图像的研究 | [DOI](<https://doi.org/10.1186/s12906-025-04853-7>) |
 | 2025 | 研究 | 上海中医药大学如何现场评估留学生针灸操作？ | [DOI](<https://doi.org/10.1089/acu.2024.0119>) |
 | 2025 | 研究 | 针灸脑影像研究中使用人工智能的注意事项 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241124-0001>) |
+| 2025 | 研究 | 以手太阴肺经为例构建穴位解剖本体 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241223-k0004>) |
 | 2025 | 研究 | Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time | [DOI](<https://doi.org/10.13703/j.0255-2930.20240529-k0004>) |
 | 2025 | 研究 | 针灸临床决策支持系统怎样评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241128-0007>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40670162/>) |
 | 2025 | 研究 | 比较五种 YOLOv11 模型的耳部关键点检测 | [DOI](<https://doi.org/10.3389/fphys.2025.1629238>) |
@@ -286,11 +287,13 @@
 | 2024 | 研究 | 耳部图像如何自动划分区域 | [DOI](<https://doi.org/10.7507/1001-5515.202309010>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38403611/>) |
 | 2024 | 研究 | 皮肤电导信号能否区分穴位与非穴位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3378211>) |
 | 2024 | 研究 | 人工智能与针灸研究的交叉议题 | [DOI](<https://doi.org/10.1089/jicm.2024.0109>) |
+| 2024 | 研究 | 用提示学习构建针灸推拿知识图谱 | [DOI](<https://doi.org/10.3389/fdata.2024.1346958>) |
 | 2024 | 研究 | 在二维手部照片中比较两种穴位定位网络 | [DOI](<https://doi.org/10.2174/0115734056315235240820080406>) |
 | 2024 | 研究 | 比较解剖标志与姿态估计两种图像定位方法 | [DOI](<https://doi.org/10.3389/fnbot.2024.1484038>) |
 | 2024 | 研究 | 从 Acusynth 提取募穴与背俞穴共现关系 | [DOI](<https://doi.org/10.1089/acu.2024.0048>) |
 | 2024 | 综述 | 中英文数据库中的针灸人工智能研究趋势 | [DOI](<https://doi.org/10.13703/j.0255-2930.20231128-k0007>) |
 | 2023 | 研究 | Effect of transcutaneous electrical acupoint stimulation on remifentanil dosage during craniotomy aneurysm clipping: a prospective, randomized controlled study | [DOI](<https://doi.org/10.1186/s12906-023-04297-x>) |
+| 2023 | 研究 | 根据 ISO/TS 16843-6:2022 构建针刺效应本体 | [DOI](<https://doi.org/10.13703/j.0255-2930.20211204-k0004>) |
 | 2023 | 研究 | 基于 Web of Science 的针灸人工智能文献计量 | [DOI](<https://doi.org/10.3934/mbe.2023504>) |
 | 2023 | 研究 | 如何记录韩医门诊辨证与选穴的关系 | [DOI](<https://doi.org/10.1097/md.0000000000034316>) |
 | 2023 | 研究 | 怎样比较两类消化问题的选穴网络 | [DOI](<https://doi.org/10.1016/j.imr.2023.100970>) |
@@ -298,7 +301,9 @@
 | 2023 | 研究 | 用双注意力网络研究手部图像定位 | [DOI](<https://doi.org/10.1364/boe.501663>) |
 | 2023 | 研究 | 结合视频与姿态传感器识别针刺动作 | [DOI](<https://doi.org/10.13702/j.1000-0607.20221145>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38146251/>) |
 | 2022 | 研究 | 临床试验中的五输穴如何聚类 | [DOI](<https://doi.org/10.1016/j.imr.2021.100829>) |
+| 2022 | 研究 | 如何从针灸临床文献中识别术语 | [DOI](<https://doi.org/10.13703/j.0255-2930.20211107-k0002>) |
 | 2022 | 研究 | 古籍和现代综述最常见的穴位一样吗 | [DOI](<https://doi.org/10.1016/j.imr.2022.100865>) |
+| 2022 | 研究 | 经络与穴位的语义关系怎么表示 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210914-0002>) |
 | 2022 | 研究 | Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure | [DOI](<https://doi.org/10.13703/j.0255-2930.20210907-0001>) |
 | 2022 | 综述 | 人工智能与针灸交叉研究的早期综述 | [DOI](<https://doi.org/10.1186/s13020-022-00636-1>) |
 | 2021 | 研究 | 疼痛试验如何统计选穴频率 | [DOI](<https://doi.org/10.1177/0964528420926173>) |

@@ -4716,7 +4716,8 @@
       "related_ids": [
         "person-cuit-wang-yaqiang",
         "person-cdutcm-ye-ying",
-        "ds-chengdu-ner-fragments"
+        "ds-chengdu-ner-fragments",
+        "ds-chengdu-ner-supplements"
       ]
     },
     {
@@ -9377,23 +9378,45 @@
     },
     {
       "id": "surv-xiang2025-kg-classics",
-      "name": "古籍知识图谱×多智能体融合综述（Chin Med）",
+      "name": "中医古籍知识图谱与多智能体研究综述",
       "year": 2025,
-      "summary_zh": "古籍KG构建（术语统一、数据标准化）挑战-展望型综述，首次把multi-agent写入中医古籍议题（Chin Med 2025;20:168）",
+      "summary_zh": "综述讨论古籍异名、术语统一和知识图谱构建，也介绍如何结合检索和多个智能体来查找原文、解释歧义。文中给出的是研究方向。",
       "tags": [
         "survey",
         "kg",
         "agent"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/s13020-025-01226-7"
+        "DOI": "https://doi.org/10.1186/s13020-025-01226-7",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41057976/",
+        "Europe PMC": "https://europepmc.org/article/MED/41057976",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502320/"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-03",
-      "venue": "Chinese Medicine",
+      "verified_at": "2026-12-27",
+      "venue": "Chin Med",
       "orgs": [
         "北京大学"
+      ],
+      "doi": "10.1186/s13020-025-01226-7",
+      "pmid": "41057976",
+      "paper_title": "Integrating knowledge graphs with ancient Chinese medicine classics: challenges and future prospects of multi-agent system convergence",
+      "authors": [
+        "Shate Xiang",
+        "Huanxiang Lin",
+        "Fen Cai",
+        "Zhehan Jiang"
+      ],
+      "first_author": "Shate Xiang",
+      "volume": "20",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
+      "issue": "1",
+      "article_number": "168",
+      "related_ids": [
+        "paper-pmid-33631381"
       ]
     },
     {
@@ -13554,12 +13577,16 @@
         "DOI": "https://doi.org/10.1093/jamia/ocaf179",
         "数据集": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844574/",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41124298/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41124298/",
+        "Europe PMC": "https://europepmc.org/article/MED/41124298",
+        "预印本": "https://doi.org/10.1101/2025.03.22.25324466"
       },
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "ds-acukg"
+        "ds-acukg",
+        "paper-pmid-38650693",
+        "acu-gnn-bert"
       ],
       "doi": "10.1093/jamia/ocaf179",
       "paper_title": "AcuKG: a comprehensive knowledge graph for medical acupuncture",
@@ -18934,15 +18961,37 @@
       "type": "resource",
       "year": 2010,
       "venue": "BMC Bioinformatics",
-      "summary_zh": "把中医电子病历里的症状名自动规范到统一术语，以便从病历而不是只从手工整理的方剂里做挖掘。",
+      "summary_zh": "同一症状在病历里可能有不同写法。作者比较字面相似度和处方用药相似度，发现合用这两类线索比单用其一更容易对齐症状名称。",
       "tags": [
         "evaluation"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/1471-2105-11-40"
+        "DOI": "https://doi.org/10.1186/1471-2105-11-40",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20089162/",
+        "Europe PMC": "https://europepmc.org/article/MED/20089162",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3098075/"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/1471-2105-11-40",
+      "pmid": "20089162",
+      "paper_title": "Automatic symptom name normalization in clinical records of traditional Chinese medicine",
+      "authors": [
+        "Yaqiang Wang",
+        "Zhonghua Yu",
+        "Yongguang Jiang",
+        "Kaikuo Xu",
+        "Xia Chen"
+      ],
+      "first_author": "Yaqiang Wang",
+      "volume": "11",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
+      "article_number": "40",
+      "related_ids": [
+        "paper-pmid-33631381"
+      ]
     },
     {
       "id": "tcm-symptom-norm-ccis",
@@ -19481,17 +19530,46 @@
       "name": "胸痹/冠心病的中西医数据治理",
       "type": "resource",
       "year": 2026,
-      "venue": "Frontiers in Medical Technology",
+      "venue": "Front Med Technol",
       "summary_zh": "以胸痹（冠心病）为例，按 HL7 FHIR 和 SNOMED CT 建了 9 个子集、352 个数据元，其中 42.6% 是中医专用。触发引擎有 128 条规则。前瞻对照纳入 972 人。",
       "tags": [
         "evaluation",
         "clinical"
       ],
       "links": {
-        "DOI": "https://doi.org/10.3389/fmedt.2026.1759773"
+        "DOI": "https://doi.org/10.3389/fmedt.2026.1759773",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42656872/",
+        "Europe PMC": "https://europepmc.org/article/MED/42656872",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13508055/"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fmedt.2026.1759773",
+      "pmid": "42656872",
+      "paper_title": "Intelligent data governance and quality control for chest Bi syndrome/coronary heart disease across the prevention-treatment-rehabilitation continuum: integrating a standardized framework, adversarially-optimized trigger engine, and domain-adaptive AI",
+      "authors": [
+        "Huisi Hong",
+        "Guiyuan Yang",
+        "Weihan Shen",
+        "Shiqi Luo",
+        "Yiming Yuan",
+        "Yong Zhao",
+        "Hong Zhang",
+        "Shuangyan Li",
+        "Juhua Wu",
+        "Wenge Chen",
+        "Shaoyang Men",
+        "Kaixuan Lin"
+      ],
+      "first_author": "Huisi Hong",
+      "volume": "8",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
+      "article_number": "1759773",
+      "related_ids": [
+        "paper-pmid-33631381"
+      ]
     },
     {
       "id": "gbt-iso-18668",
@@ -19594,16 +19672,44 @@
       "name": "STC-NF：中医症状术语两段式规范化",
       "type": "resource",
       "year": 2026,
-      "venue": "JMIR",
-      "summary_zh": "针对一条原文对应多个症状、缺少行业标准术语的问题，先把症状拆成 12 类细粒度语义，再用三个命名实体识别模型做两段式规范化，拼回标准术语。数据来自电子病历。",
+      "venue": "JMIR Med Inform",
+      "summary_zh": "STC-NF 先按 12 类语义拆分病历中的症状，再匹配并拼回标准名。单一含义测试集答对 180/197 条，多重含义测试集答对 311/369 条。",
       "tags": [
         "evaluation"
       ],
       "links": {
-        "DOI": "https://doi.org/10.2196/85825"
+        "DOI": "https://doi.org/10.2196/85825",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42789749/",
+        "Europe PMC": "https://europepmc.org/article/MED/42789749",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13614512/"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "doi": "10.2196/85825",
+      "pmid": "42789749",
+      "paper_title": "Symptom Terminology Normalization in Traditional Chinese Medicine: Development and Evaluation of a 2-Stage Deep Learning Framework Based on Fine-Grained Semantic Classification",
+      "authors": [
+        "Junyu Yao",
+        "Xingyue Gou",
+        "Wei Lai",
+        "Yuzhu Gao",
+        "Siqi Wang",
+        "Chuangan Zhou",
+        "Hui Ye",
+        "Jing Tian",
+        "Jun Yi",
+        "Dong Cao"
+      ],
+      "first_author": "Junyu Yao",
+      "volume": "14",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
+      "article_number": "e85825",
+      "related_ids": [
+        "paper-pmid-38303427",
+        "paper-pmid-33631381"
+      ]
     },
     {
       "id": "syndrome-criteria-apply",
@@ -19817,17 +19923,42 @@
       "name": "GNN-BERT 的症状–穴位推荐",
       "type": "resource",
       "year": 2026,
-      "venue": "Chinese Medicine",
-      "summary_zh": "用异构图和图神经网络，再配合微调的 BERT，建模症状和穴位的配伍，用来推荐穴位。",
+      "venue": "Chin Med",
+      "summary_zh": "研究把症状和穴位表示为不同类型的节点，结合图神经网络与微调后的 BERT，预测文献或处方中的配穴。评估时需区分预测命中和临床疗效。",
       "tags": [
         "kg",
         "multimodal"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/s13020-026-01458-1"
+        "DOI": "https://doi.org/10.1186/s13020-026-01458-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42464393/",
+        "Europe PMC": "https://europepmc.org/article/MED/42464393",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13374231/"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/s13020-026-01458-1",
+      "pmid": "42464393",
+      "paper_title": "Modeling symptom-acupoint interactions via a heterogeneous graph learning framework for intelligent acupoint recommendation",
+      "authors": [
+        "Wei Lin",
+        "Jiaqi Chen",
+        "Zhuo Chen",
+        "Tao Yin",
+        "Jing Guo",
+        "Fang Zeng"
+      ],
+      "first_author": "Wei Lin",
+      "volume": "21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
+      "issue": "1",
+      "article_number": "195",
+      "related_ids": [
+        "paper-pmid-33631381",
+        "acukg"
+      ]
     },
     {
       "id": "t2fal-face-acu",
@@ -51530,7 +51661,7 @@
       "source_revision": "feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9",
       "year": 2026,
       "date": "2026.12.25",
-      "summary_zh": "截至核查日，共查到 6 个专题入口。每个专题提供汇总表及由仓库说明整理的多语文本。三个平台的 DOI 指向总目录，引用专题请同时注明专题名和版本。",
+      "summary_zh": "发布方在 Zenodo 总目录中报告四类语料、30,324 个专题。本轮逐项核到 Hugging Face 上的六个专题，各有独立版本。引用专题时请写明专题名和版本。",
       "tags": [
         "herbal",
         "tool"
@@ -51539,15 +51670,16 @@
         "数据集": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
         "HF DOI": "https://doi.org/10.57967/hf/12804",
         "Kaggle DOI": "https://doi.org/10.34740/kaggle/dsv/25032714",
-        "Zenodo DOI": "https://doi.org/10.5281/zenodo.25631330"
+        "Zenodo DOI": "https://doi.org/10.5281/zenodo.25631330",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub/tree/feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "hf_releases": [
         {
           "repo": "TCMINDEX/Tcm-Index-Hub",
           "revision": "feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "declared_license": "cc-by-4.0",
           "listing": "data-files"
@@ -51575,7 +51707,8 @@
           "doi": "10.5281/zenodo.25631330",
           "record": "https://zenodo.org/doi/10.5281/zenodo.25631330"
         }
-      ]
+      ],
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "repo-lingshu-smart-link",
@@ -62927,7 +63060,7 @@
       "doi": "10.5281/zenodo.24518852",
       "access": "open",
       "license_note": "CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "提供穴位名称、拼音、代码和归经。408 是整理项目的条数，WHO 西太区原书列出 361 个穴位，核对标准时请查原书。",
       "tags": [
         "acupuncture",
@@ -62937,16 +63070,22 @@
         "DOI": "https://doi.org/10.5281/zenodo.24518852",
         "项目说明": "https://lieke-ai.com/mb/data/acupoints.html",
         "配套工具": "https://doi.org/10.5281/zenodo.24554027",
-        "WHO 原书": "https://iris.who.int/handle/10665/353407"
+        "WHO 原书": "https://iris.who.int/handle/10665/353407",
+        "Zenodo": "https://zenodo.org/records/24518852"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.5281/zenodo.24518851",
       "listed_files": 2,
       "related_ids": [
         "meridian-bridge-offline",
         "ds-who-acupoint"
-      ]
+      ],
+      "reported_bytes": 723791,
+      "orgs": [
+        "Fuyunxiong Beijing Health Technology Co., Ltd."
+      ],
+      "reported_records": 408
     },
     {
       "id": "ds-meridian-bridge-meridians",
@@ -62960,7 +63099,7 @@
       "doi": "10.5281/zenodo.24546823",
       "access": "open",
       "license_note": "CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "收录十二经脉与奇经八脉，提供中英名称、循行描述和脏腑关联。适合与腧穴表交叉查词。",
       "tags": [
         "acupuncture",
@@ -62969,15 +63108,21 @@
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24546823",
         "项目说明": "https://lieke-ai.com/mb/data/meridians.html",
-        "配套工具": "https://doi.org/10.5281/zenodo.24554027"
+        "配套工具": "https://doi.org/10.5281/zenodo.24554027",
+        "Zenodo": "https://zenodo.org/records/24546823"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.5281/zenodo.24546822",
       "listed_files": 2,
       "related_ids": [
         "meridian-bridge-offline"
-      ]
+      ],
+      "reported_bytes": 28990,
+      "orgs": [
+        "Fuyunxiong Beijing Health Technology Co., Ltd."
+      ],
+      "reported_records": 20
     },
     {
       "id": "ds-meridian-bridge-glossary",
@@ -62991,7 +63136,7 @@
       "doi": "10.5281/zenodo.24546833",
       "access": "open",
       "license_note": "CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "用汉字、拼音和英文检索同一术语，可用于阅读英文材料或检查译名是否一致。",
       "tags": [
         "glossary"
@@ -62999,15 +63144,21 @@
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24546833",
         "项目说明": "https://lieke-ai.com/mb/data/glossary.html",
-        "配套工具": "https://doi.org/10.5281/zenodo.24554027"
+        "配套工具": "https://doi.org/10.5281/zenodo.24554027",
+        "Zenodo": "https://zenodo.org/records/24546833"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.5281/zenodo.24546832",
       "listed_files": 2,
       "related_ids": [
         "meridian-bridge-offline"
-      ]
+      ],
+      "reported_bytes": 293908,
+      "orgs": [
+        "Fuyunxiong Beijing Health Technology Co., Ltd."
+      ],
+      "reported_records": 204
     },
     {
       "id": "ds-meridian-bridge-theory",
@@ -63021,7 +63172,7 @@
       "doi": "10.5281/zenodo.24546827",
       "access": "open",
       "license_note": "CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "每条附中英说明和古籍出处，适合先查概念，再回到原书核对上下文。",
       "tags": [
         "glossary",
@@ -63030,15 +63181,21 @@
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24546827",
         "项目说明": "https://lieke-ai.com/mb/data/theory.html",
-        "配套工具": "https://doi.org/10.5281/zenodo.24554027"
+        "配套工具": "https://doi.org/10.5281/zenodo.24554027",
+        "Zenodo": "https://zenodo.org/records/24546827"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.5281/zenodo.24546826",
       "listed_files": 2,
       "related_ids": [
         "meridian-bridge-offline"
-      ]
+      ],
+      "reported_bytes": 351504,
+      "orgs": [
+        "Fuyunxiong Beijing Health Technology Co., Ltd."
+      ],
+      "reported_records": 127
     },
     {
       "id": "ds-meridian-bridge-herbs",
@@ -63052,7 +63209,7 @@
       "doi": "10.5281/zenodo.24546812",
       "access": "open",
       "license_note": "CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "按中英名称查分类、性味和文献说明。项目没有提供剂量、适应证或处方。",
       "tags": [
         "herbal",
@@ -63061,15 +63218,21 @@
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24546812",
         "项目说明": "https://lieke-ai.com/mb/data/herbs.html",
-        "配套工具": "https://doi.org/10.5281/zenodo.24554027"
+        "配套工具": "https://doi.org/10.5281/zenodo.24554027",
+        "Zenodo": "https://zenodo.org/records/24546812"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.5281/zenodo.24546811",
       "listed_files": 2,
       "related_ids": [
         "meridian-bridge-offline"
-      ]
+      ],
+      "reported_bytes": 1195708,
+      "orgs": [
+        "Fuyunxiong Beijing Health Technology Co., Ltd."
+      ],
+      "reported_records": 322
     },
     {
       "id": "ds-meridian-bridge-formulas",
@@ -63083,7 +63246,7 @@
       "doi": "10.5281/zenodo.24546818",
       "access": "open",
       "license_note": "CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "提供中英文献条目，列有方名、组成和出处。仅供核对文献，不列剂量。",
       "tags": [
         "herbal",
@@ -63092,15 +63255,21 @@
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24546818",
         "项目说明": "https://lieke-ai.com/mb/data/formulas.html",
-        "配套工具": "https://doi.org/10.5281/zenodo.24554027"
+        "配套工具": "https://doi.org/10.5281/zenodo.24554027",
+        "Zenodo": "https://zenodo.org/records/24546818"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.5281/zenodo.24546817",
       "listed_files": 2,
       "related_ids": [
         "meridian-bridge-offline"
-      ]
+      ],
+      "reported_bytes": 2289165,
+      "orgs": [
+        "Fuyunxiong Beijing Health Technology Co., Ltd."
+      ],
+      "reported_records": 213
     },
     {
       "id": "meridian-bridge-offline",
@@ -63113,7 +63282,7 @@
       "doi": "10.5281/zenodo.24554027",
       "access": "open",
       "license_note": "The Zenodo deposit lists CC BY 4.0. Check the applicable terms for bundled software and source references.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "按编号、中文、拼音或英文找穴位。工具包附六张中英表，共 1,294 条记录。相同表格已按主题分别编目。",
       "tags": [
         "tool",
@@ -63122,10 +63291,11 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24554027",
-        "项目说明": "https://lieke-ai.com/mb/data/"
+        "项目说明": "https://lieke-ai.com/mb/data/",
+        "Zenodo": "https://zenodo.org/records/24554027"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.5281/zenodo.24554026",
       "listed_files": 1,
       "related_ids": [
@@ -63135,6 +63305,10 @@
         "ds-meridian-bridge-theory",
         "ds-meridian-bridge-herbs",
         "ds-meridian-bridge-formulas"
+      ],
+      "reported_bytes": 1931957,
+      "orgs": [
+        "Fuyunxiong Beijing Health Technology Co., Ltd."
       ]
     },
     {
@@ -65697,7 +65871,7 @@
         {
           "repo": "TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc",
           "revision": "8f966f121c64bbcfbd9bf938f00448ed89cc4628",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "数据集",
@@ -65706,7 +65880,7 @@
       ],
       "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
       "access": "public-files",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "专题报告标注 N=1,465。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。",
       "tags": [
         "corpus",
@@ -65715,10 +65889,11 @@
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc",
-        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub"
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc/tree/8f966f121c64bbcfbd9bf938f00448ed89cc4628"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "ds-tcmindex-hub"
       ],
@@ -65747,7 +65922,7 @@
         {
           "repo": "TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f",
           "revision": "2ae9df989506b39a700efc2f0fc0494a805f0247",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "数据集",
@@ -65756,7 +65931,7 @@
       ],
       "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
       "access": "public-files",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "专题报告标注 N=1,474。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。",
       "tags": [
         "corpus",
@@ -65765,10 +65940,11 @@
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f",
-        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub"
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f/tree/2ae9df989506b39a700efc2f0fc0494a805f0247"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "ds-tcmindex-hub"
       ],
@@ -65797,7 +65973,7 @@
         {
           "repo": "TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531",
           "revision": "9efe81d806a17123e074c461f74bb8d2d7b13454",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "数据集",
@@ -65806,7 +65982,7 @@
       ],
       "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
       "access": "public-files",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "专题报告标注 N=1,476。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。",
       "tags": [
         "corpus",
@@ -65815,10 +65991,11 @@
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531",
-        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub"
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531/tree/9efe81d806a17123e074c461f74bb8d2d7b13454"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "ds-tcmindex-hub"
       ],
@@ -65847,7 +66024,7 @@
         {
           "repo": "TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c",
           "revision": "0bbaf36b469a949f2f9c411748ebc12453adea90",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "数据集",
@@ -65856,7 +66033,7 @@
       ],
       "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
       "access": "public-files",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "专题报告标注 N=1,487。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。",
       "tags": [
         "corpus",
@@ -65865,10 +66042,11 @@
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c",
-        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub"
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c/tree/0bbaf36b469a949f2f9c411748ebc12453adea90"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "ds-tcmindex-hub"
       ],
@@ -65897,7 +66075,7 @@
         {
           "repo": "TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849",
           "revision": "28082cbda6d1a93a7d9dbd460f121cb717971c57",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "数据集",
@@ -65906,7 +66084,7 @@
       ],
       "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
       "access": "public-files",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "专题报告标注 N=1,499。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。",
       "tags": [
         "corpus",
@@ -65915,10 +66093,11 @@
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849",
-        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub"
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849/tree/28082cbda6d1a93a7d9dbd460f121cb717971c57"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "ds-tcmindex-hub"
       ],
@@ -65947,7 +66126,7 @@
         {
           "repo": "TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e",
           "revision": "0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "gated": false,
           "listing": "data-files",
           "short_label": "数据集",
@@ -65956,7 +66135,7 @@
       ],
       "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
       "access": "public-files",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "summary_zh": "专题报告标注 N=1,500。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。",
       "tags": [
         "corpus",
@@ -65965,10 +66144,11 @@
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e",
-        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub"
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e/tree/0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "ds-tcmindex-hub"
       ],
@@ -86989,7 +87169,8 @@
       "journal_title": "Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine",
       "language": "chi",
       "related_ids": [
-        "person-li-zhaoguo-shnu"
+        "person-li-zhaoguo-shnu",
+        "paper-pmid-28844210"
       ]
     },
     {
@@ -87029,7 +87210,8 @@
       "journal_title": "Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine",
       "language": "chi",
       "related_ids": [
-        "person-li-zhaoguo-shnu"
+        "person-li-zhaoguo-shnu",
+        "paper-pmid-28844210"
       ]
     },
     {
@@ -87150,6 +87332,781 @@
       "language": "chi",
       "related_ids": [
         "person-li-zhaoguo-shnu"
+      ]
+    },
+    {
+      "id": "paper-pmid-33631381",
+      "status": "published",
+      "summary_zh": "先把症状按功能分成 24 类，缩小候选范围，再按原文与标准名的相似度排序。论文报告正确名称排在首位的比例为 82.1%，进入前三名的比例为 95.3%。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.jbi.2021.103718",
+      "type": "resource",
+      "name": "Traditional Chinese medicine symptom normalization approach leveraging hierarchical semantic information and text matching with attention mechanism",
+      "paper_title": "Traditional Chinese medicine symptom normalization approach leveraging hierarchical semantic information and text matching with attention mechanism",
+      "title_zh": "中医症状名称规范化中的分层语义与候选排序",
+      "first_author": "Qi Jia",
+      "authors": [
+        "Qi Jia",
+        "Dezheng Zhang",
+        "Shibing Yang",
+        "Chao Xia",
+        "Yingjie Shi",
+        "Hu Tao",
+        "Cong Xu",
+        "Xiong Luo",
+        "Dezheng Zhang",
+        "Yuekun Ma",
+        "Yuekun Ma",
+        "Yonghong Xie"
+      ],
+      "pmid": "33631381",
+      "tags": [
+        "nlp",
+        "normalization"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jbi.2021.103718",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33631381/",
+        "Europe PMC": "https://europepmc.org/article/MED/33631381"
+      },
+      "year": 2021,
+      "venue": "J Biomed Inform",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "date": "2021.02.22",
+      "volume": "116",
+      "article_number": "103718",
+      "related_ids": [
+        "stc-nf",
+        "tcm-symptom-norm",
+        "paper-pmid-38303427",
+        "surv-xiang2025-kg-classics",
+        "acu-gnn-bert",
+        "chest-bi-fhir"
+      ]
+    },
+    {
+      "id": "paper-pmid-38303427",
+      "status": "published",
+      "summary_zh": "同一句话可以带有多个症状标签。作者把症状本体和知识图谱接入 BERT、双向长短期记忆网络与条件随机场，研究如何兼顾词语边界和标签之间的联系。",
+      "verified_at": "2026-12-27",
+      "doi": "10.3934/mbe.2024017",
+      "type": "resource",
+      "name": "Enhancing traditional Chinese medicine diagnostics: Integrating ontological knowledge for multi-label symptom entity classification",
+      "paper_title": "Enhancing traditional Chinese medicine diagnostics: Integrating ontological knowledge for multi-label symptom entity classification",
+      "title_zh": "用症状本体和多标签学习提取中医症状",
+      "first_author": "Hangle Hu",
+      "authors": [
+        "Hangle Hu",
+        "Chunlei Cheng",
+        "Qing Ye",
+        "Lin Peng",
+        "Youzhi Shen"
+      ],
+      "pmid": "38303427",
+      "tags": [
+        "nlp",
+        "ner",
+        "ontology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3934/mbe.2024017",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38303427/",
+        "Europe PMC": "https://europepmc.org/article/MED/38303427"
+      },
+      "year": 2024,
+      "venue": "Math Biosci Eng",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "21",
+      "issue": "1",
+      "pages": "369-391",
+      "related_ids": [
+        "stc-nf",
+        "paper-pmid-33631381"
+      ]
+    },
+    {
+      "id": "paper-pmid-38650693",
+      "status": "published",
+      "summary_zh": "团队用 TemplateFC 在现代文献中找出实体，再按规则提取关系。图谱包含 10,346 个实体、40,919 条关系。可与 AcuKG 比较收录对象和建图方法。",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fdata.2024.1346958",
+      "type": "resource",
+      "name": "Acupuncture and tuina knowledge graph with prompt learning",
+      "paper_title": "Acupuncture and tuina knowledge graph with prompt learning",
+      "title_zh": "用提示学习构建针灸推拿知识图谱",
+      "first_author": "Xiaoran Li",
+      "authors": [
+        "Xiaoran Li",
+        "Xiaosong Han",
+        "Siqing Wei",
+        "Yanchun Liang",
+        "Renchu Guan"
+      ],
+      "pmid": "38650693",
+      "tags": [
+        "kg",
+        "ner",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fdata.2024.1346958",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38650693/",
+        "Europe PMC": "https://europepmc.org/article/MED/38650693",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11033463/"
+      },
+      "year": 2024,
+      "venue": "Front Big Data",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2024.04.08",
+      "volume": "7",
+      "article_number": "1346958",
+      "related_ids": [
+        "acukg"
+      ]
+    },
+    {
+      "id": "paper-pmid-35272414",
+      "status": "published",
+      "summary_zh": "文章比较三类术语识别方法，把工作分为文献预处理、序列标注、模型训练和效果评价。可用来设计标注流程，阅读时留意作者提出的方案和实际完成的实验。",
+      "verified_at": "2026-12-27",
+      "doi": "10.13703/j.0255-2930.20211107-k0002",
+      "type": "resource",
+      "name": "Automatic labeling and extraction of terms in natural language processing in acupuncture clinical literature",
+      "paper_title": "Automatic labeling and extraction of terms in natural language processing in acupuncture clinical literature",
+      "title_zh": "如何从针灸临床文献中识别术语",
+      "first_author": "Hua-Yun Liu",
+      "authors": [
+        "Hua-Yun Liu",
+        "Chen-Jing Han",
+        "Jie Xiong",
+        "Hai-Yan Li",
+        "Lei Lei",
+        "Bao-Yan Liu"
+      ],
+      "pmid": "35272414",
+      "tags": [
+        "nlp",
+        "ner",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20211107-k0002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35272414/",
+        "Europe PMC": "https://europepmc.org/article/MED/35272414"
+      },
+      "year": 2022,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "42",
+      "issue": "3",
+      "pages": "327-331"
+    },
+    {
+      "id": "paper-pmid-36075607",
+      "status": "published",
+      "summary_zh": "文章区分体表定位点与穴位的空间范围，再用从属、表里、位置和映射等关系表示经络与穴位。建库时可据此区分位置描述和概念归类。",
+      "verified_at": "2026-12-27",
+      "doi": "10.13703/j.0255-2930.20210914-0002",
+      "type": "resource",
+      "name": "Exploration of the construction of semantic framework of meridians and acupoints based on top-level ontology",
+      "paper_title": "Exploration of the construction of semantic framework of meridians and acupoints based on top-level ontology",
+      "title_zh": "经络与穴位的语义关系怎么表示",
+      "first_author": "Lu Fu",
+      "authors": [
+        "Lu Fu",
+        "Bao-Jin Li",
+        "Ke-Yu Yao",
+        "Yan Zhu"
+      ],
+      "pmid": "36075607",
+      "tags": [
+        "ontology",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20210914-0002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36075607/",
+        "Europe PMC": "https://europepmc.org/article/MED/36075607"
+      },
+      "year": 2022,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "42",
+      "issue": "9",
+      "pages": "1064-1072"
+    },
+    {
+      "id": "paper-pmid-40369928",
+      "status": "published",
+      "summary_zh": "作者参考人体解剖学基础模型和中医药学语言系统，以手太阴肺经穴位示范如何记录解剖实体及其属性。示例范围限于这条经脉。",
+      "verified_at": "2026-12-27",
+      "doi": "10.13703/j.0255-2930.20241223-k0004",
+      "type": "resource",
+      "name": "Analysis of the ontology construction approach to acupoint anatomy",
+      "paper_title": "Analysis of the ontology construction approach to acupoint anatomy",
+      "title_zh": "以手太阴肺经为例构建穴位解剖本体",
+      "first_author": "Wenwen Liu",
+      "authors": [
+        "Wenwen Liu",
+        "Xianghong Jing",
+        "Feng Yang"
+      ],
+      "pmid": "40369928",
+      "tags": [
+        "ontology",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20241223-k0004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40369928/",
+        "Europe PMC": "https://europepmc.org/article/MED/40369928"
+      },
+      "year": 2025,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "date": "2025.02.14",
+      "volume": "45",
+      "issue": "5",
+      "pages": "694-702"
+    },
+    {
+      "id": "paper-pmid-36633243",
+      "status": "published",
+      "summary_zh": "作者用 Protégé 整理动物实验和临床试验涉及的针刺效应，报告 199 个类、1,108 个实例和 5,123 条公理。论文给出了标准在知识组织中的一个应用。",
+      "verified_at": "2026-12-27",
+      "doi": "10.13703/j.0255-2930.20211204-k0004",
+      "type": "resource",
+      "name": "Research on ontology construction of acupuncture effect based on ISO/TS 16843-6: 2022",
+      "paper_title": "Research on ontology construction of acupuncture effect based on ISO/TS 16843-6: 2022",
+      "title_zh": "根据 ISO/TS 16843-6:2022 构建针刺效应本体",
+      "first_author": "Hua-Jun Sun",
+      "authors": [
+        "Hua-Jun Sun",
+        "Hai-Yan Li",
+        "Li-Rong Jia",
+        "Lei Lei",
+        "Bao-Yan Liu",
+        "Jie Xiong",
+        "Chen-Jing Han",
+        "Hua-Yun Liu",
+        "Xi Wang"
+      ],
+      "pmid": "36633243",
+      "tags": [
+        "ontology",
+        "acupuncture",
+        "standard"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20211204-k0004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36633243/",
+        "Europe PMC": "https://europepmc.org/article/MED/36633243"
+      },
+      "year": 2023,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "43",
+      "issue": "1",
+      "pages": "73-78",
+      "related_ids": [
+        "expert-iso-ts-16843-6-2022"
+      ]
+    },
+    {
+      "id": "paper-pmid-28883193",
+      "status": "published",
+      "summary_zh": "专家按模板填表，工具将表格转为 OWL 本体。作者以中药为例，用 SPARQL 和描述逻辑查询检验能否找出某个方剂含有哪些物质。",
+      "verified_at": "2026-12-27",
+      "doi": "10.3233/978-1-61499-808-2-165",
+      "type": "resource",
+      "name": "Expert2OWL: A Methodology for Pattern-Based Ontology Development",
+      "paper_title": "Expert2OWL: A Methodology for Pattern-Based Ontology Development",
+      "title_zh": "Expert2OWL 如何将专家表格转为中药本体",
+      "first_author": "Kais Tahar",
+      "authors": [
+        "Kais Tahar",
+        "Jie Xu",
+        "Heinrich Herre"
+      ],
+      "pmid": "28883193",
+      "tags": [
+        "ontology",
+        "herbal-medicine"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3233/978-1-61499-808-2-165",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28883193/",
+        "Europe PMC": "https://europepmc.org/article/MED/28883193"
+      },
+      "year": 2017,
+      "venue": "Stud Health Technol Inform",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "243",
+      "pages": "165-169"
+    },
+    {
+      "id": "paper-pmid-25129379",
+      "status": "published",
+      "summary_zh": "文章讨论怎样把临床术语的分类思路变成计算机能处理、不同系统能共享的概念体系，并回顾已有的术语分析工作。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1007/s11684-014-0348-9",
+      "type": "resource",
+      "name": "Ontological reconstruction of the clinical terminology of traditional Chinese medicine",
+      "paper_title": "Ontological reconstruction of the clinical terminology of traditional Chinese medicine",
+      "title_zh": "用本体重建中医临床术语体系",
+      "first_author": "Li Ma",
+      "authors": [
+        "Li Ma",
+        "Baoyan Liu",
+        "Qi Xie",
+        "Shusong Mao",
+        "Zhiwei Cui"
+      ],
+      "pmid": "25129379",
+      "tags": [
+        "ontology",
+        "terminology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11684-014-0348-9",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25129379/",
+        "Europe PMC": "https://europepmc.org/article/MED/25129379"
+      },
+      "year": 2014,
+      "venue": "Front Med",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "date": "2014.08.16",
+      "volume": "8",
+      "issue": "3",
+      "pages": "358-361"
+    },
+    {
+      "id": "paper-pmid-28844210",
+      "status": "published",
+      "summary_zh": "作者按代表性人物和事件划分三个阶段，比较译名选择与标准制定的变化。可沿参考文献追到《黄帝内经》译本研究和两套术语标准的逐项比较。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/s2095-4964(17)60357-1",
+      "type": "resource",
+      "name": "A history of standardization in the English translation of traditional Chinese medicine terminology",
+      "paper_title": "A history of standardization in the English translation of traditional Chinese medicine terminology",
+      "title_zh": "中医术语英译标准化的历史",
+      "first_author": "Xiao Ye",
+      "authors": [
+        "Xiao Ye",
+        "Hong-Xia Zhang"
+      ],
+      "pmid": "28844210",
+      "tags": [
+        "history",
+        "translation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s2095-4964(17)60357-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28844210/",
+        "Europe PMC": "https://europepmc.org/article/MED/28844210"
+      },
+      "year": 2017,
+      "venue": "J Integr Med",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "15",
+      "issue": "5",
+      "pages": "344-350",
+      "related_ids": [
+        "paper-pmid-21078276",
+        "paper-pmid-20939992",
+        "paper-pmid-28088255"
+      ]
+    },
+    {
+      "id": "paper-pmid-41126295",
+      "status": "published",
+      "summary_zh": "研究比较保留原有文化表达和改用读者熟悉的表达，两组各有 42 名参与者。评价维度包括术语精确度和文化特征保留程度。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/s13010-025-00199-7",
+      "type": "resource",
+      "name": "Translation adaptation of TCM (Traditional Chinese Medicine) terminology for speakers of other cultures: features of cultural connotation",
+      "paper_title": "Translation adaptation of TCM (Traditional Chinese Medicine) terminology for speakers of other cultures: features of cultural connotation",
+      "title_zh": "《难经》俄译中的术语选择与读者理解",
+      "first_author": "Kuo Chen",
+      "authors": [
+        "Kuo Chen",
+        "Jiadong Hu",
+        "Irina Karabulatova"
+      ],
+      "pmid": "41126295",
+      "tags": [
+        "translation",
+        "russian"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13010-025-00199-7",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41126295/",
+        "Europe PMC": "https://europepmc.org/article/MED/41126295",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542145/"
+      },
+      "year": 2025,
+      "venue": "Philos Ethics Humanit Med",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2025.10.22",
+      "volume": "20",
+      "issue": "1",
+      "article_number": "34"
+    },
+    {
+      "id": "paper-pmid-28578485",
+      "status": "published",
+      "summary_zh": "作者从出版、教学和跨国学术交流出发，讨论统一用语的需求和政府角色。文章表达的是作者对标准制定的看法。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1007/s11655-017-2760-x",
+      "type": "resource",
+      "name": "Thoughts on the importance of government regulated Chinese medicine terminology standardization",
+      "paper_title": "Thoughts on the importance of government regulated Chinese medicine terminology standardization",
+      "title_zh": "政府在中医术语标准化中的作用",
+      "first_author": "Ioannis Solos",
+      "authors": [
+        "Ioannis Solos",
+        "Mei Hong",
+        "Jie Ding",
+        "Jian-Ping Zhu",
+        "Li-Guo Chen"
+      ],
+      "pmid": "28578485",
+      "tags": [
+        "terminology",
+        "translation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11655-017-2760-x",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28578485/",
+        "Europe PMC": "https://europepmc.org/article/MED/28578485"
+      },
+      "year": 2017,
+      "venue": "Chin J Integr Med",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "date": "2017.06.03"
+    },
+    {
+      "id": "paper-pmid-28088255",
+      "status": "published",
+      "summary_zh": "作者整理当时查到的 13 种英译本并比较各自特点。按译者、年代和所译篇目追查原书时，可从这篇综述入手。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/s2095-4964(17)60310-8",
+      "type": "resource",
+      "name": "A review on different English versions of an ancient classic of Chinese medicine: Huang Di Nei Jing",
+      "paper_title": "A review on different English versions of an ancient classic of Chinese medicine: Huang Di Nei Jing",
+      "title_zh": "《黄帝内经》十三种英译本述评",
+      "first_author": "Xiao Ye",
+      "authors": [
+        "Xiao Ye",
+        "Min-Hua Dong"
+      ],
+      "pmid": "28088255",
+      "tags": [
+        "translation",
+        "classics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s2095-4964(17)60310-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28088255/",
+        "Europe PMC": "https://europepmc.org/article/MED/28088255"
+      },
+      "year": 2017,
+      "venue": "J Integr Med",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "15",
+      "issue": "1",
+      "pages": "11-18",
+      "related_ids": [
+        "paper-pmid-28844210"
+      ]
+    },
+    {
+      "id": "expert-iso-16843-1-2025",
+      "status": "published",
+      "summary_zh": "描述一个穴位时，需要把穴位本身与它的名称、代号和定位信息分开。查找穴位概念如何组织，可先读这一部分。 已撤销的 ISO/TS 16843-1:2016 可供核对旧文献。",
+      "verified_at": "2026-12-27",
+      "type": "expert",
+      "section": "标准",
+      "name": "ISO 16843-1:2025 针灸术语分类结构 · 穴位",
+      "year": 2025,
+      "date": "2025.11",
+      "standard_number": "ISO 16843-1:2025",
+      "tags": [
+        "standard",
+        "informatics",
+        "acupuncture"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/88568.html",
+        "旧版 ISO/TS 16843-1:2016": "https://www.iso.org/standard/69406.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard."
+    },
+    {
+      "id": "expert-iso-16843-2-2025",
+      "status": "published",
+      "summary_zh": "同一个穴位可以对应不同的操作记录。做信息抽取时，可用本部分核对哪些词语描述操作，穴位名称另查第 1 部分。 已撤销的 ISO/TS 16843-2:2015 可供核对旧文献。",
+      "verified_at": "2026-12-27",
+      "type": "expert",
+      "section": "标准",
+      "name": "ISO 16843-2:2025 针灸术语分类结构 · 针刺操作",
+      "year": 2025,
+      "date": "2025.07",
+      "standard_number": "ISO 16843-2:2025",
+      "tags": [
+        "standard",
+        "informatics",
+        "acupuncture"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/88569.html",
+        "旧版 ISO/TS 16843-2:2015": "https://www.iso.org/standard/69409.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard."
+    },
+    {
+      "id": "expert-iso-ts-16843-3-2017",
+      "status": "published",
+      "summary_zh": "面向灸法术语的概念结构。整理文献时，可用它来核对灸法名称和类别，避免把所有技术都标成针刺。",
+      "verified_at": "2026-12-27",
+      "type": "expert",
+      "section": "标准",
+      "name": "ISO/TS 16843-3:2017 针灸术语分类结构 · 灸法",
+      "year": 2017,
+      "date": "2017.12",
+      "standard_number": "ISO/TS 16843-3:2017",
+      "tags": [
+        "standard",
+        "informatics",
+        "acupuncture"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/67899.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard."
+    },
+    {
+      "id": "expert-iso-ts-16843-4-2017",
+      "status": "published",
+      "summary_zh": "供整理经脉概念和名称时查阅。将经脉与穴位两类记录分开，有助于把文献里的归属关系保留下来。 修订项目另列，引用时请确认版次。",
+      "verified_at": "2026-12-27",
+      "type": "expert",
+      "section": "标准",
+      "name": "ISO/TS 16843-4:2017 针灸术语分类结构 · 经脉",
+      "year": 2017,
+      "date": "2017.12",
+      "standard_number": "ISO/TS 16843-4:2017",
+      "tags": [
+        "standard",
+        "informatics",
+        "acupuncture"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/68587.html",
+        "修订项目": "https://www.iso.org/standard/92402.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard."
+    },
+    {
+      "id": "expert-iso-ts-16843-5-2019",
+      "status": "published",
+      "summary_zh": "面向拔罐术语的分类和表达。给针灸文献做标注时，可单独记录文中的拔罐方法，方便按技术检索。",
+      "verified_at": "2026-12-27",
+      "type": "expert",
+      "section": "标准",
+      "name": "ISO/TS 16843-5:2019 针灸术语分类结构 · 拔罐",
+      "year": 2019,
+      "date": "2019.03",
+      "standard_number": "ISO/TS 16843-5:2019",
+      "tags": [
+        "standard",
+        "informatics",
+        "acupuncture"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/71053.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard."
+    },
+    {
+      "id": "expert-iso-ts-16843-6-2022",
+      "status": "published",
+      "summary_zh": "研究中记录了什么效应、如何表达这些概念，可查本部分。下方论文用它构建本体，区分实验对象、过程和结果。 修订项目另列，引用时请确认版次。",
+      "verified_at": "2026-12-27",
+      "type": "expert",
+      "section": "标准",
+      "name": "ISO/TS 16843-6:2022 针灸术语分类结构 · 针刺效应",
+      "year": 2022,
+      "date": "2022.06",
+      "standard_number": "ISO/TS 16843-6:2022",
+      "tags": [
+        "standard",
+        "informatics",
+        "acupuncture"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/81368.html",
+        "修订项目": "https://www.iso.org/standard/93587.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard.",
+      "related_ids": [
+        "paper-pmid-36633243"
+      ]
+    },
+    {
+      "id": "paper-tpscre-2025",
+      "status": "published",
+      "summary_zh": "TPSCRE 同时提取专利中的中药实体和它们之间的关系。在作者自建数据集上，两项 F1 分别为 94.71% 和 87.56%。论文和同名数据各有 DOI，实验采用的数据版本待核。",
+      "verified_at": "2026-12-27",
+      "name": "TPSCRE 中药专利实体和关系抽取",
+      "paper_title": "一种融合语义特征和多层交叉注意力机制的中药专利文本实体关系联合抽取模型",
+      "title_zh": "一种融合语义特征和多层交叉注意力机制的中药专利文本实体关系联合抽取模型",
+      "type": "resource",
+      "year": 2025,
+      "venue": "数据分析与知识发现",
+      "authors": [
+        "邓娜",
+        "喻卓群",
+        "但文俊",
+        "陈旭",
+        "刘树栋"
+      ],
+      "first_author": "邓娜",
+      "volume": "9",
+      "issue": "7",
+      "pages": "141-153",
+      "tags": [
+        "nlp",
+        "ner",
+        "patent"
+      ],
+      "doi": "10.11925/infotech.2096-3467.2024.0679",
+      "links": {
+        "DOI": "https://doi.org/10.11925/infotech.2096-3467.2024.0679",
+        "期刊目录": "https://manu44.magtech.com.cn/Jwk_infotech_wk3/CN/Y2025/V9/I7"
+      },
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Journal record and original summary only. Check the publisher for reuse rights.",
+      "related_ids": [
+        "ds-tpscre-v2"
+      ]
+    },
+    {
+      "id": "ds-tpscre-v2",
+      "status": "published",
+      "summary_zh": "ScienceDB 登记的 TPSCRE 第二版共 72 个文件，合计 1,065,240,672 字节。平台标注 CC0 1.0。文件数量不能用来推算专利数、标注数或训练集大小。",
+      "verified_at": "2026-12-27",
+      "name": "TPSCRE 中药专利文本研究资料 V2",
+      "section": "公开资料整理",
+      "type": "dataset",
+      "year": 2024,
+      "date": "2024.07.26",
+      "venue": "ScienceDB",
+      "source_title": "TPSCRE: A Joint Model for Entity and Relation Extraction in Traditional Chinese Medicine Patent Texts by Integrating Semantic Features and Multi-layer Cross-attention Mechanisms",
+      "doi": "10.57760/sciencedb.10118",
+      "listed_files": 72,
+      "reported_bytes": 1065240672,
+      "release_version": "V2",
+      "authors": [
+        "Yu Zhuoqun"
+      ],
+      "tags": [
+        "corpus",
+        "ner",
+        "patent"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.10118",
+        "数据集": "https://www.scidb.cn/detail?dataSetId=e9c545b78cce49dc81436a015430ac4c",
+        "DataCite": "https://api.datacite.org/dois/10.57760/sciencedb.10118"
+      },
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "DataCite lists CC0 1.0 for this deposit. Check the scope of third-party rights separately. Only repository metadata was verified.",
+      "related_ids": [
+        "paper-tpscre-2025"
+      ]
+    },
+    {
+      "id": "ds-chengdu-ner-supplements",
+      "status": "published",
+      "summary_zh": "两份附件分别介绍如何划分实体、如何在上下文中理解十种常见证候。原论文中的 10,197 条病历片段有单独的获取条件。",
+      "verified_at": "2026-12-27",
+      "name": "成都中医临床实体标注指南与证候示例",
+      "type": "dataset",
+      "section": "公开资料整理",
+      "venue": "Figshare",
+      "year": 2020,
+      "date": "2020.04.08",
+      "doi": "10.6084/m9.figshare.c.4930026.v1",
+      "tags": [
+        "corpus",
+        "ner",
+        "annotation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.c.4930026.v1",
+        "标注指南": "https://doi.org/10.6084/m9.figshare.12097455.v1",
+        "证候示例": "https://doi.org/10.6084/m9.figshare.12097461.v1",
+        "论文": "https://doi.org/10.1186/s12911-020-1079-2"
+      },
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Figshare labels both supplements CC BY + CC0. Check the terms for each component. Access to the clinical corpus is separate.",
+      "related_ids": [
+        "tcm-clinical-ner"
       ]
     }
   ]

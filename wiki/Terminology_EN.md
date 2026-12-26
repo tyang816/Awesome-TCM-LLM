@@ -4,7 +4,7 @@
 
 [中文](Terminology.md)
 
-[Choose a research question](#catalog-topic-1) · [Source standards](#catalog-topic-2) · [Comparative series](#catalog-topic-3) · [From terms to complete sentences](#catalog-topic-4)
+[Choose a research question](#catalog-topic-1) · [Source standards](#catalog-topic-2) · [Comparative series](#catalog-topic-3) · [From terms to complete sentences](#catalog-topic-4) · [From consultation to term extraction](#catalog-topic-5)
 
 <a name="catalog-topic-1"></a>
 
@@ -146,5 +146,17 @@ Related papers by the same author. The six papers on sentences are listed by iss
 ### Before citing
 
 The title and pages of PMID 21849155 match combined visceral disorders. An unrelated abstract in Europe PMC was excluded.
+
+<a name="catalog-topic-5"></a>
+
+## From consultation to term extraction
+
+| Question | Original sources | What to check |
+| --- | --- | --- |
+| How is a consultation model trained? | [MedChatZH](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Dialogues](https://huggingface.co/datasets/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) | Compare training on books with tuning on dialogues. The studies below are independent reading suggestions, with no implication of shared training data. |
+| How are symptoms annotated? | [Guide](https://doi.org/10.6084/m9.figshare.12097455.v1) · [Examples](https://doi.org/10.6084/m9.figshare.12097461.v1) · [Multi-label extraction](https://doi.org/10.3934/mbe.2024017) | Compare span boundaries before labels. The two supplements do not provide the complete clinical corpus. |
+| How do variants map to a standard term? | [Similarity](https://doi.org/10.1186/1471-2105-11-40) · [Ranking](https://doi.org/10.1016/j.jbi.2021.103718) · [STC-NF](https://doi.org/10.2196/85825) | Distinguish a top-three hit from one correct answer. Check how many symptoms a phrase can express. |
+| How are acupuncture graphs built? | [TemplateFC](https://doi.org/10.3389/fdata.2024.1346958) · [AcuKG](https://doi.org/10.1093/jamia/ocaf179) · [ISO/TS 16843-6](https://www.iso.org/standard/81368.html) · [Implementation](https://doi.org/10.13703/j.0255-2930.20211204-k0004) | Compare scope before node and edge counts. The last paper explicitly applies Part 6. |
+| How are entities and relations extracted from patents? | [TPSCRE](https://doi.org/10.11925/infotech.2096-3467.2024.0679) · [ScienceDB V2](https://doi.org/10.57760/sciencedb.10118) | Read the two F1 scores separately. Check the exact data version and splits before replication. |
 
 [Home](../README_EN.md) · [Topics](Topics.md) · [Quick lookup](QuickFind.md) · [Coverage](Coverage.md)
