@@ -12087,9 +12087,9 @@ items:
   name: 一种基于人工智能的方剂配制方法、系统、介质和设备
   type: patent
   year: 2026
-  date: '2026.02'
+  date: 2026.02.03
   venue: CN121460056A
-  summary_zh: 用大语言模型从医案实体判定病名与证型并生成初步方剂，再由大语言模型评分，未达标则按结构化建议重新生成（公开，未授权）
+  summary_zh: 用大语言模型从医案实体判定病名与证型并生成初步方剂，再由大语言模型评分，未达标则按结构化建议重新生成。
   orgs:
   - 中国计量大学
   tags:
@@ -12097,15 +12097,20 @@ items:
   - prescription
   links:
     专利: https://patents.google.com/patent/CN121460056A/zh
+    同族记录: https://patents.google.com/patent/CN121460056A/en
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  application_number: CN202511615569.3A
+  patent_family_id: '98588111'
+  priority_date: '2025-11-06'
+  family_checked_at: '2026-12-26'
 - id: pat-cn122531762
   name: 基于生成式模拟医案构建的定制化中医处方推荐大模型
   type: patent
   year: 2026
-  date: '2026.08'
+  date: 2026.08.07
   venue: CN122531762A
-  summary_zh: 用规则引擎穷举结构化中医特征，再由大语言模型写成模拟医案，并微调得到定制化处方推荐大模型（公开，未授权）
+  summary_zh: 用规则引擎穷举结构化中医特征，再由大语言模型写成模拟医案，并微调得到定制化处方推荐大模型。
   orgs:
   - 北京中医药大学
   tags:
@@ -12113,8 +12118,13 @@ items:
   - prescription
   links:
     专利: https://patents.google.com/patent/CN122531762A/zh
+    同族记录: https://patents.google.com/patent/CN122531762A/en
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  application_number: CN202610205899.3A
+  patent_family_id: '100751074'
+  priority_date: '2026-02-12'
+  family_checked_at: '2026-12-26'
 - id: pat-cn122436251
   name: 一种融合时空特征的针灸推理模型构建方法、系统及设备
   type: patent
@@ -12138,9 +12148,9 @@ items:
   name: 针灸穴位推荐方法及其模型获取方法、装置、设备及介质
   type: patent
   year: 2025
-  date: '2025.09'
+  date: 2025.09.19
   venue: CN120674039A
-  summary_zh: 用病历对语言模型做初步训练，建立症状与针灸穴位的语义映射，再经参数微调与策略优化得到穴位推荐模型（公开，未授权）
+  summary_zh: 用病历对语言模型做初步训练，建立症状与针灸穴位的语义映射，再经参数微调与策略优化得到穴位推荐模型。
   orgs:
   - 河南工业大学
   tags:
@@ -12148,15 +12158,20 @@ items:
   - agent
   links:
     专利: https://patents.google.com/patent/CN120674039A/zh
+    同族记录: https://patents.google.com/patent/CN120674039A/en
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  application_number: CN202510820441.4A
+  patent_family_id: '97050248'
+  priority_date: '2025-06-19'
+  family_checked_at: '2026-12-26'
 - id: pat-cn121524286
   name: 一种心血管疾病的基于针灸诊疗知识图谱的智能问答系统
   type: patent
   year: 2026
-  date: '2026.02'
+  date: 2026.02.13
   venue: CN121524286A
-  summary_zh: 构建心血管疾病针灸诊疗知识图谱，结构化查询结果交云端大语言模型润色；查不到时由大语言模型直接作答并提示仅供参考（公开，未授权）
+  summary_zh: 构建心血管疾病针灸诊疗知识图谱，结构化查询结果交云端大语言模型润色；查不到时由大语言模型直接作答并提示仅供参考。
   orgs:
   - 天津中医药大学第一附属医院
   - 江汉大学
@@ -12166,8 +12181,13 @@ items:
   - agent
   links:
     专利: https://patents.google.com/patent/CN121524286A/zh
+    同族记录: https://patents.google.com/patent/CN121524286A/en
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  application_number: CN202511400416.7A
+  patent_family_id: '98732689'
+  priority_date: '2025-09-28'
+  family_checked_at: '2026-12-26'
 - id: news-202601-05
   name: 河南健康产业大会展示神农本草大模型与中医经络辅助诊断模型
   type: news
@@ -15075,51 +15095,66 @@ items:
   links:
     授权: https://patents.google.com/patent/CN121436110B/zh
     公开: https://patents.google.com/patent/CN121436110A/zh
+    同族记录: https://patents.google.com/patent/CN121436110B/en
   status: published
-  verified_at: '2026-11-05'
-  date: '2026.07'
+  verified_at: '2026-12-26'
+  date: 2026.07.31
   venue: CN121436110B
   orgs:
   - Daan Health Technology Beijing Co ltd
   patent_status: granted-per-A-timeline
   access: public-patent-text
   evidence_level: primary-page
+  application_number: CN202511351786.6A
+  patent_family_id: '98531764'
+  priority_date: '2025-09-22'
+  family_checked_at: '2026-12-26'
 - id: patent-cn121436111b
   name: 一种基于多模态数据融合的中医智能辨证模型训练系统及方法
   type: patent
   year: 2026
-  summary_zh: 通过症状链、证候要素评分、证型逻辑组合与矛盾检测组织辨证推理。2026年5月15日授权，Google Patents显示Active；其权利要求侧重结构化推理，未据此认定公开了LLM权重。
+  summary_zh: 通过症状链、证候要素评分、证型逻辑组合与矛盾检测组织辨证推理。2026年5月15日授权；其权利要求侧重结构化推理，未据此认定公开了LLM权重。
   tags:
   - patent
   links:
     专利: https://patents.google.com/patent/CN121436111B/zh
+    同族记录: https://patents.google.com/patent/CN121436111B/en
   status: published
-  verified_at: '2026-11-05'
-  date: '2026.05'
+  verified_at: '2026-12-26'
+  date: 2026.05.15
   venue: CN121436111B
   orgs:
   - Daan Health Technology Beijing Co ltd
   patent_status: granted-active
   access: public-patent-text
   evidence_level: primary-page
+  application_number: CN202511351798.9A
+  patent_family_id: '98543589'
+  priority_date: '2025-09-22'
+  family_checked_at: '2026-12-26'
 - id: patent-cn122599028a
   name: 一种基于AI大模型的中医天地岁人四维辨证辅助诊疗系统
   type: patent
   year: 2026
-  summary_zh: 结合多部位多压力脉象、时序节律编码与体质识别，生成中药和经络穴位推荐。2026年8月18日公开；原页显示Pending，仅为技术方案公开。
+  summary_zh: 结合多部位多压力脉象、时序节律编码与体质识别，生成中药和经络穴位推荐。2026年8月18日公开。
   tags:
   - patent
   links:
     专利: https://patents.google.com/patent/CN122599028A/zh
+    同族记录: https://patents.google.com/patent/CN122599028A/en
   status: published
-  verified_at: '2026-11-05'
-  date: '2026.08'
+  verified_at: '2026-12-26'
+  date: 2026.08.18
   venue: CN122599028A
   orgs:
   - Gaobele Biotech Guangzhou Co ltd
   patent_status: published-pending
   access: public-patent-text
   evidence_level: primary-page
+  application_number: CN202610582784.6A
+  patent_family_id: '100877872'
+  priority_date: '2026-04-29'
+  family_checked_at: '2026-12-26'
 - id: person-li-shao
   name: 李梢
   type: person
@@ -29779,32 +29814,42 @@ items:
   name: 基于因果知识图谱的LLM中医辅助诊疗方法、介质和设备
   type: patent
   year: 2026
-  date: '2026.11'
+  date: 2026.11.20
   venue: CN123143065A
   orgs:
   - 厦门大学
-  summary_zh: 厦门大学申请，发明人赖昭红、罗成杰、蔡佳谋、何捷舟、罗志明。摘要：构建医学因果知识图谱；获取目标对象的诊疗信息，从图谱中确定与目标对象相关联的局部因果子图并构建对应的推理证据上下文；将诊疗信息和推理证据上下文输入大语言模型，使大语言模型依据推理证据上下文中的证据路径进行受限推理，输出初始诊疗信息；对初始诊疗信息进行一致性校验，利用医学因果知识图谱对诊断结论和/或治疗方案进行验证，未通过校验时基于推理证据上下文和校验结果进行修正或重新生成，获得目标诊疗结果。摘要称该方法能够提高中医辅助诊疗结果的辨证逻辑一致性和可解释性。Google Patents时间线显示2026年9月9日申请、2026年11月20日公开，状态Pending，仅为发明专利申请公开。本次打开了Google Patents官方公开页（中文页）。
+  summary_zh: 厦门大学申请，发明人赖昭红、罗成杰、蔡佳谋、何捷舟、罗志明。摘要：构建医学因果知识图谱；获取目标对象的诊疗信息，从图谱中确定与目标对象相关联的局部因果子图并构建对应的推理证据上下文；将诊疗信息和推理证据上下文输入大语言模型，使大语言模型依据推理证据上下文中的证据路径进行受限推理，输出初始诊疗信息；对初始诊疗信息进行一致性校验，利用医学因果知识图谱对诊断结论和/或治疗方案进行验证，未通过校验时基于推理证据上下文和校验结果进行修正或重新生成，获得目标诊疗结果。摘要称该方法能够提高中医辅助诊疗结果的辨证逻辑一致性和可解释性。Google Patents时间线显示2026年9月9日申请、2026年11月20日公开，仅为专利申请公开。
   tags:
   - patent
   links:
     专利: https://patents.google.com/patent/CN123143065A/zh
+    同族记录: https://patents.google.com/patent/CN123143065A/en
   status: published
-  verified_at: '2026-12-09'
+  verified_at: '2026-12-26'
+  application_number: CN202611390497.1A
+  patent_family_id: '102021413'
+  priority_date: '2026-09-09'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123030661a
   name: 基于多模型异构融合与知识图谱的中医药文献挖掘系统
   type: patent
   year: 2026
-  date: '2026.11'
+  date: 2026.11.03
   venue: CN123030661A
   orgs:
   - 中国人民解放军空军军医大学
-  summary_zh: 申请人在Google Patents上显示为Air Force Medical University（空军军医大学），发明人苗翠、康晓宁、董友飞、林瑶、张欢、秦松柏。摘要：涉及自然语言处理与知识图谱技术领域，系统包括数据接入层、文本预处理层、模型融合层、图谱构建层、数据挖掘层和应用交互层；接收原始文献，结合历史词频完成纠错替换；提取依存句法特征检测省略现象，利用掩码矩阵阻断配伍冲突完成语义补全；统一分类器张量维度，引入极值拦截转人工兜底复核，基于动态权重加权融合冲突结果；联合高维语义与字面相似度转换为图谱；调用频繁模式增长算法，维持置信度不变自适应衰减支持度提取规则；解析查询，并在排序前校验用户状态强制清零辅助参数以平滑冷启动。摘要称其提升文本处理精度与运算稳定性。Google Patents时间线显示2026年7月14日申请、2026年11月3日公开，状态Pending，仅为发明专利申请公开。本次打开了Google Patents官方公开页（中文页）。
+  summary_zh: 申请人在Google Patents上显示为Air Force Medical University（空军军医大学），发明人苗翠、康晓宁、董友飞、林瑶、张欢、秦松柏。摘要：涉及自然语言处理与知识图谱技术领域，系统包括数据接入层、文本预处理层、模型融合层、图谱构建层、数据挖掘层和应用交互层；接收原始文献，结合历史词频完成纠错替换；提取依存句法特征检测省略现象，利用掩码矩阵阻断配伍冲突完成语义补全；统一分类器张量维度，引入极值拦截转人工兜底复核，基于动态权重加权融合冲突结果；联合高维语义与字面相似度转换为图谱；调用频繁模式增长算法，维持置信度不变自适应衰减支持度提取规则；解析查询，并在排序前校验用户状态强制清零辅助参数以平滑冷启动。摘要称其提升文本处理精度与运算稳定性。Google Patents时间线显示2026年7月14日申请、2026年11月3日公开，仅为专利申请公开。
   tags:
   - patent
   links:
     专利: https://patents.google.com/patent/CN123030661A/zh
+    同族记录: https://patents.google.com/patent/CN123030661A/en
   status: published
-  verified_at: '2026-12-09'
+  verified_at: '2026-12-26'
+  application_number: CN202611044345.6A
+  patent_family_id: '101811236'
+  priority_date: '2026-07-14'
+  family_checked_at: '2026-12-26'
 - id: patent-cn121565375b
   name: 基于知识图谱的中药配方智能推荐与安全监控系统
   type: patent
@@ -29829,18 +29874,23 @@ items:
   name: 基于知识图谱与大模型双驱动的中医诊疗协同方法
   type: patent
   year: 2026
-  date: '2026.08'
+  date: 2026.08.07
   venue: CN122245648B
   orgs:
   - Sichuan Futaimei Technology Co ltd
-  summary_zh: 申请人在Google Patents上显示为Sichuan Futaimei Technology Co ltd，发明人王刚。摘要：涉及人工智能与智慧医疗信息处理技术领域；获取病历文本，提取自然语言术语并映射至标准数字化编码，得到结构化病历数据；基于中医古籍、临床文献与医案等多源中医数据抽取三元组，调用状态机冲突检测机制依据病理与药性禁忌规则过滤，构建并动态更新包含病证、治法、方剂与中药实体的中医知识图谱；将结构化病历转换为上下文提示文本，在图谱中匹配病证节点为起点，按由证至法、法至方、方至药的推导逻辑链条检索提取结构化医学证据；将医学证据与上下文拼接输入预训练大语言模型推理生成中医辅助诊疗参考信息。摘要称其利用图谱底层逻辑约束模型生成边界，降低处方配伍幻觉概率，提升辅助诊疗结果的合规性与可追溯性。Google Patents时间线显示2026年5月22日申请、2026年6月19日公开A文本、2026年8月7日授权并公布B文本，状态Active。本次打开了Google Patents官方公开页（中文页）。
+  summary_zh: 申请人在Google Patents上显示为Sichuan Futaimei Technology Co ltd，发明人王刚。摘要：涉及人工智能与智慧医疗信息处理技术领域；获取病历文本，提取自然语言术语并映射至标准数字化编码，得到结构化病历数据；基于中医古籍、临床文献与医案等多源中医数据抽取三元组，调用状态机冲突检测机制依据病理与药性禁忌规则过滤，构建并动态更新包含病证、治法、方剂与中药实体的中医知识图谱；将结构化病历转换为上下文提示文本，在图谱中匹配病证节点为起点，按由证至法、法至方、方至药的推导逻辑链条检索提取结构化医学证据；将医学证据与上下文拼接输入预训练大语言模型推理生成中医辅助诊疗参考信息。摘要称其利用图谱底层逻辑约束模型生成边界，降低处方配伍幻觉概率，提升辅助诊疗结果的合规性与可追溯性。Google Patents时间线显示2026年5月22日申请、2026年6月19日公开A文本、2026年8月7日授权并公布B文本。
   tags:
   - patent
   links:
     授权: https://patents.google.com/patent/CN122245648B/zh
     公开: https://patents.google.com/patent/CN122245648A/zh
+    同族记录: https://patents.google.com/patent/CN122245648B/en
   status: published
-  verified_at: '2026-12-09'
+  verified_at: '2026-12-26'
+  application_number: CN202610709840.8A
+  patent_family_id: '100138488'
+  priority_date: '2026-05-22'
+  family_checked_at: '2026-12-26'
 - id: news-202510-nhsa-tcm-advantage-disease-payment
   name: 国家医保局办公室、国家中医药局综合司印发《关于开展中医优势病种按病种付费试点工作的通知》
   type: news
@@ -30793,77 +30843,102 @@ items:
   name: 面向中医问答的分层知识检索与依据增强生成方法和系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123219506A
   orgs:
   - Lanzhou University
-  summary_zh: 申请人在 Google Patents 上显示为 Lanzhou University，发明人胡淑娟、黄建平、朱钰钊、丁玮琦、郝子涵、胡潇潇、牛军强。摘要：涉及中医信息处理技术领域；接收用户查询与角色标识并识别意图，在处方剂量请求时转换病因病机检索查询并生成回答约束，经同义词库转换术语检索查询后执行多路检索并动态调整各检索路权重融合得到初始检索结果，按文献来源聚类分组选取证据片段形成候选证据集并经知识图谱补充关联文献证据，计算置信度并标注证据谱系生成结构化证据包，依据回答约束、证据状态与用户角色确定输出策略并生成问答结果，以实现检索路径自适应加权与证据可溯源的结构化输出。Google Patents 显示2026年10月28日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Lanzhou University，发明人胡淑娟、黄建平、朱钰钊、丁玮琦、郝子涵、胡潇潇、牛军强。摘要：涉及中医信息处理技术领域；接收用户查询与角色标识并识别意图，在处方剂量请求时转换病因病机检索查询并生成回答约束，经同义词库转换术语检索查询后执行多路检索并动态调整各检索路权重融合得到初始检索结果，按文献来源聚类分组选取证据片段形成候选证据集并经知识图谱补充关联文献证据，计算置信度并标注证据谱系生成结构化证据包，依据回答约束、证据状态与用户角色确定输出策略并生成问答结果，以实现检索路径自适应加权与证据可溯源的结构化输出。Google Patents 显示2026年10月28日申请、2026年12月4日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN123219506A/zh
+    同族记录: https://patents.google.com/patent/CN123219506A/en
   status: published
-  verified_at: '2026-12-12'
+  verified_at: '2026-12-26'
+  application_number: CN202611676612.1A
+  patent_family_id: '102221007'
+  priority_date: '2026-10-28'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123033770a
   name: 一种基于病脉证治链的中医古籍知识表示方法及其实现方案
   type: patent
   year: 2026
-  date: '2026.11'
+  date: 2026.11.03
   venue: CN123033770A
   orgs:
   - Beijing University of Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Beijing University of Chinese Medicine，发明人陶晓华、邱月华、罗亚敏、侯鉴宸。摘要：将固定顺序链式结构作为知识表示核心，完整表达“辨病→平脉→析证→定治”的诊疗逻辑；链式结构节点内部嵌入层级属性；引入大语言模型四轮依次调用策略和示例提示，确保标引效率与一致性；引入三重完整性校验机制确保病、脉、证、治四要素完整和顺序正确；引入 Kappa 系数质量控制机制确保结果可重复。Google Patents 显示2026年9月29日申请、2026年11月3日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Beijing University of Chinese Medicine，发明人陶晓华、邱月华、罗亚敏、侯鉴宸。摘要：将固定顺序链式结构作为知识表示核心，完整表达“辨病→平脉→析证→定治”的诊疗逻辑；链式结构节点内部嵌入层级属性；引入大语言模型四轮依次调用策略和示例提示，确保标引效率与一致性；引入三重完整性校验机制确保病、脉、证、治四要素完整和顺序正确；引入 Kappa 系数质量控制机制确保结果可重复。Google Patents 显示2026年9月29日申请、2026年11月3日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN123033770A/zh
+    同族记录: https://patents.google.com/patent/CN123033770A/en
   status: published
-  verified_at: '2026-12-12'
+  verified_at: '2026-12-26'
+  application_number: CN202611519700.0A
+  patent_family_id: '101815774'
+  priority_date: '2026-09-29'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123095420a
   name: 基于中医药君臣佐使推理的处方配伍解析方法及相关设备
   type: patent
   year: 2026
-  date: '2026.11'
+  date: 2026.11.13
   venue: CN123095420A
   orgs:
   - Guangdong Provincial Laboratory Of Traditional Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine，发明人梁勇、刘晓英、安佳一、周华、刘良。摘要：对待解析处方的药材名称、剂量、炮制信息和证候信息标准化生成处方对象；从中药配伍知识图谱检索药性、归经、功效、病机、治则、治法及配伍关系；根据剂量占比、药性契合度和归经匹配度计算综合评分，并结合药材功效与主症、核心病机的关系确定君臣佐使角色；将处方对象、知识数据和药物角色结果输入大语言模型，形成绑定知识溯源索引的病机配伍推理链，生成配伍理论文本并进行缺陷检测和一致性校验。Google Patents 显示2026年10月19日申请、2026年11月13日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine，发明人梁勇、刘晓英、安佳一、周华、刘良。摘要：对待解析处方的药材名称、剂量、炮制信息和证候信息标准化生成处方对象；从中药配伍知识图谱检索药性、归经、功效、病机、治则、治法及配伍关系；根据剂量占比、药性契合度和归经匹配度计算综合评分，并结合药材功效与主症、核心病机的关系确定君臣佐使角色；将处方对象、知识数据和药物角色结果输入大语言模型，形成绑定知识溯源索引的病机配伍推理链，生成配伍理论文本并进行缺陷检测和一致性校验。Google Patents 显示2026年10月19日申请、2026年11月13日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN123095420A/zh
+    同族记录: https://patents.google.com/patent/CN123095420A/en
   status: published
-  verified_at: '2026-12-12'
+  verified_at: '2026-12-26'
+  application_number: CN202611611175.5A
+  patent_family_id: '101919042'
+  priority_date: '2026-10-19'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123161775a
   name: 基于路径正则化与关系门控的中医处方生成方法及系统
   type: patent
   year: 2026
-  date: '2026.11'
+  date: 2026.11.24
   venue: CN123161775A
   orgs:
   - Sun Yat-sen University
-  summary_zh: 申请人在 Google Patents 上显示为 Sun Yat-sen University，发明人赖剑煌、杨晨民、王昌栋、谢晓华。摘要：基于真实案例中医睡眠相关病历数据，构建涵盖患者、就诊记录、睡眠共病类别、中医证候、舌脉表现及中药的知识图谱；采用自监督的路径正则化与关系门控 TransE 方法进行表征学习；将患者临床特征映射至嵌入空间，检索候选中药与相似病例，智能体调用路径证据、禁忌检查等工具进行推理，生成可解释的中医处方推荐。Google Patents 显示2026年9月1日申请、2026年11月24日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Sun Yat-sen University，发明人赖剑煌、杨晨民、王昌栋、谢晓华。摘要：基于真实案例中医睡眠相关病历数据，构建涵盖患者、就诊记录、睡眠共病类别、中医证候、舌脉表现及中药的知识图谱；采用自监督的路径正则化与关系门控 TransE 方法进行表征学习；将患者临床特征映射至嵌入空间，检索候选中药与相似病例，智能体调用路径证据、禁忌检查等工具进行推理，生成可解释的中医处方推荐。Google Patents 显示2026年9月1日申请、2026年11月24日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN123161775A/zh
+    同族记录: https://patents.google.com/patent/CN123161775A/en
   status: published
-  verified_at: '2026-12-12'
+  verified_at: '2026-12-26'
+  application_number: CN202611344176.8A
+  patent_family_id: '102074456'
+  priority_date: '2026-09-01'
+  family_checked_at: '2026-12-26'
 - id: patent-cn122967898a
   name: 一种基于知识图谱双轨增强检索的针灸处方生成方法
   type: patent
   year: 2026
-  date: '2026.10'
+  date: 2026.10.23
   venue: CN122967898A
   orgs:
   - South China University of Technology
-  summary_zh: 申请人在 Google Patents 上显示为 South China University of Technology，发明人文贵华、李颖琳。摘要：构建针灸知识图谱，基于标准化症状执行主方锚定检索和随症加减规则检索，分别获得治疗方案级主方证据和症状触发的加减配穴证据；对候选穴位重排与补充后，将参考信息、候选穴位信息与患者医案共同输入处方生成模型，生成初始针灸处方，再经处方后编辑模块删补优化穴位。摘要称其可降低大语言模型生成幻觉，减少关键穴位遗漏和不合理配穴。Google Patents 显示2026年9月16日申请、2026年10月23日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 South China University of Technology，发明人文贵华、李颖琳。摘要：构建针灸知识图谱，基于标准化症状执行主方锚定检索和随症加减规则检索，分别获得治疗方案级主方证据和症状触发的加减配穴证据；对候选穴位重排与补充后，将参考信息、候选穴位信息与患者医案共同输入处方生成模型，生成初始针灸处方，再经处方后编辑模块删补优化穴位。摘要称其可降低大语言模型生成幻觉，减少关键穴位遗漏和不合理配穴。Google Patents 显示2026年9月16日申请、2026年10月23日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN122967898A/zh
+    同族记录: https://patents.google.com/patent/CN122967898A/en
   status: published
-  verified_at: '2026-12-12'
+  verified_at: '2026-12-26'
+  application_number: CN202611433113.XA
+  patent_family_id: '101688365'
+  priority_date: '2026-09-16'
+  family_checked_at: '2026-12-26'
 - id: patent-cn122840264b
   name: 证候知识图谱驱动的中医智能体构建方法及系统
   type: patent
@@ -30888,17 +30963,22 @@ items:
   name: 一种基于LangGraph与MCP的多智能体协同中医知识上下文共享方法
   type: patent
   year: 2026
-  date: '2026.08'
+  date: 2026.08.25
   venue: CN122635498A
   orgs:
   - Qiyuan Miaohe Medical Technology Sichuan Co ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Qiyuan Miaohe Medical Technology Sichuan Co ltd，发明人尤虎、王聚和、李海涛、姜海涛、谭云电、杨立。摘要：构建基于 LangGraph 的全局状态图，定义共享的智能体状态对象作为数据总线；基于 MCP 标准将体检报告解析、中医体质辨证、经方膏方知识库封装为标准化服务端；配置数据预处理、体质辨识、辨证论治及方剂推荐与安全校验等多个智能体作为图节点协同工作，设置监督节点进行一致性校验，最终生成自然语言报告。Google Patents 显示2026年6月2日申请、2026年8月25日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Qiyuan Miaohe Medical Technology Sichuan Co ltd，发明人尤虎、王聚和、李海涛、姜海涛、谭云电、杨立。摘要：构建基于 LangGraph 的全局状态图，定义共享的智能体状态对象作为数据总线；基于 MCP 标准将体检报告解析、中医体质辨证、经方膏方知识库封装为标准化服务端；配置数据预处理、体质辨识、辨证论治及方剂推荐与安全校验等多个智能体作为图节点协同工作，设置监督节点进行一致性校验，最终生成自然语言报告。Google Patents 显示2026年6月2日申请、2026年8月25日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN122635498A/zh
+    同族记录: https://patents.google.com/patent/CN122635498A/en
   status: published
-  verified_at: '2026-12-12'
+  verified_at: '2026-12-26'
+  application_number: CN202610783852.5A
+  patent_family_id: '100962470'
+  priority_date: '2026-06-02'
+  family_checked_at: '2026-12-26'
 - id: surv-zengyuxiu2026-llm-tcm-technologies
   name: '曾玉秀等 2026: 大语言模型在中医领域使用的技术及研究应用'
   type: survey
@@ -30990,47 +31070,62 @@ items:
   name: 一种应用脑机接口技术的针灸刺激引导辅助康复系统及方法
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123224283A
   orgs:
   - Zhejiang Chinese Medical University
-  summary_zh: 申请人在 Google Patents 上显示为 Zhejiang Chinese Medical University，发明人肖永涛、李凡。摘要：实时采集患者脑电信号，结合运动想象范式解码运动意图，并分析脑电特征的对称性、稳定性及伪迹占比，判断脑电信号质量与神经状态可靠性；不可靠时基于自适应规则引擎生成初步刺激参数，结合短期反馈及历史相似状态治疗成功率评估修正必要性，采用多目标贝叶斯优化或强化学习策略输出最优刺激参数序列，控制针灸刺激设备执行自适应刺激引导，形成闭环调控。Google Patents 显示2026年11月4日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Zhejiang Chinese Medical University，发明人肖永涛、李凡。摘要：实时采集患者脑电信号，结合运动想象范式解码运动意图，并分析脑电特征的对称性、稳定性及伪迹占比，判断脑电信号质量与神经状态可靠性；不可靠时基于自适应规则引擎生成初步刺激参数，结合短期反馈及历史相似状态治疗成功率评估修正必要性，采用多目标贝叶斯优化或强化学习策略输出最优刺激参数序列，控制针灸刺激设备执行自适应刺激引导，形成闭环调控。Google Patents 显示2026年11月4日申请、2026年12月4日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN123224283A/zh
+    同族记录: https://patents.google.com/patent/CN123224283A/en
   status: published
-  verified_at: '2026-12-13'
+  verified_at: '2026-12-26'
+  application_number: CN202611730025.6A
+  patent_family_id: '102201549'
+  priority_date: '2026-11-04'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123224429a
   name: 一种面向中医药机制分析的多模态知识图谱补全方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123224429A
   orgs:
   - Zhejiang Lover Health Science and Technology Development Co Ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Zhejiang Lover Health Science and Technology Development Co Ltd，发明人徐文建、程志鹏、张丽娟、杨成德、李玉、张蕾。摘要：获取中医药多模态知识图谱中实体的多模态融合表示并进行粗粒度候选检索；构建候选感知提示，通过多模态前缀适配器将头实体融合表示、关系表示和候选实体表示投影为软前缀令牌，与提示令牌嵌入拼接后输入大语言模型进行隐层语义推理；提取候选实体前缀位置的上下文表示，通过语义评分头计算语义相关性分数并对候选实体重排序，得到补全结果，用于中医药药理分析与智能服务。Google Patents 显示2026年11月4日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Zhejiang Lover Health Science and Technology Development Co Ltd，发明人徐文建、程志鹏、张丽娟、杨成德、李玉、张蕾。摘要：获取中医药多模态知识图谱中实体的多模态融合表示并进行粗粒度候选检索；构建候选感知提示，通过多模态前缀适配器将头实体融合表示、关系表示和候选实体表示投影为软前缀令牌，与提示令牌嵌入拼接后输入大语言模型进行隐层语义推理；提取候选实体前缀位置的上下文表示，通过语义评分头计算语义相关性分数并对候选实体重排序，得到补全结果，用于中医药药理分析与智能服务。Google Patents 显示2026年11月4日申请、2026年12月4日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN123224429A/zh
+    同族记录: https://patents.google.com/patent/CN123224429A/en
   status: published
-  verified_at: '2026-12-13'
+  verified_at: '2026-12-26'
+  application_number: CN202611729766.2A
+  patent_family_id: '102215356'
+  priority_date: '2026-11-04'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123224398a
   name: 一种中医推拿手法数据采集与智能评估系统和方法
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123224398A
   orgs:
   - HUZHOU CHINESE MEDICINE HOSPITAL
-  summary_zh: 申请人在 Google Patents 上显示为 HUZHOU CHINESE MEDICINE HOSPITAL，发明人朱成林、王娅玲、徐晶、张敏、韩海风。摘要：系统包括依次通信连接的采集层、边缘层、传输层、云端层、应用层和管理层；云端层根据推拿数据构建三维人体数字孪生模型并将推拿过程映射可视化，应用层构建推拿智能评估模型，根据映射数据对推拿过程进行评估。摘要称其能够量化中医推拿手法，便于传承、培训新人和规范化操作。Google Patents 显示2026年7月27日申请、2026年12月4日公开，状态 Pending。本次打开了 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 HUZHOU CHINESE MEDICINE HOSPITAL，发明人朱成林、王娅玲、徐晶、张敏、韩海风。摘要：系统包括依次通信连接的采集层、边缘层、传输层、云端层、应用层和管理层；云端层根据推拿数据构建三维人体数字孪生模型并将推拿过程映射可视化，应用层构建推拿智能评估模型，根据映射数据对推拿过程进行评估。摘要称其能够量化中医推拿手法，便于传承、培训新人和规范化操作。Google Patents 显示2026年7月27日申请、2026年12月4日公开。
   tags:
   - patent
   links:
     公开: https://patents.google.com/patent/CN123224398A/zh
+    同族记录: https://patents.google.com/patent/CN123224398A/en
   status: published
-  verified_at: '2026-12-13'
+  verified_at: '2026-12-26'
+  application_number: CN202611117736.6A
+  patent_family_id: '102200611'
+  priority_date: '2026-07-27'
+  family_checked_at: '2026-12-26'
 - id: news-202612-inner-mongolia-15th-plan
   name: 内蒙古自治区卫生健康委印发《内蒙古自治区“十五五”中医药（蒙医药）高质量发展规划》
   type: news
@@ -31157,52 +31252,67 @@ items:
   name: 一种基于知识图谱和多智能体的中医妇科分诊方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123224327A
   orgs:
   - Anhui University of Traditional Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Anhui University of Traditional Chinese Medicine（安徽中医药大学），发明人方芳、吕鸣、潘旭、胡继礼、谷宗运、邵光明。摘要：构建包含辨证要素及有向关系的中医妇科知识图谱；由问题分析智能体预处理用户主诉，输出风险分级标签、域外术语命中标记和语义锚点集合；由路由分诊智能体执行互斥分流，急诊时输出就医指引，域外或缺乏锚定时调用网络检索，否则执行图谱推理；由图谱推理智能体以语义锚点为起点执行粗粒度召回和细粒度精选的多跳遍历；由评估优化智能体对标准化诊疗回复进行质量评估和证据约束下优化。Google Patents 显示2026年8月21日申请、2026年12月4日公开，状态 Pending。上一晚该页面多次返回503未能核实，本次已打开 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Anhui University of Traditional Chinese Medicine（安徽中医药大学），发明人方芳、吕鸣、潘旭、胡继礼、谷宗运、邵光明。摘要：构建包含辨证要素及有向关系的中医妇科知识图谱；由问题分析智能体预处理用户主诉，输出风险分级标签、域外术语命中标记和语义锚点集合；由路由分诊智能体执行互斥分流，急诊时输出就医指引，域外或缺乏锚定时调用网络检索，否则执行图谱推理；由图谱推理智能体以语义锚点为起点执行粗粒度召回和细粒度精选的多跳遍历；由评估优化智能体对标准化诊疗回复进行质量评估和证据约束下优化。Google Patents 显示2026年8月21日申请、2026年12月4日公开。
   tags:
   - patent
   - kg
   - agent
   links:
     公开: https://patents.google.com/patent/CN123224327A/zh
+    同族记录: https://patents.google.com/patent/CN123224327A/en
   status: published
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-26'
+  application_number: CN202611277976.2A
+  patent_family_id: '102210301'
+  priority_date: '2026-08-21'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123224298a
   name: 一种用于中医兼杂体质的识别方法
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123224298A
   orgs:
   - Shanghai University of Traditional Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Shanghai University of Traditional Chinese Medicine（上海中医药大学），发明人刘慧琳、李福凤、钱鹏、洪文顺。摘要：采集不同受试者的面诊图像、舌诊图像和问诊数据并标注体质状态构建数据集；多模态识别模型包括特征提取模块、特征融合模块和双头分类器，分别提取面诊、舌诊和问诊特征表示并拼接融合，双头分类器输出主要体质类型和次要体质类型；训练后用于兼杂体质的在线检测。Google Patents 显示2026年9月14日申请、2026年12月4日公开，状态 Pending。上一晚该页面多次返回503未能核实，本次已打开 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Shanghai University of Traditional Chinese Medicine（上海中医药大学），发明人刘慧琳、李福凤、钱鹏、洪文顺。摘要：采集不同受试者的面诊图像、舌诊图像和问诊数据并标注体质状态构建数据集；多模态识别模型包括特征提取模块、特征融合模块和双头分类器，分别提取面诊、舌诊和问诊特征表示并拼接融合，双头分类器输出主要体质类型和次要体质类型；训练后用于兼杂体质的在线检测。Google Patents 显示2026年9月14日申请、2026年12月4日公开。
   tags:
   - patent
   - multimodal
   links:
     公开: https://patents.google.com/patent/CN123224298A/zh
+    同族记录: https://patents.google.com/patent/CN123224298A/en
   status: published
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-26'
+  application_number: CN202611420954.7A
+  patent_family_id: '102216588'
+  priority_date: '2026-09-14'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123223089a
   name: 一种附着多模态信息的三维舌体数字模型的生成方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123223089A
   orgs:
   - Shaanxi Qinling Qiyao Collaborative Innovation Center Co ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Shaanxi Qinling Qiyao Collaborative Innovation Center Co ltd（陕西秦岭七药协同创新中心有限公司），发明人王珊、郭子湖、王亚楠、粱瑞萍、陈冲、王永华。摘要：获取舌体三维三角网格模型，同步采集同源高清二维舌面图像与高光谱图像并标定相机刚性变换，将二维图像、高光谱数据与三维模型多模态配准建立映射查找表，为模型顶点附着颜色与光谱反射率属性，输出携带顶点坐标、颜色、标准化颜色及光谱反射率的三维舌体数字模型文件，用于形成标准化、可量化的舌象数字模型。Google Patents 显示2026年9月16日申请、2026年12月4日公开，状态 Pending。上一晚该页面多次返回503未能核实，本次已打开 Google Patents 公开页。
+  summary_zh: 申请人在 Google Patents 上显示为 Shaanxi Qinling Qiyao Collaborative Innovation Center Co ltd（陕西秦岭七药协同创新中心有限公司），发明人王珊、郭子湖、王亚楠、粱瑞萍、陈冲、王永华。摘要：获取舌体三维三角网格模型，同步采集同源高清二维舌面图像与高光谱图像并标定相机刚性变换，将二维图像、高光谱数据与三维模型多模态配准建立映射查找表，为模型顶点附着颜色与光谱反射率属性，输出携带顶点坐标、颜色、标准化颜色及光谱反射率的三维舌体数字模型文件，用于形成标准化、可量化的舌象数字模型。Google Patents 显示2026年9月16日申请、2026年12月4日公开。
   tags:
   - patent
   - multimodal
   - tongue
   links:
     公开: https://patents.google.com/patent/CN123223089A/zh
+    同族记录: https://patents.google.com/patent/CN123223089A/en
   status: published
-  verified_at: '2026-12-14'
+  verified_at: '2026-12-26'
+  application_number: CN202611438860.2A
+  patent_family_id: '102205126'
+  priority_date: '2026-09-16'
+  family_checked_at: '2026-12-26'
 - id: paper-zhaoxinyu2026-tcm-cmagent
   name: '赵欣雨等 2026: 基于多智能体协作与检索增强的中医诊疗智能体系统研究（TCM-CMagent）'
   type: resource
@@ -31352,101 +31462,131 @@ items:
   name: 一种基于面部视频眼动特征的中医神识别方法
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123244424A
   orgs:
   - Shanghai University of Traditional Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Shanghai University of Traditional Chinese Medicine（上海中医药大学），发明人李元昊、李福凤、郑智远、钱鹏、刘慧琳。摘要：采集不同受试者的面部视频，从中提取多个眼动特征和面部光泽特征，将眼动特征划分为全局时长、眨眼行为、眼部形态和眼球运动四个维度，利用数据统计学方法构建四个维度眼动特征、面部光泽特征与神类别概率值之间的函数关系式，据此计算用户对应的神类别概率值，实现中医“神”类别的判定。Google Patents 显示2026年9月17日申请、2026年12月8日公开，状态 Pending。
+  summary_zh: 申请人在 Google Patents 上显示为 Shanghai University of Traditional Chinese Medicine（上海中医药大学），发明人李元昊、李福凤、郑智远、钱鹏、刘慧琳。摘要：采集不同受试者的面部视频，从中提取多个眼动特征和面部光泽特征，将眼动特征划分为全局时长、眨眼行为、眼部形态和眼球运动四个维度，利用数据统计学方法构建四个维度眼动特征、面部光泽特征与神类别概率值之间的函数关系式，据此计算用户对应的神类别概率值，实现中医“神”类别的判定。Google Patents 显示2026年9月17日申请、2026年12月8日公开。
   tags:
   - patent
   - multimodal
   links:
     公开: https://patents.google.com/patent/CN123244424A/zh
+    同族记录: https://patents.google.com/patent/CN123244424A/en
   status: published
-  verified_at: '2026-12-15'
+  verified_at: '2026-12-26'
+  application_number: CN202611446682.8A
+  patent_family_id: '102238630'
+  priority_date: '2026-09-17'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123072746b
   name: 基于望诊的冠心病风险等级评估方法、装置、设备及介质
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123072746B
   orgs:
   - Guangdong Provincial Hospital of Traditional Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Hospital of Traditional Chinese Medicine（广东省中医院），发明人邹旭、尚宝令、周袁申、王侠、陈笑银、原嘉民、于俏、孙海娇。摘要：基于望诊指标构建望诊特征向量；将人群语境特征向量输入逻辑回归模型生成冠心病验前概率，并据此生成每个望诊指标在各等级的等级似然比；根据望诊特征与证素之间的稀疏连接结构推断各证素存在概率，生成证素概率向量和证型概率分布；以验前概率为起点融合各望诊指标等级似然比得到校准后验概率；以证素与证型结果为共享表征参数，结合校准后验概率进行多任务联合训练，生成冠心病风险等级评估结果，以提高风险评估准确性和中医辨证可解释性。Google Patents 显示2026年10月13日申请、2026年12月8日授权公告，状态 Active。
+  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Hospital of Traditional Chinese Medicine（广东省中医院），发明人邹旭、尚宝令、周袁申、王侠、陈笑银、原嘉民、于俏、孙海娇。摘要：基于望诊指标构建望诊特征向量；将人群语境特征向量输入逻辑回归模型生成冠心病验前概率，并据此生成每个望诊指标在各等级的等级似然比；根据望诊特征与证素之间的稀疏连接结构推断各证素存在概率，生成证素概率向量和证型概率分布；以验前概率为起点融合各望诊指标等级似然比得到校准后验概率；以证素与证型结果为共享表征参数，结合校准后验概率进行多任务联合训练，生成冠心病风险等级评估结果，以提高风险评估准确性和中医辨证可解释性。Google Patents 显示2026年10月13日申请、2026年12月8日授权公告。
   tags:
   - patent
   - diagnosis
   links:
     公开: https://patents.google.com/patent/CN123072746B/zh
+    同族记录: https://patents.google.com/patent/CN123072746B/en
   status: published
-  verified_at: '2026-12-15'
+  verified_at: '2026-12-26'
+  application_number: CN202611581329.0A
+  patent_family_id: '101889015'
+  priority_date: '2026-10-13'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123244413a
   name: 基于舌象图像的数据处理方法及装置、存储介质
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123244413A
   orgs:
   - Sanliwu Wisdom Beijing Medical Technology Co ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Sanliwu Wisdom Beijing Medical Technology Co ltd（叁陆伍智慧（北京）医疗科技有限公司），发明人杨洪磊、刘思奇、黄海。摘要：采集包含舌面图像和舌下络脉图像的舌象图像，分别提取舌面特征向量和舌下络脉特征向量并融合为舌象融合特征向量；据此生成初始证型置信度，用舌面特征生成基础证型诊断数据，用舌下络脉特征生成血瘀专项诊断数据，再综合生成完整诊断数据，以解决仅用舌面图像对血瘀类证型识别精度低的问题。Google Patents 显示2026年7月29日申请、2026年12月8日公开，状态 Pending。
+  summary_zh: 申请人在 Google Patents 上显示为 Sanliwu Wisdom Beijing Medical Technology Co ltd（叁陆伍智慧（北京）医疗科技有限公司），发明人杨洪磊、刘思奇、黄海。摘要：采集包含舌面图像和舌下络脉图像的舌象图像，分别提取舌面特征向量和舌下络脉特征向量并融合为舌象融合特征向量；据此生成初始证型置信度，用舌面特征生成基础证型诊断数据，用舌下络脉特征生成血瘀专项诊断数据，再综合生成完整诊断数据，以解决仅用舌面图像对血瘀类证型识别精度低的问题。Google Patents 显示2026年7月29日申请、2026年12月8日公开。
   tags:
   - patent
   - tongue
   - multimodal
   links:
     公开: https://patents.google.com/patent/CN123244413A/zh
+    同族记录: https://patents.google.com/patent/CN123244413A/en
   status: published
-  verified_at: '2026-12-15'
+  verified_at: '2026-12-26'
+  application_number: CN202611134828.5A
+  patent_family_id: '102238108'
+  priority_date: '2026-07-29'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123240287a
   name: 一种多模态中医证候证据冲突定位与校正方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123240287A
   orgs:
   - Hunan Zhongzhi Micromedicine Technology Co ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Hunan Zhongzhi Micromedicine Technology Co ltd（湖南中智微医科技有限公司），发明人左建友。摘要：获取同一分析任务的舌象图像、脉象波形和症状文本，提取特征形成含证候要素支持信息、原始位置索引和局部质量结果的证据记录；比较跨模态证据对同一或相反证候要素的支持方向形成冲突记录；依据冲突记录核查局部质量，暂停不合格证据参与汇总，保留质量合格且可共存的证据；复采数据到达后匹配原证据并更新状态、重算冲突记录，输出证候辅助分析数据。Google Patents 显示2026年9月23日申请、2026年12月8日公开，状态 Pending。
+  summary_zh: 申请人在 Google Patents 上显示为 Hunan Zhongzhi Micromedicine Technology Co ltd（湖南中智微医科技有限公司），发明人左建友。摘要：获取同一分析任务的舌象图像、脉象波形和症状文本，提取特征形成含证候要素支持信息、原始位置索引和局部质量结果的证据记录；比较跨模态证据对同一或相反证候要素的支持方向形成冲突记录；依据冲突记录核查局部质量，暂停不合格证据参与汇总，保留质量合格且可共存的证据；复采数据到达后匹配原证据并更新状态、重算冲突记录，输出证候辅助分析数据。Google Patents 显示2026年9月23日申请、2026年12月8日公开。
   tags:
   - patent
   - multimodal
   - syndrome
   links:
     公开: https://patents.google.com/patent/CN123240287A/zh
+    同族记录: https://patents.google.com/patent/CN123240287A/en
   status: published
-  verified_at: '2026-12-15'
+  verified_at: '2026-12-26'
+  application_number: CN202611490995.3A
+  patent_family_id: '102244143'
+  priority_date: '2026-09-23'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123244386a
   name: 一种同源双版本经方辅助辨证咨询系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123244386A
   orgs:
   - Zhongzhijing Cloud Health Hebei Artificial Intelligence Technology Co ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Zhongzhijing Cloud Health Hebei Artificial Intelligence Technology Co ltd（仲之景云健康（河北）人工智能科技有限公司），发明人王连杰。摘要称该系统属于中医药大模型技术领域，包括统一内核知识库、推理模块、权限隔离控制模块、时序健康档案模块和医案回灌模块；内核知识库存储经方典籍与可溯源医案，采用检索优先机制抑制AI幻觉；权限隔离模块区分线上大众咨询版（锁定诊断与方剂输出，仅做科普评估并引导面诊）和线下医师工作站版（开放辨证参考输出，处方决策权归属医师）；时序健康档案区分主客观体征权重并做六经标签时序漂移校正，医师审核后的医案可回灌知识库。Google Patents 显示2026年9月7日申请、2026年12月8日公开，状态 Pending。
+  summary_zh: 申请人在 Google Patents 上显示为 Zhongzhijing Cloud Health Hebei Artificial Intelligence Technology Co ltd（仲之景云健康（河北）人工智能科技有限公司），发明人王连杰。摘要称该系统属于中医药大模型技术领域，包括统一内核知识库、推理模块、权限隔离控制模块、时序健康档案模块和医案回灌模块；内核知识库存储经方典籍与可溯源医案，采用检索优先机制抑制AI幻觉；权限隔离模块区分线上大众咨询版（锁定诊断与方剂输出，仅做科普评估并引导面诊）和线下医师工作站版（开放辨证参考输出，处方决策权归属医师）；时序健康档案区分主客观体征权重并做六经标签时序漂移校正，医师审核后的医案可回灌知识库。Google Patents 显示2026年9月7日申请、2026年12月8日公开。
   tags:
   - patent
   - llm
   - rag
   links:
     公开: https://patents.google.com/patent/CN123244386A/zh
+    同族记录: https://patents.google.com/patent/CN123244386A/en
   status: published
-  verified_at: '2026-12-15'
+  verified_at: '2026-12-26'
+  application_number: CN202611373968.8A
+  patent_family_id: '102232921'
+  priority_date: '2026-09-07'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123244192a
   name: 一种中药复方抗肿瘤多靶点协同预测方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123244192A
   orgs:
   - Guangzhou Yujia Biotechnology Co ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Guangzhou Yujia Biotechnology Co ltd（广州誉嘉生物科技有限公司），发明人廖军华。摘要：获取中药复方、指定肿瘤及相关图谱数据和肿瘤多组学数据构建异构知识图谱；基于肿瘤多组学数据确定靶点的肿瘤条件信息及条件表示；在遮蔽待预测成分—靶点关系边的情况下按路径状态转移规则进行图神经网络消息传播；预测成分—靶点关联并生成多成分—多靶点候选组合，经非线性瓶颈融合并结合证据完整性和冗余惩罚得到协同预测排序，并输出解释路径。Google Patents 显示2026年10月9日申请、2026年12月8日公开，状态 Pending。
+  summary_zh: 申请人在 Google Patents 上显示为 Guangzhou Yujia Biotechnology Co ltd（广州誉嘉生物科技有限公司），发明人廖军华。摘要：获取中药复方、指定肿瘤及相关图谱数据和肿瘤多组学数据构建异构知识图谱；基于肿瘤多组学数据确定靶点的肿瘤条件信息及条件表示；在遮蔽待预测成分—靶点关系边的情况下按路径状态转移规则进行图神经网络消息传播；预测成分—靶点关联并生成多成分—多靶点候选组合，经非线性瓶颈融合并结合证据完整性和冗余惩罚得到协同预测排序，并输出解释路径。Google Patents 显示2026年10月9日申请、2026年12月8日公开。
   tags:
   - patent
   - kg
   links:
     公开: https://patents.google.com/patent/CN123244192A/zh
+    同族记录: https://patents.google.com/patent/CN123244192A/en
   status: published
-  verified_at: '2026-12-15'
+  verified_at: '2026-12-26'
+  application_number: CN202611555100.XA
+  patent_family_id: '102237241'
+  priority_date: '2026-10-09'
+  family_checked_at: '2026-12-26'
 - id: news-202612-qinghai-ethnic-medicine-insurance
   name: 青海省医疗保障局新闻发布会：360项民族医服务项目中324项纳入医保支付
   type: news
@@ -31660,87 +31800,112 @@ items:
   name: 一种中西医融合的中医体质联合判定方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123244467A
   orgs:
   - Yinrunkang Shenzhen Technology Co ltd
-  summary_zh: 申请人在 Google Patents 上显示为 Yinrunkang Shenzhen Technology Co ltd（银润康（深圳）科技有限公司），发明人潘国瑞、晏世林等。摘要：对智能穿戴设备采集的生理数据做清洗与聚合，在滚动时间窗口内以用户自身历史数据构建个人基线，逐指标输出偏高、偏低、正常或数据不足的偏离判定；同时由舌象图像、面象图像解析特征，与问诊量表三源加权融合，得到含主体质、次体质、各体质得分与置信度的初步体质判定；两侧结果在判定层融合，按关联矩阵将偏离转化为支持、反对、中性或无法评价的证据并按等级加权，以一致性度量可信度，据此修正体质得分并输出结论。Google Patents 显示2026年9月19日申请、2026年12月8日公开，状态 Pending。此前目录未收录，属补漏。
+  summary_zh: 申请人在 Google Patents 上显示为 Yinrunkang Shenzhen Technology Co ltd（银润康（深圳）科技有限公司），发明人潘国瑞、晏世林等。摘要：对智能穿戴设备采集的生理数据做清洗与聚合，在滚动时间窗口内以用户自身历史数据构建个人基线，逐指标输出偏高、偏低、正常或数据不足的偏离判定；同时由舌象图像、面象图像解析特征，与问诊量表三源加权融合，得到含主体质、次体质、各体质得分与置信度的初步体质判定；两侧结果在判定层融合，按关联矩阵将偏离转化为支持、反对、中性或无法评价的证据并按等级加权，以一致性度量可信度，据此修正体质得分并输出结论。Google Patents 显示2026年9月19日申请、2026年12月8日公开。
   tags:
   - patent
   - multimodal
   - clinical
   links:
     公开: https://patents.google.com/patent/CN123244467A/zh
+    同族记录: https://patents.google.com/patent/CN123244467A/en
   status: published
-  verified_at: '2026-12-16'
+  verified_at: '2026-12-26'
+  application_number: CN202611458819.1A
+  patent_family_id: '102236895'
+  priority_date: '2026-09-19'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123243422a
   name: 一种基于任务驱动多表示学习的舌象焦虑与失眠分类方法
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123243422A
   orgs:
   - Shanghai Fourth People's Hospital Affiliated To Tongji University
-  summary_zh: 申请人在 Google Patents 上显示为 Shanghai Fourth People's Hospital (Shanghai Fourth People's Hospital Affiliated To Tongji University)（上海市第四人民医院/同济大学附属上海市第四人民医院），发明人林煌斌。摘要：获取用户舌象图像并输入任务驱动多表示学习网络，得到失眠伴焦虑与失眠概率。网络包括舌体解析与分区模块（分割提取舌体掩膜并定位舌尖关键点）、任务驱动异构表示生成模块（生成至少两种异构信息表示）、表示编码模块、概念预测模块（输出各舌象概念分数）和标签专属融合模块（对概念分数差异化融合）。摘要称该方法提高失眠伴焦虑与失眠的分类准确率，并提供可审核的决策依据。Google Patents 显示2026年8月17日申请、2026年12月8日公开，状态 Pending。此前目录未收录，属补漏。
+  summary_zh: 申请人在 Google Patents 上显示为 Shanghai Fourth People's Hospital (Shanghai Fourth People's Hospital Affiliated To Tongji University)（上海市第四人民医院/同济大学附属上海市第四人民医院），发明人林煌斌。摘要：获取用户舌象图像并输入任务驱动多表示学习网络，得到失眠伴焦虑与失眠概率。网络包括舌体解析与分区模块（分割提取舌体掩膜并定位舌尖关键点）、任务驱动异构表示生成模块（生成至少两种异构信息表示）、表示编码模块、概念预测模块（输出各舌象概念分数）和标签专属融合模块（对概念分数差异化融合）。摘要称该方法提高失眠伴焦虑与失眠的分类准确率，并提供可审核的决策依据。Google Patents 显示2026年8月17日申请、2026年12月8日公开。
   tags:
   - patent
   - tongue
   - multimodal
   links:
     公开: https://patents.google.com/patent/CN123243422A/zh
+    同族记录: https://patents.google.com/patent/CN123243422A/en
   status: published
-  verified_at: '2026-12-16'
+  verified_at: '2026-12-26'
+  application_number: CN202611241317.3A
+  patent_family_id: '102247280'
+  priority_date: '2026-08-17'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123224338a
   name: 中医证候诊断量表研制方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.04
   venue: CN123224338A
   orgs:
   - Peking University
   - Chongqing Big Data Research Institute Of Peking University
-  summary_zh: 申请人在 Google Patents 上显示为 Chongqing Big Data Research Institute Of Peking University 与 Peking University（北京大学重庆大数据研究院、北京大学），发明人周晓华、蒋萍、刘开元、邰芊琛、林承晓、李洋。摘要：获取目标证候的专家问卷数据集、第一临床病例数据集和第二临床病例数据集；对专家问卷数据集和第一临床病例数据集内多个临床表现条目进行有效性验证，确定目标有效临床表现条目组成目标证候的诊断量表；依据第二临床病例数据集确定虚拟金标准数据集，并利用其对诊断量表进行验证。摘要称其解决相关中医证候诊断量表研制准确性差、诊断效能不足的问题。Google Patents 显示2026年10月30日申请、2026年12月4日公开，状态 Pending。此前目录未收录，属补漏。
+  summary_zh: 申请人在 Google Patents 上显示为 Chongqing Big Data Research Institute Of Peking University 与 Peking University（北京大学重庆大数据研究院、北京大学），发明人周晓华、蒋萍、刘开元、邰芊琛、林承晓、李洋。摘要：获取目标证候的专家问卷数据集、第一临床病例数据集和第二临床病例数据集；对专家问卷数据集和第一临床病例数据集内多个临床表现条目进行有效性验证，确定目标有效临床表现条目组成目标证候的诊断量表；依据第二临床病例数据集确定虚拟金标准数据集，并利用其对诊断量表进行验证。摘要称其解决相关中医证候诊断量表研制准确性差、诊断效能不足的问题。Google Patents 显示2026年10月30日申请、2026年12月4日公开。
   tags:
   - patent
   - syndrome
   - evaluation
   links:
     公开: https://patents.google.com/patent/CN123224338A/zh
+    同族记录: https://patents.google.com/patent/CN123224338A/en
   status: published
-  verified_at: '2026-12-16'
+  verified_at: '2026-12-26'
+  application_number: CN202611707139.9A
+  patent_family_id: '102211438'
+  priority_date: '2026-10-30'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123199411a
   name: 基于分层词库的术语归一化方法、装置、设备及存储介质
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.01
   venue: CN123199411A
   orgs:
   - Guangdong Provincial Laboratory Of Traditional Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、安佳一、刘晓英、周华、刘良、姚允达。摘要：基于中医药权威典籍和制剂申报政策构建包含药材层、证候层、四诊层和法规术语层的分层词库，按层分区存储标准术语与变体表述；对多源医药数据进行实体抽取并按分区双约束原则与分层词库匹配；基于多重匹配算法计算变体表述与标准术语的相似度，选取相似度最高的标准术语作为映射术语，建立包含溯源信息的术语归一化报告，以实现中医药术语的规范统一。Google Patents 显示2026年10月19日申请、2026年12月1日公开，状态 Pending。此前目录未收录，属补漏。
+  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、安佳一、刘晓英、周华、刘良、姚允达。摘要：基于中医药权威典籍和制剂申报政策构建包含药材层、证候层、四诊层和法规术语层的分层词库，按层分区存储标准术语与变体表述；对多源医药数据进行实体抽取并按分区双约束原则与分层词库匹配；基于多重匹配算法计算变体表述与标准术语的相似度，选取相似度最高的标准术语作为映射术语，建立包含溯源信息的术语归一化报告，以实现中医药术语的规范统一。Google Patents 显示2026年10月19日申请、2026年12月1日公开。
   tags:
   - patent
   - data
   links:
     公开: https://patents.google.com/patent/CN123199411A/zh
+    同族记录: https://patents.google.com/patent/CN123199411A/en
   status: published
-  verified_at: '2026-12-16'
+  verified_at: '2026-12-26'
+  application_number: CN202611611180.6A
+  patent_family_id: '102156494'
+  priority_date: '2026-10-19'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123198829a
   name: 一种医疗机构制剂智能体私有部署及安全防护方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.01
   venue: CN123198829A
   orgs:
   - Guangdong Provincial Laboratory Of Traditional Chinese Medicine
-  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、刘晓英、安佳一、周华、刘良。摘要：在隔离网络环境中获取未脱敏的原始临床业务数据，通过单向数据传输设备传输并阻断反向数据传输；基于预设的中医药知识图谱对脱敏临床数据进行配伍分析与特征筛选，得到候选处方特征数据集；对候选处方特征数据集进行关联性指标分析，得到可视化疗效评估报告数据；据此将制剂业务分析任务拆解为多个逻辑推理子任务并依次执行，得到制剂业务分析数据。Google Patents 显示2026年10月19日申请、2026年12月1日公开，状态 Pending。此前目录未收录，属补漏。
+  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、刘晓英、安佳一、周华、刘良。摘要：在隔离网络环境中获取未脱敏的原始临床业务数据，通过单向数据传输设备传输并阻断反向数据传输；基于预设的中医药知识图谱对脱敏临床数据进行配伍分析与特征筛选，得到候选处方特征数据集；对候选处方特征数据集进行关联性指标分析，得到可视化疗效评估报告数据；据此将制剂业务分析任务拆解为多个逻辑推理子任务并依次执行，得到制剂业务分析数据。Google Patents 显示2026年10月19日申请、2026年12月1日公开。
   tags:
   - patent
   - agent
   - kg
   links:
     公开: https://patents.google.com/patent/CN123198829A/zh
+    同族记录: https://patents.google.com/patent/CN123198829A/en
   status: published
-  verified_at: '2026-12-16'
+  verified_at: '2026-12-26'
+  application_number: CN202611611183.XA
+  patent_family_id: '102156486'
+  priority_date: '2026-10-19'
+  family_checked_at: '2026-12-26'
 - id: expert-natcm-advantage-specialty-nursing-indicators-2026
   name: 国家中医药管理局综合司关于印发《国家中医优势专科（护理学）能力评估指标》的通知
   type: expert
@@ -31953,20 +32118,25 @@ items:
   name: 一种面向中草药领域知识挖掘的残差校准早退与主动深度推理方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.08
   venue: CN123244515A
   orgs:
   - Infinitus China Co Ltd
   - Chinese University of Hong Kong, Shenzhen
-  summary_zh: 申请人在 Google Patents 上显示为 Infinitus China Co Ltd（无限极（中国）有限公司）与 Chinese University of Hong Kong, Shenzhen（香港中文大学（深圳）），发明人黄宪达、于思聪、左华丽、尹然、陈洁华等。摘要：获取中草药领域输入序列，利用注意力神经网络前向推理，在编码器预设候选退出层或解码器候选主动深度处提取候选隐藏状态；经残差共识校准得到校正输出、校准置信分数和残差风险；当校准置信分数达到阈值且残差风险不超过阈值时接受该位置。编码器接受时依据校正输出生成中草药实体识别、功效抽取、证候分类等任务结果并终止后续层；解码器接受时确定实际主动深度，依据首层至该深度真实执行层产生的缓存生成结构化中草药知识记录或实体清单。Google Patents 显示2026年11月6日申请、2026年12月8日公开，状态 Pending。此前目录未收录。
+  summary_zh: 申请人在 Google Patents 上显示为 Infinitus China Co Ltd（无限极（中国）有限公司）与 Chinese University of Hong Kong, Shenzhen（香港中文大学（深圳）），发明人黄宪达、于思聪、左华丽、尹然、陈洁华等。摘要：获取中草药领域输入序列，利用注意力神经网络前向推理，在编码器预设候选退出层或解码器候选主动深度处提取候选隐藏状态；经残差共识校准得到校正输出、校准置信分数和残差风险；当校准置信分数达到阈值且残差风险不超过阈值时接受该位置。编码器接受时依据校正输出生成中草药实体识别、功效抽取、证候分类等任务结果并终止后续层；解码器接受时确定实际主动深度，依据首层至该深度真实执行层产生的缓存生成结构化中草药知识记录或实体清单。Google Patents 显示2026年11月6日申请、2026年12月8日公开。
   tags:
   - patent
   - extract
   - herbal
   links:
     公开: https://patents.google.com/patent/CN123244515A/zh
+    同族记录: https://patents.google.com/patent/CN123244515A/en
   status: published
-  verified_at: '2026-12-17'
+  verified_at: '2026-12-26'
+  application_number: CN202611747370.0A
+  patent_family_id: '102242907'
+  priority_date: '2026-11-06'
+  family_checked_at: '2026-12-26'
 - id: expert-hubei-hospital-preparation-specification-2026
   name: 湖北省药品监督管理局关于颁布实施《湖北省医疗机构制剂规范》（2026年版）的公告
   type: expert
@@ -32563,45 +32733,55 @@ items:
   name: 一种基于证候锚点与药理靶点的中药组方筛选方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.11
   venue: CN123277786A
   orgs:
   - 江西中医药大学
-  summary_zh: 申请人在 Google Patents 上显示为 Jiangxi University of Traditional Chinese Medicine（江西中医药大学），发明人徐焕华、杨昕、杨明、青贤等。摘要：构建候选药材池并标注结构化属性，将中医证候参数化为多维辨证要素向量，依次执行证候适配筛选、药理证据筛选、多维加权精排与君臣佐使分配，输出中药组方，并进行剂型适配评价、权重专家校准与鲁棒性验证、数据口径实时复算及人机交互终选；使组方筛选可复现、可解释、可审计，输出满足配伍禁忌与剂量药典区间约束的君臣佐使结构化组方。Google Patents 显示2026年11月10日申请、2026年12月11日公开，状态 Pending。此前目录未收录。
+  summary_zh: 申请人在 Google Patents 上显示为 Jiangxi University of Traditional Chinese Medicine（江西中医药大学），发明人徐焕华、杨昕、杨明、青贤等。摘要：构建候选药材池并标注结构化属性，将中医证候参数化为多维辨证要素向量，依次执行证候适配筛选、药理证据筛选、多维加权精排与君臣佐使分配，输出中药组方，并进行剂型适配评价、权重专家校准与鲁棒性验证、数据口径实时复算及人机交互终选；使组方筛选可复现、可解释、可审计，输出满足配伍禁忌与剂量药典区间约束的君臣佐使结构化组方。Google Patents 显示2026年11月10日申请、2026年12月11日公开。
   tags:
   - patent
   - prescription
   - herbal
   links:
     公开: https://patents.google.com/patent/CN123277786A/zh
+    同族记录: https://patents.google.com/patent/CN123277786A/en
   status: published
-  verified_at: '2026-12-19'
+  verified_at: '2026-12-26'
+  application_number: CN202611764737.XA
+  patent_family_id: '102363531'
+  priority_date: '2026-11-10'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123277580a
   name: 一种基于固本调和策略的中医处方生成方法及系统
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.11
   venue: CN123277580A
   orgs:
   - 南京中医药大学
-  summary_zh: 申请人在 Google Patents 上显示为 Nanjing University of Chinese Medicine（南京中医药大学），发明人胡孔法、杨涛、徐忆初、张孟健等。摘要：获取中医临床病例数据，构建包含症状描述与中药处方的数据集；将中医处方生成建模为条件序列生成问题，采用自回归生成骨干建模症状输入到处方序列的条件分布；训练阶段设置固本调和通道，对解码端目标序列输入嵌入进行干净路径与噪声路径的混合采样，通过时间步条件调制和去噪损失引导模型学习结构稳定的处方表示；推理阶段关闭该通道，采用标准自回归解码输出预测处方及置信度。旨在不改变推理流程的前提下提升处方生成的核心药群稳定性、局部加减可控性和输入扰动鲁棒性。Google Patents 显示2026年11月10日申请、2026年12月11日公开，状态 Pending。此前目录未收录。
+  summary_zh: 申请人在 Google Patents 上显示为 Nanjing University of Chinese Medicine（南京中医药大学），发明人胡孔法、杨涛、徐忆初、张孟健等。摘要：获取中医临床病例数据，构建包含症状描述与中药处方的数据集；将中医处方生成建模为条件序列生成问题，采用自回归生成骨干建模症状输入到处方序列的条件分布；训练阶段设置固本调和通道，对解码端目标序列输入嵌入进行干净路径与噪声路径的混合采样，通过时间步条件调制和去噪损失引导模型学习结构稳定的处方表示；推理阶段关闭该通道，采用标准自回归解码输出预测处方及置信度。旨在不改变推理流程的前提下提升处方生成的核心药群稳定性、局部加减可控性和输入扰动鲁棒性。Google Patents 显示2026年11月10日申请、2026年12月11日公开。
   tags:
   - patent
   - prescription
   - generation
   links:
     公开: https://patents.google.com/patent/CN123277580A/zh
+    同族记录: https://patents.google.com/patent/CN123277580A/en
   status: published
-  verified_at: '2026-12-19'
+  verified_at: '2026-12-26'
+  application_number: CN202611770479.6A
+  patent_family_id: '102367310'
+  priority_date: '2026-11-10'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123277661a
   name: 一种基于多模态大模型的中医问诊辨证辅助决策系统及方法
   type: patent
   year: 2026
-  date: '2026.12'
+  date: 2026.12.11
   venue: CN123277661A
   orgs:
   - 湖南中医药高等专科学校
-  summary_zh: 申请人在 Google Patents 上显示为 Hunan Traditional Chinese Medical College（湖南中医药高等专科学校），发明人肖笑枭、刘芳、陈研焰、方格等。摘要：系统包括多模态采集与预处理、辨证知识库与辨证要素图构建、表象层特征提取与预判、表象层矛盾检测与仲裁、内在本质核验、特异性指征锁定与鉴别决策、证据整合与受控推理及辅助决策输出等模块；将四诊指征划分为外在表现层与内在本质层，通过跨模态矛盾检测与仲裁获取表象结论，采用预置本质判据计算双向证伪分以识别真寒假热等证候真假并区分寒热错杂，结合特异性指征软锁定与鉴别决策图定向求证，最终由大模型按辨证次第进行受控推理。Google Patents 显示2026年10月30日申请、2026年12月11日公开，状态 Pending。此前目录未收录。
+  summary_zh: 申请人在 Google Patents 上显示为 Hunan Traditional Chinese Medical College（湖南中医药高等专科学校），发明人肖笑枭、刘芳、陈研焰、方格等。摘要：系统包括多模态采集与预处理、辨证知识库与辨证要素图构建、表象层特征提取与预判、表象层矛盾检测与仲裁、内在本质核验、特异性指征锁定与鉴别决策、证据整合与受控推理及辅助决策输出等模块；将四诊指征划分为外在表现层与内在本质层，通过跨模态矛盾检测与仲裁获取表象结论，采用预置本质判据计算双向证伪分以识别真寒假热等证候真假并区分寒热错杂，结合特异性指征软锁定与鉴别决策图定向求证，最终由大模型按辨证次第进行受控推理。Google Patents 显示2026年10月30日申请、2026年12月11日公开。
   tags:
   - patent
   - multimodal
@@ -32609,25 +32789,35 @@ items:
   - syndrome-differentiation
   links:
     公开: https://patents.google.com/patent/CN123277661A/zh
+    同族记录: https://patents.google.com/patent/CN123277661A/en
   status: published
-  verified_at: '2026-12-19'
+  verified_at: '2026-12-26'
+  application_number: CN202611697816.3A
+  patent_family_id: '102346346'
+  priority_date: '2026-10-30'
+  family_checked_at: '2026-12-26'
 - id: patent-cn123142873a
   name: 中医药文本信息处理方法、装置、终端设备及存储介质
   type: patent
   year: 2026
-  date: '2026.11'
+  date: 2026.11.20
   venue: CN123142873A
   orgs:
   - 中医药广东省实验室
-  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、安佳一、刘晓英、周华等。摘要：构建临床术语与国标标准术语之间的异体映射词条以及中医药术语多向网状关联图谱；对中医药自由文本进行修正和拆分得到诊疗文本，通过疗效分析标签进行实体识别生成实体列表；以术语关联图谱为基础，结合预设诊疗关系作为约束边界进行实体关联推理，生成多实体诊疗逻辑链；按预设字段存储实体关系数据并生成制剂疗效分析数据集。旨在挖掘存量中医药自由文本价值，提升中医药病历信息处理的标准化水平。Google Patents 显示2026年10月19日申请、2026年11月20日公开，状态 Pending。此前目录未收录。
+  summary_zh: 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、安佳一、刘晓英、周华等。摘要：构建临床术语与国标标准术语之间的异体映射词条以及中医药术语多向网状关联图谱；对中医药自由文本进行修正和拆分得到诊疗文本，通过疗效分析标签进行实体识别生成实体列表；以术语关联图谱为基础，结合预设诊疗关系作为约束边界进行实体关联推理，生成多实体诊疗逻辑链；按预设字段存储实体关系数据并生成制剂疗效分析数据集。旨在挖掘存量中医药自由文本价值，提升中医药病历信息处理的标准化水平。Google Patents 显示2026年10月19日申请、2026年11月20日公开。
   tags:
   - patent
   - extract
   - nlp
   links:
     公开: https://patents.google.com/patent/CN123142873A/zh
+    同族记录: https://patents.google.com/patent/CN123142873A/en
   status: published
-  verified_at: '2026-12-19'
+  verified_at: '2026-12-26'
+  application_number: CN202611611179.3A
+  patent_family_id: '102018434'
+  priority_date: '2026-10-19'
+  family_checked_at: '2026-12-26'
 - id: course-njutcm-tuina-manipulation-mooc
   name: 南京中医药大学《推拿手法学》中国大学MOOC课程（李守栋、吴云川等）
   type: resource
@@ -33057,20 +33247,26 @@ items:
   name: 一种基于大模型的中医辅助诊疗系统
   type: patent
   year: 2026
-  date: '2026.06'
+  date: 2026.06.18
   venue: WO2026124215A1
   orgs:
   - 清华大学
   - 博奥生物
-  summary_zh: PCT 国际专利申请 PCT/CN2025/137760（公开号 WO2026124215A1），申请人在 Google Patents 上显示为清华大学（Tsinghua University）与博奥生物（CapitalBio Corp），发明人刘遥峰、侯佩云、张彩丽、程京。专利涉及一种基于大模型的中医辅助诊疗系统（IPC 分类 G06N3/02、G06N3/0455、G16H）。Google Patents 显示优先权日2024年12月10日、申请日2025年11月26日、2026年6月18日公开，状态 Pending。此前目录未收录。
+  summary_zh: PCT 国际专利申请 PCT/CN2025/137760（公开号 WO2026124215A1），申请人在 Google Patents 上显示为清华大学（Tsinghua University）与博奥生物（CapitalBio Corp），发明人刘遥峰、侯佩云、张彩丽、程京。专利涉及一种基于大模型的中医辅助诊疗系统（IPC 分类 G06N3/02、G06N3/0455、G16H）。Google Patents 显示优先权日2024年12月10日、申请日2025年11月26日、2026年6月18日公开。
   tags:
   - patent
   - llm
   - diagnosis
   links:
     公开: https://patents.google.com/patent/WO2026124215A1/zh
+    同族记录: https://patents.google.com/patent/WO2026124215A1/en
+    CN122201701A: https://patents.google.com/patent/CN122201701A/en
   status: published
-  verified_at: '2026-12-20'
+  verified_at: '2026-12-26'
+  application_number: PCT/CN2025/137760
+  patent_family_id: '100052371'
+  priority_date: '2024-12-10'
+  family_checked_at: '2026-12-26'
 - id: course-hbucm-acupuncture-preventive
   name: 湖北中医药大学《针灸治未病》国家高等教育智慧教育平台与智慧树课程（王华、梁凤霞等）
   type: resource
@@ -35823,7 +36019,9 @@ items:
   links:
     公开: https://patents.google.com/patent/CN123299704A/zh
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
+  application_number: CN202611565549.4A
+  family_checked_at: '2026-12-26'
 - id: news-202612-lancang-mekong-tm
   name: 2026澜湄地区传统医药合作大会在柬埔寨金边举行
   type: news
@@ -46771,3 +46969,234 @@ items:
   verified_at: '2026-12-26'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   publication_kind: protocol
+- id: pat-jp2015016268a
+  name: 脉象深浅、形态、节律和强度的量化分析
+  type: patent
+  venue: JP2015016268A
+  year: 2015
+  summary_zh: 日本公开文本讨论如何把传统脉诊中的四个描述维度转成可比较的测量结果，并按脉象分类。
+  tags:
+  - patent
+  - east-asian-tm
+  - pulse
+  links:
+    专利: https://patents.google.com/patent/JP2015016268A/ja
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: JP2013147147A
+  patent_family_id: '52437883'
+  date: 2015.01.29
+  priority_date: '2013-07-15'
+  family_checked_at: '2026-12-26'
+- id: pat-jp2025068199a
+  name: 沿血管走向定位的脉压测量设备
+  type: patent
+  venue: JP2025068199A
+  year: 2025
+  summary_zh: 该设备通过多点压力信号估计血管走向。可从日本公开文本回查中国、美国及中国台湾地区的关联文献。
+  tags:
+  - patent
+  - east-asian-tm
+  - pulse
+  links:
+    专利: https://patents.google.com/patent/JP2025068199A/ja
+    CN117982111A: https://patents.google.com/patent/CN117982111A/en
+    JP7664460B1: https://patents.google.com/patent/JP7664460B1/en
+    TWI863818B: https://patents.google.com/patent/TWI863818B/en
+    US20250107721A1: https://patents.google.com/patent/US20250107721A1/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: JP2024091125A
+  patent_family_id: '90900374'
+  date: 2025.04.25
+  priority_date: '2023-10-02'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - Guangzhou Lijing Innovation Tech Co Ltd
+- id: pat-kr101033295b1
+  name: 用压电传感器阵列记录脉搏的系统
+  type: patent
+  venue: KR101033295B1
+  year: 2011
+  summary_zh: 韩国公开文本介绍阵列式脉搏采集垫，便于比较单点测量和多个位置同时记录的设计。
+  tags:
+  - patent
+  - east-asian-tm
+  - pulse
+  links:
+    专利: https://patents.google.com/patent/KR101033295B1/ko
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: KR1020090094990A
+  patent_family_id: '44044976'
+  date: 2011.05.09
+  priority_date: '2009-10-07'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - 광주과학기술원
+- id: pat-kr102794450b1
+  name: 结合声音、颜色与脉搏信息的韩医分析系统
+  type: patent
+  venue: KR102794450B1
+  year: 2025
+  summary_zh: 系统将采集的声音、颜色和脉搏等信息与用户资料放在一起分析。可查各类信息在同一系统中的分工。
+  tags:
+  - patent
+  - east-asian-tm
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/KR102794450B1/ko
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: KR1020230162035A
+  patent_family_id: '95478074'
+  date: 2025.04.09
+  priority_date: '2023-11-21'
+  family_checked_at: '2026-12-26'
+- id: pat-kr20140058806a
+  name: 结合症状问卷与辨证问题的韩医系统
+  type: patent
+  venue: KR20140058806A
+  year: 2014
+  summary_zh: 两组问卷分别记录主观症状和辨证信息。韩文原文中的“辨證”有助于理解英文机译题名的实际含义。
+  tags:
+  - patent
+  - east-asian-tm
+  - qa
+  links:
+    专利: https://patents.google.com/patent/KR20140058806A/ko
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: KR1020120125023A
+  patent_family_id: '50888881'
+  date: 2014.05.15
+  priority_date: '2012-11-06'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - 한국 한의학 연구원
+- id: pat-kr20190001382a
+  name: 用于脉诊标准化研究的模拟脉搏系统
+  type: patent
+  venue: KR20190001382A
+  year: 2019
+  summary_zh: 论文和设备之间如何比较脉搏测量结果？这份文献介绍用人工模拟脉搏作为参考信号的系统，另附同一申请的后续文本。
+  tags:
+  - patent
+  - east-asian-tm
+  - pulse
+  - evaluation
+  links:
+    专利: https://patents.google.com/patent/KR20190001382A/ko
+    KR101938482B1: https://patents.google.com/patent/KR101938482B1/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: KR1020170081291A
+  patent_family_id: '65017792'
+  date: 2019.01.04
+  priority_date: '2017-06-27'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - 대구한의대학교산학협력단
+- id: pat-kr20190129342a
+  name: 人工智能辅助腕部脉搏测量
+  type: patent
+  venue: KR20190129342A
+  year: 2019
+  summary_zh: 文献讨论腕部脉搏定位、采集与算法分析如何接到同一台设备上，可与较早的压力阵列装置对照。
+  tags:
+  - patent
+  - east-asian-tm
+  - pulse
+  - ai
+  links:
+    专利: https://patents.google.com/patent/KR20190129342A/ko
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: KR1020180053824A
+  patent_family_id: '68729028'
+  date: 2019.11.20
+  priority_date: '2018-05-10'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - (주)에이치피케이
+- id: pat-kr20200022106a
+  name: 结合知识推理和深度学习的韩医信息系统
+  type: patent
+  venue: KR20200022106A
+  year: 2020
+  summary_zh: 系统把依据知识关系得出的结果与深度学习结果交给韩医师查看，可用来研究两类推理信息如何呈现。
+  tags:
+  - patent
+  - east-asian-tm
+  - kg
+  - ai
+  links:
+    专利: https://patents.google.com/patent/KR20200022106A/ko
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: KR1020180097820A
+  patent_family_id: '69938227'
+  date: 2020.03.03
+  priority_date: '2018-08-22'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - 주식회사 위담바이오
+- id: pat-kr20230099938a
+  name: 从临床资料中学习辨证分组
+  type: patent
+  venue: KR20230099938A
+  year: 2023
+  summary_zh: 文献介绍用自动编码器提取特征，再通过聚类研究证型分组。附同族后续文本，可对照方法表述。
+  tags:
+  - patent
+  - east-asian-tm
+  - syndrome
+  - machine-learning
+  links:
+    专利: https://patents.google.com/patent/KR20230099938A/ko
+    KR102766044B1: https://patents.google.com/patent/KR102766044B1/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: KR1020210189390A
+  patent_family_id: '87159231'
+  date: 2023.07.05
+  priority_date: '2021-12-28'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - 경희대학교 산학협력단
+- id: pat-us20170258336a1
+  name: 脉搏波形与症状信息的联合分析
+  type: patent
+  venue: US20170258336A1
+  year: 2017
+  summary_zh: 文献将传感器采集与后台资料管理分开描述，并讨论不同操作者之间的记录一致性。另附中、韩、美和国际申请文献。
+  tags:
+  - patent
+  - east-asian-tm
+  - pulse
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/US20170258336A1/en
+    CN107205671A: https://patents.google.com/patent/CN107205671A/en
+    KR20170087855A: https://patents.google.com/patent/KR20170087855A/en
+    US20160051203A1: https://patents.google.com/patent/US20160051203A1/en
+    WO2016029166A1: https://patents.google.com/patent/WO2016029166A1/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
+  application_number: US15/505,844
+  patent_family_id: '55347228'
+  date: 2017.09.14
+  priority_date: '2014-08-22'
+  family_checked_at: '2026-12-26'
+  orgs:
+  - Pulse Tectonics LLC
