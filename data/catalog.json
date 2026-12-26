@@ -8213,7 +8213,7 @@
       "name": "基于大语言模型的中医对话生成方法及装置",
       "type": "patent",
       "year": 2026,
-      "date": "2026.08",
+      "date": "2026.08.07",
       "venue": "CN122529089A",
       "summary_zh": "用长期记忆库与用户画像生成个性化中医对话（公开，未授权）",
       "orgs": [
@@ -8227,14 +8227,16 @@
         "专利": "https://patents.google.com/patent/CN122529089A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "100754285",
+      "application_number": "CN202610675465.XA"
     },
     {
       "id": "pat-cn122436154",
       "name": "张锡纯中医理法方药数字化传承与智能分析系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.07",
+      "date": "2026.07.21",
       "venue": "CN122436154A",
       "summary_zh": "辨病辨证规则 + 三路检索 + LLM 融合，做张锡纯学派理法方药分析（公开，未授权）",
       "orgs": [
@@ -8248,14 +8250,16 @@
         "专利": "https://eureka.patsnap.com/patent/CN122436154A"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "100544425",
+      "application_number": "CN202610329011.7A"
     },
     {
       "id": "pat-cn122050861",
       "name": "基于大模型结合双通道检索的中医智慧诊疗平台构建方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.05",
+      "date": "2026.05.15",
       "venue": "CN122050861A",
       "summary_zh": "LLM+中医知识图谱双通道检索，面向名医经验传承与处方生成（公开，未授权）",
       "orgs": [
@@ -8271,14 +8275,16 @@
         "专利": "https://patents.google.com/patent/CN122050861A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "99729173",
+      "application_number": "CN202511962132.7A"
     },
     {
       "id": "pat-cn122117314",
       "name": "一种基于大语言模型的智能针灸诊断Agent系统及诊断方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.05",
+      "date": "2026.05.29",
       "venue": "CN122117314A",
       "summary_zh": "针灸知识库 + 图谱 + 向量检索 + 重排序，LLM 智能体分类问题并主动追问（公开，未授权）",
       "orgs": [
@@ -8292,14 +8298,16 @@
         "专利": "https://eureka.patsnap.com/patent/CN122117314A"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "99881649",
+      "application_number": "CN202511614186.4A"
     },
     {
       "id": "pat-cn122091073",
       "name": "一种基于多任务联合优化的中药处方生成方法与装置",
       "type": "patent",
       "year": 2026,
-      "date": "2026.05",
+      "date": "2026.05.26",
       "venue": "CN122091073A",
       "summary_zh": "预训练大模型做自回归处方序列 + 草药集合预测，照顾低频药（公开，未授权）",
       "orgs": [
@@ -8312,14 +8320,16 @@
         "专利": "https://eureka.patsnap.com/patent/CN122091073A"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "99858398",
+      "application_number": "CN202610298182.8A"
     },
     {
       "id": "pat-cn122025029",
       "name": "融合类别信息与LLM的因果驱动对比学习与图注意力的中药处方推荐方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.05",
+      "date": "2026.05.12",
       "venue": "CN122025029A",
       "summary_zh": "症状-草药异构/同构图 + LLM 增强因果机制做处方推荐（公开，未授权）",
       "orgs": [
@@ -8332,14 +8342,16 @@
         "专利": "https://eureka.patsnap.com/patent/CN122025029A"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "99693526",
+      "application_number": "CN202610002988.8A"
     },
     {
       "id": "pat-cn121862376",
       "name": "基于知识图谱和大语言模型的中医辨证问答系统及方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.04",
+      "date": "2026.04.14",
       "venue": "CN121862376A",
       "summary_zh": "古籍/医案分块抽实体建图谱，再按局部与全局关键词检索生成辨证问答（公开，未授权）",
       "orgs": [
@@ -8353,14 +8365,16 @@
         "专利": "https://patents.google.com/patent/CN121862376A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "99381608",
+      "application_number": "CN202512055586.2A"
     },
     {
       "id": "pat-cn121743505",
       "name": "基于知识增强的中医医案按语生成方法及装置",
       "type": "patent",
       "year": 2026,
-      "date": "2026.03",
+      "date": "2026.03.27",
       "venue": "CN121743505A",
       "summary_zh": "图谱子图混合检索后，按病因病机、治则、方药、预后四要素生成医案按语（公开，未授权）",
       "orgs": [
@@ -8375,14 +8389,16 @@
         "专利": "https://patents.google.com/patent/CN121743505A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "99160689",
+      "application_number": "CN202511482009.5A"
     },
     {
       "id": "pat-cn121687367",
       "name": "基于结构化证据子图检索增强生成的中医草药推荐方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.03",
+      "date": "2026.03.17",
       "venue": "CN121687367A",
       "summary_zh": "多跳证据子图 + Hopfield 联想检索做草药推荐，并用图谱约束压幻觉（公开，未授权）",
       "orgs": [
@@ -8397,14 +8413,16 @@
         "专利": "https://patents.google.com/patent/CN121687367A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "99022639",
+      "application_number": "CN202511857346.8A"
     },
     {
       "id": "pat-cn121480736",
       "name": "基于知识蒸馏与强化学习的肿瘤中医智能处方推荐方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.02",
+      "date": "2026.02.06",
       "venue": "CN121480736A",
       "summary_zh": "GPT-4o 教师蒸馏 Qwen 学生，再 DPO，做可解释的肿瘤中医处方（公开，未授权）",
       "orgs": [
@@ -8417,14 +8435,16 @@
         "专利": "https://patents.google.com/patent/CN121480736A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "98624632",
+      "application_number": "CN202512017120.3A"
     },
     {
       "id": "pat-cn121436134",
       "name": "一种多模态知识图谱构建方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.01",
+      "date": "2026.01.30",
       "venue": "CN121436134A",
       "summary_zh": "用大模型从中医药文本抽三元组，再融合真实病历层做成多模态图谱（公开，未授权）",
       "orgs": [
@@ -8439,14 +8459,16 @@
         "专利": "https://patents.google.com/patent/CN121436134A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "98543676",
+      "application_number": "CN202511609270.7A"
     },
     {
       "id": "pat-cn120690391",
       "name": "一种基于知识图谱技术的中药经典名方智能推荐方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.12",
+      "date": "2025.12.16",
       "venue": "CN120690391B",
       "summary_zh": "口语到术语的语义映射 + 体质过滤 + 多症状协同，推荐经典名方。2025年12月16日授权。",
       "orgs": [
@@ -8460,14 +8482,16 @@
         "专利": "https://patents.google.com/patent/CN120690391B/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "97075958",
+      "application_number": "CN202510770781.0A"
     },
     {
       "id": "pat-cn120221058",
       "name": "基于多模态知识图谱与大语言模型的中医康复诊断系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.06",
+      "date": "2025.06.27",
       "venue": "CN120221058A",
       "summary_zh": "舌苔、脉象与问诊特征对齐知识图谱嵌入，再交给中医康复专家大模型（公开，未授权）",
       "orgs": [
@@ -8482,14 +8506,16 @@
         "专利": "https://patents.google.com/patent/CN120221058A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "96106340",
+      "application_number": "CN202510696720.4A"
     },
     {
       "id": "pat-cn120067279",
       "name": "基于AI大语言模型的中医智能问诊方法及系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.06",
+      "date": "2025.06.27",
       "venue": "CN120067279B",
       "summary_zh": "面舌形体图像、语音气息与病症库融合的多模态问诊系统。2025年6月27日授权。",
       "orgs": [
@@ -8503,14 +8529,16 @@
         "专利": "https://patents.google.com/patent/CN120067279B/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "95789627",
+      "application_number": "CN202510558987.7A"
     },
     {
       "id": "pat-cn120108694",
       "name": "基于知识图谱与医案增强RAG的中医智能问诊方法及系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.06",
+      "date": "2025.06.06",
       "venue": "CN120108694A",
       "summary_zh": "Leiden 子图检索 + 全局/本地混合召回，再由大模型统一生成问诊建议（公开，未授权）",
       "orgs": [
@@ -8525,14 +8553,16 @@
         "专利": "https://patents.google.com/patent/CN120108694A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "95883780",
+      "application_number": "CN202510163939.8A"
     },
     {
       "id": "pat-cn119763764",
       "name": "一种基于大语言模型的中药处方推荐方法及系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.04",
+      "date": "2025.04.04",
       "venue": "CN119763764A",
       "summary_zh": "软提示 + 交叉注意力把患者文本送进大模型，输出可控中药处方（公开，未授权）",
       "orgs": [
@@ -8545,14 +8575,16 @@
         "专利": "https://patents.google.com/patent/CN119763764A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "95191976",
+      "application_number": "CN202411818883.7A"
     },
     {
       "id": "pat-cn119416782",
       "name": "基于大语言模型的中医方学习方法、装置、设备及介质",
       "type": "patent",
       "year": 2025,
-      "date": "2025.02",
+      "date": "2025.02.11",
       "venue": "CN119416782A",
       "summary_zh": "用 Qwen 等大模型对齐文言医案术语与白话，做名老中医方学习（公开，未授权）",
       "orgs": [
@@ -8565,14 +8597,16 @@
         "专利": "https://patents.google.com/patent/CN119416782A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "94471326",
+      "application_number": "CN202510019236.8A"
     },
     {
       "id": "pat-cn119092157",
       "name": "一种基于大语言模型的中药问答方法、装置、设备及介质",
       "type": "patent",
-      "year": 2024,
-      "date": "2024.12",
+      "year": 2025,
+      "date": "2025.02.07",
       "venue": "CN119092157B",
       "summary_zh": "在 Baichuan2-7B-Chat 上做中药问答。2025年2月7日授权。",
       "orgs": [
@@ -8586,14 +8620,16 @@
         "专利": "https://patents.google.com/patent/CN119092157B/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "93697917",
+      "application_number": "CN202411585625.9A"
     },
     {
       "id": "pat-cn119149754",
       "name": "基于大模型和知识图谱的中医药方剂配伍方法及装置",
       "type": "patent",
       "year": 2024,
-      "date": "2024.12",
+      "date": "2024.12.17",
       "venue": "CN119149754A",
       "summary_zh": "中医药大模型与知识图谱协同做方剂配伍（公开，未授权）",
       "orgs": [
@@ -8609,14 +8645,16 @@
         "专利": "https://patents.google.com/patent/CN119149754A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "93809237",
+      "application_number": "CN202411298897.0A"
     },
     {
       "id": "pat-cn118838996",
       "name": "基于大语言模型和知识图谱的中医药问答系统构建方法",
       "type": "patent",
       "year": 2024,
-      "date": "2024.10",
+      "date": "2024.10.25",
       "venue": "CN118838996A",
       "summary_zh": "LLM 生成与知识图谱补全闭环的中医药问答（公开，未授权）",
       "orgs": [
@@ -8631,14 +8669,16 @@
         "专利": "https://patents.google.com/patent/CN118838996A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "93149009",
+      "application_number": "CN202410894061.0A"
     },
     {
       "id": "pat-cn118230893",
       "name": "一种基于AI大模型的中医处方智能推荐方法和系统",
       "type": "patent",
       "year": 2024,
-      "date": "2024.06",
+      "date": "2024.06.21",
       "venue": "CN118230893A",
       "summary_zh": "用病历训练 AI 大模型生成个性化中药处方，并接到医院信息系统（公开，未授权）",
       "orgs": [
@@ -8651,14 +8691,16 @@
         "专利": "https://patents.google.com/patent/CN118230893A/zh"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-09-12",
+      "patent_family_id": "91504847",
+      "application_number": "CN202410155224.3A"
     },
     {
       "id": "pat-cn117828050",
       "name": "基于长文档检索增强生成的中医问答方法、设备及介质",
       "type": "patent",
       "year": 2024,
-      "date": "2024.07",
+      "date": "2024.07.09",
       "venue": "CN117828050B",
       "summary_zh": "长文档 RAG（扩展、召回、重排序、来源标注）做中医问答。2024年4月5日公开，2024年7月9日授权。",
       "orgs": [
@@ -8672,7 +8714,9 @@
         "专利": "https://patents.google.com/patent/CN117828050B/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "90507366",
+      "application_number": "CN202311849418.5A"
     },
     {
       "id": "model-guangyi-qizhi",
@@ -10093,7 +10137,7 @@
       "name": "辅助诊断结果和参考处方生成方法、装置、介质及计算机设备",
       "type": "patent",
       "year": 2026,
-      "date": "2026.06",
+      "date": "2026.06.02",
       "venue": "CN122135923A",
       "summary_zh": "病历和诊疗思路各走向量与文本两路，四路召回后融合排序，由大模型生成中医诊断、证型、西医诊断和中药处方。2026年6月2日公开，尚未授权。",
       "orgs": [
@@ -10108,14 +10152,16 @@
         "专利": "https://eureka.patsnap.com/patent/CN122135923A"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "99946486",
+      "application_number": "CN202610017227.XA"
     },
     {
       "id": "pat-cn120299726",
       "name": "一种基于大模型智能体协作规划的中医诊断场景模拟方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.07",
+      "date": "2025.07.11",
       "venue": "CN120299726A",
       "summary_zh": "把非结构化医案做成结构化知识，再用患者、医生、助手和专家几类大模型智能体协作，模拟中医诊断流程。2025年7月11日公开，尚未授权。",
       "orgs": [
@@ -10129,14 +10175,16 @@
         "专利": "https://eureka.patsnap.com/patent/CN120299726A"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "96272258",
+      "application_number": "CN202510385785.7A"
     },
     {
       "id": "pat-cn120148827",
       "name": "一种基于大模型的心血管疾病医疗决策支持方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.06",
+      "date": "2025.06.13",
       "venue": "CN120148827A",
       "summary_zh": "用预训练大模型融合中医证候知识和西医病理图谱，生成含西药、中医方剂和非药物干预的心血管决策方案。2025年6月13日公开，尚未授权。",
       "orgs": [
@@ -10151,14 +10199,16 @@
         "专利": "https://eureka.patsnap.com/patent/CN120148827A"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "95944758",
+      "application_number": "CN202510292174.8A"
     },
     {
       "id": "pat-cn120913881",
       "name": "基于多模态中医大语言模型的数据分析方法、系统、终端及介质",
       "type": "patent",
       "year": 2026,
-      "date": "2026.06",
+      "date": "2026.06.12",
       "venue": "CN120913881B",
       "summary_zh": "用舌象、语音和问诊文本训练多模态中医大模型，输出初步中医分析。2026年6月12日授权。",
       "orgs": [
@@ -10172,7 +10222,9 @@
         "专利": "https://eureka.patsnap.com/patent/CN120913881B"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "97547278",
+      "application_number": "CN202511042984.4A"
     },
     {
       "id": "news-202512-30",
@@ -10337,7 +10389,7 @@
       "name": "一种基于中医语言大模型的中医智能分析方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.02",
+      "date": "2026.02.03",
       "venue": "CN121460113A",
       "summary_zh": "用LoRA微调得到中医语言大模型，按证型和主诉输出方剂（公开，未授权）",
       "orgs": [
@@ -10353,14 +10405,16 @@
         "专利": "https://patents.google.com/patent/CN121460113A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "98576310",
+      "application_number": "CN202511378028.3A"
     },
     {
       "id": "pat-cn121562809",
       "name": "一种基于动态语义分块、知识图谱与多跳路径规划的中医大语言模型AI题库智能生成方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.02",
+      "date": "2026.02.24",
       "venue": "CN121562809A",
       "summary_zh": "对中医文本做语义分块和知识图谱多跳路径，再训练大语言模型生成中医题库（公开，未授权）",
       "orgs": [
@@ -10374,14 +10428,16 @@
         "专利": "https://patents.google.com/patent/CN121562809A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "98796443",
+      "application_number": "CN202511737498.4A"
     },
     {
       "id": "pat-cn120913769",
       "name": "基于多模态大模型的中医舌诊药饮推荐方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.05",
+      "date": "2026.05.29",
       "venue": "CN120913769B",
       "summary_zh": "用大模型根据舌象生成病症描述并推荐药饮。2025年11月7日公开，2026年5月29日授权。",
       "orgs": [
@@ -10397,14 +10453,16 @@
         "专利": "https://patents.google.com/patent/CN120913769B/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "97550999",
+      "application_number": "CN202511060346.5A"
     },
     {
       "id": "pat-cn122508432",
       "name": "一种面向中医药知识图谱的综合质量评估方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.08",
+      "date": "2026.08.04",
       "venue": "CN122508432A",
       "summary_zh": "把小样本送入中医药微调大语言模型，做知识图谱质量预评估（公开，未授权）",
       "orgs": [
@@ -10418,14 +10476,16 @@
         "专利": "https://patents.google.com/patent/CN122508432A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "100725112",
+      "application_number": "CN202610842791.5A"
     },
     {
       "id": "pat-cn119069137",
       "name": "利用AI大模型进行舌象分析的方法及装置",
       "type": "patent",
       "year": 2024,
-      "date": "2024.12",
+      "date": "2024.12.03",
       "venue": "CN119069137A",
       "summary_zh": "在中医舌诊场景用AI大模型按体质、症状和综合解读做舌象分析（公开，未授权）",
       "orgs": [
@@ -10439,14 +10499,16 @@
         "专利": "https://patents.google.com/patent/CN119069137A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "93633026",
+      "application_number": "CN202411073565.2A"
     },
     {
       "id": "pat-cn119049664",
       "name": "基于AI大模型的中医元气充盈智能健康管理系统",
       "type": "patent",
       "year": 2024,
-      "date": "2024.11",
+      "date": "2024.11.29",
       "venue": "CN119049664A",
       "summary_zh": "把可穿戴数据转成中医术语后送入AI中医大模型（公开；2026-02-06已视为撤回）",
       "orgs": [
@@ -10459,14 +10521,16 @@
         "专利": "https://patents.google.com/patent/CN119049664A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "93574226",
+      "application_number": "CN202411276402.4A"
     },
     {
       "id": "pat-cn119049665",
       "name": "基于AI大模型智能人体域网的中医六经辨证智能对话健康管理系统",
       "type": "patent",
       "year": 2024,
-      "date": "2024.11",
+      "date": "2024.11.29",
       "venue": "CN119049665A",
       "summary_zh": "包含中医六经辨证术语大模型和对话式健康管理（公开；2026-02-06已视为撤回）",
       "orgs": [
@@ -10480,7 +10544,9 @@
         "专利": "https://patents.google.com/patent/CN119049665A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "93573720",
+      "application_number": "CN202411350368.0A"
     },
     {
       "id": "surv-yin2025-ai-tcm",
@@ -11448,7 +11514,7 @@
       "name": "一种基于大语言模型的中医知识图谱构建方法",
       "type": "patent",
       "year": 2024,
-      "date": "2024.02",
+      "date": "2024.02.02",
       "venue": "CN117493579A",
       "summary_zh": "用大语言模型从中医文本抽取命名实体和实体关系，按相似度融合后生成中医知识图谱（公开，未授权）",
       "orgs": [
@@ -11462,14 +11528,16 @@
         "专利": "https://patents.google.com/patent/CN117493579A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "89668816",
+      "application_number": "CN202311517922.5A"
     },
     {
       "id": "pat-cn118070907",
       "name": "一种基于大语言模型的中医客服回复系统",
       "type": "patent",
       "year": 2024,
-      "date": "2024.05",
+      "date": "2024.05.24",
       "venue": "CN118070907A",
       "summary_zh": "用同义词增广中医资料并训练Transformer大语言模型，微调后解析客户请求并生成回复；该申请于2024-07-09授权为CN118070907B",
       "orgs": [
@@ -11482,14 +11550,16 @@
         "专利": "https://patents.google.com/patent/CN118070907A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "91102162",
+      "application_number": "CN202410465315.7A"
     },
     {
       "id": "pat-cn118098506",
       "name": "一种基于大语言模型的针灸辅助诊疗和模型评价的方法",
       "type": "patent",
       "year": 2024,
-      "date": "2024.05",
+      "date": "2024.05.28",
       "venue": "CN118098506A",
       "summary_zh": "用标注症状和穴位操作的数据微调ChatGLM3-6B，输出针灸方案，并用句子相似度评价生成结果（公开，未授权）",
       "orgs": [
@@ -11503,14 +11573,16 @@
         "专利": "https://patents.google.com/patent/CN118098506A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "91141986",
+      "application_number": "CN202410285153.9A"
     },
     {
       "id": "pat-cn118280556",
       "name": "一种基于计算视觉与大语言模型辅助中医诊疗的系统",
       "type": "patent",
       "year": 2024,
-      "date": "2024.07",
+      "date": "2024.07.02",
       "venue": "CN118280556A",
       "summary_zh": "大语言模型处理语音问诊，计算机视觉把患者图像转成诊断信息，检索增强后作为大语言模型输入，辅助中医诊疗（公开，未授权）",
       "orgs": [
@@ -11525,14 +11597,16 @@
         "专利": "https://patents.google.com/patent/CN118280556A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "91645667",
+      "application_number": "CN202410375336.XA"
     },
     {
       "id": "pat-cn118430833",
       "name": "一种基于大语言模型的中医知识深度挖掘方法",
       "type": "patent",
       "year": 2024,
-      "date": "2024.08",
+      "date": "2024.08.02",
       "venue": "CN118430833A",
       "summary_zh": "同时训练检索增强和模型微调，使系统既能解释中医名词和证候，也能按患者输入给出治疗方案（公开，未授权）",
       "orgs": [
@@ -11546,16 +11620,18 @@
         "专利": "https://patents.google.com/patent/CN118430833A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "92325713",
+      "application_number": "CN202410622677.2A"
     },
     {
       "id": "pat-cn117786590",
       "name": "以大语言模型为先验的智能中医系统",
       "type": "patent",
       "year": 2024,
-      "date": "2024.04",
+      "date": "2024.03.29",
       "venue": "CN117786590A",
-      "summary_zh": "用大语言模型优化患者诊断文本，再做语义理解，预测中医证候和病因并给出治疗建议。2024年4月1日公开。",
+      "summary_zh": "先用语言模型整理问诊文本，再提取语义信息，用于分析证候和病因。文献于 2024 年 3 月 29 日公开。",
       "orgs": [
         "上海源庐加佳信息科技有限公司"
       ],
@@ -11566,14 +11642,16 @@
         "专利": "https://patents.google.com/patent/CN117786590A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "90397018",
+      "application_number": "CN202311635858.0A"
     },
     {
       "id": "pat-cn118899077",
       "name": "一种基于多模态大模型的中医舌诊分析系统及方法",
       "type": "patent",
       "year": 2024,
-      "date": "2024.11",
+      "date": "2024.11.05",
       "venue": "CN118899077A",
       "summary_zh": "用云诊 TongueAI 生成舌面象解读、多轮问答和体质推理数据，指令微调得到 TongueLMM，用于舌诊解读、多轮问答和体质推理。2024年11月8日公开。",
       "orgs": [
@@ -11587,14 +11665,16 @@
         "专利": "https://patents.google.com/patent/CN118899077A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "93264833",
+      "application_number": "CN202411322145.3A"
     },
     {
       "id": "pat-cn119446558",
       "name": "一种基于大语言模型的中医知识图谱生成方法及系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.02",
+      "date": "2025.02.14",
       "venue": "CN119446558A",
       "summary_zh": "以中药和诊察治疗数据训练模型，按患者信息可视化输出治疗方案，并用疗效反馈继续更新模型。2025年2月17日公开。",
       "orgs": [
@@ -11608,14 +11688,16 @@
         "专利": "https://patents.google.com/patent/CN119446558A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "94512690",
+      "application_number": "CN202411542357.2A"
     },
     {
       "id": "pat-cn119517372",
       "name": "一种基于大语言模型的中医问答系统及方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.02",
+      "date": "2025.02.25",
       "venue": "CN119517372A",
       "summary_zh": "从中医药文献构建数据集并训练大语言模型，接收用户医学问题后生成对话回答。2025年2月27日公开。",
       "orgs": [
@@ -11628,14 +11710,16 @@
         "专利": "https://patents.google.com/patent/CN119517372A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "94656498",
+      "application_number": "CN202411580780.1A"
     },
     {
       "id": "pat-cn119252469",
       "name": "一种用于智能中医系统的大语言模型的构建方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.01",
+      "date": "2025.01.03",
       "venue": "CN119252469A",
       "summary_zh": "用舌诊图像标记和历史病历训练舌诊问诊模型，并据此构建用于智能中医系统的大语言模型。2025年1月7日公开。",
       "orgs": [
@@ -11649,14 +11733,16 @@
         "专利": "https://patents.google.com/patent/CN119252469A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "94022322",
+      "application_number": "CN202411767318.2A"
     },
     {
       "id": "pat-cn119811630",
       "name": "应用大语言模型的泌尿科中医问诊结果预测方法和系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.04",
+      "date": "2025.04.11",
       "venue": "CN119811630A",
       "summary_zh": "用大语言模型从泌尿科中医问诊描述预测病灶核心关键词，并按反馈数据实时调整模型参数。2025年4月11日公开。",
       "orgs": [
@@ -11669,14 +11755,16 @@
         "专利": "https://patents.google.com/patent/CN119811630A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "95273445",
+      "application_number": "CN202411787703.3A"
     },
     {
       "id": "pat-cn119811698",
       "name": "一种基于OCR识别和大模型的中药方数据解析方法及装置",
       "type": "patent",
       "year": 2025,
-      "date": "2025.04",
+      "date": "2025.04.11",
       "venue": "CN119811698A",
       "summary_zh": "对手写中药方做OCR，把相冲、用量和服药建议拼成提示词送入大模型，生成处方综合判断。2025年4月11日公开。",
       "orgs": [
@@ -11690,14 +11778,16 @@
         "专利": "https://patents.google.com/patent/CN119811698A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "95274828",
+      "application_number": "CN202510288402.4A"
     },
     {
       "id": "pat-cn120108651",
       "name": "基于胸肺科中医问诊报告大语言模型的中医方剂推荐方法和系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.06",
+      "date": "2025.06.06",
       "venue": "CN120108651A",
       "summary_zh": "用多知识域共享微调胸肺科中医问诊大语言模型，输出体质和症状参数，并推荐药食同源方剂。2025年6月5日公开。",
       "orgs": [
@@ -11711,14 +11801,16 @@
         "专利": "https://patents.google.com/patent/CN120108651A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "95882037",
+      "application_number": "CN202510110606.9A"
     },
     {
       "id": "pat-cn120216657",
       "name": "基于大语言模型的中药药物警戒问答系统的构建方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.06",
+      "date": "2025.06.27",
       "venue": "CN120216657A",
       "summary_zh": "建立中药知识库并训练药物警戒检索增强模型PV-RAG，按自然语言提问生成中药安全回答。2025年6月27日公开。",
       "orgs": [
@@ -11732,14 +11824,16 @@
         "专利": "https://patents.google.com/patent/CN120216657A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "96113406",
+      "application_number": "CN202510678342.7A"
     },
     {
       "id": "pat-cn120337029",
       "name": "一种基于大模型的中药分类方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.07",
+      "date": "2025.07.18",
       "venue": "CN120337029A",
       "summary_zh": "对多源中药数据做实体识别并映射现代药理指标，再自适应微调预训练大模型完成中药分类。2025年7月18日公开。",
       "orgs": [
@@ -11752,14 +11846,16 @@
         "专利": "https://patents.google.com/patent/CN120337029A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "96356419",
+      "application_number": "CN202510382410.5A"
     },
     {
       "id": "pat-cn120809097",
       "name": "基于大语言模型的中医五音疗疾个性化音乐生成系统及其构建方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.10",
+      "date": "2025.10.17",
       "venue": "CN120809097A",
       "summary_zh": "先用大语言模型做中医辨证，再在五音特征约束下生成个性化五音治疗音乐。2025年10月17日公开。",
       "orgs": [
@@ -11772,14 +11868,16 @@
         "专利": "https://patents.google.com/patent/CN120809097A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "97309193",
+      "application_number": "CN202510889457.0A"
     },
     {
       "id": "pat-cn121034544",
       "name": "融合动态知识图谱的针灸大模型辨证方法及调理优化系统",
       "type": "patent",
       "year": 2025,
-      "date": "2025.11",
+      "date": "2025.11.28",
       "venue": "CN121034544A",
       "summary_zh": "动态更新针灸知识图谱，结合患者时序临床特征，用图注意力和强化学习辨证并生成针灸方案。2025年11月28日公开。",
       "orgs": [
@@ -11794,14 +11892,16 @@
         "专利": "https://patents.google.com/patent/CN121034544A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "97759864",
+      "application_number": "CN202511281352.3A"
     },
     {
       "id": "pat-cn121096596",
       "name": "一种基于多模态大语言模型的中医临床辅助决策系统和方法",
       "type": "patent",
       "year": 2025,
-      "date": "2025.12",
+      "date": "2025.12.09",
       "venue": "CN121096596A",
       "summary_zh": "融合舌象视觉特征与临床文本，检索相似病例后，由多模态大语言模型生成证候、诊断、中药处方和推理过程。2025年12月9日公开。",
       "orgs": [
@@ -11817,14 +11917,16 @@
         "专利": "https://patents.google.com/patent/CN121096596A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "97894021",
+      "application_number": "CN202511451773.6A"
     },
     {
       "id": "pat-cn121210613",
       "name": "基于检索增强生成的针灸大模型构建方法、系统及装置",
       "type": "patent",
       "year": 2025,
-      "date": "2025.12",
+      "date": "2025.12.26",
       "venue": "CN121210613A",
       "summary_zh": "训练针灸大语言模型，问答请求做知识库向量检索后生成回答，诊断请求再检索针灸方案库给出治疗条目。2025年12月26日公开。",
       "orgs": [
@@ -11839,14 +11941,16 @@
         "专利": "https://patents.google.com/patent/CN121210613A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "98114612",
+      "application_number": "CN202511347202.8A"
     },
     {
       "id": "pat-cn121212280",
       "name": "一种基于大语言模型的人-信息-物理三元数据融合中药制造知识图谱构建系统、电子设备及存储介质",
       "type": "patent",
       "year": 2025,
-      "date": "2025.12",
+      "date": "2025.12.26",
       "venue": "CN121212280A",
       "summary_zh": "用大语言模型按中药术语和关系约束从制造文本抽取三元组，再按人-信息-物理本体构建中药制造知识图谱。2025年12月25日公开。",
       "orgs": [
@@ -11860,14 +11964,16 @@
         "专利": "https://patents.google.com/patent/CN121212280A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "98103665",
+      "application_number": "CN202511323544.6A"
     },
     {
       "id": "pat-cn121393746",
       "name": "基于大语言模型的经络辨证与针灸方案生成方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.01",
+      "date": "2026.01.23",
       "venue": "CN121393746A",
       "summary_zh": "把多源诊疗数据量化并提质后，结合经络辨证知识库和大语言模型生成针灸方案。2026年1月23日公开。",
       "orgs": [
@@ -11881,14 +11987,16 @@
         "专利": "https://patents.google.com/patent/CN121393746A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "98465218",
+      "application_number": "CN202511326908.6A"
     },
     {
       "id": "pat-cn122050683",
       "name": "一种基于图注意力网络与大语言模型的中药处方生成方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.05",
+      "date": "2026.05.15",
       "venue": "CN122050683A",
       "summary_zh": "把中药处方生成转为多标签分类，用图注意力网络和大语言模型建模药物协同与禁忌。2026年5月15日公开。",
       "orgs": [
@@ -11902,14 +12010,16 @@
         "专利": "https://patents.google.com/patent/CN122050683A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "99739718",
+      "application_number": "CN202610131377.3A"
     },
     {
       "id": "pat-cn122245713",
       "name": "基于大语言模型的中医智能问诊方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.06",
+      "date": "2026.06.19",
       "venue": "CN122245713A",
       "summary_zh": "从多模态问诊数据解析问诊意图，再用双路径检索中医知识，生成问诊结果（公开，未授权）",
       "orgs": [
@@ -11924,14 +12034,16 @@
         "专利": "https://patents.google.com/patent/CN122245713A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "100131570",
+      "application_number": "CN202610337198.5A"
     },
     {
       "id": "pat-cn122364665",
       "name": "一种基于大语言模型的中医古籍症状标准化处理方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.07",
+      "date": "2026.07.10",
       "venue": "CN122364665A",
       "summary_zh": "用大语言模型从中医古籍切片识别候选症状，并映射到标准症状语义场完成术语标准化（公开，未授权）",
       "orgs": [
@@ -11944,7 +12056,9 @@
         "专利": "https://patents.google.com/patent/CN122364665A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "100429479",
+      "application_number": "CN202610445577.6A"
     },
     {
       "id": "news-202501-08",
@@ -13988,7 +14102,7 @@
       "name": "一种基于视觉语言模型的中医舌诊智能分析方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.03",
+      "date": "2026.03.20",
       "venue": "CN121709160A",
       "summary_zh": "以Qwen-VL为舌诊视觉语言模型，经舌诊知识引导微调后，由舌象生成舌色、苔色等结构化结果及自然语言描述（公开，未授权）",
       "orgs": [
@@ -14002,14 +14116,16 @@
         "专利": "https://patents.google.com/patent/CN121709160A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "99064583",
+      "application_number": "CN202511833243.8A"
     },
     {
       "id": "pat-cn119941636",
       "name": "中医药多模态LLM训练方法及其应用",
       "type": "patent",
       "year": 2025,
-      "date": "2025.05",
+      "date": "2025.05.06",
       "venue": "CN119941636A",
       "summary_zh": "分别提取舌苔与脉象特征，经跨模态注意力与文本特征融合后接入大语言模型，训练中医药多模态LLM。2025年5月6日公开。",
       "orgs": [
@@ -14023,14 +14139,16 @@
         "专利": "https://patents.google.com/patent/CN119941636A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "95540376",
+      "application_number": "CN202411905586.6A"
     },
     {
       "id": "pat-cn121331451",
       "name": "一种融合舌象、心率及文本的多模态健康状态评估方法",
       "type": "patent",
       "year": 2026,
-      "date": "2026.01",
+      "date": "2026.01.13",
       "venue": "CN121331451A",
       "summary_zh": "以舌象为主、结合心率和使用者自述文本，用提示词引导DeepSeek大模型生成健康状态评估（公开，未授权）",
       "orgs": [
@@ -14044,14 +14162,16 @@
         "专利": "https://patents.google.com/patent/CN121331451A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "98347255",
+      "application_number": "CN202511462841.9A"
     },
     {
       "id": "pat-cn120998428",
       "name": "大小模型协同中药方剂优化方法、系统、终端及存储介质",
       "type": "patent",
       "year": 2025,
-      "date": "2025.11",
+      "date": "2025.11.21",
       "venue": "CN120998428A",
       "summary_zh": "用方剂优化大语言模型给出宏观优化方，再用药效物质小模型溯源药材并调整组成，综合后形成最终方剂推荐。2025年11月20日公开，尚未授权。",
       "orgs": [
@@ -14065,14 +14185,16 @@
         "专利": "https://patents.google.com/patent/CN120998428A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-10-25",
+      "patent_family_id": "97692724",
+      "application_number": "CN202511115220.3A"
     },
     {
       "id": "pat-cn122135936",
       "name": "一种面向中医方剂推荐的知识图谱大模型问答方法及系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.06",
+      "date": "2026.06.02",
       "venue": "CN122135936A",
       "summary_zh": "用中文指令大语言模型编码病历语义，与动态中医知识图谱的图向量做门控融合，推荐方剂并生成问答结果（公开，未授权）",
       "orgs": [
@@ -14087,14 +14209,16 @@
         "专利": "https://patents.google.com/patent/CN122135936A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "99946910",
+      "application_number": "CN202610220971.XA"
     },
     {
       "id": "pat-cn122436116",
       "name": "基于知识图谱与大语言模型的脾胃学派理法方药分析系统",
       "type": "patent",
       "year": 2026,
-      "date": "2026.07",
+      "date": "2026.07.21",
       "venue": "CN122436116A",
       "summary_zh": "融合脾胃学派知识图谱、向量检索与大语言模型，完成选方验证、安全校验和处方生成（公开，未授权）",
       "orgs": [
@@ -14109,14 +14233,16 @@
         "专利": "https://patents.google.com/patent/CN122436116A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "100551935",
+      "application_number": "CN202610328981.5A"
     },
     {
       "id": "pat-cn119905208",
       "name": "基于多源特征融合的中医方剂智能推荐方法、介质和设备",
       "type": "patent",
       "year": 2025,
-      "date": "2025.04",
+      "date": "2025.04.29",
       "venue": "CN119905208A",
       "summary_zh": "融合内容推荐、协同过滤，并用大语言模型分析症状文本，按加权得分推荐个性化方剂（公开，未授权）",
       "orgs": [
@@ -14130,7 +14256,9 @@
         "专利": "https://patents.google.com/patent/CN119905208A/zh"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-10-21",
+      "patent_family_id": "95467425",
+      "application_number": "CN202411931820.2A"
     },
     {
       "id": "pat-cn121460056",
@@ -49267,6 +49395,534 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+    },
+    {
+      "id": "pat-kr100889014b1",
+      "name": "图分割提取舌体轮廓",
+      "type": "patent",
+      "patent_family_id": "40468094",
+      "application_number": "KR1020070096688A",
+      "date": "2009.03.17",
+      "year": 2009,
+      "venue": "KR100889014B1",
+      "summary_zh": "从面部图像中心找出舌体候选区，再沿局部明暗变化确定边界。可对照欧洲和国际公开文本。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR100889014B1/ko",
+        "EP2188779B1": "https://patents.google.com/patent/EP2188779B1/en",
+        "WO2009038376A1": "https://patents.google.com/patent/WO2009038376A1/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-jp2004113581a",
+      "name": "结合舌象和自述信息的健康管理装置",
+      "type": "patent",
+      "patent_family_id": "32276885",
+      "application_number": "JP2002282838A",
+      "date": "2004.04.15",
+      "year": 2004,
+      "venue": "JP2004113581A",
+      "summary_zh": "将舌色、舌形和舌苔特征与参考表比对，同时纳入使用者自述和环境信息。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/JP2004113581A/ja",
+        "JP4195269B2": "https://patents.google.com/patent/JP4195269B2/ja"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "Asahi Kogaku Kogyo Co Ltd"
+      ]
+    },
+    {
+      "id": "pat-us20080139966a1",
+      "name": "香港理工大学的舌色与纹理贝叶斯分类方法",
+      "type": "patent",
+      "patent_family_id": "39499078",
+      "application_number": "US11/608,243",
+      "date": "2008.06.12",
+      "year": 2008,
+      "venue": "US20080139966A1",
+      "summary_zh": "从同一张舌照分别提取色彩和纹理特征，用贝叶斯网络综合两类信息。",
+      "tags": [
+        "patent",
+        "tongue",
+        "classification"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20080139966A1/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "香港理工大学"
+      ]
+    },
+    {
+      "id": "pat-kr102022163b1",
+      "name": "用深度图判断舌照是否需要重拍",
+      "type": "patent",
+      "patent_family_id": "66282456",
+      "application_number": "KR1020170135744A",
+      "date": "2019.09.17",
+      "year": 2019,
+      "venue": "KR102022163B1",
+      "summary_zh": "根据相机测到的深度检查伸舌形态。超出预设范围时，设备会提示重新采集。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR102022163B1/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-kr101341065b1",
+      "name": "可见光、紫外和红外舌图处理",
+      "type": "patent",
+      "patent_family_id": "48994584",
+      "application_number": "KR1020120004316A",
+      "date": "2013.12.11",
+      "year": 2013,
+      "venue": "KR101341065B1",
+      "summary_zh": "比较三种光源下的图像，分别提取舌质色泽和舌苔信息。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR101341065B1/ko",
+        "KR20130083613A": "https://patents.google.com/patent/KR20130083613A/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "尚志大学产学合作团"
+      ]
+    },
+    {
+      "id": "pat-kr101726505b1",
+      "name": "结合深度和彩色图像界定舌面范围",
+      "type": "patent",
+      "patent_family_id": "58313839",
+      "application_number": "KR1020150113302A",
+      "date": "2017.04.12",
+      "year": 2017,
+      "venue": "KR101726505B1",
+      "summary_zh": "将彩色图像与深度信息配合使用，排除舌根暗区，减少阴影对分析范围的影响。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR101726505B1/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-kr100874186b1",
+      "name": "面向自主拍摄的舌象采集装置",
+      "type": "patent",
+      "patent_family_id": "40150328",
+      "application_number": "KR1020070030197A",
+      "date": "2008.12.15",
+      "year": 2008,
+      "venue": "KR100874186B1",
+      "summary_zh": "关注无人协助时如何完成舌照采集，适合与需要操作员引导的设备比较。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR100874186B1/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-kr101559253b1",
+      "name": "按舌根亮度调节舌象采集",
+      "type": "patent",
+      "patent_family_id": "54357784",
+      "application_number": "KR1020140101475A",
+      "date": "2015.10.14",
+      "year": 2015,
+      "venue": "KR101559253B1",
+      "summary_zh": "测量首次拍摄时舌根位置的亮度，结合腔内照明检查舌面成像条件。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR101559253B1/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-kr100971541b1",
+      "name": "使用反射镜和扩散板的舌象成像装置",
+      "type": "patent",
+      "patent_family_id": "42178290",
+      "application_number": "KR1020080086151A",
+      "date": "2010.07.21",
+      "year": 2010,
+      "venue": "KR100971541B1",
+      "summary_zh": "用反射镜在小型机身内延长光路，扩散板减弱直射光，方便拍到舌面后部。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR100971541B1/ko",
+        "KR20100027296A": "https://patents.google.com/patent/KR20100027296A/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-kr102788264b1",
+      "name": "根据不同压力下的图像判断舌苔状态",
+      "type": "patent",
+      "patent_family_id": "91480424",
+      "application_number": "KR1020220164732A",
+      "date": "2025.03.31",
+      "year": 2025,
+      "venue": "KR102788264B1",
+      "summary_zh": "对比细网接触舌面时多帧图像的颜色分布，分析舌苔随压力发生的可见变化。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR102788264B1/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-kr20090055172a",
+      "name": "通过亮度和饱和度校正区分厚苔与薄苔",
+      "type": "patent",
+      "patent_family_id": "40986881",
+      "application_number": "KR1020070121952A",
+      "date": "2009.06.02",
+      "year": 2009,
+      "venue": "KR20090055172A",
+      "summary_zh": "在原图和两类校正图上计算颜色阈值，区分舌质与舌苔区域后再分类。",
+      "tags": [
+        "patent",
+        "tongue",
+        "classification"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR20090055172A/ko",
+        "KR100926769B1": "https://patents.google.com/patent/KR100926769B1/ko"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "韩国韩医学研究院"
+      ]
+    },
+    {
+      "id": "pat-us20240374154a1",
+      "name": "加压过程中的桡动脉脉波测量",
+      "type": "patent",
+      "patent_family_id": "89888145",
+      "application_number": "US18/453,278",
+      "date": "2024.11.14",
+      "year": 2024,
+      "venue": "US20240374154A1",
+      "summary_zh": "记录压力变化时的脉波幅值，方便比较传统脉诊中不同按压力度下的采集结果。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20240374154A1/en",
+        "CN117562513A": "https://patents.google.com/patent/CN117562513A/zh",
+        "TWI833648B": "https://patents.google.com/patent/TWI833648B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "友达光电"
+      ]
+    },
+    {
+      "id": "pat-us20040230125a1",
+      "name": "用波形失真程度描述动脉脉波",
+      "type": "patent",
+      "patent_family_id": "27547609",
+      "application_number": "US10/869,613",
+      "date": "2004.11.18",
+      "year": 2004,
+      "venue": "US20040230125A1",
+      "summary_zh": "计算波形失真指标来区分脉形。这一族有多个美国公开号，可用关联编号追溯不同文本。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20040230125A1/en",
+        "CN1273077C": "https://patents.google.com/patent/CN1273077C/zh",
+        "DE69431575T2": "https://patents.google.com/patent/DE69431575T2/en",
+        "EP0630608B1": "https://patents.google.com/patent/EP0630608B1/en",
+        "KR100358508B1": "https://patents.google.com/patent/KR100358508B1/ko",
+        "US20020065471A1": "https://patents.google.com/patent/US20020065471A1/en",
+        "US20040267141A1": "https://patents.google.com/patent/US20040267141A1/en",
+        "US6261235B1": "https://patents.google.com/patent/US6261235B1/en",
+        "WO1994015526A1": "https://patents.google.com/patent/WO1994015526A1/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance."
+    },
+    {
+      "id": "pat-us20170071481a1",
+      "name": "面向远程脉诊的可穿戴读脉设备",
+      "type": "patent",
+      "patent_family_id": "58167619",
+      "application_number": "US14/852,538",
+      "date": "2017.03.16",
+      "year": 2017,
+      "venue": "US20170071481A1",
+      "summary_zh": "将佩戴在手部或腕部的采集装置与信号处理结合，用于传递远程问诊所需的脉搏信息。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20170071481A1/en",
+        "CN106419859A": "https://patents.google.com/patent/CN106419859A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance."
+    },
+    {
+      "id": "pat-us20260290618a1",
+      "name": "远程中医问诊中的脉搏采集与重现",
+      "type": "patent",
+      "patent_family_id": "101375730",
+      "application_number": "US19/086,284",
+      "date": "2026.09.24",
+      "year": 2026,
+      "venue": "US20260290618A1",
+      "summary_zh": "一端记录脉搏，通过网络传给另一端的模拟装置，供远端人员感知脉搏变化。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20260290618A1/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "Logistics and Supply Chain MultiTech R&D Centre"
+      ]
+    },
+    {
+      "id": "pat-us20240138771a1",
+      "name": "从反向脉波识别可用信号区间",
+      "type": "patent",
+      "patent_family_id": "86887761",
+      "application_number": "US18/361,938",
+      "date": "2024.05.02",
+      "year": 2024,
+      "venue": "US20240138771A1",
+      "summary_zh": "先识别反向脉波，再限定用于判断脉象的信号范围，重点是信号筛选。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20240138771A1/en",
+        "CN116327156B": "https://patents.google.com/patent/CN116327156B/zh",
+        "TWI838937B": "https://patents.google.com/patent/TWI838937B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "友达光电"
+      ]
+    },
+    {
+      "id": "pat-us20100168592a1",
+      "name": "用可移动压力传感器阵列分析脉搏",
+      "type": "patent",
+      "patent_family_id": "38833567",
+      "application_number": "US12/305,859",
+      "date": "2010.07.01",
+      "year": 2010,
+      "venue": "US20100168592A1",
+      "summary_zh": "移动多点压阻传感器以定位测量位置，再把各点采集的脉搏信号合并显示。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20100168592A1/en",
+        "CN101193587B": "https://patents.google.com/patent/CN101193587B/zh",
+        "EP2034884A4": "https://patents.google.com/patent/EP2034884A4/en",
+        "JP2009540915A": "https://patents.google.com/patent/JP2009540915A/ja",
+        "US8257269B2": "https://patents.google.com/patent/US8257269B2/en",
+        "WO2007148841A1": "https://patents.google.com/patent/WO2007148841A1/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "Daeyomedi Co Ltd"
+      ]
+    },
+    {
+      "id": "pat-tw201806551a",
+      "name": "脉搏信号分解和频谱量化",
+      "type": "patent",
+      "patent_family_id": "58766134",
+      "application_number": "TW105127805A",
+      "date": "2018.03.01",
+      "year": 2018,
+      "venue": "TW201806551A",
+      "summary_zh": "把一段脉搏信号拆成多组特征，分别投影到频谱并量化。可据此追踪早期脉象特征工程。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/TW201806551A/zh",
+        "TWI573562B": "https://patents.google.com/patent/TWI573562B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "華邦電子股份有限公司"
+      ]
+    },
+    {
+      "id": "pat-tw202329877a",
+      "name": "用三色光在桡动脉处采集脉象",
+      "type": "patent",
+      "patent_family_id": "86670246",
+      "application_number": "TW111103763A",
+      "date": "2023.08.01",
+      "year": 2023,
+      "venue": "TW202329877A",
+      "summary_zh": "依次采集红光、红外光和绿光的光电容积脉搏波，便于与压力传感器路线对照。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/TW202329877A/zh",
+        "CN116548915B": "https://patents.google.com/patent/CN116548915B/zh",
+        "JP7542047B2": "https://patents.google.com/patent/JP7542047B2/ja",
+        "TWI790907B": "https://patents.google.com/patent/TWI790907B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "宏正自動科技股份有限公司"
+      ]
+    },
+    {
+      "id": "pat-us20090124914a1",
+      "name": "从脉位、脉率、脉形和脉力描述脉象",
+      "type": "patent",
+      "patent_family_id": "40624421",
+      "application_number": "US11/937,376",
+      "date": "2009.05.14",
+      "year": 2009,
+      "venue": "US20090124914A1",
+      "summary_zh": "结合血压和心电等信号，把传统脉象描述拆为四个可分别分析的维度。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US20090124914A1/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance."
+    },
+    {
+      "id": "pat-tw202242903a",
+      "name": "可伸缩气囊上的脉诊传感器定位",
+      "type": "patent",
+      "patent_family_id": "80137443",
+      "application_number": "TW110114789A",
+      "date": "2022.11.01",
+      "year": 2022,
+      "venue": "TW202242903A",
+      "summary_zh": "讨论传感器感应区、气囊边缘和定位件之间的位置关系，关注腕部测量时的对齐问题。",
+      "tags": [
+        "patent",
+        "pulse"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/TW202242903A/zh",
+        "CN114027796B": "https://patents.google.com/patent/CN114027796B/zh",
+        "TWI759186B": "https://patents.google.com/patent/TWI759186B/zh",
+        "US12551123B2": "https://patents.google.com/patent/US12551123B2/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance.",
+      "orgs": [
+        "友達光電股份有限公司"
+      ]
     }
   ]
 }

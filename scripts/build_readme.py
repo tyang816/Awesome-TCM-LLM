@@ -426,6 +426,8 @@ def format_resource_line(entry: dict, lang: str) -> str:
     if orgs:
         sep = ", " if lang == "en" else "，"
         bits.append(f"[{sep.join(orgs)}]")
+    if family := entry.get("patent_family_id"):
+        bits.append(f"同族 {family}" if lang == "zh" else f"Family {family}")
     return " ".join(bits) + format_links(entry.get("links"), lang)
 
 
@@ -1617,9 +1619,9 @@ def build_survey_section(surveys: list[dict], lang: str) -> list[str]:
 def build_patent_section(patents: list[dict], lang: str) -> list[str]:
     title = "## 专利" if lang == "zh" else "## Patents"
     intro = (
-        f"收中医大模型、知识图谱、RAG、智能问诊与处方推荐等系统专利，不限中国；完整列表共 {len(patents)} 件，写在 [Wiki · 专利]({WIKI_PATENTS})；这里列最近 5 件。"
+        f"[查看 {len(patents)} 条专利题录和同族链接]({WIKI_PATENTS})，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。"
         if lang == "zh"
-        else f"TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide. Full list of {len(patents)} patents is on [Wiki · Patents]({WIKI_PATENTS}); latest 5 below."
+        else f"[Browse {len(patents)} patent records and family links]({WIKI_PATENTS}) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below."
     )
     lines = [title, "", intro, ""]
     lines += [format_resource_line(e, lang) for e in patents[:5]]
@@ -1920,10 +1922,19 @@ def build_wiki_surveys(buckets: dict[str, list[dict]]) -> str:
 
 def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
     patents = buckets.get("patent") or []
+    by_office = defaultdict(int)
+    for item in patents:
+        by_office[item['venue'][:2]] += 1
+    counts = " · ".join(f"{k} {v}" for k, v in sorted(by_office.items(), key=lambda pair: (-pair[1], pair[0])))
+    checked = sum(bool(x.get("patent_family_id")) for x in patents)
     lines = [
         "# 专利",
         "",
-        f"共 {len(patents)} 件，按公开年份排列。",
+        f"共 {len(patents)} 条题录，按主文献的公开或公告年份排列。已核对 {checked} 条的同族编号，另有 {len(patents) - checked} 条待核对。",
+        "",
+        f"按主文献编号统计　{counts}",
+        "",
+        "在本页查找公开号或族号即可定位。同族链接不另计条数。WO 为国际公布。题录不代表专利有效或技术已经过临床验证。",
         "",
     ]
     lines += emit_list(patents, "zh", format_resource_line)

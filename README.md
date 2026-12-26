@@ -2,7 +2,7 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,380 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
+**2,401 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 519](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 109](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 6](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **追踪进展** | [专利 130](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 6](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
 **按研究方向** · [智能体 46](wiki/Topics.md#catalog-topic-1) · [舌像 37](wiki/Topics.md#catalog-topic-2) · [脉象 11](wiki/Topics.md#catalog-topic-3) · [针灸 48](wiki/Topics.md#catalog-topic-4) · [安全评价 49](wiki/Topics.md#catalog-topic-5)
 
@@ -402,7 +402,7 @@
 <summary>专利</summary>
 
 
-收中医大模型、知识图谱、RAG、智能问诊与处方推荐等系统专利，不限中国；完整列表共 109 件，写在 [Wiki · 专利](wiki/Patents.md)；这里列最近 5 件。
+[查看 130 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 申请人为北京大学、北京博雅全健智算科技有限公司，发明人刘宏志、郭晓爽、栗琳、丁亮、吴中海（2026年10月10日申请，2026年12月15日公开）。基于症状共现超图、中药共现超图及症状-中药二部图结合中药属性嵌入进行多视图融合，生成潜在证候表征并输出中药推荐结果，缓解处方高阶信息丢失和低频中药表示稀疏问题。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123219506A*] **面向中医问答的分层知识检索与依据增强生成方法和系统** 申请人在 Google Patents 上显示为 Lanzhou University，发明人胡淑娟、黄建平、朱钰钊、丁玮琦、郝子涵、胡潇潇、牛军强。摘要：涉及中医信息处理技术领域。 [Lanzhou University] [[公开](https://patents.google.com/patent/CN123219506A/zh)]

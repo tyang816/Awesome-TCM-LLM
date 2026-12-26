@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,380 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
+**2,401 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 519](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 109](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 6](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 130](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 6](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 46](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 37](wiki/Topics.md#catalog-topic-2) · [Pulse signals 11](wiki/Topics.md#catalog-topic-3) · [Acupuncture 48](wiki/Topics.md#catalog-topic-4) · [Safety 49](wiki/Topics.md#catalog-topic-5)
 
@@ -402,7 +402,7 @@ The full list of 101 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide. Full list of 109 patents is on [Wiki · Patents](wiki/Patents.md); latest 5 below.
+[Browse 130 patent records and family links](wiki/Patents.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** Patent by Peking University and Beijing Boya Quanjian Intelligent Computing Technology Co., Ltd. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123219506A*] **面向中医问答的分层知识检索与依据增强生成方法和系统** Lanzhou University application (published 4 Dec 2026): hierarchical knowledge retrieval and evidence-enhanced generation for TCM question answering. [Lanzhou University] [[Publication](https://patents.google.com/patent/CN123219506A/zh)]

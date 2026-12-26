@@ -61,6 +61,15 @@
           "type": "string",
           "pattern": "^[a-z0-9][a-z0-9-]*$"
         },
+        "patent_family_id": {
+          "description": "Family ID as shown in the Google Patents family section",
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "application_number": {
+          "type": "string",
+          "minLength": 1
+        },
         "same_publication_as": {
           "description": "Published canonical paper ID for a retained historical record with the same DOI",
           "type": "string",

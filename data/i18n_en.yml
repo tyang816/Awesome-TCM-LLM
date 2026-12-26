@@ -1655,7 +1655,8 @@ pat-cn118280556:
 pat-cn118430833:
   summary_en: Retrieval augmentation and model fine-tuning are trained together so the system can explain TCM terms and syndromes and suggest treatment from a patient query (published, not granted).
 pat-cn117786590:
-  summary_en: An LLM rewrites patient diagnostic text, which is then semantically interpreted to predict TCM syndromes and causes and to suggest treatment. Published on 1 April 2024.
+  summary_en: A language model rewrites consultation text before semantic analysis of patterns and causes. Published on 29 March 2024.
+  name_en: An intelligent TCM system using an LLM as a prior
 pat-cn118899077:
   summary_en: TongueAI builds tongue- and face-image readings, multi-turn questions, and constitution-reasoning data, then instruction-tunes TongueLMM for those three tasks. Published on 8 November 2024.
 pat-cn119446558:
@@ -7042,3 +7043,66 @@ paper-pmid-34190449:
 paper-pmid-29651775:
   name_en: Characterization of hidden rules linking symptoms and selection of acupoint using an artificial neural network model
   summary_en: An artificial neural network learns associations between symptoms and recorded point selections. The study concerns patterns of prior decisions and does not establish treatment recommendations.
+pat-kr100889014b1:
+  name_en: Graph-based tongue segmentation
+  summary_en: The method locates the central candidate region in a face image and refines its boundary using local intensity minima.
+pat-jp2004113581a:
+  name_en: Combining tongue images and self-reported information
+  summary_en: The device compares tongue and coating features with a reference table and incorporates self-reports and environmental information.
+pat-us20080139966a1:
+  name_en: Bayesian classification of tongue colour and texture
+  summary_en: The system extracts colour and texture features separately from digital tongue images and combines them in a Bayesian network.
+pat-kr102022163b1:
+  name_en: Depth-based quality checks for tongue photographs
+  summary_en: A depth camera checks tongue positioning against preset limits and flags images for recapture.
+pat-kr101341065b1:
+  name_en: Three-band tongue imaging
+  summary_en: Visible, ultraviolet and infrared images provide complementary measurements of tongue colour and coating.
+pat-kr101726505b1:
+  name_en: Defining a tongue region from depth and colour
+  summary_en: Paired depth and colour images help exclude the shaded area at the tongue root from analysis.
+pat-kr100874186b1:
+  name_en: Self-service tongue photography
+  summary_en: The design focuses on acquiring tongue images without an examiner guiding the capture.
+pat-kr101559253b1:
+  name_en: Tongue imaging with illumination feedback
+  summary_en: The device measures intensity at the tongue root in an initial photograph to assess lighting inside the chamber.
+pat-kr100971541b1:
+  name_en: Folded optical path for tongue photography
+  summary_en: A mirror extends the optical path inside the housing and a diffuser softens direct illumination for posterior tongue imaging.
+pat-kr102788264b1:
+  name_en: Image comparison for tongue coating under varying pressure
+  summary_en: The device compares colour histograms across images taken at different contact pressures through a fine mesh.
+pat-kr20090055172a:
+  name_en: Image thresholds for thick and thin tongue coating
+  summary_en: The method derives colour thresholds from original and corrected images to separate tongue tissue and coating before classification.
+pat-us20240374154a1:
+  name_en: Radial pulse measurement during pressurisation
+  summary_en: The device tracks radial pulse amplitude as sensor pressure changes, addressing acquisition at different palpation depths.
+pat-us20040230125a1:
+  name_en: Arterial pulse shape and waveform distortion
+  summary_en: The analyser characterises pulse shape using a distortion measure. Multiple US publications belong to this family.
+pat-us20170071481a1:
+  name_en: Wearable pulse reader for remote consultations
+  summary_en: The proposed hand or wrist device digitises pulse information for use during a remote consultation.
+pat-us20260290618a1:
+  name_en: Remote pulse capture and reproduction in Chinese medicine
+  summary_en: The design links a pulse sensor and a remote simulator over a network to reproduce the measured pattern in real time.
+pat-us20240138771a1:
+  name_en: Selecting the usable signal interval for pulse classification
+  summary_en: A reverse pulse marks the range of signal samples used for the subsequent pulse assessment.
+pat-us20100168592a1:
+  name_en: Positionable pressure sensor array for pulse analysis
+  summary_en: A movable piezoresistive sensor array records pulse data at multiple positions and displays the resulting profile.
+pat-tw201806551a:
+  name_en: Spectral quantisation of decomposed pulse signals
+  summary_en: Each component of a pulse signal is projected onto a spectrum and quantised for feature analysis.
+pat-tw202329877a:
+  name_en: Three-wavelength optical pulse acquisition
+  summary_en: The device records photoplethysmograms at the radial artery with red, infrared and green light in sequence.
+pat-us20090124914a1:
+  name_en: Quantitative description of four Chinese pulse characteristics
+  summary_en: The system uses blood pressure and ECG signals to analyse pulse position, pace, form and dynamics.
+pat-tw202242903a:
+  name_en: Sensor placement on an expandable pulse measurement bag
+  summary_en: The design specifies how a sensing area sits relative to the edge of an expandable bag and its positioning element.

@@ -233,6 +233,19 @@ def main() -> int:
     if orphan_i18n:
         errors.append("orphan English localization: " + ", ".join(orphan_i18n))
 
+    patents = [x for x in items if x.get("type") == "patent" and x.get("status") == "published"]
+    for field in ("venue", "patent_family_id"):
+        numbers = Counter(x.get(field) for x in patents if x.get(field))
+        for value, count in numbers.items():
+            if count > 1:
+                errors.append(f"duplicate patent {field} {value}, link related publications in one record")
+    for patent in patents:
+        if not re.fullmatch(r"[A-Z]{2}[A-Z]?\d+[A-Z]\d?", patent.get("venue", "")):
+            errors.append(f"{patent['id']}: missing or invalid patent publication number")
+        if patent.get("patent_family_id"):
+            if not patent.get("application_number") or not str(patent.get("date", "")).startswith(str(patent.get("year")) + "."):
+                errors.append(f"{patent['id']}: check patent application number and publication date")
+
     for item in items:
         section = item.get("section")
         if section and section not in ALLOWED_SECTIONS:
