@@ -40,6 +40,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Study images and signals | [ShizhenGPT](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni) | [Paper](https://aclanthology.org/2026.findings-emnlp.2037/) · [Code](https://github.com/FreedomIntelligence/ShizhenGPT) · [Data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT) |
 | Compare training stages | [Lingdan-V2](https://huggingface.co/TCMLLM/Lingdan-8B-R1) | [Paper](https://arxiv.org/abs/2610.14705) · [Code](https://github.com/TCMAI-BJTU/Lingdan-V2) |
 | Evaluate multimodal QA | TCM-Ladder | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [Code](https://github.com/orangeshushu/TCM-Ladder) · [Data](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [Scores](https://tcmladder.com) |
+| Compare pattern and herb prediction | [TCM-TBOSD](https://aclanthology.org/2025.ccl-2.45/) · CCL 2025 | [Compare four reports](data/research/2026-12-27-ccl-and-patents.md) · [Data access](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md) · [Research notes (sign-in)](https://tcmlm.cn/items/tcm-tbosd/) |
 
 ## Browse collections and earlier releases
 

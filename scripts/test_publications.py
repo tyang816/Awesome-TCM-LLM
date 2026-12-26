@@ -196,6 +196,38 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("4B-SFT", build_readme.quick_table(groups[0], 0)[2])
         self.assertIn("4B-SFT", build_readme.compact_model_links(model, "en"))
 
+    def test_ccl_reports_match_the_published_b_scores_and_access_link(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        rows = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))["items"]
+        records = {x["id"]: x for x in rows}
+        task = records["tcm-tbosd"]
+        data = records["ds-tcm-tbosd"]
+        self.assertEqual(data["access"], "restricted")
+        self.assertEqual(sum(data["splits"].values()), data["record_count"])
+        path = "data/research/2026-12-27-ccl-and-patents.md"
+        table = (root / path).read_text(encoding="utf-8").split("## 2.", 1)[0]
+        reports = [x for x in rows if x.get("evaluation", {}).get("benchmark") == task["id"]]
+        self.assertEqual(len(reports), 4)
+        for report in reports:
+            result = report["evaluation"]
+            self.assertEqual(result["split"], "B")
+            self.assertEqual(result["source"], task["links"]["PDF"])
+            self.assertIn(report["id"], task["related_ids"])
+            entries = [s for s in table.splitlines() if report["links"]["论文"] in s and s.startswith("|")]
+            self.assertEqual(len(entries), 1)
+            self.assertIn(result["team_label"], entries[0])
+            cells = [s.strip() for s in entries[0].strip("|").split("|")]
+            self.assertEqual(cells[-3:], [result[k] for k in ("task1", "task2", "overall")])
+        for filename in ("README.md", "README_EN.md"):
+            page = (root / filename).read_text(encoding="utf-8")
+            row, = [s for s in page.splitlines() if path in s]
+            self.assertIn(data["links"]["申请说明"], row)
+            self.assertIn(task["links"]["论文"], row)
+            self.assertIn("/items/tcm-tbosd/", row)
+            self.assertLess(page.index("MedChatZH"), page.index(row))
+
     def test_medchatzh_opens_both_research_task_guides(self):
         import json
         from pathlib import Path

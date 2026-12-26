@@ -1329,6 +1329,18 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         if weight:
             name = f"[{name}]({weight})"
         lines.append(f"| {t(cn, en)} | {name} | {' · '.join(refs)} |")
+    task = index.get("tcm-tbosd", {})
+    access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
+    overview = task.get("links", {}).get("论文")
+    if access and overview:
+        comparison = "data/research/2026-12-27-ccl-and-patents.md"
+        lines.append(
+            f"| {t('比较辨证与药名预测', 'Compare pattern and herb prediction')} "
+            f"| [TCM-TBOSD]({overview}) · CCL 2025 "
+            f"| [{t('四篇报告对照', 'Compare four reports')}]({comparison}) · "
+            f"[{t('数据申请', 'Data access')}]({access}) · "
+            f"[{t('主站解读（需登录）', 'Research notes (sign-in)')}]({portal.rstrip('/')}/items/tcm-tbosd/) |"
+        )
     return lines + [""]
 
 
