@@ -2004,21 +2004,35 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
     for entry in people:
         region, unit = _person_group(entry)
         grouped[region][unit].append(entry)
+    regions = [name for name in REGION_ORDER if grouped.get(name)]
+    regions += [name for name in grouped if name not in regions]
+    doctorate = sum(x.get("supervision_level") == "doctoral" for x in people)
+    masters = sum(x.get("supervision_level") == "masters" for x in people)
     lines = [
         "# 导师与研究人员",
         "",
-        f"共 {len(people)} 份高校、医院和企业人物档案。下面仅列已逐条核对校方导师身份的人员，点击姓名可查看依据。"
-        "其他档案仍在核对。导师身份与当年招生名额请分开确认。",
+        f"共 {len(people)} 份人物档案。已单列 {doctorate + masters} 份校方导师依据，"
+        f"其中博士生导师 {doctorate} 份、硕士生导师 {masters} 份。每人只列一个核到的层次，可能还具备其他资格。",
         "",
+        "点击下表姓名查看导师依据。机构按人物档案归类，实际招生单位可能不同。历史资料不代表当前在岗或当年有招生名额。",
+        "",
+        "<details>",
+        f"<summary>按地区和机构查看 {doctorate + masters} 份导师依据 · Doctoral and master’s supervision</summary>",
+        "",
+        "| 地区 | 档案所列机构 | 博导依据 | 硕导依据 |",
+        "| --- | --- | --- | --- |",
     ]
-    for level, label in (("doctoral", "博士生导师"), ("masters", "硕士生导师")):
-        confirmed = [x for x in people if x.get("supervision_level") == level]
-        confirmed.sort(key=_person_group)
-        links = " · ".join(f"[{x['name']}]({x['supervision_source']})" for x in confirmed)
-        if links:
-            lines.extend([f"**{label}（{len(confirmed)}）**　{links}", ""])
-    regions = [name for name in REGION_ORDER if grouped.get(name)]
-    regions += [name for name in grouped if name not in regions]
+    for region in regions:
+        for unit, members in sorted(grouped[region].items()):
+            cells = []
+            for level in ("doctoral", "masters"):
+                names = [f"[{x['name']}]({x['supervision_source']})"
+                         for x in sorted(members, key=lambda row: row["name"])
+                         if x.get("supervision_level") == level]
+                cells.append(" · ".join(names))
+            if any(cells):
+                lines.append(f"| {region} | {unit.replace('|', '／')} | {cells[0] or '—'} | {cells[1] or '—'} |")
+    lines += ["", "</details>", ""]
     for region in regions:
         units = grouped[region]
         n = sum(len(members) for members in units.values())

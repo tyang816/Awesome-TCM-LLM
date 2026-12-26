@@ -14519,7 +14519,10 @@ items:
     论文: https://doi.org/10.1016/j.phrs.2024.107530
     代码: https://github.com/ZJUFanLab/TCMChat
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://person.zju.edu.cn/fanxh
+  supervision_checked_at: '2026-12-26'
 - id: person-zhou-xuezhong
   name: 周雪忠
   type: person
@@ -14571,7 +14574,10 @@ items:
     主页: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/584c26a2af124c56841daf796c2d24c4.htm
     招生: https://shengming.bucm.edu.cn/docs/2026-03/094923d029c745a7aa5b3f7493ee8d2c.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/584c26a2af124c56841daf796c2d24c4.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-guo-jincheng
   name: 郭津丞
   type: person
@@ -14587,7 +14593,10 @@ items:
     主页: https://jichu.bucm.edu.cn/xygk/jxkyjg/yjstpt/zyxxxyjzx/szdw22/b1fbbc5c520c4cd88e780576f381dc05.htm
     招生: https://shengming.bucm.edu.cn/docs/2026-03/445adae3d9514d6580b200fb317f602c.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://jichu.bucm.edu.cn/xygk/jxkyjg/yjstpt/zyxxxyjzx/szdw22/b1fbbc5c520c4cd88e780576f381dc05.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-benyou
   name: 王本友
   type: person
@@ -14604,8 +14613,12 @@ items:
     论文: https://arxiv.org/abs/2508.14706
     团队: https://freedomintelligence.github.io/people/
     代码: https://github.com/FreedomIntelligence/ShizhenGPT
+    校方依据: https://www.slai.edu.cn/zh-hans/teacher/208
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.slai.edu.cn/zh-hans/teacher/208
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-xin
   name: 王鑫
   type: person
@@ -14622,7 +14635,10 @@ items:
     团队: http://www.tjudb.cn/dbgroup/Xin_Wang_zh
     论文: https://doi.org/10.1016/j.eswa.2025.127672
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://cic.tju.edu.cn/info/1114/2744.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-lu-wenpeng
   name: 鹿文鹏
   type: person
@@ -14639,7 +14655,10 @@ items:
     论文: https://arxiv.org/abs/2411.11027
     代码: https://github.com/QLU-NLP/BianCang
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://nlp.qlu.edu.cn/wenpeng_lu/
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-junhua
   name: 张俊华
   type: person
@@ -14656,7 +14675,10 @@ items:
     主页: https://institute.tjutcm.edu.cn/info/1049/2127.htm
     新闻: https://www.tjutcm.edu.cn/info/1047/1971.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://institute.tjutcm.edu.cn/info/1049/2127.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xu-haiyu
   name: 许海玉
   type: person
@@ -14737,7 +14759,10 @@ items:
   links:
     主页: https://scrcam.gzucm.edu.cn/info/1101/1488.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://scrcam.gzucm.edu.cn/info/1101/1488.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-wenjia
   name: 王文佳
   type: person
@@ -14848,7 +14873,10 @@ items:
     主页: https://nlp.csai.tsinghua.edu.cn/staff/sms/
     新闻: https://www.gstzy.cn/news/detail/10/14076.html
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://nlp.csai.tsinghua.edu.cn/staff/sms/
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-dezheng
   name: 张德政
   type: person
@@ -14864,7 +14892,10 @@ items:
     主页: https://faculty.ustb.edu.cn/DezhengZhang/zh_CN/index.htm
     新闻: https://news.ustb.edu.cn/info/1087/67760.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://faculty.ustb.edu.cn/DezhengZhang/zh_CN/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-hao-bowen
   name: 郝博文
   type: person
@@ -14895,7 +14926,10 @@ items:
   links:
     主页: https://xxjs.njucm.edu.cn/2018/0928/c465a43551/pagem.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://xxjs.njucm.edu.cn/2018/0928/c465a43551/pagem.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-meng-zhaopeng
   name: 孟昭鹏
   type: person
@@ -14928,7 +14962,10 @@ items:
     主页: https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm
     代码: https://github.com/QLU-NLP/BianCang
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chen-wei
   name: 陈伟
   type: person
@@ -14959,7 +14996,10 @@ items:
     主页: https://jichu.bucm.edu.cn/xygk/jxkyjg/jys/wbjys/szdw6/220d8b80aef84862a6355b25dfef5f29.htm
     新闻: https://www.njucm.edu.cn/2025/0910/c6754a160459/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://jichu.bucm.edu.cn/xygk/jxkyjg/jys/wbjys/szdw6/220d8b80aef84862a6355b25dfef5f29.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xu-bing
   name: 徐冰
   type: person
@@ -14975,7 +15015,10 @@ items:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm
     新闻: https://zhongyao.bucm.edu.cn/yyxw/57d9fb0a8af1496b88ca404e51e4e7d1.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zeng-fang
   name: 曾芳
   type: person
@@ -15646,7 +15689,10 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yang-hongjun
   name: 杨洪军
   type: person
@@ -15661,7 +15707,10 @@ items:
   links:
     主页: https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13
+  supervision_checked_at: '2026-12-26'
 - id: person-wu-zhisheng
   name: 吴志生
   type: person
@@ -15676,7 +15725,10 @@ items:
   links:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/44025.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/44025.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-yun
   name: 王耘
   type: person
@@ -15691,7 +15743,10 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/sssds/szzyxssds/f55f7fd12b174137b01a59dd3d256dd1.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyao.bucm.edu.cn/szdw/sssds/szzyxssds/f55f7fd12b174137b01a59dd3d256dd1.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-yanling
   name: 张燕玲
   type: person
@@ -15706,7 +15761,10 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/bssds/szzyx_20220622170829152708/a2c5cdca5e504f91b7f702a883bdd762.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyao.bucm.edu.cn/szdw/bssds/szzyx_20220622170829152708/a2c5cdca5e504f91b7f702a883bdd762.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-mei
   name: 张玫
   type: person
@@ -15721,7 +15779,10 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/bssds/zyfxxbsds_20220622170729411401/d86a8ba8fa764445b796a6f218c2a79d.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyao.bucm.edu.cn/szdw/bssds/zyfxxbsds_20220622170729411401/d86a8ba8fa764445b796a6f218c2a79d.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-ji
   name: 王济
   type: person
@@ -15857,7 +15918,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-xiaoling
   name: 王晓玲
   type: person
@@ -15904,7 +15968,10 @@ items:
     主页: https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm
     论文: https://pubmed.ncbi.nlm.nih.gov/38503097/
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-ma-lizhuang
   name: 马利庄
   type: person
@@ -15934,7 +16001,10 @@ items:
   links:
     主页: https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-haofen
   name: 王昊奋
   type: person
@@ -15950,7 +16020,10 @@ items:
     主页: https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm
     代码: https://github.com/pariskang/CMLM-ZhongJing
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-lai-xiaobo
   name: 赖小波
   type: person
@@ -15995,7 +16068,10 @@ items:
   links:
     主页: https://person.zju.edu.cn/chengyy
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://person.zju.edu.cn/chengyy
+  supervision_checked_at: '2026-12-26'
 - id: person-qu-haibin
   name: 瞿海斌
   type: person
@@ -16025,7 +16101,10 @@ items:
   links:
     主页: https://yrd.zju.edu.cn/2026/0326/c90460a3144544/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yrd.zju.edu.cn/2026/0326/c90460a3144544/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yang-tao
   name: 杨涛
   type: person
@@ -16096,8 +16175,12 @@ items:
   - university
   links:
     主页: http://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm
+    校方依据: https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-jia-xiaobin
   name: 贾晓斌
   type: person
@@ -16112,7 +16195,10 @@ items:
   links:
     主页: https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-bai-weimin
   name: 白伟民
   type: person
@@ -16654,7 +16740,10 @@ items:
   links:
     主页: https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-li-li-swu
   name: 李莉
   type: person
@@ -16669,7 +16758,10 @@ items:
   links:
     主页: https://cis.swu.edu.cn/info/1184/4082.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://cis.swu.edu.cn/info/1184/4082.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xie-quan
   name: 谢泉
   type: person
@@ -16744,7 +16836,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/2517.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://xxgc.hnucm.edu.cn/info/1036/2517.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wei-changfa
   name: 韦昌法
   type: person
@@ -16759,7 +16854,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/3990.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3990.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-dong-changwu
   name: 董昌武
   type: person
@@ -16834,7 +16932,10 @@ items:
   links:
     主页: https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-yiqin
   name: 王忆勤
   type: person
@@ -16849,7 +16950,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157327/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157327/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-li-fufeng
   name: 李福凤
   type: person
@@ -16864,7 +16968,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yan-haixia
   name: 燕海霞
   type: person
@@ -16879,7 +16986,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-xu
   name: 王旭
   type: person
@@ -16912,7 +17022,10 @@ items:
   links:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/31864.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/31864.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhou-peng
   name: 周鹏
   type: person
@@ -16928,7 +17041,10 @@ items:
   links:
     主页: https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-nanyue
   name: 汪南玥
   type: person
@@ -16943,7 +17059,10 @@ items:
   links:
     主页: https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13
+  supervision_checked_at: '2026-12-26'
 - id: person-zhu-yan
   name: 朱彦
   type: person
@@ -16988,7 +17107,10 @@ items:
   links:
     主页: https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-luo-zhiming
   name: 罗志明
   type: person
@@ -17003,7 +17125,10 @@ items:
   links:
     主页: https://faculty.xmu.edu.cn/luozhiming/zh_CN/index.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://faculty.xmu.edu.cn/luozhiming/zh_CN/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zan-hongying
   name: 昝红英
   type: person
@@ -17048,7 +17173,10 @@ items:
   links:
     主页: https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-peng-thu
   name: 张鹏
   type: person
@@ -17124,7 +17252,10 @@ items:
   links:
     主页: https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-fan-guisheng
   name: 范贵生
   type: person
@@ -17139,7 +17270,10 @@ items:
   links:
     主页: https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xie-yonghong
   name: 谢永红
   type: person
@@ -17154,7 +17288,10 @@ items:
   links:
     主页: https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-pang-bo
   name: 庞博
   type: person
@@ -17334,7 +17471,10 @@ items:
   links:
     主页: https://person.zju.edu.cn/yiwang
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://person.zju.edu.cn/yiwang
+  supervision_checked_at: '2026-12-26'
 - id: person-chen-xinlin-longhua
   name: 陈昕琳
   type: person
@@ -17439,7 +17579,10 @@ items:
   links:
     主页: https://glxy.hactcm.edu.cn/info/1062/10540.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://glxy.hactcm.edu.cn/info/1062/10540.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-tong-xuming
   name: 通旭明
   type: person
@@ -17589,7 +17732,10 @@ items:
   links:
     主页: https://software.hit.edu.cn/12762/list.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://software.hit.edu.cn/12762/list.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-fei-long
   name: 飞龙
   type: person
@@ -17939,7 +18085,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157321/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157321/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xu-zhaoxia
   name: 许朝霞
   type: person
@@ -17954,7 +18103,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-guo-rui
   name: 郭睿
   type: person
@@ -17969,7 +18121,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-cui-ji
   name: 崔骥
   type: person
@@ -18002,7 +18157,10 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-xinfeng
   name: 张新峰
   type: person
@@ -18107,7 +18265,10 @@ items:
   links:
     主页: https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-yimin
   name: 王益民
   type: person
@@ -18122,7 +18283,10 @@ items:
   links:
     主页: https://institute.tjutcm.edu.cn/info/1049/2124.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://institute.tjutcm.edu.cn/info/1049/2124.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-liang-hao
   name: 梁昊
   type: person
@@ -18287,7 +18451,10 @@ items:
   links:
     主页: https://www.ibtcm.ac.cn/zjds-detail.thtml?contentId=8342
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.ibtcm.ac.cn/zjds-detail.thtml?contentId=8342
+  supervision_checked_at: '2026-12-26'
 - id: person-xia-chunming
   name: 夏春明
   type: person
@@ -18482,7 +18649,10 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/sssds/zyylx_20220622164850036668/75851.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zhongyao.bucm.edu.cn/szdw/sssds/zyylx_20220622164850036668/75851.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chen-shilin
   name: 陈士林
   type: person
@@ -18515,7 +18685,10 @@ items:
     主页: https://iai.xmu.edu.cn/team/PI/PI2024/jcll/zndmtjs.htm
     新闻: https://news.qq.com/rain/a/20240914A05NEU00
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://iai.xmu.edu.cn/team/PI/PI2024/jcll/zndmtjs.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-guan-jing
   name: 关静
   type: person
@@ -18530,7 +18703,10 @@ items:
   links:
     主页: https://jichu.bucm.edu.cn/yjsjy/dsjs/zyzdx/78a37699a21e462bad60e04054b85890.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://jichu.bucm.edu.cn/yjsjy/dsjs/zyzdx/78a37699a21e462bad60e04054b85890.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-ma-xingguang
   name: 马星光
   type: person
@@ -18560,7 +18736,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/2522.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://xxgc.hnucm.edu.cn/info/1036/2522.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xiao-xiaoxia
   name: 肖晓霞
   type: person
@@ -18575,7 +18754,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/3987.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3987.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-liu-qingping
   name: 刘青萍
   type: person
@@ -18590,7 +18772,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/3985.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3985.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yan-cheng
   name: 严承
   type: person
@@ -18605,7 +18790,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/3989.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3989.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xie-dan
   name: 解丹
   type: person
@@ -18620,7 +18808,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11262.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11262.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-xinyou
   name: 章新友
   type: person
@@ -18635,7 +18826,10 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1071/1913.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://jsj.jxutcm.edu.cn/info/1071/1913.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-cao-hui
   name: 曹慧
   type: person
@@ -18710,7 +18904,10 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1036/1277.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://jsj.jxutcm.edu.cn/info/1036/1277.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhu-yanchen
   name: 朱彦陈
   type: person
@@ -18725,7 +18922,10 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1071/1917.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://jsj.jxutcm.edu.cn/info/1071/1917.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-li-yang-hnucm
   name: 李阳
   type: person
@@ -18740,7 +18940,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/6061.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxgc.hnucm.edu.cn/info/1036/6061.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-deng-wenping
   name: 邓文萍
   type: person
@@ -18800,7 +19003,10 @@ items:
   links:
     主页: https://person.zju.edu.cn/gongxc
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://person.zju.edu.cn/gongxc
+  supervision_checked_at: '2026-12-26'
 - id: person-yang-ming
   name: 杨明
   type: person
@@ -18905,7 +19111,10 @@ items:
   links:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/31867.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/31867.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-li-nan-bucm
   name: 李楠
   type: person
@@ -18920,7 +19129,10 @@ items:
   links:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/index.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-qi-wuzhen
   name: 戚武振
   type: person
@@ -18980,7 +19192,10 @@ items:
   links:
     主页: https://kltredp.sdu.edu.cn/rcpy/PItdjj.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://kltredp.sdu.edu.cn/rcpy/PItdjj.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhong-zhijian
   name: 钟志坚
   type: person
@@ -19250,7 +19465,10 @@ items:
   links:
     主页: https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xia-youbing
   name: 夏有兵
   type: person
@@ -19266,7 +19484,10 @@ items:
   links:
     主页: https://bmei.njmu.edu.cn/2025/1107/c11345a293500/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://bmei.njmu.edu.cn/2025/1107/c11345a293500/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xu-tiancheng
   name: 徐天成
   type: person
@@ -19296,7 +19517,10 @@ items:
   links:
     主页: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/553c4da4cd0943208218068860bff928.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/553c4da4cd0943208218068860bff928.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-gao-junhong
   name: 高俊虹
   type: person
@@ -19311,7 +19535,10 @@ items:
   links:
     主页: https://www.acuworld.ac.cn/info_content_ds.jsp?id=922
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.acuworld.ac.cn/info_content_ds.jsp?id=922
+  supervision_checked_at: '2026-12-26'
 - id: person-rong-peijing
   name: 荣培晶
   type: person
@@ -19325,8 +19552,12 @@ items:
   - university
   links:
     主页: http://www.acuworld.ac.cn/info_content.jsp?id=1583
+    校方依据: https://www.acuworld.ac.cn/info_content.jsp?id=1583
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.acuworld.ac.cn/info_content.jsp?id=1583
+  supervision_checked_at: '2026-12-26'
 - id: person-he-zhaoshui
   name: 何昭水
   type: person
@@ -19356,7 +19587,10 @@ items:
   links:
     主页: https://teacher.gdut.edu.cn/guojing1/zh_CN/index.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://teacher.gdut.edu.cn/guojing1/zh_CN/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-qin-wenjun
   name: 覃文军
   type: person
@@ -19371,7 +19605,10 @@ items:
   links:
     主页: https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-liang-qiaokang
   name: 梁桥康
   type: person
@@ -19612,7 +19849,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1056zyxss/content_45370
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1056zyxss/content_45370
+  supervision_checked_at: '2026-12-26'
 - id: person-ma-wenfang
   name: 马雯芳
   type: person
@@ -19627,7 +19867,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/yxy/kstd/zyjdjys/szdw11/content_47017
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/yxy/kstd/zyjdjys/szdw11/content_47017
+  supervision_checked_at: '2026-12-26'
 - id: person-zhou-zuliang
   name: 周祖亮
   type: person
@@ -19642,7 +19885,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/jcyxy/jysjs/ygwjys/szdw8/content_47715
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/jcyxy/jysjs/ygwjys/szdw8/content_47715
+  supervision_checked_at: '2026-12-26'
 - id: person-song-ning
   name: 宋宁
   type: person
@@ -19657,7 +19903,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyjcjys/szdw1/content_46931
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyjcjys/szdw1/content_46931
+  supervision_checked_at: '2026-12-26'
 - id: person-huang-guodong
   name: 黄国东
   type: person
@@ -19702,7 +19951,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/xwzx/xyxw/fsdw/content_14649
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/xwzx/xyxw/fsdw/content_14649
+  supervision_checked_at: '2026-12-26'
 - id: person-murat-hamit
   name: 木拉提·哈米提
   type: person
@@ -19747,7 +19999,10 @@ items:
   links:
     主页: https://imm.xju.edu.cn/info/1059/1372.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://imm.xju.edu.cn/info/1059/1372.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-guo-dean
   name: 果德安
   type: person
@@ -19792,7 +20047,10 @@ items:
   links:
     主页: https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192678.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192678.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-xijun
   name: 王喜军
   type: person
@@ -19882,7 +20140,10 @@ items:
   links:
     主页: https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chen-kaixian
   name: 陈凯先
   type: person
@@ -19897,7 +20158,10 @@ items:
   links:
     主页: https://people.ucas.ac.cn/~0009438
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://people.ucas.ac.cn/~0009438
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-yonghua
   name: 王永华
   type: person
@@ -19957,7 +20221,10 @@ items:
   links:
     主页: https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192684.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192684.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wu-yang-ict
   name: 吴杨
   type: person
@@ -20017,7 +20284,10 @@ items:
   links:
     主页: https://jichu.bucm.edu.cn/xygk/jxkyjg/syzx/kysyzx/szdw28/9c337b804aed4160aaa36a33703db7da.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://jichu.bucm.edu.cn/xygk/jxkyjg/syzx/kysyzx/szdw28/9c337b804aed4160aaa36a33703db7da.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-sun-hui
   name: 孙晖
   type: person
@@ -20077,7 +20347,10 @@ items:
   links:
     主页: https://zyxyx.sdutcm.edu.cn/info/1075/5703.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zyxyx.sdutcm.edu.cn/info/1075/5703.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-cheng-xiaorui
   name: 程肖蕊
   type: person
@@ -20272,7 +20545,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11282.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11282.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chang-kai
   name: 常凯
   type: person
@@ -20362,7 +20638,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11302.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11302.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-hu-jili
   name: 胡继礼
   type: person
@@ -20407,7 +20686,10 @@ items:
   links:
     主页: https://zjtn.hnucm.edu.cn/info/1101/2793.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zjtn.hnucm.edu.cn/info/1101/2793.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-hu-zhixi
   name: 胡志希
   type: person
@@ -20482,7 +20764,10 @@ items:
   links:
     主页: https://zyxy.hactcm.edu.cn/info/1110/2735.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zyxy.hactcm.edu.cn/info/1110/2735.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-dang-hao
   name: 党豪
   type: person
@@ -20572,7 +20857,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/html/cid/83.html?page=1
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/html/cid/83.html?page=1
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-wenxue
   name: 张文学
   type: person
@@ -20662,7 +20950,10 @@ items:
   links:
     主页: https://zxxy.sdutcm.edu.cn/info/1109/2433.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zxxy.sdutcm.edu.cn/info/1109/2433.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xu-wanli
   name: 徐琬梨
   type: person
@@ -20677,7 +20968,10 @@ items:
   links:
     主页: https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-qin-xuemei
   name: 秦雪梅
   type: person
@@ -20707,7 +21001,10 @@ items:
   links:
     主页: https://zyxy.hactcm.edu.cn/info/2008/27315.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zyxy.hactcm.edu.cn/info/2008/27315.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-song-xuekun
   name: 宋学坤
   type: person
@@ -20752,7 +21049,10 @@ items:
   links:
     主页: https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-peng-yuzhong
   name: 彭昱忠
   type: person
@@ -20767,7 +21067,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640
+  supervision_checked_at: '2026-12-26'
 - id: person-zhao-hanqing
   name: 赵汉青
   type: person
@@ -20782,7 +21085,10 @@ items:
   links:
     主页: https://zyxy.hbu.edu.cn/info/1037/2368.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zyxy.hbu.edu.cn/info/1037/2368.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-gong-aimin
   name: 宫爱民
   type: person
@@ -20797,7 +21103,10 @@ items:
   links:
     主页: https://www.muhn.edu.cn/zyxy/info/1412/8735.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.muhn.edu.cn/zyxy/info/1412/8735.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wen-weibo
   name: 温伟波
   type: person
@@ -21103,7 +21412,10 @@ items:
   links:
     主页: https://zyxy.hnucm.edu.cn/info/1124/4872.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zyxy.hnucm.edu.cn/info/1124/4872.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chen-qinghua
   name: 陈清华
   type: person
@@ -21237,8 +21549,12 @@ items:
   - university
   links:
     主页: https://zxxy.sdutcm.edu.cn/info/1109/2436.htm
+    校方依据: https://medai.sdutcm.edu.cn/tdcy/zxcy1/zkx.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://medai.sdutcm.edu.cn/tdcy/zxcy1/zkx.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-li-ming-sdutcm
   name: 李明
   type: person
@@ -23610,7 +23926,10 @@ items:
   links:
     主页: https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm
   status: published
-  verified_at: '2026-11-13'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xue-charlie-rmit
   name: Charlie C. Xue
   type: person
@@ -24686,7 +25005,10 @@ items:
   links:
     主页: https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm
   status: published
-  verified_at: '2026-11-25'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-gazang-duoji
   name: 尕藏多吉
   type: person
@@ -26410,7 +26732,10 @@ items:
   links:
     主页: https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-renqing-duojie
   name: 仁青多杰
   type: person
@@ -26485,7 +26810,10 @@ items:
   links:
     主页: https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-suonan-caidan
   name: 索南才旦
   type: person
@@ -26500,7 +26828,10 @@ items:
   links:
     主页: https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-li-chengyi
   name: 李成义
   type: person
@@ -26515,7 +26846,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1376.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1376.html
+  supervision_checked_at: '2026-12-26'
 - id: person-guo-mei
   name: 郭玫
   type: person
@@ -26530,7 +26864,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1393.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1393.html
+  supervision_checked_at: '2026-12-26'
 - id: person-shao-jing
   name: 邵晶
   type: person
@@ -26545,7 +26882,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/2612.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/2612.html
+  supervision_checked_at: '2026-12-26'
 - id: person-ren-yuan
   name: 任远
   type: person
@@ -26560,7 +26900,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1315.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1315.html
+  supervision_checked_at: '2026-12-26'
 - id: person-wei-shuchang
   name: 魏舒畅
   type: person
@@ -26575,7 +26918,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1568.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1568.html
+  supervision_checked_at: '2026-12-26'
 - id: person-jin-ling
   name: 晋玲
   type: person
@@ -26590,7 +26936,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1339.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1339.html
+  supervision_checked_at: '2026-12-26'
 - id: person-deng-yi
   name: 邓毅
   type: person
@@ -26605,7 +26954,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1279.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1279.html
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-yinquan
   name: 王引权
   type: person
@@ -26620,7 +26972,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1362.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1362.html
+  supervision_checked_at: '2026-12-26'
 - id: person-di-duolong
   name: 邸多隆
   type: person
@@ -26636,7 +26991,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1561.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1561.html
+  supervision_checked_at: '2026-12-26'
 - id: person-li-yuefeng
   name: 李越峰
   type: person
@@ -26651,7 +27009,10 @@ items:
   links:
     主页: https://yxx.gszy.edu.cn/show/id/1292.html
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yxx.gszy.edu.cn/show/id/1292.html
+  supervision_checked_at: '2026-12-26'
 - id: ds-tcmnp
   name: TCMNP（tcmnetpharma runtime dataset）
   type: dataset
@@ -27054,7 +27415,10 @@ items:
   links:
     主页: https://www.muhn.edu.cn/zyxy/info/1412/8425.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.muhn.edu.cn/zyxy/info/1412/8425.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhu-ye
   name: 朱叶
   type: person
@@ -27070,7 +27434,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/11545.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/11545.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-gu-yong
   name: 顾勇
   type: person
@@ -27087,7 +27454,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/11595.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/11595.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-sun-zhao
   name: 孙曌
   type: person
@@ -27103,7 +27473,10 @@ items:
   links:
     主页: https://www.muhn.edu.cn/zyxy/info/1412/11535.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.muhn.edu.cn/zyxy/info/1412/11535.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-tang-songqi
   name: 唐宋琪
   type: person
@@ -27119,7 +27492,10 @@ items:
   links:
     主页: https://www.muhn.edu.cn/zyxy/info/1412/11585.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.muhn.edu.cn/zyxy/info/1412/11585.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xu-qiuling
   name: 徐秋玲
   type: person
@@ -27135,7 +27511,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/11555.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/11555.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-shen-wei
   name: 沈巍
   type: person
@@ -27151,7 +27530,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/11655.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/11655.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-liu-tao-muhn
   name: 刘涛
   type: person
@@ -27167,7 +27549,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/11575.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/11575.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yin-dehui
   name: 尹德辉
   type: person
@@ -27183,7 +27568,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/11565.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/11565.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-zhongyu
   name: 张中玉
   type: person
@@ -27199,7 +27587,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/12595.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/12595.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yu-yangchuan
   name: 余泱川
   type: person
@@ -27215,7 +27606,10 @@ items:
   links:
     主页: https://muhn.edu.cn/zyxy/info/1412/8635.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://muhn.edu.cn/zyxy/info/1412/8635.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-ding-zhiguo
   name: 丁治国
   type: person
@@ -27232,7 +27626,10 @@ items:
   links:
     主页: https://www.muhn.edu.cn/zyxy/info/1422/10805.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.muhn.edu.cn/zyxy/info/1422/10805.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-aihua-muhn
   name: 张爱华
   type: person
@@ -27264,7 +27661,10 @@ items:
   links:
     主页: https://www.muhn.edu.cn/zyxy/info/1422/11505.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.muhn.edu.cn/zyxy/info/1422/11505.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-lin-tiandong
   name: 林天东
   type: person
@@ -27281,7 +27681,10 @@ items:
   links:
     主页: https://www.muhn.edu.cn/zyxy/info/1412/11525.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.muhn.edu.cn/zyxy/info/1412/11525.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhuang-jing
   name: 庄静
   type: person
@@ -27297,7 +27700,10 @@ items:
   links:
     主页: https://www.cqctcm.edu.cn/zxyjh/2026/0915/c538a10969/page.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.cqctcm.edu.cn/zxyjh/2026/0915/c538a10969/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-hong-lei
   name: 洪蕾
   type: person
@@ -27313,7 +27719,10 @@ items:
   links:
     主页: https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2678/page.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2678/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-liu-huabao
   name: 刘华宝
   type: person
@@ -27329,7 +27738,10 @@ items:
   links:
     主页: https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2677/page.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2677/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-ren-yi-cqctcm
   name: 任毅
   type: person
@@ -27346,7 +27758,10 @@ items:
   links:
     主页: https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2680/page.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2680/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chen-pan
   name: 陈攀
   type: person
@@ -27378,7 +27793,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_46905
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_46905
+  supervision_checked_at: '2026-12-26'
 - id: person-wei-yingcai
   name: 韦英才
   type: person
@@ -27394,7 +27812,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_54191
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_54191
+  supervision_checked_at: '2026-12-26'
 - id: person-luo-peng
   name: 罗彭
   type: person
@@ -27410,7 +27831,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyfyxjys/szdw3/content_79702
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyfyxjys/szdw3/content_79702
+  supervision_checked_at: '2026-12-26'
 - id: person-zhu-xiangdong
   name: 朱向东
   type: person
@@ -34856,8 +35280,11 @@ items:
   links:
     主页: https://syls.shutcm.edu.cn/2017/1205/c928a150193/page.htm
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   year: 2023
+  supervision_level: doctoral
+  supervision_source: https://syls.shutcm.edu.cn/2017/1205/c928a150193/page.htm
+  supervision_checked_at: '2026-12-26'
 - id: expert-natcm-5-industry-standards-draft-2026
   name: 国家中医药管理局关于征求《中医内科病证诊断与疗效评价规范 第5部分：喘病（征求意见稿）》等5项中医药行业标准意见的通知
   type: expert
@@ -40502,3 +40929,203 @@ items:
   license_note: Bibliographic metadata and original summary. Consult the publisher for article and data terms.
   doi: 10.1097/md.0000000000028177
   publication_type: protocol
+- id: person-sun-zhaocai
+  name: 孙兆才
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学医学人工智能研究中心
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 副教授，研究中医大数据、数据建模和医学人工智能。校方介绍还列出从行业技术管理到中医药 AI 应用的经历。
+  supervision_level: masters
+  supervision_source: https://medai.sdutcm.edu.cn/tdcy/zxcy1/szc.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    主页: https://medai.sdutcm.edu.cn/tdcy/zxcy1/szc.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-hu-fang-hbucm
+  name: 胡芳
+  type: person
+  section: 高校
+  orgs:
+  - 湖北中医药大学信息工程学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 教授，研究图机器学习、智能机器人和大数据建模。中医药是其跨领域数据分析的应用方向之一。
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11352.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    主页: https://xxy.hbucm.edu.cn/info/1491/11352.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-si-xingyong
+  name: 司兴勇
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学青岛中医药科学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 高级实验师，研究传感器和微机电系统。2025 年院所导师目录列有医学人工智能和中医药大数据分析方向。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-xu-yunfeng
+  name: 徐云峰
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学青岛中医药科学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 副教授，研究医学人工智能与中医药智能装备。可在生物医学工程和电子信息导师介绍中查到设备研发方向。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-li-ziwei-sdutcm
+  name: 李紫薇
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学青岛中医药科学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 具有控制科学与工程背景，研究多组学数据分析和多目标跟踪。院所导师页列出中医药大数据分析及生物医学工程方向。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-cong-jinyu
+  name: 丛金玉
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学青岛中医药科学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 研究医学图像处理与中医药智能装备，曾在加拿大西安大略大学影像团队访学。导师页列出医学影像分析方向。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-liu-kunmeng
+  name: 刘坤孟
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学青岛中医药科学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 参与中医药人工智能学科建设，院所硕导名录列出医学人工智能研究方向，个人简介还列有在澳门和香港的学习经历。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-wang-pingping-sdutcm
+  name: 王苹苹
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学医学人工智能研究中心
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 副教授，研究中西医结合影像分析、模式识别和智能系统。青岛中医药科学院的导师目录列出医学影像与机器学习方向。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-wang-tianhu
+  name: 王田虎
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学青岛中医药科学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 院所硕导名录列为教授，侧重嵌入式健康设备和生物光子学，列出医学人工智能与智能装备两个方向。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.
+- id: person-zhang-xingfang
+  name: 张兴坊
+  type: person
+  section: 高校
+  orgs:
+  - 山东中医药大学青岛中医药科学院
+  year: 2026
+  year_basis: 核查学院资料的年份，招生和任职情况以对应年度公告为准
+  summary_zh: 副教授，研究微纳光子学信息处理和传感器件。院所目录将其列在医学智能装备方向，可从这里找仪器与测量研究。
+  supervision_level: masters
+  supervision_source: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  supervision_checked_at: '2026-12-26'
+  tags:
+  - supervisor
+  - university
+  links:
+    院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public institutional profile. Link and original summary only.

@@ -18867,7 +18867,10 @@
         "代码": "https://github.com/ZJUFanLab/TCMChat"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://person.zju.edu.cn/fanxh",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhou-xuezhong",
@@ -18934,7 +18937,10 @@
         "招生": "https://shengming.bucm.edu.cn/docs/2026-03/094923d029c745a7aa5b3f7493ee8d2c.pdf"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/584c26a2af124c56841daf796c2d24c4.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-guo-jincheng",
@@ -18955,7 +18961,10 @@
         "招生": "https://shengming.bucm.edu.cn/docs/2026-03/445adae3d9514d6580b200fb317f602c.pdf"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://jichu.bucm.edu.cn/xygk/jxkyjg/yjstpt/zyxxxyjzx/szdw22/b1fbbc5c520c4cd88e780576f381dc05.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-benyou",
@@ -18975,10 +18984,14 @@
         "主页": "http://www.slai.edu.cn/zh-hans/teacher/208",
         "论文": "https://arxiv.org/abs/2508.14706",
         "团队": "https://freedomintelligence.github.io/people/",
-        "代码": "https://github.com/FreedomIntelligence/ShizhenGPT"
+        "代码": "https://github.com/FreedomIntelligence/ShizhenGPT",
+        "校方依据": "https://www.slai.edu.cn/zh-hans/teacher/208"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.slai.edu.cn/zh-hans/teacher/208",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-xin",
@@ -19000,7 +19013,10 @@
         "论文": "https://doi.org/10.1016/j.eswa.2025.127672"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://cic.tju.edu.cn/info/1114/2744.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-lu-wenpeng",
@@ -19022,7 +19038,10 @@
         "代码": "https://github.com/QLU-NLP/BianCang"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://nlp.qlu.edu.cn/wenpeng_lu/",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-junhua",
@@ -19044,7 +19063,10 @@
         "新闻": "https://www.tjutcm.edu.cn/info/1047/1971.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://institute.tjutcm.edu.cn/info/1049/2127.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xu-haiyu",
@@ -19150,7 +19172,10 @@
         "主页": "https://scrcam.gzucm.edu.cn/info/1101/1488.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://scrcam.gzucm.edu.cn/info/1101/1488.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-wenjia",
@@ -19296,7 +19321,10 @@
         "新闻": "https://www.gstzy.cn/news/detail/10/14076.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://nlp.csai.tsinghua.edu.cn/staff/sms/",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-dezheng",
@@ -19317,7 +19345,10 @@
         "新闻": "https://news.ustb.edu.cn/info/1087/67760.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://faculty.ustb.edu.cn/DezhengZhang/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-hao-bowen",
@@ -19358,7 +19389,10 @@
         "主页": "https://xxjs.njucm.edu.cn/2018/0928/c465a43551/pagem.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2018/0928/c465a43551/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-meng-zhaopeng",
@@ -19401,7 +19435,10 @@
         "代码": "https://github.com/QLU-NLP/BianCang"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chen-wei",
@@ -19442,7 +19479,10 @@
         "新闻": "https://www.njucm.edu.cn/2025/0910/c6754a160459/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://jichu.bucm.edu.cn/xygk/jxkyjg/jys/wbjys/szdw6/220d8b80aef84862a6355b25dfef5f29.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xu-bing",
@@ -19463,7 +19503,10 @@
         "新闻": "https://zhongyao.bucm.edu.cn/yyxw/57d9fb0a8af1496b88ca404e51e4e7d1.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zeng-fang",
@@ -20354,7 +20397,10 @@
         "主页": "https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-yang-hongjun",
@@ -20374,7 +20420,10 @@
         "主页": "https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wu-zhisheng",
@@ -20394,7 +20443,10 @@
         "主页": "https://infopharm.bucm.edu.cn/kxyj/yjdw/44025.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://infopharm.bucm.edu.cn/kxyj/yjdw/44025.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-yun",
@@ -20414,7 +20466,10 @@
         "主页": "https://zhongyao.bucm.edu.cn/szdw/sssds/szzyxssds/f55f7fd12b174137b01a59dd3d256dd1.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyao.bucm.edu.cn/szdw/sssds/szzyxssds/f55f7fd12b174137b01a59dd3d256dd1.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-yanling",
@@ -20434,7 +20489,10 @@
         "主页": "https://zhongyao.bucm.edu.cn/szdw/bssds/szzyx_20220622170829152708/a2c5cdca5e504f91b7f702a883bdd762.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyao.bucm.edu.cn/szdw/bssds/szzyx_20220622170829152708/a2c5cdca5e504f91b7f702a883bdd762.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-mei",
@@ -20454,7 +20512,10 @@
         "主页": "https://zhongyao.bucm.edu.cn/szdw/bssds/zyfxxbsds_20220622170729411401/d86a8ba8fa764445b796a6f218c2a79d.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyao.bucm.edu.cn/szdw/bssds/zyfxxbsds_20220622170729411401/d86a8ba8fa764445b796a6f218c2a79d.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-ji",
@@ -20635,7 +20696,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-xiaoling",
@@ -20697,7 +20761,10 @@
         "论文": "https://pubmed.ncbi.nlm.nih.gov/38503097/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-ma-lizhuang",
@@ -20737,7 +20804,10 @@
         "主页": "https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-haofen",
@@ -20758,7 +20828,10 @@
         "代码": "https://github.com/pariskang/CMLM-ZhongJing"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-lai-xiaobo",
@@ -20818,7 +20891,10 @@
         "主页": "https://person.zju.edu.cn/chengyy"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://person.zju.edu.cn/chengyy",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-qu-haibin",
@@ -20858,7 +20934,10 @@
         "主页": "https://yrd.zju.edu.cn/2026/0326/c90460a3144544/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yrd.zju.edu.cn/2026/0326/c90460a3144544/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-yang-tao",
@@ -20947,10 +21026,14 @@
         "university"
       ],
       "links": {
-        "主页": "http://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm"
+        "主页": "http://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm",
+        "校方依据": "https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-jia-xiaobin",
@@ -20970,7 +21053,10 @@
         "主页": "https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-bai-weimin",
@@ -21692,7 +21778,10 @@
         "主页": "https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-li-li-swu",
@@ -21712,7 +21801,10 @@
         "主页": "https://cis.swu.edu.cn/info/1184/4082.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://cis.swu.edu.cn/info/1184/4082.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xie-quan",
@@ -21812,7 +21904,10 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wei-changfa",
@@ -21832,7 +21927,10 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/3990.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3990.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-dong-changwu",
@@ -21932,7 +22030,10 @@
         "主页": "https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-yiqin",
@@ -21952,7 +22053,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157327/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157327/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-li-fufeng",
@@ -21972,7 +22076,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-yan-haixia",
@@ -21992,7 +22099,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-xu",
@@ -22035,7 +22145,10 @@
         "主页": "https://infopharm.bucm.edu.cn/kxyj/yjdw/31864.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://infopharm.bucm.edu.cn/kxyj/yjdw/31864.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhou-peng",
@@ -22056,7 +22169,10 @@
         "主页": "https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-nanyue",
@@ -22076,7 +22192,10 @@
         "主页": "https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhu-yan",
@@ -22136,7 +22255,10 @@
         "主页": "https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-luo-zhiming",
@@ -22156,7 +22278,10 @@
         "主页": "https://faculty.xmu.edu.cn/luozhiming/zh_CN/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://faculty.xmu.edu.cn/luozhiming/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zan-hongying",
@@ -22216,7 +22341,10 @@
         "主页": "https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-peng-thu",
@@ -22317,7 +22445,10 @@
         "主页": "https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-fan-guisheng",
@@ -22337,7 +22468,10 @@
         "主页": "https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xie-yonghong",
@@ -22357,7 +22491,10 @@
         "主页": "https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-pang-bo",
@@ -22597,7 +22734,10 @@
         "主页": "https://person.zju.edu.cn/yiwang"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://person.zju.edu.cn/yiwang",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chen-xinlin-longhua",
@@ -22737,7 +22877,10 @@
         "主页": "https://glxy.hactcm.edu.cn/info/1062/10540.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://glxy.hactcm.edu.cn/info/1062/10540.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-tong-xuming",
@@ -22937,7 +23080,10 @@
         "主页": "https://software.hit.edu.cn/12762/list.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://software.hit.edu.cn/12762/list.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-fei-long",
@@ -23402,7 +23548,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157321/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157321/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xu-zhaoxia",
@@ -23422,7 +23571,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-guo-rui",
@@ -23442,7 +23594,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-cui-ji",
@@ -23485,7 +23640,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-xinfeng",
@@ -23625,7 +23783,10 @@
         "主页": "https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-yimin",
@@ -23645,7 +23806,10 @@
         "主页": "https://institute.tjutcm.edu.cn/info/1049/2124.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://institute.tjutcm.edu.cn/info/1049/2124.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-liang-hao",
@@ -23865,7 +24029,10 @@
         "主页": "https://www.ibtcm.ac.cn/zjds-detail.thtml?contentId=8342"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.ibtcm.ac.cn/zjds-detail.thtml?contentId=8342",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xia-chunming",
@@ -24125,7 +24292,10 @@
         "主页": "https://zhongyao.bucm.edu.cn/szdw/sssds/zyylx_20220622164850036668/75851.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyao.bucm.edu.cn/szdw/sssds/zyylx_20220622164850036668/75851.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chen-shilin",
@@ -24168,7 +24338,10 @@
         "新闻": "https://news.qq.com/rain/a/20240914A05NEU00"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://iai.xmu.edu.cn/team/PI/PI2024/jcll/zndmtjs.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-guan-jing",
@@ -24188,7 +24361,10 @@
         "主页": "https://jichu.bucm.edu.cn/yjsjy/dsjs/zyzdx/78a37699a21e462bad60e04054b85890.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://jichu.bucm.edu.cn/yjsjy/dsjs/zyzdx/78a37699a21e462bad60e04054b85890.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-ma-xingguang",
@@ -24228,7 +24404,10 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/2522.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/2522.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xiao-xiaoxia",
@@ -24248,7 +24427,10 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/3987.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3987.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-liu-qingping",
@@ -24268,7 +24450,10 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/3985.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3985.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-yan-cheng",
@@ -24288,7 +24473,10 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/3989.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3989.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xie-dan",
@@ -24308,7 +24496,10 @@
         "主页": "https://xxy.hbucm.edu.cn/info/1491/11262.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxy.hbucm.edu.cn/info/1491/11262.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-xinyou",
@@ -24328,7 +24519,10 @@
         "主页": "https://jsj.jxutcm.edu.cn/info/1071/1913.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://jsj.jxutcm.edu.cn/info/1071/1913.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-cao-hui",
@@ -24428,7 +24622,10 @@
         "主页": "https://jsj.jxutcm.edu.cn/info/1036/1277.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://jsj.jxutcm.edu.cn/info/1036/1277.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhu-yanchen",
@@ -24448,7 +24645,10 @@
         "主页": "https://jsj.jxutcm.edu.cn/info/1071/1917.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://jsj.jxutcm.edu.cn/info/1071/1917.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-li-yang-hnucm",
@@ -24468,7 +24668,10 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/6061.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/6061.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-deng-wenping",
@@ -24548,7 +24751,10 @@
         "主页": "https://person.zju.edu.cn/gongxc"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://person.zju.edu.cn/gongxc",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-yang-ming",
@@ -24688,7 +24894,10 @@
         "主页": "https://infopharm.bucm.edu.cn/kxyj/yjdw/31867.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://infopharm.bucm.edu.cn/kxyj/yjdw/31867.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-li-nan-bucm",
@@ -24708,7 +24917,10 @@
         "主页": "https://infopharm.bucm.edu.cn/kxyj/yjdw/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://infopharm.bucm.edu.cn/kxyj/yjdw/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-qi-wuzhen",
@@ -24788,7 +25000,10 @@
         "主页": "https://kltredp.sdu.edu.cn/rcpy/PItdjj.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://kltredp.sdu.edu.cn/rcpy/PItdjj.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhong-zhijian",
@@ -25148,7 +25363,10 @@
         "主页": "https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xia-youbing",
@@ -25169,7 +25387,10 @@
         "主页": "https://bmei.njmu.edu.cn/2025/1107/c11345a293500/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://bmei.njmu.edu.cn/2025/1107/c11345a293500/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xu-tiancheng",
@@ -25209,7 +25430,10 @@
         "主页": "https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/553c4da4cd0943208218068860bff928.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/553c4da4cd0943208218068860bff928.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-gao-junhong",
@@ -25229,7 +25453,10 @@
         "主页": "https://www.acuworld.ac.cn/info_content_ds.jsp?id=922"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.acuworld.ac.cn/info_content_ds.jsp?id=922",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-rong-peijing",
@@ -25246,10 +25473,14 @@
         "university"
       ],
       "links": {
-        "主页": "http://www.acuworld.ac.cn/info_content.jsp?id=1583"
+        "主页": "http://www.acuworld.ac.cn/info_content.jsp?id=1583",
+        "校方依据": "https://www.acuworld.ac.cn/info_content.jsp?id=1583"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.acuworld.ac.cn/info_content.jsp?id=1583",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-he-zhaoshui",
@@ -25289,7 +25520,10 @@
         "主页": "https://teacher.gdut.edu.cn/guojing1/zh_CN/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://teacher.gdut.edu.cn/guojing1/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-qin-wenjun",
@@ -25309,7 +25543,10 @@
         "主页": "https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-liang-qiaokang",
@@ -25630,7 +25867,10 @@
         "主页": "https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1056zyxss/content_45370"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1056zyxss/content_45370",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-ma-wenfang",
@@ -25650,7 +25890,10 @@
         "主页": "https://www.gxtcmu.edu.cn/yxy/kstd/zyjdjys/szdw11/content_47017"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/yxy/kstd/zyjdjys/szdw11/content_47017",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhou-zuliang",
@@ -25670,7 +25913,10 @@
         "主页": "https://www.gxtcmu.edu.cn/jcyxy/jysjs/ygwjys/szdw8/content_47715"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/jcyxy/jysjs/ygwjys/szdw8/content_47715",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-song-ning",
@@ -25690,7 +25936,10 @@
         "主页": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyjcjys/szdw1/content_46931"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyjcjys/szdw1/content_46931",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-huang-guodong",
@@ -25750,7 +25999,10 @@
         "主页": "https://www.gxtcmu.edu.cn/xwzx/xyxw/fsdw/content_14649"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/xwzx/xyxw/fsdw/content_14649",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-murat-hamit",
@@ -25810,7 +26062,10 @@
         "主页": "https://imm.xju.edu.cn/info/1059/1372.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://imm.xju.edu.cn/info/1059/1372.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-guo-dean",
@@ -25870,7 +26125,10 @@
         "主页": "https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192678.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192678.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-xijun",
@@ -25990,7 +26248,10 @@
         "主页": "https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chen-kaixian",
@@ -26010,7 +26271,10 @@
         "主页": "https://people.ucas.ac.cn/~0009438"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://people.ucas.ac.cn/~0009438",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-yonghua",
@@ -26090,7 +26354,10 @@
         "主页": "https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192684.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192684.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wu-yang-ict",
@@ -26170,7 +26437,10 @@
         "主页": "https://jichu.bucm.edu.cn/xygk/jxkyjg/syzx/kysyzx/szdw28/9c337b804aed4160aaa36a33703db7da.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://jichu.bucm.edu.cn/xygk/jxkyjg/syzx/kysyzx/szdw28/9c337b804aed4160aaa36a33703db7da.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-sun-hui",
@@ -26250,7 +26520,10 @@
         "主页": "https://zyxyx.sdutcm.edu.cn/info/1075/5703.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyxyx.sdutcm.edu.cn/info/1075/5703.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-cheng-xiaorui",
@@ -26510,7 +26783,10 @@
         "主页": "https://xxy.hbucm.edu.cn/info/1491/11282.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxy.hbucm.edu.cn/info/1491/11282.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chang-kai",
@@ -26630,7 +26906,10 @@
         "主页": "https://xxy.hbucm.edu.cn/info/1491/11302.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxy.hbucm.edu.cn/info/1491/11302.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-hu-jili",
@@ -26690,7 +26969,10 @@
         "主页": "https://zjtn.hnucm.edu.cn/info/1101/2793.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zjtn.hnucm.edu.cn/info/1101/2793.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-hu-zhixi",
@@ -26790,7 +27072,10 @@
         "主页": "https://zyxy.hactcm.edu.cn/info/1110/2735.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zyxy.hactcm.edu.cn/info/1110/2735.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-dang-hao",
@@ -26910,7 +27195,10 @@
         "主页": "https://yxx.gszy.edu.cn/html/cid/83.html?page=1"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/html/cid/83.html?page=1",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-wenxue",
@@ -27030,7 +27318,10 @@
         "主页": "https://zxxy.sdutcm.edu.cn/info/1109/2433.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zxxy.sdutcm.edu.cn/info/1109/2433.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xu-wanli",
@@ -27050,7 +27341,10 @@
         "主页": "https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-qin-xuemei",
@@ -27090,7 +27384,10 @@
         "主页": "https://zyxy.hactcm.edu.cn/info/2008/27315.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyxy.hactcm.edu.cn/info/2008/27315.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-song-xuekun",
@@ -27150,7 +27447,10 @@
         "主页": "https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-peng-yuzhong",
@@ -27170,7 +27470,10 @@
         "主页": "https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhao-hanqing",
@@ -27190,7 +27493,10 @@
         "主页": "https://zyxy.hbu.edu.cn/info/1037/2368.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zyxy.hbu.edu.cn/info/1037/2368.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-gong-aimin",
@@ -27210,7 +27516,10 @@
         "主页": "https://www.muhn.edu.cn/zyxy/info/1412/8735.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.muhn.edu.cn/zyxy/info/1412/8735.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wen-weibo",
@@ -27616,7 +27925,10 @@
         "主页": "https://zyxy.hnucm.edu.cn/info/1124/4872.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyxy.hnucm.edu.cn/info/1124/4872.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chen-qinghua",
@@ -27793,10 +28105,14 @@
         "university"
       ],
       "links": {
-        "主页": "https://zxxy.sdutcm.edu.cn/info/1109/2436.htm"
+        "主页": "https://zxxy.sdutcm.edu.cn/info/1109/2436.htm",
+        "校方依据": "https://medai.sdutcm.edu.cn/tdcy/zxcy1/zkx.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://medai.sdutcm.edu.cn/tdcy/zxcy1/zkx.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-li-ming-sdutcm",
@@ -30840,7 +31156,10 @@
         "主页": "https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-13"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xue-charlie-rmit",
@@ -32246,7 +32565,10 @@
         "主页": "https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-25"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-gazang-duoji",
@@ -34508,7 +34830,10 @@
         "主页": "https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-renqing-duojie",
@@ -34608,7 +34933,10 @@
         "主页": "https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-suonan-caidan",
@@ -34628,7 +34956,10 @@
         "主页": "https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-li-chengyi",
@@ -34648,7 +34979,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1376.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1376.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-guo-mei",
@@ -34668,7 +35002,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1393.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1393.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-shao-jing",
@@ -34688,7 +35025,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/2612.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/2612.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-ren-yuan",
@@ -34708,7 +35048,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1315.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1315.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wei-shuchang",
@@ -34728,7 +35071,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1568.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1568.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-jin-ling",
@@ -34748,7 +35094,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1339.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1339.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-deng-yi",
@@ -34768,7 +35117,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1279.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1279.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-yinquan",
@@ -34788,7 +35140,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1362.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1362.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-di-duolong",
@@ -34809,7 +35164,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1561.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1561.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-li-yuefeng",
@@ -34829,7 +35187,10 @@
         "主页": "https://yxx.gszy.edu.cn/show/id/1292.html"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://yxx.gszy.edu.cn/show/id/1292.html",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "ds-tcmnp",
@@ -35344,7 +35705,10 @@
         "主页": "https://www.muhn.edu.cn/zyxy/info/1412/8425.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.muhn.edu.cn/zyxy/info/1412/8425.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhu-ye",
@@ -35365,7 +35729,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/11545.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/11545.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-gu-yong",
@@ -35387,7 +35754,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/11595.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/11595.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-sun-zhao",
@@ -35408,7 +35778,10 @@
         "主页": "https://www.muhn.edu.cn/zyxy/info/1412/11535.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.muhn.edu.cn/zyxy/info/1412/11535.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-tang-songqi",
@@ -35429,7 +35802,10 @@
         "主页": "https://www.muhn.edu.cn/zyxy/info/1412/11585.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.muhn.edu.cn/zyxy/info/1412/11585.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xu-qiuling",
@@ -35450,7 +35826,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/11555.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/11555.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-shen-wei",
@@ -35471,7 +35850,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/11655.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/11655.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-liu-tao-muhn",
@@ -35492,7 +35874,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/11575.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/11575.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-yin-dehui",
@@ -35513,7 +35898,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/11565.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/11565.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-zhongyu",
@@ -35534,7 +35922,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/12595.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/12595.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-yu-yangchuan",
@@ -35555,7 +35946,10 @@
         "主页": "https://muhn.edu.cn/zyxy/info/1412/8635.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://muhn.edu.cn/zyxy/info/1412/8635.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-ding-zhiguo",
@@ -35577,7 +35971,10 @@
         "主页": "https://www.muhn.edu.cn/zyxy/info/1422/10805.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.muhn.edu.cn/zyxy/info/1422/10805.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhang-aihua-muhn",
@@ -35619,7 +36016,10 @@
         "主页": "https://www.muhn.edu.cn/zyxy/info/1422/11505.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.muhn.edu.cn/zyxy/info/1422/11505.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-lin-tiandong",
@@ -35641,7 +36041,10 @@
         "主页": "https://www.muhn.edu.cn/zyxy/info/1412/11525.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.muhn.edu.cn/zyxy/info/1412/11525.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhuang-jing",
@@ -35662,7 +36065,10 @@
         "主页": "https://www.cqctcm.edu.cn/zxyjh/2026/0915/c538a10969/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.cqctcm.edu.cn/zxyjh/2026/0915/c538a10969/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-hong-lei",
@@ -35683,7 +36089,10 @@
         "主页": "https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2678/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2678/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-liu-huabao",
@@ -35704,7 +36113,10 @@
         "主页": "https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2677/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2677/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-ren-yi-cqctcm",
@@ -35726,7 +36138,10 @@
         "主页": "https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2680/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2680/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chen-pan",
@@ -35768,7 +36183,10 @@
         "主页": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_46905"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_46905",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wei-yingcai",
@@ -35789,7 +36207,10 @@
         "主页": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_54191"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyzjxjys/szdw2/content_54191",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-luo-peng",
@@ -35810,7 +36231,10 @@
         "主页": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyfyxjys/szdw3/content_79702"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://www.gxtcmu.edu.cn/zyyxy/jysjs/zyfyxjys/szdw3/content_79702",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-zhu-xiangdong",
@@ -45337,8 +45761,11 @@
         "主页": "https://syls.shutcm.edu.cn/2017/1205/c928a150193/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
-      "year": 2023
+      "verified_at": "2026-12-26",
+      "year": 2023,
+      "supervision_level": "doctoral",
+      "supervision_source": "https://syls.shutcm.edu.cn/2017/1205/c928a150193/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "expert-natcm-5-industry-standards-draft-2026",
@@ -52305,6 +52732,256 @@
       "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
       "doi": "10.1097/md.0000000000028177",
       "publication_type": "protocol"
+    },
+    {
+      "id": "person-sun-zhaocai",
+      "name": "孙兆才",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学医学人工智能研究中心"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "副教授，研究中医大数据、数据建模和医学人工智能。校方介绍还列出从行业技术管理到中医药 AI 应用的经历。",
+      "supervision_level": "masters",
+      "supervision_source": "https://medai.sdutcm.edu.cn/tdcy/zxcy1/szc.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://medai.sdutcm.edu.cn/tdcy/zxcy1/szc.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-hu-fang-hbucm",
+      "name": "胡芳",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "湖北中医药大学信息工程学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "教授，研究图机器学习、智能机器人和大数据建模。中医药是其跨领域数据分析的应用方向之一。",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxy.hbucm.edu.cn/info/1491/11352.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://xxy.hbucm.edu.cn/info/1491/11352.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-si-xingyong",
+      "name": "司兴勇",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学青岛中医药科学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "高级实验师，研究传感器和微机电系统。2025 年院所导师目录列有医学人工智能和中医药大数据分析方向。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-xu-yunfeng",
+      "name": "徐云峰",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学青岛中医药科学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "副教授，研究医学人工智能与中医药智能装备。可在生物医学工程和电子信息导师介绍中查到设备研发方向。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-li-ziwei-sdutcm",
+      "name": "李紫薇",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学青岛中医药科学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "具有控制科学与工程背景，研究多组学数据分析和多目标跟踪。院所导师页列出中医药大数据分析及生物医学工程方向。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-cong-jinyu",
+      "name": "丛金玉",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学青岛中医药科学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "研究医学图像处理与中医药智能装备，曾在加拿大西安大略大学影像团队访学。导师页列出医学影像分析方向。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-liu-kunmeng",
+      "name": "刘坤孟",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学青岛中医药科学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "参与中医药人工智能学科建设，院所硕导名录列出医学人工智能研究方向，个人简介还列有在澳门和香港的学习经历。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-wang-pingping-sdutcm",
+      "name": "王苹苹",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学医学人工智能研究中心"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "副教授，研究中西医结合影像分析、模式识别和智能系统。青岛中医药科学院的导师目录列出医学影像与机器学习方向。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-wang-tianhu",
+      "name": "王田虎",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学青岛中医药科学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "院所硕导名录列为教授，侧重嵌入式健康设备和生物光子学，列出医学人工智能与智能装备两个方向。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
+    },
+    {
+      "id": "person-zhang-xingfang",
+      "name": "张兴坊",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学青岛中医药科学院"
+      ],
+      "year": 2026,
+      "year_basis": "核查学院资料的年份，招生和任职情况以对应年度公告为准",
+      "summary_zh": "副教授，研究微纳光子学信息处理和传感器件。院所目录将其列在医学智能装备方向，可从这里找仪器与测量研究。",
+      "supervision_level": "masters",
+      "supervision_source": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm",
+      "supervision_checked_at": "2026-12-26",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Public institutional profile. Link and original summary only."
     }
   ]
 }

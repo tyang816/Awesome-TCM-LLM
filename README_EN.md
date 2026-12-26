@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,454 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,464 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | **Datasets** | [All datasets 264](wiki/Datasets.md) · [Versions and access 110](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 132](wiki/Models.md) · [TCM checkpoints 36](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 534](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **People** | [By region and institution 544](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 130](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 7](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
@@ -311,13 +311,13 @@ Full list of 214 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 534 faculty and researcher profiles](wiki/People.md) by region and institution. 17 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 544 faculty and researcher profiles](wiki/People.md) by region and institution. 168 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 440 |
+| Universities | 450 |
 | Industry | 47 |
 | Hospitals | 47 |
 
@@ -339,9 +339,9 @@ Full list of 214 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Anhui | 12 |
 | Fujian | 13 |
 | Jiangxi | 17 |
-| Shandong | 21 |
+| Shandong | 30 |
 | Henan | 12 |
-| Hubei | 15 |
+| Hubei | 16 |
 | Hunan | 17 |
 | Guangdong | 30 |
 | Guangxi | 13 |
