@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 1109 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+共 1110 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
 [Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
 
@@ -338,12 +338,12 @@
 <details>
 <summary>2023 · 7</summary>
 
+- [*Front Pharmacol*] **糖尿病肾病中医知识图谱如何对照指南与临床记录** 研究合并诊疗指南和真实世界临床资料，从图谱中查找已有知识与临床记录之间的联系。 [[DOI](https://doi.org/10.3389/fphar.2023.1147677)] [[Europe PMC](https://europepmc.org/article/MED/37324451)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37324451/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10264574/)]
 - [*J Ethnopharmacol*] **SMRGAT 如何从症状推荐中药** 同一味药在不同症状组合中的作用可能不同。研究用多张图表示这种关系，在公开数据和自建数据上分别检查推荐列表前五项的准确性与覆盖程度。 [[DOI](https://doi.org/10.1016/j.jep.2023.116693)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37257707/)] [[Europe PMC](https://europepmc.org/article/MED/37257707)]
 - [*Frontiers of Information Technology & Electronic Engineering*] **知识引导的中医荐药（FITEE）** 用典籍和处方抽出的症状–草药知识图谱做图注意力表示，并在预测层加入方剂学信息。 [[DOI](https://doi.org/10.1631/FITEE.2200662)]
 - [*IEEE ICIEA*] **温病文献的 BERT 命名实体识别** 用 BERT 识别中医温病文献中的命名实体。 [[DOI](https://doi.org/10.1109/iciea58696.2023.10241595)]
 - [*计算机科学与探索*] **大模型融合知识图谱问答系统** LLM 与知识图谱深度融合的中医药方剂垂直领域问答系统 [天津大学] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2308070)]
 - [*Computers in Biology and Medicine*] **《伤寒论》问题意图分类（TinyBERT-CNN）** 研究用 TinyBERT 和卷积网络判断读者对《伤寒论》提出的问题属于哪一类。期刊于 2026 年 12 月发布勘误，引用时请一并核对。 [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107075)] [[更正](https://doi.org/10.1016/j.compbiomed.2026.112150)]
-- [*Front Pharmacol*] **糖尿病肾病中医知识图谱如何对照指南与临床记录** 研究合并诊疗指南和真实世界临床资料，从图谱中查找已有知识与临床记录之间的联系。 [[DOI](https://doi.org/10.3389/fphar.2023.1147677)] [[Europe PMC](https://europepmc.org/article/MED/37324451)]
 - [*世界科学技术-中医药现代化*] **MMKGQA（海洋中药知识图谱问答）** 以细粒度海洋中药图谱 MMKG 为库，用 Aho-Corasick 与 Word2Vec 做实体识别和问题分类，建成 MMKGQA。问卷调查语料上平均精确率 97.93%、召回率 83.41%、F1 89.10%。不是大语言模型系统。 [南京中医药大学人工智能与信息技术学院] [[DOI](https://doi.org/10.11842/wst.20220514002)]
 
 </details>
@@ -674,7 +674,7 @@ NER、关系抽取、BERT 类编码器
 
 <a name="catalog-topic-8"></a>
 
-## 其他方法（178）
+## 其他方法（179）
 
 对齐、提示、专科任务
 
@@ -754,7 +754,7 @@ NER、关系抽取、BERT 类编码器
 - [*Chin Med*] **在两个房颤队列中研究气阴两虚的分类信号** 单中心前瞻性研究将气阴两虚与其他证候分组，考察表观遗传特征用于分类的表现。两个队列来自同一中心。 [[DOI](https://doi.org/10.1186/s13020-025-01267-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42204582/)] [[Europe PMC](https://europepmc.org/article/MED/42204582)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13214416/)]
 - [*Front Med (Lausanne)*] **失眠和胃痛患者的结构化量表如何用于辨证** 研究从 575 名失眠或胃痛患者的结构化量表建立分类模型。作者指出仍需要用独立来源的数据进行外部验证。 [[DOI](https://doi.org/10.3389/fmed.2026.1782578)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42272668/)] [[Europe PMC](https://europepmc.org/article/MED/42272668)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13248788/)]
 - [*Health Information Science and Systems*] **Wang et al. 2026: Construction and application of a traditional Chinese medicine syndrome differentiation and treatment model grounded in knowledge distillation and reinforcement learning** 王鑫宇（Xinyu Wang）、孙晓和（Xiaohe Sun）（并列）以及沈吉龙、谢佳栋、徐毅初、杨涛、程海波与胡孔法在 Health Information Science and Systems 发表研究，构建基于知识蒸馏与强化学习的中医辨证论治模型。官方摘要写明：以 GPT-4o 为教师模型对中医临床医案做知识蒸馏，生成辨证论治指令数据。 [School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine，Jiangsu Engineering Research Center for Smart Traditional Chinese Medicine Health Services，Tang Zhongying Research Center for Traditional Chinese Medicine Epidemic Diseases, Nanjing University of Chinese Medicine，The First Clinical Medical College, Nanjing University of Chinese Medicine，Jiangsu Provincial Research Institute of Chinese Medicine Schools] [[论文](https://link.springer.com/article/10.1007/s13755-026-00451-0)] [[DOI](https://doi.org/10.1007/s13755-026-00451-0)]
-- [*生物化学与生物物理进展*] **病机推理CoT监督（脾胃病）** 以病机推理思维链监督替代固定标签分类，做脾胃病症候表现识别与多维评估（《生物化学与生物物理进展》） [[论文](https://www.pibb.ac.cn/pibbcn/article/abstract/20260141)]
+- [*生物化学与生物物理进展*] **病机推理怎样影响不同评分方式下的证候识别结果** 作者用脾胃病医案训练，在妇科和心系疾病医案上测试。引入病机推理后，语义评分和专家盲评表现较好，但逐项匹配证型要素时没有稳定提升。 [[论文](https://www.pibb.ac.cn/pibbcn/article/abstract/20260141)] [[DOI](https://doi.org/10.3724/j.pibb.2026.0141)] [[期刊摘要](https://pibb.alljournals.cn/pibbcn/article/abstract/20260141)] [[数据登记](https://doi.org/10.57760/sciencedb.35044)]
 - [*arXiv*] **MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards** Jiacheng Liu、Bohan Chen、Qian Wang、Weichao Song、Fangfei Ye、Liang Zhou等 等于 2026.03.24 发表在 arXiv 的中医药研究论文（开放获取），围绕“MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time… [[论文](https://arxiv.org/abs/2603.23445)] [[arXiv](https://arxiv.org/abs/2603.23445)] [[PDF](https://arxiv.org/pdf/2603.23445v1)]
 - [*Zhongguo Zhen Jiu*] **人工智能怎样进入针灸专业硕士培养** 文章讨论研究生课程与临床实践如何纳入人工智能，供课程设计参考。实际教学成效仍需另外评估。 [[DOI](https://doi.org/10.13703/j.0255-2930.20250619-k0002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42116770/)] [[Europe PMC](https://europepmc.org/article/MED/42116770)]
 - [*Artif Intell Med*] **SD-MKEK 在 TCM-SD 上评估多种知识对辨证的帮助** 研究在跨病种的 TCM-SD 数据上比较证候分类方法，重点关注不同证候间相似的症状。读结果时可核对少见证候和常见证候各占多少。 [[DOI](https://doi.org/10.1016/j.artmed.2026.103396)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41795506/)] [[Europe PMC](https://europepmc.org/article/MED/41795506)]
@@ -787,7 +787,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2025 · 40</summary>
+<summary>2025 · 41</summary>
 
 - [*Sci Rep*] **从肺纤维化病例中筛选辨证相关症状** 研究用 956 份病例，通过平均影响值筛选症状，再构建辅助分类模型。特征排序反映模型对输入的依赖。 [[DOI](https://doi.org/10.1038/s41598-025-10070-6)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41309680/)] [[Europe PMC](https://europepmc.org/article/MED/41309680)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12770560/)]
 - [*Front Pharmacol*] **数智本草平台支持哪些中医药数据分析** 论文介绍数智本草如何在网页上组织中医药数据分析。读者可先核对每项工具所需的输入、分析结果与软件版本，再决定是否适合自己的资料。 [[DOI](https://doi.org/10.3389/fphar.2025.1698202)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41333020/)] [[Europe PMC](https://europepmc.org/article/MED/41333020)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12665764/)]
@@ -798,6 +798,7 @@ NER、关系抽取、BERT 类编码器
 - [*JMIR Med Inform*] **寒热分类如何比较中医信息和常规检查的贡献** 研究在病毒性肺炎寒热证分类中比较八种算法，对照只用中医特征、只用常规信息和合用两组信息的结果。 [[DOI](https://doi.org/10.2196/64725)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40669043/)] [[Europe PMC](https://europepmc.org/article/MED/40669043)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12286567/)]
 - [*Sci Rep*] **8,078 份病历上的溃疡性结肠炎证候预测** 作者用北京中医药大学东方医院 2006 至 2019 年的病历比较集成模型及解释方法。病历条数不能直接当作独立患者数。 [[DOI](https://doi.org/10.1038/s41598-025-04824-5)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40593010/)] [[Europe PMC](https://europepmc.org/article/MED/40593010)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12217345/)]
 - [*OSF Registries*] **综述注册方案 · 心血管疾病研究中的人工智能舌诊** 计划系统整理人工智能舌诊在心血管疾病研究中的应用，核查各项研究如何评价性能和方法质量。当前记录用于对照综述计划与日后发表的结果。 [[DOI](https://doi.org/10.17605/osf.io/uwp45)] [[注册页](https://osf.io/uwp45/)]
+- [*Systems Science & Control Engineering*] **用模糊规则描述肝系证候的程度** 研究用神经模糊推理方法，根据症状估计六类肝系证候的程度。ScienceDB 将第二版数据登记为论文补充材料。 [[DOI](https://doi.org/10.1080/21642583.2025.2507261)] [[文章](https://www.tandfonline.com/doi/full/10.1080/21642583.2025.2507261)] [[配套数据](https://doi.org/10.57760/sciencedb.22083)]
 - [*Digital Chinese Medicine*] **DeepSeek empowering traditional Chinese medicine: driving the intelligent innovation of traditional medicine** Junfeng YAN 等于 2025.03 发表在 Digital Chinese Medicine 的中医药研究论文，围绕“DeepSeek empowering traditional Chinese medicine: driving the intelligent innovation of traditional medicine”展开系统研究与… [[DOI](https://doi.org/10.1016/j.dcmed.2025.03.001)]
 - [*Zhongguo Zhen Jiu*] **以手太阴肺经为例构建穴位解剖本体** 作者参考人体解剖学基础模型和中医药学语言系统，以手太阴肺经穴位示范如何记录解剖实体及其属性。示例范围限于这条经脉。 [[DOI](https://doi.org/10.13703/j.0255-2930.20241223-k0004)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40369928/)] [[Europe PMC](https://europepmc.org/article/MED/40369928)]
 - [*PLoS ONE*] **Li 等：计算机与手法选穴辅助膝骨关节炎物理治疗的随机对照试验方案** Li、Ahmad 通讯等发表的 STUDY PROTOCOL，比较 Acugraph 计算机选穴与手法选穴作为轻度至中度膝骨关节炎物理治疗辅助手段。计划纳入 50 例、12 次疗程。这是方案而不是试验结果，正文没有报告任何实测结局。本站综述 surv-acupoint-cad 已提示勿把该文献当成已完成试验。 [马来西亚国民大学健康科学学院康复与特殊需要研究中心物理治疗项目，Grand Care Rehab Seremban（物理治疗与针灸）] [[DOI](https://doi.org/10.1371/journal.pone.0313761)] [[论文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313761)]

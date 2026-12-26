@@ -1069,9 +1069,9 @@ survey-key-tech-tcm-llm:
 gat-llm-tcm-prescription:
   summary_en: Intelligent TCM prescription generation combining graph attention networks with LLMs (formally published in KSII TIIS).
 pathogenesis-cot:
-  name_en: Pathogenesis-reasoning CoT supervision for spleen-stomach disorders
+  name_en: 'Pathogenesis Reasoning Chain-of-thought Supervision for Large Language Models: Syndrome Manifestation Recognition and Multidimensional Evaluation in Spleen-stomach Disorders'
   venue_en: Progress in Biochemistry and Biophysics
-  summary_en: Pathogenesis-reasoning chain-of-thought supervision replacing fixed-label classification for spleen-stomach disease syndrome recognition and multi-dimensional evaluation (Prog. Biochem. Biophys.).
+  summary_en: The authors trained on spleen–stomach cases and tested transfer to gynecological and cardiac cases. Semantic ratings and blinded expert reviews improved more consistently than exact element matching.
 ds-hsq-td:
   name_en: HSQ-TD · Health Qigong instruction data
   summary_en: The deposit describes 57,843 qigong instruction examples. Check the terms for source textbooks and articles separately from the dataset.
@@ -1969,7 +1969,7 @@ ds-tcm-qa-sdb:
   summary_en: The record lists a QA collection, supporting knowledge resources and experimental results. Access is restricted. Check the version available for research.
 ds-prcot-syndrome:
   name_en: Pattern identification data with rationales on disease mechanisms
-  summary_en: The record describes structured cases, reference pattern labels and model predictions for studying reasoning and pattern recognition. The files are restricted.
+  summary_en: Three restricted CSV files cover predictions for 700 samples, 5,400 sample–model evaluation rows and a summary. Some predictions are missing.
 ds-cn-article-llm-index:
   name_en: Chinese medical literature indexing test for four models
   summary_en: Key-information extraction and summary scores from four large models on 100 Chinese medical research articles.
@@ -7392,7 +7392,7 @@ ds-constitution-tap-measures:
   summary_en: Companion data for the 2019 study of combined indices. The landing page offers downloads while registry metadata retains an embargo flag. Raw audio, images and waveforms are unconfirmed.
 ds-liver-symptoms-syndromes:
   name_en: Liver disease symptoms and TCM patterns
-  summary_en: The depositor reports 11,250 diagnostic records across separate symptom and pattern sheets. Verify how rows link across sheets before counting distinct people.
+  summary_en: The same authors describe 11,250 records on two sheets. Mendeley Data v1 lists CC BY 4.0 and ScienceDB V2 lists CC BY-NC 4.0. File identity remains unverified.
 ds-cwf-validation:
   name_en: CWF validation subset for symptoms, diseases and herbs
   summary_en: The public deposit is a validation subset with coded symptoms, diseases and herbs. The authors require an academic request for the full dataset and graph. The collection size is not the download size.
@@ -10669,3 +10669,9 @@ paper-pmid-42368280:
 surv-pmid-40687718:
   name_en: Application of artificial intelligence-assisted Traditional Chinese medicine formula granules in bone and joint degenerative diseases in the field of holistic health
   summary_en: Retracted on 27 January 2026. Kept out of the active index to prevent accidental reimport.
+paper-liver-evolutionary-fuzzy-2025:
+  name_en: Evolutionary fuzzy learning for Chinese medicine liver syndrome differentiation
+  summary_en: A neuro-fuzzy approach estimates the degree of six liver patterns from symptom features. ScienceDB registers version 2 as a supplement to this paper.
+ds-idmm:
+  name_en: Integrated Database of Materia Medica (IDMM)
+  summary_en: IDMM compares materials by taxonomic origin and medicinal part in China, Japan, South Korea, Thailand and India. Selected entries include images or chromatograms. AgreementPred supplies confidence-ranked compound categories.

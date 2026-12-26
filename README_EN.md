@@ -2,12 +2,12 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,319 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,321 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1109](wiki/Papers.md) · [Surveys 234](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 474](wiki/Datasets_EN.md) · [Versions and access 474](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 1110](wiki/Papers.md) · [Surveys 234](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 475](wiki/Datasets_EN.md) · [Versions and access 475](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 151](wiki/Models.md) · [TCM checkpoints 57](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 616](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
@@ -306,7 +306,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1109 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1110 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (115)
@@ -315,7 +315,7 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 - **Extraction / PLM** (16)
 - **Evaluation** (120)
 - **Platforms / tools** (12)
-- **Other methods** (178)
+- **Other methods** (179)
 - **Before LLMs** (452)
 
 
@@ -326,9 +326,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 474 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 475 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (67) · Formula / extract databases (59) · Clinical structured / prescription sets (27) · General Chinese medical data (15) · East Asian traditional medicine (143) · Books / pretraining corpora (27) · Benchmarks (58) · Exam datasets (11) · Instruction / dialogue datasets (24) · Knowledge graphs (36) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (67) · Formula / extract databases (59) · Clinical structured / prescription sets (27) · General Chinese medical data (15) · East Asian traditional medicine (144) · Books / pretraining corpora (27) · Benchmarks (58) · Exam datasets (11) · Instruction / dialogue datasets (24) · Knowledge graphs (36) · Other (4) · Retrieval training corpora (3)
 
 
 </details>

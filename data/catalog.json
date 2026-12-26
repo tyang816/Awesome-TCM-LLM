@@ -669,7 +669,10 @@
       "date": "2026.04.21",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-37324451"
+      ]
     },
     {
       "id": "tonguevlm",
@@ -1010,7 +1013,10 @@
       "date": "2026.04.09",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "kdc-ner",
@@ -1189,7 +1195,12 @@
       "date": "2026.02.11",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "surv-ren2025",
+        "paper-pmid-40082443",
+        "sdt-thinking-llm"
+      ]
     },
     {
       "id": "plant-mllm-bench",
@@ -1640,7 +1651,16 @@
       "date": "2025.03.08",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "surv-li2026-llm-tcm-knowledge-practice",
+        "dfglm-tcm",
+        "surv-meng2025",
+        "medchatzh",
+        "paper-pmid-41436487",
+        "paper-pmid-40669043",
+        "surv-pmid-42388248"
+      ]
     },
     {
       "id": "tcm-ladder",
@@ -2682,7 +2702,12 @@
       "date": "2025.06.20",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "medchatzh",
+        "tcm-exam-llm-eval",
+        "paper-pmid-41436487"
+      ]
     },
     {
       "id": "gen-syndi",
@@ -2832,7 +2857,28 @@
         "hf-medchatzh",
         "person-fan-guisheng",
         "person-tang-yun",
-        "person-yu-huiqun"
+        "person-yu-huiqun",
+        "surv-li2026-llm-tcm-knowledge-practice",
+        "dfglm-tcm",
+        "jinsanzhen-kg",
+        "surv-han2026",
+        "surv-guo2026-ai-multimodal-tcm",
+        "surv-wang2026-tcm-rd-ai",
+        "surv-xiang2025-kg-classics",
+        "paper-pmid-41070078",
+        "surv-meng2025",
+        "surv-xu2026",
+        "sdt-thinking-llm",
+        "surv-shataer2025",
+        "paper-pmid-40176367",
+        "surv-pmid-40099393",
+        "tcm-kllama",
+        "surv-wangl2025",
+        "surv-ren2025",
+        "surv-hong2025-ml-jpa",
+        "surv-pmid-42388248",
+        "surv-pmid-40486280",
+        "paper-pmid-38974044"
       ],
       "authors": [
         "Yang Tan",
@@ -3153,7 +3199,13 @@
       "year_basis": "期刊题录年。首发时间另查出版方。",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "tcm-kllama",
+        "surv-ren2025",
+        "surv-xiang2025-kg-classics",
+        "medchatzh"
+      ]
     },
     {
       "id": "bigdatatcm",
@@ -5057,7 +5109,16 @@
       "year_basis": "期刊题录年。首发时间另查出版方。",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-wangl2025",
+        "surv-meng2025",
+        "surv-shataer2025",
+        "surv-pmid-40709042",
+        "surv-ren2025",
+        "medchatzh",
+        "surv-tcm-xai"
+      ]
     },
     {
       "id": "surv-yao2026",
@@ -5122,7 +5183,10 @@
       "article_number": "101406",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "surv-chens2026",
@@ -5258,7 +5322,18 @@
       "article_number": "e12658",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "dfglm-tcm",
+        "surv-han2026",
+        "surv-wang2026-tcm-rd-ai",
+        "medchatzh",
+        "chest-bi-fhir",
+        "surv-tcm-xai",
+        "tcm-exam-llm-eval",
+        "surv-pmid-43078680",
+        "surv-pmid-42388248"
+      ]
     },
     {
       "id": "surv-chen2025",
@@ -5341,7 +5416,13 @@
       "date": "2025.06.18",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "surv-han2026",
+        "surv-pmid-33763147",
+        "medchatzh",
+        "surv-tcm-xai"
+      ]
     },
     {
       "id": "surv-zhang2025",
@@ -5404,7 +5485,13 @@
       "date": "2025.09.13",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-han2026",
+        "medchatzh",
+        "surv-pmid-34931589",
+        "tcm-kllama"
+      ]
     },
     {
       "id": "surv-wangl2025",
@@ -5445,7 +5532,15 @@
       "date": "2025.01.01",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "surv-han2026",
+        "surv-pmid-37246728",
+        "medchatzh",
+        "surv-pmid-35765020",
+        "survey-pmid-38464717",
+        "surv-yu2026-medcomm-ai-nano"
+      ]
     },
     {
       "id": "surv-yip2025",
@@ -8415,20 +8510,43 @@
       "id": "pathogenesis-cot",
       "name": "病机推理CoT监督（脾胃病）",
       "year": 2026,
-      "date": "2026.05",
-      "summary_zh": "以病机推理思维链监督替代固定标签分类，做脾胃病症候表现识别与多维评估（《生物化学与生物物理进展》）",
+      "date": "2026.05.07",
+      "summary_zh": "作者用脾胃病医案训练，在妇科和心系疾病医案上测试。引入病机推理后，语义评分和专家盲评表现较好，但逐项匹配证型要素时没有稳定提升。",
       "tags": [
         "cot",
         "syndrome"
       ],
       "links": {
-        "论文": "https://www.pibb.ac.cn/pibbcn/article/abstract/20260141"
+        "论文": "https://www.pibb.ac.cn/pibbcn/article/abstract/20260141",
+        "DOI": "https://doi.org/10.3724/j.pibb.2026.0141",
+        "期刊摘要": "https://pibb.alljournals.cn/pibbcn/article/abstract/20260141",
+        "数据登记": "https://doi.org/10.57760/sciencedb.35044"
       },
       "doi": "10.3724/j.pibb.2026.0141",
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-03",
-      "venue": "生物化学与生物物理进展"
+      "verified_at": "2026-12-27",
+      "venue": "生物化学与生物物理进展",
+      "title_zh": "病机推理怎样影响不同评分方式下的证候识别结果",
+      "paper_title": "Pathogenesis Reasoning Chain-of-thought Supervision for Large Language Models: Syndrome Manifestation Recognition and Multidimensional Evaluation in Spleen-stomach Disorders",
+      "first_author": "Shu-Han Yang",
+      "authors": [
+        "Shu-Han Yang",
+        "Yu-Xin Hu",
+        "Xin-Yu Yu",
+        "Yu-Ying Tu",
+        "Yi-Chang Zang",
+        "Pan-Fei Li"
+      ],
+      "volume": "53",
+      "issue": "5",
+      "pages": "1240-1263",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Journal abstract and metadata reviewed. The ScienceDB data record has restricted access.",
+      "related_ids": [
+        "ds-prcot-syndrome"
+      ]
     },
     {
       "id": "ds-hsq-td",
@@ -9846,7 +9964,15 @@
       "article_number": "101157",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-wang2026-tcm-rd-ai",
+        "surv-pmid-37246728",
+        "survey-pmid-38464717",
+        "medchatzh",
+        "surv-qi2026-tcm-ml-screening",
+        "surv-tcm-xai"
+      ]
     },
     {
       "id": "surv-xiang2025-kg-classics",
@@ -9888,7 +10014,10 @@
       "issue": "1",
       "article_number": "168",
       "related_ids": [
-        "paper-pmid-33631381"
+        "paper-pmid-33631381",
+        "dfglm-tcm",
+        "medchatzh",
+        "surv-pmid-43078680"
       ],
       "year_basis": "期刊题录年。首发时间另查出版方。",
       "date": "2025.10.07"
@@ -17811,20 +17940,25 @@
       "year": 2026,
       "venue": "ScienceDB",
       "section": "评测基准",
-      "summary_zh": "比较病机推理与证候标注的数据，包含结构化病案、参考标签和模型预测。登记页公开，数据访问受限。",
+      "summary_zh": "登记页列出三份 CSV 文件。预测表有 700 个样本，评价表有 5,400 行，每行对应一个样本和一个模型，另有汇总表。个别预测缺失，数据受限。",
       "tags": [
         "benchmark"
       ],
       "links": {
-        "数据集": "https://doi.org/10.57760/sciencedb.35044"
+        "数据集": "https://doi.org/10.57760/sciencedb.35044",
+        "登记页": "https://www.scidb.cn/detail?dataSetId=8af69e996c4f47b1b51714859a1bcbe1",
+        "研究说明": "https://doi.org/10.3724/j.pibb.2026.0141"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "source_revision": "10.57760/sciencedb.35044",
       "access": "restricted",
       "license_note": "Restricted access in the registry. No separate reuse licence confirmed.",
-      "access_checked_at": "2026-12-26",
-      "version": "V1"
+      "access_checked_at": "2026-12-27",
+      "version": "V1",
+      "related_ids": [
+        "pathogenesis-cot"
+      ]
     },
     {
       "id": "ds-cn-article-llm-index",
@@ -18951,7 +19085,18 @@
       "date": "2026.07.14",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-hong2025-ml-jpa",
+        "surv-ren2025",
+        "paper-pmid-40669043",
+        "paper-pmid-40082443",
+        "paper-pmid-41436487",
+        "surv-wang2026-tcm-rd-ai",
+        "survey-pmid-38464717",
+        "surv-shataer2025",
+        "surv-han2026"
+      ]
     },
     {
       "id": "ds-tcm4nsclc",
@@ -20089,7 +20234,9 @@
       "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
       "article_number": "1759773",
       "related_ids": [
-        "paper-pmid-33631381"
+        "paper-pmid-33631381",
+        "surv-ren2025",
+        "paper-pmid-40082443"
       ],
       "year_basis": "期刊题录年。首发时间另查出版方。",
       "date": "2026.08.12"
@@ -33438,7 +33585,16 @@
       "date": "2026.01.08",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-hong2025-ml-jpa",
+        "surv-pmid-37246728",
+        "surv-ren2025",
+        "survey-pmid-38464717",
+        "surv-pmid-40099393",
+        "medchatzh",
+        "surv-tcm-xai"
+      ]
     },
     {
       "id": "graphrag-tcm",
@@ -35096,7 +35252,8 @@
       "paper_title": "LEAF: benchmarking multiobjective evolutionary feature selection over large language model–extracted symptoms for interpretable Traditional Chinese Medicine respiratory syndrome differentiation",
       "related_ids": [
         "ds-tcm-sd",
-        "ds-leaf-tcm-features"
+        "ds-leaf-tcm-features",
+        "paper-pmid-40082443"
       ],
       "pmid": "43017127",
       "first_author": "Xuanhang Luo",
@@ -37461,7 +37618,11 @@
       "article_number": "1567",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-hong2025-ml-jpa",
+        "paper-pmid-40082443"
+      ]
     },
     {
       "id": "surv-yangm2026-herb-recommend",
@@ -40096,7 +40257,13 @@
       "article_number": "e70596",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-40082443",
+        "surv-wangl2025",
+        "surv-pmid-33763147",
+        "survey-pmid-38464717"
+      ]
     },
     {
       "id": "surv-zhong2026-oculomics",
@@ -42230,7 +42397,14 @@
       "article_number": "54",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-pmid-37246728",
+        "surv-pmid-33763147",
+        "survey-pmid-38464717",
+        "medchatzh",
+        "surv-pmid-43078680"
+      ]
     },
     {
       "id": "arxiv-chen2026-syndrome-synergy-safety",
@@ -42414,7 +42588,12 @@
       "year_basis": "期刊题录年。首发时间另查出版方。",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "medchatzh",
+        "tcm-kllama",
+        "paper-pmid-40082443"
+      ]
     },
     {
       "id": "mr-wang2026-tcm-llm-eval",
@@ -51252,7 +51431,11 @@
       "date": "2024.09.10",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-pmid-35765020",
+        "survey-pmid-38464717"
+      ]
     },
     {
       "id": "paper-pmid-39165116",
@@ -51366,10 +51549,36 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3389/fphar.2023.1147677",
-        "Europe PMC": "https://europepmc.org/article/MED/37324451"
+        "Europe PMC": "https://europepmc.org/article/MED/37324451",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37324451/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10264574/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "37324451",
+      "paper_title": "The construction of a TCM knowledge graph and application of potential knowledge discovery in diabetic kidney disease by integrating diagnosis and treatment guidelines and real-world clinical data",
+      "authors": [
+        "Xiaoliang Zhao",
+        "Yifei Wang",
+        "Penghui Li",
+        "Julia Xu",
+        "Yao Sun",
+        "Moyan Qiu",
+        "Guoming Pang",
+        "Tiancai Wen"
+      ],
+      "first_author": "Xiaoliang Zhao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "article_number": "1147677",
+      "date": "2023.05.31",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-42889100",
+        "tcm-diffrag"
+      ]
     },
     {
       "id": "paper-pmid-36053574",
@@ -52069,7 +52278,10 @@
       "date": "2025.01.23",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-pmid-35765020"
+      ]
     },
     {
       "id": "hf-zhiwei-tcm-08b",
@@ -53191,7 +53403,10 @@
       "article_number": "1605212",
       "date": "2025.07.10",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-han2026"
+      ]
     },
     {
       "id": "surv-pmid-41508193",
@@ -53728,7 +53943,10 @@
       "article_number": "e70016",
       "date": "2025.06.01",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "paper-pmid-38875060",
@@ -55453,7 +55671,13 @@
       "pages": "353-384",
       "date": "2025.03.18",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-wang2026-tcm-rd-ai",
+        "surv-pmid-34931589",
+        "surv-pmid-37246728",
+        "medchatzh"
+      ]
     },
     {
       "id": "paper-pmid-40328017",
@@ -55515,7 +55739,14 @@
       "issue": "8",
       "pages": "2850-2864",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-guo2026-ai-multimodal-tcm",
+        "surv-wang2026-tcm-rd-ai",
+        "surv-pmid-40099393",
+        "surv-wangl2025",
+        "surv-hong2025-ml-jpa"
+      ]
     },
     {
       "id": "surv-pmid-39588057",
@@ -55554,7 +55785,11 @@
       "pages": "5397-5414",
       "date": "2024.11.19",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38974044",
+        "surv-pmid-34931589"
+      ]
     },
     {
       "id": "paper-pmid-39278905",
@@ -55632,7 +55867,15 @@
       "issue": "1",
       "pages": "91-131",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-meng2025",
+        "surv-pmid-40099393",
+        "surv-pmid-39588057",
+        "surv-pmid-41232152",
+        "paper-pmid-42272668",
+        "paper-pmid-41377689"
+      ]
     },
     {
       "id": "paper-pmid-35003231",
@@ -55720,7 +55963,12 @@
       "article_number": "6656053",
       "date": "2021.03.06",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-guo2026-ai-multimodal-tcm",
+        "surv-shataer2025",
+        "surv-yu2026-medcomm-ai-nano"
+      ]
     },
     {
       "id": "paper-pmid-31662790",
@@ -55891,7 +56139,12 @@
       "article_number": "196",
       "date": "2025.11.21",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "survey-pmid-30949431",
+        "surv-pmid-37559828",
+        "survey-pmid-28664042"
+      ]
     },
     {
       "id": "paper-pmid-39163187",
@@ -56044,7 +56297,12 @@
       "article_number": "20552076231191044",
       "date": "2023.01.01",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "survey-pmid-30949431",
+        "survey-pmid-28916930",
+        "surv-pmid-41267018"
+      ]
     },
     {
       "id": "paper-pmid-36993786",
@@ -56349,7 +56607,10 @@
       "article_number": "1959255",
       "date": "2026.08.28",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-41232152"
+      ]
     },
     {
       "id": "surv-pmid-41232152",
@@ -56389,7 +56650,12 @@
       "volume": "171",
       "article_number": "103300",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-35765020",
+        "surv-pmid-34931589",
+        "surv-pmid-42729912"
+      ]
     },
     {
       "id": "paper-pmid-42365420",
@@ -56938,7 +57204,15 @@
       "article_number": "80",
       "date": "2022.06.28",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-wangl2025",
+        "survey-pmid-32908491",
+        "surv-pmid-39315188",
+        "surv-pmid-39944111",
+        "surv-pmid-41232152",
+        "surv-pmid-40486280"
+      ]
     },
     {
       "id": "paper-pmid-34190449",
@@ -58529,18 +58803,40 @@
       "doi": "10.17632/pxz9nmhhy9.1",
       "source_revision": "1",
       "access": "open",
-      "license_note": "CC BY 4.0 per repository metadata.",
-      "summary_zh": "发布页列出 11,250 条诊断记录，症状和证候分别放在两张工作表。复用前需要确认两表如何关联，记录数不能直接作患者数。",
+      "license_note": "Mendeley Data v1 lists CC BY 4.0. ScienceDB V2 lists CC BY-NC 4.0. Apply the terms of the specific deposit. File identity is unverified.",
+      "summary_zh": "Mendeley Data 与 ScienceDB 同题同作者，均报告 11,250 条记录，症状和证候分置两表。前者第 1 版标注 CC BY 4.0，后者 V2 标注 CC BY-NC 4.0。两个文件是否相同尚未验证。",
       "tags": [
         "clinical",
         "syndrome"
       ],
       "links": {
         "数据集": "https://data.mendeley.com/datasets/pxz9nmhhy9/1",
-        "DOI": "https://doi.org/10.17632/pxz9nmhhy9.1"
+        "DOI": "https://doi.org/10.17632/pxz9nmhhy9.1",
+        "ScienceDB V2": "https://doi.org/10.57760/sciencedb.22083",
+        "V2 配套论文": "https://doi.org/10.1080/21642583.2025.2507261"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "access_checked_at": "2026-12-27",
+      "repository_versions": [
+        {
+          "repository": "Mendeley Data",
+          "version": "1",
+          "doi": "10.17632/pxz9nmhhy9.1",
+          "license": "CC BY 4.0",
+          "verified_at": "2026-12-27"
+        },
+        {
+          "repository": "ScienceDB",
+          "version": "V2",
+          "doi": "10.57760/sciencedb.22083",
+          "license": "CC BY-NC 4.0",
+          "verified_at": "2026-12-27"
+        }
+      ],
+      "related_ids": [
+        "paper-liver-evolutionary-fuzzy-2025"
+      ]
     },
     {
       "id": "ds-cwf-validation",
@@ -62932,7 +63228,10 @@
       "pages": "172-198",
       "date": "2021.12.01",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "survey-pmid-28664042"
+      ]
     },
     {
       "id": "paper-pmid-36752014",
@@ -63079,7 +63378,12 @@
       "pages": "47-63",
       "date": "2022.01.01",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "survey-pmid-28664042",
+        "survey-pmid-30949431",
+        "survey-pmid-28916930"
+      ]
     },
     {
       "id": "paper-pmid-41182266",
@@ -63361,7 +63665,10 @@
       "article_number": "8871712",
       "date": "2020.08.24",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-35765020"
+      ]
     },
     {
       "id": "survey-pmid-40491254",
@@ -63490,7 +63797,17 @@
       "article_number": "1181183",
       "date": "2024.02.23",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-guo2026-ai-multimodal-tcm",
+        "surv-wang2026-tcm-rd-ai",
+        "surv-wangl2025",
+        "surv-hong2025-ml-jpa",
+        "surv-tcm-xai",
+        "surv-yu2026-medcomm-ai-nano",
+        "surv-pmid-39315188",
+        "surv-pmid-40486280"
+      ]
     },
     {
       "id": "paper-pmid-38274445",
@@ -65326,7 +65643,11 @@
       "pages": "99-121",
       "date": "2017.01.01",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-37559828",
+        "survey-pmid-35997110"
+      ]
     },
     {
       "id": "survey-pmid-30949431",
@@ -65365,7 +65686,13 @@
       "issue": "1",
       "pages": "42-56",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-37559828",
+        "surv-pmid-41267018",
+        "survey-pmid-28664042",
+        "survey-pmid-35997110"
+      ]
     },
     {
       "id": "paper-pmid-28137520",
@@ -65943,7 +66270,13 @@
       "pages": "13-20",
       "date": "2012.10.05",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-41267018",
+        "survey-pmid-30949431",
+        "survey-pmid-35997110",
+        "survey-pmid-37724302"
+      ]
     },
     {
       "id": "survey-pmid-27314975",
@@ -78489,7 +78822,8 @@
       "verified_at": "2026-12-27",
       "status": "published",
       "related_ids": [
-        "person-khu-chae-younbyoung"
+        "person-khu-chae-younbyoung",
+        "medchatzh"
       ],
       "year_basis": "期刊题录年。首发时间另查出版方。",
       "date": "2025.09.24",
@@ -89602,7 +89936,11 @@
       "related_ids": [
         "paper-pmid-40082443",
         "person-zhu-yan",
-        "ds-tcmeval-pa"
+        "ds-tcmeval-pa",
+        "surv-tcm-xai",
+        "sdt-thinking-llm",
+        "tcm-kllama",
+        "surv-pmid-42388248"
       ],
       "date": "2025.12.23"
     },
@@ -89651,7 +89989,17 @@
       "related_ids": [
         "paper-pmid-41436487",
         "person-zhu-yan",
-        "ds-tcmeval-sdt"
+        "ds-tcmeval-sdt",
+        "surv-li2026-llm-tcm-knowledge-practice",
+        "leaf-tcm",
+        "surv-qi2026-tcm-ml-screening",
+        "chest-bi-fhir",
+        "surv-tcm-xai",
+        "tcm-exam-llm-eval",
+        "surv-yu2026-medcomm-ai-nano",
+        "surv-pmid-42388248",
+        "paper-pmid-41377689",
+        "paper-pmid-42368280"
       ]
     },
     {
@@ -91455,7 +91803,10 @@
       "date": "2026.03.16",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "ds-idmm"
+      ]
     },
     {
       "id": "paper-pmid-41953557",
@@ -91535,7 +91886,10 @@
       "date": "2025.12.24",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-32713918"
+      ]
     },
     {
       "id": "paper-pmid-36360781",
@@ -91619,7 +91973,11 @@
       "date": "2020.07.21",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-41445003",
+        "surv-pmid-24701241"
+      ]
     },
     {
       "id": "surv-pmid-24701241",
@@ -91663,7 +92021,10 @@
       "date": "2014.02.20",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-32713918"
+      ]
     },
     {
       "id": "paper-pmid-27314865",
@@ -91791,7 +92152,10 @@
       "date": "2026.05.26",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-pmid-34931589"
+      ]
     },
     {
       "id": "paper-pmid-42415497",
@@ -91956,7 +92320,12 @@
       "date": "2026.11.04",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "surv-ren2025",
+        "surv-guo2026-ai-multimodal-tcm",
+        "surv-xiang2025-kg-classics"
+      ]
     },
     {
       "id": "paper-pmid-40593010",
@@ -92077,7 +92446,11 @@
       "date": "2025.07.16",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-tcm-xai",
+        "tcm-kllama"
+      ]
     },
     {
       "id": "paper-pmid-40964125",
@@ -92171,7 +92544,14 @@
       "date": "2026.06.27",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "tcm-kllama",
+        "surv-ren2025",
+        "paper-pmid-40082443",
+        "paper-pmid-41436487",
+        "medchatzh"
+      ]
     },
     {
       "id": "paper-pmid-41377689",
@@ -92226,7 +92606,11 @@
       "date": "2025.11.25",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-pmid-34931589",
+        "paper-pmid-40082443"
+      ]
     },
     {
       "id": "surv-pmid-40486280",
@@ -92268,7 +92652,12 @@
       "date": "2025.02.21",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "related_ids": [
+        "survey-pmid-38464717",
+        "surv-pmid-35765020",
+        "medchatzh"
+      ]
     },
     {
       "id": "paper-pmid-38974044",
@@ -92307,7 +92696,11 @@
       "date": "2024.06.21",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "surv-pmid-39588057",
+        "medchatzh"
+      ]
     },
     {
       "id": "paper-pmid-42889100",
@@ -92342,7 +92735,10 @@
       "date": "2026.10.01",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-37324451"
+      ]
     },
     {
       "id": "paper-pmid-42884426",
@@ -92419,7 +92815,79 @@
       "date": "2026.06.12",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-40082443"
+      ]
+    },
+    {
+      "id": "paper-liver-evolutionary-fuzzy-2025",
+      "type": "resource",
+      "name": "Evolutionary fuzzy learning for Chinese medicine liver syndrome differentiation",
+      "paper_title": "Evolutionary fuzzy learning for Chinese medicine liver syndrome differentiation",
+      "title_zh": "用模糊规则描述肝系证候的程度",
+      "doi": "10.1080/21642583.2025.2507261",
+      "first_author": "Jia-Yu Yan",
+      "authors": [
+        "Jia-Yu Yan",
+        "Peng-Wei Zhang",
+        "Wei-Guo Sheng",
+        "Jun-Ping Shi",
+        "Wei Ni",
+        "Li Li",
+        "Yu-Jun Zheng"
+      ],
+      "volume": "13",
+      "issue": "1",
+      "article_number": "2507261",
+      "year": 2025,
+      "date": "2025.05.22",
+      "venue": "Systems Science & Control Engineering",
+      "tags": [
+        "syndrome"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Crossref lists CC BY-NC 4.0 for the published paper. ScienceDB V2 lists CC BY-NC 4.0. Mendeley Data v1 lists CC BY 4.0 separately.",
+      "links": {
+        "DOI": "https://doi.org/10.1080/21642583.2025.2507261",
+        "文章": "https://www.tandfonline.com/doi/full/10.1080/21642583.2025.2507261",
+        "配套数据": "https://doi.org/10.57760/sciencedb.22083"
+      },
+      "summary_zh": "研究用神经模糊推理方法，根据症状估计六类肝系证候的程度。ScienceDB 将第二版数据登记为论文补充材料。",
+      "related_ids": [
+        "ds-liver-symptoms-syndromes"
+      ]
+    },
+    {
+      "id": "ds-idmm",
+      "type": "dataset",
+      "name": "IDMM 跨文化本草数据库",
+      "title_zh": "按物种和药用部位查五种传统医学中的药材",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "venue": "Institute of TCM-X, Tsinghua University",
+      "summary_zh": "按物种与药用部位辨认药材，比较中国、日本、韩国、泰国和印度资料。部分条目可查照片和色谱图，化合物分类由 AgreementPred 给出预测与可信度排序。",
+      "tags": [
+        "kg",
+        "herb"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public website and download page. The provider requests citation and directs licensing questions to the institute. File contents and redistribution rights were not verified.",
+      "links": {
+        "数据库": "https://idmm.net/",
+        "资料来源": "https://idmm.net/about/",
+        "下载与使用说明": "https://idmm.net/download/",
+        "论文": "https://doi.org/10.1016/j.jep.2026.121533"
+      },
+      "related_ids": [
+        "paper-pmid-41850640"
+      ]
     }
   ]
 }

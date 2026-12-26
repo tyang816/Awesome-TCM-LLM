@@ -367,6 +367,14 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn(f"]({target})", first)
             body = (root / guide).read_text(encoding="utf-8")
             zh_notes, en_notes = body.split("## English\n")
+            early, = paper["preprint_history"]
+            self.assertEqual(early["source"], "https://arxiv.org/abs/2309.01114v1")
+            self.assertEqual(len(early["authors"]), 5)
+            self.assertEqual(len(paper["authors"]), 17)
+            for notes in (zh_notes, en_notes):
+                self.assertIn(early["source"], notes)
+                self.assertIn(early["title"], notes)
+                self.assertIn(paper["paper_title"], notes)
             for article in ("PMC13091288", "PMC12502320", "PMC12833950", "PMC13647801", "PMC13523272"):
                 link = f"https://pmc.ncbi.nlm.nih.gov/articles/{article}/"
                 self.assertIn(link, zh_notes)

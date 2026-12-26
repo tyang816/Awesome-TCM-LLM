@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 474 | 获取条件 Access 474 · 许可备注 Licence notes 474 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 475 | 获取条件 Access 475 · 许可备注 Licence notes 475 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 151 | HF 目录 46 条，46 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 249 | 同族号 248 | 族号待查 1 |
 | [人物 · People](People.md) | 616 | 单列校方导师依据 270 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 1109 | 附代码 72 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 1110 | 附代码 72 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 234 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 132 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -79,11 +79,12 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 32</summary>
+<summary>使用前需核对发布页 · Check with the provider · 33</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
 | FreqYOLO 舌苔目标检测代码与图像资料 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)] |
+| 按物种和药用部位查五种传统医学中的药材 | 2026-12-27 |  [[数据库](https://idmm.net/)] [[资料来源](https://idmm.net/about/)] [[下载与使用说明](https://idmm.net/download/)] [[论文](https://doi.org/10.1016/j.jep.2026.121533)] |
 | 韩医药与古文献问答集 · 模型卡统计 | 2026-12-27 |  [[数据说明](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] |
 | MTCMB 中医多任务评测基准（知识/推理/安全） | — |  [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)] [[数据存档](https://zenodo.org/records/20465629)] |
 | Open-CRC-TCM 结直肠癌中医多模态研究资料 | — |  [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)] |
