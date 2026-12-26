@@ -1,6 +1,6 @@
 # 论文
 
-共 612 篇，按研究方向与年份排列（领域大模型见 [[Models]]）。
+共 610 篇，按研究方向与年份排列（领域大模型见 [[Models]]）。
 
 ## Agent（27）
 
@@ -358,18 +358,17 @@ NER、关系抽取、BERT 类编码器
 - [*Journal of the American Medical Informatics Association*] **LLM 腧穴定位关系抽取** 大语言模型关系抽取案例研究：腧穴定位知识 [中国中医科学院，The University of Texas MD Anderson Cancer Center , Houston, TX 77030] [[DOI](https://doi.org/10.1093/jamia/ocae233)]
 - [*Frontiers in Artificial Intelligence*] **Evi-BERT** 中医RCT证据自动抽取的信息抽取模型开发与验证 [北京航空航天大学，北京中医药大学] [[DOI](https://doi.org/10.3389/frai.2024.1454945)]
 
-## 评测论文（90）
+## 评测论文（89）
 
 基准和考试；要下载评测集走「数据集」
 
 <details>
-<summary>2026 · 54</summary>
+<summary>2026 · 53</summary>
 
 - [*arXiv*] **Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv）** Chi-Sheng Chen、Yi-Wei Liao、Kang-Lin Hsieh、Wei-An Hou、Sheng-Chieh Huang 在 arXiv 提交《Does the Pulse Know Your Age? A Subject-Level, Covariate-Controlled Re-analysis of a Public TCM Pu… [Chi-Sheng Chen 等] [[arXiv](https://arxiv.org/abs/2612.27769)] [[PDF](https://arxiv.org/pdf/2612.27769.pdf)]
 - [*JMIR Medical Informatics*] **Wu Q 等 2026：面向中医临床医案相似病例检索的结构感知临床证据检索框架（JMIR Med Inform）** Wu Q、Lu Y、Tong X、Tang Z、Xu S（中国中医科学院中医基础理论研究所等）在 JMIR Medical Informatics 发表《A Structure-Aware Clinical Evidence Retrieval Framework for Similar-Case Search in Traditional Chinese… [中国中医科学院中医基础理论研究所，中国中医科学院中医药信息研究所] [[DOI](https://doi.org/10.2196/99934)] [[PMC](https://europepmc.org/articles/PMC13876305)]
 - **ONANAONA/provenance-tcm-graphrag** 可溯源多源 GraphRAG 中医透明问诊研究的官方代码、评测基准与实验产物仓库。 [ONANAONA] [[代码](https://github.com/ONANAONA/provenance-tcm-graphrag)]
 - [*arXiv*] **OmniTongue: A Comprehensive MLLM Benchmark for Automated Tongue Diagnosis in Traditional Chinese Medicine** 东北大学徐柳怡、郭云、李树生、张学文、钱一宁、卢安阳等提出面向中医舌诊的多模态大模型评测基准 OmniTongue。论文称其整合1351张经专家核验的舌象与21616条指令对，覆盖16个临床维度、分区标注和66个细粒度标签，用于考察多模态大模型对舌象全局与局部病理特征的理解。作者报告现有多模态大模型仍有明显差距，医学专用模型也未显示稳定的领域优势。 [Northeastern University] [[论文](https://arxiv.org/abs/2611.22652)] [[PDF](https://arxiv.org/pdf/2611.22652)]
-- [*Frontiers in Digital Health*] **Zhou 等：面向临床落地的中医大语言模型评价思考（Perspective）** Zhou、Wang、Zhang、Bai、Sun、Liu、Li 在 Frontiers in Digital Health 发表 Perspective，指出执业资格考题虽便于评测中医大模型，但不能单独证明其可支持临床推理或改善患者照护。 [中国中医科学院中医药信息研究所，北京中医药大学东方医院，国家中医药管理局监测统计中心] [[DOI](https://doi.org/10.3389/fdgth.2026.2009170)] [[论文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/full)]
 - [*Frontiers in Digital Health*] **Zhou et al. 2026: Clinically grounded evaluation of large language models for traditional Chinese medicine** Chongyun Zhou（周崇云）、Yifan Wang、Chuchu Zhang、Yichen Bai、Huajun Sun、Yang Liu 与 Haiyan Li 在 Frontiers in Digital Health 发表观点文章，讨论如何对中医大模型做有临床依据的评价。 [Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences，Dongfang Hospital, Beijing University of Chinese Medicine，Monitoring and Statistical Research Center, National Administration of Traditional Chinese Medicine] [[官方全文](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/full)] [[官方PDF](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2009170/pdf)] [[DOI](https://doi.org/10.3389/fdgth.2026.2009170)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13774122/)]
 - [*Frontiers in Medicine*] **LEAF：大模型抽取症状后的多目标进化特征选择与可解释中医呼吸系证候辨证基准（Luo 等）** Luo、Ding、Zhang、Miao、Shi 提出 LEAF 两阶段框架，在公开 TCM-SD 基准的 3,253 条记录、14 种呼吸系证候上，先用大模型抽取 35 项来自公开中医来源的症状本体，再比较 NSGA-II、SPEA2、CMOPSO、NSDE 等四种多目标进化算法做可解释特征选择。文中在三种可替换大模型里将 Qwen2。 [长春中医药大学，长春中医药大学附属医院肺病科] [[DOI](https://doi.org/10.3389/fmed.2026.1990580)] [[论文](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full)]
 - [*Medical Review*] **Wang等：Rethinking large language model evaluation in traditional Chinese medicine: toward quality-grounded standards and fine-grained assessment** Huaiyu Wang、Ji Wang、Qi Wang在Medical Review（2021）2026年第6卷第5期发表的评述（DOI 10.1515/mr-2026-0006，PMCID PMC13690056，页码435—438，电子出版日期2026-09-10）。 [北京中医药大学] [[DOI](https://doi.org/10.1515/mr-2026-0006)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13690056/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42923809/)]
@@ -493,7 +492,7 @@ NER、关系抽取、BERT 类编码器
 - [*IJACSA*] **草药智能配送聊天机器人** AI 聊天机器人驱动的智能草药配送系统 [University of the Cordilleras，Naresuan University Hospital，Catanduanes State University] [[DOI](https://doi.org/10.14569/ijacsa.2023.0140358)]
 - [*BMC Med Inform Decis Mak*] **用日语自然语言处理查询汉方用药信息** 研究以日本药局方收载的 33 个汉方制剂为对象，利用自然语言分类器把日语问题匹配到药品信息。 [[DOI](https://doi.org/10.1186/s12911-023-02230-3)] [[Europe PMC](https://europepmc.org/article/MED/37442993)]
 
-## 其他方法（102）
+## 其他方法（101）
 
 对齐、提示、专科任务
 
@@ -505,7 +504,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2026 · 68</summary>
+<summary>2026 · 67</summary>
 
 - [*BMJ Open*] **Du L 等 2026：心力衰竭患者疾病自我管理与中医药辅助治疗知信行（KAP）中国横断面研究（BMJ Open）** Du L、Ren Y、Shang H、Wang S 等发表于 BMJ Open 的中国横断面临床研究（PMC13879404），系统评估心力衰竭患者在疾病自我管理及中医药作为辅助治疗融合应用中的知识、态度与实践（KAP）现状及影响因素。 [BMJ Open] [[论文](https://doi.org/10.1136/bmjopen-2025-114428)] [[PMC](https://europepmc.org/article/PMC/PMC13879404)]
 - [*Complementary Therapies in Medicine*] **Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine）** Lee H、Park SH、Lee IS、Park SY 等（韩国圆光大学韩医学院）在 Complementary Therapies in Medicine 2026年第104卷发表《Beyond frequency: Disentangling acupoint usage and analgesic efficacy in primary dysmen… [圆光大学韩医学院] [[DOI](https://doi.org/10.1016/j.ctim.2026.103520)]
@@ -568,7 +567,6 @@ NER、关系抽取、BERT 类编码器
 - [*Expert Systems with Applications*] **针灸临床决策中的大模型补偿机制** 分析大语言模型在针灸临床决策中的补偿机制 [[DOI](https://doi.org/10.1016/j.eswa.2025.130870)]
 - [*Journal of Integrative Medicine*] **肺磨玻璃结节的中医症状风险模型** 把中医临床症状和影像进展合在一起，评估肺磨玻璃结节往后发展的风险。2026 年发表在 Journal of Integrative Medicine。 [[DOI](https://doi.org/10.1016/j.joim.2026.01.002)]
 - [*计算机科学与探索*] **王兵等：面向大模型的中医药知识增强微调研究** 王兵、李一、张兴鹏在《计算机科学与探索》发表的论文（DOI 10.3778/j.issn.1673-9418.2604012），针对中医药问答生成中通用大模型关键知识覆盖不足、语义表达不稳定的问题，提出基于知识覆盖约束（Knowledge Coverage, KC）的参数高效微调方法。 [西南石油大学，重庆市涪陵区人民政府李渡街道办事处] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2604012)] [[论文](http://fcst.ceaj.org/CN/10.3778/j.issn.1673-9418.2604012)] [[英文页](http://fcst.ceaj.org/EN/10.3778/j.issn.1673-9418.2604012)]
-- [*Chinese Medicine*] **大模型连接中医知识与临床实践** 讨论大语言模型如何把多源、隐性的中医知识和以证候为核心的临床诊疗连接起来 [杭州医学院，杭州师范大学，浙江工业大学] [[DOI](https://doi.org/10.1186/s13020-026-01489-8)]
 - [*GitHub*] **吴鞠通温病技能** 把《温病条辨》《医医病书》《吴鞠通医案》和《温热经纬》整理成温病派技能，方便和六经方证对照。仓库简介写有医案 359 案、温病方 22 首，辨证用三焦和卫气营血。 [[代码](https://github.com/jangviktor-web/wujutong)]
 - [*中医杂志*] **吴沁蔚等：面向中医辨证任务的大语言模型证型幻觉自动评测方法比较研究** 吴沁蔚、高雨竹、苟兴悦、姚俊宇、周川淦、薛正淳、徐志荣、陈新林、曹东在《中医杂志》2026年第67卷第17期（1845—1852页）发表的研究（DOI 10.13288/j.11-2166/r.2026.17.008），比较不同自动评测方法判定大语言模型中医证型幻觉的效能。 [广州中医药大学] [[DOI](https://doi.org/10.13288/j.11-2166/r.2026.17.008)] [[国家科技期刊平台](https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120261000824750)]
 - [*J Med Humanit*] **大语言模型翻译中医术语时会丢失哪些含义** 论文以气、神、风等术语说明，直接换成现代医学词汇可能丢失原文的关系和语境。适合设计古籍翻译评价问题。 [[DOI](https://doi.org/10.1007/s10912-026-10019-4)] [[Europe PMC](https://europepmc.org/article/MED/41826748)]

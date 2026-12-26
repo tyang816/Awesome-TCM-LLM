@@ -652,6 +652,9 @@ def compact_model_links(entry: dict, lang: str) -> str:
 def classify_items(items: list[dict]) -> dict[str, list[dict]]:
     buckets: dict[str, list[dict]] = defaultdict(list)
     for entry in published(items):
+        # Preserve historical IDs in JSON while counting each paper only once.
+        if entry.get("same_publication_as"):
+            continue
         kind = entry.get("type")
         tags = tags_of(entry)
         year = year_of(entry)

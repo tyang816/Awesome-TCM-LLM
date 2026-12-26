@@ -8,6 +8,7 @@ import sys
 from collections import Counter
 from datetime import date
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
@@ -63,6 +64,56 @@ ALLOWED_SECTIONS = {
 }
 
 
+def publication_doi(item: dict) -> str:
+    """Resolve the primary paper DOI, including legacy records with links only."""
+    if item.get("type") not in {"survey", "resource"}:
+        return ""
+    tags = item.get("tags") or []
+    if not isinstance(tags, list) or "course" in tags or "model" in tags:
+        return ""
+    explicit = item.get("doi")
+    if isinstance(explicit, str) and explicit.strip():
+        return explicit.strip().casefold()
+    links = item.get("links") or {}
+    if not isinstance(links, dict):
+        return ""
+    # A correction or supporting publication is not the paper's identifier.
+    for label, url in links.items():
+        if str(label).casefold() not in {"doi", "论文", "paper", "链接", "article"}:
+            continue
+        if not isinstance(url, str):
+            continue
+        try:
+            parsed = urlsplit(url)
+        except ValueError:
+            continue
+        if parsed.hostname in {"doi.org", "dx.doi.org"}:
+            doi = unquote(parsed.path.lstrip("/")).strip().casefold()
+            if doi.startswith("10.") and "/" in doi:
+                return doi
+    return ""
+
+
+def validate_publications(items: list[dict], errors: list[str]) -> None:
+    """Keep old IDs resolvable, but require one public listing per paper DOI."""
+    public = build_readme.published(items)
+    by_id = {item["id"]: item for item in public if item.get("id")}
+    seen = {}
+    for item in public:
+        item_id = item.get("id")
+        doi = publication_doi(item)
+        if "same_publication_as" in item:
+            ref = item["same_publication_as"]
+            target = by_id.get(ref) if isinstance(ref, str) else None
+            if (not doi or not target or "same_publication_as" in target
+                    or publication_doi(target) != doi):
+                errors.append(f"{item_id}: invalid same_publication_as target {ref!r}")
+        elif doi:
+            if doi in seen:
+                errors.append(f"duplicate publication DOI {doi}: {seen[doi]} and {item_id}")
+            seen[doi] = item_id
+
+
 def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> None:
     """Ensure every generated catalog view still matches build_readme.py."""
     buckets = build_readme.classify_items(catalog.get("items") or [])
@@ -111,6 +162,7 @@ def main() -> int:
         if count > 1:
             errors.append(f"duplicate id: {item_id} ({count} entries)")
 
+    validate_publications(items, errors)
     item_ids = set(ids)
     missing_i18n = sorted(
         item["id"] for item in items

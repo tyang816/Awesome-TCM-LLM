@@ -3207,6 +3207,7 @@ items:
   status: published
   verified_at: '2026-08-02'
 - id: surv-guop2026
+  same_publication_as: surv-guo2026-ai-multimodal-tcm
   name: 'Guo et al. 2026: AI 与多模态数据融合推动中医现代化'
   year: 2026
   venue: Chinese Medicine
@@ -5337,6 +5338,7 @@ items:
   - Chung Shan Medical University Hospital
   - Chung Shan Medical University
 - id: surv-pan2026-agent
+  same_publication_as: surv-pangeyan2026-tcm-llm-to-agent-lzu
   name: 从大语言模型到智能体（兰州大学学报医学版综述）
   year: 2026
   date: '2026.08'
@@ -8077,6 +8079,7 @@ items:
   status: published
   verified_at: '2026-10-21'
 - id: surv-wang2026-eval-rethink
+  same_publication_as: mr-wang2026-tcm-llm-eval
   name: 'Wang et al. 2026: 重思中医大模型评测'
   type: survey
   year: 2026
@@ -8341,6 +8344,7 @@ items:
   status: published
   verified_at: '2026-10-21'
 - id: tcm-llm-practice-cm
+  same_publication_as: surv-li2026-llm-tcm-knowledge-practice
   name: 大模型连接中医知识与临床实践
   type: resource
   year: 2026
@@ -22202,6 +22206,7 @@ items:
   status: published
   verified_at: '2026-11-13'
 - id: zhou2026-tcm-llm-eval
+  same_publication_as: zhoucy2026-tcm-llm-clinical-eval
   name: Zhou 等：面向临床落地的中医大语言模型评价思考（Perspective）
   type: resource
   year: 2026

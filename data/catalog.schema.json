@@ -61,6 +61,11 @@
           "type": "string",
           "pattern": "^[a-z0-9][a-z0-9-]*$"
         },
+        "same_publication_as": {
+          "description": "Published canonical paper ID for a retained historical record with the same DOI",
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
         "name": {
           "type": "string",
           "minLength": 1
