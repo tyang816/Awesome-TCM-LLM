@@ -13,13 +13,13 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 406 | 获取条件 Access 378 · 许可备注 Licence notes 375 | 缺访问说明 28 · 缺许可备注 31 |
+| [数据 · Data](Datasets.md) | 406 | 获取条件 Access 380 · 许可备注 Licence notes 377 | 缺访问说明 26 · 缺许可备注 29 |
 | [模型与产品 · Models](Models.md) | 148 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 187 | 同族号 186 | 族号待查 1 |
-| [人物 · People](People.md) | 601 | 单列校方导师依据 268 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 853 | 附代码 63 | 补正式版、撤稿与更正 |
+| [人物 · People](People.md) | 604 | 单列校方导师依据 268 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 864 | 附代码 63 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 228 | 保留来源与年份 | 查更新版本与检索截止日 |
-| [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
+| [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
@@ -52,12 +52,12 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 32 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 30 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-32 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+30 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 27</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 25</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
@@ -74,7 +74,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [国家中医药古籍数字图书馆](<http://www.cintcm.com/>) | `ds-ntcm-ancient-lib` |
 | [SuperTCM 中药生物文化数据库](<https://doi.org/10.1016/j.biopha.2021.112315>) | `ds-supertcm` |
 | [Sowa Rigpa Materia Medica Dataset](<https://doi.org/10.1016/j.dib.2020.106498>) | `ds-sowa-rigpa-mm` |
-| [ICD-11 传统医学病情补充章](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) | `ds-icd11-tm` |
 | [中医药知识服务平台](<https://www.tcmkb.cn/>) | `ds-tcmkb` |
 | [傣药基原植物数据库](<https://espc.cubg.cn/daim/index/index.html>) | `ds-dai-medicinal-plants` |
 | [TCMAnalyzer 中药化学信息学分析平台](<https://doi.org/10.1021/acs.jcim.7b00549>) | `ds-tcmanalyzer` |
@@ -87,7 +86,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [TCMGeneDIT 中药–基因–疾病文本挖掘库](<https://doi.org/10.1186/1472-6882-8-58>) | `ds-tcmgenedit` |
 | [KTKP Traditional Medicine](<https://koreantk.com/ktkp2014/about/introduction.page>) | `ds-ktkp-tm` |
 | [OASIS 韩国传统医学信息门户](<https://oasis.kiom.re.kr/>) | `ds-oasis-kiom` |
-| [中华医典（商业电子丛书，第6版为网页版）](<https://www.zhyd1999.com/>) | `ds-zhonghuayidian` |
 
 </details>
 

@@ -1432,13 +1432,13 @@ ds-gydc:
   summary_en: Image-and-text library of historical Chinese medical books from the Institute of Information on Traditional Chinese Medicine and its library, CACMS. The current entry is the version-4 site. Public descriptions put the holdings at roughly 2,500 to 3,000 titles from pre-Qin through the late Qing and Republican periods, with basic, advanced, and controlled-vocabulary search and image-text viewing. Access is by campus network or registration, not a public bulk download.
 ds-zhonghuayidian:
   name_en: Zhonghua Yidian · Chinese medical classics
-  summary_en: Commercial sales site (Feixiong Technology) for the Zhonghua Yidian electronic collection. The site states 1,156 classical titles and about 450 million characters, a 2000 national electronic-publication nomination, and Qiu Peiran as editorial reviewer and title writer. Edition 6 is a web version used after purchase and registration, not a public download.
+  summary_en: The publisher describes a collection of 1,156 works and about 450 million Chinese characters. Check the edition purchased. The acupuncture study used the fifth edition. Current sales figures may refer to another release.
 ds-ntcm-ancient-lib:
   name_en: National Digital Library of Chinese Medical Classics
   summary_en: Ancient-book and traditional-knowledge portal started in 2022 by the Institute of Information on Traditional Chinese Medicine, CACMS. It has halls for classical texts, Republican-era documents, and bibliographic catalogs, and links out to reading systems including Guoyi Diancang. The portal opens; full text is reached through the sub-libraries and is not a public bulk download.
 ds-icd11-tm:
   name_en: ICD-11 traditional medicine chapter
-  summary_en: Official WHO explanation of the ICD-11 supplementary chapter Traditional Medicine Conditions. The chapter is for optional dual coding of morbidity and is not used for mortality. Module I covers traditional-medicine conditions that originated in ancient China and are now used in China, Japan, Korea, and elsewhere. This page explains the chapter; the codes themselves are read in the ICD-11 browser. The page is public.
+  summary_en: WHO describes optional dual coding for morbidity. Module I covers traditional medicine conditions used in China, Japan, Korea and elsewhere. The chapter excludes mortality reporting and does not assess efficacy.
 ds-who-acupoint:
   name_en: WHO Standard Acupuncture Point Locations in the Western Pacific Region
   summary_en: WHO Regional Office for the Western Pacific standard for acupuncture point locations, published in 2008 and reprinted in 2009. The IRIS record states the surface-location method and 361 points for teaching, research, clinical service, publication, and academic exchange, and provides the English PDF. Experts from China, Japan, and Korea joined the location consensus. The record page is public.
@@ -1785,9 +1785,11 @@ ds-tcm-formula-names:
 ds-tcm-semkg-v2:
   summary_en: This graph links diseases, patterns, symptoms and herbs through node and edge tables. Compare the derived herb–efficacy deposit to trace the source of efficacy labels.
 ds-tcm-term-llm-eval:
-  summary_en: Evaluation set for using large language models as judges of TCM terminology, containing 376 contrasts from the 2022 WHO International Standard Terminologies on Traditional Chinese Medicine.
+  summary_en: Four configurations judge 376 contrasts from the 2022 WHO standard. The study uses both candidate orders and three calls per order. Two spreadsheets separate the term inventory from response-level decisions.
+  orgs_en: []
 ds-tcm-prompt-lang:
-  summary_en: 972 model responses for 18 TCM terms across six general-purpose models, three prompt languages (Chinese, English, and Malay), and three runs, with WHO 2007 and 2022 terminology references.
+  summary_en: This set contains 972 responses across 18 terms, six models, three prompt languages and three runs. Compare Chinese, English and Malay prompts for differences in Pinyin use and conceptual explanations.
+  orgs_en: []
 ds-herb-efficacy-relations:
   summary_en: Herb–efficacy links support formula label prediction. The deposit identifies the disease–pattern–symptom–herb graph v2.0 as a source of this v2.1 release.
 ds-tonguebench-2694:
@@ -1831,7 +1833,7 @@ study-automated-data:
 research-construction-traditional:
   summary_en: Prompted large language models extracted entities and relations from eight coronary-heart-disease guidelines of traditional or integrative Chinese medicine published in the past decade, producing a knowledge graph of 452 nodes and 690 relations, with BERT+CNN selected as the best intent-recognition model.
 evaluating-semantic-fidelity:
-  summary_en: For English translation of traditional Chinese medicine classics, DeepSeek exceeded Google Translate and ChatGPT-5 on BERTScore semantic fidelity to the human reference, while ChatGPT-5 produced more semantically coherent text across sentences.
+  summary_en: The authors compare semantic similarity to reference translations using BERTScore and examine cohesion across sentences. The two measures describe different features of the translated text.
 knowledge-guided-chinese-confucian:
   summary_en: The intelligent traditional Chinese medicine tutor links a large language model to a knowledge graph from the Golden Mirror of Medicine; of 125 student volunteers, 102 questionnaires were analyzed, and the integrated system produced higher immediate post-test scores than the large-language-model-only group and the self-study group.
 research-organization-application:
@@ -1857,7 +1859,7 @@ construction-knowledge-graph:
 performance-assessment-chatgpt-4:
   summary_en: The authors gave medical records of 87 metabolic-dysfunction-associated fatty-liver-disease cases treated with traditional Chinese medicine to ChatGPT-4.0, ChatGLM4, ChatGLM4 with a knowledge base, and ChatGLM3-6B, comparing syndrome differentiation, confusion of Chinese and Western concepts, and treatment-plan text.
 from:
-  summary_en: Three prompts tested how ChatGPT-4o chose among English variants for 80 TCM terms, justified its choice and responded to a change of context. The supplementary table gives item-level outputs.
+  summary_en: The authors asked ChatGPT-4o to choose, justify and reconsider an English form for a standards context. Most answers stated the choice would stand. Test repeated runs separately for stability.
 tcmrd-kg-design-development:
   summary_en: TCMRD-KG is described as the first rheumatism-specific knowledge graph built from ancient traditional Chinese medicine books, with entity labeling that combines automatic annotation by mainstream large language models and manual review.
 conveying-imagistic-thinking:
@@ -2063,7 +2065,7 @@ ds-acu-cpg:
   summary_en: Acu-CPGs organises recommendations from acupuncture guidelines in Chinese and English tables. The paper cites V1.0.0. The current archive is v1.0.1. Check the original guideline for context.
 ds-tcm-term-enzh:
   name_en: Chinese–English terminology in traditional Chinese medicine
-  summary_en: The bilingual terminology data compare translations from a textbook publisher and two international terminology sources. The version 2 deposit and its paper are linked separately.
+  summary_en: The team consolidated 16,189 records from a publisher, WHO Western Pacific and WFCMS into 8,975 terms in 56 categories. Version 2 has four listed creators. The paper lists six authors.
 ds-km-exam:
   name_en: Korean medicine examination data for healthy adults
   summary_en: The study documents a multi-year collection of Korean medicine examinations in healthy adults. The authors cite privacy restrictions and require requests to the corresponding author.
@@ -2074,7 +2076,7 @@ tcm-symptom-norm-ccis:
 tcm-symptom-fine:
   summary_en: Fine-grained extraction of nested symptom entities and relations from semi-structured TCM records, avoiding the loss from coarse labels.
 icd11-tm-snomed:
-  summary_en: Compares traditional medicine entries in ICD-11 Chapter 26 with SNOMED CT in order to build a traditional-medicine ontology.
+  summary_en: The authors compare concepts and hierarchies in the traditional medicine chapter and SNOMED CT and outline an ontology. Similar terms need not be equivalent.
 shanghan-kg:
   summary_en: Constructs a knowledge graph of the Treatise on Febrile Diseases and reports an application.
 shanghan-tinybert:
@@ -2128,7 +2130,7 @@ kampo-icd-modules:
 icd11-ch26-supplement:
   summary_en: Argues that ICD-11 Chapter 26, drawn from the WHO international standard terminologies, should keep the adopted patterns and add essential patterns that are still missing.
 pipe-11:
-  summary_en: Pattern Identification and Prescription Expert-11, a decision-support system for putting the ICD-11 traditional medicine chapter into computable pattern identification and prescription.
+  summary_en: PIPE-11 organises traditional medicine categories, patterns and prescription literature in an application. The paper describes one approach to implementing the ICD-11 chapter.
 stc-nf:
   summary_en: 'Split-then-concatenate normalization of TCM symptom terms from electronic records: 12 fine-grained semantic labels, three named-entity recognizers, and a two-stage deep-learning model.'
 syndrome-criteria-apply:
@@ -2263,7 +2265,7 @@ ds-ccmq-score:
   name_en: Scoring code for the Chinese medicine constitution questionnaire
   summary_en: SAS code, SPSS syntax, and an Excel test sheet for scoring the Constitution in Chinese Medicine Questionnaire. Released January 2021, CC BY 4.0.
 who-tcm-terms-2022:
-  summary_en: The World Health Organization's 2022 terminology standard for traditional Chinese medicine, so clinics, policy, and records can share the same concepts. The publications page offers a PDF for checking Chinese and English wording of patterns and the four examinations.
+  summary_en: The 453-page WHO terminology published in 2022 provides common definitions and English forms. Keep synonyms, context and publication year when evaluating model translations.
 wujutong-skill:
   summary_en: A warm-disease skill set drawn from Wenbing Tiaobian, Yiyi Bingshu, Wu Jutong's case records, and Wenre Jingwei, set beside six-meridian formula patterns. The repository description lists 359 cases and 22 warm-disease formulas, using sanjiao and wei-qi-ying-xue.
 aconite-tci:
@@ -2333,7 +2335,7 @@ tcm-constitution-gguf:
 tcmdata:
   summary_en: An R package for target-oriented network pharmacology and AI-assisted interpretation in traditional Chinese medicine. Current Molecular Pharmacology, 2026.
 who-wpro-tm-2007:
-  summary_en: The World Health Organization Western Pacific terminology for traditional medicine, the 2007 predecessor of the 2022 Chinese-medicine terminology. The PDF is on IRIS.
+  summary_en: The WHO Western Pacific publication dates to 2007. Its electronic ISBN is 9789290612487 with 356 numbered pages. Check regional, linguistic and subject scope before comparing later standards.
 syndrome-element-term-map:
   summary_en: Maps clinical wordings of TCM syndromes onto standard syndrome names with syndrome-element knowledge. Information Science, 2025, volume 43, issue 7.
 ds-tcm-diagcommit:
@@ -4872,7 +4874,7 @@ cracks-yolo:
 surv-wang2026-tongue-gc:
   summary_en: Wang, Li, Zhang, Shao, Gao, and Zhang systematically review AI analysis of digital tongue images for gastric cancer, precancerous gastric lesions, and related gastrointestinal disorders, searching to 10 June 2026 (PROSPERO CRD420261444857). Nine studies from 2018–2025 were included. Internally validated AUCs ranged from 0.61 to 0.99, but only three studies reported external validation, which generally showed performance drops, and calibration was rarely assessed. The authors conclude that the approach is promising but early-stage, and should be viewed as a possible adjunctive pre-endoscopic triage tool rather than a replacement for gastroscopy. The official article page was opened in this pass.
 yu2026-who-pulse-terms:
-  summary_en: 'Yu, Yap, and Amirdabbaghian compare English renderings of 49 Chinese pulse-diagnosis terms shared by the 2007 WHO Western Pacific traditional-medicine terminology standard and the 2022 WHO International Standard Terminologies on Traditional Chinese Medicine. They classify revisions as retention, expansion, or replacement: 17 terms (34.7%) were unchanged, 8 (16.3%) were expanded with additional English variants, and 24 were replaced. The study is descriptive and uses no inferential statistics. It is a terminology and standardization analysis, not a pulse-diagnosis algorithm or a clinical trial. The official BMC article page was opened in this pass.'
+  summary_en: The study compares 49 pulse terms and distinguishes retained, expanded and replaced English forms. It describes terminology change without measuring diagnostic performance.
 surv-jia2026-cdss-cvd:
   summary_en: 'Jia, Zhang, Tong and colleagues, with corresponding authors Yan Ma, Bing Li, and Huamin Zhang, review clinical decision support systems for cardiovascular disease from an integrative Chinese and Western medicine perspective in Biomedical and Environmental Sciences (2026, 39(9): 1115–1130). They discuss TCM-CDSS that combine principle–method–formula–medicinal theory, expert experience, and knowledge graphs to move from syndrome differentiation toward formula recommendation. The review notes reported improvements in prescribing and blood pressure in hypertension studies, while effects on major cardiovascular events and mortality still need further evaluation. This is a review, not a prospective trial of a new system. The official besjournal.com article page was opened in this pass (received 1 March 2026, accepted 17 August 2026, published online 20 September 2026).'
 course-hactcm-tcm-basics:
@@ -6357,7 +6359,7 @@ repo-skyfiredao-oh-my-tcmpowers-2026-e0a66c13: Open-source AI skill set and agen
 repo-zskyai-rlhgt-2026-db198eb8: Open-source RL-guided heterogeneous graph transformer (RLHGT) for ingredient-informed herb-target association prediction in TCM.
 repo-dataclinictcm-zhongyaochat-2026-2871641f: ZhongyaoChat, an open-source provenance-grounded GraphRAG platform for TCM literature mining and evidence-based QA.
 repo-pinellia7ternata-tcm-symptom-ontology-v4-10-2026-d92753b6:
-  summary_en: The bilingual ontology describes v4.10 in its manuscript and reclassifies 243 terms in v4.14. A further 92 await review. Of 2,329 alignments, 522 are exact and the remainder close matches.
+  summary_en: An early 4.5.2 deposit lists 1,758 symptom classes. Later editions have a separate registration series. Release 4.14 reclassified 243 items and noted 92 pending adjudication. State the version and mapping type.
   name_en: TCM-SO bilingual symptom ontology
 expert-trial-lu-acupuncture-and-moxibustion-treatment-on-isch-2013-55876d7e: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT01806233, 2013.03): Lu'' Acupuncture and Moxibustion Treatment on Ischemic Stroke.'
 expert-trial-effect-of-acupuncture-on-patients-with-chronic-o-2017-0d3aba46: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT03169504, 2017.05): Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial.'
@@ -6828,7 +6830,7 @@ ds-sciencedb-herbs-20:
   summary_en: This graph connects 20 commonly used Chinese medicines to functions, symptoms, patterns and diseases. The depositor invites applications for use. The registry lists a noncommercial license.
 ds-who-pulse-alignment:
   name_en: 'WHO Pulse Diagnosis Terminology Dataset: 49 Cross-Version Entries from the 2007 and 2022 WHO Standards'
-  summary_en: This research table aligns 49 pulse terms shared between the 2007 and 2022 WHO standards. It classifies English wording as retained, expanded or replaced. Refer to the original standards for normative wording.
+  summary_en: This table aligns 49 shared pulse terms across two WHO publications. Seventeen renderings were retained, eight gained variants and 24 were replaced. It records translation changes.
 ds-thai-tridhat-tongue:
   name_en: Tongue image dataset for Tri-Dhat classification in traditional Thai medicine
   summary_en: Both records describe transfer learning for three Tri-Dhat tongue categories in traditional Thai medicine. File overlap is unknown. Check for duplicates before splitting samples and compare label definitions explicitly.
@@ -8006,7 +8008,7 @@ ds-tcm-yian-structured:
   summary_en: Instruction data for extracting structured information from case histories. The October 2 record has restricted files and does not specify case counts, fields or splits.
 ds-who-terminology-80-variants:
   title_en: English translation choices for 80 WHO TCM terms
-  summary_en: Supplementary table with 80 terms from the 2007 and 2022 WHO standards, English alternatives and three model outputs covering choice, explanation and stated stability after a context change.
+  summary_en: Supplementary Table S1 lists 80 terms with candidate translations, the selection, its rationale and the stated response to a context shift. The three prompts form a sequence within a session.
 ds-sciencedb-pulse-three-patterns:
   title_en: Chinese pulse patterns in three labelled groups
   summary_en: ScienceDB reports 413 slippery, 365 wiry and 1,980 deep pulse records. Signals are normalized and class sizes differ considerably. The number of distinct participants is unspecified.
@@ -8430,7 +8432,7 @@ ds-tcm-prescription-split-audit:
   summary_en: Use the grouping manifest and evaluation splits to check overlap between original and augmented cases. Verify ethical clearance before using case data.
 ds-tcm-terminology-variation-six-models:
   title_en: Model-generated variation in TCM terminology
-  summary_en: The study embeds 80 terms with differing WHO translations in six Chinese texts. Three runs across six models allow within-model consistency and cross-model comparison.
+  summary_en: The authors chose 80 terms whose English forms changed between WHO standards, embedded them in six Chinese texts and used six models in three independent runs. The workbook supports within-model consistency checks.
 ds-tibmed-csp:
   title_en: TibMed-CSP
   summary_en: The record describes two archives covering software, checkpoints and a 4,826-record Tibetan medicine corpus. Individual records and permissions for reuse were not examined.
@@ -9040,4 +9042,82 @@ ds-tianchi-532222-abl:
   name_en: Tianchi 532222 · ABL-TCM Table 6
   title_en: Tianchi 532222 · ABL-TCM Table 6
   summary_en: For Table 6 the team reserved the last 18 training records, about a tenth by character count. Five subset selections are indexed. The auxiliary classifier used entity strings from the full training file, including held-out records.
+  orgs_en: []
+wfcms-cn-en-terms:
+  name_en: WFCMS international standard Chinese–English basic nomenclature of Chinese medicine
+  title_en: WFCMS international standard Chinese–English basic nomenclature of Chinese medicine
+  summary_en: WFCMS reports that the first edition appeared in 2007. Its 2013 notice describes the second edition review, covering 5,447 entries in 13 categories, including Pinyin and bilingual definitions.
+  orgs_en: []
+paper-tcm-terms-sciencedb-2021:
+  name_en: A dataset of Chinese-English terminology of Traditional Chinese Medicine
+  title_en: A dataset of Chinese-English terminology of Traditional Chinese Medicine
+  summary_en: The data paper documents how the terminology records were collated and consolidated. Cite the ScienceDB release separately. The bylines differ.
+  orgs_en: []
+paper-pmid-19124553:
+  name_en: 'A Milestone in Codifying the Wisdom of Traditional Oriental Medicine: TCM, Kampo, TKM, TVM-WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region'
+  title_en: 'A Milestone in Codifying the Wisdom of Traditional Oriental Medicine: TCM, Kampo, TKM, TVM-WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region'
+  summary_en: The authors describe the 2007 WHO Western Pacific glossary and how consistent terminology aids retrieval. The issue year is 2010.
+  orgs_en: []
+paper-pmid-31933225:
+  name_en: 'ICD-11: Impact on Traditional Chinese Medicine and World Healthcare Systems'
+  title_en: 'ICD-11: Impact on Traditional Chinese Medicine and World Healthcare Systems'
+  summary_en: The Hong Kong Baptist University team discusses implications of ICD-11 for reporting and research. Consult WHO for the scope of the chapter.
+  orgs_en: []
+paper-pmid-35773641:
+  name_en: Incorporation of complementary and traditional medicine in ICD-11
+  title_en: Incorporation of complementary and traditional medicine in ICD-11
+  summary_en: Examples illustrate the aims of recording traditional and conventional categories together. Check current WHO guidance for implementation.
+  orgs_en: []
+paper-pmid-21227043:
+  name_en: 'Development of international standardization of traditional Chinese medical terminologies: a review of WHO''s second conference on International Classification of Traditional Medicine held in Tokyo'
+  title_en: 'Development of international standardization of traditional Chinese medical terminologies: a review of WHO''s second conference on International Classification of Traditional Medicine held in Tokyo'
+  summary_en: Zhaoguo Li reviews the second WHO meeting in Tokyo on the International Classification of Traditional Medicine. This is a historical meeting report.
+  orgs_en: []
+person-li-zhaoguo-shnu:
+  name_en: Zhaoguo Li
+  title_en: Zhaoguo Li
+  summary_en: His work covers terminology standardisation and English translations of Chinese medical classics. A 2014 university notice identified him as a doctoral supervisor in translation. A 2020 university report discusses his teaching. Current openings are unverified.
+  orgs_en:
+  - College of Foreign Languages, Shanghai Normal University
+person-amin-amirdabbaghian-um:
+  name_en: Amin Amirdabbaghian
+  title_en: Amin Amirdabbaghian
+  summary_en: The university CV names him as principal investigator of a 2024–2027 WHO terminology study. Its doctoral supervision section lists Xiaoxia Yu and a 2026 TCM terminology translation topic. Degree completion and employment were not verified.
+  orgs_en:
+  - Faculty of Languages and Linguistics, Universiti Malaya
+person-yap-teng-teng-um:
+  name_en: Yap Teng Teng
+  title_en: Yap Teng Teng
+  summary_en: A senior lecturer in applied linguistics and multilingualism, she participates in the WHO terminology study and is corresponding author on the 49-term comparison. A repeated listing on the university project page counts once.
+  orgs_en:
+  - Faculty of Languages and Linguistics, Universiti Malaya
+tool-tcm-bo:
+  name_en: TCM-BO · bilingual body structure ontology
+  title_en: TCM-BO · bilingual body structure ontology
+  summary_en: The GitHub 1.9.17 notes list 3,683 classes and 3,117 mappings, 16 exact and 3,101 close. The Zenodo file is named for v1.2. Its contents have not been matched to that GitHub tag.
+  orgs_en: []
+protocol-acupuncture-ai-ervqs:
+  name_en: AI in acupuncture research · scoping review protocol
+  title_en: AI in acupuncture research · scoping review protocol
+  summary_en: The planned review distinguishes point localisation, procedure recognition, response prediction and subgroup analysis. It defines the scope of a review. Findings remain unverified.
+  orgs_en: []
+paper-tcm-writing-feedback:
+  name_en: LLM feedback in English writing for TCM students
+  title_en: LLM feedback in English writing for TCM students
+  summary_en: The deposit describes a 12-week writing study with 120 TCM undergraduates in two groups of 60. It compares model-assisted instruction with conventional teacher feedback. The outcome is writing performance.
+  orgs_en: []
+lecture-gu-multimodal-discourse:
+  name_en: Segmenting and annotating multimodal corpora · Yueguo Gu
+  title_en: Segmenting and annotating multimodal corpora · Yueguo Gu
+  summary_en: A conference talk by Yueguo Gu on sampling and segmenting audio and video in a study of discourse in later life. It draws ideas from traditional medicine. Treat it as a methods lecture.
+  orgs_en: []
+thesis-yin-suwen-philosophy:
+  name_en: Translating Su Wen through Chinese philosophy
+  title_en: Translating Su Wen through Chinese philosophy
+  summary_en: This thesis examines philosophical context in translations of Su Wen. The record states an embargo through 31 December 2026. Check release status with the repository.
+  orgs_en: []
+thesis-yue-neijing-register:
+  name_en: Clinical expertise and register in translating the Huangdi Neijing
+  title_en: Clinical expertise and register in translating the Huangdi Neijing
+  summary_en: The thesis examines how clinical training and register influence decisions about ambiguous expressions in the Huangdi Neijing. The record lists a 2022 issue date and 2023 deposit creation.
   orgs_en: []

@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 601 份人物档案。已单列 268 份校方导师依据，其中博士生导师 155 份、硕士生导师 113 份。每人只列一个核到的层次，可能还具备其他资格。
+共 604 份人物档案。已单列 268 份校方导师依据，其中博士生导师 155 份、硕士生导师 113 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -419,7 +419,7 @@
 
 <a name="catalog-topic-9"></a>
 
-## 上海（52）
+## 上海（53）
 
 ### 上海中医药大学（27）
 
@@ -499,6 +499,10 @@
 ### 上海工程技术大学（1）
 
 - **夏春明** 上海工程技术大学教授、博士生导师。做脉诊信息采集和四诊客观化。 [上海工程技术大学] [[主页](https://seee.sues.edu.cn/56/93/c23926a218771/page.htm)]
+
+### 上海师范大学外国语学院（1）
+
+- [*上海师范大学外国语学院*] **李照国** 长期研究中医典籍英译和术语标准化，出版《黄帝内经》等译著。2014 年高校讲座介绍其为翻译学博士生导师。2020 年上师大报道回顾了其教学与翻译工作，近期招生待查。 [上海师范大学外国语学院] [[校方报道](https://www.shnu.edu.cn/f5/a0/c16a718240/page.htm)] [[术语工作](https://www.shnu.edu.cn/66/76/c26528a616054/page.htm)] [[指导资格资料](https://www.xiyou.edu.cn/info/2105/49894.htm)] [[校友档案](https://xiaoqing.xisu.edu.cn/info/1022/1058.htm)] [[系列论文](https://pubmed.ncbi.nlm.nih.gov/26006033/)]
 
 ### 上海道生医疗科技有限公司（1）
 
@@ -1327,7 +1331,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（16）
+## 其他（18）
 
 ### Western Sydney University（6）
 
@@ -1349,6 +1353,11 @@
 
 - **何剑** 中医在线创始人、首席执行官。用名老中医课程数据推动伊尹中医大模型。 [中医在线] [[新闻](https://www.vbdata.cn/1519007974)]
 - **任毅** 中医在线首席技术官。带领团队部署并微调中医大模型。 [中医在线] [[新闻](https://www.vbdata.cn/1519007974)]
+
+### 马来亚大学语言与语言学学院（2）
+
+- [*马来亚大学语言与语言学学院*] **Amin Amirdabbaghian** 研究翻译和口译。校方履历列其为 2024 至 2027 年 WHO 中医术语标准化研究项目负责人。博士指导栏目列出 Xiaoxia Yu 的中医术语翻译课题，标注 2026 年。未核实毕业及就业情况。 [马来亚大学语言与语言学学院] [[校方主页](https://umexpert.um.edu.my/amirdabbaghian)] [[项目与指导](https://umexpert.um.edu.my/amirdabbaghian.html)] [[项目成员](https://umexpert.um.edu.my/cv_dashboard_view.php?viewid=amirdabbaghian)] [[脉诊术语论文](https://doi.org/10.1186/s13010-026-00236-z)]
+- [*马来亚大学语言与语言学学院*] **Yap Teng Teng** 马来亚大学高级讲师，研究应用语言学与多语使用。参与 WHO 出版物中医术语标准化研究，担任 49 个脉诊术语对照论文的通讯作者。校方项目页的重复列名只记一次。 [马来亚大学语言与语言学学院] [[校方主页](https://umexpert.um.edu.my/yaptengteng)] [[项目名单](https://umexpert.um.edu.my/cv_dashboard_view.php?viewid=amirdabbaghian)] [[通讯作者来源](https://link.springer.com/article/10.1186/s13010-026-00236-z)]
 
 ### University of California, Los Angeles（1）
 

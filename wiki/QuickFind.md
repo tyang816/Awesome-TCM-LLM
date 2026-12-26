@@ -143,7 +143,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（378）
+## 数据版本与访问（380）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -306,13 +306,13 @@
 | 2026 | TCM-LCR 中医知识、摘要与连贯推理评测 · v1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.33196971.v1>) |
 | 2026 | TCM-MS2Link · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.31921>) |
 | 2026 | 中医处方推荐评测的分组与数据泄漏核查 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.20625612>) |
-| 2026 | TCM Term Prompt-Language Responses · 1.0 · 文件可见 | [记录](<https://zenodo.org/records/22208549>) |
+| 2026 | TCM Term Prompt-Language Responses · 1.0 · 文件可见 | [记录](<https://zenodo.org/records/22208550>) |
 | 2026 | TCM-QM · 1.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25010167>) |
 | 2026 | TCM-QM 的 TCMSP 候选来源表 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25014086>) |
 | 2026 | TCM LLM Clinical Reasoning Evaluation Dataset · 15776168 · 可查目录 | [记录](<https://doi.org/10.34740/kaggle/dsv/15776168>) |
 | 2026 | TCM-RobustSDT · v2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.33054974>) |
 | 2026 | TCM Disease-Pattern-Symptom-Herb KG v2 · 2.0 · 文件可见 | [记录](<https://zenodo.org/records/18173423>) · [出处](<https://doi.org/10.1055/a-2841-4549>) |
-| 2026 | WHO TCM Terminology LLM Evaluation Set · 10.5281/zenodo.21852354 · 文件可见 | [记录](<https://zenodo.org/records/21852353>) |
+| 2026 | WHO TCM Terminology LLM Evaluation Set · 10.5281/zenodo.21852354 · 文件可见 | [记录](<https://zenodo.org/records/21852354>) |
 | 2026 | 六个模型的中医术语译法比较 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22209064>) |
 | 2026 | 中药化学成分毒性实验库 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.015ml>) |
 | 2026 | 中药扰动转录组图谱 · v6 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-026-06988-9>) |
@@ -499,6 +499,7 @@
 | 2020 | kiang/tcml · 文件可见 | [记录](<https://github.com/kiang/tcml>) |
 | 2019 | CMeKG 中文医学知识图谱 · 说明与示例 | [记录](<https://github.com/king-yyf/CMeKG_tools>) |
 | 2019 | 舌象、声音与脉象联合体质辨识配套数据 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) · [出处](<https://doi.org/10.1016/j.eujim.2019.04.001>) |
+| 2019 | ICD-11 传统医学病情补充章 · 核对发布页 | [记录](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) |
 | 2019 | webMedQA 在线医疗咨询问答 · 文件可见 | [记录](<https://doi.org/10.1186/s12911-019-0761-8>) |
 | 2018 | cMedQA2 中文社区医疗问答 · 2.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA2>) |
 | 2018 | 京都大学富士川文库数字古医书 · 逐件核权 | [记录](<https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa>) |
@@ -527,6 +528,7 @@
 | 2007 | 香港浸会大学中药标本资料库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/scm_specimen.html>) |
 | 2006 | TCM-ID 中医药信息数据库（NUS BIDD） · 公开入口 | [记录](<https://www.bidd.group/TCMID/>) · [出处](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
 | 2000 | ETHMEDmmm · 公开入口 | [记录](<https://ethmed.toyama-wakan.net/>) |
+| 2000 | 中华医典（商业电子丛书，第6版为网页版） · 核对发布页 | [记录](<https://www.zhyd1999.com/>) |
 
 <a name="catalog-topic-4"></a>
 

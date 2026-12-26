@@ -2,16 +2,16 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,901 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,916 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 853](wiki/Papers.md) · [Surveys 228](wiki/Surveys.md) · [With code 63](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 406](wiki/Datasets_EN.md) · [Versions and access 378](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 864](wiki/Papers.md) · [Surveys 228](wiki/Surveys.md) · [With code 63](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 406](wiki/Datasets_EN.md) · [Versions and access 380](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 148](wiki/Models.md) · [TCM checkpoints 54](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 601](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
-| **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
+| **People** | [By region and institution 604](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 187](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 104](wiki/Topics.md#catalog-topic-2) · [Pulse signals 30](wiki/Topics.md#catalog-topic-3) · [Acupuncture 72](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
@@ -296,17 +296,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 853 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 864 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (110)
-- **RAG / knowledge graphs** (98)
+- **RAG / knowledge graphs** (99)
 - **Prescription** (65)
 - **Extraction / PLM** (13)
-- **Evaluation** (109)
+- **Evaluation** (111)
 - **Platforms / tools** (13)
-- **Other methods** (129)
-- **Before LLMs** (288)
+- **Other methods** (131)
+- **Before LLMs** (294)
 
 
 </details>
@@ -344,13 +344,13 @@ Full list of 228 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 601 faculty and researcher profiles](wiki/People.md) by region and institution. 268 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 604 faculty and researcher profiles](wiki/People.md) by region and institution. 268 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 506 |
+| Universities | 509 |
 | Industry | 47 |
 | Hospitals | 48 |
 
@@ -366,7 +366,7 @@ Full list of 228 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Liaoning | 8 |
 | Jilin | 4 |
 | Heilongjiang | 4 |
-| Shanghai | 52 |
+| Shanghai | 53 |
 | Jiangsu | 26 |
 | Zhejiang | 16 |
 | Anhui | 12 |
@@ -397,7 +397,7 @@ Full list of 228 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Singapore | 3 |
 | United States | 1 |
 | Australia | 1 |
-| Other | 16 |
+| Other | 18 |
 
 
 </details>
@@ -407,9 +407,9 @@ Full list of 228 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Learning Materials</summary>
 
 
-Open courses and lecture series with verifiable first-hand links (no videos downloaded). Full list of 192 courses is on [Wiki · Learning Materials](wiki/Courses.md) and searchable on the [project page](https://tcmlm.cn/).
+Open courses and lecture series with verifiable first-hand links (no videos downloaded). Full list of 193 courses is on [Wiki · Learning Materials](wiki/Courses.md) and searchable on the [project page](https://tcmlm.cn/).
 
-- **By platform**: China University MOOC (82) · Coursera (3) · Zhihuishu (11) · XuetangX (11) · ChinaOOC (35) · Other platforms (50)
+- **By platform**: China University MOOC (82) · Coursera (3) · Zhihuishu (11) · XuetangX (11) · ChinaOOC (35) · Other platforms (51)
 
 
 </details>

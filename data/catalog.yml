@@ -8723,16 +8723,22 @@ items:
   year: 2000
   section: 原始书籍 / 预训练语料
   title_zh: 中华医典（商业电子丛书，第6版为网页版）
-  summary_zh: 商业电子丛书《中华医典》的现行销售站（飞熊科技）。站点写明收录古籍1156部、约4.5亿字，2000年获得国家电子出版物提名奖，裘沛然编审并题名。第6版是网页版，购买注册后使用，不是公开下载。
+  summary_zh: 飞熊科技的《中华医典》销售页介绍收录 1,156 部古籍，约 4.5 亿字。使用前核对购买版本。针灸医案研究注明引用第五版，不能据现售目录推定第五版范围。
   tags:
   - dataset
   - ancient-books
   links:
     网站: https://www.zhyd1999.com/
+    服务条款: https://www.zhyd1999.com/single/tiaokuan
   orgs:
   - 飞熊科技
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-27'
+  access: commercial-provider
+  license_note: Commercial access. Consult the supplier agreement. No redistribution rights inferred.
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-40518792
 - id: ds-ntcm-ancient-lib
   name: 国家中医药古籍数字图书馆
   type: dataset
@@ -8755,7 +8761,7 @@ items:
   year: 2019
   section: 知识图谱
   title_zh: ICD-11 传统医学病情补充章
-  summary_zh: WHO 对 ICD-11 补充章 Traditional Medicine Conditions 的官方说明。该章用于发病数据的可选双编码，不用于死亡报告。当前模块 I 覆盖源于古代中国、现用于中国、日本、韩国及其他地区的传统医学病情。本页是章节说明，具体编码在 ICD-11 浏览器中查阅，页面公开。
+  summary_zh: WHO 将传统医学章用于可选的发病资料双重编码。模块 I 涉及中国、日本、韩国等地使用的传统医学病类。该章不用于死亡报告，也不评价疗效。
   tags:
   - dataset
   - kg
@@ -8765,7 +8771,15 @@ items:
   orgs:
   - 世界卫生组织
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-27'
+  access: public-documentation
+  license_note: Public WHO guidance only. Check separate WHO terms for classification data and software.
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - icd11-tm-snomed
+  - pipe-11
+  - paper-pmid-31933225
+  - paper-pmid-35773641
 - id: ds-who-acupoint
   name: WHO西太区标准穴位定位
   type: dataset
@@ -11838,50 +11852,89 @@ items:
   type: dataset
   year: 2026
   section: 评测基准
-  summary_zh: 用于评估大模型充当中医术语评价者的数据，DataCite 说明含 376 条来自 2022 年 WHO 中医国际标准术语的术语对照。
+  summary_zh: 四种模型配置分别判断 376 组中医术语译名。候选顺序正反各一次，每个顺序独立请求三次。两份表格分别记录术语对照和每次判断，可查换序后结论是否改变。
   tags:
   - benchmark
   links:
-    数据集: https://zenodo.org/records/21852353
+    数据集: https://zenodo.org/records/21852354
     版本 DOI: https://doi.org/10.5281/zenodo.21852354
+    WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   venue: Zenodo
-  orgs:
-  - Yu, Xiaoxiao
-  - Yap, Teng Teng
+  orgs: []
   source_revision: 10.5281/zenodo.21852354
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-4.0
   listed_files: 2
+  doi: 10.5281/zenodo.21852354
+  concept_doi: 10.5281/zenodo.21852353
+  authors:
+  - Yu, Xiaoxiao
+  - Yap, Teng Teng
+  file_manifest:
+  - name: LLM_evaluation_parsed_results.xlsx
+    bytes: 7250118
+  - name: TCM_terminology_dataset_376.xlsx
+    bytes: 57373
+  release_date: '2026-08-08'
+  experiment:
+    contrasts: 376
+    configurations: 4
+    candidate_orders: 2
+    calls_per_order: 3
+  credit_note: Creator spellings follow this deposit. No cross-profile identity is inferred.
+  related_ids:
+  - who-tcm-terms-2022
 - id: ds-tcm-prompt-lang
   name: TCM Term Prompt-Language Responses
   type: dataset
   year: 2026
   section: 评测基准
-  summary_zh: 18 个中医术语在 6 个通用模型、中英马来三种提示语言、各 3 次运行下生成的 972 条模型回答，并附 WHO 2007 与 2022 术语参照。
+  summary_zh: 同一术语用中文、英文和马来文提问，模型会怎样翻译和解释？18 个术语、6 个模型、3 种语言各运行 3 次，共 972 条回答。数据可比较拼音保留和概念表达。
   tags:
   - benchmark
   links:
-    数据集: https://zenodo.org/records/22208549
+    数据集: https://zenodo.org/records/22208550
     版本 DOI: https://doi.org/10.5281/zenodo.22208550
+    WHO 2007: https://iris.who.int/handle/10665/206952
+    WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   venue: Zenodo
-  orgs:
-  - Yu, Xiaoxiao
-  - Yap, Teng Teng
+  orgs: []
   source_revision: 10.5281/zenodo.22208550
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-4.0
   version: '1.0'
   listed_files: 1
+  doi: 10.5281/zenodo.22208550
+  concept_doi: 10.5281/zenodo.22208549
+  authors:
+  - YU, XIAOXIA
+  - Teng Teng, Yap
+  file_manifest:
+  - name: IJHCI_Prompt_Language_Dataset_972.xlsx
+    bytes: 262991
+  release_date: '2026-08-31'
+  experiment:
+    terms: 18
+    models: 6
+    languages:
+    - zh
+    - en
+    - ms
+    runs: 3
+    responses: 972
+  related_ids:
+  - who-wpro-tm-2007
+  - who-tcm-terms-2022
 - id: ds-herb-efficacy-relations
   name: Chinese Herbal Efficacy Relations
   type: dataset
@@ -12308,16 +12361,26 @@ items:
   type: resource
   year: 2026
   venue: proceedings-article
-  summary_zh: 在中医经典英译上，以BERTScore对照人工参考译文，DeepSeek的语义保真高于Google Translate和ChatGPT-5，而ChatGPT-5的句间语义连贯更好。
+  summary_zh: 作者用 BERTScore 比较几种中医经典英译与参考译文的语义接近程度，并考察句间衔接。两个指标关注的问题不同，均需结合具体译文理解。
   tags:
   - evaluation
   links:
     DOI: https://doi.org/10.1109/icnlp69856.2026.11528039
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-27'
   orgs:
   - Northwestern Polytechnical University
   - Air Force Engineering University
+  doi: 10.1109/icnlp69856.2026.11528039
+  authors:
+  - Yanmeng Liu
+  - Peng Peng
+  - Shurui Zhang
+  - Yifei Liu
+  first_author: Yanmeng Liu
+  paper_title: Evaluating Semantic Fidelity and Cohesion in NMT and LLM-based Translation of Traditional Chinese Medicine Classics
+  date: 2026.03.20
+  pages: 167-172
 - id: knowledge-guided-chinese-confucian
   name: 'Knowledge-guided adaptive educational support for traditional Chinese medicine using large language models and knowledge graphs: integrating Confucian educational principles'
   type: resource
@@ -12516,7 +12579,7 @@ items:
   type: resource
   year: 2026
   venue: Terminology
-  summary_zh: 研究用 80 个中医术语测试 ChatGPT-4o。每个术语先选一种英译，再解释理由，最后切换到标准编写场景，观察选择是否改变。附表可逐项查看模型回答。
+  summary_zh: 作者让 ChatGPT-4o 依次选译名、解释选择，再设想写入标准时是否改选。多数回答称保留原译。要判断模型是否稳定，还需独立重跑。
   tags:
   - evaluation
   - tool
@@ -12524,12 +12587,19 @@ items:
     DOI: https://doi.org/10.1075/term.00097.yu
     数据: https://doi.org/10.5281/zenodo.21783713
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   orgs:
   - University of Malaya
   doi: 10.1075/term.00097.yu
   related_ids:
   - ds-who-terminology-80-variants
+  authors:
+  - Xiaoxia Yu
+  - Yap Teng Teng
+  - Amin Amirdabbaghian
+  first_author: Xiaoxia Yu
+  paper_title: From readable to executable
+  date: 2026.10.09
 - id: tcmrd-kg-design-development
   name: 'TCMRD-KG: Design and Development of a Rheumatism Knowledge Graph Based on Ancient Chinese Literature'
   type: resource
@@ -14174,21 +14244,35 @@ items:
   year: 2021
   venue: China Scientific Data
   section: 公开资料整理
-  summary_zh: 中英术语对照表。资料整合了教材出版方的译名和两套国际术语来源，适合核对同一概念的不同英译。第 2 版数据与《中国科学数据》论文分列。
+  summary_zh: 发布者将教材出版方、WHO 西太区和世界中联的译名进行整理，16,189 条记录合并为 8,975 个术语，分 56 类。数据第 2 版列四位创建者，论文列六位作者。
   tags:
   - corpus
   links:
     论文: https://doi.org/10.11922/csdata.2021.0009.zh
     版本 DOI: https://doi.org/10.57760/sciencedb.j00001.00213
+    来源说明: https://www.scidb.cn/en/detail?dataSetId=798559406290632704
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   source_revision: 10.57760/sciencedb.j00001.00213
   access: check-provider
-  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  license_note: ScienceDB registration lists CC BY 4.0. Check the underlying terminology sources separately.
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-4.0
   version: V2
+  doi: 10.57760/sciencedb.j00001.00213
+  authors:
+  - Hao, Liang
+  - Jiaze, Wu
+  - Qinghua, Peng
+  - Lunhui, Duan
+  records_before_merge: 16189
+  term_count: 8975
+  category_count: 56
+  related_ids:
+  - who-wpro-tm-2007
+  - wfcms-cn-en-terms
+  - paper-tcm-terms-sciencedb-2021
 - id: ds-km-exam
   name: 健康成人韩医诊察数据集
   type: dataset
@@ -14247,15 +14331,27 @@ items:
   name: ICD-11 传统医学章与 SNOMED CT 的本体对照
   type: resource
   year: 2023
-  venue: Studies in Health Technology and Informatics
-  summary_zh: 把 ICD-11 第26章的传统医学条目和 SNOMED CT 对照，用来建传统医学本体。
+  venue: Studies in health technology and informatics
+  summary_zh: 作者比较 ICD-11 传统医学章与 SNOMED CT 中相近的概念及其上下层级，并提出用这些概念构建本体。不能把所有近似对应都视为等同。
   tags:
   - evaluation
   - kg
   links:
     DOI: https://doi.org/10.3233/shti230249
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37203479/
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  paper_title: Building an Ontology for Traditional Medicine by Comparing Traditional Medicine Information of Chapter 26 of ICD-11 with SNOMED CT
+  pmid: '37203479'
+  authors:
+  - Tom Lundholm
+  - Stefano Bonacina
+  first_author: Tom Lundholm
+  doi: 10.3233/shti230249
+  volume: '302'
+  pages: 731-735
+  related_ids:
+  - ds-icd11-tm
 - id: shanghan-kg
   name: 《伤寒论》知识图谱
   type: resource
@@ -14668,15 +14764,27 @@ items:
   name: PIPE-11：落地 ICD-11 传统医学章的临床决策支持
   type: resource
   year: 2020
-  venue: Journal of Integrative Medicine
-  summary_zh: 介绍 Pattern Identification and Prescription Expert-11，用辨证和处方文献把 ICD-11 传统医学章做成可计算的临床决策支持。
+  venue: Journal of integrative medicine
+  summary_zh: 文章介绍 PIPE-11 如何把传统医学病类、辨证和处方资料组织到一个应用中。读者可以借此了解 ICD-11 传统医学章的一种实现思路。
   tags:
   - evaluation
   - kg
   links:
     DOI: https://doi.org/10.1016/j.joim.2020.08.003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32891598/
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  paper_title: A digital application for implementing the ICD-11 traditional medicine chapter
+  pmid: '32891598'
+  authors:
+  - Seung-Hoon Choi
+  first_author: Seung-Hoon Choi
+  doi: 10.1016/j.joim.2020.08.003
+  volume: '18'
+  issue: '6'
+  pages: 455-458
+  related_ids:
+  - ds-icd11-tm
 - id: stc-nf
   name: STC-NF：中医症状术语两段式规范化
   type: resource
@@ -15591,14 +15699,23 @@ items:
   type: resource
   year: 2022
   venue: World Health Organization
-  summary_zh: 世界卫生组织 2022 年公布的中医药术语标准，给临床、政策和病历使用同一套概念。出版物页面提供 PDF，用来对照证、证候和四诊的中英文说法。
+  summary_zh: WHO 2022 年中医药国际标准术语，453 页。可从中文词查英文对应词和定义。评测模型时应保留同义词、语境和标准年份，避免只认一个译名。
   tags:
   - glossary
   links:
     网站: https://www.who.int/publications/i/item/9789240042322
     PDF: https://iris.who.int/bitstream/handle/10665/352306/9789240042322-eng.pdf
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-27'
+  isbn: '9789240042322'
+  pages: '453'
+  license_note: WHO publication. Check its rights notice separately from third-party research datasets.
+  related_ids:
+  - ds-who-terminology-80-variants
+  - ds-who-pulse-alignment
+  - ds-tcm-prompt-lang
+  - ds-tcm-terminology-variation-six-models
+  - ds-tcm-term-llm-eval
 - id: wujutong-skill
   name: 吴鞠通温病技能
   type: resource
@@ -16063,14 +16180,24 @@ items:
   type: resource
   year: 2007
   venue: World Health Organization
-  summary_zh: 世界卫生组织西太平洋区 2007 年的传统医学国际标准术语，是 2022 年中医药术语之前的一版。PDF 可以从 IRIS 打开。
+  summary_zh: WHO 西太区于 2007 年出版的传统医学术语资料。电子版 ISBN 9789290612487，正文 356 页。做跨版本比较时，应先核对地区、语种和收词范围。
   tags:
   - glossary
   links:
     网站: https://iris.who.int/handle/10665/206952
     PDF: https://iris.who.int/server/api/core/bitstreams/24400634-2d52-4dde-bbb1-d28ee2c6fd42/content
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-27'
+  isbn: '9789290612487'
+  pages: vii, 356
+  license_note: Refer to the WHO IRIS publication record for rights.
+  related_ids:
+  - ds-who-terminology-80-variants
+  - ds-who-pulse-alignment
+  - ds-tcm-prompt-lang
+  - ds-tcm-terminology-variation-six-models
+  - paper-pmid-19124553
+  - ds-tcm-term-enzh
 - id: syndrome-element-term-map
   name: 融合证素知识的中医证候术语映射
   type: resource
@@ -17255,7 +17382,9 @@ items:
     主页: https://endowed-professorships.hkbu.edu.hk/zh-hk/endowed-professors/professor-lyu-aiping.html
     新闻: https://jumc.jju.edu.cn/info/1049/6997.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-31933225
 - id: person-he-enpei
   name: 何恩培
   type: person
@@ -26050,15 +26179,26 @@ items:
   venue: Philosophy, Ethics, and Humanities in Medicine
   orgs:
   - 马来亚大学语言与语言学学院
-  summary_zh: Yu、Yap、Amirdabbaghian 比较世界卫生组织 2007 年西太平洋地区传统医学术语国际标准与 2022 年《WHO 中医药国际标准术语》中共有的 49 个中文脉诊术语的英译，将跨版本变化分为保留、扩展和替换三类，并做描述性计数：17 个术语（34.7%）无词汇改动，8 个（16.3%）通过增加英语变体而扩展，24 个被替换。作者认为这是概念标准化过程，而不只是语言翻译。研究未做推断性统计。这是术语与标准化研究，不是脉诊算法或临床试验。本次打开了 Springer / BMC 论文页。
+  summary_zh: 作者逐项比较 49 个脉诊术语，区分原译保留、新增变体和替换。由此可以追踪术语标准的写法变化，不能推断诊断表现。
   tags:
   - glossary
   links:
     DOI: https://doi.org/10.1186/s13010-026-00236-z
     论文: https://link.springer.com/article/10.1186/s13010-026-00236-z
+    配套数据: https://doi.org/10.5281/zenodo.21858469
   doi: 10.1186/s13010-026-00236-z
   status: published
-  verified_at: '2026-11-13'
+  verified_at: '2026-12-27'
+  authors:
+  - Xiaoxia Yu
+  - Teng Teng Yap
+  - Amin Amirdabbaghian
+  first_author: Xiaoxia Yu
+  paper_title: 'Standardising embodied diagnostic knowledge: pulse diagnosis terminology in WHO Chinese medicine standards'
+  related_ids:
+  - ds-who-pulse-alignment
+  - person-amin-amirdabbaghian-um
+  - person-yap-teng-teng-um
 - id: surv-jia2026-cdss-cvd
   name: Jia 等：中西医结合视角下心血管疾病临床决策支持系统的双轨并行与融合创新综述
   type: survey
@@ -37370,12 +37510,14 @@ items:
     v4.10: https://doi.org/10.5281/zenodo.23256742
     v4.14: https://doi.org/10.5281/zenodo.24580325
     v4.8: https://doi.org/10.5281/zenodo.22803650
+    早期 v4.5.2: https://doi.org/10.5281/zenodo.23255928
+    早期版本总览: https://doi.org/10.5281/zenodo.21769825
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   date: 2026.09.16
   orgs:
   - Pinellia7ternata
-  summary_zh: 中英双语症状本体。项目说明论文描述 v4.10，v4.14 重新归类 243 项，另有 92 项待专家裁定。2,329 条映射中有 522 条精确匹配，其余为近似匹配。引用时请注明版本。
+  summary_zh: 中英双语症状本体。早期 4.5.2 登记列 1,758 个症状类，后续版本另设登记。4.14 将 243 项重新归类，仍有 92 项待专家裁定。复用时请标出版本和映射精度。
   section: 知识图谱
   access: public-files
   license_note: CC BY 4.0 for the ontology deposit. Check third-party terminology terms separately.
@@ -37387,6 +37529,10 @@ items:
   revision_url: https://github.com/Pinellia7ternata/TCM-Symptom-Ontology-v4.10/tree/2f0fea533e9a7d037cd56f078057d6899777c0e1
   declared_licenses:
   - cc-by-4.0
+  earlier_deposit:
+    doi: 10.5281/zenodo.23255928
+    version: 4.5.2
+    file: TCM-SO_v4.5.2_structured.zip
 - id: expert-trial-lu-acupuncture-and-moxibustion-treatment-on-isch-2013-55876d7e
   name: Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke（NCT01806233）
   type: expert
@@ -40547,7 +40693,7 @@ items:
   venue: Zenodo
   section: 公开资料整理
   title_zh: 两版 WHO 标准中的 49 个脉诊术语中英对照
-  summary_zh: 研究者整理 2007 年与 2022 年标准中共有的 49 个术语，并把英译变化分为保留、扩展、替换三类。适合核对旧译和新译，引用规范条文时仍需查原标准。
+  summary_zh: 逐项对照 WHO 2007 和 2022 年两部资料中共有的 49 个脉诊术语。17 项保留原译，8 项增加译名，24 项更换译名。表里记录的是译名变化。
   tags:
   - glossary
   - pulse
@@ -40555,14 +40701,34 @@ items:
   links:
     DOI: https://doi.org/10.5281/zenodo.21858469
     配套论文: https://doi.org/10.1186/s13010-026-00236-z
+    文件清单: https://zenodo.org/records/21858469
+    WHO 2007: https://iris.who.int/handle/10665/206952
+    WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   doi: 10.5281/zenodo.21858469
   access: open
   license_note: cc-by-4.0
   concept_doi: 10.5281/zenodo.21858468
   related_ids:
   - yu2026-who-pulse-terms
+  - who-wpro-tm-2007
+  - who-tcm-terms-2022
+  listed_files: 1
+  authors:
+  - Yu, Xiaoxia
+  - Yap, Teng Teng
+  - Amin, Amirdabbaghian
+  file_manifest:
+  - name: WHO_Pulse_Diagnosis_49_Terms.docx
+    bytes: 34141
+  release_date: '2026-08-09'
+  experiment:
+    terms: 49
+    retained: 17
+    expanded: 8
+    replaced: 24
+  access_checked_at: '2026-12-27'
 - id: ds-thai-tridhat-tongue
   name: Tongue image dataset for Tri-Dhat classification in traditional Thai medicine
   type: dataset
@@ -47723,8 +47889,8 @@ items:
   doi: 10.5281/zenodo.21783713
   access: open
   license_note: CC BY 4.0 for the deposit. The cited WHO publications have their own terms.
-  access_checked_at: '2026-12-26'
-  summary_zh: 同一个术语有几种英译时，模型会选哪种、怎么解释，切换到标准编写场景后会不会改选？附表逐项列出候选词与三轮输出，便于复查。
+  access_checked_at: '2026-12-27'
+  summary_zh: 补充表 S1 逐项列出 80 个术语的候选译名、模型选择、理由及切换到标准编写场景后是否自述改选。三个问题在同一轮对话中连问。
   tags:
   - glossary
   - evaluation
@@ -47732,12 +47898,28 @@ items:
   links:
     DOI: https://doi.org/10.5281/zenodo.21783713
     论文: https://doi.org/10.1075/term.00097.yu
+    文件清单: https://zenodo.org/records/21783713
+    WHO 2007: https://iris.who.int/handle/10665/206952
+    WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   concept_doi: 10.5281/zenodo.21783712
   related_ids:
   - from
+  - who-wpro-tm-2007
+  - who-tcm-terms-2022
   listed_files: 1
+  authors:
+  - Yu, Xiaoxia
+  - Yap, Teng Teng
+  - Amin, Amirdabbaghian
+  file_manifest:
+  - name: Supplementary_Table_S1.pdf
+    bytes: 395359
+  release_date: '2026-08-04'
+  experiment:
+    terms: 80
+    questions_in_sequence: 3
 - id: ds-sciencedb-pulse-three-patterns
   name: Chinese pulse patterns in three labelled groups
   title_zh: 滑脉、弦脉与沉脉的 2,758 条记录
@@ -51732,19 +51914,36 @@ items:
   - translation
   venue: Zenodo
   year: 2026
-  summary_zh: 比较 2007 和 2022 年两版 WHO 术语表中英译不同的 80 个中医术语。六个模型在六段中文语境中分别进行三轮翻译，可核查同一模型前后是否一致。
-  verified_at: '2026-12-26'
+  summary_zh: 作者选出两版 WHO 术语表中英译有变化的 80 个术语，嵌入六段中文文本，交给六个模型各译三次。可比较同一模型多次翻译的一致性。
+  verified_at: '2026-12-27'
   links:
     版本 DOI: https://doi.org/10.5281/zenodo.22209064
+    文件清单: https://zenodo.org/records/22209064
+    WHO 2007: https://iris.who.int/handle/10665/206952
+    WHO 2022: https://www.who.int/publications/i/item/9789240042322
   access: public-files
   license_note: CC BY 4.0 for the deposit. Referenced WHO materials have their own terms.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   doi: 10.5281/zenodo.22209064
   concept_doi: 10.5281/zenodo.22209063
   release_date: '2026-08-31'
   declared_licenses:
   - cc-by-4.0
   listed_files: 1
+  authors:
+  - YU, XIAOXIA
+  - Yap, Mui Teng
+  file_manifest:
+  - name: Language_Sciences_Translation_Collection.xlsx
+    bytes: 51726
+  experiment:
+    terms: 80
+    texts: 6
+    models: 6
+    runs: 3
+  related_ids:
+  - who-wpro-tm-2007
+  - who-tcm-terms-2022
 - id: ds-tibmed-csp
   type: dataset
   status: published
@@ -54943,6 +55142,8 @@ items:
   pages: 851-860
   doi: 10.13703/j.0255-2930.20240529-k0004
   license_note: Public bibliographic record. Check publisher terms before using the text or images.
+  related_ids:
+  - ds-zhonghuayidian
 - id: paper-pmid-41059207
   name: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
   paper_title: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
@@ -55914,3 +56115,401 @@ items:
   related_ids:
   - paper-abl-tcm-ner
   - hf-abl-tcm
+- id: wfcms-cn-en-terms
+  type: resource
+  name: 世界中联《中医基本名词术语中英对照国际标准》
+  year: 2007
+  venue: WFCMS
+  links:
+    第二版审议说明: https://www.wfcms.org/show/21/1419.html
+  tags:
+  - glossary
+  - translation
+  summary_zh: 世界中联介绍，第一版在 2007 年发布，第二版于 2013 年通过审议。修订说明列出 13 类 5,447 条，包含中文名、拼音、英文对应词及中英文定义。
+  verified_at: '2026-12-27'
+  license_note: Public WFCMS revision notice. No full-text or redistribution licence verified.
+  status: published
+  year_basis: 首版发布年，第二版审议通过日期 2013-05-11
+  second_edition_reviewed: '2013-05-11'
+  related_ids:
+  - ds-tcm-term-enzh
+- id: paper-tcm-terms-sciencedb-2021
+  type: resource
+  name: A dataset of Chinese-English terminology of Traditional Chinese Medicine
+  year: 2021
+  venue: China Scientific Data
+  links:
+    DOI: https://doi.org/10.11922/csdata.2021.0009.zh
+    数据 V2: https://doi.org/10.57760/sciencedb.j00001.00213
+  tags:
+  - glossary
+  - corpus
+  summary_zh: 这篇数据论文说明中英术语怎样整理、识别和合并。引用具体数据时请同时注明 ScienceDB 版本，论文与数据的署名顺序不同。
+  verified_at: '2026-12-27'
+  license_note: Bibliographic information only. Consult the provider for text and reuse terms.
+  status: published
+  authors:
+  - Hao LIANG
+  - Jiaze WU
+  - Lunhui DUAN
+  - Qinghua PENG
+  - Zhixi HU
+  - Xiaoqing ZHOU
+  first_author: Hao LIANG
+  paper_title: A dataset of Chinese-English terminology of Traditional Chinese Medicine
+  doi: 10.11922/csdata.2021.0009.zh
+  volume: '6'
+  related_ids:
+  - ds-tcm-term-enzh
+- id: paper-pmid-19124553
+  type: resource
+  name: 'A Milestone in Codifying the Wisdom of Traditional Oriental Medicine: TCM, Kampo, TKM, TVM-WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region'
+  year: 2010
+  venue: 'Evidence-based complementary and alternative medicine : eCAM'
+  links:
+    DOI: https://doi.org/10.1093/ecam/nen083
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19124553/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC2887335/
+  tags:
+  - glossary
+  - history
+  summary_zh: 作者介绍 WHO 西太区术语资料编制背景，并解释统一用词怎样帮助跨语种检索。文章讨论 2007 年出版的词表，按 2010 年卷期收录。
+  verified_at: '2026-12-27'
+  license_note: Bibliographic information only. Consult the provider for text and reuse terms.
+  status: published
+  paper_title: 'A Milestone in Codifying the Wisdom of Traditional Oriental Medicine: TCM, Kampo, TKM, TVM-WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region'
+  pmid: '19124553'
+  authors:
+  - Seung-Hoon Choi
+  - Il-Moo Chang
+  first_author: Seung-Hoon Choi
+  doi: 10.1093/ecam/nen083
+  volume: '7'
+  issue: '3'
+  pages: 303-305
+  pmcid: PMC2887335
+  year_basis: PubMed 卷期年。在线日期及跨库日期另核。
+  related_ids:
+  - who-wpro-tm-2007
+- id: paper-pmid-31933225
+  type: resource
+  name: 'ICD-11: Impact on Traditional Chinese Medicine and World Healthcare Systems'
+  year: 2019
+  venue: Pharmaceutical medicine
+  links:
+    DOI: https://doi.org/10.1007/s40290-019-00295-y
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31933225/
+    校方题录: https://scholars.hkbu.edu.hk/en/publications/icd-11-impact-on-traditional-chinese-medicine-and-world-healthcar-2/
+  tags:
+  - glossary
+  - history
+  summary_zh: 香港浸会大学团队讨论中医病类进入 ICD-11 后对统计、研究和报告方式的影响。章节实际使用范围请核对 WHO 最新说明。
+  verified_at: '2026-12-27'
+  license_note: Bibliographic information only. Consult the provider for text and reuse terms.
+  status: published
+  paper_title: 'ICD-11: Impact on Traditional Chinese Medicine and World Healthcare Systems'
+  pmid: '31933225'
+  authors:
+  - Wai Ching Lam
+  - Aiping Lyu
+  - Zhaoxiang Bian
+  first_author: Wai Ching Lam
+  doi: 10.1007/s40290-019-00295-y
+  volume: '33'
+  issue: '5'
+  pages: 373-377
+  year_basis: PubMed 卷期年。在线日期及跨库日期另核。
+  related_ids:
+  - ds-icd11-tm
+  - person-lyu-aiping
+- id: paper-pmid-35773641
+  type: resource
+  name: Incorporation of complementary and traditional medicine in ICD-11
+  year: 2022
+  venue: BMC medical informatics and decision making
+  links:
+    DOI: https://doi.org/10.1186/s12911-022-01913-7
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35773641/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9248085/
+  tags:
+  - glossary
+  - history
+  summary_zh: 文章举例说明传统医学病类与常规医学病类怎样并列记录，适合了解双重编码的用意。具体规则查 WHO 指南。
+  verified_at: '2026-12-27'
+  license_note: Bibliographic information only. Consult the provider for text and reuse terms.
+  status: published
+  paper_title: Incorporation of complementary and traditional medicine in ICD-11
+  pmid: '35773641'
+  authors:
+  - Bill Reddy
+  - Arthur Yin Fan
+  first_author: Bill Reddy
+  doi: 10.1186/s12911-022-01913-7
+  volume: '21'
+  issue: Suppl 6
+  pmcid: PMC9248085
+  year_basis: PubMed 标为 2022 年，Crossref 所列卷期日期为 2021 年 11 月。
+  article_number: '381'
+  related_ids:
+  - ds-icd11-tm
+- id: paper-pmid-21227043
+  type: resource
+  name: 'Development of international standardization of traditional Chinese medical terminologies: a review of WHO''s second conference on International Classification of Traditional Medicine held in Tokyo'
+  year: 2011
+  venue: Zhong xi yi jie he xue bao = Journal of Chinese integrative medicine
+  links:
+    DOI: https://doi.org/10.3736/jcim20110119
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21227043/
+  tags:
+  - glossary
+  - history
+  summary_zh: 李照国回顾在东京举行的第二次传统医学国际分类会议。题录可追踪术语标准化的讨论历史。
+  verified_at: '2026-12-27'
+  license_note: Bibliographic information only. Consult the provider for text and reuse terms.
+  status: published
+  paper_title: 'Development of international standardization of traditional Chinese medical terminologies: a review of WHO''s second conference on International Classification of Traditional Medicine held in Tokyo'
+  pmid: '21227043'
+  authors:
+  - Zhao-guo Li
+  first_author: Zhao-guo Li
+  doi: 10.3736/jcim20110119
+  volume: '9'
+  issue: '1'
+  pages: 113-115
+  year_basis: PubMed 卷期年。在线日期及跨库日期另核。
+  related_ids:
+  - person-li-zhaoguo-shnu
+- id: person-li-zhaoguo-shnu
+  type: person
+  name: 李照国
+  year: 2020
+  venue: 上海师范大学外国语学院
+  links:
+    校方报道: https://www.shnu.edu.cn/f5/a0/c16a718240/page.htm
+    术语工作: https://www.shnu.edu.cn/66/76/c26528a616054/page.htm
+    指导资格资料: https://www.xiyou.edu.cn/info/2105/49894.htm
+    校友档案: https://xiaoqing.xisu.edu.cn/info/1022/1058.htm
+    系列论文: https://pubmed.ncbi.nlm.nih.gov/26006033/
+  tags:
+  - mentor
+  - university
+  summary_zh: 长期研究中医典籍英译和术语标准化，出版《黄帝内经》等译著。2014 年高校讲座介绍其为翻译学博士生导师。2020 年上师大报道回顾了其教学与翻译工作，近期招生待查。
+  verified_at: '2026-12-27'
+  license_note: Public professional profile and research activities. Confirm current affiliation and openings with the institution.
+  status: published
+  section: 高校
+  orgs:
+  - 上海师范大学外国语学院
+  year_basis: 用于定位研究活动的资料年份，非招生年份
+  name_variants:
+  - Zhao-guo Li
+  - Zhao-Guo Li
+  mentorship_note: Historical supervision status only. No current student intake inferred.
+  related_ids:
+  - paper-pmid-21227043
+- id: person-amin-amirdabbaghian-um
+  type: person
+  name: Amin Amirdabbaghian
+  year: 2026
+  venue: 马来亚大学语言与语言学学院
+  links:
+    校方主页: https://umexpert.um.edu.my/amirdabbaghian
+    项目与指导: https://umexpert.um.edu.my/amirdabbaghian.html
+    项目成员: https://umexpert.um.edu.my/cv_dashboard_view.php?viewid=amirdabbaghian
+    脉诊术语论文: https://doi.org/10.1186/s13010-026-00236-z
+  tags:
+  - mentor
+  - university
+  summary_zh: 研究翻译和口译。校方履历列其为 2024 至 2027 年 WHO 中医术语标准化研究项目负责人。博士指导栏目列出 Xiaoxia Yu 的中医术语翻译课题，标注 2026 年。未核实毕业及就业情况。
+  verified_at: '2026-12-27'
+  license_note: Public professional profile and research activities. Confirm current affiliation and openings with the institution.
+  status: published
+  section: 高校
+  orgs:
+  - 马来亚大学语言与语言学学院
+  year_basis: 用于定位研究活动的资料年份，非招生年份
+  supervision:
+  - level: doctoral
+    name: Xiaoxia Yu
+    listed_year: 2026
+    subject: TCM terminology translation and Skopos theory
+    source: https://umexpert.um.edu.my/amirdabbaghian.html
+  research_project:
+    subject: Standardization of TCM terminology in WHO publications
+    start: 2024
+    end: 2027
+    role: PI
+    source: https://umexpert.um.edu.my/amirdabbaghian.html
+  related_ids:
+  - yu2026-who-pulse-terms
+  - person-yap-teng-teng-um
+- id: person-yap-teng-teng-um
+  type: person
+  name: Yap Teng Teng
+  year: 2026
+  venue: 马来亚大学语言与语言学学院
+  links:
+    校方主页: https://umexpert.um.edu.my/yaptengteng
+    项目名单: https://umexpert.um.edu.my/cv_dashboard_view.php?viewid=amirdabbaghian
+    通讯作者来源: https://link.springer.com/article/10.1186/s13010-026-00236-z
+  tags:
+  - researcher
+  - university
+  summary_zh: 马来亚大学高级讲师，研究应用语言学与多语使用。参与 WHO 出版物中医术语标准化研究，担任 49 个脉诊术语对照论文的通讯作者。校方项目页的重复列名只记一次。
+  verified_at: '2026-12-27'
+  license_note: Public professional profile and research activities. Confirm current affiliation and openings with the institution.
+  status: published
+  section: 高校
+  orgs:
+  - 马来亚大学语言与语言学学院
+  year_basis: 用于定位研究活动的资料年份，非招生年份
+  name_variants:
+  - Teng Teng Yap
+  related_ids:
+  - yu2026-who-pulse-terms
+  - person-amin-amirdabbaghian-um
+- id: tool-tcm-bo
+  type: resource
+  name: TCM-BO · bilingual body structure ontology
+  year: 2026
+  venue: Zenodo
+  links:
+    DOI: https://doi.org/10.5281/zenodo.22743644
+    登记页: https://zenodo.org/doi/10.5281/zenodo.22743644
+    代码版本: https://github.com/Pinellia7ternata/TCM-BO/tree/v1.9.17
+    项目说明: https://github.com/Pinellia7ternata/TCM-BO/blob/v1.9.17/README.md
+    版本总览: https://doi.org/10.5281/zenodo.22638643
+  tags:
+  - tool
+  - kg
+  - glossary
+  summary_zh: 中英双语人体结构本体。GitHub 1.9.17 说明列出 3,683 个类和 3,117 条跨库映射，其中 16 条精确、3,101 条近似。Zenodo 登记文件名写 v1.2，不能据说明推断压缩包内容一致。
+  verified_at: '2026-12-27'
+  license_note: CC BY 4.0 on the deposit. Linked third-party terminology licences apply separately.
+  status: published
+  authors:
+  - Chen, Chao
+  - Chen, Zehui
+  - Hao, Yu-Lin
+  - Han, Zheji
+  - Hou, Weixin
+  - Lei, Lei
+  source_title: 'TCM-BO: a bilingual ontology of traditional Chinese medicine body structures aligned with ICD-11, FMA and SNOMED CT'
+  doi: 10.5281/zenodo.22743644
+  concept_doi: 10.5281/zenodo.22638643
+  version: v1.2
+  repository_tag: v1.9.17
+  archive_name: zenodo_v1.2.zip
+  repository_metrics:
+    classes: 3683
+    exact: 16
+    close: 3101
+- id: protocol-acupuncture-ai-ervqs
+  type: resource
+  name: AI in acupuncture research · scoping review protocol
+  year: 2026
+  venue: OSF Registries
+  links:
+    DOI: https://doi.org/10.17605/osf.io/ervqs
+    登记页: https://osf.io/ervqs/
+    项目页: https://osf.io/dgknu
+  tags:
+  - protocol
+  - evaluation
+  summary_zh: 这份范围综述注册计划区分穴位定位、操作识别、疗效预测和人群差异研究。读者可先看计划纳入哪些任务，综述结果待核。
+  verified_at: '2026-12-27'
+  license_note: CC0 1.0 on the registration. Underlying study materials have their own terms.
+  status: published
+  authors:
+  - Bei Pan
+  - Long Ge
+  source_title: 'A Scoping Review of Artificial Intelligence in Acupuncture Research: Applications, Treatment-response Prediction, And Clinical Translation'
+  doi: 10.17605/osf.io/ervqs
+  publication_status: registration
+- id: paper-tcm-writing-feedback
+  type: resource
+  name: LLM feedback in English writing for TCM students
+  year: 2025
+  venue: Zenodo
+  links:
+    DOI: https://doi.org/10.5281/zenodo.15769363
+    登记页: https://zenodo.org/doi/10.5281/zenodo.15769363
+  tags:
+  - evaluation
+  - education
+  summary_zh: 作者报告一项 12 周的英语写作教学比较。120 位中医院校本科生分为两组，分别接受模型辅助教学和传统教师反馈。评估对象是写作表现。
+  verified_at: '2026-12-27'
+  license_note: CC BY 4.0 per Zenodo. Peer review status has not been independently confirmed.
+  status: published
+  authors:
+  - Mengjie Wang
+  source_title: Study on Cultivating TCM Students' English Writing Skills with Large Language Model Assistance
+  doi: 10.5281/zenodo.15769363
+  concept_doi: 10.5281/zenodo.15769362
+- id: lecture-gu-multimodal-discourse
+  type: resource
+  name: Segmenting and annotating multimodal corpora · Yueguo Gu
+  year: 2021
+  venue: Underline Science Inc.
+  links:
+    DOI: https://doi.org/10.48448/nn1m-bj12
+    课程: https://underline.io/lecture/33021-i1---segmenting-and-annotating-multimodal-corpus-inspirations-and-principles-from-the-traditional-chinese-medicine
+  tags:
+  - course
+  - multimodal
+  summary_zh: 顾曰国在意大利语言学会会议讨论老年人话语研究的取样、音视频切分和标注。讲座借鉴中医思路，可参考标注方法。页面未提供中医训练集。
+  verified_at: '2026-12-27'
+  license_note: Public programme entry. No permission to redistribute video or corpus materials assumed.
+  status: published
+  authors:
+  - LIV Congresso SLI 2021
+  - Gu, Yueguo
+  source_title: 'I1 - Segmenting and annotating multimodal corpus: inspirations and principles from the traditional Chinese medicine'
+  doi: 10.48448/nn1m-bj12
+  date: 2021.09.09
+  resource_kind: conference lecture
+- id: thesis-yin-suwen-philosophy
+  type: resource
+  name: Translating Su Wen through Chinese philosophy
+  year: 2026
+  venue: ORR (Open Research Repository)
+  links:
+    DOI: https://doi.org/10.17034/32632038.v1
+    登记页: https://orr.qub.ac.uk/articles/thesis/Translating_traditional_Chinese_medicine_anchored_in_philosophy_towards_a_fuller_account_of_the_cultural_richness_of_Su_Wen/32632038/1
+  tags:
+  - translation
+  - glossary
+  summary_zh: 学位论文从中国哲学语境考察《素问》英译，讨论为什么同一概念会有不同解释。仓储说明标注全文封存至 2026 年 12 月 31 日。
+  verified_at: '2026-12-27'
+  license_note: All Rights Reserved. Cite the record. No thesis text is included.
+  status: published
+  authors:
+  - Yiwen Yin
+  source_title: 'Translating traditional Chinese medicine anchored in philosophy: towards a fuller account of the cultural richness of Su Wen'
+  doi: 10.17034/32632038.v1
+  resource_kind: dissertation
+  version: '1'
+  year_basis: DataCite publicationYear
+  embargo_note: Through 2026-12-31 per deposit description. Check actual release separately.
+- id: thesis-yue-neijing-register
+  type: resource
+  name: Clinical expertise and register in translating the Huangdi Neijing
+  year: 2023
+  venue: Macquarie University
+  links:
+    DOI: https://doi.org/10.25949/24180660.v1
+    登记页: https://figshare.mq.edu.au/articles/thesis/Registerial_expertise_in_translation_managing_indeterminacy_in_the_Chinese_medicine_classic_i_Huangdi_Neijing_i_/24180660/1
+  tags:
+  - translation
+  - glossary
+  summary_zh: 论文讨论译者的临床训练与语言经验怎样影响对《黄帝内经》歧义的处理。登记页列出 2022 年的签发日期，仓储记录创建于 2023 年。
+  verified_at: '2026-12-27'
+  license_note: In Copyright. Cite the record. No thesis text is included.
+  status: published
+  authors:
+  - Yue, Yan
+  source_title: 'Registerial expertise in translation: managing indeterminacy in the Chinese medicine classic Huangdi Neijing'
+  doi: 10.25949/24180660.v1
+  resource_kind: dissertation
+  version: '1'
+  year_basis: DataCite publicationYear

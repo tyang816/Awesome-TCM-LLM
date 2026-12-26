@@ -2,16 +2,16 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,901 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,916 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 853](wiki/Papers.md) · [综述 228](wiki/Surveys.md) · [附代码 63](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 406](wiki/Datasets.md) · [版本与访问 378](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **查论文** | [论文与工具 864](wiki/Papers.md) · [综述 228](wiki/Surveys.md) · [附代码 63](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 406](wiki/Datasets.md) · [版本与访问 380](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 148](wiki/Models.md) · [中医权重入口 54](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
-| **找导师** | [按地区与机构 601](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
-| **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
+| **找导师** | [按地区与机构 604](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 187](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 8](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
 **按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 104](wiki/Topics.md#catalog-topic-2) · [脉象 30](wiki/Topics.md#catalog-topic-3) · [针灸 72](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
@@ -296,17 +296,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 853 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 864 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（28）：问诊流程、多智能体
 - **多模态 / 四诊**（110）：舌、面、脉
-- **RAG / 知识图谱**（98）：检索和医案、方剂图谱
+- **RAG / 知识图谱**（99）：检索和医案、方剂图谱
 - **处方 / 组方**（65）：荐药、组方、药对
 - **抽取 / 编码器**（13）：NER、关系抽取、BERT 类编码器
-- **评测论文**（109）：基准和考试；要下载评测集走「数据集」
+- **评测论文**（111）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（13）：编目、门户、可运行工具
-- **其他方法**（129）：对齐、提示、专科任务
-- **更早的工作**（288）：专家系统、舌脉、本体、早期编码器
+- **其他方法**（131）：对齐、提示、专科任务
+- **更早的工作**（294）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -344,13 +344,13 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 601 份人物档案，其中 268 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 604 份人物档案，其中 268 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 
 | 分类 | 人数 |
 | --- | ---: |
-| 高校 | 506 |
+| 高校 | 509 |
 | 产业 | 47 |
 | 医院 | 48 |
 
@@ -366,7 +366,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 辽宁 | 8 |
 | 吉林 | 4 |
 | 黑龙江 | 4 |
-| 上海 | 52 |
+| 上海 | 53 |
 | 江苏 | 26 |
 | 浙江 | 16 |
 | 安徽 | 12 |
@@ -397,7 +397,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 新加坡 | 3 |
 | 美国 | 1 |
 | 澳大利亚 | 1 |
-| 其他 | 16 |
+| 其他 | 18 |
 
 
 </details>
@@ -407,9 +407,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>学习资料</summary>
 
 
-本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 192 门，写在 [Wiki · 学习资料](wiki/Courses.md)，按平台与高校分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 193 门，写在 [Wiki · 学习资料](wiki/Courses.md)，按平台与高校分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **平台分布**：中国大学 MOOC（82） · Coursera（3） · 智慧树（11） · 学堂在线（11） · 中国高校在线开放课程（35） · 其他平台（50）
+- **平台分布**：中国大学 MOOC（82） · Coursera（3） · 智慧树（11） · 学堂在线（11） · 中国高校在线开放课程（35） · 其他平台（51）
 
 
 </details>
