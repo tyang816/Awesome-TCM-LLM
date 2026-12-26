@@ -6650,7 +6650,7 @@ paper-pmid-41295105:
   summary_en: The study compares registration methods for infrared and visible images used in acupoint annotation.
 paper-pmid-40988766:
   name_en: Identification of auricular acupoints using a convolutional neural network
-  summary_en: This study tests a convolutional network on three ear landmarks using photographs from 39 people and practitioner annotations.
+  summary_en: The team used ear images from 39 people at three angles to compare Mask R-CNN predictions for three locations with practitioner placements.
 paper-pmid-40896349:
   name_en: 'Using artificial intelligence for the development of a living evidence map: The pharmacopuncture example'
   summary_en: The paper presents an AI-assisted workflow for maintaining a living map of research on pharmacopuncture in Korean medicine.
@@ -6659,16 +6659,16 @@ paper-pmid-40896350:
   summary_en: A single-college survey compares general and subject-specific use of generative AI among Korean medicine undergraduates.
 paper-pmid-39525633:
   name_en: 'Machine learning model for predicting the cold-heat pattern in Kampo medicine: a multicenter prospective observational study'
-  summary_en: A prospective study across six sites evaluates cold and heat pattern prediction in Kampo outpatients. Read it alongside the 2026 correction.
+  summary_en: The six-site study analysed 622 participants selected for symptom and physician agreement. The 2026 correction addresses affiliation, funding and competing interests.
 paper-pmid-39592902:
   name_en: 'Accurate Acupoint Localization in 2D Hand Images: Evaluating HRNet and ResNet Architectures for Enhanced Detection Performance'
   summary_en: The study compares HRNet and ResNet for locating acupoints in two-dimensional hand images in a Korean medicine setting.
 paper-pmid-37442993:
   name_en: Development of a novel drug information provision system for Kampo medicine using natural language processing technology
-  summary_en: A Japanese natural language classifier matches questions to drug information for 33 Kampo formulations in the Japanese Pharmacopoeia.
+  summary_en: Six pharmacists and three pharmacy students supplied 900 validation questions about 33 formulations. The information matching system achieved an F1 of 0.949.
 paper-pmid-36642513:
   name_en: 'Machine Learning-based Models for Outpatient Prescription of Kampo Formulations: An Analysis of a Health Insurance Claims Database'
-  summary_en: Using separate years of claims data for training and testing, the study examines factors associated with prescriptions of ten Kampo formulations.
+  summary_en: The authors used 2018 and 2019 insurance claims for training and testing respectively and predicted prescriptions for ten Kampo formulations.
 surv-pmid-39944111:
   name_en: Exploring the potential of acupuncture practice education using artificial intelligence
   summary_en: A review of AI-assisted acupuncture education covers point selection and practical skills training.
@@ -7440,13 +7440,13 @@ paper-pmid-38100393:
   summary_en: The study compared prompting strategies on the Korean licensing examination. A 2025 correction concerns authorship details. Exam scores do not establish clinical competence.
 paper-pmid-35598353:
   name_en: 'A prediction model of qi stagnation: A prospective observational study referring to two existing models'
-  summary_en: The prospective study enrolled 1,194 participants. Its random forest used cases in which physicians and both existing scores agreed, an important selection constraint.
+  summary_en: The authors used records on which physicians and two scores agreed to build a random forest with 202 inputs. This selection affects interpretation.
 paper-pmid-29961935:
   name_en: Clinical Reasoning in Kampo Education for Teaching Kampo Beginners
   summary_en: The authors tested a staged introduction to Kampo reasoning in team-based classes. Distinguish learner confidence from demonstrated performance.
 paper-pmid-31331566:
   name_en: 'Prediction of deficiency-excess pattern in Japanese Kampo medicine: Multi-centre data collection'
-  summary_en: Random forests compared important questionnaire and examination features across six clinics, then examined shared predictors for a combined model.
+  summary_en: Random forests were fitted to questionnaires and examination records from six Kampo clinics to identify shared and site-specific predictors.
 paper-pmid-35569769:
   name_en: 'KAMPOmics: A framework for multidisciplinary and comprehensive research on Japanese traditional medicine'
   summary_en: A conceptual framework linking Kampo research across disciplines and scales, useful for mapping evidence types to research questions.
@@ -8979,7 +8979,7 @@ paper-pmid-40518792:
 paper-pmid-41059207:
   name_en: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
   title_en: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
-  summary_en: Researchers extracted mineral medicine records from 56 Chinese and Japanese texts dating from 219 to 1863. The corpus supports comparisons across regions and periods.
+  summary_en: A comparison of 56 Chinese and Japanese texts from 219 to 1863 identified 106 and 100 mineral medicines respectively, with 97 in common.
   orgs_en: []
 paper-pmid-40634310:
   name_en: 'TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition'
@@ -9784,3 +9784,108 @@ hf-cnupo23-korean-medicine:
 ds-km-classics-qa:
   summary_en: The publisher describes 200,325 pairs in 28 categories, with 159,498 for training, 20,216 for validation and 20,611 for testing. No standalone data release was verified.
   name_en: Korean medicine and historical sources QA collection
+person-keio-yoshino-tetsuhiro:
+  summary_en: Project lecturer at Keio University’s Joint Research Laboratory for precision Kampo pattern diagnosis. His studies cover questionnaires, prescription prediction and Japanese drug information retrieval.
+  name_en: Tetsuhiro Yoshino
+  orgs_en:
+  - Keio University
+person-khu-chae-younbyoung:
+  summary_en: Professor at Kyung Hee University studying acupoints. His team uses text mining and network analysis to compare selections across classical texts, cases and trial reports.
+  name_en: Younbyoung Chae
+  orgs_en:
+  - Kyung Hee University
+person-pnu-baek-jin-ung:
+  summary_en: A 2015 Pusan National University report documents his group’s work on Donguibogam. Publications trace term selection, herb co-occurrence and modern literature searches. Current appointment unverified.
+  name_en: Jin Ung Baek
+  orgs_en:
+  - Pusan National University
+ds-donguibogam-editions:
+  summary_en: Heo Jun edited Donguibogam, first printed in 1613. The 2017 reading edition collates eight versions and assigns passage identifiers. Check the source edition in each study.
+  name_en: Donguibogam · early print and 2017 collation
+ds-acusynth-study:
+  summary_en: The study reports extracting point frequencies for 421 clinical studies from Acusynth to analyse front-mu and back-shu combinations. A separate download and terms remain unverified.
+  name_en: Acusynth · study-level selection frequencies
+paper-pmid-23956769:
+  summary_en: Modified mutual information measures co-selection of points in low back pain trials. The authors use it to build a network.
+  name_en: Network analysis of acupuncture points used in the treatment of low back pain
+paper-pmid-24616742:
+  summary_en: The study starts with 2,830 first visits and compares held-out classification after data cleaning and after adding body mass index.
+  name_en: Analysis of questionnaire for traditional medicine and development of decision support system
+paper-pmid-24707313:
+  summary_en: Classification trees were applied to 1,691 initial interviews at Keio University Hospital. The authors stratified cold sensitivity by sex and menopausal status.
+  name_en: Clinical data mining related to the Japanese kampo concept "hie" (oversensitivity to coldness) in men and pre- and postmenopausal women
+paper-pmid-25574179:
+  summary_en: The authors use TF–IDF to rank associations in Donguibogam. Rankings from points to patterns and from patterns to points answer different questions.
+  name_en: 'Data Mining of Acupoint Characteristics from the Classical Medical Text: DongUiBoGam of Korean Medicine'
+paper-pmid-25861371:
+  summary_en: The team identified 102 terms in Donguibogam, compiled 97 candidate herbs and examined related literature for 47 of them.
+  name_en: Establishment of a comprehensive list of candidate antiaging medicinal herb used in korean medicine by text mining of the classical korean medical literature, "dongeuibogam," and preliminary evaluation of the antiaging effects of these herbs
+paper-pmid-26539224:
+  summary_en: The authors map associations between points and body regions in Chimgoogyeongheombang. This source is distinct from Donguibogam.
+  name_en: 'Spatial Patterns of the Indications of Acupoints Using Data Mining in Classic Medical Text: A Possible Visualization of the Meridian System'
+paper-pmid-26773844:
+  summary_en: The researchers first screened Donguibogam for terms related to cognition. They report later experimental observations separately from the historical search.
+  name_en: Studies on medicinal herbs for cognitive enhancement based on the text mining of Dongeuibogam and preliminary evaluation of its effects
+paper-pmid-27058606:
+  summary_en: A term search in Donguibogam yielded 23 candidate formulas. The authors found follow-up literature for 14.
+  name_en: 'Cognitive-Enhancing Herbal Formulae in Korean Medicine: Identification of Candidates by Text Mining and Literature Review'
+paper-pmid-29296561:
+  summary_en: A search of musculoskeletal entries in Donguibogam identified 34 candidate combinations and nine individual herbs. These counts refer to different units.
+  name_en: 'An analysis of the combination frequencies of constituent medicinal herbs in prescriptions for the treatment of bone and joint disorder in Korean medicine: determination of a group of candidate prescriptions for universal use'
+paper-pmid-29583014:
+  summary_en: The team searched Donguibogam for rigidity-related terms, analysed co-prescription frequencies and reviewed earlier studies of ten candidate herbs.
+  name_en: 'Herbal Prescriptions and Medicinal Herbs for Parkinson-Related Rigidity in Korean Medicine: Identification of Candidates Using Text Mining'
+paper-pmid-31275404:
+  summary_en: The corpus includes 3,833 formulas and 1,108 herbs from Donguibogam. The search uses modern concepts, so source terms require contextual interpretation.
+  name_en: Selecting Effective Herbal Medicines for Attention-Deficit/Hyperactivity Disorder via Text Mining of Donguibogam
+paper-pmid-31331585:
+  summary_en: A single-centre study groups 524 new patients presenting with cold sensitivity by accompanying symptoms and compares pattern assessments.
+  name_en: 'Classification of patients with cold sensation by a review of systems database: A single-centre observational study'
+paper-pmid-31614636:
+  summary_en: Eighty practitioners assessed ten published cases online. Networks and TF–IDF describe associations between their pattern assessments and point choices.
+  name_en: Revealing Associations between Diagnosis Patterns and Acupoint Prescriptions Using Medical Data Extracted from Case Reports
+paper-pmid-32147085:
+  summary_en: Six Kampo clinics contributed 153 predictors. Random forests were trained on balanced samples across the four combinations of two pattern axes.
+  name_en: Discrimination of prediction models between cold-heat and deficiency-excess patterns
+paper-pmid-32567332:
+  summary_en: The authors traced trials in seven eligible systematic reviews and compared how frequently points were selected across pain conditions.
+  name_en: 'Exploring traditional acupuncture point selection patterns for pain control: data mining of randomised controlled clinical trials'
+paper-pmid-32742921:
+  summary_en: A search for 26 skin-related terms in Donguibogam identified 626 herbs. The study used TF–IDF to compare profiles for 52 of them.
+  name_en: Identification of candidate medicinal herbs for skincare via data mining of the classic Donguibogam text on Korean medicine
+paper-pmid-32962229:
+  summary_en: The authors compare selections across 30 conditions and reverse the query for 49 points, using Bayes factors to assess associations.
+  name_en: 'Identification of Acupoint Indication from Reverse Inference: Data Mining of Randomized Controlled Clinical Trials'
+paper-pmid-34064891:
+  summary_en: The study compares point selection for 14 conditions in three classical books including Donguibogam. Retain the source book for each extracted record.
+  name_en: 'Diversity of Acupuncture Point Selections According to the Acupuncture Styles and Their Relations to Theoretical Elements in Traditional Asian Medicine: A Data-Mining-Based Literature Study'
+paper-pmid-35024336:
+  summary_en: The authors compared usage of 60 five-phase points across 421 trials and 30 conditions using multidimensional scaling and clustering.
+  name_en: Characteristics of five-phase acupoints from data mining of randomized controlled clinical trials followed by multidimensional scaling
+paper-pmid-35516161:
+  summary_en: The team compared the ten most frequently selected points and their network positions in Donguibogam and material drawn from Cochrane reviews.
+  name_en: 'Diachronic analysis of major acupoints used in ancient and current acupuncture treatments: Changes in main acupoints over time'
+paper-pmid-37559923:
+  summary_en: The study compares point networks for functional dyspepsia and irritable bowel syndrome using degree, closeness, betweenness and eigenvector centrality.
+  name_en: 'Acupuncture treatment for functional gastrointestinal disorders: Identification of major acupoints using network analysis'
+paper-pmid-38050203:
+  summary_en: In an observational study of dysmenorrhea, outcomes were similar whether or not the actual choice matched predictions from an earlier model.
+  name_en: 'Patient prognosis and prediction model for taking Kampo formulas in dysmenorrhea: An observational study'
+paper-pmid-39712517:
+  summary_en: The researchers constructed networks from point frequencies across 421 clinical studies in Acusynth and compared centrality measures.
+  name_en: 'Front-mu and Back-shu Acupoint Selection Patterns: Data Mining and Network Analysis'
+paper-pmid-39737299:
+  summary_en: A 15-person pilot used language processing to condense eight questionnaires to 28 items, followed by topological analysis and network clustering.
+  name_en: 'Topological Data Analysis of Ninjin''yoeito Effects Unraveling Complex Interconnections in Patients With Frailty: A Pilot Study'
+paper-pmid-42299789:
+  summary_en: Of 17 eligible trials in the source review, 15 supplied sufficient point data for a secondary network analysis of chronic pelvic pain.
+  name_en: 'Mapping Acupoint Networks for Chronic Pelvic Pain: A Review-Based Network Analysis of Randomized Trials'
+paper-pmid-42580544:
+  summary_en: The team analysed 111 Kampo formulations at one Japanese university hospital over 21 years. The 288,815 prescriptions corresponded to 57,634 patients. First published in 2026 and assigned to a 2027 issue.
+  name_en: 'Functional prescribing patterns of 111 Kampo formulations in contemporary hospital practice: a 21-year prescription- and patient-level analysis from Japan'
+survey-pmid-42692968:
+  summary_en: The review proposes a body-centred coordinate system for mapping point locations, responses and indications. It presents a conceptual framework.
+  name_en: 'Meridian systems as spatiotemporal networks: An internal body geographic information system'
+paper-pmid-43177947:
+  summary_en: The authors mapped points recommended together across four disease categories in 45 Korean medicine guidelines available through 26 December 2024.
+  name_en: 'Mapping Acupuncture Point Recommendations in Korean Medicine Clinical Practice Guidelines: Insights from Data Mining and Network Analysis'

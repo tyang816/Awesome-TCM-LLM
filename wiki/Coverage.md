@@ -13,12 +13,12 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 414 | 获取条件 Access 414 · 许可备注 Licence notes 414 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 416 | 获取条件 Access 416 · 许可备注 Licence notes 416 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 149 | HF 目录 44 条，44 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 223 | 同族号 222 | 族号待查 1 |
-| [人物 · People](People.md) | 608 | 单列校方导师依据 269 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 960 | 附代码 65 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 229 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [人物 · People](People.md) | 611 | 单列校方导师依据 269 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 987 | 附代码 65 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 230 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
@@ -57,11 +57,12 @@ Priorities include regional model hubs, publication updates, library editions, i
 Each entry has access and rights notes. Some require an application or have only a paper available.
 
 <details>
-<summary>论文可查，数据入口待确认 · Find a current data source · 12</summary>
+<summary>论文可查，数据入口待确认 · Find a current data source · 13</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
 | ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料） | 2026-12-27 |  [[论文](https://arxiv.org/abs/2507.15275)] [[论文正文](https://arxiv.org/html/2507.15275v1)] |
+| Acusynth 选穴频率资料 | 2026-12-27 |  [[论文](https://doi.org/10.1089/acu.2024.0048)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39712517/)] [[学校档案](https://khu.elsevierpure.com/en/publications/front-mu-and-back-shu-acupoint-selection-patterns-data-mining-and/)] |
 | HIT 2.0 草药成分靶点库 | 2026-12-27 |  [[网站](http://hit2.badd-cao.net/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/)] [[DOI](https://doi.org/10.1093/nar/gkab1011)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34986599/)] |
 | LTM-TCM 中西医分子表型链接库 | 2026-12-27 |  [[原网站](http://cloud.tasly.com/#/tcm/home)] [[DOI](https://doi.org/10.1016/j.phrs.2022.106185)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35306140/)] |
 | SuperTCM 中药生物文化数据库 | 2026-12-27 |  [[原网站](http://tcm.charite.de/supertcm)] [[论文](https://europepmc.org/article/MED/34656056)] [[DOI](https://doi.org/10.1016/j.biopha.2021.112315)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34656056/)] |

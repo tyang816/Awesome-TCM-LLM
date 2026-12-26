@@ -39546,12 +39546,12 @@ items:
   verified_at: '2026-12-26'
 - id: paper-pmid-40988766
   name: Identification of auricular acupoints using a convolutional neural network
-  title_zh: 卷积神经网络如何在耳部照片中定位穴位
+  title_zh: 耳穴定位模型如何与人工标注比较
   type: resource
   year: 2026
-  venue: Integr Med Res
+  venue: Integrative Medicine Research
   doi: 10.1016/j.imr.2025.101226
-  summary_zh: 研究用 39 人的耳部图像评估三个耳穴的定位，并与韩医从业者的标注对照。
+  summary_zh: 研究从三个角度拍摄 39 人的耳部图像，用 Mask R-CNN 预测三个耳穴的位置，与韩医从业者的定位对照。
   tags:
   - multimodal
   - acupuncture
@@ -39559,8 +39559,27 @@ items:
   links:
     DOI: https://doi.org/10.1016/j.imr.2025.101226
     Europe PMC: https://europepmc.org/article/MED/40988766
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40988766/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12450629/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  paper_title: Identification of auricular acupoints using a convolutional neural network
+  year_basis: 卷期年或在线年，另列首次发表日
+  authors:
+  - Junsuk Kim
+  - Youngseok Kim
+  - Da-Eun Yoon
+  - In-Seon Lee
+  - Younbyoung Chae
+  first_author: Junsuk Kim
+  pmid: '40988766'
+  first_publication_date: '2025-08-18'
+  license_note: 'Europe PMC article tag: CC BY-NC-ND. Underlying texts and data require separate checks.'
+  volume: '15'
+  issue: '1'
+  pages: '101226'
+  related_ids:
+  - person-khu-chae-younbyoung
 - id: paper-pmid-40896349
   name: 'Using artificial intelligence for the development of a living evidence map: The pharmacopuncture example'
   title_zh: 如何用 AI 持续更新韩医药针研究证据图
@@ -39597,21 +39616,54 @@ items:
   verified_at: '2026-12-26'
 - id: paper-pmid-39525633
   name: 'Machine learning model for predicting the cold-heat pattern in Kampo medicine: a multicenter prospective observational study'
-  title_zh: 日本汉方寒热模式预测的多中心前瞻研究
+  title_zh: 寒热四类预测如何筛选样本
   type: resource
   year: 2024
-  venue: Front Pharmacol
+  venue: Frontiers in Pharmacology
   doi: 10.3389/fphar.2024.1412593
-  summary_zh: 六家机构参与的观察研究以汉方初诊资料考察寒热模式识别。阅读时请同时查看期刊在 2026 年发布的更正。
+  summary_zh: 六家机构研究 622 人，纳入时考虑自述症状与医师判断是否相符。2026 年更正涉及作者单位、经费及利益冲突披露。
   tags:
   - clinical
   - east-asian-tm
+  - classification
   links:
     DOI: https://doi.org/10.3389/fphar.2024.1412593
     Europe PMC: https://europepmc.org/article/MED/39525633
     更正: https://doi.org/10.3389/fphar.2026.1789439
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39525633/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11543495/
+    更正说明: https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1789439/full
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  paper_title: 'Machine learning model for predicting the cold-heat pattern in Kampo medicine: a multicenter prospective observational study'
+  year_basis: 卷期年或在线年，另列首次发表日
+  authors:
+  - Ayako Maeda-Minami
+  - Tetsuhiro Yoshino
+  - Kotoe Katayama
+  - Yuko Horiba
+  - Hiroaki Hikiami
+  - Yutaka Shimada
+  - Takao Namiki
+  - Eiichi Tahara
+  - Kiyoshi Minamizawa
+  - Shin-Ichi Muramatsu
+  - Rui Yamaguchi
+  - Seiya Imoto
+  - Satoru Miyano
+  - Hideki Mima
+  - Kazushi Uneda
+  - Tatsuya Nogami
+  - Koichi Fukunaga
+  - Kenji Watanabe
+  first_author: Ayako Maeda-Minami
+  pmid: '39525633'
+  first_publication_date: '2024-10-25'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '15'
+  pages: '1412593'
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
 - id: paper-pmid-39592902
   name: 'Accurate Acupoint Localization in 2D Hand Images: Evaluating HRNet and ResNet Architectures for Enhanced Detection Performance'
   title_zh: 在二维手部照片中比较两种穴位定位网络
@@ -39631,36 +39683,85 @@ items:
   verified_at: '2026-12-26'
 - id: paper-pmid-37442993
   name: Development of a novel drug information provision system for Kampo medicine using natural language processing technology
-  title_zh: 用日语自然语言处理查询汉方用药信息
+  title_zh: 日语提问如何匹配到汉方药品信息
   type: resource
   year: 2023
-  venue: BMC Med Inform Decis Mak
+  venue: BMC Medical Informatics and Decision Making
   doi: 10.1186/s12911-023-02230-3
-  summary_zh: 研究以日本药局方收载的 33 个汉方制剂为对象，利用自然语言分类器把日语问题匹配到药品信息。
+  summary_zh: 6 名药师与 3 名药学学生提供 900 道验证题，覆盖 33 种制剂。系统的 F1 为 0.949，衡量问题与药品信息的匹配。
   tags:
   - tool
   - east-asian-tm
+  - extract
   links:
     DOI: https://doi.org/10.1186/s12911-023-02230-3
     Europe PMC: https://europepmc.org/article/MED/37442993
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37442993/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  paper_title: Development of a novel drug information provision system for Kampo medicine using natural language processing technology
+  year_basis: 卷期年或在线年，另列首次发表日
+  authors:
+  - Ayako Maeda-Minami
+  - Tetsuhiro Yoshino
+  - Tetsuro Yumoto
+  - Kayoko Sato
+  - Atsunobu Sagara
+  - Kenjiro Inaba
+  - Hidenori Kominato
+  - Takao Kimura
+  - Tetsuya Takishita
+  - Gen Watanabe
+  - Tomonori Nakamura
+  - Yasunari Mano
+  - Yuko Horiba
+  - Kenji Watanabe
+  - Junzo Kamei
+  first_author: Ayako Maeda-Minami
+  pmid: '37442993'
+  first_publication_date: '2023-07-13'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '23'
+  issue: '1'
+  pages: '119'
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
 - id: paper-pmid-36642513
   name: 'Machine Learning-based Models for Outpatient Prescription of Kampo Formulations: An Analysis of a Health Insurance Claims Database'
-  title_zh: 用日本医保数据研究汉方门诊处方模式
+  title_zh: 怎样按年份检验汉方处方预测模型
   type: resource
   year: 2024
-  venue: J Epidemiol
+  venue: Journal of Epidemiology
   doi: 10.2188/jea.je20220089
-  summary_zh: 研究按年份分开训练与测试数据，分析与十种常用汉方制剂处方相关的因素。
+  summary_zh: 研究用 2018 年和 2019 年保险理赔样本分别训练和测试模型，比较十种常用汉方制剂的处方预测。
   tags:
   - prescription
   - east-asian-tm
+  - clinical
+  - classification
   links:
     DOI: https://doi.org/10.2188/jea.je20220089
     Europe PMC: https://europepmc.org/article/MED/36642513
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36642513/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10701253/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  paper_title: 'Machine Learning-based Models for Outpatient Prescription of Kampo Formulations: An Analysis of a Health Insurance Claims Database'
+  year_basis: 卷期年或在线年，另列首次发表日
+  authors:
+  - Hayato Yamana
+  - Akira Okada
+  - Sachiko Ono
+  - Nobuaki Michihata
+  - Taisuke Jo
+  - Hideo Yasunaga
+  first_author: Hayato Yamana
+  pmid: '36642513'
+  first_publication_date: '2023-05-31'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '34'
+  issue: '1'
+  pages: 8-15
 - id: surv-pmid-39944111
   name: Exploring the potential of acupuncture practice education using artificial intelligence
   title_zh: 人工智能如何用于针灸操作教学
@@ -40294,9 +40395,11 @@ items:
     机构: https://kiom.re.kr/board.es?bid=0002&mid=a10205000000
   license_note: KIOM’s 2026-06-29 terms allow ordinary personal non-commercial browsing. Prior written approval is required for research collection, AI, bulk use and redistribution. The guide footer does not license the database.
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: public-reading
   access_checked_at: '2026-12-26'
+  related_ids:
+  - ds-donguibogam-editions
 - id: expert-bnf-france-chine-botanique
   name: 法国国家图书馆中法交流专题中的本草图谱
   type: expert
@@ -44778,21 +44881,39 @@ items:
   doi: 10.1371/journal.pdig.0000416
 - id: paper-pmid-35598353
   name: 'A prediction model of qi stagnation: A prospective observational study referring to two existing models'
-  title_zh: 汉方气滞判断的参考标准与预测模型
+  title_zh: 怎样构建气滞预测模型的参照标签
   type: resource
   year: 2022
-  venue: Comput Biol Med
-  summary_zh: 前瞻性观察纳入 1,194 人。研究者以医生判断与两种既有评分一致的样本为参照，比较随机森林与原有评分。筛选一致样本会影响结果适用范围。
+  venue: Computers in Biology and Medicine
+  summary_zh: 研究以医师判断与两种既有量表一致的记录为参照，利用 202 项输入训练随机森林。理解结果时要看纳入了哪些病例。
   tags:
   - kampo
   - classification
+  - east-asian-tm
+  - clinical
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/35598353/
     DOI: https://doi.org/10.1016/j.compbiomed.2022.105619
   status: published
-  verified_at: '2026-12-26'
-  license_note: Bibliographic metadata and original summary. Consult the publisher for article and data terms.
+  verified_at: '2026-12-27'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
   doi: 10.1016/j.compbiomed.2022.105619
+  paper_title: 'A prediction model of qi stagnation: A prospective observational study referring to two existing models'
+  year_basis: 卷期年或在线年，另列首次发表日
+  authors:
+  - Ayako Maeda-Minami
+  - Keiko Ihara
+  - Tetsuhiro Yoshino
+  - Yuko Horiba
+  - Masaru Mimura
+  - Kenji Watanabe
+  first_author: Ayako Maeda-Minami
+  pmid: '35598353'
+  first_publication_date: '2022-05-16'
+  volume: '146'
+  pages: '105619'
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
 - id: paper-pmid-29961935
   name: Clinical Reasoning in Kampo Education for Teaching Kampo Beginners
   title_zh: 如何向初学者讲授汉方临床推理
@@ -44810,21 +44931,50 @@ items:
   license_note: Bibliographic metadata and original summary. Consult the publisher for article and data terms.
 - id: paper-pmid-31331566
   name: 'Prediction of deficiency-excess pattern in Japanese Kampo medicine: Multi-centre data collection'
-  title_zh: 六家日本汉方门诊的虚实判断研究
+  title_zh: 六家门诊对虚实判断最看重的特征相同吗
   type: resource
   year: 2019
-  venue: Complement Ther Med
-  summary_zh: 研究用问卷和体征建立随机森林，比较六家门诊各自最重要的输入，再分析不同中心共有的特征。适合查阅多中心特征筛选设计。
+  venue: Complementary Therapies in Medicine
+  summary_zh: 研究用问卷和体征建立随机森林，比较六家门诊各自最重要的输入，再分析不同中心共有的特征。
   tags:
   - kampo
   - classification
+  - east-asian-tm
+  - clinical
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/31331566/
     DOI: https://doi.org/10.1016/j.ctim.2019.07.003
   status: published
-  verified_at: '2026-12-26'
-  license_note: Bibliographic metadata and original summary. Consult the publisher for article and data terms.
+  verified_at: '2026-12-27'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
   doi: 10.1016/j.ctim.2019.07.003
+  paper_title: 'Prediction of deficiency-excess pattern in Japanese Kampo medicine: Multi-centre data collection'
+  year_basis: 卷期年或在线年，另列首次发表日
+  authors:
+  - Ayako Maeda-Minami
+  - Tetsuhiro Yoshino
+  - Kotoe Katayama
+  - Yuko Horiba
+  - Hiroaki Hikiami
+  - Yutaka Shimada
+  - Takao Namiki
+  - Eiichi Tahara
+  - Kiyoshi Minamizawa
+  - Shinichi Muramatsu
+  - Rui Yamaguchi
+  - Seiya Imoto
+  - Satoru Miyano
+  - Hideki Mima
+  - Masaru Mimura
+  - Tomonori Nakamura
+  - Kenji Watanabe
+  first_author: Ayako Maeda-Minami
+  pmid: '31331566'
+  first_publication_date: '2019-07-05'
+  volume: '45'
+  pages: 228-233
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
 - id: paper-pmid-35569769
   name: 'KAMPOmics: A framework for multidisciplinary and comprehensive research on Japanese traditional medicine'
   title_zh: KAMPOmics 如何组织跨学科汉方证据
@@ -55861,20 +56011,21 @@ items:
   name: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
   paper_title: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
   type: resource
-  venue: Front Pharmacol
+  venue: Frontiers in Pharmacology
   year: 2025
-  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  year_basis: 卷期年或在线年，另列首次发表日
   authors:
   - Min Dai
   - Ding Wang
   first_author: Min Dai
   pmid: '41059207'
-  summary_zh: 研究从中日两国 56 部历史医籍中提取矿物药记载，年代跨公元 219 至 1863 年。可比较不同地区、时期的药名和共现关系。
+  summary_zh: 研究从公元 219 至 1863 年间的 56 部医书中提取矿物药。中日资料分别记载 106 种和 100 种，其中 97 种重合。
   volume: '16'
   tags:
   - history
   - knowledge-graph
   - east-asian-tm
+  - extract
   links:
     DOI: https://doi.org/10.3389/fphar.2025.1584500
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41059207/
@@ -55885,7 +56036,10 @@ items:
   article_number: '1584500'
   doi: 10.3389/fphar.2025.1584500
   pmcid: PMC12498019
-  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  title_zh: 中日古医书中的矿物药怎样对照
+  first_publication_date: '2025-09-22'
+  pages: '1584500'
 - id: paper-pmid-40634310
   name: 'TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition'
   paper_title: 'TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition'
@@ -59853,6 +60007,8 @@ items:
   article_number: '1632303'
   verified_at: '2026-12-27'
   status: published
+  related_ids:
+  - person-khu-chae-younbyoung
 - id: paper-pmid-27619018
   name: 'Predicting Japanese Kampo formulas by analyzing database of medical records: a preliminary observational study'
   paper_title: 'Predicting Japanese Kampo formulas by analyzing database of medical records: a preliminary observational study'
@@ -59885,6 +60041,8 @@ items:
   article_number: '118'
   verified_at: '2026-12-27'
   status: published
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
 - id: paper-pmid-40165879
   name: 'National Health Insurance Data as a Research Tool in Korean Medicine: a guide to database utilization and methodological approaches'
   paper_title: 'National Health Insurance Data as a Research Tool in Korean Medicine: a guide to database utilization and methodological approaches'
@@ -62414,3 +62572,1128 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - hf-cnupo23-korean-medicine
+- id: person-keio-yoshino-tetsuhiro
+  status: published
+  summary_zh: 庆应义塾大学医学院汉方辨证联合研究室特任讲师。研究问卷建模、汉方处方预测与日语药品问答。
+  verified_at: '2026-12-27'
+  name: 吉野鉄大
+  type: person
+  section: 高校
+  year: 2026
+  year_basis: 核对任职页的年份
+  orgs:
+  - 庆应义塾大学
+  venue: 庆应义塾大学
+  tags:
+  - researcher
+  - university
+  links:
+    任职: https://www.keio.ac.jp/en/researcher/100007213/
+    日文主页: https://www.keio.ac.jp/ja/researcher/100007213/
+    研究论文: https://pubmed.ncbi.nlm.nih.gov/27619018/
+  license_note: Public institutional and publication records only. No current recruitment or supervision status inferred.
+  related_ids:
+  - paper-pmid-31331585
+  - paper-pmid-32147085
+  - paper-pmid-38050203
+  - paper-pmid-31331566
+  - paper-pmid-35598353
+  - paper-pmid-37442993
+  - paper-pmid-39525633
+  - paper-pmid-27619018
+- id: person-khu-chae-younbyoung
+  status: published
+  summary_zh: 庆熙大学韩医学院教授，研究经穴学。团队从古籍、医案和临床试验中提取穴位组合，比较不同资料呈现的规律。
+  verified_at: '2026-12-27'
+  name: 채윤병
+  type: person
+  section: 高校
+  year: 2026
+  year_basis: 核对任职页的年份
+  orgs:
+  - 庆熙大学
+  venue: 庆熙大学
+  tags:
+  - researcher
+  - university
+  links:
+    学院: https://khglobal.khu.ac.kr/kmc_kor/user/contents/view.do?menuNo=4200079
+    论文档案: https://khu.elsevierpure.com/en/publications/data-mining-of-acupoint-characteristics-from-the-classical-medica-2/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25574179/
+  license_note: Public institutional and publication records only. No current recruitment or supervision status inferred.
+  related_ids:
+  - paper-pmid-23956769
+  - paper-pmid-25574179
+  - paper-pmid-26539224
+  - paper-pmid-31614636
+  - paper-pmid-32567332
+  - paper-pmid-32742921
+  - paper-pmid-32962229
+  - paper-pmid-35024336
+  - paper-pmid-35516161
+  - paper-pmid-37559923
+  - paper-pmid-39712517
+  - paper-pmid-42299789
+  - survey-pmid-42692968
+  - paper-pmid-43177947
+  - paper-pmid-40988766
+  - paper-pmid-41070078
+- id: person-pnu-baek-jin-ung
+  status: published
+  summary_zh: 釜山大学 2015 年报道了백진웅 教授团队对《东医宝鉴》的检索研究。可沿署名查找词语筛选、药材共现和现代文献对照工作。当前职务待核。
+  verified_at: '2026-12-27'
+  name: 백진웅
+  type: person
+  section: 高校
+  year: 2015
+  year_basis: 校方报道年份
+  orgs:
+  - 釜山大学
+  venue: 釜山大学
+  tags:
+  - researcher
+  - university
+  links:
+    校方报道: https://www.pusan.ac.kr/kor/CMS/Board/Board.do?board_seq=336260&mCode=MN110&mgr_seq=13&mode=view&page=349
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25861371/
+  license_note: Public institutional and publication records only. No current recruitment or supervision status inferred.
+  related_ids:
+  - paper-pmid-25861371
+  - paper-pmid-26773844
+  - paper-pmid-27058606
+  - paper-pmid-29296561
+  - paper-pmid-29583014
+  - paper-pmid-31275404
+- id: ds-donguibogam-editions
+  status: published
+  summary_zh: 许浚主持编纂的《东医宝鉴》于 1613 年初刊。2017 年校勘读本参校 8 种版本，并按条编号。引用古籍研究时请注明所用版本。
+  verified_at: '2026-12-27'
+  name: 《东医宝鉴》初刊与校勘本书目
+  name_variants:
+  - 東醫寶鑑
+  - 동의보감
+  - Donguibogam
+  - Dongui Bogam
+  - Dongeuibogam
+  - DongUiBoGam
+  - Dongyi Baojian
+  type: dataset
+  section: 东亚传统医学
+  tags:
+  - classics
+  - east-asian-tm
+  year: 2017
+  year_basis: 现代校勘读本出版年，原书 1613 年初刊
+  date: 2017.12.08
+  links:
+    校勘本: https://info.mediclassics.kr/bookshelf/books/dybg_origin
+    书目: https://www.unesco.org/en/memory-world/donguibogam-principles-and-practice-eastern-medicine?hub=1081
+    使用条款: https://info.mediclassics.kr/document/guide/license
+  license_note: Bibliographic pointers only. Check the publisher for the modern edition. The Korean Classics database separately requires prior written approval for research collection, AI use and redistribution.
+  access: public-record
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - ds-kiom-mediclassics-guide
+  - paper-pmid-25574179
+  - paper-pmid-25861371
+  - paper-pmid-26773844
+  - paper-pmid-27058606
+  - paper-pmid-29296561
+  - paper-pmid-29583014
+  - paper-pmid-31275404
+  - paper-pmid-32742921
+  - paper-pmid-34064891
+  - paper-pmid-35516161
+- id: ds-acusynth-study
+  status: published
+  summary_zh: 论文说明研究者从 Acusynth 中提取 421 项临床研究的选穴频率，用于比较募穴和背俞穴的组合。尚未核实独立下载地址和再利用许可。
+  verified_at: '2026-12-27'
+  name: Acusynth 选穴频率资料
+  type: dataset
+  year: 2024
+  section: 东亚传统医学
+  year_basis: 引用该库的论文年份
+  tags:
+  - acupuncture
+  - east-asian-tm
+  links:
+    论文: https://doi.org/10.1089/acu.2024.0048
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39712517/
+    学校档案: https://khu.elsevierpure.com/en/publications/front-mu-and-back-shu-acupoint-selection-patterns-data-mining-and/
+  license_note: Cited by the publication. No standalone file access or reuse licence verified.
+  access: paper-only
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-39712517
+- id: paper-pmid-23956769
+  status: published
+  summary_zh: 研究用修正互信息衡量试验中两个穴位一起出现的程度，再画出配穴网络。
+  verified_at: '2026-12-27'
+  name: Network analysis of acupuncture points used in the treatment of low back pain
+  title_zh: 怎样识别腰痛研究中的常见配穴
+  paper_title: Network analysis of acupuncture points used in the treatment of low back pain
+  type: resource
+  year: 2013
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Evidence-Based Complementary and Alternative Medicine
+  authors:
+  - Soon-Ho Lee
+  - Chang-Eop Kim
+  - In-Seon Lee
+  - Won-Mo Jung
+  - Hong-Gee Kim
+  - Hyunchul Jang
+  - Sang-Jeong Kim
+  - Hyejung Lee
+  - Hi-Joon Park
+  - Younbyoung Chae
+  first_author: Soon-Ho Lee
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1155/2013/402180
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23956769/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3730389/
+  pmid: '23956769'
+  doi: 10.1155/2013/402180
+  first_publication_date: '2013-07-16'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2013'
+  pages: '402180'
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-24616742
+  status: published
+  summary_zh: 研究从 2,830 名初诊者的问卷出发，分步比较清洗数据、加入体重指数后测试集判别率的变化。
+  verified_at: '2026-12-27'
+  name: Analysis of questionnaire for traditional medicine and development of decision support system
+  title_zh: 体重指数会改变虚实分类结果吗
+  paper_title: Analysis of questionnaire for traditional medicine and development of decision support system
+  type: resource
+  year: 2014
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Evidence-Based Complementary and Alternative Medicine
+  authors:
+  - Kotoe Katayama
+  - Rui Yamaguchi
+  - Seiya Imoto
+  - Kenji Watanabe
+  - Satoru Miyano
+  first_author: Kotoe Katayama
+  tags:
+  - east-asian-tm
+  - clinical
+  - classification
+  links:
+    DOI: https://doi.org/10.1155/2014/974139
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24616742/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3926230/
+  pmid: '24616742'
+  doi: 10.1155/2014/974139
+  first_publication_date: '2014-01-29'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2014'
+  pages: '974139'
+- id: paper-pmid-24707313
+  status: published
+  summary_zh: 研究用分类回归树分析庆应大学医院 1,691 名初诊者的问诊资料，按性别和绝经阶段比较怕冷伴随的症状。
+  verified_at: '2026-12-27'
+  name: Clinical data mining related to the Japanese kampo concept "hie" (oversensitivity to coldness) in men and pre- and postmenopausal women
+  title_zh: 怎样用分类树研究怕冷症状
+  paper_title: Clinical data mining related to the Japanese kampo concept "hie" (oversensitivity to coldness) in men and pre- and postmenopausal women
+  type: resource
+  year: 2014
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Evidence-Based Complementary and Alternative Medicine
+  authors:
+  - H Tokunaga
+  - K Munakata
+  - K Katayama
+  - R Yamaguchi
+  - S Imoto
+  - S Miyano
+  - K Watanabe
+  first_author: H Tokunaga
+  tags:
+  - east-asian-tm
+  - clinical
+  - classification
+  links:
+    DOI: https://doi.org/10.1155/2014/832824
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24707313/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3953564/
+  pmid: '24707313'
+  doi: 10.1155/2014/832824
+  first_publication_date: '2014-02-24'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2014'
+  pages: '832824'
+- id: paper-pmid-25574179
+  status: published
+  summary_zh: 作者用词频和逆文档频率衡量关联，分别从穴位找证候、从证候找穴位。这两个方向回答的问题不同。
+  verified_at: '2026-12-27'
+  name: 'Data Mining of Acupoint Characteristics from the Classical Medical Text: DongUiBoGam of Korean Medicine'
+  title_zh: 《东医宝鉴》里哪些穴位常与某类证候同现
+  paper_title: 'Data Mining of Acupoint Characteristics from the Classical Medical Text: DongUiBoGam of Korean Medicine'
+  type: resource
+  year: 2014
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Evidence-Based Complementary and Alternative Medicine
+  authors:
+  - Taehyung Lee
+  - Won-Mo Jung
+  - In-Seon Lee
+  - Ye-Seul Lee
+  - Hyejung Lee
+  - Hi-Joon Park
+  - Namil Kim
+  - Younbyoung Chae
+  first_author: Taehyung Lee
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1155/2014/329563
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25574179/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4276123/
+    校方档案: https://khu.elsevierpure.com/en/publications/data-mining-of-acupoint-characteristics-from-the-classical-medica-2/
+  pmid: '25574179'
+  doi: 10.1155/2014/329563
+  first_publication_date: '2014-12-09'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2014'
+  pages: '329563'
+  related_ids:
+  - person-khu-chae-younbyoung
+  - ds-donguibogam-editions
+- id: paper-pmid-25861371
+  status: published
+  summary_zh: 研究从《东医宝鉴》筛出 102 个描述性词语，归纳 97 种候选药材，并对其中 47 种继续查文献。
+  verified_at: '2026-12-27'
+  name: Establishment of a comprehensive list of candidate antiaging medicinal herb used in korean medicine by text mining of the classical korean medical literature, "dongeuibogam," and preliminary evaluation of the antiaging effects of these herbs
+  title_zh: 怎样从古籍检索词整理候选药材
+  paper_title: Establishment of a comprehensive list of candidate antiaging medicinal herb used in korean medicine by text mining of the classical korean medical literature, "dongeuibogam," and preliminary evaluation of the antiaging effects of these herbs
+  type: resource
+  year: 2015
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Evidence-Based Complementary and Alternative Medicine
+  authors:
+  - Moo Jin Choi
+  - Byung Tae Choi
+  - Hwa Kyoung Shin
+  - Byung Cheul Shin
+  - Yoo Kyoung Han
+  - Jin Ung Baek
+  first_author: Moo Jin Choi
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.1155/2015/873185
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25861371/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4377522/
+  pmid: '25861371'
+  doi: 10.1155/2015/873185
+  first_publication_date: '2015-03-10'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2015'
+  pages: '873185'
+  related_ids:
+  - person-pnu-baek-jin-ung
+  - ds-donguibogam-editions
+- id: paper-pmid-26539224
+  status: published
+  summary_zh: 研究从《针灸经验方》整理穴位与病位的文字关联，再用空间图展示分布。该书与《东医宝鉴》要分开检索。
+  verified_at: '2026-12-27'
+  name: 'Spatial Patterns of the Indications of Acupoints Using Data Mining in Classic Medical Text: A Possible Visualization of the Meridian System'
+  title_zh: 怎样把《针灸经验方》的文字对应到身体部位
+  paper_title: 'Spatial Patterns of the Indications of Acupoints Using Data Mining in Classic Medical Text: A Possible Visualization of the Meridian System'
+  type: resource
+  year: 2015
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Evidence-Based Complementary and Alternative Medicine
+  authors:
+  - Won-Mo Jung
+  - Taehyung Lee
+  - In-Seon Lee
+  - Sanghyun Kim
+  - Hyunchul Jang
+  - Song-Yi Kim
+  - Hi-Joon Park
+  - Younbyoung Chae
+  first_author: Won-Mo Jung
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1155/2015/457071
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26539224/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4619912/
+  pmid: '26539224'
+  doi: 10.1155/2015/457071
+  first_publication_date: '2015-10-11'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2015'
+  pages: '457071'
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-26773844
+  status: published
+  summary_zh: 作者先从《东医宝鉴》按认知相关词筛选候选药材，之后另做实验。古籍词频与实验指标要分别解读。
+  verified_at: '2026-12-27'
+  name: Studies on medicinal herbs for cognitive enhancement based on the text mining of Dongeuibogam and preliminary evaluation of its effects
+  title_zh: 怎样区分古籍筛选与后续验证
+  paper_title: Studies on medicinal herbs for cognitive enhancement based on the text mining of Dongeuibogam and preliminary evaluation of its effects
+  type: resource
+  year: 2016
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Journal of Ethnopharmacology
+  authors:
+  - Malk Eun Pak
+  - Yu Ri Kim
+  - Ha Neui Kim
+  - Sung Min Ahn
+  - Hwa Kyoung Shin
+  - Jin Ung Baek
+  - Byung Tae Choi
+  first_author: Malk Eun Pak
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.1016/j.jep.2016.01.006
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26773844/
+  pmid: '26773844'
+  doi: 10.1016/j.jep.2016.01.006
+  first_publication_date: '2016-01-07'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  volume: '179'
+  pages: 383-390
+  related_ids:
+  - person-pnu-baek-jin-ung
+  - ds-donguibogam-editions
+- id: paper-pmid-27058606
+  status: published
+  summary_zh: 研究按认知相关词语找出 23 首候选方，其中 14 首能在后续文献检索中找到相关报告。
+  verified_at: '2026-12-27'
+  name: 'Cognitive-Enhancing Herbal Formulae in Korean Medicine: Identification of Candidates by Text Mining and Literature Review'
+  title_zh: 《东医宝鉴》中的方剂怎样与现代论文对应
+  paper_title: 'Cognitive-Enhancing Herbal Formulae in Korean Medicine: Identification of Candidates by Text Mining and Literature Review'
+  type: resource
+  year: 2016
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: The Journal of Alternative and Complementary Medicine
+  authors:
+  - Seung Bin Pae
+  - Byeong Cheol Yun
+  - Yoo Kyoung Han
+  - Byung Tae Choi
+  - Hwa Kyoung Shin
+  - Jin Ung Baek
+  first_author: Seung Bin Pae
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.1089/acm.2015.0257
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27058606/
+  pmid: '27058606'
+  doi: 10.1089/acm.2015.0257
+  first_publication_date: '2016-04-08'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  volume: '22'
+  issue: '5'
+  pages: 413-418
+  related_ids:
+  - person-pnu-baek-jin-ung
+  - ds-donguibogam-editions
+- id: paper-pmid-29296561
+  status: published
+  summary_zh: 作者从《东医宝鉴》骨关节相关条目出发，列出 34 组候选配伍和 9 种候选单味药。两种计数需分开。
+  verified_at: '2026-12-27'
+  name: 'An analysis of the combination frequencies of constituent medicinal herbs in prescriptions for the treatment of bone and joint disorder in Korean medicine: determination of a group of candidate prescriptions for universal use'
+  title_zh: 从共现频次区分药材与配伍
+  paper_title: 'An analysis of the combination frequencies of constituent medicinal herbs in prescriptions for the treatment of bone and joint disorder in Korean medicine: determination of a group of candidate prescriptions for universal use'
+  type: resource
+  year: 2017
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Integrative Medicine Research
+  authors:
+  - Yoo Kyoung Han
+  - Seo Yul Kim
+  - Jae Young Ahn
+  - Jin Ung Baek
+  first_author: Yoo Kyoung Han
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2017.09.001
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29296561/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5741390/
+  pmid: '29296561'
+  doi: 10.1016/j.imr.2017.09.001
+  first_publication_date: '2017-09-19'
+  license_note: 'Europe PMC article tag: CC BY-NC-ND. Underlying texts and data require separate checks.'
+  volume: '6'
+  issue: '4'
+  pages: 344-353
+  related_ids:
+  - person-pnu-baek-jin-ung
+  - ds-donguibogam-editions
+- id: paper-pmid-29583014
+  status: published
+  summary_zh: 作者先查《东医宝鉴》中描述肌强直的词，再统计配伍并为 10 种候选药材查找相关研究。
+  verified_at: '2026-12-27'
+  name: 'Herbal Prescriptions and Medicinal Herbs for Parkinson-Related Rigidity in Korean Medicine: Identification of Candidates Using Text Mining'
+  title_zh: 古籍里怎样检索肌强直相关表述
+  paper_title: 'Herbal Prescriptions and Medicinal Herbs for Parkinson-Related Rigidity in Korean Medicine: Identification of Candidates Using Text Mining'
+  type: resource
+  year: 2018
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: The Journal of Alternative and Complementary Medicine
+  authors:
+  - So Hyun Park
+  - Min Seob Hwang
+  - Hye Jin Park
+  - Hwa Kyoung Shin
+  - Jin Ung Baek
+  - Byung Tae Choi
+  first_author: So Hyun Park
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.1089/acm.2017.0387
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29583014/
+  pmid: '29583014'
+  doi: 10.1089/acm.2017.0387
+  first_publication_date: '2018-03-27'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  volume: '24'
+  issue: '7'
+  pages: 733-740
+  related_ids:
+  - person-pnu-baek-jin-ung
+  - ds-donguibogam-editions
+- id: paper-pmid-31275404
+  status: published
+  summary_zh: 语料覆盖《东医宝鉴》中的 3,833 首方、1,108 种药材。研究用现代问题组织检索词，古籍原词不能直接当作现代诊断。
+  verified_at: '2026-12-27'
+  name: Selecting Effective Herbal Medicines for Attention-Deficit/Hyperactivity Disorder via Text Mining of Donguibogam
+  title_zh: 注意力相关词语如何映射到古籍方药
+  paper_title: Selecting Effective Herbal Medicines for Attention-Deficit/Hyperactivity Disorder via Text Mining of Donguibogam
+  type: resource
+  year: 2019
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Evidence-Based Complementary and Alternative Medicine
+  authors:
+  - Hyo Won Bae
+  - Se Yeon Lee
+  - Sung Ji Kim
+  - Hwa Kyoung Shin
+  - Byung Tae Choi
+  - Jin Ung Baek
+  first_author: Hyo Won Bae
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.1155/2019/1798364
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31275404/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6582907/
+  pmid: '31275404'
+  doi: 10.1155/2019/1798364
+  first_publication_date: '2019-06-04'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2019'
+  pages: '1798364'
+  related_ids:
+  - person-pnu-baek-jin-ung
+  - ds-donguibogam-editions
+- id: paper-pmid-31331585
+  status: published
+  summary_zh: 这项单中心观察分析 524 名以怕冷为主要问题的初诊者，比较不同伴随症状与证候判断的关系。
+  verified_at: '2026-12-27'
+  name: 'Classification of patients with cold sensation by a review of systems database: A single-centre observational study'
+  title_zh: 怕冷相同，伴随症状有什么区别
+  paper_title: 'Classification of patients with cold sensation by a review of systems database: A single-centre observational study'
+  type: resource
+  year: 2019
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Complementary Therapies in Medicine
+  authors:
+  - Tetsuhiro Yoshino
+  - Kotoe Katayama
+  - Rui Yamaguchi
+  - Seiya Imoto
+  - Satoru Miyano
+  - Hideki Mima
+  - Kenji Watanabe
+  first_author: Tetsuhiro Yoshino
+  tags:
+  - east-asian-tm
+  - clinical
+  - classification
+  links:
+    DOI: https://doi.org/10.1016/j.ctim.2019.05.011
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31331585/
+  pmid: '31331585'
+  doi: 10.1016/j.ctim.2019.05.011
+  first_publication_date: '2019-05-11'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  volume: '45'
+  pages: 7-13
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
+- id: paper-pmid-31614636
+  status: published
+  summary_zh: 80 位韩医师在线阅读 10 份已发表医案。研究用网络和词频权重分析证候与选穴的关系，观察对象是医师作答。
+  verified_at: '2026-12-27'
+  name: Revealing Associations between Diagnosis Patterns and Acupoint Prescriptions Using Medical Data Extracted from Case Reports
+  title_zh: 同看 10 份医案，医生判断有多大差别
+  paper_title: Revealing Associations between Diagnosis Patterns and Acupoint Prescriptions Using Medical Data Extracted from Case Reports
+  type: resource
+  year: 2019
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Journal of Clinical Medicine
+  authors:
+  - Cheol-Han Kim
+  - Da-Eun Yoon
+  - Ye-Seul Lee
+  - Won-Mo Jung
+  - Joo-Hee Kim
+  - Younbyoung Chae
+  first_author: Cheol-Han Kim
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.3390/jcm8101663
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31614636/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6832135/
+  pmid: '31614636'
+  doi: 10.3390/jcm8101663
+  first_publication_date: '2019-10-11'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '8'
+  issue: '10'
+  pages: E1663
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-32147085
+  status: published
+  summary_zh: 研究收集六家汉方门诊的 153 项输入。把虚实和寒热交叉成四组，平衡抽样后用随机森林比较重要特征。
+  verified_at: '2026-12-27'
+  name: Discrimination of prediction models between cold-heat and deficiency-excess patterns
+  title_zh: 虚实与寒热如何一起进入模型
+  paper_title: Discrimination of prediction models between cold-heat and deficiency-excess patterns
+  type: resource
+  year: 2020
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Complementary Therapies in Medicine
+  authors:
+  - Ayako Maeda-Minami
+  - Tetsuhiro Yoshino
+  - Kotoe Katayama
+  - Yuko Horiba
+  - Hiroaki Hikiami
+  - Yutaka Shimada
+  - Takao Namiki
+  - Eiichi Tahara
+  - Kiyoshi Minamizawa
+  - Shinichi Muramatsu
+  - Rui Yamaguchi
+  - Seiya Imoto
+  - Satoru Miyano
+  - Hideki Mima
+  - Masaru Mimura
+  - Tomonori Nakamura
+  - Kenji Watanabe
+  first_author: Ayako Maeda-Minami
+  tags:
+  - east-asian-tm
+  - clinical
+  - classification
+  links:
+    DOI: https://doi.org/10.1016/j.ctim.2020.102353
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32147085/
+  pmid: '32147085'
+  doi: 10.1016/j.ctim.2020.102353
+  first_publication_date: '2020-02-20'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  volume: '49'
+  pages: '102353'
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
+- id: paper-pmid-32567332
+  status: published
+  summary_zh: 研究从七篇符合条件的系统综述追溯随机试验，比较不同疼痛问题中常用穴位的分布。
+  verified_at: '2026-12-27'
+  name: 'Exploring traditional acupuncture point selection patterns for pain control: data mining of randomised controlled clinical trials'
+  title_zh: 疼痛试验如何统计选穴频率
+  paper_title: 'Exploring traditional acupuncture point selection patterns for pain control: data mining of randomised controlled clinical trials'
+  type: resource
+  year: 2021
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Acupuncture in Medicine
+  authors:
+  - Ye-Chae Hwang
+  - In-Seon Lee
+  - Yeonhee Ryu
+  - Myeong Soo Lee
+  - Younbyoung Chae
+  first_author: Ye-Chae Hwang
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1177/0964528420926173
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32567332/
+  pmid: '32567332'
+  doi: 10.1177/0964528420926173
+  first_publication_date: '2021-06-01'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  volume: '39'
+  issue: '3'
+  pages: 184-191
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-32742921
+  status: published
+  summary_zh: 研究先从《东医宝鉴》中找出与 26 个词相关的 626 种药材，再用词频权重比较其中 52 种。
+  verified_at: '2026-12-27'
+  name: Identification of candidate medicinal herbs for skincare via data mining of the classic Donguibogam text on Korean medicine
+  title_zh: 怎样从 26 个皮肤相关词提取药材特征
+  paper_title: Identification of candidate medicinal herbs for skincare via data mining of the classic Donguibogam text on Korean medicine
+  type: resource
+  year: 2020
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Integrative Medicine Research
+  authors:
+  - Gayoung Cho
+  - Hyo-Min Park
+  - Won-Mo Jung
+  - Woong-Seok Cha
+  - Donghun Lee
+  - Younbyoung Chae
+  first_author: Gayoung Cho
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2020.100436
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32742921/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7388188/
+  pmid: '32742921'
+  doi: 10.1016/j.imr.2020.100436
+  first_publication_date: '2020-06-03'
+  license_note: 'Europe PMC article tag: CC BY-NC-ND. Underlying texts and data require separate checks.'
+  volume: '9'
+  issue: '4'
+  pages: '100436'
+  related_ids:
+  - person-khu-chae-younbyoung
+  - ds-donguibogam-editions
+- id: paper-pmid-32962229
+  status: published
+  summary_zh: 研究先比较 30 类疾病下的选穴分布，再从 49 个穴位反查对应的研究类别，并用贝叶斯因子评价关联。
+  verified_at: '2026-12-27'
+  name: 'Identification of Acupoint Indication from Reverse Inference: Data Mining of Randomized Controlled Clinical Trials'
+  title_zh: 反过来查一个穴位常见于哪些研究
+  paper_title: 'Identification of Acupoint Indication from Reverse Inference: Data Mining of Randomized Controlled Clinical Trials'
+  type: resource
+  year: 2020
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Journal of Clinical Medicine
+  authors:
+  - Ye-Chae Hwang
+  - In-Seon Lee
+  - Yeonhee Ryu
+  - Ye-Seul Lee
+  - Younbyoung Chae
+  first_author: Ye-Chae Hwang
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.3390/jcm9093027
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32962229/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7564320/
+  pmid: '32962229'
+  doi: 10.3390/jcm9093027
+  first_publication_date: '2020-09-20'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '9'
+  issue: '9'
+  pages: E3027
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-34064891
+  status: published
+  summary_zh: 作者比较《东医宝鉴》等三部医书在 14 类疾病上的选穴差异。整理训练集时要保留每条记录的书名。
+  verified_at: '2026-12-27'
+  name: 'Diversity of Acupuncture Point Selections According to the Acupuncture Styles and Their Relations to Theoretical Elements in Traditional Asian Medicine: A Data-Mining-Based Literature Study'
+  title_zh: 同样的 14 类问题，三部医书怎样选穴
+  paper_title: 'Diversity of Acupuncture Point Selections According to the Acupuncture Styles and Their Relations to Theoretical Elements in Traditional Asian Medicine: A Data-Mining-Based Literature Study'
+  type: resource
+  year: 2021
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Journal of Clinical Medicine
+  authors:
+  - Dong-Yeop Jang
+  - Ki-Chang Oh
+  - Eun-Seo Jung
+  - Soo-Jin Cho
+  - Ji-Yun Lee
+  - Yeon-Jae Lee
+  - Chang-Eop Kim
+  - In-Jun Yang
+  first_author: Dong-Yeop Jang
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.3390/jcm10102059
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34064891/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC8151004/
+  pmid: '34064891'
+  doi: 10.3390/jcm10102059
+  first_publication_date: '2021-05-11'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '10'
+  issue: '10'
+  pages: '2059'
+  related_ids:
+  - ds-donguibogam-editions
+- id: paper-pmid-35024336
+  status: published
+  summary_zh: 作者从 30 类疾病的 421 项随机试验统计 60 个五输穴的使用频率，再通过多维尺度分析和聚类比较选穴模式。
+  verified_at: '2026-12-27'
+  name: Characteristics of five-phase acupoints from data mining of randomized controlled clinical trials followed by multidimensional scaling
+  title_zh: 临床试验中的五输穴如何聚类
+  paper_title: Characteristics of five-phase acupoints from data mining of randomized controlled clinical trials followed by multidimensional scaling
+  type: resource
+  year: 2022
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Integrative Medicine Research
+  authors:
+  - Seoyoung Lee
+  - Yeonhee Ryu
+  - Hi-Joon Park
+  - In-Seon Lee
+  - Younbyoung Chae
+  first_author: Seoyoung Lee
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2021.100829
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35024336/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC8733268/
+    预印本: https://doi.org/10.21203/rs.3.rs-754198/v1
+  pmid: '35024336'
+  doi: 10.1016/j.imr.2021.100829
+  first_publication_date: '2021-12-22'
+  license_note: 'Europe PMC article tag: CC BY-NC-ND. Underlying texts and data require separate checks.'
+  volume: '11'
+  issue: '2'
+  pages: '100829'
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-35516161
+  status: published
+  summary_zh: 研究从《东医宝鉴》和 Cochrane 综述资料分别提取高频穴位，比较前十名和它们在网络中的位置。
+  verified_at: '2026-12-27'
+  name: 'Diachronic analysis of major acupoints used in ancient and current acupuncture treatments: Changes in main acupoints over time'
+  title_zh: 古籍和现代综述最常见的穴位一样吗
+  paper_title: 'Diachronic analysis of major acupoints used in ancient and current acupuncture treatments: Changes in main acupoints over time'
+  type: resource
+  year: 2022
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Integrative Medicine Research
+  authors:
+  - Yeonjoo Yoo
+  - Yeonhee Ryu
+  - In-Seon Lee
+  - Younbyoung Chae
+  first_author: Yeonjoo Yoo
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2022.100865
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35516161/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9062420/
+  pmid: '35516161'
+  doi: 10.1016/j.imr.2022.100865
+  first_publication_date: '2022-04-14'
+  license_note: 'Europe PMC article tag: CC BY-NC-ND. Underlying texts and data require separate checks.'
+  volume: '11'
+  issue: '3'
+  pages: '100865'
+  related_ids:
+  - person-khu-chae-younbyoung
+  - ds-donguibogam-editions
+- id: paper-pmid-37559923
+  status: published
+  summary_zh: 作者比较功能性消化不良和肠易激综合征研究中的选穴组合，分别考察连接数、接近度、中介性和特征向量中心性。
+  verified_at: '2026-12-27'
+  name: 'Acupuncture treatment for functional gastrointestinal disorders: Identification of major acupoints using network analysis'
+  title_zh: 怎样比较两类消化问题的选穴网络
+  paper_title: 'Acupuncture treatment for functional gastrointestinal disorders: Identification of major acupoints using network analysis'
+  type: resource
+  year: 2023
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Integrative Medicine Research
+  authors:
+  - Heeyoung Moon
+  - Yeonhee Ryu
+  - In-Seon Lee
+  - Younbyoung Chae
+  first_author: Heeyoung Moon
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2023.100970
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37559923/
+  pmid: '37559923'
+  doi: 10.1016/j.imr.2023.100970
+  first_publication_date: '2023-06-23'
+  license_note: 'Europe PMC article tag: CC BY-NC-ND. Underlying texts and data require separate checks.'
+  volume: '12'
+  issue: '3'
+  pages: '100970'
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-38050203
+  status: published
+  summary_zh: 研究用既有模型回看痛经病例。预测与实际选择一致或不一致的两组，研究未观察到明确的预后差别。
+  verified_at: '2026-12-27'
+  name: 'Patient prognosis and prediction model for taking Kampo formulas in dysmenorrhea: An observational study'
+  title_zh: 模型与医生选方一致，随访结果就更好吗
+  paper_title: 'Patient prognosis and prediction model for taking Kampo formulas in dysmenorrhea: An observational study'
+  type: resource
+  year: 2023
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Medicine
+  authors:
+  - Ayako Maeda-Minami
+  - Ayako Kawamoto
+  - Tetsuhiro Yoshino
+  - Yuta Yokoyama
+  - Sayo Suzuki
+  - Yuko Horiba
+  - Tomonori Nakamura
+  - Masaru Mimura
+  - Kenji Watanabe
+  first_author: Ayako Maeda-Minami
+  tags:
+  - east-asian-tm
+  - clinical
+  - classification
+  links:
+    DOI: https://doi.org/10.1097/md.0000000000036191
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38050203/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10695630/
+  pmid: '38050203'
+  doi: 10.1097/md.0000000000036191
+  first_publication_date: '2023-12-01'
+  license_note: 'Europe PMC article tag: CC BY-NC. Underlying texts and data require separate checks.'
+  volume: '102'
+  issue: '48'
+  pages: e36191
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
+- id: paper-pmid-39712517
+  status: published
+  summary_zh: 作者依据 Acusynth 中 421 项临床研究的选穴频率建立网络，比较穴位在组合中的位置。
+  verified_at: '2026-12-27'
+  name: 'Front-mu and Back-shu Acupoint Selection Patterns: Data Mining and Network Analysis'
+  title_zh: 从 Acusynth 提取募穴与背俞穴共现关系
+  paper_title: 'Front-mu and Back-shu Acupoint Selection Patterns: Data Mining and Network Analysis'
+  type: resource
+  year: 2024
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Medical Acupuncture
+  authors:
+  - In-Seon Lee
+  - Heeyoung Moon
+  - Da-Eun Yoon
+  - Dha-Hyun Choi
+  - Yeonhee Ryu
+  - Younbyoung Chae
+  first_author: In-Seon Lee
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0048
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39712517/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11659448/
+    校方档案: https://khu.elsevierpure.com/en/publications/front-mu-and-back-shu-acupoint-selection-patterns-data-mining-and/
+  pmid: '39712517'
+  doi: 10.1089/acu.2024.0048
+  first_publication_date: '2024-12-17'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  volume: '36'
+  issue: '6'
+  pages: 359-366
+  related_ids:
+  - person-khu-chae-younbyoung
+  - ds-acusynth-study
+- id: paper-pmid-39737299
+  status: published
+  summary_zh: 试点研究用自然语言处理把 8 份问卷精简为 28 项，再用拓扑分析和网络聚类处理 15 人的资料。样本很小。
+  verified_at: '2026-12-27'
+  name: 'Topological Data Analysis of Ninjin''yoeito Effects Unraveling Complex Interconnections in Patients With Frailty: A Pilot Study'
+  title_zh: 小样本问卷怎样结合文本处理与拓扑分析
+  paper_title: 'Topological Data Analysis of Ninjin''yoeito Effects Unraveling Complex Interconnections in Patients With Frailty: A Pilot Study'
+  type: resource
+  year: 2024
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Cureus
+  authors:
+  - Nobuo Okui
+  - Tadashi Ikegami
+  - Machiko Okui
+  first_author: Nobuo Okui
+  tags:
+  - east-asian-tm
+  - extract
+  links:
+    DOI: https://doi.org/10.7759/cureus.74855
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39737299/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11684855/
+  pmid: '39737299'
+  doi: 10.7759/cureus.74855
+  first_publication_date: '2024-11-30'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '16'
+  issue: '11'
+  pages: e74855
+- id: paper-pmid-42299789
+  status: published
+  summary_zh: 综述中有 17 项符合条件的试验，其中 15 项有足够的选穴记录。研究比较慢性盆腔疼痛试验中的共现网络。
+  verified_at: '2026-12-27'
+  name: 'Mapping Acupoint Networks for Chronic Pelvic Pain: A Review-Based Network Analysis of Randomized Trials'
+  title_zh: 重用综述数据时哪些试验可以进入网络分析
+  paper_title: 'Mapping Acupoint Networks for Chronic Pelvic Pain: A Review-Based Network Analysis of Randomized Trials'
+  type: resource
+  year: 2026
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Pain Research and Management
+  authors:
+  - Yewon Baeg
+  - Yi-Chuan Chang
+  - Cheng-Hao Tu
+  - Younbyoung Chae
+  first_author: Yewon Baeg
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1155/prm/5799642
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42299789/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13270344/
+  pmid: '42299789'
+  doi: 10.1155/prm/5799642
+  first_publication_date: '2026-01-01'
+  license_note: 'Europe PMC article tag: CC BY. Underlying texts and data require separate checks.'
+  volume: '2026'
+  issue: '1'
+  pages: e5799642
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-42580544
+  status: published
+  summary_zh: 研究回顾一家日本大学医院 21 年的记录，覆盖 111 种汉方制剂。288,815 张处方对应 57,634 名患者。 2026 年上线，卷期为 2027 年。
+  verified_at: '2026-12-27'
+  name: 'Functional prescribing patterns of 111 Kampo formulations in contemporary hospital practice: a 21-year prescription- and patient-level analysis from Japan'
+  title_zh: 21 年汉方处方数据应该怎样计数
+  paper_title: 'Functional prescribing patterns of 111 Kampo formulations in contemporary hospital practice: a 21-year prescription- and patient-level analysis from Japan'
+  type: resource
+  year: 2026
+  year_basis: Europe PMC 首次发表年，卷期为 2027 年
+  venue: Journal of Ethnopharmacology
+  authors:
+  - Mutsuhiro Nakao
+  - Hokuto Morohoshi
+  - Yumiko Kurata
+  - Akiou Nakamura
+  first_author: Mutsuhiro Nakao
+  tags:
+  - east-asian-tm
+  - clinical
+  - classification
+  links:
+    DOI: https://doi.org/10.1016/j.jep.2026.122292
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42580544/
+  pmid: '42580544'
+  doi: 10.1016/j.jep.2026.122292
+  first_publication_date: '2026-08-11'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  issue_year: 2027
+  volume: '373'
+  pages: '122292'
+- id: survey-pmid-42692968
+  status: published
+  summary_zh: 这篇综述提出用人体坐标、反应区域和指征分布描述经络研究。文章讨论概念框架，未据此确认单一解剖结构。
+  verified_at: '2026-12-27'
+  name: 'Meridian systems as spatiotemporal networks: An internal body geographic information system'
+  title_zh: 能否用时空网络描述经络研究中的位置与反应
+  paper_title: 'Meridian systems as spatiotemporal networks: An internal body geographic information system'
+  type: survey
+  year: 2026
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Journal of Integrative Medicine
+  authors:
+  - Yeonhee Ryu
+  - Younbyoung Chae
+  first_author: Yeonhee Ryu
+  tags:
+  - east-asian-tm
+  - acupuncture
+  - survey
+  links:
+    DOI: https://doi.org/10.1016/j.joim.2026.08.004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42692968/
+  pmid: '42692968'
+  doi: 10.1016/j.joim.2026.08.004
+  first_publication_date: '2026-08-27'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  pages: S2095-4964(26)00111-1
+  related_ids:
+  - person-khu-chae-younbyoung
+- id: paper-pmid-43177947
+  status: published
+  summary_zh: 作者整理截至 2024 年 12 月 26 日的 45 份韩医指南，按四类疾病比较哪些穴位常被一起推荐。
+  verified_at: '2026-12-27'
+  name: 'Mapping Acupuncture Point Recommendations in Korean Medicine Clinical Practice Guidelines: Insights from Data Mining and Network Analysis'
+  title_zh: 怎样把韩医指南中的共同推荐画成网络
+  paper_title: 'Mapping Acupuncture Point Recommendations in Korean Medicine Clinical Practice Guidelines: Insights from Data Mining and Network Analysis'
+  type: resource
+  year: 2026
+  year_basis: 卷期年或在线年，另列首次发表日
+  venue: Medical Acupuncture
+  authors:
+  - Minjae Lee
+  - Yewon Baeg
+  - Da-Eun Yoon
+  - Younbyoung Chae
+  first_author: Minjae Lee
+  tags:
+  - east-asian-tm
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1177/19336586261496162
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43177947/
+  pmid: '43177947'
+  doi: 10.1177/19336586261496162
+  first_publication_date: '2026-10-11'
+  license_note: Check the publisher for article reuse. Underlying texts and data require separate checks.
+  pages: '19336586261496162'
+  related_ids:
+  - person-khu-chae-younbyoung

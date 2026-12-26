@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,062 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,095 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 960](wiki/Papers.md) · [Surveys 229](wiki/Surveys.md) · [With code 65](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 414](wiki/Datasets_EN.md) · [Versions and access 414](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 987](wiki/Papers.md) · [Surveys 230](wiki/Surveys.md) · [With code 65](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 416](wiki/Datasets_EN.md) · [Versions and access 416](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 149](wiki/Models.md) · [TCM checkpoints 55](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 608](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **People** | [By region and institution 611](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 223](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 104](wiki/Topics.md#catalog-topic-2) · [Pulse signals 30](wiki/Topics.md#catalog-topic-3) · [Acupuncture 73](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 104](wiki/Topics.md#catalog-topic-2) · [Pulse signals 30](wiki/Topics.md#catalog-topic-3) · [Acupuncture 88](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
 
 Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in.
 
@@ -43,6 +43,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Compare TCM translations | [Terminology and evaluation guide](wiki/Terminology_EN.md) | [376 contrasts](https://doi.org/10.5281/zenodo.21852354) |
 | Extract relations from papers | [TFDR](https://doi.org/10.6084/m9.figshare.27073672.v1) · [MHDR](https://doi.org/10.6084/m9.figshare.29555549.v2) | [Compare formula and herb corpora](data/research/2026-12-27-evidence-corpora.md) |
 | Recognise clinical terms | [Annotation](https://doi.org/10.1186/s12911-020-1079-2) · [DG-SpanTCM](https://doi.org/10.1038/s41598-025-22283-w) | [Compare tasks and data access](data/research/2026-12-27-clinical-text-and-versions.md) |
+| Check East Asian sources and model data | [Donguibogam](https://doi.org/10.1155/2014/329563) · [Korean retrieval](https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset) | [Compare corpora, releases and tasks](data/research/2026-12-27-east-asian-models-and-texts.md) |
 | Compare pattern and herb prediction | [TCM-TBOSD](https://aclanthology.org/2025.ccl-2.45/) · CCL 2025 | [Compare four reports](data/research/2026-12-27-ccl-and-patents.md) · [Data access](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md) · [Research notes (sign-in)](https://tcmlm.cn/items/tcm-tbosd/) |
 | Check a historical transcription | [Xing yi ba shi tu](https://doi.org/10.5281/zenodo.24763564) | [Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002347) · [Compare scans and transcriptions](data/research/2026-12-27-kyoto-and-ai.md) |
 
@@ -300,17 +301,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 960 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 987 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (111)
 - **RAG / knowledge graphs** (99)
 - **Prescription** (67)
-- **Extraction / PLM** (14)
+- **Extraction / PLM** (16)
 - **Evaluation** (113)
-- **Platforms / tools** (13)
-- **Other methods** (143)
-- **Before LLMs** (372)
+- **Platforms / tools** (12)
+- **Other methods** (149)
+- **Before LLMs** (392)
 
 
 </details>
@@ -320,9 +321,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 414 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 416 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (54) · Formula / extract databases (55) · Clinical structured / prescription sets (25) · General Chinese medical data (15) · East Asian traditional medicine (105) · Books / pretraining corpora (26) · Benchmarks (56) · Exam datasets (11) · Instruction / dialogue datasets (24) · Knowledge graphs (36) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (54) · Formula / extract databases (55) · Clinical structured / prescription sets (25) · General Chinese medical data (15) · East Asian traditional medicine (107) · Books / pretraining corpora (26) · Benchmarks (56) · Exam datasets (11) · Instruction / dialogue datasets (24) · Knowledge graphs (36) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -332,7 +333,7 @@ Full list of 414 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 229 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 230 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -348,13 +349,13 @@ Full list of 229 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 608 faculty and researcher profiles](wiki/People.md) by region and institution. 269 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 611 faculty and researcher profiles](wiki/People.md) by region and institution. 269 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 513 |
+| Universities | 516 |
 | Industry | 47 |
 | Hospitals | 48 |
 
@@ -397,11 +398,11 @@ Full list of 229 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Macao | 25 |
 | Taiwan | 7 |
 | Japan | 10 |
-| Korea | 23 |
+| Korea | 25 |
 | Singapore | 3 |
 | United States | 1 |
 | Australia | 1 |
-| Other | 18 |
+| Other | 19 |
 
 
 </details>

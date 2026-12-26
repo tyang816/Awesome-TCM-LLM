@@ -1383,6 +1383,14 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('从病历中找出术语', 'Recognise clinical terms')} | "
                      f"[{t('人工标注', 'Annotation')}]({clinical}) · [DG-SpanTCM]({nested}) | "
                      f"[{t('比较标注方法和数据申请条件', 'Compare tasks and data access')}]({guide}) |")
+    classical = index.get("paper-pmid-25574179", {}).get("links", {}).get("DOI")
+    retrieval = index.get("ds-km-embedding", {}).get("links", {}).get("数据集")
+    if classical and retrieval:
+        guide = "data/research/2026-12-27-east-asian-models-and-texts.md"
+        lines.append(f"| {t('核对东亚医籍与模型数据', 'Check East Asian sources and model data')} | "
+                     f"[{t('东医宝鉴', 'Donguibogam')}]({classical}) · "
+                     f"[{t('韩医检索', 'Korean retrieval')}]({retrieval}) | "
+                     f"[{t('比较语料、版本与评测', 'Compare corpora, releases and tasks')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

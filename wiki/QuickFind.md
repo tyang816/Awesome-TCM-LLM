@@ -146,7 +146,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（414）
+## 数据版本与访问（416）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -420,6 +420,7 @@
 | 2024 | awesome_Chinese_medical_NLP · 可查目录 | [记录](<https://github.com/GanjinZero/awesome_Chinese_medical_NLP>) |
 | 2024 | ABL-TCM · symptom annotations · 4e73dd77 · 核对发布页 | [记录](<https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/results/data_stats.md>) · [出处](<https://doi.org/10.1109/access.2024.3454278>) |
 | 2024 | ACU-IKD 针灸适应证知识库 · 核对发布页 | [记录](<https://doi.org/10.1093/database/baae083>) |
+| 2024 | Acusynth 选穴频率资料 · 仅核到论文 | [记录](<https://doi.org/10.1089/acu.2024.0048>) |
 | 2024 | BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine · 3e33f3b2 · 文件可见 | [记录](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine>) · [版本](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine/tree/3e33f3b2c97b0f6540482c32a779b66478e939ec>) |
 | 2024 | BATMAN-TCM 2.0 中药成分–靶点注释库 · 公开入口 | [记录](<http://bionet.ncpsb.org.cn/batman-tcm/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767940/>) |
 | 2024 | 中国药典指令数据集 · 文件可见 | [记录](<https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM>) · [出处](<https://arxiv.org/abs/2411.11027>) |
@@ -538,6 +539,7 @@
 | 2018 | 700 项中医药古籍文本 · 文件可见 | [记录](<https://github.com/xiaopangxia/TCM-Ancient-Books>) |
 | 2017 | 葡语针灸诊断与选穴一致性资料 · 1 · 文件可见 | [记录](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) · [出处](<https://doi.org/10.17632/kbgsnjtbvy.1>) |
 | 2017 | cMedQA v1 中文社区医疗问答 · 1.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA>) · [出处](<https://doi.org/10.3390/app7080767>) |
+| 2017 | 《东医宝鉴》初刊与校勘本书目 · 核对发布页 | [记录](<https://info.mediclassics.kr/bookshelf/books/dybg_origin>) |
 | 2017 | 香港浸会大学中药方剂图像数据库 · 可在线查阅 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/cmfid/>) |
 | 2017 | TCM-Mesh 中药网络药理学分析库 · 仅核到论文 | [记录](<https://doi.org/10.1038/s41598-017-03039-7>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/>) |
 | 2016 | 韩医古典数据库 Mediclassics 检索指南 · 在线阅读 | [记录](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) |
@@ -576,7 +578,7 @@
 | 年份 | 资料 | 直接打开 |
 | --- | --- | --- |
 | 2026 | 用舌像研究放化疗期间的营养风险评分 | [论文](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |
-| 2024 | 日本汉方寒热模式预测的多中心前瞻研究 | [论文](<https://doi.org/10.3389/fphar.2024.1412593>) · [更正](<https://doi.org/10.3389/fphar.2026.1789439>) |
+| 2024 | 寒热四类预测如何筛选样本 | [论文](<https://doi.org/10.3389/fphar.2024.1412593>) · [更正](<https://doi.org/10.3389/fphar.2026.1789439>) |
 | 2023 | GPT-4 在韩国韩医师资格考试中的表现 | [论文](<https://doi.org/10.1371/journal.pdig.0000416>) · [更正](<https://doi.org/10.1371/journal.pdig.0001000>) |
 | 2023 | 《伤寒论》问题意图分类（TinyBERT-CNN） | [论文](<https://doi.org/10.1016/j.compbiomed.2023.107075>) · [更正](<https://doi.org/10.1016/j.compbiomed.2026.112150>) |
 | 2017 | 脉搏波指标与体质分组研究及勘误 | [论文](<https://doi.org/10.1016/j.ctim.2016.12.005>) · [更正](<https://doi.org/10.1016/j.ctim.2017.09.004>) |

@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 608 份人物档案。已单列 269 份校方导师依据，其中博士生导师 155 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
+共 611 份人物档案。已单列 269 份校方导师依据，其中博士生导师 155 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -1267,7 +1267,7 @@
 
 <a name="catalog-topic-36"></a>
 
-## 韩国（23）
+## 韩国（25）
 
 ### 韩国韩医学研究院（17）
 
@@ -1289,11 +1289,12 @@
 - [*韩国韩医学研究院*] **장호** 研究怎样把方剂简称和全称对应到同一个概念，比较过 BERT 和 GPT-4o，还参与方剂、单味药与疾病关系语料的建设。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/10069?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 - [*韩国韩医学研究院*] **김재욱** 参与 TFDR 和 MHDR 语料建设，两篇论文都标出疾病与方剂或单味药之间的关系。可在研究院成果目录逐年核对。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/0804?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 
-### 庆熙大学（3）
+### 庆熙大学（4）
 
 - **朴延澈** 庆熙大学韩医科大学针灸科副教授。主持韩医组学与人工智能实验室，用大数据和机器学习研究韩医诊断。 [庆熙大学韩医科大学] [[主页](https://kmoa.khu.ac.kr/members)]
 - **Yeonhak Kim** 釜山大学韩医学校兼任教授、庆熙大学研究员。把多组学和人工智能用于韩医研究。 [釜山大学韩医学校，庆熙大学] [[主页](https://kmoa.khu.ac.kr/members)]
 - **Changwoog Yoon** K-Med Omics & AI 实验室研究人员，参与韩医数字化测量研究，开发接触角测量及临床数据分析软件。团队页列有负责人和分工。 [庆熙大学韩医科大学] [[主页](https://kmoa.khu.ac.kr/cv/changwoog-yoon)] [[团队](https://kmoa.khu.ac.kr/members)]
+- [*庆熙大学*] **채윤병** 庆熙大学韩医学院教授，研究经穴学。团队从古籍、医案和临床试验中提取穴位组合，比较不同资料呈现的规律。 [庆熙大学] [[学院](https://khglobal.khu.ac.kr/kmc_kor/user/contents/view.do?menuNo=4200079)] [[论文档案](https://khu.elsevierpure.com/en/publications/data-mining-of-acupoint-characteristics-from-the-classical-medica-2/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25574179/)]
 
 ### 圆光大学（2）
 
@@ -1303,6 +1304,10 @@
 ### 大邱庆北科学技术院（1）
 
 - **金昌业** 大邱庆北科学技术院副教授。用机器学习形式化韩医理论，并做草药网络药理。 [大邱庆北科学技术院] [[主页](https://scholar.dgist.ac.kr/researcher/0b0c2fa5-3add-421e-95cc-aeb8f8beb679)]
+
+### 釜山大学（1）
+
+- [*釜山大学*] **백진웅** 釜山大学 2015 年报道了백진웅 教授团队对《东医宝鉴》的检索研究。可沿署名查找词语筛选、药材共现和现代文献对照工作。当前职务待核。 [釜山大学] [[校方报道](https://www.pusan.ac.kr/kor/CMS/Board/Board.do?board_seq=336260&mCode=MN110&mgr_seq=13&mode=view&page=349)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25861371/)]
 
 <a name="catalog-topic-37"></a>
 
@@ -1338,7 +1343,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（18）
+## 其他（19）
 
 ### Western Sydney University（6）
 
@@ -1377,6 +1382,10 @@
 ### 広島大学病院漢方診療センター（1）
 
 - **小川恵子** 广岛。広島大学病院漢方診療センター教授，学位为名古屋大学博士（医学）。学校研究者総覧官方页写明英文名 KEIKO OGAWA，Last Updated :2026/11/05；页面列出2026年本科及硕士、博士课程授课任务。 [広島大学病院漢方診療センター] [[主页](https://seeds.office.hiroshima-u.ac.jp/profile/ja.bae84918205fbaba520e17560c007669.html)] [[研究室](https://www.hiroshima-u.ac.jp/med/research/lab/hospital/Kampo_Medicine)]
+
+### 庆应义塾大学（1）
+
+- [*庆应义塾大学*] **吉野鉄大** 庆应义塾大学医学院汉方辨证联合研究室特任讲师。研究问卷建模、汉方处方预测与日语药品问答。 [庆应义塾大学] [[任职](https://www.keio.ac.jp/en/researcher/100007213/)] [[日文主页](https://www.keio.ac.jp/ja/researcher/100007213/)] [[研究论文](https://pubmed.ncbi.nlm.nih.gov/27619018/)]
 
 ### 智赋岐黄（1）
 
