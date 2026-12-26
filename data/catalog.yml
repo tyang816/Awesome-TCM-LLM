@@ -3626,7 +3626,7 @@ items:
   verified_at: '2026-08-02'
 - id: awesome-cmed-nlp
   name: awesome_Chinese_medical_NLP
-  summary_zh: 中文医学 NLP 公开资源整理：术语集、语料库、词向量、预训练模型、知识图谱、NER、QA 等（含 CBLUE 挑战榜）
+  summary_zh: 中文医学自然语言处理资料目录，可按术语、语料、词向量、知识图谱、问答和评测查找。下载条件及授权要看每个原项目。
   section: 公开资料整理
   title_zh: awesome_Chinese_medical_NLP
   tags:
@@ -3636,10 +3636,15 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  access: catalog-public-fulltext-unverified
+  license_note: Each linked resource has its own terms.
+  access_checked_at: '2026-12-26'
+  repository_revision: 794326e5d53bcce46032d2b18d2067977957655c
+  revision_url: https://github.com/GanjinZero/awesome_Chinese_medical_NLP/tree/794326e5d53bcce46032d2b18d2067977957655c
 - id: tcm-ancient-books
   name: TCM-Ancient-Books
-  summary_zh: 中医药古籍文本语料合集，收录近 700 项古籍文本
+  summary_zh: 按序号列出近 700 项中医药古籍文本，可从文件名查书名。各文本的底本和校勘情况需另核，不宜直接当作权威版本引用。
   section: 原始书籍 / 预训练语料
   title_zh: 700 项中医药古籍文本
   tags:
@@ -3650,7 +3655,12 @@ items:
   type: dataset
   year: 2018
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: No transcription licence confirmed. Check the source edition for each title.
+  access_checked_at: '2026-12-26'
+  repository_revision: db0155dc7c42b9c6b3736896661f317c7110038f
+  revision_url: https://github.com/xiaopangxia/TCM-Ancient-Books/tree/db0155dc7c42b9c6b3736896661f317c7110038f
 - id: shizhen-pretrain
   name: TCM-Pretrain-Data-ShizhenGPT
   section: 原始书籍 / 预训练语料
@@ -3777,7 +3787,7 @@ items:
   year: 2026
   section: 评测基准
   title_zh: TCM-AQA61 / CME-AQA 针灸推拿动作质量评估
-  summary_zh: 针灸和推拿各 61 名受试者的第一人称、第三人称同步视频。两位有经验的中医物理治疗师各自评估全部受试者，再讨论达成一致。配套跨视角评估框架 CME-AQA。
+  summary_zh: 在模拟训练平台用第一和第三人称同步拍摄针灸与推拿操作，附两名专业人员的评估。可在杜伦大学查数据，视频与标注限非商业用途。
   tags:
   - benchmark
   - multimodal
@@ -3789,8 +3799,16 @@ items:
     DOI: https://doi.org/10.1109/TNSRE.2026.3705649
     代码: https://github.com/FrancisXZhang/cme-aqa
     数据: https://researchdata.durham.ac.uk/collections/r1jm214p229
+    数据许可: https://github.com/FrancisXZhang/cme-aqa/blob/47f4015a5cecbb881d0fc5b5e34eca7f075eb45c/LICENSE.md
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  access: public-source-downloads
+  license_note: The project licence explicitly covers video and CSV annotations under CC BY-NC 4.0. Verify conditions for human-subject materials.
+  access_checked_at: '2026-12-26'
+  repository_revision: 47f4015a5cecbb881d0fc5b5e34eca7f075eb45c
+  revision_url: https://github.com/FrancisXZhang/cme-aqa/tree/47f4015a5cecbb881d0fc5b5e34eca7f075eb45c
+  declared_licenses:
+  - cc-by-nc-4.0
 - id: ds-tcmeval-pa
   name: TCMEval-PA
   type: dataset
@@ -3895,7 +3913,7 @@ items:
   name: TCM-BEST4SDT
   section: 评测基准
   title_zh: TCM-BEST4SDT 辨证论治及知识、伦理与安全评测
-  summary_zh: 600 条评测样本：300 条辨证论治病例，以及中医基础知识、医学伦理和内容安全各 100 题；涵盖 27 个评价维度。
+  summary_zh: 600 条评测样本中，300 条考查辨证论治。其余分为基础知识、医学伦理和内容安全，每类 100 条。项目目录列出分任务文件，复用案例前需另核来源。
   tags:
   - benchmark
   links:
@@ -3906,7 +3924,12 @@ items:
   year: 2026
   venue: Scientific Data
   status: published
-  verified_at: '2026-10-29'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
+  access_checked_at: '2026-12-26'
+  repository_revision: 60407f21403b3097a84bc9bb206b4715c296ecc6
+  revision_url: https://github.com/DYJG-research/TCM-BEST4SDT/tree/60407f21403b3097a84bc9bb206b4715c296ecc6
 - id: ds-tcm-eval
   name: TCM-Eval
   section: 评测基准
@@ -4006,7 +4029,7 @@ items:
   access: public-files
 - id: ds-tcmbench
   name: TCMBench
-  summary_zh: 面向中医领域的综合性大模型评测基准 TCMBench（arXiv 2024）
+  summary_zh: 项目说明把题目分为三个层次、13 个子任务，并加入干扰条件来观察推理变化。当前目录列出 data_demo 和评测代码，未确认完整题库。
   section: 评测基准
   title_zh: TCMBench 中医药大模型全面评测基准
   tags:
@@ -4018,10 +4041,16 @@ items:
   year: 2024
   venue: arXiv
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  access: sample
+  license_note: No data licence confirmed on the project page. Check original sources separately.
+  access_checked_at: '2026-12-26'
+  version: '2.0'
+  repository_revision: c3168875e299627472085c58a6b312c041ba6494
+  revision_url: https://github.com/ywjawmw/TCMBench/tree/c3168875e299627472085c58a6b312c041ba6494
 - id: ds-tcmeval-sdt
   name: TCMEval-SDT
-  summary_zh: 中医辨证思维评测基准，含 300 例证候诊断案例（来源网络、古籍与医院病案），元数据遵循 FAIR 原则（Scientific Data 2025）
+  summary_zh: 收录 300 份辨证案例。论文说明数据在 Figshare 发布，项目页同时列出其他考试和审方任务。复现时应核对 SDT 版本、答案文件和评价方法。
   section: 评测基准
   title_zh: TCMEval-SDT 辨证思维评测（专家标注病案）
   tags:
@@ -4033,13 +4062,20 @@ items:
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
   venue: Scientific Data
   orgs:
   - 中国医学科学院
   - 北京协和医学院
   - Leipzig University
   - 中国中医科学院
+  access: public-source-downloads
+  license_note: The Scientific Data article identifies CC BY 4.0 for the Figshare benchmark. Verify individual case provenance.
+  access_checked_at: '2026-12-26'
+  repository_revision: 40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
+  revision_url: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
+  declared_licenses:
+  - cc-by-4.0
 - id: ds-zhongjing-omni
   name: ZhongJing-OMNI
   section: 评测基准
@@ -4070,7 +4106,7 @@ items:
   name: Medical-LLMs-Chinese-Exam
   section: 考试数据集
   title_zh: 医疗大模型中文考试评估
-  summary_zh: 医疗大模型中文考试评估
+  summary_zh: 整理多种中文医考题供大模型测试。仓库有处理后的数据目录，比较模型前要对照考试种类、题目年份和所用子集。
   tags:
   - benchmark
   - general-medical
@@ -4079,7 +4115,12 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
+  access_checked_at: '2026-12-26'
+  repository_revision: 363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c
+  revision_url: https://github.com/jingnant/Medical-LLMs-Chinese-Exam/tree/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c
 - id: ds-tcm-text-exams
   name: TCM-Text-Exams
   section: 考试数据集
@@ -4320,14 +4361,19 @@ items:
   venue: arXiv
   section: 指令/对话数据集
   title_zh: 中国药典指令数据集
-  summary_zh: 基于《中国药典》一部构建的KnowledgeQA与PrescriptionWriting指令数据
+  summary_zh: 扁仓项目单列的药典任务目录，覆盖知识问答和处方书写。题目源自《中国药典》一部，原书和派生数据的使用条件需分别确认。
   tags:
   - sft
   links:
     数据: https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM
     论文: https://arxiv.org/abs/2411.11027
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: Verify Chinese Pharmacopoeia source rights separately. No independent dataset licence confirmed.
+  access_checked_at: '2026-12-26'
+  repository_revision: aa6295e24f78aff8165b57e634239db376b9595d
+  revision_url: https://github.com/QLU-NLP/BianCang/tree/aa6295e24f78aff8165b57e634239db376b9595d
 - id: ds-tcmnsclc
   name: TCMNSCLC
   type: dataset
@@ -4357,7 +4403,7 @@ items:
   name: OpenTCM-KG
   section: 知识图谱
   title_zh: OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系）
-  summary_zh: OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系）
+  summary_zh: 可查妇科古籍知识图谱的构建代码和文献引用方式。项目说明把 MIT 代码许可与语料、提取结果和索引分开，完整图谱能否复用需另核。
   tags:
   - kg
   links:
@@ -4367,7 +4413,12 @@ items:
   year: 2025
   venue: arXiv
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  access: check-provider
+  license_note: MIT covers the implementation. Corpora, extracted records, indexes and third-party materials have separate terms.
+  access_checked_at: '2026-12-26'
+  repository_revision: 52cefa4267f7d6ee06d0fefea405894bae015b05
+  revision_url: https://github.com/OpenTCM01/OpenTCM/tree/52cefa4267f7d6ee06d0fefea405894bae015b05
 - id: ds-lingshu
   name: LingShu（灵枢知识图谱）
   type: dataset
@@ -4411,7 +4462,7 @@ items:
   name: TCM_KG
   section: 知识图谱
   title_zh: 中医 Neo4j 知识图谱
-  summary_zh: 用 Neo4j 社区版搭建的中医知识图谱。示例从症状节点「便秘」出发，查与它相连的节点。
+  summary_zh: 仓库列出小型三元组文件和 Neo4j 示例，可用来理解症状节点与关系查询。没有据此认定整个知识图谱均已公开。
   tags:
   - kg
   links:
@@ -4419,7 +4470,12 @@ items:
   type: dataset
   year: 2023
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: No data licence confirmed on the project page. Check original sources separately.
+  access_checked_at: '2026-12-26'
+  repository_revision: f6d5401274c16806ec76800fff995cbd920c218f
+  revision_url: https://github.com/ywjawmw/TCM_KG/tree/f6d5401274c16806ec76800fff995cbd920c218f
 - id: ds-tcm-ner
   name: TCM-NER
   type: dataset
@@ -4442,7 +4498,7 @@ items:
   venue: CCL
   section: 评测基准
   title_zh: TCM-SD 中医辨证评测基准
-  summary_zh: 首个大规模公开中医辨证文本基准（54152 条真实病历、148 证，CC BY-NC-SA 4.0）；仓库写明完整数据在 TCM_SD_with_knowledge，天池 dataId=139034
+  summary_zh: 54,152 条记录涉及 148 个证候，训练、验证和测试文件分列。数据按 CC BY-NC-SA 4.0 发布，MIT 适用于代码。预训练语料另有来源限制。
   tags:
   - benchmark
   - corpus
@@ -4452,7 +4508,14 @@ items:
     代码: https://github.com/Borororo/ZY-BERT
     数据: https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: CC BY-NC-SA 4.0 for the dataset. MIT for code. The pretraining corpus excludes some journal sources.
+  access_checked_at: '2026-12-26'
+  repository_revision: 72a89518392ec28f5dc1c8ed252a6c127ca2145b
+  revision_url: https://github.com/Borororo/ZY-BERT/tree/72a89518392ec28f5dc1c8ed252a6c127ca2145b
+  declared_licenses:
+  - cc-by-nc-sa-4.0
 - id: ds-tcm-lung
   name: TCM-Lung
   type: dataset
@@ -4464,7 +4527,7 @@ items:
   - 河南中医药大学
   section: 临床结构化 / 处方
   title_zh: TCM-Lung 肺系病辨证处方编码集
-  summary_zh: 河南中医药大学一附院肺系病案处理后 14948 条，仓库公开 4484 条编码（症状/证候/治法/处方 ID）；全名需邮件申请。与 TCMNSCLC 不是同一份数据
+  summary_zh: 项目报告处理了 14,948 条肺系病案，只公开其中 4,484 条编码记录。可查症状、证候、治法和处方编号的关系，不能用全量数字描述开放子集。
   tags:
   - corpus
   - prescription
@@ -4472,7 +4535,12 @@ items:
     代码: https://github.com/2020MEAI/PresRecST
     论文: https://doi.org/10.1093/jamia/ocae066
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: sample
+  license_note: Only a coded subset is described as public. No general reuse licence confirmed.
+  access_checked_at: '2026-12-26'
+  repository_revision: 3062364d11976f10ac1a5034746a70f01f9933a2
+  revision_url: https://github.com/2020MEAI/PresRecST/tree/3062364d11976f10ac1a5034746a70f01f9933a2
 - id: ds-tcm-pd
   name: TCM-PD
   type: dataset
@@ -4482,7 +4550,7 @@ items:
   - 浙江大学
   section: 临床结构化 / 处方
   title_zh: TCM-PD / PTM 方剂–症状推荐集
-  summary_zh: Yao 等 TKDE 2018 处方主题模型配套数据：原始 98334 首、预处理 33765 首（症状–中药 ID）；CKCEST 版权、仅研究使用。PresRecST 的 prescript_1195.csv 即此集复现表
+  summary_zh: 处方主题模型使用的症状和中药编号数据。项目说明区分原始的 98,334 首和预处理后的 33,765 首，并限定研究用途，禁止商业使用。
   tags:
   - herbal
   - prescription
@@ -4490,7 +4558,12 @@ items:
     代码: https://github.com/yao8839836/PTM
     DOI: https://doi.org/10.1109/TKDE.2017.2787158
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: CKCEST data for research only. Commercial exploitation and sale prohibited by the source.
+  access_checked_at: '2026-12-26'
+  repository_revision: 597cf09fece58c787093212c4063c3ca9aeea633
+  revision_url: https://github.com/yao8839836/PTM/tree/597cf09fece58c787093212c4063c3ca9aeea633
 - id: ds-acuiq
   name: AcuiQ
   type: dataset
@@ -5625,7 +5698,7 @@ items:
   venue: arXiv
   section: 通用中文医疗
   title_zh: CMExam 中文执业医师考试评测集
-  summary_zh: 源自国家医学考试的中文医考题（约6.8万），带多维标注，常被中文医疗/中医LLM当知识回忆对照
+  summary_zh: 六万多道中文医考选择题，带疾病组、科室等多维标注。项目说明将用途限于学术研究，不应把仓库的 Apache 2.0 标签直接套到考试题目上。
   tags:
   - benchmark
   - general-medical
@@ -5633,7 +5706,12 @@ items:
     论文: https://arxiv.org/abs/2306.03030
     代码: https://github.com/williamliujl/CMExam
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The project lists Apache-2.0 but separately limits the questions to academic and research use.
+  access_checked_at: '2026-12-26'
+  repository_revision: fadb22c89beb1b7115dc36460ba792eb96b7b972
+  revision_url: https://github.com/williamliujl/CMExam/tree/fadb22c89beb1b7115dc36460ba792eb96b7b972
 - id: ds-huatuo-26m
   name: Huatuo-26M
   type: dataset
@@ -5668,14 +5746,19 @@ items:
   year: 2023
   section: 通用中文医疗
   title_zh: PromptCBLUE 中文医疗NLP指令化评测
-  summary_zh: 把CBLUE的16项中文医疗NLP任务改写成生成式指令，CCKS-2023评测任务，中文医疗LLM早期统一榜之一
+  summary_zh: 把 16 项中文医疗理解任务改写为生成式指令。仓库的 toy_examples 只展示格式，完整评测数据需经竞赛平台另取。
   tags:
   - benchmark
   - general-medical
   links:
     代码: https://github.com/michael-wzhu/PromptCBLUE
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: sample
+  license_note: Examples only in this repository. Consult the task platform for authorised downloads and use.
+  access_checked_at: '2026-12-26'
+  repository_revision: b0753a61a7c1f4e1ae171109f8a59037ff0a5543
+  revision_url: https://github.com/michael-wzhu/PromptCBLUE/tree/b0753a61a7c1f4e1ae171109f8a59037ff0a5543
 - id: ds-disc-med-sft
   name: DISC-Med-SFT
   type: dataset
@@ -5737,7 +5820,7 @@ items:
   - National University of Defense Technology
   section: 通用中文医疗
   title_zh: cMedQA v1 中文社区医疗问答
-  summary_zh: 从中文健康社区抓取的问答匹配集（仓库表：约 5.4 万问 / 10.2 万答，非商用研究）；论文 DOI 与 README 对得上，后续版本见 cMedQA2
+  summary_zh: 中文医疗社区问答匹配数据第 1.0 版，约 5.4 万 个问题。问题、答案和候选集合分开保存，项目限定非商业研究用途。
   tags:
   - sft
   - general-medical
@@ -5745,21 +5828,33 @@ items:
     代码: https://github.com/zhangsheng93/cMedQA
     论文: https://doi.org/10.3390/app7080767
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The authors allow non-commercial research. Check upstream content and privacy conditions separately.
+  access_checked_at: '2026-12-26'
+  version: '1.0'
+  repository_revision: 9c7c45bdb4a55eef8cc61bfc53b8c159666cc1b1
+  revision_url: https://github.com/zhangsheng93/cMedQA/tree/9c7c45bdb4a55eef8cc61bfc53b8c159666cc1b1
 - id: ds-cmedqa2
   name: cMedQA2
   type: dataset
   year: 2018
   section: 通用中文医疗
   title_zh: cMedQA2 中文社区医疗问答
-  summary_zh: 中文医疗论坛问答（约10.8万问/20万答），扁鹊语料和后续SFT常把它当作源数据
+  summary_zh: 中文医疗社区问答匹配数据第 2.0 版，约 10.8 万 个问题。问题、答案和候选集合分开保存，项目限定非商业研究用途。
   tags:
   - sft
   - general-medical
   links:
     代码: https://github.com/zhangsheng93/cMedQA2
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The authors allow non-commercial research. Check upstream content and privacy conditions separately.
+  access_checked_at: '2026-12-26'
+  version: '2.0'
+  repository_revision: 85feb9278c3ae552c591205cbf3e828368c91f8f
+  revision_url: https://github.com/zhangsheng93/cMedQA2/tree/85feb9278c3ae552c591205cbf3e828368c91f8f
 - id: ds-meddialog
   name: MedDialog
   type: dataset
@@ -5767,30 +5862,40 @@ items:
   venue: arXiv
   section: 通用中文医疗
   title_zh: MedDialog 中英医疗对话
-  summary_zh: 大规模医患对话（中文约110万场），中文医疗多轮问诊微调的常用源数据
+  summary_zh: 中文医患对话研究，项目介绍约 110 万次对话。原仓库本轮返回 404，补列 EMNLP 论文和另一份项目说明。原平台保留数据权利，完整数据的访问条件待确认。
   tags:
   - sft
   - general-medical
   links:
+    正式发表: https://aclanthology.org/2020.emnlp-main.743/
+    项目说明: https://github.com/sidney1994/Medical-Dialogue-System
     论文: https://arxiv.org/abs/2004.03329
-    代码: https://github.com/UCSD-AI4H/Medical-Dialogue-System
+    旧仓库（本次无法访问）: https://github.com/UCSD-AI4H/Medical-Dialogue-System
   align_note: 2026-10-21 复核 GitHub 仓库返回 404，论文页仍在
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  access: check-provider
+  license_note: The project credits haodf.com for Chinese dialogues. Verify permissions separately.
+  access_checked_at: '2026-12-26'
 - id: ds-cmekg
   name: CMeKG
   type: dataset
   year: 2019
   section: 通用中文医疗
   title_zh: CMeKG 中文医学知识图谱
-  summary_zh: 覆盖疾病、药物、症状等的中文医学KG，本草/华驼和ChatGLM-Med的指令数据主要来源；原门户不稳，核验走工具仓
+  summary_zh: 工具仓库给出中文医学分词、实体识别和关系抽取示例，可查关系表和训练样例。没有核实完整知识图谱的获取方式。
   tags:
   - kg
   - general-medical
   links:
     代码: https://github.com/king-yyf/CMeKG_tools
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: metadata-and-examples
+  license_note: MIT is a repository label. Full graph terms are unverified.
+  access_checked_at: '2026-12-26'
+  repository_revision: 8975d942a74ab49d35829de877411267095422da
+  revision_url: https://github.com/king-yyf/CMeKG_tools/tree/8975d942a74ab49d35829de877411267095422da
 - id: ds-cblue
   name: CBLUE
   type: dataset
@@ -5798,7 +5903,7 @@ items:
   venue: ACL
   section: 通用中文医疗
   title_zh: CBLUE 中文生物医学语言理解评测
-  summary_zh: 中文生物医学NLU总榜（NER/关系/诊断归一化/分类等），PromptCBLUE的源任务集；天池有提交入口
+  summary_zh: 中文医疗语言理解基准，覆盖实体识别、关系抽取和诊断归一化等任务。项目另列天池数据入口，下载条件以平台和各子任务为准。
   tags:
   - benchmark
   - general-medical
@@ -5806,7 +5911,12 @@ items:
     论文: https://aclanthology.org/2022.acl-long.544/
     代码: https://github.com/CBLUEbenchmark/CBLUE
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: check-provider
+  license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
+  access_checked_at: '2026-12-26'
+  repository_revision: 6a2c54f6a69265a33181c752a5350277149b8883
+  revision_url: https://github.com/CBLUEbenchmark/CBLUE/tree/6a2c54f6a69265a33181c752a5350277149b8883
 - id: ds-imcs21
   name: IMCS-21
   type: dataset
@@ -5817,7 +5927,7 @@ items:
   - 天津大学
   section: 通用中文医疗
   title_zh: IMCS-21 智能医疗问诊对话
-  summary_zh: 约4116场儿科在线问诊，带实体/意图/症状/报告标注，后接入CBLUE四任务
+  summary_zh: 约 4,116 场儿科咨询，带意图、症状、实体和报告标注。仓库列出数据目录，测试集由天池托管。重训成绩与论文结果应分开比较。
   tags:
   - sft
   - benchmark
@@ -5827,7 +5937,13 @@ items:
     代码: https://github.com/lemuria-wchen/imcs21
     CBLUE任务: https://github.com/lemuria-wchen/imcs21-cblue
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: No data licence confirmed on the project page. Check original sources separately.
+  access_checked_at: '2026-12-26'
+  test_repository_revision: 8d512c6635029bf068712d62cf2428e65c5e4a58
+  repository_revision: 836048f491704011dba229a5bd04db5f7f4d2bbe
+  revision_url: https://github.com/lemuria-wchen/imcs21/tree/836048f491704011dba229a5bd04db5f7f4d2bbe
 - id: ds-webmedqa
   name: webMedQA
   type: dataset
@@ -5838,7 +5954,7 @@ items:
   - Institute of Acoustics
   section: 通用中文医疗
   title_zh: webMedQA 在线医疗咨询问答
-  summary_zh: 从健康咨询网站收集的中文非事实型医问（约6.3万问，1正4负答案），早期中文医疗QA常用源
+  summary_zh: 中文医疗问答匹配集，约 6.3 万个问题，训练、验证和测试压缩包单列。复用论坛内容前要另外确认原始来源的授权。
   tags:
   - sft
   - general-medical
@@ -5846,7 +5962,12 @@ items:
     DOI: https://doi.org/10.1186/s12911-019-0761-8
     代码: https://github.com/hejunqing/webMedQA
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
+  access_checked_at: '2026-12-26'
+  repository_revision: 8521bbb5a61eae6021b10806b6f84edafa0bbe18
+  revision_url: https://github.com/hejunqing/webMedQA/tree/8521bbb5a61eae6021b10806b6f84edafa0bbe18
 - id: ds-knapsack-kampo
   name: KNApSAcK KAMPO
   type: dataset
@@ -8467,7 +8588,7 @@ items:
   year: 2025
   section: 评测基准
   title_zh: TongueDx 远程舌诊多标签数据集
-  summary_zh: 面向远程舌诊的公开图像集：5109 张、4650 名受试者，8 个二分类舌象属性（淡、边尖红、红点、瘀斑、裂纹、齿痕、厚苔、黄苔），并带年龄和性别。仓库可下。与后续消融论文 TongueDx2 不是同一篇。
+  summary_zh: 4,650 人的 5,109 张舌照，标注八种属性。访问需填表申请，限非商业学术研究。用它训练模型时，发布方要求输出附实验性质提示。
   tags:
   - dataset
   - multimodal
@@ -8475,7 +8596,12 @@ items:
     数据集: https://github.com/tonguedx/tonguedx
     论文: https://arxiv.org/abs/2501.03053
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-26'
+  access: gated
+  license_note: Application required. Academic research only. The authors specify a warning for trained model outputs.
+  access_checked_at: '2026-12-26'
+  repository_revision: bb47b1ca7ccc68b49b96963d308c398cd73d953e
+  revision_url: https://github.com/tonguedx/tonguedx/tree/bb47b1ca7ccc68b49b96963d308c398cd73d953e
 - id: pat-cn122135923
   name: 辅助诊断结果和参考处方生成方法、装置、介质及计算机设备
   type: patent
@@ -11524,7 +11650,7 @@ items:
   year: 2025
   venue: Scientific Data
   section: 中药组方 / 提取物
-  summary_zh: 用于中药材植物识别的综合图像数据集。
+  summary_zh: 中药植物图像识别项目，仓库列出名称表、图像整理和模型训练脚本。需另查图像来源和授权，未确认整套图像可以直接取得。
   tags:
   - herbal
   - multimodal
@@ -11532,7 +11658,12 @@ items:
     论文: https://doi.org/10.1038/s41597-025-05522-7
     代码: https://github.com/winycg/TCMP-300
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  access: metadata-and-examples
+  license_note: Check rights for each source image. No blanket dataset licence confirmed.
+  access_checked_at: '2026-12-26'
+  repository_revision: aebe5296fadd51e9ee75cc91dfd826f5146e09f1
+  revision_url: https://github.com/winycg/TCMP-300/tree/aebe5296fadd51e9ee75cc91dfd826f5146e09f1
 - id: ds-tcm-chole-metab
   name: 胆石症中医证候代谢组
   type: dataset
@@ -11683,40 +11814,57 @@ items:
   type: dataset
   year: 2024
   section: 临床结构化 / 处方
-  summary_zh: 中医六经辨证数据集。
+  summary_zh: 项目将六经辨证材料分为 MYD 和 TCM-FD 两份 JSON 文件。说明较短，来源版本、标签定义和许可待核。
   tags:
   - dataset
   links:
     数据集: https://github.com/JustinWYJ/TCMdataset
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: No data licence confirmed on the project page. Check original sources separately.
+  access_checked_at: '2026-12-26'
+  repository_revision: 12c26088826ead12c3421095e29d511268aea4f3
+  revision_url: https://github.com/JustinWYJ/TCMdataset/tree/12c26088826ead12c3421095e29d511268aea4f3
 - id: ds-tcmdi
   name: TCMDI
   type: dataset
   year: 2026
   section: 中药组方 / 提取物
-  summary_zh: 用机器学习预测中药—西药禁忌相互作用的基准。
+  summary_zh: 中药与其他药物相互作用的机器学习评测。仓库提供实验脚本，项目说明把数据指向外部网盘，未确认全部文件的访问权限。
   tags:
   - herbal
   - benchmark
   links:
     数据集: https://github.com/hellowangqian/TCMDI
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  access: check-provider
+  license_note: No data licence confirmed on the project page. Check original sources separately.
+  access_checked_at: '2026-12-26'
+  repository_revision: 2658876870d39064e7770c3db819a6284a21fc2a
+  revision_url: https://github.com/hellowangqian/TCMDI/tree/2658876870d39064e7770c3db819a6284a21fc2a
 - id: ds-vietmedkg
   name: VietMedKG
   type: dataset
   year: 2024
   section: 东亚传统医学
-  summary_zh: 越南传统医学知识图谱与基准。
+  summary_zh: 越南传统医学知识图谱与任务基准。项目列出数据目录，已补上预印本和 ACM 正式论文，引用时可区分发表版本。
   tags:
   - kg
   - east-asian-tm
   - benchmark
   links:
     数据集: https://github.com/HySonLab/VietMedKG
+    正式发表: https://doi.org/10.1145/3744740
+    预印本: https://doi.org/10.1101/2024.08.07.606195
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: Project README declares MIT. Check source graph and underlying references separately.
+  access_checked_at: '2026-12-26'
+  repository_revision: 9fbbd52d2fa22f556f0c8b3a5cc2720b8445812e
+  revision_url: https://github.com/HySonLab/VietMedKG/tree/9fbbd52d2fa22f556f0c8b3a5cc2720b8445812e
 - id: cotke-tcm
   name: A TCM Syndrome Differentiation Thinking Method Based on Chain of Thought and Knowledge Retrieval Augmentation
   type: resource
@@ -13315,13 +13463,18 @@ items:
   year: 2022
   venue: GitHub
   section: 中药组方 / 提取物
-  summary_zh: 仓库说明写有 23 类治法、400 多个治法亚类、4174 种常用药材及其剂量和来源，经典方 900 首以上，处方特征分 21 类。仓库里有 Treatment.csv 和《治法-处方数据集总表》。
+  summary_zh: 按治法、处方和药材编号整理的表格，含多种文件格式及预测脚本。不同格式可能描述同一批记录，统计前需去重。
   tags:
   - herbal
   links:
     数据集: https://github.com/lin-haust/TCM-prescription-datasets
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: No data licence confirmed on the project page. Check original sources separately.
+  access_checked_at: '2026-12-26'
+  repository_revision: 0bdcb224a0431db4c89037e0c6d5545fe289330d
+  revision_url: https://github.com/lin-haust/TCM-prescription-datasets/tree/0bdcb224a0431db4c89037e0c6d5545fe289330d
 - id: ds-syd-nk
   name: SYD_NK 内科证候测试集
   type: dataset
@@ -14444,7 +14597,7 @@ items:
   year: 2026
   section: 评测基准
   venue: arXiv
-  summary_zh: 基于 TCM-SD 的 1,834 个源病例、148 个证候标签，构造 23,842 条任务记录；以固定三阶段信息披露评测证候辨别、证据利用及作出/延缓诊断的决策，提供数据和评分代码。
+  summary_zh: 从 1,834 个源病例生成 23,842 条任务记录，分三次提供线索。衍生任务标为 CC BY 4.0，代码为 MIT，原始 TCM-SD 另标 CC BY-NC-SA 4.0。复用前需核对各部分授权。
   tags:
   - benchmark
   - evaluation
@@ -14454,8 +14607,15 @@ items:
     论文: https://arxiv.org/abs/2610.37243
     代码: https://github.com/Ethan-ai637/TCM-DiagCommit
     数据集: https://github.com/Ethan-ai637/TCM-DiagCommit/tree/main/data
+    任务许可: https://github.com/Ethan-ai637/TCM-DiagCommit/blob/5dfea9a6fd5ec826e4ab391548fac88e81a5be46/LICENSE-DATA.md
+    源数据说明: https://github.com/Borororo/ZY-BERT
   status: published
-  verified_at: '2026-10-30'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: Authors label derived tasks CC BY 4.0 and code MIT. The source TCM-SD separately declares CC BY-NC-SA 4.0. Resolve the scope before reuse.
+  access_checked_at: '2026-12-26'
+  repository_revision: 5dfea9a6fd5ec826e4ab391548fac88e81a5be46
+  revision_url: https://github.com/Ethan-ai637/TCM-DiagCommit/tree/5dfea9a6fd5ec826e4ab391548fac88e81a5be46
 - id: acumodel-acuagent
   name: AcuModel / AcuAgent
   type: resource
@@ -31948,7 +32108,7 @@ items:
   year: 2026
   orgs:
   - DYJG-research
-  summary_zh: TCWMSDT（Traditional Chinese and Western Medicine Benchmark for Syndrome Differentiation Task）是开源（Apache-2.0）大模型评测框架，聚焦脾胃病中西医辨证论治任务，支持10个诊疗维度评测、选项打乱3轮评估以降低位置偏差、API 与本地模型双模式接入、基于 LLM-as-Judge 的病因病机复杂维度评测以及思维链完整性分析，并生成 HTML 评测报告。GitHub 一手仓库页面与 README 可打开。此前目录未收录。
+  summary_zh: 围绕脾胃病辨证论治的中西医结合评测。目录把任务数据、考试资料、提示词和评测程序分列，复现实验时应注明使用的任务和评分口径。
   tags:
   - benchmark
   - evaluation
@@ -31957,7 +32117,12 @@ items:
   links:
     GitHub: https://github.com/DYJG-research/TCWMSDT
   status: published
-  verified_at: '2026-12-18'
+  verified_at: '2026-12-26'
+  access: public-files
+  license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
+  access_checked_at: '2026-12-26'
+  repository_revision: 6b0b5763593e4719c4f0ca69f011bbaaf368edc4
+  revision_url: https://github.com/DYJG-research/TCWMSDT/tree/6b0b5763593e4719c4f0ca69f011bbaaf368edc4
 - id: course-hactcm-formula-mooc
   name: 河南中医药大学《方剂学》中国大学MOOC公开课
   type: resource
@@ -34860,13 +35025,19 @@ items:
   - license
   links:
     代码: https://github.com/kiang/tcml
+    数据许可: https://github.com/kiang/tcml/blob/ed978adbe4213b0125a9fc44e06da93b04e551a7/LICENSE-DATA
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2020.01.21
   orgs:
   - kiang
-  summary_zh: 开源归档中国台湾地区卫生福利部门中药许可证数据库（Traditional Chinese Medicine License database）的历史与结构化记录。
+  summary_zh: 台湾地区中药许可证的第三方归档，列出表格和 JSON 版本。代码标为 MIT，数据单列 CC BY 及署名要求。许可状态以原发证部门公告为准。
   section: 公开资料整理
+  access: public-files
+  license_note: CC BY for data with attribution to the issuing health authority. MIT for code.
+  access_checked_at: '2026-12-26'
+  repository_revision: ed978adbe4213b0125a9fc44e06da93b04e551a7
+  revision_url: https://github.com/kiang/tcml/tree/ed978adbe4213b0125a9fc44e06da93b04e551a7
 - id: repo-liulun0826-oss-tcm-chain-2026-12069b47
   name: liulun0826-oss/TCM-Chain
   type: resource
@@ -35058,7 +35229,7 @@ items:
   - DataClinicTCM
   summary_zh: ZhongyaoChat 开源可溯源 GraphRAG 平台，面向中医药文献挖掘与循证问答。
 - id: repo-pinellia7ternata-tcm-symptom-ontology-v4-10-2026-d92753b6
-  name: Pinellia7ternata/TCM-Symptom-Ontology-v4.10
+  name: TCM-SO 中医症状本体
   type: dataset
   year: 2026
   tags:
@@ -35067,13 +35238,27 @@ items:
   - ontology
   links:
     代码: https://github.com/Pinellia7ternata/TCM-Symptom-Ontology-v4.10
+    版本总览: https://doi.org/10.5281/zenodo.22803649
+    v4.10: https://doi.org/10.5281/zenodo.23256742
+    v4.14: https://doi.org/10.5281/zenodo.24580325
+    v4.8: https://doi.org/10.5281/zenodo.22803650
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2026.09.16
   orgs:
   - Pinellia7ternata
-  summary_zh: 中医症状本体（TCM-SO v4.10）大规模中英双语 OWL 2 本体仓库，涵盖 1,758 个中医症状类及 31 个临床维度。
+  summary_zh: 中英双语症状本体。项目说明论文描述 v4.10，v4.14 重新归类 243 项，另有 92 项待专家裁定。2,329 条映射中有 522 条精确匹配，其余为近似匹配。引用时请注明版本。
   section: 知识图谱
+  access: public-files
+  license_note: CC BY 4.0 for the ontology deposit. Check third-party terminology terms separately.
+  access_checked_at: '2026-12-26'
+  version: '4.14'
+  concept_doi: 10.5281/zenodo.22803649
+  doi: 10.5281/zenodo.24580325
+  repository_revision: 2f0fea533e9a7d037cd56f078057d6899777c0e1
+  revision_url: https://github.com/Pinellia7ternata/TCM-Symptom-Ontology-v4.10/tree/2f0fea533e9a7d037cd56f078057d6899777c0e1
+  declared_licenses:
+  - cc-by-4.0
 - id: expert-trial-lu-acupuncture-and-moxibustion-treatment-on-isch-2013-55876d7e
   name: Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke（NCT01806233）
   type: expert
@@ -37737,7 +37922,7 @@ items:
   type: dataset
   year: 2026
   venue: LREC
-  summary_zh: 作者公开 1 万组带幻觉标注的中药学问答，并比较了直接回答、提供知识和引入搜索结果三种条件。仓库含数据和检测脚本，页面未明确数据复用许可。
+  summary_zh: 中药学问答中的幻觉检测集，项目说明为一万组带标注问答。目录列出数据压缩包和检测脚本，可对照直接回答、提供知识与引入检索结果三种条件。
   tags:
   - dataset
   - benchmark
@@ -37751,7 +37936,11 @@ items:
   verified_at: '2026-12-26'
   section: 评测基准
   doi: 10.63317/2889b9sdvrsm
-  license_note: 仓库未明确数据复用许可，请向发布者确认。
+  license_note: No data licence confirmed on the project page. Check original sources separately.
+  access: public-files
+  access_checked_at: '2026-12-26'
+  repository_revision: 5fac16bc7c0396107e11113259da47ecce33a882
+  revision_url: https://github.com/hanninaa/TCMP/tree/5fac16bc7c0396107e11113259da47ecce33a882
 - id: ccl25-tcm-augmentation
   name: CCL25-Eval任务9系统报告:中医辨证辨病及处方生成中的少样本数据增强方法
   title_zh: 少量已标注病历怎样扩展成训练样本

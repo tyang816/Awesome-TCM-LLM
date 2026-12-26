@@ -380,13 +380,13 @@ ds-cmb:
   summary_en: FreedomIntelligence comprehensive Chinese medical benchmark (CMB-Exam ~280k items plus CMB-Clin cases); the most common non-TCM comparison board in TCM LLM papers.
 ds-cmexam:
   title_en: CMExam
-  summary_en: Chinese medical licensing-exam set (~68k annotated items) used as a knowledge-recall baseline by Chinese medical and TCM LLMs.
+  summary_en: Over 60,000 examination questions have annotations such as disease group and department. The authors specify research use. The repository software label does not settle question rights.
 ds-huatuo-26m:
   title_en: Huatuo-26M
   summary_en: Largest open Chinese medical QA resource (~26M pairs from encyclopedias, KGs, and consults); Huatuo-Lite is the usual SFT/RAG subset.
 ds-promptcblue:
   title_en: PromptCBLUE
-  summary_en: CBLUE's 16 Chinese medical NLP tasks rewritten as generative instructions; an early unified Chinese medical LLM leaderboard (CCKS 2023).
+  summary_en: Sixteen Chinese medical tasks are reformulated as generation prompts. The repository examples illustrate format only. Check the competition platform for complete data.
 ds-disc-med-sft:
   title_en: DISC-Med-SFT
   summary_en: Fudan DISC medical-dialogue SFT set (~470k examples from KG triples and reconstructed consults; no preference data).
@@ -395,25 +395,25 @@ ds-qilin-chimed:
   summary_en: Qilin-Med's ~3GB Chinese medical corpus (CPT/SFT/DPO); not the same resource as the ChiMed 2.0 pretraining set.
 ds-cmedqa:
   title_en: cMedQA
-  summary_en: Chinese community medical QA-matching set (repo table ~54k questions / 102k answers; non-commercial research). Paper DOI matches the README; see cMedQA2 for the later release.
+  summary_en: Chinese community QA version 1.0 separates questions, answers and candidate sets. The authors specify non-commercial research use.
 ds-cmedqa2:
   title_en: cMedQA2
-  summary_en: Chinese community medical QA (~108k questions / 200k answers), a common source for BianQue-style SFT mixtures.
+  summary_en: Chinese community QA version 2.0 separates questions, answers and candidate sets. The authors specify non-commercial research use.
 ds-meddialog:
   title_en: MedDialog
-  summary_en: Large doctor–patient dialogue corpus (about 1.1M Chinese encounters) used for multi-turn Chinese medical fine-tuning.
+  summary_en: The project describes around 1.1 million Chinese conversations. The previous repository returned 404 during review. Consult the EMNLP paper and alternate project notes. Access and upstream permissions need checking.
 ds-cmekg:
   title_en: CMeKG
-  summary_en: Chinese medical knowledge graph of diseases, drugs, and symptoms; main source for BenCao/HuaTuo and ChatGLM-Med instruction data. Official portal is unstable; verify via the tools repo.
+  summary_en: The tool repository illustrates segmentation, entity recognition and relation extraction. Predicate definitions and training examples are listed. Access to the full graph is unverified.
 ds-cblue:
   title_en: CBLUE
-  summary_en: Chinese biomedical NLU benchmark (NER, relations, diagnosis normalization, classification); the source-task suite behind PromptCBLUE, with a Tianchi submission portal.
+  summary_en: The benchmark covers medical entity recognition, relation extraction and diagnosis normalisation. A separate Tianchi link handles data access. Check the platform and task terms.
 ds-imcs21:
   title_en: IMCS-21
-  summary_en: About 4,116 pediatric online consults annotated for entities, intents, symptoms, and reports; later wired into four CBLUE dialogue tasks.
+  summary_en: About 4,116 paediatric consultations have labels for intent, symptoms, entities and reports. The test set is hosted on Tianchi. Compare retrained and published scores separately.
 ds-webmedqa:
   title_en: webMedQA
-  summary_en: Early Chinese non-factoid medical QA from health-consult sites (~63k questions, one positive and four negative answers each).
+  summary_en: A Chinese medical answer selection collection with about 63,000 questions. Training, validation and test archives are listed separately. Check source website terms independently.
 ds-knapsack-kampo:
   title_en: KNApSAcK KAMPO
   summary_en: NAIST Kampo public database (~1,581 formulas, 278 crude drugs), downloadable from the NBDC life-science archive.
@@ -491,9 +491,9 @@ ds-cpm:
   title_en: CPM Chinese patent medicine dataset
   summary_en: Living large-scale public Chinese patent medicine data accompanying RAG-CPMF.
 awesome-cmed-nlp:
-  summary_en: 'Curated list of Chinese medical NLP resources: terminologies, corpora, word vectors, pretrained models, KGs, NER and QA (incl. CBLUE).'
+  summary_en: A directory of Chinese medical NLP resources covering terminology, corpora, embeddings, graphs, QA and evaluations. Access varies by source.
 tcm-ancient-books:
-  summary_en: A corpus of nearly 700 TCM ancient-book texts.
+  summary_en: The project lists nearly 700 transcriptions by number and title. Verify editions and editorial history before citing these texts.
 shizhen-pretrain:
   title_en: TCM-Pretrain-Data-ShizhenGPT
   summary_en: ShizhenGPT pretraining corpus. The paper reports 15B+ tokens — Stage 1 text 11.92B including 6.3B TCM, and Stage 2 multimodal data of 3.8B tokens in the main text and 3.84B in the appendix.
@@ -507,7 +507,7 @@ ds-linglan:
   name_en: LingLanMedBench
 ds-tcm-aqa61:
   title_en: TCM-AQA61 / CME-AQA
-  summary_en: Synchronized first- and third-person videos of acupuncture and Tuina, 61 subjects each. Two experienced TCM physical therapists assessed every subject independently, then reconciled disagreements. Paired with the CME-AQA cross-view assessment framework.
+  summary_en: Synchronised first- and third-person recordings cover acupuncture and Tuina skills on a simulated training platform. Two practitioners rated the performances. The video and annotations carry non-commercial terms.
 ds-tcmeval-pa:
   title_en: TCMEval-PA
   summary_en: 328 multiple-choice items on prescription normative quality and safety auditing.
@@ -525,7 +525,7 @@ ds-tcm-5c:
   summary_en: Five-dimension TCM evaluation with 2,260 questions from 30 courses; cyclic option rotations test sensitivity to answer position.
 ds-best4sdt:
   title_en: TCM-BEST4SDT
-  summary_en: '600 evaluation items: 300 syndrome-differentiation-and-treatment cases and 100 questions each on TCM knowledge, medical ethics, and content safety; 27 evaluation dimensions.'
+  summary_en: The 600 examples cover 300 cases plus 100 questions each on knowledge, ethics and content safety. Separate task files are listed. Check underlying case terms independently.
 ds-tcm-eval:
   title_en: TCM-Eval
   summary_en: Dynamic, extensible TCM evaluation platform.
@@ -539,15 +539,15 @@ ds-tcm-vision:
   title_en: TCM-Vision-Benchmark
   summary_en: TCM vision benchmark (herb recognition / inspection, ~7k items).
 ds-tcmbench:
-  summary_en: 'TCMBench: a comprehensive benchmark for evaluating LLMs in traditional Chinese medicine (arXiv 2024).'
+  summary_en: The documentation describes three levels and 13 tasks with reasoning perturbations. The visible tree lists a demo and evaluation code. Full question bank availability is unconfirmed.
 ds-tcmeval-sdt:
-  summary_en: 'TCMEval-SDT: a benchmark of 300 syndrome-diagnosis cases (web, classical texts, hospital records) for evaluating TCM syndrome-differentiation reasoning, with FAIR metadata (Sci. Data 2025).'
+  summary_en: The paper reports 300 cases deposited on Figshare. The project covers additional examination and prescription review tasks. Check the SDT version, answer key and scoring method.
 ds-zhongjing-omni:
   title_en: ZhongJing-OMNI
   summary_en: The project describes multiple choice, open answers, cases and tongue image QA. Examples show the intended format. A complete downloadable question bank has not been confirmed.
 ds-med-exam:
   title_en: Medical-LLMs-Chinese-Exam
-  summary_en: Chinese medical exam evaluation for medical LLMs.
+  summary_en: Processed Chinese medical examination questions are listed in the repository. Match exam type, year and subset before comparing models.
 ds-tcm-text-exams:
   title_en: TCM-Text-Exams
   summary_en: Recent TCM licensure / graduate-exam text benchmark.
@@ -580,28 +580,28 @@ ds-sylvanl-sft:
   summary_en: High-quality TCM supervised fine-tuning dataset.
 ds-chp-tcm:
   title_en: ChP-TCM
-  summary_en: KnowledgeQA and PrescriptionWriting instructions built from Chinese Pharmacopoeia Vol. I.
+  summary_en: A BianCang subdirectory for pharmacopoeia QA and prescription writing. Check rights to the source volume separately from derived tasks.
 ds-opentcm-kg:
   title_en: OpenTCM-KG
-  summary_en: OpenTCM gynecology classics KG (~48k entities / ~152k relations).
+  summary_en: The project describes graph construction and citation handling for classical gynaecology sources. The MIT software licence is separate from corpus, index and extraction rights.
 ds-tcm-mkg:
   title_en: TCM-MKG
   summary_en: TCM-MKG integrates more than 30 sources for graph-based research on terms, medicinal materials and properties. The original link is retained alongside an October 2026 release under CC BY-NC 4.0.
 ds-chatmed-kg:
   title_en: TCM_KG
-  summary_en: A TCM knowledge graph built with Neo4j community edition. The sample query starts from the symptom node for constipation and returns its neighbors.
+  summary_en: The listed small triple file and Neo4j examples show how symptom nodes and relations can be queried. Availability of the complete graph is unconfirmed.
 ds-tcm-ner:
   title_en: TCM-NER
   summary_en: Named-entity data from Chinese medicine package inserts, for a medication knowledge graph. The license is CC BY-NC 2.0.
 ds-tcm-sd:
   title_en: TCM-SD
-  summary_en: First large public TCM syndrome-differentiation text benchmark (54,152 real records, 148 syndromes, CC BY-NC-SA 4.0). Full set is in the repo folder TCM_SD_with_knowledge; Tianchi id 139034.
+  summary_en: The benchmark covers 54,152 records and 148 patterns. Training, development and test files are listed separately. Data use CC BY-NC-SA 4.0 and code uses MIT. Pretraining exclusions apply.
 ds-tcm-lung:
   title_en: TCM-Lung
-  summary_en: Pulmonary-disease cases from FAH-HUCM (14,948 processed; 4,484 encoded public rows of symptom/syndrome/method/prescription IDs). Full names on request. Not the same resource as TCMNSCLC.
+  summary_en: Of 14,948 processed pulmonary cases, the authors describe 4,484 coded entries as public. These link symptom, pattern, treatment and prescription identifiers.
 ds-tcm-pd:
   title_en: TCM-PD
-  summary_en: Yao et al. TKDE 2018 prescription topic-model set (98,334 raw / 33,765 processed symptom–herb ID pairs). CKCEST copyright, research use only. PresRecST's prescript_1195.csv is a reproduction table.
+  summary_en: The prescription topic model uses symptom and herb identifiers. The source distinguishes 98,334 original formulas from 33,765 processed entries and specifies research-only use.
 ds-acuiq:
   title_en: AcuiQ
   summary_en: An index of acupuncture point selections extracted from published literature, searched by symptom. Each entry carries its citation and evidence kind (study, text, web, unsourced) and records how the source delivered the points (needling, electroacupuncture, moxibustion, acupressure) and the course it ran. Anonymous, no account; MCP server and REST API. Its register of how far the database deviates from eleven stated norms is published under CC BY 4.0. The site also sells paid guides.
@@ -1507,7 +1507,7 @@ kdhr:
 presrecrf:
   summary_en: Fuses a molecular knowledge graph with TCM semantic representations from large models, and predicts both herbs and dosages. Code and data are on GitHub.
 ds-tonguedx:
-  summary_en: 'Public remote-tongue dataset: 5,109 images from 4,650 subjects, eight binary attributes (pale, red tip/side, red spots, ecchymosis, cracks, tooth marks, thick fur, yellow fur), plus age and sex. The repository is downloadable. This is not the later TongueDx2 ablation paper.'
+  summary_en: The project describes 5,109 images from 4,650 people with eight attributes. Access is by request for academic research. The terms specify a warning on trained model outputs.
 pat-cn122135923:
   summary_en: Recalls case records and treatment rationales through vector and text paths, four routes in all, then a large model drafts TCM diagnosis, syndrome pattern, a Western diagnosis, and a herbal prescription. Published on 2 June 2026 and not yet granted.
 pat-cn120299726:
@@ -1864,7 +1864,7 @@ ds-acusim:
 ds-tf-disease-corpus:
   summary_en: Annotated corpus of traditional formula–disease relations in biomedical articles. Formulas are herb combinations prepared under traditional medicine principles.
 ds-tcmp-300:
-  summary_en: Image dataset of traditional Chinese medicinal plants for plant recognition.
+  summary_en: A medicinal plant recognition project with a name list and scripts for preparation and training. Check the availability and rights of each source collection.
 ds-tcm-chole-metab:
   summary_en: 'Serum and urine metabolomics for two TCM syndromes in cholelithiasis: liver qi stagnation and liver-gallbladder damp-heat.'
 ds-tcm-tx-atlas:
@@ -1882,11 +1882,11 @@ ds-cn-article-llm-index:
 ds-treeprobe:
   summary_en: Tibetan-medicine benchmark for measuring cultural bias in large language models.
 ds-six-meridian:
-  summary_en: Traditional Chinese medicine dataset for six-meridian syndrome differentiation.
+  summary_en: Two JSON files named MYD and TCM-FD accompany this six-meridian classification project. Label definitions, source editions and reuse terms remain unclear.
 ds-tcmdi:
-  summary_en: Benchmark for predicting contraindicated interactions between traditional Chinese medicines and drugs.
+  summary_en: A prediction benchmark for interactions involving Chinese medicines. Experiment scripts are visible. The project directs readers to external storage for data. Access remains unverified.
 ds-vietmedkg:
-  summary_en: Knowledge graph and benchmark for traditional Vietnamese medicine.
+  summary_en: A graph and benchmark for traditional Vietnamese medicine. The repository lists data and both the preprint and the journal article. Distinguish versions when citing.
 cotke-tcm:
   summary_en: CotKE-TCM prompts a large language model with chain-of-thought and retrieves similar cases, generated TCM knowledge, and clinical experience for syndrome differentiation, tested on the CHIP 2024 track.
 tcm-qa-robot:
@@ -2113,7 +2113,7 @@ t2fal-face-acu:
 ds-tcm-tox-exp:
   summary_en: Literature-derived in vivo and in vitro toxicity experiments for chemical constituents of traditional Chinese medicines, including Naoyanghua, Banmao, croton, Yangjinhua, Fuzi, and Qingfen. Fields cover route, species, indicators such as LD50, toxic dose, target organ, pathology, and PMID.
 ds-tcm-rx-dose:
-  summary_en: The repository readme describes 23 treatment methods, more than 400 subcategories, 4,174 common medicinal materials with doses and sources, and more than 900 classic formulas, with 21 feature categories. Files include Treatment.csv and a treatment–prescription workbook.
+  summary_en: Tables link treatment categories, formulas and herb identifiers. Multiple formats and prediction scripts are listed. Check for duplicate rows across file formats.
 ds-syd-nk:
   summary_en: 366 TCM internal-medicine test items. Each item is a syndrome name plus a first-person symptom narrative. The card says the text was cleaned from an internal-medicine textbook and checked by TCM students. Apache-2.0.
 tcmm-db:
@@ -2279,7 +2279,7 @@ who-wpro-tm-2007:
 syndrome-element-term-map:
   summary_en: Maps clinical wordings of TCM syndromes onto standard syndrome names with syndrome-element knowledge. Information Science, 2025, volume 43, issue 7.
 ds-tcm-diagcommit:
-  summary_en: TCM-SD-derived benchmark with 1,834 source cases, 148 syndrome labels and 23,842 task rows; fixed three-stage evidence disclosure tests syndrome discrimination, evidence use and commit/acquire/defer/abstain decisions. Data and scoring code are available.
+  summary_en: The tasks disclose evidence in three stages, with 23,842 rows from 1,834 cases. The project labels tasks CC BY 4.0 and code MIT. Source TCM-SD has separate non-commercial share-alike terms.
 acumodel-acuagent:
   summary_en: Combines AcuModel, an acupuncture knowledge graph, semantic routing and rule constraints for follow-up inquiry and acupuncture reasoning. Project documentation and samples are public; full weights and training data require an author request.
 news-202611-data-elements-tcm:
@@ -6097,7 +6097,7 @@ surv-zhaoj2026-tcm-new-drugs-regulatory-apsb:
 surv-dus2026-biosensors-tcm-chinmed:
   summary_en: 'Du S et al. (Chinese Medicine, 8 Jun 2026, OA, PMC13245035): Systematic review on biosensor applications in traditional Chinese medicine research.'
 bench-tcwmsdt-2026:
-  summary_en: 'TCWMSDT: Open-source (Apache-2.0) multi-dimensional LLM benchmark for Traditional Chinese and Western Medicine syndrome differentiation in spleen and stomach diseases.'
+  summary_en: A benchmark on digestive disorders with separate task data, examination material, prompts and evaluators. Specify task selection and scoring when reporting results.
 course-hactcm-formula-mooc:
   summary_en: Henan University of Chinese Medicine Formula Science (Fangjixue) open course on China University MOOC.
 course-hactcm-shanghanlun-mooc:
@@ -6275,7 +6275,8 @@ ds-lynricsy-traditionalchinesemedicine-benchmark-2025-aae872ba:
 ds-sylvanl-traditional-chinese-medicine-exam-2024-84b5fa10: Traditional Chinese Medicine examination question dataset on Hugging Face (Oct 2024) for fine-tuning and evaluation.
 ds-baai-industrycorpus2-medicine-health-psychology-2024-8156cad3: BAAI IndustryCorpus2 Traditional Chinese Medicine subset on Hugging Face (Sep 2024) for domain pretraining and adaptation.
 hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a: Open-source TCM LLM continually pretrained (CPT) from Qwen3.5-9B-Instruct for Traditional Chinese Medicine tasks (Nov 2026).
-repo-kiang-tcml-2020-cdb6ca77: Open-source GitHub archive of Taiwan MOHW Traditional Chinese Medicine License database records.
+repo-kiang-tcml-2020-cdb6ca77:
+  summary_en: An independent archive of Taiwanese product licensing records in tables and JSON. Software is MIT and the data carry separate CC BY attribution terms. Check the issuing authority for current status.
 repo-liulun0826-oss-tcm-chain-2026-12069b47: Official GitHub implementation of TCM-Chain, a large-scale benchmark and neuro-symbolic baseline for interpretable TCM reasoning.
 repo-lowryyyy-guizhi-tang-heterogeneous-graph-learnin-2026-769b5d37: Data and analysis code repository for heterogeneous graph learning benchmark on a curated Guizhi Tang TCM knowledge graph.
 repo-xli-025-sushanaidd-2026-bbf07fc9: Reproducibility repository for SushanAIDD, an agent-automated drug discovery workflow for Traditional Chinese Medicine.
@@ -6287,7 +6288,9 @@ repo-onanaona-provenance-tcm-graphrag-2026-864ad1c1: Official code, benchmarks, 
 repo-skyfiredao-oh-my-tcmpowers-2026-e0a66c13: Open-source AI skill set and agent orchestration layer for analyzing TCM formulas, symptoms, pulse patterns, and acupoints.
 repo-zskyai-rlhgt-2026-db198eb8: Open-source RL-guided heterogeneous graph transformer (RLHGT) for ingredient-informed herb-target association prediction in TCM.
 repo-dataclinictcm-zhongyaochat-2026-2871641f: ZhongyaoChat, an open-source provenance-grounded GraphRAG platform for TCM literature mining and evidence-based QA.
-repo-pinellia7ternata-tcm-symptom-ontology-v4-10-2026-d92753b6: TCM Symptom Ontology (TCM-SO v4.10), a large-scale bilingual Chinese-English OWL 2 ontology covering 1,758 TCM symptom classes.
+repo-pinellia7ternata-tcm-symptom-ontology-v4-10-2026-d92753b6:
+  summary_en: The bilingual ontology describes v4.10 in its manuscript and reclassifies 243 terms in v4.14. A further 92 await review. Of 2,329 alignments, 522 are exact and the remainder close matches.
+  name_en: TCM-SO bilingual symptom ontology
 expert-trial-lu-acupuncture-and-moxibustion-treatment-on-isch-2013-55876d7e: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT01806233, 2013.03): Lu'' Acupuncture and Moxibustion Treatment on Ischemic Stroke.'
 expert-trial-effect-of-acupuncture-on-patients-with-chronic-o-2017-0d3aba46: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT03169504, 2017.05): Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial.'
 expert-trial-clinical-study-on-the-effect-of-brucea-javanica-2023-479cacf7: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT05897749, 2023.06.16): Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advanced Colorectal Cancer Who Failed to Receive Multi-line Treatment.'
@@ -6692,7 +6695,7 @@ paper-pmid-34671408:
   summary_en: The authors compare generation and classification approaches for mapping symptom synonyms to standard expressions. A BERT classifier performed best among the four models on the study data.
 ds-tcmphal:
   name_en: 'TCMPHal: A Large-scale Dataset for Hallucination Detection in Traditional Chinese Medicine Pharmacy'
-  summary_en: TCMPHal contains 10,000 TCM pharmacy questions and answers with hallucination labels. The study compares baseline, knowledge-assisted and search-assisted settings. The repository provides data and scripts. Data reuse terms remain unconfirmed.
+  summary_en: A hallucination detection collection of 10,000 annotated pharmacy QA examples. The project lists an archive and scripts to compare direct answers, supplied knowledge and search-assisted answers.
 ccl25-tcm-augmentation:
   name_en: 'CCL25-Eval Task 9: Few-shot data augmentation for TCM pattern identification and prescription generation'
   summary_en: This system report combines lexical augmentation and controlled text generation before LoRA fine-tuning. It reports separate scores for pattern and disease identification and for prescription recommendation.
