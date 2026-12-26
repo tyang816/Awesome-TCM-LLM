@@ -80616,6 +80616,147 @@
       "related_ids": [
         "paper-pmid-36358954"
       ]
+    },
+    {
+      "id": "patent-wo2012043935a1",
+      "status": "published",
+      "summary_zh": "方案结合四类信息判别四象体质。可用中文公开文本对照韩文国际申请。中韩各有公开和授权文本，同族合并为一项。",
+      "verified_at": "2026-12-27",
+      "type": "patent",
+      "year": 2012,
+      "venue": "WO2012043935A1",
+      "name": "综合面像、体型、语音与问卷的体质判别方法",
+      "date": "2012.04.05",
+      "tags": [
+        "patent",
+        "multimodal",
+        "classification",
+        "east-asian-tm"
+      ],
+      "links": {
+        "WO2012043935A1": "https://patents.google.com/patent/WO2012043935A1/ko",
+        "KR20120034475A": "https://patents.google.com/patent/KR20120034475A/ko",
+        "KR101220399B1": "https://patents.google.com/patent/KR101220399B1/en",
+        "CN103249353A": "https://patents.google.com/patent/CN103249353A/zh",
+        "CN103249353B": "https://patents.google.com/patent/CN103249353B/zh"
+      },
+      "patent_family_id": "45893354",
+      "application_number": "PCT/KR2010/009264",
+      "priority_date": "2010-10-01",
+      "filing_date": "2010-12-23",
+      "publication_date": "2012-04-05",
+      "family_checked_at": "2026-12-27",
+      "original_title": "통합정보를 이용한 체질판단방법",
+      "license_note": "Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.",
+      "inventors": [
+        "김종열",
+        "도준형",
+        "장은수",
+        "구본초",
+        "이혜정"
+      ],
+      "family_members": [
+        {
+          "publication": "KR20120034475A",
+          "application_number": "KR20100096068A",
+          "date": "2012-04-12",
+          "source": "https://patents.google.com/patent/KR20120034475A/ko"
+        },
+        {
+          "publication": "KR101220399B1",
+          "application_number": "KR20100096068A",
+          "date": "2013-01-09",
+          "source": "https://patents.google.com/patent/KR101220399B1/en"
+        },
+        {
+          "publication": "CN103249353A",
+          "application_number": "CN201080070478.1A",
+          "date": "2013-08-14",
+          "source": "https://patents.google.com/patent/CN103249353A/zh"
+        },
+        {
+          "publication": "CN103249353B",
+          "application_number": "CN201080070478.1A",
+          "date": "2015-04-22",
+          "source": "https://patents.google.com/patent/CN103249353B/zh"
+        }
+      ],
+      "orgs": [
+        "Korea Institute of Oriental Medicine"
+      ]
+    },
+    {
+      "id": "patent-kr100979506b1",
+      "status": "published",
+      "summary_zh": "装置将三维影像和问卷输入与数据库信息进行比较。可沿同一申请号查阅 2009 年公开文本和 2010 年授权公告。",
+      "verified_at": "2026-12-27",
+      "type": "patent",
+      "year": 2010,
+      "venue": "KR100979506B1",
+      "name": "三维影像与问卷结合的四象体质分析设备",
+      "date": "2010.09.02",
+      "tags": [
+        "patent",
+        "multimodal",
+        "east-asian-tm"
+      ],
+      "links": {
+        "KR100979506B1": "https://patents.google.com/patent/KR100979506B1/ko",
+        "KR20090101557A": "https://patents.google.com/patent/KR20090101557A/ko"
+      },
+      "patent_family_id": "41359290",
+      "application_number": "KR1020080026748A",
+      "priority_date": "2008-03-24",
+      "filing_date": "2008-03-24",
+      "publication_date": "2010-09-02",
+      "family_checked_at": "2026-12-27",
+      "original_title": "사상체질 자동진단기",
+      "license_note": "Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.",
+      "inventors": [
+        "김종원",
+        "김규곤",
+        "이의주"
+      ],
+      "family_members": [
+        {
+          "publication": "KR20090101557A",
+          "application_number": "KR1020080026748A",
+          "date": "2009-09-29",
+          "source": "https://patents.google.com/patent/KR20090101557A/ko"
+        }
+      ],
+      "orgs": [
+        "학교법인 동의학원"
+      ]
+    },
+    {
+      "id": "patent-cn201227396y",
+      "status": "published",
+      "summary_zh": "实用新型描述沿床架移动的按摩组件和控制装置。可作为推拿设备发展史的对照资料，未见机器学习评测。",
+      "verified_at": "2026-12-27",
+      "type": "patent",
+      "year": 2009,
+      "venue": "CN201227396Y",
+      "name": "中医按摩理疗床的机械结构与控制",
+      "date": "2009.04.29",
+      "tags": [
+        "patent",
+        "device"
+      ],
+      "links": {
+        "CN201227396Y": "https://patents.google.com/patent/CN201227396Y/zh"
+      },
+      "patent_family_id": "40632356",
+      "application_number": "CNU2008201510868U",
+      "priority_date": "2008-07-22",
+      "filing_date": "2008-07-22",
+      "publication_date": "2009-04-29",
+      "family_checked_at": "2026-12-27",
+      "original_title": "中医按摩理疗床",
+      "license_note": "Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.",
+      "inventors": [
+        "曹征"
+      ]
     }
   ]
 }

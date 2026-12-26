@@ -4,11 +4,11 @@
 
 [中文](Patents.md)
 
-223 records by year of publication or grant. Verified family IDs　222 · Awaiting verification　1
+226 records by year of publication or grant. Verified family IDs　225 · Awaiting verification　1
 
-Main records　CN 148 · KR 35 · JP 17 · US 12 · WO 6 · TW 3 · AU 1 · PL 1
+Main records　CN 149 · KR 36 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
 
-350 publication numbers including related documents　CN 194 · KR 53 · US 33 · JP 30 · WO 19 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+358 publication numbers including related documents　CN 197 · KR 57 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 Search by publication, application or family number. Each family counts once. WO indicates an international publication. English headings describe the work. Check the original documents for titles, claims and legal status.
 
@@ -334,9 +334,10 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2012"></a>
 
 <details>
-<summary>2012 · 1</summary>
+<summary>2012 · 2</summary>
 
 - [*AU2011241348A1*] **Projecting acupoints onto a scanned body surface** The system maps reference points to a scanned surface before projection. The Australian record groups related publications in Australia, the US, Europe, Korea, Canada and the PCT s… [Korea Institute of Oriental Medicine] Family 44799116 [[AU2011241348A1](https://patents.google.com/patent/AU2011241348A1/en)] [[US9364391B2](https://patents.google.com/patent/US9364391B2/en)] [[EP2559413A4](https://patents.google.com/patent/EP2559413A4/en)] [[KR101157212B1](https://patents.google.com/patent/KR101157212B1/en)] [[AU2011241348B2](https://patents.google.com/patent/AU2011241348B2/en)] [[CA2800325C](https://patents.google.com/patent/CA2800325C/en)] [[WO2011129528A2](https://patents.google.com/patent/WO2011129528A2/en)] · Application AU2011241348A
+- [*WO2012043935A1*] **Combining face, body shape, voice and questionnaire information for constitution assessment** The method combines four information sources for Sasang classification. Compare the Chinese publication with the Korean-language international text. [Korea Institute of Oriental Medicine] Family 45893354 [[WO2012043935A1](https://patents.google.com/patent/WO2012043935A1/ko)] [[KR20120034475A](https://patents.google.com/patent/KR20120034475A/ko)] [[KR101220399B1](https://patents.google.com/patent/KR101220399B1/en)] [[CN103249353A](https://patents.google.com/patent/CN103249353A/zh)] [[CN103249353B](https://patents.google.com/patent/CN103249353B/zh)] · Application PCT/KR2010/009264 / KR20100096068A / CN201080070478.1A
 
 </details>
 
@@ -354,8 +355,9 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2010"></a>
 
 <details>
-<summary>2010 · 3</summary>
+<summary>2010 · 4</summary>
 
+- [*KR100979506B1*] **Sasang assessment device using 3D images and questionnaire responses** The device compares 3D imagery and questionnaire input with a database. The 2009 publication and 2010 grant derive from one Korean filing. [학교법인 동의학원] Family 41359290 [[KR100979506B1](https://patents.google.com/patent/KR100979506B1/ko)] [[KR20090101557A](https://patents.google.com/patent/KR20090101557A/ko)] · Application KR1020080026748A
 - [*KR100971541B1*] **Folded optical path for tongue photography** A mirror extends the optical path inside the housing and a diffuser softens direct illumination for posterior tongue imaging. Family 42178290 [[KR100971541B1](https://patents.google.com/patent/KR100971541B1/ko)] [[KR20100027296A](https://patents.google.com/patent/KR20100027296A/ko)] · Application KR1020080086151A
 - [*US20100168592A1*] **Positionable pressure sensor array for pulse analysis** A movable piezoresistive sensor array records pulse data at multiple positions and displays the resulting profile. [Daeyomedi Co Ltd] Family 38833567 [[US20100168592A1](https://patents.google.com/patent/US20100168592A1/en)] [[CN101193587B](https://patents.google.com/patent/CN101193587B/zh)] [[EP2034884A4](https://patents.google.com/patent/EP2034884A4/en)] [[JP2009540915A](https://patents.google.com/patent/JP2009540915A/ja)] [[US8257269B2](https://patents.google.com/patent/US8257269B2/en)] [[WO2007148841A1](https://patents.google.com/patent/WO2007148841A1/en)] · Application US12/305,859
 - [*KR20100039099A*] **Linking questionnaires to meridians and points** The Korean proposal connects questionnaire responses with meridians and acupuncture points and includes references for visual navigation. [한국 한의학 연구원] Family 42215722 [[KR20100039099A](https://patents.google.com/patent/KR20100039099A/ko)] · Application KR1020080098320A
@@ -365,10 +367,11 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2009"></a>
 
 <details>
-<summary>2009 · 4</summary>
+<summary>2009 · 5</summary>
 
 - [*KR20090055172A*] **Image thresholds for thick and thin tongue coating** The method derives colour thresholds from original and corrected images to separate tongue tissue and coating before classification. Family 40986881 [[KR20090055172A](https://patents.google.com/patent/KR20090055172A/ko)] [[KR100926769B1](https://patents.google.com/patent/KR100926769B1/ko)] · Application KR1020070121952A
 - [*US20090124914A1*] **Quantitative description of four Chinese pulse characteristics** The system uses blood pressure and ECG signals to analyse pulse position, pace, form and dynamics. Family 40624421 [[US20090124914A1](https://patents.google.com/patent/US20090124914A1/en)] · Application US11/937,376
+- [*CN201227396Y*] **Mechanical design and control of a Chinese massage bed** This utility model describes a moving massage assembly and its controls. It provides historical context for Tuina equipment. No machine learning evaluation was identified. Family 40632356 [[CN201227396Y](https://patents.google.com/patent/CN201227396Y/zh)] · Application CNU2008201510868U
 - [*KR100889014B1*] **Graph-based tongue segmentation** The method locates the central candidate region in a face image and refines its boundary using local intensity minima. Family 40468094 [[KR100889014B1](https://patents.google.com/patent/KR100889014B1/ko)] [[EP2188779B1](https://patents.google.com/patent/EP2188779B1/en)] [[WO2009038376A1](https://patents.google.com/patent/WO2009038376A1/en)] · Application KR1020070096688A
 - [*JP2009028058A*] **Image features for Kampo tongue assessment** A Japanese Kampo project compares colour distribution, shape, spots and tooth marks with earlier records. It illustrates an early feature-based approach. [Saieco] Family 40399286 [[JP2009028058A](https://patents.google.com/patent/JP2009028058A/ja)] · Application JP2007191848A
 

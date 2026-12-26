@@ -9950,3 +9950,12 @@ ds-kiom-kcmb:
 ds-kdc-formula-study:
   summary_en: This study selected 973 patients and 54 symptoms from a 2013–2015 observational study at ten clinics. The paper requires KDC and KIOM committee permission. Current intake is unverified.
   name_en: KDC cohort for formula prediction
+patent-wo2012043935a1:
+  summary_en: The method combines four information sources for Sasang classification. Compare the Chinese publication with the Korean-language international text. Korean and Chinese applications and grants share this family.
+  name_en: Combining face, body shape, voice and questionnaire information for constitution assessment
+patent-kr100979506b1:
+  summary_en: The device compares 3D imagery and questionnaire input with a database. The 2009 publication and 2010 grant derive from one Korean filing.
+  name_en: Sasang assessment device using 3D images and questionnaire responses
+patent-cn201227396y:
+  summary_en: This utility model describes a moving massage assembly and its controls. It provides historical context for Tuina equipment. No machine learning evaluation was identified.
+  name_en: Mechanical design and control of a Chinese massage bed

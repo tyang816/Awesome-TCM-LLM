@@ -4,11 +4,11 @@
 
 [English](Patents_EN.md) · [收录进度](Coverage.md)
 
-共 223 条题录，按主文献的公开或公告年份排列。已核对 222 条的同族编号，另有 1 条待核对。
+共 226 条题录，按主文献的公开或公告年份排列。已核对 225 条的同族编号，另有 1 条待核对。
 
-按主文献编号统计　CN 148 · KR 35 · JP 17 · US 12 · WO 6 · TW 3 · AU 1 · PL 1
+按主文献编号统计　CN 149 · KR 36 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
 
-含同族链接可查到 350 个不同的文献号　CN 194 · KR 53 · US 33 · JP 30 · WO 19 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+含同族链接可查到 358 个不同的文献号　CN 197 · KR 57 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 可搜索公开号、申请号或同族号。同族文献只计一项。WO 代表国际公布。标题概括技术内容，正式名称、权利要求与法律状态请查原文。
 
@@ -334,9 +334,10 @@
 <a name="catalog-year-2012"></a>
 
 <details>
-<summary>2012 · 1</summary>
+<summary>2012 · 2</summary>
 
 - [*AU2011241348A1*] **按三维体表扫描结果投影穴位** 从三维扫描取得体表曲面，按曲面分配显示位置，再投影标记。澳大利亚公开文本下合并列出本国后续版本及美、欧、韩、加和国际公布号。 [韩国韩医学研究院] 同族 44799116 [[AU2011241348A1](https://patents.google.com/patent/AU2011241348A1/en)] [[US9364391B2](https://patents.google.com/patent/US9364391B2/en)] [[EP2559413A4](https://patents.google.com/patent/EP2559413A4/en)] [[KR101157212B1](https://patents.google.com/patent/KR101157212B1/en)] [[AU2011241348B2](https://patents.google.com/patent/AU2011241348B2/en)] [[CA2800325C](https://patents.google.com/patent/CA2800325C/en)] [[WO2011129528A2](https://patents.google.com/patent/WO2011129528A2/en)] · 申请号 AU2011241348A
+- [*WO2012043935A1*] **综合面像、体型、语音与问卷的体质判别方法** 方案结合四类信息判别四象体质。可用中文公开文本对照韩文国际申请。中韩各有公开和授权文本，同族合并为一项。 [Korea Institute of Oriental Medicine] 同族 45893354 [[WO2012043935A1](https://patents.google.com/patent/WO2012043935A1/ko)] [[KR20120034475A](https://patents.google.com/patent/KR20120034475A/ko)] [[KR101220399B1](https://patents.google.com/patent/KR101220399B1/en)] [[CN103249353A](https://patents.google.com/patent/CN103249353A/zh)] [[CN103249353B](https://patents.google.com/patent/CN103249353B/zh)] · 申请号 PCT/KR2010/009264 / KR20100096068A / CN201080070478.1A
 
 </details>
 
@@ -354,8 +355,9 @@
 <a name="catalog-year-2010"></a>
 
 <details>
-<summary>2010 · 3</summary>
+<summary>2010 · 4</summary>
 
+- [*KR100979506B1*] **三维影像与问卷结合的四象体质分析设备** 装置将三维影像和问卷输入与数据库信息进行比较。可沿同一申请号查阅 2009 年公开文本和 2010 年授权公告。 [학교법인 동의학원] 同族 41359290 [[KR100979506B1](https://patents.google.com/patent/KR100979506B1/ko)] [[KR20090101557A](https://patents.google.com/patent/KR20090101557A/ko)] · 申请号 KR1020080026748A
 - [*KR100971541B1*] **使用反射镜和扩散板的舌象成像装置** 用反射镜在小型机身内延长光路，扩散板减弱直射光，方便拍到舌面后部。 [韩国韩医学研究院] 同族 42178290 [[KR100971541B1](https://patents.google.com/patent/KR100971541B1/ko)] [[KR20100027296A](https://patents.google.com/patent/KR20100027296A/ko)] · 申请号 KR1020080086151A
 - [*US20100168592A1*] **用可移动压力传感器阵列分析脉搏** 移动多点压阻传感器以定位测量位置，再把各点采集的脉搏信号合并显示。 [Daeyomedi Co Ltd] 同族 38833567 [[US20100168592A1](https://patents.google.com/patent/US20100168592A1/en)] [[CN101193587B](https://patents.google.com/patent/CN101193587B/zh)] [[EP2034884A4](https://patents.google.com/patent/EP2034884A4/en)] [[JP2009540915A](https://patents.google.com/patent/JP2009540915A/ja)] [[US8257269B2](https://patents.google.com/patent/US8257269B2/en)] [[WO2007148841A1](https://patents.google.com/patent/WO2007148841A1/en)] · 申请号 US12/305,859
 - [*KR20100039099A*] **从问卷到经络与穴位索引** 韩国韩医学研究院提出把问卷答案对应到经络和穴位信息，同时给出图示定位时可用的参照点。 [한국 한의학 연구원] 同族 42215722 [[KR20100039099A](https://patents.google.com/patent/KR20100039099A/ko)] · 申请号 KR1020080098320A
@@ -365,10 +367,11 @@
 <a name="catalog-year-2009"></a>
 
 <details>
-<summary>2009 · 4</summary>
+<summary>2009 · 5</summary>
 
 - [*KR20090055172A*] **通过亮度和饱和度校正区分厚苔与薄苔** 在原图和两类校正图上计算颜色阈值，区分舌质与舌苔区域后再分类。 [韩国韩医学研究院] 同族 40986881 [[KR20090055172A](https://patents.google.com/patent/KR20090055172A/ko)] [[KR100926769B1](https://patents.google.com/patent/KR100926769B1/ko)] · 申请号 KR1020070121952A
 - [*US20090124914A1*] **从脉位、脉率、脉形和脉力描述脉象** 结合血压和心电等信号，把传统脉象描述拆为四个可分别分析的维度。 同族 40624421 [[US20090124914A1](https://patents.google.com/patent/US20090124914A1/en)] · 申请号 US11/937,376
+- [*CN201227396Y*] **中医按摩理疗床的机械结构与控制** 实用新型描述沿床架移动的按摩组件和控制装置。可作为推拿设备发展史的对照资料，未见机器学习评测。 同族 40632356 [[CN201227396Y](https://patents.google.com/patent/CN201227396Y/zh)] · 申请号 CNU2008201510868U
 - [*KR100889014B1*] **图分割提取舌体轮廓** 从面部图像中心找出舌体候选区，再沿局部明暗变化确定边界。可对照欧洲和国际公开文本。 [韩国韩医学研究院] 同族 40468094 [[KR100889014B1](https://patents.google.com/patent/KR100889014B1/ko)] [[EP2188779B1](https://patents.google.com/patent/EP2188779B1/en)] [[WO2009038376A1](https://patents.google.com/patent/WO2009038376A1/en)] · 申请号 KR1020070096688A
 - [*JP2009028058A*] **汉方舌诊的图像特征提取与对照** 通过颜色分布、形状、斑点和齿痕等特征与已有记录比对，再显示结果。适合回查日本早期舌诊系统采用的人工定义特征。 [Saieco] 同族 40399286 [[JP2009028058A](https://patents.google.com/patent/JP2009028058A/ja)] · 申请号 JP2007191848A
 
