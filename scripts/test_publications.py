@@ -470,5 +470,31 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("仅样本或子集", row)
 
 
+class TerminologyNavigationTests(unittest.TestCase):
+    def test_translation_datasets_are_distinct(self):
+        entries = [{"id": "ds-who-terminology-80-variants", "links": {"DOI": "https://example.org/choice"}},
+                   {"id": "ds-tcm-terminology-variation-six-models",
+                    "links": {"版本 DOI": "https://example.org/runs"}}]
+        for lang in ("en", "zh"):
+            page = build_readme.build_terminology({"dataset": entries}, lang)
+            self.assertEqual(page.count("https://example.org/choice"), 1)
+            self.assertEqual(page.count("https://example.org/runs"), 1)
+
+    def test_series_order_and_unresolved_doi(self):
+        def entry(i):
+            return {"id": str(i), "pmid": str(i), "year": 2010, "issue": str(i), "volume": "8",
+                    "links": {"PubMed": "https://example.org/pmid/" + str(i)},
+                    "series": {"id": build_readme.TERMINOLOGY_SERIES, "sequence": i,
+                               "part": i, "subject": "诊断", "subject_en": "Diagnostics",
+                               "category": "主题", "category_en": "Topic"}}
+        data = {"history": [entry(2), entry(1)]}
+        page = build_readme.build_terminology(data, "en")
+        self.assertLess(page.index("Part 1"), page.index("Part 2"))
+        self.assertEqual(page.count("Unresolved"), 2)
+        self.assertNotIn("doi.org/", page)
+        self.assertIn("Terminology.md", build_readme.build_wiki_papers(data))
+        self.assertFalse(build_readme.is_terminology_article({"series": "other"}))
+
+
 if __name__ == "__main__":
     unittest.main()

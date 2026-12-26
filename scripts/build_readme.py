@@ -1341,6 +1341,12 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         if weight:
             name = f"[{name}]({weight})"
         lines.append(f"| {t(cn, en)} | {name} | {' · '.join(refs)} |")
+    contrasts = index.get("ds-tcm-term-llm-eval", {}).get("links", {}).get("版本 DOI")
+    if contrasts and "ds-who-terminology-80-variants" in index:
+        page = t("wiki/Terminology.md", "wiki/Terminology_EN.md")
+        lines.append(f"| {t('核对中医英译', 'Compare TCM translations')} | "
+                     f"[{t('术语与评测选用指南', 'Terminology and evaluation guide')}]({page}) | "
+                     f"[{t('376 组对照', '376 contrasts')}]({contrasts}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")
@@ -2458,6 +2464,95 @@ def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
     return render_catalog_page(lines)
 
 
+TERMINOLOGY_SERIES = "who-wpro-wfcms-comparison"
+
+
+def is_terminology_article(entry: dict) -> bool:
+    series = entry.get("series")
+    return isinstance(series, dict) and series.get("id") == TERMINOLOGY_SERIES
+
+
+def build_terminology(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
+    """Group linked experiments by question and the historical series by subject."""
+    index = catalog_index(buckets)
+    english = lang == "en"
+
+    def t(zh, en):
+        return en if english else zh
+
+    def link(key, label, field):
+        url = (index.get(key, {}).get("links") or {}).get(field)
+        return f"[{label}]({url})" if url else ""
+
+    papers = sorted((x for x in index.values() if is_terminology_article(x)),
+                    key=lambda x: x["series"]["sequence"])
+    lines = [t("# 中医术语与翻译评测", "# TCM terminology and translation benchmarks"), "",
+             t("[English](Terminology_EN.md)", "[中文](Terminology.md)"), "",
+             t("## 先选要比较的问题", "## Choose a research question"), "",
+             t("| 研究问题 | 数据 | 怎样读结果 |", "| Question | Dataset | What to compare |"),
+             "| --- | --- | --- |"]
+    for key, field, question, label, hint in [
+        ("ds-tcm-prompt-lang", "版本 DOI", t("提示语言会改变译法吗？", "Does the prompt language matter?"),
+         t("18 词 · 972 条回答", "18 terms · 972 responses"),
+         t("按模型对照中、英、马来文提示。", "Compare Chinese, English and Malay prompts within each model.")),
+        ("ds-who-terminology-80-variants", "DOI", t("给出候选词后怎样选择？", "How are variants chosen?"),
+         t("80 词 · 连续追问", "80 terms · sequential prompts"),
+         t("核对选择、理由和自述是否改选。", "Trace each choice, rationale and stated change of mind.")),
+        ("ds-tcm-terminology-variation-six-models", "版本 DOI", t("反复翻译能否复现？", "Are translations reproducible?"),
+         t("80 词 · 独立翻译", "80 terms · independent runs"),
+         t("六个模型各运行三次，比较同一语境。", "Compare three runs per model on matched contexts.")),
+        ("ds-tcm-term-llm-eval", "版本 DOI", t("换序会影响评分吗？", "Does candidate order matter?"),
+         t("376 组对照", "376 contrasts"),
+         t("同一配置下对调两个候选的顺序。", "Reverse the pair within the same model configuration.")),
+        ("ds-who-pulse-alignment", "DOI", t("脉诊术语怎样变化？", "How have pulse terms changed?"),
+         t("49 个共用词", "49 shared terms"),
+         t("区分原译保留、扩充和替换。", "Separate retained, expanded and replaced forms.")),
+        ("ds-tcm-term-enzh", "版本 DOI", t("怎样合并多来源译名？", "How are sources reconciled?"),
+         t("8,975 个术语", "8,975 terms"),
+         t("16,189 条原记录经整理后分为 56 类。", "16,189 source records consolidated into 56 categories.")),
+    ]:
+        source = link(key, label, field)
+        if source:
+            lines.append(f"| {question} | {source} | {hint} |")
+    lines += ["", t("## 对照原始标准", "## Source standards"), ""]
+    for key, label, field, text in [
+        ("who-wpro-tm-2007", t("WHO 西太区 2007", "WHO Western Pacific 2007"), "网站",
+         t("西太区传统医学术语。", "Traditional medicine in the Western Pacific.")),
+        ("wfcms-cn-en-terms", t("世界中联", "WFCMS"), "第二版审议说明",
+         t("首版发布于 2007 年，2013 年通过第二版审议。", "First released in 2007. The second edition was reviewed in 2013.")),
+        ("who-tcm-terms-2022", t("WHO 中医药术语 2022", "WHO TCM terminology 2022"), "网站",
+         t("核对模型评价使用的定义和变体。", "Check the definitions and variants in each evaluation.")),
+        ("ds-icd11-tm", "ICD-11", "网站",
+         t("另查分类与双重编码的适用范围。", "Check the scope of classification and dual coding separately.")),
+    ]:
+        source = link(key, label, field)
+        if source:
+            lines.append(f"- {source} · {text}")
+    lines.extend(["", t("## 术语对照系列", "## Comparative series"), "",
+                  t(f"收录 {len(papers)} 篇。按主题和分篇顺序阅读。短题后的 PMID 通往完整题名和署名。",
+                    f"{len(papers)} articles by subject and part. Open each PMID for the full title and byline."),
+                  "", t("[版本核查与页码差异]", "[Version and pagination notes]") +
+                  "(../data/research/2026-12-27-terminology-and-supplements.md)", ""])
+    last = None
+    for paper in papers:
+        meta = paper["series"]
+        group = meta["category_en" if english else "category"]
+        if group != last:
+            lines += [f"### {group}", "", t("| 主题 | 年份 | 卷（期） | PMID | 原文登记 |",
+                                              "| Subject | Year | Volume (issue) | PMID | Record |"),
+                      "| --- | --- | --- | --- | --- |"]
+            last = group
+        subject = meta["subject_en" if english else "subject"]
+        if meta.get("part"):
+            subject += t(f"（{meta['part']}）", f" · Part {meta['part']}")
+        doi = link(paper["id"], "DOI", "DOI") or t("待核", "Unresolved")
+        if paper.get("verification_note"):
+            doi += t(" · 有核查说明", " · See notes")
+        pmid = link(paper["id"], paper["pmid"], "PubMed")
+        lines.append(f"| {subject} | {paper['year']} | {paper['volume']} ({paper['issue']}) | {pmid} | {doi} |")
+    return render_catalog_page(lines, lang)
+
+
 def build_wiki_papers(buckets: dict[str, list[dict]]) -> str:
     total = sum(len(buckets.get(k) or []) for k, *_ in PAPER_SPECS)
     lines = [
@@ -2472,6 +2567,10 @@ def build_wiki_papers(buckets: dict[str, list[dict]]) -> str:
             continue
         lines += [f"## {zh}（{len(items)}）", "", hint, ""]
         if key == "history":
+            series_count = sum(is_terminology_article(x) for x in items)
+            if series_count:
+                lines += [f"[WHO 西太区与世界中联术语系列 · {series_count} 篇按主题查阅](Terminology.md)", ""]
+                items = [x for x in items if not is_terminology_article(x)]
             lines += emit_decades(items, "zh", format_resource_line)
         else:
             lines += emit_list(items, "zh", format_resource_line)
@@ -2525,6 +2624,8 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "Surveys.md": build_wiki_surveys(buckets),
         "Patents.md": build_wiki_patents(buckets),
         "Papers.md": build_wiki_papers(buckets),
+        "Terminology.md": build_terminology(buckets),
+        "Terminology_EN.md": build_terminology(buckets, "en"),
         "Courses.md": build_wiki_courses(buckets),
     }
     for name, text in mapping.items():

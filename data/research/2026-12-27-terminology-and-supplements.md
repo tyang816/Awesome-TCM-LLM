@@ -53,3 +53,22 @@ We checked registry metadata, publication notices and university research profil
 - `lecture-gu-multimodal-discourse` [Segmenting and annotating multimodal corpora · Yueguo Gu](https://doi.org/10.48448/nn1m-bj12)
 - `thesis-yin-suwen-philosophy` [Translating Su Wen through Chinese philosophy](https://doi.org/10.17034/32632038.v1)
 - `thesis-yue-neijing-register` [Clinical expertise and register in translating the Huangdi Neijing](https://doi.org/10.25949/24180660.v1)
+
+
+## WHO 西太区与世界中联的术语对照系列 · Comparative studies
+
+[按主题和分篇查阅 / Browse by topic](../../wiki/Terminology.md) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%22Comparative+study+on+WHO+Western+Pacific+Region%22) · [世界中联修订说明](https://www.wfcms.org/show/21/1419.html)
+
+以 Europe PMC 的题名、署名、卷期和 PMID 检索，另用 Crossref 按系列题名和第一作者核对。定位到 2008 至 2015 年的 58 篇，涵盖基础理论、病因病机、诊断、辨证和分科病名。每篇保留独立题录。按主题给出中文短题，完整题名保存在 paper_title。区别于 2022 年 WHO 新版资料。系列题名只能证明比较对象，不能逐篇确认所用世界中联版次。
+
+- [脏腑篇](https://pubmed.ncbi.nlm.nih.gov/18990351/)的 PMID 所列 DOI 含 2009，题名和页码匹配 [2008 年登记](https://api.crossref.org/works/10.3736/jcim20081119)。
+- [肺病辨证](https://pubmed.ncbi.nlm.nih.gov/21419088/)未列 DOI，按题名、卷期和 333–336 页与 [Crossref](https://api.crossref.org/works/10.3736/jcim20110316) 对齐。
+- [诊断第 3 篇](https://pubmed.ncbi.nlm.nih.gov/19912744/)的 DOI 未能在 Crossref 匹配，保留原值供核，主链接采用 PubMed。[肝胆辨证](https://pubmed.ncbi.nlm.nih.gov/21669175/)末页有一页差异，待核纸本。
+
+The 58 PMID records represent separate articles, including 57 matched Crossref titles. Use the displayed issue and PMID to distinguish similar titles. For one unresolved DOI we link only the bibliographic record. Edition details and one page range remain open.
+
+- 基础理论 · Basic concepts — `paper-pmid-18601863`, `paper-pmid-18664362`, `paper-pmid-18782549`, `paper-pmid-18847551`, `paper-pmid-18990351`, `paper-pmid-19063852`, `paper-pmid-19134463`, `paper-pmid-19216866`
+- 病因病机 · Causes and mechanisms — `paper-pmid-19284962`, `paper-pmid-19361371`, `paper-pmid-19435566`, `paper-pmid-19583944`, `paper-pmid-19615326`, `paper-pmid-19671421`
+- 诊断 · Diagnostics — `paper-pmid-19747447`, `paper-pmid-19828113`, `paper-pmid-19912744`, `paper-pmid-20015445`, `paper-pmid-20082767`, `paper-pmid-20141744`, `paper-pmid-20226154`
+- 辨证 · Pattern identification — `paper-pmid-20388483`, `paper-pmid-20456851`, `paper-pmid-20550884`, `paper-pmid-20619147`, `paper-pmid-20727337`, `paper-pmid-20836982`, `paper-pmid-21288460`, `paper-pmid-21419088`, `paper-pmid-21486560`, `paper-pmid-21565147`, `paper-pmid-21669175`, `paper-pmid-21749834`, `paper-pmid-21849155`, `paper-pmid-21906530`, `paper-pmid-22015199`, `paper-pmid-22088595`, `paper-pmid-22152780`, `paper-pmid-22313891`, `paper-pmid-22409927`
+- 分科病名 · Disease names by specialty — `paper-pmid-22500722`, `paper-pmid-22704423`, `paper-pmid-22805091`, `paper-pmid-22883413`, `paper-pmid-22979939`, `paper-pmid-23073203`, `paper-pmid-23158951`, `paper-pmid-23257147`, `paper-pmid-23464649`, `paper-pmid-23506696`, `paper-pmid-23867248`, `paper-pmid-24063784`, `paper-pmid-24666679`, `paper-pmid-25074891`, `paper-pmid-25292346`, `paper-pmid-25609373`, `paper-pmid-25797644`, `paper-pmid-26006033`
