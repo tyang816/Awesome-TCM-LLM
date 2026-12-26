@@ -1126,21 +1126,41 @@ def access_label(entry: dict, lang: str) -> str:
 def dataset_review_queue(datasets: list[dict]) -> list[str]:
     """Group missing metadata once per canonical record, independent of download rights."""
     groups = defaultdict(list)
+    follow_up = defaultdict(list)
     for row in datasets:
         if row.get("same_dataset_as") or row.get("status", "published") != "published":
             continue
         missing = (not row.get("access"), not row.get("license_note"))
         if any(missing):
             groups[missing].append(row)
+        elif row["access"] in {"paper-only", "paper-only-files-unverified", "repository-unavailable"}:
+            follow_up["paper"].append(row)
+        elif row["access"] == "check-provider":
+            follow_up["provider"].append(row)
 
     count = sum(map(len, groups.values()))
-    lines = [
-        "## 数据待查 · Dataset checks", "",
-        f"共 {count} 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。"
-        "点击名称可查看已收录的来源。", "",
-        f"{count} records lack one or both fields. Each appears once. "
-        "Follow the source to confirm availability and permitted use.", "",
-    ]
+    lines = ["## 数据待查 · Dataset checks", ""]
+    if count:
+        lines += [
+            f"共 {count} 项至少缺少一栏记录。点击名称可查看已收录的来源。", "",
+            f"{count} records lack one or both fields. Each appears once.", "",
+        ]
+    else:
+        lines += ["现有条目均已记录获取方式和许可备注。部分来源仍需申请，有些仅能查到论文。", "",
+                  "Each entry has access and rights notes. Some require an application or have only a paper available.", ""]
+    # Keep unresolved access questions visible even after all fields have been filled.
+    for group, label in [("paper", "论文可查，数据入口待确认 · Find a current data source"),
+                         ("provider", "使用前需核对发布页 · Check with the provider")]:
+        pending = sorted(follow_up[group], key=lambda r: (-year_of(r), r["id"]))
+        if not pending:
+            continue
+        body = ["| 资料 · Resource | 核查日期 · Checked | 来源 · Sources |", "| --- | --- | --- |"]
+        for row in pending:
+            title = display_name(row, "zh").replace("|", "／")
+            checked = row.get("access_checked_at") or "—"
+            links = format_links(row.get("links"), "zh").replace("|", "／")
+            body.append(f"| {title} | {checked} | {links} |")
+        lines += fold(f"{label} · {len(pending)}", body)
     categories = [
         ((True, True), "缺获取方式和许可备注 · Both fields missing"),
         ((True, False), "只缺获取方式 · Access missing"),

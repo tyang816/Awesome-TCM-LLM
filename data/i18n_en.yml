@@ -427,7 +427,7 @@ ds-km-embedding:
   summary_en: Query–positive–negatives (~113k pairs) built from Korean-medicine terms and an ontology, for embedding fine-tunes such as BGE-M3.
 ds-oasis-kiom:
   title_en: OASIS (KIOM)
-  summary_en: KIOM traditional-medicine literature portal for Korean-medicine papers and herbal resources. The Korean-medicine paper search went online in June 2007 and was rebuilt as a traditional-medicine portal in July 2009.
+  summary_en: KIOM brings articles, medicinal materials and prescriptions together in one portal. Use the Korean title to locate the original publication. KIOM lists OASIS as a search service. Full-text access depends on the publication.
 clinicalgpt:
   title_en: ClinicalGPT
   name_en: ClinicalGPT
@@ -860,7 +860,7 @@ ds-chimed2:
   summary_en: The paper reports 204.4 million characters across mixed medical fields including TCM. It lists 164.8k pretraining documents, 351.6k QA examples and 41.7k preference examples. The project link returned 404.
 ds-tcmnsclc:
   title_en: TCMNSCLC
-  summary_en: The NSCLC archive lists 3,032 training, 379 validation and 379 test records. Counts cover records, not unique patients. Access and licence terms differ by platform.
+  summary_en: TCMNSCLC also appears as TCM4NSCLC. The 3,790 visits split into 3,032 training, 379 validation and 379 test records. Repeat visits may belong to one person. Cite the paper and data release separately.
 eswa-acu-llm-diagnosis:
   summary_en: Taming LLMs for acupuncture & moxibustion diagnosis, with generation quality evaluated at the semantic-similarity level.
 sdt-thinking-llm:
@@ -1339,22 +1339,22 @@ ds-batman-tcm:
   summary_en: BATMAN-TCM supports ingredient and target lookup. The version 2 paper describes bulk downloads of documented and predicted associations. The former site now redirects. Current file access remains unverified.
 ds-tcm-taiwan:
   title_en: TCM Database@Taiwan
-  summary_en: More than 20,000 pure compounds isolated from 453 TCM ingredients, each in 2D and 3D, for virtual screening. tcm.cmu.edu.tw timed out on this check.
+  summary_en: The paper covers more than 20,000 compounds from 453 medicinal ingredients. Count a compound once across its 2D and 3D representations. The article describes the original release. The portal timed out, so current files remain unverified.
 ds-hit:
   title_en: HIT 2.0
-  summary_en: Manually curated herbal-ingredient–target activity pairs (~1,237 ingredients / 2,208 targets, 2000–2020 literature). Portal opens; the analysis backend port is currently down (marked site issue).
+  summary_en: HIT 2.0 curates publications from 2000 to 2020. The authors report 1,237 constituents and 2,208 targets. The article describes literature selection and curation. The landing page only showed a redirect prompt during review.
 ds-ltm-tcm:
   title_en: LTM-TCM
-  summary_en: 'Links 14 TCM databases with clinical records and classical books across symptoms, prescriptions, plants, ingredients, and targets: 1,928 symptoms, 48,126 prescriptions, 9,122 plants, 34,967 ingredients, and 13,109 targets. cloud.tasly.com does not resolve on this check.'
+  summary_en: LTM-TCM links 14 databases with historical and clinical sources. It reports 1,928 symptoms, 48,126 prescriptions, 9,122 plants, 34,967 constituents and 13,109 targets. The paper reports sources and counts. The original service returned a gateway error during review.
 ds-tcmio:
   title_en: TCMIO
   summary_en: The database covers formulas, ingredients, targets and pathways in immuno-oncology. Its download page documents a JSON API. Live API responses were not tested.
 ds-cemtdd:
   title_en: CEMTDD
-  summary_en: An herbal–compound–target–disease resource centered on Uygur and Kazakh medicines. The paper reports about 621 herbs.
+  summary_en: An herbal–compound–target–disease resource centered on Uygur and Kazakh medicines. The paper reports about 621 herbs. Start with the 2015 article on ethnic medicines. Current access to the complete database remains unconfirmed.
 ds-yatcm:
   title_en: YaTCM
-  summary_en: 1,813 prescriptions, 6,220 herbs, and 47,696 natural products, with target and pathway tools. The Nankai site returned 403 on this check.
+  summary_en: The YaTCM article reports 1,813 formulas, 6,220 herbs and 47,696 natural products. Count formulas separately from constituent herbs. The article describes curation. The original service denied access during this check. Current exports are unconfirmed.
 ds-tcmbank:
   title_en: TCMBank
   summary_en: TCMBank maps herbs, constituents, diseases and gene targets. The download page responded, but individual files and access conditions remain unverified. Computational predictions require independent evaluation.
@@ -1369,19 +1369,19 @@ ds-cmaup:
   summary_en: CMAUP 2.0 lists separate files for plant taxonomy, all ingredients, active ingredients and targets. Distinguish the two ingredient tables and note that coverage extends beyond Chinese medicine.
 ds-supertcm:
   title_en: SuperTCM
-  summary_en: Charité resource of 6,516 TCM drugs, 5,372 botanical species, 55,772 active ingredients, 543 targets, 254 KEGG pathways, and 8,634 diseases. tcm.charite.de does not resolve on this check.
+  summary_en: SuperTCM distinguishes 6,516 drugs from 5,372 botanical species and reports 55,772 constituents. Use separate identifiers for species and medicinal materials. The original portal returned a gateway error. Trace the pharmacopoeia and source databases through the article and check each licence.
 ds-tcmanalyzer:
   title_en: TCMAnalyzer
-  summary_en: Sun Yat-sen University toolkit for scaffold search of bioactive ingredients and for networks of molecules, targets, pathways, and diseases. rcdd.org.cn timed out on this check.
+  summary_en: TCMAnalyzer organises records around molecular structures and network links between herbs, compounds, targets and pathways. The original tool returned a gateway error. Its article remains available. A working service or code release is unconfirmed.
 ds-tcm-mesh:
   title_en: TCM-Mesh
-  summary_en: Network-pharmacology resource with 6,235 herbs, 383,840 compounds, 14,298 genes, 6,204 diseases, 163,221 side-effect records, and 71 toxicity records. The old site returned 403 on this check.
+  summary_en: TCM-Mesh links herbs, compounds, genes and diseases. The paper reports 6,235 herbs, 383,840 compounds, 14,298 genes and 6,204 diseases. The site denied access during review. The article describes coverage, fields and analyses.
 ds-tcmgenedit:
   title_en: TCMGeneDIT
-  summary_en: Text-mined links among TCM, genes, diseases, effects, and ingredients, joined to pathways and protein interactions. tcm.lifescience.ntu.edu.tw does not resolve on this check.
+  summary_en: TCMGeneDIT mines literature for associations among Chinese medicines, genes, diseases, reported effects and constituents. Trace each link to its source. The paper documents text mining and database design. The original portal returned a gateway error on this check.
 ds-cvdhd:
   title_en: CVDHD
-  summary_en: 3D structures of 35,230 natural products from cardiovascular herbs, docked to 2,395 target proteins, with related diseases, pathways, and clinical biomarkers. The original Peking University site timed out on this check.
+  summary_en: The CVDHD paper reports 35,230 natural product structures and links to 2,395 target proteins. The original site returned a gateway error on this check. The paper describes coverage. A current full export remains unverified.
 ds-tm-mc:
   title_en: TM-MC
   summary_en: TM-MC 2.0 covers materials in Korean, Chinese and Japanese pharmacopoeias. The 15 June 2026 listing separates material, compound, protein, disease and prescription tables.
@@ -1423,19 +1423,19 @@ model-hengqin-r1:
   summary_en: Hengqin-R1 is the Guangdong Provincial Laboratory of TCM's vertical reasoning model, combining fine-tuning, reinforcement learning, and a knowledge graph for syndrome reasoning, combined Chinese-Western medication agents, and objective four diagnostics.
 ds-yiankb:
   name_en: Cloud platform for historical and modern Chinese medical cases
-  summary_en: Case search, structuring, and mining platform of the Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences. An institute news item on 2026-09-20 states that the current resource holds more than 1.1 million structured historical and modern cases, plus 19.63 million analysis records, with about 53,000 registered users. Registration or institutional login is required, and no public bulk download was found. Some campus trial notes still say about 500,000 cases.
+  summary_en: Search historical and modern case records to compare language and structure. Case totals, analysis records and users are different measures. Library instructions describe user access. Verify institutional sign-in and permissions for searching and exporting records separately.
 ds-tcmkb:
   name_en: Traditional Chinese medicine knowledge services
-  summary_en: Knowledge-service homepage maintained by the Institute of Information on Traditional Chinese Medicine, CACMS, for search, knowledge graphs, and disease profiles. A related about page from the same institute says that, starting in 2019, it built a professional TCM knowledge service for the China Knowledge Centre for Engineering Sciences and Technology, bringing together diseases, formulas, herbs, and literature. The homepage opens; campus trial notes require registration on an institutional network, and no public bulk download was found.
+  summary_en: The portal groups literature and linked concepts by conditions, formulas and medicinal materials. The engineering knowledge centre describes the broader collection. A portal is listed. Confirm permissions for conditions, formulas, herbs and literature separately before bulk use.
 ds-gydc:
   name_en: Guoyi Diancang · Historical Chinese medical books
-  summary_en: Image-and-text library of historical Chinese medical books from the Institute of Information on Traditional Chinese Medicine and its library, CACMS. The current entry is the version-4 site. Public descriptions put the holdings at roughly 2,500 to 3,000 titles from pre-Qin through the late Qing and Republican periods, with basic, advanced, and controlled-vocabulary search and image-text viewing. Access is by campus network or registration, not a public bulk download.
+  summary_en: A Chinese medical classics library with text and page images. Record the edition because holdings vary by release. Some universities offered IP-based trials. Check the current edition and dates with your library.
 ds-zhonghuayidian:
   name_en: Zhonghua Yidian · Chinese medical classics
   summary_en: The publisher describes a collection of 1,156 works and about 450 million Chinese characters. Check the edition purchased. The acupuncture study used the fifth edition. Current sales figures may refer to another release.
 ds-ntcm-ancient-lib:
   name_en: National Digital Library of Chinese Medical Classics
-  summary_en: Ancient-book and traditional-knowledge portal started in 2022 by the Institute of Information on Traditional Chinese Medicine, CACMS. It has halls for classical texts, Republican-era documents, and bibliographic catalogs, and links out to reading systems including Guoyi Diancang. The portal opens; full text is reached through the sub-libraries and is not a public bulk download.
+  summary_en: A portal to historical medical texts, Republican-era holdings and edition catalogues maintained by the Chinese medical information institute. The portal leads to separate collections. Check each holding for access to images and full text.
 ds-icd11-tm:
   name_en: ICD-11 traditional medicine chapter
   summary_en: WHO describes optional dual coding for morbidity. Module I covers traditional medicine conditions used in China, Japan, Korea and elsewhere. The chapter excludes mortality reporting and does not assess efficacy.
@@ -1456,14 +1456,14 @@ ds-gbt-16751-2:
 ds-gbt-16751-3:
   summary_en: Index treatment method terms separately from the volumes on diseases and patterns. Effective 2023-03-17, replacing GB/T 16751.3-1997.
 ds-sofda:
-  summary_en: Syndrome-ontology platform built by the Institute of Chinese Materia Medica, CACMS, and collaborators. The iMeta 2023 paper describes 319 curated syndromes, 8,045 diseases, and 1,359 formulas, linked to genes, diseases, and formulas. The paper page checks out; the front page currently shows no readable syndrome content. It shares the tcmip.cn host with ETCM but is a separate syndrome system. No anonymous full-database mirror was found.
+  summary_en: SoFDA organises disease and formula records by pattern. The paper reports 319 patterns, 8,045 diseases and 1,359 formulas. The article describes queries and result exports. A live export could not be verified during this check.
 ds-bencaodian:
   name_en: Bencao Dian open data
   summary_en: The v1 manifest lists 365 herb entries, 112 formulas and 208 acupoints. The coverage note counts 335 herbs. State which measure you cite. Data use CC BY-SA 4.0. Code uses MIT.
 ds-tcmpg:
-  summary_en: The first TCMPG paper reports 160 plants and 195 genomes. When comparing with the expanded 2.0 release, keep plant species, genome assemblies and medicinal entries separate.
+  summary_en: The first TCMPG paper reports 160 plants and 195 genomes. When comparing with the expanded 2.0 release, keep plant species, genome assemblies and medicinal entries separate. The two releases have separate articles. Certificate validation failed for the 2.0 service. Current downloads remain unconfirmed.
 ds-tcmssd:
-  summary_en: Syndrome-standardization database reported by authors at Zhejiang Chinese Medical University. The paper reports 624 syndromes, 133,518 prescriptions, 8,073 diseases, 8,259 herbs, 43,413 ingredients, and 17,602 targets. The site opens and its front-end script contains syndrome and TCMSSD content; without JavaScript the page is empty. No full-database download entry was found.
+  summary_en: TCMSSD organises entries around standardised patterns. The 2024 paper reports 624 patterns, 133,518 formulas and 8,073 diseases. The portal responded, but live queries and exports remain unconfirmed. Attribute coverage figures to the 2024 paper.
 ds-hkbu-cmmid:
   name_en: Chinese Medicinal Material Images Database
   summary_en: Browse medicinal materials by part, such as root, flower, fruit or seed. Use the separate plant collection for the living plant. The search service may request browser verification.
@@ -1477,7 +1477,7 @@ ds-hkbu-cmfid:
   - Hong Kong Baptist University Library
   - School of Chinese Medicine, HKBU
 ds-tradmpd:
-  summary_en: Traditional Medical and Pharmaceutical Database at the University of Toyama Institute of Natural Medicine. A MEXT regional innovation cluster grant supported it in 2008–2012. It covers crude-drug identity, properties, Kampo composition and indications, and more than 10,000 Kampo papers. The Wakanyaku Library holds nearly 80 compounds plus chemical and bioassay data for hot-water extracts of 80 crude drugs and 80 Kampo extracts, with bioassay downloads from 2024. The database site returned 503 on this check; the institute portal still lists the address.
+  summary_en: The University of Toyama catalogue covers crude drug sources, Kampo formulas and literature. Its assay results section has separate access conditions. The landing page is public. Downloading assay results requires sign-in with a free membership.
 ds-kampodb:
   summary_en: KampoDB lists 298 formulas, 180 crude drugs and 3,002 compounds. Separate published observations from predictions. CC BY-SA 4.0 covers original data only.
 ds-mpdb-nibn:
@@ -1488,7 +1488,7 @@ ds-ekat:
 ds-ethmedmmm:
   summary_en: Toyama lists 461 kinds and 8,942 specimens in the Japanese and Chinese collection. Museum permission is required for image reuse and changes of purpose.
 ds-ktkp-tm:
-  summary_en: Korean-medicine slice of the Korean Traditional Knowledge Portal, run for the Ministry of Intellectual Property. The English introduction says the database was compiled from traditional Korean medicine literature in 2005–2007 and opened for search in December 2007. The same page currently counts 5,500 herbs, 7,103 prescriptions, and 12,500 diseases, linked to effects, indications, formulas, and patent classes.
+  summary_en: The Korean Traditional Knowledge Portal indexes medicinal materials, formulas and conditions. The search service launched in 2007. The Korean intellectual property office documented a public search service. Certificate validation failed for the portal on this check.
 ds-nikom-kmmb:
   name_en: Korean Medicine Material Bank catalogue (KMMB)
   summary_en: NIKOM lists 691 records searchable by name and index, with synonyms, scientific names and source plants. Check its terms before copying or sharing records.
@@ -1498,13 +1498,13 @@ ds-nwipb-tibetan-mm:
   name_en: Tibetan medicinal materials database
   summary_en: This Tibetan medicine catalogue links species, Latin names, material names and plant parts. Bulk export and reuse rights remain unverified.
 ds-sowa-rigpa-mm:
-  summary_en: Open Data in Brief table of Latin identifications for commonly used Sowa Rigpa materia medica. The paper says about 700 commonly used items were selected from the Four Medical Treatises and Gawé Dorjé’s classification, with Tibetan script, Wylie transliteration, and Latin names; the supplement is published with the article. The authors are at the School of Tibetan Medicine, Gansu University of Chinese Medicine, the University of Wisconsin-Madison, and the College of Pharmacy at Qinghai Nationalities University. The data-source location is the ethnic-medicine center at Chengdu University of Traditional Chinese Medicine.
+  summary_en: The Sowa Rigpa tables align Tibetan names, Wylie transliteration and Latin names for nearly 700 materials. Check source notes for ambiguous mappings. The paper points to Table 1 and raw tabulations in its supplementary materials. Retain the Tibetan, Wylie and Latin name mappings.
 ds-dai-medicinal-plants:
   name_en: Botanical sources of Dai medicines
-  summary_en: Dai medicinal-plant source database on the Chinese Union of Botanical Gardens platform, from Xishuangbanna Tropical Botanical Garden, CAS. The home page is copyrighted 2018 and describes Dai medicine’s four towers, five aggregates, and antidote theory. The species-list URL returns a redirect notice, and no anonymously browsable species catalogue was confirmed.
+  summary_en: The Dai medicinal plants project describes botanical sources and the traditional concepts used to catalogue them. The project introduction and registration link are visible. Species list access and export terms need confirmation.
 ds-nmg-ethnic-drug-list:
   name_en: Inner Mongolia catalogue of ethnic medicines
-  summary_en: Public ethnic-medicine catalogue PDF from the Inner Mongolia Healthcare Security Administration, mainly finished Mongolian formulas. The government filename is dated 25 December 2023. The extracted text is titled the Inner Mongolia ethnic-medicine catalogue and notes that listed drugs are managed as class B. It is a reimbursement list, not a research compound database.
+  summary_en: A 2023 regional insurance list that includes Mongolian formulas. Preserve the release year when comparing coverage over time. Consult the regional insurance authority’s PDF, including its notes. Cite the year and region and check for revisions.
 wst-kg-imhre:
   summary_en: KG-IMHRE guides an LLM with subgraph mining and dynamic retrieval queries over the Zhao Bingnan dermatology school graph. On that benchmark it scores 85.2 on multiple choice, 45.78 on open questions, and 73.38 overall.
 wst-tcm-classic-translator:
@@ -2017,7 +2017,7 @@ surv-tcm-wm-safety:
 surv-tcm-xai:
   summary_en: Argues that TCM AI is limited by a mismatch between statistical models and syndrome-based reasoning, so explanations are required.
 ds-tcm4nsclc:
-  summary_en: 3,790 non-small-cell lung cancer case records from one senior TCM physician, including repeat visits, for syndrome differentiation, prescription, and real-world research.
+  summary_en: TCM4NSCLC and TCMNSCLC refer to the same project. The reported 3,790 records include repeat visits. Check patient overlap across splits. Hugging Face requires access acceptance. Zenodo lists separate terms for a related deposit. Check the release and data protection conditions.
 pulse-ml-preg-chd:
   summary_en: A portable MEMS/CMOS pulse device records healthy women, women with coronary heart disease, and women in the first trimester, then machine learning separates pregnancy from coronary heart disease.
 tpc-gcn:
@@ -2186,7 +2186,7 @@ eswa-tcm-2025:
   summary_en: Predicts traditional Chinese medicine toxicity with a heterogeneous network.
 ds-classic-formula-key:
   name_en: Official reference tables for classical formulas
-  summary_en: Official key-information tables for ancient classic formulas, not patient records. The notices cover 7 formulas in 2020, 25 including Zhuye Shigao Tang in 2023, and 43 including Xuanfu Daizhe Tang in 2025. The 2025 table gives source, processing, and gram doses. In Xuanfu Daizhe Tang, licorice is dry-fried (41.40 g) and pinellia is Qing Ban Xia (34.50 g). The decoction uses 2000 mL of water, reduces to 1200 mL, removes the marc, boils again to 600 mL, and is taken warm at 200 mL three times a day.
+  summary_en: Official notices list 7 formulas in 2020, 25 in 2023 and 43 in 2025. The tables support source tracing and comparison of names, material origins and preparation specifications. Use the notices and attached tables by batch. Cite the issuing body, year and formula.
 tcm-tbosd:
   summary_en: The report defines a 10-pattern, 4-disease and 381-herb benchmark. Task 1 averages two accuracies. Task 2 measures herb overlap and list size. It does not test dosing or clinical benefit. Table 2 lists eight teams.
   name_en: TCM-TBOSD · CCL 2025 Task 9 overview
@@ -2247,7 +2247,7 @@ ds-npass:
   summary_en: NPASS lists the 2026 release and two earlier editions. Select product, species and activity records by version. Check third-party fields separately.
 ds-zhongyishijia:
   name_en: Zhongyi Shijia · Online Chinese medical library
-  summary_en: An online reader for TCM classics, herbs, formulas, and case records. The formula index has 25,425 entries, browsable by initial character or pinyin, and the herb index has 11,307 entries.
+  summary_en: Browse classical texts, medicinal materials, formulas and case records. Use titles, initial characters or Pinyin to locate an entry. The site reports rebuilding from a backup. Verify each entry against its original book or a critical edition.
 pharmmapper:
   summary_en: Upload a 3D molecular structure and get possible protein targets. The 2017 update covers 23,236 proteins, with 16,159 druggable pharmacophore models and 51,431 ligandable ones, clustered from the 1 January 2016 PDB snapshot. Useful when a herb constituent has a structure but no measured target.
 tcm-cli:
@@ -2366,10 +2366,10 @@ ds-tcm-andrology-emr:
   summary_en: The card reports 67,073 visits, 25,103 patients and 26,923 complete examples in patient-grouped JSONL splits. Doses are absent and tongue/pulse fields are sparse. The author states no IRB review or patient consent; this is a resource index entry with unresolved provenance and reuse grounds.
 ds-hanpai-orthopaedics:
   name_en: Han school of Chinese traumatology dataset
-  summary_en: Wuhan Hospital of TCM’s licensed Hanpai orthopaedics data product reportedly covers 168,000 structured records, 3,600 formulas and reasoning chains. A marketplace transaction is reported; an anonymous bulk download was not found.
+  summary_en: The hospital reports 168,000 structured records, 3,600 experiential formulas and reasoning material. The count of unique individuals is unspecified. A reported transaction does not grant reader access. Ask the holder about available fields and permitted use.
 ds-gam-chronic-gastritis:
   name_en: Guang’anmen Hospital chronic gastritis dataset
-  summary_en: A disease-specific TCM dataset registered in 2026 for research and model adaptation. Access is described through internal use, collaborative research and licensed products. No dataset-specific sample count or public download is provided; hospital-wide totals are not its size.
+  summary_en: The hospital reported registration of its chronic gastritis dataset in 2026. The report gives no dataset-specific sample count. The public report covers registration. Confirm any external research access and approvals with the hospital.
 ds-cmeta:
   name_en: CMETA · Digital collation of Chinese medical classics
   summary_en: Compare scans and text for editions of the Shanghan Lun and Jingui Yaolüe. The interface requires Google sign-in. Export permissions remain unverified.
@@ -2387,10 +2387,10 @@ ds-cintcm-smart-library:
   summary_en: The library indexes Republican-era titles, facsimiles, minority medical literature and journals. Full text and permissions must be checked by title.
 ds-nlc-smart-classics:
   name_en: Digital service platform for Chinese rare books
-  summary_en: Previously existing resource; original launch year unconfirmed. The National Library of China’s general classics portal offers full-text, edition and knowledge search plus OCR, punctuation and comparison tools. Medical works are a subset; whole-platform totals are not TCM corpus counts. Bulk text export is unverified.
+  summary_en: This national platform covers Chinese classics across many fields. Use version search and page comparisons to locate works on medicine. The National Library statement permits limited noncommercial reading via its browser interface and prohibits automated bulk retrieval, browsing, downloading and public reposting.
 ds-ctext-neijing:
   name_en: Chinese Text Project · Huangdi Neijing
-  summary_en: Previously existing resource; original launch year unconfirmed. Chapter-organized Huangdi Neijing text with related edition facsimiles. English translations are labeled AI/user-produced and should not be treated as expert-validated translation gold data. Bulk export licensing was not verified.
+  summary_en: Use chapters and scans to compare passages in the Huangdi Neijing. Review machine or community translations before using them as evaluation references. The project limits text requests by account and institutional status. Check translation credits separately.
 ds-fujikawa-digital:
   name_en: Kyoto University Fujikawa Collection of medical books
   summary_en: Kyoto reports over 4,340 works in more than 9,000 volumes. Use the RB identifier for a record, the shelfmark for retrieval and the image number for a passage. Check transcriptions against scans and follow library reuse terms.

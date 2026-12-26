@@ -123,6 +123,18 @@ class InstitutionTests(unittest.TestCase):
 
 
 class DatasetReviewTests(unittest.TestCase):
+    def test_access_uncertainty_remains_visible_when_all_fields_are_present(self):
+        row = dict(id="p", name="Study A", links={"DOI": "https://doi.org/10.1000/example"},
+                   access="paper-only", license_note="Check database", access_checked_at="2026-12-27")
+        result = "\n".join(build_readme.dataset_review_queue([
+            row, dict(row, id="r", name="Archive B", access="check-provider"),
+            dict(row, id="a", name="Duplicate", same_dataset_as="p")]))
+        self.assertIn("Find a current data source · 1", result)
+        self.assertIn("Check with the provider · 1", result)
+        self.assertIn("https://doi.org/10.1000/example", result)
+        self.assertIn("2026-12-27", result)
+        self.assertNotIn("Duplicate", result)
+
     def test_missing_fields_count_distinct_records_and_preserve_source(self):
         entry = dict(id="a", name="A | B", links={"数据集": "https://example.org/a"})
         queue = build_readme.dataset_review_queue([
@@ -142,6 +154,23 @@ class DatasetReviewTests(unittest.TestCase):
 
 
 class DatasetIdentityTests(unittest.TestCase):
+    def test_archive_alias_needs_the_exact_record_and_the_repository(self):
+        doi = "10.5281/zenodo.4567"
+        source = "https://zenodo.org/records/4567"
+        repo = "https://huggingface.co/datasets/example/formulas"
+        common = dict(type="dataset", archive_doi=doi,
+                      links={"repo": repo, "record": source, "doi": "https://doi.org/" + doi})
+        target = dict(common, id="dataset", alternate_names=["Other name"])
+        proof = dict(repository=repo, source=source, review_note="Both names occur in the deposit")
+        alias = dict(common, id="alias", name="Other name", archive_match=proof)
+        self.assertTrue(dataset_alias_matches(alias, target))
+        for change in [dict(archive_doi="10.5281/zenodo.4568"), dict(alternate_names=[]),
+                       dict(links={"repo": repo, "record": source})]:
+            self.assertFalse(dataset_alias_matches(alias, {**target, **change}))
+        for change in [dict(review_note=" "), dict(source=source+"0"), dict(repository=repo+"2")]:
+            bad = dict(alias, archive_match={**proof, **change})
+            self.assertFalse(dataset_alias_matches(bad, target))
+
     def test_same_split_needs_two_sources_and_review(self):
         split = dict(train=55, validation=5, test=6)
         a, b = "https://example.org/a", "https://example.org/b"

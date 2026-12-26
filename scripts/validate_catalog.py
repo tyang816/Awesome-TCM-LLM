@@ -104,6 +104,23 @@ def dataset_alias_matches(item: dict, target: dict | None) -> bool:
     if (not target or item.get("type") != "dataset" or target.get("type") != "dataset"
             or target.get("same_dataset_as") or item.get("id") == target.get("id")):
         return False
+    # A deposit can name the same collection in two ways. Require explicit
+    # review, a shared record, and the same independent repository link.
+    if "archive_match" in item:
+        proof = item["archive_match"]
+        if not isinstance(proof, dict) or not str(proof.get("review_note") or "").strip():
+            return False
+        doi = item.get("archive_doi")
+        match = re.fullmatch(r"10\.5281/zenodo\.([1-9]\d*)", doi or "") if isinstance(doi, str) else None
+        repo = proof.get("repository")
+        if not match or target.get("archive_doi") != doi or not isinstance(repo, str):
+            return False
+        if not re.fullmatch(r"https://huggingface\.co/datasets/[-\w.]+/[-\w.]+", repo):
+            return False
+        source = "https://zenodo.org/records/" + match[1]
+        return (proof.get("source") == source and item.get("name") in target.get("alternate_names", [])
+                and all({repo, source, "https://doi.org/" + doi}.issubset((r.get("links") or {}).values())
+                        for r in (item, target)))
     # An old listing for the same release must resolve to the exact version.
     # Accept an explicit manual review and matching registry links on both sides.
     if "release_match" in item:
