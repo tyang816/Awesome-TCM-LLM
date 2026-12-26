@@ -186,6 +186,16 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("huggingface.co/org/N", line)
         self.assertNotIn("hf_releases", base)
 
+    def test_distinguish_mixed_and_adapter_only_releases(self):
+        model = dict(name="Test", id="t", year=2025, links={}, hf_releases=[
+            {"repo": "example/small", "listing": "adapter"},
+            {"repo": "example/large", "listing": "weights"},
+        ])
+        self.assertIn("含独立与增量权重", build_readme.quick_table([model], 0)[2])
+        self.assertIn("Standalone and adapter weights", build_readme.quick_table([model], 0, "en")[2])
+        model["hf_releases"].pop()
+        self.assertIn(" · 增量权重", build_readme.quick_table([model], 0)[2])
+
     def test_quick_lookup_includes_versioned_weights_once(self):
         model = dict(id="m", name="M", year=2026, links={"模型":"https://huggingface.co/org/M"})
         mirror = dict(model, id="m2", source_revision="a"*40)

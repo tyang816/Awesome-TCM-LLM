@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（59）
+## 舌像 · Tongue imaging（61）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -81,6 +81,7 @@
 | 2026 | 研究 | Zhang Z 等 2026：基于基础模型与真实世界数据的人工智能中医舌诊框架构建（JTCM） | [来源](<https://europepmc.org/articles/PMC13878438>) |
 | 2026 | 工具 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
 | 2025 | 数据 | 舌像分割和分类研究资料 | [DOI](<https://doi.org/10.5281/zenodo.15240589>) |
+| 2025 | 模型 | AttenUNet 舌体分割 | [来源](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet>) |
 | 2025 | 研究 | HPA-UNet 如何细化舌体边缘 | [DOI](<https://doi.org/10.1109/jbhi.2024.3446623>) |
 | 2025 | 研究 | 用跨模态注意力对齐舌照和文字描述 | [DOI](<https://doi.org/10.3389/fphys.2025.1580985>) |
 | 2025 | 研究 | SSC-Net 同时分割舌体和识别舌象标签 | [DOI](<https://doi.org/10.1177/20552076251343696>) |
@@ -90,6 +91,7 @@
 | 2025 | 研究 | 结合面部与舌像特征研究失眠程度 | [DOI](<https://doi.org/10.1177/20552076251393331>) |
 | 2025 | 综述 | 从舌面到舌下静脉的图像分析综述 | [DOI](<https://doi.org/10.1186/s13020-025-01242-7>) |
 | 2024 | 数据 | 泰国传统医学 Tri-Dhat 舌像分类资料 | [DOI](<https://doi.org/10.5281/zenodo.12525502>) |
+| 2024 | 模型 | ViT-384 舌象特征识别 | [来源](<https://huggingface.co/e1010101/vit-384-tongue-image>) |
 | 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
 | 2024 | 研究 | 舌图像特征与超声分组的对照研究 | [DOI](<https://doi.org/10.1007/s11655-023-3616-1>) |
 | 2024 | 研究 | RTC_TongueNet 在两套图像上的舌体分割对比 | [DOI](<https://doi.org/10.1177/20552076241242773>) |

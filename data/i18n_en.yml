@@ -232,7 +232,7 @@ qizhengpt:
 sunsimiao:
   summary_en: Sunsimiao Chinese medical LLM; Sunsimiao-7B fine-tuned from Qwen2-7B on curated medical data, reaching 30B-level SOTA on CMB-Exam.
 bianque:
-  summary_en: Chinese proactive health LLM for everyday living spaces (BianQue).
+  summary_en: General Chinese health dialogue model trained on instructions and multi-turn consultations to ask follow-up questions. Version 1.0 provides weights and sample conversations.
   name_en: BianQue
   orgs_en:
   - South China University of Technology
@@ -1864,7 +1864,7 @@ ds-acusim:
 ds-tf-disease-corpus:
   summary_en: Annotated corpus of traditional formula–disease relations in biomedical articles. Formulas are herb combinations prepared under traditional medicine principles.
 ds-tcmp-300:
-  summary_en: A medicinal plant recognition project with a name list and scripts for preparation and training. Check the availability and rights of each source collection.
+  summary_en: The paper reports 52,089 images across 300 medicinal plant classes. Figshare v2 lists a metadata table and an archive. DataCite lists CC BY 4.0 but the Figshare API licence field was blank. Check individual image rights.
 ds-tcm-chole-metab:
   summary_en: 'Serum and urine metabolomics for two TCM syndromes in cholelithiasis: liver qi stagnation and liver-gallbladder damp-heat.'
 ds-tcm-tx-atlas:
@@ -7160,7 +7160,7 @@ hf-deepseek-r1-qwen-tcm-jasonxt:
   summary_en: The author reports fine-tuning with ShenNong. The repository lists adapter files and four PyTorch shards. The illustrated examples are not an independent evaluation.
 hf-tcmconverse-4b-sft:
   name_en: TCMConverse-4B-SFT
-  summary_en: Qwen1.5-4B-Chat fine-tuned for TCM conversations, with 2 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly.
+  summary_en: Qwen1.5-4B-Chat fine-tuned on TCM_19W. The SFT release lists two shards. Only part of the training data is linked. The DPO and PPO pages describe follow-up work but list no weights.
 hf-tcmconverse-7b-sft:
   name_en: TCMConverse-7B-SFT
   summary_en: Qwen2.5-7B-Instruct fine-tuned for TCM conversations, with 4 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly.
@@ -7878,3 +7878,48 @@ paper-pmid-38274445:
 paper-pmid-40120454:
   name_en: 'Precise classification of traditional Chinese medicine sources using intelligent fusion of hyperspectral imaging-mass spectrometry data combined with machine learning: A case study of American ginseng'
   summary_en: The study combines hyperspectral and mass spectrometry information for origin classification of American ginseng. It examines which wavelengths contribute to the predictions.
+hf-nycu-tcm-sd-embedding:
+  name_en: NYCU Qwen3 Embedding for TCM-SD
+  summary_en: Embeds cases and syndrome descriptions for first-stage retrieval. The 0.6B release lists one weight file and the 4B release lists two shards. The project documents training and retrieval evaluation.
+  orgs_en:
+  - NYCU-CGI-LLM
+hf-nycu-tcm-sd-reranker:
+  name_en: NYCU Qwen3 Reranker for TCM-SD
+  summary_en: Reranks candidate syndromes for a case. The publisher lists 0.6B weights. The project shows a 4B training example, but we found no matching 4B release in that account.
+  orgs_en:
+  - NYCU-CGI-LLM
+hf-cmll-zhongjing-3-v2:
+  name_en: ZhongJing 3 1.5B V2 (CMLL)
+  summary_en: TCM language model based on Qwen2.5-1.5B-Instruct. Both weight shards are listed. Check the model card for restrictions on commercial and medical uses.
+  orgs_en:
+  - CMLL
+hf-cmll-zhongjing-2:
+  name_en: ZhongJing 2 releases by CMLL
+  summary_en: The 1.8B releases are labelled merged and 4bit. The 0.5B LoRA requires Qwen1.5-0.5B-Chat. Equivalence to files under the separate CMLM account has not been verified.
+  orgs_en:
+  - CMLL
+hf-vit-384-tongue-features:
+  name_en: ViT-384 for tongue features
+  summary_en: Multi-label image classification for cracks, red dots and tooth marks on the tongue. The card does not specify an independent test set.
+  orgs_en:
+  - e1010101
+hf-attenunet-tongue:
+  name_en: AttenUNet tongue segmentation
+  summary_en: Segments the tongue region in photographs. Both releases list the architecture and weights. The YC split example names file 29, while its repository lists only file 25. Verify before use.
+  orgs_en:
+  - Jiahao123
+hf-cptlight-shennong:
+  name_en: SHENNONG traditional medicine text models
+  summary_en: The authors report tuning the 1.5B model on 88,082 examples of traditional medicine and describe scoring limitations for a 200-question test. The smaller 0.5B release is separate.
+  orgs_en:
+  - cptlight
+hf-bazaar-medicinal-plant:
+  name_en: Image classifier with five Chinese materia medica examples
+  summary_en: The model card shows examples labelled baihe, dangshen, gouqi, huaihua and jinyinhua. It lists classification weights but gives no train and test split.
+  orgs_en:
+  - Bazaar
+hf-qihuang-lsan:
+  name_en: Qihuang AI LSAN model for Chinese medicine
+  summary_en: Label-specific attention model for Chinese medicine research. The repository provides PyTorch weights and vocabulary metadata. The card does not document all labels or independent evaluation.
+  orgs_en:
+  - zw1223

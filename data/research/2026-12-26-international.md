@@ -174,3 +174,42 @@ PubMed identifiers, DOIs and normalised titles were compared against the bilingu
 | `survey-pmid-38464717` | 2024 | 人工智能与中医药产业现代化综述 | [PMID](https://pubmed.ncbi.nlm.nih.gov/38464717/) · [DOI](https://doi.org/10.3389/fphar.2024.1181183) |
 | `paper-pmid-38274445` | 2023 | 人工智能时代中医师的角色与挑战 | [PMID](https://pubmed.ncbi.nlm.nih.gov/38274445/) · [DOI](https://doi.org/10.3389/fmed.2023.1336175) |
 | `paper-pmid-40120454` | 2025 | 用高光谱与质谱数据判别西洋参产地 | [PMID](https://pubmed.ncbi.nlm.nih.gov/40120454/) · [DOI](https://doi.org/10.1016/j.saa.2025.126066) |
+
+## 模型、版本和图像数据 · Model versions and image data
+
+在 [Hugging Face](https://huggingface.co/models) 用 TCM、zhongjing、tongue、zhongyao、shennong、tibetan-medicine、chinese-medicine、korean_medicine、kampo、qihuang、bencao、bianque、zhongyi、herbal-medicine、acupoint、shizhen、lingdan、YiZhen、huangdi、TCMLLM 等 20 个检索词，按下载量查询，TCM 取至多 700 条，其他词各取至多 100 条。命中 500 个不同仓库名，含缩写误匹配和重复发布。从中检查 43 个仓库的公开文件名和可读说明。以下 9 个条目对应 14 个版本或发布目录。版本号存入目录，一条可含多个大小或格式。
+
+Weights were neither downloaded nor tested. Counts below cover relevant files in the root listing only. Shard sequences were checked by name. Alternative formats and experimental files in the same folder do not imply distinct models.
+
+- `hf-nycu-tcm-sd-embedding` [NYCU 中医证型检索 · Qwen3 Embedding](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD)
+- `hf-nycu-tcm-sd-reranker` [NYCU 中医证型重排 · Qwen3 Reranker](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD)
+- `hf-cmll-zhongjing-3-v2` [仲景 3 · 1.5B V2（CMLL）](https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2)
+- `hf-cmll-zhongjing-2` [仲景 2 · CMLL 发布版本](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)
+- `hf-vit-384-tongue-features` [ViT-384 舌象特征识别](https://huggingface.co/e1010101/vit-384-tongue-image)
+- `hf-attenunet-tongue` [AttenUNet 舌体分割](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet)
+- `hf-cptlight-shennong` [SHENNONG 神农 · 传统医药文本模型](https://huggingface.co/cptlight/shennong-1.5b-sft)
+- `hf-bazaar-medicinal-plant` [五种中药图像分类示例](https://huggingface.co/Bazaar/cv_chinese_medicine_classification)
+- `hf-qihuang-lsan` [岐黄 AI · LSAN 中医分类模型](https://huggingface.co/zw1223/qihuang-ai-model)
+
+| 发布页 · Release | 版本 · Revision | 根目录权重文件数 · Files | 说明 · Notes |
+| --- | --- | ---: | --- |
+| [NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD/tree/4ed7b94b7fd008138022f665e36cf5aa43761582) | `4ed7b94b7fd0` | 1 | 权重 · Weights · 查项目条款 |
+| [NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD/tree/58ac8e56d9f2e47dd203286eb0fdc1d139b46c4d) | `58ac8e56d9f2` | 2 | 权重 · Weights · 查项目条款 |
+| [NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD/tree/3764c4b22f5b36316df7fa98701904de54e8c3af) | `3764c4b22f5b` | 1 | 权重 · Weights · 查项目条款 |
+| [CMLL/ZhongJing-3-1_5b_V2](https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2/tree/fc631fd976b195099905d86ff5707002bf4c1d9c) | `fc631fd976b1` | 2 | 权重 · Weights · 查项目条款 |
+| [CMLL/ZhongJing-2-1_8b-merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge/tree/e04f3c823353953f7cd3225624dc8d4dba016fd5) | `e04f3c823353` | 2 | 权重 · Weights · other |
+| [CMLL/ZhongJing-2-1_8b-4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit/tree/bd470f933958954fcfb8fcc631fd6285171da8ec) | `bd470f933958` | 2 | 权重 · Weights · other |
+| [CMLL/ZhongJing-2-0_5b1](https://huggingface.co/CMLL/ZhongJing-2-0_5b1/tree/30c199d4897681c310ae85f94a25567e1a4e6dde) | `30c199d48976` | 1 | 增量 · Adapter · other |
+| [e1010101/vit-384-tongue-image](https://huggingface.co/e1010101/vit-384-tongue-image/tree/ec543434385f545b1a22fc89fbad8d4abbd1105a) | `ec543434385f` | 1 | 权重 · Weights · 查项目条款 |
+| [Jiahao123/tongue_segmentation_attenunet](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet/tree/c661223d740e702d4d8a7e749e58a48ec2e19a83) | `c661223d740e` | 1 | 权重 · Weights · mit |
+| [Jiahao123/tongue_segmentation_attenunet_YC_split](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split/tree/768482cc868c04a9b9acbeed24768835a4294d00) | `768482cc868c` | 1 | 权重 · Weights · mit |
+| [cptlight/shennong-1.5b-sft](https://huggingface.co/cptlight/shennong-1.5b-sft/tree/6ace62d7ce633598dbdd49110a9f02daf290cd4e) | `6ace62d7ce63` | 4 | 权重 · Weights · apache-2.0 |
+| [cptlight/shennong-0.5b-sft](https://huggingface.co/cptlight/shennong-0.5b-sft/tree/ad18af24b54d314141cd65d0da64a3b486a42074) | `ad18af24b54d` | 1 | 权重 · Weights · apache-2.0 |
+| [Bazaar/cv_chinese_medicine_classification](https://huggingface.co/Bazaar/cv_chinese_medicine_classification/tree/435fc3bcef355f141e25d6ee00ef847be8d888b8) | `435fc3bcef35` | 1 | 权重 · Weights · 查项目条款 |
+| [zw1223/qihuang-ai-model](https://huggingface.co/zw1223/qihuang-ai-model/tree/0d5c31d17e80324dda58ba83e9d4aa6b6fb5e9a5) | `0d5c31d17e80` | 1 | 权重 · Weights · mit |
+
+- [NYCU 项目](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)说明了两种用途。病例先检索候选证型，然后可用重排模型细排。发布者名下查到两种检索模型和 0.6B 重排模型。4B 重排训练示例另待核实。训练状态文件不计入权重数量。
+- [YC split](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split) 的示例写 29 号权重，文件清单为 25 号。两个 CMLL 仲景 1.8B 页面及 1.5B V2 页面写有用途限制。CMLL 和 CMLM 按发布账号分开标注，不据此断言不同团队或不同训练数据。
+- 已有 `bianque` 补 [1.0 版](https://huggingface.co/scutcyr/BianQue-1.0)。为 `hf-tcmconverse-4b-sft` 关联 [DPO](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment) 和 [PPO](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment) 说明。后两页未见权重，不计为新模型。ShizhenGPT 的两个第三方同名发布未核对文件一致性，优先保留作者链接。
+- [TCMP-300 论文](https://doi.org/10.1038/s41597-025-05522-7) 对应 [Figshare v1](https://doi.org/10.6084/m9.figshare.29432726.v1) 与 [v2](https://doi.org/10.6084/m9.figshare.29432726.v2)，合并到 `ds-tcmp-300`。[DataCite v2](https://api.datacite.org/dois/10.6084/m9.figshare.29432726.v2) 标有 CC BY 4.0，[Figshare 文件清单](https://api.figshare.com/v2/articles/29432726) 许可字段为空。两份同账号模型配置均写 300 类，但没有足够证据逐一对应论文的模型，暂不收为论文权重。
+- 继续核对 [TCMP_CLS_MODEL](https://huggingface.co/winycg/TCMP_CLS_MODEL)、[TCM-resnet50d](https://huggingface.co/winycg/TCM-resnet50d)、[TAIDE TCM](https://huggingface.co/AlinaTsai/taide_Llama-3.1-TAIDE-LX-8B-Chat_TCM_ALL)、[TCM GRPO](https://huggingface.co/zyc-zju/TCM-1.5B-GRPO)、[TCM RAG](https://huggingface.co/sijiasijia/TCM-rag-qwen2.5-7b) 等候选的任务依据、训练说明和许可。仅有项目名、模板说明或增量文件不足以证明发布了完整系统。

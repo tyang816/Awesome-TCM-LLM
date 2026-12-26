@@ -930,8 +930,12 @@ def quick_table(rows: list[dict], mode: int, lang: str = "zh") -> list[str]:
                  first_link(links, ("正式发表", "论文", "DOI", "Paper", "arXiv")))
         put_link("更正", "Correction", links.get("更正"))
         name = display_name(entry, lang).replace("|", "\\|").replace("\n", " ")
-        if mode == 0 and any(x.get("listing") == "adapter" for x in entry.get("hf_releases", [])):
-            name += " · 增量权重" if zh else " · Adapter weights"
+        if mode == 0:
+            kinds = {x.get("listing") for x in releases}
+            if {"adapter", "weights"} <= kinds:
+                name += " · 含独立与增量权重" if zh else " · Standalone and adapter weights"
+            elif "adapter" in kinds:
+                name += " · 增量权重" if zh else " · Adapter weights"
         if mode == 2:
             version = entry.get("version") or entry.get("source_revision")
             if version and re.fullmatch("[0-9a-f]{40}", str(version)):

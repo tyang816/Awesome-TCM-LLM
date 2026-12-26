@@ -3196,7 +3196,7 @@
       "id": "bianque",
       "name": "扁鹊 (BianQue)",
       "year": 2023,
-      "summary_zh": "中文领域生活空间主动健康大模型",
+      "summary_zh": "研究中文医疗对话中的主动追问，结合指令与多轮问询训练。1.0 版提供权重和对话示例，应用范围涵盖一般健康咨询。",
       "orgs": [
         "华南理工大学，广东省数字孪生人重点实验室"
       ],
@@ -3207,11 +3207,25 @@
       "venue": "arXiv",
       "links": {
         "代码": "https://github.com/scutcyr/BianQue",
-        "论文": "https://arxiv.org/abs/2310.15896"
+        "论文": "https://arxiv.org/abs/2310.15896",
+        "1.0 权重": "https://huggingface.co/scutcyr/BianQue-1.0"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-07-19"
+      "verified_at": "2026-12-26",
+      "hf_releases": [
+        {
+          "repo": "scutcyr/BianQue-1.0",
+          "revision": "ff60a237bb50a8b4c7f8fb6f896957ea821bfbe4",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "BianQue 1.0",
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "license_note": "Repository metadata lists apache-2.0. Check upstream terms separately."
     },
     {
       "id": "baichuan-m1",
@@ -15052,22 +15066,27 @@
       "year": 2025,
       "venue": "Scientific Data",
       "section": "中药组方 / 提取物",
-      "summary_zh": "中药植物图像识别项目，仓库列出名称表、图像整理和模型训练脚本。需另查图像来源和授权，未确认整套图像可以直接取得。",
+      "summary_zh": "论文报告 300 类药用植物共 52,089 张图像。Figshare 第 2 版列出类别信息表和图像压缩包。DataCite 标注 CC BY 4.0，Figshare 接口许可字段为空，复用前需核对原图权利。",
       "tags": [
         "herbal",
         "multimodal"
       ],
       "links": {
         "论文": "https://doi.org/10.1038/s41597-025-05522-7",
-        "代码": "https://github.com/winycg/TCMP-300"
+        "代码": "https://github.com/winycg/TCMP-300",
+        "数据 v2": "https://doi.org/10.6084/m9.figshare.29432726.v2",
+        "数据 v1": "https://doi.org/10.6084/m9.figshare.29432726.v1",
+        "文件目录": "https://figshare.com/articles/dataset/TCMP-300/29432726"
       },
       "status": "published",
       "verified_at": "2026-12-26",
-      "access": "metadata-and-examples",
-      "license_note": "Check rights for each source image. No blanket dataset licence confirmed.",
+      "access": "public-files",
+      "license_note": "DataCite lists CC BY 4.0 for v1 and v2. The Figshare API returned an empty licence field. Confirm rights for the source images before reuse.",
       "access_checked_at": "2026-12-26",
       "repository_revision": "aebe5296fadd51e9ee75cc91dfd826f5146e09f1",
-      "revision_url": "https://github.com/winycg/TCMP-300/tree/aebe5296fadd51e9ee75cc91dfd826f5146e09f1"
+      "revision_url": "https://github.com/winycg/TCMP-300/tree/aebe5296fadd51e9ee75cc91dfd826f5146e09f1",
+      "dataset_doi": "10.6084/m9.figshare.29432726.v2",
+      "dataset_version": "2"
     },
     {
       "id": "ds-tcm-chole-metab",
@@ -52603,17 +52622,41 @@
       "year_basis": "所引版本在 Hugging Face 的更新日",
       "source_revision": "5797aa82c8e0a6f83d1d36cef754fa8cfbcce761",
       "license_note": "Repository metadata lists apache-2.0. Check the upstream terms separately.",
-      "summary_zh": "以 Qwen1.5-4B-Chat 为底座做中医问答微调，共 2 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。",
+      "summary_zh": "以 Qwen1.5-4B-Chat 为底座做中医问答微调，共 2 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 同一作者的 DPO、PPO 两页仅有说明，未列出权重。",
       "tags": [
         "model",
         "qa"
       ],
       "links": {
         "模型": "https://huggingface.co/cduoduo/TCMConverse-4B-SFT",
-        "部分训练数据": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT"
+        "部分训练数据": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT",
+        "DPO 说明": "https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment",
+        "PPO 说明": "https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-26",
+      "related_hf_notes": [
+        {
+          "repo": "cduoduo/TCMConverse-4B-SFT-DPO-Alignment",
+          "revision": "edc7773a673779faccc7f449f7ee97f39c0f29c0",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "metadata-only",
+          "weight_files": 0,
+          "short_label": "DPO",
+          "declared_license": "apache-2.0"
+        },
+        {
+          "repo": "cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment",
+          "revision": "ee420b24921bc64d2029d88d742a28f6513349a2",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "metadata-only",
+          "weight_files": 0,
+          "short_label": "PPO",
+          "declared_license": "apache-2.0"
+        }
+      ]
     },
     {
       "id": "hf-tcmconverse-7b-sft",
@@ -57460,6 +57503,408 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+    },
+    {
+      "id": "hf-nycu-tcm-sd-embedding",
+      "name": "NYCU 中医证型检索 · Qwen3 Embedding",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "NYCU-CGI-LLM"
+      ],
+      "year": 2025,
+      "date": "2025.10.14",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "4ed7b94b7fd008138022f665e36cf5aa43761582",
+      "hf_releases": [
+        {
+          "repo": "NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD",
+          "revision": "4ed7b94b7fd008138022f665e36cf5aa43761582",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "0.6B"
+        },
+        {
+          "repo": "NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD",
+          "revision": "58ac8e56d9f2e47dd203286eb0fdc1d139b46c4d",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "short_label": "4B"
+        }
+      ],
+      "license_note": "No licence confirmed from Hub metadata. Confirm permission before reuse. Check the separate TCM-SD data terms.",
+      "access": "public-weights",
+      "summary_zh": "把病例和证型转成可比较的向量，用来找出相关证型。0.6B 版有一个权重文件，4B 版分两片。项目另附训练和检索评估说明。",
+      "tags": [
+        "model",
+        "retrieval",
+        "syndrome"
+      ],
+      "links": {
+        "0.6B": "https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD",
+        "4B": "https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD",
+        "代码": "https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel",
+        "TCM-SD": "https://github.com/Borororo/ZY-BERT"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-nycu-tcm-sd-reranker",
+      "name": "NYCU 中医证型重排 · Qwen3 Reranker",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "NYCU-CGI-LLM"
+      ],
+      "year": 2025,
+      "date": "2025.10.14",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "3764c4b22f5b36316df7fa98701904de54e8c3af",
+      "hf_releases": [
+        {
+          "repo": "NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD",
+          "revision": "3764c4b22f5b36316df7fa98701904de54e8c3af",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "0.6B Reranker"
+        }
+      ],
+      "license_note": "No licence confirmed from Hub metadata. Confirm permission before reuse. Check the separate TCM-SD data terms.",
+      "access": "public-weights",
+      "summary_zh": "拿到候选证型后，按与病例的相关程度重新排序。发布页列出 0.6B 权重。项目文档中的 4B 训练示例没有对应的公开权重链接。",
+      "tags": [
+        "model",
+        "retrieval",
+        "syndrome"
+      ],
+      "links": {
+        "0.6B Reranker": "https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD",
+        "代码": "https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel",
+        "TCM-SD": "https://github.com/Borororo/ZY-BERT"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-cmll-zhongjing-3-v2",
+      "name": "仲景 3 · 1.5B V2（CMLL）",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "CMLL"
+      ],
+      "year": 2025,
+      "date": "2025.04.30",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "fc631fd976b195099905d86ff5707002bf4c1d9c",
+      "hf_releases": [
+        {
+          "repo": "CMLL/ZhongJing-3-1_5b_V2",
+          "revision": "fc631fd976b195099905d86ff5707002bf4c1d9c",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "short_label": "1.5B V2"
+        }
+      ],
+      "license_note": "Custom conditions in the model card restrict commercial and medical uses. Check the separate licence file and base model.",
+      "access": "public-weights",
+      "summary_zh": "以 Qwen2.5-1.5B-Instruct 为底座的中医语言模型，两个权重分片齐全。模型卡限制商业和医疗用途，需先查看授权条款。",
+      "tags": [
+        "model",
+        "qa"
+      ],
+      "links": {
+        "1.5B V2": "https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-cmll-zhongjing-2",
+      "name": "仲景 2 · CMLL 发布版本",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "CMLL"
+      ],
+      "year": 2024,
+      "date": "2024.06.19",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "e04f3c823353953f7cd3225624dc8d4dba016fd5",
+      "hf_releases": [
+        {
+          "repo": "CMLL/ZhongJing-2-1_8b-merge",
+          "revision": "e04f3c823353953f7cd3225624dc8d4dba016fd5",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "short_label": "1.8B merge",
+          "declared_license": "other"
+        },
+        {
+          "repo": "CMLL/ZhongJing-2-1_8b-4bit",
+          "revision": "bd470f933958954fcfb8fcc631fd6285171da8ec",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "short_label": "1.8B 4bit",
+          "declared_license": "other"
+        },
+        {
+          "repo": "CMLL/ZhongJing-2-0_5b1",
+          "revision": "30c199d4897681c310ae85f94a25567e1a4e6dde",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "adapter",
+          "weight_files": 1,
+          "short_label": "0.5B LoRA",
+          "declared_license": "other"
+        }
+      ],
+      "license_note": "Hub lists other. The two 1.8B cards restrict commercial and medical uses. Check the 0.5B terms independently.",
+      "access": "public-weights",
+      "summary_zh": "1.8B 有合并版和标为 4bit 的版本。0.5B 只列出增量权重，需配合 Qwen1.5-0.5B-Chat。CMLM 账号下另有发布，文件未作等同性比对。",
+      "tags": [
+        "model",
+        "qa"
+      ],
+      "links": {
+        "1.8B merge": "https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge",
+        "1.8B 4bit": "https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit",
+        "0.5B LoRA": "https://huggingface.co/CMLL/ZhongJing-2-0_5b1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-vit-384-tongue-features",
+      "name": "ViT-384 舌象特征识别",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "e1010101"
+      ],
+      "year": 2024,
+      "date": "2024.11.05",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "ec543434385f545b1a22fc89fbad8d4abbd1105a",
+      "hf_releases": [
+        {
+          "repo": "e1010101/vit-384-tongue-image",
+          "revision": "ec543434385f545b1a22fc89fbad8d4abbd1105a",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "ViT-384"
+        }
+      ],
+      "license_note": "No licence confirmed from Hub metadata. Confirm permission before reuse.",
+      "access": "public-weights",
+      "summary_zh": "一张舌照可同时标出裂纹、红点和齿痕。模型卡仅说明三个特征，未给出可用于验证的独立测试集。",
+      "tags": [
+        "model",
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "ViT-384": "https://huggingface.co/e1010101/vit-384-tongue-image"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-attenunet-tongue",
+      "name": "AttenUNet 舌体分割",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "Jiahao123"
+      ],
+      "year": 2025,
+      "date": "2025.03.05",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "c661223d740e702d4d8a7e749e58a48ec2e19a83",
+      "hf_releases": [
+        {
+          "repo": "Jiahao123/tongue_segmentation_attenunet",
+          "revision": "c661223d740e702d4d8a7e749e58a48ec2e19a83",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "AttenUNet",
+          "declared_license": "mit"
+        },
+        {
+          "repo": "Jiahao123/tongue_segmentation_attenunet_YC_split",
+          "revision": "768482cc868c04a9b9acbeed24768835a4294d00",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "YC split",
+          "declared_license": "mit"
+        }
+      ],
+      "license_note": "Repository metadata lists mit. Check upstream terms separately.",
+      "access": "public-weights",
+      "summary_zh": "从照片中分出舌体区域。两个版本都列出网络结构与权重。YC split 示例写的是 29 号文件，目录里只有 25 号，复现时需先核对。",
+      "tags": [
+        "model",
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "AttenUNet": "https://huggingface.co/Jiahao123/tongue_segmentation_attenunet",
+        "YC split": "https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-cptlight-shennong",
+      "name": "SHENNONG 神农 · 传统医药文本模型",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "cptlight"
+      ],
+      "year": 2026,
+      "date": "2026.11.10",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "6ace62d7ce633598dbdd49110a9f02daf290cd4e",
+      "hf_releases": [
+        {
+          "repo": "cptlight/shennong-1.5b-sft",
+          "revision": "6ace62d7ce633598dbdd49110a9f02daf290cd4e",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "short_label": "1.5B",
+          "declared_license": "apache-2.0"
+        },
+        {
+          "repo": "cptlight/shennong-0.5b-sft",
+          "revision": "ad18af24b54d314141cd65d0da64a3b486a42074",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "0.5B",
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "license_note": "Repository metadata lists apache-2.0. Check upstream terms separately.",
+      "access": "public-weights",
+      "summary_zh": "作者报告用 88,082 条传统医药样例微调 1.5B 版，另有较小的 0.5B 版。模型卡披露了 200 题测试的计分方法与局限，结果仅对应所测版本。",
+      "tags": [
+        "model",
+        "herbal",
+        "qa"
+      ],
+      "links": {
+        "1.5B": "https://huggingface.co/cptlight/shennong-1.5b-sft",
+        "0.5B": "https://huggingface.co/cptlight/shennong-0.5b-sft",
+        "代码": "https://github.com/cptlight/shennong"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-bazaar-medicinal-plant",
+      "name": "五种中药图像分类示例",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "Bazaar"
+      ],
+      "year": 2023,
+      "date": "2023.09.05",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "435fc3bcef355f141e25d6ee00ef847be8d888b8",
+      "hf_releases": [
+        {
+          "repo": "Bazaar/cv_chinese_medicine_classification",
+          "revision": "435fc3bcef355f141e25d6ee00ef847be8d888b8",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "Classifier"
+        }
+      ],
+      "license_note": "No licence confirmed from Hub metadata. Confirm permission before reuse.",
+      "access": "public-weights",
+      "summary_zh": "页面展示百合、党参、枸杞、槐花、金银花的样图和分类权重，未交代如何划分训练集与测试集。",
+      "tags": [
+        "model",
+        "herbal",
+        "multimodal"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/Bazaar/cv_chinese_medicine_classification"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-qihuang-lsan",
+      "name": "岐黄 AI · LSAN 中医分类模型",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "zw1223"
+      ],
+      "year": 2026,
+      "date": "2026.03.21",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "0d5c31d17e80324dda58ba83e9d4aa6b6fb5e9a5",
+      "hf_releases": [
+        {
+          "repo": "zw1223/qihuang-ai-model",
+          "revision": "0d5c31d17e80324dda58ba83e9d4aa6b6fb5e9a5",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "short_label": "LSAN",
+          "declared_license": "mit"
+        }
+      ],
+      "license_note": "Repository metadata lists mit. Check upstream terms separately.",
+      "access": "public-weights",
+      "summary_zh": "用标签注意力网络做中医分类研究，附 PyTorch 权重和词表说明。模型卡未公布完整标签定义或独立测评。",
+      "tags": [
+        "model",
+        "classification"
+      ],
+      "links": {
+        "LSAN": "https://huggingface.co/zw1223/qihuang-ai-model"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
     }
   ]
 }
