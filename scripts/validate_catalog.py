@@ -121,6 +121,21 @@ def dataset_alias_matches(item: dict, target: dict | None) -> bool:
                 and all(type(n) is int and n > 0 for n in split.values()))
 
 
+def validate_related_ids(items: list[dict], errors: list[str]) -> None:
+    """A public cross-reference must point to a distinct, public, canonical record."""
+    active = build_readme.published(items)
+    canonical = {x.get("id") for x in active if not x.get("same_publication_as") and not x.get("same_dataset_as")}
+    for item in active:
+        targets = item.get("related_ids", [])
+        key = item.get("id")
+        if not isinstance(targets, list) or any(not isinstance(t, str) for t in targets):
+            errors.append(f"{key}: related_ids must be an array of strings")
+            continue
+        for target, count in Counter(targets).items():
+            if target == key or count > 1 or target not in canonical:
+                errors.append(f"{key}: invalid related record {target}")
+
+
 def validate_publications(items: list[dict], errors: list[str]) -> None:
     """Keep old IDs resolvable, but require one public listing per paper DOI."""
     # An archived withdrawal remains a guard against adding the paper again under a new ID.
@@ -253,6 +268,7 @@ def main() -> int:
             errors.append(f"duplicate id: {item_id} ({count} entries)")
 
     validate_publications(items, errors)
+    validate_related_ids(items, errors)
     item_ids = set(ids)
     missing_i18n = sorted(
         item["id"] for item in items

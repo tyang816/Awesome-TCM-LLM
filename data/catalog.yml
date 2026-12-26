@@ -3777,8 +3777,107 @@ items:
   status: published
   verified_at: '2026-12-26'
   source_revision: b0d3f91b90554350363e1dd86fba30f0f5d8abfd
-  license_note: Main card lists other. The related collections offer limited samples with separate terms for full access.
-  access: check-provider
+  license_note: The main card identifies a proprietary-commercial licence. A listed Parquet file does not grant reuse rights. Ten other repositories provide samples and require separate permission for the full corpora.
+  access: institutional-or-licensed
+  verified_mirrors:
+  - repo: ahmadyarkhan/tcm-materia-medica
+    of: wangekxy/tcm-materia-medica
+    source_revision: f5c8e7eda7e6b463bb877993009e100ae67a06f0
+    revision: 1c263333e5c797bf747cb484b5bec807cca9c2fd
+    checked_at: '2026-12-26'
+    scope: Only the materia medica sample, no full-text comparison
+    matching_files: 1
+    basis: Hub blob IDs or LFS SHA-256
+  hf_releases:
+  - repo: wangekxy/classical-tcm-canon
+    revision: b0d3f91b90554350363e1dd86fba30f0f5d8abfd
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: other
+    availability: listed-parquet
+  - repo: wangekxy/tcm-formulary
+    revision: e28ceef2f735fe2f595045847faeddee75c84a2f
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 方书
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-case-records
+    revision: 0ce57550be5ca500acc00e6f6347dc1b51aaac60
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 医案
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-materia-medica
+    revision: f5c8e7eda7e6b463bb877993009e100ae67a06f0
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 本草
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-acupuncture-classics
+    revision: b62bd731ce57a2754c57f297e8cc287168cbde54
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 针灸
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-collected-works
+    revision: 517f0cdd9790a164d40a0e48f6db1b2782223e7d
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 医集
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-diagnostics
+    revision: 6632e4c79b132b66382a74388fa7ca1b3748f26f
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 诊断
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-gynecology-pediatrics
+    revision: ab58974c61d38818da61b1c3aa0a2a9889a9b004
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 妇儿
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-reference-compendia
+    revision: ea4d15e041172ec47a09a02a82fda08c4fbcbbb9
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 工具书
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-health-cultivation
+    revision: 5c203d4bf2dd851fec91e6c6dfe71997d15eb70c
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 养生
+    declared_license: other
+    availability: sample
+  - repo: wangekxy/tcm-external-surgical
+    revision: 085838848bd7b8e8c7860c9bbaa0dcd2ea76e17d
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 外科
+    declared_license: other
+    availability: sample
+  access_checked_at: '2026-12-26'
 - id: ds-chimed2
   name: ChiMed 2.0
   section: 原始书籍 / 预训练语料
@@ -4131,7 +4230,7 @@ items:
   name: ZhongJing-OMNI
   section: 评测基准
   title_zh: ZhongJing-OMNI 中医多模态评测（含舌诊）
-  summary_zh: 项目页说明了选择题、开放问答、医案和舌照问答四种任务。可看题目形式和读取示例。公开文件列表中未核实完整题库，不能据此认定可下载全量评测集。
+  summary_zh: 基准介绍选择题、开放问答、医案和舌照问答。原发布页和另一份同名目录仅列出说明、示意图等 4 个文件。尚未核实完整题库的获取方式。
   tags:
   - benchmark
   - multimodal
@@ -4153,6 +4252,15 @@ items:
   license_note: HF metadata for CMLM/ZhongJing-OMNI lists mit. Check upstream terms separately.
   access: metadata-and-examples
   access_checked_at: '2026-12-26'
+  verified_mirrors:
+  - repo: chen30w/ZhongJing-OMNI
+    of: CMLM/ZhongJing-OMNI
+    source_revision: 532cdb4c26aedab99d4f64d32249c1df51e349c7
+    revision: 873206cf5695e489bf52d54a1858cdee46a89007
+    checked_at: '2026-12-26'
+    scope: Full public file listing, no benchmark payload found
+    matching_files: 4
+    basis: Hub blob IDs or LFS SHA-256
 - id: ds-med-exam
   name: Medical-LLMs-Chinese-Exam
   section: 考试数据集
@@ -4219,16 +4327,19 @@ items:
   license_note: HF metadata for zsyjsld/neijing-sft-v1.2 has no specific licence tag. Check upstream terms separately.
   access: public-files
 - id: ds-baize-corpus
-  name: Baize-TCM-Corpus-V3
+  name: 白泽中医药问答语料库 V1–V3
   type: dataset
   year: 2025
   section: 指令/对话数据集
-  title_zh: 白泽中医药语料库V3
-  summary_zh: 约15.7万条中医QA，覆盖理论、中药、方剂、诊断、针灸与临床
+  title_zh: 白泽中医药问答语料库 V1–V3
+  summary_zh: 发布者分三版列出中医药问答。V1 有 4,735 条，V2 正文写明 10,578 条，V3 报告 157,438 条。版本可能重叠，不能把三版相加。V3 目录中有两个数据文件。
   tags:
   - sft
   links:
     数据集: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
+    配套模型: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model
+    V2: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V2
+    V1: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V1
   status: published
   verified_at: '2026-12-26'
   hf_releases:
@@ -4238,18 +4349,49 @@ items:
     gated: false
     declared_license: apache-2.0
     listing: data-files
+    short_label: V3
+    reported_qa_pairs: 157438
+  - repo: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V2
+    revision: 9c8907044fc4a62adaabd09357600ab436a2bfb0
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: V2
+    declared_license: apache-2.0
+    reported_qa_pairs: 10578
+  - repo: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V1
+    revision: 0d39468e01a6f9077047d58b2f7cef97976afd43
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: V1
+    declared_license: apache-2.0
+    reported_qa_pairs: 4735
   source_revision: ba442936494d1fc680e20f63940928089d7a5ce5
-  license_note: HF metadata for DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3 lists apache-2.0. Check upstream terms separately.
+  license_note: The three dataset cards list Apache-2.0. Verify upstream licences and overlap independently.
   access: public-files
+  related_ids:
+  - baize-tcm
+  verified_mirrors:
+  - repo: Awwsomes/Baize-TCM-Corpus-for-Large-Language-Models-V3
+    of: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
+    source_revision: ba442936494d1fc680e20f63940928089d7a5ce5
+    revision: a61b32657601e924e3d2d0eae483e89cc0337664
+    checked_at: '2026-12-26'
+    scope: V3 JSON files
+    matching_files: 2
+    basis: Hub blob IDs or LFS SHA-256
 - id: ds-cmtmedqa
   name: CMtMedQA
   section: 指令/对话数据集
   title_zh: CMtMedQA 仲景真实多轮医患对话（约 7 万条）
-  summary_zh: CMtMedQA 仲景真实多轮医患对话（约 7 万条）
+  summary_zh: 项目报告约 7 万条中文医患多轮对话。另列千条测试题，其中 200 条涉及医疗问答安全。用于研究追问与对话评估，覆盖一般医学，不能当作纯中医语料。
   tags:
   - sft
   links:
     数据集: https://huggingface.co/datasets/Suprit/CMtMedQA
+    项目说明: https://github.com/SupritYoung/Zhongjing
+    配套论文: https://doi.org/10.1609/aaai.v38i17.29907
   type: dataset
   year: 2023
   status: published
@@ -4262,8 +4404,10 @@ items:
     declared_license: mit
     listing: data-files
   source_revision: 20ad72ce62bfa4ffb7a6f79740b6e42405fd195d
-  license_note: HF metadata for Suprit/CMtMedQA lists mit. Check upstream terms separately.
+  license_note: The Hub lists MIT. That tag alone does not establish consent, de-identification or permission to redistribute medical conversations.
   access: public-files
+  related_ids:
+  - zhongjing-cmtmedqa
 - id: ds-chatmed-consult
   name: ChatMed_Consult_Dataset
   section: 指令/对话数据集
@@ -11786,10 +11930,11 @@ items:
     文件目录: https://figshare.com/articles/dataset/TCMP-300/29432726
     识别演示: https://huggingface.co/spaces/winycg/TCMPRecognition
     相关模型: https://huggingface.co/winycg/TCMP_CLS_MODEL
+    HF 另版: https://huggingface.co/datasets/anzhulin/tcmp-300
   status: published
   verified_at: '2026-12-26'
   access: public-files
-  license_note: DataCite lists CC BY 4.0 for v1 and v2. The Figshare API returned an empty licence field. Confirm rights for the source images before reuse.
+  license_note: DataCite lists CC BY 4.0 for v1 and v2. The Figshare API returned an empty licence field. Confirm rights for the source images before reuse. The separate anzhulin Hub listing marks CC BY-NC-SA 4.0. File equivalence with Figshare has not been verified.
   access_checked_at: '2026-12-26'
   repository_revision: aebe5296fadd51e9ee75cc91dfd826f5146e09f1
   revision_url: https://github.com/winycg/TCMP-300/tree/aebe5296fadd51e9ee75cc91dfd826f5146e09f1
@@ -11797,6 +11942,15 @@ items:
   dataset_version: '2'
   related_ids:
   - hf-tcmp-plant-resnet
+  hf_releases:
+  - repo: anzhulin/tcmp-300
+    revision: 7613f038f48e3ecc84076913a2f3bcd52599b0f2
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: HF 另版
+    declared_license: cc-by-nc-sa-4.0
+    equivalence: unconfirmed
 - id: ds-tcm-chole-metab
   name: 胆石症中医证候代谢组
   type: dataset
@@ -37554,12 +37708,15 @@ items:
   source_revision: feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9
   year: 2026
   date: 2026.12.25
-  summary_zh: 按主题汇集统计表与专题入口，提供多语种说明。使用前应回到各专题核对样本单位、来源和计算方法。
+  summary_zh: 截至核查日，共查到 6 个专题入口。每个专题提供汇总表及由仓库说明整理的多语文本。三个平台的 DOI 指向总目录，引用专题请同时注明专题名和版本。
   tags:
   - herbal
   - tool
   links:
     数据集: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+    HF DOI: https://doi.org/10.57967/hf/12804
+    Kaggle DOI: https://doi.org/10.34740/kaggle/dsv/25032714
+    Zenodo DOI: https://doi.org/10.5281/zenodo.25631330
   status: published
   verified_at: '2026-12-26'
   hf_releases:
@@ -37570,6 +37727,20 @@ items:
     declared_license: cc-by-4.0
     listing: data-files
   access: public-files
+  related_ids:
+  - ds-tcmindex-syn1-04
+  - ds-tcmindex-syn1-03
+  - ds-tcmindex-herb1-01
+  - ds-tcmindex-syn1-02
+  - ds-tcmindex-syn1-01
+  - ds-tcmindex-herb3-01
+  hub_identifiers:
+  - doi: 10.57967/hf/12804
+    record: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  - doi: 10.34740/kaggle/dsv/25032714
+    record: https://www.kaggle.com/dsv/25032714
+  - doi: 10.5281/zenodo.25631330
+    record: https://zenodo.org/doi/10.5281/zenodo.25631330
 - id: repo-lingshu-smart-link
   name: 灵枢智联多模态中医智能体
   type: resource
@@ -41649,6 +41820,24 @@ items:
   status: published
   verified_at: '2026-12-26'
   access: open
+  verified_mirrors:
+  - repo: oo124/Chinese-Herbal-Medicine-Sentiment
+    of: OpenModels/Chinese-Herbal-Medicine-Sentiment
+    source_revision: 6b2b55d97dd3b99b917aa637da501357f7b8adc0
+    revision: ed31cab5e93155e7e1455a96e99579e2c0b29736
+    checked_at: '2026-12-26'
+    scope: Train and validation Parquet files
+    matching_files: 2
+    basis: Hub blob IDs or LFS SHA-256
+  hf_releases:
+  - repo: OpenModels/Chinese-Herbal-Medicine-Sentiment
+    revision: 6b2b55d97dd3b99b917aa637da501357f7b8adc0
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 原发布
+    declared_license: mit
+  access_checked_at: '2026-12-26'
 - id: ds-structured-herbs-50
   name: 中药多语名称与属性对照样本（50 条）
   type: dataset
@@ -45705,8 +45894,11 @@ items:
     ViT-384: https://huggingface.co/e1010101/vit-384-tongue-image
     ViT Base 16 · augmented: https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented
     ViT Large 32: https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented
+    相关图像: https://huggingface.co/datasets/e1010101/tongue-images-384
   status: published
   verified_at: '2026-12-26'
+  related_ids:
+  - ds-e1010101-tongue-images
 - id: hf-attenunet-tongue
   name: AttenUNet 舌体分割
   type: model_hf
@@ -48018,3 +48210,459 @@ items:
   verified_at: '2026-12-26'
   related_ids:
   - hf-zhongjing
+- id: ds-e1010101-tongue-images
+  name: 舌象图像与三项特征标注 · 七种处理版本
+  type: dataset
+  section: 评测基准
+  venue: Hugging Face
+  orgs:
+  - e1010101
+  year: 2024
+  date: 2024.10.14
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 5fdf03fe4958f3027cc87abce34f0712ecdafc99
+  hf_releases:
+  - repo: e1010101/tongue-images-384
+    revision: 5fdf03fe4958f3027cc87abce34f0712ecdafc99
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: '384'
+    splits:
+      train: 746
+      validation: 214
+      test: 106
+    has_label_column: true
+  - repo: e1010101/tongue-images-384-segmented
+    revision: a2775d05c03ef313d1376c8085f1fb609ee9da4f
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 分割
+    splits:
+      train: 619
+      validation: 181
+      test: 94
+    has_label_column: true
+  - repo: e1010101/tongue-images-384-segmented-augmented
+    revision: d57eef9beb140be84b91b20704d9c2f5bf6b1c54
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 分割与增强
+    splits:
+      train: 5222
+      validation: 181
+      test: 94
+    has_label_column: true
+  - repo: e1010101/tongue-images-384-augmented
+    revision: ba44fdcf3bb334a1e33d0ea247d334587e88988f
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 增强
+    splits:
+      train: 5222
+      validation: 214
+      test: 106
+    has_label_column: true
+  - repo: e1010101/tongue-images-nosplit
+    revision: 8e5d8d488b36fd5d82107b82ebdc2cf2f25f6b06
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 未划分
+    splits:
+      train: 1066
+    has_label_column: false
+  - repo: e1010101/tongue-images-nosplit-segmented
+    revision: abb68841c2175574d276f665fe328444bc3f3e2d
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 未划分与分割
+    splits:
+      train: 894
+    has_label_column: false
+  - repo: e1010101/tongue-images-nosplit-cropped
+    revision: 2a8dc7121e77fda4cbd21cda46f7dab7a56e3db5
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 未划分与裁剪
+    splits:
+      train: 1054
+    has_label_column: false
+  license_note: No licence, consent or redistribution terms were verified for these images. Metadata reference only. Do not assume the related model licences extend to images.
+  access: public-files-with-documented-ethics-gaps
+  access_checked_at: '2026-12-26'
+  summary_zh: 基础版分为 746 条训练、214 条验证、106 条测试。分割版为 619、181、94 条。另有增强、裁剪和未划分版本。标签向量长度为 3，未证实标签顺序、患者去重或授权范围。
+  tags:
+  - tongue
+  - multimodal
+  links:
+    '384': https://huggingface.co/datasets/e1010101/tongue-images-384
+    分割: https://huggingface.co/datasets/e1010101/tongue-images-384-segmented
+    分割与增强: https://huggingface.co/datasets/e1010101/tongue-images-384-segmented-augmented
+    增强: https://huggingface.co/datasets/e1010101/tongue-images-384-augmented
+    未划分: https://huggingface.co/datasets/e1010101/tongue-images-nosplit
+    未划分与分割: https://huggingface.co/datasets/e1010101/tongue-images-nosplit-segmented
+    未划分与裁剪: https://huggingface.co/datasets/e1010101/tongue-images-nosplit-cropped
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - hf-vit-384-tongue-features
+- id: ds-zhongyi-ocr-ten-books
+  name: 中医药古籍 OCR · 10 份样本，9 个书名
+  type: dataset
+  section: 原始书籍 / 预训练语料
+  venue: Hugging Face
+  orgs:
+  - SHPDRG
+  year: 2026
+  date: 2026.11.24
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: bb0be8d84f9177653a8f81a71744713242f8afc0
+  hf_releases:
+  - repo: SHPDRG/zhongyi-ancient-books-sample-10
+    revision: bb0be8d84f9177653a8f81a71744713242f8afc0
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: apache-2.0
+  license_note: The dataset card lists Apache-2.0. Verify the rights of each underlying scan, edition and transcription separately.
+  access: sample
+  access_checked_at: '2026-12-26'
+  summary_zh: 10 份样本涉及 9 个书名，包括《保命集》《敖氏伤寒金镜录》。其中《白喉条辨》有两个来源编号。每份均列出影印文件、OCR 文本和分卷表，可核对识别差错。
+  tags:
+  - classics
+  - ocr
+  - multimodal
+  links:
+    数据集: https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10
+  status: published
+  verified_at: '2026-12-26'
+  source_samples:
+  - title: 保产经验简便良方
+    source_id: DLJ0033934
+  - title: 保命集
+    source_id: 03-05-046
+  - title: 保生碎事
+    source_id: CM03-05-064
+  - title: 安老怀幼书
+    source_id: DLJ0031019
+  - title: 敖氏伤寒金镜录
+    source_id: 03-06-085
+  - title: 白喉吹药方
+    source_id: DLJ0033933
+  - title: 白喉条辨
+    source_id: 03-06-207
+  - title: 白喉条辨
+    source_id: '784110'
+  - title: 白喉治法忌表抉微
+    source_id: 03-06-204
+  - title: 胞与堂丸散谱
+    source_id: 03-06-104
+- id: ds-zhongyi-books-md-21
+  name: 中医典籍与教材文本 · 21 份 Markdown
+  type: dataset
+  section: 原始书籍 / 预训练语料
+  venue: Hugging Face
+  orgs:
+  - wobure
+  year: 2025
+  date: 2025.06.19
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 84d69d976aaace04456ce2cf820b49e0949b5fb2
+  hf_releases:
+  - repo: wobure/zhongyi-books
+    revision: 84d69d976aaace04456ce2cf820b49e0949b5fb2
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: unknown
+  license_note: Hub licence is unknown. The publisher mentions study and research use. Verify rights for each work independently before reuse.
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  summary_zh: 含《伤寒论》《千金翼方》等古籍及近现代教材。可据目录定位篇名，引用前需核对版本。资料页仅说明供学习研究使用，未核实逐部作品的权利。
+  tags:
+  - classics
+  - pretrain
+  links:
+    数据集: https://huggingface.co/datasets/wobure/zhongyi-books
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-vietnamese-tcm-cpt
+  name: 越南语中医药继续预训练文本 · 仓库题录
+  type: dataset
+  section: 原始书籍 / 预训练语料
+  venue: Hugging Face
+  orgs:
+  - Maverfrick
+  year: 2026
+  date: 2026.03.12
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 6462dc12867195463f92be4307875b7bb86e07ea
+  hf_releases:
+  - repo: Maverfrick/Continued-Pretraining-Vietnamese-TCM
+    revision: 6462dc12867195463f92be4307875b7bb86e07ea
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    splits:
+      train: 1549
+      test: 82
+  license_note: No dataset licence or origin of the text confirmed. Verify before reuse.
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  summary_zh: 发布页按越南语中医药继续预训练命名，只有文本字段。训练集 1,549 条，测试集 82 条。原始出处、语言比例和许可仍缺说明，未核验文本质量。
+  tags:
+  - pretrain
+  - corpus
+  links:
+    数据集: https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM
+  status: published
+  verified_at: '2026-12-26'
+- id: ds-tcmindex-syn1-04
+  name: TCM Index · 虚实夹杂证与肝相关证候
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.26
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 8f966f121c64bbcfbd9bf938f00448ed89cc4628
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc
+    revision: 8f966f121c64bbcfbd9bf938f00448ed89cc4628
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-26'
+  summary_zh: 专题报告标注 N=1,465。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  tags:
+  - corpus
+  - bibliography
+  - syndrome
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: syn1-04
+  reported_n: 1465
+  topic_files:
+  - tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc_chart.csv
+  - tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc_multilingual_corpus.jsonl
+  - tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc_quantitative.csv
+- id: ds-tcmindex-syn1-03
+  name: TCM Index · 经络病证与药物配对
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.26
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 2ae9df989506b39a700efc2f0fc0494a805f0247
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f
+    revision: 2ae9df989506b39a700efc2f0fc0494a805f0247
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-26'
+  summary_zh: 专题报告标注 N=1,474。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  tags:
+  - corpus
+  - bibliography
+  - syndrome
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: syn1-03
+  reported_n: 1474
+  topic_files:
+  - tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f_chart.csv
+  - tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f_multilingual_corpus.jsonl
+  - tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f_quantitative.csv
+- id: ds-tcmindex-herb1-01
+  name: TCM Index · 归大肠经的寒性药物
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.26
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 9efe81d806a17123e074c461f74bb8d2d7b13454
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531
+    revision: 9efe81d806a17123e074c461f74bb8d2d7b13454
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-26'
+  summary_zh: 专题报告标注 N=1,476。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  tags:
+  - corpus
+  - bibliography
+  - herbal
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: herb1-01
+  reported_n: 1476
+  topic_files:
+  - tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531_chart.csv
+  - tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531_multilingual_corpus.jsonl
+  - tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531_quantitative.csv
+- id: ds-tcmindex-syn1-02
+  name: TCM Index · 外感热病与肺相关证候
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.26
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 0bbaf36b469a949f2f9c411748ebc12453adea90
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c
+    revision: 0bbaf36b469a949f2f9c411748ebc12453adea90
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-26'
+  summary_zh: 专题报告标注 N=1,487。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  tags:
+  - corpus
+  - bibliography
+  - syndrome
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: syn1-02
+  reported_n: 1487
+  topic_files:
+  - tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c_chart.csv
+  - tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c_multilingual_corpus.jsonl
+  - tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c_quantitative.csv
+- id: ds-tcmindex-syn1-01
+  name: TCM Index · 产后病与脾相关证候
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.26
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 28082cbda6d1a93a7d9dbd460f121cb717971c57
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849
+    revision: 28082cbda6d1a93a7d9dbd460f121cb717971c57
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-26'
+  summary_zh: 专题报告标注 N=1,499。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  tags:
+  - corpus
+  - bibliography
+  - syndrome
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: syn1-01
+  reported_n: 1499
+  topic_files:
+  - tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849_chart.csv
+  - tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849_multilingual_corpus.jsonl
+  - tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849_quantitative.csv
+- id: ds-tcmindex-herb3-01
+  name: TCM Index · 中药与 CYP2D6、非甾体抗炎药的相关文献
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.25
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3
+  hf_releases:
+  - repo: TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e
+    revision: 0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-26'
+  summary_zh: 专题报告标注 N=1,500。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  tags:
+  - corpus
+  - bibliography
+  - herbal
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: herb3-01
+  reported_n: 1500
+  topic_files:
+  - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_chart.csv
+  - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_multilingual_corpus.jsonl
+  - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_quantitative.csv

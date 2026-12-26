@@ -44,3 +44,64 @@ Eight of the sixteen leads were documented as releases, links or mirrors. Eight 
 - [Croaker3/Qwen3-4B-hwtcm-shennong](https://huggingface.co/Croaker3/Qwen3-4B-hwtcm-shennong/tree/fb4624cc1831a2a362dc43a8f2f8cda4018a49f8) · 未确认量化模型来源
 - [WJing123/ShenNong-Q](https://huggingface.co/WJing123/ShenNong-Q/tree/079e17318e237472f294916507c75d7bef08e928) · 未确认训练任务与评测来源
 - [zx-xf123/QiHuang](https://huggingface.co/zx-xf123/QiHuang/tree/b1ab54cd57bff25a434e49b630af7d1a27d31eb7) · 未确认同名项目归属
+
+## 数据与资料 · Dataset and source checks
+
+- TCM Index 发布者目录在核查时有一个总目录和六个专题。六份统计 CSV 和六份多语语料的文件标识均有区别。专题说明将简体、繁体、英文、日文、法文和西班牙文列为六种文本，注明其多语语料取自发布说明。专题报告中的 N 不当作独立的临床样本量。下列三个 DOI 均按 DataCite 核对到总目录，保留在总目录记录上。
+- 白泽问答 V1、V2、V3 归在同一条。V2 开头的数量写成 10.578，正文明确为 10,578。中医药古籍主库注明商业许可，另十个分类页只列出样本。中药植物图像的另一个发布页标注 CC BY-NC-SA 4.0，与 Figshare 记录分开提示，未假设两个存档完全相同。
+- 舌象图像按同一发布者的七个加工版本列示。数量来自数据卡，不加总图像版本，不假设患者级去重，也未从另一份模型说明推断标签的顺序。越南语预训练条目仅核到库名、文件清单、列名和划分。古籍及教材只列公开题录与说明，不转存底本。
+- 两份 ZhongJing-OMNI 的四个公开文件标识相同，仍未发现完整题库。另查到 AcupunctureEval 的手动申请入口，但没有足够证据确定和 AcupunctureBench 的对应关系。标为私有存档的来源未纳入。
+
+The six TCM Index topics have distinct tables and README-derived corpora. Their shared DOIs resolve to hub records. Seven tongue-image variants are grouped and their counts must not be summed. File identifiers below come from repository metadata. No training files, scans or private archives were redistributed.
+
+### 总目录标识 · Hub records
+
+- [10.57967/hf/12804](https://doi.org/10.57967/hf/12804) · [DataCite](https://api.datacite.org/dois/10.57967/hf/12804)
+- [10.34740/kaggle/dsv/25032714](https://doi.org/10.34740/kaggle/dsv/25032714) · [DataCite](https://api.datacite.org/dois/10.34740/kaggle/dsv/25032714)
+- [10.5281/zenodo.25631330](https://doi.org/10.5281/zenodo.25631330) · [DataCite](https://api.datacite.org/dois/10.5281/zenodo.25631330)
+
+### 舌象版本 · Tongue image variants
+
+| 版本 · Release | 训练 · Train | 验证 · Validation | 测试 · Test | 标签列 · Label column |
+| --- | ---: | ---: | ---: | --- |
+| [e1010101/tongue-images-384](https://huggingface.co/datasets/e1010101/tongue-images-384/tree/5fdf03fe4958f3027cc87abce34f0712ecdafc99) | 746 | 214 | 106 | 有 · Yes |
+| [e1010101/tongue-images-384-segmented](https://huggingface.co/datasets/e1010101/tongue-images-384-segmented/tree/a2775d05c03ef313d1376c8085f1fb609ee9da4f) | 619 | 181 | 94 | 有 · Yes |
+| [e1010101/tongue-images-384-segmented-augmented](https://huggingface.co/datasets/e1010101/tongue-images-384-segmented-augmented/tree/d57eef9beb140be84b91b20704d9c2f5bf6b1c54) | 5222 | 181 | 94 | 有 · Yes |
+| [e1010101/tongue-images-384-augmented](https://huggingface.co/datasets/e1010101/tongue-images-384-augmented/tree/ba44fdcf3bb334a1e33d0ea247d334587e88988f) | 5222 | 214 | 106 | 有 · Yes |
+| [e1010101/tongue-images-nosplit](https://huggingface.co/datasets/e1010101/tongue-images-nosplit/tree/8e5d8d488b36fd5d82107b82ebdc2cf2f25f6b06) | 1066 | — | — | 未列出 · Unlisted |
+| [e1010101/tongue-images-nosplit-segmented](https://huggingface.co/datasets/e1010101/tongue-images-nosplit-segmented/tree/abb68841c2175574d276f665fe328444bc3f3e2d) | 894 | — | — | 未列出 · Unlisted |
+| [e1010101/tongue-images-nosplit-cropped](https://huggingface.co/datasets/e1010101/tongue-images-nosplit-cropped/tree/2a8dc7121e77fda4cbd21cda46f7dab7a56e3db5) | 1054 | — | — | 未列出 · Unlisted |
+
+### 数据副本 · Matching public files
+
+- [Awwsomes/Baize-TCM-Corpus-for-Large-Language-Models-V3](https://huggingface.co/datasets/Awwsomes/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/a61b32657601e924e3d2d0eae483e89cc0337664) ↔ [DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/ba442936494d1fc680e20f63940928089d7a5ce5) · V3 JSON files (2)
+- [chen30w/ZhongJing-OMNI](https://huggingface.co/datasets/chen30w/ZhongJing-OMNI/tree/873206cf5695e489bf52d54a1858cdee46a89007) ↔ [CMLM/ZhongJing-OMNI](https://huggingface.co/datasets/CMLM/ZhongJing-OMNI/tree/532cdb4c26aedab99d4f64d32249c1df51e349c7) · Full public file listing, no benchmark payload found (4)
+- [oo124/Chinese-Herbal-Medicine-Sentiment](https://huggingface.co/datasets/oo124/Chinese-Herbal-Medicine-Sentiment/tree/ed31cab5e93155e7e1455a96e99579e2c0b29736) ↔ [OpenModels/Chinese-Herbal-Medicine-Sentiment](https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment/tree/6b2b55d97dd3b99b917aa637da501357f7b8adc0) · Train and validation Parquet files (2)
+- [ahmadyarkhan/tcm-materia-medica](https://huggingface.co/datasets/ahmadyarkhan/tcm-materia-medica/tree/1c263333e5c797bf747cb484b5bec807cca9c2fd) ↔ [wangekxy/tcm-materia-medica](https://huggingface.co/datasets/wangekxy/tcm-materia-medica/tree/f5c8e7eda7e6b463bb877993009e100ae67a06f0) · Only the materia medica sample, no full-text comparison (1)
+
+### 来源与版本 · Dataset references
+
+- `ds-zhongyi-ocr-ten-books` [SHPDRG/zhongyi-ancient-books-sample-10 @ bb0be8d8](https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10/tree/bb0be8d84f9177653a8f81a71744713242f8afc0)
+- `ds-zhongyi-books-md-21` [wobure/zhongyi-books @ 84d69d97](https://huggingface.co/datasets/wobure/zhongyi-books/tree/84d69d976aaace04456ce2cf820b49e0949b5fb2)
+- `ds-vietnamese-tcm-cpt` [Maverfrick/Continued-Pretraining-Vietnamese-TCM @ 6462dc12](https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM/tree/6462dc12867195463f92be4307875b7bb86e07ea)
+- `ds-tcmindex-syn1-04` [TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc @ 8f966f12](https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc/tree/8f966f121c64bbcfbd9bf938f00448ed89cc4628)
+- `ds-tcmindex-syn1-03` [TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f @ 2ae9df98](https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f/tree/2ae9df989506b39a700efc2f0fc0494a805f0247)
+- `ds-tcmindex-herb1-01` [TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531 @ 9efe81d8](https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531/tree/9efe81d806a17123e074c461f74bb8d2d7b13454)
+- `ds-tcmindex-syn1-02` [TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c @ 0bbaf36b](https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c/tree/0bbaf36b469a949f2f9c411748ebc12453adea90)
+- `ds-tcmindex-syn1-01` [TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849 @ 28082cbd](https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849/tree/28082cbda6d1a93a7d9dbd460f121cb717971c57)
+- `ds-tcmindex-herb3-01` [TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e @ 0fffcccf](https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e/tree/0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3)
+- `ds-baize-corpus` [DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3 @ ba442936](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/ba442936494d1fc680e20f63940928089d7a5ce5) · [DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V2 @ 9c890704](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V2/tree/9c8907044fc4a62adaabd09357600ab436a2bfb0) · [DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V1 @ 0d39468e](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V1/tree/0d39468e01a6f9077047d58b2f7cef97976afd43)
+- `ds-zhongjing-omni` [CMLM/ZhongJing-OMNI @ 532cdb4c](https://huggingface.co/datasets/CMLM/ZhongJing-OMNI/tree/532cdb4c26aedab99d4f64d32249c1df51e349c7)
+- `ds-openmodels-herbal-sentiment` [OpenModels/Chinese-Herbal-Medicine-Sentiment @ 6b2b55d9](https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment/tree/6b2b55d97dd3b99b917aa637da501357f7b8adc0)
+- `classical-tcm-canon` [wangekxy/classical-tcm-canon @ b0d3f91b](https://huggingface.co/datasets/wangekxy/classical-tcm-canon/tree/b0d3f91b90554350363e1dd86fba30f0f5d8abfd) · [wangekxy/tcm-formulary @ e28ceef2](https://huggingface.co/datasets/wangekxy/tcm-formulary/tree/e28ceef2f735fe2f595045847faeddee75c84a2f) · [wangekxy/tcm-case-records @ 0ce57550](https://huggingface.co/datasets/wangekxy/tcm-case-records/tree/0ce57550be5ca500acc00e6f6347dc1b51aaac60) · [wangekxy/tcm-materia-medica @ f5c8e7ed](https://huggingface.co/datasets/wangekxy/tcm-materia-medica/tree/f5c8e7eda7e6b463bb877993009e100ae67a06f0) · [wangekxy/tcm-acupuncture-classics @ b62bd731](https://huggingface.co/datasets/wangekxy/tcm-acupuncture-classics/tree/b62bd731ce57a2754c57f297e8cc287168cbde54) · [wangekxy/tcm-collected-works @ 517f0cdd](https://huggingface.co/datasets/wangekxy/tcm-collected-works/tree/517f0cdd9790a164d40a0e48f6db1b2782223e7d) · [wangekxy/tcm-diagnostics @ 6632e4c7](https://huggingface.co/datasets/wangekxy/tcm-diagnostics/tree/6632e4c79b132b66382a74388fa7ca1b3748f26f) · [wangekxy/tcm-gynecology-pediatrics @ ab58974c](https://huggingface.co/datasets/wangekxy/tcm-gynecology-pediatrics/tree/ab58974c61d38818da61b1c3aa0a2a9889a9b004) · [wangekxy/tcm-reference-compendia @ ea4d15e0](https://huggingface.co/datasets/wangekxy/tcm-reference-compendia/tree/ea4d15e041172ec47a09a02a82fda08c4fbcbbb9) · [wangekxy/tcm-health-cultivation @ 5c203d4b](https://huggingface.co/datasets/wangekxy/tcm-health-cultivation/tree/5c203d4bf2dd851fec91e6c6dfe71997d15eb70c) · [wangekxy/tcm-external-surgical @ 08583884](https://huggingface.co/datasets/wangekxy/tcm-external-surgical/tree/085838848bd7b8e8c7860c9bbaa0dcd2ea76e17d)
+- `ds-cmtmedqa` [Suprit/CMtMedQA @ 20ad72ce](https://huggingface.co/datasets/Suprit/CMtMedQA/tree/20ad72ce62bfa4ffb7a6f79740b6e42405fd195d)
+- `ds-tcmp-300` [anzhulin/tcmp-300 @ 7613f038](https://huggingface.co/datasets/anzhulin/tcmp-300/tree/7613f038f48e3ecc84076913a2f3bcd52599b0f2)
+- `hf-vit-384-tongue-features` [e1010101/vit-384-tongue-image @ ec543434](https://huggingface.co/e1010101/vit-384-tongue-image/tree/ec543434385f545b1a22fc89fbad8d4abbd1105a) · [e1010101/vit-384-tongue-image-segmented-augmented @ ce2bc43c](https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented/tree/ce2bc43cd31e6c7bbe614ae730517ba655109d55) · [e1010101/vit-384-large-patch-tongue-image-segmented @ 3203aca9](https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented/tree/3203aca91c6bc4ec3e43d1805896764868de3f94)
+- `ds-tcmindex-hub` [TCMINDEX/Tcm-Index-Hub @ feaf1fc7](https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub/tree/feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9)
+- `ds-e1010101-tongue-images` · 见上方版本表 · See split table above.
+
+### 古籍同名记录 · Two samples of one title
+
+[目录与题名说明](https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10)列出 10 份样本、9 个不同书名。《白喉条辨》的来源编号为 03-06-207 和 784110，目录中的文件大小有别。分别保留两个编号，不推定底本年代或版本关系。
+
+Ten samples represent nine distinct titles. The two Bai Hou Tiao Bian records have distinct source identifiers and file sizes. Their edition history has not been established.

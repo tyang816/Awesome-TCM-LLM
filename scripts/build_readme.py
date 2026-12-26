@@ -174,6 +174,22 @@ LINK_LABEL_EN = {
     "授权": "Grant",
     "Base": "Base",
     "7B": "7B",
+    "总目录": "Topic directory",
+    "获取说明": "Access instructions",
+    "评测": "Evaluation",
+    "团队说明": "Team report",
+    "配套模型": "Associated model",
+    "识别演示": "Recognition demo",
+    "HF 另版": "Other HF release",
+    "分割": "Segmented",
+    "分割与增强": "Segmented and augmented",
+    "增强": "Augmented",
+    "未划分": "Unsplit",
+    "未划分与分割": "Unsplit, segmented",
+    "未划分与裁剪": "Unsplit, cropped",
+    "相关图像": "Related images",
+    "早期版本 DOI": "Earlier release DOI",
+    "模型发布": "Model release",
     "官网": "Website",
     "ModelScope": "ModelScope",
     "新闻稿": "Press",
@@ -1042,7 +1058,7 @@ ACCESS_HINTS = {
     "institutional-or-licensed": "机构或授权", "campus-or-vpn": "校园访问",
     "licensed-data-product": "授权使用", "metadata-and-examples": "说明与示例",
     "public-source-downloads": "公开下载", "public-reading": "在线阅读",
-    "public-files-with-documented-ethics-gaps": "注意伦理限制", "public-pdf-text": "公开文本",
+    "public-files-with-documented-ethics-gaps": "需核对同意和使用范围", "public-pdf-text": "公开文本",
     "digital-images-per-item-terms": "逐件核权", "catalog-public-fulltext-unverified": "可查目录",
     "public-image-index": "公开图像目录", "public-portal": "公开入口",
 }
@@ -1056,7 +1072,8 @@ def access_label(entry: dict, lang: str) -> str:
         if zh:
             labels.append(ACCESS_HINTS.get(access, "核对发布页"))
         else:
-            labels.append({"open": "public record", "public-files": "files listed"}.get(
+            labels.append({"open": "public record", "public-files": "files listed",
+                           "public-files-with-documented-ethics-gaps": "check consent and usage rights"}.get(
                 access, access.replace("-", " ")))
     for code in entry.get("declared_licenses", []):
         label = re.sub(r"-(?=\d)", " ", code.upper()).replace("CC-", "CC ")

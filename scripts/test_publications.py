@@ -3,7 +3,7 @@
 import unittest
 
 import build_readme
-from validate_catalog import dataset_alias_matches, validate_publications
+from validate_catalog import dataset_alias_matches, validate_publications, validate_related_ids
 
 
 class PaperIdentityTests(unittest.TestCase):
@@ -165,6 +165,21 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("2027 source · p. 7 · checked 2026-12-26", build_readme.supervision_label(entry, "en"))
         profile = {"supervision_source": "https://example.org/team#person"}
         self.assertEqual(build_readme.supervision_link(profile), profile["supervision_source"])
+
+    def test_related_ids_are_unique_and_resolve_to_published_records(self):
+        for target in (["a"], ["b", "b"], ["withdrawn"], ["alias"], ["unknown"], "b", [None], ["b"]):
+            errors = []
+            validate_related_ids([dict(id="a", related_ids=target), dict(id="b"),
+                                  dict(id="withdrawn", status="archived"),
+                                  dict(id="alias", same_dataset_as="b")], errors)
+            self.assertEqual(bool(errors), target != ["b"], target)
+
+    def test_english_variant_labels_distinguish_image_preprocessing(self):
+        links = {"分割": "a", "增强": "b", "未划分与裁剪": "c"}
+        rendered = build_readme.format_links(links, "en")
+        for caption in ("Segmented", "Augmented", "Unsplit, cropped"):
+            self.assertIn(caption, rendered)
+        self.assertNotIn("[Link]", rendered)
 
     def test_topic_views_retain_cross_category_studies(self):
         paper = dict(id="p", name="P", year=2010, type="resource", tags=["tongue", "pulse"],

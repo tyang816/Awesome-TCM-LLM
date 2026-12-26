@@ -544,7 +544,7 @@ ds-tcmeval-sdt:
   summary_en: The paper reports 300 cases deposited on Figshare. The project covers additional examination and prescription review tasks. Check the SDT version, answer key and scoring method.
 ds-zhongjing-omni:
   title_en: ZhongJing-OMNI
-  summary_en: The project describes multiple choice, open answers, cases and tongue image QA. Examples show the intended format. A complete downloadable question bank has not been confirmed.
+  summary_en: The card describes multiple choice, open questions, cases and tongue-image QA. Both matching repositories list four files, including documentation and a demo image. Access to the full question set remains unverified.
 ds-med-exam:
   title_en: Medical-LLMs-Chinese-Exam
   summary_en: Processed Chinese medical examination questions are listed in the repository. Match exam type, year and subset before comparing models.
@@ -555,11 +555,12 @@ ds-neijing-sft:
   title_en: neijing-sft-v1.2
   summary_en: ~2,009 Neijing-related instruction samples for Xinghe, with thinking/output fields.
 ds-baize-corpus:
-  title_en: Baize-TCM-Corpus-V3
-  summary_en: ~157k TCM QA items covering theory, herbs, formulas, diagnosis, acupuncture, and clinic.
+  title_en: Baize TCM question–answer corpus V1–V3
+  summary_en: The publisher reports 4,735 QA pairs for V1, 10,578 in the V2 description and 157,438 for V3. Versions may overlap. V3 lists two data files.
+  name_en: Baize TCM question–answer corpus V1–V3
 ds-cmtmedqa:
   title_en: CMtMedQA
-  summary_en: ZhongJing real multi-turn doctor–patient dialogues (~70k).
+  summary_en: The project reports about 70,000 Chinese medical dialogues and a separate 1,000-item test set including 200 safety questions. Coverage extends beyond TCM. Check data governance before use.
 ds-chatmed-consult:
   title_en: ChatMed_Consult_Dataset
   summary_en: Chinese online-consultation set of 110,113 pairs. The questions come from consultation sites and the answers were written by GPT-3.5.
@@ -6579,7 +6580,7 @@ ds-shizhengpt-derived-kb:
   summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
 ds-tcmindex-hub:
   name_en: TCM Index multilingual topic directory
-  summary_en: A multilingual directory linking topic reports and tables. Check each report for its source and unit of analysis.
+  summary_en: Six topics were located at review time. Each provides aggregate tables and multilingual text derived from project descriptions. The three DOIs identify the hub. Cite each topic by name and revision as well.
 repo-lingshu-smart-link:
   name_en: LingshuSmartLink
   summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
@@ -8242,3 +8243,33 @@ hf-tcmp-plant-resnet:
 hf-cmll-zhongjing-13b-merged:
   name_en: ZhongjingGPT1 13B merged release by CMLL
   summary_en: The gated CMLL repository lists 15 weight shards. CMLM also lists a similarly named adapter. Equivalence has not been established.
+ds-e1010101-tongue-images:
+  name_en: Tongue images and three feature labels · seven preprocessing variants
+  summary_en: The base train/validation/test sizes are 746/214/106 and the segmented sizes are 619/181/94. Label order and patient-level independence are unconfirmed. Do not sum these variants.
+ds-zhongyi-ocr-ten-books:
+  name_en: Chinese medicine OCR · 10 samples, 9 distinct titles
+  summary_en: Ten samples cover nine titles. Bai Hou Tiao Bian appears under two source IDs. Each entry includes a scan, OCR text and a volume table for transcription checks.
+ds-zhongyi-books-md-21:
+  name_en: Chinese medicine classics and textbooks · 21 Markdown files
+  summary_en: The collection mixes classical books with modern teaching texts. Use the index to locate titles, then verify the edition. The publisher describes study and research use only.
+ds-vietnamese-tcm-cpt:
+  name_en: Vietnamese TCM continued-pretraining corpus · repository record
+  summary_en: The repository identifies this as Vietnamese TCM pretraining text. A single text field contains 1,549 training and 82 test records. Provenance, language composition and licence remain unverified.
+ds-tcmindex-syn1-04:
+  name_en: TCM Index · Mixed deficiency and excess patterns with liver involvement
+  summary_en: The topic reports N=1,465. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+ds-tcmindex-syn1-03:
+  name_en: TCM Index · Meridian patterns and herb pairing
+  summary_en: The topic reports N=1,474. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+ds-tcmindex-herb1-01:
+  name_en: TCM Index · Cold-natured herbs associated with the large intestine channel
+  summary_en: The topic reports N=1,476. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+ds-tcmindex-syn1-02:
+  name_en: TCM Index · External heat disorders and lung-related patterns
+  summary_en: The topic reports N=1,487. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+ds-tcmindex-syn1-01:
+  name_en: TCM Index · Postpartum conditions and spleen-related patterns
+  summary_en: The topic reports N=1,499. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+ds-tcmindex-herb3-01:
+  name_en: TCM Index · Literature on herbs, CYP2D6 and NSAIDs
+  summary_en: The topic reports N=1,500. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.

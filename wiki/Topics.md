@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（99）
+## 舌像 · Tongue imaging（100）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -94,6 +94,7 @@
 | 2025 | 研究 | TococoNet 用卷积网络校正舌像偏色 | [DOI](<https://doi.org/10.3390/jimaging11110381>) |
 | 2025 | 研究 | 结合面部与舌像特征研究失眠程度 | [DOI](<https://doi.org/10.1177/20552076251393331>) |
 | 2025 | 综述 | 从舌面到舌下静脉的图像分析综述 | [DOI](<https://doi.org/10.1186/s13020-025-01242-7>) |
+| 2024 | 数据 | 舌象图像与三项特征标注 · 七种处理版本 | [来源](<https://huggingface.co/datasets/e1010101/tongue-images-384>) |
 | 2024 | 数据 | 糖尿病足研究中的舌象特征和临床指标 | [论文](<https://doi.org/10.3389/fphys.2024.1473659>) · [DOI](<https://doi.org/10.57760/sciencedb.17163>) · [原站](<https://www.scidb.cn/detail?dataSetId=501878dbe49d49a380cd3ef35d9a3503>) |
 | 2024 | 数据 | 泰国传统医学 Tri-Dhat 舌像分类资料 | [DOI](<https://doi.org/10.5281/zenodo.12525502>) |
 | 2024 | 数据 | 手机舌照与 2 型糖尿病分组数据 | [DOI](<https://doi.org/10.17632/hyb44jf936.2>) · [原站](<https://data.mendeley.com/datasets/hyb44jf936/2>) |
