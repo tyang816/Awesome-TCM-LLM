@@ -197,7 +197,7 @@ jingfang:
 chinese-llava-med:
   summary_en: Chinese medical multimodal LLM based on the LLaVA architecture, with the llava-med-zh-eval benchmark and open 7B weights.
 medchatzh:
-  summary_en: Baichuan-7B adapted for TCM consultation dialogues, with released consultation data and model weights (Computers in Biology and Medicine 2024).
+  summary_en: The team continued pretraining Baichuan-7B on Chinese medicine books, then fine-tuned it on medical instructions and evaluated it on real consultation dialogues.
 lingdan:
   summary_en: TCMLLM / Lingdan for TCM modeling and prescription recommendation.
   name_en: TCMLLM / Lingdan
@@ -565,7 +565,7 @@ ds-chatmed-consult:
   summary_en: Chinese online-consultation set of 110,113 pairs. The questions come from consultation sites and the answers were written by GPT-3.5.
 ds-medchatzh:
   title_en: MedChatZH
-  summary_en: MedChatZH TCM consultation dataset.
+  summary_en: The authors describe 764k medical instruction dialogues and a 2M mixed set. The sets may overlap. The project notice limits use to non-commercial research.
 ds-shennong:
   title_en: ShenNong_TCM_Dataset
   summary_en: ShenNong TCM instruction dataset.
@@ -637,7 +637,7 @@ hf-zhongjing:
   summary_en: Both listings contain adapter weights. Check each base model separately. The 13B repository requires access steps. The smaller variant has moved to CMLM.
 hf-medchatzh:
   title_en: medchatzh
-  summary_en: MedChatZH weights.
+  summary_en: Baichuan-7B weights adapted for Chinese medicine consultations. The project notice limits use to non-commercial research.
 hf-baize:
   title_en: Baize
   summary_en: The publisher provides 16-bit and 4-bit releases for each of V1, V2 and V3. Compare quantisation within a generation and check training data terms separately.

@@ -1796,7 +1796,7 @@ items:
   name: MedChatZH
   year: 2024
   venue: Computers in Biology and Medicine
-  summary_zh: 基于 Baichuan-7B 的中医问诊对话模型，公开配套问诊数据与模型权重（Computers in Biology and Medicine 2024）。
+  summary_zh: 以 Baichuan-7B 为基础，先用中医书籍继续预训练，再用医疗对话指令微调，最后用真实问诊对话评估回答。
   orgs:
   - 华东理工大学
   tags:
@@ -1807,10 +1807,20 @@ items:
     论文: https://doi.org/10.1016/j.compbiomed.2024.108290
     ScienceDirect: https://www.sciencedirect.com/science/article/pii/S0010482524003743
     数据集: https://huggingface.co/datasets/tyang816/MedChatZH
-    模型: https://huggingface.co/tyang816/medchatzh
+    模型: https://huggingface.co/tyang816/MedChatZH
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38503097/
   type: resource
   status: published
-  verified_at: '2026-10-29'
+  verified_at: '2026-12-26'
+  paper_title: 'MedChatZH: A tuning LLM for traditional Chinese medicine consultations'
+  doi: 10.1016/j.compbiomed.2024.108290
+  first_author: Yang Tan
+  volume: '172'
+  article_number: '108290'
+  license_note: Hugging Face metadata lists Apache-2.0. The authors’ GitHub notice limits the model, data and derivatives to non-commercial research. Confirm terms with the authors before reuse.
+  related_ids:
+  - ds-medchatzh
+  - hf-medchatzh
 - id: lingdan
   name: TCMLLM / 灵丹 (Lingdan)
   year: 2024
@@ -4252,12 +4262,13 @@ items:
   name: MedChatZH
   section: 指令/对话数据集
   title_zh: MedChatZH 中医问诊数据集
-  summary_zh: MedChatZH 中医问诊数据集
+  summary_zh: 项目分别列出约 76.4 万条医学指令对话和 200 万条医学与通用混合对话。两组可能重合。项目声明限非商业研究使用。
   tags:
   - sft
   links:
     代码: https://github.com/tyang816/MedChatZH
     数据集: https://huggingface.co/datasets/tyang816/MedChatZH
+    配套论文: https://pubmed.ncbi.nlm.nih.gov/38503097/
   type: dataset
   year: 2023
   status: published
@@ -4270,8 +4281,11 @@ items:
     declared_license: apache-2.0
     listing: data-files
   source_revision: c3ec8b78a39f103e8b608a44d092baea00485769
-  license_note: HF metadata for tyang816/MedChatZH lists apache-2.0. Check upstream terms separately.
+  license_note: Hugging Face metadata lists Apache-2.0. The authors’ GitHub notice limits the model, data and derivatives to non-commercial research. Confirm terms with the authors before reuse.
   access: public-files
+  related_ids:
+  - medchatzh
+  - hf-medchatzh
 - id: ds-shennong
   name: ShenNong_TCM_Dataset
   section: 指令/对话数据集
@@ -4916,6 +4930,8 @@ items:
   title_zh: MedChatZH
   links:
     medchatzh: https://huggingface.co/tyang816/MedChatZH
+    代码: https://github.com/tyang816/MedChatZH
+    配套论文: https://pubmed.ncbi.nlm.nih.gov/38503097/
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2024
@@ -4933,7 +4949,11 @@ items:
     listing: weights
     weight_files: 2
   source_revision: 7f285beb0fdceb2c7358e1a27d43b1277c35d2ab
-  license_note: HF metadata for tyang816/MedChatZH lists apache-2.0. Check upstream terms separately.
+  license_note: Hugging Face metadata lists Apache-2.0. The authors’ GitHub notice limits the model, data and derivatives to non-commercial research. Confirm terms with the authors before reuse.
+  related_ids:
+  - medchatzh
+  - ds-medchatzh
+  summary_zh: 中医问诊模型权重，基于 Baichuan-7B。项目声明限非商业研究使用。
 - id: hf-baize
   name: 白泽 (Baize)
   type: model_hf

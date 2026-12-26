@@ -317,7 +317,7 @@
 - **TCMChat-dataset-600k 中药知识问答与推荐指令数据** · `文件可见` [[数据集](https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k)]
 - **中国药典指令数据集** · `文件可见` — 扁仓项目单列的药典任务目录，覆盖知识问答和处方书写。题目源自《中国药典》一部，原书和派生数据的使用条件需分别确认。 [[数据](https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM)] [[论文](https://arxiv.org/abs/2411.11027)]
 - **中医药指令数据集 ShenNong_TCM_Dataset** · `文件可见` [[数据集](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
-- **MedChatZH 中医问诊数据集** · `文件可见` [[代码](https://github.com/tyang816/MedChatZH)] [[数据集](https://huggingface.co/datasets/tyang816/MedChatZH)]
+- **MedChatZH 中医问诊数据集** · `文件可见` — 项目分别列出约 76.4 万条医学指令对话和 200 万条医学与通用混合对话。两组可能重合。项目声明限非商业研究使用。 [[代码](https://github.com/tyang816/MedChatZH)] [[数据集](https://huggingface.co/datasets/tyang816/MedChatZH)] [[配套论文](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
 - **中文医疗在线问诊数据集 ChatMed_Consult_Dataset（110,113 条）** · `文件可见` — 中文在线问诊数据，110,113 条。问题来自问诊网站，回答是 GPT-3.5 写的。 [[数据集](https://huggingface.co/datasets/michaelwzhu/ChatMed_Consult_Dataset)]
 - **CMtMedQA 仲景真实多轮医患对话（约 7 万条）** · `文件可见` [[数据集](https://huggingface.co/datasets/Suprit/CMtMedQA)]
 

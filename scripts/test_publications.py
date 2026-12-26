@@ -142,6 +142,20 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("4B-SFT", build_readme.quick_table(groups[0], 0)[2])
         self.assertIn("4B-SFT", build_readme.compact_model_links(model, "en"))
 
+    def test_consultation_paper_links_the_article_before_its_resources(self):
+        links = {key: f"https://example.org/{i}" for i, key in
+                 enumerate(("论文", "PubMed", "代码", "数据集", "模型"))}
+        paper = dict(paper_title="MedChatZH example", first_author="A", venue="Journal",
+                     year=2024, volume="1", article_number="12", links=links,
+                     summary_zh="问诊模型", summary_en="Consultation model")
+        for lang, summary in (("zh", "问诊模型"), ("en", "Consultation model")):
+            block = "\n".join(build_readme.consultation_paper(paper, lang))
+            self.assertIn("[MedChatZH example](https://example.org/0)", block)
+            self.assertIn(summary, block)
+            for url in links.values():
+                self.assertEqual(block.count(url), 1)
+            self.assertLess(block.index(links["论文"]), block.index(links["模型"]))
+
     def test_topic_views_retain_cross_category_studies(self):
         paper = dict(id="p", name="P", year=2010, type="resource", tags=["tongue", "pulse"],
                      links={"DOI": "https://doi.org/10.1234/abc"})

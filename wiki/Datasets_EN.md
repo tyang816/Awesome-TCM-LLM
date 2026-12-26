@@ -317,7 +317,7 @@ File counts include documentation, code and archives. A public listing may have 
 - **TCMChat-dataset-600k** · `files listed` — TCMChat herbal QA and recommendation instruction data (~600k). [[Dataset](https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k)]
 - **ChP-TCM** · `files listed` — A BianCang subdirectory for pharmacopoeia QA and prescription writing. Check rights to the source volume separately from derived tasks. [[Data](https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM)] [[Paper](https://arxiv.org/abs/2411.11027)]
 - **ShenNong_TCM_Dataset** · `files listed` — ShenNong TCM instruction dataset. [[Dataset](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
-- **MedChatZH** · `files listed` — MedChatZH TCM consultation dataset. [[Code](https://github.com/tyang816/MedChatZH)] [[Dataset](https://huggingface.co/datasets/tyang816/MedChatZH)]
+- **MedChatZH** · `files listed` — The authors describe 764k medical instruction dialogues and a 2M mixed set. The sets may overlap. The project notice limits use to non-commercial research. [[Code](https://github.com/tyang816/MedChatZH)] [[Dataset](https://huggingface.co/datasets/tyang816/MedChatZH)] [[Related paper](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
 - **ChatMed_Consult_Dataset** · `files listed` — Chinese online-consultation set of 110,113 pairs. The questions come from consultation sites and the answers were written by GPT-3.5. [[Dataset](https://huggingface.co/datasets/michaelwzhu/ChatMed_Consult_Dataset)]
 - **CMtMedQA** · `files listed` — ZhongJing real multi-turn doctor–patient dialogues (~70k). [[Dataset](https://huggingface.co/datasets/Suprit/CMtMedQA)]
 

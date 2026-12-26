@@ -1169,6 +1169,32 @@ def build_quick_find(buckets: dict[str, list[dict]]) -> str:
     return render_catalog_page(lines)
 
 
+def consultation_paper(entry: dict, lang: str) -> list[str]:
+    """Keep the publication separate from the model download in the task guide."""
+    zh = lang == "zh"
+    links = entry["links"]
+    labels = ("代码", "问诊数据", "模型权重") if zh else ("Code", "Dialogue data", "Weights")
+    resources = [f"[PubMed]({links['PubMed']})"]
+    resources.extend(f"[{label}]({links[key]})" for label, key in zip(labels, ("代码", "数据集", "模型")))
+    return [
+        "### 中医问诊模型如何训练？" if zh else "### How do you train a model for TCM consultations?",
+        "",
+        f"**[{entry['paper_title']}]({links['论文']})**",
+        "",
+        f"{entry['first_author']} et al. · *{entry['venue']}* · {entry['year']} · {entry['volume']}, {entry['article_number']}",
+        "",
+        entry["summary_zh" if zh else "summary_en"],
+        "",
+        " · ".join(resources),
+        "",
+        ("作者在项目中注明仅限非商业研究。Hugging Face 标注为 Apache-2.0，使用前请向作者确认。"
+         if zh else "The project limits use to non-commercial research. Hugging Face lists Apache-2.0. Check with the authors before reuse."),
+        "",
+        "### 其他研究任务" if zh else "### More research tasks",
+        "",
+    ]
+
+
 def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> list[str]:
     zh = lang == "zh"
     def t(cn, en):
@@ -1205,15 +1231,17 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
     jumps = [f"[{t(cn, en)} {len(group)}](wiki/Topics.md#catalog-topic-{i})"
              for i, ((_, cn, en), group) in enumerate(zip(RESEARCH_TOPICS, topic_groups(buckets)), 1)]
     lines += ["", t("**按研究方向**", "**Topics**") + " · " + " · ".join(jumps)]
-    lines.extend(["", t("分类有交叉。网站独立更新，部分详情需登录。下载前请核对原发布方的许可。",
-                         "Collections overlap. The website updates separately and some details require sign-in. Check each source license before reuse."), ""])
+    lines.extend(["", t("GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。",
+                         "Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in."),
+                  "", t("## 从研究任务入手", "## Start with a research task"), ""])
     index = catalog_index(buckets)
-    lines.extend([t("## 从研究任务入手", "## Start with a research task"), "",
+    if featured := index.get("medchatzh"):
+        lines.extend(consultation_paper(featured, lang))
+    lines.extend([
                   t("| 想做什么 | 模型或基准 | 代码和来源 |", "| Task | Model or benchmark | Code and sources |"),
                   "| --- | --- | --- |"])
     for key, cn, en in [
         ("biancang", "运行文本模型", "Run a text model"),
-        ("medchatzh", "研究多轮问诊", "Explore consultations"),
         ("shizhengpt", "分析图像与四诊信号", "Study images and signals"),
         ("lingdan-v2", "比较推理训练阶段", "Compare training stages"),
         ("tcm-ladder", "评测多模态问答", "Evaluate multimodal QA"),
