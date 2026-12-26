@@ -8513,3 +8513,12 @@ hkbu-smartphone-telehealth-thesis-2024:
   summary_en: Zhichun Wang studied smartphone tongue imaging for remote TCM services. HKBU lists Shi Ping Zhang as supervisor and 28 August 2024 as the award date.
   orgs_en:
   - Hong Kong Baptist University
+hf-zhongyi315:
+  title_en: zhongyi315
+  summary_en: A rank-16 LoRA update for TCM questions, pattern identification and formula analysis. It requires the matching DeepSeek-R1-Distill-Llama-8B base. No independent evaluation or redistribution licence was verified.
+paper-avdd-tcmi-2026:
+  title_en: 'When audio-visual deep learning meets TCM facial inspection: A novel depression detection method for Chinese population'
+  summary_en: This multimodal study combines features from facial regions with audio and video cues. Review cohort composition and splitting procedures before comparing results. The study does not support individual diagnosis.
+ds-avdd-tcmi:
+  title_en: AVDD-TCMI
+  summary_en: Project documentation lists 1,230 samples across hospital (282) and student (948) cohorts without a preset split. Check ethics approval, participant consent and safeguards for minors separately from copyright terms.

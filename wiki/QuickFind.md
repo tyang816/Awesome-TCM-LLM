@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（53）
+## 中医模型与权重（54）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -51,6 +51,7 @@
 | 2025 | TCM-m3 中医检索向量模型 | [模型](<https://huggingface.co/cduoduo/TCM-m3>) · [检索数据](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
 | 2025 | TCM-Rerank-v2-m3 中医检索重排序 | [模型](<https://huggingface.co/cduoduo/TCM-Rerank-v2-m3>) · [排序数据](<https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset>) |
 | 2025 | 中药植物图像分类 · 300 类 ResNet | [TCMP CLS](<https://huggingface.co/winycg/TCMP_CLS_MODEL>) · [TCM ResNet50d](<https://huggingface.co/winycg/TCM-resnet50d>) |
+| 2025 | zhongyi315 中医问答与辨证分析微调权重 · 增量权重 | [zhongyi315](<https://huggingface.co/yyxa9/zhongyi315>) |
 | 2025 | ShizhenGPT | [ShizhenGPT-7B-LLM](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-LLM>) · [ShizhenGPT-7B-VL](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-VL>) · [ShizhenGPT-7B-Omni](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni>) · [ShizhenGPT-32B-LLM](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-LLM>) · [ShizhenGPT-32B-VL](<https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-VL>) · [代码](<https://github.com/FreedomIntelligence/ShizhenGPT>) · [数据](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT>) · [论文](<https://aclanthology.org/2026.findings-emnlp.2037/>) |
 | 2025 | TCM-VisResolve (TCM-VR) | [模型](<https://huggingface.co/dylanyang963/TCM-VR>) · [论文](<https://doi.org/10.1109/BIBM66473.2025.11356679>) |
 | 2025 | ViTCM-LLM | [模型](<https://huggingface.co/Mark-CHAE/ViTCM-LLM>) · [代码](<https://github.com/jw-chae/ViTCM_LLM>) · [论文](<https://doi.org/10.1109/bibm66473.2025.11357113>) |
@@ -70,7 +71,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（61）
+## 附代码的研究（62）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -82,6 +83,7 @@
 | 2026 | LingLanMedBench（灵兰） | [代码](<https://github.com/TCMAI-BJTU/LingLan>) · [论文](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | Med-Bench-Arena | [代码](<https://github.com/pariskang/Med-Bench-Arena>) |
 | 2026 | MTCMB | [代码](<https://github.com/Wayyuanyuan/MTCMB>) · [论文](<https://doi.org/10.1038/s41597-026-07967-w>) |
+| 2026 | AVDD-TCMI 结合面部区域特征和声音的多模态研究 | [代码](<https://github.com/Mar-rill3/AVDD-TCMI>) · [数据](<https://github.com/Mar-rill3/AVDD-TCMI-dataset>) · [论文](<https://doi.org/10.1016/j.eswa.2026.132655>) |
 | 2026 | MFF-TDF 舌照与生理指标的多来源融合 | [代码](<https://github.com/MLDMXM2017/MFF-TDF>) · [论文](<https://doi.org/10.1016/j.jare.2025.10.003>) |
 | 2026 | 将韩医院电子病历转换到 OMOP CDM：方法与意义 | [代码](<https://github.com/ManYoungPark/KCDM_OMOP>) · [论文](<https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-026-03418-z>) |
 | 2026 | 11010tianyi/awesome-Traditional_Chinese_medicine | [代码](<https://github.com/11010tianyi/awesome-Traditional_Chinese_medicine>) |
@@ -140,7 +142,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（317）
+## 数据版本与访问（318）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -321,6 +323,7 @@
 | 2025 | 针灸知识图谱 · 文件可见 | [记录](<https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture>) · [出处](<https://doi.org/10.1093/jamia/ocaf179>) |
 | 2025 | 针刺提插与捻转的三维动作追踪数据 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | AcuSim · 10.5061/dryad.zs7h44jkz · 核对发布页 | [记录](<https://doi.org/10.1038/s41597-025-04934-9>) |
+| 2025 | AVDD-TCMI 面诊与音视频研究数据说明 · 4372c828 · 需核对同意和使用范围 | [记录](<https://github.com/Mar-rill3/AVDD-TCMI-dataset>) · [出处](<https://doi.org/10.1016/j.eswa.2026.132655>) |
 | 2025 | 白泽中医药问答语料库 V1–V3 · ba442936 · 文件可见 | [记录](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3>) · [版本](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/ba442936494d1fc680e20f63940928089d7a5ce5>) |
 | 2025 | 174 首经典方剂结构表与预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105>) · [出处](<https://doi.org/10.57760/sciencedb.25857>) |
 | 2025 | 中医妇科专科症状同义词表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ae0eabd45b64455bb55c2828fa158021>) · [出处](<https://doi.org/10.57760/sciencedb.25613>) |

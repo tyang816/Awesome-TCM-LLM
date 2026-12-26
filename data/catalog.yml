@@ -4298,9 +4298,10 @@ items:
     榜单: https://tcmladder.com
     论文: https://arxiv.org/abs/2505.24063
     正式发表: https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf
+    Xuqiang2026 镜像: https://huggingface.co/datasets/Xuqiang2026/TCM-Ladder
   type: dataset
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   hf_releases:
   - repo: timzzyus/TCM-Ladder
     revision: 4e875657f9ff650df432427221bb4f957e30b6f0
@@ -4308,6 +4309,17 @@ items:
     gated: false
     declared_license: cc-by-4.0
     listing: data-files
+  - repo: Xuqiang2026/TCM-Ladder
+    revision: 02676393365108c2d5af80524c3f03533dea29df
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: Xuqiang2026
+    matched_repo: timzzyus/TCM-Ladder
+    matched_revision: 4e875657f9ff650df432427221bb4f957e30b6f0
+    matched_data_files: 5
+    comparison: same-path-size-and-object-id
+    declared_license: cc-by-4.0
   source_revision: 4e875657f9ff650df432427221bb4f957e30b6f0
   license_note: HF metadata for timzzyus/TCM-Ladder lists cc-by-4.0. Check upstream terms separately.
   access: public-files
@@ -4349,10 +4361,11 @@ items:
   - multimodal
   links:
     数据集: https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark
+    aunaun 镜像: https://huggingface.co/datasets/aunaun/TCM-Vision
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   hf_releases:
   - repo: FreedomIntelligence/TCM-Vision-Benchmark
     revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
@@ -4360,6 +4373,17 @@ items:
     gated: false
     declared_license: apache-2.0
     listing: data-files
+  - repo: aunaun/TCM-Vision
+    revision: d12c5d7f243b442761c8836c9c86c26b88ef1422
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: aunaun
+    matched_repo: FreedomIntelligence/TCM-Vision-Benchmark
+    matched_revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
+    matched_data_files: 2
+    comparison: same-path-size-and-object-id
+    declared_license: apache-2.0
   source_revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
   license_note: HF metadata for FreedomIntelligence/TCM-Vision-Benchmark lists apache-2.0. Check upstream terms separately.
   access: public-files
@@ -4538,8 +4562,9 @@ items:
     配套模型: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model
     V2: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V2
     V1: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V1
+    Awwsomes 镜像: https://huggingface.co/datasets/Awwsomes/Baize-TCM-Corpus-for-Large-Language-Models-V3
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   hf_releases:
   - repo: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
     revision: ba442936494d1fc680e20f63940928089d7a5ce5
@@ -4565,6 +4590,17 @@ items:
     short_label: V1
     declared_license: apache-2.0
     reported_qa_pairs: 4735
+  - repo: Awwsomes/Baize-TCM-Corpus-for-Large-Language-Models-V3
+    revision: a61b32657601e924e3d2d0eae483e89cc0337664
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: Awwsomes
+    matched_repo: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
+    matched_revision: ba442936494d1fc680e20f63940928089d7a5ce5
+    matched_data_files: 2
+    comparison: same-path-size-and-object-id
+    declared_license: apache-2.0
   source_revision: ba442936494d1fc680e20f63940928089d7a5ce5
   license_note: The three dataset cards list Apache-2.0. Verify upstream licences and overlap independently.
   access: public-files
@@ -42572,8 +42608,9 @@ items:
   - herbal
   links:
     数据集: https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment
+    oo124 镜像: https://huggingface.co/datasets/oo124/Chinese-Herbal-Medicine-Sentiment
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: open
   verified_mirrors:
   - repo: oo124/Chinese-Herbal-Medicine-Sentiment
@@ -42591,6 +42628,17 @@ items:
     gated: false
     listing: data-files
     short_label: 原发布
+    declared_license: mit
+  - repo: oo124/Chinese-Herbal-Medicine-Sentiment
+    revision: ed31cab5e93155e7e1455a96e99579e2c0b29736
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: oo124
+    matched_repo: OpenModels/Chinese-Herbal-Medicine-Sentiment
+    matched_revision: 6b2b55d97dd3b99b917aa637da501357f7b8adc0
+    matched_data_files: 3
+    comparison: same-path-size-and-object-id
     declared_license: mit
   access_checked_at: '2026-12-26'
 - id: ds-structured-herbs-50
@@ -51733,3 +51781,93 @@ items:
   verified_at: '2026-12-27'
   authors:
   - Zhichun Wang
+- id: hf-zhongyi315
+  type: model_hf
+  name: zhongyi315
+  title_zh: zhongyi315 中医问答与辨证分析微调权重
+  section: Hugging Face 开源模型（精选）
+  year: 2025
+  date: 2025.03.15
+  venue: Hugging Face
+  orgs:
+  - yyxa9
+  source_revision: 6a2fa3df4c286fb4ac1936bb2d3af826b6d428ce
+  tags:
+  - model
+  - lora
+  - qa
+  summary_zh: 在 DeepSeek-R1-Distill-Llama-8B 上针对中医问答、辨证与方剂分析做的微调。这里只提供训练后变化的参数，使用时还需要原模型。未核实独立评测或权重再分发许可。
+  access: public-adapter
+  license_note: The model card does not specify a licence. Confirm permission for the fine-tuned parameters, base model and training material separately.
+  hf_releases:
+  - repo: yyxa9/zhongyi315
+    revision: 6a2fa3df4c286fb4ac1936bb2d3af826b6d428ce
+    checked_at: '2026-12-27'
+    gated: false
+    listing: adapter
+    weight_files: 1
+  base_model: unsloth/deepseek-r1-distill-llama-8b-unsloth-bnb-4bit
+  lora_rank: 16
+  links:
+    模型: https://huggingface.co/yyxa9/zhongyi315
+    LoRA: https://huggingface.co/yyxa9/zhongyi315/blob/6a2fa3df4c286fb4ac1936bb2d3af826b6d428ce/adapter_config.json
+  status: published
+  verified_at: '2026-12-27'
+- id: paper-avdd-tcmi-2026
+  type: resource
+  name: AVDD-TCMI 结合面部区域特征和声音的多模态研究
+  paper_title: 'When audio-visual deep learning meets TCM facial inspection: A novel depression detection method for Chinese population'
+  year: 2026
+  date: '2026.09'
+  venue: Expert Systems with Applications
+  volume: '326'
+  article_number: '132655'
+  authors:
+  - Jiayi Li
+  - Sitan Chen
+  - Jiajun Xu
+  - Xiaohua Lu
+  - Yadi He
+  - Linfeng Liu
+  first_author: Jiayi Li
+  tags:
+  - paper
+  - multimodal
+  - vision
+  doi: 10.1016/j.eswa.2026.132655
+  related_ids:
+  - ds-avdd-tcmi
+  links:
+    DOI: https://doi.org/10.1016/j.eswa.2026.132655
+    ScienceDirect: https://www.sciencedirect.com/science/article/pii/S095741742601568X
+    代码: https://github.com/Mar-rill3/AVDD-TCMI
+    数据集: https://github.com/Mar-rill3/AVDD-TCMI-dataset
+  summary_zh: 研究把中医面诊关注的区域与音频、视频特征放在一起分析。读结果时要分开看医院样本和学生样本的来源及划分方法，研究结果不能用于个人诊断。
+  license_note: Bibliographic metadata and links only. Confirm article, code and data rights separately.
+  status: published
+  verified_at: '2026-12-27'
+- id: ds-avdd-tcmi
+  type: dataset
+  name: AVDD-TCMI
+  title_zh: AVDD-TCMI 面诊与音视频研究数据说明
+  section: 评测基准
+  year: 2025
+  year_basis: 项目特征文件目录的更新年份，期刊卷期为 2026 年
+  tags:
+  - dataset
+  - multimodal
+  - vision
+  summary_zh: 项目说明列出 1,230 份样本，医院组 282 份、学生组 948 份，未预先划定训练集和测试集。涉及未成年人和敏感健康信息，使用前需另核实伦理审查、同意范围和数据保护要求。
+  links:
+    项目: https://github.com/Mar-rill3/AVDD-TCMI-dataset
+    代码: https://github.com/Mar-rill3/AVDD-TCMI
+    论文: https://doi.org/10.1016/j.eswa.2026.132655
+  source_revision: 4372c82805c65a7646377abc1c54ff53395023e3
+  access: public-files-with-documented-ethics-gaps
+  access_checked_at: '2026-12-27'
+  reported_samples: 1230
+  related_ids:
+  - paper-avdd-tcmi-2026
+  license_note: The hosting card lists CC BY-NC 4.0. This does not establish permission to process sensitive information or data about minors. Only public project documentation and the paper are linked. No individual data were examined.
+  status: published
+  verified_at: '2026-12-27'
