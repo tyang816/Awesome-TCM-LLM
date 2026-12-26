@@ -37,6 +37,18 @@ class PaperIdentityTests(unittest.TestCase):
         chained = dict(self.legacy, id="other", same_publication_as="old")
         self.assertTrue(self.errors(self.paper, alias, chained))
 
+    def test_retracted_item_not_listed_or_reimported(self):
+        withdrawn = dict(self.paper, status="archived", retraction_doi="10.1234/notice",
+                         links={"撤稿通知": "https://doi.org/10.1234/notice"}, verified_at="2026-01-01")
+        self.assertEqual(self.errors(withdrawn), [])
+        self.assertEqual(build_readme.classify_items([withdrawn]), {})
+        self.assertEqual(build_readme.export_json({"items": [withdrawn]})["items"], [])
+        self.assertTrue(self.errors(self.legacy, withdrawn))
+        self.assertTrue(self.errors(dict(withdrawn, status="published")))
+        self.assertTrue(self.errors(dict(withdrawn, links={})))
+        self.assertTrue(self.errors(dict(withdrawn, retraction_doi="10.1234/abc",
+                                         links={"撤稿通知": "https://doi.org/10.1234/abc"})))
+
     def test_unrelated_links_and_resource_types(self):
         correction = dict(self.legacy, links={"更正": "https://doi.org/10.1234/abc"})
         for other in (correction, dict(self.legacy, type="dataset"),

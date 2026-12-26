@@ -2031,7 +2031,8 @@ icd11-tm-snomed:
 shanghan-kg:
   summary_en: Constructs a knowledge graph of the Treatise on Febrile Diseases and reports an application.
 shanghan-tinybert:
-  summary_en: Classifies the intent of questions about the Treatise on Febrile Diseases with a TinyBERT and convolutional network.
+  summary_en: The study uses TinyBERT and a convolutional network to classify questions about the text. Read it with the December 2026 corrigendum.
+  name_en: Intent classification for questions on the Treatise on Febrile Diseases
 face-rx-conv:
   summary_en: A convolutional model that builds an herbal prescription from multi-scale facial features, rather than from symptoms alone.
 face-tongue-dm:
@@ -6255,7 +6256,8 @@ paper-integrated-serum-pharmacochemistry-network-pharm-2026-e79bcccd: 'Journal o
 paper-efficacy-of-acupuncture-as-an-adjunctive-treatme-2024-a7768deb: 'BMC Complementary Medicine and Therapies (2024.03.07, OA) TCM study: Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol.'
 paper-a-randomized-controlled-clinical-trial-of-combin-2019-9348e66d: 'Evidence-Based Complementary and Alternative Medicine (2019.01.06, OA) TCM study: A Randomized, Controlled Clinical Trial of Combining Therapy with Traditional Chinese Medicine-Based Psychotherapy and Chinese Herbal Medicine for Menopausal Women with Moderate to Serious Mood Disorder.'
 paper-mining-important-herb-combinations-of-traditiona-2022-2d48ade4: 'Evidence-Based Complementary and Alternative Medicine (2022.03.22, OA) TCM study: Mining Important Herb Combinations of Traditional Chinese Medicine against Hypertension Based on the Symptom-Herb Network Combined with Network Pharmacology.'
-paper-the-effect-of-tcm-syndrome-type-and-western-medi-2022-c94b2f67: 'Evidence-Based Complementary and Alternative Medicine (2022.07.22, OA) TCM study: The Effect of TCM Syndrome Type and Western Medicine Detection on Patients with Hypertension and Diabetes Mellitus.'
+paper-the-effect-of-tcm-syndrome-type-and-western-medi-2022-c94b2f67:
+  summary_en: Retracted in June 2023. Archived solely to track the notice and prevent reimport.
 paper-analysis-of-factors-influencing-hospitalization-2024-6dbd9dbd: 'BMC Health Services Research (2024.05.09, OA) TCM study: Analysis of factors influencing hospitalization cost of patients with distal radius fractures: an empirical study based on public traditional Chinese medicine hospitals in two cities, China.'
 paper-from-evidence-based-traditional-chinese-medicine-2023-9b537642: 'Guidelines and Standards of Chinese Medicine (2023.10) TCM study: From evidence-based traditional Chinese medicine to digital-intelligent traditional Chinese medicine: a focus on standards evaluating the clinical efficacy of traditional Chinese medicine.'
 paper-top-10-academic-advances-in-traditional-chinese-2026-8a357ffa: 'Science of Traditional Chinese Medicine (2026.06.17) TCM study: Top 10 academic advances in traditional Chinese medicine in 2025.'

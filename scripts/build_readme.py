@@ -61,6 +61,9 @@ SECTION_EN = {
 
 LINK_LABEL_EN = {
     "论文": "Paper",
+    "更正": "Correction",
+    "补充材料": "Supplement",
+    "发布页": "Repository",
     "代码": "Code",
     "灵丹代码": "Lingdan code",
     "模型": "Model",

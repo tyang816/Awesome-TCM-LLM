@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 648 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+共 647 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
 [Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
 
@@ -272,7 +272,7 @@
 - [*Frontiers of Information Technology & Electronic Engineering*] **知识引导的中医荐药（FITEE）** 用典籍和处方抽出的症状–草药知识图谱做图注意力表示，并在预测层加入方剂学信息。 [[DOI](https://doi.org/10.1631/FITEE.2200662)]
 - [*IEEE ICIEA*] **温病文献的 BERT 命名实体识别** 用 BERT 识别中医温病文献中的命名实体。 [[DOI](https://doi.org/10.1109/iciea58696.2023.10241595)]
 - [*计算机科学与探索*] **大模型融合知识图谱问答系统** LLM 与知识图谱深度融合的中医药方剂垂直领域问答系统 [天津大学] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2308070)]
-- [*Computers in Biology and Medicine*] **《伤寒论》问题意图分类（TinyBERT-CNN）** 用 TinyBERT 和卷积神经网络融合，对《伤寒论》里的问题做意图分类。 [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107075)]
+- [*Computers in Biology and Medicine*] **《伤寒论》问题意图分类（TinyBERT-CNN）** 研究用 TinyBERT 和卷积网络判断读者对《伤寒论》提出的问题属于哪一类。期刊于 2026 年 12 月发布勘误，引用时请一并核对。 [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107075)] [[更正](https://doi.org/10.1016/j.compbiomed.2026.112150)]
 - [*Front Pharmacol*] **糖尿病肾病中医知识图谱如何对照指南与临床记录** 研究合并诊疗指南和真实世界临床资料，从图谱中查找已有知识与临床记录之间的联系。 [[DOI](https://doi.org/10.3389/fphar.2023.1147677)] [[Europe PMC](https://europepmc.org/article/MED/37324451)]
 - [*世界科学技术-中医药现代化*] **MMKGQA（海洋中药知识图谱问答）** 以细粒度海洋中药图谱 MMKG 为库，用 Aho-Corasick 与 Word2Vec 做实体识别和问题分类，建成 MMKGQA。问卷调查语料上平均精确率 97.93%、召回率 83.41%、F1 89.10%。不是大语言模型系统。 [南京中医药大学人工智能与信息技术学院] [[DOI](https://doi.org/10.11842/wst.20220514002)]
 
@@ -700,12 +700,12 @@ NER、关系抽取、BERT 类编码器
 
 <a name="catalog-topic-9"></a>
 
-## 更早的工作（180）
+## 更早的工作（179）
 
 专家系统、舌脉、本体、早期编码器
 
 <details>
-<summary>2020–2022 · 76</summary>
+<summary>2020–2022 · 75</summary>
 
 - [*Discover Applied Sciences*] **Mathematical modeling of Chinese medicine by complex-valued five-agent network** 复值五智能体网络统一阴阳互补与五行反馈的线性代数表述。 [National Cheng Kung University] [[DOI](https://doi.org/10.1007/s42452-025-06602-4)]
 - [*Lv Q et al., *Signal Transduct Target Ther* 8(1):127*] **TCMBank** TCMBank（platform阶段历史锚点） [中山大学，澳门科技大学] [[DOI](https://doi.org/10.1038/s41392-023-01339-1)]
@@ -716,7 +716,6 @@ NER、关系抽取、BERT 类编码器
 - [*Frontiers in Oncology*] **机器学习预后模型：中药对Ⅰ–Ⅲ期结直肠癌复发转移的影响** Tang、Gao 共同第一，Yang 通讯。回顾性纳入 558 例根治术后Ⅰ–Ⅲ期结直肠癌患者，比较四种机器学习方法对 3 年和 5 年复发转移的内部验证表现，并加入中药干预和证型。代码印在 Gitee。5 年干预模型的正文与表 3 数字不一致。许可为 CC BY。 [中国中医科学院西苑医院肿瘤科，百度智能城市事业部] [[DOI](https://doi.org/10.3389/fonc.2022.1044344)] [[论文](https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.1044344/full)] [[代码](https://gitee.com/doctortangmo/TCM-CRC-prognostic-model)]
 - [*Frontiers in Pharmacology*] **双路径体外试验评价中药注射剂线粒体毒性** Shen、Feng 通讯、Ma 通讯等用 HepG2 葡萄糖／半乳糖三磷酸腺苷试验和 HCT116 呼吸缺陷细胞增殖试验，筛查 35 种中药注射剂。喜炎平、灯盏花素、双黄连和茵栀黄达到作者设定的线粒体毒性标准，并提示芦丁、黄芩苷、野黄芩苷和连翘苷为候选成分。这是体外筛查，不是临床试验。许可为 CC BY。 [澳门科技大学中药质量研究国家重点实验室，五邑大学生物科技与健康学院，中国药科大学生命科学与技术学院] [[DOI](https://doi.org/10.3389/fphar.2022.1039235)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.1039235/full)]
 - [*Frontiers in Pharmacology*] **结构–活性与机器学习识别潜在保肝中药** He、Xie 通讯、Wang 通讯等用机器学习预测中药成分的保肝活性，并结合功效类别和药性聚类提出 12 味潜在保肝中药。投票模型在 178 个化合物的测试集上准确率为 0.871。12 味中有 9 味已有动物或细胞实验文献支持。这是计算预测和文献核对，不是新的临床试验。许可为 CC BY。 [湖州师范学院医学院，湖州市中心医院，湖州学院理工学部，新疆维吾尔自治区中药民族药研究所，浙江药科职业大学中医学院] [[DOI](https://doi.org/10.3389/fphar.2022.969979)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.969979/full)]
-- [*Evidence-Based Complementary and Alternative Medicine*] **The Effect of TCM Syndrome Type and Western Medicine Detection on Patients with Hypertension and Diabetes Mellitus** Ruqin Chen、Min Zhang、Yanqing Zhang 等于 2022.07.22 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“The Effect of TCM Syndrome Type and Western Medicine De… [Department of Traditional Chinese Medicine, Guangdong Second Provincial General Hospital, Guangzhou 510317, China] [[DOI](https://doi.org/10.1155/2022/2430806)] [[PDF](http://downloads.hindawi.com/journals/ecam/2022/2430806.pdf)]
 - [*Chinese Medicine*] **用人工智能筛选中西药联用中的肝毒性化合物** Chen、Zhao 通讯、Shang 通讯等收集 2035 个化合物，比较九种机器学习和深度信念网络，用于筛选中西药联用中单个化合物的肝毒性。随机森林训练集准确率 0.838，测试集为 0.767；深度信念网络测试集准确率 82.2%。数据需向作者索取，未见代码。许可为 CC BY 4.0。 [北京中医药大学东直门医院，复旦大学计算机科学技术学院，中国中医科学院临床基础医学研究所] [[DOI](https://doi.org/10.1186/s13020-022-00617-4)] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-022-00617-4)]
 - [*Evidence-Based Complementary and Alternative Medicine*] **Mining Important Herb Combinations of Traditional Chinese Medicine against Hypertension Based on the Symptom-Herb Network Combined with Network Pharmacology** Zhenhai Sun、Yunsheng Xu、Wenrong An、Siling Bi、Sai Xu、Rui Zhang等 等于 2022.03.22 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“Mining Important Herb Combi… [Shandong University of Traditional Chinese Medicine, Jinan, China，The Second Hospital, Shandong University of Traditional Chinese Medicine, Jinan, China] [[DOI](https://doi.org/10.1155/2022/5850899)] [[PDF](http://downloads.hindawi.com/journals/ecam/2022/5850899.pdf)]
 - [*Engineering*] **利用证候要素架构中医人工智能诊疗模型（观点评论）** 王阶、段练、李洪峥、刘金垒、陈恒文。发表于 Engineering 2022 年 8 卷第 1 期的 Views & Comments 短文，主张以证候要素为枢纽，用规则集成、指南症状积分、图卷积知识图谱和小样本数据构建中医人工智能诊疗模型，并以冠心病八大证候要素为例。这不是系统评价，也没有报告训练集例数或测试准确率。许可为 CC BY-NC-ND 4.0。 [中国中医科学院广安门医院] [[DOI](https://doi.org/10.1016/j.eng.2021.06.014)] [[论文](https://www.engineering.org.cn/engi/CN/10.1016/j.eng.2021.06.014)]

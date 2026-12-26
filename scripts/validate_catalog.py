@@ -97,12 +97,28 @@ def publication_doi(item: dict) -> str:
 
 def validate_publications(items: list[dict], errors: list[str]) -> None:
     """Keep old IDs resolvable, but require one public listing per paper DOI."""
+    # An archived withdrawal remains a guard against adding the paper again under a new ID.
+    blocked = {}
+    for item in items:
+        if "retraction_doi" not in item:
+            continue
+        item_id = item.get("id")
+        doi = publication_doi(item)
+        notice = item["retraction_doi"]
+        if (item.get("status") != "archived" or not doi or not isinstance(notice, str)
+                or not re.fullmatch(r"10\.\d{4,9}/\S+", notice) or notice.casefold() == doi
+                or (item.get("links") or {}).get("撤稿通知") != f"https://doi.org/{notice}"):
+            errors.append(f"{item_id}: retraction requires archive status and a separate notice DOI and link")
+        elif doi:
+            blocked[doi] = item_id
     public = build_readme.published(items)
     by_id = {item["id"]: item for item in public if item.get("id")}
     seen = {}
     for item in public:
         item_id = item.get("id")
         doi = publication_doi(item)
+        if doi in blocked:
+            errors.append(f"{item_id}: retracted DOI {doi} already archived as {blocked[doi]}")
         if "same_publication_as" in item:
             ref = item["same_publication_as"]
             target = by_id.get(ref) if isinstance(ref, str) else None

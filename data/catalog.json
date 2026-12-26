@@ -15195,15 +15195,18 @@
       "type": "resource",
       "year": 2023,
       "venue": "Computers in Biology and Medicine",
-      "summary_zh": "用 TinyBERT 和卷积神经网络融合，对《伤寒论》里的问题做意图分类。",
+      "summary_zh": "研究用 TinyBERT 和卷积网络判断读者对《伤寒论》提出的问题属于哪一类。期刊于 2026 年 12 月发布勘误，引用时请一并核对。",
       "tags": [
         "kg"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1016/j.compbiomed.2023.107075"
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2023.107075",
+        "更正": "https://doi.org/10.1016/j.compbiomed.2026.112150"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26",
+      "doi": "10.1016/j.compbiomed.2023.107075",
+      "license_note": "Bibliographic links only. Check Elsevier terms separately for each publication."
     },
     {
       "id": "face-rx-conv",
@@ -42655,29 +42658,6 @@
         "The Second Hospital, Shandong University of Traditional Chinese Medicine, Jinan, China"
       ],
       "summary_zh": "Zhenhai Sun、Yunsheng Xu、Wenrong An、Siling Bi、Sai Xu、Rui Zhang等 等于 2022.03.22 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“Mining Important Herb Combinations of Traditional Chinese Medicine against Hypertension Based on the Symptom-Herb Network Combined with Network Pharmacology”展开系统研究与分析。"
-    },
-    {
-      "id": "paper-the-effect-of-tcm-syndrome-type-and-western-medi-2022-c94b2f67",
-      "name": "The Effect of TCM Syndrome Type and Western Medicine Detection on Patients with Hypertension and Diabetes Mellitus",
-      "type": "resource",
-      "year": 2022,
-      "tags": [
-        "paper",
-        "syndrome"
-      ],
-      "links": {
-        "DOI": "https://doi.org/10.1155/2022/2430806",
-        "PDF": "http://downloads.hindawi.com/journals/ecam/2022/2430806.pdf"
-      },
-      "status": "published",
-      "verified_at": "2026-12-21",
-      "date": "2022.07.22",
-      "doi": "10.1155/2022/2430806",
-      "venue": "Evidence-Based Complementary and Alternative Medicine",
-      "orgs": [
-        "Department of Traditional Chinese Medicine, Guangdong Second Provincial General Hospital, Guangzhou 510317, China"
-      ],
-      "summary_zh": "Ruqin Chen、Min Zhang、Yanqing Zhang 等于 2022.07.22 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“The Effect of TCM Syndrome Type and Western Medicine Detection on Patients with Hypertension and Diabetes Mellitus”展开系统研究与分析。"
     },
     {
       "id": "paper-analysis-of-factors-influencing-hospitalization-2024-6dbd9dbd",

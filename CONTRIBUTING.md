@@ -50,6 +50,8 @@ Wiki 手写页（导航、选型、分类法）在 [`wiki/`](wiki/)；如何发�
 
 历史记录确需保留两个 ID 时，在旧条目上用 `same_publication_as` 指向另一条已发布且 DOI 相同的主记录。分类页只列主记录，JSON 保留两个 ID。按论文统计时请排除带有该字段的记录。没有 DOI 的稿件仍需按题名、作者和版本人工核对。
 
+核查出版状态时，先对照期刊或文献库里的原文和通知，确认两边的 DOI 或 PMID 指向同一篇论文。已更正的论文保留原 ID，在 `links.更正` 列出通知，说明读者应一并查看。已经撤稿的论文保留原 DOI，设置 `status` 为 `archived`，用 `retraction_doi` 和 `links.撤稿通知` 记录正式通知，去掉全文下载链接。构建时会排除归档项目，校验时会拦截同一 DOI 的重复收录。
+
 ## 链接要求
 
 - 优先 DOI / 官方仓库 / Hugging Face 规范 URL。官网挂了仍应收：`tags` 加 `dead-site`，历史入口用 `原网站`；门户在但核心功能不通加 `site-issue`。核验链用论文 / DOI / 镜像。专利用 Google Patents（CN / US / EP / WO / JP / KR 等），`venue` 写公开号（授权件优先 `…B`）。全球补漏可用 `python3 scripts/search_patents_bq.py`（需 `gcloud auth login`，查 `patents-public-data`）。

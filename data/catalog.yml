@@ -11647,13 +11647,16 @@ items:
   type: resource
   year: 2023
   venue: Computers in Biology and Medicine
-  summary_zh: 用 TinyBERT 和卷积神经网络融合，对《伤寒论》里的问题做意图分类。
+  summary_zh: 研究用 TinyBERT 和卷积网络判断读者对《伤寒论》提出的问题属于哪一类。期刊于 2026 年 12 月发布勘误，引用时请一并核对。
   tags:
   - kg
   links:
     DOI: https://doi.org/10.1016/j.compbiomed.2023.107075
+    更正: https://doi.org/10.1016/j.compbiomed.2026.112150
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-26'
+  doi: 10.1016/j.compbiomed.2023.107075
+  license_note: Bibliographic links only. Check Elsevier terms separately for each publication.
 - id: face-rx-conv
   name: 由多尺度面容生成中药处方
   type: resource
@@ -32722,15 +32725,16 @@ items:
   - syndrome
   links:
     DOI: https://doi.org/10.1155/2022/2430806
-    PDF: http://downloads.hindawi.com/journals/ecam/2022/2430806.pdf
-  status: published
-  verified_at: '2026-12-21'
+    撤稿通知: https://doi.org/10.1155/2023/9853058
+  status: archived
+  verified_at: '2026-12-26'
   date: 2022.07.22
   doi: 10.1155/2022/2430806
   venue: Evidence-Based Complementary and Alternative Medicine
   orgs:
   - Department of Traditional Chinese Medicine, Guangdong Second Provincial General Hospital, Guangzhou 510317, China
-  summary_zh: Ruqin Chen、Min Zhang、Yanqing Zhang 等于 2022.07.22 发表在 Evidence-Based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“The Effect of TCM Syndrome Type and Western Medicine Detection on Patients with Hypertension and Diabetes Mellitus”展开系统研究与分析。
+  summary_zh: 期刊于 2023 年 6 月发布撤稿通知。此记录仅用于核对原文和避免重复收录。
+  retraction_doi: 10.1155/2023/9853058
 - id: paper-analysis-of-factors-influencing-hospitalization-2024-6dbd9dbd
   name: 'Analysis of factors influencing hospitalization cost of patients with distal radius fractures: an empirical study based on public traditional Chinese medicine hospitals in two cities, China'
   type: resource
