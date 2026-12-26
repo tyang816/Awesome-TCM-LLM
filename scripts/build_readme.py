@@ -492,6 +492,25 @@ def display_name(entry: dict, lang: str) -> str:
     return entry.get("title_zh") or entry.get("name", "")
 
 
+def supervision_link(entry: dict) -> str:
+    url = entry["supervision_source"]
+    page = entry.get("supervision_source_page")
+    return f"{url.partition('#')[0]}#page={page}" if page else url
+
+
+def supervision_label(entry: dict, lang: str) -> str:
+    level = entry["supervision_level"]
+    zh = lang == "zh"
+    labels = {"masters": "硕导", "doctoral": "博导"} if zh else {"masters": "Master’s", "doctoral": "Doctoral"}
+    parts = [labels[level]]
+    if year := entry.get("supervision_source_year"):
+        parts.append(f"{year} 年资料" if zh else f"{year} source")
+    if page := entry.get("supervision_source_page"):
+        parts.append(f"第 {page} 页" if zh else f"p. {page}")
+    parts.append(("核查 " if zh else "checked ") + str(entry["supervision_checked_at"]))
+    return " · ".join(parts)
+
+
 def format_resource_line(entry: dict, lang: str) -> str:
     bits = ["-"]
     if entry.get("venue"):
@@ -506,9 +525,8 @@ def format_resource_line(entry: dict, lang: str) -> str:
     if orgs:
         sep = ", " if lang == "en" else "，"
         bits.append(f"[{sep.join(orgs)}]")
-    if level := entry.get("supervision_level"):
-        label = {"masters": "硕导", "doctoral": "博导"}[level] if lang == "zh" else level
-        bits.append(f"[{label} · {entry['supervision_checked_at']}]({entry['supervision_source']})")
+    if entry.get("supervision_level"):
+        bits.append(f"[{supervision_label(entry, lang)}]({supervision_link(entry)})")
     if family := entry.get("patent_family_id"):
         bits.append(f"同族 {family}" if lang == "zh" else f"Family {family}")
     return " ".join(bits) + format_links(entry.get("links"), lang)
@@ -2188,7 +2206,7 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
         f"共 {len(people)} 份人物档案。已单列 {doctorate + masters} 份校方导师依据，"
         f"其中博士生导师 {doctorate} 份、硕士生导师 {masters} 份。每人只列一个核到的层次，可能还具备其他资格。",
         "",
-        "点击下表姓名查看导师依据。机构按人物档案归类，实际招生单位可能不同。历史资料不代表当前在岗或当年有招生名额。",
+        "点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。",
         "",
         "<details>",
         f"<summary>按地区和机构查看 {doctorate + masters} 份导师依据 · Doctoral and master’s supervision</summary>",
@@ -2200,7 +2218,7 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
         for unit, members in sorted(grouped[region].items()):
             cells = []
             for level in ("doctoral", "masters"):
-                names = [f"[{x['name']}]({x['supervision_source']})"
+                names = [f"[{x['name']}]({supervision_link(x)})"
                          for x in sorted(members, key=lambda row: row["name"])
                          if x.get("supervision_level") == level]
                 cells.append(" · ".join(names))

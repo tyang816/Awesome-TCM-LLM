@@ -286,6 +286,8 @@ def main() -> int:
         if item.get("supervision_level"):
             if item.get("type") != "person" or item.get("supervision_source") not in (item.get("links") or {}).values():
                 errors.append(f"{item.get('id')}: supervision evidence must reference a linked academic profile")
+            if item.get("supervision_source_page") and not urlsplit(str(item.get("supervision_source"))).path.lower().endswith(".pdf"):
+                errors.append(f"{item.get('id')}: supervision page numbers must reference a PDF")
         section = item.get("section")
         if section and section not in ALLOWED_SECTIONS:
             errors.append(f"{item.get('id')}: unsupported section {section!r}")

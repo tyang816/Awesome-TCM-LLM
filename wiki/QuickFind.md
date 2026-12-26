@@ -130,7 +130,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（228）
+## 数据版本与访问（229）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -203,6 +203,7 @@
 | 2026 | 中药多语名称与属性对照样本（50 条） · 1a72c31b · 仅样本或子集 | [记录](<https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample>) |
 | 2026 | 肿瘤研究使用的中医证候积分表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=e26b47dcf53242689e511de2a037544c>) · [出处](<https://doi.org/10.57760/sciencedb.xbyxb.00200>) |
 | 2026 | Tao-Shanghan-Corpus · 10.5281/zenodo.21889089 · 文件可见 | [记录](<https://zenodo.org/records/21889089>) · [出处](<https://doi.org/10.5281/zenodo.21889089>) |
+| 2026 | TCM-3CEval 核心知识·经典理解·临床决策三轴评测 · 访问受限 | [记录](<https://arxiv.org/abs/2503.07041>) · [出处](<https://doi.org/10.1038/s43856-026-01631-5>) |
 | 2026 | TCM Ancient-to-Modern Open Metadata · fb3e8204 · 说明与示例 | [记录](<https://huggingface.co/datasets/xs12345/TCM-Ancient-Modern-Open>) |
 | 2026 | TCM-Andrology-EMR · 67bbf081 · 注意伦理限制 | [记录](<https://huggingface.co/datasets/johnson/TCM-Andrology-EMR>) |
 | 2026 | TCM-AQA61 / CME-AQA 针灸推拿动作质量评估 · 公开下载 | [记录](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) · [出处](<https://arxiv.org/abs/2606.28104>) |

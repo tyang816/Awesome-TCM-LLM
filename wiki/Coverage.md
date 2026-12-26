@@ -13,10 +13,10 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 305 | 获取条件 Access 228 · 许可备注 Licence notes 227 | 缺访问说明 77 · 缺许可备注 78 |
+| [数据 · Data](Datasets.md) | 305 | 获取条件 Access 229 · 许可备注 Licence notes 228 | 缺访问说明 76 · 缺许可备注 77 |
 | [模型与产品 · Models](Models.md) | 144 | HF 目录 38 条，38 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 156 | 同族号 155 | 族号待查 1 |
-| [人物 · People](People.md) | 584 | 单列校方导师依据 191 | 按年度核招生目录及团队变动 |
+| [人物 · People](People.md) | 597 | 单列校方导师依据 263 | 按年度核招生目录及团队变动 |
 | [论文与工具 · Studies and tools](Papers.md) | 812 | 附代码 56 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 227 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 155 patents. 191 profiles have separate supervision evidence. 38 of 38 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 155 patents. 263 profiles have separate supervision evidence. 38 of 38 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -52,12 +52,12 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 86 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 85 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-86 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+85 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 69</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 68</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
@@ -81,7 +81,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [中成药公开数据集（RAG-CPMF）](<https://gitee.com/tcmdoc/cpm>) | `ds-cpm` |
 | [MetaAcuPoint](<https://doi.org/10.3390/healthcare13233093>) | `ds-metaacupoint` |
 | [NPASS](<https://bidd.group/NPASS/>) | `ds-npass` |
-| [TCM-3CEval 核心知识·经典理解·临床决策三轴评测](<https://arxiv.org/abs/2503.07041>) | `ds-tcm-3c` |
 | [TCM-5CEval 五维中医深度评测](<https://arxiv.org/abs/2511.13169>) | `ds-tcm-5c` |
 | [TCM-Eval 动态可扩展中医评测基准](<https://arxiv.org/abs/2511.07148>) | `ds-tcm-eval` |
 | [传统方剂—疾病关系标注语料](<https://doi.org/10.1038/s41597-025-04377-2>) | `ds-tf-disease-corpus` |

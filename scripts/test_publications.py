@@ -156,6 +156,16 @@ class QuickFindTests(unittest.TestCase):
                 self.assertEqual(block.count(url), 1)
             self.assertLess(block.index(links["论文"]), block.index(links["模型"]))
 
+    def test_supervision_evidence_preserves_year_page_and_check_date(self):
+        entry = dict(supervision_source="https://example.org/list.pdf?v=1#old",
+                     supervision_level="doctoral", supervision_source_page=7,
+                     supervision_source_year=2027, supervision_checked_at="2026-12-26")
+        self.assertEqual(build_readme.supervision_link(entry), "https://example.org/list.pdf?v=1#page=7")
+        self.assertIn("2027 年资料 · 第 7 页 · 核查 2026-12-26", build_readme.supervision_label(entry, "zh"))
+        self.assertIn("2027 source · p. 7 · checked 2026-12-26", build_readme.supervision_label(entry, "en"))
+        profile = {"supervision_source": "https://example.org/team#person"}
+        self.assertEqual(build_readme.supervision_link(profile), profile["supervision_source"])
+
     def test_topic_views_retain_cross_category_studies(self):
         paper = dict(id="p", name="P", year=2010, type="resource", tags=["tongue", "pulse"],
                      links={"DOI": "https://doi.org/10.1234/abc"})

@@ -998,15 +998,23 @@ items:
   name: TCM-3CEval
   year: 2026
   venue: Communications Medicine
-  summary_zh: 中医大模型三轴评测（核心知识、经典理解、临床决策）
+  summary_zh: 研究用 450 个评测项目比较 8 种模型，并邀请中医药研究生参与对照。分别检查基础知识、经典理解和临床决策，也测试改变选项顺序后的回答是否一致。
   tags:
   - benchmark
   links:
     论文: https://arxiv.org/abs/2503.07041
     正式发表: https://doi.org/10.1038/s43856-026-01631-5
+    校方报道: https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13392112/
+    评测: https://medbench.opencompass.org.cn/track
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42120739/
   type: resource
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  doi: 10.1038/s43856-026-01631-5
+  related_ids:
+  - ds-tcm-3c
+  - person-tang-wenchao
 - id: tcm-5ceval
   name: TCM-5CEval
   year: 2025
@@ -3906,16 +3914,28 @@ items:
   name: TCM-3CEval
   section: 评测基准
   title_zh: TCM-3CEval 核心知识·经典理解·临床决策三轴评测
-  summary_zh: TCM-3CEval 核心知识·经典理解·临床决策三轴评测
+  summary_zh: 正式论文列出 450 个项目，涵盖基础知识、经典理解和临床决策。可在 MedBench 查评测入口。获取数据需联系平台团队或通讯作者，处理与计分脚本可另行申请。
   tags:
   - benchmark
   links:
     论文: https://arxiv.org/abs/2503.07041
+    正式发表: https://doi.org/10.1038/s43856-026-01631-5
+    获取说明: https://pmc.ncbi.nlm.nih.gov/articles/PMC13392112/
+    评测: https://medbench.opencompass.org.cn/track
+    团队说明: https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm
   type: dataset
-  year: 2025
-  venue: arXiv
+  year: 2026
+  venue: Communications Medicine
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  access: restricted
+  access_checked_at: '2026-12-26'
+  year_basis: 正式发表年份，预印本发布于 2025 年
+  first_published_year: 2025
+  license_note: The paper directs data requests to MedBench or the corresponding author. Processing and scoring scripts are available on reasonable request. No blanket redistribution licence confirmed.
+  related_ids:
+  - tcm-3ceval
+  - person-tang-wenchao
 - id: ds-tcm-5c
   name: TCM-5CEval
   section: 评测基准
@@ -15263,11 +15283,14 @@ items:
   links:
     主页: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/584c26a2af124c56841daf796c2d24c4.htm
     招生: https://shengming.bucm.edu.cn/docs/2026-03/094923d029c745a7aa5b3f7493ee8d2c.pdf
+    2027 招生目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
   status: published
   verified_at: '2026-12-26'
   supervision_level: doctoral
-  supervision_source: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/584c26a2af124c56841daf796c2d24c4.htm
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
   supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 8
 - id: person-guo-jincheng
   name: 郭津丞
   type: person
@@ -15282,11 +15305,14 @@ items:
   links:
     主页: https://jichu.bucm.edu.cn/xygk/jxkyjg/yjstpt/zyxxxyjzx/szdw22/b1fbbc5c520c4cd88e780576f381dc05.htm
     招生: https://shengming.bucm.edu.cn/docs/2026-03/445adae3d9514d6580b200fb317f602c.pdf
+    2027 招生目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
   status: published
   verified_at: '2026-12-26'
   supervision_level: doctoral
-  supervision_source: https://jichu.bucm.edu.cn/xygk/jxkyjg/yjstpt/zyxxxyjzx/szdw22/b1fbbc5c520c4cd88e780576f381dc05.htm
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
   supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 5
 - id: person-wang-benyou
   name: 王本友
   type: person
@@ -15384,7 +15410,12 @@ items:
     主页: https://www.icmm.ac.cn/zjjj/sxyjyd/content_128.html
     招生: https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 1
 - id: person-wen-chuanbiao
   name: 温川飙
   type: person
@@ -15872,7 +15903,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学生命科学学院博士生导师。做人工智能与中医数量化辨证、头面望诊和智慧中医装备。
+  summary_zh: 北京中医药大学生命科学学院博士生导师。2026 年目录列有数量化辨证和智慧中医装备，2027 年两份博士目录还列出认知神经科学、认知心理学与中医药人工智能。
   orgs:
   - 北京中医药大学生命科学学院
   tags:
@@ -15881,8 +15912,15 @@ items:
   links:
     主页: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/31df29a5d6b04e539b7a90e1bff9d2bc.htm
     招生: https://shengming.bucm.edu.cn/docs/2026-03/9f61983b960a443ea888399d6d5b09d5.pdf
+    2027 统考: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+    2027 博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 6
 - id: person-li-jie
   name: 李颉
   type: person
@@ -15897,8 +15935,15 @@ items:
   links:
     主页: https://aishutcm.shutcm.edu.cn/2026/0327/c7887a172347/page.htm
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/f9/d9/0c9d59b941d3b1bb03c93fc8aa1c/a33367af-8441-476a-9ca6-74e1abc59992.pdf
+    2027 招生目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+    2026 博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 8
 - id: person-hu-xiaojuan
   name: 胡晓娟
   type: person
@@ -15913,7 +15958,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
 - id: person-tu-liping
   name: 屠立平
   type: person
@@ -15928,7 +15978,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
 - id: person-sun-jijia
   name: 孙继佳
   type: person
@@ -15943,7 +15998,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
 - id: person-li-shaoxiong
   name: 李少雄
   type: person
@@ -15958,7 +16018,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
 - id: person-zheng-guangyong
   name: 郑广勇
   type: person
@@ -15973,7 +16038,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 33
 - id: person-lu-dong
   name: 陆冬
   type: person
@@ -15988,7 +16058,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 7
 - id: person-guan-xiaoqing
   name: 关晓青
   type: person
@@ -16003,7 +16078,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 33
 - id: person-feng-shengyi
   name: 冯圣一
   type: person
@@ -16018,7 +16098,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 21
 - id: person-gao-feng
   name: 高峰
   type: person
@@ -16033,7 +16118,12 @@ items:
   links:
     招生: https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 4
 - id: person-li-haiyan
   name: 李海燕
   type: person
@@ -16048,7 +16138,12 @@ items:
   links:
     招生: https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 4
 - id: person-gu-wanjun
   name: 顾万君
   type: person
@@ -16063,7 +16158,12 @@ items:
   links:
     招生: https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 4
 - id: person-wu-ting
   name: 吴婷
   type: person
@@ -16078,7 +16178,12 @@ items:
   links:
     招生: https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 3
 - id: person-qu-ding
   name: 瞿鼎
   type: person
@@ -16093,7 +16198,12 @@ items:
   links:
     招生: https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 5
 - id: person-zhao-yi
   name: 赵屹
   type: person
@@ -16108,7 +16218,11 @@ items:
   links:
     招生: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
 - id: person-cao-dong
   name: 曹东
   type: person
@@ -16123,7 +16237,11 @@ items:
   links:
     招生: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
 - id: person-zhou-wu
   name: 周武
   type: person
@@ -16138,7 +16256,11 @@ items:
   links:
     招生: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
 - id: person-li-hui
   name: 黎晖
   type: person
@@ -16153,7 +16275,11 @@ items:
   links:
     招生: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
 - id: person-chen-xinlin
   name: 陈新林
   type: person
@@ -16168,7 +16294,11 @@ items:
   links:
     招生: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
 - id: person-lin-chuanquan
   name: 林传权
   type: person
@@ -16183,7 +16313,11 @@ items:
   links:
     招生: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
 - id: person-liang-yong
   name: 梁勇
   type: person
@@ -16199,7 +16333,11 @@ items:
   links:
     招生: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.gzucm.edu.cn/info/1005/17376.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
 - id: person-peng-shaoliang
   name: 彭绍亮
   type: person
@@ -16228,8 +16366,14 @@ items:
   - university
   links:
     招生: https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaoheboshiyanjiushengzhaoshengzhuanyemuluzhuanyexuewei.pdf
+    2026 学术学位: https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaoheboshiyanjiushengzhaoshengzhuanyemuluzhuanyexuewei.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 1
 - id: person-zhao-xiangxuan
   name: 赵相轩
   type: person
@@ -16244,7 +16388,12 @@ items:
   links:
     招生: https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 1
 - id: person-deng-xin
   name: 邓鑫
   type: person
@@ -16259,7 +16408,12 @@ items:
   links:
     招生: https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2025/11/25/%E5%B9%BF%E8%A5%BF%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A62026%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95%EF%BC%88%E5%8F%91%E5%B8%83%E5%AE%98%E7%BD%91%EF%BC%89.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.gxtcmu.edu.cn/upload/yjsy/contentmanage/article/file/2025/11/25/%E5%B9%BF%E8%A5%BF%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A62026%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95%EF%BC%88%E5%8F%91%E5%B8%83%E5%AE%98%E7%BD%91%EF%BC%89.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 7
 - id: person-feng-disheng
   name: 丰迪生
   type: person
@@ -17518,7 +17672,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11342.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11342.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yan-junfeng
   name: 晏峻峰
   type: person
@@ -17674,7 +17831,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 上海中医药大学教授、硕士生导师。做脉诊客观化和脉图风险模型。
+  summary_zh: 上海中医药大学教授，研究脉诊客观化、标准化与脉图分析。2026 年硕士目录和 2027 年博士目录均列有其姓名。
   orgs:
   - 上海中医药大学
   tags:
@@ -17682,11 +17839,19 @@ items:
   - university
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm
+    2027 招生目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+    2026 硕导目录: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
   verified_at: '2026-12-26'
-  supervision_level: masters
-  supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm
+  supervision_level: doctoral
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
   supervision_checked_at: '2026-12-26'
+  other_supervision_evidence:
+  - level: masters
+    source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm
+    checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 1
 - id: person-wang-xu
   name: 王旭
   type: person
@@ -18024,7 +18189,7 @@ items:
   type: person
   year: 2026
   section: 医院
-  summary_zh: 中国中医科学院望京医院主任医师、博士生导师。介绍颈椎病名医经验垂直大模型。
+  summary_zh: 北京中医药大学望京医院相关博士目录列出中医骨伤科学。2026 年方向为脊柱疾患的临床与基础研究，2027 年目录列出脊柱退行性疾病的数字化研究。
   orgs:
   - 中国中医科学院望京医院
   tags:
@@ -18032,8 +18197,15 @@ items:
   - hospital
   links:
     招生: https://yanjiusheng.bucm.edu.cn/docs/2024-12/c2448d698eca42848387882e725da184.pdf
+    2026 博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-01/e6eb0741553341a5a95eac1d8ecc9c9d.pdf
+    2027 博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 35
 - id: person-liu-chunling
   name: 刘春玲
   type: person
@@ -18309,7 +18481,10 @@ items:
   links:
     主页: https://zxxy.sdutcm.edu.cn/info/1109/2430.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zxxy.sdutcm.edu.cn/info/1109/2430.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-sheng-hui
   name: 生慧
   type: person
@@ -18324,7 +18499,10 @@ items:
   links:
     主页: https://zxxy.sdutcm.edu.cn/info/1109/2445.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zxxy.sdutcm.edu.cn/info/1109/2445.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-deng-hualiang
   name: 邓华亮
   type: person
@@ -19548,7 +19726,10 @@ items:
   links:
     主页: https://zxxy.sdutcm.edu.cn/info/1086/1972.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://zxxy.sdutcm.edu.cn/info/1086/1972.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wei-dejian
   name: 魏德健
   type: person
@@ -19562,8 +19743,14 @@ items:
   - university
   links:
     主页: https://zxxy.sdutcm.edu.cn/info/1109/2439.htm
+    2023 年度审核: https://zxxy.sdutcm.edu.cn/info/1087/1725.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://zxxy.sdutcm.edu.cn/info/1087/1725.htm
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2023
+  supervision_evidence_note: 学院公布的 2023 年度硕士生招生资格审核名单。
 - id: person-zhao-yufeng
   name: 赵玉凤
   type: person
@@ -20115,7 +20302,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 上海中医药大学中医药人工智能学院教授。做手针刺激量光力传感和镇痛量效建模，并带队做中医药大模型评测。
+  summary_zh: 上海中医药大学中医药人工智能学院教授。研究针刺手法的传感测量、中医药信息分析与大模型评测。参与 TCM-3CEval 基准建设，校方报道列为共同通讯作者。
   orgs:
   - 上海中医药大学中医药人工智能学院
   tags:
@@ -20123,8 +20310,20 @@ items:
   - university
   links:
     主页: https://zt.shutcm.edu.cn/2021/1019/c3352a137223/page.htm
+    2027 招生目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+    2026 博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf
+    团队研究: https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm
+    评测论文: https://doi.org/10.1038/s43856-026-01631-5
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 8
+  related_ids:
+  - tcm-3ceval
+  - ds-tcm-3c
 - id: person-liu-tangyi
   name: 刘堂义
   type: person
@@ -20138,8 +20337,15 @@ items:
   - university
   links:
     主页: http://school.freekaoyan.com/sh/shutcm/daoshi/2021/01-23/16113955791334845.shtml
+    2026 招生目录: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+    校方简介: https://zt.shutcm.edu.cn/2017/0419/c2558a28689/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
 - id: person-pan-xingfang
   name: 潘兴芳
   type: person
@@ -20220,11 +20426,15 @@ items:
   - university
   links:
     主页: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/553c4da4cd0943208218068860bff928.htm
+    2027 招生目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+    2027 统考: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
   status: published
   verified_at: '2026-12-26'
   supervision_level: doctoral
-  supervision_source: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/553c4da4cd0943208218068860bff928.htm
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
   supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 6
 - id: person-gao-junhong
   name: 高俊虹
   type: person
@@ -20640,7 +20850,10 @@ items:
   links:
     主页: https://www.gxtcmu.edu.cn/msmy/myi/content_64198
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.gxtcmu.edu.cn/msmy/myi/content_64198
+  supervision_checked_at: '2026-12-26'
 - id: person-huang-jinming
   name: 黄瑾明
   type: person
@@ -21036,7 +21249,12 @@ items:
   links:
     招生: https://yjsy.hactcm.edu.cn/images/Userfiles/file_20250506_6388212460132763432631524.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.hactcm.edu.cn/images/Userfiles/file_20250506_6388212460132763432631524.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2025
+  supervision_source_page: 1
 - id: person-ren-jian
   name: 任健
   type: person
@@ -21084,7 +21302,12 @@ items:
   links:
     招生: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 32
 - id: person-liu-wanghua
   name: 刘旺华
   type: person
@@ -21144,7 +21367,12 @@ items:
   links:
     招生: https://yanjiusheng.bucm.edu.cn/docs/2026-01/f524a5d2c485489ab2be485be376a2b3.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-01/f524a5d2c485489ab2be485be376a2b3.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 3
 - id: person-hu-chenggang
   name: 胡成刚
   type: person
@@ -21159,7 +21387,10 @@ items:
   links:
     主页: https://yaoxue.gzy.edu.cn/info/1458/3599.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yaoxue.gzy.edu.cn/info/1458/3599.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-jiang-hong
   name: 江洪
   type: person
@@ -21174,7 +21405,10 @@ items:
   links:
     主页: https://yaoxue.gzy.edu.cn/info/1383/3020.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yaoxue.gzy.edu.cn/info/1383/3020.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-cheng-wenbo
   name: 程文波
   type: person
@@ -21204,7 +21438,10 @@ items:
   links:
     主页: https://dym.ynucm.edu.cn/info/1011/1049.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://dym.ynucm.edu.cn/info/1011/1049.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-qian-zigang
   name: 钱子刚
   type: person
@@ -21219,7 +21456,10 @@ items:
   links:
     主页: https://dym.ynucm.edu.cn/info/1011/1049.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://dym.ynucm.edu.cn/info/1011/1049.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhou-kaiqing
   name: 周恺卿
   type: person
@@ -21267,7 +21507,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11312.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11312.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-xiao-rui
   name: 肖瑞
   type: person
@@ -21282,7 +21525,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11802.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11802.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wang-yan-hbucm
   name: 王艳
   type: person
@@ -21297,7 +21543,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11332.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11332.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chang-jian
   name: 常健
   type: person
@@ -21312,7 +21561,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/14162.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/14162.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-fu-wenjiao
   name: 付文娇
   type: person
@@ -21327,7 +21579,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11792.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11792.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-cai-xiaohong
   name: 蔡晓鸿
   type: person
@@ -21579,7 +21834,10 @@ items:
   links:
     主页: https://www.nxmu.edu.cn/lxy/info/1051/1123.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.nxmu.edu.cn/lxy/info/1051/1123.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yang-deren
   name: 杨德仁
   type: person
@@ -21594,7 +21852,10 @@ items:
   links:
     主页: https://www.nxmu.edu.cn/lxy/info/1051/1122.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.nxmu.edu.cn/lxy/info/1051/1122.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-chen-yaogeng
   name: 陈耀庚
   type: person
@@ -21609,7 +21870,10 @@ items:
   links:
     主页: https://www.nxmu.edu.cn/lxy/info/1051/1120.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.nxmu.edu.cn/lxy/info/1051/1120.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yang-jihong
   name: 杨继红
   type: person
@@ -21885,7 +22149,10 @@ items:
   links:
     主页: https://yaoxue.gzy.edu.cn/info/1458/3695.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yaoxue.gzy.edu.cn/info/1458/3695.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-yu-lei
   name: 俞磊
   type: person
@@ -22011,7 +22278,10 @@ items:
   links:
     主页: https://yaoxue.gzy.edu.cn/info/1458/3571.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yaoxue.gzy.edu.cn/info/1458/3571.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-wu-diyao
   name: 吴地尧
   type: person
@@ -22071,7 +22341,10 @@ items:
   links:
     主页: https://yaoxue.gzy.edu.cn/info/1458/3562.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://yaoxue.gzy.edu.cn/info/1458/3562.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-luo-yanqiu
   name: 罗艳秋
   type: person
@@ -22179,7 +22452,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11252.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11252.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-guan-hua
   name: 管华
   type: person
@@ -22194,7 +22470,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11322.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://xxy.hbucm.edu.cn/info/1491/11322.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhang-zhidong
   name: 张志东
   type: person
@@ -22238,8 +22517,15 @@ items:
   - university
   links:
     主页: https://www.shutcm.edu.cn/2023/0921/c751a155057/page.htm
+    2027 招生目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+    2026 博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 8
 - id: person-zhang-kuixing
   name: 张魁星
   type: person
@@ -28576,7 +28862,10 @@ items:
   links:
     主页: https://www.nxmu.edu.cn/zyxy/info/1028/1630.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.nxmu.edu.cn/zyxy/info/1028/1630.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-ma-ke
   name: 马科
   type: person
@@ -28591,7 +28880,10 @@ items:
   links:
     主页: https://www.nxmu.edu.cn/zyxy/info/1028/1625.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: doctoral
+  supervision_source: https://www.nxmu.edu.cn/zyxy/info/1028/1625.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-zhou-bo-nxmu
   name: 周波
   type: person
@@ -28606,7 +28898,10 @@ items:
   links:
     主页: https://www.nxmu.edu.cn/zyxy/info/1028/1627.htm
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  supervision_level: masters
+  supervision_source: https://www.nxmu.edu.cn/zyxy/info/1028/1627.htm
+  supervision_checked_at: '2026-12-26'
 - id: person-cheng-shaomin
   name: 程绍民
   type: person
@@ -47220,3 +47515,303 @@ items:
   family_checked_at: '2026-12-26'
   orgs:
   - Pulse Tectonics LLC
+- id: person-liu-guoping
+  name: 刘国萍
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 上海中医药大学中医学院
+  summary_zh: 中医诊断学博士生导师，研究如何记录诊法和证候信息，再用于智能分析。可对照学校的硕士和博士研究方向。
+  tags:
+  - university
+  - mentor
+  links:
+    学院简介: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157326/page.htm
+    2026 博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf
+    2026 硕士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+    博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 1
+- id: person-lu-jianwei
+  name: 路建伟
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 上海中医药大学康复医学院
+  summary_zh: 研究中医康复中的人工智能算法。校方介绍列出智能康复工程研究中心的大数据与人工智能方向，2026、2027 两年博士目录均可查。
+  tags:
+  - university
+  - mentor
+  links:
+    主页: https://faculty.shutcm.edu.cn/LJW/zh_CN/index.htm
+    2026 博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf
+    博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 7
+- id: person-xu-gang-shutcm
+  name: 徐刚
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 上海中医药大学中医药人工智能学院
+  summary_zh: 生物与医药专业硕士目录列出医学诊疗信息技术与仪器研发，适合关注医疗信息采集和硬件研究的读者。
+  tags:
+  - university
+  - mentor
+  links:
+    硕士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
+- id: person-xu-jie-shutcm
+  name: 徐捷
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 上海中医药大学中医药人工智能学院
+  summary_zh: 生物与医药专业的硕士研究方向为中医诊疗数据挖掘及智能应用。该条依据学院招生目录，未按姓名推断跨机构论文归属。
+  tags:
+  - university
+  - mentor
+  links:
+    硕士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
+- id: person-gao-ming-shutcm
+  name: 高明
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 上海中医药大学中医药人工智能学院
+  summary_zh: 中医工程方向，硕士目录列出针灸相关技术与器材的研究和应用。可从学院目录比较中医工程与生物医药专业。
+  tags:
+  - university
+  - mentor
+  links:
+    硕士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: masters
+  supervision_source: https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2026
+  supervision_source_page: 39
+- id: person-li-chunquan-bucm
+  name: 李春权
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学
+  summary_zh: 博士招生专业为中西医结合基础。目录将人工智能和大数据列为研究方向，可与中西医结合药理学下的同类方向比较。
+  tags:
+  - university
+  - mentor
+  links:
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 3
+- id: person-han-dongran
+  name: 韩东燃
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学生命科学学院
+  summary_zh: 研究中医药大数据、中医生命科学和医工交叉。两份博士目录将该方向列在中西医结合基础专业，学院另有导师简介。
+  tags:
+  - university
+  - mentor
+  links:
+    学院简介: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/3313239041dd4515a4a3dc99c047c377.htm
+    统考目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 5
+- id: person-lu-tao-bucm
+  name: 卢涛
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学生命科学学院
+  summary_zh: 学院博士目录列出中医现代化、抗衰老和整合医学。较早的导师介绍还列有中医药数字化与智能化的临床实证研究。
+  tags:
+  - university
+  - mentor
+  links:
+    学院简介: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/6cce30a3b08048948da43ef9e54c5f4b.htm
+    较早目录: https://yanjiusheng.bucm.edu.cn/docs/2024-12/c2448d698eca42848387882e725da184.pdf
+    申请审核: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 8
+- id: person-chen-weiheng
+  name: 陈卫衡
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学第三附属医院
+  summary_zh: 博士研究方向涵盖中医骨伤、运动康复和医工交叉。2027 年申请审核目录列有智能化研究，统考目录另列骨伤临床与基础研究。
+  tags:
+  - university
+  - mentor
+  links:
+    统考目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+    2026 目录: https://yanjiusheng.bucm.edu.cn/docs/2026-01/e6eb0741553341a5a95eac1d8ecc9c9d.pdf
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 18
+- id: person-chen-naihong-bucm
+  name: 陈乃宏
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学
+  summary_zh: 中药药理学博士目录列有人工智能与中药研究。该方向可与中医诊断、医案分析等偏临床数据的方向分开查找。
+  tags:
+  - university
+  - mentor
+  links:
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 30
+- id: person-zhao-yansong
+  name: 赵岩松
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学中医学院
+  summary_zh: 中医临床基础方向。2026、2027 年目录均提到证治规律与知识图谱，适合查找中医知识组织和文献研究相关导师。
+  tags:
+  - university
+  - mentor
+  links:
+    学院简介: https://jichu.bucm.edu.cn/yjsjy/dsjs/zylcjc/308d380497ec4ba9b2629c416e5ec75a.htm
+    2026 目录: https://yanjiusheng.bucm.edu.cn/docs/2026-01/e6eb0741553341a5a95eac1d8ecc9c9d.pdf
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 2
+- id: person-sun-yan-bucm
+  name: 孙燕
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学中医学院
+  summary_zh: 中医临床基础博士目录列出经方研究及中医信息学。学校同时列有交叉学科背景要求，申请前需查对应年度说明。
+  tags:
+  - university
+  - mentor
+  links:
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 2
+- id: person-mu-xiaohong
+  name: 穆晓红
+  type: person
+  year: 2026
+  section: 高校
+  orgs:
+  - 北京中医药大学东直门医院
+  summary_zh: 中医骨伤科学博士研究方向包括医工结合与人工智能研发。目录还列有神经修复方向，可按研究问题查找。
+  tags:
+  - university
+  - mentor
+  links:
+    博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
+  year_basis: 查阅公开目录或学校介绍的年份
+  supervision_level: doctoral
+  supervision_source: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
+  supervision_checked_at: '2026-12-26'
+  supervision_source_year: 2027
+  supervision_source_page: 10

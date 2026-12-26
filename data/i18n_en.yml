@@ -124,7 +124,7 @@ tcm-llm-acu-eval:
   summary_en: Real-case evaluation of 7 general LLMs vs licensed acupuncturists on SDT, point selection, needling, and herbs (*npj Digital Medicine*).
   name_en: TCM LLM acupuncture clinical evaluation
 tcm-3ceval:
-  summary_en: 'Three-axis TCM LLM evaluation: core knowledge, classics comprehension, and clinical decision-making.'
+  summary_en: The study compares eight models on 450 items and includes a graduate student comparison. It covers foundational knowledge, classical texts, clinical decisions and consistency across option orders.
 tcm-5ceval:
   summary_en: Five-dimension TCM evaluation with 2,260 questions from 30 courses; cyclic option rotations test sensitivity to answer position.
 tcm-best4sdt:
@@ -519,7 +519,7 @@ ds-mtcmb:
   title_en: MTCMB
 ds-tcm-3c:
   title_en: TCM-3CEval
-  summary_en: 'Three-axis eval: core knowledge, classics, clinical decisions.'
+  summary_en: The published benchmark contains 450 items on knowledge, classical texts and clinical decisions. Contact MedBench or the corresponding author for access. Processing and scoring scripts are available on reasonable request.
 ds-tcm-5c:
   title_en: TCM-5CEval
   summary_en: Five-dimension TCM evaluation with 2,260 questions from 30 courses; cyclic option rotations test sensitivity to answer position.
@@ -2593,7 +2593,7 @@ person-zhu-mingjun:
   - First Affiliated Hospital of Henan University of Chinese Medicine
 person-zhang-xiaoqing:
   name_en: Xiaoqing Zhang
-  summary_en: Doctoral supervisor in the School of Life Sciences, Beijing University of Chinese Medicine. Works on AI for quantitative TCM syndrome differentiation, head-and-face inspection, and intelligent TCM devices.
+  summary_en: Doctoral supervisor at Beijing University of Chinese Medicine. The 2026 listing covers quantitative pattern identification and digital devices. Two 2027 catalogues also describe cognitive neuroscience, psychology and TCM AI.
   orgs_en:
   - School of Life Sciences, Beijing University of Chinese Medicine
 person-li-jie:
@@ -3165,7 +3165,7 @@ person-li-fufeng:
   - Shanghai University of Traditional Chinese Medicine
 person-yan-haixia:
   name_en: Haixia Yan
-  summary_en: Professor and master's supervisor at Shanghai University of Traditional Chinese Medicine. Works on objective pulse diagnosis and pulse-wave risk models.
+  summary_en: Shanghai University of Traditional Chinese Medicine professor studying pulse measurement and standardisation. Listed in both the 2026 master’s and 2027 doctoral catalogues.
   orgs_en:
   - Shanghai University of Traditional Chinese Medicine
 person-wang-xu:
@@ -3272,7 +3272,7 @@ person-wu-bing:
   - Xiyuan Hospital Suzhou
 person-feng-minshan:
   name_en: Minshan Feng
-  summary_en: Chief physician and doctoral supervisor at Wangjing Hospital. Presented a vertical model of master-physician experience for cervical spondylosis.
+  summary_en: Listed in Beijing University of Chinese Medicine doctoral catalogues under Wangjing Hospital. The 2026 entry covers spinal disease research. The 2027 entry includes digital methods for degenerative spine conditions.
   orgs_en:
   - Wangjing Hospital, China Academy of Chinese Medical Sciences
 person-liu-chunling:
@@ -3940,7 +3940,7 @@ person-fang-min:
   - Shuguang Hospital, Shanghai University of Traditional Chinese Medicine
 person-tang-wenchao:
   name_en: Wenchao Tang
-  summary_en: Professor at Shanghai University of Traditional Chinese Medicine. Builds optical-force sensing for manual acupuncture dose and leads evaluation of Chinese-medicine models.
+  summary_en: Professor researching sensing in acupuncture, Chinese medicine information analysis and language model evaluation. The university identifies him as a co-corresponding author of TCM-3CEval.
   orgs_en:
   - College of Artificial Intelligence in Chinese Medicine, Shanghai University of Traditional Chinese Medicine
 person-liu-tangyi:
@@ -8171,3 +8171,68 @@ pat-kr20230099938a:
 pat-us20170258336a1:
   name_en: Combining pulse waveforms and symptom information
   summary_en: Separates sensor data collection from record management and discusses consistency across operators. Related Chinese, Korean, US and international publications are linked.
+person-liu-guoping:
+  name_en: Guoping Liu
+  summary_en: Doctoral supervisor in Chinese medicine diagnostics. Research concerns structured assessment of signs and patterns and their use in intelligent analysis.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-lu-jianwei:
+  name_en: Jianwei Lu
+  summary_en: Studies AI algorithms for rehabilitation in Chinese medicine. The university profile describes his role in rehabilitation engineering, and two doctoral catalogues document the research area.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-xu-gang-shutcm:
+  name_en: Gang Xu
+  summary_en: The master’s catalogue lists medical information technology and instrument development in the bioengineering and medicine programme.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-xu-jie-shutcm:
+  name_en: Jie Xu
+  summary_en: The master’s listing covers data mining and intelligent applications in Chinese medicine. Publications under the same name at other institutions have not been attributed here.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-gao-ming-shutcm:
+  name_en: Ming Gao
+  summary_en: The Chinese medicine engineering programme lists research on acupuncture technology and equipment. The same catalogue also covers bioengineering and medicine.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-li-chunquan-bucm:
+  name_en: Chunquan Li
+  summary_en: The doctoral listing in foundations of integrative medicine focuses on AI and large datasets. Compare it with similar topics listed under integrative pharmacology.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+person-han-dongran:
+  name_en: Dongran Han
+  summary_en: Research spans Chinese medicine data, life sciences and medical engineering. Both doctoral catalogues place the topic within foundations of integrative medicine.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+person-lu-tao-bucm:
+  name_en: Tao Lu
+  summary_en: The doctoral listings cover modernisation of Chinese medicine, ageing and integrative medicine. An earlier catalogue also describes clinical evaluation of digital approaches.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+person-chen-weiheng:
+  name_en: Weiheng Chen
+  summary_en: Research spans Chinese traumatology, rehabilitation and medical engineering. The two doctoral routes describe different emphases, including digital approaches and clinical research.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+person-chen-naihong-bucm:
+  name_en: Naihong Chen
+  summary_en: The doctoral catalogue lists AI and Chinese materia medica under pharmacology. This provides a separate route for readers looking beyond diagnostic and case history datasets.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+person-zhao-yansong:
+  name_en: Yansong Zhao
+  summary_en: Two doctoral listings in clinical foundations cover pattern and treatment relationships and knowledge graph construction.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+person-sun-yan-bucm:
+  name_en: Yan Sun
+  summary_en: The clinical foundations programme combines research on classical formulas with Chinese medicine informatics. Check the catalogue for the relevant academic background requirements.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+person-mu-xiaohong:
+  name_en: Xiaohong Mu
+  summary_en: The doctoral listing in Chinese traumatology includes medical engineering and AI research alongside neural repair.
+  orgs_en:
+  - Beijing University of Chinese Medicine

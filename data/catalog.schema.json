@@ -57,7 +57,9 @@
         "verified_at"
       ],
       "dependentRequired": {
-        "supervision_level": ["supervision_source", "supervision_checked_at"]
+        "supervision_level": ["supervision_source", "supervision_checked_at"],
+        "supervision_source_page": ["supervision_level"],
+        "supervision_source_year": ["supervision_level"]
       },
       "properties": {
         "id": {
@@ -71,6 +73,15 @@
           "type": "string",
           "format": "uri",
           "pattern": "^https?://"
+        },
+        "supervision_source_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "supervision_source_year": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 9999
         },
         "supervision_checked_at": {
           "type": "string",
