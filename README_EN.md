@@ -2,12 +2,12 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,832 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,866 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
 | **Research** | [Papers and tools 825](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 62](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 365](wiki/Datasets_EN.md) · [Versions and access 333](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Datasets** | [All datasets 399](wiki/Datasets_EN.md) · [Versions and access 367](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 149](wiki/Models.md) · [TCM checkpoints 54](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 601](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
@@ -41,6 +41,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Compare training stages | [Lingdan-V2](https://huggingface.co/TCMLLM/Lingdan-8B-R1) | [Paper](https://arxiv.org/abs/2610.14705) · [Code](https://github.com/TCMAI-BJTU/Lingdan-V2) |
 | Evaluate multimodal QA | TCM-Ladder | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [Code](https://github.com/orangeshushu/TCM-Ladder) · [Data](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [Scores](https://tcmladder.com) |
 | Compare pattern and herb prediction | [TCM-TBOSD](https://aclanthology.org/2025.ccl-2.45/) · CCL 2025 | [Compare four reports](data/research/2026-12-27-ccl-and-patents.md) · [Data access](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md) · [Research notes (sign-in)](https://tcmlm.cn/items/tcm-tbosd/) |
+| Check a historical transcription | [Xing yi ba shi tu](https://doi.org/10.5281/zenodo.24763564) | [Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002347) · [Compare scans and transcriptions](data/research/2026-12-27-kyoto-and-ai.md) |
 
 ## Browse collections and earlier releases
 
@@ -316,9 +317,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 365 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 399 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (52) · Formula / extract databases (50) · Clinical structured / prescription sets (24) · General Chinese medical data (15) · East Asian traditional medicine (69) · Books / pretraining corpora (26) · Benchmarks (55) · Exam datasets (11) · Instruction / dialogue datasets (23) · Knowledge graphs (33) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (52) · Formula / extract databases (50) · Clinical structured / prescription sets (24) · General Chinese medical data (15) · East Asian traditional medicine (103) · Books / pretraining corpora (26) · Benchmarks (55) · Exam datasets (11) · Instruction / dialogue datasets (23) · Knowledge graphs (33) · Other (4) · Retrieval training corpora (3)
 
 
 </details>

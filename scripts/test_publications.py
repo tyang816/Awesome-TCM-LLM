@@ -250,6 +250,32 @@ class QuickFindTests(unittest.TestCase):
         for key in ("doi", "venue", "year", "volume", "article_number"):
             self.assertIn("{" + str(paper[key]) + "}", citation)
 
+    def test_kyoto_editions_keep_library_and_transcription_ids_separate(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        guide = "data/research/2026-12-27-kyoto-and-ai.md"
+        table = (root / guide).read_text(encoding="utf-8")
+        catalog = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))
+        for entry in catalog["items"]:
+            if not entry["id"].startswith("ds-kyoto-") or not entry.get("library_record_id"):
+                continue
+            rb = entry["library_record_id"]
+            self.assertRegex(rb, r"^RB[0-9]{8}$")
+            self.assertNotEqual(entry["shelfmark"], rb)
+            self.assertEqual(entry["source_doi"], "10.82748/" + rb.lower())
+            self.assertIn(rb.lower(), entry["links"]["馆藏原书"].lower())
+            self.assertIn(rb, entry["links"]["IIIF"])
+            self.assertNotEqual(entry["doi"], entry["concept_doi"])
+            self.assertNotEqual(entry["doi"], entry["source_doi"])
+            if entry["links"]["IIIF"] in table:
+                row, = [s for s in table.splitlines() if entry["links"]["IIIF"] in s]
+                self.assertIn(f"| {entry['shelfmark']} | [{entry['source_canvases']}]", row)
+                self.assertIn(f"[{entry['version']}](https://doi.org/{entry['doi']})", row)
+        for filename in ("README.md", "README_EN.md"):
+            page = (root / filename).read_text(encoding="utf-8")
+            self.assertLess(page.index("MedChatZH"), page.index(guide))
+
     def test_consultation_paper_links_the_article_before_its_resources(self):
         links = {key: f"https://example.org/{i}" for i, key in
                  enumerate(("论文", "PubMed", "代码", "数据集", "模型"))}

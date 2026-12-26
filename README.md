@@ -2,12 +2,12 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,832 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,866 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
 | **查论文** | [论文与工具 825](wiki/Papers.md) · [综述 227](wiki/Surveys.md) · [附代码 62](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 365](wiki/Datasets.md) · [版本与访问 333](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **找数据** | [完整目录 399](wiki/Datasets.md) · [版本与访问 367](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 149](wiki/Models.md) · [中医权重入口 54](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 601](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
@@ -41,6 +41,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 比较推理训练阶段 | [灵丹-V2 (Lingdan-V2)](https://huggingface.co/TCMLLM/Lingdan-8B-R1) | [论文](https://arxiv.org/abs/2610.14705) · [代码](https://github.com/TCMAI-BJTU/Lingdan-V2) |
 | 评测多模态问答 | TCM-Ladder | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [代码](https://github.com/orangeshushu/TCM-Ladder) · [数据](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [榜单](https://tcmladder.com) |
 | 比较辨证与药名预测 | [TCM-TBOSD](https://aclanthology.org/2025.ccl-2.45/) · CCL 2025 | [四篇报告对照](data/research/2026-12-27-ccl-and-patents.md) · [数据申请](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md) · [主站解读（需登录）](https://tcmlm.cn/items/tcm-tbosd/) |
+| 核对古医书转录 | [行医八事图](https://doi.org/10.5281/zenodo.24763564) | [馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002347) · [原图与转录对照](data/research/2026-12-27-kyoto-and-ai.md) |
 
 ## 分栏精选与历史记录
 
@@ -316,9 +317,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 365 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 399 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（52） · 中药组方 / 提取物（50） · 临床结构化 / 处方（24） · 通用中文医疗（15） · 东亚传统医学（69） · 原始书籍 / 预训练语料（26） · 评测基准（55） · 考试数据集（11） · 指令/对话数据集（23） · 知识图谱（33） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（52） · 中药组方 / 提取物（50） · 临床结构化 / 处方（24） · 通用中文医疗（15） · 东亚传统医学（103） · 原始书籍 / 预训练语料（26） · 评测基准（55） · 考试数据集（11） · 指令/对话数据集（23） · 知识图谱（33） · 其他（4） · 语料/指令（3）
 
 
 </details>

@@ -2387,7 +2387,7 @@ ds-ctext-neijing:
   summary_en: Previously existing resource; original launch year unconfirmed. Chapter-organized Huangdi Neijing text with related edition facsimiles. English translations are labeled AI/user-produced and should not be treated as expert-validated translation gold data. Bulk export licensing was not verified.
 ds-fujikawa-digital:
   name_en: Kyoto University Fujikawa Collection of medical books
-  summary_en: Compare the Kyoto and Keio holdings by title, volume and image ID. Kyoto sets image terms by holding unit, including source credits, web links and edit notices.
+  summary_en: Kyoto reports over 4,340 works in more than 9,000 volumes. Use the RB identifier for a record, the shelfmark for retrieval and the image number for a passage. Check transcriptions against scans and follow library reuse terms.
 ds-shutcm-rare-classics:
   name_en: Shanghai University of Traditional Chinese Medicine rare books
   summary_en: The university describes high-resolution rare-book scans, including images above 600 dpi. Campus or VPN access applies. Verify image permissions separately.
@@ -6652,7 +6652,7 @@ ds-toho-nukada-bunko:
   summary_en: Toho digitised 275 volumes covering 43 works. Use titles, volumes and image numbers to compare copies. Confirm image reuse with the library.
 ds-keio-fujikawa-medical-books:
   name_en: Keio University’s Fujikawa medical book collection
-  summary_en: Keio displays 997 digitised volumes. Compare editions and shelfmarks with Kyoto via the shared IIIF initiative. Verify image terms at each holding library.
+  summary_en: Keio reports about 1,700 works in over 3,600 volumes. The introduction mentions 997 digitised volumes. The index yielded 1,341 distinct record links, which may include several volumes of one title. Check volume and shelfmark before citing.
 ds-kiom-mediclassics-guide:
   name_en: KIOM Mediclassics search and reading guide
   summary_en: Compare classical texts with Korean translations and annotations. Research collection, bulk use, redistribution and AI use require prior written approval.
@@ -8688,3 +8688,173 @@ paper-prescdrl-2024:
   name_en: 'PrescDRL: deep reinforcement learning for herbal prescription planning in treatment of chronic diseases'
   title_en: 'PrescDRL: deep reinforcement learning for herbal prescription planning in treatment of chronic diseases'
   summary_en: The team evaluates PrescDRL on sequences of visits for diabetes. Reward and prescription prediction metrics answer different questions. These metrics do not establish patient benefit.
+ds-kyoto-rb00000833:
+  name_en: Ian ruigo (1846) · Kyoto transcription
+  title_en: Ian ruigo (1846) · Kyoto transcription
+  summary_en: Study 189 Japanese glosses linked to medical terms in the 1846 edition. Selected passages on 81 images are compared with the 1774 printing.
+  orgs_en: []
+ds-kyoto-rb00002347:
+  name_en: Xing yi ba shi tu · Kyoto transcription
+  title_en: Xing yi ba shi tu · Kyoto transcription
+  summary_en: Ding Xiongfei places the four examinations alongside time and place. The blank forms show how a practitioner could structure a case record.
+  orgs_en: []
+ds-kyoto-rb00003472:
+  name_en: Shinkyoku zusetsu · Kyoto transcription
+  title_en: Shinkyoku zusetsu · Kyoto transcription
+  summary_en: Captions locate painted abdominal diagrams. Some text is omitted. Keep both the library’s two-volume description and the three internal division headings.
+  orgs_en: []
+ds-kyoto-rb00003939:
+  name_en: Sorai Sensei sonanhyō · Kyoto transcription
+  title_en: Sorai Sensei sonanhyō · Kyoto transcription
+  summary_en: Track citations from the Suwen and Nanjing and separate Ogyū Sorai’s textual criticism from the editor’s comments.
+  orgs_en: []
+ds-kyoto-rb00001243:
+  name_en: Kōtsū settsū dō, with In'yō ekibyō bengo · Kyoto transcription
+  title_en: Kōtsū settsū dō, with In'yō ekibyō bengo · Kyoto transcription
+  summary_en: Two notes dated 1851 and 1849 trace variant characters for pain and a disease name in the Shanghan lun. Keep the original forms when searching.
+  orgs_en: []
+ds-kyoto-rb00002629:
+  name_en: Kontei kangoryōkō · Kyoto transcription
+  title_en: Kontei kangoryōkō · Kyoto transcription
+  summary_en: Kojima Shōshin examines historical measures of capacity. This draft transcribes only images 3–8 of the ten in the library manifest.
+  orgs_en: []
+ds-kyoto-rb00005493:
+  name_en: Yakurō shūji tekiyō · Kyoto transcription
+  title_en: Yakurō shūji tekiyō · Kyoto transcription
+  summary_en: A copying note dates to 1810. Check names, mnemonics and tables against 14 source images using 437 linked units.
+  orgs_en: []
+ds-kyoto-rb00003269:
+  name_en: Shōfūsha yakushōroku · Kyoto transcription
+  title_en: Shōfūsha yakushōroku · Kyoto transcription
+  summary_en: Study how notes on ingredient origins and case histories differ from pasted lists of names, paediatric notes and food entries.
+  orgs_en: []
+ds-kyoto-rb00001189:
+  name_en: Iyaku hikki · Kyoto transcription
+  title_en: Iyaku hikki · Kyoto transcription
+  summary_en: Names of formulas and ingredients precede short surgical notes. Marginal corrections offer examples of revised spellings.
+  orgs_en: []
+ds-kyoto-rb00001686:
+  name_en: Kankaku chigen · Kyoto transcription
+  title_en: Kankaku chigen · Kyoto transcription
+  summary_en: The 1749 printing records cases from a Korean embassy to Japan, letters of thanks and exchanges between medical officers. Compare their distinct voices.
+  orgs_en: []
+ds-kyoto-rb00000824:
+  name_en: Ian · Kyoto transcription
+  title_en: Ian · Kyoto transcription
+  summary_en: A case starts in 1789, while a copying note dates from 1837. Follow return visits and reported speech without using the copy date as a visit date.
+  orgs_en: []
+ds-kyoto-rb00004575:
+  name_en: Nangai sensei chikenroku · Kyoto transcription
+  title_en: Nangai sensei chikenroku · Kyoto transcription
+  summary_en: The compiler explains how cases from Yoshimasu Nangai’s practice were selected. Compare the narrator and chronology with Seisekiroku.
+  orgs_en: []
+ds-kyoto-rb00000295:
+  name_en: Seisekiroku · Kyoto transcription
+  title_en: Seisekiroku · Kyoto transcription
+  summary_en: The compiler assembled cases from Yoshimasu Nangai’s practice. This copy has an 1821 preface and separates case narratives from reference material.
+  orgs_en: []
+ds-kyoto-rb00004270:
+  name_en: Tenkankyō keikenhen · Kyoto transcription
+  title_en: Tenkankyō keikenhen · Kyoto transcription
+  summary_en: The 1819 collection distinguishes family observations from the practitioner’s interpretations. Preserve its historical vocabulary when indexing cases.
+  orgs_en: []
+ds-kyoto-rb00004060:
+  name_en: Dan'itan · Kyoto transcription
+  title_en: Dan'itan · Kyoto transcription
+  summary_en: A manuscript on distinctions between symptoms and their relative importance. The 1918 stamp records library custody. Its composition and copying dates remain unclear.
+  orgs_en: []
+ds-kyoto-rb00001888:
+  name_en: Kyūgai ninshin chiken · Kyoto transcription
+  title_en: Kyūgai ninshin chiken · Kyoto transcription
+  summary_en: One case dated 1854 includes a drawing, consultations among practitioners and the family’s wishes. It documents historical communication practices.
+  orgs_en: []
+ds-kyoto-rb00001552:
+  name_en: Gagyū ian, Ian · Kyoto transcription
+  title_en: Gagyū ian, Ian · Kyoto transcription
+  summary_en: This release covers a single 1815 essay in Gagyū ian. Its 45 columns span the left half of image 24 through the left half of image 26.
+  orgs_en: []
+ds-kyoto-rb00003516:
+  name_en: Jinjutsu rōchiken · Kyoto transcription
+  title_en: Jinjutsu rōchiken · Kyoto transcription
+  summary_en: Only the upper volume survives in this holding. The main account of visits spans images 4–13, with separate locations for covers, stamps and blank leaves.
+  orgs_en: []
+ds-kyoto-rb00001837:
+  name_en: Gishi ian · Kyoto transcription
+  title_en: Gishi ian · Kyoto transcription
+  summary_en: Cases and return visits are grouped by condition or population. Kana glosses, bottom-of-page names and red reading marks distinguish annotations from the main text.
+  orgs_en: []
+ds-kyoto-rb00001285:
+  name_en: Eiroku tōsairoku · Kyoto transcription
+  title_en: Eiroku tōsairoku · Kyoto transcription
+  summary_en: A historical case manuscript preserves small type and circled marks. Its 1,346 units link back to 63 library images.
+  orgs_en: []
+ds-kyoto-rb00002421:
+  name_en: Kōbyō ryōhō hidensho · Kyoto transcription
+  title_en: Kōbyō ryōhō hidensho · Kyoto transcription
+  summary_en: Trace older oral disease terminology through 483 units linked to 23 images of a manuscript.
+  orgs_en: []
+ds-kyoto-rb00002476:
+  name_en: Gokinsai hōku · Kyoto transcription
+  title_en: Gokinsai hōku · Kyoto transcription
+  summary_en: Compare ophthalmic terminology across two divisions attributed to Fukuda in the library catalogue. The release links 1,273 units to 69 images.
+  orgs_en: []
+ds-kyoto-rb00002530:
+  name_en: Kodamaryū meryōhō · Kyoto transcription
+  title_en: Kodamaryū meryōhō · Kyoto transcription
+  summary_en: Study the vocabulary of the Kodama school of ophthalmology using 568 units mapped to 26 images. Compare it with other manuscripts.
+  orgs_en: []
+ds-kyoto-rb00002091:
+  name_en: Kusaka gyokugan ichiryū · Kyoto transcription
+  title_en: Kusaka gyokugan ichiryū · Kyoto transcription
+  summary_en: Compare instrument names and captions in a historical ophthalmic manuscript through 230 units mapped to 16 images.
+  orgs_en: []
+ds-kyoto-rb00003245:
+  name_en: Shōni shobyō chihōroku · Kyoto transcription
+  title_en: Shōni shobyō chihōroku · Kyoto transcription
+  summary_en: This paediatric manuscript opens with newborn entries. Small annotations and ink circles help identify quoted material.
+  orgs_en: []
+ds-kyoto-rb00002361:
+  name_en: Kōkoku ikei · Kyoto transcription
+  title_en: Kōkoku ikei · Kyoto transcription
+  summary_en: Trace family ties, teachers and writings. The library dates this copy to 1863, while the preface and colophon bear 1861.
+  orgs_en: []
+ds-kyoto-rb00002362:
+  name_en: Kōkoku irinden · Kyoto transcription
+  title_en: Kōkoku irinden · Kyoto transcription
+  summary_en: A one-volume manuscript records families, teachers, appointments and inscriptions. The closing note dates to 1822. The compiler’s name has variant spellings.
+  orgs_en: []
+ds-kyoto-rb00005183:
+  name_en: Honchō iseki · Kyoto transcription
+  title_en: Honchō iseki · Kyoto transcription
+  summary_en: Trace appointments, family lines and writings through citations to chronicles, diaries and genealogies across twelve fascicles in five volumes.
+  orgs_en: []
+ds-kyoto-rb00000922:
+  name_en: Ikan shintai · Kyoto transcription
+  title_en: Ikan shintai · Kyoto transcription
+  summary_en: Reconstruct career timelines from appointments, compensation and duties in two volumes with entries spanning 1681–1786.
+  orgs_en: []
+ds-kyoto-rb00000923:
+  name_en: Ikan seido kō · Kyoto transcription
+  title_en: Ikan seido kō · Kyoto transcription
+  summary_en: Study medical offices, ranks, appointments and education. A completion note dated 1850 belongs to another copy.
+  orgs_en: []
+ds-kyoto-rb00002850:
+  name_en: Jikii rekimei, Geka · Kyoto transcription
+  title_en: Jikii rekimei, Geka · Kyoto transcription
+  summary_en: A register aligns names, duties, succession and pay, with later changes in red and black. Useful for testing column alignment.
+  orgs_en: []
+ds-kyoto-rb00000914:
+  name_en: Igakukan sho-nyūyō koyakechō · Kyoto transcription
+  title_en: Igakukan sho-nyūyō koyakechō · Kyoto transcription
+  summary_en: Monthly accounts track supplies, fuel, wages and balances at a medical school. The proposed date of 1792 is inferred from calendar evidence.
+  orgs_en: []
+ds-kyoto-rb00013359:
+  name_en: Isui yakuhan shomoku kōhon · Kyoto transcription
+  title_en: Isui yakuhan shomoku kōhon · Kyoto transcription
+  summary_en: Two prefaces, classified lists and unread marks survive in this 1827 autograph draft. They document how a private school selected medical readings.
+  orgs_en: []
+ds-kyoto-rb00000578:
+  name_en: Konzan Gotō Sensei ōfuku shokan · Kyoto transcription
+  title_en: Konzan Gotō Sensei ōfuku shokan · Kyoto transcription
+  summary_en: Letters and short essays by Gotō Konzan and correspondents preserve reading marks and red comments. Separate quoted classics from later annotation.
+  orgs_en: []

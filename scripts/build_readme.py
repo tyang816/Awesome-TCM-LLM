@@ -152,6 +152,11 @@ LINK_LABEL_EN = {
     "配套工具": "Companion tool",
     "WHO 原书": "WHO publication",
     "馆藏原书": "Library copy",
+    "发布版本": "Release",
+    "对读本": "Comparison copy",
+    "数字化公告": "Digitisation notice",
+    "分藏日文说明": "Collection history (Japanese)",
+    "使用说明": "Usage terms",
     "馆藏条款": "Library terms",
     "书目": "Bibliography",
     "论文": "Paper",
@@ -1104,6 +1109,8 @@ def access_label(entry: dict, lang: str) -> str:
             labels.append(ACCESS_HINTS.get(access, "核对发布页"))
         else:
             labels.append({"open": "public record", "public-files": "files listed",
+                           "catalog-public-fulltext-unverified": "catalogue public, full text unverified",
+                           "digital-images-per-item-terms": "check image terms for each copy",
                            "public-files-with-documented-ethics-gaps": "check consent and usage rights"}.get(
                 access, access.replace("-", " ")))
     for code in entry.get("declared_licenses", []):
@@ -1343,6 +1350,15 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
             f"| [{t('四篇报告对照', 'Compare four reports')}]({comparison}) · "
             f"[{t('数据申请', 'Data access')}]({access}) · "
             f"[{t('主站解读（需登录）', 'Research notes (sign-in)')}]({portal.rstrip('/')}/items/tcm-tbosd/) |"
+        )
+    chart = index.get("ds-kyoto-rb00002347", {}).get("links", {})
+    if chart.get("DOI") and chart.get("馆藏原书"):
+        guide = "data/research/2026-12-27-kyoto-and-ai.md"
+        lines.append(
+            f"| {t('核对古医书转录', 'Check a historical transcription')} "
+            f"| [{t('行医八事图', 'Xing yi ba shi tu')}]({chart['DOI']}) "
+            f"| [{t('馆藏原书', 'Library copy')}]({chart['馆藏原书']}) · "
+            f"[{t('原图与转录对照', 'Compare scans and transcriptions')}]({guide}) |"
         )
     return lines + [""]
 

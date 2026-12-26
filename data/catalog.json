@@ -20780,7 +20780,7 @@
       "name": "京都大学富士川文库数字古医书",
       "type": "dataset",
       "year": 2018,
-      "summary_zh": "京都大学富士川文库收有和汉医书。与庆应藏本对读时要记录馆名、书名、卷次和图像编号。京都馆方按收藏单位规定用图条件，部分图像需注明馆藏、网页链接和改动情况。",
+      "summary_zh": "京都大学富士川文库藏有 4,340 余部、9,000 余册。查书用 RB 编号，调阅用索书号，引用图像时另记幅号。AI 转录应回看底本，影像使用按馆方规定。",
       "tags": [
         "classics",
         "multimodal",
@@ -20788,16 +20788,17 @@
       ],
       "links": {
         "网站": "https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa",
-        "条款": "https://rmda.kulib.kyoto-u.ac.jp/reuse"
+        "条款": "https://rmda.kulib.kyoto-u.ac.jp/reuse",
+        "数字化公告": "https://rmda.kulib.kyoto-u.ac.jp/news/2018-04-26-0"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "section": "东亚传统医学",
       "access": "digital-images-per-item-terms",
       "year_basis": "来源页面明确的项目或数字化年份",
       "evidence_level": "primary-page",
       "license_note": "Check the holding unit and item-specific terms on Kyoto’s reuse page. Do not transfer these terms to Keio copies.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "related_ids": [
         "ds-keio-fujikawa-medical-books"
       ]
@@ -50203,7 +50204,7 @@
       "orgs": [
         "日本庆应义塾大学"
       ],
-      "summary_zh": "庆应义塾大学公开富士川文库中的 997 册图像，目录可查书名、年代、版本和索书号。与京都大学分藏部分可用 IIIF 对读，两校图像的使用条件分别核查。",
+      "summary_zh": "庆应约藏 1,700 种、3,600 余册。馆方简介提到 997 册图像，本次逐页找到 1,341 个不同目录链接。分卷链接可能同属一书，引用时要核对书名、卷次和索书号。",
       "tags": [
         "classics",
         "east-asian-tm",
@@ -50211,13 +50212,15 @@
       ],
       "links": {
         "网站": "https://dcollections.lib.keio.ac.jp/ja/koisho",
-        "分藏说明": "https://dcollections.lib.keio.ac.jp/en/koisho/explanation"
+        "分藏说明": "https://dcollections.lib.keio.ac.jp/en/koisho/explanation",
+        "分藏日文说明": "https://dcollections.lib.keio.ac.jp/ja/koisho/explanation",
+        "使用说明": "https://dcollections.lib.keio.ac.jp/ja/about"
       },
       "license_note": "The listed volumes are viewable. Confirm reproduction and redistribution with Keio. Kyoto’s image terms do not cover this collection.",
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "access": "digital-images-per-item-terms",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "related_ids": [
         "ds-fujikawa-digital"
       ]
@@ -55321,8 +55324,20 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26",
-      "doi": "10.82748/rb00002406"
+      "verified_at": "2026-12-27",
+      "doi": "10.82748/rb00002406",
+      "holdings": [
+        {
+          "library_record_id": "RB00002406",
+          "shelfmark": "ソ/31",
+          "source_doi": "10.82748/rb00002406",
+          "source_canvases": 366,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002406/manifest.json"
+        }
+      ],
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "expert-kyoto-rb00002953",
@@ -55348,7 +55363,19 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "holdings": [
+        {
+          "library_record_id": "RB00002953",
+          "shelfmark": "ソ/83",
+          "source_doi": "10.82748/rb00002953",
+          "source_canvases": 534,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002953/manifest.json"
+        }
+      ],
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "expert-kyoto-rb00013647",
@@ -55376,7 +55403,23 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "holdings": [
+        {
+          "library_record_id": "RB00013647",
+          "shelfmark": "7-02/コ/24貴",
+          "source_doi": "10.82748/rb00013647",
+          "source_canvases": 1576,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013647/manifest.json"
+        },
+        {
+          "library_record_id": "RB00013648",
+          "shelfmark": "7-02/コ/32貴",
+          "source_doi": "10.82748/rb00013648",
+          "source_canvases": 1578,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013648/manifest.json"
+        }
+      ]
     },
     {
       "id": "expert-kyoto-rb00013384",
@@ -55403,8 +55446,17 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26",
-      "doi": "10.82748/rb00013384"
+      "verified_at": "2026-12-27",
+      "doi": "10.82748/rb00013384",
+      "holdings": [
+        {
+          "library_record_id": "RB00013384",
+          "shelfmark": "7-02/コ/4貴",
+          "source_doi": "10.82748/rb00013384",
+          "source_canvases": 787,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013384/manifest.json"
+        }
+      ]
     },
     {
       "id": "expert-kyoto-rb00003127",
@@ -55434,7 +55486,33 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "holdings": [
+        {
+          "library_record_id": "RB00003127",
+          "shelfmark": "シ/310",
+          "source_doi": "10.82748/rb00003127",
+          "source_canvases": 43,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003127/manifest.json"
+        },
+        {
+          "library_record_id": "RB00003125",
+          "shelfmark": "シ/307",
+          "source_doi": "10.82748/rb00003125",
+          "source_canvases": 90,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003125/manifest.json"
+        },
+        {
+          "library_record_id": "RB00003126",
+          "shelfmark": "シ/309",
+          "source_doi": "10.82748/rb00003126",
+          "source_canvases": 249,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003126/manifest.json"
+        }
+      ],
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "expert-kyoto-rb00005153",
@@ -55462,8 +55540,20 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26",
-      "doi": "10.82748/rb00005153"
+      "verified_at": "2026-12-27",
+      "doi": "10.82748/rb00005153",
+      "holdings": [
+        {
+          "library_record_id": "RB00005153",
+          "shelfmark": "ホ/43",
+          "source_doi": "10.82748/rb00005153",
+          "source_canvases": 3430,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005153/manifest.json"
+        }
+      ],
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "expert-kyoto-rb00013378",
@@ -55489,7 +55579,16 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "holdings": [
+        {
+          "library_record_id": "RB00013378",
+          "shelfmark": "7-02/キ/1貴",
+          "source_doi": "10.82748/rb00013378",
+          "source_canvases": 282,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013378/manifest.json"
+        }
+      ]
     },
     {
       "id": "expert-kyoto-rb00003434",
@@ -55517,8 +55616,20 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26",
-      "doi": "10.82748/rb00003434"
+      "verified_at": "2026-12-27",
+      "doi": "10.82748/rb00003434",
+      "holdings": [
+        {
+          "library_record_id": "RB00003434",
+          "shelfmark": "シ/504",
+          "source_doi": "10.82748/rb00003434",
+          "source_canvases": 274,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003434/manifest.json"
+        }
+      ],
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "expert-kyoto-rb00000539",
@@ -55545,8 +55656,20 @@
       },
       "license_note": "Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.",
       "status": "published",
-      "verified_at": "2026-12-26",
-      "doi": "10.82748/rb00000539"
+      "verified_at": "2026-12-27",
+      "doi": "10.82748/rb00000539",
+      "holdings": [
+        {
+          "library_record_id": "RB00000539",
+          "shelfmark": "キ/179",
+          "source_doi": "10.82748/rb00000539",
+          "source_canvases": 184,
+          "iiif_manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000539/manifest.json"
+        }
+      ],
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "paper-pmid-42366780",
@@ -60718,19 +60841,23 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24442277",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001353"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001353",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001353/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.2.0",
       "concept_doi": "10.5281/zenodo.24442271",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "大須眞福寺所藏故紙中涉醫事者抄寫(京都大學富士川文庫 オ/70)",
-      "shelfmark": "RB00001353",
+      "shelfmark": "オ/70",
       "related_ids": [
         "ds-fujikawa-digital"
-      ]
+      ],
+      "library_record_id": "RB00001353",
+      "source_doi": "10.82748/rb00001353",
+      "source_canvases": 13
     },
     {
       "id": "ds-kyoto-isho-mokuroku-kohon",
@@ -60753,16 +60880,20 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24726305",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00013358"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00013358",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013358/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24726304",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫書目錄稿本(京都大學四冊本)轉錄",
-      "shelfmark": "RB00013358"
+      "shelfmark": "7-02/イ/2貴",
+      "library_record_id": "RB00013358",
+      "source_doi": "10.82748/rb00013358",
+      "source_canvases": 152
     },
     {
       "id": "ds-kyoto-honcho-isho",
@@ -60785,16 +60916,23 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24733358",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005182"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005182",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005182/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.1",
       "concept_doi": "10.5281/zenodo.24727741",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "本朝醫書目錄(京都大學藏本)轉錄",
-      "shelfmark": "RB00005182"
+      "shelfmark": "ホ/161",
+      "library_record_id": "RB00005182",
+      "source_doi": "10.82748/rb00005182",
+      "source_canvases": 32,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-kokon-isho",
@@ -60817,19 +60955,23 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24729351",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002493"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002493",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002493/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24729350",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "古今醫書目錄(京都大學 RB00002493)轉錄",
-      "shelfmark": "RB00002493",
+      "shelfmark": "コ/218",
       "related_ids": [
         "ds-fujikawa-digital"
-      ]
+      ],
+      "library_record_id": "RB00002493",
+      "source_doi": "10.82748/rb00002493",
+      "source_canvases": 170
     },
     {
       "id": "ds-kyoto-saden-iji",
@@ -60852,19 +60994,23 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24785296",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002714"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002714",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002714/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.3.0",
       "concept_doi": "10.5281/zenodo.24774154",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "左傳醫事拔鈔(京都大學 RB00002714,漢文寫本)轉錄",
-      "shelfmark": "RB00002714",
+      "shelfmark": "サ/70",
       "related_ids": [
         "ds-fujikawa-digital"
-      ]
+      ],
+      "library_record_id": "RB00002714",
+      "source_doi": "10.82748/rb00002714",
+      "source_canvases": 18
     },
     {
       "id": "ds-kyoto-ika-shichiyo",
@@ -60887,16 +61033,23 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24733947",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000449"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000449",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000449/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24733946",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫家七要(附《脈候編》,京都大學藏本)轉錄",
-      "shelfmark": "RB00000449"
+      "shelfmark": "イ/87",
+      "library_record_id": "RB00000449",
+      "source_doi": "10.82748/rb00000449",
+      "source_canvases": 20,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-shosai-iwa",
@@ -60919,16 +61072,23 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24765637",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003198"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003198",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003198/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24765636",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "松齋醫話(1852 年京都大學藏刊本)轉錄",
-      "shelfmark": "RB00003198"
+      "shelfmark": "シ/698",
+      "library_record_id": "RB00003198",
+      "source_doi": "10.82748/rb00003198",
+      "source_canvases": 42,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-seijukan-gakki",
@@ -60951,19 +61111,23 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24725954",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003717"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003717",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003717/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24725953",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "躋壽館學規與醫庠諸生局學規(京都大學合綴本)轉錄",
-      "shelfmark": "RB00003717",
+      "shelfmark": "セ/178",
       "related_ids": [
         "ds-fujikawa-digital"
-      ]
+      ],
+      "library_record_id": "RB00003717",
+      "source_doi": "10.82748/rb00003717",
+      "source_canvases": 19
     },
     {
       "id": "paper-pmid-41859737",
@@ -63532,18 +63696,21 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24725839",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00022834"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00022834",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00022834/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24725838",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫事或問答話(京都大學藏本)轉錄與假名註記",
-      "shelfmark": "RB00022834",
+      "shelfmark": "7-02/イ/26",
       "source_canvases": 49,
-      "transcription_topic": "医学问答与外来词"
+      "transcription_topic": "医学问答与外来词",
+      "library_record_id": "RB00022834",
+      "source_doi": "10.82748/rb00022834"
     },
     {
       "id": "ds-kyoto-igaku-bengai",
@@ -63567,18 +63734,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24699716",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.3.0",
       "concept_doi": "10.5281/zenodo.24652828",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫學辨害(1681)全本轉錄與訓點資料",
-      "shelfmark": "RB00000903",
+      "shelfmark": "イ/83",
       "source_canvases": 766,
-      "transcription_topic": "古籍识读与标注"
+      "transcription_topic": "古籍识读与标注",
+      "library_record_id": "RB00000903",
+      "source_doi": "10.82748/rb00000903",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-ika-taigyo-yoran",
@@ -63602,18 +63775,21 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24711476",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00019862/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.1",
       "concept_doi": "10.5281/zenodo.24710986",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫家大業要覽(1705)轉錄與訓點資料",
-      "shelfmark": "RB00019862",
+      "shelfmark": "7-02/イ/76",
       "source_canvases": 86,
-      "transcription_topic": "术语与分类"
+      "transcription_topic": "术语与分类",
+      "library_record_id": "RB00019862",
+      "source_doi": "10.82748/rb00019862"
     },
     {
       "id": "ds-kyoto-iho-naigaishu",
@@ -63637,18 +63813,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24812522",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001162"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001162",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001162/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.2.0",
       "concept_doi": "10.5281/zenodo.24531868",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫方內外集(京都大學 RB00001162,寫本)轉錄",
-      "shelfmark": "RB00001162",
+      "shelfmark": "イ/296",
       "source_canvases": 44,
-      "transcription_topic": "古籍识读与标注"
+      "transcription_topic": "古籍识读与标注",
+      "library_record_id": "RB00001162",
+      "source_doi": "10.82748/rb00001162",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-shoni-ian",
@@ -63672,18 +63854,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24764461",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003232"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003232",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003232/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24764460",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "小兒醫案(京都大學藏寫本)轉錄",
-      "shelfmark": "RB00003232",
+      "shelfmark": "シ/414",
       "source_canvases": 53,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00003232",
+      "source_doi": "10.82748/rb00003232",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-honcho-hokon-irinden",
@@ -63707,18 +63895,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24727529",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005189"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005189",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005189/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24727528",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "本朝方今醫林傳(海內醫林傳,京都大學藏本)轉錄",
-      "shelfmark": "RB00005189",
+      "shelfmark": "カ/309",
       "source_canvases": 29,
-      "transcription_topic": "医家与书目"
+      "transcription_topic": "医家与书目",
+      "library_record_id": "RB00005189",
+      "source_doi": "10.82748/rb00005189",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-kogo-ian-kaishu",
@@ -63742,18 +63936,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24812456",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002360/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.2.0",
       "concept_doi": "10.5281/zenodo.24531811",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "庚午醫案會集(京都大學 RB00002360,寫本)轉錄",
-      "shelfmark": "RB00002360",
+      "shelfmark": "コ/148",
       "source_canvases": 21,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00002360",
+      "source_doi": "10.82748/rb00002360",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-igaku-shokanshu",
@@ -63777,18 +63977,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24812477",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000871"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000871",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000871/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.2.0",
       "concept_doi": "10.5281/zenodo.24531827",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫學小鑑集(京都大學 RB00000871,寫本)轉錄",
-      "shelfmark": "RB00000871",
+      "shelfmark": "イ/52",
       "source_canvases": 41,
-      "transcription_topic": "古籍识读与标注"
+      "transcription_topic": "古籍识读与标注",
+      "library_record_id": "RB00000871",
+      "source_doi": "10.82748/rb00000871",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-ijutsu-kikigaki",
@@ -63812,18 +64018,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24765285",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001015"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001015",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001015/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24765284",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫術聞書(京都大學藏寫本)轉錄",
-      "shelfmark": "RB00001015",
+      "shelfmark": "イ/173",
       "source_canvases": 19,
-      "transcription_topic": "术语与分类"
+      "transcription_topic": "术语与分类",
+      "library_record_id": "RB00001015",
+      "source_doi": "10.82748/rb00001015",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-ika-zokudan",
@@ -63847,18 +64059,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24724546",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000913"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000913",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000913/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.1",
       "concept_doi": "10.5281/zenodo.24724413",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫家俗談(京都大學藏抄本)轉錄與假名註記",
-      "shelfmark": "RB00000913",
+      "shelfmark": "イ/374",
       "source_canvases": 101,
-      "transcription_topic": "医学问答与外来词"
+      "transcription_topic": "医学问答与外来词",
+      "library_record_id": "RB00000913",
+      "source_doi": "10.82748/rb00000913",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-ika-meisu",
@@ -63882,18 +64100,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24728317",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000919"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000919",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000919/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24728316",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫家名數(京都大學藏本)轉錄",
-      "shelfmark": "RB00000919",
+      "shelfmark": "イ/97",
       "source_canvases": 113,
-      "transcription_topic": "术语与分类"
+      "transcription_topic": "术语与分类",
+      "library_record_id": "RB00000919",
+      "source_doi": "10.82748/rb00000919",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-princeton-zuanxiu-yixue-rumen",
@@ -63952,18 +64176,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24733546",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000874/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.1",
       "concept_doi": "10.5281/zenodo.24723256",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫學至要抄(1699 年刊本)轉錄與假名註記",
-      "shelfmark": "RB00000874",
+      "shelfmark": "イ/51",
       "source_canvases": 116,
-      "transcription_topic": "古籍识读与标注"
+      "transcription_topic": "古籍识读与标注",
+      "library_record_id": "RB00000874",
+      "source_doi": "10.82748/rb00000874",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-iho-kenroku",
@@ -63987,18 +64217,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24765199",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001138"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001138",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001138/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24765198",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫方驗錄(京都大學藏寫本)轉錄",
-      "shelfmark": "RB00001138",
+      "shelfmark": "イ/272",
       "source_canvases": 39,
-      "transcription_topic": "医家与书目"
+      "transcription_topic": "医家与书目",
+      "library_record_id": "RB00001138",
+      "source_doi": "10.82748/rb00001138",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-tokyo-iji-hokan",
@@ -64058,18 +64294,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24733930",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000906"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000906",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000906/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24733929",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫家さとし草(醫喩,京都大學藏本)轉錄",
-      "shelfmark": "RB00000906",
+      "shelfmark": "イ/86",
       "source_canvases": 23,
-      "transcription_topic": "医学问答与外来词"
+      "transcription_topic": "医学问答与外来词",
+      "library_record_id": "RB00000906",
+      "source_doi": "10.82748/rb00000906",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-ippondo-iji-setsuyaku",
@@ -64093,18 +64335,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24712331",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000467"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000467",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000467/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24712330",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "一本堂醫事說約(1808 年序)轉錄與訓點資料",
-      "shelfmark": "RB00000467",
+      "shelfmark": "イ/237",
       "source_canvases": 81,
-      "transcription_topic": "古籍识读与标注"
+      "transcription_topic": "古籍识读与标注",
+      "library_record_id": "RB00000467",
+      "source_doi": "10.82748/rb00000467",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-iji-ryakusetsu",
@@ -64128,18 +64376,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24765368",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001032"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001032",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001032/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24765367",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫事略説(1808 年京都大學藏寫本)轉錄",
-      "shelfmark": "RB00001032",
+      "shelfmark": "イ/392",
       "source_canvases": 32,
-      "transcription_topic": "医家与书目"
+      "transcription_topic": "医家与书目",
+      "library_record_id": "RB00001032",
+      "source_doi": "10.82748/rb00001032",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-princeton-yixue-qimeng-huibian",
@@ -64198,18 +64452,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24706460",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001220"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001220",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001220/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24706459",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫林蒙求(1805)轉錄與訓點資料",
-      "shelfmark": "RB00001220",
+      "shelfmark": "イ/346",
       "source_canvases": 160,
-      "transcription_topic": "古籍识读与标注"
+      "transcription_topic": "古籍识读与标注",
+      "library_record_id": "RB00001220",
+      "source_doi": "10.82748/rb00001220",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-honcho-shojaku-mokuroku",
@@ -64233,18 +64493,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24727855",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005188"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005188",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005188/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24727854",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "本朝書籍目錄(醫書部,衣關順菴編本)轉錄",
-      "shelfmark": "RB00005188",
+      "shelfmark": "ホ/164",
       "source_canvases": 13,
-      "transcription_topic": "医家与书目"
+      "transcription_topic": "医家与书目",
+      "library_record_id": "RB00005188",
+      "source_doi": "10.82748/rb00005188",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-iwa-emi",
@@ -64268,18 +64534,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24763850",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001224"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001224",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001224/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24763849",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫話(惠美三白口授,京都大學藏抄本)轉錄",
-      "shelfmark": "RB00001224",
+      "shelfmark": "イ/417",
       "source_canvases": 22,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00001224",
+      "source_doi": "10.82748/rb00001224",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-igaku-mogyu-chukai",
@@ -64303,18 +64575,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24707663",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000904"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000904",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000904/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24707662",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫學蒙求註解(1743 年序)轉錄與訓點資料",
-      "shelfmark": "RB00000904",
+      "shelfmark": "イ/84",
       "source_canvases": 122,
-      "transcription_topic": "医家与书目"
+      "transcription_topic": "医家与书目",
+      "library_record_id": "RB00000904",
+      "source_doi": "10.82748/rb00000904",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-teno-idan",
@@ -64338,18 +64616,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24765922",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004263"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004263",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004263/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24765921",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "轉翁醫譚(附抱神堂醫話卷六)轉錄",
-      "shelfmark": "RB00004263",
+      "shelfmark": "テ/18",
       "source_canvases": 26,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00004263",
+      "source_doi": "10.82748/rb00004263",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-kenno-ian",
@@ -64373,18 +64657,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24730874",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002320"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002320",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002320/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24730873",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "懸囊醫案(京都大學藏本)轉錄",
-      "shelfmark": "RB00002320",
+      "shelfmark": "ケ/146",
       "source_canvases": 32,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00002320",
+      "source_doi": "10.82748/rb00002320",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-ian-gakuho",
@@ -64408,18 +64698,21 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24763456",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00013357"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00013357",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013357/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24763455",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫案學步(京都大學藏自筆稿)轉錄",
-      "shelfmark": "RB00013357",
+      "shelfmark": "7-02/イ/1貴",
       "source_canvases": 148,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00013357",
+      "source_doi": "10.82748/rb00013357"
     },
     {
       "id": "ds-kyoto-ian-keimo",
@@ -64443,18 +64736,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24763965",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000827"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000827",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000827/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24763964",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫案啓蒙(京都大學藏刊本)轉錄",
-      "shelfmark": "RB00000827",
+      "shelfmark": "イ/3",
       "source_canvases": 21,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00000827",
+      "source_doi": "10.82748/rb00000827",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-isho-zakki",
@@ -64479,18 +64778,24 @@
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24787735",
         "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001022",
-        "馆藏条款": "https://rmda.kulib.kyoto-u.ac.jp/reuse"
+        "馆藏条款": "https://rmda.kulib.kyoto-u.ac.jp/reuse",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001022/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.3.0",
       "concept_doi": "10.5281/zenodo.24774079",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "醫書雜記(京都大學 RB00001022, 寫本)轉錄",
-      "shelfmark": "RB00001022",
+      "shelfmark": "イ/180",
       "source_canvases": 36,
-      "transcription_topic": "古籍识读与标注"
+      "transcription_topic": "古籍识读与标注",
+      "library_record_id": "RB00001022",
+      "source_doi": "10.82748/rb00001022",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "ds-kyoto-sukeyuki-iwa",
@@ -64514,18 +64819,24 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.5281/zenodo.24766116",
-        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003653"
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003653",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003653/manifest.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24766115",
       "listed_files": 1,
       "year_basis": "对应转录版本的发布年",
       "source_title": "祐之醫話(1857 年抄記京都大學藏本)轉錄",
-      "shelfmark": "RB00003653",
+      "shelfmark": "ス/27",
       "source_canvases": 33,
-      "transcription_topic": "医案与叙事"
+      "transcription_topic": "医案与叙事",
+      "library_record_id": "RB00003653",
+      "source_doi": "10.82748/rb00003653",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     },
     {
       "id": "person-yang-kuo-bjtu",
@@ -67166,6 +67477,1414 @@
       "license_note": "Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.",
       "related_ids": [
         "tcm-drl-course"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00000833",
+      "name": "Ian ruigo (1846) · Kyoto transcription",
+      "title_zh": "京都藏《补正医案类语》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.15",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25230881",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "1846 年刊本按症候、医案判断等主题收词。189 组日语旁训可追溯到原词，另有 81 幅附 1774 年本的局部对读。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.25230881",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000833",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000833/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00000833-ian-ruigo-1846/releases/tag/v0.2.0",
+        "对读本": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000832"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.25230880",
+      "year_basis": "转录版本的发布年",
+      "source_title": "《補正醫案類語》全五冊十二卷(1846,京都大學附屬圖書館富士川文庫 イ/368,RB00000833)",
+      "transcription_topic": "医案术语与日语旁训",
+      "library_record_id": "RB00000833",
+      "shelfmark": "イ/368",
+      "source_doi": "10.82748/rb00000833",
+      "source_canvases": 199,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002347",
+      "name": "Xing yi ba shi tu · Kyoto transcription",
+      "title_zh": "京都藏《行医八事图》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24763564",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "丁雄飞把望、闻、问、切和时间、地点等并列，附可填写的图式。适合用来追溯早期医案表格如何设计。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24763564",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002347",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002347/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/xing-yi-ba-shi-tu-kyoto-rb00002347/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24763563",
+      "year_basis": "转录版本的发布年",
+      "source_title": "行醫八事圖(京都大學藏抄本)轉錄",
+      "transcription_topic": "四诊与医案格式",
+      "library_record_id": "RB00002347",
+      "shelfmark": "コ/136",
+      "source_doi": "10.82748/rb00002347",
+      "source_canvases": 12,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00003472",
+      "name": "Shinkyoku zusetsu · Kyoto transcription",
+      "title_zh": "京都藏《诊极图说》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24405227",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "转录保留彩绘腹图的图题和定位，部分文字省录。馆目记两卷两册，书内另见上、中、下卷题，做图文对照时宜保留两套编号。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24405227",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003472",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003472/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00003472-shinkyoku-zusetsu/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24405043",
+      "year_basis": "转录版本的发布年",
+      "source_title": "診極圖説(江戶時代抄本,京都大學 シ/542)",
+      "transcription_topic": "图文对应与卷次",
+      "library_record_id": "RB00003472",
+      "shelfmark": "シ/542",
+      "source_doi": "10.82748/rb00003472",
+      "source_canvases": 38,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00003939",
+      "name": "Sorai Sensei sonanhyō · Kyoto transcription",
+      "title_zh": "京都藏《徂徕先生素难评》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.20",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24399087",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "荻生徂徕借篇名、引文和异文讨论《素问》《难经》的成书。可把原评与编者大埜通明的辨异分开检索。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24399087",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003939",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003939/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00003939-sorai-sonanhyo/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24398890",
+      "year_basis": "转录版本的发布年",
+      "source_title": "徂徠先生素難評(1765 年序,京都大學 ソ/30)",
+      "transcription_topic": "经典校勘",
+      "library_record_id": "RB00003939",
+      "shelfmark": "ソ/30",
+      "source_doi": "10.82748/rb00003939",
+      "source_canvases": 32,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00001243",
+      "name": "Kōtsū settsū dō, with In'yō ekibyō bengo · Kyoto transcription",
+      "title_zh": "京都藏《㽲痛切痛同》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24403308",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "首篇考辨几种腹痛用字，附篇追查《伤寒论》病名异文。两篇署记分别为 1851 年和 1849 年。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24403308",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001243",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001243/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00001243-kotsu-settsu-do/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24403215",
+      "year_basis": "转录版本的发布年",
+      "source_title": "㽲痛切痛同附陰陽易病辨誤(1851、1849 年篇末署記,京都大學 テ/7)",
+      "transcription_topic": "古籍异体字",
+      "library_record_id": "RB00001243",
+      "shelfmark": "テ/7",
+      "source_doi": "10.82748/rb00001243",
+      "source_canvases": 8,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002629",
+      "name": "Kontei kangoryōkō · Kyoto transcription",
+      "title_zh": "京都藏《今定汉五量考》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24783337",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "CC BY 4.0 covers original editorial description and arrangement. Source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "小岛尚真考察古医籍的容量单位。此版只转录馆方第 3 至 8 幅，共 6 幅，全册索引有 10 幅。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24783337",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002629",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002629/manifest.json"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.1",
+      "concept_doi": "10.5281/zenodo.24773902",
+      "year_basis": "转录版本的发布年",
+      "source_title": "今定漢五量考(京都大學 RB00002629,1854 年刊本)轉錄",
+      "transcription_topic": "古医籍度量衡",
+      "library_record_id": "RB00002629",
+      "shelfmark": "コ/135",
+      "source_doi": "10.82748/rb00002629",
+      "source_canvases": 10,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ],
+      "transcription_scope": "3–8 of 10"
+    },
+    {
+      "id": "ds-kyoto-rb00005493",
+      "name": "Yakurō shūji tekiyō · Kyoto transcription",
+      "title_zh": "京都藏《药笼修治摘要》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24812762",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "抄记署 1810 年。方名、口诀和索引分层记录，437 个单元可以回到 14 幅原图核字。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24812762",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005493",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005493/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/yakuro-shuchi-shoyo-kyoto-rb00005493/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24651054",
+      "year_basis": "转录版本的发布年",
+      "source_title": "藥籠修治摘要(京都大學 RB00005493,1810 年抄記寫本)轉錄",
+      "transcription_topic": "药名与索引",
+      "library_record_id": "RB00005493",
+      "shelfmark": "ヤ/62",
+      "source_doi": "10.82748/rb00005493",
+      "source_canvases": 14,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00003269",
+      "name": "Shōfūsha yakushōroku · Kyoto transcription",
+      "title_zh": "京都藏《松风舍药症录》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24764073",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "开头谈药材产地与辨识，后文夹有病例和另贴的药名、儿科及饮食条目。可比较正文和附页的写法。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24764073",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003269",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003269/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/shofusha-yakushoroku-kyoto-rb00003269/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24764072",
+      "year_basis": "转录版本的发布年",
+      "source_title": "松風舍藥症錄(京都大學藏寫本)轉錄",
+      "transcription_topic": "药材辨识与附页",
+      "library_record_id": "RB00003269",
+      "shelfmark": "シ/448",
+      "source_doi": "10.82748/rb00003269",
+      "source_canvases": 19,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00001189",
+      "name": "Iyaku hikki · Kyoto transcription",
+      "title_zh": "京都藏《医约笔记》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24764736",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "卷首按方名、药名分列，后段记录外科病候，保留栏侧改字。适合对照原写和修订后的词形。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24764736",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001189",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001189/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/iyaku-hikki-kyoto-rb00001189/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24764735",
+      "year_basis": "转录版本的发布年",
+      "source_title": "醫約筆記(京都大學藏寫本)轉錄",
+      "transcription_topic": "方名与批改",
+      "library_record_id": "RB00001189",
+      "shelfmark": "イ/319",
+      "source_doi": "10.82748/rb00001189",
+      "source_canvases": 21,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00001686",
+      "name": "Kankaku chigen · Kyoto transcription",
+      "title_zh": "京都藏《韩客治验》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.20",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24400771",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "1749 年刊本收朝鲜通信使一行的病例、致谢信及日朝医官问答，可区分患者经历和医者讨论。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24400771",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001686",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001686/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00001686-kankaku-chigen/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24400647",
+      "year_basis": "转录版本的发布年",
+      "source_title": "韓客治驗(1749 年,京都大學 カ/200)",
+      "transcription_topic": "跨地区医学交流",
+      "library_record_id": "RB00001686",
+      "shelfmark": "カ/200",
+      "source_doi": "10.82748/rb00001686",
+      "source_canvases": 25,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00000824",
+      "name": "Ian · Kyoto transcription",
+      "title_zh": "京都藏《医案》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24403029",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "首例始于 1789 年，抄写题记为 1837 年。书中保留复诊与医者转述，适合比较诊察时间和抄录时间。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24403029",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000824",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000824/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00000824-ian/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24402859",
+      "year_basis": "转录版本的发布年",
+      "source_title": "醫案(京都大學 イ/2,天保八年抄記)",
+      "transcription_topic": "复诊时间线",
+      "library_record_id": "RB00000824",
+      "shelfmark": "イ/2",
+      "source_doi": "10.82748/rb00000824",
+      "source_canvases": 22,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00004575",
+      "name": "Nangai sensei chikenroku · Kyoto transcription",
+      "title_zh": "京都藏《南涯先生治验录》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24403913",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "卷首交代选案原则，再录吉益南涯诊治经历。可与《成迹录》按病程和叙述者对读。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24403913",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004575",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004575/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00004575-nangai-chikenroku/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24403745",
+      "year_basis": "转录版本的发布年",
+      "source_title": "南涯先生治驗錄(1831 年抄記,京都大學 ナ/53)",
+      "transcription_topic": "医案选编",
+      "library_record_id": "RB00004575",
+      "shelfmark": "ナ/53",
+      "source_doi": "10.82748/rb00004575",
+      "source_canvases": 30,
+      "related_ids": [
+        "ds-fujikawa-digital",
+        "ds-kyoto-rb00000295"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00000295",
+      "name": "Seisekiroku · Kyoto transcription",
+      "title_zh": "京都藏《成迹录》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24404825",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "中川壶山辑录吉益南涯医案，两卷本有 1821 年序。医案和卷末检方、序跋各有用途，宜分别检索。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24404825",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000295",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000295/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00000295-seisekiroku/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24404571",
+      "year_basis": "转录版本的发布年",
+      "source_title": "成蹟錄(1821 年序本,京都大學 セ/177)",
+      "transcription_topic": "同一医家不同编本",
+      "library_record_id": "RB00000295",
+      "shelfmark": "セ/177",
+      "source_doi": "10.82748/rb00000295",
+      "source_canvases": 75,
+      "related_ids": [
+        "ds-fujikawa-digital",
+        "ds-kyoto-rb00004575"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00004270",
+      "name": "Tenkankyō keikenhen · Kyoto transcription",
+      "title_zh": "京都藏《癫痫狂经验编》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24404218",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "1819 年刊本并列家属观察、病程与医者判断。检索时保留原书病名，避免直接套用现代诊断分类。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24404218",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004270",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004270/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00004270-tenkankyo-keikenhen/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24404023",
+      "year_basis": "转录版本的发布年",
+      "source_title": "癲癇狂經驗編(1819 年江戶刊,京都大學 テ/25)",
+      "transcription_topic": "历史病名",
+      "library_record_id": "RB00004270",
+      "shelfmark": "テ/25",
+      "source_doi": "10.82748/rb00004270",
+      "source_canvases": 29,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00004060",
+      "name": "Dan'itan · Kyoto transcription",
+      "title_zh": "京都藏《断医谭》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24406713",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "抄本讨论辨证时的主次、轻重和病症分类。卷首的 1918 年是馆藏印记，成书和抄写年代待考。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24406713",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004060",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004060/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00004060-danitan/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24406442",
+      "year_basis": "转录版本的发布年",
+      "source_title": "斷醫譚(京都大學富士川文庫 タ/91)",
+      "transcription_topic": "辨证与分类",
+      "library_record_id": "RB00004060",
+      "shelfmark": "タ/91",
+      "source_doi": "10.82748/rb00004060",
+      "source_canvases": 21,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00001888",
+      "name": "Kyūgai ninshin chiken · Kyoto transcription",
+      "title_zh": "京都藏《宫外妊娠治验》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24409900",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "1854 年署记的一则病例附手绘图，记录医者会商与家属意愿，可用于研究当时如何书写医患沟通。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24409900",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001888",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001888/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00001888-kyugai-ninshin-chiken/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24409854",
+      "year_basis": "转录版本的发布年",
+      "source_title": "宮外妊娠治驗(1854 年署記,京都大學 キ/58)",
+      "transcription_topic": "单例叙事与附图",
+      "library_record_id": "RB00001888",
+      "shelfmark": "キ/58",
+      "source_doi": "10.82748/rb00001888",
+      "source_canvases": 24,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00001552",
+      "name": "Gagyū ian, Ian · Kyoto transcription",
+      "title_zh": "京都藏《卧牛医案·医案篇》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24410001",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "只收《卧牛医案》内署 1815 年的〈医案〉，共 45 栏，位于馆方第 24 幅左半至第 26 幅左半。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24410001",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001552",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001552/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00001552-gagyu-ian/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24409996",
+      "year_basis": "转录版本的发布年",
+      "source_title": "《臥牛醫案》〈醫案〉(1815 年署記,京都大學 カ/86)",
+      "transcription_topic": "篇章定位",
+      "library_record_id": "RB00001552",
+      "shelfmark": "カ/86",
+      "source_doi": "10.82748/rb00001552",
+      "source_canvases": 52,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ],
+      "transcription_scope": "24L–26L of 52, essay only"
+    },
+    {
+      "id": "ds-kyoto-rb00003516",
+      "name": "Jinjutsu rōchiken · Kyoto transcription",
+      "title_zh": "京都藏《仁术楼治验·上卷》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.21",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24410248",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "京都仅藏上卷。主篇对应第 4 幅左半至第 13 幅左半，另有函套、印记和空叶的定位信息。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24410248",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003516",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003516/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00003516-jinjutsu-rochiken/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24410223",
+      "year_basis": "转录版本的发布年",
+      "source_title": "仁術樓治驗上卷(1861年起記,京都大學 シ/560(現存上卷))",
+      "transcription_topic": "出诊记录",
+      "library_record_id": "RB00003516",
+      "shelfmark": "シ/560",
+      "source_doi": "10.82748/rb00003516",
+      "source_canvases": 21,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ],
+      "transcription_scope": "4L–13L of 21, main text"
+    },
+    {
+      "id": "ds-kyoto-rb00001837",
+      "name": "Gishi ian · Kyoto transcription",
+      "title_zh": "京都藏《宜子医案》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.22",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24441551",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "按病候和人群编排个案与复诊记录。假名夹注、页下方名和朱笔训点有助于区分正文与阅读标记。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24441551",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001837",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001837/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00001837-gishi-ian/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24440695",
+      "year_basis": "转录版本的发布年",
+      "source_title": "宜子醫案(京都大學富士川文庫 キ/20)",
+      "transcription_topic": "病候分类与夹注",
+      "library_record_id": "RB00001837",
+      "shelfmark": "キ/20",
+      "source_doi": "10.82748/rb00001837",
+      "source_canvases": 50,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00001285",
+      "name": "Eiroku tōsairoku · Kyoto transcription",
+      "title_zh": "京都藏《永禄投剂录》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24812207",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "病例和投方记载中保留小字、圈记等版面线索。1,346 个单元可回查 63 幅馆藏图像。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24812207",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001285",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001285/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/eiroku-tozairoku-kyoto-rb00001285/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24633132",
+      "year_basis": "转录版本的发布年",
+      "source_title": "永祿投劑錄(京都大學 RB00001285,寫本)轉錄",
+      "transcription_topic": "医案标记",
+      "library_record_id": "RB00001285",
+      "shelfmark": "エ/12",
+      "source_doi": "10.82748/rb00001285",
+      "source_canvases": 63,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002421",
+      "name": "Kōbyō ryōhō hidensho · Kyoto transcription",
+      "title_zh": "京都藏《口病疗法秘传书》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24812284",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "写本记录口腔病候的历史分类。483 个单元对应 23 幅图，便于回看病名原字。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24812284",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002421",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002421/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/koubyou-ryouhou-hidensho-kyoto-rb00002421/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24633169",
+      "year_basis": "转录版本的发布年",
+      "source_title": "口病療法秘傳書(京都大學 RB00002421,寫本)轉錄",
+      "transcription_topic": "口腔病名史",
+      "library_record_id": "RB00002421",
+      "shelfmark": "コ/193",
+      "source_doi": "10.82748/rb00002421",
+      "source_canvases": 23,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002476",
+      "name": "Gokinsai hōku · Kyoto transcription",
+      "title_zh": "京都藏《眼科五禽斋方矩》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24812225",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "馆目署福田经德撰，正文分上下卷。1,273 个单元定位到 69 幅图，可以按卷比较术语。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24812225",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002476",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002476/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/gokinsai-hoku-kyoto-rb00002476/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24633176",
+      "year_basis": "转录版本的发布年",
+      "source_title": "眼科五禽齋方矩(京都大學 RB00002476,1804 年序跋寫本)轉錄",
+      "transcription_topic": "眼科文献",
+      "library_record_id": "RB00002476",
+      "shelfmark": "コ/21",
+      "source_doi": "10.82748/rb00002476",
+      "source_canvases": 69,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002530",
+      "name": "Kodamaryū meryōhō · Kyoto transcription",
+      "title_zh": "京都藏《儿玉流目疗法》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24812239",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "儿玉流眼科写本保留眼病的历史说法。568 个单元可回查 26 幅图，适合与其他眼科写本对读。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24812239",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002530",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002530/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kodama-ryu-meryoho-kyoto-rb00002530/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24633197",
+      "year_basis": "转录版本的发布年",
+      "source_title": "兒玉流目療法(京都大學 RB00002530,寫本)轉錄",
+      "transcription_topic": "眼科流派",
+      "library_record_id": "RB00002530",
+      "shelfmark": "コ/59",
+      "source_doi": "10.82748/rb00002530",
+      "source_canvases": 26,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002091",
+      "name": "Kusaka gyokugan ichiryū · Kyoto transcription",
+      "title_zh": "京都藏《日下玉眼一流》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.04",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25220247",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "眼科写本保留图例题记和器具名称。转录将 230 个单元定位到 16 幅图，适合核对图题与术语。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.25220247",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002091",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002091/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.25220246",
+      "year_basis": "转录版本的发布年",
+      "source_title": "日下玉眼一流(京都大學 RB00002091,寫本)轉錄",
+      "transcription_topic": "眼科图题与器具",
+      "library_record_id": "RB00002091",
+      "shelfmark": "ク/3",
+      "source_doi": "10.82748/rb00002091",
+      "source_canvases": 16,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ],
+      "manifest_note": "The catalogue and manifest use different hosts for the same record. Follow the library link."
+    },
+    {
+      "id": "ds-kyoto-rb00003245",
+      "name": "Shōni shobyō chihōroku · Kyoto transcription",
+      "title_zh": "京都藏《小儿诸病治法录》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24764552",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "馆目署盐濑公祐撰，由初生儿条目展开。小字引文与原墨圈记可用于识别抄本中的引用边界。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24764552",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003245",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003245/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/shoni-shobyo-chiho-kyoto-rb00003245/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24764551",
+      "year_basis": "转录版本的发布年",
+      "source_title": "小兒諸病治法錄(京都大學藏寫本)轉錄",
+      "transcription_topic": "儿科书写",
+      "library_record_id": "RB00003245",
+      "shelfmark": "シ/424",
+      "source_doi": "10.82748/rb00003245",
+      "source_canvases": 18,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002361",
+      "name": "Kōkoku ikei · Kyoto transcription",
+      "title_zh": "京都藏《皇国医系》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24763099",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "按家系、师承和著作追溯日本医家。馆目记 1863 年，序与刊记署 1861 年，引用时宜注明所据。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24763099",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002361",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002361/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kokoku-ikei-kyoto-rb00002361/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24763098",
+      "year_basis": "转录版本的发布年",
+      "source_title": "皇國醫系(京都大學藏本)轉錄",
+      "transcription_topic": "医家谱系与著作",
+      "library_record_id": "RB00002361",
+      "shelfmark": "コ/149",
+      "source_doi": "10.82748/rb00002361",
+      "source_canvases": 53,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002362",
+      "name": "Kōkoku irinden · Kyoto transcription",
+      "title_zh": "京都藏《皇国医林传》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.26",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24552379",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "一卷抄本兼录家世、师承、任职与碑志，附言署 1822 年。馆目与题署的人名用字有差异。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24552379",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002362",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002362/manifest.json"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24552327",
+      "year_basis": "转录版本的发布年",
+      "source_title": "皇國醫林傳(1822 附言,京都大學 コ/225)",
+      "transcription_topic": "医家传记",
+      "library_record_id": "RB00002362",
+      "shelfmark": "コ/225",
+      "source_doi": "10.82748/rb00002362",
+      "source_canvases": 28,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00005183",
+      "name": "Honchō iseki · Kyoto transcription",
+      "title_zh": "京都藏《本朝医迹》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24727376",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "十二卷五册，引用史书、日记和系图。可沿引文核对医家任官经历、家系和著述。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24727376",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005183",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005183/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/honcho-iseki-kyoto-rb00005183/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24727375",
+      "year_basis": "转录版本的发布年",
+      "source_title": "本朝醫蹟(京都大學五冊本)轉錄",
+      "transcription_topic": "医家生平与史料",
+      "library_record_id": "RB00005183",
+      "shelfmark": "ホ/162",
+      "source_doi": "10.82748/rb00005183",
+      "source_canvases": 761,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00000922",
+      "name": "Ikan shintai · Kyoto transcription",
+      "title_zh": "京都藏《医官进退》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24724843",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "乾坤两册按日期记医官任免、待遇和差遣，所见条目跨 1681 至 1786 年，可整理人物任职时间线。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24724843",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000922",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000922/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/ikan-shintai-kyoto-rb00000922/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24724842",
+      "year_basis": "转录版本的发布年",
+      "source_title": "醫官進退(京都大學藏乾、坤冊)轉錄",
+      "transcription_topic": "任免记录",
+      "library_record_id": "RB00000922",
+      "shelfmark": "イ/100",
+      "source_doi": "10.82748/rb00000922",
+      "source_canvases": 153,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00000923",
+      "name": "Ikan seido kō · Kyoto transcription",
+      "title_zh": "京都藏《医官制度考》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24725103",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "汇集职名、位阶、任用与医学教育材料。另一本所署的 1850 年成稿记需与此本的年代区分。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24725103",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000923",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000923/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/ikan-seido-ko-kyoto-rb00000923/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24725102",
+      "year_basis": "转录版本的发布年",
+      "source_title": "醫官制度攷(京都大學藏本)轉錄",
+      "transcription_topic": "医官制度",
+      "library_record_id": "RB00000923",
+      "shelfmark": "イ/101",
+      "source_doi": "10.82748/rb00000923",
+      "source_canvases": 57,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00002850",
+      "name": "Jikii rekimei, Geka · Kyoto transcription",
+      "title_zh": "京都藏《直医历名·外科》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24762844",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "表格并列外科医者姓名、任职、家督与俸给，夹有朱墨异动记录。适合测试表格识别和跨栏关联。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24762844",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002850",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002850/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/jikii-rekimei-geka-kyoto-rb00002850/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24762843",
+      "year_basis": "转录版本的发布年",
+      "source_title": "直醫歷名・外科(京都大學藏本)轉錄與名冊格位",
+      "transcription_topic": "名册表格",
+      "library_record_id": "RB00002850",
+      "shelfmark": "チ/129",
+      "source_doi": "10.82748/rb00002850",
+      "source_canvases": 20,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00000914",
+      "name": "Igakukan sho-nyūyō koyakechō · Kyoto transcription",
+      "title_zh": "京都藏《医学馆诸入用小译帐》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24725679",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "逐月记医学馆用纸、燃料和工钱等开支与结余。主要年份推定为 1792 年，尚需与历日核对。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24725679",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000914",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000914/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/igakukan-ledger-kyoto-rb00000914/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24725678",
+      "year_basis": "转录版本的发布年",
+      "source_title": "醫學館諸入用小譯帳(京都大學藏本)影像索引與草書辨讀",
+      "transcription_topic": "医学教育与账簿",
+      "library_record_id": "RB00000914",
+      "shelfmark": "イ/25",
+      "source_doi": "10.82748/rb00000914",
+      "source_canvases": 116,
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-rb00013359",
+      "name": "Isui yakuhan shomoku kōhon · Kyoto transcription",
+      "title_zh": "京都藏《医粹约范书目稿本》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24727646",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "1827 年自笔稿保存两套序和分类书目，还有未读标记。可研究家塾如何选书及调整课程阅读次序。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24727646",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00013359",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013359/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/kyoto-rb00013359-isui-yakuhan-preface/releases/tag/v0.2.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24345903",
+      "year_basis": "转录版本的发布年",
+      "source_title": "醫粹約範書目稿本(京都大學 RB00013359,1827)轉錄",
+      "transcription_topic": "医学教育与书目",
+      "library_record_id": "RB00013359",
+      "shelfmark": "7-02/イ/3貴",
+      "source_doi": "10.82748/rb00013359",
+      "source_canvases": 31
+    },
+    {
+      "id": "ds-kyoto-rb00000578",
+      "name": "Konzan Gotō Sensei ōfuku shokan · Kyoto transcription",
+      "title_zh": "京都藏《艮山后藤先生往复书简》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24763689",
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "The record lists CC BY 4.0. Check which editorial contributions it covers. The source text and Kyoto images have separate terms.",
+      "access_checked_at": "2026-12-27",
+      "summary_zh": "后藤艮山等人的往返信札和短论保留训点、朱笔批记，可从往来文字区分引经、辩论和后人批注。",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "east-asian-tm",
+        "ai-transcription",
+        "ocr"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24763689",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000578",
+        "IIIF": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000578/manifest.json",
+        "发布版本": "https://github.com/poplolioi11/konzan-goto-correspondence-kyoto-rb00000578/releases/tag/v0.1.0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24763688",
+      "year_basis": "转录版本的发布年",
+      "source_title": "艮山後藤先生往復書簡(京都大學藏抄本)轉錄",
+      "transcription_topic": "医家通信",
+      "library_record_id": "RB00000578",
+      "shelfmark": "コ/126",
+      "source_doi": "10.82748/rb00000578",
+      "source_canvases": 40,
+      "related_ids": [
+        "ds-fujikawa-digital"
       ]
     }
   ]

@@ -13,7 +13,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 365 | 获取条件 Access 333 · 许可备注 Licence notes 330 | 缺访问说明 32 · 缺许可备注 35 |
+| [数据 · Data](Datasets.md) | 399 | 获取条件 Access 367 · 许可备注 Licence notes 364 | 缺访问说明 32 · 缺许可备注 35 |
 | [模型与产品 · Models](Models.md) | 149 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 187 | 同族号 186 | 族号待查 1 |
 | [人物 · People](People.md) | 601 | 单列校方导师依据 268 | 按年度核招生目录及团队变动 |
