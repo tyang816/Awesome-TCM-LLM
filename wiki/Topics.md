@@ -210,7 +210,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（88）
+## 针灸 · Acupuncture（90）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -229,6 +229,7 @@
 | 2026 | 研究 | 从症状文本到选穴记录的分层分类 | [DOI](<https://doi.org/10.1016/j.joim.2026.01.003>) |
 | 2026 | 研究 | 手部穴位与反射区的联合图像识别 | [DOI](<https://doi.org/10.1016/j.isci.2026.114938>) |
 | 2026 | 研究 | 重用综述数据时哪些试验可以进入网络分析 | [DOI](<https://doi.org/10.1155/prm/5799642>) |
+| 2026 | 研究 | CME-AQA 怎样从两个视角评估针灸与推拿训练？ | [DOI](<https://doi.org/10.1109/tnsre.2026.3705649>) · [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) |
 | 2026 | 研究 | 利用面部关键点研究穴位图像定位 | [DOI](<https://doi.org/10.19852/j.cnki.jtcm.2026.03.013>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42365420/>) |
 | 2026 | 研究 | 手部穴位定位如何减少对体表标记的依赖 | [DOI](<https://doi.org/10.3390/s26175552>) |
 | 2026 | 研究 | 用计算机视觉比较不同经验组的艾灸动作 | [DOI](<https://doi.org/10.13703/j.0255-2930.20260311-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42744631/>) |
@@ -251,6 +252,7 @@
 | 2025 | 研究 | 背部图像特征不明显时如何评估定位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3511128>) |
 | 2025 | 研究 | 腹部图像中的多任务定位研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240207-0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40097227/>) |
 | 2025 | 研究 | 用深度学习监测针具图像的研究 | [DOI](<https://doi.org/10.1186/s12906-025-04853-7>) |
+| 2025 | 研究 | 上海中医药大学如何现场评估留学生针灸操作？ | [DOI](<https://doi.org/10.1089/acu.2024.0119>) |
 | 2025 | 研究 | 针灸脑影像研究中使用人工智能的注意事项 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241124-0001>) |
 | 2025 | 研究 | Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time | [DOI](<https://doi.org/10.13703/j.0255-2930.20240529-k0004>) |
 | 2025 | 研究 | 针灸临床决策支持系统怎样评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241128-0007>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40670162/>) |

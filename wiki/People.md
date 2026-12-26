@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 611 份人物档案。已单列 269 份校方导师依据，其中博士生导师 155 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
+共 615 份人物档案。已单列 270 份校方导师依据，其中博士生导师 156 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 269 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 270 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -72,6 +72,7 @@
 | 新疆 | 新疆大学 | — | [夏静静](https://imm.xju.edu.cn/info/1059/1372.htm) |
 | 香港 | 香港浸会大学 | [Shi Ping Zhang](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/) | — |
 | 澳门 | 澳门科技大学 | [于丽丽](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [于希](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) · [伍建林](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [吴其标](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [孙志广](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [张康](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [徐友华](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李健维](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李婷](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李煜](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [杨观虎](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [梁秋语](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [武密山](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [王珏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [罗培](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [范竞](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [蒙梓棋](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [邵乐](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈卫平](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈敏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [韩子天](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [颜培宇](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [黄琛](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) | — |
+| 其他 | 杜伦大学 | [Hubert P. H. Shum](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5) | — |
 
 </details>
 
@@ -1267,7 +1268,7 @@
 
 <a name="catalog-topic-36"></a>
 
-## 韩国（25）
+## 韩国（27）
 
 ### 韩国韩医学研究院（17）
 
@@ -1289,17 +1290,19 @@
 - [*韩国韩医学研究院*] **장호** 研究怎样把方剂简称和全称对应到同一个概念，比较过 BERT 和 GPT-4o，还参与方剂、单味药与疾病关系语料的建设。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/10069?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 - [*韩国韩医学研究院*] **김재욱** 参与 TFDR 和 MHDR 语料建设，两篇论文都标出疾病与方剂或单味药之间的关系。可在研究院成果目录逐年核对。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/0804?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 
+### 圆光大学（4）
+
+- **李元融** 圆光大学韩医科大学教授。做韩药网络药理，并开发草药与化学药相互作用预测模型。 [圆光大学韩医科大学] [[新闻](https://www.wku.ac.kr/%ec%9d%b4%ec%9b%90%ec%9c%b5-%ea%b5%90%ec%88%98-%ec%97%b0%ea%b5%ac%ed%8c%80-%ed%95%9c%ec%95%bd-%ed%95%a9%ec%84%b1%ec%9d%98%ec%95%bd%ed%92%88-%ec%83%81%ed%98%b8%ec%9e%91%ec%9a%a9-%ec%98%88%ec%b8%a1-ai.html)]
+- **Jungtae Leem** 圆光大学韩医科大学研究人员。研究脉诊仪用于韩医诊断教学。 [圆光大学韩医科大学] [[论文](https://jkom.org/journal/view.php?number=5266)]
+- [*圆光大学*] **이정한** 圆光大学报道确认他指导研究生 우현준 参与韩医推拿研究。论文中另有一位同样缩写为 J. H. Lee 的第一作者 Jin-Hyun Lee，两人单位不同。 [圆光大学] [[校方报道](https://kmed.wku.ac.kr/?p=5596)] [[方案](https://pubmed.ncbi.nlm.nih.gov/34941072/)] [[论文](https://pubmed.ncbi.nlm.nih.gov/36359575/)]
+- [*圆光大学*] **우현준** 2022 年圆光大学报道时为硕博连读研究生，指导教师为 이정한。方案署名 Hyeon-Jun Woo，结果论文署名 Hyeonjun Woo，均为第二作者。 [圆光大学] [[校方报道](https://kmed.wku.ac.kr/?p=5596)] [[方案](https://pubmed.ncbi.nlm.nih.gov/34941072/)] [[论文](https://pubmed.ncbi.nlm.nih.gov/36359575/)]
+
 ### 庆熙大学（4）
 
 - **朴延澈** 庆熙大学韩医科大学针灸科副教授。主持韩医组学与人工智能实验室，用大数据和机器学习研究韩医诊断。 [庆熙大学韩医科大学] [[主页](https://kmoa.khu.ac.kr/members)]
 - **Yeonhak Kim** 釜山大学韩医学校兼任教授、庆熙大学研究员。把多组学和人工智能用于韩医研究。 [釜山大学韩医学校，庆熙大学] [[主页](https://kmoa.khu.ac.kr/members)]
 - **Changwoog Yoon** K-Med Omics & AI 实验室研究人员，参与韩医数字化测量研究，开发接触角测量及临床数据分析软件。团队页列有负责人和分工。 [庆熙大学韩医科大学] [[主页](https://kmoa.khu.ac.kr/cv/changwoog-yoon)] [[团队](https://kmoa.khu.ac.kr/members)]
 - [*庆熙大学*] **채윤병** 庆熙大学韩医学院教授，研究经穴学。团队从古籍、医案和临床试验中提取穴位组合，比较不同资料呈现的规律。 [庆熙大学] [[学院](https://khglobal.khu.ac.kr/kmc_kor/user/contents/view.do?menuNo=4200079)] [[论文档案](https://khu.elsevierpure.com/en/publications/data-mining-of-acupoint-characteristics-from-the-classical-medica-2/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25574179/)]
-
-### 圆光大学（2）
-
-- **李元融** 圆光大学韩医科大学教授。做韩药网络药理，并开发草药与化学药相互作用预测模型。 [圆光大学韩医科大学] [[新闻](https://www.wku.ac.kr/%ec%9d%b4%ec%9b%90%ec%9c%b5-%ea%b5%90%ec%88%98-%ec%97%b0%ea%b5%ac%ed%8c%80-%ed%95%9c%ec%95%bd-%ed%95%a9%ec%84%b1%ec%9d%98%ec%95%bd%ed%92%88-%ec%83%81%ed%98%b8%ec%9e%91%ec%9a%a9-%ec%98%88%ec%b8%a1-ai.html)]
-- **Jungtae Leem** 圆光大学韩医科大学研究人员。研究脉诊仪用于韩医诊断教学。 [圆光大学韩医科大学] [[论文](https://jkom.org/journal/view.php?number=5266)]
 
 ### 大邱庆北科学技术院（1）
 
@@ -1343,7 +1346,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（19）
+## 其他（21）
 
 ### Western Sydney University（6）
 
@@ -1390,5 +1393,13 @@
 ### 智赋岐黄（1）
 
 - **李坤** 智赋岐黄创始人、董事长。负责四诊仪和天功中医人工智能大模型。 [智赋岐黄] [[新闻](http://business.china.com.cn/2025-12/16/content_43307776.shtml)]
+
+### 杜伦大学（1）
+
+- [*杜伦大学*] **Hubert P. H. Shum** 杜伦大学教授，研究计算机视觉与人体动作。Francis Xiatian Zhang 在博士论文致谢中列其为导师。两人合作研究双视角针灸和推拿动作评估。 [杜伦大学] [博导 · 核查 2026-12-27](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5) [[校方档案](https://www.durham.ac.uk/staff/hubert-shum/)] [[博士论文致谢](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5)] [[课题组档案](https://www.hubertshum.com/ppl_francisxiatianzhang.htm)] [[论文](https://doi.org/10.1109/TNSRE.2026.3705649)]
+
+### 爱丁堡大学（1）
+
+- [*爱丁堡大学*] **Francis Xiatian Zhang** CME-AQA 第一作者，在杜伦大学攻读博士期间由 Hubert P. H. Shum 指导。个人主页列出其后在爱丁堡大学的研究岗位，可从项目查数据与代码。 [爱丁堡大学] [[个人主页](https://francisxzhang.github.io/)] [[博士论文致谢](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5)] [[课题组档案](https://www.hubertshum.com/ppl_francisxiatianzhang.htm)] [[论文](https://doi.org/10.1109/TNSRE.2026.3705649)] [[代码](https://github.com/FrancisXZhang/cme-aqa)]
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

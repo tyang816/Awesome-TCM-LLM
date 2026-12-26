@@ -519,7 +519,7 @@ ds-linglan:
   name_en: LingLanMedBench
 ds-tcm-aqa61:
   title_en: TCM-AQA61 / CME-AQA
-  summary_en: Synchronised first- and third-person recordings cover acupuncture and Tuina skills on a simulated training platform. Two practitioners rated the performances. The video and annotations carry non-commercial terms.
+  summary_en: Each task covers 61 participants recorded from two synchronized views. Durham lists eight video archives, two XLSX annotation sheets and a README. Videos and annotations are for noncommercial use.
 ds-tcmeval-pa:
   title_en: TCMEval-PA
   summary_en: 328 multiple-choice items on prescription normative quality and safety auditing.
@@ -6827,7 +6827,7 @@ paper-pmid-36358954:
   summary_en: The study uses LIME to explain rankings. In cases with incomplete symptom records, the recorded prescription ranked first 35% of the time and in the top three 89% of the time. These metrics measure agreement with records.
 paper-pmid-36359575:
   name_en: 'Comparison of Concordance between Chuna Manual Therapy Diagnostic Methods (Palpation, X-ray, Artificial Intelligence Program) in Lumbar Spine: An Exploratory, Cross-Sectional Clinical Study'
-  summary_en: This cross-sectional study of 100 participants compares agreement across lumbar palpation, expert and non-expert radiograph readings, and AI-assisted readings by non-experts in Chuna assessment.
+  summary_en: Among 100 participants, expert readers had the highest within-group agreement, followed by non-experts with AI. The comparison measures agreement among readers and cannot establish standalone AI accuracy.
 paper-pmid-33665087:
   name_en: Machine learning-based prediction of Sasang constitution types using comprehensive clinical information and identification of key features for diagnosis
   summary_en: Four classifiers were compared on multicenter Sasang records. Body measurements, personality and cold–heat information contributed to classification. The best model’s mean F1 was about 0.60.
@@ -7464,7 +7464,7 @@ paper-pmid-39404192:
   summary_en: This computational study examines representations of multi-herb formulas. Interpret its predictions separately from clinical observations.
 paper-pmid-34941072:
   name_en: 'Comparison of concordance between chuna manual therapy diagnosis methods (palpation, X-ray, artificial intelligence program) in lumbar spine: An exploratory, cross-sectional, prospective observational study protocol'
-  summary_en: This 2021 protocol describes planned observer comparisons and assessment methods under KCT0006707. The linked 2022 article reports findings on this topic.
+  summary_en: The protocol planned a comparison of palpation, radiograph review and AI-assisted review in 100 participants. Registry entry KCT0006707 connects it to the results.
 person-sun-zhaocai:
   name_en: Sun Zhaocai
   summary_en: Listed for master’s supervision. An associate professor working on TCM data modelling and medical AI. The institute also describes his industry background and efforts to bring research into practice.
@@ -9889,3 +9889,35 @@ survey-pmid-42692968:
 paper-pmid-43177947:
   summary_en: The authors mapped points recommended together across four disease categories in 45 Korean medicine guidelines available through 26 December 2024.
   name_en: 'Mapping Acupuncture Point Recommendations in Korean Medicine Clinical Practice Guidelines: Insights from Data Mining and Network Analysis'
+paper-pmid-42319862:
+  summary_en: CME-AQA combines views, appearance and pose during training to handle occlusion. It reports classification scores and errors for continuous measures separately. The code page lists feature extraction among outstanding tasks.
+  name_en: Cross-View Multimodal Vision-Based Assessment Framework for Traditional Chinese Medicine Rehabilitation Training
+paper-pmid-40151438:
+  summary_en: Teachers used an observation scale for preparation, performance and feedback in acupuncture education. AI appears as a future direction.
+  name_en: Direct Observation of Procedural Skills as an Assessment Tool in Acupuncture Skills Training for International Students
+paper-pmid-43041294:
+  summary_en: The team classified nine manual techniques from 25 tactile channels and compared controllers for six movements. Physical validation used a silicone back phantom and measured force tracking.
+  name_en: 'From biomechanical data to robotic execution: design and control of an intelligent Tuina system'
+ds-chuna-kct0006707:
+  summary_en: The registration identifies a 100-participant lumbar reader study. Publisher supplements include a diagram and summary tables. Study data require a reasonable request. No public radiograph download was verified.
+  name_en: Chuna lumbar reader study (KCT0006707)
+person-durham-hubert-shum:
+  summary_en: Durham professor working on vision and human motion. Francis Xiatian Zhang acknowledges him as his PhD supervisor. They coauthored the dual-view acupuncture and Tuina study.
+  name_en: Hubert P. H. Shum
+  orgs_en:
+  - Durham University
+person-francis-xiatian-zhang:
+  summary_en: First author of CME-AQA. His thesis identifies Hubert P. H. Shum as his supervisor at Durham. His profile lists a later research appointment at Edinburgh.
+  name_en: Francis Xiatian Zhang
+  orgs_en:
+  - University of Edinburgh
+person-wku-lee-jung-han:
+  summary_en: Wonkwang identifies him as the supervisor of Hyeonjun Woo. The first author, Jin-Hyun Lee, shares his initials but has a different affiliation.
+  name_en: Jung-Han Lee
+  orgs_en:
+  - Wonkwang University
+person-wku-woo-hyeonjun:
+  summary_en: Wonkwang reported in 2022 that he was in a combined graduate programme supervised by Jung-Han Lee. The second author appears as Hyeon-Jun Woo in the protocol and Hyeonjun Woo in the results.
+  name_en: Hyeonjun Woo
+  orgs_en:
+  - Wonkwang University

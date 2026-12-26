@@ -72,7 +72,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（65）
+## 附代码的研究（66）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -86,6 +86,7 @@
 | 2026 | MTCMB | [代码](<https://github.com/Wayyuanyuan/MTCMB>) · [论文](<https://doi.org/10.1038/s41597-026-07967-w>) |
 | 2026 | AVDD-TCMI 结合面部区域特征和声音的多模态研究 | [代码](<https://github.com/Mar-rill3/AVDD-TCMI>) · [数据](<https://github.com/Mar-rill3/AVDD-TCMI-dataset>) · [论文](<https://doi.org/10.1016/j.eswa.2026.132655>) |
 | 2026 | MFF-TDF 舌照与生理指标的多来源融合 | [代码](<https://github.com/MLDMXM2017/MFF-TDF>) · [论文](<https://doi.org/10.1016/j.jare.2025.10.003>) |
+| 2026 | CME-AQA 怎样从两个视角评估针灸与推拿训练？ | [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) · [论文](<https://doi.org/10.1109/tnsre.2026.3705649>) |
 | 2026 | 将韩医院电子病历转换到 OMOP CDM：方法与意义 | [代码](<https://github.com/ManYoungPark/KCDM_OMOP>) · [论文](<https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-026-03418-z>) |
 | 2026 | 11010tianyi/awesome-Traditional_Chinese_medicine | [代码](<https://github.com/11010tianyi/awesome-Traditional_Chinese_medicine>) |
 | 2026 | Able034/TCMSeek-Web-Frontend | [代码](<https://github.com/Able034/TCMSeek-Web-Frontend>) |
@@ -146,7 +147,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（416）
+## 数据版本与访问（417）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -494,6 +495,7 @@
 | 2023 | TongueImage 复杂背景舌体分割资料 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) · [出处](<https://doi.org/10.17632/ch5j8c8vg3.1>) |
 | 2022 | CBLUE 中文生物医学语言理解评测 · 核对发布页 | [记录](<https://aclanthology.org/2022.acl-long.544/>) |
 | 2022 | 中文医疗社区问答与知识图谱 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00066>) |
+| 2022 | 韩医推拿腰椎判读一致性研究数据 · 向作者申请 | [记录](<https://doi.org/10.3390/diagnostics12112732>) |
 | 2022 | HIT 2.0 草药成分靶点库 · 仅核到论文 | [记录](<http://hit2.badd-cao.net/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/>) |
 | 2022 | IMCS-21 智能医疗问诊对话 · 文件可见 | [记录](<https://doi.org/10.1093/bioinformatics/btac817>) |
 | 2022 | LTM-TCM 中西医分子表型链接库 · 仅核到论文 | [记录](<https://doi.org/10.1016/j.phrs.2022.106185>) |

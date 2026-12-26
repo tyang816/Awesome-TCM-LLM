@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 416 | 获取条件 Access 416 · 许可备注 Licence notes 416 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 417 | 获取条件 Access 417 · 许可备注 Licence notes 417 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 149 | HF 目录 44 条，44 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 223 | 同族号 222 | 族号待查 1 |
-| [人物 · People](People.md) | 611 | 单列校方导师依据 269 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 987 | 附代码 65 | 补正式版、撤稿与更正 |
+| [人物 · People](People.md) | 615 | 单列校方导师依据 270 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 990 | 附代码 66 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 230 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 222 patents. 269 profiles have separate supervision evidence. 44 of 44 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 222 patents. 270 profiles have separate supervision evidence. 44 of 44 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 

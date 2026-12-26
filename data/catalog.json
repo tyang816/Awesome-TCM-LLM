@@ -5689,7 +5689,7 @@
       "year": 2026,
       "section": "评测基准",
       "title_zh": "TCM-AQA61 / CME-AQA 针灸推拿动作质量评估",
-      "summary_zh": "在模拟训练平台用第一和第三人称同步拍摄针灸与推拿操作，附两名专业人员的评估。可在杜伦大学查数据，视频与标注限非商业用途。",
+      "summary_zh": "针灸和推拿各记录 61 人，第一与第三人称视频同步拍摄。杜伦大学列出 8 个视频分包、2 个 XLSX 标注表和 1 份说明。视频和标注限非商业使用。",
       "tags": [
         "benchmark",
         "multimodal"
@@ -5703,17 +5703,23 @@
         "DOI": "https://doi.org/10.1109/TNSRE.2026.3705649",
         "代码": "https://github.com/FrancisXZhang/cme-aqa",
         "数据": "https://researchdata.durham.ac.uk/collections/r1jm214p229",
-        "数据许可": "https://github.com/FrancisXZhang/cme-aqa/blob/47f4015a5cecbb881d0fc5b5e34eca7f075eb45c/LICENSE.md"
+        "数据许可": "https://github.com/FrancisXZhang/cme-aqa/blob/47f4015a5cecbb881d0fc5b5e34eca7f075eb45c/LICENSE.md",
+        "针灸标注": "https://researchdata.durham.ac.uk/files/r19w032309c",
+        "推拿标注": "https://researchdata.durham.ac.uk/files/r12z10wq32r",
+        "馆藏说明": "https://researchdata.durham.ac.uk/files/r10z708w527"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "access": "public-source-downloads",
-      "license_note": "The project licence explicitly covers video and CSV annotations under CC BY-NC 4.0. Verify conditions for human-subject materials.",
-      "access_checked_at": "2026-12-26",
+      "license_note": "Durham lists CC BY-NC 4.0 on all eleven records. The project licence mentions CSV, while the repository and project README list XLSX. Check software rights separately.",
+      "access_checked_at": "2026-12-27",
       "repository_revision": "47f4015a5cecbb881d0fc5b5e34eca7f075eb45c",
       "revision_url": "https://github.com/FrancisXZhang/cme-aqa/tree/47f4015a5cecbb881d0fc5b5e34eca7f075eb45c",
       "declared_licenses": [
         "cc-by-nc-4.0"
+      ],
+      "related_ids": [
+        "paper-pmid-42319862"
       ]
     },
     {
@@ -52200,12 +52206,12 @@
     {
       "id": "paper-pmid-36359575",
       "name": "Comparison of Concordance between Chuna Manual Therapy Diagnostic Methods (Palpation, X-ray, Artificial Intelligence Program) in Lumbar Spine: An Exploratory, Cross-Sectional Clinical Study",
-      "title_zh": "韩医推拿评估中触诊、读片与 AI 辅助读片的一致性",
+      "title_zh": "腰椎读片加上 AI 后，评判者之间更一致吗？",
       "type": "resource",
       "year": 2022,
-      "venue": "Diagnostics (Basel)",
+      "venue": "Diagnostics",
       "doi": "10.3390/diagnostics12112732",
-      "summary_zh": "这项 100 人的横断面研究比较腰椎触诊、专家和非专家读片，以及非专家使用 AI 辅助读片时的判断一致性。研究评估的是观察者之间的判断差异。",
+      "summary_zh": "100 人研究中，专家读片组内部一致性最高，其次为 AI 辅助的非专家组。研究衡量多位评判者是否给出相同判断，无法据此推算 AI 单独诊断的准确率。",
       "tags": [
         "evaluation",
         "multimodal",
@@ -52214,11 +52220,41 @@
       "links": {
         "DOI": "https://doi.org/10.3390/diagnostics12112732",
         "Europe PMC": "https://europepmc.org/article/MED/36359575",
-        "同题方案": "https://doi.org/10.1097/md.0000000000028177"
+        "同题方案": "https://doi.org/10.1097/md.0000000000028177",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36359575/",
+        "注册记录": "https://cris.nih.go.kr/cris/search/detailSearch.do/20613",
+        "补充材料": "https://www.mdpi.com/article/10.3390/diagnostics12112732/s1",
+        "校方报道": "https://kmed.wku.ac.kr/?p=5596",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9689192/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "paper_title": "Comparison of Concordance between Chuna Manual Therapy Diagnostic Methods (Palpation, X-ray, Artificial Intelligence Program) in Lumbar Spine: An Exploratory, Cross-Sectional Clinical Study",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Jin-Hyun Lee",
+        "Hyeonjun Woo",
+        "Jun-Su Jang",
+        "Joong Il Kim",
+        "Young Cheol Na",
+        "Kwang-Ryeol Kim",
+        "Eunbyul Cho",
+        "Jung-Han Lee",
+        "Tae-Yong Park"
+      ],
+      "first_author": "Jin-Hyun Lee",
+      "pmid": "36359575",
+      "first_publication_date": "2022-11-08",
+      "volume": "12",
+      "issue": "11",
+      "pages": "2732",
+      "related_ids": [
+        "paper-pmid-34941072",
+        "ds-chuna-kct0006707",
+        "person-wku-lee-jung-han",
+        "person-wku-woo-hyeonjun"
+      ]
     },
     {
       "id": "paper-pmid-33665087",
@@ -57430,27 +57466,53 @@
     {
       "id": "paper-pmid-34941072",
       "name": "Comparison of concordance between chuna manual therapy diagnosis methods (palpation, X-ray, artificial intelligence program) in lumbar spine: An exploratory, cross-sectional, prospective observational study protocol",
-      "title_zh": "韩医推拿评估中触诊、读片与 AI 辅助读片的研究方案",
+      "title_zh": "韩医推拿研究如何预先设计读片一致性比较？",
       "type": "resource",
       "year": 2021,
-      "venue": "Medicine (Baltimore)",
-      "summary_zh": "2021 年发表的方案，预先列出观察者、检查方式和一致性比较计划。注册号 KCT0006707。另附 2022 年同主题研究的结果论文。",
+      "venue": "Medicine",
+      "summary_zh": "2021 年方案计划纳入 100 人，预先规定触诊、读片和 AI 辅助读片的比较方法。可用注册号 KCT0006707 对照后续论文。",
       "tags": [
         "evaluation",
         "multimodal",
-        "protocol"
+        "protocol",
+        "east-asian-tm"
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34941072/",
         "DOI": "https://doi.org/10.1097/md.0000000000028177",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8701932/",
-        "同题结果": "https://doi.org/10.3390/diagnostics12112732"
+        "同题结果": "https://doi.org/10.3390/diagnostics12112732",
+        "注册记录": "https://cris.nih.go.kr/cris/search/detailSearch.do/20613"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
       "doi": "10.1097/md.0000000000028177",
-      "publication_type": "protocol"
+      "publication_type": "protocol",
+      "paper_title": "Comparison of concordance between chuna manual therapy diagnosis methods (palpation, X-ray, artificial intelligence program) in lumbar spine: An exploratory, cross-sectional, prospective observational study protocol",
+      "year_basis": "卷期年，另列首次发表日期",
+      "authors": [
+        "Jin-Hyun Lee",
+        "Hyeon-Jun Woo",
+        "Jung-Han Lee",
+        "Joong-Il Kim",
+        "Jun-Su Jang",
+        "Young Cheol Na",
+        "Kwang-Ryeol Kim",
+        "Tae-Yong Park"
+      ],
+      "first_author": "Jin-Hyun Lee",
+      "pmid": "34941072",
+      "first_publication_date": "2021-12-01",
+      "volume": "100",
+      "issue": "51",
+      "pages": "e28177",
+      "related_ids": [
+        "paper-pmid-36359575",
+        "ds-chuna-kct0006707",
+        "person-wku-lee-jung-han",
+        "person-wku-woo-hyeonjun"
+      ]
     },
     {
       "id": "person-sun-zhaocai",
@@ -79820,6 +79882,287 @@
       "pages": "19336586261496162",
       "related_ids": [
         "person-khu-chae-younbyoung"
+      ]
+    },
+    {
+      "id": "paper-pmid-42319862",
+      "status": "published",
+      "summary_zh": "手部遮挡会让单一视角漏掉动作。CME-AQA 在训练时结合两个视角、画面与姿态，分别用分类指标和数值误差评估动作。代码页列出尚待补齐的特征提取步骤。",
+      "verified_at": "2026-12-27",
+      "name": "Cross-View Multimodal Vision-Based Assessment Framework for Traditional Chinese Medicine Rehabilitation Training",
+      "title_zh": "CME-AQA 怎样从两个视角评估针灸与推拿训练？",
+      "paper_title": "Cross-View Multimodal Vision-Based Assessment Framework for Traditional Chinese Medicine Rehabilitation Training",
+      "type": "resource",
+      "year": 2026,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "authors": [
+        "Francis Xiatian Zhang",
+        "Hao Yao",
+        "Shengxuan Chen",
+        "Hong Zhu",
+        "Hongxiao Jia",
+        "Sisi Zheng",
+        "Hubert P H Shum"
+      ],
+      "first_author": "Francis Xiatian Zhang",
+      "tags": [
+        "multimodal",
+        "evaluation",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/tnsre.2026.3705649",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42319862/",
+        "预印本": "https://arxiv.org/abs/2606.28104",
+        "代码": "https://github.com/FrancisXZhang/cme-aqa",
+        "数据": "https://researchdata.durham.ac.uk/collections/r1jm214p229"
+      },
+      "pmid": "42319862",
+      "doi": "10.1109/tnsre.2026.3705649",
+      "first_publication_date": "2026-01-01",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "volume": "34",
+      "pages": "3065-3078",
+      "related_ids": [
+        "ds-tcm-aqa61",
+        "person-francis-xiatian-zhang",
+        "person-durham-hubert-shum"
+      ]
+    },
+    {
+      "id": "paper-pmid-40151438",
+      "status": "published",
+      "summary_zh": "教师按准备、操作和反馈三个阶段使用观察量表。文章介绍现场反馈如何融入教学，AI 仅列为今后可探索的方向。",
+      "verified_at": "2026-12-27",
+      "name": "Direct Observation of Procedural Skills as an Assessment Tool in Acupuncture Skills Training for International Students",
+      "title_zh": "上海中医药大学如何现场评估留学生针灸操作？",
+      "paper_title": "Direct Observation of Procedural Skills as an Assessment Tool in Acupuncture Skills Training for International Students",
+      "type": "resource",
+      "year": 2025,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "Medical Acupuncture",
+      "authors": [
+        "Kangmin Tang",
+        "Xu Zhou",
+        "Ziyong Ju",
+        "Fan Wang",
+        "Tingting Zhang",
+        "Dan Hu",
+        "Chen Zhao",
+        "Shuang Zhou"
+      ],
+      "first_author": "Kangmin Tang",
+      "tags": [
+        "acupuncture",
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acu.2024.0119",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40151438/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11937811/"
+      },
+      "pmid": "40151438",
+      "doi": "10.1089/acu.2024.0119",
+      "first_publication_date": "2025-02-14",
+      "license_note": "Check the publisher for article reuse. Underlying texts, software and data require separate checks.",
+      "volume": "37",
+      "issue": "1",
+      "pages": "73-79"
+    },
+    {
+      "id": "paper-pmid-43041294",
+      "status": "published",
+      "summary_zh": "研究用 25 通道触觉数据区分九种推拿动作，再选六种动作比较控制器。实体验证使用硅胶背部模型，结果只能说明所测条件下的力跟踪表现。",
+      "verified_at": "2026-12-27",
+      "name": "From biomechanical data to robotic execution: design and control of an intelligent Tuina system",
+      "title_zh": "推拿机器人如何识别动作并跟踪作用力？",
+      "paper_title": "From biomechanical data to robotic execution: design and control of an intelligent Tuina system",
+      "type": "resource",
+      "year": 2026,
+      "year_basis": "卷期年，另列首次发表日期",
+      "venue": "Frontiers in Neurorobotics",
+      "authors": [
+        "Yuhui Zhou",
+        "Enna Chen",
+        "Jiale Lu",
+        "Xuan Qiao",
+        "Liujie Ren",
+        "Yi Yu",
+        "Zouqin Huang",
+        "Wei Yao"
+      ],
+      "first_author": "Yuhui Zhou",
+      "tags": [
+        "robotics",
+        "multimodal",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fnbot.2026.1937295",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43041294/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13771063/"
+      },
+      "pmid": "43041294",
+      "doi": "10.3389/fnbot.2026.1937295",
+      "first_publication_date": "2026-11-02",
+      "license_note": "Europe PMC article tag: CC BY. Underlying texts, software and data require separate checks.",
+      "volume": "20",
+      "pages": "1937295"
+    },
+    {
+      "id": "ds-chuna-kct0006707",
+      "status": "published",
+      "summary_zh": "按研究登记号检索 100 人的腰椎判读研究。期刊另附示意图和汇总表，研究数据需向作者提出合理申请，未见原始影像公开下载入口。",
+      "verified_at": "2026-12-27",
+      "name": "Chuna KCT0006707",
+      "title_zh": "韩医推拿腰椎判读一致性研究数据",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2022,
+      "year_basis": "结果发表年",
+      "access": "request-from-author",
+      "access_checked_at": "2026-12-27",
+      "tags": [
+        "clinical",
+        "multimodal",
+        "east-asian-tm"
+      ],
+      "links": {
+        "结果论文": "https://doi.org/10.3390/diagnostics12112732",
+        "补充材料": "https://www.mdpi.com/article/10.3390/diagnostics12112732/s1",
+        "研究方案": "https://doi.org/10.1097/md.0000000000028177",
+        "注册记录": "https://cris.nih.go.kr/cris/search/detailSearch.do/20613"
+      },
+      "license_note": "The authors state that data are available on reasonable request. No public release or redistribution rights for participant records or images were verified.",
+      "related_ids": [
+        "paper-pmid-34941072",
+        "paper-pmid-36359575"
+      ]
+    },
+    {
+      "id": "person-durham-hubert-shum",
+      "status": "published",
+      "summary_zh": "杜伦大学教授，研究计算机视觉与人体动作。Francis Xiatian Zhang 在博士论文致谢中列其为导师。两人合作研究双视角针灸和推拿动作评估。",
+      "verified_at": "2026-12-27",
+      "name": "Hubert P. H. Shum",
+      "type": "person",
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "公开研究或校方报道年份",
+      "orgs": [
+        "杜伦大学"
+      ],
+      "venue": "杜伦大学",
+      "tags": [
+        "mentor",
+        "university"
+      ],
+      "links": {
+        "校方档案": "https://www.durham.ac.uk/staff/hubert-shum/",
+        "博士论文致谢": "https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5",
+        "课题组档案": "https://www.hubertshum.com/ppl_francisxiatianzhang.htm",
+        "论文": "https://doi.org/10.1109/TNSRE.2026.3705649"
+      },
+      "license_note": "Public academic records only. Historical supervision does not imply current openings.",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5",
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-42319862",
+        "person-francis-xiatian-zhang"
+      ]
+    },
+    {
+      "id": "person-francis-xiatian-zhang",
+      "status": "published",
+      "summary_zh": "CME-AQA 第一作者，在杜伦大学攻读博士期间由 Hubert P. H. Shum 指导。个人主页列出其后在爱丁堡大学的研究岗位，可从项目查数据与代码。",
+      "verified_at": "2026-12-27",
+      "name": "Francis Xiatian Zhang",
+      "type": "person",
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "公开研究或校方报道年份",
+      "orgs": [
+        "爱丁堡大学"
+      ],
+      "venue": "爱丁堡大学",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "个人主页": "https://francisxzhang.github.io/",
+        "博士论文致谢": "https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5",
+        "课题组档案": "https://www.hubertshum.com/ppl_francisxiatianzhang.htm",
+        "论文": "https://doi.org/10.1109/TNSRE.2026.3705649",
+        "代码": "https://github.com/FrancisXZhang/cme-aqa"
+      },
+      "license_note": "Public academic records only. Historical supervision does not imply current openings.",
+      "related_ids": [
+        "paper-pmid-42319862",
+        "person-durham-hubert-shum"
+      ]
+    },
+    {
+      "id": "person-wku-lee-jung-han",
+      "status": "published",
+      "summary_zh": "圆光大学报道确认他指导研究生 우현준 参与韩医推拿研究。论文中另有一位同样缩写为 J. H. Lee 的第一作者 Jin-Hyun Lee，两人单位不同。",
+      "verified_at": "2026-12-27",
+      "name": "이정한",
+      "type": "person",
+      "section": "高校",
+      "year": 2022,
+      "year_basis": "公开研究或校方报道年份",
+      "orgs": [
+        "圆光大学"
+      ],
+      "venue": "圆光大学",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方报道": "https://kmed.wku.ac.kr/?p=5596",
+        "方案": "https://pubmed.ncbi.nlm.nih.gov/34941072/",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/36359575/"
+      },
+      "license_note": "Public academic records only. Historical supervision does not imply current openings.",
+      "related_ids": [
+        "person-wku-woo-hyeonjun",
+        "paper-pmid-34941072",
+        "paper-pmid-36359575"
+      ]
+    },
+    {
+      "id": "person-wku-woo-hyeonjun",
+      "status": "published",
+      "summary_zh": "2022 年圆光大学报道时为硕博连读研究生，指导教师为 이정한。方案署名 Hyeon-Jun Woo，结果论文署名 Hyeonjun Woo，均为第二作者。",
+      "verified_at": "2026-12-27",
+      "name": "우현준",
+      "type": "person",
+      "section": "高校",
+      "year": 2022,
+      "year_basis": "公开研究或校方报道年份",
+      "orgs": [
+        "圆光大学"
+      ],
+      "venue": "圆光大学",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方报道": "https://kmed.wku.ac.kr/?p=5596",
+        "方案": "https://pubmed.ncbi.nlm.nih.gov/34941072/",
+        "论文": "https://pubmed.ncbi.nlm.nih.gov/36359575/"
+      },
+      "license_note": "Public academic records only. Historical supervision does not imply current openings.",
+      "related_ids": [
+        "person-wku-lee-jung-han",
+        "paper-pmid-34941072",
+        "paper-pmid-36359575"
       ]
     }
   ]
