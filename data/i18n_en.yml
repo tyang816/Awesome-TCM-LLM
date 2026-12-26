@@ -1463,10 +1463,16 @@ ds-tcmssd:
   summary_en: Syndrome-standardization database reported by authors at Zhejiang Chinese Medical University. The paper reports 624 syndromes, 133,518 prescriptions, 8,073 diseases, 8,259 herbs, 43,413 ingredients, and 17,602 targets. The site opens and its front-end script contains syndrome and TCMSSD content; without JavaScript the page is empty. No full-database download entry was found.
 ds-hkbu-cmmid:
   name_en: Chinese Medicinal Material Images Database
-  summary_en: Chinese medicinal-material image library from the School of Chinese Medicine, Hong Kong Baptist University. The library page states more than 420 commonly used crude drugs, with source, origin, morphology, properties, indications, and high-resolution images, searchable by Chinese, Latin, and English names. It has been online since 2013 and is openly browsable, not a bulk download.
+  summary_en: Browse medicinal materials by part, such as root, flower, fruit or seed. Use the separate plant collection for the living plant. The search service may request browser verification.
+  orgs_en:
+  - Hong Kong Baptist University Library
+  - School of Chinese Medicine, HKBU
 ds-hkbu-cmfid:
   name_en: Chinese Medicine Formulae Images Database
-  summary_en: Formula image library from the School of Chinese Medicine, Hong Kong Baptist University, openly browsing composition, actions, indications, and images. The browse page shows about 182 formulas, and the public counter starts in November 2017. It is an online reference, not a bulk formula-table download.
+  summary_en: HKBU lists 182 formulas. Browse by category, then check names, ingredients, dosage forms and traditional mnemonic verses. Resolve name variants before counting combinations.
+  orgs_en:
+  - Hong Kong Baptist University Library
+  - School of Chinese Medicine, HKBU
 ds-tradmpd:
   summary_en: Traditional Medical and Pharmaceutical Database at the University of Toyama Institute of Natural Medicine. A MEXT regional innovation cluster grant supported it in 2008–2012. It covers crude-drug identity, properties, Kampo composition and indications, and more than 10,000 Kampo papers. The Wakanyaku Library holds nearly 80 compounds plus chemical and bioassay data for hot-water extracts of 80 crude drugs and 80 Kampo extracts, with bioassay downloads from 2024. The database site returned 503 on this check; the institute portal still lists the address.
 ds-kampodb:
@@ -7197,7 +7203,7 @@ person-yang-mingxiao-ntu:
   summary_en: The NTU assistant professor leads the iHEALTH Lab. Topics include acupuncture, herbal medicine, digital health, AI and remote delivery of integrative care.
 person-zhang-shiping-hkbu:
   name_en: Shi Ping Zhang
-  summary_en: An associate professor at HKBU, Zhang studies acupuncture and telehealth. His work includes smartphone image capture and agreement across clinicians. HKBU names him as supervisor of Zhichun Wang’s 2024 doctorate.
+  summary_en: Shi Ping Zhang leads an HKBU project on tongue image analysis. His team studies smartphone imaging, segmentation and clinician agreement. HKBU records his supervision of Zhichun Wang’s 2024 doctorate.
   orgs_en:
   - School of Chinese Medicine, Hong Kong Baptist University
 person-zhang-hongjie-hkbu:
@@ -8522,3 +8528,19 @@ paper-avdd-tcmi-2026:
 ds-avdd-tcmi:
   title_en: AVDD-TCMI
   summary_en: Project documentation lists 1,230 samples across hospital (282) and student (948) cohorts without a preset split. Check ethics approval, participant consent and safeguards for minors separately from copyright terms.
+person-yuen-pong-chi-hkbu:
+  name_en: Pong Chi Yuen
+  title_en: Pong Chi Yuen
+  orgs_en:
+  - Department of Computer Science, Hong Kong Baptist University
+  summary_en: Chair Professor of Computer Science at HKBU. Yuen works on computer vision and pattern recognition and is third author of the study on agreement in smartphone tongue image assessment.
+ds-hkbu-mpid:
+  title_en: HKBU Medicinal Plant Images Database
+  summary_en: The library describes more than 1,000 medicinal plants with bilingual descriptions and photographs. Use this for plant form and compare processed material in the separate materia medica collection. Browser verification may be required.
+  orgs_en: &id001
+  - Hong Kong Baptist University Library
+  - School of Chinese Medicine, HKBU
+ds-hkbu-cmsd:
+  title_en: HKBU Chinese Medicine Specimen Database
+  summary_en: This bilingual catalogue focuses on specimens, varieties and authentication. Keep plant species, medicinal parts and physical specimens separate. The search service requested browser verification, so the current record count remains unverified.
+  orgs_en: *id001

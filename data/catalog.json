@@ -11237,19 +11237,23 @@
       "year": 2013,
       "section": "中药组方 / 提取物",
       "title_zh": "香港浸会大学中药材图像数据库",
-      "summary_zh": "香港浸会大学中医药学院的中药材图像库。图书馆页面写明收录常用中药材420余种，包括来源、产地、性状、性味功效和高清图像，可按中文名、拉丁名和英文名检索。2013年上线，可公开在线浏览，不是批量下载包。",
+      "summary_zh": "从药材形态查来源和性状，分类页可按根及根茎、花、果实与种子等部位浏览。药材与原植物分库收录，检索页可能要求浏览器验证。",
       "tags": [
         "dataset",
         "herbal"
       ],
       "links": {
-        "网站": "https://library.hkbu.edu.hk/electronic/libdbs/mmd/"
+        "网站": "https://library.hkbu.edu.hk/electronic/libdbs/mmd/",
+        "分类": "https://library.hkbu.edu.hk/electronic/libdbs/mmd/class_chs.html"
       },
       "orgs": [
         "香港浸会大学中医药学院"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-27",
+      "access": "public-image-index",
+      "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-hkbu-cmfid",
@@ -11258,19 +11262,25 @@
       "year": 2017,
       "section": "中药组方 / 提取物",
       "title_zh": "香港浸会大学中药方剂图像数据库",
-      "summary_zh": "香港浸会大学中医药学院的方剂图像库，公开浏览方剂组成、功用、主治和图像。浏览页显示约182首，访问计数自2017年11月起。在线查阅，不是方剂表批量下载。",
+      "summary_zh": "浸大中英文查询页均可打开，英文页列出 182 首方剂。可按分类查组成、剂型、功用和方歌。做配伍检索时，可先核对方名，再逐味查看组成，避免把别名算成不同方剂。",
       "tags": [
         "dataset",
         "prescription"
       ],
       "links": {
-        "网站": "https://library.hkbu.edu.hk/electronic/libdbs/cmfid/"
+        "网站": "https://library.hkbu.edu.hk/electronic/libdbs/cmfid/",
+        "English": "https://sys01.lib.hkbu.edu.hk/cmed/cmfid/index.php?lang=eng",
+        "HKBU 2018": "https://library.hkbu.edu.hk/announcement/2018/20180322_e-resources_ChiMed_Formulae_Images_Database.html"
       },
       "orgs": [
         "香港浸会大学中医药学院"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-27",
+      "access": "online-browser",
+      "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
+      "access_checked_at": "2026-12-27",
+      "reported_records": 182
     },
     {
       "id": "ds-tradmpd",
@@ -54179,7 +54189,7 @@
       ],
       "year": 2026,
       "year_basis": "校方资料核查年份，不代表任职或招生年份",
-      "summary_zh": "张世平，香港浸会大学中医药学院副教授，研究针灸和远程健康服务。团队先研究手机舌照怎么拍，再比较医生判读是否一致。校方记录显示，他指导了王之纯 2024 年的博士论文。",
+      "summary_zh": "香港浸会大学中医药学院副教授张世平主持舌象机器学习项目。团队研究手机拍摄、舌面分割和医生判读的一致性，并探索怎样结合症状和临床指标。校方列明他指导了王之纯 2024 年的博士论文。",
       "tags": [
         "researcher",
         "university"
@@ -54189,7 +54199,8 @@
         "CISP-BMEI 2017": "https://scholars.hkbu.edu.hk/en/publications/development-of-a-mobile-phone-based-tongue-image-acquisition-syst-2/",
         "JMIR 2020": "https://pubmed.ncbi.nlm.nih.gov/32459647/",
         "HKBU PhD 2024": "https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/",
-        "WO2024139588A1": "https://patents.google.com/patent/WO2024139588A1/en"
+        "WO2024139588A1": "https://patents.google.com/patent/WO2024139588A1/en",
+        "舌象项目": "https://research.hkbu.edu.hk/tc/page/detail/517"
       },
       "status": "published",
       "verified_at": "2026-12-27",
@@ -54203,7 +54214,14 @@
       "supervision_level": "doctoral",
       "supervision_source": "https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/",
       "supervision_checked_at": "2026-12-27",
-      "supervision_source_year": 2024
+      "supervision_source_year": 2024,
+      "research_projects": [
+        {
+          "name": "Machine learning of tongue features and multimodal approaches for health measurements",
+          "role": "Principal investigator",
+          "source": "https://research.hkbu.edu.hk/tc/page/detail/517"
+        }
+      ]
     },
     {
       "id": "person-zhang-hongjie-hkbu",
@@ -65650,7 +65668,8 @@
       "article_number": "e16018",
       "related_ids": [
         "person-zhang-shiping-hkbu",
-        "hkbu-mobile-tongue-imaging-2017"
+        "hkbu-mobile-tongue-imaging-2017",
+        "person-yuen-pong-chi-hkbu"
       ],
       "license_note": "Europe PMC lists CC BY for this article. Check image and third-party rights separately. Only metadata and an original note are indexed.",
       "status": "published",
@@ -65680,6 +65699,13 @@
         "Wing Fai Yeung",
         "Run Yun Zhang",
         "Xuebin Zhang"
+      ],
+      "cited_records": [
+        {
+          "id": "hkbu-mobile-tongue-imaging-2017",
+          "reference_number": 17,
+          "source": "https://mhealth.jmir.org/2020/7/e16018/"
+        }
       ]
     },
     {
@@ -65817,6 +65843,94 @@
         "paper-avdd-tcmi-2026"
       ],
       "license_note": "The hosting card lists CC BY-NC 4.0. This does not establish permission to process sensitive information or data about minors. Only public project documentation and the paper are linked. No individual data were examined.",
+      "status": "published",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "id": "person-yuen-pong-chi-hkbu",
+      "type": "person",
+      "name": "阮邦志",
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "校方资料核查年",
+      "orgs": [
+        "香港浸会大学计算机科学系"
+      ],
+      "summary_zh": "香港浸会大学计算机科学系讲座教授，研究计算机视觉和模式识别。与中医药学院团队共同发表手机舌照判读一致性论文，署名第三。",
+      "tags": [
+        "researcher",
+        "university",
+        "multimodal",
+        "tongue"
+      ],
+      "links": {
+        "主页": "https://interdisciplinary-research.hkbu.edu.hk/people/pong-chi-yuen",
+        "校方名录": "https://expert.hkbu.edu.hk/zh-hant/list/detail/49?page=18",
+        "JMIR 2020": "https://mhealth.jmir.org/2020/7/e16018/"
+      },
+      "related_ids": [
+        "hkbu-smartphone-coating-2020"
+      ],
+      "license_note": "Public institutional profile and publication links only. No current student openings or redistribution rights inferred.",
+      "status": "published",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "id": "ds-hkbu-mpid",
+      "type": "dataset",
+      "section": "中药组方 / 提取物",
+      "name": "香港浸会大学药用植物图像数据库",
+      "title_zh": "香港浸会大学药用植物图像数据库",
+      "year": 2009,
+      "year_basis": "浸大中医药学院校讯所列推出年份",
+      "summary_zh": "从植物形态入手，按中英文对照查名称、照片和介绍。校方介绍收录逾千种植物。要辨认制成药材后的外观，还要对照药材库。进入检索页时可能需要浏览器验证。",
+      "orgs": [
+        "香港浸会大学图书馆",
+        "香港浸会大学中医药学院"
+      ],
+      "tags": [
+        "dataset",
+        "herbal",
+        "images"
+      ],
+      "links": {
+        "网站": "https://library.hkbu.edu.hk/electronic/libdbs/mpd/",
+        "HKBU 2012": "https://library.hkbu.edu.hk/announcement/20120330_e-resources_MPID.html",
+        "ALA": "https://library.hkbu.edu.hk/announcement/20120601_ALA_InnovativeAward_backup.html",
+        "HKBU 2013": "https://scm.hkbu.edu.hk/content/ito/en/_jcr_content.ssocheck.json?pathPdf=%2Fcontent%2Fdam%2Fscm-assets%2Fscm%2Fnews-and-resource%2Fnewsletters%2FSCM_Newsletter_13.pdf#page=12"
+      },
+      "access": "public-image-index",
+      "access_checked_at": "2026-12-27",
+      "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
+      "status": "published",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "id": "ds-hkbu-cmsd",
+      "type": "dataset",
+      "section": "中药组方 / 提取物",
+      "name": "香港浸会大学中药标本资料库",
+      "title_zh": "香港浸会大学中药标本资料库",
+      "year": 2007,
+      "year_basis": "浸大中医药学院校讯所列推出年份",
+      "summary_zh": "按馆藏标本查药材品种和真伪鉴别资料。可与药用植物图像库对照，使用时请区分植物、药用部位和馆藏标本。检索系统本次要求浏览器验证，未核实当前记录总数。",
+      "orgs": [
+        "香港浸会大学图书馆",
+        "香港浸会大学中医药学院"
+      ],
+      "tags": [
+        "dataset",
+        "herbal",
+        "images"
+      ],
+      "links": {
+        "网站": "https://library.hkbu.edu.hk/electronic/libdbs/scm_specimen.html",
+        "HKBU 2012": "https://library.hkbu.edu.hk/announcement/20120601_ALA_InnovativeAward_backup.html",
+        "HKBU 2013": "https://scm.hkbu.edu.hk/content/ito/en/_jcr_content.ssocheck.json?pathPdf=%2Fcontent%2Fdam%2Fscm-assets%2Fscm%2Fnews-and-resource%2Fnewsletters%2FSCM_Newsletter_13.pdf#page=12"
+      },
+      "access": "public-image-index",
+      "access_checked_at": "2026-12-27",
+      "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
       "status": "published",
       "verified_at": "2026-12-27"
     }

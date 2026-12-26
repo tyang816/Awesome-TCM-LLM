@@ -13,10 +13,10 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 362 | 获取条件 Access 318 · 许可备注 Licence notes 319 | 缺访问说明 44 · 缺许可备注 43 |
+| [数据 · Data](Datasets.md) | 364 | 获取条件 Access 322 · 许可备注 Licence notes 323 | 缺访问说明 42 · 缺许可备注 41 |
 | [模型与产品 · Models](Models.md) | 149 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 170 | 同族号 169 | 族号待查 1 |
-| [人物 · People](People.md) | 598 | 单列校方导师依据 266 | 按年度核招生目录及团队变动 |
+| [人物 · People](People.md) | 599 | 单列校方导师依据 266 | 按年度核招生目录及团队变动 |
 | [论文与工具 · Studies and tools](Papers.md) | 823 | 附代码 62 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 227 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
@@ -52,12 +52,12 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 48 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 46 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-48 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+46 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 39</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 37</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
@@ -89,11 +89,9 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [傣药基原植物数据库](<https://espc.cubg.cn/daim/index/index.html>) | `ds-dai-medicinal-plants` |
 | [TCMAnalyzer 中药化学信息学分析平台](<https://doi.org/10.1021/acs.jcim.7b00549>) | `ds-tcmanalyzer` |
 | [YaTCM 中药方剂–成分–靶点库](<https://doi.org/10.1016/j.csbj.2018.11.002>) | `ds-yatcm` |
-| [香港浸会大学中药方剂图像数据库](<https://library.hkbu.edu.hk/electronic/libdbs/cmfid/>) | `ds-hkbu-cmfid` |
 | [TCM-Mesh 中药网络药理学分析库](<https://doi.org/10.1038/s41598-017-03039-7>) | `ds-tcm-mesh` |
 | [CEMTDD 中国少数民族传统药物数据库](<https://doi.org/10.18632/oncotarget.3789>) | `ds-cemtdd` |
 | [CVDHD 心血管病本草数据库](<https://doi.org/10.1186/1758-2946-5-51>) | `ds-cvdhd` |
-| [香港浸会大学中药材图像数据库](<https://library.hkbu.edu.hk/electronic/libdbs/mmd/>) | `ds-hkbu-cmmid` |
 | [TradMPD](<https://dentomed.toyama-wakan.net/en/>) | `ds-tradmpd` |
 | [TCM Database@Taiwan 中药三维结构库](<https://doi.org/10.1371/journal.pone.0015939>) | `ds-tcm-taiwan` |
 | [TCMGeneDIT 中药–基因–疾病文本挖掘库](<https://doi.org/10.1186/1472-6882-8-58>) | `ds-tcmgenedit` |

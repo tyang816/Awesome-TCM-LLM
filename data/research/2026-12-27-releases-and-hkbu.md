@@ -29,3 +29,14 @@ The pairs below match on path, size and object ID for every listed data file. RE
 - TCM-MKG 的归档说明没有赋予新的再分发权限。以原始项目登记为准。A separate archival copy is excluded.
 - 只有项目说明的文献实体识别目录不算作可获得的数据。IEEE 的 [TCMNER2026](https://doi.org/10.21227/s6sh-nc79) 尚未与同名分区文件建立可靠对应。A name match alone does not identify a release.
 - 韩医处方与针灸评测候选需要申请。[AcupunctureBench](https://arxiv.org/abs/2611.05399) 中出现同名子任务，未确认候选由论文团队发布。TCMD-Eval 的数据页还缺任务出处，暂缓计入。Publisher identities and redistribution terms remain open.
+
+## 2. 浸大舌象研究与药用植物馆藏 / HKBU research and collections
+
+- `person-yuen-pong-chi-hkbu` [阮邦志](https://interdisciplinary-research.hkbu.edu.hk/people/pong-chi-yuen)
+- `ds-hkbu-mpid` [香港浸会大学药用植物图像数据库](https://library.hkbu.edu.hk/electronic/libdbs/mpd/)
+- `ds-hkbu-cmsd` [香港浸会大学中药标本资料库](https://library.hkbu.edu.hk/electronic/libdbs/scm_specimen.html)
+
+- [研究项目](https://research.hkbu.edu.hk/tc/page/detail/517)列出张世平为负责人，涉及舌体分割、特征量化和多模态分析。项目计划提到的临床图像未见开放下载说明。No clinical image release is inferred from the research plan.
+- [JMIR 原文](https://mhealth.jmir.org/2020/7/e16018/)列出阮邦志为第三作者，第 17 条参考文献指向 2017 年的手机采集系统。The citation establishes the bibliographic link. It does not establish reuse of the same photographs.
+- [中医药学院校讯第 12 页](https://scm.hkbu.edu.hk/content/ito/en/_jcr_content.ssocheck.json?pathPdf=%2Fcontent%2Fdam%2Fscm-assets%2Fscm%2Fnews-and-resource%2Fnewsletters%2FSCM_Newsletter_13.pdf#page=12)和[图书馆介绍](https://library.hkbu.edu.hk/announcement/20120601_ALA_InnovativeAward_backup.html)区分药用植物图像、中药标本和药材。另核[方剂查询页](https://sys01.lib.hkbu.edu.hk/cmed/cmfid/index.php?lang=eng)共 182 条。The formula catalogue was readable in Chinese and English. The plant, specimen and material search systems returned browser verification pages. Collection sizes were not inferred from the verification screens.
+- 下一步核实各库图像使用条款、当前标本记录量和研究项目后续发表。Image reuse terms, current specimen counts and subsequent project outputs remain open.

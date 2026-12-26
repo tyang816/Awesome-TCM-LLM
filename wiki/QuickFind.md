@@ -142,7 +142,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（318）
+## 数据版本与访问（322）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -453,18 +453,22 @@
 | 2018 | 700 项中医药古籍文本 · 文件可见 | [记录](<https://github.com/xiaopangxia/TCM-Ancient-Books>) |
 | 2017 | 葡语针灸诊断与选穴一致性资料 · 1 · 文件可见 | [记录](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) · [出处](<https://doi.org/10.17632/kbgsnjtbvy.1>) |
 | 2017 | cMedQA v1 中文社区医疗问答 · 1.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA>) · [出处](<https://doi.org/10.3390/app7080767>) |
+| 2017 | 香港浸会大学中药方剂图像数据库 · 可在线查阅 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/cmfid/>) |
 | 2016 | 韩医古典数据库 Mediclassics 检索指南 · 在线阅读 | [记录](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) |
 | 2016 | 韩医药素材银行药材目录 (KMMB) · 公开入口 | [记录](<https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11>) |
 | 2015 | TM-MC 东北亚传统药物成分库 · 2.0 · 文件可见 | [记录](<https://tm-mc.kr>) · [出处](<https://doi.org/10.1186/s12906-015-0758-5>) |
 | 2014 | 模拟针刺实验的感觉评分与生理信号 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) · [出处](<https://doi.org/10.6084/m9.figshare.1094881.v1>) |
 | 2014 | TCMSP 中药系统药理学数据库 · 公开入口 | [记录](<https://www.tcmsp-e.com/tcmsp.php>) · [出处](<https://doi.org/10.1186/1758-2946-6-13>) |
+| 2013 | 香港浸会大学中药材图像数据库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/mmd/>) |
 | 2013 | KMCRIC · 公开入口 | [记录](<https://www.kmcric.com/database/data_main>) |
 | 2012 | KNApSAcK KAMPO 汉方处方与生药库 · 文件可见 | [记录](<https://dbarchive.biosciencedbc.jp/data/knapsack-kampo/>) · [出处](<https://doi.org/10.1093/pcp/pcr165>) |
 | 2012 | 药用植物综合信息数据库 (MPDB) · 公开入口 | [记录](<https://mpdb.nibn.go.jp/>) |
+| 2009 | 香港浸会大学药用植物图像数据库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/mpd/>) |
 | 2009 | 中医笈成 · 公开下载 | [记录](<https://jicheng.tw/tcm/book/>) |
 | 2009 | 东邦大学额田文库数字古医书 · 逐件核权 | [记录](<https://www.toho-u.ac.jp/archives/nukada_bunko/index.html>) |
 | 2008 | WHO 西太平洋区标准针灸穴位定位 · 在线阅读 | [记录](<https://iris.who.int/handle/10665/353407>) |
 | 2007 | EKAT · 在线阅读 | [记录](<https://www.jsom.or.jp/ebm/ekat/>) |
+| 2007 | 香港浸会大学中药标本资料库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/scm_specimen.html>) |
 | 2000 | ETHMEDmmm · 公开入口 | [记录](<https://ethmed.toyama-wakan.net/>) |
 
 <a name="catalog-topic-4"></a>

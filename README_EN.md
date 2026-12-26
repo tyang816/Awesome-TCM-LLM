@@ -2,15 +2,15 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,807 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,810 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
 | **Research** | [Papers and tools 823](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 62](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 362](wiki/Datasets_EN.md) · [Versions and access 318](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Datasets** | [All datasets 364](wiki/Datasets_EN.md) · [Versions and access 322](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 149](wiki/Models.md) · [TCM checkpoints 54](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 598](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **People** | [By region and institution 599](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 170](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
@@ -315,9 +315,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 362 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 364 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (52) · Formula / extract databases (48) · Clinical structured / prescription sets (24) · General Chinese medical data (15) · East Asian traditional medicine (69) · Books / pretraining corpora (26) · Benchmarks (54) · Exam datasets (11) · Instruction / dialogue datasets (23) · Knowledge graphs (33) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (52) · Formula / extract databases (50) · Clinical structured / prescription sets (24) · General Chinese medical data (15) · East Asian traditional medicine (69) · Books / pretraining corpora (26) · Benchmarks (54) · Exam datasets (11) · Instruction / dialogue datasets (23) · Knowledge graphs (33) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -343,13 +343,13 @@ Full list of 227 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 598 faculty and researcher profiles](wiki/People.md) by region and institution. 266 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 599 faculty and researcher profiles](wiki/People.md) by region and institution. 266 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 504 |
+| Universities | 505 |
 | Industry | 47 |
 | Hospitals | 47 |
 
@@ -388,7 +388,7 @@ Full list of 227 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Qinghai | 15 |
 | Ningxia | 6 |
 | Xinjiang | 3 |
-| Hong Kong | 11 |
+| Hong Kong | 12 |
 | Macao | 25 |
 | Taiwan | 7 |
 | Japan | 10 |

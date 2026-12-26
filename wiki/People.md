@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 598 份人物档案。已单列 266 份校方导师依据，其中博士生导师 154 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
+共 599 份人物档案。已单列 266 份校方导师依据，其中博士生导师 154 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -1147,17 +1147,18 @@
 
 <a name="catalog-topic-32"></a>
 
-## 香港（11）
+## 香港（12）
 
-### 香港浸会大学（7）
+### 香港浸会大学（8）
 
 - **吕爱平** 香港浸会大学副校长、中医药学院讲座教授。做中医药转化与系统医学，推动中医药和人工智能、数据科学结合。 [香港浸会大学中医药学院] [[主页](https://endowed-professorships.hkbu.edu.hk/zh-hk/endowed-professors/professor-lyu-aiping.html)] [[新闻](https://jumc.jju.edu.cn/info/1049/6997.htm)]
 - **张戈** 香港浸会大学中医药学院讲座教授、副院长。主持人工智能驱动的适配体发现。 [香港浸会大学中医药学院] [[主页](https://scholars.hkbu.edu.hk/en/persons/ZHANGGE/)]
 - **田亮** 香港浸会大学物理系副教授。做中医药数据挖掘，以及网络药理和中药质控人工智能平台。 [香港浸会大学] [[主页](https://scholars.hkbu.edu.hk/en/persons/LIANGTIAN/)]
 - **张璐** 香港浸会大学计算机科学系副教授，研究生物医学人工智能。校方项目页介绍了团队如何将大语言模型用于中医药教育和信息查询。 [香港浸会大学] [[主页](https://research.hkbu.edu.hk/sc/1-1-1-scheme/projects)] [[大模型项目](https://research.hkbu.edu.hk/news/hkbu-professor-zhang-lu-secures-over-hkusd1-9-million-to-build-llm-powered-chinese-medicine-education-and-information-platform)]
 - **朱褔荣** 香港浸会大学教授。用近红外和人工智能鉴别中药材真伪优劣。 [香港浸会大学] [[主页](https://research.hkbu.edu.hk/sc/1-1-1-scheme/projects)]
-- **Shi Ping Zhang** 张世平，香港浸会大学中医药学院副教授，研究针灸和远程健康服务。团队先研究手机舌照怎么拍，再比较医生判读是否一致。校方记录显示，他指导了王之纯 2024 年的博士论文。 [香港浸会大学中医药学院] [博导 · 2024 年资料 · 核查 2026-12-27](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/) [[主页](https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang)] [[CISP-BMEI 2017](https://scholars.hkbu.edu.hk/en/publications/development-of-a-mobile-phone-based-tongue-image-acquisition-syst-2/)] [[JMIR 2020](https://pubmed.ncbi.nlm.nih.gov/32459647/)] [[HKBU PhD 2024](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)] [[WO2024139588A1](https://patents.google.com/patent/WO2024139588A1/en)]
+- **Shi Ping Zhang** 香港浸会大学中医药学院副教授张世平主持舌象机器学习项目。团队研究手机拍摄、舌面分割和医生判读的一致性，并探索怎样结合症状和临床指标。校方列明他指导了王之纯 2024 年的博士论文。 [香港浸会大学中医药学院] [博导 · 2024 年资料 · 核查 2026-12-27](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/) [[主页](https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang)] [[CISP-BMEI 2017](https://scholars.hkbu.edu.hk/en/publications/development-of-a-mobile-phone-based-tongue-image-acquisition-syst-2/)] [[JMIR 2020](https://pubmed.ncbi.nlm.nih.gov/32459647/)] [[HKBU PhD 2024](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)] [[WO2024139588A1](https://patents.google.com/patent/WO2024139588A1/en)] [[舌象项目](https://research.hkbu.edu.hk/tc/page/detail/517)]
 - **Hongjie Zhang** 中医药学院教授，研究药用植物化学与中药现代化。校方介绍列有团队方向和跨机构研究经历。 [香港浸会大学中医药学院] [[主页](https://endowed-professorships.hkbu.edu.hk/en/endowed-professors/professor-zhang-hongjie.html)]
+- **阮邦志** 香港浸会大学计算机科学系讲座教授，研究计算机视觉和模式识别。与中医药学院团队共同发表手机舌照判读一致性论文，署名第三。 [香港浸会大学计算机科学系] [[主页](https://interdisciplinary-research.hkbu.edu.hk/people/pong-chi-yuen)] [[校方名录](https://expert.hkbu.edu.hk/zh-hant/list/detail/49?page=18)] [[JMIR 2020](https://mhealth.jmir.org/2020/7/e16018/)]
 
 ### 香港中文大学（2）
 
