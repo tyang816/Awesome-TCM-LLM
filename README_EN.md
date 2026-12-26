@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,217 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,218 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 616](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 236](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 237](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 111](wiki/Topics.md#catalog-topic-2) · [Pulse signals 31](wiki/Topics.md#catalog-topic-3) · [Acupuncture 95](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
 
@@ -28,7 +28,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 
 The team continued pretraining Baichuan-7B on Chinese medicine books and then fine-tuned it on medical instructions. The paper reports better results than several Chinese dialogue models on a real-world medical dialogue dataset.
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) · [BibTeX](data/citations/medchatzh.bib) · [RIS](data/citations/medchatzh.ris) · [Code](https://github.com/tyang816/MedChatZH) · [Dialogue data](https://huggingface.co/datasets/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Research notes (sign-in)](https://tcmlm.cn/items/medchatzh/)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) · [BibTeX](data/citations/medchatzh.bib) · [RIS](data/citations/medchatzh.ris) · [Code](https://github.com/tyang816/MedChatZH) · [Dialogue data](https://huggingface.co/datasets/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Replication notes](data/research/2026-12-27-medchatzh.md) · [Research notes (sign-in)](https://tcmlm.cn/items/medchatzh/)
 
 The project limits use to non-commercial research. Hugging Face lists Apache-2.0. Check with the authors before reuse.
 
@@ -284,7 +284,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **TCMConverse-4B-SFT** · `public weights` — Qwen1.5-4B-Chat fine-tuned on TCM_19W. The SFT release lists two shards. Only part of the training data is linked. [[Model](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)] [[DPO notes](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment)] [[PPO notes](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment)]
 - **ViT-384 for tongue features** · `public weights` — Three distinct checkpoints classify tongue cracks, red dots and tooth marks. The two segmented-image variants use ViT Base patch 16 and Large patch 32. [[ViT-384](https://huggingface.co/e1010101/vit-384-tongue-image)] [[ViT Base 16 · augmented](https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented)] [[ViT Large 32](https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented)] [[Related images](https://huggingface.co/datasets/e1010101/tongue-images-384)]
 - **ZhongJing 2 releases by CMLL** · `public weights` — The 1.8B releases include merged, 4-bit and GGUF options. Two 0.5B LoRA releases require Qwen1.5-0.5B-Chat and have different top-level adapter files. [[1.8B merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)] [[1.8B 4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit)] [[0.5B LoRA](https://huggingface.co/CMLL/ZhongJing-2-0_5b1)] [[1.8B GGUF](https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF)] [[0.5B LoRA 2](https://huggingface.co/CMLL/ZhongJing-2-0_5b2)]
-- **medchatzh** · `public weights` — The authors list two weight shards based on Baichuan-7B. A third party lists 12 GGUF files. The paper does not establish how each quantization performs. [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[Code](https://github.com/tyang816/MedChatZH)] [[Related paper](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[GGUF](https://huggingface.co/mradermacher/MedChatZH-GGUF)]
+- **medchatzh** · `public weights` — The authors list Safetensors and PyTorch weight files of about 14 GB each. Choose the format supported by your loader. [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[Code](https://github.com/tyang816/MedChatZH)] [[Related paper](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[GGUF](https://huggingface.co/mradermacher/MedChatZH-GGUF)]
 - **TCMChat** · `public weights` — TCMChat weights. [[TCMChat-600k](https://huggingface.co/ZJUFanLab/TCMChat-600k)]
 - **Lingdan** · `public weights` — The Lingdan 13B base and prescription-recommendation releases each list three weight shards. [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)] [[Code](https://github.com/TCMAI-BJTU/LingdanLLM)]
 - **ChatTCM-7B-SFT** · `public weights` — ChatTCM full-parameter SFT checkpoint. [[Model](https://huggingface.co/SylvanL/ChatTCM-7B-SFT)]
@@ -450,7 +450,7 @@ The full list of 135 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 236 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 237 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

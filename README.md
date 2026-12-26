@@ -2,7 +2,7 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**3,217 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**3,218 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 616](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 236](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 8](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **追踪进展** | [专利 237](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 8](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
 **按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 111](wiki/Topics.md#catalog-topic-2) · [脉象 31](wiki/Topics.md#catalog-topic-3) · [针灸 95](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
 
@@ -28,7 +28,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 
 团队先用中医书籍继续训练 Baichuan-7B，再用医疗对话指令微调。在真实医疗对话数据集上，论文报告 MedChatZH 的表现优于多款中文对话模型。
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) · [BibTeX](data/citations/medchatzh.bib) · [RIS](data/citations/medchatzh.ris) · [代码](https://github.com/tyang816/MedChatZH) · [问诊数据](https://huggingface.co/datasets/tyang816/MedChatZH) · [模型权重](https://huggingface.co/tyang816/MedChatZH) · [主站解读（需登录）](https://tcmlm.cn/items/medchatzh/)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) · [BibTeX](data/citations/medchatzh.bib) · [RIS](data/citations/medchatzh.ris) · [代码](https://github.com/tyang816/MedChatZH) · [问诊数据](https://huggingface.co/datasets/tyang816/MedChatZH) · [模型权重](https://huggingface.co/tyang816/MedChatZH) · [复现要点](data/research/2026-12-27-medchatzh.md) · [主站解读（需登录）](https://tcmlm.cn/items/medchatzh/)
 
 作者在项目中注明仅限非商业研究。Hugging Face 标注为 Apache-2.0，使用前请向作者确认。
 
@@ -284,7 +284,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **TCMConverse-4B-SFT** · `权重可见` — 以 Qwen1.5-4B-Chat 为底座做中医问答微调，共 2 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 同一作者的 DPO、PPO 两页仅有说明，未列出权重。 [[模型](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)] [[DPO 说明](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment)] [[PPO 说明](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment)]
 - **ViT-384 舌象特征识别** · `权重可见` — 三个版本均用于辨识裂纹、红点和齿痕。新增的两款分别以 ViT Base 16 和 ViT Large 32 为底座。三份权重不同，未确认同一独立测试集上的表现。 [[ViT-384](https://huggingface.co/e1010101/vit-384-tongue-image)] [[ViT Base 16 · augmented](https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented)] [[ViT Large 32](https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented)] [[相关图像](https://huggingface.co/datasets/e1010101/tongue-images-384)]
 - **仲景 2 · CMLL 发布版本** · `权重可见` — 1.8B 可查合并版、4bit 版和 GGUF 文件。0.5B 的两组 LoRA 需要配合 Qwen1.5-0.5B-Chat，主权重文件不同。仓库中的训练中间版本未单列。 [[1.8B merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)] [[1.8B 4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit)] [[0.5B LoRA](https://huggingface.co/CMLL/ZhongJing-2-0_5b1)] [[1.8B GGUF](https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF)] [[0.5B LoRA 2](https://huggingface.co/CMLL/ZhongJing-2-0_5b2)]
-- **MedChatZH** · `权重可见` — 作者发布的 Baichuan-7B 微调权重分为两片。另有第三方提供 12 个 GGUF 文件。论文评测不能直接代表各量化版的表现。项目限定非商业研究用途。 [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[代码](https://github.com/tyang816/MedChatZH)] [[配套论文](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[第三方 GGUF](https://huggingface.co/mradermacher/MedChatZH-GGUF)]
+- **MedChatZH** · `权重可见` — 作者提供 Safetensors 和 PyTorch 两种格式的权重文件，每个约 14 GB。按加载工具选择一种即可。另有第三方提供 12 个 GGUF 文件，量化效果需单独评测。项目限定非商业研究用途。 [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[代码](https://github.com/tyang816/MedChatZH)] [[配套论文](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[第三方 GGUF](https://huggingface.co/mradermacher/MedChatZH-GGUF)]
 - **TCMChat** · `权重可见` [[TCMChat-600k](https://huggingface.co/ZJUFanLab/TCMChat-600k)]
 - **灵丹** · `权重可见` — 13B 底座与处方推荐版各列 3 个权重分片。使用时核对仓库版本和模型用途。 [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)] [[代码](https://github.com/TCMAI-BJTU/LingdanLLM)]
 - **ChatTCM全参SFT版** · `权重可见` [[模型](https://huggingface.co/SylvanL/ChatTCM-7B-SFT)]
@@ -450,7 +450,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专利</summary>
 
 
-[查看 236 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
+[查看 237 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。已核对申请号、申请日和公开号，来源页的同族号仍为空。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 申请人在 Google Patents 上显示为 Jiangxi University of Traditional Chinese Medicine（江西中医药大学），发明人徐焕华、杨昕、杨明、青贤等。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]

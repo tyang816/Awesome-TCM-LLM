@@ -5979,7 +5979,7 @@ items:
   related_ids:
   - medchatzh
   - ds-medchatzh
-  summary_zh: 作者发布的 Baichuan-7B 微调权重分为两片。另有第三方提供 12 个 GGUF 文件。论文评测不能直接代表各量化版的表现。项目限定非商业研究用途。
+  summary_zh: 作者提供 Safetensors 和 PyTorch 两种格式的权重文件，每个约 14 GB。按加载工具选择一种即可。另有第三方提供 12 个 GGUF 文件，量化效果需单独评测。项目限定非商业研究用途。
   gguf_conversions:
   - repo: mradermacher/MedChatZH-GGUF
     revision: bb7b87081c935615cdae5dc896058bfa5f818c96
@@ -5992,6 +5992,9 @@ items:
     evidence: model-card-and-file-list
   access: public-weights
   access_checked_at: '2026-12-27'
+  weight_formats:
+  - model.safetensors
+  - pytorch_model.bin
 - id: hf-baize
   name: 白泽 (Baize)
   type: model_hf
@@ -69211,3 +69214,41 @@ items:
   volume: '13'
   issue: '3'
   article_number: '101067'
+- id: patent-kr100904084b1
+  status: published
+  summary_zh: 先把舌照从 RGB 转到 HSV 空间，再按同一张图的色相分布划分舌苔区域。可对照申请公开文本与授权公告，查阅图像处理步骤。
+  verified_at: '2026-12-27'
+  type: patent
+  name: 按舌照色相分布划分舌苔区域
+  year: 2009
+  date: 2009.06.23
+  orgs:
+  - 한국 한의학 연구원
+  tags:
+  - patent
+  - tongue
+  - segmentation
+  - east-asian-tm
+  links:
+    KR100904084B1: https://patents.google.com/patent/KR100904084B1/ko
+    KR20090030957A: https://patents.google.com/patent/KR20090030957A/ko
+  patent_family_id: '40697179'
+  application_number: KR1020070096690A
+  priority_date: '2007-09-21'
+  filing_date: '2007-09-21'
+  publication_date: '2009-06-23'
+  family_checked_at: '2026-12-27'
+  original_title: 컬러 분포 기반의 설태 분류 방법
+  venue: KR100904084B1
+  inventors:
+  - 김근호
+  - 최은지
+  - 유현희
+  - 김종열
+  - 이시우
+  license_note: Bibliographic record only. Check each national register for claims and current status. No clinical validation or permission to use the invention is implied.
+  family_members:
+  - publication: KR20090030957A
+    application_number: KR1020070096690A
+    date: '2009-03-25'
+    source: https://patents.google.com/patent/KR20090030957A/ko

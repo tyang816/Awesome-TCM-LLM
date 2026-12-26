@@ -4,11 +4,11 @@
 
 [中文](Patents.md)
 
-236 records by year of publication or grant. Verified family IDs　235 · Awaiting verification　1
+237 records by year of publication or grant. Verified family IDs　236 · Awaiting verification　1
 
-Main records　CN 152 · KR 43 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
+Main records　CN 152 · KR 44 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
 
-375 publication numbers including related documents　CN 202 · KR 69 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+377 publication numbers including related documents　CN 202 · KR 71 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 Search by publication, application or family number. Each family counts once. WO indicates an international publication. English headings describe the work. Check the original documents for titles, claims and legal status.
 
@@ -374,9 +374,10 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2009"></a>
 
 <details>
-<summary>2009 · 8</summary>
+<summary>2009 · 9</summary>
 
 - [*KR100926771B1*] **Voice feature distributions for Sasang classification** The method compares the distributions of voice features across Sasang types using nonparametric statistics. A later recording patent addresses variability in the input. [Korea Institute of Oriental Medicine] Family 41605040 [[KR100926771B1](https://patents.google.com/patent/KR100926771B1/ko)] · Application KR1020090042062A
+- [*KR100904084B1*] **Grouping tongue coating regions by hue** The method converts a tongue photograph from RGB to HSV and uses its hue distribution to group coating regions. [Korea Institute of Oriental Medicine] Family 40697179 [[KR100904084B1](https://patents.google.com/patent/KR100904084B1/ko)] [[KR20090030957A](https://patents.google.com/patent/KR20090030957A/ko)] · Application KR1020070096690A
 - [*KR100902575B1*] **A patent on iris images for Sasang grouping** The patent proposes four groups based on iris colour, texture and local image features. Its publication provides no clinical validation of these criteria. [박성일] Family 40982702 [[KR100902575B1](https://patents.google.com/patent/KR100902575B1/ko)] · Application KR1020070127407A
 - [*KR100902087B1*] **Locating back-shu points for a massage device** Height and constitution are entered as inputs. The device uses estimated back-shu positions to control its rollers. Both application and grant publications are indexed. [Korea Institute of Oriental Medicine] Family 40694908 [[KR100902087B1](https://patents.google.com/patent/KR100902087B1/ko)] [[KR20090027271A](https://patents.google.com/patent/KR20090027271A/ko)] · Application KR1020070092365A
 - [*KR20090055172A*] **Image thresholds for thick and thin tongue coating** The method derives colour thresholds from original and corrected images to separate tongue tissue and coating before classification. Family 40986881 [[KR20090055172A](https://patents.google.com/patent/KR20090055172A/ko)] [[KR100926769B1](https://patents.google.com/patent/KR100926769B1/ko)] · Application KR1020070121952A

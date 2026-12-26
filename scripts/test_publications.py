@@ -362,6 +362,11 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn(f"[{paper['paper_title']}](https://doi.org/10.1016/j.compbiomed.2024.108290)", first)
             self.assertIn("[BibTeX](data/citations/medchatzh.bib)", first)
             self.assertIn("[RIS](data/citations/medchatzh.ris)", first)
+            guide = "data/research/2026-12-27-medchatzh.md"
+            self.assertIn(guide, first)
+            body = (root / guide).read_text(encoding="utf-8")
+            for value in ("model.safetensors", "pytorch_model.bin", "MedChatZH_valid.json", paper["doi"]):
+                self.assertIn(value, body)
             self.assertIn("https://tcmlm.cn/items/medchatzh/", first)
             for key in ("PubMed", "代码", "数据集", "模型"):
                 self.assertIn(paper["links"][key], first)

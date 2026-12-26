@@ -652,7 +652,7 @@ hf-zhongjing:
   name_en: ZhongJingGPT 13B and ZhongJing 2 1.8B
 hf-medchatzh:
   title_en: medchatzh
-  summary_en: The authors list two weight shards based on Baichuan-7B. A third party lists 12 GGUF files. The paper does not establish how each quantization performs. Project terms restrict use to non-commercial research.
+  summary_en: The authors list Safetensors and PyTorch weight files of about 14 GB each. Choose the format supported by your loader. A third party lists 12 GGUF files whose performance needs separate evaluation. Project terms restrict use to non-commercial research.
 hf-baize:
   title_en: Baize
   summary_en: The publisher provides 16-bit and 4-bit releases for each of V1, V2 and V3. Compare quantisation within a generation and check training data terms separately.
@@ -10313,3 +10313,8 @@ paper-pmid-31601901:
 paper-pmid-39253696:
   summary_en: The guide discusses study design under data scarcity, class imbalance and interpretability constraints, with sections on large language models and data sharing.
   name_en: Practical AI methods for traditional East Asian medicine research
+patent-kr100904084b1:
+  summary_en: The method converts a tongue photograph from RGB to HSV and uses its hue distribution to group coating regions. The application and grant documents describe the image processing steps.
+  name_en: Grouping tongue coating regions by hue
+  orgs_en:
+  - Korea Institute of Oriental Medicine
