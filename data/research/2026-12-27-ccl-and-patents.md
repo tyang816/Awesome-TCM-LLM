@@ -72,3 +72,31 @@ Nine new Japanese families include capture hardware, image processing and one mo
 | 依次切换三种波长的舌象拍摄装置 `patent-kr101028999b1` | [KR101028999B1](https://patents.google.com/patent/KR101028999B1/ko) | 44050047 |
 | 使用反射镜和扩散板的舌象成像装置 `pat-kr100971541b1` | [KR100971541B1](https://patents.google.com/patent/KR100971541B1/ko) · [KR20100027296A](https://patents.google.com/patent/KR20100027296A/ko) | 42178290 |
 | 舌照校正与辅助分析系统 `pat-kr101809819b1` | [KR101809819B1](https://patents.google.com/patent/KR101809819B1/ko) · [KR20170099066A](https://patents.google.com/patent/KR20170099066A/en) | 59761313 |
+
+
+## 4. 为什么同一份研究会有两个年份 / Publication dates
+
+日期按来源区分。预印本提交、期刊网络首发和编入卷期可能相隔数年。表中的年份保留相应日期的含义。DOI 中的年份片段不能代替登记日期。
+
+Dates below distinguish repository submission, online publication and issue assignment. Consult the journal when citing an issue. Two pairs at the end need a separate check before pooling results.
+
+| 编号 / ID | arXiv | 网络首发 / Online | 卷期 / Issue | 期刊 / Journal |
+| --- | --- | --- | --- | --- |
+| acukg | — | 2025-10-22 | 2026-02-01 | [10.1093/jamia/ocaf179](https://doi.org/10.1093/jamia/ocaf179) |
+| tcm-kg-llm | — | 2025-07-02 | 2026-06 | [10.1007/s12539-025-00735-1](https://doi.org/10.1007/s12539-025-00735-1) |
+| tcm-ms-tox | — | 2024-12-20 | 2025-01-14 | [10.1021/acs.analchem.4c05311](https://doi.org/10.1021/acs.analchem.4c05311) |
+| surv-gu2013 | — | 2013-09-24 | 2014-11-01 | [10.1093/bib/bbt063](https://doi.org/10.1093/bib/bbt063) |
+| tcm-decoction-textcnn | — | 2024-01-09 | 2025-04-26 | [10.1080/10255842.2024.2302225](https://doi.org/10.1080/10255842.2024.2302225) |
+| face-rx-conv | [2018-12-17](https://arxiv.org/abs/1812.06847) | 2019-10-14 | 2019-12 | [10.1007/s11042-019-08118-7](https://doi.org/10.1007/s11042-019-08118-7) |
+| pulse-gamma-index | [2014-02-21](https://arxiv.org/abs/1402.6649) | 2006-08-21 | 2007-09 | [10.1016/j.ctim.2006.06.004](https://doi.org/10.1016/j.ctim.2006.06.004) |
+| pulse-ppw-pregnancy | [2019-10-03](https://arxiv.org/abs/1910.01726) | 2019-11-10 | 2020-01 | [10.1002/cnm.3272](https://doi.org/10.1002/cnm.3272) |
+
+[脉图分类文章](https://pubmed.ncbi.nlm.nih.gov/17709064/)于 2006 年网络发表，2007 年见刊，2014 年才上传 arXiv。The late arXiv deposit does not indicate a new experiment.
+
+- [四人预印本](https://arxiv.org/abs/1604.03443)与[五人期刊论文](https://doi.org/10.1016/j.ins.2016.09.031)研究相近任务。作者、题名不同，暂未认定两者为同一作品。The relationship between the cohorts is unknown.
+- [2023 年预印本](https://arxiv.org/abs/2304.12828)和[2024 年期刊论文](https://pubmed.ncbi.nlm.nih.gov/39415223/)均使用 PrescDRL 这一名称，题名和部分署名有变化。They are linked reports, not evidence of two independent evaluations.
+
+- `paper-face-joint-2017` [用舌、面与舌下图像研究糖尿病和糖调节受损](https://doi.org/10.1016/j.ins.2016.09.031)
+- `paper-prescdrl-2024` [PrescDRL 如何评估多次就诊中的处方规划](https://doi.org/10.1186/s13020-024-01005-w)
+
+按期刊网络首发年列出已确认的期刊记录，分别保留卷期日期和 arXiv 首次上传日。Journal records use online publication year, with separate issue and repository dates.

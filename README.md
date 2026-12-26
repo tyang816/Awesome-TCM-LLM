@@ -2,11 +2,11 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,830 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,832 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 823](wiki/Papers.md) · [综述 227](wiki/Surveys.md) · [附代码 62](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **查论文** | [论文与工具 825](wiki/Papers.md) · [综述 227](wiki/Surveys.md) · [附代码 62](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **找数据** | [完整目录 365](wiki/Datasets.md) · [版本与访问 333](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 149](wiki/Models.md) · [中医权重入口 54](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
@@ -14,7 +14,7 @@
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 187](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 8](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 103](wiki/Topics.md#catalog-topic-2) · [脉象 30](wiki/Topics.md#catalog-topic-3) · [针灸 69](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 104](wiki/Topics.md#catalog-topic-2) · [脉象 30](wiki/Topics.md#catalog-topic-3) · [针灸 69](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
 
 GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。
 
@@ -295,17 +295,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 823 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 825 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（28）：问诊流程、多智能体
 - **多模态 / 四诊**（100）：舌、面、脉
 - **RAG / 知识图谱**（98）：检索和医案、方剂图谱
-- **处方 / 组方**（65）：荐药、组方、药对
+- **处方 / 组方**（66）：荐药、组方、药对
 - **抽取 / 编码器**（13）：NER、关系抽取、BERT 类编码器
 - **评测论文**（101）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（13）：编目、门户、可运行工具
 - **其他方法**（129）：对齐、提示、专科任务
-- **更早的工作**（276）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（277）：专家系统、舌脉、本体、早期编码器
 
 
 </details>

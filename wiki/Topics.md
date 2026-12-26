@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（103）
+## 舌像 · Tongue imaging（104）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -147,6 +147,7 @@
 | 2018 | 研究 | 研究方案 · 上消化道疾病的自动舌象分析 | [DOI](<https://doi.org/10.1097/md.0000000000009607>) |
 | 2018 | 研究 | 50 名专家怎样标注 300 张舌照 | [DOI](<https://doi.org/10.1155/2018/8491057>) |
 | 2017 | 研究 | Development of a mobile phone based tongue image acquisition system | [DOI](<https://doi.org/10.1109/cisp-bmei.2017.8302299>) |
+| 2017 | 研究 | 用舌、面与舌下图像研究糖尿病和糖调节受损 | [DOI](<https://doi.org/10.1016/j.ins.2016.09.031>) |
 | 2017 | 研究 | 舌照分类中的整体特征提取 | [DOI](<https://doi.org/10.1155/2017/7452427>) |
 | 2017 | 研究 | 用颜色和纹理查找相似舌照 | [DOI](<https://doi.org/10.1155/2017/8064743>) |
 | 2017 | 综述 | 舌照分析如何迁移到手机端 | [DOI](<https://doi.org/10.1007/978-981-10-5717-5_5>) |

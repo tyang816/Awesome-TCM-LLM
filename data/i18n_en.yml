@@ -823,7 +823,7 @@ tcm-rag-jmbe:
 tcm-case-qa:
   summary_en: A TCM case-based QA system integrating LLMs and knowledge graphs for efficient case retrieval and analysis (Front. Med. 2025).
 tcm-kg-llm:
-  summary_en: LLM-driven construction and application of a TCM knowledge graph.
+  summary_en: The paper examines the construction and use of a TCM knowledge graph with a language model. FT-chatGLM3 is indexed among its keywords. Online in 2025, issue in 2026.
   name_en: LLM-driven TCM KG construction
   orgs_en:
   - Henan University of Technology
@@ -1022,7 +1022,7 @@ surv-chu2020:
 surv-zhao2015:
   summary_en: Review of ML-driven advances in patient classification for TCM.
 surv-gu2013:
-  summary_en: Historical review of bioinformatics meeting TCM (omics and text mining).
+  summary_en: A historical review of bioinformatics in TCM, including omics and text mining before modern language models. Online in 2013 and included in the 2014 issue.
 surv-lukman2007:
   summary_en: Foundational survey of computational methods for TCM (expert systems, ML, data mining).
 pcdh-tcm:
@@ -2028,7 +2028,7 @@ pulse-chd-hht:
 pulse-dcnn-wrist:
   summary_en: Shannon energy envelope and the Hilbert transform extract the wrist pulse, then a deep convolutional network recognizes it for TCM pulse diagnosis.
 pulse-ppw-pregnancy:
-  summary_en: Deep learning relates the pulse pressure wave to pregnancy. The paper reports 84% accuracy and an AUC of 91%. The signal is the pressure wave, not the TCM pulse qualities of position, rate, shape, and force.
+  summary_en: The 2019 online article appeared in a 2020 issue. The authors report 84% accuracy and an AUC of 0.91 for classifying pregnancy status from pressure waves. Clinical screening performance remains unestablished.
 face-mobilevit:
   summary_en: Statistical features and MobileViT for automatic TCM facial-complexion classification.
 face-fsvm:
@@ -2077,15 +2077,15 @@ shanghan-tinybert:
   summary_en: The study uses TinyBERT and a convolutional network to classify questions about the text. Read it with the December 2026 corrigendum.
   name_en: Intent classification for questions on the Treatise on Febrile Diseases
 face-rx-conv:
-  summary_en: A convolutional model that builds an herbal prescription from multi-scale facial features, rather than from symptoms alone.
+  summary_en: The model relates facial image features to herb lists. The 2018 preprint matches the title and four authors of the 2019 article. Prediction does not establish treatment benefit.
 face-tongue-dm:
-  summary_en: Fuses tongue, face, and sublingual images to detect diabetes and impaired glucose regulation. Earlier work used only one of these views.
+  summary_en: This 2016 preprint combines tongue, face and sublingual images. A 2017 paper on the same topic differs in title and byline. Sample overlap remains unverified.
 pulse-gamma-index:
-  summary_en: Fits Chinese pulse waveforms with collective gamma density functions to produce quantitative classification indices.
+  summary_en: The authors fitted pulse waveforms with gamma density functions. The journal article appeared online in 2006 and in a 2007 issue. The 2014 arXiv posting is a later deposit.
 tcm-ocular-moe:
   summary_en: Segments scleral-surface anomalies with a hierarchical mixture-of-experts network, to quantify TCM inspection of the whites of the eyes.
 tcm-drl-course:
-  summary_en: Plans sequential herbal prescriptions across visits for chronic disease with deep reinforcement learning, rather than a single prescription.
+  summary_en: The 2023 preprint investigates planning across repeated visits with PrescDRL. A 2024 journal study uses the same framework name but has a different title and byline. Specify the version when reproducing the work.
 tcm-constitution-aaai:
   summary_en: End-to-end TCM constitution assessment from face and tongue images, pulse and voice, and inquiry text.
 tcm-inquiry-philosophy:
@@ -2218,7 +2218,7 @@ ihp-cikm:
 tcm-ddi-gat:
   summary_en: Graph attention networks predict interactions among traditional Chinese medicines.
 tcm-ms-tox:
-  summary_en: Machine learning on mass spectra predicts the toxicity of traditional Chinese medicines.
+  summary_en: Machine learning uses mass spectra to predict toxicity. Check sample definitions and toxicity labels when comparing studies. First online in 2024, assigned to volume 97 in 2025.
 tcm-cv-tox:
   summary_en: Structure-similarity software for predicting cardiovascular toxicity of traditional Chinese medicine.
 chest-pain-18fan:
@@ -2291,7 +2291,7 @@ cpm-rx-monitor:
 tcm-dose-titration:
   summary_en: A method for adjusting the dosage of traditional Chinese medicine formulas, moving from empirical practice toward more precise use. Frontiers in Pharmacology, 2026.
 tcm-decoction-textcnn:
-  summary_en: Classifies how long a traditional Chinese medicine compound should be decocted, using multi-dimensional features. Computer Methods in Biomechanics and Biomedical Engineering, 2024.
+  summary_en: The study treats decoction duration as a classification task. Check the definition of each time category and inputs before comparing results. First online in 2024, issue in 2025.
 dhhngdp-dosage:
   summary_en: Predicts doses while recommending a traditional Chinese medicine formula, using a diffusion model and a heterogeneous hierarchical network. IEEE BIBM, 2025.
 imgateway-hdi:
@@ -8680,3 +8680,11 @@ patent-kr101028999b1:
   summary_en: The Sangji University industry cooperation unit describes tongue detection followed by sequential image capture under three wavelengths.
   orgs_en:
   - 상지대학교산학협력단
+paper-face-joint-2017:
+  name_en: Joint similar and specific learning for diabetes mellitus and impaired glucose regulation detection
+  title_en: Joint similar and specific learning for diabetes mellitus and impaired glucose regulation detection
+  summary_en: The journal paper considers shared and modality-specific signals from facial, tongue and sublingual images. It has five authors. Independence from the four-author preprint has not been established.
+paper-prescdrl-2024:
+  name_en: 'PrescDRL: deep reinforcement learning for herbal prescription planning in treatment of chronic diseases'
+  title_en: 'PrescDRL: deep reinforcement learning for herbal prescription planning in treatment of chronic diseases'
+  summary_en: The team evaluates PrescDRL on sequences of visits for diabetes. Reward and prescription prediction metrics answer different questions. These metrics do not establish patient benefit.

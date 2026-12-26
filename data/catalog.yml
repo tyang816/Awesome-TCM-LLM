@@ -1656,16 +1656,37 @@ items:
   name: LLM驱动中医知识图谱构建
   year: 2025
   venue: Interdisciplinary Sciences
-  summary_zh: LLM驱动的中医知识图谱构建与应用
+  summary_zh: 这项研究考察大语言模型怎样参与中医知识图谱的构建与应用。可用 FT-chatGLM3 和知识图谱关键词定位方法。网络首发在 2025 年，卷期为 2026 年。
   orgs:
   - 河南工业大学
   tags:
   - kg
   links:
     DOI: https://doi.org/10.1007/s12539-025-00735-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40603824/
   type: resource
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  year_basis: 按网络首发年列出，引用卷期另看 issue_date
+  paper_title: Construction and Application of Traditional Chinese Medicine Knowledge Graph Based on Large Language Model
+  doi: 10.1007/s12539-025-00735-1
+  authors:
+  - Bo Zhang
+  - Ruifang Li
+  - Kedong Yin
+  - Shuo Hua
+  - Shiyu Li
+  - Mengwan Jiang
+  - Haoping An
+  - Peng Li
+  first_author: Bo Zhang
+  volume: '18'
+  issue: '2'
+  pages: 734-746
+  published_online: '2025-07-02'
+  issue_date: 2026-06
+  issue_year: 2026
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
 - id: cam-lm-extract
   name: 补充替代医学文献抽取语言模型
   year: 2025
@@ -3771,14 +3792,28 @@ items:
   venue: Briefings in Bioinformatics
   orgs:
   - 浙江大学
-  summary_zh: 生物信息学×中医（组学、文本挖掘）历史综述
+  summary_zh: 回看大模型出现前，生物信息学怎样参与中医药研究。适合从组学和文本挖掘的早期工作追溯方法来源。文章 2013 年上线，收入 2014 年第 15 卷第 6 期。
   tags:
   - survey
   links:
     DOI: https://doi.org/10.1093/bib/bbt063
   type: survey
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  year_basis: 按网络首发年列出，引用卷期另看 issue_date
+  paper_title: Modern bioinformatics meets traditional Chinese medicine
+  doi: 10.1093/bib/bbt063
+  authors:
+  - P. Gu
+  - H. Chen
+  first_author: P. Gu
+  volume: '15'
+  pages: 984-1003
+  issue_year: 2014
+  issue_date: '2014-11-01'
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  published_online: '2013-09-24'
+  issue: '6'
 - id: surv-lukman2007
   name: 'Lukman et al. 2007: 中医计算方法综述'
   year: 2007
@@ -9976,7 +10011,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12844574/
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41124298/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   related_ids:
   - ds-acukg
   doi: 10.1093/jamia/ocaf179
@@ -9999,8 +10034,12 @@ items:
   first_author: Yiming Li
   volume: '33'
   pages: 359-370
-  year_basis: 按在线发表年列出，期刊卷期为 2026 年
+  year_basis: 按网络首发年列出，引用卷期另看 issue_date
   issue_year: 2026
+  issue_date: '2026-02-01'
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  published_online: '2025-10-22'
+  issue: '2'
 - id: kampobench
   name: KampoBench
   type: resource
@@ -13640,14 +13679,34 @@ items:
   name: 脉搏压力波与妊娠的机器学习对应
   type: resource
   year: 2019
-  venue: arXiv
-  summary_zh: 用深度学习把脉搏压力波和是否妊娠对应起来。文中妊娠识别准确率 84%，AUC 91%。用的是压力波，不是中医脉象的位、数、形、势。
+  venue: International Journal for Numerical Methods in Biomedical Engineering
+  summary_zh: 论文于 2019 年上线，2020 年见刊。作者用脉搏压力波区分妊娠状态，报告准确率 84%、AUC 0.91。结果限于这项波形分类研究，不能据此判断临床筛查效果。
   tags:
   - multimodal
   links:
-    论文: https://arxiv.org/abs/1910.01726
+    DOI: https://doi.org/10.1002/cnm.3272
+    arXiv: https://arxiv.org/abs/1910.01726
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31709770/
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  arxiv_url: https://arxiv.org/abs/1910.01726
+  arxiv_submitted: '2019-10-03'
+  year_basis: 按期刊网络首发年列出，另记卷期和 arXiv 上传日。
+  doi: 10.1002/cnm.3272
+  authors:
+  - Jianhong Chen
+  - Huang Huang
+  - Wenrui Hao
+  - Jinchao Xu
+  first_author: Jianhong Chen
+  paper_title: A machine learning method correlating pulse pressure wave data with pregnancy
+  volume: '36'
+  issue: '1'
+  pages: e3272
+  published_online: '2019-11-10'
+  issue_year: 2020
+  issue_date: 2020-01
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
 - id: face-mobilevit
   name: 统计特征与 MobileViT 的中医面色分类
   type: resource
@@ -13959,40 +14018,89 @@ items:
 - id: face-rx-conv
   name: 由多尺度面容生成中药处方
   type: resource
-  year: 2018
-  venue: arXiv
-  summary_zh: 用卷积网络从多尺度面部特征生成中药处方。此前处方生成多只看症状，这篇挖掘面容和处方的关系。
+  year: 2019
+  venue: Multimedia Tools and Applications
+  summary_zh: 研究用多尺度面部图像预测药名组合。2018 年上传 arXiv，题名和四位作者均与 2019 年期刊记录对应。模型预测与既有记录的关联，未据此判断治疗效果。
   tags:
   - multimodal
   - herbal
   links:
-    论文: https://arxiv.org/abs/1812.06847
+    DOI: https://doi.org/10.1007/s11042-019-08118-7
+    arXiv: https://arxiv.org/abs/1812.06847
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  arxiv_url: https://arxiv.org/abs/1812.06847
+  arxiv_submitted: '2018-12-17'
+  year_basis: 按期刊网络首发年列出，另记卷期和 arXiv 上传日。
+  paper_title: Convolutional herbal prescription building method from multi-scale facial features
+  doi: 10.1007/s11042-019-08118-7
+  authors:
+  - Huiqiang Liao
+  - Guihua Wen
+  - Yang Hu
+  - ChangJun Wang
+  first_author: Huiqiang Liao
+  volume: '78'
+  pages: 35665-35688
+  issue_year: 2019
+  issue_date: 2019-12
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  published_online: '2019-10-14'
+  issue: '24'
 - id: face-tongue-dm
   name: 舌、面与舌下融合识别糖尿病
   type: resource
   year: 2016
   venue: arXiv
-  summary_zh: 融合舌象、面容和舌下图像，识别糖尿病及其早期的糖调节受损。中医望诊把这几处当作无创依据，此前工作多只看单一模态。
+  summary_zh: 2016 年预印本将舌、面和舌下图像结合起来做分类。2017 年有一篇研究相近问题的期刊文章，题名和作者表均有差异。两份资料分开列，暂未核实样本是否重叠。
   tags:
   - multimodal
   links:
     论文: https://arxiv.org/abs/1604.03443
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  paper_title: Multi-modal Fusion for Diabetes Mellitus and Impaired Glucose Regulation Detection
+  authors:
+  - Jinxing Li
+  - David Zhang
+  - Yongcheng Li
+  - Jian Wu
+  first_author: Jinxing Li
+  year_basis: arXiv 首次提交时间
+  arxiv_submitted: '2016-04-12'
+  related_ids:
+  - paper-face-joint-2017
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
 - id: pulse-gamma-index
   name: 用伽马密度拟合中医脉图
   type: resource
-  year: 2014
-  venue: arXiv
-  summary_zh: 把中医脉图当作波形，用多维变量分析，以伽马密度函数拟合脉图，用来形成可计算的脉象分类指标。
+  year: 2006
+  venue: Complementary Therapies in Medicine
+  summary_zh: 研究用伽马密度函数拟合脉搏波形，构建分类指标。期刊于 2006 年在线发布，2007 年编入第 15 卷，2014 年才上传 arXiv。引用原始研究时可直接使用期刊 DOI。
   tags:
   - multimodal
   links:
-    论文: https://arxiv.org/abs/1402.6649
+    DOI: https://doi.org/10.1016/j.ctim.2006.06.004
+    arXiv: https://arxiv.org/abs/1402.6649
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17709064/
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  arxiv_url: https://arxiv.org/abs/1402.6649
+  arxiv_submitted: '2014-02-21'
+  year_basis: 按期刊网络首发年列出，另记卷期和 arXiv 上传日。
+  doi: 10.1016/j.ctim.2006.06.004
+  authors:
+  - Jian-Jun Shu
+  - Yuguang Sun
+  first_author: Jian-Jun Shu
+  paper_title: Developing classification indices for Chinese pulse diagnosis
+  volume: '15'
+  issue: '3'
+  pages: 190-198
+  published_online: '2006-08-21'
+  issue_year: 2007
+  issue_date: 2007-09
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
 - id: tcm-ocular-moe
   name: 白睛异常分割（HD-DinoMoE）
   type: resource
@@ -14010,13 +14118,31 @@ items:
   type: resource
   year: 2023
   venue: arXiv
-  summary_zh: 把慢性病的中药治疗看成多次就诊上的序贯决策，用深度强化学习规划后续处方，而不是只给一次方。
+  summary_zh: 2023 年预印本以 PrescDRL 研究多次就诊的处方规划。另见 2024 年同名框架的期刊研究。题名和部分署名有变化，复现时请核对具体版本。
   tags:
   - herbal
   links:
     论文: https://arxiv.org/abs/2304.12828
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  paper_title: A optimization framework for herbal prescription planning based on deep reinforcement learning
+  authors:
+  - Kuo Yang
+  - Zecong Yu
+  - Xin Su
+  - Xiong He
+  - Ning Wang
+  - Qiguang Zheng
+  - Feidie Yu
+  - Zhuang Liu
+  - Tiancai Wen
+  - Xuezhong Zhou
+  first_author: Kuo Yang
+  year_basis: arXiv 首次提交时间
+  arxiv_submitted: '2023-04-25'
+  related_ids:
+  - paper-prescdrl-2024
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
 - id: tcm-constitution-aaai
   name: 多模态中医体质端到端评估
   type: resource
@@ -14879,14 +15005,34 @@ items:
   type: resource
   year: 2024
   venue: Analytical Chemistry
-  summary_zh: 用质谱和机器学习预测中药毒性。
+  summary_zh: 输入是质谱信息，任务是用机器学习预测中药毒性。比较这类方法时要看模型针对的样品和毒性标签。论文 2024 年上线，编入 2025 年第 97 卷。
   tags:
   - herbal
   - safety
   links:
     DOI: https://doi.org/10.1021/acs.analchem.4c05311
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  year_basis: 按网络首发年列出，引用卷期另看 issue_date
+  paper_title: Advanced Mass-Spectra-Based Machine Learning for Predicting the Toxicity of Traditional Chinese Medicines
+  doi: 10.1021/acs.analchem.4c05311
+  authors:
+  - Chen Jia
+  - Xiaofang Li
+  - Song Hu
+  - Guohong Liu
+  - Jiansong Fang
+  - Xiaoxia Zhou
+  - Xiliang Yan
+  - Bing Yan
+  first_author: Chen Jia
+  volume: '97'
+  pages: 783-792
+  issue_year: 2025
+  issue_date: '2025-01-14'
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  published_online: '2024-12-20'
+  issue: '1'
 - id: tcm-cv-tox
   name: 基于结构相似的中药心血管毒性预测软件
   type: resource
@@ -15382,13 +15528,32 @@ items:
   type: resource
   year: 2024
   venue: Computer Methods in Biomechanics and Biomedical Engineering
-  summary_zh: 按多维特征给中药复方的煎煮时长做分类。2024 年发表。
+  summary_zh: 研究把复方煎煮时长划分成类别，并用多个特征预测类别。复查结果时要确认时间分组和输入信息。2024 年网络首发，期刊卷期为 2025 年。
   tags:
   - herbal
   links:
     DOI: https://doi.org/10.1080/10255842.2024.2302225
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-27'
+  year_basis: 按网络首发年列出，引用卷期另看 issue_date
+  paper_title: Classification method of traditional Chinese medicine compound decoction duration based on multi-dimensional feature weighted fusion
+  doi: 10.1080/10255842.2024.2302225
+  authors:
+  - Zhibiao Li
+  - Huayong Zhao
+  - Genhua Zhu
+  - Jianqiang Du
+  - Zhenfeng Wu
+  - Zhicheng Jiang
+  - Yiwen Li
+  first_author: Zhibiao Li
+  volume: '28'
+  pages: 867-881
+  issue_year: 2025
+  issue_date: '2025-04-26'
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  published_online: '2024-01-09'
+  issue: '6'
 - id: dhhngdp-dosage
   name: 方剂推荐中的剂量预测
   type: resource
@@ -52772,3 +52937,70 @@ items:
   - 노재혁
   orgs:
   - 상지대학교산학협력단
+- id: paper-face-joint-2017
+  name: 用舌、面与舌下图像研究糖尿病和糖调节受损
+  year: 2017
+  type: resource
+  tags:
+  - multimodal
+  - tongue
+  links:
+    DOI: https://doi.org/10.1016/j.ins.2016.09.031
+    校方题录: https://research.polyu.edu.hk/en/publications/joint-similar-and-specific-learning-for-diabetes-mellitus-and-imp/
+  summary_zh: 期刊论文将不同图像共有的信号和各自特有的信息放在一起研究。五位作者，刊于 Information Sciences 第 384 卷。与四位作者的预印本并列，样本独立性待核。
+  related_ids:
+  - face-tongue-dm
+  status: published
+  verified_at: '2026-12-27'
+  year_basis: 期刊卷期
+  paper_title: Joint similar and specific learning for diabetes mellitus and impaired glucose regulation detection
+  doi: 10.1016/j.ins.2016.09.031
+  authors:
+  - Jinxing Li
+  - David Zhang
+  - Yongcheng Li
+  - Jian Wu
+  - Bob Zhang
+  first_author: Jinxing Li
+  volume: '384'
+  pages: 191-204
+  issue_year: 2017
+  issue_date: 2017-04
+  venue: Information Sciences
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+- id: paper-prescdrl-2024
+  name: PrescDRL 如何评估多次就诊中的处方规划
+  type: resource
+  paper_title: 'PrescDRL: deep reinforcement learning for herbal prescription planning in treatment of chronic diseases'
+  year: 2024
+  date: 2024.10.16
+  published_online: '2024-10-16'
+  venue: Chinese Medicine
+  doi: 10.1186/s13020-024-01005-w
+  volume: '19'
+  issue: '1'
+  article_number: '144'
+  authors:
+  - Kuo Yang
+  - Zecong Yu
+  - Xin Su
+  - Fengjin Zhang
+  - Xiong He
+  - Ning Wang
+  - Qiguang Zheng
+  - Feidie Yu
+  - Tiancai Wen
+  - Xuezhong Zhou
+  first_author: Kuo Yang
+  tags:
+  - herbal
+  - prescription
+  links:
+    DOI: https://doi.org/10.1186/s13020-024-01005-w
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39415223/
+  summary_zh: 团队在糖尿病连续就诊数据上评估 PrescDRL，区分单步奖励和连续规划目标。奖励、精确率和召回率衡量不同问题，不能据此推断真实患者的治疗获益。
+  status: published
+  verified_at: '2026-12-27'
+  license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  related_ids:
+  - tcm-drl-course
