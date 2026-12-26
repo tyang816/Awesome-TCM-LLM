@@ -104,6 +104,19 @@ def dataset_alias_matches(item: dict, target: dict | None) -> bool:
     if (not target or item.get("type") != "dataset" or target.get("type") != "dataset"
             or target.get("same_dataset_as") or item.get("id") == target.get("id")):
         return False
+    # An old listing for the same release must resolve to the exact version.
+    # Accept an explicit manual review and matching registry links on both sides.
+    if "release_match" in item:
+        match = item.get("release_match")
+        if not isinstance(match, dict) or not str(match.get("review_note") or "").strip():
+            return False
+        doi = match.get("doi")
+        if not isinstance(doi, str) or not re.fullmatch(r"10\.6084/m9\.figshare\.\d+\.v[1-9]\d*", doi):
+            return False
+        concept = doi.rsplit(".v", 1)[0]
+        return all(row.get("concept_doi") == concept and row.get("doi") == doi
+                   and ("https://doi.org/" + doi) in (row.get("links") or {}).values()
+                   for row in (item, target))
     if item.get("concept_doi") or target.get("concept_doi"):
         return bool(item.get("concept_doi") and item["concept_doi"] == target.get("concept_doi")
                     and item.get("doi") and target.get("doi") and item["doi"] != target["doi"])

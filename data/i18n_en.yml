@@ -128,7 +128,7 @@ tcm-3ceval:
 tcm-5ceval:
   summary_en: Five-dimension TCM evaluation with 2,260 questions from 30 courses; cyclic option rotations test sensitivity to answer position.
 tcm-best4sdt:
-  summary_en: '600 evaluation items: 300 syndrome-differentiation-and-treatment cases and 100 questions each on TCM knowledge, medical ethics, and content safety; 27 evaluation dimensions.'
+  summary_en: TCM-BEST4SDT combines 300 cases with 100 questions each on knowledge, ethics and safety. The paper, scripts and versioned dataset have separate links.
 tcm-kllama:
   summary_en: KG-fused LLM for intelligent TCM formula generation. PubMed 40056842 lists Zhejiang Gongshang University and Hangzhou First People's Hospital (Westlake University School of Medicine).
   orgs_en:
@@ -525,10 +525,10 @@ ds-tcm-5c:
   summary_en: Five-dimension TCM evaluation with 2,260 questions from 30 courses; cyclic option rotations test sensitivity to answer position.
 ds-best4sdt:
   title_en: TCM-BEST4SDT
-  summary_en: The 600 examples cover 300 cases plus 100 questions each on knowledge, ethics and content safety. Separate task files are listed. Check underlying case terms independently.
+  summary_en: The benchmark has 600 examples. Figshare version 8 lists 25 files including data, scripts and illustrations. The deposit is CC BY 4.0 and the code repository lists Apache-2.0.
 ds-tcm-eval:
   title_en: TCM-Eval
-  summary_en: Dynamic, extensible TCM evaluation platform.
+  summary_en: The ZMT-M1 benchmark has a paper and portal. A full public question-bank download was not verified. This is separate from the similarly named WISE 2025 framework.
 ds-tcm-ladder:
   summary_en: Multimodal TCM benchmark with 52,169 question-answer pairs and image, audio, and video data (NeurIPS 2025).
   title_en: TCM-Ladder
@@ -541,7 +541,7 @@ ds-tcm-vision:
 ds-tcmbench:
   summary_en: Three levels and 13 subtasks. The project links sample questions, code and files for explanation scoring with BARTScore, BERTScore and SKScore. Access to the complete question bank is unconfirmed.
 ds-tcmeval-sdt:
-  summary_en: The paper reports 300 cases deposited on Figshare. The project covers additional examination and prescription review tasks. Check the SDT version, answer key and scoring method.
+  summary_en: TCMEval-SDT covers 300 cases. The paper cites Figshare v4. The current v5 listing has eight files. Match questions, answers and scripts to the intended release.
 ds-zhongjing-omni:
   title_en: ZhongJing-OMNI
   summary_en: The card describes multiple choice, open questions, cases and tongue-image QA. Both matching repositories list four files, including documentation and a demo image. Access to the full question set remains unverified.
@@ -1040,7 +1040,7 @@ deeproot:
   summary_en: Multi-agent pipeline that turns the Shen Nong Ben Cao Jing into a verified Neo4j graph for therapeutic reasoning; code and evaluation scripts are public.
 ds-lingshu:
   title_en: LingShu
-  summary_en: Symptom-centric contextual KG bridging TCM and biomedicine (~17.33M entities, ~39.47M relations including triples and contextual quadruples), with a portal for visualization, reasoning, and evidence-grounded QA.
+  summary_en: LingShu links Chinese and Western medicine concepts around symptoms. The portal supports exploration. The preprint describes bulk release as future work and no complete download was verified.
 survey-key-tech-tcm-llm:
   summary_en: 'Survey of key technologies for TCM LLMs: knowledge organization, aided diagnosis, and clinical decision support (formally published in IJPRAI, World Scientific).'
 gat-llm-tcm-prescription:
@@ -1662,7 +1662,7 @@ ds-tcm-clinical-reason:
 ds-kampobench:
   summary_en: KampoBench covers 74 encounters and 310 criteria. Physicians revised model-drafted reference answers, so these cannot serve as an independent physician baseline. The v1.3.0 files are restricted on Zenodo. Evaluation code is linked.
 ds-acukg:
-  summary_en: Knowledge graph of medical acupuncture assembled from guidelines, literature, trials, and ontology mapping.
+  summary_en: The authors provide RDF and JSON directories, an acupoint vocabulary and the literature query. Sources include guidelines, papers and clinical trials. No blanket data licence was verified.
 pat-cn117493579:
   summary_en: An LLM extracts named entities and relations from TCM text, merges similar entities, and builds a TCM knowledge graph (published, not granted).
 pat-cn118070907:
@@ -1882,15 +1882,15 @@ ds-acusim:
   summary_en: Synthetic images and coordinate labels support work on head and neck landmark localisation. The Dryad record and paper are linked separately. Check validation on real images.
 ds-tf-disease-corpus:
   name_en: Annotated corpus of classical formula and disease relationships
-  summary_en: Annotated corpus of traditional formula–disease relations in biomedical articles. Formulas are herb combinations prepared under traditional medicine principles.
+  summary_en: TFDR annotates formula–disease relations in published literature for information extraction. Version 1 lists six TSVs, five Python files and two text files. A relation does not establish clinical benefit.
 ds-tcmp-300:
   summary_en: The paper reports 52,089 images across 300 medicinal plant classes. Figshare v2 lists a metadata table and an archive. DataCite lists CC BY 4.0 but the Figshare API licence field was blank. Check individual image rights.
 ds-tcm-chole-metab:
   name_en: Metabolomics of TCM patterns in gallstone disease
-  summary_en: 'Serum and urine metabolomics for two TCM syndromes in cholelithiasis: liver qi stagnation and liver-gallbladder damp-heat.'
+  summary_en: Metabolomics Workbench project PR002641 lists study records, release dates and downloads for the cholelithiasis study. Check the study identifier for each subset.
 ds-tcm-tx-atlas:
   name_en: Transcriptome atlas of responses to Chinese medicines
-  summary_en: Harmonized transcriptomic atlas of traditional Chinese medicine perturbations, assembled from public treatment experiments.
+  summary_en: The paper cites Figshare version 6. The record describes metadata for 362 experiments and lists three archives and a workbook. Preserve the original study identifiers.
 ds-tongue-bish:
   summary_en: Journal entry grouped with TCM-Tongue after comparing overlapping authors, split counts and label names. The last two labels are reversed in the descriptions. No file-level comparison was made.
 ds-tcm-ms2link:
@@ -1905,7 +1905,7 @@ ds-cn-article-llm-index:
   name_en: Chinese medical literature indexing test for four models
   summary_en: Key-information extraction and summary scores from four large models on 100 Chinese medical research articles.
 ds-treeprobe:
-  summary_en: Tibetan-medicine benchmark for measuring cultural bias in large language models.
+  summary_en: TreeProbe draws on Tibetan medicine to study model behaviour across medical traditions. The preprint points to an anonymous project. File availability and reuse terms remain unverified.
 ds-six-meridian:
   name_en: Six-channel pattern differentiation dataset
   summary_en: Two JSON files named MYD and TCM-FD accompany this six-meridian classification project. Label definitions, source editions and reuse terms remain unclear.
@@ -2045,13 +2045,13 @@ ds-tcmcpd:
   summary_en: 'Structured case-derived tables: 4,895 patients, 12,900 visits, 703 herbs, 11,879 visit–syndrome links, and 63,192 visit–herb rows. Dose units are mostly grams (61,386), plus 1,067 qian, 364 pieces, 240 tablets, 69 liang, 64 fen, and 2 millilitres. Rows also link symptoms, ingredients, and targets, with Neo4j files. Full copyrighted case texts are not redistributed. The describing manuscript is a Research Square preprint.'
 ds-acu-cpg:
   name_en: Acupuncture and moxibustion clinical practice guideline dataset
-  summary_en: A dataset of acupuncture clinical practice guidelines, released to make the guidelines easier to use in clinic.
+  summary_en: Acu-CPGs organises recommendations from acupuncture guidelines in Chinese and English tables. The paper cites V1.0.0. The current archive is v1.0.1. Check the original guideline for context.
 ds-tcm-term-enzh:
   name_en: Chinese–English terminology in traditional Chinese medicine
   summary_en: The bilingual terminology data compare translations from a textbook publisher and two international terminology sources. The version 2 deposit and its paper are linked separately.
 ds-km-exam:
   name_en: Korean medicine examination data for healthy adults
-  summary_en: A traditional Korean medicine examination protocol, built from the literature and three rounds of expert review, with healthy-adult examination data collected over four years.
+  summary_en: The study documents a multi-year collection of Korean medicine examinations in healthy adults. The authors cite privacy restrictions and require requests to the corresponding author.
 tcm-symptom-norm:
   summary_en: Automatically maps symptom names in TCM electronic records onto a unified terminology, so mining can use clinical records rather than only manually extracted formulas.
 tcm-symptom-norm-ccis:
@@ -2090,12 +2090,12 @@ pulse-waveform-htn:
 tcm-sleep-anfis:
   summary_en: Uses an adaptive neuro-fuzzy inference system to diagnose sleep disorders in a traditional Chinese medicine setting.
 ds-tcmtoxdb:
-  summary_en: 'A toxicity database that separates toxic effects of formulas, herbs, and ingredients, and gathers targets for specific toxic manifestations. Five herb–target and ingredient–target prediction algorithms are included. Site: https://www.sdu-idea.cn/TCMToxDB.'
+  summary_en: The database separates formula, herb and ingredient records. The paper describes item selection and downloads. The portal was checked without testing bulk retrieval.
 ds-metaacupoint:
-  summary_en: 900 synthetic RGB hand images from MetaHuman avatars in Unreal Engine, with bone-attached sockets for five hand acupoints used in Korean medicine.
+  summary_en: MetaAcuPoint uses synthetic hand images and annotations for localisation research. Zenodo restricts the files even though the record has a licence label.
 ds-herb-hetnet:
   name_en: Heterogeneous networks of Chinese medicines
-  summary_en: Heterogeneous biomedical graphs that include herb–target, herb–symptom, herb–herb, and symptom–symptom networks, together with protein–protein interaction networks.
+  summary_en: The Dryad record links heterogeneous network data to the companion paper. Cite version 6 of the 2024 data deposit independently of the later journal article.
 surv-team-ehr-standards:
   summary_en: Scoping review of English reports from January 2016 to March 2026 on how Korean medicine, TCM, and Kampo concepts are mapped into mainstream health-informatics standards.
 surv-acupoint-dl:
@@ -2846,7 +2846,7 @@ person-ruan-tong:
   - School of Information Science and Engineering, East China University of Science and Technology
 person-tang-yun:
   name_en: Yun Tang
-  summary_en: Professor and doctoral supervisor in the School of Pharmacy, East China University of Science and Technology. Works on AI drug design, network pharmacology, and the TCM consultation model MedChatZH.
+  summary_en: Doctoral supervisor at East China University of Science and Technology. Listed as Yun Tang in the MedChatZH paper with the School of Pharmacy.
   orgs_en:
   - School of Pharmacy, East China University of Science and Technology
 person-ma-lizhuang:
@@ -3249,12 +3249,12 @@ person-huang-qi:
   - School of Information Management, Nanjing University
 person-yu-huiqun:
   name_en: Huiqun Yu
-  summary_en: Professor and doctoral supervisor at East China University of Science and Technology. Co-developed the TCM consultation model MedChatZH.
+  summary_en: Doctoral supervisor at East China University of Science and Technology. Listed as Huiqun Yu in the MedChatZH paper with the Department of Computer Science and Technology.
   orgs_en:
   - School of Computer Science and Engineering, East China University of Science and Technology
 person-fan-guisheng:
   name_en: Guisheng Fan
-  summary_en: Associate researcher and doctoral supervisor at East China University of Science and Technology. Co-developed the TCM consultation model MedChatZH.
+  summary_en: Doctoral supervisor at East China University of Science and Technology. Listed as Guisheng Fan in the MedChatZH paper with the Department of Computer Science and Technology.
   orgs_en:
   - School of Computer Science and Engineering, East China University of Science and Technology
 person-xie-yonghong:
@@ -4681,7 +4681,7 @@ surv-liu2025-std-gai:
 ds-dragontcm:
   summary_en: A TCM knowledge base derived from American Dragon and Penner’s work. The card reports 1,119 conditions, 2,580 formulas, 1,044 herbs, and 28,735 relations. The authors note automatic AI parsing may introduce inaccuracies; license is CC-BY-NC-4.0.
 ds-polyglot-medicine-kg:
-  summary_en: A 2023 public knowledge-graph portal of Asian traditional and herbal medicines, currently focused on Chinese materia medica and expanding to Malay and Southeast Asian drugs, linking names, scientific names, plant parts, textual sources, and geography.
+  summary_en: This multilingual Asian medicine graph supports searches by drug name. The project links the system paper. A complete redistributable export was not verified.
 news-202611-tcm-tk-ordinance:
   summary_en: Xinhua reported from Beijing on 9 November 2026 that Premier Li Qiang signed a State Council decree (Guo Ling No. 850) promulgating the Regulation on the Protection of Traditional Chinese Medicine Traditional Knowledge. The regulation has 32 articles, including a protection database and a protection list, and takes effect on 1 January 2027.
 news-202609-classic-industries-opinion:
@@ -6365,7 +6365,7 @@ expert-zcwj-34860-2024-f0a7256d: NATCM policy opinion on accelerating high-quali
 expert-zcwj-34152-2024-0ed42267: NATCM notice issuing the revised Administrative Measures for Registration of TCM Scientific and Technological Achievements (May 2024).
 bench-cmed-eval-2026:
   name_en: 'CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models'
-  summary_en: Systematic Chinese medical LLM benchmark by Harbin Institute of Technology (Shenzhen) and The Eighth Affiliated Hospital of Sun Yat-sen University (Dec 2026), comprising 19 sub-datasets across explicit knowledge mining, implicit knowledge exploitation, and medical ethics evaluation including TCM and 121 rare diseases (CC BY 4.0).
+  summary_en: The Chinese medical benchmark spans 15 task types and 19 subsets. Its repository lists code covering extraction, applied knowledge and medical ethics. Access to the complete question bank was not verified.
 paper-du-2026-bmjopen-hf-tcm-kap:
   name_en: 'Du L et al. 2026: Knowledge, attitudes and practices among patients with heart failure towards disease management and integration of TCM as complementary therapy (BMJ Open)'
   summary_en: Cross-sectional study in China published in BMJ Open (Dec 2026, PMC13879404) assessing heart failure patients' knowledge, attitudes, and practices regarding disease self-management and integration of traditional Chinese medicine as complementary therapy.

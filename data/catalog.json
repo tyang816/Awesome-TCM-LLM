@@ -1350,26 +1350,49 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-29"
+      "verified_at": "2026-12-26",
+      "related_ids": [
+        "ds-tcm-5c"
+      ]
     },
     {
       "id": "tcm-best4sdt",
       "name": "TCM-BEST4SDT",
       "year": 2026,
       "venue": "Scientific Data",
-      "summary_zh": "600 条评测样本：300 条辨证论治病例，以及中医基础知识、医学伦理和内容安全各 100 题；涵盖 27 个评价维度。",
+      "summary_zh": "TCM-BEST4SDT 把 300 份辨证论治案例与知识、伦理、安全三类各 100 道题放在同一基准中。论文、评测代码和数据版本分别列出。",
       "tags": [
         "benchmark"
       ],
       "links": {
-        "DOI": "https://doi.org/10.6084/m9.figshare.30615956",
-        "论文": "https://arxiv.org/abs/2512.02816",
+        "DOI": "https://doi.org/10.1038/s41597-026-07587-4",
+        "预印本": "https://arxiv.org/abs/2512.02816",
         "代码": "https://github.com/DYJG-research/TCM-BEST4SDT",
-        "正式发表": "https://doi.org/10.1038/s41597-026-07587-4"
+        "数据集": "https://doi.org/10.6084/m9.figshare.30615956.v8"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-29"
+      "verified_at": "2026-12-26",
+      "doi": "10.1038/s41597-026-07587-4",
+      "paper_title": "A benchmark dataset for evaluating Syndrome Differentiation and Treatment in large language models",
+      "authors": [
+        "Kunning Li",
+        "Jianbin Guo",
+        "Zhaoyang Shang",
+        "Yiqing Liu",
+        "Hongmin Du",
+        "Lingling Liu",
+        "Yuping Zhao",
+        "Lifeng Dong"
+      ],
+      "orgs": [
+        "中国中医科学院",
+        "中国科学院",
+        "天津大学"
+      ],
+      "related_ids": [
+        "ds-best4sdt"
+      ]
     },
     {
       "id": "tcm-kllama",
@@ -1647,7 +1670,10 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-07-19"
+      "verified_at": "2026-12-26",
+      "related_ids": [
+        "ds-tcm-eval"
+      ]
     },
     {
       "id": "baize-tcm",
@@ -2416,7 +2442,29 @@
       "license_note": "Hugging Face metadata lists Apache-2.0. The authors’ GitHub notice limits the model, data and derivatives to non-commercial research. Confirm terms with the authors before reuse.",
       "related_ids": [
         "ds-medchatzh",
-        "hf-medchatzh"
+        "hf-medchatzh",
+        "person-fan-guisheng",
+        "person-tang-yun",
+        "person-yu-huiqun"
+      ],
+      "authors": [
+        "Yang Tan",
+        "Zhixing Zhang",
+        "Mingchen Li",
+        "Fei Pan",
+        "Hao Duan",
+        "Zijie Huang",
+        "Hua Deng",
+        "Zhuohang Yu",
+        "Chen Yang",
+        "Guoyang Shen",
+        "Peng Qi",
+        "Chengyuan Yue",
+        "Yuxian Liu",
+        "Liang Hong",
+        "Huiqun Yu",
+        "Guisheng Fan",
+        "Yun Tang"
       ]
     },
     {
@@ -5298,21 +5346,25 @@
       "year": 2025,
       "venue": "arXiv",
       "status": "published",
-      "verified_at": "2026-10-29"
+      "verified_at": "2026-12-26",
+      "related_ids": [
+        "tcm-5ceval"
+      ]
     },
     {
       "id": "ds-best4sdt",
       "name": "TCM-BEST4SDT",
       "section": "评测基准",
       "title_zh": "TCM-BEST4SDT 辨证论治及知识、伦理与安全评测",
-      "summary_zh": "600 条评测样本中，300 条考查辨证论治。其余分为基础知识、医学伦理和内容安全，每类 100 条。项目目录列出分任务文件，复用案例前需另核来源。",
+      "summary_zh": "基准含 600 条样本。Figshare 第 8 版共列 25 个文件，含数据、评测脚本和插图。数据存档标注 CC BY 4.0，代码仓库另列 Apache-2.0。",
       "tags": [
         "benchmark"
       ],
       "links": {
         "数据集": "https://github.com/DYJG-research/TCM-BEST4SDT",
         "论文": "https://arxiv.org/abs/2512.02816",
-        "正式发表": "https://doi.org/10.1038/s41597-026-07587-4"
+        "正式发表": "https://doi.org/10.1038/s41597-026-07587-4",
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.30615956.v8"
       },
       "type": "dataset",
       "year": 2026,
@@ -5320,17 +5372,28 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "access": "public-files",
-      "license_note": "The repository lists Apache-2.0. It does not establish rights to all source data.",
+      "license_note": "DataCite and the paper identify CC BY 4.0 for the Figshare deposit. The GitHub repository lists Apache-2.0. Verify case provenance separately.",
       "access_checked_at": "2026-12-26",
       "repository_revision": "60407f21403b3097a84bc9bb206b4715c296ecc6",
-      "revision_url": "https://github.com/DYJG-research/TCM-BEST4SDT/tree/60407f21403b3097a84bc9bb206b4715c296ecc6"
+      "revision_url": "https://github.com/DYJG-research/TCM-BEST4SDT/tree/60407f21403b3097a84bc9bb206b4715c296ecc6",
+      "doi": "10.6084/m9.figshare.30615956.v8",
+      "concept_doi": "10.6084/m9.figshare.30615956",
+      "version": "v8",
+      "listed_files": 25,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "release_date": "2026-02-09",
+      "related_ids": [
+        "tcm-best4sdt"
+      ]
     },
     {
       "id": "ds-tcm-eval",
       "name": "TCM-Eval",
       "section": "评测基准",
       "title_zh": "TCM-Eval 动态可扩展中医评测基准",
-      "summary_zh": "TCM-Eval 动态可扩展中医评测基准",
+      "summary_zh": "智明堂项目的中医评测基准。可查论文和平台，未核实整套题库的公开下载。与 WISE 2025 同名评测框架分开收录。",
       "tags": [
         "benchmark"
       ],
@@ -5343,7 +5406,13 @@
       "year": 2025,
       "venue": "arXiv",
       "status": "published",
-      "verified_at": "2026-07-19"
+      "verified_at": "2026-12-26",
+      "access": "public-portal",
+      "license_note": "The publisher portal and paper are linked. The terms for redistribution of the underlying examination questions were not verified.",
+      "access_checked_at": "2026-12-26",
+      "related_ids": [
+        "zmt-m1"
+      ]
     },
     {
       "id": "ds-tcm-ladder",
@@ -5476,7 +5545,7 @@
     {
       "id": "ds-tcmeval-sdt",
       "name": "TCMEval-SDT",
-      "summary_zh": "收录 300 份辨证案例。论文说明数据在 Figshare 发布，项目页同时列出其他考试和审方任务。复现时应核对 SDT 版本、答案文件和评价方法。",
+      "summary_zh": "TCMEval-SDT 含 300 份辨证案例。论文引用 Figshare 第 4 版，当前第 5 版列出 8 个文件。复现实验要先确认所用题目、答案和脚本版本。",
       "section": "评测基准",
       "title_zh": "TCMEval-SDT 辨证思维评测（专家标注病案）",
       "tags": [
@@ -5485,7 +5554,9 @@
       "links": {
         "DOI": "https://doi.org/10.1038/s41597-025-04772-9",
         "论文": "https://www.nature.com/articles/s41597-025-04772-9",
-        "代码": "https://github.com/zhuyan166/TCMEval"
+        "代码": "https://github.com/zhuyan166/TCMEval",
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.27184596.v5",
+        "早期版本 DOI": "https://doi.org/10.6084/m9.figshare.27184596.v4"
       },
       "type": "dataset",
       "year": 2025,
@@ -5498,14 +5569,20 @@
         "Leipzig University",
         "中国中医科学院"
       ],
-      "access": "public-source-downloads",
-      "license_note": "The Scientific Data article identifies CC BY 4.0 for the Figshare benchmark. Verify individual case provenance.",
+      "access": "public-files",
+      "license_note": "DataCite lists CC BY 4.0 for the v5 deposit. Confirm source case permissions separately.",
       "access_checked_at": "2026-12-26",
       "repository_revision": "40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
       "revision_url": "https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
       "declared_licenses": [
         "cc-by-4.0"
-      ]
+      ],
+      "doi": "10.6084/m9.figshare.27184596.v5",
+      "concept_doi": "10.6084/m9.figshare.27184596",
+      "version": "v5",
+      "listed_files": 8,
+      "release_date": "2025-10-27",
+      "paper_cited_version_doi": "10.6084/m9.figshare.27184596.v4"
     },
     {
       "id": "ds-zhongjing-omni",
@@ -6016,7 +6093,7 @@
       "venue": "arXiv",
       "section": "知识图谱",
       "title_zh": "灵枢症状中心上下文知识图谱",
-      "summary_zh": "北交大等症状中心中西医桥接图谱（导出约1733万实体、3947万关系，含三元组+上下文四元组），门户提供可视化、推理与有据问答",
+      "summary_zh": "灵枢以症状为线索连接中西医概念，可在门户浏览图谱。预印本将整库导出列为后续发布内容，本次未核实完整下载。",
       "tags": [
         "kg",
         "rag",
@@ -6024,10 +6101,13 @@
       ],
       "links": {
         "论文": "https://arxiv.org/abs/2608.20402",
-        "网站": "http://www.tcmkg.com/"
+        "网站": "https://www.tcmkg.com/"
       },
       "status": "published",
-      "verified_at": "2026-09-13"
+      "verified_at": "2026-12-26",
+      "access": "online-browser",
+      "license_note": "Online browsing was identified. The preprint does not establish a reusable licence for a full database export.",
+      "access_checked_at": "2026-12-26"
     },
     {
       "id": "ds-tcm-mkg",
@@ -12227,10 +12307,16 @@
         "kg"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1093/jamia/ocaf179"
+        "DOI": "https://doi.org/10.1093/jamia/ocaf179",
+        "数据集": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844574/"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "related_ids": [
+        "ds-acukg"
+      ],
+      "doi": "10.1093/jamia/ocaf179"
     },
     {
       "id": "kampobench",
@@ -12293,7 +12379,9 @@
         "DOI": "https://doi.org/10.1038/s41597-026-07587-4"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "doi": "10.1038/s41597-026-07587-4",
+      "same_publication_as": "tcm-best4sdt"
     },
     {
       "id": "tcm-llm-practice-cm",
@@ -12661,7 +12749,10 @@
         "论文": "https://arxiv.org/abs/2610.04215"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "related_ids": [
+        "ds-tcm-clinical-reason"
+      ]
     },
     {
       "id": "tcm-rx-sss",
@@ -12754,10 +12845,21 @@
         "benchmark"
       ],
       "links": {
-        "论文": "https://doi.org/10.1038/s41597-026-07587-4"
+        "论文": "https://doi.org/10.1038/s41597-026-07587-4",
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.30615956.v8"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "same_dataset_as": "ds-best4sdt",
+      "doi": "10.6084/m9.figshare.30615956.v8",
+      "concept_doi": "10.6084/m9.figshare.30615956",
+      "release_match": {
+        "doi": "10.6084/m9.figshare.30615956.v8",
+        "review_note": "The journal Data Records section names this Figshare deposit. Both legacy listings now resolve to version 8."
+      },
+      "access": "public-files",
+      "access_checked_at": "2026-12-26",
+      "license_note": "DataCite and the paper identify CC BY 4.0 for the Figshare deposit. The GitHub repository lists Apache-2.0. Verify case provenance separately."
     },
     {
       "id": "ds-tcmqa",
@@ -12801,7 +12903,10 @@
         "论文": "https://arxiv.org/abs/2610.04215"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "related_ids": [
+        "tcm-clinical-reason"
+      ]
     },
     {
       "id": "ds-kampobench",
@@ -12840,15 +12945,25 @@
       "orgs": [
         "中国中医科学院"
       ],
-      "summary_zh": "综合针灸知识图谱，来源包括指南、PubMed、临床试验和本体映射",
+      "summary_zh": "作者提供 RDF、JSON 目录、穴位词表和文献检索式。可以从指南、论文、临床试验等来源追溯图谱中的概念。未核实统一的数据复用许可。",
       "tags": [
         "kg"
       ],
       "links": {
-        "论文": "https://doi.org/10.1093/jamia/ocaf179"
+        "论文": "https://doi.org/10.1093/jamia/ocaf179",
+        "数据集": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844574/"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "access": "public-files",
+      "license_note": "A public repository is listed in the paper. No repository-wide data licence was verified. Check the terms of each underlying source.",
+      "access_checked_at": "2026-12-26",
+      "related_ids": [
+        "acukg"
+      ],
+      "repository_revision": "426865f4e4bfb4c00243ba61e918bd2690192027",
+      "revision_url": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/tree/426865f4e4bfb4c00243ba61e918bd2690192027"
     },
     {
       "id": "pat-cn117493579",
@@ -15412,16 +15527,28 @@
       "year": 2025,
       "venue": "Scientific Data",
       "section": "中药组方 / 提取物",
-      "summary_zh": "从生物医学文献标注传统方剂与疾病关系的语料，方剂按传统医学原则配伍。",
+      "summary_zh": "TFDR 为文献中出现的传统方剂和疾病标注关系，可用于测试信息抽取。第 1 版列出 6 份 TSV、5 个 Python 文件和 2 份文本，标注关系不等于疗效证据。",
       "tags": [
         "herbal",
         "corpus"
       ],
       "links": {
-        "论文": "https://doi.org/10.1038/s41597-025-04377-2"
+        "论文": "https://doi.org/10.1038/s41597-025-04377-2",
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.27073672.v1"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "access": "public-files",
+      "license_note": "DataCite lists CC BY 4.0 for the deposit. Check the underlying publications separately.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.6084/m9.figshare.27073672.v1",
+      "concept_doi": "10.6084/m9.figshare.27073672",
+      "version": "v1",
+      "listed_files": 13,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "release_date": "2024-09-26"
     },
     {
       "id": "ds-tcmp-300",
@@ -15477,15 +15604,21 @@
       "year": 2026,
       "venue": "Scientific Data",
       "section": "临床结构化 / 处方",
-      "summary_zh": "胆石症患者肝郁气滞与肝胆湿热两种证候的血清和尿液代谢组数据。",
+      "summary_zh": "论文对应 Metabolomics Workbench 项目 PR002641。项目按研究列出胆石症相关数据、发布日期和下载项，可逐一核对样本来源。",
       "tags": [
         "dataset"
       ],
       "links": {
-        "论文": "https://doi.org/10.1038/s41597-025-06537-w"
+        "论文": "https://doi.org/10.1038/s41597-025-06537-w",
+        "数据存档": "https://doi.org/10.21228/M88K1M",
+        "PR002641": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Project&ProjectID=PR002641"
       },
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-26",
+      "access": "public-files",
+      "license_note": "The repository lists downloads. No blanket data licence verified. Review the Workbench terms and conditions for participant data.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.21228/M88K1M"
     },
     {
       "id": "ds-tcm-tx-atlas",
@@ -15494,15 +15627,27 @@
       "year": 2026,
       "venue": "Scientific Data",
       "section": "中药组方 / 提取物",
-      "summary_zh": "汇集公开库中的中药处理转录组，用于解释中药干预的分子机制。",
+      "summary_zh": "论文引用 Figshare 第 6 版。发布说明中有 362 项研究实验的元数据，文件页列出 3 个压缩包和 1 个工作簿。引用时请保留来源编号。",
       "tags": [
         "herbal"
       ],
       "links": {
-        "论文": "https://doi.org/10.1038/s41597-026-06988-9"
+        "论文": "https://doi.org/10.1038/s41597-026-06988-9",
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.31094347.v6"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "access": "public-files",
+      "license_note": "DataCite lists CC BY 4.0 for this edition. Original third-party studies retain their own terms.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.6084/m9.figshare.31094347.v6",
+      "concept_doi": "10.6084/m9.figshare.31094347",
+      "version": "v6",
+      "listed_files": 4,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "release_date": "2026-02-21"
     },
     {
       "id": "ds-tongue-bish",
@@ -15640,16 +15785,20 @@
       "year": 2026,
       "venue": "arXiv",
       "section": "东亚传统医学",
-      "summary_zh": "藏医基准，用来测大模型的文化偏差。",
+      "summary_zh": "TreeProbe 用藏医知识考察模型在不同医学传统之间的表现。预印本指向匿名项目页，本次只核到入口，文件和复用条款仍待确认。",
       "tags": [
         "benchmark",
         "east-asian-tm"
       ],
       "links": {
-        "论文": "https://arxiv.org/abs/2608.00640"
+        "论文": "https://arxiv.org/abs/2608.00640",
+        "代码": "https://anonymous.4open.science/r/TreeProbe/"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "access": "public-portal",
+      "license_note": "The paper links an anonymous repository. A public project entry does not establish reuse rights or a permanent release.",
+      "access_checked_at": "2026-12-26"
     },
     {
       "id": "ds-six-meridian",
@@ -17011,15 +17160,29 @@
       "year": 2026,
       "venue": "Scientific Data",
       "section": "公开资料整理",
-      "summary_zh": "把针灸临床实践指南整理成数据集，以便在临床上直接使用。",
+      "summary_zh": "Acu-CPGs 将针灸指南中的推荐条目整理为中、英文表格，适合对照术语和追溯引用。论文引用 V1.0.0，存档当前为 v1.0.1。具体建议需回到相应版本的指南核实。",
       "tags": [
         "corpus"
       ],
       "links": {
-        "论文": "https://doi.org/10.1038/s41597-026-08112-3"
+        "论文": "https://doi.org/10.1038/s41597-026-08112-3",
+        "版本 DOI": "https://doi.org/10.5281/zenodo.21755739",
+        "早期版本 DOI": "https://doi.org/10.5281/zenodo.20233288",
+        "代码": "https://github.com/datahub-org-cn/Acu-CPGs/tree/v1.0.1"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26",
+      "access": "public-files",
+      "license_note": "Zenodo and the authors list CC BY 4.0 for the deposit. Consult each original guideline for its own rights.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.21755739",
+      "concept_doi": "10.5281/zenodo.20233287",
+      "version": "v1.0.1",
+      "paper_cited_version_doi": "10.5281/zenodo.20233288",
+      "listed_files": 1,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ]
     },
     {
       "id": "ds-tcm-term-enzh",
@@ -17054,16 +17217,20 @@
       "year": 2024,
       "venue": "Healthcare",
       "section": "东亚传统医学",
-      "summary_zh": "先从文献抽出韩医诊察指标，经三轮专家意见形成方案，再在韩医医院连续四年采集健康成人的诊察数据。",
+      "summary_zh": "论文介绍健康成人的韩医诊察指标与多年采集过程。作者说明因涉及隐私，数据不公开，研究者需联系通讯作者申请。",
       "tags": [
         "east-asian-tm",
         "multimodal"
       ],
       "links": {
-        "论文": "https://doi.org/10.3390/healthcare12090918"
+        "论文": "https://doi.org/10.3390/healthcare12090918",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11083928/"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26",
+      "access": "request-from-author",
+      "license_note": "The data availability statement requires contacting the corresponding author. The paper licence does not grant access to participant data.",
+      "access_checked_at": "2026-12-26"
     },
     {
       "id": "tcm-symptom-norm",
@@ -17366,17 +17533,21 @@
       "year": 2026,
       "venue": "Database",
       "section": "中药组方 / 提取物",
-      "summary_zh": "中药毒性与安全使用数据库，区分方剂、饮片和成分的毒性，并按毒性表现整理靶点。站内集成五种药–靶、成分–靶预测算法。",
+      "summary_zh": "TCMToxDB 区分方剂、药材和成分等层次。论文介绍了按条目浏览与下载的方法，本次核实到网站入口，未测试批量下载。",
       "tags": [
         "herbal",
         "safety"
       ],
       "links": {
         "论文": "https://doi.org/10.1093/database/baag019",
-        "网站": "https://www.sdu-idea.cn/TCMToxDB"
+        "网站": "https://www.sdu-idea.cn/TCMToxDB",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13083690/"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26",
+      "access": "public-portal",
+      "license_note": "The paper describes downloads. Portal access does not establish permission to redistribute the data.",
+      "access_checked_at": "2026-12-26"
     },
     {
       "id": "ds-metaacupoint",
@@ -17385,17 +17556,28 @@
       "year": 2025,
       "venue": "Healthcare",
       "section": "评测基准",
-      "summary_zh": "用 Unreal Engine 的 MetaHuman 生成 900 张手部图像，按骨骼插槽标注 5 个手部穴位，供韩医穴位定位使用。",
+      "summary_zh": "MetaAcuPoint 用虚拟人生成手部图像和标注，供穴位定位研究。Zenodo 能查题录，文件访问受限。页面上的许可标记不代表可以直接下载。",
       "tags": [
         "benchmark",
         "multimodal",
         "east-asian-tm"
       ],
       "links": {
-        "论文": "https://doi.org/10.3390/healthcare13233093"
+        "论文": "https://doi.org/10.3390/healthcare13233093",
+        "版本 DOI": "https://doi.org/10.5281/zenodo.17713204"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26",
+      "access": "restricted-files",
+      "license_note": "The Zenodo record lists CC BY 4.0 and restricted access. Obtain permission before accessing files.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.17713204",
+      "concept_doi": "10.5281/zenodo.17713203",
+      "release_date": "2025-11-25",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "version": "v1.0"
     },
     {
       "id": "ds-herb-hetnet",
@@ -17404,16 +17586,26 @@
       "year": 2024,
       "venue": "Data in Brief",
       "section": "知识图谱",
-      "summary_zh": "汇总生物医学里常见的异构网络，其中包括药–靶、药–症状、药–药和症状–症状网络，也含蛋白质相互作用网络。",
+      "summary_zh": "这份异构网络资料可从 Dryad 追溯到配套论文。数据为第 6 版，2024 年发布，论文后来发表。引用时请分别列出数据和论文的 DOI。",
       "tags": [
         "kg",
         "herbal"
       ],
       "links": {
-        "论文": "https://doi.org/10.1016/j.dib.2024.110962"
+        "论文": "https://doi.org/10.1016/j.dib.2024.110962",
+        "数据存档": "https://doi.org/10.5061/dryad.wh70rxwx9"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-26",
+      "access": "open",
+      "license_note": "Dryad and DataCite identify CC0 1.0 for this deposit. Check third-party sources separately.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5061/dryad.wh70rxwx9",
+      "version": "v6",
+      "release_date": "2024-09-13",
+      "declared_licenses": [
+        "cc0-1.0"
+      ]
     },
     {
       "id": "surv-team-ehr-standards",
@@ -22029,7 +22221,10 @@
       "verified_at": "2026-12-26",
       "supervision_level": "doctoral",
       "supervision_source": "https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "person-ma-lizhuang",
@@ -23728,13 +23923,18 @@
         "university"
       ],
       "links": {
-        "主页": "https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm"
+        "主页": "https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm",
+        "MedChatZH": "https://pubmed.ncbi.nlm.nih.gov/38503097/",
+        "ECUST": "https://faculty.ecust.edu.cn/cise/yhq/main.htm"
       },
       "status": "published",
       "verified_at": "2026-12-26",
       "supervision_level": "doctoral",
       "supervision_source": "https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "person-fan-guisheng",
@@ -23751,13 +23951,17 @@
         "university"
       ],
       "links": {
-        "主页": "https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm"
+        "主页": "https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm",
+        "MedChatZH": "https://pubmed.ncbi.nlm.nih.gov/38503097/"
       },
       "status": "published",
       "verified_at": "2026-12-26",
       "supervision_level": "doctoral",
       "supervision_source": "https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "person-xie-yonghong",
@@ -30117,7 +30321,7 @@
       "orgs": [
         "南洋理工大学"
       ],
-      "summary_zh": "2023年公开的多语亚洲传统与草药知识图谱门户，当前以中药为主并扩展至马来与东南亚药物，连接名称、学名、药用部位、文献出处与地理信息。",
+      "summary_zh": "多语亚洲医药知识图谱可以按药名检索。项目页说明了对应的系统论文，未核到可再分发的完整图谱文件。",
       "tags": [
         "kg",
         "herbal",
@@ -30128,7 +30332,10 @@
         "论文": "https://doi.org/10.1007/978-981-99-8088-8_1"
       },
       "status": "published",
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-26",
+      "access": "online-browser",
+      "license_note": "Search interface identified. No licence for bulk reuse of the graph was verified.",
+      "access_checked_at": "2026-12-26"
     },
     {
       "id": "news-202611-tcm-tk-ordinance",
@@ -47007,7 +47214,7 @@
     },
     {
       "id": "bench-cmed-eval-2026",
-      "name": "CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）",
+      "name": "CMed-Eval",
       "type": "dataset",
       "section": "评测基准",
       "year": 2026,
@@ -47017,7 +47224,7 @@
         "哈尔滨工业大学（深圳）",
         "中山大学附属第八医院"
       ],
-      "summary_zh": "哈尔滨工业大学（深圳）陈清财团队与中山大学附属第八医院于2026年12月发布的中文医疗大模型系统评测基准，包含19个子数据集（含中医与中文临床任务、121种罕见病诊疗数据），分显性知识挖掘、隐性知识应用与医学伦理评测三大递进任务族，CC BY 4.0开源。",
+      "summary_zh": "中文综合医学评测，含 15 类任务、19 个子数据集。项目列出评测代码，题目涉及知识抽取、临床知识运用与医学伦理。未核实完整题库的获取条件。",
       "tags": [
         "benchmark",
         "eval",
@@ -47026,10 +47233,17 @@
       ],
       "links": {
         "论文": "https://arxiv.org/abs/2612.16947",
-        "PDF": "https://arxiv.org/pdf/2612.16947.pdf"
+        "PDF": "https://arxiv.org/pdf/2612.16947.pdf",
+        "代码": "https://github.com/zhaozhao436/CMed-Eval"
       },
       "status": "published",
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-26",
+      "access": "project-catalogue",
+      "license_note": "The repository declares Apache-2.0. Check the terms for each underlying dataset independently.",
+      "access_checked_at": "2026-12-26",
+      "title_zh": "CMed-Eval 中文医学综合评测",
+      "repository_revision": "89c6cc421484815749a7d0bf5a9f7c0f569eae2f",
+      "revision_url": "https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f"
     },
     {
       "id": "paper-du-2026-bmjopen-hf-tcm-kap",

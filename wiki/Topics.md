@@ -18,7 +18,7 @@
 | 2026 | 研究 | DeepRoot | [论文](<https://arxiv.org/abs/2606.15931>) · [代码](<https://github.com/CarlisleMa/deeprootv1>) |
 | 2026 | 研究 | DeepTCM1.0 | [论文](<https://arxiv.org/abs/2608.18103>) |
 | 2026 | 研究 | DERM-3R | [论文](<https://arxiv.org/abs/2604.09596>) |
-| 2026 | 数据 | 灵枢症状中心上下文知识图谱 | [论文](<https://arxiv.org/abs/2608.20402>) · [原站](<http://www.tcmkg.com/>) |
+| 2026 | 数据 | 灵枢症状中心上下文知识图谱 | [论文](<https://arxiv.org/abs/2608.20402>) · [原站](<https://www.tcmkg.com/>) |
 | 2026 | 数据 | TCMProof 智能体推理评测与运行记录 | [DOI](<https://doi.org/10.5281/zenodo.23729476>) |
 | 2026 | 研究 | Evidence-Based TCM Visualization Diagnosis System | [论文](<https://arxiv.org/abs/2606.06869>) |
 | 2026 | 模型 | GastroTCM | [论文](<https://link.springer.com/article/10.1186/s13020-025-01295-8>) |

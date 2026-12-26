@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 344 | 获取条件 Access 268 · 许可备注 Licence notes 267 | 缺访问说明 76 · 缺许可备注 77 |
+| [数据 · Data](Datasets.md) | 343 | 获取条件 Access 282 · 许可备注 Licence notes 281 | 缺访问说明 61 · 缺许可备注 62 |
 | [模型与产品 · Models](Models.md) | 147 | HF 目录 41 条，41 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 158 | 同族号 157 | 族号待查 1 |
 | [人物 · People](People.md) | 598 | 单列校方导师依据 264 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 814 | 附代码 58 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 813 | 附代码 58 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 227 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -52,48 +52,33 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 85 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 70 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-85 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+70 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 68</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 53</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
-| [CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）](<https://arxiv.org/abs/2612.16947>) | `bench-cmed-eval-2026` |
-| [针灸临床实践指南数据集](<https://doi.org/10.1038/s41597-026-08112-3>) | `ds-acu-cpg` |
 | [本草典开放数据（本草、方剂、证型、腧穴）](<https://bencaodian.org/zh/about/data/>) | `ds-bencaodian` |
-| [灵枢症状中心上下文知识图谱](<http://www.tcmkg.com/>) | `ds-lingshu` |
-| [大模型辨证论治评测基准](<https://doi.org/10.1038/s41597-026-07587-4>) | `ds-sdt-treat-bench` |
-| [胆石症中医证候代谢组](<https://doi.org/10.1038/s41597-025-06537-w>) | `ds-tcm-chole-metab` |
 | [从病机到处方的真实病历推理基准](<https://arxiv.org/abs/2610.04215>) | `ds-tcm-clinical-reason` |
-| [中药扰动转录组图谱](<https://doi.org/10.1038/s41597-026-06988-9>) | `ds-tcm-tx-atlas` |
 | [TCM4NSCLC](<https://doi.org/10.1038/s41597-026-07912-x>) | `ds-tcm4nsclc` |
-| [TCMToxDB](<https://www.sdu-idea.cn/TCMToxDB>) | `ds-tcmtoxdb` |
-| [TreeProbe](<https://arxiv.org/abs/2608.00640>) | `ds-treeprobe` |
 | [古今医案云平台](<https://www.yiankb.com/>) | `ds-yiankb` |
 | [中医世家](<https://www.zysjw.com.cn/>) | `ds-zhongyishijia` |
 | [AcuiQ](<https://acuiq.com>) | `ds-acuiq` |
-| [针灸知识图谱](<https://doi.org/10.1093/jamia/ocaf179>) | `ds-acukg` |
 | [ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）](<https://arxiv.org/abs/2507.15275>) | `ds-chimed2` |
 | [古代经典名方关键信息表](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) | `ds-classic-formula-key` |
 | [中成药公开数据集（RAG-CPMF）](<https://gitee.com/tcmdoc/cpm>) | `ds-cpm` |
-| [MetaAcuPoint](<https://doi.org/10.3390/healthcare13233093>) | `ds-metaacupoint` |
 | [NPASS](<https://bidd.group/NPASS/>) | `ds-npass` |
 | [TCM-5CEval 五维中医深度评测](<https://arxiv.org/abs/2511.13169>) | `ds-tcm-5c` |
-| [TCM-Eval 动态可扩展中医评测基准](<https://arxiv.org/abs/2511.07148>) | `ds-tcm-eval` |
-| [传统方剂—疾病关系标注语料](<https://doi.org/10.1038/s41597-025-04377-2>) | `ds-tf-disease-corpus` |
 | [BATMAN-TCM 2.0 中药成分–靶点注释库](<http://bionet.ncpsb.org.cn/batman-tcm/>) | `ds-batman-tcm` |
 | [CMAUP 有用植物集体分子活性库](<https://www.bidd.group/CMAUP/>) | `ds-cmaup` |
 | [国医典藏（中国中医古籍数字资源库）](<https://gydc-v4.cintcm.cn/>) | `ds-gydc` |
-| [中药异构网络结构集](<https://doi.org/10.1016/j.dib.2024.110962>) | `ds-herb-hetnet` |
-| [健康成人韩医诊察数据集](<https://doi.org/10.3390/healthcare12090918>) | `ds-km-exam` |
 | [中医证候标准化数据库](<http://tcmssd.ratcm.cn/>) | `ds-tcmssd` |
 | [ETCM 2.0 中医药百科全书](<http://www.tcmip.cn/ETCM2/front/>) | `ds-etcm` |
 | [ITCM 整合中医药与药效转录组平台](<http://itcm.biotcm.net/>) | `ds-itcm` |
 | [内蒙古自治区民族药目录](<https://ylbzj.nmg.gov.cn/zwgk/zfxxgk/fdzdgknr/bmwj/202312/P020231225623619008689.pdf>) | `ds-nmg-ethnic-drug-list` |
-| [Polyglot Asian Medicine Knowledge Graph](<https://kgraph.sg/polyglot/>) | `ds-polyglot-medicine-kg` |
 | [中医证候本体与疾病–证候–方剂关联平台](<http://www.tcmip.cn/Syndrome/front/>) | `ds-sofda` |
 | [TCMBank 中药–成分–靶点–疾病库](<http://tcmbank.cn/>) | `ds-tcmbank` |
 | [HIT 2.0 草药成分靶点库](<http://hit2.badd-cao.net/>) | `ds-hit` |

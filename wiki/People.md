@@ -464,8 +464,8 @@
 - **阮彤** 华东理工大学信息科学与工程学院教授、博士生导师。做医疗大模型与知识图谱，建过中医药知识图谱并用于辅助开方。 [华东理工大学信息科学与工程学院] [[主页](https://faculty.ecust.edu.cn/cise/rt/main.htm)]
 - **唐赟** 华东理工大学药学院教授、博士生导师。做人工智能药物设计与网络药理学，并参与中医问诊模型 MedChatZH。 [华东理工大学药学院] [博导 · 核查 2026-12-26](https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm) [[主页](https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm)] [[论文](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
 - **颜建军** 华东理工大学副教授、硕士生导师。做脉诊仪、舌图像分割和中医信号分析。 [华东理工大学] [硕导 · 核查 2026-12-26](https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm) [[主页](https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm)]
-- **虞慧群** 华东理工大学计算机学院教授、博士生导师。参与中医问诊模型 MedChatZH。 [华东理工大学计算机学院] [博导 · 核查 2026-12-26](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm) [[主页](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm)]
-- **范贵生** 华东理工大学计算机学院副研究员、博士生导师。参与中医问诊模型 MedChatZH。 [华东理工大学计算机学院] [博导 · 核查 2026-12-26](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm) [[主页](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm)]
+- **虞慧群** 华东理工大学计算机学院教授、博士生导师。参与中医问诊模型 MedChatZH。 [华东理工大学计算机学院] [博导 · 核查 2026-12-26](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm) [[主页](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm)] [[MedChatZH](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[ECUST](https://faculty.ecust.edu.cn/cise/yhq/main.htm)]
+- **范贵生** 华东理工大学计算机学院副研究员、博士生导师。参与中医问诊模型 MedChatZH。 [华东理工大学计算机学院] [博导 · 核查 2026-12-26](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm) [[主页](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm)] [[MedChatZH](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
 
 ### 上海中医药大学附属曙光医院（2）
 

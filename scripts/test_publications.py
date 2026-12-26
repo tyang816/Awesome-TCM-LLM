@@ -111,6 +111,20 @@ class DatasetIdentityTests(unittest.TestCase):
         self.assertFalse(dataset_alias_matches(other, dict(first, links={"source": b})))
         self.assertFalse(dataset_alias_matches(other, dict(first, concept_doi="10.1/other")))
 
+    def test_identical_figshare_release_needs_links_and_manual_review(self):
+        concept = "10.6084/m9.figshare.123456"
+        doi = concept + ".v4"
+        first = dict(id="main", type="dataset", concept_doi=concept, doi=doi,
+                     links={"version": "https://doi.org/" + doi})
+        other = dict(first, id="alias", same_dataset_as="main",
+                     release_match=dict(doi=doi, review_note="Publication links to this deposit"))
+        self.assertTrue(dataset_alias_matches(other, first))
+        self.assertFalse(dataset_alias_matches(dict(other, links={}), first))
+        self.assertFalse(dataset_alias_matches(other, dict(first, doi=concept + ".v3")))
+        self.assertFalse(dataset_alias_matches(other, dict(first, concept_doi=doi)))
+        self.assertFalse(dataset_alias_matches(dict(other, release_match={"doi": doi}), first))
+        self.assertFalse(dataset_alias_matches(dict(other, release_match=None), first))
+
     def test_registry_alias_needs_distinct_releases(self):
         first = dict(id="main", type="dataset", concept_doi="10.1/repo", doi="10.1/v1")
         other = dict(first, id="alias", same_dataset_as="main", doi="10.1/v2")

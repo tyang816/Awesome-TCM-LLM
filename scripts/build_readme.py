@@ -1063,6 +1063,9 @@ ACCESS_HINTS = {
     "public-files-with-documented-ethics-gaps": "需核对同意和使用范围", "public-pdf-text": "公开文本",
     "digital-images-per-item-terms": "逐件核权", "catalog-public-fulltext-unverified": "可查目录",
     "public-image-index": "公开图像目录", "public-portal": "公开入口",
+    "request-from-author": "向作者申请", "online-browser": "可在线查阅",
+    "paper-only": "仅核到论文", "restricted-files": "文件受限",
+    "repository-unavailable": "原仓库暂不可用", "project-catalogue": "项目目录",
 }
 
 
