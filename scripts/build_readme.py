@@ -1368,6 +1368,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('核对中医英译', 'Compare TCM translations')} | "
                      f"[{t('术语与评测选用指南', 'Terminology and evaluation guide')}]({page}) | "
                      f"[{t('376 组对照', '376 contrasts')}]({contrasts}) |")
+    tfdr = index.get("ds-tf-disease-corpus", {}).get("links", {}).get("版本 DOI")
+    mhdr = index.get("ds-kiom-mhdr", {}).get("links", {}).get("版本 DOI")
+    if tfdr and mhdr:
+        guide = "data/research/2026-12-27-evidence-corpora.md"
+        lines.append(f"| {t('从论文提取关系', 'Extract relations from papers')} | "
+                     f"[TFDR]({tfdr}) · [MHDR]({mhdr}) | "
+                     f"[{t('方剂与单味药语料对照', 'Compare formula and herb corpora')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

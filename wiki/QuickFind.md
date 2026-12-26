@@ -71,7 +71,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（63）
+## 附代码的研究（65）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -128,6 +128,7 @@
 | 2024 | 灵丹 JAMIA：面向临床推理的中医知识编码 | [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
 | 2024 | ViHerbQA 越南传统草药问答模型 | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
 | 2024 | ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine | [代码](<https://github.com/Zshiner/ABL-TCM>) · [论文](<https://doi.org/10.1109/access.2024.3454278>) |
+| 2024 | A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts | [代码](<https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26/TCMERE/TCMERE-main>) · [论文](<https://doi.org/10.1016/j.artmed.2024.102915>) |
 | 2024 | TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine | [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
 | 2024 | PresRecRF | [代码](<https://github.com/2020MEAI/PresRecRF>) · [论文](<https://doi.org/10.1016/j.phymed.2024.156116>) |
 | 2024 | PresRecST | [代码](<https://github.com/2020MEAI/PresRecST>) · [论文](<https://doi.org/10.1093/jamia/ocae066>) |
@@ -137,13 +138,14 @@
 | 2022 | 机器学习预后模型：中药对Ⅰ–Ⅲ期结直肠癌复发转移的影响 | [代码](<https://gitee.com/doctortangmo/TCM-CRC-prognostic-model>) · [论文](<https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.1044344/full>) |
 | 2022 | ZY-BERT | [代码](<https://github.com/Borororo/ZY-BERT>) · [论文](<https://aclanthology.org/2022.ccl-1.80/>) |
 | 2020 | 静息态功能连接预测原发性痛经针刺疗效 | [代码](<https://github.com/cdutcmysy/ROIwise_FC_mancova>) · [论文](<https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2020.559191/full>) |
+| 2019 | A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning | [代码](<https://github.com/chentao1999/MedicalRelationExtraction/tree/f91d4bd8821982fb1afb9f51dfe2122fca88cb99>) · [论文](<https://doi.org/10.1093/database/baz116>) |
 | 2019 | TCM-BERT | [代码](<https://github.com/yao8839836/tcm_bert>) · [论文](<https://doi.org/10.1093/jamia/ocz164>) |
 | 2019 | 用机器学习预测中药归经 | [代码](<https://github.com/herb-medicne/meridian-prediction>) · [论文](<https://doi.org/10.1371/journal.pcbi.1007249>) |
 | 2017 | OpenCV 舌像与视频处理早期示例 | [代码](<https://github.com/acharzuo/opencv_tongue>) |
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（405）
+## 数据版本与访问（408）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -368,9 +370,11 @@
 | 2025 | 古代经典名方关键信息表 · 公开下载 | [记录](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) |
 | 2025 | 中成药公开数据集（RAG-CPMF） · 核对发布页 | [记录](<https://gitee.com/tcmdoc/cpm>) · [出处](<https://doi.org/10.1016/j.phrs.2025.107883>) |
 | 2025 | 174 首经典方剂结构表与预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105>) · [出处](<https://doi.org/10.57760/sciencedb.25857>) |
+| 2025 | GPFD · Global Polyherbal Formulation Database · 公开入口 | [记录](<https://gtmpd.com/>) · [出处](<https://doi.org/10.1186/s13020-025-01145-7>) |
 | 2025 | 中医妇科专科症状同义词表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ae0eabd45b64455bb55c2828fa158021>) · [出处](<https://doi.org/10.57760/sciencedb.25613>) |
 | 2025 | HERB 2.0 本草组鉴 · 公开入口 | [记录](<http://herb.ac.cn/v2>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11701625/>) |
 | 2025 | hwtcm-deepseek-r1-distill-data · e2f47e32 · 文件可见 | [记录](<https://huggingface.co/datasets/Monor/hwtcm-deepseek-r1-distill-data>) · [版本](<https://huggingface.co/datasets/Monor/hwtcm-deepseek-r1-distill-data/tree/e2f47e3224b61570e29b800907ca818cc1959625>) |
+| 2025 | MHDR 药材与疾病关系标注语料 · v2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.29555549.v2>) · [出处](<https://doi.org/10.1186/s13326-026-00355-8>) |
 | 2025 | 肝病症状与证候对照数据 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/pxz9nmhhy9/1>) · [出处](<https://doi.org/10.17632/pxz9nmhhy9.1>) |
 | 2025 | Lynricsy/TraditionalChineseMedicine-Benchmark · 38da87cf · 说明与示例 | [记录](<https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark>) · [版本](<https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark/tree/38da87cf971588d886c608feefc94c8bb4a6867b>) |
 | 2025 | MetaAcuPoint · v1.0 · 文件受限 | [记录](<https://doi.org/10.3390/healthcare13233093>) |
@@ -532,6 +536,7 @@
 | 2016 | 韩医古典数据库 Mediclassics 检索指南 · 在线阅读 | [记录](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) |
 | 2016 | 韩医药素材银行药材目录 (KMMB) · 公开入口 | [记录](<https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11>) |
 | 2015 | CEMTDD 中国少数民族传统药物数据库 · 仅核到论文 | [记录](<https://doi.org/10.18632/oncotarget.3789>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/>) |
+| 2015 | PharmDB-K · 仅核到论文 | [记录](<https://doi.org/10.1371/journal.pone.0142624>) |
 | 2015 | TM-MC 东北亚传统药物成分库 · 2.0 · 文件可见 | [记录](<https://tm-mc.kr>) · [出处](<https://doi.org/10.1186/s12906-015-0758-5>) |
 | 2014 | 模拟针刺实验的感觉评分与生理信号 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) · [出处](<https://doi.org/10.6084/m9.figshare.1094881.v1>) |
 | 2014 | TCMSP 中药系统药理学数据库 · 公开入口 | [记录](<https://www.tcmsp-e.com/tcmsp.php>) · [出处](<https://doi.org/10.1186/1758-2946-6-13>) |

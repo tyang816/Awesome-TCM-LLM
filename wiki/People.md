@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 604 份人物档案。已单列 268 份校方导师依据，其中博士生导师 155 份、硕士生导师 113 份。每人只列一个核到的层次，可能还具备其他资格。
+共 606 份人物档案。已单列 268 份校方导师依据，其中博士生导师 155 份、硕士生导师 113 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -1262,9 +1262,9 @@
 
 <a name="catalog-topic-36"></a>
 
-## 韩国（21）
+## 韩国（23）
 
-### 韩国韩医学研究院（15）
+### 韩国韩医学研究院（17）
 
 - **소지호** 成果页列有使用机器学习分析中药研究数据的工作，也涉及四象体质与健康评估设备。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1387?d=D00071&mid=a20103020402)]
 - **손윤희** 关注聊天机器人如何采集日常健康记录。成果包括睡眠日志与穿戴设备数据对照，以及韩医数据去标识化研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10062?d=D00072&mid=a20103020502)]
@@ -1274,13 +1274,15 @@
 - **김대혁** 研究目录列有舌体和舌苔颜色参考标准及韩医数据集建设，适合查找颜色测量和标注的依据。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1918?d=D00071&mid=a20103020402)]
 - **전영주** 研究脉搏波测量和信号分析，成果页可查动脉波形研究及脉象相关分类工作。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0851?d=D00071&mid=a20103020402)]
 - **안은경** 涉及电子病历中的用药记录分析、四象体质与睡眠研究，以及基于真实世界数据的研究方法。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10245?d=D00072&mid=a20103020502)]
-- **예상준** 研究成果包括文献中的方剂与疾病关系标注语料，以及用深度学习预测研究证据等级。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502)]
+- **예상준** 研究中医药文献的自动标注与证据分级。以第一作者发表方剂和单味药两套疾病关系语料，另有用深度学习判断论文研究证据等级的工作。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502)] [[研究院名录](https://kiom.re.kr/organization/department/0699?d=D00072&mid=a10604020502)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 - **구현희** 从韩文医学古籍与文献史切入，研究包括用韩文字母记录的传统医学文本。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0873?d=D00072&mid=a20103020502)]
 - **서수민** 关注基于诊断和辨证信息的多模态模拟患者，另有聊天机器人睡眠记录和个人健康数据研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1290?d=D00072&mid=a20103020502)]
 - **김근호** 用光流研究舌体运动随时间的变化，也研究舌象的昼夜变化与图像颜色条件。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402)]
 - **장현철** 从文献关系抽取到 TM-MC 2.0 药材数据库，另有对话式健康日志采集研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0698?d=D00072&mid=a20103020502)]
 - **김철** 研究韩药材信息追踪、传统处方文献证据整理及 K-herb 网络分析系统。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0409?d=D00072&mid=a20103020502)]
 - **정창진** 成果包括结合影像和自主神经指标的机器学习研究，以及桡动脉脉搏测量变异因素分析。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202)]
+- [*韩国韩医学研究院*] **장호** 研究怎样把方剂简称和全称对应到同一个概念，比较过 BERT 和 GPT-4o，还参与方剂、单味药与疾病关系语料的建设。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/10069?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
+- [*韩国韩医学研究院*] **김재욱** 参与 TFDR 和 MHDR 语料建设，两篇论文都标出疾病与方剂或单味药之间的关系。可在研究院成果目录逐年核对。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/0804?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 
 ### 庆熙大学（3）
 

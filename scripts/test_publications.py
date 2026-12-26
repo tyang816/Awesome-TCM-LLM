@@ -123,6 +123,25 @@ class InstitutionTests(unittest.TestCase):
 
 
 class DatasetReviewTests(unittest.TestCase):
+    def test_relation_guide_links_both_versioned_deposits(self):
+        from pathlib import Path
+        import json
+        root = Path(__file__).resolve().parents[1]
+        path = "data/research/2026-12-27-evidence-corpora.md"
+        records = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))["items"]
+        guide = (root / path).read_text(encoding="utf-8")
+        datasets = [x for x in records if x["id"] in {"ds-tf-disease-corpus", "ds-kiom-mhdr"}]
+        self.assertEqual(len(datasets), 2)
+        for filename in ("README.md", "README_EN.md"):
+            page = (root / filename).read_text(encoding="utf-8")
+            self.assertLess(page.index("MedChatZH: A tuning"), page.index(path))
+            for data in datasets:
+                self.assertIn(data["links"]["版本 DOI"], page)
+                self.assertIn(data["links"]["版本 DOI"], guide)
+                for field in ("abstracts", "key_sentences", "relations"):
+                    self.assertIn(format(data["annotation_counts"][field], ","), guide)
+        self.assertNotIn("arnetminer.org", guide)
+
     def test_access_uncertainty_remains_visible_when_all_fields_are_present(self):
         row = dict(id="p", name="Study A", links={"DOI": "https://doi.org/10.1000/example"},
                    access="paper-only", license_note="Check database", access_checked_at="2026-12-27")

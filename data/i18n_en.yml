@@ -124,7 +124,7 @@ tcm-llm-acu-eval:
   summary_en: Real-case evaluation of 7 general LLMs vs licensed acupuncturists on SDT, point selection, needling, and herbs (*npj Digital Medicine*).
   name_en: TCM LLM acupuncture clinical evaluation
 tcm-3ceval:
-  summary_en: The study compares eight models on 450 items and includes a graduate student comparison. It covers foundational knowledge, classical texts, clinical decisions and consistency across option orders. Cite Huang and seven co-authors for the journal article. The Research Square preprint lists Xu and three co-authors.
+  summary_en: TCM-3CEval covers 450 questions on fundamentals, classical texts and clinical decisions. Eight models and graduate students were compared, with option order varied to test consistency. The journal article lists Huang and seven co-authors. The Research Square draft lists Xu and three co-authors.
 tcm-5ceval:
   summary_en: This preprint extends TCM-3CEval with materia medica and non-drug therapies. Five rotations per single-choice question test the effect of option order.
 tcm-best4sdt:
@@ -1898,7 +1898,7 @@ ds-acusim:
   summary_en: Synthetic images and coordinate labels support work on head and neck landmark localisation. The Dryad record and paper are linked separately. Check validation on real images.
 ds-tf-disease-corpus:
   name_en: Annotated corpus of classical formula and disease relationships
-  summary_en: TFDR annotates formula–disease relations in published literature for information extraction. Version 1 lists six TSVs, five Python files and two text files. A relation does not establish clinical benefit.
+  summary_en: TFDR marks 1,109 relations in 744 key sentences from 740 abstracts. The unit is a whole formula. The archive includes training and test files and baseline scripts.
 ds-tcmp-300:
   summary_en: The paper reports 52,089 images across 300 medicinal plant classes. Figshare v2 lists a metadata table and an archive. DataCite lists CC BY 4.0 but the Figshare API licence field was blank. Check individual image rights.
 ds-tcm-chole-metab:
@@ -7788,7 +7788,7 @@ person-kiom-10245:
   - Korea Institute of Oriental Medicine
 person-kiom-0699:
   name_en: Sang Jun Yea
-  summary_en: The institute lists an annotated corpus of formula and disease relations and a deep learning model for predicting research evidence levels.
+  summary_en: First author on the formula and herb relation corpora. His work also covers automatic assignment of evidence levels to research papers.
   orgs_en:
   - Korea Institute of Oriental Medicine
 person-kiom-0873:
@@ -9411,3 +9411,121 @@ paper-pmid-26006033:
   title_en: Terminology comparison · Paediatrics · Part 3
   summary_en: Compares paediatrics terms in the WHO Western Pacific and WFCMS terminology references. Part 3 of this topic.
   orgs_en: []
+person-kiom-10069:
+  summary_en: Studies formula name normalisation using BERT and GPT-4o and co-authored two annotated disease relation corpora.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  name_en: Ho Jang
+person-kiom-0804:
+  summary_en: Co-author of the TFDR and MHDR studies linking diseases to formulas and medicinal herbs. The institute lists publications by year.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  name_en: Jaeuk U. Kim
+ds-kiom-mhdr:
+  summary_en: Experts marked 1,314 relations in 832 explicit evidence sentences from 800 PubMed abstracts. Test entity recognition, evidence retrieval and relation extraction separately.
+  name_en: MHDR · Medicinal Herb–Disease Relationships
+paper-pmid-39774689:
+  summary_en: The authors distinguish formula and disease mentions from sentences that explicitly connect them. The 6,211 formula mentions and 7,166 disease mentions can include repetitions.
+  name_en: Annotated corpus for traditional formula-disease relationships in biomedical articles
+paper-pmid-42129926:
+  summary_en: Three experts selected explicit evidence sentences and annotated 5,119 herb mentions and 6,621 disease mentions. Co-occurrence in an abstract alone did not establish a relation.
+  name_en: 'From narrative evidence to computable knowledge: a decision-relevant corpus for medicinal herb-disease relationships'
+paper-jang-formula-normalization:
+  summary_en: The task matches full names and abbreviations to the same formula. GPT-4o had the best precision and F1 among a BERT classifier with character similarity, GPT-4o mini and GPT-4o.
+  name_en: Named entity normalization for traditional herbal formula mentions
+paper-yea-evidence-2024:
+  summary_en: The study compares four fine-tuned models for assigning evidence levels to formula papers. SciBERT scored 89.11% macro-F1 and 94.59% micro-F1 in this evaluation.
+  name_en: Development of a Deep Learning Model to Predict the Evidence Levels of Research Papers Addressing Herbal Medicine Formula
+paper-jang-symptom-ranking:
+  summary_en: The study ranks related symptom phrases by combining Chinese character similarity with similarity after machine translation into English. Verify each candidate in context.
+  name_en: Finding similar symptom expressions in Korean medicine using Chinese characters and machine translation
+paper-pmid-41070078:
+  summary_en: The study compares GPT-4 and 80 practitioners on ten standardised cases. Mean point-selection overlap was 51.3% at the study’s 10% cutoff. This measures agreement only.
+  name_en: 'Performance of GPT-4 for planning acupuncture treatment: comparison with human clinician performance'
+paper-pmid-27619018:
+  summary_en: The Keio team modelled recorded choices for 393 first visits. The discrimination rate fell from 87.0% with two candidates to 47.5% with four. Report the size of the candidate set.
+  name_en: 'Predicting Japanese Kampo formulas by analyzing database of medical records: a preliminary observational study'
+paper-pmid-40165879:
+  summary_en: This methods guide discusses coverage and operational definitions in Korean insurance research. Define whether each unit represents a person, a visit or a claim.
+  name_en: 'National Health Insurance Data as a Research Tool in Korean Medicine: a guide to database utilization and methodological approaches'
+paper-pmid-26555441:
+  summary_en: PharmDB-K draws on 14 databases, six pharmacopoeias and literature. The article describes network visualisation and a separate query service.
+  name_en: 'PharmDB-K: Integrated Bio-Pharmacological Network Database for Traditional Korean Medicine'
+ds-pharmdb-k:
+  summary_en: The paper reports 262 traditional medicines, 7,815 drugs and 3,721 diseases. The original site now shows a forwarding page. Current export access is unverified.
+  name_en: PharmDB-K
+paper-pmid-41057911:
+  summary_en: The GPFD comparison covers TCM, Kampo, Ayurveda and Unani. Its sources concentrate on East and South Asia, affecting frequency comparisons.
+  name_en: 'Comparative analysis of Chinese classical prescriptions and global traditional polyherbal formulations: insights from the database of global polyherbal formulation (GPFD)'
+ds-gpfd-global-formulations:
+  summary_en: The paper describes formula names, sources and composition across medical systems. The portal offers filters for China, Japan and India. Bulk export terms are unconfirmed.
+  name_en: GPFD · Global Polyherbal Formulation Database
+paper-pmid-25970778:
+  summary_en: CEMTDD describes about 621 herbs, including Uygur and Kazakh traditions. It connects names and source records with compounds, targets and diseases.
+  name_en: 'CEMTDD: The database for elucidating the relationships among herbs, compounds, targets and related diseases for Chinese ethnic minority traditional drugs'
+paper-pmid-24344970:
+  summary_en: The CVDHD paper describes links among natural product structures, conditions and targets. Keep computational predictions separate from other evidence.
+  name_en: 'CVDHD: a cardiovascular disease herbal database for drug discovery and network pharmacology'
+paper-pmid-34986599:
+  summary_en: HIT 2.0 combines literature screening and manual curation. Follow source articles to distinguish reported measurements from predictions.
+  name_en: 'HIT 2.0: an enhanced platform for Herbal Ingredients'' Targets'
+paper-pmid-35306140:
+  summary_en: LTM-TCM links symptoms and formulas to plants, constituents and targets across 14 databases, clinical records and historical texts. It illustrates terminology integration.
+  name_en: 'LTM-TCM: A comprehensive database for the linking of Traditional Chinese Medicine with modern medicine at molecular and phenotypic levels'
+paper-pmid-38868426:
+  summary_en: The authors organise patterns as an ontology and link them to diseases and formulas. Retain concept hierarchies and provenance when comparing labels.
+  name_en: Ontology characterization, enrichment analysis, and similarity calculation-based evaluation of disease-syndrome-formula associations by applying SoFDA
+paper-pmid-33294505:
+  summary_en: The paper explains the reconciliation of Tibetan materia medica names with botanical nomenclature. The tables retain Tibetan script, Wylie and phonetic forms.
+  name_en: 'Dataset of materia medica in Sowa Rigpa: Tibetan medicine botanicals and Gawé Dorjé''s classification system'
+paper-pmid-34656056:
+  summary_en: SuperTCM draws on pharmacopoeias and other references. The article distinguishes medicinal materials from the species they come from.
+  name_en: 'SuperTCM: A biocultural database combining biological pathways and historical linguistic data of Chinese Materia Medica for drug development'
+paper-pmid-28588237:
+  summary_en: TCM-Mesh brings together herbs, compounds, genes, diseases and adverse reaction records. The paper describes coverage comparisons and literature checks.
+  name_en: 'TCM-Mesh: The database and analytical system for network pharmacology analysis for TCM preparations'
+paper-pmid-21253603:
+  summary_en: This article describes curation of compound records from the literature. Count distinct identifiers across different representations.
+  name_en: 'TCM Database@Taiwan: the world''s largest traditional Chinese medicine database for drug screening in silico'
+paper-pmid-29420025:
+  summary_en: TCMAnalyzer supports searches by structure, medicinal material and linked records. Record the input name and the returned identifiers separately.
+  name_en: 'TCMAnalyzer: A Chemo- and Bioinformatics Web Service for Analyzing Traditional Chinese Medicine'
+paper-pmid-18854039:
+  summary_en: TCMGeneDIT brings literature-derived links among Chinese medicines, genes and diseases together with curated database records.
+  name_en: 'TCMGeneDIT: a database for associated traditional Chinese medicine, gene and disease information using text mining'
+paper-pmid-35591924:
+  summary_en: The original TCMPG release covers 160 plant species and 195 genome records. Several records can correspond to one species.
+  name_en: 'TCMPG: an integrative database for traditional Chinese medicine plant genomes'
+paper-pmid-38471316:
+  summary_en: The TCMSSD paper connects pattern names to formulas, diseases and herbs. Review definitions in context before merging synonyms.
+  name_en: 'TCMSSD: A comprehensive database focused on syndrome standardization'
+paper-pmid-30546860:
+  summary_en: YaTCM connects formula composition with herbs, natural products and pathways. The paper documents the scope and provenance of the records.
+  name_en: 'YaTCM: Yet another Traditional Chinese Medicine Database for Drug Discovery'
+paper-tcmpg-2-2024:
+  summary_en: TCMPG 2.0 expands the earlier catalogue. Compare counts of plant species and genome records separately and identify the version used.
+  name_en: 'TCMPG 2.0: an enhanced database of traditional Chinese medicine plant genomes'
+paper-tcm4nsclc-2026:
+  summary_en: This paper describes 3,790 encounters from one practice and a benchmark for TCM reasoning. Check whether repeated visits from the same patient cross evaluation splits.
+  name_en: 'TCM4NSCLC: A real-world dataset and benchmark for Chinese-medicine reasoning on non-small-cell lung cancer'
+paper-pmid-43108191:
+  summary_en: The authors organise acupuncture guideline entries in Chinese and English tables. The paper cites V1.0.0. Record whether analyses use the later v1.0.1 deposit.
+  name_en: An Acupuncture Clinical Practice Guideline Dataset for Enhancing Clinical Usability
+preprint-tcm-ner-prior-knowledge:
+  summary_en: This preprint compares eight methods on six entity types from historical Chinese medical texts. F1 was 88.87% with prior knowledge and 87.80% for the corresponding baseline.
+  name_en: Application of Pre-trained Models Integrated with Prior Knowledge in Named Entity Recognition of Classical Chinese Medical Texts
+paper-pmid-37742417:
+  summary_en: This study labels six entity types in chest discomfort case reports. A vocabulary-enhanced BiLSTM-CRF achieved 92.59% test F1 and 93.23% validation F1.
+  name_en: Research on named entity recognition of Traditional Chinese Medicine chest discomfort cases incorporating domain vocabulary features
+paper-pmid-39669466:
+  summary_en: Dyn-Att Net combines contextual and sequence representations with dynamic attention. Simply stacking models sometimes reduced entity recognition performance.
+  name_en: 'Enhancing traditional Chinese medical named entity recognition with Dyn-Att Net: a dynamic attention approach'
+paper-pmid-26224335:
+  summary_en: The study models five types of relations jointly across more than 100,000 abstracts. It was published online in 2015 and assigned to a 2016 issue.
+  name_en: Extracting relations from traditional Chinese medicine literature via heterogeneous entity networks
+paper-pmid-38936309:
+  summary_en: TCMERE extracts entities and relations across a full medical case. Reported F1 was 90.70% for entities and 76.14% for relations. A nested folder contains training code. Corpus access is unconfirmed.
+  name_en: A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts
+paper-pmid-31800044:
+  summary_en: One of three relation extraction corpora in this BERT-CNN study covers Chinese medical literature. The project includes processing scripts. Its TCM folder has a placeholder, and the original corpus link redirects to an unrelated site.
+  name_en: A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning

@@ -1044,7 +1044,7 @@ items:
   name: TCM-3CEval
   year: 2026
   venue: Communications Medicine
-  summary_zh: 研究用 450 个评测项目比较 8 种模型，并邀请中医药研究生参与对照。分别检查基础知识、经典理解和临床决策，也测试改变选项顺序后的回答是否一致。 引用期刊版时请按 Huang 等 8 位作者署名，Research Square 初稿列 Xu 等 4 人。
+  summary_zh: TCM-3CEval 用 450 道单选题考查基础知识、经典理解和临床决策。研究比较 8 个模型和中医药研究生的作答，并轮换选项检验回答是否一致。期刊版由 Huang 等 8 人署名，Research Square 初稿列 Xu 等 4 人。
   tags:
   - benchmark
   links:
@@ -1055,6 +1055,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13392112/
     评测: https://medbench.opencompass.org.cn/track
     PubMed: https://pubmed.ncbi.nlm.nih.gov/42120739/
+    版本关联: https://api.crossref.org/works/10.21203/rs.3.rs-6267002/v1
   type: resource
   status: published
   verified_at: '2026-12-27'
@@ -1090,6 +1091,7 @@ items:
     relation: is-preprint-of
     source: https://api.crossref.org/works/10.21203/rs.3.rs-6267002/v1
     target: 10.1038/s43856-026-01631-5
+  version_note: arXiv 2503.07041 lists eight authors. Research Square v1 lists four in a different order. Crossref connects the latter to the journal DOI.
 - id: tcm-5ceval
   name: TCM-5CEval
   year: 2025
@@ -5111,6 +5113,8 @@ items:
   archive_creators:
   - Zhang, Xinxin
   - Zhang, Chuchu
+  related_ids:
+  - paper-tcm4nsclc-2026
 - id: ds-opentcm-kg
   name: OpenTCM-KG
   section: 知识图谱
@@ -6243,6 +6247,8 @@ items:
   license_note: Europe PMC lists CC BY for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '21253603'
+  related_ids:
+  - paper-pmid-21253603
 - id: ds-hit
   name: HIT 2.0
   type: dataset
@@ -6269,6 +6275,8 @@ items:
   license_note: Europe PMC lists CC BY-NC for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '34986599'
+  related_ids:
+  - paper-pmid-34986599
 - id: ds-ltm-tcm
   name: LTM-TCM
   type: dataset
@@ -6293,6 +6301,8 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '35306140'
+  related_ids:
+  - paper-pmid-35306140
 - id: ds-tcmio
   name: TCMIO
   type: dataset
@@ -6339,6 +6349,8 @@ items:
   license_note: Europe PMC lists CC BY for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '25970778'
+  related_ids:
+  - paper-pmid-25970778
 - id: ds-yatcm
   name: YaTCM
   type: dataset
@@ -6363,6 +6375,8 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '30546860'
+  related_ids:
+  - paper-pmid-30546860
 - id: ds-tcmbank
   name: TCMBank
   type: dataset
@@ -6478,6 +6492,8 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '34656056'
+  related_ids:
+  - paper-pmid-34656056
 - id: ds-tcmanalyzer
   name: TCMAnalyzer
   type: dataset
@@ -6502,6 +6518,8 @@ items:
   license_note: The publication describes the tool. Code and database redistribution rights are unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '29420025'
+  related_ids:
+  - paper-pmid-29420025
 - id: ds-tcm-mesh
   name: TCM-Mesh
   type: dataset
@@ -6526,6 +6544,8 @@ items:
   license_note: Europe PMC lists CC BY for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '28588237'
+  related_ids:
+  - paper-pmid-28588237
 - id: ds-tcmgenedit
   name: TCMGeneDIT
   type: dataset
@@ -6552,6 +6572,8 @@ items:
   license_note: Europe PMC lists CC BY for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '18854039'
+  related_ids:
+  - paper-pmid-18854039
 - id: ds-cvdhd
   name: CVDHD
   type: dataset
@@ -6578,6 +6600,8 @@ items:
   license_note: Europe PMC lists CC BY for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '24344970'
+  related_ids:
+  - paper-pmid-24344970
 - id: ds-tm-mc
   name: TM-MC
   type: dataset
@@ -9102,6 +9126,8 @@ items:
   license_note: Europe PMC lists CC BY for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '38868426'
+  related_ids:
+  - paper-pmid-38868426
 - id: ds-bencaodian
   name: 本草典开放数据
   type: dataset
@@ -9155,6 +9181,9 @@ items:
   access: check-provider
   access_checked_at: '2026-12-27'
   source_pmid: '35591924'
+  related_ids:
+  - paper-pmid-35591924
+  - paper-tcmpg-2-2024
 - id: ds-tcmssd
   name: TCMSSD
   type: dataset
@@ -9179,6 +9208,8 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '38471316'
+  related_ids:
+  - paper-pmid-38471316
 - id: ds-hkbu-cmmid
   name: 中药材图像数据库
   type: dataset
@@ -9443,6 +9474,8 @@ items:
   license_note: The article carries CC BY 4.0. Verify attribution and third-party notices for the supplementary tables.
   access_checked_at: '2026-12-27'
   source_pmid: '33294505'
+  related_ids:
+  - paper-pmid-33294505
 - id: ds-dai-medicinal-plants
   name: 傣药基原植物数据库
   type: dataset
@@ -13029,18 +13062,20 @@ items:
   year: 2025
   venue: Scientific Data
   section: 中药组方 / 提取物
-  summary_zh: TFDR 为文献中出现的传统方剂和疾病标注关系，可用于测试信息抽取。第 1 版列出 6 份 TSV、5 个 Python 文件和 2 份文本，标注关系不等于疗效证据。
+  summary_zh: TFDR 从 740 篇 PubMed 摘要中标出 744 个证据句和 1,109 条方剂与疾病的关系。标注单位是整首方剂。存档含训练与测试文件以及基线代码。
   tags:
   - herbal
   - corpus
   links:
     论文: https://doi.org/10.1038/s41597-025-04377-2
     版本 DOI: https://doi.org/10.6084/m9.figshare.27073672.v1
+    文件清单: https://figshare.com/articles/dataset/TFDR_corpus_annotated_corpus_for_traditional_formula-disease_relationships_in_biomedical_articles/27073672
+    项目目录: https://github.com/KIOM-AIDoc/TFDR/tree/037bc55672e6245c6ba999f65e61a764781b7f37
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: public-files
   license_note: DataCite lists CC BY 4.0 for the deposit. Check the underlying publications separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   doi: 10.6084/m9.figshare.27073672.v1
   concept_doi: 10.6084/m9.figshare.27073672
   version: v1
@@ -13048,6 +13083,47 @@ items:
   declared_licenses:
   - cc-by-4.0
   release_date: '2024-09-26'
+  annotation_counts:
+    abstracts: 740
+    key_sentences: 744
+    relations: 1109
+    formula_mentions: 6211
+    disease_mentions: 7166
+  file_manifest:
+  - name: libraries_ner.py
+    bytes: 3047
+  - name: run_ksr_re_test.py
+    bytes: 3921
+  - name: run_ksr_re_train.py
+    bytes: 4935
+  - name: run_ner_test.py
+    bytes: 12280
+  - name: run_ner_train.py
+    bytes: 9739
+  - name: TFDR_corpus_test.txt
+    bytes: 432743
+  - name: TFDR_corpus_train.txt
+    bytes: 1657911
+  - name: ksr_test.tsv
+    bytes: 149986
+  - name: ksr_train.tsv
+    bytes: 578947
+  - name: ner_test.tsv
+    bytes: 355730
+  - name: ner_train.tsv
+    bytes: 1408491
+  - name: re_test.tsv
+    bytes: 47563
+  - name: re_train.tsv
+    bytes: 178150
+  code_repository: KIOM-AIDoc/TFDR
+  code_revision: 037bc55672e6245c6ba999f65e61a764781b7f37
+  reviewed_root_entries:
+  - Codes
+  - Corpus
+  - README.md
+  related_ids:
+  - paper-pmid-39774689
 - id: ds-tcmp-300
   name: TCMP-300
   type: dataset
@@ -14388,7 +14464,7 @@ items:
     早期版本 DOI: https://doi.org/10.5281/zenodo.20233288
     代码: https://github.com/datahub-org-cn/Acu-CPGs/tree/v1.0.1
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: public-files
   license_note: Zenodo and the authors list CC BY 4.0 for the deposit. Consult each original guideline for its own rights.
   access_checked_at: '2026-12-26'
@@ -14399,6 +14475,8 @@ items:
   listed_files: 1
   declared_licenses:
   - cc-by-4.0
+  related_ids:
+  - paper-pmid-43108191
 - id: ds-tcm-term-enzh
   name: 中医药中英术语数据集
   type: dataset
@@ -46828,15 +46906,26 @@ items:
   - 韩国韩医学研究院
   year: 2026
   year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
-  summary_zh: 研究成果包括文献中的方剂与疾病关系标注语料，以及用深度学习预测研究证据等级。
+  summary_zh: 研究中医药文献的自动标注与证据分级。以第一作者发表方剂和单味药两套疾病关系语料，另有用深度学习判断论文研究证据等级的工作。
   tags:
   - researcher
   - university
   links:
     研究院成果页: https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502
+    研究院名录: https://kiom.re.kr/organization/department/0699?d=D00072&mid=a10604020502
+    方剂语料论文: https://pubmed.ncbi.nlm.nih.gov/39774689/
+    药材语料论文: https://pubmed.ncbi.nlm.nih.gov/42129926/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  name_variants:
+  - Sang Jun Yea
+  - Sangjun Yea
+  related_ids:
+  - paper-pmid-39774689
+  - paper-pmid-42129926
+  - paper-jang-symptom-ranking
+  - paper-yea-evidence-2024
 - id: person-kiom-0873
   name: 구현희
   type: person
@@ -52644,9 +52733,10 @@ items:
   related_ids:
   - ds-tm-mc
   - paper-tm-mc-2015
+  - person-kiom-10069
   license_note: Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
 - id: paper-kampodb-2018
   type: resource
   name: KampoDB, database of predicted targets and functional annotations of natural medicines
@@ -59084,3 +59174,1214 @@ items:
   - person-li-zhaoguo-shnu
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
+- id: person-kiom-10069
+  name: 장호
+  year: 2026
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  venue: 韩国韩医学研究院
+  year_basis: 公开成果记录年份，指导资格与招生信息待核
+  tags:
+  - researcher
+  - university
+  links:
+    研究院名录: https://kiom.re.kr/organization/department/10069?d=D00088&mid=a10604020202
+    方剂语料论文: https://pubmed.ncbi.nlm.nih.gov/39774689/
+    药材语料论文: https://pubmed.ncbi.nlm.nih.gov/42129926/
+  summary_zh: 研究怎样把方剂简称和全称对应到同一个概念，比较过 BERT 和 GPT-4o，还参与方剂、单味药与疾病关系语料的建设。
+  license_note: Published academic activities only. Confirm present affiliation and supervision with the institution.
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - paper-pmid-39774689
+  - paper-pmid-42129926
+  - paper-jang-formula-normalization
+  - paper-jang-symptom-ranking
+  - paper-tm-mc-2024
+- id: person-kiom-0804
+  name: 김재욱
+  year: 2026
+  type: person
+  section: 高校
+  orgs:
+  - 韩国韩医学研究院
+  venue: 韩国韩医学研究院
+  year_basis: 公开成果记录年份，指导资格与招生信息待核
+  tags:
+  - researcher
+  - university
+  links:
+    研究院名录: https://kiom.re.kr/organization/department/0804?d=D00088&mid=a10604020202
+    方剂语料论文: https://pubmed.ncbi.nlm.nih.gov/39774689/
+    药材语料论文: https://pubmed.ncbi.nlm.nih.gov/42129926/
+  summary_zh: 参与 TFDR 和 MHDR 语料建设，两篇论文都标出疾病与方剂或单味药之间的关系。可在研究院成果目录逐年核对。
+  license_note: Published academic activities only. Confirm present affiliation and supervision with the institution.
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - paper-pmid-39774689
+  - paper-pmid-42129926
+- id: ds-kiom-mhdr
+  type: dataset
+  name: MHDR · Medicinal Herb–Disease Relationships
+  year: 2025
+  section: 中药组方 / 提取物
+  summary_zh: 800 篇 PubMed 摘要中有 832 个明确陈述关系的句子。专家标出 1,314 条药材与疾病的关系。适合分别测试找药名、找证据句和判断关系这三步。
+  tags:
+  - herbal
+  - corpus
+  links:
+    版本 DOI: https://doi.org/10.6084/m9.figshare.29555549.v2
+    早期版本 DOI: https://doi.org/10.6084/m9.figshare.29555549.v1
+    论文: https://doi.org/10.1186/s13326-026-00355-8
+    文件清单: https://figshare.com/articles/dataset/MHDR_Annotated_Corpus_for_Medicinal_Herb-Disease_Relationships_in_Biomedical_Articles_with_a_Focus_on_Traditional_Medicine_/29555549
+    项目目录: https://github.com/KIOM-AIDoc/MHDR/tree/b38c16d9c9aeba691a632b5a99626d43448aa4fc
+  access: public-files
+  access_checked_at: '2026-12-27'
+  license_note: DataCite lists CC BY 4.0 for the Figshare deposit. The paper and source abstracts have separate terms. Verify code permissions.
+  title_zh: MHDR 药材与疾病关系标注语料
+  venue: Figshare
+  version_note: The same 13 filenames, byte counts and publisher checksums appear in v1 and v2.
+  annotation_counts:
+    abstracts: 800
+    key_sentences: 832
+    relations: 1314
+    herb_mentions: 5119
+    disease_mentions: 6621
+  verified_at: '2026-12-27'
+  status: published
+  doi: 10.6084/m9.figshare.29555549.v2
+  version: v2
+  concept_doi: 10.6084/m9.figshare.29555549
+  listed_files: 13
+  release_date: '2025-11-04'
+  declared_licenses:
+  - cc-by-4.0
+  file_manifest:
+  - name: libraries_ner.py
+    bytes: 3251
+  - name: run_ksr_re_test.py
+    bytes: 4365
+  - name: run_ksr_re_train.py
+    bytes: 7095
+  - name: run_ner_test.py
+    bytes: 8714
+  - name: run_ner_train.py
+    bytes: 10043
+  - name: MHDR_corpus_test.txt
+    bytes: 301469
+  - name: MHDR_corpus_train.txt
+    bytes: 1713396
+  - name: ksr_test.tsv
+    bytes: 114019
+  - name: ksr_train.tsv
+    bytes: 650387
+  - name: ner_test.tsv
+    bytes: 255934
+  - name: ner_train.tsv
+    bytes: 1455869
+  - name: re_test.tsv
+    bytes: 40123
+  - name: re_train.tsv
+    bytes: 228269
+  code_repository: KIOM-AIDoc/MHDR
+  code_revision: b38c16d9c9aeba691a632b5a99626d43448aa4fc
+  reviewed_root_entries:
+  - Codes
+  - Corpus
+  - README.md
+  related_ids:
+  - paper-pmid-42129926
+- id: paper-pmid-39774689
+  name: Annotated corpus for traditional formula-disease relationships in biomedical articles
+  paper_title: Annotated corpus for traditional formula-disease relationships in biomedical articles
+  type: resource
+  year: 2025
+  venue: Scientific Data
+  authors:
+  - Sangjun Yea
+  - Ho Jang
+  - Soyoung Kim
+  - Sanghun Lee
+  - Jaeuk U. Kim
+  first_author: Sangjun Yea
+  tags:
+  - corpus
+  - ner
+  links:
+    DOI: https://doi.org/10.1038/s41597-025-04377-2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39774689/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11707285/
+  summary_zh: 研究用人工标注区分方剂名称、疾病和直接说明两者关系的句子。全文共标出 6,211 次方剂提及和 7,166 次疾病提及，同一个名称可能反复出现。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1038/s41597-025-04377-2
+  pmid: '39774689'
+  volume: '12'
+  issue: '1'
+  article_number: '26'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - person-kiom-0699
+  - person-kiom-10069
+  - person-kiom-0804
+  - ds-tf-disease-corpus
+- id: paper-pmid-42129926
+  name: 'From narrative evidence to computable knowledge: a decision-relevant corpus for medicinal herb-disease relationships'
+  paper_title: 'From narrative evidence to computable knowledge: a decision-relevant corpus for medicinal herb-disease relationships'
+  type: resource
+  year: 2026
+  venue: Journal of Biomedical Semantics
+  authors:
+  - Sangjun Yea
+  - Ho Jang
+  - Jaeuk U. Kim
+  first_author: Sangjun Yea
+  tags:
+  - corpus
+  - ner
+  links:
+    DOI: https://doi.org/10.1186/s13326-026-00355-8
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42129926/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13352773/
+  summary_zh: 三名传统医学专家从摘要中筛选直接说明关系的句子，标出 5,119 次药材提及和 6,621 次疾病提及。仅在同一篇摘要中出现的两个名称，还不能据此判断存在关系。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1186/s13326-026-00355-8
+  pmid: '42129926'
+  volume: '17'
+  issue: '1'
+  article_number: '12'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - person-kiom-0699
+  - person-kiom-10069
+  - person-kiom-0804
+  - ds-kiom-mhdr
+- id: paper-jang-formula-normalization
+  name: Named entity normalization for traditional herbal formula mentions
+  paper_title: Named entity normalization for traditional herbal formula mentions
+  type: resource
+  year: 2024
+  venue: Journal of The Korea Society of Computer and Information
+  authors:
+  - Ho Jang
+  first_author: Ho Jang
+  tags:
+  - ner
+  - herbal
+  links:
+    期刊: https://journal.kci.go.kr/jksci/archive/articleView?artiId=ART003130952
+    DOI: https://doi.org/10.9708/jksci.2024.29.10.105
+  summary_zh: 把方名全称、缩写和不同写法配对，判断是否指向同一首方。作者比较了 BERT 加字形相似度的分类器、GPT-4o mini 和 GPT-4o。后者的精确率与 F1 最高。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.9708/jksci.2024.29.10.105
+  original_title_ko: 한의 처방 명칭의 개체명 정규화
+  volume: '29'
+  issue: '10'
+  pages: 105-111
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - person-kiom-10069
+- id: paper-yea-evidence-2024
+  name: Development of a Deep Learning Model to Predict the Evidence Levels of Research Papers Addressing Herbal Medicine Formula
+  paper_title: Development of a Deep Learning Model to Predict the Evidence Levels of Research Papers Addressing Herbal Medicine Formula
+  type: resource
+  year: 2024
+  venue: 한약정보연구회지
+  authors:
+  - Sangjun Yea
+  first_author: Sangjun Yea
+  tags:
+  - classification
+  links:
+    期刊题录: https://www.earticle.net/Article/A458813
+    卷期目录: https://kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000003794&volIsseId=VOL000172924
+  summary_zh: 作者用四种微调模型判断方剂研究论文的证据等级。SciBERT 在这组实验中表现最好，按类别平均的 F1 为 89.11%，按样本统计的微平均 F1 为 94.59%。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  original_title_ko: 한약 처방 논문의 증거 수준 예측을 위한 딥러닝 모델 개발
+  volume: '12'
+  issue: '2'
+  pages: 105-114
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - person-kiom-0699
+- id: paper-jang-symptom-ranking
+  name: 한자 유사도 및 기계 번역 유사도 기반 한의 유사 증상 표현 추천
+  paper_title: 한자 유사도 및 기계 번역 유사도 기반 한의 유사 증상 표현 추천
+  type: resource
+  year: 2021
+  venue: 한국지식정보기술학회 논문지
+  authors:
+  - 장호
+  - 예상준
+  - 이상훈
+  - 김상균
+  first_author: 장호
+  tags:
+  - translation
+  - glossary
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002747477
+    DOI: https://doi.org/10.34163/jkits.2021.16.4.006
+  summary_zh: 查找相近的症状说法时，研究者结合汉字相似程度和机器英译后的文本相似程度，用于给检索结果排序。语义是否相同还要回原文核对。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.34163/jkits.2021.16.4.006
+  volume: '16'
+  issue: '4'
+  pages: 693-702
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - person-kiom-10069
+  - person-kiom-0699
+- id: paper-pmid-41070078
+  name: 'Performance of GPT-4 for planning acupuncture treatment: comparison with human clinician performance'
+  paper_title: 'Performance of GPT-4 for planning acupuncture treatment: comparison with human clinician performance'
+  type: resource
+  year: 2025
+  venue: Frontiers in Medicine
+  authors:
+  - Da-Eun Yoon
+  - Cheol-Han Kim
+  - Yeonhee Ryu
+  - Ye-Seul Lee
+  - Younbyoung Chae
+  first_author: Da-Eun Yoon
+  tags:
+  - benchmark
+  links:
+    DOI: https://doi.org/10.3389/fmed.2025.1632303
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41070078/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12504477/
+  summary_zh: 研究把 10 份韩国病例整理成相同格式，比较 GPT-4 和 80 名韩医师选择的穴位。在论文设定的 10% 阈值下，平均重合率为 51.3%。这项指标只比较选择是否相近。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.3389/fmed.2025.1632303
+  pmid: '41070078'
+  volume: '12'
+  article_number: '1632303'
+  verified_at: '2026-12-27'
+  status: published
+- id: paper-pmid-27619018
+  name: 'Predicting Japanese Kampo formulas by analyzing database of medical records: a preliminary observational study'
+  paper_title: 'Predicting Japanese Kampo formulas by analyzing database of medical records: a preliminary observational study'
+  type: resource
+  year: 2016
+  venue: BMC Medical Informatics and Decision Making
+  authors:
+  - Tetsuhiro Yoshino
+  - Kotoe Katayama
+  - Yuko Horiba
+  - Kaori Munakata
+  - Rui Yamaguchi
+  - Seiya Imoto
+  - Satoru Miyano
+  - Hideki Mima
+  - Kenji Watanabe
+  first_author: Tetsuhiro Yoshino
+  tags:
+  - classification
+  links:
+    DOI: https://doi.org/10.1186/s12911-016-0361-9
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27619018/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5020542/
+  summary_zh: 日本庆应大学团队用 393 位初诊者的记录预测医师会选哪首汉方。候选范围从两首扩大到四首时，判别率从 87.0% 降到 47.5%。比较研究时要同时看候选数量。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1186/s12911-016-0361-9
+  pmid: '27619018'
+  volume: '16'
+  issue: '1'
+  article_number: '118'
+  verified_at: '2026-12-27'
+  status: published
+- id: paper-pmid-40165879
+  name: 'National Health Insurance Data as a Research Tool in Korean Medicine: a guide to database utilization and methodological approaches'
+  paper_title: 'National Health Insurance Data as a Research Tool in Korean Medicine: a guide to database utilization and methodological approaches'
+  type: resource
+  year: 2025
+  venue: Journal of Pharmacopuncture
+  authors:
+  - Chan-Young Kwon
+  - Il-Su Park
+  first_author: Chan-Young Kwon
+  tags:
+  - survey
+  links:
+    DOI: https://doi.org/10.3831/kpi.2025.28.1.1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40165879/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11933915/
+  summary_zh: 这篇方法指南比较韩国两类医保研究数据，说明不同的覆盖范围和就诊定义如何影响统计。使用前要先确定研究单位是人、就诊还是费用记录。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.3831/kpi.2025.28.1.1
+  pmid: '40165879'
+  volume: '28'
+  issue: '1'
+  pages: 1-10
+  verified_at: '2026-12-27'
+  status: published
+- id: paper-pmid-26555441
+  name: 'PharmDB-K: Integrated Bio-Pharmacological Network Database for Traditional Korean Medicine'
+  paper_title: 'PharmDB-K: Integrated Bio-Pharmacological Network Database for Traditional Korean Medicine'
+  type: resource
+  year: 2015
+  venue: PLOS ONE
+  authors:
+  - Ji-Hyun Lee
+  - Kyoung Mii Park
+  - Dong-Jin Han
+  - Nam Young Bang
+  - Do-Hee Kim
+  - Hyeongjin Na
+  - Semi Lim
+  - Tae Bum Kim
+  - Dae Gyu Kim
+  - Hyun-Jung Kim
+  - Yeonseok Chung
+  - Sang Hyun Sung
+  - Young-Joon Surh
+  - Sunghoon Kim
+  - Byung Woo Han
+  first_author: Ji-Hyun Lee
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0142624
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26555441/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4640719/
+  summary_zh: 研究团队合并 14 个数据库、6 部药典和文献。PharmDB-K 把韩药、化合物、疾病和蛋白等条目组织成网络，并给出图形浏览与数据查询两类入口。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1371/journal.pone.0142624
+  pmid: '26555441'
+  volume: '10'
+  issue: '11'
+  pages: e0142624
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-pharmdb-k
+- id: ds-pharmdb-k
+  type: dataset
+  name: PharmDB-K
+  year: 2015
+  section: 东亚传统医学
+  summary_zh: 论文记录 262 条韩药、7,815 条药物和 3,721 条疾病信息。原入口显示跳转页面，现有查询和导出能力仍需确认。
+  tags:
+  - herbal
+  - database
+  links:
+    论文: https://doi.org/10.1371/journal.pone.0142624
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4640719/
+    原网站: http://pharmdb-k.org/
+  access: paper-only
+  access_checked_at: '2026-12-27'
+  license_note: The publication and the integrated sources have separate terms. No current database redistribution rights were verified.
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - paper-pmid-26555441
+- id: paper-pmid-41057911
+  name: 'Comparative analysis of Chinese classical prescriptions and global traditional polyherbal formulations: insights from the database of global polyherbal formulation (GPFD)'
+  paper_title: 'Comparative analysis of Chinese classical prescriptions and global traditional polyherbal formulations: insights from the database of global polyherbal formulation (GPFD)'
+  type: resource
+  year: 2025
+  venue: Chinese Medicine
+  authors:
+  - Hongguo Chen
+  - Zhaoyu Liu
+  - Yupeng Du
+  - Xiangxiao Meng
+  - Liangliang Xue
+  - Xiang Sun
+  - Zhuangyuan Xie
+  - Liping Chen
+  - Fan Li
+  - Ruolan Du
+  - Jingwei Zhou
+  - Ting Wang
+  - Liang Leng
+  - Shengpeng Wang
+  first_author: Hongguo Chen
+  tags:
+  - herbal
+  - database
+  links:
+    DOI: https://doi.org/10.1186/s13020-025-01145-7
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41057911/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12502377/
+  summary_zh: 作者用 GPFD 比较中药方剂、日本汉方、阿育吠陀和尤纳尼医学中的植物使用情况。收集的文献偏向东亚和南亚，比较频数时要考虑来源分布。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1186/s13020-025-01145-7
+  pmid: '41057911'
+  volume: '20'
+  issue: '1'
+  article_number: '169'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-gpfd-global-formulations
+- id: ds-gpfd-global-formulations
+  type: dataset
+  name: GPFD · Global Polyherbal Formulation Database
+  year: 2025
+  section: 中药组方 / 提取物
+  summary_zh: 可按方名、文献来源和组成比较不同传统医学体系的方剂。当前入口支持按中国、日本、印度筛选，完整导出条件待核。
+  tags:
+  - herbal
+  - database
+  links:
+    论文: https://doi.org/10.1186/s13020-025-01145-7
+    获取说明: https://pmc.ncbi.nlm.nih.gov/articles/PMC12502377/
+    网站: https://gtmpd.com/
+  access: public-portal
+  access_checked_at: '2026-12-27'
+  license_note: The article is open access. Current database reuse terms remain unverified.
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - paper-pmid-41057911
+- id: paper-pmid-25970778
+  name: 'CEMTDD: The database for elucidating the relationships among herbs, compounds, targets and related diseases for Chinese ethnic minority traditional drugs'
+  paper_title: 'CEMTDD: The database for elucidating the relationships among herbs, compounds, targets and related diseases for Chinese ethnic minority traditional drugs'
+  type: resource
+  year: 2015
+  venue: Oncotarget
+  authors:
+  - Jian Huang
+  - Yaxin Zheng
+  - Wenxi Wu
+  - Tao Xie
+  - Hong Yao
+  - Xiaobo Pang
+  - Fuzhou Sun
+  - Liang Ouyang
+  - Jinhui Wang
+  first_author: Jian Huang
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.18632/oncotarget.3789
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25970778/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/
+  summary_zh: CEMTDD 将维吾尔药和哈萨克药等民族药的资料按药材、化合物、靶点和疾病组织。论文报告约 621 味药材，适合查不同民族用药的名称和来源。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.18632/oncotarget.3789
+  pmid: '25970778'
+  volume: '6'
+  issue: '19'
+  pages: 17675-17684
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-cemtdd
+- id: paper-pmid-24344970
+  name: 'CVDHD: a cardiovascular disease herbal database for drug discovery and network pharmacology'
+  paper_title: 'CVDHD: a cardiovascular disease herbal database for drug discovery and network pharmacology'
+  type: resource
+  year: 2013
+  venue: Journal of Cheminformatics
+  authors:
+  - Jiangyong Gu
+  - Yuanshen Gui
+  - Lirong Chen
+  - Gu Yuan
+  - Xiaojie Xu
+  first_author: Jiangyong Gu
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1186/1758-2946-5-51
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24344970/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3878363/
+  summary_zh: CVDHD 论文说明天然产物结构、疾病和靶点之间怎样建立联系。筛查结果涉及计算预测，复核时要保留证据类型。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1186/1758-2946-5-51
+  pmid: '24344970'
+  volume: '5'
+  issue: '1'
+  article_number: '51'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-cvdhd
+- id: paper-pmid-34986599
+  name: 'HIT 2.0: an enhanced platform for Herbal Ingredients'' Targets'
+  paper_title: 'HIT 2.0: an enhanced platform for Herbal Ingredients'' Targets'
+  type: resource
+  year: 2022
+  venue: Nucleic Acids Research
+  authors:
+  - Deyu Yan
+  - Genhui Zheng
+  - Caicui Wang
+  - Zikun Chen
+  - Tiantian Mao
+  - Jian Gao
+  - Yu Yan
+  - Xiangyi Chen
+  - Xuejie Ji
+  - Jinyu Yu
+  - Saifeng Mo
+  - Haonan Wen
+  - Wenhao Han
+  - Mengdi Zhou
+  - Yuan Wang
+  - Jun Wang
+  - Kailin Tang
+  - Zhiwei Cao
+  first_author: Deyu Yan
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1093/nar/gkab1011
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34986599/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/
+  summary_zh: HIT 2.0 把文献筛选与人工审核结合起来，记录中药成分与靶点的关系。引用时可沿每条记录查原始文献，核对实验和预测的区别。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1093/nar/gkab1011
+  pmid: '34986599'
+  volume: '50'
+  issue: D1
+  pages: D1238-D1243
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-hit
+- id: paper-pmid-35306140
+  name: 'LTM-TCM: A comprehensive database for the linking of Traditional Chinese Medicine with modern medicine at molecular and phenotypic levels'
+  paper_title: 'LTM-TCM: A comprehensive database for the linking of Traditional Chinese Medicine with modern medicine at molecular and phenotypic levels'
+  type: resource
+  year: 2022
+  venue: Pharmacological Research
+  authors:
+  - Xu Li
+  - Jing Ren
+  - Wen Zhang
+  - Zhiming Zhang
+  - Jinchao Yu
+  - Jiawei Wu
+  - He Sun
+  - Shuiping Zhou
+  - Kaijing Yan
+  - Xijun Yan
+  - Wenjia Wang
+  first_author: Xu Li
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1016/j.phrs.2022.106185
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35306140/
+  summary_zh: LTM-TCM 整合了 14 个数据库、临床记录和古籍。作者把症状和方剂同植物、成分和靶点连接起来，适合研究如何统一不同来源的名称。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1016/j.phrs.2022.106185
+  pmid: '35306140'
+  volume: '178'
+  article_number: '106185'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-ltm-tcm
+- id: paper-pmid-38868426
+  name: Ontology characterization, enrichment analysis, and similarity calculation-based evaluation of disease-syndrome-formula associations by applying SoFDA
+  paper_title: Ontology characterization, enrichment analysis, and similarity calculation-based evaluation of disease-syndrome-formula associations by applying SoFDA
+  type: resource
+  year: 2023
+  venue: iMeta
+  authors:
+  - Yudong Liu
+  - Jia Xu
+  - Zecong Yu
+  - Tong Chen
+  - Ning Wang
+  - Xia Du
+  - Ping Wang
+  - Xuezhong Zhou
+  - Haiyu Xu
+  - Yanqiong Zhang
+  first_author: Yudong Liu
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1002/imt2.80
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38868426/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10989962/
+  summary_zh: 作者把证候整理成本体，再关联疾病与方剂。用 SoFDA 比对病名与证候时，要保留概念层级和资料来源。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1002/imt2.80
+  pmid: '38868426'
+  volume: '2'
+  issue: '2'
+  article_number: e80
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-sofda
+- id: paper-pmid-33294505
+  name: 'Dataset of materia medica in Sowa Rigpa: Tibetan medicine botanicals and Gawé Dorjé''s classification system'
+  paper_title: 'Dataset of materia medica in Sowa Rigpa: Tibetan medicine botanicals and Gawé Dorjé''s classification system'
+  type: resource
+  year: 2020
+  venue: Data in Brief
+  authors:
+  - Rigdzin Wangyal
+  - Tawni Tidwell
+  - Wüntrang Dhondrup
+  - Tséwang Yungdrung
+  - Gönpo Dhondrup
+  - Qingxiu He
+  - Yi Zhang
+  first_author: Rigdzin Wangyal
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1016/j.dib.2020.106498
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33294505/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/
+  summary_zh: 这篇数据论文解释如何把藏文药名和植物学名称对应起来。补充材料保留了藏文、Wylie 转写和读音，便于追查同名异物。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1016/j.dib.2020.106498
+  pmid: '33294505'
+  volume: '33'
+  article_number: '106498'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-sowa-rigpa-mm
+- id: paper-pmid-34656056
+  name: 'SuperTCM: A biocultural database combining biological pathways and historical linguistic data of Chinese Materia Medica for drug development'
+  paper_title: 'SuperTCM: A biocultural database combining biological pathways and historical linguistic data of Chinese Materia Medica for drug development'
+  type: resource
+  year: 2021
+  venue: Biomedicine & Pharmacotherapy
+  authors:
+  - Qiaofeng Chen
+  - Lena Springer
+  - Björn Oliver Gohlke
+  - Andrean Goede
+  - Mathias Dunkel
+  - Renata Abel
+  - Kathleen Gallo
+  - Saskia Preissner
+  - Andreas Eckert
+  - Lakshmi Seshadri
+  - Robert Preissner
+  first_author: Qiaofeng Chen
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1016/j.biopha.2021.112315
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34656056/
+  summary_zh: SuperTCM 以药典等多类资料为来源，区分药材与植物物种。跨库检索时可以分别查药名、物种和成分，再回看出处。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1016/j.biopha.2021.112315
+  pmid: '34656056'
+  volume: '144'
+  article_number: '112315'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-supertcm
+- id: paper-pmid-28588237
+  name: 'TCM-Mesh: The database and analytical system for network pharmacology analysis for TCM preparations'
+  paper_title: 'TCM-Mesh: The database and analytical system for network pharmacology analysis for TCM preparations'
+  type: resource
+  year: 2017
+  venue: Scientific Reports
+  authors:
+  - Run-zhi Zhang
+  - Shao-jun Yu
+  - Hong Bai
+  - Kang Ning
+  first_author: Run-zhi Zhang
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1038/s41598-017-03039-7
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28588237/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/
+  summary_zh: TCM-Mesh 汇集药材、化合物、基因、疾病和不良反应记录。文章介绍如何比较数据库覆盖范围和核对文献。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1038/s41598-017-03039-7
+  pmid: '28588237'
+  volume: '7'
+  issue: '1'
+  article_number: '2821'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcm-mesh
+- id: paper-pmid-21253603
+  name: 'TCM Database@Taiwan: the world''s largest traditional Chinese medicine database for drug screening in silico'
+  paper_title: 'TCM Database@Taiwan: the world''s largest traditional Chinese medicine database for drug screening in silico'
+  type: resource
+  year: 2011
+  venue: PLoS ONE
+  authors:
+  - Calvin Yu-Chian Chen
+  first_author: Calvin Yu-Chian Chen
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0015939
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21253603/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3017089/
+  summary_zh: 作者解释了怎样从中药成分文献整理结构资料，并为同一种化合物保留不同的表示方式。应按化合物标识符统计规模。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1371/journal.pone.0015939
+  pmid: '21253603'
+  volume: '6'
+  issue: '1'
+  pages: e15939
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcm-taiwan
+- id: paper-pmid-29420025
+  name: 'TCMAnalyzer: A Chemo- and Bioinformatics Web Service for Analyzing Traditional Chinese Medicine'
+  paper_title: 'TCMAnalyzer: A Chemo- and Bioinformatics Web Service for Analyzing Traditional Chinese Medicine'
+  type: resource
+  year: 2018
+  venue: Journal of Chemical Information and Modeling
+  authors:
+  - Zhihong Liu
+  - Jiewen Du
+  - Xin Yan
+  - Jiali Zhong
+  - Lu Cui
+  - Jinyuan Lin
+  - Lizhu Zeng
+  - Peng Ding
+  - Pin Chen
+  - Xinxin Zhou
+  - Huihao Zhou
+  - Qiong Gu
+  - Jun Xu
+  first_author: Zhihong Liu
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1021/acs.jcim.7b00549
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29420025/
+  summary_zh: 论文介绍 TCMAnalyzer 怎样按结构特征、药材和文献关系检索成分。复核结果时需分别记录输入的名称和匹配到的条目。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1021/acs.jcim.7b00549
+  pmid: '29420025'
+  volume: '58'
+  issue: '3'
+  pages: 550-555
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcmanalyzer
+- id: paper-pmid-18854039
+  name: 'TCMGeneDIT: a database for associated traditional Chinese medicine, gene and disease information using text mining'
+  paper_title: 'TCMGeneDIT: a database for associated traditional Chinese medicine, gene and disease information using text mining'
+  type: resource
+  year: 2008
+  venue: BMC Complementary and Alternative Medicine
+  authors:
+  - Yu-Ching Fang
+  - Hsuan-Cheng Huang
+  - Hsin-Hsi Chen
+  - Hsueh-Fen Juan
+  first_author: Yu-Ching Fang
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1186/1472-6882-8-58
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18854039/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC2584015/
+  summary_zh: TCMGeneDIT 通过文献挖掘建立中药、基因和疾病的关联。文章展示了文本证据和数据库知识如何汇到同一个入口。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1186/1472-6882-8-58
+  pmid: '18854039'
+  volume: '8'
+  issue: '1'
+  article_number: '58'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcmgenedit
+- id: paper-pmid-35591924
+  name: 'TCMPG: an integrative database for traditional Chinese medicine plant genomes'
+  paper_title: 'TCMPG: an integrative database for traditional Chinese medicine plant genomes'
+  type: resource
+  year: 2022
+  venue: Horticulture Research
+  authors:
+  - Fanbo Meng
+  - Qiang Tang
+  - Tianzhe Chu
+  - Xianhai Li
+  - Yue Lin
+  - Xiaoming Song
+  - Wei Chen
+  first_author: Fanbo Meng
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1093/hr/uhac060
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35591924/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9113410/
+  summary_zh: TCMPG 初版论文收录 160 种药用植物和 195 份基因组记录。部分物种有多个记录，比较新旧版时要分别统计。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1093/hr/uhac060
+  pmid: '35591924'
+  volume: '9'
+  article_number: uhac060
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcmpg
+- id: paper-pmid-38471316
+  name: 'TCMSSD: A comprehensive database focused on syndrome standardization'
+  paper_title: 'TCMSSD: A comprehensive database focused on syndrome standardization'
+  type: resource
+  year: 2024
+  venue: Phytomedicine
+  authors:
+  - Lin Huang
+  - Qiao Wang
+  - Qingchi Duan
+  - Weiman Shi
+  - Dianming Li
+  - Wu Chen
+  - Xueyan Wang
+  - Hongli Wang
+  - Ming Chen
+  - Haodan Kuang
+  - Yun Zhang
+  - Mingzhi Zheng
+  - Xuanlin Li
+  - Zhixing He
+  - Chengping Wen
+  first_author: Lin Huang
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1016/j.phymed.2024.155486
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38471316/
+  summary_zh: 作者介绍了证候名称与方剂、疾病和药物之间的对应关系。核对跨库同义词时，需要对照原始定义与上下文。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1016/j.phymed.2024.155486
+  pmid: '38471316'
+  volume: '128'
+  article_number: '155486'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcmssd
+- id: paper-pmid-30546860
+  name: 'YaTCM: Yet another Traditional Chinese Medicine Database for Drug Discovery'
+  paper_title: 'YaTCM: Yet another Traditional Chinese Medicine Database for Drug Discovery'
+  type: resource
+  year: 2018
+  venue: Computational and Structural Biotechnology Journal
+  authors:
+  - Baiqing Li
+  - Chunfeng Ma
+  - Xiaoyong Zhao
+  - Zhigang Hu
+  - Tengfei Du
+  - Xuanming Xu
+  - Zhonghua Wang
+  - Jianping Lin
+  first_author: Baiqing Li
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.1016/j.csbj.2018.11.002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30546860/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6280608/
+  summary_zh: YaTCM 将方剂组成同药材、天然产物和通路信息连接。文献可用于了解字段来源和数据库覆盖范围。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1016/j.csbj.2018.11.002
+  pmid: '30546860'
+  volume: '16'
+  pages: 600-610
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-yatcm
+- id: paper-tcmpg-2-2024
+  name: 'TCMPG 2.0: an enhanced database of traditional Chinese medicine plant genomes'
+  paper_title: 'TCMPG 2.0: an enhanced database of traditional Chinese medicine plant genomes'
+  type: resource
+  year: 2024
+  venue: Medicinal Plant Biology
+  authors:
+  - Fanbo Meng
+  - Tianzhe Chu
+  - Lianjiang Hu
+  - Mengqing Zhang
+  - Qian Cheng
+  - Xiuping Yang
+  - Zhuo Liu
+  - Yuannong Ye
+  - Xiaoming Song
+  - Wei Chen
+  first_author: Fanbo Meng
+  tags:
+  - database
+  links:
+    DOI: https://doi.org/10.48130/mpb-0024-0004
+    Crossref: https://api.crossref.org/works/10.48130/mpb-0024-0004
+  summary_zh: TCMPG 2.0 在初版基础上扩展药用植物资料。检索时应先记下版本，分别比较植物种数和基因组记录数。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.48130/mpb-0024-0004
+  volume: '3'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcmpg
+- id: paper-tcm4nsclc-2026
+  name: 'TCM4NSCLC: A real-world dataset and benchmark for Chinese-medicine reasoning on non-small-cell lung cancer'
+  paper_title: 'TCM4NSCLC: A real-world dataset and benchmark for Chinese-medicine reasoning on non-small-cell lung cancer'
+  type: resource
+  year: 2026
+  venue: Scientific Data
+  authors:
+  - Chuchu Zhang
+  - Xinxin Zhang
+  - Jiabin Zheng
+  - Ruijuan Cai
+  - Zehui Chen
+  - Suyang Qin
+  - Chongyun Zhou
+  - Jie Xiong
+  - HongSheng Lin
+  - Bo Pang
+  - Bo An
+  - Haiyan Li
+  first_author: Chuchu Zhang
+  tags:
+  - benchmark
+  - clinical
+  links:
+    DOI: https://doi.org/10.1038/s41597-026-07912-x
+    Crossref: https://api.crossref.org/works/10.1038/s41597-026-07912-x
+  summary_zh: 研究从单一专家的门诊资料整理 3,790 条就诊记录，讨论如何评测中医推理。患者可以多次就诊，划分训练和测试集时要核查同一人的记录是否跨组。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1038/s41597-026-07912-x
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-tcmnsclc
+- id: paper-pmid-43108191
+  name: An Acupuncture Clinical Practice Guideline Dataset for Enhancing Clinical Usability
+  paper_title: An Acupuncture Clinical Practice Guideline Dataset for Enhancing Clinical Usability
+  type: resource
+  year: 2026
+  venue: Scientific Data
+  authors:
+  - Tangming Cui
+  - Chongyun Zhou
+  - Suyang Qin
+  - Jinge Ma
+  - Yifan Wang
+  - Haiyan Li
+  first_author: Tangming Cui
+  tags:
+  - corpus
+  links:
+    DOI: https://doi.org/10.1038/s41597-026-08112-3
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43108191/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13817004/
+  summary_zh: 作者把针灸指南中的推荐条目整理成中英文表格。论文指向 V1.0.0，复查时需记录所用文件是否为后来的 v1.0.1。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1038/s41597-026-08112-3
+  pmid: '43108191'
+  volume: '13'
+  issue: '1'
+  article_number: '1748'
+  verified_at: '2026-12-27'
+  status: published
+  related_ids:
+  - ds-acu-cpg
+- id: preprint-tcm-ner-prior-knowledge
+  name: Application of Pre-trained Models Integrated with Prior Knowledge in Named Entity Recognition of Classical Chinese Medical Texts
+  paper_title: Application of Pre-trained Models Integrated with Prior Knowledge in Named Entity Recognition of Classical Chinese Medical Texts
+  type: resource
+  year: 2025
+  venue: Research Square
+  authors:
+  - Feng Luan
+  - Yazhou Du
+  - Ying Luo
+  - Junfeng Lu
+  - Weidong Wang
+  - Xing Wu
+  first_author: Feng Luan
+  tags:
+  - ner
+  links:
+    DOI: https://doi.org/10.21203/rs.3.rs-6610976/v1
+    Europe PMC: https://europepmc.org/article/PPR/PPR1079114
+  summary_zh: 预印本研究《伤寒论》《金匮要略》等古籍中的六类实体。八种方法中，加入领域知识的模型报告 F1 为 88.87%，相同结构去掉这部分知识后为 87.80%。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.21203/rs.3.rs-6610976/v1
+  publication_status: preprint
+  verified_at: '2026-12-27'
+  status: published
+- id: paper-pmid-37742417
+  name: Research on named entity recognition of Traditional Chinese Medicine chest discomfort cases incorporating domain vocabulary features
+  paper_title: Research on named entity recognition of Traditional Chinese Medicine chest discomfort cases incorporating domain vocabulary features
+  type: resource
+  year: 2023
+  venue: Computers in Biology and Medicine
+  authors:
+  - Qingping Liu
+  - Lunlun Zhang
+  - Gao Ren
+  - Beiji Zou
+  first_author: Qingping Liu
+  tags:
+  - ner
+  links:
+    DOI: https://doi.org/10.1016/j.compbiomed.2023.107466
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37742417/
+  summary_zh: 胸痹医案研究区分证候、症状、病因病机、治法、用药和方剂六类实体。模型引入可更新词典后，作者报告测试集 F1 为 92.59%，验证集为 93.23%。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1016/j.compbiomed.2023.107466
+  pmid: '37742417'
+  volume: '166'
+  article_number: '107466'
+  verified_at: '2026-12-27'
+  status: published
+- id: paper-pmid-39669466
+  name: 'Enhancing traditional Chinese medical named entity recognition with Dyn-Att Net: a dynamic attention approach'
+  paper_title: 'Enhancing traditional Chinese medical named entity recognition with Dyn-Att Net: a dynamic attention approach'
+  type: resource
+  year: 2024
+  venue: PeerJ Computer Science
+  authors:
+  - Jingming Hou
+  - Saidah Saad
+  - Nazlia Omar
+  first_author: Jingming Hou
+  tags:
+  - ner
+  links:
+    DOI: https://doi.org/10.7717/peerj-cs.2022
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39669466/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11636975/
+  summary_zh: Dyn-Att Net 用并行结构结合上下文和序列特征，比较不同模型组合对中医术语识别的影响。作者发现简单堆叠模型也可能降低成绩。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.7717/peerj-cs.2022
+  pmid: '39669466'
+  volume: '10'
+  article_number: e2022
+  verified_at: '2026-12-27'
+  status: published
+- id: paper-pmid-26224335
+  name: Extracting relations from traditional Chinese medicine literature via heterogeneous entity networks
+  paper_title: Extracting relations from traditional Chinese medicine literature via heterogeneous entity networks
+  type: resource
+  year: 2016
+  venue: Journal of the American Medical Informatics Association
+  authors:
+  - Huaiyu Wan
+  - Marie-Francine Moens
+  - Walter Luyten
+  - Xuezhong Zhou
+  - Qiaozhu Mei
+  - Lu Liu
+  - Jie Tang
+  first_author: Huaiyu Wan
+  tags:
+  - ner
+  - corpus
+  links:
+    DOI: https://doi.org/10.1093/jamia/ocv092
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26224335/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7784314/
+  summary_zh: 作者从超过十万篇中医文献摘要构建网络，同时判断药物与证候、方剂与疾病等五类关系。研究发表于 2015 年网络版，卷期归入 2016 年。
+  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  doi: 10.1093/jamia/ocv092
+  pmid: '26224335'
+  volume: '23'
+  issue: '2'
+  pages: 356-365
+  verified_at: '2026-12-27'
+  status: published
+- id: paper-pmid-38936309
+  name: A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts
+  paper_title: A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts
+  type: resource
+  year: 2024
+  venue: Artificial Intelligence in Medicine
+  authors:
+  - Wenxuan Xu
+  - Lin Wang
+  - Mingchuan Zhang
+  - Junlong Zhu
+  - Junqiang Yan
+  - Qingtao Wu
+  first_author: Wenxuan Xu
+  tags:
+  - ner
+  links:
+    DOI: https://doi.org/10.1016/j.artmed.2024.102915
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38936309/
+    项目目录: https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26
+    代码: https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26/TCMERE/TCMERE-main
+  summary_zh: TCMERE 在整份医案中同时识别实体与关系。论文报告两项 F1 分别为 90.70% 和 76.14%。训练脚本位于项目子目录，未确认公开的实验语料。
+  license_note: The nested directory lists training scripts. Corpus and code reuse terms were not verified.
+  doi: 10.1016/j.artmed.2024.102915
+  pmid: '38936309'
+  volume: '154'
+  article_number: '102915'
+  verified_at: '2026-12-27'
+  status: published
+  code_repository: xxxxwx/TCMERE
+  code_revision: 8d69994a5c7d95789a16af8737257a98a4ab1e26
+  reviewed_root_entries:
+  - README.md
+- id: paper-pmid-31800044
+  name: A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning
+  paper_title: A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning
+  type: resource
+  year: 2019
+  venue: Database
+  authors:
+  - Tao Chen
+  - Mingfen Wu
+  - Hexi Li
+  first_author: Tao Chen
+  tags:
+  - ner
+  - corpus
+  links:
+    DOI: https://doi.org/10.1093/database/baz116
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31800044/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6892305/
+    代码: https://github.com/chentao1999/MedicalRelationExtraction/tree/f91d4bd8821982fb1afb9f51dfe2122fca88cb99
+    语料目录: https://github.com/chentao1999/MedicalRelationExtraction/tree/f91d4bd8821982fb1afb9f51dfe2122fca88cb99/corpus/TCM
+  summary_zh: 论文用三套语料评测 BERT 与卷积网络结合后的关系抽取效果，其中一套来自中医文献。代码仓库给出处理脚本，但中医语料目录只见占位文件。旧数据网址已跳转到无关网站。
+  license_note: The repository lists MIT for the code. The reported TCM corpus is missing from this checkout. No dataset licence inferred.
+  doi: 10.1093/database/baz116
+  pmid: '31800044'
+  volume: '2019'
+  article_number: baz116
+  verified_at: '2026-12-27'
+  status: published
+  code_repository: chentao1999/MedicalRelationExtraction
+  code_revision: f91d4bd8821982fb1afb9f51dfe2122fca88cb99
+  reviewed_root_entries:
+  - LICENSE
+  - README.md
+  - bert
+  - corpus
+  - data_process_BC5CDR.py
+  - data_process_TCM.py
+  - data_process_i2b2.py
+  - img
+  - pretrained_bert_model
+  - result
+  - run_BC5CDR.py
+  - run_TCM.py
+  - run_i2b2.py
+  - text_model.py

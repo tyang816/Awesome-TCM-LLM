@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 405 | 获取条件 Access 405 · 许可备注 Licence notes 405 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 408 | 获取条件 Access 408 · 许可备注 Licence notes 408 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 148 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 187 | 同族号 186 | 族号待查 1 |
-| [人物 · People](People.md) | 604 | 单列校方导师依据 268 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 922 | 附代码 63 | 补正式版、撤稿与更正 |
+| [人物 · People](People.md) | 606 | 单列校方导师依据 268 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 955 | 附代码 65 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 228 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -57,7 +57,7 @@ Priorities include regional model hubs, publication updates, library editions, i
 Each entry has access and rights notes. Some require an application or have only a paper available.
 
 <details>
-<summary>论文可查，数据入口待确认 · Find a current data source · 11</summary>
+<summary>论文可查，数据入口待确认 · Find a current data source · 12</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
@@ -69,6 +69,7 @@ Each entry has access and rights notes. Some require an application or have only
 | YaTCM 中药方剂–成分–靶点库 | 2026-12-27 |  [[原网站](http://cadd.pharmacy.nankai.edu.cn/yatcm/home)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6280608/)] [[DOI](https://doi.org/10.1016/j.csbj.2018.11.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30546860/)] |
 | TCM-Mesh 中药网络药理学分析库 | 2026-12-27 |  [[原网站](http://mesh.tcm.microbioinformatics.org/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/)] [[DOI](https://doi.org/10.1038/s41598-017-03039-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28588237/)] |
 | CEMTDD 中国少数民族传统药物数据库 | 2026-12-27 |  [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/)] [[DOI](https://doi.org/10.18632/oncotarget.3789)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25970778/)] |
+| PharmDB-K | 2026-12-27 |  [[论文](https://doi.org/10.1371/journal.pone.0142624)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640719/)] [[原网站](http://pharmdb-k.org/)] |
 | CVDHD 心血管病本草数据库 | 2026-12-27 |  [[原网站](http://pkuxxj.pku.edu.cn/CVDHD)] [[DOI](https://doi.org/10.1186/1758-2946-5-51)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24344970/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3878363/)] |
 | TCM Database@Taiwan 中药三维结构库 | 2026-12-27 |  [[原网站](http://tcm.cmu.edu.tw/)] [[论文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015939)] [[DOI](https://doi.org/10.1371/journal.pone.0015939)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21253603/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3017089/)] |
 | TCMGeneDIT 中药–基因–疾病文本挖掘库 | 2026-12-27 |  [[原网站](http://tcm.lifescience.ntu.edu.tw/)] [[论文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584015/)] [[DOI](https://doi.org/10.1186/1472-6882-8-58)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18854039/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584015/)] |
