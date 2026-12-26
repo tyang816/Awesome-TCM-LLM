@@ -544,7 +544,7 @@ ds-tcmeval-sdt:
   summary_en: 'TCMEval-SDT: a benchmark of 300 syndrome-diagnosis cases (web, classical texts, hospital records) for evaluating TCM syndrome-differentiation reasoning, with FAIR metadata (Sci. Data 2025).'
 ds-zhongjing-omni:
   title_en: ZhongJing-OMNI
-  summary_en: ZhongJing-OMNI multimodal TCM eval (including tongue).
+  summary_en: A TCM evaluation project. The repository listing contains documentation or demo assets without identifiable benchmark data files.
 ds-med-exam:
   title_en: Medical-LLMs-Chinese-Exam
   summary_en: Chinese medical exam evaluation for medical LLMs.
@@ -634,7 +634,7 @@ hf-tcmchat:
   summary_en: TCMChat weights.
 hf-zhongjing:
   title_en: ZhongJing
-  summary_en: ZhongJing GPT weights.
+  summary_en: Both listings contain adapter weights. Check each base model separately. The 13B repository requires access steps. The smaller variant has moved to CMLM.
 hf-medchatzh:
   title_en: medchatzh
   summary_en: MedChatZH weights.
@@ -1744,7 +1744,7 @@ ds-tongue-color-cls:
 ds-tcm19w-sft-part:
   summary_en: The card describes a partial non-web TCM instruction-tuning set, released as TCM19W_Part1.json.
 ds-tw-tcm-cot:
-  summary_en: minyichen/tw-tcm card lists 8,145 training examples with question, answer, source, and think fields.
+  summary_en: Earlier descriptions report 8,145 training examples. The public metadata request now returns HTTP 401. Current contents and access remain unverified.
 ds-tcm-humanities-mcq:
   summary_en: Multiple-choice questions on medical humanities, ethics, and physician regulations, curated by the Traditional Chinese Medicine Language Model Team; the card marks the size as under 1,000.
 ds-tcm-formula-names:
@@ -5412,8 +5412,7 @@ person-li-yuefeng:
   orgs_en: '[''School of Pharmacy, Gansu University of Chinese Medicine'']'
 ds-tcmnp:
   name_en: TCMNP (tcmnetpharma runtime dataset)
-  summary_en: 'Runtime dataset for the tcmnetpharma R package (TCMNP v1.3.0). The official Zenodo record, opened in this pass, is titled “tcmnetpharma runtime dataset: multi-source Traditional Chinese Medicine network pharmacology data (TCMNP v1.3.0)”, marked Published October 27, 2026, Version 1.3.0, with creator Zheng, JianXiao of the Haihe Laboratory of Modern Chinese Medicine, Tianjin University of Traditional Chinese Medicine. DataCite confirms DOI 10.5281/zenodo.23681367, Issued 2026-10-27. The record states that data version TCMNP_1.3.0 (2026-10-21) provides 19 Apache Parquet tables used by the package; integrates TCMSP, HERB 2.0, BATMAN-TCM 2.0, ETCM2, ChEMBL 37, STRING 12, TRRUST v2, Open Targets Platform 25.06 and SymMap V2; uses the 2025 Chinese Pharmacopoeia only as a nomenclature and property reference and does not redistribute it; and includes a standardised herb–molecule–target table of 16,269,134 rows and 33 columns. The licence is CC BY-NC-SA 4.0. This is a new compiled
-    runtime dataset, not a version update of an existing catalogue dataset. A Hugging Face mirror and the DataCite API were also checked.'
+  summary_en: Both TCMNP deposits for tcmnetpharma use the label v1.3.0 and list 19 tables. Mirror file identifiers differ. Cite the specific deposit DOI and check upstream terms.
   orgs_en: '[''Haihe Laboratory of Modern Chinese Medicine, Tianjin University of Traditional Chinese Medicine'']'
 hf-deeppulse:
   name_en: DeepPulse (深度把脉)
@@ -6269,11 +6268,13 @@ paper-classification-of-interventions-in-traditional-c-2018-b90214fd: 'Journal o
 paper-effect-of-acupuncture-on-functional-connectivity-2015-0c733b81: 'Evidence-Based Complementary and Alternative Medicine (2015, OA) TCM study: Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration.'
 paper-scent-for-vent-exploring-traditional-chinese-med-2026-cfb7bf25: 'arXiv (2026.11.26, OA) TCM study: Scent for Vent: Exploring Traditional Chinese Medicine Scents on Driving Fatigue in Autonomous Vehicles.'
 paper-mratts-an-mr-based-acupoint-therapy-training-sys-2026-99891cbc: 'arXiv (2026.03.24, OA) TCM study: MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards.'
-hf-traditional-chinese-medicine-agent-2025-14dd6cab: Open-source Traditional Chinese Medicine agent model repository on Hugging Face (updated Sep 2025) for TCM consultation and assistance.
+hf-traditional-chinese-medicine-agent-2025-14dd6cab:
+  summary_en: The repository lists retrieval and application code for a Chinese medicine agent. No standalone model weights were identified in the file listing.
 ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b: TCMNetPharma (TCMNP v1.3.0) multi-source Traditional Chinese Medicine network pharmacology dataset on Hugging Face (Dec 2026).
 ds-xsw22-traditional-chinese-medicine-dataset-pretr-2026-67a6c607: Traditional Chinese Medicine Chinese pretraining corpus hosted on Hugging Face (Jun 2026).
 ds-xihao1-traditional-chinese-medicine-knowledge-2025-1f0cb393: Structured Traditional Chinese Medicine knowledge dataset hosted on Hugging Face (Jul 2025).
-ds-lynricsy-traditionalchinesemedicine-benchmark-2025-aae872ba: Traditional Chinese Medicine Examination Benchmark dataset on Hugging Face (Jul 2025) for evaluating LLM TCM proficiency.
+ds-lynricsy-traditionalchinesemedicine-benchmark-2025-aae872ba:
+  summary_en: A TCM evaluation project. The repository listing contains documentation or demo assets without identifiable benchmark data files.
 ds-sylvanl-traditional-chinese-medicine-exam-2024-84b5fa10: Traditional Chinese Medicine examination question dataset on Hugging Face (Oct 2024) for fine-tuning and evaluation.
 ds-baai-industrycorpus2-medicine-health-psychology-2024-8156cad3: BAAI IndustryCorpus2 Traditional Chinese Medicine subset on Hugging Face (Sep 2024) for domain pretraining and adaptation.
 hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a: Open-source TCM LLM continually pretrained (CPT) from Qwen3.5-9B-Instruct for Traditional Chinese Medicine tasks (Nov 2026).

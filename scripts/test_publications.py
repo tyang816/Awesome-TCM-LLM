@@ -93,5 +93,63 @@ class QuickFindTests(unittest.TestCase):
         self.assertEqual(groups, [[], [], [dataset], []])
         self.assertIn("V3", build_readme.quick_table(groups[2], 2)[2])
 
+    def test_dataset_versions_share_a_concept_and_keep_distinct_dois(self):
+        original = dict(id="d", type="dataset", year=2026, doi="10.1000/1", concept_doi="10.1000/all")
+        copy = dict(original, id="d2", doi="10.1000/2", same_dataset_as="d")
+        errors = []
+        validate_publications([original, copy], errors)
+        self.assertEqual(errors, [])
+        self.assertEqual(build_readme.classify_items([original, copy])["dataset"], [original])
+        validate_publications([original, dict(copy, concept_doi="10.1000/different")], errors)
+        self.assertTrue(errors)
+
+    def test_exclude_application_only_projects_from_checkpoint_links(self):
+        project = dict(id="p", type="model_hf", year=2026, name="P", source_revision="c"*40,
+                       links={"模型":"https://huggingface.co/org/P"}, hf_releases=[{"listing":"project"}])
+        self.assertEqual(build_readme.quick_sets({"model_hf":[project]})[0], [])
+
+    def test_hub_variants_preserve_project_code_and_gating(self):
+        url = "https://huggingface.co/org/M"
+        base = dict(id="m", name="M", year=2026, links={"模型":url, "代码":"https://github.com/org/M"})
+        releases = [{"repo":"org/M", "listing":"adapter", "gated":"auto"},
+                    {"repo":"org/N", "listing":"weights", "gated":False}]
+        mirror = dict(base, id="h", source_revision="a"*40, links={"模型":url}, hf_releases=releases)
+        models = build_readme.quick_sets({"model_tcm":[base], "model_hf":[mirror]})[0]
+        self.assertEqual(len(models), 1)
+        line = build_readme.quick_table(models, 0)[2]
+        self.assertIn("github.com/org/M", line)
+        self.assertIn("需授权", line)
+        self.assertIn("huggingface.co/org/N", line)
+        self.assertNotIn("hf_releases", base)
+
+    def test_quick_lookup_includes_versioned_weights_once(self):
+        model = dict(id="m", name="M", year=2026, links={"模型":"https://huggingface.co/org/M"})
+        mirror = dict(model, id="m2", source_revision="a"*40)
+        extra = dict(mirror, id="m3", links={"模型":"https://huggingface.co/org/N"})
+        card = dict(model, id="m4", links={"模型":"https://huggingface.co/org/card"})
+        records = build_readme.quick_sets({"model_tcm":[model], "model_hf":[mirror, extra, card]})
+        self.assertEqual([model, extra], records[0])
+
+    def test_coverage_distinguishes_people_and_deduplicated_papers(self):
+        faculty = dict(id="p", type="person", year=2026, name="P", section="高校")
+        mentor = dict(faculty, id="q", supervision_level="masters", supervision_source="https://example.org/profile")
+        researcher = dict(faculty, id="r", tags=["mentor"])
+        paper = dict(id="main", type="survey", year=2025, tags=[])
+        alias = dict(paper, id="old", type="resource", same_publication_as="main")
+        b = build_readme.classify_items([faculty, mentor, researcher, paper, alias])
+        page = build_readme.build_coverage(b)
+        self.assertIn("People](People.md) | 3 | 单列校方导师依据 1", page)
+        self.assertIn("Reviews](Surveys.md) | 1", page)
+        self.assertIn("Studies and tools](Papers.md) | 0", page)
+
+    def test_data_revision_lookup_keeps_sample_warning(self):
+        data = dict(id="sample", type="dataset", name="S", year=2026, access="sample", source_revision="b"*40,
+                    links={"数据集":"https://huggingface.co/datasets/org/S"})
+        groups = build_readme.quick_sets({"dataset":[data]})
+        row = build_readme.quick_table(groups[2], 2)[2]
+        self.assertIn("bbbbbbbb", row)
+        self.assertIn("仅样本或子集", row)
+
+
 if __name__ == "__main__":
     unittest.main()

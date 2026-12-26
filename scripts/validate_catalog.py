@@ -25,6 +25,7 @@ GENERATED_FILES = (
     ROOT / "README_EN.md",
     ROOT / "data" / "catalog.json",
     ROOT / "wiki" / "QuickFind.md",
+    ROOT / "wiki" / "Coverage.md",
     ROOT / "wiki" / "Topics.md",
     ROOT / "wiki" / "Models.md",
     ROOT / "wiki" / "Datasets.md",
@@ -121,6 +122,14 @@ def validate_publications(items: list[dict], errors: list[str]) -> None:
         doi = publication_doi(item)
         if doi in blocked:
             errors.append(f"{item_id}: retracted DOI {doi} already archived as {blocked[doi]}")
+        if "same_dataset_as" in item:
+            ref = item["same_dataset_as"]
+            target = by_id.get(ref) if isinstance(ref, str) else None
+            if (not target or item.get("type") != "dataset" or target.get("type") != "dataset"
+                    or target.get("same_dataset_as") or not item.get("concept_doi")
+                    or target.get("concept_doi") != item["concept_doi"]
+                    or not item.get("doi") or not target.get("doi") or item["doi"] == target["doi"]):
+                errors.append(f"{item_id}: invalid same_dataset_as target {ref!r}")
         if "same_publication_as" in item:
             ref = item["same_publication_as"]
             target = by_id.get(ref) if isinstance(ref, str) else None
@@ -162,6 +171,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         + "\n",
         ROOT / "wiki" / "Topics.md": build_readme.build_topics(buckets),
         ROOT / "wiki" / "QuickFind.md": build_readme.build_quick_find(buckets),
+        ROOT / "wiki" / "Coverage.md": build_readme.build_coverage(buckets),
         ROOT / "wiki" / "Models.md": build_readme.build_wiki_models(buckets),
         ROOT / "wiki" / "Datasets.md": build_readme.build_wiki_datasets(buckets),
         ROOT / "wiki" / "Benchmarks.md": build_readme.build_wiki_benchmarks(buckets),
@@ -247,6 +257,11 @@ def main() -> int:
                 errors.append(f"{patent['id']}: check patent application number and publication date")
 
     for item in items:
+        for release in item.get("hf_releases", []):
+            slug = release.get("repo", "")
+            base = "https://huggingface.co/" + ("datasets/" if item.get("type") == "dataset" else "")
+            if not any(url.rstrip("/").casefold() == (base + slug).casefold() for url in (item.get("links") or {}).values()):
+                errors.append(f"{item.get('id')}: missing Hugging Face source link for {slug}")
         if item.get("supervision_level"):
             if item.get("type") != "person" or item.get("supervision_source") not in (item.get("links") or {}).values():
                 errors.append(f"{item.get('id')}: supervision evidence must reference a linked academic profile")

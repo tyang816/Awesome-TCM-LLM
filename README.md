@@ -2,13 +2,13 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,455 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
+**2,454 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
 | **查论文** | [论文与工具 726](wiki/Papers.md) · [综述 214](wiki/Surveys.md) · [附代码 53](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 265](wiki/Datasets.md) · [版本与访问 57](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
-| **选模型** | [模型与产品 132](wiki/Models.md) · [中医权重入口 21](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
+| **找数据** | [完整目录 264](wiki/Datasets.md) · [版本与访问 110](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **选模型** | [模型与产品 132](wiki/Models.md) · [中医权重入口 36](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 534](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
@@ -234,9 +234,9 @@
 - **TCM-RM-Qwen3-8B 中医临床推理评分模型** — TCM-RobustSDT 团队用它给缺少专家标准答案的开放题评分。配套项目列出评分规则和评测任务，可用于复查自动评分与专家判断的差异。 [[模型](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)] [[评测代码](https://github.com/DYJG-research/TCM-RobustSDT)] [[评测数据](https://doi.org/10.6084/m9.figshare.33054974)]
 - **小道 (Dao1)** — 医哲未来人工智能研究院（IMPF-AI）开源中医大模型小道（Dao1-30b-a3b）。 [[模型](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **杏核内经推理模型** [[模型](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
-- **仲景** [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLL/ZhongJing-2-1_8b)]
+- **仲景** — 列出的两个版本都提供增量权重，需核对各自的底座。13B 页面要求先满足访问条件，较小版本链接已更新至 CMLM。 [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLM/ZhongJing-2-1_8b)]
 - **深度把脉 (DeepPulse)** — 心语心言开源中医大模型系列 DeepPulse（深度把脉）。 [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)]
-- **Releer/Traditional_Chinese_Medicine_Agent** — Hugging Face 开源的中医药智能体模型仓库（2025年9月更新），面向中医问诊与诊疗辅助任务。 [[模型](https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent)]
+- **Releer/Traditional_Chinese_Medicine_Agent** — 发布页列出中医智能体的检索和应用代码，未在文件清单中找到可独立运行的模型权重。可从此处了解项目结构。 [[模型](https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent)]
 - **DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调** — 发布者使用神农中医指令数据微调。仓库有增量权重及四个 PyTorch 分片。复现时先区分所用文件和底座，示例问答无法替代独立测评。 [[模型](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM)] [[训练数据](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
 - **TCM-m3 中医检索向量模型** — 把问题和资料编码为向量，供中医文献检索。与同一作者的重排序模型配合时，先由它找出候选段落，再对候选排序。 [[模型](https://huggingface.co/cduoduo/TCM-m3)] [[检索数据](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[排序模型](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
 - **TCM-Rerank-v2-m3 中医检索重排序** — 对问题与候选文本的相关性重新评分。可与 TCM-m3 配合比较排序前后的证据命中情况。发布页未提供完整训练细节。 [[模型](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)] [[排序数据](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[向量模型](https://huggingface.co/cduoduo/TCM-m3)]
@@ -246,7 +246,7 @@
 - **TCMConverse-14B-SFT** — 以 Qwen2.5-14B-Instruct 为底座做中医问答微调，共 8 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 [[模型](https://huggingface.co/cduoduo/TCMConverse-14B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-7B-SFT** — 以 Qwen2.5-7B-Instruct 为底座做中医问答微调，共 4 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 [[模型](https://huggingface.co/cduoduo/TCMConverse-7B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-4B-SFT** — 以 Qwen1.5-4B-Chat 为底座做中医问答微调，共 2 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 [[模型](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
-- **MedChatZH** [[medchatzh](https://huggingface.co/tyang816/medchatzh)]
+- **MedChatZH** [[medchatzh](https://huggingface.co/tyang816/MedChatZH)]
 - **TCMChat** [[TCMChat-600k](https://huggingface.co/ZJUFanLab/TCMChat-600k)]
 - **灵丹** [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)]
 - **ChatTCM全参SFT版** [[模型](https://huggingface.co/SylvanL/ChatTCM-7B-SFT)]
@@ -283,9 +283,9 @@
 <summary>数据集</summary>
 
 
-完整列表共 265 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 264 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（22） · 中药组方 / 提取物（47） · 临床结构化 / 处方（20） · 通用中文医疗（14） · 东亚传统医学（27） · 原始书籍 / 预训练语料（20） · 评测基准（47） · 考试数据集（10） · 指令/对话数据集（22） · 知识图谱（30） · 其他（4） · 语料/指令（2）
+- **分类统计**：公开资料整理（22） · 中药组方 / 提取物（46） · 临床结构化 / 处方（20） · 通用中文医疗（14） · 东亚传统医学（27） · 原始书籍 / 预训练语料（20） · 评测基准（47） · 考试数据集（10） · 指令/对话数据集（22） · 知识图谱（30） · 其他（4） · 语料/指令（2）
 
 
 </details>

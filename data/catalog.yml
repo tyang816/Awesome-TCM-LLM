@@ -3595,6 +3595,20 @@ items:
   status: published
   verified_at: '2026-12-26'
   license_note: A1C identifies this as a reformatted subset. Check the source text rights separately.
+  hf_releases:
+  - repo: FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT
+    revision: db4874ce4e322f47432fe322c558e516c5aad71e
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  - repo: A1C/TCM_Book_Corpus
+    revision: 60e7e66eace43052768e1c66732be4ec0c913364
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+  source_revision: db4874ce4e322f47432fe322c558e516c5aad71e
+  access: public-files
 - id: sylvanl-pretrain
   name: Traditional-Chinese-Medicine-Dataset-Pretrain
   summary_zh: 非网络来源高质量中医预训练数据集（约 1GB），含临床案例、名家典籍、医学百科等，99% 简体中文
@@ -3607,7 +3621,17 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: SylvanL/Traditional-Chinese-Medicine-Dataset-Pretrain
+    revision: fd01649d8e019ed2b002119e0fd74076c5f7b73d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: fd01649d8e019ed2b002119e0fd74076c5f7b73d
+  license_note: HF metadata for SylvanL/Traditional-Chinese-Medicine-Dataset-Pretrain lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: classical-tcm-canon
   name: classical-tcm-canon
   summary_zh: 主库 v1 收录 115 部中医典籍，提供 Parquet 文件。另附同一发布者的十个分类样本入口，每个页面只提供三部作品的样本，完整版需另行授权。
@@ -3665,6 +3689,16 @@ items:
   type: dataset
   status: published
   verified_at: '2026-12-26'
+  hf_releases:
+  - repo: TCMLLM/LingLan
+    revision: ce9d6819df59691b20916ac18554fec46cbf761d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-4.0
+    listing: data-files
+  source_revision: ce9d6819df59691b20916ac18554fec46cbf761d
+  license_note: HF metadata for TCMLLM/LingLan lists cc-by-4.0. Check upstream terms separately.
+  access: public-files
 - id: ds-tcm-aqa61
   name: TCM-AQA61
   type: dataset
@@ -3718,7 +3752,17 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: Monor/hwtcm
+    revision: dd9cdf56c1d7d1a5c7b17d02f3ff5b50928b3b8f
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: mit
+    listing: data-files
+  source_revision: dd9cdf56c1d7d1a5c7b17d02f3ff5b50928b3b8f
+  license_note: HF metadata for Monor/hwtcm lists mit. Check upstream terms separately.
+  access: public-files
 - id: ds-mtcmb
   name: MTCMB
   summary_zh: 中医多任务评测基准，12 个数据集、7,100 个样本，覆盖知识、推理、方剂与安全任务（Scientific Data 2026）。
@@ -3817,7 +3861,17 @@ items:
     正式发表: https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf
   type: dataset
   status: published
-  verified_at: '2026-10-29'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: timzzyus/TCM-Ladder
+    revision: 4e875657f9ff650df432427221bb4f957e30b6f0
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-4.0
+    listing: data-files
+  source_revision: 4e875657f9ff650df432427221bb4f957e30b6f0
+  license_note: HF metadata for timzzyus/TCM-Ladder lists cc-by-4.0. Check upstream terms separately.
+  access: public-files
 - id: ds-tcm-tongue
   name: TCM-Tongue
   type: dataset
@@ -3850,7 +3904,17 @@ items:
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: FreedomIntelligence/TCM-Vision-Benchmark
+    revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
+  license_note: HF metadata for FreedomIntelligence/TCM-Vision-Benchmark lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-tcmbench
   name: TCMBench
   summary_zh: 面向中医领域的综合性大模型评测基准 TCMBench（arXiv 2024）
@@ -3891,7 +3955,7 @@ items:
   name: ZhongJing-OMNI
   section: 评测基准
   title_zh: ZhongJing-OMNI 中医多模态评测（含舌诊）
-  summary_zh: ZhongJing-OMNI 中医多模态评测（含舌诊）
+  summary_zh: 中医多模态评测项目，涉及舌诊。当前文件列表只有说明或演示材料，没有可核实的完整评测集。
   tags:
   - benchmark
   - multimodal
@@ -3900,7 +3964,17 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: CMLM/ZhongJing-OMNI
+    revision: 532cdb4c26aedab99d4f64d32249c1df51e349c7
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: mit
+    listing: card-only
+  source_revision: 532cdb4c26aedab99d4f64d32249c1df51e349c7
+  license_note: HF metadata for CMLM/ZhongJing-OMNI lists mit. Check upstream terms separately.
+  access: metadata-and-examples
 - id: ds-med-exam
   name: Medical-LLMs-Chinese-Exam
   section: 考试数据集
@@ -3927,7 +4001,17 @@ items:
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: FreedomIntelligence/TCM-Text-Exams
+    revision: fb0a6e45f97cefa6e0d60b747e60a582c23d8927
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: fb0a6e45f97cefa6e0d60b747e60a582c23d8927
+  license_note: HF metadata for FreedomIntelligence/TCM-Text-Exams lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-neijing-sft
   name: neijing-sft-v1.2
   type: dataset
@@ -3941,7 +4025,16 @@ items:
   links:
     数据集: https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: zsyjsld/neijing-sft-v1.2
+    revision: 75ba812677835672720b8047b228e6443cacd49c
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+  source_revision: 75ba812677835672720b8047b228e6443cacd49c
+  license_note: HF metadata for zsyjsld/neijing-sft-v1.2 has no specific licence tag. Check upstream terms separately.
+  access: public-files
 - id: ds-baize-corpus
   name: Baize-TCM-Corpus-V3
   type: dataset
@@ -3954,7 +4047,17 @@ items:
   links:
     数据集: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
+    revision: ba442936494d1fc680e20f63940928089d7a5ce5
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: ba442936494d1fc680e20f63940928089d7a5ce5
+  license_note: HF metadata for DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3 lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-cmtmedqa
   name: CMtMedQA
   section: 指令/对话数据集
@@ -3967,7 +4070,17 @@ items:
   type: dataset
   year: 2023
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: Suprit/CMtMedQA
+    revision: 20ad72ce62bfa4ffb7a6f79740b6e42405fd195d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: mit
+    listing: data-files
+  source_revision: 20ad72ce62bfa4ffb7a6f79740b6e42405fd195d
+  license_note: HF metadata for Suprit/CMtMedQA lists mit. Check upstream terms separately.
+  access: public-files
 - id: ds-chatmed-consult
   name: ChatMed_Consult_Dataset
   section: 指令/对话数据集
@@ -3981,7 +4094,17 @@ items:
   type: dataset
   year: 2023
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: michaelwzhu/ChatMed_Consult_Dataset
+    revision: e9d27b6c92ff793d1d060acd85b956cc20350b85
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-4.0
+    listing: data-files
+  source_revision: e9d27b6c92ff793d1d060acd85b956cc20350b85
+  license_note: HF metadata for michaelwzhu/ChatMed_Consult_Dataset lists cc-by-4.0. Check upstream terms separately.
+  access: public-files
 - id: ds-medchatzh
   name: MedChatZH
   section: 指令/对话数据集
@@ -3995,7 +4118,17 @@ items:
   type: dataset
   year: 2023
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: tyang816/MedChatZH
+    revision: c3ec8b78a39f103e8b608a44d092baea00485769
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: c3ec8b78a39f103e8b608a44d092baea00485769
+  license_note: HF metadata for tyang816/MedChatZH lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-shennong
   name: ShenNong_TCM_Dataset
   section: 指令/对话数据集
@@ -4008,7 +4141,17 @@ items:
   type: dataset
   year: 2023
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: michaelwzhu/ShenNong_TCM_Dataset
+    revision: 7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718
+  license_note: HF metadata for michaelwzhu/ShenNong_TCM_Dataset lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-shizhen-sft
   name: TCM-Instruction-Tuning-ShizhenGPT
   section: 指令/对话数据集
@@ -4022,7 +4165,17 @@ items:
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT
+    revision: 718596f04350cc6c4c7735f8d62899a5a1649cb8
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 718596f04350cc6c4c7735f8d62899a5a1649cb8
+  license_note: HF metadata for FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-tcmchat-600k
   name: TCMChat-dataset-600k
   section: 指令/对话数据集
@@ -4035,7 +4188,17 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: ZJUFanLab/TCMChat-dataset-600k
+    revision: c65f284fc43d7de94ecc83e58dac0db281d73295
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: c65f284fc43d7de94ecc83e58dac0db281d73295
+  license_note: HF metadata for ZJUFanLab/TCMChat-dataset-600k lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-sylvanl-sft
   name: Traditional-Chinese-Medicine-Dataset-SFT
   section: 指令/对话数据集
@@ -4048,7 +4211,17 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: SylvanL/Traditional-Chinese-Medicine-Dataset-SFT
+    revision: 412f3ff8417bdf1d7d0e2157c4e5d2323a74b5e5
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 412f3ff8417bdf1d7d0e2157c4e5d2323a74b5e5
+  license_note: HF metadata for SylvanL/Traditional-Chinese-Medicine-Dataset-SFT lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-chp-tcm
   name: ChP-TCM
   type: dataset
@@ -4078,7 +4251,17 @@ items:
     数据集: https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC
     DOI: https://doi.org/10.5281/zenodo.21027568
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: zhangxinxin0428/TCMNSCLC
+    revision: ac7d3caebde3c3f4024f28c31b614ab9e9435380
+    checked_at: '2026-12-26'
+    gated: auto
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: ac7d3caebde3c3f4024f28c31b614ab9e9435380
+  license_note: HF metadata for zhangxinxin0428/TCMNSCLC lists apache-2.0. Check upstream terms separately.
+  access: gated
 - id: ds-opentcm-kg
   name: OpenTCM-KG
   section: 知识图谱
@@ -4262,7 +4445,24 @@ items:
     模型: https://huggingface.co/zsyjsld/Xinghe1.2-9B
     GGUF: https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: zsyjsld/Xinghe1.2-9B
+    revision: e2efac2f264a344c4f57d45853d478f958ef702f
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 1
+  - repo: zsyjsld/Xinghe1.2-9B-GGUF
+    revision: 83ebe44589a4a849a039e57b453b87d02d379ffa
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 5
+  source_revision: e2efac2f264a344c4f57d45853d478f958ef702f
+  license_note: HF metadata for zsyjsld/Xinghe1.2-9B lists apache-2.0. Check upstream terms separately.
 - id: hf-biancang
   name: BianCang
   title_zh: 扁仓 (BianCang) 系列
@@ -4276,7 +4476,22 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: QLU-NLP/BianCang-Qwen2.5-7B-Instruct
+    revision: cd3e86142ed04a6d2d40b262e8bf36c3c3b267bc
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    weight_files: 4
+  - repo: QLU-NLP/BianCang-Qwen2.5-14B-Instruct
+    revision: 78359910883acb5e87779cccf5c31bb9c63625f7
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    weight_files: 6
+  source_revision: cd3e86142ed04a6d2d40b262e8bf36c3c3b267bc
+  license_note: HF metadata for QLU-NLP/BianCang-Qwen2.5-7B-Instruct has no specific licence tag. Check upstream terms separately.
 - id: hf-chattcm
   name: ChatTCM
   title_zh: ChatTCM
@@ -4289,7 +4504,17 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: SylvanL/ChatTCM-7B-Pretrain
+    revision: a3257079370fea7ac3c7743a1490b457411d6d71
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 6
+  source_revision: a3257079370fea7ac3c7743a1490b457411d6d71
+  license_note: HF metadata for SylvanL/ChatTCM-7B-Pretrain lists apache-2.0. Check upstream terms separately.
 - id: hf-chattcm-sft
   name: ChatTCM-7B-SFT
   type: model_hf
@@ -4303,7 +4528,17 @@ items:
   links:
     模型: https://huggingface.co/SylvanL/ChatTCM-7B-SFT
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: SylvanL/ChatTCM-7B-SFT
+    revision: af1efcad5902405f98a062734ee9f1cf5b4ebebe
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 4
+  source_revision: af1efcad5902405f98a062734ee9f1cf5b4ebebe
+  license_note: HF metadata for SylvanL/ChatTCM-7B-SFT lists apache-2.0. Check upstream terms separately.
 - id: hf-lingdan
   name: Lingdan
   title_zh: 灵丹
@@ -4317,7 +4552,24 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: TCMLLM/Lingdan-13B-Base
+    revision: eba505414b932dcac1c4060c4dd08fe14b7ca759
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 3
+  - repo: TCMLLM/Lingdan-13B-PR
+    revision: cc7e1c0fd159b5e143cd9f46c3b9fa34f12662fd
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 3
+  source_revision: eba505414b932dcac1c4060c4dd08fe14b7ca759
+  license_note: HF metadata for TCMLLM/Lingdan-13B-Base lists apache-2.0. Check upstream terms separately.
 - id: hf-shennong
   name: ShenNong-TCM-LLM
   title_zh: 神农
@@ -4330,7 +4582,17 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: michaelwzhu/ShenNong-TCM-LLM
+    revision: e2c08ef328a1b965ac7058cb60f44479e5e732ef
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: adapter
+    weight_files: 1
+  source_revision: e2c08ef328a1b965ac7058cb60f44479e5e732ef
+  license_note: HF metadata for michaelwzhu/ShenNong-TCM-LLM lists apache-2.0. Check upstream terms separately.
 - id: hf-shizhengpt
   name: ShizhenGPT
   title_zh: ShizhenGPT 系列
@@ -4347,7 +4609,45 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: FreedomIntelligence/ShizhenGPT-7B-LLM
+    revision: e6b41ad7a2badb3754ca1f86d6941de77c367847
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 4
+  - repo: FreedomIntelligence/ShizhenGPT-7B-VL
+    revision: f3a2f0985690c69f2cf60aca49f180c1da783541
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 4
+  - repo: FreedomIntelligence/ShizhenGPT-7B-Omni
+    revision: eba6bb64df2712c856a4b905e4fa4835eb558e4d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 4
+  - repo: FreedomIntelligence/ShizhenGPT-32B-LLM
+    revision: 770d87629a28661e9416de28e94d6ff96479f954
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 14
+  - repo: FreedomIntelligence/ShizhenGPT-32B-VL
+    revision: c31c8dc075f0dd8c6eaa53f51406a6b42357595c
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 14
+  source_revision: e6b41ad7a2badb3754ca1f86d6941de77c367847
+  license_note: HF metadata for FreedomIntelligence/ShizhenGPT-7B-LLM lists apache-2.0. Check upstream terms separately.
 - id: hf-tcmchat
   name: TCMChat
   title_zh: TCMChat
@@ -4360,13 +4660,23 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: ZJUFanLab/TCMChat-600k
+    revision: fe48b0658edca575ffac004d7de18b9883a8d59d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 4
+  source_revision: fe48b0658edca575ffac004d7de18b9883a8d59d
+  license_note: HF metadata for ZJUFanLab/TCMChat-600k lists apache-2.0. Check upstream terms separately.
 - id: hf-zhongjing
   name: ZhongJing
   title_zh: 仲景
   links:
     ZhongjingGPT1_13B: https://huggingface.co/CMLM/ZhongjingGPT1_13B
-    ZhongJing-2-1.8B: https://huggingface.co/CMLL/ZhongJing-2-1_8b
+    ZhongJing-2-1.8B: https://huggingface.co/CMLM/ZhongJing-2-1_8b
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2026
@@ -4374,12 +4684,30 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: CMLM/ZhongjingGPT1_13B
+    revision: 305d040d71bb401682c3464339f3d2bed8733d91
+    checked_at: '2026-12-26'
+    gated: auto
+    declared_license: other
+    listing: adapter
+    weight_files: 1
+  - repo: CMLM/ZhongJing-2-1_8b
+    revision: 4174d2755677b5fb3f9339ba6a31cb31d8f4052e
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: other
+    listing: adapter
+    weight_files: 1
+  source_revision: 305d040d71bb401682c3464339f3d2bed8733d91
+  license_note: HF metadata for CMLM/ZhongjingGPT1_13B lists other. Check upstream terms separately.
+  summary_zh: 列出的两个版本都提供增量权重，需核对各自的底座。13B 页面要求先满足访问条件，较小版本链接已更新至 CMLM。
 - id: hf-medchatzh
   name: medchatzh
   title_zh: MedChatZH
   links:
-    medchatzh: https://huggingface.co/tyang816/medchatzh
+    medchatzh: https://huggingface.co/tyang816/MedChatZH
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2024
@@ -4387,7 +4715,17 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: tyang816/MedChatZH
+    revision: 7f285beb0fdceb2c7358e1a27d43b1277c35d2ab
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 2
+  source_revision: 7f285beb0fdceb2c7358e1a27d43b1277c35d2ab
+  license_note: HF metadata for tyang816/MedChatZH lists apache-2.0. Check upstream terms separately.
 - id: hf-baize
   name: 白泽 (Baize)
   type: model_hf
@@ -4401,7 +4739,24 @@ items:
     模型: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model
     8B-16bit: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model
+    revision: 7520dc083543cc1eab851cfed61e70d0a89df03e
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 1
+  - repo: DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit
+    revision: 37b71b7aa8ff309b148fccd8803028b7b3a435f8
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 4
+  source_revision: 7520dc083543cc1eab851cfed61e70d0a89df03e
+  license_note: HF metadata for DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model lists apache-2.0. Check upstream terms separately.
 - id: pcdh-tcm
   name: Patient-Conditioned Dual Hypergraph Reasoning
   year: 2026
@@ -5063,7 +5418,17 @@ items:
     代码: https://github.com/FreedomIntelligence/CMB
     数据集: https://huggingface.co/datasets/FreedomIntelligence/CMB
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: FreedomIntelligence/CMB
+    revision: 935fbc09edf1303d89872b21265ff597f426ac0d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 935fbc09edf1303d89872b21265ff597f426ac0d
+  license_note: HF metadata for FreedomIntelligence/CMB lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-cmexam
   name: CMExam
   type: dataset
@@ -5097,7 +5462,17 @@ items:
     代码: https://github.com/FreedomIntelligence/Huatuo-26M
     数据集: https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: FreedomIntelligence/Huatuo26M-Lite
+    revision: 90ce61699e90568db82cdce4c4035c6918d70aa6
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 90ce61699e90568db82cdce4c4035c6918d70aa6
+  license_note: HF metadata for FreedomIntelligence/Huatuo26M-Lite lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-promptcblue
   name: PromptCBLUE
   type: dataset
@@ -5127,7 +5502,17 @@ items:
     数据集: https://huggingface.co/datasets/Flmc/DISC-Med-SFT
     论文: https://arxiv.org/abs/2308.14346
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: Flmc/DISC-Med-SFT
+    revision: b10eedfc23530ebe257a149b00db73c4162fbfc3
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: b10eedfc23530ebe257a149b00db73c4162fbfc3
+  license_note: HF metadata for Flmc/DISC-Med-SFT lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-qilin-chimed
   name: ChiMed (Qilin)
   type: dataset
@@ -5144,7 +5529,16 @@ items:
     数据集: https://huggingface.co/datasets/williamliu/ChiMed
     论文: https://arxiv.org/abs/2310.09089
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: williamliu/ChiMed
+    revision: 20f291da49b68fe6579fa3383ac3634f7b74d11f
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+  source_revision: 20f291da49b68fe6579fa3383ac3634f7b74d11f
+  license_note: HF metadata for williamliu/ChiMed has no specific licence tag. Check upstream terms separately.
+  access: public-files
 - id: ds-cmedqa
   name: cMedQA
   type: dataset
@@ -5299,7 +5693,17 @@ items:
   links:
     数据集: https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: cnupo23/korean-medicine-embedding-dataset
+    revision: 8fa43049611a0e5010816c0059068def4f03b745
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 8fa43049611a0e5010816c0059068def4f03b745
+  license_note: HF metadata for cnupo23/korean-medicine-embedding-dataset lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-oasis-kiom
   name: OASIS (KIOM)
   type: dataset
@@ -7178,7 +7582,17 @@ items:
   orgs:
   - 普渡大学
   status: published
-  verified_at: '2026-12-02'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: EWAN921/Acu361
+    revision: db780cded6aac1a26455e6043875caf1064a2400
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-sa-4.0
+    listing: data-files
+  source_revision: db780cded6aac1a26455e6043875caf1064a2400
+  license_note: HF metadata for EWAN921/Acu361 lists cc-by-sa-4.0. Check upstream terms separately.
+  access: public-files
 - id: ds-gbt-15657
   name: GB/T 15657-2021
   type: dataset
@@ -9525,10 +9939,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/GancaoDoctorAI/gancao-tcm-instruct
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - GancaoDoctorAI
+  hf_releases:
+  - repo: GancaoDoctorAI/gancao-tcm-instruct
+    revision: 38f42347a88a67ec67cff65cb0e4f6e774ad6d9b
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: other
+    listing: data-files
+  source_revision: 38f42347a88a67ec67cff65cb0e4f6e774ad6d9b
+  license_note: HF metadata for GancaoDoctorAI/gancao-tcm-instruct lists other. Check upstream terms separately.
+  access: public-files
 - id: ds-tricmdf-acupuncture
   name: TriCM-DF Acupuncture Corpus
   type: dataset
@@ -9541,10 +9965,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/Shutcm-TCME/TriCMDF
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - Shutcm-TCME
+  hf_releases:
+  - repo: Shutcm-TCME/TriCMDF
+    revision: 30b1137cebb50f206d402972c90ef7ea43fcea5c
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-nc-4.0
+    listing: data-files
+  source_revision: 30b1137cebb50f206d402972c90ef7ea43fcea5c
+  license_note: HF metadata for Shutcm-TCME/TriCMDF lists cc-by-nc-4.0. Check upstream terms separately.
+  access: public-files
 - id: ds-tcm-classics-clauses
   name: tc_medical_base
   type: dataset
@@ -9558,10 +9992,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/huckiyang/tc_medical_base
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - huckiyang
+  hf_releases:
+  - repo: huckiyang/tc_medical_base
+    revision: 634fed80112bcd351394346fa7d5d0c87244bcb5
+    checked_at: '2026-12-26'
+    gated: manual
+    declared_license: mit
+    listing: data-files
+  source_revision: 634fed80112bcd351394346fa7d5d0c87244bcb5
+  license_note: HF metadata for huckiyang/tc_medical_base lists mit. Check upstream terms separately.
+  access: gated
 - id: ds-famous-old-tcm-cases
   name: Famous Old TCM Doctors Cases
   type: dataset
@@ -9575,10 +10019,19 @@ items:
   links:
     数据集: https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - TCMLM
+  hf_releases:
+  - repo: TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors
+    revision: 57d088e30e780ba76b651a6807e23a15fd418027
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+  source_revision: 57d088e30e780ba76b651a6807e23a15fd418027
+  license_note: HF metadata for TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors has no specific licence tag. Check upstream terms separately.
+  access: public-files
 - id: ds-tcmle
   name: TCMLE
   type: dataset
@@ -9590,10 +10043,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/Bolin97/TCMLE
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - Bolin97
+  hf_releases:
+  - repo: Bolin97/TCMLE
+    revision: 39e92cda586860c29a0ee00e4e29e15aedabb359
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 39e92cda586860c29a0ee00e4e29e15aedabb359
+  license_note: HF metadata for Bolin97/TCMLE lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-pharmacist-tcm-2023
   name: 2023 Pharmacist Licensure Examination TCM Track
   type: dataset
@@ -9606,10 +10069,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - FreedomIntelligence
+  hf_releases:
+  - repo: FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track
+    revision: db2c21846d0eccae8e9c331be3d434099d4e501d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: db2c21846d0eccae8e9c331be3d434099d4e501d
+  license_note: HF metadata for FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-tw-moe-tcm-mcq
   name: Taiwan TCM Examination MCQ
   type: dataset
@@ -9622,10 +10095,19 @@ items:
   links:
     数据集: https://huggingface.co/datasets/Liavan/Traditional-Chinese-Medicine-Multiple_choice_question
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - Liavan
+  hf_releases:
+  - repo: Liavan/Traditional-Chinese-Medicine-Multiple_choice_question
+    revision: b259f647616365baa17bfde6dc1bf9761d4f9f65
+    checked_at: '2026-12-26'
+    gated: false
+    listing: data-files
+  source_revision: b259f647616365baa17bfde6dc1bf9761d4f9f65
+  license_note: HF metadata for Liavan/Traditional-Chinese-Medicine-Multiple_choice_question has no specific licence tag. Check upstream terms separately.
+  access: public-files
 - id: ds-jtb-tw-tcm-exam
   name: JTB Taiwan TCM Exam Questions
   type: dataset
@@ -9638,10 +10120,19 @@ items:
   links:
     数据集: https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - JTB Tech
+  hf_releases:
+  - repo: JTBTechnology/tcm_exam_questions
+    revision: a46f0a86d6b36f06a4782547ee988232526ca3bd
+    checked_at: '2026-12-26'
+    gated: auto
+    listing: data-files
+  source_revision: a46f0a86d6b36f06a4782547ee988232526ca3bd
+  license_note: HF metadata for JTBTechnology/tcm_exam_questions has no specific licence tag. Check upstream terms separately.
+  access: gated
 - id: ds-cmmlu-tcm
   name: CMMLU Traditional Chinese Medicine
   type: dataset
@@ -9653,10 +10144,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - shuyuej
+  hf_releases:
+  - repo: shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark
+    revision: 0008b9c567ed5c81f5c855312fe32abb07ea1742
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 0008b9c567ed5c81f5c855312fe32abb07ea1742
+  license_note: HF metadata for shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-tcm-drug-name-overrely
   name: Chinese Drug Name Overreliance Set
   type: dataset
@@ -9669,10 +10170,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/med-llm/tcm-llm-overrely-on-names
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - med-llm
+  hf_releases:
+  - repo: med-llm/tcm-llm-overrely-on-names
+    revision: 6807c381b039bb3fdf1a0b2686ad9aa07191e336
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: mit
+    listing: data-files
+  source_revision: 6807c381b039bb3fdf1a0b2686ad9aa07191e336
+  license_note: HF metadata for med-llm/tcm-llm-overrely-on-names lists mit. Check upstream terms separately.
+  access: public-files
 - id: ds-tongue-color-cls
   name: TongueProjectTCM Color Classification
   type: dataset
@@ -9685,10 +10196,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/TongueProjectTCM/color-classification-opensource
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - TongueProjectTCM
+  hf_releases:
+  - repo: TongueProjectTCM/color-classification-opensource
+    revision: deea1723a21186cd16492b6be1f39d13c82bda02
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: mit
+    listing: data-files
+  source_revision: deea1723a21186cd16492b6be1f39d13c82bda02
+  license_note: HF metadata for TongueProjectTCM/color-classification-opensource lists mit. Check upstream terms separately.
+  access: public-files
 - id: ds-tcm19w-sft-part
   name: TCM_19W_DataSet-SFT (part)
   type: dataset
@@ -9700,25 +10221,37 @@ items:
   links:
     数据集: https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - cduoduo
+  hf_releases:
+  - repo: cduoduo/TCM_19W_DataSet-SFT
+    revision: ce24eb8819aa86316ae70e398864fd16d7c8a817
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: ce24eb8819aa86316ae70e398864fd16d7c8a817
+  license_note: HF metadata for cduoduo/TCM_19W_DataSet-SFT lists apache-2.0. Check upstream terms separately.
+  access: sample
 - id: ds-tw-tcm-cot
   name: tw-tcm
   type: dataset
   year: 2025
   section: 指令/对话数据集
-  summary_zh: minyichen/tw-tcm 的数据卡给出 8145 条训练样本，字段包括 question、answer、source 和 think。
+  summary_zh: 早期资料列有 8,145 条训练样本。此次公开访问返回 401，目前无法确认可用性、内容和许可。
   tags:
   - sft
   links:
     数据集: https://huggingface.co/datasets/minyichen/tw-tcm
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - minyichen
+  access: check-provider
+  license_note: The public metadata request returned HTTP 401. Current licensing and file availability could not be verified.
 - id: ds-tcm-humanities-mcq
   name: TCM Humanities MCQ
   type: dataset
@@ -9731,10 +10264,20 @@ items:
   links:
     数据集: https://huggingface.co/datasets/TCMLM/TCM_Humanities
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Hugging Face
   orgs:
   - TCMLM
+  hf_releases:
+  - repo: TCMLM/TCM_Humanities
+    revision: 3bfda762865f4e93d3f1aa3cd9d3c8bd16c5776a
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: mit
+    listing: data-files
+  source_revision: 3bfda762865f4e93d3f1aa3cd9d3c8bd16c5776a
+  license_note: HF metadata for TCMLM/TCM_Humanities lists mit. Check upstream terms separately.
+  access: public-files
 - id: ds-tcm-formula-names
   name: Cross-linguistic TCM Formula Names
   type: dataset
@@ -11227,9 +11770,19 @@ items:
   links:
     数据集: https://huggingface.co/datasets/Monor/hwtcm-sft-v1
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   orgs:
   - Haiwei AI Team
+  hf_releases:
+  - repo: Monor/hwtcm-sft-v1
+    revision: a508560de1e51a16252b3a5a044b5b73473a8560
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: a508560de1e51a16252b3a5a044b5b73473a8560
+  license_note: HF metadata for Monor/hwtcm-sft-v1 lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-hwtcm-r1-distill
   name: hwtcm-deepseek-r1-distill-data
   type: dataset
@@ -11242,9 +11795,19 @@ items:
   links:
     数据集: https://huggingface.co/datasets/Monor/hwtcm-deepseek-r1-distill-data
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   orgs:
   - Haiwei AI Team
+  hf_releases:
+  - repo: Monor/hwtcm-deepseek-r1-distill-data
+    revision: e2f47e3224b61570e29b800907ca818cc1959625
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: e2f47e3224b61570e29b800907ca818cc1959625
+  license_note: HF metadata for Monor/hwtcm-deepseek-r1-distill-data lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: pulse-smartphone-impedance
   name: 穴位皮肤阻抗的手机脉诊
   type: resource
@@ -12352,7 +12915,17 @@ items:
   links:
     数据集: https://huggingface.co/datasets/XiaoEnn/Syndrome_Differentiation_NK_test
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: XiaoEnn/Syndrome_Differentiation_NK_test
+    revision: a8cddf74010d7c7cb2566d92dc0c984d7396787a
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: a8cddf74010d7c7cb2566d92dc0c984d7396787a
+  license_note: HF metadata for XiaoEnn/Syndrome_Differentiation_NK_test lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: tcmm-db
   name: TCMM 中药现代化统一数据库
   type: resource
@@ -21102,7 +21675,17 @@ items:
   links:
     数据: https://huggingface.co/datasets/f-galkin/DragonTCM
   status: published
-  verified_at: '2026-11-10'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: f-galkin/DragonTCM
+    revision: 57e19c6bb7aaf62feacbba97aa84d9baecd05582
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-nc-4.0
+    listing: data-files
+  source_revision: 57e19c6bb7aaf62feacbba97aa84d9baecd05582
+  license_note: HF metadata for f-galkin/DragonTCM lists cc-by-nc-4.0. Check upstream terms separately.
+  access: public-files
 - id: ds-polyglot-medicine-kg
   name: Polyglot Asian Medicine Knowledge Graph
   type: dataset
@@ -26077,7 +26660,7 @@ items:
   doi: 10.5281/zenodo.23681367
   orgs:
   - 天津中医药大学海河实验室
-  summary_zh: tcmnetpharma 运行时数据集（TCMNP v1.3.0）。Zenodo 官方记录页写明 Published October 27, 2026，Version 1.3.0，作者为 Zheng, JianXiao，所属 Haihe Laboratory of Modern Chinese Medicine, Tianjin University of Traditional Chinese Medicine。页面与 DataCite（Issued 2026-10-27，DOI 10.5281/zenodo.23681367）写明：数据版本 TCMNP_1.3.0（2026-10-21）提供供 R 包 tcmnetpharma 使用的 19 个 Apache Parquet 表；整合 TCMSP、HERB 2.0、BATMAN-TCM 2.0、ETCM2、ChEMBL 37、STRING 12、TRRUST v2、Open Targets Platform 25.06 与 SymMap V2，并以 2025 年版《中国药典》作为命名与性味归经参照但不重分发。标准药材–分子–靶点宽表为 16,269,134 行、33 列。许可为 CC BY-NC-SA 4.0。该记录是已有上游库的新汇编运行时数据集，不是目录中某一已有数据集的版本更新。本次用 webFetch 打开了 Zenodo 一手落地页，并用 DataCite API 与 Hugging Face 镜像页核验。
+  summary_zh: TCMNP 供 tcmnetpharma 使用。两个 Zenodo 存档都写作 v1.3.0，分别对应 19 张表，但镜像的文件标识不完全相同。引用时请写明所用版本 DOI，另核上游条款。
   tags:
   - herbal
   - database
@@ -26087,8 +26670,21 @@ items:
     DOI: https://doi.org/10.5281/zenodo.23681367
     Hugging Face: https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data
     GitHub: https://github.com/271705024/tcmnetpharma
+    另一次存档: https://zenodo.org/records/23974983
+    另一镜像: https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data
+    revision: a967fb3de536cd728a9f800eda29d0f88e6a4dcc
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-nc-sa-4.0
+    listing: data-files
+  source_revision: a967fb3de536cd728a9f800eda29d0f88e6a4dcc
+  license_note: Both Zenodo deposits list CC BY-NC-SA 4.0. The HF mirrors use different licence tags. Verify the deposit and upstream terms.
+  access: public-files
+  concept_doi: 10.5281/zenodo.23681366
 - id: hf-deeppulse
   name: 深度把脉 (DeepPulse)
   type: model_hf
@@ -26105,7 +26701,24 @@ items:
     Instruct: https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1
     Thinking: https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1
   status: published
-  verified_at: '2026-11-28'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: PneumaAI/DeepPulse-80B-Instruct-V0.1
+    revision: d042a278557ea3d84512cf39043c4defe4a42e39
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 40
+  - repo: PneumaAI/DeepPulse-80B-Thinking-V0.1
+    revision: af26eafbce9fbfd9ff0e6c10f2cf61a1ebb586ce
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: weights
+    weight_files: 40
+  source_revision: d042a278557ea3d84512cf39043c4defe4a42e39
+  license_note: HF metadata for PneumaAI/DeepPulse-80B-Instruct-V0.1 lists apache-2.0. Check upstream terms separately.
 - id: news-202602-shaanxi-qinyao-mingfang
   name: 陕西省药监局、科技厅、医保局、中医药管理局印发《关于开展首批陕西省医疗机构中药制剂“秦药名方”遴选工作的通知》（陕药监函〔2026〕74号）
   type: news
@@ -26927,7 +27540,16 @@ items:
     模型: https://huggingface.co/CMLM/Dao1-30b-a3b
     DOI: https://doi.org/10.57967/hf/7969
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  hf_releases:
+  - repo: CMLM/Dao1-30b-a3b
+    revision: 931d85072cd42c9e002ff69eb5dc1a2adbe3dca3
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    weight_files: 13
+  source_revision: 931d85072cd42c9e002ff69eb5dc1a2adbe3dca3
+  license_note: HF metadata for CMLM/Dao1-30b-a3b has no specific licence tag. Check upstream terms separately.
 - id: ds-tcm-evibase
   name: TCM-EviBase
   type: dataset
@@ -33111,12 +33733,21 @@ items:
   links:
     模型: https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2025.09.07
   orgs:
   - Releer
   section: Hugging Face 开源模型（精选）
-  summary_zh: Hugging Face 开源的中医药智能体模型仓库（2025年9月更新），面向中医问诊与诊疗辅助任务。
+  summary_zh: 发布页列出中医智能体的检索和应用代码，未在文件清单中找到可独立运行的模型权重。可从此处了解项目结构。
+  hf_releases:
+  - repo: Releer/Traditional_Chinese_Medicine_Agent
+    revision: d7c8d36c0ee776baae9670aab94e4639b6b7d056
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: project
+  source_revision: d7c8d36c0ee776baae9670aab94e4639b6b7d056
+  license_note: HF metadata for Releer/Traditional_Chinese_Medicine_Agent lists apache-2.0. Check upstream terms separately.
 - id: ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b
   name: Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da
   type: dataset
@@ -33127,13 +33758,27 @@ items:
   - herb
   links:
     数据集: https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da
+    Zenodo: https://zenodo.org/records/23974983
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2026.12.04
   orgs:
   - Zenodo-ML
   summary_zh: TCMNetPharma（TCMNP v1.3.0）多源中医药网络药理学运行时数据集，发布于 Hugging Face（2026年12月），涵盖中药成分、靶点与通路关联数据。
   section: 中药组方 / 提取物
+  hf_releases:
+  - repo: Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da
+    revision: 45d3db90121e954baa46714a4cc51d83d399092c
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: other
+    listing: data-files
+  source_revision: 45d3db90121e954baa46714a4cc51d83d399092c
+  license_note: Both Zenodo deposits list CC BY-NC-SA 4.0. The HF mirrors use different licence tags. Verify the deposit and upstream terms.
+  access: public-files
+  concept_doi: 10.5281/zenodo.23681366
+  same_dataset_as: ds-tcmnp
+  doi: 10.5281/zenodo.23974983
 - id: ds-xsw22-traditional-chinese-medicine-dataset-pretr-2026-67a6c607
   name: xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain
   type: dataset
@@ -33144,12 +33789,22 @@ items:
   links:
     数据集: https://huggingface.co/datasets/xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2026.06.10
   orgs:
   - xsw22
   summary_zh: 面向大语言模型预训练的中医药中文语料数据集，发布于 Hugging Face（2026年6月）。
   section: 原始书籍 / 预训练语料
+  hf_releases:
+  - repo: xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain
+    revision: f0ec4cbd805c8c3ed3d928377de12e8efe7480b9
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: f0ec4cbd805c8c3ed3d928377de12e8efe7480b9
+  license_note: HF metadata for xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-xihao1-traditional-chinese-medicine-knowledge-2025-1f0cb393
   name: xihao1/Traditional-Chinese-Medicine-Knowledge
   type: dataset
@@ -33160,12 +33815,22 @@ items:
   links:
     数据集: https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2025.07.11
   orgs:
   - xihao1
   summary_zh: 整理自中医药基础理论与临床知识的结构化中医知识数据集，发布于 Hugging Face（2025年7月）。
   section: 公开资料整理
+  hf_releases:
+  - repo: xihao1/Traditional-Chinese-Medicine-Knowledge
+    revision: 4cb67c9a1fa825d4d16b3c3a2e51afb69bb1f173
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 4cb67c9a1fa825d4d16b3c3a2e51afb69bb1f173
+  license_note: HF metadata for xihao1/Traditional-Chinese-Medicine-Knowledge lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-lynricsy-traditionalchinesemedicine-benchmark-2025-aae872ba
   name: Lynricsy/TraditionalChineseMedicine-Benchmark
   type: dataset
@@ -33177,12 +33842,22 @@ items:
   links:
     数据集: https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2025.07.04
   orgs:
   - Lynricsy
-  summary_zh: 中医药考试与专业能力评测基准数据集，发布于 Hugging Face（2025年7月），可用于评估大模型中医知识掌握水平。
+  summary_zh: 中医药评测项目。当前文件列表只有说明或演示材料，没有可核实的完整评测集。
   section: 评测基准
+  hf_releases:
+  - repo: Lynricsy/TraditionalChineseMedicine-Benchmark
+    revision: 38da87cf971588d886c608feefc94c8bb4a6867b
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: gpl-3.0
+    listing: card-only
+  source_revision: 38da87cf971588d886c608feefc94c8bb4a6867b
+  license_note: HF metadata for Lynricsy/TraditionalChineseMedicine-Benchmark lists gpl-3.0. Check upstream terms separately.
+  access: metadata-and-examples
 - id: ds-sylvanl-traditional-chinese-medicine-exam-2024-84b5fa10
   name: SylvanL/Traditional-Chinese-Medicine-Exam
   type: dataset
@@ -33193,12 +33868,22 @@ items:
   links:
     数据集: https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Exam
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2024.10.25
   orgs:
   - SylvanL
   summary_zh: 中医执业与专业考试题库数据集，发布于 Hugging Face（2024年10月），适用于中医药问答微调与考试评测。
   section: 考试数据集
+  hf_releases:
+  - repo: SylvanL/Traditional-Chinese-Medicine-Exam
+    revision: a55fa3a503369e1df6034c5e1ee80dab9fb6f3f9
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: a55fa3a503369e1df6034c5e1ee80dab9fb6f3f9
+  license_note: HF metadata for SylvanL/Traditional-Chinese-Medicine-Exam lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: ds-baai-industrycorpus2-medicine-health-psychology-2024-8156cad3
   name: BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine
   type: dataset
@@ -33210,12 +33895,22 @@ items:
   links:
     数据集: https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2024.09.15
   orgs:
   - 北京智源人工智能研究院（BAAI）
   summary_zh: 北京智源人工智能研究院（BAAI）IndustryCorpus2 行业语料库中的中医药专题子集（2024年9月发布），适用于中医药大模型预训练与领域适应。
   section: 原始书籍 / 预训练语料
+  hf_releases:
+  - repo: BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine
+    revision: 3e33f3b2c97b0f6540482c32a779b66478e939ec
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: apache-2.0
+    listing: data-files
+  source_revision: 3e33f3b2c97b0f6540482c32a779b66478e939ec
+  license_note: HF metadata for BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine lists apache-2.0. Check upstream terms separately.
+  access: public-files
 - id: hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a
   name: Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029
   type: model_hf
@@ -33227,12 +33922,21 @@ items:
   links:
     模型: https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-26'
   date: 2026.11.17
   orgs:
   - Xxiao2023
   section: Hugging Face 开源模型（精选）
   summary_zh: 基于 Qwen3.5-9B-Instruct 面向中医药领域继续预训练（CPT）的开源中医大模型（2026年11月发布）。
+  hf_releases:
+  - repo: Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029
+    revision: 7c660c1793e1811a68bb2af4b121c442476af171
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    weight_files: 4
+  source_revision: 7c660c1793e1811a68bb2af4b121c442476af171
+  license_note: HF metadata for Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029 has no specific licence tag. Check upstream terms separately.
 - id: repo-kiang-tcml-2020-cdb6ca77
   name: kiang/tcml
   type: dataset
@@ -35001,6 +35705,14 @@ items:
     数据集: https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1
   status: published
   verified_at: '2026-12-26'
+  hf_releases:
+  - repo: agent-embassy/mlec-qa-tcm-checked-answers-slice-1
+    revision: 26463d80453a1ffeb5304e2b672dd41f67e1bc74
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: mit
+    listing: data-files
+  access: public-files
 - id: ds-open-crc-tcm
   name: Open-CRC-TCM 结直肠癌中医多模态研究资料
   type: dataset
@@ -35021,6 +35733,14 @@ items:
     数据集: https://huggingface.co/datasets/huangrende/Open-CRC-TCM
   status: published
   verified_at: '2026-12-26'
+  hf_releases:
+  - repo: huangrende/Open-CRC-TCM
+    revision: e786fbb6ee711c73e5a7347d5d43dac4a80139d7
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: other
+    listing: data-files
+  access: check-provider
 - id: ds-tcmlens-classics-editions
   name: TCMLens 中医古籍版本目录
   type: dataset
@@ -35040,6 +35760,14 @@ items:
     数据集: https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions
   status: published
   verified_at: '2026-12-26'
+  hf_releases:
+  - repo: TCMLens/chinese-medical-classics-editions
+    revision: 07d945db63095435f80aa1e53098554c7d572c4d
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc0-1.0
+    listing: data-files
+  access: public-files
 - id: ds-shizhengpt-derived-kb
   name: ShizhenGPT 语料的第三方检索索引
   type: dataset
@@ -35060,6 +35788,14 @@ items:
     数据集: https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt
   status: published
   verified_at: '2026-12-26'
+  hf_releases:
+  - repo: wulezhi/tcm-kb-shizhengpt
+    revision: 3bb655ac777eacb675c60349ae6078e57175f53f
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: other
+    listing: data-files
+  access: public-files
 - id: ds-tcmindex-hub
   name: TCM Index 中医药专题资料导航
   type: dataset
@@ -35079,6 +35815,14 @@ items:
     数据集: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
   status: published
   verified_at: '2026-12-26'
+  hf_releases:
+  - repo: TCMINDEX/Tcm-Index-Hub
+    revision: feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9
+    checked_at: '2026-12-26'
+    gated: false
+    declared_license: cc-by-4.0
+    listing: data-files
+  access: public-files
 - id: repo-lingshu-smart-link
   name: 灵枢智联多模态中医智能体
   type: resource

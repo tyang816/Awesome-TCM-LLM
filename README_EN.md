@@ -2,13 +2,13 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,455 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
+**2,454 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
 | **Research** | [Papers and tools 726](wiki/Papers.md) · [Surveys 214](wiki/Surveys.md) · [With code 53](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 265](wiki/Datasets.md) · [Versions and access 57](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 132](wiki/Models.md) · [TCM checkpoints 21](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Datasets** | [All datasets 264](wiki/Datasets.md) · [Versions and access 110](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Models** | [Models and products 132](wiki/Models.md) · [TCM checkpoints 36](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 534](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
@@ -234,9 +234,9 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **TCM-RM-Qwen3-8B reward model** — This Qwen3-8B reward model scores open-ended TCM-RobustSDT criteria without expert reference answers. The project documents the scoring rubrics. [[Model](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)] [[Evaluation code](https://github.com/DYJG-research/TCM-RobustSDT)] [[Evaluation set](https://doi.org/10.6084/m9.figshare.33054974)]
 - **Dao1 (小道)** — Open Traditional Chinese Medicine large model Dao1-30b-a3b (Chinese name 小道, English name Tao) from the Institute of Medical Philosophy & Future AI (IMPF-AI). [[Model](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **Xinghe** — Xinghe Neijing reasoning model weights. [[Model](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
-- **ZhongJing** — ZhongJing GPT weights. [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLL/ZhongJing-2-1_8b)]
+- **ZhongJing** — Both listings contain adapter weights. Check each base model separately. The 13B repository requires access steps. The smaller variant has moved to CMLM. [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLM/ZhongJing-2-1_8b)]
 - **DeepPulse (深度把脉)** — Open-source Traditional Chinese Medicine large-model series from 心语心言 (PneumaAI). The official Hugging Face model pages and README files for PneumaAI/DeepPulse-80B-Instruct-V0. [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)]
-- **Releer/Traditional_Chinese_Medicine_Agent** — Open-source Traditional Chinese Medicine agent model repository on Hugging Face (updated Sep 2025) for TCM consultation and assistance. [[Model](https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent)]
+- **Releer/Traditional_Chinese_Medicine_Agent** — The repository lists retrieval and application code for a Chinese medicine agent. No standalone model weights were identified in the file listing. [[Model](https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent)]
 - **DeepSeek-R1-Distill-Qwen-7B with ShenNong instruction data** — The author reports fine-tuning with ShenNong. The repository lists adapter files and four PyTorch shards. The illustrated examples are not an independent evaluation. [[Model](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM)] [[Training data](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
 - **TCM-m3 retrieval encoder** — This encoder supports first-stage retrieval of TCM passages. The same publisher provides a separate reranker for the retrieved shortlist. [[Model](https://huggingface.co/cduoduo/TCM-m3)] [[Retrieval data](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[Reranker](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
 - **TCM-Rerank-v2-m3** — This model reorders retrieved TCM passages. Compare results before and after reranking the TCM-m3 shortlist. Training details on the model card are sparse. [[Model](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)] [[Reranking data](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[Encoder](https://huggingface.co/cduoduo/TCM-m3)]
@@ -246,7 +246,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **TCMConverse-14B-SFT** — Qwen2.5-14B-Instruct fine-tuned for TCM conversations, with 8 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly. [[Model](https://huggingface.co/cduoduo/TCMConverse-14B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-7B-SFT** — Qwen2.5-7B-Instruct fine-tuned for TCM conversations, with 4 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly. [[Model](https://huggingface.co/cduoduo/TCMConverse-7B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-4B-SFT** — Qwen1.5-4B-Chat fine-tuned for TCM conversations, with 2 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly. [[Model](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
-- **medchatzh** — MedChatZH weights. [[medchatzh](https://huggingface.co/tyang816/medchatzh)]
+- **medchatzh** — MedChatZH weights. [[medchatzh](https://huggingface.co/tyang816/MedChatZH)]
 - **TCMChat** — TCMChat weights. [[TCMChat-600k](https://huggingface.co/ZJUFanLab/TCMChat-600k)]
 - **Lingdan** — Lingdan / TCMLLM weights. [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)]
 - **ChatTCM-7B-SFT** — ChatTCM full-parameter SFT checkpoint. [[Model](https://huggingface.co/SylvanL/ChatTCM-7B-SFT)]
@@ -283,9 +283,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 265 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 264 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (22) · Formula / extract databases (47) · Clinical structured / prescription sets (20) · General Chinese medical data (14) · East Asian traditional medicine (27) · Books / pretraining corpora (20) · Benchmarks (47) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (30) · Other (4) · Retrieval training corpora (2)
+- **By category**: Curated lists (22) · Formula / extract databases (46) · Clinical structured / prescription sets (20) · General Chinese medical data (14) · East Asian traditional medicine (27) · Books / pretraining corpora (20) · Benchmarks (47) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (30) · Other (4) · Retrieval training corpora (2)
 
 
 </details>

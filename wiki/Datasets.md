@@ -37,7 +37,6 @@
 
 ## 中药组方 / 提取物
 
-- **Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da** — TCMNetPharma（TCMNP v1.3.0）多源中医药网络药理学运行时数据集，发布于 Hugging Face（2026年12月），涵盖中药成分、靶点与通路关联数据。 [[数据集](https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da)]
 - **中药扰动转录组图谱** — 汇集公开库中的中药处理转录组，用于解释中药干预的分子机制。 [[论文](https://doi.org/10.1038/s41597-026-06988-9)]
 - **中药化学成分毒性实验库** — 从公开毒理学文献整理的中药化学成分毒性实验记录，含体内和体外实验。示例药物包括闹羊花、斑蝥、巴豆、洋金花、附子和轻粉。字段有给药途径、实验物种、LD50 等毒性指标、毒性剂量、靶器官和病理表现，并保留 PMID。 [[数据集](https://doi.org/10.57760/sciencedb.015ml)]
 - **中医世家** — 在线查阅中医古籍、药材、方剂和医案。方剂索引 25425 项，可按首字或拼音找；药材索引 11307 项。 [[网站](https://www.zysjw.com.cn/)] [[方剂](https://www.zysjw.com.cn/zhongyaofang/index.html)] [[药材](https://www.zysjw.com.cn/zhongyaocai/index.html)]
@@ -214,7 +213,7 @@
 - **LingLanMedBench 多任务中医评测基准** — LingLanMedBench（原 LingLanMiDian）：5 大域、13 个子任务，共 25,620 条专家核验样本；每个子任务从完整集内选取 400 条构成 Hard 子集。 [[数据集](https://github.com/TCMAI-BJTU/LingLan)] [[论文](https://arxiv.org/abs/2602.01779v2)] [[Hugging Face](https://huggingface.co/datasets/TCMLLM/LingLan)]
 - **FreqYOLO 舌苔目标检测代码与图像资料** — 研究用轻量化 YOLO12 分析舌苔图像。这里并列 Figshare 第 1 版与 Zenodo 同名记录。DataCite 标注 CC BY 4.0，Figshare 许可栏为空，请分别核实代码和图像的使用条件。 [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)]
 - **针灸与溃疡性结肠炎咨询的五模型评分资料** — 资料把 33 道标准化问题、五个模型的 165 条回答和两位评价者的评分对应起来，另附评分细则和统计脚本。适合研究同一回答在不同评分者之间的差异。 [[DOI](https://doi.org/10.57760/sciencedb.014xy)] [[发布页](https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841)]
-- **Lynricsy/TraditionalChineseMedicine-Benchmark** — 中医药考试与专业能力评测基准数据集，发布于 Hugging Face（2025年7月），可用于评估大模型中医知识掌握水平。 [[数据集](https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark)]
+- **Lynricsy/TraditionalChineseMedicine-Benchmark** — 中医药评测项目。当前文件列表只有说明或演示材料，没有可核实的完整评测集。 [[数据集](https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark)]
 - **TongueProjectTCM Color Classification** — TongueProjectTCM 舌图像颜色分类数据，数据卡列出图像和整数标签，训练集 807 条、验证集 121 条。 [[数据集](https://huggingface.co/datasets/TongueProjectTCM/color-classification-opensource)]
 - **TongueDx 远程舌诊多标签数据集** — 面向远程舌诊的公开图像集：5109 张、4650 名受试者，8 个二分类舌象属性（淡、边尖红、红点、瘀斑、裂纹、齿痕、厚苔、黄苔），并带年龄和性别。仓库可下。与后续消融论文 TongueDx2 不是同一篇。 [[数据集](https://github.com/tonguedx/tonguedx)] [[论文](https://arxiv.org/abs/2501.03053)]
 - **TongueAtlas-4K** — 4000张临床舌象、由中医专家标注22类舌象表现的诊断基准，配套MIRNet（AAAI 2026待发表）。Zenodo记录为受限访问。 [[数据集](https://zenodo.org/records/17557646)]
@@ -230,7 +229,7 @@
 - **MetaAcuPoint** — 用 Unreal Engine 的 MetaHuman 生成 900 张手部图像，按骨骼插槽标注 5 个手部穴位，供韩医穴位定位使用。 [[论文](https://doi.org/10.3390/healthcare13233093)]
 - **Chinese Drug Name Overreliance Set** — 论文 Do "New Snow Tablets" Contain Snow? 的实验数据，用于检验大模型是否凭名称判断中药成分，卡内链接 arXiv:2504.03786。 [[数据集](https://huggingface.co/datasets/med-llm/tcm-llm-overrely-on-names)]
 - **AcuSim** — 颈颅部穴位定位合成数据集。穴位标注依赖专家且成本高，该数据集用于扩大可检测的穴位定位数据。 [[论文](https://doi.org/10.1038/s41597-025-04934-9)]
-- **ZhongJing-OMNI 中医多模态评测（含舌诊）** [[数据集](https://huggingface.co/datasets/CMLM/ZhongJing-OMNI)]
+- **ZhongJing-OMNI 中医多模态评测（含舌诊）** — 中医多模态评测项目，涉及舌诊。当前文件列表只有说明或演示材料，没有可核实的完整评测集。 [[数据集](https://huggingface.co/datasets/CMLM/ZhongJing-OMNI)]
 - **泰国传统医学 Tri-Dhat 舌像分类资料** — 两份发布记录都研究泰国传统医学 Tri-Dhat 舌像三分类与迁移学习。尚未确认文件是否一致，合并训练或划分测试集前请先排重。标签定义也需要与中医舌诊分别核对。 [[DOI](https://doi.org/10.5281/zenodo.12525502)] [[IEEE DataPort](https://doi.org/10.21227/56cx-0f96)]
 - **TCMBench 中医药大模型全面评测基准** — 面向中医领域的综合性大模型评测基准 TCMBench（arXiv 2024） [[数据集](https://github.com/ywjawmw/TCMBench)] [[论文](https://arxiv.org/abs/2406.01126)]
 - **HWTCMBench 中医能力评测集** [[数据集](https://huggingface.co/datasets/Monor/hwtcm)]
@@ -264,7 +263,7 @@
 - **TCM Medical Case Commentary Generation** — 面向中医医案评注生成的数据，DataCite 说明含 510 条标准化原始医案，以及合计 2550 条的训练和测试实例，材料来自妇科经典。 [[数据集](https://doi.org/10.57760/sciencedb.j00133.00679)]
 - **Gancao-TCM-Instruct** — 甘草中医诊疗指令数据集公开版含 25000 例、125000 条样本，覆盖疾病诊断、证候诊断、治法选择、基础方剂选择和具体中药选择。 [[数据集](https://huggingface.co/datasets/GancaoDoctorAI/gancao-tcm-instruct)]
 - **Fu_TCM** — 已核验Fu_bianzheng.json、Fu_text.json、Fu_vision.json和图像文件；仓库共505个文件，标注Apache-2.0，但数据卡没有来源、样本统计或标注说明。图像文件名包含现代诊断图谱书名，底层素材授权尚待核对。 [[数据集](https://huggingface.co/datasets/fudanxai/Fu_TCM)]
-- **tw-tcm** — minyichen/tw-tcm 的数据卡给出 8145 条训练样本，字段包括 question、answer、source 和 think。 [[数据集](https://huggingface.co/datasets/minyichen/tw-tcm)]
+- **tw-tcm** — 早期资料列有 8,145 条训练样本。此次公开访问返回 401，目前无法确认可用性、内容和许可。 [[数据集](https://huggingface.co/datasets/minyichen/tw-tcm)]
 - **hwtcm-deepseek-r1-distill-data** — 海维团队用 DeepSeek 从网络原文蒸馏的中医推理问答指令数据。作者说明未经人工审查。 [[数据集](https://huggingface.co/datasets/Monor/hwtcm-deepseek-r1-distill-data)]
 - **ShizhenGPT 多模态指令微调数据（文本/视觉/语音/ECG 等，论文 Table 3 合计约 31.1 万条）** [[数据集](https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT)]
 - **TCM Knowledge Q&A** — Science Data Bank 数据集，DataCite 说明以中医经典文献构建，含 6157 条问答知识对。 [[数据集](https://doi.org/10.57760/sciencedb.j00133.00565)]
@@ -319,7 +318,7 @@
 
 ## 其他
 
-- **TCMNP（tcmnetpharma runtime dataset）** — tcmnetpharma 运行时数据集（TCMNP v1.3.0）。Zenodo 官方记录页写明 Published October 27, 2026，Version 1.3.0，作者为 Zheng, JianXiao，所属 Haihe Laboratory of Modern Chinese Medicine, Tianjin University of… [[Zenodo](https://zenodo.org/records/23681367)] [[DOI](https://doi.org/10.5281/zenodo.23681367)] [[Hugging Face](https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data)] [[GitHub](https://github.com/271705024/tcmnetpharma)]
+- **TCMNP（tcmnetpharma runtime dataset）** — TCMNP 供 tcmnetpharma 使用。两个 Zenodo 存档都写作 v1.3.0，分别对应 19 张表，但镜像的文件标识不完全相同。引用时请写明所用版本 DOI，另核上游条款。 [[Zenodo](https://zenodo.org/records/23681367)] [[DOI](https://doi.org/10.5281/zenodo.23681367)] [[Hugging Face](https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data)] [[GitHub](https://github.com/271705024/tcmnetpharma)] [[另一次存档](https://zenodo.org/records/23974983)] [[另一镜像](https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da)]
 - **TCM-Flow** — Ma Shaochen 与 li xiong 在 Zenodo 发布的 TCM-Flow: A Traditional Chinese Medicine Virtual Screening Dataset。记录页标明 2026年10月23日以 v1 公开发布，资源类型为 Dataset，提供 15.4 MB 的 TCM-Flow_Dataset。 [[Zenodo](https://zenodo.org/records/23600813)] [[DOI](https://doi.org/10.5281/zenodo.23600814)]
 - **EthnoMedOne** — 贵州大学 Shuai Xiaomin 在 Zenodo 发布的 EthnoMedOne v1.0.0。记录页说明该数据集整合中国多种民族医药记载，并与标准化化合物、蛋白靶点、疾病、证候、症状及化合物属性等关联；提供 SQLite 库、对应 CSV、文档、来源与映射核查及示例查询。页面明确写明：所报告关联是标准化数据链接，不应理解为实验验证的机制或临床疗效。 [[Zenodo](https://zenodo.org/records/23553717)] [[DOI](https://doi.org/10.5281/zenodo.23553718)]
 - **TCM-EviBase** — TCM-EviBase v1.0.0，可溯源的中医药化学信息学开放资源。 [[Zenodo](https://zenodo.org/records/21398897)] [[DOI](https://doi.org/10.5281/zenodo.21398897)] [[GitHub](https://github.com/TCM-EviBase/TCM-EviBase)]

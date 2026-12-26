@@ -85,6 +85,30 @@
           "type": "string",
           "minLength": 1
         },
+        "same_dataset_as": {
+          "description": "Retained deposit ID with the same concept DOI as another listed dataset",
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "concept_doi": {
+          "type": "string",
+          "pattern": "^10[.][0-9]+/.+$"
+        },
+        "hf_releases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["repo", "revision", "checked_at", "listing", "gated"],
+            "properties": {
+              "repo": {"type": "string", "pattern": "^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$"},
+              "revision": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+              "checked_at": {"type": "string", "format": "date"},
+              "gated": {"enum": [false, true, "auto", "manual"]},
+              "listing": {"enum": ["weights", "adapter", "project", "data-files", "card-only"]},
+              "weight_files": {"type": "integer", "minimum": 1}
+            }
+          }
+        },
         "same_publication_as": {
           "description": "Published canonical paper ID for a retained historical record with the same DOI",
           "type": "string",

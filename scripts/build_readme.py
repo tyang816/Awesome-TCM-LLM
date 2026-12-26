@@ -77,6 +77,9 @@ LINK_LABEL_EN = {
     "排序模型": "Reranker",
     "向量模型": "Encoder",
     "相关模型": "Related model",
+    "同题方案": "Related protocol",
+    "同题结果": "Related report",
+    "研究数据": "Study data",
     "数据集": "Dataset",
     "链接": "Link",
     "DOI": "DOI",
@@ -693,7 +696,7 @@ def classify_items(items: list[dict]) -> dict[str, list[dict]]:
     buckets: dict[str, list[dict]] = defaultdict(list)
     for entry in published(items):
         # Preserve historical IDs in JSON while counting each paper only once.
-        if entry.get("same_publication_as"):
+        if entry.get("same_publication_as") or entry.get("same_dataset_as"):
             continue
         kind = entry.get("type")
         tags = tags_of(entry)
@@ -852,10 +855,30 @@ def quick_sets(buckets: dict[str, list[dict]]) -> list[list[dict]]:
         return sorted(records, key=lambda x: (-year_of(x), x["id"]))
 
     papers = [x for k, *_ in PAPER_SPECS for x in buckets.get(k, [])]
+    checkpoints = {}
+    for section in ("model_tcm", "model_hf"):
+        for entry in buckets.get(section, []):
+            if section == "model_hf" and not entry.get("source_revision"):
+                continue
+            releases = entry.get("hf_releases") or []
+            if releases and not any(x.get("listing") in ("weights", "adapter") for x in releases):
+                continue
+            url = weight_url(entry)
+            if url and "/datasets/" not in url:
+                key = url.rstrip("/").casefold()
+                if releases:
+                    # Keep the curated project's paper/code links alongside its Hub variants.
+                    match = next((u for r in releases if
+                                  (u := "https://huggingface.co/" + r["repo"].casefold()) in checkpoints), key)
+                    primary = checkpoints.get(match, entry)
+                    combined = {v["repo"]: v for v in primary.get("hf_releases", []) + releases}
+                    checkpoints[match] = dict(primary, hf_releases=list(combined.values()))
+                else:
+                    checkpoints.setdefault(key, entry)
     return [
-        newest(x for x in buckets.get("model_tcm", []) if is_open_weights(x)),
+        newest(checkpoints.values()),
         newest(x for x in papers if first_link(x.get("links", {}), CODE_LINK_KEYS)),
-        newest(x for x in buckets.get("dataset", []) if x.get("access") or x.get("version")),
+        newest(x for x in buckets.get("dataset", []) if x.get("access") or x.get("version") or x.get("source_revision")),
         newest(x for x in catalog_index(buckets).values() if "更正" in x.get("links", {})),
     ]
 
@@ -876,21 +899,43 @@ def quick_table(rows: list[dict], mode: int, lang: str = "zh") -> list[str]:
                 targets.append(f"[{cn if zh else en}](<{url}>)")
 
         if mode == 0:
-            put_link("模型", "Model", weight_url(entry))
+            releases = entry.get("hf_releases") or []
+            if releases:
+                for release in releases:
+                    if release.get("listing") in ("weights", "adapter"):
+                        slug = release["repo"]
+                        label = slug.split("/")[-1]
+                        gate = ("（需授权）" if zh else " (gated)") if release.get("gated") else ""
+                        put_link(label + gate, label + gate, "https://huggingface.co/" + slug)
+            else:
+                put_link("模型", "Model", weight_url(entry))
             for url, stage in training_links(links):
                 put_link(stage, stage, url)
         if mode in (0, 1):
-            put_link("代码", "Code", first_link(links, CODE_LINK_KEYS))
+            put_link("代码", "Code", first_link(links, (*CODE_LINK_KEYS, "评测代码")))
+            if mode == 0:
+                for cn, en in [("训练数据", "Training data"), ("部分训练数据", "Training subset"),
+                               ("检索数据", "Retrieval data"), ("排序数据", "Reranking data"), ("评测数据", "Evaluation")]:
+                    put_link(cn, en, links.get(cn))
             put_link("数据", "Data", first_link(links, ("数据", "数据集", "预训练数据", "Dataset", "Data", "HF")))
         if mode == 2:
             put_link("记录", "Record", first_link(links, ("发布页", "数据集", "网站", "数据", "DOI", "HF"))
                      or next(iter(links.values()), None))
+            for release in entry.get("hf_releases", []):
+                if release["revision"] == entry.get("source_revision"):
+                    put_link("版本", "Revision", "https://huggingface.co/datasets/" + release["repo"]
+                             + "/tree/" + release["revision"])
+            put_link("另一存档", "Other deposit", links.get("另一次存档"))
         put_link("论文" if mode != 2 else "出处", "Paper" if mode != 2 else "Source",
                  first_link(links, ("正式发表", "论文", "DOI", "Paper", "arXiv")))
         put_link("更正", "Correction", links.get("更正"))
         name = display_name(entry, lang).replace("|", "\\|").replace("\n", " ")
+        if mode == 0 and any(x.get("listing") == "adapter" for x in entry.get("hf_releases", [])):
+            name += " · 增量权重" if zh else " · Adapter weights"
         if mode == 2:
-            version = entry.get("version")
+            version = entry.get("version") or entry.get("source_revision")
+            if version and re.fullmatch("[0-9a-f]{40}", str(version)):
+                version = str(version)[:8]
             access = entry.get("access")
             if version:
                 name += f" · {version}"
@@ -901,8 +946,9 @@ def quick_table(rows: list[dict], mode: int, lang: str = "zh") -> list[str]:
 
 
 ACCESS_HINTS = {
+    "sample": "仅样本或子集", "gated": "需确认访问条件",
     "open": "公开记录", "restricted": "访问受限", "check-provider": "核对发布页",
-    "public-files": "有公开文件", "login-required": "需登录", "embargoed": "暂未开放",
+    "public-files": "文件可见", "login-required": "需登录", "embargoed": "暂未开放",
     "institutional-or-licensed": "机构或授权", "campus-or-vpn": "校园访问",
     "licensed-data-product": "授权使用", "metadata-and-examples": "说明与示例",
     "public-source-downloads": "公开下载", "public-reading": "在线阅读",
@@ -912,11 +958,77 @@ ACCESS_HINTS = {
 }
 
 
+def build_coverage(buckets: dict[str, list[dict]]) -> str:
+    """Show documented fields, without estimating the number of undiscovered records."""
+    counts = count_pack(buckets)
+    datasets = buckets["dataset"]
+    patents = buckets["patent"]
+    people = buckets["person"]
+    hf = buckets["model_hf"]
+    pending = sorted((x for x in patents if not x.get("patent_family_id")), key=lambda x: x["venue"])
+    checked = sum(bool(x.get("supervision_source") and x.get("supervision_level")) for x in people)
+    quick = quick_sets(buckets)
+    access = sum(bool(x.get("access")) for x in datasets)
+    terms = sum(bool(x.get("license_note")) for x in datasets)
+    versions = sum(bool(x.get("source_revision")) for x in hf)
+    lines = [
+        "# 收录进度与缺口 · Coverage",
+        "",
+        "**收集中 · In progress**　这里统计目录已有记录与可查字段。未收录的资料总量未知，无法据此计算全球覆盖率。",
+        "Counts describe the catalogue and its metadata. The size of the undiscovered collection is unknown.",
+        "",
+        "## 核查进度 · Evidence",
+        "",
+        "| 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |",
+        "| --- | ---: | --- | --- |",
+        f"| [数据 · Data](Datasets.md) | {len(datasets)} | 获取条件 Access {access} · 许可备注 Licence notes {terms} | 缺访问说明 {len(datasets)-access} · 缺许可备注 {len(datasets)-terms} |",
+        f"| [模型与产品 · Models](Models.md) | {counts['models']} | HF 目录 {len(hf)} 条，{versions} 条有版本号 | 核实底座、分片和独立评测 |",
+        f"| [专利 · Patents](Patents.md) | {len(patents)} | 同族号 {len(patents)-len(pending)} | 族号待查 {len(pending)}，见下表 |",
+        f"| [人物 · People](People.md) | {len(people)} | 单列校方导师依据 {checked} | 按年度核招生目录及团队变动 |",
+        f"| [论文与工具 · Studies and tools](Papers.md) | {counts['papers']} | 附代码 {len(quick[1])} | 补正式版、撤稿与更正 |",
+        f"| [综述 · Reviews](Surveys.md) | {counts['surveys']} | 保留来源与年份 | 查更新版本与检索截止日 |",
+        f"| [课程 · Courses](Courses.md) | {counts['courses']} | 课程来源 | 核开课期与登录限制 |",
+        f"| [专业资料 · References](Expert.md) | {counts['experts']} | 专业资料单独计数 | 复核标准替代关系和古籍版次 |",
+        "",
+        "许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。",
+        "Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. "
+        "Research roles do not imply admissions. Related publications and retained aliases are not added to counts.",
+        "",
+        f"Family IDs are recorded for {len(patents)-len(pending)} patents. "
+        f"{checked} profiles have separate supervision evidence. "
+        f"{versions} of {len(hf)} Hugging Face entries have a recorded revision. "
+        "Each dataset is counted once across linked deposits.",
+        "",
+        "## 同族待查 · Missing family IDs",
+        "",
+        "点击编号查主文献的 Family 栏，先按族号与申请号排重，再补关联公开号。",
+        "",
+    ]
+    for i in range(0, len(pending), 5):
+        links = [f"[{x['venue']}]({next(iter(x['links'].values()))})" for x in pending[i:i+5]]
+        lines.append("- " + " · ".join(links))
+    lines += [
+        "",
+        "## 来源与下一批 · Sources and next searches",
+        "",
+        "- **AI**　补查中文与日韩本地模型平台，区分原版、量化版、增量权重和仅有说明的页面。",
+        "- **论文与资料**　对照 PubMed、Europe PMC、J-STAGE 和国内期刊。补查国立国会图书馆、韩国古典文献和各标准发布机构。",
+        "- **专利**　补查 WIPO、EPO、J-PlatPat 与 KIPRIS 的独立申请，重点关注多模态四诊、智能体与评测。",
+        "- **人物与团队**　查各院校研究生院当年招生简章及实验室公开成果。师承及毕业去向只收可公开核对的资料。",
+        "",
+        "Priorities include regional model hubs, publication updates, library editions, independent patent filings "
+        "and university admissions notices. Public links are checked separately from rights to reuse the material.",
+        "",
+        "[检索方法 · Search strategy](Discovery.md) · [分批核查记录 · Research logs](../data/research/) · [数据索引 · JSON](../data/catalog.json)",
+    ]
+    return render_catalog_page(lines)
+
+
 def build_quick_find(buckets: dict[str, list[dict]]) -> str:
     sections = [
         ("中医模型与权重", "模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。"),
         ("附代码的研究", "按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。"),
-        ("数据版本与访问", "这里只列记录过版本或获取条件的数据。开放浏览和允许再分发需要分别确认。"),
+        ("数据版本与访问", "短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。"),
         ("原文与更正", "引用论文或复用表格前，请先对照期刊更正。已经撤稿的记录不进入此表。"),
     ]
     lines = ["# 研究资料速查 · Quick lookup", "",
@@ -1737,8 +1849,8 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
         (f" ｜ [站内搜索]({portal}/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)"
          if zh else f" ｜ [Search]({portal}/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)"),
         "",
-        (f"**{total:,} 条资料** · 更新于 {day} · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)"
-         if zh else f"**{total:,} entries** · Updated {day} · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)"),
+        (f"**{total:,} 条资料** · 更新于 {day} · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)"
+         if zh else f"**{total:,} entries** · Updated {day} · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)"),
         "",
     ]
     lines += reading_paths(buckets, lang, portal)
@@ -2017,6 +2129,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
     WIKI_DIR.mkdir(exist_ok=True)
     mapping = {
         "QuickFind.md": build_quick_find(buckets),
+        "Coverage.md": build_coverage(buckets),
         "Topics.md": build_topics(buckets),
         "Models.md": build_wiki_models(buckets),
         "Datasets.md": build_wiki_datasets(buckets),
@@ -2055,7 +2168,7 @@ def main() -> None:
     write_wiki_generated(classify_items(zh_items), zh_items)
     msg = (
         f"Wrote {README_ZH.relative_to(ROOT)}, {README_EN.relative_to(ROOT)}, "
-        f"{CATALOG_JSON.relative_to(ROOT)}, and 12 catalog pages under wiki/ "
+        f"{CATALOG_JSON.relative_to(ROOT)}, and 13 catalog pages under wiki/ "
         f"({len(payload['items'])} items; i18n_en={len(i18n_en)})"
     )
     print(msg)
