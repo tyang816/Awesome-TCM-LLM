@@ -47,3 +47,8 @@ The [JMIR paper](https://mhealth.jmir.org/2020/7/e16018/) measures agreement bet
 - [drugCIPHER](https://pubmed.ncbi.nlm.nih.gov/20668676/)、[DMIM](https://pubmed.ncbi.nlm.nih.gov/21172056/) 和[网络药理学综述](https://pubmed.ncbi.nlm.nih.gov/23787177/)均有李梢署名。The latter two credit Bo Zhang. Only the GastroTCM paper in this set credits Peng Zhang.
 - [MedChatZH](https://pubmed.ncbi.nlm.nih.gov/38503097/) 的第一作者、题名和第一署名机构已复核。The bilingual research task guide links the paper, code, dataset and model separately.
 - 本批以题名、作者顺序、单位和标识符核对，没有用共同署名推断师生关系。Further checks include independent data releases, additional affiliations and institutional publication lists. No private contact details, restricted texts, images or case data are included.
+
+## 4. 版本与分数 / Versions and reported scores
+
+- [ZMT-M1 and TCM-Eval, v2](https://arxiv.org/html/2511.07148v2) 给出 6,099 道题。表 4 的 Overall 为 96.26，引言为 96.32，第 4.2 节结果文字为 96.17。暂未查到差异解释。The three values appear in different parts of the same preprint. Cite individual locations. The [project leaderboard](https://tcmeval.bamaidical.com/leaderboard) labels its score TCM-PQ-Exam. Equivalence of evaluation protocols has not been established.
+- [图谱 2.0](https://doi.org/10.5281/zenodo.20061549) 和[中药功效 2.1](https://doi.org/10.5281/zenodo.22168291) 有各自的总 DOI。[后者的登记记录](https://api.datacite.org/dois/10.5281/zenodo.22168291)注明派生自前者。These are distinct datasets with separate concept DOIs. The derived release identifies the graph version as its source. Both deposits list CC BY 4.0. Only file listings and metadata were consulted.

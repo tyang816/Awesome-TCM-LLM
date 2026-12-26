@@ -174,10 +174,13 @@ biancang:
   orgs_en:
   - Qilu University of Technology
 zmt-m1:
-  summary_en: ZMT-M1 TCM LLM and the dynamic, extensible TCM-Eval benchmark platform.
+  summary_en: The team fine-tuned DeepSeek-R1 on questions paired with reasoning and evaluated it on TCM-Eval. Version 2 reports 96.26 in Table 4, 96.32 in the introduction and 96.17 in Section 4.2. Cite the precise location. The discrepancy remains unresolved.
   name_en: ZMT-M1
   orgs_en:
   - Beihang University
+  - Beijing Zhimingtang Technology Co., Ltd.
+  - Beijing Zhiyan AI Technology Co., Ltd.
+  - Guangzhou University of Chinese Medicine
 baize-tcm:
   summary_en: Baize combines Qwen3-based TCM dialogue models with a versioned corpus. A third-party conversion page lists twelve GGUF files to compare by size and runtime support.
   name_en: Baize-TCM-LLM
@@ -530,7 +533,7 @@ ds-best4sdt:
   summary_en: The benchmark has 600 examples. Figshare version 8 lists 25 files including data, scripts and illustrations. The deposit is CC BY 4.0 and the code repository lists Apache-2.0.
 ds-tcm-eval:
   title_en: TCM-Eval
-  summary_en: The ZMT-M1 benchmark has a paper and portal. A full public question-bank download was not verified. This is separate from the similarly named WISE 2025 framework.
+  summary_en: Version 2 of the preprint lists 6,099 multiple-choice questions. Compare yearly subsets and hand-crafted items in Table 4. The leaderboard is public. Bulk access to questions is unverified. The similarly named WISE 2025 work has a separate record.
 ds-tcm-ladder:
   summary_en: Multimodal TCM benchmark with 52,169 question-answer pairs and image, audio, and video data (NeurIPS 2025).
   title_en: TCM-Ladder

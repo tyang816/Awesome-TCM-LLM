@@ -1308,20 +1308,30 @@ items:
   name: 智明堂 (ZMT-M1)
   year: 2025
   venue: arXiv
-  summary_zh: 中医大模型及TCM-Eval动态可扩展评测基准
+  summary_zh: 团队用带推理过程的问答微调 DeepSeek-R1，并在 TCM-Eval 上评测。第二版表 4 的总分是 96.26，引言写 96.32，第 4.2 节写 96.17。引用时请标明具体位置，差异原因待核。
   orgs:
   - 北京航空航天大学
+  - 北京智明堂科技有限公司
+  - Beijing Zhiyan AI Technology Co., Ltd.
+  - 广州中医药大学
   tags:
   - model
   - benchmark
   links:
     论文: https://arxiv.org/abs/2511.07148
     平台: https://tcmeval.bamaidical.com
+    arXiv v2: https://arxiv.org/html/2511.07148v2
+    TCM-PQ-Exam: https://tcmeval.bamaidical.com/leaderboard
   type: resource
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   related_ids:
   - ds-tcm-eval
+  paper_title: 'TCM-Eval: An Expert-Level Dynamic and Extensible Benchmark for Traditional Chinese Medicine'
+  first_author: Zihao Cheng
+  doi: 10.48550/arXiv.2511.07148
+  paper_version: v2
+  license_note: The project leaderboard lists ZMT-M1 as closed. Public results and the preprint do not grant access to weights or exam questions.
 - id: baize-tcm
   name: 白泽 (Baize-TCM-LLM)
   year: 2025
@@ -4253,21 +4263,23 @@ items:
   name: TCM-Eval
   section: 评测基准
   title_zh: TCM-Eval 动态可扩展中医评测基准
-  summary_zh: 智明堂项目的中医评测基准。可查论文和平台，未核实整套题库的公开下载。与 WISE 2025 同名评测框架分开收录。
+  summary_zh: 第二版论文列出 6,099 道选择题，表 4 按年份和人工命题分组。复核时可比较各组，特别留意新增考题的表现。项目页提供榜单，未核实整套题目下载。与 WISE 2025 同名研究分开著录。
   tags:
   - benchmark
   links:
     论文: https://arxiv.org/abs/2511.07148
     平台: https://tcmeval.bamaidical.com
+    arXiv v2: https://arxiv.org/html/2511.07148v2
+    TCM-PQ-Exam: https://tcmeval.bamaidical.com/leaderboard
   align_note: arxiv 链接标论文非数据集
   type: dataset
   year: 2025
   venue: arXiv
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: public-portal
   license_note: The publisher portal and paper are linked. The terms for redistribution of the underlying examination questions were not verified.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   related_ids:
   - zmt-m1
 - id: ds-tcm-ladder
@@ -11428,8 +11440,9 @@ items:
     版本 DOI: https://doi.org/10.5281/zenodo.20061549
     衍生数据: https://doi.org/10.5281/zenodo.22168291
     论文: https://doi.org/10.1055/a-2841-4549
+    DataCite: https://api.datacite.org/dois/10.5281/zenodo.20061549
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   venue: Zenodo
   orgs:
   - Li, Yuanbai
@@ -11437,7 +11450,7 @@ items:
   source_revision: 10.5281/zenodo.20061549
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-4.0
   version: '2.0'
@@ -11445,6 +11458,8 @@ items:
   related_ids:
   - ds-herb-efficacy-relations
   - paper-pmid-41895302
+  concept_doi: 10.5281/zenodo.18173423
+  version_doi: 10.5281/zenodo.20061549
 - id: ds-tcm-term-llm-eval
   name: WHO TCM Terminology LLM Evaluation Set
   type: dataset
@@ -11509,8 +11524,9 @@ items:
     版本 DOI: https://doi.org/10.5281/zenodo.22168291
     来源: https://doi.org/10.5281/zenodo.20061549
     论文: https://doi.org/10.1055/a-2841-4549
+    DataCite: https://api.datacite.org/dois/10.5281/zenodo.22168291
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   venue: Zenodo
   orgs:
   - Li, Yuanbai
@@ -11518,7 +11534,7 @@ items:
   source_revision: 10.5281/zenodo.22168291
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-4.0
   version: '2.1'
@@ -11526,6 +11542,8 @@ items:
   related_ids:
   - ds-tcm-semkg-v2
   - paper-pmid-41895302
+  concept_doi: 10.5281/zenodo.18207409
+  version_doi: 10.5281/zenodo.22168291
 - id: ds-tonguebench-2694
   name: TongueBench
   type: dataset
