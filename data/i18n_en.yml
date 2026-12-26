@@ -1824,7 +1824,7 @@ construction-knowledge-graph:
 performance-assessment-chatgpt-4:
   summary_en: The authors gave medical records of 87 metabolic-dysfunction-associated fatty-liver-disease cases treated with traditional Chinese medicine to ChatGPT-4.0, ChatGLM4, ChatGLM4 with a knowledge base, and ChatGLM3-6B, comparing syndrome differentiation, confusion of Chinese and Western concepts, and treatment-plan text.
 from:
-  summary_en: Using the same three prompts for each sampled term, the authors tested with ChatGPT-4o whether the WHO 2007 and 2022 traditional Chinese medicine terminology standards give enough explicit information for auditable selection among coexisting English variants.
+  summary_en: Three prompts tested how ChatGPT-4o chose among English variants for 80 TCM terms, justified its choice and responded to a change of context. The supplementary table gives item-level outputs.
 tcmrd-kg-design-development:
   summary_en: TCMRD-KG is described as the first rheumatism-specific knowledge graph built from ancient traditional Chinese medicine books, with entity labeling that combines automatic annotation by mainstream large language models and manual review.
 conveying-imagistic-thinking:
@@ -7923,3 +7923,47 @@ hf-qihuang-lsan:
   summary_en: Label-specific attention model for Chinese medicine research. The repository provides PyTorch weights and vocabulary metadata. The card does not document all labels or independent evaluation.
   orgs_en:
   - zw1223
+ds-tcm-yian-structured:
+  title_en: TCM-YIAN for structured extraction from TCM case histories
+  summary_en: Instruction data for extracting structured information from case histories. The October 2 record has restricted files and does not specify case counts, fields or splits.
+ds-who-terminology-80-variants:
+  title_en: English translation choices for 80 WHO TCM terms
+  summary_en: Supplementary table with 80 terms from the 2007 and 2022 WHO standards, English alternatives and three model outputs covering choice, explanation and stated stability after a context change.
+ds-sciencedb-pulse-three-patterns:
+  title_en: Chinese pulse patterns in three labelled groups
+  summary_en: ScienceDB reports 413 slippery, 365 wiry and 1,980 deep pulse records. Signals are normalized and class sizes differ considerably. The number of distinct participants is unspecified.
+ds-sciencedb-foot-acupoints:
+  title_en: Foot acupoint dataset
+  summary_en: ScienceDB lists a restricted foot acupoint annotation dataset. The public abstract provides no sample count, point inventory or annotation format.
+ds-tongue-t2dm-mendeley:
+  title_en: Type 2 Diabetes Mellitus Tongue Dataset
+  summary_en: Participants were photographed five times each. Keep all photographs of a person in one split. Version 2 changes the camera specification in the description. Changes to the underlying files have not been verified.
+ds-ftongue-4-faisalabad:
+  title_en: FTongue-4 smartphone tongue images from Faisalabad
+  summary_en: The authors describe 815 smartphone images in four groups. Some participants have multiple images and participants were recruited from different settings. Check the split and recruitment bias before comparing models. Files are restricted.
+ds-sciencedb-diabetic-foot-tongue:
+  title_en: Diabetic Foot Tongue Image Database
+  summary_en: The linked paper reports 391 participants. The deposit describes tongue features, plantar hardness and clinical variables. Its single file is about 120 KB. Availability of all source photographs is unconfirmed.
+paper-pmid-39691096:
+  summary_en: Study of 391 participants, 267 of whom had diabetic foot. The paper compares tongue images, clinical information and their combination. The linked deposit describes numerical features.
+ds-meridian-bridge-acupoints:
+  title_en: Meridian Bridge bilingual data · 408 acupoint records
+  summary_en: Includes names, pinyin, codes and meridians. The project counts 408 entries. The WHO regional volume covers 361 points. Consult the original standard when checking scope.
+ds-meridian-bridge-meridians:
+  title_en: Meridian Bridge bilingual data · 20 meridian and vessel records
+  summary_en: Covers the twelve primary meridians and eight extraordinary vessels with bilingual names, pathways and organ associations. Can be read alongside the acupoint table.
+ds-meridian-bridge-glossary:
+  title_en: Meridian Bridge bilingual data · 204 terminology entries
+  summary_en: Pairs Chinese terms and pinyin with English text for reading and checking translation consistency.
+ds-meridian-bridge-theory:
+  title_en: Meridian Bridge bilingual data · 127 theory entries
+  summary_en: Longer explanations in Chinese and English with references to classical sources for checking context.
+ds-meridian-bridge-herbs:
+  title_en: Meridian Bridge bilingual data · 322 materia medica records
+  summary_en: Bilingual records with categories and traditional properties. The publisher excludes dosing, indications and formulas.
+ds-meridian-bridge-formulas:
+  title_en: Meridian Bridge bilingual data · 213 classical formula records
+  summary_en: Bilingual references to names, composition and sources of classical formulas. The records omit doses.
+meridian-bridge-offline:
+  title_en: Meridian Bridge offline acupoint search
+  summary_en: Offline acupoint search by code, Chinese name, pinyin or English. The six bilingual tables bundled with the tool are indexed separately and contain 1,294 records altogether.

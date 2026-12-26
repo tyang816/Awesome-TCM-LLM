@@ -62,11 +62,12 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（61）
+## 舌像 · Tongue imaging（65）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
 | 2026 | 数据 | FreqYOLO 舌苔目标检测代码与图像资料 | [DOI](<https://doi.org/10.6084/m9.figshare.35236300>) |
+| 2026 | 数据 | FTongue-4 巴基斯坦手机舌照 | [DOI](<https://doi.org/10.5281/zenodo.25425230>) |
 | 2026 | 数据 | 三位医师标注的 1,194 张多标签舌像 | [DOI](<https://doi.org/10.57760/sciencedb.11000>) · [原站](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) |
 | 2026 | 数据 | TCM-YOLO 舌诊研究的临床资料目录 | [DOI](<https://doi.org/10.5281/zenodo.19480854>) |
 | 2026 | 数据 | Tongue-FLD 舌照与超声分组研究资料 | [来源](<https://github.com/MLDMXM2017/HSM-TDF>) |
@@ -90,7 +91,9 @@
 | 2025 | 研究 | TococoNet 用卷积网络校正舌像偏色 | [DOI](<https://doi.org/10.3390/jimaging11110381>) |
 | 2025 | 研究 | 结合面部与舌像特征研究失眠程度 | [DOI](<https://doi.org/10.1177/20552076251393331>) |
 | 2025 | 综述 | 从舌面到舌下静脉的图像分析综述 | [DOI](<https://doi.org/10.1186/s13020-025-01242-7>) |
+| 2024 | 数据 | 糖尿病足研究中的舌象特征和临床指标 | [论文](<https://doi.org/10.3389/fphys.2024.1473659>) · [DOI](<https://doi.org/10.57760/sciencedb.17163>) · [原站](<https://www.scidb.cn/detail?dataSetId=501878dbe49d49a380cd3ef35d9a3503>) |
 | 2024 | 数据 | 泰国传统医学 Tri-Dhat 舌像分类资料 | [DOI](<https://doi.org/10.5281/zenodo.12525502>) |
+| 2024 | 数据 | 手机舌照与 2 型糖尿病分组数据 | [DOI](<https://doi.org/10.17632/hyb44jf936.2>) · [原站](<https://data.mendeley.com/datasets/hyb44jf936/2>) |
 | 2024 | 模型 | ViT-384 舌象特征识别 | [来源](<https://huggingface.co/e1010101/vit-384-tongue-image>) |
 | 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
 | 2024 | 研究 | 舌图像特征与超声分组的对照研究 | [DOI](<https://doi.org/10.1007/s11655-023-3616-1>) |
@@ -98,6 +101,7 @@
 | 2024 | 研究 | 拍摄后如何自动检查舌像质量 | [DOI](<https://doi.org/10.3233/thc-248018>) |
 | 2024 | 研究 | 从 1,149 张舌像提取特征研究中医体质分类 | [DOI](<https://doi.org/10.3233/thc-240128>) |
 | 2024 | 研究 | S5Utis 不同拍摄条件下的舌体分割 | [DOI](<https://doi.org/10.3390/s24134046>) |
+| 2024 | 研究 | 舌照与临床信息联合分析糖尿病足的研究 | [DOI](<https://doi.org/10.3389/fphys.2024.1473659>) · [数据](<https://doi.org/10.57760/sciencedb.17163>) |
 | 2023 | 数据 | 食物染色和非染色舌苔对照图像 | [论文](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) · [DOI](<https://doi.org/10.57760/sciencedb.j00001.00822>) · [原站](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) |
 | 2023 | 数据 | TongueImage 复杂背景舌体分割资料 | [DOI](<https://doi.org/10.17632/ch5j8c8vg3.1>) · [数据](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) |
 | 2023 | 研究 | 舌诊设备技术评价应核对哪些信息 | [DOI](<https://doi.org/10.3969/j.issn.1671-7104.2023.01.016>) |
@@ -130,7 +134,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 脉象 · Pulse signals（16）
+## 脉象 · Pulse signals（17）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -145,6 +149,7 @@
 | 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
 | 2024 | 研究 | 韩医比较脉诊的强度记录方案 | [DOI](<https://doi.org/10.3831/kpi.2024.27.1.21>) |
 | 2023 | 研究 | 中医病历的切诊描述怎样标注和抽取 | [论文](<https://aclanthology.org/2023.ccl-1.31/>) |
+| 2023 | 数据 | 滑脉、弦脉与沉脉的 2,758 条记录 | [DOI](<https://doi.org/10.57760/sciencedb.09756>) · [原站](<https://www.scidb.cn/detail?dataSetId=05669defa1344275b6f4557c771d131c>) |
 | 2022 | 研究 | 从腕部脉搏声学信号提取分类特征 | [DOI](<https://doi.org/10.1016/j.cmpb.2021.106550>) |
 | 2021 | 研究 | 用图卷积融合多通道腕脉信号 | [DOI](<https://doi.org/10.1109/jbhi.2020.3045274>) |
 | 2021 | 研究 | 用光电容积描记信号辅助脉诊的仪器研究 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210126>) |
@@ -153,7 +158,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（61）
+## 针灸 · Acupuncture（65）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -161,7 +166,10 @@
 | 2026 | 数据 | 疼痛随机试验中的针灸方案知识图谱 | [DOI](<https://doi.org/10.5281/zenodo.24710767>) |
 | 2026 | 数据 | 针刺手法视频标注与教学评估表 | [DOI](<https://doi.org/10.6084/m9.figshare.31878754.v1>) · [原站](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) |
 | 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
+| 2026 | 数据 | Meridian Bridge 双语表 · 408 条腧穴资料 | [DOI](<https://doi.org/10.5281/zenodo.24518852>) |
+| 2026 | 数据 | Meridian Bridge 双语表 · 20 条经络资料 | [DOI](<https://doi.org/10.5281/zenodo.24546823>) |
 | 2026 | 数据 | 英国针灸师培训需求调查 | [论文](<https://doi.org/10.1016/j.eujim.2026.102670>) · [DOI](<https://doi.org/10.5258/soton/d3948>) · [原站](<https://eprints.soton.ac.uk/511722/>) |
+| 2026 | 工具 | Meridian Bridge 离线穴位检索工具 | [DOI](<https://doi.org/10.5281/zenodo.24554027>) |
 | 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
 | 2026 | 研究 | MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards | [论文](<https://arxiv.org/abs/2603.23445>) |
 | 2026 | 研究 | 卷积神经网络如何在耳部照片中定位穴位 | [DOI](<https://doi.org/10.1016/j.imr.2025.101226>) |
@@ -181,6 +189,7 @@
 | 2026 | 综述 | 人工智能如何参与针灸基础研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250131-k0002>) |
 | 2025 | 数据 | AcuGRL 穴位与疾病表型关系图 | [DOI](<https://doi.org/10.21227/k31k-0335>) · [原站](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) |
 | 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
+| 2025 | 数据 | 足部穴位标记数据 | [DOI](<https://doi.org/10.57760/sciencedb.23717>) · [原站](<https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c>) |
 | 2025 | 研究 | 艾灸机器人教学中的学生参与度调查 | [DOI](<https://doi.org/10.1186/s12909-025-06669-y>) |
 | 2025 | 研究 | 背部图像特征不明显时如何评估定位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3511128>) |
 | 2025 | 研究 | 腹部图像中的多任务定位研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240207-0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40097227/>) |

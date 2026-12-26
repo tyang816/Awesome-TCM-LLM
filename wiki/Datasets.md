@@ -13,7 +13,14 @@
 ## 公开资料整理
 
 - **TCM Index 中医药专题资料导航** · `文件可见` — 按主题汇集统计表与专题入口，提供多语种说明。使用前应回到各专题核对样本单位、来源和计算方法。 [[数据集](https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub)]
+- **FTongue-4 巴基斯坦手机舌照** · `访问受限` — 作者报告 815 张舌照，分四组。部分参与者有多张照片，健康组与患者组招募来源也不同。文件受限，需留意分组和采集条件对模型结果的影响。 [[DOI](https://doi.org/10.5281/zenodo.25425230)] [[配套项目](https://github.com/shahzad447/H-LCDTNet-RF)]
 - **TCMLens 中医古籍版本目录** · `文件可见` — 六条版本记录提供中日文检索词及馆藏入口，适合引用前核对底本。元数据许可不覆盖链接指向的影印件。 [[数据集](https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions)]
+- **Meridian Bridge 双语表 · 322 条中药资料** · `公开记录` · `列出 2 个文件` — 按中英名称查分类、性味和文献说明。项目没有提供剂量、适应证或处方。 [[DOI](https://doi.org/10.5281/zenodo.24546812)] [[项目说明](https://lieke-ai.com/mb/data/herbs.html)] [[配套工具](https://doi.org/10.5281/zenodo.24554027)]
+- **Meridian Bridge 双语表 · 213 条方剂资料** · `公开记录` · `列出 2 个文件` — 提供中英文献条目，列有方名、组成和出处。仅供核对文献，不列剂量。 [[DOI](https://doi.org/10.5281/zenodo.24546818)] [[项目说明](https://lieke-ai.com/mb/data/formulas.html)] [[配套工具](https://doi.org/10.5281/zenodo.24554027)]
+- **Meridian Bridge 双语表 · 204 个中医术语** · `公开记录` · `列出 2 个文件` — 用汉字、拼音和英文检索同一术语，可用于阅读英文材料或检查译名是否一致。 [[DOI](https://doi.org/10.5281/zenodo.24546833)] [[项目说明](https://lieke-ai.com/mb/data/glossary.html)] [[配套工具](https://doi.org/10.5281/zenodo.24554027)]
+- **Meridian Bridge 双语表 · 20 条经络资料** · `公开记录` · `列出 2 个文件` — 收录十二经脉与奇经八脉，提供中英名称、循行描述和脏腑关联。适合与腧穴表交叉查词。 [[DOI](https://doi.org/10.5281/zenodo.24546823)] [[项目说明](https://lieke-ai.com/mb/data/meridians.html)] [[配套工具](https://doi.org/10.5281/zenodo.24554027)]
+- **Meridian Bridge 双语表 · 127 条基础理论资料** · `公开记录` · `列出 2 个文件` — 每条附中英说明和古籍出处，适合先查概念，再回到原书核对上下文。 [[DOI](https://doi.org/10.5281/zenodo.24546827)] [[项目说明](https://lieke-ai.com/mb/data/theory.html)] [[配套工具](https://doi.org/10.5281/zenodo.24554027)]
+- **Meridian Bridge 双语表 · 408 条腧穴资料** · `公开记录` · `列出 2 个文件` — 提供穴位名称、拼音、代码和归经。408 是整理项目的条数，WHO 西太区原书列出 361 个穴位，核对标准时请查原书。 [[DOI](https://doi.org/10.5281/zenodo.24518852)] [[项目说明](https://lieke-ai.com/mb/data/acupoints.html)] [[配套工具](https://doi.org/10.5281/zenodo.24554027)] [[WHO 原书](https://iris.who.int/handle/10665/353407)]
 - **中药多语名称与属性对照样本（50 条）** · `仅样本或子集` — 公开 JSON 样本含中、英、拉丁名称以及性味、归经等字段，适合测试术语对齐。只统计可见的 50 条，许可限制商业使用。 [[数据集](https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample)]
 - **针灸临床实践指南数据集** — 把针灸临床实践指南整理成数据集，以便在临床上直接使用。 [[论文](https://doi.org/10.1038/s41597-026-08112-3)]
 - **针刺手法视频标注与教学评估表** · `文件可见` · `CC BY 4.0` · `列出 4 个文件` — 四份表分列内部建模、外部验证和两类手法教学结果。可以核对训练与验证的区别，发布清单未确认提供原始视频。 [[DOI](https://doi.org/10.6084/m9.figshare.31878754.v1)] [[发布页](https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1)]
@@ -24,10 +31,12 @@
 - **Tongue-FLD 舌照与超声分组研究资料** · `核对发布页` — 项目列出 5,717 个样本，三组各 3,690、1,512 和 515 个。MFF-TDF 论文另列代码与数据入口。三个项目的队列描述有重合，未逐文件对比，样本数不能相加。图像复用条件另核。 [[HSM-TDF](https://github.com/MLDMXM2017/HSM-TDF)] [[HM-TDF](https://github.com/MLDMXM2017/HM-TDF)] [[MFF-TDF](https://github.com/MLDMXM2017/MFF-TDF)] [[关联论文](https://doi.org/10.1016/j.jare.2025.10.003)] [[开放论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316548/)]
 - **中药产品中文评论与情感分类** · `公开记录` — 数据卡列出 259 种产品的 234,879 条评论，按九比一分为训练和验证集。可用于研究类别失衡和消费评价，评论情感不能用来判断疗效。 [[数据集](https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment)]
 - **xihao1/Traditional-Chinese-Medicine-Knowledge** · `文件可见` — 整理自中医药基础理论与临床知识的结构化中医知识数据集，发布于 Hugging Face（2025年7月）。 [[数据集](https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge)]
+- **足部穴位标记数据** · `访问受限` — ScienceDB 登记了足部穴位标记资料。文件获取受限，公开说明未列样本数、标记点清单和标注格式。 [[DOI](https://doi.org/10.57760/sciencedb.23717)] [[发布页](https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c)]
 - **中医妇科专科症状同义词表** · `公开记录` · `CC BY-NC-SA 4.0` — 将崩漏、闭经、不孕和痛经四类文献中的症状表达对应到首选词。可做术语归一化评测，范围不含通用舌象、脉象描述。 [[DOI](https://doi.org/10.57760/sciencedb.25613)] [[发布页](https://www.scidb.cn/detail?dataSetId=ae0eabd45b64455bb55c2828fa158021)]
 - **舌像分割和分类研究资料** · `公开记录` — 发布页将研究任务列为舌像分割与分类，提供一个文件。页面未说明图像数量、标注格式或训练集划分，暂不能据此复现评测。 [[DOI](https://doi.org/10.5281/zenodo.15240589)]
 - **针刺提插与捻转的三维动作追踪数据** · `核对发布页` — 研究者在大鼠实验中记录提插、捻转的三维轨迹，并整理行为测量和机器学习结果。这是动物实验。DataCite 列出 CC BY 4.0，Figshare 的许可栏为空，复用前需确认。 [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)]
 - **中成药公开数据集（RAG-CPMF）** — RAG-CPMF配套的持续更新大规模中成药公开数据 [[数据](https://gitee.com/tcmdoc/cpm)] [[论文](https://doi.org/10.1016/j.phrs.2025.107883)]
+- **手机舌照与 2 型糖尿病分组数据** · `公开记录` — 按是否患 2 型糖尿病分组，每位参与者拍摄五次。训练与测试宜按人分开。第 2 版的相机说明与初版有差异，未核对图像是否更换。 [[DOI](https://doi.org/10.17632/hyb44jf936.2)] [[发布页](https://data.mendeley.com/datasets/hyb44jf936/2)] [[初版](https://doi.org/10.17632/hyb44jf936.1)] [[版本比较](https://data.mendeley.com/datasets/compare/hyb44jf936)]
 - **awesome_Chinese_medical_NLP** · `可查目录` — 中文医学自然语言处理资料目录，可按术语、语料、词向量、知识图谱、问答和评测查找。下载条件及授权要看每个原项目。 [[资料](https://github.com/GanjinZero/awesome_Chinese_medical_NLP)]
 - **中医专业词汇自定义词典** · `公开记录` — 发布者将中医术语整理成自定义词典，用来提高模型处理专业词汇时的权重。可对照自己的分词和检索词表检查漏词。登记许可为 ODC-BY。 [[DOI](https://doi.org/10.57760/sciencedb.14758)]
 - **TongueImage 复杂背景舌体分割资料** · `核对发布页` — 发布者仅说明用于复杂环境下的舌体分割，没有在介绍里列出原图和标注数量。请先核对文件构成，许可限非商业使用。 [[数据集](https://data.mendeley.com/datasets/ch5j8c8vg3/1)] [[DOI](https://doi.org/10.17632/ch5j8c8vg3.1)]
@@ -115,9 +124,11 @@
 - **TCM-Andrology-EMR** · `注意伦理限制` — 数据卡报告67,073次就诊、25,103名患者，金标准26,923条，提供按患者切分的JSONL；药味无剂量，舌脉字段稀缺。作者明确未做伦理审查与患者知情同意；仅作资源索引，数据来源与再利用依据需进一步核实。 [[数据集](https://huggingface.co/datasets/johnson/TCM-Andrology-EMR)]
 - **肝病症状与证候对照数据** · `公开记录` — 发布页列出 11,250 条诊断记录，症状和证候分别放在两张工作表。复用前需要确认两表如何关联，记录数不能直接作患者数。 [[数据集](https://data.mendeley.com/datasets/pxz9nmhhy9/1)] [[DOI](https://doi.org/10.17632/pxz9nmhhy9.1)]
 - **AcuiQ** — 从已发表文献中抽取的针灸选穴索引，按症状检索。每条记录附出处和证据类型（研究、典籍、网页、无来源），并记录原文的施治方式（针刺、电针、艾灸、指压等）和疗程。匿名使用，无需账号，提供 MCP 服务器和 REST API。数据库对十一条规范的偏离率登记表以 CC BY 4.0 公开。站内另售付费指南。 [[网站](https://acuiq.com)] [[MCP](https://acuiq.com/api/mcp)] [[API](https://acuiq.com/openapi.json)] [[数据](https://acuiq.com/wiki/research/conformance)]
+- **糖尿病足研究中的舌象特征和临床指标** · `公开记录` · `列出 1 个文件` — 相关研究纳入 391 人。发布说明列有舌象数值、足底硬度和临床指标。登记清单只有一个约 120 KB 的文件，不能据此认定包含整套原始照片。 [[DOI](https://doi.org/10.57760/sciencedb.17163)] [[发布页](https://www.scidb.cn/detail?dataSetId=501878dbe49d49a380cd3ef35d9a3503)] [[论文](https://doi.org/10.3389/fphys.2024.1473659)]
 - **六经辨证数据集** · `文件可见` — 项目将六经辨证材料分为 MYD 和 TCM-FD 两份 JSON 文件。说明较短，来源版本、标签定义和许可待核。 [[数据集](https://github.com/JustinWYJ/TCMdataset)]
 - **TCM-Lung 肺系病辨证处方编码集** · `仅样本或子集` — 项目报告处理了 14,948 条肺系病案，只公开其中 4,484 条编码记录。可查症状、证候、治法和处方编号的关系，不能用全量数字描述开放子集。 [[代码](https://github.com/2020MEAI/PresRecST)] [[论文](https://doi.org/10.1093/jamia/ocae066)]
 - **Famous Old TCM Doctors Cases** · `文件可见` — 来源于《当代名老中医典型医案集》的当代名老中医门诊病案，数据卡写明每案含病情描述、辨证论治思路和治疗方药。 [[数据集](https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors)]
+- **滑脉、弦脉与沉脉的 2,758 条记录** · `访问受限` — 发布方列出滑脉 413 条、弦脉 365 条、沉脉 1,980 条。信号已归一化，三组规模相差较大。记录数不能直接换算为受试者人数。 [[DOI](https://doi.org/10.57760/sciencedb.09756)] [[发布页](https://www.scidb.cn/detail?dataSetId=05669defa1344275b6f4557c771d131c)]
 - **2 型糖尿病湿热证辨识数据和算法** · `公开记录` — 发布页列出一份 CSV 表格和一个代码包。配套研究比较了六种机器学习方法，用问卷记录的症状和体征辨识湿热证。数据和论文各有许可，使用前请分别核对。 [[DOI](https://doi.org/10.5281/zenodo.7053152)] [[论文](https://doi.org/10.1016/j.heliyon.2023.e13289)]
 - **中医失眠医案的机器学习研究资料** · `核对发布页` · `CC BY 4.0` — 作者报告汇集一位医师的 654 例失眠医案，用于分析诊疗记录中的规律。该数字来自研究说明，原始医案的开放范围待核。 [[DOI](https://doi.org/10.21227/bws0-nm98)] [[发布页](https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine)]
 - **舌象、声音与脉象联合体质辨识配套数据** · `核对发布页` — 与 2019 年同名体质研究直接关联。数据页列有下载入口，注册元数据仍保留曾经的限期开放标记。未核实是否包含原始音频、图像或波形。 [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)]
@@ -210,6 +221,7 @@
 - **CMed-Eval：中文医疗大模型系统评测基准（19个子数据集，涵盖显性知识挖掘、隐性知识应用与医学伦理）** — 哈尔滨工业大学（深圳）陈清财团队与中山大学附属第八医院于2026年12月发布的中文医疗大模型系统评测基准，包含19个子数据集（含中医与中文临床任务、121种罕见病诊疗数据），分显性知识挖掘、隐性知识应用与医学伦理评测三大递进任务族，CC BY 4.0开源。 [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** · `仅开放标注` · `CC BY 4.0` · `列出 1 个文件` — 面向中医问答的证据选择标注，训练集 26,432 对，开发集 4,978 对。公开包保留编号和标签，未附原文和逐题测试标签，需另行取得并对齐来源文本。 [[Zenodo](https://zenodo.org/records/24035358)] [[概念DOI](https://doi.org/10.5281/zenodo.24035357)] [[版本DOI](https://doi.org/10.5281/zenodo.24035358)]
 - **SQRCD 方剂区分与反事实评测资料** · `核对发布页` — 第 4 版提供评测代码、配置、派生结果和去标识的标注一致性资料。受限的第三方原始库和评审工作表不在包内，代码与数据许可需分开查。 [[数据集](https://zenodo.org/records/22103254)] [[DOI](https://doi.org/10.5281/zenodo.22103254)]
+- **80 个中医术语的英译选择与模型回答** · `公开记录` · `列出 1 个文件` — 同一个术语有几种英译时，模型会选哪种、怎么解释，切换到标准编写场景后会不会改选？附表逐项列出候选词与三轮输出，便于复查。 [[DOI](https://doi.org/10.5281/zenodo.21783713)] [[论文](https://doi.org/10.1075/term.00097.yu)]
 - **TCM-RobustSDT** · `文件可见` · `CC BY 4.0` · `列出 137 个文件` — 分别评估单次就诊和连续病历中的中医临床推理。项目给出 8 项单次就诊指标和 6 项连续病历指标，并公布自动评分模型及使用说明。 [[数据集](https://doi.org/10.6084/m9.figshare.33054974)] [[项目](https://github.com/DYJG-research/TCM-RobustSDT)] [[评分模型](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)] [[版本 DOI](https://doi.org/10.6084/m9.figshare.33054974.v2)]
 - **大模型辨证论治评测基准** — Scientific Data发布的辨证论治基准，用来评估大模型的中医临床应用能力 [[论文](https://doi.org/10.1038/s41597-026-07587-4)]
 - **病机思维链证候识别数据** · `访问受限` — 比较病机推理与证候标注的数据，包含结构化病案、参考标签和模型预测。登记页公开，数据访问受限。 [[数据集](https://doi.org/10.57760/sciencedb.35044)]
@@ -333,7 +345,7 @@
 - **经穴名称与定位** · `可查目录` — 按名称和定位查经穴。对比穴位定位图像集时，先核对标注依据的版次。2021-11-26 实施，替代 GB/T 12346-2006。 [[网站](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=397548AE7248D3D87DD15E0AB8107185)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73ADD430EE05397BE0A0A206B)]
 - **中医药知识服务平台** — 中国中医科学院中医药信息研究所维护的知识服务首页，面向知识检索、知识图谱和疾病画像。同一信息所的中医学专业知识服务系统关于页写明，2019年起受中国工程科技知识中心委托建设专业知识服务，汇聚病证、方剂、中药与文献资源。首页可打开；高校试用说明要求校园网注册登录，未见公开批量下载。 [[网站](https://www.tcmkb.cn/)]
 - **ICD-11 传统医学病情补充章** — WHO 对 ICD-11 补充章 Traditional Medicine Conditions 的官方说明。该章用于发病数据的可选双编码，不用于死亡报告。当前模块 I 覆盖源于古代中国、现用于中国、日本、韩国及其他地区的传统医学病情。本页是章节说明，具体编码在 ICD-11 浏览器中查阅，页面公开。 [[网站](https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine)]
-- **WHO 西太平洋区标准针灸穴位定位** — WHO 西太平洋区办事处2008年出版、2009年重印的穴位定位标准。IRIS 记录写明包含体表定位方法和361个穴位，用于教学、科研、临床、出版和学术交流，并提供英文 PDF。中国、日本、韩国专家参与定位协调。记录页公开。 [[网站](https://iris.who.int/handle/10665/353407)]
+- **WHO 西太平洋区标准针灸穴位定位** · `在线阅读` — WHO 西太平洋区办事处2008年出版、2009年重印的穴位定位标准。IRIS 记录写明包含体表定位方法和361个穴位，用于教学、科研、临床、出版和学术交流，并提供英文 PDF。中国、日本、韩国专家参与定位协调。记录页公开。 [[网站](https://iris.who.int/handle/10665/353407)] [[英文原书](https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?isAllowed=y&sequence=1#page=11)]
 
 <a name="catalog-topic-11"></a>
 
@@ -348,6 +360,7 @@
 
 ## 语料/指令
 
+- **TCM-YIAN 中医医案结构化抽取** · `访问受限` — 面向医案信息抽取的指令微调数据。10 月 2 日登记的版本限制访问，公开说明未列病例数、抽取字段或训练测试划分。 [[DOI](https://doi.org/10.5281/zenodo.23096666)]
 - **TCM-m3 检索训练数据** · `公开记录` — 同一发布者提供的向量检索资料，文件为 retrieval_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。 [[数据集](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[相关模型](https://huggingface.co/cduoduo/TCM-m3)]
 - **TCM-Rerank-v2-m3 排序训练数据** · `公开记录` — 同一发布者提供的候选重排序资料，文件为 reranker_data.jsonl。数据卡没有说明样本来源和划分，使用前需另核。 [[数据集](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[相关模型](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
 

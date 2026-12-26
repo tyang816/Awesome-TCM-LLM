@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 283 | 获取条件 Access 205 · 许可备注 Licence notes 204 | 缺访问说明 78 · 缺许可备注 79 |
+| [数据 · Data](Datasets.md) | 296 | 获取条件 Access 219 · 许可备注 Licence notes 218 | 缺访问说明 77 · 缺许可备注 78 |
 | [模型与产品 · Models](Models.md) | 144 | HF 目录 38 条，38 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 146 | 同族号 106 | 族号待查 40 |
 | [人物 · People](People.md) | 584 | 单列校方导师依据 191 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 767 | 附代码 56 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 769 | 附代码 56 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 221 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -59,12 +59,12 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 87 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 86 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-87 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+86 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 70</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 69</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
@@ -133,7 +133,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [TradMPD](<https://dentomed.toyama-wakan.net/en/>) | `ds-tradmpd` |
 | [TCM Database@Taiwan 中药三维结构库](<https://doi.org/10.1371/journal.pone.0015939>) | `ds-tcm-taiwan` |
 | [TCMGeneDIT 中药–基因–疾病文本挖掘库](<https://doi.org/10.1186/1472-6882-8-58>) | `ds-tcmgenedit` |
-| [WHO 西太平洋区标准针灸穴位定位](<https://iris.who.int/handle/10665/353407>) | `ds-who-acupoint` |
 | [KTKP Traditional Medicine](<https://koreantk.com/ktkp2014/about/introduction.page>) | `ds-ktkp-tm` |
 | [OASIS 韩国传统医学信息门户](<https://oasis.kiom.re.kr/>) | `ds-oasis-kiom` |
 | [ETHMEDmmm](<https://ethmed.toyama-wakan.net/>) | `ds-ethmedmmm` |

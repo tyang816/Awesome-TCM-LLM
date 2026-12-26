@@ -7866,10 +7866,16 @@ items:
   - east-asian-tm
   links:
     网站: https://iris.who.int/handle/10665/353407
+    英文原书: https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?isAllowed=y&sequence=1#page=11
   orgs:
   - 世界卫生组织西太平洋区办事处
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-26'
+  access: public-reading
+  access_checked_at: '2026-12-26'
+  license_note: WHO publication record. Check the rights notice in the source edition. The Meridian Bridge licence does not apply to this book.
+  related_ids:
+  - ds-meridian-bridge-acupoints
 - id: ds-gbt-12346
   name: GB/T 12346-2021
   type: dataset
@@ -11371,17 +11377,21 @@ items:
   name: From readable to executable
   type: resource
   year: 2026
-  venue: Terminology International Journal of Theoretical and Applied Issues in Specializ
-  summary_zh: 作者用同一套三种提示，让ChatGPT-4o检验世界卫生组织2007年和2022年中医术语标准是否给出了足够明确的信息，以便在并存的英译变体中做可审计的选择。
+  venue: Terminology
+  summary_zh: 研究用 80 个中医术语测试 ChatGPT-4o。每个术语先选一种英译，再解释理由，最后切换到标准编写场景，观察选择是否改变。附表可逐项查看模型回答。
   tags:
   - evaluation
   - tool
   links:
     DOI: https://doi.org/10.1075/term.00097.yu
+    数据: https://doi.org/10.5281/zenodo.21783713
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   orgs:
   - University of Malaya
+  doi: 10.1075/term.00097.yu
+  related_ids:
+  - ds-who-terminology-80-variants
 - id: tcmrd-kg-design-development
   name: 'TCMRD-KG: Design and Development of a Rheumatism Knowledge Graph Based on Ancient Chinese Literature'
   type: resource
@@ -45204,3 +45214,378 @@ items:
     LSAN: https://huggingface.co/zw1223/qihuang-ai-model
   status: published
   verified_at: '2026-12-26'
+- id: ds-tcm-yian-structured
+  name: TCM-YIAN for structured extraction from TCM case histories
+  title_zh: TCM-YIAN 中医医案结构化抽取
+  type: dataset
+  section: 语料/指令
+  year: 2026
+  date: 2026.10.02
+  venue: Zenodo
+  doi: 10.5281/zenodo.23096666
+  access: restricted
+  license_note: CC BY-NC 4.0 listed on the restricted deposit. Do not transfer the licence of the earlier unavailable deposit.
+  access_checked_at: '2026-12-26'
+  summary_zh: 面向医案信息抽取的指令微调数据。10 月 2 日登记的版本限制访问，公开说明未列病例数、抽取字段或训练测试划分。
+  tags:
+  - corpus
+  - instruction
+  - extraction
+  links:
+    DOI: https://doi.org/10.5281/zenodo.23096666
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.23053182
+- id: ds-who-terminology-80-variants
+  name: English translation choices for 80 WHO TCM terms
+  title_zh: 80 个中医术语的英译选择与模型回答
+  type: dataset
+  section: 评测基准
+  year: 2026
+  date: 2026.08.04
+  venue: Zenodo
+  doi: 10.5281/zenodo.21783713
+  access: open
+  license_note: CC BY 4.0 for the deposit. The cited WHO publications have their own terms.
+  access_checked_at: '2026-12-26'
+  summary_zh: 同一个术语有几种英译时，模型会选哪种、怎么解释，切换到标准编写场景后会不会改选？附表逐项列出候选词与三轮输出，便于复查。
+  tags:
+  - glossary
+  - evaluation
+  - benchmark
+  links:
+    DOI: https://doi.org/10.5281/zenodo.21783713
+    论文: https://doi.org/10.1075/term.00097.yu
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.21783712
+  related_ids:
+  - from
+  listed_files: 1
+- id: ds-sciencedb-pulse-three-patterns
+  name: Chinese pulse patterns in three labelled groups
+  title_zh: 滑脉、弦脉与沉脉的 2,758 条记录
+  type: dataset
+  section: 临床结构化 / 处方
+  year: 2023
+  date: 2023.07.28
+  venue: Science Data Bank
+  doi: 10.57760/sciencedb.09756
+  access: restricted
+  license_note: Restricted access. No reuse licence confirmed in the DOI metadata.
+  access_checked_at: '2026-12-26'
+  summary_zh: 发布方列出滑脉 413 条、弦脉 365 条、沉脉 1,980 条。信号已归一化，三组规模相差较大。记录数不能直接换算为受试者人数。
+  tags:
+  - pulse
+  - classification
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.09756
+    发布页: https://www.scidb.cn/detail?dataSetId=05669defa1344275b6f4557c771d131c
+  status: published
+  verified_at: '2026-12-26'
+  version: V1
+- id: ds-sciencedb-foot-acupoints
+  name: Foot acupoint dataset
+  title_zh: 足部穴位标记数据
+  type: dataset
+  section: 公开资料整理
+  year: 2025
+  date: 2025.04.21
+  venue: Science Data Bank
+  doi: 10.57760/sciencedb.23717
+  access: restricted
+  license_note: Restricted access. No reuse licence confirmed in the DOI metadata.
+  access_checked_at: '2026-12-26'
+  summary_zh: ScienceDB 登记了足部穴位标记资料。文件获取受限，公开说明未列样本数、标记点清单和标注格式。
+  tags:
+  - acupuncture
+  - annotation
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.23717
+    发布页: https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c
+  status: published
+  verified_at: '2026-12-26'
+  version: V1
+- id: ds-tongue-t2dm-mendeley
+  name: Type 2 Diabetes Mellitus Tongue Dataset
+  title_zh: 手机舌照与 2 型糖尿病分组数据
+  type: dataset
+  section: 公开资料整理
+  year: 2024
+  date: 2024.10.07
+  venue: Mendeley Data
+  doi: 10.17632/hyb44jf936.2
+  access: open
+  license_note: CC BY 4.0 per Mendeley Data metadata. Check consent and image reuse conditions.
+  access_checked_at: '2026-12-26'
+  summary_zh: 按是否患 2 型糖尿病分组，每位参与者拍摄五次。训练与测试宜按人分开。第 2 版的相机说明与初版有差异，未核对图像是否更换。
+  tags:
+  - tongue
+  - multimodal
+  links:
+    DOI: https://doi.org/10.17632/hyb44jf936.2
+    发布页: https://data.mendeley.com/datasets/hyb44jf936/2
+    初版: https://doi.org/10.17632/hyb44jf936.1
+    版本比较: https://data.mendeley.com/datasets/compare/hyb44jf936
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.17632/hyb44jf936
+  version: V2
+- id: ds-ftongue-4-faisalabad
+  name: FTongue-4 smartphone tongue images from Faisalabad
+  title_zh: FTongue-4 巴基斯坦手机舌照
+  type: dataset
+  section: 公开资料整理
+  year: 2026
+  date: 2026.12.19
+  venue: Zenodo
+  doi: 10.5281/zenodo.25425230
+  access: restricted
+  license_note: CC BY-NC 4.0 listed by DataCite. Files are restricted by Zenodo. Check permissions and consent separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 作者报告 815 张舌照，分四组。部分参与者有多张照片，健康组与患者组招募来源也不同。文件受限，需留意分组和采集条件对模型结果的影响。
+  tags:
+  - tongue
+  - multimodal
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25425230
+    配套项目: https://github.com/shahzad447/H-LCDTNet-RF
+  status: published
+  verified_at: '2026-12-26'
+  version: '1.0'
+  concept_doi: 10.5281/zenodo.25425229
+- id: ds-sciencedb-diabetic-foot-tongue
+  name: Diabetic Foot Tongue Image Database
+  title_zh: 糖尿病足研究中的舌象特征和临床指标
+  type: dataset
+  section: 临床结构化 / 处方
+  year: 2024
+  date: 2024.11.20
+  venue: Science Data Bank
+  doi: 10.57760/sciencedb.17163
+  access: open
+  license_note: CC0 1.0 listed for the data deposit. Do not assume it covers original photographs or article figures.
+  access_checked_at: '2026-12-26'
+  summary_zh: 相关研究纳入 391 人。发布说明列有舌象数值、足底硬度和临床指标。登记清单只有一个约 120 KB 的文件，不能据此认定包含整套原始照片。
+  tags:
+  - tongue
+  - multimodal
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.17163
+    发布页: https://www.scidb.cn/detail?dataSetId=501878dbe49d49a380cd3ef35d9a3503
+    论文: https://doi.org/10.3389/fphys.2024.1473659
+  status: published
+  verified_at: '2026-12-26'
+  version: V1
+  related_ids:
+  - paper-pmid-39691096
+  listed_files: 1
+- id: paper-pmid-39691096
+  name: Predicting the diabetic foot in the population of type 2 diabetes mellitus from tongue images and clinical information using multi-modal deep learning
+  title_zh: 舌照与临床信息联合分析糖尿病足的研究
+  type: resource
+  year: 2024
+  venue: Front Physiol
+  doi: 10.3389/fphys.2024.1473659
+  summary_zh: 研究纳入 391 人，其中 267 人为糖尿病足患者。论文比较舌照、临床信息和两者结合的分类表现，配套数据页列出可用的数值特征。
+  tags:
+  - tongue
+  - multimodal
+  - machine-learning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39691096/
+    DOI: https://doi.org/10.3389/fphys.2024.1473659
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11649646/
+    数据: https://doi.org/10.57760/sciencedb.17163
+  status: published
+  verified_at: '2026-12-26'
+  related_ids:
+  - ds-sciencedb-diabetic-foot-tongue
+  license_note: Bibliographic record only. Check article, figure and data terms separately.
+- id: ds-meridian-bridge-acupoints
+  name: Meridian Bridge bilingual data · 408 acupoint records
+  title_zh: Meridian Bridge 双语表 · 408 条腧穴资料
+  type: dataset
+  section: 公开资料整理
+  year: 2026
+  date: 2026.11.25
+  venue: Fuyunxiong Beijing Health Technology Co., Ltd.
+  doi: 10.5281/zenodo.24518852
+  access: open
+  license_note: CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 提供穴位名称、拼音、代码和归经。408 是整理项目的条数，WHO 西太区原书列出 361 个穴位，核对标准时请查原书。
+  tags:
+  - acupuncture
+  - glossary
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24518852
+    项目说明: https://lieke-ai.com/mb/data/acupoints.html
+    配套工具: https://doi.org/10.5281/zenodo.24554027
+    WHO 原书: https://iris.who.int/handle/10665/353407
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.24518851
+  listed_files: 2
+  related_ids:
+  - meridian-bridge-offline
+  - ds-who-acupoint
+- id: ds-meridian-bridge-meridians
+  name: Meridian Bridge bilingual data · 20 meridian and vessel records
+  title_zh: Meridian Bridge 双语表 · 20 条经络资料
+  type: dataset
+  section: 公开资料整理
+  year: 2026
+  date: 2026.11.26
+  venue: Fuyunxiong Beijing Health Technology Co., Ltd.
+  doi: 10.5281/zenodo.24546823
+  access: open
+  license_note: CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 收录十二经脉与奇经八脉，提供中英名称、循行描述和脏腑关联。适合与腧穴表交叉查词。
+  tags:
+  - acupuncture
+  - glossary
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24546823
+    项目说明: https://lieke-ai.com/mb/data/meridians.html
+    配套工具: https://doi.org/10.5281/zenodo.24554027
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.24546822
+  listed_files: 2
+  related_ids:
+  - meridian-bridge-offline
+- id: ds-meridian-bridge-glossary
+  name: Meridian Bridge bilingual data · 204 terminology entries
+  title_zh: Meridian Bridge 双语表 · 204 个中医术语
+  type: dataset
+  section: 公开资料整理
+  year: 2026
+  date: 2026.11.26
+  venue: Fuyunxiong Beijing Health Technology Co., Ltd.
+  doi: 10.5281/zenodo.24546833
+  access: open
+  license_note: CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 用汉字、拼音和英文检索同一术语，可用于阅读英文材料或检查译名是否一致。
+  tags:
+  - glossary
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24546833
+    项目说明: https://lieke-ai.com/mb/data/glossary.html
+    配套工具: https://doi.org/10.5281/zenodo.24554027
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.24546832
+  listed_files: 2
+  related_ids:
+  - meridian-bridge-offline
+- id: ds-meridian-bridge-theory
+  name: Meridian Bridge bilingual data · 127 theory entries
+  title_zh: Meridian Bridge 双语表 · 127 条基础理论资料
+  type: dataset
+  section: 公开资料整理
+  year: 2026
+  date: 2026.11.26
+  venue: Fuyunxiong Beijing Health Technology Co., Ltd.
+  doi: 10.5281/zenodo.24546827
+  access: open
+  license_note: CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 每条附中英说明和古籍出处，适合先查概念，再回到原书核对上下文。
+  tags:
+  - glossary
+  - classics
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24546827
+    项目说明: https://lieke-ai.com/mb/data/theory.html
+    配套工具: https://doi.org/10.5281/zenodo.24554027
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.24546826
+  listed_files: 2
+  related_ids:
+  - meridian-bridge-offline
+- id: ds-meridian-bridge-herbs
+  name: Meridian Bridge bilingual data · 322 materia medica records
+  title_zh: Meridian Bridge 双语表 · 322 条中药资料
+  type: dataset
+  section: 公开资料整理
+  year: 2026
+  date: 2026.11.26
+  venue: Fuyunxiong Beijing Health Technology Co., Ltd.
+  doi: 10.5281/zenodo.24546812
+  access: open
+  license_note: CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 按中英名称查分类、性味和文献说明。项目没有提供剂量、适应证或处方。
+  tags:
+  - herbal
+  - glossary
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24546812
+    项目说明: https://lieke-ai.com/mb/data/herbs.html
+    配套工具: https://doi.org/10.5281/zenodo.24554027
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.24546811
+  listed_files: 2
+  related_ids:
+  - meridian-bridge-offline
+- id: ds-meridian-bridge-formulas
+  name: Meridian Bridge bilingual data · 213 classical formula records
+  title_zh: Meridian Bridge 双语表 · 213 条方剂资料
+  type: dataset
+  section: 公开资料整理
+  year: 2026
+  date: 2026.11.26
+  venue: Fuyunxiong Beijing Health Technology Co., Ltd.
+  doi: 10.5281/zenodo.24546818
+  access: open
+  license_note: CC BY 4.0 for this independent compilation. Check the terms for referenced works separately.
+  access_checked_at: '2026-12-26'
+  summary_zh: 提供中英文献条目，列有方名、组成和出处。仅供核对文献，不列剂量。
+  tags:
+  - herbal
+  - classics
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24546818
+    项目说明: https://lieke-ai.com/mb/data/formulas.html
+    配套工具: https://doi.org/10.5281/zenodo.24554027
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.24546817
+  listed_files: 2
+  related_ids:
+  - meridian-bridge-offline
+- id: meridian-bridge-offline
+  name: Meridian Bridge offline acupoint search
+  title_zh: Meridian Bridge 离线穴位检索工具
+  type: resource
+  year: 2026
+  date: 2026.11.26
+  venue: Fuyunxiong Beijing Health Technology Co., Ltd.
+  doi: 10.5281/zenodo.24554027
+  access: open
+  license_note: The Zenodo deposit lists CC BY 4.0. Check the applicable terms for bundled software and source references.
+  access_checked_at: '2026-12-26'
+  summary_zh: 按编号、中文、拼音或英文找穴位。工具包附六张中英表，共 1,294 条记录。相同表格已按主题分别编目。
+  tags:
+  - tool
+  - acupuncture
+  - glossary
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24554027
+    项目说明: https://lieke-ai.com/mb/data/
+  status: published
+  verified_at: '2026-12-26'
+  concept_doi: 10.5281/zenodo.24554026
+  listed_files: 1
+  related_ids:
+  - ds-meridian-bridge-acupoints
+  - ds-meridian-bridge-meridians
+  - ds-meridian-bridge-glossary
+  - ds-meridian-bridge-theory
+  - ds-meridian-bridge-herbs
+  - ds-meridian-bridge-formulas

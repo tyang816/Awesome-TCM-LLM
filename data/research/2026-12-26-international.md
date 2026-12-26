@@ -213,3 +213,42 @@ Weights were neither downloaded nor tested. Counts below cover relevant files in
 - 已有 `bianque` 补 [1.0 版](https://huggingface.co/scutcyr/BianQue-1.0)。为 `hf-tcmconverse-4b-sft` 关联 [DPO](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment) 和 [PPO](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment) 说明。后两页未见权重，不计为新模型。ShizhenGPT 的两个第三方同名发布未核对文件一致性，优先保留作者链接。
 - [TCMP-300 论文](https://doi.org/10.1038/s41597-025-05522-7) 对应 [Figshare v1](https://doi.org/10.6084/m9.figshare.29432726.v1) 与 [v2](https://doi.org/10.6084/m9.figshare.29432726.v2)，合并到 `ds-tcmp-300`。[DataCite v2](https://api.datacite.org/dois/10.6084/m9.figshare.29432726.v2) 标有 CC BY 4.0，[Figshare 文件清单](https://api.figshare.com/v2/articles/29432726) 许可字段为空。两份同账号模型配置均写 300 类，但没有足够证据逐一对应论文的模型，暂不收为论文权重。
 - 继续核对 [TCMP_CLS_MODEL](https://huggingface.co/winycg/TCMP_CLS_MODEL)、[TCM-resnet50d](https://huggingface.co/winycg/TCM-resnet50d)、[TAIDE TCM](https://huggingface.co/AlinaTsai/taide_Llama-3.1-TAIDE-LX-8B-Chat_TCM_ALL)、[TCM GRPO](https://huggingface.co/zyc-zju/TCM-1.5B-GRPO)、[TCM RAG](https://huggingface.co/sijiasijia/TCM-rag-qwen2.5-7b) 等候选的任务依据、训练说明和许可。仅有项目名、模板说明或增量文件不足以证明发布了完整系统。
+
+## 从 DOI 查数据和附件 · Finding datasets through DOI records
+
+以 [DataCite](https://commons.datacite.org/) 的标题及 Dataset 类型筛选。下列为每组命中数，含总 DOI、多个版本、论文附件及无关条目。合并得到 942 个不同的 DOI。按总 DOI、版本关系、题名、站点编号及已有论文链接查重。检索结果仍有未逐条核实的候选。
+
+| 方向 · Topic | 标题检索词 · Title alternatives | 命中 · Hits |
+| --- | --- | ---: |
+| 舌象 | tongue diagnosis, tongue coating, tongue image, tongue segmentation, tongue classification, tongue dataset, 舌诊, 舌象 | 48 |
+| 经穴 | acupoint, acupuncture points, acupuncture point, acupoints, acupoint localization, 经络, 穴位 | 148 |
+| 中医、汉方与韩医 | traditional Chinese medicine, Kampo medicine, traditional Korean medicine, 中医, 中醫, 汉方, 漢方, 한의학 | 726 |
+| 脉象与评测 | pulse diagnosis, wrist pulse, pulse wave classification, radial pulse waveform, pulse pattern, 脉诊, 脈診, 脉象, 中医大模型, TCM-LLM, TCM benchmark | 21 |
+
+单独追查 Meridian Bridge Open Data 和 TCM-YIAN。两次检索分别命中 14 和 3 个 DOI。以下 13 条数据、1 项工具、1 篇研究具有独立入口。工具附带的 6 份表已按主题列出，1,294 是发布方的表内记录数，不能加到目录总数。未读取或发布个人数据。
+
+The four searches returned 942 distinct DOI strings, including versions, supplementary files and false positives. Additional title searches followed two projects. The list below covers selected records after cross-checking. Visibility of a description does not imply file access.
+
+- `ds-tcm-yian-structured` [TCM-YIAN for structured extraction from TCM case histories](https://doi.org/10.5281/zenodo.23096666)
+- `ds-who-terminology-80-variants` [English translation choices for 80 WHO TCM terms](https://doi.org/10.5281/zenodo.21783713)
+- `ds-sciencedb-pulse-three-patterns` [Chinese pulse patterns in three labelled groups](https://doi.org/10.57760/sciencedb.09756)
+- `ds-sciencedb-foot-acupoints` [Foot acupoint dataset](https://doi.org/10.57760/sciencedb.23717)
+- `ds-tongue-t2dm-mendeley` [Type 2 Diabetes Mellitus Tongue Dataset](https://doi.org/10.17632/hyb44jf936.2)
+- `ds-ftongue-4-faisalabad` [FTongue-4 smartphone tongue images from Faisalabad](https://doi.org/10.5281/zenodo.25425230)
+- `ds-sciencedb-diabetic-foot-tongue` [Diabetic Foot Tongue Image Database](https://doi.org/10.57760/sciencedb.17163)
+- `paper-pmid-39691096` [Predicting the diabetic foot in the population of type 2 diabetes mellitus from tongue images and clinical information using multi-modal deep learning](https://pubmed.ncbi.nlm.nih.gov/39691096/)
+- `ds-meridian-bridge-acupoints` [Meridian Bridge bilingual data · 408 acupoint records](https://doi.org/10.5281/zenodo.24518852)
+- `ds-meridian-bridge-meridians` [Meridian Bridge bilingual data · 20 meridian and vessel records](https://doi.org/10.5281/zenodo.24546823)
+- `ds-meridian-bridge-glossary` [Meridian Bridge bilingual data · 204 terminology entries](https://doi.org/10.5281/zenodo.24546833)
+- `ds-meridian-bridge-theory` [Meridian Bridge bilingual data · 127 theory entries](https://doi.org/10.5281/zenodo.24546827)
+- `ds-meridian-bridge-herbs` [Meridian Bridge bilingual data · 322 materia medica records](https://doi.org/10.5281/zenodo.24546812)
+- `ds-meridian-bridge-formulas` [Meridian Bridge bilingual data · 213 classical formula records](https://doi.org/10.5281/zenodo.24546818)
+- `meridian-bridge-offline` [Meridian Bridge offline acupoint search](https://doi.org/10.5281/zenodo.24554027)
+
+- [TCM-YIAN](https://doi.org/10.5281/zenodo.23096666) 在 Zenodo 标为受限，登记 CC BY-NC 4.0。较早的[同名登记](https://doi.org/10.5281/zenodo.23008094)另有总 DOI，关联版本的 Zenodo 接口返回 410。未沿用早期登记的授权。
+- 脉象条目列出的三个类别合计 2,758 条。脚部穴位数据和脉象数据均标为受限。FTongue-4 同时标有非商业许可和文件访问限制。
+- [糖尿病足论文](https://pubmed.ncbi.nlm.nih.gov/39691096/)与 [ScienceDB](https://doi.org/10.57760/sciencedb.17163) 互链。[Kaggle 同主题条目](https://doi.org/10.34740/kaggle/dsv/10752720) 也提到 391 例，数据重合情况未核实，暂不重复收录。[Mendeley 版本对照](https://data.mendeley.com/datasets/compare/hyb44jf936) 的设备描述曾变更。
+- [英译选择论文](https://www.benjamins.com/catalog/term.00097.yu)与 80 个术语的配套表相连。此前收录的 49 个脉诊术语对照和 18 个术语的多语提示实验是另外两项工作。
+- [WHO 英文原书](https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?isAllowed=y&sequence=1#page=11)收录 361 个穴位。[Meridian Bridge 腧穴表](https://doi.org/10.5281/zenodo.24518852)是独立整理的数据，发布者称有 408 条，不以此替代原书的标准条数。六张表各有两个公开文件，工具有一个公开文件。未下载或执行工具。
+- 已有 KampoBench、穴位网络、EviTCM、三部千叶大学藏脉学医书及 TCM 术语提示实验等记录，较早版本、总 DOI 与修订版不重复录入。通用问答资料命中“中医”时需排除“中文医疗”等分词误匹配。
+- 后续核实 [TCM LLM Clinical Reasoning Evaluation Dataset](https://doi.org/10.34740/kaggle/dsv/15776168) 的可用入口，Kaggle 地址本次 HEAD 请求返回 404，暂不计入。另查[手工舌象样例](https://doi.org/10.13140/RG.2.2.18529.86881)的原数据归属，以及[印度传统脉诊资料](https://doi.org/10.21227/aek3-p080)适用的跨传统医学比较范围。
