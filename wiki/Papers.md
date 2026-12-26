@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 812 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+共 813 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
 [Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
 
@@ -317,7 +317,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 处方 / 组方（63）
+## 处方 / 组方（64）
 
 荐药、组方、药对
 
@@ -377,8 +377,9 @@
 </details>
 
 <details>
-<summary>2024 · 9</summary>
+<summary>2024 · 10</summary>
 
+- [*Digital Chinese Medicine*] **TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine** TCMLLM-PR 研究中医处方推荐。论文报告从 8 类来源整理出 68,654 条指令微调样本。作者项目说明使用 ChatGLM，并注明大量数据由模型生成。公开示例不能作为诊疗依据。 [[论文](https://doi.org/10.1016/j.dcmed.2025.01.007)] [[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2589377725000072)] [[代码](https://github.com/2020MEAI/TCMLLM)] [[项目说明](https://huggingface.co/TCMAI/TCMLLM)]
 - [*GitHub*] **用 InternLM2 微调中药问答模型的示例** 以常用中药资料为例说明如何准备训练环境并微调问答模型。这里收录代码示例，未验证独立成品权重。 [kofancy2023] [[代码](https://github.com/kofancy2023/internlm2-chat-cmed)]
 - [*Analytical Chemistry*] **质谱机器学习预测中药毒性** 用质谱和机器学习预测中药毒性。 [[DOI](https://doi.org/10.1021/acs.analchem.4c05311)]
 - [*Computer Methods in Biomechanics and Biomedical Engineering*] **复方煎煮时长分类** 按多维特征给中药复方的煎煮时长做分类。2024 年发表。 [[DOI](https://doi.org/10.1080/10255842.2024.2302225)]
@@ -763,7 +764,7 @@ NER、关系抽取、BERT 类编码器
 - [*BMC Health Services Research*] **Analysis of factors influencing hospitalization cost of patients with distal radius fractures: an empirical study based on public traditional Chinese medicine hospitals in two cities, China** Mengen Chen、Jingyu Yang、Haojia Hou、Baozhu Zheng、Shiji Xia、Yuhan Wang等 等于 2024.05.09 发表在 BMC Health Services Research 的中医药研究论文（开放获取），围绕“Analysis of factors influencing hospitalizati… [[DOI](https://doi.org/10.1186/s12913-024-10953-w)] [[PDF](https://link.springer.com/content/pdf/10.1186/s12913-024-10953-w.pdf)]
 - [*BMC Complementary Medicine and Therapies*] **Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol** Liuyang Huang、Sha Yang、Guixing Xu、Qin Luo、Chunyan Yang、Hao Tian等 等于 2024.03.07 发表在 BMC Complementary Medicine and Therapies 的中医药研究论文（开放获取），围绕“Efficacy of acupuncture as an adjuncti… [[DOI](https://doi.org/10.1186/s12906-024-04412-6)] [[PDF](https://link.springer.com/content/pdf/10.1186/s12906-024-04412-6.pdf)]
 - [*Studies in Health Technology and Informatics*] **将 OMOP 通用数据模型应用于传统东亚医学数据集的可行性** Jiyun Cha、Eun Kyoung Ahn、Young-Heum Yoon、Man Young Park。发表于 Studies in Health Technology and Informatics 2024 年、MEDINFO 2023 论文集第 1349–1351 页的 3 页会议短文，从面瘫、痛经和中风的韩医临床指南抽取条目并映射到 OMOP… [韩国韩医学研究院，韩国韩医药振兴院] [[DOI](https://doi.org/10.3233/SHTI231189)] [[论文](https://ebooks.iospress.nl/doi/10.3233/SHTI231189)]
-- [*JAMIA*] **灵丹 JAMIA：面向临床推理的中医知识编码** JAMIA论文提出灵丹，用大模型加强中医知识编码以提升临床推理任务。与后来的Digital Chinese Medicine灵丹处方评测不是同一篇 [北京交通大学，天士力] [[DOI](https://doi.org/10.1093/jamia/ocae087)]
+- [*JAMIA*] **灵丹 JAMIA：面向临床推理的中医知识编码** 论文研究如何将中医药知识编码到灵丹模型中，用于临床推理任务。可对照项目提供的基础模型和处方推荐版，另见同期独立项目 TCMLLM-PR 的处方推荐研究。 [北京交通大学，天士力] [[DOI](https://doi.org/10.1093/jamia/ocae087)] [[代码](https://github.com/TCMAI-BJTU/LingdanLLM)]
 - [*Heliyon*] **多囊卵巢证型的多标签预测** 比较不同特征选择和多标签模型，预测多囊卵巢综合征患者的中医证型。2024 年发表在 Heliyon。 [[DOI](https://doi.org/10.1016/j.heliyon.2024.e35283)]
 - [*Chinese Journal of Pharmacovigilance*] **中药肝损伤不良反应的风险信号** 用不良反应监测数据，探索中药所致肝损伤的新风险信号和易感因素。期刊页给出论文，没有放出个例表。 [[论文](https://zgywjj.magtechjournal.com/EN/10.19803/j.1672-8629.20230779)] [[PDF](https://zgywjj.magtechjournal.com/EN/article/downloadArticleFile.do?attachType=PDF&id=3442)]
 - [*arXiv*] **中医提示工程框架** 基于提示工程框架的大语言模型中医智能理解方法 [[论文](https://arxiv.org/abs/2410.19451)]

@@ -67,7 +67,7 @@
 - **VietMedKG** · `文件可见` — 越南传统医学知识图谱与任务基准。项目列出数据目录，已补上预印本和 ACM 正式论文，引用时可区分发表版本。 [[数据集](https://github.com/HySonLab/VietMedKG)] [[正式发表](https://doi.org/10.1145/3744740)] [[预印本](https://doi.org/10.1101/2024.08.07.606195)]
 - **泰国传统医学 Tri-Dhat 舌像分类资料** · `公开记录` — 两份发布记录都研究泰国传统医学 Tri-Dhat 舌像三分类与迁移学习。尚未确认文件是否一致，合并训练或划分测试集前请先排重。标签定义也需要与中医舌诊分别核对。 [[DOI](https://doi.org/10.5281/zenodo.12525502)] [[IEEE DataPort](https://doi.org/10.21227/56cx-0f96)]
 - **Taiwan TCM Examination MCQ** · `文件可见` — 来自台湾考选部网站的国家中医考试历届试题，README 写明年份为民国 96 至 111 年且不含 110 年，仓库文件为 basic theory of traditional Chinese medicine.csv。 [[数据集](https://huggingface.co/datasets/Liavan/Traditional-Chinese-Medicine-Multiple_choice_question)]
-- **TCMBench 中医药大模型全面评测基准** · `仅样本或子集` — 项目说明把题目分为三个层次、13 个子任务，并加入干扰条件来观察推理变化。当前目录列出 data_demo 和评测代码，未确认完整题库。 [[数据集](https://github.com/ywjawmw/TCMBench)] [[论文](https://arxiv.org/abs/2406.01126)]
+- **TCMBench 中医药大模型全面评测基准** · `仅样本或子集` — 包含三个层次、13 个子任务。项目页提供示例和评分代码，另列 BARTScore、BERTScore、SKScore 等指标所需资源。评分资源可查，完整题库的开放情况仍待核对。 [[数据集](https://github.com/ywjawmw/TCMBench)] [[论文](https://arxiv.org/abs/2406.01126)] [[评分模型](https://huggingface.co/WJing123/TCMBench_code)]
 - **TCM Humanities MCQ** · `文件可见` — 中医药语言模型团队整理的选择题，数据卡写明内容为医学人文、医学伦理和医师法规，来自中国医师资格考试相关题目，规模标注为不到 1000 条。 [[数据集](https://huggingface.co/datasets/TCMLM/TCM_Humanities)]
 - **医疗大模型中文考试评估** · `文件可见` — 整理多种中文医考题供大模型测试。仓库有处理后的数据目录，比较模型前要对照考试种类、题目年份和所用子集。 [[数据集](https://github.com/jingnant/Medical-LLMs-Chinese-Exam)]
 - **JTB Taiwan TCM Exam Questions** · `需确认访问条件` — JTB Tech 整理的台湾考选部中医相关试题，README 写明覆盖民国 90 年至 113 年，科目包括中医内科学、中医基础医学和中医临床医学。 [[数据集](https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions)]

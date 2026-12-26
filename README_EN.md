@@ -2,13 +2,13 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,731 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,733 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 812](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 56](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Research** | [Papers and tools 813](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 58](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 315](wiki/Datasets_EN.md) · [Versions and access 239](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 146](wiki/Models.md) · [TCM checkpoints 51](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Models** | [Models and products 147](wiki/Models.md) · [TCM checkpoints 52](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 597](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
@@ -71,8 +71,8 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 | **ViTCM-LLM** | 2025 | Tsinghua Shenzhen International Graduate School | MM · RAG | [Paper](https://doi.org/10.1109/bibm66473.2025.11357113) · [Weights](https://huggingface.co/Mark-CHAE/ViTCM-LLM) · [Code](https://github.com/jw-chae/ViTCM_LLM) |
 | **TCM-VisResolve (TCM-VR)** | 2025 | Yunnan Minzu University | MM | [Paper](https://doi.org/10.1109/BIBM66473.2025.11356679) · [Weights](https://huggingface.co/dylanyang963/TCM-VR) |
 | **ShizhenGPT** | 2025 | The Chinese University of Hong Kong | MM | [Published](https://aclanthology.org/2026.findings-emnlp.2037/) · [Preprint](https://arxiv.org/abs/2508.14706) · [Weights](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni) · [Code](https://github.com/FreedomIntelligence/ShizhenGPT) · [Pretraining data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT) · [SFT data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT) |
+| **Lingdan** | 2024 | Beijing Jiaotong University | Lingdan studies TCM knowledge encodi… | [Paper](https://doi.org/10.1093/jamia/ocae087) · [Weights](https://huggingface.co/TCMLLM/Lingdan-13B-Base) · [Code](https://github.com/TCMAI-BJTU/LingdanLLM) |
 | **仲景（CMtMedQA 线，Yang et al.）** | 2024 | — | Chinese medical dialogue project bas… | [Paper](https://doi.org/10.1609/aaai.v38i17.29907) · [Weights](https://huggingface.co/Suprit/Zhongjing-LLaMA-base) · [Code](https://github.com/SupritYoung/Zhongjing) · [Data](https://huggingface.co/datasets/Suprit/CMtMedQA) |
-| **TCMLLM / Lingdan** | 2024 | Beijing Jiaotong University | TCMLLM / Lingdan for TCM modeling an… | [Paper](https://doi.org/10.1016/j.dcmed.2025.01.007) · [Weights](https://huggingface.co/TCMLLM/Lingdan-13B-Base) · [Code](https://github.com/2020MEAI/TCMLLM) |
 | **TCMChat** | 2024 | — | Generative TCM LLM built via pre-tra… | [Paper](https://doi.org/10.1016/j.phrs.2024.107530) · [Weights](https://huggingface.co/ZJUFanLab/TCMChat-600k) · [Code](https://github.com/ZJUFanLab/TCMChat) · [Data](https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k) |
 | **MedChatZH** | 2024 | — | The team continued pretraining Baich… | [Paper](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Code](https://github.com/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Data](https://huggingface.co/datasets/tyang816/MedChatZH) |
 | **ChatTCM** | 2024 | — | SylvanL open TCM LLM (Qwen2-7B conti… | [Weights](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain) · [Pretraining data](https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Dataset-Pretrain) · [SFT data](https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Dataset-SFT) |
@@ -237,7 +237,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (40)</summary>
+<summary>Other Hugging Face sizes and GGUF (41)</summary>
 
 - **ZhiWei-TCM 0.8B** — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **ZhiWei-TCM 27B** — ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -259,8 +259,9 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **Releer/Traditional_Chinese_Medicine_Agent** — The repository lists retrieval and application code for a Chinese medicine agent. No standalone model weights were identified in the file listing. [[Model](https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent)]
 - **ZhongJing 3 1.5B V2 (CMLL)** · `public weights` — V2 is based on Qwen2.5-1.5B-Instruct. The original gated release and V2 each list two distinct weight shards. The DOI identifies the earlier release. [[1.5B V2](https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2)] [[Earlier release DOI](https://doi.org/10.57967/hf/4751)] [[1.5B original](https://huggingface.co/CMLL/ZhongJing-3-1_5b)]
 - **Medicinal plant image classification · 300-class ResNet** · `public weights` — The two 300-class image classifiers have identical weight identifiers. One provides preprocessing settings and the other model code. [[TCMP CLS](https://huggingface.co/winycg/TCMP_CLS_MODEL)] [[TCM ResNet50d](https://huggingface.co/winycg/TCM-resnet50d)] [[Recognition demo](https://huggingface.co/spaces/winycg/TCMPRecognition)] [[Documentation](https://github.com/winycg/TCMP-300)] [[Link](https://doi.org/10.6084/m9.figshare.29432726.v2)]
+- **TCMquestion fine-tuning · Q8_0 GGUF** · `public weights` — The uploader reports adapting a DeepSeek 8B model with TCM instruction data. One Q8_0 file is listed. [[GGUF](https://huggingface.co/Jingfenglin/TCMquestion)]
 - **AttenUNet tongue segmentation** · `public weights` — Segments the tongue region in photographs. Both releases list the architecture and weights. The YC split example names file 29, while its repository lists only file 25. [[AttenUNet](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet)] [[YC split](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split)]
-- **DeepSeek-R1-Distill-Qwen-7B with ShenNong instruction data** — The author reports fine-tuning with ShenNong. The repository lists adapter files and four PyTorch shards. The illustrated examples are not an independent evaluation. [[Model](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM)] [[Training data](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
+- **DeepSeek-R1-Distill-Qwen-7B with ShenNong instruction data** — The main release names ShenNong data. Each of two releases lists an adapter and four PyTorch shards. Only one shard matches. A third party provides twelve GGUF files. [[Model](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM)] [[Training data](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)] [[7B -50](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50)] [[GGUF](https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF)]
 - **ZhongjingGPT1 13B merged release by CMLL** · `gated` — The gated CMLL repository lists 15 weight shards. CMLM also lists a similarly named adapter. Equivalence has not been established. [[13B merge](https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge)] [[CMLM LoRA](https://huggingface.co/CMLM/ZhongjingGPT1_13B)]
 - **TCM-m3 retrieval encoder** — This encoder supports first-stage retrieval of TCM passages. The same publisher provides a separate reranker for the retrieved shortlist. [[Model](https://huggingface.co/cduoduo/TCM-m3)] [[Retrieval data](https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset)] [[Reranker](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)]
 - **TCM-Rerank-v2-m3** — This model reorders retrieved TCM passages. Compare results before and after reranking the TCM-m3 shortlist. Training details on the model card are sparse. [[Model](https://huggingface.co/cduoduo/TCM-Rerank-v2-m3)] [[Reranking data](https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset)] [[Encoder](https://huggingface.co/cduoduo/TCM-m3)]
@@ -274,7 +275,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **ZhongJing 2 releases by CMLL** · `public weights` — The 1.8B releases include merged, 4-bit and GGUF options. Two 0.5B LoRA releases require Qwen1.5-0.5B-Chat and have different top-level adapter files. [[1.8B merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)] [[1.8B 4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit)] [[0.5B LoRA](https://huggingface.co/CMLL/ZhongJing-2-0_5b1)] [[1.8B GGUF](https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF)] [[0.5B LoRA 2](https://huggingface.co/CMLL/ZhongJing-2-0_5b2)]
 - **medchatzh** — Baichuan-7B weights adapted for Chinese medicine consultations. The project notice limits use to non-commercial research. [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[Code](https://github.com/tyang816/MedChatZH)] [[Related paper](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
 - **TCMChat** — TCMChat weights. [[TCMChat-600k](https://huggingface.co/ZJUFanLab/TCMChat-600k)]
-- **Lingdan** — Lingdan / TCMLLM weights. [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)]
+- **Lingdan** — The Lingdan 13B base and prescription-recommendation releases each list three weight shards. [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)] [[Code](https://github.com/TCMAI-BJTU/LingdanLLM)]
 - **ChatTCM-7B-SFT** — ChatTCM full-parameter SFT checkpoint. [[Model](https://huggingface.co/SylvanL/ChatTCM-7B-SFT)]
 - **ChatTCM** — ChatTCM pretrained weights. [[ChatTCM-7B-Pretrain](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain)]
 - **Image classifier with five Chinese materia medica examples** · `public weights` — The model card shows examples labelled baihe, dangshen, gouqi, huaihua and jinyinhua. It lists classification weights but gives no train and test split. [[Model](https://huggingface.co/Bazaar/cv_chinese_medicine_classification)]
@@ -290,12 +291,12 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 812 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 813 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (98)
 - **RAG / knowledge graphs** (96)
-- **Prescription** (63)
+- **Prescription** (64)
 - **Extraction / PLM** (13)
 - **Evaluation** (102)
 - **Platforms / tools** (13)

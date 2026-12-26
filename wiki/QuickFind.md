@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（51）
+## 中医模型与权重（52）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -43,7 +43,8 @@
 | 2025 | 仲景 GPT1 13B · CMLL 合并版 | [13B merge（需授权）](<https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge>) |
 | 2025 | 仲景 3 · 1.5B V2（CMLL） | [1.5B V2](<https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2>) · [1.5B original（需授权）](<https://huggingface.co/CMLL/ZhongJing-3-1_5b>) |
 | 2025 | 深度把脉 (DeepPulse) | [DeepPulse-80B-Instruct-V0.1](<https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1>) · [DeepPulse-80B-Thinking-V0.1](<https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1>) |
-| 2025 | DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调 | [模型](<https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM>) · [训练数据](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset>) |
+| 2025 | DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调 | [7B main](<https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM>) · [7B -50](<https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50>) · [GGUF](<https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF>) · [训练数据](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset>) |
+| 2025 | TCMquestion 中医问答微调 · Q8_0 | [GGUF](<https://huggingface.co/Jingfenglin/TCMquestion>) |
 | 2025 | NYCU 中医证型检索 · Qwen3 Embedding | [0.6B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD>) · [4B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD>) · [代码](<https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel>) |
 | 2025 | NYCU 中医证型重排 · Qwen3 Reranker | [0.6B Reranker](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD>) · [代码](<https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel>) |
 | 2025 | TCM-m3 中医检索向量模型 | [模型](<https://huggingface.co/cduoduo/TCM-m3>) · [检索数据](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
@@ -59,7 +60,7 @@
 | 2024 | TCMConverse-4B-SFT | [模型](<https://huggingface.co/cduoduo/TCMConverse-4B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | TCMConverse-7B-SFT | [模型](<https://huggingface.co/cduoduo/TCMConverse-7B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | ViT-384 舌象特征识别 | [ViT-384](<https://huggingface.co/e1010101/vit-384-tongue-image>) · [ViT Base 16 · augmented](<https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented>) · [ViT Large 32](<https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented>) |
-| 2024 | TCMLLM / 灵丹 (Lingdan) | [Lingdan-13B-Base](<https://huggingface.co/TCMLLM/Lingdan-13B-Base>) · [Lingdan-13B-PR](<https://huggingface.co/TCMLLM/Lingdan-13B-PR>) · [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
+| 2024 | 灵丹 (Lingdan) | [Lingdan-13B-Base](<https://huggingface.co/TCMLLM/Lingdan-13B-Base>) · [Lingdan-13B-PR](<https://huggingface.co/TCMLLM/Lingdan-13B-PR>) · [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
 | 2024 | MedChatZH | [MedChatZH](<https://huggingface.co/tyang816/MedChatZH>) · [代码](<https://github.com/tyang816/MedChatZH>) · [数据](<https://huggingface.co/datasets/tyang816/MedChatZH>) · [论文](<https://doi.org/10.1016/j.compbiomed.2024.108290>) |
 | 2024 | TCMChat | [TCMChat-600k](<https://huggingface.co/ZJUFanLab/TCMChat-600k>) · [代码](<https://github.com/ZJUFanLab/TCMChat>) · [数据](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k>) · [论文](<https://doi.org/10.1016/j.phrs.2024.107530>) |
 | 2024 | 仲景（CMtMedQA 线，Yang et al.） · 含独立与增量权重 | [Zhongjing base](<https://huggingface.co/Suprit/Zhongjing-LLaMA-base>) · [SFT / PPO](<https://huggingface.co/Suprit/Zhongjing-LLaMA-lora>) · [Reward](<https://huggingface.co/Suprit/Zhongjing-LLaMA-reward-v1>) · [代码](<https://github.com/SupritYoung/Zhongjing>) · [数据](<https://huggingface.co/datasets/Suprit/CMtMedQA>) · [论文](<https://doi.org/10.1609/aaai.v38i17.29907>) |
@@ -68,7 +69,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（56）
+## 附代码的研究（58）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -118,7 +119,9 @@
 | 2025 | TCM-TBOSD 辨证论治评测 | [代码](<https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation>) · [论文](<https://aclanthology.org/2025.ccl-2.45/>) |
 | 2025 | 胰腺癌病历的证型识别 | [代码](<https://github.com/wangzaimieyoutou/PCSD_Bert>) · [论文](<https://doi.org/10.2196/70602>) |
 | 2024 | Chinese-LLaVA-Med | [代码](<https://github.com/BUAADreamer/Chinese-LLaVA-Med>) |
+| 2024 | 灵丹 JAMIA：面向临床推理的中医知识编码 | [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
 | 2024 | ViHerbQA 越南传统草药问答模型 | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
+| 2024 | TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine | [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
 | 2024 | PresRecRF | [代码](<https://github.com/2020MEAI/PresRecRF>) · [论文](<https://doi.org/10.1016/j.phymed.2024.156116>) |
 | 2024 | PresRecST | [代码](<https://github.com/2020MEAI/PresRecST>) · [论文](<https://doi.org/10.1093/jamia/ocae066>) |
 | 2024 | 用 InternLM2 微调中药问答模型的示例 | [代码](<https://github.com/kofancy2023/internlm2-chat-cmed>) |

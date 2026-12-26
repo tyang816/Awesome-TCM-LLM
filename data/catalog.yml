@@ -1840,24 +1840,26 @@ items:
   - ds-medchatzh
   - hf-medchatzh
 - id: lingdan
-  name: TCMLLM / 灵丹 (Lingdan)
+  name: 灵丹 (Lingdan)
   year: 2024
-  venue: Digital Chinese Medicine
-  summary_zh: 中医药大模型与处方推荐
+  venue: JAMIA
+  summary_zh: 灵丹项目提供中医知识编码与临床推理研究资料。原团队列出 13B 底座和处方推荐版。项目还提到对话版，本次未确认其公开访问条件。
   orgs:
   - 北京交通大学
   tags:
   - model
   - open-weights
   links:
-    论文: https://doi.org/10.1016/j.dcmed.2025.01.007
-    ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2589377725000072
-    代码: https://github.com/2020MEAI/TCMLLM
-    灵丹代码: https://github.com/TCMAI-BJTU/LingdanLLM
+    论文: https://doi.org/10.1093/jamia/ocae087
+    代码: https://github.com/TCMAI-BJTU/LingdanLLM
     模型: https://huggingface.co/TCMLLM/Lingdan-13B-Base
+    Lingdan-PR: https://huggingface.co/TCMLLM/Lingdan-13B-PR
   type: resource
   status: published
-  verified_at: '2026-07-19'
+  verified_at: '2026-12-26'
+  related_ids:
+  - lingdan-jamia
+  - hf-lingdan
 - id: lingdan-v2
   name: 灵丹-V2 (Lingdan-V2)
   year: 2026
@@ -4179,7 +4181,7 @@ items:
   access: public-files
 - id: ds-tcmbench
   name: TCMBench
-  summary_zh: 项目说明把题目分为三个层次、13 个子任务，并加入干扰条件来观察推理变化。当前目录列出 data_demo 和评测代码，未确认完整题库。
+  summary_zh: 包含三个层次、13 个子任务。项目页提供示例和评分代码，另列 BARTScore、BERTScore、SKScore 等指标所需资源。评分资源可查，完整题库的开放情况仍待核对。
   section: 评测基准
   title_zh: TCMBench 中医药大模型全面评测基准
   tags:
@@ -4187,17 +4189,19 @@ items:
   links:
     数据集: https://github.com/ywjawmw/TCMBench
     论文: https://arxiv.org/abs/2406.01126
+    评分模型: https://huggingface.co/WJing123/TCMBench_code
   type: dataset
   year: 2024
   venue: arXiv
   status: published
   verified_at: '2026-12-26'
   access: sample
-  license_note: No data licence confirmed on the project page. Check original sources separately.
+  license_note: No data licence confirmed on the project page. Check original sources separately. No separate licence for the scoring files was confirmed.
   access_checked_at: '2026-12-26'
   version: '2.0'
   repository_revision: c3168875e299627472085c58a6b312c041ba6494
   revision_url: https://github.com/ywjawmw/TCMBench/tree/c3168875e299627472085c58a6b312c041ba6494
+  scorer_revision: 2d3745e63a405357dc6b59cc945cd2b9d34d6b16
 - id: ds-tcmeval-sdt
   name: TCMEval-SDT
   summary_zh: 收录 300 份辨证案例。论文说明数据在 Figshare 发布，项目页同时列出其他考试和审方任务。复现时应核对 SDT 版本、答案文件和评价方法。
@@ -4941,6 +4945,7 @@ items:
   links:
     Lingdan-13B-Base: https://huggingface.co/TCMLLM/Lingdan-13B-Base
     Lingdan-13B-PR: https://huggingface.co/TCMLLM/Lingdan-13B-PR
+    代码: https://github.com/TCMAI-BJTU/LingdanLLM
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2024
@@ -4966,6 +4971,9 @@ items:
     weight_files: 3
   source_revision: eba505414b932dcac1c4060c4dd08fe14b7ca759
   license_note: HF metadata for TCMLLM/Lingdan-13B-Base lists apache-2.0. Check upstream terms separately.
+  summary_zh: 13B 底座与处方推荐版各列 3 个权重分片。使用时核对仓库版本和模型用途。
+  related_ids:
+  - lingdan
 - id: hf-shennong
   name: ShenNong-TCM-LLM
   title_zh: 神农
@@ -9327,13 +9335,22 @@ items:
   orgs:
   - 北京交通大学
   - 天士力
-  summary_zh: JAMIA论文提出灵丹，用大模型加强中医知识编码以提升临床推理任务。与后来的Digital Chinese Medicine灵丹处方评测不是同一篇
+  summary_zh: 论文研究如何将中医药知识编码到灵丹模型中，用于临床推理任务。可对照项目提供的基础模型和处方推荐版，另见同期独立项目 TCMLLM-PR 的处方推荐研究。
   tags:
   - reasoning
   links:
     DOI: https://doi.org/10.1093/jamia/ocae087
+    代码: https://github.com/TCMAI-BJTU/LingdanLLM
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  related_ids:
+  - lingdan
+  - paper-tcmllm-pr-2024
+  doi: 10.1093/jamia/ocae087
+  volume: '31'
+  issue: '9'
+  pages: 2019-2029
+  paper_title: 'Lingdan: enhancing encoding of traditional Chinese medicine knowledge for clinical reasoning tasks with large language models'
 - id: tcm-prompt-npj
   name: 中医场景中医疗大模型的提示词效应
   type: resource
@@ -41660,16 +41677,45 @@ items:
   date: 2025.02.26
   year_basis: 所引版本在 Hugging Face 的更新日
   source_revision: 46c81e80481ed4455ebdc7e1d7d01308d49fdebc
-  license_note: Repository metadata lists apache-2.0. Check the upstream terms separately.
-  summary_zh: 发布者使用神农中医指令数据微调。仓库有增量权重及四个 PyTorch 分片。复现时先区分所用文件和底座，示例问答无法替代独立测评。
+  license_note: The three Hub cards list Apache-2.0. Verify the upstream model and dataset terms separately. Training details of the -50 release were not independently verified.
+  summary_zh: 主版本注明使用神农指令数据。另有同作者的 -50 版本，两者各列增量权重与 4 个完整模型分片，文件并不完全相同。第三方另列 12 个 GGUF 文件。
   tags:
   - model
   - qa
   links:
     模型: https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM
     训练数据: https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset
+    7B -50: https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50
+    GGUF: https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF
   status: published
   verified_at: '2026-12-26'
+  hf_releases:
+  - repo: jasonXT/DeepSeek-R1-Qwen-7B-TCM
+    revision: 46c81e80481ed4455ebdc7e1d7d01308d49fdebc
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: 7B main
+    weight_files: 4
+    declared_license: apache-2.0
+    includes_adapter: true
+  - repo: jasonXT/DeepSeek-R1-Qwen-7B-TCM-50
+    revision: e9cf928cbe4a0a745bfedc1c8f2d22a8624b11d0
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: 7B -50
+    weight_files: 4
+    declared_license: apache-2.0
+    includes_adapter: true
+  - repo: mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF
+    revision: 8687ae422d6d394ff9c2a494855e6f9bec1bd415
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: GGUF
+    weight_files: 12
+    declared_license: apache-2.0
 - id: hf-tcmconverse-4b-sft
   name: TCMConverse-4B-SFT
   type: model_hf
@@ -48666,3 +48712,58 @@ items:
   - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_chart.csv
   - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_multilingual_corpus.jsonl
   - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_quantitative.csv
+- id: paper-tcmllm-pr-2024
+  name: 'TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine'
+  type: resource
+  year: 2024
+  date: '2024.12'
+  venue: Digital Chinese Medicine
+  volume: '7'
+  issue: '4'
+  pages: 343-355
+  doi: 10.1016/j.dcmed.2025.01.007
+  tags:
+  - paper
+  - prescription
+  summary_zh: TCMLLM-PR 研究中医处方推荐。论文报告从 8 类来源整理出 68,654 条指令微调样本。作者项目说明使用 ChatGLM，并注明大量数据由模型生成。公开示例不能作为诊疗依据。
+  links:
+    论文: https://doi.org/10.1016/j.dcmed.2025.01.007
+    ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2589377725000072
+    代码: https://github.com/2020MEAI/TCMLLM
+    项目说明: https://huggingface.co/TCMAI/TCMLLM
+  status: published
+  verified_at: '2026-12-26'
+  license_note: The project restricts resources to academic research and prohibits commercial use. The Hub page provides documentation only. Check the paper and third-party terms separately.
+  year_basis: Crossref 纸本卷期，2024 年 12 月
+  related_ids:
+  - lingdan-jamia
+- id: hf-jingfenglin-tcmquestion
+  name: TCMquestion 中医问答微调 · Q8_0
+  type: model_hf
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  orgs:
+  - Jingfenglin
+  year: 2025
+  date: 2025.03.23
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: c6788cc26dbb372855a2ee0d91387944d2225e10
+  hf_releases:
+  - repo: Jingfenglin/TCMquestion
+    revision: c6788cc26dbb372855a2ee0d91387944d2225e10
+    checked_at: '2026-12-26'
+    gated: false
+    listing: weights
+    short_label: GGUF
+    weight_files: 1
+  license_note: No licence confirmed. The dataset name alone cannot establish provenance or reuse rights.
+  access: public-weights
+  access_checked_at: '2026-12-26'
+  summary_zh: 发布者称使用 DeepSeek 8B 和中医指令数据微调。目录列出一个 Q8_0 文件。未指明底座的精确版本、数据发布者或独立评测结果。
+  tags:
+  - model
+  - qa
+  links:
+    GGUF: https://huggingface.co/Jingfenglin/TCMquestion
+  status: published
+  verified_at: '2026-12-26'

@@ -105,3 +105,22 @@ The six TCM Index topics have distinct tables and README-derived corpora. Their 
 [目录与题名说明](https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10)列出 10 份样本、9 个不同书名。《白喉条辨》的来源编号为 03-06-207 和 784110，目录中的文件大小有别。分别保留两个编号，不推定底本年代或版本关系。
 
 Ten samples represent nine distinct titles. The two Bai Hou Tiao Bian records have distinct source identifiers and file sizes. Their edition history has not been established.
+
+## TCM 检索翻页与同名纠正 · Pagination and identity checks
+
+上方首轮取每个词的前 100 条。随后继续沿 Hugging Face 的 next 链接，TCM 模型共 4 页 301 个，数据共 2 页 117 个。去重后连同其余关键词共命中 776 个模型或数据仓库。检索量包含其他领域碰巧使用 TCM 缩写的条目。该次分页到达返回列表末尾，不能推断已覆盖整个领域。另复核后续页 21 个候选的文件目录和公开说明，未运行代码或下载权重。
+
+- 原 lingdan 条目同时列出两项研究。按 [Lingdan 论文题录](https://api.crossref.org/works/10.1093/jamia/ocae087)和[项目页](https://github.com/TCMAI-BJTU/LingdanLLM)恢复基础模型、处方推荐版及论文关系。项目给出的 Chat 入口在匿名读取时返回 401，未当作可下载版本。
+- [TCMLLM-PR](https://www.sciencedirect.com/science/article/pii/S2589377725000072)另有[代码](https://github.com/2020MEAI/TCMLLM)和[项目说明](https://huggingface.co/TCMAI/TCMLLM)。按 [Crossref](https://api.crossref.org/works/10.1016/j.dcmed.2025.01.007)卷期采用 2024 年 12 月，DOI 内的数字不能替代发表日期。Hub 仅有说明文件，未列为独立权重。
+- [TCMBench 项目页](https://github.com/ywjawmw/TCMBench)明确引用[解释评分资源](https://huggingface.co/WJing123/TCMBench_code)。其用途和完整评测题库不同。
+- jasonXT 两个发布目录中的四个 PyTorch 分片有一份标识相同，另外三份和增量权重均有差异。GGUF 版按转换版处理。另有 TCMKB 同名仓库的两个分片标识相同，项目与中医任务的关联仍待补证。
+
+The expanded search covered 301 model and 117 dataset results for the query TCM. Twenty-one further listings were checked individually. Search hits include unrelated acronyms. The TCMLLM-PR paper and Lingdan records now point to their respective projects. Scoring resources and third-party conversions do not count as benchmark or model releases of their own.
+
+- `paper-tcmllm-pr-2024` [论文](https://doi.org/10.1016/j.dcmed.2025.01.007) · [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2589377725000072) · [代码](https://github.com/2020MEAI/TCMLLM) · [项目说明](https://huggingface.co/TCMAI/TCMLLM)
+- `hf-jingfenglin-tcmquestion` [Jingfenglin/TCMquestion @ c6788cc2](https://huggingface.co/Jingfenglin/TCMquestion/tree/c6788cc26dbb372855a2ee0d91387944d2225e10)
+- `lingdan` [论文](https://doi.org/10.1093/jamia/ocae087) · [代码](https://github.com/TCMAI-BJTU/LingdanLLM) · [模型](https://huggingface.co/TCMLLM/Lingdan-13B-Base) · [Lingdan-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)
+- `lingdan-jamia` [DOI](https://doi.org/10.1093/jamia/ocae087) · [代码](https://github.com/TCMAI-BJTU/LingdanLLM)
+- `hf-lingdan` [TCMLLM/Lingdan-13B-Base @ eba50541](https://huggingface.co/TCMLLM/Lingdan-13B-Base/tree/eba505414b932dcac1c4060c4dd08fe14b7ca759) · [TCMLLM/Lingdan-13B-PR @ cc7e1c0f](https://huggingface.co/TCMLLM/Lingdan-13B-PR/tree/cc7e1c0fd159b5e143cd9f46c3b9fa34f12662fd)
+- `ds-tcmbench` [数据集](https://github.com/ywjawmw/TCMBench) · [论文](https://arxiv.org/abs/2406.01126) · [评分模型](https://huggingface.co/WJing123/TCMBench_code)
+- `hf-deepseek-r1-qwen-tcm-jasonxt` [jasonXT/DeepSeek-R1-Qwen-7B-TCM @ 46c81e80](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM/tree/46c81e80481ed4455ebdc7e1d7d01308d49fdebc) · [jasonXT/DeepSeek-R1-Qwen-7B-TCM-50 @ e9cf928c](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50/tree/e9cf928cbe4a0a745bfedc1c8f2d22a8624b11d0) · [mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF @ 8687ae42](https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF/tree/8687ae422d6d394ff9c2a494855e6f9bec1bd415)

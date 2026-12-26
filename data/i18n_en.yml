@@ -199,8 +199,8 @@ chinese-llava-med:
 medchatzh:
   summary_en: The team continued pretraining Baichuan-7B on Chinese medicine books, then fine-tuned it on medical instructions and evaluated it on real consultation dialogues.
 lingdan:
-  summary_en: TCMLLM / Lingdan for TCM modeling and prescription recommendation.
-  name_en: TCMLLM / Lingdan
+  summary_en: Lingdan studies TCM knowledge encoding and clinical reasoning. Its repository lists a 13B base model and a prescription-recommendation version. The chat release was not independently accessible.
+  name_en: Lingdan
   orgs_en:
   - Beijing Jiaotong University
 bigdatatcm:
@@ -539,7 +539,7 @@ ds-tcm-vision:
   title_en: TCM-Vision-Benchmark
   summary_en: TCM vision benchmark (herb recognition / inspection, ~7k items).
 ds-tcmbench:
-  summary_en: The documentation describes three levels and 13 tasks with reasoning perturbations. The visible tree lists a demo and evaluation code. Full question bank availability is unconfirmed.
+  summary_en: Three levels and 13 subtasks. The project links sample questions, code and files for explanation scoring with BARTScore, BERTScore and SKScore. Access to the complete question bank is unconfirmed.
 ds-tcmeval-sdt:
   summary_en: The paper reports 300 cases deposited on Figshare. The project covers additional examination and prescription review tasks. Check the SDT version, answer key and scoring method.
 ds-zhongjing-omni:
@@ -623,7 +623,7 @@ hf-chattcm-sft:
   summary_en: ChatTCM full-parameter SFT checkpoint.
 hf-lingdan:
   title_en: Lingdan
-  summary_en: Lingdan / TCMLLM weights.
+  summary_en: The Lingdan 13B base and prescription-recommendation releases each list three weight shards.
 hf-shennong:
   title_en: ShenNong-TCM-LLM
   summary_en: ShenNong-TCM-LLM weights.
@@ -1582,7 +1582,7 @@ surv-dcmed2026-diagnosis:
 tcm-llm-eval-gscm:
   summary_en: Builds a clinical-practice evaluation for TCM large language models, arguing that Western medical benchmarks do not fit.
 lingdan-jamia:
-  summary_en: JAMIA paper on Lingdan, a TCM large language model for encoding domain knowledge in clinical reasoning tasks. Distinct from the later Digital Chinese Medicine prescription-evaluation paper.
+  summary_en: The study investigates TCM knowledge encoding for clinical reasoning with Lingdan. The authors provide base and prescription-recommendation releases. TCMLLM-PR is a separate study.
 tcm-prompt-npj:
   summary_en: Evaluates 16 models on TCM and shows that prompt effects depend on the model, which complicates reliable deployment.
 tcm-llm-mechanism-jbhi:
@@ -7207,7 +7207,7 @@ hf-tcm-rm-qwen3-8b:
   summary_en: This Qwen3-8B reward model scores open-ended TCM-RobustSDT criteria without expert reference answers. The project documents the scoring rubrics.
 hf-deepseek-r1-qwen-tcm-jasonxt:
   name_en: DeepSeek-R1-Distill-Qwen-7B with ShenNong instruction data
-  summary_en: The author reports fine-tuning with ShenNong. The repository lists adapter files and four PyTorch shards. The illustrated examples are not an independent evaluation.
+  summary_en: The main release names ShenNong data. Each of two releases lists an adapter and four PyTorch shards. Only one shard matches. A third party provides twelve GGUF files.
 hf-tcmconverse-4b-sft:
   name_en: TCMConverse-4B-SFT
   summary_en: Qwen1.5-4B-Chat fine-tuned on TCM_19W. The SFT release lists two shards. Only part of the training data is linked. The DPO and PPO pages describe follow-up work but list no weights.
@@ -8273,3 +8273,8 @@ ds-tcmindex-syn1-01:
 ds-tcmindex-herb3-01:
   name_en: TCM Index · Literature on herbs, CYP2D6 and NSAIDs
   summary_en: The topic reports N=1,500. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+paper-tcmllm-pr-2024:
+  summary_en: TCMLLM-PR studies prescription recommendation. The paper reports 68,654 instruction examples from eight sources. Project documentation describes ChatGLM and notes extensive synthetic data. Research use only.
+hf-jingfenglin-tcmquestion:
+  name_en: TCMquestion fine-tuning · Q8_0 GGUF
+  summary_en: The uploader reports adapting a DeepSeek 8B model with TCM instruction data. One Q8_0 file is listed. The exact base release, dataset owner and independent evaluation are unspecified.
