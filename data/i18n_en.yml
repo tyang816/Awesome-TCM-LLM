@@ -471,7 +471,7 @@ km-agent:
 lingdan-v2:
   title_en: Lingdan-V2
   name_en: Lingdan-V2
-  summary_en: Lingdan V2 uses Qwen3. Compare supervised checkpoints at 4B, 8B and 14B, or compare 4B SFT with its 4B R1 successor. Training data have separate terms.
+  summary_en: The Qwen3 family has base and supervised versions at 4B, 8B and 14B. The Hub lists 4B and 8B reasoning weights. The existing 14B reasoning link points to ModelScope.
   orgs_en:
   - Beijing Jiaotong University
 dfglm-tcm:
@@ -613,7 +613,7 @@ hf-xinghe:
   summary_en: Xinghe Neijing reasoning model weights.
 hf-biancang:
   title_en: BianCang
-  summary_en: BianCang open-weight series.
+  summary_en: Compare base and instruction releases for Qwen2 7B, Qwen2.5 7B and Qwen2.5 14B. Training state files do not count as model shards.
 hf-chattcm:
   title_en: ChatTCM
   summary_en: ChatTCM pretrained weights.
@@ -640,7 +640,7 @@ hf-medchatzh:
   summary_en: MedChatZH weights.
 hf-baize:
   title_en: Baize
-  summary_en: Baize TCM LLM weights.
+  summary_en: The publisher provides 16-bit and 4-bit releases for each of V1, V2 and V3. Compare quantisation within a generation and check training data terms separately.
 atcmd-bench:
   summary_en: First agentic TCM diagnosis benchmark, evaluating LLMs through multi-agent simulated consultations.
   orgs_en:
@@ -6509,7 +6509,7 @@ hf-zhiwei-tcm-27b:
   summary_en: ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use.
 hf-chenhaodev-tcm-qwen3-8b-lora:
   name_en: Chinese materia medica Q&A LoRA for Qwen3-8B
-  summary_en: A parameter update for materia medica questions. It needs the Qwen3-8B base model. Check the source textbook rights separately.
+  summary_en: The LoRA file needs a Qwen3-8B base. The linked merged release lists three GGUF variants. Check textbook rights separately from model metadata.
 hf-chenhaodev-tcm-constitution-8b:
   name_en: TCM constitution and theory LoRA for Qwen3-8B
   summary_en: This LoRA covers constitution classification and basic theory and requires Qwen3-8B. Check the source materials separately.
@@ -7408,3 +7408,18 @@ pat-cn118942638a:
 pat-kr102765622b1:
   name_en: Wearable device with a pulse diagnosis sensor
   summary_en: The design connects a pulse sensor and a processor in separate housings. It also describes storing measurements and displaying historical information.
+hf-xenon-biancang-reasoner:
+  name_en: BianCang Reasoner 7B by XenonAesir
+  summary_en: A third-party release with four listed shards. The card references two 7B instruction models from BianCang and Qwen2.5. Training data, reasoning procedure and independent evaluation remain undocumented.
+  orgs_en:
+  - XenonAesir
+hf-wwabc-tongue-vision:
+  name_en: Tongue image LoRA for HuatuoGPT Vision
+  summary_en: The repository lists one LoRA file for HuatuoGPT-Vision-7B. The task label follows the repository name. The training set, evaluation and terms of reuse are unverified.
+  orgs_en:
+  - wwabc
+hf-somtamrich-tongue-classification:
+  name_en: Tongue image classification file by somtamrich
+  summary_en: The title identifies tongue classification. The listing contains best_model.pt and minimal licence information. The architecture, label definitions, training provenance and results are not documented.
+  orgs_en:
+  - somtamrich

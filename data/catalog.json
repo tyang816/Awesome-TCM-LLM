@@ -2409,7 +2409,7 @@
       "id": "lingdan-v2",
       "name": "灵丹-V2 (Lingdan-V2)",
       "year": 2026,
-      "summary_zh": "灵丹 V2 基于 Qwen3。可对照 4B、8B 和 14B 的监督微调版，也可对比同为 4B 的微调版与推理版。模型卡标注 Apache 2.0，训练数据需另外核对。",
+      "summary_zh": "基于 Qwen3。4B、8B 和 14B 均有基础版和监督微调版。另列出 4B、8B 的推理权重，14B 推理版保留原项目的 ModelScope 入口。",
       "orgs": [
         "北京交通大学"
       ],
@@ -2427,14 +2427,99 @@
         "4B-SFT": "https://huggingface.co/TCMLLM/Lingdan-4B-SFT",
         "8B-SFT": "https://huggingface.co/TCMLLM/Lingdan-8B-SFT",
         "14B-SFT": "https://huggingface.co/TCMLLM/Lingdan-14B-SFT",
-        "4B-R1": "https://huggingface.co/TCMLLM/Lingdan-4B-R1"
+        "4B-R1": "https://huggingface.co/TCMLLM/Lingdan-4B-R1",
+        "4B-Base": "https://huggingface.co/TCMLLM/Lingdan-4B-Base",
+        "8B-Base": "https://huggingface.co/TCMLLM/Lingdan-8B-Base",
+        "14B-Base": "https://huggingface.co/TCMLLM/Lingdan-14B-Base"
       },
       "type": "resource",
       "status": "published",
       "verified_at": "2026-12-26",
       "source_revision": "6205581b9927310a07570fc22ddb43f170f42d65",
       "evidence_level": "repository-api-and-card",
-      "license_note": "Apache-2.0 on the listed TCMLLM SFT and 4B R1 model cards. Check source data separately."
+      "license_note": "Eight TCMLLM repositories list Apache-2.0. ModelScope and data terms require separate checks.",
+      "hf_releases": [
+        {
+          "repo": "TCMLLM/Lingdan-8B-R1",
+          "revision": "6205581b9927310a07570fc22ddb43f170f42d65",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0",
+          "short_label": "8B-R1"
+        },
+        {
+          "repo": "TCMLLM/Lingdan-4B-R1",
+          "revision": "01c4c7f8f22fbbec8d9b70c579e6a5c3b419d9b2",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0",
+          "short_label": "4B-R1"
+        },
+        {
+          "repo": "TCMLLM/Lingdan-4B-SFT",
+          "revision": "fbfcd0ee1ef83c262248608610a95b441b67936b",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0",
+          "short_label": "4B-SFT"
+        },
+        {
+          "repo": "TCMLLM/Lingdan-8B-SFT",
+          "revision": "bf181305de49f0e10f64e97a5bb69aa3947fc505",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0",
+          "short_label": "8B-SFT"
+        },
+        {
+          "repo": "TCMLLM/Lingdan-14B-SFT",
+          "revision": "d1321addd38d235a129e555c2173a6fc8eb8ace2",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 6,
+          "declared_license": "apache-2.0",
+          "short_label": "14B-SFT"
+        },
+        {
+          "repo": "TCMLLM/Lingdan-4B-Base",
+          "revision": "9c62a2e3b0a31195e3f75618d229aadf243c67dd",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0",
+          "short_label": "4B-Base"
+        },
+        {
+          "repo": "TCMLLM/Lingdan-8B-Base",
+          "revision": "02bda921ab287337fc916914f8674da4cdf2ae33",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0",
+          "short_label": "8B-Base"
+        },
+        {
+          "repo": "TCMLLM/Lingdan-14B-Base",
+          "revision": "15735d9e71903ec5a977db12224b772451b07544",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 6,
+          "declared_license": "apache-2.0",
+          "short_label": "14B-Base"
+        }
+      ]
     },
     {
       "id": "dfglm-tcm",
@@ -5840,7 +5925,11 @@
       "title_zh": "扁仓 (BianCang) 系列",
       "links": {
         "Qwen2.5-7B-Instruct": "https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct",
-        "Qwen2.5-14B-Instruct": "https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B-Instruct"
+        "Qwen2.5-14B-Instruct": "https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B-Instruct",
+        "Qwen2-7B": "https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B",
+        "Qwen2-7B-Instruct": "https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B-Instruct",
+        "Qwen2.5-7B": "https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B",
+        "Qwen2.5-14B": "https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B"
       },
       "type": "model_hf",
       "section": "Hugging Face 开源模型（精选）",
@@ -5867,10 +5956,47 @@
           "gated": false,
           "listing": "weights",
           "weight_files": 6
+        },
+        {
+          "repo": "QLU-NLP/BianCang-Qwen2-7B",
+          "revision": "abf08a86ac938bc6936e86568dbff6dc66868bd3",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "short_label": "Qwen2-7B"
+        },
+        {
+          "repo": "QLU-NLP/BianCang-Qwen2-7B-Instruct",
+          "revision": "8dac58922a449ce100c8a40d907f5fc8f73836b4",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "short_label": "Qwen2-7B-Instruct"
+        },
+        {
+          "repo": "QLU-NLP/BianCang-Qwen2.5-7B",
+          "revision": "48819bd7671b6733cb6d3c44a141057cf96ed194",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "short_label": "Qwen2.5-7B"
+        },
+        {
+          "repo": "QLU-NLP/BianCang-Qwen2.5-14B",
+          "revision": "2a815e1b15d6dc6b3030e56750d75c632786541a",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 6,
+          "short_label": "Qwen2.5-14B"
         }
       ],
       "source_revision": "cd3e86142ed04a6d2d40b262e8bf36c3c3b267bc",
-      "license_note": "HF metadata for QLU-NLP/BianCang-Qwen2.5-7B-Instruct has no specific licence tag. Check upstream terms separately."
+      "license_note": "No specific licence confirmed for the four additional releases. Verify upstream rights.",
+      "summary_zh": "按底座整理 Qwen2 的 7B 与 Qwen2.5 的 7B、14B 三组模型。每组都列出基础版和指令版。训练日志与优化器状态未计作权重。"
     },
     {
       "id": "hf-chattcm",
@@ -6187,7 +6313,12 @@
       ],
       "links": {
         "模型": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model",
-        "8B-16bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit"
+        "8B-16bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit",
+        "V3 · 4bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit",
+        "V2 · 16bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit",
+        "V2 · 4bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit",
+        "V1 · 16bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit",
+        "V1 · 4bit": "https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit"
       },
       "status": "published",
       "verified_at": "2026-12-26",
@@ -6206,13 +6337,65 @@
           "revision": "37b71b7aa8ff309b148fccd8803028b7b3a435f8",
           "checked_at": "2026-12-26",
           "gated": false,
-          "declared_license": "apache-2.0",
           "listing": "weights",
-          "weight_files": 4
+          "weight_files": 4,
+          "declared_license": "apache-2.0",
+          "short_label": "V3 · 16bit"
+        },
+        {
+          "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit",
+          "revision": "7b15a2683f7a0eb2ae99b09c48c7db4e2d33a3db",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0",
+          "short_label": "V3 · 4bit"
+        },
+        {
+          "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit",
+          "revision": "38e38f6b4fd9e38e09bffbc91b4129713d7b2532",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0",
+          "short_label": "V2 · 16bit"
+        },
+        {
+          "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit",
+          "revision": "f37afea3e4961a286d706c1b77cab33da1b1c937",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0",
+          "short_label": "V2 · 4bit"
+        },
+        {
+          "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit",
+          "revision": "7ea983ed794dcdd9d1af4f1a73b3043d166fd14c",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0",
+          "short_label": "V1 · 16bit"
+        },
+        {
+          "repo": "DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit",
+          "revision": "40ac0af787b47b1b626167632cc20e01e21f4bd4",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0",
+          "short_label": "V1 · 4bit"
         }
       ],
       "source_revision": "7520dc083543cc1eab851cfed61e70d0a89df03e",
-      "license_note": "HF metadata for DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model lists apache-2.0. Check upstream terms separately."
+      "license_note": "The six versioned repositories list Apache-2.0. Check the corpus separately.",
+      "summary_zh": "同一发布方提供 V1、V2、V3 各自的 16 位与 4 位版本。可先固定代际再比较模型大小和量化差异，训练语料与权重分开核对。"
     },
     {
       "id": "pcdh-tcm",
@@ -47052,21 +47235,44 @@
       "orgs": [
         "chenhaodev"
       ],
-      "license_note": "apache-2.0",
+      "license_note": "Both Hub repositories list Apache-2.0. No licence inferred for textbook material.",
       "source_revision": "b097e797705988e444bfc87fc3427f69771f4c86",
       "year": 2026,
       "date": "2026.09.11",
-      "summary_zh": "中药学知识问答的增量权重，需要另备 Qwen3-8B 底座。模型卡说明了教材来源，复用前还需核对相应权利。",
+      "summary_zh": "增量文件需要 Qwen3-8B 底座。另一个仓库提供合并后的三种 GGUF 文件，可按精度查找。训练涉及教材材料，复用前应核对原始资料的使用范围。",
       "tags": [
         "model",
         "lora",
         "herbal"
       ],
       "links": {
-        "模型": "https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora"
+        "模型": "https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora",
+        "GGUF": "https://huggingface.co/chenhaodev/tcm-qwen3-8b-gguf"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-26",
+      "hf_releases": [
+        {
+          "repo": "chenhaodev/tcm-qwen3-8b-lora",
+          "revision": "b097e797705988e444bfc87fc3427f69771f4c86",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "adapter",
+          "weight_files": 1,
+          "declared_license": "apache-2.0",
+          "short_label": "LoRA"
+        },
+        {
+          "repo": "chenhaodev/tcm-qwen3-8b-gguf",
+          "revision": "9adbdffcd0dcdd08c472ec48e7e2c53e5ce306c4",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 3,
+          "declared_license": "apache-2.0",
+          "short_label": "GGUF"
+        }
+      ]
     },
     {
       "id": "hf-chenhaodev-tcm-constitution-8b",
@@ -54045,6 +54251,121 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "license_note": "Public bibliographic information only. No assessment of validity, rights or clinical performance."
+    },
+    {
+      "id": "hf-xenon-biancang-reasoner",
+      "name": "扁仓推理版 7B（XenonAesir 发布）",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "XenonAesir"
+      ],
+      "year": 2026,
+      "date": "2026.05.30",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "a4283ce4ff7d1034ef22c44e195c776bd2816f64",
+      "hf_releases": [
+        {
+          "repo": "XenonAesir/BianCang-Reasoner-7B-Instruct",
+          "revision": "a4283ce4ff7d1034ef22c44e195c776bd2816f64",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 4,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "license_note": "The publisher lists Apache-2.0. Verify both upstream models separately.",
+      "access": "public-weights",
+      "summary_zh": "第三方发布的推理模型。模型卡列出扁仓与 Qwen2.5 两个 7B 指令模型，目录有 4 个权重分片。训练集、推理过程和独立测试结果待查。",
+      "tags": [
+        "model",
+        "llm",
+        "reasoning"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-wwabc-tongue-vision",
+      "name": "华佗视觉模型的舌图增量权重",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "wwabc"
+      ],
+      "year": 2026,
+      "date": "2026.08.13",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "056c26e52d3d3156dedf705d1ab74d7b0fdedbd3",
+      "hf_releases": [
+        {
+          "repo": "wwabc/tongue-diagnosis-lora",
+          "revision": "056c26e52d3d3156dedf705d1ab74d7b0fdedbd3",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "adapter",
+          "weight_files": 1
+        }
+      ],
+      "license_note": "No licence specified in the Hub record. Also check terms for the base model.",
+      "access": "public-adapter",
+      "summary_zh": "仓库列出一个增量文件，需另备 HuatuoGPT-Vision-7B。用途根据仓库名与底座记录归类。训练数据、评价结果和再使用许可待核。",
+      "tags": [
+        "model",
+        "tongue",
+        "multimodal",
+        "lora"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/wwabc/tongue-diagnosis-lora"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
+    },
+    {
+      "id": "hf-somtamrich-tongue-classification",
+      "name": "舌照分类模型文件（somtamrich 发布）",
+      "type": "model_hf",
+      "section": "Hugging Face 开源模型（精选）",
+      "venue": "Hugging Face",
+      "orgs": [
+        "somtamrich"
+      ],
+      "year": 2026,
+      "date": "2026.06.12",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "source_revision": "f0432348728c8197df8100cccee4ce85654e2216",
+      "hf_releases": [
+        {
+          "repo": "somtamrich/tcm-tongue-classification-model",
+          "revision": "f0432348728c8197df8100cccee4ce85654e2216",
+          "checked_at": "2026-12-26",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1,
+          "declared_license": "mit"
+        }
+      ],
+      "license_note": "The registry lists MIT. No dataset terms were verified.",
+      "access": "public-weights",
+      "summary_zh": "仓库仅列出一个 best_model.pt 和简短许可信息。项目名表明用途为舌照分类，类别定义、网络结构、训练来源及评测尚待发布方说明。",
+      "tags": [
+        "model",
+        "tongue",
+        "imaging",
+        "classification"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/somtamrich/tcm-tongue-classification-model"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26"
     }
   ]
 }

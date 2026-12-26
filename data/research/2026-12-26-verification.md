@@ -114,3 +114,37 @@ Patent links below group related publications and stages using the representativ
 | `patent-cn121565375b` | [CN121565375B](https://patents.google.com/patent/CN121565375B/en) | CN202610077100.7A | 98803508 | 见原页 |
 | `patent-cn122840264b` | [CN122840264B](https://patents.google.com/patent/CN122840264B/en) | CN202611327779.7A | 101425479 | 见原页 |
 | `pat-cn122436251` | [CN122436251A](https://patents.google.com/patent/CN122436251A/zh) | CN202610562230.XA | 100545041 | 见原页 |
+
+## 模型文件、增量权重与同系列版本
+
+Hugging Face 检索覆盖 Lingdan、BianCang、Kampo、Korean-Medicine、Tongue-Diagnosis、acupuncture、ZHONGYI、中医、TCM-、Traditional-Chinese-Medicine。每词至多 85 项，共 143 个不同仓库名。剔除不相关缩写，未将搜索结果数当作模型数。下表列出本轮核查且纳入的 23 个发布库，其中 3 个独立条目和 4 个既有系列。每个发布库的完整版本号保存在目录中。
+
+只核对公开文件名、模型卡和分片序号。未下载、加载或评测权重。未能从 Hugging Face 核验灵丹 14B 推理版，保留原有 ModelScope 入口。文件数不包括随机数状态和优化调度器。
+
+Checked public file listings, declared licences and shard numbering. A file listing establishes neither usability nor clinical performance. Versions of the same project share one catalogue entry.
+
+| 目录 ID | 模型与版本 | 文件 | 许可标签 |
+| --- | --- | --- | --- |
+| `hf-xenon-biancang-reasoner` | [XenonAesir/BianCang-Reasoner-7B-Instruct](https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct/tree/a4283ce4ff7d1034ef22c44e195c776bd2816f64) | 4 weights | apache-2.0 |
+| `hf-wwabc-tongue-vision` | [wwabc/tongue-diagnosis-lora](https://huggingface.co/wwabc/tongue-diagnosis-lora/tree/056c26e52d3d3156dedf705d1ab74d7b0fdedbd3) | 1 adapter | 待核 |
+| `hf-somtamrich-tongue-classification` | [somtamrich/tcm-tongue-classification-model](https://huggingface.co/somtamrich/tcm-tongue-classification-model/tree/f0432348728c8197df8100cccee4ce85654e2216) | 1 weights | mit |
+| `hf-baize` | [DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit/tree/37b71b7aa8ff309b148fccd8803028b7b3a435f8) | 4 weights | apache-2.0 |
+| `hf-baize` | [DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit/tree/7b15a2683f7a0eb2ae99b09c48c7db4e2d33a3db) | 2 weights | apache-2.0 |
+| `hf-baize` | [DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit/tree/38e38f6b4fd9e38e09bffbc91b4129713d7b2532) | 4 weights | apache-2.0 |
+| `hf-baize` | [DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit/tree/f37afea3e4961a286d706c1b77cab33da1b1c937) | 2 weights | apache-2.0 |
+| `hf-baize` | [DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit/tree/7ea983ed794dcdd9d1af4f1a73b3043d166fd14c) | 4 weights | apache-2.0 |
+| `hf-baize` | [DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit/tree/40ac0af787b47b1b626167632cc20e01e21f4bd4) | 2 weights | apache-2.0 |
+| `hf-biancang` | [QLU-NLP/BianCang-Qwen2-7B](https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B/tree/abf08a86ac938bc6936e86568dbff6dc66868bd3) | 4 weights | 待核 |
+| `hf-biancang` | [QLU-NLP/BianCang-Qwen2-7B-Instruct](https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B-Instruct/tree/8dac58922a449ce100c8a40d907f5fc8f73836b4) | 4 weights | 待核 |
+| `hf-biancang` | [QLU-NLP/BianCang-Qwen2.5-7B](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B/tree/48819bd7671b6733cb6d3c44a141057cf96ed194) | 4 weights | 待核 |
+| `hf-biancang` | [QLU-NLP/BianCang-Qwen2.5-14B](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B/tree/2a815e1b15d6dc6b3030e56750d75c632786541a) | 6 weights | 待核 |
+| `lingdan-v2` | [TCMLLM/Lingdan-8B-R1](https://huggingface.co/TCMLLM/Lingdan-8B-R1/tree/6205581b9927310a07570fc22ddb43f170f42d65) | 4 weights | apache-2.0 |
+| `lingdan-v2` | [TCMLLM/Lingdan-4B-R1](https://huggingface.co/TCMLLM/Lingdan-4B-R1/tree/01c4c7f8f22fbbec8d9b70c579e6a5c3b419d9b2) | 2 weights | apache-2.0 |
+| `lingdan-v2` | [TCMLLM/Lingdan-4B-SFT](https://huggingface.co/TCMLLM/Lingdan-4B-SFT/tree/fbfcd0ee1ef83c262248608610a95b441b67936b) | 2 weights | apache-2.0 |
+| `lingdan-v2` | [TCMLLM/Lingdan-8B-SFT](https://huggingface.co/TCMLLM/Lingdan-8B-SFT/tree/bf181305de49f0e10f64e97a5bb69aa3947fc505) | 4 weights | apache-2.0 |
+| `lingdan-v2` | [TCMLLM/Lingdan-14B-SFT](https://huggingface.co/TCMLLM/Lingdan-14B-SFT/tree/d1321addd38d235a129e555c2173a6fc8eb8ace2) | 6 weights | apache-2.0 |
+| `lingdan-v2` | [TCMLLM/Lingdan-4B-Base](https://huggingface.co/TCMLLM/Lingdan-4B-Base/tree/9c62a2e3b0a31195e3f75618d229aadf243c67dd) | 2 weights | apache-2.0 |
+| `lingdan-v2` | [TCMLLM/Lingdan-8B-Base](https://huggingface.co/TCMLLM/Lingdan-8B-Base/tree/02bda921ab287337fc916914f8674da4cdf2ae33) | 4 weights | apache-2.0 |
+| `lingdan-v2` | [TCMLLM/Lingdan-14B-Base](https://huggingface.co/TCMLLM/Lingdan-14B-Base/tree/15735d9e71903ec5a977db12224b772451b07544) | 6 weights | apache-2.0 |
+| `hf-chenhaodev-tcm-qwen3-8b-lora` | [chenhaodev/tcm-qwen3-8b-lora](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora/tree/b097e797705988e444bfc87fc3427f69771f4c86) | 1 adapter | apache-2.0 |
+| `hf-chenhaodev-tcm-qwen3-8b-lora` | [chenhaodev/tcm-qwen3-8b-gguf](https://huggingface.co/chenhaodev/tcm-qwen3-8b-gguf/tree/9adbdffcd0dcdd08c472ec48e7e2c53e5ce306c4) | 3 weights | apache-2.0 |

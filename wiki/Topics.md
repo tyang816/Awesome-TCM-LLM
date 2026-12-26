@@ -62,13 +62,15 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（39）
+## 舌像 · Tongue imaging（41）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
 | 2026 | 数据 | FreqYOLO 舌苔目标检测代码与图像资料 | [DOI](<https://doi.org/10.6084/m9.figshare.35236300>) |
 | 2026 | 数据 | 三位医师标注的 1,194 张多标签舌像 | [DOI](<https://doi.org/10.57760/sciencedb.11000>) · [原站](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) |
 | 2026 | 数据 | TCM-YOLO 舌诊研究的临床资料目录 | [DOI](<https://doi.org/10.5281/zenodo.19480854>) |
+| 2026 | 模型 | 舌照分类模型文件（somtamrich 发布） | [模型](<https://huggingface.co/somtamrich/tcm-tongue-classification-model>) |
+| 2026 | 模型 | 华佗视觉模型的舌图增量权重 | [模型](<https://huggingface.co/wwabc/tongue-diagnosis-lora>) |
 | 2026 | 研究 | Pan L 等 2026：舌苔代谢物用于胃癌诊断——大规模多中心前瞻性研究（Cell Reports Medicine） | [论文](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00612-9>) · [DOI](<https://doi.org/10.1016/j.xcrm.2026.103195>) |
 | 2026 | 研究 | 用标签含义帮助模型同时识别多种舌象 | [DOI](<https://doi.org/10.1016/j.compbiolchem.2025.108735>) |
 | 2026 | 研究 | 用舌像研究放化疗期间的营养风险评分 | [DOI](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |

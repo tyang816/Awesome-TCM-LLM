@@ -904,7 +904,7 @@ def quick_table(rows: list[dict], mode: int, lang: str = "zh") -> list[str]:
                 for release in releases:
                     if release.get("listing") in ("weights", "adapter"):
                         slug = release["repo"]
-                        label = slug.split("/")[-1]
+                        label = release.get("short_label") or slug.split("/")[-1]
                         gate = ("（需授权）" if zh else " (gated)") if release.get("gated") else ""
                         put_link(label + gate, label + gate, "https://huggingface.co/" + slug)
             else:

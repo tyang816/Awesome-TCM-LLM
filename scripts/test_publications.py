@@ -58,6 +58,13 @@ class PaperIdentityTests(unittest.TestCase):
 
 
 class QuickFindTests(unittest.TestCase):
+    def test_weight_choices_keep_short_version_labels_and_original_links(self):
+        release = dict(repo="org/project-model-name", listing="weights", short_label="V3 · 4bit")
+        model = dict(name="Project", year=2026, links={}, hf_releases=[release])
+        line = "\n".join(build_readme.quick_table([model], 0))
+        self.assertIn("[V3 · 4bit](<https://huggingface.co/org/project-model-name>)", line)
+
+
     def test_restriction_survives_licence_label(self):
         entry = dict(type="dataset", name="Example", access="restricted",
                      declared_licenses=["cc-by-nc-4.0"], listed_files=1)
