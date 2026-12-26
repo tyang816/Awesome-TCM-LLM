@@ -1,6 +1,6 @@
 # Benchmarks
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
 先选评测集，再查对应论文。模型权重和接入方式见[模型目录](Models.md)。
 
@@ -185,4 +185,4 @@
 - 考试类（执业医师 / 考研）测的是知识回忆，不等于临床辨证能力。
 - 多模态基准（TCM-Ladder、舌象集）需要看输入模态是否与模型匹配。
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

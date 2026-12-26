@@ -48247,6 +48247,451 @@
       "verified_at": "2026-12-26",
       "license_note": "No explicit license identified on the model card. Check before use.",
       "source_revision": "4d3cbdca96e3fb30b392d0a271f5df03200fb195"
+    },
+    {
+      "id": "paper-pmid-41205239",
+      "name": "Multi-label tongue image classification via label semantics-driven feature interaction enhancement",
+      "title_zh": "用标签含义帮助模型同时识别多种舌象",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Comput Biol Chem",
+      "doi": "10.1016/j.compbiolchem.2025.108735",
+      "summary_zh": "同一张舌像可能对应多个标签。研究把标签语义与局部图像特征对齐，考察这些信息怎样帮助模型同时识别多种特征。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.compbiolchem.2025.108735",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41205239/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-41368438",
+      "name": "Artificial Intelligence Based Clustering Algorithm for Pulse Diagnosis",
+      "title_zh": "怎样比较脉搏波形分组和医师判断",
+      "type": "resource",
+      "year": 2025,
+      "venue": "J Multidiscip Healthc",
+      "doi": "10.2147/jmdh.s551150",
+      "summary_zh": "研究用无监督聚类把相似的腕部脉搏波形分到一起，再与医师的判断对照，并分别报告左右手的结果。",
+      "tags": [
+        "pulse",
+        "multimodal",
+        "clustering"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/jmdh.s551150",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41368438/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and code terms separately."
+    },
+    {
+      "id": "surv-pmid-41267018",
+      "name": "Computerized tongue image analysis for non-invasive disease screening: a review",
+      "title_zh": "从舌面到舌下静脉的图像分析综述",
+      "type": "survey",
+      "year": 2025,
+      "venue": "Chin Med",
+      "doi": "10.1186/s13020-025-01242-7",
+      "summary_zh": "综述梳理舌面和舌下静脉图像在筛查研究中的用途。阅读时先区分拍摄部位，再看模型学习的是哪种特征。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "review"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-025-01242-7",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41267018/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-39163187",
+      "name": "HPA-UNet: A Hybrid Post-Processing Attention U-Net for Tongue Segmentation",
+      "title_zh": "HPA-UNet 如何细化舌体边缘",
+      "type": "resource",
+      "year": 2025,
+      "venue": "IEEE J Biomed Health Inform",
+      "doi": "10.1109/jbhi.2024.3446623",
+      "summary_zh": "研究先用改进的 U 形网络定位舌体，随后修正边缘。复现时可分别检查网络输出和后处理的贡献。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/jbhi.2024.3446623",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39163187/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-40416075",
+      "name": "SSC-Net: A multi-task joint learning network for tongue image segmentation and multi-label classification",
+      "title_zh": "SSC-Net 同时分割舌体和识别舌象标签",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Digit Health",
+      "doi": "10.1177/20552076251343696",
+      "summary_zh": "研究在自建的 BUCM 图像集上联合训练舌体分割和多标签分类。两项任务分别回答舌体在哪里、图中有哪些特征。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/20552076251343696",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40416075/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-40821894",
+      "name": "The contrastive learning method in tongue image representation learning and its significance in intelligent diagnosis",
+      "title_zh": "用对比学习提取舌像特征",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Health Inf Sci Syst",
+      "doi": "10.1007/s13755-025-00365-3",
+      "summary_zh": "研究比较对比学习和有监督训练得到的图像特征，再把特征用于下游任务，考察人工标签对表征学习的影响。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "representation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s13755-025-00365-3",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40821894/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-38759050",
+      "name": "Intelligent quality control of traditional chinese medical tongue diagnosis images based on deep learning",
+      "title_zh": "拍摄后如何自动检查舌像质量",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Technol Health Care",
+      "doi": "10.3233/thc-248018",
+      "summary_zh": "研究把伸舌是否充分等采集问题纳入质量判断，使用迁移学习训练 ResNet34。它检查照片是否适于后续分析。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "quality"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3233/thc-248018",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38759050/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-38550262",
+      "name": "RTC_TongueNet: An improved tongue image segmentation model based on DeepLabV3",
+      "title_zh": "RTC_TongueNet 在两套图像上的舌体分割对比",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Digit Health",
+      "doi": "10.1177/20552076241242773",
+      "summary_zh": "论文在两套数据上比较改进的 DeepLabV3 和 FCN、U-Net、LRASPP 等方法。核对结果时可以分开看两个数据集。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/20552076241242773",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38550262/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and code terms separately."
+    },
+    {
+      "id": "surv-pmid-37559828",
+      "name": "A survey of artificial intelligence in tongue image for disease diagnosis and syndrome differentiation",
+      "title_zh": "从校色到辨证的舌像 AI 方法综述",
+      "type": "survey",
+      "year": 2023,
+      "venue": "Digit Health",
+      "doi": "10.1177/20552076231191044",
+      "summary_zh": "按颜色校正、检测和分割等环节回顾舌像分析，帮助读者区分图像预处理的改进和后续任务的表现。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "review"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/20552076231191044",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37559828/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-36993786",
+      "name": "Objective evaluation of tongue diagnosis ability using a tongue diagnosis e-learning/e-assessment system based on a standardized tongue image database",
+      "title_zh": "日本汉方舌诊教学中的颜色判断测试",
+      "type": "resource",
+      "year": 2023,
+      "venue": "Front Med Technol",
+      "doi": "10.3389/fmedt.2023.1050909",
+      "summary_zh": "研究使用 20 道共同考题，分析 107 名医疗专业人员与 56 名学生的作答，比较他们判断舌色的情况。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmedt.2023.1050909",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36993786/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-36292140",
+      "name": "An Intelligent Tongue Diagnosis System via Deep Learning on the Android Platform",
+      "title_zh": "在安卓设备上识别舌体与提取特征",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Diagnostics (Basel)",
+      "doi": "10.3390/diagnostics12102451",
+      "summary_zh": "系统把舌体检测、分割和特征识别拆开，分别使用 YOLOv5s6、U-Net 和 MobileNetV3，展示移动端各环节如何衔接。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "tool",
+        "mobile"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/diagnostics12102451",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36292140/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-36203936",
+      "name": "Automatic tongue image quality assessment using a multi-task deep learning model",
+      "title_zh": "用多任务学习评估舌像采集质量",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Front Physiol",
+      "doi": "10.3389/fphys.2022.966214",
+      "summary_zh": "论文把采集质量当作单独的学习任务，考虑相机参数与伸舌情况。可与单项质量分类的研究对照。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "quality"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphys.2022.966214",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36203936/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-36570335",
+      "name": "Tongue Image Texture Classification Based on Image Inpainting and Convolutional Neural Network",
+      "title_zh": "图像修复怎样影响舌质老嫩分类",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Comput Math Methods Med",
+      "doi": "10.1155/2022/6066640",
+      "summary_zh": "作者先修复图像再进行纹理分类，用 ResNet101 区分舌质老嫩。复现时要注明是否应用了同样的图像修复步骤。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/6066640",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36570335/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-35328206",
+      "name": "TongueCaps: An Improved Capsule Network Model for Multi-Classification of Tongue Color",
+      "title_zh": "TongueCaps 用胶囊网络区分舌色",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Diagnostics (Basel)",
+      "doi": "10.3390/diagnostics12030653",
+      "summary_zh": "作者用 1,371 张舌像研究多类别舌色识别。比较不同方法前应核对色彩处理、标签划分和拍摄条件。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/diagnostics12030653",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35328206/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-35047962",
+      "name": "Construction of a Standardized Tongue Image Database for Diagnostic Education: Development of a Tongue Diagnosis e-Learning System",
+      "title_zh": "日本舌诊教学图像库与在线练习系统",
+      "type": "resource",
+      "year": 2021,
+      "venue": "Front Med Technol",
+      "doi": "10.3389/fmedt.2021.760542",
+      "summary_zh": "论文介绍怎样搭建采集设备、收集舌像、组织评价和标注，再把图像库用于在线教学。论文没有代替图像的使用授权。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmedt.2021.760542",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35047962/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-34367271",
+      "name": "LSM-SEC: Tongue Segmentation by the Level Set Model with Symmetry and Edge Constraints",
+      "title_zh": "LSM-SEC 用对称性和轮廓约束分割舌体",
+      "type": "resource",
+      "year": 2021,
+      "venue": "Comput Intell Neurosci",
+      "doi": "10.1155/2021/6370526",
+      "summary_zh": "该方法在水平集模型中引入几何对称性和边缘约束，可用作比较传统分割方法与神经网络的早期研究。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2021/6370526",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34367271/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-32831901",
+      "name": "TISNet-Enhanced Fully Convolutional Network with Encoder-Decoder Structure for Tongue Image Segmentation in Traditional Chinese Medicine",
+      "title_zh": "TISNet 的舌体分割与边缘误差评估",
+      "type": "resource",
+      "year": 2020,
+      "venue": "Comput Math Methods Med",
+      "doi": "10.1155/2020/6029258",
+      "summary_zh": "研究在 SIPL 数据集的 300 张舌像上评估分割结果，使用距离指标衡量模型画出的边界和参考边界相差多远。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "segmentation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2020/6029258",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32831901/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-29307471",
+      "name": "Automated tongue diagnosis on the smartphone and its applications",
+      "title_zh": "手机舌像在不同光源下如何校色",
+      "type": "resource",
+      "year": 2019,
+      "venue": "Comput Methods Programs Biomed",
+      "doi": "10.1016/j.cmpb.2017.12.029",
+      "summary_zh": "论文用色卡为荧光灯、卤素灯和白炽灯建立颜色校正矩阵，讨论如何处理拍摄光源变化。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "mobile",
+        "quality"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.cmpb.2017.12.029",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29307471/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-27088124",
+      "name": "Pulse Diagnosis Signals Analysis of Fatty Liver Disease and Cirrhosis Patients by Using Machine Learning",
+      "title_zh": "用机器学习比较不同人群的脉搏波形",
+      "type": "resource",
+      "year": 2015,
+      "venue": "ScientificWorldJournal",
+      "doi": "10.1155/2015/859192",
+      "summary_zh": "研究采集脂肪肝、肝硬化与健康对照组的脉搏波形，提取谐波相关特征进行比较。可用于了解早期脉诊信号处理流程。",
+      "tags": [
+        "pulse",
+        "multimodal",
+        "signal-processing"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2015/859192",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27088124/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+    },
+    {
+      "id": "paper-pmid-26246842",
+      "name": "Significant Geometry Features in Tongue Image Analysis",
+      "title_zh": "用几何特征定义五种舌形",
+      "type": "resource",
+      "year": 2015,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2015/897580",
+      "summary_zh": "研究将外轮廓转成几何特征，按矩形、锐角三角形、钝角三角形、正方形和圆形五类描述舌形。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2015/897580",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26246842/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
     }
   ]
 }

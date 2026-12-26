@@ -78,6 +78,14 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("4B-SFT", build_readme.quick_table(groups[0], 0)[2])
         self.assertIn("4B-SFT", build_readme.compact_model_links(model, "en"))
 
+    def test_topic_views_retain_cross_category_studies(self):
+        paper = dict(id="p", name="P", year=2010, type="resource", tags=["tongue", "pulse"],
+                     links={"DOI": "https://doi.org/10.1234/abc"})
+        alias = dict(paper, id="old", same_publication_as="p")
+        hidden = dict(paper, id="out", status="archived")
+        groups = build_readme.topic_groups(build_readme.classify_items([paper, alias, hidden]))
+        self.assertEqual([len(group) for group in groups], [0, 1, 1, 0, 0])
+
     def test_dataset_and_checkpoint_links_do_not_mix(self):
         dataset = dict(id="d", type="dataset", name="D", year=2026, version="V3",
                        links={"HF":"https://huggingface.co/datasets/example/D"})

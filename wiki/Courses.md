@@ -1,6 +1,6 @@
 # 学习资料
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
 共 192 门公开课与教学资料（仅收一手公开页面，不下载视频）。
 
@@ -376,4 +376,4 @@
 **青海大学（1）**
 - **青海大学《藏医药学概论》国家高等教育智慧教育平台课程（李啟恩等）** 青海大学李啟恩、郭肖、周则主讲的《藏医药学概论》公开课，在学堂在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明这是我国首门以国家通用语言文字完整讲授藏医药学的课程，入选国家级一流课程，既是藏医药学专业的入门必修课，也是面向全校开设的通识课程。 [青海大学] [[课程](https://higher.smartedu.cn/course/66a03209711dc30c34ab7921)]
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

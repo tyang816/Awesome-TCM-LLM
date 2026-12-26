@@ -1,6 +1,6 @@
 # 导师
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
 共 519 位导师，按地区和所在机构排列。招生方向与名额请以机构最新公告为准。
 
@@ -1204,4 +1204,4 @@
 
 - **野上達也** 神奈川。東海大学医学部専門診療学系漢方医学教授、博士（医学）。学校官方教員・研究者ガイド写明：研究关键词为传统医学、漢方医学；日本东洋医学会理事、和汉医药学会理事。学部漢方医学科室介绍页写明：1973年生，1998年毕业于富山医科药科大学医学部，2010年获博士学位，2020年任准教授，2025年任教授；为日本东洋医学会漢方专门医・指导医。 [東海大学医学部] [[主页](https://www.u-tokai.ac.jp/facultyguide/faculty/4480/)] [[研究科](https://www.med.u-tokai.ac.jp/grad_school/teacher/nogami_tatsuya/)] [[科室](https://kampo.med.u-tokai.ac.jp/staff.html)]
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

@@ -1,0 +1,207 @@
+# 研究方向 · Research topics
+
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
+把同一主题的模型、数据、方法与综述放在一起。按已标注的主题筛选，一条记录可出现在多个方向。链接指向原发布页，访问条件以发布方为准。
+
+[智能体 · Agents](#catalog-topic-1) · [舌像 · Tongue imaging](#catalog-topic-2) · [脉象 · Pulse signals](#catalog-topic-3) · [针灸 · Acupuncture](#catalog-topic-4) · [安全评价 · Safety](#catalog-topic-5)
+
+<a name="catalog-topic-1"></a>
+
+## 智能体 · Agents（46）
+
+| 年份 | 类型 | 研究或资料 | 来源 |
+| --- | --- | --- | --- |
+| 2026 | 研究 | AcuModel / AcuAgent | [DOI](<https://doi.org/10.1016/j.engappai.2026.116139>) |
+| 2026 | 研究 | ATCMD-Bench | [DOI](<https://doi.org/10.1016/j.patcog.2026.113679>) |
+| 2026 | 研究 | CORE-Acu | [论文](<https://arxiv.org/abs/2603.08321>) |
+| 2026 | 研究 | DeepRoot | [论文](<https://arxiv.org/abs/2606.15931>) · [代码](<https://github.com/CarlisleMa/deeprootv1>) |
+| 2026 | 研究 | DeepTCM1.0 | [论文](<https://arxiv.org/abs/2608.18103>) |
+| 2026 | 研究 | DERM-3R | [论文](<https://arxiv.org/abs/2604.09596>) |
+| 2026 | 数据 | 灵枢症状中心上下文知识图谱 | [论文](<https://arxiv.org/abs/2608.20402>) · [原站](<http://www.tcmkg.com/>) |
+| 2026 | 数据 | TCMProof 智能体推理评测与运行记录 | [DOI](<https://doi.org/10.5281/zenodo.23729476>) |
+| 2026 | 研究 | Evidence-Based TCM Visualization Diagnosis System | [论文](<https://arxiv.org/abs/2606.06869>) |
+| 2026 | 模型 | GastroTCM | [论文](<https://link.springer.com/article/10.1186/s13020-025-01295-8>) |
+| 2026 | 研究 | KM-Agent | [论文](<https://www.mdpi.com/2076-3417/16/7/3377>) · [代码](<https://github.com/wonyung-lee/km-agent>) |
+| 2026 | 研究 | MACAT | [论文](<https://arxiv.org/abs/2606.01276>) |
+| 2026 | 研究 | MAGR-TCM：知识图谱驱动的多智能体中医妇科居家问诊与分诊模型（Lv 等） | [论文](<https://link.springer.com/article/10.1186/s13020-026-01485-y>) · [DOI](<https://doi.org/10.1186/s13020-026-01485-y>) |
+| 2026 | 模型 | 岐元 | [来源](<https://finance.sina.com.cn/jjxw/2026-07-26/doc-inikassr0678770.shtml>) |
+| 2026 | 研究 | 赵欣雨等 2026: 基于多智能体协作与检索增强的中医诊疗智能体系统研究（TCM-CMagent） | [论文](<https://xb.njucm.edu.cn/cn/article/doi/10.14148/j.issn.1672-0482.2026.1754>) · [DOI](<https://doi.org/10.14148/j.issn.1672-0482.2026.1754>) |
+| 2026 | 研究 | 灵医多智能体协作研究原型 | [代码](<https://github.com/gstaryu/LingYi>) |
+| 2026 | 工具 | skyfiredao/oh-my-tcmpowers | [代码](<https://github.com/skyfiredao/oh-my-tcmpowers>) |
+| 2026 | 研究 | xli-025/SushanAIDD | [代码](<https://github.com/xli-025/SushanAIDD>) |
+| 2026 | 综述 | 潘格言、周雪忠等 2026：中医临床辅助诊疗技术发展与展望：从大语言模型到智能体（兰州大学学报·医学版） | [论文](<https://cjournal.hep.com.cn/1000-2812/CN/10.13885/j.issn.2097-681X.T20260032>) · [DOI](<https://doi.org/10.13885/j.issn.2097-681X.T20260032>) |
+| 2026 | 综述 | LLM-Based Multi-Agent Systems for Clinical Workflows（ACL 2026，邻近） | [DOI](<https://doi.org/10.18653/v1/2026.acl-long.2123>) |
+| 2026 | 综述 | Agentic and Knowledge-Grounded LLMs in TCM（预注册） | [来源](<https://doi.org/10.17605/osf.io/kq8jx>) |
+| 2026 | 研究 | TCM-Agent | [论文](<https://doi.org/10.1016/j.jpha.2026.101581>) · [代码](<https://github.com/AITCM/TCM-Agent>) |
+| 2026 | 研究 | 证伪导向的可审计辨证协议 | [论文](<https://arxiv.org/abs/2610.18298>) |
+| 2026 | 研究 | Learning from Expert-Corrected Misdiagnoses: A Self-Evolving Consultation Agent for Traditional Chinese Medicine after Failed Treatment | [论文](<https://arxiv.org/abs/2610.40663>) |
+| 2026 | 工具 | TCMScience | [论文](<https://arxiv.org/abs/2610.24601>) |
+| 2026 | 研究 | 韩医CPX场景自动生成 | [DOI](<https://doi.org/10.3233/shti260671>) |
+| 2026 | 研究 | 周峰等 2026：基于临床实践指南的中西医诊疗智能体构建的方法学思考 | [论文](<https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/866cab845ebe6bf994dbec8596283d57>) · [DOI](<https://doi.org/10.13288/j.11-2166/r.2026.17.009>) |
+| 2025 | 研究 | AcuGPT-Agent | [DOI](<https://doi.org/10.1016/j.neucom.2025.131116>) |
+| 2025 | 研究 | DiagX-DT | [DOI](<https://doi.org/10.1007/s44443-025-00123-1>) |
+| 2025 | 模型 | DoPI | [论文](<https://arxiv.org/abs/2507.04877>) |
+| 2025 | 模型 | Releer/Traditional_Chinese_Medicine_Agent | [模型](<https://huggingface.co/Releer/Traditional_Chinese_Medicine_Agent>) |
+| 2025 | 研究 | An Intelligent TCM Diagnosis System with Localized LLMs and Modular Multimodal Reasoning Enhanced by RAG | [DOI](<https://doi.org/10.1109/cyberscitech68397.2025.00061>) |
+| 2025 | 研究 | 经方 (Jingfang) | [论文](<https://arxiv.org/abs/2502.04345>) |
+| 2025 | 研究 | 基于雅意大模型的中医智能预问诊 | [论文](<https://link.cnki.net/doi/10.13288/j.11-2166/r.2025.09.005>) · [DOI](<https://doi.org/10.13288/j.11-2166/r.2025.09.005>) |
+| 2025 | 模型 | MCM | [论文](<https://doi.org/10.1109/icip55913.2025.11084334>) · [代码](<https://github.com/JerryMazeyu/MCM>) |
+| 2025 | 模型 | 广医·岐智 | [原站](<https://www.gamyy.cn/gzb/news/big/114632.html>) |
+| 2025 | 模型 | 固生堂中医大脑 | [原站](<https://www.gstzy.cn/news/detail/10/14125.html>) |
+| 2025 | 模型 | 中医横琴 (Hengqin-R1) | [原站](<https://www.gzucm.edu.cn/info/1621/109561.htm>) |
+| 2025 | 模型 | 众星·长白岐黄 | [来源](<https://www.jlbtc.edu.cn/info/1042/93113.htm>) |
+| 2025 | 工具 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
+| 2025 | 工具 | APUS 医疗问答 MCP 服务 | [代码](<https://github.com/quafulz/apus-medical-mcp-server>) |
+| 2025 | 研究 | 灵枢智联多模态中医智能体 | [代码](<https://github.com/LiangRichard13/LingshuSmartLink>) |
+| 2025 | 综述 | 古籍知识图谱×多智能体融合综述（Chin Med） | [DOI](<https://doi.org/10.1186/s13020-025-01226-7>) |
+| 2025 | 研究 | 中药化合物检索智能体 | [DOI](<https://doi.org/10.3390/info16070543>) |
+| 2024 | 研究 | Development of an LLM-based CPX Practicing Chatbot for Korean Medicine Education: Implementation of Automated Scoring and Feedback Generation Framework | [DOI](<https://doi.org/10.13048/jkm.24067>) |
+| 2024 | 研究 | Pilot Development of a 'Clinical Performance Examination (CPX) Practicing Chatbot' Utilizing Prompt Engineering | [DOI](<https://doi.org/10.13048/jkm.24013>) |
+
+<a name="catalog-topic-2"></a>
+
+## 舌像 · Tongue imaging（37）
+
+| 年份 | 类型 | 研究或资料 | 来源 |
+| --- | --- | --- | --- |
+| 2026 | 数据 | FreqYOLO 舌苔目标检测代码与图像资料 | [DOI](<https://doi.org/10.6084/m9.figshare.35236300>) |
+| 2026 | 数据 | 三位医师标注的 1,194 张多标签舌像 | [DOI](<https://doi.org/10.57760/sciencedb.11000>) · [原站](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) |
+| 2026 | 数据 | TCM-YOLO 舌诊研究的临床资料目录 | [DOI](<https://doi.org/10.5281/zenodo.19480854>) |
+| 2026 | 研究 | Pan L 等 2026：舌苔代谢物用于胃癌诊断——大规模多中心前瞻性研究（Cell Reports Medicine） | [论文](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00612-9>) · [DOI](<https://doi.org/10.1016/j.xcrm.2026.103195>) |
+| 2026 | 研究 | 用标签含义帮助模型同时识别多种舌象 | [DOI](<https://doi.org/10.1016/j.compbiolchem.2025.108735>) |
+| 2026 | 研究 | 用舌像研究放化疗期间的营养风险评分 | [DOI](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |
+| 2026 | 研究 | 舌像、面像和热成像加入专家经验后，分类结果怎样变化 | [DOI](<https://doi.org/10.2174/0113862073484389260528213445>) |
+| 2026 | 研究 | Yuan L 等 2026：基于舌象成像与舌苔微生物标志物的胃癌无创检测（Gastroenterology） | [DOI](<https://doi.org/10.1053/j.gastro.2026.11.025>) |
+| 2026 | 研究 | Zhang Z 等 2026：基于基础模型与真实世界数据的人工智能中医舌诊框架构建（JTCM） | [来源](<https://europepmc.org/articles/PMC13878438>) |
+| 2025 | 数据 | 舌像分割和分类研究资料 | [DOI](<https://doi.org/10.5281/zenodo.15240589>) |
+| 2025 | 研究 | HPA-UNet 如何细化舌体边缘 | [DOI](<https://doi.org/10.1109/jbhi.2024.3446623>) |
+| 2025 | 研究 | SSC-Net 同时分割舌体和识别舌象标签 | [DOI](<https://doi.org/10.1177/20552076251343696>) |
+| 2025 | 研究 | 用对比学习提取舌像特征 | [DOI](<https://doi.org/10.1007/s13755-025-00365-3>) |
+| 2025 | 研究 | TococoNet 用卷积网络校正舌像偏色 | [DOI](<https://doi.org/10.3390/jimaging11110381>) |
+| 2025 | 研究 | 结合面部与舌像特征研究失眠程度 | [DOI](<https://doi.org/10.1177/20552076251393331>) |
+| 2025 | 综述 | 从舌面到舌下静脉的图像分析综述 | [DOI](<https://doi.org/10.1186/s13020-025-01242-7>) |
+| 2024 | 数据 | 泰国传统医学 Tri-Dhat 舌像分类资料 | [DOI](<https://doi.org/10.5281/zenodo.12525502>) |
+| 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
+| 2024 | 研究 | RTC_TongueNet 在两套图像上的舌体分割对比 | [DOI](<https://doi.org/10.1177/20552076241242773>) |
+| 2024 | 研究 | 拍摄后如何自动检查舌像质量 | [DOI](<https://doi.org/10.3233/thc-248018>) |
+| 2024 | 研究 | 从 1,149 张舌像提取特征研究中医体质分类 | [DOI](<https://doi.org/10.3233/thc-240128>) |
+| 2023 | 数据 | 食物染色和非染色舌苔对照图像 | [论文](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) · [DOI](<https://doi.org/10.57760/sciencedb.j00001.00822>) · [原站](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) |
+| 2023 | 研究 | 日本汉方舌诊教学中的颜色判断测试 | [DOI](<https://doi.org/10.3389/fmedt.2023.1050909>) |
+| 2023 | 综述 | 从校色到辨证的舌像 AI 方法综述 | [DOI](<https://doi.org/10.1177/20552076231191044>) |
+| 2022 | 研究 | TongueCaps 用胶囊网络区分舌色 | [DOI](<https://doi.org/10.3390/diagnostics12030653>) |
+| 2022 | 研究 | 舌像和当天的血压记录怎样用于同一项预测任务 | [DOI](<https://doi.org/10.1155/2022/9372807>) |
+| 2022 | 研究 | 怎样在舌像上定位点刺并区分所在区域 | [DOI](<https://doi.org/10.1155/2022/5899975>) |
+| 2022 | 研究 | 用多任务学习评估舌像采集质量 | [DOI](<https://doi.org/10.3389/fphys.2022.966214>) |
+| 2022 | 工具 | 在安卓设备上识别舌体与提取特征 | [DOI](<https://doi.org/10.3390/diagnostics12102451>) |
+| 2022 | 研究 | 图像修复怎样影响舌质老嫩分类 | [DOI](<https://doi.org/10.1155/2022/6066640>) |
+| 2021 | 研究 | LSM-SEC 用对称性和轮廓约束分割舌体 | [DOI](<https://doi.org/10.1155/2021/6370526>) |
+| 2021 | 研究 | 日本舌诊教学图像库与在线练习系统 | [DOI](<https://doi.org/10.3389/fmedt.2021.760542>) |
+| 2020 | 研究 | TISNet 的舌体分割与边缘误差评估 | [DOI](<https://doi.org/10.1155/2020/6029258>) |
+| 2020 | 研究 | TDCCN 分两步校正中医舌像颜色 | [论文](<https://www.mdpi.com/2076-3417/10/5/1784>) · [DOI](<https://doi.org/10.3390/app10051784>) |
+| 2019 | 研究 | 手机舌像在不同光源下如何校色 | [DOI](<https://doi.org/10.1016/j.cmpb.2017.12.029>) |
+| 2015 | 研究 | 用几何特征定义五种舌形 | [DOI](<https://doi.org/10.1155/2015/897580>) |
+| 2010 | 研究 | 不同相机拍出的舌像如何统一颜色 | [DOI](<https://doi.org/10.1109/titb.2010.2076378>) |
+
+<a name="catalog-topic-3"></a>
+
+## 脉象 · Pulse signals（11）
+
+| 年份 | 类型 | 研究或资料 | 来源 |
+| --- | --- | --- | --- |
+| 2026 | 数据 | 千叶大学藏《医学玄旨》数字转录本 | [DOI](<https://doi.org/10.5281/zenodo.25432088>) |
+| 2026 | 数据 | 千叶大学藏《脉学辑要》数字转录本 | [DOI](<https://doi.org/10.5281/zenodo.25465224>) |
+| 2026 | 数据 | 千叶大学藏《脉诀简略》数字转录本 | [DOI](<https://doi.org/10.5281/zenodo.25646808>) |
+| 2026 | 数据 | 两版 WHO 标准中的 49 个脉诊术语中英对照 | [DOI](<https://doi.org/10.5281/zenodo.21858469>) |
+| 2026 | 研究 | Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv） | [论文](<https://arxiv.org/abs/2612.27769>) |
+| 2025 | 研究 | 用脑活动、脉搏和心电信号研究功能性消化不良辨证 | [DOI](<https://doi.org/10.3390/jcm14041072>) |
+| 2025 | 研究 | 神经信号和脉搏信号怎样帮助研究韩医辨证 | [DOI](<https://doi.org/10.1016/j.imr.2025.101257>) |
+| 2025 | 研究 | 怎样比较脉搏波形分组和医师判断 | [DOI](<https://doi.org/10.2147/jmdh.s551150>) |
+| 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
+| 2023 | 研究 | 中医病历的切诊描述怎样标注和抽取 | [论文](<https://aclanthology.org/2023.ccl-1.31/>) |
+| 2015 | 研究 | 用机器学习比较不同人群的脉搏波形 | [DOI](<https://doi.org/10.1155/2015/859192>) |
+
+<a name="catalog-topic-4"></a>
+
+## 针灸 · Acupuncture（23）
+
+| 年份 | 类型 | 研究或资料 | 来源 |
+| --- | --- | --- | --- |
+| 2026 | 数据 | 针灸文献中的穴位信息在综述中保留了多少 | [DOI](<https://doi.org/10.5281/zenodo.23833690>) |
+| 2026 | 数据 | 疼痛随机试验中的针灸方案知识图谱 | [DOI](<https://doi.org/10.5281/zenodo.24710767>) |
+| 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
+| 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
+| 2026 | 研究 | MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards | [论文](<https://arxiv.org/abs/2603.23445>) |
+| 2026 | 研究 | 卷积神经网络如何在耳部照片中定位穴位 | [DOI](<https://doi.org/10.1016/j.imr.2025.101226>) |
+| 2026 | 研究 | 手部穴位定位如何减少对体表标记的依赖 | [DOI](<https://doi.org/10.3390/s26175552>) |
+| 2026 | 研究 | 背部穴位定位的视觉投影系统如何验证 | [DOI](<https://doi.org/10.1177/09287329261515559>) |
+| 2026 | 研究 | Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine） | [DOI](<https://doi.org/10.1186/s13020-026-01482-1>) |
+| 2026 | 综述 | 孙岚等 2026：物理生物医学视域下针灸调控的科学基础 | [论文](<https://www.sciengine.com/doi/10.1360/CSB-2026-0936>) · [DOI](<https://doi.org/10.1360/CSB-2026-0936>) |
+| 2026 | 综述 | Tu et al. 2026: Publication growth and limited late-stage evidence in digital and intelligent acupuncture and moxibustion: a four-database systematic review | [论文](<https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1971781/full>) · [DOI](<https://doi.org/10.3389/fdgth.2026.1971781>) |
+| 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
+| 2025 | 研究 | 用治疗前脑功能连接研究颈痛针灸反应 | [DOI](<https://doi.org/10.1080/07853890.2025.2548388>) |
+| 2025 | 工具 | 如何用 AI 持续更新韩医药针研究证据图 | [DOI](<https://doi.org/10.1016/j.imr.2025.101217>) |
+| 2025 | 研究 | 把骨度分寸约束用于背部穴位定位 | [DOI](<https://doi.org/10.3389/fphys.2025.1662104>) |
+| 2025 | 研究 | 如何对齐红外和可见光图像中的穴位标注 | [DOI](<https://doi.org/10.3390/jimaging11110388>) |
+| 2025 | 综述 | 人工智能如何用于针灸操作教学 | [DOI](<https://doi.org/10.1016/j.imr.2025.101123>) |
+| 2024 | 研究 | Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol | [DOI](<https://doi.org/10.1186/s12906-024-04412-6>) |
+| 2024 | 研究 | 皮肤电导信号能否区分穴位与非穴位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3378211>) |
+| 2024 | 研究 | 在二维手部照片中比较两种穴位定位网络 | [DOI](<https://doi.org/10.2174/0115734056315235240820080406>) |
+| 2023 | 研究 | Effect of transcutaneous electrical acupoint stimulation on remifentanil dosage during craniotomy aneurysm clipping: a prospective, randomized controlled study | [DOI](<https://doi.org/10.1186/s12906-023-04297-x>) |
+| 2023 | 研究 | 如何记录韩医门诊辨证与选穴的关系 | [DOI](<https://doi.org/10.1097/md.0000000000034316>) |
+| 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
+
+<a name="catalog-topic-5"></a>
+
+## 安全评价 · Safety（46）
+
+| 年份 | 类型 | 研究或资料 | 来源 |
+| --- | --- | --- | --- |
+| 2026 | 数据 | 中药化学成分毒性实验库 | [数据](<https://doi.org/10.57760/sciencedb.015ml>) |
+| 2026 | 数据 | TCMPHal 中药学问答幻觉检测数据集 | [论文](<https://aclanthology.org/2026.lrec-1.552/>) |
+| 2026 | 数据 | TCMToxDB | [论文](<https://doi.org/10.1093/database/baag019>) · [原站](<https://www.sdu-idea.cn/TCMToxDB>) |
+| 2026 | 数据 | Zhiyu’an 中药处方风险筛查教学评测 | [DOI](<https://doi.org/10.5281/zenodo.25556646>) |
+| 2026 | 研究 | 异构网络预测中药毒性 | [DOI](<https://doi.org/10.1016/j.eswa.2025.129969>) |
+| 2026 | 研究 | 中西药相互作用专论库 | [DOI](<https://doi.org/10.26599/ecmta.2026.9570040>) · [原站](<https://www.imgateway.net>) |
+| 2026 | 研究 | MSAT：中药物不良反应预测 | [DOI](<https://doi.org/10.3389/fphar.2026.1774128>) |
+| 2026 | 研究 | Han F 等 2026：CPMADR-Net——融合处方剂量与多跳路径的中成药不良反应预测（Pharmaceuticals） | [论文](<https://www.mdpi.com/1424-8247/19/12/1954>) · [DOI](<https://doi.org/10.3390/ph19121954>) |
+| 2026 | 研究 | 七个大模型怎样回答围产期用药咨询中的中药问题 | [DOI](<https://doi.org/10.1007/s11096-026-02138-8>) |
+| 2026 | 研究 | 韩医师怎样使用大模型，又遇到过哪些错误回答 | [DOI](<https://doi.org/10.1016/j.ctim.2026.103510>) |
+| 2026 | 研究 | 灵医多智能体协作研究原型 | [代码](<https://github.com/gstaryu/LingYi>) |
+| 2026 | 综述 | 面向临床的中西药联用安全性数智评价 | [DOI](<https://doi.org/10.1360/csb-2026-0084>) |
+| 2026 | 综述 | Wang et al. 2026: AI-enabled moxibustion safety: intelligent monitoring and risk prediction | [DOI](<https://doi.org/10.3389/fmed.2026.2019131>) |
+| 2026 | 研究 | 中药化合物的多监管安全评价机器学习框架 | [DOI](<https://doi.org/10.1016/j.prmcm.2026.100772>) |
+| 2025 | 研究 | AN-IHP：注意力网络预测配伍禁忌药对 | [DOI](<https://doi.org/10.1109/tcbbio.2024.3498094>) |
+| 2025 | 研究 | BioBERT-HDI：草药与化学药相互作用预测 | [DOI](<https://doi.org/10.1145/3760269.3760325>) |
+| 2025 | 数据 | TCM-MKG 中医药多维知识图谱 | [论文](<https://doi.org/10.1016/j.jpha.2025.101342>) · [数据](<https://zenodo.org/records/15395588>) |
+| 2025 | 综述 | 评估药物–草药相互作用的人工智能工具 | [DOI](<https://doi.org/10.3390/ph18030282>) |
+| 2025 | 综述 | 肿瘤治疗中的草药–化学药相互作用 | [DOI](<https://doi.org/10.1186/s13020-025-01156-4>) |
+| 2025 | 研究 | 图注意力网络预测中药相互作用 | [DOI](<https://doi.org/10.1038/s41598-025-00725-9>) |
+| 2025 | 研究 | 可解释图神经网络量化中药配伍 | [论文](<https://arxiv.org/abs/2411.11474>) · [DOI](<https://doi.org/10.1016/j.jpha.2025.101342>) |
+| 2024 | 研究 | 中药肝损伤不良反应的风险信号 | [论文](<https://zgywjj.magtechjournal.com/EN/10.19803/j.1672-8629.20230779>) |
+| 2024 | 研究 | 质谱机器学习预测中药毒性 | [DOI](<https://doi.org/10.1021/acs.analchem.4c05311>) |
+| 2023 | 综述 | 中药计算毒性研究小综述 | [DOI](<https://doi.org/10.1016/j.sbi.2023.102588>) |
+| 2023 | 研究 | 喜炎平严重不良事件的投影重要性 | [DOI](<https://doi.org/10.1186/s13020-023-00718-8>) |
+| 2022 | 研究 | 中医 AI 监管评价框架如何研究 | [DOI](<https://doi.org/10.1155/2022/9680203>) |
+| 2022 | 研究 | 喜炎平联用药物与疑似过敏 | [DOI](<https://doi.org/10.3389/fphar.2022.883407>) |
+| 2021 | 研究 | 基于知识图谱的中成药处方监测 | [DOI](<https://doi.org/10.1155/2021/9970063>) |
+| 2021 | 研究 | 湖北中药注射剂自发报告 | [DOI](<https://doi.org/10.1038/s41598-021-88339-9>) |
+| 2021 | 研究 | KeMRE：中药说明书的知识增强关系抽取 | [DOI](<https://doi.org/10.1016/j.jbi.2021.103834>) |
+| 2021 | 研究 | 台湾草药不良反应报告系统（1998–2016） | [DOI](<https://doi.org/10.1038/s41598-021-00704-w>) |
+| 2020 | 研究 | 中药心脏不良反应的文献计量与关联规则 | [DOI](<https://doi.org/10.1016/j.jep.2020.112582>) |
+| 2020 | 研究 | 从文献为抗抑郁药不良反应寻找中药替代 | [DOI](<https://doi.org/10.1186/s12859-020-03735-8>) |
+| 2019 | 研究 | ANDERATION：反社区发现用于中药配伍禁忌 | [DOI](<https://doi.org/10.1109/access.2019.2934227>) |
+| 2019 | 研究 | IHPreten：配伍禁忌药对预测 | [DOI](<https://doi.org/10.1016/j.neucom.2019.02.017>) |
+| 2019 | 研究 | 用本体组织中药不良反应预测信息 | [DOI](<https://doi.org/10.1155/2019/8617503>) |
+| 2019 | 综述 | 中药安全性研究：方法、应用与展望 | [DOI](<https://doi.org/10.1016/j.eng.2018.11.019>) |
+| 2018 | 研究 | 配伍禁忌药对的监督学习框架 | [DOI](<https://doi.org/10.1145/3269206.3269241>) |
+| 2018 | 研究 | 中药不良反应信号的决策树分类 | [DOI](<https://doi.org/10.1186/s12911-018-0599-5>) |
+| 2017 | 研究 | 妊娠禁忌中药概述 | [DOI](<https://doi.org/10.5772/67066>) |
+| 2016 | 研究 | 附子毒性成分指数 | [DOI](<https://doi.org/10.3389/fphar.2016.00164>) |
+| 2015 | 研究 | 含反药的附子处方关联规则 | [DOI](<https://doi.org/10.4268/cjcmm20150639>) |
+| 2013 | 研究 | 方剂网络中的十八反与十九畏 | [DOI](<https://doi.org/10.1155/2013/352145>) |
+| 2012 | 研究 | 基于结构相似的中药心血管毒性预测软件 | [DOI](<https://doi.org/10.6026/973206300080110>) |
+| 2011 | 研究 | 胸痹处方中的十八反关联规则 | [DOI](<https://doi.org/10.4268/cjcmm20112434>) |
+| 2002 | 综述 | 中药毒性资料如何分级与检索 | [DOI](<https://doi.org/10.1081/clt-120004404>) |
+
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

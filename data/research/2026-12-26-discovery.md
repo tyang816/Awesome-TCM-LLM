@@ -47,3 +47,28 @@ TCM-ID 的[更正通知](https://pubmed.ncbi.nlm.nih.gov/33219718/)指向原文 
 - `lingdan-v2` 补充同一发布者的版本入口。[4B-SFT](https://huggingface.co/TCMLLM/Lingdan-4B-SFT) · [8B-SFT](https://huggingface.co/TCMLLM/Lingdan-8B-SFT) · [14B-SFT](https://huggingface.co/TCMLLM/Lingdan-14B-SFT) · [4B-R1](https://huggingface.co/TCMLLM/Lingdan-4B-R1)
 - `hf-zhiwei-tcm-27b` 补充同一发布者的版本入口。[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF) · [LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)
 本轮 Hugging Face 通过中英文关键词比对了 132 个数据集标识和 316 个模型标识。项目名含 TCM 不足以判断主题。衍生语料、同名镜像和只写模型名的仓库没有作为新基准收录。
+
+## 舌像、脉搏与教学评估
+
+检索图像时，把采集、质量检查、分割、分类与临床应用分开。单一数据集上的识别指标不能替代临床验证。仅收录研究题录和方法简介。
+
+- `paper-pmid-41205239` [用标签含义帮助模型同时识别多种舌象](https://doi.org/10.1016/j.compbiolchem.2025.108735)
+- `paper-pmid-41368438` [怎样比较脉搏波形分组和医师判断](https://doi.org/10.2147/jmdh.s551150)
+- `surv-pmid-41267018` [从舌面到舌下静脉的图像分析综述](https://doi.org/10.1186/s13020-025-01242-7)
+- `paper-pmid-39163187` [HPA-UNet 如何细化舌体边缘](https://doi.org/10.1109/jbhi.2024.3446623)
+- `paper-pmid-40416075` [SSC-Net 同时分割舌体和识别舌象标签](https://doi.org/10.1177/20552076251343696)
+- `paper-pmid-40821894` [用对比学习提取舌像特征](https://doi.org/10.1007/s13755-025-00365-3)
+- `paper-pmid-38759050` [拍摄后如何自动检查舌像质量](https://doi.org/10.3233/thc-248018)
+- `paper-pmid-38550262` [RTC_TongueNet 在两套图像上的舌体分割对比](https://doi.org/10.1177/20552076241242773)
+- `surv-pmid-37559828` [从校色到辨证的舌像 AI 方法综述](https://doi.org/10.1177/20552076231191044)
+- `paper-pmid-36993786` [日本汉方舌诊教学中的颜色判断测试](https://doi.org/10.3389/fmedt.2023.1050909)
+- `paper-pmid-36292140` [在安卓设备上识别舌体与提取特征](https://doi.org/10.3390/diagnostics12102451)
+- `paper-pmid-36203936` [用多任务学习评估舌像采集质量](https://doi.org/10.3389/fphys.2022.966214)
+- `paper-pmid-36570335` [图像修复怎样影响舌质老嫩分类](https://doi.org/10.1155/2022/6066640)
+- `paper-pmid-35328206` [TongueCaps 用胶囊网络区分舌色](https://doi.org/10.3390/diagnostics12030653)
+- `paper-pmid-35047962` [日本舌诊教学图像库与在线练习系统](https://doi.org/10.3389/fmedt.2021.760542)
+- `paper-pmid-34367271` [LSM-SEC 用对称性和轮廓约束分割舌体](https://doi.org/10.1155/2021/6370526)
+- `paper-pmid-32831901` [TISNet 的舌体分割与边缘误差评估](https://doi.org/10.1155/2020/6029258)
+- `paper-pmid-29307471` [手机舌像在不同光源下如何校色](https://doi.org/10.1016/j.cmpb.2017.12.029)
+- `paper-pmid-27088124` [用机器学习比较不同人群的脉搏波形](https://doi.org/10.1155/2015/859192)
+- `paper-pmid-26246842` [用几何特征定义五种舌形](https://doi.org/10.1155/2015/897580)

@@ -773,6 +773,63 @@ def catalog_index(buckets: dict[str, list[dict]]) -> dict[str, dict]:
     return out
 
 
+RESEARCH_TOPICS = (
+    ("agent", "智能体", "Agents"),
+    ("tongue", "舌像", "Tongue imaging"),
+    ("pulse", "脉象", "Pulse signals"),
+    ("acupuncture", "针灸", "Acupuncture"),
+    ("safety", "安全评价", "Safety"),
+)
+
+
+def topic_groups(buckets: dict[str, list[dict]]) -> list[list[dict]]:
+    records = catalog_index(buckets).values()
+    return [
+        sorted((x for x in records if x.get("type") in {"resource", "survey", "dataset", "model_hf"}
+                and tag in tags_of(x) and "course" not in tags_of(x)),
+               key=lambda x: (-year_of(x), x["id"]))
+        for tag, _, _ in RESEARCH_TOPICS
+    ]
+
+
+def build_topics(buckets: dict[str, list[dict]]) -> str:
+    lines = [
+        "# 研究方向 · Research topics", "",
+        "把同一主题的模型、数据、方法与综述放在一起。按已标注的主题筛选，一条记录可出现在多个方向。"
+        "链接指向原发布页，访问条件以发布方为准。", "",
+    ]
+    names = {"dataset": "数据", "survey": "综述", "resource": "研究", "model_hf": "模型"}
+    for (_, zh, en), records in zip(RESEARCH_TOPICS, topic_groups(buckets)):
+        lines += [f"## {zh} · {en}（{len(records)}）", "",
+                  "| 年份 | 类型 | 研究或资料 | 来源 |", "| --- | --- | --- | --- |"]
+        for x in records:
+            tags = tags_of(x)
+            kind = "模型" if "model" in tags else names[x["type"]]
+            if kind == "研究" and "tool" in tags:
+                kind = "工具"
+            title = display_name(x, "zh").replace("|", "\\|").replace("\n", " ") + issue_mark(x,"zh")
+            links = x.get("links") or {}
+            seen, refs = set(), []
+            for label, keys in (
+                ("论文", ("正式发表", "论文", "Paper", "arXiv")),
+                ("DOI", ("DOI",)),
+                ("代码", CODE_LINK_KEYS),
+                ("模型", ("权重", "模型", "Model")),
+                ("数据", ("数据集", "数据", "Dataset", "Data", "HF")),
+                ("原站", ("发布页", "网站", "平台")),
+                ("更正", ("更正",)),
+            ):
+                target = first_link(links, keys)
+                if target and target not in seen:
+                    refs.append(f"[{label}](<{target}>)")
+                    seen.add(target)
+            if not refs and links:
+                refs.append(f"[来源](<{next(iter(links.values()))}>)")
+            lines.append(f"| {year_of(x)} | {kind} | {title} | {' · '.join(refs)} |")
+        lines.append("")
+    return render_catalog_page(lines)
+
+
 def quick_sets(buckets: dict[str, list[dict]]) -> list[list[dict]]:
     """Overlapping views of canonical records. Never add these counts together."""
     def newest(records):
@@ -887,6 +944,9 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         if path == "news":
             site = f"[{t('专利', 'Patents')}]({portal}/patents/) · [{t('新闻', 'News')}]({portal}/news/)"
         lines.append(f"| **{label}** | {links} | {site} |")
+    jumps = [f"[{t(cn, en)} {len(group)}](wiki/Topics.md#catalog-topic-{i})"
+             for i, ((_, cn, en), group) in enumerate(zip(RESEARCH_TOPICS, topic_groups(buckets)), 1)]
+    lines += ["", t("**按研究方向**", "**Topics**") + " · " + " · ".join(jumps)]
     lines.extend(["", t("分类有交叉。网站独立更新，部分详情需登录。下载前请核对原发布方的许可。",
                          "Collections overlap. The website updates separately and some details require sign-in. Check each source license before reuse."), ""])
     index = catalog_index(buckets)
@@ -1455,7 +1515,7 @@ def build_expert_section(experts: list[dict], lang: str, all_items: list[dict] |
 
 def render_catalog_page(lines: list[str]) -> str:
     """Build in-page navigation for both topic sections and annual lists."""
-    navigation = "[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)"
+    navigation = "[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)"
     sections = [(i, re.sub(r"（[0-9]+）$", "", line[3:]))
                 for i, line in enumerate(lines) if line.startswith("## ")]
     yearly = not sections
@@ -1923,6 +1983,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
     WIKI_DIR.mkdir(exist_ok=True)
     mapping = {
         "QuickFind.md": build_quick_find(buckets),
+        "Topics.md": build_topics(buckets),
         "Models.md": build_wiki_models(buckets),
         "Datasets.md": build_wiki_datasets(buckets),
         "Benchmarks.md": build_wiki_benchmarks(buckets),
@@ -1960,7 +2021,7 @@ def main() -> None:
     write_wiki_generated(classify_items(zh_items), zh_items)
     msg = (
         f"Wrote {README_ZH.relative_to(ROOT)}, {README_EN.relative_to(ROOT)}, "
-        f"{CATALOG_JSON.relative_to(ROOT)}, and 11 catalog pages under wiki/ "
+        f"{CATALOG_JSON.relative_to(ROOT)}, and 12 catalog pages under wiki/ "
         f"({len(payload['items'])} items; i18n_en={len(i18n_en)})"
     )
     print(msg)

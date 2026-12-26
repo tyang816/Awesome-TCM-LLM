@@ -25,6 +25,7 @@ GENERATED_FILES = (
     ROOT / "README_EN.md",
     ROOT / "data" / "catalog.json",
     ROOT / "wiki" / "QuickFind.md",
+    ROOT / "wiki" / "Topics.md",
     ROOT / "wiki" / "Models.md",
     ROOT / "wiki" / "Datasets.md",
     ROOT / "wiki" / "Benchmarks.md",
@@ -159,6 +160,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
             build_readme.export_json(catalog), ensure_ascii=False, indent=2
         )
         + "\n",
+        ROOT / "wiki" / "Topics.md": build_readme.build_topics(buckets),
         ROOT / "wiki" / "QuickFind.md": build_readme.build_quick_find(buckets),
         ROOT / "wiki" / "Models.md": build_readme.build_wiki_models(buckets),
         ROOT / "wiki" / "Datasets.md": build_readme.build_wiki_datasets(buckets),
@@ -171,6 +173,16 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Papers.md": build_readme.build_wiki_papers(buckets),
         ROOT / "wiki" / "Courses.md": build_readme.build_wiki_courses(buckets),
     }
+    for page in (ROOT / "wiki" / "QuickFind.md", ROOT / "wiki" / "Topics.md"):
+        width = 0
+        for number, line in enumerate(expected[page].splitlines(), 1):
+            if not line.startswith("|"):
+                width = 0
+                continue
+            cells = len(re.findall(r"(?<!\\)\|", line)) - 1
+            if width and width != cells:
+                errors.append(f"{page.name}:{number}: expected {width} table columns, got {cells}")
+            width = cells
     for page in (ROOT / "README.md", ROOT / "README_EN.md"):
         body = expected[page]
         if body.count("<details") != body.count("</details>"):

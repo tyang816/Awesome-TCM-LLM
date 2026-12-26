@@ -6907,3 +6907,63 @@ plm-chinese-medicine-name-9pinus:
 plm-tcm-yian-bert:
   name_en: lucashu/TcmYiAnBERT
   summary_en: The author continued pretraining Chinese BERT on TCM case records and illustrates masked word prediction. The repository does not specify reuse terms.
+paper-pmid-41205239:
+  name_en: Multi-label tongue image classification via label semantics-driven feature interaction enhancement
+  summary_en: This multilabel method aligns label semantics with local regions in tongue photographs to recognize multiple attributes of the same image.
+paper-pmid-41368438:
+  name_en: Artificial Intelligence Based Clustering Algorithm for Pulse Diagnosis
+  summary_en: The authors clustered wrist waveforms without labels and compared the groups with practitioner assessments, examining the left and right wrists separately.
+surv-pmid-41267018:
+  name_en: 'Computerized tongue image analysis for non-invasive disease screening: a review'
+  summary_en: This review covers computational screening research using tongue surface and sublingual vein images. The anatomical region determines which visual features are available.
+paper-pmid-39163187:
+  name_en: 'HPA-UNet: A Hybrid Post-Processing Attention U-Net for Tongue Segmentation'
+  summary_en: An improved U-shaped network predicts the tongue region before a separate refinement step adjusts the boundary. The two stages can be evaluated separately.
+paper-pmid-40416075:
+  name_en: 'SSC-Net: A multi-task joint learning network for tongue image segmentation and multi-label classification'
+  summary_en: SSC-Net jointly learns a tongue mask and multiple attribute labels. The authors evaluate both tasks on their BUCM image collection.
+paper-pmid-40821894:
+  name_en: The contrastive learning method in tongue image representation learning and its significance in intelligent diagnosis
+  summary_en: The authors compare contrastive representations with supervised features on downstream tasks to study how reliance on manual labels affects learning.
+paper-pmid-38759050:
+  name_en: Intelligent quality control of traditional chinese medical tongue diagnosis images based on deep learning
+  summary_en: The authors use transfer learning with ResNet34 to check whether a photograph is suitable for analysis, including whether enough of the tongue is visible.
+paper-pmid-38550262:
+  name_en: 'RTC_TongueNet: An improved tongue image segmentation model based on DeepLabV3'
+  summary_en: The paper compares a modified DeepLabV3 with FCN, U-Net and LRASPP on two datasets, allowing results to be examined by image source.
+surv-pmid-37559828:
+  name_en: A survey of artificial intelligence in tongue image for disease diagnosis and syndrome differentiation
+  summary_en: The review follows tongue analysis from color calibration to detection and segmentation. It helps separate preprocessing performance from downstream evaluation.
+paper-pmid-36993786:
+  name_en: Objective evaluation of tongue diagnosis ability using a tongue diagnosis e-learning/e-assessment system based on a standardized tongue image database
+  summary_en: A 20-question Kampo test compares tongue color judgments from 107 medical professionals and 56 students in an educational setting.
+paper-pmid-36292140:
+  name_en: An Intelligent Tongue Diagnosis System via Deep Learning on the Android Platform
+  summary_en: An Android prototype separates detection, segmentation and attribute recognition using YOLOv5s6, U-Net and MobileNetV3 respectively.
+paper-pmid-36203936:
+  name_en: Automatic tongue image quality assessment using a multi-task deep learning model
+  summary_en: The study examines image quality with a multitask network, accounting for variation in capture conditions and tongue extension.
+paper-pmid-36570335:
+  name_en: Tongue Image Texture Classification Based on Image Inpainting and Convolutional Neural Network
+  summary_en: The method combines image inpainting with ResNet101 to classify tongue texture. Reproduction depends on using the same preprocessing steps.
+paper-pmid-35328206:
+  name_en: 'TongueCaps: An Improved Capsule Network Model for Multi-Classification of Tongue Color'
+  summary_en: TongueCaps studies multiclass tongue color recognition on 1,371 images. Check color processing, label definitions and capture conditions before comparing methods.
+paper-pmid-35047962:
+  name_en: 'Construction of a Standardized Tongue Image Database for Diagnostic Education: Development of a Tongue Diagnosis e-Learning System'
+  summary_en: This Japanese project connects image acquisition, expert assessment and annotation to an e-learning system. The publication describes the collection process and does not grant image rights.
+paper-pmid-34367271:
+  name_en: 'LSM-SEC: Tongue Segmentation by the Level Set Model with Symmetry and Edge Constraints'
+  summary_en: This level-set method adds geometric symmetry and edge constraints to tongue segmentation, offering a classical reference point for network-based methods.
+paper-pmid-32831901:
+  name_en: TISNet-Enhanced Fully Convolutional Network with Encoder-Decoder Structure for Tongue Image Segmentation in Traditional Chinese Medicine
+  summary_en: TISNet was evaluated on 300 SIPL tongue images using distance measures between predicted and reference contours.
+paper-pmid-29307471:
+  name_en: Automated tongue diagnosis on the smartphone and its applications
+  summary_en: The smartphone study uses a color chart to prepare correction matrices for fluorescent, halogen and incandescent lighting.
+paper-pmid-27088124:
+  name_en: Pulse Diagnosis Signals Analysis of Fatty Liver Disease and Cirrhosis Patients by Using Machine Learning
+  summary_en: This early study compares harmonic features from pulse recordings of participants with fatty liver disease, cirrhosis and healthy controls.
+paper-pmid-26246842:
+  name_en: Significant Geometry Features in Tongue Image Analysis
+  summary_en: The paper uses contour geometry to distinguish five tongue shape classes including acute and obtuse triangles, rectangles, squares and circles.

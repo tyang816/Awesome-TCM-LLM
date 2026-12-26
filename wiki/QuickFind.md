@@ -1,6 +1,6 @@
 # 研究资料速查 · Quick lookup
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
 用浏览器页内查找（Ctrl + F 或 ⌘ + F）搜索项目名。按资源已有链接归类，各表可有重叠。
 
@@ -164,4 +164,4 @@
 | 2016 | 从中药数据库筛选候选化合物 | [论文](<https://doi.org/10.1038/srep25462>) · [更正](<https://doi.org/10.1038/srep34972>) |
 | 2006 | TCM-ID 中医药信息数据库（NUS BIDD） | [论文](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
 
-[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
