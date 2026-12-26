@@ -100,3 +100,22 @@ TCMEval’s formula directory exposes an example. IEEE and Harvard file access r
 - `ds-tcm-semkg-v2` [TCM Disease-Pattern-Symptom-Herb KG v2](https://zenodo.org/records/18173423)
 - `paper-pmid-41895302` [A Knowledge Graph-Driven Hypergeometric Efficacy Prediction Model for Classical Traditional Chinese Herbal Formulas](https://doi.org/10.1055/a-2841-4549)
 - `ds-tcmnsclc` [TCMNSCLC](https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC)
+
+## 追踪版本 / Release follow-up
+
+- [Acu361 v1.0.2](https://doi.org/10.5281/zenodo.25508274) 于 12 月 22 日发布。保留早期存档、总 DOI 和独立的 Hugging Face 提交号。区分人体模型归属、数据许可与代码许可。
+- TCM-QM 从 [1.1.0](https://doi.org/10.5281/zenodo.22173180) 更新到 [1.2.0](https://doi.org/10.5281/zenodo.25010167)。两端登记均列出候选表与配套工具。代码包登记版本和脚本版本分开记录，文件访问受限。
+- [ScienceDB 方剂表](https://doi.org/10.57760/sciencedb.25857)与 [Zenodo 方剂表](https://doi.org/10.5281/zenodo.18222225)作者、方剂数一致，许可不同。未确认逐文件相同，不合并版本，不另计独立数据集。
+
+Release checks distinguish the Acu361 archive from its model and code, the TCM-QM candidate snapshot from its final dataset, and a software licence from file access. The two 174-formula records are cross-referenced only. File equivalence remains unconfirmed.
+
+### 新增 / Added
+
+- `ds-tcm-qm-source-snapshot` [TCMSP candidate records for TCM-QM](https://doi.org/10.5281/zenodo.25014086)
+- `tool-tcm-qm-processing` [TCM-QM data processing tools](https://doi.org/10.5281/zenodo.25030799)
+
+### 修订 / Updated
+
+- `ds-acu361` [Acu361](https://zenodo.org/records/24448794)
+- `ds-tcm-qm` [TCM-QM](https://doi.org/10.5281/zenodo.25010167)
+- `ds-formulas-174-structure` [174 首经典方剂结构表与预测结果](https://doi.org/10.57760/sciencedb.25857)

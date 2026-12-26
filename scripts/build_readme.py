@@ -61,6 +61,14 @@ SECTION_EN = {
 }
 
 LINK_LABEL_EN = {
+    "候选来源": "Candidate records",
+    "功效数据": "Efficacy annotations",
+    "同作者方剂表": "Formula table by the same authors",
+    "处理工具": "Processing tools",
+    "旧版页面": "Earlier release",
+    "来源": "Source",
+    "衍生数据": "Derived dataset",
+    "配套数据": "Companion data",
     "第三方教材子集": "Third-party textbook subset",
     "方书": "Formula books",
     "医案": "Case histories",

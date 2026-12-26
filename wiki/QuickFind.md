@@ -137,7 +137,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（300）
+## 数据版本与访问（301）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -147,7 +147,7 @@
 | 2026 | TCWMSDT：面向脾胃病中西医辨证论治任务的大模型多维度评测框架 · 文件可见 | [记录](<https://github.com/DYJG-research/TCWMSDT>) |
 | 2026 | 中医经典全文语料（内经/伤寒/金匮/温病等 115 部） · b0d3f91b · 机构或授权 | [记录](<https://huggingface.co/datasets/wangekxy/classical-tcm-canon>) · [版本](<https://huggingface.co/datasets/wangekxy/classical-tcm-canon/tree/b0d3f91b90554350363e1dd86fba30f0f5d8abfd>) |
 | 2026 | 针灸临床实践指南数据集 · v1.0.1 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-026-08112-3>) |
-| 2026 | Acu361 · db780cde · 文件可见 | [记录](<https://elwyn921.github.io/Acu361/>) · [版本](<https://huggingface.co/datasets/EWAN921/Acu361/tree/db780cded6aac1a26455e6043875caf1064a2400>) |
+| 2026 | Acu361 · v1.0.2 · 文件可见 | [记录](<https://elwyn921.github.io/Acu361/>) · [版本](<https://huggingface.co/datasets/EWAN921/Acu361/tree/db780cded6aac1a26455e6043875caf1064a2400>) |
 | 2026 | 针灸文献中的穴位信息在综述中保留了多少 · 1.2 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.23833690>) |
 | 2026 | 疼痛随机试验中的针灸方案知识图谱 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24710767>) |
 | 2026 | 针刺手法视频标注与教学评估表 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) · [出处](<https://doi.org/10.6084/m9.figshare.31878754.v1>) |
@@ -264,7 +264,8 @@
 | 2026 | TCM-MS2Link · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.31921>) |
 | 2026 | 中医处方推荐评测的分组与数据泄漏核查 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.20625612>) |
 | 2026 | TCM Term Prompt-Language Responses · 1.0 · 文件可见 | [记录](<https://zenodo.org/records/22208549>) |
-| 2026 | TCM-QM · 1.1.0 · 文件可见 | [记录](<https://zenodo.org/records/22173180>) |
+| 2026 | TCM-QM · 1.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25010167>) |
+| 2026 | TCM-QM 的 TCMSP 候选来源表 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25014086>) |
 | 2026 | TCM-RobustSDT · v2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.33054974>) |
 | 2026 | TCM Disease-Pattern-Symptom-Herb KG v2 · 2.0 · 文件可见 | [记录](<https://zenodo.org/records/18173423>) · [出处](<https://doi.org/10.1055/a-2841-4549>) |
 | 2026 | WHO TCM Terminology LLM Evaluation Set · 10.5281/zenodo.21852354 · 文件可见 | [记录](<https://zenodo.org/records/21852353>) |

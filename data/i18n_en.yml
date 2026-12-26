@@ -1438,7 +1438,7 @@ ds-gbt-12346:
   summary_en: Check the edition used for acupoint names and locations when comparing landmark datasets. Effective 2021-11-26, replacing GB/T 12346-2006.
 ds-acu361:
   title_en: Acu361
-  summary_en: 3D coordinates of the 361 WHO standard acupoints (670 points; 309 bilateral codes on both sides, 52 on the midline), in millimetres on the skin of the openly licensed Z-Anatomy male body (1,709.5 mm tall). A panel of seven acupuncturists agreed each location point by point. Includes the 14 meridian lines drawn over the skin, 27 B-cun rulers and seven anatomical layers (2,812 named structures), in JSON, CSV and GLB, with an online 3D explorer. Data CC BY-SA 4.0, code MIT.
+  summary_en: Acu361 v1.0.2 maps 361 acupoints to 670 positions on one Z-Anatomy model, with 14 meridians and seven layers. Data use CC BY-SA 4.0. Code uses MIT.
 ds-gbt-15657:
   summary_en: A reference for pattern and disease codes. Retain the version attached to historical codes. Effective 2021-10-11, replacing GB/T 15657-1995.
 ds-gbt-16751-1:
@@ -1963,7 +1963,7 @@ ds-yizong-jinjian-triples:
   name_en: Knowledge triples from the Golden Mirror of Medicine
   summary_en: 25,571 knowledge triples extracted from the Golden Mirror of Medicine, covering medicinals, formulas, diseases, acupoints, and theory across 1,105 relation types.
 ds-tcm-qm:
-  summary_en: Gas-phase DFT descriptors for 3,196 TCM-related molecules, with 16,918 deduplicated herb–molecule provenance links.
+  summary_en: Version 1.2.0 adds audit materials to data for 3,196 molecules. The source snapshot spans 6,527 distinct PubChem IDs. TCMSP fields have separate terms.
 ds-hwtcm-sft-v1:
   summary_en: Haiwei AI Team's 7,096-example TCM instruction set. Text from websites, forums, and books was converted to QA and scored for expertise, safety, and fluency.
 ds-hwtcm-r1-distill:
@@ -7415,7 +7415,7 @@ ds-gynecology-symptom-synonyms:
   summary_en: Maps alternate expressions to preferred terms for four gynaecological conditions. It targets specialty terminology and excludes general tongue and pulse descriptions.
 ds-formulas-174-structure:
   name_en: 174 classical formulas and separate prediction results
-  summary_en: The table standardises textbook formula names and units using the 2020 Chinese Pharmacopoeia. A separate deposit reports hypergeometric model predictions. These scores are not observed outcomes.
+  summary_en: ScienceDB lists 174 formulas under CC BY-NC 4.0. The same authors list 1,249 rows for 174 formulas on Zenodo under CC BY 4.0. File equivalence is unverified.
 ds-tcm-scholars-publications-40:
   name_en: Bibliographies of 40 TCM researchers
   summary_en: The publication tables cover 40 researchers through August 2022. Each has 72 fields including authorship, affiliations and citations. Co-authorship does not prove supervision or current recruitment.
@@ -8436,3 +8436,8 @@ ds-acupuncture-portuguese-agreement:
 ds-global-tcim-trials-atlas:
   title_en: Global TCIM Trials Atlas
   summary_en: Across 18 registries, 58,821 records link to 56,146 studies. Of these, 46,414 are core or probable TCIM. TCM is a subset. Check how diagnoses inform trial design.
+ds-tcm-qm-source-snapshot:
+  title_en: TCMSP candidate records for TCM-QM
+  summary_en: The 18 July 2025 snapshot links 6,542 TCMSP identifiers to 6,527 distinct PubChem IDs. Check ODbL 1.0 for the database and DbCL 1.0 for its contents.
+tool-tcm-qm-processing:
+  summary_en: Tools for validating tables and reproducing analyses. Record v1.0.0 describes scripts from v1.1.2. The metadata lists MIT, but files are restricted.

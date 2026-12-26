@@ -10617,7 +10617,7 @@
       "type": "dataset",
       "year": 2026,
       "section": "知识图谱",
-      "summary_zh": "WHO 2008 标准 361 个经穴（670 个点：309 个双侧穴左右各一，52 个在中线）的三维坐标，单位毫米，标在开源解剖模型 Z-Anatomy 男性人体（身高 1709.5 毫米）的皮肤上。每个位置由七位针灸师组成的专家组逐穴讨论后商定。附 14 条经脉体表连线、27 把骨度尺和七层解剖结构（2812 个命名结构），提供 JSON、CSV、GLB 和在线三维浏览器。数据 CC BY-SA 4.0，代码 MIT。",
+      "summary_zh": "Acu361 v1.0.2 把 361 个标准经穴标在一具 Z-Anatomy 人体模型上。309 个双侧穴与 52 个中线穴共对应 670 个坐标，位置由七位针灸师讨论确定。还可查看 14 条经脉、27 项骨度分寸及七层解剖结构。坐标仅对应这具模型。数据用 CC BY-SA 4.0，代码用 MIT。",
       "tags": [
         "dataset",
         "kg"
@@ -10627,7 +10627,8 @@
         "概念DOI": "https://doi.org/10.5281/zenodo.24448101",
         "GitHub": "https://github.com/Elwyn921/Acu361",
         "HF": "https://huggingface.co/datasets/EWAN921/Acu361",
-        "网站": "https://elwyn921.github.io/Acu361/"
+        "网站": "https://elwyn921.github.io/Acu361/",
+        "版本 DOI": "https://doi.org/10.5281/zenodo.25508274"
       },
       "orgs": [
         "普渡大学"
@@ -10645,8 +10646,17 @@
         }
       ],
       "source_revision": "db780cded6aac1a26455e6043875caf1064a2400",
-      "license_note": "HF metadata for EWAN921/Acu361 lists cc-by-sa-4.0. Check upstream terms separately.",
-      "access": "public-files"
+      "license_note": "Zenodo data and the Hugging Face listing specify CC BY-SA 4.0. Code is MIT. See the model attribution notice for Z-Anatomy and BodyParts3D.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.25508274",
+      "concept_doi": "10.5281/zenodo.24448101",
+      "version": "v1.0.2",
+      "release_date": "2026-12-22",
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "listed_files": 1
     },
     {
       "id": "ds-gbt-15657",
@@ -16455,28 +16465,39 @@
       "year": 2026,
       "venue": "Zenodo",
       "section": "中药组方 / 提取物",
-      "summary_zh": "3196个中药相关分子的气相DFT描述符，并附16918条去重后的草药—分子来源关系。",
+      "summary_zh": "1.2.0 版保留 3,196 个分子的描述符和结构表，另附复核资料。候选来源表涉及 6,527 个不同的 PubChem 编号，两者的统计对象不同。旧版 1.1.0 仍可查，TCMSP 来源字段适用单独条款。",
       "tags": [
         "herbal"
       ],
       "links": {
-        "数据集": "https://zenodo.org/records/22173180",
-        "版本 DOI": "https://doi.org/10.5281/zenodo.22173180"
+        "版本 DOI": "https://doi.org/10.5281/zenodo.25010167",
+        "1.1.0": "https://doi.org/10.5281/zenodo.22173180",
+        "旧版页面": "https://zenodo.org/records/22173180",
+        "候选来源": "https://doi.org/10.5281/zenodo.25014086",
+        "处理工具": "https://doi.org/10.5281/zenodo.25030799"
       },
       "status": "published",
       "verified_at": "2026-12-26",
       "orgs": [
         "南京中医药大学"
       ],
-      "source_revision": "10.5281/zenodo.22173180",
+      "source_revision": "10.5281/zenodo.25010167",
       "access": "public-files",
-      "license_note": "cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.",
+      "license_note": "CC BY 4.0 covers only materials the depositors can license. Consult the third-party notices for TCMSP and external reference values.",
       "access_checked_at": "2026-12-26",
       "declared_licenses": [
         "cc-by-4.0"
       ],
-      "version": "1.1.0",
-      "listed_files": 11
+      "version": "1.2.0",
+      "listed_files": 20,
+      "related_ids": [
+        "ds-tcm-qm-source-snapshot",
+        "tool-tcm-qm-processing"
+      ],
+      "previous_release": "10.5281/zenodo.22173180",
+      "doi": "10.5281/zenodo.25010167",
+      "concept_doi": "10.5281/zenodo.22173179",
+      "release_date": "2026-12-09"
     },
     {
       "id": "ds-hwtcm-sft-v1",
@@ -55470,12 +55491,12 @@
       "source_revision": "10.57760/sciencedb.25857",
       "access": "open",
       "access_checked_at": "2026-12-26",
-      "license_note": "DataCite record lists cc-by-nc-4.0. Verify scope with the provider.",
+      "license_note": "CC BY-NC 4.0 applies to the ScienceDB source record. The separately listed Zenodo deposit declares CC BY 4.0. Do not transfer terms across deposits.",
       "declared_licenses": [
         "cc-by-nc-4.0"
       ],
       "version": "V1",
-      "summary_zh": "原表从方剂学教材选方，按 2020 年版《中国药典》统一药名和计量单位。另一份记录给出超几何分布模型的预测值，不能当作实测疗效。",
+      "summary_zh": "ScienceDB 收录 174 首教材方剂，按 2020 年版《中国药典》统一名称和单位。另存的预测值不能当作实测疗效。同作者在 Zenodo 列出 174 首方剂的 1,249 条组成记录。两处分别标注 CC BY-NC 4.0 与 CC BY 4.0，文件是否相同待核。",
       "tags": [
         "prescription",
         "herbal"
@@ -55483,10 +55504,23 @@
       "links": {
         "DOI": "https://doi.org/10.57760/sciencedb.25857",
         "发布页": "https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105",
-        "预测结果": "https://doi.org/10.57760/sciencedb.25859"
+        "预测结果": "https://doi.org/10.57760/sciencedb.25859",
+        "同作者方剂表": "https://doi.org/10.5281/zenodo.18222225"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-26",
+      "comparison_release": {
+        "doi": "10.5281/zenodo.18222225",
+        "concept_doi": "10.5281/zenodo.18222224",
+        "version": "v1.0",
+        "release_date": "2026-01-12",
+        "declared_licenses": [
+          "cc-by-4.0"
+        ],
+        "listed_files": 2,
+        "match": "authors_and_formula_count_only",
+        "same_files_verified": false
+      }
     },
     {
       "id": "ds-tcm-scholars-publications-40",
@@ -64150,6 +64184,72 @@
         "cc0-1.0"
       ],
       "version": "1.0"
+    },
+    {
+      "id": "ds-tcm-qm-source-snapshot",
+      "type": "dataset",
+      "status": "published",
+      "name": "TCMSP candidate records for TCM-QM",
+      "title_zh": "TCM-QM 的 TCMSP 候选来源表",
+      "section": "中药组方 / 提取物",
+      "tags": [
+        "herbal",
+        "dataset"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "研究团队在 2025 年 7 月 18 日保存的候选表，含 6,542 个 TCMSP 编号，对应 6,527 个不同的 PubChem 编号。可追溯药材名称和候选来源，最终数据另列。数据库和单条内容分别有许可说明。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.25014086",
+        "研究数据": "https://doi.org/10.5281/zenodo.25010167"
+      },
+      "access": "public-files",
+      "license_note": "DataCite lists ODbL 1.0. The deposit cites the legacy TCMSP notice for ODbL 1.0 on the database and DbCL 1.0 on individual contents.",
+      "access_checked_at": "2026-12-26",
+      "related_ids": [
+        "ds-tcm-qm"
+      ],
+      "snapshot_date": "2025-07-18",
+      "doi": "10.5281/zenodo.25014086",
+      "concept_doi": "10.5281/zenodo.25014085",
+      "version": "1.0.0",
+      "release_date": "2026-12-09",
+      "declared_licenses": [
+        "odbl-1.0"
+      ],
+      "listed_files": 1
+    },
+    {
+      "id": "tool-tcm-qm-processing",
+      "name": "TCM-QM data processing tools",
+      "type": "resource",
+      "status": "published",
+      "year": 2026,
+      "venue": "Zenodo",
+      "tags": [
+        "tool",
+        "herbal"
+      ],
+      "summary_zh": "用于整理计算输出、核对表格和重现论文中的分析。Zenodo 条目版本为 1.0.0，说明提到的研究脚本为 1.1.2。条目标注 MIT，文件当前受限。",
+      "links": {
+        "版本记录": "https://doi.org/10.5281/zenodo.25030799",
+        "配套数据": "https://doi.org/10.5281/zenodo.25010167"
+      },
+      "related_ids": [
+        "ds-tcm-qm"
+      ],
+      "verified_at": "2026-12-26",
+      "access_checked_at": "2026-12-26",
+      "access": "restricted-files",
+      "license_note": "The software metadata lists MIT. File access remains restricted.",
+      "doi": "10.5281/zenodo.25030799",
+      "concept_doi": "10.5281/zenodo.25030798",
+      "version": "1.0.0",
+      "release_date": "2026-12-10",
+      "declared_licenses": [
+        "mit"
+      ]
     }
   ]
 }

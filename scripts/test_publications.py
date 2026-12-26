@@ -304,6 +304,18 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("Reviews](Surveys.md) | 1", page)
         self.assertIn("Studies and tools](Papers.md) | 0", page)
 
+    def test_dataset_release_links_distinguish_sources_tools_and_derivatives(self):
+        labels = ["候选来源", "旧版页面", "处理工具", "配套数据", "来源", "衍生数据", "功效数据", "同作者方剂表"]
+        links = {label: f"https://example.org/{i}" for i, label in enumerate(labels)}
+        translated = build_readme.format_links(links, "en")
+        self.assertNotIn("[[Link]", translated)
+        self.assertEqual(len(labels), len({build_readme.LINK_LABEL_EN[k] for k in labels}))
+        self.assertIn("[[Candidate records](https://example.org/0)]", translated)
+        self.assertIn("[[Processing tools](https://example.org/2)]", translated)
+        for label, url in links.items():
+            self.assertIn(url, translated)
+            self.assertIn(f"[[{label}]({url})]", build_readme.format_links(links, "zh"))
+
     def test_data_revision_lookup_keeps_sample_warning(self):
         data = dict(id="sample", type="dataset", name="S", year=2026, access="sample", source_revision="b"*40,
                     links={"数据集":"https://huggingface.co/datasets/org/S"})
