@@ -7208,3 +7208,48 @@ ds-shanghai-consumption:
 ds-danshen-root-scans:
   name_en: Danshen root scans and analysis materials
   summary_en: The deposit links root scans used for image-based phenotyping and a separate statistical analysis archive. Distinguish the scans from derived measurements.
+expert-kyoto-rb00002406:
+  name_en: Huangdi Neijing Suwen, nine-juan printed copy
+  summary_en: This Fujikawa Collection print has nine fascicles in nine physical volumes. The volume index supports page-layout and quotation checks.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00002953:
+  name_en: Commentary on the expanded Suwen, twenty juan
+  summary_en: The catalogue describes a manuscript dated 1867. Its twenty textual divisions occupy twelve physical volumes.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00013647:
+  name_en: Ma Shi’s commentaries on Suwen and Lingshu
+  summary_en: Both works have nine textual divisions. The library describes two copies of the same edition with differences in covers and print quality.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00013384:
+  name_en: Huangdi Neijing Taisu, incomplete manuscript
+  summary_en: The catalogue lists fascicles 1, 4, 7, 18 and 20–22 as missing and two more without numbers. Preserve these gaps when aligning texts.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00003127:
+  name_en: Shanghan Lun in three Kyoto holdings
+  summary_en: The grouped records cover a manuscript catalogued under 1143, a print with katakana from 1839 and a ten-juan print from 1856.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00005153:
+  name_en: Bencao Gangmu, illustrated 1672 reprint
+  summary_en: This 1672 reprint spans 38 physical volumes. Separate indexes for introductory material, images and text help locate illustrations and variant names.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00013378:
+  name_en: Jinkui Cunyi, autograph manuscript
+  summary_en: This five-volume autograph manuscript records variant internal and closing titles. It documents the reception of Jingui Yaolue in Japan.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00003434:
+  name_en: Zhenjiu Zisheng Jing, 1669 print
+  summary_en: This 1669 print in six physical volumes contains seven textual divisions plus front matter. The outer title differs from the catalogue heading.
+  orgs_en:
+  - Kyoto University Library
+expert-kyoto-rb00000539:
+  name_en: Jingui Yaolue lecture notes, four juan
+  summary_en: The catalogue distinguishes the lecturer 吉益南涯 from the note taker 伊藤祐義. This four-part manuscript is a record of teaching.
+  orgs_en:
+  - Kyoto University Library

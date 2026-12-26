@@ -1473,6 +1473,8 @@ def build_person_section(people: list[dict], lang: str) -> list[str]:
 
 def format_expert_line(entry: dict, lang: str) -> str:
     year = entry.get("year", "")
+    if entry.get("holding_ids"):
+        year = f"馆藏核查 {year}" if lang == "zh" else f"Catalogue checked {year}"
     if lang == "en":
         text = compact_blurb(entry.get("summary_en") or entry.get("name") or "", "en")
     else:

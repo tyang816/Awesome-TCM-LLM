@@ -39356,3 +39356,201 @@ items:
     DOI: https://doi.org/10.5281/zenodo.8151629
   status: published
   verified_at: '2026-12-26'
+- id: expert-kyoto-rb00002406
+  name: 黄帝内经素问（九卷刊本）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00002406
+  tags:
+  - classic
+  - history
+  summary_zh: 富士川文库藏，九卷九册。页面按卷浏览，适合作为版面识别、分卷核对和引文定位的底本线索。
+  links:
+    馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002406
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    DOI: https://doi.org/10.82748/rb00002406
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.82748/rb00002406
+- id: expert-kyoto-rb00002953
+  name: 重广补注黄帝内经素问释义（二十卷）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00002953
+  tags:
+  - classic
+  - history
+  summary_zh: 馆藏题录记为 1867 年手抄本，二十卷装订为十二册。整理注释时应同时保留原书卷次和馆藏册次。
+  links:
+    馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00002953
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-kyoto-rb00013647
+  name: 黄帝内经素问、灵枢注证发微（马莳注）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00013647
+  - RB00013648
+  tags:
+  - classic
+  - history
+  summary_zh: 《素问》和《灵枢》各九卷。馆方注明两部藏本同版，封面及印刷质量有别，便于比照模糊字和版面差异。
+  links:
+    第一藏本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013647
+    第二藏本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013648
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-kyoto-rb00013384
+  name: 黄帝内经太素（杨上善注，残本）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00013384
+  tags:
+  - classic
+  - history
+  summary_zh: 馆方注明缺第一、四、七、十八、二十至二十二卷，另有两卷未标卷次。做语料对齐时应保留缺卷信息。
+  links:
+    馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013384
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    DOI: https://doi.org/10.82748/rb00013384
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.82748/rb00013384
+- id: expert-kyoto-rb00003127
+  name: 伤寒论（三种馆藏版本）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00003127
+  - RB00003125
+  - RB00003126
+  tags:
+  - classic
+  - history
+  summary_zh: 合并康治二年写本、1839 年附片假名刊本和 1856 年十卷刊本。三种版本可用于比较异文、训读提示和分卷差异。
+  links:
+    康治写本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003127
+    1839 年本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003125
+    1856 年本: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003126
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-kyoto-rb00005153
+  name: 重刊本草纲目（含序目、图及五十二卷）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00005153
+  tags:
+  - classic
+  - history
+  - herbal
+  summary_zh: 1672 年刊本，共三十八册。目录同时标出序目、图和正文，可用于回查药名异写及插图和正文的对应关系。
+  links:
+    馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00005153
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    DOI: https://doi.org/10.82748/rb00005153
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.82748/rb00005153
+- id: expert-kyoto-rb00013378
+  name: 金匮存疑（自笔稿本）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00013378
+  tags:
+  - classic
+  - history
+  summary_zh: 馆方按五册著录，注明为作者自笔稿本，并列出内题和尾题的不同写法。可查《金匮要略》在日本的注释和流传。
+  links:
+    馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00013378
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-kyoto-rb00003434
+  name: 针灸资生经（七卷，另有序目）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00003434
+  tags:
+  - classic
+  - history
+  - acupuncture
+  summary_zh: 1669 年刊本共六册，正文七卷，另有序目。封面题名与馆藏规范题名不同，检索时可同时参考两种写法。
+  links:
+    馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00003434
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    DOI: https://doi.org/10.82748/rb00003434
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.82748/rb00003434
+- id: expert-kyoto-rb00000539
+  name: 金匮要略闻书（四卷讲录）
+  type: expert
+  section: 古籍与医案
+  orgs:
+  - 京都大学附属图书馆
+  year: 2026
+  year_basis: 馆藏核查年份。原书版次见馆藏著录。
+  holding_ids:
+  - RB00000539
+  tags:
+  - classic
+  - history
+  summary_zh: 日本写本，题录列吉益南涯讲述、伊藤祐义笔记。可同原著和后世注本分开检索，核对讲授与抄录关系。
+  links:
+    馆藏: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000539
+    使用说明: https://rmda.kulib.kyoto-u.ac.jp/reuse
+    DOI: https://doi.org/10.82748/rb00000539
+  license_note: Kyoto University Rare Materials Digital Archive. Check the individual holding and library reuse conditions. Links only.
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.82748/rb00000539
