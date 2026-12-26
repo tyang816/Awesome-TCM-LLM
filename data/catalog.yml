@@ -35271,3 +35271,152 @@ items:
   license_note: 仅链接校方课程大纲，使用条件见学校说明
   status: published
   verified_at: '2026-12-26'
+- id: paper-pmid-42948398
+  name: 'A phenotype-molecule transfer learning model: Clinical analysis and mechanistic insights of Yinqiao Qingre Tablet in wind-heat syndrome common cold intervention'
+  title_zh: GPS-MAP 怎样从病历文字学习证候与表型的关系
+  type: resource
+  year: 2026
+  venue: Chin Herb Med
+  doi: 10.1016/j.chmed.2026.08.021
+  summary_zh: 研究先用较多的疾病与表型资料训练模型，再用较少的中医证候资料调整。大模型负责生成个体化文字描述。论文以银翘清热片为例探索关联，预测结果仍需另行验证。
+  tags:
+  - llm
+  - extract
+  - herbal
+  links:
+    DOI: https://doi.org/10.1016/j.chmed.2026.08.021
+    Europe PMC: https://europepmc.org/article/MED/42948398
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY-NC-ND'
+- id: paper-pmid-42311993
+  name: 'Exploration and practice of AI-enabled smart caregiver-free ward with traditional Chinese medicine characteristics: a case study based on the Guangming branch of Shenzhen Traditional Chinese Medicine Hospital'
+  title_zh: 深圳市中医院如何把大模型接入免陪照护病房
+  type: resource
+  year: 2026
+  venue: Front Public Health
+  doi: 10.3389/fpubh.2026.1799247
+  summary_zh: 深圳市中医院光明院区把本地运行的 DeepSeek 与病房设备连接，用于入出院管理、中医宣教、安全监测和延续护理等场景。文章记录单院建设过程，难以单独判断模型带来的效果。
+  tags:
+  - llm
+  - tool
+  - clinical
+  links:
+    DOI: https://doi.org/10.3389/fpubh.2026.1799247
+    Europe PMC: https://europepmc.org/article/MED/42311993
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
+- id: paper-pmid-42043690
+  name: 'Performance evaluation of large language models in real-world perinatal medication consultations: a cross-sectional study'
+  title_zh: 七个大模型怎样回答围产期用药咨询中的中药问题
+  type: resource
+  year: 2026
+  venue: Int J Clin Pharm
+  doi: 10.1007/s11096-026-02138-8
+  summary_zh: 研究团队从 15,280 条咨询记录中整理出 64 道题，由专业人员评价七个模型的回答。中药咨询是其中一个分组，阅读结果时需区分分组表现和总体表现。
+  tags:
+  - llm
+  - evaluation
+  - safety
+  links:
+    DOI: https://doi.org/10.1007/s11096-026-02138-8
+    Europe PMC: https://europepmc.org/article/MED/42043690
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY-NC-ND'
+- id: paper-pmid-41511402
+  name: 'Systematic Mining of Bioactive Compounds for Wound Healing From Cayratia Japonica Exosome-Like Nanovesicles: A Workflow Combining LC-MS and DeepSeek Models'
+  title_zh: DeepSeek 怎样帮助整理中药成分分析结果
+  type: resource
+  year: 2026
+  venue: JMIR Bioinform Biotechnol
+  doi: 10.2196/80539
+  summary_zh: 研究以乌蔹莓为例，介绍 DeepSeek 怎样对质谱检出的成分做功能归类。读者可据此了解数据整理流程，模型给出的分类仍需独立核验。
+  tags:
+  - llm
+  - herbal
+  - multimodal
+  links:
+    DOI: https://doi.org/10.2196/80539
+    Europe PMC: https://europepmc.org/article/MED/41511402
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
+- id: paper-pmid-41663252
+  name: Exploration and prospects of large language models in traditional Chinese medicine orthopedics and traumatology
+  title_zh: 大语言模型在中医骨伤科的应用探索与展望
+  type: resource
+  year: 2026
+  venue: Zhongguo Gu Shang
+  doi: 10.12200/j.issn.1003-0034.20251037
+  summary_zh: 《中国骨伤》从经验传承和诊疗规范化切入，讨论大模型在骨伤专科中可承担的工作。适合了解专科需求，不能据此判断模型的临床准确率。
+  tags:
+  - llm
+  - perspective
+  - clinical
+  links:
+    DOI: https://doi.org/10.12200/j.issn.1003-0034.20251037
+    Europe PMC: https://europepmc.org/article/MED/41663252
+    国家科技期刊平台: https://opaj.napstic.cn/periodicalArticle/0120260302454140
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方
+- id: surv-pmid-40709042
+  name: Research progress and implications of the application of large language model in shared decision-making in China's healthcare field
+  title_zh: 大模型能否帮助医患沟通中西医方案
+  type: survey
+  year: 2025
+  venue: Front Public Health
+  doi: 10.3389/fpubh.2025.1605212
+  summary_zh: 这篇综述关注医患共同决策。作者指出模型理解中医知识和家庭参与方式仍有困难，提出用知识图谱连接中西医资料，便于解释不同选择。
+  tags:
+  - survey
+  - llm
+  - kg
+  links:
+    DOI: https://doi.org/10.3389/fpubh.2025.1605212
+    Europe PMC: https://europepmc.org/article/MED/40709042
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
+- id: surv-pmid-41508193
+  name: Prospects for development of new traditional Chinese medicine drugs based on human use experience empowered by artificial intelligence
+  title_zh: 中药新药研究怎样整理既往用药经验
+  type: survey
+  year: 2025
+  venue: Zhongguo Zhong Yao Za Zhi
+  doi: 10.19540/j.cnki.cjcmm.20250708.601
+  summary_zh: 综述梳理了从文献、病历和既往用药记录提取信息的方法，也讨论了舌像、脉象和文字资料如何配合，用于描述证候和评价研究证据。
+  tags:
+  - survey
+  - llm
+  - herbal
+  - multimodal
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20250708.601
+    Europe PMC: https://europepmc.org/article/MED/41508193
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41508193/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方
+- id: surv-pmid-39099369
+  name: Application scenario design and prospect of generative artificial intelligence (AI) in intelligent manufacturing and supply chain of traditional Chinese medicine
+  title_zh: 生成式 AI 如何整理中药生产和供应链文件
+  type: survey
+  year: 2024
+  venue: Zhongguo Zhong Yao Za Zhi
+  doi: 10.19540/j.cnki.cjcmm.20240402.301
+  summary_zh: 批生产记录、质检单和供应商文件常采用不同格式。文章梳理了从这些文件提取字段、按含义检索和辅助撰写报告的场景，给出的是设计设想。
+  tags:
+  - survey
+  - llm
+  - extract
+  - industry
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20240402.301
+    Europe PMC: https://europepmc.org/article/MED/39099369
+    期目: https://www.tcmjc.com/zgzy/issue/49/14
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方

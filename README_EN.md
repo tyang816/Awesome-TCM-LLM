@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 198 surveys, 109 patents, 228 datasets, 610 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 228 datasets, 615 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -330,7 +330,7 @@ The full list of 101 items (including selected News entries cross-listed here) i
 
 ## Surveys
 
-Full list of 198 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 201 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -350,16 +350,16 @@ TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system p
 
 ## Papers
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 610 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 615 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (27)
-- **Multimodal** (58)
+- **Multimodal** (59)
 - **RAG / knowledge graphs** (93)
-- **Prescription** (52)
+- **Prescription** (53)
 - **Extraction / PLM** (11)
-- **Evaluation** (89)
-- **Platforms / tools** (11)
-- **Other methods** (101)
+- **Evaluation** (90)
+- **Platforms / tools** (12)
+- **Other methods** (102)
 - **Before LLMs** (168)
 
 ## Datasets

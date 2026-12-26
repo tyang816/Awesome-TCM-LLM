@@ -1,6 +1,6 @@
 # 综述
 
-共 198 篇，按年份排列。
+共 201 篇，按年份排列。
 
 <details>
 <summary>2026 · 125</summary>
@@ -134,7 +134,7 @@
 </details>
 
 <details>
-<summary>2025 · 33</summary>
+<summary>2025 · 35</summary>
 
 - [*Chinese Journal of Natural Medicines*] **Yan等：Artificial intelligence in traditional Chinese medicine: from systems biological mechanism discovery, real-world clinical evidence inference to personalized clinical decision support** Dengying Yan、Qiguang Zheng等在《中国天然药物》（Chinese Journal of Natural Medicines）2025年第23卷第11期（1342—1357页）发表的综述，通讯作者包括王文佳、刘保延和周雪忠。 [北京交通大学，湖北省中医院，天津天士力数智中药科技有限公司，河南中医药大学第一附属医院，中国中医科学院广安门医院，中国中医科学院] [[DOI](https://doi.org/10.1016/S1875-5364(25)60983-6)] [[论文](https://journal.hep.com.cn/cjnm/EN/10.1016/S1875-5364(25)60983-6)]
 - [*Frontiers in Pharmacology*] **Li et al. 2025: Application and research progress on artificial intelligence in the quality of Traditional Chinese Medicine** 山东中医药大学药学院（中医药健康产业技术研究院）、山东省数字中医药重点实验室李美玉、朱俊卿、刘晓楠、吴梦月、董坤、李晓燕、高鹏（通讯）、蒋志惠（通讯）在 Frontiers in Pharmacology 发表综述，系统梳理人工智能在中药质量研究中的应用与进展。 [Shandong Key Laboratory of Digital Traditional Chinese Medicine, Shandong University of Traditional Chinese Medicine] [[官方全文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1687681/full)] [[官方PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1687681/pdf)] [[DOI](https://doi.org/10.3389/fphar.2025.1687681)]
@@ -158,7 +158,9 @@
 - [*American Journal of Chinese Medicine*] **Wang et al. 2025: AI 驱动中医诊断模型进展** 综述：AI 诊断模型（四诊客观化、辨证） [清华大学，南京大学] [[DOI](https://doi.org/10.1142/S0192415X25500259)]
 - [*Journal of Pharmaceutical Analysis*] **The integration of machine learning into TCM（J Pharm Anal）** 机器学习×中医整合综述：诊断客观化与机制阐释两条线（J Pharm Anal 2025;15(8):101157） [Hangzhou Normal University] [[DOI](https://doi.org/10.1016/j.jpha.2024.101157)]
 - [*American Journal of Chinese Medicine*] **Shataer et al. 2025: LLM 在中医应用（State-of-the-Art Review）** 叙述性综述，扫描 TCM LLM 应用场景（诊疗、教育、翻译、科研） [Centre for Intelligent Healthcare, Coventry University, Coventry CV1 5RW, UK] [[DOI](https://doi.org/10.1142/S0192415X25500375)]
+- [*Front Public Health*] **大模型能否帮助医患沟通中西医方案** 这篇综述关注医患共同决策。作者指出模型理解中医知识和家庭参与方式仍有困难，提出用知识图谱连接中西医资料，便于解释不同选择。 [[DOI](https://doi.org/10.3389/fpubh.2025.1605212)] [[Europe PMC](https://europepmc.org/article/MED/40709042)]
 - [*Journal of Evidence-Based Medicine*] **Ren et al. 2025: 中医大语言模型（Scoping Review）** Arksey–O'Malley scoping review，纳入 29 篇（至 2024-04），覆盖知识管理、辅助诊疗与考试准确率 [成都中医药大学，中国医学科学院，Institute of Health Data Science Lanzhou University Lanzhou China，Institute of Global Health University of Geneva Geneva Switzerland] [[DOI](https://doi.org/10.1111/jebm.12658)]
+- [*Zhongguo Zhong Yao Za Zhi*] **中药新药研究怎样整理既往用药经验** 综述梳理了从文献、病历和既往用药记录提取信息的方法，也讨论了舌像、脉象和文字资料如何配合，用于描述证候和评价研究证据。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20250708.601)] [[Europe PMC](https://europepmc.org/article/MED/41508193)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41508193/)]
 - [*Pharmacological Research*] **Meng et al. 2025: 大模型+虚拟细胞助力中医变革** 综述：大模型与虚拟细胞用于中风方药现代分析 [Northeastern University，Shenyang Medical College] [[DOI](https://doi.org/10.1016/j.phrs.2025.107953)]
 - [*Science of Traditional Chinese Medicine*] **Liu et al. 2025: 网络药理学推动大模型用于中医药研究** 综述网络药理学如何把药物—靶点—疾病网络与大语言模型结合起来，解释中药复方的多靶点机制 [清华大学] [[DOI](https://doi.org/10.1097/st9.0000000000000073)]
 - [*Healthcare*] **Intelligent Question-Answering Systems in Healthcare（Healthcare，邻近）** 2018-2025医疗QA综述+CiteSpace计量，明确含中医方剂开发应用场景（邻近综述，非TCM专用） [Beijing Information Science & Technology University] [[DOI](https://doi.org/10.3390/healthcare13182269)]
@@ -173,7 +175,7 @@
 </details>
 
 <details>
-<summary>2024 · 9</summary>
+<summary>2024 · 10</summary>
 
 - [*Chemical Science*] **AI empowering traditional Chinese medicine?** Zhilin Song、Guanxing Chen、Calvin Yu‐Chian Chen 等于 2024.10.23 发表在 Chemical Science 的中医药综述论文（开放获取），围绕“AI empowering traditional Chinese medicine?”展开系统研究与分析。 [Peking University，Sun Yat-sen University，Asia University，China Medical University Hospital] [[DOI](https://doi.org/10.1039/d4sc04107k)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39355231/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440359/)] [[PDF](https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc04107k)]
 - [*Engineering*] **系统论框架下整合人工智能与中医药整体物质基础研究（框架综述）** 曾敬其、贾晓斌通讯。发表于 Engineering 2024 年 40 卷第 9 期的框架性综述，提出用系统功能解码模型（SFDM）把人工智能接到中医药整体物质基础研究，整理自上而下五个维度与自下而上的要素—结构—功能路径，并展望“组分-证候”端到端模型与口服制剂 IVIVC 机理模型。这不是系统评价，两种技术方案在本文中没有实现和定量评测。 [中国药科大学中药学院，中国药科大学天然药物活性组分与药效国家重点实验室] [[DOI](https://doi.org/10.1016/j.eng.2024.04.009)] [[论文](https://www.engineering.org.cn/engi/CN/10.1016/j.eng.2024.04.009)]
@@ -184,6 +186,7 @@
 - [*Computers in Biology and Medicine*] **Tian et al. 2024: 四诊机器学习综述** 望闻问切四诊的 ML 传感与模型综述 [Northeastern University，Ningbo University，辽宁中医药大学] [[DOI](https://doi.org/10.1016/j.compbiomed.2024.108074)]
 - [*中国工程科学*] **Song et al. 2024: AI 辅助中医辨证关键问题与技术挑战** 战略研究综述：多模态数据融合、症状关联、证候量化与推理及中医药大模型关键问题 [Shanghai University of Engineering Science，Digital China Health (China)，Zhejiang Lab，中国医学科学院] [[DOI](https://doi.org/10.15302/J-SSCAE-2024.02.010)]
 - [*Computer Materials & Continua*] **Qu et al. 2024: 中医知识图谱综述** 中医知识图谱的分析、构建、应用与展望 [中国医学科学院，Beijing Forestry University] [[DOI](https://doi.org/10.32604/cmc.2024.055671)]
+- [*Zhongguo Zhong Yao Za Zhi*] **生成式 AI 如何整理中药生产和供应链文件** 批生产记录、质检单和供应商文件常采用不同格式。文章梳理了从这些文件提取字段、按含义检索和辅助撰写报告的场景，给出的是设计设想。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20240402.301)] [[Europe PMC](https://europepmc.org/article/MED/39099369)] [[期目](https://www.tcmjc.com/zgzy/issue/49/14)]
 
 </details>
 

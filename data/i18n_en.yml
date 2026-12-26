@@ -6599,3 +6599,27 @@ expert-ufsc-auriculoterapia-sus:
 expert-uchile-me08091-2026:
   name_en: University of Chile syllabus for integrative Chinese medicine (ME08091)
   summary_en: The Spanish syllabus for the first semester of 2026 lists tongue and pulse assessment, acupuncture and scalp acupuncture. It documents teaching objectives and contact hours for curriculum comparisons.
+paper-pmid-42948398:
+  name_en: 'A phenotype-molecule transfer learning model: Clinical analysis and mechanistic insights of Yinqiao Qingre Tablet in wind-heat syndrome common cold intervention'
+  summary_en: GPS-MAP transfers learning from phenotype data to a smaller set of TCM syndrome records. Language models generate individual descriptions. The Yinqiao Qingre Tablet example explores associations that still need validation.
+paper-pmid-42311993:
+  name_en: 'Exploration and practice of AI-enabled smart caregiver-free ward with traditional Chinese medicine characteristics: a case study based on the Guangming branch of Shenzhen Traditional Chinese Medicine Hospital'
+  summary_en: A Shenzhen hospital connected a local DeepSeek deployment with ward devices for patient education, admission and discharge, monitoring and follow-up. This single-site account cannot isolate the model’s contribution.
+paper-pmid-42043690:
+  name_en: 'Performance evaluation of large language models in real-world perinatal medication consultations: a cross-sectional study'
+  summary_en: Specialists assessed seven models on 64 questions drawn from 15,280 perinatal medication consultations. Questions involving Chinese medicine formed a subgroup, so its rankings should be read separately from the overall results.
+paper-pmid-41511402:
+  name_en: 'Systematic Mining of Bioactive Compounds for Wound Healing From Cayratia Japonica Exosome-Like Nanovesicles: A Workflow Combining LC-MS and DeepSeek Models'
+  summary_en: Using Cayratia japonica as an example, this study reports how DeepSeek helps classify compounds found by mass spectrometry. Model-derived labels need independent checks.
+paper-pmid-41663252:
+  name_en: Exploration and prospects of large language models in traditional Chinese medicine orthopedics and traumatology
+  summary_en: This perspective discusses knowledge transfer and consistency of practice in Chinese orthopedics. It outlines possible uses for language models without providing a clinical accuracy benchmark.
+surv-pmid-40709042:
+  name_en: Research progress and implications of the application of large language model in shared decision-making in China's healthcare field
+  summary_en: This review of shared decision-making discusses difficulties with TCM concepts and family participation. It proposes linked medical knowledge graphs to help explain options.
+surv-pmid-41508193:
+  name_en: Prospects for development of new traditional Chinese medicine drugs based on human use experience empowered by artificial intelligence
+  summary_en: This review examines how language models can organize historical records of herbal medicine use and how tongue images, pulse signals and clinical text can support the study of syndrome patterns.
+surv-pmid-39099369:
+  name_en: Application scenario design and prospect of generative artificial intelligence (AI) in intelligent manufacturing and supply chain of traditional Chinese medicine
+  summary_en: This review maps generative AI tasks to batch records, quality reports and supplier files. Its examples cover field extraction, semantic search and drafting, with proposed uses distinguished from deployed systems.

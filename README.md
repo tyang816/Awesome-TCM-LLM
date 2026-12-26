@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 161 条新闻、125 个模型、198 篇综述、109 件专利、228 个数据集、610 篇方法论文、192 门公开课、[101 条专家资料](wiki/Expert.md)，以及 [519 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
+开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 161 条新闻、125 个模型、201 篇综述、109 件专利、228 个数据集、615 篇方法论文、192 门公开课、[101 条专家资料](wiki/Expert.md)，以及 [519 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
 
 [项目页](https://tcmlm.cn/) · [中文项目页](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
 
@@ -330,7 +330,7 @@
 
 ## 综述
 
-完整列表共 198 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 201 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -350,16 +350,16 @@
 
 ## 论文
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 610 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 615 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（27）：问诊流程、多智能体
-- **多模态 / 四诊**（58）：舌、面、脉
+- **多模态 / 四诊**（59）：舌、面、脉
 - **RAG / 知识图谱**（93）：检索和医案、方剂图谱
-- **处方 / 组方**（52）：荐药、组方、药对
+- **处方 / 组方**（53）：荐药、组方、药对
 - **抽取 / 编码器**（11）：NER、关系抽取、BERT 类编码器
-- **评测论文**（89）：基准和考试；要下载评测集走「数据集」
-- **平台 / 工具**（11）：编目、门户、可运行工具
-- **其他方法**（101）：对齐、提示、专科任务
+- **评测论文**（90）：基准和考试；要下载评测集走「数据集」
+- **平台 / 工具**（12）：编目、门户、可运行工具
+- **其他方法**（102）：对齐、提示、专科任务
 - **更早的工作**（168）：专家系统、舌脉、本体、早期编码器
 
 ## 数据集
