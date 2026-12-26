@@ -3739,7 +3739,15 @@ items:
     数据: https://doi.org/10.6084/m9.figshare.29651261.v3
     代码: https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-PA
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  source_revision: 10.6084/m9.figshare.29651261.v3
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: v3
+  listed_files: 6
 - id: ds-hwtcm
   name: HWTCMBench
   section: 评测基准
@@ -4845,10 +4853,18 @@ items:
     数据集: https://doi.org/10.6084/m9.figshare.33054974
     项目: https://github.com/DYJG-research/TCM-RobustSDT
     评分模型: https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B
+    版本 DOI: https://doi.org/10.6084/m9.figshare.33054974.v2
   type: dataset
   status: published
   verified_at: '2026-12-26'
-  license_note: Check Figshare data terms independently of the evaluation code and model.
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  source_revision: 10.6084/m9.figshare.33054974.v2
+  access: public-files
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: v2
+  listed_files: 137
 - id: tcm-prescription-hybrid-retrieval
   name: Hybrid Retrieval + Re-ranking TCM Prescription Generation
   year: 2026
@@ -4938,7 +4954,7 @@ items:
   year: 2026
   venue: ScienceDB
   date: '2026.05'
-  summary_zh: 健身气功养生领域首个指令微调数据集，57,843条指令基于官方教材与专业文献蒸馏（ScienceDB）
+  summary_zh: 数据登记页介绍了健身气功相关的 57,843 条微调指令。样本由教材和文献整理而来，复用前需区分数据集许可和原始教材权利。
   section: 指令/对话数据集
   tags:
   - instruction
@@ -4947,7 +4963,14 @@ items:
     数据集: https://doi.org/10.57760/sciencedb.35843
   type: dataset
   status: published
-  verified_at: '2026-08-03'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.35843
+  access: open
+  license_note: cc-by-nc-sa-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-nc-sa-4.0
+  version: V1
 - id: ds-tcmsp
   name: TCMSP
   type: dataset
@@ -4977,7 +5000,7 @@ items:
   - 华东师范大学
   section: 中药组方 / 提取物
   title_zh: TCMID 2.0 中医药整合数据库
-  summary_zh: 华东师范大学团队做的方剂、草药、成分和靶点库。数据和介绍在 Zenodo 与 Nucleic Acids Research 的论文里。名字和新加坡的 TCM-ID 容易看混，这是两个库。原站 megabionet.org/tcmid 这次打开超时。
+  summary_zh: 华东师范大学团队建设的方剂、中药、成分与靶点数据库。Zenodo 存档沿用论文 DOI，不能据此确认整个数据库可下载或许可范围。与新加坡的 TCM-ID 区分。
   tags:
   - corpus
   - dead-site
@@ -4987,7 +5010,10 @@ items:
     论文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/
     DOI: https://doi.org/10.1093/nar/gkx1028
   status: published
-  verified_at: '2026-09-13'
+  verified_at: '2026-12-26'
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: Zenodo record 8066910 uses the paper DOI and lists CC BY 4.0. Full database reuse terms unverified.
 - id: ds-tcm-id
   name: TCM-ID
   type: dataset
@@ -10291,11 +10317,19 @@ items:
   - herbal
   links:
     数据集: https://zenodo.org/records/18724305
+    版本 DOI: https://doi.org/10.5281/zenodo.18724305
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Zenodo
   orgs:
   - Kao, TzuChen
+  source_revision: 10.5281/zenodo.18724305
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 1
 - id: ds-tcm-semkg-v2
   name: TCM Disease-Pattern-Symptom-Herb KG v2
   type: dataset
@@ -10307,12 +10341,21 @@ items:
   - herbal
   links:
     数据集: https://zenodo.org/records/18173423
+    版本 DOI: https://doi.org/10.5281/zenodo.20061549
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Zenodo
   orgs:
   - Li, Yuanbai
   - Yang, Yang
+  source_revision: 10.5281/zenodo.20061549
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: '2.0'
+  listed_files: 3
 - id: ds-tcm-term-llm-eval
   name: WHO TCM Terminology LLM Evaluation Set
   type: dataset
@@ -10323,12 +10366,20 @@ items:
   - benchmark
   links:
     数据集: https://zenodo.org/records/21852353
+    版本 DOI: https://doi.org/10.5281/zenodo.21852354
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Zenodo
   orgs:
   - Yu, Xiaoxiao
   - Yap, Teng Teng
+  source_revision: 10.5281/zenodo.21852354
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 2
 - id: ds-tcm-prompt-lang
   name: TCM Term Prompt-Language Responses
   type: dataset
@@ -10339,12 +10390,21 @@ items:
   - benchmark
   links:
     数据集: https://zenodo.org/records/22208549
+    版本 DOI: https://doi.org/10.5281/zenodo.22208550
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Zenodo
   orgs:
   - Yu, Xiaoxiao
   - Yap, Teng Teng
+  source_revision: 10.5281/zenodo.22208550
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: '1.0'
+  listed_files: 1
 - id: ds-herb-efficacy-relations
   name: Chinese Herbal Efficacy Relations
   type: dataset
@@ -10357,18 +10417,27 @@ items:
   - prescription
   links:
     数据集: https://zenodo.org/records/18207409
+    版本 DOI: https://doi.org/10.5281/zenodo.22168291
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Zenodo
   orgs:
   - Li, Yuanbai
   - Yang, Yang
+  source_revision: 10.5281/zenodo.22168291
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: '2.1'
+  listed_files: 10
 - id: ds-tonguebench-2694
   name: TongueBench
   type: dataset
   year: 2026
   section: 评测基准
-  summary_zh: 2,694 张舌象、22 个标签；比较 9 个多模态模型、3 种提示策略及重复输出稳定性，配有图像数据和推理/评分示例。
+  summary_zh: 数据存档提供 2,694 张经过质量检查的舌照和文件级元数据。模型比较、提示策略和评分规则见关联论文，不能据此假定所有实验标注均附在压缩包中。
   tags:
   - multimodal
   - benchmark
@@ -10376,46 +10445,64 @@ items:
     DOI: https://doi.org/10.3389/frai.2026.1943004
     代码: https://github.com/mengyiha/TongueBench-Open
     数据集: https://zenodo.org/records/20701288
+    版本 DOI: https://doi.org/10.5281/zenodo.20701289
   status: published
-  verified_at: '2026-10-30'
+  verified_at: '2026-12-26'
   venue: Frontiers in Artificial Intelligence / Zenodo
   orgs:
   - Meng, Yihan
   - Cui, Nuan
   - Kong, Shufeng
+  source_revision: 10.5281/zenodo.20701289
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 1
 - id: ds-sciencedb-tcm-qa
   name: TCM Knowledge Q&A
   type: dataset
   year: 2025
   section: 指令/对话数据集
-  summary_zh: Science Data Bank 数据集，DataCite 说明以中医经典文献构建，含 6157 条问答知识对。
+  summary_zh: 基于中医经典整理的问答材料。登记库标明访问受限，公开页面可查项目说明，样本和训练权限需要另行确认。
   tags:
   - qa
   - sft
   links:
     数据集: https://doi.org/10.57760/sciencedb.j00133.00565
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Science Data Bank
   orgs:
   - xu tian yi
+  source_revision: 10.57760/sciencedb.j00133.00565
+  access: restricted
+  license_note: Restricted access in the registry. No separate reuse licence confirmed.
+  access_checked_at: '2026-12-26'
+  version: V1
 - id: ds-sciencedb-tcm-case-gen
   name: TCM Medical Case Commentary Generation
   type: dataset
   year: 2026
   section: 指令/对话数据集
-  summary_zh: 面向中医医案评注生成的数据，DataCite 说明含 510 条标准化原始医案，以及合计 2550 条的训练和测试实例，材料来自妇科经典。
+  summary_zh: 面向中医医案评注生成任务。发布方说明包括 510 条标准化原始医案以及配套评注，数据登记为受限访问。
   tags:
   - sft
   - clinical
   links:
     数据集: https://doi.org/10.57760/sciencedb.j00133.00679
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Science Data Bank
   orgs:
   - chang kai
   - Xiao Yong
+  source_revision: 10.57760/sciencedb.j00133.00679
+  access: restricted
+  license_note: Restricted access in the registry. No separate reuse licence confirmed.
+  access_checked_at: '2026-12-26'
+  version: V1
 - id: ds-tcmefo
   name: TCMEFO
   type: dataset
@@ -10427,12 +10514,21 @@ items:
   - herbal
   links:
     数据集: https://doi.org/10.6084/m9.figshare.32677743
+    版本 DOI: https://doi.org/10.6084/m9.figshare.32677743.v2
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: figshare
   orgs:
   - Yan, Dengyin
   - Jiang, Shengbei
+  source_revision: 10.6084/m9.figshare.32677743.v2
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: v2
+  listed_files: 7
 - id: ds-chm-315
   name: CHM-315
   type: dataset
@@ -10444,11 +10540,20 @@ items:
   - multimodal
   links:
     数据集: https://doi.org/10.6084/m9.figshare.32745123
+    版本 DOI: https://doi.org/10.6084/m9.figshare.32745123.v1
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: figshare
   orgs:
   - Zou, Fuxian
+  source_revision: 10.6084/m9.figshare.32745123.v1
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: v1
+  listed_files: 35
 - id: ds-herbpairiam
   name: HerbPairIAM
   type: dataset
@@ -10461,11 +10566,19 @@ items:
   - herbal
   links:
     数据集: https://zenodo.org/records/19326537
+    版本 DOI: https://doi.org/10.5281/zenodo.20821998
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   venue: Zenodo
   orgs:
   - Shi, Bowen
+  source_revision: 10.5281/zenodo.20821998
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 9
 - id: ds-baize-botanical-images
   name: Baize TCM Botanical Origin Images
   type: dataset
@@ -11168,14 +11281,21 @@ items:
   year: 2025
   venue: Scientific Data
   section: 评测基准
-  summary_zh: 颈颅部穴位定位合成数据集。穴位标注依赖专家且成本高，该数据集用于扩大可检测的穴位定位数据。
+  summary_zh: 以合成图像和对应位置标注研究头颈部穴位定位。原论文和 Dryad 数据入口分列，合成图像表现与真实人像上的验证需分开看。
   tags:
   - benchmark
   - multimodal
   links:
     论文: https://doi.org/10.1038/s41597-025-04934-9
+    Dryad: https://doi.org/10.5061/dryad.zs7h44jkz
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  source_revision: 10.5061/dryad.zs7h44jkz
+  access: check-provider
+  access_checked_at: '2026-12-26'
+  license_note: Dryad metadata lists CC0 1.0. Confirm the released revision before using it.
+  declared_licenses:
+  - cc0-1.0
 - id: ds-tf-disease-corpus
   name: 传统方剂—疾病关系标注语料
   type: dataset
@@ -11257,34 +11377,51 @@ items:
   links:
     数据集: https://doi.org/10.57760/sciencedb.31921
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.31921
+  access: open
+  license_note: cc-by-nc-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-nc-4.0
+  version: V1
 - id: ds-tcm-qa-sdb
   name: 中医药知识问答实验数据
   type: dataset
   year: 2024
   venue: ScienceDB
   section: 指令/对话数据集
-  summary_zh: 中医药问答数据集，并带提示工程用的知识图谱、知识库和实验结果。
+  summary_zh: 包含中医药问答、提示所用知识图谱和知识库以及实验结果。登记库列为受限访问，需核对论文所用版本与实际可申请范围。
   tags:
   - sft
   - kg
   links:
     数据集: https://doi.org/10.57760/sciencedb.j00133.00319
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.j00133.00319
+  access: restricted
+  license_note: Restricted access in the registry. No separate reuse licence confirmed.
+  access_checked_at: '2026-12-26'
+  version: V2
 - id: ds-prcot-syndrome
   name: 病机思维链证候识别数据
   type: dataset
   year: 2026
   venue: ScienceDB
   section: 评测基准
-  summary_zh: 在病机推理思维链监督下构建的证候表现识别数据，含结构化病案、金标准证候标签和模型预测。
+  summary_zh: 比较病机推理与证候标注的数据，包含结构化病案、参考标签和模型预测。登记页公开，数据访问受限。
   tags:
   - benchmark
   links:
     数据集: https://doi.org/10.57760/sciencedb.35044
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.35044
+  access: restricted
+  license_note: Restricted access in the registry. No separate reuse licence confirmed.
+  access_checked_at: '2026-12-26'
+  version: V1
 - id: ds-cn-article-llm-index
   name: 四模型中文医学文献标引测试集
   type: dataset
@@ -11298,7 +11435,14 @@ items:
   links:
     数据集: https://doi.org/10.57760/sciencedb.o00130.03231
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.o00130.03231
+  access: open
+  license_note: cc-by-nc-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-nc-4.0
+  version: V1
 - id: ds-treeprobe
   name: TreeProbe
   type: dataset
@@ -11711,24 +11855,40 @@ items:
   - east-asian-tm
   links:
     数据集: https://zenodo.org/records/23075405
+    版本 DOI: https://doi.org/10.5281/zenodo.23075405
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   orgs:
   - VSB - Technical University of Ostrava
+  source_revision: 10.5281/zenodo.23075405
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: v1.0.0
+  listed_files: 4
 - id: ds-tongueatlas-4k
   name: TongueAtlas-4K
   type: dataset
   year: 2025
   venue: Zenodo
   section: 评测基准
-  summary_zh: 4000张临床舌象、由中医专家标注22类舌象表现的诊断基准，配套MIRNet（AAAI 2026待发表）。Zenodo记录为受限访问。
+  summary_zh: 项目介绍列出 4,000 张舌照及 22 类舌象标注。Zenodo 当前将文件设为受限，许可标签本身不能用来判断是否能下载。
   tags:
   - benchmark
   - multimodal
   links:
     数据集: https://zenodo.org/records/17557646
+    版本 DOI: https://doi.org/10.5281/zenodo.17557646
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.17557646
+  access: restricted
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
 - id: ds-yizong-jinjian-triples
   name: 医宗金鉴知识三元组
   type: dataset
@@ -11742,7 +11902,14 @@ items:
   links:
     数据集: https://doi.org/10.57760/sciencedb.013fv
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.013fv
+  access: open
+  license_note: cc-by-nc-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-nc-4.0
+  version: V1
 - id: ds-tcm-qm
   name: TCM-QM
   type: dataset
@@ -11754,10 +11921,19 @@ items:
   - herbal
   links:
     数据集: https://zenodo.org/records/22173180
+    版本 DOI: https://doi.org/10.5281/zenodo.22173180
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
   orgs:
   - 南京中医药大学
+  source_revision: 10.5281/zenodo.22173180
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 1.1.0
+  listed_files: 11
 - id: ds-hwtcm-sft-v1
   name: hwtcm-sft-v1
   type: dataset
@@ -12281,7 +12457,14 @@ items:
   links:
     数据集: https://doi.org/10.5281/zenodo.20929034
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.20929034
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 1
 - id: ds-acu-cpg
   name: 针灸临床实践指南数据集
   type: dataset
@@ -12301,13 +12484,21 @@ items:
   year: 2021
   venue: China Scientific Data
   section: 公开资料整理
-  summary_zh: 中国科学数据发布的中医药中英术语对照数据集。
+  summary_zh: 中英术语对照表。资料整合了教材出版方的译名和两套国际术语来源，适合核对同一概念的不同英译。第 2 版数据与《中国科学数据》论文分列。
   tags:
   - corpus
   links:
     论文: https://doi.org/10.11922/csdata.2021.0009.zh
+    版本 DOI: https://doi.org/10.57760/sciencedb.j00001.00213
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.j00001.00213
+  access: check-provider
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: V2
 - id: ds-km-exam
   name: 健康成人韩医诊察数据集
   type: dataset
@@ -12888,7 +13079,12 @@ items:
   links:
     数据集: https://doi.org/10.57760/sciencedb.015ml
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.015ml
+  access: restricted
+  license_note: Restricted access in the registry. No separate reuse licence confirmed.
+  access_checked_at: '2026-12-26'
+  version: V1
 - id: ds-tcm-rx-dose
   name: 治法–处方与药材剂量表
   type: dataset
@@ -13482,7 +13678,14 @@ items:
     DOI: https://doi.org/10.5281/zenodo.21889089
     数据: https://zenodo.org/records/21889089
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.21889089
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 1
 - id: ds-shanghan-five-kg
   name: 五部伤寒书知识图谱
   type: dataset
@@ -13496,7 +13699,14 @@ items:
   links:
     DOI: https://doi.org/10.57760/sciencedb.j00133.00432
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  source_revision: 10.57760/sciencedb.j00133.00432
+  access: open
+  license_note: cc-by-nc-sa-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-nc-sa-4.0
+  version: V1
 - id: jingfang-pingren
   name: 经方按症状排序（平人）
   type: resource
@@ -13524,7 +13734,15 @@ items:
     DOI: https://doi.org/10.5281/zenodo.4431679
     数据: https://zenodo.org/records/4431679
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.4431679
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: '1.0'
+  listed_files: 3
 - id: who-tcm-terms-2022
   name: WHO 中医药国际标准术语
   type: resource
@@ -23951,14 +24169,21 @@ items:
   year: 2026
   date: 2026.10.23
   doi: 10.5281/zenodo.23600814
-  summary_zh: 'Ma Shaochen 与 li xiong 在 Zenodo 发布的 TCM-Flow: A Traditional Chinese Medicine Virtual Screening Dataset。记录页标明 2026年10月23日以 v1 公开发布，资源类型为 Dataset，提供 15.4 MB 的 TCM-Flow_Dataset.zip 下载，许可为 Creative Commons Attribution 4.0 International。版本 DOI 为 10.5281/zenodo.23600814。本次通过 DOI 解析打开了 Zenodo 一手记录页。页面未给出更细的化合物或筛选规模数字，故不另行补写。这是可公开下载的数据集落地页，不是内部评测集。'
+  summary_zh: 用于中医药虚拟筛选研究的存档。目录列有一个压缩包，登记说明未提供可核对的样本规模，引用时请注明版本 DOI。
   tags:
   - dataset
   links:
     Zenodo: https://zenodo.org/records/23600813
     DOI: https://doi.org/10.5281/zenodo.23600814
   status: published
-  verified_at: '2026-11-13'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.23600814
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 1
 - id: ds-ethnomedone
   name: EthnoMedOne
   type: dataset
@@ -23967,14 +24192,21 @@ items:
   doi: 10.5281/zenodo.23553718
   orgs:
   - Guizhou University
-  summary_zh: 贵州大学 Shuai Xiaomin 在 Zenodo 发布的 EthnoMedOne v1.0.0。记录页说明该数据集整合中国多种民族医药记载，并与标准化化合物、蛋白靶点、疾病、证候、症状及化合物属性等关联；提供 SQLite 库、对应 CSV、文档、来源与映射核查及示例查询。页面明确写明：所报告关联是标准化数据链接，不应理解为实验验证的机制或临床疗效。2026年10月22日以 v1 公开发布，许可为 CC BY 4.0，版本 DOI 为 10.5281/zenodo.23553718。本次通过 DOI 解析打开了 Zenodo 一手记录页。这是可公开下载的数据集落地页，不是内部评测集。
+  summary_zh: 汇集多种中国民族医药传统的结构化记录，提供 SQLite 数据库与对应 CSV 表。可按相同字段比较不同资料来源，术语含义仍需回到各传统的原始记录核实。
   tags:
   - dataset
   links:
     Zenodo: https://zenodo.org/records/23553717
     DOI: https://doi.org/10.5281/zenodo.23553718
   status: published
-  verified_at: '2026-11-13'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.23553718
+  access: public-files
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 13
 - id: news-202610-tcm-qc-center-rules
   name: 国家中医药管理局印发《中医医疗质量控制中心管理规定》
   type: news
@@ -25216,7 +25448,7 @@ items:
   - 河北大学附属医院
   - 河北大学中医学院
   section: 评测基准
-  summary_zh: TCM-EviSelect 是面向中医问答证据选择的公开标注数据集。Zenodo 记录页（v1）写明由 Zhang, Peihua（Hebei Finance University，联系人）、Li, Xiangmeng（Affiliated Hospital of Hebei University）与 Hao, Bin（College of traditional Chinese Medicine, Hebei University）发布，标注日期为 2026 年 11 月 7 日，资源类型为 Dataset，许可为 Creative Commons Attribution 4.0 International。页面说明该数据集提供 26432 条训练对和 4978 条开发对，带有二元相关与支持标签，衍生自 Lingdan 与 Hallu-TCM，并包含对 44 道留出题目的分层人工审阅汇总结果；发布内容为标注与标识符，源文本和条目级测试标签未公开，基于文本的模型训练需另行获取源文本并按标识符对齐。本次用 webFetch 打开了概念 DOI 10.5281/zenodo.24035357 与版本记录页 https://zenodo.org/records/24035357 的真实落地页（含作者、摘要、文件列表 tcm-qa-evidence-labels-v0.1.0.zip），并用 DataCite API 核验版本 DOI 10.5281/zenodo.24035358 的 Issued 日期为 2026-11-07、关系为 IsVersionOf 10.5281/zenodo.24035357。对 zenodo.org 的直接 curl 返回 403（WAF），未作为打开成功的正文页。这是公开数据集发布，不是模型权重下载入口。
+  summary_zh: 面向中医问答的证据选择标注，训练集 26,432 对，开发集 4,978 对。公开包保留编号和标签，未附原文和逐题测试标签，需另行取得并对齐来源文本。
   tags:
   - dataset
   links:
@@ -25224,7 +25456,14 @@ items:
     概念DOI: https://doi.org/10.5281/zenodo.24035357
     版本DOI: https://doi.org/10.5281/zenodo.24035358
   status: published
-  verified_at: '2026-11-26'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.24035358
+  access: annotations-only
+  license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  listed_files: 1
 - id: course-cdutcm-geriatric-nursing
   name: 成都中医药大学《中医老年病学》国家高等教育智慧教育平台课程（王飞等）
   type: resource
@@ -27982,7 +28221,7 @@ items:
   doi: 10.5281/zenodo.21398897
   orgs:
   - TCM-EviBase
-  summary_zh: TCM-EviBase v1.0.0，可溯源的中医药化学信息学开放资源。本次用 webFetch 打开了 Zenodo 官方记录页 https://zenodo.org/records/21398897，页面写明 Published July 17, 2026，Version 1.0.0，资源类型为 Dataset，DOI 为 10.5281/zenodo.21398897。页面描述写明，该资源整合药材、化学成分、分子靶点、方剂、疾病与证候的标准化信息，并纳入文献来源的 LC–MS 成分鉴定证据、药理文献、临床不良反应记录，以及化合物水平的 ADME 与毒性相关注释，实验或临床观察到的证据与计算预测分列。本版本归档数据库、源代码和运行时资源，文件合计 204.1 MB，包括 tcm-evibase-database-v1.0.0.zip、tcm-evibase-pmtsp-runtime-v1.0.0.zip、tcm-evibase-source-v1.0.0.zip 及 SHA256SUMS.txt。引文作者为 Li, X.、Huang, W.、Shi, X.、Gao, Y.、Ma, X.、Shi, W.、Zheng, M.、Pan, H.、Shen, H.、Xie, Z.、Wen, C. 与 Huang, L.（2026）。资助信息列出浙江省科技厅 2024C03191 与浙江省重点研发计划 2026C02A1080。此为新的独立数据集，不同于目录已有的 TCM-EviSelect。本机后续直接请求 Zenodo 时返回 403，不以该失败请求作为打开证据；未下载 204 MB 数据文件。
+  summary_zh: 汇集中药、方剂、疾病和证候等记录，附文献来源。原始观察和计算预测分开标记，可用来核查图谱里一条关系有哪类证据支持。
   tags:
   - herbal
   - database
@@ -27992,7 +28231,16 @@ items:
     DOI: https://doi.org/10.5281/zenodo.21398897
     GitHub: https://github.com/TCM-EviBase/TCM-EviBase
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-26'
+  source_revision: 10.5281/zenodo.21398897
+  access: public-files
+  license_note: The deposit lists CC BY 4.0 and MIT. Check each component and upstream terms separately.
+  access_checked_at: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  - mit
+  version: 1.0.0
+  listed_files: 4
 - id: news-202611-tcm-specialty-nursing-training
   name: 国家中医药管理局医政司印发《关于做好中医专科护理领域护士培训工作的通知》
   type: news

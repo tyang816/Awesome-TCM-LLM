@@ -58,6 +58,17 @@ class PaperIdentityTests(unittest.TestCase):
 
 
 class QuickFindTests(unittest.TestCase):
+    def test_restriction_survives_licence_label(self):
+        entry = dict(type="dataset", name="Example", access="restricted",
+                     declared_licenses=["cc-by-nc-4.0"], listed_files=1)
+        line = build_readme.format_dataset_line(entry, "zh")
+        self.assertIn("访问受限", line)
+        self.assertIn("CC BY-NC 4.0", line)
+        self.assertIn("列出 1 个文件", line)
+        self.assertIn("1 file listed", build_readme.access_label(entry, "en"))
+        self.assertEqual(build_readme.access_label({}, "zh"), "")
+
+
     def test_quick_lists_do_not_count_archives_or_aliases(self):
         paper = dict(id="p", type="resource", year=2026, name="A | B", tags=["paper"],
                      links={"代码":"https://example.org/src", "更正":"https://doi.org/10.1000/erratum"})

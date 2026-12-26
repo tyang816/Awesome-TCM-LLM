@@ -157,6 +157,22 @@
             "archived"
           ]
         },
+        "access_checked_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "declared_licenses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "listed_files": {
+          "type": "integer",
+          "minimum": 1
+        },
         "verified_at": {
           "type": "string",
           "format": "date"

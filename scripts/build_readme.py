@@ -474,7 +474,7 @@ def format_dataset_line(entry: dict, lang: str) -> str:
         extra = f" — {blurb}"
     elif blurb and blurb != title:
         extra = f" — {blurb}"
-    return f"- **{title}**{mark}{extra}{format_links(entry.get('links'), lang)}"
+    return f"- **{title}**{mark}{access_label(entry, lang)}{extra}{format_links(entry.get('links'), lang)}"
 
 
 def lang_switcher(lang: str) -> str:
@@ -946,6 +946,7 @@ def quick_table(rows: list[dict], mode: int, lang: str = "zh") -> list[str]:
 
 
 ACCESS_HINTS = {
+    "annotations-only": "仅开放标注", "public-weights": "权重可见", "public-adapter": "仅增量权重",
     "sample": "仅样本或子集", "gated": "需确认访问条件",
     "open": "公开记录", "restricted": "访问受限", "check-provider": "核对发布页",
     "public-files": "文件可见", "login-required": "需登录", "embargoed": "暂未开放",
@@ -956,6 +957,24 @@ ACCESS_HINTS = {
     "digital-images-per-item-terms": "逐件核权", "catalog-public-fulltext-unverified": "可查目录",
     "public-image-index": "公开图像目录", "public-portal": "公开入口",
 }
+
+
+def access_label(entry: dict, lang: str) -> str:
+    """Report file access independently of the licences listed by the provider."""
+    zh = lang == "zh"
+    labels = []
+    if access := entry.get("access"):
+        if zh:
+            labels.append(ACCESS_HINTS.get(access, "核对发布页"))
+        else:
+            labels.append({"open": "public record", "public-files": "files listed"}.get(
+                access, access.replace("-", " ")))
+    for code in entry.get("declared_licenses", []):
+        label = re.sub(r"-(?=\d)", " ", code.upper()).replace("CC-", "CC ")
+        labels.append(label)
+    if count := entry.get("listed_files"):
+        labels.append(f"列出 {count} 个文件" if zh else f"{count} file{'s' if count != 1 else ''} listed")
+    return " · " + " · ".join(f"`{label}`" for label in labels) if labels else ""
 
 
 def build_coverage(buckets: dict[str, list[dict]]) -> str:
@@ -1947,6 +1966,8 @@ def build_wiki_datasets(buckets: dict[str, list[dict]]) -> str:
         "# Datasets",
         "",
         "数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。不同任务可查[评测基准](Benchmarks.md)。页面会标出无法访问的官网或服务异常的入口。",
+        "",
+        "文件数按发布页计，含说明、代码和压缩包。公开题录不保证可以下载。许可标签可能分别适用于标注、代码或其他文件，使用前请核对原页。",
         "",
     ]
     for section in DATASET_SECTION_ORDER_ZH:

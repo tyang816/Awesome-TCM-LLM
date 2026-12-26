@@ -1049,7 +1049,7 @@ pathogenesis-cot:
   venue_en: Progress in Biochemistry and Biophysics
   summary_en: Pathogenesis-reasoning chain-of-thought supervision replacing fixed-label classification for spleen-stomach disease syndrome recognition and multi-dimensional evaluation (Prog. Biochem. Biophys.).
 ds-hsq-td:
-  summary_en: 'HSQ-TD: the first instruction-tuning dataset for health Qigong/wellness, with 57,843 instructions distilled from official textbooks and professional literature (ScienceDB).'
+  summary_en: The deposit describes 57,843 qigong instruction examples. Check the terms for source textbooks and articles separately from the dataset.
 cpm-pediatric-influenza:
   name_en: Pediatric influenza Chinese patent-medicine recommender (KG + LLM)
   summary_en: Haoyuan Li, Guozhen Zhao and colleagues at the Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences, with co-authors at Beijing University of Chinese Medicine and corresponding author Nannan Shi, present a knowledge-graph-enhanced question-answering system for Chinese patent medicines in pediatric influenza. The article was formally published on 13 November 2026 in JMIR AI Volume 5 (DOI 10.2196/101648). This pass opened the official JMIR AI article page; the PMC record returned HTTP 500 and was not treated as an opened source. The original preprint link is retained. This is an update to an existing catalog entry, not a new item.
@@ -1311,7 +1311,7 @@ ds-tcmsp:
   summary_en: A pharmacology site for herb ingredients, targets, diseases, and ADME numbers. The site now keeps version 2.3 beside the newer 9.0.1, and the relationship tables can be downloaded.
 ds-tcmid:
   title_en: TCMID 2.0
-  summary_en: East China Normal University's database of formulas, herbs, ingredients, and targets. The data and the paper are on Zenodo and in Nucleic Acids Research. It is a different database from NUS TCM-ID. megabionet.org/tcmid timed out on this check.
+  summary_en: The ECNU database links formulas, herbs, compounds and targets. Its Zenodo record uses the paper DOI. Full database access and reuse terms require separate checks. Distinguish this from TCM-ID.
 ds-tcm-id:
   title_en: TCM-ID
   summary_en: TCM-ID connects formulas, herbs, constituents and targets. It is distinct from TCMID 2.0. Consult the 2020 correction alongside the 2006 article.
@@ -1758,11 +1758,11 @@ ds-tcm-prompt-lang:
 ds-herb-efficacy-relations:
   summary_en: Structured herb–efficacy relations converted from classical TCM efficacy wording for knowledge-graph construction, formula-efficacy prediction, and herb–symptom association.
 ds-tonguebench-2694:
-  summary_en: 2,694 tongue images and 22 labels; compares nine multimodal models, three prompting strategies and repeated-output stability. Image data and an inference/scoring demo are available.
+  summary_en: The archive describes 2,694 quality-checked tongue photographs and file metadata. The associated paper discusses prompting and evaluation. Check separately for experiment labels.
 ds-sciencedb-tcm-qa:
-  summary_en: Science Data Bank set of 6,157 question-answer pairs built from classic Chinese medicine literature.
+  summary_en: This collection draws questions and answers from classical medical texts. The registry marks access as restricted. Check availability and training permissions separately.
 ds-sciencedb-tcm-case-gen:
-  summary_en: Generation set for TCM medical-case commentary, with 510 standardized source cases and 2,550 training and test instances compiled from gynecological classics.
+  summary_en: The case commentary project describes 510 standardised cases with accompanying annotations. Access is restricted.
 ds-tcmefo:
   summary_en: Formal ontology for traditional Chinese medicine efficacy, providing a hierarchical computable framework over concepts, relations, and herbal-medicine instances.
 ds-chm-315:
@@ -1860,7 +1860,7 @@ km-rag-jmir:
 ai-tcm-cms:
   summary_en: Reviews multimodal fusion and machine learning for AI-assisted diagnosis and treatment in traditional Chinese medicine.
 ds-acusim:
-  summary_en: Synthetic dataset for localising cervicocranial acupuncture points, built because expert annotation is costly and limits detector training.
+  summary_en: Synthetic images and coordinate labels support work on head and neck landmark localisation. The Dryad record and paper are linked separately. Check validation on real images.
 ds-tf-disease-corpus:
   summary_en: Annotated corpus of traditional formula–disease relations in biomedical articles. Formulas are herb combinations prepared under traditional medicine principles.
 ds-tcmp-300:
@@ -1874,9 +1874,9 @@ ds-tongue-bish:
 ds-tcm-ms2link:
   summary_en: AI-ready dataset joining curated herb–compound links (TCM-MolLink) with MS/MS spectra.
 ds-tcm-qa-sdb:
-  summary_en: Traditional Chinese medicine question-answering set plus the knowledge graph, prompt-engineering code, and experiment outputs.
+  summary_en: The record lists a QA collection, supporting knowledge resources and experimental results. Access is restricted. Check the version available for research.
 ds-prcot-syndrome:
-  summary_en: Syndrome-manifestation cases with gold labels and model predictions, built under pathogenesis reasoning chain-of-thought supervision.
+  summary_en: The record describes structured cases, reference pattern labels and model predictions for studying reasoning and pattern recognition. The files are restricted.
 ds-cn-article-llm-index:
   summary_en: Key-information extraction and summary scores from four large models on 100 Chinese medical research articles.
 ds-treeprobe:
@@ -1932,7 +1932,7 @@ news-202608-24:
 ds-vtm-tda:
   summary_en: A FAIR computational benchmark of Vietnamese traditional medicine digitized from Do Tat Loi's pharmacopoeia, with 724 harmonized botanical entities and 1,635 historical prescriptions.
 ds-tongueatlas-4k:
-  summary_en: A 4,000-image clinical tongue benchmark with certified TCM expert labels for 22 appearance categories, released for MIRNet (AAAI 2026, to appear). The Zenodo record is restricted.
+  summary_en: The deposit describes 4,000 tongue images with 22 categories. Zenodo restricts file access despite a licence tag in the metadata.
 ds-yizong-jinjian-triples:
   summary_en: 25,571 knowledge triples extracted from the Golden Mirror of Medicine, covering medicinals, formulas, diseases, acupoints, and theory across 1,105 relation types.
 ds-tcm-qm:
@@ -2018,7 +2018,7 @@ ds-tcmcpd:
 ds-acu-cpg:
   summary_en: A dataset of acupuncture clinical practice guidelines, released to make the guidelines easier to use in clinic.
 ds-tcm-term-enzh:
-  summary_en: A Chinese–English terminology dataset for traditional Chinese medicine, published in China Scientific Data.
+  summary_en: The bilingual terminology data compare translations from a textbook publisher and two international terminology sources. The version 2 deposit and its paper are linked separately.
 ds-km-exam:
   summary_en: A traditional Korean medicine examination protocol, built from the literature and three rounds of expert review, with healthy-adult examination data collected over four years.
 tcm-symptom-norm:
@@ -4865,9 +4865,9 @@ person-xue-charlie-rmit:
   orgs_en:
   - RMIT University
 ds-tcm-flow:
-  summary_en: 'TCM-Flow: A Traditional Chinese Medicine Virtual Screening Dataset, released on Zenodo on 23 October 2026 as version v1 by Ma Shaochen and li xiong. The record is a public dataset with a 15.4 MB TCM-Flow_Dataset.zip file under a Creative Commons Attribution 4.0 International license. The version DOI is 10.5281/zenodo.23600814. The official Zenodo record was opened in this pass via its DOI. The landing page does not state further compound counts or screening-library size, so those figures are not recorded here. This is a public dataset landing page, not an internal benchmark.'
+  summary_en: The TCM-Flow deposit lists a single archive for virtual screening research. Its metadata does not establish the sample size. Cite the version DOI.
 ds-ethnomedone:
-  summary_en: EthnoMedOne v1.0.0, released on Zenodo on 22 October 2026 as version v1 by Shuai Xiaomin of Guizhou University. The record describes a structured, downloadable dataset that integrates ethnomedicinal records from multiple Chinese ethnic medical traditions with standardized compounds, protein targets, diseases, syndromes, symptoms, and compound-level properties, and it provides a SQLite database, matched CSV files, documentation, source and mapping audits, and example queries. The page states that the reported associations are standardized data linkages and should not be read as experimentally validated mechanisms or clinical efficacy. The license is CC BY 4.0, and the version DOI is 10.5281/zenodo.23553718. The official Zenodo record was opened in this pass via its DOI. This is a public dataset landing page, not an internal benchmark.
+  summary_en: EthnoMedOne brings together records from multiple medical traditions in China in SQLite and matching CSV tables. Check terminology against its originating tradition.
 news-202610-tcm-qc-center-rules:
   summary_en: The National Administration of Traditional Chinese Medicine issued the Administrative Provisions on TCM Medical Quality Control Centers (Guo Zhongyiyao Yizheng Fa [2026] No. 10, dated 8 October 2026 and published in full on the NATCM website on 14 October 2026, effective from the date of issuance). The rules apply to TCM quality-control centers at all levels, assign national centers to NATCM, and require centers to use information systems and existing data platforms to collect and analyze quality-control data while meeting network and data-security requirements. The official full text and policy interpretation pages were opened in this pass. This is a quality-control management regulation, not a product launch.
 news-202610-tcm-nursing-schemes:
@@ -5055,8 +5055,7 @@ tom-tongue-seg:
   summary_en: Jiacheng Xie, Ziyang Zhang, Biplab Poudel, Congyu Guo, Yang Yu, Guanghui An, Xiaoting Tang, Lening Zhao, Chunhui Xu, and Dong Xu posted an arXiv preprint introducing TOM, a tongue-image segmentation model based on multi-teacher knowledge distillation with diffusion-based data augmentation. The authors report that, after reducing the parameter count by 96.6% relative to the teacher models, the student model still achieved 95.22% mIoU. The official abstract states that the trained model was packaged as an online and offline segmentation tool at https://itongue.cn/, intended for use by TCM practitioners and researchers without programming experience. The authors also report a case study on TCM constitution classification using segmented tongue patches, stating that training with tongue patches yielded higher classification performance and better interpretability than original tongue images, and they describe TOM as, to their knowledge, the first open-source and freely available
     tongue-image segmentation tool. The official abstract page lists the submission date as 19 August 2025 (arXiv 2508.14932). The official arXiv abstract page was opened; the official PDF returned HTTP 206, Content-Type application/pdf, and a %PDF-1.7 file header. These metrics are author-reported. Author affiliations were not present on the opened abstract page and are omitted. The itongue.cn tool site was not opened in this pass. This is a preprint; no journal version was opened in this pass.
 ds-tcm-eviselect:
-  summary_en: TCM-EviSelect is a public annotation dataset for evidence selection in Chinese traditional-medicine question answering, released as version v1 on Zenodo by Zhang, Peihua (Hebei Finance University, contact person), Li, Xiangmeng (Affiliated Hospital of Hebei University) and Hao, Bin (College of traditional Chinese Medicine, Hebei University). The landing page is dated 7 November 2026, lists the resource type as Dataset, and uses a Creative Commons Attribution 4.0 International licence. It provides 26,432 training pairs and 4,978 development pairs with binary relevance and support labels, derived from Lingdan and Hallu-TCM, together with aggregate results from a stratified human review of 44 held-out questions. The release contains annotations and identifiers; source texts and item-level test labels are withheld, and training text-based models require separately obtained source texts aligned by identifier. In this pass the real Zenodo landing page for the concept DOI 10.5281/zenodo.24035357
-    was opened by webFetch, including the author list, abstract and the file tcm-qa-evidence-labels-v0.1.0.zip; the DataCite API confirmed that the version DOI 10.5281/zenodo.24035358 was issued on 7 November 2026 and is a version of 10.5281/zenodo.24035357. Direct curl requests to zenodo.org returned HTTP 403 (WAF) and were not used as the opened text page. This is a public dataset release, not a model-weight download page.
+  summary_en: The deposit lists 26,432 training pairs and 4,978 development pairs for evidence selection. It distributes identifiers and annotations, withholding source texts and item-level test labels.
 course-cdutcm-geriatric-nursing:
   summary_en: A national Smart Education Platform / XuetangX open course on TCM Geriatrics, taught by Wang Fei, Wu Wenbin, Yang Han, Zhang Yi, Zeng Jinhao, Chen Xiaomei, Hu Quan, Li Bin, Li Xueping, Liu Xuehui and Peng Bo of Chengdu University of Traditional Chinese Medicine. The official page describes it as a clinical course on the etiology, pathogenesis, patterns of treatment, prevention and care of diseases in older age, covering 40 common geriatric conditions, and notes that it is a second-batch university-level quality online open course for Chinese-medicine and eight-year Chinese-medicine students (36 class hours), marked as a first-class course. The official platform page was opened in this pass. The current term runs from 23 July 2026 to 12 January 2027 and is listed as in session; the page update date is 26 November 2026. No earlier term is recorded on the page, so the year is provisionally 2026. This is a formal university open course; it had previously been held back because
     the XuetangX page alone did not yield a verifiable current-term record.
@@ -5613,8 +5612,7 @@ hf-dao1:
   orgs_en: '[''Institute of Medical Philosophy & Future AI (IMPF-AI)'', ''CMLM'']'
 ds-tcm-evibase:
   name_en: TCM-EviBase
-  summary_en: TCM-EviBase v1.0.0, an openly accessible, evidence-traceable cheminformatics resource for traditional Chinese medicine. The official Zenodo record at https://zenodo.org/records/21398897 was opened with webFetch in this pass. The page is marked Published 17 July 2026, Version 1.0.0, resource type Dataset, DOI 10.5281/zenodo.21398897. The description states that the resource integrates standardised information on herbs, chemical constituents, molecular targets, formulae, diseases and syndromes, together with literature-derived LC–MS ingredient-identification evidence, pharmacological literature, clinical adverse-reaction records, and compound-level ADME and toxicity-related annotations, presenting experimentally or clinically observed evidence separately from computational predictions. This version archives the database, source code and runtime resources in files totalling 204.1 MB. The citation lists Li, X., Huang, W., Shi, X., Gao, Y., Ma, X., Shi, W., Zheng, M., Pan, H., Shen,
-    H., Xie, Z., Wen, C. and Huang, L. (2026). Funding listed includes Zhejiang provincial grants 2024C03191 and 2026C02A1080. This is a new standalone dataset, not a version of the catalogue’s existing TCM-EviSelect item. A later direct request to Zenodo from this machine returned 403 and was not used as opening evidence. The 204 MB data files were not downloaded.
+  summary_en: The resource links herbs, formulas, diseases and patterns to literature sources. It separates reported observations from predictions for evidence tracing.
   orgs_en: '[''TCM-EviBase'']'
 news-202611-tcm-specialty-nursing-training:
   summary_en: The Department of Medical Administration of the National Administration of Traditional Chinese Medicine posted a notice on 26 November 2026 (page timestamp 11:12:04) on organizing nurse training in TCM specialty nursing. Addressed to provincial TCM authorities and the Xinjiang Production and Construction Corps, the notice says NATCM commissioned the China Association of Chinese Medicine to prepare a Training Programme for Nurses in TCM Specialty Nursing, which has been published on the Association’s website, and asks local authorities to organize medical institutions and training providers in line with an earlier General Office notice and the new programme. This update opened the official NATCM notice (HTTP 200). A 16 November Association announcement page was located but did not yield a complete programme text, so that page is not used as full-text evidence. The item had been held back until a first-party official page could be opened.
