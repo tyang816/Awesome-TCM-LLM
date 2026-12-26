@@ -1398,6 +1398,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评估针灸与推拿训练', 'Assess acupuncture and Tuina training')} | "
                      f"[CME-AQA]({training}) · [{t('读片一致性', 'Reader agreement')}]({readers}) | "
                      f"[{t('核对文件、样本和评分', 'Files, cohorts and measures')}]({guide}) |")
+    leaf = index.get("leaf-tcm", {}).get("links", {}).get("论文")
+    features = index.get("ds-leaf-tcm-features", {}).get("links", {}).get("文件目录")
+    if leaf and features:
+        guide = "data/research/2026-12-27-leaf-replication.md"
+        lines.append(f"| {t('复现呼吸系统辨证实验', 'Replicate respiratory syndrome classification')} | "
+                     f"[LEAF]({leaf}) · [{t('脚本和特征表', 'Scripts and features')}]({features}) | "
+                     f"[{t('从 54,152 条病历中选出 3,253 条', 'From 54,152 records to 3,253')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

@@ -5381,7 +5381,7 @@ items:
   venue: CCL
   section: 评测基准
   title_zh: TCM-SD 中医辨证评测基准
-  summary_zh: 54,152 条记录涉及 148 个证候，训练、验证和测试文件分列。数据按 CC BY-NC-SA 4.0 发布，MIT 适用于代码。预训练语料另有来源限制。
+  summary_zh: TCM-SD 把 54,152 条病历按 148 个证候标注，分为训练、验证和测试集。LEAF 只取其中 3,253 条呼吸系统病历并合并少见证候。比较两项研究时，要先对齐样本和类别。
   tags:
   - benchmark
   - corpus
@@ -5390,6 +5390,7 @@ items:
     正式发表: https://aclanthology.org/2022.ccl-1.80/
     代码: https://github.com/Borororo/ZY-BERT
     数据: https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034
+    呼吸系统子集: https://zenodo.org/records/22994254
   status: published
   verified_at: '2026-12-27'
   access: public-files
@@ -5401,6 +5402,8 @@ items:
   - cc-by-nc-sa-4.0
   related_ids:
   - tool-tcm-sd-group-eval
+  - leaf-tcm
+  - ds-leaf-tcm-features
 - id: ds-tcm-lung
   name: TCM-Lung
   type: dataset
@@ -26660,7 +26663,7 @@ items:
   status: published
   verified_at: '2026-11-13'
 - id: leaf-tcm
-  name: LEAF：大模型抽取症状后的多目标进化特征选择与可解释中医呼吸系证候辨证基准（Luo 等）
+  name: LEAF · 怎样从呼吸系统病历中选出有用的症状
   type: resource
   year: 2026
   date: 2026.10.28
@@ -26668,16 +26671,28 @@ items:
   orgs:
   - 长春中医药大学
   - 长春中医药大学附属医院肺病科
-  summary_zh: Luo、Ding、Zhang、Miao、Shi 提出 LEAF 两阶段框架，在公开 TCM-SD 基准的 3,253 条记录、14 种呼吸系证候上，先用大模型抽取 35 项来自公开中医来源的症状本体，再比较 NSGA-II、SPEA2、CMOPSO、NSDE 等四种多目标进化算法做可解释特征选择。文中在三种可替换大模型里将 Qwen2.5-14B-Instruct 排在最前，其后为 Phi-4 和中医领域模型扁仓（BianCang）。这是可解释中间表示与算法比较研究，不是临床疗效试验。本次打开了期刊全文页。
+  summary_zh: 研究者从 TCM-SD 中选出 3,253 条呼吸系统病历，把各自不足 10 条的 17 种证候合为一类，最终分成 14 类。大模型先按 35 项症状整理病历，再用四种算法比较保留哪些症状更有助于分类。
   tags:
   - evaluation
   - benchmark
   links:
     DOI: https://doi.org/10.3389/fmed.2026.1990580
     论文: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full
+    复现实验: https://zenodo.org/records/22994254
+    原始数据说明: https://github.com/Borororo/ZY-BERT
   doi: 10.3389/fmed.2026.1990580
   status: published
-  verified_at: '2026-11-13'
+  verified_at: '2026-12-27'
+  authors:
+  - Xuanhang Luo
+  - Huan Ding
+  - Xize Zhang
+  - Binhuan Miao
+  - Li Shi
+  paper_title: 'LEAF: benchmarking multiobjective evolutionary feature selection over large language model–extracted symptoms for interpretable Traditional Chinese Medicine respiratory syndrome differentiation'
+  related_ids:
+  - ds-tcm-sd
+  - ds-leaf-tcm-features
 - id: surv-huang2026-formula-ai
   name: Huang 等：以代谢综合征为案例评估人工智能用于中医经典名方研发的技术成熟度
   type: survey
@@ -39235,7 +39250,7 @@ items:
   year: 2024
   venue: Data Brief
   doi: 10.1016/j.dib.2024.110405
-  summary_zh: 论文介绍 NB-TCM-CHM 的 20 类药材果实图像。两个来源分别是 3,384 张网络图与 400 张药房手机照片。数据第 2 版发表于 2023 年，论文编入 2024 年卷期。
+  summary_zh: 论文介绍 20 类中药果实图像的采集方法，区分 3,384 张网络图和 400 张药房实拍图。复现时先核对数据版本。第 2 版和第 3 版相隔一天发布，数量相同不能证明图像完全一致。
   tags:
   - multimodal
   - herbal
@@ -39245,6 +39260,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/38698802
     数据 v2: https://data.mendeley.com/datasets/2kjmzjyrmd/2
     PubMed: https://pubmed.ncbi.nlm.nih.gov/38698802/
+    数据 v3: https://data.mendeley.com/datasets/2kjmzjyrmd/3
   status: published
   verified_at: '2026-12-27'
   authors:
@@ -39726,7 +39742,7 @@ items:
   year: 2023
   venue: BMC Medical Informatics and Decision Making
   doi: 10.1186/s12911-023-02230-3
-  summary_zh: 6 名药师与 3 名药学学生提供 900 道验证题，覆盖 33 种制剂。系统的 F1 为 0.949，衡量问题与药品信息的匹配。
+  summary_zh: 6 名药师和 3 名药学学生提供 900 道验证题，涉及 33 种制剂。F1 为 0.949，衡量问题和药品信息的匹配。补充材料列出三张图和一份文档，尚未确认是否公开了整套题目。
   tags:
   - tool
   - east-asian-tm
@@ -39735,6 +39751,11 @@ items:
     DOI: https://doi.org/10.1186/s12911-023-02230-3
     Europe PMC: https://europepmc.org/article/MED/37442993
     PubMed: https://pubmed.ncbi.nlm.nih.gov/37442993/
+    补充材料: https://doi.org/10.6084/m9.figshare.c.6741630.v1
+    附件 1: https://doi.org/10.6084/m9.figshare.26604049.v1
+    附件 2: https://doi.org/10.6084/m9.figshare.26604052.v1
+    附件 3: https://doi.org/10.6084/m9.figshare.26604055.v1
+    附件 4: https://doi.org/10.6084/m9.figshare.26604058.v1
   status: published
   verified_at: '2026-12-27'
   paper_title: Development of a novel drug information provision system for Kampo medicine using natural language processing technology
@@ -57128,7 +57149,8 @@ items:
     数据 v2: https://data.mendeley.com/datasets/2kjmzjyrmd/2
     数据 v1: https://doi.org/10.17632/2kjmzjyrmd.1
     论文: https://doi.org/10.1016/j.dib.2024.110405
-  summary_zh: 同一组 20 类中药果实，有 3,384 张网络图和 400 张药房手机实拍图。可用来比较模型换到真实拍摄环境后的表现。
+    数据 v3: https://data.mendeley.com/datasets/2kjmzjyrmd/3
+  summary_zh: 同一组 20 类中药果实有 3,384 张网络图和 400 张药房手机实拍图，适合比较换拍摄环境后的表现。这里保留第 2 版供复现。第 3 版公布的数量相同，逐文件差异待核。
   image_sources:
     web: 3384
     pharmacy: 400
@@ -57146,6 +57168,7 @@ items:
   - paper-pmid-39799240
   - paper-pmid-38698802
   credit_note: Mendeley Data lists five contributors. The DataCite creator field returned only Dingcheng Tian.
+  later_version_doi: 10.17632/2kjmzjyrmd.3
 - id: ds-chm-figshare-31136233
   type: dataset
   name: Image dataset of toxic Chinese herbal medicines
@@ -66293,3 +66316,335 @@ items:
   listed_files: 1
   listed_file_names:
   - isen-zusan-kyoto-rb00019895-v0.1.0.zip
+- id: ds-leaf-tcm-features
+  status: published
+  summary_zh: 论文指向一个复现压缩包，作者列出了筛选病历的脚本、35 项症状的定义、抽取提示词、特征表、特征选择与验证代码。复现时先按脚本选出 3,253 条记录，再核对标签合并规则。
+  verified_at: '2026-12-27'
+  name: LEAF · 呼吸系统病历筛选脚本与症状特征表
+  title_zh: LEAF · 呼吸系统病历筛选脚本与症状特征表
+  type: dataset
+  section: 公开资料整理
+  tags:
+  - code
+  - feature-selection
+  - tcm-sd
+  links:
+    DOI: https://doi.org/10.5281/zenodo.22994254
+    文件目录: https://zenodo.org/records/22994254
+    系列: https://doi.org/10.5281/zenodo.22227291
+    论文: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full
+    原始数据说明: https://github.com/Borororo/ZY-BERT
+    早期归档: https://doi.org/10.5281/zenodo.22227292
+  year_basis: Zenodo 版本发布日期
+  venue: Zenodo
+  access: public-files
+  license_note: Zenodo lists CC BY 4.0. TCM-SD retains separate terms for data (CC BY-NC-SA 4.0) and code (MIT).
+  concept_doi: 10.5281/zenodo.22227291
+  listed_files: 1
+  listed_file_names:
+  - LEAF_code.zip
+  authors:
+  - Xuanhang Luo
+  - Huan Ding
+  - Xize Zhang
+  - Binhuan Miao
+  - Li Shi
+  doi: 10.5281/zenodo.22994254
+  year: 2026
+  date: 2026.09.27
+  access_checked_at: '2026-12-27'
+  source_title: Large Language Model Extraction with Multi-Objective Evolutionary Feature Selection for Interpretable Differentiation of TCM Respiratory Syndromes
+  sample_count: 3253
+  class_count: 14
+  related_ids:
+  - leaf-tcm
+  - ds-tcm-sd
+- id: ds-zenodo-tcm-cases-12366
+  status: published
+  summary_zh: 发布者称已人工核对 12,366 条医案。JSON 与 CSV 是同一批资料的两种表示。来源、授权、去标识和核验流程仍需确认。
+  verified_at: '2026-12-27'
+  name: 中医医案 · 12,366 条记录的两种格式
+  title_zh: 中医医案 · 12,366 条记录的两种格式
+  type: dataset
+  section: 临床结构化 / 处方
+  tags:
+  - case-records
+  - provenance
+  links:
+    DOI: https://doi.org/10.5281/zenodo.17097284
+    文件目录: https://zenodo.org/records/17097284
+    系列: https://doi.org/10.5281/zenodo.17097283
+  year_basis: Zenodo 版本发布日期
+  venue: Zenodo
+  access: public-files
+  license_note: Zenodo lists CDLA-Sharing-1.0. Permissions for underlying records and privacy safeguards require separate review.
+  concept_doi: 10.5281/zenodo.17097283
+  listed_files: 2
+  listed_file_names:
+  - TCM_CaseRecords_12366.json
+  - TCM_CaseRecords_12366.csv
+  authors:
+  - Tao Zhao
+  doi: 10.5281/zenodo.17097284
+  year: 2025
+  date: 2025.09.11
+  access_checked_at: '2026-12-27'
+  source_title: Dataset of 12,366 Manually Verified TCM Case Records (JSON and CSV Formats)
+- id: ds-zenodo-simulated-tongue
+  status: published
+  summary_zh: 作者按六种证候模拟舌象特征，提供一个分类测试包。可用来检查标签和程序流程，无法据此估计模型面对真实患者时的准确率。
+  verified_at: '2026-12-27'
+  name: 模拟舌象特征 · 乳腺癌六种证候分类
+  title_zh: 模拟舌象特征 · 乳腺癌六种证候分类
+  type: dataset
+  section: 公开资料整理
+  tags:
+  - synthetic
+  - tongue
+  - classification
+  links:
+    DOI: https://doi.org/10.5281/zenodo.17066415
+    文件目录: https://zenodo.org/records/17066415
+    系列: https://doi.org/10.5281/zenodo.17066414
+  year_basis: Zenodo 版本发布日期
+  venue: Zenodo
+  access: public-files
+  license_note: Zenodo lists CC BY 4.0 for this simulated test set.
+  concept_doi: 10.5281/zenodo.17066414
+  listed_files: 1
+  listed_file_names:
+  - TCM syndrome classification test set.zip
+  authors:
+  - Mao Chen
+  - Haoliang Zheng
+  doi: 10.5281/zenodo.17066415
+  year: 2025
+  date: 2025.09.06
+  access_checked_at: '2026-12-27'
+  source_title: Simulated Dataset of the Six Traditional Chinese Medicine Syndrome Types of Breast Cancer
+  class_count: 6
+- id: ds-zenodo-decoction-pieces
+  status: published
+  summary_zh: 发布页列出一个名为“数据集.zip”的文件。饮片品种、样本数量、采集方式和标注规则尚待核实，暂时不能与其他饮片识别数据合并计数。
+  verified_at: '2026-12-27'
+  name: 中药饮片图像集 · Zenodo 归档
+  title_zh: 中药饮片图像集 · Zenodo 归档
+  type: dataset
+  section: 中药组方 / 提取物
+  tags:
+  - materia-medica
+  - decoction-pieces
+  links:
+    DOI: https://doi.org/10.5281/zenodo.23587575
+    文件目录: https://zenodo.org/records/23587575
+    系列: https://doi.org/10.5281/zenodo.23587574
+  year_basis: Zenodo 版本发布日期
+  venue: Zenodo
+  access: public-files
+  license_note: Zenodo lists CC BY 4.0. Check provenance of individual files separately.
+  concept_doi: 10.5281/zenodo.23587574
+  listed_files: 1
+  listed_file_names:
+  - 数据集.zip
+  authors:
+  - Zhipeng
+  doi: 10.5281/zenodo.23587575
+  year: 2026
+  date: 2026.10.23
+  access_checked_at: '2026-12-27'
+  source_title: TCM decoction pieces dataset
+- id: ds-cielab-analysis-code
+  status: published
+  summary_zh: 脚本用大学生的舌、面颜色特征比较五种体质，包含内部验证、逐组移除特征和解释模型预测的步骤。归档不含原图或个人记录，去标识特征与参考标签需向作者申请。
+  verified_at: '2026-12-27'
+  name: 五种体质分类 · 舌面颜色分析代码
+  title_zh: 五种体质分类 · 舌面颜色分析代码
+  type: dataset
+  section: 公开资料整理
+  tags:
+  - code
+  - cielab
+  - constitution
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25421963
+    文件目录: https://zenodo.org/records/25421963
+    系列: https://doi.org/10.5281/zenodo.25421962
+  year_basis: Zenodo 版本发布日期
+  venue: Zenodo
+  access: public-files
+  license_note: MIT for the code. Feature data and reference labels require a separate request.
+  concept_doi: 10.5281/zenodo.25421962
+  listed_files: 1
+  listed_file_names:
+  - TCM_CIELAB_analysis_code_v1.0.0.zip
+  authors:
+  - Yuexin Wei
+  - Lu Han
+  - Zhuoran Li
+  - Yinghao Zhu
+  doi: 10.5281/zenodo.25421963
+  year: 2026
+  date: 2026.12.20
+  access_checked_at: '2026-12-27'
+  source_title: 'Analysis code for: Multi-region CIELAB phenotyping and machine learning classification of five traditional Chinese medicine constitutions in university students'
+  class_count: 5
+  version: 1.0.0
+- id: ds-ieee-insomnia-654
+  status: published
+  summary_zh: 研究从一位中医师处收集 654 例失眠医案，按基本信息、四诊、辨证和用药等内容分析。资料来自单一医师，跨机构适用性待检验，目前只核实了题录。
+  verified_at: '2026-12-27'
+  type: dataset
+  name: 失眠医案 · 一位医师的 654 例记录
+  section: 临床结构化 / 处方
+  venue: IEEE DataPort
+  access: public-record
+  license_note: DataCite lists CC BY 4.0. File availability and record-level permissions have not been verified.
+  links:
+    DOI: https://doi.org/10.21227/ge6y-rz90
+    登记页: https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine
+  tags:
+  - case-records
+  - insomnia
+  authors:
+  - Zechen Li
+  - Yuqi Tang
+  doi: 10.21227/ge6y-rz90
+  year: 2020
+  date: 2020.09.29
+  access_checked_at: '2026-12-27'
+  source_title: Research of insomnia on traditional Chinese medicine diagnosis and treatment based on machine learning
+- id: paper-pllm-herb-2017
+  status: published
+  summary_zh: 一张方子中相隔很远的药也可能有关。作者用整张处方学习药物之间的关系，再比较模型给出的相似度与专业人员打分有多接近。这项实验评价的是相似度判断。
+  verified_at: '2026-12-27'
+  type: resource
+  name: PLLM · 从整张处方学习中药相似度
+  venue: arXiv
+  paper_title: Distributed Representation for Traditional Chinese Medicine Herb via Deep Learning Models
+  first_author: Wei Li
+  version: v1
+  publication_status: preprint
+  access: public-reading
+  license_note: arXiv non-exclusive distribution license. No general reuse license inferred.
+  links:
+    DOI: https://doi.org/10.48550/arxiv.1711.01701
+    预印本: https://arxiv.org/abs/1711.01701v1
+  tags:
+  - preprint
+  - embeddings
+  - prescription
+  authors:
+  - Wei Li
+  - Zheng Yang
+  doi: 10.48550/arxiv.1711.01701
+  year: 2017
+  date: 2017.11.06
+  access_checked_at: '2026-12-27'
+  source_title: Distributed Representation for Traditional Chinese Medicine Herb via Deep Learning Models
+- id: paper-osf-ec9d3
+  status: published
+  summary_zh: 计划梳理中医护理中有哪些人工智能应用、用于哪些场景。注册记录可用于核对综述问题和范围，尚不能据此判断效果。
+  verified_at: '2026-12-27'
+  name: 综述注册方案 · 中医护理中的人工智能
+  type: resource
+  venue: OSF Registries
+  publication_type: protocol
+  publication_status: registration
+  links:
+    DOI: https://doi.org/10.17605/osf.io/ec9d3
+    登记页: https://osf.io/ec9d3/
+    项目: https://osf.io/6qvhu
+  tags:
+  - protocol
+  - review
+  - ai
+  access: public-record
+  license_note: No license specified for the registration.
+  authors:
+  - huiqin Zhang
+  doi: 10.17605/osf.io/ec9d3
+  year: 2025
+  date: 2025.10.14
+  access_checked_at: '2026-12-27'
+  source_title: 'Application of Artificial Intelligence in Traditional Chinese Medicine Nursing: A Scoping Review'
+- id: paper-osf-pkazc
+  status: published
+  summary_zh: 拍摄方式的变化会不会影响结果的一致性？这项范围综述登记了舌诊人工智能的研究问题，可用于追查采集差异和可重复性。
+  verified_at: '2026-12-27'
+  name: 综述注册方案 · 舌诊图像采集与结果一致性
+  type: resource
+  venue: OSF Registries
+  publication_type: protocol
+  publication_status: registration
+  links:
+    DOI: https://doi.org/10.17605/osf.io/pkazc
+    登记页: https://osf.io/pkazc/
+    项目: https://osf.io/rf7x5
+  tags:
+  - protocol
+  - review
+  - ai
+  access: public-record
+  license_note: DataCite lists CC0 1.0 for the registration. Check included sources separately.
+  authors:
+  - Luyou Dong
+  doi: 10.17605/osf.io/pkazc
+  year: 2026
+  date: 2026.10.12
+  access_checked_at: '2026-12-27'
+  source_title: 'Artificial Intelligence in Traditional Chinese Medicine Tongue Diagnosis: A Scoping Review'
+- id: paper-osf-tkud5
+  status: published
+  summary_zh: 计划从舌及舌下图像、其他望诊、穴位定位、操作视频与生理成像五方面考察研究如何验证模型。目前收录的是研究计划。
+  verified_at: '2026-12-27'
+  name: 综述注册方案 · 中医图像和视频研究离实际应用有多远
+  type: resource
+  venue: OSF Registries
+  publication_type: protocol
+  publication_status: registration
+  links:
+    DOI: https://doi.org/10.17605/osf.io/tkud5
+    登记页: https://osf.io/tkud5/
+    项目: https://osf.io/9hdbg
+  tags:
+  - protocol
+  - review
+  - ai
+  access: public-record
+  license_note: DataCite lists CC0 1.0 for the registration. Check included sources separately.
+  authors:
+  - Wenchao Tang
+  - Tianai Huang
+  - Yulin Guo
+  - Gang Xu
+  - Yuping Zhao
+  doi: 10.17605/osf.io/tkud5
+  year: 2026
+  date: 2026.10.21
+  access_checked_at: '2026-12-27'
+  source_title: 'Translational readiness of artificial intelligence for image and video analysis in traditional Chinese medicine: a systematic review and meta-epidemiological study'
+- id: paper-osf-dj469
+  status: published
+  summary_zh: 拟梳理望诊信息如何被数字化、量化和分类。登记时仅做了试检索和策略验证，正式筛选及数据整理尚未开始。
+  verified_at: '2026-12-27'
+  name: 综述注册方案 · 人工智能如何量化中医望诊信息
+  type: resource
+  venue: OSF Registries
+  publication_type: protocol
+  publication_status: registration
+  links:
+    DOI: https://doi.org/10.17605/osf.io/dj469
+    登记页: https://osf.io/dj469/
+  tags:
+  - protocol
+  - review
+  - ai
+  access: public-record
+  license_note: DataCite lists CC0 1.0 for the registration. Check included sources separately.
+  authors:
+  - Guangyi Yang
+  doi: 10.17605/osf.io/dj469
+  year: 2026
+  date: 2026.11.24
+  access_checked_at: '2026-12-27'
+  source_title: 'Advancing Traditional Chinese Medicine Inspection Through Artificial Intelligence: A Scoping Review'

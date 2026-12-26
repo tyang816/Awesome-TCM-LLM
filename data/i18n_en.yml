@@ -609,7 +609,7 @@ ds-tcm-ner:
   summary_en: A drug insert entity dataset for knowledge graphs. It is separate from the ABL-TCM symptom corpora. The Tianchi landing page was identified. File access and terms remain unconfirmed.
 ds-tcm-sd:
   title_en: TCM-SD
-  summary_en: The benchmark covers 54,152 records and 148 patterns. Training, development and test files are listed separately. Data use CC BY-NC-SA 4.0 and code uses MIT. Pretraining exclusions apply.
+  summary_en: TCM-SD covers 54,152 records and 148 syndromes with separate train, validation and test splits. LEAF selects 3,253 respiratory records and pools rare labels. Compare results only after aligning samples and classes.
 ds-tcm-lung:
   title_en: TCM-Lung
   summary_en: Of 14,948 processed pulmonary cases, the authors describe 4,484 coded entries as public. These link symptom, pattern, treatment and prescription identifiers.
@@ -4914,7 +4914,8 @@ magr-tcm:
 zhou2026-tcm-llm-eval:
   summary_en: Zhou, Wang, Zhang, Bai, Sun, Liu, and Li publish a Perspective in Frontiers in Digital Health arguing that medical licensing-exam questions are convenient but insufficient benchmarks for traditional Chinese medicine large language models, and cannot by themselves show support for clinical reasoning or better patient care. They discuss four sources of potential bias and propose a clinically grounded evaluation mix of dynamic scenarios, open-ended generation, multimodal assessment, longitudinal reassessment, and clinical validation. This is a commentary on evaluation design, not a new benchmark dataset or a clinical trial. The official article page was opened in this pass.
 leaf-tcm:
-  summary_en: Luo, Ding, Zhang, Miao, and Shi present LEAF, a two-stage framework evaluated on 3,253 records and 14 respiratory syndromes from the public TCM-SD benchmark. A large language model first extracts a 35-item symptom ontology compiled from public TCM sources; among three interchangeable models, the authors rank Qwen2.5-14B-Instruct first, then Phi-4 and the TCM model BianCang. A second stage compares NSGA-II, SPEA2, CMOPSO, and NSDE for interpretable multiobjective feature selection. This is a methods and benchmarking study, not a clinical efficacy trial. The official article page was opened in this pass.
+  summary_en: LEAF selects 3,253 respiratory records from TCM-SD. Pooling 17 syndromes with fewer than ten examples each leaves 14 classes. Language models encode 35 symptoms before four algorithms compare smaller feature sets.
+  name_en: LEAF · Selecting symptoms for respiratory syndrome classification
 surv-huang2026-formula-ai:
   summary_en: Huang, Jiang, Hu, Ye, Liu and colleagues review the technology readiness of knowledge graphs, large language models, and high-throughput validation for developing classic TCM formulas, using metabolic syndrome as a case. They cite about 99,584 named formula entries in the second edition of the Dictionary of Traditional Chinese Medicine Formulas, and state that China’s NMPA approved 77 new TCM products in 2013–2024, fewer than ten a year on average. They place knowledge-graph work at TRL 3–6 and large language model work at TRL 1–5, and describe the three streams as uneven. This is a readiness review, not a new-drug approval or an efficacy trial. The official article page was opened in this pass.
 surv-liu2026-gscm-digital:
@@ -6591,7 +6592,7 @@ paper-pmid-38857077:
   summary_en: The authors augment a knowledge graph with neighboring entities to study interpretable decision support for tinnitus.
 paper-pmid-38698802:
   name_en: 'NB-TCM-CHM: Image dataset of the Chinese herbal medicine fruits and its application in classification through deep learning'
-  summary_en: The data paper describes 3,384 web images and 400 pharmacy photos of 20 medicinal fruit classes. Dataset v2 appeared in 2023 and the article in 2024.
+  summary_en: The paper describes 3,384 web images and 400 pharmacy photographs of 20 medicinal fruit classes. Versions 2 and 3 appeared one day apart. Matching counts alone cannot establish identical images.
 paper-pmid-38221564:
   name_en: Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine
   summary_en: The authors formulate Chinese medicine diagnosis as text generation and incorporate graph knowledge into a Transformer.
@@ -6666,7 +6667,7 @@ paper-pmid-39592902:
   summary_en: The study compares HRNet and ResNet for locating acupoints in two-dimensional hand images in a Korean medicine setting.
 paper-pmid-37442993:
   name_en: Development of a novel drug information provision system for Kampo medicine using natural language processing technology
-  summary_en: Six pharmacists and three pharmacy students supplied 900 validation questions about 33 formulations. The information matching system achieved an F1 of 0.949.
+  summary_en: Six pharmacists and three pharmacy students provided 900 questions on 33 formulations. F1 of 0.949 measures information matching. Three images and a document are listed, with no verified release of the full question set.
 paper-pmid-36642513:
   name_en: 'Machine Learning-based Models for Outpatient Prescription of Kampo Formulations: An Analysis of a Health Insurance Claims Database'
   summary_en: The authors used 2018 and 2019 insurance claims for training and testing respectively and predicted prescriptions for ten Kampo formulations.
@@ -9061,7 +9062,7 @@ paper-pmid-15762473:
 ds-nb-tcm-chm:
   name_en: NB-TCM-CHM
   title_en: NB-TCM-CHM
-  summary_en: Two sources cover the same 20 categories of medicinal fruits. Compare 3,384 web images with 400 smartphone photos from a pharmacy to test changes in capture conditions.
+  summary_en: Compare 3,384 web images with 400 pharmacy phone photos of the same 20 fruit classes. Version 2 remains the replication reference. Version 3 reports the same counts. File identity is unverified.
   orgs_en: []
 ds-chm-figshare-31136233:
   name_en: Image dataset of toxic Chinese herbal medicines
@@ -10091,3 +10092,36 @@ ds-kyoto-rb00019895:
   summary_en: Portrait inscriptions and eulogies accompany a 1687 print with a preface from the following year.
   name_en: Portrait captions and eulogies of physicians · Kyoto transcription
   title_en: Portrait captions and eulogies of physicians · Kyoto transcription
+ds-leaf-tcm-features:
+  summary_en: The paper points to one archive for subset construction, 35 symptom definitions, extraction prompts, feature tables, selection and validation. Check the 3,253 records and label mapping before comparing scores.
+  name_en: LEAF · Respiratory subset scripts and symptom features
+ds-zenodo-tcm-cases-12366:
+  summary_en: The depositor reports manual verification of 12,366 cases. JSON and CSV represent the same collection. Provenance, permissions, de-identification and review procedures still need confirmation.
+  name_en: TCM case records · Two formats for a reported 12,366 cases
+ds-zenodo-simulated-tongue:
+  summary_en: A simulated tongue-feature test set uses six syndrome labels. It can help check a classification pipeline. Patient-level performance requires independent clinical evidence.
+  name_en: Simulated tongue features · Six breast cancer syndrome labels
+ds-zenodo-decoction-pieces:
+  summary_en: The deposit lists one archive. Species coverage, sample counts, acquisition and annotation still need checking before combining this resource with other herb recognition datasets.
+  name_en: TCM decoction piece images · Zenodo deposit
+ds-cielab-analysis-code:
+  summary_en: The Python workflow compares five constitution types using tongue and facial colour features in university students. It includes internal validation, ablations and SHAP. The archive excludes images and participant records. Features and labels are available on request.
+  name_en: Five constitution types · Tongue and face colour analysis code
+ds-ieee-insomnia-654:
+  summary_en: A machine learning study organizes 654 insomnia cases from a single practitioner by patient background, diagnostic observations and treatment. The catalogue entry is verified. File availability and generalization to other settings remain open.
+  name_en: Insomnia · 654 cases from one TCM practitioner
+paper-pllm-herb-2017:
+  summary_en: PLLM learns relationships between herbs across a whole prescription, where distant ingredients can still be related. The authors compare model similarity scores with professional judgments. The task measures agreement on similarity.
+  name_en: PLLM · Learning herb similarity from whole prescriptions
+paper-osf-ec9d3:
+  summary_en: The planned scoping review maps AI applications and settings in TCM nursing. The registration defines review questions and scope. It provides no effectiveness estimates.
+  name_en: Review protocol · AI in TCM nursing
+paper-osf-pkazc:
+  summary_en: A scoping review plan for AI tongue diagnosis highlights variability in image acquisition and reproducibility. Use the record to check the intended review scope.
+  name_en: Review protocol · AI tongue diagnosis and consistency
+paper-osf-tkud5:
+  summary_en: The protocol spans tongue and sublingual images, other visual inspection, point localization, procedural video and physiological imaging. It sets out how to assess readiness for practical use.
+  name_en: Review protocol · Readiness of AI for TCM images and video
+paper-osf-dj469:
+  summary_en: The authors plan to map digitization, measurement and classification in TCM inspection. At registration, pilot searching was complete and formal screening and data charting had yet to begin.
+  name_en: Review protocol · Quantifying TCM inspection with AI

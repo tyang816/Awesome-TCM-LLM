@@ -147,7 +147,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（452）
+## 数据版本与访问（458）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -177,6 +177,7 @@
 | 2026 | 中国省级中医药卫生资源面板数据 · 文件受限 | [记录](<https://doi.org/10.5281/zenodo.23266115>) |
 | 2026 | CHM-315 · v1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.32745123>) |
 | 2026 | 有毒中药图像分类资料 · 2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.31136233.v2>) |
+| 2026 | 五种体质分类 · 舌面颜色分析代码 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25421963>) |
 | 2026 | 中医药智慧数字图书馆 · 可查目录 | [记录](<https://tsg.cintcm.cn/>) |
 | 2026 | 数字中医校书郎（CMETA） · 需登录 | [记录](<https://cmeta.lctseng.csie.org/>) |
 | 2026 | 中国哲学书电子化计划·黄帝内经 · 在线阅读 | [记录](<https://ctext.org/huangdi-neijing>) |
@@ -302,6 +303,7 @@
 | 2026 | 京都藏《松斋医话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765637>) |
 | 2026 | 京都藏《祐之医话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24766116>) |
 | 2026 | 京都藏《转翁医谭》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765922>) |
+| 2026 | LEAF · 呼吸系统病历筛选脚本与症状特征表 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22994254>) · [出处](<https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full>) |
 | 2026 | LingLanMedBench 多任务中医评测基准 · ce9d6819 · 文件可见 | [记录](<https://github.com/TCMAI-BJTU/LingLan>) · [版本](<https://huggingface.co/datasets/TCMLLM/LingLan/tree/ce9d6819df59691b20916ac18554fec46cbf761d>) · [出处](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | 灵枢症状中心上下文知识图谱 · 可在线查阅 | [记录](<https://www.tcmkg.com/>) · [出处](<https://arxiv.org/abs/2608.20402>) |
 | 2026 | Meridian Bridge 双语表 · 408 条腧穴资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24518852>) |
@@ -392,6 +394,7 @@
 | 2026 | xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain · f0ec4cbd · 文件可见 | [记录](<https://huggingface.co/datasets/xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain>) · [版本](<https://huggingface.co/datasets/xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain/tree/f0ec4cbd805c8c3ed3d928377de12e8efe7480b9>) |
 | 2026 | 古今医案云平台 · 需登录 | [记录](<https://www.yiankb.com/>) |
 | 2026 | 医宗金鉴知识三元组 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.013fv>) |
+| 2026 | 中药饮片图像集 · Zenodo 归档 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23587575>) |
 | 2026 | 赵汉青门诊处方（2025） · 10.5281/zenodo.21973162 · 核对发布页 | [记录](<https://doi.org/10.5281/zenodo.21947836>) |
 | 2026 | Zhiyu’an 中药处方风险筛查教学评测 · 1.0.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25556646>) |
 | 2026 | 中医药古籍 OCR · 10 份样本，9 个书名 · bb0be8d8 · 仅样本或子集 | [记录](<https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10>) · [版本](<https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10/tree/bb0be8d84f9177653a8f81a71744713242f8afc0>) |
@@ -449,6 +452,8 @@
 | 2025 | TongueDx 远程舌诊多标签数据集 · 需确认访问条件 | [记录](<https://github.com/tonguedx/tonguedx>) · [出处](<https://arxiv.org/abs/2501.03053>) |
 | 2025 | tw-tcm · 核对发布页 | [记录](<https://huggingface.co/datasets/minyichen/tw-tcm>) |
 | 2025 | xihao1/Traditional-Chinese-Medicine-Knowledge · 4cb67c9a · 文件可见 | [记录](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge>) · [版本](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge/tree/4cb67c9a1fa825d4d16b3c3a2e51afb69bb1f173>) |
+| 2025 | 模拟舌象特征 · 乳腺癌六种证候分类 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.17066415>) |
+| 2025 | 中医医案 · 12,366 条记录的两种格式 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.17097284>) |
 | 2025 | 中医典籍与教材文本 · 21 份 Markdown · 84d69d97 · 核对发布页 | [记录](<https://huggingface.co/datasets/wobure/zhongyi-books>) · [版本](<https://huggingface.co/datasets/wobure/zhongyi-books/tree/84d69d976aaace04456ce2cf820b49e0949b5fb2>) |
 | 2025 | ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文 3.8B、附录 3.84B） · db4874ce · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT/tree/db4874ce4e322f47432fe322c558e516c5aad71e>) |
 | 2024 | awesome_Chinese_medical_NLP · 可查目录 | [记录](<https://github.com/GanjinZero/awesome_Chinese_medical_NLP>) |
@@ -553,6 +558,7 @@
 | 2021 | SuperTCM 中药生物文化数据库 · 仅核到论文 | [记录](<https://doi.org/10.1016/j.biopha.2021.112315>) · [出处](<https://europepmc.org/article/MED/34656056>) |
 | 2021 | 中医药中英术语数据集 · V2 · 核对发布页 | [记录](<https://doi.org/10.11922/csdata.2021.0009.zh>) |
 | 2020 | 成都中医病历片段细粒度标注语料 · 向作者申请 | [记录](<https://doi.org/10.1186/s12911-020-1079-2>) |
+| 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
 | 2020 | 中医失眠医案的机器学习研究资料 · 10.21227/bws0-nm98 · 核对发布页 | [记录](<https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine>) · [出处](<https://doi.org/10.21227/bws0-nm98>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |
 | 2020 | Sowa Rigpa Materia Medica Dataset · 文件可见 | [记录](<https://doi.org/10.1016/j.dib.2020.106498>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/>) |

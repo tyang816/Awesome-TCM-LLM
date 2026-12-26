@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（104）
+## 舌像 · Tongue imaging（105）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -83,6 +83,7 @@
 | 2026 | 研究 | Zhang Z 等 2026：基于基础模型与真实世界数据的人工智能中医舌诊框架构建（JTCM） | [来源](<https://europepmc.org/articles/PMC13878438>) |
 | 2026 | 工具 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
 | 2025 | 数据 | 舌像分割和分类研究资料 | [DOI](<https://doi.org/10.5281/zenodo.15240589>) |
+| 2025 | 数据 | 模拟舌象特征 · 乳腺癌六种证候分类 | [DOI](<https://doi.org/10.5281/zenodo.17066415>) |
 | 2025 | 模型 | AttenUNet 舌体分割 | [来源](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet>) |
 | 2025 | 研究 | HPA-UNet 如何细化舌体边缘 | [DOI](<https://doi.org/10.1109/jbhi.2024.3446623>) |
 | 2025 | 研究 | 用跨模态注意力对齐舌照和文字描述 | [DOI](<https://doi.org/10.3389/fphys.2025.1580985>) |
