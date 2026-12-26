@@ -105,7 +105,7 @@
             "additionalProperties": false,
             "required": ["publication", "application_number", "date", "source"],
             "properties": {
-              "publication": {"type": "string", "pattern": "^[A-Z]{2}[A-Z]?[0-9]+[A-Z][0-9]?$"},
+              "publication": {"type": "string", "pattern": "^(?:JPWO|[A-Z]{2,3})[0-9]+[A-Z][0-9]?$"},
               "application_number": {"type": "string", "minLength": 1},
               "date": {"type": "string", "format": "date"},
               "source": {"type": "string", "format": "uri"}

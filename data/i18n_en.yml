@@ -1541,12 +1541,16 @@ ds-tonguedx:
   summary_en: The project describes 5,109 images from 4,650 people with eight attributes. Access is by request for academic research. The terms specify a warning on trained model outputs.
 pat-cn122135923:
   summary_en: Recalls case records and treatment rationales through vector and text paths, four routes in all, then a large model drafts TCM diagnosis, syndrome pattern, a Western diagnosis, and a herbal prescription. Published on 2 June 2026 and not yet granted.
+  name_en: Generating diagnostic suggestions and reference prescriptions
 pat-cn120299726:
   summary_en: Turns unstructured case records into structured knowledge, then patient, doctor, assistant, and expert agents collaborate to simulate a TCM diagnostic encounter. Published on 11 July 2025 and not yet granted.
+  name_en: Simulating TCM diagnosis with collaborating language model agents
 pat-cn120148827:
   summary_en: A pretrained large model fuses TCM syndrome knowledge with a Western pathology graph and proposes cardiovascular decisions that include Western drugs, Chinese herbal formulas, and non-drug measures. Published on 13 June 2025 and not yet granted.
+  name_en: Language model support for cardiovascular care decisions
 pat-cn120913881:
   summary_en: The proposed model uses tongue images, speech and interview text. The application and grant share a single filing.
+  name_en: Multimodal language model analysis of TCM data
 news-202512-30:
   summary_en: Guang'anmen Hospital reports that Guangyi Qizhi completed national deep-synthesis algorithm filing and describes itself as the first TCM hospital to do so.
 news-202510-30:
@@ -1565,18 +1569,25 @@ news-202601-09:
   summary_en: TCM Congbao says its Suwen content-generation algorithm was included in the 14th CAC deep-synthesis filing batch.
 pat-cn121460113:
   summary_en: LoRA-tunes a TCM language model that maps syndrome and chief complaint to a formula (published, not granted).
+  name_en: Analysing TCM records with a specialist language model
 pat-cn121562809:
   summary_en: Chunks TCM text, plans multi-hop paths on a knowledge graph, and trains a large model to generate a TCM question bank (published, not granted).
+  name_en: Generating TCM exam questions with semantic chunks and multi-hop graph paths
 pat-cn120913769:
   summary_en: The system uses BLIP-2 to encode tongue images before language generation and beverage matching. The application appeared in 2025 and the grant in 2026.
+  name_en: Recommending herbal drinks from tongue images with a multimodal model
 pat-cn122508432:
   summary_en: Sends a small sample to a TCM-tuned large model for a preliminary quality check of a TCM knowledge graph (published, not granted).
+  name_en: Assessing the quality of TCM knowledge graphs
 pat-cn119069137:
   summary_en: Uses a large model to read tongue images by constitution, symptoms, and an overall interpretation (published, not granted).
+  name_en: Analysing tongue images with a large AI model
 pat-cn119049664:
   summary_en: Converts wearable signals into TCM terms and passes them to a TCM large model (published; deemed withdrawn on 6 February 2026).
+  name_en: Tracking vitality in a TCM health management system
 pat-cn119049665:
   summary_en: A six-meridian TCM dialogue system over a body-area network and a large model (published; deemed withdrawn on 6 February 2026).
+  name_en: Six-channel pattern dialogue using a body area network
 surv-yin2025-ai-tcm:
   summary_en: Reviews AI for TCM across data mining, large language models, and multimodal fusion, aimed at multi-component herbal formulas.
 surv-liu2025-netpharm-llm:
@@ -1679,53 +1690,76 @@ ds-acukg:
   summary_en: The authors provide RDF and JSON directories, an acupoint vocabulary and the literature query. Sources include guidelines, papers and clinical trials. No blanket data licence was verified.
 pat-cn117493579:
   summary_en: An LLM extracts named entities and relations from TCM text, merges similar entities, and builds a TCM knowledge graph (published, not granted).
+  name_en: Building a TCM knowledge graph with a language model
 pat-cn118070907:
   summary_en: Synonym-augmented TCM text trains a Transformer LLM that is fine-tuned to parse customer requests and draft replies; the application was granted as CN118070907B on 2024-07-09.
+  name_en: Automating replies to TCM service enquiries
 pat-cn118098506:
   summary_en: ChatGLM3-6B is fine-tuned on labeled symptoms, points, and operations to propose acupuncture plans, which are scored by sentence similarity (published, not granted).
+  name_en: Acupuncture decision support and language model evaluation
 pat-cn118280556:
   summary_en: An LLM handles spoken inquiry while computer vision converts patient images into findings that are retrieved and fed back to the LLM for TCM decision support (published, not granted).
+  name_en: Combining computer vision and language models for TCM consultations
 pat-cn118430833:
   summary_en: Retrieval augmentation and model fine-tuning are trained together so the system can explain TCM terms and syndromes and suggest treatment from a patient query (published, not granted).
+  name_en: Mining TCM knowledge with a language model
 pat-cn117786590:
   summary_en: A language model rewrites consultation text before semantic analysis of patterns and causes. Published on 29 March 2024.
   name_en: An intelligent TCM system using an LLM as a prior
 pat-cn118899077:
   summary_en: TongueAI builds tongue- and face-image readings, multi-turn questions, and constitution-reasoning data, then instruction-tunes TongueLMM for those three tasks. Published on 8 November 2024.
+  name_en: Multimodal model for tongue examination
 pat-cn119446558:
   summary_en: A model trained on herbal and consultation data visualizes treatment options for a patient and is updated from outcome ratings. Published on 17 February 2025.
+  name_en: Generating TCM knowledge graphs from text
 pat-cn119517372:
   summary_en: A dataset built from TCM literature trains an LLM that takes a user's medical question and returns a dialogue answer. Published on 27 February 2025.
+  name_en: Answering TCM questions with a language model
 pat-cn119252469:
   summary_en: Labeled tongue images and historical records train a tongue-inquiry model used to construct an LLM for an intelligent TCM system. Published on 7 January 2025.
+  name_en: Building a language model for a TCM information system
 pat-cn119811630:
   summary_en: An LLM predicts core lesion keywords from urological TCM inquiry text and adjusts its parameters from recorded feedback. Published on 11 April 2025.
+  name_en: Predicting consultation outcomes in TCM urology
 pat-cn119811698:
   summary_en: Handwritten herbal prescriptions are OCR'd into prompts on incompatibility, dosage, and administration, which a large model scores into an overall judgment. Published on 11 April 2025.
+  name_en: Reading herbal prescriptions with OCR and a language model
 pat-cn120108651:
   summary_en: Shared knowledge domains fine-tune a chest-and-lung TCM inquiry LLM that outputs constitution and symptom parameters and recommends food-medicine formulas. Published on 5 June 2025.
+  name_en: Recommending formulas from respiratory consultation reports
 pat-cn120216657:
   summary_en: A Chinese-materia-medica knowledge base trains the pharmacovigilance RAG model PV-RAG to answer natural-language safety questions. Published on 27 June 2025.
+  name_en: Building a pharmacovigilance question answering system for herbal medicines
 pat-cn120337029:
   summary_en: Entities from multi-source herbal data are mapped to modern pharmacological indicators, then a pretrained large model is adaptively fine-tuned to classify herbs. Published on 18 July 2025.
+  name_en: Classifying Chinese medicines with a large model
 pat-cn120809097:
   summary_en: An LLM first performs TCM syndrome differentiation, then generates personalized five-tone therapy music under tonal constraints. Published on 17 October 2025.
+  name_en: Personalising music generation using five-tone theory
 pat-cn121034544:
   summary_en: A dynamically updated acupuncture knowledge graph is combined with time-series clinical features, graph attention, and reinforcement learning to differentiate syndromes and draft acupuncture plans. Published on 28 November 2025.
+  name_en: Acupuncture pattern analysis using a dynamic knowledge graph
 pat-cn121096596:
   summary_en: Tongue-image features are fused with clinical text, similar cases are retrieved, and a multimodal LLM drafts syndrome, diagnosis, herbal prescription, and reasoning. Published on 9 December 2025.
+  name_en: Multimodal language model for clinical decision support in TCM
 pat-cn121210613:
   summary_en: An acupuncture LLM answers questions from vector-retrieved knowledge snippets and, for diagnosis requests, retrieves treatment entries from an acupuncture-plan library. Published on 26 December 2025.
+  name_en: Retrieval-augmented language model for acupuncture
 pat-cn121212280:
   summary_en: An LLM extracts triples from manufacturing text under TCM term and relation constraints, then a human-cyber-physical ontology assembles a manufacturing knowledge graph. Published on 25 December 2025.
+  name_en: Connecting human, digital and physical records in herbal manufacturing
 pat-cn121393746:
   summary_en: Multi-source clinical data are quantified and cleaned, then a meridian-syndrome knowledge base and an LLM generate acupuncture plans. Published on 23 January 2026.
+  name_en: Meridian pattern analysis and acupuncture plan generation
 pat-cn122050683:
   summary_en: Herbal prescription generation is cast as multi-label classification, with graph attention and an LLM modeling drug synergy and contraindications. Published on 15 May 2026.
+  name_en: Combining graph attention and language models for herbal prescriptions
 pat-cn122245713:
   summary_en: Intent is parsed from multimodal inquiry data, then dual-path retrieval over TCM knowledge produces the consultation result (published, not granted).
+  name_en: Conducting TCM consultations with a language model
 pat-cn122364665:
   summary_en: An LLM finds candidate symptom spans in sliced classical TCM texts and maps them into a standard symptom semantic field (published, not granted).
+  name_en: Normalising symptom terms in classical Chinese medical texts
 news-202501-08:
   summary_en: On 8 January 2025, the University of Science and Technology Beijing and Henan University of Chinese Medicine released Zhang Zhongjing TCM Large Model 1.0 for syndrome differentiation, syndrome-element recommendation, classical formulas, and formula analysis.
 news-202503-13:
@@ -1939,28 +1973,40 @@ acu-chatbot-eval:
   summary_en: Compares five free chatbots (ChatGPT, Claude, Copilot, Gemini, and Perplexity) and three subscribed ones (ChatGPT, Claude, and Perplexity) on 2,528 oriental-medicine acupuncture theory items and 100 acupuncture-infection items. The median theory score was 75%, below 86% on the infection items.
 pat-cn121709160:
   summary_en: Fine-tunes Qwen-VL with tongue-diagnosis prompts so a tongue image yields structured color and coating labels plus a natural-language reading (published, not granted).
+  name_en: Vision-language analysis of tongue images
 pat-cn119941636:
   summary_en: Extracts tongue-coating and pulse features, fuses them with text by cross-modal attention, and trains a multimodal TCM large language model. Published on 6 May 2025.
+  name_en: Training and applying multimodal language models in TCM
 pat-cn121331451:
   summary_en: Takes tongue image as the main signal, adds heart rate and self-reported text, and prompts DeepSeek to write a health-status assessment (published, not granted).
+  name_en: Combining tongue images, heart rate and text in health assessments
 pat-cn120998428:
   summary_en: A formula-optimization LLM proposes a macro revision, a smaller pharmacologic model traces constituent herbs, and the two are merged into a final formula. Published on 20 November 2025 and not yet granted.
+  name_en: Coordinating large and small models to refine herbal formulas
 pat-cn122135936:
   summary_en: Encodes a case with a Chinese instruction LLM, fuses it with a dynamic TCM knowledge graph, and returns formula recommendations as answers (published, not granted).
+  name_en: Graph-based question answering for formula recommendations
 pat-cn122436116:
   summary_en: Combines a spleen-stomach school knowledge graph, vector retrieval, and an LLM for formula selection, safety checks, and prescription writing (published, not granted).
+  name_en: Analysing principles, methods, formulas and herbs in the spleen and stomach school
 pat-cn119905208:
   summary_en: Blends content-based recommendation, collaborative filtering, and an LLM reading of symptom text to rank personalized formulas (published, not granted).
+  name_en: Combining multiple information sources to recommend formulas
 pat-cn121460056:
   summary_en: An LLM maps case entities to disease and syndrome, drafts a formula, scores it, and regenerates from structured advice until the score passes.
+  name_en: AI-assisted preparation of herbal formulas
 pat-cn122531762:
   summary_en: A rule engine enumerates structured TCM features, an LLM turns them into simulated cases, and those cases fine-tune a customized prescription model.
+  name_en: Using simulated case records to train a prescription model
 pat-cn122436251:
   summary_en: The proposal aligns examination and history features in space and time. A retrieval stage precedes model reasoning and three-dimensional presentation.
+  name_en: Modelling spatial and temporal information in acupuncture reasoning
 pat-cn120674039:
   summary_en: Trains a language model on medical records so symptoms map to acupuncture points, then applies parameter tuning and policy optimization.
+  name_en: Recommending acupuncture points and obtaining the prediction model
 pat-cn121524286:
   summary_en: Builds a cardiovascular acupuncture knowledge graph and sends hits to a cloud LLM for wording; if retrieval fails, the LLM answers with a caution.
+  name_en: Acupuncture knowledge graph for cardiovascular questions
 news-202601-05:
   summary_en: Xinhua reports that on 24 December 2025 Henan's health commission showed a meridian-assisted diagnosis model and the Yuyao multimodal Shennong materia medica model for herb identification, authentication, assay, and origin tracing.
 news-202601-12:
@@ -2399,12 +2445,16 @@ ds-shutcm-rare-classics:
   summary_en: The university describes high-resolution rare-book scans, including images above 600 dpi. Campus or VPN access applies. Verify image permissions separately.
 patent-cn121281871a:
   summary_en: One agent interprets the task and another uses processing tools to organise clinical records. The workflow maps free text to fields that can be compared across records.
+  name_en: Automating clinical data processing with medical language model agents
 patent-cn121436110b:
   summary_en: Uses syndrome/symptom keyword sets, confusable tuples and contextual disambiguation to prepare pretraining text. The A publication’s timeline records the B grant on 31 July 2026; technical description here is based on A because B text was not retrieved.
+  name_en: Training a specialist TCM model with a knowledge graph
 patent-cn121436111b:
   summary_en: Organizes diagnosis through symptom chains, pattern-factor scores, logical combinations and contradiction checks. Granted 15 May 2026. The claims concern structured reasoning, not a released LLM checkpoint.
+  name_en: Training a multimodal model for TCM pattern identification
 patent-cn122599028a:
   summary_en: Combines multi-site pressure-level pulse signals, temporal rhythm encoding and constitution classification for herb/acupoint recommendations. Published 18 August 2026.
+  name_en: Four-dimensional assessment of environment, time and individual patterns
 person-li-shao:
   name_en: Shao Li
   summary_en: Professor and doctoral supervisor directing the Institute for TCM-X at Tsinghua. His work spans drug target prediction, herb combinations and the GastroTCM consultation model. See the institute for current admissions.
@@ -5872,16 +5922,20 @@ course-gzutcm-formula:
   summary_en: 'Guizhou University of Traditional Chinese Medicine offers the course Formulary Studies (Fangjixue) on the National Smart Education Platform for Higher Education, with XuetangX as the offering platform. The instructors are Zhou Jing, Hu Chenggang, Li Xiaogang, Jiang Zhibin, Cui Guoning, Yi Tengda and Qin Zhen. The platform page lists a term from 23 July 2026 to 12 January 2027 (25 weeks, currently in session), a page update date of 9 December 2026, and more than 30,000 learners. The description says the course brings typical TCM cases into the online classroom and uses them to teach the whole process of differentiating patterns, establishing treatment principles, choosing formulas and selecting herbs with TCM thinking, combining animation with instructor explanation to develop students'' ability to compose formulas. The syllabus has a general part and a specific part: the general part covers the origin and development of formulas, formulas and treatment methods, classification,
     dosage forms, decoction and administration, principles and variations of formula composition, and an appendix on ancient and modern measures; the specific part is organized by formula categories such as exterior-releasing, purgative, harmonizing, heat-clearing, summerheat-dispelling, interior-warming and exterior-interior dual-releasing formulas. This update opened the official platform course page. It is a formal university course, not the already catalogued formulary courses from Guangzhou University of Chinese Medicine, Liaoning University of Traditional Chinese Medicine, Zhejiang Chinese Medical University or Hunan University of Chinese Medicine, and no video files were downloaded.'
 patent-cn123143065a:
-  summary_en: Filed by Xiamen University; inventors Lai Zhaohong, Luo Chengjie, Cai Jiamou, He Jiezhou and Luo Zhiming. The abstract describes constructing a medical causal knowledge graph; obtaining the diagnosis and treatment information of a target subject, identifying a local causal subgraph associated with the subject and building a corresponding reasoning-evidence context; feeding the information and the evidence context into a large language model so that it performs constrained reasoning along the evidence paths and outputs initial diagnosis and treatment information; then checking the initial output for consistency, verifying the diagnostic conclusion and/or treatment plan against the causal knowledge graph, and correcting or regenerating based on the evidence context and verification result when verification fails, to obtain the target result. The abstract says the method improves
-    the logical consistency and interpretability of pattern differentiation in TCM-assisted diagnosis and treatment. The Google Patents timeline shows filing on 9 September 2026 and publication on 20 November 2026.
+  summary_en: Filed by Xiamen University; inventors Lai Zhaohong, Luo Chengjie, Cai Jiamou, He Jiezhou and Luo Zhiming. The abstract describes constructing a medical causal knowledge graph; obtaining the diagnosis and treatment information of a target subject, identifying a local causal subgraph associated with the subject and building a corresponding reasoning-evidence context; feeding the information and the evidence context into a large language model so that it performs constrained reasoning along the evidence paths and outputs initial diagnosis and treatment information; then checking the initial output for consistency, verifying the diagnostic conclusion and/or treatment plan against the causal knowledge graph, and correcting or regenerating based on the evidence context and verification result when verification fails, to obtain the target result. The abstract says the method improves the logical consistency and interpretability of pattern differentiation in TCM-assisted diagnosis and treatment. The Google
+    Patents timeline shows filing on 9 September 2026 and publication on 20 November 2026.
+  name_en: Clinical decision support with a causal knowledge graph
 patent-cn123030661a:
-  summary_en: The applicant is shown on Google Patents as Air Force Medical University; inventors Miao Cui, Kang Xiaoning, Dong Youfei, Lin Yao, Zhang Huan and Qin Songbai. The abstract places the invention in natural language processing and knowledge graphs. The system comprises data access, text preprocessing, model fusion, graph construction, data mining and application interaction layers. It receives source literature and corrects errors using historical word frequency; extracts dependency-syntax features to detect ellipsis and uses a mask matrix to block compatibility conflicts while completing semantics; unifies classifier tensor dimensions, routes extreme cases to manual review, and fuses conflicting results with dynamic weights; converts content into a graph by combining high-dimensional semantic and literal similarity; uses a frequent-pattern growth algorithm to extract rules while
-    adaptively decaying support with confidence held constant; and parses queries, checking user state before ranking and resetting auxiliary parameters to smooth cold start. The abstract says it improves text-processing accuracy and computational stability. The Google Patents timeline shows filing on 14 July 2026 and publication on 3 November 2026.
+  summary_en: The applicant is shown on Google Patents as Air Force Medical University; inventors Miao Cui, Kang Xiaoning, Dong Youfei, Lin Yao, Zhang Huan and Qin Songbai. The abstract places the invention in natural language processing and knowledge graphs. The system comprises data access, text preprocessing, model fusion, graph construction, data mining and application interaction layers. It receives source literature and corrects errors using historical word frequency; extracts dependency-syntax features to detect ellipsis and uses a mask matrix to block compatibility conflicts while completing semantics; unifies classifier tensor dimensions, routes extreme cases to manual review, and fuses conflicting results with dynamic weights; converts content into a graph by combining high-dimensional semantic and literal similarity; uses a frequent-pattern growth algorithm to extract rules while adaptively decaying support with confidence held constant; and parses queries, checking user state before ranking and resetting
+    auxiliary parameters to smooth cold start. The abstract says it improves text-processing accuracy and computational stability. The Google Patents timeline shows filing on 14 July 2026 and publication on 3 November 2026.
+  name_en: Mining TCM literature with multiple models and a knowledge graph
 patent-cn121565375b:
   summary_en: The design separates pattern identification, graph retrieval and checks for potential conflicts. It documents the proposed workflow without establishing clinical performance.
+  name_en: Recommending herbal formulas and monitoring safety with a knowledge graph
 patent-cn122245648b:
-  summary_en: The applicant is shown on Google Patents as Sichuan Futaimei Technology Co ltd; inventor Wang Gang. The abstract places the invention in artificial intelligence and smart medical information processing. It obtains medical record text, extracts natural-language terms and maps them to standard digital codes to obtain structured records; extracts triples from multiple TCM sources such as classics, clinical literature and case records, using a state-machine conflict detection mechanism to filter by pathological and medicinal-property contraindication rules, and builds and dynamically updates a TCM knowledge graph containing pattern, treatment method, formula and herb entities; converts the structured record into a context prompt, matches a pattern node in the graph as the starting point, and retrieves structured medical evidence along the reasoning chain from pattern to treatment
-    method, formula and herbs; and concatenates the evidence with the context and feeds it to a pretrained large language model to generate TCM-assisted diagnosis and treatment references. The abstract says the underlying logic of the graph constrains model generation, reducing the probability of formula-compatibility hallucinations and improving compliance and traceability. The Google Patents timeline shows filing on 22 May 2026, publication of the A document on 19 June 2026, and grant with publication of the B document on 7 August 2026,.
+  summary_en: The applicant is shown on Google Patents as Sichuan Futaimei Technology Co ltd; inventor Wang Gang. The abstract places the invention in artificial intelligence and smart medical information processing. It obtains medical record text, extracts natural-language terms and maps them to standard digital codes to obtain structured records; extracts triples from multiple TCM sources such as classics, clinical literature and case records, using a state-machine conflict detection mechanism to filter by pathological and medicinal-property contraindication rules, and builds and dynamically updates a TCM knowledge graph containing pattern, treatment method, formula and herb entities; converts the structured record into a context prompt, matches a pattern node in the graph as the starting point, and retrieves structured medical evidence along the reasoning chain from pattern to treatment method, formula and herbs; and concatenates the evidence with the context and feeds it to a pretrained large language model
+    to generate TCM-assisted diagnosis and treatment references. The abstract says the underlying logic of the graph constrains model generation, reducing the probability of formula-compatibility hallucinations and improving compliance and traceability. The Google Patents timeline shows filing on 22 May 2026, publication of the A document on 19 June 2026, and grant with publication of the B document on 7 August 2026,.
+  name_en: Combining knowledge graphs and language models for TCM consultations
 news-202510-nhsa-tcm-advantage-disease-payment:
   summary_en: The General Office of the National Healthcare Security Administration and the General Office of the National Administration of Traditional Chinese Medicine issued the Notice on Piloting Disease-Based Payment for TCM Advantageous Diseases (医保办函〔2025〕75号, dated 24 September 2025; listed in the gov.cn policy library on 10 October 2025). The notice selects about 15 provinces or prefecture-level cities for a 2–3-year pilot of disease-based payment suited to TCM, to be extended nationwide afterwards. Pilot areas must already pay under the 2.0 disease/DRG grouping scheme and use the national TCM disease and syndrome classification codes on the unified national health-insurance information platform. Content includes selecting local TCM advantageous diseases by the criteria of clear TCM advantage, clear clinical pathway, definite efficacy, controllable quality and safety, sufficient case volume and relatively stable cost; the two national agencies will publish catalogues of TCM advantageous
     diseases suitable for disease-based payment in batches. Payment standards are set from historical cost data, in principle not lower than before the pilot, and should reflect the labour value of TCM techniques. Pilot areas are to improve clinical management norms for the selected diseases and explore evaluation based on real-world health-insurance comprehensive assessment, and must report progress every December. This update opened the gov.cn policy page and its full-text attachment. The catalog previously held only the 2026 Hebei catalogue of TCM advantageous diseases, not this national pilot notice.
@@ -6010,18 +6064,25 @@ course-cpu-tcm-basics:
   summary_en: China Pharmaceutical University 《中医基础理论》 open course on Zhihuishu, mirrored on chinaooc.com.cn (Chai Chengzhi et al.); current term 21 Jul 2026 – 20 Jan 2027.
 patent-cn123219506a:
   summary_en: 'Lanzhou University application (published 4 Dec 2026): hierarchical knowledge retrieval and evidence-enhanced generation for TCM question answering.'
+  name_en: Hierarchical retrieval and evidence-based generation for TCM questions
 patent-cn123033770a:
   summary_en: 'Beijing University of Chinese Medicine application (published 3 Nov 2026): chain-structured knowledge representation of TCM classics along the disease–pulse–syndrome–treatment chain, using multi-round LLM calls.'
+  name_en: Connecting diseases, pulses, patterns and treatments in classical medical texts
 patent-cn123095420a:
   summary_en: 'Guangdong Provincial Laboratory of TCM application (published 13 Nov 2026): formula compatibility analysis via sovereign-minister-assistant-courier reasoning with a compatibility knowledge graph and an LLM.'
+  name_en: Analysing the roles of ingredients in Chinese herbal formulas
 patent-cn123161775a:
   summary_en: 'Sun Yat-sen University application (published 24 Nov 2026): TCM prescription generation with path regularization and relation-gated knowledge graph learning, with an agent calling path evidence and contraindication checks.'
+  name_en: Prescription generation using path regularisation and relation gates
 patent-cn122967898a:
   summary_en: 'South China University of Technology application (published 23 Oct 2026): acupuncture prescription generation with dual-track knowledge-graph enhanced retrieval.'
+  name_en: Dual retrieval over a knowledge graph for acupuncture prescriptions
 patent-cn122840264b:
   summary_en: A multi-turn agent updates a pattern graph with new evidence and selects follow-up questions. The event history can be replayed to see why rankings changed.
+  name_en: Building a TCM agent with a pattern knowledge graph
 patent-cn122635498a:
   summary_en: 'Qiyuan Miaohe Medical Technology application (published 25 Aug 2026): multi-agent TCM knowledge context sharing based on LangGraph and MCP.'
+  name_en: Sharing TCM context between agents with LangGraph and MCP
 surv-zengyuxiu2026-llm-tcm-technologies:
   summary_en: 'Zeng Yuxiu, Zhao Qiong, Xi Chongcheng and Feng Quansheng (Chengdu University of TCM), review in 《中国实验方剂学杂志》 2026, 32(14): 50-59, DOI 10.13422/j.cnki.syfjx.20251011: technologies used to build TCM large language models, application scenarios, and challenges in data, evaluation, interpretability, multimodal fusion and prescription recommendation.'
 surv-liujiayao2026-digital-intelligence-tcm-health:
@@ -6034,10 +6095,13 @@ course-zcmu-medical-history:
   summary_en: Zhejiang Chinese Medical University 《带你穿越中国医学史》 open course on the Zhejiang higher-education online course platform, mirrored on chinaooc.com.cn (Zheng Hong et al.); 30 videos in six modules; current term 1 Aug 2026 – 31 Jan 2027.
 patent-cn123224283a:
   summary_en: 'Zhejiang Chinese Medical University application (published 4 Dec 2026): brain–computer-interface-guided acupuncture stimulation for rehabilitation, with closed-loop parameter optimization.'
+  name_en: Brain–computer interface for acupuncture-assisted rehabilitation
 patent-cn123224429a:
   summary_en: 'Zhejiang Lover Health Science and Technology Development Co Ltd application (published 4 Dec 2026): multimodal knowledge graph completion for TCM mechanism analysis using LLM prefix adaptation.'
+  name_en: Completing multimodal knowledge graphs for mechanism analysis
 patent-cn123224398a:
   summary_en: 'Huzhou Chinese Medicine Hospital application (published 4 Dec 2026): TCM tuina manipulation data collection and intelligent assessment with a 3D digital twin.'
+  name_en: Capturing and assessing tuina techniques
 news-202612-inner-mongolia-15th-plan:
   summary_en: The Inner Mongolia Health Commission issued the 15th Five-Year Plan for High-Quality Development of Traditional Chinese (Mongolian) Medicine (issued 10 Dec 2026, document Nei Wei Zhong (Meng) Zonghe Fa [2026] No. 8). It sets 2030 goals and ten indicators, and covers service systems, integrated TCM–Western medicine, talent, inheritance and innovation, the Mongolian medicine industry, culture, digital and intelligent enablement (including an “AI + TCM” action and TCM AI datasets) and governance. Listed by NATCM local updates on 14 Dec 2026.
 surv-xiaguiyang2026-multidisciplinary-tcm-modernization:
@@ -6054,10 +6118,13 @@ course-seu-tcm-health-preservation-methods:
   summary_en: Southeast University 《中医养生方法学》 open course on XuetangX, mirrored on chinaooc.com.cn (Wang Changsong); six chapters on TCM health-preservation methods; current term 23 Jul 2026 – 12 Jan 2027.
 patent-cn123224327a:
   summary_en: 'Anhui University of Traditional Chinese Medicine application (published 4 Dec 2026): knowledge-graph and multi-agent TCM gynecology triage with emergency safety blocking.'
+  name_en: Graph-based triage with multiple agents in TCM gynaecology
 patent-cn123224298a:
   summary_en: 'Shanghai University of Traditional Chinese Medicine application (published 4 Dec 2026): multimodal recognition of combined TCM constitution types from face, tongue and inquiry data.'
+  name_en: Identifying mixed TCM constitution types
 patent-cn123223089a:
   summary_en: 'Shaanxi Qinling Qiyao Collaborative Innovation Center application (published 4 Dec 2026): 3D tongue digital model carrying color and hyperspectral reflectance information.'
+  name_en: Generating a 3D tongue model with multimodal annotations
 paper-zhaoxinyu2026-tcm-cmagent:
   summary_en: 'Zhao Xinyu, Li Jiawei and Kan Hongxing (Anhui University of Chinese Medicine), Journal of Nanjing University of Traditional Chinese Medicine 2026, 42(11): 1754-1769, DOI 10.14148/j.issn.1672-0482.2026.1754: TCM-CMagent, a multi-agent, retrieval-augmented TCM diagnosis and prescription agent system built on Qwen2.5 models.'
 rs-maning2026-mongolian-medicine-kg-llm:
@@ -6076,16 +6143,22 @@ course-jnu-diagnostics-chinese-medicine-english:
   summary_en: Jinan University English course 《Diagnostics in Chinese Medicine》 on XuetangX, mirrored on chinaooc.com.cn (Sun Li, Chen Jiaxu et al.); ten units on TCM basics and diagnostic methods; current term 24 Jul 2026 – 14 Jan 2027.
 patent-cn123244424a:
   summary_en: 'Shanghai University of Traditional Chinese Medicine application (published 8 Dec 2026): recognizing TCM “spirit” (shen) categories from eye-movement and facial-luster features in facial video.'
+  name_en: Assessing shen through eye movements in facial videos
 patent-cn123072746b:
   summary_en: 'Guangdong Provincial Hospital of Traditional Chinese Medicine granted patent (published 8 Dec 2026): coronary heart disease risk grading from inspection (wangzhen) indicators with syndrome-element interpretability.'
+  name_en: Coronary risk classification using visual examination
 patent-cn123244413a:
   summary_en: 'Sanliwu Wisdom (Beijing) Medical Technology application (published 8 Dec 2026): tongue-surface and sublingual-vein image fusion for syndrome diagnosis, improving blood-stasis pattern recognition.'
+  name_en: Processing tongue image data
 patent-cn123240287a:
   summary_en: 'Hunan Zhongzhi Micromedicine Technology application (published 8 Dec 2026): locating and correcting cross-modal conflicts among tongue, pulse and symptom evidence in TCM syndrome analysis.'
+  name_en: Locating conflicting evidence across modalities in pattern identification
 patent-cn123244386a:
   summary_en: 'Zhongzhijing Cloud Health (Hebei) AI Technology application (published 8 Dec 2026): dual-version classical-formula TCM syndrome-differentiation consultation system in the TCM large-model field, with retrieval-first hallucination control.'
+  name_en: Comparing two editions of classical formulas in consultations
 patent-cn123244192a:
   summary_en: 'Guangzhou Yujia Biotechnology application (published 8 Dec 2026): heterogeneous knowledge graph and graph neural network prediction of multi-target synergy of TCM compound formulas against tumors.'
+  name_en: Predicting interactions across multiple targets in antitumour formulas
 news-202612-qinghai-ethnic-medicine-insurance:
   summary_en: 'Qinghai Provincial Healthcare Security Administration press conference (reported 14 Dec 2026 on the Qinghai government site): 324 of 360 ethnic-medicine service items, 156 ethnic medicines and a Tibetan/Mongolian hospital-preparation insurance list are covered by medical insurance.'
 paper-panlibin2026-crm-tongue-coating-metabolites-gc:
@@ -6112,14 +6185,19 @@ course-zcmu-ai-smart-tcm:
   summary_en: Zhejiang Chinese Medical University 《人工智能与智慧中医药》 training course on Zhihuishu, listed on higher.smartedu.cn (Lai Xiaobo); six chapters on AI for TCM diagnosis, intelligent herbal manufacturing, TCM robots, clinical decision support and smart pharmacies; no course dates shown.
 patent-cn123244467a:
   summary_en: 'Yinrunkang (Shenzhen) Technology application (published 8 Dec 2026): joint TCM constitution assessment combining wearable physiological baselines with tongue, face and questionnaire data.'
+  name_en: Assessing constitution with Chinese and Western medical information
 patent-cn123243422a:
   summary_en: 'Shanghai Fourth People''s Hospital application (published 8 Dec 2026): task-driven multi-representation learning on tongue images to classify insomnia with anxiety versus insomnia.'
+  name_en: Classifying anxiety and insomnia from tongue images
 patent-cn123224338a:
   summary_en: 'Peking University application (published 4 Dec 2026): developing TCM syndrome diagnostic scales from expert questionnaires and clinical case datasets validated against a virtual gold standard.'
+  name_en: Developing a scale for TCM pattern assessment
 patent-cn123199411a:
   summary_en: 'Guangdong Provincial Laboratory of Traditional Chinese Medicine application (published 1 Dec 2026): TCM terminology normalization using a hierarchical lexicon of herb, syndrome, four-diagnosis and regulatory terms.'
+  name_en: Normalising terminology with a hierarchical lexicon
 patent-cn123198829a:
   summary_en: 'Guangdong Provincial Laboratory of Traditional Chinese Medicine application (published 1 Dec 2026): private deployment and security protection of an agent for hospital TCM preparation work, with knowledge-graph compatibility analysis.'
+  name_en: Private deployment and protection of a hospital preparations agent
 expert-natcm-advantage-specialty-nursing-indicators-2026:
   summary_en: 'NATCM General Office notice issuing the capacity assessment indicators for national TCM advantage specialties (nursing), posted 16 Dec 2026 (signed 1 Dec 2026): five first-level indicators covering specialty basis, service capacity, inheritance and team building, research, and demonstration.'
 expert-zyt-11-2026-wilson-disease-tcm:
@@ -6146,6 +6224,7 @@ course-hbtcm-acupuncture:
   summary_en: Hubei University of Chinese Medicine 《针灸学》 (acupuncture and moxibustion) open course on Zhihuishu, listed on higher.smartedu.cn (Wang Hua, Liang Fengxia et al.); current term 21 Jul 2026 – 20 Jan 2027.
 patent-cn123244515a:
   summary_en: 'Infinitus (China) and The Chinese University of Hong Kong, Shenzhen application (published 8 Dec 2026): residual-calibrated early exit and adaptive-depth inference for knowledge mining in Chinese herbal medicine (entity recognition, efficacy extraction, syndrome classification).'
+  name_en: Adaptive inference depth for herbal knowledge mining
 expert-hubei-hospital-preparation-specification-2026:
   summary_en: Hubei Medical Products Administration announcement promulgating the Hubei hospital preparation specification (2026 edition), posted 10 Dec 2026 (signed 8 Dec 2026), effective 1 Jun 2027.
 expert-hubei-tcm-hospital-preparation-filing-guide-2026:
@@ -6202,10 +6281,18 @@ surv-liuht2026-ligand-fishing-chm: 'Liu H et al., Chinese Medicine (17 Dec 2026,
 surv-jinliang2026-charcoal-drug-carbon-dots: 'Jin L et al., iMetaOmics (17 Dec 2026, OA): review of carbon dots derived from charcoal drugs as a bridge between Chinese herbal medicine and nanotheranostics.'
 surv-wangxx2026-rna-modification-networks-tcm: 'Wang X et al., Pharmacological Research 234:109804 (2026): review proposing RNA modification networks as a molecular framework for TCM systems pharmacology.'
 surv-xuhaiyu2026-tcm-digital-human: 'Xu Haiyu et al., China Journal of Chinese Materia Medica 51(16) (2026): TCM digital human as an innovation engine for TCM integrative pharmacology 2.0.'
-patent-cn123277786a: 'CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets.'
-patent-cn123277580a: 'CN123277580A (Nanjing University of Chinese Medicine, published 11 Dec 2026): TCM prescription generation method and system based on a stability-oriented denoising strategy.'
-patent-cn123277661a: 'CN123277661A (Hunan Traditional Chinese Medical College, published 11 Dec 2026): multimodal large-model TCM consultation and syndrome-differentiation decision-support system.'
-patent-cn123142873a: 'CN123142873A (Guangdong Provincial Laboratory of TCM, published 20 Nov 2026): TCM text information processing method using term mapping and term association graphs.'
+patent-cn123277786a:
+  summary_en: 'CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets.'
+  name_en: Screening formulas with pattern anchors and pharmacological targets
+patent-cn123277580a:
+  summary_en: 'CN123277580A (Nanjing University of Chinese Medicine, published 11 Dec 2026): TCM prescription generation method and system based on a stability-oriented denoising strategy.'
+  name_en: Generating TCM prescriptions using a reinforcement and harmonisation strategy
+patent-cn123277661a:
+  summary_en: 'CN123277661A (Hunan Traditional Chinese Medical College, published 11 Dec 2026): multimodal large-model TCM consultation and syndrome-differentiation decision-support system.'
+  name_en: Supporting consultation and pattern identification with a multimodal model
+patent-cn123142873a:
+  summary_en: 'CN123142873A (Guangdong Provincial Laboratory of TCM, published 20 Nov 2026): TCM text information processing method using term mapping and term association graphs.'
+  name_en: Processing text in traditional Chinese medicine
 course-njutcm-tuina-manipulation-mooc: Nanjing University of Chinese Medicine Tuina Manipulation Techniques (推拿手法学) course on China University MOOC.
 course-bucm-qigong-intro-mooc: Beijing University of Chinese Medicine Introduction to TCM Qigong course on China University MOOC.
 course-gzucm-jinsanzhen-mooc: Guangzhou University of Chinese Medicine Lingnan acupuncture school Jin's Three-Needle therapy course on China University MOOC.
@@ -6230,7 +6317,9 @@ surv-huod2026-ai-ginseng-research: Phytomedicine (2026-12-08) review summarizing
 surv-zouz2026-chm-radiation-intestinal-injury: Phytotherapy Research (2026-12-17) review on traditional Chinese herbal medicine for radiation-induced intestinal injury via the gut microbiota-metabolite-host axis.
 surv-guany2026-chm-exosome-nanovesicles-gi: Discover Nano (2026-12-11, OA) review of Chinese herbal medicine-derived exosome-like nanovesicles as emerging therapeutics for gastrointestinal diseases.
 surv-xul2026-tcm-carbon-dots-nanomedicines: Molecules (2026-12-04, OA) review on traditional Chinese medicine-derived carbon dots as self-generated nanomedicines, covering formation, mechanisms, and therapeutic applications.
-patent-wo2026124215a1: PCT patent publication WO2026124215A1 (Tsinghua University & CapitalBio Corp, published 2026-06-18) for an LLM-based TCM auxiliary diagnosis and treatment system.
+patent-wo2026124215a1:
+  summary_en: PCT patent publication WO2026124215A1 (Tsinghua University & CapitalBio Corp, published 2026-06-18) for an LLM-based TCM auxiliary diagnosis and treatment system.
+  name_en: Model-assisted TCM diagnosis and treatment
 course-hbucm-acupuncture-preventive: Hubei University of Chinese Medicine open course on Acupuncture for Preventive Medicine (Zhenjiu Zhiweibing) on SmartEDU / Zhihuishu.
 course-sxtcm-acupuncture-moxibustion-en: Shaanxi University of Chinese Medicine English-taught open course on Acupuncture and Moxibustion on SmartEDU / XuetangX.
 course-hljucm-tcm-basic-theory-ru: Heilongjiang University of Chinese Medicine Russian-taught national first-class open course on Basic Theory of TCM on SmartEDU / XuetangX.
@@ -6405,7 +6494,7 @@ survey-wang-2026-chinmed-tcm-notch-ibd:
   summary_en: Open-access review in Chinese Medicine (Nov 2026, PMC13783980) detailing how TCM modulates Notch signaling in inflammatory bowel disease from restorative inhibition to context-dependent fine-tuning.
 patent-cn123299704a:
   name_en: Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)
-  summary_en: Patent by Peking University and Beijing Boya Quanjian Intelligent Computing Technology Co., Ltd. (published Dec 15, 2026) fusing symptom/herb co-occurrence hypergraphs, bipartite interaction graphs, and herb attribute embeddings for syndrome representation and TCM recommendation.
+  summary_en: The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source.
 news-202612-lancang-mekong-tm:
   name_en: 2026 Lancang-Mekong Regional Conference on Traditional Medicine held in Phnom Penh, Cambodia
   summary_en: Xinhua reported on Dec 21, 2026 that traditional medicine experts from Lancang-Mekong countries convened in Phnom Penh to advance regional collaboration and exchange of traditional healing practices.
@@ -9529,3 +9618,111 @@ paper-pmid-38936309:
 paper-pmid-31800044:
   summary_en: One of three relation extraction corpora in this BERT-CNN study covers Chinese medical literature. The project includes processing scripts. Its TCM folder has a placeholder, and the original corpus link redirects to an unrelated site.
   name_en: A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning
+patent-cn108549639a:
+  summary_en: The method groups sentences and uses part of speech, nearby clues and term features to mark spans with a conditional random field.
+  name_en: Finding terms in medical case sentences
+patent-cn109918644b:
+  summary_en: Training combines labels from another field with unlabelled consultation text. Labelled TCM examples are used for fine-tuning.
+  name_en: Transferring entity recognition to TCM consultations
+patent-cn110032649b:
+  summary_en: A factor graph scores candidate pairs. Syntactic analysis helps determine the relation type.
+  name_en: Linking terms in TCM literature
+patent-cn110134953b:
+  summary_en: The proposal combines pretraining on cleaned classical texts with sequence labels. Edition and sentence boundaries matter when comparing results.
+  name_en: Recognising entities in classical medical texts
+patent-cn111916169b:
+  summary_en: BERT and a conditional random field locate terms in a record. A reference vocabulary helps structure the extracted text.
+  name_en: Structuring TCM health records
+patent-cn114512228b:
+  summary_en: The system compares terms from case notes with graph nodes and standardises information read from examination images.
+  name_en: Combining case notes and examination reports
+patent-cn114783618b:
+  summary_en: Training first uses hierarchical relations between medical concepts, then masked portions of four-examination notes.
+  name_en: Training with term hierarchies and examination notes
+patent-cn115409036b:
+  summary_en: The method reads formula and herb mentions alongside cues for additions, omissions, combinations and restrictions.
+  name_en: Reading changes and restrictions in historical formulas
+patent-cn115510242a:
+  summary_en: Character and word representations, dictionary entries and graph convolutions contribute to joint prediction of terms and relations.
+  name_en: Joint entity and relation extraction from case notes
+patent-cn115713083b:
+  summary_en: The first model marks the start and end of a term. A second model compares each span with class prototypes.
+  name_en: Finding spans before assigning entity types
+patent-cn116226398b:
+  summary_en: Relations extracted from text are encoded as vectors and compared to retrieve candidate concepts.
+  name_en: Retrieving TCM entities by context
+patent-cn116340544b:
+  summary_en: Entities and relations extracted from historical texts support linked views of symptom clusters, herbs and formulas.
+  name_en: Exploring historical texts through linked views
+patent-cn117151102a:
+  summary_en: The proposal aligns different names for the same concept and uses formula information to trace paths between distant mentions.
+  name_en: Tracing relations across sentences
+patent-cn118398225b:
+  summary_en: The design encodes audio and text separately before combining their features. Compare text-only and combined results separately.
+  name_en: Mining text and audio together
+patent-cn119005194b:
+  summary_en: One model finds entities from characters, related words and radicals. A second identifies relations between those entities.
+  name_en: Using radicals and related words in case records
+patent-cn119357394b:
+  summary_en: The index maps terms from records to graph concepts and keeps pointers to the original documents for retrieval.
+  name_en: Indexing electronic records by graph concepts
+patent-cn119377286a:
+  summary_en: The proposed search normalises terms from a query and matches them to structured formula records extracted from publications.
+  name_en: Retrieving formula candidates from the literature
+patent-cn119378694a:
+  summary_en: The same source material feeds dialogue training and graph construction. Questions become incomplete triples for graph lookup.
+  name_en: Connecting a TCM language model to a graph
+patent-cn119833154a:
+  summary_en: A language model identifies entities and relationships in prepared case notes for storage in a graph database.
+  name_en: Building a case graph with a language model
+patent-cn120509470b:
+  summary_en: Historical text is structured before a specialist language model identifies concepts to connect in a graph.
+  name_en: Building a searchable graph from classical texts
+patent-cn120705315a:
+  summary_en: A rewritten query searches both a knowledge graph and a case index. The retrieved material supplies context for the answer.
+  name_en: Retrieving evidence from cases and a graph
+patent-cn120878030a:
+  summary_en: The method combines records and prior knowledge in a graph and uses neighbourhood structure and direction to predict pattern labels.
+  name_en: Graph modelling of patterns in chronic disease records
+patent-cn121617638a:
+  summary_en: The design links questionnaire and tongue and pulse observations with historical pattern descriptions. Predictive performance needs separate evidence.
+  name_en: Mapping assessment records to historical patterns
+patent-cn121983330a:
+  summary_en: The method compares spelling and context to align formulas, patterns, diseases and mechanisms across texts and records.
+  name_en: Aligning formula names across sources
+patent-kr20100039099a:
+  summary_en: The Korean proposal connects questionnaire responses with meridians and acupuncture points and includes references for visual navigation.
+  name_en: Linking questionnaires to meridians and points
+patent-kr20110060087a:
+  summary_en: An ontology connects textbook patterns to symptoms. The system ranks candidates by symptom matches and diagnostic features.
+  name_en: Organising pattern descriptions from Korean textbooks
+patent-kr101249528b1:
+  summary_en: The search accepts formula names, sources, categories and ingredients. Both the application publication and grant are linked.
+  name_en: Searching Korean formulas by name and source
+patent-kr20160077674a:
+  summary_en: A server organises user information using traditional concepts such as yin, yang and the five phases to select educational content.
+  name_en: Personalising Korean medicine information
+patent-kr101852679b1:
+  summary_en: The method compares a face photographed with and without the tongue visible and uses pixel differences to locate the tongue.
+  name_en: Locating the tongue by comparing two facial images
+patent-kr102110442b1:
+  summary_en: A selected body region determines which meridians and points appear on a three-dimensional anatomical view.
+  name_en: Viewing meridians and points on a 3D body
+patent-kr102188176b1:
+  summary_en: The display combines predefined regional information and ultrasound images. Korean application and grant records are linked to the international publication.
+  name_en: Risk overlays in ultrasound images for acupuncture
+patent-kr102331795b1:
+  summary_en: The Korean filing links names from historical food and medicinal texts with modern composition records to present dietary information.
+  name_en: Organising dietary information from historical sources
+patent-kr102376173b1:
+  summary_en: The design groups passages on the same ingredient across historical food and cooking texts while retaining details about preparation and combinations.
+  name_en: Linking food and herb records across texts
+patent-kr102612471b1:
+  summary_en: The proposal compares ingredient proportions and combinations with a reference collection. The Korean and international publications share a family.
+  name_en: Comparing relative ingredient proportions in formulas
+patent-jp7807836b2:
+  summary_en: The international publication describes waveform information as input. The nearby Japanese grant 7807837 uses time-frequency images and has a different family ID.
+  name_en: Matching pulse waveforms to Kampo candidates
+patent-jp7807837b2:
+  summary_en: The proposal uses a time-frequency image of the pulse. Its Japanese title matches grant 7807836, but the application and family identifiers differ.
+  name_en: Matching pulse spectrograms to Kampo candidates

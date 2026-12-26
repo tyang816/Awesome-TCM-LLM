@@ -375,6 +375,7 @@ def emit_courses_by_org(items: list[dict], lang: str) -> list[str]:
 WIKI_NEWS = "wiki/News.md"
 WIKI_SURVEYS = "wiki/Surveys.md"
 WIKI_PATENTS = "wiki/Patents.md"
+WIKI_PATENTS_EN = "wiki/Patents_EN.md"
 WIKI_PAPERS = "wiki/Papers.md"
 WIKI_DATASETS = "wiki/Datasets.md"
 WIKI_DATASETS_EN = "wiki/Datasets_EN.md"
@@ -1317,7 +1318,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
          f"[{t('专家与规范', 'Experts and standards')}](wiki/Expert.md)", "people"),
         (t("学中医", "Learn"), f"[{t('公开课', 'Courses')} {n['courses']}](wiki/Courses.md) · "
          f"[{t('入门指南', 'Getting started')}](wiki/Getting-Started.md)", "materials"),
-        (t("追踪进展", "Updates"), f"[{t('专利', 'Patents')} {n['patents']}](wiki/Patents.md) · "
+        (t("追踪进展", "Updates"), f"[{t('专利', 'Patents')} {n['patents']}]({t(WIKI_PATENTS, WIKI_PATENTS_EN)}) · "
          f"[{t('新闻', 'News')} {n['news']}](wiki/News.md) · " + jump(3, "期刊更正", "Corrections"), "news"),
     ]
     lines = [t("| 目标 | GitHub 目录 | 官网 |", "| Task | GitHub collections | Website |"),
@@ -2047,7 +2048,7 @@ def build_patent_section(patents: list[dict], lang: str) -> list[str]:
     intro = (
         f"[查看 {len(patents)} 条专利题录和同族链接]({WIKI_PATENTS})，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。"
         if lang == "zh"
-        else f"[Browse {len(patents)} patent records and family links]({WIKI_PATENTS}) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below."
+        else f"[Browse {len(patents)} patent records and family links]({WIKI_PATENTS_EN}) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below."
     )
     lines = [title, "", intro, ""]
     lines += [format_resource_line(e, lang) for e in patents[:5]]
@@ -2454,13 +2455,13 @@ def patent_publications(item: dict) -> set[str]:
     """Include legacy links even when no structured list was supplied."""
     numbers = {item["venue"]} if item.get("venue") else set()
     for url in (item.get("links") or {}).values():
-        match = re.match(r"https://patents\.google\.com/patent/([A-Z]{2}[A-Z]?\d+[A-Z]\d?)(?:[/?#]|$)", url)
+        match = re.match(r"https://patents\.google\.com/patent/((?:JPWO|[A-Z]{2,3})\d+[A-Z]\d?)(?:[/?#]|$)", url)
         if match:
             numbers.add(match[1])
     return numbers
 
 
-def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
+def build_wiki_patents(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
     patents = buckets.get("patent") or []
     by_office = defaultdict(int)
     for item in patents:
@@ -2474,22 +2475,43 @@ def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
         linked[number[:2]] += 1
     coverage = " · ".join(f"{k} {v}" for k, v in sorted(linked.items(), key=lambda pair: (-pair[1], pair[0])))
     checked = sum(bool(x.get("patent_family_id")) for x in patents)
-    lines = [
-        "# 专利",
-        "",
-        f"共 {len(patents)} 条题录，按主文献的公开或公告年份排列。已核对 {checked} 条的同族编号，另有 {len(patents) - checked} 条待核对。",
-        "",
-        f"按主文献编号统计　{counts}",
-        "",
-        f"含同族链接可查到 {len(publications)} 个不同的文献号　{coverage}",
-        "",
-        "Publication numbers include linked family members. Search for a publication or family ID below. Each family counts once in the catalogue.",
-        "",
-        "在本页查找公开号或族号即可定位。同族链接不另计条数。WO 为国际公布。题录不代表专利有效或技术已经过临床验证。",
-        "",
-    ]
-    lines += emit_list(patents, "zh", format_resource_line)
-    return render_catalog_page(lines)
+    en = lang == "en"
+    if en:
+        patents = [apply_i18n(item, i18n or {}) for item in patents]
+        lines = [
+            "# Patents", "", "[中文](Patents.md)", "",
+            f"{len(patents)} records by year of publication or grant. "
+            f"Verified family IDs　{checked} · Awaiting verification　{len(patents) - checked}", "",
+            f"Main records　{counts}", "",
+            f"{len(publications)} publication numbers including related documents　{coverage}", "",
+            "Search by publication, application or family number. Each family counts once. "
+            "WO indicates an international publication. English headings describe the work. "
+            "Check the original documents for titles, claims and legal status.", "",
+        ]
+    else:
+        lines = [
+            "# 专利", "", "[English](Patents_EN.md) · [收录进度](Coverage.md)", "",
+            f"共 {len(patents)} 条题录，按主文献的公开或公告年份排列。已核对 {checked} 条的同族编号，另有 {len(patents) - checked} 条待核对。", "",
+            f"按主文献编号统计　{counts}", "",
+            f"含同族链接可查到 {len(publications)} 个不同的文献号　{coverage}", "",
+            "可搜索公开号、申请号或同族号。同族文献只计一项。WO 代表国际公布。标题概括技术内容，正式名称、权利要求与法律状态请查原文。", "",
+        ]
+    def patent_line(item, language):
+        # Show the actual publication numbers even for older links named “公开”.
+        links = {}
+        for key, url in (item.get("links") or {}).items():
+            match = re.match(r"https://patents\.google\.com/patent/([^/?#]+)", url or "")
+            links[match.group(1) if match else key] = url
+        line = format_resource_line(dict(item, links=links), language)
+        applications = list(dict.fromkeys(filter(None, [
+            item.get("application_number"),
+            *(m.get("application_number") for m in item.get("family_members", [])),
+        ])))
+        if applications:
+            line += (" · Application " if en else " · 申请号 ") + " / ".join(applications)
+        return line
+    lines += emit_list(patents, lang, patent_line)
+    return render_catalog_page(lines, lang)
 
 
 TERMINOLOGY_SERIES = "who-wpro-wfcms-comparison"
@@ -2651,6 +2673,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "News.md": build_wiki_news(buckets),
         "Surveys.md": build_wiki_surveys(buckets),
         "Patents.md": build_wiki_patents(buckets),
+        "Patents_EN.md": build_wiki_patents(buckets, "en", i18n),
         "Papers.md": build_wiki_papers(buckets),
         "Terminology.md": build_terminology(buckets),
         "Terminology_EN.md": build_terminology(buckets, "en"),

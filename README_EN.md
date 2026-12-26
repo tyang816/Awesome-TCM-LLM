@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,011 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,047 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 606](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 187](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 223](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 104](wiki/Topics.md#catalog-topic-2) · [Pulse signals 30](wiki/Topics.md#catalog-topic-3) · [Acupuncture 72](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
 
@@ -444,13 +444,13 @@ The full list of 134 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 187 patent records and family links](wiki/Patents.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 223 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
-- [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** Patent by Peking University and Beijing Boya Quanjian Intelligent Computing Technology Co., Ltd. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
-- [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]
-- [*CN123277661A*] **一种基于多模态大模型的中医问诊辨证辅助决策系统及方法** CN123277661A (Hunan Traditional Chinese Medical College, published 11 Dec 2026): multimodal large-model TCM consultation and syndrome-differentiation decision-support system. Family 102346346 [[Publication](https://patents.google.com/patent/CN123277661A/zh)] [[Patent family](https://patents.google.com/patent/CN123277661A/en)]
-- [*CN123277580A*] **一种基于固本调和策略的中医处方生成方法及系统** CN123277580A (Nanjing University of Chinese Medicine, published 11 Dec 2026): TCM prescription generation method and system based on a stability-oriented denoising strategy. Family 102367310 [[Publication](https://patents.google.com/patent/CN123277580A/zh)] [[Patent family](https://patents.google.com/patent/CN123277580A/en)]
-- [*CN123244413A*] **基于舌象图像的数据处理方法及装置、存储介质** Sanliwu Wisdom (Beijing) Medical Technology application (published 8 Dec 2026): tongue-surface and sublingual-vein image fusion for syndrome diagnosis, improving blood-stasis patte… [Sanliwu Wisdom Beijing Medical Technology Co ltd] Family 102238108 [[Publication](https://patents.google.com/patent/CN123244413A/zh)] [[Patent family](https://patents.google.com/patent/CN123244413A/en)]
+- [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
+- [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]
+- [*CN123277661A*] **Supporting consultation and pattern identification with a multimodal model** CN123277661A (Hunan Traditional Chinese Medical College, published 11 Dec 2026): multimodal large-model TCM consultation and syndrome-differentiation decision-support system. Family 102346346 [[Publication](https://patents.google.com/patent/CN123277661A/zh)] [[Patent family](https://patents.google.com/patent/CN123277661A/en)]
+- [*CN123277580A*] **Generating TCM prescriptions using a reinforcement and harmonisation strategy** CN123277580A (Nanjing University of Chinese Medicine, published 11 Dec 2026): TCM prescription generation method and system based on a stability-oriented denoising strategy. Family 102367310 [[Publication](https://patents.google.com/patent/CN123277580A/zh)] [[Patent family](https://patents.google.com/patent/CN123277580A/en)]
+- [*CN123244413A*] **Processing tongue image data** Sanliwu Wisdom (Beijing) Medical Technology application (published 8 Dec 2026): tongue-surface and sublingual-vein image fusion for syndrome diagnosis, improving blood-stasis patte… [Sanliwu Wisdom Beijing Medical Technology Co ltd] Family 102238108 [[Publication](https://patents.google.com/patent/CN123244413A/zh)] [[Patent family](https://patents.google.com/patent/CN123244413A/en)]
 
 
 </details>

@@ -25,6 +25,24 @@ class PatentLinkTests(unittest.TestCase):
     def test_member_must_not_reappear_as_a_primary_publication(self):
         self.assertTrue(self.check(self.record, dict(id="cn", venue="CN12345A")))
 
+    def test_japanese_republication_and_wo_have_distinct_numbers(self):
+        links = {n: "https://patents.google.com/patent/" + n + "/ja"
+                 for n in ("JPWO2023210217A1", "WO2023210217A1")}
+        item = dict(id="jp", venue="JP7807836B2", links=links)
+        self.assertEqual(build_readme.patent_publications(item), set(links) | {"JP7807836B2"})
+        self.assertTrue(self.check(item, dict(id="dup", venue="JPWO2023210217A1")))
+
+    def test_bilingual_patent_search_by_application_and_publication(self):
+        item = dict(self.record, name="舌图", year=2022, application_number="PCT/XX2021/0001")
+        original = item["links"].copy()
+        for lang in ("zh", "en"):
+            page = build_readme.build_wiki_patents(
+                {"patent": [item]}, lang, {"wo": {"name_en": "Tongue imaging"}})
+            for token in ("PCT/XX2021/0001", "CN12345A", "WO12345A1",
+                          "Tongue imaging" if lang == "en" else "舌图"):
+                self.assertIn(token, page)
+        self.assertEqual(item["links"], original)
+
     def test_incorrect_link_or_unknown_family(self):
         self.assertTrue(self.check(dict(self.record, patent_family_id=None)))
         self.assertTrue(self.check(dict(self.record, links={})))

@@ -36,6 +36,7 @@ GENERATED_FILES = (
     ROOT / "wiki" / "News.md",
     ROOT / "wiki" / "Surveys.md",
     ROOT / "wiki" / "Patents.md",
+    ROOT / "wiki" / "Patents_EN.md",
     ROOT / "wiki" / "Papers.md",
     ROOT / "wiki" / "Courses.md",
 )
@@ -326,6 +327,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "News.md": build_readme.build_wiki_news(buckets),
         ROOT / "wiki" / "Surveys.md": build_readme.build_wiki_surveys(buckets),
         ROOT / "wiki" / "Patents.md": build_readme.build_wiki_patents(buckets),
+        ROOT / "wiki" / "Patents_EN.md": build_readme.build_wiki_patents(buckets, "en", i18n),
         ROOT / "wiki" / "Papers.md": build_readme.build_wiki_papers(buckets),
         ROOT / "wiki" / "Courses.md": build_readme.build_wiki_courses(buckets),
     }
