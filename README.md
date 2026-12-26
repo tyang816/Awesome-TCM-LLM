@@ -2,11 +2,11 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,801 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**2,804 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 819](wiki/Papers.md) · [综述 227](wiki/Surveys.md) · [附代码 61](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **查论文** | [论文与工具 822](wiki/Papers.md) · [综述 227](wiki/Surveys.md) · [附代码 61](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **找数据** | [完整目录 361](wiki/Datasets.md) · [版本与访问 317](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 148](wiki/Models.md) · [中医权重入口 53](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
@@ -14,7 +14,7 @@
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 170](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 8](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 100](wiki/Topics.md#catalog-topic-2) · [脉象 30](wiki/Topics.md#catalog-topic-3) · [针灸 69](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 103](wiki/Topics.md#catalog-topic-2) · [脉象 30](wiki/Topics.md#catalog-topic-3) · [针灸 69](wiki/Topics.md#catalog-topic-4) · [安全评价 52](wiki/Topics.md#catalog-topic-5)
 
 GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。
 
@@ -86,6 +86,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <details>
 <summary>2026 · 15</summary>
 
+- [*Chinese Medicine*] **GastroTCM** 清华大学和中日友好医院等团队把消化内科资料检索与多轮问诊结合起来。论文用约 2000 万个词元微调 Llama3-8B，分别评估单轮回答和追问效果。检索模块还单独比较了缺少依据的回答。 [清华大学，中日友好医院等] [[论文](https://link.springer.com/article/10.1186/s13020-025-01295-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/)] [[DOI](https://doi.org/10.1186/s13020-025-01295-8)]
 - [*Digital Chinese Medicine*] **青囊 (QingNangTCM)** 基于 GLM-4-9B-Chat，以 P-Tuning v2 适配中医问答与临床推理；构建 100,000 条 QnTCM_Dataset 训练语料。 [河北北方学院] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.002)]
 - [*ISCTIS 2026*] **舌面多模态融合智能诊断** 舌-面多模态特征融合+LLM驱动的中医智能诊断 [厦门理工学院] [[DOI](https://doi.org/10.1109/ISCTIS70043.2026.11572361)]
 - **砭石云中医** **砭石云中医**是智慧眼基于已备案砭石多模态大模型的中医方案，用症状到方药的知识图谱支持四诊采集和辅助辨证。 [智慧眼科技] [[官网](https://www.a-eye.cn/news_list/420.html)] [[网站](https://www.a-eye.cn/news_list/356.html)]
@@ -98,7 +99,6 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - [*Digital Chinese Medicine*] **Qwen-TCM-Dia** 基于 Qwen2.5 的中医泄泻专科模型，以两阶段 LoRA 完成领域续训和思维链指令微调，连接症状、病机、治法与方药。 [首都医科大学附属北京中医医院，北京中医药大学等] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.003)]
 - [*arXiv*] **Med-Shicheng（师承）** 沿用 Tianyi 的多阶段训练思路，在 Qwen2.5-1.5B-Base 上实施续训、监督微调和 KTO，学习 5 位中医名家的经验，覆盖 7 类任务。 [南京中医药大学等] [[论文](https://arxiv.org/abs/2603.23520)] [[代码](https://github.com/NJUCM-BJUCM-TCM-AI/Med-Shicheng)]
 - [*Chinese Herbal Medicines*] **HerbWise** 面向传统草药（THM）的领域大模型，服务草药现代化与标准化 [成都中医药大学] [[DOI](https://doi.org/10.1016/j.chmed.2026.02.010)]
-- [*Chinese Medicine*] **GastroTCM** 中医消化内科大模型，基于Llama3-8B微调并结合RAG与智能体框架。Chinese Medicine 论文署名清华大学 TCM-X 与中日友好医院等 [清华大学，中日友好医院等] [[论文](https://link.springer.com/article/10.1186/s13020-025-01295-8)]
 - [*arXiv*] **DongYuan** 中西医结合脾胃病诊断LLM框架，融合中医辨证与西医诊断推理。arXiv PDF 署名河北省中医院、中科院自动化所、中科闻歌与天津大学 [河北省中医院，中国科学院自动化研究所等] [[论文](https://arxiv.org/abs/2603.28191)]
 - [*Chinese Medicine*] **DFGLM-TCM** 北京中医药大学东方医院与智谱等的中医临床系统，把通用中医知识与名医经验分模块建模后多任务协同。论文已发；代码和训练、验证数据未公开，合格研究者可向通讯作者申请。 [北京中医药大学，智谱华章] [[DOI](https://doi.org/10.1186/s13020-026-01512-y)]
 
@@ -294,17 +294,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 819 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 822 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（28）：问诊流程、多智能体
-- **多模态 / 四诊**（98）：舌、面、脉
+- **多模态 / 四诊**（99）：舌、面、脉
 - **RAG / 知识图谱**（98）：检索和医案、方剂图谱
 - **处方 / 组方**（65）：荐药、组方、药对
 - **抽取 / 编码器**（13）：NER、关系抽取、BERT 类编码器
 - **评测论文**（101）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（13）：编目、门户、可运行工具
 - **其他方法**（129）：对齐、提示、专科任务
-- **更早的工作**（274）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（276）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -342,7 +342,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 598 份人物档案，其中 264 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 598 份人物档案，其中 266 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 

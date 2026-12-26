@@ -21,7 +21,7 @@
 | 2026 | 数据 | 灵枢症状中心上下文知识图谱 | [论文](<https://arxiv.org/abs/2608.20402>) · [原站](<https://www.tcmkg.com/>) |
 | 2026 | 数据 | TCMProof 智能体推理评测与运行记录 | [DOI](<https://doi.org/10.5281/zenodo.23729476>) |
 | 2026 | 研究 | Evidence-Based TCM Visualization Diagnosis System | [论文](<https://arxiv.org/abs/2606.06869>) |
-| 2026 | 模型 | GastroTCM | [论文](<https://link.springer.com/article/10.1186/s13020-025-01295-8>) |
+| 2026 | 模型 | GastroTCM | [论文](<https://link.springer.com/article/10.1186/s13020-025-01295-8>) · [DOI](<https://doi.org/10.1186/s13020-025-01295-8>) |
 | 2026 | 研究 | KM-Agent | [论文](<https://www.mdpi.com/2076-3417/16/7/3377>) · [代码](<https://github.com/wonyung-lee/km-agent>) |
 | 2026 | 研究 | MACAT | [论文](<https://arxiv.org/abs/2606.01276>) |
 | 2026 | 研究 | MAGR-TCM：知识图谱驱动的多智能体中医妇科居家问诊与分诊模型（Lv 等） | [论文](<https://link.springer.com/article/10.1186/s13020-026-01485-y>) · [DOI](<https://doi.org/10.1186/s13020-026-01485-y>) |
@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（100）
+## 舌像 · Tongue imaging（103）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -99,6 +99,7 @@
 | 2024 | 数据 | 泰国传统医学 Tri-Dhat 舌像分类资料 | [DOI](<https://doi.org/10.5281/zenodo.12525502>) |
 | 2024 | 数据 | 手机舌照与 2 型糖尿病分组数据 | [DOI](<https://doi.org/10.17632/hyb44jf936.2>) · [原站](<https://data.mendeley.com/datasets/hyb44jf936/2>) |
 | 2024 | 模型 | ViT-384 舌象特征识别 | [来源](<https://huggingface.co/e1010101/vit-384-tongue-image>) |
+| 2024 | 研究 | Research and Development of Smartphone Tongue Imaging Technologies for Traditional Chinese Medicine Telehealth | [来源](<https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/>) |
 | 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
 | 2024 | 研究 | 舌图像特征与超声分组的对照研究 | [DOI](<https://doi.org/10.1007/s11655-023-3616-1>) |
 | 2024 | 研究 | RTC_TongueNet 在两套图像上的舌体分割对比 | [DOI](<https://doi.org/10.1177/20552076241242773>) |
@@ -134,6 +135,7 @@
 | 2021 | 研究 | 舌面瘀点的自动定位与识别 | [DOI](<https://doi.org/10.1109/embc46164.2021.9630066>) |
 | 2021 | 研究 | 日本舌诊教学图像库与在线练习系统 | [DOI](<https://doi.org/10.3389/fmedt.2021.760542>) |
 | 2021 | 综述 | 数字舌照分析的颜色、形态与纹理方法 | [DOI](<https://doi.org/10.1515/mr-2021-0018>) |
+| 2020 | 研究 | Intra-Rater and Inter-Rater Reliability of Tongue Coating Diagnosis in Traditional Chinese Medicine Using Smartphones: Quasi-Delphi Study | [DOI](<https://doi.org/10.2196/16018>) |
 | 2020 | 研究 | 同时分割舌体与分类舌照 | [DOI](<https://doi.org/10.1109/jbhi.2020.2986376>) |
 | 2020 | 研究 | 胃食管反流研究的九项舌象指标 | [DOI](<https://doi.org/10.1097/md.0000000000020471>) |
 | 2020 | 研究 | TISNet 的舌体分割与边缘误差评估 | [DOI](<https://doi.org/10.1155/2020/6029258>) |
@@ -144,6 +146,7 @@
 | 2019 | 综述 | 自动舌诊的主要图像处理环节 | [DOI](<https://doi.org/10.1016/j.imr.2018.03.001>) |
 | 2018 | 研究 | 研究方案 · 上消化道疾病的自动舌象分析 | [DOI](<https://doi.org/10.1097/md.0000000000009607>) |
 | 2018 | 研究 | 50 名专家怎样标注 300 张舌照 | [DOI](<https://doi.org/10.1155/2018/8491057>) |
+| 2017 | 研究 | Development of a mobile phone based tongue image acquisition system | [DOI](<https://doi.org/10.1109/cisp-bmei.2017.8302299>) |
 | 2017 | 研究 | 舌照分类中的整体特征提取 | [DOI](<https://doi.org/10.1155/2017/7452427>) |
 | 2017 | 研究 | 用颜色和纹理查找相似舌照 | [DOI](<https://doi.org/10.1155/2017/8064743>) |
 | 2017 | 综述 | 舌照分析如何迁移到手机端 | [DOI](<https://doi.org/10.1007/978-981-10-5717-5_5>) |

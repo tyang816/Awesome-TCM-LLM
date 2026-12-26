@@ -61,10 +61,10 @@ core-acu:
 derm-3r:
   summary_en: Resource-constrained multimodal multi-agent framework for TCM dermatology (recognition / representation / SDT agents).
 gastro-tcm:
-  summary_en: TCM gastroenterology LLM fine-tuned from Llama3-8B with RAG and agent scaffolding. Chinese Medicine paper from Tsinghua TCM-X and China-Japan Friendship Hospital et al.
+  summary_en: The team adapted Llama3-8B for TCM gastroenterology using about 20 million tokens. The paper evaluates single and multi-turn answers and tests how retrieval affects unsupported statements.
   orgs_en:
   - Tsinghua University
-  - China-Japan Friendship Hospital et al.
+  - China-Japan Friendship Hospital
 mmir-tcm:
   summary_en: A segmentation stage precedes multimodal retrieval and analysis. The project describes MedTCM and TDEU. Its release note still lists the code as forthcoming.
 qwen-tcm-dia:
@@ -198,6 +198,8 @@ chinese-llava-med:
   summary_en: Chinese medical multimodal LLM based on the LLaVA architecture, with the llava-med-zh-eval benchmark and open 7B weights.
 medchatzh:
   summary_en: The team continued pretraining Baichuan-7B on Chinese medicine books, then fine-tuned it on medical instructions and evaluated it on real consultation dialogues.
+  orgs_en:
+  - East China University of Science and Technology
 lingdan:
   summary_en: Lingdan studies TCM knowledge encoding and clinical reasoning. Its repository lists a 13B base model and a prescription-recommendation version. The chat release was not independently accessible.
   name_en: Lingdan
@@ -2386,10 +2388,9 @@ patent-cn122599028a:
   summary_en: Combines multi-site pressure-level pulse signals, temporal rhythm encoding and constitution classification for herb/acupoint recommendations. Published 18 August 2026.
 person-li-shao:
   name_en: Shao Li
-  summary_en: Professor and doctoral supervisor at Tsinghua University, and director of the Beijing Institute for TCM Interdisciplinary Research. Works on network pharmacology and AI for TCM, including cancer and other complex diseases, and recruits postdocs and professional doctoral students.
+  summary_en: Professor and doctoral supervisor directing the Institute for TCM-X at Tsinghua. His work spans drug target prediction, herb combinations and the GastroTCM consultation model. See the institute for current admissions.
   orgs_en:
-  - Department of Automation, Tsinghua University
-  - Beijing Institute for TCM Interdisciplinary Research, Tsinghua University
+  - Tsinghua University
 person-fan-xiaohui:
   name_en: Xiaohui Fan
   summary_en: Qiushi Distinguished Professor and doctoral supervisor at Zhejiang University, and vice president of Zhejiang Chinese Medical University. His TCM+X group works on AI for TCM and released TCMChat.
@@ -3228,10 +3229,9 @@ person-wang-yu-tju:
   - College of Intelligence and Computing, Tianjin University
 person-zhang-peng-thu:
   name_en: Peng Zhang
-  summary_en: Associate researcher in the Department of Automation, Tsinghua University, and deputy director of the Beijing Institute for TCM Interdisciplinary Research. Co-developed the digestive TCM model GastroTCM.
+  summary_en: Associate research professor in automation and deputy director of TCM-X at Tsinghua. Zhang studies AI for Chinese medicine, network pharmacology and early prevention of gastrointestinal cancers. He is the fifth author of GastroTCM.
   orgs_en:
-  - Department of Automation, Tsinghua University
-  - Beijing Institute for TCM Interdisciplinary Research, Tsinghua University
+  - Tsinghua University
 person-wang-guangyu:
   name_en: Guangyu Wang
   summary_en: Researcher at Beijing University of Posts and Telecommunications. Corresponding author of TCM-GPT, a domain-adaptive TCM pretraining model.
@@ -6250,7 +6250,8 @@ surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235: 'Expert Revi
 surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8: 'Journal of Separation Science (2008.06.01) TCM review: Traditional Chinese medicine and separation science.'
 paper-the-integration-of-traditional-chinese-medicine-2003-67f817bd: 'European Review (2003.05.01) TCM study: The integration of traditional Chinese medicine and Western medicine.'
 surv-metabolomics-and-traditional-chinese-medicine-2014-1fa9a2c6: 'TrAC Trends in Analytical Chemistry (2014.07.18) TCM review: Metabolomics and traditional Chinese medicine.'
-surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde: 'Chinese Journal of Natural Medicines (2013.03.01) TCM review: Traditional Chinese medicine network pharmacology: theory, methodology and application.'
+surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde:
+  summary_en: Shao Li and Bo Zhang use Qing-Luo-Yin and Liu-Wei-Di-Huang to explain how patterns in prescriptions can lead to testable hypotheses about ingredients, targets and diseases.
 surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9: 'Journal of Ethnopharmacology (2012.02.01) TCM review: Syndrome differentiation in modern research of traditional Chinese medicine.'
 paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565: 'Current Drug Metabolism (2011.11.21) TCM study: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine.'
 surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b: 'Drug Safety (2015.02.01, OA) TCM review: Safety Surveillance of Traditional Chinese Medicine: Current and Future.'
@@ -7193,7 +7194,9 @@ person-yang-mingxiao-ntu:
   summary_en: The NTU assistant professor leads the iHEALTH Lab. Topics include acupuncture, herbal medicine, digital health, AI and remote delivery of integrative care.
 person-zhang-shiping-hkbu:
   name_en: Shi Ping Zhang
-  summary_en: This associate professor studies real-world evaluation of Chinese medicine and the use of data analysis and AI in telehealth for older adults.
+  summary_en: An associate professor at HKBU, Zhang studies acupuncture and telehealth. His work includes smartphone image capture and agreement across clinicians. HKBU names him as supervisor of Zhichun Wang’s 2024 doctorate.
+  orgs_en:
+  - School of Chinese Medicine, Hong Kong Baptist University
 person-zhang-hongjie-hkbu:
   name_en: Hongjie Zhang
   summary_en: A professor in the School of Chinese Medicine, Zhang studies medicinal plant chemistry and the modernisation of Chinese medicine.
@@ -8492,3 +8495,18 @@ patent-cn121393712a:
 patent-cn121506450a:
   title_en: Combining tongue images with hand bioelectric signals
   summary_en: The terminal captures a tongue image and hand bioelectric signals. The proposed classifier combines the normalised features to classify TCM patterns.
+hkbu-mobile-tongue-imaging-2017:
+  title_en: Development of a mobile phone based tongue image acquisition system
+  summary_en: This conference paper describes a mobile phone system for acquiring tongue images. The team’s 2020 study examines how consistently clinicians interpret photographs.
+  orgs_en:
+  - Hong Kong Baptist University
+hkbu-smartphone-coating-2020:
+  title_en: 'Intra-Rater and Inter-Rater Reliability of Tongue Coating Diagnosis in Traditional Chinese Medicine Using Smartphones: Quasi-Delphi Study'
+  summary_en: Clinicians rated 24 representative photographs. Agreement across raters was moderate for coating features and lower for features such as tongue body colour. Report reliability separately for each label.
+  orgs_en:
+  - Hong Kong Baptist University
+hkbu-smartphone-telehealth-thesis-2024:
+  title_en: Research and Development of Smartphone Tongue Imaging Technologies for Traditional Chinese Medicine Telehealth
+  summary_en: Zhichun Wang studied smartphone tongue imaging for remote TCM services. HKBU lists Shi Ping Zhang as supervisor and 28 August 2024 as the award date.
+  orgs_en:
+  - Hong Kong Baptist University

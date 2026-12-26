@@ -30,3 +30,20 @@ We searched tongue imaging, acupoint localisation, pattern classification, presc
 - [CN123299704A](https://patents.google.com/patent/CN123299704A/zh) 的同族编号仍为空，保留待核对。Family ID pending.
 - [EP4381524A1](https://patents.google.com/patent/EP4381524A1/en) 的编号和中医适用范围需要再核查。[CN114564959A](https://patents.google.com/patent/CN114564959A/zh) 的通用临床文本任务暂不收录。General clinical NLP and multispectral gastroenterology records require specific evidence of a TCM task.
 - 下批查日本、韩国和欧洲的本地登记记录及后续公布。检索未穷尽。National phase records, later publications and further Japanese and Korean searches remain open. Only metadata, links and original notes are provided.
+
+## 2. 从拍摄到判读 / From capture to interpretation
+
+- `hkbu-mobile-tongue-imaging-2017` [Development of a mobile phone based tongue image acquisition system](https://doi.org/10.1109/cisp-bmei.2017.8302299)
+- `hkbu-smartphone-coating-2020` [Intra-Rater and Inter-Rater Reliability of Tongue Coating Diagnosis in Traditional Chinese Medicine Using Smartphones: Quasi-Delphi Study](https://doi.org/10.2196/16018)
+- `hkbu-smartphone-telehealth-thesis-2024` [Research and Development of Smartphone Tongue Imaging Technologies for Traditional Chinese Medicine Telehealth](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)
+
+在香港浸会大学研究库检索 smartphone tongue imaging、telehealth、Zhang 和 Wang，结合 Crossref 与 PubMed 复核会议论文、期刊论文和学位记录。只按[学校学位页](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)记录已发生的博士指导关系。团队的论文、专利、学位记录分别列出，尚未核实这些研究是否共用样本。
+
+The [JMIR paper](https://mhealth.jmir.org/2020/7/e16018/) measures agreement between raters. These results do not quantify accuracy of the patented system. The [university thesis record](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/) supports past doctoral supervision. Current student openings and later employment remain unverified.
+
+## 3. 清华团队与论文 / Tsinghua affiliations and authorship
+
+- [李梢](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm)与[张鹏](https://www.tcm-x.tsinghua.edu.cn/info/1533/2881.htm)共同署名 [GastroTCM](https://pubmed.ncbi.nlm.nih.gov/41566401/)。Crossref lists 22 January 2026 as the publication date despite 2025 in the DOI.
+- [drugCIPHER](https://pubmed.ncbi.nlm.nih.gov/20668676/)、[DMIM](https://pubmed.ncbi.nlm.nih.gov/21172056/) 和[网络药理学综述](https://pubmed.ncbi.nlm.nih.gov/23787177/)均有李梢署名。The latter two credit Bo Zhang. Only the GastroTCM paper in this set credits Peng Zhang.
+- [MedChatZH](https://pubmed.ncbi.nlm.nih.gov/38503097/) 的第一作者、题名和第一署名机构已复核。The bilingual research task guide links the paper, code, dataset and model separately.
+- 本批以题名、作者顺序、单位和标识符核对，没有用共同署名推断师生关系。Further checks include independent data releases, additional affiliations and institutional publication lists. No private contact details, restricted texts, images or case data are included.

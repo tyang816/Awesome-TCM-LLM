@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 598 份人物档案。已单列 264 份校方导师依据，其中博士生导师 152 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
+共 598 份人物档案。已单列 266 份校方导师依据，其中博士生导师 154 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 264 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 266 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@
 | 北京 | 北京同仁堂研究院 | — | [王志斌](https://zhongyao.bucm.edu.cn/szdw/sssds/zyylx_20220622164850036668/75851.htm) |
 | 北京 | 北京大学 | [屠鹏飞](https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192678.htm) · [曾克武](https://dnm.bjmu.edu.cn/szdw_20180110150803713087/trywhxyjs_20180110150803713087/192684.htm) | — |
 | 北京 | 北京科技大学 | [张德政](https://faculty.ustb.edu.cn/DezhengZhang/zh_CN/index.htm) | [谢永红](https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm) |
-| 北京 | 清华大学 | [孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/) | — |
+| 北京 | 清华大学 | [孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/) · [李梢](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm) | — |
 | 北京 | 解放军总医院 | [肖小河](https://yanjiusheng.bucm.edu.cn/docs/2026-01/f524a5d2c485489ab2be485be376a2b3.pdf#page=3) | — |
 | 天津 | 天津中医药大学 | [于志峰](https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm) · [张俊华](https://institute.tjutcm.edu.cn/info/1049/2127.htm) · [王益民](https://institute.tjutcm.edu.cn/info/1049/2124.htm) | [任海燕](https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm) · [周鹏](https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm) |
 | 天津 | 天津大学 | [王煜](https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm) · [王鑫](https://cic.tju.edu.cn/info/1114/2744.htm) | — |
@@ -70,6 +70,7 @@
 | 宁夏 | 宁夏医科大学 | — | [张文学](https://www.nxmu.edu.cn/lxy/info/1051/1123.htm) · [杨德仁](https://www.nxmu.edu.cn/lxy/info/1051/1122.htm) · [陈耀庚](https://www.nxmu.edu.cn/lxy/info/1051/1120.htm) |
 | 宁夏 | 宁夏医科大学中医学院 | [朱向东](https://www.nxmu.edu.cn/zyxy/info/1028/1630.htm) · [马科](https://www.nxmu.edu.cn/zyxy/info/1028/1625.htm) | [周波](https://www.nxmu.edu.cn/zyxy/info/1028/1627.htm) |
 | 新疆 | 新疆大学 | — | [夏静静](https://imm.xju.edu.cn/info/1059/1372.htm) |
+| 香港 | 香港浸会大学 | [Shi Ping Zhang](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/) | — |
 | 澳门 | 澳门科技大学 | [于丽丽](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [于希](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) · [伍建林](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [吴其标](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [孙志广](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [张康](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [徐友华](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李健维](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李婷](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李煜](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [杨观虎](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [梁秋语](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [武密山](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [王珏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [罗培](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [范竞](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [蒙梓棋](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [邵乐](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈卫平](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈敏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [韩子天](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [颜培宇](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [黄琛](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) | — |
 
 </details>
@@ -141,9 +142,9 @@
 
 ### 清华大学（5）
 
-- **李梢** 清华大学教授、博士生导师，北京市中医药交叉研究所所长。做网络药理学与中医药人工智能，研究肿瘤等复杂疾病的中西医防治，招收博士后和工程博士。 [清华大学自动化系，清华大学北京市中医药交叉研究所] [[主页](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm)] [[招生](https://www.tcm-x.tsinghua.edu.cn/zszp.htm)]
+- **李梢** 清华大学教授、博士生导师，北京市中医药交叉研究所所长。从 drugCIPHER 的药物靶点推断到 DMIM 的中药配伍分析，近年还参与了消化内科问诊模型 GastroTCM。招生安排请查研究所公告。 [清华大学自动化系，清华大学北京市中医药交叉研究所] [博导 · 核查 2026-12-27](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm) [[主页](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm)] [[招生](https://www.tcm-x.tsinghua.edu.cn/zszp.htm)] [[GastroTCM](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[drugCIPHER](https://pubmed.ncbi.nlm.nih.gov/20668676/)] [[DMIM](https://pubmed.ncbi.nlm.nih.gov/21172056/)] [[Review 2013](https://pubmed.ncbi.nlm.nih.gov/23787177/)]
 - **孙茂松** 清华大学计算机系长聘教授、博士生导师，人工智能研究院常务副院长。做自然语言处理与大模型，团队与固生堂合作研发中医药大模型。 [清华大学计算机系，清华大学人工智能研究院] [博导 · 核查 2026-12-26](https://nlp.csai.tsinghua.edu.cn/staff/sms/) [[主页](https://nlp.csai.tsinghua.edu.cn/staff/sms/)] [[新闻](https://www.gstzy.cn/news/detail/10/14076.html)]
-- **张鹏** 清华大学自动化系副研究员，北京市中医药交叉研究所副所长。参与中医消化模型 GastroTCM。 [清华大学自动化系，清华大学北京市中医药交叉研究所] [[主页](https://www.tcm-x.tsinghua.edu.cn/kydw.htm)]
+- **张鹏** 清华大学自动化系副研究员、北京市中医药交叉研究所副所长。研究中医药人工智能、网络药理学、胃癌等消化道肿瘤的早期防治。GastroTCM 论文第五作者。 [清华大学自动化系，清华大学北京市中医药交叉研究所] [[主页](https://www.tcm-x.tsinghua.edu.cn/kydw.htm)] [[个人页](https://www.tcm-x.tsinghua.edu.cn/info/1533/2881.htm)] [[GastroTCM](https://pubmed.ncbi.nlm.nih.gov/41566401/)]
 - **罗国安** 清华大学化学系教授。提出中医药系统对系统研究，并做中药指纹图谱。 [清华大学化学系] [[主页](https://www.chem.tsinghua.edu.cn/info/1089/1941.htm)]
 - **梁琼麟** 清华大学化学系长聘教授、博士生导师。做中药现代化、质谱多组学和器官芯片分析。 [清华大学化学系] [[主页](https://www.chem.tsinghua.edu.cn/info/1095/2735.htm)]
 
@@ -1155,7 +1156,7 @@
 - **田亮** 香港浸会大学物理系副教授。做中医药数据挖掘，以及网络药理和中药质控人工智能平台。 [香港浸会大学] [[主页](https://scholars.hkbu.edu.hk/en/persons/LIANGTIAN/)]
 - **张璐** 香港浸会大学计算机科学系副教授，研究生物医学人工智能。校方项目页介绍了团队如何将大语言模型用于中医药教育和信息查询。 [香港浸会大学] [[主页](https://research.hkbu.edu.hk/sc/1-1-1-scheme/projects)] [[大模型项目](https://research.hkbu.edu.hk/news/hkbu-professor-zhang-lu-secures-over-hkusd1-9-million-to-build-llm-powered-chinese-medicine-education-and-information-platform)]
 - **朱褔荣** 香港浸会大学教授。用近红外和人工智能鉴别中药材真伪优劣。 [香港浸会大学] [[主页](https://research.hkbu.edu.hk/sc/1-1-1-scheme/projects)]
-- **Shi Ping Zhang** 副教授，研究针灸及中医药的真实世界评价，关注如何将数据分析与人工智能用于老年人远程健康服务。 [香港浸会大学中医药学院] [[主页](https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang)]
+- **Shi Ping Zhang** 张世平，香港浸会大学中医药学院副教授，研究针灸和远程健康服务。团队先研究手机舌照怎么拍，再比较医生判读是否一致。校方记录显示，他指导了王之纯 2024 年的博士论文。 [香港浸会大学中医药学院] [博导 · 2024 年资料 · 核查 2026-12-27](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/) [[主页](https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang)] [[CISP-BMEI 2017](https://scholars.hkbu.edu.hk/en/publications/development-of-a-mobile-phone-based-tongue-image-acquisition-syst-2/)] [[JMIR 2020](https://pubmed.ncbi.nlm.nih.gov/32459647/)] [[HKBU PhD 2024](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)] [[WO2024139588A1](https://patents.google.com/patent/WO2024139588A1/en)]
 - **Hongjie Zhang** 中医药学院教授，研究药用植物化学与中药现代化。校方介绍列有团队方向和跨机构研究经历。 [香港浸会大学中医药学院] [[主页](https://endowed-professorships.hkbu.edu.hk/en/endowed-professors/professor-zhang-hongjie.html)]
 
 ### 香港中文大学（2）

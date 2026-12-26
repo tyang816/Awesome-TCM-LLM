@@ -524,7 +524,7 @@
       "name": "GastroTCM",
       "year": 2026,
       "venue": "Chinese Medicine",
-      "summary_zh": "中医消化内科大模型，基于Llama3-8B微调并结合RAG与智能体框架。Chinese Medicine 论文署名清华大学 TCM-X 与中日友好医院等",
+      "summary_zh": "清华大学和中日友好医院等团队把消化内科资料检索与多轮问诊结合起来。论文用约 2000 万个词元微调 Llama3-8B，分别评估单轮回答和追问效果。检索模块还单独比较了缺少依据的回答。",
       "orgs": [
         "清华大学",
         "中日友好医院等"
@@ -534,11 +534,38 @@
         "agent"
       ],
       "links": {
-        "论文": "https://link.springer.com/article/10.1186/s13020-025-01295-8"
+        "论文": "https://link.springer.com/article/10.1186/s13020-025-01295-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41566401/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/",
+        "DOI": "https://doi.org/10.1186/s13020-025-01295-8"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-09-13"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "person-li-shao",
+        "person-zhang-peng-thu"
+      ],
+      "first_author": "Lan Wang",
+      "license_note": "The version of record is listed as CC BY 4.0 by Crossref. Check separate permissions for data and model weights.",
+      "doi": "10.1186/s13020-025-01295-8",
+      "paper_title": "GastroTCM: a large language model assistant for gastroenterology in traditional Chinese medicine",
+      "volume": "21",
+      "article_number": "46",
+      "date": "2026.01.22",
+      "authors": [
+        "Lan Wang",
+        "Kaiqiang Tang",
+        "Zhichuan Yang",
+        "Yan Wang",
+        "Peng Zhang",
+        "Bowen Wu",
+        "Weibo Zhao",
+        "Jun Chen",
+        "Jiamin Gong",
+        "Shiyu Du",
+        "Shao Li"
+      ]
     },
     {
       "id": "mmir-tcm",
@@ -2452,7 +2479,7 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "paper_title": "MedChatZH: A tuning LLM for traditional Chinese medicine consultations",
       "doi": "10.1016/j.compbiomed.2024.108290",
       "first_author": "Yang Tan",
@@ -20569,7 +20596,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "清华大学教授、博士生导师，北京市中医药交叉研究所所长。做网络药理学与中医药人工智能，研究肿瘤等复杂疾病的中西医防治，招收博士后和工程博士。",
+      "summary_zh": "清华大学教授、博士生导师，北京市中医药交叉研究所所长。从 drugCIPHER 的药物靶点推断到 DMIM 的中药配伍分析，近年还参与了消化内科问诊模型 GastroTCM。招生安排请查研究所公告。",
       "orgs": [
         "清华大学自动化系",
         "清华大学北京市中医药交叉研究所"
@@ -20580,10 +20607,24 @@
       ],
       "links": {
         "主页": "https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm",
-        "招生": "https://www.tcm-x.tsinghua.edu.cn/zszp.htm"
+        "招生": "https://www.tcm-x.tsinghua.edu.cn/zszp.htm",
+        "GastroTCM": "https://pubmed.ncbi.nlm.nih.gov/41566401/",
+        "drugCIPHER": "https://pubmed.ncbi.nlm.nih.gov/20668676/",
+        "DMIM": "https://pubmed.ncbi.nlm.nih.gov/21172056/",
+        "Review 2013": "https://pubmed.ncbi.nlm.nih.gov/23787177/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-27",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm",
+      "supervision_checked_at": "2026-12-27",
+      "license_note": "Bibliographic record, original summary and source links only. No permission for reuse of full text or images is inferred.",
+      "related_ids": [
+        "gastro-tcm",
+        "hist-2010-drugcipher",
+        "hist-2010-herb-network",
+        "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde"
+      ]
     },
     {
       "id": "person-fan-xiaohui",
@@ -24259,7 +24300,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "清华大学自动化系副研究员，北京市中医药交叉研究所副所长。参与中医消化模型 GastroTCM。",
+      "summary_zh": "清华大学自动化系副研究员、北京市中医药交叉研究所副所长。研究中医药人工智能、网络药理学、胃癌等消化道肿瘤的早期防治。GastroTCM 论文第五作者。",
       "orgs": [
         "清华大学自动化系",
         "清华大学北京市中医药交叉研究所"
@@ -24269,10 +24310,16 @@
         "university"
       ],
       "links": {
-        "主页": "https://www.tcm-x.tsinghua.edu.cn/kydw.htm"
+        "主页": "https://www.tcm-x.tsinghua.edu.cn/kydw.htm",
+        "个人页": "https://www.tcm-x.tsinghua.edu.cn/info/1533/2881.htm",
+        "GastroTCM": "https://pubmed.ncbi.nlm.nih.gov/41566401/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic record, original summary and source links only. No permission for reuse of full text or images is inferred.",
+      "related_ids": [
+        "gastro-tcm"
+      ]
     },
     {
       "id": "person-wang-guangyu",
@@ -31266,11 +31313,22 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1371/journal.pone.0011764",
-        "论文": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011764"
+        "论文": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011764",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20668676/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2909904/"
       },
       "doi": "10.1371/journal.pone.0011764",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "person-li-shao"
+      ],
+      "first_author": "Shiwen Zhao",
+      "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
+      "authors": [
+        "Shiwen Zhao",
+        "Shao Li"
+      ]
     },
     {
       "id": "chen2025-tongue-analysis",
@@ -31465,11 +31523,25 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1186/1471-2105-11-S11-S6",
-        "论文": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-S11-S6"
+        "论文": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-S11-S6",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/21172056/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3024874/"
       },
       "doi": "10.1186/1471-2105-11-S11-S6",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "person-li-shao"
+      ],
+      "first_author": "Shao Li",
+      "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
+      "authors": [
+        "Shao Li",
+        "Bo Zhang",
+        "Duo Jiang",
+        "Yingying Wei",
+        "Ningbo Zhang"
+      ]
     },
     {
       "id": "yu2025-ais-heat-syndrome",
@@ -45251,14 +45323,23 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23787177/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2013.03.01",
       "doi": "10.1016/s1875-5364(13)60037-0",
       "venue": "Chinese Journal of Natural Medicines",
       "orgs": [
         "Tsinghua University"
       ],
-      "summary_zh": "Shao Li、Bo Zhang 等于 2013.03.01 发表在 Chinese Journal of Natural Medicines 的中医药综述论文，围绕“Traditional Chinese medicine network pharmacology: theory, methodology and application”展开系统研究与分析。"
+      "summary_zh": "李梢和 Bo Zhang 用清络饮、六味地黄丸等例子介绍网络药理学。先看如何从处方中找常见配伍，再看怎样把成分、靶点和疾病联系起来，提出可供验证的解释。",
+      "related_ids": [
+        "person-li-shao"
+      ],
+      "first_author": "Shao LI",
+      "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
+      "authors": [
+        "Shao LI",
+        "Bo ZHANG"
+      ]
     },
     {
       "id": "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
@@ -54038,17 +54119,31 @@
       ],
       "year": 2026,
       "year_basis": "校方资料核查年份，不代表任职或招生年份",
-      "summary_zh": "副教授，研究针灸及中医药的真实世界评价，关注如何将数据分析与人工智能用于老年人远程健康服务。",
+      "summary_zh": "张世平，香港浸会大学中医药学院副教授，研究针灸和远程健康服务。团队先研究手机舌照怎么拍，再比较医生判读是否一致。校方记录显示，他指导了王之纯 2024 年的博士论文。",
       "tags": [
         "researcher",
         "university"
       ],
       "links": {
-        "主页": "https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang"
+        "主页": "https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang",
+        "CISP-BMEI 2017": "https://scholars.hkbu.edu.hk/en/publications/development-of-a-mobile-phone-based-tongue-image-acquisition-syst-2/",
+        "JMIR 2020": "https://pubmed.ncbi.nlm.nih.gov/32459647/",
+        "HKBU PhD 2024": "https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/",
+        "WO2024139588A1": "https://patents.google.com/patent/WO2024139588A1/en"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
+      "verified_at": "2026-12-27",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "related_ids": [
+        "hkbu-mobile-tongue-imaging-2017",
+        "hkbu-smartphone-coating-2020",
+        "hkbu-smartphone-telehealth-thesis-2024",
+        "patent-wo2024139588a1"
+      ],
+      "supervision_level": "doctoral",
+      "supervision_source": "https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/",
+      "supervision_checked_at": "2026-12-27",
+      "supervision_source_year": 2024
     },
     {
       "id": "person-zhang-hongjie-hkbu",
@@ -64931,7 +65026,14 @@
       },
       "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "person-zhang-shiping-hkbu"
+      ],
+      "inventors": [
+        "张世平",
+        "王之纯"
+      ]
     },
     {
       "id": "patent-wo2026040716a1",
@@ -65411,6 +65513,129 @@
       "license_note": "Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.",
       "status": "published",
       "verified_at": "2026-12-27"
+    },
+    {
+      "id": "hkbu-mobile-tongue-imaging-2017",
+      "name": "Development of a mobile phone based tongue image acquisition system",
+      "type": "resource",
+      "year": 2017,
+      "venue": "CISP-BMEI",
+      "orgs": [
+        "香港浸会大学"
+      ],
+      "summary_zh": "这篇会议论文介绍用手机采集舌象的系统。读完可以接着看团队 2020 年的研究，了解不同医生看同一张照片时，哪些特征容易达成一致。",
+      "tags": [
+        "multimodal",
+        "tongue"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/cisp-bmei.2017.8302299",
+        "HKBU": "https://scholars.hkbu.edu.hk/en/publications/development-of-a-mobile-phone-based-tongue-image-acquisition-syst-2/"
+      },
+      "doi": "10.1109/cisp-bmei.2017.8302299",
+      "first_author": "Robert Parcus",
+      "related_ids": [
+        "person-zhang-shiping-hkbu",
+        "hkbu-smartphone-coating-2020"
+      ],
+      "license_note": "Bibliographic record, original summary and source links only. No permission for reuse of full text or images is inferred.",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "authors": [
+        "Robert Parcus",
+        "Kin Long Chow",
+        "Hai Long Zhu",
+        "Qin Yu",
+        "Shi Ping Zhang"
+      ]
+    },
+    {
+      "id": "hkbu-smartphone-coating-2020",
+      "name": "Intra-Rater and Inter-Rater Reliability of Tongue Coating Diagnosis in Traditional Chinese Medicine Using Smartphones: Quasi-Delphi Study",
+      "type": "resource",
+      "year": 2020,
+      "venue": "JMIR mHealth and uHealth",
+      "orgs": [
+        "香港浸会大学"
+      ],
+      "summary_zh": "同一张舌照，不同医生看法一致吗？研究用 24 张代表性图片检验一致性。舌苔特征的评定者间一致性为中等，舌体颜色等特征较低。标注数据时应分项报告。",
+      "tags": [
+        "multimodal",
+        "tongue"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2196/16018",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32459647/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7380897/",
+        "JMIR": "https://mhealth.jmir.org/2020/7/e16018/"
+      },
+      "doi": "10.2196/16018",
+      "date": "2020.07.09",
+      "first_author": "Zhi Chun Wang",
+      "volume": "8",
+      "article_number": "e16018",
+      "related_ids": [
+        "person-zhang-shiping-hkbu",
+        "hkbu-mobile-tongue-imaging-2017"
+      ],
+      "license_note": "Europe PMC lists CC BY for this article. Check image and third-party rights separately. Only metadata and an original note are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "authors": [
+        "Zhi Chun Wang",
+        "Shi Ping Zhang",
+        "Pong Chi Yuen",
+        "Kam Wa Chan",
+        "Yi Yi Chan",
+        "Chun Hoi Cheung",
+        "Chi Ho Chow",
+        "Ka Kit Chua",
+        "Jun Hu",
+        "Zhichao Hu",
+        "Beini Lao",
+        "Chun Chuen Leung",
+        "Hong Li",
+        "Linda Zhong",
+        "Xusheng Liu",
+        "Yulong Liu",
+        "Zhenjie Liu",
+        "Xin Lun",
+        "Wei Mo",
+        "Sheung Yuen Siu",
+        "Zhoujian Xiong",
+        "Wing Fai Yeung",
+        "Run Yun Zhang",
+        "Xuebin Zhang"
+      ]
+    },
+    {
+      "id": "hkbu-smartphone-telehealth-thesis-2024",
+      "name": "Research and Development of Smartphone Tongue Imaging Technologies for Traditional Chinese Medicine Telehealth",
+      "type": "resource",
+      "year": 2024,
+      "venue": "HKBU doctoral thesis",
+      "orgs": [
+        "香港浸会大学"
+      ],
+      "summary_zh": "王之纯的博士论文研究如何用智能手机采集舌象，用于远程中医服务。校方记载导师为张世平，授予学位日期为 2024 年 8 月 28 日。",
+      "tags": [
+        "multimodal",
+        "tongue"
+      ],
+      "links": {
+        "HKBU": "https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/"
+      },
+      "first_author": "Zhichun Wang",
+      "degree_awarded": "2024-08-28",
+      "related_ids": [
+        "person-zhang-shiping-hkbu"
+      ],
+      "license_note": "Bibliographic record, original summary and source links only. No permission for reuse of full text or images is inferred.",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "authors": [
+        "Zhichun Wang"
+      ]
     }
   ]
 }
