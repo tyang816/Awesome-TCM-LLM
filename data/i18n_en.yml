@@ -1314,16 +1314,16 @@ ds-tcmid:
   summary_en: East China Normal University's database of formulas, herbs, ingredients, and targets. The data and the paper are on Zenodo and in Nucleic Acids Research. It is a different database from NUS TCM-ID. megabionet.org/tcmid timed out on this check.
 ds-tcm-id:
   title_en: TCM-ID
-  summary_en: NUS BIDD formula–herb–ingredient–target resource covering pharmacopoeia, classical, and CFDA-approved prescriptions; not the same database as TCMID 2.0.
+  summary_en: TCM-ID connects formulas, herbs, constituents and targets. It is distinct from TCMID 2.0. Consult the 2020 correction alongside the 2006 article.
 ds-etcm:
   title_en: ETCM 2.0
   summary_en: Encyclopedia of TCM formulas, patent drugs, materia medica, and ingredients with target prediction and multi-scale networks; v1 site remains online.
 ds-herb:
   title_en: HERB 2.0
-  summary_en: Evidence-centered TCM resource integrating clinical trials, meta-analyses, high-throughput experiments, literature, and a knowledge graph.
+  summary_en: The first HERB release linked high-throughput experiments and publications. Version 2.0 adds clinical trials and meta-analyses. Check the evidence type behind each association.
 ds-symmap:
   title_en: SymMap 2.0
-  summary_en: Maps among herbs, TCM symptoms, modern symptoms, ingredients, targets, and diseases. The site is now version 2.0, updated with the 2020 Chinese Pharmacopoeia, and the relationship tables can be downloaded. The footer is dated 2022.
+  summary_en: SymMap links symptom terms from two medical vocabularies with herbs, ingredients, targets and diseases. Read the original mapping paper and record the version of any tables used from the 2.0 site.
 ds-batman-tcm:
   title_en: BATMAN-TCM 2.0
   summary_en: Known and predicted TCM ingredient–target protein interactions, with greatly expanded TTI coverage and target-to-ingredient search.
@@ -1353,7 +1353,7 @@ ds-itcm:
   summary_en: Integrated formula/herb/ingredient/target platform plus 1,488 pharmacotranscriptomic profiles for 496 TCM ingredients (expression data also on Synapse).
 ds-dcabm-tcm:
   title_en: DCABM-TCM
-  summary_en: Literature-mined blood constituents and metabolites of TCM prescriptions and herbs, with experimental detection conditions (~1,816 structured absorbed constituents).
+  summary_en: DCABM-TCM connects prescriptions and herbs to constituents detected in blood, metabolites and detection conditions reported in the literature. Compare sample and assay conditions before pooling records.
 ds-cmaup:
   title_en: CMAUP
   summary_en: BIDD landscape of multi-target activities, pathways, and diseases for useful plants including TCM herbs; 2024 update, downloadable from the official site.
@@ -1443,7 +1443,7 @@ ds-sofda:
 ds-bencaodian:
   summary_en: Bilingual TCM seed data from the Bencao Dian editorial group, released under CC BY-SA 4.0 as directly downloadable JSON. Version 1, generated on 17 April 2026, lists 365 herb records, 112 formulas, 84 patterns, and 208 acupoints, plus meridians, tongue and pulse entries, and a relation graph. A coverage note on the same page says 335 of about 530 standard materia medica items are included. This is an editorial vocabulary, not a national standard.
 ds-tcmpg:
-  summary_en: Traditional Chinese medicine plant-genome database maintained by Chengdu University of Traditional Chinese Medicine and collaborators. The current homepage lists 274 plants, 324 genomes, 414 herbs, and 13,809 ingredients, with BLAST, JBrowse, and other tools. A 2024 paper describes the 2.0 upgrade. The site is open for browsing and analysis; a full packaged dump was not verified.
+  summary_en: The first TCMPG paper reports 160 plants and 195 genomes. When comparing with the expanded 2.0 release, keep plant species, genome assemblies and medicinal entries separate.
 ds-tcmssd:
   summary_en: Syndrome-standardization database reported by authors at Zhejiang Chinese Medical University. The paper reports 624 syndromes, 133,518 prescriptions, 8,073 diseases, 8,259 herbs, 43,413 ingredients, and 17,602 targets. The site opens and its front-end script contains syndrome and TCMSSD content; without JavaScript the page is empty. No full-database download entry was found.
 ds-hkbu-cmmid:
@@ -6820,3 +6820,36 @@ paper-pmid-27145869:
 paper-pmid-28418441:
   name_en: An integrated anti-arrhythmic target network of compound Chinese medicine Wenxin Keli revealed by combined machine learning and molecular pathway analysis
   summary_en: The study combines predicted compound–target associations with pathway information to prioritize hypotheses about Wenxin Keli. Consult the journal correction alongside the original article.
+paper-pmid-37290179:
+  name_en: A MS-feature-based medicinal plant database-driven strategy for ingredient identification of Chinese medicine prescriptions
+  summary_en: The authors built a reference library of stable ions from 61 medicinal herbs and searched it against spectra from compound preparations.
+paper-pmid-36896476:
+  name_en: 'IGTCM: An integrative genome database of traditional Chinese medicine plants'
+  summary_en: IGTCM connects plant, medicinal and constituent records. The original publication counts 83 annotated genomes and constituent records for 68 herbs, two different units.
+paper-pmid-35300014:
+  name_en: A Database on Mycorrhizal Traits of Chinese Medicinal Plants
+  summary_en: The database records mycorrhizal status and type for medicinal plants. Distinguish missing reports from explicit absence when counting species.
+paper-pmid-35873634:
+  name_en: Construction of a Meta-Evidence Prototype Database of Traditional Chinese Medicine Splenogastric Diseases and Its Application in an Automatic Meta-Analysis System
+  summary_en: The MED-TCMSD prototype converts information from 405 randomized trials into structured records for an automated meta-analysis system. The paper describes quality checks between extraction and pooling.
+paper-pmid-36587232:
+  name_en: 'TCMSID: a simplified integrated database for drug discovery from traditional chinese medicine'
+  summary_en: The initial release covers 499 herbs, 20,015 ingredients and 3,270 targets. It explains how representative ingredients are selected, which matters when comparing databases.
+ds-chinese-medicinal-blossoms:
+  name_en: Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network
+  summary_en: Version 2 splits 1,716 originals from 12 flower classes into 80% training, 10% validation and 10% test. Training and validation images were augmented. Check rights to the original web images separately.
+paper-pmid-33611792:
+  name_en: 'The Chang Gung Research Database: Multi-institutional real-world data source for traditional Chinese medicine in Taiwan'
+  summary_en: The study compares people using Chinese medicine in a hospital network and a national insurance database across age, sex and 15 health conditions. It discusses selection bias. This is a paper record only.
+paper-pmid-26226774:
+  name_en: Construction of traditional Chinese medicine resources information spatial database
+  summary_en: Using licorice records from the third national survey of Chinese medicine resources, the paper describes spatial indexing and regional analysis.
+paper-pmid-17222283:
+  name_en: A database on treating drug addiction with traditional Chinese medicine
+  summary_en: The authors combined electronic and manual searches to build a historical database of studies on Chinese medicine and addiction. The paper describes how records were organized for analysis.
+surv-pmid-12126187:
+  name_en: Development of a Chinese herbal medicine toxicology database
+  summary_en: This early review covers the extraction, translation and checking of published adverse reaction reports and how evidence quality informed the database design.
+paper-pmid-11277710:
+  name_en: Traditional Chinese medicine database and application on the Web
+  summary_en: This 2001 paper describes a web interface for querying and displaying Chinese medicine records, with three application examples. It documents an early stage of digital resource design.

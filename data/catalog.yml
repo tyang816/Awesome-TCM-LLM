@@ -4608,13 +4608,16 @@ items:
   year: 2006
   section: 中药组方 / 提取物
   title_zh: TCM-ID 中医药信息数据库（NUS BIDD）
-  summary_zh: 新加坡BIDD维护的方剂–药材–成分–靶点库，含药典/经典方与CFDA批准方；与TCMID 2.0不是同一资源
+  summary_zh: 新加坡团队整理的 TCM-ID 连接方剂、药材、成分和靶点。它与 TCMID 2.0 是两个数据库。阅读 2006 年原文时请一并查看 2020 年更正。
   tags:
   - corpus
   links:
     网站: https://www.bidd.group/TCMID/
+    论文: https://doi.org/10.1038/sj.bjp.0706945
+    更正: https://doi.org/10.1111/bph.15297
   status: published
-  verified_at: '2026-09-12'
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
 - id: ds-etcm
   name: ETCM 2.0
   type: dataset
@@ -4648,7 +4651,7 @@ items:
   - 广州中医药大学
   section: 中药组方 / 提取物
   title_zh: HERB 2.0 本草组鉴
-  summary_zh: 整合临床试验、荟萃分析、高通量实验与文献的中药证据库，并提供实体关系知识图谱
+  summary_zh: 初版从高通量实验和文献建立关联，2.0 版加入临床试验与荟萃分析。查一条关系时，先看它来自实验、文献还是临床研究。
   tags:
   - corpus
   - kg
@@ -4656,15 +4659,17 @@ items:
     网站: http://herb.ac.cn/v2
     论文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11701625/
     DOI: https://doi.org/10.1093/nar/gkae1037
+    HERB v1: https://doi.org/10.1093/nar/gkaa1063
   status: published
-  verified_at: '2026-09-12'
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and code terms separately.
 - id: ds-symmap
   name: SymMap 2.0
   type: dataset
   year: 2022
   section: 中药组方 / 提取物
   title_zh: SymMap 2.0 症状映射中医药数据库
-  summary_zh: 草药、中医症状、西医症状、成分、靶点和疾病的整合库。网站现为 2.0，按《中国药典》2020 年版补充，关系表可以下载。页脚署 2022 年。
+  summary_zh: SymMap 连接中医症状、现代医学症状、草药、成分、靶点和疾病。原论文便于理解术语映射。下载 2.0 版关系表时另记数据版本。
   tags:
   - corpus
   - kg
@@ -4672,8 +4677,10 @@ items:
     网站: http://www.symmap.org/
     数据: http://www.symmap.org/download/
     论文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6323958/
+    DOI: https://doi.org/10.1093/nar/gky1021
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and code terms separately.
 - id: ds-batman-tcm
   name: BATMAN-TCM 2.0
   type: dataset
@@ -4855,14 +4862,16 @@ items:
   year: 2023
   section: 中药组方 / 提取物
   title_zh: DCABM-TCM 中药入血成分与代谢物库
-  summary_zh: 文献挖掘的方剂/草药入血原型与代谢物及其检测条件（约1816个有结构入血成分）
+  summary_zh: DCABM-TCM 从论文中整理方剂、药材、入血成分与代谢物，并记录检测条件。比较研究前要核对样品与检测方法。
   tags:
   - corpus
   links:
     网站: http://bionet.ncpsb.org.cn/dcabm-tcm/
     论文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10428213/
+    DOI: https://doi.org/10.1021/acs.jcim.3c00365
   status: published
-  verified_at: '2026-09-12'
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately.
 - id: ds-cmaup
   name: CMAUP
   type: dataset
@@ -7210,19 +7219,21 @@ items:
   venue: Medicinal Plant Biology
   doi: 10.48130/mpb-0024-0004
   title_zh: 中药植物基因组数据库 2.0
-  summary_zh: 成都中医药大学等维护的中药植物基因组库。现行首页写明274种植物、324个基因组、414味药材和13809个成分，并提供 BLAST、JBrowse 等工具。2024年论文描述 2.0 升级。站点可浏览和分析；本次未核到整库打包下载。
+  summary_zh: 初版论文报告 160 种植物和 195 份基因组。2.0 版范围扩大，使用时要区分植物种数、基因组份数和药材条目数。
   tags:
   - dataset
   - herbal
   links:
     网站: https://cbcb.cdutcm.edu.cn/TCMPG2/
     DOI: https://doi.org/10.48130/mpb-0024-0004
+    TCMPG v1: https://doi.org/10.1093/hr/uhac060
   orgs:
   - 成都中医药大学
   - 华北理工大学
   - 贵州医科大学
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
 - id: ds-tcmssd
   name: TCMSSD
   type: dataset
@@ -36680,3 +36691,205 @@ items:
   status: published
   verified_at: '2026-12-26'
   license_note: Metadata only for the article. RSC lists CC BY 3.0 for the correction.
+- id: paper-pmid-37290179
+  name: A MS-feature-based medicinal plant database-driven strategy for ingredient identification of Chinese medicine prescriptions
+  title_zh: 从复方质谱里辨认药材的检索方法
+  type: resource
+  year: 2023
+  venue: J Pharm Biomed Anal
+  doi: 10.1016/j.jpba.2023.115482
+  summary_zh: 作者先用 61 味常见中药建立特征离子库，再让程序检索复方质谱。论文可以帮助读者区分建库样本和待识别样本。
+  tags:
+  - herbal
+  - retrieval
+  links:
+    DOI: https://doi.org/10.1016/j.jpba.2023.115482
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37290179/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: paper-pmid-36896476
+  name: 'IGTCM: An integrative genome database of traditional Chinese medicine plants'
+  title_zh: IGTCM 药用植物基因组与成分资料
+  type: resource
+  year: 2023
+  venue: Plant Genome
+  doi: 10.1002/tpg2.20317
+  summary_zh: 论文介绍怎样把植物、药材和成分信息关联起来。原版收集了 83 份带注释的基因组，另有 68 味药材的成分记录，两个数字的统计对象不同。
+  tags:
+  - herbal
+  - database
+  links:
+    DOI: https://doi.org/10.1002/tpg2.20317
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36896476/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-35300014
+  name: A Database on Mycorrhizal Traits of Chinese Medicinal Plants
+  title_zh: 药用植物与菌根关系数据库
+  type: resource
+  year: 2022
+  venue: Front Plant Sci
+  doi: 10.3389/fpls.2022.840343
+  summary_zh: 资料按植物物种记录是否形成菌根以及菌根类型。做物种统计时，要把“没有查到记录”和“明确没有共生关系”分开。
+  tags:
+  - herbal
+  - database
+  - history
+  links:
+    DOI: https://doi.org/10.3389/fpls.2022.840343
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35300014/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-35873634
+  name: Construction of a Meta-Evidence Prototype Database of Traditional Chinese Medicine Splenogastric Diseases and Its Application in an Automatic Meta-Analysis System
+  title_zh: 中医脾胃病试验怎样整理成可汇总的证据
+  type: resource
+  year: 2022
+  venue: Evid Based Complement Alternat Med
+  doi: 10.1155/2022/6933523
+  summary_zh: 研究把 405 项随机试验的资料整理成结构化记录，并测试能否用这些记录自动生成荟萃分析。适合了解文献抽取后还需哪些质量检查。
+  tags:
+  - extraction
+  - evidence
+  - history
+  links:
+    DOI: https://doi.org/10.1155/2022/6933523
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35873634/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-36587232
+  name: 'TCMSID: a simplified integrated database for drug discovery from traditional chinese medicine'
+  title_zh: TCMSID 中药、成分与靶点数据库
+  type: resource
+  year: 2022
+  venue: J Cheminform
+  doi: 10.1186/s13321-022-00670-z
+  summary_zh: 初版整理 499 味药、20,015 个成分和 3,270 个靶点。论文解释如何挑出代表性成分，适合比较不同数据库对同一药材的收录差异。
+  tags:
+  - herbal
+  - database
+  - history
+  links:
+    DOI: https://doi.org/10.1186/s13321-022-00670-z
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36587232/
+    网站: https://tcm.scbdd.com/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: ds-chinese-medicinal-blossoms
+  name: Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network
+  title_zh: 12 类药用花卉图像分类数据
+  type: dataset
+  year: 2021
+  venue: Data Brief
+  doi: 10.17632/r3z6vp396m.2
+  summary_zh: 第 2 版有 1,716 张原图，按 8∶1∶1 划分训练、验证和测试集。发布方对训练和验证图像做了增强。原图来自网络检索，复用前还要核对图片权利。
+  tags:
+  - herbal
+  - multimodal
+  - classification
+  links:
+    DOI: https://doi.org/10.17632/r3z6vp396m.2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34926737/
+    Mendeley Data v2: https://data.mendeley.com/datasets/r3z6vp396m/2
+    论文: https://doi.org/10.1016/j.dib.2021.107655
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Mendeley Data v2 lists CC BY 4.0. The underlying web images may have separate terms.
+  section: 公开资料整理
+  access: check-provider
+  version: '2'
+- id: paper-pmid-33611792
+  name: 'The Chang Gung Research Database: Multi-institutional real-world data source for traditional Chinese medicine in Taiwan'
+  title_zh: 长庚研究数据库能代表哪些中医就诊人群
+  type: resource
+  year: 2021
+  venue: Pharmacoepidemiol Drug Saf
+  doi: 10.1002/pds.5208
+  summary_zh: 研究比较长庚多院区病历与台湾健保资料中的中医就诊人群，按年龄、性别和 15 类健康状况检查差异，讨论选择偏差。这里只列研究论文。
+  tags:
+  - clinical
+  - database
+  - history
+  links:
+    DOI: https://doi.org/10.1002/pds.5208
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33611792/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: paper-pmid-26226774
+  name: Construction of traditional Chinese medicine resources information spatial database
+  title_zh: 中药资源普查如何建立空间数据库
+  type: resource
+  year: 2015
+  venue: Zhongguo Zhong Yao Za Zhi
+  doi: 10.4268/cjcmm20150643
+  summary_zh: 作者用第三次全国中药资源普查中的甘草记录，说明药材记录怎样与地理位置关联，以及怎样用空间数据库开展区域分析。
+  tags:
+  - herbal
+  - database
+  - history
+  links:
+    DOI: https://doi.org/10.4268/cjcmm20150643
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26226774/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: paper-pmid-17222283
+  name: A database on treating drug addiction with traditional Chinese medicine
+  title_zh: 中医药戒毒研究的早期文献数据库
+  type: resource
+  year: 2007
+  venue: Addiction
+  doi: 10.1111/j.1360-0443.2006.01660.x
+  summary_zh: 作者结合电子检索与手工查找，把研究文献整理成可以按年份和研究特点查询的数据库。这篇论文记录早期文献整理方法。
+  tags:
+  - literature
+  - database
+  - history
+  links:
+    DOI: https://doi.org/10.1111/j.1360-0443.2006.01660.x
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17222283/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: surv-pmid-12126187
+  name: Development of a Chinese herbal medicine toxicology database
+  title_zh: 中药毒性资料如何分级与检索
+  type: survey
+  year: 2002
+  venue: J Toxicol Clin Toxicol
+  doi: 10.1081/clt-120004404
+  summary_zh: 这篇早期综述说明如何从文献提取、翻译和复核不良反应信息，并按证据质量等因素分级。适合研究安全信息库的字段设计。
+  tags:
+  - herbal
+  - safety
+  - history
+  links:
+    DOI: https://doi.org/10.1081/clt-120004404
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12126187/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: paper-pmid-11277710
+  name: Traditional Chinese medicine database and application on the Web
+  title_zh: 中医药数据库早期网页检索系统
+  type: resource
+  year: 2001
+  venue: J Chem Inf Comput Sci
+  doi: 10.1021/ci0003101
+  summary_zh: 2001 年的论文介绍了网页端如何检索中医药记录、展示查询结果，并用三个例子说明系统怎样工作。可用于追溯中医药数字资源的发展。
+  tags:
+  - tool
+  - database
+  - history
+  links:
+    DOI: https://doi.org/10.1021/ci0003101
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/11277710/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.

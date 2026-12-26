@@ -2,9 +2,9 @@
 
 [分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 201 篇，按年份排列。
+共 202 篇，按年份排列。
 
-[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
@@ -338,6 +338,15 @@
 <summary>2005 · 1</summary>
 
 - [*Evidence-based Complementary and Alternative Medicine*] **Ayurveda and Traditional Chinese Medicine: A Comparative Overview** Bhushan Patwardhan、Dnyaneshwar Warude、Palpu Pushpangadan、Narendra Bhatt 等于 2005.01.01 发表在 Evidence-based Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“Ayurveda and Tradi… [Savitribai Phule Pune University，National Botanical Research Institute] [[DOI](https://doi.org/10.1093/ecam/neh140)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/16322803/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1297513/)] [[PDF](https://downloads.hindawi.com/journals/ecam/2005/629537.pdf)]
+
+</details>
+
+<a name="catalog-year-2002"></a>
+
+<details>
+<summary>2002 · 1</summary>
+
+- [*J Toxicol Clin Toxicol*] **中药毒性资料如何分级与检索** 这篇早期综述说明如何从文献提取、翻译和复核不良反应信息，并按证据质量等因素分级。适合研究安全信息库的字段设计。 [[DOI](https://doi.org/10.1081/clt-120004404)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/12126187/)]
 
 </details>
 
