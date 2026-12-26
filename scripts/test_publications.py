@@ -69,6 +69,15 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn(r"A \| B", table[2])
         self.assertEqual(table[2].count("https://example.org/src"), 1)
 
+    def test_training_variants_visible_without_extra_models(self):
+        model = dict(id="group", type="resource", name="Example", year=2026, tags=["model"],
+                     links={"模型": "https://huggingface.co/test/main",
+                            "4B-SFT": "https://huggingface.co/test/sft"})
+        groups = build_readme.quick_sets(build_readme.classify_items([model]))
+        self.assertEqual(len(groups[0]), 1)
+        self.assertIn("4B-SFT", build_readme.quick_table(groups[0], 0)[2])
+        self.assertIn("4B-SFT", build_readme.compact_model_links(model, "en"))
+
     def test_dataset_and_checkpoint_links_do_not_mix(self):
         dataset = dict(id="d", type="dataset", name="D", year=2026, version="V3",
                        links={"HF":"https://huggingface.co/datasets/example/D"})

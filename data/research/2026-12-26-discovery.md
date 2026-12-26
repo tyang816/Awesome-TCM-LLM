@@ -21,3 +21,29 @@
 - `ds-herb` 补充[HERB v1](https://doi.org/10.1093/nar/gkaa1063)
 - `ds-tcm-id` 补充[论文](https://doi.org/10.1038/sj.bjp.0706945)
 TCM-ID 的[更正通知](https://pubmed.ncbi.nlm.nih.gov/33219718/)指向原文 PMID 17088869。药用花卉数据另核对 [Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2) 的版本与许可。
+
+## 中医机器学习与开源模型
+
+区分训练阶段、底座与量化格式。问卷调查按受访人群分别记录。应用与综述只列可核验的研究任务和样本范围。
+
+- `paper-pmid-41998246` [为中医研究生推荐个性化学习路径](https://doi.org/10.1038/s41598-026-48811-w)
+- `paper-pmid-41242888` [面向 65 岁及以上人群的中医体质预测](https://doi.org/10.1016/j.joim.2025.11.003)
+- `paper-pmid-40896354` [医务人员希望中医 AI 用在哪些环节](https://doi.org/10.1016/j.imr.2025.101214)
+- `paper-pmid-40896351` [就诊者和体检人群如何看待中医 AI](https://doi.org/10.1016/j.imr.2025.101219)
+- `paper-pmid-41312144` [结合面部与舌像特征研究失眠程度](https://doi.org/10.1177/20552076251393331)
+- `surv-pmid-40099393` [人工智能在中医诊断、药物研究和教学中的应用](https://doi.org/10.1142/s0192415x25500144)
+- `paper-pmid-40328017` [用光谱与机器学习鉴别 53 种根及根茎类中药](https://doi.org/10.1016/j.jchromb.2025.124630)
+- `surv-pmid-37246728` [高光谱成像如何用于中药质量控制](https://doi.org/10.1080/10408347.2023.2207652)
+- `surv-pmid-39588057` [中医机器学习研究的文献计量回顾](https://doi.org/10.2147/ijgm.s495663)
+- `paper-pmid-39278905` [缩短中医体质量表会怎样影响分类](https://doi.org/10.1186/s13020-024-00992-0)
+- `paper-pmid-35692572` [中医 AI 监管评价框架如何研究](https://doi.org/10.1155/2022/9680203)
+- `surv-pmid-34931589` [中医机器学习方法的系统综述](https://doi.org/10.1142/s0192415x22500045)
+- `paper-pmid-35003231` [S-TextBLCNN 如何给中医方剂分类](https://doi.org/10.3389/fgene.2021.807825)
+- `surv-pmid-33763147` [中医辅助诊断的人工智能方法回顾](https://doi.org/10.1155/2021/6656053)
+- `paper-pmid-31662790` [用本体组织中药不良反应预测信息](https://doi.org/10.1155/2019/8617503)
+- `paper-pmid-17267151` [计算机能否识别传统药对](https://doi.org/10.1016/j.jep.2006.11.037)
+- `plm-chinese-medicine-name-9pinus` [中文药名识别模型](https://huggingface.co/9pinus/macbert-base-chinese-medicine-recognition)
+- `plm-tcm-yian-bert` [TcmYiAnBERT 中医医案文本编码器](https://huggingface.co/lucashu/TcmYiAnBERT)
+- `lingdan-v2` 补充同一发布者的版本入口。[4B-SFT](https://huggingface.co/TCMLLM/Lingdan-4B-SFT) · [8B-SFT](https://huggingface.co/TCMLLM/Lingdan-8B-SFT) · [14B-SFT](https://huggingface.co/TCMLLM/Lingdan-14B-SFT) · [4B-R1](https://huggingface.co/TCMLLM/Lingdan-4B-R1)
+- `hf-zhiwei-tcm-27b` 补充同一发布者的版本入口。[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF) · [LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)
+本轮 Hugging Face 通过中英文关键词比对了 132 个数据集标识和 316 个模型标识。项目名含 TCM 不足以判断主题。衍生语料、同名镜像和只写模型名的仓库没有作为新基准收录。

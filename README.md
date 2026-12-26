@@ -2,11 +2,11 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,317 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
+**2,335 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 664](wiki/Papers.md) · [综述 202](wiki/Surveys.md) · [附代码 53](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **查论文** | [论文与工具 677](wiki/Papers.md) · [综述 207](wiki/Surveys.md) · [附代码 53](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **找数据** | [完整目录 253](wiki/Datasets.md) · [版本与访问 42](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 125](wiki/Models.md) · [中医权重入口 21](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
@@ -41,7 +41,7 @@
 | 模型 | 年 | 机构 | 特色 | 链接 |
 | --- | :---: | --- | --- | --- |
 | **知方丹台 (ZhiFangDanTai)** | 2026 | 首都师范大学 | RAG · 图谱 | [论文](https://arxiv.org/abs/2509.05867) · [权重](https://huggingface.co/tczzx6/ZhiFangDanTai1.0) · [数据](https://huggingface.co/datasets/tczzx6/ZhiFangDanTai1.0) |
-| **灵丹-V2 (Lingdan-V2)** | 2026 | 北京交通大学 | 处方 · 推理 | [论文](https://arxiv.org/abs/2610.14705) · [权重](https://huggingface.co/TCMLLM/Lingdan-8B-R1) · [代码](https://github.com/TCMAI-BJTU/Lingdan-V2) |
+| **灵丹-V2 (Lingdan-V2)** | 2026 | 北京交通大学 | 处方 · 推理 | [论文](https://arxiv.org/abs/2610.14705) · [权重](https://huggingface.co/TCMLLM/Lingdan-8B-R1) · [代码](https://github.com/TCMAI-BJTU/Lingdan-V2) · [4B-SFT](https://huggingface.co/TCMLLM/Lingdan-4B-SFT) · [8B-SFT](https://huggingface.co/TCMLLM/Lingdan-8B-SFT) · [14B-SFT](https://huggingface.co/TCMLLM/Lingdan-14B-SFT) · [4B-R1](https://huggingface.co/TCMLLM/Lingdan-4B-R1) |
 | **杏核 (Xinghe)** | 2026 | Xinghe-TCM | 推理 · 古籍 | [权重](https://huggingface.co/zsyjsld/Xinghe1.2-9B) · [数据](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2) |
 | **仲景 (ZhongJing)** | 2026 | 福耀科技大学 | 专家知识引导的中医大模型 ZhongJingGPT。它把领域微调和认知心… | [论文](https://doi.org/10.26599/TST.2025.9010046) · [权重](https://huggingface.co/CMLM/ZhongjingGPT1_13B) · [代码](https://github.com/pariskang/CMLM-ZhongJing) |
 | **中医体质 Qwen3-8B 量化权重** | 2026 | — | 面向中医体质的 Qwen3-8B 量化权重，仓库里有 q4、q5 和 q… | [权重](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-gguf) |
@@ -225,7 +225,7 @@
 <summary>Hugging Face 上的其他尺寸和 GGUF（19）</summary>
 
 - **知微 ZhiWei-TCM 0.8B** — 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
-- **知微 ZhiWei-TCM 27B** — 基于 Qwen3.5-27B 的中医模型，发布页列出两个 BF16 权重分片。可与同系列 0.8B 版对照规模和使用条件。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)]
+- **知微 ZhiWei-TCM 27B** — 知微 27B 基于 Qwen3.5-27B。可选择原版权重、量化版 GGUF，或需搭配底座使用的 LoRA 增量文件。模型卡限制商业使用。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
 - **Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029** — 基于 Qwen3.5-9B-Instruct 面向中医药领域继续预训练（CPT）的开源中医大模型（2026年11月发布）。 [[模型](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029)]
 - **Qwen3-8B 中药学问答 LoRA** — 中药学知识问答的增量权重，需要另备 Qwen3-8B 底座。模型卡说明了教材来源，复用前还需核对相应权利。 [[模型](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora)]
 - **Qwen3-8B 中医体质与基础理论 LoRA** — 侧重体质分类和中医基础理论。发布的是增量权重，运行需配套 Qwen3-8B，训练材料与模型文件的权限应分别核对。 [[模型](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora)]
@@ -254,17 +254,17 @@
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 664 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 677 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（27）：问诊流程、多智能体
-- **多模态 / 四诊**（67）：舌、面、脉
+- **多模态 / 四诊**（68）：舌、面、脉
 - **RAG / 知识图谱**（94）：检索和医案、方剂图谱
-- **处方 / 组方**（61）：荐药、组方、药对
+- **处方 / 组方**（62）：荐药、组方、药对
 - **抽取 / 编码器**（13）：NER、关系抽取、BERT 类编码器
 - **评测论文**（93）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（12）：编目、门户、可运行工具
-- **其他方法**（107）：对齐、提示、专科任务
-- **更早的工作**（190）：专家系统、舌脉、本体、早期编码器
+- **其他方法**（112）：对齐、提示、专科任务
+- **更早的工作**（196）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -286,7 +286,7 @@
 <summary>综述</summary>
 
 
-完整列表共 202 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 207 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]

@@ -2,11 +2,11 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,317 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
+**2,335 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 664](wiki/Papers.md) · [Surveys 202](wiki/Surveys.md) · [With code 53](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Research** | [Papers and tools 677](wiki/Papers.md) · [Surveys 207](wiki/Surveys.md) · [With code 53](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 253](wiki/Datasets.md) · [Versions and access 42](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 125](wiki/Models.md) · [TCM checkpoints 21](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
@@ -41,7 +41,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 | Model | Year | Org | Focus | Links |
 | --- | :---: | --- | --- | --- |
 | **ZhiFangDanTai** | 2026 | Capital Normal University | RAG · KG | [Paper](https://arxiv.org/abs/2509.05867) · [Weights](https://huggingface.co/tczzx6/ZhiFangDanTai1.0) · [Data](https://huggingface.co/datasets/tczzx6/ZhiFangDanTai1.0) |
-| **Lingdan-V2** | 2026 | Beijing Jiaotong University | Rx · Reason | [Paper](https://arxiv.org/abs/2610.14705) · [Weights](https://huggingface.co/TCMLLM/Lingdan-8B-R1) · [Code](https://github.com/TCMAI-BJTU/Lingdan-V2) |
+| **Lingdan-V2** | 2026 | Beijing Jiaotong University | Rx · Reason | [Paper](https://arxiv.org/abs/2610.14705) · [Weights](https://huggingface.co/TCMLLM/Lingdan-8B-R1) · [Code](https://github.com/TCMAI-BJTU/Lingdan-V2) · [4B-SFT](https://huggingface.co/TCMLLM/Lingdan-4B-SFT) · [8B-SFT](https://huggingface.co/TCMLLM/Lingdan-8B-SFT) · [14B-SFT](https://huggingface.co/TCMLLM/Lingdan-14B-SFT) · [4B-R1](https://huggingface.co/TCMLLM/Lingdan-4B-R1) |
 | **Xinghe** | 2026 | Xinghe-TCM | Reason · Classics | [Weights](https://huggingface.co/zsyjsld/Xinghe1.2-9B) · [Data](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2) |
 | **仲景 (ZhongJing)** | 2026 | — | ZhongJingGPT is an expert-knowledge-… | [Paper](https://doi.org/10.26599/TST.2025.9010046) · [Weights](https://huggingface.co/CMLM/ZhongjingGPT1_13B) · [Code](https://github.com/pariskang/CMLM-ZhongJing) |
 | **中医体质 Qwen3-8B 量化权重** | 2026 | — | Quantized Qwen3-8B weights for tradi… | [Weights](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-gguf) |
@@ -225,7 +225,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Other Hugging Face sizes and GGUF (19)</summary>
 
 - **ZhiWei-TCM 0.8B** — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
-- **ZhiWei-TCM 27B** — The publisher lists two BF16 weight shards for this Qwen3.5-based TCM model. Compare its size and intended use with the 0.8B release. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)]
+- **ZhiWei-TCM 27B** — ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
 - **Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029** — Open-source TCM LLM continually pretrained (CPT) from Qwen3.5-9B-Instruct for Traditional Chinese Medicine tasks (Nov 2026). [[Model](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029)]
 - **Chinese materia medica Q&A LoRA for Qwen3-8B** — A parameter update for materia medica questions. It needs the Qwen3-8B base model. Check the source textbook rights separately. [[Model](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora)]
 - **TCM constitution and theory LoRA for Qwen3-8B** — This LoRA covers constitution classification and basic theory and requires Qwen3-8B. Check the source materials separately. [[Model](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora)]
@@ -254,17 +254,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 664 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 677 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (27)
-- **Multimodal** (67)
+- **Multimodal** (68)
 - **RAG / knowledge graphs** (94)
-- **Prescription** (61)
+- **Prescription** (62)
 - **Extraction / PLM** (13)
 - **Evaluation** (93)
 - **Platforms / tools** (12)
-- **Other methods** (107)
-- **Before LLMs** (190)
+- **Other methods** (112)
+- **Before LLMs** (196)
 
 
 </details>
@@ -286,7 +286,7 @@ Full list of 253 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki �
 <summary>Surveys</summary>
 
 
-Full list of 202 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 207 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]

@@ -471,7 +471,7 @@ km-agent:
 lingdan-v2:
   title_en: Lingdan-V2
   name_en: Lingdan-V2
-  summary_en: A Qwen3 4B/8B/14B TCM reasoning family trained with continued pretraining, SFT and prescription GRPO. The Lingdan-8B-R1 Hugging Face release has four complete weight shards and declares Apache-2.0; third-party data retains its own terms.
+  summary_en: Lingdan V2 uses Qwen3. Compare supervised checkpoints at 4B, 8B and 14B, or compare 4B SFT with its 4B R1 successor. Training data have separate terms.
   orgs_en:
   - Beijing Jiaotong University
 dfglm-tcm:
@@ -6507,7 +6507,7 @@ hf-zhiwei-tcm-08b:
   summary_en: A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0.
 hf-zhiwei-tcm-27b:
   name_en: ZhiWei-TCM 27B
-  summary_en: The publisher lists two BF16 weight shards for this Qwen3.5-based TCM model. Compare its size and intended use with the 0.8B release. The model card lists CC BY-NC-SA 4.0.
+  summary_en: ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use.
 hf-chenhaodev-tcm-qwen3-8b-lora:
   name_en: Chinese materia medica Q&A LoRA for Qwen3-8B
   summary_en: A parameter update for materia medica questions. It needs the Qwen3-8B base model. Check the source textbook rights separately.
@@ -6853,3 +6853,57 @@ surv-pmid-12126187:
 paper-pmid-11277710:
   name_en: Traditional Chinese medicine database and application on the Web
   summary_en: This 2001 paper describes a web interface for querying and displaying Chinese medicine records, with three application examples. It documents an early stage of digital resource design.
+paper-pmid-41998246:
+  name_en: Deep learning driven personalized paths for TCM graduate education
+  summary_en: The authors studied a personalized learning system in a nonrandomized comparison involving 120 TCM graduate students. Enrollment cohorts matter when interpreting the results.
+paper-pmid-41242888:
+  name_en: 'Predicting traditional Chinese medicine constitutions in adults aged ≥ 65 years: A machine learning approach'
+  summary_en: Six algorithms including random forests and support vector machines were compared for constitution classification in adults aged 65 and older. Check the age range before transferring the model.
+paper-pmid-40896354:
+  name_en: 'A national survey on how to improve the integration of traditional Chinese medicine and artificial intelligence: Attitudes and perceptions from medical staff'
+  summary_en: A 14-item questionnaire across six sections explored where 1,100 health professionals would use AI in Chinese medicine. Compare this perspective with surveys of people receiving care.
+paper-pmid-40896351:
+  name_en: 'A national survey on the integration of traditional Chinese medicine and artificial intelligence: attitudes and perceptions from the individuals with health needs'
+  summary_en: The survey asked 2,587 people seeking Chinese or Western medical care or routine checkups about AI in Chinese medicine. Its outcomes concern attitudes and preferences.
+paper-pmid-41312144:
+  name_en: 'A new method for assessing chronic insomnia: Machine learning-based fusion of TCM observation digital features'
+  summary_en: Researchers recorded facial and tongue features from 594 participants with chronic insomnia and compared six supervised approaches for severity classification.
+surv-pmid-40099393:
+  name_en: 'Chinese Medicine in the Era of Artificial Intelligence: Challenges and Development Prospects'
+  summary_en: The review maps AI applications in diagnosis, drug research, health management and education. It discusses opportunities and risks in each setting.
+paper-pmid-40328017:
+  name_en: Machine learning and chemometric methods for high-throughput authentication of 53 Root and Rhizome Chinese Herbal using ATR-FTIR fingerprints
+  summary_en: The study combines infrared spectroscopy and classification methods to distinguish 53 root and rhizome medicines. Species and measured samples are different counting units.
+surv-pmid-37246728:
+  name_en: 'Applications of Hyperspectral Imaging Technology Combined with Machine Learning in Quality Control of Traditional Chinese Medicine from the Perspective of Artificial Intelligence: A Review'
+  summary_en: This review covers machine learning with hyperspectral imaging for quality control of Chinese medicines, linking sensing approaches to the properties under study.
+surv-pmid-39588057:
+  name_en: 'Machine Learning Research Trends in Traditional Chinese Medicine: A Bibliometric Review'
+  summary_en: The authors analyzed 474 publications to trace changes in TCM machine learning research from 2000 to 2023. The review describes publication patterns and research activity.
+paper-pmid-39278905:
+  name_en: Machine learning-assisted rapid determination for traditional Chinese Medicine Constitution
+  summary_en: The study compares subsets of a constitution questionnaire and their associated algorithms for classifying constitution type and severity as the number of questions varies.
+paper-pmid-35692572:
+  name_en: 'Establishing a Regulatory Science System for Supervising the Application of Artificial Intelligence for Traditional Chinese Medicine: A Methodological Framework'
+  summary_en: This methodological proposal describes how to develop guidance for supervising TCM AI applications. It is a research framework and carries no regulatory authority.
+surv-pmid-34931589:
+  name_en: 'Machine Learning Approaches in Traditional Chinese Medicine: A Systematic Review'
+  summary_en: The review organizes machine learning methods by four functions and eight TCM application areas, offering a task-oriented route into the literature.
+paper-pmid-35003231:
+  name_en: 'An Improved Deep Learning Model: S-TextBLCNN for Traditional Chinese Medicine Formula Classification'
+  summary_en: The model classifies 2,664 stroke-related formulas from the literature using 19 functional categories drawn from Yifang Jijie. Compare label definitions before reusing the task.
+surv-pmid-33763147:
+  name_en: Development and Application of Artificial Intelligence in Auxiliary TCM Diagnosis
+  summary_en: This review documents the applications and limitations of AI-assisted diagnosis in Chinese medicine at the time of publication. It offers historical context for later multimodal studies.
+paper-pmid-31662790:
+  name_en: 'An Ontology-Based Artificial Intelligence Model for Medicine Side-Effect Prediction: Taking Traditional Chinese Medicine as an Example'
+  summary_en: This ontology-based study separates drug, treatment and prediction models. It illustrates how structured information is organized for an adverse-effect prediction task.
+paper-pmid-17267151:
+  name_en: Are herb-pairs of traditional Chinese medicine distinguishable from others? Pattern analysis and artificial intelligence classification study of traditionally defined herbal properties
+  summary_en: The authors compared 394 traditional herb pairs with 2,470 comparison pairs. How the comparison pairs were chosen is central to interpreting this classification experiment.
+plm-chinese-medicine-name-9pinus:
+  name_en: 9pinus/macbert-base-chinese-medicine-recognition
+  summary_en: A token classifier for medicine names in Chinese text. The card describes a Chinese BERT base. Check performance on aliases, processed herbs and compound names before applying it to TCM records.
+plm-tcm-yian-bert:
+  name_en: lucashu/TcmYiAnBERT
+  summary_en: The author continued pretraining Chinese BERT on TCM case records and illustrates masked word prediction. The repository does not specify reuse terms.

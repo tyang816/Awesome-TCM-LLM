@@ -630,6 +630,12 @@ def focus_labels(entry: dict, lang: str) -> str:
     return short_focus(entry, lang)
 
 
+def training_links(links: dict):
+    """Keep training stages on one row without adding separate model records."""
+    return [(url, label) for label, url in links.items()
+            if re.fullmatch(r"[0-9.]+B-(?:SFT|R1|Base)", label)]
+
+
 def compact_model_links(entry: dict, lang: str) -> str:
     links = entry.get("links") or {}
     paper = first_link(links, PAPER_LINK_KEYS)
@@ -661,7 +667,7 @@ def compact_model_links(entry: dict, lang: str) -> str:
     )
     parts = []
     seen = set()
-    for url, label in (*ordered, *extras):
+    for url, label in (*ordered, *extras, *training_links(links)):
         if url and url not in seen:
             parts.append(f"[{label}]({url})")
             seen.add(url)
@@ -798,6 +804,8 @@ def quick_table(rows: list[dict], mode: int, lang: str = "zh") -> list[str]:
 
         if mode == 0:
             put_link("模型", "Model", weight_url(entry))
+            for url, stage in training_links(links):
+                put_link(stage, stage, url)
         if mode in (0, 1):
             put_link("代码", "Code", first_link(links, CODE_LINK_KEYS))
             put_link("数据", "Data", first_link(links, ("数据", "数据集", "预训练数据", "Dataset", "Data", "HF")))

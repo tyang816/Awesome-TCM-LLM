@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | 2026 | Fu-TCM-27B | [模型](<https://huggingface.co/fudanxai/Fu-TCM-27B>) · [数据](<https://huggingface.co/datasets/fudanxai/Fu_TCM>) · [论文](<https://arxiv.org/abs/2610.38333>) |
 | 2026 | Fu-TCM-9B | [模型](<https://huggingface.co/fudanxai/Fu-TCM-9B>) · [数据](<https://huggingface.co/datasets/fudanxai/Fu_TCM>) |
-| 2026 | 灵丹-V2 (Lingdan-V2) | [模型](<https://huggingface.co/TCMLLM/Lingdan-8B-R1>) · [代码](<https://github.com/TCMAI-BJTU/Lingdan-V2>) · [论文](<https://arxiv.org/abs/2610.14705>) |
+| 2026 | 灵丹-V2 (Lingdan-V2) | [模型](<https://huggingface.co/TCMLLM/Lingdan-8B-R1>) · [4B-SFT](<https://huggingface.co/TCMLLM/Lingdan-4B-SFT>) · [8B-SFT](<https://huggingface.co/TCMLLM/Lingdan-8B-SFT>) · [14B-SFT](<https://huggingface.co/TCMLLM/Lingdan-14B-SFT>) · [4B-R1](<https://huggingface.co/TCMLLM/Lingdan-4B-R1>) · [代码](<https://github.com/TCMAI-BJTU/Lingdan-V2>) · [论文](<https://arxiv.org/abs/2610.14705>) |
 | 2026 | MiMo-9B-TCM-Andrology-LoRA | [模型](<https://huggingface.co/johnson/MiMo-9B-TCM-Andrology-LoRA>) · [数据](<https://huggingface.co/datasets/johnson/TCM-Andrology-EMR>) |
 | 2026 | Qwen3.5-9B 中医继续预训练 | [模型](<https://huggingface.co/arthur789/qwen3.5-9b-tcm-cpt>) |
 | 2026 | 中医体质 Qwen3-8B 量化权重 | [模型](<https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-gguf>) |
