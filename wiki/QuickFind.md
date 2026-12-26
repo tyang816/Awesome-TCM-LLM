@@ -142,7 +142,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（322）
+## 数据版本与访问（332）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -327,6 +327,7 @@
 | 2025 | 白泽中医药问答语料库 V1–V3 · ba442936 · 文件可见 | [记录](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3>) · [版本](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/ba442936494d1fc680e20f63940928089d7a5ce5>) |
 | 2025 | 174 首经典方剂结构表与预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105>) · [出处](<https://doi.org/10.57760/sciencedb.25857>) |
 | 2025 | 中医妇科专科症状同义词表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ae0eabd45b64455bb55c2828fa158021>) · [出处](<https://doi.org/10.57760/sciencedb.25613>) |
+| 2025 | HERB 2.0 本草组鉴 · 公开入口 | [记录](<http://herb.ac.cn/v2>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11701625/>) |
 | 2025 | hwtcm-deepseek-r1-distill-data · e2f47e32 · 文件可见 | [记录](<https://huggingface.co/datasets/Monor/hwtcm-deepseek-r1-distill-data>) · [版本](<https://huggingface.co/datasets/Monor/hwtcm-deepseek-r1-distill-data/tree/e2f47e3224b61570e29b800907ca818cc1959625>) |
 | 2025 | 肝病症状与证候对照数据 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/pxz9nmhhy9/1>) · [出处](<https://doi.org/10.17632/pxz9nmhhy9.1>) |
 | 2025 | Lynricsy/TraditionalChineseMedicine-Benchmark · 38da87cf · 说明与示例 | [记录](<https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark>) · [版本](<https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark/tree/38da87cf971588d886c608feefc94c8bb4a6867b>) |
@@ -366,8 +367,10 @@
 | 2025 | ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文 3.8B、附录 3.84B） · db4874ce · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT/tree/db4874ce4e322f47432fe322c558e516c5aad71e>) |
 | 2024 | awesome_Chinese_medical_NLP · 可查目录 | [记录](<https://github.com/GanjinZero/awesome_Chinese_medical_NLP>) |
 | 2024 | BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine · 3e33f3b2 · 文件可见 | [记录](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine>) · [版本](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine/tree/3e33f3b2c97b0f6540482c32a779b66478e939ec>) |
+| 2024 | BATMAN-TCM 2.0 中药成分–靶点注释库 · 公开入口 | [记录](<http://bionet.ncpsb.org.cn/batman-tcm/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767940/>) |
 | 2024 | 中国药典指令数据集 · 文件可见 | [记录](<https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM>) · [出处](<https://arxiv.org/abs/2411.11027>) |
 | 2024 | 中医药慢性咳嗽研究摘要语料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ec1b16a2e48a4273af9b056e23ecce15>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00391>) |
+| 2024 | CMAUP 有用植物集体分子活性库 · 文件可见 | [记录](<https://www.bidd.group/CMAUP/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767869/>) |
 | 2024 | CMMLU Traditional Chinese Medicine · 0008b9c5 · 文件可见 | [记录](<https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark>) · [版本](<https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark/tree/0008b9c567ed5c81f5c855312fe32abb07ea1742>) |
 | 2024 | 四模型中文医学文献标引测试集 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.o00130.03231>) |
 | 2024 | DragonTCM · 57e19c6b · 文件可见 | [记录](<https://huggingface.co/datasets/f-galkin/DragonTCM>) · [版本](<https://huggingface.co/datasets/f-galkin/DragonTCM/tree/57e19c6bb7aaf62feacbba97aa84d9baecd05582>) |
@@ -406,12 +409,15 @@
 | 2023 | CMExam 中文执业医师考试评测集 · 文件可见 | [记录](<https://arxiv.org/abs/2306.03030>) |
 | 2023 | CMtMedQA 仲景真实多轮医患对话（约 7 万条） · 20ad72ce · 文件可见 | [记录](<https://huggingface.co/datasets/Suprit/CMtMedQA>) · [版本](<https://huggingface.co/datasets/Suprit/CMtMedQA/tree/20ad72ce62bfa4ffb7a6f79740b6e42405fd195d>) |
 | 2023 | 丹参根系扫描图像与统计分析材料 · 10.5281/zenodo.8151629 · 公开记录 | [记录](<https://zenodo.org/records/8151629>) · [出处](<https://doi.org/10.5281/zenodo.8151629>) |
+| 2023 | DCABM-TCM 中药入血成分与代谢物库 · 文件可见 | [记录](<http://bionet.ncpsb.org.cn/dcabm-tcm/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10428213/>) |
 | 2023 | DISC-Med-SFT 医疗对话指令数据 · b10eedfc · 文件可见 | [记录](<https://huggingface.co/datasets/Flmc/DISC-Med-SFT>) · [版本](<https://huggingface.co/datasets/Flmc/DISC-Med-SFT/tree/b10eedfc23530ebe257a149b00db73c4162fbfc3>) · [出处](<https://arxiv.org/abs/2308.14346>) |
+| 2023 | ETCM 2.0 中医药百科全书 · 公开入口 | [记录](<http://www.tcmip.cn/ETCM2/front/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10326295/>) |
 | 2023 | 中医临床诊疗术语 第1部分：疾病 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7377FB06FF43DC321BB6A4BF7DAA7F39>) |
 | 2023 | 中医临床诊疗术语 第3部分：治法 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E8BBBAB76E1AF1498C5DA5DFBB2194EC>) |
 | 2023 | 黑龙江中药材种植面积历史数据（1957–1983） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.iga.00564>) |
 | 2023 | 黑龙江主要中药材品种与别名表（1979–1984） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.iga.00566>) |
 | 2023 | Huatuo-26M 大规模中文医疗问答 · 90ce6169 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite/tree/90ce61699e90568db82cdce4c4035c6918d70aa6>) · [出处](<https://aclanthology.org/2025.findings-naacl.211/>) |
+| 2023 | ITCM 整合中医药与药效转录组平台 · 文件可见 | [记录](<http://itcm.biotcm.net/>) · [出处](<https://doi.org/10.1093/bib/bbad027>) |
 | 2023 | MedChatZH 中医问诊数据集 · c3ec8b78 · 文件可见 | [记录](<https://huggingface.co/datasets/tyang816/MedChatZH>) · [版本](<https://huggingface.co/datasets/tyang816/MedChatZH/tree/c3ec8b78a39f103e8b608a44d092baea00485769>) |
 | 2023 | 2023 Pharmacist Licensure Examination TCM Track · db2c2184 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track/tree/db2c21846d0eccae8e9c331be3d434099d4e501d>) |
 | 2023 | Polyglot Asian Medicine Knowledge Graph · 可在线查阅 | [记录](<https://kgraph.sg/polyglot/>) · [出处](<https://doi.org/10.1007/978-981-99-8088-8_1>) |
@@ -421,11 +427,13 @@
 | 2023 | 食物染色和非染色舌苔对照图像 · V2 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) · [出处](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) |
 | 2023 | 中医药指令数据集 ShenNong_TCM_Dataset · 7356f4f7 · 文件可见 | [记录](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset>) · [版本](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset/tree/7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718>) |
 | 2023 | 40 位中医药学者的论文题录 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=eee808a2506f4322a10774f2ba95523c>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00189>) |
+| 2023 | TCMBank 中药–成分–靶点–疾病库 · 公开入口 | [记录](<http://tcmbank.cn/>) · [出处](<https://doi.org/10.1038/s41392-023-01339-1>) |
 | 2023 | TongueImage 复杂背景舌体分割资料 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) · [出处](<https://doi.org/10.17632/ch5j8c8vg3.1>) |
 | 2022 | CBLUE 中文生物医学语言理解评测 · 核对发布页 | [记录](<https://aclanthology.org/2022.acl-long.544/>) |
 | 2022 | 中文医疗社区问答与知识图谱 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00066>) |
 | 2022 | IMCS-21 智能医疗问诊对话 · 文件可见 | [记录](<https://doi.org/10.1093/bioinformatics/btac817>) |
 | 2022 | 藏药材资源数据库 · 公开入口 | [记录](<https://nwipb.cas.cn/zy/zyc/index.html>) |
+| 2022 | SymMap 2.0 症状映射中医药数据库 · 文件可见 | [记录](<http://www.symmap.org/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6323958/>) |
 | 2022 | 2 型糖尿病湿热证辨识数据和算法 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.7053152>) · [出处](<https://doi.org/10.1016/j.heliyon.2023.e13289>) |
 | 2022 | 治法–处方与药材剂量表 · 文件可见 | [记录](<https://github.com/lin-haust/TCM-prescription-datasets>) |
 | 2022 | TCM-SD 中医辨证评测基准 · 文件可见 | [记录](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034>) · [出处](<https://aclanthology.org/2022.ccl-1.80/>) |
@@ -440,6 +448,7 @@
 | 2021 | 中医药中英术语数据集 · V2 · 核对发布页 | [记录](<https://doi.org/10.11922/csdata.2021.0009.zh>) |
 | 2020 | 中医失眠医案的机器学习研究资料 · 10.21227/bws0-nm98 · 核对发布页 | [记录](<https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine>) · [出处](<https://doi.org/10.21227/bws0-nm98>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |
+| 2020 | TCMIO 中医药免疫肿瘤学数据库 · 公开入口 | [记录](<http://tcmio.xielab.net/>) · [出处](<https://doi.org/10.3389/fphar.2020.00439>) |
 | 2020 | kiang/tcml · 文件可见 | [记录](<https://github.com/kiang/tcml>) |
 | 2019 | CMeKG 中文医学知识图谱 · 说明与示例 | [记录](<https://github.com/king-yyf/CMeKG_tools>) |
 | 2019 | 舌象、声音与脉象联合体质辨识配套数据 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) · [出处](<https://doi.org/10.1016/j.eujim.2019.04.001>) |
@@ -469,6 +478,7 @@
 | 2008 | WHO 西太平洋区标准针灸穴位定位 · 在线阅读 | [记录](<https://iris.who.int/handle/10665/353407>) |
 | 2007 | EKAT · 在线阅读 | [记录](<https://www.jsom.or.jp/ebm/ekat/>) |
 | 2007 | 香港浸会大学中药标本资料库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/scm_specimen.html>) |
+| 2006 | TCM-ID 中医药信息数据库（NUS BIDD） · 公开入口 | [记录](<https://www.bidd.group/TCMID/>) · [出处](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
 | 2000 | ETHMEDmmm · 公开入口 | [记录](<https://ethmed.toyama-wakan.net/>) |
 
 <a name="catalog-topic-4"></a>

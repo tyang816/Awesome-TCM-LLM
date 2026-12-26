@@ -7493,7 +7493,7 @@
       "year": 2006,
       "section": "中药组方 / 提取物",
       "title_zh": "TCM-ID 中医药信息数据库（NUS BIDD）",
-      "summary_zh": "新加坡团队整理的 TCM-ID 连接方剂、药材、成分和靶点。它与 TCMID 2.0 是两个数据库。阅读 2006 年原文时请一并查看 2020 年更正。",
+      "summary_zh": "新加坡团队的 TCM-ID 提供方剂、药材、成分、靶点和药代信息检索。请与 TCMID 2.0 分开引用。阅读 2006 年原文时一并核对 2020 年更正。",
       "tags": [
         "corpus"
       ],
@@ -7503,8 +7503,10 @@
         "更正": "https://doi.org/10.1111/bph.15297"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "The public landing page was checked. Interactive searches and bulk data access were not tested. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access": "public-portal",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-etcm",
@@ -7520,7 +7522,7 @@
       ],
       "section": "中药组方 / 提取物",
       "title_zh": "ETCM 2.0 中医药百科全书",
-      "summary_zh": "收录古代方剂、中成药、药材与成分，并提供成分靶点与多尺度网络；v1站点仍在，现行入口为ETCM2",
+      "summary_zh": "ETCM 2.0 把古方、中成药、药材和成分连在一起。查询时先确认处方或成分的具体版本，再看哪些靶点属于预测。已核对入口，尚未确认整库下载条件。",
       "tags": [
         "corpus"
       ],
@@ -7530,7 +7532,10 @@
         "DOI": "https://doi.org/10.1016/j.apsb.2023.03.012"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-12-27",
+      "access": "public-portal",
+      "license_note": "The public landing page was checked. Interactive searches and bulk data access were not tested. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-herb",
@@ -7546,7 +7551,7 @@
       ],
       "section": "中药组方 / 提取物",
       "title_zh": "HERB 2.0 本草组鉴",
-      "summary_zh": "初版从高通量实验和文献建立关联，2.0 版加入临床试验与荟萃分析。查一条关系时，先看它来自实验、文献还是临床研究。",
+      "summary_zh": "HERB 2.0 增加临床试验和荟萃分析资料。比较药材与靶点之间的联系时，先看证据来自文献、实验还是临床研究。已核对新版入口，尚未确认整库下载条件。",
       "tags": [
         "corpus",
         "kg"
@@ -7558,8 +7563,10 @@
         "HERB v1": "https://doi.org/10.1093/nar/gkaa1063"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. The public landing page was checked. Interactive searches and bulk data access were not tested. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access": "public-portal",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-symmap",
@@ -7568,7 +7575,7 @@
       "year": 2022,
       "section": "中药组方 / 提取物",
       "title_zh": "SymMap 2.0 症状映射中医药数据库",
-      "summary_zh": "SymMap 连接中医症状、现代医学症状、草药、成分、靶点和疾病。原论文便于理解术语映射。下载 2.0 版关系表时另记数据版本。",
+      "summary_zh": "2.0 下载页分别列出 698 味药、2,285 个中医症状和 1,148 个现代医学症状。数据表与检索词表分开，核对两个术语是否对应时请保留原始编号。",
       "tags": [
         "corpus",
         "kg"
@@ -7580,8 +7587,10 @@
         "DOI": "https://doi.org/10.1093/nar/gky1021"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the paper. The provider lists files. Downloads were not executed. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-batman-tcm",
@@ -7596,17 +7605,21 @@
       ],
       "section": "中药组方 / 提取物",
       "title_zh": "BATMAN-TCM 2.0 中药成分–靶点注释库",
-      "summary_zh": "已知与预测的中药成分–靶蛋白相互作用库，2.0大幅扩充TTI覆盖并支持由靶反查成分",
+      "summary_zh": "从成分找靶点，或由靶点反查成分。2.0 论文说明可按已知和预测关系批量下载。旧网址目前转到新的查询入口，实际下载条件仍需确认。",
       "tags": [
         "corpus"
       ],
       "links": {
         "网站": "http://bionet.ncpsb.org.cn/batman-tcm/",
         "论文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767940/",
-        "DOI": "https://doi.org/10.1093/nar/gkad926"
+        "DOI": "https://doi.org/10.1093/nar/gkad926",
+        "当前入口": "https://batman.app.bio-it.tech/batman-tcm/"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-12-27",
+      "access": "public-portal",
+      "license_note": "The public landing page was checked. Interactive searches and bulk data access were not tested. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-tcm-taiwan",
@@ -7698,7 +7711,7 @@
       ],
       "section": "中药组方 / 提取物",
       "title_zh": "TCMIO 中医药免疫肿瘤学数据库",
-      "summary_zh": "面向免疫肿瘤的中药/方剂–成分–靶点–通路库，提供浏览、下载与REST API",
+      "summary_zh": "可按方剂、药材或成分查找肿瘤免疫研究中的靶点和通路。下载页还列出返回 JSON 的查询接口。查到方法说明，未实测接口是否仍可用。",
       "tags": [
         "corpus"
       ],
@@ -7708,7 +7721,10 @@
         "DOI": "https://doi.org/10.3389/fphar.2020.00439"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-12-27",
+      "access": "public-portal",
+      "license_note": "The provider displays a copyright notice. The API guide is public. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-cemtdd",
@@ -7768,17 +7784,21 @@
       ],
       "section": "中药组方 / 提取物",
       "title_zh": "TCMBank 中药–成分–靶点–疾病库",
-      "summary_zh": "可下载的大规模中药–成分–靶点–疾病关系库，含文献自动抽取后人工核对的持续更新模块",
+      "summary_zh": "首页介绍药材、成分、疾病和基因靶点之间的关系。下载页可以打开，本次未能核实具体文件及获取条件。文章提到的计算预测还需独立验证。",
       "tags": [
         "corpus",
         "kg"
       ],
       "links": {
         "网站": "http://tcmbank.cn/",
-        "DOI": "https://doi.org/10.1038/s41392-023-01339-1"
+        "DOI": "https://doi.org/10.1038/s41392-023-01339-1",
+        "下载说明": "http://tcmbank.cn/Download"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-12-27",
+      "access": "public-portal",
+      "license_note": "The public landing page was checked. Interactive searches and bulk data access were not tested. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-itcm",
@@ -7792,16 +7812,20 @@
       ],
       "section": "中药组方 / 提取物",
       "title_zh": "ITCM 整合中医药与药效转录组平台",
-      "summary_zh": "整合多方剂/药材/成分/靶点，并提供496个中药成分的1488条药理转录谱；成分表达数据另见Synapse",
+      "summary_zh": "下载页把方剂、药材、成分、靶点和疾病分开列出，另有人工整理的关系和参考来源。追踪一条关系时，可以先查两端的名称和编号，再对照原始文献。",
       "tags": [
         "corpus"
       ],
       "links": {
         "网站": "http://itcm.biotcm.net/",
-        "DOI": "https://doi.org/10.1093/bib/bbad027"
+        "DOI": "https://doi.org/10.1093/bib/bbad027",
+        "下载说明": "http://itcm.biotcm.net/download.html"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-12-27",
+      "access": "public-files",
+      "license_note": "The provider lists files. Downloads were not executed. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-dcabm-tcm",
@@ -7810,7 +7834,7 @@
       "year": 2023,
       "section": "中药组方 / 提取物",
       "title_zh": "DCABM-TCM 中药入血成分与代谢物库",
-      "summary_zh": "DCABM-TCM 从论文中整理方剂、药材、入血成分与代谢物，并记录检测条件。比较研究前要核对样品与检测方法。",
+      "summary_zh": "原站公告已暂停在线查询，保留中药入血成分、药材等文件清单。发布方允许非商业使用，并要求引用原论文。比较不同研究时应区分样本来源和检测条件。",
       "tags": [
         "corpus"
       ],
@@ -7820,8 +7844,11 @@
         "DOI": "https://doi.org/10.1021/acs.jcim.3c00365"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "The database notice permits non-commercial use and requests citation of the original publication. Europe PMC separately lists CC BY-NC-ND for the article. No redistribution right inferred.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "service_status": "queries-suspended-files-listed"
     },
     {
       "id": "ds-cmaup",
@@ -7836,17 +7863,21 @@
       ],
       "section": "中药组方 / 提取物",
       "title_zh": "CMAUP 有用植物集体分子活性库",
-      "summary_zh": "BIDD的有用植物（含中药）多靶点活性、通路与疾病景观库，2024版扩展功能与关联信息，站点可下载",
+      "summary_zh": "CMAUP 2.0 的下载页把植物分类、全部成分、活性成分和靶点分表列出。比较研究规模时，要分清全部成分和筛出的活性成分，且该库覆盖的植物不限于中药。",
       "tags": [
         "corpus"
       ],
       "links": {
         "网站": "https://www.bidd.group/CMAUP/",
         "论文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767869/",
-        "DOI": "https://doi.org/10.1093/nar/gkad921"
+        "DOI": "https://doi.org/10.1093/nar/gkad921",
+        "下载说明": "https://www.bidd.group/CMAUP/download.html"
       },
       "status": "published",
-      "verified_at": "2026-09-12"
+      "verified_at": "2026-12-27",
+      "access": "public-files",
+      "license_note": "The provider lists files. Downloads were not executed. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-supertcm",

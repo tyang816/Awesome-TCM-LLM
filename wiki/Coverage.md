@@ -13,7 +13,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 364 | 获取条件 Access 322 · 许可备注 Licence notes 323 | 缺访问说明 42 · 缺许可备注 41 |
+| [数据 · Data](Datasets.md) | 364 | 获取条件 Access 332 · 许可备注 Licence notes 329 | 缺访问说明 32 · 缺许可备注 35 |
 | [模型与产品 · Models](Models.md) | 149 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 170 | 同族号 169 | 族号待查 1 |
 | [人物 · People](People.md) | 599 | 单列校方导师依据 266 | 按年度核招生目录及团队变动 |
@@ -52,12 +52,12 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 46 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 36 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-46 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+36 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 37</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 31</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
@@ -67,15 +67,10 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）](<https://arxiv.org/abs/2507.15275>) | `ds-chimed2` |
 | [古代经典名方关键信息表](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) | `ds-classic-formula-key` |
 | [中成药公开数据集（RAG-CPMF）](<https://gitee.com/tcmdoc/cpm>) | `ds-cpm` |
-| [BATMAN-TCM 2.0 中药成分–靶点注释库](<http://bionet.ncpsb.org.cn/batman-tcm/>) | `ds-batman-tcm` |
-| [CMAUP 有用植物集体分子活性库](<https://www.bidd.group/CMAUP/>) | `ds-cmaup` |
 | [国医典藏（中国中医古籍数字资源库）](<https://gydc-v4.cintcm.cn/>) | `ds-gydc` |
 | [中医证候标准化数据库](<http://tcmssd.ratcm.cn/>) | `ds-tcmssd` |
-| [ETCM 2.0 中医药百科全书](<http://www.tcmip.cn/ETCM2/front/>) | `ds-etcm` |
-| [ITCM 整合中医药与药效转录组平台](<http://itcm.biotcm.net/>) | `ds-itcm` |
 | [内蒙古自治区民族药目录](<https://ylbzj.nmg.gov.cn/zwgk/zfxxgk/fdzdgknr/bmwj/202312/P020231225623619008689.pdf>) | `ds-nmg-ethnic-drug-list` |
 | [中医证候本体与疾病–证候–方剂关联平台](<http://www.tcmip.cn/Syndrome/front/>) | `ds-sofda` |
-| [TCMBank 中药–成分–靶点–疾病库](<http://tcmbank.cn/>) | `ds-tcmbank` |
 | [HIT 2.0 草药成分靶点库](<http://hit2.badd-cao.net/>) | `ds-hit` |
 | [LTM-TCM 中西医分子表型链接库](<https://doi.org/10.1016/j.phrs.2022.106185>) | `ds-ltm-tcm` |
 | [国家中医药古籍数字图书馆](<http://www.cintcm.com/>) | `ds-ntcm-ancient-lib` |
@@ -83,7 +78,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [TCM-QG 中医文献问题生成（CHIP2020）](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=86895>) | `ds-tcm-qg` |
 | [SuperTCM 中药生物文化数据库](<https://doi.org/10.1016/j.biopha.2021.112315>) | `ds-supertcm` |
 | [Sowa Rigpa Materia Medica Dataset](<https://doi.org/10.1016/j.dib.2020.106498>) | `ds-sowa-rigpa-mm` |
-| [TCMIO 中医药免疫肿瘤学数据库](<http://tcmio.xielab.net/>) | `ds-tcmio` |
 | [ICD-11 传统医学病情补充章](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) | `ds-icd11-tm` |
 | [中医药知识服务平台](<https://www.tcmkb.cn/>) | `ds-tcmkb` |
 | [傣药基原植物数据库](<https://espc.cubg.cn/daim/index/index.html>) | `ds-dai-medicinal-plants` |
@@ -102,15 +96,11 @@ Priorities include regional model hubs, publication updates, library editions, i
 </details>
 
 <details>
-<summary>只缺获取方式 · Access missing · 5</summary>
+<summary>只缺获取方式 · Access missing · 1</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
-| [HERB 2.0 本草组鉴](<http://herb.ac.cn/v2>) | `ds-herb` |
 | [中药植物基因组数据库 2.0](<https://cbcb.cdutcm.edu.cn/TCMPG2/>) | `ds-tcmpg` |
-| [DCABM-TCM 中药入血成分与代谢物库](<http://bionet.ncpsb.org.cn/dcabm-tcm/>) | `ds-dcabm-tcm` |
-| [SymMap 2.0 症状映射中医药数据库](<http://www.symmap.org/>) | `ds-symmap` |
-| [TCM-ID 中医药信息数据库（NUS BIDD）](<https://www.bidd.group/TCMID/>) | `ds-tcm-id` |
 
 </details>
 

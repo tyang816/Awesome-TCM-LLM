@@ -40,3 +40,25 @@ The pairs below match on path, size and object ID for every listed data file. RE
 - [JMIR 原文](https://mhealth.jmir.org/2020/7/e16018/)列出阮邦志为第三作者，第 17 条参考文献指向 2017 年的手机采集系统。The citation establishes the bibliographic link. It does not establish reuse of the same photographs.
 - [中医药学院校讯第 12 页](https://scm.hkbu.edu.hk/content/ito/en/_jcr_content.ssocheck.json?pathPdf=%2Fcontent%2Fdam%2Fscm-assets%2Fscm%2Fnews-and-resource%2Fnewsletters%2FSCM_Newsletter_13.pdf#page=12)和[图书馆介绍](https://library.hkbu.edu.hk/announcement/20120601_ALA_InnovativeAward_backup.html)区分药用植物图像、中药标本和药材。另核[方剂查询页](https://sys01.lib.hkbu.edu.hk/cmed/cmfid/index.php?lang=eng)共 182 条。The formula catalogue was readable in Chinese and English. The plant, specimen and material search systems returned browser verification pages. Collection sizes were not inferred from the verification screens.
 - 下一步核实各库图像使用条款、当前标本记录量和研究项目后续发表。Image reuse terms, current specimen counts and subsequent project outputs remain open.
+
+## 3. 药材和网络药理数据库 / Herbal and network pharmacology databases
+
+核对 17 个入口和 6 个下载或记录页。把静态入口、文件清单、网页查询和数据许可分开记录。未下载数据库或测试在线分析任务。
+
+Ten entries were revised. Listing a file does not verify that its download completes. An article licence does not establish permission to redistribute database content.
+
+- `ds-dcabm-tcm` [DCABM-TCM](http://bionet.ncpsb.org.cn/dcabm-tcm/)
+- `ds-cmaup` [CMAUP](https://www.bidd.group/CMAUP/)
+- `ds-symmap` [SymMap 2.0](http://www.symmap.org/)
+- `ds-itcm` [ITCM](http://itcm.biotcm.net/)
+- `ds-tcmio` [TCMIO](http://tcmio.xielab.net/)
+- `ds-batman-tcm` [BATMAN-TCM 2.0](http://bionet.ncpsb.org.cn/batman-tcm/)
+- `ds-herb` [HERB 2.0](http://herb.ac.cn/v2)
+- `ds-etcm` [ETCM 2.0](http://www.tcmip.cn/ETCM2/front/)
+- `ds-tcmbank` [TCMBank](http://tcmbank.cn/)
+- `ds-tcm-id` [TCM-ID](https://www.bidd.group/TCMID/)
+
+- [DCABM-TCM](http://bionet.ncpsb.org.cn/dcabm-tcm/) 公告暂停在线服务，仍列文件并声明非商业用途和引用要求。Online queries were suspended at review time.
+- [CMAUP](https://www.bidd.group/CMAUP/download.html)、[SymMap](http://www.symmap.org/download/) 和 [ITCM](http://itcm.biotcm.net/download.html) 已核对文件目录。[TCMIO](http://tcmio.xielab.net/download) 提供接口说明。No API availability or service level is inferred.
+- [BATMAN-TCM](https://batman.app.bio-it.tech/batman-tcm/) 已重定向。HERB、ETCM、TCMBank 和 TCM-ID 入口可查。Downloading and redistribution conditions remain open where the site did not specify them.
+- 待复查 HIT 2.0 与 TCMKB 的动态界面、SuperTCM 与 TCMGeneDIT 的网关异常、TCM-Mesh 和 YaTCM 的拒绝访问，以及台湾中医药数据库的超时。These outcomes are point-in-time observations. None is treated as proof that a database has closed.

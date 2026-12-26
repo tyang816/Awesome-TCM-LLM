@@ -1321,19 +1321,19 @@ ds-tcmid:
   summary_en: The ECNU database links formulas, herbs, compounds and targets. Its Zenodo record uses the paper DOI. Full database access and reuse terms require separate checks. Distinguish this from TCM-ID.
 ds-tcm-id:
   title_en: TCM-ID
-  summary_en: TCM-ID connects formulas, herbs, constituents and targets. It is distinct from TCMID 2.0. Consult the 2020 correction alongside the 2006 article.
+  summary_en: TCM-ID from Singapore offers searches for prescriptions, herbs, constituents, targets and pharmacokinetics. Distinguish it from TCMID 2.0. Read the 2006 article alongside its 2020 correction.
 ds-etcm:
   title_en: ETCM 2.0
-  summary_en: Encyclopedia of TCM formulas, patent drugs, materia medica, and ingredients with target prediction and multi-scale networks; v1 site remains online.
+  summary_en: ETCM 2.0 links formulas, patent medicines, herbs and constituents. Check the formulation and distinguish predicted targets. Current bulk download terms remain unverified.
 ds-herb:
   title_en: HERB 2.0
-  summary_en: The first HERB release linked high-throughput experiments and publications. Version 2.0 adds clinical trials and meta-analyses. Check the evidence type behind each association.
+  summary_en: HERB 2.0 adds clinical trial and meta-analysis records. Identify whether an association comes from experimental, literature or clinical evidence. The portal was verified but bulk access remains unclear.
 ds-symmap:
   title_en: SymMap 2.0
-  summary_en: SymMap links symptom terms from two medical vocabularies with herbs, ingredients, targets and diseases. Read the original mapping paper and record the version of any tables used from the 2.0 site.
+  summary_en: The v2 download page lists 698 herbs, 2,285 TCM symptoms and 1,148 modern medical symptoms. Data tables and search keys are separate. Retain the source IDs when mapping terms.
 ds-batman-tcm:
   title_en: BATMAN-TCM 2.0
-  summary_en: Known and predicted TCM ingredient–target protein interactions, with greatly expanded TTI coverage and target-to-ingredient search.
+  summary_en: BATMAN-TCM supports ingredient and target lookup. The version 2 paper describes bulk downloads of documented and predicted associations. The former site now redirects. Current file access remains unverified.
 ds-tcm-taiwan:
   title_en: TCM Database@Taiwan
   summary_en: More than 20,000 pure compounds isolated from 453 TCM ingredients, each in 2D and 3D, for virtual screening. tcm.cmu.edu.tw timed out on this check.
@@ -1345,7 +1345,7 @@ ds-ltm-tcm:
   summary_en: 'Links 14 TCM databases with clinical records and classical books across symptoms, prescriptions, plants, ingredients, and targets: 1,928 symptoms, 48,126 prescriptions, 9,122 plants, 34,967 ingredients, and 13,109 targets. cloud.tasly.com does not resolve on this check.'
 ds-tcmio:
   title_en: TCMIO
-  summary_en: Immuno-oncology TCM database of prescriptions, herbs, ingredients, targets, and pathways, with downloads and a REST API.
+  summary_en: The database covers formulas, ingredients, targets and pathways in immuno-oncology. Its download page documents a JSON API. Live API responses were not tested.
 ds-cemtdd:
   title_en: CEMTDD
   summary_en: An herbal–compound–target–disease resource centered on Uygur and Kazakh medicines. The paper reports about 621 herbs.
@@ -1354,16 +1354,16 @@ ds-yatcm:
   summary_en: 1,813 prescriptions, 6,220 herbs, and 47,696 natural products, with target and pathway tools. The Nankai site returned 403 on this check.
 ds-tcmbank:
   title_en: TCMBank
-  summary_en: Large downloadable herb–ingredient–target–disease resource with literature-mining updates after manual checks.
+  summary_en: TCMBank maps herbs, constituents, diseases and gene targets. The download page responded, but individual files and access conditions remain unverified. Computational predictions require independent evaluation.
 ds-itcm:
   title_en: ITCM
-  summary_en: Integrated formula/herb/ingredient/target platform plus 1,488 pharmacotranscriptomic profiles for 496 TCM ingredients (expression data also on Synapse).
+  summary_en: The download page separates formulas, herbs, ingredients, targets and diseases from curated relationships and references. Trace a link using the entity identifiers and its source paper.
 ds-dcabm-tcm:
   title_en: DCABM-TCM
-  summary_en: DCABM-TCM connects prescriptions and herbs to constituents detected in blood, metabolites and detection conditions reported in the literature. Compare sample and assay conditions before pooling records.
+  summary_en: The live query service is suspended. The notice still lists files for constituents detected in blood and other records. The provider permits non-commercial use and asks users to cite the original paper.
 ds-cmaup:
   title_en: CMAUP
-  summary_en: BIDD landscape of multi-target activities, pathways, and diseases for useful plants including TCM herbs; 2024 update, downloadable from the official site.
+  summary_en: CMAUP 2.0 lists separate files for plant taxonomy, all ingredients, active ingredients and targets. Distinguish the two ingredient tables and note that coverage extends beyond Chinese medicine.
 ds-supertcm:
   title_en: SuperTCM
   summary_en: Charité resource of 6,516 TCM drugs, 5,372 botanical species, 55,772 active ingredients, 543 targets, 254 KEGG pathways, and 8,634 diseases. tcm.charite.de does not resolve on this check.
