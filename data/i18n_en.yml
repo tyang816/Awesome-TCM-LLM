@@ -8618,3 +8618,65 @@ person-li-yunlun-sdutcm:
   summary_en: Professor and doctoral supervisor studying cardiovascular disease and standardisation of hypertension patterns. Li took part in the BianCang planning workshop on interview design and multimodal data.
   orgs_en:
   - Shandong University of Traditional Chinese Medicine
+patent-jp6696222b2:
+  name_en: Locating tooth marks along the tongue contour
+  title_en: Locating tooth marks along the tongue contour
+  summary_en: A mask isolates the tongue. Comparing its outline with a convex hull locates individual indentations at the edge.
+  orgs_en:
+  - Dai Nippon Printing Co Ltd
+patent-jp2019180749a:
+  name_en: Clustering pixels to separate tongue and background
+  title_en: Clustering pixels to separate tongue and background
+  summary_en: Fujitsu and Kitasato University cluster pixels and compare the groups to extract an image region. The description uses tongue segmentation as an example.
+  orgs_en:
+  - Fujitsu Ltd
+  - Kitasato University
+patent-jp5385948b2:
+  name_en: Selecting reference images by cold, heat, deficiency and excess
+  title_en: Selecting reference images by cold, heat, deficiency and excess
+  summary_en: The system uses input features to filter reference tongue images into four groups combining cold or heat with excess or deficiency.
+  orgs_en: []
+patent-jp6593866b2:
+  name_en: Measuring tongue colour and three-dimensional shape
+  title_en: Measuring tongue colour and three-dimensional shape
+  summary_en: Chiba University uses controlled illumination in an integrating sphere and coordinates separate cameras for colour and shape.
+  orgs_en:
+  - Chiba University
+patent-jp7104913b2:
+  name_en: Two-stage alignment for a tongue photograph
+  title_en: Two-stage alignment for a tongue photograph
+  summary_en: Two overlays guide capture. One locates the mouth before protrusion and a second guides tongue position.
+  orgs_en:
+  - Kumamoto University
+  - Yamaguchi University
+patent-jp2016209313a:
+  name_en: Screen guidance for tongue image capture
+  title_en: Screen guidance for tongue image capture
+  summary_en: Kao and Chiba University overlay a guide on a live tongue image to help the subject adjust position before capture.
+  orgs_en:
+  - Kao Corp
+  - Chiba University
+patent-jp6650205b2:
+  name_en: A tongue support with a contrasting background
+  title_en: A tongue support with a contrasting background
+  summary_en: The support steadies the tongue and acts as a contrasting background for imaging. It is an acquisition accessory.
+  orgs_en:
+  - Kao Corp
+patent-jp2005137680a:
+  name_en: Measuring tongue colour in chromaticity coordinates
+  title_en: Measuring tongue colour in chromaticity coordinates
+  summary_en: The application uses tongue imaging to illustrate colour measurement by transforming camera values into chromaticity coordinates.
+  orgs_en:
+  - Konica Minolta Inc
+patent-jp2016018224a:
+  name_en: Mobile health information service incorporating East Asian medicine
+  title_en: Mobile health information service incorporating East Asian medicine
+  summary_en: This Japanese filing describes a mobile service for collecting and presenting health information with a database incorporating East Asian medicine.
+  orgs_en:
+  - Cyberwaon LLC
+patent-kr101028999b1:
+  name_en: Sequential tongue capture at three wavelengths
+  title_en: Sequential tongue capture at three wavelengths
+  summary_en: The Sangji University industry cooperation unit describes tongue detection followed by sequential image capture under three wavelengths.
+  orgs_en:
+  - 상지대학교산학협력단

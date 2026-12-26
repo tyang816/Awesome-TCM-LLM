@@ -51,3 +51,24 @@ Seven new families and two existing families were checked by application number,
 - `pat-cn120913881` 基于多模态中医大语言模型的数据分析方法、系统、终端及介质 · [CN120913881B](https://patents.google.com/patent/CN120913881B/zh) / [CN120913881A](https://patents.google.com/patent/CN120913881A/zh)
 
 待核查 CN121725975B。背景提到中药，现阶段需进一步确认专利核心方案与中医任务的关系。Mention in prior art alone was insufficient for inclusion.
+
+## 3. 日、韩舌象技术与知识服务 / Japanese and Korean publications
+
+日本文献从采集条件、图像分割到齿痕提取分别记录。另列一项涉及东洋医学数据库的移动服务。韩国文献补入分波长采集装置，并为两个已有编号核实申请公开与授权文本。按同族归并，未将设备一律标为 AI 模型。
+
+Nine new Japanese families include capture hardware, image processing and one mobile information service. One new Korean family covers sequential imaging. Two Korean application documents resolve to existing grants. Family links describe the publications checked, not an exhaustive legal search.
+
+| 研究问题 / Topic | 公开和授权文本 / Publications | 同族编号 / Family |
+| --- | --- | --- |
+| 用舌缘轮廓定位齿痕 `patent-jp6696222b2` | [JP6696222B2](https://patents.google.com/patent/JP6696222B2/ja) · [JP2017148386A](https://patents.google.com/patent/JP2017148386A/ja) | 59739315 |
+| 对像素分组以分离舌面和背景 `patent-jp2019180749a` | [JP2019180749A](https://patents.google.com/patent/JP2019180749A/ja) | 68337398 |
+| 按寒热虚实筛选舌象参考图 `patent-jp5385948b2` | [JP5385948B2](https://patents.google.com/patent/JP5385948B2/ja) · [JP2013017660A](https://patents.google.com/patent/JP2013017660A/ja) | 47689705 |
+| 同步测量舌面颜色与三维形状 `patent-jp6593866b2` | [JP6593866B2](https://patents.google.com/patent/JP6593866B2/ja) · [JP2016221212A](https://patents.google.com/patent/JP2016221212A/ja) | 57746741 |
+| 分别对齐嘴部与伸出的舌头 `patent-jp7104913b2` | [JP7104913B2](https://patents.google.com/patent/JP7104913B2/ja) · [JP2019213652A](https://patents.google.com/patent/JP2019213652A/ja) | 68917930 |
+| 让舌照实时画面对齐屏幕轮廓 `patent-jp2016209313a` | [JP2016209313A](https://patents.google.com/patent/JP2016209313A/ja) | 57548896 |
+| 稳定舌头位置的拍摄支架 `patent-jp6650205b2` | [JP6650205B2](https://patents.google.com/patent/JP6650205B2/ja) · [JP2016185281A](https://patents.google.com/patent/JP2016185281A/ja) | 57202926 |
+| 从照片中测量舌色的色度坐标 `patent-jp2005137680a` | [JP2005137680A](https://patents.google.com/patent/JP2005137680A/ja) | 34689034 |
+| 结合东洋医学资料的移动健康信息服务 `patent-jp2016018224a` | [JP2016018224A](https://patents.google.com/patent/JP2016018224A/ja) | 55233444 |
+| 依次切换三种波长的舌象拍摄装置 `patent-kr101028999b1` | [KR101028999B1](https://patents.google.com/patent/KR101028999B1/ko) | 44050047 |
+| 使用反射镜和扩散板的舌象成像装置 `pat-kr100971541b1` | [KR100971541B1](https://patents.google.com/patent/KR100971541B1/ko) · [KR20100027296A](https://patents.google.com/patent/KR20100027296A/ko) | 42178290 |
+| 舌照校正与辅助分析系统 `pat-kr101809819b1` | [KR101809819B1](https://patents.google.com/patent/KR101809819B1/ko) · [KR20170099066A](https://patents.google.com/patent/KR20170099066A/en) | 59761313 |

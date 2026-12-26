@@ -42039,10 +42039,26 @@ items:
     专利: https://patents.google.com/patent/KR100971541B1/ko
     KR20100027296A: https://patents.google.com/patent/KR20100027296A/ko
   status: published
-  verified_at: '2026-12-26'
-  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  verified_at: '2026-12-27'
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  priority_date: '2008-09-02'
+  filing_date: '2008-09-02'
+  publication_date: '2010-07-21'
+  family_checked_at: '2026-12-27'
+  original_title: 설 영상 촬영 시스템
+  family_members:
+  - publication: KR20100027296A
+    application_number: KR1020080086151A
+    date: '2010-03-11'
+    source: https://patents.google.com/patent/KR20100027296A/ko
+  inventors:
+  - 전영주
+  - 김근호
+  - 유현희
+  - 이전
+  - 김종열
 - id: pat-kr102788264b1
   name: 根据不同压力下的图像判断舌苔状态
   type: patent
@@ -44244,8 +44260,21 @@ items:
     专利: https://patents.google.com/patent/KR101809819B1/ko
     KR20170099066A: https://patents.google.com/patent/KR20170099066A/en
   status: published
-  verified_at: '2026-12-26'
-  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  verified_at: '2026-12-27'
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  priority_date: '2016-02-23'
+  filing_date: '2016-02-23'
+  publication_date: '2017-12-18'
+  family_checked_at: '2026-12-27'
+  original_title: 혀 이미지를 기반으로 한 설진 방법 및 시스템
+  family_members:
+  - publication: KR20170099066A
+    application_number: KR1020160020966A
+    date: '2017-08-31'
+    source: https://patents.google.com/patent/KR20170099066A/en
+  inventors:
+  - 정종율
+  - 이진수
 - id: pat-cn105117611a
   name: 卷积神经网络舌诊模型的选择与测试
   type: patent
@@ -52468,3 +52497,278 @@ items:
   supervision_checked_at: '2026-12-27'
   related_ids:
   - person-lu-wenpeng
+- id: patent-jp6696222b2
+  type: patent
+  name: 用舌缘轮廓定位齿痕
+  year: 2020
+  venue: JP6696222B2
+  date: 2020.05.20
+  tags:
+  - patent
+  - tongue
+  summary_zh: 先选出舌缘的检测区域，再比较实际轮廓和包住它的最小凸多边形。两者之间的凹陷用于定位每个齿痕。
+  links:
+    JP6696222B2: https://patents.google.com/patent/JP6696222B2/ja
+    JP2017148386A: https://patents.google.com/patent/JP2017148386A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '59739315'
+  application_number: JP2016035562A
+  priority_date: '2016-02-26'
+  filing_date: '2016-02-26'
+  publication_date: '2020-05-20'
+  family_checked_at: '2026-12-27'
+  original_title: 舌画像処理装置、舌画像処理方法及び舌画像処理用プログラム
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: JP2017148386A
+    application_number: JP2016035562A
+    date: '2017-08-31'
+    source: https://patents.google.com/patent/JP2017148386A/ja
+  orgs:
+  - Dai Nippon Printing Co Ltd
+- id: patent-jp2019180749a
+  type: patent
+  name: 对像素分组以分离舌面和背景
+  year: 2019
+  venue: JP2019180749A
+  date: 2019.10.24
+  tags:
+  - patent
+  - tongue
+  summary_zh: 富士通和北里大学的申请先按像素值分组，再比较各组，找出目标区域。说明书以去除舌照中的嘴唇、牙齿和周围皮肤为例。
+  links:
+    JP2019180749A: https://patents.google.com/patent/JP2019180749A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '68337398'
+  application_number: JP2018074622A
+  priority_date: '2018-04-09'
+  filing_date: '2018-04-09'
+  publication_date: '2019-10-24'
+  family_checked_at: '2026-12-27'
+  original_title: 画像処理プログラム、画像処理装置、および画像処理方法
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  orgs:
+  - Fujitsu Ltd
+  - Kitasato University
+- id: patent-jp5385948b2
+  type: patent
+  name: 按寒热虚实筛选舌象参考图
+  year: 2014
+  venue: JP5385948B2
+  date: 2014.01.08
+  tags:
+  - patent
+  - tongue
+  summary_zh: 输入舌象特征后，程序在实寒、虚寒、实热、虚热四组中筛选参考图片，供使用者比较。
+  links:
+    JP5385948B2: https://patents.google.com/patent/JP5385948B2/ja
+    JP2013017660A: https://patents.google.com/patent/JP2013017660A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '47689705'
+  application_number: JP2011153433A
+  priority_date: '2011-07-12'
+  filing_date: '2011-07-12'
+  publication_date: '2014-01-08'
+  family_checked_at: '2026-12-27'
+  original_title: 舌診支援プログラム、舌診支援装置
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: JP2013017660A
+    application_number: JP2011153433A
+    date: '2013-01-31'
+    source: https://patents.google.com/patent/JP2013017660A/ja
+- id: patent-jp6593866b2
+  type: patent
+  name: 同步测量舌面颜色与三维形状
+  year: 2019
+  venue: JP6593866B2
+  date: 2019.10.23
+  tags:
+  - patent
+  - tongue
+  summary_zh: 千叶大学用积分球控制照明，分别设置颜色相机和形状测量相机，由同一系统控制拍摄时机。
+  links:
+    JP6593866B2: https://patents.google.com/patent/JP6593866B2/ja
+    JP2016221212A: https://patents.google.com/patent/JP2016221212A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '57746741'
+  application_number: JP2015132125A
+  priority_date: '2015-05-28'
+  filing_date: '2015-06-30'
+  publication_date: '2019-10-23'
+  family_checked_at: '2026-12-27'
+  original_title: 舌の立体形状計測システム
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: JP2016221212A
+    application_number: JP2015132125A
+    date: '2016-12-28'
+    source: https://patents.google.com/patent/JP2016221212A/ja
+  orgs:
+  - Chiba University
+- id: patent-jp7104913b2
+  type: patent
+  name: 分别对齐嘴部与伸出的舌头
+  year: 2022
+  venue: JP7104913B2
+  date: 2022.07.22
+  tags:
+  - patent
+  - tongue
+  summary_zh: 拍摄时先对齐嘴部位置，伸舌后再按第二层提示调整舌头。两次定位针对不同阶段，方便比较重复拍摄条件。
+  links:
+    JP7104913B2: https://patents.google.com/patent/JP7104913B2/ja
+    JP2019213652A: https://patents.google.com/patent/JP2019213652A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '68917930'
+  application_number: JP2018111711A
+  priority_date: '2018-06-12'
+  filing_date: '2018-06-12'
+  publication_date: '2022-07-22'
+  family_checked_at: '2026-12-27'
+  original_title: 撮像装置と撮像プログラムと画像判定装置と画像判定プログラムと画像処理システム
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: JP2019213652A
+    application_number: JP2018111711A
+    date: '2019-12-19'
+    source: https://patents.google.com/patent/JP2019213652A/ja
+  orgs:
+  - Kumamoto University
+  - Yamaguchi University
+- id: patent-jp2016209313a
+  type: patent
+  name: 让舌照实时画面对齐屏幕轮廓
+  year: 2016
+  venue: JP2016209313A
+  date: 2016.12.15
+  tags:
+  - patent
+  - tongue
+  summary_zh: 花王和千叶大学把实时舌照和引导轮廓叠在屏幕上，让受试者调整位置后再拍摄。
+  links:
+    JP2016209313A: https://patents.google.com/patent/JP2016209313A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '57548896'
+  application_number: JP2015096073A
+  priority_date: '2015-05-08'
+  filing_date: '2015-05-08'
+  publication_date: '2016-12-15'
+  family_checked_at: '2026-12-27'
+  original_title: 舌画像取得方法及び舌画像取得装置
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  orgs:
+  - Kao Corp
+  - Chiba University
+- id: patent-jp6650205b2
+  type: patent
+  name: 稳定舌头位置的拍摄支架
+  year: 2020
+  venue: JP6650205B2
+  date: 2020.02.19
+  tags:
+  - patent
+  - tongue
+  summary_zh: 花王提出用支架固定拍摄位置，同时提供有色差的背景，便于将舌头从画面中分离。这是采集设备。
+  links:
+    JP6650205B2: https://patents.google.com/patent/JP6650205B2/ja
+    JP2016185281A: https://patents.google.com/patent/JP2016185281A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '57202926'
+  application_number: JP2015067515A
+  priority_date: '2015-03-27'
+  filing_date: '2015-03-27'
+  publication_date: '2020-02-19'
+  family_checked_at: '2026-12-27'
+  original_title: 舌受け治具
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: JP2016185281A
+    application_number: JP2015067515A
+    date: '2016-10-27'
+    source: https://patents.google.com/patent/JP2016185281A/ja
+  orgs:
+  - Kao Corp
+- id: patent-jp2005137680a
+  type: patent
+  name: 从照片中测量舌色的色度坐标
+  year: 2005
+  venue: JP2005137680A
+  date: 2005.06.02
+  tags:
+  - patent
+  - tongue
+  summary_zh: 以舌诊为例，将数码照片中的颜色换算为色度坐标，便于比较不同图像的颜色记录。
+  links:
+    JP2005137680A: https://patents.google.com/patent/JP2005137680A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '34689034'
+  application_number: JP2003378751A
+  priority_date: '2003-11-07'
+  filing_date: '2003-11-07'
+  publication_date: '2005-06-02'
+  family_checked_at: '2026-12-27'
+  original_title: 器官色計測システムおよびプログラム
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  orgs:
+  - Konica Minolta Inc
+- id: patent-jp2016018224a
+  type: patent
+  name: 结合东洋医学资料的移动健康信息服务
+  year: 2016
+  venue: JP2016018224A
+  date: 2016.02.01
+  tags:
+  - patent
+  - knowledge
+  summary_zh: 日本申请提出通过移动终端与数据库收集和提供健康信息，涉及东洋医学知识的组织与使用。适合研究信息服务设计。
+  links:
+    JP2016018224A: https://patents.google.com/patent/JP2016018224A/ja
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '55233444'
+  application_number: JP2014138259A
+  priority_date: '2014-07-04'
+  filing_date: '2014-07-04'
+  publication_date: '2016-02-01'
+  family_checked_at: '2026-12-27'
+  original_title: 健康状態予測診断利用サービスシステム
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  orgs:
+  - Cyberwaon LLC
+- id: patent-kr101028999b1
+  type: patent
+  name: 依次切换三种波长的舌象拍摄装置
+  year: 2011
+  venue: KR101028999B1
+  date: 2011.04.14
+  tags:
+  - patent
+  - tongue
+  summary_zh: 韩国尚志大学产学合作团的方案先检测舌头，再依次切换三种波长的光源拍照。比较图像时要留意采集次序。
+  links:
+    KR101028999B1: https://patents.google.com/patent/KR101028999B1/ko
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '44050047'
+  application_number: KR1020100069054A
+  priority_date: '2010-07-16'
+  filing_date: '2010-07-16'
+  publication_date: '2011-04-14'
+  family_checked_at: '2026-12-27'
+  original_title: 설진 영상 촬영장치 및 방법
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  inventors:
+  - 이상석
+  - 남동현
+  - 노재혁
+  orgs:
+  - 상지대학교산학협력단

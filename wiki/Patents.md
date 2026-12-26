@@ -2,17 +2,17 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 177 条题录，按主文献的公开或公告年份排列。已核对 176 条的同族编号，另有 1 条待核对。
+共 187 条题录，按主文献的公开或公告年份排列。已核对 186 条的同族编号，另有 1 条待核对。
 
-按主文献编号统计　CN 124 · KR 24 · US 12 · JP 6 · WO 6 · TW 3 · AU 1 · PL 1
+按主文献编号统计　CN 124 · KR 25 · JP 15 · US 12 · WO 6 · TW 3 · AU 1 · PL 1
 
-含同族链接可查到 272 个不同的文献号　CN 156 · KR 36 · US 33 · WO 14 · JP 12 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+含同族链接可查到 287 个不同的文献号　CN 156 · KR 37 · US 33 · JP 26 · WO 14 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 Publication numbers include linked family members. Search for a publication or family ID below. Each family counts once in the catalogue.
 
 在本页查找公开号或族号即可定位。同族链接不另计条数。WO 为国际公布。题录不代表专利有效或技术已经过临床验证。
 
-[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2006](#catalog-year-2006) · [2004](#catalog-year-2004) · [1982](#catalog-year-1982)
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2006](#catalog-year-2006) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [1982](#catalog-year-1982)
 
 <a name="catalog-year-2026"></a>
 
@@ -184,11 +184,12 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 3</summary>
+<summary>2022 · 4</summary>
 
 - [*CN114141361B*] **基于症状术语映射与深度学习的中医处方推荐方法** 将不同写法的症状词映射到统一术语，再用神经网络给候选药名排序。可与大模型处方推荐论文对照方法，不代表同一个模型。 [Beijing Jiaotong University] 同族 80387976 [[授权](https://patents.google.com/patent/CN114141361B/zh)] [[公开](https://patents.google.com/patent/CN114141361A/zh)]
 - [*CN115423052A*] **一种基于多图注意力的中医证型分类方法** 把症状之间的关系画成一张图，把症状和证素的联系画成另一张图。模型合并两张图的信息，再判断证型。 [Nanjing Dajing Tcm Information Technology Co ltd] 同族 84207782 [[CN115423052A](https://patents.google.com/patent/CN115423052A/zh)] [[CN115423052B](https://patents.google.com/patent/CN115423052B/zh)] [[US20230335296A1](https://patents.google.com/patent/US20230335296A1/en)] [[US11948693B2](https://patents.google.com/patent/US11948693B2/en)]
 - [*TW202242903A*] **可伸缩气囊上的脉诊传感器定位** 讨论传感器感应区、气囊边缘和定位件之间的位置关系，关注腕部测量时的对齐问题。 [友達光電股份有限公司] 同族 80137443 [[专利](https://patents.google.com/patent/TW202242903A/zh)] [[CN114027796B](https://patents.google.com/patent/CN114027796B/zh)] [[TWI759186B](https://patents.google.com/patent/TWI759186B/zh)] [[US12551123B2](https://patents.google.com/patent/US12551123B2/en)]
+- [*JP7104913B2*] **分别对齐嘴部与伸出的舌头** 拍摄时先对齐嘴部位置，伸舌后再按第二层提示调整舌头。两次定位针对不同阶段，方便比较重复拍摄条件。 [Kumamoto University，Yamaguchi University] 同族 68917930 [[JP7104913B2](https://patents.google.com/patent/JP7104913B2/ja)] [[JP2019213652A](https://patents.google.com/patent/JP2019213652A/ja)]
 
 </details>
 
@@ -204,20 +205,24 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2020"></a>
 
 <details>
-<summary>2020 · 3</summary>
+<summary>2020 · 5</summary>
 
 - [*US20200211706A1*] **利用复核记录更新中医辅助判断模型** 描述模型训练、结果复核与后续更新的衔接，重点在于哪些新增记录进入训练环节。美国公开文本与中国、国际同族合并。 [广东工业大学] 同族 60489851 [[专利](https://patents.google.com/patent/US20200211706A1/en)] [[CN107451407A](https://patents.google.com/patent/CN107451407A/en)] [[WO2019024380A1](https://patents.google.com/patent/WO2019024380A1/en)]
+- [*JP6696222B2*] **用舌缘轮廓定位齿痕** 先选出舌缘的检测区域，再比较实际轮廓和包住它的最小凸多边形。两者之间的凹陷用于定位每个齿痕。 [Dai Nippon Printing Co Ltd] 同族 59739315 [[JP6696222B2](https://patents.google.com/patent/JP6696222B2/ja)] [[JP2017148386A](https://patents.google.com/patent/JP2017148386A/ja)]
 - [*KR20200022110A*] **韩医临床数据采集与深度学习分析系统** 韩国申请把临床资料收集、模型分析和个性化信息输出串联起来。公开说明可用于研究系统分工，未确认配套数据或模型权重开放。 同族 69937945 [[专利](https://patents.google.com/patent/KR20200022110A/ko)]
 - [*KR20200022106A*] **结合知识推理和深度学习的韩医信息系统** 系统把依据知识关系得出的结果与深度学习结果交给韩医师查看，可用来研究两类推理信息如何呈现。 [주식회사 위담바이오] 同族 69938227 [[专利](https://patents.google.com/patent/KR20200022106A/ko)]
+- [*JP6650205B2*] **稳定舌头位置的拍摄支架** 花王提出用支架固定拍摄位置，同时提供有色差的背景，便于将舌头从画面中分离。这是采集设备。 [Kao Corp] 同族 57202926 [[JP6650205B2](https://patents.google.com/patent/JP6650205B2/ja)] [[JP2016185281A](https://patents.google.com/patent/JP2016185281A/ja)]
 
 </details>
 
 <a name="catalog-year-2019"></a>
 
 <details>
-<summary>2019 · 5</summary>
+<summary>2019 · 7</summary>
 
 - [*KR20190129342A*] **人工智能辅助腕部脉搏测量** 文献讨论腕部脉搏定位、采集与算法分析如何接到同一台设备上，可与较早的压力阵列装置对照。 [(주)에이치피케이] 同族 68729028 [[专利](https://patents.google.com/patent/KR20190129342A/ko)]
+- [*JP2019180749A*] **对像素分组以分离舌面和背景** 富士通和北里大学的申请先按像素值分组，再比较各组，找出目标区域。说明书以去除舌照中的嘴唇、牙齿和周围皮肤为例。 [Fujitsu Ltd，Kitasato University] 同族 68337398 [[JP2019180749A](https://patents.google.com/patent/JP2019180749A/ja)]
+- [*JP6593866B2*] **同步测量舌面颜色与三维形状** 千叶大学用积分球控制照明，分别设置颜色相机和形状测量相机，由同一系统控制拍摄时机。 [Chiba University] 同族 57746741 [[JP6593866B2](https://patents.google.com/patent/JP6593866B2/ja)] [[JP2016221212A](https://patents.google.com/patent/JP2016221212A/ja)]
 - [*KR102022163B1*] **用深度图判断舌照是否需要重拍** 根据相机测到的深度检查伸舌形态。超出预设范围时，设备会提示重新采集。 [韩国韩医学研究院] 同族 66282456 [[专利](https://patents.google.com/patent/KR102022163B1/ko)]
 - [*CN109461154A*] **一种舌象检测方法、装置、客户端、服务器及系统** 模型先给舌象做标记，用户可以提交更正。系统判断是否采纳修改，再将确认后的标记与原图一起分析。 [BOE Technology Group Co Ltd] 同族 65610873 [[CN109461154A](https://patents.google.com/patent/CN109461154A/zh)] [[US20200160512A1](https://patents.google.com/patent/US20200160512A1/en)] [[US11138726B2](https://patents.google.com/patent/US11138726B2/en)]
 - [*JP6450085B2*] **用日语拟声拟态词检索舌色记录** 专利描述如何把日语症状表述与舌色资料关联，并按输入的拟声拟态词检索和显示对应颜色。公开和授权文本合列。 [Femto Deployments Inc] 同族 54596074 [[专利](https://patents.google.com/patent/JP6450085B2/en)] [[JP2015202208A](https://patents.google.com/patent/JP2015202208A/en)]
@@ -252,9 +257,11 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2016"></a>
 
 <details>
-<summary>2016 · 1</summary>
+<summary>2016 · 3</summary>
 
+- [*JP2016209313A*] **让舌照实时画面对齐屏幕轮廓** 花王和千叶大学把实时舌照和引导轮廓叠在屏幕上，让受试者调整位置后再拍摄。 [Kao Corp，Chiba University] 同族 57548896 [[JP2016209313A](https://patents.google.com/patent/JP2016209313A/ja)]
 - [*US9445732B2*] **中医脉搏传感器的定位与信号干扰** 香港应用科技研究院的美国专利，讨论腕部传感器的定位以及驱动装置的压力波动如何干扰记录。适合查阅机械装置对信号采集的影响。 [香港应用科技研究院] 同族 51789802 [[专利](https://patents.google.com/patent/US9445732B2/en)] [[US20140323886A1](https://patents.google.com/patent/US20140323886A1/en)]
+- [*JP2016018224A*] **结合东洋医学资料的移动健康信息服务** 日本申请提出通过移动终端与数据库收集和提供健康信息，涉及东洋医学知识的组织与使用。适合研究信息服务设计。 [Cyberwaon LLC] 同族 55233444 [[JP2016018224A](https://patents.google.com/patent/JP2016018224A/ja)]
 
 </details>
 
@@ -273,9 +280,10 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2014"></a>
 
 <details>
-<summary>2014 · 1</summary>
+<summary>2014 · 2</summary>
 
 - [*KR20140058806A*] **结合症状问卷与辨证问题的韩医系统** 两组问卷分别记录主观症状和辨证信息。韩文原文中的“辨證”有助于理解英文机译题名的实际含义。 [한국 한의학 연구원] 同族 50888881 [[专利](https://patents.google.com/patent/KR20140058806A/ko)]
+- [*JP5385948B2*] **按寒热虚实筛选舌象参考图** 输入舌象特征后，程序在实寒、虚寒、实热、虚热四组中筛选参考图片，供使用者比较。 同族 47689705 [[JP5385948B2](https://patents.google.com/patent/JP5385948B2/ja)] [[JP2013017660A](https://patents.google.com/patent/JP2013017660A/ja)]
 
 </details>
 
@@ -301,9 +309,10 @@ Publication numbers include linked family members. Search for a publication or f
 <a name="catalog-year-2011"></a>
 
 <details>
-<summary>2011 · 1</summary>
+<summary>2011 · 2</summary>
 
 - [*KR101033295B1*] **用压电传感器阵列记录脉搏的系统** 韩国公开文本介绍阵列式脉搏采集垫，便于比较单点测量和多个位置同时记录的设计。 [광주과학기술원] 同族 44044976 [[专利](https://patents.google.com/patent/KR101033295B1/ko)]
+- [*KR101028999B1*] **依次切换三种波长的舌象拍摄装置** 韩国尚志大学产学合作团的方案先检测舌头，再依次切换三种波长的光源拍照。比较图像时要留意采集次序。 [상지대학교산학협력단] 同族 44050047 [[KR101028999B1](https://patents.google.com/patent/KR101028999B1/ko)]
 
 </details>
 
@@ -345,6 +354,15 @@ Publication numbers include linked family members. Search for a publication or f
 <summary>2006 · 1</summary>
 
 - [*WO2006115826A2*] **利用面部参照比较两次拍摄的舌象** 国际公布文本用同一人的面部区域校准两次拍摄的颜色，再比较舌象变化。美国文本另涉及多端图像处理，查具体技术范围时需分开阅读。 [Eastman Kodak Co，Carestream Health Inc] 同族 36922104 [[WO2006115826A2](https://patents.google.com/patent/WO2006115826A2/en)] [[US20060247502A1](https://patents.google.com/patent/US20060247502A1/en)] [[WO2006115826A3](https://patents.google.com/patent/WO2006115826A3/en)] [[EP1874188A2](https://patents.google.com/patent/EP1874188A2/en)] [[CN101247760A](https://patents.google.com/patent/CN101247760A/zh)] [[US7444071B2](https://patents.google.com/patent/US7444071B2/en)] [[JP2008538992A](https://patents.google.com/patent/JP2008538992A/ja)]
+
+</details>
+
+<a name="catalog-year-2005"></a>
+
+<details>
+<summary>2005 · 1</summary>
+
+- [*JP2005137680A*] **从照片中测量舌色的色度坐标** 以舌诊为例，将数码照片中的颜色换算为色度坐标，便于比较不同图像的颜色记录。 [Konica Minolta Inc] 同族 34689034 [[JP2005137680A](https://patents.google.com/patent/JP2005137680A/ja)]
 
 </details>
 
