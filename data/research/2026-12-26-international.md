@@ -275,3 +275,11 @@ These records describe digital transcriptions of historical works. Each links to
 - 《左传医事拔钞》同一底本的 0.2.0、0.2.1、0.2.2、0.3.0 合为一项，采用 0.3.0。按[登记说明](https://doi.org/10.5281/zenodo.24785296)，CC BY 4.0 仅涉及该版享有权利的说明与编排。[馆藏影像另查](https://rmda.kulib.kyoto-u.ac.jp/reuse)。
 - 《皮肤新编》可查晚清术语翻译与表格位置。《医家七要》合订《脉候编》。《松斋医话》和《跻寿馆学规》可查出诊和医学教育史。转录仅作查找线索，尚未逐字比对原图。
 - 后续核对其他馆藏的异题名、合订和卷次差异，继续检索日本国书、韩国古医书及欧美图书馆。保留来源链接，不转存原件。
+
+## 双语数据目录 · English dataset index
+
+[中文](../../wiki/Datasets.md) · [English](../../wiki/Datasets_EN.md)
+
+两种语言使用同一组去重后的资料。补齐 49 个英文展示名和 66 种链接标签。按 12 个分类逐条比较，两页均列 305 条，616 个外部链接的地址和顺序一致。这里的链接数按出现次数计，不代表逐个下载成功。英文标题包括编辑翻译，原题和馆藏号请查题录与来源页。
+
+The two editions share one catalogue and the same external links. Some English names are editorial translations. Check the source for the original title, version and access terms.

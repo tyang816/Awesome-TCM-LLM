@@ -61,6 +61,72 @@ SECTION_EN = {
 }
 
 LINK_LABEL_EN = {
+    "第三方教材子集": "Third-party textbook subset",
+    "方书": "Formula books",
+    "医案": "Case histories",
+    "本草": "Materia medica",
+    "针灸": "Acupuncture",
+    "医集": "Collected works",
+    "诊断": "Diagnosis",
+    "妇儿": "Obstetrics and paediatrics",
+    "工具书": "Reference works",
+    "养生": "Health preservation",
+    "外科": "Surgery",
+    "数据许可": "Data licence",
+    "数据存档": "Data archive",
+    "期刊论文": "Journal article",
+    "期刊配套项目": "Journal companion project",
+    "项目说明": "Documentation",
+    "2026 版": "2026 edition",
+    "第三方图格式": "Third-party graph",
+    "项目": "Project",
+    "评分模型": "Scoring model",
+    "版本 DOI": "Version DOI",
+    "旧仓库（本次无法访问）": "Old repository (unavailable)",
+    "英文原书": "English original",
+    "标准详情": "Standard details",
+    "概念DOI": "Concept DOI",
+    "版本记录": "Version history",
+    "数据 v2": "Data v2",
+    "数据 v1": "Data v1",
+    "文件目录": "Files",
+    "2020通知": "2020 notice",
+    "2023通知": "2023 notice",
+    "2025通知": "2025 notice",
+    "方剂": "Formulas",
+    "任务许可": "Task licence",
+    "源数据说明": "Source data notes",
+    "下载": "Download",
+    "许可": "Licence",
+    "原始文件": "Original files",
+    "版本DOI": "Version DOI",
+    "另一次存档": "Other deposit",
+    "另一镜像": "Other mirror",
+    "版本总览": "Versions",
+    "分藏说明": "Collection locations",
+    "指南": "Guide",
+    "条款": "Terms",
+    "机构": "Institution",
+    "数据与代码": "Data and code",
+    "会议": "Conference",
+    "配套论文": "Related paper",
+    "Zenodo 同名记录": "Zenodo record with the same title",
+    "原书目录": "Original catalogue",
+    "馆藏": "Library",
+    "各版记录": "Versions",
+    "前一版": "Previous version",
+    "数据论文": "Data paper",
+    "预测结果": "Predictions",
+    "第 1 版": "Version 1",
+    "关联论文": "Related study",
+    "开放论文": "Open article",
+    "初版": "First edition",
+    "版本比较": "Compare versions",
+    "配套项目": "Related project",
+    "配套工具": "Companion tool",
+    "WHO 原书": "WHO publication",
+    "馆藏原书": "Library copy",
+    "书目": "Bibliography",
     "论文": "Paper",
     "更正": "Correction",
     "补充材料": "Supplement",
@@ -261,6 +327,7 @@ WIKI_SURVEYS = "wiki/Surveys.md"
 WIKI_PATENTS = "wiki/Patents.md"
 WIKI_PAPERS = "wiki/Papers.md"
 WIKI_DATASETS = "wiki/Datasets.md"
+WIKI_DATASETS_EN = "wiki/Datasets_EN.md"
 WIKI_COURSES = "wiki/Courses.md"
 
 
@@ -1115,7 +1182,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
     paths = [
         (t("查论文", "Research"), f"[{t('论文与工具', 'Papers and tools')} {n['papers']}](wiki/Papers.md) · "
          f"[{t('综述', 'Surveys')} {n['surveys']}](wiki/Surveys.md) · " + jump(1, "附代码", "With code"), "papers"),
-        (t("找数据", "Datasets"), f"[{t('完整目录', 'All datasets')} {n['datasets']}](wiki/Datasets.md) · "
+        (t("找数据", "Datasets"), f"[{t('完整目录', 'All datasets')} {n['datasets']}]({t(WIKI_DATASETS, WIKI_DATASETS_EN)}) · "
          + jump(2, "版本与访问", "Versions and access"), "datasets"),
         (t("选模型", "Models"), f"[{t('模型与产品', 'Models and products')} {n['models']}](wiki/Models.md) · "
          + jump(0, "中医权重入口", "TCM checkpoints"), "models"),
@@ -1707,9 +1774,11 @@ def build_expert_section(experts: list[dict], lang: str, all_items: list[dict] |
     return lines
 
 
-def render_catalog_page(lines: list[str]) -> str:
+def render_catalog_page(lines: list[str], lang: str = "zh") -> str:
     """Build in-page navigation for both topic sections and annual lists."""
     navigation = "[分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)"
+    if lang == "en":
+        navigation = "[Home](../README_EN.md) · [Topics](Topics.md) · [Quick lookup](QuickFind.md) · [Coverage](Coverage.md)"
     sections = [(i, re.sub(r"（[0-9]+）$", "", line[3:]))
                 for i, line in enumerate(lines) if line.startswith("## ")]
     yearly = not sections
@@ -1855,7 +1924,7 @@ def build_dataset_section(datasets: list[dict], lang: str) -> list[str]:
     intro = (
         f"完整列表共 {total} 个，写在 [Wiki · 数据集]({WIKI_DATASETS}) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页]({PORTAL_ZH}) 检索。"
         if lang == "zh"
-        else f"Full list of {total} datasets is on [Wiki · Datasets]({WIKI_DATASETS}) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page]({PORTAL_ZH})."
+        else f"Full list of {total} datasets is on [Wiki · Datasets]({WIKI_DATASETS_EN}) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page]({PORTAL_ZH})."
     )
     lines = [title, "", intro, ""]
     seen = set()
@@ -1998,37 +2067,49 @@ def build_wiki_models(buckets: dict[str, list[dict]]) -> str:
     return render_catalog_page(lines)
 
 
-def build_wiki_datasets(buckets: dict[str, list[dict]]) -> str:
+def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
+    """Use the same canonical records, section order and anchor numbers for both editions."""
+    zh = lang == "zh"
     datasets = buckets["dataset"]
     by_section: dict[str, list[dict]] = defaultdict(list)
     for entry in datasets:
         section = entry.get("section") or "其他"
         if section == HF_SECTION:
             continue
-        by_section[section].append(entry)
+        by_section[section].append(entry if zh else apply_i18n(entry, i18n or {}))
     lines = [
-        "# Datasets",
+        "# 数据集 · Datasets",
+        "",
+        "中文 · [English](Datasets_EN.md)",
         "",
         "数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。不同任务可查[评测基准](Benchmarks.md)。页面会标出无法访问的官网或服务异常的入口。",
         "",
         "文件数按发布页计，含说明、代码和压缩包。公开题录不保证可以下载。许可标签可能分别适用于标注、代码或其他文件，使用前请核对原页。",
         "",
     ]
-    for section in DATASET_SECTION_ORDER_ZH:
+    if not zh:
+        lines = [
+            "# Datasets",
+            "",
+            "[中文](Datasets.md) · English",
+            "",
+            f"Browse {sum(map(len, by_section.values()))} datasets and catalogues by topic. "
+            "For task-specific test sets, see [Benchmarks](Benchmarks.md).",
+            "",
+            "File counts include documentation, code and archives. A public listing may have restricted files. "
+            "Check the terms for each component at the source.",
+            "",
+        ]
+    extra = [s for s in by_section if s not in DATASET_SECTION_ORDER_ZH]
+    for section in DATASET_SECTION_ORDER_ZH + extra:
         entries = by_section.get(section) or []
         if not entries:
             continue
-        lines += [f"## {section}", ""]
-        for entry in entries:
-            lines.append(format_dataset_line(entry, "zh"))
+        heading = section if zh else SECTION_EN.get(section, section)
+        lines += [f"## {heading}", ""]
+        lines.extend(format_dataset_line(entry, lang) for entry in entries)
         lines.append("")
-    extra = [s for s in by_section if s not in DATASET_SECTION_ORDER_ZH]
-    for section in extra:
-        lines += [f"## {section}", ""]
-        for entry in by_section[section]:
-            lines.append(format_dataset_line(entry, "zh"))
-        lines.append("")
-    return render_catalog_page(lines)
+    return render_catalog_page(lines, lang)
 
 
 def build_wiki_benchmarks(buckets: dict[str, list[dict]]) -> str:
@@ -2204,7 +2285,8 @@ def build_wiki_courses(buckets: dict[str, list[dict]]) -> str:
     return render_catalog_page(lines)
 
 
-def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> None:
+def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] | None = None,
+                         i18n: dict | None = None) -> int:
     WIKI_DIR.mkdir(exist_ok=True)
     mapping = {
         "QuickFind.md": build_quick_find(buckets),
@@ -2212,6 +2294,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "Topics.md": build_topics(buckets),
         "Models.md": build_wiki_models(buckets),
         "Datasets.md": build_wiki_datasets(buckets),
+        "Datasets_EN.md": build_wiki_datasets(buckets, "en", i18n),
         "Benchmarks.md": build_wiki_benchmarks(buckets),
         "People.md": build_wiki_people(buckets),
         "Expert.md": build_wiki_expert(buckets, all_items),
@@ -2223,6 +2306,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
     }
     for name, text in mapping.items():
         (WIKI_DIR / name).write_text(text, encoding="utf-8")
+    return len(mapping)
 
 
 def main() -> None:
@@ -2244,10 +2328,10 @@ def main() -> None:
         encoding="utf-8",
     )
     zh_items = catalog.get("items") or []
-    write_wiki_generated(classify_items(zh_items), zh_items)
+    page_count = write_wiki_generated(classify_items(zh_items), zh_items, i18n_en)
     msg = (
         f"Wrote {README_ZH.relative_to(ROOT)}, {README_EN.relative_to(ROOT)}, "
-        f"{CATALOG_JSON.relative_to(ROOT)}, and 13 catalog pages under wiki/ "
+        f"{CATALOG_JSON.relative_to(ROOT)}, and {page_count} catalog pages under wiki/ "
         f"({len(payload['items'])} items; i18n_en={len(i18n_en)})"
     )
     print(msg)

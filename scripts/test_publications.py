@@ -186,6 +186,26 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("huggingface.co/org/N", line)
         self.assertNotIn("hf_releases", base)
 
+    def test_dataset_language_switch_matches_entries_and_sections(self):
+        rows = [{"id": "d", "name": "案例", "links": {"馆藏原书": "https://example.org/library"},
+                 "section": "东亚传统医学", "summary_zh": "转录资料", "access": "restricted"},
+                {"id": "e", "name": "B", "links": {}, "section": "知识图谱"}]
+        data = {"dataset": rows}
+        patch = {"d": {"name_en": "Example", "summary_en": "Transcription."}}
+        english = build_readme.build_wiki_datasets(data, "en", patch)
+        chinese = build_readme.build_wiki_datasets(data)
+        self.assertIn("[English](Datasets_EN.md)", chinese)
+        self.assertIn("[中文](Datasets.md)", english)
+        self.assertIn("**Example**", english)
+        self.assertIn("Transcription.", english)
+        self.assertIn("Library copy", english)
+        self.assertIn("restricted", english)
+        for page in (chinese, english):
+            self.assertEqual(page.count("- **"), 2)
+            self.assertEqual(page.count("https://example.org/library"), 1)
+            self.assertEqual(page.count('name="catalog-topic-'), 2)
+        self.assertNotIn("name_en", rows[0])
+
     def test_distinguish_mixed_and_adapter_only_releases(self):
         model = dict(name="Test", id="t", year=2025, links={}, hf_releases=[
             {"repo": "example/small", "listing": "adapter"},

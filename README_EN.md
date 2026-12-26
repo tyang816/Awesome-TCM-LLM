@@ -7,7 +7,7 @@
 | Task | GitHub collections | Website |
 | --- | --- | --- |
 | **Research** | [Papers and tools 769](wiki/Papers.md) · [Surveys 221](wiki/Surveys.md) · [With code 56](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 305](wiki/Datasets.md) · [Versions and access 228](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Datasets** | [All datasets 305](wiki/Datasets_EN.md) · [Versions and access 228](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 144](wiki/Models.md) · [TCM checkpoints 48](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 584](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
@@ -295,7 +295,7 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 305 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 305 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
 - **By category**: Curated lists (40) · Formula / extract databases (47) · Clinical structured / prescription sets (24) · General Chinese medical data (15) · East Asian traditional medicine (38) · Books / pretraining corpora (21) · Benchmarks (48) · Exam datasets (10) · Instruction / dialogue datasets (23) · Knowledge graphs (32) · Other (4) · Retrieval training corpora (3)
 
