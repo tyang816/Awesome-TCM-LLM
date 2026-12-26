@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import Counter
 from datetime import date
@@ -114,6 +115,23 @@ def validate_publications(items: list[dict], errors: list[str]) -> None:
             seen[doi] = item_id
 
 
+def validate_catalog_navigation(path: Path, markdown: str, errors: list[str]) -> None:
+    """Check the links in generated topic and year indexes without network calls."""
+    anchors = re.findall(r'<a name="(catalog-[^"]+)"></a>', markdown)
+    links = re.findall(r"\]\(#(catalog-[^)]+)\)", markdown)
+    if len(set(anchors)) != len(anchors) or Counter(anchors) != Counter(links):
+        errors.append(f"{path.name}: missing, duplicated or unlinked catalog anchor")
+    topics = len(re.findall(r"^## ", markdown, re.MULTILINE))
+    years = len(re.findall(r"^<summary>[0-9]{4} ·", markdown, re.MULTILINE))
+    if len(links) != (topics or years):
+        errors.append(f"{path.name}: incomplete section index")
+    if re.search(r"\[\[[A-Za-z-]+\]\]", markdown):
+        errors.append(f"{path.name}: use relative Markdown links for wiki navigation")
+    for target in set(re.findall(r"\]\(([a-zA-Z0-9_-]+\.md)\)", markdown)):
+        if not (path.parent / target).is_file():
+            errors.append(f"{path.name}: missing catalog page {target}")
+
+
 def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> None:
     """Ensure every generated catalog view still matches build_readme.py."""
     buckets = build_readme.classify_items(catalog.get("items") or [])
@@ -136,6 +154,8 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Courses.md": build_readme.build_wiki_courses(buckets),
     }
     for path in GENERATED_FILES:
+        if path.parent == ROOT / "wiki":
+            validate_catalog_navigation(path, expected[path], errors)
         if not path.exists():
             errors.append(f"missing generated file: {path.relative_to(ROOT)}")
         elif path.read_text(encoding="utf-8") != expected[path]:

@@ -1358,6 +1358,32 @@ def build_expert_section(experts: list[dict], lang: str, all_items: list[dict] |
     return lines
 
 
+def render_catalog_page(lines: list[str]) -> str:
+    """Build in-page navigation for both topic sections and annual lists."""
+    navigation = "[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)"
+    sections = [(i, re.sub(r"（[0-9]+）$", "", line[3:]))
+                for i, line in enumerate(lines) if line.startswith("## ")]
+    yearly = not sections
+    if yearly:
+        sections = [(i - 1, match.group(1)) for i, line in enumerate(lines)
+                    if i and lines[i - 1] == "<details>"
+                    and (match := re.match(r"<summary>([0-9]{4}) ·", line))]
+    jumps = {}
+    links = []
+    for number, (index, label) in enumerate(sections, 1):
+        target = f"catalog-year-{label}" if yearly else f"catalog-topic-{number}"
+        jumps[index] = target
+        links.append(f"[{label}](#{target})")
+    output = [lines[0], "", navigation, ""]
+    for i, line in enumerate(lines[2:], 2):
+        if i in jumps:
+            if i == sections[0][0]:
+                output.extend([" · ".join(links), ""])
+            output.extend([f'<a name="{jumps[i]}"></a>', ""])
+        output.append(line)
+    return "\n".join(output).rstrip() + "\n\n" + navigation + "\n"
+
+
 def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> str:
     experts = list(buckets.get("expert") or [])
     related = related_news_by_expert_section(all_items or [])
@@ -1374,10 +1400,8 @@ def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | No
     lines = [
         "# 专家资料",
         "",
-        f"共 {total} 条（其中 type: expert {len(experts)} 条；另将已在新闻栏收录的相关正式文件按类交叉列出，不重复建档）。"
-        "按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、"
-        "古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业排列。"
-        "由 scripts/build_readme.py 生成，勿手改。README 专家资料栏只保留概述和数量。",
+        f"共 {total} 条，包括 {len(experts)} 份专业资料和 {total - len(experts)} 份在新闻栏同步列出的文件。"
+        "同一文件只建一条记录。",
         "",
     ]
     for sec in sections:
@@ -1393,7 +1417,7 @@ def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | No
             else:
                 lines.append(format_expert_line(entry, "zh"))
         lines.append("")
-    return "\n".join(lines).rstrip() + "\n"
+    return render_catalog_page(lines)
 
 PAPER_SPECS = [
     ("agent", "Agent", "Agents", "问诊流程、多智能体"),
@@ -1607,7 +1631,7 @@ def build_wiki_models(buckets: dict[str, list[dict]]) -> str:
     lines = [
         "# Models",
         "",
-        "本页是 README [开源模型](../README.md#开源模型) 的展开版：先给选型原则，再给完整表。",
+        "按研究任务选择模型，再核对底座、权重和使用条件。配套资源见[数据集](Datasets.md)和[评测基准](Benchmarks.md)。",
         "",
         "## 怎么选",
         "",
@@ -1637,8 +1661,7 @@ def build_wiki_models(buckets: dict[str, list[dict]]) -> str:
     lines += ["", "## Hugging Face 精选", ""]
     for entry in hf:
         lines.append(format_dataset_line(entry, "zh"))
-    lines += ["", "返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_datasets(buckets: dict[str, list[dict]]) -> str:
@@ -1652,7 +1675,7 @@ def build_wiki_datasets(buckets: dict[str, list[dict]]) -> str:
     lines = [
         "# Datasets",
         "",
-        "数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。评测基准的任务对照见 [[Benchmarks]]。官网挂了的标「官网已挂」，门户在但核心功能不通的标「服务异常」。",
+        "数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。不同任务可查[评测基准](Benchmarks.md)。页面会标出无法访问的官网或服务异常的入口。",
         "",
     ]
     for section in DATASET_SECTION_ORDER_ZH:
@@ -1669,8 +1692,7 @@ def build_wiki_datasets(buckets: dict[str, list[dict]]) -> str:
         for entry in by_section[section]:
             lines.append(format_dataset_line(entry, "zh"))
         lines.append("")
-    lines += ["返回 [[Home]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_benchmarks(buckets: dict[str, list[dict]]) -> str:
@@ -1683,7 +1705,7 @@ def build_wiki_benchmarks(buckets: dict[str, list[dict]]) -> str:
     lines = [
         "# Benchmarks",
         "",
-        "把「可下载的评测集」和「评测论文」分开，避免和模型论文混在一起。",
+        "先选评测集，再查对应论文。模型权重和接入方式见[模型目录](Models.md)。",
         "",
         "## 评测集",
         "",
@@ -1700,10 +1722,9 @@ def build_wiki_benchmarks(buckets: dict[str, list[dict]]) -> str:
         "- 考试类（执业医师 / 考研）测的是知识回忆，不等于临床辨证能力。",
         "- 多模态基准（TCM-Ladder、舌象集）需要看输入模态是否与模型匹配。",
         "",
-        "返回 [[Home]] · 模型见 [[Models]]。",
         "",
     ]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
@@ -1715,8 +1736,8 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
     lines = [
         "# 导师",
         "",
-        f"先按地区，再按高校、医院或公司。本页是 {len(people)} 位导师的完整名单，与 catalog 同源；"
-        "[README 导师栏](../README.md#导师) 只保留概述和人数统计。",
+        f"共 {len(people)} 位导师，按地区和所在机构排列。"
+        "招生方向与名额请以机构最新公告为准。",
         "",
     ]
     regions = [name for name in REGION_ORDER if grouped.get(name)]
@@ -1729,8 +1750,7 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
             lines += [f"### {unit}（{len(units[unit])}）", ""]
             lines += _wiki_list(units[unit])
             lines.append("")
-    lines += ["返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_news(buckets: dict[str, list[dict]]) -> str:
@@ -1742,8 +1762,7 @@ def build_wiki_news(buckets: dict[str, list[dict]]) -> str:
         "",
     ]
     lines += emit_list(news, "zh", format_news_line)
-    lines += ["", "返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_surveys(buckets: dict[str, list[dict]]) -> str:
@@ -1755,8 +1774,7 @@ def build_wiki_surveys(buckets: dict[str, list[dict]]) -> str:
         "",
     ]
     lines += emit_list(surveys, "zh", format_resource_line)
-    lines += ["", "返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
@@ -1768,8 +1786,7 @@ def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
         "",
     ]
     lines += emit_list(patents, "zh", format_resource_line)
-    lines += ["", "返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_papers(buckets: dict[str, list[dict]]) -> str:
@@ -1777,7 +1794,7 @@ def build_wiki_papers(buckets: dict[str, list[dict]]) -> str:
     lines = [
         "# 论文",
         "",
-        f"共 {total} 篇，按研究方向与年份排列（领域大模型见 [[Models]]）。",
+        f"共 {total} 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。",
         "",
     ]
     for key, zh, _en, hint in PAPER_SPECS:
@@ -1790,8 +1807,7 @@ def build_wiki_papers(buckets: dict[str, list[dict]]) -> str:
         else:
             lines += emit_list(items, "zh", format_resource_line)
         lines.append("")
-    lines += ["返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def build_wiki_courses(buckets: dict[str, list[dict]]) -> str:
@@ -1820,8 +1836,7 @@ def build_wiki_courses(buckets: dict[str, list[dict]]) -> str:
         lines += [f"## {zh}（{len(items)}）", ""]
         lines += emit_courses_by_org(items, "zh")
         lines.append("")
-    lines += ["返回 [[Home]] · 分类法见 [[Taxonomy]]。", ""]
-    return "\n".join(lines)
+    return render_catalog_page(lines)
 
 
 def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> None:

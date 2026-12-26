@@ -1,6 +1,12 @@
 # 论文
 
-共 637 篇，按研究方向与年份排列（领域大模型见 [[Models]]）。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
+共 637 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+
+[Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
+
+<a name="catalog-topic-1"></a>
 
 ## Agent（27）
 
@@ -51,6 +57,8 @@
 
 </details>
 
+
+<a name="catalog-topic-2"></a>
 
 ## 多模态 / 四诊（65）
 
@@ -145,6 +153,8 @@
 
 </details>
 
+
+<a name="catalog-topic-3"></a>
 
 ## RAG / 知识图谱（93）
 
@@ -268,6 +278,8 @@
 </details>
 
 
+<a name="catalog-topic-4"></a>
+
 ## 处方 / 组方（55）
 
 荐药、组方、药对
@@ -352,6 +364,8 @@
 </details>
 
 
+<a name="catalog-topic-5"></a>
+
 ## 抽取 / 编码器（12）
 
 NER、关系抽取、BERT 类编码器
@@ -368,6 +382,8 @@ NER、关系抽取、BERT 类编码器
 - [*J Evid Based Med*] **怎样把辨证规则和神经网络放在同一套系统里** 研究将辨证拆成多个层次，用 TCM-BERT-CNN 从文本识别证素，再用已有规则和疾病、证候之间的关系组织预测。读者可以沿着这些步骤查看系统的判断依据。 [[DOI](https://doi.org/10.1111/jebm.70016)] [[Europe PMC](https://europepmc.org/article/MED/40176367)]
 - [*Journal of the American Medical Informatics Association*] **LLM 腧穴定位关系抽取** 大语言模型关系抽取案例研究：腧穴定位知识 [中国中医科学院，The University of Texas MD Anderson Cancer Center , Houston, TX 77030] [[DOI](https://doi.org/10.1093/jamia/ocae233)]
 - [*Frontiers in Artificial Intelligence*] **Evi-BERT** 中医RCT证据自动抽取的信息抽取模型开发与验证 [北京航空航天大学，北京中医药大学] [[DOI](https://doi.org/10.3389/frai.2024.1454945)]
+
+<a name="catalog-topic-6"></a>
 
 ## 评测论文（93）
 
@@ -491,6 +507,8 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 
+<a name="catalog-topic-7"></a>
+
 ## 平台 / 工具（12）
 
 编目、门户、可运行工具
@@ -507,6 +525,8 @@ NER、关系抽取、BERT 类编码器
 - [*IEEE International Conference on Computational Intelligence and Applications (IC*] **IC-BERT: An Instruction Classifier Model Alleviates the Hallucination of Large Language Models in Traditional Chinese Medicine** IC-BERT用BERT文本过滤器限制中医大模型可回答的问题范围，以减少超出能力范围时生成虚假事实。 [Hainan University] [[DOI](https://doi.org/10.1109/iccia62557.2024.10719061)]
 - [*IJACSA*] **草药智能配送聊天机器人** AI 聊天机器人驱动的智能草药配送系统 [University of the Cordilleras，Naresuan University Hospital，Catanduanes State University] [[DOI](https://doi.org/10.14569/ijacsa.2023.0140358)]
 - [*BMC Med Inform Decis Mak*] **用日语自然语言处理查询汉方用药信息** 研究以日本药局方收载的 33 个汉方制剂为对象，利用自然语言分类器把日语问题匹配到药品信息。 [[DOI](https://doi.org/10.1186/s12911-023-02230-3)] [[Europe PMC](https://europepmc.org/article/MED/37442993)]
+
+<a name="catalog-topic-8"></a>
 
 ## 其他方法（105）
 
@@ -647,6 +667,8 @@ NER、关系抽取、BERT 类编码器
 
 </details>
 
+
+<a name="catalog-topic-9"></a>
 
 ## 更早的工作（175）
 
@@ -851,5 +873,4 @@ NER、关系抽取、BERT 类编码器
 
 </details>
 
-
-返回 [[Home]] · 分类法见 [[Taxonomy]]。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

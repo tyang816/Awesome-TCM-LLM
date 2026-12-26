@@ -1,6 +1,12 @@
 # Datasets
 
-数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。评测基准的任务对照见 [[Benchmarks]]。官网挂了的标「官网已挂」，门户在但核心功能不通的标「服务异常」。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
+数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。不同任务可查[评测基准](Benchmarks.md)。页面会标出无法访问的官网或服务异常的入口。
+
+[公开资料整理](#catalog-topic-1) · [中药组方 / 提取物](#catalog-topic-2) · [临床结构化 / 处方](#catalog-topic-3) · [通用中文医疗](#catalog-topic-4) · [东亚传统医学](#catalog-topic-5) · [原始书籍 / 预训练语料](#catalog-topic-6) · [评测基准](#catalog-topic-7) · [考试数据集](#catalog-topic-8) · [指令/对话数据集](#catalog-topic-9) · [知识图谱](#catalog-topic-10) · [其他](#catalog-topic-11)
+
+<a name="catalog-topic-1"></a>
 
 ## 公开资料整理
 
@@ -14,6 +20,8 @@
 - **中医药中英术语数据集** — 中国科学数据发布的中医药中英术语对照数据集。 [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)]
 - **中医体质量表计分代码** — 中医体质量表 CCMQ 的 SAS 代码、SPSS 语法和一份 Excel 测试表，用来按问卷计算体质。2021 年 1 月发布，许可 CC BY 4.0。 [[DOI](https://doi.org/10.5281/zenodo.4431679)] [[数据](https://zenodo.org/records/4431679)]
 - **kiang/tcml** — 开源归档中国台湾地区卫生福利部门中药许可证数据库（Traditional Chinese Medicine License database）的历史与结构化记录。 [[代码](https://github.com/kiang/tcml)]
+
+<a name="catalog-topic-2"></a>
 
 ## 中药组方 / 提取物
 
@@ -65,6 +73,8 @@
 - **TCMGeneDIT 中药–基因–疾病文本挖掘库**（官网已挂） — 从文献里把中药、基因、疾病、功效和成分对上，并接上通路和蛋白相互作用。tcm.lifescience.ntu.edu.tw 这次域名解析不到。 [[原网站](http://tcm.lifescience.ntu.edu.tw/)] [[论文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584015/)] [[DOI](https://doi.org/10.1186/1472-6882-8-58)]
 - **TCM-ID 中医药信息数据库（NUS BIDD）** — 新加坡BIDD维护的方剂–药材–成分–靶点库，含药典/经典方与CFDA批准方；与TCMID 2.0不是同一资源 [[网站](https://www.bidd.group/TCMID/)]
 
+<a name="catalog-topic-3"></a>
+
 ## 临床结构化 / 处方
 
 - **Open-CRC-TCM 结直肠癌中医多模态研究资料** — 项目按病案、对话、古籍检索、试题和知识图谱等用途划分子集。各部分采用不同授权，获取与复用需要逐项核对。 [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)]
@@ -82,6 +92,8 @@
 - **Famous Old TCM Doctors Cases** — 来源于《当代名老中医典型医案集》的当代名老中医门诊病案，数据卡写明每案含病情描述、辨证论治思路和治疗方药。 [[数据集](https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors)]
 - **TCM-PD / PTM 方剂–症状推荐集** — Yao 等 TKDE 2018 处方主题模型配套数据：原始 98334 首、预处理 33765 首（症状–中药 ID）；CKCEST 版权、仅研究使用。PresRecST 的 prescript_1195.csv 即此集复现表 [[代码](https://github.com/yao8839836/PTM)] [[DOI](https://doi.org/10.1109/TKDE.2017.2787158)]
 
+<a name="catalog-topic-4"></a>
+
 ## 通用中文医疗
 
 - **四模型中文医学文献标引测试集** — 从100篇随机中文医学研究论文抽取要点，由四个大模型做抽取和摘要并打准确分。 [[数据集](https://doi.org/10.57760/sciencedb.o00130.03231)]
@@ -98,6 +110,8 @@
 - **CMeKG 中文医学知识图谱** — 覆盖疾病、药物、症状等的中文医学KG，本草/华驼和ChatGLM-Med的指令数据主要来源；原门户不稳，核验走工具仓 [[代码](https://github.com/king-yyf/CMeKG_tools)]
 - **cMedQA2 中文社区医疗问答** — 中文医疗论坛问答（约10.8万问/20万答），扁鹊语料和后续SFT常把它当作源数据 [[代码](https://github.com/zhangsheng93/cMedQA2)]
 - **cMedQA v1 中文社区医疗问答** — 从中文健康社区抓取的问答匹配集（仓库表：约 5.4 万问 / 10.2 万答，非商用研究）；论文 DOI 与 README 对得上，后续版本见 cMedQA2 [[代码](https://github.com/zhangsheng93/cMedQA)] [[论文](https://doi.org/10.3390/app7080767)]
+
+<a name="catalog-topic-5"></a>
 
 ## 东亚传统医学
 
@@ -126,6 +140,8 @@
 - **EKAT** — 日本东洋医学会EBM委员会的汉方治疗证据报告。官网写明2007年起免费公开并持续更新，把在售汉方制剂的随机对照试验和荟萃分析做成结构化摘要；煎剂因品质不明不收，试验限于1986年以后、与市售制剂同品质者。有日文版和英文版，大韩韩医学会另有韩语译本。 [[网站](https://www.jsom.or.jp/ebm/ekat/)]
 - **ETHMEDmmm**（官网已挂） — 富山大学和汉医药学综合研究所民族药物资料馆的生药标本库。首页表格写明和汉药461种、8942点，日文公开始于2000年4月；同站另有英文和汉药以及尤纳尼、泰药、阿育吠陀、印度尼西亚生药分库。最终更新说明为2018年3月30日的第7版。站点这次返回 503，研究所门户仍列出这个地址。 [[网站](https://ethmed.toyama-wakan.net/)]
 
+<a name="catalog-topic-6"></a>
+
 ## 原始书籍 / 预训练语料
 
 - **ShizhenGPT 语料的第三方检索索引** — 第三方将已有语料整理为全文、向量和图像检索索引，附处理说明。引用时应同时标明原始语料及加工版本。 [[数据集](https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt)]
@@ -148,6 +164,8 @@
 - **700 项中医药古籍文本** — 中医药古籍文本语料合集，收录近 700 项古籍文本 [[数据集](https://github.com/xiaopangxia/TCM-Ancient-Books)]
 - **中医笈成** — 中医药古籍整理项目，按医经、诊法、本草、医方、医案等分类，提供全文检索、公开GitLab版本库与原始文件下载入口。公有领域文本的筛选、标点等编辑成果声明CC0，自创介绍页面CC BY 4.0；图片与个别页面另查。 [[网站](https://jicheng.tw/tcm/book/)] [[下载](https://jicheng.tw/tcm/download.html)] [[许可](https://jicheng.tw/tcm/copyright.html)]
 - **中华医典（商业电子丛书，第6版为网页版）** — 商业电子丛书《中华医典》的现行销售站（飞熊科技）。站点写明收录古籍1156部、约4.5亿字，2000年获得国家电子出版物提名奖，裘沛然编审并题名。第6版是网页版，购买注册后使用，不是公开下载。 [[网站](https://www.zhyd1999.com/)]
+
+<a name="catalog-topic-7"></a>
 
 ## 评测基准
 
@@ -189,6 +207,8 @@
 - **CMMLU Traditional Chinese Medicine** — CMMLU 中医测试集，数据卡写明可用 load_dataset 加载 185 条样本，文件为 traditional_chinese_medicine.json。 [[数据集](https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark)]
 - **TCM-SD 中医辨证评测基准** — 首个大规模公开中医辨证文本基准（54152 条真实病历、148 证，CC BY-NC-SA 4.0）；仓库写明完整数据在 TCM_SD_with_knowledge，天池 dataId=139034 [[论文](https://arxiv.org/abs/2203.10839)] [[正式发表](https://aclanthology.org/2022.ccl-1.80/)] [[代码](https://github.com/Borororo/ZY-BERT)] [[数据](https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034)]
 
+<a name="catalog-topic-8"></a>
+
 ## 考试数据集
 
 - **MLEC-QA 中医试题答案复核记录** — 第三方复核了中医测试部分 3,087 道题，并单列争议和暂缓使用的题目。可用来追踪答案分歧，不能把复核结果当作官方勘误。 [[数据集](https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1)]
@@ -201,6 +221,8 @@
 - **医疗大模型中文考试评估** [[数据集](https://github.com/jingnant/Medical-LLMs-Chinese-Exam)]
 - **JTB Taiwan TCM Exam Questions** — JTB Tech 整理的台湾考选部中医相关试题，README 写明覆盖民国 90 年至 113 年，科目包括中医内科学、中医基础医学和中医临床医学。 [[数据集](https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions)]
 - **2023 Pharmacist Licensure Examination TCM Track** — 2023 年中国执业药师资格考试中药学轨道试题，数据卡写明来自网络收集，并指向 FreedomIntelligence/HuatuoGPT-II 仓库。 [[数据集](https://huggingface.co/datasets/FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track)]
+
+<a name="catalog-topic-9"></a>
 
 ## 指令/对话数据集
 
@@ -226,6 +248,8 @@
 - **MedChatZH 中医问诊数据集** [[代码](https://github.com/tyang816/MedChatZH)] [[数据集](https://huggingface.co/datasets/tyang816/MedChatZH)]
 - **中文医疗在线问诊数据集 ChatMed_Consult_Dataset（110,113 条）** — 中文在线问诊数据，110,113 条。问题来自问诊网站，回答是 GPT-3.5 写的。 [[数据集](https://huggingface.co/datasets/michaelwzhu/ChatMed_Consult_Dataset)]
 - **CMtMedQA 仲景真实多轮医患对话（约 7 万条）** [[数据集](https://huggingface.co/datasets/Suprit/CMtMedQA)]
+
+<a name="catalog-topic-10"></a>
 
 ## 知识图谱
 
@@ -256,6 +280,8 @@
 - **ICD-11 传统医学病情补充章** — WHO 对 ICD-11 补充章 Traditional Medicine Conditions 的官方说明。该章用于发病数据的可选双编码，不用于死亡报告。当前模块 I 覆盖源于古代中国、现用于中国、日本、韩国及其他地区的传统医学病情。本页是章节说明，具体编码在 ICD-11 浏览器中查阅，页面公开。 [[网站](https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine)]
 - **WHO 西太平洋区标准针灸穴位定位** — WHO 西太平洋区办事处2008年出版、2009年重印的穴位定位标准。IRIS 记录写明包含体表定位方法和361个穴位，用于教学、科研、临床、出版和学术交流，并提供英文 PDF。中国、日本、韩国专家参与定位协调。记录页公开。 [[网站](https://iris.who.int/handle/10665/353407)]
 
+<a name="catalog-topic-11"></a>
+
 ## 其他
 
 - **TCMNP（tcmnetpharma runtime dataset）** — tcmnetpharma 运行时数据集（TCMNP v1.3.0）。Zenodo 官方记录页写明 Published October 27, 2026，Version 1.3.0，作者为 Zheng, JianXiao，所属 Haihe Laboratory of Modern Chinese Medicine, Tianjin University of… [[Zenodo](https://zenodo.org/records/23681367)] [[DOI](https://doi.org/10.5281/zenodo.23681367)] [[Hugging Face](https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data)] [[GitHub](https://github.com/271705024/tcmnetpharma)]
@@ -263,4 +289,4 @@
 - **EthnoMedOne** — 贵州大学 Shuai Xiaomin 在 Zenodo 发布的 EthnoMedOne v1.0.0。记录页说明该数据集整合中国多种民族医药记载，并与标准化化合物、蛋白靶点、疾病、证候、症状及化合物属性等关联；提供 SQLite 库、对应 CSV、文档、来源与映射核查及示例查询。页面明确写明：所报告关联是标准化数据链接，不应理解为实验验证的机制或临床疗效。 [[Zenodo](https://zenodo.org/records/23553717)] [[DOI](https://doi.org/10.5281/zenodo.23553718)]
 - **TCM-EviBase** — TCM-EviBase v1.0.0，可溯源的中医药化学信息学开放资源。 [[Zenodo](https://zenodo.org/records/21398897)] [[DOI](https://doi.org/10.5281/zenodo.21398897)] [[GitHub](https://github.com/TCM-EviBase/TCM-EviBase)]
 
-返回 [[Home]]。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

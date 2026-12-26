@@ -1,6 +1,12 @@
 # 综述
 
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
 共 201 篇，按年份排列。
+
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
+
+<a name="catalog-year-2026"></a>
 
 <details>
 <summary>2026 · 125</summary>
@@ -133,6 +139,8 @@
 
 </details>
 
+<a name="catalog-year-2025"></a>
+
 <details>
 <summary>2025 · 35</summary>
 
@@ -174,6 +182,8 @@
 
 </details>
 
+<a name="catalog-year-2024"></a>
+
 <details>
 <summary>2024 · 10</summary>
 
@@ -190,6 +200,8 @@
 
 </details>
 
+<a name="catalog-year-2023"></a>
+
 <details>
 <summary>2023 · 3</summary>
 
@@ -199,12 +211,16 @@
 
 </details>
 
+<a name="catalog-year-2022"></a>
+
 <details>
 <summary>2022 · 1</summary>
 
 - [*Frontiers in Pharmacology*] **人工智能在补充替代医学中的应用：系统性范围综述** Chu、Youn 通讯等按 JBI 和 PRISMA-ScR 梳理人工智能在补充替代医学中的应用，检索三个英文库，终选 32 篇，主要涉及针灸、舌唇诊和草药。这是系统性范围综述，不是元分析。正文、流程图和表 1 的计数不完全一致。未见新代码或新数据。许可为 CC BY。 [仁川 Daecheong Public Health Subcenter，庆熙大学研究生院，圆光大学韩医学院，韩国韩医药振兴院，庆熙大学韩医学院预防医学科] [[DOI](https://doi.org/10.3389/fphar.2022.826044)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.826044/full)]
 
 </details>
+
+<a name="catalog-year-2021"></a>
 
 <details>
 <summary>2021 · 4</summary>
@@ -216,6 +232,8 @@
 
 </details>
 
+<a name="catalog-year-2020"></a>
+
 <details>
 <summary>2020 · 2</summary>
 
@@ -223,6 +241,8 @@
 - [*Artificial Intelligence in Medicine*] **Chu et al. 2020: 中医定量知识表示模型综述** 中医知识定量表示模型（本体、规则、统计）综述 [Xidian University，Xi'an Polytechnic University，Guangdong Polytechnic Normal University，CM Hospital] [[DOI](https://doi.org/10.1016/j.artmed.2020.101810)]
 
 </details>
+
+<a name="catalog-year-2019"></a>
 
 <details>
 <summary>2019 · 2</summary>
@@ -232,6 +252,8 @@
 
 </details>
 
+<a name="catalog-year-2018"></a>
+
 <details>
 <summary>2018 · 2</summary>
 
@@ -239,6 +261,8 @@
 - [*Journal of Clinical and Translational Hepatology*] **中药肝损伤与药物性肝损伤的比较（叙述性综述）** Jing 与 Teschke 通讯。2018 年发表于 Journal of Clinical and Translational Hepatology 的叙述性综述，比较中药／草药性肝损伤与化学药物性肝损伤的流行病学、临床特征和 RUCAM 分级。不是系统评价，主要比较表转述既有队列。摘要与表 4、正文与表 6／图 2 存在文字和数字冲突。 [中国人民解放军医学院，解放军第302医院整合医学中心，哈瑙医院内科II消化与肝病科（歌德大学教学医院）] [[DOI](https://doi.org/10.14218/JCTH.2017.00033)] [[论文](https://www.xiahepublishing.com/ArticleFullText.aspx?sid=2&jid=1&id=10.14218%2fJCTH.2017.00033)]
 
 </details>
+
+<a name="catalog-year-2015"></a>
 
 <details>
 <summary>2015 · 3</summary>
@@ -249,12 +273,16 @@
 
 </details>
 
+<a name="catalog-year-2014"></a>
+
 <details>
 <summary>2014 · 1</summary>
 
 - [*TrAC Trends in Analytical Chemistry*] **Metabolomics and traditional Chinese medicine** Chunxiu Hu、Guowang Xu 等于 2014.07.18 发表在 TrAC Trends in Analytical Chemistry 的中医药综述论文，围绕“Metabolomics and traditional Chinese medicine”展开系统研究与分析。 [Dalian Institute of Chemical Physics，Chinese Academy of Sciences] [[DOI](https://doi.org/10.1016/j.trac.2014.06.007)]
 
 </details>
+
+<a name="catalog-year-2013"></a>
 
 <details>
 <summary>2013 · 3</summary>
@@ -265,6 +293,8 @@
 
 </details>
 
+<a name="catalog-year-2012"></a>
+
 <details>
 <summary>2012 · 2</summary>
 
@@ -273,12 +303,16 @@
 
 </details>
 
+<a name="catalog-year-2010"></a>
+
 <details>
 <summary>2010 · 1</summary>
 
 - [*Planta Medica*] **Metabolomics: Towards Understanding Traditional Chinese Medicine** Aihua Zhang、Hui Juan Sun、Zhigang Wang、Wenjun Sun、Ping Wang、Xijun Wang 等于 2010.11.05 发表在 Planta Medica 的中医药综述论文（开放获取），围绕“Metabolomics: Towards Understanding Traditional Chinese Medi… [Heilongjiang University of Chinese Medicine] [[DOI](https://doi.org/10.1055/s-0030-1250542)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21058239/)] [[PDF](https://www.thieme-connect.de/products/ejournals/pdf/10.1055/s-0030-1250542.pdf)]
 
 </details>
+
+<a name="catalog-year-2008"></a>
 
 <details>
 <summary>2008 · 2</summary>
@@ -288,6 +322,8 @@
 
 </details>
 
+<a name="catalog-year-2007"></a>
+
 <details>
 <summary>2007 · 2</summary>
 
@@ -296,12 +332,16 @@
 
 </details>
 
+<a name="catalog-year-2005"></a>
+
 <details>
 <summary>2005 · 1</summary>
 
 - [*Evidence-based Complementary and Alternative Medicine*] **Ayurveda and Traditional Chinese Medicine: A Comparative Overview** Bhushan Patwardhan、Dnyaneshwar Warude、Palpu Pushpangadan、Narendra Bhatt 等于 2005.01.01 发表在 Evidence-based Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“Ayurveda and Tradi… [Savitribai Phule Pune University，National Botanical Research Institute] [[DOI](https://doi.org/10.1093/ecam/neh140)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/16322803/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1297513/)] [[PDF](https://downloads.hindawi.com/journals/ecam/2005/629537.pdf)]
 
 </details>
+
+<a name="catalog-year-1999"></a>
 
 <details>
 <summary>1999 · 1</summary>
@@ -310,6 +350,8 @@
 
 </details>
 
+<a name="catalog-year-1995"></a>
+
 <details>
 <summary>1995 · 1</summary>
 
@@ -317,5 +359,4 @@
 
 </details>
 
-
-返回 [[Home]] · 分类法见 [[Taxonomy]]。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

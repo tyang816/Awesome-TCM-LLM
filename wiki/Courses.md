@@ -1,6 +1,12 @@
 # 学习资料
 
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
 共 192 门公开课与教学资料（仅收一手公开页面，不下载视频）。
+
+[中国大学 MOOC](#catalog-topic-1) · [Coursera](#catalog-topic-2) · [智慧树](#catalog-topic-3) · [学堂在线](#catalog-topic-4) · [中国高校在线开放课程](#catalog-topic-5) · [其他平台](#catalog-topic-6)
+
+<a name="catalog-topic-1"></a>
 
 ## 中国大学 MOOC（82）
 
@@ -122,6 +128,8 @@
 **长春中医药大学（1）**
 - **长春中医药大学《内经选读》中国大学MOOC课程（苏颖）** 长春中医药大学苏颖主讲的《内经选读》公开课，在中国大学MOOC开出。 [长春中医药大学] [[课程](https://www.icourse163.org/course/CCUCM-1450258188)]
 
+<a name="catalog-topic-2"></a>
+
 ## Coursera（3）
 
 **香港中文大学（2）**
@@ -130,6 +138,8 @@
 
 **香港科技大学（1）**
 - **香港科技大学 Coursera 课程 Health Concepts in Chinese Medicine（Robert Ko）** 香港科技大学在 Coursera 开出的 Health Concepts in Chinese Medicine 公开课。一手课程页写明由 The Hong Kong University of Science and Technology 提供，授课教师为生命科学部的 Robert Ko，在现代医学语境下讲解中医基本理论。 [香港科技大学] [[课程](https://www.coursera.org/learn/health-concepts-chinese-medicine)]
+
+<a name="catalog-topic-3"></a>
 
 ## 智慧树（11）
 
@@ -160,6 +170,8 @@
 **湖南中医药大学（1）**
 - **湖南中医药大学《解读〈金匮要略〉》国家高等教育智慧教育平台课程（喻嵘等）** 湖南中医药大学喻嵘、肖碧跃、艾碧琛、易亚乔、苏联军、田雪飞、谢雪姣、郜文辉、刘娟、吴若霞、邹旭峰、向琴、肖凡主讲的《解读〈金匮要略〉》公开课，在智慧树开出，并由国家高等教育智慧教育平台收录。平台课程页显示已有3万人以上选课，页面更新日期为2026年12月10日。 [湖南中医药大学] [[课程](https://higher.smartedu.cn/course/68003ad4b836e5522a7557f3)] [[智慧树](https://coursehome.zhihuishu.com/courseHome/1000007613/470676/26)]
 
+<a name="catalog-topic-4"></a>
+
 ## 学堂在线（11）
 
 **广州中医药大学（5）**
@@ -184,6 +196,8 @@
 
 **贵州中医药大学（1）**
 - **贵州中医药大学《方剂学》国家高等教育智慧教育平台与学堂在线课程（周静等）** 贵州中医药大学在国家高等教育智慧教育平台开设《方剂学》课程，开课平台为学堂在线，开课教师为周静、胡成刚、李晓刚、蒋志滨、崔国宁、易腾达、秦臻。平台课程页显示开课时间为2026-07-23至2027-01-12，周期25周，状态为开课中，页面更新日期为2026-12-09，已有3万人以上选课。 [贵州中医药大学] [[课程](https://higher.smartedu.cn/course/69811ab395df98bb27c3beb3)] [[学堂在线](https://next.xuetangx.com/course/gyctcm10051004018/31379071)]
+
+<a name="catalog-topic-5"></a>
 
 ## 中国高校在线开放课程（35）
 
@@ -261,6 +275,8 @@
 
 **长沙医学院（1）**
 - **长沙医学院《中药学》国家高等教育智慧教育平台与学银在线课程（薛丽君等）** 长沙医学院薛丽君、熊瑛、刘美平、王泽涛、向忠军、吴曙琳主讲的《中药学》公开课，在学银在线开出，并由国家高等教育智慧教育平台收录（中药学类）。平台课程页显示1万+人选课，页面更新日期为2026/12/11；当前学期为2026/09/01至2027/03/01，周期26周，状态为开课中。 [长沙医学院] [[课程](https://www.chinaooc.com.cn/course/6621a3bbbb5c5a80256b36a3)] [[学银在线](https://www.xueyinonline.com/detail/266191946)]
+
+<a name="catalog-topic-6"></a>
 
 ## 其他平台（50）
 
@@ -360,4 +376,4 @@
 **青海大学（1）**
 - **青海大学《藏医药学概论》国家高等教育智慧教育平台课程（李啟恩等）** 青海大学李啟恩、郭肖、周则主讲的《藏医药学概论》公开课，在学堂在线开出，并由国家高等教育智慧教育平台收录。官方课程页写明这是我国首门以国家通用语言文字完整讲授藏医药学的课程，入选国家级一流课程，既是藏医药学专业的入门必修课，也是面向全校开设的通识课程。 [青海大学] [[课程](https://higher.smartedu.cn/course/66a03209711dc30c34ab7921)]
 
-返回 [[Home]] · 分类法见 [[Taxonomy]]。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

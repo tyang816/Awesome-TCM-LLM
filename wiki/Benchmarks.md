@@ -1,6 +1,12 @@
 # Benchmarks
 
-把「可下载的评测集」和「评测论文」分开，避免和模型论文混在一起。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
+先选评测集，再查对应论文。模型权重和接入方式见[模型目录](Models.md)。
+
+[评测集](#catalog-topic-1) · [评测与评估论文](#catalog-topic-2) · [阅读提示](#catalog-topic-3)
+
+<a name="catalog-topic-1"></a>
 
 ## 评测集
 
@@ -63,6 +69,8 @@
 - **TCM-SD 中医辨证评测基准** — 首个大规模公开中医辨证文本基准（54152 条真实病历、148 证，CC BY-NC-SA 4.0）；仓库写明完整数据在 TCM_SD_with_knowledge，天池 dataId=139034 [[论文](https://arxiv.org/abs/2203.10839)] [[正式发表](https://aclanthology.org/2022.ccl-1.80/)] [[代码](https://github.com/Borororo/ZY-BERT)] [[数据](https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034)]
 - **IMCS-21 智能医疗问诊对话** — 约4116场儿科在线问诊，带实体/意图/症状/报告标注，后接入CBLUE四任务 [[DOI](https://doi.org/10.1093/bioinformatics/btac817)] [[代码](https://github.com/lemuria-wchen/imcs21)] [[CBLUE任务](https://github.com/lemuria-wchen/imcs21-cblue)]
 - **CBLUE 中文生物医学语言理解评测** — 中文生物医学NLU总榜（NER/关系/诊断归一化/分类等），PromptCBLUE的源任务集；天池有提交入口 [[论文](https://aclanthology.org/2022.acl-long.544/)] [[代码](https://github.com/CBLUEbenchmark/CBLUE)]
+
+<a name="catalog-topic-2"></a>
 
 ## 评测与评估论文
 
@@ -160,10 +168,12 @@
 - [*Studies in Health Technology and Informatics*] **ICD-11 传统医学章与 SNOMED CT 的本体对照** 把 ICD-11 第26章的传统医学条目和 SNOMED CT 对照，用来建传统医学本体。 [[DOI](https://doi.org/10.3233/shti230249)]
 - [*JMIR Medical Education*] **ChatGPT 针灸教育研究** ChatGPT 作为针灸学习工具的对照研究 [Seoul National University Hospital] [[DOI](https://doi.org/10.2196/47427)]
 
+<a name="catalog-topic-3"></a>
+
 ## 阅读提示
 
 - 名称相近不一定是同一套：例如存在多个 **TCM-Eval**。
 - 考试类（执业医师 / 考研）测的是知识回忆，不等于临床辨证能力。
 - 多模态基准（TCM-Ladder、舌象集）需要看输入模态是否与模型匹配。
 
-返回 [[Home]] · 模型见 [[Models]]。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

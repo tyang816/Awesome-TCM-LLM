@@ -1,6 +1,12 @@
 # 新闻
 
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
 共 161 条，按时间倒序排列。
+
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2021](#catalog-year-2021)
+
+<a name="catalog-year-2026"></a>
 
 <details>
 <summary>2026 · 120</summary>
@@ -128,6 +134,8 @@
 
 </details>
 
+<a name="catalog-year-2025"></a>
+
 <details>
 <summary>2025 · 34</summary>
 
@@ -168,6 +176,8 @@
 
 </details>
 
+<a name="catalog-year-2024"></a>
+
 <details>
 <summary>2024 · 5</summary>
 
@@ -179,12 +189,16 @@
 
 </details>
 
+<a name="catalog-year-2023"></a>
+
 <details>
 <summary>2023 · 1</summary>
 
 - [2023.07.29] 南京大经中医发布**岐黄问道·大模型**，基于千万级知识图谱与临床数据，面向医疗机构开放内测 [[链接](http://js.news.cn/20230729/fa034db71a00487b819a4ad95b44673e/c.html)]
 
 </details>
+
+<a name="catalog-year-2021"></a>
 
 <details>
 <summary>2021 · 1</summary>
@@ -193,5 +207,4 @@
 
 </details>
 
-
-返回 [[Home]] · 分类法见 [[Taxonomy]]。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

@@ -1,6 +1,12 @@
 # 专利
 
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+
 共 109 件，按公开年份排列。
+
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024)
+
+<a name="catalog-year-2026"></a>
 
 <details>
 <summary>2026 · 68</summary>
@@ -76,6 +82,8 @@
 
 </details>
 
+<a name="catalog-year-2025"></a>
+
 <details>
 <summary>2025 · 26</summary>
 
@@ -108,6 +116,8 @@
 
 </details>
 
+<a name="catalog-year-2024"></a>
+
 <details>
 <summary>2024 · 15</summary>
 
@@ -129,5 +139,4 @@
 
 </details>
 
-
-返回 [[Home]] · 分类法见 [[Taxonomy]]。
+[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
