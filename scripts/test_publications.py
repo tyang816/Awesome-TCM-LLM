@@ -57,6 +57,25 @@ class PaperIdentityTests(unittest.TestCase):
 
 
 
+class DatasetReviewTests(unittest.TestCase):
+    def test_missing_fields_count_distinct_records_and_preserve_source(self):
+        entry = dict(id="a", name="A | B", links={"数据集": "https://example.org/a"})
+        queue = build_readme.dataset_review_queue([
+            entry, dict(entry, id="b", access="restricted"),
+            dict(entry, id="c", license_note="Unknown"),
+            dict(entry, id="d", same_dataset_as="a"),
+            dict(entry, id="e", status="archived"),
+            dict(entry, id="f", access="open", license_note="Check terms"),
+        ])
+        page = "\n".join(queue)
+        self.assertIn("共 3 项", page)
+        self.assertEqual(page.count("<details>"), 3)
+        self.assertEqual(page.count("[A ／ B](<https://example.org/a>)"), 3)
+        self.assertEqual(page.count("`a`"), 1)
+        for key in "def":
+            self.assertNotIn(f"`{key}`", page)
+
+
 class DatasetIdentityTests(unittest.TestCase):
     def test_same_split_needs_two_sources_and_review(self):
         split = dict(train=55, validation=5, test=6)

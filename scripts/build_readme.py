@@ -977,6 +977,45 @@ def access_label(entry: dict, lang: str) -> str:
     return " · " + " · ".join(f"`{label}`" for label in labels) if labels else ""
 
 
+def dataset_review_queue(datasets: list[dict]) -> list[str]:
+    """Group missing metadata once per canonical record, independent of download rights."""
+    groups = defaultdict(list)
+    for row in datasets:
+        if row.get("same_dataset_as") or row.get("status", "published") != "published":
+            continue
+        missing = (not row.get("access"), not row.get("license_note"))
+        if any(missing):
+            groups[missing].append(row)
+
+    count = sum(map(len, groups.values()))
+    lines = [
+        "## 数据待查 · Dataset checks", "",
+        f"共 {count} 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。"
+        "点击名称可查看已收录的来源。", "",
+        f"{count} records lack one or both fields. Each appears once. "
+        "Follow the source to confirm availability and permitted use.", "",
+    ]
+    categories = [
+        ((True, True), "缺获取方式和许可备注 · Both fields missing"),
+        ((True, False), "只缺获取方式 · Access missing"),
+        ((False, True), "只缺许可备注 · Licence note missing"),
+    ]
+    for pair, title in categories:
+        records = groups[pair]
+        if not records:
+            continue
+        body = ["| 资料 · Source | 目录 ID |", "| --- | --- |"]
+        for row in sorted(records, key=lambda x: (-year_of(x), x["id"])):
+            name = display_name(row, "zh").replace("|", "／").replace("[", "［").replace("]", "］")
+            links = row.get("links") or {}
+            url = (first_link(links, ("发布页", "数据集", "网站", "数据", "DOI", "代码"))
+                   or next(iter(links.values()), None))
+            label = f"[{name}](<{url}>)" if url else name
+            body.append(f"| {label} | `{row['id']}` |")
+        lines += fold(f"{title} · {len(records)}", body)
+    return lines
+
+
 def build_coverage(buckets: dict[str, list[dict]]) -> str:
     """Show documented fields, without estimating the number of undiscovered records."""
     counts = count_pack(buckets)
@@ -1002,7 +1041,7 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         "| --- | ---: | --- | --- |",
         f"| [数据 · Data](Datasets.md) | {len(datasets)} | 获取条件 Access {access} · 许可备注 Licence notes {terms} | 缺访问说明 {len(datasets)-access} · 缺许可备注 {len(datasets)-terms} |",
         f"| [模型与产品 · Models](Models.md) | {counts['models']} | HF 目录 {len(hf)} 条，{versions} 条有版本号 | 核实底座、分片和独立评测 |",
-        f"| [专利 · Patents](Patents.md) | {len(patents)} | 同族号 {len(patents)-len(pending)} | 族号待查 {len(pending)}，见下表 |",
+        f"| [专利 · Patents](Patents.md) | {len(patents)} | 同族号 {len(patents)-len(pending)} | 族号待查 {len(pending)} |",
         f"| [人物 · People](People.md) | {len(people)} | 单列校方导师依据 {checked} | 按年度核招生目录及团队变动 |",
         f"| [论文与工具 · Studies and tools](Papers.md) | {counts['papers']} | 附代码 {len(quick[1])} | 补正式版、撤稿与更正 |",
         f"| [综述 · Reviews](Surveys.md) | {counts['surveys']} | 保留来源与年份 | 查更新版本与检索截止日 |",
@@ -1040,6 +1079,7 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         "",
         "[检索方法 · Search strategy](Discovery.md) · [分批核查记录 · Research logs](../data/research/) · [数据索引 · JSON](../data/catalog.json)",
     ]
+    lines += [""] + dataset_review_queue(datasets)
     return render_catalog_page(lines)
 
 
