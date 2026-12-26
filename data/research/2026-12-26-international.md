@@ -252,3 +252,26 @@ The four searches returned 942 distinct DOI strings, including versions, supplem
 - [WHO 英文原书](https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?isAllowed=y&sequence=1#page=11)收录 361 个穴位。[Meridian Bridge 腧穴表](https://doi.org/10.5281/zenodo.24518852)是独立整理的数据，发布者称有 408 条，不以此替代原书的标准条数。六张表各有两个公开文件，工具有一个公开文件。未下载或执行工具。
 - 已有 KampoBench、穴位网络、EviTCM、三部千叶大学藏脉学医书及 TCM 术语提示实验等记录，较早版本、总 DOI 与修订版不重复录入。通用问答资料命中“中医”时需排除“中文医疗”等分词误匹配。
 - 后续核实 [TCM LLM Clinical Reasoning Evaluation Dataset](https://doi.org/10.34740/kaggle/dsv/15776168) 的可用入口，Kaggle 地址本次 HEAD 请求返回 404，暂不计入。另查[手工舌象样例](https://doi.org/10.13140/RG.2.2.18529.86881)的原数据归属，以及[印度传统脉诊资料](https://doi.org/10.21227/aek3-p080)适用的跨传统医学比较范围。
+
+## 医书目录、医史和版本 · Medical bibliographies and historical editions
+
+补查 DataCite 中出版平台为 Zenodo 且标题含「轉錄」「医书」「漢方」「古醫書」之一的条目。接口报告 294 条，三页合并取得 293 个不同 DOI，分页差异待复查。另从前述中医主题检索补入牛津和京都两项。以总 DOI、馆藏号、原书地址交叉核对，逐项查阅原馆目录并以 Zenodo 最新版本接口复查以下九项。版本日期指转录发布日。馆藏年份、稿本时间和数字版本分开处理。
+
+These records describe digital transcriptions of historical works. Each links to the holding library and a specific edition. Some use AI-assisted reading and still need independent collation. Check quotations against the source images. Rights in editorial work and library images may differ.
+
+| 来源与版本 · Edition | 馆藏 · Library identifier | 目录 ID | 适合查找 · Focus |
+| --- | --- | --- | --- |
+| [牛津藏《皮肤新编》与中英医名表转录本 · 0.2.0](https://doi.org/10.5281/zenodo.24147444) | [Sinica 1790](https://digital.bodleian.ox.ac.uk/objects/82eb7f9d-ea3e-4f71-a835-74f2c5164161/) | `ds-bodleian-pifu-xinbian` | Pi fu xin bian and bilingual medical terms |
+| [京都藏《大须真福寺所藏故纸中涉医事者抄写》转录本 · 0.2.0](https://doi.org/10.5281/zenodo.24442277) | [RB00001353](https://rmda.kulib.kyoto-u.ac.jp/item/rb00001353) | `ds-kyoto-shinpukuji` | Medical excerpts from papers at Ōsu Shinpukuji |
+| [京都藏《医书目录稿本》四册转录本 · 0.1.0](https://doi.org/10.5281/zenodo.24726305) | [RB00013358](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013358) | `ds-kyoto-isho-mokuroku-kohon` | Isho mokuroku kōhon · Medical bibliography in four volumes |
+| [京都藏《本朝医书目录》转录本 · 0.1.1](https://doi.org/10.5281/zenodo.24733358) | [RB00005182](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005182) | `ds-kyoto-honcho-isho` | Honchō isho mokuroku · Catalogue of Japanese medical books |
+| [京都藏《古今医书目录》四卷转录本 · 0.1.0](https://doi.org/10.5281/zenodo.24729351) | [RB00002493](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002493) | `ds-kyoto-kokon-isho` | Kokon isho mokuroku · Medical books past and present |
+| [京都藏《左传医事拔钞》转录本 · 0.3.0](https://doi.org/10.5281/zenodo.24785296) | [RB00002714](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002714) | `ds-kyoto-saden-iji` | Saden iji batsushō · Medical passages from the Zuo Tradition |
+| [京都藏《医家七要》附《脉候编》转录本 · 0.1.0](https://doi.org/10.5281/zenodo.24733947) | [RB00000449](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000449) | `ds-kyoto-ika-shichiyo` | Ika shichiyō and Myakukōhen |
+| [京都藏《松斋医话》转录本 · 0.1.0](https://doi.org/10.5281/zenodo.24765637) | [RB00003198](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003198) | `ds-kyoto-shosai-iwa` | Shōsai iwa · Medical notes from Edo |
+| [京都藏《跻寿馆学规》与《医庠诸生局学规》转录本 · 0.1.0](https://doi.org/10.5281/zenodo.24725954) | [RB00003717](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003717) | `ds-kyoto-seijukan-gakki` | Seijukan gakki and Ishō shoseikyoku gakki |
+
+- 找书名和异本，先查《医书目录稿本》《本朝医书目录》《古今医书目录》，再用馆藏号回查原书。《本朝医书目录》采用 0.1.1 版。三种书目各有底本，分别编目。
+- 《左传医事拔钞》同一底本的 0.2.0、0.2.1、0.2.2、0.3.0 合为一项，采用 0.3.0。按[登记说明](https://doi.org/10.5281/zenodo.24785296)，CC BY 4.0 仅涉及该版享有权利的说明与编排。[馆藏影像另查](https://rmda.kulib.kyoto-u.ac.jp/reuse)。
+- 《皮肤新编》可查晚清术语翻译与表格位置。《医家七要》合订《脉候编》。《松斋医话》和《跻寿馆学规》可查出诊和医学教育史。转录仅作查找线索，尚未逐字比对原图。
+- 后续核对其他馆藏的异题名、合订和卷次差异，继续检索日本国书、韩国古医书及欧美图书馆。保留来源链接，不转存原件。

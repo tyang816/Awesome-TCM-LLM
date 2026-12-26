@@ -58362,6 +58362,307 @@
         "ds-meridian-bridge-herbs",
         "ds-meridian-bridge-formulas"
       ]
+    },
+    {
+      "id": "ds-bodleian-pifu-xinbian",
+      "name": "Pi fu xin bian and bilingual medical terms · Transcription",
+      "title_zh": "牛津藏《皮肤新编》与中英医名表转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.11",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24147444",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "1874 年广州刊本，牛津馆藏号 Sinica 1790。转录保留中英医名、原表位置与疑读处，适合查晚清译名。未附原图，尚未完成人工双校。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "glossary"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24147444",
+        "馆藏原书": "https://digital.bodleian.ox.ac.uk/objects/82eb7f9d-ea3e-4f71-a835-74f2c5164161/",
+        "书目": "https://east-asian.bodleian.ox.ac.uk/catalog/volume_1541"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24147382",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "皮膚新編(1874;Bodleian Sinica 1790):轉錄與中英醫名對照",
+      "shelfmark": "Sinica 1790"
+    },
+    {
+      "id": "ds-kyoto-shinpukuji",
+      "name": "Medical excerpts from papers at Ōsu Shinpukuji · Transcription",
+      "title_zh": "京都藏《大须真福寺所藏故纸中涉医事者抄写》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.11.22",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24442277",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "未署抄年，摘录疾病、宗教照护和知识传授的相关文字。13 幅均可定位，转录者标明第 7 幅右侧有省录，引用时需回到原图。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24442277",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001353"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.2.0",
+      "concept_doi": "10.5281/zenodo.24442271",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "大須眞福寺所藏故紙中涉醫事者抄寫(京都大學富士川文庫 オ/70)",
+      "shelfmark": "RB00001353",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-isho-mokuroku-kohon",
+      "name": "Isho mokuroku kōhon · Medical bibliography in four volumes · Transcription",
+      "title_zh": "京都藏《医书目录稿本》四册转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24726305",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "按时代和类别查书名、作者、卷数及版本。摘录唐宋书目和朝鲜《医方类聚》中的记录，适合追查同一部医书在不同地区的著录。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "bibliography"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24726305",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00013358"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24726304",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "醫書目錄稿本(京都大學四冊本)轉錄",
+      "shelfmark": "RB00013358"
+    },
+    {
+      "id": "ds-kyoto-honcho-isho",
+      "name": "Honchō isho mokuroku · Catalogue of Japanese medical books · Transcription",
+      "title_zh": "京都藏《本朝医书目录》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24733358",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "多纪元简编写的日本医书目录稿，涉及本草、针灸、养生等门类。部分条目注明残卷、题签和异本，另有朝鲜医书简目。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "bibliography"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24733358",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005182"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.1.1",
+      "concept_doi": "10.5281/zenodo.24727741",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "本朝醫書目錄(京都大學藏本)轉錄",
+      "shelfmark": "RB00005182"
+    },
+    {
+      "id": "ds-kyoto-kokon-isho",
+      "name": "Kokon isho mokuroku · Medical books past and present · Transcription",
+      "title_zh": "京都藏《古今医书目录》四卷转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24729351",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "凡例署 1804 年。按门类记录医籍的作者、卷数、引用和存佚，可与其他目录核对同书异名、不同卷数和传本。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "bibliography"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24729351",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002493"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24729350",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "古今醫書目錄(京都大學 RB00002493)轉錄",
+      "shelfmark": "RB00002493",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-saden-iji",
+      "name": "Saden iji batsushō · Medical passages from the Zuo Tradition · Transcription",
+      "title_zh": "京都藏《左传医事拔钞》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24785296",
+      "access": "open",
+      "license_note": "Layered rights. CC BY 4.0 applies to original editorial notes and arrangement only. See the source library for image terms.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "日本汉文抄本，摘录《左传》及注疏中的医事叙述。0.3.0 版把 326 个辨读单元对应到 18 幅图，采用 AI 辅助校读，仍需专家复核。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24785296",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002714"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.3.0",
+      "concept_doi": "10.5281/zenodo.24774154",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "左傳醫事拔鈔(京都大學 RB00002714,漢文寫本)轉錄",
+      "shelfmark": "RB00002714",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
+    },
+    {
+      "id": "ds-kyoto-ika-shichiyo",
+      "name": "Ika shichiyō and Myakukōhen · Transcription",
+      "title_zh": "京都藏《医家七要》附《脉候编》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24733947",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "同册保存诊察文献和脉候记录。可比较四诊相关术语、汉字与片假名的写法，以及作者如何引用前人记述。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "pulse"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24733947",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000449"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24733946",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "醫家七要(附《脈候編》,京都大學藏本)轉錄",
+      "shelfmark": "RB00000449"
+    },
+    {
+      "id": "ds-kyoto-shosai-iwa",
+      "name": "Shōsai iwa · Medical notes from Edo · Transcription",
+      "title_zh": "京都藏《松斋医话》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.03",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24765637",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "1852 年江户刊本。以医者笔记记录请诊、出诊、诊金与贫困病家的照护，可用于研究近世日本的医患关系。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24765637",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003198"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24765636",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "松齋醫話(1852 年京都大學藏刊本)轉錄",
+      "shelfmark": "RB00003198"
+    },
+    {
+      "id": "ds-kyoto-seijukan-gakki",
+      "name": "Seijukan gakki and Ishō shoseikyoku gakki · Transcription",
+      "title_zh": "京都藏《跻寿馆学规》与《医庠诸生局学规》转录本",
+      "type": "dataset",
+      "section": "东亚传统医学",
+      "year": 2026,
+      "date": "2026.12.02",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24725954",
+      "access": "open",
+      "license_note": "CC BY 4.0 for the deposited edition. Check separate rights for the source work and library images.",
+      "access_checked_at": "2026-12-26",
+      "summary_zh": "合订本记录江户时期医学生的学习和生活规范。带朱笔改动的稿本可与 1863 年刊本对照，适合研究医学教育制度的变化。",
+      "tags": [
+        "classics",
+        "east-asian-tm",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24725954",
+        "馆藏原书": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003717"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "version": "0.1.0",
+      "concept_doi": "10.5281/zenodo.24725953",
+      "listed_files": 1,
+      "year_basis": "对应转录版本的发布年",
+      "source_title": "躋壽館學規與醫庠諸生局學規(京都大學合綴本)轉錄",
+      "shelfmark": "RB00003717",
+      "related_ids": [
+        "ds-fujikawa-digital"
+      ]
     }
   ]
 }

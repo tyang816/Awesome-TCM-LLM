@@ -130,7 +130,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（219）
+## 数据版本与访问（228）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -148,6 +148,7 @@
 | 2026 | 根尖周炎文献中的 49 张中药处方 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/gybscbscfm/1>) · [出处](<https://doi.org/10.17632/gybscbscfm.1>) |
 | 2026 | 白泽中医药基原鉴定图像数据集 · V2 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.41638>) |
 | 2026 | TCM-BEST4SDT 辨证论治及知识、伦理与安全评测 · 文件可见 | [记录](<https://github.com/DYJG-research/TCM-BEST4SDT>) · [出处](<https://doi.org/10.1038/s41597-026-07587-4>) |
+| 2026 | 牛津藏《皮肤新编》与中英医名表转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24147444>) |
 | 2026 | 千叶大学藏《医学玄旨》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25432088>) |
 | 2026 | 千叶大学藏《脉学辑要》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25465224>) |
 | 2026 | 千叶大学藏《脉诀简略》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25646808>) |
@@ -173,6 +174,14 @@
 | 2026 | 医师修订的汉方问诊基准 · 1.3.0 · 访问受限 | [记录](<https://doi.org/10.64898/2026.10.07.26365005>) |
 | 2026 | 韩医领域嵌入对比学习数据 · 8fa43049 · 文件可见 | [记录](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset>) · [版本](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset/tree/8fa43049611a0e5010816c0059068def4f03b745>) |
 | 2026 | 韩医证候与疼痛灾难化量表的语义对齐 · 10.5281/zenodo.22972963 · 文件可见 | [记录](<https://zenodo.org/records/22972963>) · [出处](<https://doi.org/10.5281/zenodo.22972963>) |
+| 2026 | 京都藏《本朝医书目录》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733358>) |
+| 2026 | 京都藏《医家七要》附《脉候编》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733947>) |
+| 2026 | 京都藏《医书目录稿本》四册转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24726305>) |
+| 2026 | 京都藏《古今医书目录》四卷转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24729351>) |
+| 2026 | 京都藏《左传医事拔钞》转录本 · 0.3.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24785296>) |
+| 2026 | 京都藏《跻寿馆学规》与《医庠诸生局学规》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24725954>) |
+| 2026 | 京都藏《大须真福寺所藏故纸中涉医事者抄写》转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24442277>) |
+| 2026 | 京都藏《松斋医话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765637>) |
 | 2026 | LingLanMedBench 多任务中医评测基准 · ce9d6819 · 文件可见 | [记录](<https://github.com/TCMAI-BJTU/LingLan>) · [版本](<https://huggingface.co/datasets/TCMLLM/LingLan/tree/ce9d6819df59691b20916ac18554fec46cbf761d>) · [出处](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | Meridian Bridge 双语表 · 408 条腧穴资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24518852>) |
 | 2026 | Meridian Bridge 双语表 · 213 条方剂资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24546818>) |

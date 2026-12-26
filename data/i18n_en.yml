@@ -7967,3 +7967,30 @@ ds-meridian-bridge-formulas:
 meridian-bridge-offline:
   title_en: Meridian Bridge offline acupoint search
   summary_en: Offline acupoint search by code, Chinese name, pinyin or English. The six bilingual tables bundled with the tool are indexed separately and contain 1,294 records altogether.
+ds-bodleian-pifu-xinbian:
+  title_en: Pi fu xin bian and bilingual medical terms · Transcription
+  summary_en: A Guangzhou imprint from 1874, Bodleian Sinica 1790. The transcription links Chinese and English terms to table positions and flags uncertain readings. Source images are separate. Double proofreading is incomplete.
+ds-kyoto-shinpukuji:
+  title_en: Medical excerpts from papers at Ōsu Shinpukuji · Transcription
+  summary_en: Undated manuscript about illness and religious care. The edition maps 13 images and marks an omission on the right of image 7. Check the original before quoting.
+ds-kyoto-isho-mokuroku-kohon:
+  title_en: Isho mokuroku kōhon · Medical bibliography in four volumes · Transcription
+  summary_en: A four-volume bibliography listing titles, authors, volumes and editions. Includes material from Chinese dynastic bibliographies and the Korean Uibang yuchwi. Useful for tracing a work across catalogues.
+ds-kyoto-honcho-isho:
+  title_en: Honchō isho mokuroku · Catalogue of Japanese medical books · Transcription
+  summary_en: Japanese medical bibliography by Taki Motoyasu covering materia medica, acupuncture and other fields. Some entries note missing volumes, title slips or variant copies. Includes a short list of Korean works.
+ds-kyoto-kokon-isho:
+  title_en: Kokon isho mokuroku · Medical books past and present · Transcription
+  summary_en: Four-volume bibliography with introductory rules dated 1804. Compare author attributions, volume counts, citations and survival of texts across catalogues.
+ds-kyoto-saden-iji:
+  title_en: Saden iji batsushō · Medical passages from the Zuo Tradition · Transcription
+  summary_en: Japanese manuscript of medical passages from the Zuo Tradition and its commentaries. Version 0.3.0 maps 326 reading units to 18 images. AI-assisted readings remain subject to expert review.
+ds-kyoto-ika-shichiyo:
+  title_en: Ika shichiyō and Myakukōhen · Transcription
+  summary_en: Two works bound together. Compare historical terminology for the four examinations, pulse descriptions, mixed kanji and katakana, and citations from earlier sources.
+ds-kyoto-shosai-iwa:
+  title_en: Shōsai iwa · Medical notes from Edo · Transcription
+  summary_en: An 1852 Edo imprint recording house calls, fees and care for households in poverty. A source for the social history of medical practice in Japan.
+ds-kyoto-seijukan-gakki:
+  title_en: Seijukan gakki and Ishō shoseikyoku gakki · Transcription
+  summary_en: Medical students’ study and living rules from the Edo period. This volume allows comparison of a draft with red corrections and an 1863 printed text.
