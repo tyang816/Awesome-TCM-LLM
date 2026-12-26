@@ -3007,7 +3007,7 @@ person-tian-liang:
   - Hong Kong Baptist University
 person-zhang-lu:
   name_en: Lu Zhang
-  summary_en: Professor at Hong Kong Baptist University. Builds a biomedical AI agent for Chinese-medicine treatment of gastrointestinal cancer.
+  summary_en: An associate professor in computer science at HKBU, Zhang works in biomedical AI. The university describes a project applying large language models to Chinese medicine education and information retrieval.
   orgs_en:
   - Hong Kong Baptist University
 person-zhu-furong:
@@ -3404,7 +3404,7 @@ person-yan-shijing:
   - Department of Computer Science and Information Engineering, National Dong Hwa University
 person-nakaguchi-toshiya:
   name_en: Toshiya Nakaguchi
-  summary_en: Professor and deputy director of the Center for Frontier Medical Engineering at Chiba University. Works on medical image analysis and computer-aided diagnosis, and takes part in Kampo tongue-image research.
+  summary_en: A professor at Chiba University’s Center for Frontier Medical Engineering, Nakaguchi studies medical imaging. The university interview describes the TIAS tongue imaging device and tongue colour analysis.
   orgs_en:
   - Center for Frontier Medical Engineering, Chiba University
 person-namiki-takao:
@@ -7106,3 +7106,48 @@ pat-us20090124914a1:
 pat-tw202242903a:
   name_en: Sensor placement on an expandable pulse measurement bag
   summary_en: The design specifies how a sensing area sits relative to the edge of an expandable bag and its positioning element.
+person-zhang-xia-njucm:
+  name_en: Zhang Xia
+  summary_en: Master’s supervisor. An associate professor working on TCM informatics, Zhang led a literature and patent database project on medicinal resource reuse and contributed to research on processed herbal materials.
+person-gong-qingyue:
+  name_en: Gong Qingyue
+  summary_en: Master’s supervisor. An associate professor in TCM informatics and medical AI, Gong combines training in computer applications with the history and literature of Chinese medicine.
+person-ding-youwei:
+  name_en: Ding Youwei
+  summary_en: Master’s supervisor. This associate professor studies TCM data analysis, data security and task scheduling in cloud computing.
+person-li-can-njucm:
+  name_en: Li Can
+  summary_en: Master’s supervisor. This associate professor studies computational analysis of traditional herbal properties, biomedical signals, digital imaging and TCM information theory.
+person-she-kankan:
+  name_en: She Kankan
+  summary_en: Master’s supervisor. This associate professor combines computer science and formula studies in work on AI, information processing and large TCM datasets.
+person-wei-guohui:
+  name_en: Wei Guohui
+  summary_en: Master’s supervisor. A professor studying TCM AI, medical image analysis and machine learning, Wei has led a university research team and teaches medical information engineering.
+person-jiang-tao-shutcm:
+  name_en: Jiang Tao
+  summary_en: Master’s supervisor. An associate professor studying AI for TCM diagnostic information, Jiang contributed to a national project on intelligent tongue imaging.
+person-zhang-pengfei-cdutcm:
+  name_en: Zhang Pengfei
+  summary_en: Master’s supervisor. Chengdu Medical College lists Zhang as an associate research fellow at Chengdu University of TCM. Topics include machine learning in Chinese medicine and multimodal data integration.
+person-tan-chaoqun:
+  name_en: Tan Chaoqun
+  summary_en: Master’s supervisor. The graduate faculty directory lists Tan under AI for Chinese medicine, with an engineering background and a focus on computational approaches to Chinese materia medica.
+person-liu-xiaoyi-bucm:
+  name_en: Liu Xiaoyi
+  summary_en: A lecturer working on quality control in Chinese medicine manufacturing, combining mathematical models and data with generative AI.
+person-yang-mingxiao-ntu:
+  name_en: Mingxiao Yang
+  summary_en: The NTU assistant professor leads the iHEALTH Lab. Topics include acupuncture, herbal medicine, digital health, AI and remote delivery of integrative care.
+person-zhang-shiping-hkbu:
+  name_en: Shi Ping Zhang
+  summary_en: This associate professor studies real-world evaluation of Chinese medicine and the use of data analysis and AI in telehealth for older adults.
+person-zhang-hongjie-hkbu:
+  name_en: Hongjie Zhang
+  summary_en: A professor in the School of Chinese Medicine, Zhang studies medicinal plant chemistry and the modernisation of Chinese medicine.
+person-yoon-changwoog-khu:
+  name_en: Changwoog Yoon
+  summary_en: A research associate in the K-Med Omics & AI Lab, Yoon develops contact angle measurement and clinical data analysis software for Korean medicine.
+person-takayama-shin:
+  name_en: Shin Takayama
+  summary_en: A specially appointed professor of Kampo and integrative medicine. The faculty directory lists publications and the department describes clinical research and medical education.

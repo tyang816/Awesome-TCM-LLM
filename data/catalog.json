@@ -18129,7 +18129,10 @@
         "新闻": "http://xxjs.njucm.edu.cn/2025/0908/c467a160307/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2026/0424/c465a167934/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-chen-jianxin",
@@ -20091,10 +20094,14 @@
         "university"
       ],
       "links": {
-        "主页": "https://xxjs.njucm.edu.cn/2021/0305/c449a71318/pagem.htm"
+        "主页": "https://xxjs.njucm.edu.cn/2021/0305/c449a71318/pagem.htm",
+        "导师页": "https://xxjs.njucm.edu.cn/2022/0324/c465a96709/pagem.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2022/0324/c465a96709/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-tianshu",
@@ -20111,10 +20118,14 @@
         "university"
       ],
       "links": {
-        "主页": "http://xxjs.njucm.edu.cn/2024/0409/c465a125588/page.htm"
+        "主页": "http://xxjs.njucm.edu.cn/2024/0409/c465a125588/page.htm",
+        "导师页": "https://xxjs.njucm.edu.cn/2024/0409/c465a125588/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125588/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-dai-caiyan",
@@ -20131,10 +20142,14 @@
         "university"
       ],
       "links": {
-        "主页": "http://xxjs.njucm.edu.cn/2024/0409/c465a125589/page.htm"
+        "主页": "http://xxjs.njucm.edu.cn/2024/0409/c465a125589/page.htm",
+        "导师页": "https://xxjs.njucm.edu.cn/2024/0409/c465a125589/pagem.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125589/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-wang-yinyin",
@@ -20743,7 +20758,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "香港浸会大学教授。做面向中药治疗胃肠癌的生物医学人工智能智能体。",
+      "summary_zh": "香港浸会大学计算机科学系副教授，研究生物医学人工智能。校方项目页介绍了团队如何将大语言模型用于中医药教育和信息查询。",
       "orgs": [
         "香港浸会大学"
       ],
@@ -20752,10 +20767,11 @@
         "university"
       ],
       "links": {
-        "主页": "https://research.hkbu.edu.hk/sc/1-1-1-scheme/projects"
+        "主页": "https://research.hkbu.edu.hk/sc/1-1-1-scheme/projects",
+        "大模型项目": "https://research.hkbu.edu.hk/news/hkbu-professor-zhang-lu-secures-over-hkusd1-9-million-to-build-llm-powered-chinese-medicine-education-and-information-platform"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "person-zhu-furong",
@@ -21215,7 +21231,10 @@
         "主页": "https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/ede8719994ab4d14904fd1e3f67bc5cd.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/ede8719994ab4d14904fd1e3f67bc5cd.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-qiao-yanjiang",
@@ -22326,7 +22345,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "千叶大学前沿医工学中心教授、副中心长。做医学图像与计算机辅助诊断，并参与汉方舌诊图像研究。",
+      "summary_zh": "千叶大学前沿医工学中心教授，研究医疗图像分析。校方访谈展示了团队开发的 TIAS 舌象采集装置及舌色分析工作。",
       "orgs": [
         "千叶大学前沿医工学中心"
       ],
@@ -22336,10 +22355,11 @@
       ],
       "links": {
         "主页": "https://www.cfme.chiba-u.jp/en/staff/detail.php?index=nakaguchi",
-        "论坛": "https://www.m.chiba-u.jp/class/wakan/tongue2021/"
+        "论坛": "https://www.m.chiba-u.jp/class/wakan/tongue2021/",
+        "舌诊设备": "https://www.cn.chiba-u.jp/story_230104/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26"
     },
     {
       "id": "person-namiki-takao",
@@ -22661,7 +22681,10 @@
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157317/page.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157317/page.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-qian-peng",
@@ -26606,7 +26629,10 @@
         "主页": "https://jsj.jxutcm.edu.cn/info/1071/1977.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://jsj.jxutcm.edu.cn/info/1071/1977.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-xiong-wangping",
@@ -26646,7 +26672,10 @@
         "主页": "https://jsj.jxutcm.edu.cn/info/1071/1921.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-26",
+      "supervision_level": "masters",
+      "supervision_source": "https://jsj.jxutcm.edu.cn/info/1071/1921.htm",
+      "supervision_checked_at": "2026-12-26"
     },
     {
       "id": "person-guo-zhenghong",
@@ -49923,6 +49952,366 @@
       "orgs": [
         "友達光電股份有限公司"
       ]
+    },
+    {
+      "id": "person-zhang-xia-njucm",
+      "name": "张霞",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "南京中医药大学人工智能与信息技术学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "副教授，研究中医药人工智能。主持过中药资源循环利用的文献专利数据库项目，参与饮片质量表征研究。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://xxjs.njucm.edu.cn/2024/0409/c465a125592/pagem.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125592/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-gong-qingyue",
+      "name": "龚庆悦",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "南京中医药大学人工智能与信息技术学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "副教授，研究中医药信息学和医学人工智能。个人经历结合计算机应用与中医医史文献，主页还列有学生创新项目。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://xxjs.njucm.edu.cn/2018/0928/c465a43544/pagem.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2018/0928/c465a43544/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-ding-youwei",
+      "name": "丁有伟",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "南京中医药大学人工智能与信息技术学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "副教授，研究中医药数据分析与安全，也研究云计算中的任务调度。可从主页追踪不同数据处理场景的研究项目。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://xxjs.njucm.edu.cn/2024/0409/c465a125590/pagem.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125590/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-li-can-njucm",
+      "name": "李灿",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "南京中医药大学人工智能与信息技术学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "副教授，研究如何用计算方法分析中药寒热属性，也关注生物医学信号、数字图像处理与中医信息理论。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-she-kankan",
+      "name": "佘侃侃",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "南京中医药大学人工智能与信息技术学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "副教授，具有计算机科学和方剂学背景。研究人工智能、信息处理与中医药大数据分析。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://xxjs.njucm.edu.cn/2022/0324/c465a96707/pagem.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://xxjs.njucm.edu.cn/2022/0324/c465a96707/pagem.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-wei-guohui",
+      "name": "魏国辉",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "山东中医药大学医学信息工程学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "教授，研究中医药人工智能、医学影像分析和机器学习。曾主持校内青年创新团队，讲授医学信息工程相关课程。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://zxxy.sdutcm.edu.cn/info/1109/2437.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://zxxy.sdutcm.edu.cn/info/1109/2437.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-jiang-tao-shutcm",
+      "name": "江涛",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "上海中医药大学中医学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "副教授，研究如何把人工智能用于中医诊断信息分析。曾参与国家重点研发计划的中医智能舌诊系统项目。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-zhang-pengfei-cdutcm",
+      "name": "张鹏飞",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "成都中医药大学智能医学学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "成都医学院导师页列为成都中医药大学副研究员。方向包括中医药机器学习、多模态数据融合和医工交叉。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://dzy.cmc.edu.cn/info/1061/2697.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://dzy.cmc.edu.cn/info/1061/2697.htm",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-tan-chaoqun",
+      "name": "谭超群",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "成都中医药大学智能医学学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "学院研究生师资页列在中医药人工智能方向。具有工学背景，研究中药与人工智能的交叉应用。",
+      "tags": [
+        "supervisor",
+        "university"
+      ],
+      "links": {
+        "主页": "https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
+      "supervision_level": "masters",
+      "supervision_source": "https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550",
+      "supervision_checked_at": "2026-12-26"
+    },
+    {
+      "id": "person-liu-xiaoyi-bucm",
+      "name": "刘晓依",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "北京中医药大学中药信息工程研究中心"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "讲师，研究中药智能制造中的质量控制、数据与数学模型结合，以及生成式人工智能的应用。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "主页": "https://infopharm.bucm.edu.cn/kxyj/yjdw/dc87efce84264aa78e6a51827800a95c.htm"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
+    },
+    {
+      "id": "person-yang-mingxiao-ntu",
+      "name": "Mingxiao Yang",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "新加坡南洋理工大学生物科学学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "助理教授，iHEALTH 团队研究针灸、中药及整合医学，关注数字工具、人工智能与远程服务。实验室页可查团队和合作方向。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "主页": "https://www.ntu.edu.sg/sbs/Research/lab-pages/yang-mingxiao-lab",
+        "实验室": "https://yamiming.github.io/iHealth-Lab/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
+    },
+    {
+      "id": "person-zhang-shiping-hkbu",
+      "name": "Shi Ping Zhang",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "香港浸会大学中医药学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "副教授，研究针灸及中医药的真实世界评价，关注如何将数据分析与人工智能用于老年人远程健康服务。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "主页": "https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
+    },
+    {
+      "id": "person-zhang-hongjie-hkbu",
+      "name": "Hongjie Zhang",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "香港浸会大学中医药学院"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "中医药学院教授，研究药用植物化学与中药现代化。校方介绍列有团队方向和跨机构研究经历。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "主页": "https://endowed-professorships.hkbu.edu.hk/en/endowed-professors/professor-zhang-hongjie.html"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
+    },
+    {
+      "id": "person-yoon-changwoog-khu",
+      "name": "Changwoog Yoon",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "庆熙大学韩医科大学"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "K-Med Omics & AI 实验室研究人员，参与韩医数字化测量研究，开发接触角测量及临床数据分析软件。团队页列有负责人和分工。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "主页": "https://kmoa.khu.ac.kr/cv/changwoog-yoon",
+        "团队": "https://kmoa.khu.ac.kr/members"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
+    },
+    {
+      "id": "person-takayama-shin",
+      "name": "髙山真",
+      "type": "person",
+      "section": "高校",
+      "orgs": [
+        "日本东北大学医学系研究科"
+      ],
+      "year": 2026,
+      "year_basis": "校方资料核查年份，不代表任职或招生年份",
+      "summary_zh": "汉方与整合医疗讲座特任教授。个人页列有学术成果，讲座页可查汉方临床研究方向和医学生、毕业后教育安排。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "主页": "https://www.r-info.tohoku.ac.jp/ja/3566a5222f23fac91656f7cb07ba3bce.html",
+        "研究室": "https://www.med.tohoku.ac.jp/lab/199/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,401 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
+**2,416 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | **Datasets** | [All datasets 253](wiki/Datasets.md) · [Versions and access 42](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 125](wiki/Models.md) · [TCM checkpoints 21](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 519](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **People** | [By region and institution 534](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 130](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 6](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
@@ -304,13 +304,13 @@ Full list of 214 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-The full list of 519 people is on [Wiki · Supervisors](wiki/People.md), grouped by region, then by university, hospital, or company. Only counts are kept here.
+[Browse 534 faculty and researcher profiles](wiki/People.md) by region and institution. 17 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 425 |
+| Universities | 440 |
 | Industry | 47 |
 | Hospitals | 47 |
 
@@ -318,7 +318,7 @@ The full list of 519 people is on [Wiki · Supervisors](wiki/People.md), grouped
 
 | Category | Count |
 | --- | ---: |
-| Beijing | 81 |
+| Beijing | 82 |
 | Tianjin | 28 |
 | Hebei | 5 |
 | Shanxi | 4 |
@@ -326,13 +326,13 @@ The full list of 519 people is on [Wiki · Supervisors](wiki/People.md), grouped
 | Liaoning | 8 |
 | Jilin | 4 |
 | Heilongjiang | 4 |
-| Shanghai | 46 |
-| Jiangsu | 21 |
+| Shanghai | 47 |
+| Jiangsu | 26 |
 | Zhejiang | 16 |
 | Anhui | 12 |
 | Fujian | 13 |
 | Jiangxi | 17 |
-| Shandong | 20 |
+| Shandong | 21 |
 | Henan | 12 |
 | Hubei | 15 |
 | Hunan | 17 |
@@ -340,7 +340,7 @@ The full list of 519 people is on [Wiki · Supervisors](wiki/People.md), grouped
 | Guangxi | 13 |
 | Hainan | 16 |
 | Chongqing | 8 |
-| Sichuan | 7 |
+| Sichuan | 9 |
 | Guizhou | 13 |
 | Yunnan | 9 |
 | Tibet | 3 |
@@ -349,15 +349,15 @@ The full list of 519 people is on [Wiki · Supervisors](wiki/People.md), grouped
 | Qinghai | 15 |
 | Ningxia | 6 |
 | Xinjiang | 3 |
-| Hong Kong | 9 |
+| Hong Kong | 11 |
 | Macao | 4 |
 | Taiwan | 7 |
-| Japan | 3 |
-| Korea | 5 |
-| Singapore | 1 |
+| Japan | 4 |
+| Korea | 6 |
+| Singapore | 3 |
 | United States | 1 |
 | Australia | 1 |
-| Other | 19 |
+| Other | 18 |
 
 
 </details>

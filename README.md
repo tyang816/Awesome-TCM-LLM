@@ -2,7 +2,7 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**2,401 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
+**2,416 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | **找数据** | [完整目录 253](wiki/Datasets.md) · [版本与访问 42](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 125](wiki/Models.md) · [中医权重入口 21](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
-| **找导师** | [按地区与机构 519](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **找导师** | [按地区与机构 534](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 130](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 6](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
@@ -304,13 +304,13 @@
 <summary>导师</summary>
 
 
-完整名单共 519 位，写在 [Wiki · 导师](wiki/People.md)，先按地区，再按高校、医院或公司。这里只保留人数统计。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 534 份人物档案，其中 17 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 
 | 分类 | 人数 |
 | --- | ---: |
-| 高校 | 425 |
+| 高校 | 440 |
 | 产业 | 47 |
 | 医院 | 47 |
 
@@ -318,7 +318,7 @@
 
 | 分类 | 人数 |
 | --- | ---: |
-| 北京 | 81 |
+| 北京 | 82 |
 | 天津 | 28 |
 | 河北 | 5 |
 | 山西 | 4 |
@@ -326,13 +326,13 @@
 | 辽宁 | 8 |
 | 吉林 | 4 |
 | 黑龙江 | 4 |
-| 上海 | 46 |
-| 江苏 | 21 |
+| 上海 | 47 |
+| 江苏 | 26 |
 | 浙江 | 16 |
 | 安徽 | 12 |
 | 福建 | 13 |
 | 江西 | 17 |
-| 山东 | 20 |
+| 山东 | 21 |
 | 河南 | 12 |
 | 湖北 | 15 |
 | 湖南 | 17 |
@@ -340,7 +340,7 @@
 | 广西 | 13 |
 | 海南 | 16 |
 | 重庆 | 8 |
-| 四川 | 7 |
+| 四川 | 9 |
 | 贵州 | 13 |
 | 云南 | 9 |
 | 西藏 | 3 |
@@ -349,15 +349,15 @@
 | 青海 | 15 |
 | 宁夏 | 6 |
 | 新疆 | 3 |
-| 香港 | 9 |
+| 香港 | 11 |
 | 澳门 | 4 |
 | 台湾 | 7 |
-| 日本 | 3 |
-| 韩国 | 5 |
-| 新加坡 | 1 |
+| 日本 | 4 |
+| 韩国 | 6 |
+| 新加坡 | 3 |
 | 美国 | 1 |
 | 澳大利亚 | 1 |
-| 其他 | 19 |
+| 其他 | 18 |
 
 
 </details>

@@ -426,6 +426,9 @@ def format_resource_line(entry: dict, lang: str) -> str:
     if orgs:
         sep = ", " if lang == "en" else "，"
         bits.append(f"[{sep.join(orgs)}]")
+    if level := entry.get("supervision_level"):
+        label = {"masters": "硕导", "doctoral": "博导"}[level] if lang == "zh" else level
+        bits.append(f"[{label} · {entry['supervision_checked_at']}]({entry['supervision_source']})")
     if family := entry.get("patent_family_id"):
         bits.append(f"同族 {family}" if lang == "zh" else f"Family {family}")
     return " ".join(bits) + format_links(entry.get("links"), lang)
@@ -1081,6 +1084,7 @@ REGION_RULES: list[tuple[str, str, tuple[str, ...]]] = [
     ("江西", "Jiangxi", ("江西", "华润江中")),
     ("天津", "Tianjin", ("天津", "天士力", "依脉", "天大智图", "国家超级计算天津", "南开")),
     ("北京", "Beijing", ("北京", "清华", "北京大学", "首都", "中国中医科学院", "中国科学院计算", "国家蛋白质", "博奥", "同仁堂", "中日友好", "解放军总医院", "中科闻歌", "传神")),
+    ("日本", "Japan", ("日本东北大学", "千叶", "北里")),
     ("辽宁", "Liaoning", ("辽宁", "沈阳", "东北大学", "大连化学")),
     ("吉林", "Jilin", ("长春", "吉林")),
     ("黑龙江", "Heilongjiang", ("黑龙江", "哈尔滨")),
@@ -1105,9 +1109,8 @@ REGION_RULES: list[tuple[str, str, tuple[str, ...]]] = [
     ("香港", "Hong Kong", ("香港",)),
     ("澳门", "Macao", ("澳门",)),
     ("台湾", "Taiwan", ("中国医药大学", "长庚", "东华大学")),
-    ("日本", "Japan", ("千叶", "北里")),
     ("韩国", "Korea", ("庆熙", "釜山", "圆光", "大邱")),
-    ("新加坡", "Singapore", ("新加坡",)),
+    ("新加坡", "Singapore", ("新加坡", "南洋理工大学")),
     ("美国", "United States", ("密苏里",)),
     ("澳大利亚", "Australia", ("西悉尼",)),
 ]
@@ -1408,11 +1411,12 @@ def build_person_section(people: list[dict], lang: str) -> list[str]:
     sections += [name for name in by_section if name not in sections]
     regions = [name for name in REGION_ORDER if by_region.get(name)]
     regions += [name for name in by_region if name not in regions]
+    checked = sum(bool(x.get("supervision_level")) for x in people)
     if lang == "zh":
         title = "## 导师"
         intro = (
-            f"完整名单共 {len(people)} 位，写在 [Wiki · 导师]({WIKI_PEOPLE})，"
-            "先按地区，再按高校、医院或公司。这里只保留人数统计。"
+            f"[按地区和机构找导师与研究人员]({WIKI_PEOPLE})。共 {len(people)} 份人物档案，"
+            f"其中 {checked} 份已单列校方导师资格依据。招生名额请查当年简章。"
         )
         section_head = "按单位类型"
         region_head = "按地区"
@@ -1422,9 +1426,9 @@ def build_person_section(people: list[dict], lang: str) -> list[str]:
     else:
         title = "## Supervisors"
         intro = (
-            f"The full list of {len(people)} people is on [Wiki · Supervisors]({WIKI_PEOPLE}), "
-            "grouped by region, then by university, hospital, or company. "
-            "Only counts are kept here."
+            f"[Browse {len(people)} faculty and researcher profiles]({WIKI_PEOPLE}) by region and institution. "
+            f"{checked} entries have separately checked links documenting supervision roles. "
+            "Check the current admissions notice for openings."
         )
         section_head = "By organization type"
         region_head = "By region"
@@ -1877,12 +1881,18 @@ def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
         region, unit = _person_group(entry)
         grouped[region][unit].append(entry)
     lines = [
-        "# 导师",
+        "# 导师与研究人员",
         "",
-        f"共 {len(people)} 位导师，按地区和所在机构排列。"
-        "招生方向与名额请以机构最新公告为准。",
+        f"共 {len(people)} 份高校、医院和企业人物档案。下面仅列已逐条核对校方导师身份的人员，点击姓名可查看依据。"
+        "其他档案仍在核对。导师身份与当年招生名额请分开确认。",
         "",
     ]
+    for level, label in (("doctoral", "博士生导师"), ("masters", "硕士生导师")):
+        confirmed = [x for x in people if x.get("supervision_level") == level]
+        confirmed.sort(key=_person_group)
+        links = " · ".join(f"[{x['name']}]({x['supervision_source']})" for x in confirmed)
+        if links:
+            lines.extend([f"**{label}（{len(confirmed)}）**　{links}", ""])
     regions = [name for name in REGION_ORDER if grouped.get(name)]
     regions += [name for name in grouped if name not in regions]
     for region in regions:

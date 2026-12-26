@@ -247,6 +247,9 @@ def main() -> int:
                 errors.append(f"{patent['id']}: check patent application number and publication date")
 
     for item in items:
+        if item.get("supervision_level"):
+            if item.get("type") != "person" or item.get("supervision_source") not in (item.get("links") or {}).values():
+                errors.append(f"{item.get('id')}: supervision evidence must reference a linked academic profile")
         section = item.get("section")
         if section and section not in ALLOWED_SECTIONS:
             errors.append(f"{item.get('id')}: unsupported section {section!r}")

@@ -56,10 +56,25 @@
         "status",
         "verified_at"
       ],
+      "dependentRequired": {
+        "supervision_level": ["supervision_source", "supervision_checked_at"]
+      },
       "properties": {
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "supervision_level": {
+          "enum": ["masters", "doctoral"]
+        },
+        "supervision_source": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "supervision_checked_at": {
+          "type": "string",
+          "format": "date"
         },
         "patent_family_id": {
           "description": "Family ID as shown in the Google Patents family section",
