@@ -7525,3 +7525,39 @@ expert-gb-t-42467-8-2023:
 expert-gb-t-42467-9-2023:
   name_en: GB/T 42467.9-2023 · Otorhinolaryngology terminology
   summary_en: The otorhinolaryngology volume provides a reference for indexing anatomical sites and symptoms. Preserve the part number when combining specialty vocabularies.
+pat-jp2015226154a:
+  name_en: Checking framing before saving a tongue image
+  summary_en: Hitachi uses the relative size and position of the tongue and surrounding face to decide whether an image should be saved. The focus is capture consistency.
+  orgs_en:
+  - Hitachi Ltd
+pat-jp2009028058a:
+  name_en: Image features for Kampo tongue assessment
+  summary_en: A Japanese Kampo project compares colour distribution, shape, spots and tooth marks with earlier records. It illustrates an early feature-based approach.
+  orgs_en:
+  - Saieco
+pat-jp6450085b2:
+  name_en: Searching tongue colour records with Japanese sound-symbolic expressions
+  summary_en: The document relates Japanese sound-symbolic symptom descriptions to tongue colour entries for lookup and display. The application and grant share an entry.
+  orgs_en:
+  - Femto Deployments Inc
+pat-us9445732b2:
+  name_en: Positioning and interference in TCM pulse sensing
+  summary_en: The Hong Kong institute describes wrist sensor positioning and interference from fluctuations in actuator force. The US application and grant are linked together.
+  orgs_en:
+  - Hong Kong Applied Science and Technology Research Institute
+pat-kr20170143047a:
+  name_en: Tracking Korean medicine questionnaire responses over time
+  summary_en: The method stores symptom survey results and charts changes across periods. This supports comparison with single-session questionnaires.
+  orgs_en:
+  - Partners & Co.
+pat-kr20250153619a:
+  name_en: Candidate ranking and feedback in a Korean medicine workflow
+  summary_en: The database retrieves and ranks candidates using formula and pattern relations and retains follow-up feedback. The Korean and US publications describe the same family.
+pat-kr20200022110a:
+  name_en: Korean medicine clinical data collection and deep learning
+  summary_en: The proposal connects record collection with deep learning and tailored information delivery. No matching public release of training data or weights was verified.
+pat-kr101265849b1:
+  name_en: Grid overlay for consistent tongue photography
+  summary_en: A grid overlay on the preview guides positioning during capture. The document describes alignment before recording, a separate stage from later image cropping.
+  orgs_en:
+  - Korea Institute of Oriental Medicine

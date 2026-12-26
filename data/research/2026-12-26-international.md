@@ -45,3 +45,22 @@
 | `repo-kiang-tcml-2020-cdb6ca77` | [kiang/tcml](https://github.com/kiang/tcml/tree/ed978adbe4213b0125a9fc44e06da93b04e551a7) | public-files | CC BY for data with attribution to the issuing health authority. MIT for code. |
 | `repo-pinellia7ternata-tcm-symptom-ontology-v4-10-2026-d92753b6` | [TCM-SO 中医症状本体](https://github.com/Pinellia7ternata/TCM-Symptom-Ontology-v4.10/tree/2f0fea533e9a7d037cd56f078057d6899777c0e1) | public-files | CC BY 4.0 for the ontology deposit. Check third-party terminology terms separately. |
 | `ds-tcmphal` | [TCMPHal](https://github.com/hanninaa/TCMP/tree/5fac16bc7c0396107e11113259da47ecce33a882) | public-files | No data licence confirmed on the project page. Check original sources separately. |
+
+## 日韩与美国专利 · Patent families
+
+检索日文舌診、舌画像、脈診，韩文 한의학、맥진、설진、인공지능，以及英文 tongue imaging、pulse sensing 和 Chinese medicine。四组检索返回 59 个结果位置，选出 18 份待核文献。以公开原文页的申请号、公布日期和同族表对照旧库，核实 8 个新增同族，合计 11 个文本入口。对已有文本或仅有搜索摘要的候选不另计。本批未据聚合页判断有效性和权利范围。
+
+Japanese, Korean and English patent searches. Family membership follows the representative publication table. National registers and additional family members need further checks.
+
+| 代表文本 | 目录 ID | 申请号 | 同族号 | 其他阶段或地区 |
+| --- | --- | --- | --- | --- |
+| [JP2015226154A](https://patents.google.com/patent/JP2015226154A/ja) | `pat-jp2015226154a` | JP2014109299A | 54842651 | — |
+| [JP2009028058A](https://patents.google.com/patent/JP2009028058A/ja) | `pat-jp2009028058a` | JP2007191848A | 40399286 | — |
+| [JP6450085B2](https://patents.google.com/patent/JP6450085B2/en) | `pat-jp6450085b2` | JP2014083088A | 54596074 | JP2015202208A |
+| [US9445732B2](https://patents.google.com/patent/US9445732B2/en) | `pat-us9445732b2` | US13/872,135 | 51789802 | US20140323886A1 |
+| [KR20170143047A](https://patents.google.com/patent/KR20170143047A/ko) | `pat-kr20170143047a` | KR1020160075511A | 60939131 | — |
+| [KR20250153619A](https://patents.google.com/patent/KR20250153619A/ko) | `pat-kr20250153619a` | KR1020240052383A | 97382535 | US20250325227A1 |
+| [KR20200022110A](https://patents.google.com/patent/KR20200022110A/ko) | `pat-kr20200022110a` | KR1020180097824A | 69937945 | — |
+| [KR101265849B1](https://patents.google.com/patent/KR101265849B1/en) | `pat-kr101265849b1` | KR1020120073169A | 48666513 | — |
+
+待查公开号（尚无完整同族依据）　JP2025068199A、JP2015016268A、US20170258336A1、KR20200022106A、KR102794450B1、KR20230099938A、KR20190129342A、KR20190001382A、KR20140058806A、KR101033295B1。
