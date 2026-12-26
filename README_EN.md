@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,647 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,696 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 769](wiki/Papers.md) · [Surveys 221](wiki/Surveys.md) · [With code 56](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Research** | [Papers and tools 812](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 56](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 305](wiki/Datasets_EN.md) · [Versions and access 228](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 144](wiki/Models.md) · [TCM checkpoints 48](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 584](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 146](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 7](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 146](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 65](wiki/Topics.md#catalog-topic-2) · [Pulse signals 18](wiki/Topics.md#catalog-topic-3) · [Acupuncture 65](wiki/Topics.md#catalog-topic-4) · [Safety 51](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 99](wiki/Topics.md#catalog-topic-2) · [Pulse signals 30](wiki/Topics.md#catalog-topic-3) · [Acupuncture 66](wiki/Topics.md#catalog-topic-4) · [Safety 51](wiki/Topics.md#catalog-topic-5)
 
 Collections overlap. The website updates separately and some details require sign-in. Check each source license before reuse.
 
@@ -275,17 +275,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 769 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 812 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
-- **Multimodal** (96)
+- **Multimodal** (98)
 - **RAG / knowledge graphs** (96)
 - **Prescription** (63)
 - **Extraction / PLM** (13)
 - **Evaluation** (102)
 - **Platforms / tools** (13)
-- **Other methods** (122)
-- **Before LLMs** (236)
+- **Other methods** (128)
+- **Before LLMs** (271)
 
 
 </details>
@@ -307,7 +307,7 @@ Full list of 305 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 221 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 227 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]

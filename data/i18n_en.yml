@@ -8043,3 +8043,101 @@ ds-kyoto-shosai-iwa:
 ds-kyoto-seijukan-gakki:
   title_en: Seijukan gakki and Ishō shoseikyoku gakki · Transcription
   summary_en: Medical students’ study and living rules from the Edo period. This volume allows comparison of a draft with red corrections and an 1863 printed text.
+paper-pmid-41859737:
+  summary_en: A prospective multicentre cohort of 506 people on haemodialysis compares image features extracted by hand and by deep learning alongside clinical variables for cardiovascular event prediction.
+paper-pmid-41467000:
+  summary_en: The study investigates remote tactile reproduction of recorded pulse changes. The engineering evaluation concerns sensation, with clinical interpretation requiring separate evidence.
+paper-pmid-39834879:
+  summary_en: The authors built an image collection and studied associations between tongue regions and five traditional organ-related pattern labels. Check how the labels were defined.
+paper-pmid-41054419:
+  summary_en: A cross-sectional study combines images and clinical variables in 1,073 participants with metabolic fatty liver disease. Only 131 were in the coronary disease group, making class balance important.
+paper-pmid-39831189:
+  summary_en: A cross-sectional analysis compares coating thickness, colour, spots and saliva measures across kidney function groups. It does not track changes within individuals over time.
+paper-pmid-39281508:
+  summary_en: Simultaneous recordings at three positions on each wrist were used to compare waveform measures between sites. The paper illustrates the importance of recording measurement location.
+paper-pmid-39262664:
+  summary_en: A study of liver fibrosis used DenseNet-201 on 1,083 photographs from 741 participants. Distinguish image count from participant count and check for overlap across splits.
+paper-pmid-40854033:
+  summary_en: The authors used features from 280 tongue photographs for a classification study of acute respiratory infections and visualised them in two dimensions. Routine screening performance was not established.
+paper-pmid-35986968:
+  summary_en: Learned image features were clustered into four groups. A vision transformer and activation maps were used to inspect image regions. The groups are algorithmic clusters.
+paper-pmid-35782081:
+  summary_en: This classification study describes a collection spanning tongue photographs, chest CT and X-ray images. It is useful for examining modality and cohort differences across experiments.
+paper-pmid-36081819:
+  summary_en: Image features from 99 people with acute ischaemic stroke and 286 controls were compared using regression to examine associations with group membership.
+paper-pmid-35300068:
+  summary_en: SpurNet, FCN and DeepLab were compared on 367 manually annotated images, addressing boundaries where the tongue and surrounding tissue have similar colour.
+paper-pmid-32310809:
+  summary_en: The study combines U-Net and a discriminative filter network for joint segmentation and classification of tongue images, supporting comparison with separate models.
+paper-pmid-33952228:
+  summary_en: Compares conventional machine learning and deep models for image quality screening, a separate task from disease classification. The earlier preprint is linked.
+paper-pmid-28465706:
+  summary_en: A constrained high-dispersal network learns representations of whole tongue images. The study compares them with lower-level image features.
+survey-pmid-28916930:
+  summary_en: This review chapter follows computer-assisted tongue image analysis from quantitative features to an early mobile application.
+survey-pmid-30949431:
+  summary_en: Reviews the image-processing stages of automated tongue analysis, from preprocessing and localisation to segmentation and feature extraction.
+paper-pmid-28137520:
+  summary_en: The study examined associations between pulse waveform parameters and constitution groups. Consult the linked journal correction before citing the findings.
+paper-pmid-27313640:
+  summary_en: An observational study compares tongue coating groups, appetite measures and heart rate variability in the context of metabolic syndrome.
+paper-pmid-34840700:
+  summary_en: The authors added a global convolution module to U-Net and compared segmentation on images of fissured tongues.
+paper-pmid-24311851:
+  summary_en: A rheumatoid arthritis study collected paired tongue and sublingual vessel photographs under consistent lighting and extracted image features.
+paper-pmid-30839409:
+  summary_en: The study compares time-domain pulse measures across recording sites. A linked editorial discusses the limits of using wrist devices in clinical practice.
+paper-pmid-22924055:
+  summary_en: Two image sets from 20 participants were taken an hour apart. The study distinguishes system repeatability, within-reader agreement and agreement across readers.
+paper-pmid-32702810:
+  summary_en: A cross-sectional case-control study examined nine tongue features in relation to reflux disease. A separate protocol on upper gastrointestinal disorders provides a methodological comparison.
+paper-pmid-26543494:
+  summary_en: Starting with 27 image features, this study compares the subsets selected for different group contrasts by ROC-Boosting.
+paper-pmid-24146488:
+  summary_en: The paper distinguishes changes in diameter, axial motion and displacement of the radial artery in a study of pulse measurement.
+paper-pmid-25967605:
+  summary_en: Novices were assessed before and after a month of training. The study compares their agreement with experienced readers and an automated system.
+paper-pmid-24507094:
+  summary_en: A contour method treats upper and lower tongue boundaries separately and was evaluated on 100 images. It offers a comparison point for later segmentation networks.
+paper-pmid-28465714:
+  summary_en: Combines colour and texture with different weights and compares retrieval with methods using a single type of feature.
+paper-pmid-30369958:
+  summary_en: Fifty experts were invited to rate 300 randomly selected images. The paper compares rater selection strategies and agreement measures. Image availability remains unverified.
+paper-pmid-25060159:
+  summary_en: Readers assessed tongue body and coating colour. The study used agreement beyond chance to evaluate reproduction by a digital imaging device.
+paper-pmid-29480863:
+  summary_en: Protocol describing planned recruitment, imaging and nine tongue features in a study of upper gastrointestinal disorders. No completed results are reported here.
+paper-pmid-22474492:
+  summary_en: Two observers independently assessed tongue signs in 658 stroke patients across nine Korean medicine hospitals. The paper compares agreement by feature.
+paper-pmid-30105076:
+  summary_en: Compares harmonic measures across radial pulse recording positions to investigate the influence of measurement location on frequency-domain results.
+paper-pmid-22954463:
+  summary_en: Reports percentage agreement, kappa and AC1 for Korean pulse assessment. The choice of statistic changes the interpretation of agreement.
+paper-pmid-17281544:
+  summary_en: An early pulse classification system used Bayesian networks to map waveform features to traditional pulse types.
+survey-pmid-24139459:
+  summary_en: Reviews the origins and terminology of a contemporary Chinese pulse diagnosis system. The article provides conceptual background without a classifier evaluation.
+paper-pmid-23662140:
+  summary_en: A study of 1,879 stroke patients in Korean medicine examines associations between pattern categories and tongue and pulse findings using quantification theory.
+paper-pmid-23384544:
+  summary_en: Compares waveform and pressure measures under different recording conditions in a study of standardisation in pulse assessment.
+paper-pmid-24159343:
+  summary_en: A prospective protocol for 60 participants describes two recordings 30 minutes apart and comparison with visual grading of coating thickness.
+survey-pmid-28664042:
+  summary_en: Reviews tongue imaging systems and the limitations of two-dimensional visible-light images, with a discussion of alternative imaging approaches.
+survey-pmid-27314975:
+  summary_en: A systematic review of 12 studies separates within-reader repeatability from between-reader agreement in manual pulse assessment.
+survey-pmid-15339625:
+  summary_en: A 2003 historical review of modernisation in tongue diagnosis and the emergence of computer-assisted image analysis.
+paper-pmid-17281356:
+  summary_en: Combines watershed segmentation and active contours to identify the tongue region when boundaries are weak and surface detail is prominent.
+paper-pmid-15383248:
+  summary_en: An early discussion of image quality, segmentation and interpretation standards for pattern recognition in tongue photographs.
+paper-pmid-34190462:
+  summary_en: A perspective on existing acupuncture devices and potential links to AI research. It outlines research directions without validating a particular system.
+paper-pmid-33628316:
+  summary_en: Compares six machine learning approaches in 2,871 participants to study the contribution of Sasang constitution to metabolic syndrome prediction.
+paper-pmid-36360589:
+  summary_en: An exploratory Sasang constitution study uses feature networks, participant networks and entropy ranking to examine associations among variables.
+paper-pmid-35400163:
+  summary_en: Protocol for a systematic review of Sasang constitution and metabolic risk. It specifies international and Korean databases and selection rules without pooled results.

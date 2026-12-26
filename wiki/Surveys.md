@@ -2,9 +2,9 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 221 篇，按年份排列。
+共 227 篇，按年份排列。
 
-[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
@@ -264,10 +264,11 @@
 <a name="catalog-year-2019"></a>
 
 <details>
-<summary>2019 · 2</summary>
+<summary>2019 · 3</summary>
 
 - [*Frontiers in Pharmacology*] **Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment** Runzhi Zhang、Xue Hai Zhu、Hong Bai、Kang Ning 等于 2019.02.21 发表在 Frontiers in Pharmacology 的中医药综述论文（开放获取），围绕“Network Pharmacology Databases for Traditional Chinese Medicine: Review an… [Huazhong University of Science and Technology] [[DOI](https://doi.org/10.3389/fphar.2019.00123)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30846939/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6393382/)] [[PDF](https://www.frontiersin.org/articles/10.3389/fphar.2019.00123/pdf)]
 - [*Engineering*] **中药安全性研究：方法、应用与展望** 综述中药不良反应为何难研究：成分复杂，药物和机体的相互作用也难事先判断，和化学药、生物药的毒性研究不是同一类问题。 [[DOI](https://doi.org/10.1016/j.eng.2018.11.019)]
+- [*Integr Med Res*] **自动舌诊的主要图像处理环节** 综述依次讨论拍照后的预处理、舌体定位、分割和特征分析，适合查找每个环节的早期方法和局限。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30949431/)] [[DOI](https://doi.org/10.1016/j.imr.2018.03.001)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6428917/)]
 
 </details>
 
@@ -278,6 +279,24 @@
 
 - [*Expert Reviews in Molecular Medicine*] **What has traditional Chinese medicine delivered for modern medicine?** Jigang Wang、Yin‐Kwan Wong、Fulong Liao 等于 2018.05.11 发表在 Expert Reviews in Molecular Medicine 的中医药综述论文，围绕“What has traditional Chinese medicine delivered for modern medicine?”展开系统研究… [National University of Singapore，China Academy of Chinese Medical Sciences，Institute of Chinese Materia Medica] [[DOI](https://doi.org/10.1017/erm.2018.3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29747718/)]
 - [*Journal of Clinical and Translational Hepatology*] **中药肝损伤与药物性肝损伤的比较（叙述性综述）** Jing 与 Teschke 通讯。2018 年发表于 Journal of Clinical and Translational Hepatology 的叙述性综述，比较中药／草药性肝损伤与化学药物性肝损伤的流行病学、临床特征和 RUCAM 分级。不是系统评价，主要比较表转述既有队列。摘要与表 4、正文与表 6／图 2 存在文字和数字冲突。 [中国人民解放军医学院，解放军第302医院整合医学中心，哈瑙医院内科II消化与肝病科（歌德大学教学医院）] [[DOI](https://doi.org/10.14218/JCTH.2017.00033)] [[论文](https://www.xiahepublishing.com/ArticleFullText.aspx?sid=2&jid=1&id=10.14218%2fJCTH.2017.00033)]
+
+</details>
+
+<a name="catalog-year-2017"></a>
+
+<details>
+<summary>2017 · 1</summary>
+
+- [*Adv Exp Med Biol*] **舌照分析如何迁移到手机端** 这篇综述章节从计算机辅助读图讲到手机应用，介绍图像特征量化及移动端应用的早期思路。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28916930/)] [[DOI](https://doi.org/10.1007/978-981-10-5717-5_5)]
+
+</details>
+
+<a name="catalog-year-2016"></a>
+
+<details>
+<summary>2016 · 1</summary>
+
+- [*J Altern Complement Med*] **人工脉诊的重复性有多高** 系统综述纳入 12 项研究，区分同一人重复判断与不同人相互判断的一致性。适合用来审视自动脉诊所依赖的人工标签。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27314975/)] [[DOI](https://doi.org/10.1089/acm.2016.0056)]
 
 </details>
 
@@ -304,21 +323,23 @@
 <a name="catalog-year-2013"></a>
 
 <details>
-<summary>2013 · 3</summary>
+<summary>2013 · 4</summary>
 
 - [*BMC Complementary and Alternative Medicine*] **The quest for modernisation of traditional Chinese medicine** Qihe Xu、Rudolf Bauer、Bruce M. Hendry、Tai‐Ping Fan、Zhongzhen Zhao、Pierre Duez等 等于 2013.06.13 发表在 BMC Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“The quest for modernisa… [King's College London，University of Graz，University of Cambridge，Hong Kong Baptist University，Université libre de Bruxelles] [[DOI](https://doi.org/10.1186/1472-6882-13-132)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23763836/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3689083/)] [[PDF](https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132)]
 - [*Chinese Journal of Natural Medicines*] **Traditional Chinese medicine network pharmacology: theory, methodology and application** Shao Li、Bo Zhang 等于 2013.03.01 发表在 Chinese Journal of Natural Medicines 的中医药综述论文，围绕“Traditional Chinese medicine network pharmacology: theory, methodology and application”展开系统研究与分析… [Tsinghua University] [[DOI](https://doi.org/10.1016/s1875-5364(13)60037-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23787177/)]
 - [*Briefings in Bioinformatics*] **Gu & Chen 2013: 生物信息学遇见中医** 生物信息学×中医（组学、文本挖掘）历史综述 [浙江大学] [[DOI](https://doi.org/10.1093/bib/bbt063)]
+- [*J Acupunct Meridian Stud*] **当代中医脉诊体系的由来与概念** 文章回顾一种脉诊体系的形成过程及其术语，适合核对概念来源。该文没有提供分类模型的验证数据。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24139459/)] [[DOI](https://doi.org/10.1016/j.jams.2013.04.002)]
 
 </details>
 
 <a name="catalog-year-2012"></a>
 
 <details>
-<summary>2012 · 2</summary>
+<summary>2012 · 3</summary>
 
 - [*Clinical Reviews in Allergy & Immunology*] **Traditional Chinese Medicine and Immune Regulation** Hongdi Ma、Yanru Deng、Zhigang Tian、Zhe-Xiong Lian 等于 2012.07.24 发表在 Clinical Reviews in Allergy & Immunology 的中医药综述论文，围绕“Traditional Chinese Medicine and Immune Regulation”展开系统研究与分析… [University of Science and Technology of China] [[DOI](https://doi.org/10.1007/s12016-012-8332-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22826112/)]
 - [*Journal of Ethnopharmacology*] **Syndrome differentiation in modern research of traditional Chinese medicine** Miao Jiang、Cheng Chang Lu、Chi Zhang、Jing Yang、Yong Tan、Aiping Lü等 等于 2012.02.01 发表在 Journal of Ethnopharmacology 的中医药综述论文，围绕“Syndrome differentiation in modern research of traditio… [China Academy of Chinese Medical Sciences，The University of Sydney，Western Sydney University] [[DOI](https://doi.org/10.1016/j.jep.2012.01.033)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22322251/)]
+- [*Integr Med Res*] **舌诊设备与成像技术综述** 综述讨论传统二维图像的局限，以及其他成像方式能提供哪些信息，可用于梳理设备和研究方法的发展。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28664042/)] [[DOI](https://doi.org/10.1016/j.imr.2012.09.001)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5481686/)]
 
 </details>
 
@@ -357,6 +378,15 @@
 <summary>2005 · 1</summary>
 
 - [*Evidence-based Complementary and Alternative Medicine*] **Ayurveda and Traditional Chinese Medicine: A Comparative Overview** Bhushan Patwardhan、Dnyaneshwar Warude、Palpu Pushpangadan、Narendra Bhatt 等于 2005.01.01 发表在 Evidence-based Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“Ayurveda and Tradi… [Savitribai Phule Pune University，National Botanical Research Institute] [[DOI](https://doi.org/10.1093/ecam/neh140)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/16322803/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1297513/)] [[PDF](https://downloads.hindawi.com/journals/ecam/2005/629537.pdf)]
+
+</details>
+
+<a name="catalog-year-2003"></a>
+
+<details>
+<summary>2003 · 1</summary>
+
+- [*Zhong Xi Yi Jie He Xue Bao*] **舌诊现代化研究的早期回顾** 这篇 2003 年的综述回顾舌诊技术研究的发展，适合追溯信息技术进入舌象分析领域的背景。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15339625/)] [[DOI](https://doi.org/10.3736/jcim20030128)]
 
 </details>
 

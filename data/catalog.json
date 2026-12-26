@@ -58663,6 +58663,1123 @@
       "related_ids": [
         "ds-fujikawa-digital"
       ]
+    },
+    {
+      "id": "paper-pmid-41859737",
+      "name": "Predicting cardiovascular events in hemodialysis patients based on the fusion of physicochemical indicators and tongue images: a prospective and multicenter study",
+      "title_zh": "舌照和临床指标如何用于透析队列研究",
+      "type": "resource",
+      "year": 2026,
+      "venue": "Front Physiol",
+      "doi": "10.3389/fphys.2026.1782190",
+      "summary_zh": "多中心前瞻性研究纳入 506 人，比较舌照中的人工提取特征、深度学习特征和临床变量，研究它们对心血管事件预测的贡献。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41859737/",
+        "DOI": "https://doi.org/10.3389/fphys.2026.1782190",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12995611/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-41467000",
+      "name": "Continuous dynamic microforce reconstruction using electrical stimulation for remote pulse diagnosis",
+      "title_zh": "远程脉诊中的触觉重现",
+      "type": "resource",
+      "year": 2025,
+      "venue": "Fundam Res",
+      "doi": "10.1016/j.fmre.2025.09.002",
+      "summary_zh": "研究怎样把记录到的脉搏变化转换成指端可感知的信号。评价对象是远程触觉重现技术，临床判断仍需另行验证。",
+      "tags": [
+        "pulse"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41467000/",
+        "DOI": "https://doi.org/10.1016/j.fmre.2025.09.002",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12744653/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-39834879",
+      "name": "Visceral condition assessment through digital tongue image analysis",
+      "title_zh": "五脏辨识研究如何划分舌面区域",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Front Artif Intell",
+      "doi": "10.3389/frai.2024.1501184",
+      "summary_zh": "研究者整理舌照并按区域建模，考察图像与五脏相关辨识标签的关系。阅读时可先核对标签来源及其定义。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39834879/",
+        "DOI": "https://doi.org/10.3389/frai.2024.1501184",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11743429/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "first_published_year": 2025,
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年"
+    },
+    {
+      "id": "paper-pmid-41054419",
+      "name": "AI-driven multimodal fusion of tongue images and clinical indicators for identifying MAFLD patients at risk of coronary artery disease: An exploratory study",
+      "title_zh": "舌照与临床资料的多模态分组研究",
+      "type": "resource",
+      "year": 2025,
+      "venue": "ILIVER",
+      "doi": "10.1016/j.iliver.2025.100181",
+      "summary_zh": "横断面研究在 1,073 名代谢相关脂肪肝患者中比较两个冠心病分组，其中一组仅 131 人。解读模型结果时需考虑样本不均衡。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41054419/",
+        "DOI": "https://doi.org/10.1016/j.iliver.2025.100181",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12496237/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-39831189",
+      "name": "Exploring the pivotal variables of tongue diagnosis between patients with chronic kidney disease and health participants",
+      "title_zh": "肾功能分组研究中的舌象指标",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Front Big Data",
+      "doi": "10.3389/fdata.2024.1443646",
+      "summary_zh": "研究按肾功能分组，比较苔厚、舌色、瘀点和津液等指标。结果来自横断面观察，不能直接解释为同一个人的病程变化。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39831189/",
+        "DOI": "https://doi.org/10.3389/fdata.2024.1443646",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739136/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "first_published_year": 2025,
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年"
+    },
+    {
+      "id": "paper-pmid-39281508",
+      "name": "Pulse signal may be a key bridge connecting cardiology and pulse diagnosis of TCM",
+      "title_zh": "腕部六路脉搏信号的差异",
+      "type": "resource",
+      "year": 2024,
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2024.e36785",
+      "summary_zh": "研究同时记录双腕寸、关、尺的压力波，比较不同部位的波形指标，可用于了解为什么同一个人的测量位置也需要记录。",
+      "tags": [
+        "pulse"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39281508/",
+        "DOI": "https://doi.org/10.1016/j.heliyon.2024.e36785",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11402126/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-39262664",
+      "name": "Exploring hepatic fibrosis screening via deep learning analysis of tongue images",
+      "title_zh": "1,083 张舌照来自多少人",
+      "type": "resource",
+      "year": 2024,
+      "venue": "J Tradit Complement Med",
+      "doi": "10.1016/j.jtcme.2024.03.010",
+      "summary_zh": "研究使用 741 人的 1,083 张舌照训练和测试 DenseNet-201，研究肝纤维化分组。复核结果时应区分照片数和人数，并检查同一人是否跨集合。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39262664/",
+        "DOI": "https://doi.org/10.1016/j.jtcme.2024.03.010",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384071/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-40854033",
+      "name": "Tongue Image-Based Diagnosis of Acute Respiratory Tract Infection Using Machine Learning: Algorithm Development and Validation",
+      "title_zh": "急性呼吸道感染研究中的舌照分类",
+      "type": "resource",
+      "year": 2025,
+      "venue": "JMIR Med Inform",
+      "doi": "10.2196/74102",
+      "summary_zh": "研究用 280 张舌照提取图像特征，比较机器学习分类结果并绘制二维分布图。该研究的分组任务不代表日常筛查效果。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40854033/",
+        "DOI": "https://doi.org/10.2196/74102",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12377515/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-35986968",
+      "name": "A multi-step approach for tongue image classification in patients with diabetes",
+      "title_zh": "糖尿病人群舌照的聚类与可视化",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Comput Biol Med",
+      "doi": "10.1016/j.compbiomed.2022.105935",
+      "summary_zh": "先提取图像特征，再将舌照聚为四组，最后用视觉模型查看分类时关注的区域。四组是算法划分的结果。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35986968/",
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2022.105935"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-35782081",
+      "name": "Automated Screening of COVID-19-Based Tongue Image on Chinese Medicine",
+      "title_zh": "舌照、胸部 CT 与 X 光的分类对照",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Biomed Res Int",
+      "doi": "10.1155/2022/6825576",
+      "summary_zh": "同一研究整理三种影像资料并设计分类实验，可查不同影像来源、类别和研究条件如何影响对照。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35782081/",
+        "DOI": "https://doi.org/10.1155/2022/6825576",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9246631/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-36081819",
+      "name": "Exploring the pivotal variables of tongue diagnosis between patients with acute ischemic stroke and health participants",
+      "title_zh": "脑卒中组与对照组的舌照特征",
+      "type": "resource",
+      "year": 2022,
+      "venue": "J Tradit Complement Med",
+      "doi": "10.1016/j.jtcme.2022.04.001",
+      "summary_zh": "研究比较 99 名急性缺血性卒中患者与 286 名健康对照的舌象特征，并用回归分析检查各指标和分组的关系。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36081819/",
+        "DOI": "https://doi.org/10.1016/j.jtcme.2022.04.001",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9446173/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-35300068",
+      "name": "Study on TCM Tongue Image Segmentation Model Based on Convolutional Neural Network Fused with Superpixel",
+      "title_zh": "SpurNet 如何处理模糊的舌体边缘",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2022/3943920",
+      "summary_zh": "研究在 367 张人工标注的舌照上比较 SpurNet、FCN 与 DeepLab，重点看舌体与周围组织颜色相近时的边界。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning",
+        "segmentation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35300068/",
+        "DOI": "https://doi.org/10.1155/2022/3943920",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8923782/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-32310809",
+      "name": "Multi-Task Joint Learning Model for Segmenting and Classifying Tongue Images Using a Deep Neural Network",
+      "title_zh": "同时分割舌体与分类舌照",
+      "type": "resource",
+      "year": 2020,
+      "venue": "IEEE J Biomed Health Inform",
+      "doi": "10.1109/jbhi.2020.2986376",
+      "summary_zh": "研究将舌体分割和图像分类放进同一个多任务模型，结合 U-Net 与判别滤波网络，便于比较联合学习与分步处理。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning",
+        "segmentation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32310809/",
+        "DOI": "https://doi.org/10.1109/jbhi.2020.2986376"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-33952228",
+      "name": "Tongue image quality assessment based on a deep convolutional neural network",
+      "title_zh": "先判断舌照是否合格",
+      "type": "resource",
+      "year": 2021,
+      "venue": "BMC Med Inform Decis Mak",
+      "doi": "10.1186/s12911-021-01508-8",
+      "summary_zh": "研究比较传统机器学习和深度网络筛查图像质量的表现。输入照片是否合格与疾病分类属于不同任务，另附早期预印本。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning",
+        "evaluation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33952228/",
+        "DOI": "https://doi.org/10.1186/s12911-021-01508-8",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8097848/",
+        "预印本": "https://doi.org/10.21203/rs.3.rs-91687/v1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "related_publication_type": "Preprint in"
+    },
+    {
+      "id": "paper-pmid-28465706",
+      "name": "Tongue Images Classification Based on Constrained High Dispersal Network",
+      "title_zh": "舌照分类中的整体特征提取",
+      "type": "resource",
+      "year": 2017,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2017/7452427",
+      "summary_zh": "文章提出带约束的神经网络，从整幅舌照学习特征，并与依赖局部或低层特征的方法比较。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28465706/",
+        "DOI": "https://doi.org/10.1155/2017/7452427",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390589/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "survey-pmid-28916930",
+      "name": "Tongue Image Analysis and Its Mobile App Development for Health Diagnosis",
+      "title_zh": "舌照分析如何迁移到手机端",
+      "type": "survey",
+      "year": 2017,
+      "venue": "Adv Exp Med Biol",
+      "doi": "10.1007/978-981-10-5717-5_5",
+      "summary_zh": "这篇综述章节从计算机辅助读图讲到手机应用，介绍图像特征量化及移动端应用的早期思路。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "review"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28916930/",
+        "DOI": "https://doi.org/10.1007/978-981-10-5717-5_5"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "survey-pmid-30949431",
+      "name": "Advances in automated tongue diagnosis techniques",
+      "title_zh": "自动舌诊的主要图像处理环节",
+      "type": "survey",
+      "year": 2019,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2018.03.001",
+      "summary_zh": "综述依次讨论拍照后的预处理、舌体定位、分割和特征分析，适合查找每个环节的早期方法和局限。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "review"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30949431/",
+        "DOI": "https://doi.org/10.1016/j.imr.2018.03.001",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428917/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "first_published_year": 2018,
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年"
+    },
+    {
+      "id": "paper-pmid-28137520",
+      "name": "The correlation between pulse diagnosis and constitution identification in traditional Chinese medicine",
+      "title_zh": "脉搏波指标与体质分组研究及勘误",
+      "type": "resource",
+      "year": 2017,
+      "venue": "Complement Ther Med",
+      "doi": "10.1016/j.ctim.2016.12.005",
+      "summary_zh": "原研究分析脉搏波参数与中医体质分组的关系。期刊随后刊出勘误，引用研究数据前需一并核对。",
+      "tags": [
+        "pulse"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28137520/",
+        "DOI": "https://doi.org/10.1016/j.ctim.2016.12.005",
+        "更正": "https://doi.org/10.1016/j.ctim.2017.09.004"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "first_published_year": 2016,
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年",
+      "related_publication_type": "Erratum in"
+    },
+    {
+      "id": "paper-pmid-27313640",
+      "name": "Traditional Chinese Medicine for Metabolic Syndrome via TCM Pattern Differentiation: Tongue Diagnosis for Predictor",
+      "title_zh": "代谢综合征研究中的舌苔分组",
+      "type": "resource",
+      "year": 2016,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2016/1971295",
+      "summary_zh": "论文将舌苔、食欲与心率变异性放在同一项观察研究中比较，可查舌苔分组与其他指标如何记录。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "multimodal"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27313640/",
+        "DOI": "https://doi.org/10.1155/2016/1971295",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897669/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-34840700",
+      "name": "Application of U-Net with Global Convolution Network Module in Computer-Aided Tongue Diagnosis",
+      "title_zh": "舌裂纹图像的分割研究",
+      "type": "resource",
+      "year": 2021,
+      "venue": "J Healthc Eng",
+      "doi": "10.1155/2021/5853128",
+      "summary_zh": "研究在 U-Net 中加入全局卷积模块，比较不同模型在裂纹舌图像上的分割效果，适合查细小特征的处理方法。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning",
+        "segmentation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34840700/",
+        "DOI": "https://doi.org/10.1155/2021/5853128",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616653/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-24311851",
+      "name": "Tongue diagnosis of traditional Chinese medicine for rheumatoid arthritis",
+      "title_zh": "舌体与舌下络脉如何配对采集",
+      "type": "resource",
+      "year": 2013,
+      "venue": "Afr J Tradit Complement Altern Med",
+      "doi": "10.4314/ajtcam.v10i5.24",
+      "summary_zh": "类风湿关节炎研究在相同照明条件下拍摄舌体和舌下络脉，并提取图像特征，可用于查找配对图像的测量设计。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24311851/",
+        "DOI": "https://doi.org/10.4314/ajtcam.v10i5.24",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3847431/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-30839409",
+      "name": "The use of time-domain analysis on the choice of measurement location for pulse diagnosis research: A pilot study",
+      "title_zh": "脉搏波时域分析中的测量位置",
+      "type": "resource",
+      "year": 2019,
+      "venue": "J Chin Med Assoc",
+      "doi": "10.1016/j.jcma.2018.07.002",
+      "summary_zh": "研究比较不同位置的脉搏波时域特征。另附讨论腕部设备临床应用边界的期刊评论，供对照阅读。",
+      "tags": [
+        "pulse"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30839409/",
+        "DOI": "https://doi.org/10.1016/j.jcma.2018.07.002",
+        "同行评论": "https://doi.org/10.1097/jcma.0000000000000154"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "related_publication_type": "Comment in"
+    },
+    {
+      "id": "paper-pmid-22924055",
+      "name": "The Study on the Agreement between Automatic Tongue Diagnosis System and Traditional Chinese Medicine Practitioners",
+      "title_zh": "自动舌诊系统与医师判读的一致性",
+      "type": "resource",
+      "year": 2012,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2012/505063",
+      "summary_zh": "20 名参与者间隔一小时拍摄两组舌照。研究分别考察系统重复分析、同一医师复读和不同判读者之间的一致性。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "evaluation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22924055/",
+        "DOI": "https://doi.org/10.1155/2012/505063",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3424603/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-32702810",
+      "name": "Tongue diagnosis indices for gastroesophageal reflux disease: A cross-sectional, case-controlled observational study",
+      "title_zh": "胃食管反流研究的九项舌象指标",
+      "type": "resource",
+      "year": 2020,
+      "venue": "Medicine (Baltimore)",
+      "doi": "10.1097/md.0000000000020471",
+      "summary_zh": "这项横断面病例对照研究用自动舌诊系统记录九项舌象特征。可与同主题研究方案对照，区分计划分析与正式结果。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32702810/",
+        "DOI": "https://doi.org/10.1097/md.0000000000020471",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7373596/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-26543494",
+      "name": "ROC-Boosting: A Feature Selection Method for Health Identification Using Tongue Image",
+      "title_zh": "用 ROC-Boosting 选择舌照特征",
+      "type": "resource",
+      "year": 2015,
+      "venue": "Comput Math Methods Med",
+      "doi": "10.1155/2015/362806",
+      "summary_zh": "作者先提取 27 个特征，再比较不同人群组合下入选的特征，说明特征选择会随分类任务改变。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26543494/",
+        "DOI": "https://doi.org/10.1155/2015/362806",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4620425/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-24146488",
+      "name": "Three-dimensional motion of the radial artery and the spatiality, rhythmicity, formability and intensity of TCM pulse diagnosis",
+      "title_zh": "脉诊研究中的桡动脉三维运动",
+      "type": "resource",
+      "year": 2013,
+      "venue": "Afr J Tradit Complement Altern Med",
+      "doi": "10.4314/ajtcam.v10i3.25",
+      "summary_zh": "研究区分桡动脉的管径变化、轴向运动和位置移动，便于理解用单一方向传感器描述搏动时遗漏了什么。",
+      "tags": [
+        "pulse"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24146488/",
+        "DOI": "https://doi.org/10.4314/ajtcam.v10i3.25",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3777600/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-25967605",
+      "name": "Education of Chinese medicine tongue diagnosis by automatic tongue diagnosis system",
+      "title_zh": "自动舌诊系统能否帮助教学",
+      "type": "resource",
+      "year": 2015,
+      "venue": "Chin J Integr Med",
+      "doi": "10.1007/s11655-015-2135-0",
+      "summary_zh": "研究让初学者接受一个月训练，对照训练前后的一致性，并与有经验的医师及自动系统比较。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "evaluation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25967605/",
+        "DOI": "https://doi.org/10.1007/s11655-015-2135-0"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-24507094",
+      "name": "Computerized tongue image segmentation via the double geo-vector flow",
+      "title_zh": "分区提取舌体轮廓",
+      "type": "resource",
+      "year": 2014,
+      "venue": "Chin Med",
+      "doi": "10.1186/1749-8546-9-7",
+      "summary_zh": "算法分别处理舌体上下部的边界，在 100 张图像上评估。适合与后来的神经网络分割方法对照。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "segmentation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24507094/",
+        "DOI": "https://doi.org/10.1186/1749-8546-9-7",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3922256/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-28465714",
+      "name": "Research on Techniques of Multifeatures Extraction for Tongue Image and Its Application in Retrieval",
+      "title_zh": "用颜色和纹理查找相似舌照",
+      "type": "resource",
+      "year": 2017,
+      "venue": "Comput Math Methods Med",
+      "doi": "10.1155/2017/8064743",
+      "summary_zh": "研究将颜色和纹理两类特征按不同权重组合，比较它们对相似图像检索的影响。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28465714/",
+        "DOI": "https://doi.org/10.1155/2017/8064743",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390548/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-30369958",
+      "name": "Tongue Image Database Construction Based on the Expert Opinions: Assessment for Individual Agreement and Methods for Expert Selection",
+      "title_zh": "50 名专家怎样标注 300 张舌照",
+      "type": "resource",
+      "year": 2018,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2018/8491057",
+      "summary_zh": "研究邀请 50 名专家评读 300 张随机抽取的舌照，比较不同评读者筛选方法对一致性的影响。论文未据此证明原图已开放。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "evaluation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30369958/",
+        "DOI": "https://doi.org/10.1155/2018/8491057",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6189655/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-25060159",
+      "name": "Introducing a computer-assisted, digital tongue-imaging device for standardization of traditional tongue diagnosis",
+      "title_zh": "数字舌照设备如何验证颜色还原",
+      "type": "resource",
+      "year": 2014,
+      "venue": "Forsch Komplementmed",
+      "doi": "10.1159/000365019",
+      "summary_zh": "研究让判读者分别评价舌体和舌苔颜色，用一致性指标检验数字图像对原始颜色的还原程度。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "evaluation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25060159/",
+        "DOI": "https://doi.org/10.1159/000365019"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-29480863",
+      "name": "Tongue diagnosis indices for upper gastrointestinal disorders: Protocol for a cross-sectional, case-controlled observational study",
+      "title_zh": "研究方案 · 上消化道疾病的自动舌象分析",
+      "type": "resource",
+      "year": 2018,
+      "venue": "Medicine (Baltimore)",
+      "doi": "10.1097/md.0000000000009607",
+      "summary_zh": "文章说明拟纳入的人群、拍摄方式和准备记录的九项舌象特征。引用时要区分计划样本和实际入组。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "protocol"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29480863/",
+        "DOI": "https://doi.org/10.1097/md.0000000000009607",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943858/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "publication_kind": "protocol"
+    },
+    {
+      "id": "paper-pmid-22474492",
+      "name": "Interobserver reliability of tongue diagnosis using traditional korean medicine for stroke patients",
+      "title_zh": "九家韩医医院如何评价舌象判读一致性",
+      "type": "resource",
+      "year": 2012,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2012/209345",
+      "summary_zh": "658 名卒中患者分别由两位专家独立评读。研究比较不同舌象指标的一致程度，适合参考多中心标注设计。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "east-asian-tm",
+        "evaluation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22474492/",
+        "DOI": "https://doi.org/10.1155/2012/209345",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3303557/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-30105076",
+      "name": "Different Harmonic Characteristics Were Found at Each Location on TCM Radial Pulse Diagnosis by Spectrum Analysis",
+      "title_zh": "同一脉搏在不同位置的谐波特征",
+      "type": "resource",
+      "year": 2018,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2018/9018271",
+      "summary_zh": "研究比较多个测量位置的谐波指标，讨论采集位置对频域结果的影响。",
+      "tags": [
+        "pulse"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30105076/",
+        "DOI": "https://doi.org/10.1155/2018/9018271",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6076951/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-22954463",
+      "name": "Interobserver reliability of pulse diagnosis using Traditional Korean Medicine for stroke patients",
+      "title_zh": "韩医脉诊标注用什么指标衡量一致性",
+      "type": "resource",
+      "year": 2013,
+      "venue": "J Altern Complement Med",
+      "doi": "10.1089/acm.2011.0612",
+      "summary_zh": "研究同时报告简单一致率、κ 和 AC1。同一组脉象判断用不同指标评价，得出的结论可能不同。",
+      "tags": [
+        "pulse",
+        "east-asian-tm",
+        "evaluation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22954463/",
+        "DOI": "https://doi.org/10.1089/acm.2011.0612",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3546413/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "first_published_year": 2012,
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年"
+    },
+    {
+      "id": "paper-pmid-17281544",
+      "name": "A quantitative system for pulse diagnosis in Traditional Chinese Medicine",
+      "title_zh": "早期脉象分类中的贝叶斯网络",
+      "type": "resource",
+      "year": 2005,
+      "venue": "Conf Proc IEEE Eng Med Biol Soc",
+      "doi": "10.1109/iembs.2005.1615774",
+      "summary_zh": "研究用贝叶斯网络把脉搏波特征映射到脉象类型，可用于追溯深度学习之前的自动脉诊研究。",
+      "tags": [
+        "pulse",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17281544/",
+        "DOI": "https://doi.org/10.1109/iembs.2005.1615774"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "survey-pmid-24139459",
+      "name": "Contemporary Chinese pulse diagnosis: a modern interpretation of an ancient and traditional method",
+      "title_zh": "当代中医脉诊体系的由来与概念",
+      "type": "survey",
+      "year": 2013,
+      "venue": "J Acupunct Meridian Stud",
+      "doi": "10.1016/j.jams.2013.04.002",
+      "summary_zh": "文章回顾一种脉诊体系的形成过程及其术语，适合核对概念来源。该文没有提供分类模型的验证数据。",
+      "tags": [
+        "pulse",
+        "review"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24139459/",
+        "DOI": "https://doi.org/10.1016/j.jams.2013.04.002"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-23662140",
+      "name": "A Study of Tongue and Pulse Diagnosis in Traditional Korean Medicine for Stroke Patients Based on Quantification Theory Type II",
+      "title_zh": "韩医卒中研究怎样联合分析舌象和脉象",
+      "type": "resource",
+      "year": 2013,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2013/508918",
+      "summary_zh": "研究纳入 1,879 名卒中患者，用数量化理论分析辨证分型与舌脉指标的关系。可与同领域的一致性研究对照。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "multimodal",
+        "pulse",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23662140/",
+        "DOI": "https://doi.org/10.1155/2013/508918",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3638600/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-23384544",
+      "name": "How to standardize the pulse-taking method of traditional Chinese medicine pulse diagnosis",
+      "title_zh": "脉诊测量标准化中的按压差异",
+      "type": "resource",
+      "year": 2013,
+      "venue": "Comput Biol Med",
+      "doi": "10.1016/j.compbiomed.2012.12.010",
+      "summary_zh": "研究比较不同按压条件下的波形和压力指标，为理解设备采集结果的可比性提供参考。",
+      "tags": [
+        "pulse"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23384544/",
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2012.12.010"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-24159343",
+      "name": "Availability of tongue diagnosis system for assessing tongue coating thickness in patients with functional dyspepsia",
+      "title_zh": "研究方案 · 重复测量舌苔厚度",
+      "type": "resource",
+      "year": 2013,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2013/348272",
+      "summary_zh": "拟纳入 60 名参与者，两次采集间隔 30 分钟，对照设备与人工分级。文中给出试验设计，未报告完整结果。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "east-asian-tm",
+        "protocol"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24159343/",
+        "DOI": "https://doi.org/10.1155/2013/348272",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3789501/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "publication_kind": "protocol"
+    },
+    {
+      "id": "survey-pmid-28664042",
+      "name": "Review on the current trends in tongue diagnosis systems",
+      "title_zh": "舌诊设备与成像技术综述",
+      "type": "survey",
+      "year": 2012,
+      "venue": "Integr Med Res",
+      "doi": "10.1016/j.imr.2012.09.001",
+      "summary_zh": "综述讨论传统二维图像的局限，以及其他成像方式能提供哪些信息，可用于梳理设备和研究方法的发展。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "review"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28664042/",
+        "DOI": "https://doi.org/10.1016/j.imr.2012.09.001",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5481686/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "survey-pmid-27314975",
+      "name": "Reliability of Manual Pulse Diagnosis Methods in Traditional East Asian Medicine: A Systematic Narrative Literature Review",
+      "title_zh": "人工脉诊的重复性有多高",
+      "type": "survey",
+      "year": 2016,
+      "venue": "J Altern Complement Med",
+      "doi": "10.1089/acm.2016.0056",
+      "summary_zh": "系统综述纳入 12 项研究，区分同一人重复判断与不同人相互判断的一致性。适合用来审视自动脉诊所依赖的人工标签。",
+      "tags": [
+        "pulse",
+        "evaluation",
+        "review"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27314975/",
+        "DOI": "https://doi.org/10.1089/acm.2016.0056"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "survey-pmid-15339625",
+      "name": "Researches into the modernization of tongue diagnosis: in retrospect and prospect",
+      "title_zh": "舌诊现代化研究的早期回顾",
+      "type": "survey",
+      "year": 2003,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "doi": "10.3736/jcim20030128",
+      "summary_zh": "这篇 2003 年的综述回顾舌诊技术研究的发展，适合追溯信息技术进入舌象分析领域的背景。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "review"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/15339625/",
+        "DOI": "https://doi.org/10.3736/jcim20030128"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-17281356",
+      "name": "Tongue area extraction in tongue diagnosis of traditional chinese medicine",
+      "title_zh": "用分水岭与活动轮廓提取舌体",
+      "type": "resource",
+      "year": 2005,
+      "venue": "Conf Proc IEEE Eng Med Biol Soc",
+      "doi": "10.1109/iembs.2005.1615586",
+      "summary_zh": "文章把两种图像分割方法结合起来，研究舌体边缘弱、表面细节多时怎样找出轮廓。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "segmentation"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17281356/",
+        "DOI": "https://doi.org/10.1109/iembs.2005.1615586"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-15383248",
+      "name": "Analysis of studies on pattern recognition of tongue image in traditional Chinese medicine by computer technology",
+      "title_zh": "舌象模式识别中的质量控制与分割",
+      "type": "resource",
+      "year": 2004,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "doi": "10.3736/jcim20040503",
+      "summary_zh": "文章讨论舌照质量、分割方法和判断标准，便于了解早期研究为何关注图像采集的一致性。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/15383248/",
+        "DOI": "https://doi.org/10.3736/jcim20040503"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-34190462",
+      "name": "Discussion on current state and research strategies of inter-disciplines of acupuncture-moxibustion and artificial intelligence",
+      "title_zh": "针灸设备与人工智能的交叉研究方向",
+      "type": "resource",
+      "year": 2021,
+      "venue": "Zhen Ci Yan Jiu",
+      "doi": "10.13702/j.1000-0607.20210017",
+      "summary_zh": "作者梳理已有针灸设备和智能化研究方向。该文侧重研究设想，不能直接用作某一设备已经过验证的依据。",
+      "tags": [
+        "acupuncture",
+        "ai"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34190462/",
+        "DOI": "https://doi.org/10.13702/j.1000-0607.20210017"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-33628316",
+      "name": "Metabolic Syndrome Prediction Models Using Machine Learning and Sasang Constitution Type",
+      "title_zh": "将四象体质信息加入机器学习模型",
+      "type": "resource",
+      "year": 2021,
+      "venue": "Evid Based Complement Alternat Med",
+      "doi": "10.1155/2021/8315047",
+      "summary_zh": "研究比较六类机器学习方法，检查加入韩医四象体质信息后，代谢综合征分组的预测表现如何变化。样本共 2,871 人。",
+      "tags": [
+        "constitution",
+        "east-asian-tm",
+        "machine-learning"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33628316/",
+        "DOI": "https://doi.org/10.1155/2021/8315047",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7886522/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-36360589",
+      "name": "Exploratory Analysis of the Sasang Constitution by Combining Network Analysis and Information Entropy",
+      "title_zh": "用网络和信息熵分析四象体质",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Healthcare (Basel)",
+      "doi": "10.3390/healthcare10112248",
+      "summary_zh": "研究分别构建特征关系网与人群关系网，再比较体质类别和临床特征的关联，适合查找探索性分析方法。",
+      "tags": [
+        "constitution",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36360589/",
+        "DOI": "https://doi.org/10.3390/healthcare10112248",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9690606/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+    },
+    {
+      "id": "paper-pmid-35400163",
+      "name": "Assessment of metabolic risks for non-communicable diseases using Sasang constitution: a protocol for a systematic review and meta-analysis",
+      "title_zh": "研究方案 · 四象体质与代谢风险的系统综述",
+      "type": "resource",
+      "year": 2022,
+      "venue": "Ann Palliat Med",
+      "doi": "10.21037/apm-21-2929",
+      "summary_zh": "作者列出英文及韩国数据库、研究类型和筛选条件。文中介绍的是预定综述方法，尚无合并结果。",
+      "tags": [
+        "constitution",
+        "east-asian-tm",
+        "protocol"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35400163/",
+        "DOI": "https://doi.org/10.21037/apm-21-2929"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "publication_kind": "protocol"
     }
   ]
 }
