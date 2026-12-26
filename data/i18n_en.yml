@@ -6746,3 +6746,30 @@ ds-evitcm-evidence-graph:
 ds-sciencedb-herbs-20:
   name_en: Knowledge Graph of 20 Commonly Used Chinese Herbal Medicine
   summary_en: This graph connects 20 commonly used Chinese medicines to functions, symptoms, patterns and diseases. The depositor invites applications for use. The registry lists a noncommercial license.
+ds-who-pulse-alignment:
+  name_en: 'WHO Pulse Diagnosis Terminology Dataset: 49 Cross-Version Entries from the 2007 and 2022 WHO Standards'
+  summary_en: This research table aligns 49 pulse terms shared between the 2007 and 2022 WHO standards. It classifies English wording as retained, expanded or replaced. Refer to the original standards for normative wording.
+ds-thai-tridhat-tongue:
+  name_en: Tongue image dataset for Tri-Dhat classification in traditional Thai medicine
+  summary_en: The authors describe a three-class Tri-Dhat task in Thai traditional medicine and discuss class balancing, augmentation and transfer learning. Check the Thai label definitions before comparing with TCM tasks.
+ds-tcm-yolo-clinical:
+  name_en: 'TCM-YOLO tongue diagnosis study: clinical dataset record'
+  summary_en: Zenodo lists a clinical dataset for the TCM-YOLO tongue diagnosis study. The files are restricted. The public description does not establish the sample size or label distribution.
+ds-sciencedb-tongue-stain:
+  name_en: A dataset of stained tongue fur images of TCM
+  summary_en: Version 2 includes images captured 5, 10 and 30 minutes after eating staining foods, with a separate comparison group. It can help researchers study color as a confounder. The record lists CC BY-NC-ND 4.0.
+ds-sciencedb-tongue-1194:
+  name_en: Tongue Image Dataset
+  summary_en: The collection pairs 1,194 tongue images with six attributes, questionnaire information and an agreement assessment for three specialist annotators. First registered in 2023 and updated to V4 in 2026 under CC BY-NC-ND 4.0.
+ds-freqyolo-tongue-coating:
+  name_en: 'FreqYOLO: Source Code and Tongue Coating Dataset for Frequency-Domain Enhanced Lightweight Object Detection'
+  summary_en: The release documents a lightweight YOLO12-based detector for tongue coating images. The Figshare and Zenodo records share a title. Verify the specific release files before comparing experiments.
+ds-chiba-igaku-genshi:
+  name_en: Igaku genshi — Pulse Diagnosis and Medical Diagrams in Edo Japan (1728)
+  summary_en: The two-volume 1728 work includes pulse terminology and medical diagrams. The edition links text to 69 source images and flags uncertain readings and name variants. Human review of the AI-assisted transcription is incomplete. Scans remain with the library.
+ds-chiba-myakugaku-shuyo:
+  name_en: Myakugaku shūyō — A Compendium of Pulse Diagnosis by Taki Motoyasu (Preface dated 1795)
+  summary_en: This three-part work has a preface dated 1795. The transcription links pulse terms, quotations and editorial notes to source positions. The AI-assisted text retains uncertain readings and does not include the library scans.
+ds-chiba-myakuketsu-kanryaku:
+  name_en: Myakuketsu kanryaku (Myakuyaku kanryaku) — A Japanese Guide to Pulse Diagnosis, 1680
+  summary_en: The 1680 guide combines Chinese characters and katakana. The edition preserves the catalog and opening titles and locates both sides of an inserted slip. The AI-assisted transcription has not been fully proofread. Scans are separate.

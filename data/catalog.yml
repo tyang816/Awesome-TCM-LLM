@@ -36183,3 +36183,202 @@ items:
   version: V3
   access: check-provider
   license_note: cc-by-nc-4.0
+- id: ds-who-pulse-alignment
+  name: 'WHO Pulse Diagnosis Terminology Dataset: 49 Cross-Version Entries from the 2007 and 2022 WHO Standards'
+  type: dataset
+  year: 2026
+  venue: Zenodo
+  section: 公开资料整理
+  title_zh: 两版 WHO 标准中的 49 个脉诊术语中英对照
+  summary_zh: 研究者整理 2007 年与 2022 年标准中共有的 49 个术语，并把英译变化分为保留、扩展、替换三类。适合核对旧译和新译，引用规范条文时仍需查原标准。
+  tags:
+  - glossary
+  - pulse
+  - dataset
+  links:
+    DOI: https://doi.org/10.5281/zenodo.21858469
+    配套论文: https://doi.org/10.1186/s13010-026-00236-z
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.5281/zenodo.21858469
+  access: open
+  license_note: cc-by-4.0
+  concept_doi: 10.5281/zenodo.21858468
+  related_ids:
+  - yu2026-who-pulse-terms
+- id: ds-thai-tridhat-tongue
+  name: Tongue image dataset for Tri-Dhat classification in traditional Thai medicine
+  type: dataset
+  year: 2024
+  venue: Zenodo
+  section: 评测基准
+  title_zh: 泰国传统医学 Tri-Dhat 舌像分类资料
+  summary_zh: 作者将泰国传统医学的舌像分为三类，讨论类别平衡、图像增强与迁移学习。这套标签来自泰国传统医学，跨数据集评测前应先核对定义。
+  tags:
+  - tongue
+  - multimodal
+  - southeast-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.12525502
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.5281/zenodo.12525502
+  access: open
+  license_note: cc-by-4.0
+  concept_doi: 10.5281/zenodo.12525501
+- id: ds-tcm-yolo-clinical
+  name: 'TCM-YOLO tongue diagnosis study: clinical dataset record'
+  type: dataset
+  year: 2026
+  venue: Zenodo
+  section: 临床结构化 / 处方
+  title_zh: TCM-YOLO 舌诊研究的临床资料目录
+  summary_zh: 该记录对应一项可解释舌诊模型研究。Zenodo 的书目可查，临床文件受限。登记页没有给出足够的样本说明，暂不列样本量和类别分布。
+  tags:
+  - tongue
+  - multimodal
+  - restricted-access
+  links:
+    DOI: https://doi.org/10.5281/zenodo.19480854
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.5281/zenodo.19480854
+  access: restricted
+  license_note: cc-by-4.0
+  concept_doi: 10.5281/zenodo.19480853
+- id: ds-sciencedb-tongue-stain
+  name: A dataset of stained tongue fur images of TCM
+  type: dataset
+  year: 2023
+  venue: Science Data Bank
+  section: 评测基准
+  title_zh: 食物染色和非染色舌苔对照图像
+  summary_zh: 第二版收录进食染色食物后 5、10、30 分钟的图像，也提供非染色舌苔供对照。适合检查模型是否把暂时的颜色变化当成稳定特征。登记许可含非商业及禁止演绎限制。
+  tags:
+  - tongue
+  - multimodal
+  - dataset
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.j00001.00822
+    发布页: https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a
+    论文: https://doi.org/10.11922/11-6035.csd.2023.0114.zh
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.57760/sciencedb.j00001.00822
+  version: V2
+  access: open
+  license_note: cc-by-nc-nd-4.0
+- id: ds-sciencedb-tongue-1194
+  name: Tongue Image Dataset
+  type: dataset
+  year: 2026
+  venue: Science Data Bank
+  section: 评测基准
+  title_zh: 三位医师标注的 1,194 张多标签舌像
+  summary_zh: 资料包括舌色、舌形、裂纹、齿痕、苔色和苔厚六类标注及问卷信息，另有标注一致性评价。2023 年首次登记，2026 年更新至 V4。登记许可为 CC BY-NC-ND 4.0。
+  tags:
+  - multimodal
+  - tongue
+  - dataset
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.11000
+    发布页: https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.57760/sciencedb.11000
+  version: V4
+  access: open
+  license_note: cc-by-nc-nd-4.0
+  year_basis: V4 更新年份，首次登记于 2023 年
+- id: ds-freqyolo-tongue-coating
+  name: 'FreqYOLO: Source Code and Tongue Coating Dataset for Frequency-Domain Enhanced Lightweight Object Detection'
+  type: dataset
+  year: 2026
+  venue: figshare
+  section: 评测基准
+  title_zh: FreqYOLO 舌苔目标检测代码与图像资料
+  summary_zh: 发布说明介绍了基于 YOLO12 的轻量检测网络，用于舌苔图像分析。Figshare 和 Zenodo 的同名发布并列在此，比较实验前请核对所用版本的文件。
+  tags:
+  - tongue
+  - multimodal
+  - tool
+  links:
+    DOI: https://doi.org/10.6084/m9.figshare.35236300
+    Zenodo 同名记录: https://doi.org/10.5281/zenodo.24741444
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.6084/m9.figshare.35236300
+  access: check-provider
+  license_note: cc-by-4.0
+- id: ds-chiba-igaku-genshi
+  name: Igaku genshi — Pulse Diagnosis and Medical Diagrams in Edo Japan (1728)
+  type: dataset
+  year: 2026
+  venue: Zenodo
+  section: 东亚传统医学
+  title_zh: 千叶大学藏《医学玄旨》数字转录本
+  summary_zh: 1728 年刊本分上下两册，包含脉诊和医学图式。转录者把文字定位到 69 幅原图，另标存疑字和作者名异文。AI 辅助转录尚未完成全文人工校订，原图请查馆藏。
+  tags:
+  - classics
+  - pulse
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25432088
+    原书目录: https://kokusho.nijl.ac.jp/biblio/300055451
+    馆藏: https://alc.chiba-u.jp/c-arc/koisho/
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.5281/zenodo.25432088
+  version: 0.2.0
+  access: open
+  license_note: CC BY 4.0 (edition). Original images have separate terms.
+  concept_doi: 10.5281/zenodo.25431504
+  year_basis: 转录文本版本发布年份
+- id: ds-chiba-myakugaku-shuyo
+  name: Myakugaku shūyō — A Compendium of Pulse Diagnosis by Taki Motoyasu (Preface dated 1795)
+  type: dataset
+  year: 2026
+  venue: Zenodo
+  section: 东亚传统医学
+  title_zh: 千叶大学藏《脉学辑要》数字转录本
+  summary_zh: 三卷合订，序署 1795 年。转录本把脉名、历代医家引文及编者按语与原图位置对应，便于核查引文出处。AI 辅助转录仍有疑读，馆藏影像没有随附。
+  tags:
+  - classics
+  - pulse
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25465224
+    原书目录: https://kokusho.nijl.ac.jp/biblio/300054564
+    馆藏: https://alc.chiba-u.jp/c-arc/koisho/
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.5281/zenodo.25465224
+  version: 0.2.0
+  access: open
+  license_note: CC BY 4.0 (edition). Original images have separate terms.
+  concept_doi: 10.5281/zenodo.25465219
+  year_basis: 转录文本版本发布年份
+- id: ds-chiba-myakuketsu-kanryaku
+  name: Myakuketsu kanryaku (Myakuyaku kanryaku) — A Japanese Guide to Pulse Diagnosis, 1680
+  type: dataset
+  year: 2026
+  venue: Zenodo
+  section: 东亚传统医学
+  title_zh: 千叶大学藏《脉诀简略》数字转录本
+  summary_zh: 1680 年刊本以汉字和片假名解释脉诊术语，目录题名与卷首题名不同。转录者保留异名并记录夹页正反面的位置。AI 辅助转录未完成人工通校，原图需另查馆藏。
+  tags:
+  - classics
+  - pulse
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25646808
+    原书目录: https://kokusho.nijl.ac.jp/biblio/300055146
+    馆藏: https://alc.chiba-u.jp/c-arc/koisho/
+  status: published
+  verified_at: '2026-12-26'
+  doi: 10.5281/zenodo.25646808
+  version: 0.2.0
+  access: open
+  license_note: CC BY 4.0 (edition). Original images have separate terms.
+  concept_doi: 10.5281/zenodo.25646716
+  year_basis: 转录文本版本发布年份
