@@ -17,7 +17,7 @@ python3 scripts/build_readme.py
 python3 scripts/validate_catalog.py
 ```
 
-构建会更新中英文 README、机器可读的 [catalog.json](data/catalog.json)，以及模型、数据集、评测、导师、专家资料、新闻、综述、专利、论文、课程十个[分类页](wiki/Home.md)。校验会核对结构、日期、翻译覆盖与生成内容。
+构建会更新中英文 README、机器可读的 [catalog.json](data/catalog.json)，以及模型、数据集、评测、导师、专家资料、新闻、综述、专利、论文、课程十个[分类页](wiki/Home.md)。另会生成[资料速查](wiki/QuickFind.md)，按现有链接筛选，不会增加条目总数。校验会核对结构、日期、翻译覆盖与生成内容。
 
 英文摘要维护在 [`data/i18n_en.yml`](data/i18n_en.yml)（按条目 `id`），新增资源时请一并补上。**不要手改 README**，下次生成会被覆盖。
 

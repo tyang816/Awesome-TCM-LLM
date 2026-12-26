@@ -1,6 +1,6 @@
 # Datasets
 
-[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
 数据集按用途分栏，与 README [数据集](../README.md#数据集) 同源。不同任务可查[评测基准](Benchmarks.md)。页面会标出无法访问的官网或服务异常的入口。
 
@@ -314,4 +314,4 @@
 - **EthnoMedOne** — 贵州大学 Shuai Xiaomin 在 Zenodo 发布的 EthnoMedOne v1.0.0。记录页说明该数据集整合中国多种民族医药记载，并与标准化化合物、蛋白靶点、疾病、证候、症状及化合物属性等关联；提供 SQLite 库、对应 CSV、文档、来源与映射核查及示例查询。页面明确写明：所报告关联是标准化数据链接，不应理解为实验验证的机制或临床疗效。 [[Zenodo](https://zenodo.org/records/23553717)] [[DOI](https://doi.org/10.5281/zenodo.23553718)]
 - **TCM-EviBase** — TCM-EviBase v1.0.0，可溯源的中医药化学信息学开放资源。 [[Zenodo](https://zenodo.org/records/21398897)] [[DOI](https://doi.org/10.5281/zenodo.21398897)] [[GitHub](https://github.com/TCM-EviBase/TCM-EviBase)]
 
-[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

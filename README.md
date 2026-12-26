@@ -1,97 +1,42 @@
-# 🔥 开源中医模型、数据、论文、专利
+# 中医药 AI 研究资料库 · Awesome TCM LLM
 
-**语言 / Language:** [中文](README.md) | [English](README_EN.md)
+中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
+**2,317 条资料** · 更新于 2026-12-26 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)
 
-开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。现在大概有 161 条新闻、125 个模型、202 篇综述、109 件专利、253 个数据集、664 篇方法论文、192 门公开课、[101 条专家资料](wiki/Expert.md)，以及 [519 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。
-
-[项目页](https://tcmlm.cn/) · [中文项目页](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [主页](https://tyang816.github.io/zh/)
-
-## 先看这里
-
-真能下载复现的中医权重大概 21 个，都在[开源模型](#开源模型)里。新闻里医院、公司发的，多数没有公开权重，当不了实验底座。
-
-近年的研究逐渐扩展到多模态、Agent 和临床推理评测。对比模型时，应分别查看考试知识、证候判别和处方任务；TCM-Ladder、LingLanMedBench、MTCMB 提供了互补的评测资源。
-
-| 你想做什么 | 可以先看 | 备注 |
+| 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| 本机跑通一个模型 | **[扁仓 (BianCang)](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct)**、**[仲景 (ZhongJing)](https://huggingface.co/CMLM/ZhongjingGPT1_13B)** | 论文、权重、代码都有 |
-| 做中医问诊 | **[MedChatZH](https://github.com/tyang816/MedChatZH)** | 还有配套问诊数据 |
-| 舌诊、四诊 | **[ShizhenGPT](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni)** | 多模态，数据和权重都开 |
-| 自己接着训 | **[ChatTCM](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain)**、**[神农大模型 (ShenNong-TCM-LLM)](https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM)** | 预训练或指令数据是公开的 |
-| 电脑比较一般 | **[杏核 (Xinghe)](https://huggingface.co/zsyjsld/Xinghe1.2-9B)** | 9B，有 GGUF |
-| 做对比实验 | **[TCM-Ladder](https://arxiv.org/abs/2505.24063)**、**[LingLanMedBench（灵兰）](https://arxiv.org/abs/2602.01779v2)** | 任务说得比较清楚；更多在[数据集](#数据集) |
-| 写相关工作 | 近两年的 scoping review | 先翻[综述](#综述)，别从单篇模型论文起 |
-| 找公开课 | [学习资料](#学习资料) | 高校公开课和系列讲座，只收可核验的一手链接 |
-| 找导师 | [导师](wiki/People.md) | 完整名单按高校、产业、医院和地区排列 |
-| 找指南、标准、药典、医保目录等 | [专家资料](wiki/Expert.md) | 临床规范、标准、药典、医保、名方、古籍、人才、科研、民族医药、药材产业 |
+| **查论文** | [论文与工具 664](wiki/Papers.md) · [综述 202](wiki/Surveys.md) · [附代码 53](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 253](wiki/Datasets.md) · [版本与访问 42](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **选模型** | [模型与产品 125](wiki/Models.md) · [中医权重入口 21](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
+| **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
+| **找导师** | [按地区与机构 519](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **学中医** | [公开课 192](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
+| **追踪进展** | [专利 109](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 6](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-同名不一定是同一个东西。「仲景」至少有 ZhongJingGPT 和 AAAI 那条 CMtMedQA；TCM-Eval 也不止一套。说不清时看 [Getting Started](wiki/Getting-Started.md)。
+分类有交叉。网站独立更新，部分详情需登录。下载前请核对原发布方的许可。
 
-## 导师
+## 从研究任务入手
 
-完整名单共 519 位，写在 [Wiki · 导师](wiki/People.md)，先按地区，再按高校、医院或公司。这里只保留人数统计。
+| 想做什么 | 模型或基准 | 代码和来源 |
+| --- | --- | --- |
+| 运行文本模型 | [扁仓 (BianCang)](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct) | [论文](https://doi.org/10.1109/jbhi.2025.3612415) · [代码](https://github.com/QLU-NLP/BianCang) |
+| 研究多轮问诊 | [MedChatZH](https://huggingface.co/tyang816/medchatzh) | [论文](https://doi.org/10.1016/j.compbiomed.2024.108290) · [代码](https://github.com/tyang816/MedChatZH) · [数据](https://huggingface.co/datasets/tyang816/MedChatZH) |
+| 分析图像与四诊信号 | [ShizhenGPT](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni) | [论文](https://aclanthology.org/2026.findings-emnlp.2037/) · [代码](https://github.com/FreedomIntelligence/ShizhenGPT) · [数据](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT) |
+| 比较推理训练阶段 | [灵丹-V2 (Lingdan-V2)](https://huggingface.co/TCMLLM/Lingdan-8B-R1) | [论文](https://arxiv.org/abs/2610.14705) · [代码](https://github.com/TCMAI-BJTU/Lingdan-V2) |
+| 评测多模态问答 | TCM-Ladder | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [代码](https://github.com/orangeshushu/TCM-Ladder) · [数据](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [榜单](https://tcmladder.com) |
 
-**按单位类型**
+## 分栏精选与历史记录
 
-| 分类 | 人数 |
-| --- | ---: |
-| 高校 | 425 |
-| 产业 | 47 |
-| 医院 | 47 |
+<a name="开源模型"></a>
+<details>
+<summary>开源模型</summary>
 
-**按地区**
 
-| 分类 | 人数 |
-| --- | ---: |
-| 北京 | 81 |
-| 天津 | 28 |
-| 河北 | 5 |
-| 山西 | 4 |
-| 内蒙古 | 8 |
-| 辽宁 | 8 |
-| 吉林 | 4 |
-| 黑龙江 | 4 |
-| 上海 | 46 |
-| 江苏 | 21 |
-| 浙江 | 16 |
-| 安徽 | 12 |
-| 福建 | 13 |
-| 江西 | 17 |
-| 山东 | 20 |
-| 河南 | 12 |
-| 湖北 | 15 |
-| 湖南 | 17 |
-| 广东 | 30 |
-| 广西 | 13 |
-| 海南 | 16 |
-| 重庆 | 8 |
-| 四川 | 7 |
-| 贵州 | 13 |
-| 云南 | 9 |
-| 西藏 | 3 |
-| 陕西 | 3 |
-| 甘肃 | 12 |
-| 青海 | 15 |
-| 宁夏 | 6 |
-| 新疆 | 3 |
-| 香港 | 9 |
-| 澳门 | 4 |
-| 台湾 | 7 |
-| 日本 | 3 |
-| 韩国 | 5 |
-| 新加坡 | 1 |
-| 美国 | 1 |
-| 澳大利亚 | 1 |
-| 其他 | 19 |
-
-## 开源模型
-
-上面是起步用的。要翻全部能下的权重，或只有论文/产品、通用中文医疗底座、闭源产品和日韩汉方/韩医，点开即可。
+按发布形式分组。模型卡、权重、代码和训练数据的使用条件可能不同。
 
 <details>
-<summary>能下载的权重，共 21 个</summary>
+<summary>有权重入口的模型，共 21 个</summary>
 
 | 模型 | 年 | 机构 | 特色 | 链接 |
 | --- | :---: | --- | --- | --- |
@@ -301,17 +246,136 @@
 
 </details>
 
-## 新闻
 
-完整列表共 161 条，写在 [Wiki · 新闻](wiki/News.md)，按时间倒序收着；这里列最近 5 条。
+</details>
 
-- [2026.12.21] 新华社2026年12月21日金边报道，2026澜湄地区传统医药合作大会在柬埔寨金边举行，柬埔寨卫生部大臣及澜湄六国传统医药专家齐聚一堂，深化区域传统医药交流合作与临床实践互鉴。 [[链接](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
-- [2026.12.20] 新华社2026年12月20日报道，自1996年首批中国援纳米比亚医疗队协助卡图图拉医院建立中医针灸科室以来，30年间累计派出17批医疗队，以中医针灸诊疗服务当地患者、促进中纳传统医学交流。 [[链接](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]
-- [2026.12.18] 国家中医药管理局规划财务司工作动态，官网发布时间2026-12-18 08:56。近日，智慧中医医院试点项目中期推进交流会在江苏南京召开，国家中医药局党组成员、副局长王思成出席并讲话。会议指出，智慧中医医院试点项目旨在加快推进数智赋能中医药传承创新发展。 [[国家中医药管理局](http://www.natcm.gov.cn/guicaisi/gongzuodongtai/2026-12-18/39406.html)]
-- [2026.12.16] 香港浸会大学中医药学院卞兆祥教授团队与兰州大学世界卫生组织指南实施与知识转化合作中心陈耀龙教授团队联合发布首个以临床问题为导向的人工智能驱动中西医协作临床证据平台 ACE-iMed（AI-empowered Clinical Evidence for Integrated Chinese-Western Medicine）。 [[新闻稿](https://www.hkbu.edu.hk/zh_cn/whats-new/press-release/2026/1216-hkbu-launches-evidence-platform-for-integrated-chinese-western-medicine-to-break-down-language-barriers-support-clinical-practice-and-research-and-advance-the-internationalisation-of-chinese-medicine.html)] [[平台](https://www.aceimed.org/)]
-- [2026.12.15] 国家中医药管理局2026年12月15日公开答复十四届全国人大四次会议第0129号建议，披露截至目前全国乡镇卫生院和社区卫生服务中心已设置中医馆4.2万个，覆盖率达97%以上，并持续推进中医馆服务能力提升与中医阁建设。 [[国家中医药管理局](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39353.html)]
+<a name="论文"></a>
+<details>
+<summary>论文</summary>
 
-## 专家资料
+
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 664 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+
+- **Agent**（27）：问诊流程、多智能体
+- **多模态 / 四诊**（67）：舌、面、脉
+- **RAG / 知识图谱**（94）：检索和医案、方剂图谱
+- **处方 / 组方**（61）：荐药、组方、药对
+- **抽取 / 编码器**（13）：NER、关系抽取、BERT 类编码器
+- **评测论文**（93）：基准和考试；要下载评测集走「数据集」
+- **平台 / 工具**（12）：编目、门户、可运行工具
+- **其他方法**（107）：对齐、提示、专科任务
+- **更早的工作**（190）：专家系统、舌脉、本体、早期编码器
+
+
+</details>
+
+<a name="数据集"></a>
+<details>
+<summary>数据集</summary>
+
+
+完整列表共 253 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+
+- **分类统计**：公开资料整理（17） · 中药组方 / 提取物（47） · 临床结构化 / 处方（16） · 通用中文医疗（14） · 东亚传统医学（27） · 原始书籍 / 预训练语料（20） · 评测基准（46） · 考试数据集（10） · 指令/对话数据集（22） · 知识图谱（30） · 其他（4）
+
+
+</details>
+
+<a name="综述"></a>
+<details>
+<summary>综述</summary>
+
+
+完整列表共 202 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+
+- [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
+- [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
+- [*Phytotherapy Research*] **Zou Z 等 2026：中药防治放射性肠损伤的肠道菌群-代谢物-宿主轴机制综述（Phytotherapy Research）** Zou Z、Liu H、Yang Y、Shi Z 等（电子科技大学医学院附属绵阳市中心医院等）在 Phytotherapy Research 发表综述《Traditional Chinese Herbal Medicine for Radiation-Induced Intestinal Injury: The Gut Microbiota-Metaboli… [绵阳市中心医院，电子科技大学医学院] [[DOI](https://doi.org/10.1002/ptr.70577)]
+- [*Chinese Medicine*] **Liu H 等 2026：中药配体垂钓：策略、应用与未来展望（Chinese Medicine）** Haitao Liu、Zheng Wei、Haibo Hu、Xiangjian Zhong、Donghui Peng、Hao Huang、Bin Hu（赣南医科大学、赣州市人民医院等）在 Chinese Medicine 2026年第21卷第1期发表综述《Ligand fishing for Chinese herbal medicines: strateg… [赣南医科大学药学院，赣州市人民医院，郑州大学第一附属医院] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-026-01555-1)] [[DOI](https://doi.org/10.1186/s13020-026-01555-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879177/)]
+- [*iMetaOmics*] **Jin L 等 2026：炭药来源碳点：连接中药与先进纳米诊疗的桥梁（iMetaOmics）** Liang Jin、Junyang Shao 等（浙江中医药大学、上海中医药大学、南京医科大学等）在 iMetaOmics 发表综述《Carbon dots from charcoal drugs: A bridge between Chinese herbal and advanced nanotheranostics》（DOI 10.1002/imo2。 [浙江中医药大学，上海中医药大学，南京医科大学] [[DOI](https://doi.org/10.1002/imo2.70162)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879725/)]
+
+
+</details>
+
+<a name="导师"></a>
+<details>
+<summary>导师</summary>
+
+
+完整名单共 519 位，写在 [Wiki · 导师](wiki/People.md)，先按地区，再按高校、医院或公司。这里只保留人数统计。
+
+**按单位类型**
+
+| 分类 | 人数 |
+| --- | ---: |
+| 高校 | 425 |
+| 产业 | 47 |
+| 医院 | 47 |
+
+**按地区**
+
+| 分类 | 人数 |
+| --- | ---: |
+| 北京 | 81 |
+| 天津 | 28 |
+| 河北 | 5 |
+| 山西 | 4 |
+| 内蒙古 | 8 |
+| 辽宁 | 8 |
+| 吉林 | 4 |
+| 黑龙江 | 4 |
+| 上海 | 46 |
+| 江苏 | 21 |
+| 浙江 | 16 |
+| 安徽 | 12 |
+| 福建 | 13 |
+| 江西 | 17 |
+| 山东 | 20 |
+| 河南 | 12 |
+| 湖北 | 15 |
+| 湖南 | 17 |
+| 广东 | 30 |
+| 广西 | 13 |
+| 海南 | 16 |
+| 重庆 | 8 |
+| 四川 | 7 |
+| 贵州 | 13 |
+| 云南 | 9 |
+| 西藏 | 3 |
+| 陕西 | 3 |
+| 甘肃 | 12 |
+| 青海 | 15 |
+| 宁夏 | 6 |
+| 新疆 | 3 |
+| 香港 | 9 |
+| 澳门 | 4 |
+| 台湾 | 7 |
+| 日本 | 3 |
+| 韩国 | 5 |
+| 新加坡 | 1 |
+| 美国 | 1 |
+| 澳大利亚 | 1 |
+| 其他 | 19 |
+
+
+</details>
+
+<a name="学习资料"></a>
+<details>
+<summary>学习资料</summary>
+
+
+本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 192 门，写在 [Wiki · 学习资料](wiki/Courses.md)，按平台与高校分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+
+- **平台分布**：中国大学 MOOC（82） · Coursera（3） · 智慧树（11） · 学堂在线（11） · 中国高校在线开放课程（35） · 其他平台（50）
+
+
+</details>
+
+<a name="专家资料"></a>
+<details>
+<summary>专家资料</summary>
+
 
 完整列表共 101 条（含已在新闻栏收录、并在专家资料中交叉列出的条目），写在 [Wiki · 专家资料](wiki/Expert.md)。这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。已在新闻栏的防治方案、共识、护理方案与药审指导原则等，在 Wiki 中按类列出并标注原在新闻栏，不重复建档。
 
@@ -328,17 +392,13 @@
 | 民族医药与国际化 | 8 |
 | 药材与产业 | 5 |
 
-## 综述
 
-完整列表共 202 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+</details>
 
-- [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
-- [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
-- [*Phytotherapy Research*] **Zou Z 等 2026：中药防治放射性肠损伤的肠道菌群-代谢物-宿主轴机制综述（Phytotherapy Research）** Zou Z、Liu H、Yang Y、Shi Z 等（电子科技大学医学院附属绵阳市中心医院等）在 Phytotherapy Research 发表综述《Traditional Chinese Herbal Medicine for Radiation-Induced Intestinal Injury: The Gut Microbiota-Metaboli… [绵阳市中心医院，电子科技大学医学院] [[DOI](https://doi.org/10.1002/ptr.70577)]
-- [*Chinese Medicine*] **Liu H 等 2026：中药配体垂钓：策略、应用与未来展望（Chinese Medicine）** Haitao Liu、Zheng Wei、Haibo Hu、Xiangjian Zhong、Donghui Peng、Hao Huang、Bin Hu（赣南医科大学、赣州市人民医院等）在 Chinese Medicine 2026年第21卷第1期发表综述《Ligand fishing for Chinese herbal medicines: strateg… [赣南医科大学药学院，赣州市人民医院，郑州大学第一附属医院] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-026-01555-1)] [[DOI](https://doi.org/10.1186/s13020-026-01555-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879177/)]
-- [*iMetaOmics*] **Jin L 等 2026：炭药来源碳点：连接中药与先进纳米诊疗的桥梁（iMetaOmics）** Liang Jin、Junyang Shao 等（浙江中医药大学、上海中医药大学、南京医科大学等）在 iMetaOmics 发表综述《Carbon dots from charcoal drugs: A bridge between Chinese herbal and advanced nanotheranostics》（DOI 10.1002/imo2。 [浙江中医药大学，上海中医药大学，南京医科大学] [[DOI](https://doi.org/10.1002/imo2.70162)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879725/)]
+<a name="专利"></a>
+<details>
+<summary>专利</summary>
 
-## 专利
 
 收中医大模型、知识图谱、RAG、智能问诊与处方推荐等系统专利，不限中国；完整列表共 109 件，写在 [Wiki · 专利](wiki/Patents.md)；这里列最近 5 件。
 
@@ -348,31 +408,24 @@
 - [*CN123072746B*] **基于望诊的冠心病风险等级评估方法、装置、设备及介质** 申请人在 Google Patents 上显示为 Guangdong Provincial Hospital of Traditional Chinese Medicine（广东省中医院），发明人邹旭、尚宝令、周袁申、王侠、陈笑银、原嘉民、于俏、孙海娇。摘要：基于望诊指标构建望诊特征向量。 [Guangdong Provincial Hospital of Traditional Chinese Medicine] [[公开](https://patents.google.com/patent/CN123072746B/zh)]
 - [*CN123199411A*] **基于分层词库的术语归一化方法、装置、设备及存储介质** 申请人在 Google Patents 上显示为 Guangdong Provincial Laboratory Of Traditional Chinese Medicine（中医药广东省实验室），发明人梁勇、安佳一、刘晓英、周华、刘良、姚允达。 [Guangdong Provincial Laboratory Of Traditional Chinese Medicine] [[公开](https://patents.google.com/patent/CN123199411A/zh)]
 
-## 论文
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 664 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+</details>
 
-- **Agent**（27）：问诊流程、多智能体
-- **多模态 / 四诊**（67）：舌、面、脉
-- **RAG / 知识图谱**（94）：检索和医案、方剂图谱
-- **处方 / 组方**（61）：荐药、组方、药对
-- **抽取 / 编码器**（13）：NER、关系抽取、BERT 类编码器
-- **评测论文**（93）：基准和考试；要下载评测集走「数据集」
-- **平台 / 工具**（12）：编目、门户、可运行工具
-- **其他方法**（107）：对齐、提示、专科任务
-- **更早的工作**（190）：专家系统、舌脉、本体、早期编码器
+<a name="新闻"></a>
+<details>
+<summary>新闻</summary>
 
-## 数据集
 
-完整列表共 253 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 161 条，写在 [Wiki · 新闻](wiki/News.md)，按时间倒序收着；这里列最近 5 条。
 
-- **分类统计**：公开资料整理（17） · 中药组方 / 提取物（47） · 临床结构化 / 处方（16） · 通用中文医疗（14） · 东亚传统医学（27） · 原始书籍 / 预训练语料（20） · 评测基准（46） · 考试数据集（10） · 指令/对话数据集（22） · 知识图谱（30） · 其他（4）
+- [2026.12.21] 新华社2026年12月21日金边报道，2026澜湄地区传统医药合作大会在柬埔寨金边举行，柬埔寨卫生部大臣及澜湄六国传统医药专家齐聚一堂，深化区域传统医药交流合作与临床实践互鉴。 [[链接](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
+- [2026.12.20] 新华社2026年12月20日报道，自1996年首批中国援纳米比亚医疗队协助卡图图拉医院建立中医针灸科室以来，30年间累计派出17批医疗队，以中医针灸诊疗服务当地患者、促进中纳传统医学交流。 [[链接](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]
+- [2026.12.18] 国家中医药管理局规划财务司工作动态，官网发布时间2026-12-18 08:56。近日，智慧中医医院试点项目中期推进交流会在江苏南京召开，国家中医药局党组成员、副局长王思成出席并讲话。会议指出，智慧中医医院试点项目旨在加快推进数智赋能中医药传承创新发展。 [[国家中医药管理局](http://www.natcm.gov.cn/guicaisi/gongzuodongtai/2026-12-18/39406.html)]
+- [2026.12.16] 香港浸会大学中医药学院卞兆祥教授团队与兰州大学世界卫生组织指南实施与知识转化合作中心陈耀龙教授团队联合发布首个以临床问题为导向的人工智能驱动中西医协作临床证据平台 ACE-iMed（AI-empowered Clinical Evidence for Integrated Chinese-Western Medicine）。 [[新闻稿](https://www.hkbu.edu.hk/zh_cn/whats-new/press-release/2026/1216-hkbu-launches-evidence-platform-for-integrated-chinese-western-medicine-to-break-down-language-barriers-support-clinical-practice-and-research-and-advance-the-internationalisation-of-chinese-medicine.html)] [[平台](https://www.aceimed.org/)]
+- [2026.12.15] 国家中医药管理局2026年12月15日公开答复十四届全国人大四次会议第0129号建议，披露截至目前全国乡镇卫生院和社区卫生服务中心已设置中医馆4.2万个，覆盖率达97%以上，并持续推进中医馆服务能力提升与中医阁建设。 [[国家中医药管理局](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39353.html)]
 
-## 学习资料
 
-本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 192 门，写在 [Wiki · 学习资料](wiki/Courses.md)，按平台与高校分组；也可在 [项目页](https://tcmlm.cn/) 检索。
-
-- **平台分布**：中国大学 MOOC（82） · Coursera（3） · 智慧树（11） · 学堂在线（11） · 中国高校在线开放课程（35） · 其他平台（50）
+</details>
 
 ---
 

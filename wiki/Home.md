@@ -1,6 +1,6 @@
 # Awesome-TCM-LLM · 中医药与人工智能资源导航
 
-从研究任务出发，先找方法，再核对数据、代码和适用条件。新读者可以从 [入门指南](Getting-Started.md) 开始。Search the [English overview](https://github.com/tyang816/Awesome-TCM-LLM/blob/main/README_EN.md) or browse the collections below.
+[资料速查](QuickFind.md)集中列出权重、配套代码、数据版本及期刊更正，可直接用页内查找定位。新读者可以从 [入门指南](Getting-Started.md) 开始。Search the [English overview](https://github.com/tyang816/Awesome-TCM-LLM/blob/main/README_EN.md) or browse the collections below.
 
 | 要查什么 | 完整目录 | 阅读时先核对 |
 | --- | --- | --- |

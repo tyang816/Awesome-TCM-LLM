@@ -1,92 +1,37 @@
-# 🔥 Open TCM Models, Data, Papers, and Patents
+# Traditional Chinese Medicine & AI · Awesome TCM LLM
 
-**Language / 语言:** [English](README_EN.md) | [中文](README.md)
+[中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
+**2,317 entries** · Updated 2026-12-26 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 202 surveys, 109 patents, 253 datasets, 664 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
-
-[Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
-
-## Start here
-
-Only about 21 TCM checkpoints are actually public; they are under [Open models](#open-models). Hospital and company releases in the news usually ship no weights, so they make poor experimental baselines.
-
-Recent work has expanded into multimodal models, agents, and clinical reasoning evaluation. Compare examination knowledge, syndrome classification, and prescription tasks separately; TCM-Ladder, LingLanMedBench, and MTCMB offer complementary evaluation resources.
-
-| If you want to… | Try | Note |
+| Task | GitHub collections | Website |
 | --- | --- | --- |
-| Get a model running | **[BianCang](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct)**, **[仲景 (ZhongJing)](https://huggingface.co/CMLM/ZhongjingGPT1_13B)** | Paper, weights, and code |
-| Build TCM inquiry | **[MedChatZH](https://github.com/tyang816/MedChatZH)** | Comes with consult dialogues |
-| Tongue / four diagnoses | **[ShizhenGPT](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni)** | Multimodal; weights and data are public |
-| Train further | **[ChatTCM](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain)**, **[神农大模型 (ShenNong-TCM-LLM)](https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM)** | Pretrain or instruction data is released |
-| Stay small | **[Xinghe](https://huggingface.co/zsyjsld/Xinghe1.2-9B)** | 9B, GGUF available |
-| Run a comparison | **[TCM-Ladder](https://arxiv.org/abs/2505.24063)**, **[LingLanMedBench](https://arxiv.org/abs/2602.01779v2)** | Tasks are spelled out; more under [Datasets](#datasets) |
-| Write related work | Recent scoping reviews | Skim [Surveys](#surveys) before individual model papers |
-| Find an open course | [Learning Materials](#learning-materials) | University courses and lecture series; first-hand links only |
-| Find a supervisor | [Supervisors](wiki/People.md) | Full list by university, industry, hospital, and region |
-| Find guidelines, standards, pharmacopoeia, insurance lists | [Expert refs](wiki/Expert.md) | Clinical norms, standards, ChP, insurance, formulas, texts, talent, research, ethnic medicine, herbs |
+| **Research** | [Papers and tools 664](wiki/Papers.md) · [Surveys 202](wiki/Surveys.md) · [With code 53](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 253](wiki/Datasets.md) · [Versions and access 42](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Models** | [Models and products 125](wiki/Models.md) · [TCM checkpoints 21](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
+| **People** | [By region and institution 519](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
+| **Updates** | [Patents 109](wiki/Patents.md) · [News 161](wiki/News.md) · [Corrections 6](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-Same name does not mean the same project. ZhongJingGPT is not the AAAI CMtMedQA line, and more than one benchmark is called TCM-Eval. [Getting Started](wiki/Getting-Started.md) if that is confusing.
+Collections overlap. The website updates separately and some details require sign-in. Check each source license before reuse.
 
-## Supervisors
+## Start with a research task
 
-The full list of 519 people is on [Wiki · Supervisors](wiki/People.md), grouped by region, then by university, hospital, or company. Only counts are kept here.
+| Task | Model or benchmark | Code and sources |
+| --- | --- | --- |
+| Run a text model | [BianCang](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct) | [Paper](https://doi.org/10.1109/jbhi.2025.3612415) · [Code](https://github.com/QLU-NLP/BianCang) |
+| Explore consultations | [MedChatZH](https://huggingface.co/tyang816/medchatzh) | [Paper](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Code](https://github.com/tyang816/MedChatZH) · [Data](https://huggingface.co/datasets/tyang816/MedChatZH) |
+| Study images and signals | [ShizhenGPT](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni) | [Paper](https://aclanthology.org/2026.findings-emnlp.2037/) · [Code](https://github.com/FreedomIntelligence/ShizhenGPT) · [Data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT) |
+| Compare training stages | [Lingdan-V2](https://huggingface.co/TCMLLM/Lingdan-8B-R1) | [Paper](https://arxiv.org/abs/2610.14705) · [Code](https://github.com/TCMAI-BJTU/Lingdan-V2) |
+| Evaluate multimodal QA | TCM-Ladder | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [Code](https://github.com/orangeshushu/TCM-Ladder) · [Data](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [Scores](https://tcmladder.com) |
 
-**By organization type**
+## Browse collections and earlier releases
 
-| Category | Count |
-| --- | ---: |
-| Universities | 425 |
-| Industry | 47 |
-| Hospitals | 47 |
+<a name="open-models"></a>
+<details>
+<summary>Open models</summary>
 
-**By region**
-
-| Category | Count |
-| --- | ---: |
-| Beijing | 81 |
-| Tianjin | 28 |
-| Hebei | 5 |
-| Shanxi | 4 |
-| Inner Mongolia | 8 |
-| Liaoning | 8 |
-| Jilin | 4 |
-| Heilongjiang | 4 |
-| Shanghai | 46 |
-| Jiangsu | 21 |
-| Zhejiang | 16 |
-| Anhui | 12 |
-| Fujian | 13 |
-| Jiangxi | 17 |
-| Shandong | 20 |
-| Henan | 12 |
-| Hubei | 15 |
-| Hunan | 17 |
-| Guangdong | 30 |
-| Guangxi | 13 |
-| Hainan | 16 |
-| Chongqing | 8 |
-| Sichuan | 7 |
-| Guizhou | 13 |
-| Yunnan | 9 |
-| Tibet | 3 |
-| Shaanxi | 3 |
-| Gansu | 12 |
-| Qinghai | 15 |
-| Ningxia | 6 |
-| Xinjiang | 3 |
-| Hong Kong | 9 |
-| Macao | 4 |
-| Taiwan | 7 |
-| Japan | 3 |
-| Korea | 5 |
-| Singapore | 1 |
-| United States | 1 |
-| Australia | 1 |
-| Other | 19 |
-
-## Open models
 
 The table above is a shortlist. Expand the folds for public checkpoints, paper-only models, general Chinese medical bases, closed products, and Kampo/Korean-medicine work.
 
@@ -301,17 +246,136 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 </details>
 
-## News
 
-Full list of 161 items is on [Wiki · News](wiki/News.md); latest 5 below.
+</details>
 
-- [2026.12.21] Xinhua reported on Dec 21, 2026 that traditional medicine experts from Lancang-Mekong countries convened in Phnom Penh to advance regional collaboration and exchange of traditional… [[Link](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
-- [2026.12.20] Xinhua reported on Dec 20, 2026 that over 30 years since 1996, 17 Chinese medical teams have supported acupuncture services at Katutura Hospital in Namibia. [[Link](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]
-- [2026.12.18] NATCM mid-term progress meeting on the smart TCM hospital pilot projects held in Nanjing (18 Dec 2026), attended by 127 pilot institutions. [[Link](http://www.natcm.gov.cn/guicaisi/gongzuodongtai/2026-12-18/39406.html)]
-- [2026.12.16] Hong Kong Baptist University and Lanzhou University launched ACE-iMed (2026-12-16), an AI-empowered clinical evidence platform for integrated Chinese-Western medicine covering 8 co… [[Press](https://www.hkbu.edu.hk/zh_cn/whats-new/press-release/2026/1216-hkbu-launches-evidence-platform-for-integrated-chinese-western-medicine-to-break-down-language-barriers-support-clinical-practice-and-research-and-advance-the-internationalisation-of-chinese-medicine.html)] [[Platform](https://www.aceimed.org/)]
-- [2026.12.15] On Dec 15, 2026, NATCM disclosed in its reply to NPC Proposal No. 0129 that 42,000 TCM clinics (Zhongyiguan) have been established across township health centers and community heal… [[Link](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39353.html)]
+<a name="papers"></a>
+<details>
+<summary>Papers</summary>
 
-## Expert references
+
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 664 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+
+- **Agents** (27)
+- **Multimodal** (67)
+- **RAG / knowledge graphs** (94)
+- **Prescription** (61)
+- **Extraction / PLM** (13)
+- **Evaluation** (93)
+- **Platforms / tools** (12)
+- **Other methods** (107)
+- **Before LLMs** (190)
+
+
+</details>
+
+<a name="datasets"></a>
+<details>
+<summary>Datasets</summary>
+
+
+Full list of 253 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+
+- **By category**: Curated lists (17) · Formula / extract databases (47) · Clinical structured / prescription sets (16) · General Chinese medical data (14) · East Asian traditional medicine (27) · Books / pretraining corpora (20) · Benchmarks (46) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (30) · Other (4)
+
+
+</details>
+
+<a name="surveys"></a>
+<details>
+<summary>Surveys</summary>
+
+
+Full list of 202 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+
+- [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
+- [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
+- [*Phytotherapy Research*] **Zou Z 等 2026：中药防治放射性肠损伤的肠道菌群-代谢物-宿主轴机制综述（Phytotherapy Research）** Phytotherapy Research (2026-12-17) review on traditional Chinese herbal medicine for radiation-induced intestinal injury via the gut microbiota-metabolite-host axis. [[DOI](https://doi.org/10.1002/ptr.70577)]
+- [*Chinese Medicine*] **Liu H 等 2026：中药配体垂钓：策略、应用与未来展望（Chinese Medicine）** Liu H et al., Chinese Medicine (17 Dec 2026, OA): review of ligand fishing strategies and applications for bioactive constituent discovery in Chinese herbal medicines. [[Paper](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-026-01555-1)] [[DOI](https://doi.org/10.1186/s13020-026-01555-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879177/)]
+- [*iMetaOmics*] **Jin L 等 2026：炭药来源碳点：连接中药与先进纳米诊疗的桥梁（iMetaOmics）** Jin L et al., iMetaOmics (17 Dec 2026, OA): review of carbon dots derived from charcoal drugs as a bridge between Chinese herbal medicine and nanotheranostics. [[DOI](https://doi.org/10.1002/imo2.70162)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879725/)]
+
+
+</details>
+
+<a name="supervisors"></a>
+<details>
+<summary>Supervisors</summary>
+
+
+The full list of 519 people is on [Wiki · Supervisors](wiki/People.md), grouped by region, then by university, hospital, or company. Only counts are kept here.
+
+**By organization type**
+
+| Category | Count |
+| --- | ---: |
+| Universities | 425 |
+| Industry | 47 |
+| Hospitals | 47 |
+
+**By region**
+
+| Category | Count |
+| --- | ---: |
+| Beijing | 81 |
+| Tianjin | 28 |
+| Hebei | 5 |
+| Shanxi | 4 |
+| Inner Mongolia | 8 |
+| Liaoning | 8 |
+| Jilin | 4 |
+| Heilongjiang | 4 |
+| Shanghai | 46 |
+| Jiangsu | 21 |
+| Zhejiang | 16 |
+| Anhui | 12 |
+| Fujian | 13 |
+| Jiangxi | 17 |
+| Shandong | 20 |
+| Henan | 12 |
+| Hubei | 15 |
+| Hunan | 17 |
+| Guangdong | 30 |
+| Guangxi | 13 |
+| Hainan | 16 |
+| Chongqing | 8 |
+| Sichuan | 7 |
+| Guizhou | 13 |
+| Yunnan | 9 |
+| Tibet | 3 |
+| Shaanxi | 3 |
+| Gansu | 12 |
+| Qinghai | 15 |
+| Ningxia | 6 |
+| Xinjiang | 3 |
+| Hong Kong | 9 |
+| Macao | 4 |
+| Taiwan | 7 |
+| Japan | 3 |
+| Korea | 5 |
+| Singapore | 1 |
+| United States | 1 |
+| Australia | 1 |
+| Other | 19 |
+
+
+</details>
+
+<a name="learning-materials"></a>
+<details>
+<summary>Learning Materials</summary>
+
+
+Open courses and lecture series with verifiable first-hand links (no videos downloaded). Full list of 192 courses is on [Wiki · Learning Materials](wiki/Courses.md) and searchable on the [project page](https://tcmlm.cn/).
+
+- **By platform**: China University MOOC (82) · Coursera (3) · Zhihuishu (11) · XuetangX (11) · ChinaOOC (35) · Other platforms (50)
+
+
+</details>
+
+<a name="expert-references"></a>
+<details>
+<summary>Expert references</summary>
+
 
 The full list of 101 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
 
@@ -328,17 +392,13 @@ The full list of 101 items (including selected News entries cross-listed here) i
 | Ethnic medicine & international | 8 |
 | Materia medica & industry | 5 |
 
-## Surveys
 
-Full list of 202 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+</details>
 
-- [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
-- [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
-- [*Phytotherapy Research*] **Zou Z 等 2026：中药防治放射性肠损伤的肠道菌群-代谢物-宿主轴机制综述（Phytotherapy Research）** Phytotherapy Research (2026-12-17) review on traditional Chinese herbal medicine for radiation-induced intestinal injury via the gut microbiota-metabolite-host axis. [[DOI](https://doi.org/10.1002/ptr.70577)]
-- [*Chinese Medicine*] **Liu H 等 2026：中药配体垂钓：策略、应用与未来展望（Chinese Medicine）** Liu H et al., Chinese Medicine (17 Dec 2026, OA): review of ligand fishing strategies and applications for bioactive constituent discovery in Chinese herbal medicines. [[Paper](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-026-01555-1)] [[DOI](https://doi.org/10.1186/s13020-026-01555-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879177/)]
-- [*iMetaOmics*] **Jin L 等 2026：炭药来源碳点：连接中药与先进纳米诊疗的桥梁（iMetaOmics）** Jin L et al., iMetaOmics (17 Dec 2026, OA): review of carbon dots derived from charcoal drugs as a bridge between Chinese herbal medicine and nanotheranostics. [[DOI](https://doi.org/10.1002/imo2.70162)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879725/)]
+<a name="patents"></a>
+<details>
+<summary>Patents</summary>
 
-## Patents
 
 TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide. Full list of 109 patents is on [Wiki · Patents](wiki/Patents.md); latest 5 below.
 
@@ -348,33 +408,26 @@ TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system p
 - [*CN123072746B*] **基于望诊的冠心病风险等级评估方法、装置、设备及介质** Guangdong Provincial Hospital of Traditional Chinese Medicine granted patent (published 8 Dec 2026): coronary heart disease risk grading from inspection (wangzhen) indicators with… [Guangdong Provincial Hospital of Traditional Chinese Medicine] [[Publication](https://patents.google.com/patent/CN123072746B/zh)]
 - [*CN123199411A*] **基于分层词库的术语归一化方法、装置、设备及存储介质** Guangdong Provincial Laboratory of Traditional Chinese Medicine application (published 1 Dec 2026): TCM terminology normalization using a hierarchical lexicon of herb, syndrome, fo… [Guangdong Provincial Laboratory Of Traditional Chinese Medicine] [[Publication](https://patents.google.com/patent/CN123199411A/zh)]
 
-## Papers
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 664 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+</details>
 
-- **Agents** (27)
-- **Multimodal** (67)
-- **RAG / knowledge graphs** (94)
-- **Prescription** (61)
-- **Extraction / PLM** (13)
-- **Evaluation** (93)
-- **Platforms / tools** (12)
-- **Other methods** (107)
-- **Before LLMs** (190)
+<a name="news"></a>
+<details>
+<summary>News</summary>
 
-## Datasets
 
-Full list of 253 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 161 items is on [Wiki · News](wiki/News.md); latest 5 below.
 
-- **By category**: Curated lists (17) · Formula / extract databases (47) · Clinical structured / prescription sets (16) · General Chinese medical data (14) · East Asian traditional medicine (27) · Books / pretraining corpora (20) · Benchmarks (46) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (30) · Other (4)
+- [2026.12.21] Xinhua reported on Dec 21, 2026 that traditional medicine experts from Lancang-Mekong countries convened in Phnom Penh to advance regional collaboration and exchange of traditional… [[Link](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
+- [2026.12.20] Xinhua reported on Dec 20, 2026 that over 30 years since 1996, 17 Chinese medical teams have supported acupuncture services at Katutura Hospital in Namibia. [[Link](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]
+- [2026.12.18] NATCM mid-term progress meeting on the smart TCM hospital pilot projects held in Nanjing (18 Dec 2026), attended by 127 pilot institutions. [[Link](http://www.natcm.gov.cn/guicaisi/gongzuodongtai/2026-12-18/39406.html)]
+- [2026.12.16] Hong Kong Baptist University and Lanzhou University launched ACE-iMed (2026-12-16), an AI-empowered clinical evidence platform for integrated Chinese-Western medicine covering 8 co… [[Press](https://www.hkbu.edu.hk/zh_cn/whats-new/press-release/2026/1216-hkbu-launches-evidence-platform-for-integrated-chinese-western-medicine-to-break-down-language-barriers-support-clinical-practice-and-research-and-advance-the-internationalisation-of-chinese-medicine.html)] [[Platform](https://www.aceimed.org/)]
+- [2026.12.15] On Dec 15, 2026, NATCM disclosed in its reply to NPC Proposal No. 0129 that 42,000 TCM clinics (Zhongyiguan) have been established across township health centers and community heal… [[Link](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39353.html)]
 
-## Learning Materials
 
-Open courses and lecture series with verifiable first-hand links (no videos downloaded). Full list of 192 courses is on [Wiki · Learning Materials](wiki/Courses.md) and searchable on the [project page](https://tcmlm.cn/).
-
-- **By platform**: China University MOOC (82) · Coursera (3) · Zhihuishu (11) · XuetangX (11) · ChinaOOC (35) · Other platforms (50)
+</details>
 
 ---
 
-Search and filter by tag on the [project page](https://tcmlm.cn/). Longer notes live in the [wiki](wiki/Home.md).
+Search and filter by tag on the [project page](https://tcmlm.cn). Longer notes live in the [wiki](wiki/Home.md).
 Add entries in `data/catalog.yml` and run `python3 scripts/build_readme.py`. Do not edit this README by hand.

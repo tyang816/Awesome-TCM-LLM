@@ -1,6 +1,6 @@
 # 论文
 
-[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
 共 664 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
@@ -924,4 +924,4 @@ NER、关系抽取、BERT 类编码器
 
 </details>
 
-[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

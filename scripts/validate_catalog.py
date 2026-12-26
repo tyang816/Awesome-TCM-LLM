@@ -24,6 +24,7 @@ GENERATED_FILES = (
     ROOT / "README.md",
     ROOT / "README_EN.md",
     ROOT / "data" / "catalog.json",
+    ROOT / "wiki" / "QuickFind.md",
     ROOT / "wiki" / "Models.md",
     ROOT / "wiki" / "Datasets.md",
     ROOT / "wiki" / "Benchmarks.md",
@@ -158,6 +159,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
             build_readme.export_json(catalog), ensure_ascii=False, indent=2
         )
         + "\n",
+        ROOT / "wiki" / "QuickFind.md": build_readme.build_quick_find(buckets),
         ROOT / "wiki" / "Models.md": build_readme.build_wiki_models(buckets),
         ROOT / "wiki" / "Datasets.md": build_readme.build_wiki_datasets(buckets),
         ROOT / "wiki" / "Benchmarks.md": build_readme.build_wiki_benchmarks(buckets),
@@ -169,6 +171,15 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Papers.md": build_readme.build_wiki_papers(buckets),
         ROOT / "wiki" / "Courses.md": build_readme.build_wiki_courses(buckets),
     }
+    for page in (ROOT / "README.md", ROOT / "README_EN.md"):
+        body = expected[page]
+        if body.count("<details") != body.count("</details>"):
+            errors.append(f"{page.name}: unbalanced details elements")
+        for name, anchor in re.findall(r"\]\(wiki/([\w-]+\.md)#(catalog-[\w-]+)\)", body):
+            target = expected.get(ROOT / "wiki" / name, "")
+            if f'<a name="{anchor}"></a>' not in target:
+                errors.append(f"{page.name}: missing target {name}#{anchor}")
+
     for path in GENERATED_FILES:
         if path.parent == ROOT / "wiki":
             validate_catalog_navigation(path, expected[path], errors)

@@ -1,6 +1,6 @@
 # 综述
 
-[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
 共 202 篇，按年份排列。
 
@@ -368,4 +368,4 @@
 
 </details>
 
-[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
+[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

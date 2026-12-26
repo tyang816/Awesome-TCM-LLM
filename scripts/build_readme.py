@@ -767,81 +767,149 @@ def catalog_index(buckets: dict[str, list[dict]]) -> dict[str, dict]:
     return out
 
 
-def takeaway_link(entry: dict | None, lang: str) -> str:
-    if not entry:
-        return "—"
-    name = display_name(entry, lang)
-    links = entry.get("links") or {}
-    # MedChatZH: prefer the GitHub repo over Hugging Face weights.
-    if entry.get("id") == "medchatzh":
-        url = first_link(links, CODE_LINK_KEYS) or weight_url(entry) or first_link(
-            links, PAPER_LINK_KEYS
-        )
-    else:
-        url = weight_url(entry) or first_link(links, PAPER_LINK_KEYS + CODE_LINK_KEYS)
-    return f"**[{name}]({url})**" if url else f"**{name}**"
+def quick_sets(buckets: dict[str, list[dict]]) -> list[list[dict]]:
+    """Overlapping views of canonical records. Never add these counts together."""
+    def newest(records):
+        return sorted(records, key=lambda x: (-year_of(x), x["id"]))
 
-
-def takeaway_block(buckets: dict[str, list[dict]], lang: str) -> list[str]:
-    idx = catalog_index(buckets)
-    n_open = count_pack(buckets)["open"]
-    biancang = takeaway_link(idx.get("biancang"), lang)
-    zhongjing = takeaway_link(idx.get("zhongjing"), lang)
-    medchatzh = takeaway_link(idx.get("medchatzh"), lang)
-    shizhen = takeaway_link(idx.get("shizhengpt"), lang)
-    chattcm = takeaway_link(idx.get("chattcm"), lang)
-    shennong = takeaway_link(idx.get("shennong-tcm-llm"), lang)
-    xinghe = takeaway_link(idx.get("xinghe"), lang)
-    ladder = takeaway_link(idx.get("tcm-ladder"), lang)
-    linglan = takeaway_link(idx.get("linglan"), lang)
-
-    if lang == "zh":
-        return [
-            "## 先看这里",
-            "",
-            f"真能下载复现的中医权重大概 {n_open} 个，都在[开源模型](#开源模型)里。新闻里医院、公司发的，多数没有公开权重，当不了实验底座。",
-            "",
-            "近年的研究逐渐扩展到多模态、Agent 和临床推理评测。对比模型时，应分别查看考试知识、证候判别和处方任务；TCM-Ladder、LingLanMedBench、MTCMB 提供了互补的评测资源。",
-            "",
-            "| 你想做什么 | 可以先看 | 备注 |",
-            "| --- | --- | --- |",
-            f"| 本机跑通一个模型 | {biancang}、{zhongjing} | 论文、权重、代码都有 |",
-            f"| 做中医问诊 | {medchatzh} | 还有配套问诊数据 |",
-            f"| 舌诊、四诊 | {shizhen} | 多模态，数据和权重都开 |",
-            f"| 自己接着训 | {chattcm}、{shennong} | 预训练或指令数据是公开的 |",
-            f"| 电脑比较一般 | {xinghe} | 9B，有 GGUF |",
-            f"| 做对比实验 | {ladder}、{linglan} | 任务说得比较清楚；更多在[数据集](#数据集) |",
-            "| 写相关工作 | 近两年的 scoping review | 先翻[综述](#综述)，别从单篇模型论文起 |",
-            "| 找公开课 | [学习资料](#学习资料) | 高校公开课和系列讲座，只收可核验的一手链接 |",
-            "| 找导师 | [导师](wiki/People.md) | 完整名单按高校、产业、医院和地区排列 |",
-            "| 找指南、标准、药典、医保目录等 | [专家资料](wiki/Expert.md) | 临床规范、标准、药典、医保、名方、古籍、人才、科研、民族医药、药材产业 |",
-            "",
-            "同名不一定是同一个东西。「仲景」至少有 ZhongJingGPT 和 AAAI 那条 CMtMedQA；TCM-Eval 也不止一套。说不清时看 [Getting Started](wiki/Getting-Started.md)。",
-            "",
-        ]
+    papers = [x for k, *_ in PAPER_SPECS for x in buckets.get(k, [])]
     return [
-        "## Start here",
-        "",
-        f"Only about {n_open} TCM checkpoints are actually public; they are under [Open models](#open-models). Hospital and company releases in the news usually ship no weights, so they make poor experimental baselines.",
-        "",
-        "Recent work has expanded into multimodal models, agents, and clinical reasoning evaluation. Compare examination knowledge, syndrome classification, and prescription tasks separately; TCM-Ladder, LingLanMedBench, and MTCMB offer complementary evaluation resources.",
-        "",
-        "| If you want to… | Try | Note |",
-        "| --- | --- | --- |",
-        f"| Get a model running | {biancang}, {zhongjing} | Paper, weights, and code |",
-        f"| Build TCM inquiry | {medchatzh} | Comes with consult dialogues |",
-        f"| Tongue / four diagnoses | {shizhen} | Multimodal; weights and data are public |",
-        f"| Train further | {chattcm}, {shennong} | Pretrain or instruction data is released |",
-        f"| Stay small | {xinghe} | 9B, GGUF available |",
-        f"| Run a comparison | {ladder}, {linglan} | Tasks are spelled out; more under [Datasets](#datasets) |",
-        "| Write related work | Recent scoping reviews | Skim [Surveys](#surveys) before individual model papers |",
-        "| Find an open course | [Learning Materials](#learning-materials) | University courses and lecture series; first-hand links only |",
-        "| Find a supervisor | [Supervisors](wiki/People.md) | Full list by university, industry, hospital, and region |",
-        "| Find guidelines, standards, pharmacopoeia, insurance lists | [Expert refs](wiki/Expert.md) | Clinical norms, standards, ChP, insurance, formulas, texts, talent, research, ethnic medicine, herbs |",
-        "",
-        "Same name does not mean the same project. ZhongJingGPT is not the AAAI CMtMedQA line, and more than one benchmark is called TCM-Eval. [Getting Started](wiki/Getting-Started.md) if that is confusing.",
-        "",
+        newest(x for x in buckets.get("model_tcm", []) if is_open_weights(x)),
+        newest(x for x in papers if first_link(x.get("links", {}), CODE_LINK_KEYS)),
+        newest(x for x in buckets.get("dataset", []) if x.get("access") or x.get("version")),
+        newest(x for x in catalog_index(buckets).values() if "更正" in x.get("links", {})),
     ]
+
+
+def quick_table(rows: list[dict], mode: int, lang: str = "zh") -> list[str]:
+    """Build a narrow, searchable table without nested details or duplicate URLs."""
+    zh = lang == "zh"
+    headers = ["| 年份 | 资料 | 直接打开 |", "| Year | Resource | Open |"]
+    lines = [headers[0 if zh else 1], "| --- | --- | --- |"]
+    for entry in rows:
+        links = entry.get("links") or {}
+        targets = []
+        seen = set()
+
+        def put_link(cn, en, url):
+            if url and url not in seen:
+                seen.add(url)
+                targets.append(f"[{cn if zh else en}](<{url}>)")
+
+        if mode == 0:
+            put_link("模型", "Model", weight_url(entry))
+        if mode in (0, 1):
+            put_link("代码", "Code", first_link(links, CODE_LINK_KEYS))
+            put_link("数据", "Data", first_link(links, ("数据", "数据集", "预训练数据", "Dataset", "Data", "HF")))
+        if mode == 2:
+            put_link("记录", "Record", first_link(links, ("发布页", "数据集", "网站", "数据", "DOI", "HF"))
+                     or next(iter(links.values()), None))
+        put_link("论文" if mode != 2 else "出处", "Paper" if mode != 2 else "Source",
+                 first_link(links, ("正式发表", "论文", "DOI", "Paper", "arXiv")))
+        put_link("更正", "Correction", links.get("更正"))
+        name = display_name(entry, lang).replace("|", "\\|").replace("\n", " ")
+        if mode == 2:
+            version = entry.get("version")
+            access = entry.get("access")
+            if version:
+                name += f" · {version}"
+            if access:
+                name += f" · {ACCESS_HINTS.get(access, '核对发布页') if zh else access}"
+        lines.append(f"| {year_of(entry)} | {name} | {' · '.join(targets)} |")
+    return lines + [""]
+
+
+ACCESS_HINTS = {
+    "open": "公开记录", "restricted": "访问受限", "check-provider": "核对发布页",
+    "public-files": "有公开文件", "login-required": "需登录", "embargoed": "暂未开放",
+    "institutional-or-licensed": "机构或授权", "campus-or-vpn": "校园访问",
+    "licensed-data-product": "授权使用", "metadata-and-examples": "说明与示例",
+    "public-source-downloads": "公开下载", "public-reading": "在线阅读",
+    "public-files-with-documented-ethics-gaps": "注意伦理限制", "public-pdf-text": "公开文本",
+    "digital-images-per-item-terms": "逐件核权", "catalog-public-fulltext-unverified": "可查目录",
+    "public-image-index": "公开图像目录", "public-portal": "公开入口",
+}
+
+
+def build_quick_find(buckets: dict[str, list[dict]]) -> str:
+    sections = [
+        ("中医模型与权重", "模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。"),
+        ("附代码的研究", "按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。"),
+        ("数据版本与访问", "这里只列记录过版本或获取条件的数据。开放浏览和允许再分发需要分别确认。"),
+        ("原文与更正", "引用论文或复用表格前，请先对照期刊更正。已经撤稿的记录不进入此表。"),
+    ]
+    lines = ["# 研究资料速查 · Quick lookup", "",
+             "用浏览器页内查找（Ctrl + F 或 ⌘ + F）搜索项目名。按资源已有链接归类，各表可有重叠。", ""]
+    for mode, (group, (title, hint)) in enumerate(zip(quick_sets(buckets), sections)):
+        lines += [f"## {title}（{len(group)}）", "", hint, ""]
+        lines += quick_table(group, mode)
+    return render_catalog_page(lines)
+
+
+def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> list[str]:
+    zh = lang == "zh"
+    def t(cn, en):
+        return cn if zh else en
+
+    n = count_pack(buckets)
+    quick = quick_sets(buckets)
+    def jump(index, cn, en):
+        return f"[{t(cn, en)} {len(quick[index])}](wiki/QuickFind.md#catalog-topic-{index+1})"
+
+    paths = [
+        (t("查论文", "Research"), f"[{t('论文与工具', 'Papers and tools')} {n['papers']}](wiki/Papers.md) · "
+         f"[{t('综述', 'Surveys')} {n['surveys']}](wiki/Surveys.md) · " + jump(1, "附代码", "With code"), "papers"),
+        (t("找数据", "Datasets"), f"[{t('完整目录', 'All datasets')} {n['datasets']}](wiki/Datasets.md) · "
+         + jump(2, "版本与访问", "Versions and access"), "datasets"),
+        (t("选模型", "Models"), f"[{t('模型与产品', 'Models and products')} {n['models']}](wiki/Models.md) · "
+         + jump(0, "中医权重入口", "TCM checkpoints"), "models"),
+        (t("做评测", "Evaluation"), f"[{t('评测集', 'Benchmarks')}](wiki/Benchmarks.md#catalog-topic-1) · "
+         f"[{t('评测论文', 'Evaluation papers')}](wiki/Benchmarks.md#catalog-topic-2)", "benchmarks"),
+        (t("找导师", "People"), f"[{t('按地区与机构', 'By region and institution')} {n['people']}](wiki/People.md) · "
+         f"[{t('专家与规范', 'Experts and standards')}](wiki/Expert.md)", "people"),
+        (t("学中医", "Learn"), f"[{t('公开课', 'Courses')} {n['courses']}](wiki/Courses.md) · "
+         f"[{t('入门指南', 'Getting started')}](wiki/Getting-Started.md)", "materials"),
+        (t("追踪进展", "Updates"), f"[{t('专利', 'Patents')} {n['patents']}](wiki/Patents.md) · "
+         f"[{t('新闻', 'News')} {n['news']}](wiki/News.md) · " + jump(3, "期刊更正", "Corrections"), "news"),
+    ]
+    lines = [t("| 目标 | GitHub 目录 | 官网 |", "| Task | GitHub collections | Website |"),
+             "| --- | --- | --- |"]
+    for label, links, path in paths:
+        site = f"[{t('筛选', 'Browse')}]({portal}/{path}/)"
+        if path == "news":
+            site = f"[{t('专利', 'Patents')}]({portal}/patents/) · [{t('新闻', 'News')}]({portal}/news/)"
+        lines.append(f"| **{label}** | {links} | {site} |")
+    lines.extend(["", t("分类有交叉。网站独立更新，部分详情需登录。下载前请核对原发布方的许可。",
+                         "Collections overlap. The website updates separately and some details require sign-in. Check each source license before reuse."), ""])
+    index = catalog_index(buckets)
+    lines.extend([t("## 从研究任务入手", "## Start with a research task"), "",
+                  t("| 想做什么 | 模型或基准 | 代码和来源 |", "| Task | Model or benchmark | Code and sources |"),
+                  "| --- | --- | --- |"])
+    for key, cn, en in [
+        ("biancang", "运行文本模型", "Run a text model"),
+        ("medchatzh", "研究多轮问诊", "Explore consultations"),
+        ("shizhengpt", "分析图像与四诊信号", "Study images and signals"),
+        ("lingdan-v2", "比较推理训练阶段", "Compare training stages"),
+        ("tcm-ladder", "评测多模态问答", "Evaluate multimodal QA"),
+    ]:
+        entry = index.get(key)
+        if not entry:
+            continue
+        links = entry.get("links") or {}
+        refs = []
+        for keys, label in [(("正式发表", "DOI", "论文"), t("论文", "Paper")),
+                            (CODE_LINK_KEYS, t("代码", "Code")),
+                            (("HF", "数据集", "预训练数据"), t("数据", "Data")),
+                            (("榜单",), t("榜单", "Scores"))]:
+            url = first_link(links, keys)
+            if url:
+                refs.append(f"[{label}]({url})")
+        name = display_name(entry, lang).replace("|", "\\|")
+        weight = weight_url(entry)
+        if weight:
+            name = f"[{name}]({weight})"
+        lines.append(f"| {t(cn, en)} | {name} | {' · '.join(refs)} |")
+    return lines + [""]
 
 
 def model_table(entries: list[dict], lang: str) -> list[str]:
@@ -879,14 +947,14 @@ def build_model_section(buckets: dict[str, list[dict]], lang: str) -> list[str]:
 
     title = "## 开源模型" if lang == "zh" else "## Open models"
     hint = (
-        "上面是起步用的。要翻全部能下的权重，或只有论文/产品、通用中文医疗底座、闭源产品和日韩汉方/韩医，点开即可。"
+        "按发布形式分组。模型卡、权重、代码和训练数据的使用条件可能不同。"
         if lang == "zh"
         else "The table above is a shortlist. Expand the folds for public checkpoints, paper-only models, general Chinese medical bases, closed products, and Kampo/Korean-medicine work."
     )
     lines = [title, "", hint, ""]
     if open_tcm:
         summary = (
-            f"能下载的权重，共 {len(open_tcm)} 个"
+            f"有权重入口的模型，共 {len(open_tcm)} 个"
             if lang == "zh"
             else f"Public weights ({len(open_tcm)})"
         )
@@ -1379,7 +1447,7 @@ def build_expert_section(experts: list[dict], lang: str, all_items: list[dict] |
 
 def render_catalog_page(lines: list[str]) -> str:
     """Build in-page navigation for both topic sections and annual lists."""
-    navigation = "[分类总览](Home.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)"
+    navigation = "[分类总览](Home.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)"
     sections = [(i, re.sub(r"（[0-9]+）$", "", line[3:]))
                 for i, line in enumerate(lines) if line.startswith("## ")]
     yearly = not sections
@@ -1571,53 +1639,38 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
     if lang == "en":
         items = [apply_i18n(i, i18n_en) for i in items]
     buckets = classify_items(items)
-    n = count_pack(buckets)
-    n['experts'] = len(buckets.get('expert') or []) + sum(len(v) for v in related_news_by_expert_section(items).values())
-
-    if lang == "zh":
-        header = [
-            "# 🔥 开源中医模型、数据、论文、专利",
-            "",
-            lang_switcher("zh"),
-            "",
-            badges(),
-            "",
-            f"开源中医模型、数据、论文、专利精选，也带一点相关中文医疗。"
-            f"现在大概有 {n['news']} 条新闻、{n['models']} 个模型、{n['surveys']} 篇综述、"
-            f"{n['patents']} 件专利、{n['datasets']} 个数据集、{n['papers']} 篇方法论文、"
-            f"{n['courses']} 门公开课、[{n['experts']} 条专家资料](wiki/Expert.md)，以及 [{n['people']} 位中医药人工智能导师](wiki/People.md)。[欢迎补条目](CONTRIBUTING.md)。",
-            "",
-            f"[项目页]({portal}) · [中文项目页]({PORTAL_ZH}) · [Wiki](wiki/Home.md) · [主页]({SITE_ZH})",
-            "",
-        ]
-    else:
-        header = [
-            "# 🔥 Open TCM Models, Data, Papers, and Patents",
-            "",
-            lang_switcher("en"),
-            "",
-            badges(),
-            "",
-            f"Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. "
-            f"Right now: {n['news']} news items, {n['models']} models, {n['surveys']} surveys, "
-            f"{n['patents']} patents, {n['datasets']} datasets, {n['papers']} method papers, "
-            f"{n['courses']} open courses, [{n['experts']} expert references](wiki/Expert.md), and [{n['people']} TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).",
-            "",
-            f"[Project page]({portal}) · [Chinese catalog]({PORTAL_ZH}) · [Wiki](wiki/Home.md) · [Homepage]({SITE_EN})",
-            "",
-        ]
-
-    lines = header
-    lines += takeaway_block(buckets, lang)
-    lines += build_person_section(buckets.get("person") or [], lang)
-    lines += build_model_section(buckets, lang)
-    lines += build_news_section(buckets["news"], lang)
-    lines += build_expert_section(buckets.get("expert") or [], lang, items)
-    lines += build_survey_section(buckets["survey"], lang)
-    lines += build_patent_section(buckets["patent"], lang)
-    lines += build_paper_section(buckets, lang)
-    lines += build_dataset_section(buckets["dataset"], lang)
-    lines += build_course_section(buckets.get("course") or [], lang)
+    zh = lang == "zh"
+    portal = portal.rstrip("/")
+    total = len(catalog_index(buckets))
+    day = meta.get("updated_at", "")
+    lines = [
+        "# 中医药 AI 研究资料库 · Awesome TCM LLM" if zh else "# Traditional Chinese Medicine & AI · Awesome TCM LLM",
+        "",
+        ("中文 · [English](README_EN.md)" if zh else "[中文](README.md) · English") +
+        (f" ｜ [站内搜索]({portal}/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)"
+         if zh else f" ｜ [Search]({portal}/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)"),
+        "",
+        (f"**{total:,} 条资料** · 更新于 {day} · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json)"
+         if zh else f"**{total:,} entries** · Updated {day} · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json)"),
+        "",
+    ]
+    lines += reading_paths(buckets, lang, portal)
+    lines.extend(["## 分栏精选与历史记录" if zh else "## Browse collections and earlier releases", ""])
+    for section in (
+        build_model_section(buckets, lang),
+        build_paper_section(buckets, lang),
+        build_dataset_section(buckets["dataset"], lang),
+        build_survey_section(buckets["survey"], lang),
+        build_person_section(buckets.get("person") or [], lang),
+        build_course_section(buckets.get("course") or [], lang),
+        build_expert_section(buckets.get("expert") or [], lang, items),
+        build_patent_section(buckets["patent"], lang),
+        build_news_section(buckets["news"], lang),
+    ):
+        if section:
+            heading = section[0].removeprefix("## ").strip()
+            anchor = heading.lower().replace(" ", "-")
+            lines += [f'<a name="{anchor}"></a>'] + fold(heading, section[1:])
     lines += footer(lang, portal)
     return "\n".join(lines).rstrip() + "\n"
 
@@ -1861,6 +1914,7 @@ def build_wiki_courses(buckets: dict[str, list[dict]]) -> str:
 def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> None:
     WIKI_DIR.mkdir(exist_ok=True)
     mapping = {
+        "QuickFind.md": build_quick_find(buckets),
         "Models.md": build_wiki_models(buckets),
         "Datasets.md": build_wiki_datasets(buckets),
         "Benchmarks.md": build_wiki_benchmarks(buckets),
@@ -1898,7 +1952,7 @@ def main() -> None:
     write_wiki_generated(classify_items(zh_items), zh_items)
     msg = (
         f"Wrote {README_ZH.relative_to(ROOT)}, {README_EN.relative_to(ROOT)}, "
-        f"{CATALOG_JSON.relative_to(ROOT)}, and 10 catalog pages under wiki/ "
+        f"{CATALOG_JSON.relative_to(ROOT)}, and 11 catalog pages under wiki/ "
         f"({len(payload['items'])} items; i18n_en={len(i18n_en)})"
     )
     print(msg)

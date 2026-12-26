@@ -56,5 +56,25 @@ class PaperIdentityTests(unittest.TestCase):
             self.assertEqual(self.errors(self.paper, other), [])
 
 
+
+class QuickFindTests(unittest.TestCase):
+    def test_quick_lists_do_not_count_archives_or_aliases(self):
+        paper = dict(id="p", type="resource", year=2026, name="A | B", tags=["paper"],
+                     links={"代码":"https://example.org/src", "更正":"https://doi.org/10.1000/erratum"})
+        items = [paper, dict(paper, id="old", same_publication_as="p"),
+                 dict(paper, id="withdrawn", status="archived")]
+        groups = build_readme.quick_sets(build_readme.classify_items(items))
+        self.assertEqual(groups, [[], [paper], [], [paper]])
+        table = build_readme.quick_table(groups[1], 1)
+        self.assertIn(r"A \| B", table[2])
+        self.assertEqual(table[2].count("https://example.org/src"), 1)
+
+    def test_dataset_and_checkpoint_links_do_not_mix(self):
+        dataset = dict(id="d", type="dataset", name="D", year=2026, version="V3",
+                       links={"HF":"https://huggingface.co/datasets/example/D"})
+        groups = build_readme.quick_sets({"dataset":[dataset], "model_tcm":[dataset]})
+        self.assertEqual(groups, [[], [], [dataset], []])
+        self.assertIn("V3", build_readme.quick_table(groups[2], 2)[2])
+
 if __name__ == "__main__":
     unittest.main()
