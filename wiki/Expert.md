@@ -1,6 +1,6 @@
 # 专家资料
 
-共 93 条（其中 type: expert 84 条；另将已在新闻栏收录的相关正式文件按类交叉列出，不重复建档）。按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业排列。由 scripts/build_readme.py 生成，勿手改。README 专家资料栏只保留概述和数量。
+共 97 条（其中 type: expert 88 条；另将已在新闻栏收录的相关正式文件按类交叉列出，不重复建档）。按临床规范、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业排列。由 scripts/build_readme.py 生成，勿手改。README 专家资料栏只保留概述和数量。
 
 ## 临床规范
 
@@ -96,7 +96,7 @@
 
 ## 科研与项目
 
-25 条。
+27 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
 - **国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南征求意见** (2026) — 国家中医药管理局主责的国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南（征求意见稿）于2026年12月初在国家科技管理信息系统公共服务平台公开征求意见，相关高校科研通知页面（中国科学技术大学2026-12-01）可核验公开公示渠道与征求意见要求。此前目录未收录。 [[中国科学技术大学通知](http://jcyx.ustc.edu.cn/2026/1202/c27507a761486/page.htm)]
@@ -110,9 +110,11 @@
 - **《国家中医药管理局重点实验室管理办法》** (2025) — 国家中医药管理局印发《国家中医药管理局重点实验室管理办法》（国中医药科技函〔2024〕249号，成文2024年11月22日，官网发布2025年2月13日），为落实《中医药振兴发展重大工程实施方案》、加强中医药科技创新体系建设而制定。国家中医药管理局官网可打开通知，办法全文以附件 docx 提供。此前目录未收录。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-02-13/35839.html)]
 - **国家重点研发计划“中医药现代化”重点专项2025年度项目建议征集通知** (2025) — 国家中医药管理局科技司印发公开征集国家重点研发计划“中医药现代化”重点专项2025年度项目建议的通知（国中医药科技中医便函〔2025〕15号，成文2025年2月10日，官网2025-02-13发布）。项目建议围绕中医原创理论诠释与创新、经典与经验传承、防治疾病临床价值提升、产业关键技术攻关四大任务。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/gongzuodongtai/2025-02-13/35832.html)]
 - **Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women and the Analysis of Microstructural White Matter Alterations: a Non-inferiority Single-blind Randomized Controlled Trial（NCT06967909）** (2025) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06967909，登记/启动时间 2025.01.01），研究主题为“Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women a… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06967909)]
+- **卫生健康行业人工智能应用场景参考指引** (2024) — 中医药部分列举中药审方、病案质控和名医学术传承等任务，可供设计应用调研清单。具体项目的效果需另查评估报告。 [[链接](https://www.nhc.gov.cn/guihuaxxs/c100133/202411/3dee425b8dc34f739d63483c4e5c334c/files/1733227133524_47343.pdf)]
 - **国家中医药管理局关于印发《中医药科技成果登记管理办法（修订）》的通知** (2024) — 国家中医药管理局于2024年5月27日印发修订后的《中医药科技成果登记管理办法》，规范中医药科研成果登记范围、审核流程、信息共享与转化应用。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2024-05-27/34152.html)]
 - **Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled Trial（NCT05799586）** (2023) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05799586，登记/启动时间 2023.08.01），研究主题为“Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled T… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT05799586)]
 - **Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advanced Colorectal Cancer Who Failed to Receive Multi-line Treatment（NCT05897749）** (2023) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05897749，登记/启动时间 2023.06.16），研究主题为“Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advan… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT05897749)]
+- **广岛大学汉方舌诊教学研究计划** (2022) — 研究计划以专家标记和舌像训练教学系统。日期采用公告所列的研究许可日期，材料没有发布可下载的病例数据或完成后的模型。 [[链接](https://med.ethics-system.hiroshima-u.ac.jp/rinri/publish_document.aspx?ID=2375)]
 - **The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis（NCT06173882）** (2022) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06173882，登记/启动时间 2022.08.01），研究主题为“The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06173882)]
 - **The Construction of Precision Medicine in Chinese Medicine（NCT04434924）** (2020) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT04434924，登记/启动时间 2020.06.24），研究主题为“The Construction of Precision Medicine in Chinese Medicine”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04434924)]
 - **The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial（NCT03091634）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03091634，登记/启动时间 2017.05.06），研究主题为“The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a M… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03091634)]
@@ -126,13 +128,15 @@
 
 ## 民族医药与国际化
 
-6 条。
+8 条。
 
 - **国家中医药管理局与古巴公共卫生部签署传统医药领域合作谅解备忘录** (2026) — 国家中医药管理局国际合作司工作动态，官网发布时间2026-12-18 18:23。2026年12月15日，国家中医药管理局副局长黄璐琦与古巴公共卫生部副部长胡利奥·格拉在古巴哈瓦那共同签署《中华人民共和国国家中医药管理局与古巴共和国公共卫生部关于传统医药领域合作的谅解备忘录》。 [[国家中医药管理局](http://www.natcm.gov.cn/guohesi/gongzuodongtai/2026-12-18/39416.html)]
 - **国家中医药管理局关于十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号）：促进中医药及少数民族医药规范发展** (2026) — 国家中医药管理局2026年12月15日公开发布对十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号），系统介绍少数民族医药特色品种与优势病种科研专项资助、传承创新中心建设以及院内制剂备案与调剂使用等规范发展举措。 [[国家中医药管理局](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39355.html)]
 - **WHO传统医学战略与技术咨询组（STAG-TCIM）证据与监管会议** (2026) — 世界卫生组织官网2026年12月7日发布消息，WHO传统、补充和整合医学战略与技术咨询组（STAG-TCIM）于2026年12月2日在土耳其安塔利亚召开会议，为落实《WHO全球传统医学战略（2025—2034）》提供指导；会议有来自14个国家的16名专家参加。 [[WHO](https://www.who.int/news/item/07-12-2026-traditional-medicine-experts-chart-path-for-stronger-evidence-and-regulation-at-who-advisory-meeting)]
 - **《藏医疾病分类与代码》（GB/T 46946-2025）国家标准外文版正式发布** (2026) — 2026年10月18日，在2026世界传统医药大会传统医药标准论坛上，由青海省牵头编译的《藏医疾病分类与代码》（GB/T 46946-2025）国家标准外文版正式在京发布。作为我国首个民族医药领域国家标准外文版，该标准依托百部藏医经典古籍，系统规范3036条藏医疾病术语的英文命名与释义，并精准对标世界卫生组织 ICD-11 国际编码体系。 [[青海日报](https://epaper.tibet3.com/qhrb/html/202610/23/content_289029.html)]
 - **第二届《四部医典》暨曼唐研究国际学术研讨会在拉萨举办（藏医药国际交流）** (2026) — 新华社拉萨2026年8月20日电：第二届《四部医典》暨曼唐研究国际学术研讨会在西藏拉萨举办，来自中国、英国、德国、奥地利、蒙古国及尼泊尔等国200余名专家学者围绕藏医药历史溯源、理论体系、80幅曼唐非遗载体与活态传承开展国际研讨。新华网一手报道页面可打开。此前目录未收录。 [[新华网](https://www.news.cn/20260820/2b201830689f4499a7e59acdd3342932/c.html)]
+- **韩医健康人群核心生理指标白皮书** (2026) — 白皮书依据约 1.3 万名健康成人的资料整理问卷、仪器测量和标准流程。发布方限制转载与商用，白皮书公开不代表个体数据开放。 [[链接](https://kiom.re.kr/gallery.es?act=view&b_list_cnt=8&bid=0003&list_no=1707&mid=a10204000000&nPage=1&vlist_no_npage=0)]
+- **世界卫生组织与国际电信联盟的传统医学人工智能技术简报** (2025) — 简报汇集不同地区的应用实例，讨论人工智能怎样支持传统医学的证据整理与政策研究。范围涵盖多个传统医学体系。 [[链接](https://www.who.int/publications/i/item/9789240107663)]
 - **关于加强新时代少数民族医药工作的若干意见（国中医药医政发〔2018〕15号）** (2018) — 十三部门印发《关于加强新时代少数民族医药工作的若干意见》（国中医药医政发〔2018〕15号，成文2018年7月12日），就藏、蒙、维、壮等少数民族医药的服务体系、人才培养、科技创新与产业发展提出政策要求。中国政府网可打开全文。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5429167.htm)]
 
 ## 药材与产业

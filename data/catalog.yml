@@ -34962,3 +34962,178 @@ items:
     代码: https://github.com/gstaryu/LingYi
   status: published
   verified_at: '2026-12-26'
+- id: news-cacms-yuxin-tcm-pilot-review
+  name: 中医药人工智能中试基地讨论病案质控与名医传承
+  type: news
+  year: 2026
+  date: 2026.11.07
+  venue: 中国中医科学院
+  orgs:
+  - 中国中医科学院
+  summary_zh: 据中国中医科学院报道，双方在 11 月 5 日讨论了病案质控、辅助诊断、中药审方和名医传承的建设进度，以及数据分散和标准不统一带来的困难。
+  tags:
+  - industry
+  - clinical
+  - ai
+  links:
+    链接: https://www.cacms.ac.cn/news_dynamic/detail/5703.html
+  status: published
+  verified_at: '2026-12-26'
+- id: news-hactcm-metabolic-health-pilot
+  name: 河南中医药大学与豫信电科讨论代谢性疾病智能健康管理项目
+  type: news
+  year: 2026
+  date: 2026.09.20
+  venue: 河南中医药大学医学院
+  orgs:
+  - 河南中医药大学医学院
+  summary_zh: 项目组讨论系统功能、技术支持和场景设计。校方报道记录了建设讨论，尚未给出临床验证数据。
+  tags:
+  - industry
+  - clinical
+  - ai
+  links:
+    链接: https://hnyxy.hactcm.edu.cn/info/1048/36037.htm
+  status: published
+  verified_at: '2026-12-26'
+- id: news-henan-tcm-ai-platform-award
+  name: 河南医疗人工智能行业平台与场景示范项目公布中标结果
+  type: news
+  year: 2026
+  date: 2026.05.20
+  venue: 河南省公共资源交易中心
+  orgs:
+  - 河南省公共资源交易中心
+  summary_zh: 招标范围涵盖中医药垂直模型、专题数据集与场景验证。二标段由河南智能医学科技牵头的联合体中标，建设期为三年。项目验收仍需后续材料核对。
+  tags:
+  - industry
+  - dataset
+  - ai
+  links:
+    链接: https://hnsggzyjy.henan.gov.cn/jyxx/002001/002001006/20260520/95c0c08f-f949-4e39-ae0c-97f69149c9a3.html
+    招标范围: https://hnsggzyjy.henan.gov.cn/jyxx/002001/002001001/20260417/74ec8a44-c10e-4f5e-bd3e-d8fbeae3157f.html
+  status: published
+  verified_at: '2026-12-26'
+- id: news-cmu-tcm-ai-chatbot-teaching
+  name: 中医教学聊天机器人怎样用教材回答问题
+  type: news
+  year: 2026
+  date: 2026.11.17
+  venue: 中國醫藥大學
+  orgs:
+  - 中國醫藥大學
+  summary_zh: 课程团队把教材建成可检索的知识库，用于英语授课中的术语学习和考试练习。首版已用于中医概论课程。
+  tags:
+  - rag
+  - education
+  - llm
+  links:
+    链接: https://www.cmu.edu.tw/news_detail.php?id=6306
+  status: published
+  verified_at: '2026-12-26'
+- id: news-cmuh-prescription-visualization
+  name: 医院介绍中药处方剂量换算与可视化系统
+  type: news
+  year: 2021
+  date: 2021.05.11
+  venue: 中國醫藥大學附設醫院
+  orgs:
+  - 中國醫藥大學附設醫院
+  summary_zh: 医院介绍如何利用药品许可资料建立成分和剂量数据库，用于处方信息核对和可视化。该报道未提供独立验证结果。
+  tags:
+  - prescription
+  - product
+  - history
+  links:
+    链接: https://cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=7306
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-who-itu-ai-traditional-2025
+  name: 世界卫生组织与国际电信联盟的传统医学人工智能技术简报
+  type: expert
+  year: 2025
+  date: 2025.07.11
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  summary_zh: 简报汇集不同地区的应用实例，讨论人工智能怎样支持传统医学的证据整理与政策研究。范围涵盖多个传统医学体系。
+  tags:
+  - ai
+  - policy
+  - international
+  links:
+    链接: https://www.who.int/publications/i/item/9789240107663
+  section: 民族医药与国际化
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-kiom-healthy-biomarker-report
+  name: 韩医健康人群核心生理指标白皮书
+  type: expert
+  year: 2026
+  date: 2026.02.13
+  venue: 韩国韩医学研究院
+  orgs:
+  - 韩国韩医学研究院
+  summary_zh: 白皮书依据约 1.3 万名健康成人的资料整理问卷、仪器测量和标准流程。发布方限制转载与商用，白皮书公开不代表个体数据开放。
+  tags:
+  - east-asian-tm
+  - multimodal
+  - ai
+  links:
+    链接: https://kiom.re.kr/gallery.es?act=view&b_list_cnt=8&bid=0003&list_no=1707&mid=a10204000000&nPage=1&vlist_no_npage=0
+  section: 民族医药与国际化
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-hiroshima-kampo-tongue-education
+  name: 广岛大学汉方舌诊教学研究计划
+  type: expert
+  year: 2022
+  date: 2022.10.31
+  venue: 广岛大学
+  orgs:
+  - 广岛大学
+  summary_zh: 研究计划以专家标记和舌像训练教学系统。日期采用公告所列的研究许可日期，材料没有发布可下载的病例数据或完成后的模型。
+  tags:
+  - east-asian-tm
+  - multimodal
+  - education
+  links:
+    链接: https://med.ethics-system.hiroshima-u.ac.jp/rinri/publish_document.aspx?ID=2375
+  section: 科研与项目
+  status: published
+  verified_at: '2026-12-26'
+- id: expert-nhc-ai-health-scenarios-2024
+  name: 卫生健康行业人工智能应用场景参考指引
+  type: expert
+  year: 2024
+  date: '2024.11'
+  venue: 国家卫生健康委
+  orgs:
+  - 国家卫生健康委
+  summary_zh: 中医药部分列举中药审方、病案质控和名医学术传承等任务，可供设计应用调研清单。具体项目的效果需另查评估报告。
+  tags:
+  - ai
+  - policy
+  - clinical
+  links:
+    链接: https://www.nhc.gov.cn/guihuaxxs/c100133/202411/3dee425b8dc34f739d63483c4e5c334c/files/1733227133524_47343.pdf
+  section: 科研与项目
+  status: published
+  verified_at: '2026-12-26'
+- id: pat-cn120579560b
+  name: 基于大语言模型的中医古籍症状标准化处理方法
+  type: patent
+  year: 2025
+  date: 2025.10.21
+  venue: CN120579560B
+  orgs:
+  - 成都中医药大学
+  summary_zh: 先用规则和语言模型拆分复合症状，再按多种相似度匹配标准词库。与黑龙江中医药大学同类申请的公开号不同，检索时请以编号区分。
+  tags:
+  - patent
+  - llm
+  - extract
+  links:
+    专利: https://patents.google.com/patent/CN120579560B/zh
+  status: published
+  verified_at: '2026-12-26'

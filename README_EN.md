@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 156 news items, 125 models, 201 surveys, 108 patents, 225 datasets, 612 method papers, 192 open courses, [93 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 225 datasets, 612 method papers, 192 open courses, [97 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -303,7 +303,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 ## News
 
-Full list of 156 items is on [Wiki · News](wiki/News.md); latest 5 below.
+Full list of 161 items is on [Wiki · News](wiki/News.md); latest 5 below.
 
 - [2026.12.21] Xinhua reported on Dec 21, 2026 that traditional medicine experts from Lancang-Mekong countries convened in Phnom Penh to advance regional collaboration and exchange of traditional… [[Link](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
 - [2026.12.20] Xinhua reported on Dec 20, 2026 that over 30 years since 1996, 17 Chinese medical teams have supported acupuncture services at Katutura Hospital in Namibia. [[Link](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]
@@ -313,7 +313,7 @@ Full list of 156 items is on [Wiki · News](wiki/News.md); latest 5 below.
 
 ## Expert references
 
-The full list of 93 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
+The full list of 97 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
 
 | Category | Count |
 | --- | ---: |
@@ -324,8 +324,8 @@ The full list of 93 items (including selected News entries cross-listed here) is
 | Classic formulas & preparations | 6 |
 | Ancient texts & cases | 4 |
 | Inheritance & talent | 6 |
-| Research & programs | 25 |
-| Ethnic medicine & international | 6 |
+| Research & programs | 27 |
+| Ethnic medicine & international | 8 |
 | Materia medica & industry | 5 |
 
 ## Surveys
@@ -340,7 +340,7 @@ Full list of 201 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 
 ## Patents
 
-TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide. Full list of 108 patents is on [Wiki · Patents](wiki/Patents.md); latest 5 below.
+TCM LLM, knowledge-graph, RAG, inquiry, and prescription-recommendation system patents worldwide. Full list of 109 patents is on [Wiki · Patents](wiki/Patents.md); latest 5 below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** Patent by Peking University and Beijing Boya Quanjian Intelligent Computing Technology Co., Ltd. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123219506A*] **面向中医问答的分层知识检索与依据增强生成方法和系统** Lanzhou University application (published 4 Dec 2026): hierarchical knowledge retrieval and evidence-enhanced generation for TCM question answering. [Lanzhou University] [[Publication](https://patents.google.com/patent/CN123219506A/zh)]

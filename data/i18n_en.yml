@@ -6548,3 +6548,33 @@ repo-opencv-tongue:
 repo-gstaryu-lingyi:
   name_en: LingYi multi-agent prototype
   summary_en: The project separates interview, pattern assessment, formula and herb roles and adds a rule check. Clinical performance was not verified.
+news-cacms-yuxin-tcm-pilot-review:
+  name_en: CACMS and Yuxin discuss TCM AI pilot applications
+  summary_en: The November meeting covered record review, decision support, prescription checks and transmission of expert knowledge, with particular attention to fragmented data and standards.
+news-hactcm-metabolic-health-pilot:
+  name_en: Henan University of Chinese Medicine discusses a metabolic health pilot
+  summary_en: The teams discussed system functions, implementation and technical support for a TCM health management project. The report gives no clinical validation results.
+news-henan-tcm-ai-platform-award:
+  name_en: Henan announces awards for a medical AI platform and demonstration project
+  summary_en: The second lot covers sector models, datasets and scenario validation. A consortium led by Henan Intelligent Medical Technology won the award with a three-year construction period.
+news-cmu-tcm-ai-chatbot-teaching:
+  name_en: China Medical University introduces a textbook-grounded TCM chatbot
+  summary_en: A chatbot retrieves textbook passages to support terminology practice and exam preparation in an English-medium introductory course.
+news-cmuh-prescription-visualization:
+  name_en: Hospital report on visualizing Chinese medicine prescriptions
+  summary_en: A hospital report describes prescription visualization using a database of formulations and quantities derived from licensed product records. Independent evaluation is not reported.
+expert-who-itu-ai-traditional-2025:
+  name_en: Mapping AI applications in traditional medicine
+  summary_en: The WHO and ITU brief surveys regional examples of AI in traditional medicine and discusses evidence use and policy decisions across different traditions.
+expert-kiom-healthy-biomarker-report:
+  name_en: KIOM white paper on reference measures for healthy adults
+  summary_en: KIOM describes surveys, instrument measurements and standard procedures based on about 13,000 adults. Redistribution and commercial use are restricted. Individual data access is not implied.
+expert-hiroshima-kampo-tongue-education:
+  name_en: Hiroshima University study plan for teaching Kampo tongue assessment
+  summary_en: The protocol describes a teaching system based on tongue images and expert assessments. The date refers to study approval. The notice does not release case data or a finished model.
+expert-nhc-ai-health-scenarios-2024:
+  name_en: Reference guide to AI use cases in health care
+  summary_en: The TCM sections describe tasks such as prescription review, record checks and preservation of expert knowledge. Use the document to identify use cases and seek separate evaluation reports.
+pat-cn120579560b:
+  name_en: Normalizing symptom terms in classical Chinese medicine texts with an LLM
+  summary_en: The patent describes separating compound symptom expressions before matching them against a controlled vocabulary. The publication number distinguishes it from similarly titled applications.
