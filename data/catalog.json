@@ -1366,13 +1366,14 @@
       "name": "TCM-3CEval",
       "year": 2026,
       "venue": "Communications Medicine",
-      "summary_zh": "研究用 450 个评测项目比较 8 种模型，并邀请中医药研究生参与对照。分别检查基础知识、经典理解和临床决策，也测试改变选项顺序后的回答是否一致。",
+      "summary_zh": "研究用 450 个评测项目比较 8 种模型，并邀请中医药研究生参与对照。分别检查基础知识、经典理解和临床决策，也测试改变选项顺序后的回答是否一致。 引用期刊版时请按 Huang 等 8 位作者署名，Research Square 初稿列 Xu 等 4 人。",
       "tags": [
         "benchmark"
       ],
       "links": {
-        "论文": "https://arxiv.org/abs/2503.07041",
         "正式发表": "https://doi.org/10.1038/s43856-026-01631-5",
+        "arXiv": "https://arxiv.org/abs/2503.07041",
+        "Research Square v1": "https://doi.org/10.21203/rs.3.rs-6267002/v1",
         "校方报道": "https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392112/",
         "评测": "https://medbench.opencompass.org.cn/track",
@@ -1380,12 +1381,44 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.1038/s43856-026-01631-5",
       "related_ids": [
         "ds-tcm-3c",
         "person-tang-wenchao",
         "tcm-5ceval"
+      ],
+      "paper_title": "A triaxial benchmark for assessing responses from large language models in traditional Chinese medicine",
+      "authors": [
+        "Tianai Huang",
+        "Lu Lu",
+        "Jiayuan Chen",
+        "Lihao Liu",
+        "Junjun He",
+        "Yuping Zhao",
+        "Wenchao Tang",
+        "Jie Xu"
+      ],
+      "first_author": "Tianai Huang",
+      "volume": "6",
+      "article_number": "404",
+      "preprints": [
+        {
+          "host": "Research Square",
+          "doi": "10.21203/rs.3.rs-6267002/v1",
+          "title": "TCM-3CEval: A Triaxial Benchmark for Assessing Responses From Large Language Models in Traditional Chinese Medicine",
+          "authors": [
+            "Jie Xu",
+            "Tianai Huang",
+            "Lu Lu",
+            "Jiayuan Chen"
+          ],
+          "version": "1",
+          "date": "2025-05-12",
+          "relation": "is-preprint-of",
+          "source": "https://api.crossref.org/works/10.21203/rs.3.rs-6267002/v1",
+          "target": "10.1038/s43856-026-01631-5"
+        }
       ]
     },
     {

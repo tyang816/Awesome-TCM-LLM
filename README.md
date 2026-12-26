@@ -28,7 +28,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 
 以 Baichuan-7B 为基础，先用中医书籍继续预训练，再用医疗对话指令微调，最后用真实问诊对话评估回答。
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) · [BibTeX](data/citations/medchatzh.bib) · [代码](https://github.com/tyang816/MedChatZH) · [问诊数据](https://huggingface.co/datasets/tyang816/MedChatZH) · [模型权重](https://huggingface.co/tyang816/MedChatZH) · [主站解读（需登录）](https://tcmlm.cn/items/medchatzh/)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) · [BibTeX](data/citations/medchatzh.bib) · [RIS](data/citations/medchatzh.ris) · [代码](https://github.com/tyang816/MedChatZH) · [问诊数据](https://huggingface.co/datasets/tyang816/MedChatZH) · [模型权重](https://huggingface.co/tyang816/MedChatZH) · [主站解读（需登录）](https://tcmlm.cn/items/medchatzh/)
 
 作者在项目中注明仅限非商业研究。Hugging Face 标注为 Apache-2.0，使用前请向作者确认。
 

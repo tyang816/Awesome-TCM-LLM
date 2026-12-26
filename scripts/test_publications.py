@@ -259,9 +259,19 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn("MedChatZH", first.splitlines()[0])
             self.assertIn(f"[{paper['paper_title']}](https://doi.org/10.1016/j.compbiomed.2024.108290)", first)
             self.assertIn("[BibTeX](data/citations/medchatzh.bib)", first)
+            self.assertIn("[RIS](data/citations/medchatzh.ris)", first)
             self.assertIn("https://tcmlm.cn/items/medchatzh/", first)
             for key in ("PubMed", "代码", "数据集", "模型"):
                 self.assertIn(paper["links"][key], first)
+        ris = (root / "data/citations/medchatzh.ris").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(ris[0], "TY  - JOUR")
+        self.assertEqual(ris[-1], "ER  -")
+        names = [s[6:].split(", ", 1) for s in ris if s.startswith("AU  - ")]
+        self.assertEqual([given + " " + family for family, given in names], paper["authors"])
+        for tag, key in [("TI", "paper_title"), ("JO", "venue"), ("PY", "year"),
+                         ("VL", "volume"), ("SP", "article_number"), ("DO", "doi")]:
+            self.assertIn(f"{tag}  - {paper[key]}", ris)
+        self.assertIn("UR  - " + paper["links"]["论文"], ris)
         citation = (root / "data/citations/medchatzh.bib").read_text(encoding="utf-8")
         self.assertIn(" and ".join(paper["authors"]), " ".join(citation.split()))
         self.assertIn(paper["paper_title"], citation.replace("{", "").replace("}", ""))

@@ -124,7 +124,7 @@ tcm-llm-acu-eval:
   summary_en: Real-case evaluation of 7 general LLMs vs licensed acupuncturists on SDT, point selection, needling, and herbs (*npj Digital Medicine*).
   name_en: TCM LLM acupuncture clinical evaluation
 tcm-3ceval:
-  summary_en: The study compares eight models on 450 items and includes a graduate student comparison. It covers foundational knowledge, classical texts, clinical decisions and consistency across option orders.
+  summary_en: The study compares eight models on 450 items and includes a graduate student comparison. It covers foundational knowledge, classical texts, clinical decisions and consistency across option orders. Cite Huang and seven co-authors for the journal article. The Research Square preprint lists Xu and three co-authors.
 tcm-5ceval:
   summary_en: This preprint extends TCM-3CEval with materia medica and non-drug therapies. Five rotations per single-choice question test the effect of option order.
 tcm-best4sdt:

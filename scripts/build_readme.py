@@ -1251,6 +1251,7 @@ def consultation_paper(entry: dict, lang: str, portal: str = DEFAULT_PORTAL) -> 
     labels = ("代码", "问诊数据", "模型权重") if zh else ("Code", "Dialogue data", "Weights")
     resources = [f"[PubMed]({links['PubMed']})"]
     resources.append("[BibTeX](data/citations/medchatzh.bib)")
+    resources.append("[RIS](data/citations/medchatzh.ris)")
     resources.extend(f"[{label}]({links[key]})" for label, key in zip(labels, ("代码", "数据集", "模型")))
     notes = "主站解读（需登录）" if zh else "Research notes (sign-in)"
     resources.append(f"[{notes}]({portal.rstrip('/')}/items/medchatzh/)")
