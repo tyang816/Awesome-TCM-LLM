@@ -12733,21 +12733,27 @@
       "type": "dataset",
       "year": 2026,
       "section": "中药组方 / 提取物",
-      "summary_zh": "药用植物基原鉴定图像数据，DataCite 标题写明用于 Baize Traditional Chinese Medicine，包含生境、原植物和药用部位图像，以及依据中国药典、中国植物志和恩格勒系统的中文与拉丁文鉴定信息。",
+      "summary_zh": "资料将植物生境、原植物及药用部位照片与中文名、拉丁名和分类信息对应起来。V2 为受限访问，影像权利归拍摄者及所属机构，使用前需获得授权。",
       "tags": [
         "herbal",
         "multimodal",
         "identification"
       ],
       "links": {
-        "数据集": "https://doi.org/10.57760/sciencedb.41638"
+        "数据集": "https://doi.org/10.57760/sciencedb.41638",
+        "说明": "https://www.scidb.cn/detail?dataSetId=3a1fa6c3dfac429484a7d645d16953e7"
       },
       "status": "published",
-      "verified_at": "2026-10-21",
+      "verified_at": "2026-12-26",
       "venue": "Science Data Bank",
       "orgs": [
         "Hu Haoyu"
-      ]
+      ],
+      "title_zh": "白泽中医药基原鉴定图像数据集",
+      "access": "restricted",
+      "version": "V2",
+      "doi": "10.57760/sciencedb.41638",
+      "license_note": "Restricted access. Permission required from rights holders."
     },
     {
       "id": "evaluating-large-language",
@@ -47265,6 +47271,77 @@
       "license_note": "CC BY 4.0 (edition). Original images have separate terms.",
       "concept_doi": "10.5281/zenodo.25646716",
       "year_basis": "转录文本版本发布年份"
+    },
+    {
+      "id": "ds-sciencedb-tcm-lexicon",
+      "name": "Traditional Chinese medicine vocabulary",
+      "type": "dataset",
+      "year": 2024,
+      "venue": "Science Data Bank",
+      "section": "公开资料整理",
+      "title_zh": "中医专业词汇自定义词典",
+      "summary_zh": "发布者将中医术语整理成自定义词典，用来提高模型处理专业词汇时的权重。可对照自己的分词和检索词表检查漏词。登记许可为 ODC-BY。",
+      "tags": [
+        "nlp",
+        "glossary",
+        "dataset"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.14758"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.57760/sciencedb.14758",
+      "version": "V1",
+      "access": "open",
+      "license_note": "ODC-BY"
+    },
+    {
+      "id": "ds-heilongjiang-medicinal-crop-area",
+      "name": "Dataset of Traditional Chinese Medicine Planting Area in Heilongjiang Province (1957-1983)",
+      "type": "dataset",
+      "year": 2023,
+      "venue": "Science Data Bank",
+      "section": "公开资料整理",
+      "title_zh": "黑龙江中药材种植面积历史数据（1957–1983）",
+      "summary_zh": "这张历史统计表记录黑龙江省中药材种植面积，覆盖三江平原、松嫩平原和大兴安岭等地。可用于研究种植规模的历史变化，不能据此估算当前产量。",
+      "tags": [
+        "herbal",
+        "historical-data"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.iga.00564"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.57760/sciencedb.iga.00564",
+      "version": "V1",
+      "access": "open",
+      "license_note": "cc-by-4.0"
+    },
+    {
+      "id": "ds-heilongjiang-medicinal-plants",
+      "name": "List, Function, and Composition Dataset of Main Varieties of Traditional Chinese Medicine in Heilongjiang Province (1979-1984)",
+      "type": "dataset",
+      "year": 2023,
+      "venue": "Science Data Bank",
+      "section": "公开资料整理",
+      "title_zh": "黑龙江主要中药材品种与别名表（1979–1984）",
+      "summary_zh": "表中把植物名、药名、别名、学名和科属放在一起，另列分布、多度和主要成分。适合比对地方药名与学名，引用前需核对现行分类。",
+      "tags": [
+        "herbal",
+        "glossary",
+        "historical-data"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.iga.00566"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.57760/sciencedb.iga.00566",
+      "version": "V1",
+      "access": "open",
+      "license_note": "cc-by-4.0"
     }
   ]
 }

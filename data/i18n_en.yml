@@ -1769,7 +1769,7 @@ ds-chm-315:
 ds-herbpairiam:
   summary_en: Data and model artifacts for attributing adverse-reaction signals to components of multi-component Kampo medicines, with a zip archive and README on Zenodo.
 ds-baize-botanical-images:
-  summary_en: Medicinal-plant origin images for Baize Traditional Chinese Medicine, covering habitats, original plants, and medicinal parts, with Chinese and Latin identification based on the Chinese Pharmacopoeia, Flora of China, and the Engler system.
+  summary_en: The V2 release links habitat, plant and medicinal-part images to Chinese and Latin names and taxonomy. Access is restricted. The photographers and their institutions retain rights to the images and require authorization for use.
 evaluating-large-language:
   summary_en: The authors tested GPT-4o, GPT-5, DeepSeek-V3, and DeepSeek-R1 under six prompts for literature retrieval in CNKI, Wanfang, PubMed, and Embase on psoriasis, COVID-19, and type 2 diabetes; the deduplicated gold-standard set contained 182 records (50, 74, and 58).
 development-llm-based-cpx:
@@ -6773,3 +6773,12 @@ ds-chiba-myakugaku-shuyo:
 ds-chiba-myakuketsu-kanryaku:
   name_en: Myakuketsu kanryaku (Myakuyaku kanryaku) — A Japanese Guide to Pulse Diagnosis, 1680
   summary_en: The 1680 guide combines Chinese characters and katakana. The edition preserves the catalog and opening titles and locates both sides of an inserted slip. The AI-assisted transcription has not been fully proofread. Scans are separate.
+ds-sciencedb-tcm-lexicon:
+  name_en: Traditional Chinese medicine vocabulary
+  summary_en: A domain dictionary designed to give Chinese medicine terms greater weight during modeling. It offers a reference for checking vocabulary coverage in tokenization or search. The record lists ODC-BY.
+ds-heilongjiang-medicinal-crop-area:
+  name_en: Dataset of Traditional Chinese Medicine Planting Area in Heilongjiang Province (1957-1983)
+  summary_en: This historical table records medicinal crop acreage in Heilongjiang from 1957 to 1983, covering regions including the Sanjiang and Songnen plains. The figures describe historical acreage only.
+ds-heilongjiang-medicinal-plants:
+  name_en: List, Function, and Composition Dataset of Main Varieties of Traditional Chinese Medicine in Heilongjiang Province (1979-1984)
+  summary_en: A historical inventory linking local plant names, medicinal names, synonyms and taxonomy to distribution, abundance and major constituents. Check current taxonomy before reusing mappings.
