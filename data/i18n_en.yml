@@ -501,7 +501,7 @@ tcm-ancient-books:
   summary_en: The project lists nearly 700 transcriptions by number and title. Verify editions and editorial history before citing these texts.
 shizhen-pretrain:
   title_en: TCM-Pretrain-Data-ShizhenGPT
-  summary_en: ShizhenGPT pretraining corpus. The paper reports 15B+ tokens — Stage 1 text 11.92B including 6.3B TCM, and Stage 2 multimodal data of 3.8B tokens in the main text and 3.84B in the appendix.
+  summary_en: The paper reports 11.92B tokens at stage one, including 6.3B TCM tokens. Multimodal stage two is given as 3.8B in the text and 3.84B in the appendix. All 61 listed paths and Git blob IDs match the mirror.
 sylvanl-pretrain:
   summary_en: High-quality TCM pretraining dataset from non-Internet sources (~1GB; clinical cases, classics, encyclopedia), 99% simplified Chinese.
 classical-tcm-canon:
@@ -542,7 +542,7 @@ ds-tcm-tongue:
   summary_en: The split is 5,594 training, 572 validation and 553 test images. Both repositories mention 21 classes but enumerate 20 labels numbered 0–19. The last two names, xinfeiao and xinfeitu, appear in opposite orders. Verify the mapping before reuse. The journal mentions academic use of annotations.
 ds-tcm-vision:
   title_en: TCM-Vision-Benchmark
-  summary_en: TCM vision benchmark (herb recognition / inspection, ~7k items).
+  summary_en: The ShizhenGPT visual benchmark covers herbs, tongue images, eyes and other tasks. The introduction says seven sections. Eight table rows sum to 7,204 samples before any cross-task deduplication. All four file IDs match the mirror.
 ds-tcmbench:
   summary_en: Three levels and 13 subtasks. The project links sample questions, code and files for explanation scoring with BARTScore, BERTScore and SKScore. Access to the complete question bank is unconfirmed.
 ds-tcmeval-sdt:
@@ -1178,7 +1178,8 @@ hist-2018-constitution-identification-:
 hist-2020-artificial-intelligence-in-t:
   summary_en: 'Historical anchor: Artificial intelligence in tongue diagnosis: Using deep convolutional neural network for r.'
 hist-2021-automatic-construction-of-ch:
-  summary_en: 'Historical anchor: Automatic Construction of Chinese Herbal Prescriptions From Tongue Images Using CNNs and A.'
+  summary_en: The study pairs tongue images with prescription records and adds an auxiliary topic task for herb prediction. The 2018 preprint was revised. The journal version appears in volume 51 in 2021. Prediction scores do not measure clinical outcomes.
+  name_en: Automatic Construction of Chinese Herbal Prescriptions From Tongue Images Using CNNs and Auxiliary Latent Therapy Topics
 hist-2022-deep-learning-multi-label-to:
   summary_en: 'Historical anchor: Deep Learning Multi-label Tongue Image Analysis and Its Application in a Population Underg.'
 hist-2022-research-and-application-of-:
@@ -1798,7 +1799,7 @@ ds-sciencedb-tcm-case-gen:
 ds-tcmefo:
   summary_en: Formal ontology for traditional Chinese medicine efficacy, providing a hierarchical computable framework over concepts, relations, and herbal-medicine instances.
 ds-chm-315:
-  summary_en: Fine-grained Chinese herbal-medicine image set with 315 categories and 126,000 images, 400 images per category.
+  summary_en: CHM-315 reports 400 images for each of 315 classes, or 126,000 images. Version 1 lists 35 files. A file can contain multiple classes.
 ds-herbpairiam:
   summary_en: Data and model artifacts for attributing adverse-reaction signals to components of multi-component Kampo medicines, with a zip archive and README on Zenodo.
 ds-baize-botanical-images:
@@ -6490,7 +6491,7 @@ paper-pmid-38857077:
   summary_en: The authors augment a knowledge graph with neighboring entities to study interpretable decision support for tinnitus.
 paper-pmid-38698802:
   name_en: 'NB-TCM-CHM: Image dataset of the Chinese herbal medicine fruits and its application in classification through deep learning'
-  summary_en: This data paper describes expert annotation and classification of medicinal fruits, including 3,384 web images in 20 categories. Check image rights before reuse.
+  summary_en: The data paper describes 3,384 web images and 400 pharmacy photos of 20 medicinal fruit classes. Dataset v2 appeared in 2023 and the article in 2024.
 paper-pmid-38221564:
   name_en: Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine
   summary_en: The authors formulate Chinese medicine diagnosis as text generation and incorporate graph knowledge into a Transformer.
@@ -8267,7 +8268,7 @@ person-mu-xiaohong:
   - Beijing University of Chinese Medicine
 hf-tcmp-plant-resnet:
   name_en: Medicinal plant image classification · 300-class ResNet
-  summary_en: The two 300-class image classifiers have identical weight identifiers. One provides preprocessing settings and the other model code. The demo uses a separate checkpoint whose equivalence is unconfirmed.
+  summary_en: Both model listings point to the same weight file. The demo loads a different checkpoint, resizes the short edge to 256 and uses a 224-pixel centre crop for 300-way ResNet-50 classification. Loaded parameters have not been compared.
 hf-cmll-zhongjing-13b-merged:
   name_en: ZhongjingGPT1 13B merged release by CMLL
   summary_en: The gated CMLL repository lists 15 weight shards. CMLM also lists a similarly named adapter. Equivalence has not been established.
@@ -8860,4 +8861,124 @@ ds-kyoto-rb00000578:
   name_en: Konzan Gotō Sensei ōfuku shokan · Kyoto transcription
   title_en: Konzan Gotō Sensei ōfuku shokan · Kyoto transcription
   summary_en: Letters and short essays by Gotō Konzan and correspondents preserve reading marks and red comments. Separate quoted classics from later annotation.
+  orgs_en: []
+paper-pmid-43162197:
+  name_en: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
+  title_en: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
+  summary_en: The review compares knowledge graphs from historical texts, clinical record mining and the measurement of acupuncture techniques. Point selection and motion measurement are separate tasks.
+  orgs_en: []
+paper-pmid-36484197:
+  name_en: Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure
+  title_en: Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure
+  summary_en: The authors use partial orders to visualise how historical acupuncture entries on dementia in older adults relate to each other.
+  orgs_en: []
+paper-pmid-40518792:
+  name_en: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
+  title_en: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
+  summary_en: The fifth edition of Zhonghua Yidian supplied 43 stroke cases from 18 historical books. The study describes 462 knowledge elements and 315 semantic associations.
+  orgs_en: []
+paper-pmid-41059207:
+  name_en: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
+  title_en: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
+  summary_en: Researchers extracted mineral medicine records from 56 Chinese and Japanese texts dating from 219 to 1863. The corpus supports comparisons across regions and periods.
+  orgs_en: []
+paper-pmid-40634310:
+  name_en: 'TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition'
+  title_en: 'TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition'
+  summary_en: TCMP-300 contains 52,089 images across 300 medicinal plant classes. Model filtering and human review followed web collection. The authors report 89.64% accuracy in their validation.
+  orgs_en: []
+paper-pmid-39799240:
+  name_en: Chinese herbal medicine recognition network based on knowledge distillation and cross-attention
+  title_en: Chinese herbal medicine recognition network based on knowledge distillation and cross-attention
+  summary_en: ShuffleCANet combines knowledge distillation and cross-attention. The authors report 98.8% accuracy and F1 on 20 NB-TCM-CHM classes. Check how web and pharmacy images were split.
+  orgs_en: []
+paper-pmid-34926737:
+  name_en: Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network
+  title_en: Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network
+  summary_en: This data paper documents the collection, labelling and augmentation of medicinal blossom images for segmentation and classification. Count originals separately from augmented copies.
+  orgs_en: []
+paper-pmid-41281319:
+  name_en: AI-powered recognition of Chinese medicinal herbs with semantic structure modeling and gradient-guided enhancement
+  title_en: AI-powered recognition of Chinese medicinal herbs with semantic structure modeling and gradient-guided enhancement
+  summary_en: A Swin Transformer model incorporates graph structure and multiscale features. The authors report 90.32% accuracy on TCMP-300 and evaluate a separate 1,872-image collection.
+  orgs_en: []
+paper-pmid-39678011:
+  name_en: A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification
+  title_en: A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification
+  summary_en: The study addresses microscopic images of medicinal materials. Segment recombination balances classes, while attention at two depths targets small, blurred or incomplete structures.
+  orgs_en: []
+paper-pmid-39109414:
+  name_en: Identification of Euphorbiae pekinensis Radix and its counterfeit and adulterated products based on DNA barcode, UPLC-Q-TOF-MS, UPLC fingerprint, and chemometrics
+  title_en: Identification of Euphorbiae pekinensis Radix and its counterfeit and adulterated products based on DNA barcode, UPLC-Q-TOF-MS, UPLC fingerprint, and chemometrics
+  summary_en: The study compares Euphorbiae pekinensis Radix with lookalikes using several sources of evidence, including identity barcodes. Check how each material was authenticated.
+  orgs_en: []
+paper-pmid-37653027:
+  name_en: Identification of growth years for Puerariae Thomsonii Radix based on hyperspectral imaging technology and deep learning algorithm
+  title_en: Identification of growth years for Puerariae Thomsonii Radix based on hyperspectral imaging technology and deep learning algorithm
+  summary_en: Hyperspectral images and convolutional models are compared with conventional classifiers for estimating the growth year of Puerariae Thomsonii Radix.
+  orgs_en: []
+paper-pmid-37757527:
+  name_en: A global profiling strategy for identification of the total constituents in Chinese herbal medicine based on online comprehensive two-dimensional liquid chromatography-quadrupole time-of-flight mass spectrometry combined with intelligentized chemical classification guidance
+  title_en: A global profiling strategy for identification of the total constituents in Chinese herbal medicine based on online comprehensive two-dimensional liquid chromatography-quadrupole time-of-flight mass spectrometry combined with intelligentized chemical classification guidance
+  summary_en: This paper uses mass spectrometry to catalogue candidate constituents in complex Chinese patent medicines. Its unit of analysis is a chemical signal.
+  orgs_en: []
+paper-pmid-38482055:
+  name_en: Feasibility study on the introduction of Micro-CT technology for the identification of Radix Bupleuri and its adulterants
+  title_en: Feasibility study on the introduction of Micro-CT technology for the identification of Radix Bupleuri and its adulterants
+  summary_en: Micro-CT and three-dimensional reconstruction reveal internal features of Bupleurum roots and lookalikes for ResNeXt classification. Count specimens, slices and reconstructions separately.
+  orgs_en: []
+paper-pmid-38737973:
+  name_en: 'Application of PLS-NN model based on mid-infrared spectroscopy in the origin identification of Cornus officinalis '
+  title_en: 'Application of PLS-NN model based on mid-infrared spectroscopy in the origin identification of Cornus officinalis '
+  summary_en: A neural network combined with partial least squares distinguishes 11 origins of Cornus officinalis from mid-infrared spectra. The paper reports 91.9% accuracy.
+  orgs_en: []
+paper-pmid-27258404:
+  name_en: Chinese Herbal Medicine Image Recognition and Retrieval by Convolutional Neural Network
+  title_en: Chinese Herbal Medicine Image Recognition and Retrieval by Convolutional Neural Network
+  summary_en: The study uses convolutional features for both image recognition and retrieval under cluttered backgrounds. Compare class predictions with the ranking of similar images.
+  orgs_en: []
+paper-pmid-34243140:
+  name_en: Identification of different bran-fried Atractylodis Rhizoma and prediction of atractylodin content based on multivariate data mining combined with intelligent color recognition and near-infrared spectroscopy
+  title_en: Identification of different bran-fried Atractylodis Rhizoma and prediction of atractylodin content based on multivariate data mining combined with intelligent color recognition and near-infrared spectroscopy
+  summary_en: The authors compare colour and near-infrared features in processed Atractylodis Rhizoma. Processing classification and constituent estimation are evaluated separately.
+  orgs_en: []
+paper-pmid-33513692:
+  name_en: FPGA Implementation for Odor Identification with Depthwise Separable Convolutional Neural Network
+  title_en: FPGA Implementation for Odor Identification with Depthwise Separable Convolutional Neural Network
+  summary_en: A lightweight electronic-nose classifier is implemented on an FPGA. The authors compare simulated and hardware performance using a medicinal herb odour dataset.
+  orgs_en: []
+paper-pmid-35996250:
+  name_en: Identification of the Origin, Authenticity and Quality of Panax Japonicus Based on a Multistrategy Platform
+  title_en: Identification of the Origin, Authenticity and Quality of Panax Japonicus Based on a Multistrategy Platform
+  summary_en: Chromatographic fingerprints and statistical analyses are used to study the origin, authenticity and quality of Panax japonicus. Each task uses a different label.
+  orgs_en: []
+paper-pmid-15762473:
+  name_en: Identification of official rhubarb samples based on NIR spectra and neural networks
+  title_en: Identification of official rhubarb samples based on NIR spectra and neural networks
+  summary_en: An early near-infrared and neural network study distinguishes 52 rhubarb and comparison samples. It illustrates the use of spectral signals for classification.
+  orgs_en: []
+ds-nb-tcm-chm:
+  name_en: NB-TCM-CHM
+  title_en: NB-TCM-CHM
+  summary_en: Two sources cover the same 20 categories of medicinal fruits. Compare 3,384 web images with 400 smartphone photos from a pharmacy to test changes in capture conditions.
+  orgs_en: []
+ds-chm-figshare-31136233:
+  name_en: Image dataset of toxic Chinese herbal medicines
+  title_en: Image dataset of toxic Chinese herbal medicines
+  summary_en: A collection of web images organised by category. Figshare v2 lists one archive. The separate 39-class plant subset and its split belong to a downstream experiment.
+  orgs_en: []
+tool-chm39-attention:
+  name_en: CHM-39 · lightweight attention benchmark
+  title_en: CHM-39 · lightweight attention benchmark
+  summary_en: The study selected 39 plant classes and used 1,981 training, 634 validation and 636 test images. Metrics from twelve runs and bootstrap intervals let readers assess whether gains were reproducible.
+  orgs_en: []
+paper-herb-attention-2018:
+  name_en: Chinese Herbal Recognition based on Competitive Attentional Fusion of Multi-hierarchies Pyramid Features
+  title_en: Chinese Herbal Recognition based on Competitive Attentional Fusion of Multi-hierarchies Pyramid Features
+  summary_en: This early preprint combines multilevel image features using competitive attention. The authors describe a planned dataset release. Access remains unverified. A later study has an expanded byline.
+  orgs_en: []
+paper-herb-apn-2021:
+  name_en: Multiple Attentional Pyramid Networks for Chinese Herbal Recognition
+  title_en: Multiple Attentional Pyramid Networks for Chinese Herbal Recognition
+  summary_en: The model uses attention across feature scales and spatial locations. The 2020 preprint corresponds to the 2021 article in Pattern Recognition, volume 110.
   orgs_en: []

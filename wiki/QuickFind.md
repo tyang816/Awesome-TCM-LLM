@@ -71,7 +71,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（62）
+## 附代码的研究（63）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -110,6 +110,7 @@
 | 2026 | TCMI-F-6D | [代码](<https://github.com/123adf-dev/TCMI-F-6D-Benchmark>) · [论文](<https://doi.org/10.3389/frai.2026.1780967>) |
 | 2026 | MLLM-Enhanced Region-Aware Bidirectional Evidence-Based Model for Tongue Diagnosis | [代码](<https://github.com/NJU-MedAI-Lab/CycleTCM>) · [论文](<https://doi.org/10.1007/978-3-032-38098-2_44>) |
 | 2026 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
+| 2026 | CHM-39 · lightweight attention benchmark | [代码](<https://github.com/shaozigang/tcm-39class-yolo-lta>) · [论文](<https://doi.org/10.5281/zenodo.22153695>) |
 | 2026 | SC-DHG | [代码](<https://github.com/wudachui3215-glitch/SC-DHG>) · [数据](<https://doi.org/10.5281/zenodo.21438148>) |
 | 2026 | UniTCM | [代码](<https://doi.org/10.5281/zenodo.21711675>) |
 | 2026 | 吴鞠通温病技能 | [代码](<https://github.com/jangviktor-web/wujutong>) |
@@ -142,7 +143,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（367）
+## 数据版本与访问（369）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -171,6 +172,7 @@
 | 2026 | 千叶大学藏《伤寒金匮药方分量考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25426538>) |
 | 2026 | 中国省级中医药卫生资源面板数据 · 文件受限 | [记录](<https://doi.org/10.5281/zenodo.23266115>) |
 | 2026 | CHM-315 · v1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.32745123>) |
+| 2026 | 有毒中药图像分类资料 · 2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.31136233.v2>) |
 | 2026 | 中医药智慧数字图书馆 · 可查目录 | [记录](<https://tsg.cintcm.cn/>) |
 | 2026 | 数字中医校书郎（CMETA） · 需登录 | [记录](<https://cmeta.lctseng.csie.org/>) |
 | 2026 | 中国哲学书电子化计划·黄帝内经 · 在线阅读 | [记录](<https://ctext.org/huangdi-neijing>) |
@@ -454,6 +456,7 @@
 | 2023 | Huatuo-26M 大规模中文医疗问答 · 90ce6169 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite/tree/90ce61699e90568db82cdce4c4035c6918d70aa6>) · [出处](<https://aclanthology.org/2025.findings-naacl.211/>) |
 | 2023 | ITCM 整合中医药与药效转录组平台 · 文件可见 | [记录](<http://itcm.biotcm.net/>) · [出处](<https://doi.org/10.1093/bib/bbad027>) |
 | 2023 | MedChatZH 中医问诊数据集 · c3ec8b78 · 文件可见 | [记录](<https://huggingface.co/datasets/tyang816/MedChatZH>) · [版本](<https://huggingface.co/datasets/tyang816/MedChatZH/tree/c3ec8b78a39f103e8b608a44d092baea00485769>) |
+| 2023 | 宁波中药果实图像集 NB-TCM-CHM · 2 · 核对发布页 | [记录](<https://doi.org/10.17632/2kjmzjyrmd.2>) · [出处](<https://doi.org/10.1016/j.dib.2024.110405>) |
 | 2023 | 2023 Pharmacist Licensure Examination TCM Track · db2c2184 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track/tree/db2c21846d0eccae8e9c331be3d434099d4e501d>) |
 | 2023 | Polyglot Asian Medicine Knowledge Graph · 可在线查阅 | [记录](<https://kgraph.sg/polyglot/>) · [出处](<https://doi.org/10.1007/978-981-99-8088-8_1>) |
 | 2023 | PromptCBLUE 中文医疗NLP指令化评测 · 仅样本或子集 | [记录](<https://github.com/michael-wzhu/PromptCBLUE>) |

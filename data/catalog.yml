@@ -1005,8 +1005,11 @@ items:
     正式发表: https://aclanthology.org/2026.findings-emnlp.2037/
   type: resource
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   doi: 10.18653/2026.findings-emnlp.2037
+  related_ids:
+  - shizhen-pretrain
+  - ds-tcm-vision
 - id: tcm-llm-acu-eval
   name: TCM LLM针灸诊疗能力评估
   year: 2025
@@ -3896,18 +3899,20 @@ items:
   name: TCM-Pretrain-Data-ShizhenGPT
   section: 原始书籍 / 预训练语料
   title_zh: ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文 3.8B、附录 3.84B）
-  summary_zh: ShizhenGPT 中医预训练语料（论文报告共 15B+ tokens：Stage1 文本 11.92B 含 6.3B 中医语料，Stage2 多模态正文写 3.8B tokens，附录写 3.84B tokens）
+  summary_zh: 时珍大模型的预训练语料分两阶段。第一阶段 119.2 亿个词元，其中中医语料占 63 亿。第二阶段多模态语料正文写 38 亿，附录写 38.4 亿。另一个仓库的 61 个文件路径和标识逐项相同。
   tags:
   - corpus
   - multimodal
   links:
     数据集: https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT
     第三方教材子集: https://huggingface.co/datasets/A1C/TCM_Book_Corpus
+    镜像文件目录: https://huggingface.co/datasets/CarsonnnNN/TCM-Pretrain-Data-ShizhenGPT/tree/dc1082a412208e64cbec3f2da534fbb2b813e74e
+    数据论文: https://arxiv.org/abs/2508.14706
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-12-26'
-  license_note: A1C identifies this as a reformatted subset. Check the source text rights separately.
+  verified_at: '2026-12-27'
+  license_note: A1C identifies this as a reformatted subset. Check the source text rights separately. Both matched listings declare Apache-2.0. File IDs were checked from metadata only. Source material may carry other rights.
   hf_releases:
   - repo: FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT
     revision: db4874ce4e322f47432fe322c558e516c5aad71e
@@ -3922,6 +3927,14 @@ items:
     listing: data-files
   source_revision: db4874ce4e322f47432fe322c558e516c5aad71e
   access: public-files
+  mirror_check:
+    source_revision: db4874ce4e322f47432fe322c558e516c5aad71e
+    mirror: CarsonnnNN/TCM-Pretrain-Data-ShizhenGPT
+    mirror_revision: dc1082a412208e64cbec3f2da534fbb2b813e74e
+    matching_paths_and_blob_ids: 61
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - shizhengpt
 - id: sylvanl-pretrain
   name: Traditional-Chinese-Medicine-Dataset-Pretrain
   summary_zh: 非网络来源高质量中医预训练数据集（约 1GB），含临床案例、名家典籍、医学百科等，99% 简体中文
@@ -4395,13 +4408,16 @@ items:
   name: TCM-Vision-Benchmark
   section: 评测基准
   title_zh: TCM-Vision-Benchmark 中医视觉评测（药材识别/望诊等，约 7k 题）
-  summary_zh: TCM-Vision-Benchmark 中医视觉评测（药材识别/望诊等，约 7k 题）
+  summary_zh: 时珍大模型的视觉评测涵盖药材、舌象、眼部等任务。说明写了 7 个部分，表格实际列出 8 行，样本数相加为 7,204。尚未核对跨任务重复。两个仓库的 4 个文件标识相同。
   tags:
   - benchmark
   - multimodal
   links:
     数据集: https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark
     aunaun 镜像: https://huggingface.co/datasets/aunaun/TCM-Vision
+    镜像文件目录: https://huggingface.co/datasets/aunaun/TCM-Vision/tree/d12c5d7f243b442761c8836c9c86c26b88ef1422
+    统计表: https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark/blob/86871c8fb48f0a678efe839cebe1936ed4dcf495/README.md
+    项目: https://github.com/FreedomIntelligence/ShizhenGPT
   type: dataset
   year: 2025
   status: published
@@ -4425,8 +4441,25 @@ items:
     comparison: same-path-size-and-object-id
     declared_license: apache-2.0
   source_revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
-  license_note: HF metadata for FreedomIntelligence/TCM-Vision-Benchmark lists apache-2.0. Check upstream terms separately.
+  license_note: HF metadata for FreedomIntelligence/TCM-Vision-Benchmark lists apache-2.0. Check upstream terms separately. Both matched listings declare Apache-2.0. File IDs were checked from metadata only. Source material may carry other rights.
   access: public-files
+  mirror_check:
+    source_revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
+    mirror: aunaun/TCM-Vision
+    mirror_revision: d12c5d7f243b442761c8836c9c86c26b88ef1422
+    matching_paths_and_blob_ids: 4
+    reported_rows:
+      TCM Patent: 1119
+      TCM Material: 1020
+      TCM Herb: 1100
+      Tongue: 768
+      Palm: 640
+      Holism: 1011
+      Tuina: 831
+      Eye: 715
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - shizhengpt
 - id: ds-tcmbench
   name: TCMBench
   summary_zh: 包含三个层次、13 个子任务。项目页提供示例和评分代码，另列 BARTScore、BERTScore、SKScore 等指标所需资源。评分资源可查，完整题库的开放情况仍待核对。
@@ -7555,9 +7588,10 @@ items:
   links:
     DOI: https://doi.org/10.1109/tcyb.2019.2909925
     PubMed: https://pubmed.ncbi.nlm.nih.gov/31059462/
-  name: Automatic Construction of Chinese Herbal Prescriptions From Tongue Images Using CNNs and A
+    预印本: https://arxiv.org/abs/1802.02203
+  name: Automatic Construction of Chinese Herbal Prescriptions From Tongue Images Using CNNs and Auxiliary Latent Therapy Topics
   status: published
-  summary_zh: 舌象→方剂端到端生成，引入治法主题辅助损失。
+  summary_zh: 研究将舌图像与历史处方记录配对，用辅助主题帮助模型预测药名。2018 年预印本有多次修订，期刊版编入 2021 年第 51 卷。药名预测无法说明实际疗效。
   tags:
   - history
   - multimodal
@@ -7566,9 +7600,21 @@ items:
   orgs:
   - South China University of Technology
   - Guangdong General Hospital
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   year: 2021
   doi: 10.1109/tcyb.2019.2909925
+  paper_title: Automatic Construction of Chinese Herbal Prescriptions From Tongue Images Using CNNs and Auxiliary Latent Therapy Topics
+  authors:
+  - Yang Hu
+  - Guihua Wen
+  - Huiqiang Liao
+  - Changjun Wang
+  - Dan Dai
+  - Zhiwen Yu
+  first_author: Yang Hu
+  pages: 708-721
+  volume: '51'
+  arxiv_version: 1802.02203v4
 - id: hist-2022-deep-learning-multi-label-to
   links:
     DOI: https://doi.org/10.1155/2022/3384209
@@ -11803,26 +11849,28 @@ items:
   type: dataset
   year: 2026
   section: 中药组方 / 提取物
-  summary_zh: 中药材细粒度图像集，DataCite 说明包含 315 类常用中药、共 126000 张图像，每类 400 张。
+  summary_zh: CHM-315 按类别均衡收集 315 类药材图像，每类 400 张，共 126,000 张。第 1 版列出 35 个文件，文件数和类别数须分开看。
   tags:
   - herbal
   - multimodal
   links:
     数据集: https://doi.org/10.6084/m9.figshare.32745123
     版本 DOI: https://doi.org/10.6084/m9.figshare.32745123.v1
+    文件目录: https://figshare.com/articles/dataset/CHM-315_A_large-scale_and_Class-Blanced_Chinese_Herbal_Medicine_Image_Dataset_for_Deep_Learing-Based_Recognition/32745123
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   venue: figshare
   orgs:
   - Zou, Fuxian
   source_revision: 10.6084/m9.figshare.32745123.v1
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-4.0
   version: v1
   listed_files: 35
+  doi: 10.6084/m9.figshare.32745123.v1
 - id: ds-herbpairiam
   name: HerbPairIAM
   type: dataset
@@ -12632,16 +12680,18 @@ items:
     相关模型: https://huggingface.co/winycg/TCMP_CLS_MODEL
     HF 另版: https://huggingface.co/datasets/anzhulin/tcmp-300
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: public-files
-  license_note: DataCite lists CC BY 4.0 for v1 and v2. The Figshare API returned an empty licence field. Confirm rights for the source images before reuse. The separate anzhulin Hub listing marks CC BY-NC-SA 4.0. File equivalence with Figshare has not been verified.
-  access_checked_at: '2026-12-26'
+  license_note: DataCite lists CC BY 4.0 for v1 and v2. The Figshare API returned an empty licence field. Confirm rights for the source images before reuse. The separate anzhulin Hub listing marks CC BY-NC-SA 4.0. File equivalence with Figshare has not been verified. Both release filenames and byte sizes match. No cross-host file digest was verified.
+  access_checked_at: '2026-12-27'
   repository_revision: aebe5296fadd51e9ee75cc91dfd826f5146e09f1
   revision_url: https://github.com/winycg/TCMP-300/tree/aebe5296fadd51e9ee75cc91dfd826f5146e09f1
   dataset_doi: 10.6084/m9.figshare.29432726.v2
   dataset_version: '2'
   related_ids:
   - hf-tcmp-plant-resnet
+  - paper-pmid-40634310
+  - paper-pmid-41281319
   hf_releases:
   - repo: anzhulin/tcmp-300
     revision: 7613f038f48e3ecc84076913a2f3bcd52599b0f2
@@ -12651,6 +12701,10 @@ items:
     short_label: HF 另版
     declared_license: cc-by-nc-sa-4.0
     equivalence: unconfirmed
+  mirror_check:
+    revision: 7613f038f48e3ecc84076913a2f3bcd52599b0f2
+    matching_names_and_sizes: 2
+    content_verified: false
 - id: ds-tcm-chole-metab
   name: 胆石症中医证候代谢组
   type: dataset
@@ -38145,7 +38199,7 @@ items:
   year: 2024
   venue: Data Brief
   doi: 10.1016/j.dib.2024.110405
-  summary_zh: 数据论文介绍中药果实图像的收集和专家标注。其中一组含 20 类、3,384 张网络图片，复用前需核查图像来源和许可。
+  summary_zh: 论文介绍 NB-TCM-CHM 的 20 类药材果实图像。两个来源分别是 3,384 张网络图与 400 张药房手机照片。数据第 2 版发表于 2023 年，论文编入 2024 年卷期。
   tags:
   - multimodal
   - herbal
@@ -38153,8 +38207,21 @@ items:
   links:
     DOI: https://doi.org/10.1016/j.dib.2024.110405
     Europe PMC: https://europepmc.org/article/MED/38698802
+    数据 v2: https://data.mendeley.com/datasets/2kjmzjyrmd/2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38698802/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  authors:
+  - Dingcheng Tian
+  - Cui Zhou
+  - Yu Wang
+  - Ruyi Zhang
+  - Yudong Yao
+  first_author: Dingcheng Tian
+  volume: '54'
+  article_number: '110405'
+  related_ids:
+  - ds-nb-tcm-chm
 - id: paper-pmid-38221564
   name: Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine
   title_zh: 用知识图谱增强 Transformer 生成中医诊断文本
@@ -40868,11 +40935,13 @@ items:
     Mendeley Data v2: https://data.mendeley.com/datasets/r3z6vp396m/2
     论文: https://doi.org/10.1016/j.dib.2021.107655
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Mendeley Data v2 lists CC BY 4.0. The underlying web images may have separate terms.
   section: 公开资料整理
   access: check-provider
   version: '2'
+  related_ids:
+  - paper-pmid-34926737
 - id: paper-pmid-33611792
   name: 'The Chang Gung Research Database: Multi-institutional real-world data source for traditional Chinese medicine in Taiwan'
   title_zh: 长庚研究数据库能代表哪些中医就诊人群
@@ -49576,7 +49645,7 @@ items:
   license_note: TCMP_CLS_MODEL lists Apache-2.0. The other repository does not specify a licence in its metadata. Verify terms separately for the data, code and weights.
   access: public-weights
   access_checked_at: '2026-12-26'
-  summary_zh: 发布者提供两个 300 类图像分类入口，权重文件标识相同。一个含图像预处理配置，另一个附模型代码。另列项目演示，尚未确认演示与这两份权重完全一致。
+  summary_zh: 两个仓库列出的模型文件标识相同。在线演示加载另一份检查点，先把短边缩放到 256 像素，再从中心裁出 224 像素的正方形，最后用 ResNet-50 区分 300 类植物。尚未比对加载后的参数。
   tags:
   - model
   - herbal
@@ -49587,14 +49656,20 @@ items:
     识别演示: https://huggingface.co/spaces/winycg/TCMPRecognition
     项目说明: https://github.com/winycg/TCMP-300
     配套资料: https://doi.org/10.6084/m9.figshare.29432726.v2
+    演示源码: https://huggingface.co/spaces/winycg/TCMPRecognition/blob/204d8c4fdf8eb75b2456b1ec23b017d059b9d354/app.py
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   related_ids:
   - ds-tcmp-300
   weight_identity:
     file: pytorch_model.bin
     sha256: 125264387a1bb1ea6a624cd4e8e6ca5c65f1ea876827f37624461dcebdcd4414
     basis: Hub LFS metadata
+  demo_revision: 204d8c4fdf8eb75b2456b1ec23b017d059b9d354
+  demo_checkpoint:
+    file: resnet50_best.pth.tar
+    size: 193350313
+    sha256: d8d485bdc46fa2fd2bcd18e419f2fa82198f0d43120fac00194daf727e4cb329
 - id: hf-cmll-zhongjing-13b-merged
   name: 仲景 GPT1 13B · CMLL 合并版
   type: model_hf
@@ -54570,3 +54645,756 @@ items:
   source_canvases: 40
   related_ids:
   - ds-fujikawa-digital
+- id: paper-pmid-43162197
+  name: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
+  paper_title: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
+  type: survey
+  venue: Zhongguo Zhen Jiu
+  year: 2026
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Yijun Hu
+  - Yongjun Chen
+  first_author: Yijun Hu
+  pmid: '43162197'
+  summary_zh: 综述梳理古籍知识图谱、临床记录挖掘和针刺操作量化。阅读时可区分选穴模型的推荐结果与操作过程的测量。
+  volume: '46'
+  tags:
+  - acupuncture
+  - survey
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20250825-k0003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43162197/
+    Europe PMC: https://europepmc.org/article/MED/43162197
+  verified_at: '2026-12-27'
+  status: published
+  issue: '12'
+  pages: 1931-1937
+  doi: 10.13703/j.0255-2930.20250825-k0003
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: paper-pmid-36484197
+  name: Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure
+  paper_title: Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure
+  type: resource
+  venue: Zhongguo Zhen Jiu
+  year: 2022
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - En-Liang Yan
+  - Li-Ming Lu
+  - Chun-Zhi Tang
+  first_author: En-Liang Yan
+  pmid: '36484197'
+  summary_zh: 研究用偏序结构整理古籍中有关老年痴呆的针灸记载，展示条目之间的包含和共现关系，适合研究古籍知识可视化。
+  volume: '42'
+  tags:
+  - history
+  - knowledge-graph
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20210907-0001
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36484197/
+    Europe PMC: https://europepmc.org/article/MED/36484197
+  verified_at: '2026-12-27'
+  status: published
+  issue: '12'
+  pages: 1421-1426
+  doi: 10.13703/j.0255-2930.20210907-0001
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: paper-pmid-40518792
+  name: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
+  paper_title: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
+  type: resource
+  venue: Zhongguo Zhen Jiu
+  year: 2025
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Kunlingzi Wang
+  - Feng Yang
+  - Wenwen Liu
+  - Bingxin Song
+  - Yu Zhang
+  - Xia Liu
+  first_author: Kunlingzi Wang
+  pmid: '40518792'
+  summary_zh: 研究从《中华医典》第五版查到 18 部古籍的 43 条中风针灸医案，拆成 462 个知识单元和 315 个语义关联。检索时需保留原书与出处。
+  volume: '45'
+  tags:
+  - history
+  - knowledge-graph
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20240529-k0004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40518792/
+    Europe PMC: https://europepmc.org/article/MED/40518792
+  verified_at: '2026-12-27'
+  status: published
+  issue: '6'
+  pages: 851-860
+  doi: 10.13703/j.0255-2930.20240529-k0004
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: paper-pmid-41059207
+  name: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
+  paper_title: 'Mineral medicines of the East: an analysis of records in historical Chinese and Japanese medical texts'
+  type: resource
+  venue: Front Pharmacol
+  year: 2025
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Min Dai
+  - Ding Wang
+  first_author: Min Dai
+  pmid: '41059207'
+  summary_zh: 研究从中日两国 56 部历史医籍中提取矿物药记载，年代跨公元 219 至 1863 年。可比较不同地区、时期的药名和共现关系。
+  volume: '16'
+  tags:
+  - history
+  - knowledge-graph
+  - east-asian-tm
+  links:
+    DOI: https://doi.org/10.3389/fphar.2025.1584500
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41059207/
+    Europe PMC: https://europepmc.org/article/MED/41059207
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12498019/
+  verified_at: '2026-12-27'
+  status: published
+  article_number: '1584500'
+  doi: 10.3389/fphar.2025.1584500
+  pmcid: PMC12498019
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+- id: paper-pmid-40634310
+  name: 'TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition'
+  paper_title: 'TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition'
+  type: resource
+  venue: Sci Data
+  year: 2025
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Yanling Zhang
+  - Wanhui Sun
+  - Chuanguang Yang
+  - Libo Huang
+  - Zhulin An
+  - Weilun Feng
+  - Wenjing Tang
+  - Yongjun Xu
+  first_author: Yanling Zhang
+  pmid: '40634310'
+  summary_zh: TCMP-300 收录 300 类药用植物的 52,089 张图像。团队用视觉模型筛选网络图片，再由人工复核。论文在其验证条件下报告 89.64% 分类准确率。
+  volume: '12'
+  tags:
+  - multimodal
+  - herbal
+  - dataset
+  links:
+    DOI: https://doi.org/10.1038/s41597-025-05522-7
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40634310/
+    Europe PMC: https://europepmc.org/article/MED/40634310
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12241305/
+    数据集: https://doi.org/10.6084/m9.figshare.29432726.v2
+  verified_at: '2026-12-27'
+  status: published
+  issue: '1'
+  article_number: '1166'
+  doi: 10.1038/s41597-025-05522-7
+  pmcid: PMC12241305
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+  related_ids:
+  - ds-tcmp-300
+- id: paper-pmid-39799240
+  name: Chinese herbal medicine recognition network based on knowledge distillation and cross-attention
+  paper_title: Chinese herbal medicine recognition network based on knowledge distillation and cross-attention
+  type: resource
+  venue: Sci Rep
+  year: 2025
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Qinggang Hou
+  - Wanshuai Yang
+  - Guizhuang Liu
+  first_author: Qinggang Hou
+  pmid: '39799240'
+  summary_zh: ShuffleCANet 结合知识蒸馏和交叉注意力，在 NB-TCM-CHM 的 20 类药材上评估。作者报告准确率和 F1 均为 98.8%，复核时要确认网络图与实拍图如何划分。
+  volume: '15'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1038/s41598-025-85697-6
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39799240/
+    Europe PMC: https://europepmc.org/article/MED/39799240
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11724962/
+    评测数据: https://data.mendeley.com/datasets/2kjmzjyrmd/2
+  verified_at: '2026-12-27'
+  status: published
+  issue: '1'
+  article_number: '1687'
+  doi: 10.1038/s41598-025-85697-6
+  pmcid: PMC11724962
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Verify image and dataset terms separately.
+  related_ids:
+  - ds-nb-tcm-chm
+- id: paper-pmid-34926737
+  name: Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network
+  paper_title: Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network
+  type: resource
+  venue: Data Brief
+  year: 2021
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Mei-Ling Huang
+  - Yi-Xuan Xu
+  - Yu-Chieh Liao
+  first_author: Mei-Ling Huang
+  pmid: '34926737'
+  summary_zh: 论文介绍药用花卉图像的采集、分类和增强。区分原图与增强样本后，可分别研究花朵分割和类别识别。
+  volume: '39'
+  tags:
+  - multimodal
+  - herbal
+  - dataset
+  links:
+    DOI: https://doi.org/10.1016/j.dib.2021.107655
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34926737/
+    Europe PMC: https://europepmc.org/article/MED/34926737
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC8648792/
+    数据集: https://doi.org/10.17632/r3z6vp396m.2
+  verified_at: '2026-12-27'
+  status: published
+  article_number: '107655'
+  doi: 10.1016/j.dib.2021.107655
+  pmcid: PMC8648792
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+  related_ids:
+  - ds-chinese-medicinal-blossoms
+- id: paper-pmid-41281319
+  name: AI-powered recognition of Chinese medicinal herbs with semantic structure modeling and gradient-guided enhancement
+  paper_title: AI-powered recognition of Chinese medicinal herbs with semantic structure modeling and gradient-guided enhancement
+  type: resource
+  venue: Front Plant Sci
+  year: 2025
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Jiaxing Zou
+  - Ruiwei Liao
+  first_author: Jiaxing Zou
+  pmid: '41281319'
+  summary_zh: 研究在 Swin Transformer 上加入图结构和多尺度特征处理。作者报告 TCMP-300 准确率为 90.32%，另有自建的 1,872 张图片，两个测试集应分开解读。
+  volume: '16'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.3389/fpls.2025.1672394
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41281319/
+    Europe PMC: https://europepmc.org/article/MED/41281319
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12631639/
+    评测数据: https://doi.org/10.6084/m9.figshare.29432726.v2
+  verified_at: '2026-12-27'
+  status: published
+  article_number: '1672394'
+  doi: 10.3389/fpls.2025.1672394
+  pmcid: PMC12631639
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+  related_ids:
+  - ds-tcmp-300
+- id: paper-pmid-39678011
+  name: A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification
+  paper_title: A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification
+  type: resource
+  venue: Front Plant Sci
+  year: 2024
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Xiaoying Zhu
+  - Guangyao Pang
+  - Xi He
+  - Yue Chen
+  - Zhenming Yu
+  first_author: Xiaoying Zhu
+  pmid: '39678011'
+  summary_zh: 研究处理的是中药显微图像。作者用分割和重组来补充样本较少的类别，再结合深浅层注意力识别细小、模糊或不完整的特征。
+  volume: '15'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.3389/fpls.2024.1442968
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39678011/
+    Europe PMC: https://europepmc.org/article/MED/39678011
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11637872/
+  verified_at: '2026-12-27'
+  status: published
+  article_number: '1442968'
+  doi: 10.3389/fpls.2024.1442968
+  pmcid: PMC11637872
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+- id: paper-pmid-39109414
+  name: Identification of Euphorbiae pekinensis Radix and its counterfeit and adulterated products based on DNA barcode, UPLC-Q-TOF-MS, UPLC fingerprint, and chemometrics
+  paper_title: Identification of Euphorbiae pekinensis Radix and its counterfeit and adulterated products based on DNA barcode, UPLC-Q-TOF-MS, UPLC fingerprint, and chemometrics
+  type: resource
+  venue: Biomed Chromatogr
+  year: 2024
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Guangjiao You
+  - Fangjie Hou
+  - Liyun Niu
+  - Shaonan Wang
+  - Lizhi Wang
+  - Lili Sun
+  - Xiaoliang Ren
+  first_author: Guangjiao You
+  pmid: '39109414'
+  summary_zh: 研究比较京大戟及其易混品，结合条形码和多种质量评价信息。复用时先确认各组样品名称和来源是否一致。
+  volume: '38'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1002/bmc.5978
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39109414/
+    Europe PMC: https://europepmc.org/article/MED/39109414
+  verified_at: '2026-12-27'
+  status: published
+  issue: '10'
+  article_number: e5978
+  doi: 10.1002/bmc.5978
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: paper-pmid-37653027
+  name: Identification of growth years for Puerariae Thomsonii Radix based on hyperspectral imaging technology and deep learning algorithm
+  paper_title: Identification of growth years for Puerariae Thomsonii Radix based on hyperspectral imaging technology and deep learning algorithm
+  type: resource
+  venue: Sci Rep
+  year: 2023
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Lei Zhang
+  - Yu Guan
+  - Ni Wang
+  - Fei Ge
+  - Yan Zhang
+  - Yuping Zhao
+  first_author: Lei Zhang
+  pmid: '37653027'
+  summary_zh: 用高光谱图像和卷积网络判断粉葛生长年限，并比较多种传统分类方法。任务标签是年限，和产地、品种识别不同。
+  volume: '13'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1038/s41598-023-40863-6
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37653027/
+    Europe PMC: https://europepmc.org/article/MED/37653027
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10471754/
+  verified_at: '2026-12-27'
+  status: published
+  issue: '1'
+  article_number: '14286'
+  doi: 10.1038/s41598-023-40863-6
+  pmcid: PMC10471754
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+- id: paper-pmid-37757527
+  name: A global profiling strategy for identification of the total constituents in Chinese herbal medicine based on online comprehensive two-dimensional liquid chromatography-quadrupole time-of-flight mass spectrometry combined with intelligentized chemical classification guidance
+  paper_title: A global profiling strategy for identification of the total constituents in Chinese herbal medicine based on online comprehensive two-dimensional liquid chromatography-quadrupole time-of-flight mass spectrometry combined with intelligentized chemical classification guidance
+  type: resource
+  venue: J Chromatogr A
+  year: 2023
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Kunze Du
+  - Tianyu Liu
+  - Wentao Ma
+  - Jiading Guo
+  - Shujing Chen
+  - Jiake Wen
+  - Rui Zhou
+  - Yan Cui
+  - Shuangqi Wang
+  - Li Li
+  - Jin Li
+  - Yanxu Chang
+  first_author: Kunze Du
+  pmid: '37757527'
+  summary_zh: 论文研究复方中成药的成分识别，用质谱信息梳理复杂样品中的候选成分。可用于对照化学数据与药材照片两种鉴别任务。
+  volume: '1710'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1016/j.chroma.2023.464387
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37757527/
+    Europe PMC: https://europepmc.org/article/MED/37757527
+  verified_at: '2026-12-27'
+  status: published
+  article_number: '464387'
+  doi: 10.1016/j.chroma.2023.464387
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: paper-pmid-38482055
+  name: Feasibility study on the introduction of Micro-CT technology for the identification of Radix Bupleuri and its adulterants
+  paper_title: Feasibility study on the introduction of Micro-CT technology for the identification of Radix Bupleuri and its adulterants
+  type: resource
+  venue: Front Pharmacol
+  year: 2024
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Kehong Chen
+  - Gong Chen
+  - Zhelong Zhuang
+  - Shouhua Luo
+  - Jiaming Liu
+  - Guorong Liu
+  first_author: Kehong Chen
+  pmid: '38482055'
+  summary_zh: 研究从显微 CT 图像重建柴胡及易混品的内部结构，再用 ResNeXt 分类。复核时应区分药材样本数、切片数和三维重建数。
+  volume: '15'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.3389/fphar.2024.1347316
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38482055/
+    Europe PMC: https://europepmc.org/article/MED/38482055
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10933125/
+  verified_at: '2026-12-27'
+  status: published
+  article_number: '1347316'
+  doi: 10.3389/fphar.2024.1347316
+  pmcid: PMC10933125
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+- id: paper-pmid-38737973
+  name: 'Application of PLS-NN model based on mid-infrared spectroscopy in the origin identification of Cornus officinalis '
+  paper_title: 'Application of PLS-NN model based on mid-infrared spectroscopy in the origin identification of Cornus officinalis '
+  type: resource
+  venue: RSC Adv
+  year: 2024
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Bing Liu
+  - Junqi Wang
+  - Chaoning Li
+  first_author: Bing Liu
+  pmid: '38737973'
+  summary_zh: 研究用山茱萸的中红外光谱比较 11 个产地，将偏最小二乘和神经网络结合。论文报告产地识别准确率为 91.9%。
+  volume: '14'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1039/d4ra00953c
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38737973/
+    Europe PMC: https://europepmc.org/article/MED/38737973
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11082643/
+  verified_at: '2026-12-27'
+  status: published
+  issue: '22'
+  pages: 15209-15219
+  doi: 10.1039/d4ra00953c
+  pmcid: PMC11082643
+  license_note: Europe PMC lists CC BY-NC for the article. Verify image and dataset terms separately.
+- id: paper-pmid-27258404
+  name: Chinese Herbal Medicine Image Recognition and Retrieval by Convolutional Neural Network
+  paper_title: Chinese Herbal Medicine Image Recognition and Retrieval by Convolutional Neural Network
+  type: resource
+  venue: PLoS One
+  year: 2016
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Xin Sun
+  - Huinan Qian
+  first_author: Xin Sun
+  pmid: '27258404'
+  summary_zh: 研究用卷积网络识别中药图像并检索相似照片，关注背景杂乱和外观相近造成的混淆。可以分别看类别预测和相似图排序。
+  volume: '11'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0156327
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27258404/
+    Europe PMC: https://europepmc.org/article/MED/27258404
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4892594/
+  verified_at: '2026-12-27'
+  status: published
+  issue: '6'
+  article_number: e0156327
+  doi: 10.1371/journal.pone.0156327
+  pmcid: PMC4892594
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+- id: paper-pmid-34243140
+  name: Identification of different bran-fried Atractylodis Rhizoma and prediction of atractylodin content based on multivariate data mining combined with intelligent color recognition and near-infrared spectroscopy
+  paper_title: Identification of different bran-fried Atractylodis Rhizoma and prediction of atractylodin content based on multivariate data mining combined with intelligent color recognition and near-infrared spectroscopy
+  type: resource
+  venue: Spectrochim Acta A Mol Biomol Spectrosc
+  year: 2021
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Lin Lei
+  - Chang Ke
+  - Kunyu Xiao
+  - Linghang Qu
+  - Xiong Lin
+  - Xin Zhan
+  - Jiyuan Tu
+  - Kang Xu
+  - Kang Xu
+  - Yanju Liu
+  first_author: Lin Lei
+  pmid: '34243140'
+  summary_zh: 研究比较麸炒苍术样品的颜色、近红外光谱和成分测量，分别评估加工程度的分类与含量预测。
+  volume: '262'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1016/j.saa.2021.120119
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34243140/
+    Europe PMC: https://europepmc.org/article/MED/34243140
+  verified_at: '2026-12-27'
+  status: published
+  article_number: '120119'
+  doi: 10.1016/j.saa.2021.120119
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: paper-pmid-33513692
+  name: FPGA Implementation for Odor Identification with Depthwise Separable Convolutional Neural Network
+  paper_title: FPGA Implementation for Odor Identification with Depthwise Separable Convolutional Neural Network
+  type: resource
+  venue: Sensors (Basel)
+  year: 2021
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Zhuofeng Mo
+  - Dehan Luo
+  - Tengteng Wen
+  - Yu Cheng
+  - Xin Li
+  first_author: Zhuofeng Mo
+  pmid: '33513692'
+  summary_zh: 研究将电子鼻的气味识别网络部署到 FPGA，用中药气味数据比较轻量模型的计算开销与硬件运行表现。
+  volume: '21'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.3390/s21030832
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33513692/
+    Europe PMC: https://europepmc.org/article/MED/33513692
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7865880/
+  verified_at: '2026-12-27'
+  status: published
+  issue: '3'
+  article_number: '832'
+  doi: 10.3390/s21030832
+  pmcid: PMC7865880
+  license_note: Europe PMC lists CC BY for the article. Verify image and dataset terms separately.
+- id: paper-pmid-35996250
+  name: Identification of the Origin, Authenticity and Quality of Panax Japonicus Based on a Multistrategy Platform
+  paper_title: Identification of the Origin, Authenticity and Quality of Panax Japonicus Based on a Multistrategy Platform
+  type: resource
+  venue: Comb Chem High Throughput Screen
+  year: 2023
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Ziying Qiu
+  - Xiaoran Zhao
+  - Meiqi Liu
+  - Yanan Liu
+  - Lili Sun
+  - Xiaoliang Ren
+  - Yanru Deng
+  first_author: Ziying Qiu
+  pmid: '35996250'
+  summary_zh: 研究以竹节参为例，使用色谱指纹和统计分析区分产地、真伪和质量。三个问题的标签应分别核对。
+  volume: '26'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.2174/1386207325666220822102014
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35996250/
+    Europe PMC: https://europepmc.org/article/MED/35996250
+  verified_at: '2026-12-27'
+  status: published
+  issue: '7'
+  pages: 1375-1384
+  doi: 10.2174/1386207325666220822102014
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: paper-pmid-15762473
+  name: Identification of official rhubarb samples based on NIR spectra and neural networks
+  paper_title: Identification of official rhubarb samples based on NIR spectra and neural networks
+  type: resource
+  venue: Guang Pu Xue Yu Guang Pu Fen Xi
+  year: 2004
+  year_basis: 期刊卷期年。首发或建档日期另查原刊。
+  authors:
+  - Yan-feng Tang
+  - Zhuo-yong Zhang
+  - Guo-qiang Fan
+  first_author: Yan-feng Tang
+  pmid: '15762473'
+  summary_zh: 早期研究用近红外光谱和神经网络识别 52 份大黄及对照样品。可用于回顾中药鉴别怎样从光谱信号走向自动分类。
+  volume: '24'
+  tags:
+  - multimodal
+  - herbal
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/15762473/
+    Europe PMC: https://europepmc.org/article/MED/15762473
+  verified_at: '2026-12-27'
+  status: published
+  issue: '11'
+  pages: 1348-1351
+  license_note: Public bibliographic record. Check publisher terms before using the text or images.
+- id: ds-nb-tcm-chm
+  type: dataset
+  name: NB-TCM-CHM
+  title_zh: 宁波中药果实图像集 NB-TCM-CHM
+  section: 中药组方 / 提取物
+  year: 2023
+  date: 2023.09.20
+  year_basis: Mendeley Data 第 2 版，论文发表于 2024 年
+  venue: Mendeley Data
+  authors:
+  - Dingcheng Tian
+  - Cui Zhou
+  - Yu Wang
+  - Ruyi Zhang
+  - Yudong Yao
+  version: '2'
+  doi: 10.17632/2kjmzjyrmd.2
+  concept_doi: 10.17632/2kjmzjyrmd
+  links:
+    DOI: https://doi.org/10.17632/2kjmzjyrmd.2
+    数据 v2: https://data.mendeley.com/datasets/2kjmzjyrmd/2
+    数据 v1: https://doi.org/10.17632/2kjmzjyrmd.1
+    论文: https://doi.org/10.1016/j.dib.2024.110405
+  summary_zh: 同一组 20 类中药果实，有 3,384 张网络图和 400 张药房手机实拍图。可用来比较模型换到真实拍摄环境后的表现。
+  image_sources:
+    web: 3384
+    pharmacy: 400
+  class_count: 20
+  tags:
+  - multimodal
+  - classification
+  - herbal
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Mendeley Data v2 and DataCite list CC BY 4.0. Check third-party web image rights separately.
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-39799240
+  - paper-pmid-38698802
+  credit_note: Mendeley Data lists five contributors. The DataCite creator field returned only Dingcheng Tian.
+- id: ds-chm-figshare-31136233
+  type: dataset
+  name: Image dataset of toxic Chinese herbal medicines
+  title_zh: 有毒中药图像分类资料
+  section: 中药组方 / 提取物
+  year: 2026
+  venue: Figshare
+  version: '2'
+  doi: 10.6084/m9.figshare.31136233.v2
+  concept_doi: 10.6084/m9.figshare.31136233
+  authors:
+  - Zhu, Guohua
+  summary_zh: 按类别整理的网络图像，Figshare 第 2 版列出一个压缩文件。后续研究另选 39 类植物来源样本，分类数与划分仅适用于该实验。
+  tags:
+  - herbal
+  - classification
+  - multimodal
+  links:
+    DOI: https://doi.org/10.6084/m9.figshare.31136233.v2
+    版本说明: https://figshare.com/articles/dataset/Image_dataset_of_toxic_Chinese_herbal_medicines/31136233
+    评测代码: https://github.com/shaozigang/tcm-39class-yolo-lta
+  access: public-files
+  access_checked_at: '2026-12-27'
+  listed_files: 1
+  license_note: DataCite lists CC BY 4.0. The Figshare API did not give a licence name. Check individual web images before reusing them.
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - tool-chm39-attention
+- id: tool-chm39-attention
+  type: resource
+  name: CHM-39 · lightweight attention benchmark
+  year: 2026
+  venue: Zenodo
+  version: v1.0.0
+  doi: 10.5281/zenodo.22153695
+  concept_doi: 10.5281/zenodo.22153694
+  authors:
+  - Shao, Zigang
+  source_title: 'No reproducible accuracy gain from lightweight attention modules in fine-grained classification of 39 toxic Chinese herbal medicines: code and analysis artefacts'
+  summary_zh: 从图像库筛出 39 类植物来源药材，训练、验证、测试分别用 1,981、634、636 张。存档含 12 次实验的指标和置信区间，可检验注意力模块的提升是否稳定。
+  tags:
+  - tool
+  - multimodal
+  - evaluation
+  - herbal
+  links:
+    DOI: https://doi.org/10.5281/zenodo.22153695
+    代码: https://github.com/shaozigang/tcm-39class-yolo-lta
+    原始图像: https://doi.org/10.6084/m9.figshare.31136233
+  license_note: MIT on the research software. Source images are not bundled and have separate terms.
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chm-figshare-31136233
+- id: paper-herb-attention-2018
+  type: resource
+  name: Chinese Herbal Recognition based on Competitive Attentional Fusion of Multi-hierarchies Pyramid Features
+  paper_title: Chinese Herbal Recognition based on Competitive Attentional Fusion of Multi-hierarchies Pyramid Features
+  authors:
+  - Yingxue Xu
+  - Guihua Wen
+  - Yang Hu
+  - Mingnan Luo
+  - Dan Dai
+  - Yishan Zhuang
+  first_author: Yingxue Xu
+  year: 2018
+  venue: arXiv
+  doi: 10.48550/arxiv.1812.09648
+  arxiv_version: 1812.09648v1
+  summary_zh: 早期研究用竞争式注意力组合多层图像特征。摘要提到计划发布数据，实际下载方式待核。与后续论文有多位共同作者，两个版本分别保留。
+  tags:
+  - history
+  - multimodal
+  - herbal
+  links:
+    预印本: https://arxiv.org/abs/1812.09648
+  license_note: Public metadata. Verify publisher and dataset terms separately.
+  status: published
+  verified_at: '2026-12-27'
+- id: paper-herb-apn-2021
+  type: resource
+  name: Multiple Attentional Pyramid Networks for Chinese Herbal Recognition
+  paper_title: Multiple Attentional Pyramid Networks for Chinese Herbal Recognition
+  authors:
+  - Yingxue Xu
+  - Guihua Wen
+  - Yang Hu
+  - Mingnan Luo
+  - Dan Dai
+  - Yishan Zhuang
+  - Wendy Hall
+  first_author: Yingxue Xu
+  year: 2021
+  venue: Pattern Recognition
+  doi: 10.1016/j.patcog.2020.107558
+  arxiv_version: 2005.06423v1
+  summary_zh: 多重注意力金字塔网络从不同尺度提取中药图像特征，同时考虑通道和空间位置。预印本于 2020 年公开，正式版载于 2021 年 Pattern Recognition 第 110 卷。
+  tags:
+  - history
+  - multimodal
+  - herbal
+  links:
+    DOI: https://doi.org/10.1016/j.patcog.2020.107558
+    原刊: https://www.sciencedirect.com/science/article/pii/S0031320320303617
+    预印本: https://arxiv.org/abs/2005.06423
+  license_note: Public metadata. Verify publisher and dataset terms separately.
+  status: published
+  verified_at: '2026-12-27'
+  volume: '110'
+  article_number: '107558'

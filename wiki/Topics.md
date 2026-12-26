@@ -210,7 +210,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（69）
+## 针灸 · Acupuncture（72）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -232,6 +232,7 @@
 | 2026 | 研究 | 手部穴位定位如何减少对体表标记的依赖 | [DOI](<https://doi.org/10.3390/s26175552>) |
 | 2026 | 研究 | 用计算机视觉比较不同经验组的艾灸动作 | [DOI](<https://doi.org/10.13703/j.0255-2930.20260311-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42744631/>) |
 | 2026 | 研究 | 从 91 篇研究回查针灸数据库的记录缺口 | [DOI](<https://doi.org/10.13703/j.0255-2930.20251225-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/43039829/>) |
+| 2026 | 综述 | From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture | [DOI](<https://doi.org/10.13703/j.0255-2930.20250825-k0003>) |
 | 2026 | 研究 | 背部穴位定位的视觉投影系统如何验证 | [DOI](<https://doi.org/10.1177/09287329261515559>) |
 | 2026 | 研究 | Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine） | [DOI](<https://doi.org/10.1186/s13020-026-01482-1>) |
 | 2026 | 综述 | 深度学习用于针灸研究的系统综述 | [DOI](<https://doi.org/10.1016/j.artmed.2025.103300>) |
@@ -248,6 +249,7 @@
 | 2025 | 研究 | 腹部图像中的多任务定位研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240207-0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40097227/>) |
 | 2025 | 研究 | 用深度学习监测针具图像的研究 | [DOI](<https://doi.org/10.1186/s12906-025-04853-7>) |
 | 2025 | 研究 | 针灸脑影像研究中使用人工智能的注意事项 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241124-0001>) |
+| 2025 | 研究 | Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time | [DOI](<https://doi.org/10.13703/j.0255-2930.20240529-k0004>) |
 | 2025 | 研究 | 针灸临床决策支持系统怎样评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241128-0007>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40670162/>) |
 | 2025 | 研究 | 比较五种 YOLOv11 模型的耳部关键点检测 | [DOI](<https://doi.org/10.3389/fphys.2025.1629238>) |
 | 2025 | 研究 | 用治疗前脑功能连接研究颈痛针灸反应 | [DOI](<https://doi.org/10.1080/07853890.2025.2548388>) |
@@ -273,6 +275,7 @@
 | 2023 | 研究 | 背部定位怎样结合先验信息和图像特征 | [DOI](<https://doi.org/10.1002/cnm.3776>) |
 | 2023 | 研究 | 用双注意力网络研究手部图像定位 | [DOI](<https://doi.org/10.1364/boe.501663>) |
 | 2023 | 研究 | 结合视频与姿态传感器识别针刺动作 | [DOI](<https://doi.org/10.13702/j.1000-0607.20221145>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38146251/>) |
+| 2022 | 研究 | Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure | [DOI](<https://doi.org/10.13703/j.0255-2930.20210907-0001>) |
 | 2022 | 综述 | 人工智能与针灸交叉研究的早期综述 | [DOI](<https://doi.org/10.1186/s13020-022-00636-1>) |
 | 2021 | 研究 | 用视频时序特征研究动作识别 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210154>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/34190449/>) |
 | 2021 | 研究 | 针灸设备与人工智能的交叉研究方向 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210017>) |
