@@ -2,12 +2,12 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,889 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,901 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 846](wiki/Papers.md) · [Surveys 228](wiki/Surveys.md) · [With code 63](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 401](wiki/Datasets_EN.md) · [Versions and access 369](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 853](wiki/Papers.md) · [Surveys 228](wiki/Surveys.md) · [With code 63](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 406](wiki/Datasets_EN.md) · [Versions and access 378](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 148](wiki/Models.md) · [TCM checkpoints 54](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 601](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
@@ -254,7 +254,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **Dao1 (小道)** — Open Traditional Chinese Medicine large model Dao1-30b-a3b (Chinese name 小道, English name Tao) from the Institute of Medical Philosophy & Future AI (IMPF-AI). [[Model](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **Xinghe** — Xinghe Neijing reasoning model weights. [[Model](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
 - **ZhongJing** — Both listings contain adapter weights. Check each base model separately. The 13B repository requires access steps. The smaller variant has moved to CMLM. [[ZhongjingGPT1_13B](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[ZhongJing-2-1.8B](https://huggingface.co/CMLM/ZhongJing-2-1_8b)] [[CMLL 13B merge](https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge)]
-- **ABL-TCM experiment checkpoints** — The 24 files span BERT, BiLSTM and comparison runs. Recomputing tables 3–6 requires test data from the authors. Weights use CC BY-NC 4.0 and code uses MIT. [[Weights](https://huggingface.co/henry1211/ABL-TCM)] [[Code](https://github.com/Zshiner/ABL-TCM)] [[Paper](https://doi.org/10.1109/access.2024.3454278)]
+- **ABL-TCM experiment checkpoints** — The 24 parameter files span several models and ablations. Rescoring Tables 3–5 needs the authors’ corpus. [[Weights](https://huggingface.co/henry1211/ABL-TCM)] [[Code](https://github.com/Zshiner/ABL-TCM)] [[Paper](https://doi.org/10.1109/access.2024.3454278)] [[Link](https://huggingface.co/henry1211/ABL-TCM/blob/dbc371f1c834d6381716b88c6c7d1fa33b97c57d/README.md)] [[Link](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md)]
 - **DeepPulse (深度把脉)** — Open-source Traditional Chinese Medicine large-model series from 心语心言 (PneumaAI). The official Hugging Face model pages and README files for PneumaAI/DeepPulse-80B-Instruct-V0. [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)]
 - **NYCU Qwen3 Reranker for TCM-SD** · `public weights` — Reranks candidate syndromes for a case. The publisher lists 0.6B weights. The project shows a 4B training example, but we found no matching 4B release in that account. [[0.6B Reranker](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD)] [[Code](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **NYCU Qwen3 Embedding for TCM-SD** · `public weights` — Embeds cases and syndrome descriptions for first-stage retrieval. The 0.6B release lists one weight file and the 4B release lists two shards. [[0.6B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD)] [[4B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD)] [[Code](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
@@ -296,14 +296,14 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 846 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 853 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (110)
 - **RAG / knowledge graphs** (98)
 - **Prescription** (65)
 - **Extraction / PLM** (13)
-- **Evaluation** (102)
+- **Evaluation** (109)
 - **Platforms / tools** (13)
 - **Other methods** (129)
 - **Before LLMs** (288)
@@ -316,9 +316,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 401 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 406 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (52) · Formula / extract databases (52) · Clinical structured / prescription sets (24) · General Chinese medical data (15) · East Asian traditional medicine (103) · Books / pretraining corpora (26) · Benchmarks (55) · Exam datasets (11) · Instruction / dialogue datasets (23) · Knowledge graphs (33) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (53) · Formula / extract databases (53) · Clinical structured / prescription sets (24) · General Chinese medical data (15) · East Asian traditional medicine (103) · Books / pretraining corpora (26) · Benchmarks (56) · Exam datasets (11) · Instruction / dialogue datasets (23) · Knowledge graphs (35) · Other (4) · Retrieval training corpora (3)
 
 
 </details>

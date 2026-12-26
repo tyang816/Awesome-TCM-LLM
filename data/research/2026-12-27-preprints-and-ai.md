@@ -78,3 +78,38 @@ Queries targeted herbal image classification, historical texts and acupuncture k
 - `tool-chm39-attention` [CHM-39 · lightweight attention benchmark](https://doi.org/10.5281/zenodo.22153695)
 - `paper-herb-attention-2018` [Chinese Herbal Recognition based on Competitive Attentional Fusion of Multi-hierarchies Pyramid Features](https://arxiv.org/abs/1812.09648)
 - `paper-herb-apn-2021` [Multiple Attentional Pyramid Networks for Chinese Herbal Recognition](https://doi.org/10.1016/j.patcog.2020.107558)
+
+## 复现实验要准备什么 · ABL-TCM, evaluation and access
+
+| 想核对什么 / Question | 数据来源 / Source | 还要核对什么 / Check |
+| --- | --- | --- |
+| 主实验表 3 至 5 / Tables 3–5 | [作者数据统计](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/results/data_stats.md) · [权重说明](https://huggingface.co/henry1211/ABL-TCM/blob/dbc371f1c834d6381716b88c6c7d1fa33b97c57d/README.md) | 训练 9,675 句，测试 2,475 句。测试读 dev 文件，需向作者申请。 Test data are in the dev file, available by request. |
+| 表 6 复算 / Rescoring | [天池 532222](https://tianchi.aliyun.com/competition/entrance/532222) · [复现步骤](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md) | 配合已发布的权重。训练文件末尾 18 条作为测试，按字符量划分。 Reuse the documented split and checkpoints. |
+| 表 6 从头训练 / Retraining | [五种比例的记录索引](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/main/new_data/split_indices.json) · [更正说明](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md#9-evidence-for-the-published-correction) | 辅助分类器见过整个文件中的实体词串。须检查额外文件和训练重叠。 Review auxiliary training overlap and missing files. |
+
+这些数据和天池 86819 的中药说明书语料分开记录。代码、参数和数据各有使用条件。作者列出了更正依据，期刊更正条目仍待查。
+
+从 DataCite 的 Zenodo、OSF、ScienceDB、Figshare 和 Kaggle 记录检索中医大模型、评测、语料和中药资源。按 DOI、项目与注册版本关系去重。四份 OSF 注册和一份 Figshare 方案单独标记。在 [ChiMed 2.0 论文](https://arxiv.org/html/2507.15275v1)、[CPM 项目](https://gitee.com/tcmdoc/cpm)、天池和 OpenKG 复查访问条件。
+
+Registrations and protocols are plans. No completed review was inferred. The Kaggle entry has a version identifier but lacks confirmed terms or sample counts. The ChiMed project returned 404 and OpenKG certificate validation failed. CPM lists a database example and a separate request route for academic use. Recheck these and the original sources for changes.
+
+### 评测方法 / Methods
+
+- `tool-tcm-sd-group-eval` [TCM-SD · group-controlled evaluation](https://doi.org/10.5281/zenodo.25367336)
+- `paper-holoauditor-zenodo` [HoloAuditor at Scale](https://doi.org/10.5281/zenodo.24914140)
+
+### 研究计划 / Protocols
+
+- `protocol-osf-3azxy` [Review protocol · TCM LLM development and governance](https://doi.org/10.17605/osf.io/3azxy)
+- `protocol-osf-yhsg3` [Review protocol · TCM decision support](https://doi.org/10.17605/osf.io/yhsg3)
+- `protocol-osf-ztbd5` [Review protocol · Evidence-based TCM and language models](https://doi.org/10.17605/osf.io/ztbd5)
+- `protocol-osf-tya6x` [Review protocol · TCM records and acupuncture](https://doi.org/10.17605/osf.io/tya6x)
+- `protocol-deepseek-trust` [DeepSeek and human judgement · study protocol](https://doi.org/10.6084/m9.figshare.34911372.v2)
+
+### 数据目录 / Data
+
+- `ds-tcm-reasoning-stuart` [TCM LLM Clinical Reasoning Evaluation Dataset](https://doi.org/10.34740/kaggle/dsv/15776168)
+- `ds-heilongjiang-medicinal-crop-production` [Heilongjiang medicinal crop production · 1982](https://doi.org/10.57760/sciencedb.iga.00565)
+- `ds-sciencedb-tcm-crystals` [Crystal structures of TCM constituents](https://doi.org/10.57760/sciencedb.01090)
+- `ds-abl-tcm-symptoms` [ABL-TCM · symptom annotations](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/results/data_stats.md)
+- `ds-tianchi-532222-abl` [Tianchi 532222 · ABL-TCM Table 6](https://tianchi.aliyun.com/competition/entrance/532222)

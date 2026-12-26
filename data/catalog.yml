@@ -976,15 +976,33 @@ items:
   name: RAG-CPMF
   year: 2025
   venue: Pharmacological Research
-  summary_zh: 多LLM校验+RAG的中成药智能推荐框架，并发布持续更新的大规模中成药公开数据集
+  summary_zh: RAG-CPMF 从中成药资料检索候选，再由多个模型核对推荐依据。想了解数据结构可先查项目的 15 项字段说明。示例库不能说明完整数据的覆盖率。
   tags:
   - rag
   links:
     DOI: https://doi.org/10.1016/j.phrs.2025.107883
     数据: https://gitee.com/tcmdoc/cpm
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40714300/
   type: resource
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  authors:
+  - Suyang Qin
+  - Yifan Wang
+  - Tangming Cui
+  - Jinge Ma
+  - Xin Zhou
+  - Xinglin Guo
+  - Chuchu Zhang
+  - Chongyun Zhou
+  - Rongjuan Guo
+  - Haiyan Li
+  first_author: Suyang Qin
+  paper_title: 'Intelligent Chinese patent medicine (CPM) recommendation framework: Integrating large language models, retrieval-augmented generation, and the largest CPM dataset'
+  pmid: '40714300'
+  doi: 10.1016/j.phrs.2025.107883
+  related_ids:
+  - ds-cpm
 - id: shizhengpt
   name: ShizhenGPT
   year: 2025
@@ -3850,14 +3868,20 @@ items:
   - Zhejiang Chinese Medical University
   section: 公开资料整理
   title_zh: 中成药公开数据集（RAG-CPMF）
-  summary_zh: RAG-CPMF配套的持续更新大规模中成药公开数据
+  summary_zh: 项目说明列出 15 项字段，包括批准文号、剂型和生产企业。公开部分是 SQLite 示例，完整数据需申请。说明写 data.zip，目录列出 data.7z，压缩包内容待查。
   tags:
   - corpus
   links:
     数据: https://gitee.com/tcmdoc/cpm
     论文: https://doi.org/10.1016/j.phrs.2025.107883
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40714300/
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  access: sample-full-data-on-request
+  license_note: Repository marked Apache-2.0. Full data use requires a separate request. Confirm data rights directly.
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - rag-cpmf
 - id: awesome-cmed-nlp
   name: awesome_Chinese_medical_NLP
   summary_zh: 中文医学自然语言处理资料目录，可按术语、语料、词向量、知识图谱、问答和评测查找。下载条件及授权要看每个原项目。
@@ -4087,17 +4111,21 @@ items:
   name: ChiMed 2.0
   section: 原始书籍 / 预训练语料
   title_zh: ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）
-  summary_zh: ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）
+  summary_zh: 论文报告约 2.044 亿字符，包含中医及其他医学内容。作者分别列出约 16.48 万篇预训练文档、35.16 万条问答和 4.17 万条偏好样本。项目链接本次返回 404，数据下载待核。
   tags:
   - corpus
   - general-medical
   links:
     论文: https://arxiv.org/abs/2507.15275
+    论文正文: https://arxiv.org/html/2507.15275v1
   type: dataset
   year: 2025
   venue: arXiv
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  access: paper-only-files-unverified
+  license_note: The paper licence does not establish a data licence. Recheck the release and underlying text rights.
+  access_checked_at: '2026-12-27'
 - id: ds-linglan
   name: LingLanMedBench（灵兰）
   section: 评测基准
@@ -4995,15 +5023,19 @@ items:
   year: 2022
   section: 知识图谱
   title_zh: TCM-NER 中药说明书实体识别（OpenKG / CHIP）
-  summary_zh: 中药说明书的实体识别数据，用来做用药知识图谱。许可是 CC BY-NC 2.0。
+  summary_zh: 用于从中药说明书提取实体，支持知识图谱构建。与 ABL-TCM 的症状标注任务分开收录。天池有目录入口，文件和许可待核。
   tags:
   - kg
   - corpus
   links:
     数据: https://tianchi.aliyun.com/dataset/dataDetail?dataId=86819
     资料: http://openkg.cn/dataset/tcm-ner
+    天池条目: https://tianchi.aliyun.com/dataset/86819
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-27'
+  access: catalog-public-fulltext-unverified
+  license_note: The legacy listing reported CC BY-NC 2.0. The OpenKG certificate check failed. Verify current terms with the provider.
+  access_checked_at: '2026-12-27'
 - id: ds-tcm-sd
   name: TCM-SD
   type: dataset
@@ -5021,7 +5053,7 @@ items:
     代码: https://github.com/Borororo/ZY-BERT
     数据: https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: public-files
   license_note: CC BY-NC-SA 4.0 for the dataset. MIT for code. The pretraining corpus excludes some journal sources.
   access_checked_at: '2026-12-26'
@@ -5029,6 +5061,8 @@ items:
   revision_url: https://github.com/Borororo/ZY-BERT/tree/72a89518392ec28f5dc1c8ed252a6c127ca2145b
   declared_licenses:
   - cc-by-nc-sa-4.0
+  related_ids:
+  - tool-tcm-sd-group-eval
 - id: ds-tcm-lung
   name: TCM-Lung
   type: dataset
@@ -5104,15 +5138,19 @@ items:
   year: 2022
   section: 知识图谱
   title_zh: TCM-QG 中医文献问题生成（CHIP2020）
-  summary_zh: 中医文献问题生成数据，3500 篇，每篇由人标了 1 到 4 对问答。许可是 CC BY-NC 2.0。
+  summary_zh: 用于从中医文献生成问题。旧目录列出 3,500 篇文献，每篇 1 至 4 对问答，本次未能复核数量。天池有目录入口，文件和许可待核。
   tags:
   - kg
   - corpus
   links:
     数据: https://tianchi.aliyun.com/dataset/dataDetail?dataId=86895
     资料: http://openkg.cn/dataset/tcm-qg
+    天池条目: https://tianchi.aliyun.com/dataset/86895
   status: published
-  verified_at: '2026-10-24'
+  verified_at: '2026-12-27'
+  access: catalog-public-fulltext-unverified
+  license_note: The legacy listing reported CC BY-NC 2.0. The OpenKG certificate check failed. Verify current terms with the provider.
+  access_checked_at: '2026-12-27'
 - id: hf-xinghe
   name: 杏核 (Xinghe)
   type: model_hf
@@ -40577,11 +40615,13 @@ items:
   links:
     DOI: https://doi.org/10.57760/sciencedb.iga.00564
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   doi: 10.57760/sciencedb.iga.00564
   version: V1
   access: open
   license_note: cc-by-4.0
+  related_ids:
+  - ds-heilongjiang-medicinal-crop-production
 - id: ds-heilongjiang-medicinal-plants
   name: List, Function, and Composition Dataset of Main Varieties of Traditional Chinese Medicine in Heilongjiang Province (1979-1984)
   type: dataset
@@ -51893,17 +51933,22 @@ items:
   - ner
   - method
   - nlp
-  summary_zh: 研究怎样从中医文本识别实体，并用已有知识检查训练标签。作者分别公开了复现脚本和模型参数，训练与测试数据要另行申请。复现前请查仓库第九节关于论文更正的说明。
+  summary_zh: 研究利用已有知识检查症状标注。主实验和表 6 的数据来源不同，前者向作者申请，后者来自天池。作者在项目第 9 节列出更正依据，期刊更正记录待独立核查。
   links:
     DOI: https://doi.org/10.1109/access.2024.3454278
     代码: https://github.com/Zshiner/ABL-TCM
     权重: https://huggingface.co/henry1211/ABL-TCM
     版本说明: https://github.com/Zshiner/ABL-TCM/tree/4e73dd776f5f716c52026aef84520a51ba8b854d
+    数据统计: https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/results/data_stats.md
+    另一评测集: https://tianchi.aliyun.com/competition/entrance/532222
+    作者更正说明: https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md#9-evidence-for-the-published-correction
   related_ids:
   - hf-abl-tcm
+  - ds-abl-tcm-symptoms
+  - ds-tianchi-532222-abl
   license_note: Crossref lists CC BY-NC-ND 4.0 for the article. The code README states MIT, the model card specifies CC BY-NC 4.0, and the dataset is by request.
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   repository_revision: 4e73dd776f5f716c52026aef84520a51ba8b854d
   pages: 126232-126243
 - id: hf-abl-tcm
@@ -51921,12 +51966,16 @@ items:
     权重: https://huggingface.co/henry1211/ABL-TCM
     代码: https://github.com/Zshiner/ABL-TCM
     论文: https://doi.org/10.1109/access.2024.3454278
+    权重目录说明: https://huggingface.co/henry1211/ABL-TCM/blob/dbc371f1c834d6381716b88c6c7d1fa33b97c57d/README.md
+    复算步骤: https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md
   source_revision: dbc371f1c834d6381716b88c6c7d1fa33b97c57d
-  verified_at: '2026-12-26'
-  summary_zh: 不同目录对应论文中的 BERT、BiLSTM 和对照实验，列出 24 个参数文件。复算表 3 至表 6 还需向作者申请测试数据。权重标注 CC BY-NC 4.0，代码另用 MIT。
+  verified_at: '2026-12-27'
+  summary_zh: 24 个参数文件对应多组模型和消融实验。复算表 3 至表 5 要向作者申请主数据。复算表 6 可配合天池数据和公开权重，完整重训还要核对额外文件。
   license_note: The Hugging Face model card lists CC BY-NC 4.0. The code repository lists MIT. Test data must be requested from the authors.
   related_ids:
   - paper-abl-tcm-ner
+  - ds-abl-tcm-symptoms
+  - ds-tianchi-532222-abl
   hf_releases:
   - repo: henry1211/ABL-TCM
     revision: dbc371f1c834d6381716b88c6c7d1fa33b97c57d
@@ -55398,3 +55447,309 @@ items:
   verified_at: '2026-12-27'
   volume: '110'
   article_number: '107558'
+- id: tool-tcm-sd-group-eval
+  name: TCM-SD · group-controlled evaluation
+  source_title: 'Long-tailed TCM-SD syndrome classification: code for group-controlled evaluation, calibration and selective prediction'
+  authors:
+  - Wang, Rui
+  type: resource
+  year: 2026
+  venue: Zenodo
+  doi: 10.5281/zenodo.25367336
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25367336
+    登记页: https://zenodo.org/doi/10.5281/zenodo.25367336
+    配套数据: https://arxiv.org/abs/2203.10839
+  tags:
+  - tool
+  - evaluation
+  - syndrome
+  summary_zh: 评估少见证型能否被识别。脚本按组划分样本，分开做置信度校准和拒答策略选择，附合成测试。原数据、编码器和训练后的权重需另行取得。
+  license_note: MIT applies to the software. The archive excludes benchmark data, weights and predictions.
+  status: published
+  verified_at: '2026-12-27'
+  version: 1.0.2
+  concept_doi: 10.5281/zenodo.25367335
+  date: 2026.12.18
+  related_ids:
+  - ds-tcm-sd
+- id: paper-holoauditor-zenodo
+  name: HoloAuditor at Scale
+  source_title: 'HoloAuditor at Scale: A Corpus-Level Audit and a 1,000-Case In-Loop Evaluation of a Topological Guardrail for TCM Polypharmacy Diagnosis'
+  authors:
+  - Liu, Kaijie
+  - Li, Tak Ho Alex
+  - Hu, Hao
+  - Ho, Kin Chung
+  - Ng, Michael K.
+  type: resource
+  year: 2026
+  venue: Zenodo
+  doi: 10.5281/zenodo.24914140
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24914140
+    登记页: https://zenodo.org/doi/10.5281/zenodo.24914140
+  tags:
+  - evaluation
+  - preprint
+  summary_zh: 这份预印本测试重新排序能否改善模型的候选结果。DeepSeek-chat 经拓扑重排后，首选命中率从 24.8% 降至 22.8%，前三命中率从 25.5% 升至 28.3%。两个指标反映不同的使用需求。
+  license_note: DataCite lists cc-by-4.0. Check separate terms for any underlying sources.
+  status: published
+  verified_at: '2026-12-27'
+  date: 2026.12.07
+  concept_doi: 10.5281/zenodo.24914139
+  paper_title: 'HoloAuditor at Scale: A Corpus-Level Audit and a 1,000-Case In-Loop Evaluation of a Topological Guardrail for TCM Polypharmacy Diagnosis'
+  publication_status: preprint
+- id: protocol-osf-3azxy
+  name: Review protocol · TCM LLM development and governance
+  source_title: 'Large Language Models in Traditional Chinese Medicine: A Scoping Review of Development Paradigms, Evaluation, and Governance'
+  authors:
+  - Xingchen He
+  type: resource
+  year: 2026
+  venue: OSF Registries
+  doi: 10.17605/osf.io/3azxy
+  links:
+    DOI: https://doi.org/10.17605/osf.io/3azxy
+    登记页: https://osf.io/3azxy/
+    项目: https://osf.io/d7ubx
+  tags:
+  - protocol
+  - evaluation
+  summary_zh: 何种训练方法、评测和治理要求被系统记录？这项范围综述注册计划从这三方面梳理已有工作。项目与注册版本合并展示。
+  license_note: DataCite lists cc-by-nc-sa-4.0. Check separate terms for any underlying sources.
+  status: published
+  verified_at: '2026-12-27'
+  publication_status: registration
+  date: 2026.09.16
+- id: protocol-osf-yhsg3
+  name: Review protocol · TCM decision support
+  source_title: 'Large Language Models in Traditional Chinese Medicine Clinical Decision Support: A Scoping Review'
+  authors:
+  - jiangrong, Wang
+  type: resource
+  year: 2026
+  venue: OSF Registries
+  doi: 10.17605/osf.io/yhsg3
+  links:
+    DOI: https://doi.org/10.17605/osf.io/yhsg3
+    登记页: https://osf.io/yhsg3/
+    项目: https://osf.io/56yw4
+  tags:
+  - protocol
+  - evaluation
+  summary_zh: 计划整理大模型能为哪些中医决策环节提供信息，关注辨证场景、评价方式和已有研究局限。
+  license_note: DataCite lists cc-by-4.0. Check separate terms for any underlying sources.
+  status: published
+  verified_at: '2026-12-27'
+  publication_status: registration
+  date: 2026.02.13
+- id: protocol-osf-ztbd5
+  name: Review protocol · Evidence-based TCM and language models
+  source_title: 'Integration of Large Language Models and Evidence-Based Traditional Chinese Medicine: A Scoping Review'
+  authors:
+  - Liu, Hui
+  type: resource
+  year: 2025
+  venue: OSF Registries
+  doi: 10.17605/osf.io/ztbd5
+  links:
+    DOI: https://doi.org/10.17605/osf.io/ztbd5
+    登记页: https://osf.io/ztbd5/
+    项目: https://osf.io/a5hg3
+  tags:
+  - protocol
+  - evaluation
+  summary_zh: 计划梳理大模型在循证中医药中的研究范围。注册页可核对选题与时间，研究结果另查。
+  license_note: No reuse licence confirmed. Check with the provider before reuse.
+  status: published
+  verified_at: '2026-12-27'
+  publication_status: registration
+  date: 2025.09.14
+- id: protocol-osf-tya6x
+  name: Review protocol · TCM records and acupuncture
+  source_title: 'Evaluation methods for LLM applications in TCM electronic health records: a scoping review with a taxonomy and acupuncture-specific agenda'
+  authors:
+  - Anhong Dai
+  - Chengmei Fang
+  - Run Zi
+  - Jieming He
+  - Yu Chen
+  - Yan Li
+  - Die Hu
+  - Linlin Zheng
+  - Wei Zhang
+  - Jing Shi
+  type: resource
+  year: 2026
+  venue: OSF Registries
+  doi: 10.17605/osf.io/tya6x
+  links:
+    DOI: https://doi.org/10.17605/osf.io/tya6x
+    登记页: https://osf.io/tya6x/
+    项目: https://osf.io/3t4xe
+  tags:
+  - protocol
+  - evaluation
+  summary_zh: 计划从六个数据库检索中医电子病历相关研究，整理大模型评测指标，并单列针灸场景尚缺的评价方法。
+  license_note: DataCite lists cc0-1.0. Check separate terms for any underlying sources.
+  status: published
+  verified_at: '2026-12-27'
+  publication_status: registration
+  date: 2026.08.19
+- id: protocol-deepseek-trust
+  name: DeepSeek and human judgement · study protocol
+  source_title: 'Evaluation of Large Language Models in Traditional Chinese Medicine: Clinical Reliability and Lay Perception of DeepSeek Diagnoses in Cardiovascular Disease'
+  authors:
+  - Chuang LI
+  - Bingyan He
+  type: resource
+  year: 2026
+  venue: figshare
+  doi: 10.6084/m9.figshare.34911372.v2
+  links:
+    DOI: https://doi.org/10.6084/m9.figshare.34911372.v2
+    登记页: https://figshare.com/articles/journal_contribution/Evaluation_of_Large_Language_Models_in_Traditional_Chinese_Medicine_Clinical_Reliability_and_Lay_Perception_of_DeepSeek_Diagnoses_in_Cardiovascular_Disease/34911372/2
+  tags:
+  - protocol
+  - evaluation
+  summary_zh: 研究计划让读者在不知道来源的条件下比较医生与模型写的两段文字，分别评估专业性、信任感和接受意愿。第 2 版列出一份文档，尚未核实结果。
+  license_note: DataCite lists cc-by-4.0. Check separate terms for any underlying sources.
+  status: published
+  verified_at: '2026-12-27'
+  version: '2'
+  concept_doi: 10.6084/m9.figshare.34911372
+  publication_status: protocol
+- id: ds-tcm-reasoning-stuart
+  name: TCM LLM Clinical Reasoning Evaluation Dataset
+  source_title: TCM LLM Clinical Reasoning Evaluation Dataset
+  authors:
+  - Laurel Stuart
+  type: dataset
+  year: 2026
+  venue: Kaggle
+  doi: 10.34740/kaggle/dsv/15776168
+  links:
+    DOI: https://doi.org/10.34740/kaggle/dsv/15776168
+    登记页: https://www.kaggle.com/dsv/15776168
+  tags:
+  - evaluation
+  - reasoning
+  summary_zh: Laurel Stuart 登记的中医临床推理评测资料。目前核到名称、作者和数据版本号，样本量、评分方式、文件及授权待查。
+  license_note: No reuse licence confirmed. Check with the provider before reuse.
+  status: published
+  verified_at: '2026-12-27'
+  section: 评测基准
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-27'
+  source_revision: '15776168'
+- id: ds-heilongjiang-medicinal-crop-production
+  name: Heilongjiang medicinal crop production · 1982
+  source_title: Dataset on the Production of Main Varieties of Traditional Chinese Medicine in Heilongjiang Province (1982)
+  authors:
+  - 宋春雨
+  type: dataset
+  year: 2023
+  venue: Science Data Bank
+  doi: 10.57760/sciencedb.iga.00565
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.iga.00565
+    登记页: https://www.scidb.cn/detail?dataSetId=DS_b96726932507446ea9380c7b667e93eb
+  tags:
+  - herbal
+  - statistics
+  summary_zh: 黑龙江主要中药材品种产量统计，观测年份为 1982 年，2023 年登记。来源说明列出一份 Excel 表。比较同年种植面积时需要先对齐品种与单位。
+  license_note: DataCite lists cc-by-4.0. Check separate terms for any underlying sources.
+  status: published
+  verified_at: '2026-12-27'
+  version: V1
+  section: 公开资料整理
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-27'
+  observation_year: 1982
+  title_zh: 黑龙江主要中药材品种产量数据集（1982 年）
+  related_ids:
+  - ds-heilongjiang-medicinal-crop-area
+- id: ds-sciencedb-tcm-crystals
+  name: Crystal structures of TCM constituents
+  source_title: Crystal structure dataset of chemical constituents of Traditional Chinese medicines
+  authors:
+  - Yingyong, Li
+  type: dataset
+  year: 2021
+  venue: Science Data Bank
+  doi: 10.57760/sciencedb.01090
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.01090
+    登记页: https://www.scidb.cn/en/detail?dataSetId=e29e10d34e224b3792f9fc3eb029ce16
+    数据论文: https://doi.org/10.11922/11-6035.csd.2021.0052.zh
+  tags:
+  - herbal
+  - knowledge-graph
+  summary_zh: 数据说明将 527 种中药、270 种化合物及 345 份晶体结构文件对应起来。可按化合物追溯原始文献，统计时需区分药材数和结构文件数。
+  license_note: DataCite lists cc-by-4.0. Check separate terms for any underlying sources.
+  status: published
+  verified_at: '2026-12-27'
+  version: V1
+  section: 中药组方 / 提取物
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-27'
+  title_zh: 中药化学成分晶体结构数据集
+- id: ds-abl-tcm-symptoms
+  name: ABL-TCM · symptom annotations
+  type: dataset
+  year: 2024
+  year_basis: ABL-TCM 论文发表年，数据首发时间待核
+  venue: ABL-TCM
+  section: 知识图谱
+  links:
+    数据统计: https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/results/data_stats.md
+    获取说明: https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md#4-data
+    权重说明: https://huggingface.co/henry1211/ABL-TCM/blob/dbc371f1c834d6381716b88c6c7d1fa33b97c57d/README.md
+    论文: https://doi.org/10.1109/access.2024.3454278
+  tags:
+  - ner
+  - evaluation
+  summary_zh: 主实验把症状标为完整和不完整两类。训练 9,675 句，测试 2,475 句。作者把测试集放在 dev 文件里，名为 test 的文件是空的。原数据需向作者申请。
+  source_revision: 4e73dd776f5f716c52026aef84520a51ba8b854d
+  access: request-required
+  access_checked_at: '2026-12-27'
+  license_note: Data on request from the authors. The MIT code licence and CC BY-NC weights licence do not cover the corpus.
+  status: published
+  verified_at: '2026-12-27'
+  sentence_counts:
+    train: 9675
+    test: 2475
+  entity_counts:
+    complete: 6944
+    incomplete: 6296
+  related_ids:
+  - paper-abl-tcm-ner
+  - hf-abl-tcm
+- id: ds-tianchi-532222-abl
+  name: Tianchi 532222 · ABL-TCM Table 6
+  type: dataset
+  year: 2024
+  year_basis: ABL-TCM 论文发表年，数据首发时间待核
+  venue: Tianchi
+  section: 知识图谱
+  links:
+    天池: https://tianchi.aliyun.com/competition/entrance/532222
+    复现说明: https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md
+    划分索引: https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/main/new_data/split_indices.json
+    论文: https://doi.org/10.1109/access.2024.3454278
+  tags:
+  - ner
+  - evaluation
+  summary_zh: 表 6 从天池训练文件尾部按字符量留出约一成，共 18 条记录，并记录五组训练子集。辅助分类器用过整个训练文件的实体词串，解读时要考虑这种重叠。
+  source_revision: 4e73dd776f5f716c52026aef84520a51ba8b854d
+  access: check-provider
+  access_checked_at: '2026-12-27'
+  license_note: The challenge provider controls access and reuse. The authors distribute scripts and split indices only.
+  status: published
+  verified_at: '2026-12-27'
+  subset_count: 5
+  held_out_records: 18
+  related_ids:
+  - paper-abl-tcm-ner
+  - hf-abl-tcm

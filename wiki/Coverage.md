@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 401 | 获取条件 Access 369 · 许可备注 Licence notes 366 | 缺访问说明 32 · 缺许可备注 35 |
+| [数据 · Data](Datasets.md) | 406 | 获取条件 Access 378 · 许可备注 Licence notes 375 | 缺访问说明 28 · 缺许可备注 31 |
 | [模型与产品 · Models](Models.md) | 148 | HF 目录 43 条，43 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 187 | 同族号 186 | 族号待查 1 |
 | [人物 · People](People.md) | 601 | 单列校方导师依据 268 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 846 | 附代码 63 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 853 | 附代码 63 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 228 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -52,21 +52,19 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 36 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 32 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-36 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+32 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 31</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 27</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
 | [TCM4NSCLC](<https://doi.org/10.1038/s41597-026-07912-x>) | `ds-tcm4nsclc` |
 | [古今医案云平台](<https://www.yiankb.com/>) | `ds-yiankb` |
 | [中医世家](<https://www.zysjw.com.cn/>) | `ds-zhongyishijia` |
-| [ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）](<https://arxiv.org/abs/2507.15275>) | `ds-chimed2` |
 | [古代经典名方关键信息表](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) | `ds-classic-formula-key` |
-| [中成药公开数据集（RAG-CPMF）](<https://gitee.com/tcmdoc/cpm>) | `ds-cpm` |
 | [国医典藏（中国中医古籍数字资源库）](<https://gydc-v4.cintcm.cn/>) | `ds-gydc` |
 | [中医证候标准化数据库](<http://tcmssd.ratcm.cn/>) | `ds-tcmssd` |
 | [内蒙古自治区民族药目录](<https://ylbzj.nmg.gov.cn/zwgk/zfxxgk/fdzdgknr/bmwj/202312/P020231225623619008689.pdf>) | `ds-nmg-ethnic-drug-list` |
@@ -74,8 +72,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [HIT 2.0 草药成分靶点库](<http://hit2.badd-cao.net/>) | `ds-hit` |
 | [LTM-TCM 中西医分子表型链接库](<https://doi.org/10.1016/j.phrs.2022.106185>) | `ds-ltm-tcm` |
 | [国家中医药古籍数字图书馆](<http://www.cintcm.com/>) | `ds-ntcm-ancient-lib` |
-| [TCM-NER 中药说明书实体识别（OpenKG / CHIP）](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=86819>) | `ds-tcm-ner` |
-| [TCM-QG 中医文献问题生成（CHIP2020）](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=86895>) | `ds-tcm-qg` |
 | [SuperTCM 中药生物文化数据库](<https://doi.org/10.1016/j.biopha.2021.112315>) | `ds-supertcm` |
 | [Sowa Rigpa Materia Medica Dataset](<https://doi.org/10.1016/j.dib.2020.106498>) | `ds-sowa-rigpa-mm` |
 | [ICD-11 传统医学病情补充章](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) | `ds-icd11-tm` |

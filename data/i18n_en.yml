@@ -115,7 +115,7 @@ mtcmb:
 opentcm:
   summary_en: GraphRAG TCM retrieval and diagnosis system with a gynecology classics knowledge graph.
 rag-cpmf:
-  summary_en: Multi-LLM verification + RAG for Chinese patent medicine recommendation, with a living public CPM dataset.
+  summary_en: RAG-CPMF retrieves candidate medicines and uses multiple models to check suggestions. The project documents 15 fields. Its sample does not establish the coverage of the full database.
 shizhengpt:
   summary_en: ShizhenGPT combines text, images, audio and physiological signals. The paper reports examination and visual tasks for TCM. Both the 2025 preprint and 2026 EMNLP Findings publication are linked.
   orgs_en:
@@ -494,7 +494,7 @@ huangdi:
   summary_en: 'HuangDi: a TCM classics QA LLM built on Ziya-LLaMA-13B, pretrained on 22 TCM textbooks plus TCM web corpora and SFT-tuned with ancient-book instruction data (Library Tribune 2024).'
 ds-cpm:
   title_en: CPM Chinese patent medicine dataset
-  summary_en: Living large-scale public Chinese patent medicine data accompanying RAG-CPMF.
+  summary_en: The project describes 15 fields including approval number, dosage form and manufacturer. SQLite examples are listed. Request the full dataset separately. The README names data.zip while the tree shows data.7z.
 awesome-cmed-nlp:
   summary_en: A directory of Chinese medical NLP resources covering terminology, corpora, embeddings, graphs, QA and evaluations. Access varies by source.
 tcm-ancient-books:
@@ -598,7 +598,7 @@ ds-chatmed-kg:
   summary_en: The listed small triple file and Neo4j examples show how symptom nodes and relations can be queried. Availability of the complete graph is unconfirmed.
 ds-tcm-ner:
   title_en: TCM-NER
-  summary_en: Named-entity data from Chinese medicine package inserts, for a medication knowledge graph. The license is CC BY-NC 2.0.
+  summary_en: A drug insert entity dataset for knowledge graphs. It is separate from the ABL-TCM symptom corpora. The Tianchi landing page was identified. File access and terms remain unconfirmed.
 ds-tcm-sd:
   title_en: TCM-SD
   summary_en: The benchmark covers 54,152 records and 148 patterns. Training, development and test files are listed separately. Data use CC BY-NC-SA 4.0 and code uses MIT. Pretraining exclusions apply.
@@ -613,7 +613,7 @@ ds-acuiq:
   summary_en: Search acupuncture reports by symptom and trace each citation. AcuiQ prose is CC BY 4.0. Its terms restrict republication of all or most of the protocol collection.
 ds-tcm-qg:
   title_en: TCM-QG
-  summary_en: 'Question-generation data from TCM texts: 3,500 documents, with one to four human-written question-answer pairs each. The license is CC BY-NC 2.0.'
+  summary_en: A question generation collection. The earlier listing reported 3,500 documents with one to four QA pairs each. These counts remain unconfirmed. The Tianchi landing page was identified. File access and terms remain unconfirmed.
 hf-xinghe:
   title_en: Xinghe
   summary_en: Xinghe Neijing reasoning model weights.
@@ -857,7 +857,7 @@ tcm-sage:
   summary_en: Evidence-synthesis RAG assistant for TCM practitioners (hybrid vector + knowledge graph).
 ds-chimed2:
   title_en: ChiMed 2.0
-  summary_en: Upgraded Chinese medical pretraining dataset covering TCM corpora for LLM pretraining.
+  summary_en: The paper reports 204.4 million characters across mixed medical fields including TCM. It lists 164.8k pretraining documents, 351.6k QA examples and 41.7k preference examples. The project link returned 404.
 ds-tcmnsclc:
   title_en: TCMNSCLC
   summary_en: The NSCLC archive lists 3,032 training, 379 validation and 379 test records. Counts cover records, not unique patients. Access and licence terms differ by platform.
@@ -8470,10 +8470,10 @@ ds-tcm-qm-source-snapshot:
 tool-tcm-qm-processing:
   summary_en: Tools for validating tables and reproducing analyses. Record v1.0.0 describes scripts from v1.1.2. The metadata lists MIT, but files are restricted.
 paper-abl-tcm-ner:
-  summary_en: This study checks entity labels against domain knowledge. Code and weights are separate. Request the data from the authors and review their correction notes in section 9.
+  summary_en: This symptom extraction study uses an author-supplied corpus for its main experiments and a Tianchi split for Table 6. Section 9 documents the authors’ correction evidence. A journal notice still needs independent verification.
 hf-abl-tcm:
   title_en: ABL-TCM experiment checkpoints
-  summary_en: The 24 files span BERT, BiLSTM and comparison runs. Recomputing tables 3–6 requires test data from the authors. Weights use CC BY-NC 4.0 and code uses MIT.
+  summary_en: The 24 parameter files span several models and ablations. Rescoring Tables 3–5 needs the authors’ corpus. The Table 6 scores can be checked with the released weights and Tianchi data. Full retraining has additional requirements.
 paper-tm-mc-2015:
   summary_en: The original team manually reviewed chromatographic papers to connect 536 medicinal materials with about 14,000 compounds. Compare this baseline with TM-MC 2.0.
 paper-tm-mc-2024:
@@ -8981,4 +8981,64 @@ paper-herb-apn-2021:
   name_en: Multiple Attentional Pyramid Networks for Chinese Herbal Recognition
   title_en: Multiple Attentional Pyramid Networks for Chinese Herbal Recognition
   summary_en: The model uses attention across feature scales and spatial locations. The 2020 preprint corresponds to the 2021 article in Pattern Recognition, volume 110.
+  orgs_en: []
+tool-tcm-sd-group-eval:
+  name_en: TCM-SD · group-controlled evaluation
+  title_en: TCM-SD · group-controlled evaluation
+  summary_en: Tests how well classifiers handle rare labels. Grouped evaluation separates calibration and abstention fitting. Synthetic checks are included. Obtain TCM-SD and pretrained weights separately.
+  orgs_en: []
+paper-holoauditor-zenodo:
+  name_en: HoloAuditor at Scale
+  title_en: HoloAuditor at Scale
+  summary_en: This preprint tests candidate reranking. The authors report that topological reranking on DeepSeek-chat reduced Hit@1 from 24.8% to 22.8% but raised Hit@3 from 25.5% to 28.3%. First-choice and shortlist metrics give different answers.
+  orgs_en: []
+protocol-osf-3azxy:
+  name_en: Review protocol · TCM LLM development and governance
+  title_en: Review protocol · TCM LLM development and governance
+  summary_en: A planned scoping review of development methods, evaluation and governance. The OSF project and its registration are indexed together.
+  orgs_en: []
+protocol-osf-yhsg3:
+  name_en: Review protocol · TCM decision support
+  title_en: Review protocol · TCM decision support
+  summary_en: A proposed scoping review of LLM decision support, including syndrome differentiation, clinical settings and limitations of existing evidence.
+  orgs_en: []
+protocol-osf-ztbd5:
+  name_en: Review protocol · Evidence-based TCM and language models
+  title_en: Review protocol · Evidence-based TCM and language models
+  summary_en: An OSF plan to map research at the intersection of evidence-based Chinese medicine and language models. Review findings are pending verification.
+  orgs_en: []
+protocol-osf-tya6x:
+  name_en: Review protocol · TCM records and acupuncture
+  title_en: Review protocol · TCM records and acupuncture
+  summary_en: The team plans to search six databases for LLM evaluations in TCM health records, classify the metrics and identify gaps specific to acupuncture.
+  orgs_en: []
+protocol-deepseek-trust:
+  name_en: DeepSeek and human judgement · study protocol
+  title_en: DeepSeek and human judgement · study protocol
+  summary_en: A study plan for blinded comparisons of clinician and model texts. It separates perceived professionalism, trust and willingness to follow advice. Version 2 lists one document. No outcome was verified.
+  orgs_en: []
+ds-tcm-reasoning-stuart:
+  name_en: TCM LLM Clinical Reasoning Evaluation Dataset
+  title_en: TCM LLM Clinical Reasoning Evaluation Dataset
+  summary_en: A clinical reasoning evaluation entry by Laurel Stuart. The record identifies a dataset version. Sample size, scoring, file availability and licensing still need verification.
+  orgs_en: []
+ds-heilongjiang-medicinal-crop-production:
+  name_en: Heilongjiang medicinal crop production · 1982
+  title_en: Heilongjiang medicinal crop production · 1982
+  summary_en: Production statistics for medicinal crops in Heilongjiang in 1982, deposited in 2023. One Excel table is described. Match species and units before comparing with the area series.
+  orgs_en: []
+ds-sciencedb-tcm-crystals:
+  name_en: Crystal structures of TCM constituents
+  title_en: Crystal structures of TCM constituents
+  summary_en: The catalogue maps 527 medicines to 270 compounds and 345 crystallographic files. Counts refer to different entities. The linked data paper documents the source collection.
+  orgs_en: []
+ds-abl-tcm-symptoms:
+  name_en: ABL-TCM · symptom annotations
+  title_en: ABL-TCM · symptom annotations
+  summary_en: The main corpus has 9,675 training and 2,475 test sentences with complete and incomplete symptom labels. The dev file holds test examples. The file named test is empty. Access is by request.
+  orgs_en: []
+ds-tianchi-532222-abl:
+  name_en: Tianchi 532222 · ABL-TCM Table 6
+  title_en: Tianchi 532222 · ABL-TCM Table 6
+  summary_en: For Table 6 the team reserved the last 18 training records, about a tenth by character count. Five subset selections are indexed. The auxiliary classifier used entity strings from the full training file, including held-out records.
   orgs_en: []
