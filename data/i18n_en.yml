@@ -6659,3 +6659,33 @@ paper-pmid-36359575:
 paper-pmid-33665087:
   name_en: Machine learning-based prediction of Sasang constitution types using comprehensive clinical information and identification of key features for diagnosis
   summary_en: Four classifiers were compared on multicenter Sasang records. Body measurements, personality and cold–heat information contributed to classification. The best model’s mean F1 was about 0.60.
+paper-pmid-42253198:
+  name_en: A Multimodal Deep Learning Model for Objective Identification of Sub-health Status in Traditional Chinese Medicine
+  summary_en: The study compares a three-image classifier with a version that uses Qwen2.5 and structured prompts to incorporate expert knowledge. Tongue, face and thermal images came from 1,389 participants.
+paper-pmid-42909782:
+  name_en: 'When Tradition Meets Algorithms: Ethical Tensions and Professional Identity Reconstruction in the Integration of Traditional Chinese Medicine and Artificial Intelligence'
+  summary_en: This letter discusses professional identity and ethical tensions when AI enters Chinese medicine practice. It offers a starting point for discussions about responsibility and clinical roles.
+paper-pmid-40176367:
+  name_en: Developing the Artificial Intelligence Method and System for "Multiple Diseases Holistic Differentiation" in Traditional Chinese Medicine and Its Interpretability to Clinical Decision
+  summary_en: The TCM-MDHD system uses a BERT and CNN model for syndrome elements and combines them with structured rules. Its layered design exposes intermediate decisions across different diseases.
+paper-pmid-38875060:
+  name_en: A new method for identification of traditional Chinese medicine constitution based on tongue features with machine learning
+  summary_en: The authors extracted 45 features from 1,149 tongue images, compared five classifiers and built an ensemble. The design illustrates the preprocessing involved in feature-based constitution classification.
+paper-pmid-36374441:
+  name_en: Classifying Chinese Medicine Constitution Using Multimodal Deep-Learning Model
+  summary_en: In a cohort of 540, combining features from tongue and face images, pulse signals and health records performed better than combining separate classification decisions. Online in 2022, the paper appeared in a 2024 issue.
+paper-pmid-37545883:
+  name_en: Image recognition of traditional Chinese medicine based on deep learning
+  summary_en: The authors combined ConvNeXt and ACMix for herbal image classification. The study compares network depths and uses image augmentation. The task is photographic classification.
+paper-pmid-35186106:
+  name_en: Decision-Making System for the Diagnosis of Syndrome Based on Traditional Chinese Medicine Knowledge Graph
+  summary_en: DSDS splits records into symptoms, predicts links to candidate patterns in a medical knowledge graph and combines scores with voting to rank the candidates.
+paper-pmid-36185091:
+  name_en: Deep Learning Based Tongue Prickles Detection in Traditional Chinese Medicine
+  summary_en: After segmenting the tongue into four regions, the team annotated prickles in 224 images and trained a detector to locate them. The evaluation concerns image localization.
+paper-pmid-35392154:
+  name_en: Research on Data Analysis Network of TCM Tongue Diagnosis Based on Deep Learning Technology
+  summary_en: The study compares three regression inputs after tongue segmentation and feature extraction. The combined approach includes a measured blood pressure reading from the imaging date, which matters when interpreting the errors.
+paper-pmid-34671408:
+  name_en: Natural Language Processing Algorithms for Normalizing Expressions of Synonymous Symptoms in Traditional Chinese Medicine
+  summary_en: The authors compare generation and classification approaches for mapping symptom synonyms to standard expressions. A BERT classifier performed best among the four models on the study data.

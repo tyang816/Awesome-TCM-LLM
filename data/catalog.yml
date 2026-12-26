@@ -35640,3 +35640,177 @@ items:
   status: published
   verified_at: '2026-12-26'
   license_note: 'Europe PMC: CC BY-NC-ND'
+- id: paper-pmid-42253198
+  name: A Multimodal Deep Learning Model for Objective Identification of Sub-health Status in Traditional Chinese Medicine
+  title_zh: 舌像、面像和热成像加入专家经验后，分类结果怎样变化
+  type: resource
+  year: 2026
+  venue: Comb Chem High Throughput Screen
+  doi: 10.2174/0113862073484389260528213445
+  summary_zh: 研究收集 1,389 人的三种图像，先训练图像分类模型，再通过结构化提示让 Qwen2.5 引入专家经验。论文分别报告不同类别的表现，适合比较哪些类别仍容易误判。
+  tags:
+  - llm
+  - multimodal
+  - tongue
+  links:
+    DOI: https://doi.org/10.2174/0113862073484389260528213445
+    Europe PMC: https://europepmc.org/article/MED/42253198
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方
+- id: paper-pmid-42909782
+  name: 'When Tradition Meets Algorithms: Ethical Tensions and Professional Identity Reconstruction in the Integration of Traditional Chinese Medicine and Artificial Intelligence'
+  title_zh: AI 进入中医诊疗后，医生的专业角色会怎样改变
+  type: resource
+  year: 2026
+  venue: Curr Med Sci
+  doi: 10.1007/s11596-026-00259-9
+  summary_zh: 这篇来信讨论中医与 AI 结合时的伦理问题和医生的职业认同。可作为讨论临床分工与责任的阅读材料。
+  tags:
+  - ethics
+  - perspective
+  links:
+    DOI: https://doi.org/10.1007/s11596-026-00259-9
+    Europe PMC: https://europepmc.org/article/MED/42909782
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42909782/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方
+- id: paper-pmid-40176367
+  name: Developing the Artificial Intelligence Method and System for "Multiple Diseases Holistic Differentiation" in Traditional Chinese Medicine and Its Interpretability to Clinical Decision
+  title_zh: 怎样把辨证规则和神经网络放在同一套系统里
+  type: resource
+  year: 2025
+  venue: J Evid Based Med
+  doi: 10.1111/jebm.70016
+  summary_zh: 研究将辨证拆成多个层次，用 TCM-BERT-CNN 从文本识别证素，再用已有规则和疾病、证候之间的关系组织预测。读者可以沿着这些步骤查看系统的判断依据。
+  tags:
+  - extract
+  - reasoning
+  - clinical
+  links:
+    DOI: https://doi.org/10.1111/jebm.70016
+    Europe PMC: https://europepmc.org/article/MED/40176367
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方
+- id: paper-pmid-38875060
+  name: A new method for identification of traditional Chinese medicine constitution based on tongue features with machine learning
+  title_zh: 从 1,149 张舌像提取特征研究中医体质分类
+  type: resource
+  year: 2024
+  venue: Technol Health Care
+  doi: 10.3233/thc-240128
+  summary_zh: 研究从舌像提取 45 项特征，比较五种机器学习方法后，将部分模型组合起来。适合和直接使用原始图像的研究对照，比较数据准备方式。
+  tags:
+  - tongue
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3233/thc-240128
+    Europe PMC: https://europepmc.org/article/MED/38875060
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方
+- id: paper-pmid-36374441
+  name: Classifying Chinese Medicine Constitution Using Multimodal Deep-Learning Model
+  title_zh: 舌、面、脉和问卷信息在哪一步合并更合适
+  type: resource
+  year: 2024
+  venue: Chin J Integr Med
+  doi: 10.1007/s11655-022-3541-8
+  summary_zh: 研究采集 540 人的舌像、面像、脉搏波和健康信息。先融合特征再分类，在这项研究中比先各自分类再合并结果表现更好。文章于 2022 年在线发表，2024 年刊出。
+  tags:
+  - tongue
+  - pulse
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1007/s11655-022-3541-8
+    Europe PMC: https://europepmc.org/article/MED/36374441
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 仅列题录与链接，复用条件请查出版方
+- id: paper-pmid-37545883
+  name: Image recognition of traditional Chinese medicine based on deep learning
+  title_zh: 中药材图像识别怎样结合卷积与注意力机制
+  type: resource
+  year: 2023
+  venue: Front Bioeng Biotechnol
+  doi: 10.3389/fbioe.2023.1199803
+  summary_zh: 研究把 ACMix 模块接入 ConvNeXt，对图像做数据增强，并比较不同深度的网络在中药材分类中的表现。论文关注的是照片分类，实物质量还需另行检验。
+  tags:
+  - herbal
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fbioe.2023.1199803
+    Europe PMC: https://europepmc.org/article/MED/37545883
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
+- id: paper-pmid-35186106
+  name: Decision-Making System for the Diagnosis of Syndrome Based on Traditional Chinese Medicine Knowledge Graph
+  title_zh: 怎样从病历症状沿知识图谱寻找候选证候
+  type: resource
+  year: 2022
+  venue: Evid Based Complement Alternat Med
+  doi: 10.1155/2022/8693937
+  summary_zh: DSDS 先把病历拆成若干症状，再预测知识图谱中症状与证候的关联。最后用打分和投票排出候选顺序，可从中查看每一步怎样影响结果。
+  tags:
+  - kg
+  - reasoning
+  links:
+    DOI: https://doi.org/10.1155/2022/8693937
+    Europe PMC: https://europepmc.org/article/MED/35186106
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
+- id: paper-pmid-36185091
+  name: Deep Learning Based Tongue Prickles Detection in Traditional Chinese Medicine
+  title_zh: 怎样在舌像上定位点刺并区分所在区域
+  type: resource
+  year: 2022
+  venue: Evid Based Complement Alternat Med
+  doi: 10.1155/2022/5899975
+  summary_zh: 研究先分割舌体，再区分舌根、舌中、舌尖和舌边。团队在 224 张舌像上标注点刺，训练检测模型定位小目标。研究任务是图像定位。
+  tags:
+  - tongue
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1155/2022/5899975
+    Europe PMC: https://europepmc.org/article/MED/36185091
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
+- id: paper-pmid-35392154
+  name: Research on Data Analysis Network of TCM Tongue Diagnosis Based on Deep Learning Technology
+  title_zh: 舌像和当天的血压记录怎样用于同一项预测任务
+  type: resource
+  year: 2022
+  venue: J Healthc Eng
+  doi: 10.1155/2022/9372807
+  summary_zh: 作者用 U-Net 分割舌体、用 ResNet 提取图像特征，再比较只用舌像、只用血压和合并两者时的回归误差。合并方案仍使用实测血压作为输入。
+  tags:
+  - tongue
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1155/2022/9372807
+    Europe PMC: https://europepmc.org/article/MED/35392154
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
+- id: paper-pmid-34671408
+  name: Natural Language Processing Algorithms for Normalizing Expressions of Synonymous Symptoms in Traditional Chinese Medicine
+  title_zh: 同一种症状有多种写法，怎样归到同一术语
+  type: resource
+  year: 2021
+  venue: Evid Based Complement Alternat Med
+  doi: 10.1155/2021/6676607
+  summary_zh: 论文把症状同义表达的归一化分别做成文本生成与分类任务，比较四种模型。在作者使用的数据上，BERT 分类方法表现较好。
+  tags:
+  - extract
+  - nlp
+  links:
+    DOI: https://doi.org/10.1155/2021/6676607
+    Europe PMC: https://europepmc.org/article/MED/34671408
+  status: published
+  verified_at: '2026-12-26'
+  license_note: 'Europe PMC: CC BY'
