@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 343 | 获取条件 Access 282 · 许可备注 Licence notes 281 | 缺访问说明 61 · 缺许可备注 62 |
+| [数据 · Data](Datasets.md) | 360 | 获取条件 Access 300 · 许可备注 Licence notes 299 | 缺访问说明 60 · 缺许可备注 61 |
 | [模型与产品 · Models](Models.md) | 147 | HF 目录 41 条，41 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 158 | 同族号 157 | 族号待查 1 |
 | [人物 · People](People.md) | 598 | 单列校方导师依据 264 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 813 | 附代码 58 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 814 | 附代码 59 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 227 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -52,12 +52,12 @@ Priorities include regional model hubs, publication updates, library editions, i
 
 ## 数据待查 · Dataset checks
 
-共 70 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
+共 69 项至少缺少一栏记录。缺项只代表目录暂未记录，不能据此判断文件是否开放。点击名称可查看已收录的来源。
 
-70 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
+69 records lack one or both fields. Each appears once. Follow the source to confirm availability and permitted use.
 
 <details>
-<summary>缺获取方式和许可备注 · Both fields missing · 53</summary>
+<summary>缺获取方式和许可备注 · Both fields missing · 52</summary>
 
 | 资料 · Source | 目录 ID |
 | --- | --- |
@@ -87,7 +87,6 @@ Priorities include regional model hubs, publication updates, library editions, i
 | [藏药材资源数据库](<https://nwipb.cas.cn/zy/zyc/index.html>) | `ds-nwipb-tibetan-mm` |
 | [TCM-NER 中药说明书实体识别（OpenKG / CHIP）](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=86819>) | `ds-tcm-ner` |
 | [TCM-QG 中医文献问题生成（CHIP2020）](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=86895>) | `ds-tcm-qg` |
-| [TCM-Suite](<https://tcm-suite.geneis.cn/>) | `ds-tcm-suite` |
 | [SuperTCM 中药生物文化数据库](<https://doi.org/10.1016/j.biopha.2021.112315>) | `ds-supertcm` |
 | [Sowa Rigpa Materia Medica Dataset](<https://doi.org/10.1016/j.dib.2020.106498>) | `ds-sowa-rigpa-mm` |
 | [TCMIO 中医药免疫肿瘤学数据库](<http://tcmio.xielab.net/>) | `ds-tcmio` |

@@ -5243,7 +5243,10 @@
         "cc-by-4.0"
       ],
       "version": "v3",
-      "listed_files": 6
+      "listed_files": 6,
+      "related_ids": [
+        "ds-tcmeval-cpe"
+      ]
     },
     {
       "id": "ds-hwtcm",
@@ -5582,7 +5585,10 @@
       "version": "v5",
       "listed_files": 8,
       "release_date": "2025-10-27",
-      "paper_cited_version_doi": "10.6084/m9.figshare.27184596.v4"
+      "paper_cited_version_doi": "10.6084/m9.figshare.27184596.v4",
+      "related_ids": [
+        "ds-tcmeval-cpe"
+      ]
     },
     {
       "id": "ds-zhongjing-omni",
@@ -6037,7 +6043,7 @@
       "venue": "Zenodo",
       "section": "指令/对话数据集",
       "title_zh": "TCMNSCLC 非小细胞肺癌中医推理真实世界数据集",
-      "summary_zh": "真实世界医案全标注（辨证/治法/汤药/中成药）的中医推理数据集",
+      "summary_zh": "非小细胞肺癌中医推理资料，涵盖辨证、治法与处方。Zenodo 说明列出训练、验证、测试各 3,032、379、379 条，共 3,790 条记录，不能据此计算独立患者人数。两个平台的申请与许可说明不同。",
       "tags": [
         "corpus"
       ],
@@ -6058,8 +6064,12 @@
         }
       ],
       "source_revision": "ac7d3caebde3c3f4024f28c31b614ab9e9435380",
-      "license_note": "HF metadata for zhangxinxin0428/TCMNSCLC lists apache-2.0. Check upstream terms separately.",
-      "access": "gated"
+      "license_note": "Hugging Face requires access acceptance and lists Apache-2.0. The linked Zenodo supplement lists CC BY 4.0 and open files. Verify each release, patient privacy and permitted uses separately.",
+      "access": "gated",
+      "access_checked_at": "2026-12-26",
+      "archive_doi": "10.5281/zenodo.21027568",
+      "archive_access": "public-files",
+      "archive_license": "cc-by-4.0"
     },
     {
       "id": "ds-opentcm-kg",
@@ -14276,14 +14286,16 @@
       "type": "dataset",
       "year": 2026,
       "section": "知识图谱",
-      "summary_zh": "连接疾病、证候、症状和中药的语义知识图谱 2.0，Zenodo 文件为 node-v2-eng260502.csv 与 edge-v2-eng260502.csv。",
+      "summary_zh": "图谱连接疾病、证候、症状和中药，提供节点表和关系表。可对照衍生的药物功效数据，追溯研究如何从图谱整理功效标签。",
       "tags": [
         "kg",
         "herbal"
       ],
       "links": {
         "数据集": "https://zenodo.org/records/18173423",
-        "版本 DOI": "https://doi.org/10.5281/zenodo.20061549"
+        "版本 DOI": "https://doi.org/10.5281/zenodo.20061549",
+        "衍生数据": "https://doi.org/10.5281/zenodo.22168291",
+        "论文": "https://doi.org/10.1055/a-2841-4549"
       },
       "status": "published",
       "verified_at": "2026-12-26",
@@ -14300,7 +14312,11 @@
         "cc-by-4.0"
       ],
       "version": "2.0",
-      "listed_files": 3
+      "listed_files": 3,
+      "related_ids": [
+        "ds-herb-efficacy-relations",
+        "paper-pmid-41895302"
+      ]
     },
     {
       "id": "ds-tcm-term-llm-eval",
@@ -14369,7 +14385,7 @@
       "type": "dataset",
       "year": 2026,
       "section": "知识图谱",
-      "summary_zh": "把中药传统功效从自然语言整理成可计算的药–功效关系，DataCite 说明用途包括知识图谱构建、方剂功效预测和药–症关联。",
+      "summary_zh": "把中药功效说明整理成药物与功效的对应关系，可用来研究方剂标签预测。发布者将 2.1 版标为从病、证、症状与中药知识图谱 2.0 派生。",
       "tags": [
         "kg",
         "herbal",
@@ -14377,7 +14393,9 @@
       ],
       "links": {
         "数据集": "https://zenodo.org/records/18207409",
-        "版本 DOI": "https://doi.org/10.5281/zenodo.22168291"
+        "版本 DOI": "https://doi.org/10.5281/zenodo.22168291",
+        "来源": "https://doi.org/10.5281/zenodo.20061549",
+        "论文": "https://doi.org/10.1055/a-2841-4549"
       },
       "status": "published",
       "verified_at": "2026-12-26",
@@ -14394,7 +14412,11 @@
         "cc-by-4.0"
       ],
       "version": "2.1",
-      "listed_files": 10
+      "listed_files": 10,
+      "related_ids": [
+        "ds-tcm-semkg-v2",
+        "paper-pmid-41895302"
+      ]
     },
     {
       "id": "ds-tonguebench-2694",
@@ -18665,17 +18687,24 @@
       "year": 2022,
       "venue": "iMeta",
       "section": "中药组方 / 提取物",
-      "summary_zh": "把药材鉴定和网络药理放在同一个网站上。Watson 这边现在列着方剂 6692 首、药材 7322 味、化合物 704321 个、蛋白 19319 个、疾病 15437 种。Holmes 用标记基因做药材鉴定。2022 年发表在 iMeta。",
+      "summary_zh": "TCM-suite 有两个入口。Holmes 用标记基因做药材鉴定，Watson 可查方剂、药材、化合物、蛋白和疾病的关联。复现 SC-DHG 时请对照作者引用的 2023 年数据存档，当前网站内容可能已有变化。",
       "tags": [
         "tool",
         "herbal"
       ],
       "links": {
         "网站": "https://tcm-suite.geneis.cn/",
-        "DOI": "https://doi.org/10.1002/imt2.47"
+        "DOI": "https://doi.org/10.1002/imt2.47",
+        "数据存档": "https://doi.org/10.5281/zenodo.10432947"
       },
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-26",
+      "access": "public-portal",
+      "license_note": "The linked 2023 Zenodo snapshot lists CC BY 4.0. The live portal and underlying databases have separate terms.",
+      "access_checked_at": "2026-12-26",
+      "related_ids": [
+        "ds-sc-dhg-reproduction"
+      ]
     },
     {
       "id": "ds-npass",
@@ -47938,10 +47967,16 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1055/a-2841-4549",
-        "Europe PMC": "https://europepmc.org/article/MED/41895302"
+        "Europe PMC": "https://europepmc.org/article/MED/41895302",
+        "功效数据": "https://doi.org/10.5281/zenodo.22168291",
+        "图谱": "https://doi.org/10.5281/zenodo.20061549"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-26",
+      "related_ids": [
+        "ds-tcm-semkg-v2",
+        "ds-herb-efficacy-relations"
+      ]
     },
     {
       "id": "surv-pmid-39315188",
@@ -63570,6 +63605,551 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "license_note": "Both versions list CC BY 4.0 on Zenodo. Hypothesis preprint, not evidence of clinical efficacy."
+    },
+    {
+      "id": "ds-tcmacueval-091",
+      "type": "dataset",
+      "status": "published",
+      "name": "TCMAcuEval 0.9.1",
+      "title_zh": "TCMAcuEval 针灸与中医多题型评测",
+      "section": "评测基准",
+      "tags": [
+        "benchmark",
+        "acupuncture"
+      ],
+      "venue": "Figshare",
+      "year": 2026,
+      "summary_zh": "作者将多种题型放在同一个针灸与中医评测集中，并说明题目经过专家核对。数据集名称中的 0.9.1 与 Figshare 发布版 v3 指代不同。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.32616153.v3"
+      },
+      "access": "public-files",
+      "license_note": "The deposit lists CC BY 4.0. Check third-party source terms separately.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.6084/m9.figshare.32616153.v3",
+      "concept_doi": "10.6084/m9.figshare.32616153",
+      "version": "v3",
+      "listed_files": 15,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "release_date": "2026-12-25"
+    },
+    {
+      "id": "ds-tcm-lcr",
+      "type": "dataset",
+      "status": "published",
+      "name": "TCM-LCR",
+      "title_zh": "TCM-LCR 中医知识、摘要与连贯推理评测",
+      "section": "评测基准",
+      "tags": [
+        "benchmark",
+        "reasoning"
+      ],
+      "venue": "Figshare",
+      "year": 2026,
+      "summary_zh": "包含知识考查、摘要生成、连贯推理和处方调整四类任务。作者说明标注分三个阶段完成，发布页列出五个 JSON 文件。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.33196971.v1"
+      },
+      "access": "public-files",
+      "license_note": "The deposit lists CC BY 4.0. Check third-party source terms separately.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.6084/m9.figshare.33196971.v1",
+      "concept_doi": "10.6084/m9.figshare.33196971",
+      "version": "v1",
+      "listed_files": 5,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "release_date": "2026-08-15"
+    },
+    {
+      "id": "ds-tcmeval-cpe",
+      "type": "dataset",
+      "status": "published",
+      "name": "TCMEval-CPE",
+      "title_zh": "TCMEval-CPE 中医考研评测",
+      "section": "考试数据集",
+      "tags": [
+        "benchmark",
+        "education"
+      ],
+      "venue": "Figshare",
+      "year": 2025,
+      "summary_zh": "项目说明列出 2023 年中医综合考试的 165 道选择题。GitHub 展示示例，Figshare 第 4 版另列两个工作簿和一个笔记本。引用试题前请核对原题权利。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.28682180.v4",
+        "代码": "https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-CPE"
+      },
+      "access": "public-files",
+      "license_note": "DataCite lists CC BY 4.0 for the deposit. Original examination questions may have separate terms.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.6084/m9.figshare.28682180.v4",
+      "concept_doi": "10.6084/m9.figshare.28682180",
+      "version": "v4",
+      "listed_files": 3,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "release_date": "2025-10-22",
+      "repository_revision": "40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
+      "related_ids": [
+        "ds-tcmeval-sdt",
+        "ds-tcmeval-pa",
+        "ds-tcmeval-formula-example"
+      ]
+    },
+    {
+      "id": "ds-tcmeval-formula-example",
+      "type": "dataset",
+      "status": "published",
+      "name": "TCMEval Formula classification examples",
+      "title_zh": "TCMEval 方剂分类示例",
+      "section": "评测基准",
+      "tags": [
+        "benchmark",
+        "prescription"
+      ],
+      "venue": "GitHub",
+      "year": 2024,
+      "summary_zh": "作者描述的完整任务涉及 2,442 条记录。当前项目目录只核到示例工作簿和说明，不能把 2,442 条当作已发布文件中的样本量。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "数据集": "https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula"
+      },
+      "access": "sample",
+      "license_note": "Only the example listing was verified. No blanket licence for the full collection was established.",
+      "access_checked_at": "2026-12-26",
+      "repository_revision": "40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
+      "revision_url": "https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-Formula",
+      "year_basis": "项目说明标注的示例发布年",
+      "related_ids": [
+        "ds-tcmeval-cpe"
+      ]
+    },
+    {
+      "id": "ds-psui-acupoint-selection",
+      "type": "dataset",
+      "status": "published",
+      "name": "Acupoint selection and combination analysis for PSUI",
+      "title_zh": "PSUI 研究的选穴与组合分析资料",
+      "section": "公开资料整理",
+      "tags": [
+        "acupuncture",
+        "corpus"
+      ],
+      "venue": "Figshare",
+      "year": 2024,
+      "summary_zh": "发布者将选穴与组合分析的相关材料打包为一份压缩档。可核对研究如何整理选穴资料，不能由选择频次推断临床效果。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.25403227.v1"
+      },
+      "access": "public-files",
+      "license_note": "The deposit lists CC BY 4.0. Check third-party source terms separately.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.6084/m9.figshare.25403227.v1",
+      "concept_doi": "10.6084/m9.figshare.25403227",
+      "version": "v1",
+      "listed_files": 1,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "release_date": "2024-03-13"
+    },
+    {
+      "id": "ds-tcm-prescription-split-audit",
+      "type": "dataset",
+      "status": "published",
+      "name": "Leakage audit for TCM prescription recommendation",
+      "title_zh": "中医处方推荐评测的分组与数据泄漏核查",
+      "section": "评测基准",
+      "tags": [
+        "benchmark",
+        "prescription"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "发布者提供分组清单、按组划分的训练测试资料及评测文件。适合检查原始样本和增强样本是否跨组重复。病例使用需另核授权和脱敏范围。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.20625612"
+      },
+      "access": "public-files",
+      "license_note": "CC BY 4.0 is listed for the deposit. Verify privacy, consent and source-level rights before reuse. No individual records were inspected.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.20625612",
+      "concept_doi": "10.5281/zenodo.20625611",
+      "release_date": "2026-11-08",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "listed_files": 1
+    },
+    {
+      "id": "ds-tcm-terminology-variation-six-models",
+      "type": "dataset",
+      "status": "published",
+      "name": "Model-generated variation in TCM terminology",
+      "title_zh": "六个模型的中医术语译法比较",
+      "section": "评测基准",
+      "tags": [
+        "benchmark",
+        "translation"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "比较 2007 和 2022 年两版 WHO 术语表中英译不同的 80 个中医术语。六个模型在六段中文语境中分别进行三轮翻译，可核查同一模型前后是否一致。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.22209064"
+      },
+      "access": "public-files",
+      "license_note": "CC BY 4.0 for the deposit. Referenced WHO materials have their own terms.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.22209064",
+      "concept_doi": "10.5281/zenodo.22209063",
+      "release_date": "2026-08-31",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "listed_files": 1
+    },
+    {
+      "id": "ds-tibmed-csp",
+      "type": "dataset",
+      "status": "published",
+      "name": "TibMed-CSP",
+      "title_zh": "TibMed-CSP 藏医病历结构化与术语对照",
+      "section": "东亚传统医学",
+      "tags": [
+        "east-asian-tm",
+        "corpus",
+        "ner"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "发布说明列出藏医文本结构化的参考实现、模型检查点和 4,826 份记录，分两个压缩包。此处仅收题录，未检查个体记录或确认可用授权。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.24151220"
+      },
+      "access": "public-files",
+      "license_note": "CC BY 4.0 is listed for the deposit. Verify privacy, consent and source-level rights before reuse. No individual records were inspected.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.24151220",
+      "concept_doi": "10.5281/zenodo.24151219",
+      "release_date": "2026-11-12",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "listed_files": 2
+    },
+    {
+      "id": "ds-china-tcm-province-panel",
+      "type": "dataset",
+      "status": "published",
+      "name": "Chinese provincial TCM health resources, 2015–2024",
+      "title_zh": "中国省级中医药卫生资源面板数据",
+      "section": "公开资料整理",
+      "tags": [
+        "dataset",
+        "policy"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "以 31 个省级地区和年份为观察单位，覆盖 2015 至 2024 年，整理卫生资源与地区差异指标。Zenodo 文件受限，能查研究范围和来源说明。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.23266115"
+      },
+      "access": "restricted-files",
+      "license_note": "The record lists CC BY 4.0, but the files are restricted. Check the original statistical sources as well.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.23266115",
+      "concept_doi": "10.5281/zenodo.18857029",
+      "release_date": "2026-10-09",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "id": "ds-kampo-jader-diuretic-aggregate",
+      "type": "dataset",
+      "status": "published",
+      "name": "Kampo co-reporting in JADER by diuretic class",
+      "title_zh": "日本 JADER 汉方共同报告分组统计",
+      "section": "东亚传统医学",
+      "tags": [
+        "east-asian-tm",
+        "safety"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "按利尿剂类别整理 2,538 份符合研究标准的自发报告。存档含汇总计数和核验脚本。共同报告情况不能用来计算用药者的实际风险或证明因果关系。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.25384209"
+      },
+      "access": "public-files",
+      "license_note": "The aggregate archive lists CC BY 4.0. The original Japanese reporting database has separate terms.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.25384209",
+      "concept_doi": "10.5281/zenodo.25384208",
+      "release_date": "2026-12-18",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "version": "1.0",
+      "listed_files": 1
+    },
+    {
+      "id": "ds-sc-dhg-reproduction",
+      "type": "dataset",
+      "status": "published",
+      "name": "SC-DHG reproducibility materials",
+      "title_zh": "SC-DHG 超图关联预测复现资料",
+      "section": "知识图谱",
+      "tags": [
+        "kg",
+        "herbal"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "包含关系表、预设负样本、实体名称和预先计算的向量。复现时需区分数据快照、算法代码和运行结果，发布者没有随包提供训练检查点。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.21438148",
+        "代码": "https://github.com/wudachui3215-glitch/SC-DHG",
+        "来源": "https://doi.org/10.5281/zenodo.10432947"
+      },
+      "access": "public-files",
+      "license_note": "Zenodo lists CC BY 4.0 for the archive. The code project lists MIT. Check each upstream dataset.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.21438148",
+      "concept_doi": "10.5281/zenodo.21438147",
+      "release_date": "2026-07-19",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "version": "1.0.0",
+      "listed_files": 1,
+      "related_ids": [
+        "ds-tcm-suite",
+        "tool-sc-dhg"
+      ]
+    },
+    {
+      "id": "tool-sc-dhg",
+      "name": "SC-DHG",
+      "type": "resource",
+      "year": 2026,
+      "venue": "GitHub",
+      "tags": [
+        "tool",
+        "kg"
+      ],
+      "links": {
+        "代码": "https://github.com/wudachui3215-glitch/SC-DHG",
+        "数据集": "https://doi.org/10.5281/zenodo.21438148"
+      },
+      "summary_zh": "用超图方法研究中药和疾病之间的关联。代码与复现实验数据分开发布，评测前请核对固定负样本和所用数据版本。",
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "source_revision": "7a3ebb592d439ab1f8ef03c315d964c5c2029bd8",
+      "year_basis": "按配套复现资料的发布时间",
+      "license_note": "The repository lists MIT. The companion archive lists CC BY 4.0. Check separate upstream terms.",
+      "related_ids": [
+        "ds-sc-dhg-reproduction"
+      ]
+    },
+    {
+      "id": "ds-chiba-chukei-juniho-ko",
+      "type": "dataset",
+      "status": "published",
+      "name": "Chūkei jūnihō kō · Chiba transcription",
+      "title_zh": "千叶大学藏《仲景十二法考》转录本",
+      "section": "东亚传统医学",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "ai-transcription",
+        "east-asian-tm"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "权田直助怎样把张仲景的治法分为十二类？可从方名、双栏小注和卷末附方入手，按 23 幅原图核对。两份 AI 读稿经过对照，仍需人工校读。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.25419493",
+        "馆藏原书": "https://kokusho.nijl.ac.jp/biblio/300055425",
+        "IIIF": "https://kokusho.nijl.ac.jp/biblio/300055425/manifest"
+      },
+      "access": "public-files",
+      "license_note": "The transcription deposit lists CC BY 4.0. Check the holding library’s separate image terms. AI-assisted transcription, not fully proofread.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.25419493",
+      "concept_doi": "10.5281/zenodo.25419139",
+      "release_date": "2026-12-19",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "version": "0.2.0",
+      "listed_files": 1,
+      "source_canvases": 23,
+      "shelfmark": "300055425",
+      "transcription_topic": "术语与分类"
+    },
+    {
+      "id": "ds-chiba-shokan-kinki-measures",
+      "type": "dataset",
+      "status": "published",
+      "name": "Shōkan Kinki yakuhō bunryōkō · Chiba transcription",
+      "title_zh": "千叶大学藏《伤寒金匮药方分量考》转录本",
+      "section": "东亚传统医学",
+      "tags": [
+        "classics",
+        "ancient-books",
+        "ai-transcription",
+        "east-asian-tm"
+      ],
+      "venue": "Zenodo",
+      "year": 2026,
+      "summary_zh": "这部 1812 年的日本医籍从钱币图、尺度和引文考察古代量制。69 幅原图可与保留旁训的转录本对读。AI 读稿尚未完成人工通校，仅供文献研究。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "版本 DOI": "https://doi.org/10.5281/zenodo.25426538",
+        "馆藏原书": "https://kokusho.nijl.ac.jp/biblio/300055052",
+        "IIIF": "https://kokusho.nijl.ac.jp/biblio/300055052/manifest"
+      },
+      "access": "public-files",
+      "license_note": "The transcription deposit lists CC BY 4.0. Check the holding library’s separate image terms. AI-assisted transcription, not fully proofread.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.5281/zenodo.25426538",
+      "concept_doi": "10.5281/zenodo.25426005",
+      "release_date": "2026-12-20",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "version": "0.2.0",
+      "listed_files": 1,
+      "source_canvases": 69,
+      "shelfmark": "300055052",
+      "transcription_topic": "古籍识读与标注"
+    },
+    {
+      "id": "ds-tcmner2026",
+      "type": "dataset",
+      "status": "published",
+      "name": "TCMNER2026",
+      "title_zh": "TCMNER2026 中医医案实体识别",
+      "section": "公开资料整理",
+      "tags": [
+        "corpus",
+        "ner"
+      ],
+      "venue": "IEEE DataPort",
+      "year": 2026,
+      "summary_zh": "作者报告从 6,819 份医案中标出 221,318 个实体，分为 11 类。适合研究中医术语抽取和专家标注分歧。已核对项目页和 DOI，完整文件的访问条件待核。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "DOI": "https://doi.org/10.21227/s6sh-nc79",
+        "数据集": "https://ieee-dataport.org/documents/tcmner2026"
+      },
+      "access": "project-catalogue",
+      "license_note": "The DOI record lists CC BY 4.0. Verify file access, casebook rights, consent and privacy requirements separately.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.21227/s6sh-nc79",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "id": "ds-tcm-fd-ffhq",
+      "type": "dataset",
+      "status": "published",
+      "name": "TCM Facial Diagnosis (TCM-FD)",
+      "title_zh": "TCM-FD 人脸图像多任务标注",
+      "section": "公开资料整理",
+      "tags": [
+        "multimodal",
+        "vision"
+      ],
+      "venue": "IEEE DataPort",
+      "year": 2025,
+      "summary_zh": "作者为 20,182 张来自 FFHQ 的人脸图像标注 11 个面诊指标，用于比较图像分类任务。标签不等同于临床诊断。原图授权和文件下载条件须单独核对。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "DOI": "https://doi.org/10.21227/t0e9-ws87",
+        "数据集": "https://ieee-dataport.org/documents/tcm-facial-diagnosis-tcm-fd-dataset"
+      },
+      "access": "project-catalogue",
+      "license_note": "DataCite lists CC BY 4.0 for the deposit. This does not grant rights to the underlying FFHQ photographs or to use identifiable faces.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.21227/t0e9-ws87",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "id": "ds-acupuncture-portuguese-agreement",
+      "type": "dataset",
+      "status": "published",
+      "name": "Portuguese acupuncture agreement data",
+      "title_zh": "葡语针灸诊断与选穴一致性资料",
+      "section": "公开资料整理",
+      "tags": [
+        "acupuncture",
+        "terminology"
+      ],
+      "venue": "Mendeley Data",
+      "year": 2017,
+      "summary_zh": "收录 69 个葡语中医诊断名和 361 个穴位名，可比较六位专家与教材的选穴差异。登记页另列 R 分析脚本。这里只索引研究资料。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "DOI": "https://doi.org/10.17632/kbgsnjtbvy.1",
+        "数据集": "https://data.mendeley.com/datasets/kbgsnjtbvy/1"
+      },
+      "access": "public-files",
+      "license_note": "The deposit lists CC BY 4.0. Check original sources and protect rater privacy.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.17632/kbgsnjtbvy.1",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "version": "1"
+    },
+    {
+      "id": "ds-global-tcim-trials-atlas",
+      "type": "dataset",
+      "status": "published",
+      "name": "Global TCIM Trials Atlas",
+      "title_zh": "全球传统、补充与整合医学临床试验图谱",
+      "section": "公开资料整理",
+      "tags": [
+        "dataset",
+        "clinical-trials"
+      ],
+      "venue": "Harvard Dataverse",
+      "year": 2026,
+      "summary_zh": "研究者把 18 个注册平台的 58,821 条登记关联为 56,146 项研究，标出传统诊断如何用于试验设计。46,414 项归入核心或可能相关的传统、补充与整合医学研究。中医仅占其中一部分。",
+      "verified_at": "2026-12-26",
+      "links": {
+        "DOI": "https://doi.org/10.7910/dvn/vs1lqn",
+        "数据集": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/VS1LQN"
+      },
+      "access": "project-catalogue",
+      "license_note": "The DOI record lists CC0 1.0. File availability and terms for the contributing registries need separate verification.",
+      "access_checked_at": "2026-12-26",
+      "doi": "10.7910/dvn/vs1lqn",
+      "declared_licenses": [
+        "cc0-1.0"
+      ],
+      "version": "1.0"
     }
   ]
 }

@@ -37,16 +37,21 @@
 - **中医药与抑郁研究的文献计量资料** · `公开记录` · `CC BY 4.0` — 汇集 2012 至 2026 年 WoS 核心合集中的英文论文与综述，检索截至 2026 年 9 月 27 日。附检索式和中英说明，适合追查筛选范围和研究主题变化。 [[DOI](https://doi.org/10.57760/sciencedb.014wh)] [[发布页](https://www.scidb.cn/detail?dataSetId=55a1199b58574567be39e3925c80e045)]
 - **两版 WHO 标准中的 49 个脉诊术语中英对照** · `公开记录` — 研究者整理 2007 年与 2022 年标准中共有的 49 个术语，并把英译变化分为保留、扩展、替换三类。适合核对旧译和新译，引用规范条文时仍需查原标准。 [[DOI](https://doi.org/10.5281/zenodo.21858469)] [[配套论文](https://doi.org/10.1186/s13010-026-00236-z)]
 - **Tongue-FLD 舌照与超声分组研究资料** · `核对发布页` — 项目列出 5,717 个样本，三组各 3,690、1,512 和 515 个。MFF-TDF 论文另列代码与数据入口。三个项目的队列描述有重合，未逐文件对比，样本数不能相加。图像复用条件另核。 [[HSM-TDF](https://github.com/MLDMXM2017/HSM-TDF)] [[HM-TDF](https://github.com/MLDMXM2017/HM-TDF)] [[MFF-TDF](https://github.com/MLDMXM2017/MFF-TDF)] [[关联论文](https://doi.org/10.1016/j.jare.2025.10.003)] [[开放论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316548/)]
+- **TCMNER2026 中医医案实体识别** · `项目目录` · `CC BY 4.0` — 作者报告从 6,819 份医案中标出 221,318 个实体，分为 11 类。适合研究中医术语抽取和专家标注分歧。已核对项目页和 DOI，完整文件的访问条件待核。 [[DOI](https://doi.org/10.21227/s6sh-nc79)] [[数据集](https://ieee-dataport.org/documents/tcmner2026)]
+- **全球传统、补充与整合医学临床试验图谱** · `项目目录` · `CC0 1.0` — 研究者把 18 个注册平台的 58,821 条登记关联为 56,146 项研究，标出传统诊断如何用于试验设计。46,414 项归入核心或可能相关的传统、补充与整合医学研究。中医仅占其中一部分。 [[DOI](https://doi.org/10.7910/dvn/vs1lqn)] [[数据集](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/VS1LQN)]
+- **中国省级中医药卫生资源面板数据** · `文件受限` · `CC BY 4.0` — 以 31 个省级地区和年份为观察单位，覆盖 2015 至 2024 年，整理卫生资源与地区差异指标。Zenodo 文件受限，能查研究范围和来源说明。 [[版本 DOI](https://doi.org/10.5281/zenodo.23266115)]
 - **中药产品中文评论与情感分类** · `公开记录` — 数据卡列出 259 种产品的 234,879 条评论，按九比一分为训练和验证集。可用于研究类别失衡和消费评价，评论情感不能用来判断疗效。 [[数据集](https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment)]
 - **xihao1/Traditional-Chinese-Medicine-Knowledge** · `文件可见` — 整理自中医药基础理论与临床知识的结构化中医知识数据集，发布于 Hugging Face（2025年7月）。 [[数据集](https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge)]
 - **足部穴位标记数据** · `访问受限` — ScienceDB 登记了足部穴位标记资料。文件获取受限，公开说明未列样本数、标记点清单和标注格式。 [[DOI](https://doi.org/10.57760/sciencedb.23717)] [[发布页](https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c)]
 - **中医妇科专科症状同义词表** · `公开记录` · `CC BY-NC-SA 4.0` — 将崩漏、闭经、不孕和痛经四类文献中的症状表达对应到首选词。可做术语归一化评测，范围不含通用舌象、脉象描述。 [[DOI](https://doi.org/10.57760/sciencedb.25613)] [[发布页](https://www.scidb.cn/detail?dataSetId=ae0eabd45b64455bb55c2828fa158021)]
+- **TCM-FD 人脸图像多任务标注** · `项目目录` · `CC BY 4.0` — 作者为 20,182 张来自 FFHQ 的人脸图像标注 11 个面诊指标，用于比较图像分类任务。标签不等同于临床诊断。原图授权和文件下载条件须单独核对。 [[DOI](https://doi.org/10.21227/t0e9-ws87)] [[数据集](https://ieee-dataport.org/documents/tcm-facial-diagnosis-tcm-fd-dataset)]
 - **舌像分割和分类研究资料** · `公开记录` — 发布页将研究任务列为舌像分割与分类，提供一个文件。页面未说明图像数量、标注格式或训练集划分，暂不能据此复现评测。 [[DOI](https://doi.org/10.5281/zenodo.15240589)]
 - **针刺提插与捻转的三维动作追踪数据** · `核对发布页` — 研究者在大鼠实验中记录提插、捻转的三维轨迹，并整理行为测量和机器学习结果。这是动物实验。DataCite 列出 CC BY 4.0，Figshare 的许可栏为空，复用前需确认。 [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)]
 - **中成药公开数据集（RAG-CPMF）** — RAG-CPMF配套的持续更新大规模中成药公开数据 [[数据](https://gitee.com/tcmdoc/cpm)] [[论文](https://doi.org/10.1016/j.phrs.2025.107883)]
 - **手机舌照与 2 型糖尿病分组数据** · `公开记录` — 按是否患 2 型糖尿病分组，每位参与者拍摄五次。训练与测试宜按人分开。第 2 版的相机说明与初版有差异，未核对图像是否更换。 [[DOI](https://doi.org/10.17632/hyb44jf936.2)] [[发布页](https://data.mendeley.com/datasets/hyb44jf936/2)] [[初版](https://doi.org/10.17632/hyb44jf936.1)] [[版本比较](https://data.mendeley.com/datasets/compare/hyb44jf936)]
 - **awesome_Chinese_medical_NLP** · `可查目录` — 中文医学自然语言处理资料目录，可按术语、语料、词向量、知识图谱、问答和评测查找。下载条件及授权要看每个原项目。 [[资料](https://github.com/GanjinZero/awesome_Chinese_medical_NLP)]
 - **中医专业词汇自定义词典** · `公开记录` — 发布者将中医术语整理成自定义词典，用来提高模型处理专业词汇时的权重。可对照自己的分词和检索词表检查漏词。登记许可为 ODC-BY。 [[DOI](https://doi.org/10.57760/sciencedb.14758)]
+- **PSUI 研究的选穴与组合分析资料** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 发布者将选穴与组合分析的相关材料打包为一份压缩档。可核对研究如何整理选穴资料，不能由选择频次推断临床效果。 [[版本 DOI](https://doi.org/10.6084/m9.figshare.25403227.v1)]
 - **TongueImage 复杂背景舌体分割资料** · `核对发布页` — 发布者仅说明用于复杂环境下的舌体分割，没有在介绍里列出原图和标注数量。请先核对文件构成，许可限非商业使用。 [[数据集](https://data.mendeley.com/datasets/ch5j8c8vg3/1)] [[DOI](https://doi.org/10.17632/ch5j8c8vg3.1)]
 - **丹参根系扫描图像与统计分析材料** · `公开记录` — 提供丹参根系扫描图及统计分析材料。可追踪从扫描图像到根系表型指标的关系，使用时应区分原始扫描和分析结果。 [[数据集](https://zenodo.org/records/8151629)] [[DOI](https://doi.org/10.5281/zenodo.8151629)]
 - **内蒙古自治区民族药目录** — 内蒙古自治区医疗保障局公开的民族药目录，以蒙医成方为主。公开稿日期为2023年12月25日。正文标题是内蒙古自治区民族药目录，备注写明目录内民族药按乙类管理。这是医保收载目录，不是蒙药成分研究库。 [[目录](https://ylbzj.nmg.gov.cn/zwgk/zfxxgk/fdzdgknr/bmwj/202312/P020231225623619008689.pdf)]
@@ -59,6 +64,7 @@
 - **中医体质量表计分代码** · `文件可见` · `CC BY 4.0` · `列出 3 个文件` — 中医体质量表 CCMQ 的 SAS 代码、SPSS 语法和一份 Excel 测试表，用来按问卷计算体质。2021 年 1 月发布，许可 CC BY 4.0。 [[DOI](https://doi.org/10.5281/zenodo.4431679)] [[数据](https://zenodo.org/records/4431679)]
 - **12 类药用花卉图像分类数据** · `核对发布页` — 第 2 版有 1,716 张原图，按 8∶1∶1 划分训练、验证和测试集。发布方对训练和验证图像做了增强。原图来自网络检索，复用前还要核对图片权利。 [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[论文](https://doi.org/10.1016/j.dib.2021.107655)]
 - **kiang/tcml** · `文件可见` — 台湾地区中药许可证的第三方归档，列出表格和 JSON 版本。代码标为 MIT，数据单列 CC BY 及署名要求。许可状态以原发证部门公告为准。 [[代码](https://github.com/kiang/tcml)] [[数据许可](https://github.com/kiang/tcml/blob/ed978adbe4213b0125a9fc44e06da93b04e551a7/LICENSE-DATA)]
+- **葡语针灸诊断与选穴一致性资料** · `文件可见` · `CC BY 4.0` — 收录 69 个葡语中医诊断名和 361 个穴位名，可比较六位专家与教材的选穴差异。登记页另列 R 分析脚本。这里只索引研究资料。 [[DOI](https://doi.org/10.17632/kbgsnjtbvy.1)] [[数据集](https://data.mendeley.com/datasets/kbgsnjtbvy/1)]
 - **模拟针刺实验的感觉评分与生理信号** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 实验资料说明列出基线表、针感和三类生理测量，包括心率、皮肤电导及瞳孔大小。可据此核对主观记录和仪器信号的区别。 [[DOI](https://doi.org/10.6084/m9.figshare.1094881.v1)] [[发布页](https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881)]
 
 <a name="catalog-topic-2"></a>
@@ -91,7 +97,7 @@
 - **DCABM-TCM 中药入血成分与代谢物库** — DCABM-TCM 从论文中整理方剂、药材、入血成分与代谢物，并记录检测条件。比较研究前要核对样品与检测方法。 [[网站](http://bionet.ncpsb.org.cn/dcabm-tcm/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10428213/)] [[DOI](https://doi.org/10.1021/acs.jcim.3c00365)]
 - **藏药材资源数据库** — 中国科学院西北高原生物研究所藏药研究重点实验室公开的藏药材名录（藏医）。页面为学名、拉丁名、药材名和药用部位表，并写明共15页；条目链接路径为2022年3–4月。这是药材名录，不是成分–靶点库。 [[网站](https://nwipb.cas.cn/zy/zyc/index.html)]
 - **治法–处方与药材剂量表** · `文件可见` — 按治法、处方和药材编号整理的表格，含多种文件格式及预测脚本。不同格式可能描述同一批记录，统计前需去重。 [[数据集](https://github.com/lin-haust/TCM-prescription-datasets)]
-- **TCM-Suite** — 把药材鉴定和网络药理放在同一个网站上。Watson 这边现在列着方剂 6692 首、药材 7322 味、化合物 704321 个、蛋白 19319 个、疾病 15437 种。Holmes 用标记基因做药材鉴定。2022 年发表在 iMeta。 [[网站](https://tcm-suite.geneis.cn/)] [[DOI](https://doi.org/10.1002/imt2.47)]
+- **TCM-Suite** · `公开入口` — TCM-suite 有两个入口。Holmes 用标记基因做药材鉴定，Watson 可查方剂、药材、化合物、蛋白和疾病的关联。复现 SC-DHG 时请对照作者引用的 2023 年数据存档，当前网站内容可能已有变化。 [[网站](https://tcm-suite.geneis.cn/)] [[DOI](https://doi.org/10.1002/imt2.47)] [[数据存档](https://doi.org/10.5281/zenodo.10432947)]
 - **SymMap 2.0 症状映射中医药数据库** — SymMap 连接中医症状、现代医学症状、草药、成分、靶点和疾病。原论文便于理解术语映射。下载 2.0 版关系表时另记数据版本。 [[网站](http://www.symmap.org/)] [[数据](http://www.symmap.org/download/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6323958/)] [[DOI](https://doi.org/10.1093/nar/gky1021)]
 - **LTM-TCM 中西医分子表型链接库**（官网已挂） — 把十四个中药库，以及临床记录和古籍，接到症状、方剂、植物、成分和靶点上。库里有 1928 个症状、48126 首方、9122 种植物、34967 个成分和 13109 个靶点。cloud.tasly.com 这次域名解析不到。 [[原网站](http://cloud.tasly.com/#/tcm/home)] [[DOI](https://doi.org/10.1016/j.phrs.2022.106185)]
 - **HIT 2.0 草药成分靶点库**（服务异常） — 人工审核的草药成分–靶点活性对（约1237成分/2208靶点），覆盖2000–2020文献；门户可打开，分析后端端口当前不通 [[网站](http://hit2.badd-cao.net/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/)] [[DOI](https://doi.org/10.1093/nar/gkab1011)]
@@ -181,10 +187,12 @@
 - **东亚医学协会医学古典文本** · `可查目录` — 日本东亚医学协会的古典文本目录。可按书名查《素问》《灵枢》《金匮要略》《难经》等。引用前需再查底本、转录方式与具体版本。 [[网站](https://aeam.jp/koten/)] [[原始文件](https://aeam.jp/wp/wp-content/uploads/2024/03/shanghanlun.pdf)]
 - **VTM-TDA Benchmark** · `文件可见` · `CC BY 4.0` · `列出 4 个文件` — 从杜德利《越南药用植物与药物》整理的越南传统医学计算基准，含724个已与POWO、PubChem等对齐的基原，以及1635条历史处方。 [[数据集](https://zenodo.org/records/23075405)] [[版本 DOI](https://doi.org/10.5281/zenodo.23075405)]
 - **TreeProbe** · `公开入口` — TreeProbe 用藏医知识考察模型在不同医学传统之间的表现。预印本指向匿名项目页，本次只核到入口，文件和复用条款仍待确认。 [[论文](https://arxiv.org/abs/2608.00640)] [[代码](https://anonymous.4open.science/r/TreeProbe/)]
+- **TibMed-CSP 藏医病历结构化与术语对照** · `文件可见` · `CC BY 4.0` · `列出 2 个文件` — 发布说明列出藏医文本结构化的参考实现、模型检查点和 4,826 份记录，分两个压缩包。此处仅收题录，未检查个体记录或确认可用授权。 [[版本 DOI](https://doi.org/10.5281/zenodo.24151220)]
 - **千叶大学藏《脉诀简略》数字转录本** · `公开记录` — 1680 年刊本以汉字和片假名解释脉诊术语，目录题名与卷首题名不同。转录者保留异名并记录夹页正反面的位置。AI 辅助转录未完成人工通校，原图需另查馆藏。 [[DOI](https://doi.org/10.5281/zenodo.25646808)] [[原书目录](https://kokusho.nijl.ac.jp/biblio/300055146)] [[馆藏](https://alc.chiba-u.jp/c-arc/koisho/)]
 - **千叶大学藏《脉学辑要》数字转录本** · `公开记录` — 三卷合订，序署 1795 年。转录本把脉名、历代医家引文及编者按语与原图位置对应，便于核查引文出处。AI 辅助转录仍有疑读，馆藏影像没有随附。 [[DOI](https://doi.org/10.5281/zenodo.25465224)] [[原书目录](https://kokusho.nijl.ac.jp/biblio/300054564)] [[馆藏](https://alc.chiba-u.jp/c-arc/koisho/)]
 - **韩医领域嵌入对比学习数据** · `文件可见` — 从韩医术语与本体构造的query–positive–negatives（约11.3万对），用于BGE-M3等检索微调 [[数据集](https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset)]
 - **医师修订的汉方问诊基准** · `访问受限` — 日语汉方问诊评测包含 74 个场景和 310 条评分标准。参考回答由模型起草、医师修订，不宜当作医师独立答题基线。1.3.0 版代码可查，Zenodo 文件当前受限。 [[论文](https://doi.org/10.64898/2026.10.07.26365005)] [[版本记录](https://doi.org/10.5281/zenodo.23129442)] [[评测代码](https://github.com/medicalcloud/kampobench)]
+- **日本 JADER 汉方共同报告分组统计** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 按利尿剂类别整理 2,538 份符合研究标准的自发报告。存档含汇总计数和核验脚本。共同报告情况不能用来计算用药者的实际风险或证明因果关系。 [[版本 DOI](https://doi.org/10.5281/zenodo.25384209)]
 - **千叶大学藏《医学玄旨》数字转录本** · `公开记录` — 1728 年刊本分上下两册，包含脉诊和医学图式。转录者把文字定位到 69 幅原图，另标存疑字和作者名异文。AI 辅助转录尚未完成全文人工校订，原图请查馆藏。 [[DOI](https://doi.org/10.5281/zenodo.25432088)] [[原书目录](https://kokusho.nijl.ac.jp/biblio/300055451)] [[馆藏](https://alc.chiba-u.jp/c-arc/koisho/)]
 - **HerbPairIAM** · `文件可见` · `CC BY 4.0` · `列出 9 个文件` — 汉方复方药物不良反应信号的成分归因数据与模型产物，Zenodo 记录含 HerbPairIAM zip 及 README。 [[数据集](https://zenodo.org/records/19326537)] [[版本 DOI](https://doi.org/10.5281/zenodo.20821998)]
 - **健康成人韩医诊察数据集** · `向作者申请` — 论文介绍健康成人的韩医诊察指标与多年采集过程。作者说明因涉及隐私，数据不公开，研究者需联系通讯作者申请。 [[论文](https://doi.org/10.3390/healthcare12090918)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11083928/)]
@@ -254,13 +262,17 @@
 - **TCMProof 智能体推理评测与运行记录** · `公开记录` — 公开部分包含 120 组测试问题和 4 套系统的 480 条运行轨迹，记录智能体查询了什么、调用了哪些工具。题目由研究者构造，完整题库未公开。数据与文档采用 CC BY 4.0，代码为 MIT。 [[DOI](https://doi.org/10.5281/zenodo.23729476)]
 - **TCMPHal 中药学问答幻觉检测数据集** · `文件可见` — 中药学问答中的幻觉检测集，项目说明为一万组带标注问答。目录列出数据压缩包和检测脚本，可对照直接回答、提供知识与引入检索结果三种条件。 [[论文](https://aclanthology.org/2026.lrec-1.552/)] [[数据与代码](https://github.com/hanninaa/TCMP)] [[会议](https://lrec.elra.info/lrec2026-main-552)]
 - **从病机到处方的真实病历推理基准** — 2000份多中心电子病历，检验模型能否按病例证据完成从病因病机到处方的推理 [[论文](https://arxiv.org/abs/2610.04215)]
+- **TCMAcuEval 针灸与中医多题型评测** · `文件可见` · `CC BY 4.0` · `列出 15 个文件` — 作者将多种题型放在同一个针灸与中医评测集中，并说明题目经过专家核对。数据集名称中的 0.9.1 与 Figshare 发布版 v3 指代不同。 [[版本 DOI](https://doi.org/10.6084/m9.figshare.32616153.v3)]
+- **TCM-LCR 中医知识、摘要与连贯推理评测** · `文件可见` · `CC BY 4.0` · `列出 5 个文件` — 包含知识考查、摘要生成、连贯推理和处方调整四类任务。作者说明标注分三个阶段完成，发布页列出五个 JSON 文件。 [[版本 DOI](https://doi.org/10.6084/m9.figshare.33196971.v1)]
 - **TCM-DiagCommit** · `文件可见` — 从 1,834 个源病例生成 23,842 条任务记录，分三次提供线索。衍生任务标为 CC BY 4.0，代码为 MIT，原始 TCM-SD 另标 CC BY-NC-SA 4.0。复用前需核对各部分授权。 [[论文](https://arxiv.org/abs/2610.37243)] [[代码](https://github.com/Ethan-ai637/TCM-DiagCommit)] [[数据集](https://github.com/Ethan-ai637/TCM-DiagCommit/tree/main/data)] [[任务许可](https://github.com/Ethan-ai637/TCM-DiagCommit/blob/5dfea9a6fd5ec826e4ab391548fac88e81a5be46/LICENSE-DATA.md)] [[源数据说明](https://github.com/Borororo/ZY-BERT)]
 - **TCM-BEST4SDT 辨证论治及知识、伦理与安全评测** · `文件可见` · `CC BY 4.0` · `列出 25 个文件` — 基准含 600 条样本。Figshare 第 8 版共列 25 个文件，含数据、评测脚本和插图。数据存档标注 CC BY 4.0，代码仓库另列 Apache-2.0。 [[数据集](https://github.com/DYJG-research/TCM-BEST4SDT)] [[论文](https://arxiv.org/abs/2512.02816)] [[正式发表](https://doi.org/10.1038/s41597-026-07587-4)] [[版本 DOI](https://doi.org/10.6084/m9.figshare.30615956.v8)]
 - **TCM-AQA61 / CME-AQA 针灸推拿动作质量评估** · `公开下载` · `CC BY-NC 4.0` — 在模拟训练平台用第一和第三人称同步拍摄针灸与推拿操作，附两名专业人员的评估。可在杜伦大学查数据，视频与标注限非商业用途。 [[论文](https://arxiv.org/abs/2606.28104)] [[DOI](https://doi.org/10.1109/TNSRE.2026.3705649)] [[代码](https://github.com/FrancisXZhang/cme-aqa)] [[数据](https://researchdata.durham.ac.uk/collections/r1jm214p229)] [[数据许可](https://github.com/FrancisXZhang/cme-aqa/blob/47f4015a5cecbb881d0fc5b5e34eca7f075eb45c/LICENSE.md)]
 - **TCM-3CEval 核心知识·经典理解·临床决策三轴评测** · `访问受限` — 正式论文列出 450 个项目，涵盖基础知识、经典理解和临床决策。可在 MedBench 查评测入口。获取数据需联系平台团队或通讯作者，处理与计分脚本可另行申请。 [[论文](https://arxiv.org/abs/2503.07041)] [[正式发表](https://doi.org/10.1038/s43856-026-01631-5)] [[获取说明](https://pmc.ncbi.nlm.nih.gov/articles/PMC13392112/)] [[评测](https://medbench.opencompass.org.cn/track)] [[团队说明](https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm)]
 - **TCM Term Prompt-Language Responses** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 18 个中医术语在 6 个通用模型、中英马来三种提示语言、各 3 次运行下生成的 972 条模型回答，并附 WHO 2007 与 2022 术语参照。 [[数据集](https://zenodo.org/records/22208549)] [[版本 DOI](https://doi.org/10.5281/zenodo.22208550)]
+- **六个模型的中医术语译法比较** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 比较 2007 和 2022 年两版 WHO 术语表中英译不同的 80 个中医术语。六个模型在六段中文语境中分别进行三轮翻译，可核查同一模型前后是否一致。 [[版本 DOI](https://doi.org/10.5281/zenodo.22209064)]
 - **MTCMB 中医多任务评测基准（知识/推理/安全）** · `核对发布页` — 中医多任务评测基准，12 个数据集、7,100 个样本，覆盖知识、推理、方剂与安全任务（Scientific Data 2026）。 [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)] [[数据存档](https://zenodo.org/records/20465629)]
 - **LingLanMedBench 多任务中医评测基准** · `文件可见` — LingLanMedBench（原 LingLanMiDian）：5 大域、13 个子任务，共 25,620 条专家核验样本；每个子任务从完整集内选取 400 条构成 Hard 子集。 [[数据集](https://github.com/TCMAI-BJTU/LingLan)] [[论文](https://arxiv.org/abs/2602.01779v2)] [[Hugging Face](https://huggingface.co/datasets/TCMLLM/LingLan)]
+- **中医处方推荐评测的分组与数据泄漏核查** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 发布者提供分组清单、按组划分的训练测试资料及评测文件。适合检查原始样本和增强样本是否跨组重复。病例使用需另核授权和脱敏范围。 [[版本 DOI](https://doi.org/10.5281/zenodo.20625612)]
 - **FreqYOLO 舌苔目标检测代码与图像资料** · `核对发布页` — 研究用轻量化 YOLO12 分析舌苔图像。这里并列 Figshare 第 1 版与 Zenodo 同名记录。DataCite 标注 CC BY 4.0，Figshare 许可栏为空，请分别核实代码和图像的使用条件。 [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)]
 - **针灸与溃疡性结肠炎咨询的五模型评分资料** · `公开记录` — 资料把 33 道标准化问题、五个模型的 165 条回答和两位评价者的评分对应起来，另附评分细则和统计脚本。适合研究同一回答在不同评分者之间的差异。 [[DOI](https://doi.org/10.57760/sciencedb.014xy)] [[发布页](https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841)]
 - **Lynricsy/TraditionalChineseMedicine-Benchmark** · `说明与示例` — 中医药评测项目。当前文件列表只有说明或演示材料，没有可核实的完整评测集。 [[数据集](https://huggingface.co/datasets/Lynricsy/TraditionalChineseMedicine-Benchmark)]
@@ -281,6 +293,7 @@
 - **舌象图像与三项特征标注 · 七种处理版本** · `需核对同意和使用范围` — 基础版分为 746 条训练、214 条验证、106 条测试。分割版为 619、181、94 条。另有增强、裁剪和未划分版本。标签向量长度为 3，未证实标签顺序、患者去重或授权范围。 [[384](https://huggingface.co/datasets/e1010101/tongue-images-384)] [[分割](https://huggingface.co/datasets/e1010101/tongue-images-384-segmented)] [[分割与增强](https://huggingface.co/datasets/e1010101/tongue-images-384-segmented-augmented)] [[增强](https://huggingface.co/datasets/e1010101/tongue-images-384-augmented)] [[未划分](https://huggingface.co/datasets/e1010101/tongue-images-nosplit)] [[未划分与分割](https://huggingface.co/datasets/e1010101/tongue-images-nosplit-segmented)] [[未划分与裁剪](https://huggingface.co/datasets/e1010101/tongue-images-nosplit-cropped)]
 - **ZhongJing-OMNI 中医多模态评测（含舌诊）** · `说明与示例` — 基准介绍选择题、开放问答、医案和舌照问答。原发布页和另一份同名目录仅列出说明、示意图等 4 个文件。尚未核实完整题库的获取方式。 [[数据集](https://huggingface.co/datasets/CMLM/ZhongJing-OMNI)] [[项目说明](https://github.com/pariskang/ZhongJing-OMNI)]
 - **泰国传统医学 Tri-Dhat 舌像分类资料** · `公开记录` — 两份发布记录都研究泰国传统医学 Tri-Dhat 舌像三分类与迁移学习。尚未确认文件是否一致，合并训练或划分测试集前请先排重。标签定义也需要与中医舌诊分别核对。 [[DOI](https://doi.org/10.5281/zenodo.12525502)] [[IEEE DataPort](https://doi.org/10.21227/56cx-0f96)]
+- **TCMEval 方剂分类示例** · `仅样本或子集` — 作者描述的完整任务涉及 2,442 条记录。当前项目目录只核到示例工作簿和说明，不能把 2,442 条当作已发布文件中的样本量。 [[数据集](https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula)]
 - **TCMBench 中医药大模型全面评测基准** · `仅样本或子集` — 包含三个层次、13 个子任务。项目页提供示例和评分代码，另列 BARTScore、BERTScore、SKScore 等指标所需资源。评分资源可查，完整题库的开放情况仍待核对。 [[数据集](https://github.com/ywjawmw/TCMBench)] [[论文](https://arxiv.org/abs/2406.01126)] [[评分模型](https://huggingface.co/WJing123/TCMBench_code)]
 - **HWTCMBench 中医能力评测集** · `文件可见` [[数据集](https://huggingface.co/datasets/Monor/hwtcm)]
 - **CMMLU Traditional Chinese Medicine** · `文件可见` — CMMLU 中医测试集，数据卡写明可用 load_dataset 加载 185 条样本，文件为 traditional_chinese_medicine.json。 [[数据集](https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark)]
@@ -294,6 +307,7 @@
 - **MLEC-QA 中医试题答案复核记录** · `文件可见` — 第三方复核了中医测试部分 3,087 道题，并单列争议和暂缓使用的题目。可用来追踪答案分歧，不能把复核结果当作官方勘误。 [[数据集](https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1)]
 - **带执业医师参照的中医考试基准（公开版与论文口径不同）** · `文件可见` — 论文报告38,279题和101名执业医师；当前HF数据卡为qa 33,872题、医师标注5,250题（102名医师、15,151次作答）。两个配置不可直接相加为独立题数，使用时需固定公开版本。CC BY-NC-SA 4.0。 [[论文](https://arxiv.org/abs/2609.33014)] [[数据集](https://huggingface.co/datasets/TechTCM/TCMQA)]
 - **TCMLE** · `文件可见` — 中医执业医师与执业助理医师资格考试题库共 7956 题，其中助理医师 2700 题、执业医师 5256 题，含真题和模拟题。 [[数据集](https://huggingface.co/datasets/Bolin97/TCMLE)]
+- **TCMEval-CPE 中医考研评测** · `文件可见` · `CC BY 4.0` · `列出 3 个文件` — 项目说明列出 2023 年中医综合考试的 165 道选择题。GitHub 展示示例，Figshare 第 4 版另列两个工作簿和一个笔记本。引用试题前请核对原题权利。 [[版本 DOI](https://doi.org/10.6084/m9.figshare.28682180.v4)] [[代码](https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-CPE)]
 - **TCM-Text-Exams 近年中医执业/考研真题文本基准** · `文件可见` [[数据集](https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams)]
 - **SylvanL/Traditional-Chinese-Medicine-Exam** · `文件可见` — 中医执业与专业考试题库数据集，发布于 Hugging Face（2024年10月），适用于中医药问答微调与考试评测。 [[数据集](https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Exam)]
 - **Taiwan TCM Examination MCQ** · `文件可见` — 来自台湾考选部网站的国家中医考试历届试题，README 写明年份为民国 96 至 111 年且不含 110 年，仓库文件为 basic theory of traditional Chinese medicine.csv。 [[数据集](https://huggingface.co/datasets/Liavan/Traditional-Chinese-Medicine-Multiple_choice_question)]
@@ -309,7 +323,7 @@
 - **HSQ-TD（健身气功指令微调数据集）** · `公开记录` · `CC BY-NC-SA 4.0` — 数据登记页介绍了健身气功相关的 57,843 条微调指令。样本由教材和文献整理而来，复用前需区分数据集许可和原始教材权利。 [[数据集](https://doi.org/10.57760/sciencedb.35843)]
 - **黄帝内经SFT指令集** · `文件可见` — 杏核配套约2009条内经相关指令数据，含thinking/output字段 [[数据集](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)]
 - **TriCM-DF Acupuncture Corpus** · `文件可见` — 面向中医大模型的专家审核指令语料，在针灸子领域按共识、专家经验和感知三个维度发布；仓库公开文本表，图像和视频文件不随包提供。 [[数据集](https://huggingface.co/datasets/Shutcm-TCME/TriCMDF)]
-- **TCMNSCLC 非小细胞肺癌中医推理真实世界数据集** · `需确认访问条件` — 真实世界医案全标注（辨证/治法/汤药/中成药）的中医推理数据集 [[数据集](https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC)] [[DOI](https://doi.org/10.5281/zenodo.21027568)]
+- **TCMNSCLC 非小细胞肺癌中医推理真实世界数据集** · `需确认访问条件` — 非小细胞肺癌中医推理资料，涵盖辨证、治法与处方。Zenodo 说明列出训练、验证、测试各 3,032、379、379 条，共 3,790 条记录，不能据此计算独立患者人数。两个平台的申请与许可说明不同。 [[数据集](https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC)] [[DOI](https://doi.org/10.5281/zenodo.21027568)]
 - **TCM Medical Case Commentary Generation** · `访问受限` — 面向中医医案评注生成任务。发布方说明包括 510 条标准化原始医案以及配套评注，数据登记为受限访问。 [[数据集](https://doi.org/10.57760/sciencedb.j00133.00679)]
 - **Gancao-TCM-Instruct** · `文件可见` — 甘草中医诊疗指令数据集公开版含 25000 例、125000 条样本，覆盖疾病诊断、证候诊断、治法选择、基础方剂选择和具体中药选择。 [[数据集](https://huggingface.co/datasets/GancaoDoctorAI/gancao-tcm-instruct)]
 - **Fu_TCM** · `文件可见` — 已核验Fu_bianzheng.json、Fu_text.json、Fu_vision.json和图像文件；仓库共505个文件，标注Apache-2.0，但数据卡没有来源、样本统计或标注说明。图像文件名包含现代诊断图谱书名，底层素材授权尚待核对。 [[数据集](https://huggingface.co/datasets/fudanxai/Fu_TCM)]
@@ -339,11 +353,12 @@
 - **医宗金鉴知识三元组** · `公开记录` · `CC BY-NC 4.0` — 从《医宗金鉴》抽取的25571条知识三元组，覆盖中药、方剂、疾病、穴位和医理，关系类型1105种。 [[数据集](https://doi.org/10.57760/sciencedb.013fv)]
 - **中药功效图谱推断关系与专家复核** · `文件可见` · `CC BY 4.0` · `列出 9 个文件` — 初评从 20,591 条推断关系中抽取 100 条，由三位临床专家独立评价。第 2 版补充逐条评分和统计汇总，可对照机器推断和人工判断的差异。 [[DOI](https://doi.org/10.5281/zenodo.25444495)] [[发布页](https://zenodo.org/records/25444495)] [[第 1 版](https://doi.org/10.5281/zenodo.22088806)]
 - **TCMEFO** · `文件可见` · `CC BY 4.0` · `列出 7 个文件` — 中医功效形式化本体，DataCite 说明用于功效概念、关系和中药实例的分层可计算表示。 [[数据集](https://doi.org/10.6084/m9.figshare.32677743)] [[版本 DOI](https://doi.org/10.6084/m9.figshare.32677743.v2)]
-- **TCM Disease-Pattern-Symptom-Herb KG v2** · `文件可见` · `CC BY 4.0` · `列出 3 个文件` — 连接疾病、证候、症状和中药的语义知识图谱 2.0，Zenodo 文件为 node-v2-eng260502.csv 与 edge-v2-eng260502.csv。 [[数据集](https://zenodo.org/records/18173423)] [[版本 DOI](https://doi.org/10.5281/zenodo.20061549)]
+- **TCM Disease-Pattern-Symptom-Herb KG v2** · `文件可见` · `CC BY 4.0` · `列出 3 个文件` — 图谱连接疾病、证候、症状和中药，提供节点表和关系表。可对照衍生的药物功效数据，追溯研究如何从图谱整理功效标签。 [[数据集](https://zenodo.org/records/18173423)] [[版本 DOI](https://doi.org/10.5281/zenodo.20061549)] [[衍生数据](https://doi.org/10.5281/zenodo.22168291)] [[论文](https://doi.org/10.1055/a-2841-4549)]
+- **SC-DHG 超图关联预测复现资料** · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 包含关系表、预设负样本、实体名称和预先计算的向量。复现时需区分数据快照、算法代码和运行结果，发布者没有随包提供训练检查点。 [[版本 DOI](https://doi.org/10.5281/zenodo.21438148)] [[代码](https://github.com/wudachui3215-glitch/SC-DHG)] [[来源](https://doi.org/10.5281/zenodo.10432947)]
 - **针灸文献中的穴位信息在综述中保留了多少** · `公开记录` — 资料包含 79 个穴位的子集和 282 个穴位的完整网络，附五次随机划分和与教材的对照结果。1.2 版更正了说明文档。图中连边表示文献共现，不能直接解释为疗效。 [[DOI](https://doi.org/10.5281/zenodo.23833690)]
 - **灵枢症状中心上下文知识图谱** · `可在线查阅` — 灵枢以症状为线索连接中西医概念，可在门户浏览图谱。预印本将整库导出列为后续发布内容，本次未核实完整下载。 [[论文](https://arxiv.org/abs/2608.20402)] [[网站](https://www.tcmkg.com/)]
 - **EviTCM 可追溯证据的中医药知识图谱** · `暂未开放` — 发布说明列出 151,530 个节点和 1,234,279 条关系，并为关联记录保留证据位置。Zenodo 将文件标为暂不开放，登记的解禁日期为 2027 年 9 月 30 日，届时仍需复核。 [[DOI](https://doi.org/10.5281/zenodo.25009493)]
-- **Chinese Herbal Efficacy Relations** · `文件可见` · `CC BY 4.0` · `列出 10 个文件` — 把中药传统功效从自然语言整理成可计算的药–功效关系，DataCite 说明用途包括知识图谱构建、方剂功效预测和药–症关联。 [[数据集](https://zenodo.org/records/18207409)] [[版本 DOI](https://doi.org/10.5281/zenodo.22168291)]
+- **Chinese Herbal Efficacy Relations** · `文件可见` · `CC BY 4.0` · `列出 10 个文件` — 把中药功效说明整理成药物与功效的对应关系，可用来研究方剂标签预测。发布者将 2.1 版标为从病、证、症状与中药知识图谱 2.0 派生。 [[数据集](https://zenodo.org/records/18207409)] [[版本 DOI](https://doi.org/10.5281/zenodo.22168291)] [[来源](https://doi.org/10.5281/zenodo.20061549)] [[论文](https://doi.org/10.1055/a-2841-4549)]
 - **Acu361** · `文件可见` — WHO 2008 标准 361 个经穴（670 个点：309 个双侧穴左右各一，52 个在中线）的三维坐标，单位毫米，标在开源解剖模型 Z-Anatomy 男性人体（身高 1709.5 毫米）的皮肤上。每个位置由七位针灸师组成的专家组逐穴讨论后商定。 [[Zenodo](https://zenodo.org/records/24448794)] [[概念DOI](https://doi.org/10.5281/zenodo.24448101)] [[GitHub](https://github.com/Elwyn921/Acu361)] [[HF](https://huggingface.co/datasets/EWAN921/Acu361)] [[网站](https://elwyn921.github.io/Acu361/)]
 - **疼痛随机试验中的针灸方案知识图谱** · `公开记录` — 这份图谱按随机试验中的分组追踪针灸方案，方便区分同一研究里各组接受了什么干预。发布页列出一个压缩包，未说明试验总数或图谱规模。 [[DOI](https://doi.org/10.5281/zenodo.24710767)]
 - **TCM-MKG 中医药多维知识图谱** · `公开记录` — TCM-MKG 汇集 30 多个来源，连接中医术语、饮片和药性。图谱可用于核对方剂关系。保留论文原有数据入口，另附 2026 年 10 月发布的版本，该版限非商业使用。 [[数据](https://zenodo.org/records/15395588)] [[论文](https://doi.org/10.1016/j.jpha.2025.101342)] [[2026 版](https://doi.org/10.5281/zenodo.23202835)] [[第三方图格式](https://huggingface.co/datasets/JX-Lab/TCM-MKG)]
@@ -390,7 +405,7 @@
 
 按研究任务找版本。幅数指发布者记录的原图数量。同一页可能含多则医案，也可能有缺字。引用请对照馆藏，转录版和原图的许可分别核对。
 
-[医案与叙事 (8)](#texts-1) · [医家与书目 (5)](#texts-2) · [术语与分类 (5)](#texts-3) · [古籍识读与标注 (7)](#texts-4) · [医学问答与外来词 (4)](#texts-5)
+[医案与叙事 (8)](#texts-1) · [医家与书目 (5)](#texts-2) · [术语与分类 (6)](#texts-3) · [古籍识读与标注 (8)](#texts-4) · [医学问答与外来词 (4)](#texts-5)
 
 <a name="texts-1"></a>
 
@@ -424,6 +439,7 @@
 - **普林斯顿藏《医学启蒙汇编》转录本** · v0.1.1 · 641 幅 · `公开记录` · `列出 1 个文件` — 普林斯顿藏 1666 年刊本，六卷十二册。正文与便于背诵的歌诀并列，可比较同一概念在两种文体中的写法。 [[DOI](https://doi.org/10.5281/zenodo.24733372)] [[馆藏原书](https://catalog.princeton.edu/catalog/9939240113506421)] [[IIIF](https://figgy.princeton.edu/concern/scanned_resources/045766c4-a87b-494e-963a-ac1289433055/manifest)]
 - **京都藏《医家名数》转录本** · v0.1.0 · 113 幅 · `公开记录` · `列出 1 个文件` — 1752 年刊本按数字归纳术语和引文，分为五类。可追踪同一术语的类别、释义和引书。 [[DOI](https://doi.org/10.5281/zenodo.24728317)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000919)]
 - **京都藏《医家大业要览》转录本** · v0.1.1 · 86 幅 · `公开记录` · `列出 1 个文件` — 1705 年刊本分天、地、人三册，汇集脉学、脏腑和证候条文。可按卷比较术语和原有训读。 [[DOI](https://doi.org/10.5281/zenodo.24711476)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862)]
+- **千叶大学藏《仲景十二法考》转录本** · v0.2.0 · 23 幅 · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 权田直助怎样把张仲景的治法分为十二类？可从方名、双栏小注和卷末附方入手，按 23 幅原图核对。两份 AI 读稿经过对照，仍需人工校读。 [[版本 DOI](https://doi.org/10.5281/zenodo.25419493)] [[馆藏原书](https://kokusho.nijl.ac.jp/biblio/300055425)] [[IIIF](https://kokusho.nijl.ac.jp/biblio/300055425/manifest)]
 
 <a name="texts-4"></a>
 
@@ -436,6 +452,7 @@
 - **京都藏《一本堂医事说约》转录本** · v0.1.0 · 81 幅 · `公开记录` · `列出 1 个文件` — 乾坤两册带有 1808 年序。正文附训点，部分栏位标有缺漏。可对照原图研究汉文的日语读序。 [[DOI](https://doi.org/10.5281/zenodo.24712331)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000467)]
 - **京都藏《医学至要抄》转录本** · v0.1.1 · 116 幅 · `公开记录` · `列出 1 个文件` — 1699 年刊本收经脉图、穴名和十四经说明。可对照图中标签与正文，发现同名异写。 [[DOI](https://doi.org/10.5281/zenodo.24733546)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874)]
 - **京都藏《医学辨害》转录本** · v0.3.0 · 766 幅 · `公开记录` · `列出 1 个文件` — 1681 年刊本共十三册。保留汉文旁的假名和训点，适合研究机器怎样识别正文、读音和阅读顺序。疑字需回看原图。 [[DOI](https://doi.org/10.5281/zenodo.24699716)] [[馆藏原书](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903)]
+- **千叶大学藏《伤寒金匮药方分量考》转录本** · v0.2.0 · 69 幅 · `文件可见` · `CC BY 4.0` · `列出 1 个文件` — 这部 1812 年的日本医籍从钱币图、尺度和引文考察古代量制。69 幅原图可与保留旁训的转录本对读。AI 读稿尚未完成人工通校，仅供文献研究。 [[版本 DOI](https://doi.org/10.5281/zenodo.25426538)] [[馆藏原书](https://kokusho.nijl.ac.jp/biblio/300055052)] [[IIIF](https://kokusho.nijl.ac.jp/biblio/300055052/manifest)]
 
 <a name="texts-5"></a>
 

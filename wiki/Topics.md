@@ -206,7 +206,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（66）
+## 针灸 · Acupuncture（69）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -216,6 +216,7 @@
 | 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 408 条腧穴资料 | [DOI](<https://doi.org/10.5281/zenodo.24518852>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 20 条经络资料 | [DOI](<https://doi.org/10.5281/zenodo.24546823>) |
+| 2026 | 数据 | TCMAcuEval 针灸与中医多题型评测 | [来源](<https://doi.org/10.6084/m9.figshare.32616153.v3>) |
 | 2026 | 数据 | 英国针灸师培训需求调查 | [论文](<https://doi.org/10.1016/j.eujim.2026.102670>) · [DOI](<https://doi.org/10.5258/soton/d3948>) · [原站](<https://eprints.soton.ac.uk/511722/>) |
 | 2026 | 工具 | Meridian Bridge 离线穴位检索工具 | [DOI](<https://doi.org/10.5281/zenodo.24554027>) |
 | 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
@@ -255,6 +256,7 @@
 | 2025 | 研究 | 如何对齐红外和可见光图像中的穴位标注 | [DOI](<https://doi.org/10.3390/jimaging11110388>) |
 | 2025 | 综述 | 人工智能如何用于针灸操作教学 | [DOI](<https://doi.org/10.1016/j.imr.2025.101123>) |
 | 2025 | 综述 | 穴位自动定位研究如何构建数据和评价误差 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241002-k0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40369913/>) |
+| 2024 | 数据 | PSUI 研究的选穴与组合分析资料 | [来源](<https://doi.org/10.6084/m9.figshare.25403227.v1>) |
 | 2024 | 研究 | Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol | [DOI](<https://doi.org/10.1186/s12906-024-04412-6>) |
 | 2024 | 研究 | 耳部图像如何自动划分区域 | [DOI](<https://doi.org/10.7507/1001-5515.202309010>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38403611/>) |
 | 2024 | 研究 | 皮肤电导信号能否区分穴位与非穴位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3378211>) |
@@ -274,15 +276,17 @@
 | 2020 | 研究 | 针灸研究中的机器学习应用回顾 | [DOI](<https://doi.org/10.13703/j.0255-2930.20191026-0002>) |
 | 2020 | 综述 | 机器学习与针灸神经影像研究综述 | [DOI](<https://doi.org/10.1155/2020/8871712>) |
 | 2019 | 研究 | 从历史记录中学习症状与选穴的关系 | [DOI](<https://doi.org/10.1007/s11684-017-0582-z>) |
+| 2017 | 数据 | 葡语针灸诊断与选穴一致性资料 | [DOI](<https://doi.org/10.17632/kbgsnjtbvy.1>) · [数据](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
 | 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
 
 <a name="catalog-topic-5"></a>
 
-## 安全评价 · Safety（51）
+## 安全评价 · Safety（52）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
+| 2026 | 数据 | 日本 JADER 汉方共同报告分组统计 | [来源](<https://doi.org/10.5281/zenodo.25384209>) |
 | 2026 | 数据 | 日本汉方与其他用药的共同报告分析 | [DOI](<https://doi.org/10.5281/zenodo.25513132>) · [原站](<https://zenodo.org/records/25513132>) |
 | 2026 | 数据 | 中药化学成分毒性实验库 | [数据](<https://doi.org/10.57760/sciencedb.015ml>) |
 | 2026 | 数据 | TCMPHal 中药学问答幻觉检测数据集 | [论文](<https://aclanthology.org/2026.lrec-1.552/>) |

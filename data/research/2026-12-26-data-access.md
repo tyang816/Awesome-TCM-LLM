@@ -41,3 +41,62 @@ Crossref, PubMed, institutional profiles, author repositories and data registrie
 - `person-fan-guisheng` [范贵生](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm)
 - `person-tang-yun` [唐赟](https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm)
 - `person-yu-huiqun` [虞慧群](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm)
+
+## 数据集与多语种资料 / Datasets and multilingual sources
+
+本次限定 [DataCite](https://api.datacite.org/dois) 的 Dataset 类型。下表列出检索式及当次计数。针灸一组首次翻页只取到 114 个 DOI，经补页与合并得到 116 个。九组共 420 次命中，跨检索式去重为 383 个 DOI。一个项目可能有多版，命中数包含已收录和无关结果。另查作者仓库、存档版本和馆藏目录。
+
+The nine DataCite dataset queries yielded 383 distinct DOIs across 420 matches after rechecking the acupuncture pages. Counts include multiple versions and off-topic hits. This is a source-specific snapshot. Follow-up checks included repositories, release records and library holdings.
+
+| 组 | 检索式 / Query | 索引计数 / Reported | 组内 DOI / Unique |
+| --- | --- | ---: | ---: |
+| 1 | `"traditional Chinese medicine" AND (benchmark OR "language model" OR "question answering" OR "knowledge graph")` | 114 | 114 |
+| 2 | `"TCM" AND ("clinical reasoning" OR "prescription recommendation" OR "language models")` | 31 | 31 |
+| 3 | `acupuncture AND ("artificial intelligence" OR "dataset" OR "deep learning" OR "annotation")` | 116 | 116 |
+| 4 | `"Kampo" AND ("dataset" OR "model" OR "database")` | 53 | 53 |
+| 5 | `"traditional Korean medicine" AND (dataset OR benchmark OR corpus OR "artificial intelligence")` | 8 | 8 |
+| 6 | `"Tibetan medicine" AND (corpus OR benchmark OR "machine learning")` | 2 | 2 |
+| 7 | `"中医" AND (数据集 OR 模型 OR 语料 OR 问答 OR 评测)` | 82 | 82 |
+| 8 | `"中藥" AND (辨識 OR 資料集 OR 圖譜 OR 模型)` | 7 | 7 |
+| 9 | `"TCM" AND ("tongue images" OR "pulse waveform" OR "diagnosis dataset")` | 7 | 7 |
+
+### 如何选资料 / What is available
+
+- TCMEval 的考研题可追溯到 Figshare v4。方剂分类目录仅核到示例，项目描述的 2,442 条只代表任务规模。TCMAcuEval 名称中的 0.9.1 与存档 v3 分开记录。
+- TCMNER2026、TCM-FD 与 Global TCIM Trials Atlas 仅核到项目页或 DOI 登记，下载范围待核。试验图谱包括多种传统医学。葡语针灸资料可用于比较专家与教材。
+- 日本千叶大学藏本分别核对[《仲景十二法考》](https://kokusho.nijl.ac.jp/biblio/300055425)和[《伤寒金匮药方分量考》](https://kokusho.nijl.ac.jp/biblio/300055052)的 IIIF 目录，共 23 和 69 幅。AI 转录仍需人工校读。
+- SC-DHG 的代码、复现包和 [TCM-suite 数据快照](https://doi.org/10.5281/zenodo.10432947)分列。另按 Zenodo 关系字段串联中药功效数据、知识图谱与[论文](https://doi.org/10.1055/a-2841-4549)。论文引用数据的记录不足以确定作者当时实际运行的版本。
+- TCMNSCLC 的 Hugging Face 和 Zenodo 许可及访问方式不同。与 TCM4NSCLC 论文所述资料是否为同版、古方表格与其他发布版的关系、韩文馆藏的题名和编号均保留待查。本批未查阅个体病历、下载人脸图像或收录受限原件。
+
+TCMEval’s formula directory exposes an example. IEEE and Harvard file access remains unconfirmed. The Japanese transcriptions still require human review. Check source and derivative terms separately. The NSCLC release match, formula table editions and Korean catalogue identity remain unresolved. No individual case records or face images were reviewed.
+
+### 新增 / Added
+
+- `ds-tcmacueval-091` [TCMAcuEval 0.9.1](https://doi.org/10.6084/m9.figshare.32616153.v3)
+- `ds-tcm-lcr` [TCM-LCR](https://doi.org/10.6084/m9.figshare.33196971.v1)
+- `ds-tcmeval-cpe` [TCMEval-CPE](https://doi.org/10.6084/m9.figshare.28682180.v4)
+- `ds-tcmeval-formula-example` [TCMEval Formula classification examples](https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula)
+- `ds-psui-acupoint-selection` [Acupoint selection and combination analysis for PSUI](https://doi.org/10.6084/m9.figshare.25403227.v1)
+- `ds-tcm-prescription-split-audit` [Leakage audit for TCM prescription recommendation](https://doi.org/10.5281/zenodo.20625612)
+- `ds-tcm-terminology-variation-six-models` [Model-generated variation in TCM terminology](https://doi.org/10.5281/zenodo.22209064)
+- `ds-tibmed-csp` [TibMed-CSP](https://doi.org/10.5281/zenodo.24151220)
+- `ds-china-tcm-province-panel` [Chinese provincial TCM health resources, 2015–2024](https://doi.org/10.5281/zenodo.23266115)
+- `ds-kampo-jader-diuretic-aggregate` [Kampo co-reporting in JADER by diuretic class](https://doi.org/10.5281/zenodo.25384209)
+- `ds-sc-dhg-reproduction` [SC-DHG reproducibility materials](https://doi.org/10.5281/zenodo.21438148)
+- `tool-sc-dhg` [SC-DHG](https://github.com/wudachui3215-glitch/SC-DHG)
+- `ds-chiba-chukei-juniho-ko` [Chūkei jūnihō kō · Chiba transcription](https://doi.org/10.5281/zenodo.25419493)
+- `ds-chiba-shokan-kinki-measures` [Shōkan Kinki yakuhō bunryōkō · Chiba transcription](https://doi.org/10.5281/zenodo.25426538)
+- `ds-tcmner2026` [TCMNER2026](https://doi.org/10.21227/s6sh-nc79)
+- `ds-tcm-fd-ffhq` [TCM Facial Diagnosis (TCM-FD)](https://doi.org/10.21227/t0e9-ws87)
+- `ds-acupuncture-portuguese-agreement` [Portuguese acupuncture agreement data](https://doi.org/10.17632/kbgsnjtbvy.1)
+- `ds-global-tcim-trials-atlas` [Global TCIM Trials Atlas](https://doi.org/10.7910/dvn/vs1lqn)
+
+### 补充关联与获取条件 / Updated
+
+- `ds-tcmeval-pa` [TCMEval-PA](https://doi.org/10.1038/s41597-025-06387-6)
+- `ds-tcmeval-sdt` [TCMEval-SDT](https://doi.org/10.1038/s41597-025-04772-9)
+- `ds-tcm-suite` [TCM-Suite](https://tcm-suite.geneis.cn/)
+- `ds-herb-efficacy-relations` [Chinese Herbal Efficacy Relations](https://zenodo.org/records/18207409)
+- `ds-tcm-semkg-v2` [TCM Disease-Pattern-Symptom-Herb KG v2](https://zenodo.org/records/18173423)
+- `paper-pmid-41895302` [A Knowledge Graph-Driven Hypergeometric Efficacy Prediction Model for Classical Traditional Chinese Herbal Formulas](https://doi.org/10.1055/a-2841-4549)
+- `ds-tcmnsclc` [TCMNSCLC](https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC)

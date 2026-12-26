@@ -855,7 +855,7 @@ ds-chimed2:
   summary_en: Upgraded Chinese medical pretraining dataset covering TCM corpora for LLM pretraining.
 ds-tcmnsclc:
   title_en: TCMNSCLC
-  summary_en: Real-world NSCLC TCM reasoning dataset with fully annotated cases (pattern differentiation / treatment method / decoction / patent medicine).
+  summary_en: The NSCLC archive lists 3,032 training, 379 validation and 379 test records. Counts cover records, not unique patients. Access and licence terms differ by platform.
 eswa-acu-llm-diagnosis:
   summary_en: Taming LLMs for acupuncture & moxibustion diagnosis, with generation quality evaluated at the semantic-similarity level.
 sdt-thinking-llm:
@@ -1769,13 +1769,13 @@ ds-tcm-humanities-mcq:
 ds-tcm-formula-names:
   summary_en: Cross-linguistic table of TCM formula names in Chinese, Japanese Kampo, Korean Han medicine, and English, compiled from official formularies and clinical references in Taiwan.
 ds-tcm-semkg-v2:
-  summary_en: Version 2.0 semantic knowledge graph linking diseases, patterns, symptoms, and herbs, released as node and edge CSV files.
+  summary_en: This graph links diseases, patterns, symptoms and herbs through node and edge tables. Compare the derived herb–efficacy deposit to trace the source of efficacy labels.
 ds-tcm-term-llm-eval:
   summary_en: Evaluation set for using large language models as judges of TCM terminology, containing 376 contrasts from the 2022 WHO International Standard Terminologies on Traditional Chinese Medicine.
 ds-tcm-prompt-lang:
   summary_en: 972 model responses for 18 TCM terms across six general-purpose models, three prompt languages (Chinese, English, and Malay), and three runs, with WHO 2007 and 2022 terminology references.
 ds-herb-efficacy-relations:
-  summary_en: Structured herb–efficacy relations converted from classical TCM efficacy wording for knowledge-graph construction, formula-efficacy prediction, and herb–symptom association.
+  summary_en: Herb–efficacy links support formula label prediction. The deposit identifies the disease–pattern–symptom–herb graph v2.0 as a source of this v2.1 release.
 ds-tonguebench-2694:
   summary_en: The archive describes 2,694 quality-checked tongue photographs and file metadata. The associated paper discusses prompting and evaluation. Check separately for experiment labels.
 ds-sciencedb-tcm-qa:
@@ -2221,7 +2221,7 @@ gpt4-tw-tcm-exam:
 jingfang-name-nn:
   summary_en: A neural network trained on 261 formulae and 173 herbs extracted from the Shanghan Lun and the Synopsis of Prescriptions of the Golden Chamber. Given only the medicinal composition, it names the classical formula, and it is tested on modified formulae from different meridians.
 ds-tcm-suite:
-  summary_en: A site that joins herb identification with network pharmacology. The Watson section currently lists 6,692 formulas, 7,322 herbs, 704,321 compounds, 19,319 proteins, and 15,437 diseases. Holmes identifies herbs with marker genes. Described in iMeta in 2022.
+  summary_en: Holmes uses marker genes to identify herbs. Watson links formulas, herbs, compounds, proteins and diseases. For SC-DHG, check the cited 2023 snapshot.
 ds-npass:
   summary_en: A database of measured activity for natural products. This version lists 204,023 natural products, 48,940 source organisms, 8,764 targets, and 1,048,756 activity records, with values drawn from ChEMBL and the literature. Species records were also taken from TCM-ID, TCMID, TCMSP, and TM-MC. The 2026 update appeared in Nucleic Acids Research in November 2025.
 ds-zhongyishijia:
@@ -8383,3 +8383,56 @@ patent-cn115376658b:
 preprint-kampo-insomnia-omn:
   title_en: 'The Two-Layer Structure of Yin-Qi Function in Insomnia: An OMN™ Hypothesis Integrating Kampo Formula Differentiation with Modern Sleep Neuroscience'
   summary_en: Hypothesis preprint comparing seven Kampo formulas. The Japanese and English editions are listed together. No clinical efficacy is established.
+ds-tcmacueval-091:
+  title_en: TCMAcuEval 0.9.1
+  summary_en: The authors describe multiple question formats with expert validation. The benchmark label 0.9.1 and Figshare revision 3 refer to different version numbers.
+ds-tcm-lcr:
+  title_en: TCM-LCR
+  summary_en: Five JSON files cover knowledge, summarisation, coherent reasoning and prescription adjustment. The deposit describes three stages of expert annotation.
+ds-tcmeval-cpe:
+  title_en: TCMEval-CPE
+  summary_en: The project describes 165 questions from a 2023 postgraduate examination. GitHub lists an example. Figshare v4 lists two workbooks and a notebook. Check exam rights before reuse.
+ds-tcmeval-formula-example:
+  title_en: TCMEval Formula classification examples
+  summary_en: The authors describe a 2,442-record task. The checked directory lists an example workbook and documentation. The size of the full task is not a verified file count.
+ds-psui-acupoint-selection:
+  title_en: Acupoint selection and combination analysis for PSUI
+  summary_en: A single archive documents how the study organised acupoint selection and combination data. Frequencies do not establish clinical effectiveness.
+ds-tcm-prescription-split-audit:
+  title_en: Leakage audit for TCM prescription recommendation
+  summary_en: Use the grouping manifest and evaluation splits to check overlap between original and augmented cases. Verify ethical clearance before using case data.
+ds-tcm-terminology-variation-six-models:
+  title_en: Model-generated variation in TCM terminology
+  summary_en: The study embeds 80 terms with differing WHO translations in six Chinese texts. Three runs across six models allow within-model consistency and cross-model comparison.
+ds-tibmed-csp:
+  title_en: TibMed-CSP
+  summary_en: The record describes two archives covering software, checkpoints and a 4,826-record Tibetan medicine corpus. Individual records and permissions for reuse were not examined.
+ds-china-tcm-province-panel:
+  title_en: Chinese provincial TCM health resources, 2015–2024
+  summary_en: Province-year data cover 31 regions from 2015 to 2024. The public description explains health resource and regional disparity measures. Access to files is restricted.
+ds-kampo-jader-diuretic-aggregate:
+  title_en: Kampo co-reporting in JADER by diuretic class
+  summary_en: Aggregate tables and verification code summarise 2,538 spontaneous reports by diuretic class. Co-reporting cannot establish incidence or causation.
+ds-sc-dhg-reproduction:
+  title_en: SC-DHG reproducibility materials
+  summary_en: The archive lists relation files, fixed negative samples, entity names and precomputed embeddings. Training checkpoints and run outputs are excluded.
+tool-sc-dhg:
+  summary_en: Hypergraph software for studying herb–disease associations. Code and reproduction data are separate releases. Record the fixed negative samples and dataset version.
+ds-chiba-chukei-juniho-ko:
+  title_en: Chūkei jūnihō kō · Chiba transcription
+  summary_en: Study Gonda Naosuke’s twelve categories of Zhang Zhongjing’s methods. The AI-assisted transcription needs human proofreading against 23 source frames.
+ds-chiba-shokan-kinki-measures:
+  title_en: Shōkan Kinki yakuhō bunryōkō · Chiba transcription
+  summary_en: This 1812 work explores historical measures through illustrations and Japanese reading marks. The AI-assisted text needs human proofreading against 69 source frames.
+ds-tcmner2026:
+  title_en: TCMNER2026
+  summary_en: Authors report 221,318 annotations across 11 entity types in 6,819 case records, with independent labelling and adjudication. File access remains unverified.
+ds-tcm-fd-ffhq:
+  title_en: TCM Facial Diagnosis (TCM-FD)
+  summary_en: The 11 labels on 20,182 FFHQ images support classification. They do not establish clinical diagnoses. Check image rights and file access separately.
+ds-acupuncture-portuguese-agreement:
+  title_en: Portuguese acupuncture agreement data
+  summary_en: Portuguese lists cover 69 diagnostic labels and 361 acupoints. Compare selections by six experts with textbook choices. The record also describes an R analysis script.
+ds-global-tcim-trials-atlas:
+  title_en: Global TCIM Trials Atlas
+  summary_en: Across 18 registries, 58,821 records link to 56,146 studies. Of these, 46,414 are core or probable TCIM. TCM is a subset. Check how diagnoses inform trial design.
