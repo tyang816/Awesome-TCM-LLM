@@ -116,6 +116,7 @@ opentcm:
   summary_en: GraphRAG TCM retrieval and diagnosis system with a gynecology classics knowledge graph.
 rag-cpmf:
   summary_en: RAG-CPMF retrieves candidate medicines and uses multiple models to check suggestions. The project documents 15 fields. Its sample does not establish the coverage of the full database.
+  name_en: 'Intelligent Chinese patent medicine (CPM) recommendation framework: Integrating large language models, retrieval-augmented generation, and the largest CPM dataset'
 shizhengpt:
   summary_en: ShizhenGPT combines text, images, audio and physiological signals. The paper reports examination and visual tasks for TCM. Both the 2025 preprint and 2026 EMNLP Findings publication are linked.
   orgs_en:
@@ -522,7 +523,8 @@ ds-tcm-aqa61:
   summary_en: Each task covers 61 participants recorded from two synchronized views. Durham lists eight video archives, two XLSX annotation sheets and a README. Videos and annotations are for noncommercial use.
 ds-tcmeval-pa:
   title_en: TCMEval-PA
-  summary_en: 328 multiple-choice items on prescription normative quality and safety auditing.
+  summary_en: The benchmark has 297 single-answer and 31 multiple-answer items. Version 3 lists one workbook and five notebooks, up from one file in each earlier version. Check how multiple answers are scored.
+  name_en: TCMEval-PA · Prescription audit
 ds-hwtcm:
   title_en: HWTCMBench
   summary_en: HWTCMBench TCM capability evaluation set.
@@ -553,7 +555,8 @@ ds-tcm-vision:
 ds-tcmbench:
   summary_en: Three levels and 13 subtasks. The project links sample questions, code and files for explanation scoring with BARTScore, BERTScore and SKScore. Access to the complete question bank is unconfirmed.
 ds-tcmeval-sdt:
-  summary_en: TCMEval-SDT covers 300 cases. The paper cites Figshare v4. The current v5 listing has eight files. Match questions, answers and scripts to the intended release.
+  summary_en: The task evaluates four steps across 300 cases. Version 4, cited by the paper, lists three data files, two scripts and a readme. Version 5 adds two result files, bringing the total to eight.
+  name_en: TCMEval-SDT · Syndrome differentiation
 ds-zhongjing-omni:
   title_en: ZhongJing-OMNI
   summary_en: The card describes multiple choice, open questions, cases and tongue-image QA. Both matching repositories list four files, including documentation and a demo image. Access to the full question set remains unverified.
@@ -562,7 +565,8 @@ ds-med-exam:
   summary_en: Processed Chinese medical examination questions are listed in the repository. Match exam type, year and subset before comparing models.
 ds-tcm-text-exams:
   title_en: TCM-Text-Exams
-  summary_en: Recent TCM licensure / graduate-exam text benchmark.
+  summary_en: The five rows sum to 1,088 questions. Three 2024 professional exams contribute 802 items. The 2024 and 2025 graduate entrance exams contribute 147 and 139. Compare results within each exam.
+  name_en: ShizhenGPT text exam benchmark
 ds-neijing-sft:
   title_en: neijing-sft-v1.2
   summary_en: The Xinghe 1.2 data listing contains a single JSONL file without an explicit licence tag. The count of 570 and licence on v3 apply only to v3.
@@ -585,7 +589,8 @@ ds-shennong:
   name_en: ShenNong_TCM_Dataset v0.2
 ds-shizhen-sft:
   title_en: TCM-Instruction-Tuning-ShizhenGPT
-  summary_en: ShizhenGPT multimodal SFT data (text/vision/speech/ECG etc.; ~311k items total per paper Table 3).
+  summary_en: The data card lists about 87K text, 67K visual and 91K speech instructions. Table 3 of the preprint also covers ECG and other signals, totalling 311,232 across eight rows. Cite the release you actually used.
+  name_en: ShizhenGPT instruction data
 ds-tcmchat-600k:
   title_en: TCMChat-dataset-600k
   summary_en: TCMChat herbal QA and recommendation instruction data (~600k).
@@ -820,7 +825,7 @@ tcm-guideline-adherence:
   orgs_en:
   - Lanzhou University
 tcm-formula-voting:
-  summary_en: Weighted-voting LLM approach for TCM formula classification.
+  summary_en: The study fine-tunes ten Chinese-capable models and compares hard voting with weights based on average accuracy. Check which split was used to select models and determine their weights.
   name_en: Weighted-voting TCM formula classification
   orgs_en:
   - CAMS / Peking Union Medical College
@@ -899,7 +904,8 @@ cpmi-chatglm:
   - Anhui University of Chinese Medicine
   - Anhui Computer Application Research Institute of Chinese Medicine, CACMS
 tcm-ftp:
-  summary_en: Fine-tuning LLMs for herbal prescription prediction.
+  summary_en: TCM-FTP studies language model fine-tuning for prescription prediction. Check input fields, the candidate list and the matching criterion before comparing results.
+  name_en: 'TCM-FTP: Fine-Tuning Large Language Models for Herbal Prescription Prediction'
 acu-point-re:
   summary_en: Relation extraction with LLMs — a case study on acupuncture point locations.
 tcm-llm-bias:
@@ -959,7 +965,8 @@ acu-chatgpt-edu:
 tcm-epidemic-qa:
   summary_en: LLM-based QA model for TCM epidemic prevention and treatment.
 tcm-formula-llm-clf:
-  summary_en: Fine-tuned LLMs with refined prompt templates for TCM formula classification, using data sources such as the national medical-insurance catalog of proprietary Chinese medicines (IEEE BIBM 2023).
+  summary_en: This 2023 conference paper studies formula classification with language models. The TCMEval-Formula documentation cites it and links to an example workbook.
+  name_en: Traditional Chinese Medicine Formula Classification Using Large Language Models
 tcm-prescription-gnn:
   summary_en: TCM prescription recommendation combining large language models with graph neural networks.
 herbal-chatbot:
@@ -1167,6 +1174,7 @@ hist-2010-text-mining-for-traditional-:
   summary_en: 'Historical anchor: Text mining for traditional Chinese medical knowledge discovery: a survey.'
 hist-2019-an-ontological-framework-for:
   summary_en: 'Historical anchor: An ontological framework for the formalization, organization and usage of TCM-Knowledge.'
+  name_en: An ontological framework for the formalization, organization and usage of TCM-Knowledge
 hist-2007-a-novel-computerized-method-:
   summary_en: 'Historical anchor: A Novel Computerized Method Based on Support Vector Machine for Tongue Diagnosis.'
 hist-2010-feature-extraction-and-recog:
@@ -3281,7 +3289,7 @@ person-wang-nanyue:
   - Experimental Research Center, China Academy of Chinese Medical Sciences
 person-zhu-yan:
   name_en: Yan Zhu
-  summary_en: Associate researcher and master's supervisor at the Institute of Information on Traditional Chinese Medicine. Works on TCM terminology, ontologies, and formula data mining.
+  summary_en: Associate researcher and master’s supervisor at the Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences. Research spans terminology, ontologies, formula retrieval and evaluation of prescription audit and syndrome reasoning.
   orgs_en:
   - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 person-wen-tiancai:
@@ -6968,7 +6976,7 @@ ds-sciencedb-tcm-lexicon:
   summary_en: A domain dictionary designed to give Chinese medicine terms greater weight during modeling. It offers a reference for checking vocabulary coverage in tokenization or search. The record lists ODC-BY.
 ds-heilongjiang-medicinal-crop-area:
   name_en: Dataset of Traditional Chinese Medicine Planting Area in Heilongjiang Province (1957-1983)
-  summary_en: This historical table records medicinal crop acreage in Heilongjiang from 1957 to 1983, covering regions including the Sanjiang and Songnen plains. The figures describe historical acreage only.
+  summary_en: The series covers medicinal crop area in Heilongjiang from 1957 to 1983. The description mentions one table and the registry lists three files. Align geography, species and units before using the 1982 production table.
 ds-heilongjiang-medicinal-plants:
   name_en: List, Function, and Composition Dataset of Main Varieties of Traditional Chinese Medicine in Heilongjiang Province (1979-1984)
   summary_en: A historical inventory linking local plant names, medicinal names, synonyms and taxonomy to distribution, abundance and major constituents. Check current taxonomy before reusing mappings.
@@ -8134,6 +8142,7 @@ ds-sciencedb-diabetic-foot-tongue:
   summary_en: The linked paper reports 391 participants. The deposit describes tongue features, plantar hardness and clinical variables. Its single file is about 120 KB. Availability of all source photographs is unconfirmed.
 paper-pmid-39691096:
   summary_en: Study of 391 participants, 267 of whom had diabetic foot. The paper compares tongue images, clinical information and their combination. The linked deposit describes numerical features.
+  name_en: Predicting the diabetic foot in the population of type 2 diabetes mellitus from tongue images and clinical information using multi-modal deep learning
 ds-meridian-bridge-acupoints:
   title_en: Meridian Bridge bilingual data · 408 acupoint records
   summary_en: Includes names, pinyin, codes and meridians. The project counts 408 entries. The WHO regional volume covers 361 points. Consult the original standard when checking scope.
@@ -8529,7 +8538,8 @@ ds-tcm-lcr:
   summary_en: Five JSON files cover knowledge, summarisation, coherent reasoning and prescription adjustment. The deposit describes three stages of expert annotation.
 ds-tcmeval-cpe:
   title_en: TCMEval-CPE
-  summary_en: The project describes 165 questions from a 2023 postgraduate examination. GitHub lists an example. Figshare v4 lists two workbooks and a notebook. Check exam rights before reuse.
+  summary_en: The project describes 165 questions from the 2023 graduate entrance exam. Version 4 lists Chinese and English workbooks and a notebook. Align question IDs across languages before counting examples.
+  name_en: TCMEval-CPE · Graduate entrance questions
 ds-tcmeval-formula-example:
   title_en: TCMEval Formula classification examples
   summary_en: The authors describe a 2,442-record task. The checked directory lists an example workbook and documentation. The size of the full task is not a verified file count.
@@ -9135,7 +9145,7 @@ ds-tcm-reasoning-stuart:
 ds-heilongjiang-medicinal-crop-production:
   name_en: Heilongjiang medicinal crop production · 1982
   title_en: Heilongjiang medicinal crop production · 1982
-  summary_en: Production statistics for medicinal crops in Heilongjiang in 1982, deposited in 2023. One Excel table is described. Match species and units before comparing with the area series.
+  summary_en: Production refers to the 1982 crop year. The 2023 registration lists three files and describes one spreadsheet. Planting area is reported in a separate series.
   orgs_en: []
 ds-sciencedb-tcm-crystals:
   name_en: Crystal structures of TCM constituents
@@ -10432,3 +10442,72 @@ ds-tpscre-v2:
 ds-chengdu-ner-supplements:
   summary_en: The collection provides annotation guidelines and context examples for ten common syndromes. Access to the 10,197 clinical fragments described in the paper is handled separately.
   name_en: Annotation guide and context examples for Chinese medicine clinical NER
+paper-pmid-41436487:
+  summary_en: The benchmark has 297 single-answer and 31 multiple-answer questions on prescription rules and appropriateness. It appeared online in December 2025 and is cited in volume 13 for 2026.
+  name_en: TCMEval-PA for prescription audit
+paper-pmid-40082443:
+  summary_en: The 300 cases test information extraction, reasoning about pathogenesis, syndrome identification and explanation. Reviewing these steps separately helps locate the first error.
+  name_en: TCMEval-SDT scores four steps of syndrome differentiation
+paper-pmid-38867910:
+  summary_en: TCM-Suite combines two tasks. Holmes supports identification of medicinal materials. Watson helps trace connections between formulas, herbs, compounds and diseases.
+  name_en: TCM-Suite for identification and relationship searches
+paper-pmid-41606625:
+  summary_en: The authors use collaborative filtering to study whether one source of symptom and herb records improves recommendations in another. Check overlap in patients, prescriptions and terminology when comparing domains.
+  name_en: PresRecCDL for cross-domain prescription recommendation
+paper-pmid-42258626:
+  summary_en: The reported interactions span 8 species, 4,856 ingredients and 27,981 targets. The authors also infer candidates from orthology. Keep the two evidence groups separate when counting interactions.
+  name_en: dbPTH for herbal ingredients and protein targets
+paper-pmid-39175133:
+  summary_en: HTINet2 learns representations from a graph of herbal and clinical knowledge and ranks candidate targets. The repository documents data splits and mappings between names and identifiers.
+  name_en: HTINet2 for herb–target prediction
+paper-pmid-33551800:
+  summary_en: Five weighted networks represent herbs as nodes and co-prescription frequencies as edges. A small share of herb pairs account for many observations.
+  name_en: Patterns across five herbal combination networks
+paper-pmid-34481072:
+  summary_en: FordNet combines diagnostic descriptions and molecular information to recommend formulas. The study uses over 20,000 records from the practice of Li Jiren. Check this source population when interpreting matching scores.
+  name_en: FordNet combines clinical descriptions and molecular information
+paper-pmid-30867892:
+  summary_en: HTINet builds herb and protein representations from a network of symptom-related associations. The authors also check selected predictions against independent publications.
+  name_en: HTINet uses symptom relationships to predict herb targets
+paper-pmid-29589568:
+  summary_en: heNetRW ranks candidate links by random walks across a heterogeneous network. Compare the information used by this method with the later HTINet representation model.
+  name_en: heNetRW for prioritising candidate targets
+paper-pmid-30380087:
+  summary_en: The paper links TCM and modern medical symptom vocabularies with herbs, ingredients, targets and diseases. Compare the original release and the later 2.0 tables separately.
+  name_en: SymMap connects herbs with symptom vocabularies
+paper-pmid-41947916:
+  summary_en: The authors study prescription patterns and clinical indicators in inpatient records from two hospitals. Observational associations generate questions for subsequent studies of outcomes.
+  name_en: Mining prescription patterns in rheumatoid arthritis records
+paper-pmid-41333020:
+  summary_en: The authors describe the web-based SZBC-AI4TCM platform. Check the inputs, output formats and software versions of individual analysis tools against the needs of a project.
+  name_en: SZBC-AI4TCM for web-based research
+paper-pmid-41915516:
+  summary_en: MHGNN represents indirect relationships in multiplex hypergraphs and considers false negatives among unlabelled pairs. Its supplement lists separate HIT and TCMIO archives.
+  name_en: MHGNN for herb–symptom interactions
+paper-pmid-42574414:
+  summary_en: Ingredients and targets form separate layers of the hypergraph. The paper studies how these layers connect herbs and symptoms and which features inform predictions. Interpretations require independent validation.
+  name_en: HGKAN for interpretable herb–symptom prediction
+paper-pmid-42371969:
+  summary_en: HData combines herb properties, chemical composition and disease associations. The authors evaluate graph contrastive learning. Align names, negative examples and splits before comparing models.
+  name_en: GHF-ACL and the HData herb–disease benchmark
+paper-pmid-34330257:
+  summary_en: AMFormulaS standardises terms in semi-structured records and weights components for retrieval and statistics. Compare searches by formula name with searches by composition.
+  name_en: AMFormulaS for searching formulas
+paper-pmid-39508765:
+  summary_en: The authors examine how ingredients were recombined across more than two millennia. The 59,063 entries are documented formulas. Their frequency cannot estimate patient use.
+  name_en: How 59,063 formulas document change over time
+paper-pmid-41795506:
+  summary_en: The authors evaluate syndrome classification on TCM-SD across diseases, including the challenge of similar symptom profiles. Check the frequency of each syndrome before interpreting aggregate scores.
+  name_en: SD-MKEK evaluated on TCM-SD
+paper-pmid-41202382:
+  summary_en: The authors evaluate herb–disease predictions on TCM-Suite and HERB and use molecular relationships to interpret them. Read the results for the two datasets separately.
+  name_en: iCAM-Net evaluated on TCM-Suite and HERB
+ds-shanghan-commentators-statements:
+  summary_en: Revision r6 has 49,010 rows from 42 book identifiers. Extraction and evaluation were automated. Formula, herb and symptom fields can be mismatched. Check the printed source before quoting or annotating.
+  name_en: Machine-extracted statements from Shanghan Lun commentaries
+ds-hit-tcmio-mhgnn:
+  summary_en: This deposit explicitly links HIT.zip and TCMIO.zip to the MHGNN paper. Record which archive, positive and negative examples and splits are used for replication.
+  name_en: HIT and TCMIO data for MHGNN
+tool-htinet2:
+  summary_en: The repository documents graph embeddings, training and evaluation. Match names to identifiers and preserve the authors’ training, validation and test files when reproducing results.
+  name_en: HTINet2 research code

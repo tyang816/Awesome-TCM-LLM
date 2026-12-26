@@ -72,7 +72,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（70）
+## 附代码的研究（72）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -133,10 +133,12 @@
 | 2024 | ViHerbQA 越南传统草药问答模型 | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
 | 2024 | ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine | [代码](<https://github.com/Zshiner/ABL-TCM>) · [论文](<https://doi.org/10.1109/access.2024.3454278>) |
 | 2024 | A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts | [代码](<https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26/TCMERE/TCMERE-main>) · [论文](<https://doi.org/10.1016/j.artmed.2024.102915>) |
+| 2024 | HTINet2 将知识图谱引入中药靶点预测 | [代码](<https://github.com/2020MEAI/HTINet2>) · [论文](<https://doi.org/10.1093/bib/bbae414>) |
 | 2024 | TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine | [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
 | 2024 | PresRecRF | [代码](<https://github.com/2020MEAI/PresRecRF>) · [论文](<https://doi.org/10.1016/j.phymed.2024.156116>) |
 | 2024 | PresRecST | [代码](<https://github.com/2020MEAI/PresRecST>) · [论文](<https://doi.org/10.1093/jamia/ocae066>) |
 | 2024 | 用 InternLM2 微调中药问答模型的示例 | [代码](<https://github.com/kofancy2023/internlm2-chat-cmed>) |
+| 2024 | HTINet2 中药靶点预测代码 | [代码](<https://github.com/2020MEAI/HTINet2>) |
 | 2023 | TCM2Vec · 用无标签方剂学习药物关系 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) · [论文](<https://link.springer.com/article/10.1007/s11042-023-14701-w>) |
 | 2023 | TCM2Vec · 药物向量与方剂分类代码 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) |
 | 2023 | XrayGLM | [代码](<https://github.com/WangRongsheng/XrayGLM>) |
@@ -151,7 +153,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（472）
+## 数据版本与访问（474）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -204,6 +206,7 @@
 | 2026 | 中药功效图谱推断关系与专家复核 · v2.0 · 文件可见 | [记录](<https://zenodo.org/records/25444495>) · [出处](<https://doi.org/10.5281/zenodo.25444495>) |
 | 2026 | 药材横切面图像与专家标注的形成层位置 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23913572>) |
 | 2026 | HerbPairIAM · 10.5281/zenodo.20821998 · 文件可见 | [记录](<https://zenodo.org/records/19326537>) |
+| 2026 | MHGNN 的 HIT 和 TCMIO 两份药症关联数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21804201>) |
 | 2026 | HSQ-TD（健身气功指令微调数据集） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.35843>) |
 | 2026 | 日本 JADER 汉方共同报告分组统计 · 1.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25384209>) |
 | 2026 | 日本汉方与其他用药的共同报告分析 · 10.5281/zenodo.25513132 · 访问受限 | [记录](<https://zenodo.org/records/25513132>) · [出处](<https://doi.org/10.5281/zenodo.25513132>) |
@@ -334,6 +337,7 @@
 | 2026 | SC-DHG 超图关联预测复现资料 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21438148>) |
 | 2026 | TCM Medical Case Commentary Generation · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00679>) |
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
+| 2026 | 《伤寒论》注家资料中的方药与症状语句 · v178_zhujia2c-r6 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25471901>) |
 | 2026 | ShizhenGPT 语料的第三方检索索引 · 3bb655ac · 文件可见 | [记录](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt>) · [版本](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt/tree/3bb655ac777eacb675c60349ae6078e57175f53f>) |
 | 2026 | 上海中医药大学馆藏古籍库 · 校园访问 | [记录](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) |
 | 2026 | SM-Tongue Original512 舌体分割标注 · 10579261 · 需核对同意和使用范围 | [记录](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512>) · [版本](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512/tree/10579261b9774c56ae43778195d3da368b694dc2>) |
@@ -506,7 +510,7 @@
 | 2024 | TCM_19W_DataSet-SFT (part) · ce24eb88 · 仅样本或子集 | [记录](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) · [版本](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT/tree/ce24eb8819aa86316ae70e398864fd16d7c8a817>) |
 | 2024 | TCMBench 中医药大模型全面评测基准 · 2.0 · 仅样本或子集 | [记录](<https://github.com/ywjawmw/TCMBench>) · [出处](<https://arxiv.org/abs/2406.01126>) |
 | 2024 | TCMChat-dataset-600k 中药知识问答与推荐指令数据 · c65f284f · 文件可见 | [记录](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k>) · [版本](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k/tree/c65f284fc43d7de94ecc83e58dac0db281d73295>) |
-| 2024 | TCMEval 方剂分类示例 · 仅样本或子集 | [记录](<https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula>) |
+| 2024 | TCMEval 方剂分类示例 · 仅样本或子集 | [记录](<https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula>) · [出处](<https://doi.org/10.1109/BIBM58861.2023.10385776>) |
 | 2024 | 中药植物基因组数据库 2.0 · 核对发布页 | [记录](<https://cbcb.cdutcm.edu.cn/TCMPG2/>) · [出处](<https://doi.org/10.48130/mpb-0024-0004>) |
 | 2024 | 中医证候标准化数据库 · 核对发布页 | [记录](<http://tcmssd.ratcm.cn/>) · [出处](<https://doi.org/10.1016/j.phymed.2024.155486>) |
 | 2024 | 泰国传统医学 Tri-Dhat 舌像分类资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.12525502>) |

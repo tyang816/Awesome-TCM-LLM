@@ -587,6 +587,20 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("仅样本或子集", row)
 
 
+class ReleaseHistoryTests(unittest.TestCase):
+    def test_figshare_versions_and_file_counts(self):
+        row = dict(id="ds-tcmeval-pa", name="TCMEval-PA", doi="10.1/a.v1",
+                   concept_doi="10.1/a", listed_files=2,
+                   release_history=[dict(version="v1", doi="10.1/a.v1", listed_files=2)])
+        self.assertIn("[v1 · 2](https://doi.org/10.1/a.v1)",
+                      "\n".join(build_readme.benchmark_release_table([row])))
+        self.assertEqual(build_readme.benchmark_release_table([dict(row, id="other")]), [])
+        for bad in [dict(row, listed_files=1), dict(row, doi="10.1/a.v2"),
+                    dict(row, concept_doi="10.1/b")]:
+            with self.assertRaises(ValueError):
+                build_readme.benchmark_release_table([bad])
+
+
 class TerminologyNavigationTests(unittest.TestCase):
     def test_consultation_and_extraction_links_require_all_sources(self):
         entries = [{"id": key, "links": {field: f"https://example.org/{key}"}}

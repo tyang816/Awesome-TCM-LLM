@@ -983,6 +983,7 @@ items:
     DOI: https://doi.org/10.1016/j.phrs.2025.107883
     数据: https://gitee.com/tcmdoc/cpm
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40714300/
+    Europe PMC: https://europepmc.org/article/MED/40714300
   type: resource
   status: published
   verified_at: '2026-12-27'
@@ -1003,6 +1004,8 @@ items:
   doi: 10.1016/j.phrs.2025.107883
   related_ids:
   - ds-cpm
+  volume: '219'
+  article_number: '107883'
 - id: shizhengpt
   name: ShizhenGPT
   year: 2025
@@ -1021,6 +1024,9 @@ items:
     预训练数据: https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT
     指令数据: https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT
     正式发表: https://aclanthology.org/2026.findings-emnlp.2037/
+    项目版本: https://github.com/FreedomIntelligence/ShizhenGPT/tree/e0644499d22db211e3363337afe236b47246a51e
+    视觉评测: https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark
+    文本评测: https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams
   type: resource
   status: published
   verified_at: '2026-12-27'
@@ -1028,6 +1034,28 @@ items:
   related_ids:
   - shizhen-pretrain
   - ds-tcm-vision
+  - person-wang-benyou
+  - hf-shizhengpt
+  - ds-shizhen-sft
+  - ds-tcm-text-exams
+  paper_title: 'ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine'
+  authors:
+  - Junying Chen
+  - Zhenyang Cai
+  - Zhiheng Liu
+  - Yunjin Yang
+  - Rongsheng Wang
+  - Qingying Xiao
+  - Xiangyi Feng
+  - Zhan Su
+  - Jing Guo
+  - Xiang Wan
+  - Guangjun Yu
+  - Haizhou Li
+  - Benyou Wang
+  first_author: Junying Chen
+  pages: 43353-43375
+  year_basis: 预印本首次公开年份，2026 年会议论文另列
 - id: tcm-llm-acu-eval
   name: TCM LLM针灸诊疗能力评估
   year: 2025
@@ -1735,16 +1763,37 @@ items:
   name: 中医方剂分类加权投票
   year: 2025
   venue: JMIR Medical Informatics
-  summary_zh: LLM加权投票中医方剂分类方法
+  summary_zh: 作者微调十个支持中文的模型，用平均准确率设置投票权重，并比较直接投票和加权投票。复现时要查用于选模型和定权重的数据是否与测试集隔离。
   orgs:
   - 中国医学科学院/北京协和医学院
   tags:
   - prescription
   links:
     DOI: https://doi.org/10.2196/69286
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40705933/
+    Europe PMC: https://europepmc.org/article/MED/40705933
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12292024/
   type: resource
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  doi: 10.2196/69286
+  pmid: '40705933'
+  authors:
+  - Zhe Wang
+  - Keqian Li
+  - Suyuan Peng
+  - Lihong Liu
+  - Xiaolin Yang
+  - Keyu Yao
+  - Heinrich Herre
+  - Yan Zhu
+  first_author: Zhe Wang
+  paper_title: 'A Weighted Voting Approach for Traditional Chinese Medicine Formula Classification Using Large Language Models: Algorithm Development and Validation Study'
+  volume: '13'
+  article_number: e69286
+  related_ids:
+  - person-zhu-yan
+  - tcm-formula-llm-clf
 - id: tcm-rag-jmbe
   name: LLM+RAG中医推理
   year: 2025
@@ -2396,14 +2445,35 @@ items:
   - 北京交通大学
   - 中国中医科学院
   - 河南中医药大学
-  summary_zh: 面向中药处方预测的大模型微调方法
+  summary_zh: 这篇会议论文用微调后的大语言模型做处方预测。复现时先查输入病历字段、候选药物范围和匹配标准，避免把不同任务的分数直接比较。
   tags:
   - prescription
   links:
     DOI: https://doi.org/10.1109/BIBM62325.2024.10822451
   type: resource
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  doi: 10.1109/bibm62325.2024.10822451
+  paper_title: 'TCM-FTP: Fine-Tuning Large Language Models for Herbal Prescription Prediction'
+  authors:
+  - Xingzhi Zhou
+  - Xin Dong
+  - Chunhao Li
+  - Yuning Bai
+  - Yulong Xu
+  - Ka Chun Cheung
+  - Simon See
+  - Xinpeng Song
+  - Runshun Zhang
+  - Xuezhong Zhou
+  - Nevin L. Zhang
+  first_author: Xingzhi Zhou
+  pages: 4092-4097
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check IEEE and the authors for reuse terms.
+  related_ids:
+  - person-zhou-xuezhong
 - id: acu-point-re
   name: LLM 腧穴定位关系抽取
   year: 2024
@@ -3466,14 +3536,30 @@ items:
   - Changchun University of Chinese Medicine
   - Liaoning Technical University
   - Sichuan Academy of Traditional Chinese Medicine
-  summary_zh: 微调大语言模型并结合提示模板进行中医方剂分类，数据源自中成药国家医保目录等（IEEE BIBM 2023）
+  summary_zh: 这篇 2023 年会议论文研究如何用大语言模型给方剂分类。作者在 TCMEval-Formula 的说明中列出这篇论文，目录提供示例工作簿。
   tags:
   - prescription
   links:
     DOI: https://doi.org/10.1109/BIBM58861.2023.10385776
   type: resource
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-27'
+  doi: 10.1109/bibm58861.2023.10385776
+  paper_title: Traditional Chinese Medicine Formula Classification Using Large Language Models
+  authors:
+  - Zhe Wang
+  - Keqian Li
+  - Quanying Ren
+  - Keyu Yao
+  - Yan Zhu
+  first_author: Zhe Wang
+  pages: 4647-4654
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check IEEE and the authors for reuse terms.
+  related_ids:
+  - ds-tcmeval-formula-example
+  - tcm-formula-voting
 - id: tcm-prescription-gnn
   name: LLM+GNN 中医处方推荐
   year: 2023
@@ -4196,6 +4282,7 @@ items:
     第三方教材子集: https://huggingface.co/datasets/A1C/TCM_Book_Corpus
     镜像文件目录: https://huggingface.co/datasets/CarsonnnNN/TCM-Pretrain-Data-ShizhenGPT/tree/dc1082a412208e64cbec3f2da534fbb2b813e74e
     数据论文: https://arxiv.org/abs/2508.14706
+    固定版本: https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT/tree/db4874ce4e322f47432fe322c558e516c5aad71e
   type: dataset
   year: 2025
   status: published
@@ -4204,7 +4291,7 @@ items:
   hf_releases:
   - repo: FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT
     revision: db4874ce4e322f47432fe322c558e516c5aad71e
-    checked_at: '2026-12-26'
+    checked_at: '2026-12-27'
     gated: false
     declared_license: apache-2.0
     listing: data-files
@@ -4223,6 +4310,7 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - shizhengpt
+  - ds-shizhengpt-derived-kb
 - id: sylvanl-pretrain
   name: Traditional-Chinese-Medicine-Dataset-Pretrain
   summary_zh: 非网络来源高质量中医预训练数据集（约 1GB），含临床案例、名家典籍、医学百科等，99% 简体中文
@@ -4461,25 +4549,44 @@ items:
   - Changchun University of Chinese Medicine
   section: 评测基准
   title_zh: 中药处方审核评测基准
-  summary_zh: 328道处方规范性与合理性选择题，面向中药处方安全审核评测
+  summary_zh: 328 题分为 297 道单选、31 道多选。第三版列出一张题表与五份模型测试笔记本，前两版各列一个文件。对比模型时先确认多选题如何计分。
   tags:
   - benchmark
   links:
     论文: https://doi.org/10.1038/s41597-025-06387-6
     数据: https://doi.org/10.6084/m9.figshare.29651261.v3
     代码: https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-PA
+    固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-PA
+    版本记录: https://api.figshare.com/v2/articles/29651261/versions
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   source_revision: 10.6084/m9.figshare.29651261.v3
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-4.0
   version: v3
   listed_files: 6
   related_ids:
   - ds-tcmeval-cpe
+  - paper-pmid-41436487
+  doi: 10.6084/m9.figshare.29651261.v3
+  concept_doi: 10.6084/m9.figshare.29651261
+  release_history:
+  - version: v1
+    doi: 10.6084/m9.figshare.29651261.v1
+    listed_files: 1
+    published: '2025-07-27'
+  - version: v2
+    doi: 10.6084/m9.figshare.29651261.v2
+    listed_files: 1
+    published: '2025-07-27'
+  - version: v3
+    doi: 10.6084/m9.figshare.29651261.v3
+    listed_files: 6
+    published: '2025-07-31'
+  repository_revision: 40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
 - id: ds-hwtcm
   name: HWTCMBench
   section: 评测基准
@@ -4715,6 +4822,7 @@ items:
     镜像文件目录: https://huggingface.co/datasets/aunaun/TCM-Vision/tree/d12c5d7f243b442761c8836c9c86c26b88ef1422
     统计表: https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark/blob/86871c8fb48f0a678efe839cebe1936ed4dcf495/README.md
     项目: https://github.com/FreedomIntelligence/ShizhenGPT
+    固定版本: https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark/tree/86871c8fb48f0a678efe839cebe1936ed4dcf495
   type: dataset
   year: 2025
   status: published
@@ -4722,7 +4830,7 @@ items:
   hf_releases:
   - repo: FreedomIntelligence/TCM-Vision-Benchmark
     revision: 86871c8fb48f0a678efe839cebe1936ed4dcf495
-    checked_at: '2026-12-26'
+    checked_at: '2026-12-27'
     gated: false
     declared_license: apache-2.0
     listing: data-files
@@ -4782,7 +4890,7 @@ items:
   scorer_revision: 2d3745e63a405357dc6b59cc945cd2b9d34d6b16
 - id: ds-tcmeval-sdt
   name: TCMEval-SDT
-  summary_zh: TCMEval-SDT 含 300 份辨证案例。论文引用 Figshare 第 4 版，当前第 5 版列出 8 个文件。复现实验要先确认所用题目、答案和脚本版本。
+  summary_zh: 300 个案例分四步评测。论文引用第四版，列出三份数据、两个脚本和一份说明。第五版增加两份结果文本，文件数从 6 变为 8。
   section: 评测基准
   title_zh: TCMEval-SDT 辨证思维评测（专家标注病案）
   tags:
@@ -4793,10 +4901,12 @@ items:
     代码: https://github.com/zhuyan166/TCMEval
     版本 DOI: https://doi.org/10.6084/m9.figshare.27184596.v5
     早期版本 DOI: https://doi.org/10.6084/m9.figshare.27184596.v4
+    固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-SDT
+    版本记录: https://api.figshare.com/v2/articles/27184596/versions
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   venue: Scientific Data
   orgs:
   - 中国医学科学院
@@ -4805,7 +4915,7 @@ items:
   - 中国中医科学院
   access: public-files
   license_note: DataCite lists CC BY 4.0 for the v5 deposit. Confirm source case permissions separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   repository_revision: 40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
   revision_url: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
   declared_licenses:
@@ -4818,6 +4928,28 @@ items:
   paper_cited_version_doi: 10.6084/m9.figshare.27184596.v4
   related_ids:
   - ds-tcmeval-cpe
+  - paper-pmid-40082443
+  release_history:
+  - version: v1
+    doi: 10.6084/m9.figshare.27184596.v1
+    listed_files: 3
+    published: '2024-10-08'
+  - version: v2
+    doi: 10.6084/m9.figshare.27184596.v2
+    listed_files: 3
+    published: '2024-12-15'
+  - version: v3
+    doi: 10.6084/m9.figshare.27184596.v3
+    listed_files: 3
+    published: '2024-12-15'
+  - version: v4
+    doi: 10.6084/m9.figshare.27184596.v4
+    listed_files: 6
+    published: '2025-02-26'
+  - version: v5
+    doi: 10.6084/m9.figshare.27184596.v5
+    listed_files: 8
+    published: '2025-10-27'
 - id: ds-zhongjing-omni
   name: ZhongJing-OMNI
   section: 评测基准
@@ -4876,25 +5008,30 @@ items:
   name: TCM-Text-Exams
   section: 考试数据集
   title_zh: TCM-Text-Exams 近年中医执业/考研真题文本基准
-  summary_zh: TCM-Text-Exams 近年中医执业/考研真题文本基准
+  summary_zh: 数据卡列有五组考试，按表中题数相加为 1,088。2024 年药师、医师和助理医师三组共 802 题，两年考研题分别为 147 和 139 题。不同考试要分别看结果。
   tags:
   - benchmark
   links:
     数据集: https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams
+    固定版本: https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   hf_releases:
   - repo: FreedomIntelligence/TCM-Text-Exams
     revision: fb0a6e45f97cefa6e0d60b747e60a582c23d8927
-    checked_at: '2026-12-26'
+    checked_at: '2026-12-27'
     gated: false
     declared_license: apache-2.0
     listing: data-files
   source_revision: fb0a6e45f97cefa6e0d60b747e60a582c23d8927
   license_note: HF metadata for FreedomIntelligence/TCM-Text-Exams lists apache-2.0. Check upstream terms separately.
   access: public-files
+  related_ids:
+  - shizhengpt
+  access_checked_at: '2026-12-27'
+  reported_questions: 1088
 - id: ds-neijing-sft
   name: neijing-sft-v1.2
   type: dataset
@@ -5145,26 +5282,32 @@ items:
   name: TCM-Instruction-Tuning-ShizhenGPT
   section: 指令/对话数据集
   title_zh: ShizhenGPT 多模态指令微调数据（文本/视觉/语音/ECG 等，论文 Table 3 合计约 31.1 万条）
-  summary_zh: ShizhenGPT 多模态指令微调数据（文本/视觉/语音/ECG 等，论文 Table 3 合计约 31.1 万条）
+  summary_zh: 数据卡列出约 8.7 万条文本、6.7 万条视觉和 9.1 万条语音指令。预印本表 3 还包括心电等信号，八行合计 311,232 条。两份清单覆盖范围有差异，按实际版本引用。
   tags:
   - sft
   - multimodal
   links:
     数据集: https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT
+    固定版本: https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT/tree/718596f04350cc6c4c7735f8d62899a5a1649cb8
+    预印本表格: https://arxiv.org/html/2508.14706v1
+    项目说明: https://github.com/FreedomIntelligence/ShizhenGPT/tree/e0644499d22db211e3363337afe236b47246a51e
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   hf_releases:
   - repo: FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT
     revision: 718596f04350cc6c4c7735f8d62899a5a1649cb8
-    checked_at: '2026-12-26'
+    checked_at: '2026-12-27'
     gated: false
     declared_license: apache-2.0
     listing: data-files
   source_revision: 718596f04350cc6c4c7735f8d62899a5a1649cb8
   license_note: HF metadata for FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT lists apache-2.0. Check upstream terms separately.
   access: public-files
+  related_ids:
+  - shizhengpt
+  access_checked_at: '2026-12-27'
 - id: ds-tcmchat-600k
   name: TCMChat-dataset-600k
   section: 指令/对话数据集
@@ -5409,6 +5552,7 @@ items:
   - ds-leaf-tcm-features
   - hf-nycu-tcm-sd-embedding
   - hf-nycu-tcm-sd-reranker
+  - paper-pmid-41795506
 - id: ds-tcm-lung
   name: TCM-Lung
   type: dataset
@@ -5868,6 +6012,8 @@ items:
     evidence: model-card-and-file-list
   access: public-weights
   access_checked_at: '2026-12-27'
+  related_ids:
+  - shizhengpt
 - id: hf-tcmchat
   name: TCMChat
   title_zh: TCMChat
@@ -6418,6 +6564,9 @@ items:
   license_note: Europe PMC lists CC BY-NC for the paper. The provider lists files. Downloads were not executed. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.
   access: public-files
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-30380087
+  - tool-htinet2
 - id: ds-batman-tcm
   name: BATMAN-TCM 2.0
   type: dataset
@@ -7951,6 +8100,9 @@ items:
 - id: hist-2019-an-ontological-framework-for
   links:
     DOI: https://doi.org/10.1186/s12911-019-0760-9
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30961578/
+    Europe PMC: https://europepmc.org/article/MED/30961578
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6454592/
   name: An ontological framework for the formalization, organization and usage of TCM-Knowledge
   status: published
   summary_zh: 基于 GFO 的 GFO-TCM 中层本体，修正 TCMLS-SN 语义问题。
@@ -7963,8 +8115,26 @@ items:
   - Leipzig University
   - 中国医学科学院
   - 中国中医科学院
-  verified_at: '2026-08-08'
+  verified_at: '2026-12-27'
   year: 2019
+  doi: 10.1186/s12911-019-0760-9
+  pmid: '30961578'
+  authors:
+  - Hai Long
+  - Yan Zhu
+  - Lirong Jia
+  - Bo Gao
+  - Jing Liu
+  - Lihong Liu
+  - Heinrich Herre
+  first_author: Hai Long
+  paper_title: An ontological framework for the formalization, organization and usage of TCM-Knowledge
+  volume: '19'
+  issue: Suppl 2
+  article_number: '53'
+  related_ids:
+  - paper-pmid-34603473
+  - person-zhu-yan
 - id: hist-2007-a-novel-computerized-method-
   links:
     DOI: https://doi.org/10.1109/sitis.2007.115
@@ -12300,6 +12470,7 @@ items:
     衍生数据: https://doi.org/10.5281/zenodo.22168291
     论文: https://doi.org/10.1055/a-2841-4549
     DataCite: https://api.datacite.org/dois/10.5281/zenodo.20061549
+    版本目录: https://zenodo.org/records/20061549
   status: published
   verified_at: '2026-12-27'
   venue: Zenodo
@@ -12423,6 +12594,7 @@ items:
     来源: https://doi.org/10.5281/zenodo.20061549
     论文: https://doi.org/10.1055/a-2841-4549
     DataCite: https://api.datacite.org/dois/10.5281/zenodo.22168291
+    版本目录: https://zenodo.org/records/22168291
   status: published
   verified_at: '2026-12-27'
   venue: Zenodo
@@ -16307,13 +16479,16 @@ items:
     网站: https://tcm-suite.geneis.cn/
     DOI: https://doi.org/10.1002/imt2.47
     数据存档: https://doi.org/10.5281/zenodo.10432947
+    数据快照: https://zenodo.org/records/10432947
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: public-portal
   license_note: The linked 2023 Zenodo snapshot lists CC BY 4.0. The live portal and underlying databases have separate terms.
   access_checked_at: '2026-12-26'
   related_ids:
   - ds-sc-dhg-reproduction
+  - paper-pmid-38867910
+  - paper-pmid-41202382
 - id: ds-npass
   name: NPASS
   type: dataset
@@ -17733,7 +17908,7 @@ items:
     JAMIA: https://doi.org/10.1093/jamia/ocae087
     TCMLLM-PR: https://doi.org/10.1016/j.dcmed.2025.01.007
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   supervision_level: doctoral
   supervision_source: https://faculty.bjtu.edu.cn/8029/
   supervision_checked_at: '2026-12-26'
@@ -17741,6 +17916,16 @@ items:
   - lingdan-jamia
   - paper-tcmllm-pr-2024
   - patent-cn114141361b
+  - paper-pmid-41606625
+  - paper-pmid-39175133
+  - paper-pmid-33551800
+  - paper-pmid-30867892
+  - paper-pmid-29589568
+  - paper-pmid-30380087
+  - paper-pmid-41947916
+  - paper-pmid-41333020
+  - paper-prescdrl-2024
+  - tcm-ftp
 - id: person-hu-kongfa
   name: 胡孔法
   type: person
@@ -17822,10 +18007,12 @@ items:
     代码: https://github.com/FreedomIntelligence/ShizhenGPT
     校方依据: https://www.slai.edu.cn/zh-hans/teacher/208
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   supervision_level: doctoral
   supervision_source: https://www.slai.edu.cn/zh-hans/teacher/208
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - shizhengpt
 - id: person-wang-xin
   name: 王鑫
   type: person
@@ -20447,7 +20634,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 中国中医科学院中医药信息研究所副研究员、硕士生导师。做中医药术语、领域本体和方剂数据挖掘。
+  summary_zh: 中国中医科学院中医药信息研究所副研究员、硕士生导师。代表工作涵盖中医术语和本体、方剂检索、处方审核及辨证评测。可从 AMFormulaS 和 TCMEval 两个项目查到配套论文。
   orgs:
   - 中国中医科学院中医药信息研究所
   tags:
@@ -20455,8 +20642,18 @@ items:
   - university
   links:
     主页: http://www.cintcm.ac.cn/tutor.thtml?id=8343
+    研究者编号: https://orcid.org/0000-0002-5592-8258
+    机构署名: https://pubmed.ncbi.nlm.nih.gov/41436487/
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-41436487
+  - paper-pmid-40082443
+  - paper-pmid-34330257
+  - paper-pmid-39508765
+  - tcm-formula-voting
+  - paper-pmid-34603473
+  - hist-2019-an-ontological-framework-for
 - id: person-wen-tiancai
   name: 文天才
   type: person
@@ -39496,11 +39693,30 @@ items:
     Europe PMC: https://europepmc.org/article/MED/41895302
     功效数据: https://doi.org/10.5281/zenodo.22168291
     图谱: https://doi.org/10.5281/zenodo.20061549
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41895302/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13441483/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   related_ids:
   - ds-tcm-semkg-v2
   - ds-herb-efficacy-relations
+  pmid: '41895302'
+  authors:
+  - Li Yuanbai
+  - Liu Fangzhou
+  - Li Yihao
+  - Du Yu
+  - Li Meng
+  - Qin Qin
+  - Yang Yang
+  - Ma Hongming
+  first_author: Li Yuanbai
+  paper_title: A Knowledge Graph-Driven Hypergeometric Efficacy Prediction Model for Classical Traditional Chinese Herbal Formulas
+  volume: '64'
+  issue: 3-06
+  pages: 101-109
+  year_basis: 第 64 卷的卷期年份，线上发表时间另列
+  published_online: '2026-04-07'
 - id: surv-pmid-39315188
   name: 'Uncovering the scientific landscape: A bibliometric and Visualized Analysis of artificial intelligence in Traditional Chinese Medicine'
   title_zh: 中医人工智能研究主题如何变化
@@ -40387,7 +40603,7 @@ items:
   venue: Hugging Face
   orgs:
   - wulezhi
-  license_note: 请逐项核对发布方与上游许可
+  license_note: The derived repository lists other terms. Check its terms and the underlying corpus separately.
   source_revision: 3bb655ac777eacb675c60349ae6078e57175f53f
   year: 2026
   date: 2026.10.04
@@ -40398,16 +40614,21 @@ items:
   - multimodal
   links:
     数据集: https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt
+    固定版本: https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt/tree/3bb655ac777eacb675c60349ae6078e57175f53f
+    原始资料: https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   hf_releases:
   - repo: wulezhi/tcm-kb-shizhengpt
     revision: 3bb655ac777eacb675c60349ae6078e57175f53f
-    checked_at: '2026-12-26'
+    checked_at: '2026-12-27'
     gated: false
     declared_license: other
     listing: data-files
   access: public-files
+  related_ids:
+  - shizhen-pretrain
+  access_checked_at: '2026-12-27'
 - id: ds-tcmindex-hub
   name: TCM Index 中医药专题资料导航
   type: dataset
@@ -42228,20 +42449,26 @@ items:
   venue: Science Data Bank
   section: 公开资料整理
   title_zh: 黑龙江中药材种植面积历史数据（1957–1983）
-  summary_zh: 这张历史统计表记录黑龙江省中药材种植面积，覆盖三江平原、松嫩平原和大兴安岭等地。可用于研究种植规模的历史变化，不能据此估算当前产量。
+  summary_zh: 这组历史统计覆盖黑龙江 1957 至 1983 年的中药材种植面积。说明描述一张表，登记清单列三个文件。与 1982 年产量表联用前，先按地区、品种和单位核对。
   tags:
   - herbal
   - historical-data
   links:
     DOI: https://doi.org/10.57760/sciencedb.iga.00564
+    DataCite: https://api.datacite.org/dois/10.57760/sciencedb.iga.00564
   status: published
   verified_at: '2026-12-27'
   doi: 10.57760/sciencedb.iga.00564
   version: V1
   access: open
-  license_note: cc-by-4.0
+  license_note: DataCite lists CC BY 4.0 for this deposit. Verify the table and its units against the original statistical documentation.
   related_ids:
   - ds-heilongjiang-medicinal-crop-production
+  listed_files: 3
+  reported_bytes: 190779
+  access_checked_at: '2026-12-27'
+  declared_licenses:
+  - cc-by-4.0
 - id: ds-heilongjiang-medicinal-plants
   name: List, Function, and Composition Dataset of Main Varieties of Traditional Chinese Medicine in Heilongjiang Province (1979-1984)
   type: dataset
@@ -48409,9 +48636,27 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/34603473/
     DOI: https://doi.org/10.1155/2021/6637810
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC8483929/
+    Europe PMC: https://europepmc.org/article/MED/34603473
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  pmid: '34603473'
+  authors:
+  - Yan Zhu
+  - Lihong Liu
+  - Bo Gao
+  - Jing Liu
+  - Xingchao Qiao
+  - Chaojie Lian
+  - Yongqun He
+  first_author: Yan Zhu
+  paper_title: 'TCDO: A Community-Based Ontology for Integrative Representation and Analysis of Traditional Chinese Drugs and Their Properties'
+  volume: '2021'
+  article_number: '6637810'
+  related_ids:
+  - hist-2019-an-ontological-framework-for
+  - paper-pmid-30380087
+  - person-zhu-yan
 - id: paper-pmid-35083328
   name: The Construction Model of the TCM Clinical Knowledge Coding Database Based on Knowledge Organization
   title_zh: 中医电子病历中的临床知识编码
@@ -49655,7 +49900,7 @@ items:
   doi: 10.57760/sciencedb.17163
   access: open
   license_note: CC0 1.0 listed for the data deposit. Do not assume it covers original photographs or article figures.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   summary_zh: 相关研究纳入 391 人。发布说明列有舌象数值、足底硬度和临床指标。登记清单只有一个约 120 KB 的文件，不能据此认定包含整套原始照片。
   tags:
   - tongue
@@ -49664,12 +49909,16 @@ items:
     DOI: https://doi.org/10.57760/sciencedb.17163
     发布页: https://www.scidb.cn/detail?dataSetId=501878dbe49d49a380cd3ef35d9a3503
     论文: https://doi.org/10.3389/fphys.2024.1473659
+    DataCite: https://api.datacite.org/dois/10.57760/sciencedb.17163
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   version: V1
   related_ids:
   - paper-pmid-39691096
   listed_files: 1
+  reported_bytes: 120070
+  declared_licenses:
+  - cc0-1.0
 - id: paper-pmid-39691096
   name: Predicting the diabetic foot in the population of type 2 diabetes mellitus from tongue images and clinical information using multi-modal deep learning
   title_zh: 舌照与临床信息联合分析糖尿病足的研究
@@ -49687,11 +49936,23 @@ items:
     DOI: https://doi.org/10.3389/fphys.2024.1473659
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11649646/
     数据: https://doi.org/10.57760/sciencedb.17163
+    Europe PMC: https://europepmc.org/article/MED/39691096
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   related_ids:
   - ds-sciencedb-diabetic-foot-tongue
   license_note: Bibliographic record only. Check article, figure and data terms separately.
+  pmid: '39691096'
+  authors:
+  - Zhikui Tian
+  - Dongjun Wang
+  - Xuan Sun
+  - Chuan Cui
+  - Hongwu Wang
+  first_author: Zhikui Tian
+  paper_title: Predicting the diabetic foot in the population of type 2 diabetes mellitus from tongue images and clinical information using multi-modal deep learning
+  volume: '15'
+  article_number: '1473659'
 - id: ds-meridian-bridge-acupoints
   name: Meridian Bridge bilingual data · 408 acupoint records
   title_zh: Meridian Bridge 双语表 · 408 条腧穴资料
@@ -53495,12 +53756,21 @@ items:
     TCMLLM-PR: https://doi.org/10.1016/j.dcmed.2025.01.007
     专利: https://patents.google.com/patent/CN114141361B/zh
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   year_basis: 学校教师名录的查阅年份
   license_note: Public academic profile and publication metadata. Listed programmes and co-supervision do not establish current vacancies or independent doctoral supervision.
   related_ids:
   - paper-tcmllm-pr-2024
   - patent-cn114141361b
+  - paper-pmid-41606625
+  - paper-pmid-42258626
+  - paper-pmid-39175133
+  - paper-pmid-33551800
+  - paper-pmid-34481072
+  - paper-pmid-30867892
+  - paper-pmid-29589568
+  - paper-pmid-30380087
+  - paper-prescdrl-2024
 - id: patent-cn114141361b
   name: 基于症状术语映射与深度学习的中医处方推荐方法
   type: patent
@@ -53647,14 +53917,16 @@ items:
   - education
   venue: Figshare
   year: 2025
-  summary_zh: 项目说明列出 2023 年中医综合考试的 165 道选择题。GitHub 展示示例，Figshare 第 4 版另列两个工作簿和一个笔记本。引用试题前请核对原题权利。
-  verified_at: '2026-12-26'
+  summary_zh: 项目说明列出 2023 年中医综合考研真题 165 道。第四版含中英文工作簿和测试笔记本。双语表对应同一项考试，统计样本前先按题号比对。
+  verified_at: '2026-12-27'
   links:
     版本 DOI: https://doi.org/10.6084/m9.figshare.28682180.v4
     代码: https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-CPE
+    固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-CPE
+    版本记录: https://api.figshare.com/v2/articles/28682180/versions
   access: public-files
   license_note: DataCite lists CC BY 4.0 for the deposit. Original examination questions may have separate terms.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   doi: 10.6084/m9.figshare.28682180.v4
   concept_doi: 10.6084/m9.figshare.28682180
   version: v4
@@ -53667,6 +53939,23 @@ items:
   - ds-tcmeval-sdt
   - ds-tcmeval-pa
   - ds-tcmeval-formula-example
+  release_history:
+  - version: v1
+    doi: 10.6084/m9.figshare.28682180.v1
+    listed_files: 1
+    published: '2025-03-28'
+  - version: v2
+    doi: 10.6084/m9.figshare.28682180.v2
+    listed_files: 1
+    published: '2025-04-14'
+  - version: v3
+    doi: 10.6084/m9.figshare.28682180.v3
+    listed_files: 2
+    published: '2025-04-17'
+  - version: v4
+    doi: 10.6084/m9.figshare.28682180.v4
+    listed_files: 3
+    published: '2025-10-22'
 - id: ds-tcmeval-formula-example
   type: dataset
   status: published
@@ -53679,17 +53968,20 @@ items:
   venue: GitHub
   year: 2024
   summary_zh: 作者描述的完整任务涉及 2,442 条记录。当前项目目录只核到示例工作簿和说明，不能把 2,442 条当作已发布文件中的样本量。
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   links:
     数据集: https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula
+    固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-Formula
+    论文: https://doi.org/10.1109/BIBM58861.2023.10385776
   access: sample
   license_note: Only the example listing was verified. No blanket licence for the full collection was established.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   repository_revision: 40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
   revision_url: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-Formula
   year_basis: 项目说明标注的示例发布年
   related_ids:
   - ds-tcmeval-cpe
+  - tcm-formula-llm-clf
 - id: ds-psui-acupoint-selection
   type: dataset
   status: published
@@ -53865,14 +54157,15 @@ items:
   venue: Zenodo
   year: 2026
   summary_zh: 包含关系表、预设负样本、实体名称和预先计算的向量。复现时需区分数据快照、算法代码和运行结果，发布者没有随包提供训练检查点。
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   links:
     版本 DOI: https://doi.org/10.5281/zenodo.21438148
     代码: https://github.com/wudachui3215-glitch/SC-DHG
     来源: https://doi.org/10.5281/zenodo.10432947
+    版本目录: https://zenodo.org/records/21438148
   access: public-files
   license_note: Zenodo lists CC BY 4.0 for the archive. The code project lists MIT. Check each upstream dataset.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   doi: 10.5281/zenodo.21438148
   concept_doi: 10.5281/zenodo.21438147
   release_date: '2026-07-19'
@@ -53894,14 +54187,16 @@ items:
   links:
     代码: https://github.com/wudachui3215-glitch/SC-DHG
     数据集: https://doi.org/10.5281/zenodo.21438148
+    代码版本: https://github.com/wudachui3215-glitch/SC-DHG/tree/7a3ebb592d439ab1f8ef03c315d964c5c2029bd8
   summary_zh: 用超图方法研究中药和疾病之间的关联。代码与复现实验数据分开发布，评测前请核对固定负样本和所用数据版本。
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   source_revision: 7a3ebb592d439ab1f8ef03c315d964c5c2029bd8
   year_basis: 按配套复现资料的发布时间
   license_note: The repository lists MIT. The companion archive lists CC BY 4.0. Check separate upstream terms.
   related_ids:
   - ds-sc-dhg-reproduction
+  repository_revision: 7a3ebb592d439ab1f8ef03c315d964c5c2029bd8
 - id: ds-chiba-chukei-juniho-ko
   type: dataset
   status: published
@@ -54913,10 +55208,12 @@ items:
     ScienceDirect: https://www.sciencedirect.com/science/article/pii/S095741742601568X
     代码: https://github.com/Mar-rill3/AVDD-TCMI
     数据集: https://github.com/Mar-rill3/AVDD-TCMI-dataset
+    代码版本: https://github.com/Mar-rill3/AVDD-TCMI/tree/046e97949d691d7c71f91a1b61235efea8187fe6
   summary_zh: 研究把中医面诊关注的区域与音频、视频特征放在一起分析。读结果时要分开看医院样本和学生样本的来源及划分方法，研究结果不能用于个人诊断。
   license_note: Bibliographic metadata and links only. Confirm article, code and data rights separately.
   status: published
   verified_at: '2026-12-27'
+  repository_revision: 046e97949d691d7c71f91a1b61235efea8187fe6
 - id: ds-avdd-tcmi
   type: dataset
   name: AVDD-TCMI
@@ -54933,6 +55230,7 @@ items:
     项目: https://github.com/Mar-rill3/AVDD-TCMI-dataset
     代码: https://github.com/Mar-rill3/AVDD-TCMI
     论文: https://doi.org/10.1016/j.eswa.2026.132655
+    说明版本: https://github.com/Mar-rill3/AVDD-TCMI-dataset/tree/b4439962cc33d6c21a91d7a4a4fda6596df75622
   source_revision: 4372c82805c65a7646377abc1c54ff53395023e3
   access: public-files-with-documented-ethics-gaps
   access_checked_at: '2026-12-27'
@@ -54942,6 +55240,9 @@ items:
   license_note: The hosting card lists CC BY-NC 4.0. This does not establish permission to process sensitive information or data about minors. Only public project documentation and the paper are linked. No individual data were examined.
   status: published
   verified_at: '2026-12-27'
+  repository_revision: b4439962cc33d6c21a91d7a4a4fda6596df75622
+  declared_licenses:
+  - cc-by-nc-4.0
 - id: person-yuen-pong-chi-hkbu
   type: person
   name: 阮邦志
@@ -55663,12 +55964,20 @@ items:
   links:
     DOI: https://doi.org/10.1186/s13020-024-01005-w
     PubMed: https://pubmed.ncbi.nlm.nih.gov/39415223/
+    Europe PMC: https://europepmc.org/article/MED/39415223
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11481742/
+    补充材料: https://doi.org/10.6084/m9.figshare.c.7497440.v1
+    附件一: https://doi.org/10.6084/m9.figshare.27246005.v1
   summary_zh: 团队在糖尿病连续就诊数据上评估 PrescDRL，区分单步奖励和连续规划目标。奖励、精确率和召回率衡量不同问题，不能据此推断真实患者的治疗获益。
   status: published
   verified_at: '2026-12-27'
   license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
   related_ids:
   - tcm-drl-course
+  - paper-pmid-34481072
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+  pmid: '39415223'
 - id: ds-kyoto-rb00000833
   name: Ian ruigo (1846) · Kyoto transcription
   title_zh: 京都藏《补正医案类语》转录本
@@ -57929,6 +58238,7 @@ items:
     DOI: https://doi.org/10.5281/zenodo.25367336
     登记页: https://zenodo.org/doi/10.5281/zenodo.25367336
     配套数据: https://arxiv.org/abs/2203.10839
+    版本目录: https://zenodo.org/records/25367336
   tags:
   - tool
   - evaluation
@@ -57942,6 +58252,8 @@ items:
   date: 2026.12.18
   related_ids:
   - ds-tcm-sd
+  listed_files: 1
+  access_checked_at: '2026-12-27'
 - id: paper-holoauditor-zenodo
   name: HoloAuditor at Scale
   source_title: 'HoloAuditor at Scale: A Corpus-Level Audit and a 1,000-Case In-Loop Evaluation of a Topological Guardrail for TCM Polypharmacy Diagnosis'
@@ -58124,11 +58436,12 @@ items:
   links:
     DOI: https://doi.org/10.57760/sciencedb.iga.00565
     登记页: https://www.scidb.cn/detail?dataSetId=DS_b96726932507446ea9380c7b667e93eb
+    DataCite: https://api.datacite.org/dois/10.57760/sciencedb.iga.00565
   tags:
   - herbal
   - statistics
-  summary_zh: 黑龙江主要中药材品种产量统计，观测年份为 1982 年，2023 年登记。来源说明列出一份 Excel 表。比较同年种植面积时需要先对齐品种与单位。
-  license_note: DataCite lists cc-by-4.0. Check separate terms for any underlying sources.
+  summary_zh: 统计的是 1982 年主要中药材的产量，2023 年登记。发布说明提到一张 Excel 表，登记清单列三个文件。种植面积需要查另一份资料。
+  license_note: DataCite lists CC BY 4.0 for this deposit. Verify the table and its units against the original statistical documentation.
   status: published
   verified_at: '2026-12-27'
   version: V1
@@ -58139,6 +58452,10 @@ items:
   title_zh: 黑龙江主要中药材品种产量数据集（1982 年）
   related_ids:
   - ds-heilongjiang-medicinal-crop-area
+  listed_files: 3
+  reported_bytes: 121227
+  declared_licenses:
+  - cc-by-4.0
 - id: ds-sciencedb-tcm-crystals
   name: Crystal structures of TCM constituents
   source_title: Crystal structure dataset of chemical constituents of Traditional Chinese medicines
@@ -58365,6 +58682,7 @@ items:
     DOI: https://doi.org/10.1007/s40290-019-00295-y
     PubMed: https://pubmed.ncbi.nlm.nih.gov/31933225/
     校方题录: https://scholars.hkbu.edu.hk/en/publications/icd-11-impact-on-traditional-chinese-medicine-and-world-healthcar-2/
+    Europe PMC: https://europepmc.org/article/MED/31933225
   tags:
   - glossary
   - history
@@ -70757,3 +71075,932 @@ items:
   license_note: Figshare labels both supplements CC BY + CC0. Check the terms for each component. Access to the clinical corpus is separate.
   related_ids:
   - tcm-clinical-ner
+- id: paper-pmid-41436487
+  status: published
+  summary_zh: 328 道选择题分为 297 道单选和 31 道多选。评测既查处方书写和管理规范，也查配伍与剂量等合理性问题。2025 年 12 月上线，期刊列入 2026 年第 13 卷。
+  verified_at: '2026-12-27'
+  doi: 10.1038/s41597-025-06387-6
+  type: resource
+  name: 'TCMEval-PA: a question-answering benchmark dataset for the prescription audit of Traditional Chinese Medicine'
+  paper_title: 'TCMEval-PA: a question-answering benchmark dataset for the prescription audit of Traditional Chinese Medicine'
+  title_zh: TCMEval-PA 中药处方审核评测
+  first_author: Baifeng Wang
+  authors:
+  - Baifeng Wang
+  - Yiwei Lu
+  - Zhe Wang
+  - Peixin Ge
+  - Guanjie Wang
+  - Keyu Yao
+  - Suyuan Peng
+  - Yan Zhu
+  pmid: '41436487'
+  tags:
+  - benchmark
+  - prescription
+  links:
+    DOI: https://doi.org/10.1038/s41597-025-06387-6
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41436487/
+    Europe PMC: https://europepmc.org/article/MED/41436487
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12827263/
+    期刊: https://www.nature.com/articles/s41597-025-06387-6
+  year: 2026
+  venue: Sci Data
+  year_basis: 期刊卷期年份，网络首发于 2025 年 12 月
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.
+  volume: '13'
+  issue: '1'
+  article_number: '79'
+  published_online: '2025-12-23'
+  related_ids:
+  - paper-pmid-40082443
+  - person-zhu-yan
+  - ds-tcmeval-pa
+- id: paper-pmid-40082443
+  status: published
+  summary_zh: 研究整理了 300 个案例，分别考查提取临床信息、推理病机、判断证候和解释结果。逐步核对可以定位模型从哪一步开始出错。
+  verified_at: '2026-12-27'
+  doi: 10.1038/s41597-025-04772-9
+  type: resource
+  name: 'TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine'
+  paper_title: 'TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine'
+  title_zh: TCMEval-SDT 将辨证过程拆成四步评测
+  first_author: Zhe Wang
+  authors:
+  - Zhe Wang
+  - Meng Hao
+  - Suyuan Peng
+  - Yuyan Huang
+  - Yiwei Lu
+  - Keyu Yao
+  - Xiaolin Yang
+  - Yan Zhu
+  pmid: '40082443'
+  tags:
+  - benchmark
+  - syndrome
+  links:
+    DOI: https://doi.org/10.1038/s41597-025-04772-9
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40082443/
+    Europe PMC: https://europepmc.org/article/MED/40082443
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11906624/
+  year: 2025
+  venue: Sci Data
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2025.03.13
+  volume: '12'
+  issue: '1'
+  article_number: '437'
+  related_ids:
+  - paper-pmid-41436487
+  - person-zhu-yan
+  - ds-tcmeval-sdt
+- id: paper-pmid-38867910
+  status: published
+  summary_zh: 平台把药材鉴定和网络药理查询放在一起。Holmes 处理鉴定问题，Watson 用于追查方剂、药材、化合物和疾病之间的关系。
+  verified_at: '2026-12-27'
+  doi: 10.1002/imt2.47
+  type: resource
+  name: 'TCM-Suite: A comprehensive and holistic platform for Traditional Chinese Medicine component identification and network pharmacology analysis'
+  paper_title: 'TCM-Suite: A comprehensive and holistic platform for Traditional Chinese Medicine component identification and network pharmacology analysis'
+  title_zh: TCM-Suite 从药材鉴定到方剂关联检索
+  first_author: Pengshuo Yang
+  authors:
+  - Pengshuo Yang
+  - Jidong Lang
+  - Hongjun Li
+  - Jinxiang Lu
+  - Hanyang Lin
+  - Geng Tian
+  - Hong Bai
+  - Jialiang Yang
+  - Kang Ning
+  pmid: '38867910'
+  tags:
+  - database
+  - herbal
+  links:
+    DOI: https://doi.org/10.1002/imt2.47
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38867910/
+    Europe PMC: https://europepmc.org/article/MED/38867910
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10989960/
+  year: 2022
+  venue: Imeta
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2022.08.15
+  volume: '1'
+  issue: '4'
+  article_number: e47
+  related_ids:
+  - paper-pmid-30380087
+  - paper-pmid-41202382
+  - ds-tcm-suite
+- id: paper-pmid-41606625
+  status: published
+  summary_zh: 作者用协同过滤学习症状和中药的关联，研究一个来源的记录能否改善另一个来源的推荐。比较结果时要核对不同来源是否共享病人、处方或术语表。
+  verified_at: '2026-12-27'
+  doi: 10.1186/s13020-025-01294-9
+  type: resource
+  name: Cross-domain neural collaborative filtering for personalized herbal prescription recommendation
+  paper_title: Cross-domain neural collaborative filtering for personalized herbal prescription recommendation
+  title_zh: PresRecCDL 用跨来源的处方信息做推荐
+  first_author: Xin Dong
+  authors:
+  - Xin Dong
+  - Wansong Zhang
+  - Kuo Yang
+  - Lei Zhang
+  - Runshun Zhang
+  - Juxian Tang
+  - Xinyu Wang
+  - Rouye Huang
+  - Dejiang Ji
+  - Gaxi Ye
+  - Xuezhong Zhou
+  pmid: '41606625'
+  tags:
+  - prescription
+  links:
+    DOI: https://doi.org/10.1186/s13020-025-01294-9
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41606625/
+    Europe PMC: https://europepmc.org/article/MED/41606625
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12853632/
+    预印本: https://doi.org/10.21203/rs.3.rs-6728897/v1
+  year: 2026
+  venue: Chin Med
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2026.01.28
+  volume: '21'
+  issue: '1'
+  article_number: '57'
+  related_ids:
+  - paper-pmid-34481072
+  - paper-pmid-30380087
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+- id: paper-pmid-42258626
+  status: published
+  summary_zh: 论文区分已有研究记录的相互作用与按同源关系推算的候选。前者涉及 8 个物种、4,856 种成分和 27,981 个靶点。引用库的规模时要说明采用了哪一组。
+  verified_at: '2026-12-27'
+  doi: 10.1093/gpbjnl/qzag040
+  type: resource
+  name: 'dbPTH: A Comprehensive Database for Protein Targets of Herbal Ingredients'
+  paper_title: 'dbPTH: A Comprehensive Database for Protein Targets of Herbal Ingredients'
+  title_zh: dbPTH 收录的中药成分与蛋白靶点
+  first_author: Jianzhen Peng
+  authors:
+  - Jianzhen Peng
+  - Xinhe Huang
+  - Kuo Yang
+  - Na Wang
+  - Di Peng
+  - Saisai Tian
+  - Yu Xue
+  - Jianxin Chen
+  pmid: '42258626'
+  tags:
+  - database
+  - herbal
+  links:
+    DOI: https://doi.org/10.1093/gpbjnl/qzag040
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42258626/
+    Europe PMC: https://europepmc.org/article/MED/42258626
+  year: 2026
+  venue: Genomics Proteomics Bioinformatics
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  date: 2026.06.08
+  article_number: qzag040
+  related_ids:
+  - person-yang-kuo-bjtu
+- id: paper-pmid-39175133
+  status: published
+  summary_zh: 团队把中药与临床知识整理为图谱，再学习节点表示，给候选靶点排序。代码仓库另列训练、验证、测试划分和名称编号对照。
+  verified_at: '2026-12-27'
+  doi: 10.1093/bib/bbae414
+  type: resource
+  name: 'HTINet2: herb-target prediction via knowledge graph embedding and residual-like graph neural network'
+  paper_title: 'HTINet2: herb-target prediction via knowledge graph embedding and residual-like graph neural network'
+  title_zh: HTINet2 将知识图谱引入中药靶点预测
+  first_author: Pengbo Duan
+  authors:
+  - Pengbo Duan
+  - Kuo Yang
+  - Xin Su
+  - Shuyue Fan
+  - Xin Dong
+  - Fenghui Zhang
+  - Xianan Li
+  - Xiaoyan Xing
+  - Qiang Zhu
+  - Jian Yu
+  - Xuezhong Zhou
+  pmid: '39175133'
+  tags:
+  - kg
+  - herbal
+  links:
+    DOI: https://doi.org/10.1093/bib/bbae414
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39175133/
+    Europe PMC: https://europepmc.org/article/MED/39175133
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11341278/
+    代码: https://github.com/2020MEAI/HTINet2
+  year: 2024
+  venue: Brief Bioinform
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  volume: '25'
+  issue: '5'
+  article_number: bbae414
+  related_ids:
+  - paper-pmid-29589568
+  - paper-pmid-30867892
+  - paper-pmid-30380087
+  - paper-pmid-41202382
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+  - tool-htinet2
+- id: paper-pmid-33551800
+  status: published
+  summary_zh: 作者把药物画成节点，用一张处方中共同出现的频率给连线赋权，构建五张配伍网络。少数药对频繁出现，多数药对出现较少。
+  verified_at: '2026-12-27'
+  doi: 10.3389/fphar.2020.590824
+  type: resource
+  name: Network Patterns of Herbal Combinations in Traditional Chinese Clinical Prescriptions
+  paper_title: Network Patterns of Herbal Combinations in Traditional Chinese Clinical Prescriptions
+  title_zh: 五张中药配伍网络怎样记录共用频率
+  first_author: Ning Wang
+  authors:
+  - Ning Wang
+  - Ninglin Du
+  - Yonghong Peng
+  - Kuo Yang
+  - Zixin Shu
+  - Kai Chang
+  - Di Wu
+  - Jian Yu
+  - Caiyan Jia
+  - Yana Zhou
+  - Xiaodong Li
+  - Baoyan Liu
+  - Zhuye Gao
+  - Runshun Zhang
+  - Xuezhong Zhou
+  pmid: '33551800'
+  tags:
+  - network
+  - prescription
+  links:
+    DOI: https://doi.org/10.3389/fphar.2020.590824
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33551800/
+    Europe PMC: https://europepmc.org/article/MED/33551800
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7854460/
+  year: 2020
+  venue: Front Pharmacol
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  volume: '11'
+  article_number: '590824'
+  published_online: '2021-01-20'
+  related_ids:
+  - paper-pmid-30380087
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+- id: paper-pmid-34481072
+  status: published
+  summary_zh: 论文使用李济仁的两万多份病历，考查把诊断表述和药物分子信息一起输入模型，能否提高处方匹配程度。结果应结合病历来源理解。
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.phrs.2021.105752
+  type: resource
+  name: 'FordNet: Recommending traditional Chinese medicine formula via deep neural network integrating phenotype and molecule'
+  paper_title: 'FordNet: Recommending traditional Chinese medicine formula via deep neural network integrating phenotype and molecule'
+  title_zh: FordNet 同时利用诊断表述与药物分子信息推荐方剂
+  first_author: Wuai Zhou
+  authors:
+  - Wuai Zhou
+  - Kuo Yang
+  - Jianyang Zeng
+  - Xinxing Lai
+  - Xin Wang
+  - Chaofan Ji
+  - Yan Li
+  - Peng Zhang
+  - Shao Li
+  pmid: '34481072'
+  tags:
+  - prescription
+  links:
+    DOI: https://doi.org/10.1016/j.phrs.2021.105752
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34481072/
+    Europe PMC: https://europepmc.org/article/MED/34481072
+  year: 2021
+  venue: Pharmacol Res
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  date: 2021.09.02
+  volume: '173'
+  article_number: '105752'
+  related_ids:
+  - paper-pmid-41606625
+  - paper-pmid-30380087
+  - paper-prescdrl-2024
+  - person-yang-kuo-bjtu
+- id: paper-pmid-30867892
+  status: published
+  summary_zh: 作者从症状相关的网络中提取药物和蛋白的表示，再预测两者是否有关联。研究另用独立文献检查部分候选。
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.csbj.2019.02.002
+  type: resource
+  name: Herb Target Prediction Based on Representation Learning of Symptom related Heterogeneous Network
+  paper_title: Herb Target Prediction Based on Representation Learning of Symptom related Heterogeneous Network
+  title_zh: HTINet 用症状关联研究中药靶点
+  first_author: Ning Wang
+  authors:
+  - Ning Wang
+  - Peng Li
+  - Xiaochen Hu
+  - Kuo Yang
+  - Yonghong Peng
+  - Qiang Zhu
+  - Runshun Zhang
+  - Zhuye Gao
+  - Hao Xu
+  - Baoyan Liu
+  - Jianxin Chen
+  - Xuezhong Zhou
+  pmid: '30867892'
+  tags:
+  - network
+  - herbal
+  links:
+    DOI: https://doi.org/10.1016/j.csbj.2019.02.002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30867892/
+    Europe PMC: https://europepmc.org/article/MED/30867892
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6396098/
+  year: 2019
+  venue: Comput Struct Biotechnol J
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2019.02.08
+  volume: '17'
+  pages: 282-290
+  related_ids:
+  - paper-pmid-39175133
+  - paper-pmid-29589568
+  - paper-pmid-42371969
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+- id: paper-pmid-29589568
+  status: published
+  summary_zh: 研究把药物、靶点及其关联放进一张网络，利用随机游走为候选关系排序。可以和后来的 HTINet 对照，看不同网络信息如何用于同一任务。
+  verified_at: '2026-12-27'
+  doi: 10.1186/s12911-018-0592-z
+  type: resource
+  name: Heterogeneous network propagation for herb target identification
+  paper_title: Heterogeneous network propagation for herb target identification
+  title_zh: heNetRW 用异构网络查找中药的候选靶点
+  first_author: Kuo Yang
+  authors:
+  - Kuo Yang
+  - Guangming Liu
+  - Ning Wang
+  - Runshun Zhang
+  - Jian Yu
+  - Jianxin Chen
+  - Xuezhong Zhou
+  pmid: '29589568'
+  tags:
+  - network
+  - herbal
+  links:
+    DOI: https://doi.org/10.1186/s12911-018-0592-z
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29589568/
+    Europe PMC: https://europepmc.org/article/MED/29589568
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5872392/
+  year: 2018
+  venue: BMC Med Inform Decis Mak
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2018.03.22
+  volume: '18'
+  issue: Suppl 1
+  article_number: '17'
+  related_ids:
+  - paper-pmid-39175133
+  - paper-pmid-30867892
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+- id: paper-pmid-30380087
+  status: published
+  summary_zh: 论文介绍怎样把中医症状与现代医学症状对应起来，并连接到中药、成分、疾病和靶点。核对论文中的数字时，请把首次发表的版本和后来的 2.0 数据分开。
+  verified_at: '2026-12-27'
+  doi: 10.1093/nar/gky1021
+  type: resource
+  name: 'SymMap: an integrative database of traditional Chinese medicine enhanced by symptom mapping'
+  paper_title: 'SymMap: an integrative database of traditional Chinese medicine enhanced by symptom mapping'
+  title_zh: SymMap 如何用症状连接中药和现代医学术语
+  first_author: Yang Wu
+  authors:
+  - Yang Wu
+  - Feilong Zhang
+  - Kuo Yang
+  - Shuangsang Fang
+  - Dechao Bu
+  - Hui Li
+  - Liang Sun
+  - Hairuo Hu
+  - Kuo Gao
+  - Wei Wang
+  - Xuezhong Zhou
+  - Yi Zhao
+  - Jianxin Chen
+  pmid: '30380087'
+  tags:
+  - database
+  - symptom
+  links:
+    DOI: https://doi.org/10.1093/nar/gky1021
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30380087/
+    Europe PMC: https://europepmc.org/article/MED/30380087
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6323958/
+  year: 2019
+  venue: Nucleic Acids Res
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC for the article. Check the publisher and separate data and code terms before reuse.
+  volume: '47'
+  issue: D1
+  pages: D1110-D1117
+  related_ids:
+  - paper-pmid-38867910
+  - paper-pmid-41606625
+  - paper-pmid-39175133
+  - paper-pmid-33551800
+  - paper-pmid-34481072
+  - paper-pmid-34603473
+  - person-yang-kuo-bjtu
+  - person-zhou-xuezhong
+  - ds-symmap
+- id: paper-pmid-41947916
+  status: published
+  summary_zh: 团队分析两家医院的住院记录，研究不同患者群体中的处方组合与临床指标。观察到的差异可用来提出后续问题，疗效仍需专门研究。
+  verified_at: '2026-12-27'
+  doi: 10.3389/fmolb.2026.1792988
+  type: resource
+  name: Mining personalized core traditional Chinese medicine prescriptions for rheumatoid arthritis and elucidating their mechanisms via frequent closed Itemset compression and multilevel network pharmacology
+  paper_title: Mining personalized core traditional Chinese medicine prescriptions for rheumatoid arthritis and elucidating their mechanisms via frequent closed Itemset compression and multilevel network pharmacology
+  title_zh: 从两家医院记录中识别类风湿关节炎处方模式
+  first_author: Xu Chen
+  authors:
+  - Xu Chen
+  - Jinlong Yu
+  - Xin Dong
+  - Zhangfan Chen
+  - Jiangshan Tian
+  - Min Zhao
+  - Miao Jiang
+  - Hongtao Guo
+  - Xuezhong Zhou
+  - Lifeng Fa
+  - Yuqiu Li
+  - Lei Zhang
+  pmid: '41947916'
+  tags:
+  - prescription
+  links:
+    DOI: https://doi.org/10.3389/fmolb.2026.1792988
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41947916/
+    Europe PMC: https://europepmc.org/article/MED/41947916
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13051219/
+  year: 2026
+  venue: Front Mol Biosci
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2026.03.23
+  volume: '13'
+  article_number: '1792988'
+  related_ids:
+  - person-zhou-xuezhong
+- id: paper-pmid-41333020
+  status: published
+  summary_zh: 论文介绍数智本草如何在网页上组织中医药数据分析。读者可先核对每项工具所需的输入、分析结果与软件版本，再决定是否适合自己的资料。
+  verified_at: '2026-12-27'
+  doi: 10.3389/fphar.2025.1698202
+  type: resource
+  name: 'SZBC-AI4TCM: a comprehensive web-based computing platform for traditional Chinese medicine research and development'
+  paper_title: 'SZBC-AI4TCM: a comprehensive web-based computing platform for traditional Chinese medicine research and development'
+  title_zh: 数智本草平台支持哪些中医药数据分析
+  first_author: Jidong Lang
+  authors:
+  - Jidong Lang
+  - Kaimin Guo
+  - Jinna Yang
+  - Pengcheng Yang
+  - Yu Wei
+  - Jingwen Han
+  - Shuang Zhao
+  - Zhihong Liu
+  - Haowei Yi
+  - Xin Yan
+  - Binbin Chen
+  - Cheng Wang
+  - Jian Xu
+  - Jiawei Ge
+  - Wen Zhang
+  - Xuezhong Zhou
+  - Jiansong Fang
+  - Jing Su
+  - Kaijing Yan
+  - Yunhui Hu
+  - Wenjia Wang
+  pmid: '41333020'
+  tags:
+  - informatics
+  links:
+    DOI: https://doi.org/10.3389/fphar.2025.1698202
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41333020/
+    Europe PMC: https://europepmc.org/article/MED/41333020
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12665764/
+  year: 2025
+  venue: Front Pharmacol
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2025.11.17
+  volume: '16'
+  article_number: '1698202'
+  related_ids:
+  - person-zhou-xuezhong
+- id: paper-pmid-41915516
+  status: published
+  summary_zh: 作者用多层超图表示药物与症状之间的间接联系，讨论缺少标注的药症组合被误当作负例的问题。配套登记中有 HIT 和 TCMIO 两个文件包。
+  verified_at: '2026-12-27'
+  doi: 10.1109/tnnls.2026.3677056
+  type: resource
+  name: 'MHGNN: Multiplex Hypergraph Neural Networks for Predicting Herb--Symptom Interactions'
+  paper_title: 'MHGNN: Multiplex Hypergraph Neural Networks for Predicting Herb--Symptom Interactions'
+  title_zh: MHGNN 如何预测中药与症状之间的关联
+  first_author: Xudong Liang
+  authors:
+  - Xudong Liang
+  - Tao Lin
+  - Biao Xie
+  - Yong Tang
+  - Wei Wang
+  pmid: '41915516'
+  tags:
+  - kg
+  - herbal
+  links:
+    DOI: https://doi.org/10.1109/tnnls.2026.3677056
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41915516/
+    Europe PMC: https://europepmc.org/article/MED/41915516
+  year: 2026
+  venue: IEEE Trans Neural Netw Learn Syst
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '37'
+  issue: '10'
+  pages: 5259-5270
+  related_ids:
+  - ds-hit-tcmio-mhgnn
+- id: paper-pmid-42574414
+  status: published
+  summary_zh: 作者将成分和靶点分成两层，研究如何用超图连接中药和症状，再追查哪些节点影响了模型的预测。解释结果要与实证研究分开阅读。
+  verified_at: '2026-12-27'
+  doi: 10.1109/jbhi.2026.3714720
+  type: resource
+  name: 'HGKAN: Hypergraph Kolmogorov-Arnold Networks for Interpretable Prediction of Herb-Symptom Associations'
+  paper_title: 'HGKAN: Hypergraph Kolmogorov-Arnold Networks for Interpretable Prediction of Herb-Symptom Associations'
+  title_zh: HGKAN 如何解释中药与症状的关联预测
+  first_author: Xudong Liang
+  authors:
+  - Xudong Liang
+  - Yamei Huang
+  - Tao Lin
+  pmid: '42574414'
+  tags:
+  - kg
+  - herbal
+  links:
+    DOI: https://doi.org/10.1109/jbhi.2026.3714720
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42574414/
+    Europe PMC: https://europepmc.org/article/MED/42574414
+  year: 2026
+  venue: IEEE J Biomed Health Inform
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  volume: '30'
+  issue: '10'
+  pages: 8467-8478
+- id: paper-pmid-42371969
+  status: published
+  summary_zh: 论文介绍 HData 如何整合药性、化学成分和疾病关联，并提出用多阶图和对比学习做预测。比较模型时先统一药物名称、负例选取和数据划分。
+  verified_at: '2026-12-27'
+  doi: 10.1371/journal.pcbi.1014461
+  type: resource
+  name: 'GHF-ACL: A novel contrastive learning framework with multi-order graph structures for herb-disease association prediction'
+  paper_title: 'GHF-ACL: A novel contrastive learning framework with multi-order graph structures for herb-disease association prediction'
+  title_zh: GHF-ACL 与中药疾病关联评测集 HData
+  first_author: Yunmeng Zhang
+  authors:
+  - Yunmeng Zhang
+  - Xiuhong Wu
+  - Qiutong Wang
+  - Lin Shi
+  - Meiling Liu
+  - Guohua Wang
+  pmid: '42371969'
+  tags:
+  - kg
+  - herbal
+  links:
+    DOI: https://doi.org/10.1371/journal.pcbi.1014461
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42371969/
+    Europe PMC: https://europepmc.org/article/MED/42371969
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13327522/
+  year: 2026
+  venue: PLoS Comput Biol
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2026.06.29
+  volume: '22'
+  issue: '6'
+  article_number: e1014461
+  related_ids:
+  - paper-pmid-30867892
+- id: paper-pmid-34330257
+  status: published
+  summary_zh: 研究把半结构化记录整理为统一术语和字段，再根据饮片在方剂中的权重做检索和统计。适合了解方名检索与按组成检索的区别。
+  verified_at: '2026-12-27'
+  doi: 10.1186/s12911-021-01419-8
+  type: resource
+  name: 'AMFormulaS: an intelligent retrieval system for traditional Chinese medicine formulas'
+  paper_title: 'AMFormulaS: an intelligent retrieval system for traditional Chinese medicine formulas'
+  title_zh: AMFormulaS 如何从古今方剂中查找相似处方
+  first_author: Yidi Cui
+  authors:
+  - Yidi Cui
+  - Bo Gao
+  - Lihong Liu
+  - Jing Liu
+  - Yan Zhu
+  pmid: '34330257'
+  tags:
+  - database
+  - prescription
+  links:
+    DOI: https://doi.org/10.1186/s12911-021-01419-8
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34330257/
+    Europe PMC: https://europepmc.org/article/MED/34330257
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8323275/
+  year: 2021
+  venue: BMC Med Inform Decis Mak
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2021.07.30
+  volume: '21'
+  issue: Suppl 2
+  article_number: '56'
+  related_ids:
+  - paper-pmid-39508765
+  - person-zhu-yan
+- id: paper-pmid-39508765
+  status: published
+  summary_zh: 作者用网络分析研究两千多年间方剂如何复用和重组已有成分。计数单位是文献收录的方剂，不能据此估计患者用药比例。
+  verified_at: '2026-12-27'
+  doi: 10.1073/pnas.2400812121
+  type: resource
+  name: The evolution of Traditional Chinese Medicine as recombinant inventions
+  paper_title: The evolution of Traditional Chinese Medicine as recombinant inventions
+  title_zh: 用 59,063 首方剂追踪历代组方变化
+  first_author: Min Wu
+  authors:
+  - Min Wu
+  - Tieju Ma
+  - Yan Zhu
+  - Hongtao Ren
+  - Lu Fu
+  pmid: '39508765'
+  tags:
+  - history
+  - prescription
+  links:
+    DOI: https://doi.org/10.1073/pnas.2400812121
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39508765/
+    Europe PMC: https://europepmc.org/article/MED/39508765
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11572975/
+  year: 2024
+  venue: Proc Natl Acad Sci U S A
+  year_basis: 期刊卷期年份
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.
+  date: 2024.11.07
+  volume: '121'
+  issue: '46'
+  article_number: e2400812121
+  related_ids:
+  - paper-pmid-34330257
+  - person-zhu-yan
+- id: paper-pmid-41795506
+  status: published
+  summary_zh: 研究在跨病种的 TCM-SD 数据上比较证候分类方法，重点关注不同证候间相似的症状。读结果时可核对少见证候和常见证候各占多少。
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.artmed.2026.103396
+  type: resource
+  name: Syndrome differentiation of Traditional Chinese Medicine via multiple knowledge enhancement with Kolmogorov-Arnold Theorem
+  paper_title: Syndrome differentiation of Traditional Chinese Medicine via multiple knowledge enhancement with Kolmogorov-Arnold Theorem
+  title_zh: SD-MKEK 在 TCM-SD 上评估多种知识对辨证的帮助
+  first_author: Yi Yang
+  authors:
+  - Yi Yang
+  - Xuxiang Lu
+  - Wenrong An
+  - Haifeng Wei
+  - Xiang Li
+  - Pingping Wang
+  - Benzheng Wei
+  pmid: '41795506'
+  tags:
+  - syndrome
+  links:
+    DOI: https://doi.org/10.1016/j.artmed.2026.103396
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41795506/
+    Europe PMC: https://europepmc.org/article/MED/41795506
+  year: 2026
+  venue: Artif Intell Med
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  date: 2026.03.05
+  volume: '176'
+  article_number: '103396'
+  related_ids:
+  - ds-tcm-sd
+- id: paper-pmid-41202382
+  status: published
+  summary_zh: 论文分别在 TCM-Suite 和 HERB 上评估药物与疾病关联预测，尝试用分子层面的联系解释结果。两套数据的指标应分别比较。
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.phymed.2025.157491
+  type: resource
+  name: 'iCAM-Net: Interpretable herb-disease association prediction via cross-channel attention and molecular interaction signals'
+  paper_title: 'iCAM-Net: Interpretable herb-disease association prediction via cross-channel attention and molecular interaction signals'
+  title_zh: iCAM-Net 在两套数据库中评估中药与疾病的关联
+  first_author: Denggao Zheng
+  authors:
+  - Denggao Zheng
+  - Chi Qin
+  - Ziyang Wang
+  - Yu Li
+  - Yu Liu
+  - Yunlai Wang
+  - Hongxing Kan
+  - Jili Hu
+  pmid: '41202382'
+  tags:
+  - herbal
+  - kg
+  links:
+    DOI: https://doi.org/10.1016/j.phymed.2025.157491
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41202382/
+    Europe PMC: https://europepmc.org/article/MED/41202382
+  year: 2025
+  venue: Phytomedicine
+  year_basis: 期刊卷期年份
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the publisher and separate data and code terms before reuse.
+  date: 2025.10.30
+  volume: '148'
+  article_number: '157491'
+  related_ids:
+  - paper-pmid-39175133
+  - paper-pmid-38867910
+  - ds-tcm-suite
+- id: ds-shanghan-commentators-statements
+  status: published
+  summary_zh: 第六次修订收录 49,010 行，涉及 42 个书目编号。发布者说明机器抽取和核对尚未经过逐行人工校验。方名、药物和症状常有错配，引用前请回查印本。
+  verified_at: '2026-12-27'
+  type: dataset
+  name: 《伤寒论》注家资料中的方药与症状语句
+  title_zh: 《伤寒论》注家资料中的方药与症状语句
+  source_title: 'Shanghan Lun commentators: machine-extracted formula, herb, symptom and contraindication statements (exploratory dataset v178_zhujia2c, 49,010 rows, 42 book ids)'
+  authors:
+  - Tak Ho Alex Li
+  section: 原始书籍 / 预训练语料
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.21
+  doi: 10.5281/zenodo.25471901
+  concept_doi: 10.5281/zenodo.25462830
+  listed_files: 1
+  declared_licenses:
+  - cc-by-sa-4.0
+  access: public-files
+  access_checked_at: '2026-12-27'
+  license_note: Zenodo lists CC-BY-SA-4.0. Check underlying sources and third-party material separately.
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25471901
+    版本目录: https://zenodo.org/records/25471901
+    r4: https://doi.org/10.5281/zenodo.25462831
+    r5: https://doi.org/10.5281/zenodo.25470114
+  tags:
+  - classics
+  - corpus
+  - ner
+  version: v178_zhujia2c-r6
+- id: ds-hit-tcmio-mhgnn
+  status: published
+  summary_zh: 登记页列出 HIT.zip 和 TCMIO.zip 两个文件，并明确指向 MHGNN 论文。做复现时需要记录所选数据、正负例和划分方式。
+  verified_at: '2026-12-27'
+  type: dataset
+  name: MHGNN 的 HIT 和 TCMIO 两份药症关联数据
+  title_zh: MHGNN 的 HIT 和 TCMIO 两份药症关联数据
+  source_title: HIT and TCMIO datasets for herb-symptom interaction prediction
+  authors:
+  - Liang, Xudong
+  - Lin, Tao
+  - Xie, Biao
+  - Tang, Yong
+  - Wang, Wei
+  section: 评测基准
+  venue: Zenodo
+  year: 2026
+  date: 2026.08.05
+  doi: 10.5281/zenodo.21804201
+  concept_doi: 10.5281/zenodo.21804200
+  listed_files: 2
+  declared_licenses:
+  - cc-by-4.0
+  access: public-files
+  access_checked_at: '2026-12-27'
+  license_note: Zenodo lists CC-BY-4.0. Check underlying sources and third-party material separately.
+  links:
+    DOI: https://doi.org/10.5281/zenodo.21804201
+    版本目录: https://zenodo.org/records/21804201
+  tags:
+  - benchmark
+  - kg
+  - herbal
+  related_ids:
+  - paper-pmid-41915516
+- id: tool-htinet2
+  status: published
+  summary_zh: 配套项目提供知识图谱表示学习、模型训练和评测说明。先按名称与编号对照表核对药物和靶点，再按作者给出的训练、验证和测试文件复现。
+  verified_at: '2026-12-27'
+  type: resource
+  name: HTINet2 中药靶点预测代码
+  year: 2024
+  year_basis: 配套论文卷期年份
+  venue: GitHub
+  source_revision: 5cc8f8493544f1f83c41acdb7b95ad0a0d84935a
+  access: public-record
+  access_checked_at: '2026-12-27'
+  license_note: Check the repository and the respective terms of the underlying source databases before reuse.
+  tags:
+  - tool
+  - kg
+  - herbal
+  links:
+    代码: https://github.com/2020MEAI/HTINet2
+    固定版本: https://github.com/2020MEAI/HTINet2/tree/5cc8f8493544f1f83c41acdb7b95ad0a0d84935a
+  related_ids:
+  - paper-pmid-39175133
+  - ds-symmap

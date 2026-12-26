@@ -2388,6 +2388,40 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
     return render_catalog_page(lines, lang)
 
 
+def benchmark_release_table(items: list[dict]) -> list[str]:
+    """Show the published file history for each TCMEval task without mixing it with questions."""
+    lines = []
+    for x in items:
+        if x["id"] not in {"ds-tcmeval-pa", "ds-tcmeval-cpe", "ds-tcmeval-sdt"}:
+            continue
+        history = x.get("release_history") or []
+        if not history:
+            continue
+        links = []
+        for n, release in enumerate(history, 1):
+            doi = release["doi"]
+            count = release["listed_files"]
+            if (release["version"] != f"v{n}" or doi != f"{x['concept_doi']}.v{n}"
+                    or not isinstance(count, int) or count < 1):
+                raise ValueError(f"Invalid Figshare version for {x['id']}")
+            links.append(f"[v{n} · {count}](https://doi.org/{doi})")
+        if history[-1]["doi"] != x["doi"] or history[-1]["listed_files"] != x["listed_files"]:
+            raise ValueError(f"Stale Figshare history for {x['id']}")
+        lines.append(f"| {x['name']} | {' → '.join(links)} |")
+    if not lines:
+        return []
+    return [
+        "### TCMEval 版本对照 · Release history", "",
+        "每个版本旁的数字是文件数。辨证论文引用 SDT v4，v5 多了两份结果文本。PA v3 附五份模型测试笔记本，CPE v4 提供中英文工作簿。", "",
+        "Numbers count files. The syndrome paper cites SDT v4. Version 5 adds two result files. "
+        "PA v3 includes five notebooks and CPE v4 has workbooks in two languages.", "",
+        "| 任务 · Task | 版本与文件数 · Version and file count |", "| --- | --- |",
+        *sorted(lines), "",
+        "[方剂分类示例 · Formula samples](https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-Formula) "
+        "只核到示例，项目报告的 2,442 条不能当作公开下载量。Only examples were verified. The reported task size of 2,442 does not establish the downloadable sample size.", "",
+    ]
+
+
 def build_wiki_benchmarks(buckets: dict[str, list[dict]]) -> str:
     bench_ds = [
         e
@@ -2403,6 +2437,7 @@ def build_wiki_benchmarks(buckets: dict[str, list[dict]]) -> str:
         "## 评测集",
         "",
     ]
+    lines.extend(benchmark_release_table(buckets["dataset"]))
     for entry in bench_ds:
         lines.append(format_dataset_line(entry, "zh"))
     lines += ["", "## 评测与评估论文", ""]
