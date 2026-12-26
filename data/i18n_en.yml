@@ -482,7 +482,7 @@ lingdan-v2:
 dfglm-tcm:
   title_en: DFGLM-TCM
   name_en: DFGLM-TCM
-  summary_en: Dongfang Hospital / Zhipu TCM clinical system that models textbook knowledge and practitioner experience in separate modules. The paper is out. The code and the training and validation datasets are not public; qualified researchers can request them from the corresponding author.
+  summary_en: DFGLM-TCM separates general knowledge from practitioner experience. It uses a 22 GB corpus, roughly 5,000 outpatient records and 2,000 reviewed augmented cases. The public supplement is a PDF. Code and training or validation data require a separate request.
   orgs_en:
   - Beijing University of Chinese Medicine
   - Zhipu AI
@@ -747,7 +747,7 @@ xuanhugpt:
   orgs_en:
   - Hebei North University
 tcm-ds:
-  summary_en: DeepSeek-LLM-7B adapted with LoRA and retrieval-augmented generation (RAG) for dietary-therapy recommendations based on medicine-food homology.
+  summary_en: TCM-DS combines low-rank tuning and retrieval for formula recommendations. The methods name DeepSeek-LLM-7B while the abstract names DeepSeek R1. Confirm the base checkpoint before replication. The supplement is a Word document. Data are available by request.
   orgs_en:
   - Macau University of Science and Technology
 tcm-visresolve:
@@ -894,7 +894,7 @@ tcm-ftp:
 acu-point-re:
   summary_en: Relation extraction with LLMs — a case study on acupuncture point locations.
 tcm-llm-bias:
-  summary_en: Comparing LLMs developed in different countries on TCM; highlights language/cultural bias and the need for localized models.
+  summary_en: Eight models answered 140 Chinese licensing exam questions in Chinese. An item counted as correct if at least two of three calls were correct. The models came from different countries. The first supplement is a PDF.
 tcm-kg-llm-electronics:
   summary_en: Constructing Traditional Chinese Medicine knowledge graphs based on large language models.
 tcm-domain-kgc:
@@ -976,7 +976,7 @@ tcm-clinical-ner:
 tcm-symptom-ner:
   summary_en: Supervised methods for symptom name recognition in free-text TCM clinical records.
 surv-han2026:
-  summary_en: PRISMA-ScR scoping review (27 studies to 2025-05) on tuning (LoRA/CPT/RAG) and clinical application of TCM LLMs.
+  summary_en: The review searched seven databases through May 2025 and included 27 studies, 21 in English and six in Chinese. Ten addressed knowledge queries, 13 diagnostic assistance and four benchmarking. A Word supplement accompanies the review.
 surv-yao2026:
   summary_en: PRISMA scoping review (12 studies, 2022-11 to 2026-01) on integrating LLMs with evidence-based Chinese medicine.
 surv-xu2026:
@@ -5819,8 +5819,7 @@ news-202611-shanxi-wm-tcm-integration:
   summary_en: The Shanxi Provincial Health Commission and the Shanxi Provincial Disease Prevention and Control Administration have issued the Shanxi Action Plan for Improving the Capacity of General Hospitals for Traditional Chinese and Western Medicine Collaboration and Integration (2026–2030) (Jin Wei TCM Comprehensive Fa [2026] No. 2). The official notice page gives an issuance date of 23 November 2026 and was posted on 7 December 2026, and includes the full text. The plan sets targets for 2027 and, by 2030, for 99% of public general hospitals at grade two and above to have a TCM clinical department, at least 10 provincial “flagship” hospitals and 50 “flagship” departments, and about 100 integrated diagnosis-and-treatment protocols. It also covers electronic medical records for TCM information, pharmacy services, training of Western-medicine doctors in TCM, emergency care and services for key populations. The notice states that the plan implements the national action plan issued by the
     National Health Commission, NATCM and the National Disease Control and Prevention Administration (Guo Wei Yi Zheng Fa [2026] No. 16). This update opened the official provincial commission page. A first-party full-text page for the national No. 16 document was not found tonight, so that national text is not catalogued separately. This is not the already catalogued Shanxi 15th Five-Year Plan for TCM.
 surv-li2026-llm-tcm-knowledge-practice:
-  summary_en: Chenyue Li, Xiaoli Zhang, Longjun Zhu, Bin Zhu, Chu Chu, Xiaodi Li, Yuening Yao, Yuqun Zeng and Jianlan Zheng published this review in Chinese Medicine (DOI 10.1186/s13020-026-01489-8, PMCID PMC13647801, article 227, 8 October 2026, CC BY 4.0), with corresponding authors Yao, Zeng and Zheng. The authors are affiliated with Zhejiang Provincial People’s Hospital (Affiliated People’s Hospital of Hangzhou Medical College), Hangzhou Normal University, Zhejiang University of Technology, the Department of Artificial Intelligence and Informatics at Mayo Clinic, and the Affiliated Hospital of Jiangxi University of Traditional Chinese Medicine. The review organizes work on large language models that connect TCM knowledge and clinical practice along the pipeline of data construction, knowledge-enhanced and multimodal modelling, domain training and fine-tuning, evaluation, and applications in consultation, syndrome differentiation, prescription support, education and research, and discusses
-    limits in interpretability, safety and standardized evaluation. This update opened the PubMed record, the Crossref record and the official PMC article page, including the full author list, affiliations, abstract, keywords and DOI. It is not the same paper as the already catalogued Han et al. scoping review or the Guo et al. multimodal review in the same journal.
+  summary_en: This review follows data preparation, training, evaluation and applications, including the roles of classical texts, clinical records and structured resources. An Excel supplement has its own DOI.
 mr-wang2026-tcm-llm-eval:
   summary_en: 'Huaiyu Wang, Ji Wang and Qi Wang published this commentary in Medical Review (2021), 2026, 6(5): 435–438 (DOI 10.1515/mr-2026-0006, PMCID PMC13690056, published online 10 September 2026), from the WangQi Academy, National Institute of Traditional Chinese Medicine Constitution and Preventive Treatment of Diseases, Beijing University of Chinese Medicine, with Huaiyu Wang as corresponding author. The article argues that current LLM evaluation in TCM often relies on unselected classical texts or web data, single-case comparison with expert opinions, and coarse true/false or Likert scores, which can miss clinically critical errors. It proposes two pillars: authoritative knowledge drawn from national guidelines, industry standards, textbooks, the Chinese Pharmacopoeia and consensus from large-scale high-quality cases; and fine-grained, component-wise scoring that prioritizes the detection of errors that could cause medical harm. This update opened the official PMC article page and
     the PubMed record, including authors, affiliations, abstract, pagination and DOI. It is a methods and evaluation commentary rather than a systematic review, and is catalogued as a paper resource.'

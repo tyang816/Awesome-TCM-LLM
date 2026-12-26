@@ -1876,7 +1876,7 @@
       "name": "TCM-DS",
       "year": 2025,
       "venue": "Chinese Medicine",
-      "summary_zh": "基于 DeepSeek-LLM-7B，结合 LoRA 与检索增强生成（RAG），用于药食同源食疗方推荐。",
+      "summary_zh": "TCM-DS 用低秩微调和检索增强来推荐食疗方。方法部分写 DeepSeek-LLM-7B，摘要写 DeepSeek R1。复现实验前需确认底座。附件是一份 Word 文档，研究数据需向通讯作者申请。",
       "orgs": [
         "澳门科技大学"
       ],
@@ -1884,11 +1884,48 @@
         "model"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/s13020-025-01249-0"
+        "DOI": "https://doi.org/10.1186/s13020-025-01249-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41243110/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12621383/",
+        "论文附件": "https://doi.org/10.6084/m9.figshare.30633005.v1",
+        "附件集合": "https://doi.org/10.6084/m9.figshare.c.8150720.v1"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-29"
+      "verified_at": "2026-12-27",
+      "paper_title": "TCM-DS: a large language model for intelligent traditional Chinese medicine edible herbal formulas recommendations",
+      "pmid": "41243110",
+      "authors": [
+        "Xuanfeng Li",
+        "Haining He",
+        "Guibin Lu",
+        "Peng Yue",
+        "Junying Chen",
+        "Zifeng Yang",
+        "Chitin Hon"
+      ],
+      "first_author": "Xuanfeng Li",
+      "doi": "10.1186/s13020-025-01249-0",
+      "volume": "20",
+      "issue": "1",
+      "pmcid": "PMC12621383",
+      "article_number": "191",
+      "date": "2025.11.17",
+      "supplements": [
+        {
+          "doi": "10.6084/m9.figshare.30633005.v1",
+          "version": "1",
+          "collection_doi": "10.6084/m9.figshare.c.8150720.v1",
+          "file_name": "13020_2025_1249_MOESM1_ESM.docx",
+          "bytes": 25211,
+          "format": "DOCX",
+          "article_doi": "10.1186/s13020-025-01249-0",
+          "verified_at": "2026-12-27",
+          "license_note": "DataCite lists CC BY 4.0. Figshare displays CC BY + CC0. Check credit lines and underlying material separately."
+        }
+      ],
+      "research_data_access": "author-request",
+      "base_model_note": "Methods: DeepSeek-LLM-7B. Abstract: DeepSeek R1. Checkpoint not independently verified."
     },
     {
       "id": "tcm-visresolve",
@@ -2790,7 +2827,7 @@
       "name": "DFGLM-TCM",
       "year": 2026,
       "venue": "Chinese Medicine",
-      "summary_zh": "北京中医药大学东方医院与智谱等的中医临床系统，把通用中医知识与名医经验分模块建模后多任务协同。论文已发；代码和训练、验证数据未公开，合格研究者可向通讯作者申请。",
+      "summary_zh": "DFGLM-TCM 分开处理通用知识和医生经验。知识部分用 22 GB 语料，经验部分用约 5,000 份门诊记录和 2,000 份经审核的扩充案例。公开附件为 PDF。代码与训练、验证数据需另行申请。",
       "orgs": [
         "北京中医药大学",
         "智谱华章"
@@ -2799,11 +2836,56 @@
         "model"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/s13020-026-01512-y"
+        "DOI": "https://doi.org/10.1186/s13020-026-01512-y",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42665833/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/",
+        "论文附件": "https://doi.org/10.6084/m9.figshare.33384091.v1",
+        "附件集合": "https://doi.org/10.6084/m9.figshare.c.8681263.v1"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-27",
+      "paper_title": "DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice",
+      "pmid": "42665833",
+      "authors": [
+        "Ruikang Zhong",
+        "Dianna Liu",
+        "Yuewen Dai",
+        "Zexing Li",
+        "Zilin Song",
+        "Zhixing Li",
+        "Le Zhang",
+        "Siyi Chen",
+        "Yisha Su",
+        "Yue Sun",
+        "Wenzheng Zhang",
+        "Pengfei Jia",
+        "Min Jiang",
+        "Lei Gao",
+        "Kaiwen Hu"
+      ],
+      "first_author": "Ruikang Zhong",
+      "doi": "10.1186/s13020-026-01512-y",
+      "volume": "21",
+      "issue": "1",
+      "pmcid": "PMC13523272",
+      "article_number": "215",
+      "date": "2026.08.28",
+      "supplements": [
+        {
+          "doi": "10.6084/m9.figshare.33384091.v1",
+          "version": "1",
+          "collection_doi": "10.6084/m9.figshare.c.8681263.v1",
+          "file_name": "13020_2026_1512_MOESM1_ESM.pdf",
+          "bytes": 129088,
+          "format": "PDF",
+          "article_doi": "10.1186/s13020-026-01512-y",
+          "verified_at": "2026-12-27",
+          "license_note": "DataCite lists CC BY 4.0. Figshare displays CC BY + CC0. Check credit lines and underlying material separately."
+        }
+      ],
+      "research_data_access": "author-request",
+      "code_access": "author-request"
     },
     {
       "id": "bigdatatcm",
@@ -2963,16 +3045,49 @@
         "Shanghai Jiao Tong University",
         "Shanghai First People's Hospital"
       ],
-      "summary_zh": "比较不同国家大模型的中医表现，论证本土化模型的必要性",
+      "summary_zh": "研究让八个模型用中文作答 140 道中医执业考试题。每题独立问三次，答对至少两次才记为正确。模型来自不同国家，出题和作答语言保持一致。第 1 份补充材料为 PDF。",
       "tags": [
         "evaluation"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/s12967-024-05128-4"
+        "DOI": "https://doi.org/10.1186/s12967-024-05128-4",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38553705/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10981296/",
+        "论文附件": "https://doi.org/10.6084/m9.figshare.26699600.v1",
+        "附件集合": "https://doi.org/10.6084/m9.figshare.c.7156874.v1"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-27",
+      "paper_title": "Language and cultural bias in AI: comparing the performance of large language models developed in different countries on Traditional Chinese Medicine highlights the need for localized models",
+      "pmid": "38553705",
+      "authors": [
+        "Lingxuan Zhu",
+        "Weiming Mou",
+        "Yancheng Lai",
+        "Junda Lin",
+        "Peng Luo"
+      ],
+      "first_author": "Lingxuan Zhu",
+      "doi": "10.1186/s12967-024-05128-4",
+      "volume": "22",
+      "issue": "1",
+      "pmcid": "PMC10981296",
+      "article_number": "319",
+      "date": "2024.03.29",
+      "supplements": [
+        {
+          "doi": "10.6084/m9.figshare.26699600.v1",
+          "version": "1",
+          "collection_doi": "10.6084/m9.figshare.c.7156874.v1",
+          "file_name": "12967_2024_5128_MOESM1_ESM.pdf",
+          "bytes": 381687,
+          "format": "PDF",
+          "article_doi": "10.1186/s12967-024-05128-4",
+          "verified_at": "2026-12-27",
+          "license_note": "DataCite lists CC BY 4.0. Figshare displays CC BY + CC0. Check credit lines and underlying material separately."
+        }
+      ]
     },
     {
       "id": "tcm-kg-llm-electronics",
@@ -4514,16 +4629,49 @@
         "中国中医科学院",
         "北京中医药大学"
       ],
-      "summary_zh": "PRISMA-ScR scoping review，纳入 27 篇（至 2025-05），聚焦 LoRA/CPT/RAG 调优配方与临床应用统计",
+      "summary_zh": "作者检索七个数据库，纳入截至 2025 年 5 月的 27 项研究，英文 21 项、中文 6 项。研究主题包括知识咨询 10 项、辅助诊断 13 项和评测基准 4 项。另有一份 Word 补充材料。",
       "tags": [
         "survey"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1186/s13020-026-01346-8"
+        "DOI": "https://doi.org/10.1186/s13020-026-01346-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41715125/",
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12922203/",
+        "论文附件": "https://doi.org/10.6084/m9.figshare.31374983.v1",
+        "附件集合": "https://doi.org/10.6084/m9.figshare.c.8318891.v1"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-27",
+      "paper_title": "Tuning and clinical application of large language models in Traditional Chinese Medicine: scoping review",
+      "pmid": "41715125",
+      "authors": [
+        "Changxiao Han",
+        "Guangyi Yang",
+        "Hongtao Li",
+        "Liguo Zhu",
+        "Minshan Feng"
+      ],
+      "first_author": "Changxiao Han",
+      "doi": "10.1186/s13020-026-01346-8",
+      "volume": "21",
+      "issue": "1",
+      "pmcid": "PMC12922203",
+      "article_number": "71",
+      "date": "2026.02.19",
+      "supplements": [
+        {
+          "doi": "10.6084/m9.figshare.31374983.v1",
+          "version": "1",
+          "collection_doi": "10.6084/m9.figshare.c.8318891.v1",
+          "file_name": "13020_2026_1346_MOESM1_ESM.docx",
+          "bytes": 99729,
+          "format": "DOCX",
+          "article_doi": "10.1186/s13020-026-01346-8",
+          "verified_at": "2026-12-27",
+          "license_note": "DataCite lists CC BY 4.0. Figshare displays CC BY + CC0. Check credit lines and underlying material separately."
+        }
+      ]
     },
     {
       "id": "surv-yao2026",
@@ -40251,7 +40399,7 @@
       ],
       "venue": "Chinese Medicine",
       "doi": "10.1186/s13020-026-01489-8",
-      "summary_zh": "Chenyue Li、Xiaoli Zhang、Longjun Zhu、Bin Zhu、Chu Chu、Xiaodi Li、Yuening Yao、Yuqun Zeng、Jianlan Zheng在Chinese Medicine发表的综述（DOI 10.1186/s13020-026-01489-8，PMCID PMC13647801，发表日期2026-10-08，CC BY 4.0，文章编号227）。通讯作者为Yuening Yao、Yuqun Zeng和Jianlan Zheng。作者单位包括浙江省人民医院（杭州医学院附属人民医院）肾病中心与转化医学中心、杭州师范大学临床医学院、浙江工业大学药学院、Mayo Clinic人工智能与信息学系，以及江西中医药大学附属医院重症医学科。文章沿数据构建、知识增强与多模态建模、领域训练与微调、评测和咨询/辨证/方药支持、教育与科研等应用场景，综述大语言模型连接中医药知识与临床实践的研究进展，并讨论可解释性、安全性和标准化评测不足等限制。本次打开了PubMed书目记录、Crossref记录和PMC官方论文页（题名、完整作者署名、单位、摘要、关键词和DOI齐全）。这与已收录的Han等Chinese Medicine scoping review、Guo等多模态综述不是同一篇。",
+      "summary_zh": "综述沿着数据整理、训练、评测和应用四个环节梳理研究，讨论古籍、临床记录和结构化资料怎样进入模型。另附一份 Excel 表格，引用时请区分论文和附件的 DOI。",
       "tags": [
         "survey"
       ],
@@ -40259,10 +40407,43 @@
         "DOI": "https://doi.org/10.1186/s13020-026-01489-8",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647801/",
         "PDF": "https://link.springer.com/content/pdf/10.1186/s13020-026-01489-8.pdf",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42850622/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42850622/",
+        "论文附件": "https://doi.org/10.6084/m9.figshare.34285717.v1",
+        "附件集合": "https://doi.org/10.6084/m9.figshare.c.8762719.v1"
       },
       "status": "published",
-      "verified_at": "2026-12-07"
+      "verified_at": "2026-12-27",
+      "paper_title": "Large language models linking traditional Chinese medicine knowledge and clinical practice",
+      "pmid": "42850622",
+      "authors": [
+        "Chenyue Li",
+        "Xiaoli Zhang",
+        "Longjun Zhu",
+        "Bin Zhu",
+        "Chu Chu",
+        "Xiaodi Li",
+        "Yuening Yao",
+        "Yuqun Zeng",
+        "Jianlan Zheng"
+      ],
+      "first_author": "Chenyue Li",
+      "volume": "21",
+      "issue": "1",
+      "pmcid": "PMC13647801",
+      "article_number": "227",
+      "supplements": [
+        {
+          "doi": "10.6084/m9.figshare.34285717.v1",
+          "version": "1",
+          "collection_doi": "10.6084/m9.figshare.c.8762719.v1",
+          "file_name": "13020_2026_1489_MOESM1_ESM.xlsx",
+          "bytes": 13551,
+          "format": "XLSX",
+          "article_doi": "10.1186/s13020-026-01489-8",
+          "verified_at": "2026-12-27",
+          "license_note": "DataCite lists CC BY 4.0. Figshare displays CC BY + CC0. Check credit lines and underlying material separately."
+        }
+      ]
     },
     {
       "id": "mr-wang2026-tcm-llm-eval",
