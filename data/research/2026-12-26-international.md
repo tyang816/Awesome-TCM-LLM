@@ -255,7 +255,7 @@ The four searches returned 942 distinct DOI strings, including versions, supplem
 
 ## 医书目录、医史和版本 · Medical bibliographies and historical editions
 
-补查 DataCite 中出版平台为 Zenodo 且标题含「轉錄」「医书」「漢方」「古醫書」之一的条目。接口报告 294 条，三页合并取得 293 个不同 DOI，分页差异待复查。另从前述中医主题检索补入牛津和京都两项。以总 DOI、馆藏号、原书地址交叉核对，逐项查阅原馆目录并以 Zenodo 最新版本接口复查以下九项。版本日期指转录发布日。馆藏年份、稿本时间和数字版本分开处理。
+补查 DataCite 中出版平台为 Zenodo 且标题含「轉錄」「医书」「漢方」「古醫書」之一的条目。接口报告 294 条，三页合并取得 293 个不同 DOI。改用一次题名检索补齐第 294 个 DOI，[《災難之由》](https://doi.org/10.5281/zenodo.24782915) 仅凭题名无法确认医药主题，暂未收录。另从前述中医主题检索补入牛津和京都两项。以总 DOI、馆藏号、原书地址交叉核对，逐项查阅原馆目录并以 Zenodo 最新版本接口复查以下九项。版本日期指转录发布日。馆藏年份、稿本时间和数字版本分开处理。
 
 These records describe digital transcriptions of historical works. Each links to the holding library and a specific edition. Some use AI-assisted reading and still need independent collation. Check quotations against the source images. Rights in editorial work and library images may differ.
 
@@ -283,3 +283,59 @@ These records describe digital transcriptions of historical works. Each links to
 两种语言使用同一组去重后的资料。补齐 49 个英文展示名和 66 种链接标签。按 12 个分类逐条比较，两页均列 305 条，616 个外部链接的地址和顺序一致。这里的链接数按出现次数计，不代表逐个下载成功。英文标题包括编辑翻译，原题和馆藏号请查题录与来源页。
 
 The two editions share one catalogue and the same external links. Some English names are editorial translations. Check the source for the original title, version and access terms.
+
+## 下一批核查 · Follow-up checks
+
+下列数量用于安排核查，不加入目录计数。不同候选可能指向相同作者、同一部书或相同研究，核实后再合并。
+
+| 方向 | 现有线索 | 如何核实 |
+| --- | --- | --- |
+| [数据](../../wiki/Coverage.md#catalog-topic-4) | 305 条里有 86 条缺获取条件或许可说明 | 查发布页、具体版本、数据与代码的分别授权 |
+| [模型](../../wiki/Models.md) | 38 个 Hugging Face 条目有版本号 | 查模型卡、文件完整性、训练集说明与独立评测。项目名本身无法证实具体能力 |
+| [专利](../../wiki/Coverage.md#catalog-topic-2) | 40 条已有文献待查同族号，本轮另留 10 个候选公开号 | 以公布日、申请号与优先权为线索对照不同同族表 |
+| [人物](../../wiki/People.md) | 191 人有单列导师依据。另有 196 份简介命中导师关键词，尚待单列证据 | 核校方名录、导师类别及年份。命中关键词可能指向他人，不能由此推断招生 |
+| [论文](../../wiki/Papers.md) | 56 篇标题候选 | 复核摘要、研究对象、DOI、预印本和出版变更，再判定是否收录 |
+| [医书与转录](../../wiki/Datasets.md#catalog-topic-5) | 29 组转录候选，另有 1 篇汉方预印本 | 核对是否属于医药主题、数字版是否可靠、是否有更新版及对应馆藏 |
+
+另有一项命中属于日文汉方预印本，待核实出版状态及研究范围。
+
+- [不眠における陰氣機能の二層構造——漢方処方の証分類と現代睡眠神経科学を統合するOMN™仮説](https://doi.org/10.5281/zenodo.22824378) · [版本入口](https://doi.org/10.5281/zenodo.22824470)
+
+部分可复核的书目线索列在下方。每行使用总 DOI 查找版本，题名来自公开登记，未经逐书校核。
+
+<details>
+<summary>转录候选 · 29 records to check</summary>
+
+- [醫事或問答話](https://doi.org/10.5281/zenodo.24725838) · [版本入口](https://doi.org/10.5281/zenodo.24725839)
+- [醫學辨害](https://doi.org/10.5281/zenodo.24652828) · [版本入口](https://doi.org/10.5281/zenodo.24699716)
+- [醫家大業要覽](https://doi.org/10.5281/zenodo.24710986) · [版本入口](https://doi.org/10.5281/zenodo.24711476)
+- [醫方內外集](https://doi.org/10.5281/zenodo.24531868) · [版本入口](https://doi.org/10.5281/zenodo.24812522)
+- [小兒醫案](https://doi.org/10.5281/zenodo.24764460) · [版本入口](https://doi.org/10.5281/zenodo.24764461)
+- [本朝方今醫林傳](https://doi.org/10.5281/zenodo.24727528) · [版本入口](https://doi.org/10.5281/zenodo.24727529)
+- [庚午醫案會集](https://doi.org/10.5281/zenodo.24531811) · [版本入口](https://doi.org/10.5281/zenodo.24812456)
+- [醫學小鑑集](https://doi.org/10.5281/zenodo.24531827) · [版本入口](https://doi.org/10.5281/zenodo.24812477)
+- [醫術聞書](https://doi.org/10.5281/zenodo.24765284) · [版本入口](https://doi.org/10.5281/zenodo.24765285)
+- [醫家俗談](https://doi.org/10.5281/zenodo.24724413) · [版本入口](https://doi.org/10.5281/zenodo.24724546)
+- [醫家名數](https://doi.org/10.5281/zenodo.24728316) · [版本入口](https://doi.org/10.5281/zenodo.24728317)
+- [纂修醫學入門](https://doi.org/10.5281/zenodo.24731696) · [版本入口](https://doi.org/10.5281/zenodo.24733381)
+- [醫學至要抄](https://doi.org/10.5281/zenodo.24723256) · [版本入口](https://doi.org/10.5281/zenodo.24733546)
+- [醫方驗錄](https://doi.org/10.5281/zenodo.24765198) · [版本入口](https://doi.org/10.5281/zenodo.24765199)
+- [醫事報簡](https://doi.org/10.5281/zenodo.24765494) · [版本入口](https://doi.org/10.5281/zenodo.24765495)
+- [醫家さとし草](https://doi.org/10.5281/zenodo.24733929) · [版本入口](https://doi.org/10.5281/zenodo.24733930)
+- [一本堂醫事說約](https://doi.org/10.5281/zenodo.24712330) · [版本入口](https://doi.org/10.5281/zenodo.24712331)
+- [醫事略説](https://doi.org/10.5281/zenodo.24765367) · [版本入口](https://doi.org/10.5281/zenodo.24765368)
+- [醫學啓蒙彙編](https://doi.org/10.5281/zenodo.24731007) · [版本入口](https://doi.org/10.5281/zenodo.24733372)
+- [醫林蒙求](https://doi.org/10.5281/zenodo.24706459) · [版本入口](https://doi.org/10.5281/zenodo.24706460)
+- [本朝書籍目錄](https://doi.org/10.5281/zenodo.24727854) · [版本入口](https://doi.org/10.5281/zenodo.24727855)
+- [醫話](https://doi.org/10.5281/zenodo.24763849) · [版本入口](https://doi.org/10.5281/zenodo.24763850)
+- [醫學蒙求註解](https://doi.org/10.5281/zenodo.24707662) · [版本入口](https://doi.org/10.5281/zenodo.24707663)
+- [轉翁醫譚](https://doi.org/10.5281/zenodo.24765921) · [版本入口](https://doi.org/10.5281/zenodo.24765922)
+- [懸囊醫案](https://doi.org/10.5281/zenodo.24730873) · [版本入口](https://doi.org/10.5281/zenodo.24730874)
+- [醫案學步](https://doi.org/10.5281/zenodo.24763455) · [版本入口](https://doi.org/10.5281/zenodo.24763456)
+- [醫案啓蒙](https://doi.org/10.5281/zenodo.24763964) · [版本入口](https://doi.org/10.5281/zenodo.24763965)
+- [醫書雜記](https://doi.org/10.5281/zenodo.24774079) · [版本入口](https://doi.org/10.5281/zenodo.24787735)
+- [祐之醫話](https://doi.org/10.5281/zenodo.24766115) · [版本入口](https://doi.org/10.5281/zenodo.24766116)
+
+</details>
+
+These are leads, excluded from published totals. The 56 literature candidates come from title screening. The 29 transcription candidates are grouped by parent DOI. Verify the work, edition, library record and subject before inclusion.
