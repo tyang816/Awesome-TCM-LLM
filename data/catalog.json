@@ -47052,20 +47052,21 @@
       "venue": "Zenodo",
       "section": "评测基准",
       "title_zh": "泰国传统医学 Tri-Dhat 舌像分类资料",
-      "summary_zh": "作者将泰国传统医学的舌像分为三类，讨论类别平衡、图像增强与迁移学习。这套标签来自泰国传统医学，跨数据集评测前应先核对定义。",
+      "summary_zh": "两份发布记录都研究泰国传统医学 Tri-Dhat 舌像三分类与迁移学习。尚未确认文件是否一致，合并训练或划分测试集前请先排重。标签定义也需要与中医舌诊分别核对。",
       "tags": [
         "tongue",
         "multimodal",
         "southeast-asian-tm"
       ],
       "links": {
-        "DOI": "https://doi.org/10.5281/zenodo.12525502"
+        "DOI": "https://doi.org/10.5281/zenodo.12525502",
+        "IEEE DataPort": "https://doi.org/10.21227/56cx-0f96"
       },
       "status": "published",
       "verified_at": "2026-12-26",
       "doi": "10.5281/zenodo.12525502",
       "access": "open",
-      "license_note": "cc-by-4.0",
+      "license_note": "DataCite lists CC BY 4.0 for both records. Access and file identity must be checked separately.",
       "concept_doi": "10.5281/zenodo.12525501"
     },
     {
@@ -47152,7 +47153,7 @@
       "venue": "figshare",
       "section": "评测基准",
       "title_zh": "FreqYOLO 舌苔目标检测代码与图像资料",
-      "summary_zh": "发布说明介绍了基于 YOLO12 的轻量检测网络，用于舌苔图像分析。Figshare 和 Zenodo 的同名发布并列在此，比较实验前请核对所用版本的文件。",
+      "summary_zh": "研究用轻量化 YOLO12 分析舌苔图像。这里并列 Figshare 第 1 版与 Zenodo 同名记录。DataCite 标注 CC BY 4.0，Figshare 许可栏为空，请分别核实代码和图像的使用条件。",
       "tags": [
         "tongue",
         "multimodal",
@@ -47160,13 +47161,15 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.6084/m9.figshare.35236300",
-        "Zenodo 同名记录": "https://doi.org/10.5281/zenodo.24741444"
+        "Zenodo 同名记录": "https://doi.org/10.5281/zenodo.24741444",
+        "Figshare v1": "https://doi.org/10.6084/m9.figshare.35236300.v1"
       },
       "status": "published",
       "verified_at": "2026-12-26",
       "doi": "10.6084/m9.figshare.35236300",
       "access": "check-provider",
-      "license_note": "cc-by-4.0"
+      "license_note": "DataCite lists CC BY 4.0. The Figshare API returned empty license fields. Confirm code and image terms separately.",
+      "version": "1"
     },
     {
       "id": "ds-chiba-igaku-genshi",
@@ -47322,6 +47325,100 @@
       "version": "V1",
       "access": "open",
       "license_note": "cc-by-4.0"
+    },
+    {
+      "id": "ds-acupuncture-pain-arm-kg",
+      "name": "A knowledge graph for tracing acupuncture regimens by treatment arm in randomized trials for pain",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "Zenodo",
+      "section": "知识图谱",
+      "title_zh": "疼痛随机试验中的针灸方案知识图谱",
+      "summary_zh": "这份图谱按随机试验中的分组追踪针灸方案，方便区分同一研究里各组接受了什么干预。发布页列出一个压缩包，未说明试验总数或图谱规模。",
+      "tags": [
+        "acupuncture",
+        "kg"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24710767"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.24710767",
+      "access": "open",
+      "license_note": "Zenodo record: CC BY 4.0. Check any file-specific terms separately.",
+      "concept_doi": "10.5281/zenodo.24710766"
+    },
+    {
+      "id": "ds-t2dm-dampness-heat-ml",
+      "name": "Application of Machine Learning in Chinese Medicine Differentiation of Dampness-heat Pattern in Patients with Type 2 Diabetes Mellitus",
+      "type": "dataset",
+      "year": 2022,
+      "venue": "Zenodo",
+      "section": "临床结构化 / 处方",
+      "title_zh": "2 型糖尿病湿热证辨识数据和算法",
+      "summary_zh": "发布页列出一份 CSV 表格和一个代码包。配套研究比较了六种机器学习方法，用问卷记录的症状和体征辨识湿热证。数据和论文各有许可，使用前请分别核对。",
+      "tags": [
+        "syndrome",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.7053152",
+        "论文": "https://doi.org/10.1016/j.heliyon.2023.e13289"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.7053152",
+      "access": "open",
+      "license_note": "Zenodo record: CC BY 4.0. Check any file-specific terms separately.",
+      "concept_doi": "10.5281/zenodo.7053151"
+    },
+    {
+      "id": "ds-acupuncture-motion-cfa",
+      "name": "Dataset for Quantifying Dose-Effect Relationships of Acupuncture Manipulations in CFA-Induced Arthritis Using Motion Tracking and Machine Learning",
+      "type": "dataset",
+      "year": 2025,
+      "venue": "Figshare",
+      "section": "公开资料整理",
+      "title_zh": "针刺提插与捻转的三维动作追踪数据",
+      "summary_zh": "研究者在大鼠实验中记录提插、捻转的三维轨迹，并整理行为测量和机器学习结果。这是动物实验。DataCite 列出 CC BY 4.0，Figshare 的许可栏为空，复用前需确认。",
+      "tags": [
+        "acupuncture",
+        "motion-tracking",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.28720118.v1"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.6084/m9.figshare.28720118.v1",
+      "version": "1",
+      "access": "check-provider",
+      "license_note": "DataCite lists CC BY 4.0. The Figshare version 1 license fields are empty. Verify the terms for the data and code separately."
+    },
+    {
+      "id": "ds-tongue-segmentation-ml-zenodo",
+      "name": "Dataset---Research on Tongue Image Segmentation and Classification Methods Based on Deep Learning and Machine Learning",
+      "type": "dataset",
+      "year": 2025,
+      "venue": "Zenodo",
+      "section": "公开资料整理",
+      "title_zh": "舌像分割和分类研究资料",
+      "summary_zh": "发布页将研究任务列为舌像分割与分类，提供一个文件。页面未说明图像数量、标注格式或训练集划分，暂不能据此复现评测。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.15240589"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.15240589",
+      "access": "open",
+      "license_note": "Zenodo record: CC BY 4.0. Check any file-specific terms separately.",
+      "concept_doi": "10.5281/zenodo.15240588"
     }
   ]
 }

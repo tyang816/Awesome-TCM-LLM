@@ -6753,7 +6753,7 @@ ds-who-pulse-alignment:
   summary_en: This research table aligns 49 pulse terms shared between the 2007 and 2022 WHO standards. It classifies English wording as retained, expanded or replaced. Refer to the original standards for normative wording.
 ds-thai-tridhat-tongue:
   name_en: Tongue image dataset for Tri-Dhat classification in traditional Thai medicine
-  summary_en: The authors describe a three-class Tri-Dhat task in Thai traditional medicine and discuss class balancing, augmentation and transfer learning. Check the Thai label definitions before comparing with TCM tasks.
+  summary_en: Both records describe transfer learning for three Tri-Dhat tongue categories in traditional Thai medicine. File overlap is unknown. Check for duplicates before splitting samples and compare label definitions explicitly.
 ds-tcm-yolo-clinical:
   name_en: 'TCM-YOLO tongue diagnosis study: clinical dataset record'
   summary_en: Zenodo lists a clinical dataset for the TCM-YOLO tongue diagnosis study. The files are restricted. The public description does not establish the sample size or label distribution.
@@ -6765,7 +6765,7 @@ ds-sciencedb-tongue-1194:
   summary_en: The collection pairs 1,194 tongue images with six attributes, questionnaire information and an agreement assessment for three specialist annotators. First registered in 2023 and updated to V4 in 2026 under CC BY-NC-ND 4.0.
 ds-freqyolo-tongue-coating:
   name_en: 'FreqYOLO: Source Code and Tongue Coating Dataset for Frequency-Domain Enhanced Lightweight Object Detection'
-  summary_en: The release documents a lightweight YOLO12-based detector for tongue coating images. The Figshare and Zenodo records share a title. Verify the specific release files before comparing experiments.
+  summary_en: This lightweight YOLO12 study analyzes tongue coating. Compare Figshare v1 with the similarly titled Zenodo record. DataCite lists CC BY 4.0 while Figshare returned an empty license field. Check code and image terms separately.
 ds-chiba-igaku-genshi:
   name_en: Igaku genshi — Pulse Diagnosis and Medical Diagrams in Edo Japan (1728)
   summary_en: The two-volume 1728 work includes pulse terminology and medical diagrams. The edition links text to 69 source images and flags uncertain readings and name variants. Human review of the AI-assisted transcription is incomplete. Scans remain with the library.
@@ -6784,3 +6784,15 @@ ds-heilongjiang-medicinal-crop-area:
 ds-heilongjiang-medicinal-plants:
   name_en: List, Function, and Composition Dataset of Main Varieties of Traditional Chinese Medicine in Heilongjiang Province (1979-1984)
   summary_en: A historical inventory linking local plant names, medicinal names, synonyms and taxonomy to distribution, abundance and major constituents. Check current taxonomy before reusing mappings.
+ds-acupuncture-pain-arm-kg:
+  name_en: A knowledge graph for tracing acupuncture regimens by treatment arm in randomized trials for pain
+  summary_en: The graph tracks acupuncture regimens by treatment arm in randomized pain trials. The record lists one archive and does not specify the number of trials or graph size.
+ds-t2dm-dampness-heat-ml:
+  name_en: Application of Machine Learning in Chinese Medicine Differentiation of Dampness-heat Pattern in Patients with Type 2 Diabetes Mellitus
+  summary_en: Zenodo lists a CSV and a code archive. The related paper compares six learning methods for identifying a dampness-heat pattern from questionnaire data. The paper and repository have separate terms.
+ds-acupuncture-motion-cfa:
+  name_en: Dataset for Quantifying Dose-Effect Relationships of Acupuncture Manipulations in CFA-Induced Arthritis Using Motion Tracking and Machine Learning
+  summary_en: The study records three-dimensional needle motion, behavioral measurements and machine learning outputs from a rat experiment. DataCite lists CC BY 4.0, but the Figshare license field is empty. Check terms before reuse.
+ds-tongue-segmentation-ml-zenodo:
+  name_en: Dataset---Research on Tongue Image Segmentation and Classification Methods Based on Deep Learning and Machine Learning
+  summary_en: This tongue segmentation and classification record lists one file. Image counts, annotation format and training splits are unspecified, so the metadata alone cannot support a benchmark comparison.
