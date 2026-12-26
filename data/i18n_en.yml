@@ -1914,7 +1914,7 @@ pat-cn121460056:
 pat-cn122531762:
   summary_en: A rule engine enumerates structured TCM features, an LLM turns them into simulated cases, and those cases fine-tune a customized prescription model (published, not granted).
 pat-cn122436251:
-  summary_en: Aligns four-examination and course features, retrieves past acupuncture plans, and uses a fine-tuned LLM with chain-of-thought for an explainable plan (published, not granted).
+  summary_en: The proposal aligns examination and history features in space and time. A retrieval stage precedes model reasoning and three-dimensional presentation.
 pat-cn120674039:
   summary_en: Trains a language model on medical records so symptoms map to acupuncture points, then applies parameter tuning and policy optimization (published, not granted).
 pat-cn121524286:
@@ -2327,7 +2327,7 @@ ds-fujikawa-digital:
 ds-shutcm-rare-classics:
   summary_en: Previously existing resource; original launch year unconfirmed. SHUTCM’s library describes high-resolution scans of rare medical classics, above 600 DPI. Access explicitly requires the campus network or institutional VPN; this is an institutional edition-image resource rather than a public corpus download.
 patent-cn121281871a:
-  summary_en: Coordinates task-understanding and data-governance agents with a clinical processing toolkit for TCM outcome research. Published 6 January 2026; Google Patents lists Pending.
+  summary_en: One agent interprets the task and another uses processing tools to organise clinical records. The workflow maps free text to fields that can be compared across records.
 patent-cn121436110b:
   summary_en: Uses syndrome/symptom keyword sets, confusable tuples and contextual disambiguation to prepare pretraining text. The A publication’s timeline records the B grant on 31 July 2026; technical description here is based on A because B text was not retrieved.
 patent-cn121436111b:
@@ -5810,8 +5810,7 @@ patent-cn123030661a:
   summary_en: The applicant is shown on Google Patents as Air Force Medical University; inventors Miao Cui, Kang Xiaoning, Dong Youfei, Lin Yao, Zhang Huan and Qin Songbai. The abstract places the invention in natural language processing and knowledge graphs. The system comprises data access, text preprocessing, model fusion, graph construction, data mining and application interaction layers. It receives source literature and corrects errors using historical word frequency; extracts dependency-syntax features to detect ellipsis and uses a mask matrix to block compatibility conflicts while completing semantics; unifies classifier tensor dimensions, routes extreme cases to manual review, and fuses conflicting results with dynamic weights; converts content into a graph by combining high-dimensional semantic and literal similarity; uses a frequent-pattern growth algorithm to extract rules while adaptively decaying support with confidence held constant; and parses queries, checking user state
     before ranking and resetting auxiliary parameters to smooth cold start. The abstract says it improves text-processing accuracy and computational stability. The Google Patents timeline shows filing on 14 July 2026 and publication on 3 November 2026, with status Pending; this is a published patent application only. This update opened the official Google Patents page (Chinese version).
 patent-cn121565375b:
-  summary_en: The applicant is shown on Google Patents as Zhejiang Chinese Medical University; inventors Zhang Xinping, Shi Nan, Shi Senlin and Zhang Shouzhong. The abstract places the invention in intelligent TCM diagnosis and treatment. The system comprises a TCM pattern diagnosis module, a formula knowledge graph, a deep neural network inference engine and a safety assessment and monitoring platform. The pattern module uses multi-level pattern differentiation; the inference engine uses a heterogeneous graph attention neural network to retrieve the best formula from the knowledge graph; and the safety platform detects incompatible combinations, assesses dosage safety and predicts drug interactions. Through conditional judgement and adaptive adjustment, the system provides personalized TCM formula recommendations and medication safety monitoring. The formula knowledge graph stores entities for classic formulas, Chinese medicines, patterns, effects and compatibility relations, including
-    sovereign-minister-assistant-envoy relations, interactions of medicinal properties and contraindicated combinations. The Google Patents timeline shows filing on 21 January 2026, publication of the A document on 24 February 2026, and grant with publication of the B document on 21 April 2026, with status Active. This update opened the official Google Patents page (Chinese version).
+  summary_en: The design separates pattern identification, graph retrieval and checks for potential conflicts. It documents the proposed workflow without establishing clinical performance.
 patent-cn122245648b:
   summary_en: The applicant is shown on Google Patents as Sichuan Futaimei Technology Co ltd; inventor Wang Gang. The abstract places the invention in artificial intelligence and smart medical information processing. It obtains medical record text, extracts natural-language terms and maps them to standard digital codes to obtain structured records; extracts triples from multiple TCM sources such as classics, clinical literature and case records, using a state-machine conflict detection mechanism to filter by pathological and medicinal-property contraindication rules, and builds and dynamically updates a TCM knowledge graph containing pattern, treatment method, formula and herb entities; converts the structured record into a context prompt, matches a pattern node in the graph as the starting point, and retrieves structured medical evidence along the reasoning chain from pattern to treatment method, formula and herbs; and concatenates the evidence with the context and feeds it to a pretrained
     large language model to generate TCM-assisted diagnosis and treatment references. The abstract says the underlying logic of the graph constrains model generation, reducing the probability of formula-compatibility hallucinations and improving compliance and traceability. The Google Patents timeline shows filing on 22 May 2026, publication of the A document on 19 June 2026, and grant with publication of the B document on 7 August 2026, with status Active. This update opened the official Google Patents page (Chinese version).
@@ -5952,7 +5951,7 @@ patent-cn123161775a:
 patent-cn122967898a:
   summary_en: 'South China University of Technology application (published 23 Oct 2026): acupuncture prescription generation with dual-track knowledge-graph enhanced retrieval.'
 patent-cn122840264b:
-  summary_en: 'Xuzhou Medical University granted patent (granted and published 24 Nov 2026): syndrome knowledge graph-driven TCM agent for syndrome reasoning and multi-turn consultation.'
+  summary_en: A multi-turn agent updates a pattern graph with new evidence and selects follow-up questions. The event history can be replayed to see why rankings changed.
 patent-cn122635498a:
   summary_en: 'Qiyuan Miaohe Medical Technology application (published 25 Aug 2026): multi-agent TCM knowledge context sharing based on LangGraph and MCP.'
 surv-zengyuxiu2026-llm-tcm-technologies:
@@ -7375,3 +7374,37 @@ ds-chronic-cough-abstracts:
 ds-herb-kg-expansion-review:
   name_en: Expert review of inferred herb–effect graph relations
   summary_en: Three clinicians independently assessed an initial sample of 100 out of 20,591 inferred links. Version 2 adds item ratings and statistical summaries for comparing graph inferences with human judgements.
+pat-au2011241348a1:
+  name_en: Projecting acupoints onto a scanned body surface
+  summary_en: The system maps reference points to a scanned surface before projection. The Australian record groups related publications in Australia, the US, Europe, Korea, Canada and the PCT system.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-pl242569b1:
+  name_en: Wireless device for acupoint localisation
+  summary_en: The Polish document describes a wireless applicator with an electrode array and switching controls for locating points. European and PCT references are linked.
+  orgs_en:
+  - Wroclaw Medical University
+pat-us20200211706a1:
+  name_en: Updating a TCM decision model with verified records
+  summary_en: The document connects training, review and subsequent model updates. It specifies the role of verified records in retraining. The US entry also links the Chinese and international publications.
+  orgs_en:
+  - Guangdong University of Technology
+pat-kr101809819b1:
+  name_en: Tongue image correction and assisted analysis
+  summary_en: The document separates illumination, capture, correction and transmission. The Korean application and grant provide a comparison with work focused on image classification alone.
+pat-cn105117611a:
+  name_en: Selection and testing of a convolutional tongue image model
+  summary_en: The application describes candidate convolutional models, selection and a separate test on tongue images. The publication and grant share a record.
+  orgs_en:
+  - University of Science and Technology Beijing
+pat-kr820001334b1:
+  name_en: Pulse waveform recording and playback for acupuncture
+  summary_en: This historical Korean instrument uses oscilloscopes and recorded images to compare pulse waveforms from separate sessions. It documents earlier signal capture technology.
+pat-cn118942638a:
+  name_en: Multimodal tongue analysis with images and diagnostic text
+  summary_en: Separate image and text feature extraction precedes pairing and fusion. The document helps identify where the text enters training compared with image-only methods.
+  orgs_en:
+  - Peking University First Hospital
+pat-kr102765622b1:
+  name_en: Wearable device with a pulse diagnosis sensor
+  summary_en: The design connects a pulse sensor and a processor in separate housings. It also describes storing measurements and displaying historical information.

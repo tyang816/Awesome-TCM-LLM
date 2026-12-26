@@ -15,7 +15,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 | --- | ---: | --- | --- |
 | [数据 · Data](Datasets.md) | 283 | 获取条件 Access 163 · 许可备注 Licence notes 161 | 缺访问说明 120 · 缺许可备注 122 |
 | [模型与产品 · Models](Models.md) | 132 | HF 目录 26 条，26 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 130 | 同族号 85 | 族号待查 45，见下表 |
+| [专利 · Patents](Patents.md) | 138 | 同族号 98 | 族号待查 40，见下表 |
 | [人物 · People](People.md) | 544 | 单列校方导师依据 168 | 按年度核招生目录及团队变动 |
 | [论文与工具 · Studies and tools](Papers.md) | 726 | 附代码 53 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 214 | 保留来源与年份 | 查更新版本与检索截止日 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 85 patents. 168 profiles have separate supervision evidence. 26 of 26 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 98 patents. 168 profiles have separate supervision evidence. 26 of 26 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -33,9 +33,8 @@ Family IDs are recorded for 85 patents. 168 profiles have separate supervision e
 
 点击编号查主文献的 Family 栏，先按族号与申请号排重，再补关联公开号。
 
-- [CN120579560B](https://patents.google.com/patent/CN120579560B/zh) · [CN120674039A](https://patents.google.com/patent/CN120674039A/zh) · [CN121281871A](https://patents.google.com/patent/CN121281871A/zh) · [CN121436110B](https://patents.google.com/patent/CN121436110B/zh) · [CN121436111B](https://patents.google.com/patent/CN121436111B/zh)
-- [CN121460056A](https://patents.google.com/patent/CN121460056A/zh) · [CN121524286A](https://patents.google.com/patent/CN121524286A/zh) · [CN121565375B](https://patents.google.com/patent/CN121565375B/zh) · [CN122245648B](https://patents.google.com/patent/CN122245648B/zh) · [CN122436251A](https://patents.google.com/patent/CN122436251A/zh)
-- [CN122531762A](https://patents.google.com/patent/CN122531762A/zh) · [CN122599028A](https://patents.google.com/patent/CN122599028A/zh) · [CN122635498A](https://patents.google.com/patent/CN122635498A/zh) · [CN122840264B](https://patents.google.com/patent/CN122840264B/zh) · [CN122967898A](https://patents.google.com/patent/CN122967898A/zh)
+- [CN120674039A](https://patents.google.com/patent/CN120674039A/zh) · [CN121436110B](https://patents.google.com/patent/CN121436110B/zh) · [CN121436111B](https://patents.google.com/patent/CN121436111B/zh) · [CN121460056A](https://patents.google.com/patent/CN121460056A/zh) · [CN121524286A](https://patents.google.com/patent/CN121524286A/zh)
+- [CN122245648B](https://patents.google.com/patent/CN122245648B/zh) · [CN122531762A](https://patents.google.com/patent/CN122531762A/zh) · [CN122599028A](https://patents.google.com/patent/CN122599028A/zh) · [CN122635498A](https://patents.google.com/patent/CN122635498A/zh) · [CN122967898A](https://patents.google.com/patent/CN122967898A/zh)
 - [CN123030661A](https://patents.google.com/patent/CN123030661A/zh) · [CN123033770A](https://patents.google.com/patent/CN123033770A/zh) · [CN123072746B](https://patents.google.com/patent/CN123072746B/zh) · [CN123095420A](https://patents.google.com/patent/CN123095420A/zh) · [CN123142873A](https://patents.google.com/patent/CN123142873A/zh)
 - [CN123143065A](https://patents.google.com/patent/CN123143065A/zh) · [CN123161775A](https://patents.google.com/patent/CN123161775A/zh) · [CN123198829A](https://patents.google.com/patent/CN123198829A/zh) · [CN123199411A](https://patents.google.com/patent/CN123199411A/zh) · [CN123219506A](https://patents.google.com/patent/CN123219506A/zh)
 - [CN123223089A](https://patents.google.com/patent/CN123223089A/zh) · [CN123224283A](https://patents.google.com/patent/CN123224283A/zh) · [CN123224298A](https://patents.google.com/patent/CN123224298A/zh) · [CN123224327A](https://patents.google.com/patent/CN123224327A/zh) · [CN123224338A](https://patents.google.com/patent/CN123224338A/zh)

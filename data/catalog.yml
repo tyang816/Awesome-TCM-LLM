@@ -11724,9 +11724,9 @@ items:
   name: 一种融合时空特征的针灸推理模型构建方法、系统及设备
   type: patent
   year: 2026
-  date: '2026.07'
+  date: 2026.07.21
   venue: CN122436251A
-  summary_zh: 对齐四诊与病程的时空特征，检索历史针灸方案后，用微调大模型和思维链做针灸推理并三维展示（公开，未授权）
+  summary_zh: 把四诊信息与病程按时间和位置对齐，检索历史方案，再用模型推理和三维展示组织结果。适合对照数据检索与生成环节的分工。
   orgs:
   - 北京科技大学
   tags:
@@ -11735,7 +11735,10 @@ items:
   links:
     专利: https://patents.google.com/patent/CN122436251A/zh
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-26'
+  patent_family_id: '100545041'
+  application_number: CN202610562230.XA
+  license_note: Public bibliographic metadata only. Check source records and status separately.
 - id: pat-cn120674039
   name: 针灸穴位推荐方法及其模型获取方法、装置、设备及介质
   type: patent
@@ -14634,20 +14637,23 @@ items:
   name: 基于医学大语言模型多智能体的中医药临床数据自动化处理系统
   type: patent
   year: 2026
-  summary_zh: 任务理解智能体、临床数据治理工具库和数据治理智能体协作，做中医疗效评价数据的结构化、标准化与流程生成。2026年1月6日公开；Google Patents显示Pending。
+  summary_zh: 一个智能体负责理解任务，另一个调用工具整理临床记录。可查看非结构化文本怎样转换成便于比较的标准字段。
   tags:
   - patent
   links:
     专利: https://patents.google.com/patent/CN121281871A/zh
   status: published
-  verified_at: '2026-11-05'
-  date: '2026.01'
+  verified_at: '2026-12-26'
+  date: 2026.01.06
   venue: CN121281871A
   orgs:
   - 四川大学华西医院
   patent_status: published-pending
   access: public-patent-text
   evidence_level: primary-page
+  patent_family_id: '98231136'
+  application_number: CN202511851720.3A
+  license_note: Public bibliographic metadata only. Check source records and status separately.
 - id: patent-cn121436110b
   name: 一种基于知识图谱的中医垂域大模型的训练方法
   type: patent
@@ -29376,18 +29382,22 @@ items:
   name: 基于知识图谱的中药配方智能推荐与安全监控系统
   type: patent
   year: 2026
-  date: '2026.04'
+  date: 2026.04.21
   venue: CN121565375B
   orgs:
   - 浙江中医药大学
-  summary_zh: 申请人在Google Patents上显示为Zhejiang Chinese Medical University（浙江中医药大学），发明人张心平、石楠、石森林、张守中。摘要：属于中医智能诊疗技术领域，系统包括中医证型诊断模块、方剂知识图谱、深度神经网络推理引擎和安全评估监控平台；证型诊断模块采用多层级辨证机制进行证型判断，推理引擎使用异构图注意力神经网络在知识图谱中检索最佳方剂，安全评估平台检测配伍禁忌、评估剂量安全性和预测药物相互作用；系统通过条件判断和自适应调整机制实现个性化的中药方剂推荐和用药安全监控。方剂知识图谱存储经典方剂、中药、证型、功效和配伍关系实体，配伍关系包括君臣佐使、药性相互作用和禁忌配伍。Google Patents时间线显示2026年1月21日申请、2026年2月24日公开A文本、2026年4月21日授权并公布B文本，状态Active。本次打开了Google Patents官方公开页（中文页）。
+  summary_zh: 把辨证、方剂检索和风险检查拆成不同环节。可沿图谱查看哪些关系参与检索，再查系统怎样标识潜在冲突。文献描述的是设计方案，未据此验证临床表现。
   tags:
   - patent
   links:
     授权: https://patents.google.com/patent/CN121565375B/zh
     公开: https://patents.google.com/patent/CN121565375A/zh
+    同族记录: https://patents.google.com/patent/CN121565375B/en
   status: published
-  verified_at: '2026-12-09'
+  verified_at: '2026-12-26'
+  patent_family_id: '98803508'
+  application_number: CN202610077100.7A
+  license_note: Public bibliographic metadata only. Check source records and status separately.
 - id: patent-cn122245648b
   name: 基于知识图谱与大模型双驱动的中医诊疗协同方法
   type: patent
@@ -30431,18 +30441,22 @@ items:
   name: 证候知识图谱驱动的中医智能体构建方法及系统
   type: patent
   year: 2026
-  date: '2026.11'
+  date: 2026.11.24
   venue: CN122840264B
   orgs:
   - Xuzhou Medical College
-  summary_zh: 申请人在 Google Patents 上显示为 Xuzhou Medical College，发明人李书艳、张志明、靳晓杰、庄轶皓、田旭东、李彦龙、梁夏丽、宋泊明、赵岩。摘要：属于中医信息学与人工智能领域；通过多源证候数据本体对齐、带时间边和证据属性的异构证候图构建、证据区间传播及时序分层记忆更新，结合模拟回答分支和受约束的下一问求解，并利用不可变图谱事件日志回放校验和快照回退生成证候排序及推理路径，实现证候推理、动态多轮问诊和结果追溯的一体化处理。Google Patents 时间线显示2026年8月31日申请、2026年9月29日公开 A 文本、2026年11月24日授权并公布 B 文本，状态 Active。本次打开了 Google Patents 公开页。
+  summary_zh: 系统记录每轮问答带来的新证据，更新证候图谱，决定下一步询问什么。可以按事件记录回看一次排序如何改变，并追踪对应的证据。
   tags:
   - patent
   links:
     授权: https://patents.google.com/patent/CN122840264B/zh
     公开: https://patents.google.com/patent/CN122840264A/zh
+    同族记录: https://patents.google.com/patent/CN122840264B/en
   status: published
-  verified_at: '2026-12-12'
+  verified_at: '2026-12-26'
+  patent_family_id: '101425479'
+  application_number: CN202611327779.7A
+  license_note: Public bibliographic metadata only. Check source records and status separately.
 - id: patent-cn122635498a
   name: 一种基于LangGraph与MCP的多智能体协同中医知识上下文共享方法
   type: patent
@@ -36796,6 +36810,9 @@ items:
     专利: https://patents.google.com/patent/CN120579560B/zh
   status: published
   verified_at: '2026-12-26'
+  patent_family_id: '96860799'
+  application_number: CN202511088093.2A
+  license_note: Public bibliographic metadata only. Check source records and status separately.
 - id: ds-toho-nukada-bunko
   name: 东邦大学额田文库数字古医书
   type: dataset
@@ -41850,3 +41867,167 @@ items:
     第 1 版: https://doi.org/10.5281/zenodo.22088806
   status: published
   verified_at: '2026-12-26'
+- id: pat-au2011241348a1
+  name: 按三维体表扫描结果投影穴位
+  type: patent
+  patent_family_id: '44799116'
+  application_number: AU2011241348A
+  date: 2012.12.06
+  year: 2012
+  venue: AU2011241348A1
+  summary_zh: 从三维扫描取得体表曲面，按曲面分配显示位置，再投影标记。澳大利亚公开文本下合并列出本国后续版本及美、欧、韩、加和国际公布号。
+  tags:
+  - patent
+  - acupuncture
+  - imaging
+  links:
+    专利: https://patents.google.com/patent/AU2011241348A1/en
+    US9364391B2: https://patents.google.com/patent/US9364391B2/en
+    EP2559413A4: https://patents.google.com/patent/EP2559413A4/en
+    KR101157212B1: https://patents.google.com/patent/KR101157212B1/en
+    AU2011241348B2: https://patents.google.com/patent/AU2011241348B2/en
+    CA2800325C: https://patents.google.com/patent/CA2800325C/en
+    WO2011129528A2: https://patents.google.com/patent/WO2011129528A2/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  orgs:
+  - 韩国韩医学研究院
+- id: pat-pl242569b1
+  name: 无线电刺激装置与穴位定位
+  type: patent
+  patent_family_id: '77613575'
+  application_number: PL433134A
+  date: 2023.03.13
+  year: 2023
+  venue: PL242569B1
+  summary_zh: 介绍多点电极、电子开关和无线装置如何配合进行位置识别与显示。可从波兰文本追到对应的欧洲和国际公开记录。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    专利: https://patents.google.com/patent/PL242569B1/en
+    EP4114513A4: https://patents.google.com/patent/EP4114513A4/en
+    WO2021177845A1: https://patents.google.com/patent/WO2021177845A1/en
+    PL433134A1: https://patents.google.com/patent/PL433134A1/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  orgs:
+  - Wroclaw Medical University
+- id: pat-us20200211706a1
+  name: 利用复核记录更新中医辅助判断模型
+  type: patent
+  patent_family_id: '60489851'
+  application_number: US16/634,135
+  date: 2020.07.02
+  year: 2020
+  venue: US20200211706A1
+  summary_zh: 描述模型训练、结果复核与后续更新的衔接，重点在于哪些新增记录进入训练环节。美国公开文本与中国、国际同族合并。
+  tags:
+  - patent
+  - machine-learning
+  links:
+    专利: https://patents.google.com/patent/US20200211706A1/en
+    CN107451407A: https://patents.google.com/patent/CN107451407A/en
+    WO2019024380A1: https://patents.google.com/patent/WO2019024380A1/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  orgs:
+  - 广东工业大学
+- id: pat-kr101809819b1
+  name: 舌照校正与辅助分析系统
+  type: patent
+  patent_family_id: '59761313'
+  application_number: KR1020160020966A
+  date: 2017.12.18
+  year: 2017
+  venue: KR101809819B1
+  summary_zh: 说明照明、拍摄、图像校正和上传各自承担的工作，适合与只研究舌照分类的方案比较。列出韩国公开与授权文本。
+  tags:
+  - patent
+  - tongue
+  - imaging
+  links:
+    专利: https://patents.google.com/patent/KR101809819B1/ko
+    KR20170099066A: https://patents.google.com/patent/KR20170099066A/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+- id: pat-cn105117611a
+  name: 卷积神经网络舌诊模型的选择与测试
+  type: patent
+  patent_family_id: '54665599'
+  application_number: CN201510612871.3A
+  date: 2015.12.02
+  year: 2015
+  venue: CN105117611A
+  summary_zh: 从多份舌图像中建立训练与测试流程，比较候选网络后再用测试样本统计表现。公开和授权版本合列。
+  tags:
+  - patent
+  - tongue
+  - machine-learning
+  links:
+    专利: https://patents.google.com/patent/CN105117611A/en
+    CN105117611B: https://patents.google.com/patent/CN105117611B/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  orgs:
+  - 北京科技大学
+- id: pat-kr820001334b1
+  name: 针灸场景中的脉搏波记录与影像回看
+  type: patent
+  patent_family_id: '19219949'
+  application_number: KR1019810000092A
+  date: 1982.07.28
+  year: 1982
+  venue: KR820001334B1
+  summary_zh: 韩国早期仪器资料，讨论如何用示波器和影像记录保存不同时间的脉搏波并回看比较。归入采集设备史。
+  tags:
+  - patent
+  - pulse
+  - history
+  links:
+    专利: https://patents.google.com/patent/KR820001334B1/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+- id: pat-cn118942638a
+  name: 融合舌照与诊断文字的多模态舌诊模型
+  type: patent
+  patent_family_id: '93347904'
+  application_number: CN202411084715.XA
+  date: 2024.11.12
+  year: 2024
+  venue: CN118942638A
+  summary_zh: 对舌照和文字分别提取特征，再将两类信息配对并融合训练。可与只输入图像的卷积模型对照，关注文字信息进入模型的阶段。
+  tags:
+  - patent
+  - tongue
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN118942638A/en
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  orgs:
+  - 北京大学第一医院
+- id: pat-kr102765622b1
+  name: 带脉诊传感器的可穿戴记录设备
+  type: patent
+  patent_family_id: '94629288'
+  application_number: KR1020240069430A
+  date: 2025.02.12
+  year: 2025
+  venue: KR102765622B1
+  summary_zh: 介绍传感器和处理器分置在不同壳体时的信号传递，并说明测量记录的存储与屏幕展示。可用于跟踪脉诊设备由采集向长期记录的演变。
+  tags:
+  - patent
+  - pulse
+  links:
+    专利: https://patents.google.com/patent/KR102765622B1/ko
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.

@@ -92,3 +92,25 @@
 - `ds-tcm-group-standards-qa` [中医药团体标准知识问答集](https://doi.org/10.57760/sciencedb.j00133.00455)
 - `ds-chronic-cough-abstracts` [中医药慢性咳嗽研究摘要语料](https://doi.org/10.57760/sciencedb.j00133.00391)
 - `ds-herb-kg-expansion-review` [中药功效图谱推断关系与专家复核](https://doi.org/10.5281/zenodo.25444495)
+
+## 国际专利同族与国内申请号
+
+查 Google Patents 英语、中文、韩语公开题录，按申请号、同族号和公开号比对。下列 8 个新增入口涵盖 21 个同族文本链接，其中含同一地区不同阶段的文本。另为 5 个旧条目补齐同族号。核对的是代表页的题录和同族表，并未逐件比对全部权利要求。未取得同族表的记录继续列为待查。
+
+Patent links below group related publications and stages using the representative family table. No opinion on legal status, protection scope or medical outcomes.
+
+| 目录 ID | 代表文本 | 申请号 | 同族号 | 相关文本 |
+| --- | --- | --- | --- | --- |
+| `pat-au2011241348a1` | [AU2011241348A1](https://patents.google.com/patent/AU2011241348A1/en) | AU2011241348A | 44799116 | US9364391B2, EP2559413A4, KR101157212B1, AU2011241348B2, CA2800325C, WO2011129528A2 |
+| `pat-pl242569b1` | [PL242569B1](https://patents.google.com/patent/PL242569B1/en) | PL433134A | 77613575 | EP4114513A4, WO2021177845A1, PL433134A1 |
+| `pat-us20200211706a1` | [US20200211706A1](https://patents.google.com/patent/US20200211706A1/en) | US16/634,135 | 60489851 | CN107451407A, WO2019024380A1 |
+| `pat-kr101809819b1` | [KR101809819B1](https://patents.google.com/patent/KR101809819B1/ko) | KR1020160020966A | 59761313 | KR20170099066A |
+| `pat-cn105117611a` | [CN105117611A](https://patents.google.com/patent/CN105117611A/en) | CN201510612871.3A | 54665599 | CN105117611B |
+| `pat-kr820001334b1` | [KR820001334B1](https://patents.google.com/patent/KR820001334B1/en) | KR1019810000092A | 19219949 | 见原页 |
+| `pat-cn118942638a` | [CN118942638A](https://patents.google.com/patent/CN118942638A/en) | CN202411084715.XA | 93347904 | 见原页 |
+| `pat-kr102765622b1` | [KR102765622B1](https://patents.google.com/patent/KR102765622B1/ko) | KR1020240069430A | 94629288 | 见原页 |
+| `pat-cn120579560b` | [CN120579560B](https://patents.google.com/patent/CN120579560B/zh) | CN202511088093.2A | 96860799 | 见原页 |
+| `patent-cn121281871a` | [CN121281871A](https://patents.google.com/patent/CN121281871A/zh) | CN202511851720.3A | 98231136 | 见原页 |
+| `patent-cn121565375b` | [CN121565375B](https://patents.google.com/patent/CN121565375B/en) | CN202610077100.7A | 98803508 | 见原页 |
+| `patent-cn122840264b` | [CN122840264B](https://patents.google.com/patent/CN122840264B/en) | CN202611327779.7A | 101425479 | 见原页 |
+| `pat-cn122436251` | [CN122436251A](https://patents.google.com/patent/CN122436251A/zh) | CN202610562230.XA | 100545041 | 见原页 |
