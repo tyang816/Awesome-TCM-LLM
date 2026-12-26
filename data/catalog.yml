@@ -1844,17 +1844,22 @@ items:
   status: published
   verified_at: '2026-08-02'
 - id: hengqin-ra
-  name: Hengqin-RA-v1
+  name: Hengqin-RA-v1 · 撤回说明
   year: 2025
   venue: arXiv
-  summary_zh: 类风湿关节炎中医诊疗大模型及配套数据集。这篇预印本已由 arXiv 撤回，撤回说明是作者身份和单位无法核实；当前作者栏为 Yishen Liu。
+  summary_zh: arXiv 于 2025 年 3 月 27 日更新撤回说明，称无法核实作者身份和所属单位。保留本条供追溯，请勿引用原稿结论。
   tags:
-  - model
+  - history
+  - withdrawn
   links:
-    论文: https://arxiv.org/abs/2501.02471
+    撤回说明: https://arxiv.org/abs/2501.02471
   type: resource
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-27'
+  arxiv_status: withdrawn
+  withdrawn_on: '2025-03-27'
+  arxiv_version: 2501.02471v2
+  license_note: Withdrawal notice only. No data, model or results are distributed.
 - id: tcm-std-rag-qa
   name: 中医药标准知识问答系统
   year: 2025
@@ -12330,14 +12335,30 @@ items:
   type: resource
   year: 2025
   venue: arXiv
-  summary_zh: 作者从《黄帝内经》选了四段基础条文，用提示引导DeepSeek V3.1传达隐喻和转喻，再让ChatGPT 5 Pro和Gemini 2.5 Pro模拟三类读者，在五个认知维度上给人工译文、基线译文和提示调整译文打分，提示调整译文全面最好。
+  summary_zh: 作者用《黄帝内经》四段原文比较不同英译方法。两种模型模拟三类读者，从五个角度打分。结果只反映模型评分，不能代替真实读者的理解测试。请引用 2511.23059，重复上传的另一份已撤回。
   tags:
   - evaluation
   - reasoning
   links:
-    论文: https://arxiv.org/abs/2512.01198
+    论文: https://arxiv.org/abs/2511.23059
+    修订版: https://arxiv.org/abs/2511.23059v2
+    DOI: https://doi.org/10.48550/arxiv.2511.23059
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-27'
+  date: 2025.11.28
+  authors:
+  - Jiatong Han
+  first_author: Jiatong Han
+  paper_title: 'Conveying Imagistic Thinking in Traditional Chinese Medicine Translation: A Prompt Engineering and LLM-Based Evaluation Framework'
+  doi: 10.48550/arxiv.2511.23059
+  arxiv_version: 2511.23059v2
+  revision_date: '2025-12-09'
+  withdrawn_duplicate:
+    arxiv_id: '2512.01198'
+    notice: https://arxiv.org/abs/2512.01198
+    date: '2025-12-15'
+    replaced_by: '2511.23059'
+  license_note: arXiv non-exclusive distribution licence. Check permission for reuse.
 - id: surv-artificial-intelligence-bridging-ancient-pract
   name: 'Artificial Intelligence in Traditional Chinese Medicine: Bridging Ancient Practice and Future Innovation'
   type: survey
@@ -13799,25 +13820,48 @@ items:
   type: resource
   year: 2025
   venue: arXiv
-  summary_zh: 用古代和经典方剂记录训练模型，把症状模式对应到个体化方药这条原则量化，以便和现代生物医学对照。
+  summary_zh: 2025 年预印本。2026 年 iMeta 以新题名发表，同一研究在目录中合并展示。
   tags:
   - herbal
   links:
     论文: https://arxiv.org/abs/2507.11176
+    正式发表: https://doi.org/10.1002/imt2.70185
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  same_publication_as: li2026-imeta-tcm-es
+  doi: 10.1002/imt2.70185
+  arxiv_version: 2507.11176v1
+  paper_title: An Interpretable AI framework Quantifying Traditional Chinese Medicine Principles Towards Enhancing and Integrating with Modern Biomedicine
+  preprint_date: '2025-07-15'
+  license_note: See each edition for terms.
 - id: shanghan-eppi
   name: 用《伤寒论》检验八纲表里辨证
   type: resource
-  year: 2024
-  venue: arXiv
-  summary_zh: 用《伤寒论》的经验数据，把八纲里的表里看成降维，检验表里是否包含最多的症状信息、是否更抽象，以及是否有助于选方。
+  year: 2025
+  venue: Computers in Biology and Medicine
+  summary_zh: 研究从《伤寒论》提取症状与方剂记录，比较八纲中哪些信息能跨情境复用。作者发现，表里分类能用较少的信息概括不同症状。研究依据是古籍记录，未做前瞻性临床验证。
   tags:
   - evaluation
   links:
-    论文: https://arxiv.org/abs/2409.19531
+    DOI: https://doi.org/10.1016/j.compbiomed.2025.111081
+    预印本: https://arxiv.org/abs/2409.19531
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40946676/
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.compbiomed.2025.111081
+  paper_title: 'Understanding clinical decision-making in traditional East Asian medicine through dimensionality reduction: An empirical investigation'
+  authors:
+  - Hyojin Bae
+  - Bongsu Kang
+  - Chang-Eop Kim
+  first_author: Hyojin Bae
+  date: '2025.10'
+  arxiv_version: 2409.19531v1
+  preprint_date: '2024-09-29'
+  preprint_title: 'Understanding Clinical Decision-Making in Traditional East Asian Medicine through Dimensionality Reduction: An Empirical Investigation'
+  license_note: Publisher text-mining terms are listed separately. Check reuse rights for each edition.
+  volume: '197'
+  article_number: '111081'
 - id: syndrome-cnn-diabetes
   name: 糖尿病证候的多实例多任务卷积网络
   type: resource
@@ -27416,19 +27460,31 @@ items:
   status: published
   verified_at: '2026-11-26'
 - id: tcm-hedpr
-  name: 'TCM-HEDPR: A Hierarchical Structure-Enhanced Personalized Recommendation Model for Traditional Chinese Medicine Formulas Based on KG Diffusion Guidance'
+  name: TCM-HEDPR
   type: resource
   year: 2025
-  date: 2025.09.28
-  venue: arXiv
-  summary_zh: Zhang ChaoBo 与 Tan Long 在 arXiv 发布预印本，提出基于知识图谱扩散引导的层级结构增强中医方剂个性化推荐模型 TCM-HEDPR。官方摘要写明：作者用患者个性化提示序列预训练症状表示，并采用面向提示的对比学习做数据增强；用知识图谱引导的同构图扩散方法结合自注意力，以全局捕捉症状与药物的非线性关系；再设计异构图层级网络，把药物配伍关系与隐性证候结合起来，细粒度引导处方生成并缓解药物长尾分布。作者称在两个公开数据集和一个临床数据集上验证了有效性，并结合现代医学与网络药理学对推荐处方做综合评价。官方摘要页标注 Submitted 28 Sep 2025，arXiv 编号 2509.23560。本次打开了 arXiv 官方摘要页；官方 PDF 返回 HTTP 206、Content-Type application/pdf，文件头为 %PDF-1.7。摘要未给出具体数值指标，故不记录作者自报分数。已打开的摘要页未写明作者单位，故不编写机构。这是预印本，本次未见已打开的期刊正式发表页。
+  date: 2025.11.10
+  venue: CIKM 2025
+  summary_zh: TCM-HEDPR 先学习症状之间的关系，再用知识图谱和药物配伍信息推荐方剂。作者在两个公开数据集和一个临床数据集上评估推荐结果。正式论文收录于 CIKM 2025，第 4066 至 4075 页。
   tags:
   - kg
   links:
-    论文: https://arxiv.org/abs/2509.23560
+    DOI: https://doi.org/10.1145/3746252.3761428
+    预印本: https://arxiv.org/abs/2509.23560
     PDF: https://arxiv.org/pdf/2509.23560
   status: published
-  verified_at: '2026-11-26'
+  verified_at: '2026-12-27'
+  doi: 10.1145/3746252.3761428
+  paper_title: A Hierarchical Structure-Enhanced Personalized Recommendation Model for Traditional Chinese Medicine Formulas Based on KG Diffusion Guidance
+  authors:
+  - Chaobo Zhang
+  - Long Tan
+  first_author: Chaobo Zhang
+  arxiv_version: 2509.23560v1
+  preprint_date: '2025-09-28'
+  preprint_title: A Hierarchical Structure-Enhanced Personalized Recommendation Model for Traditional Chinese Medicine Formulas Based on KG Diffusion Guidance
+  license_note: The conference paper and source datasets require separate permission checks.
+  pages: 4066-4075
 - id: tom-tongue-seg
   name: 'TOM: An Open-Source Tongue Segmentation Method with Multi-Teacher Distillation and Task-Specific Data Augmentation'
   type: resource
@@ -29486,7 +29542,7 @@ items:
   status: published
   verified_at: '2026-11-29'
 - id: li2026-imeta-tcm-es
-  name: 'Li et al. 2026: Artificial intelligence models Traditional Chinese Medicine principles to integrate with biomedicine'
+  name: Artificial intelligence models Traditional Chinese Medicine principles to integrate with biomedicine
   type: resource
   year: 2026
   date: 2026.10.20
@@ -29503,14 +29559,39 @@ items:
   - State Key Laboratory for the Modernization of Classical and Famous Prescriptions of Chinese Medicine, Jiangxi University of Chinese Medicine
   - Institute of Systems Medicine and Health Sciences, Hong Kong Baptist University
   - Institute of Computational and Theoretical Studies, Hong Kong Baptist University
-  summary_zh: Li Haoran、Cheng Xingye、Huang Ziyang、Luo Jingyuan、Xu Qianqian、Zhao Qiguang、Guo Tianchen、Zhang Yumeng、Zhong Linda L. D.、Bian Zhaoxiang、Tang Leihan、Lyu Aiping 与 Tian Liang 在 iMeta 发表通信/快报，报告用人工智能按中医“压缩–展开”逻辑学习中医嵌入空间（TCM-ES），并与生物医学实体对接。NCBI PMC 官方全文页（PMC13683242，HTTP 200，约 185 KB，含完整题名、作者、单位与正文）标注 citation_publication_date 为 2026 Oct 20，Received 2026 Aug 26，Accepted 2026 Oct 6，DOI 10.1002/imt2.70185，许可为 CC BY 4.0。PubMed eutils XML（PMID 42908738，HTTP 200）将文献类型标为 Letter，摘要写明：作者使用 26,339 条符合建模条件的中医方剂记录训练自编码器，量化症状–证候–方剂映射；学得的 TCM-ES 与训练中未使用的传统中医原理相一致；生物医学实体被事后映射到该固定空间，以支持方剂预测、回顾性临床分析和探索性治疗优先级排序。通讯作者为西湖大学的 Tang Leihan、香港浸会大学的 Lyu Aiping 与 Tian Liang。EuropePMC 全文 XML 同样可打开。Wiley 官方 DOI 页今夜仍为 Cloudflare 挑战页；PMC PDF 端点随后出现 reCAPTCHA，未能保存官方 PDF。
+  summary_zh: 研究用 26,339 条方剂记录学习症状、证候和方剂之间的关系，再把现代生物医学概念映射到同一空间。2026 年 iMeta 正式版更改了题名，文献类型为通信。
   tags:
   - method
   links:
-    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13683242/
     DOI: https://doi.org/10.1002/imt2.70185
+    预印本: https://arxiv.org/abs/2507.11176
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42908738/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13683242/
   status: published
-  verified_at: '2026-11-29'
+  verified_at: '2026-12-27'
+  paper_title: Artificial intelligence models Traditional Chinese Medicine principles to integrate with biomedicine
+  authors:
+  - Haoran Li
+  - Xingye Cheng
+  - Ziyang Huang
+  - Jingyuan Luo
+  - Qianqian Xu
+  - Qiguang Zhao
+  - Tianchen Guo
+  - Yumeng Zhang
+  - Linda L. D. Zhong
+  - Zhaoxiang Bian
+  - Leihan Tang
+  - Aiping Lyu
+  - Liang Tian
+  first_author: Haoran Li
+  arxiv_version: 2507.11176v1
+  preprint_date: '2025-07-15'
+  preprint_title: An Interpretable AI framework Quantifying Traditional Chinese Medicine Principles Towards Enhancing and Integrating with Modern Biomedicine
+  license_note: The published letter is CC BY 4.0. Refer to the original providers for data terms.
+  volume: '5'
+  article_number: e70185
+  issue: '6'
 - id: zhouln2026-masld-tongue-pulse
   name: 'Zhou et al. 2026: Machine learning-based prediction model of MASLD severity combined with tongue pulse objectification data'
   type: resource

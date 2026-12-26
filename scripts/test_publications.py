@@ -61,6 +61,24 @@ class PaperIdentityTests(unittest.TestCase):
     def test_conflicting_ids_across_sections(self):
         self.assertTrue(self.errors(self.legacy, self.paper))
 
+    def test_arxiv_duplicate_preserves_the_surviving_work(self):
+        notice = dict(arxiv_id="2512.01198", notice="https://arxiv.org/abs/2512.01198",
+                      replaced_by="2511.23059")
+        record = dict(self.paper, withdrawn_duplicate=notice,
+                      links={"论文": "https://arxiv.org/abs/2511.23059v2"})
+        self.assertEqual(self.errors(record), [])
+        for url in ["https://arxiv.org/pdf/2512.01198v1.pdf#page=1",
+                    "https://doi.org/10.48550/arXiv.2512.01198"]:
+            self.assertTrue(self.errors(record, dict(self.legacy, links={"论文": url})))
+        self.assertTrue(self.errors(dict(record, links={"论文": notice["notice"]})))
+
+    def test_arxiv_withdrawal_is_not_a_model_recommendation(self):
+        record = dict(self.legacy, arxiv_status="withdrawn", tags=["withdrawn", "history"],
+                      links={"撤回说明": "https://arxiv.org/abs/2501.02471"})
+        self.assertEqual(self.errors(record), [])
+        self.assertTrue(self.errors(dict(record, tags=["model"])))
+        self.assertEqual(build_readme.classify_items([record]), {"history": [record]})
+
     def test_alias_visible_in_json_only(self):
         items = [dict(self.legacy, same_publication_as="main"), self.paper]
         self.assertEqual(self.errors(*items), [])

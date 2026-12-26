@@ -2,13 +2,13 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**2,866 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**2,865 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
 | **Research** | [Papers and tools 825](wiki/Papers.md) · [Surveys 227](wiki/Surveys.md) · [With code 62](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 399](wiki/Datasets_EN.md) · [Versions and access 367](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 149](wiki/Models.md) · [TCM checkpoints 54](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Models** | [Models and products 148](wiki/Models.md) · [TCM checkpoints 54](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 601](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 192](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
@@ -83,7 +83,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Paper or product only, no verified weights (49)</summary>
+<summary>Paper or product only, no verified weights (48)</summary>
 
 <details>
 <summary>2026 · 15</summary>
@@ -107,7 +107,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>2025 · 23</summary>
+<summary>2025 · 22</summary>
 
 - **薪火中国药** Xinhuo Zhongguoyao is an education TCM model led by Beijing University of Chinese Medicine for study, teaching, research, administration, and international communication, and it re… [[Website](https://www.bucm.edu.cn/xwgl/6762cbff37ae4939829bbd3efae96225.htm)] [[Website](https://www.bucm.edu.cn/bzyyw/1c0b0fe535764fcc886c87b560caa0ee.htm)] [[News](https://www.beijing.gov.cn/fuwu/lqfw/gggs/202604/t20260423_4605343.html)]
 - [*arXiv*] **ZMT-M1** The team fine-tuned DeepSeek-R1 on questions paired with reasoning and evaluated it on TCM-Eval. Version 2 reports 96.26 in Table 4, 96.32 in the introduction and 96. [Beihang University, Beijing Zhimingtang Technology Co., Ltd., Beijing Zhiyan AI Technology Co., Ltd., Guangzhou University of Chinese Medicine] [[Paper](https://arxiv.org/abs/2511.07148)] [[Platform](https://tcmeval.bamaidical.com)] [[arXiv v2](https://arxiv.org/html/2511.07148v2)] [[TCM-PQ-Exam](https://tcmeval.bamaidical.com/leaderboard)]
@@ -127,7 +127,6 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - [*arXiv*] **RACE-Align** RACE-Align: retrieval-augmented, CoT-style DPO alignment of a compact Qwen3-1.7B for TCM reasoning. [ShanghaiTech University, Henan University, Liaoning University of Traditional Chinese Medicine] [[arXiv](https://arxiv.org/abs/2506.02726)]
 - [*IEEE ICIP 2025*] **MCM** Multi-agent collaborative multimodal TCM diagnosis framework (IEEE ICIP 2025). [Shanghai Computer Software Technology Development Center] [[Code](https://github.com/JerryMazeyu/MCM)] [[Published](https://doi.org/10.1109/icip55913.2025.11084334)]
 - [*arXiv*] **Ladder-base (GRPO-TCM)** First GRPO reinforcement-learning-aligned TCM LLM, from the TCM-Ladder team. arXiv PDF authors at University of Missouri and Shanghai University of TCM et al. [University of Missouri, Shanghai University of Traditional Chinese Medicine et al.] [[Paper](https://arxiv.org/abs/2510.17402)]
-- [*arXiv*] **Hengqin-RA-v1** LLM and companion dataset for TCM diagnosis and treatment of rheumatoid arthritis. arXiv has withdrawn the preprint because the authorship and affiliation could not be verified. [[Paper](https://arxiv.org/abs/2501.02471)]
 - [*Applied Sciences*] **Gen-SynDi** Knowledge-guided generative-AI framework for dual education of syndrome differentiation and disease diagnosis. [College of Korean Medicine, Wonkwang University, Iksan 54538, Republic of Korea, College of Korean Medicine, Woosuk University, Jeon-Ju 54987, Republic of Korea, Dongje Medical Co., Ltd., Daegu 42187, Republic of Korea, College of Medicine, Yeungnam University, Daegu 42415, Republic of Korea] [[DOI](https://doi.org/10.3390/app15094862)]
 - [*arXiv*] **DoPI** Proactive inquiry system combining guidance and expert models; DoPI-7B achieves 84.68% final diagnostic accuracy in the paper's simulated-consultation evaluation. [Tianjin University, The Chinese University of Hong Kong et al.] [[Paper](https://arxiv.org/abs/2507.04877)]
 - [*IEEE BIBM 2025*] **ChatGLM-FGIDs-TCM** Knowledge-fused ChatGLM clinical decision-support model for functional gastrointestinal disorders (FGIDs). [CAMS / Peking Union Medical College] [[DOI](https://doi.org/10.1109/BIBM66473.2025.11356283)]
@@ -302,12 +301,12 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 - **Agents** (28)
 - **Multimodal** (100)
 - **RAG / knowledge graphs** (98)
-- **Prescription** (66)
+- **Prescription** (65)
 - **Extraction / PLM** (13)
 - **Evaluation** (101)
 - **Platforms / tools** (13)
 - **Other methods** (129)
-- **Before LLMs** (277)
+- **Before LLMs** (278)
 
 
 </details>

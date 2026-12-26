@@ -170,9 +170,51 @@ def validate_related_ids(items: list[dict], errors: list[str]) -> None:
                 errors.append(f"{key}: invalid related record {target}")
 
 
+def arxiv_number(url: str) -> str:
+    if not isinstance(url, str):
+        return ""
+    match = re.fullmatch(
+        r"https?://(?:(?:www\.|export\.)?arxiv\.org/(?:abs|pdf)/|(?:dx\.)?doi\.org/10\.48550/arxiv\.)"
+        r"(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?/?(?:[?#].*)?", unquote(url), re.I)
+    return match[1] if match else ""
+
+
+def check_arxiv_notices(items: list[dict], errors: list[str]) -> None:
+    """A withdrawn duplicate does not invalidate the surviving preprint."""
+    withdrawn = set()
+    for item in items:
+        links = item.get("links") or {}
+        if not isinstance(links, dict):
+            continue
+        duplicate = item.get("withdrawn_duplicate")
+        if duplicate is not None:
+            if not isinstance(duplicate, dict):
+                errors.append(f"{item.get('id')}: invalid withdrawal metadata")
+                continue
+            old = arxiv_number(duplicate.get("notice"))
+            current = arxiv_number(links.get("论文"))
+            if not old or not current or old == current or old != duplicate.get("arxiv_id") or current != duplicate.get("replaced_by"):
+                errors.append(f"{item.get('id')}: verify the withdrawn and surviving arXiv records")
+            if old:
+                withdrawn.add(old)
+        if item.get("arxiv_status") == "withdrawn":
+            old = arxiv_number(links.get("撤回说明"))
+            if not old or "model" in (item.get("tags") or []):
+                errors.append(f"{item.get('id')}: a withdrawn entry must identify the notice and leave the model list")
+            if old:
+                withdrawn.add(old)
+    for item in build_readme.published(items):
+        links = item.get("links") or {}
+        if isinstance(links, dict):
+            for label, url in links.items():
+                if label != "撤回说明" and arxiv_number(url) in withdrawn:
+                    errors.append(f"{item.get('id')}: withdrawn arXiv link under {label}")
+
+
 def validate_publications(items: list[dict], errors: list[str]) -> None:
     """Keep old IDs resolvable, but require one public listing per paper DOI."""
     # An archived withdrawal remains a guard against adding the paper again under a new ID.
+    check_arxiv_notices(items, errors)
     blocked = {}
     for item in items:
         if "retraction_doi" not in item:

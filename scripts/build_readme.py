@@ -75,6 +75,8 @@ LINK_LABEL_EN = {
     "数据 DOI": "Dataset DOI",
     "校方报道": "University report",
     "版本说明": "Version notes",
+    "修订版": "Revised version",
+    "撤回说明": "Withdrawal notice",
     "申请表": "Application forms",
     "项目介绍": "Project overview",
     "2026 博士目录": "2026 doctoral catalogue",
