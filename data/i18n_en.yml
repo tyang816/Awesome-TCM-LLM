@@ -586,7 +586,7 @@ ds-opentcm-kg:
   summary_en: OpenTCM gynecology classics KG (~48k entities / ~152k relations).
 ds-tcm-mkg:
   title_en: TCM-MKG
-  summary_en: Open multidimensional TCM knowledge graph of terminology, herbal pieces, and medicinal properties. The companion paper uses interpretable graph neural networks on 6,080 formulas, with a check on 215 COVID-19 formulas.
+  summary_en: TCM-MKG integrates more than 30 sources for graph-based research on terms, medicinal materials and properties. The original link is retained alongside an October 2026 release under CC BY-NC 4.0.
 ds-chatmed-kg:
   title_en: TCM_KG
   summary_en: A TCM knowledge graph built with Neo4j community edition. The sample query starts from the symptom node for constipation and returns its neighbors.
@@ -1641,7 +1641,7 @@ ds-tcmqa:
 ds-tcm-clinical-reason:
   summary_en: 2,000 multicenter records for reasoning from pathogenesis to prescription.
 ds-kampobench:
-  summary_en: Physician-reviewed Kampo consultation benchmark with 74 scenarios and 310 dialogue-level criteria.
+  summary_en: KampoBench covers 74 encounters and 310 criteria. Physicians revised model-drafted reference answers, so these cannot serve as an independent physician baseline. The v1.3.0 files are restricted on Zenodo. Evaluation code is linked.
 ds-acukg:
   summary_en: Knowledge graph of medical acupuncture assembled from guidelines, literature, trials, and ontology mapping.
 pat-cn117493579:
@@ -6725,3 +6725,24 @@ bionlp12-tcm-symptom-names:
 bionlp11-thaiherbminer:
   name_en: 'ThaiHerbMiner: A Thai Herbal Medicine Mining and Visualizing Tool'
   summary_en: ThaiHerbMiner uses herb names to find PubMed records and visualize relations mined from the texts. It illustrates how to explore links between Thai herbal knowledge and biomedical literature.
+ds-tcmtheoryeval:
+  name_en: 'TCMTheoryEval: A Benchmark Dataset for Evaluating Large Language Models on Six-Meridian Syndrome Differentiation'
+  summary_en: Version 1.0.0 lists train, validation and test files and an ID mapping for six-meridian pattern identification. The registry does not specify the sample count or split procedure.
+ds-tcmproof:
+  name_en: 'TCMProof: evaluated-sample data and code for "Evidence or Assumption? Machine-Checkable Active Reasoning under Interpretation Uncertainty for Traditional Chinese Medicine Language-Model Agents'
+  summary_en: The release covers 120 evaluated problem families and 480 traces across four systems, including queries and tool calls. These are constructed tasks. The full corpus is withheld. Data and documentation use CC BY 4.0 and code uses MIT.
+ds-zhiyuan-risk-eval:
+  name_en: 'Zhiyu''an educational benchmark for risk screening of Chinese herbal prescriptions in Yu Zheng: reference labels, predictions and analysis code'
+  summary_en: The package separates 69 development items from 96 internal and 76 external evaluation items. It supplies labels, predictions and rescoring code, excluding third-party question text. All rights are reserved, with access for verification only.
+ds-acupuncture-uc-llm-eval:
+  name_en: Dataset and Reproducibility Materials for a Comparative Evaluation of Large Language Models Answering Patient-Initiated Questions on Ulcerative Colitis and Acupuncture
+  summary_en: The record maps 33 standardized questions to 165 answers from five models and ratings from two evaluators. Rubrics and analysis scripts support comparisons of how reviewers scored the same responses.
+ds-acupoint-evidence-audit:
+  name_en: 'Loss of Point-Level Prescriptions From Primary Trials to Evidence Synthesis in Acupuncture: A Cross-Sectional Audit Anchored by a Negative Link-Prediction Benchmark (supplementary data and code)'
+  summary_en: The archive includes a 79-point subset, a 282-point co-occurrence network, five evaluation splits and textbook comparisons. Version 1.2 corrects the documentation. Links measure co-occurrence in literature.
+ds-evitcm-evidence-graph:
+  name_en: 'EviTCM dataset: an auditable evidence knowledge graph for traditional Chinese medicine target discovery'
+  summary_en: The metadata describes 151,530 nodes and 1,234,279 edges with evidence locators. Zenodo lists the files as embargoed until 30 September 2027. Recheck access before planning a download.
+ds-sciencedb-herbs-20:
+  name_en: Knowledge Graph of 20 Commonly Used Chinese Herbal Medicine
+  summary_en: This graph connects 20 commonly used Chinese medicines to functions, symptoms, patterns and diseases. The depositor invites applications for use. The registry lists a noncommercial license.

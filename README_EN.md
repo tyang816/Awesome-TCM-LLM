@@ -4,7 +4,7 @@
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?color=yellow)  ![Forks](https://img.shields.io/github/forks/tyang816/Awesome-TCM-LLM?color=blue&label=Fork) [![中文门户](https://img.shields.io/badge/中医资源-门户-blue)](https://tcmlm.cn/) [![Project](https://img.shields.io/badge/Project-tcmlm.cn-informational)](https://tcmlm.cn/)
 
-Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 229 datasets, 648 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
+Open TCM models, datasets, papers, and patents, plus a few related Chinese medical resources. Right now: 161 news items, 125 models, 201 surveys, 109 patents, 236 datasets, 648 method papers, 192 open courses, [101 expert references](wiki/Expert.md), and [519 TCM–AI supervisors](wiki/People.md). [PRs welcome](CONTRIBUTING.md).
 
 [Project page](https://tcmlm.cn/) · [Chinese catalog](https://tcmlm.cn/) · [Wiki](wiki/Home.md) · [Homepage](https://tyang816.github.io/)
 
@@ -364,9 +364,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 
 ## Datasets
 
-Full list of 229 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 236 datasets is on [Wiki · Datasets](wiki/Datasets.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (10) · Formula / extract databases (47) · Clinical structured / prescription sets (14) · General Chinese medical data (14) · East Asian traditional medicine (24) · Books / pretraining corpora (20) · Benchmarks (38) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (26) · Other (4)
+- **By category**: Curated lists (10) · Formula / extract databases (47) · Clinical structured / prescription sets (14) · General Chinese medical data (14) · East Asian traditional medicine (24) · Books / pretraining corpora (20) · Benchmarks (42) · Exam datasets (10) · Instruction / dialogue datasets (22) · Knowledge graphs (29) · Other (4)
 
 ## Learning Materials
 

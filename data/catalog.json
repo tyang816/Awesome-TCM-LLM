@@ -5352,7 +5352,7 @@
       "name": "TCM-MKG",
       "section": "知识图谱",
       "title_zh": "TCM-MKG 中医药多维知识图谱",
-      "summary_zh": "曾敬淇、贾晓斌公开的中医药多维知识图谱，连接术语、饮片和药性。配套论文用可解释图神经网络在 6080 首方上量化配伍，并用 215 首新冠相关方做了验证。",
+      "summary_zh": "TCM-MKG 汇集 30 多个来源，连接中医术语、饮片和药性。图谱可用于核对方剂关系。保留论文原有数据入口，另附 2026 年 10 月发布的版本，该版限非商业使用。",
       "tags": [
         "kg",
         "herbal",
@@ -5360,12 +5360,17 @@
       ],
       "links": {
         "数据": "https://zenodo.org/records/15395588",
-        "论文": "https://doi.org/10.1016/j.jpha.2025.101342"
+        "论文": "https://doi.org/10.1016/j.jpha.2025.101342",
+        "2026 版": "https://doi.org/10.5281/zenodo.23202835"
       },
       "type": "dataset",
       "year": 2025,
       "status": "published",
-      "verified_at": "2026-07-19"
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.23202835",
+      "access": "open",
+      "license_note": "cc-by-nc-4.0",
+      "concept_doi": "10.5281/zenodo.13763952"
     },
     {
       "id": "ds-chatmed-kg",
@@ -11383,16 +11388,23 @@
       "venue": "medRxiv",
       "section": "东亚传统医学",
       "title_zh": "医师修订的汉方问诊基准",
-      "summary_zh": "74个汉方问诊场景、310条对话级评分标准，由持证汉方医师修订",
+      "summary_zh": "日语汉方问诊评测包含 74 个场景和 310 条评分标准。参考回答由模型起草、医师修订，不宜当作医师独立答题基线。1.3.0 版代码可查，Zenodo 文件当前受限。",
       "tags": [
         "benchmark",
         "east-asian-tm"
       ],
       "links": {
-        "论文": "https://doi.org/10.64898/2026.10.07.26365005"
+        "论文": "https://doi.org/10.64898/2026.10.07.26365005",
+        "版本记录": "https://doi.org/10.5281/zenodo.23129442",
+        "评测代码": "https://github.com/medicalcloud/kampobench"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.23129442",
+      "version": "1.3.0",
+      "access": "restricted",
+      "license_note": "cc-by-4.0",
+      "concept_doi": "10.5281/zenodo.22899889"
     },
     {
       "id": "ds-acukg",
@@ -46841,6 +46853,182 @@
       "status": "published",
       "verified_at": "2026-12-26",
       "license_note": "ACL materials before 2016: CC BY-NC-SA 3.0. Check separately for underlying data."
+    },
+    {
+      "id": "ds-tcmtheoryeval",
+      "name": "TCMTheoryEval: A Benchmark Dataset for Evaluating Large Language Models on Six-Meridian Syndrome Differentiation",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "Zenodo",
+      "section": "评测基准",
+      "title_zh": "TCMTheoryEval 六经辨证评测",
+      "summary_zh": "面向大模型的六经辨证任务。1.0.0 版列出训练、验证、测试三组文件和编号对照表。登记页未提供样本量及划分方法，引用时需再核对。",
+      "tags": [
+        "benchmark",
+        "llm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.22660878"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.22660878",
+      "version": "1.0.0",
+      "access": "open",
+      "license_note": "cc-by-4.0",
+      "concept_doi": "10.5281/zenodo.22660877"
+    },
+    {
+      "id": "ds-tcmproof",
+      "name": "TCMProof: evaluated-sample data and code for \"Evidence or Assumption? Machine-Checkable Active Reasoning under Interpretation Uncertainty for Traditional Chinese Medicine Language-Model Agents",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "Zenodo",
+      "section": "评测基准",
+      "title_zh": "TCMProof 智能体推理评测与运行记录",
+      "summary_zh": "公开部分包含 120 组测试问题和 4 套系统的 480 条运行轨迹，记录智能体查询了什么、调用了哪些工具。题目由研究者构造，完整题库未公开。数据与文档采用 CC BY 4.0，代码为 MIT。",
+      "tags": [
+        "benchmark",
+        "agent",
+        "reasoning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23729476"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.23729476",
+      "version": "1.9.6",
+      "access": "open",
+      "license_note": "CC BY 4.0 (data) / MIT (code)",
+      "concept_doi": "10.5281/zenodo.23729475"
+    },
+    {
+      "id": "ds-zhiyuan-risk-eval",
+      "name": "Zhiyu'an educational benchmark for risk screening of Chinese herbal prescriptions in Yu Zheng: reference labels, predictions and analysis code",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "Zenodo",
+      "section": "评测基准",
+      "title_zh": "Zhiyu’an 中药处方风险筛查教学评测",
+      "summary_zh": "69 道题用于开发，96 道内部评测题和 76 道外部评测题用于计分。发布物含标签、模型预测和复核脚本，不含第三方题干。作者保留所有权利，仅供查验。",
+      "tags": [
+        "benchmark",
+        "safety",
+        "prescription",
+        "restricted-access"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.25556646"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.25556646",
+      "version": "1.0.0",
+      "access": "open",
+      "license_note": "All rights reserved. Public access for review and verification only.",
+      "concept_doi": "10.5281/zenodo.25556645"
+    },
+    {
+      "id": "ds-acupuncture-uc-llm-eval",
+      "name": "Dataset and Reproducibility Materials for a Comparative Evaluation of Large Language Models Answering Patient-Initiated Questions on Ulcerative Colitis and Acupuncture",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "Science Data Bank",
+      "section": "评测基准",
+      "title_zh": "针灸与溃疡性结肠炎咨询的五模型评分资料",
+      "summary_zh": "资料把 33 道标准化问题、五个模型的 165 条回答和两位评价者的评分对应起来，另附评分细则和统计脚本。适合研究同一回答在不同评分者之间的差异。",
+      "tags": [
+        "benchmark",
+        "evaluation",
+        "llm",
+        "acupuncture"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.014xy",
+        "发布页": "https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.57760/sciencedb.014xy",
+      "version": "V1",
+      "access": "open",
+      "license_note": "cc-by-4.0"
+    },
+    {
+      "id": "ds-acupoint-evidence-audit",
+      "name": "Loss of Point-Level Prescriptions From Primary Trials to Evidence Synthesis in Acupuncture: A Cross-Sectional Audit Anchored by a Negative Link-Prediction Benchmark (supplementary data and code)",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "Zenodo",
+      "section": "知识图谱",
+      "title_zh": "针灸文献中的穴位信息在综述中保留了多少",
+      "summary_zh": "资料包含 79 个穴位的子集和 282 个穴位的完整网络，附五次随机划分和与教材的对照结果。1.2 版更正了说明文档。图中连边表示文献共现，不能直接解释为疗效。",
+      "tags": [
+        "kg",
+        "acupuncture",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23833690"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.23833690",
+      "version": "1.2",
+      "access": "open",
+      "license_note": "CC BY 4.0 (data) / MIT (code)",
+      "concept_doi": "10.5281/zenodo.23640712"
+    },
+    {
+      "id": "ds-evitcm-evidence-graph",
+      "name": "EviTCM dataset: an auditable evidence knowledge graph for traditional Chinese medicine target discovery",
+      "type": "dataset",
+      "year": 2026,
+      "venue": "Zenodo",
+      "section": "知识图谱",
+      "title_zh": "EviTCM 可追溯证据的中医药知识图谱",
+      "summary_zh": "发布说明列出 151,530 个节点和 1,234,279 条关系，并为关联记录保留证据位置。Zenodo 将文件标为暂不开放，登记的解禁日期为 2027 年 9 月 30 日，届时仍需复核。",
+      "tags": [
+        "kg",
+        "evidence",
+        "restricted-access"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.25009493"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.5281/zenodo.25009493",
+      "version": "1.0.0",
+      "access": "embargoed",
+      "embargo_until": "2027-09-30",
+      "license_note": "cc-by-4.0",
+      "concept_doi": "10.5281/zenodo.25009492"
+    },
+    {
+      "id": "ds-sciencedb-herbs-20",
+      "name": "Knowledge Graph of 20 Commonly Used Chinese Herbal Medicine",
+      "type": "dataset",
+      "year": 2025,
+      "venue": "Science Data Bank",
+      "section": "知识图谱",
+      "title_zh": "20 味常用中药知识图谱",
+      "summary_zh": "中国中医科学院中医药信息所整理了中药、功效、症状、证候与疾病之间的关系。作者说明中提供申请使用的途径，登记许可含非商业限制。",
+      "tags": [
+        "kg",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.21294",
+        "发布页": "https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8"
+      },
+      "status": "published",
+      "verified_at": "2026-12-26",
+      "doi": "10.57760/sciencedb.21294",
+      "version": "V3",
+      "access": "check-provider",
+      "license_note": "cc-by-nc-4.0"
     }
   ]
 }
