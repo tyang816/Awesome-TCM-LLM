@@ -56,7 +56,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（55）
+## 附代码的研究（56）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -68,6 +68,7 @@
 | 2026 | LingLanMedBench（灵兰） | [代码](<https://github.com/TCMAI-BJTU/LingLan>) · [论文](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | Med-Bench-Arena | [代码](<https://github.com/pariskang/Med-Bench-Arena>) |
 | 2026 | MTCMB | [代码](<https://github.com/Wayyuanyuan/MTCMB>) · [论文](<https://doi.org/10.1038/s41597-026-07967-w>) |
+| 2026 | MFF-TDF 舌照与生理指标的多来源融合 | [代码](<https://github.com/MLDMXM2017/MFF-TDF>) · [论文](<https://doi.org/10.1016/j.jare.2025.10.003>) |
 | 2026 | 将韩医院电子病历转换到 OMOP CDM：方法与意义 | [代码](<https://github.com/ManYoungPark/KCDM_OMOP>) · [论文](<https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-026-03418-z>) |
 | 2026 | 11010tianyi/awesome-Traditional_Chinese_medicine | [代码](<https://github.com/11010tianyi/awesome-Traditional_Chinese_medicine>) |
 | 2026 | Able034/TCMSeek-Web-Frontend | [代码](<https://github.com/Able034/TCMSeek-Web-Frontend>) |

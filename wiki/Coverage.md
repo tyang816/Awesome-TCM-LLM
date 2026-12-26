@@ -17,8 +17,8 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 | [模型与产品 · Models](Models.md) | 135 | HF 目录 29 条，29 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 146 | 同族号 106 | 族号待查 40 |
 | [人物 · People](People.md) | 584 | 单列校方导师依据 191 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 735 | 附代码 55 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 214 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [论文与工具 · Studies and tools](Papers.md) | 767 | 附代码 56 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 221 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 192 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 125 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 

@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（51）
+## 舌像 · Tongue imaging（59）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -73,6 +73,7 @@
 | 2026 | 模型 | 舌照分类模型文件（somtamrich 发布） | [模型](<https://huggingface.co/somtamrich/tcm-tongue-classification-model>) |
 | 2026 | 模型 | 华佗视觉模型的舌图增量权重 | [模型](<https://huggingface.co/wwabc/tongue-diagnosis-lora>) |
 | 2026 | 研究 | Pan L 等 2026：舌苔代谢物用于胃癌诊断——大规模多中心前瞻性研究（Cell Reports Medicine） | [论文](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00612-9>) · [DOI](<https://doi.org/10.1016/j.xcrm.2026.103195>) |
+| 2026 | 研究 | MFF-TDF 舌照与生理指标的多来源融合 | [DOI](<https://doi.org/10.1016/j.jare.2025.10.003>) · [代码](<https://github.com/MLDMXM2017/MFF-TDF>) |
 | 2026 | 研究 | 用标签含义帮助模型同时识别多种舌象 | [DOI](<https://doi.org/10.1016/j.compbiolchem.2025.108735>) |
 | 2026 | 研究 | 用舌像研究放化疗期间的营养风险评分 | [DOI](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |
 | 2026 | 研究 | 舌像、面像和热成像加入专家经验后，分类结果怎样变化 | [DOI](<https://doi.org/10.2174/0113862073484389260528213445>) |
@@ -81,7 +82,9 @@
 | 2026 | 工具 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
 | 2025 | 数据 | 舌像分割和分类研究资料 | [DOI](<https://doi.org/10.5281/zenodo.15240589>) |
 | 2025 | 研究 | HPA-UNet 如何细化舌体边缘 | [DOI](<https://doi.org/10.1109/jbhi.2024.3446623>) |
+| 2025 | 研究 | 用跨模态注意力对齐舌照和文字描述 | [DOI](<https://doi.org/10.3389/fphys.2025.1580985>) |
 | 2025 | 研究 | SSC-Net 同时分割舌体和识别舌象标签 | [DOI](<https://doi.org/10.1177/20552076251343696>) |
+| 2025 | 研究 | GA-TongueNet 的复杂背景舌体分割 | [DOI](<https://doi.org/10.3389/fphys.2025.1617647>) |
 | 2025 | 研究 | 用对比学习提取舌像特征 | [DOI](<https://doi.org/10.1007/s13755-025-00365-3>) |
 | 2025 | 研究 | TococoNet 用卷积网络校正舌像偏色 | [DOI](<https://doi.org/10.3390/jimaging11110381>) |
 | 2025 | 研究 | 结合面部与舌像特征研究失眠程度 | [DOI](<https://doi.org/10.1177/20552076251393331>) |
@@ -92,11 +95,14 @@
 | 2024 | 研究 | RTC_TongueNet 在两套图像上的舌体分割对比 | [DOI](<https://doi.org/10.1177/20552076241242773>) |
 | 2024 | 研究 | 拍摄后如何自动检查舌像质量 | [DOI](<https://doi.org/10.3233/thc-248018>) |
 | 2024 | 研究 | 从 1,149 张舌像提取特征研究中医体质分类 | [DOI](<https://doi.org/10.3233/thc-240128>) |
+| 2024 | 研究 | S5Utis 不同拍摄条件下的舌体分割 | [DOI](<https://doi.org/10.3390/s24134046>) |
 | 2023 | 数据 | 食物染色和非染色舌苔对照图像 | [论文](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) · [DOI](<https://doi.org/10.57760/sciencedb.j00001.00822>) · [原站](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) |
 | 2023 | 数据 | TongueImage 复杂背景舌体分割资料 | [DOI](<https://doi.org/10.17632/ch5j8c8vg3.1>) · [数据](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) |
+| 2023 | 研究 | 舌诊设备技术评价应核对哪些信息 | [DOI](<https://doi.org/10.3969/j.issn.1671-7104.2023.01.016>) |
 | 2023 | 研究 | 日本汉方舌诊教学中的颜色判断测试 | [DOI](<https://doi.org/10.3389/fmedt.2023.1050909>) |
 | 2023 | 研究 | 舌体分割模型的比较与操作演示 | [DOI](<https://doi.org/10.3791/65140>) |
 | 2023 | 综述 | 从校色到辨证的舌像 AI 方法综述 | [DOI](<https://doi.org/10.1177/20552076231191044>) |
+| 2022 | 研究 | 裂纹舌图像的整体与局部特征分类 | [DOI](<https://doi.org/10.3233/thc-228026>) |
 | 2022 | 研究 | TongueCaps 用胶囊网络区分舌色 | [DOI](<https://doi.org/10.3390/diagnostics12030653>) |
 | 2022 | 研究 | 舌像和当天的血压记录怎样用于同一项预测任务 | [DOI](<https://doi.org/10.1155/2022/9372807>) |
 | 2022 | 研究 | 怎样在舌像上定位点刺并区分所在区域 | [DOI](<https://doi.org/10.1155/2022/5899975>) |
@@ -104,9 +110,11 @@
 | 2022 | 研究 | 用多任务学习评估舌像采集质量 | [DOI](<https://doi.org/10.3389/fphys.2022.966214>) |
 | 2022 | 工具 | 在安卓设备上识别舌体与提取特征 | [DOI](<https://doi.org/10.3390/diagnostics12102451>) |
 | 2022 | 研究 | 图像修复怎样影响舌质老嫩分类 | [DOI](<https://doi.org/10.1155/2022/6066640>) |
+| 2022 | 综述 | 自动舌诊图像处理的难点与研究方法 | [DOI](<https://doi.org/10.1615/critrevbiomedeng.2022044392>) |
 | 2021 | 研究 | LSM-SEC 用对称性和轮廓约束分割舌体 | [DOI](<https://doi.org/10.1155/2021/6370526>) |
 | 2021 | 研究 | 舌面瘀点的自动定位与识别 | [DOI](<https://doi.org/10.1109/embc46164.2021.9630066>) |
 | 2021 | 研究 | 日本舌诊教学图像库与在线练习系统 | [DOI](<https://doi.org/10.3389/fmedt.2021.760542>) |
+| 2021 | 综述 | 数字舌照分析的颜色、形态与纹理方法 | [DOI](<https://doi.org/10.1515/mr-2021-0018>) |
 | 2020 | 研究 | TISNet 的舌体分割与边缘误差评估 | [DOI](<https://doi.org/10.1155/2020/6029258>) |
 | 2020 | 研究 | 用属性分组识别样本不足的体质类别 | [DOI](<https://doi.org/10.1016/j.artmed.2020.101951>) |
 | 2020 | 研究 | TDCCN 分两步校正中医舌像颜色 | [论文](<https://www.mdpi.com/2076-3417/10/5/1784>) · [DOI](<https://doi.org/10.3390/app10051784>) |
@@ -120,7 +128,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 脉象 · Pulse signals（12）
+## 脉象 · Pulse signals（16）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -133,13 +141,17 @@
 | 2025 | 研究 | 神经信号和脉搏信号怎样帮助研究韩医辨证 | [DOI](<https://doi.org/10.1016/j.imr.2025.101257>) |
 | 2025 | 研究 | 怎样比较脉搏波形分组和医师判断 | [DOI](<https://doi.org/10.2147/jmdh.s551150>) |
 | 2024 | 研究 | 舌、面、脉和问卷信息在哪一步合并更合适 | [DOI](<https://doi.org/10.1007/s11655-022-3541-8>) |
+| 2024 | 研究 | 韩医比较脉诊的强度记录方案 | [DOI](<https://doi.org/10.3831/kpi.2024.27.1.21>) |
 | 2023 | 研究 | 中医病历的切诊描述怎样标注和抽取 | [论文](<https://aclanthology.org/2023.ccl-1.31/>) |
+| 2022 | 研究 | 从腕部脉搏声学信号提取分类特征 | [DOI](<https://doi.org/10.1016/j.cmpb.2021.106550>) |
+| 2021 | 研究 | 用图卷积融合多通道腕脉信号 | [DOI](<https://doi.org/10.1109/jbhi.2020.3045274>) |
+| 2021 | 研究 | 用光电容积描记信号辅助脉诊的仪器研究 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210126>) |
 | 2019 | 数据 | 舌象、声音与脉象联合体质辨识配套数据 | [论文](<https://doi.org/10.1016/j.eujim.2019.04.001>) · [DOI](<https://doi.org/10.17632/cxtph3tjsg.1>) · [数据](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) |
 | 2015 | 研究 | 用机器学习比较不同人群的脉搏波形 | [DOI](<https://doi.org/10.1155/2015/859192>) |
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（52）
+## 针灸 · Acupuncture（61）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -164,12 +176,14 @@
 | 2026 | 综述 | 针灸安全管理中的 AI 研究综述 | [DOI](<https://doi.org/10.3389/fmed.2026.1959255>) |
 | 2026 | 综述 | 孙岚等 2026：物理生物医学视域下针灸调控的科学基础 | [论文](<https://www.sciengine.com/doi/10.1360/CSB-2026-0936>) · [DOI](<https://doi.org/10.1360/CSB-2026-0936>) |
 | 2026 | 综述 | Tu et al. 2026: Publication growth and limited late-stage evidence in digital and intelligent acupuncture and moxibustion: a four-database systematic review | [论文](<https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1971781/full>) · [DOI](<https://doi.org/10.3389/fdgth.2026.1971781>) |
+| 2026 | 综述 | 人工智能如何参与针灸基础研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250131-k0002>) |
 | 2025 | 数据 | AcuGRL 穴位与疾病表型关系图 | [DOI](<https://doi.org/10.21227/k31k-0335>) · [原站](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) |
 | 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | 研究 | 艾灸机器人教学中的学生参与度调查 | [DOI](<https://doi.org/10.1186/s12909-025-06669-y>) |
 | 2025 | 研究 | 背部图像特征不明显时如何评估定位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3511128>) |
 | 2025 | 研究 | 腹部图像中的多任务定位研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240207-0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40097227/>) |
 | 2025 | 研究 | 用深度学习监测针具图像的研究 | [DOI](<https://doi.org/10.1186/s12906-025-04853-7>) |
+| 2025 | 研究 | 针灸脑影像研究中使用人工智能的注意事项 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241124-0001>) |
 | 2025 | 研究 | 针灸临床决策支持系统怎样评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241128-0007>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40670162/>) |
 | 2025 | 研究 | 比较五种 YOLOv11 模型的耳部关键点检测 | [DOI](<https://doi.org/10.3389/fphys.2025.1629238>) |
 | 2025 | 研究 | 用治疗前脑功能连接研究颈痛针灸反应 | [DOI](<https://doi.org/10.1080/07853890.2025.2548388>) |
@@ -177,6 +191,8 @@
 | 2025 | 研究 | 把骨度分寸约束用于背部穴位定位 | [DOI](<https://doi.org/10.3389/fphys.2025.1662104>) |
 | 2025 | 研究 | 基于三维动作采集的量化评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241209-0002>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40954048/>) |
 | 2025 | 研究 | 用时间序列模型研究针刺动作轨迹 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250117-0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40954051/>) |
+| 2025 | 研究 | 用深度相机和超声记录研究手法差异 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250117-0002>) |
+| 2025 | 研究 | 针灸研究学会人工智能与数字健康小组的建议文章 | [DOI](<https://doi.org/10.1177/27683605251389440>) |
 | 2025 | 研究 | 如何对齐红外和可见光图像中的穴位标注 | [DOI](<https://doi.org/10.3390/jimaging11110388>) |
 | 2025 | 综述 | 人工智能如何用于针灸操作教学 | [DOI](<https://doi.org/10.1016/j.imr.2025.101123>) |
 | 2025 | 综述 | 穴位自动定位研究如何构建数据和评价误差 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241002-k0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40369913/>) |
@@ -185,20 +201,25 @@
 | 2024 | 研究 | 皮肤电导信号能否区分穴位与非穴位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3378211>) |
 | 2024 | 研究 | 在二维手部照片中比较两种穴位定位网络 | [DOI](<https://doi.org/10.2174/0115734056315235240820080406>) |
 | 2024 | 研究 | 比较解剖标志与姿态估计两种图像定位方法 | [DOI](<https://doi.org/10.3389/fnbot.2024.1484038>) |
+| 2024 | 综述 | 中英文数据库中的针灸人工智能研究趋势 | [DOI](<https://doi.org/10.13703/j.0255-2930.20231128-k0007>) |
 | 2023 | 研究 | Effect of transcutaneous electrical acupoint stimulation on remifentanil dosage during craniotomy aneurysm clipping: a prospective, randomized controlled study | [DOI](<https://doi.org/10.1186/s12906-023-04297-x>) |
+| 2023 | 研究 | 基于 Web of Science 的针灸人工智能文献计量 | [DOI](<https://doi.org/10.3934/mbe.2023504>) |
 | 2023 | 研究 | 如何记录韩医门诊辨证与选穴的关系 | [DOI](<https://doi.org/10.1097/md.0000000000034316>) |
 | 2023 | 研究 | 背部定位怎样结合先验信息和图像特征 | [DOI](<https://doi.org/10.1002/cnm.3776>) |
 | 2023 | 研究 | 用双注意力网络研究手部图像定位 | [DOI](<https://doi.org/10.1364/boe.501663>) |
 | 2023 | 研究 | 结合视频与姿态传感器识别针刺动作 | [DOI](<https://doi.org/10.13702/j.1000-0607.20221145>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38146251/>) |
 | 2022 | 综述 | 人工智能与针灸交叉研究的早期综述 | [DOI](<https://doi.org/10.1186/s13020-022-00636-1>) |
 | 2021 | 研究 | 用视频时序特征研究动作识别 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210154>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/34190449/>) |
+| 2021 | 研究 | 结合深度学习和体表比例的机器人穴位定位 | [DOI](<https://doi.org/10.1109/embc46164.2021.9629761>) |
+| 2020 | 研究 | 针灸研究中的机器学习应用回顾 | [DOI](<https://doi.org/10.13703/j.0255-2930.20191026-0002>) |
+| 2020 | 综述 | 机器学习与针灸神经影像研究综述 | [DOI](<https://doi.org/10.1155/2020/8871712>) |
 | 2019 | 研究 | 从历史记录中学习症状与选穴的关系 | [DOI](<https://doi.org/10.1007/s11684-017-0582-z>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
 | 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
 
 <a name="catalog-topic-5"></a>
 
-## 安全评价 · Safety（50）
+## 安全评价 · Safety（51）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -245,6 +266,7 @@
 | 2019 | 综述 | 中药安全性研究：方法、应用与展望 | [DOI](<https://doi.org/10.1016/j.eng.2018.11.019>) |
 | 2018 | 研究 | 配伍禁忌药对的监督学习框架 | [DOI](<https://doi.org/10.1145/3269206.3269241>) |
 | 2018 | 研究 | 中药不良反应信号的决策树分类 | [DOI](<https://doi.org/10.1186/s12911-018-0599-5>) |
+| 2017 | 研究 | OCMR 如何组织风湿病相关中药研究资料 | [DOI](<https://doi.org/10.1186/s12918-017-0510-5>) |
 | 2017 | 研究 | 妊娠禁忌中药概述 | [DOI](<https://doi.org/10.5772/67066>) |
 | 2016 | 研究 | 附子毒性成分指数 | [DOI](<https://doi.org/10.3389/fphar.2016.00164>) |
 | 2015 | 研究 | 含反药的附子处方关联规则 | [DOI](<https://doi.org/10.4268/cjcmm20150639>) |

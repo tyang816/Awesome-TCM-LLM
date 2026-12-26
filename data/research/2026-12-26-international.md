@@ -115,3 +115,62 @@ Japanese, Korean and English patent searches. Family membership follows the repr
 | `person-chiba-masahiko-nezu` | 根津雅彦 | [团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html) |
 | `person-han-zitian` | 韩子天 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
 | `person-li-ting-must` | 李婷 | [中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) |
+
+## 医学文献与综述 · Indexed research and reviews
+
+在 Europe PMC 检索 MED 题录，按 PMID 合并后 724 条。以 DOI、PMID、英文题名和已有别名作初筛。对 54 篇候选查阅核心记录，选入下表 39 篇。中文传统戏曲的多模态评测、与医学无关的同名缩写和只在背景提到中医的研究不能按标题检索量直接计入。
+
+| 检索主题 | 返回位置数 |
+| --- | ---: |
+| 中医药与 AI、语言模型、深度学习、知识图谱 | 246 |
+| 脉诊与舌图 | 119 |
+| 针灸、机器学习、视觉和机器人 | 84 |
+| 日韩、越南、藏医等传统医学与计算方法 | 135 |
+| 数据集、基准、语料、术语本体 | 133 |
+| 检索增强与大语言模型 | 56 |
+
+卷期年份与首次发表年份不同时单列。Crossref 本轮请求遇到限流，未完成第二来源的出版变更复核。对照 Europe PMC 的文献类型与可见更正信息，不能据此断言不存在撤稿或更正。对无摘要的学会建议仅作题录提示。MFF-TDF 与同规模队列建立关联，未新增数据集计数。代码标签和原始数据授权分开判断。
+
+PubMed identifiers, DOIs and normalised titles were compared against the bilingual catalogue. Index counts overlap. A second update and retraction audit remains open. No manuscripts or full datasets are archived here.
+
+| 目录 ID | 出版年 | 研究内容 | 题录 |
+| --- | --- | --- | --- |
+| `paper-pmid-38573944` | 2024 | ChatGPT 在中医临床医学硕士入学考试中的表现 | [PMID](https://pubmed.ncbi.nlm.nih.gov/38573944/) · [DOI](https://doi.org/10.1371/journal.pone.0301702) |
+| `paper-pmid-36321178` | 2022 | 中医领域本体的建设现状与概念分歧 | [PMID](https://pubmed.ncbi.nlm.nih.gov/36321178/) · [DOI](https://doi.org/10.24920/004151) |
+| `paper-pmid-39238154` | 2024 | 将中西医结合临床指南组织成可计算的知识 | [PMID](https://pubmed.ncbi.nlm.nih.gov/39238154/) · [DOI](https://doi.org/10.1111/jebm.12639) |
+| `paper-pmid-40328309` | 2024 | ISPO 症状表型本体与跨来源术语对齐 | [PMID](https://pubmed.ncbi.nlm.nih.gov/40328309/) · [DOI](https://doi.org/10.1055/a-2576-1847) |
+| `paper-pmid-34603473` | 2021 | TCDO 中药本体与语义标注系统 | [PMID](https://pubmed.ncbi.nlm.nih.gov/34603473/) · [DOI](https://doi.org/10.1155/2021/6637810) |
+| `paper-pmid-35083328` | 2022 | 中医电子病历中的临床知识编码 | [PMID](https://pubmed.ncbi.nlm.nih.gov/35083328/) · [DOI](https://doi.org/10.1155/2022/2503779) |
+| `paper-pmid-34413968` | 2021 | TCMNER 字符级中医实体识别和标注集 | [PMID](https://pubmed.ncbi.nlm.nih.gov/34413968/) · [DOI](https://doi.org/10.1155/2021/3544281) |
+| `paper-pmid-23533534` | 2013 | 早期本体推理与中医辅助问答系统 | [PMID](https://pubmed.ncbi.nlm.nih.gov/23533534/) · [DOI](https://doi.org/10.1155/2013/317803) |
+| `paper-pmid-29322929` | 2017 | OCMR 如何组织风湿病相关中药研究资料 | [PMID](https://pubmed.ncbi.nlm.nih.gov/29322929/) · [DOI](https://doi.org/10.1186/s12918-017-0510-5) |
+| `paper-pmid-18585095` | 2008 | 中医网络本体的局部更新与复用 | [PMID](https://pubmed.ncbi.nlm.nih.gov/18585095/) · [DOI](https://doi.org/10.1016/j.jbi.2008.05.008) |
+| `paper-pmid-20647520` | 2010 | 传统韩医药材本体的早期设计 | [PMID](https://pubmed.ncbi.nlm.nih.gov/20647520/) · [DOI](https://doi.org/10.1093/bioinformatics/btq424) |
+| `paper-pmid-36142090` | 2022 | 四象体质问卷的机器学习选题研究 | [PMID](https://pubmed.ncbi.nlm.nih.gov/36142090/) · [DOI](https://doi.org/10.3390/ijerph191811820) |
+| `paper-pmid-40342857` | 2025 | 用跨模态注意力对齐舌照和文字描述 | [PMID](https://pubmed.ncbi.nlm.nih.gov/40342857/) · [DOI](https://doi.org/10.3389/fphys.2025.1580985) |
+| `paper-pmid-40630393` | 2025 | GA-TongueNet 的复杂背景舌体分割 | [PMID](https://pubmed.ncbi.nlm.nih.gov/40630393/) · [DOI](https://doi.org/10.3389/fphys.2025.1617647) |
+| `paper-pmid-38560340` | 2024 | 韩医比较脉诊的强度记录方案 | [PMID](https://pubmed.ncbi.nlm.nih.gov/38560340/) · [DOI](https://doi.org/10.3831/kpi.2024.27.1.21) |
+| `paper-pmid-39000825` | 2024 | S5Utis 不同拍摄条件下的舌体分割 | [PMID](https://pubmed.ncbi.nlm.nih.gov/39000825/) · [DOI](https://doi.org/10.3390/s24134046) |
+| `paper-pmid-41047021` | 2026 | MFF-TDF 舌照与生理指标的多来源融合 | [PMID](https://pubmed.ncbi.nlm.nih.gov/41047021/) · [DOI](https://doi.org/10.1016/j.jare.2025.10.003) |
+| `survey-pmid-37724302` | 2021 | 数字舌照分析的颜色、形态与纹理方法 | [PMID](https://pubmed.ncbi.nlm.nih.gov/37724302/) · [DOI](https://doi.org/10.1515/mr-2021-0018) |
+| `paper-pmid-36752014` | 2023 | 舌诊设备技术评价应核对哪些信息 | [PMID](https://pubmed.ncbi.nlm.nih.gov/36752014/) · [DOI](https://doi.org/10.3969/j.issn.1671-7104.2023.01.016) |
+| `paper-pmid-35124604` | 2022 | 裂纹舌图像的整体与局部特征分类 | [PMID](https://pubmed.ncbi.nlm.nih.gov/35124604/) · [DOI](https://doi.org/10.3233/thc-228026) |
+| `paper-pmid-33326391` | 2021 | 用图卷积融合多通道腕脉信号 | [PMID](https://pubmed.ncbi.nlm.nih.gov/33326391/) · [DOI](https://doi.org/10.1109/jbhi.2020.3045274) |
+| `paper-pmid-34861617` | 2022 | 从腕部脉搏声学信号提取分类特征 | [PMID](https://pubmed.ncbi.nlm.nih.gov/34861617/) · [DOI](https://doi.org/10.1016/j.cmpb.2021.106550) |
+| `paper-pmid-34190451` | 2021 | 用光电容积描记信号辅助脉诊的仪器研究 | [PMID](https://pubmed.ncbi.nlm.nih.gov/34190451/) · [DOI](https://doi.org/10.13702/j.1000-0607.20210126) |
+| `survey-pmid-35997110` | 2022 | 自动舌诊图像处理的难点与研究方法 | [PMID](https://pubmed.ncbi.nlm.nih.gov/35997110/) · [DOI](https://doi.org/10.1615/critrevbiomedeng.2022044392) |
+| `paper-pmid-41182266` | 2025 | 针灸研究学会人工智能与数字健康小组的建议文章 | [PMID](https://pubmed.ncbi.nlm.nih.gov/41182266/) · [DOI](https://doi.org/10.1177/27683605251389440) |
+| `survey-pmid-41558714` | 2026 | 人工智能如何参与针灸基础研究 | [PMID](https://pubmed.ncbi.nlm.nih.gov/41558714/) · [DOI](https://doi.org/10.13703/j.0255-2930.20250131-k0002) |
+| `paper-pmid-41074510` | 2025 | 用深度相机和超声记录研究手法差异 | [PMID](https://pubmed.ncbi.nlm.nih.gov/41074510/) · [DOI](https://doi.org/10.13703/j.0255-2930.20250117-0002) |
+| `paper-pmid-40229151` | 2025 | 针灸脑影像研究中使用人工智能的注意事项 | [PMID](https://pubmed.ncbi.nlm.nih.gov/40229151/) · [DOI](https://doi.org/10.13703/j.0255-2930.20241124-0001) |
+| `survey-pmid-39111799` | 2024 | 中英文数据库中的针灸人工智能研究趋势 | [PMID](https://pubmed.ncbi.nlm.nih.gov/39111799/) · [DOI](https://doi.org/10.13703/j.0255-2930.20231128-k0007) |
+| `paper-pmid-37322986` | 2023 | 基于 Web of Science 的针灸人工智能文献计量 | [PMID](https://pubmed.ncbi.nlm.nih.gov/37322986/) · [DOI](https://doi.org/10.3934/mbe.2023504) |
+| `paper-pmid-33415886` | 2020 | 针灸研究中的机器学习应用回顾 | [PMID](https://pubmed.ncbi.nlm.nih.gov/33415886/) · [DOI](https://doi.org/10.13703/j.0255-2930.20191026-0002) |
+| `paper-pmid-34891785` | 2021 | 结合深度学习和体表比例的机器人穴位定位 | [PMID](https://pubmed.ncbi.nlm.nih.gov/34891785/) · [DOI](https://doi.org/10.1109/embc46164.2021.9629761) |
+| `survey-pmid-32908491` | 2020 | 机器学习与针灸神经影像研究综述 | [PMID](https://pubmed.ncbi.nlm.nih.gov/32908491/) · [DOI](https://doi.org/10.1155/2020/8871712) |
+| `survey-pmid-40491254` | 2025 | 中医药研究和产业中的人工智能应用 | [PMID](https://pubmed.ncbi.nlm.nih.gov/40491254/) · [DOI](https://doi.org/10.1111/bcpt.70066) |
+| `paper-pmid-42982505` | 2026 | 中医护理人员如何看待人工智能 | [PMID](https://pubmed.ncbi.nlm.nih.gov/42982505/) · [DOI](https://doi.org/10.1155/jonm/6814652) |
+| `paper-pmid-41626222` | 2026 | 预测老年人体质类别及随时间的变化 | [PMID](https://pubmed.ncbi.nlm.nih.gov/41626222/) · [DOI](https://doi.org/10.3389/fmed.2026.1698576) |
+| `survey-pmid-38464717` | 2024 | 人工智能与中医药产业现代化综述 | [PMID](https://pubmed.ncbi.nlm.nih.gov/38464717/) · [DOI](https://doi.org/10.3389/fphar.2024.1181183) |
+| `paper-pmid-38274445` | 2023 | 人工智能时代中医师的角色与挑战 | [PMID](https://pubmed.ncbi.nlm.nih.gov/38274445/) · [DOI](https://doi.org/10.3389/fmed.2023.1336175) |
+| `paper-pmid-40120454` | 2025 | 用高光谱与质谱数据判别西洋参产地 | [PMID](https://pubmed.ncbi.nlm.nih.gov/40120454/) · [DOI](https://doi.org/10.1016/j.saa.2025.126066) |

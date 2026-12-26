@@ -7452,7 +7452,7 @@ paper-pmid-16355442:
   summary_en: The authors extract colour and texture measurements from three groups of digital images and select features for classification. The 2005 study illustrates an earlier approach to quantitative image analysis.
 ds-tongue-fld:
   name_en: Tongue-FLD cohort and classification projects
-  summary_en: The repositories describe the same cohort of 5,717 examples in three groups of 3,690, 1,512 and 515. Both address class imbalance. Access to images and terms remain unverified. The year reflects this review.
+  summary_en: The project describes groups of 3,690, 1,512 and 515 examples. The MFF-TDF paper points to a separate project. The cohorts overlap in description. Avoid summing their sizes. File identity and reuse terms remain unverified.
 tongue-phenotyping-pipeline:
   name_en: Digital tongue phenotyping scripts
   summary_en: Visual analysis code and dependency list. The project mentions a study with 6,719 images. Only the software is indexed here. Dataset provenance and model availability need independent checks. The year records this review.
@@ -7761,3 +7761,120 @@ person-chiba-masahiko-nezu:
   summary_en: The department biography documents work in haematological oncology and the transition to Kampo care.
   orgs_en:
   - Department of Japanese Oriental Medicine, Chiba University
+paper-pmid-38573944:
+  name_en: Performance of ChatGPT on Chinese Master's Degree Entrance Examination in Clinical Medicine
+  summary_en: The authors selected 330 single- and multiple-choice questions from two exam years and excluded figures and tables. The study measures text exam performance.
+paper-pmid-36321178:
+  name_en: 'Traditional Chinese Medicine (TCM) Domain Ontology: Current Status and Rethinking for the Future Development'
+  summary_en: Discusses conceptual differences between medical traditions and proposes shared formal representations and peer review for terminology projects.
+paper-pmid-39238154:
+  name_en: Ontology of clinical practice guidelines for Integrated Traditional Chinese and Western Medicine
+  summary_en: A modular guideline ontology describes 152 classes, 90 object properties and 114 data properties. It provides an example of representing conditions and recommendations from documents.
+paper-pmid-40328309:
+  name_en: 'ISPO: An Integrated Ontology of Symptom Phenotypes for Semantic Integration of Traditional Chinese Medical Data'
+  summary_en: The team draws on 21 textbooks and 78,696 inpatient records to align symptom concepts across vocabularies. Access to underlying clinical records is separate.
+paper-pmid-34603473:
+  name_en: 'TCDO: A Community-Based Ontology for Integrative Representation and Analysis of Traditional Chinese Drugs and Their Properties'
+  summary_en: The work connects a medicinal substance ontology to a web annotation system. Readers can compare the vocabulary definitions with their use in annotation.
+paper-pmid-35083328:
+  name_en: The Construction Model of the TCM Clinical Knowledge Coding Database Based on Knowledge Organization
+  summary_en: The study organises extracted records into diagnostic, care process and evaluation fields. It provides a database design example for comparing clinical record structures.
+paper-pmid-34413968:
+  name_en: 'TCMNER and PubMed: A Novel Chinese Character-Level-Based Model and a Dataset for TCM Named Entity Recognition'
+  summary_en: The team defines five entity categories with practitioners and annotates publications and clinical records. Compare these text sources separately when evaluating entity recognition.
+paper-pmid-23533534:
+  name_en: Ontology-oriented diagnostic system for traditional Chinese medicine based on relation refinement
+  summary_en: The system connects symptom information to an ontology through fuzzy relations. The reported evaluation uses just 12 cases, a central limitation for interpreting agreement.
+paper-pmid-29322929:
+  name_en: Ontology-based systematic representation and analysis of traditional Chinese drugs against rheumatism
+  summary_en: OCMR uses 26 medicines to demonstrate structured representation of materials, studies and adverse event information. The provenance of individual relations remains important.
+paper-pmid-18585095:
+  name_en: Dynamic sub-ontology evolution for traditional Chinese medicine web ontology
+  summary_en: A 2008 study examines how to select and update reusable portions of a large ontology. It is relevant to the history of context selection in retrieval.
+paper-pmid-20647520:
+  name_en: Ontology for medicinal materials based on traditional Korean medicine
+  summary_en: An early Korean medicine ontology connects scientific names, plant parts and traditional terms. The legacy file address needs a separate availability check.
+paper-pmid-36142090:
+  name_en: Machine Learning Applications for the Development of a Questionnaire to Identify Sasang Constitution Typology
+  summary_en: The study groups 47 selected questionnaire items into six clusters using similarity measures. It addresses redundancy and survey design in Sasang constitutional medicine.
+paper-pmid-40342857:
+  name_en: 'Cross-modal attention model integrating tongue images and descriptions: a novel intelligent TCM approach for pathological organ diagnosis'
+  summary_en: Image and text encoders are connected by cross-modal attention. Check whether descriptions reveal class labels and how examples were split for testing.
+paper-pmid-40630393:
+  name_en: 'GA-TongueNet: tongue image segmentation network using innovative DiFP and MDi for stable generalization ability'
+  summary_en: GA-TongueNet targets tongue boundaries under complex background conditions. The comparisons use segmentation metrics across convolutional and Transformer models.
+paper-pmid-38560340:
+  name_en: Suggestion for Objective Evaluation of Comparative Pulse Diagnosis
+  summary_en: The authors propose recording perceived pulse strength on a chart for training and comparison. This is observer documentation distinct from continuous sensor measurements.
+paper-pmid-39000825:
+  name_en: 'S5Utis: Structured State-Space Sequence SegNeXt UNet-like Tongue Image Segmentation in Traditional Chinese Medicine'
+  summary_en: The architecture combines texture and semantic features and is evaluated on images captured by patients and clinicians. It addresses variation in real-world acquisition.
+paper-pmid-41047021:
+  name_en: Accurate fatty liver disease diagnosis with a multi-source feature fusion model on the segmented tongue image dataset
+  summary_en: The study combines photographs and physiological indicators for 5,717 samples. Its MFF-TDF code is linked. Check file versions before combining with the similarly described Tongue-FLD releases.
+survey-pmid-37724302:
+  name_en: Digital tongue image analyses for health assessment
+  summary_en: This review discusses colour, shape and texture in digital tongue analysis. It offers a starting point for tracing features used in later classification studies.
+paper-pmid-36752014:
+  name_en: '[Discussion on Technical Evaluation of Tongue Diagnosis Equipment of Traditional Chinese Medicine]'
+  summary_en: The discussion covers device description, performance parameters, image processing, intended use and clinical evaluation. It distinguishes algorithm metrics from device assessment.
+paper-pmid-35124604:
+  name_en: Classification of fissured tongue images using deep neural networks
+  summary_en: The classifier combines full tongue images and local fissure regions. The paper helps trace region selection, feature extraction and fusion.
+paper-pmid-33326391:
+  name_en: Graph Based Multichannel Feature Fusion for Wrist Pulse Diagnosis
+  summary_en: Multiple wrist channels are transformed into features and connected in a graph per participant. The study applies graph convolutions to these representations.
+paper-pmid-34861617:
+  name_en: Wrist pulse diagnosis of stable coronary heart disease based on acoustics waveforms
+  summary_en: The study compares acoustic pulse recordings across a study group and controls. It examines positions, measurement levels, time and frequency features and entropy.
+paper-pmid-34190451:
+  name_en: '[A novel PPG pulse diagnosis instrument which can be used to assist the application of acupuncture and moxibustion]'
+  summary_en: The study examines photoplethysmographic pulse acquisition. Compare sensor type and recording conditions before relating these signals to pressure-based measurements.
+survey-pmid-35997110:
+  name_en: 'Challenges and Solutions in Automated Tongue Diagnosis Techniques: A Review'
+  summary_en: The review discusses image processing for accessible capture devices and limitations of automated tongue analysis under different conditions.
+paper-pmid-41182266:
+  name_en: 'Artificial Intelligence in Acupuncture: Recommendations from the Society for Acupuncture Research Special Interest Group Artificial Intelligence and Digital Health'
+  summary_en: The journal record identifies the special interest group and DOI. No abstract was available in the retrieved index. Consult the article for individual recommendations.
+survey-pmid-41558714:
+  name_en: '[Application prospect of artificial intelligence in basic research of acupuncture and moxibustion]'
+  summary_en: This review organises AI methods by research stage, including literature work and experimental analysis. The online and issue years differ.
+paper-pmid-41074510:
+  name_en: '[An interpretable machine learning modeling method for the effect of manual acupuncture manipulations on subcutaneous muscle tissue]'
+  summary_en: Depth-camera hand motion and ultrasound observations are paired and transformed into interpretable features. The study illustrates synchronised measurements across devices.
+paper-pmid-40229151:
+  name_en: '[Application and considerations of artificial intelligence and neuroimaging in the study of brain effect mechanisms of acupuncture and moxibustion]'
+  summary_en: The paper discusses AI in structural, functional and metabolic imaging research. Compare the input modality and question addressed by each study.
+survey-pmid-39111799:
+  name_en: '[Research status and prospect of the application of artificial intelligence in the acupuncture and moxibustion field based on bibliometric]'
+  summary_en: The review searches CNKI, Wanfang, VIP, PubMed and Web of Science through 17 September 2023. Its coverage can be compared with single-index studies.
+paper-pmid-37322986:
+  name_en: 'Artificial intelligence in acupuncture: A bibliometric study'
+  summary_en: Maps countries, institutions, co-authorship and co-citation using Web of Science. Co-authorship alone does not establish academic supervision.
+paper-pmid-33415886:
+  name_en: '[Progress and prospect of machine learning in research of acupuncture and moxibustion]'
+  summary_en: A 2020 overview of machine learning in acupoint specificity and manipulation research. It provides a historical reference for subsequent method changes.
+paper-pmid-34891785:
+  name_en: A Combined Deep Learning and Anatomical Inch Measurement Approach to Robotic Acupuncture Points Positioning
+  summary_en: The paper combines image-based localisation with anatomical proportions for robotic positioning. It addresses repeatability and landmark location.
+survey-pmid-32908491:
+  name_en: 'Machine Learning in Neuroimaging: A New Approach to Understand Acupuncture for Neuroplasticity'
+  summary_en: Reviews the use of machine learning to analyse neuroimaging in acupuncture and neuroplasticity research.
+survey-pmid-40491254:
+  name_en: Application of Artificial Intelligence in the Development of Traditional Chinese Medicine
+  summary_en: Surveys AI applications in quality assessment, research and production. It provides pointers to individual studies and tools.
+paper-pmid-42982505:
+  name_en: 'Latent Profiles of Attitudes Toward Artificial Intelligence Applications Among Traditional Chinese Medicine Nurses and Associated Factors: A Multicenter Cross-Sectional Study'
+  summary_en: A survey of 590 TCM nurses at three hospitals and 30 community centres in southern China groups respondents by attitudes to AI applications.
+paper-pmid-41626222:
+  name_en: 'Application of machine learning methods in prediction of the body constitution types and transformation trends of traditional Chinese medicine: from the datasets of questionnaire survey on elderly people in Southwest China'
+  summary_en: The authors report 54,990 records for development and 2,181 for external validation. They distinguish classification from change over time. Records need not be unique participants.
+survey-pmid-38464717:
+  name_en: 'Integrating artificial intelligence into the modernization of traditional Chinese medicine industry: a review'
+  summary_en: Reviews AI applications and limitations across the Chinese medicine industry. Use it to locate primary studies and inspect how they evaluate their systems.
+paper-pmid-38274445:
+  name_en: Opportunities and challenges of traditional Chinese medicine doctors in the era of artificial intelligence
+  summary_en: A perspective on practitioners’ roles in information processing, interdisciplinary work and AI-assisted practice. This is a discussion article.
+paper-pmid-40120454:
+  name_en: 'Precise classification of traditional Chinese medicine sources using intelligent fusion of hyperspectral imaging-mass spectrometry data combined with machine learning: A case study of American ginseng'
+  summary_en: The study combines hyperspectral and mass spectrometry information for origin classification of American ginseng. It examines which wavelengths contribute to the predictions.
