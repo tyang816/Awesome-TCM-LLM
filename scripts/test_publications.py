@@ -6,6 +6,31 @@ import build_readme
 from validate_catalog import validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
 
 
+class PatentLinkTests(unittest.TestCase):
+    def setUp(self):
+        self.url = "https://patents.google.com/patent/CN12345A/zh"
+        self.record = dict(id="wo", venue="WO12345A1", links={"CN": self.url},
+                           patent_family_id="100", family_members=[dict(publication="CN12345A", source=self.url)])
+
+    def check(self, *records):
+        from validate_catalog import validate_patent_links
+        errors = []
+        validate_patent_links(list(records), errors)
+        return errors
+
+    def test_member_in_legacy_links_and_structured_fields_counts_once(self):
+        self.assertFalse(self.check(self.record))
+        self.assertEqual(build_readme.patent_publications(self.record), {"WO12345A1", "CN12345A"})
+
+    def test_member_must_not_reappear_as_a_primary_publication(self):
+        self.assertTrue(self.check(self.record, dict(id="cn", venue="CN12345A")))
+
+    def test_incorrect_link_or_unknown_family(self):
+        self.assertTrue(self.check(dict(self.record, patent_family_id=None)))
+        self.assertTrue(self.check(dict(self.record, links={})))
+        self.assertTrue(self.check(dict(self.record, family_members=self.record["family_members"] * 2)))
+
+
 class TranscriptionIndexTests(unittest.TestCase):
     def test_each_edition_once_with_stable_navigation(self):
         entry = dict(id="one", type="dataset", name="Book", links={"DOI": "https://doi.org/10.1234/book"},
@@ -170,6 +195,20 @@ class QuickFindTests(unittest.TestCase):
         self.assertEqual(len(groups[0]), 1)
         self.assertIn("4B-SFT", build_readme.quick_table(groups[0], 0)[2])
         self.assertIn("4B-SFT", build_readme.compact_model_links(model, "en"))
+
+    def test_medchatzh_opens_both_research_task_guides(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        paper = next(e for e in json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))["items"]
+                     if e["id"] == "medchatzh")
+        for lang, filename, heading in [("zh", "README.md", "## 从研究任务入手"),
+                                        ("en", "README_EN.md", "## Start with a research task")]:
+            page = (root / filename).read_text(encoding="utf-8")
+            first = page.split(heading, 1)[1].strip().split("\n### ", 1)[0]
+            self.assertIn(f"[{paper['paper_title']}](https://doi.org/10.1016/j.compbiomed.2024.108290)", first)
+            for key in ("PubMed", "代码", "数据集", "模型"):
+                self.assertIn(paper["links"][key], first)
 
     def test_consultation_paper_links_the_article_before_its_resources(self):
         links = {key: f"https://example.org/{i}" for i, key in

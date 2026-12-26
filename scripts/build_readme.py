@@ -2383,12 +2383,29 @@ def build_wiki_surveys(buckets: dict[str, list[dict]]) -> str:
     return render_catalog_page(lines)
 
 
+def patent_publications(item: dict) -> set[str]:
+    """Include legacy links even when no structured list was supplied."""
+    numbers = {item["venue"]} if item.get("venue") else set()
+    for url in (item.get("links") or {}).values():
+        match = re.match(r"https://patents\.google\.com/patent/([A-Z]{2}[A-Z]?\d+[A-Z]\d?)(?:[/?#]|$)", url)
+        if match:
+            numbers.add(match[1])
+    return numbers
+
+
 def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
     patents = buckets.get("patent") or []
     by_office = defaultdict(int)
     for item in patents:
         by_office[item['venue'][:2]] += 1
     counts = " · ".join(f"{k} {v}" for k, v in sorted(by_office.items(), key=lambda pair: (-pair[1], pair[0])))
+    linked = defaultdict(int)
+    publications = set()
+    for item in patents:
+        publications.update(patent_publications(item))
+    for number in publications:
+        linked[number[:2]] += 1
+    coverage = " · ".join(f"{k} {v}" for k, v in sorted(linked.items(), key=lambda pair: (-pair[1], pair[0])))
     checked = sum(bool(x.get("patent_family_id")) for x in patents)
     lines = [
         "# 专利",
@@ -2396,6 +2413,10 @@ def build_wiki_patents(buckets: dict[str, list[dict]]) -> str:
         f"共 {len(patents)} 条题录，按主文献的公开或公告年份排列。已核对 {checked} 条的同族编号，另有 {len(patents) - checked} 条待核对。",
         "",
         f"按主文献编号统计　{counts}",
+        "",
+        f"含同族链接可查到 {len(publications)} 个不同的文献号　{coverage}",
+        "",
+        "Publication numbers include linked family members. Search for a publication or family ID below. Each family counts once in the catalogue.",
         "",
         "在本页查找公开号或族号即可定位。同族链接不另计条数。WO 为国际公布。题录不代表专利有效或技术已经过临床验证。",
         "",

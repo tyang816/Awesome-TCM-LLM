@@ -96,6 +96,22 @@
           "type": "string",
           "minLength": 1
         },
+        "family_members": {
+          "description": "Other publications in the same patent family, with individual dates and source links.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["publication", "application_number", "date", "source"],
+            "properties": {
+              "publication": {"type": "string", "pattern": "^[A-Z]{2}[A-Z]?[0-9]+[A-Z][0-9]?$"},
+              "application_number": {"type": "string", "minLength": 1},
+              "date": {"type": "string", "format": "date"},
+              "source": {"type": "string", "format": "uri"}
+            }
+          }
+        },
         "same_dataset_as": {
           "description": "Retained deposit ID with the same concept DOI as another listed dataset",
           "type": "string",

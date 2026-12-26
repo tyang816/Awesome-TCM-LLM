@@ -134,6 +134,27 @@ def dataset_alias_matches(item: dict, target: dict | None) -> bool:
                 and all(type(n) is int and n > 0 for n in split.values()))
 
 
+def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
+    """A publication can appear under only one record, including cross-border variants."""
+    owners = {}
+    for item in patents:
+        key = item["id"]
+        for number in sorted(build_readme.patent_publications(item)):
+            owner = owners.setdefault(number, key)
+            if owner != key:
+                errors.append(f"{key}: patent {number} already listed under {owner}")
+        seen = {item.get("venue")}
+        for other in item.get("family_members", []):
+            number = other.get("publication", "")
+            source = other.get("source", "")
+            if not item.get("patent_family_id") or number in seen:
+                errors.append(f"{key}: missing family ID or duplicate member {number}")
+            if (source not in item.get("links", {}).values()
+                    or not source.startswith(f"https://patents.google.com/patent/{number}/")):
+                errors.append(f"{key}: verify the source for family member {number}")
+            seen.add(number)
+
+
 def validate_related_ids(items: list[dict], errors: list[str]) -> None:
     """A public cross-reference must point to a distinct, public, canonical record."""
     active = build_readme.published(items)
@@ -311,6 +332,7 @@ def main() -> int:
         errors.append("orphan English localization: " + ", ".join(orphan_i18n))
 
     patents = [x for x in items if x.get("type") == "patent" and x.get("status") == "published"]
+    validate_patent_links(patents, errors)
     for field in ("venue", "patent_family_id"):
         numbers = Counter(x.get(field) for x in patents if x.get(field))
         for value, count in numbers.items():

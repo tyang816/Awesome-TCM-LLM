@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tcmlm.cn/
-  updated_at: '2026-12-26'
+  updated_at: '2026-12-27'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -7917,7 +7917,7 @@ items:
   year: 2025
   date: 2025.02.07
   venue: CN119092157B
-  summary_zh: 在 Baichuan2-7B-Chat 上做中药问答。2025年2月7日授权。
+  summary_zh: 把书籍、网络资料和中药数据集整理成不同问答任务，用 Baichuan2-7B-Chat 训练后分场景评估。可对照中国授权文本及美国申请公开文本。
   orgs:
   - 浙江大学
   - 长三角智慧绿洲创新中心
@@ -7925,10 +7925,26 @@ items:
   - patent
   links:
     专利: https://patents.google.com/patent/CN119092157B/zh
+    CN119092157A: https://patents.google.com/patent/CN119092157A/zh
+    US20260134231A1: https://patents.google.com/patent/US20260134231A1/en
   status: published
-  verified_at: '2026-10-25'
+  verified_at: '2026-12-27'
   patent_family_id: '93697917'
   application_number: CN202411585625.9A
+  priority_date: '2024-11-08'
+  filing_date: '2024-11-08'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN119092157A
+    application_number: CN202411585625.9A
+    date: '2024-12-06'
+    source: https://patents.google.com/patent/CN119092157A/zh
+  - publication: US20260134231A1
+    application_number: US19/234,320
+    date: '2026-05-14'
+    source: https://patents.google.com/patent/US20260134231A1/en
+  publication_date: '2024-12-06'
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
 - id: pat-cn119149754
   name: 基于大模型和知识图谱的中医药方剂配伍方法及装置
   type: patent
@@ -50324,7 +50340,7 @@ items:
   priority_date: '2021-12-03'
   filing_date: '2021-12-03'
   publication_date: '2022-03-04'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - Beijing Jiaotong University
   summary_zh: 将不同写法的症状词映射到统一术语，再用神经网络给候选药名排序。可与大模型处方推荐论文对照方法，不代表同一个模型。
@@ -50334,12 +50350,17 @@ items:
   links:
     授权: https://patents.google.com/patent/CN114141361B/zh
     公开: https://patents.google.com/patent/CN114141361A/zh
-  license_note: Public bibliographic information only. A grant publication does not establish the current legal status. Check the issuing office for scope and status.
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   related_ids:
   - person-yang-kuo-bjtu
   - person-zhou-xuezhong
+  family_members:
+  - publication: CN114141361A
+    application_number: CN202111468442.5A
+    date: '2022-03-04'
+    source: https://patents.google.com/patent/CN114141361A/zh
 - id: patent-cn115376658b
   name: 一种基于深度神经网络的融合表型和分子信息的中药处方人工智能评价方法
   type: patent
@@ -50351,7 +50372,7 @@ items:
   priority_date: '2021-03-02'
   filing_date: '2021-06-30'
   publication_date: '2022-11-22'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - Tsinghua University
   - Yijishan Hospital of Wannan Medical College
@@ -50362,9 +50383,14 @@ items:
   links:
     授权: https://patents.google.com/patent/CN115376658B/zh
     公开: https://patents.google.com/patent/CN115376658A/zh
-  license_note: Public bibliographic information only. A grant publication does not establish the current legal status. Check the issuing office for scope and status.
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  family_members:
+  - publication: CN115376658A
+    application_number: CN202110736888.5A
+    date: '2022-11-22'
+    source: https://patents.google.com/patent/CN115376658A/zh
 - id: preprint-kampo-insomnia-omn
   name: 汉方方剂分类与睡眠研究的两层假说（日英预印本）
   type: resource
@@ -51097,3 +51123,404 @@ items:
   first_published_year: 2011
   year_basis: 2011 年在线发表，2012 年编入期刊卷期
   pages: e1-e1
+- id: patent-wo2024139588a1
+  name: 收集与量化舌像特征的方法与装置
+  type: patent
+  year: 2024
+  venue: WO2024139588A1
+  date: 2024.07.04
+  patent_family_id: '91716392'
+  application_number: PCT/CN2023/126008
+  priority_date: '2022-12-29'
+  filing_date: '2023-10-23'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN118632654A
+    application_number: CN202380013995.2A
+    date: '2024-09-10'
+    source: https://patents.google.com/patent/CN118632654A/zh
+  publication_date: '2024-07-04'
+  orgs:
+  - Hong Kong Baptist University
+  summary_zh: 远程问诊时，怎样减少不同手机和拍摄方法造成的色差？这项方案先筛选图像、勾出舌面，再校正颜色，分别测量舌色和舌苔。
+  tags:
+  - patent
+  - tongue
+  links:
+    WO2024139588A1: https://patents.google.com/patent/WO2024139588A1/en
+    CN118632654A: https://patents.google.com/patent/CN118632654A/zh
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-wo2026040716a1
+  name: 舌头图像的检测、分割与显示
+  type: patent
+  year: 2026
+  venue: WO2026040716A1
+  date: 2026.02.26
+  patent_family_id: '92768255'
+  application_number: PCT/CN2025/108894
+  priority_date: '2024-08-23'
+  filing_date: '2025-07-16'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN118691608A
+    application_number: CN202411162204.5A
+    date: '2024-09-24'
+    source: https://patents.google.com/patent/CN118691608A/zh
+  - publication: CN118691608B
+    application_number: CN202411162204.5A
+    date: '2024-12-03'
+    source: https://patents.google.com/patent/CN118691608B/zh
+  publication_date: '2026-02-26'
+  orgs:
+  - Beijing Econ Medical Technology Co Ltd
+  summary_zh: 先用检测模型找到舌体，再在裁剪图上分割边缘。把分割结果放回检测图旁边，方便核对哪些像素被当成了舌体。
+  tags:
+  - patent
+  - tongue
+  links:
+    WO2026040716A1: https://patents.google.com/patent/WO2026040716A1/en
+    CN118691608A: https://patents.google.com/patent/CN118691608A/zh
+    CN118691608B: https://patents.google.com/patent/CN118691608B/zh
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-wo2006115826a2
+  name: 利用面部参照比较两次拍摄的舌象
+  type: patent
+  year: 2006
+  venue: WO2006115826A2
+  date: 2006.11.02
+  patent_family_id: '36922104'
+  application_number: PCT/US2006/014061
+  priority_date: '2005-04-28'
+  filing_date: '2006-04-13'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: US20060247502A1
+    application_number: US11/116,723
+    date: '2006-11-02'
+    source: https://patents.google.com/patent/US20060247502A1/en
+  - publication: WO2006115826A3
+    application_number: PCT/US2006/014061
+    date: '2007-04-12'
+    source: https://patents.google.com/patent/WO2006115826A3/en
+  - publication: EP1874188A2
+    application_number: EP06750170A
+    date: '2008-01-09'
+    source: https://patents.google.com/patent/EP1874188A2/en
+  - publication: CN101247760A
+    application_number: CNA2006800143278A
+    date: '2008-08-20'
+    source: https://patents.google.com/patent/CN101247760A/zh
+  - publication: US7444071B2
+    application_number: US11/116,723
+    date: '2008-10-28'
+    source: https://patents.google.com/patent/US7444071B2/en
+  - publication: JP2008538992A
+    application_number: JP2008508903A
+    date: '2008-11-13'
+    source: https://patents.google.com/patent/JP2008538992A/ja
+  publication_date: '2006-11-02'
+  orgs:
+  - Eastman Kodak Co
+  - Carestream Health Inc
+  summary_zh: 国际公布文本用同一人的面部区域校准两次拍摄的颜色，再比较舌象变化。美国文本另涉及多端图像处理，查具体技术范围时需分开阅读。
+  tags:
+  - patent
+  - tongue
+  links:
+    WO2006115826A2: https://patents.google.com/patent/WO2006115826A2/en
+    US20060247502A1: https://patents.google.com/patent/US20060247502A1/en
+    WO2006115826A3: https://patents.google.com/patent/WO2006115826A3/en
+    EP1874188A2: https://patents.google.com/patent/EP1874188A2/en
+    CN101247760A: https://patents.google.com/patent/CN101247760A/zh
+    US7444071B2: https://patents.google.com/patent/US7444071B2/en
+    JP2008538992A: https://patents.google.com/patent/JP2008538992A/ja
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-cn108553081a
+  name: 一种基于舌苔图像的诊断系统
+  type: patent
+  year: 2018
+  venue: CN108553081A
+  date: 2018.09.21
+  patent_family_id: '63529578'
+  application_number: CN201810004287.3A
+  priority_date: '2018-01-03'
+  filing_date: '2018-01-03'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: US20190200918A1
+    application_number: US16/029,256
+    date: '2019-07-04'
+    source: https://patents.google.com/patent/US20190200918A1/en
+  - publication: US11471095B2
+    application_number: US16/029,256
+    date: '2022-10-18'
+    source: https://patents.google.com/patent/US11471095B2/en
+  - publication: CN108553081B
+    application_number: CN201810004287.3A
+    date: '2023-02-21'
+    source: https://patents.google.com/patent/CN108553081B/zh
+  publication_date: '2018-09-21'
+  orgs:
+  - BOE Technology Group Co Ltd
+  summary_zh: 把拍摄环境和图像一起记录，用成对的数据训练模型，研究环境差异对舌苔图像判读的影响。
+  tags:
+  - patent
+  - tongue
+  links:
+    CN108553081A: https://patents.google.com/patent/CN108553081A/zh
+    US20190200918A1: https://patents.google.com/patent/US20190200918A1/en
+    US11471095B2: https://patents.google.com/patent/US11471095B2/en
+    CN108553081B: https://patents.google.com/patent/CN108553081B/zh
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-cn109461154a
+  name: 一种舌象检测方法、装置、客户端、服务器及系统
+  type: patent
+  year: 2019
+  venue: CN109461154A
+  date: 2019.03.12
+  patent_family_id: '65610873'
+  application_number: CN201811372083.1A
+  priority_date: '2018-11-16'
+  filing_date: '2018-11-16'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: US20200160512A1
+    application_number: US16/407,997
+    date: '2020-05-21'
+    source: https://patents.google.com/patent/US20200160512A1/en
+  - publication: US11138726B2
+    application_number: US16/407,997
+    date: '2021-10-05'
+    source: https://patents.google.com/patent/US11138726B2/en
+  publication_date: '2019-03-12'
+  orgs:
+  - BOE Technology Group Co Ltd
+  summary_zh: 模型先给舌象做标记，用户可以提交更正。系统判断是否采纳修改，再将确认后的标记与原图一起分析。
+  tags:
+  - patent
+  - tongue
+  links:
+    CN109461154A: https://patents.google.com/patent/CN109461154A/zh
+    US20200160512A1: https://patents.google.com/patent/US20200160512A1/en
+    US11138726B2: https://patents.google.com/patent/US11138726B2/en
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-kr20230141175a
+  name: 基于机器学习的经穴位置识别系统及方法
+  type: patent
+  year: 2023
+  venue: KR20230141175A
+  date: 2023.10.10
+  patent_family_id: '88292304'
+  application_number: KR1020220040402A
+  priority_date: '2022-03-31'
+  filing_date: '2022-03-31'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR102687411B1
+    application_number: KR1020220040402A
+    date: '2024-07-22'
+    source: https://patents.google.com/patent/KR102687411B1/ko
+  publication_date: '2023-10-10'
+  orgs:
+  - 부경대학교 산학협력단
+  summary_zh: 把不同部位的人体图像转换到统一尺度，再用卷积网络学习图像与标准经穴位置之间的对应关系。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    KR20230141175A: https://patents.google.com/patent/KR20230141175A/ko
+    KR102687411B1: https://patents.google.com/patent/KR102687411B1/ko
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-us20240173207a1
+  name: 根据人体关节点显示经穴位置
+  type: patent
+  year: 2024
+  venue: US20240173207A1
+  date: 2024.05.30
+  patent_family_id: '91193140'
+  application_number: US18/384,157
+  priority_date: '2022-11-28'
+  filing_date: '2023-10-26'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR20240078729A
+    application_number: KR1020220161163A
+    date: '2024-06-04'
+    source: https://patents.google.com/patent/KR20240078729A/ko
+  - publication: KR102912437B1
+    application_number: KR1020220161163A
+    date: '2026-01-15'
+    source: https://patents.google.com/patent/KR102912437B1/ko
+  - publication: US12551402B2
+    application_number: US18/384,157
+    date: '2026-02-17'
+    source: https://patents.google.com/patent/US12551402B2/en
+  publication_date: '2024-05-30'
+  orgs:
+  - Pukyong National University
+  summary_zh: 先估计人体关节点，再按个人体型调整尺度，用关节点之间的相对位置在图上标出经穴。可与同校直接学习穴位位置的方案对读。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    US20240173207A1: https://patents.google.com/patent/US20240173207A1/en
+    KR20240078729A: https://patents.google.com/patent/KR20240078729A/ko
+    KR102912437B1: https://patents.google.com/patent/KR102912437B1/ko
+    US12551402B2: https://patents.google.com/patent/US12551402B2/en
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-wo2021028944a1
+  name: 结合三维人体模型与探头反馈的穴位导航
+  type: patent
+  year: 2021
+  venue: WO2021028944A1
+  date: 2021.02.18
+  patent_family_id: '74570935'
+  application_number: PCT/IN2020/050706
+  priority_date: '2019-08-14'
+  filing_date: '2020-08-12'
+  family_checked_at: '2026-12-27'
+  publication_date: '2021-02-18'
+  orgs:
+  - Curneu Medtech Innovations Pvt Ltd
+  summary_zh: 这项由印度提交的国际申请把影像、导航和探头测量放进同一套系统，在三维人体模型上定位关注区域和穴位。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    WO2021028944A1: https://patents.google.com/patent/WO2021028944A1/en
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-cn115423052a
+  name: 一种基于多图注意力的中医证型分类方法
+  type: patent
+  year: 2022
+  venue: CN115423052A
+  date: 2022.12.02
+  patent_family_id: '84207782'
+  application_number: CN202211381693.4A
+  priority_date: '2022-11-07'
+  filing_date: '2022-11-07'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN115423052B
+    application_number: CN202211381693.4A
+    date: '2023-03-24'
+    source: https://patents.google.com/patent/CN115423052B/zh
+  - publication: US20230335296A1
+    application_number: US18/337,459
+    date: '2023-10-19'
+    source: https://patents.google.com/patent/US20230335296A1/en
+  - publication: US11948693B2
+    application_number: US18/337,459
+    date: '2024-04-02'
+    source: https://patents.google.com/patent/US11948693B2/en
+  publication_date: '2022-12-02'
+  orgs:
+  - Nanjing Dajing Tcm Information Technology Co ltd
+  summary_zh: 把症状之间的关系画成一张图，把症状和证素的联系画成另一张图。模型合并两张图的信息，再判断证型。
+  tags:
+  - patent
+  - syndrome
+  links:
+    CN115423052A: https://patents.google.com/patent/CN115423052A/zh
+    CN115423052B: https://patents.google.com/patent/CN115423052B/zh
+    US20230335296A1: https://patents.google.com/patent/US20230335296A1/en
+    US11948693B2: https://patents.google.com/patent/US11948693B2/en
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-cn116680412a
+  name: 一种基于知识图谱的中医处方推荐方法
+  type: patent
+  year: 2023
+  venue: CN116680412A
+  date: 2023.09.01
+  patent_family_id: '87786931'
+  application_number: CN202310690324.1A
+  priority_date: '2023-06-12'
+  filing_date: '2023-06-12'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: US20240412838A1
+    application_number: US18/667,299
+    date: '2024-12-12'
+    source: https://patents.google.com/patent/US20240412838A1/en
+  - publication: CN116680412B
+    application_number: CN202310690324.1A
+    date: '2025-05-27'
+    source: https://patents.google.com/patent/CN116680412B/zh
+  publication_date: '2023-09-01'
+  orgs:
+  - Henan University of Science and Technology
+  summary_zh: 从医案描述出发，把病情、体质、药性和功效放到同一张知识图谱中，用图卷积和多头注意力对候选处方排序。
+  tags:
+  - patent
+  - prescription
+  links:
+    CN116680412A: https://patents.google.com/patent/CN116680412A/zh
+    US20240412838A1: https://patents.google.com/patent/US20240412838A1/en
+    CN116680412B: https://patents.google.com/patent/CN116680412B/zh
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-cn121393712a
+  name: 一种基于图神经网络的中医证候与药方匹配推荐方法
+  type: patent
+  year: 2026
+  venue: CN121393712A
+  date: 2026.01.23
+  patent_family_id: '98462530'
+  application_number: CN202411950327.5A
+  priority_date: '2024-12-27'
+  filing_date: '2024-12-27'
+  family_checked_at: '2026-12-27'
+  publication_date: '2026-01-23'
+  orgs:
+  - Suzhou Hospital of Traditional Chinese Medicine
+  summary_zh: 在图谱里分别表示证候和药方，再把输入的证候与候选方匹配。文献还描述了如何解释匹配结果。
+  tags:
+  - patent
+  - prescription
+  links:
+    CN121393712A: https://patents.google.com/patent/CN121393712A/zh
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'
+- id: patent-cn121506450a
+  name: 基于多模态数据融合的中医智能诊断系统及方法
+  type: patent
+  year: 2026
+  venue: CN121506450A
+  date: 2026.02.10
+  patent_family_id: '98664522'
+  application_number: CN202511656635.1A
+  priority_date: '2025-11-12'
+  filing_date: '2025-11-12'
+  family_checked_at: '2026-12-27'
+  publication_date: '2026-02-10'
+  orgs:
+  - Yishuotang Hebei Xiong'an Technology Co ltd
+  summary_zh: 终端分别采集舌部图像和手部生物电信号。系统把两类特征归一化后一起送入证型分类模型。
+  tags:
+  - patent
+  - multimodal
+  links:
+    CN121506450A: https://patents.google.com/patent/CN121506450A/zh
+  license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
+  status: published
+  verified_at: '2026-12-27'

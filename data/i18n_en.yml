@@ -1285,7 +1285,7 @@ pat-cn119092157:
   orgs_en:
   - Zhejiang University
   - Yangtze River Delta Wisdom Oasis Innovation Center
-  summary_en: Chinese-materia-medica QA fine-tuned from Baichuan2-7B-Chat. Granted on 7 February 2025.
+  summary_en: The team builds task-specific question sets from books, websites and herbal datasets, trains Baichuan2-7B-Chat and evaluates each task separately. The Chinese grant and US application publication are linked together.
 pat-cn119149754:
   name_en: LLM and knowledge-graph method for TCM formula compatibility
   orgs_en:
@@ -8454,3 +8454,41 @@ paper-kampodb-2018:
   summary_en: The 2018 release covered 42 Kampo formulas, 54 crude drugs and 1,230 constituents. Known and predicted targets were reported separately. The current portal has expanded.
 paper-knapsack-family-2012:
   summary_en: This family overview describes species–metabolite links. For Kampo formulas and crude drugs, use the separate KAMPO archive and its own DOI.
+patent-wo2024139588a1:
+  title_en: Capturing and quantifying tongue features
+  summary_en: The proposed workflow screens remote photographs, locates the tongue and corrects colour before measuring tongue colour and coating.
+patent-wo2026040716a1:
+  title_en: Locating and segmenting the tongue in photographs
+  summary_en: A detector crops the tongue region for a segmentation model. The proposed display pairs the mask with the detection image for inspection.
+patent-wo2006115826a2:
+  title_en: Comparing tongue images using facial colour as a reference
+  summary_en: The international publication uses facial regions to match colour between visits before comparing tongue photographs. The US text also describes distributed image processing.
+patent-cn108553081a:
+  title_en: Learning from tongue coating images and capture conditions
+  summary_en: The proposed system pairs tongue coating images with measurements of the capture environment during training.
+patent-cn109461154a:
+  title_en: Reviewing corrections to automated tongue image annotations
+  summary_en: The system displays predicted annotations, evaluates suggested corrections and passes the reviewed labels and image to a second model.
+patent-kr20230141175a:
+  title_en: Learning acupoint locations from body images
+  summary_en: The system normalises body images and trains a convolutional network to map them to reference acupoint locations.
+  orgs_en:
+  - Pukyong National University Industry-Academic Cooperation Foundation
+patent-us20240173207a1:
+  title_en: Displaying acupoint positions from body landmarks
+  summary_en: The method scales pose landmarks to the individual and uses their relative positions to display acupoints. Compare the separate Pukyong image recognition family.
+patent-wo2021028944a1:
+  title_en: Guidance using a 3D body model and probe feedback
+  summary_en: This PCT application filed through India combines image, navigation and probe data to locate regions of interest and points on a 3D body model.
+patent-cn115423052a:
+  title_en: TCM pattern classification with attention across two graphs
+  summary_en: The model combines a graph of symptom pairs with a graph connecting symptoms to pattern elements, then classifies the TCM pattern.
+patent-cn116680412a:
+  title_en: Retrieving candidate prescriptions with a TCM knowledge graph
+  summary_en: The method combines case descriptions with a graph of patient and herbal features, then ranks candidate prescriptions using graph convolution and attention.
+patent-cn121393712a:
+  title_en: Matching TCM patterns to formulas with a graph neural network
+  summary_en: The proposal represents patterns and formulas as graph nodes and describes how to retrieve candidates and explain a match.
+patent-cn121506450a:
+  title_en: Combining tongue images with hand bioelectric signals
+  summary_en: The terminal captures a tongue image and hand bioelectric signals. The proposed classifier combines the normalised features to classify TCM patterns.
