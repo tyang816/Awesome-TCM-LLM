@@ -813,6 +813,7 @@ def build_topics(buckets: dict[str, list[dict]]) -> str:
             for label, keys in (
                 ("论文", ("正式发表", "论文", "Paper", "arXiv")),
                 ("DOI", ("DOI",)),
+                ("PubMed", ("PubMed",) if x.get("doi_verification") else ()),
                 ("代码", CODE_LINK_KEYS),
                 ("模型", ("权重", "模型", "Model")),
                 ("数据", ("数据集", "数据", "Dataset", "Data", "HF")),

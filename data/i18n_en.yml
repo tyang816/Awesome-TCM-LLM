@@ -6967,3 +6967,78 @@ paper-pmid-27088124:
 paper-pmid-26246842:
   name_en: Significant Geometry Features in Tongue Image Analysis
   summary_en: The paper uses contour geometry to distinguish five tongue shape classes including acute and obtuse triangles, rectangles, squares and circles.
+paper-pmid-41620365:
+  name_en: A hierarchical and interpretable machine learning model for acupoint determination
+  summary_en: The study builds a hierarchical classifier from text records and compares the original 5,000 samples with augmented data. Its agreement measure concerns recorded choices.
+surv-pmid-42729912:
+  name_en: 'AI-enabled comprehensive patient safety management in acupuncture: from risk identification to continuous quality improvement'
+  summary_en: The review maps AI work across risk identification and safety management in acupuncture. It distinguishes early technical validation from evidence in clinical practice.
+surv-pmid-41232152:
+  name_en: 'Deep learning in acupuncture: A systematic review'
+  summary_en: The review searches eight databases from 2010 through August 1, 2025. It groups studies by task, including point localization, and describes how their models were evaluated.
+paper-pmid-42365420:
+  name_en: Face acupoint recognition and localization based on geometric topological relationships
+  summary_en: The framework starts with 478 MediaPipe facial landmarks and uses geometric relationships to localize targets in photographs. The landmark count describes the input representation.
+paper-pmid-41797935:
+  name_en: Simultaneous multimodal detection of hand acupoints and reflex zones for acupuncture robots
+  summary_en: MIMO-HAR combines modalities and tasks to detect hand acupoints and reflex zones. Point and region annotations need separate evaluation.
+surv-pmid-41741999:
+  name_en: 'Current research on intelligent acupuncture robots: breakthroughs and challenges in key technologies'
+  summary_en: The review separates research on localization, motion acquisition and human interaction to identify the evidence needed for each robotic subsystem.
+paper-pmid-43039829:
+  name_en: Dilemmas of acupuncture data in research databases and considerations for the construction of specialized databases based on literature analysis
+  summary_en: A source-tracing study follows 91 articles back to their databases and compares documentation needs across observational and interventional research.
+paper-pmid-42744631:
+  name_en: Research on manipulation acquisition and operational standardization assessment of dynamic moxibustion based on computer vision technology
+  summary_en: The study compares computer vision measurements from 30 operators divided into three experience groups to assess movement standardization.
+paper-pmid-40708787:
+  name_en: A YOLOv11-based AI system for keypoint detection of auricular acupuncture points in traditional Chinese medicine
+  summary_en: Five YOLOv11 sizes from nano to extra large are compared on auricular keypoint detection. The paper gives a common task for studying model scale and localization error.
+paper-pmid-40102810:
+  name_en: 'Developing a deep learning model for the automated monitoring of acupuncture needle insertion: enhancing safety in traditional acupuncture practices'
+  summary_en: A YOLOv8 monitoring study uses 192 commercial stock images and 73 clinical images. The difference in image sources is important when interpreting validation results.
+paper-pmid-40030421:
+  name_en: Exploring an Innovative Deep Learning Solution for Acupuncture Point Localization on the Weak Feature Body Surface of the Human Back
+  summary_en: The study uses self-attention to capture global image features for localization on the back, where visible landmarks may be sparse.
+paper-pmid-39806354:
+  name_en: 'Exploring the role of moxibustion robots in teaching: a cross-sectional study'
+  summary_en: A survey of 250 university participants examines engagement and evaluation across preparation, class participation and consolidation in robot-assisted instruction.
+paper-pmid-40954051:
+  name_en: A machine learning-based trajectory predictive modeling method for manual acupuncture manipulation
+  summary_en: The study treats four motion patterns as sequences and examines how well a learning model predicts their trajectories over time.
+paper-pmid-40670162:
+  name_en: Acupuncture clinical decision support system：application of AI technology in acupuncture diagnosis and treatment
+  summary_en: The paper examines AI-assisted decision support in acupuncture and discusses design challenges including data security.
+paper-pmid-40097227:
+  name_en: Development of an abdominal acupoint localization system based on AI deep learning
+  summary_en: A multitask convolutional network studies landmark localization in abdominal images. It provides a comparison point for work on hand and ear images.
+paper-pmid-40954048:
+  name_en: Research on machine-learning quantitative evaluative model of manual acupuncture manipulation based on three-dimensional motion tracking technology
+  summary_en: The paper compares five algorithms including logistic regression and random forests for quantitative assessment using three-dimensional movement records.
+surv-pmid-40369913:
+  name_en: Research status of automatic localization of acupoint based on deep learning
+  summary_en: The review organizes deep learning studies by dataset construction, network design and localization evaluation, making differences between studies easier to trace.
+paper-pmid-39624458:
+  name_en: Real-time location of acupuncture points based on anatomical landmarks and pose estimation models
+  summary_en: The paper compares localization approaches based on anatomical landmarks and pose estimation, including a convolutional model for five targets on arm and hand images.
+paper-pmid-38403611:
+  name_en: Deep learning approach for automatic segmentation of auricular acupoint divisions
+  summary_en: The paper separates ear contour detection, anatomical segmentation and region assignment. The annotations differ from those required for point detection.
+paper-pmid-38146251:
+  name_en: An acupuncture manipulation classification system based on three-axis attitude sensor and computer vision
+  summary_en: The authors combine gesture information from video with sensor measurements from two experts and three junior practitioners. The number of operators limits the breadth of the comparison.
+paper-pmid-37776042:
+  name_en: Back acupoint location method based on prior information and deep learning
+  summary_en: The study examines a Keypoint R-CNN model with channel and spatial attention alongside prior information for back landmark localization.
+paper-pmid-38021119:
+  name_en: Hand acupuncture point localization method based on a dual-attention mechanism and cascade network model
+  summary_en: The study connects hand detection to heatmap-based localization. It allows readers to distinguish errors in finding the hand from errors within the detected region.
+surv-pmid-35765020:
+  name_en: 'Artificial intelligence-directed acupuncture: a review'
+  summary_en: This review provides an early overview of AI in acupuncture, useful as background for later work on localization, robotics and decision support.
+paper-pmid-34190449:
+  name_en: Development and application of computer vision-based acupuncture manipulation classification system
+  summary_en: The authors combine a three-dimensional convolutional network with a recurrent sequence model to represent spatial and temporal features of movement videos.
+paper-pmid-29651775:
+  name_en: Characterization of hidden rules linking symptoms and selection of acupoint using an artificial neural network model
+  summary_en: An artificial neural network learns associations between symptoms and recorded point selections. The study concerns patterns of prior decisions and does not establish treatment recommendations.

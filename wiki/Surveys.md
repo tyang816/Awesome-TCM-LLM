@@ -2,14 +2,14 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 209 篇，按年份排列。
+共 214 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
 <details>
-<summary>2026 · 125</summary>
+<summary>2026 · 128</summary>
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -123,11 +123,14 @@
 - [*Artif Intell Med*] **从卷积网络到基础模型的智能舌诊系统综述** 按技术阶段与具体任务梳理舌诊图像研究，便于分别查找舌体分割、特征识别和后续判断的方法。 [[DOI](https://doi.org/10.1016/j.artmed.2026.103514)] [[Europe PMC](https://europepmc.org/article/MED/42743664)]
 - [*Chinese Medicine and Culture*] **From Empirical Wisdom to Computational Intelligence: A Knowledge-Data Dual-Driven Paradigm for Modernizing Traditional Chinese Medicine** 该文提出知识与数据双驱动范式：用大规模知识图谱和中医专用大语言模型把隐性经验变成可计算结构，并把四诊数字化为多模态中医表型。 [[DOI](https://doi.org/10.1097/mc9.0000000000000198)]
 - [*Science of Traditional Chinese Medicine*] **Dong et al. 2026: 中医处方推荐计算方法综述** 综述从临床数据学习处方规律的计算方法，覆盖智能处方推荐如何支持中医临床决策 [南京中医药大学，北京交通大学] [[DOI](https://doi.org/10.1097/st9.0000000000000110)]
+- [*Artif Intell Med*] **深度学习用于针灸研究的系统综述** 作者检索八个中英文数据库，时间从 2010 年到 2025 年 8 月 1 日。可以按穴位定位等任务查找原始研究及其评估方式。 [[DOI](https://doi.org/10.1016/j.artmed.2025.103300)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41232152/)]
 - [*Journal of Integrative Medicine*] **Deep learning in TCM（J Integr Med）** 深度学习单技术线综述：医学影像、药材物质研究、数据挖掘等应用实例（J Integr Med 2026;24(4):471-480） [天津大学] [[DOI](https://doi.org/10.1016/j.joim.2026.03.001)]
+- [*Zhongguo Zhen Jiu*] **智能针灸机器人还面临哪些技术问题** 综述从定位、动作采集和人机交互等环节比较研究进展，适合按模块查找需要验证的技术问题。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41741999/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20250115-k0004)]
 - [*OSF Registries*] **Cong H et al. 中医古籍知识挖掘范围综述（OSF 预注册）** 2026 年 4 月 15 日在 OSF 登记的一份范围综述计划，准备梳理知识图谱、大模型和两者结合的框架怎样从中医古籍里整理知识。综述还在做。 [[DOI](https://doi.org/10.17605/osf.io/5z367)]
 - [*Science of Traditional Chinese Medicine*] **Chen et al. 2026: LLM 在中医的下一步（叙述性综述）** 叙述性前瞻：多模态、Agent 与临床落地路线 [北京中医药大学] [[DOI](https://doi.org/10.1097/st9.0000000000000109)]
 - [*OSF Registries*] **Cai R et al. 中医辨证分类范围综述（OSF 预注册）** 2026 年 4 月 3 日在 OSF 登记的一份范围综述计划，准备梳理大模型怎样做中医辨证、证素和辨证推理，并按 PRISMA-ScR 来写。综述还在做。 [[DOI](https://doi.org/10.17605/osf.io/2hyeq)]
 - [*Intelligence-Based Medicine*] **Artificial intelligence: A catalyst for the modernization of traditional Chinese medicine** 这篇范围综述检索PubMed、Web of Science和中国知网截至2025年的文献，并写道深度学习和大语言模型在舌象分析与辨证上表现有前景，部分研究接近专家水平。 [[DOI](https://doi.org/10.1016/j.ibmed.2026.100415)]
+- [*Front Med (Lausanne)*] **针灸安全管理中的 AI 研究综述** 综述按风险识别和管理环节梳理已有方法，并指出部分研究仍停留在早期验证。适合查找安全评测需要哪些证据。 [[DOI](https://doi.org/10.3389/fmed.2026.1959255)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42729912/)]
 - [*Journal of Advanced Research*] **AI-driven multi-scale target analysis of traditional Chinese medicine: From the pharmacological effects of single compounds to the synergistic mechanisms of formulae** 这篇中药多尺度靶点分析综述把研发面向中医的专用大语言模型列为未来方向，用来解码中药的药理逻辑。 [[DOI](https://doi.org/10.1016/j.jare.2026.03.050)]
 - [*Pharmacological Research - Modern Chinese Medicine*] **AI in TCM: multimodal data to pharmacology and clinical decision（PRMCM 综述）** 一篇英文综述，从多模态数据、药理研究写到临床决策。2026 年发表在 Pharmacological Research - Modern Chinese Medicine。 [Saveetha University] [[DOI](https://doi.org/10.1016/j.prmcm.2026.100842)]
 - [*Research*] **AI in TCM: Unraveling Herbal Medicine's Mechanisms（Research）** 主张AI从相关分析范式走向重建证候辨证与方剂配伍生物逻辑的药材机制中心宽口径综述（Research 2026;9:1224） [Zhejiang Chinese Medical University] [[DOI](https://doi.org/10.34133/research.1224)]
@@ -142,7 +145,7 @@
 <a name="catalog-year-2025"></a>
 
 <details>
-<summary>2025 · 37</summary>
+<summary>2025 · 38</summary>
 
 - [*Chinese Journal of Natural Medicines*] **Yan等：Artificial intelligence in traditional Chinese medicine: from systems biological mechanism discovery, real-world clinical evidence inference to personalized clinical decision support** Dengying Yan、Qiguang Zheng等在《中国天然药物》（Chinese Journal of Natural Medicines）2025年第23卷第11期（1342—1357页）发表的综述，通讯作者包括王文佳、刘保延和周雪忠。 [北京交通大学，湖北省中医院，天津天士力数智中药科技有限公司，河南中医药大学第一附属医院，中国中医科学院广安门医院，中国中医科学院] [[DOI](https://doi.org/10.1016/S1875-5364(25)60983-6)] [[论文](https://journal.hep.com.cn/cjnm/EN/10.1016/S1875-5364(25)60983-6)]
 - [*Frontiers in Pharmacology*] **Li et al. 2025: Application and research progress on artificial intelligence in the quality of Traditional Chinese Medicine** 山东中医药大学药学院（中医药健康产业技术研究院）、山东省数字中医药重点实验室李美玉、朱俊卿、刘晓楠、吴梦月、董坤、李晓燕、高鹏（通讯）、蒋志惠（通讯）在 Frontiers in Pharmacology 发表综述，系统梳理人工智能在中药质量研究中的应用与进展。 [Shandong Key Laboratory of Digital Traditional Chinese Medicine, Shandong University of Traditional Chinese Medicine] [[官方全文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1687681/full)] [[官方PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1687681/pdf)] [[DOI](https://doi.org/10.3389/fphar.2025.1687681)]
@@ -166,6 +169,7 @@
 - [*American Journal of Chinese Medicine*] **Wang et al. 2025: AI 驱动中医诊断模型进展** 综述：AI 诊断模型（四诊客观化、辨证） [清华大学，南京大学] [[DOI](https://doi.org/10.1142/S0192415X25500259)]
 - [*Journal of Pharmaceutical Analysis*] **The integration of machine learning into TCM（J Pharm Anal）** 机器学习×中医整合综述：诊断客观化与机制阐释两条线（J Pharm Anal 2025;15(8):101157） [Hangzhou Normal University] [[DOI](https://doi.org/10.1016/j.jpha.2024.101157)]
 - [*American Journal of Chinese Medicine*] **Shataer et al. 2025: LLM 在中医应用（State-of-the-Art Review）** 叙述性综述，扫描 TCM LLM 应用场景（诊疗、教育、翻译、科研） [Centre for Intelligent Healthcare, Coventry University, Coventry CV1 5RW, UK] [[DOI](https://doi.org/10.1142/S0192415X25500375)]
+- [*Zhongguo Zhen Jiu*] **穴位自动定位研究如何构建数据和评价误差** 综述沿着数据集建立、网络设计和定位精度评价三个环节梳理文献，方便排查跨研究比较的差异来源。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40369913/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20241002-k0001)]
 - [*Front Public Health*] **大模型能否帮助医患沟通中西医方案** 这篇综述关注医患共同决策。作者指出模型理解中医知识和家庭参与方式仍有困难，提出用知识图谱连接中西医资料，便于解释不同选择。 [[DOI](https://doi.org/10.3389/fpubh.2025.1605212)] [[Europe PMC](https://europepmc.org/article/MED/40709042)]
 - [*Journal of Evidence-Based Medicine*] **Ren et al. 2025: 中医大语言模型（Scoping Review）** Arksey–O'Malley scoping review，纳入 29 篇（至 2024-04），覆盖知识管理、辅助诊疗与考试准确率 [成都中医药大学，中国医学科学院，Institute of Health Data Science Lanzhou University Lanzhou China，Institute of Global Health University of Geneva Geneva Switzerland] [[DOI](https://doi.org/10.1111/jebm.12658)]
 - [*Zhongguo Zhong Yao Za Zhi*] **中药新药研究怎样整理既往用药经验** 综述梳理了从文献、病历和既往用药记录提取信息的方法，也讨论了舌像、脉象和文字资料如何配合，用于描述证候和评价研究证据。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20250708.601)] [[Europe PMC](https://europepmc.org/article/MED/41508193)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41508193/)]
@@ -219,10 +223,11 @@
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 2</summary>
+<summary>2022 · 3</summary>
 
 - [*Frontiers in Pharmacology*] **人工智能在补充替代医学中的应用：系统性范围综述** Chu、Youn 通讯等按 JBI 和 PRISMA-ScR 梳理人工智能在补充替代医学中的应用，检索三个英文库，终选 32 篇，主要涉及针灸、舌唇诊和草药。这是系统性范围综述，不是元分析。正文、流程图和表 1 的计数不完全一致。未见新代码或新数据。许可为 CC BY。 [仁川 Daecheong Public Health Subcenter，庆熙大学研究生院，圆光大学韩医学院，韩国韩医药振兴院，庆熙大学韩医学院预防医学科] [[DOI](https://doi.org/10.3389/fphar.2022.826044)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.826044/full)]
 - [*Am J Chin Med*] **中医机器学习方法的系统综述** 综述按功能把机器学习分成四类，梳理八个应用方向。适合先从要解决的问题出发，再找到可比较的算法。 [[DOI](https://doi.org/10.1142/s0192415x22500045)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34931589/)]
+- [*Chin Med*] **人工智能与针灸交叉研究的早期综述** 这篇综述梳理截至发表时的研究方向，适合作为了解后续定位、机器人和决策支持研究的起点。 [[DOI](https://doi.org/10.1186/s13020-022-00636-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35765020/)]
 
 </details>
 

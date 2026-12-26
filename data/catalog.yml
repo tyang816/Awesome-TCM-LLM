@@ -37577,3 +37577,478 @@ items:
   status: published
   verified_at: '2026-12-26'
   license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-41620365
+  name: A hierarchical and interpretable machine learning model for acupoint determination
+  title_zh: 从症状文本到选穴记录的分层分类
+  type: resource
+  year: 2026
+  venue: J Integr Med
+  doi: 10.1016/j.joim.2026.01.003
+  summary_zh: 作者把针灸文本整理为选穴记录，比较原始 5,000 个样本和增强样本的分类结果。阅读时请区分模型复现既有选择与实际疗效。
+  tags:
+  - acupuncture
+  - nlp
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1016/j.joim.2026.01.003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41620365/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: surv-pmid-42729912
+  name: 'AI-enabled comprehensive patient safety management in acupuncture: from risk identification to continuous quality improvement'
+  title_zh: 针灸安全管理中的 AI 研究综述
+  type: survey
+  year: 2026
+  venue: Front Med (Lausanne)
+  doi: 10.3389/fmed.2026.1959255
+  summary_zh: 综述按风险识别和管理环节梳理已有方法，并指出部分研究仍停留在早期验证。适合查找安全评测需要哪些证据。
+  tags:
+  - acupuncture
+  - safety
+  - review
+  links:
+    DOI: https://doi.org/10.3389/fmed.2026.1959255
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42729912/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: surv-pmid-41232152
+  name: 'Deep learning in acupuncture: A systematic review'
+  title_zh: 深度学习用于针灸研究的系统综述
+  type: survey
+  year: 2026
+  venue: Artif Intell Med
+  doi: 10.1016/j.artmed.2025.103300
+  summary_zh: 作者检索八个中英文数据库，时间从 2010 年到 2025 年 8 月 1 日。可以按穴位定位等任务查找原始研究及其评估方式。
+  tags:
+  - acupuncture
+  - review
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1016/j.artmed.2025.103300
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41232152/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: paper-pmid-42365420
+  name: Face acupoint recognition and localization based on geometric topological relationships
+  title_zh: 利用面部关键点研究穴位图像定位
+  type: resource
+  year: 2026
+  venue: J Tradit Chin Med
+  doi: 10.19852/j.cnki.jtcm.2026.03.013
+  summary_zh: 论文用 MediaPipe 获取 478 个面部关键点，再研究这些点的几何关系如何帮助图像定位。关键点总数与要预测的穴位数不同。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42365420/
+    DOI: https://doi.org/10.19852/j.cnki.jtcm.2026.03.013
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-41797935
+  name: Simultaneous multimodal detection of hand acupoints and reflex zones for acupuncture robots
+  title_zh: 手部穴位与反射区的联合图像识别
+  type: resource
+  year: 2026
+  venue: iScience
+  doi: 10.1016/j.isci.2026.114938
+  summary_zh: MIMO-HAR 同时研究手部穴位和反射区的检测。比较方法时要分别查看点位与区域标签的定义。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    DOI: https://doi.org/10.1016/j.isci.2026.114938
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41797935/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and code terms separately.
+- id: surv-pmid-41741999
+  name: 'Current research on intelligent acupuncture robots: breakthroughs and challenges in key technologies'
+  title_zh: 智能针灸机器人还面临哪些技术问题
+  type: survey
+  year: 2026
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20250115-k0004
+  summary_zh: 综述从定位、动作采集和人机交互等环节比较研究进展，适合按模块查找需要验证的技术问题。
+  tags:
+  - acupuncture
+  - robotics
+  - review
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41741999/
+    DOI: https://doi.org/10.13703/j.0255-2930.20250115-k0004
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-43039829
+  name: Dilemmas of acupuncture data in research databases and considerations for the construction of specialized databases based on literature analysis
+  title_zh: 从 91 篇研究回查针灸数据库的记录缺口
+  type: resource
+  year: 2026
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20251225-k0003
+  summary_zh: 作者沿文献追溯数据来源，比较观察性与干预性研究使用的数据库，讨论专门的针灸数据库应保留哪些信息。
+  tags:
+  - acupuncture
+  - database
+  - evidence
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43039829/
+    DOI: https://doi.org/10.13703/j.0255-2930.20251225-k0003
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-42744631
+  name: Research on manipulation acquisition and operational standardization assessment of dynamic moxibustion based on computer vision technology
+  title_zh: 用计算机视觉比较不同经验组的艾灸动作
+  type: resource
+  year: 2026
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20260311-k0003
+  summary_zh: 研究纳入 30 名操作者，按经验分为三组。借助动作采集比较组间差异，关注的是操作评价方法。
+  tags:
+  - acupuncture
+  - multimodal
+  - education
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42744631/
+    DOI: https://doi.org/10.13703/j.0255-2930.20260311-k0003
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-40708787
+  name: A YOLOv11-based AI system for keypoint detection of auricular acupuncture points in traditional Chinese medicine
+  title_zh: 比较五种 YOLOv11 模型的耳部关键点检测
+  type: resource
+  year: 2025
+  venue: Front Physiol
+  doi: 10.3389/fphys.2025.1629238
+  summary_zh: 研究比较从小到大的五种 YOLOv11 模型，考察耳部照片上的关键点定位。可从同一任务比较模型规模与定位误差。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    DOI: https://doi.org/10.3389/fphys.2025.1629238
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40708787/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-40102810
+  name: 'Developing a deep learning model for the automated monitoring of acupuncture needle insertion: enhancing safety in traditional acupuncture practices'
+  title_zh: 用深度学习监测针具图像的研究
+  type: resource
+  year: 2025
+  venue: BMC Complement Med Ther
+  doi: 10.1186/s12906-025-04853-7
+  summary_zh: 论文使用 192 张商业图库图像和 73 张临床图像研究自动监测。评估时要分开考虑两类图像的来源和画面差异。
+  tags:
+  - acupuncture
+  - multimodal
+  - safety
+  links:
+    DOI: https://doi.org/10.1186/s12906-025-04853-7
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40102810/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-40030421
+  name: Exploring an Innovative Deep Learning Solution for Acupuncture Point Localization on the Weak Feature Body Surface of the Human Back
+  title_zh: 背部图像特征不明显时如何评估定位
+  type: resource
+  year: 2025
+  venue: IEEE J Biomed Health Inform
+  doi: 10.1109/jbhi.2024.3511128
+  summary_zh: 作者用自注意力网络提取整体图像特征，研究背部可见标志较少时的定位问题。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    DOI: https://doi.org/10.1109/jbhi.2024.3511128
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40030421/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: paper-pmid-39806354
+  name: 'Exploring the role of moxibustion robots in teaching: a cross-sectional study'
+  title_zh: 艾灸机器人教学中的学生参与度调查
+  type: resource
+  year: 2025
+  venue: BMC Med Educ
+  doi: 10.1186/s12909-025-06669-y
+  summary_zh: 研究调查 250 名高校学生，按课前准备、课堂参与和课后巩固三个阶段分析学习投入与教学评价的关系。
+  tags:
+  - acupuncture
+  - education
+  - robotics
+  links:
+    DOI: https://doi.org/10.1186/s12909-025-06669-y
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39806354/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately.
+- id: paper-pmid-40954051
+  name: A machine learning-based trajectory predictive modeling method for manual acupuncture manipulation
+  title_zh: 用时间序列模型研究针刺动作轨迹
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20250117-0001
+  summary_zh: 论文把四类动作视为连续的轨迹数据，用机器学习研究动作的时间变化。轨迹预测和动作类别识别是两个任务。
+  tags:
+  - acupuncture
+  - motion-tracking
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40954051/
+    DOI: https://doi.org/10.13703/j.0255-2930.20250117-0001
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-40670162
+  name: Acupuncture clinical decision support system：application of AI technology in acupuncture diagnosis and treatment
+  title_zh: 针灸临床决策支持系统怎样评估
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20241128-0007
+  summary_zh: 文章梳理 AI 在针灸决策支持中的应用，并讨论数据安全等问题。供查阅系统设计与评价思路。
+  tags:
+  - acupuncture
+  - safety
+  - decision-support
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40670162/
+    DOI: https://doi.org/10.13703/j.0255-2930.20241128-0007
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-40097227
+  name: Development of an abdominal acupoint localization system based on AI deep learning
+  title_zh: 腹部图像中的多任务定位研究
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20240207-0003
+  summary_zh: 论文用多任务卷积网络研究腹部图像的标志点与定位任务。适合与手部、耳部等不同图像场景对读。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40097227/
+    DOI: https://doi.org/10.13703/j.0255-2930.20240207-0003
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-40954048
+  name: Research on machine-learning quantitative evaluative model of manual acupuncture manipulation based on three-dimensional motion tracking technology
+  title_zh: 基于三维动作采集的量化评估
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20241209-0002
+  summary_zh: 研究将三维轨迹与机器学习结合，比较逻辑回归、随机森林等五种算法，用于动作评价。
+  tags:
+  - acupuncture
+  - motion-tracking
+  - education
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40954048/
+    DOI: https://doi.org/10.13703/j.0255-2930.20241209-0002
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: surv-pmid-40369913
+  name: Research status of automatic localization of acupoint based on deep learning
+  title_zh: 穴位自动定位研究如何构建数据和评价误差
+  type: survey
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  doi: 10.13703/j.0255-2930.20241002-k0001
+  summary_zh: 综述沿着数据集建立、网络设计和定位精度评价三个环节梳理文献，方便排查跨研究比较的差异来源。
+  tags:
+  - acupuncture
+  - multimodal
+  - review
+  - localization
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40369913/
+    DOI: https://doi.org/10.13703/j.0255-2930.20241002-k0001
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-39624458
+  name: Real-time location of acupuncture points based on anatomical landmarks and pose estimation models
+  title_zh: 比较解剖标志与姿态估计两种图像定位方法
+  type: resource
+  year: 2024
+  venue: Front Neurorobot
+  doi: 10.3389/fnbot.2024.1484038
+  summary_zh: 论文比较两类图像定位思路，其中一种使用针对姿态估计优化的卷积网络，在手臂和手部图像上研究五个目标点。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    DOI: https://doi.org/10.3389/fnbot.2024.1484038
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39624458/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-38403611
+  name: Deep learning approach for automatic segmentation of auricular acupoint divisions
+  title_zh: 耳部图像如何自动划分区域
+  type: resource
+  year: 2024
+  venue: Sheng Wu Yi Xue Gong Cheng Xue Za Zhi
+  doi: 10.7507/1001-5515.202309010
+  summary_zh: 研究把耳廓检测、解剖结构分割和区域划分分别处理。适合与仅预测关键点的方法比较标注需求。
+  tags:
+  - acupuncture
+  - multimodal
+  - segmentation
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38403611/
+    DOI: https://doi.org/10.7507/1001-5515.202309010
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-38146251
+  name: An acupuncture manipulation classification system based on three-axis attitude sensor and computer vision
+  title_zh: 结合视频与姿态传感器识别针刺动作
+  type: resource
+  year: 2023
+  venue: Zhen Ci Yan Jiu
+  doi: 10.13702/j.1000-0607.20221145
+  summary_zh: 研究比较两名资深人员和三名青年人员的操作记录，融合视频动作特征与传感器信号。评估时要留意操作者人数。
+  tags:
+  - acupuncture
+  - multimodal
+  - motion-tracking
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38146251/
+    DOI: https://doi.org/10.13702/j.1000-0607.20221145
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-37776042
+  name: Back acupoint location method based on prior information and deep learning
+  title_zh: 背部定位怎样结合先验信息和图像特征
+  type: resource
+  year: 2023
+  venue: Int J Numer Method Biomed Eng
+  doi: 10.1002/cnm.3776
+  summary_zh: 研究以 Keypoint R-CNN 为基础，引入通道与空间注意力，考察先验信息对定位结果的影响。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    DOI: https://doi.org/10.1002/cnm.3776
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37776042/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: paper-pmid-38021119
+  name: Hand acupuncture point localization method based on a dual-attention mechanism and cascade network model
+  title_zh: 用双注意力网络研究手部图像定位
+  type: resource
+  year: 2023
+  venue: Biomed Opt Express
+  doi: 10.1364/boe.501663
+  summary_zh: 论文将手部检测与热图定位结合。比较模型时可以分别考察手部区域检测和区域内点位识别的误差。
+  tags:
+  - acupuncture
+  - multimodal
+  - localization
+  links:
+    DOI: https://doi.org/10.1364/boe.501663
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38021119/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+- id: surv-pmid-35765020
+  name: 'Artificial intelligence-directed acupuncture: a review'
+  title_zh: 人工智能与针灸交叉研究的早期综述
+  type: survey
+  year: 2022
+  venue: Chin Med
+  doi: 10.1186/s13020-022-00636-1
+  summary_zh: 这篇综述梳理截至发表时的研究方向，适合作为了解后续定位、机器人和决策支持研究的起点。
+  tags:
+  - acupuncture
+  - review
+  - history
+  links:
+    DOI: https://doi.org/10.1186/s13020-022-00636-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35765020/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+- id: paper-pmid-34190449
+  name: Development and application of computer vision-based acupuncture manipulation classification system
+  title_zh: 用视频时序特征研究动作识别
+  type: resource
+  year: 2021
+  venue: Zhen Ci Yan Jiu
+  doi: 10.13702/j.1000-0607.20210154
+  summary_zh: 研究结合三维卷积网络与长短期记忆网络，从视频中提取空间和时间信息，用于识别动作。
+  tags:
+  - acupuncture
+  - multimodal
+  - motion-tracking
+  - history
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34190449/
+    DOI: https://doi.org/10.13702/j.1000-0607.20210154
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  doi_source: MEDLINE via Europe PMC
+  doi_verification: Not independently matched in Crossref at review time.
+- id: paper-pmid-29651775
+  name: Characterization of hidden rules linking symptoms and selection of acupoint using an artificial neural network model
+  title_zh: 从历史记录中学习症状与选穴的关系
+  type: resource
+  year: 2019
+  venue: Front Med
+  doi: 10.1007/s11684-017-0582-z
+  summary_zh: 研究用人工神经网络拟合症状记录与已有选穴记录之间的关系。预测的是历史选择，不能直接当作治疗建议。
+  tags:
+  - acupuncture
+  - nlp
+  - history
+  links:
+    DOI: https://doi.org/10.1007/s11684-017-0582-z
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29651775/
+  status: published
+  verified_at: '2026-12-26'
+  license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
