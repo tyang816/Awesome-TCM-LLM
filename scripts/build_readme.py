@@ -1235,15 +1235,18 @@ def build_quick_find(buckets: dict[str, list[dict]]) -> str:
     return render_catalog_page(lines)
 
 
-def consultation_paper(entry: dict, lang: str) -> list[str]:
+def consultation_paper(entry: dict, lang: str, portal: str = DEFAULT_PORTAL) -> list[str]:
     """Keep the publication separate from the model download in the task guide."""
     zh = lang == "zh"
     links = entry["links"]
     labels = ("代码", "问诊数据", "模型权重") if zh else ("Code", "Dialogue data", "Weights")
     resources = [f"[PubMed]({links['PubMed']})"]
+    resources.append("[BibTeX](data/citations/medchatzh.bib)")
     resources.extend(f"[{label}]({links[key]})" for label, key in zip(labels, ("代码", "数据集", "模型")))
+    notes = "主站解读（需登录）" if zh else "Research notes (sign-in)"
+    resources.append(f"[{notes}]({portal.rstrip('/')}/items/medchatzh/)")
     return [
-        "### 中医问诊模型如何训练？" if zh else "### How do you train a model for TCM consultations?",
+        "### MedChatZH 如何学习中医问诊？" if zh else "### How did MedChatZH learn to handle TCM consultations?",
         "",
         f"**[{entry['paper_title']}]({links['论文']})**",
         "",
@@ -1302,7 +1305,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                   "", t("## 从研究任务入手", "## Start with a research task"), ""])
     index = catalog_index(buckets)
     if featured := index.get("medchatzh"):
-        lines.extend(consultation_paper(featured, lang))
+        lines.extend(consultation_paper(featured, lang, portal))
     lines.extend([
                   t("| 想做什么 | 模型或基准 | 代码和来源 |", "| Task | Model or benchmark | Code and sources |"),
                   "| --- | --- | --- |"])

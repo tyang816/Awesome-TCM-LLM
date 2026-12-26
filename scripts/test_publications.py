@@ -238,9 +238,17 @@ class QuickFindTests(unittest.TestCase):
                                         ("en", "README_EN.md", "## Start with a research task")]:
             page = (root / filename).read_text(encoding="utf-8")
             first = page.split(heading, 1)[1].strip().split("\n### ", 1)[0]
+            self.assertIn("MedChatZH", first.splitlines()[0])
             self.assertIn(f"[{paper['paper_title']}](https://doi.org/10.1016/j.compbiomed.2024.108290)", first)
+            self.assertIn("[BibTeX](data/citations/medchatzh.bib)", first)
+            self.assertIn("https://tcmlm.cn/items/medchatzh/", first)
             for key in ("PubMed", "代码", "数据集", "模型"):
                 self.assertIn(paper["links"][key], first)
+        citation = (root / "data/citations/medchatzh.bib").read_text(encoding="utf-8")
+        self.assertIn(" and ".join(paper["authors"]), " ".join(citation.split()))
+        self.assertIn(paper["paper_title"], citation.replace("{", "").replace("}", ""))
+        for key in ("doi", "venue", "year", "volume", "article_number"):
+            self.assertIn("{" + str(paper[key]) + "}", citation)
 
     def test_consultation_paper_links_the_article_before_its_resources(self):
         links = {key: f"https://example.org/{i}" for i, key in
