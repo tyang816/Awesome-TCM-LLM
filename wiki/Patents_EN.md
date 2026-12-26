@@ -4,11 +4,11 @@
 
 [中文](Patents.md)
 
-226 records by year of publication or grant. Verified family IDs　225 · Awaiting verification　1
+228 records by year of publication or grant. Verified family IDs　227 · Awaiting verification　1
 
-Main records　CN 149 · KR 36 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
+Main records　CN 151 · KR 36 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
 
-358 publication numbers including related documents　CN 197 · KR 57 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+362 publication numbers including related documents　CN 201 · KR 57 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 Search by publication, application or family number. Each family counts once. WO indicates an international publication. English headings describe the work. Check the original documents for titles, claims and legal status.
 
@@ -17,7 +17,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2026"></a>
 
 <details>
-<summary>2026 · 79</summary>
+<summary>2026 · 80</summary>
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[CN123299704A](https://patents.google.com/patent/CN123299704A/zh)] · Application CN202611565549.4A
 - [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[CN123277786A](https://patents.google.com/patent/CN123277786A/en)] · Application CN202611764737.XA
@@ -98,6 +98,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN121393712A*] **Matching TCM patterns to formulas with a graph neural network** The proposal represents patterns and formulas as graph nodes and describes how to retrieve candidates and explain a match. [Suzhou Hospital of Traditional Chinese Medicine] Family 98462530 [[CN121393712A](https://patents.google.com/patent/CN121393712A/zh)] · Application CN202411950327.5A
 - [*CN121331451A*] **Combining tongue images, heart rate and text in health assessments** Takes tongue image as the main signal, adds heart rate and self-reported text, and prompts DeepSeek to write a health-status assessment (published, not granted). Family 98347255 [[CN121331451A](https://patents.google.com/patent/CN121331451A/zh)] · Application CN202511462841.9A
 - [*CN121281871A*] **Automating clinical data processing with medical language model agents** One agent interprets the task and another uses processing tools to organise clinical records. The workflow maps free text to fields that can be compared across records. Family 98231136 [[CN121281871A](https://patents.google.com/patent/CN121281871A/zh)] · Application CN202511851720.3A
+- [*CN119517319B*] **Herb ranking with symptom semantics and residual attention** The method standardizes symptom and herb names, represents symptoms in context and combines several relationships to rank candidate herbs. [Hunan University of Chinese Medicine] Family 94646786 [[CN119517319B](https://patents.google.com/patent/CN119517319B/zh)] [[CN119517319A](https://patents.google.com/patent/CN119517319A/zh)] · Application CN202411775987.4A
 
 </details>
 
@@ -185,11 +186,12 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 12</summary>
+<summary>2023 · 13</summary>
 
 - [*CN115713083B*] **Finding spans before assigning entity types** The first model marks the start and end of a term. A second model compares each span with class prototypes. [Beijing Yuelai Health Technology Co ltd] Family 85234366 [[CN115713083B](https://patents.google.com/patent/CN115713083B/zh)] [[CN115713083A](https://patents.google.com/patent/CN115713083A/zh)] · Application CN202211475281.7A
 - [*KR102612471B1*] **Comparing relative ingredient proportions in formulas** The proposal compares ingredient proportions and combinations with a reference collection. The Korean and international publications share a family. [동국대학교 와이즈캠퍼스 산학협력단] Family 76130321 [[KR102612471B1](https://patents.google.com/patent/KR102612471B1/ko)] [[KR20210065025A](https://patents.google.com/patent/KR20210065025A/ko)] [[WO2021107376A1](https://patents.google.com/patent/WO2021107376A1/en)] · Application KR1020200111637A / PCT/KR2020/013264
 - [*CN117151102A*] **Tracing relations across sentences** The proposal aligns different names for the same concept and uses formula information to trace paths between distant mentions. [Yunnan University YNU] Family 88905332 [[CN117151102A](https://patents.google.com/patent/CN117151102A/zh)] · Application CN202311037068.2A
+- [*CN115050481B*] **Formula efficacy prediction with graph convolutions** The method connects formulas and herbs in a graph and models links between herbs to predict efficacy categories. [Hunan University of Chinese Medicine] Family 83160800 [[CN115050481B](https://patents.google.com/patent/CN115050481B/zh)] [[CN115050481A](https://patents.google.com/patent/CN115050481A/zh)] · Application CN202210683366.8A
 - [*CN116884567A*] **Retrieving prescription records using tongue features** The filing combines image features with a prescription collection. It also discusses dosage, which is outside herb-list-only benchmarks. [University of Electronic Science and Technology of China] Family 88256314 [[CN116884567A](https://patents.google.com/patent/CN116884567A/zh)] · Application CN202310871027.7A
 - [*KR20230141175A*] **Learning acupoint locations from body images** The system normalises body images and trains a convolutional network to map them to reference acupoint locations. [Pukyong National University Industry-Academic Cooperation Foundation] Family 88292304 [[KR20230141175A](https://patents.google.com/patent/KR20230141175A/ko)] [[KR102687411B1](https://patents.google.com/patent/KR102687411B1/ko)] · Application KR1020220040402A
 - [*CN116682536A*] **Modified Bert4Rec for TCM herb sets** East China Normal University proposes masking and encoding symptom and herb sets to adapt a recommendation model to prescriptions. [East China Normal University] Family 87788164 [[CN116682536A](https://patents.google.com/patent/CN116682536A/zh)] · Application CN202310539523.2A

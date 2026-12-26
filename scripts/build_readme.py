@@ -1398,6 +1398,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评估针灸与推拿训练', 'Assess acupuncture and Tuina training')} | "
                      f"[CME-AQA]({training}) · [{t('读片一致性', 'Reader agreement')}]({readers}) | "
                      f"[{t('核对文件、样本和评分', 'Files, cohorts and measures')}]({guide}) |")
+    formula = index.get("paper-tcm2vec", {}).get("links", {}).get("DOI")
+    ranking = index.get("paper-pmid-37257707", {}).get("links", {}).get("DOI")
+    if formula and ranking:
+        guide = "data/research/2026-12-27-formula-models.md"
+        lines.append(f"| {t('比较方剂分类与中药推荐', 'Compare formula classification and herb ranking')} | "
+                     f"[TCM2Vec]({formula}) · [SMRGAT]({ranking}) | "
+                     f"[{t('样本、代码和专利', 'Samples, code and patents')}]({guide}) |")
     leaf = index.get("leaf-tcm", {}).get("links", {}).get("论文")
     features = index.get("ds-leaf-tcm-features", {}).get("links", {}).get("文件目录")
     if leaf and features:

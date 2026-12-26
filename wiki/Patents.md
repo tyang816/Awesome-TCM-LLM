@@ -4,11 +4,11 @@
 
 [English](Patents_EN.md) · [收录进度](Coverage.md)
 
-共 226 条题录，按主文献的公开或公告年份排列。已核对 225 条的同族编号，另有 1 条待核对。
+共 228 条题录，按主文献的公开或公告年份排列。已核对 227 条的同族编号，另有 1 条待核对。
 
-按主文献编号统计　CN 149 · KR 36 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
+按主文献编号统计　CN 151 · KR 36 · JP 17 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
 
-含同族链接可查到 358 个不同的文献号　CN 197 · KR 57 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+含同族链接可查到 362 个不同的文献号　CN 201 · KR 57 · US 33 · JP 30 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 可搜索公开号、申请号或同族号。同族文献只计一项。WO 代表国际公布。标题概括技术内容，正式名称、权利要求与法律状态请查原文。
 
@@ -17,7 +17,7 @@
 <a name="catalog-year-2026"></a>
 
 <details>
-<summary>2026 · 79</summary>
+<summary>2026 · 80</summary>
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。已核对申请号、申请日和公开号，来源页的同族号仍为空。 [北京大学，北京博雅全健智算科技有限公司] [[CN123299704A](https://patents.google.com/patent/CN123299704A/zh)] · 申请号 CN202611565549.4A
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 申请人在 Google Patents 上显示为 Jiangxi University of Traditional Chinese Medicine（江西中医药大学），发明人徐焕华、杨昕、杨明、青贤等。 [江西中医药大学] 同族 102363531 [[CN123277786A](https://patents.google.com/patent/CN123277786A/en)] · 申请号 CN202611764737.XA
@@ -98,6 +98,7 @@
 - [*CN121393712A*] **一种基于图神经网络的中医证候与药方匹配推荐方法** 在图谱里分别表示证候和药方，再把输入的证候与候选方匹配。文献还描述了如何解释匹配结果。 [Suzhou Hospital of Traditional Chinese Medicine] 同族 98462530 [[CN121393712A](https://patents.google.com/patent/CN121393712A/zh)] · 申请号 CN202411950327.5A
 - [*CN121331451A*] **一种融合舌象、心率及文本的多模态健康状态评估方法** 以舌象为主、结合心率和使用者自述文本，用提示词引导DeepSeek大模型生成健康状态评估（公开，未授权） [刘家豪] 同族 98347255 [[CN121331451A](https://patents.google.com/patent/CN121331451A/zh)] · 申请号 CN202511462841.9A
 - [*CN121281871A*] **基于医学大语言模型多智能体的中医药临床数据自动化处理系统** 一个智能体负责理解任务，另一个调用工具整理临床记录。可查看非结构化文本怎样转换成便于比较的标准字段。 [四川大学华西医院] 同族 98231136 [[CN121281871A](https://patents.google.com/patent/CN121281871A/zh)] · 申请号 CN202511851720.3A
+- [*CN119517319B*] **结合症状语义和配伍关系推荐中药** 方法先统一症状和中药名称，再学习症状在方剂中的上下文，并综合多种关系给候选中药排序。阅读时可对照申请公开和授权文本的权利要求。 [Hunan University of Chinese Medicine] 同族 94646786 [[CN119517319B](https://patents.google.com/patent/CN119517319B/zh)] [[CN119517319A](https://patents.google.com/patent/CN119517319A/zh)] · 申请号 CN202411775987.4A
 
 </details>
 
@@ -185,11 +186,12 @@
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 12</summary>
+<summary>2023 · 13</summary>
 
 - [*CN115713083B*] **先找术语边界，再判断类别** 第一步标出术语从哪里开始、到哪里结束。第二步再拿这些片段与各类典型样本比较。 [Beijing Yuelai Health Technology Co ltd] 同族 85234366 [[CN115713083B](https://patents.google.com/patent/CN115713083B/zh)] [[CN115713083A](https://patents.google.com/patent/CN115713083A/zh)] · 申请号 CN202211475281.7A
 - [*KR102612471B1*] **对照处方中不同材料的相对比例** 把待比较的方剂与资料库中的方剂对照，关注各味材料的比例和组合。韩国文本与国际公布列在同一项。 [동국대학교 와이즈캠퍼스 산학협력단] 同族 76130321 [[KR102612471B1](https://patents.google.com/patent/KR102612471B1/ko)] [[KR20210065025A](https://patents.google.com/patent/KR20210065025A/ko)] [[WO2021107376A1](https://patents.google.com/patent/WO2021107376A1/en)] · 申请号 KR1020200111637A / PCT/KR2020/013264
 - [*CN117151102A*] **追踪医案中跨句出现的关系** 先把写法不同、含义相近的术语对齐，再借助方剂信息追踪相隔较远的术语怎样联系。 [Yunnan University YNU] 同族 88905332 [[CN117151102A](https://patents.google.com/patent/CN117151102A/zh)] · 申请号 CN202311037068.2A
+- [*CN115050481B*] **用方药关系图预测方剂功效** 把方剂和中药画成两类节点，既记录药物属于哪些方剂，也记录药物间的联系。方法根据这些关系预测方剂的功效类别。 [Hunan University of Chinese Medicine] 同族 83160800 [[CN115050481B](https://patents.google.com/patent/CN115050481B/zh)] [[CN115050481A](https://patents.google.com/patent/CN115050481A/zh)] · 申请号 CN202210683366.8A
 - [*CN116884567A*] **结合舌象特征与处方库检索的中药推荐** 电子科技大学的申请把舌照特征与已有处方库结合起来。文本还讨论剂量信息，不能直接拿它和只预测药名的任务比较。 [University of Electronic Science and Technology of China] 同族 88256314 [[CN116884567A](https://patents.google.com/patent/CN116884567A/zh)] · 申请号 CN202310871027.7A
 - [*KR20230141175A*] **基于机器学习的经穴位置识别系统及方法** 把不同部位的人体图像转换到统一尺度，再用卷积网络学习图像与标准经穴位置之间的对应关系。 [부경대학교 산학협력단] 同族 88292304 [[KR20230141175A](https://patents.google.com/patent/KR20230141175A/ko)] [[KR102687411B1](https://patents.google.com/patent/KR102687411B1/ko)] · 申请号 KR1020220040402A
 - [*CN116682536A*] **改进 Bert4Rec 的中医药方推荐方法** 华东师范大学的方案从症状集合和中药集合中遮蔽部分条目，再训练模型恢复它们。可以比较推荐系统怎样利用无顺序的输入。 [East China Normal University] 同族 87788164 [[CN116682536A](https://patents.google.com/patent/CN116682536A/zh)] · 申请号 CN202310539523.2A

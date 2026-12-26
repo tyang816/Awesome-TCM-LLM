@@ -72,7 +72,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（66）
+## 附代码的研究（68）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -135,6 +135,8 @@
 | 2024 | PresRecRF | [代码](<https://github.com/2020MEAI/PresRecRF>) · [论文](<https://doi.org/10.1016/j.phymed.2024.156116>) |
 | 2024 | PresRecST | [代码](<https://github.com/2020MEAI/PresRecST>) · [论文](<https://doi.org/10.1093/jamia/ocae066>) |
 | 2024 | 用 InternLM2 微调中药问答模型的示例 | [代码](<https://github.com/kofancy2023/internlm2-chat-cmed>) |
+| 2023 | TCM2Vec · 用无标签方剂学习药物关系 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) · [论文](<https://link.springer.com/article/10.1007/s11042-023-14701-w>) |
+| 2023 | TCM2Vec · 药物向量与方剂分类代码 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) |
 | 2023 | XrayGLM | [代码](<https://github.com/WangRongsheng/XrayGLM>) |
 | 2022 | KDHR | [代码](<https://github.com/Rao-Yulong/KDHR>) · [论文](<https://doi.org/10.1016/j.neunet.2021.11.010>) |
 | 2022 | 机器学习预后模型：中药对Ⅰ–Ⅲ期结直肠癌复发转移的影响 | [代码](<https://gitee.com/doctortangmo/TCM-CRC-prognostic-model>) · [论文](<https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.1044344/full>) |

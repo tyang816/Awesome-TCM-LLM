@@ -27989,7 +27989,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "湖南中医药大学信息科学与工程学院院长、教授、博士生导师。做中医药大数据和方剂功效的可计算研究。",
+      "summary_zh": "湖南中医药大学教授、中医药信息学博士生导师。研究如何从中医药数据解释方剂功效。学院开题和答辩公告还列出他指导的药物向量、方剂推荐、影像分割等硕士课题，历年记录可按课题回查。",
       "orgs": [
         "湖南中医药大学信息科学与工程学院"
       ],
@@ -27998,13 +27998,74 @@
         "university"
       ],
       "links": {
-        "主页": "https://xxgc.hnucm.edu.cn/info/1036/2522.htm"
+        "学院简介": "https://xxgc.hnucm.edu.cn/info/1012/6209.htm",
+        "导师介绍": "https://xxgc.hnucm.edu.cn/info/1036/2522.htm",
+        "2021 开题": "https://xxgc.hnucm.edu.cn/info/1011/3541.htm",
+        "2024 答辩": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm",
+        "方剂表示研究": "https://doi.org/10.1007/s11042-023-14701-w",
+        "补益方分类": "https://pubmed.ncbi.nlm.nih.gov/35597515/",
+        "中药推荐": "https://pubmed.ncbi.nlm.nih.gov/37257707/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "doctoral",
-      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/2522.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1012/6209.htm",
+      "supervision_checked_at": "2026-12-27",
+      "mentoring_records": [
+        {
+          "student": "程宁",
+          "topic": "多标签分类",
+          "notice_date": "2021-01-05",
+          "stage": "proposal",
+          "source": "https://xxgc.hnucm.edu.cn/info/1011/3541.htm"
+        },
+        {
+          "student": "高婉卿",
+          "topic": "方剂的词向量表示",
+          "notice_date": "2021-01-05",
+          "stage": "proposal",
+          "source": "https://xxgc.hnucm.edu.cn/info/1011/3541.htm"
+        },
+        {
+          "student": "杨晓艳",
+          "topic": "图注意力与方剂推荐",
+          "notice_date": "2024-06-06",
+          "stage": "defence_notice",
+          "source": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+        },
+        {
+          "student": "许志祥",
+          "topic": "卒中 CT 影像分割",
+          "notice_date": "2024-06-06",
+          "stage": "defence_notice",
+          "source": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+        },
+        {
+          "student": "李旺珍",
+          "topic": "草药成分预测",
+          "notice_date": "2024-06-06",
+          "stage": "defence_notice",
+          "source": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+        },
+        {
+          "student": "李梦雅",
+          "topic": "针灸文献与类风湿关节炎研究",
+          "notice_date": "2024-06-06",
+          "stage": "defence_notice",
+          "source": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+        }
+      ],
+      "related_ids": [
+        "paper-tcm2vec",
+        "paper-pmid-41396747",
+        "paper-pmid-41409597",
+        "paper-pmid-37257707",
+        "paper-pmid-35597515",
+        "paper-pmid-35003231",
+        "paper-pmid-29600663",
+        "patent-cn115050481b",
+        "patent-cn119517319b"
+      ]
     },
     {
       "id": "person-xiao-xiaoxia",
@@ -54283,7 +54344,7 @@
       "year": 2021,
       "venue": "Front Genet",
       "doi": "10.3389/fgene.2021.807825",
-      "summary_zh": "研究使用文献中的 2,664 首卒中相关方剂，参照《医方集解》的 19 个功效类别构建文本分类任务。比较结果前先核对类别定义。",
+      "summary_zh": "研究收集 2,664 首卒中相关方剂，以《医方集解》中的 19 种功效为依据，为每一类分别训练一个判断模型。作者还测试了增加少数类训练样本对分类结果的影响。",
       "tags": [
         "prescription",
         "history",
@@ -54291,11 +54352,35 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3389/fgene.2021.807825",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35003231/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35003231/",
+        "Europe PMC": "https://europepmc.org/article/MED/35003231",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8727750/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.",
+      "paper_title": "An Improved Deep Learning Model: S-TextBLCNN for Traditional Chinese Medicine Formula Classification",
+      "first_author": "Ning Cheng",
+      "authors": [
+        "Ning Cheng",
+        "Yue Chen",
+        "Wanqing Gao",
+        "Jiajun Liu",
+        "Qunfu Huang",
+        "Cheng Yan",
+        "Xindi Huang",
+        "Changsong Ding"
+      ],
+      "pmid": "35003231",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "date": "2021.12.22",
+      "volume": "12",
+      "article_number": "807825",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
     },
     {
       "id": "surv-pmid-33763147",
@@ -83299,6 +83384,389 @@
       "date": "2026.11.24",
       "access_checked_at": "2026-12-27",
       "source_title": "Advancing Traditional Chinese Medicine Inspection Through Artificial Intelligence: A Scoping Review"
+    },
+    {
+      "id": "paper-tcm2vec",
+      "status": "published",
+      "summary_zh": "作者先用 31,114 首无标签方剂学习药物之间的关系，再用两组有标签的方剂检验分类效果。1,036 首用于单标签多分类，1,723 首允许一方多种功效。模型预测的是文献中的功效标签。",
+      "verified_at": "2026-12-27",
+      "name": "TCM2Vec · 用无标签方剂学习药物关系",
+      "type": "resource",
+      "authors": [
+        "Wanqing Gao",
+        "Ning Cheng",
+        "Guojiang Xin",
+        "Sommai Khantong",
+        "Changsong Ding"
+      ],
+      "first_author": "Wanqing Gao",
+      "paper_title": "TCM2Vec: a detached feature extraction deep learning approach of traditional Chinese medicine for formula efficacy prediction",
+      "year": 2023,
+      "date": "2023.03.09",
+      "volume": "82",
+      "pages": "26987-27004",
+      "doi": "10.1007/s11042-023-14701-w",
+      "venue": "Multimedia Tools and Applications",
+      "tags": [
+        "prescription",
+        "embeddings",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11042-023-14701-w",
+        "论文": "https://link.springer.com/article/10.1007/s11042-023-14701-w",
+        "代码": "https://github.com/Gao-WQ/TCM2Vec",
+        "资料登记": "https://doi.org/10.60692/wk07k-f0521",
+        "登记系列": "https://doi.org/10.60692/e150n-n9657"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "CC BY 4.0 for the article. The repository provides only part of the data.",
+      "secondary_records": [
+        "10.60692/e150n-n9657",
+        "10.60692/wk07k-f0521"
+      ],
+      "related_ids": [
+        "tool-tcm2vec",
+        "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "tool-tcm2vec",
+      "status": "published",
+      "summary_zh": "FMh2v 目录放预训练程序、无标签数据和中药别名表。DECNN 目录将单标签和多标签样例分开，另有分类模型。作者说明受商业数据限制，只公开了部分资料，不能按文件名推算样例数。",
+      "verified_at": "2026-12-27",
+      "name": "TCM2Vec · 药物向量与方剂分类代码",
+      "type": "resource",
+      "venue": "GitHub",
+      "year": 2023,
+      "year_basis": "配套论文发表年份",
+      "source_revision": "081df0bc3338224567040c8fe1f15634982a2396",
+      "tags": [
+        "code",
+        "tool",
+        "embeddings",
+        "prescription"
+      ],
+      "access": "sample",
+      "access_checked_at": "2026-12-27",
+      "links": {
+        "代码": "https://github.com/Gao-WQ/TCM2Vec",
+        "固定版本": "https://github.com/Gao-WQ/TCM2Vec/tree/081df0bc3338224567040c8fe1f15634982a2396",
+        "无标签样例": "https://github.com/Gao-WQ/TCM2Vec/tree/081df0bc3338224567040c8fe1f15634982a2396/FMh2v/data",
+        "分类样例": "https://github.com/Gao-WQ/TCM2Vec/tree/081df0bc3338224567040c8fe1f15634982a2396/DECNN/data",
+        "预训练": "https://github.com/Gao-WQ/TCM2Vec/tree/081df0bc3338224567040c8fe1f15634982a2396/FMh2v/run",
+        "分类模型": "https://github.com/Gao-WQ/TCM2Vec/tree/081df0bc3338224567040c8fe1f15634982a2396/DECNN/models"
+      },
+      "license_note": "No repository license was visible in the top-level listing at this revision. The authors state that commercial restrictions limit the released data.",
+      "related_ids": [
+        "paper-tcm2vec"
+      ]
+    },
+    {
+      "id": "paper-pmid-41396747",
+      "status": "published",
+      "summary_zh": "研究将药物、功效、症状之间的关系与局部配伍线索结合，在两套数据上比较推荐列表的前十名。Precision@10 反映前十项与参考答案的重合程度，不能据此推断治疗效果。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1109/jbhi.2025.3644489",
+      "type": "resource",
+      "name": "MRHAF: Multi-Relational Hierarchical Attention With Hybrid Knowledge Fusion for Explainable Herb Recommendations",
+      "paper_title": "MRHAF: Multi-Relational Hierarchical Attention With Hybrid Knowledge Fusion for Explainable Herb Recommendations",
+      "title_zh": "MRHAF 如何给候选中药排序",
+      "first_author": "Xiaoyan Yang",
+      "authors": [
+        "Xiaoyan Yang",
+        "Yiyu Luo",
+        "Changsong Ding"
+      ],
+      "pmid": "41396747",
+      "tags": [
+        "recommendation",
+        "kg",
+        "prescription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/jbhi.2025.3644489",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41396747/",
+        "Europe PMC": "https://europepmc.org/article/MED/41396747"
+      },
+      "year": 2026,
+      "venue": "IEEE J Biomed Health Inform",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.",
+      "volume": "30",
+      "issue": "7",
+      "pages": "5734-5747",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "paper-pmid-41409597",
+      "status": "published",
+      "summary_zh": "研究从古今文献整理 2,301 首卒中相关方剂，将药物、代谢物和功效连成图。在类别平衡的数据上，模型准确率为 0.843，AUC 为 0.853。阅读结果时还要查看类别不平衡时的表现。",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fphar.2025.1570094",
+      "type": "resource",
+      "name": "TCMRGAT: Relational graph attention networks for predicting stroke treatment efficacy of traditional Chinese medicine prescriptions",
+      "paper_title": "TCMRGAT: Relational graph attention networks for predicting stroke treatment efficacy of traditional Chinese medicine prescriptions",
+      "title_zh": "TCMRGAT 如何分析卒中相关方剂",
+      "first_author": "Ning Cheng",
+      "authors": [
+        "Ning Cheng",
+        "Changsong Ding",
+        "Xuekun Song"
+      ],
+      "pmid": "41409597",
+      "tags": [
+        "kg",
+        "prescription",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2025.1570094",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41409597/",
+        "Europe PMC": "https://europepmc.org/article/MED/41409597",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705623/"
+      },
+      "year": 2025,
+      "venue": "Front Pharmacol",
+      "year_basis": "期刊卷期年份",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2025.12.02",
+      "volume": "16",
+      "article_number": "1570094",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "paper-pmid-37257707",
+      "status": "published",
+      "summary_zh": "同一味药在不同症状组合中的作用可能不同。研究用多张图表示这种关系，在公开数据和自建数据上分别检查推荐列表前五项的准确性与覆盖程度。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.jep.2023.116693",
+      "type": "resource",
+      "name": "SMRGAT: A traditional Chinese herb recommendation model based on a multi-graph residual attention network and semantic knowledge fusion",
+      "paper_title": "SMRGAT: A traditional Chinese herb recommendation model based on a multi-graph residual attention network and semantic knowledge fusion",
+      "title_zh": "SMRGAT 如何从症状推荐中药",
+      "first_author": "Xiaoyan Yang",
+      "authors": [
+        "Xiaoyan Yang",
+        "Changsong Ding"
+      ],
+      "pmid": "37257707",
+      "tags": [
+        "kg",
+        "prescription",
+        "recommendation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2023.116693",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37257707/",
+        "Europe PMC": "https://europepmc.org/article/MED/37257707"
+      },
+      "year": 2023,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check the publisher and separate data and code terms before reuse.",
+      "date": "2023.05.30",
+      "volume": "315",
+      "article_number": "116693",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "paper-pmid-35597515",
+      "status": "published",
+      "summary_zh": "研究从《金匮要略》《景岳全书》《医宗金鉴》等古籍整理 214 首补益方，把药性信息和方药关系放到图中。测试集宏平均 F1 为 83.51%，适合用来比较不同功效类别的分类表现。",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.ymeth.2022.05.003",
+      "type": "resource",
+      "name": "HPE-GCN: Predicting efficacy of tonic formulae via graph convolutional networks integrating traditionally defined herbal properties",
+      "paper_title": "HPE-GCN: Predicting efficacy of tonic formulae via graph convolutional networks integrating traditionally defined herbal properties",
+      "title_zh": "HPE-GCN 如何给古籍中的补益方分类",
+      "first_author": "Jiajun Liu",
+      "authors": [
+        "Jiajun Liu",
+        "Qunfu Huang",
+        "Xiaoyan Yang",
+        "Changsong Ding"
+      ],
+      "pmid": "35597515",
+      "tags": [
+        "prescription",
+        "classification",
+        "kg",
+        "classics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ymeth.2022.05.003",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35597515/",
+        "Europe PMC": "https://europepmc.org/article/MED/35597515"
+      },
+      "year": 2022,
+      "venue": "Methods",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "date": "2022.05.18",
+      "volume": "204",
+      "pages": "101-109",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "paper-pmid-29600663",
+      "status": "published",
+      "summary_zh": "论文讨论中药和方剂记录的字段不统一、关系复杂时如何组织和检索。作者在 Hadoop 上用实际资料测试查询效率和信息完整性，适合用来追溯中医药数据库的设计思路。",
+      "verified_at": "2026-12-27",
+      "doi": "10.19540/j.cnki.cjcmm.20171208.002",
+      "type": "resource",
+      "name": "[Traditional Chinese Medicine data management policy in big data environment]",
+      "paper_title": "[Traditional Chinese Medicine data management policy in big data environment]",
+      "title_zh": "药材和方剂资料怎样存储和查询",
+      "first_author": "Yang Liang",
+      "authors": [
+        "Yang Liang",
+        "Chang-Song Ding",
+        "Xin-di Huang",
+        "Le Deng"
+      ],
+      "pmid": "29600663",
+      "tags": [
+        "infrastructure",
+        "database",
+        "prescription"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.19540/j.cnki.cjcmm.20171208.002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29600663/",
+        "Europe PMC": "https://europepmc.org/article/MED/29600663"
+      },
+      "year": 2018,
+      "venue": "Zhongguo Zhong Yao Za Zhi",
+      "year_basis": "期刊卷期年份",
+      "access": "public-record",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher and separate data and code terms before reuse.",
+      "volume": "43",
+      "issue": "4",
+      "pages": "840-846",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "patent-cn115050481b",
+      "status": "published",
+      "summary_zh": "把方剂和中药画成两类节点，既记录药物属于哪些方剂，也记录药物间的联系。方法根据这些关系预测方剂的功效类别。",
+      "verified_at": "2026-12-27",
+      "name": "用方药关系图预测方剂功效",
+      "type": "patent",
+      "year": 2023,
+      "date": "2023.10.31",
+      "tags": [
+        "patent",
+        "prescription",
+        "kg"
+      ],
+      "venue": "CN115050481B",
+      "patent_family_id": "83160800",
+      "application_number": "CN202210683366.8A",
+      "priority_date": "2022-06-17",
+      "filing_date": "2022-06-17",
+      "publication_date": "2023-10-31",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于图卷积神经网络的中医方剂功效预测方法",
+      "links": {
+        "CN115050481B": "https://patents.google.com/patent/CN115050481B/zh",
+        "CN115050481A": "https://patents.google.com/patent/CN115050481A/zh"
+      },
+      "orgs": [
+        "Hunan University of Chinese Medicine"
+      ],
+      "inventors": [
+        "丁长松",
+        "刘佳俊",
+        "李力松",
+        "黄辛迪",
+        "梁杨",
+        "黄群富",
+        "程宁"
+      ],
+      "family_members": [
+        {
+          "publication": "CN115050481A",
+          "application_number": "CN202210683366.8A",
+          "date": "2022-09-13",
+          "source": "https://patents.google.com/patent/CN115050481A/zh"
+        }
+      ],
+      "license_note": "Bibliographic references to the published application and grant. Check the national register for current rights and claims.",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
+    },
+    {
+      "id": "patent-cn119517319b",
+      "status": "published",
+      "summary_zh": "方法先统一症状和中药名称，再学习症状在方剂中的上下文，并综合多种关系给候选中药排序。阅读时可对照申请公开和授权文本的权利要求。",
+      "verified_at": "2026-12-27",
+      "name": "结合症状语义和配伍关系推荐中药",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.01.02",
+      "tags": [
+        "patent",
+        "prescription",
+        "kg"
+      ],
+      "venue": "CN119517319B",
+      "patent_family_id": "94646786",
+      "application_number": "CN202411775987.4A",
+      "priority_date": "2024-12-05",
+      "filing_date": "2024-12-05",
+      "publication_date": "2026-01-02",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识驱动与残差注意力网络的中药推荐方法",
+      "links": {
+        "CN119517319B": "https://patents.google.com/patent/CN119517319B/zh",
+        "CN119517319A": "https://patents.google.com/patent/CN119517319A/zh"
+      },
+      "orgs": [
+        "Hunan University of Chinese Medicine"
+      ],
+      "inventors": [
+        "丁长松",
+        "杨晓艳",
+        "李力松",
+        "梁杨",
+        "黄辛迪",
+        "梁茂林",
+        "李方成"
+      ],
+      "family_members": [
+        {
+          "publication": "CN119517319A",
+          "application_number": "CN202411775987.4A",
+          "date": "2025-02-25",
+          "source": "https://patents.google.com/patent/CN119517319A/zh"
+        }
+      ],
+      "license_note": "Bibliographic references to the published application and grant. Check the national register for current rights and claims.",
+      "related_ids": [
+        "person-ding-changsong"
+      ]
     }
   ]
 }

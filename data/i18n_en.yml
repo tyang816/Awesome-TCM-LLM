@@ -3805,8 +3805,8 @@ person-ma-xingguang:
   orgs_en:
   - School of Management, Beijing University of Chinese Medicine
 person-ding-changsong:
-  name_en: Changsong Ding
-  summary_en: Dean, professor, and doctoral supervisor at Hunan University of Chinese Medicine. Studies Chinese-medicine big data and computable formula effects.
+  name_en: Changsong Ding · Hunan University of Chinese Medicine
+  summary_en: Professor and doctoral supervisor in TCM informatics at Hunan University of Chinese Medicine. His work examines how formulas relate to efficacy labels. Departmental notices document graduate supervision on embeddings, formula recommendation and image segmentation.
   orgs_en:
   - School of Informatics, Hunan University of Chinese Medicine
 person-xiao-xiaoxia:
@@ -7070,8 +7070,8 @@ surv-pmid-34931589:
   name_en: 'Machine Learning Approaches in Traditional Chinese Medicine: A Systematic Review'
   summary_en: The review organizes machine learning methods by four functions and eight TCM application areas, offering a task-oriented route into the literature.
 paper-pmid-35003231:
-  name_en: 'An Improved Deep Learning Model: S-TextBLCNN for Traditional Chinese Medicine Formula Classification'
-  summary_en: The model classifies 2,664 stroke-related formulas from the literature using 19 functional categories drawn from Yifang Jijie. Compare label definitions before reusing the task.
+  name_en: S-TextBLCNN · Classifying traditional formulas
+  summary_en: The researchers used 2,664 stroke-related formulas and 19 efficacy categories from Yifang Jijie. They trained a separate binary classifier per category and examined oversampling for class imbalance.
 surv-pmid-33763147:
   name_en: Development and Application of Artificial Intelligence in Auxiliary TCM Diagnosis
   summary_en: This review documents the applications and limitations of AI-assisted diagnosis in Chinese medicine at the time of publication. It offers historical context for later multimodal studies.
@@ -10125,3 +10125,30 @@ paper-osf-tkud5:
 paper-osf-dj469:
   summary_en: The authors plan to map digitization, measurement and classification in TCM inspection. At registration, pilot searching was complete and formal screening and data charting had yet to begin.
   name_en: Review protocol · Quantifying TCM inspection with AI
+paper-tcm2vec:
+  summary_en: TCM2Vec learns herb representations from 31,114 unlabeled formulas. It then predicts one category for each of 1,036 formulas and allows multiple efficacy labels for another task involving 1,723 formulas. These are literature labels.
+  name_en: TCM2Vec · Learning from formulas without labels
+tool-tcm2vec:
+  summary_en: FMh2v contains pretraining scripts, unlabeled examples and an herb alias table. DECNN separates single-label and multi-label examples and provides classifiers. The authors released only part of the experimental data.
+  name_en: TCM2Vec · FMh2v and DECNN code with partial data
+paper-pmid-41396747:
+  summary_en: MRHAF combines global relations among herbs, effects and symptoms with local interactions. Precision@10 on two benchmarks measures how many of ten ranked items match the reference. Clinical outcomes require separate evidence.
+  name_en: MRHAF · Ranking herbs with multiple graphs
+paper-pmid-41409597:
+  summary_en: The authors compiled 2,301 stroke-related prescriptions and connected herbs, metabolites and effects. On balanced data they report accuracy of 0.843 and AUC of 0.853. Compare the imbalanced setting separately.
+  name_en: TCMRGAT · Graphs of stroke-related prescriptions
+paper-pmid-37257707:
+  summary_en: SMRGAT represents multiple relationships between symptoms and herbs. The study measures precision, recall and F1 for the top five suggestions separately on public and in-house data.
+  name_en: SMRGAT · Ranking herbs from symptom descriptions
+paper-pmid-35597515:
+  summary_en: The study assembled 214 tonic formulas from classical texts. HPE-GCN combines herb properties with formula–herb relationships. Test macro F1 was 83.51%, weighting each efficacy category equally.
+  name_en: HPE-GCN · Classifying tonic formulas in classic texts
+paper-pmid-29600663:
+  summary_en: The authors examine storage and retrieval when records for herbs and prescriptions vary in structure. They test query efficiency and completeness with TCM records on Hadoop.
+  name_en: Managing TCM herb and prescription records
+patent-cn115050481b:
+  summary_en: The method connects formulas and herbs in a graph and models links between herbs to predict efficacy categories.
+  name_en: Formula efficacy prediction with graph convolutions
+patent-cn119517319b:
+  summary_en: The method standardizes symptom and herb names, represents symptoms in context and combines several relationships to rank candidate herbs. The application and grant provide separate claim texts.
+  name_en: Herb ranking with symptom semantics and residual attention
