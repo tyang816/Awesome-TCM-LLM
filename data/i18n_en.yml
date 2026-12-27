@@ -548,7 +548,7 @@ ds-tcm-ladder:
   title_en: TCM-Ladder
 ds-tcm-tongue:
   title_en: TCM-Tongue
-  summary_en: The split is 5,594 training, 572 validation and 553 test images. Both repositories mention 21 classes but enumerate 20 labels numbered 0–19. The last two names, xinfeiao and xinfeitu, appear in opposite orders. Verify the mapping before reuse. The journal mentions academic use of annotations.
+  summary_en: The 6,719 images split into 5,594 for training, 572 for validation and 553 for testing. Dryad v5 uses the title TMC-Tongue. Its prose mentions 21 classes, but the mapping is 0–19 with xinfeitu at 18 and xinfeiao at 19. Compare the last two labels across releases.
 ds-tcm-vision:
   title_en: TCM-Vision-Benchmark
   summary_en: The ShizhenGPT visual benchmark covers herbs, tongue images, eyes and other tasks. The introduction says seven sections. Eight table rows sum to 7,204 samples before any cross-task deduplication. All four file IDs match the mirror.
@@ -3560,7 +3560,7 @@ person-namiki-takao:
   - Chiba University
 person-kawanabe-tadaaki:
   name_en: Tadaaki Kawanabe
-  summary_en: Deputy director at Kitasato University Kitasato Institute Hospital. Uses machine learning to quantify Kampo tongue findings and built a tongue-image database of healthy subjects.
+  summary_en: Deputy director at Kitasato University Kitasato Institute Hospital. He led a tongue feature database project from 2014 to 2017, studied colour quantification and is named on two Japanese patent applications.
   orgs_en:
   - Kitasato University Kitasato Institute Hospital
 person-park-yeoncheol:
@@ -11319,3 +11319,119 @@ paper-cmedqa-2017:
 paper-vietmedkg-2025:
   name_en: 'VietMedKG: Knowledge Graph and Benchmark for Traditional Vietnamese Medicine'
   summary_en: VietMedKG translates and filters TCM graph resources, distinguishes shared and Vietnamese concepts and builds a graph-based question-answering benchmark.
+paper-pmid-26525056:
+  name_en: Color Correction Parameter Estimation on the Smartphone and Its Application to Automatic Tongue Diagnosis
+  summary_en: Paired photographs with and without flash help a support vector machine estimate lighting and select a colour correction matrix.
+paper-pmid-17281824:
+  name_en: Computer aided tongue diagnosis system
+  summary_en: This 2005 conference paper describes image capture, colour correction and a Bayesian network tested with 544 patients and 56 healthy volunteers.
+paper-pmid-36836505:
+  name_en: Construction of Tongue Image-Based Machine Learning Model for Screening Patients with Gastric Precancerous Lesions
+  summary_en: AITongue compared conventional risk factors with a model that also used tongue images in five-fold validation on a cohort of 1,995 people.
+paper-pmid-38459518:
+  name_en: 'Artificial intelligence in tongue diagnosis: classification of tongue lesions and normal tongue images using deep convolutional neural network'
+  summary_en: This oral imaging study compares four networks and majority voting on tongue photographs from 623 people. It provides a methodological comparison for tongue image classification.
+paper-pmid-36693892:
+  name_en: Reliability of non-contact tongue diagnosis for Sjögren's syndrome using machine learning method
+  summary_en: Researchers measured colour in four tongue regions and compared logistic regression, support vector machines and random forests for groups defined by Sjögren’s syndrome.
+paper-pmid-29065640:
+  name_en: A Fast SVM-Based Tongue's Colour Classification Aided by k -Means Clustering Identifiers and Colour Attributes as Computer-Assisted Tool for Tongue Diagnosis
+  summary_en: A Malaysian and Japanese team clustered pixels into background and colour regions before using a support vector machine to classify tongue colour.
+paper-pmid-26474972:
+  name_en: 'The association between objective tongue color and endoscopic findings: results from the Kyushu and Okinawa population study (KOPS)'
+  summary_en: The study compared measurements at the edge, back, middle and tip of the tongue with endoscopy and laboratory findings.
+paper-pmid-42137180:
+  name_en: Prior-guided feature fusion for tongue image-based gastrointestinal disease auxiliary diagnosis
+  summary_en: The study uses a TransNeXt backbone and channel gating to combine local and global tongue features with clinical information in a multicentre study.
+paper-pmid-42740897:
+  name_en: A cross-modal feature fusion model integrating tongue image phenotypes and accessible endocrine profiles for the screening of polycystic ovary syndrome
+  summary_en: The study combines colour, texture and coating features with clinical variables to compare classification models for polycystic ovary syndrome.
+paper-pmid-40956751:
+  name_en: 'T2Net: Tongue Image-Based T2DM Detection via Simulated Clinical Diagnostic Reasoning'
+  summary_en: T2Net uses the DMT collection to study type 2 diabetes classification. It locates regions, combines clues and estimates confidence in each prediction.
+paper-pmid-40012785:
+  name_en: Cross-population tongue image features and tongue coating microbiome changes in the evolution of colorectal cancer
+  summary_en: The study compares tongue images and coating microbiota across healthy participants and groups with colorectal adenoma or colorectal cancer.
+paper-pmid-39280030:
+  name_en: 'Tongue color parameters in predicting the degree of coronary stenosis: a retrospective cohort study of 282 patients with coronary angiography'
+  summary_en: This retrospective study compares tongue colour parameters in 282 people grouped by coronary angiography findings.
+paper-tongue-wang-color-2013:
+  name_en: A high quality color imaging system for computerized tongue image analysis
+  summary_en: The paper focuses on colour image acquisition for computerised tongue analysis.
+paper-tongue-bai-coating-2009:
+  name_en: 'Automatic extraction of tongue coatings from digital images: A traditional Chinese medicine diagnostic tool'
+  summary_en: An early study of extracting the coating region from digital photographs for separate analysis.
+paper-tongue-qu-dnn-2017:
+  name_en: Automatic Tongue Image Segmentation for Traditional Chinese Medicine Using Deep Neural Network
+  summary_en: This 2017 proceedings chapter addresses tongue segmentation using a deep neural network.
+paper-tongue-li-level-set-2010:
+  name_en: The Segmentation of the Body of Tongue Based on the Improved Level Set in TCM
+  summary_en: This chapter studies tongue boundary extraction using a modified level-set method.
+paper-tongue-kawanabe-2016:
+  name_en: Quantification of tongue colour using machine learning in Kampo medicine
+  summary_en: The team used DS01-B images from 1,080 Japanese participants to quantify colour differences in Kampo tongue assessment.
+paper-tongue-lo-atds-2009:
+  name_en: Automatic Tongue Diagnosis System
+  summary_en: The 2009 BMEI paper presents an automatic tongue diagnosis system and provides a starting point for tracing later work.
+paper-tongue-shi-snake-2013:
+  name_en: 'C2G2FSnake: automatic tongue image segmentation utilizing prior knowledge'
+  summary_en: C2G2FSnake incorporates prior information into contour-based tongue segmentation.
+paper-tongue-li-realtime-2019:
+  name_en: Automatic Tongue Image Segmentation For Real-Time Remote Diagnosis
+  summary_en: This BIBM 2019 paper studies automatic tongue segmentation for real-time remote assessment.
+paper-tongue-li-matting-2017:
+  name_en: Automatic tongue image matting for remote medical diagnosis
+  summary_en: The BIBM paper studies image matting to isolate the tongue from the background in remote assessment.
+paper-tongue-zhang-fissure-2018:
+  name_en: Computer Identification and Quantification of Fissured Tongue Diagnosis
+  summary_en: This BIBM 2018 paper covers both detection and quantification of fissures on the tongue.
+paper-tongue-gao-system-2008:
+  name_en: A Novel Computerized System for Tongue Diagnosis
+  summary_en: A 2008 conference record on computerised tongue diagnosis provides a reference for early system design.
+paper-tongue-guo-contour-2016:
+  name_en: Adaptive active contour model based automatic tongue image segmentation
+  summary_en: The paper examines adaptive active contours for automatic tongue segmentation.
+paper-tongue-li-hsv-2017:
+  name_en: A Tongue Image Segmentation Method Based on Enhanced HSV Convolutional Neural Network
+  summary_en: This proceedings chapter combines enhanced HSV colour information and a convolutional network for tongue segmentation.
+paper-tongue-bhatnagar-2024:
+  name_en: Convolution Neural Network Based Multi-Label Disease Detection Using Smartphone Captured Tongue Images
+  summary_en: The study examines multi-label classification with a convolutional network on smartphone tongue images.
+paper-tongue-kawanabe-2020:
+  name_en: Correlation between tongue body colour, as quantified by machine learning, and clinical indices
+  summary_en: The authors quantified tongue body colour in 816 participants and examined associations with age, body mass index and haemoglobin, among other measures.
+paper-tongue-gao-bish-2026:
+  name_en: A Tongue Image Dataset with Pathological Annotations for AI-assisted Diagnosis in Traditional Chinese Medicine
+  summary_en: The article reports 20 categories, a mean of 2.54 labels per image and comparisons of 12 detection models on 6,719 photographs.
+paper-tongue-zhong-coating-2023:
+  name_en: A dataset of stained tongue fur images of TCM
+  summary_en: The data paper documents short-term food staining and comparison images. ScienceDB version 2 links explicitly to this publication.
+ds-dmt-t2net:
+  name_en: DMT tongue images for type 2 diabetes classification
+  summary_en: T2Net used the DMT collection. The project requires a signed data use agreement. Access to the README does not establish permission to obtain or redistribute images.
+person-odaguchi-hiroshi:
+  name_en: Hiroshi Odaguchi
+  summary_en: Heads clinical research at the Kampo and Acupuncture Center at Kitasato University Kitasato Institute Hospital. His publications include tongue colour measurement, abdominal examination models and medical education.
+  orgs_en:
+  - Kitasato University Kitasato Institute Hospital
+patent-jp2019180748a:
+  name_en: Detecting tooth marks along the tongue margin
+  summary_en: Candidate pixels are selected by brightness or colour and compared with nearby edges to locate tooth marks. The background extraction application filed the same day belongs to a different family.
+  orgs_en:
+  - Fujitsu Ltd
+  - Kitasato University
+patent-cn116311386b:
+  name_en: Tongue shape recognition after image segmentation
+  summary_en: The method segments the tongue and then compares its outline, colour and texture. The application and grant share a filing number.
+  orgs_en:
+  - Sichuan Boruike Information Technology Co ltd
+patent-cn110929740a:
+  name_en: Separating tongue body and coating with LightGBM
+  summary_en: The application combines RGB, HSV and LAB features and reduces dimensionality to classify tongue body and coating pixels.
+  orgs_en:
+  - Zhongdian Health Cloud Technology Co Ltd
+patent-cn117877686b:
+  name_en: Managing tongue coating images in nursing records
+  summary_en: The method tracks how memory is used while processing coating images and decides when to free it. The claims concern data management.
+  orgs_en:
+  - Zigong First People's Hospital

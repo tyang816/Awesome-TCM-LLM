@@ -6986,7 +6986,7 @@
       ],
       "section": "评测基准",
       "title_zh": "标准化舌象病理标注数据集",
-      "summary_zh": "共 6,719 张舌照，训练、验证和测试分别为 5,594、572、553 张。两个项目介绍都写 21 类，实际清单各列 20 个名称，编号 0–19。最后两项 xinfeiao 与 xinfeitu 的顺序相反，复用前先核对标注映射。期刊说明标注可免费用于学术研究。",
+      "summary_zh": "6,719 张舌照分为训练 5,594 张、验证 572 张、测试 553 张。Dryad 第 5 版题名写作 TMC-Tongue。介绍写 21 类，编号表实际为 0–19，18 是 xinfeitu、19 是 xinfeiao。对照另一仓库时须核对最后两项顺序。",
       "tags": [
         "benchmark",
         "multimodal"
@@ -6996,18 +6996,26 @@
         "数据": "https://doi.org/10.5061/dryad.1c59zw48r",
         "代码": "https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset",
         "期刊论文": "https://doi.org/10.62762/bish.2026.303296",
-        "期刊配套项目": "https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset"
+        "期刊配套项目": "https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset",
+        "DataCite": "https://api.datacite.org/dois/10.5061/dryad.1c59zw48r"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "access": "check-provider",
       "access_checked_at": "2026-12-26",
-      "license_note": "The journal article is CC BY 4.0. Its availability statement describes free academic use of annotations. Check image, code and label terms separately.",
+      "license_note": "Dryad v5 lists CC0 for the deposit. The journal article is CC BY 4.0 and describes academic access to annotations. Check image, consent and software terms separately.",
       "image_split": {
         "train": 5594,
         "validation": 572,
         "test": 553
-      }
+      },
+      "deposit_title": "TMC-Tongue: A standardized tongue image dataset with pathological annotations for AI-assisted TCM diagnosis",
+      "deposit_creators": [
+        "Longfei, Gao"
+      ],
+      "deposit_version": "5",
+      "deposit_doi": "10.5061/dryad.1c59zw48r",
+      "year_basis": "按 2025 年预印本记录。Dryad 和期刊版本为 2026 年。"
     },
     {
       "id": "ds-tcm-vision",
@@ -19904,7 +19912,23 @@
         "surv-zhang2021",
         "voice-constitution-acoustic",
         "hist-2022-data-driven-based-four-exami"
-      ]
+      ],
+      "doi": "10.1016/j.eujim.2019.04.001",
+      "authors": [
+        "Chun-Jen Huang",
+        "Hung-Jen Lin",
+        "Wen-Ling Liao",
+        "Will Ceurvels",
+        "Shan-Yu Su"
+      ],
+      "first_author": "Chun-Jen Huang",
+      "paper_title": "Diagnosis of traditional Chinese medicine constitution by integrating indices of tongue, acoustic sound, and pulse",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "27",
+      "pages": "114-120",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
     },
     {
       "id": "pulse-rater-agreement",
@@ -29219,7 +29243,7 @@
       "type": "person",
       "year": 2026,
       "section": "医院",
-      "summary_zh": "北里大学北里研究所医院副部长。用机器学习量化汉方舌象，并建立健康人舌象数据库。",
+      "summary_zh": "日本北里大学北里研究所医院副部长。2014 至 2017 年主持健康人舌诊特征数据库项目，研究如何用机器学习量化舌色。另有两件舌照图像处理专利申请公开。",
       "orgs": [
         "北里大学北里研究所医院"
       ],
@@ -29228,10 +29252,16 @@
         "hospital"
       ],
       "links": {
-        "主页": "https://nrid.nii.ac.jp/en/nrid/1000040445523/"
+        "主页": "https://nrid.nii.ac.jp/en/nrid/1000040445523/",
+        "科研项目报告": "https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-26860420/26860420seika.pdf",
+        "舌色分析": "https://pubmed.ncbi.nlm.nih.gov/29065640/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-27",
+      "name_variants": [
+        "川鍋伊晃",
+        "Tadaaki Kawanabe"
+      ]
     },
     {
       "id": "person-park-yeoncheol",
@@ -54118,10 +54148,33 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.ecoenv.2022.114395",
-        "Europe PMC": "https://europepmc.org/article/MED/36508783"
+        "Europe PMC": "https://europepmc.org/article/MED/36508783",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36508783/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "36508783",
+      "paper_title": "MRTCM: A comprehensive dataset for probabilistic risk assessment of metals and metalloids in traditional Chinese medicine",
+      "authors": [
+        "Xiaohui Xu",
+        "Limin Li",
+        "Heng Zhou",
+        "Mingcong Fan",
+        "Hongliang Wang",
+        "Lingling Wang",
+        "Qing Hu",
+        "Qiang Cai",
+        "Yin Zhu",
+        "Shen Ji"
+      ],
+      "first_author": "Xiaohui Xu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "249",
+      "article_number": "114395",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2022-12-09"
     },
     {
       "id": "paper-pmid-32680474",
@@ -56582,11 +56635,28 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3233/thc-240128",
-        "Europe PMC": "https://europepmc.org/article/MED/38875060"
+        "Europe PMC": "https://europepmc.org/article/MED/38875060",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38875060/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "仅列题录与链接，复用条件请查出版方"
+      "verified_at": "2026-12-27",
+      "license_note": "仅列题录与链接，复用条件请查出版方",
+      "pmid": "38875060",
+      "paper_title": "A new method for identification of traditional Chinese medicine constitution based on tongue features with machine learning",
+      "authors": [
+        "Mei Zhao",
+        "Hengyu Zhou",
+        "Jing Wang",
+        "Yongyue Liu",
+        "Xiaoqing Zhang"
+      ],
+      "first_author": "Mei Zhao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "32",
+      "issue": "5",
+      "pages": "3393-3408",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-36374441",
@@ -56747,11 +56817,31 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2022/5899975",
-        "Europe PMC": "https://europepmc.org/article/MED/36185091"
+        "Europe PMC": "https://europepmc.org/article/MED/36185091",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36185091/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9522517/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "36185091",
+      "paper_title": "Deep Learning Based Tongue Prickles Detection in Traditional Chinese Medicine",
+      "authors": [
+        "Xinzhou Wang",
+        "Siyan Luo",
+        "Guihua Tian",
+        "Xiangrong Rao",
+        "Bin He",
+        "Fuchun Sun"
+      ],
+      "first_author": "Xinzhou Wang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2022",
+      "article_number": "5899975",
+      "date": "2022.09.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-09-22"
     },
     {
       "id": "paper-pmid-35392154",
@@ -56768,11 +56858,31 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2022/9372807",
-        "Europe PMC": "https://europepmc.org/article/MED/35392154"
+        "Europe PMC": "https://europepmc.org/article/MED/35392154",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35392154/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8983244/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "35392154",
+      "paper_title": "Research on Data Analysis Network of TCM Tongue Diagnosis Based on Deep Learning Technology",
+      "authors": [
+        "Zongrun Li",
+        "Xiujuan Ren",
+        "Lin Xiao",
+        "Jing Qi",
+        "Tianli Fu",
+        "Weihong Li"
+      ],
+      "first_author": "Zongrun Li",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2022",
+      "article_number": "9372807",
+      "date": "2022.03.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-03-29"
     },
     {
       "id": "paper-pmid-34671408",
@@ -57575,11 +57685,15 @@
         "DOI": "https://doi.org/10.5281/zenodo.19480854"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.5281/zenodo.19480854",
       "access": "restricted",
       "license_note": "cc-by-4.0",
-      "concept_doi": "10.5281/zenodo.19480853"
+      "concept_doi": "10.5281/zenodo.19480853",
+      "deposit_title": "Clinical Dataset for \"Interpretable Deep Learning for Objective Tongue Diagnosis: The TCM-YOLO Framework",
+      "deposit_creators": [
+        "Zhang, Tongbin"
+      ]
     },
     {
       "id": "ds-sciencedb-tongue-stain",
@@ -57598,14 +57712,28 @@
       "links": {
         "DOI": "https://doi.org/10.57760/sciencedb.j00001.00822",
         "发布页": "https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a",
-        "论文": "https://doi.org/10.11922/11-6035.csd.2023.0114.zh"
+        "论文": "https://doi.org/10.11922/11-6035.csd.2023.0114.zh",
+        "DataCite": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.00822"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.57760/sciencedb.j00001.00822",
       "version": "V2",
       "access": "open",
-      "license_note": "cc-by-nc-nd-4.0"
+      "license_note": "cc-by-nc-nd-4.0",
+      "deposit_title": "A dataset of stained tongue fur images of TCM",
+      "deposit_creators": [
+        "zhong li qin",
+        "Xin Guojiang",
+        "Peng Qinghua",
+        "Liu Wanghua",
+        "Wu Yingjie",
+        "Sheng Dan",
+        "Zhu Lei",
+        "Sui Qiang",
+        "Liang Hao"
+      ],
+      "paper_doi": "10.11922/11-6035.csd.2023.0114.zh"
     },
     {
       "id": "ds-sciencedb-tongue-1194",
@@ -57623,15 +57751,29 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.57760/sciencedb.11000",
-        "发布页": "https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54"
+        "发布页": "https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54",
+        "DataCite": "https://api.datacite.org/dois/10.57760/sciencedb.11000"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.57760/sciencedb.11000",
       "version": "V4",
       "access": "open",
       "license_note": "cc-by-nc-nd-4.0",
-      "year_basis": "V4 更新年份，首次登记于 2023 年"
+      "year_basis": "V4 更新年份，首次登记于 2023 年",
+      "deposit_title": "Tongue Image Dataset",
+      "deposit_creators": [
+        "Huilin Liu",
+        "Fufeng Li",
+        "Jin Ye",
+        "Lijuan Wang",
+        "Peng Qian",
+        "Zhumei Sun",
+        "Ji Han",
+        "Hongkai Zhang",
+        "Rongrong Zhu",
+        "Yuanhao Li"
+      ]
     },
     {
       "id": "ds-freqyolo-tongue-coating",
@@ -57653,11 +57795,16 @@
         "Figshare v1": "https://doi.org/10.6084/m9.figshare.35236300.v1"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.6084/m9.figshare.35236300",
       "access": "check-provider",
       "license_note": "DataCite lists CC BY 4.0. The Figshare API returned empty license fields. Confirm code and image terms separately.",
-      "version": "1"
+      "version": "1",
+      "deposit_title": "FreqYOLO: Source Code and Tongue Coating Dataset for Frequency-Domain Enhanced Lightweight Object Detection",
+      "deposit_creators": [
+        "shuchang Xu",
+        "fa'ming lin"
+      ]
     },
     {
       "id": "ds-chiba-igaku-genshi",
@@ -57912,11 +58059,15 @@
         "DOI": "https://doi.org/10.5281/zenodo.15240589"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.5281/zenodo.15240589",
       "access": "open",
       "license_note": "Zenodo record: CC BY 4.0. Check any file-specific terms separately.",
-      "concept_doi": "10.5281/zenodo.15240588"
+      "concept_doi": "10.5281/zenodo.15240588",
+      "deposit_title": "Dataset---Research on Tongue Image Segmentation and Classification Methods Based on Deep Learning and Machine Learning",
+      "deposit_creators": [
+        "Liu, Bin"
+      ]
     },
     {
       "id": "paper-pmid-20840903",
@@ -57984,8 +58135,25 @@
         "论文": "https://www.mdpi.com/2076-3417/10/5/1784"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Article: CC BY 4.0. Check the source images separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Article: CC BY 4.0. Check the source images separately.",
+      "authors": [
+        "Yunxi Lu",
+        "Xiaoguang Li",
+        "Zhaopeng Gong",
+        "Li Zhuo",
+        "Hui Zhang"
+      ],
+      "first_author": "Yunxi Lu",
+      "paper_title": "TDCCN: A Two-Phase Deep Color Correction Network for Traditional Chinese Medicine Tongue Images",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "10",
+      "issue": "5",
+      "article_number": "1784",
+      "first_publication_date": "2020-03-05",
+      "date": "2020.03.05"
     },
     {
       "id": "paper-pmid-41295098",
@@ -58002,11 +58170,32 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3390/jimaging11110381",
-        "Europe PMC": "https://europepmc.org/article/MED/41295098"
+        "Europe PMC": "https://europepmc.org/article/MED/41295098",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41295098/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12653713/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Underlying image permissions are separate."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "41295098",
+      "paper_title": "A Deep Regression Model for Tongue Image Color Correction Based on CNN",
+      "authors": [
+        "Xiyuan Cao",
+        "Delong Zhang",
+        "Chunyang Jin",
+        "Wei Zhang",
+        "Zhidong Zhang",
+        "Chenyang Xue"
+      ],
+      "first_author": "Xiyuan Cao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "11",
+      "issue": "11",
+      "article_number": "381",
+      "date": "2025.10.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-10-29"
     },
     {
       "id": "paper-pmid-41601873",
@@ -58025,11 +58214,41 @@
       "links": {
         "DOI": "https://doi.org/10.3389/fnut.2025.1752250",
         "Europe PMC": "https://europepmc.org/article/MED/41601873",
-        "更正": "https://doi.org/10.3389/fnut.2026.1846974"
+        "更正": "https://doi.org/10.3389/fnut.2026.1846974",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41601873/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12833964/",
+        "更正题录": "https://pubmed.ncbi.nlm.nih.gov/42111845/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the paper. No permission to redistribute patient images is inferred."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "41601873",
+      "paper_title": "Tongue image analysis for accurate prediction of nutritional risk screening in cancer patients during radiochemotherapy: a feature selection network and aliasing attention mechanism approach",
+      "authors": [
+        "Bowen Yang",
+        "Aohan Li",
+        "Abdul Haleem Mohib",
+        "Xu Qiao",
+        "HuaiDong Li",
+        "Cong Wang",
+        "Chang Liu",
+        "Henan Zhang",
+        "Yukun Zhang",
+        "Shuying Li",
+        "Shanghui Guan",
+        "Shasha Zhao"
+      ],
+      "first_author": "Bowen Yang",
+      "year_basis": "采用期刊在线发表年份 2026，卷年 2025。",
+      "volume": "12",
+      "article_number": "1752250",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "volume_year": 2025,
+      "correction_doi": "10.3389/fnut.2026.1846974",
+      "correction_date": "2026-04-24",
+      "first_publication_date": "2026-01-12",
+      "date": "2026.01.12"
     },
     {
       "id": "paper-pmid-36873141",
@@ -59258,11 +59477,29 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.jep.2006.11.037",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17267151/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17267151/",
+        "Europe PMC": "https://europepmc.org/article/MED/17267151"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "17267151",
+      "paper_title": "Are herb-pairs of traditional Chinese medicine distinguishable from others? Pattern analysis and artificial intelligence classification study of traditionally defined herbal properties",
+      "authors": [
+        "Choong Yong Ung",
+        "Hu Li",
+        "Zhi Wei Cao",
+        "Yi Xue Li",
+        "Yu Zong Chen"
+      ],
+      "first_author": "Choong Yong Ung",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "111",
+      "issue": "2",
+      "pages": "371-377",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2006-12-16"
     },
     {
       "id": "plm-chinese-medicine-name-9pinus",
@@ -59328,11 +59565,28 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.compbiolchem.2025.108735",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41205239/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41205239/",
+        "Europe PMC": "https://europepmc.org/article/MED/41205239"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "41205239",
+      "paper_title": "Multi-label tongue image classification via label semantics-driven feature interaction enhancement",
+      "authors": [
+        "Xiang Lu",
+        "Yue Feng",
+        "Xudong Jia",
+        "Tao Chen"
+      ],
+      "first_author": "Xiang Lu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "120",
+      "issue": "Pt 1",
+      "article_number": "108735",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-10-17"
     },
     {
       "id": "paper-pmid-41368438",
@@ -59418,11 +59672,31 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1109/jbhi.2024.3446623",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39163187/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39163187/",
+        "Europe PMC": "https://europepmc.org/article/MED/39163187"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "39163187",
+      "paper_title": "HPA-UNet: A Hybrid Post-Processing Attention U-Net for Tongue Segmentation",
+      "authors": [
+        "Leiyue Yao",
+        "Yuchen Xu",
+        "Shiwei Zhang",
+        "Jianying Xiong",
+        "Achyut Shankar",
+        "Mustufa Haider Abidi",
+        "Michele Nappi"
+      ],
+      "first_author": "Leiyue Yao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "29",
+      "issue": "9",
+      "pages": "6727-6739",
+      "date": "2025.09.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-40416075",
@@ -59441,11 +59715,31 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1177/20552076251343696",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40416075/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40416075/",
+        "Europe PMC": "https://europepmc.org/article/MED/40416075",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12099091/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Image, data and software terms must be checked separately.",
+      "pmid": "40416075",
+      "paper_title": "SSC-Net: A multi-task joint learning network for tongue image segmentation and multi-label classification",
+      "authors": [
+        "Xiaopeng Sha",
+        "Zheng Guan",
+        "Ying Wang",
+        "Jinglu Han",
+        "Yi Wang",
+        "Zhaojun Chen"
+      ],
+      "first_author": "Xiaopeng Sha",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "11",
+      "article_number": "20552076251343696",
+      "date": "2025.05.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-05-21"
     },
     {
       "id": "paper-pmid-40821894",
@@ -59463,11 +59757,35 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1007/s13755-025-00365-3",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40821894/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40821894/",
+        "Europe PMC": "https://europepmc.org/article/MED/40821894",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356786/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "40821894",
+      "paper_title": "The contrastive learning method in tongue image representation learning and its significance in intelligent diagnosis",
+      "authors": [
+        "Qi Liu",
+        "Dan-Dan Xu",
+        "Peng Yang",
+        "Quan-Quan Liu",
+        "Shuai-Shuai Xia",
+        "Miao Zhang",
+        "Ya-Yun Li",
+        "Chun-Bao Wang",
+        "Qing-Hua Peng"
+      ],
+      "first_author": "Qi Liu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "issue": "1",
+      "article_number": "51",
+      "date": "2025.08.15",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-08-15"
     },
     {
       "id": "paper-pmid-38759050",
@@ -59533,11 +59851,36 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1177/20552076241242773",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38550262/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38550262/",
+        "Europe PMC": "https://europepmc.org/article/MED/38550262",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976494/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Image, data and software terms must be checked separately.",
+      "pmid": "38550262",
+      "paper_title": "RTC_TongueNet: An improved tongue image segmentation model based on DeepLabV3",
+      "authors": [
+        "Yan Tang",
+        "Daiqing Tan",
+        "Huixia Li",
+        "Muhua Zhu",
+        "Xiaohui Li",
+        "Xuan Wang",
+        "JiaQi Wang",
+        "Zaijian Wang",
+        "Chenxi Gao",
+        "Ji Wang",
+        "Aiqing Han"
+      ],
+      "first_author": "Yan Tang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "10",
+      "article_number": "20552076241242773",
+      "date": "2024.03.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2024-03-28"
     },
     {
       "id": "surv-pmid-37559828",
@@ -59715,11 +60058,33 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3389/fphys.2022.966214",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36203936/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36203936/",
+        "Europe PMC": "https://europepmc.org/article/MED/36203936",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9531121/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "36203936",
+      "paper_title": "Automatic tongue image quality assessment using a multi-task deep learning model",
+      "authors": [
+        "Huimin Xian",
+        "Yanyan Xie",
+        "Zizhu Yang",
+        "Linzi Zhang",
+        "Shangxuan Li",
+        "Hongcai Shang",
+        "Wu Zhou",
+        "Honglai Zhang"
+      ],
+      "first_author": "Huimin Xian",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "article_number": "966214",
+      "date": "2022.09.20",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-09-20"
     },
     {
       "id": "paper-pmid-36570335",
@@ -59784,11 +60149,29 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3390/diagnostics12030653",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35328206/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35328206/",
+        "Europe PMC": "https://europepmc.org/article/MED/35328206",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8947310/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "35328206",
+      "paper_title": "TongueCaps: An Improved Capsule Network Model for Multi-Classification of Tongue Color",
+      "authors": [
+        "Jinghong Ni",
+        "Zhuangzhi Yan",
+        "Jiehui Jiang"
+      ],
+      "first_author": "Jinghong Ni",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "12",
+      "issue": "3",
+      "article_number": "653",
+      "date": "2022.03.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-03-08"
     },
     {
       "id": "paper-pmid-35047962",
@@ -60065,11 +60448,27 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2015/897580",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26246842/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26246842/",
+        "Europe PMC": "https://europepmc.org/article/MED/26246842",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4515517/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "26246842",
+      "paper_title": "Significant Geometry Features in Tongue Image Analysis",
+      "authors": [
+        "Bob Zhang",
+        "Han Zhang"
+      ],
+      "first_author": "Bob Zhang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2015",
+      "article_number": "897580",
+      "date": "2015.07.13",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2015-07-13"
     },
     {
       "id": "paper-pmid-41620365",
@@ -63210,7 +63609,11 @@
         "DOI": "https://doi.org/10.17632/ch5j8c8vg3.1"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "deposit_title": "TongueImage",
+      "deposit_creators": [
+        "Zonghai Huang"
+      ]
     },
     {
       "id": "ds-sqrcd-counterfactual",
@@ -63275,7 +63678,12 @@
         "论文": "https://doi.org/10.1016/j.eujim.2019.04.001"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "deposit_title": "Data for: Diagnosis of traditional Chinese medicine constitution by integrating indices of the tongue, the acoustic sound, and the pulse",
+      "deposit_creators": [
+        "Su, Shan-Yu"
+      ],
+      "paper_doi": "10.1016/j.eujim.2019.04.001"
     },
     {
       "id": "ds-liver-symptoms-syndromes",
@@ -63871,11 +64279,12 @@
         "DOI": "https://doi.org/10.1371/journal.pdig.0000416",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/",
         "更正": "https://doi.org/10.1371/journal.pdig.0001000",
-        "Europe PMC": "https://europepmc.org/article/MED/38100393"
+        "Europe PMC": "https://europepmc.org/article/MED/38100393",
+        "更正题录": "https://pubmed.ncbi.nlm.nih.gov/40901813/"
       },
       "status": "published",
       "verified_at": "2026-12-27",
-      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
       "doi": "10.1371/journal.pdig.0000416",
       "pmid": "38100393",
       "paper_title": "GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors",
@@ -63899,7 +64308,10 @@
         "paper-pmid-40896350",
         "paper-pmid-41286823",
         "paper-pmid-43126290"
-      ]
+      ],
+      "correction_doi": "10.1371/journal.pdig.0001000",
+      "correction_date": "2025-09-03",
+      "first_publication_date": "2023-12-15"
     },
     {
       "id": "paper-pmid-35598353",
@@ -65638,12 +66050,32 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38051474/",
-        "DOI": "https://doi.org/10.1007/s11655-023-3616-1"
+        "DOI": "https://doi.org/10.1007/s11655-023-3616-1",
+        "Europe PMC": "https://europepmc.org/article/MED/38051474"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic record and original summary only. Consult the publisher for article and data terms.",
-      "doi": "10.1007/s11655-023-3616-1"
+      "doi": "10.1007/s11655-023-3616-1",
+      "pmid": "38051474",
+      "paper_title": "Noninvasive Diagnostic Technique for Nonalcoholic Fatty Liver Disease Based on Features of Tongue Images",
+      "authors": [
+        "Rong-Rui Wang",
+        "Jia-Liang Chen",
+        "Shao-Jie Duan",
+        "Ying-Xi Lu",
+        "Ping Chen",
+        "Yuan-Chen Zhou",
+        "Shu-Kun Yao"
+      ],
+      "first_author": "Rong-Rui Wang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "30",
+      "issue": "3",
+      "pages": "203-212",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2023-12-05"
     },
     {
       "id": "paper-pmid-37125807",
@@ -65661,12 +66093,30 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37125807/",
-        "DOI": "https://doi.org/10.3791/65140"
+        "DOI": "https://doi.org/10.3791/65140",
+        "Europe PMC": "https://europepmc.org/article/MED/37125807"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic record and original summary only. Consult the publisher for article and data terms.",
-      "doi": "10.3791/65140"
+      "doi": "10.3791/65140",
+      "pmid": "37125807",
+      "paper_title": "Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application",
+      "authors": [
+        "Li Feng",
+        "Wenke Xiao",
+        "Chuanbiao Wen",
+        "Qiaoling Deng",
+        "Jinhong Guo",
+        "Haibei Song"
+      ],
+      "first_author": "Li Feng",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "issue": "194",
+      "date": "2023.04.14",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2023-04-14"
     },
     {
       "id": "paper-pmid-36191350",
@@ -65730,12 +66180,30 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34891960/",
-        "DOI": "https://doi.org/10.1109/embc46164.2021.9630066"
+        "DOI": "https://doi.org/10.1109/embc46164.2021.9630066",
+        "Europe PMC": "https://europepmc.org/article/MED/34891960"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic record and original summary only. Consult the publisher for article and data terms.",
-      "doi": "10.1109/embc46164.2021.9630066"
+      "doi": "10.1109/embc46164.2021.9630066",
+      "pmid": "34891960",
+      "paper_title": "An Automatic Petechia Dots Detection Method on Tongue",
+      "authors": [
+        "Chunqi Qian",
+        "Hongyu Gu",
+        "Zhecheng Yang",
+        "Chuanchi Wang",
+        "Jingqing Hu",
+        "Hong Chen"
+      ],
+      "first_author": "Chunqi Qian",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2021",
+      "pages": "3362-3365",
+      "date": "2021.11.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-34756217",
@@ -65940,7 +66408,8 @@
       "access_checked_at": "2026-12-26",
       "license_note": "The repositories describe a cohort and ethical review. Permission to redistribute or reuse images was not confirmed.",
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "paper_doi": "10.1016/j.jare.2025.10.003"
     },
     {
       "id": "tongue-phenotyping-pipeline",
@@ -68331,11 +68800,32 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40342857/",
         "DOI": "https://doi.org/10.3389/fphys.2025.1580985",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059375/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059375/",
+        "Europe PMC": "https://europepmc.org/article/MED/40342857"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "40342857",
+      "paper_title": "Cross-modal attention model integrating tongue images and descriptions: a novel intelligent TCM approach for pathological organ diagnosis",
+      "authors": [
+        "Quan Gan",
+        "Chen Wang",
+        "Zhaoman Zhong",
+        "Jiaying Wu",
+        "Qiwei Ge",
+        "Lei Shi",
+        "Jiaqing Shang",
+        "Chuanxia Liu"
+      ],
+      "first_author": "Quan Gan",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "16",
+      "article_number": "1580985",
+      "date": "2025.04.23",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-04-23"
     },
     {
       "id": "paper-pmid-40630393",
@@ -68354,11 +68844,31 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40630393/",
         "DOI": "https://doi.org/10.3389/fphys.2025.1617647",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12234555/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12234555/",
+        "Europe PMC": "https://europepmc.org/article/MED/40630393"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "40630393",
+      "paper_title": "GA-TongueNet: tongue image segmentation network using innovative DiFP and MDi for stable generalization ability",
+      "authors": [
+        "Zhiyu Dong",
+        "Le Zhao",
+        "Yajun Fan",
+        "Haihua Ma",
+        "Changle Shao",
+        "Yiran Zhang",
+        "Peng Li"
+      ],
+      "first_author": "Zhiyu Dong",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "16",
+      "article_number": "1617647",
+      "date": "2025.06.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-06-24"
     },
     {
       "id": "paper-pmid-38560340",
@@ -68400,11 +68910,30 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39000825/",
         "DOI": "https://doi.org/10.3390/s24134046",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244372/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244372/",
+        "Europe PMC": "https://europepmc.org/article/MED/39000825"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "39000825",
+      "paper_title": "S5Utis: Structured State-Space Sequence SegNeXt UNet-like Tongue Image Segmentation in Traditional Chinese Medicine",
+      "authors": [
+        "Donglei Song",
+        "Hongda Zhang",
+        "Lida Shi",
+        "Hao Xu",
+        "Ying Xu"
+      ],
+      "first_author": "Donglei Song",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "24",
+      "issue": "13",
+      "article_number": "4046",
+      "date": "2024.06.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2024-06-21"
     },
     {
       "id": "paper-pmid-41047021",
@@ -68424,12 +68953,31 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41047021/",
         "DOI": "https://doi.org/10.1016/j.jare.2025.10.003",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13316548/",
-        "代码": "https://github.com/MLDMXM2017/MFF-TDF"
+        "代码": "https://github.com/MLDMXM2017/MFF-TDF",
+        "Europe PMC": "https://europepmc.org/article/MED/41047021"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually.",
-      "first_published_year": 2025
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Image, data and software terms must be checked separately.",
+      "first_published_year": 2025,
+      "pmid": "41047021",
+      "paper_title": "Accurate fatty liver disease diagnosis with a multi-source feature fusion model on the segmented tongue image dataset",
+      "authors": [
+        "Jie Gao",
+        "Tao Chen",
+        "Yong Xu",
+        "Yijie Wu",
+        "Kunhong Liu",
+        "Weihong Qiu",
+        "Weimin Ye"
+      ],
+      "first_author": "Jie Gao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "85",
+      "pages": "507-520",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-10-03"
     },
     {
       "id": "survey-pmid-37724302",
@@ -68510,11 +69058,26 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36752014/",
-        "DOI": "https://doi.org/10.3969/j.issn.1671-7104.2023.01.016"
+        "DOI": "https://doi.org/10.3969/j.issn.1671-7104.2023.01.016",
+        "Europe PMC": "https://europepmc.org/article/MED/36752014"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually.",
+      "pmid": "36752014",
+      "paper_title": "[Discussion on Technical Evaluation of Tongue Diagnosis Equipment of Traditional Chinese Medicine]",
+      "authors": [
+        "Yunping Mi",
+        "Shimei Duan",
+        "Qiang Fu"
+      ],
+      "first_author": "Yunping Mi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "47",
+      "issue": "1",
+      "pages": "89-92",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-35124604",
@@ -70045,9 +70608,14 @@
         "版本比较": "https://data.mendeley.com/datasets/compare/hyb44jf936"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "concept_doi": "10.17632/hyb44jf936",
-      "version": "V2"
+      "version": "V2",
+      "deposit_title": "Type 2 Diabetes Mellitus Tongue Dataset",
+      "deposit_creators": [
+        "Dalimunthe, Muhammad Saddam Zikri",
+        "Nurhasanah, Rossy"
+      ]
     },
     {
       "id": "ds-ftongue-4-faisalabad",
@@ -70072,9 +70640,14 @@
         "配套项目": "https://github.com/shahzad447/H-LCDTNet-RF"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "1.0",
-      "concept_doi": "10.5281/zenodo.25425229"
+      "concept_doi": "10.5281/zenodo.25425229",
+      "deposit_title": "FTongue-4: A smartphone tongue image dataset from Faisalabad, Pakistan (healthy, unhealthy, lung patient and lung cancer)",
+      "deposit_creators": [
+        "Rana, Shahzad Ali",
+        "Sarwar, Muhammad Umer"
+      ]
     },
     {
       "id": "ds-sciencedb-diabetic-foot-tongue",
@@ -70799,11 +71372,34 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41859737/",
         "DOI": "https://doi.org/10.3389/fphys.2026.1782190",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12995611/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12995611/",
+        "Europe PMC": "https://europepmc.org/article/MED/41859737"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "41859737",
+      "paper_title": "Predicting cardiovascular events in hemodialysis patients based on the fusion of physicochemical indicators and tongue images: a prospective and multicenter study",
+      "authors": [
+        "Kun Zou",
+        "Fan Xiao",
+        "Shuang Cheng",
+        "Qingxiang Wang",
+        "Xiaohua He",
+        "Jin Wang",
+        "Lijuan Dong",
+        "Kun Bao",
+        "Wu Zhou",
+        "Daixin Zhao"
+      ],
+      "first_author": "Kun Zou",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "17",
+      "article_number": "1782190",
+      "date": "2026.03.04",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2026-03-04"
     },
     {
       "id": "paper-pmid-41467000",
@@ -70843,13 +71439,30 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39834879/",
         "DOI": "https://doi.org/10.3389/frai.2024.1501184",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11743429/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11743429/",
+        "Europe PMC": "https://europepmc.org/article/MED/39834879"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
       "first_published_year": 2025,
-      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年"
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年",
+      "pmid": "39834879",
+      "paper_title": "Visceral condition assessment through digital tongue image analysis",
+      "authors": [
+        "Siu Cheong Ho",
+        "Yiliang Chen",
+        "Yao Jie Xie",
+        "Wing-Fai Yeung",
+        "Shu-Cheng Chen",
+        "Jing Qin"
+      ],
+      "first_author": "Siu Cheong Ho",
+      "volume": "7",
+      "article_number": "1501184",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-01-06"
     },
     {
       "id": "paper-pmid-41054419",
@@ -70869,11 +71482,36 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41054419/",
         "DOI": "https://doi.org/10.1016/j.iliver.2025.100181",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12496237/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12496237/",
+        "Europe PMC": "https://europepmc.org/article/MED/41054419"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Image, data and software terms must be checked separately.",
+      "pmid": "41054419",
+      "paper_title": "AI-driven multimodal fusion of tongue images and clinical indicators for identifying MAFLD patients at risk of coronary artery disease: An exploratory study",
+      "authors": [
+        "Jingjing Zhang",
+        "Song Feng",
+        "Jian Xue",
+        "Chao Zhou",
+        "Shuangnan Fu",
+        "Pengcheng Liu",
+        "Zhaoyun He",
+        "Man Gong",
+        "Hui Feng",
+        "Shuangnan Zhou",
+        "Ning Zhang"
+      ],
+      "first_author": "Jingjing Zhang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "4",
+      "issue": "3",
+      "article_number": "100181",
+      "date": "2025.08.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-08-08"
     },
     {
       "id": "paper-pmid-39831189",
@@ -70891,13 +71529,31 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39831189/",
         "DOI": "https://doi.org/10.3389/fdata.2024.1443646",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739136/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739136/",
+        "Europe PMC": "https://europepmc.org/article/MED/39831189"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
       "first_published_year": 2025,
-      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年"
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年",
+      "pmid": "39831189",
+      "paper_title": "Exploring the pivotal variables of tongue diagnosis between patients with chronic kidney disease and health participants",
+      "authors": [
+        "Po-Chi Hsu",
+        "Jia-Ming Chen",
+        "Chia-Chu Chang",
+        "Yu-Jun Chang",
+        "Ping-Fang Chiu",
+        "John Y Chiang",
+        "Lun-Chien Lo"
+      ],
+      "first_author": "Po-Chi Hsu",
+      "volume": "7",
+      "article_number": "1443646",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-01-03"
     },
     {
       "id": "paper-pmid-39281508",
@@ -70937,11 +71593,35 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39262664/",
         "DOI": "https://doi.org/10.1016/j.jtcme.2024.03.010",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384071/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384071/",
+        "Europe PMC": "https://europepmc.org/article/MED/39262664"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Image, data and software terms must be checked separately.",
+      "pmid": "39262664",
+      "paper_title": "Exploring hepatic fibrosis screening via deep learning analysis of tongue images",
+      "authors": [
+        "Xiao-Zhou Lu",
+        "Hang-Tong Hu",
+        "Wei Li",
+        "Jin-Feng Deng",
+        "Li-da Chen",
+        "Mei-Qing Cheng",
+        "Hui Huang",
+        "Wei-Ping Ke",
+        "Wei Wang",
+        "Bao-Guo Sun"
+      ],
+      "first_author": "Xiao-Zhou Lu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "5",
+      "pages": "544-549",
+      "date": "2024.03.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2024-03-06"
     },
     {
       "id": "paper-pmid-40854033",
@@ -70960,11 +71640,32 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40854033/",
         "DOI": "https://doi.org/10.2196/74102",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12377515/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12377515/",
+        "Europe PMC": "https://europepmc.org/article/MED/40854033"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "40854033",
+      "paper_title": "Tongue Image-Based Diagnosis of Acute Respiratory Tract Infection Using Machine Learning: Algorithm Development and Validation",
+      "authors": [
+        "Qianzi Che",
+        "Yuanming Leng",
+        "Wei Yang",
+        "Xihao Cao",
+        "Zhongxia Wang",
+        "Lizheng Liu",
+        "Feibiao Xie",
+        "Ruilin Wang"
+      ],
+      "first_author": "Qianzi Che",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "article_number": "e74102",
+      "date": "2025.08.25",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2025-08-25"
     },
     {
       "id": "paper-pmid-35986968",
@@ -71042,11 +71743,29 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35782081/",
         "DOI": "https://doi.org/10.1155/2022/6825576",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9246631/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9246631/",
+        "Europe PMC": "https://europepmc.org/article/MED/35782081"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "35782081",
+      "paper_title": "Automated Screening of COVID-19-Based Tongue Image on Chinese Medicine",
+      "authors": [
+        "Guang Zhang",
+        "Xueying He",
+        "Delin Li",
+        "Cuihuan Tian",
+        "Benzheng Wei"
+      ],
+      "first_author": "Guang Zhang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2022",
+      "article_number": "6825576",
+      "date": "2022.06.23",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-06-23"
     },
     {
       "id": "paper-pmid-36081819",
@@ -71064,11 +71783,33 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36081819/",
         "DOI": "https://doi.org/10.1016/j.jtcme.2022.04.001",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9446173/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9446173/",
+        "Europe PMC": "https://europepmc.org/article/MED/36081819"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Image, data and software terms must be checked separately.",
+      "pmid": "36081819",
+      "paper_title": "Exploring the pivotal variables of tongue diagnosis between patients with acute ischemic stroke and health participants",
+      "authors": [
+        "Yung-Sheng Huang",
+        "Han-Kuei Wu",
+        "Hen-Hong Chang",
+        "Tsung-Chieh Lee",
+        "Sung-Yen Huang",
+        "John Y Chiang",
+        "Po-Chi Hsu",
+        "Lun-Chien Lo"
+      ],
+      "first_author": "Yung-Sheng Huang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "12",
+      "issue": "5",
+      "pages": "505-510",
+      "date": "2022.04.07",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-04-07"
     },
     {
       "id": "paper-pmid-35300068",
@@ -71088,11 +71829,30 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35300068/",
         "DOI": "https://doi.org/10.1155/2022/3943920",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8923782/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8923782/",
+        "Europe PMC": "https://europepmc.org/article/MED/35300068"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "35300068",
+      "paper_title": "Study on TCM Tongue Image Segmentation Model Based on Convolutional Neural Network Fused with Superpixel",
+      "authors": [
+        "Han Zhang",
+        "Rongrong Jiang",
+        "Tao Yang",
+        "Jiayi Gao",
+        "Yi Wang",
+        "Junfeng Zhang"
+      ],
+      "first_author": "Han Zhang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2022",
+      "article_number": "3943920",
+      "date": "2022.03.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-03-08"
     },
     {
       "id": "paper-pmid-32310809",
@@ -71237,11 +71997,31 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28465706/",
         "DOI": "https://doi.org/10.1155/2017/7452427",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390589/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390589/",
+        "Europe PMC": "https://europepmc.org/article/MED/28465706"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "28465706",
+      "paper_title": "Tongue Images Classification Based on Constrained High Dispersal Network",
+      "authors": [
+        "Dan Meng",
+        "Guitao Cao",
+        "Ye Duan",
+        "Minghua Zhu",
+        "Liping Tu",
+        "Dong Xu",
+        "Jiatuo Xu"
+      ],
+      "first_author": "Dan Meng",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2017",
+      "article_number": "7452427",
+      "date": "2017.03.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2017-03-30"
     },
     {
       "id": "survey-pmid-28916930",
@@ -71361,14 +72141,34 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28137520/",
         "DOI": "https://doi.org/10.1016/j.ctim.2016.12.005",
-        "更正": "https://doi.org/10.1016/j.ctim.2017.09.004"
+        "更正": "https://doi.org/10.1016/j.ctim.2017.09.004",
+        "Europe PMC": "https://europepmc.org/article/MED/28137520",
+        "更正题录": "https://pubmed.ncbi.nlm.nih.gov/29154061/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
       "first_published_year": 2016,
       "year_basis": "按 Europe PMC 题录年分组，另存首次发表年",
-      "related_publication_type": "Erratum in"
+      "related_publication_type": "Erratum in",
+      "pmid": "28137520",
+      "paper_title": "The correlation between pulse diagnosis and constitution identification in traditional Chinese medicine",
+      "authors": [
+        "Han-Kuei Wu",
+        "Yu-Shien Ko",
+        "Yu-Sheng Lin",
+        "Hau-Tieng Wu",
+        "Tung-Hu Tsai",
+        "Hen-Hong Chang"
+      ],
+      "first_author": "Han-Kuei Wu",
+      "volume": "30",
+      "pages": "107-112",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "correction_doi": "10.1016/j.ctim.2017.09.004",
+      "correction_date": "2017-12-01",
+      "first_publication_date": "2016-12-21"
     },
     {
       "id": "paper-pmid-27313640",
@@ -71387,11 +72187,27 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27313640/",
         "DOI": "https://doi.org/10.1155/2016/1971295",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897669/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897669/",
+        "Europe PMC": "https://europepmc.org/article/MED/27313640"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "27313640",
+      "paper_title": "Traditional Chinese Medicine for Metabolic Syndrome via TCM Pattern Differentiation: Tongue Diagnosis for Predictor",
+      "authors": [
+        "Tsung-Chieh Lee",
+        "Lun-Chien Lo",
+        "Fang-Chen Wu"
+      ],
+      "first_author": "Tsung-Chieh Lee",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2016",
+      "article_number": "1971295",
+      "date": "2016.05.25",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2016-05-25"
     },
     {
       "id": "paper-pmid-34840700",
@@ -71411,11 +72227,30 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34840700/",
         "DOI": "https://doi.org/10.1155/2021/5853128",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616653/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616653/",
+        "Europe PMC": "https://europepmc.org/article/MED/34840700"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "34840700",
+      "paper_title": "Application of U-Net with Global Convolution Network Module in Computer-Aided Tongue Diagnosis",
+      "authors": [
+        "Meng-Yi Li",
+        "Ding-Ju Zhu",
+        "Wen Xu",
+        "Yu-Jie Lin",
+        "Kai-Leung Yung",
+        "Andrew W H Ip"
+      ],
+      "first_author": "Meng-Yi Li",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2021",
+      "article_number": "5853128",
+      "date": "2021.11.18",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2021-11-18"
     },
     {
       "id": "paper-pmid-24311851",
@@ -71433,11 +72268,31 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24311851/",
         "DOI": "https://doi.org/10.4314/ajtcam.v10i5.24",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3847431/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3847431/",
+        "Europe PMC": "https://europepmc.org/article/MED/24311851"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "24311851",
+      "paper_title": "Tongue diagnosis of traditional Chinese medicine for rheumatoid arthritis",
+      "authors": [
+        "Lun-Chien Lo",
+        "Chia-Yun Chen",
+        "John Y Chiang",
+        "Tsung-Lin Cheng",
+        "Hong-Jen Lin",
+        "Hen-Hong Chang"
+      ],
+      "first_author": "Lun-Chien Lo",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "10",
+      "issue": "5",
+      "pages": "360-369",
+      "date": "2013.08.14",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2013-08-14"
     },
     {
       "id": "paper-pmid-30839409",
@@ -71478,11 +72333,29 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22924055/",
         "DOI": "https://doi.org/10.1155/2012/505063",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3424603/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3424603/",
+        "Europe PMC": "https://europepmc.org/article/MED/22924055"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "22924055",
+      "paper_title": "The Study on the Agreement between Automatic Tongue Diagnosis System and Traditional Chinese Medicine Practitioners",
+      "authors": [
+        "Lun-Chien Lo",
+        "Yung-Fu Chen",
+        "Wen-Jiuan Chen",
+        "Tsung-Lin Cheng",
+        "John Y Chiang"
+      ],
+      "first_author": "Lun-Chien Lo",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2012",
+      "article_number": "505063",
+      "date": "2012.08.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2012-08-08"
     },
     {
       "id": "paper-pmid-32702810",
@@ -71500,11 +72373,32 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32702810/",
         "DOI": "https://doi.org/10.1097/md.0000000000020471",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7373596/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7373596/",
+        "Europe PMC": "https://europepmc.org/article/MED/32702810"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "32702810",
+      "paper_title": "Tongue diagnosis indices for gastroesophageal reflux disease: A cross-sectional, case-controlled observational study",
+      "authors": [
+        "Tzu-Chan Wu",
+        "Cheng-Nan Lu",
+        "Wen-Long Hu",
+        "Keng-Liang Wu",
+        "John Y Chiang",
+        "Jer-Ming Sheen",
+        "Yu-Chiang Hung"
+      ],
+      "first_author": "Tzu-Chan Wu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "99",
+      "issue": "29",
+      "article_number": "e20471",
+      "date": "2020.07.17",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2020-07-17"
     },
     {
       "id": "paper-pmid-26543494",
@@ -71523,11 +72417,27 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26543494/",
         "DOI": "https://doi.org/10.1155/2015/362806",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4620425/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4620425/",
+        "Europe PMC": "https://europepmc.org/article/MED/26543494"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "26543494",
+      "paper_title": "ROC-Boosting: A Feature Selection Method for Health Identification Using Tongue Image",
+      "authors": [
+        "Yan Cui",
+        "Shizhong Liao",
+        "Hongwu Wang"
+      ],
+      "first_author": "Yan Cui",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2015",
+      "article_number": "362806",
+      "date": "2015.10.12",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2015-10-12"
     },
     {
       "id": "paper-pmid-24146488",
@@ -71566,11 +72476,27 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25967605/",
-        "DOI": "https://doi.org/10.1007/s11655-015-2135-0"
+        "DOI": "https://doi.org/10.1007/s11655-015-2135-0",
+        "Europe PMC": "https://europepmc.org/article/MED/25967605"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "25967605",
+      "paper_title": "Education of Chinese medicine tongue diagnosis by automatic tongue diagnosis system",
+      "authors": [
+        "Lun-Chien Lo",
+        "Yung-Fu Chen",
+        "John Y Chiang",
+        "Tsung-Lin Cheng",
+        "Natsagdorj Damdinsuren"
+      ],
+      "first_author": "Lun-Chien Lo",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "date": "2015.05.12",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2015-05-12"
     },
     {
       "id": "paper-pmid-24507094",
@@ -71635,11 +72561,29 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28465714/",
         "DOI": "https://doi.org/10.1155/2017/8064743",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390548/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390548/",
+        "Europe PMC": "https://europepmc.org/article/MED/28465714"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "pmid": "28465714",
+      "paper_title": "Research on Techniques of Multifeatures Extraction for Tongue Image and Its Application in Retrieval",
+      "authors": [
+        "Liyan Chen",
+        "Beizhan Wang",
+        "Zhihong Zhang",
+        "Fan Lin",
+        "Yihan Ma"
+      ],
+      "first_author": "Liyan Chen",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2017",
+      "article_number": "8064743",
+      "date": "2017.03.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2017-03-30"
     },
     {
       "id": "paper-pmid-30369958",
@@ -71709,11 +72653,33 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25060159/",
-        "DOI": "https://doi.org/10.1159/000365019"
+        "DOI": "https://doi.org/10.1159/000365019",
+        "Europe PMC": "https://europepmc.org/article/MED/25060159"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "25060159",
+      "paper_title": "Introducing a computer-assisted, digital tongue-imaging device for standardization of traditional tongue diagnosis",
+      "authors": [
+        "Isabel Gareus",
+        "Thomas Rampp",
+        "Linda Tan",
+        "Rainer Lüdtke",
+        "Corinna Niggemeier",
+        "Romy Lauche",
+        "Petra Klose",
+        "Gustav Dobos"
+      ],
+      "first_author": "Isabel Gareus",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "21",
+      "issue": "3",
+      "pages": "190-196",
+      "date": "2014.06.13",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2014-06-13"
     },
     {
       "id": "paper-pmid-29480863",
@@ -71732,12 +72698,31 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29480863/",
         "DOI": "https://doi.org/10.1097/md.0000000000009607",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943858/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943858/",
+        "Europe PMC": "https://europepmc.org/article/MED/29480863"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
-      "publication_kind": "protocol"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "publication_kind": "protocol",
+      "pmid": "29480863",
+      "paper_title": "Tongue diagnosis indices for upper gastrointestinal disorders: Protocol for a cross-sectional, case-controlled observational study",
+      "authors": [
+        "Tzu-Chan Wu",
+        "Keng-Liang Wu",
+        "Wen-Long Hu",
+        "Jer-Ming Sheen",
+        "Cheng-Nan Lu",
+        "John Y Chiang",
+        "Yu-Chiang Hung"
+      ],
+      "first_author": "Tzu-Chan Wu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "97",
+      "issue": "2",
+      "article_number": "e9607",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-22474492",
@@ -71883,11 +72868,24 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17281544/",
-        "DOI": "https://doi.org/10.1109/iembs.2005.1615774"
+        "DOI": "https://doi.org/10.1109/iembs.2005.1615774",
+        "Europe PMC": "https://europepmc.org/article/MED/17281544"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "17281544",
+      "paper_title": "A quantitative system for pulse diagnosis in Traditional Chinese Medicine",
+      "authors": [
+        "Huiyan Wang",
+        "Yiyu Cheng"
+      ],
+      "first_author": "Huiyan Wang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2005",
+      "pages": "5676-5679",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "survey-pmid-24139459",
@@ -72031,12 +73029,35 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24159343/",
         "DOI": "https://doi.org/10.1155/2013/348272",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3789501/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3789501/",
+        "Europe PMC": "https://europepmc.org/article/MED/24159343"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
-      "publication_kind": "protocol"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "publication_kind": "protocol",
+      "pmid": "24159343",
+      "paper_title": "Availability of tongue diagnosis system for assessing tongue coating thickness in patients with functional dyspepsia",
+      "authors": [
+        "Juyeon Kim",
+        "Jiyoung Son",
+        "Seungwon Jang",
+        "Dong-Hyun Nam",
+        "Gajin Han",
+        "Inkwon Yeo",
+        "Seok-Jae Ko",
+        "Jae-Woo Park",
+        "Bongha Ryu",
+        "Jinsung Kim"
+      ],
+      "first_author": "Juyeon Kim",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2013",
+      "article_number": "348272",
+      "date": "2013.09.15",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2013-09-15"
     },
     {
       "id": "survey-pmid-28664042",
@@ -72176,11 +73197,25 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17281356/",
-        "DOI": "https://doi.org/10.1109/iembs.2005.1615586"
+        "DOI": "https://doi.org/10.1109/iembs.2005.1615586",
+        "Europe PMC": "https://europepmc.org/article/MED/17281356"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "17281356",
+      "paper_title": "Tongue area extraction in tongue diagnosis of traditional chinese medicine",
+      "authors": [
+        "Jia Wu",
+        "Yonghong Zhang",
+        "Jing Bai"
+      ],
+      "first_author": "Jia Wu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2005",
+      "pages": "4955-4957",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-15383248",
@@ -72197,11 +73232,26 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/15383248/",
-        "DOI": "https://doi.org/10.3736/jcim20040503"
+        "DOI": "https://doi.org/10.3736/jcim20040503",
+        "Europe PMC": "https://europepmc.org/article/MED/15383248"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "15383248",
+      "paper_title": "[Analysis of studies on pattern recognition of tongue image in traditional Chinese medicine by computer technology]",
+      "authors": [
+        "Xiao-Qiang Yue",
+        "Qing Liu"
+      ],
+      "first_author": "Xiao-Qiang Yue",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2",
+      "issue": "5",
+      "pages": "326-329",
+      "date": "2004.09.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-34190462",
@@ -77845,7 +78895,8 @@
       ],
       "summary_zh": "富士通和北里大学的申请先按像素值分组，再比较各组，找出目标区域。说明书以去除舌照中的嘴唇、牙齿和周围皮肤为例。",
       "links": {
-        "JP2019180749A": "https://patents.google.com/patent/JP2019180749A/ja"
+        "JP2019180749A": "https://patents.google.com/patent/JP2019180749A/ja",
+        "英文题录": "https://patents.google.com/patent/JP2019180749A/en"
       },
       "status": "published",
       "verified_at": "2026-12-27",
@@ -80869,7 +81920,7 @@
       "id": "paper-herb-apn-2021",
       "type": "resource",
       "name": "Multiple Attentional Pyramid Networks for Chinese Herbal Recognition",
-      "paper_title": "Multiple Attentional Pyramid Networks for Chinese Herbal Recognition",
+      "paper_title": "Multiple attentional pyramid networks for Chinese herbal recognition",
       "authors": [
         "Yingxue Xu",
         "Guihua Wen",
@@ -80899,7 +81950,10 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "volume": "110",
-      "article_number": "107558"
+      "article_number": "107558",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "tool-tcm-sd-group-eval",
@@ -108813,6 +109867,1331 @@
         "tcm-kg-llm-electronics",
         "tcmkg",
         "hist-2010-text-mining-for-traditional-"
+      ]
+    },
+    {
+      "id": "paper-pmid-26525056",
+      "name": "Color Correction Parameter Estimation on the Smartphone and Its Application to Automatic Tongue Diagnosis",
+      "type": "resource",
+      "title_zh": "手机舌照在不同光源下如何校色",
+      "summary_zh": "研究用同一场景下开关闪光灯的两张照片估计环境光，再用支持向量机选择颜色校正参数。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s10916-015-0387-z",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26525056/",
+        "Europe PMC": "https://europepmc.org/article/MED/26525056"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1007/s10916-015-0387-z",
+      "pmid": "26525056",
+      "paper_title": "Color Correction Parameter Estimation on the Smartphone and Its Application to Automatic Tongue Diagnosis",
+      "authors": [
+        "Min-Chun Hu",
+        "Ming-Hsun Cheng",
+        "Kun-Chan Lan"
+      ],
+      "first_author": "Min-Chun Hu",
+      "year": 2016,
+      "venue": "J Med Syst",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "40",
+      "issue": "1",
+      "article_number": "18",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2015-11-02"
+    },
+    {
+      "id": "paper-pmid-17281824",
+      "name": "Computer aided tongue diagnosis system",
+      "type": "resource",
+      "title_zh": "用贝叶斯网络分析舌像的早期系统",
+      "summary_zh": "2005 年的会议论文介绍从拍照、校色到贝叶斯网络分类的完整系统，测试包括 544 名患者和 56 名健康志愿者。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/iembs.2005.1616055",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17281824/",
+        "Europe PMC": "https://europepmc.org/article/MED/17281824"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Conference paper",
+      "doi": "10.1109/iembs.2005.1616055",
+      "pmid": "17281824",
+      "paper_title": "Computer aided tongue diagnosis system",
+      "authors": [
+        "H Zhang",
+        "K Wang",
+        "D Zhang",
+        "B Pang",
+        "B Huang"
+      ],
+      "first_author": "H Zhang",
+      "year": 2005,
+      "venue": "Conf Proc IEEE Eng Med Biol Soc",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2005",
+      "pages": "6754-6757",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-36836505",
+      "name": "Construction of Tongue Image-Based Machine Learning Model for Screening Patients with Gastric Precancerous Lesions",
+      "type": "resource",
+      "title_zh": "AITongue 如何比较舌照和常规风险指标",
+      "summary_zh": "研究在 1,995 人队列中做五折交叉验证，比较年龄、性别等指标单独使用和加入舌照后的胃癌前病变筛查结果。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/jpm13020271",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36836505/",
+        "Europe PMC": "https://europepmc.org/article/MED/36836505",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968136/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3390/jpm13020271",
+      "pmid": "36836505",
+      "paper_title": "Construction of Tongue Image-Based Machine Learning Model for Screening Patients with Gastric Precancerous Lesions",
+      "authors": [
+        "Changzheng Ma",
+        "Peng Zhang",
+        "Shiyu Du",
+        "Yan Li",
+        "Shao Li"
+      ],
+      "first_author": "Changzheng Ma",
+      "year": 2023,
+      "venue": "J Pers Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "issue": "2",
+      "article_number": "271",
+      "date": "2023.01.31",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2023-01-31"
+    },
+    {
+      "id": "paper-pmid-38459518",
+      "name": "Artificial intelligence in tongue diagnosis: classification of tongue lesions and normal tongue images using deep convolutional neural network",
+      "type": "resource",
+      "title_zh": "口腔病损图像的二分类与五分类",
+      "summary_zh": "这项口腔影像研究基于 623 名受试者的舌照，比较四种神经网络和多数投票。它可供舌像分类研究对照方法。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12880-024-01234-3",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38459518/",
+        "Europe PMC": "https://europepmc.org/article/MED/38459518",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10924407/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/s12880-024-01234-3",
+      "pmid": "38459518",
+      "paper_title": "Artificial intelligence in tongue diagnosis: classification of tongue lesions and normal tongue images using deep convolutional neural network",
+      "authors": [
+        "Burcu Tiryaki",
+        "Kubra Torenek-Agirman",
+        "Ozkan Miloglu",
+        "Berfin Korkmaz",
+        "İbrahim Yucel Ozbek",
+        "Emin Argun Oral"
+      ],
+      "first_author": "Burcu Tiryaki",
+      "year": 2024,
+      "venue": "BMC Med Imaging",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "24",
+      "issue": "1",
+      "article_number": "59",
+      "date": "2024.03.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2024-03-08"
+    },
+    {
+      "id": "paper-pmid-36693892",
+      "name": "Reliability of non-contact tongue diagnosis for Sjögren's syndrome using machine learning method",
+      "type": "resource",
+      "title_zh": "千叶团队的舌面分区与颜色分析",
+      "summary_zh": "研究把舌面划为四区，量化每区颜色，用逻辑回归、支持向量机和随机森林比较干燥综合征相关分组。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41598-023-27764-4",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36693892/",
+        "Europe PMC": "https://europepmc.org/article/MED/36693892",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9872069/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1038/s41598-023-27764-4",
+      "pmid": "36693892",
+      "paper_title": "Reliability of non-contact tongue diagnosis for Sjögren's syndrome using machine learning method",
+      "authors": [
+        "Keigo Noguchi",
+        "Ichiro Saito",
+        "Takao Namiki",
+        "Yuichiro Yoshimura",
+        "Toshiya Nakaguchi"
+      ],
+      "first_author": "Keigo Noguchi",
+      "year": 2023,
+      "venue": "Sci Rep",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "issue": "1",
+      "article_number": "1334",
+      "date": "2023.01.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2023-01-24"
+    },
+    {
+      "id": "paper-pmid-29065640",
+      "name": "A Fast SVM-Based Tongue's Colour Classification Aided by k -Means Clustering Identifiers and Colour Attributes as Computer-Assisted Tool for Tongue Diagnosis",
+      "type": "resource",
+      "title_zh": "先聚类再识别三种舌色",
+      "summary_zh": "马来西亚和日本研究者先用聚类区分背景和不同颜色区域，再用支持向量机判断舌色。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "kampo",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2017/7460168",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29065640/",
+        "Europe PMC": "https://europepmc.org/article/MED/29065640",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5416652/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1155/2017/7460168",
+      "pmid": "29065640",
+      "paper_title": "A Fast SVM-Based Tongue's Colour Classification Aided by k -Means Clustering Identifiers and Colour Attributes as Computer-Assisted Tool for Tongue Diagnosis",
+      "authors": [
+        "Nur Diyana Kamarudin",
+        "Chia Yee Ooi",
+        "Tadaaki Kawanabe",
+        "Hiroshi Odaguchi",
+        "Fuminori Kobayashi"
+      ],
+      "first_author": "Nur Diyana Kamarudin",
+      "year": 2017,
+      "venue": "J Healthc Eng",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2017",
+      "article_number": "7460168",
+      "date": "2017.04.20",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2017-04-20"
+    },
+    {
+      "id": "paper-pmid-26474972",
+      "name": "The association between objective tongue color and endoscopic findings: results from the Kyushu and Okinawa population study (KOPS)",
+      "type": "resource",
+      "title_zh": "日本研究如何对照舌色与内镜记录",
+      "summary_zh": "研究在舌边、后部、中部和舌尖测量颜色，将不同部位的数值与内镜检查和实验室记录对照。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-015-0904-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26474972/",
+        "Europe PMC": "https://europepmc.org/article/MED/26474972",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4609076/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/s12906-015-0904-0",
+      "pmid": "26474972",
+      "paper_title": "The association between objective tongue color and endoscopic findings: results from the Kyushu and Okinawa population study (KOPS)",
+      "authors": [
+        "Mosaburo Kainuma",
+        "Norihiro Furusyo",
+        "Yoshihisa Urita",
+        "Masaharu Nagata",
+        "Takeshi Ihara",
+        "Takeshi Oji",
+        "Toshiya Nakaguchi",
+        "Takao Namiki",
+        "Jun Hayashi"
+      ],
+      "first_author": "Mosaburo Kainuma",
+      "year": 2015,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "15",
+      "article_number": "372",
+      "date": "2015.10.16",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2015-10-16"
+    },
+    {
+      "id": "paper-pmid-42137180",
+      "name": "Prior-guided feature fusion for tongue image-based gastrointestinal disease auxiliary diagnosis",
+      "type": "resource",
+      "title_zh": "结合已有临床信息分析舌照的多中心研究",
+      "summary_zh": "研究用 TransNeXt 提取局部和整体特征，再按通道调整权重，分析舌照与临床信息如何共同参与胃肠疾病分组。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphys.2026.1811717",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42137180/",
+        "Europe PMC": "https://europepmc.org/article/MED/42137180",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13167410/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fphys.2026.1811717",
+      "pmid": "42137180",
+      "paper_title": "Prior-guided feature fusion for tongue image-based gastrointestinal disease auxiliary diagnosis",
+      "authors": [
+        "Ying Zhu",
+        "Zili Zhou",
+        "Yuchao Cheng",
+        "Jiayu Zhang",
+        "Hong Mao",
+        "Ling He",
+        "Jing Zhang"
+      ],
+      "first_author": "Ying Zhu",
+      "year": 2026,
+      "venue": "Front Physiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "17",
+      "article_number": "1811717",
+      "date": "2026.04.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2026-04-29"
+    },
+    {
+      "id": "paper-pmid-42740897",
+      "name": "A cross-modal feature fusion model integrating tongue image phenotypes and accessible endocrine profiles for the screening of polycystic ovary syndrome",
+      "type": "resource",
+      "title_zh": "舌照与临床变量联合分析多囊卵巢综合征",
+      "summary_zh": "研究先提取舌色、纹理和舌苔等特征，再与临床变量合并，比较不同输入下的分类表现。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2026.1858582",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42740897/",
+        "Europe PMC": "https://europepmc.org/article/MED/42740897",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13572109/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fmed.2026.1858582",
+      "pmid": "42740897",
+      "paper_title": "A cross-modal feature fusion model integrating tongue image phenotypes and accessible endocrine profiles for the screening of polycystic ovary syndrome",
+      "authors": [
+        "Chang Liu",
+        "Yuwei Luo",
+        "Tianzi Chen",
+        "Jie You",
+        "Jinping Wang"
+      ],
+      "first_author": "Chang Liu",
+      "year": 2026,
+      "venue": "Front Med (Lausanne)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "article_number": "1858582",
+      "date": "2026.08.31",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2026-08-31"
+    },
+    {
+      "id": "paper-pmid-40956751",
+      "name": "T2Net: Tongue Image-Based T2DM Detection via Simulated Clinical Diagnostic Reasoning",
+      "type": "resource",
+      "title_zh": "T2Net 用舌照研究糖尿病分组与模型置信度",
+      "summary_zh": "团队发布 DMT 数据说明。模型先定位舌面区域，再整合局部线索、判断分组并估计预测把握有多大。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/jbhi.2025.3609982",
+        "DMT": "https://github.com/yjy-97/DMT/blob/main/README.md",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40956751/",
+        "Europe PMC": "https://europepmc.org/article/MED/40956751"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1109/jbhi.2025.3609982",
+      "pmid": "40956751",
+      "paper_title": "T2Net: Tongue Image-Based T2DM Detection via Simulated Clinical Diagnostic Reasoning",
+      "authors": [
+        "Yang Liu",
+        "Peiyu Liu",
+        "Yanyi Huang",
+        "Liyun Li",
+        "Xiaojie Feng",
+        "Miao Xie",
+        "Junhao Chen",
+        "Jiayu Ye",
+        "An Zeng",
+        "Jianlu Bi"
+      ],
+      "first_author": "Yang Liu",
+      "year": 2026,
+      "venue": "IEEE J Biomed Health Inform",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "30",
+      "issue": "4",
+      "pages": "3369-3380",
+      "date": "2026.04.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "The DMT repository requires a signed data use agreement. Verify article and model terms separately."
+    },
+    {
+      "id": "paper-pmid-40012785",
+      "name": "Cross-population tongue image features and tongue coating microbiome changes in the evolution of colorectal cancer",
+      "type": "resource",
+      "title_zh": "不同人群的舌像与舌苔微生物特征",
+      "summary_zh": "研究把舌像特征与舌苔微生物资料并列，比较健康人、结直肠腺瘤和结直肠癌三组。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmicb.2025.1442732",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40012785/",
+        "Europe PMC": "https://europepmc.org/article/MED/40012785",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11863330/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fmicb.2025.1442732",
+      "pmid": "40012785",
+      "paper_title": "Cross-population tongue image features and tongue coating microbiome changes in the evolution of colorectal cancer",
+      "authors": [
+        "Fang Liu",
+        "Dan Su",
+        "Xing Shi",
+        "Shu-Min Xu",
+        "Yu-Kun Dong",
+        "Zhi Li",
+        "Bo Cao",
+        "Dong-Lin Ren"
+      ],
+      "first_author": "Fang Liu",
+      "year": 2025,
+      "venue": "Front Microbiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "16",
+      "article_number": "1442732",
+      "date": "2025.02.12",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2025-02-12"
+    },
+    {
+      "id": "paper-pmid-39280030",
+      "name": "Tongue color parameters in predicting the degree of coronary stenosis: a retrospective cohort study of 282 patients with coronary angiography",
+      "type": "resource",
+      "title_zh": "舌色参数与冠脉造影分组的回顾性研究",
+      "summary_zh": "研究回顾 282 名接受冠脉造影者的记录，按狭窄程度分成四组，再比较舌色参数。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fcvm.2024.1436278",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39280030/",
+        "Europe PMC": "https://europepmc.org/article/MED/39280030",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11392741/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fcvm.2024.1436278",
+      "pmid": "39280030",
+      "paper_title": "Tongue color parameters in predicting the degree of coronary stenosis: a retrospective cohort study of 282 patients with coronary angiography",
+      "authors": [
+        "Jieyun Li",
+        "Danqun Xiong",
+        "Leixin Hong",
+        "Jiekee Lim",
+        "Xiangdong Xu",
+        "Xinang Xiao",
+        "Rui Guo",
+        "Zhaoxia Xu"
+      ],
+      "first_author": "Jieyun Li",
+      "year": 2024,
+      "venue": "Front Cardiovasc Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "11",
+      "article_number": "1436278",
+      "date": "2024.08.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.",
+      "first_publication_date": "2024-08-30"
+    },
+    {
+      "id": "paper-tongue-wang-color-2013",
+      "name": "A high quality color imaging system for computerized tongue image analysis",
+      "type": "resource",
+      "title_zh": "计算机舌诊中的彩色成像系统",
+      "summary_zh": "这篇论文把问题放在采集端，讨论如何获得适合后续计算分析的彩色舌照。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.eswa.2013.04.031"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.eswa.2013.04.031",
+      "year": 2013,
+      "venue": "Expert Systems with Applications",
+      "authors": [
+        "Xingzheng Wang",
+        "David Zhang"
+      ],
+      "first_author": "Xingzheng Wang",
+      "paper_title": "A high quality color imaging system for computerized tongue image analysis",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "40",
+      "issue": "15",
+      "pages": "5854-5866",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-bai-coating-2009",
+      "name": "Automatic extraction of tongue coatings from digital images: A traditional Chinese medicine diagnostic tool",
+      "type": "resource",
+      "title_zh": "从数字舌照中提取舌苔区域",
+      "summary_zh": "这项早期工作把舌苔从数字图像中单独提取出来，方便进一步分析舌苔特征。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s1007-0214(09)70026-4"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/s1007-0214(09)70026-4",
+      "year": 2009,
+      "venue": "Tsinghua Science and Technology",
+      "authors": [
+        "Linda Yunlu Bai",
+        "Yundi Shi",
+        "Jia Wu",
+        "Yonghong Zhang",
+        "Weiliang Wong",
+        "Yu Wu",
+        "Jing Bai"
+      ],
+      "first_author": "Linda Yunlu Bai",
+      "paper_title": "Automatic extraction of tongue coatings from digital images: A traditional Chinese medicine diagnostic tool",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "14",
+      "issue": "2",
+      "pages": "170-175",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-qu-dnn-2017",
+      "name": "Automatic Tongue Image Segmentation for Traditional Chinese Medicine Using Deep Neural Network",
+      "type": "resource",
+      "title_zh": "用深度神经网络分割舌体",
+      "summary_zh": "这篇 2017 年会议论文集章节介绍用深度网络从照片中分出舌体的任务。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/978-3-319-63309-1_23"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Book chapter",
+      "doi": "10.1007/978-3-319-63309-1_23",
+      "year": 2017,
+      "venue": "Intelligent Computing Theories and Application",
+      "authors": [
+        "Panling Qu",
+        "Hui Zhang",
+        "Li Zhuo",
+        "Jing Zhang",
+        "Guoying Chen"
+      ],
+      "first_author": "Panling Qu",
+      "paper_title": "Automatic Tongue Image Segmentation for Traditional Chinese Medicine Using Deep Neural Network",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "series": "Lecture Notes in Computer Science",
+      "pages": "247-259",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
+      "first_publication_date": "2017-07-20",
+      "date": "2017.07.20"
+    },
+    {
+      "id": "paper-tongue-li-level-set-2010",
+      "name": "The Segmentation of the Body of Tongue Based on the Improved Level Set in TCM",
+      "type": "resource",
+      "title_zh": "用改进的水平集方法找舌体边界",
+      "summary_zh": "论文从轮廓演化的角度研究舌体分割，可与后来直接预测像素标签的方法一起阅读。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/978-3-642-15615-1_27"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Book chapter",
+      "doi": "10.1007/978-3-642-15615-1_27",
+      "year": 2010,
+      "venue": "Life System Modeling and Intelligent Computing",
+      "authors": [
+        "Wenshu Li",
+        "Jianfu Yao",
+        "Linlin Yuan",
+        "Qinian Zhou"
+      ],
+      "first_author": "Wenshu Li",
+      "paper_title": "The Segmentation of the Body of Tongue Based on the Improved Level Set in TCM",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "series": "Lecture Notes in Computer Science",
+      "pages": "220-229",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-kawanabe-2016",
+      "name": "Quantification of tongue colour using machine learning in Kampo medicine",
+      "type": "resource",
+      "title_zh": "北里大学如何量化汉方舌诊中的颜色",
+      "summary_zh": "团队使用 DS01-B 采集 1,080 名日本受试者的舌照，用机器学习比较不同舌色的数值差异。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.eujim.2016.04.002",
+        "CiNii": "https://cir.nii.ac.jp/crid/1360285707115186560"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.eujim.2016.04.002",
+      "year": 2016,
+      "venue": "European Journal of Integrative Medicine",
+      "authors": [
+        "Tadaaki Kawanabe",
+        "Nur Diyana Kamarudin",
+        "Chia Yee Ooi",
+        "Fuminori Kobayashi",
+        "Xiaoyu Mi",
+        "Mariko Sekine",
+        "Akino Wakasugi",
+        "Hiroshi Odaguchi",
+        "Toshihiko Hanawa"
+      ],
+      "first_author": "Tadaaki Kawanabe",
+      "paper_title": "Quantification of tongue colour using machine learning in Kampo medicine",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "8",
+      "issue": "6",
+      "pages": "932-941",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-lo-atds-2009",
+      "name": "Automatic Tongue Diagnosis System",
+      "type": "resource",
+      "title_zh": "自动舌诊系统的早期会议报告",
+      "summary_zh": "2009 年 BMEI 会议论文介绍自动舌诊系统，可沿作者和题名追溯后续研究。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bmei.2009.5304910"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Conference paper",
+      "doi": "10.1109/bmei.2009.5304910",
+      "year": 2009,
+      "venue": "2009 2nd International Conference on Biomedical Engineering and Informatics",
+      "authors": [
+        "Lun-chien Lo",
+        "Mark Chun-cheng Hou",
+        "Ying-ling Chen",
+        "John Y. Chiang",
+        "Cheng-chun Hsu"
+      ],
+      "first_author": "Lun-chien Lo",
+      "paper_title": "Automatic Tongue Diagnosis System",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "pages": "1-5",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-shi-snake-2013",
+      "name": "C2G2FSnake: automatic tongue image segmentation utilizing prior knowledge",
+      "type": "resource",
+      "title_zh": "C2G2FSnake 如何利用先验信息分割舌像",
+      "summary_zh": "研究把预先掌握的图像信息带入轮廓分割，用于确定舌体所在的范围。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11432-011-4428-z"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1007/s11432-011-4428-z",
+      "year": 2013,
+      "venue": "Science China Information Sciences",
+      "authors": [
+        "MiaoJing Shi",
+        "GuoZheng Li",
+        "FuFeng Li"
+      ],
+      "first_author": "MiaoJing Shi",
+      "paper_title": "C2G2FSnake: automatic tongue image segmentation utilizing prior knowledge",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "56",
+      "issue": "9",
+      "pages": "1-14",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
+      "first_publication_date": "2011-12-03"
+    },
+    {
+      "id": "paper-tongue-li-realtime-2019",
+      "name": "Automatic Tongue Image Segmentation For Real-Time Remote Diagnosis",
+      "type": "resource",
+      "title_zh": "面向远程实时处理的舌像分割",
+      "summary_zh": "2019 年 BIBM 会议上的工作关注远程条件下的自动分割与处理速度。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bibm47256.2019.8982947"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Conference paper",
+      "doi": "10.1109/bibm47256.2019.8982947",
+      "year": 2019,
+      "venue": "2019 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "authors": [
+        "Xinlei Li",
+        "Dawei Yang",
+        "Yan Wang",
+        "Shuai Yang",
+        "Lizhe Qi",
+        "Fufeng Li",
+        "Zhongxue Gan",
+        "Wenqiang Zhang"
+      ],
+      "first_author": "Xinlei Li",
+      "paper_title": "Automatic Tongue Image Segmentation For Real-Time Remote Diagnosis",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "pages": "409-414",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-li-matting-2017",
+      "name": "Automatic tongue image matting for remote medical diagnosis",
+      "type": "resource",
+      "title_zh": "远程舌像处理中如何去除背景",
+      "summary_zh": "这篇 BIBM 会议论文从图像抠图入手，研究怎样将舌体前景从照片中分离出来。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bibm.2017.8217710"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Conference paper",
+      "doi": "10.1109/bibm.2017.8217710",
+      "year": 2017,
+      "venue": "2017 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "authors": [
+        "Xinlei Li",
+        "Tong Yang",
+        "Yangyang Hu",
+        "Menglong Xu",
+        "Wenqiang Zhang",
+        "Fufeng Li"
+      ],
+      "first_author": "Xinlei Li",
+      "paper_title": "Automatic tongue image matting for remote medical diagnosis",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "pages": "561-564",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-zhang-fissure-2018",
+      "name": "Computer Identification and Quantification of Fissured Tongue Diagnosis",
+      "type": "resource",
+      "title_zh": "怎样识别和量化裂纹舌",
+      "summary_zh": "2018 年 BIBM 会议论文把裂纹识别和程度量化放在一起讨论。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bibm.2018.8621114"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Conference paper",
+      "doi": "10.1109/bibm.2018.8621114",
+      "year": 2018,
+      "venue": "2018 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "authors": [
+        "Hong-Kai Zhang",
+        "Yang-Yang Hu",
+        "Xue-Li",
+        "Li-Juan Wang",
+        "Wen-Qiang Zhang",
+        "Fu-Feng Li"
+      ],
+      "first_author": "Hong-Kai Zhang",
+      "paper_title": "Computer Identification and Quantification of Fissured Tongue Diagnosis",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "pages": "1953-1958",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-gao-system-2008",
+      "name": "A Novel Computerized System for Tongue Diagnosis",
+      "type": "resource",
+      "title_zh": "2008 年计算机舌诊系统研究",
+      "summary_zh": "这份会议题录提供早期系统设计的来源，方便对照同期舌照采集、分割和分类工作。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/fitme.2008.136"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Conference paper",
+      "doi": "10.1109/fitme.2008.136",
+      "year": 2008,
+      "venue": "2008 International Seminar on Future Information Technology and Management Engineering",
+      "authors": [
+        "Zhong Gao",
+        "Meng Cui",
+        "Guanming Lu"
+      ],
+      "first_author": "Zhong Gao",
+      "paper_title": "A Novel Computerized System for Tongue Diagnosis",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "pages": "364-367",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-guo-contour-2016",
+      "name": "Adaptive active contour model based automatic tongue image segmentation",
+      "type": "resource",
+      "title_zh": "自适应活动轮廓如何分割舌体",
+      "summary_zh": "论文把自适应活动轮廓用于自动提取舌体边界。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/cisp-bmei.2016.7852933"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Conference paper",
+      "doi": "10.1109/cisp-bmei.2016.7852933",
+      "year": 2016,
+      "venue": "2016 9th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics (CISP-BMEI)",
+      "authors": [
+        "Jingwei Guo",
+        "Yikang Yang",
+        "Qingwei Wu",
+        "Jionglong Su",
+        "Fei Ma"
+      ],
+      "first_author": "Jingwei Guo",
+      "paper_title": "Adaptive active contour model based automatic tongue image segmentation",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "pages": "1386-1390",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-li-hsv-2017",
+      "name": "A Tongue Image Segmentation Method Based on Enhanced HSV Convolutional Neural Network",
+      "type": "resource",
+      "title_zh": "增强 HSV 颜色信息的舌像分割网络",
+      "summary_zh": "这篇论文集章节将 HSV 颜色表示与卷积网络结合，用于舌体分割。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/978-3-319-66805-5_32"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "document_type": "Book chapter",
+      "doi": "10.1007/978-3-319-66805-5_32",
+      "year": 2017,
+      "venue": "Cooperative Design, Visualization, and Engineering",
+      "authors": [
+        "Jiang Li",
+        "Baochuan Xu",
+        "Xiaojuan Ban",
+        "Ping Tai",
+        "Boyuan Ma"
+      ],
+      "first_author": "Jiang Li",
+      "paper_title": "A Tongue Image Segmentation Method Based on Enhanced HSV Convolutional Neural Network",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "series": "Lecture Notes in Computer Science",
+      "pages": "252-260",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
+      "first_publication_date": "2017-08-26",
+      "date": "2017.08.26"
+    },
+    {
+      "id": "paper-tongue-bhatnagar-2024",
+      "name": "Convolution Neural Network Based Multi-Label Disease Detection Using Smartphone Captured Tongue Images",
+      "type": "resource",
+      "title_zh": "手机舌照的多标签分类实验",
+      "summary_zh": "研究用卷积神经网络分析手机拍摄的舌照，允许一张照片对应多个疾病标签。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/app14104208"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3390/app14104208",
+      "year": 2024,
+      "venue": "Applied Sciences",
+      "authors": [
+        "Vibha Bhatnagar",
+        "Prashant P. Bansod"
+      ],
+      "first_author": "Vibha Bhatnagar",
+      "paper_title": "Convolution Neural Network Based Multi-Label Disease Detection Using Smartphone Captured Tongue Images",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "14",
+      "issue": "10",
+      "article_number": "4208",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
+      "first_publication_date": "2024-05-15",
+      "date": "2024.05.15"
+    },
+    {
+      "id": "paper-tongue-kawanabe-2020",
+      "name": "Correlation between tongue body colour, as quantified by machine learning, and clinical indices",
+      "type": "resource",
+      "title_zh": "日本 816 人舌色与临床指标关联研究",
+      "summary_zh": "研究量化舌体颜色，与年龄、体重指数和血红蛋白等记录进行比较。作者报告了多项相关性。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.aimed.2019.01.005",
+        "原刊": "https://www.sciencedirect.com/science/article/pii/S2212958818301344"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.aimed.2019.01.005",
+      "year": 2020,
+      "venue": "Advances in Integrative Medicine",
+      "authors": [
+        "Tadaaki Kawanabe",
+        "Mieko Tanigawa",
+        "Sachiko Kakizaki",
+        "Nur Diyana Kamarudin",
+        "Xiaoyu Mi",
+        "Toshihiko Hanawa",
+        "Hiroshi Odaguchi"
+      ],
+      "first_author": "Tadaaki Kawanabe",
+      "paper_title": "Correlation between tongue body colour, as quantified by machine learning, and clinical indices",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "7",
+      "issue": "1",
+      "pages": "8-13",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately."
+    },
+    {
+      "id": "paper-tongue-gao-bish-2026",
+      "name": "A Tongue Image Dataset with Pathological Annotations for AI-assisted Diagnosis in Traditional Chinese Medicine",
+      "type": "resource",
+      "title_zh": "6,719 张舌照的多标签标注与模型评测",
+      "summary_zh": "期刊论文报告 20 类标注、每张平均 2.54 个标签，对照 12 种检测模型。可从数据页核对训练、验证和测试划分。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.62762/bish.2026.303296",
+        "期刊": "https://www.icck.org/article/abs/bish.2026.303296",
+        "Dryad": "https://doi.org/10.5061/dryad.1c59zw48r",
+        "预印本": "https://arxiv.org/abs/2507.18288"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "license_note": "Journal article CC BY 4.0. Check image, annotation and code terms with the individual providers.",
+      "doi": "10.62762/bish.2026.303296",
+      "year": 2026,
+      "venue": "Biomedical Informatics and Smart Healthcare",
+      "authors": [
+        "Longfei Gao",
+        "Xuebo Jin"
+      ],
+      "first_author": "Longfei Gao",
+      "paper_title": "A Tongue Image Dataset with Pathological Annotations for AI-assisted Diagnosis in Traditional Chinese Medicine",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "2",
+      "issue": "1",
+      "pages": "5-19",
+      "first_publication_date": "2026-03-10",
+      "date": "2026.03.10"
+    },
+    {
+      "id": "paper-tongue-zhong-coating-2023",
+      "name": "A dataset of stained tongue fur images of TCM",
+      "type": "resource",
+      "title_zh": "中医舌诊染苔图像数据说明",
+      "summary_zh": "研究记录食物造成的短时染色，并整理未染色舌苔作为对照。ScienceDB 的第 2 版明确关联这篇数据论文。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.11922/11-6035.csd.2023.0114.zh",
+        "ScienceDB": "https://doi.org/10.57760/sciencedb.j00001.00822"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.11922/11-6035.csd.2023.0114.zh",
+      "year": 2023,
+      "venue": "China Scientific Data",
+      "authors": [
+        "Liqin ZHONG",
+        "Guojiang XIN",
+        "Qinghua PENG",
+        "Wanghua LIU",
+        "Yingjie WU",
+        "Dan SHENG",
+        "Lei ZHU",
+        "Qiang SUI",
+        "Hao LIANG"
+      ],
+      "first_author": "Liqin ZHONG",
+      "paper_title": "A dataset of stained tongue fur images of TCM",
+      "year_basis": "按出版方登记的卷期或论文集年份。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "volume": "8",
+      "issue": "3",
+      "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
+      "first_publication_date": "2023-08-22",
+      "date": "2023.08.22"
+    },
+    {
+      "id": "ds-dmt-t2net",
+      "name": "DMT",
+      "type": "dataset",
+      "year": 2026,
+      "year_basis": "按配套论文卷期年，仓库首发时间待核。",
+      "section": "临床结构化 / 处方",
+      "venue": "GitHub",
+      "title_zh": "DMT 糖尿病分组舌照与使用协议",
+      "summary_zh": "T2Net 论文使用的舌照资料。项目页说明获取数据需先签署使用协议。页面可查不代表图像可以下载或再分发。",
+      "tags": [
+        "tongue",
+        "multimodal",
+        "machine-learning"
+      ],
+      "links": {
+        "申请说明": "https://github.com/yjy-97/DMT/blob/main/README.md",
+        "论文": "https://doi.org/10.1109/jbhi.2025.3609982",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40956751/"
+      },
+      "paper_doi": "10.1109/jbhi.2025.3609982",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "access": "restricted",
+      "access_checked_at": "2026-12-27",
+      "license_note": "The DMT README requires a signed dataset usage agreement. No redistribution permission verified."
+    },
+    {
+      "id": "person-odaguchi-hiroshi",
+      "name": "小田口浩",
+      "type": "person",
+      "year": 2026,
+      "section": "医院",
+      "summary_zh": "日本北里大学汉方针灸治疗中心临床研究部负责人。参与汉方舌色量化、腹诊教学模型和医学教育研究。",
+      "orgs": [
+        "北里大学北里研究所医院汉方针灸治疗中心"
+      ],
+      "links": {
+        "主页": "https://www.kitasato-u.ac.jp/toui-ken/research/rin_research.html",
+        "舌色研究": "https://pubmed.ncbi.nlm.nih.gov/29065640/",
+        "教学研究": "https://pubmed.ncbi.nlm.nih.gov/39994682/"
+      },
+      "tags": [
+        "mentor",
+        "hospital",
+        "kampo"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "id": "patent-jp2019180748a",
+      "name": "如何从舌照中找出齿痕区域",
+      "type": "patent",
+      "year": 2019,
+      "venue": "JP2019180748A",
+      "date": "2019.10.24",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "summary_zh": "先根据亮度或颜色筛选像素，再结合附近的边缘信息找出可能的齿痕区域。这与同日另一件分离舌面背景的申请分属两个专利族。",
+      "links": {
+        "JP2019180748A": "https://patents.google.com/patent/JP2019180748A/ja"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "68337393",
+      "application_number": "JP2018074620A",
+      "priority_date": "2018-04-09",
+      "filing_date": "2018-04-09",
+      "publication_date": "2019-10-24",
+      "family_checked_at": "2026-12-27",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "orgs": [
+        "富士通株式会社",
+        "北里大学"
+      ],
+      "inventors": [
+        "Xiaoyu Mi",
+        "Tadaaki Kawanabe",
+        "Koichi Fujimura"
+      ],
+      "original_title": "画像処理プログラム、画像処理装置、および画像処理方法"
+    },
+    {
+      "id": "patent-cn116311386b",
+      "name": "从舌体轮廓、颜色与纹理识别舌型",
+      "type": "patent",
+      "year": 2023,
+      "venue": "CN116311386B",
+      "date": "2023.08.15",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "summary_zh": "先分割舌体，再用轮廓区分胖瘦，用颜色与纹理比较其他舌型特征。申请公开和授权公告共用一个申请号。",
+      "links": {
+        "CN116311386B": "https://patents.google.com/patent/CN116311386B/zh",
+        "CN116311386A": "https://patents.google.com/patent/CN116311386A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "86803584",
+      "application_number": "CN202310570065.9A",
+      "priority_date": "2023-05-19",
+      "filing_date": "2023-05-19",
+      "publication_date": "2023-06-23",
+      "family_checked_at": "2026-12-27",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "orgs": [
+        "四川博瑞客信息技术有限公司"
+      ],
+      "inventors": [
+        "张劲",
+        "曾帝",
+        "何凌",
+        "杨刚"
+      ],
+      "original_title": "基于图像分割的舌型识别方法",
+      "family_members": [
+        {
+          "publication": "CN116311386A",
+          "application_number": "CN202310570065.9A",
+          "date": "2023-06-23",
+          "source": "https://patents.google.com/patent/CN116311386A/zh"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn110929740a",
+      "name": "用 LightGBM 分离舌质与舌苔",
+      "type": "patent",
+      "year": 2020,
+      "venue": "CN110929740A",
+      "date": "2020.03.27",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "summary_zh": "方法组合 RGB、HSV 和 LAB 三种颜色空间的特征，降维后区分舌体与舌苔像素。当前收录的是申请公开文本。",
+      "links": {
+        "CN110929740A": "https://patents.google.com/patent/CN110929740A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "69850606",
+      "application_number": "CN201911149900.1A",
+      "priority_date": "2019-11-21",
+      "filing_date": "2019-11-21",
+      "publication_date": "2020-03-27",
+      "family_checked_at": "2026-12-27",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "orgs": [
+        "Zhongdian Health Cloud Technology Co Ltd"
+      ],
+      "inventors": [
+        "王畇浩",
+        "代超",
+        "何帆",
+        "周振"
+      ],
+      "original_title": "一种基于lgbm模型的舌质舌苔分离方法"
+    },
+    {
+      "id": "patent-cn117877686b",
+      "name": "中医护理中的舌苔图像存储管理",
+      "type": "patent",
+      "year": 2024,
+      "venue": "CN117877686B",
+      "date": "2024.05.07",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "summary_zh": "根据舌苔图像处理过程中各阶段的数据使用情况判断何时清理内存。研究目标是存储管理，不能据此判断护理效果。",
+      "links": {
+        "CN117877686B": "https://patents.google.com/patent/CN117877686B/zh",
+        "CN117877686A": "https://patents.google.com/patent/CN117877686A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "patent_family_id": "90590391",
+      "application_number": "CN202410283390.1A",
+      "priority_date": "2024-03-13",
+      "filing_date": "2024-03-13",
+      "publication_date": "2024-04-12",
+      "family_checked_at": "2026-12-27",
+      "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
+      "orgs": [
+        "自贡市第一人民医院"
+      ],
+      "inventors": [
+        "肖钰",
+        "曹娩玲",
+        "赖修奇"
+      ],
+      "original_title": "一种中医护理数据智能管理方法及系统",
+      "family_members": [
+        {
+          "publication": "CN117877686A",
+          "application_number": "CN202410283390.1A",
+          "date": "2024-04-12",
+          "source": "https://patents.google.com/patent/CN117877686A/zh"
+        }
       ]
     }
   ]

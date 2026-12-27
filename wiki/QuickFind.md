@@ -161,7 +161,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（480）
+## 数据版本与访问（481）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -200,6 +200,7 @@
 | 2026 | 中国哲学书电子化计划·黄帝内经 · 在线阅读 | [记录](<https://ctext.org/huangdi-neijing>) |
 | 2026 | CWF 症状、疾病和中药编码验证子集 · 1 · 仅样本或子集 | [记录](<https://data.mendeley.com/datasets/d2j42jc3js/1>) · [出处](<https://doi.org/10.17632/d2j42jc3js.1>) |
 | 2026 | 体表穴位图像与检测框样例 · b6c8da7b · 核对发布页 | [记录](<https://github.com/dchchang/Acupoint>) |
+| 2026 | DMT 糖尿病分组舌照与使用协议 · 访问受限 | [记录](<https://github.com/yjy-97/DMT/blob/main/README.md>) · [出处](<https://doi.org/10.1109/jbhi.2025.3609982>) |
 | 2026 | 中药功效术语切分与概念匹配评估 · 1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/25221188>) · [出处](<https://doi.org/10.5281/zenodo.25221188>) |
 | 2026 | EthnoMedOne · 10.5281/zenodo.23553718 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23553718>) |
 | 2026 | EviTCM 可追溯证据的中医药知识图谱 · 1.0.0 · 暂未开放 | [记录](<https://doi.org/10.5281/zenodo.25009493>) |

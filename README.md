@@ -2,19 +2,19 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**3,520 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**3,555 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 1285](wiki/Papers.md) · [综述 242](wiki/Surveys.md) · [附代码 77](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 480](wiki/Datasets.md) · [版本与访问 480](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **查论文** | [论文与工具 1314](wiki/Papers.md) · [综述 242](wiki/Surveys.md) · [附代码 77](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 481](wiki/Datasets.md) · [版本与访问 481](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 152](wiki/Models.md) · [中医权重入口 58](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
-| **找导师** | [按地区与机构 616](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **找导师** | [按地区与机构 617](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 259](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 14](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **追踪进展** | [专利 263](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 14](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 137](wiki/Topics.md#catalog-topic-2) · [脉象 34](wiki/Topics.md#catalog-topic-3) · [针灸 153](wiki/Topics.md#catalog-topic-4) · [安全评价 63](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 47](wiki/Topics.md#catalog-topic-1) · [舌像 167](wiki/Topics.md#catalog-topic-2) · [脉象 34](wiki/Topics.md#catalog-topic-3) · [针灸 153](wiki/Topics.md#catalog-topic-4) · [安全评价 63](wiki/Topics.md#catalog-topic-5)
 
 GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。
 
@@ -307,17 +307,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1285 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1314 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（28）：问诊流程、多智能体
-- **多模态 / 四诊**（115）：舌、面、脉
+- **多模态 / 四诊**（126）：舌、面、脉
 - **RAG / 知识图谱**（120）：检索和医案、方剂图谱
 - **处方 / 组方**（94）：荐药、组方、药对
 - **抽取 / 编码器**（16）：NER、关系抽取、BERT 类编码器
 - **评测论文**（130）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（15）：编目、门户、可运行工具
 - **其他方法**（232）：对齐、提示、专科任务
-- **更早的工作**（535）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（553）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -327,9 +327,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 480 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 481 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（69） · 中药组方 / 提取物（59） · 临床结构化 / 处方（27） · 通用中文医疗（15） · 东亚传统医学（144） · 原始书籍 / 预训练语料（27） · 评测基准（58） · 考试数据集（13） · 指令/对话数据集（24） · 知识图谱（37） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（69） · 中药组方 / 提取物（59） · 临床结构化 / 处方（28） · 通用中文医疗（15） · 东亚传统医学（144） · 原始书籍 / 预训练语料（27） · 评测基准（58） · 考试数据集（13） · 指令/对话数据集（24） · 知识图谱（37） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -355,7 +355,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 616 份人物档案，其中 270 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 617 份人物档案，其中 270 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 
@@ -364,7 +364,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 高校 | 504 |
 | 科研院所 | 17 |
 | 产业 | 47 |
-| 医院 | 48 |
+| 医院 | 49 |
 
 **按地区**
 
@@ -404,7 +404,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 香港 | 12 |
 | 澳门 | 25 |
 | 台湾 | 7 |
-| 日本 | 10 |
+| 日本 | 11 |
 | 韩国 | 27 |
 | 新加坡 | 3 |
 | 美国 | 1 |
@@ -454,7 +454,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专利</summary>
 
 
-[查看 259 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
+[查看 263 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。已核对申请号、申请日和公开号，来源页的同族号仍为空。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 申请人在 Google Patents 上显示为 Jiangxi University of Traditional Chinese Medicine（江西中医药大学），发明人徐焕华、杨昕、杨明、青贤等。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]
