@@ -4,11 +4,11 @@
 
 [中文](Patents.md)
 
-253 records by year of publication or grant. Verified family IDs　252 · Awaiting verification　1
+259 records by year of publication or grant. Verified family IDs　258 · Awaiting verification　1
 
-Main records　CN 158 · KR 51 · JP 20 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
+Main records　CN 164 · KR 51 · JP 20 · US 12 · WO 7 · TW 3 · AU 1 · PL 1
 
-421 publication numbers including related documents　CN 214 · KR 90 · US 39 · JP 37 · WO 20 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
+433 publication numbers including related documents　CN 223 · KR 90 · US 39 · JP 37 · WO 23 · TW 9 · EP 6 · AU 2 · PL 2 · CA 1 · DE 1
 
 Search by publication, application or family number. Each family counts once. WO indicates an international publication. English headings describe the work. Check the original documents for titles, claims and legal status.
 
@@ -163,7 +163,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2024"></a>
 
 <details>
-<summary>2024 · 25</summary>
+<summary>2024 · 26</summary>
 
 - [*CN114783618B*] **Training with term hierarchies and examination notes** Training first uses hierarchical relations between medical concepts, then masked portions of four-examination notes. [Ping An Technology Shenzhen Co Ltd] Family 82408086 [[CN114783618B](https://patents.google.com/patent/CN114783618B/zh)] [[CN114783618A](https://patents.google.com/patent/CN114783618A/zh)] · Application CN202210540736.2A
 - [*CN119149754A*] **LLM and knowledge-graph method for TCM formula compatibility** Pairs a TCM LLM with a knowledge graph for formula compatibility (published, not granted). [Tianjin University, Tianda Zhitu (Tianjin) Technology] Family 93809237 [[CN119149754A](https://patents.google.com/patent/CN119149754A/zh)] · Application CN202411298897.0A
@@ -188,6 +188,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*US20240138771A1*] **Selecting the usable signal interval for pulse classification** A reverse pulse marks the range of signal samples used for the subsequent pulse assessment. Family 86887761 [[US20240138771A1](https://patents.google.com/patent/US20240138771A1/en)] [[CN116327156B](https://patents.google.com/patent/CN116327156B/zh)] [[TWI838937B](https://patents.google.com/patent/TWI838937B/zh)] · Application US18/361,938 / TW111141490A / CN202310365926.XA
 - [*CN117216407B*] **Assisting the entry of Chinese herbal prescriptions** The system uses prior records to suggest entries as a clinician types. This is a prescription entry aid, a distinct task from generating an entire list. [Beijing Tongrentang Internet Hospital Management Co ltd] Family 89037338 [[CN117216407B](https://patents.google.com/patent/CN117216407B/zh)] [[CN117216407A](https://patents.google.com/patent/CN117216407A/zh)] · Application CN202311386197.2A
 - [*CN117786590A*] **An intelligent TCM system using an LLM as a prior** A language model rewrites consultation text before semantic analysis of patterns and causes. Published on 29 March 2024. Family 90397018 [[CN117786590A](https://patents.google.com/patent/CN117786590A/zh)] · Application CN202311635858.0A
+- [*CN114496231B*] **Constitution scoring from symptom text and a knowledge graph** A knowledge graph expands reported symptoms with strongly and weakly related features before scoring possible constitution classes. [Ping An Technology Shenzhen Co Ltd] Family 81483233 [[CN114496231B](https://patents.google.com/patent/CN114496231B/zh)] [[CN114496231A](https://patents.google.com/patent/CN114496231A/zh)] · Application CN202210143573.4A
 - [*CN116340544B*] **Exploring historical texts through linked views** Entities and relations extracted from historical texts support linked views of symptom clusters, herbs and formulas. [Zhejiang University] Family 86894799 [[CN116340544B](https://patents.google.com/patent/CN116340544B/zh)] [[CN116340544A](https://patents.google.com/patent/CN116340544A/zh)] · Application CN202310358357.6A
 - [*CN117493579A*] **Building a TCM knowledge graph with a language model** An LLM extracts named entities and relations from TCM text, merges similar entities, and builds a TCM knowledge graph (published, not granted). Family 89668816 [[CN117493579A](https://patents.google.com/patent/CN117493579A/zh)] · Application CN202311517922.5A
 
@@ -196,7 +197,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 14</summary>
+<summary>2023 · 15</summary>
 
 - [*CN115713083B*] **Finding spans before assigning entity types** The first model marks the start and end of a term. A second model compares each span with class prototypes. [Beijing Yuelai Health Technology Co ltd] Family 85234366 [[CN115713083B](https://patents.google.com/patent/CN115713083B/zh)] [[CN115713083A](https://patents.google.com/patent/CN115713083A/zh)] · Application CN202211475281.7A
 - [*KR102612471B1*] **Comparing relative ingredient proportions in formulas** The proposal compares ingredient proportions and combinations with a reference collection. The Korean and international publications share a family. [동국대학교 와이즈캠퍼스 산학협력단] Family 76130321 [[KR102612471B1](https://patents.google.com/patent/KR102612471B1/ko)] [[KR20210065025A](https://patents.google.com/patent/KR20210065025A/ko)] [[WO2021107376A1](https://patents.google.com/patent/WO2021107376A1/en)] · Application KR1020200111637A / PCT/KR2020/013264
@@ -212,6 +213,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*KR102517537B1*] **Machine learning for Korean medicine prescription information** Two models process the same consultation information. Their outputs are combined into prescription information. Compare what each model contributes. [정민찬] Family 80495148 [[KR102517537B1](https://patents.google.com/patent/KR102517537B1/ko)] [[KR20220019928A](https://patents.google.com/patent/KR20220019928A/ko)] · Application KR1020200100225A
 - [*PL242569B1*] **Wireless device for acupoint localisation** The Polish document describes a wireless applicator with an electrode array and switching controls for locating points. European and PCT references are linked. [Wroclaw Medical University] Family 77613575 [[PL242569B1](https://patents.google.com/patent/PL242569B1/en)] [[EP4114513A4](https://patents.google.com/patent/EP4114513A4/en)] [[WO2021177845A1](https://patents.google.com/patent/WO2021177845A1/en)] [[PL433134A1](https://patents.google.com/patent/PL433134A1/en)] · Application PL433134A / PCT/PL2021/000013 / EP21764930.0A
 - [*WO2023029500A1*] **Separate analysis of tongue coating and body for health recommendations** The proposed system checks a photograph before processing the coating and tongue body separately. One family links the PCT publication to the Chinese application and grant. [Kang Jian Information Technology Shenzhen Co Ltd] Family 78656901 [[WO2023029500A1](https://patents.google.com/patent/WO2023029500A1/en)] [[CN113707305A](https://patents.google.com/patent/CN113707305A/zh)] [[CN113707305B](https://patents.google.com/patent/CN113707305B/zh)] · Application PCT/CN2022/087522 / CN202111005735.XA
+- [*CN115588486A*] **KGET for generating TCM diagnoses from clinical text** KGET learns symptom–diagnosis links from a knowledge graph before a second training stage on clinical narratives. [Nanjing University of Chinese Medicine] Family 84782258 [[CN115588486A](https://patents.google.com/patent/CN115588486A/zh)] · Application CN202211407826.0A
 
 </details>
 
@@ -246,11 +248,13 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2020"></a>
 
 <details>
-<summary>2020 · 9</summary>
+<summary>2020 · 11</summary>
 
 - [*CN110134953B*] **Recognising entities in classical medical texts** The proposal combines pretraining on cleaned classical texts with sequence labels. Edition and sentence boundaries matter when comparing results. [University of Science and Technology Beijing] Family 67576196 [[CN110134953B](https://patents.google.com/patent/CN110134953B/zh)] [[CN110134953A](https://patents.google.com/patent/CN110134953A/zh)] · Application CN201910367376.9A
 - [*KR102188176B1*] **Risk overlays in ultrasound images for acupuncture** The display combines predefined regional information and ultrasound images. Korean application and grant records are linked to the international publication. [한국 한의학 연구원] Family 70973679 [[KR102188176B1](https://patents.google.com/patent/KR102188176B1/ko)] [[KR20200068880A](https://patents.google.com/patent/KR20200068880A/ko)] [[WO2020116991A1](https://patents.google.com/patent/WO2020116991A1/en)] · Application KR1020180155772A / PCT/KR2019/017194
 - [*JP6783444B2*] **Estimating tongue coating with fluorescence** An array of light sources illuminates the tongue and a detector measures fluorescence for coating estimation. [Chiba University] Family 61018817 [[JP6783444B2](https://patents.google.com/patent/JP6783444B2/ja)] [[JP2018011736A](https://patents.google.com/patent/JP2018011736A/ja)] · Application JP2016142876A
+- [*CN110459321B*] **TCM decision support using pattern elements** The graph maps symptoms to pattern elements and patterns. It then brings in patient information and a biomedical diagnosis to retrieve candidate formulas. [Shandong Msunhealth Technology Group Co Ltd] Family 68487882 [[CN110459321B](https://patents.google.com/patent/CN110459321B/zh)] [[CN110459321A](https://patents.google.com/patent/CN110459321A/zh)] [[WO2021032220A2](https://patents.google.com/patent/WO2021032220A2/zh)] [[WO2021032220A3](https://patents.google.com/patent/WO2021032220A3/zh)] · Application CN201910768831.6A / PCT/CN2020/121967
+- [*CN106933994B*] **Mapping symptom and pattern relationships in TCM case records** Records of the four examinations are paired with pattern elements and represented as a weighted, directed network. [Guangdong Hospital of Traditional Chinese Medicine] Family 59424172 [[CN106933994B](https://patents.google.com/patent/CN106933994B/zh)] [[CN106933994A](https://patents.google.com/patent/CN106933994A/zh)] · Application CN201710107299.4A
 - [*US20200211706A1*] **Updating a TCM decision model with verified records** The document connects training, review and subsequent model updates. It specifies the role of verified records in retraining. [Guangdong University of Technology] Family 60489851 [[US20200211706A1](https://patents.google.com/patent/US20200211706A1/en)] [[CN107451407A](https://patents.google.com/patent/CN107451407A/en)] [[WO2019024380A1](https://patents.google.com/patent/WO2019024380A1/en)] · Application US16/634,135 / CN201710639260.7A / PCT/CN2017/116065
 - [*KR102110442B1*] **Viewing meridians and points on a 3D body** A selected body region determines which meridians and points appear on a three-dimensional anatomical view. [장태은] Family 71081400 [[KR102110442B1](https://patents.google.com/patent/KR102110442B1/ko)] · Application KR1020190009950A
 - [*JP6696222B2*] **Locating tooth marks along the tongue contour** A mask isolates the tongue. Comparing its outline with a convex hull locates individual indentations at the edge. [Dai Nippon Printing Co Ltd] Family 59739315 [[JP6696222B2](https://patents.google.com/patent/JP6696222B2/ja)] [[JP2017148386A](https://patents.google.com/patent/JP2017148386A/ja)] · Application JP2016035562A
@@ -263,13 +267,14 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2019"></a>
 
 <details>
-<summary>2019 · 8</summary>
+<summary>2019 · 9</summary>
 
 - [*KR20190129342A*] **AI-assisted wrist pulse measurement** Combines wrist pulse localisation, recording and AI analysis in one device. Earlier pressure-array designs provide a point of comparison. [(주)에이치피케이] Family 68729028 [[KR20190129342A](https://patents.google.com/patent/KR20190129342A/ko)] · Application KR1020180053824A
 - [*KR102044079B1*] **Searching Korean medicine prescriptions** Searches can include or exclude specified herbs or formulas and filter by dosage form, ingredient count and textual source. [주식회사 버키] Family 67260945 [[KR102044079B1](https://patents.google.com/patent/KR102044079B1/ko)] [[KR20190081365A](https://patents.google.com/patent/KR20190081365A/ko)] · Application KR1020170183845A
 - [*JP2019180749A*] **Clustering pixels to separate tongue and background** Fujitsu and Kitasato University cluster pixels and compare the groups to extract an image region. The description uses tongue segmentation as an example. [Fujitsu Ltd, Kitasato University] Family 68337398 [[JP2019180749A](https://patents.google.com/patent/JP2019180749A/ja)] · Application JP2018074622A
 - [*JP6593866B2*] **Measuring tongue colour and three-dimensional shape** Chiba University uses controlled illumination in an integrating sphere and coordinates separate cameras for colour and shape. [Chiba University] Family 57746741 [[JP6593866B2](https://patents.google.com/patent/JP6593866B2/ja)] [[JP2016221212A](https://patents.google.com/patent/JP2016221212A/ja)] · Application JP2015132125A
 - [*KR102022163B1*] **Depth-based quality checks for tongue photographs** A depth camera checks tongue positioning against preset limits and flags images for recapture. Family 66282456 [[KR102022163B1](https://patents.google.com/patent/KR102022163B1/ko)] [[KR20190043776A](https://patents.google.com/patent/KR20190043776A/ko)] · Application KR1020170135744A
+- [*CN109770875A*] **Neural classification of TCM constitution from four inputs** A server-side classifier combines interview responses with tongue images, face images and pulse recordings. [Shanghai Uranium-Rice Robot Technology Co Ltd] Family 66491530 [[CN109770875A](https://patents.google.com/patent/CN109770875A/zh)] · Application CN201910239926.9A
 - [*CN109461154A*] **Reviewing corrections to automated tongue image annotations** The system displays predicted annotations, evaluates suggested corrections and passes the reviewed labels and image to a second model. [BOE Technology Group Co Ltd] Family 65610873 [[CN109461154A](https://patents.google.com/patent/CN109461154A/zh)] [[US20200160512A1](https://patents.google.com/patent/US20200160512A1/en)] [[US11138726B2](https://patents.google.com/patent/US11138726B2/en)] · Application CN201811372083.1A / US16/407,997
 - [*JP6450085B2*] **Searching tongue colour records with Japanese sound-symbolic expressions** The document relates Japanese sound-symbolic symptom descriptions to tongue colour entries for lookup and display. The application and grant share an entry. [Femto Deployments Inc] Family 54596074 [[JP6450085B2](https://patents.google.com/patent/JP6450085B2/en)] [[JP2015202208A](https://patents.google.com/patent/JP2015202208A/ja)] · Application JP2014083088A
 - [*KR20190001382A*] **Pulse simulator for standardisation studies** Describes a pulse simulator as a common reference for comparing measurements. A later publication from the same application is linked. [대구한의대학교산학협력단] Family 65017792 [[KR20190001382A](https://patents.google.com/patent/KR20190001382A/ko)] [[KR101938482B1](https://patents.google.com/patent/KR101938482B1/ko)] · Application KR1020170081291A
@@ -279,12 +284,13 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2018"></a>
 
 <details>
-<summary>2018 · 5</summary>
+<summary>2018 · 6</summary>
 
 - [*CN108553081A*] **Learning from tongue coating images and capture conditions** The proposed system pairs tongue coating images with measurements of the capture environment during training. [BOE Technology Group Co Ltd] Family 63529578 [[CN108553081A](https://patents.google.com/patent/CN108553081A/zh)] [[US20190200918A1](https://patents.google.com/patent/US20190200918A1/en)] [[US11471095B2](https://patents.google.com/patent/US11471095B2/en)] [[CN108553081B](https://patents.google.com/patent/CN108553081B/zh)] · Application CN201810004287.3A / US16/029,256
 - [*CN108549639A*] **Finding terms in medical case sentences** The method groups sentences and uses part of speech, nearby clues and term features to mark spans with a conditional random field. [Shandong Management University] Family 63511841 [[CN108549639A](https://patents.google.com/patent/CN108549639A/zh)] · Application CN201810359240.9A
 - [*CN108182967A*] **Predicting herb labels from tongue coating images** The application maps tongue coating features and herb codes into vectors and trains a neural network to relate the two. [South China University of Technology] Family 62545940 [[CN108182967A](https://patents.google.com/patent/CN108182967A/zh)] · Application CN201711338966.6A
 - [*KR101852679B1*] **Locating the tongue by comparing two facial images** The method compares a face photographed with and without the tongue visible and uses pixel differences to locate the tongue. [한국 한의학 연구원] Family 61204262 [[KR101852679B1](https://patents.google.com/patent/KR101852679B1/ko)] [[KR20180012902A](https://patents.google.com/patent/KR20180012902A/ko)] · Application KR1020160095545A
+- [*CN107818822A*] **Combining TCM examination data and a constitution questionnaire** Measurements from a TCM examination device and questionnaire responses are combined with database matches in a health assessment report. [Shenzhen Qianhai AnyCheck Information Technology Co Ltd, Shenzhen E Techco Information Technology Co Ltd] Family 61608265 [[CN107818822A](https://patents.google.com/patent/CN107818822A/zh)] [[WO2019071837A1](https://patents.google.com/patent/WO2019071837A1/zh)] · Application CN201710955624.2A / PCT/CN2017/118157
 - [*TW201806551A*] **Spectral quantisation of decomposed pulse signals** Each component of a pulse signal is projected onto a spectrum and quantised for feature analysis. Family 58766134 [[TW201806551A](https://patents.google.com/patent/TW201806551A/zh)] [[TWI573562B](https://patents.google.com/patent/TWI573562B/zh)] · Application TW105127805A
 
 </details>

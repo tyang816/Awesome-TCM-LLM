@@ -40693,15 +40693,36 @@ items:
   year: 2024
   venue: JMIR Med Inform
   doi: 10.2196/57678
-  summary_zh: 作者借助邻居信息扩展知识图谱，研究如何为耳鸣辅助判断提供可追溯的关联依据。
+  summary_zh: 团队用 1,267 名患者的病历和中医知识构建耳鸣图谱，按患者之间的相似程度推断候选诊断，并展示相似的原因。
   tags:
   - kg
   - clinical
   links:
     DOI: https://doi.org/10.2196/57678
     Europe PMC: https://europepmc.org/article/MED/38857077
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38857077/
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11196910/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  pmid: '38857077'
+  paper_title: 'Explainable AI Method for Tinnitus Diagnosis via Neighbor-Augmented Knowledge Graph and Traditional Chinese Medicine: Development and Validation Study'
+  authors:
+  - Ziming Yin
+  - Zhongling Kuang
+  - Haopeng Zhang
+  - Yu Guo
+  - Ting Li
+  - Zhengkun Wu
+  - Lihua Wang
+  first_author: Ziming Yin
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '12'
+  article_number: e57678
+  date: 2024.06.10
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for this article. Check data and code terms separately.
+  first_publication_date: '2024-06-10'
 - id: paper-pmid-38698802
   name: 'NB-TCM-CHM: Image dataset of the Chinese herbal medicine fruits and its application in classification through deep learning'
   title_zh: NB-TCM-CHM 中药果实图像与分类实验
@@ -40923,15 +40944,33 @@ items:
   year: 2012
   venue: Telemed J E Health
   doi: 10.1089/tmj.2011.0204
-  summary_zh: 这项早期研究开发并考察了利用人工神经网络处理脉诊信号的系统，适合与后来的时序模型对照。
+  summary_zh: 研究将两手寸、关、尺六个位置的压力波形输入神经网络，学习医师对八项脉象特征的评分。
   tags:
+  - pulse
+  - machine-learning
   - history
-  - multimodal
   links:
     DOI: https://doi.org/10.1089/tmj.2011.0204
     Europe PMC: https://europepmc.org/article/MED/22732024
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22732024/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  pmid: '22732024'
+  paper_title: Digitalizing traditional chinese medicine pulse diagnosis with artificial neural network
+  authors:
+  - Anson C Y Tang
+  - Joanne W Y Chung
+  - Thomas K S Wong
+  first_author: Anson C Y Tang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '18'
+  issue: '6'
+  pages: 446-453
+  date: 2012.06.25
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  first_publication_date: '2012-06-25'
 - id: paper-pmid-16092327
   name: The bi-elliptical deformable contour and its application to automated tongue segmentation in Chinese medicine
   title_zh: 用双椭圆可变轮廓自动分割舌体
@@ -43201,7 +43240,7 @@ items:
   year: 2024
   venue: Chin J Integr Med
   doi: 10.1007/s11655-022-3541-8
-  summary_zh: 研究采集 540 人的舌像、面像、脉搏波和健康信息。先融合特征再分类，在这项研究中比先各自分类再合并结果表现更好。文章于 2022 年在线发表，2024 年刊出。
+  summary_zh: 研究纳入 540 人，将舌照、面照、脉搏波形和健康信息结合，区分平和质与偏颇质。
   tags:
   - tongue
   - pulse
@@ -43209,9 +43248,24 @@ items:
   links:
     DOI: https://doi.org/10.1007/s11655-022-3541-8
     Europe PMC: https://europepmc.org/article/MED/36374441
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36374441/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: 仅列题录与链接，复用条件请查出版方
+  pmid: '36374441'
+  paper_title: Classifying Chinese Medicine Constitution Using Multimodal Deep-Learning Model
+  authors:
+  - Tian-Yu Gu
+  - Zhuang-Zhi Yan
+  - Jie-Hui Jiang
+  first_author: Tian-Yu Gu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '30'
+  issue: '2'
+  pages: 163-170
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  first_publication_date: '2022-11-14'
 - id: paper-pmid-37545883
   name: Image recognition of traditional Chinese medicine based on deep learning
   title_zh: 中药材图像识别怎样结合卷积与注意力机制
@@ -50290,19 +50344,34 @@ items:
   type: resource
   year: 2022
   venue: Comput Methods Programs Biomed
-  summary_zh: 把标准化拍摄、图像分类和视觉问答连在一起。阅读时可分开看图像模型预测了什么，以及交互问题提供了哪些额外信息。
+  summary_zh: 团队收集 1,420 张舌像，筛选并请专家标注后，比较 ResNet34 和 VGG16 对齿痕等特征的识别表现。
   tags:
   - tongue
-  - multimodal
+  - imaging
   - machine-learning
   - evaluation
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/36191350/
     DOI: https://doi.org/10.1016/j.cmpb.2022.107096
+    Europe PMC: https://europepmc.org/article/MED/36191350
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
   doi: 10.1016/j.cmpb.2022.107096
+  pmid: '36191350'
+  paper_title: Human-computer interaction based health diagnostics using ResNet34 for tongue image classification
+  authors:
+  - Qingbin Zhuang
+  - Senzhong Gan
+  - Liangyu Zhang
+  first_author: Qingbin Zhuang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '226'
+  article_number: '107096'
+  date: 2022.08.28
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  first_publication_date: '2022-08-28'
 - id: paper-pmid-34891960
   name: An Automatic Petechia Dots Detection Method on Tongue
   title_zh: 舌面瘀点的自动定位与识别
@@ -52481,7 +52550,7 @@ items:
   year: 2022
   venue: Technol Health Care
   doi: 10.3233/thc-228026
-  summary_zh: 模型同时使用整张舌图和裂纹局部区域的信息。可核对局部区域如何获得、提取了什么特征，以及两路信息如何合并。
+  summary_zh: 研究用 721 张裂纹舌图像，先定位裂纹区域，再让 TongueNet 同时看整张舌照和局部细节，比较分类效果。
   tags:
   - tongue
   - imaging
@@ -52490,9 +52559,24 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/35124604/
     DOI: https://doi.org/10.3233/thc-228026
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9028628/
+    Europe PMC: https://europepmc.org/article/MED/35124604
   status: published
-  verified_at: '2026-12-26'
-  license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  verified_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC for this article. Check data and code terms separately.
+  pmid: '35124604'
+  paper_title: Classification of fissured tongue images using deep neural networks
+  authors:
+  - Junwei Hu
+  - Zhuangzhi Yan
+  - Jiehui Jiang
+  first_author: Junwei Hu
+  year_basis: 按 Crossref 登记日期。
+  volume: '30'
+  issue: S1
+  pages: 271-283
+  date: 2022.02.25
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-33326391
   name: Graph Based Multichannel Feature Fusion for Wrist Pulse Diagnosis
   title_zh: 用图卷积融合多通道腕脉信号
@@ -52536,17 +52620,30 @@ items:
   year: 2022
   venue: Comput Methods Programs Biomed
   doi: 10.1016/j.cmpb.2021.106550
-  summary_zh: 比较稳定型冠心病研究组和健康对照的声学信号。研究涉及不同测量位置、压力层次、时频特征及熵指标，解读时应区分各组条件。
+  summary_zh: 研究分五层记录腕部脉搏的声音，选取 13 个特征训练分类器，比较稳定型冠心病组和对照组。
   tags:
   - pulse
   - machine-learning
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/34861617/
     DOI: https://doi.org/10.1016/j.cmpb.2021.106550
+    Europe PMC: https://europepmc.org/article/MED/34861617
   status: published
-  verified_at: '2026-12-26'
-  license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  verified_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for this article. Check data and code terms separately.
   first_published_year: 2021
+  pmid: '34861617'
+  paper_title: Wrist pulse diagnosis of stable coronary heart disease based on acoustics waveforms
+  authors:
+  - Jian Cui
+  - Lucheng Song
+  first_author: Jian Cui
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '214'
+  article_number: '106550'
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  first_publication_date: '2021-11-21'
 - id: paper-pmid-34190451
   name: '[A novel PPG pulse diagnosis instrument which can be used to assist the application of acupuncture and moxibustion]'
   title_zh: 用光电容积描记信号辅助脉诊的仪器研究
@@ -54486,7 +54583,7 @@ items:
   year: 2022
   venue: Comput Biol Med
   doi: 10.1016/j.compbiomed.2022.105935
-  summary_zh: 先提取图像特征，再将舌照聚为四组，最后用视觉模型查看分类时关注的区域。四组是算法划分的结果。
+  summary_zh: 研究先用 VQ-VAE 提取糖尿病人群的舌像特征，再聚成四组，比较各组的舌色和舌苔。
   tags:
   - tongue
   - imaging
@@ -54494,9 +54591,37 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/35986968/
     DOI: https://doi.org/10.1016/j.compbiomed.2022.105935
+    Europe PMC: https://europepmc.org/article/MED/35986968
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
+  pmid: '35986968'
+  paper_title: A multi-step approach for tongue image classification in patients with diabetes
+  authors:
+  - Jun Li
+  - Jingbin Huang
+  - Tao Jiang
+  - Liping Tu
+  - Longtao Cui
+  - Ji Cui
+  - Xuxiang Ma
+  - Xinghua Yao
+  - Yulin Shi
+  - Sihan Wang
+  - Yu Wang
+  - Jiayi Liu
+  - Yongzhi Li
+  - Changle Zhou
+  - Xiaojuan Hu
+  - Jiatuo Xu
+  first_author: Jun Li
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '149'
+  article_number: '105935'
+  date: 2022.08.13
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  first_publication_date: '2022-08-13'
 - id: paper-pmid-35782081
   name: Automated Screening of COVID-19-Based Tongue Image on Chinese Medicine
   title_zh: 舌照、胸部 CT 与 X 光的分类对照
@@ -81808,7 +81933,7 @@ items:
   - history
   - herbal
   - nlp
-  summary_zh: 作者从历史文献提取组合，再检索现代研究，比较古籍中的共现与现代文献提供的依据。2026 年刊出更正。
+  summary_zh: 研究先从古籍中提取药物组合，再用现代文献核对研究线索。2026 年的更正将书名订正为《世醫得效方》。
   links:
     DOI: https://doi.org/10.3389/fphar.2024.1347882
     PubMed: https://pubmed.ncbi.nlm.nih.gov/38584602/
@@ -83590,3 +83715,218 @@ items:
   title_zh: SMPLify-M 三维人体重建与穴位映射工具
   related_ids:
   - paper-smplify-m
+- id: pat-cn115588486a
+  name: 一种基于Transformer的中医诊断生成装置及其应用
+  type: patent
+  year: 2023
+  date: 2023.01.10
+  venue: CN115588486A
+  summary_zh: KGET 先借助知识图谱学习症状与诊断的联系，再用临床记录练习从表现描述生成诊断文字。
+  orgs:
+  - 南京中医药大学
+  tags:
+  - patent
+  - kg
+  links:
+    专利: https://patents.google.com/patent/CN115588486A/zh
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '84782258'
+  application_number: CN202211407826.0A
+  priority_date: '2022-11-10'
+  filing_date: '2022-11-10'
+  publication_date: '2023-01-10'
+  inventors:
+  - 杨涛
+  - 胡孔法
+  - 王欣宇
+  - 姜荣荣
+  - 董海艳
+  - 高晓苑
+  - 李娉婷
+  family_checked_at: '2026-12-27'
+  original_title: 一种基于Transformer的中医诊断生成装置及其应用
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+- id: pat-cn106933994b
+  name: 一种基于中医药知识图谱的核心症证关系构建方法
+  type: patent
+  year: 2020
+  date: 2020.07.31
+  venue: CN106933994B
+  summary_zh: 把望闻问切的记录和辨证要素配对，再用带方向和权重的连线画出症状与证候的关系。
+  orgs:
+  - 广东省中医院
+  tags:
+  - patent
+  - kg
+  links:
+    专利: https://patents.google.com/patent/CN106933994B/zh
+    CN106933994A: https://patents.google.com/patent/CN106933994A/zh
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '59424172'
+  application_number: CN201710107299.4A
+  priority_date: '2017-02-27'
+  filing_date: '2017-02-27'
+  publication_date: '2020-07-31'
+  inventors:
+  - 翁衡
+  - 林瑞生
+  - 练文华
+  - 刘子晴
+  - 欧爱华
+  family_checked_at: '2026-12-27'
+  original_title: 一种基于中医药知识图谱的核心症证关系构建方法
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: CN106933994A
+    application_number: CN201710107299.4A
+    date: '2017-07-07'
+    source: https://patents.google.com/patent/CN106933994A/zh
+- id: pat-cn110459321b
+  name: 一种基于证素的中医辅助诊断系统
+  type: patent
+  year: 2020
+  date: 2020.10.23
+  venue: CN110459321B
+  summary_zh: 知识图谱先把症状对应到证素和证型，再结合患者资料和西医诊断检索候选方。
+  orgs:
+  - Shandong Msunhealth Technology Group Co Ltd
+  tags:
+  - patent
+  - kg
+  links:
+    专利: https://patents.google.com/patent/CN110459321B/zh
+    CN110459321A: https://patents.google.com/patent/CN110459321A/zh
+    WO2021032220A2: https://patents.google.com/patent/WO2021032220A2/zh
+    WO2021032220A3: https://patents.google.com/patent/WO2021032220A3/zh
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '68487882'
+  application_number: CN201910768831.6A
+  priority_date: '2019-08-20'
+  filing_date: '2019-08-20'
+  publication_date: '2020-10-23'
+  inventors:
+  - 孙钊
+  - 吴军
+  - 樊昭磊
+  - 李涛
+  - 郑彬茹
+  - 冯德杰
+  family_checked_at: '2026-12-27'
+  original_title: 一种基于证素的中医辅助诊断系统
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: CN110459321A
+    application_number: CN201910768831.6A
+    date: '2019-11-15'
+    source: https://patents.google.com/patent/CN110459321A/zh
+  - publication: WO2021032220A2
+    application_number: PCT/CN2020/121967
+    date: '2021-02-25'
+    source: https://patents.google.com/patent/WO2021032220A2/zh
+  - publication: WO2021032220A3
+    application_number: PCT/CN2020/121967
+    date: '2021-04-15'
+    source: https://patents.google.com/patent/WO2021032220A3/zh
+- id: pat-cn114496231b
+  name: 基于知识图谱的体质识别方法、装置、设备和存储介质
+  type: patent
+  year: 2024
+  date: 2024.03.26
+  venue: CN114496231B
+  summary_zh: 从症状描述中提取线索，在图谱中查找关联强弱不同的症状，再给候选体质类别评分。
+  orgs:
+  - 平安科技（深圳）有限公司
+  tags:
+  - patent
+  - kg
+  links:
+    专利: https://patents.google.com/patent/CN114496231B/zh
+    CN114496231A: https://patents.google.com/patent/CN114496231A/zh
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '81483233'
+  application_number: CN202210143573.4A
+  priority_date: '2022-02-16'
+  filing_date: '2022-02-16'
+  publication_date: '2024-03-26'
+  inventors:
+  - 金晓辉
+  - 阮晓雯
+  family_checked_at: '2026-12-27'
+  original_title: 基于知识图谱的体质识别方法、装置、设备和存储介质
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: CN114496231A
+    application_number: CN202210143573.4A
+    date: '2022-05-13'
+    source: https://patents.google.com/patent/CN114496231A/zh
+- id: pat-cn109770875a
+  name: 一种基于神经网络分类器的人体体质辨识方法及系统
+  type: patent
+  year: 2019
+  date: 2019.05.21
+  venue: CN109770875A
+  summary_zh: 将问诊、舌像、面像和脉象数据预处理后，交给服务器上的神经网络做体质分类。
+  orgs:
+  - Shanghai Uranium-Rice Robot Technology Co Ltd
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN109770875A/zh
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '66491530'
+  application_number: CN201910239926.9A
+  priority_date: '2019-03-27'
+  filing_date: '2019-03-27'
+  publication_date: '2019-05-21'
+  inventors:
+  - 徐兆红
+  - 杨华元
+  - 秦晶
+  - 张奎
+  - 张文秋韵
+  family_checked_at: '2026-12-27'
+  original_title: 一种基于神经网络分类器的人体体质辨识方法及系统
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+- id: pat-cn107818822a
+  name: 中医治未病辅助诊疗系统及其数据处理装置
+  type: patent
+  year: 2018
+  date: 2018.03.20
+  venue: CN107818822A
+  summary_zh: 把四诊仪采集的信息和触屏量表的回答放在一起，结合数据库匹配结果生成健康评估报告。
+  orgs:
+  - Shenzhen Qianhai AnyCheck Information Technology Co Ltd
+  - Shenzhen E Techco Information Technology Co Ltd
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN107818822A/zh
+    WO2019071837A1: https://patents.google.com/patent/WO2019071837A1/zh
+  status: published
+  verified_at: '2026-12-27'
+  patent_family_id: '61608265'
+  application_number: CN201710955624.2A
+  priority_date: '2017-10-14'
+  filing_date: '2017-10-14'
+  publication_date: '2018-03-20'
+  inventors:
+  - 张贯京
+  - 葛新科
+  - 王海荣
+  - 高伟明
+  - 张红治
+  family_checked_at: '2026-12-27'
+  original_title: 中医治未病辅助诊疗系统及其数据处理装置
+  license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
+  family_members:
+  - publication: WO2019071837A1
+    application_number: PCT/CN2017/118157
+    date: '2019-04-18'
+    source: https://patents.google.com/patent/WO2019071837A1/zh

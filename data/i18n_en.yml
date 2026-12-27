@@ -6604,7 +6604,7 @@ paper-pmid-39165116:
   summary_en: HerbMet examines how to handle small samples and many metabolomic features when distinguishing Chinese herbal materials.
 paper-pmid-38857077:
   name_en: 'Explainable AI Method for Tinnitus Diagnosis via Neighbor-Augmented Knowledge Graph and Traditional Chinese Medicine: Development and Validation Study'
-  summary_en: The authors augment a knowledge graph with neighboring entities to study interpretable decision support for tinnitus.
+  summary_en: The team combined TCM knowledge with records from 1,267 patients to build a tinnitus graph. A neighbor-based method uses shared features to explain predictions.
 paper-pmid-38698802:
   name_en: 'NB-TCM-CHM: Image dataset of the Chinese herbal medicine fruits and its application in classification through deep learning'
   summary_en: The paper describes 3,384 web images and 400 pharmacy photographs of 20 medicinal fruit classes. Versions 2 and 3 appeared one day apart. Matching counts alone cannot establish identical images.
@@ -6625,7 +6625,7 @@ surv-pmid-42743664:
   summary_en: A systematic review organizes tongue imaging methods by task and model family, from convolutional networks to foundation models.
 paper-pmid-22732024:
   name_en: Digitalizing traditional chinese medicine pulse diagnosis with artificial neural network
-  summary_en: An early neural network system for digital pulse assessment provides historical context for signal-based studies.
+  summary_en: The network uses pressure waveforms from six wrist locations to estimate a clinician’s ratings of eight pulse qualities.
 paper-pmid-16092327:
   name_en: The bi-elliptical deformable contour and its application to automated tongue segmentation in Chinese medicine
   summary_en: The authors model tongue boundaries with deformable elliptical contours, providing a pre-deep-learning segmentation reference.
@@ -6862,7 +6862,7 @@ paper-pmid-38875060:
   summary_en: The authors extracted 45 features from 1,149 tongue images, compared five classifiers and built an ensemble. The design illustrates the preprocessing involved in feature-based constitution classification.
 paper-pmid-36374441:
   name_en: Classifying Chinese Medicine Constitution Using Multimodal Deep-Learning Model
-  summary_en: In a cohort of 540, combining features from tongue and face images, pulse signals and health records performed better than combining separate classification decisions. Online in 2022, the paper appeared in a 2024 issue.
+  summary_en: The study combined tongue and face images, pulse waves and health information from 540 participants to distinguish balanced from unbalanced constitution.
 paper-pmid-37545883:
   name_en: Image recognition of traditional Chinese medicine based on deep learning
   summary_en: The authors combined ConvNeXt and ACMix for herbal image classification. The study compares network depths and uses image augmentation. The task is photographic classification.
@@ -7655,7 +7655,7 @@ paper-pmid-37125807:
   summary_en: This video article compares tongue segmentation using pixel accuracy, recall and mean intersection over union. It discusses challenges under less controlled imaging conditions.
 paper-pmid-36191350:
   name_en: Human-computer interaction based health diagnostics using ResNet34 for tongue image classification
-  summary_en: The authors combine standardised imaging, ResNet34 classification and visual question answering. Separating these components helps identify the role of user interaction.
+  summary_en: Researchers collected 1,420 tongue images. After screening and expert annotation they compared ResNet34 and VGG16 on features such as tooth marks.
 paper-pmid-34891960:
   name_en: An Automatic Petechia Dots Detection Method on Tongue
   summary_en: Candidate dots are detected with OpenCV and filtered with a support vector machine. The authors report a localisation test on 128 clinical tongue images.
@@ -8041,13 +8041,13 @@ paper-pmid-36752014:
   summary_en: The discussion covers device description, performance parameters, image processing, intended use and clinical evaluation. It distinguishes algorithm metrics from device assessment.
 paper-pmid-35124604:
   name_en: Classification of fissured tongue images using deep neural networks
-  summary_en: The classifier combines full tongue images and local fissure regions. The paper helps trace region selection, feature extraction and fusion.
+  summary_en: The study used 721 fissured tongue images. After locating fissures, TongueNet extracted features from the whole tongue and the local region.
 paper-pmid-33326391:
   name_en: Graph Based Multichannel Feature Fusion for Wrist Pulse Diagnosis
   summary_en: Multiple wrist channels are transformed into features and connected in a graph per participant. The study applies graph convolutions to these representations.
 paper-pmid-34861617:
   name_en: Wrist pulse diagnosis of stable coronary heart disease based on acoustics waveforms
-  summary_en: The study compares acoustic pulse recordings across a study group and controls. It examines positions, measurement levels, time and frequency features and entropy.
+  summary_en: The researchers recorded arterial sounds at five levels and selected 13 features for a classifier comparing stable coronary heart disease cases with controls.
 paper-pmid-34190451:
   name_en: '[A novel PPG pulse diagnosis instrument which can be used to assist the application of acupuncture and moxibustion]'
   summary_en: The study examines photoplethysmographic pulse acquisition. Compare sensor type and recording conditions before relating these signals to pressure-based measurements.
@@ -8233,7 +8233,7 @@ paper-pmid-39262664:
 paper-pmid-40854033:
   summary_en: The authors used features from 280 tongue photographs for a classification study of acute respiratory infections and visualised them in two dimensions. Routine screening performance was not established.
 paper-pmid-35986968:
-  summary_en: Learned image features were clustered into four groups. A vision transformer and activation maps were used to inspect image regions. The groups are algorithmic clusters.
+  summary_en: The study used a VQ-VAE to encode tongue images from people with diabetes and examined tongue and coating features across four clusters.
 paper-pmid-35782081:
   summary_en: This classification study describes a collection spanning tongue photographs, chest CT and X-ray images. It is useful for examining modality and cohort differences across experiments.
 paper-pmid-36081819:
@@ -11007,7 +11007,7 @@ paper-pmid-38462291:
   summary_en: A directed graph traces the reasoning behind classification across four related patterns of yin deficiency.
 paper-pmid-38584602:
   name_en: AI-assisted literature exploration of innovative Chinese medicine formulas
-  summary_en: The authors compare combinations found in historical texts with evidence retrieved from modern literature. A correction followed in 2026.
+  summary_en: The study checks combinations found in historical texts against modern research. A 2026 correction gives the title of the historical source as 世醫得效方.
 paper-pmid-34880918:
   name_en: Traditional Chinese Medicine Text Similarity Calculation Model Based on the Bidirectional Temporal Siamese Network
   summary_en: An ERNIE character encoder and bidirectional sequence model compare short texts while reducing dependence on Chinese word segmentation.
@@ -11146,3 +11146,34 @@ ds-stroke-graph-yang:
 tool-smplify-m:
   name_en: SMPLify-M · 3D acupoint mapping tools
   summary_en: The repository lists inference scripts and a mapping from acupoints to mesh vertices. The v1.0.2 archive requires separately configured body models.
+pat-cn115588486a:
+  summary_en: KGET learns symptom–diagnosis links from a knowledge graph before a second training stage on clinical narratives.
+  name_en: KGET for generating TCM diagnoses from clinical text
+  orgs_en:
+  - Nanjing University of Chinese Medicine
+pat-cn106933994b:
+  summary_en: Records of the four examinations are paired with pattern elements and represented as a weighted, directed network.
+  name_en: Mapping symptom and pattern relationships in TCM case records
+  orgs_en:
+  - Guangdong Hospital of Traditional Chinese Medicine
+pat-cn110459321b:
+  summary_en: The graph maps symptoms to pattern elements and patterns. It then brings in patient information and a biomedical diagnosis to retrieve candidate formulas.
+  name_en: TCM decision support using pattern elements
+  orgs_en:
+  - Shandong Msunhealth Technology Group Co Ltd
+pat-cn114496231b:
+  summary_en: A knowledge graph expands reported symptoms with strongly and weakly related features before scoring possible constitution classes.
+  name_en: Constitution scoring from symptom text and a knowledge graph
+  orgs_en:
+  - Ping An Technology Shenzhen Co Ltd
+pat-cn109770875a:
+  summary_en: A server-side classifier combines interview responses with tongue images, face images and pulse recordings.
+  name_en: Neural classification of TCM constitution from four inputs
+  orgs_en:
+  - Shanghai Uranium-Rice Robot Technology Co Ltd
+pat-cn107818822a:
+  summary_en: Measurements from a TCM examination device and questionnaire responses are combined with database matches in a health assessment report.
+  name_en: Combining TCM examination data and a constitution questionnaire
+  orgs_en:
+  - Shenzhen Qianhai AnyCheck Information Technology Co Ltd
+  - Shenzhen E Techco Information Technology Co Ltd
