@@ -2,13 +2,13 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**4,308 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**4,372 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 1804](wiki/Papers.md) · [综述 271](wiki/Surveys.md) · [附代码 80](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 562](wiki/Datasets.md) · [版本与访问 562](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
-| **选模型** | [模型与产品 159](wiki/Models.md) · [中医权重入口 65](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
+| **查论文** | [论文与工具 1850](wiki/Papers.md) · [综述 271](wiki/Surveys.md) · [附代码 80](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 579](wiki/Datasets.md) · [版本与访问 579](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **选模型** | [模型与产品 160](wiki/Models.md) · [中医权重入口 65](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 619](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
@@ -47,7 +47,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 怎么比较中医 AI 实验 | [舌图分割](https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/20070118?st=article_issue) · [SinoMedminer](https://github.com/Tianyi-TCM/SinoMedMiner/tree/88e19c95a575251af61df6e0ea4a0150aa2d2dd6) | [从照片、病历到方剂的七个问题](data/research/2026-12-28-tongue-mining.md) |
 | 从病历找证据 | [识别术语](https://huggingface.co/Monor/hwtcmner) · [检索段落](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3) | [对照模型、数据版本与使用条件](data/research/2026-12-28-clinical-text.md) |
 | 从专利找研究团队 | [典籍知识图谱](https://patents.google.com/patent/CN109190113A/zh) · [谢永红](https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm) | [核对同族、导师和毕业去向](data/research/2026-12-28-patent-teams.md) |
-| 识别中药材 | [95 类药材图像](https://figshare.com/articles/dataset/Chinese_Materia_Medica_Image_Dataset/13073087/1) · [HerbMet](https://github.com/syysha0k/HerbMet) | [图像、光谱和代谢组怎么选](data/research/2026-12-28-herbal-identification.md) |
+| 识别中药材 | [95 类药材图像](https://figshare.com/articles/dataset/Chinese_Materia_Medica_Image_Dataset/13073087/1) · [HerbMet](https://github.com/syysha0k/HerbMet) | [图像、光谱和代谢组怎么选](data/research/2026-12-28-herbal-identification.md) · [模型看对部位了吗](data/research/2026-12-28-herbal-evidence.md) |
 | 比较汉越医籍翻译 | [逐字读音设置](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json) · [YHCT](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d) | [版本、试题与 21 个专利族](data/research/2026-12-28-medical-translation.md) |
 | 核对数据与代码版本 | [脉搏波文件](https://doi.org/10.6084/m9.figshare.28287185.v1) · [IF-RCNet](https://doi.org/10.5281/zenodo.14874334) | [脉搏、舌图与体质问卷](data/research/2026-12-27-data-versions.md) |
 | 选择针灸 AI 数据 | [CS-A](https://doi.org/10.6084/m9.figshare.c.7030580.v1) · [AcuSim](https://doi.org/10.5061/dryad.zs7h44jkz) | [12 份资料与复现条件](data/research/2026-12-27-acupuncture.md) |
@@ -105,11 +105,12 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 </details>
 
 <details>
-<summary>只有论文或产品、没有核验权重的（48）</summary>
+<summary>只有论文或产品、没有核验权重的（49）</summary>
 
 <details>
-<summary>2026 · 15</summary>
+<summary>2026 · 16</summary>
 
+- [*Zenodo*] **药材横切面分类模型的 150 份权重** 五种网络各有两套配置、三个随机种子和五折训练结果，共 150 份模型权重。Zenodo 页面列出的 12 项文件是外层打包清单。 [[DOI](https://doi.org/10.5281/zenodo.23934271)] [[文件目录](https://zenodo.org/records/23934271)] [[系列 DOI](https://doi.org/10.5281/zenodo.23934270)]
 - [*Chinese Medicine*] **DFGLM-TCM** DFGLM-TCM 分开处理通用知识和医生经验。知识部分用 22 GB 语料，经验部分用约 5,000 份门诊记录和 2,000 份经审核的扩充案例。公开附件为 PDF。代码与训练、验证数据需另行申请。 [北京中医药大学，智谱华章] [[DOI](https://doi.org/10.1186/s13020-026-01512-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42665833/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/)] [[论文附件](https://doi.org/10.6084/m9.figshare.33384091.v1)] [[附件集合](https://doi.org/10.6084/m9.figshare.c.8681263.v1)] [[Europe PMC](https://europepmc.org/article/MED/42665833)]
 - [*Chinese Medicine*] **GastroTCM** 清华大学和中日友好医院等团队把消化内科资料检索与多轮问诊结合起来。论文用约 2000 万个词元微调 Llama3-8B，分别评估单轮回答和追问效果。检索模块还单独比较了缺少依据的回答。 [清华大学，中日友好医院等] [[论文](https://link.springer.com/article/10.1186/s13020-025-01295-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/)] [[DOI](https://doi.org/10.1186/s13020-025-01295-8)]
 - [*Digital Chinese Medicine*] **青囊 (QingNangTCM)** 基于 GLM-4-9B-Chat，以 P-Tuning v2 适配中医问答与临床推理；构建 100,000 条 QnTCM_Dataset 训练语料。 [河北北方学院] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.002)]
@@ -329,17 +330,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1804 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1850 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（30）：问诊流程、多智能体
-- **多模态 / 四诊**（147）：舌、面、脉
+- **多模态 / 四诊**（151）：舌、面、脉
 - **RAG / 知识图谱**（131）：检索和医案、方剂图谱
-- **处方 / 组方**（124）：荐药、组方、药对
+- **处方 / 组方**（130）：荐药、组方、药对
 - **抽取 / 编码器**（17）：NER、关系抽取、BERT 类编码器
-- **评测论文**（133）：基准和考试；要下载评测集走「数据集」
-- **平台 / 工具**（23）：编目、门户、可运行工具
-- **其他方法**（355）：对齐、提示、专科任务
-- **更早的工作**（844）：专家系统、舌脉、本体、早期编码器
+- **评测论文**（134）：基准和考试；要下载评测集走「数据集」
+- **平台 / 工具**（27）：编目、门户、可运行工具
+- **其他方法**（376）：对齐、提示、专科任务
+- **更早的工作**（854）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -349,9 +350,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 562 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 579 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（88） · 中药组方 / 提取物（62） · 临床结构化 / 处方（29） · 通用中文医疗（15） · 东亚传统医学（195） · 原始书籍 / 预训练语料（28） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（89） · 中药组方 / 提取物（64） · 临床结构化 / 处方（30） · 通用中文医疗（15） · 东亚传统医学（208） · 原始书籍 / 预训练语料（28） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
 
 
 </details>

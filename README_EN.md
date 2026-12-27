@@ -2,13 +2,13 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**4,308 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**4,372 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1804](wiki/Papers.md) · [Surveys 271](wiki/Surveys.md) · [With code 80](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 562](wiki/Datasets_EN.md) · [Versions and access 562](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 159](wiki/Models.md) · [TCM checkpoints 65](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Research** | [Papers and tools 1850](wiki/Papers.md) · [Surveys 271](wiki/Surveys.md) · [With code 80](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 579](wiki/Datasets_EN.md) · [Versions and access 579](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Models** | [Models and products 160](wiki/Models.md) · [TCM checkpoints 65](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 619](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
@@ -47,7 +47,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Compare TCM AI studies | [Segmentation](https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/20070118?st=article_issue) · [SinoMedminer](https://github.com/Tianyi-TCM/SinoMedMiner/tree/88e19c95a575251af61df6e0ea4a0150aa2d2dd6) | [Seven questions on images, records and formulas](data/research/2026-12-28-tongue-mining.md#english) |
 | Find evidence in notes | [Tag terms](https://huggingface.co/Monor/hwtcmner) · [Retrieve passages](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3) | [Compare releases and terms](data/research/2026-12-28-clinical-text.md#english) |
 | Trace patents to teams | [Medical classics graph](https://patents.google.com/patent/CN109190113A/zh) · [Yonghong Xie](https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm) | [Check families, supervision and graduate outcomes](data/research/2026-12-28-patent-teams.md#english) |
-| Identify herbal materials | [95 image classes](https://figshare.com/articles/dataset/Chinese_Materia_Medica_Image_Dataset/13073087/1) · [HerbMet](https://github.com/syysha0k/HerbMet) | [Images, spectra or metabolomics?](data/research/2026-12-28-herbal-identification.md#english) |
+| Identify herbal materials | [95 image classes](https://figshare.com/articles/dataset/Chinese_Materia_Medica_Image_Dataset/13073087/1) · [HerbMet](https://github.com/syysha0k/HerbMet) | [Images, spectra or metabolomics?](data/research/2026-12-28-herbal-identification.md#english) · [What did the model see?](data/research/2026-12-28-herbal-evidence.md#english) |
 | Compare Han–Viet translation | [Character readings](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json) · [YHCT](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d) | [Revisions, questions and 21 patent families](data/research/2026-12-28-medical-translation.md#english) |
 | Verify data and code versions | [Pulse files](https://doi.org/10.6084/m9.figshare.28287185.v1) · [IF-RCNet](https://doi.org/10.5281/zenodo.14874334) | [Pulse, tongue and questionnaire records](data/research/2026-12-27-data-versions.md#english) |
 | Choose acupuncture AI data | [CS-A](https://doi.org/10.6084/m9.figshare.c.7030580.v1) · [AcuSim](https://doi.org/10.5061/dryad.zs7h44jkz) | [12 resources and replication checks](data/research/2026-12-27-acupuncture.md#english) |
@@ -105,11 +105,12 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Paper or product only, no verified weights (48)</summary>
+<summary>Paper or product only, no verified weights (49)</summary>
 
 <details>
-<summary>2026 · 15</summary>
+<summary>2026 · 16</summary>
 
+- [*Zenodo*] **Herbal cross-section classifiers · checkpoints** Five architectures, two settings, three seeds and five folds yield 150 trained states. Zenodo lists 12 outer files for this release. [[DOI](https://doi.org/10.5281/zenodo.23934271)] [[Files](https://zenodo.org/records/23934271)] [[DOI](https://doi.org/10.5281/zenodo.23934270)]
 - [*Chinese Medicine*] **DFGLM-TCM** DFGLM-TCM separates general knowledge from practitioner experience. It uses a 22 GB corpus, roughly 5,000 outpatient records and 2,000 reviewed augmented cases. [Beijing University of Chinese Medicine, Zhipu AI] [[DOI](https://doi.org/10.1186/s13020-026-01512-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42665833/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/)] [[Link](https://doi.org/10.6084/m9.figshare.33384091.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8681263.v1)] [[Europe PMC](https://europepmc.org/article/MED/42665833)]
 - [*Chinese Medicine*] **GastroTCM** The team adapted Llama3-8B for TCM gastroenterology using about 20 million tokens. The paper evaluates single and multi-turn answers and tests how retrieval affects unsupported sta… [Tsinghua University, China-Japan Friendship Hospital] [[Paper](https://link.springer.com/article/10.1186/s13020-025-01295-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/)] [[DOI](https://doi.org/10.1186/s13020-025-01295-8)]
 - [*Digital Chinese Medicine*] **QingNangTCM** GLM-4-9B-Chat adapted with P-Tuning v2 for TCM question answering and clinical reasoning; trained with the 100,000-entry QnTCM_Dataset. [Hebei North University] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.002)]
@@ -329,17 +330,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1804 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1850 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
-- **Multimodal** (147)
+- **Multimodal** (151)
 - **RAG / knowledge graphs** (131)
-- **Prescription** (124)
+- **Prescription** (130)
 - **Extraction / PLM** (17)
-- **Evaluation** (133)
-- **Platforms / tools** (23)
-- **Other methods** (355)
-- **Before LLMs** (844)
+- **Evaluation** (134)
+- **Platforms / tools** (27)
+- **Other methods** (376)
+- **Before LLMs** (854)
 
 
 </details>
@@ -349,9 +350,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 562 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 579 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (88) · Formula / extract databases (62) · Clinical structured / prescription sets (29) · General Chinese medical data (15) · East Asian traditional medicine (195) · Books / pretraining corpora (28) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (89) · Formula / extract databases (64) · Clinical structured / prescription sets (30) · General Chinese medical data (15) · East Asian traditional medicine (208) · Books / pretraining corpora (28) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
 
 
 </details>

@@ -171,7 +171,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（562）
+## 数据版本与访问（579）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -200,27 +200,40 @@
 | 2026 | 千叶大学藏《醫宗仲景考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25656227>) |
 | 2026 | 千叶大学藏《辨斥醫斷》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25422548>) |
 | 2026 | 千叶大学藏《生生堂醫譚》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25649679>) |
+| 2026 | 千叶大学藏《医官玄稿》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25692098>) |
+| 2026 | 千叶大学藏《猫瞳宽窄辨》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25649227>) |
 | 2026 | 千叶大学藏《傷寒論文字攷》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25430626>) |
+| 2026 | 千叶大学藏《银海金针眼科新说》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25653316>) |
 | 2026 | 千叶大学藏《傷寒六經志》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25653627>) |
 | 2026 | 千叶大学藏《醫則發揮》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25664672>) |
 | 2026 | 千叶大学藏《革谿醫砭》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25646319>) |
 | 2026 | 千叶大学藏《醫略抄》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25432549>) |
 | 2026 | 千叶大学藏《北山醫話》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25429864>) |
+| 2026 | 千叶大学藏《医事捷径》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25688096>) |
 | 2026 | 千叶大学藏《醫事古言》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25421599>) |
+| 2026 | 千叶大学藏《田子养生诀》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25695033>) |
 | 2026 | 千叶大学藏《食醫要編》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25424760>) |
+| 2026 | 千叶大学藏《眼科辑要》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25685321>) |
 | 2026 | 千叶大学藏《傷寒論方法瑣辨》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25670092>) |
 | 2026 | 千叶大学藏《傷寒名數解》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25674242>) |
 | 2026 | 千叶大学藏《傷寒考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25465274>) |
 | 2026 | 千叶大学藏《醫事啓源》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25427234>) |
 | 2026 | 千叶大学藏《骨度正誤圖説》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25425062>) |
 | 2026 | 千叶大学藏《青洲先生醫談拔萃》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25651917>) |
+| 2026 | 千叶大学藏《温故知新医学范》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25686235>) |
 | 2026 | 千叶大学藏《斥醫斷》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25649831>) |
 | 2026 | 千叶大学藏《醫書春風消息》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25649097>) |
 | 2026 | 千叶大学藏《孫真人大醫習業講義》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25428645>) |
 | 2026 | 千叶大学藏《桑韓鏘鏗錄醫譚》转录本 · 0.2.1 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25465202>) |
 | 2026 | 千叶大学藏《文政版江戶醫家人名錄》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25684063>) |
 | 2026 | 千叶大学藏《天保醫鑑》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25430960>) |
+| 2026 | 千叶大学藏《天刑秘录／锁阴治验》转录本 · 0.2.1 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25696013>) |
+| 2026 | 千叶大学藏《医戒》转录本 · 0.2.1 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25691562>) |
 | 2026 | 千叶大学藏《傷寒辨術》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25432402>) |
+| 2026 | 千叶大学藏《眼科守株》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25684464>) |
+| 2026 | 千叶大学藏《眼科一家言》转录本 · 0.2.1 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25695743>) |
+| 2026 | 千叶大学藏《眼科启蒙》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25688663>) |
+| 2026 | 千叶大学藏《眼科复古》转录本 · 0.2.1 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25687034>) |
 | 2026 | 千叶大学藏《房總醫家人名錄》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25431467>) |
 | 2026 | 《知足齋毉辯》黑底白字摹刻本转录 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25646435>) |
 | 2026 | 千叶大学藏《仲景十二法考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25419493>) |
@@ -422,6 +435,7 @@
 | 2026 | TCM-DiagCommit · 文件可见 | [记录](<https://github.com/Ethan-ai637/TCM-DiagCommit/tree/main/data>) · [出处](<https://arxiv.org/abs/2610.37243>) |
 | 2026 | TCM-EviBase · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21398897>) |
 | 2026 | TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering · 10.5281/zenodo.24035358 · 仅开放标注 | [记录](<https://zenodo.org/records/24035358>) |
+| 2026 | 24 位临床读者如何给 AI 辨证解释打分 · 1.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23256175>) |
 | 2026 | TCM-Flow · 10.5281/zenodo.23600814 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23600814>) |
 | 2026 | Cross-linguistic TCM Formula Names · 10.5281/zenodo.18724305 · 文件可见 | [记录](<https://zenodo.org/records/18724305>) |
 | 2026 | TCM-LCR 中医知识、摘要与连贯推理评测 · v1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.33196971.v1>) |
@@ -474,6 +488,7 @@
 | 2026 | TreeProbe · 公开入口 | [记录](<https://arxiv.org/abs/2608.00640>) |
 | 2026 | TriCM-DF Acupuncture Corpus · 30b1137c · 文件可见 | [记录](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF>) · [版本](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF/tree/30b1137cebb50f206d402972c90ef7ea43fcea5c>) |
 | 2026 | 英国针灸师培训需求调查 · 10.5258/soton/d3948 · 访问受限 | [记录](<https://eprints.soton.ac.uk/511722/>) · [出处](<https://doi.org/10.1016/j.eujim.2026.102670>) |
+| 2026 | 支持地区用词差异的中医术语翻译资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22712269>) |
 | 2026 | 越南语中医药继续预训练文本 · 仓库题录 · 6462dc12 · 核对发布页 | [记录](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM>) · [版本](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM/tree/6462dc12867195463f92be4307875b7bb86e07ea>) |
 | 2026 | VTM-TDA Benchmark · v1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/23075405>) |
 | 2026 | 两版 WHO 标准中的 49 个脉诊术语中英对照 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21858469>) |
@@ -560,6 +575,7 @@
 | 2024 | Acusynth 选穴频率资料 · 仅核到论文 | [记录](<https://doi.org/10.1089/acu.2024.0048>) |
 | 2024 | BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine · 3e33f3b2 · 文件可见 | [记录](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine>) · [版本](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine/tree/3e33f3b2c97b0f6540482c32a779b66478e939ec>) |
 | 2024 | BATMAN-TCM 2.0 中药成分–靶点注释库 · 公开入口 | [记录](<http://bionet.ncpsb.org.cn/batman-tcm/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767940/>) |
+| 2024 | 积雪草叶片图像数据第 2 版 · 2 · 文件可见 | [记录](<https://doi.org/10.17632/hrx2kgphy5.2>) |
 | 2024 | 中国药典指令数据集 · 文件可见 | [记录](<https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM>) · [出处](<https://arxiv.org/abs/2411.11027>) |
 | 2024 | 中医药慢性咳嗽研究摘要语料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ec1b16a2e48a4273af9b056e23ecce15>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00391>) |
 | 2024 | CMAUP 有用植物集体分子活性库 · 文件可见 | [记录](<https://www.bidd.group/CMAUP/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767869/>) |
@@ -642,6 +658,7 @@
 | 2023 | TCMBank 中药–成分–靶点–疾病库 · 公开入口 | [记录](<http://tcmbank.cn/>) · [出处](<https://doi.org/10.1038/s41392-023-01339-1>) |
 | 2023 | TongueImage 复杂背景舌体分割资料 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) · [出处](<https://doi.org/10.17632/ch5j8c8vg3.1>) |
 | 2023 | TongueSet3 舌像分割标注 · 核对发布页 | [记录](<https://github.com/cshan-github/TongueSAM>) · [出处](<https://arxiv.org/abs/2308.06444v3>) |
+| 2022 | 孟加拉国十种药用植物图像第 1 版 · 1 · 文件可见 | [记录](<https://doi.org/10.17632/cwws6tcws2.1>) |
 | 2022 | CBLUE 中文生物医学语言理解评测 · 核对发布页 | [记录](<https://aclanthology.org/2022.acl-long.544/>) |
 | 2022 | 中文医疗社区问答与知识图谱 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00066>) |
 | 2022 | 韩医推拿腰椎判读一致性研究数据 · 向作者申请 | [记录](<https://doi.org/10.3390/diagnostics12112732>) |

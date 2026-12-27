@@ -6997,10 +6997,10 @@ ds-freqyolo-tongue-coating:
   summary_en: This lightweight YOLO12 study analyzes tongue coating. Compare Figshare v1 with the similarly titled Zenodo record. DataCite lists CC BY 4.0 while Figshare returned an empty license field. Check code and image terms separately.
 ds-chiba-igaku-genshi:
   name_en: Igaku genshi — Pulse Diagnosis and Medical Diagrams in Edo Japan (1728)
-  summary_en: The two-volume 1728 work includes pulse terminology and medical diagrams. The edition links text to 69 source images and flags uncertain readings and name variants. Human review of the AI-assisted transcription is incomplete. Scans remain with the library.
+  summary_en: The two-volume 1728 work includes pulse terminology and medical diagrams. The edition links text to 69 source images and flags uncertain readings and name variants. Human review of the AI-assisted transcription is incomplete. Scans remain with the library. 0.2.1 records 1 correction against scans.
 ds-chiba-myakugaku-shuyo:
   name_en: Myakugaku shūyō — A Compendium of Pulse Diagnosis by Taki Motoyasu (Preface dated 1795)
-  summary_en: This three-part work has a preface dated 1795. The transcription links pulse terms, quotations and editorial notes to source positions. The AI-assisted text retains uncertain readings and does not include the library scans.
+  summary_en: This three-part work has a preface dated 1795. The transcription links pulse terms, quotations and editorial notes to source positions. The AI-assisted text retains uncertain readings and does not include the library scans. 0.2.1 records 7 corrections against scans.
 ds-chiba-myakuketsu-kanryaku:
   name_en: Myakuketsu kanryaku (Myakuyaku kanryaku) — A Japanese Guide to Pulse Diagnosis, 1680
   summary_en: The 1680 guide combines Chinese characters and katakana. The edition preserves the catalog and opening titles and locates both sides of an inserted slip. The AI-assisted transcription has not been fully proofread. Scans are separate.
@@ -8228,7 +8228,7 @@ ds-bodleian-pifu-xinbian:
   summary_en: A Guangzhou imprint from 1874, Bodleian Sinica 1790. The transcription links Chinese and English terms to table positions and flags uncertain readings. Source images are separate. Double proofreading is incomplete.
 ds-kyoto-shinpukuji:
   title_en: Medical excerpts from papers at Ōsu Shinpukuji · Transcription
-  summary_en: Undated manuscript about illness and religious care. The edition maps 13 images and marks an omission on the right of image 7. Check the original before quoting.
+  summary_en: Undated manuscript about illness and religious care. The edition maps 13 images and marks an omission on the right of image 7. Check the original before quoting. 0.2.1 records 6 corrections against scans.
 ds-kyoto-isho-mokuroku-kohon:
   title_en: Isho mokuroku kōhon · Medical bibliography in four volumes · Transcription
   summary_en: A four-volume bibliography listing titles, authors, volumes and editions. Includes material from Chinese dynastic bibliographies and the Korean Uibang yuchwi. Useful for tracing a work across catalogues.
@@ -8240,7 +8240,7 @@ ds-kyoto-kokon-isho:
   summary_en: Four-volume bibliography with introductory rules dated 1804. Compare author attributions, volume counts, citations and survival of texts across catalogues.
 ds-kyoto-saden-iji:
   title_en: Saden iji batsushō · Medical passages from the Zuo Tradition · Transcription
-  summary_en: Japanese manuscript of medical passages from the Zuo Tradition and its commentaries. Version 0.3.0 maps 326 reading units to 18 images. AI-assisted readings remain subject to expert review.
+  summary_en: Japanese manuscript of medical passages from the Zuo Tradition and its commentaries. Version 0.3.0 maps 326 reading units to 18 images. AI-assisted readings remain subject to expert review. 0.3.1 records 1 correction against scans.
 ds-kyoto-ika-shichiyo:
   title_en: Ika shichiyō and Myakukōhen · Transcription
   summary_en: Two works bound together. Compare historical terminology for the four examinations, pulse descriptions, mixed kanji and katakana, and citations from earlier sources.
@@ -8499,7 +8499,7 @@ ds-kyoto-ika-taigyo-yoran:
   summary_en: The three books of this 1705 edition group passages on pulses, organs and signs. Compare terminology and reading marks across volumes.
 ds-kyoto-iho-naigaishu:
   title_en: Ihō naigaishū · Kyoto transcription
-  summary_en: Diagrams, body text, upper notes and small script share a page. Use the linked transcription to evaluate layout analysis and inspect marked omissions.
+  summary_en: Diagrams, body text, upper notes and small script share a page. Use the linked transcription to evaluate layout analysis and inspect marked omissions. 0.2.1 records 5 corrections against scans.
 ds-kyoto-shoni-ian:
   title_en: Shōni ian · Kyoto transcription
   summary_en: A paediatric manuscript mixes descriptions, cases and notes. Copyists’ inscriptions help distinguish the history of the copy from the case narratives.
@@ -8508,10 +8508,10 @@ ds-kyoto-honcho-hokon-irinden:
   summary_en: Also titled Kainai irinden, this directory has an 1828 preface. Look up aliases, teachers and works to trace historical scholarly networks.
 ds-kyoto-kogo-ian-kaishu:
   title_en: Kōgo ian kaishū · Kyoto transcription
-  summary_en: Case entries separate observations from the course of illness. Source locations and omission markers support checks of case boundaries.
+  summary_en: Case entries separate observations from the course of illness. Source locations and omission markers support checks of case boundaries. 0.2.1 records 8 corrections against scans.
 ds-kyoto-igaku-shokanshu:
   title_en: Igaku shōkanshū · Kyoto transcription
-  summary_en: Pulse diagrams appear alongside drug aliases, dietary entries and red annotations. Compare labels in diagrams with the surrounding prose.
+  summary_en: Pulse diagrams appear alongside drug aliases, dietary entries and red annotations. Compare labels in diagrams with the surrounding prose. 0.2.1 records 2 corrections against scans.
 ds-kyoto-ijutsu-kikigaki:
   title_en: Ijutsu kikigaki · Kyoto transcription
   summary_en: The inner title differs from the catalogue title. Small phonetic glosses help map historical drug names between kanji and katakana.
@@ -8571,7 +8571,7 @@ ds-kyoto-ian-keimo:
   summary_en: A primer distinguishes case genres and includes consultation letters, writing examples and terms of address. Use it to examine roles and document structure.
 ds-kyoto-isho-zakki:
   title_en: Isho zakki · Kyoto transcription
-  summary_en: The transcription maps 537 units to scans and marks six gaps. CC BY covers eligible original notes and arrangement only. Check text and image rights separately.
+  summary_en: The transcription maps 537 units to scans and marks six gaps. CC BY covers eligible original notes and arrangement only. Check text and image rights separately. 0.3.1 records 2 corrections against scans.
 ds-kyoto-sukeyuki-iwa:
   title_en: Sukeyuki iwa · Kyoto transcription
   summary_en: An 1857 copy combines biography with visit accounts and family care. Use named figures and events to segment the narrative.
@@ -8628,10 +8628,10 @@ tool-sc-dhg:
   summary_en: Hypergraph software for studying herb–disease associations. Code and reproduction data are separate releases. Record the fixed negative samples and dataset version.
 ds-chiba-chukei-juniho-ko:
   title_en: Chūkei jūnihō kō · Chiba transcription
-  summary_en: Study Gonda Naosuke’s twelve categories of Zhang Zhongjing’s methods. The AI-assisted transcription needs human proofreading against 23 source frames.
+  summary_en: Study Gonda Naosuke’s twelve categories of Zhang Zhongjing’s methods. The AI-assisted transcription needs human proofreading against 23 source frames. 0.2.1 records 6 corrections against scans. 0.2.2 fixes copying and searching 口 in the PDF.
 ds-chiba-shokan-kinki-measures:
   title_en: Shōkan Kinki yakuhō bunryōkō · Chiba transcription
-  summary_en: This 1812 work explores historical measures through illustrations and Japanese reading marks. The AI-assisted text needs human proofreading against 69 source frames.
+  summary_en: This 1812 work explores historical measures through illustrations and Japanese reading marks. The AI-assisted text needs human proofreading against 69 source frames. 0.2.1 records 1 correction against scans.
 ds-tcmner2026:
   title_en: TCMNER2026
   summary_en: Authors report 221,318 annotations across 11 entity types in 6,819 case records, with independent labelling and adjudication. File access remains unverified.
@@ -8885,7 +8885,7 @@ ds-kyoto-rb00002347:
 ds-kyoto-rb00003472:
   name_en: Shinkyoku zusetsu · Kyoto transcription
   title_en: Shinkyoku zusetsu · Kyoto transcription
-  summary_en: Captions locate painted abdominal diagrams. Some text is omitted. Keep both the library’s two-volume description and the three internal division headings.
+  summary_en: Captions locate painted abdominal diagrams. Some text is omitted. Keep both the library’s two-volume description and the three internal division headings. 0.2.1 records 1 correction against scans.
   orgs_en: []
 ds-kyoto-rb00003939:
   name_en: Sorai Sensei sonanhyō · Kyoto transcription
@@ -8905,7 +8905,7 @@ ds-kyoto-rb00002629:
 ds-kyoto-rb00005493:
   name_en: Yakurō shūji tekiyō · Kyoto transcription
   title_en: Yakurō shūji tekiyō · Kyoto transcription
-  summary_en: A copying note dates to 1810. Check names, mnemonics and tables against 14 source images using 437 linked units.
+  summary_en: A copying note dates to 1810. Check names, mnemonics and tables against 14 source images using 437 linked units. 0.2.1 records 3 corrections against scans.
   orgs_en: []
 ds-kyoto-rb00003269:
   name_en: Shōfūsha yakushōroku · Kyoto transcription
@@ -8925,7 +8925,7 @@ ds-kyoto-rb00001686:
 ds-kyoto-rb00000824:
   name_en: Ian · Kyoto transcription
   title_en: Ian · Kyoto transcription
-  summary_en: A case starts in 1789, while a copying note dates from 1837. Follow return visits and reported speech without using the copy date as a visit date.
+  summary_en: A case starts in 1789, while a copying note dates from 1837. Follow return visits and reported speech without using the copy date as a visit date. 0.2.1 records 1 correction against scans.
   orgs_en: []
 ds-kyoto-rb00004575:
   name_en: Nangai sensei chikenroku · Kyoto transcription
@@ -8940,7 +8940,7 @@ ds-kyoto-rb00000295:
 ds-kyoto-rb00004270:
   name_en: Tenkankyō keikenhen · Kyoto transcription
   title_en: Tenkankyō keikenhen · Kyoto transcription
-  summary_en: The 1819 collection distinguishes family observations from the practitioner’s interpretations. Preserve its historical vocabulary when indexing cases.
+  summary_en: The 1819 collection distinguishes family observations from the practitioner’s interpretations. Preserve its historical vocabulary when indexing cases. 0.2.1 records 8 corrections against scans.
   orgs_en: []
 ds-kyoto-rb00004060:
   name_en: Dan'itan · Kyoto transcription
@@ -8955,12 +8955,12 @@ ds-kyoto-rb00001888:
 ds-kyoto-rb00001552:
   name_en: Gagyū ian, Ian · Kyoto transcription
   title_en: Gagyū ian, Ian · Kyoto transcription
-  summary_en: This release covers a single 1815 essay in Gagyū ian. Its 45 columns span the left half of image 24 through the left half of image 26.
+  summary_en: This release covers a single 1815 essay in Gagyū ian. Its 45 columns span the left half of image 24 through the left half of image 26. 0.2.1 records 3 corrections against scans.
   orgs_en: []
 ds-kyoto-rb00003516:
   name_en: Jinjutsu rōchiken · Kyoto transcription
   title_en: Jinjutsu rōchiken · Kyoto transcription
-  summary_en: Only the upper volume survives in this holding. The main account of visits spans images 4–13, with separate locations for covers, stamps and blank leaves.
+  summary_en: Only the upper volume survives in this holding. The main account of visits spans images 4–13, with separate locations for covers, stamps and blank leaves. 0.2.1 records 1 correction against scans.
   orgs_en: []
 ds-kyoto-rb00001837:
   name_en: Gishi ian · Kyoto transcription
@@ -8970,22 +8970,22 @@ ds-kyoto-rb00001837:
 ds-kyoto-rb00001285:
   name_en: Eiroku tōsairoku · Kyoto transcription
   title_en: Eiroku tōsairoku · Kyoto transcription
-  summary_en: A historical case manuscript preserves small type and circled marks. Its 1,346 units link back to 63 library images.
+  summary_en: A historical case manuscript preserves small type and circled marks. Its 1,346 units link back to 63 library images. 0.2.1 records 3 corrections against scans.
   orgs_en: []
 ds-kyoto-rb00002421:
   name_en: Kōbyō ryōhō hidensho · Kyoto transcription
   title_en: Kōbyō ryōhō hidensho · Kyoto transcription
-  summary_en: Trace older oral disease terminology through 483 units linked to 23 images of a manuscript.
+  summary_en: Trace older oral disease terminology through 483 units linked to 23 images of a manuscript. 0.2.1 records 1 correction against scans.
   orgs_en: []
 ds-kyoto-rb00002476:
   name_en: Gokinsai hōku · Kyoto transcription
   title_en: Gokinsai hōku · Kyoto transcription
-  summary_en: Compare ophthalmic terminology across two divisions attributed to Fukuda in the library catalogue. The release links 1,273 units to 69 images.
+  summary_en: Compare ophthalmic terminology across two divisions attributed to Fukuda in the library catalogue. The release links 1,273 units to 69 images. 0.2.1 records 5 corrections against scans.
   orgs_en: []
 ds-kyoto-rb00002530:
   name_en: Kodamaryū meryōhō · Kyoto transcription
   title_en: Kodamaryū meryōhō · Kyoto transcription
-  summary_en: Study the vocabulary of the Kodama school of ophthalmology using 568 units mapped to 26 images. Compare it with other manuscripts.
+  summary_en: Study the vocabulary of the Kodama school of ophthalmology using 568 units mapped to 26 images. Compare it with other manuscripts. 0.2.1 records 3 corrections against scans.
   orgs_en: []
 ds-kyoto-rb00002091:
   name_en: Kusaka gyokugan ichiryū · Kyoto transcription
@@ -10039,11 +10039,11 @@ patent-cn201227396y:
   summary_en: This utility model describes a moving massage assembly and its controls. It provides historical context for Tuina equipment. No machine learning evaluation was identified.
   name_en: Mechanical design and control of a Chinese massage bed
 ds-kyoto-rb00000469:
-  summary_en: Nakagawa Kozan discusses clinical observation, study and professional duties in eleven chapters. The preface and afterword carry different dates.
+  summary_en: Nakagawa Kozan discusses clinical observation, study and professional duties in eleven chapters. The preface and afterword carry different dates. 0.2.1 records 1 correction against scans. 0.2.2 records 1 correction against scans.
   name_en: Medical ethics and learning · Kyoto transcription
   title_en: Medical ethics and learning · Kyoto transcription
 ds-kyoto-rb00002935:
-  summary_en: Matsushita Kenrin recounts Kobayashi Kengi’s teaching and publishing. Kyoto lists the volume under the preceding work, Shūi kikaku.
+  summary_en: Matsushita Kenrin recounts Kobayashi Kengi’s teaching and publishing. Kyoto lists the volume under the preceding work, Shūi kikaku. 0.2.1 records 1 correction against scans.
   name_en: A physician’s biography bound with Shūi kikaku · Kyoto transcription
   title_en: A physician’s biography bound with Shūi kikaku · Kyoto transcription
 ds-kyoto-rb00000830:
@@ -10051,7 +10051,7 @@ ds-kyoto-rb00000830:
   name_en: Writing medical cases for different readers · Kyoto transcription
   title_en: Writing medical cases for different readers · Kyoto transcription
 ds-kyoto-rb00001002:
-  summary_en: This manuscript combines questions and diagrams with an appended case describing visits and correspondence.
+  summary_en: This manuscript combines questions and diagrams with an appended case describing visits and correspondence. 0.2.1 records 1 correction against scans.
   name_en: Medical questions with an appended case · Kyoto transcription
   title_en: Medical questions with an appended case · Kyoto transcription
 ds-kyoto-rb00005029:
@@ -10059,7 +10059,7 @@ ds-kyoto-rb00005029:
   name_en: Changing meanings of three historical terms · Kyoto transcription
   title_en: Changing meanings of three historical terms · Kyoto transcription
 ds-kyoto-rb00005046:
-  summary_en: Nakagawa recorded Fukushima’s accounts of speech, diet, behaviour and changes over the day.
+  summary_en: Nakagawa recorded Fukushima’s accounts of speech, diet, behaviour and changes over the day. 0.2.1 records 2 corrections against scans.
   name_en: Oral accounts recorded by Nakagawa · Kyoto transcription
   title_en: Oral accounts recorded by Nakagawa · Kyoto transcription
 ds-kyoto-rb00003851:
@@ -10075,7 +10075,7 @@ ds-kyoto-rb00005563:
   name_en: Captions and illustrations in a surgical album · Kyoto transcription
   title_en: Captions and illustrations in a surgical album · Kyoto transcription
 ds-kyoto-rb00002628:
-  summary_en: A literary Chinese discussion is followed by a Japanese text in the same manuscript.
+  summary_en: A literary Chinese discussion is followed by a Japanese text in the same manuscript. 0.2.1 records 2 corrections against scans.
   name_en: A medical manuscript in literary Chinese and Japanese · Kyoto transcription
   title_en: A medical manuscript in literary Chinese and Japanese · Kyoto transcription
 ds-kyoto-rb00002130:
@@ -10087,7 +10087,7 @@ ds-kyoto-rb00002345:
   name_en: Regional knowledge in a physician’s notebook · Kyoto transcription
   title_en: Regional knowledge in a physician’s notebook · Kyoto transcription
 ds-kyoto-rb00003348:
-  summary_en: The copy gathers medical opinions and terms under separate headings with smaller annotations.
+  summary_en: The copy gathers medical opinions and terms under separate headings with smaller annotations. 0.2.1 records 10 corrections against scans.
   name_en: Headings and annotations in collected medical opinions · Kyoto transcription
   title_en: Headings and annotations in collected medical opinions · Kyoto transcription
 ds-kyoto-rb00000920:
@@ -10103,11 +10103,11 @@ ds-kyoto-rb00004310:
   name_en: An obstetric manuscript with two titles · Kyoto transcription
   title_en: An obstetric manuscript with two titles · Kyoto transcription
 ds-kyoto-rb00002451:
-  summary_en: The manuscript combines medical observations, small Japanese glosses, red annotations and a Dutch bibliographic note.
+  summary_en: The manuscript combines medical observations, small Japanese glosses, red annotations and a Dutch bibliographic note. 0.2.1 records 3 corrections against scans.
   name_en: Multilingual notes and red annotations · Kyoto transcription
   title_en: Multilingual notes and red annotations · Kyoto transcription
 ds-kyoto-rb00002635:
-  summary_en: This notebook mixes first-hand observations, excerpts and separate reading notes in Chinese and kana.
+  summary_en: This notebook mixes first-hand observations, excerpts and separate reading notes in Chinese and kana. 0.2.1 records 3 corrections against scans.
   name_en: A physician’s collected notes and excerpts · Kyoto transcription
   title_en: A physician’s collected notes and excerpts · Kyoto transcription
 ds-kyoto-rb00003765:
@@ -10147,7 +10147,7 @@ ds-kyoto-rb00001282:
   name_en: Main text and side writing in a medical notebook · Kyoto transcription
   title_en: Main text and side writing in a medical notebook · Kyoto transcription
 ds-kyoto-rb00005825:
-  summary_en: The text records Hara’s discussions. Kyoto credits Imura in the author field, so the two roles need separate indexing.
+  summary_en: The text records Hara’s discussions. Kyoto credits Imura in the author field, so the two roles need separate indexing. 0.3.1 records 3 corrections against scans.
   name_en: Recorded teachings and cases with distinct attributions · Kyoto transcription
   title_en: Recorded teachings and cases with distinct attributions · Kyoto transcription
 ds-kyoto-rb00005402:
@@ -12288,7 +12288,7 @@ ds-smgcn-set2set:
   summary_en: A symptom-set to herb-set benchmark. Later projects may change the split, add herb features or use weak labels. Check input equivalence before comparing results.
 ds-chiba-koisho:
   name_en: Chiba University Library · Early Medical Books
-  summary_en: The collection includes medical works in literary Chinese, Japanese writings and translations. Our index matches 33 catalogue records to transcriptions, spanning cases, dialogues, historical directories and commentaries.
+  summary_en: The collection includes medical works in literary Chinese, Japanese writings and translations. Our index matches 46 catalogue records to transcriptions, spanning cases, dialogues, historical directories and commentaries.
 ds-chiba-300055488:
   name_en: Edo ika jinmeiroku · Chiba transcription
   summary_en: An 1819 Edo directory groups physicians by sound. Test whether vertical columns keep names aligned with specialties. The source has 49 images. AI-assisted text has not received complete manual proofreading.
@@ -12312,10 +12312,10 @@ ds-chiba-300055392:
   summary_en: The manuscript combines excerpts, appended texts and questions. Attribute each exchange to its speaker. The source has 50 images. AI-assisted text has not received complete manual proofreading.
 ds-chiba-300055444:
   name_en: Seki idan · Chiba transcription
-  summary_en: Hata quotes Idan before responding. Layout helps distinguish the cited position from the critic's own argument. The source has 47 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: Hata quotes Idan before responding. Layout helps distinguish the cited position from the critic's own argument. The source has 47 images. AI-assisted text has not received complete manual proofreading. 0.2.1 records 1 correction against scans.
 ds-chiba-300054586:
   name_en: Seiseidō itan · Chiba transcription
-  summary_en: The text records Nakagami's oral teaching and cases as written down by a pupil. Separate speaker, recorder and subject. The source has 65 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: The text records Nakagami's oral teaching and cases as written down by a pupil. Separate speaker, recorder and subject. The source has 65 images. AI-assisted text has not received complete manual proofreading. 0.2.1 records 1 correction against scans.
 ds-chiba-300055446:
   name_en: Isho Shunpū shōsoku · Chiba transcription
   summary_en: A preface in literary Chinese precedes Japanese discussion of medical ethics and family care. Compare language and topic boundaries. The source has 29 images. AI-assisted text has not received complete manual proofreading.
@@ -12327,7 +12327,7 @@ ds-chiba-300055275:
   summary_en: Yamada discusses wording and order in the Shanghan Lun. Index marginal notes, main text and appendix separately. The source has 53 images. AI-assisted text has not received complete manual proofreading.
 ds-chiba-300055465:
   name_en: Sōkan shōkenroku idan · Chiba transcription
-  summary_en: Letters and written exchanges document a Korean mission to Japan in 1748. Follow signatures to trace questions across respondents. The source has 72 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: Letters and written exchanges document a Korean mission to Japan in 1748. Follow signatures to trace questions across respondents. The source has 72 images. AI-assisted text has not received complete manual proofreading. 0.2.2 records 1 correction against scans.
 ds-chiba-300054992:
   name_en: Iryakushō · Chiba transcription
   summary_en: The work groups quotations by topic and includes parallel notes and kana glosses. Check reading order across the different layers. The source has 40 images. AI-assisted text has not received complete manual proofreading.
@@ -12345,13 +12345,13 @@ ds-chiba-300054849:
   summary_en: Ito examines variant wording and earlier notes in a main text and supplement. Distinguish the printed character from proposed readings. The source has 165 images. AI-assisted text has not received complete manual proofreading.
 ds-chiba-300054994:
   name_en: Kitayama iwa · Chiba transcription
-  summary_en: Three volumes of essays retain headings and handwritten numbering. Test whether a title query retrieves the right page. The source has 99 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: Three volumes of essays retain headings and handwritten numbering. Test whether a title query retrieves the right page. The source has 99 images. AI-assisted text has not received complete manual proofreading. 0.2.1 records 1 correction against scans.
 ds-chiba-300055458:
   name_en: Sonshinjin daii shūgyō kōgi · Chiba transcription
   summary_en: Kitamura discusses medical education and variants in the Qianjin Fang. Align lecture passages to the works they cite. The source has 18 images. AI-assisted text has not received complete manual proofreading.
 ds-chiba-300055276:
   name_en: Iji keigen · Chiba transcription
-  summary_en: The work compares Chinese and Western medical terminology. Locate translated terms separately in prefaces and main text. The source has 38 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: The work compares Chinese and Western medical terminology. Locate translated terms separately in prefaces and main text. The source has 38 images. AI-assisted text has not received complete manual proofreading. 0.2.1 records 2 corrections against scans.
 ds-chiba-300055350:
   name_en: Kotsudo seigo zusetsu · Chiba transcription
   summary_en: Diagrams, tables and prose present historical body measurements. Slanting and horizontal labels provide layout tests. The source has 40 images. AI-assisted text has not received complete manual proofreading.
@@ -14017,3 +14017,195 @@ patent-cn117708338a:
   summary_en: The approach segments Chinese notes and trains an extraction model to identify medical entities and their examination categories.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
+paper-pmid-41855470:
+  name_en: Toxic chinese herbal medicine recognition in real-world images via multi-scale and attention-enhanced EfficientNetV2
+  summary_en: The authors combine several image scales with attention to distinguish 47 classes of toxic Chinese materia medica in over 4,000 photographs.
+paper-pmid-42222301:
+  name_en: 'UGP system: A deep learning-driven platform for automated identification of ultrafine granular powders using chromatographic fingerprinting'
+  summary_en: UGP studies identification after fine grinding across 530 batches from 53 medicinal materials and 29 families. The study also examines chromatographic evidence.
+paper-pmid-40717132:
+  name_en: 'Herbify: an ensemble deep learning framework integrating convolutional neural networks and vision transformers for precise herb identification'
+  summary_en: Herbify cleans two image collections and combines local features from convolutional networks with broader image context from transformers.
+paper-pmid-42435278:
+  name_en: Deep fused explainable neural architecture for the automatic recognition of therapeutic medicinal plants
+  summary_en: The study combines visual features for a 30-class medicinal leaf collection on Mendeley and visualizes areas that influenced each prediction.
+paper-pmid-41380370:
+  name_en: Contrastive learning-based fusion of NIR spectroscopy and visual cues for molecular discrimination of Chinese herbal species
+  summary_en: Contrastive learning pairs near-infrared spectra with photographs. The combined system reports 97.32% accuracy across eight visually similar categories.
+paper-pmid-43035050:
+  name_en: Rapid assessment of authenticity and quality of Ziziphi Spinosae semen using multi-source information fusion technology and intelligent sensory technologies
+  summary_en: The study separates authentic, adulterated and counterfeit seed samples and then estimates quantitative quality measures from multiple signals.
+paper-pmid-41012862:
+  name_en: Rapid Identification of Dendrobium Species Using Near-Infrared Hyperspectral Imaging Technology
+  summary_en: The authors compare spectral preprocessing and classifiers for Dendrobium. A support vector machine with normalization reaches 97% on calibration and 88% on prediction.
+paper-pmid-42424879:
+  name_en: Rapid identification of Chrysanthemi Flos based on multi-source data fusion and machine learning algorithms
+  summary_en: The study compares single and combined measurements across 101 batches representing seven cultivars of medicinal chrysanthemum.
+paper-pmid-41140860:
+  name_en: Central India Medicinal Plant Dataset (CIMPD)
+  summary_en: CIMPD describes 9,130 photographs from 23 medicinal plant species in central India, including healthy and unhealthy leaves.
+paper-pmid-37679168:
+  name_en: Image classification of Chinese medicinal flowers based on convolutional neural network
+  summary_en: The study adds channel attention to ResNet101 for Chinese medicinal flowers and uses Bayesian optimization to choose training settings.
+paper-pmid-37332731:
+  name_en: Development of a classification model for Cynanchum wilfordii and Cynanchum auriculatum using convolutional neural network and local interpretable model-agnostic explanation technology
+  summary_en: About 800 root cross-section photographs are augmented to roughly 3,200 images to distinguish two Cynanchum species.
+paper-pmid-39687371:
+  name_en: Dataset of Centella Asiatica leaves for quality assessment and machine learning applications
+  summary_en: The paper documents 9,094 phone photographs of Centella asiatica leaves at 1024 × 768 pixels, grouped as dried, healthy or unhealthy.
+paper-pmid-37352072:
+  name_en: Study on identification algorithm of traditional Chinese medicinals microscopic image based on convolutional neural network
+  summary_en: Convolutional networks examine stone-cell micrographs from four powdered Chinese medicinal materials.
+paper-pmid-38187334:
+  name_en: Assessing deep convolutional neural network models and their comparative performance for automated medicinal plant identification from leaf images
+  summary_en: Seven convolutional networks are compared on 5,878 photographs of 30 medicinal plant species from 20 families.
+paper-pmid-37383807:
+  name_en: Bangladeshi medicinal plant dataset
+  summary_en: The data paper describes collection and curation for ten medicinal plant species in Bangladesh with 500 images per species.
+paper-pmid-31561793:
+  name_en: Convolutional neural network for hyperspectral data analysis and effective wavelengths selection
+  summary_en: A two-branch network learns spatial and spectral features to select wavelengths across medicinal material, strawberry and coffee tasks.
+paper-pmid-42966054:
+  name_en: Intelligent recognition of frying degree in Sanguisorbae Radix Carbonisata based on spectrophotometer, E-nose and NIRS technology combined with machine learning and data fusion strategy
+  summary_en: A random forest combines color, electronic nose measurements and near-infrared signals to classify processing stages of carbonized Sanguisorba root.
+paper-pmid-37119596:
+  name_en: Identification of geographical origins of Radix Paeoniae Alba using hyperspectral imaging with deep learning-based fusion approaches
+  summary_en: The paper compares single-surface measurements with combined hyperspectral views for estimating the origin of white peony root.
+paper-pmid-38044249:
+  name_en: Diagnosis knowledge constrained network based on first-order logic for syndrome differentiation
+  summary_en: First-order rules constrain how a network relates disease, symptom and syndrome labels. The study reports 89% accuracy on TSD.
+paper-pmid-30376987:
+  name_en: End-to-End syndrome differentiation of Yin deficiency and Yang deficiency in traditional Chinese medicine
+  summary_en: The study compares a convolutional network and fastText on 7,326 narrative medical records for yin and yang deficiency classification.
+paper-pmid-18096374:
+  name_en: Latent tree models and diagnosis in traditional Chinese medicine
+  summary_en: A latent tree model identifies groups of co-occurring symptoms and compares them with descriptions of kidney deficiency patterns.
+paper-pmid-38244474:
+  name_en: Two-stream vision transformer based multi-label recognition for TCM prescriptions construction
+  summary_en: A two-stream vision model predicts multiple herb labels from facial and tongue images. Precision is 50.06%, recall 48.33% and F1 49.18%.
+paper-pmid-32545019:
+  name_en: Application of Acupuncture Acupoint Visual Teaching System by Neural Regulation
+  summary_en: A teaching system displays acupoints and related anatomy on a shared model across 14 example conditions.
+paper-pmid-21234792:
+  name_en: Chinese Acupuncture Expert System (CAES)-a useful tool to practice and learn medical acupuncture
+  summary_en: CAES divides record keeping, animation, point lookup and statistics among eight modules that link cases to demonstrations.
+paper-pmid-29607899:
+  name_en: Quality Characterization of Japanese Medicinal Paeoniae Radix by Metallomic Analysis
+  summary_en: Element profiles are compared for 28 batches of peony roots grown in Japan, including four crude drug batches and 24 cultivar root batches.
+paper-pmid-39451948:
+  name_en: 'FLCMC: Federated Learning Approach for Chinese Medicinal Text Classification'
+  summary_en: FLCMC examines how differences between participants affect federated classification of Chinese medicinal texts under simulated and real data settings.
+paper-pmid-40442807:
+  name_en: Clinical study of intelligent tongue diagnosis and oral microbiome for classifying TCM syndromes in MASLD
+  summary_en: The study compares tongue images and oral microbiome profiles in 34 healthy volunteers and 66 participants with MASLD, including 36 dampness-heat and 30 qi-deficiency cases.
+paper-pmid-41561867:
+  name_en: 'The evolution of traditional Chinese medicine education policies in China: themes, characteristics, and experiences-a historical institutionalism analysis based on 197 policy texts'
+  summary_en: A historical analysis follows Chinese medicine education policy since 1949, tracing shifts in training priorities and institutional education.
+paper-pmid-40997298:
+  name_en: 'Mapping the Evolution of China''s Traditional Chinese Medicine Education Policies: Insights From a BERTopic-Based Descriptive Study'
+  summary_en: BERTopic groups education policy documents into 27 topics. The authors use content and timing to describe five stages.
+paper-pmid-24704479:
+  name_en: 'Vibrational microspectroscopic identification of powdered traditional medicines: chemical micromorphology of Poria observed by infrared and Raman microspectroscopy'
+  summary_en: Infrared microspectroscopy distinguishes three hyphal types in powdered Poria from their signals in the 1200–900 inverse centimetre region.
+paper-pmid-37101402:
+  name_en: Attenuated Total Reflection Fourier Transform Infrared Mapping for the Identification of the Prescribed and Abnormal Ingredients of Herbal Powder Preparations
+  summary_en: Infrared mapping ties spectra to spatial positions to locate signatures of different materials in a ground mixture.
+paper-pmid-35500383:
+  name_en: Precise identification of Celosia argentea seed and its five adulterants by multiple morphological and chemical means
+  summary_en: The study combines seed morphology, chemical profiles and marker ratios to distinguish Celosia argentea seed from five adulterants.
+paper-pmid-23681767:
+  name_en: Identification of Daqingye and Banlangen including crude drugs and decoction dregs from three plant species by normal light and fluorescence microscopy
+  summary_en: The authors compare microscopic structures in leaves, roots and decoction residues from three source species associated with Daqingye and Banlangen.
+paper-herb-zone-audit:
+  name_en: Auditing and improving the alignment between deep model attention and pharmacopoeia diagnostic regions for explainable herbal medicine identification
+  summary_en: Five networks reach macro F1 of 0.97 to 0.98 across four Polygonaceae materials while attention can miss diagnostic zones around the cambium. February 2027 volume, DOI registered in December 2026.
+paper-cfhr-tcm:
+  name_en: 'CFHR-TCM: a co-occurrence feature-enhanced deep learning framework for personalized herb recommendation in traditional Chinese medicine'
+  summary_en: CFHR-TCM learns co-occurrence features and evaluates overlap with recorded herbs at list lengths of 5, 10 and 20.
+paper-formula-state-dcmed:
+  name_en: Formalization, structural representation, and construction of equivalent mathematical expressions for basic theories of traditional Chinese medicine
+  summary_en: The article defines numerical indices for syndrome states and simulates changes under a mathematical representation of formula effects.
+paper-vacmi-llm:
+  name_en: A variety-aware retrieval-augmented generation framework for terminology support in Chinese medical interpreting
+  summary_en: VACMI-LLM retrieves region-specific terminology for mainland China, Hong Kong and Taiwan. The study separates 700 retrieval examples from 300 end-to-end examples.
+paper-hic-2008-iile:
+  name_en: An intelligent learning environment for traditional Chinese medicine practitioners and students
+  summary_en: This 2008 Australian health informatics conference paper uses arthritis as a teaching example to connect expert knowledge, cases and learning tasks.
+tool-herb-zone-audit:
+  name_en: Herbal cross-section attention audit · code
+  summary_en: Code for comparing classification and localization across five visual architectures using annotated diagnostic zones.
+model-herb-zone-checkpoints:
+  name_en: Herbal cross-section classifiers · checkpoints
+  summary_en: Five architectures, two settings, three seeds and five folds yield 150 trained states. Zenodo lists 12 outer files for this release.
+ds-tcm-explanation-ratings:
+  name_en: Clinician ratings of TCM explanations
+  summary_en: Twenty-four clinicians rated three explanation formats for 20 cases, giving 1,440 ratings. The archive includes randomization details, analysis code and case metadata.
+tool-safekg:
+  name_en: SafeKG · ranking analysis
+  summary_en: SafeKG recomputes omission and ranking measures at different reading budgets from archived scores for a Vietnamese traditional medicine graph.
+preprint-six-axis-tcm:
+  name_en: Six-axis syndrome dynamics · preprint
+  summary_en: A preprint models syndrome change along six axes. Four constructed examples illustrate rule-based transitions without learned parameters.
+tool-cfhr-tcm:
+  name_en: CFHR-TCM · software
+  summary_en: This CFHR-TCM snapshot lets readers trace how co-occurrence features enter herb ranking.
+ds-vacmi-llm:
+  name_en: VACMI-LLM · terminology resources
+  summary_en: The VACMI-LLM deposit supports comparisons of terminology retrieval and translation across regional language varieties.
+preprint-tongue-reference-audit:
+  name_en: Tongue AI reference standards · review record
+  summary_en: This preprint and review record ask whether reference labels already use the tongue findings under test across 19 studies, with a separate 534-example pilot.
+tool-acupoint-bibliometrics:
+  name_en: Acupoint injection bibliometrics · R scripts
+  summary_en: An R reproducibility package traces bibliographic processing and figures for a study of 440 records on acupoint injection research.
+book-tcm-research-handbook:
+  name_en: TCM Research Handbook · draft
+  summary_en: This draft handbook covers corpus construction, testable questions, benchmark design and audits for computational work on medical classics.
+report-knowledge-reasoning-tcm:
+  name_en: Interpretable TCM reasoning · research report
+  summary_en: A research report breaks reasoning into links among symptoms, mechanisms, patterns and principles so readers can inspect each dependency.
+ds-centella-leaves:
+  name_en: Centella asiatica leaf images · v2
+  summary_en: The second release describes 9,094 JPEG images. Compare dimensions, condition labels and file organization with the data paper.
+ds-bangladesh-medicinal-plants:
+  name_en: Bangladeshi medicinal plants · v1
+  summary_en: The first release lists ten medicinal plants. Compare its species names against the paper before building a local label map.
+ds-chiba-300055517:
+  name_en: Tenkei hiroku and Sain chiken · Chiba transcription
+  summary_en: Two works share a binding. Compare the symptom-based opening with the later case narratives. The catalogue lists 11 images.
+ds-chiba-300055620:
+  name_en: Ganka ikkagen · Chiba transcription
+  summary_en: Yasuda records ophthalmic cases in two volumes. Compare the six introductory illustrations with later accounts of changing vision. The catalogue lists 66 images.
+ds-chiba-300055049:
+  name_en: Denshi yōjōketsu · Chiba transcription
+  summary_en: The author asks why older people receive less attention and alternates quotations in literary Chinese with Japanese commentary. The catalogue lists 20 images.
+ds-chiba-300054589:
+  name_en: Ikan genkō · Chiba transcription
+  summary_en: Mochizuki organizes books and physicians under nine headings. His preface describes selection and collation. The catalogue lists 213 images.
+ds-chiba-300055536:
+  name_en: Ikai · Chiba transcription
+  summary_en: Sugita’s translation of Hufeland addresses medical records, poverty and confidentiality. The catalogue lists 41 images.
+ds-chiba-300055625:
+  name_en: Ganka keimō · Chiba transcription
+  summary_en: An introduction organized by eye anatomy preserves kana and reading marks alongside literary Chinese. The catalogue lists 64 images.
+ds-chiba-300054995:
+  name_en: Iji shōkei · Chiba transcription
+  summary_en: A disease index pairs supplemental notes with folio references. Red marks offer clues to navigation. The catalogue lists 65 images.
+ds-chiba-300055639:
+  name_en: Ganka fukko · Chiba transcription
+  summary_en: Akamatsu lists 36 topics and questions earlier classifications in Chinese ophthalmic works. The catalogue lists 64 images.
+ds-chiba-300055397:
+  name_en: Onko chishin igakuhan · Chiba transcription
+  summary_en: The preface of this 1876 school reader describes family teaching and early Meiji medical education. Only part of the work is transcribed. The catalogue lists 50 images.
+ds-chiba-300055212:
+  name_en: Ganka shūyō · Chiba transcription
+  summary_en: The preface compares Chinese and Western eye texts. Japanese editorial notes explain the organization. The catalogue lists 34 images.
+ds-chiba-300055557:
+  name_en: Ganka shushu · Chiba transcription
+  summary_en: Circles, triangular marks and paired notes distinguish headings and commentary in this manuscript. The catalogue lists 18 images.
+ds-chiba-300054852:
+  name_en: Ginkai kinshin ganka shinsetsu · Chiba transcription
+  summary_en: Three volumes from 1861 mix Chinese characters, katakana and phonetic renderings after a literary Chinese preface. The catalogue lists 90 images.
+ds-chiba-300054621:
+  name_en: Byōdō kansakuben · Chiba transcription
+  summary_en: Umekawa compares historical claims about time and cats’ pupils using quotations and drawings. The catalogue lists 16 images.

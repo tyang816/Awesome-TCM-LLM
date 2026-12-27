@@ -1423,9 +1423,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         path = "data/research/2026-12-28-herbal-identification.md" + ("" if zh else "#english")
         photos = index["ds-cmm-95"]["links"]["Figshare"]
         code = index["tool-herbmet-zenodo"]["links"]["GitHub"]
+        extras = ""
+        if {"paper-herb-zone-audit", "model-herb-zone-checkpoints"} <= index.keys():
+            evidence = "data/research/2026-12-28-herbal-evidence.md" + ("" if zh else "#english")
+            extras = f" · [{t('模型看对部位了吗', 'What did the model see?')}]({evidence})"
         lines.append(f"| {t('识别中药材', 'Identify herbal materials')} | "
                      f"[{t('95 类药材图像', '95 image classes')}]({photos}) · [HerbMet]({code}) | "
-                     f"[{t('图像、光谱和代谢组怎么选', 'Images, spectra or metabolomics?')}]({path}) |")
+                     f"[{t('图像、光谱和代谢组怎么选', 'Images, spectra or metabolomics?')}]({path}){extras} |")
     if {"hf-hanviet-yhct", "hf-hanviet-yhct-v2", "ds-yhct-pilot"} <= index.keys():
         path = "data/research/2026-12-28-medical-translation.md" + ("" if zh else "#english")
         cfg = index["hf-hanviet-yhct-v2"]["links"]["推理设置"]
