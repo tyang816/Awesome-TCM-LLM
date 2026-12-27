@@ -364,6 +364,43 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn("/items/tcm-tbosd/", row)
             self.assertLess(page.index("MedChatZH"), page.index(row))
 
+    def test_patent_guide_groups_publications_and_keeps_application_ids(self):
+        import json
+        import re
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        entries = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))["items"]
+        records = {x.get("venue"): x for x in entries if x["type"] == "patent"}
+        guide = "data/research/2026-12-27-patent-families.md"
+        sections = (root / guide).read_text(encoding="utf-8").split("## English\n")
+        self.assertEqual(len(sections), 2)
+        seen = []
+        for section in sections:
+            families = []
+            for line in section.splitlines():
+                if not line.startswith("| "):
+                    continue
+                numbers = re.findall(r"\[([A-Z]{2}\d+[AB]\d?)\]\(", line)
+                if not numbers:
+                    continue
+                row = records[numbers[0]]
+                self.assertEqual(numbers[1:], [m["publication"] for m in row.get("family_members", [])])
+                for number in numbers:
+                    self.assertIn("/patent/" + number + "/", line)
+                families.append(row["patent_family_id"])
+            self.assertEqual(len(families), 17)
+            self.assertEqual(len(set(families)), 17)
+            seen.append(families)
+        self.assertEqual(seen[0], seen[1])
+        pulse = records["CN104224138A"]
+        self.assertEqual(pulse["application_number"], pulse["family_members"][0]["application_number"])
+        pct = records["WO2026124215A1"]
+        self.assertNotEqual(pct["application_number"], pct["family_members"][0]["application_number"])
+        self.assertEqual(pct["family_members"][0]["publication"], "CN122201701A")
+        for name in ("README.md", "README_EN.md"):
+            text = (root / name).read_text(encoding="utf-8")
+            self.assertLess(text.index("2026-12-27-medchatzh.md"), text.index(guide))
+
     def test_acupuncture_guide_tracks_both_languages_and_deposits(self):
         import json
         import re

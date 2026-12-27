@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,696 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,713 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 619](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 263](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 280](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 208](wiki/Topics.md#catalog-topic-2) · [Pulse signals 38](wiki/Topics.md#catalog-topic-3) · [Acupuncture 188](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
 
@@ -43,6 +43,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Align research labels | [7 Chinese and ISO pairs](data/research/2026-12-27-standards-and-data.md#english) | Tongue, pulse, graphs and clinical terms |
 | Choose tongue images | [TCM-Tongue](https://doi.org/10.5061/dryad.1c59zw48r) · [DMT](https://github.com/yjy-97/DMT/blob/main/README.md) | [13 resources, labels and code](data/research/2026-12-27-tongue.md#english) |
 | Choose acupuncture AI data | [CS-A](https://doi.org/10.6084/m9.figshare.c.7030580.v1) · [AcuSim](https://doi.org/10.5061/dryad.zs7h44jkz) | [12 resources and replication checks](data/research/2026-12-27-acupuncture.md#english) |
+| Trace patent families | [Pulse recording](https://patents.google.com/patent/CN104224138A/zh) · [Herb selection](https://patents.google.com/patent/CN115171842A/zh) | [17 examples and counting rules](data/research/2026-12-27-patent-families.md#english) |
 | Compare TCM translations | [Terminology and evaluation guide](wiki/Terminology_EN.md) | [376 contrasts](https://doi.org/10.5281/zenodo.21852354) |
 | Extract relations from papers | [TFDR](https://doi.org/10.6084/m9.figshare.27073672.v1) · [MHDR](https://doi.org/10.6084/m9.figshare.29555549.v2) | [Compare formula and herb corpora](data/research/2026-12-27-evidence-corpora.md) |
 | Recognise clinical terms | [Annotation](https://doi.org/10.1186/s12911-020-1079-2) · [DG-SpanTCM](https://doi.org/10.1038/s41598-025-22283-w) | [Compare tasks and data access](data/research/2026-12-27-clinical-text-and-versions.md) |
@@ -457,13 +458,13 @@ The full list of 150 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 263 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 280 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
-- [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[Publication](https://patents.google.com/patent/CN123299704A/zh)]
-- [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** CN123277786A (Jiangxi University of Chinese Medicine, published 11 Dec 2026): TCM formula screening method and system based on syndrome anchors and pharmacological targets. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]
-- [*CN123277661A*] **Supporting consultation and pattern identification with a multimodal model** CN123277661A (Hunan Traditional Chinese Medical College, published 11 Dec 2026): multimodal large-model TCM consultation and syndrome-differentiation decision-support system. Family 102346346 [[Publication](https://patents.google.com/patent/CN123277661A/zh)] [[Patent family](https://patents.google.com/patent/CN123277661A/en)]
-- [*CN123277580A*] **Generating TCM prescriptions using a reinforcement and harmonisation strategy** CN123277580A (Nanjing University of Chinese Medicine, published 11 Dec 2026): TCM prescription generation method and system based on a stability-oriented denoising strategy. Family 102367310 [[Publication](https://patents.google.com/patent/CN123277580A/zh)] [[Patent family](https://patents.google.com/patent/CN123277580A/en)]
-- [*CN123244413A*] **Processing tongue image data** Sanliwu Wisdom (Beijing) Medical Technology application (published 8 Dec 2026): tongue-surface and sublingual-vein image fusion for syndrome diagnosis, improving blood-stasis patte… [Sanliwu Wisdom Beijing Medical Technology Co ltd] Family 102238108 [[Publication](https://patents.google.com/patent/CN123244413A/zh)] [[Patent family](https://patents.google.com/patent/CN123244413A/en)]
+- [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
+- [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]
+- [*CN123277661A*] **Supporting consultation and pattern identification with a multimodal model** The consultation system organizes observations from several sources and identifies conflicting clues in the preliminary assessment. Family 102346346 [[Publication](https://patents.google.com/patent/CN123277661A/zh)] [[Patent family](https://patents.google.com/patent/CN123277661A/en)]
+- [*CN123277580A*] **Generating TCM prescriptions using a reinforcement and harmonisation strategy** Paired symptom and prescription records train a sequence model. Test whether generation order changes the final set of herbs. Family 102367310 [[Publication](https://patents.google.com/patent/CN123277580A/zh)] [[Patent family](https://patents.google.com/patent/CN123277580A/en)]
+- [*CN123244413A*] **Processing tongue image data** The method extracts features from the tongue surface and the sublingual veins. Check whether both images were captured in the same session. [Sanliwu Wisdom Beijing Medical Technology Co ltd] Family 102238108 [[Publication](https://patents.google.com/patent/CN123244413A/zh)] [[Patent family](https://patents.google.com/patent/CN123244413A/en)]
 
 
 </details>

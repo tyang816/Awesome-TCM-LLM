@@ -1390,6 +1390,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('选择针灸 AI 数据', 'Choose acupuncture AI data')} | "
                      f"[CS-A]({corpus}) · [AcuSim]({images}) | "
                      f"[{t('12 份资料与复现条件', '12 resources and replication checks')}]({path}) |")
+    if {"patent-cn104224138a", "patent-cn115171842a", "patent-cn116665849a"} <= index.keys():
+        path = "data/research/2026-12-27-patent-families.md" + ("" if zh else "#english")
+        pulse = index["patent-cn104224138a"]["links"]["专利"]
+        formula = index["patent-cn115171842a"]["links"]["专利"]
+        lines.append(f"| {t('按同族查专利', 'Trace patent families')} | "
+                     f"[{t('脉象采集', 'Pulse recording')}]({pulse}) · [{t('中药推荐', 'Herb selection')}]({formula}) | "
+                     f"[{t('17 个案例与去重方法', '17 examples and counting rules')}]({path}) |")
     contrasts = index.get("ds-tcm-term-llm-eval", {}).get("links", {}).get("版本 DOI")
     if contrasts and "ds-who-terminology-80-variants" in index:
         page = t("wiki/Terminology.md", "wiki/Terminology_EN.md")
