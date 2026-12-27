@@ -1856,7 +1856,7 @@ ds-tcmefo:
 ds-chm-315:
   summary_en: CHM-315 reports 400 images for each of 315 classes, or 126,000 images. Version 1 lists 35 files. A file can contain multiple classes.
 ds-herbpairiam:
-  summary_en: Data and model artifacts for attributing adverse-reaction signals to components of multi-component Kampo medicines, with a zip archive and README on Zenodo.
+  summary_en: HerbPairIAM provides data and model artifacts for Kampo safety research. The release lists one archive and eight supporting files. Original package inserts are excluded.
 ds-baize-botanical-images:
   summary_en: The V2 release links habitat, plant and medicinal-part images to Chinese and Latin names and taxonomy. Access is restricted. The photographers and their institutions retain rights to the images and require authorization for use.
 evaluating-large-language:
@@ -10675,3 +10675,111 @@ paper-liver-evolutionary-fuzzy-2025:
 ds-idmm:
   name_en: Integrated Database of Materia Medica (IDMM)
   summary_en: IDMM compares materials by taxonomic origin and medicinal part in China, Japan, South Korea, Thailand and India. Selected entries include images or chromatograms. AgreementPred supplies confidence-ranked compound categories.
+paper-pmid-42835142:
+  name_en: 'Clinical usefulness of objective tongue image devices monitoring in temporal tongue color: a demonstration of successively treated cases with traditional medicines'
+  summary_en: The authors compare serial TIAS images with visual judgements of changes in a patient's tongue.
+paper-pmid-40151433:
+  name_en: Current Status of Licensing and Education of Acupuncture and Moxibustion for Physicians and Acupuncturists/Moxibustionists in Japan
+  summary_en: The paper maps licensing and undergraduate and postgraduate acupuncture training for physicians in Japan.
+paper-pmid-35308037:
+  name_en: Combination Image Analysis of Tongue Color and Sublingual Vein Improves the Diagnostic Accuracy of Oketsu (Blood Stasis) in Kampo Medicine
+  summary_en: The study examines how tongue colour relates to enlarged sublingual veins in Kampo blood stasis assessment.
+paper-pmid-38560511:
+  name_en: Effects of Sitting and Supine Positions on Tongue Color as Measured by Tongue Image Analyzing System and Its Relation to Biometric Information
+  summary_en: The study compares tongue colour in seated and supine positions using the same imaging system.
+paper-pmid-35571074:
+  name_en: 'Kampo Formula-Pattern Models: The Development of 13 New Clinically Useful Standard Abdominal Pattern Models in the Fukushin Simulator'
+  summary_en: Thirteen physical teaching models illustrate abdominal findings associated with Kampo formula patterns.
+paper-pmid-24808919:
+  name_en: Study of factors involved in tongue color diagnosis by kampo medical practitioners using the farnsworth-munsell 100 hue test and tongue color images
+  summary_en: The authors examine how age and experience relate to consistency in tongue colour judgements.
+paper-pmid-27682223:
+  name_en: Questionnaire-Based Development of an Educational Program of Traditional Japanese Kampo Medicine
+  summary_en: A university used survey responses to plan its Kampo curriculum.
+paper-pmid-27890870:
+  name_en: 'Improving the Quality of Postgraduate Education in Traditional Japanese Kampo Medicine for Junior Residents: An Exploratory Survey Conducted in Five Institutions in the Tohoku Area'
+  summary_en: A survey examines demand for Kampo teaching in postgraduate medical training in Japan.
+paper-pmid-25699260:
+  name_en: Proposal for a new noncontact method for measuring tongue moisture to assist in tongue diagnosis and development of the tongue image analyzing system, which can separately record the gloss components of the tongue
+  summary_en: A non-contact system records colour and gloss together to study gloss as an indicator of tongue moisture.
+paper-pmid-22585104:
+  name_en: Temporal changes in tongue color as criterion for tongue diagnosis in Kampo medicine
+  summary_en: The study tracks changes in tongue colour within 30 seconds to investigate the timing of image capture.
+paper-pmid-23122050:
+  name_en: Current status of Kampo medicine curricula in all Japanese medical schools
+  summary_en: A nationwide survey compares the way Japanese medical schools organise Kampo teaching.
+paper-pmid-21095726:
+  name_en: Early detection of disease-oriented state from hyperspectral tongue images with principal component analysis and vector rotation
+  summary_en: The authors rotate principal component vectors to study spectral patterns associated with symptoms.
+paper-pmid-20532648:
+  name_en: Regional image analysis of the tongue color spectrum
+  summary_en: Regional image analysis extracts the colour of tongue areas without coating.
+paper-pmid-20574797:
+  name_en: Principal component vector rotation of the tongue color spectrum to predict "Mibyou" (disease-oriented state)
+  summary_en: The study applies principal component rotation to tongue spectra in research on the Kampo concept of Mibyou.
+paper-pmid-33342765:
+  name_en: 'Telemedicine and the Use of Korean Medicine for Patients With COVID-19 in South Korea: Observational Study'
+  summary_en: The paper documents the organisation and use of Korean medicine telemedicine during COVID-19.
+paper-pmid-22255256:
+  name_en: A pulse wave simulator for palpation in the oriental medicine
+  summary_en: A pulse simulator produces repeatable signals for palpation training.
+paper-pmid-41534754:
+  name_en: Evaluation of the association of pseudoaldosteronism with licorice-containing herbal medicine using the Japanese adverse drug event report (JADER) database
+  summary_en: The study examines reports involving licorice-containing preparations and pseudoaldosteronism in a Japanese reporting database.
+paper-pmid-42475524:
+  name_en: Chemical Information Modeling for Component-Level Review Prioritization of Adverse-Reaction Signals in Multi-Component Medicines
+  summary_en: HerbPairIAM links Kampo formulas, crude drugs, compounds and targets to prioritise components and pairs for safety review.
+paper-pmid-37242461:
+  name_en: 'Identifying Crude Drugs in Kampo Medicines Associated with Drug-Induced Liver Injury Using the Japanese Adverse Drug Event Report Database: A Comprehensive Survey'
+  summary_en: The study examines crude drugs reported alongside liver injury in Kampo medicines.
+paper-pmid-38165850:
+  name_en: Analysis of clinical factors associated with Kampo formula-induced pseudoaldosteronism based on self-reported information from the Japanese Adverse Drug Event Report database
+  summary_en: The study examines clinical factors associated with reported pseudoaldosteronism involving Kampo formulas.
+paper-pmid-35370270:
+  name_en: Analysis of Drug-Induced Liver Injury from Bofutsushosan Administration Using Japanese Adverse Drug Event Report (JADER) Database
+  summary_en: The authors study reports of liver injury involving Bofutsushosan in Japan.
+paper-pmid-32999167:
+  name_en: 'Risk Factors for Pseudoaldosteronism with Yokukansan Use: Analysis Using the Japanese Adverse Drug Report (JADER) Database'
+  summary_en: The study examines factors associated with reports of pseudoaldosteronism involving Yokukansan.
+paper-pmid-19162934:
+  name_en: Variations in non-invasive radial artery pulse waveform at different measuring positions
+  summary_en: The authors compare waveform features and augmentation index at three radial artery measurement sites.
+paper-pmid-42448042:
+  name_en: Feature Selection and Intelligent Classification of Dietary Nature Based on Tibetan Medicine Pharmacological Theory and Nutritional Components
+  summary_en: The study combines feature selection, classification and SHAP to examine cold, hot and neutral Tibetan dietary labels.
+paper-pmid-37372191:
+  name_en: Recognition of Ellipsoid-like Herbaceous Tibetan Medicinal Materials Using DenseNet with Attention and ILBP-Encoded Gabor Features
+  summary_en: The study uses DenseNet to distinguish herbaceous Tibetan medicinal materials of similar colour and shape.
+paper-pmid-42178191:
+  name_en: 'Essential Kampo Formulas for General Clinicians Managing Female-Specific Conditions: A Nationwide Survey of Obstetricians and Gynecologists in Japan'
+  summary_en: The paper identifies Kampo formulas to consider when designing education for general clinicians on female-specific conditions.
+paper-pmid-41951901:
+  name_en: Nationwide survey of Japanese Physicians on Kampo medicine use in frailty care
+  summary_en: A national survey compares reported Kampo use in frailty care by specialty, facility size and physician age.
+paper-pmid-39994682:
+  name_en: 'The effectiveness of a Kampo e-learning course incorporated into the medical education curriculum: a possible solution to instructor shortages and time constraints'
+  summary_en: A questionnaire examines students’ experience after a Kampo e-learning course was included in medical education.
+paper-pmid-34134610:
+  name_en: 'Development of Kampo（traditional Japanese medicine）e-learning program: evaluation of the flipped classroom for medical students'
+  summary_en: The team developed Kampo e-learning materials and evaluated a flipped classroom at one medical school.
+paper-pmid-36420545:
+  name_en: Development of Versatile and Interactive Model Lessons in Kampo Medicine Education
+  summary_en: The study examines teaching experience, case presentations and online interaction in model Kampo lessons.
+paper-pmid-30409153:
+  name_en: 'The actual conditions of traditional Japanese Kampo education in all the pharmacy schools in Japan: a questionnaire survey after the enforcement of the new national 2015 core curriculum'
+  summary_en: A survey of Japanese pharmacy schools compares teaching resources and needs for curriculum standardisation.
+paper-pmid-27738440:
+  name_en: Web-Based Evaluation System to Measure Learning Effectiveness in Kampo Medicine
+  summary_en: A web test for 117 fourth-year medical students assessed basic Kampo concepts including qi, blood and fluid and the five elements.
+paper-korean-sasang-voice-2009:
+  name_en: Automatic Voice Classification System Based on Traditional Korean Medicine
+  summary_en: The authors extracted 134 speech features from five sustained vowels and a sentence spoken by 309 women to study Sasang classification.
+paper-dak-lak-inpatient-2021:
+  name_en: Mô hình bệnh tật và tình hình điều trị nội trú tại Bệnh viện Y học cổ truyền tỉnh Đắk Lắk năm 2021
+  summary_en: This retrospective study covers inpatient conditions and treatment at the traditional medicine hospital in Đắk Lắk in 2021. It was published in 2022.
+paper-tibetan-slices-complex:
+  name_en: Deep Learning-Based Image Recognition of Herbaceous Tibetan Medicine Slices in Complex Backgrounds
+  summary_en: The author reports augmentation from 3,200 originals to 22,400 images across 32 classes. The deposit lists the paper only.
+tool-kampo-jader-encoding:
+  name_en: 'Shared Crude-Drug Encoding and Kampo Formula Identity in Adverse-Event Report Prediction: Matched-Model Reanalysis Software and Aggregate Results'
+  summary_en: The analysis compares formula identity with 122 binary crude-drug indicators. It supplies aggregate results and synthetic checks, not the source JADER reports.

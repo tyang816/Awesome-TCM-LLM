@@ -1784,7 +1784,7 @@ def _unit_label(entry: dict, unit_zh: str, lang: str) -> str:
     return parts[-1] if parts else unit_zh
 
 
-PERSON_SECTION_ORDER = ("高校", "产业", "医院")
+PERSON_SECTION_ORDER = ("高校", "科研院所", "产业", "医院")
 
 
 RELATED_NEWS_TO_EXPERT_SECTION = {
@@ -1847,7 +1847,7 @@ EXPERT_SECTION_EN = {
     "药材与产业": "Materia medica & industry",
 }
 
-PERSON_SECTION_EN = {"高校": "Universities", "产业": "Industry", "医院": "Hospitals"}
+PERSON_SECTION_EN = {"高校": "Universities", "科研院所": "Research institutes", "产业": "Industry", "医院": "Hospitals"}
 WIKI_PEOPLE = "wiki/People.md"
 WIKI_EXPERT = "wiki/Expert.md"
 

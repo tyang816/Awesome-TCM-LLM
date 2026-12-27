@@ -16638,7 +16638,7 @@
       "type": "dataset",
       "year": 2026,
       "section": "东亚传统医学",
-      "summary_zh": "汉方复方药物不良反应信号的成分归因数据与模型产物，Zenodo 记录含 HerbPairIAM zip 及 README。",
+      "summary_zh": "HerbPairIAM 为汉方不良反应研究整理数据和模型文件。当前版本列出一个压缩包及八份说明、清单或校验文件，未附原始药品说明书。",
       "tags": [
         "east-asian-tm",
         "prescription",
@@ -16646,10 +16646,11 @@
       ],
       "links": {
         "数据集": "https://zenodo.org/records/19326537",
-        "版本 DOI": "https://doi.org/10.5281/zenodo.20821998"
+        "版本 DOI": "https://doi.org/10.5281/zenodo.20821998",
+        "版本目录": "https://zenodo.org/records/20821998"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "venue": "Zenodo",
       "orgs": [
         "Shi, Bowen"
@@ -16657,11 +16658,13 @@
       "source_revision": "10.5281/zenodo.20821998",
       "access": "public-files",
       "license_note": "cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-27",
       "declared_licenses": [
         "cc-by-4.0"
       ],
-      "listed_files": 9
+      "listed_files": 9,
+      "doi": "10.5281/zenodo.20821998",
+      "concept_doi": "10.5281/zenodo.19326537"
     },
     {
       "id": "ds-baize-botanical-images",
@@ -51937,10 +51940,26 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.ctim.2026.103510",
-        "Europe PMC": "https://europepmc.org/article/MED/43126290"
+        "Europe PMC": "https://europepmc.org/article/MED/43126290",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43126290/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "43126290",
+      "paper_title": "Self-reported large language model use and hallucination experiences among Korean medicine doctors in a cross-sectional survey",
+      "authors": [
+        "Chan-Young Kwon",
+        "Boram Lee",
+        "Hyunho Kim"
+      ],
+      "first_author": "Chan-Young Kwon",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "104",
+      "article_number": "103510",
+      "date": "2026.12.02",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
     },
     {
       "id": "paper-pmid-41286823",
@@ -51957,10 +51976,33 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1186/s12909-025-08308-y",
-        "Europe PMC": "https://europepmc.org/article/MED/41286823"
+        "Europe PMC": "https://europepmc.org/article/MED/41286823",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41286823/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750692/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "41286823",
+      "paper_title": "Comparing AI chatbot simulation and peer role-play for OSCE preparation: a pilot randomized controlled trial",
+      "authors": [
+        "Hye-Yoon Lee",
+        "Jundong Kim",
+        "Hyojae Choi",
+        "Hyojin Bae",
+        "Aram Jeong",
+        "Sungyoul Choi",
+        "Ji-Hwan Kim",
+        "Chang-Eop Kim"
+      ],
+      "first_author": "Hye-Yoon Lee",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "25",
+      "issue": "1",
+      "article_number": "1755",
+      "date": "2025.11.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
     },
     {
       "id": "paper-pmid-41295105",
@@ -52040,10 +52082,26 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.imr.2025.101217",
-        "Europe PMC": "https://europepmc.org/article/MED/40896349"
+        "Europe PMC": "https://europepmc.org/article/MED/40896349",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40896349/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12395373/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "40896349",
+      "paper_title": "Using artificial intelligence for the development of a living evidence map: The pharmacopuncture example",
+      "authors": [
+        "Chan-Young Kwon"
+      ],
+      "first_author": "Chan-Young Kwon",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "4",
+      "article_number": "101217",
+      "date": "2025.08.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
     },
     {
       "id": "paper-pmid-40896350",
@@ -52061,10 +52119,28 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.imr.2025.101216",
-        "Europe PMC": "https://europepmc.org/article/MED/40896350"
+        "Europe PMC": "https://europepmc.org/article/MED/40896350",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40896350/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12395378/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "40896350",
+      "paper_title": "Use and perception of generative artificial intelligence in traditional Korean medicine education: A cross-sectional survey of undergraduate students in Korea",
+      "authors": [
+        "Seungwon Shin",
+        "Jihyun Sang",
+        "Ji-Sun You"
+      ],
+      "first_author": "Seungwon Shin",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "4",
+      "article_number": "101216",
+      "date": "2025.08.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
     },
     {
       "id": "paper-pmid-39525633",
@@ -52138,10 +52214,29 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.2174/0115734056315235240820080406",
-        "Europe PMC": "https://europepmc.org/article/MED/39592902"
+        "Europe PMC": "https://europepmc.org/article/MED/39592902",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39592902/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "39592902",
+      "paper_title": "Accurate Acupoint Localization in 2D Hand Images: Evaluating HRNet and ResNet Architectures for Enhanced Detection Performance",
+      "authors": [
+        "Seon-Deok Seo",
+        "Nuwan Madusanka",
+        "Hadi Sedigh Malekroodi",
+        "Chang-Soo Na",
+        "Myunggi Yi",
+        "Byeong-Il Lee"
+      ],
+      "first_author": "Seon-Deok Seo",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "20",
+      "article_number": "e15734056315235",
+      "date": "2024.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
     },
     {
       "id": "paper-pmid-37442993",
@@ -53096,7 +53191,7 @@
       },
       "license_note": "The public image catalogue is available. Confirm reuse by item with Toho University.",
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "access": "digital-images-per-item-terms",
       "access_checked_at": "2026-12-26"
     },
@@ -53510,11 +53605,29 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3831/kpi.2026.29.1.106",
-        "Europe PMC": "https://europepmc.org/article/MED/41953554"
+        "Europe PMC": "https://europepmc.org/article/MED/41953554",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41953554/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054878/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY-NC"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC: CC BY-NC",
+      "pmid": "41953554",
+      "paper_title": "Advancing from Compliance to Innovation in Medical Education: a strategic roadmap for MEUs in colleges of Korean medicine based on FGI",
+      "authors": [
+        "Min Jung Lee",
+        "Hye-Yoon Lee",
+        "Myung Ho Jin",
+        "Seon Kyoung Kim"
+      ],
+      "first_author": "Min Jung Lee",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "29",
+      "issue": "1",
+      "pages": "106-117",
+      "date": "2026.03.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-41756384",
@@ -53532,11 +53645,36 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3389/fmed.2026.1716891",
-        "Europe PMC": "https://europepmc.org/article/MED/41756384"
+        "Europe PMC": "https://europepmc.org/article/MED/41756384",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41756384/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934510/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC: CC BY",
+      "pmid": "41756384",
+      "paper_title": "Machine learning-based prediction of herbal medicine response in functional dyspepsia: protocol for a randomized, assessor-blinded, multicenter trial",
+      "authors": [
+        "Chaehyun Park",
+        "Hayun Jin",
+        "Boram Lee",
+        "Young-Eun Choi",
+        "Ojin Kwon",
+        "Mi Young Lim",
+        "Donghyun Nam",
+        "Dong-Jun Choi",
+        "Jun-Hwan Lee",
+        "Jae-Woo Park",
+        "Seok-Jae Ko",
+        "Hojun Kim"
+      ],
+      "first_author": "Chaehyun Park",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "article_number": "1716891",
+      "date": "2026.02.11",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-42134197",
@@ -53600,11 +53738,25 @@
       "links": {
         "DOI": "https://doi.org/10.1016/j.imr.2025.101257",
         "Europe PMC": "https://europepmc.org/article/MED/41103915",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41103915/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41103915/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12523771/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY-NC-ND"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC: CC BY-NC-ND",
+      "pmid": "41103915",
+      "paper_title": "Integrating artificial intelligence into Korean medicine: Insights from neural and pulse signal analysis",
+      "authors": [
+        "In-Seon Lee"
+      ],
+      "first_author": "In-Seon Lee",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "4",
+      "article_number": "101257",
+      "date": "2025.09.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-40004602",
@@ -53624,11 +53776,30 @@
       "links": {
         "DOI": "https://doi.org/10.3390/jcm14041072",
         "Europe PMC": "https://europepmc.org/article/MED/40004602",
-        "期刊": "https://www.mdpi.com/2077-0383/14/4/1072"
+        "期刊": "https://www.mdpi.com/2077-0383/14/4/1072",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40004602/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11856732/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC: CC BY",
+      "pmid": "40004602",
+      "paper_title": "Pattern Identification in Patients with Functional Dyspepsia Using Brain-Body Bio-Signals: Protocol of a Clinical Trial for AI Algorithm Development",
+      "authors": [
+        "Won-Joon Koh",
+        "Junsuk Kim",
+        "Younbyoung Chae",
+        "In-Seon Lee",
+        "Seok-Jae Ko"
+      ],
+      "first_author": "Won-Joon Koh",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "4",
+      "article_number": "1072",
+      "date": "2025.02.07",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-39518385",
@@ -53668,11 +53839,30 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1097/md.0000000000034316",
-        "Europe PMC": "https://europepmc.org/article/MED/37443508"
+        "Europe PMC": "https://europepmc.org/article/MED/37443508",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37443508/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10344547/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC: CC BY",
+      "pmid": "37443508",
+      "paper_title": "A prospective observational study of optimal acupoint selection on patients with functional gastrointestinal disorders",
+      "authors": [
+        "Heeyoung Moon",
+        "Da-Eun Yoon",
+        "Yoonjeong Seo",
+        "In-Seon Lee",
+        "Younbyoung Chae"
+      ],
+      "first_author": "Heeyoung Moon",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "102",
+      "issue": "28",
+      "article_number": "e34316",
+      "date": "2023.07.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-36852049",
@@ -54332,8 +54522,18 @@
         "代码": "https://github.com/queenley/ViHerbQA"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "MIT applies to the code. Dataset available by request."
+      "verified_at": "2026-12-27",
+      "license_note": "MIT applies to the code. Dataset available by request.",
+      "paper_title": "ViHerbQA: A Robust QA Model for Vietnamese Traditional Herbal Medicine",
+      "authors": [
+        "Quyen Truong",
+        "Long Nguyen",
+        "Dien Dinh"
+      ],
+      "first_author": "Quyen Truong",
+      "pages": "449-466",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ccl23-tcm-palpation",
@@ -54715,7 +54915,7 @@
         "IEEE DataPort": "https://doi.org/10.21227/56cx-0f96"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.5281/zenodo.12525502",
       "access": "open",
       "license_note": "DataCite lists CC BY 4.0 for both records. Access and file identity must be checked separately.",
@@ -54843,7 +55043,7 @@
         "馆藏": "https://alc.chiba-u.jp/c-arc/koisho/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.5281/zenodo.25432088",
       "version": "0.2.0",
       "access": "open",
@@ -54871,7 +55071,7 @@
         "馆藏": "https://alc.chiba-u.jp/c-arc/koisho/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.5281/zenodo.25465224",
       "version": "0.2.0",
       "access": "open",
@@ -54899,7 +55099,7 @@
         "馆藏": "https://alc.chiba-u.jp/c-arc/koisho/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "doi": "10.5281/zenodo.25646808",
       "version": "0.2.0",
       "access": "open",
@@ -58188,7 +58388,7 @@
         "研究室": "https://www.med.tohoku.ac.jp/lab/199/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred."
     },
     {
@@ -59341,11 +59541,29 @@
         "kampo"
       ],
       "links": {
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42366780/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42366780/",
+        "Europe PMC": "https://europepmc.org/article/MED/42366780"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms."
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "pmid": "42366780",
+      "paper_title": "Accuracy of Kampo Diagnostic Support System: Comparison With Certified Physicians of the Japan Society for Oriental Medicine",
+      "authors": [
+        "Kazushi Uneda",
+        "Tetsuhiro Yoshino",
+        "Hidenori Ito",
+        "Seiya Imoto",
+        "Tatsuya Nogami"
+      ],
+      "first_author": "Kazushi Uneda",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "51",
+      "issue": "2",
+      "pages": "74-85",
+      "date": "2026.07.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-38100393",
@@ -59364,12 +59582,30 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38100393/",
         "DOI": "https://doi.org/10.1371/journal.pdig.0000416",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/",
-        "更正": "https://doi.org/10.1371/journal.pdig.0001000"
+        "更正": "https://doi.org/10.1371/journal.pdig.0001000",
+        "Europe PMC": "https://europepmc.org/article/MED/38100393"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
-      "doi": "10.1371/journal.pdig.0000416"
+      "doi": "10.1371/journal.pdig.0000416",
+      "pmid": "38100393",
+      "paper_title": "GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors",
+      "authors": [
+        "Dongyeop Jang",
+        "Taerim Yun",
+        "Choong-Yeol Lee",
+        "Young-Kyu Kwon",
+        "Chang-Eop Kim"
+      ],
+      "first_author": "Dongyeop Jang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2",
+      "issue": "12",
+      "article_number": "e0000416",
+      "date": "2023.12.15",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-35598353",
@@ -59425,11 +59661,27 @@
         "education"
       ],
       "links": {
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29961935/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29961935/",
+        "Europe PMC": "https://europepmc.org/article/MED/29961935"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms."
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
+      "pmid": "29961935",
+      "paper_title": "Clinical Reasoning in Kampo Education for Teaching Kampo Beginners",
+      "authors": [
+        "Yoshinobu Nakada",
+        "Noriyuki Takano",
+        "Makoto Arai"
+      ],
+      "first_author": "Yoshinobu Nakada",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "43",
+      "issue": "2",
+      "pages": "68-73",
+      "date": "2018.07.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-31331566",
@@ -59497,12 +59749,25 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35569769/",
-        "DOI": "https://doi.org/10.1016/j.gene.2022.146555"
+        "DOI": "https://doi.org/10.1016/j.gene.2022.146555",
+        "Europe PMC": "https://europepmc.org/article/MED/35569769"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
-      "doi": "10.1016/j.gene.2022.146555"
+      "doi": "10.1016/j.gene.2022.146555",
+      "pmid": "35569769",
+      "paper_title": "KAMPOmics: A framework for multidisciplinary and comprehensive research on Japanese traditional medicine",
+      "authors": [
+        "Masahiro Yamamoto"
+      ],
+      "first_author": "Masahiro Yamamoto",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "831",
+      "article_number": "146555",
+      "date": "2022.05.13",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-34661849",
@@ -59519,12 +59784,28 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34661849/",
-        "DOI": "https://doi.org/10.1007/s11418-021-01577-z"
+        "DOI": "https://doi.org/10.1007/s11418-021-01577-z",
+        "Europe PMC": "https://europepmc.org/article/MED/34661849"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
-      "doi": "10.1007/s11418-021-01577-z"
+      "doi": "10.1007/s11418-021-01577-z",
+      "pmid": "34661849",
+      "paper_title": "Cheminformatics modeling of the correlation between Bupleurum Root-formula medicines and Excess and Deficiency pattern in the diagnostic criteria of Sho in Kampo (traditional Japanese medicine) by non-targeted direct infusion mass spectrometry with machine learning",
+      "authors": [
+        "Taketo Okada",
+        "Takao Namiki",
+        "Takayuki Tohge",
+        "Shigehiko Kanaya"
+      ],
+      "first_author": "Taketo Okada",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "76",
+      "issue": "1",
+      "pages": "306-313",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-26499965",
@@ -59542,12 +59823,35 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26499965/",
         "DOI": "https://doi.org/10.1007/s11418-015-0946-0",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4662717/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4662717/",
+        "Europe PMC": "https://europepmc.org/article/MED/26499965"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic metadata and original summary. Consult the publisher for article and data terms.",
-      "doi": "10.1007/s11418-015-0946-0"
+      "doi": "10.1007/s11418-015-0946-0",
+      "pmid": "26499965",
+      "paper_title": "Informatics framework of traditional Sino-Japanese medicine (Kampo) unveiled by factor analysis",
+      "authors": [
+        "Taketo Okada",
+        "Farit Mochamad Afendi",
+        "Mami Yamazaki",
+        "Kaori Nakahashi Chida",
+        "Makoto Suzuki",
+        "Rika Kawai",
+        "Miyuki Kim",
+        "Takao Namiki",
+        "Shigehiko Kanaya",
+        "Kazuki Saito"
+      ],
+      "first_author": "Taketo Okada",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "70",
+      "issue": "1",
+      "pages": "107-114",
+      "date": "2016.01.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-43240287",
@@ -60095,7 +60399,7 @@
         "各版记录": "https://doi.org/10.5281/zenodo.20589259"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27"
     },
     {
       "id": "ds-kampo-jader-reporting",
@@ -60125,7 +60429,7 @@
         "各版记录": "https://doi.org/10.5281/zenodo.25218755"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27"
     },
     {
       "id": "expert-usc-don-baker-korean-medicine",
@@ -62331,7 +62635,7 @@
       "id": "person-kiom-1387",
       "name": "소지호",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62339,21 +62643,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "成果页列有使用机器学习分析中药研究数据的工作，也涉及四象体质与健康评估设备。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/1387?d=D00071&mid=a20103020402"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-10062",
       "name": "손윤희",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62361,21 +62664,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "关注聊天机器人如何采集日常健康记录。成果包括睡眠日志与穿戴设备数据对照，以及韩医数据去标识化研究。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/10062?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-1462",
       "name": "김지혜",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62383,21 +62685,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "成果涉及舌象特征在一天中的变化与桡动脉脉搏波。适合追踪采集时间对数字化四诊研究的影响。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/1462?d=D00071&mid=a20103020402"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-1109",
       "name": "성보석",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62405,21 +62706,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "研究成果覆盖韩药材数据库和移动采集工具，也涉及将传统知识引入 K-herb 网络分析系统。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/1109?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-10117",
       "name": "이명구",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62427,21 +62727,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "可从成果页追踪东北亚传统药材数据库 TM-MC 2.0 及成分信息的计算研究。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/10117?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-1918",
       "name": "김대혁",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62449,21 +62748,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "研究目录列有舌体和舌苔颜色参考标准及韩医数据集建设，适合查找颜色测量和标注的依据。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/1918?d=D00071&mid=a20103020402"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-0851",
       "name": "전영주",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62471,21 +62769,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "研究脉搏波测量和信号分析，成果页可查动脉波形研究及脉象相关分类工作。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/0851?d=D00071&mid=a20103020402"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-10245",
       "name": "안은경",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62493,21 +62790,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "涉及电子病历中的用药记录分析、四象体质与睡眠研究，以及基于真实世界数据的研究方法。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/10245?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-0699",
       "name": "예상준",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62515,8 +62811,7 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "研究中医药文献的自动标注与证据分级。以第一作者发表方剂和单味药两套疾病关系语料，另有用深度学习判断论文研究证据等级的工作。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502",
@@ -62542,7 +62837,7 @@
       "id": "person-kiom-0873",
       "name": "구현희",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62550,21 +62845,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "从韩文医学古籍与文献史切入，研究包括用韩文字母记录的传统医学文本。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/0873?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-1290",
       "name": "서수민",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62572,21 +62866,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "关注基于诊断和辨证信息的多模态模拟患者，另有聊天机器人睡眠记录和个人健康数据研究。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/1290?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-0553",
       "name": "김근호",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62594,8 +62887,7 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "韩国韩医学研究院研究员。参与用语音和面部特征研究四象体质，也研究舌象随拍摄时段的变化、皮肤测量和腹诊量化。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402",
@@ -62619,7 +62911,7 @@
       "id": "person-kiom-0698",
       "name": "장현철",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62627,21 +62919,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "从文献关系抽取到 TM-MC 2.0 药材数据库，另有对话式健康日志采集研究。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/0698?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-0409",
       "name": "김철",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62649,21 +62940,20 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "研究韩药材信息追踪、传统处方文献证据整理及 K-herb 网络分析系统。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/0409?d=D00072&mid=a20103020502"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
       "id": "person-kiom-1237",
       "name": "정창진",
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
@@ -62671,14 +62961,13 @@
       "year_basis": "核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额",
       "summary_zh": "成果包括结合影像和自主神经指标的机器学习研究，以及桡动脉脉搏测量变异因素分析。",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院成果页": "https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
@@ -62700,7 +62989,7 @@
         "团队名录": "https://www.m.chiba-u.jp/class/wakan/outline/staff.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
@@ -62722,7 +63011,7 @@
         "团队名录": "https://www.m.chiba-u.jp/class/wakan/outline/staff.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
@@ -62744,7 +63033,7 @@
         "团队名录": "https://www.m.chiba-u.jp/class/wakan/outline/staff.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
@@ -62766,7 +63055,7 @@
         "团队名录": "https://www.m.chiba-u.jp/class/wakan/outline/staff.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only."
     },
     {
@@ -63027,11 +63316,32 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20647520/",
-        "DOI": "https://doi.org/10.1093/bioinformatics/btq424"
+        "DOI": "https://doi.org/10.1093/bioinformatics/btq424",
+        "Europe PMC": "https://europepmc.org/article/MED/20647520"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually.",
+      "pmid": "20647520",
+      "paper_title": "Ontology for medicinal materials based on traditional Korean medicine",
+      "authors": [
+        "Hyunchul Jang",
+        "Jinhyun Kim",
+        "Sang-Kyun Kim",
+        "Chul Kim",
+        "Soon-Hee Bae",
+        "Anna Kim",
+        "Dong-Myung Eom",
+        "Mi-Young Song"
+      ],
+      "first_author": "Hyunchul Jang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "26",
+      "issue": "18",
+      "pages": "2359-2360",
+      "date": "2010.07.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-36142090",
@@ -66052,11 +66362,29 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22474492/",
         "DOI": "https://doi.org/10.1155/2012/209345",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3303557/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3303557/",
+        "Europe PMC": "https://europepmc.org/article/MED/22474492"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "22474492",
+      "paper_title": "Interobserver reliability of tongue diagnosis using traditional korean medicine for stroke patients",
+      "authors": [
+        "Mi Mi Ko",
+        "Ju Ah Lee",
+        "Byoung-Kab Kang",
+        "Tae-Yong Park",
+        "Jungsup Lee",
+        "Myeong Soo Lee"
+      ],
+      "first_author": "Mi Mi Ko",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2012",
+      "article_number": "209345",
+      "date": "2012.02.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-30105076",
@@ -66096,13 +66424,30 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22954463/",
         "DOI": "https://doi.org/10.1089/acm.2011.0612",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3546413/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3546413/",
+        "Europe PMC": "https://europepmc.org/article/MED/22954463"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
       "first_published_year": 2012,
-      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年"
+      "year_basis": "按 Europe PMC 题录年分组，另存首次发表年",
+      "pmid": "22954463",
+      "paper_title": "Interobserver reliability of pulse diagnosis using Traditional Korean Medicine for stroke patients",
+      "authors": [
+        "Mi Mi Ko",
+        "Tae-Yong Park",
+        "Ju Ah Lee",
+        "Tae-Young Choi",
+        "Byoung-Kab Kang",
+        "Myeong Soo Lee"
+      ],
+      "first_author": "Mi Mi Ko",
+      "volume": "19",
+      "issue": "1",
+      "pages": "29-34",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-17281544",
@@ -66181,11 +66526,29 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23662140/",
         "DOI": "https://doi.org/10.1155/2013/508918",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3638600/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3638600/",
+        "Europe PMC": "https://europepmc.org/article/MED/23662140"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "23662140",
+      "paper_title": "A Study of Tongue and Pulse Diagnosis in Traditional Korean Medicine for Stroke Patients Based on Quantification Theory Type II",
+      "authors": [
+        "Mi Mi Ko",
+        "Tae-Yong Park",
+        "Ju Ah Lee",
+        "Byoung-Kab Kang",
+        "Jungsup Lee",
+        "Myeong Soo Lee"
+      ],
+      "first_author": "Mi Mi Ko",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2013",
+      "article_number": "508918",
+      "date": "2013.04.11",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-23384544",
@@ -66434,11 +66797,27 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33628316/",
         "DOI": "https://doi.org/10.1155/2021/8315047",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7886522/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7886522/",
+        "Europe PMC": "https://europepmc.org/article/MED/33628316"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "33628316",
+      "paper_title": "Metabolic Syndrome Prediction Models Using Machine Learning and Sasang Constitution Type",
+      "authors": [
+        "Ji-Eun Park",
+        "Sujeong Mun",
+        "Sujeong Mun",
+        "Siwoo Lee"
+      ],
+      "first_author": "Ji-Eun Park",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2021",
+      "article_number": "8315047",
+      "date": "2021.02.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-36360589",
@@ -66494,12 +66873,29 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35400163/",
-        "DOI": "https://doi.org/10.21037/apm-21-2929"
+        "DOI": "https://doi.org/10.21037/apm-21-2929",
+        "Europe PMC": "https://europepmc.org/article/MED/35400163"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
-      "publication_kind": "protocol"
+      "publication_kind": "protocol",
+      "pmid": "35400163",
+      "paper_title": "Assessment of metabolic risks for non-communicable diseases using Sasang constitution: a protocol for a systematic review and meta-analysis",
+      "authors": [
+        "Hyunjoo Oh",
+        "Youngjee Choi",
+        "Junhee Lee",
+        "Euiju Lee"
+      ],
+      "first_author": "Hyunjoo Oh",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "11",
+      "issue": "4",
+      "pages": "1595-1601",
+      "date": "2022.03.25",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "pat-jp2015016268a",
@@ -67543,7 +67939,7 @@
         "数据集": "https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27"
     },
     {
       "id": "ds-tcmindex-syn1-04",
@@ -68608,7 +69004,7 @@
         "IIIF": "https://kokusho.nijl.ac.jp/biblio/100273175/manifest"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "version": "0.1.0",
       "concept_doi": "10.5281/zenodo.24765494",
       "listed_files": 1,
@@ -69414,8 +69810,14 @@
         "east-asian-tm"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Both versions list CC BY 4.0 on Zenodo. Hypothesis preprint, not evidence of clinical efficacy."
+      "verified_at": "2026-12-27",
+      "license_note": "Both versions list CC BY 4.0 on Zenodo. Hypothesis preprint, not evidence of clinical efficacy.",
+      "authors": [
+        "Sousai Ishihara"
+      ],
+      "first_author": "Sousai Ishihara",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "ds-tcmacueval-091",
@@ -69699,7 +70101,7 @@
       "venue": "Zenodo",
       "year": 2026,
       "summary_zh": "发布说明列出藏医文本结构化的参考实现、模型检查点和 4,826 份记录，分两个压缩包。此处仅收题录，未检查个体记录或确认可用授权。",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "links": {
         "版本 DOI": "https://doi.org/10.5281/zenodo.24151220"
       },
@@ -69756,7 +70158,7 @@
       "venue": "Zenodo",
       "year": 2026,
       "summary_zh": "按利尿剂类别整理 2,538 份符合研究标准的自发报告。存档含汇总计数和核验脚本。共同报告情况不能用来计算用药者的实际风险或证明因果关系。",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "links": {
         "版本 DOI": "https://doi.org/10.5281/zenodo.25384209"
       },
@@ -69851,7 +70253,7 @@
       "venue": "Zenodo",
       "year": 2026,
       "summary_zh": "权田直助怎样把张仲景的治法分为十二类？可从方名、双栏小注和卷末附方入手，按 23 幅原图核对。两份 AI 读稿经过对照，仍需人工校读。",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "links": {
         "版本 DOI": "https://doi.org/10.5281/zenodo.25419493",
         "馆藏原书": "https://kokusho.nijl.ac.jp/biblio/300055425",
@@ -69888,7 +70290,7 @@
       "venue": "Zenodo",
       "year": 2026,
       "summary_zh": "这部 1812 年的日本医籍从钱币图、尺度和引文考察古代量制。69 幅原图可与保留旁训的转录本对读。AI 读稿尚未完成人工通校，仅供文献研究。",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "links": {
         "版本 DOI": "https://doi.org/10.5281/zenodo.25426538",
         "馆藏原书": "https://kokusho.nijl.ac.jp/biblio/300055052",
@@ -78452,15 +78854,14 @@
       "name": "장호",
       "year": 2026,
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
       "venue": "韩国韩医学研究院",
       "year_basis": "公开成果记录年份，指导资格与招生信息待核",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院名录": "https://kiom.re.kr/organization/department/10069?d=D00088&mid=a10604020202",
@@ -78484,15 +78885,14 @@
       "name": "김재욱",
       "year": 2026,
       "type": "person",
-      "section": "高校",
+      "section": "科研院所",
       "orgs": [
         "韩国韩医学研究院"
       ],
       "venue": "韩国韩医学研究院",
       "year_basis": "公开成果记录年份，指导资格与招生信息待核",
       "tags": [
-        "researcher",
-        "university"
+        "researcher"
       ],
       "links": {
         "研究院名录": "https://kiom.re.kr/organization/department/0804?d=D00088&mid=a10604020202",
@@ -92888,6 +93288,1490 @@
       "related_ids": [
         "paper-pmid-41850640"
       ]
+    },
+    {
+      "id": "paper-pmid-42835142",
+      "name": "Clinical usefulness of objective tongue image devices monitoring in temporal tongue color: a demonstration of successively treated cases with traditional medicines",
+      "title_zh": "连续拍舌照能记录哪些肉眼难辨的变化",
+      "type": "resource",
+      "summary_zh": "研究用 TIAS 追踪同一患者不同时间的舌象，比较设备记录和肉眼观察。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2026.1923285",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42835142/",
+        "Europe PMC": "https://europepmc.org/article/MED/42835142",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13634951/"
+      },
+      "status": "published",
+      "doi": "10.3389/fmed.2026.1923285",
+      "pmid": "42835142",
+      "paper_title": "Clinical usefulness of objective tongue image devices monitoring in temporal tongue color: a demonstration of successively treated cases with traditional medicines",
+      "authors": [
+        "Aya Murakami",
+        "Takao Namiki",
+        "Atsushi Ishige",
+        "Sadayuki Ochi",
+        "Monika Suzuki",
+        "Akira Morita",
+        "Tatsuro Katsuno",
+        "Akihide Sumino",
+        "Kohsuke Hayamizu",
+        "Toshiya Nakaguchi"
+      ],
+      "first_author": "Aya Murakami",
+      "year": 2026,
+      "venue": "Front Med (Lausanne)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "13",
+      "article_number": "1923285",
+      "date": "2026.09.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-40151433",
+      "name": "Current Status of Licensing and Education of Acupuncture and Moxibustion for Physicians and Acupuncturists/Moxibustionists in Japan",
+      "title_zh": "日本医生如何接受针灸培训",
+      "type": "resource",
+      "summary_zh": "论文梳理医生开展针灸时涉及的执业制度和本科、毕业后教育安排。",
+      "tags": [
+        "acupuncture",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acu.2024.0095",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40151433/",
+        "Europe PMC": "https://europepmc.org/article/MED/40151433",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11937803/"
+      },
+      "status": "published",
+      "doi": "10.1089/acu.2024.0095",
+      "pmid": "40151433",
+      "paper_title": "Current Status of Licensing and Education of Acupuncture and Moxibustion for Physicians and Acupuncturists/Moxibustionists in Japan",
+      "authors": [
+        "Masataka Kawai",
+        "Hitoshi Yamashita",
+        "Nobutatsu Furuse",
+        "Fumihiko Fukuda",
+        "Ryota Tsuji",
+        "Shin Takayama",
+        "Ikuro Wakayama"
+      ],
+      "first_author": "Masataka Kawai",
+      "year": 2025,
+      "venue": "Med Acupunct",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "37",
+      "issue": "1",
+      "pages": "43-49",
+      "date": "2025.02.14",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-35308037",
+      "name": "Combination Image Analysis of Tongue Color and Sublingual Vein Improves the Diagnostic Accuracy of Oketsu (Blood Stasis) in Kampo Medicine",
+      "title_zh": "舌色与舌下静脉怎样共同参与瘀血判读",
+      "type": "resource",
+      "summary_zh": "研究把舌面颜色和舌下静脉扩张放在一起分析，检验两类图像信息的关联。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2021.790542",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35308037/",
+        "Europe PMC": "https://europepmc.org/article/MED/35308037",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928869/"
+      },
+      "status": "published",
+      "doi": "10.3389/fmed.2021.790542",
+      "pmid": "35308037",
+      "paper_title": "Combination Image Analysis of Tongue Color and Sublingual Vein Improves the Diagnostic Accuracy of Oketsu (Blood Stasis) in Kampo Medicine",
+      "authors": [
+        "Akira Morita",
+        "Aya Murakami",
+        "Keigo Noguchi",
+        "Yuki Watanabe",
+        "Toshiya Nakaguchi",
+        "Sadayuki Ochi",
+        "Kazuho Okudaira",
+        "Yoshiro Hirasaki",
+        "Takao Namiki"
+      ],
+      "first_author": "Akira Morita",
+      "year": 2021,
+      "venue": "Front Med (Lausanne)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "8",
+      "article_number": "790542",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-38560511",
+      "name": "Effects of Sitting and Supine Positions on Tongue Color as Measured by Tongue Image Analyzing System and Its Relation to Biometric Information",
+      "title_zh": "坐姿与仰卧时拍出的舌色是否一致",
+      "type": "resource",
+      "summary_zh": "研究用同一套成像系统比较两种体位下记录的舌色。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2024/1209853",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38560511/",
+        "Europe PMC": "https://europepmc.org/article/MED/38560511",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10981547/"
+      },
+      "status": "published",
+      "doi": "10.1155/2024/1209853",
+      "pmid": "38560511",
+      "paper_title": "Effects of Sitting and Supine Positions on Tongue Color as Measured by Tongue Image Analyzing System and Its Relation to Biometric Information",
+      "authors": [
+        "Aya Murakami",
+        "Akira Morita",
+        "Yuki Watanabe",
+        "Takaya Ishikawa",
+        "Toshiya Nakaguchi",
+        "Sadayuki Ochi",
+        "Takao Namiki"
+      ],
+      "first_author": "Aya Murakami",
+      "year": 2024,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2024",
+      "article_number": "1209853",
+      "date": "2024.03.23",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-35571074",
+      "name": "Kampo Formula-Pattern Models: The Development of 13 New Clinically Useful Standard Abdominal Pattern Models in the Fukushin Simulator",
+      "title_zh": "用十三种腹诊教具演示汉方方证",
+      "type": "resource",
+      "summary_zh": "研究把不同方证对应的腹部触感做成教学模型，讨论如何统一腹诊训练。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2022.688074",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35571074/",
+        "Europe PMC": "https://europepmc.org/article/MED/35571074",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106283/"
+      },
+      "status": "published",
+      "doi": "10.3389/fphar.2022.688074",
+      "pmid": "35571074",
+      "paper_title": "Kampo Formula-Pattern Models: The Development of 13 New Clinically Useful Standard Abdominal Pattern Models in the Fukushin Simulator",
+      "authors": [
+        "Shuji Yakubo",
+        "Masaki Baba",
+        "Hiroshi Odaguchi",
+        "Akino Wakasugi",
+        "Mariko Sekine",
+        "Toshihiko Hanawa",
+        "Tadamichi Mitsuma",
+        "Takao Namiki",
+        "Makoto Arai",
+        "Shin-Ichi Muramatsu",
+        "Yutaka Shimada",
+        "Naotoshi Shibahara"
+      ],
+      "first_author": "Shuji Yakubo",
+      "year": 2022,
+      "venue": "Front Pharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "13",
+      "article_number": "688074",
+      "date": "2022.04.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-24808919",
+      "name": "Study of factors involved in tongue color diagnosis by kampo medical practitioners using the farnsworth-munsell 100 hue test and tongue color images",
+      "title_zh": "汉方医师的经验与舌色判断有何关系",
+      "type": "resource",
+      "summary_zh": "让不同经验的医师判断舌色，比较年龄和从业时间与判读一致性的关系。",
+      "tags": [
+        "tongue",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2014/783102",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24808919/",
+        "Europe PMC": "https://europepmc.org/article/MED/24808919",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3997959/"
+      },
+      "status": "published",
+      "doi": "10.1155/2014/783102",
+      "pmid": "24808919",
+      "paper_title": "Study of factors involved in tongue color diagnosis by kampo medical practitioners using the farnsworth-munsell 100 hue test and tongue color images",
+      "authors": [
+        "Takeshi Oji",
+        "Takao Namiki",
+        "Toshiya Nakaguchi",
+        "Keigo Ueda",
+        "Kanako Takeda",
+        "Michimi Nakamura",
+        "Hideki Okamoto",
+        "Yoshiro Hirasaki"
+      ],
+      "first_author": "Takeshi Oji",
+      "year": 2014,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2014",
+      "article_number": "783102",
+      "date": "2014.04.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-27682223",
+      "name": "Questionnaire-Based Development of an Educational Program of Traditional Japanese Kampo Medicine",
+      "title_zh": "如何用问卷设计医学院汉方课程",
+      "type": "resource",
+      "summary_zh": "研究用调查结果确定一所大学的汉方教学需求和课程内容。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1620/tjem.240.123",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27682223/",
+        "Europe PMC": "https://europepmc.org/article/MED/27682223"
+      },
+      "status": "published",
+      "doi": "10.1620/tjem.240.123",
+      "pmid": "27682223",
+      "paper_title": "Questionnaire-Based Development of an Educational Program of Traditional Japanese Kampo Medicine",
+      "authors": [
+        "Shin Takayama",
+        "Seiichi Ishii",
+        "Fumie Takahashi",
+        "Natsumi Saito",
+        "Ryutaro Arita",
+        "Soichiro Kaneko",
+        "Masashi Watanabe",
+        "Tetsuharu Kamiya",
+        "Hidekazu Watanabe",
+        "Hitoshi Nishikawa",
+        "Yuka Ikeno",
+        "Junichi Tanaka",
+        "Minoru Ohsawa",
+        "Akiko Kikuchi",
+        "Takehiro Numata",
+        "Hitoshi Kuroda",
+        "Michiaki Abe",
+        "Takashi Takeda",
+        "Nobuo Yaegashi",
+        "Tadashi Ishii"
+      ],
+      "first_author": "Shin Takayama",
+      "year": 2016,
+      "venue": "Tohoku J Exp Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "240",
+      "issue": "2",
+      "pages": "123-130",
+      "date": "2016.10.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-27890870",
+      "name": "Improving the Quality of Postgraduate Education in Traditional Japanese Kampo Medicine for Junior Residents: An Exploratory Survey Conducted in Five Institutions in the Tohoku Area",
+      "title_zh": "毕业后汉方教学需要补什么",
+      "type": "resource",
+      "summary_zh": "作者通过调查了解日本毕业后医学培训中的汉方教学需求。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1620/tjem.240.235",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27890870/",
+        "Europe PMC": "https://europepmc.org/article/MED/27890870"
+      },
+      "status": "published",
+      "doi": "10.1620/tjem.240.235",
+      "pmid": "27890870",
+      "paper_title": "Improving the Quality of Postgraduate Education in Traditional Japanese Kampo Medicine for Junior Residents: An Exploratory Survey Conducted in Five Institutions in the Tohoku Area",
+      "authors": [
+        "Shin Takayama",
+        "Seiichi Kobayashi",
+        "Soichiro Kaneko",
+        "Masao Tabata",
+        "Shinya Sato",
+        "Keiichi Ishikawa",
+        "Saya Suzuki",
+        "Ryutaro Arita",
+        "Natsumi Saito",
+        "Tetsuharu Kamiya",
+        "Hitoshi Nishikawa",
+        "Yuka Ikeno",
+        "Junichi Tanaka",
+        "Minoru Ohsawa",
+        "Akiko Kikuchi",
+        "Takehiro Numata",
+        "Hitoshi Kuroda",
+        "Michiaki Abe",
+        "Satoru Ishibashi",
+        "Nobuo Yaegashi",
+        "Tadashi Ishii"
+      ],
+      "first_author": "Shin Takayama",
+      "year": 2016,
+      "venue": "Tohoku J Exp Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "240",
+      "issue": "3",
+      "pages": "235-242",
+      "date": "2016.11.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-25699260",
+      "name": "Proposal for a new noncontact method for measuring tongue moisture to assist in tongue diagnosis and development of the tongue image analyzing system, which can separately record the gloss components of the tongue",
+      "title_zh": "用反光测量舌面湿润程度",
+      "type": "resource",
+      "summary_zh": "研究用非接触方式同步记录舌面的光泽和颜色，考察光泽能否反映湿润程度。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2015/249609",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25699260/",
+        "Europe PMC": "https://europepmc.org/article/MED/25699260",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4324740/"
+      },
+      "status": "published",
+      "doi": "10.1155/2015/249609",
+      "pmid": "25699260",
+      "paper_title": "Proposal for a new noncontact method for measuring tongue moisture to assist in tongue diagnosis and development of the tongue image analyzing system, which can separately record the gloss components of the tongue",
+      "authors": [
+        "Toshiya Nakaguchi",
+        "Kanako Takeda",
+        "Yuya Ishikawa",
+        "Takeshi Oji",
+        "Satoshi Yamamoto",
+        "Norimichi Tsumura",
+        "Keigo Ueda",
+        "Koichi Nagamine",
+        "Takao Namiki",
+        "Yoichi Miyake"
+      ],
+      "first_author": "Toshiya Nakaguchi",
+      "year": 2015,
+      "venue": "Biomed Res Int",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2015",
+      "article_number": "249609",
+      "date": "2015.01.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-22585104",
+      "name": "Temporal changes in tongue color as criterion for tongue diagnosis in Kampo medicine",
+      "title_zh": "伸舌三十秒内颜色如何变化",
+      "type": "resource",
+      "summary_zh": "研究用电子设备记录短时间内的舌色变化，考察拍照时点对判读的影响。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1159/000338516",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22585104/",
+        "Europe PMC": "https://europepmc.org/article/MED/22585104"
+      },
+      "status": "published",
+      "doi": "10.1159/000338516",
+      "pmid": "22585104",
+      "paper_title": "Temporal changes in tongue color as criterion for tongue diagnosis in Kampo medicine",
+      "authors": [
+        "Satoshi Yamamoto",
+        "Yuya Ishikawa",
+        "Toshiya Nakaguchi",
+        "Keiko Ogawa-Ochiai",
+        "Norimichi Tsumura",
+        "Yuji Kasahara",
+        "Takao Namiki",
+        "Yoichi Miyake"
+      ],
+      "first_author": "Satoshi Yamamoto",
+      "year": 2012,
+      "venue": "Forsch Komplementmed",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "19",
+      "issue": "2",
+      "pages": "80-85",
+      "date": "2012.04.19",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-23122050",
+      "name": "Current status of Kampo medicine curricula in all Japanese medical schools",
+      "title_zh": "日本医学院的汉方课程怎样安排",
+      "type": "resource",
+      "summary_zh": "全国调查比较日本各医学院开设汉方课程的方式及课程标准化问题。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/1472-6882-12-207",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23122050/",
+        "Europe PMC": "https://europepmc.org/article/MED/23122050",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3528449/"
+      },
+      "status": "published",
+      "doi": "10.1186/1472-6882-12-207",
+      "pmid": "23122050",
+      "paper_title": "Current status of Kampo medicine curricula in all Japanese medical schools",
+      "authors": [
+        "Makoto Arai",
+        "Shuichi Katai",
+        "Shin-ichi Muramatsu",
+        "Takao Namiki",
+        "Toshihiko Hanawa",
+        "Shun-ichiro Izumi"
+      ],
+      "first_author": "Makoto Arai",
+      "year": 2012,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "12",
+      "article_number": "207",
+      "date": "2012.11.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-21095726",
+      "name": "Early detection of disease-oriented state from hyperspectral tongue images with principal component analysis and vector rotation",
+      "title_zh": "用高光谱舌像寻找与症状相关的颜色特征",
+      "type": "resource",
+      "summary_zh": "研究旋转主成分向量，寻找与特定症状对应的舌面光谱变化。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/iembs.2010.5626147",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/21095726/",
+        "Europe PMC": "https://europepmc.org/article/MED/21095726"
+      },
+      "status": "published",
+      "doi": "10.1109/iembs.2010.5626147",
+      "pmid": "21095726",
+      "paper_title": "Early detection of disease-oriented state from hyperspectral tongue images with principal component analysis and vector rotation",
+      "authors": [
+        "Satoshi Yamamoto",
+        "Norimichi Tsumura",
+        "Keiko Ogawa-Ochiai",
+        "Toshiya Nakaguchi",
+        "Yuji Kasahara",
+        "Takao Namiki",
+        "Yoichi Miyake"
+      ],
+      "first_author": "Satoshi Yamamoto",
+      "year": 2010,
+      "venue": "Annu Int Conf IEEE Eng Med Biol Soc",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2010",
+      "pages": "3025-3028",
+      "date": "2010.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-20532648",
+      "name": "Regional image analysis of the tongue color spectrum",
+      "title_zh": "如何从舌面分区提取颜色光谱",
+      "type": "resource",
+      "summary_zh": "研究按舌面区域分析图像，自动提取未被舌苔覆盖部位的颜色。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11548-010-0492-x",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20532648/",
+        "Europe PMC": "https://europepmc.org/article/MED/20532648"
+      },
+      "status": "published",
+      "doi": "10.1007/s11548-010-0492-x",
+      "pmid": "20532648",
+      "paper_title": "Regional image analysis of the tongue color spectrum",
+      "authors": [
+        "Satoshi Yamamoto",
+        "Norimichi Tsumura",
+        "Toshiya Nakaguchi",
+        "Takao Namiki",
+        "Yuji Kasahara",
+        "Katsutoshi Terasawa",
+        "Yoichi Miyake"
+      ],
+      "first_author": "Satoshi Yamamoto",
+      "year": 2011,
+      "venue": "Int J Comput Assist Radiol Surg",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "6",
+      "issue": "1",
+      "pages": "143-152",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-20574797",
+      "name": "Principal component vector rotation of the tongue color spectrum to predict \"Mibyou\" (disease-oriented state)",
+      "title_zh": "用舌色光谱的主成分研究未病概念",
+      "type": "resource",
+      "summary_zh": "作者用主成分向量旋转处理舌色光谱，探索日本汉方的未病表征。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11548-010-0506-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20574797/",
+        "Europe PMC": "https://europepmc.org/article/MED/20574797"
+      },
+      "status": "published",
+      "doi": "10.1007/s11548-010-0506-8",
+      "pmid": "20574797",
+      "paper_title": "Principal component vector rotation of the tongue color spectrum to predict \"Mibyou\" (disease-oriented state)",
+      "authors": [
+        "Satoshi Yamamoto",
+        "Norimichi Tsumura",
+        "Toshiya Nakaguchi",
+        "Takao Namiki",
+        "Yuji Kasahara",
+        "Keiko Ogawa-Ochiai",
+        "Katsutoshi Terasawa",
+        "Yoichi Miyake"
+      ],
+      "first_author": "Satoshi Yamamoto",
+      "year": 2011,
+      "venue": "Int J Comput Assist Radiol Surg",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "6",
+      "issue": "2",
+      "pages": "209-215",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-33342765",
+      "name": "Telemedicine and the Use of Korean Medicine for Patients With COVID-19 in South Korea: Observational Study",
+      "title_zh": "韩国疫情期间的韩医远程服务如何运作",
+      "type": "resource",
+      "summary_zh": "研究回顾韩国韩医团体在新冠疫情期间组织远程医疗的过程和服务记录。",
+      "tags": [
+        "clinical",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2196/20236",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33342765/",
+        "Europe PMC": "https://europepmc.org/article/MED/33342765",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817255/"
+      },
+      "status": "published",
+      "doi": "10.2196/20236",
+      "pmid": "33342765",
+      "paper_title": "Telemedicine and the Use of Korean Medicine for Patients With COVID-19 in South Korea: Observational Study",
+      "authors": [
+        "Soobin Jang",
+        "Dongsu Kim",
+        "Eunhee Yi",
+        "Gunhee Choi",
+        "Mideok Song",
+        "Eun-Kyoung Lee"
+      ],
+      "first_author": "Soobin Jang",
+      "year": 2021,
+      "venue": "JMIR Public Health Surveill",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "7",
+      "issue": "1",
+      "article_number": "e20236",
+      "date": "2021.01.19",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-22255256",
+      "name": "A pulse wave simulator for palpation in the oriental medicine",
+      "title_zh": "用脉搏波模拟器练习指下触感",
+      "type": "resource",
+      "summary_zh": "作者制作脉搏波模拟装置，用可重复的信号辅助触诊教学。",
+      "tags": [
+        "pulse",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/iembs.2011.6091033",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22255256/",
+        "Europe PMC": "https://europepmc.org/article/MED/22255256"
+      },
+      "status": "published",
+      "doi": "10.1109/iembs.2011.6091033",
+      "pmid": "22255256",
+      "paper_title": "A pulse wave simulator for palpation in the oriental medicine",
+      "authors": [
+        "Ki Young Shin",
+        "Seung Oh Jin",
+        "Su Hyun Youn",
+        "Su Bin Joo",
+        "Yo Han Jo",
+        "Oh Kyung Kwon",
+        "Young Huh"
+      ],
+      "first_author": "Ki Young Shin",
+      "year": 2011,
+      "venue": "Annu Int Conf IEEE Eng Med Biol Soc",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2011",
+      "pages": "4163-4166",
+      "date": "2011.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-41534754",
+      "name": "Evaluation of the association of pseudoaldosteronism with licorice-containing herbal medicine using the Japanese adverse drug event report (JADER) database",
+      "title_zh": "日本自发报告中含甘草药物与假性醛固酮增多症的关联",
+      "type": "resource",
+      "summary_zh": "作者从日本药物不良事件自发报告中筛选含甘草制剂的相关报告，分析两者的关联。",
+      "tags": [
+        "safety",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2026.121202",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41534754/",
+        "Europe PMC": "https://europepmc.org/article/MED/41534754"
+      },
+      "status": "published",
+      "doi": "10.1016/j.jep.2026.121202",
+      "pmid": "41534754",
+      "paper_title": "Evaluation of the association of pseudoaldosteronism with licorice-containing herbal medicine using the Japanese adverse drug event report (JADER) database",
+      "authors": [
+        "Satoshi Nakao",
+        "Jun Liao",
+        "Yoko Ino",
+        "Keita Oura",
+        "Seiichiro Ito",
+        "Koichi Kageyama",
+        "Mugita Sato",
+        "Yuko Murakami",
+        "Shigeru Ishida",
+        "Takeshi Hirota",
+        "Satoshi Endo",
+        "Mayako Uchida",
+        "Kazuhiro Iguchi",
+        "Mitsuhiro Nakamura"
+      ],
+      "first_author": "Satoshi Nakao",
+      "year": 2026,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "360",
+      "article_number": "121202",
+      "date": "2026.01.12",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-42475524",
+      "name": "Chemical Information Modeling for Component-Level Review Prioritization of Adverse-Reaction Signals in Multi-Component Medicines",
+      "title_zh": "HerbPairIAM 如何给复方成分排出优先核查顺序",
+      "type": "resource",
+      "summary_zh": "模型把汉方方剂、药材、化合物和靶点连成图，给可能需要复核的成分及组合排序。",
+      "tags": [
+        "safety",
+        "herbal",
+        "kg"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1021/acs.jcim.6c01464",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42475524/",
+        "Europe PMC": "https://europepmc.org/article/MED/42475524"
+      },
+      "status": "published",
+      "doi": "10.1021/acs.jcim.6c01464",
+      "pmid": "42475524",
+      "paper_title": "Chemical Information Modeling for Component-Level Review Prioritization of Adverse-Reaction Signals in Multi-Component Medicines",
+      "authors": [
+        "Bowen Shi",
+        "Shuyan Zhang",
+        "Jiongzhou Wu",
+        "Jinghao Fang",
+        "Jisheng Chen",
+        "Jin Yang"
+      ],
+      "first_author": "Bowen Shi",
+      "year": 2026,
+      "venue": "J Chem Inf Model",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "66",
+      "issue": "15",
+      "pages": "9127-9145",
+      "date": "2026.08.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-37242461",
+      "name": "Identifying Crude Drugs in Kampo Medicines Associated with Drug-Induced Liver Injury Using the Japanese Adverse Drug Event Report Database: A Comprehensive Survey",
+      "title_zh": "如何从汉方不良事件报告追查与肝损伤有关的药材",
+      "type": "resource",
+      "summary_zh": "研究把复方拆到药材层面，分析自发报告中与肝损伤共同出现的药材。",
+      "tags": [
+        "safety",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/ph16050678",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37242461/",
+        "Europe PMC": "https://europepmc.org/article/MED/37242461",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10222220/"
+      },
+      "status": "published",
+      "doi": "10.3390/ph16050678",
+      "pmid": "37242461",
+      "paper_title": "Identifying Crude Drugs in Kampo Medicines Associated with Drug-Induced Liver Injury Using the Japanese Adverse Drug Event Report Database: A Comprehensive Survey",
+      "authors": [
+        "Kyosuke Kimura",
+        "Mami Kikegawa",
+        "Yusuke Kan",
+        "Yoshihiro Uesawa"
+      ],
+      "first_author": "Kyosuke Kimura",
+      "year": 2023,
+      "venue": "Pharmaceuticals (Basel)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "16",
+      "issue": "5",
+      "article_number": "678",
+      "date": "2023.05.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-38165850",
+      "name": "Analysis of clinical factors associated with Kampo formula-induced pseudoaldosteronism based on self-reported information from the Japanese Adverse Drug Event Report database",
+      "title_zh": "哪些因素与汉方相关假性醛固酮增多症报告有关",
+      "type": "resource",
+      "summary_zh": "研究对照临床因素，分析日本不良事件报告中这类事件的分布。",
+      "tags": [
+        "safety",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1371/journal.pone.0296450",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38165850/",
+        "Europe PMC": "https://europepmc.org/article/MED/38165850",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10760746/"
+      },
+      "status": "published",
+      "doi": "10.1371/journal.pone.0296450",
+      "pmid": "38165850",
+      "paper_title": "Analysis of clinical factors associated with Kampo formula-induced pseudoaldosteronism based on self-reported information from the Japanese Adverse Drug Event Report database",
+      "authors": [
+        "Kazushi Uneda",
+        "Yuki Kawai",
+        "Akira Kaneko",
+        "Takumi Kayo",
+        "Shuichiro Akiba",
+        "Tomoaki Ishigami",
+        "Hiromi Yoshida-Komiya",
+        "Masao Suzuki",
+        "Tadamichi Mitsuma"
+      ],
+      "first_author": "Kazushi Uneda",
+      "year": 2024,
+      "venue": "PLoS One",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "19",
+      "issue": "1",
+      "article_number": "e0296450",
+      "date": "2024.01.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-35370270",
+      "name": "Analysis of Drug-Induced Liver Injury from Bofutsushosan Administration Using Japanese Adverse Drug Event Report (JADER) Database",
+      "title_zh": "日本自发报告中的防风通圣散与肝损伤",
+      "type": "resource",
+      "summary_zh": "论文从日本药物不良事件报告中分析防风通圣散和肝损伤的关联。",
+      "tags": [
+        "safety",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1248/bpb.b21-00887",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35370270/",
+        "Europe PMC": "https://europepmc.org/article/MED/35370270"
+      },
+      "status": "published",
+      "doi": "10.1248/bpb.b21-00887",
+      "pmid": "35370270",
+      "paper_title": "Analysis of Drug-Induced Liver Injury from Bofutsushosan Administration Using Japanese Adverse Drug Event Report (JADER) Database",
+      "authors": [
+        "Tomoaki Ishida",
+        "Kei Kawada",
+        "Kohei Jobu",
+        "Tetsushi Kawazoe",
+        "Naohisa Tamura",
+        "Mitsuhiko Miyamura"
+      ],
+      "first_author": "Tomoaki Ishida",
+      "year": 2022,
+      "venue": "Biol Pharm Bull",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "45",
+      "issue": "4",
+      "pages": "460-466",
+      "date": "2022.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-32999167",
+      "name": "Risk Factors for Pseudoaldosteronism with Yokukansan Use: Analysis Using the Japanese Adverse Drug Report (JADER) Database",
+      "title_zh": "日本报告库中的抑肝散与假性醛固酮增多症",
+      "type": "resource",
+      "summary_zh": "研究围绕抑肝散的报告，考察哪些因素与假性醛固酮增多症共同出现。",
+      "tags": [
+        "safety",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1248/bpb.b20-00424",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32999167/",
+        "Europe PMC": "https://europepmc.org/article/MED/32999167"
+      },
+      "status": "published",
+      "doi": "10.1248/bpb.b20-00424",
+      "pmid": "32999167",
+      "paper_title": "Risk Factors for Pseudoaldosteronism with Yokukansan Use: Analysis Using the Japanese Adverse Drug Report (JADER) Database",
+      "authors": [
+        "Tomoaki Ishida",
+        "Kei Kawada",
+        "Shumpei Morisawa",
+        "Kohei Jobu",
+        "Yasuyo Morita",
+        "Mitsuhiko Miyamura"
+      ],
+      "first_author": "Tomoaki Ishida",
+      "year": 2020,
+      "venue": "Biol Pharm Bull",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "43",
+      "issue": "10",
+      "pages": "1570-1576",
+      "date": "2020.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-19162934",
+      "name": "Variations in non-invasive radial artery pulse waveform at different measuring positions",
+      "title_zh": "桡动脉测量位置怎样影响脉搏波",
+      "type": "resource",
+      "summary_zh": "研究在三个位置采集桡动脉信号，比较波形及增强指数等参数的变化。",
+      "tags": [
+        "pulse",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/iembs.2008.4649431",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19162934/",
+        "Europe PMC": "https://europepmc.org/article/MED/19162934"
+      },
+      "status": "published",
+      "doi": "10.1109/iembs.2008.4649431",
+      "pmid": "19162934",
+      "paper_title": "Variations in non-invasive radial artery pulse waveform at different measuring positions",
+      "authors": [
+        "Jeon Lee",
+        "Young-Ju Jeon",
+        "Hae-Jung Lee",
+        "Jong-Yeol Kim"
+      ],
+      "first_author": "Jeon Lee",
+      "year": 2008,
+      "venue": "Annu Int Conf IEEE Eng Med Biol Soc",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2008",
+      "pages": "1415-1418",
+      "date": "2008.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-42448042",
+      "name": "Feature Selection and Intelligent Classification of Dietary Nature Based on Tibetan Medicine Pharmacological Theory and Nutritional Components",
+      "title_zh": "用营养特征分类藏医饮食寒热属性",
+      "type": "resource",
+      "summary_zh": "研究将特征筛选、机器学习分类和 SHAP 解释结合起来，分析食物的寒、热、平标签。",
+      "tags": [
+        "traditional-medicine",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.tjnut.2026.101727",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42448042/",
+        "Europe PMC": "https://europepmc.org/article/MED/42448042"
+      },
+      "status": "published",
+      "doi": "10.1016/j.tjnut.2026.101727",
+      "pmid": "42448042",
+      "paper_title": "Feature Selection and Intelligent Classification of Dietary Nature Based on Tibetan Medicine Pharmacological Theory and Nutritional Components",
+      "authors": [
+        "Duojie Caidan",
+        "Sanzhi Cuomao",
+        "Nima Cairang",
+        "Qieyang Rangzhong",
+        "Geri Duojie",
+        "Renzeng Jia",
+        "Luosang Dongzhi"
+      ],
+      "first_author": "Duojie Caidan",
+      "year": 2026,
+      "venue": "J Nutr",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "156",
+      "issue": "9",
+      "article_number": "101727",
+      "date": "2026.07.14",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-37372191",
+      "name": "Recognition of Ellipsoid-like Herbaceous Tibetan Medicinal Materials Using DenseNet with Attention and ILBP-Encoded Gabor Features",
+      "title_zh": "用 DenseNet 区分外形相近的椭球状藏药材",
+      "type": "resource",
+      "summary_zh": "研究用图像分类方法区分颜色和形状相近的草本藏药材。",
+      "tags": [
+        "vision",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/e25060847",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37372191/",
+        "Europe PMC": "https://europepmc.org/article/MED/37372191",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10296862/"
+      },
+      "status": "published",
+      "doi": "10.3390/e25060847",
+      "pmid": "37372191",
+      "paper_title": "Recognition of Ellipsoid-like Herbaceous Tibetan Medicinal Materials Using DenseNet with Attention and ILBP-Encoded Gabor Features",
+      "authors": [
+        "Liyuan Zhou",
+        "Hongmei Gao",
+        "Dingguo Gao",
+        "Qijun Zhao"
+      ],
+      "first_author": "Liyuan Zhou",
+      "year": 2023,
+      "venue": "Entropy (Basel)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "25",
+      "issue": "6",
+      "article_number": "847",
+      "date": "2023.05.25",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-42178191",
+      "name": "Essential Kampo Formulas for General Clinicians Managing Female-Specific Conditions: A Nationwide Survey of Obstetricians and Gynecologists in Japan",
+      "title_zh": "全科医生需要学习哪些妇科相关汉方方剂",
+      "type": "resource",
+      "summary_zh": "研究梳理一般临床医师在女性特有健康问题中需要掌握的汉方方剂，供教学选题参考。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1111/jog.70340",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42178191/",
+        "Europe PMC": "https://europepmc.org/article/MED/42178191"
+      },
+      "status": "published",
+      "doi": "10.1111/jog.70340",
+      "pmid": "42178191",
+      "paper_title": "Essential Kampo Formulas for General Clinicians Managing Female-Specific Conditions: A Nationwide Survey of Obstetricians and Gynecologists in Japan",
+      "authors": [
+        "Takashi Takeda",
+        "Masanori Isobe",
+        "Takeshi Nagamatsu",
+        "Akitoshi Nakashma",
+        "Masatoshi Saito",
+        "Fusanori Yotsumoto"
+      ],
+      "first_author": "Takashi Takeda",
+      "year": 2026,
+      "venue": "J Obstet Gynaecol Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "52",
+      "issue": "5",
+      "article_number": "e70340",
+      "date": "2026.05.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-41951901",
+      "name": "Nationwide survey of Japanese Physicians on Kampo medicine use in frailty care",
+      "title_zh": "日本医师在衰弱照护中如何使用汉方",
+      "type": "resource",
+      "summary_zh": "全国调查比较不同专科、机构规模和医师年龄组的汉方使用情况。",
+      "tags": [
+        "clinical",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41598-026-48001-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41951901/",
+        "Europe PMC": "https://europepmc.org/article/MED/41951901",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13219555/"
+      },
+      "status": "published",
+      "doi": "10.1038/s41598-026-48001-8",
+      "pmid": "41951901",
+      "paper_title": "Nationwide survey of Japanese Physicians on Kampo medicine use in frailty care",
+      "authors": [
+        "Tatsuya Hosoi",
+        "Mitsutaka Yakabe",
+        "Yoshitaka Kase",
+        "Masashi Miyawaki",
+        "Seiji Hashimoto",
+        "Shoya Matsumoto",
+        "Makoto Yunoki",
+        "Soichiro Kondo",
+        "Masaki Ishii",
+        "Sumito Ogawa"
+      ],
+      "first_author": "Tatsuya Hosoi",
+      "year": 2026,
+      "venue": "Sci Rep",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "16",
+      "issue": "1",
+      "article_number": "16645",
+      "date": "2026.04.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-39994682",
+      "name": "The effectiveness of a Kampo e-learning course incorporated into the medical education curriculum: a possible solution to instructor shortages and time constraints",
+      "title_zh": "医学院如何评价汉方在线课程",
+      "type": "resource",
+      "summary_zh": "研究用问卷调查在线课程纳入医学教育后的学习体验。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12909-025-06874-9",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39994682/",
+        "Europe PMC": "https://europepmc.org/article/MED/39994682",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11854378/"
+      },
+      "status": "published",
+      "doi": "10.1186/s12909-025-06874-9",
+      "pmid": "39994682",
+      "paper_title": "The effectiveness of a Kampo e-learning course incorporated into the medical education curriculum: a possible solution to instructor shortages and time constraints",
+      "authors": [
+        "Yoshinobu Nakada",
+        "Makoto Arai",
+        "Ippei Yamato",
+        "Tatsuya Nogami",
+        "Hiroshi Odaguchi",
+        "Daigo Taniguchi",
+        "Jun Tomita",
+        "Tomoaki Ishigami"
+      ],
+      "first_author": "Yoshinobu Nakada",
+      "year": 2025,
+      "venue": "BMC Med Educ",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "25",
+      "issue": "1",
+      "article_number": "299",
+      "date": "2025.02.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-34134610",
+      "name": "Development of Kampo（traditional Japanese medicine）e-learning program: evaluation of the flipped classroom for medical students",
+      "title_zh": "如何把汉方在线学习用于翻转课堂",
+      "type": "resource",
+      "summary_zh": "作者开发在线学习内容，并在一所医学院评价翻转课堂的使用情况。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1080/10872981.2021.1938504",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34134610/",
+        "Europe PMC": "https://europepmc.org/article/MED/34134610",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8676632/"
+      },
+      "status": "published",
+      "doi": "10.1080/10872981.2021.1938504",
+      "pmid": "34134610",
+      "paper_title": "Development of Kampo（traditional Japanese medicine）e-learning program: evaluation of the flipped classroom for medical students",
+      "authors": [
+        "Aki Ito",
+        "Kenji Watanabe",
+        "Yoshitaka Fukuzawa",
+        "Kazuo Mitani",
+        "Shinichi Fujimoto",
+        "Takahide Matsuda",
+        "Kiyoshi Sugiyama",
+        "Kiyoshi Kitamura",
+        "Nobutaro Ban"
+      ],
+      "first_author": "Aki Ito",
+      "year": 2021,
+      "venue": "Med Educ Online",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "26",
+      "issue": "1",
+      "article_number": "1938504",
+      "date": "2021.12.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-36420545",
+      "name": "Development of Versatile and Interactive Model Lessons in Kampo Medicine Education",
+      "title_zh": "汉方互动示范课怎样组织病例讨论",
+      "type": "resource",
+      "summary_zh": "研究考察教师经验分享、病例展示和在线互动怎样融入汉方课程。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36420545/",
+        "Europe PMC": "https://europepmc.org/article/MED/36420545"
+      },
+      "status": "published",
+      "pmid": "36420545",
+      "paper_title": "Development of Versatile and Interactive Model Lessons in Kampo Medicine Education",
+      "authors": [
+        "Mosaburo Kainuma",
+        "Makoto Kikukawa",
+        "Nobuaki Egashira",
+        "Satoshi Morimoto",
+        "Junko Miyata",
+        "Takao Shimazoe"
+      ],
+      "first_author": "Mosaburo Kainuma",
+      "year": 2022,
+      "venue": "Tokai J Exp Clin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "47",
+      "issue": "4",
+      "pages": "154-161",
+      "date": "2022.12.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-30409153",
+      "name": "The actual conditions of traditional Japanese Kampo education in all the pharmacy schools in Japan: a questionnaire survey after the enforcement of the new national 2015 core curriculum",
+      "title_zh": "日本药学院怎样讲授汉方",
+      "type": "resource",
+      "summary_zh": "调查比较日本药学院的师资、教学条件和汉方课程标准化需求。",
+      "tags": [
+        "education",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-018-2368-5",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30409153/",
+        "Europe PMC": "https://europepmc.org/article/MED/30409153",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6225583/"
+      },
+      "status": "published",
+      "doi": "10.1186/s12906-018-2368-5",
+      "pmid": "30409153",
+      "paper_title": "The actual conditions of traditional Japanese Kampo education in all the pharmacy schools in Japan: a questionnaire survey after the enforcement of the new national 2015 core curriculum",
+      "authors": [
+        "Yoshinobu Nakada",
+        "Makoto Arai"
+      ],
+      "first_author": "Yoshinobu Nakada",
+      "year": 2018,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "18",
+      "issue": "1",
+      "article_number": "297",
+      "date": "2018.11.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-27738440",
+      "name": "Web-Based Evaluation System to Measure Learning Effectiveness in Kampo Medicine",
+      "title_zh": "怎样用在线测验评价汉方基础知识",
+      "type": "resource",
+      "summary_zh": "研究为 117 名四年级医学生设置在线测试，考察气血水、五行等基础概念的掌握情况。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2016/2043535",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27738440/",
+        "Europe PMC": "https://europepmc.org/article/MED/27738440",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5055925/"
+      },
+      "status": "published",
+      "doi": "10.1155/2016/2043535",
+      "pmid": "27738440",
+      "paper_title": "Web-Based Evaluation System to Measure Learning Effectiveness in Kampo Medicine",
+      "authors": [
+        "Norio Iizuka",
+        "Koichiro Usuku",
+        "Hajime Nakae",
+        "Makoto Segawa",
+        "Yue Wang",
+        "Kahori Ogashiwa",
+        "Yusuke Fujita",
+        "Hiroyuki Ogihara",
+        "Susumu Tazuma",
+        "Yoshihiko Hamamoto"
+      ],
+      "first_author": "Norio Iizuka",
+      "year": 2016,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2016",
+      "article_number": "2043535",
+      "date": "2016.09.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+    },
+    {
+      "id": "paper-korean-sasang-voice-2009",
+      "name": "Automatic Voice Classification System Based on Traditional Korean Medicine",
+      "title_zh": "四象体质研究怎样用声音做分类",
+      "type": "resource",
+      "year": 2009,
+      "date": "2009.08.29",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.1060619",
+      "summary_zh": "论文从 309 名女性的五个持续元音和一句话提取 134 项语音特征，构建韩医四象体质分类规则。",
+      "tags": [
+        "east-asian-tm",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.1060619",
+        "Zenodo": "https://zenodo.org/records/1060619"
+      },
+      "authors": [
+        "Jaehwan Kang",
+        "Haejung Lee"
+      ],
+      "first_author": "Jaehwan Kang",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0 for the deposit. Check separately for underlying material.",
+      "access_checked_at": "2026-12-27",
+      "access": "public-reading",
+      "concept_doi": "10.5281/zenodo.1060618",
+      "paper_title": "Automatic Voice Classification System Based on Traditional Korean Medicine"
+    },
+    {
+      "id": "paper-dak-lak-inpatient-2021",
+      "name": "Mô hình bệnh tật và tình hình điều trị nội trú tại Bệnh viện Y học cổ truyền tỉnh Đắk Lắk năm 2021",
+      "title_zh": "越南得乐省传统医学医院的 2021 年住院记录研究",
+      "type": "resource",
+      "year": 2022,
+      "date": "2022.10.31",
+      "venue": "Tay Nguyen Journal of Science",
+      "doi": "10.5281/zenodo.7393170",
+      "summary_zh": "研究回顾得乐省传统医学医院的住院记录，描述疾病分布和治疗情况。2021 年是资料年份，文章发表于 2022 年。",
+      "tags": [
+        "clinical",
+        "southeast-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.7393170",
+        "Zenodo": "https://zenodo.org/records/7393170",
+        "期刊": "https://tnjos.vn/index.php/tckh/article/view/239"
+      },
+      "authors": [
+        "Lê Thị Mơ",
+        "Phạm Ngọc Liễu",
+        "Tăng Thị Huyền Trang"
+      ],
+      "first_author": "Lê Thị Mơ",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0 for the deposit. Check separately for underlying material.",
+      "access_checked_at": "2026-12-27",
+      "access": "public-reading",
+      "concept_doi": "10.5281/zenodo.7393169",
+      "paper_title": "Mô hình bệnh tật và tình hình điều trị nội trú tại Bệnh viện Y học cổ truyền tỉnh Đắk Lắk năm 2021",
+      "volume": "16",
+      "issue": "56",
+      "pages": "79-86"
+    },
+    {
+      "id": "paper-tibetan-slices-complex",
+      "name": "Deep Learning-Based Image Recognition of Herbaceous Tibetan Medicine Slices in Complex Backgrounds",
+      "title_zh": "用深度学习识别复杂背景中的藏药饮片",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.28",
+      "venue": "Journal of Medical Theory and Technology",
+      "doi": "10.5281/zenodo.21635746",
+      "summary_zh": "作者报告将 32 类藏药的 3,200 张原图扩增到 22,400 张。存档列出的文件只有论文，未见独立图像集。",
+      "tags": [
+        "vision",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.21635746",
+        "Zenodo": "https://zenodo.org/records/21635746",
+        "期刊": "https://airelaphimalogy.com/medicine/"
+      },
+      "authors": [
+        "Wen Peng"
+      ],
+      "first_author": "Wen Peng",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0 for the deposit. Check separately for underlying material.",
+      "access_checked_at": "2026-12-27",
+      "access": "public-reading",
+      "concept_doi": "10.5281/zenodo.21635745",
+      "paper_title": "Deep Learning-Based Image Recognition of Herbaceous Tibetan Medicine Slices in Complex Backgrounds",
+      "volume": "1"
+    },
+    {
+      "id": "tool-kampo-jader-encoding",
+      "name": "Shared Crude-Drug Encoding and Kampo Formula Identity in Adverse-Event Report Prediction: Matched-Model Reanalysis Software and Aggregate Results",
+      "title_zh": "用日本 JADER 汇总结果比较两种汉方表示方法",
+      "type": "resource",
+      "year": 2026,
+      "date": "2026.07.23",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.21501482",
+      "summary_zh": "研究代码比较用方剂名称和用 122 个药材变量表示一张方剂的差别。提供汇总结果与合成测试，原始报告需另查。",
+      "tags": [
+        "tool",
+        "safety",
+        "kampo"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.21501482",
+        "Zenodo": "https://zenodo.org/records/21501482",
+        "早期版本": "https://doi.org/10.5281/zenodo.21297572"
+      },
+      "authors": [
+        "Byungwoong Yoo"
+      ],
+      "first_author": "Byungwoong Yoo",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY 4.0 for the deposit. Check separately for underlying material.",
+      "access_checked_at": "2026-12-27",
+      "access": "public-files",
+      "concept_doi": "10.5281/zenodo.21297571",
+      "source_revision": "1.2.0"
     }
   ]
 }

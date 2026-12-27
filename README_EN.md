@@ -2,11 +2,11 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,321 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,357 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1110](wiki/Papers.md) · [Surveys 234](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Research** | [Papers and tools 1146](wiki/Papers.md) · [Surveys 234](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 475](wiki/Datasets_EN.md) · [Versions and access 475](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 151](wiki/Models.md) · [TCM checkpoints 57](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
@@ -14,7 +14,7 @@
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 249](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 111](wiki/Topics.md#catalog-topic-2) · [Pulse signals 31](wiki/Topics.md#catalog-topic-3) · [Acupuncture 101](wiki/Topics.md#catalog-topic-4) · [Safety 52](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 120](wiki/Topics.md#catalog-topic-2) · [Pulse signals 33](wiki/Topics.md#catalog-topic-3) · [Acupuncture 102](wiki/Topics.md#catalog-topic-4) · [Safety 59](wiki/Topics.md#catalog-topic-5)
 
 Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in.
 
@@ -306,17 +306,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1110 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1146 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (115)
-- **RAG / knowledge graphs** (113)
-- **Prescription** (75)
+- **RAG / knowledge graphs** (114)
+- **Prescription** (79)
 - **Extraction / PLM** (16)
-- **Evaluation** (120)
-- **Platforms / tools** (12)
-- **Other methods** (179)
-- **Before LLMs** (452)
+- **Evaluation** (121)
+- **Platforms / tools** (13)
+- **Other methods** (186)
+- **Before LLMs** (474)
 
 
 </details>
@@ -360,7 +360,8 @@ Full list of 234 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 
 | Category | Count |
 | --- | ---: |
-| Universities | 521 |
+| Universities | 504 |
+| Research institutes | 17 |
 | Industry | 47 |
 | Hospitals | 48 |
 
