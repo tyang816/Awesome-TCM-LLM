@@ -364,6 +364,51 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn("/items/tcm-tbosd/", row)
             self.assertLess(page.index("MedChatZH"), page.index(row))
 
+    def test_acupuncture_guide_tracks_both_languages_and_deposits(self):
+        import json
+        import re
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        records = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))["items"]
+        items = {row["id"]: row for row in records}
+        doc = "data/research/2026-12-27-acupuncture.md"
+        sections = (root / doc).read_text(encoding="utf-8").split("## English\n")
+        self.assertEqual(len(sections), 2)
+        links = []
+        keys = [
+            ("ds-tcmacueval-091", "版本 DOI"),
+            ("ds-acupuncture-uc-llm-eval", "DOI"),
+            ("ds-cs-a-acupoint-corpus", "DOI"),
+            ("ds-acusim", "Dryad"),
+            ("ds-dchchang-acupoint", "版本目录"),
+            ("ds-acu361", "版本 DOI"),
+            ("ds-japan-acupuncture-model-1681", "DOI"),
+            ("ds-acupuncture-skill-video-tables", "DOI"),
+            ("ds-pc4-perfusion", "DOI"),
+            ("ds-pate-acupuncture-expectations", "DOI"),
+            ("ds-neck-pain-connectivity-supplement", "DOI"),
+            ("ds-acupoint-evidence-audit", "DOI"),
+        ]
+        for part, page, anchor in zip(sections, ("README.md", "README_EN.md"), ("", "#english")):
+            readme = (root / page).read_text(encoding="utf-8")
+            self.assertIn(f"]({doc}{anchor})", readme)
+            self.assertLess(readme.index("medchatzh.bib"), readme.index(doc))
+            rows = [s for s in part.splitlines() if s.startswith("|")][2:]
+            self.assertEqual(len(rows), 12)
+            for line, (key, label) in zip(rows, keys):
+                self.assertIn(items[key]["links"][label], line)
+            links.append(set(re.findall(r"\]\((https://[^)]+)\)", part)))
+            self.assertIn("86.05%", part)
+            self.assertIn("CC BY-NC 1.0", part)
+        self.assertEqual(links[0], links[1])
+        collection = items["ds-cs-a-acupoint-corpus"]
+        parts = [url for url in collection["links"].values() if re.search(r"figshare\.\d+\.v1$", url)]
+        self.assertEqual(len(set(parts)), 7)
+        self.assertTrue(set(parts) <= links[0])
+        for key in ("repo-rt-demt", "repo-cs-a-corpus"):
+            entry = items[key]
+            self.assertIn(entry["links"]["项目"] + "/tree/" + entry["repository_revision"], links[0])
+
     def test_tongue_data_guide_matches_both_indexes_and_catalogue(self):
         import json
         import re

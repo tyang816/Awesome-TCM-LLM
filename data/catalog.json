@@ -2542,7 +2542,8 @@
         "paper-pmid-37324451",
         "tcm-kg-llm-electronics",
         "tcm-stroke-bench",
-        "tree-organized-qa"
+        "tree-organized-qa",
+        "tcm-compound-agent"
       ]
     },
     {
@@ -2624,7 +2625,12 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "paper-pmid-41511402"
+        "paper-pmid-41511402",
+        "hist-2019-etcm",
+        "paper-pmid-29106634",
+        "paper-pmid-39558177",
+        "surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8",
+        "tcm-case-qa"
       ]
     },
     {
@@ -3554,7 +3560,8 @@
         "surv-shataer2025",
         "surv-wangl2025",
         "surv-chen2025",
-        "surv-ren2025"
+        "surv-ren2025",
+        "paper-pmid-40176367"
       ]
     },
     {
@@ -6113,7 +6120,9 @@
         "surv-zeng2024-sfdm",
         "liu2025-constitution-tongue",
         "paper-pmid-34186191",
-        "paper-pmid-42253198"
+        "paper-pmid-42253198",
+        "paper-pmid-40176367",
+        "paper-pmid-39492959"
       ]
     },
     {
@@ -6166,7 +6175,9 @@
         "survey-pmid-38464717",
         "paper-pmid-35047962",
         "paper-pmid-36993786",
-        "surv-pmid-37417927"
+        "surv-pmid-37417927",
+        "paper-pmid-40176367",
+        "surv-pmid-41267018"
       ]
     },
     {
@@ -6214,7 +6225,9 @@
         "paper-pmid-34671408",
         "paper-pmid-38100393",
         "paper-pmid-39669466",
-        "paper-pmid-35692572"
+        "paper-pmid-35692572",
+        "paper-pmid-40176367",
+        "paper-pmid-37928471"
       ]
     },
     {
@@ -12025,7 +12038,10 @@
         "paper-pmid-41883546",
         "paper-pmid-39246581",
         "paper-pmid-34996986",
-        "paper-pmid-34412836"
+        "paper-pmid-34412836",
+        "hu2026-tongue-microbiome-masld",
+        "surv-pmid-41267018",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -12153,7 +12169,8 @@
         "paper-pmid-36508783",
         "paper-tm-mc-2024",
         "paper-pmid-28418441",
-        "paper-pmid-36660407"
+        "paper-pmid-36660407",
+        "paper-pmid-36006844"
       ]
     },
     {
@@ -12224,7 +12241,9 @@
         "paper-tm-mc-2024",
         "tcmkd",
         "paper-pmid-28418441",
-        "paper-pmid-36660407"
+        "paper-pmid-36660407",
+        "paper-pmid-40045358",
+        "paper-pmid-36006844"
       ]
     },
     {
@@ -12287,7 +12306,10 @@
         "paper-pmid-34603473",
         "paper-pmid-38868426",
         "tcm-ms-tox",
-        "paper-pmid-40168944"
+        "paper-pmid-40168944",
+        "tcm-compound-agent",
+        "paper-pmid-33363710",
+        "paper-pmid-36006844"
       ]
     },
     {
@@ -13571,7 +13593,9 @@
         "GitHub": "https://github.com/Elwyn921/Acu361",
         "HF": "https://huggingface.co/datasets/EWAN921/Acu361",
         "网站": "https://elwyn921.github.io/Acu361/",
-        "版本 DOI": "https://doi.org/10.5281/zenodo.25508274"
+        "版本 DOI": "https://doi.org/10.5281/zenodo.25508274",
+        "核对版本": "https://github.com/elwyn921/Acu361/tree/888f136801c00b2fdc999247a8095e2c587a00d8",
+        "本版文件": "https://zenodo.org/records/25508274"
       },
       "orgs": [
         "普渡大学"
@@ -13599,7 +13623,9 @@
       "declared_licenses": [
         "cc-by-sa-4.0"
       ],
-      "listed_files": 1
+      "listed_files": 1,
+      "repository_revision": "888f136801c00b2fdc999247a8095e2c587a00d8",
+      "source_file_count": 1
     },
     {
       "id": "ds-gbt-15657",
@@ -14505,7 +14531,8 @@
         "survey-pmid-38464717",
         "surv-pmid-38715181",
         "surv-pmid-38197310",
-        "paper-pmid-40168944"
+        "paper-pmid-40168944",
+        "paper-pmid-40045358"
       ]
     },
     {
@@ -18984,7 +19011,8 @@
         "论文": "https://doi.org/10.1038/s41597-025-04934-9",
         "Dryad": "https://doi.org/10.5061/dryad.zs7h44jkz",
         "示例与读取代码": "https://github.com/ZoeApokalypse/acuSim",
-        "版本目录": "https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c"
+        "版本目录": "https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c",
+        "第 6 版清单": "https://datadryad.org/api/v2/versions/355967/files"
       },
       "status": "published",
       "verified_at": "2026-12-27",
@@ -18998,7 +19026,10 @@
       "doi": "10.5061/dryad.zs7h44jkz",
       "related_ids": [
         "paper-pmid-40234485"
-      ]
+      ],
+      "version": "6",
+      "source_file_count": 2,
+      "repository_revision": "aa32b7043e22baa89b080b5e15d2834c080c616c"
     },
     {
       "id": "ds-tf-disease-corpus",
@@ -20616,7 +20647,8 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "paper-pmid-42708553"
+        "paper-pmid-42708553",
+        "paper-pmid-22732024"
       ]
     },
     {
@@ -20826,7 +20858,8 @@
         "surv-zhao2015",
         "paper-pmid-41312144",
         "paper-tongue-shi-snake-2013",
-        "paper-pmid-41377689"
+        "paper-pmid-41377689",
+        "paper-pmid-39492959"
       ]
     },
     {
@@ -22211,7 +22244,8 @@
         "paper-pmid-34671408",
         "surv-pmid-37559828",
         "tcm-inquiry-philosophy",
-        "tcmpr-2022"
+        "tcmpr-2022",
+        "paper-pmid-40176367"
       ]
     },
     {
@@ -23829,7 +23863,8 @@
         "wang2014-cf-syndrome-cprf",
         "surv-pmid-37417927",
         "shi2021-tongue-pulse-fatigue",
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "paper-pmid-32481403"
       ]
     },
     {
@@ -23936,7 +23971,10 @@
         "DOI": "https://doi.org/10.1155/2022/2843218"
       },
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38951913"
+      ]
     },
     {
       "id": "pcos-pattern-ml",
@@ -35893,7 +35931,8 @@
         "paper-tongue-qu-dnn-2017",
         "hist-2020-artificial-intelligence-in-t",
         "paper-pmid-33631276",
-        "paper-pmid-32310809"
+        "paper-pmid-32310809",
+        "paper-pmid-41377689"
       ]
     },
     {
@@ -36095,7 +36134,8 @@
         "paper-pmid-36825238",
         "paper-pmid-38759050",
         "surv-tian2024",
-        "paper-pmid-42253198"
+        "paper-pmid-42253198",
+        "paper-pmid-41377689"
       ]
     },
     {
@@ -36197,7 +36237,8 @@
         "shanghan-physica-net",
         "tcmpr-2022",
         "wang2019-meridian-ml",
-        "paper-pmid-23956769"
+        "paper-pmid-23956769",
+        "paper-pmid-33363710"
       ],
       "first_author": "Shao Li",
       "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
@@ -36526,7 +36567,10 @@
         "paper-pmid-30546860",
         "paper-pmid-30888812",
         "tcm-symptom-ner",
-        "yu2020-pdm-acup-fc-predict"
+        "yu2020-pdm-acup-fc-predict",
+        "paper-pmid-40176367",
+        "paper-pmid-27783322",
+        "paper-pmid-31502983"
       ]
     },
     {
@@ -36596,7 +36640,8 @@
         "surv-zeng2024-sfdm",
         "hist-2010-herb-network",
         "paper-pmid-29106634",
-        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78"
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
+        "paper-pmid-34880839"
       ]
     },
     {
@@ -36732,7 +36777,9 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "paper-pmid-35965072",
+        "paper-pmid-36159564"
       ]
     },
     {
@@ -39321,7 +39368,16 @@
         "DOI": "https://doi.org/10.3389/fendo.2026.1851610"
       },
       "status": "published",
-      "verified_at": "2026-11-25"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-42827747",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "paper-pmid-33952228",
+        "paper-pmid-35986968",
+        "hist-2022-deep-learning-multi-label-to",
+        "paper-pmid-33647600",
+        "paper-pmid-23226834"
+      ]
     },
     {
       "id": "kan2026-mm-att-qa",
@@ -49912,7 +49968,10 @@
         "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
         "paper-tongue-litesam",
         "paper-pmid-36873141",
-        "paper-pmid-41998246"
+        "paper-pmid-41998246",
+        "paper-pmid-40176367",
+        "paper-pmid-39492959",
+        "paper-pmid-33363710"
       ]
     },
     {
@@ -50002,7 +50061,8 @@
         "paper-pmid-36508783",
         "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
         "wang2019-meridian-ml",
-        "paper-tongue-litesam"
+        "paper-tongue-litesam",
+        "paper-pmid-15974487"
       ]
     },
     {
@@ -50461,7 +50521,8 @@
         "surv-pmid-38197310",
         "paper-pmid-36719094",
         "surv-li2025-multi-metabolite",
-        "paper-pmid-41052688"
+        "paper-pmid-41052688",
+        "paper-pmid-36660407"
       ]
     },
     {
@@ -50823,7 +50884,9 @@
         "surv-pmid-38197310",
         "hkbu-smartphone-coating-2020",
         "paper-pmid-38868426",
-        "paper-pmid-34423031"
+        "paper-pmid-34423031",
+        "hu2026-tongue-microbiome-masld",
+        "paper-pmid-40045358"
       ]
     },
     {
@@ -50911,7 +50974,8 @@
         "hist-2014-tcmsp",
         "hist-2013-tcmid",
         "paper-pmid-21097881",
-        "paper-pmid-28588237"
+        "paper-pmid-28588237",
+        "tcm-compound-agent"
       ]
     },
     {
@@ -54595,7 +54659,8 @@
         "pulse-smartphone-impedance",
         "paper-pmid-31662790",
         "pulse-ppw-pregnancy",
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "pulse-matrix"
       ]
     },
     {
@@ -57701,7 +57766,16 @@
         "paper-pmid-42253198",
         "surv-pmid-37417927",
         "tcm-gpt",
-        "paper-pmid-34186191"
+        "paper-pmid-34186191",
+        "paper-pmid-38462291",
+        "paper-pmid-38471316",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "surv-chu2020",
+        "surv-chu2022-ai-cam-scoping",
+        "surv-tian2024",
+        "surv-zhang2021",
+        "tcm-bert-cnn-sd",
+        "tcm-llm-bias"
       ]
     },
     {
@@ -58642,7 +58716,8 @@
         "evaluation"
       ],
       "links": {
-        "DOI": "https://doi.org/10.5281/zenodo.23833690"
+        "DOI": "https://doi.org/10.5281/zenodo.23833690",
+        "本版文件": "https://zenodo.org/records/23833690"
       },
       "status": "published",
       "verified_at": "2026-12-27",
@@ -58650,7 +58725,8 @@
       "version": "1.2",
       "access": "open",
       "license_note": "CC BY 4.0 (data) / MIT (code)",
-      "concept_doi": "10.5281/zenodo.23640712"
+      "concept_doi": "10.5281/zenodo.23640712",
+      "source_file_count": 1
     },
     {
       "id": "ds-evitcm-evidence-graph",
@@ -59541,7 +59617,10 @@
       "article_number": "2548388",
       "date": "2025.08.22",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-neck-pain-connectivity-supplement"
+      ]
     },
     {
       "id": "paper-pmid-27145869",
@@ -61163,7 +61242,17 @@
       "related_ids": [
         "survey-pmid-30949431",
         "surv-pmid-37559828",
-        "survey-pmid-28664042"
+        "survey-pmid-28664042",
+        "paper-pmid-42827747",
+        "paper-pmid-42839153",
+        "paper-pmid-35986968",
+        "paper-pmid-29307471",
+        "paper-pmid-34242868",
+        "paper-pmid-33952228",
+        "paper-pmid-17920813",
+        "surv-zhang2021",
+        "paper-pmid-33647600",
+        "hist-2022-deep-learning-multi-label-to"
       ]
     },
     {
@@ -62039,7 +62128,11 @@
         "paper-tongue-bai-coating-2009",
         "paper-pmid-26525056",
         "paper-pmid-40601462",
-        "paper-pmid-34412836"
+        "paper-pmid-34412836",
+        "paper-pmid-40606562",
+        "surv-pmid-41267018",
+        "survey-pmid-35997110",
+        "paper-pmid-36388160"
       ]
     },
     {
@@ -63193,7 +63286,9 @@
         "paper-pmid-41620365",
         "paper-pmid-38274445",
         "surv-yin2025-ai-tcm",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-43019077",
+        "paper-pmid-31502983"
       ]
     },
     {
@@ -63291,7 +63386,8 @@
         "surv-chu2022-ai-cam-scoping",
         "hist-2010-development-of-traditional-c",
         "paper-pmid-31614636",
-        "paper-pmid-39897574"
+        "paper-pmid-39897574",
+        "paper-pmid-32567332"
       ]
     },
     {
@@ -66824,7 +66920,8 @@
         "发布页": "https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1"
       },
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "source_file_count": 4
     },
     {
       "id": "ds-acugrl",
@@ -68181,7 +68278,9 @@
         "paper-pmid-40854033",
         "paper-pmid-41601873",
         "liu2025-constitution-tongue",
-        "paper-pmid-41626222"
+        "paper-pmid-41626222",
+        "paper-pmid-40606562",
+        "paper-pmid-34880839"
       ]
     },
     {
@@ -68289,7 +68388,10 @@
         "paper-pmid-20532648",
         "paper-pmid-22585104",
         "hist-2017-diagnostic-method-of-diabete",
-        "paper-pmid-42839153"
+        "paper-pmid-42839153",
+        "surv-pmid-41267018",
+        "survey-pmid-35997110",
+        "paper-pmid-36388160"
       ]
     },
     {
@@ -71456,7 +71558,10 @@
       "related_ids": [
         "survey-pmid-28664042",
         "survey-pmid-30949431",
-        "survey-pmid-28916930"
+        "survey-pmid-28916930",
+        "paper-pmid-39246581",
+        "paper-pmid-17920813",
+        "paper-pmid-29307471"
       ]
     },
     {
@@ -72950,7 +73055,9 @@
         "paper-pmid-15490827",
         "shi2021-tongue-pulse-fatigue",
         "hkbu-smartphone-coating-2020",
-        "paper-pmid-36191350"
+        "paper-pmid-36191350",
+        "paper-pmid-21509670",
+        "paper-tongue-li-hsv-2017"
       ],
       "license_note": "Bibliographic record only. Check article, figure and data terms separately.",
       "pmid": "39691096",
@@ -73947,7 +74054,8 @@
         "hist-2022-deep-learning-multi-label-to",
         "liu2025-constitution-tongue",
         "paper-pmid-42253198",
-        "paper-pmid-41419633"
+        "paper-pmid-41419633",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -74071,7 +74179,11 @@
         "paper-pmid-41234921",
         "paper-pmid-41883546",
         "paper-pmid-39246581",
-        "paper-pmid-33647600"
+        "paper-pmid-33647600",
+        "hu2026-tongue-microbiome-masld",
+        "surv-pmid-41267018",
+        "paper-pmid-39559704",
+        "paper-pmid-39492959"
       ]
     },
     {
@@ -74376,7 +74488,10 @@
         "paper-pmid-42415771",
         "paper-pmid-41234921",
         "paper-pmid-41883546",
-        "paper-pmid-35492602"
+        "paper-pmid-35492602",
+        "hu2026-tongue-microbiome-masld",
+        "surv-pmid-41267018",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -74846,7 +74961,8 @@
         "paper-pmid-26525056",
         "paper-pmid-35308037",
         "paper-pmid-40568472",
-        "paper-pmid-35492602"
+        "paper-pmid-35492602",
+        "paper-pmid-36388160"
       ]
     },
     {
@@ -74904,7 +75020,8 @@
         "paper-pmid-39831189",
         "paper-pmid-42137180",
         "paper-pmid-40730130",
-        "paper-pmid-37773123"
+        "paper-pmid-37773123",
+        "paper-pmid-36388160"
       ]
     },
     {
@@ -75077,7 +75194,8 @@
         "hist-2022-research-and-application-of-",
         "paper-pmid-10661393",
         "paper-pmid-34367271",
-        "paper-pmid-34242868"
+        "paper-pmid-34242868",
+        "paper-pmid-39492959"
       ]
     },
     {
@@ -75272,7 +75390,8 @@
         "paper-pmid-32702810",
         "survey-pmid-28664042",
         "paper-pmid-27313640",
-        "paper-pmid-37840506"
+        "paper-pmid-37840506",
+        "paper-pmid-36388160"
       ],
       "document_type": "Study protocol"
     },
@@ -75411,7 +75530,10 @@
       "issue": "1",
       "pages": "29-34",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "survey-pmid-27314975"
+      ]
     },
     {
       "id": "paper-pmid-17281544",
@@ -75723,7 +75845,8 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-41368438",
-        "paper-pmid-41467000"
+        "paper-pmid-41467000",
+        "paper-pmid-22954463"
       ]
     },
     {
@@ -84326,7 +84449,8 @@
       "access_checked_at": "2026-12-27",
       "first_publication_date": "2016-06-03",
       "related_ids": [
-        "paper-pmid-31662790"
+        "paper-pmid-31662790",
+        "paper-pmid-35449192"
       ]
     },
     {
@@ -89309,7 +89433,8 @@
         "tcm-mkg-gnn",
         "eswa-tcm-2025",
         "paper-tm-mc-2024",
-        "tcmkd"
+        "tcmkd",
+        "paper-pmid-36006844"
       ]
     },
     {
@@ -89810,7 +89935,10 @@
         "paper-pmid-40470052",
         "surv-qu2024",
         "hist-2023-etcm-v2-0",
-        "paper-pmid-29106634"
+        "paper-pmid-29106634",
+        "paper-pmid-40176367",
+        "paper-pmid-41377689",
+        "paper-pmid-39261848"
       ]
     },
     {
@@ -93101,7 +93229,8 @@
       "related_ids": [
         "person-khu-chae-younbyoung",
         "paper-pmid-32962229",
-        "paper-pmid-26539224"
+        "paper-pmid-26539224",
+        "paper-pmid-29651775"
       ]
     },
     {
@@ -100777,7 +100906,9 @@
         "paper-pmid-36836505",
         "lingdan-jamia",
         "paper-tcm2vec",
-        "paper-pmid-38951913"
+        "paper-pmid-38951913",
+        "paper-pmid-40045358",
+        "paper-pmid-33363710"
       ]
     },
     {
@@ -100986,7 +101117,9 @@
         "paper-tm-mc-2024",
         "tcmkd",
         "paper-pmid-42948398",
-        "paper-pmid-36660407"
+        "paper-pmid-36660407",
+        "paper-pmid-33363710",
+        "paper-pmid-36006844"
       ]
     },
     {
@@ -103148,7 +103281,12 @@
         "paper-pmid-40601462",
         "paper-pmid-38951913",
         "paper-pmid-36825238",
-        "face-complexion-quant"
+        "face-complexion-quant",
+        "liu2025-constitution-tongue",
+        "paper-pmid-38471316",
+        "surv-pmid-38715181",
+        "tonguenet",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -105497,7 +105635,8 @@
         "paper-pmid-33859714",
         "paper-pmid-42365420",
         "paper-pmid-34891785",
-        "paper-pmid-35660982"
+        "paper-pmid-35660982",
+        "paper-pmid-43019077"
       ]
     },
     {
@@ -105745,7 +105884,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "related_ids": [
         "paper-pmid-40031188",
-        "paper-pmid-40933308"
+        "paper-pmid-40933308",
+        "paper-pmid-40031811"
       ]
     },
     {
@@ -106556,7 +106696,8 @@
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "related_ids": [
-        "paper-pmid-42905943"
+        "paper-pmid-42905943",
+        "paper-pmid-31502983"
       ]
     },
     {
@@ -107245,7 +107386,9 @@
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
       "related_ids": [
         "survey-pmid-28664042",
-        "survey-pmid-37724302"
+        "survey-pmid-37724302",
+        "paper-pmid-42827747",
+        "paper-pmid-39246581"
       ]
     },
     {
@@ -107349,7 +107492,10 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "related_ids": [
         "paper-pmid-35308037",
-        "survey-pmid-30949431"
+        "survey-pmid-30949431",
+        "paper-pmid-42839153",
+        "paper-pmid-29307471",
+        "paper-pmid-34756217"
       ]
     },
     {
@@ -107658,7 +107804,8 @@
       "access": "sample-only",
       "section": "公开资料整理",
       "source_revision": "b6c8da7b9808a19ccaff67cb86945f75c176bcb6",
-      "license_note": "The repository reserves copyright and prohibits commercial use without authorisation. Full collection by request."
+      "license_note": "The repository reserves copyright and prohibits commercial use without authorisation. Full collection by request.",
+      "repository_revision": "b6c8da7b9808a19ccaff67cb86945f75c176bcb6"
     },
     {
       "id": "ds-tongueset3",
@@ -107869,7 +108016,8 @@
       "first_publication_date": "2024-02-08",
       "related_ids": [
         "surv-pmid-34931589",
-        "surv-shataer2025"
+        "surv-shataer2025",
+        "paper-pmid-40176367"
       ]
     },
     {
@@ -110440,7 +110588,9 @@
         "paper-pmid-35328206",
         "paper-pmid-36203936",
         "paper-pmid-36836505",
-        "paper-pmid-36693892"
+        "paper-pmid-36693892",
+        "paper-pmid-41377689",
+        "paper-pmid-36388160"
       ]
     },
     {
@@ -110640,7 +110790,9 @@
         "surv-pmid-12126187",
         "paper-pmid-25970778",
         "paper-pmid-26555441",
-        "paper-tm-mc-2024"
+        "paper-tm-mc-2024",
+        "paper-pmid-36006844",
+        "paper-pmid-15974487"
       ]
     },
     {
@@ -110779,7 +110931,9 @@
         "tcmkd",
         "paper-pmid-34413968",
         "paper-pmid-43107580",
-        "paper-pmid-36777631"
+        "paper-pmid-36777631",
+        "paper-pmid-33363710",
+        "paper-pmid-36006844"
       ]
     },
     {
@@ -111085,7 +111239,8 @@
         "hist-2019-etcm",
         "paper-pmid-36719094",
         "paper-pmid-34986599",
-        "tcm-mkg-gnn"
+        "tcm-mkg-gnn",
+        "tcm-compound-agent"
       ]
     },
     {
@@ -111183,7 +111338,8 @@
         "paper-pmid-26474972",
         "paper-tongue-kawanabe-2016",
         "paper-tongue-kawanabe-2020",
-        "paper-pmid-24868237"
+        "paper-pmid-24868237",
+        "paper-pmid-39691096"
       ]
     },
     {
@@ -111309,7 +111465,9 @@
         "paper-pmid-41419633",
         "paper-pmid-41234921",
         "paper-pmid-41883546",
-        "paper-pmid-37773123"
+        "paper-pmid-37773123",
+        "surv-pmid-41267018",
+        "paper-pmid-39246581"
       ]
     },
     {
@@ -111664,7 +111822,9 @@
         "paper-pmid-36836505",
         "paper-pmid-42948398",
         "paper-pmid-43107580",
-        "paper-pmid-38951913"
+        "paper-pmid-38951913",
+        "paper-pmid-40045358",
+        "paper-pmid-39261848"
       ]
     },
     {
@@ -111873,7 +112033,9 @@
         "paper-pmid-36873141",
         "paper-pmid-40792098",
         "paper-pmid-41883546",
-        "paper-pmid-32904258"
+        "paper-pmid-32904258",
+        "hu2026-tongue-microbiome-masld",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -111986,7 +112148,8 @@
         "paper-pmid-34481072",
         "paper-pmid-35356545",
         "pharmmapper",
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "paper-pmid-39261848"
       ]
     },
     {
@@ -112284,7 +112447,8 @@
         "paper-pmid-35591924",
         "paper-tm-mc-2024",
         "wang2019-meridian-ml",
-        "paper-pmid-34603473"
+        "paper-pmid-34603473",
+        "tcm-compound-agent"
       ]
     },
     {
@@ -114343,7 +114507,8 @@
         "survey-pmid-37724302",
         "paper-pmid-35300068",
         "paper-pmid-36185091",
-        "paper-pmid-10661393"
+        "paper-pmid-10661393",
+        "paper-pmid-39691096"
       ],
       "book_series": "Lecture Notes in Computer Science"
     },
@@ -115873,7 +116038,8 @@
         "kdhr",
         "paper-pmid-40031024",
         "surv-hong2025-ml-jpa",
-        "presrecrf"
+        "presrecrf",
+        "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c"
       ]
     },
     {
@@ -116838,7 +117004,11 @@
       "correction_date": "2026-10-30",
       "status": "published",
       "related_ids": [
-        "paper-pmid-39979510"
+        "paper-pmid-39979510",
+        "hu2026-tongue-microbiome-masld",
+        "paper-pmid-41461706",
+        "surv-pmid-41267018",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -116984,7 +117154,9 @@
         "surv-pmid-37559828",
         "paper-pmid-39979510",
         "paper-pmid-41234921",
-        "paper-pmid-41883546"
+        "paper-pmid-41883546",
+        "paper-pmid-39559704",
+        "paper-pmid-39492959"
       ]
     },
     {
@@ -117631,7 +117803,10 @@
         "paper-pmid-36693892",
         "shi2023-tongue-lung-cancer",
         "paper-pmid-37840506",
-        "paper-pmid-36836505"
+        "paper-pmid-36836505",
+        "survey-pmid-35997110",
+        "paper-pmid-41461706",
+        "paper-pmid-34242868"
       ]
     },
     {
@@ -117827,7 +118002,8 @@
         "paper-pmid-36836505",
         "paper-pmid-36825238",
         "survey-pmid-30949431",
-        "surv-pmid-38197310"
+        "surv-pmid-38197310",
+        "t2dm-inquiry-lsm"
       ]
     },
     {
@@ -117991,7 +118167,10 @@
         "shi2023-tongue-lung-cancer",
         "paper-pmid-35986968",
         "paper-pmid-36836505",
-        "paper-pmid-36677112"
+        "paper-pmid-36677112",
+        "hu2026-tongue-microbiome-masld",
+        "surv-pmid-41267018",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -118412,7 +118591,9 @@
         "paper-pmid-38459518",
         "paper-tdccn-tongue-color",
         "paper-pmid-17920813",
-        "paper-pmid-40416075"
+        "paper-pmid-40416075",
+        "paper-pmid-40606562",
+        "surv-pmid-41267018"
       ]
     },
     {
@@ -118540,7 +118721,10 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-27258404"
+      ]
     },
     {
       "id": "paper-pmid-41052688",
@@ -118789,6 +118973,2132 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-32904258"
+      ]
+    },
+    {
+      "id": "paper-pmid-43019077",
+      "type": "resource",
+      "name": "Efficient real-time acupoint detection using a hybrid model combining mamba and transformer architectures",
+      "title_zh": "RT-DEMT 怎样在背部照片上定位穴位",
+      "summary_zh": "研究把 Mamba 和 Transformer 结合，在团队自有的背部图像上测得平均定位误差 7.792 像素，单次定位约 10.05 毫秒。",
+      "tags": [
+        "acupuncture",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41598-025-23795-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43019077/",
+        "Europe PMC": "https://europepmc.org/article/MED/43019077",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13586220/",
+        "项目": "https://github.com/Sohyu1/RT-DEMT",
+        "同团队预印本": "https://arxiv.org/abs/2502.11179"
+      },
+      "doi": "10.1038/s41598-025-23795-1",
+      "pmid": "43019077",
+      "paper_title": "Efficient real-time acupoint detection using a hybrid model combining mamba and transformer architectures",
+      "authors": [
+        "Shilong Yang",
+        "Qi Zang",
+        "Lingfeng Huang",
+        "Chulong Zhang",
+        "Yaoqin Xie"
+      ],
+      "first_author": "Shilong Yang",
+      "year": 2026,
+      "venue": "Sci Rep",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "16",
+      "article_number": "29027",
+      "date": "2026.07.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "data_access": "restricted",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-31405133",
+        "surv-pmid-35765020",
+        "repo-rt-demt"
+      ]
+    },
+    {
+      "id": "paper-pmid-38362125",
+      "type": "resource",
+      "name": "YOLOv8-ACU: improved YOLOv8-pose for facial acupoint detection",
+      "title_zh": "YOLOv8-ACU 怎样识别面部穴位",
+      "summary_zh": "团队用自建数据测试面部穴位检测。在 0.5 阈值下 mAP 为 97.5%，跨 0.5 至 0.95 阈值的均值为 76.9%。",
+      "tags": [
+        "acupuncture",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fnbot.2024.1355857",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38362125/",
+        "Europe PMC": "https://europepmc.org/article/MED/38362125",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867148/"
+      },
+      "doi": "10.3389/fnbot.2024.1355857",
+      "pmid": "38362125",
+      "paper_title": "YOLOv8-ACU: improved YOLOv8-pose for facial acupoint detection",
+      "authors": [
+        "Zijian Yuan",
+        "Pengwei Shao",
+        "Jinran Li",
+        "Yinuo Wang",
+        "Zixuan Zhu",
+        "Weijie Qiu",
+        "Buqun Chen",
+        "Yan Tang",
+        "Aiqing Han"
+      ],
+      "first_author": "Zijian Yuan",
+      "year": 2024,
+      "venue": "Front Neurorobot",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "18",
+      "article_number": "1355857",
+      "date": "2024.02.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-38730023",
+      "type": "resource",
+      "name": "A tree-based corpus annotated with Cyber-Syndrome, symptoms, and acupoints",
+      "title_zh": "CS-A 怎样标注症状、疾病与穴位之间的关系",
+      "summary_zh": "作者手工标注 448 份文本，整理症状、疾病与穴位之间的树状关系。三轮修订标注指南后，标注者一致性为 86.05%。",
+      "tags": [
+        "acupuncture",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41597-024-03321-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38730023/",
+        "Europe PMC": "https://europepmc.org/article/MED/38730023",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11087536/",
+        "项目": "https://github.com/Xiduoduosci/CS_A_corpus",
+        "数据": "https://doi.org/10.6084/m9.figshare.c.7030580.v1"
+      },
+      "doi": "10.1038/s41597-024-03321-0",
+      "pmid": "38730023",
+      "paper_title": "A tree-based corpus annotated with Cyber-Syndrome, symptoms, and acupoints",
+      "authors": [
+        "Wenxi Wang",
+        "Zhan Zhao",
+        "Huansheng Ning"
+      ],
+      "first_author": "Wenxi Wang",
+      "year": 2024,
+      "venue": "Sci Data",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "11",
+      "issue": "1",
+      "article_number": "482",
+      "date": "2024.05.10",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "repo-cs-a-corpus",
+        "ds-cs-a-acupoint-corpus"
+      ]
+    },
+    {
+      "id": "paper-pmid-40031811",
+      "type": "resource",
+      "name": "Acupuncture State Detection at Zusanli (ST-36) Based on Scalp EEG and Transformer",
+      "title_zh": "从脑电区分足三里的捻转与留针状态",
+      "summary_zh": "团队记录 28 名健康参与者的头皮脑电，利用 Transformer 同时提取局部和整体变化，区分不同针刺状态。",
+      "tags": [
+        "acupuncture",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/jbhi.2025.3540924",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40031811/",
+        "Europe PMC": "https://europepmc.org/article/MED/40031811"
+      },
+      "doi": "10.1109/jbhi.2025.3540924",
+      "pmid": "40031811",
+      "paper_title": "Acupuncture State Detection at Zusanli (ST-36) Based on Scalp EEG and Transformer",
+      "authors": [
+        "Wenhao Rao",
+        "Meiyan Xu",
+        "Haochen Wang",
+        "Weicheng Hua",
+        "Jiayang Guo",
+        "Yongheng Zhang",
+        "Haibin Zhu",
+        "Ziqiu Zhou",
+        "Jiawei Xiong",
+        "Jianbin Zhang",
+        "Yijie Pan",
+        "Peipei Gu",
+        "Duo Chen"
+      ],
+      "first_author": "Wenhao Rao",
+      "year": 2025,
+      "venue": "IEEE J Biomed Health Inform",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "29",
+      "issue": "6",
+      "pages": "4023-4034",
+      "date": "2025.06.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-38949930",
+        "paper-pmid-31502983"
+      ]
+    },
+    {
+      "id": "paper-pmid-31502983",
+      "type": "resource",
+      "name": "Modulation Effect of Acupuncture on Functional Brain Networks and Classification of Its Manipulation With EEG Signals",
+      "title_zh": "捻转和提插在脑电网络上有哪些差异",
+      "summary_zh": "研究比较健康人足三里两类手法下的脑电同步情况，把不同通道的相位关系转成网络特征，再用分类器区分手法。",
+      "tags": [
+        "acupuncture",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/tnsre.2019.2939655",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31502983/",
+        "Europe PMC": "https://europepmc.org/article/MED/31502983"
+      },
+      "doi": "10.1109/tnsre.2019.2939655",
+      "pmid": "31502983",
+      "paper_title": "Modulation Effect of Acupuncture on Functional Brain Networks and Classification of Its Manipulation With EEG Signals",
+      "authors": [
+        "Haitao Yu",
+        "Xiang Li",
+        "Xinyu Lei",
+        "Jiang Wang"
+      ],
+      "first_author": "Haitao Yu",
+      "year": 2019,
+      "venue": "IEEE Trans Neural Syst Rehabil Eng",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "27",
+      "issue": "10",
+      "pages": "1973-1984",
+      "date": "2019.09.05",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-chu2022-ai-cam-scoping",
+        "paper-pmid-40031811",
+        "paper-pmid-16445247",
+        "surv-pmid-35765020"
+      ]
+    },
+    {
+      "id": "paper-pmid-42785392",
+      "type": "resource",
+      "name": "Toward precision acupuncture for depression: EEG microstate biomarkers and explainable machine learning for TECAS response",
+      "title_zh": "用治疗前脑电微状态研究抑郁症患者的反应差异",
+      "summary_zh": "研究纳入 50 名首次发作且未用药的患者，分析基线脑电与临床特征，预测八周经皮颅耳穴电刺激后的反应。",
+      "tags": [
+        "acupuncture",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jad.2026.122550",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42785392/",
+        "Europe PMC": "https://europepmc.org/article/MED/42785392"
+      },
+      "doi": "10.1016/j.jad.2026.122550",
+      "pmid": "42785392",
+      "paper_title": "Toward precision acupuncture for depression: EEG microstate biomarkers and explainable machine learning for TECAS response",
+      "authors": [
+        "Yanan Zhao",
+        "Huaxin Pang",
+        "Yu Wang",
+        "Huayan Song",
+        "Xue Xiao",
+        "Wenzhong Wu",
+        "Yufeng Zhao",
+        "Shuai Zhang",
+        "Jiakai He",
+        "Jinling Zhang",
+        "Xiaobing Hou",
+        "Peijing Rong"
+      ],
+      "first_author": "Yanan Zhao",
+      "year": 2026,
+      "venue": "J Affect Disord",
+      "year_basis": "2026 年在线发表，2027 年卷期。",
+      "verified_at": "2026-12-27",
+      "volume": "416",
+      "article_number": "122550",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "date": "2026.09.24",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-37897838",
+      "type": "resource",
+      "name": "Predicting acupuncture efficacy for major depressive disorder using baseline clinical variables: A machine learning study",
+      "title_zh": "用五家中心的基线资料预测抑郁症针灸研究结局",
+      "summary_zh": "团队收集五家中心共 124 名患者的治疗前资料，比较逻辑回归、支持向量机、近邻、随机森林和 XGBoost。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jpsychires.2023.10.040",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37897838/",
+        "Europe PMC": "https://europepmc.org/article/MED/37897838"
+      },
+      "doi": "10.1016/j.jpsychires.2023.10.040",
+      "pmid": "37897838",
+      "paper_title": "Predicting acupuncture efficacy for major depressive disorder using baseline clinical variables: A machine learning study",
+      "authors": [
+        "Jiani Fu",
+        "Xiaowen Cai",
+        "Shengtao Huang",
+        "Xiaoke Qiu",
+        "Zheng Li",
+        "Houyuan Hong",
+        "Shanshan Qu",
+        "Yong Huang"
+      ],
+      "first_author": "Jiani Fu",
+      "year": 2023,
+      "venue": "J Psychiatr Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "168",
+      "pages": "64-70",
+      "date": "2023.10.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35273662"
+      ]
+    },
+    {
+      "id": "paper-pmid-35280515",
+      "type": "resource",
+      "name": "Predicting Prognostic Effects of Acupuncture for Depression Using the Electroencephalogram",
+      "title_zh": "用脑电节律特征研究抑郁症针刺后的变化",
+      "summary_zh": "研究从不同导联和节律中选择特征，比较线性与非线性模型如何区分随访结果。",
+      "tags": [
+        "acupuncture",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/1381683",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35280515/",
+        "Europe PMC": "https://europepmc.org/article/MED/35280515",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8906952/"
+      },
+      "doi": "10.1155/2022/1381683",
+      "pmid": "35280515",
+      "paper_title": "Predicting Prognostic Effects of Acupuncture for Depression Using the Electroencephalogram",
+      "authors": [
+        "Xiaomao Fan",
+        "Xingxian Huang",
+        "Yang Zhao",
+        "Lin Wang",
+        "Haibo Yu",
+        "Gansen Zhao"
+      ],
+      "first_author": "Xiaomao Fan",
+      "year": 2022,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2022",
+      "article_number": "1381683",
+      "date": "2022.03.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-35273662",
+      "type": "resource",
+      "name": "Predicting acupuncture efficacy for functional dyspepsia based on routine clinical features: a machine learning study in the framework of predictive, preventive, and personalized medicine",
+      "title_zh": "常规临床资料能否预测功能性消化不良的针灸研究结局",
+      "summary_zh": "研究汇集两项试验的 745 名患者，分别预测是否有反应、症状变化和生活质量变化。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s13167-022-00271-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35273662/",
+        "Europe PMC": "https://europepmc.org/article/MED/35273662",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8897529/"
+      },
+      "doi": "10.1007/s13167-022-00271-8",
+      "pmid": "35273662",
+      "paper_title": "Predicting acupuncture efficacy for functional dyspepsia based on routine clinical features: a machine learning study in the framework of predictive, preventive, and personalized medicine",
+      "authors": [
+        "Tao Yin",
+        "Hui Zheng",
+        "Tingting Ma",
+        "Xiaoping Tian",
+        "Jing Xu",
+        "Ying Li",
+        "Lei Lan",
+        "Mailan Liu",
+        "Ruirui Sun",
+        "Yong Tang",
+        "Fanrong Liang",
+        "Fang Zeng"
+      ],
+      "first_author": "Tao Yin",
+      "year": 2022,
+      "venue": "EPMA J",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "13",
+      "issue": "1",
+      "pages": "137-147",
+      "date": "2022.02.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37897838",
+        "paper-pmid-35965072",
+        "paper-pmid-36159564"
+      ]
+    },
+    {
+      "id": "paper-pmid-35965072",
+      "type": "resource",
+      "name": "Predicting acupuncture efficacy for functional dyspepsia based on functional brain network features: a machine learning study",
+      "title_zh": "用功能脑网络预测消化不良患者的症状变化",
+      "summary_zh": "研究纳入 100 名患者，把脑功能磁共振提取的网络特征用于预测是否有反应以及症状改善的幅度。",
+      "tags": [
+        "acupuncture",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/cercor/bhac288",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35965072/",
+        "Europe PMC": "https://europepmc.org/article/MED/35965072"
+      },
+      "doi": "10.1093/cercor/bhac288",
+      "pmid": "35965072",
+      "paper_title": "Predicting acupuncture efficacy for functional dyspepsia based on functional brain network features: a machine learning study",
+      "authors": [
+        "Tao Yin",
+        "Zhaoxuan He",
+        "Yuan Chen",
+        "Ruirui Sun",
+        "Shuai Yin",
+        "Jin Lu",
+        "Yue Yang",
+        "Xiaoyan Liu",
+        "Peihong Ma",
+        "Yuzhu Qu",
+        "Tingting Zhang",
+        "Xueling Suo",
+        "Du Lei",
+        "Qiyong Gong",
+        "Yong Tang",
+        "Fanrong Liang",
+        "Fang Zeng"
+      ],
+      "first_author": "Tao Yin",
+      "year": 2023,
+      "venue": "Cereb Cortex",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "33",
+      "issue": "7",
+      "pages": "3511-3522",
+      "date": "2023.03.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35273662",
+        "yu2020-pdm-acup-fc-predict",
+        "paper-pmid-39839881"
+      ]
+    },
+    {
+      "id": "paper-pmid-36159564",
+      "type": "resource",
+      "name": "Deqi Sensation to Predict Acupuncture Effect on Functional Dyspepsia: A Machine Learning Study",
+      "title_zh": "得气感受能否帮助预测功能性消化不良的研究结局",
+      "summary_zh": "研究回顾 90 名接受四周针刺的患者记录，比较得气信息对反应分类和症状变化预测的作用。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/4824575",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36159564/",
+        "Europe PMC": "https://europepmc.org/article/MED/36159564",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9492368/"
+      },
+      "doi": "10.1155/2022/4824575",
+      "pmid": "36159564",
+      "paper_title": "Deqi Sensation to Predict Acupuncture Effect on Functional Dyspepsia: A Machine Learning Study",
+      "authors": [
+        "Li Chen",
+        "Tao Yin",
+        "Zhaoxuan He",
+        "Yuan Chen",
+        "Ruirui Sun",
+        "Jin Lu",
+        "Peihong Ma",
+        "Fang Zeng"
+      ],
+      "first_author": "Li Chen",
+      "year": 2022,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2022",
+      "article_number": "4824575",
+      "date": "2022.09.14",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "yu2020-pdm-acup-fc-predict",
+        "paper-pmid-35273662"
+      ]
+    },
+    {
+      "id": "paper-pmid-41103514",
+      "type": "resource",
+      "name": "Machine learning predicts significant improvement in motor aphasia with tongue acupuncture",
+      "title_zh": "舌针与运动性失语研究中的结局预测",
+      "summary_zh": "研究回顾 2019 至 2023 年一家附属医院的 144 名患者记录，用临床参数分析哪些人的语言功能变化更明显。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fneur.2025.1554208",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41103514/",
+        "Europe PMC": "https://europepmc.org/article/MED/41103514",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12520874/"
+      },
+      "doi": "10.3389/fneur.2025.1554208",
+      "pmid": "41103514",
+      "paper_title": "Machine learning predicts significant improvement in motor aphasia with tongue acupuncture",
+      "authors": [
+        "Qixiu Wang",
+        "Guoce Zhan",
+        "Hongfei Zhou",
+        "Jun Liu"
+      ],
+      "first_author": "Qixiu Wang",
+      "year": 2025,
+      "venue": "Front Neurol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "16",
+      "article_number": "1554208",
+      "date": "2025.10.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-41393999",
+      "type": "resource",
+      "name": "Prediction of acupuncture efficacy in acute ischemic stroke constructing a clinical-radiomics multimodal model",
+      "title_zh": "临床与影像信息如何共同预测急性缺血性卒中研究结局",
+      "summary_zh": "作者回顾 186 名患者的资料，把临床变量和影像组学特征放在同一预测框架下。",
+      "tags": [
+        "acupuncture",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fneur.2025.1682842",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41393999/",
+        "Europe PMC": "https://europepmc.org/article/MED/41393999",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698441/"
+      },
+      "doi": "10.3389/fneur.2025.1682842",
+      "pmid": "41393999",
+      "paper_title": "Prediction of acupuncture efficacy in acute ischemic stroke constructing a clinical-radiomics multimodal model",
+      "authors": [
+        "Lijuan Zhao",
+        "Ziguang Huang",
+        "Baoying Zhao",
+        "Ran An",
+        "Yanyan Cheng"
+      ],
+      "first_author": "Lijuan Zhao",
+      "year": 2025,
+      "venue": "Front Neurol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "16",
+      "article_number": "1682842",
+      "date": "2025.11.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-39839881",
+      "type": "resource",
+      "name": "Prediction of clinical efficacy of acupuncture intervention on upper limb dysfunction after ischemic stroke based on machine learning: a study driven by DSA diagnostic reports data",
+      "title_zh": "两家医院卒中后上肢功能记录的预测研究",
+      "summary_zh": "研究收集 1,375 名缺血性卒中后上肢功能障碍患者的资料，分析针灸干预后的临床结局。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fneur.2024.1441886",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39839881/",
+        "Europe PMC": "https://europepmc.org/article/MED/39839881",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747147/"
+      },
+      "doi": "10.3389/fneur.2024.1441886",
+      "pmid": "39839881",
+      "paper_title": "Prediction of clinical efficacy of acupuncture intervention on upper limb dysfunction after ischemic stroke based on machine learning: a study driven by DSA diagnostic reports data",
+      "authors": [
+        "Yaning Liu",
+        "Yuqi Tang",
+        "Zechen Li",
+        "Pei Yu",
+        "Jing Yuan",
+        "Lichuan Zeng",
+        "Can Wang",
+        "Su Li",
+        "Ling Zhao"
+      ],
+      "first_author": "Yaning Liu",
+      "year": 2024,
+      "venue": "Front Neurol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "15",
+      "article_number": "1441886",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35965072"
+      ]
+    },
+    {
+      "id": "paper-pmid-39522040",
+      "type": "resource",
+      "name": "Clinical efficacy of DSA-based features in predicting outcomes of acupuncture intervention on upper limb dysfunction following ischemic stroke",
+      "title_zh": "血管造影信息与卒中后上肢功能变化",
+      "summary_zh": "作者分析两家医院 735 名患者的病历和数字减影血管造影资料，研究血管特征与随访结局的关系。",
+      "tags": [
+        "acupuncture",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-024-01026-5",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39522040/",
+        "Europe PMC": "https://europepmc.org/article/MED/39522040",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11550517/"
+      },
+      "doi": "10.1186/s13020-024-01026-5",
+      "pmid": "39522040",
+      "paper_title": "Clinical efficacy of DSA-based features in predicting outcomes of acupuncture intervention on upper limb dysfunction following ischemic stroke",
+      "authors": [
+        "Yuqi Tang",
+        "Sixian Hu",
+        "Yipeng Xu",
+        "Linjia Wang",
+        "Yu Fang",
+        "Pei Yu",
+        "Yaning Liu",
+        "Jiangwei Shi",
+        "Junwen Guan",
+        "Ling Zhao"
+      ],
+      "first_author": "Yuqi Tang",
+      "year": 2024,
+      "venue": "Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "19",
+      "issue": "1",
+      "article_number": "155",
+      "date": "2024.11.09",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-40229148",
+      "type": "resource",
+      "name": "[Population screening for acupuncture treatment of neck pain: a machine learning study]",
+      "title_zh": "颈痛研究如何用压痛与脑网络资料区分参与者",
+      "summary_zh": "研究纳入 80 名颈痛患者，结合压痛点检查与机器学习分析，探讨哪些特征与治疗反应有关。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20240731-k0006",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40229148/",
+        "Europe PMC": "https://europepmc.org/article/MED/40229148"
+      },
+      "doi": "10.13703/j.0255-2930.20240731-k0006",
+      "pmid": "40229148",
+      "paper_title": "[Population screening for acupuncture treatment of neck pain: a machine learning study]",
+      "authors": [
+        "Zhen Gao",
+        "Mengjie Cui",
+        "Haijun Wang",
+        "Cheng Xu",
+        "Nixuan Gu",
+        "Laixi Ji"
+      ],
+      "first_author": "Zhen Gao",
+      "year": 2025,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "45",
+      "issue": "4",
+      "pages": "405-412",
+      "date": "2025.01.06",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-43162200",
+      "type": "resource",
+      "name": "[Construction of a clinical efficacy prediction model based on machine learning for eye acupuncture in treatment of post-stroke cognitive impairment]",
+      "title_zh": "眼针研究怎样定义卒中后认知功能变化",
+      "summary_zh": "作者回顾 577 份患者记录，比较不同机器学习方法对认知功能改善的预测。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20260309-0005",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43162200/",
+        "Europe PMC": "https://europepmc.org/article/MED/43162200"
+      },
+      "doi": "10.13703/j.0255-2930.20260309-0005",
+      "pmid": "43162200",
+      "paper_title": "[Construction of a clinical efficacy prediction model based on machine learning for eye acupuncture in treatment of post-stroke cognitive impairment]",
+      "authors": [
+        "Xueting Wang",
+        "Pengqin Wang",
+        "Siyuan Ding"
+      ],
+      "first_author": "Xueting Wang",
+      "year": 2026,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "46",
+      "issue": "12",
+      "pages": "1951-1964",
+      "date": "2026.10.16",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-42116769",
+      "type": "resource",
+      "name": "[Construction of a prognostic assessment model of acupuncture intervention for lumbar disc herniation based on interpretable machine learning algorithms]",
+      "title_zh": "腰椎间盘突出症研究中的可解释预测模型",
+      "summary_zh": "研究对 478 名患者的回顾性资料作特征筛选，建立针灸干预后的预后评估模型。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20250510-k0001",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42116769/",
+        "Europe PMC": "https://europepmc.org/article/MED/42116769"
+      },
+      "doi": "10.13703/j.0255-2930.20250510-k0001",
+      "pmid": "42116769",
+      "paper_title": "[Construction of a prognostic assessment model of acupuncture intervention for lumbar disc herniation based on interpretable machine learning algorithms]",
+      "authors": [
+        "Zhe Wang",
+        "Yike Ning",
+        "Huafeng Cui",
+        "Xingyu Liu",
+        "Ruixin Ding",
+        "Guoliang Jiang",
+        "Chunyue Sheng",
+        "Jing Han"
+      ],
+      "first_author": "Zhe Wang",
+      "year": 2026,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "46",
+      "issue": "5",
+      "pages": "678-686",
+      "date": "2026.03.26",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-42116768",
+      "type": "resource",
+      "name": "[Efficacy prediction of acupuncture and moxibustion combined with conventional treatment for PCOS-IR based on real-world data: machine learning and interpretability analysis]",
+      "title_zh": "两组真实世界记录如何验证联合治疗的预测模型",
+      "summary_zh": "研究用 284 例训练、132 例验证，分析多囊卵巢综合征合并胰岛素抵抗患者在联合治疗后的变化。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20250530-k0003",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42116768/",
+        "Europe PMC": "https://europepmc.org/article/MED/42116768"
+      },
+      "doi": "10.13703/j.0255-2930.20250530-k0003",
+      "pmid": "42116768",
+      "paper_title": "[Efficacy prediction of acupuncture and moxibustion combined with conventional treatment for PCOS-IR based on real-world data: machine learning and interpretability analysis]",
+      "authors": [
+        "Benjie Guo",
+        "Jiahao Sun",
+        "Yan Yang",
+        "Zhuolin Chen",
+        "Li Li",
+        "Jing Guo",
+        "Jianhua Sun",
+        "Lixia Pei"
+      ],
+      "first_author": "Benjie Guo",
+      "year": 2026,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "46",
+      "issue": "5",
+      "pages": "669-677",
+      "date": "2026.02.02",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-43042866",
+      "type": "resource",
+      "name": "Candidate Magnetic Resonance Imaging Biomarkers of Language Recovery in Post-Stroke Aphasia: A Framework for Future Acupuncture-Response Prediction",
+      "title_zh": "卒中后语言恢复研究有哪些候选磁共振指标",
+      "summary_zh": "文章梳理结构、弥散和功能磁共振资料，提出怎样研究语言恢复及康复反应的个体差异。",
+      "tags": [
+        "acupuncture",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3791/73435",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43042866/",
+        "Europe PMC": "https://europepmc.org/article/MED/43042866"
+      },
+      "doi": "10.3791/73435",
+      "pmid": "43042866",
+      "paper_title": "Candidate Magnetic Resonance Imaging Biomarkers of Language Recovery in Post-Stroke Aphasia: A Framework for Future Acupuncture-Response Prediction",
+      "authors": [
+        "Mengxuan Lin",
+        "Feng Tao",
+        "MinMin Wu",
+        "Siyi Jiang",
+        "Haotian Wu",
+        "Shangkun Si",
+        "Yanlong Xie",
+        "Shizhe Deng",
+        "Zhihong Meng"
+      ],
+      "first_author": "Mengxuan Lin",
+      "year": 2026,
+      "venue": "J Vis Exp",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "issue": "237",
+      "date": "2026.11.10",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "document_type": "Research overview",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-40229150",
+      "type": "resource",
+      "name": "[Current status and outlooks of acupuncture research driven by machine learning]",
+      "title_zh": "机器学习怎样用于针灸处方研究与结局预测",
+      "summary_zh": "中文文章回顾处方分析与个体化预测的研究路径，关注资料质量不一致和模型应用条件。",
+      "tags": [
+        "acupuncture",
+        "overview"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20240809-k0002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40229150/",
+        "Europe PMC": "https://europepmc.org/article/MED/40229150"
+      },
+      "doi": "10.13703/j.0255-2930.20240809-k0002",
+      "pmid": "40229150",
+      "paper_title": "[Current status and outlooks of acupuncture research driven by machine learning]",
+      "authors": [
+        "Sixian Wu",
+        "Linna Wu",
+        "Yi Hu",
+        "Zhijie Xu",
+        "Fan Xu",
+        "Hanbo Yu",
+        "Guiping Li"
+      ],
+      "first_author": "Sixian Wu",
+      "year": 2025,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "45",
+      "issue": "4",
+      "pages": "421-427",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "document_type": "Research overview",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-39559704",
+      "type": "resource",
+      "name": "Application of tongue image characteristics and oral-gut microbiota in predicting pre-diabetes and type 2 diabetes with machine learning",
+      "title_zh": "把舌照与口腔、肠道微生物资料配对分析",
+      "summary_zh": "研究比较 30 名糖尿病前期参与者、37 名 2 型糖尿病患者与 28 名健康对照的舌照和微生物资料。",
+      "tags": [
+        "tongue",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fcimb.2024.1477638",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39559704/",
+        "Europe PMC": "https://europepmc.org/article/MED/39559704",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11570591/"
+      },
+      "doi": "10.3389/fcimb.2024.1477638",
+      "pmid": "39559704",
+      "paper_title": "Application of tongue image characteristics and oral-gut microbiota in predicting pre-diabetes and type 2 diabetes with machine learning",
+      "authors": [
+        "Jialin Deng",
+        "Shixuan Dai",
+        "Shi Liu",
+        "Liping Tu",
+        "Ji Cui",
+        "Xiaojuan Hu",
+        "Xipeng Qiu",
+        "Tao Jiang",
+        "Jiatuo Xu"
+      ],
+      "first_author": "Jialin Deng",
+      "year": 2024,
+      "venue": "Front Cell Infect Microbiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "14",
+      "article_number": "1477638",
+      "date": "2024.11.04",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-41377689",
+        "paper-pmid-42827747",
+        "paper-pmid-23226834",
+        "paper-pmid-33952228",
+        "hist-2022-deep-learning-multi-label-to",
+        "paper-pmid-33647600",
+        "paper-pmid-35986968",
+        "paper-pmid-39262664",
+        "paper-pmid-38914599"
+      ]
+    },
+    {
+      "id": "paper-pmid-36388160",
+      "type": "resource",
+      "name": "Machine Learning-Based Technique for the Severity Classification of Sublingual Varices according to Traditional Chinese Medicine",
+      "title_zh": "用图像区分舌下静脉曲张程度",
+      "summary_zh": "作者采用 Ridge-CNN 对舌下静脉曲张分级，在研究数据上报告最高 87.5% 的准确率。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/3545712",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36388160/",
+        "Europe PMC": "https://europepmc.org/article/MED/36388160",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9663216/"
+      },
+      "doi": "10.1155/2022/3545712",
+      "pmid": "36388160",
+      "paper_title": "Machine Learning-Based Technique for the Severity Classification of Sublingual Varices according to Traditional Chinese Medicine",
+      "authors": [
+        "Ping-Hsun Lu",
+        "Chih-Chi Chiang",
+        "Wei-Hsuan Yu",
+        "Min-Chien Yu",
+        "Feng-Nan Hwang"
+      ],
+      "first_author": "Ping-Hsun Lu",
+      "year": 2022,
+      "venue": "Comput Math Methods Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2022",
+      "article_number": "3545712",
+      "date": "2022.11.07",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-pmid-38715181",
+        "paper-pmid-22924055",
+        "paper-pmid-32702810",
+        "paper-pmid-29480863",
+        "paper-pmid-17920813",
+        "paper-pmid-29307471"
+      ]
+    },
+    {
+      "id": "paper-pmid-39492959",
+      "type": "resource",
+      "name": "The Relationship Between Computerized Face and Tongue Image Segmentation and Metabolic Parameters in Patients with Type 2 Diabetes Based on Machine Learning",
+      "title_zh": "面部和舌部图像与代谢指标有哪些关联",
+      "summary_zh": "研究收集上海一家医院 269 名 2 型糖尿病患者的资料，从分割后的面部与舌部图像提取特征，再与代谢指标对照。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/dmso.s491897",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39492959/",
+        "Europe PMC": "https://europepmc.org/article/MED/39492959",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11531271/"
+      },
+      "doi": "10.2147/dmso.s491897",
+      "pmid": "39492959",
+      "paper_title": "The Relationship Between Computerized Face and Tongue Image Segmentation and Metabolic Parameters in Patients with Type 2 Diabetes Based on Machine Learning",
+      "authors": [
+        "Song Wen",
+        "Yanyan Li",
+        "Chenglin Xu",
+        "Jianlan Jin",
+        "Zhimin Xu",
+        "Yue Yuan",
+        "Lijiao Chen",
+        "Yishu Ren",
+        "Min Gong",
+        "Congcong Wang",
+        "Meiyuan Dong",
+        "Yingfan Zhou",
+        "Xinlu Yuan",
+        "Fufeng Li",
+        "Ligang Zhou"
+      ],
+      "first_author": "Song Wen",
+      "year": 2024,
+      "venue": "Diabetes Metab Syndr Obes",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "17",
+      "pages": "4049-4068",
+      "date": "2024.10.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35986968",
+        "paper-pmid-24507094",
+        "face-complexion-quant",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "paper-pmid-38914599",
+        "surv-tian2024"
+      ]
+    },
+    {
+      "id": "paper-pmid-40045358",
+      "type": "resource",
+      "name": "Prediction of herbal compatibility for colorectal adenoma treatment based on graph neural networks",
+      "title_zh": "用图神经网络研究结直肠腺瘤处方中的药物搭配",
+      "summary_zh": "研究把专家处方中的药物关系建成异构图，比较模型预测的配伍强度与出现概率。",
+      "tags": [
+        "graph",
+        "herbs"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-025-01082-5",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40045358/",
+        "Europe PMC": "https://europepmc.org/article/MED/40045358",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11881240/"
+      },
+      "doi": "10.1186/s13020-025-01082-5",
+      "pmid": "40045358",
+      "paper_title": "Prediction of herbal compatibility for colorectal adenoma treatment based on graph neural networks",
+      "authors": [
+        "Limei Gu",
+        "Yinuo Ma",
+        "Shunji Liu",
+        "Qinchang Zhang",
+        "Qiang Zhang",
+        "Ping Ma",
+        "Dongfang Huang",
+        "Haibo Cheng",
+        "Yang Sun",
+        "Tingsheng Ling"
+      ],
+      "first_author": "Limei Gu",
+      "year": 2025,
+      "venue": "Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "20",
+      "issue": "1",
+      "article_number": "31",
+      "date": "2025.03.05",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "surv-pmid-38197310",
+        "mgcn-jep",
+        "paper-pmid-34481072",
+        "paper-pmid-39261848",
+        "hist-2014-tcmsp"
+      ]
+    },
+    {
+      "id": "paper-pmid-39261848",
+      "type": "resource",
+      "name": "Calculating the similarity between prescriptions to find their new indications based on graph neural network",
+      "title_zh": "怎样用含麻黄处方比较方剂相似性",
+      "summary_zh": "研究以 20 首目标处方为参照，与另外 67 首含麻黄处方比较，考察图模型怎样表示方剂之间的相似程度。",
+      "tags": [
+        "graph",
+        "herbs"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-024-00994-y",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39261848/",
+        "Europe PMC": "https://europepmc.org/article/MED/39261848",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11391787/"
+      },
+      "doi": "10.1186/s13020-024-00994-y",
+      "pmid": "39261848",
+      "paper_title": "Calculating the similarity between prescriptions to find their new indications based on graph neural network",
+      "authors": [
+        "Xingxing Han",
+        "Xiaoxia Xie",
+        "Ranran Zhao",
+        "Yu Li",
+        "Pengzhen Ma",
+        "Huan Li",
+        "Fengming Chen",
+        "Yufeng Zhao",
+        "Zhishu Tang"
+      ],
+      "first_author": "Xingxing Han",
+      "year": 2024,
+      "venue": "Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "19",
+      "issue": "1",
+      "article_number": "124",
+      "date": "2024.09.11",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-40045358",
+        "surv-pmid-38197310",
+        "paper-pmid-38471316",
+        "surv-pmid-37245871"
+      ]
+    },
+    {
+      "id": "paper-pmid-33363710",
+      "type": "resource",
+      "name": "FangNet: Mining herb hidden knowledge from TCM clinical effective formulas using structure network algorithm",
+      "title_zh": "FangNet 怎样从处方中整理症状和药物关系",
+      "summary_zh": "FangNet 将输入词语与 1,717 个症状和 618 味药的标准词表匹配，再用网络结构分析处方中隐含的联系。",
+      "tags": [
+        "graph",
+        "herbs"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.csbj.2020.11.036",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33363710/",
+        "Europe PMC": "https://europepmc.org/article/MED/33363710",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7753081/"
+      },
+      "doi": "10.1016/j.csbj.2020.11.036",
+      "pmid": "33363710",
+      "paper_title": "FangNet: Mining herb hidden knowledge from TCM clinical effective formulas using structure network algorithm",
+      "authors": [
+        "Dechao Bu",
+        "Yan Xia",
+        "JiaYuan Zhang",
+        "Wanchen Cao",
+        "Peipei Huo",
+        "Zhihao Wang",
+        "Zihao He",
+        "Linyi Ding",
+        "Yang Wu",
+        "Shan Zhang",
+        "Kai Gao",
+        "He Yu",
+        "Tiegang Liu",
+        "Xia Ding",
+        "Xiaohong Gu",
+        "Yi Zhao"
+      ],
+      "first_author": "Dechao Bu",
+      "year": 2021,
+      "venue": "Comput Struct Biotechnol J",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "19",
+      "pages": "62-71",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "hist-2019-etcm",
+        "paper-pmid-30380087",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "paper-pmid-33264402",
+        "paper-pmid-34481072",
+        "hist-2010-herb-network"
+      ]
+    },
+    {
+      "id": "paper-pmid-36006844",
+      "type": "resource",
+      "name": "CPMCP: a database of Chinese patent medicine and compound prescription",
+      "title_zh": "CPMCP 怎样连接中成药与传统方剂",
+      "summary_zh": "数据库把中成药与传统复方的组成、适应证和禁忌信息整理到同一结构，便于按方剂或成分查找。",
+      "tags": [
+        "database",
+        "herbs"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/database/baac073",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36006844/",
+        "Europe PMC": "https://europepmc.org/article/MED/36006844",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408024/"
+      },
+      "doi": "10.1093/database/baac073",
+      "pmid": "36006844",
+      "paper_title": "CPMCP: a database of Chinese patent medicine and compound prescription",
+      "authors": [
+        "Chang Sun",
+        "Jipeng Huang",
+        "Rong Tang",
+        "Minglei Li",
+        "Haili Yuan",
+        "Yuxiang Wang",
+        "Jin-Mao Wei",
+        "Jian Liu"
+      ],
+      "first_author": "Chang Sun",
+      "year": 2022,
+      "venue": "Database (Oxford)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2022",
+      "article_number": "baac073",
+      "date": "2022.08.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "hist-2019-etcm",
+        "hist-2013-tcmid",
+        "paper-pmid-34986599",
+        "paper-pmid-30380087",
+        "paper-pmid-33264402",
+        "hist-2014-tcmsp",
+        "paper-pmid-17088869"
+      ]
+    },
+    {
+      "id": "paper-pmid-30826421",
+      "type": "resource",
+      "name": "TCM-ADMEpred: A novel strategy for poly-pharmacokinetics prediction of traditional Chinese medicine based on single constituent pharmacokinetics, structural similarity, and mathematical modeling",
+      "title_zh": "TCM-ADMEpred 如何研究复方多成分的药代变化",
+      "summary_zh": "团队以元胡止痛方为例，比较模型预测的主要成分在大鼠血浆中的药代特征与实测结果。",
+      "tags": [
+        "herbs",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2018.07.008",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30826421/",
+        "Europe PMC": "https://europepmc.org/article/MED/30826421"
+      },
+      "doi": "10.1016/j.jep.2018.07.008",
+      "pmid": "30826421",
+      "paper_title": "TCM-ADMEpred: A novel strategy for poly-pharmacokinetics prediction of traditional Chinese medicine based on single constituent pharmacokinetics, structural similarity, and mathematical modeling",
+      "authors": [
+        "Ping Wang",
+        "Ke Li",
+        "Ye Tao",
+        "Defeng Li",
+        "Yi Zhang",
+        "Haiyu Xu",
+        "Hongjun Yang"
+      ],
+      "first_author": "Ping Wang",
+      "year": 2019,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "236",
+      "pages": "277-287",
+      "date": "2019.02.28",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-38316222",
+      "type": "resource",
+      "name": "TIRPnet: Risk prediction of traditional Chinese medicine ingredients based on a deep neural network",
+      "title_zh": "TIRPnet 如何用不良反应报告研究中药成分风险",
+      "summary_zh": "团队利用江苏的不良反应自发报告资料，研究深度神经网络如何给可能关联的中药成分排序。",
+      "tags": [
+        "herbs",
+        "safety"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2024.117860",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38316222/",
+        "Europe PMC": "https://europepmc.org/article/MED/38316222"
+      },
+      "doi": "10.1016/j.jep.2024.117860",
+      "pmid": "38316222",
+      "paper_title": "TIRPnet: Risk prediction of traditional Chinese medicine ingredients based on a deep neural network",
+      "authors": [
+        "Jianxiang Wei",
+        "Jimin Dai",
+        "Yuehong Sun",
+        "Zhe Meng",
+        "Hengyuan Ma",
+        "Yujin Zhou"
+      ],
+      "first_author": "Jianxiang Wei",
+      "year": 2024,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "325",
+      "article_number": "117860",
+      "date": "2024.02.03",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-39721810",
+      "type": "resource",
+      "name": "A machine learning model for predicting abnormal liver function induced by a Chinese herbal medicine preparation (Zhengqing Fengtongning) in patients with rheumatoid arthritis based on real-world study",
+      "title_zh": "中药相关肝功能异常预测模型如何验证",
+      "summary_zh": "多中心回顾性研究纳入 1,913 名患者，根据丙氨酸转氨酶水平定义结局，比较十种机器学习方法。",
+      "tags": [
+        "herbs",
+        "safety"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.joim.2024.12.001",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39721810/",
+        "Europe PMC": "https://europepmc.org/article/MED/39721810"
+      },
+      "doi": "10.1016/j.joim.2024.12.001",
+      "pmid": "39721810",
+      "paper_title": "A machine learning model for predicting abnormal liver function induced by a Chinese herbal medicine preparation (Zhengqing Fengtongning) in patients with rheumatoid arthritis based on real-world study",
+      "authors": [
+        "Ze Yu",
+        "Fang Kou",
+        "Ya Gao",
+        "Fei Gao",
+        "Chun-Ming Lyu",
+        "Hai Wei"
+      ],
+      "first_author": "Ze Yu",
+      "year": 2025,
+      "venue": "J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "23",
+      "issue": "1",
+      "pages": "25-35",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-34880839",
+      "type": "resource",
+      "name": "Antibacterial Activity Prediction Model of Traditional Chinese Medicine Based on Combined Data-Driven Approach and Machine Learning Algorithm: Constructed and Validated",
+      "title_zh": "用不同来源的中药记录预测抗菌活性",
+      "summary_zh": "研究汇集 904 种中药的 28,786 条记录，结合多类信息建模。记录条数与药材种类分别统计。",
+      "tags": [
+        "herbs",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmicb.2021.763498",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34880839/",
+        "Europe PMC": "https://europepmc.org/article/MED/34880839",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8645695/"
+      },
+      "doi": "10.3389/fmicb.2021.763498",
+      "pmid": "34880839",
+      "paper_title": "Antibacterial Activity Prediction Model of Traditional Chinese Medicine Based on Combined Data-Driven Approach and Machine Learning Algorithm: Constructed and Validated",
+      "authors": [
+        "Jin-Tong Li",
+        "Ya-Wen Wei",
+        "Meng-Yu Wang",
+        "Chun-Xiao Yan",
+        "Xia Ren",
+        "Xian-Jun Fu"
+      ],
+      "first_author": "Jin-Tong Li",
+      "year": 2021,
+      "venue": "Front Microbiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "12",
+      "article_number": "763498",
+      "date": "2021.11.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "wang2019-meridian-ml",
+        "paper-pmid-34756217"
+      ]
+    },
+    {
+      "id": "paper-pmid-27783322",
+      "type": "resource",
+      "name": "Classifying syndromes in Chinese medicine using multi-label learning algorithm with relevant features for each label",
+      "title_zh": "一个人有多个证候时怎样评价分类模型",
+      "summary_zh": "研究纳入 835 名冠心病患者，汇集四类诊断资料，用多标签学习处理同一人可能对应多个证候的情况。",
+      "tags": [
+        "syndrome",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11655-016-2264-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27783322/",
+        "Europe PMC": "https://europepmc.org/article/MED/27783322"
+      },
+      "doi": "10.1007/s11655-016-2264-0",
+      "pmid": "27783322",
+      "paper_title": "Classifying syndromes in Chinese medicine using multi-label learning algorithm with relevant features for each label",
+      "authors": [
+        "Jin Xu",
+        "Zhao-Xia Xu",
+        "Ping Lu",
+        "Rui Guo",
+        "Hai-Xia Yan",
+        "Wen-Jie Xu",
+        "Yi-Qin Wang",
+        "Chun-Ming Xia"
+      ],
+      "first_author": "Jin Xu",
+      "year": 2016,
+      "venue": "Chin J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "22",
+      "issue": "11",
+      "pages": "867-871",
+      "date": "2016.10.26",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-chu2022-ai-cam-scoping"
+      ]
+    },
+    {
+      "id": "paper-pmid-32481403",
+      "type": "resource",
+      "name": "Study on intelligent syndrome differentiation neural network model of stomachache in traditional Chinese medicine based on the real world",
+      "title_zh": "胃脘痛辨证如何从症状记录建立神经网络",
+      "summary_zh": "研究用反向传播神经网络学习症状与证候之间的对应关系，讨论胃脘痛辨证资料的结构化方法。",
+      "tags": [
+        "syndrome",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/md.0000000000020316",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32481403/",
+        "Europe PMC": "https://europepmc.org/article/MED/32481403",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12245279/"
+      },
+      "doi": "10.1097/md.0000000000020316",
+      "pmid": "32481403",
+      "paper_title": "Study on intelligent syndrome differentiation neural network model of stomachache in traditional Chinese medicine based on the real world",
+      "authors": [
+        "Hua Ye",
+        "Yuan Gao",
+        "Ye Zhang",
+        "Yue Cao",
+        "Liang Zhao",
+        "Li Wen",
+        "Chuanbiao Wen"
+      ],
+      "first_author": "Hua Ye",
+      "year": 2020,
+      "venue": "Medicine (Baltimore)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "99",
+      "issue": "22",
+      "article_number": "e20316",
+      "date": "2020.05.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "lip-color-svm"
+      ]
+    },
+    {
+      "id": "paper-pmid-15974487",
+      "type": "resource",
+      "name": "A computer method for validating traditional Chinese medicine herbal prescriptions",
+      "title_zh": "早期方剂识别研究怎样构造分类问题",
+      "summary_zh": "这篇 2005 年的研究用支持向量机学习复方的组成特征，探索怎样区分已知方剂和对照组合。",
+      "tags": [
+        "herbs",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1142/s0192415x05002825",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/15974487/",
+        "Europe PMC": "https://europepmc.org/article/MED/15974487"
+      },
+      "doi": "10.1142/s0192415x05002825",
+      "pmid": "15974487",
+      "paper_title": "A computer method for validating traditional Chinese medicine herbal prescriptions",
+      "authors": [
+        "J F Wang",
+        "C Z Cai",
+        "C Y Kong",
+        "Z W Cao",
+        "Y Z Chen"
+      ],
+      "first_author": "J F Wang",
+      "year": 2005,
+      "venue": "Am J Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "33",
+      "issue": "2",
+      "pages": "281-297",
+      "date": "2005.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
+        "paper-pmid-17088869"
+      ]
+    },
+    {
+      "id": "paper-pmid-33713150",
+      "type": "resource",
+      "name": "Prediction of oral hepatotoxic dose of natural products derived from traditional Chinese medicines based on SVM classifier and PBPK modeling",
+      "title_zh": "天然成分肝毒性模型怎样连接分类和药代预测",
+      "summary_zh": "研究把支持向量机与生理药代模型组合，估计 17 种天然成分的相关血浆浓度，分析不同建模步骤带来的差异。",
+      "tags": [
+        "herbs",
+        "safety"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s00204-021-03023-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33713150/",
+        "Europe PMC": "https://europepmc.org/article/MED/33713150"
+      },
+      "doi": "10.1007/s00204-021-03023-1",
+      "pmid": "33713150",
+      "paper_title": "Prediction of oral hepatotoxic dose of natural products derived from traditional Chinese medicines based on SVM classifier and PBPK modeling",
+      "authors": [
+        "Size Li",
+        "Yiqun Yu",
+        "Xiaolan Bian",
+        "Li Yao",
+        "Min Li",
+        "Yan-Ru Lou",
+        "Jing Yuan",
+        "Hai-Shu Lin",
+        "Lucy Liu",
+        "Bing Han",
+        "Xiaoqiang Xiang"
+      ],
+      "first_author": "Size Li",
+      "year": 2021,
+      "venue": "Arch Toxicol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "95",
+      "issue": "5",
+      "pages": "1683-1701",
+      "date": "2021.03.13",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-37928471",
+      "type": "resource",
+      "name": "Application of machine learning models in predicting insomnia severity: an integrative approach with constitution of traditional Chinese medicine",
+      "title_zh": "怎样用中西医记录区分失眠严重程度",
+      "summary_zh": "研究分析上海一家中西医结合医院 165 名患者的资料，比较不同分类模型对失眠严重程度的判断。",
+      "tags": [
+        "syndrome",
+        "classification"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2023.1292761",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37928471/",
+        "Europe PMC": "https://europepmc.org/article/MED/37928471",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10625410/"
+      },
+      "doi": "10.3389/fmed.2023.1292761",
+      "pmid": "37928471",
+      "paper_title": "Application of machine learning models in predicting insomnia severity: an integrative approach with constitution of traditional Chinese medicine",
+      "authors": [
+        "Shenguang Li",
+        "Po Zhu",
+        "Guoying Cai",
+        "Jing Li",
+        "Tao Huang",
+        "Wenchao Tang"
+      ],
+      "first_author": "Shenguang Li",
+      "year": 2023,
+      "venue": "Front Med (Lausanne)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "10",
+      "article_number": "1292761",
+      "date": "2023.10.19",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-chu2020"
+      ]
+    },
+    {
+      "id": "paper-pmid-42839940",
+      "type": "resource",
+      "name": "Data mining of acupoint selection and combination patterns for dysphagia with sialorrhea: a literature-based study",
+      "title_zh": "从吞咽困难伴流涎的论文整理选穴规律",
+      "summary_zh": "研究检索八个数据库，提取 124 张处方，涉及 179 个不同穴位，共记录 1,070 次穴位使用。",
+      "tags": [
+        "acupuncture",
+        "mining"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fneur.2026.1849484",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42839940/",
+        "Europe PMC": "https://europepmc.org/article/MED/42839940",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13638387/"
+      },
+      "doi": "10.3389/fneur.2026.1849484",
+      "pmid": "42839940",
+      "paper_title": "Data mining of acupoint selection and combination patterns for dysphagia with sialorrhea: a literature-based study",
+      "authors": [
+        "Haihan Zhang",
+        "Yizhou Liu",
+        "Shikay Loong",
+        "Shangyu Wei",
+        "Yuze Wang",
+        "Wei Li",
+        "Yu Feng",
+        "Weidong Pan"
+      ],
+      "first_author": "Haihan Zhang",
+      "year": 2026,
+      "venue": "Front Neurol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "17",
+      "article_number": "1849484",
+      "date": "2026.09.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-41924736",
+      "type": "resource",
+      "name": "Common auricular acupoint patterns for postoperative recovery across laparoscopic surgeries: a data mining-based systematic analysis",
+      "title_zh": "腹腔镜术后研究中常见的耳穴组合",
+      "summary_zh": "研究汇总 118 篇文章，从中整理出 28 类耳穴和 632 次使用记录，并分析常见组合。",
+      "tags": [
+        "acupuncture",
+        "mining"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2026.1708106",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41924736/",
+        "Europe PMC": "https://europepmc.org/article/MED/41924736",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13037055/"
+      },
+      "doi": "10.3389/fmed.2026.1708106",
+      "pmid": "41924736",
+      "paper_title": "Common auricular acupoint patterns for postoperative recovery across laparoscopic surgeries: a data mining-based systematic analysis",
+      "authors": [
+        "Guozhi Liu",
+        "Wenxin Wu",
+        "Guanglin Sang",
+        "Jiuli Li",
+        "Chang Liu",
+        "Yingqi She",
+        "Yixuan Ou",
+        "Huibing Chen"
+      ],
+      "first_author": "Guozhi Liu",
+      "year": 2026,
+      "venue": "Front Med (Lausanne)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "13",
+      "article_number": "1708106",
+      "date": "2026.03.17",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-41938221",
+      "type": "resource",
+      "name": "Data Mining of Acupuncture Prescriptions for Lateral Epicondylitis: A Literature-Based Analysis of Acupoint Patterns and Parameters",
+      "title_zh": "网球肘针灸研究怎样整理处方与操作参数",
+      "summary_zh": "作者检索八个数据库，收录 42 篇符合条件的文章，分别统计选穴和研究中的操作参数。",
+      "tags": [
+        "acupuncture",
+        "mining"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/jpr.s583466",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41938221/",
+        "Europe PMC": "https://europepmc.org/article/MED/41938221",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13050256/"
+      },
+      "doi": "10.2147/jpr.s583466",
+      "pmid": "41938221",
+      "paper_title": "Data Mining of Acupuncture Prescriptions for Lateral Epicondylitis: A Literature-Based Analysis of Acupoint Patterns and Parameters",
+      "authors": [
+        "Yunyun Xu",
+        "Meilan Chen",
+        "Yiqi Dong",
+        "Fangjun Wang",
+        "Qingzhong Lai",
+        "Yang Ye",
+        "Jiayuan Huang",
+        "Yuanhong Xu",
+        "Meng Shi",
+        "Qiang Zhan"
+      ],
+      "first_author": "Yunyun Xu",
+      "year": 2026,
+      "venue": "J Pain Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "19",
+      "article_number": "583466",
+      "date": "2026.03.31",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-40547391",
+      "type": "resource",
+      "name": "Analysis of Acupoint Selection and Combination for Gouty Arthritis Treated with Moxibustion Based on Data Mining",
+      "title_zh": "痛风性关节炎艾灸研究中怎样统计配穴",
+      "summary_zh": "研究整理 64 项试验的 116 组处方，涉及 99 个穴位，分析这些穴位在文献中怎样组合。",
+      "tags": [
+        "acupuncture",
+        "mining"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acu.2023.0122",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40547391/",
+        "Europe PMC": "https://europepmc.org/article/MED/40547391",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179378/"
+      },
+      "doi": "10.1089/acu.2023.0122",
+      "pmid": "40547391",
+      "paper_title": "Analysis of Acupoint Selection and Combination for Gouty Arthritis Treated with Moxibustion Based on Data Mining",
+      "authors": [
+        "Jianmei Zhang",
+        "Yufeng Xie",
+        "Hong Zhou",
+        "Qingchan Lin",
+        "Jun Li",
+        "Zhichun Chang",
+        "Hong Tang",
+        "Jieting Chen",
+        "Yun Chen",
+        "Jun Feng"
+      ],
+      "first_author": "Jianmei Zhang",
+      "year": 2025,
+      "venue": "Med Acupunct",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "37",
+      "issue": "3",
+      "pages": "239-251",
+      "date": "2025.06.11",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published"
+    },
+    {
+      "id": "paper-pmid-35594274",
+      "type": "resource",
+      "name": "Do patients' pre-treatment expectations about acupuncture effectiveness predict treatment outcome in patients with chronic low back pain? A secondary analysis of data from a randomised controlled clinical trial",
+      "title_zh": "患者治疗前的预期与腰痛评分变化有什么关系",
+      "summary_zh": "研究对一项慢性腰痛试验进行二次分析。治疗前预期与前半程的疼痛评分变化有关，整个疗程结束时未观察到同样关联。",
+      "tags": [
+        "acupuncture",
+        "prediction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1371/journal.pone.0268646",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35594274/",
+        "Europe PMC": "https://europepmc.org/article/MED/35594274",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122231/",
+        "数据": "https://doi.org/10.5281/zenodo.23537175"
+      },
+      "doi": "10.1371/journal.pone.0268646",
+      "pmid": "35594274",
+      "paper_title": "Do patients' pre-treatment expectations about acupuncture effectiveness predict treatment outcome in patients with chronic low back pain? A secondary analysis of data from a randomised controlled clinical trial",
+      "authors": [
+        "Anja Zieger",
+        "Alexandra Kern",
+        "Jürgen Barth",
+        "Claudia M Witt"
+      ],
+      "first_author": "Anja Zieger",
+      "year": 2022,
+      "venue": "PLoS One",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "17",
+      "issue": "5",
+      "article_number": "e0268646",
+      "date": "2022.05.20",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-pate-acupuncture-expectations"
+      ]
+    },
+    {
+      "id": "repo-rt-demt",
+      "type": "resource",
+      "name": "RT-DEMT 背部穴位定位项目",
+      "title_zh": "RT-DEMT 背部穴位定位项目",
+      "summary_zh": "论文列出的项目入口。可定位到具体提交，项目首页未说明如何取得私有背部图像。",
+      "venue": "GitHub",
+      "year": 2026,
+      "year_basis": "本次项目页核查年份，首次发布年份待核。",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-27",
+      "tags": [
+        "tool",
+        "acupuncture",
+        "vision"
+      ],
+      "repository_revision": "439acdcc6f97d3a9d60a81de76a96ff9c4b64f55",
+      "links": {
+        "项目": "https://github.com/Sohyu1/RT-DEMT",
+        "核对版本": "https://github.com/Sohyu1/RT-DEMT/tree/439acdcc6f97d3a9d60a81de76a96ff9c4b64f55"
+      },
+      "license_note": "No code licence confirmed. Verify reuse separately from image or corpus permissions.",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-43019077"
+      ]
+    },
+    {
+      "id": "repo-cs-a-corpus",
+      "type": "resource",
+      "name": "CS-A 语料获取和标注一致性分析代码",
+      "title_zh": "CS-A 语料获取和标注一致性分析代码",
+      "summary_zh": "项目提供语料获取和标注一致性分析代码，数据文件另存于 Figshare。",
+      "venue": "GitHub",
+      "year": 2026,
+      "year_basis": "本次项目页核查年份，首次发布年份待核。",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-27",
+      "tags": [
+        "tool",
+        "acupuncture",
+        "nlp"
+      ],
+      "repository_revision": "eb54b44cb7b1490a0fcdbbfdd83f4fdcd95d6a45",
+      "links": {
+        "项目": "https://github.com/Xiduoduosci/CS_A_corpus",
+        "核对版本": "https://github.com/Xiduoduosci/CS_A_corpus/tree/eb54b44cb7b1490a0fcdbbfdd83f4fdcd95d6a45"
+      },
+      "license_note": "No code licence confirmed. Verify reuse separately from image or corpus permissions.",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38730023"
+      ]
+    },
+    {
+      "id": "ds-cs-a-acupoint-corpus",
+      "name": "CS-A 症状与穴位标注语料",
+      "type": "dataset",
+      "section": "公开资料整理",
+      "year": 2024,
+      "venue": "figshare",
+      "doi": "10.6084/m9.figshare.c.7030580.v1",
+      "source_revision": "10.6084/m9.figshare.c.7030580.v1",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "The collection lists CC BY 4.0. All seven version 1 components list CC0 1.0. Check underlying text rights separately.",
+      "summary_zh": "448 份文本对应七个分项，包括原文、标注、树状结构示例和四份词典。集合与分项的许可分别登记。",
+      "tags": [
+        "acupuncture",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.c.7030580.v1",
+        "登记页": "https://springernature.figshare.com/collections/The_CS-A_corpus_A_tree-based_corpus_annotated_with_Cyber-Syndrome_symptoms_and_acupoints/7030580/1",
+        "综合征词典": "https://doi.org/10.6084/m9.figshare.25017002.v1",
+        "树状结构": "https://doi.org/10.6084/m9.figshare.25017167.v1",
+        "穴位词典": "https://doi.org/10.6084/m9.figshare.25016996.v1",
+        "疾病词典": "https://doi.org/10.6084/m9.figshare.25016966.v1",
+        "未标注语料": "https://doi.org/10.6084/m9.figshare.25016948.v1",
+        "症状词典": "https://doi.org/10.6084/m9.figshare.25016972.v1",
+        "标注语料": "https://doi.org/10.6084/m9.figshare.25016960.v1",
+        "论文": "https://doi.org/10.1038/s41597-024-03321-0"
+      },
+      "deposit_title": "The CS-A corpus: A tree-based corpus annotated with Cyber-Syndrome, symptoms and acupoints",
+      "deposit_creators": [
+        "Ning, Huansheng"
+      ],
+      "version": "1",
+      "paper_doi": "10.1038/s41597-024-03321-0",
+      "source_file_count": 7,
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38730023"
+      ]
+    },
+    {
+      "id": "ds-pate-acupuncture-expectations",
+      "name": "PATE 慢性腰痛研究数据与变量字典",
+      "type": "dataset",
+      "section": "公开资料整理",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23537175",
+      "source_revision": "10.5281/zenodo.23537175",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo record 23537175 lists CC BY 4.0.",
+      "summary_zh": "这份二次分析资料分成两份工作簿，分别提供试验记录和变量字典。2022 年发表论文，2026 年登记这一版数据。",
+      "tags": [
+        "acupuncture",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23537175",
+        "登记页": "https://zenodo.org/records/23537175",
+        "论文": "https://doi.org/10.1371/journal.pone.0268646"
+      },
+      "deposit_title": "Do patients' pre-treatment expectations about acupuncture effectiveness predict treatment outcome in patients with chronic low back pain? A secondary analysis of data from a randomised controlled clinical trial.",
+      "deposit_creators": [
+        "Zieger, Anja",
+        "Barth, Jürgen",
+        "Witt, Claudia M."
+      ],
+      "concept_doi": "10.5281/zenodo.23537174",
+      "paper_doi": "10.1371/journal.pone.0268646",
+      "source_file_count": 2,
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-35594274"
+      ]
+    },
+    {
+      "id": "ds-japan-acupuncture-model-1681",
+      "name": "日本 1681 年木制针灸模型的三维馆藏",
+      "type": "dataset",
+      "section": "公开资料整理",
+      "year": 2019,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.10366166",
+      "source_revision": "10.5281/zenodo.10366166",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Zenodo lists CC BY-NC 1.0. Commercial use requires separate authorization.",
+      "summary_zh": "馆藏介绍一件标有经络和日文穴名的木制模型。登记页列出一个 GLB 文件与五张缩略图，数字记录发表于 2019 年。",
+      "tags": [
+        "acupuncture",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.10366166",
+        "登记页": "https://zenodo.org/records/10366166"
+      },
+      "deposit_title": "Acupuncture model",
+      "deposit_creators": [
+        "sciencemuseum"
+      ],
+      "concept_doi": "10.5281/zenodo.10366165",
+      "source_file_count": 6,
+      "status": "published",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "id": "ds-pc4-perfusion",
+      "name": "郄门穴与周围位置的血流灌注记录",
+      "type": "dataset",
+      "section": "公开资料整理",
+      "year": 2021,
+      "venue": "figshare",
+      "doi": "10.6084/m9.figshare.16968352.v1",
+      "source_revision": "10.6084/m9.figshare.16968352.v1",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-27",
+      "license_note": "DataCite lists CC0 1.0. Figshare API has an empty licence field. Confirm terms with the provider.",
+      "summary_zh": "登记说明涉及 10 名健康参与者。文件清单有一个 Data.rar 压缩包，记录针灸和艾灸研究中郄门穴及邻近位置的血流变化。",
+      "tags": [
+        "acupuncture",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.16968352.v1",
+        "登记页": "https://figshare.com/articles/dataset/Dataset_of_Blood_Perfusion_Changes_at_PC4_and_its_Surrounding_Points_Induced_by_Acupuncture_and_moxibustion/16968352/1"
+      },
+      "deposit_title": "Dataset of Blood Perfusion Changes at PC4 and its Surrounding Points Induced by Acupuncture and moxibustion",
+      "deposit_creators": [
+        "Wang, Guangjun"
+      ],
+      "version": "1",
+      "source_file_count": 1,
+      "status": "published",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "id": "ds-neck-pain-connectivity-supplement",
+      "name": "颈痛针灸反应预测研究的四份补充文档",
+      "type": "dataset",
+      "section": "公开资料整理",
+      "year": 2025,
+      "venue": "Taylor & Francis",
+      "doi": "10.6084/m9.figshare.29972938.v1",
+      "source_revision": "10.6084/m9.figshare.29972938.v1",
+      "access": "public-files",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Figshare version 1 lists CC BY 4.0 for the supplementary documents.",
+      "summary_zh": "Figshare 第 1 版列出一份 DOC 和三份 DOCX 文档，随功能连接特征与颈痛预测论文发布。",
+      "tags": [
+        "acupuncture",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.29972938.v1",
+        "登记页": "https://tandf.figshare.com/articles/dataset/Predicting_acupuncture_efficacy_for_neck_pain_based_on_functional_connectivity_features_a_machine_learning_study/29972938",
+        "论文": "https://doi.org/10.1080/07853890.2025.2548388"
+      },
+      "deposit_title": "Predicting acupuncture efficacy for neck pain based on functional connectivity features: a machine learning study",
+      "deposit_creators": [
+        "Gao, Zhen",
+        "Cui, Mengjie",
+        "Xu, Cheng",
+        "Wang, Haijun",
+        "Zhang, Yanlin",
+        "Ji, Laixi"
+      ],
+      "version": "1",
+      "paper_doi": "10.1080/07853890.2025.2548388",
+      "source_file_count": 4,
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-40847552"
       ]
     }
   ]

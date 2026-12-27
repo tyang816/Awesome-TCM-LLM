@@ -1383,6 +1383,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('选择舌照数据', 'Choose tongue images')} | "
                      f"[TCM-Tongue]({tongue}) · [DMT]({dmt}) | "
                      f"[{t('13 份资料、标注与复现代码', '13 resources, labels and code')}]({path}) |")
+    if {"ds-cs-a-acupoint-corpus", "ds-acusim", "ds-tcmacueval-091"} <= index.keys():
+        path = "data/research/2026-12-27-acupuncture.md" + ("" if zh else "#english")
+        corpus = index["ds-cs-a-acupoint-corpus"]["links"]["DOI"]
+        images = index["ds-acusim"]["links"]["Dryad"]
+        lines.append(f"| {t('选择针灸 AI 数据', 'Choose acupuncture AI data')} | "
+                     f"[CS-A]({corpus}) · [AcuSim]({images}) | "
+                     f"[{t('12 份资料与复现条件', '12 resources and replication checks')}]({path}) |")
     contrasts = index.get("ds-tcm-term-llm-eval", {}).get("links", {}).get("版本 DOI")
     if contrasts and "ds-who-terminology-80-variants" in index:
         page = t("wiki/Terminology.md", "wiki/Terminology_EN.md")

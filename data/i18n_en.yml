@@ -11714,3 +11714,150 @@ repo-tuck-kgc:
 ds-geriatric-tongue-shanghai:
   name_en: Annotated tongue images from geriatric inpatients in Shanghai
   summary_en: Version 8 metadata refers to 95 of 668 images. The paper gives 688 in its abstract and 668 in its data table, both with a sample of 100. The number actually accessible needs verification.
+paper-pmid-43019077:
+  name_en: Efficient real-time acupoint detection using a hybrid model combining mamba and transformer architectures
+  summary_en: RT-DEMT combines Mamba and a Transformer. The authors report a mean error of 7.792 pixels and 10.05 ms per localization on private back images.
+paper-pmid-38362125:
+  name_en: 'YOLOv8-ACU: improved YOLOv8-pose for facial acupoint detection'
+  summary_en: For facial acupoint detection, YOLOv8-ACU reached 97.5% mAP at 0.5 and 76.9% averaged over thresholds from 0.5 to 0.95 on an in-house dataset.
+paper-pmid-38730023:
+  name_en: A tree-based corpus annotated with Cyber-Syndrome, symptoms, and acupoints
+  summary_en: CS-A links conditions, symptoms and acupoints across 448 manually annotated texts. Agreement reached 86.05% after three rounds of guideline revision.
+paper-pmid-40031811:
+  name_en: Acupuncture State Detection at Zusanli (ST-36) Based on Scalp EEG and Transformer
+  summary_en: A Transformer uses local and global features of scalp EEG from 28 healthy volunteers to distinguish stimulation states at ST36.
+paper-pmid-31502983:
+  name_en: Modulation Effect of Acupuncture on Functional Brain Networks and Classification of Its Manipulation With EEG Signals
+  summary_en: The study turns pairwise EEG phase synchrony into network features to distinguish two manipulation types in healthy participants.
+paper-pmid-42785392:
+  name_en: 'Toward precision acupuncture for depression: EEG microstate biomarkers and explainable machine learning for TECAS response'
+  summary_en: Researchers used baseline EEG and clinical features in 50 first-episode, drug-naive patients to study response after eight weeks of transcutaneous cranial and auricular stimulation.
+paper-pmid-37897838:
+  name_en: 'Predicting acupuncture efficacy for major depressive disorder using baseline clinical variables: A machine learning study'
+  summary_en: Five centres contributed baseline data for 124 participants. The study compared logistic regression, support vectors, nearest neighbours, random forests and XGBoost.
+paper-pmid-35280515:
+  name_en: Predicting Prognostic Effects of Acupuncture for Depression Using the Electroencephalogram
+  summary_en: This study selected EEG features across leads and rhythms and compared linear and nonlinear classifiers of follow-up outcomes.
+paper-pmid-35273662:
+  name_en: 'Predicting acupuncture efficacy for functional dyspepsia based on routine clinical features: a machine learning study in the framework of predictive, preventive, and personalized medicine'
+  summary_en: Two trials supplied routine clinical data on 745 patients with functional dyspepsia. Models addressed response, symptom change and quality of life separately.
+paper-pmid-35965072:
+  name_en: 'Predicting acupuncture efficacy for functional dyspepsia based on functional brain network features: a machine learning study'
+  summary_en: Functional MRI network features from 100 participants were used to predict response and symptom change in functional dyspepsia.
+paper-pmid-36159564:
+  name_en: 'Deqi Sensation to Predict Acupuncture Effect on Functional Dyspepsia: A Machine Learning Study'
+  summary_en: A retrospective analysis of 90 patients assessed how deqi sensations relate to response and symptom change over four weeks.
+paper-pmid-41103514:
+  name_en: Machine learning predicts significant improvement in motor aphasia with tongue acupuncture
+  summary_en: A single-hospital study used records from 144 patients with motor aphasia between 2019 and 2023 to model changes in language function.
+paper-pmid-41393999:
+  name_en: Prediction of acupuncture efficacy in acute ischemic stroke constructing a clinical-radiomics multimodal model
+  summary_en: A retrospective cohort of 186 patients with acute ischaemic stroke provided clinical and radiomic features for a joint prediction model.
+paper-pmid-39839881:
+  name_en: 'Prediction of clinical efficacy of acupuncture intervention on upper limb dysfunction after ischemic stroke based on machine learning: a study driven by DSA diagnostic reports data'
+  summary_en: Records from 1,375 patients at two hospitals were used to study upper-limb outcomes after ischaemic stroke.
+paper-pmid-39522040:
+  name_en: Clinical efficacy of DSA-based features in predicting outcomes of acupuncture intervention on upper limb dysfunction following ischemic stroke
+  summary_en: Medical records and digital subtraction angiography from 735 patients at two hospitals were used to study upper-limb outcomes after stroke.
+paper-pmid-40229148:
+  name_en: '[Population screening for acupuncture treatment of neck pain: a machine learning study]'
+  summary_en: A study of 80 patients with neck pain used pressure tenderness assessments and machine learning to investigate features associated with response.
+paper-pmid-43162200:
+  name_en: '[Construction of a clinical efficacy prediction model based on machine learning for eye acupuncture in treatment of post-stroke cognitive impairment]'
+  summary_en: Researchers retrospectively analysed 577 records to model cognitive change after stroke in an eye acupuncture cohort.
+paper-pmid-42116769:
+  name_en: '[Construction of a prognostic assessment model of acupuncture intervention for lumbar disc herniation based on interpretable machine learning algorithms]'
+  summary_en: A retrospective study of 478 patients with lumbar disc herniation used feature selection to model follow-up outcomes.
+paper-pmid-42116768:
+  name_en: '[Efficacy prediction of acupuncture and moxibustion combined with conventional treatment for PCOS-IR based on real-world data: machine learning and interpretability analysis]'
+  summary_en: Two real-world cohorts of 284 and 132 participants supported training and validation for combined treatment in polycystic ovary syndrome with insulin resistance.
+paper-pmid-43042866:
+  name_en: 'Candidate Magnetic Resonance Imaging Biomarkers of Language Recovery in Post-Stroke Aphasia: A Framework for Future Acupuncture-Response Prediction'
+  summary_en: The article reviews structural, diffusion and functional MRI measures as candidate markers for language recovery after stroke.
+paper-pmid-40229150:
+  name_en: '[Current status and outlooks of acupuncture research driven by machine learning]'
+  summary_en: This Chinese article discusses prescription analysis, individual outcome prediction and problems with data consistency in acupuncture research.
+paper-pmid-39559704:
+  name_en: Application of tongue image characteristics and oral-gut microbiota in predicting pre-diabetes and type 2 diabetes with machine learning
+  summary_en: The study compares tongue images and microbial profiles from 30 people with prediabetes, 37 with type 2 diabetes and 28 controls.
+paper-pmid-36388160:
+  name_en: Machine Learning-Based Technique for the Severity Classification of Sublingual Varices according to Traditional Chinese Medicine
+  summary_en: A Ridge-CNN model graded sublingual varices. The study reports accuracy up to 87.5% in its evaluation.
+paper-pmid-39492959:
+  name_en: The Relationship Between Computerized Face and Tongue Image Segmentation and Metabolic Parameters in Patients with Type 2 Diabetes Based on Machine Learning
+  summary_en: A hospital study of 269 patients with type 2 diabetes compared features from segmented face and tongue images with metabolic measures.
+paper-pmid-40045358:
+  name_en: Prediction of herbal compatibility for colorectal adenoma treatment based on graph neural networks
+  summary_en: An adapted graph neural network estimates the strength and probability of herb combinations in expert prescriptions for colorectal adenoma.
+paper-pmid-39261848:
+  name_en: Calculating the similarity between prescriptions to find their new indications based on graph neural network
+  summary_en: The researchers compared 20 target formulas with 67 other ephedra-containing prescriptions using graph representations.
+paper-pmid-33363710:
+  name_en: 'FangNet: Mining herb hidden knowledge from TCM clinical effective formulas using structure network algorithm'
+  summary_en: FangNet normalizes input against 1,717 symptoms and 618 herbs before analysing relationships in formula networks.
+paper-pmid-36006844:
+  name_en: 'CPMCP: a database of Chinese patent medicine and compound prescription'
+  summary_en: CPMCP organizes composition, indications and contraindications for Chinese patent medicines and historical formulas in a common structure.
+paper-pmid-30826421:
+  name_en: 'TCM-ADMEpred: A novel strategy for poly-pharmacokinetics prediction of traditional Chinese medicine based on single constituent pharmacokinetics, structural similarity, and mathematical modeling'
+  summary_en: The authors used Yuanhu Zhitong as a case study to compare predicted pharmacokinetic profiles of several constituents with measurements in rat plasma.
+paper-pmid-38316222:
+  name_en: 'TIRPnet: Risk prediction of traditional Chinese medicine ingredients based on a deep neural network'
+  summary_en: TIRPnet uses spontaneous safety reports from Jiangsu to study potential associations between herbal ingredients and reported adverse reactions.
+paper-pmid-39721810:
+  name_en: A machine learning model for predicting abnormal liver function induced by a Chinese herbal medicine preparation (Zhengqing Fengtongning) in patients with rheumatoid arthritis based on real-world study
+  summary_en: A multicentre retrospective study of 1,913 patients compared ten algorithms for an outcome defined using alanine aminotransferase.
+paper-pmid-34880839:
+  name_en: 'Antibacterial Activity Prediction Model of Traditional Chinese Medicine Based on Combined Data-Driven Approach and Machine Learning Algorithm: Constructed and Validated'
+  summary_en: The study combines 28,786 observations across 904 traditional medicines to model antibacterial activity. Observations and distinct medicines have different denominators.
+paper-pmid-27783322:
+  name_en: Classifying syndromes in Chinese medicine using multi-label learning algorithm with relevant features for each label
+  summary_en: The study used four kinds of diagnostic information from 835 coronary heart disease patients to classify multiple patterns per patient.
+paper-pmid-32481403:
+  name_en: Study on intelligent syndrome differentiation neural network model of stomachache in traditional Chinese medicine based on the real world
+  summary_en: A backpropagation network models how symptom records map to pattern labels for stomach pain.
+paper-pmid-15974487:
+  name_en: A computer method for validating traditional Chinese medicine herbal prescriptions
+  summary_en: This 2005 study uses support vector machines to distinguish known herbal formulas from comparison combinations using ingredient properties.
+paper-pmid-33713150:
+  name_en: Prediction of oral hepatotoxic dose of natural products derived from traditional Chinese medicines based on SVM classifier and PBPK modeling
+  summary_en: Researchers combined support vector machines and physiological pharmacokinetic modelling to estimate plasma concentrations for 17 natural products.
+paper-pmid-37928471:
+  name_en: 'Application of machine learning models in predicting insomnia severity: an integrative approach with constitution of traditional Chinese medicine'
+  summary_en: A study of 165 patients in Shanghai compared classifiers for insomnia severity using integrated clinical records.
+paper-pmid-42839940:
+  name_en: 'Data mining of acupoint selection and combination patterns for dysphagia with sialorrhea: a literature-based study'
+  summary_en: Eight databases yielded 124 prescriptions, 179 distinct acupoints and 1,070 point occurrences in studies of dysphagia with drooling.
+paper-pmid-41924736:
+  name_en: 'Common auricular acupoint patterns for postoperative recovery across laparoscopic surgeries: a data mining-based systematic analysis'
+  summary_en: Across 118 publications on recovery after laparoscopic surgery, the authors counted 28 auricular point types and 632 uses.
+paper-pmid-41938221:
+  name_en: 'Data Mining of Acupuncture Prescriptions for Lateral Epicondylitis: A Literature-Based Analysis of Acupoint Patterns and Parameters'
+  summary_en: The authors searched eight databases and extracted point selections and procedural variables from 42 eligible papers on lateral epicondylitis.
+paper-pmid-40547391:
+  name_en: Analysis of Acupoint Selection and Combination for Gouty Arthritis Treated with Moxibustion Based on Data Mining
+  summary_en: The study examined patterns among 99 acupoints in 116 prescription groups from 64 trials of moxibustion for gouty arthritis.
+paper-pmid-35594274:
+  name_en: Do patients' pre-treatment expectations about acupuncture effectiveness predict treatment outcome in patients with chronic low back pain? A secondary analysis of data from a randomised controlled clinical trial
+  summary_en: A secondary analysis of a chronic low back pain trial found an association between expectations and early changes in pain ratings. It was absent at the end of treatment.
+repo-rt-demt:
+  name_en: RT-DEMT repository for back acupoint localization
+  summary_en: The paper names this repository. A specific revision can be identified. Access to the private back images remains unconfirmed.
+repo-cs-a-corpus:
+  name_en: CS-A corpus retrieval and agreement analysis
+  summary_en: The project describes corpus retrieval and agreement analysis. The collection is hosted on Figshare.
+ds-cs-a-acupoint-corpus:
+  name_en: CS-A symptom and acupoint corpus
+  summary_en: The collection covers 448 texts in seven components including raw and annotated text, a tree example and four dictionaries. Licence statements differ by level.
+ds-pate-acupuncture-expectations:
+  name_en: PATE data and dictionary for a low back pain study
+  summary_en: Two workbooks hold trial data and the variable dictionary for a secondary analysis. The article appeared in 2022 and this deposit in 2026.
+ds-japan-acupuncture-model-1681:
+  name_en: 3D record of a Japanese wooden acupuncture teaching figure from 1681
+  summary_en: The digitized wooden figure bears meridians and Japanese point names. The 2019 deposit lists one GLB model and five thumbnails.
+ds-pc4-perfusion:
+  name_en: Blood perfusion near PC4 following acupuncture and moxibustion
+  summary_en: The deposit describes ten healthy volunteers and lists one Data.rar archive for blood perfusion measurements around PC4.
+ds-neck-pain-connectivity-supplement:
+  name_en: Four supplements to a neck pain prediction study
+  summary_en: Version 1 lists one DOC and three DOCX files for the functional connectivity study of neck pain.
