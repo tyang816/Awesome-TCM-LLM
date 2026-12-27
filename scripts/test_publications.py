@@ -348,6 +348,37 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn("/items/tcm-tbosd/", row)
             self.assertLess(page.index("MedChatZH"), page.index(row))
 
+    def test_tongue_data_guide_matches_both_indexes_and_catalogue(self):
+        import json
+        import re
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        rows = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))["items"]
+        by_id = {x["id"]: x for x in rows}
+        path = "data/research/2026-12-27-tongue.md"
+        parts = (root / path).read_text(encoding="utf-8").split("## English\n")
+        self.assertEqual(len(parts), 2)
+        targets = []
+        for page, section, anchor in zip(["README.md", "README_EN.md"], parts, ["", "#english"]):
+            text = (root / page).read_text(encoding="utf-8")
+            self.assertIn(f"]({path}{anchor})", text)
+            self.assertLess(text.index("medchatzh.bib"), text.index(path))
+            table = next(block for block in section.split("\n\n") if block.startswith("|"))
+            entries = table.strip().splitlines()[2:]
+            self.assertEqual(len(entries), 12)
+            targets.append(set(re.findall(r"\]\((https://[^)]+)\)", section)))
+            for line, key in zip(entries, [
+                "sciencedb-tongue-1194", "tcm-tongue", "sciencedb-tongue-stain",
+                "tongueimage-complex", "tongue-segmentation-ml-zenodo", "freqyolo-tongue-coating",
+                "tcm-yolo-clinical", "ftongue-4-faisalabad", "tongue-t2dm-mendeley",
+                "dmt-t2net", "constitution-tap-measures", "tongue-fld",
+            ]):
+                self.assertTrue(any(url in line for url in by_id["ds-" + key]["links"].values()), key)
+            self.assertIn("| xinfeitu | xinfeiao |", section)
+            self.assertIn("| xinfeiao | xinfeitu |", section)
+            self.assertIn("CC BY-NC-ND 4.0", section)
+        self.assertEqual(targets[0], targets[1])
+
     def test_medchatzh_opens_both_research_task_guides(self):
         import json
         from pathlib import Path

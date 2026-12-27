@@ -111700,7 +111700,6 @@
       "year_basis": "按出版方登记的卷期或论文集年份。",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "series": "Lecture Notes in Computer Science",
       "pages": "247-259",
       "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
       "first_publication_date": "2017-07-20",
@@ -111711,7 +111710,8 @@
         "tonguenet",
         "paper-tongue-guo-contour-2016",
         "paper-pmid-34367271"
-      ]
+      ],
+      "book_series": "Lecture Notes in Computer Science"
     },
     {
       "id": "paper-tongue-li-level-set-2010",
@@ -111743,12 +111743,12 @@
       "year_basis": "按出版方登记的卷期或论文集年份。",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "series": "Lecture Notes in Computer Science",
       "pages": "220-229",
       "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
       "related_ids": [
         "paper-pmid-34367271"
-      ]
+      ],
+      "book_series": "Lecture Notes in Computer Science"
     },
     {
       "id": "paper-tongue-kawanabe-2016",
@@ -112120,7 +112120,6 @@
       "year_basis": "按出版方登记的卷期或论文集年份。",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "series": "Lecture Notes in Computer Science",
       "pages": "252-260",
       "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
       "first_publication_date": "2017-08-26",
@@ -112131,7 +112130,8 @@
         "paper-pmid-35300068",
         "paper-pmid-36185091",
         "paper-pmid-10661393"
-      ]
+      ],
+      "book_series": "Lecture Notes in Computer Science"
     },
     {
       "id": "paper-tongue-bhatnagar-2024",

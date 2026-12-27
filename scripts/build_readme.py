@@ -1368,6 +1368,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         if weight:
             name = f"[{name}]({weight})"
         lines.append(f"| {t(cn, en)} | {name} | {' · '.join(refs)} |")
+    tongue = index.get("ds-tcm-tongue", {}).get("links", {}).get("数据")
+    dmt = index.get("ds-dmt-t2net", {}).get("links", {}).get("申请说明")
+    if tongue and dmt:
+        path = "data/research/2026-12-27-tongue.md" + ("" if zh else "#english")
+        lines.append(f"| {t('选择舌照数据', 'Choose tongue images')} | "
+                     f"[TCM-Tongue]({tongue}) · [DMT]({dmt}) | "
+                     f"[{t('12 份资料的标注与申请条件', 'Labels and access for 12 resources')}]({path}) |")
     contrasts = index.get("ds-tcm-term-llm-eval", {}).get("links", {}).get("版本 DOI")
     if contrasts and "ds-who-terminology-80-variants" in index:
         page = t("wiki/Terminology.md", "wiki/Terminology_EN.md")
