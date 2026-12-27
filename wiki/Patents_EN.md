@@ -4,11 +4,11 @@
 
 [中文](Patents.md)
 
-437 records by year of publication or grant. Verified family IDs　436 · Awaiting verification　1
+442 records by year of publication or grant. Verified family IDs　441 · Awaiting verification　1
 
-Main records　CN 325 · KR 52 · JP 27 · US 16 · WO 12 · TW 3 · AU 1 · PL 1
+Main records　CN 325 · KR 55 · JP 29 · US 16 · WO 12 · TW 3 · AU 1 · PL 1
 
-716 publication numbers including related documents　CN 475 · KR 91 · JP 50 · US 45 · WO 31 · TW 9 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
+725 publication numbers including related documents　CN 475 · KR 96 · JP 54 · US 45 · WO 31 · TW 9 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
 
 Search by publication, application or family number. Each family counts once. WO indicates an international publication. English headings describe the work. Check the original documents for titles, claims and legal status.
 
@@ -322,7 +322,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2021"></a>
 
 <details>
-<summary>2021 · 22</summary>
+<summary>2021 · 23</summary>
 
 - [*CN113837986A*] **Combining handcrafted and learned tongue features** The method extracts conventional features and learned neural features from the same image and combines them for recognition. [Jingdong Technology Holding Co Ltd] Family 78962520 [[CN113837986A](https://patents.google.com/patent/CN113837986A/zh)] [[CN113837986B](https://patents.google.com/patent/CN113837986B/zh)] · Application CN202011473756.XA
 - [*CN110929511B*] **Semantic matching between observations and herbal records** The method extracts symptoms, signs and syndrome mentions to retrieve related herbal records by meaning. [Tsinghua University] Family 69855821 [[CN110929511B](https://patents.google.com/patent/CN110929511B/zh)] [[CN110929511A](https://patents.google.com/patent/CN110929511A/zh)] · Application CN201811027747.0A
@@ -345,6 +345,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN112614565A*] **Graph search for classical formulas** Formula composition and symptom records are organized separately and connected for candidate retrieval. [Individual] Family 75229231 [[CN112614565A](https://patents.google.com/patent/CN112614565A/zh)] [[PDF](https://patentimages.storage.googleapis.com/24/b0/89/ba1e5600646fc5/CN112614565A.pdf)] · Application CN202011407939.1A
 - [*WO2021028944A1*] **Guidance using a 3D body model and probe feedback** This PCT application filed through India combines image, navigation and probe data to locate regions of interest and points on a 3D body model. [Curneu Medtech Innovations Pvt Ltd] Family 74570935 [[WO2021028944A1](https://patents.google.com/patent/WO2021028944A1/en)] · Application PCT/IN2020/050706
 - [*CN112216383A*] **Deciding when a symptom interview needs tongue information** The system uses symptom relationships to decide whether to ask more questions, then evaluates whether to include tongue information. [Shandong Msunhealth Technology Group Co Ltd] Family 74056479 [[CN112216383A](https://patents.google.com/patent/CN112216383A/zh)] [[CN112216383B](https://patents.google.com/patent/CN112216383B/zh)] · Application CN202011155816.3A
+- [*KR102199189B1*] **How a mixed-reality simulator scores movement** A headset overlays targets on a physical model. The system compares motion estimates from sensors with preset ranges and displays deviations. [아주통신(주)] Family 71407727 [[KR102199189B1](https://patents.google.com/patent/KR102199189B1/ko)] [[KR20200073492A](https://patents.google.com/patent/KR20200073492A/ko)] · Application KR1020180161711A
 - [*CN112185567A*] **Extracting pattern information from clinical narratives** The method represents clinical text with fastText and uses an encoder and decoder to connect narratives to pattern outputs. [Chengdu University of Information Technology] Family 73918168 [[CN112185567A](https://patents.google.com/patent/CN112185567A/zh)] [[CN112185567B](https://patents.google.com/patent/CN112185567B/zh)] · Application CN202011368975.1A
 
 </details>
@@ -514,7 +515,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2013"></a>
 
 <details>
-<summary>2013 · 7</summary>
+<summary>2013 · 8</summary>
 
 - [*KR101341065B1*] **Three-band tongue imaging** Visible, ultraviolet and infrared images provide complementary measurements of tongue colour and coating. Family 48994584 [[KR101341065B1](https://patents.google.com/patent/KR101341065B1/ko)] [[KR20130083613A](https://patents.google.com/patent/KR20130083613A/ko)] · Application KR1020120004316A
 - [*KR101341067B1*] **Glottal waveform features for Sasang classification** The method uses timing within a glottal cycle. The acquisition setup matters when comparing these measurements with features from ordinary speech recordings. [상지대학교산학협력단] Family 48989175 [[KR101341067B1](https://patents.google.com/patent/KR101341067B1/ko)] [[KR20130075255A](https://patents.google.com/patent/KR20130075255A/ko)] · Application KR1020110143560A
@@ -522,6 +523,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN103366093A*] **Encoding symptoms and medicines in early digital pattern analysis** The method assigns separate codes to symptom patterns and medicines, then extracts terms from cases and compares the coded representations. [Chengdu University of Traditional Chinese Medicine] Family 49367420 [[CN103366093A](https://patents.google.com/patent/CN103366093A/zh)] · Application CN2013103014726A
 - [*KR101265841B1*] **Recording quality feedback for Korean medicine voice assessment** The system checks acoustic variables on prescribed words and sentences and can request another recording. Its immediate output is a quality decision upstream of classification. [Korea Institute of Oriental Medicine] Family 48176863 [[KR101265841B1](https://patents.google.com/patent/KR101265841B1/ko)] [[KR20130025080A](https://patents.google.com/patent/KR20130025080A/ko)] · Application KR1020110088394A
 - [*KR101265849B1*] **Grid overlay for consistent tongue photography** A grid overlay on the preview guides positioning during capture. The document describes alignment before recording, a separate stage from later image cropping. [Korea Institute of Oriental Medicine] Family 48666513 [[KR101265849B1](https://patents.google.com/patent/KR101265849B1/en)] · Application KR1020120073169A
+- [*KR101256050B1*] **An LED acupoint model for interactive quizzes** The model links point identifiers to LEDs. Learners can press a location to answer a question, and the system can light selected points. [Dongguk University Gyeongju Campus Industry–Academic Cooperation Foundation] Family 48178176 [[KR101256050B1](https://patents.google.com/patent/KR101256050B1/ko)] [[KR20130027160A](https://patents.google.com/patent/KR20130027160A/ko)] · Application KR1020110090557A
 - [*KR101249528B1*] **Searching Korean formulas by name and source** The search accepts formula names, sources, categories and ingredients. Both the application publication and grant are linked. [한국 한의학 연구원] Family 46687999 [[KR101249528B1](https://patents.google.com/patent/KR101249528B1/ko)] [[KR20120070045A](https://patents.google.com/patent/KR20120070045A/ko)] · Application KR1020100131439A
 
 </details>
@@ -529,11 +531,12 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2012"></a>
 
 <details>
-<summary>2012 · 3</summary>
+<summary>2012 · 4</summary>
 
 - [*AU2011241348A1*] **Projecting acupoints onto a scanned body surface** The system maps reference points to a scanned surface before projection. The Australian record groups related publications in Australia, the US, Europe, Korea, Canada and the PCT s… [Korea Institute of Oriental Medicine] Family 44799116 [[AU2011241348A1](https://patents.google.com/patent/AU2011241348A1/en)] [[US9364391B2](https://patents.google.com/patent/US9364391B2/en)] [[EP2559413A4](https://patents.google.com/patent/EP2559413A4/en)] [[KR101157212B1](https://patents.google.com/patent/KR101157212B1/en)] [[AU2011241348B2](https://patents.google.com/patent/AU2011241348B2/en)] [[CA2800325C](https://patents.google.com/patent/CA2800325C/en)] [[WO2011129528A2](https://patents.google.com/patent/WO2011129528A2/en)] · Application AU2011241348A / PCT/KR2011/001656 / KR1020100034254A / EP11768994.3A / US13/640,961 / CA2800325A
 - [*CN102509318A*] **A 24-patch color target for tongue photographs** A set of 24 Munsell patches includes six gray levels for checking brightness and color shifts in tongue photography. [Harbin Institute of Technology Shenzhen] Family 46221396 [[CN102509318A](https://patents.google.com/patent/CN102509318A/zh)] · Application CN201110290797XA
 - [*WO2012043935A1*] **Combining face, body shape, voice and questionnaire information for constitution assessment** The method combines four information sources for Sasang classification. Compare the Chinese publication with the Korean-language international text. [Korea Institute of Oriental Medicine] Family 45893354 [[WO2012043935A1](https://patents.google.com/patent/WO2012043935A1/ko)] [[KR20120034475A](https://patents.google.com/patent/KR20120034475A/ko)] [[KR101220399B1](https://patents.google.com/patent/KR101220399B1/en)] [[CN103249353A](https://patents.google.com/patent/CN103249353A/zh)] [[CN103249353B](https://patents.google.com/patent/CN103249353B/zh)] · Application PCT/KR2010/009264 / KR20100096068A / CN201080070478.1A
+- [*JP4899048B2*] **Comparing measured force traces in acupuncture training** A training instrument records force over time and displays the trace alongside a stored expert example. [Nagoya Institute of Technology] Family 38627394 [[JP4899048B2](https://patents.google.com/patent/JP4899048B2/ja)] [[JP2007252553A](https://patents.google.com/patent/JP2007252553A/ja)] · Application JP2006079952A
 
 </details>
 
@@ -553,8 +556,9 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2010"></a>
 
 <details>
-<summary>2010 · 7</summary>
+<summary>2010 · 8</summary>
 
+- [*JP4590627B2*] **Haptic feedback in an acupuncture simulator** The simulator detects contact between a virtual tip and a target region in a three-dimensional model and returns force cues. [Nagoya Institute of Technology] Family 35321272 [[JP4590627B2](https://patents.google.com/patent/JP4590627B2/ja)] [[JP2005287656A](https://patents.google.com/patent/JP2005287656A/ja)] · Application JP2004104740A
 - [*JP2010198343A*] **Comparing similar Kampo preparations** Linked preparation records let readers compare alternatives that require differentiation. Both the application and grant publication are listed. [Akita University] Family 42823001 [[JP2010198343A](https://patents.google.com/patent/JP2010198343A/ja)] [[JP5470647B2](https://patents.google.com/patent/JP5470647B2/ja)] · Application JP2009042694A
 - [*KR100979506B1*] **Sasang assessment device using 3D images and questionnaire responses** The device compares 3D imagery and questionnaire input with a database. The 2009 publication and 2010 grant derive from one Korean filing. [학교법인 동의학원] Family 41359290 [[KR100979506B1](https://patents.google.com/patent/KR100979506B1/ko)] [[KR20090101557A](https://patents.google.com/patent/KR20090101557A/ko)] · Application KR1020080026748A
 - [*CN101785664A*] **Positioning and calibration for head and facial imaging** The instrument integrates head positioning, spectral imaging, lighting and calibration targets for comparisons across locations and bands. [East China Normal University] Family 42529151 [[CN101785664A](https://patents.google.com/patent/CN101785664A/zh)] [[CN101785664B](https://patents.google.com/patent/CN101785664B/zh)] · Application CN 201010134702
@@ -585,10 +589,11 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2008"></a>
 
 <details>
-<summary>2008 · 2</summary>
+<summary>2008 · 3</summary>
 
 - [*KR100874186B1*] **Self-service tongue photography** The design focuses on acquiring tongue images without an examiner guiding the capture. Family 40150328 [[KR100874186B1](https://patents.google.com/patent/KR100874186B1/ko)] [[KR20080087965A](https://patents.google.com/patent/KR20080087965A/ko)] · Application KR1020070030197A
 - [*US20080139966A1*] **Bayesian classification of tongue colour and texture** The system extracts colour and texture features separately from digital tongue images and combines them in a Bayesian network. Family 39499078 [[US20080139966A1](https://patents.google.com/patent/US20080139966A1/en)] · Application US11/608,243
+- [*KR100824332B1*] **Optical signals for acupoint localization** This design uses differences in the intensity of light returning after scattering in skin to estimate locations. [재단법인서울대학교산학협력재단, 주식회사 제노시스, 주식회사 모베이스] Family 39572269 [[KR100824332B1](https://patents.google.com/patent/KR100824332B1/ko)] · Application KR1020060111262A
 
 </details>
 

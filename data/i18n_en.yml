@@ -2181,7 +2181,7 @@ tcm-sleep-anfis:
 ds-tcmtoxdb:
   summary_en: The database separates formula, herb and ingredient records. The paper describes item selection and downloads. The portal was checked without testing bulk retrieval.
 ds-metaacupoint:
-  summary_en: MetaAcuPoint uses synthetic hand images and annotations for localisation research. Zenodo restricts the files even though the record has a licence label.
+  summary_en: The deposit title mentions the forearm and the description refers to synthetic hand images. Files are restricted, so the actual field of view remains unverified.
 ds-herb-hetnet:
   name_en: Heterogeneous TCM networks · Seven relation tables
   summary_en: Dryad version 6 lists seven tables and a README. Four tables link herbs to compounds, targets, symptoms or efficacy. Three describe relationships within herbs, symptoms or targets. Choose the unit of analysis per table.
@@ -4989,9 +4989,11 @@ course-ccucm-neijing:
 course-fjzyy-neijing:
   summary_en: A China University MOOC selected-readings course on the Inner Canon, taught by Gao Jiajun of Fujian University of Traditional Chinese Medicine. The official course page was opened in this pass. The current term runs from 6 August to 31 December 2026; the platform records an earlier offering from 9 September 2019. This is a formal university open course, not a marketing clip.
 course-hactcm-acupuncture:
-  summary_en: A China University MOOC course on acupuncture and moxibustion, taught by Gao Xiyan of Henan University of Chinese Medicine. The official course page was opened in this pass. The current term runs from 31 August 2026 to 10 January 2027; the platform records an earlier offering from 21 March 2020. This is a formal university open course, not a marketing clip.
+  summary_en: Gao Xiyan teaches the history of acupuncture, meridian theory and applications. Review the syllabus before choosing exercises.
+  name_en: Acupuncture and moxibustion at Henan University of Chinese Medicine
 course-bucm-acupuncture-intro:
-  summary_en: A China University MOOC introductory course on acupuncture and moxibustion, taught by Ma Wenzhu of Beijing University of Chinese Medicine. The course page describes it as a recognized national-level quality online open course. The official course page was opened in this pass. The current term runs from 29 September to 31 December 2026; the platform records an earlier offering from 24 November 2015. This is a formal university open course, distinct from the three BUCM MOOCs already in the catalog, and is not a marketing clip.
+  summary_en: Ma Wenzhu introduces the history and principles of acupuncture through videos and interactive material for students, health professionals and general readers.
+  name_en: Introduction to acupuncture at Beijing University of Chinese Medicine
 course-bucm-wenbing:
   summary_en: A China University MOOC course on warm-disease theory, taught by Gu Xiaohong of Beijing University of Chinese Medicine. The official course page was opened in this pass. The current term runs from 15 September to 31 December 2026; the platform currently lists only this term, so the first offering is recorded as 2026. This is a formal university open course, not a marketing clip.
 course-bucm-internal-selected:
@@ -14525,3 +14527,114 @@ hf-zhongjing-acp:
 hf-shanghanlun-llama31:
   name_en: ShangHanLun Llama 3.1 fine-tuning and two GGUF files
   summary_en: One release lists a rank-16 LoRA file and F16 and Q4_K_M GGUF files. The configuration points to a four-bit Llama 3.1 8B Instruct base.
+paper-pmid-40151435:
+  name_en: Development of a Comprehensive Acupuncture Training Curriculum at an Academic Medical Center in Southwest Virginia
+  summary_en: A Virginia centre designed a four-phase, 200-hour course. Its first cohort comprised 28 physicians, residents and medical students.
+paper-pmid-40308726:
+  name_en: Clinical Training in Acupuncture Schools-From Virginia University of Integrative Medicine to International Perspectives
+  summary_en: The authors compare clinical training at a Virginia school with programmes in mainland China and Hong Kong, focusing on partnerships with hospitals.
+paper-pmid-38322835:
+  name_en: Potential use of polydimethylsiloxane phantom in acupuncture manipulation practice
+  summary_en: The team compared friction measurements across silicone phantoms and tissue samples and asked practitioners to rate the feel. One formulation performed well on both checks.
+paper-pmid-32783507:
+  name_en: Training hour requirements to provide acupuncture in the United States
+  summary_en: This historical survey groups acupuncture training requirements by profession and jurisdiction. Additional hours varied even within one profession.
+paper-pmid-31378632:
+  name_en: 'Outcomes of "Think Acupuncture First": An acupuncture-training program during Family Medicine Residency'
+  summary_en: Of 59 graduates invited to a family medicine programme survey, 50 replied. The study reports how respondents described their subsequent practice.
+paper-pmid-25689598:
+  name_en: Evaluation of phantom-based education system for acupuncture manipulation
+  summary_en: Twelve beginners completed ten phantom sessions. Pre- and post-training measures improved for selected depth, timing and finger movement errors.
+paper-pmid-32403998:
+  name_en: 'Accuracy of acupuncture point location among first-year acupuncture students: A pilot study evaluating the impact of training and use of an adjustable ruler'
+  summary_en: Fourteen students learned two methods and marked three points. With the adjustable ruler, marks were closer to the study reference at all three sites.
+paper-pmid-29231334:
+  name_en: '[Design of warm-acupuncture technique training evaluation device]'
+  summary_en: A training device combines simulated targets, mechanical components, timing circuits and vibration cues to give observable feedback.
+paper-pmid-22492604:
+  name_en: 'Acupuncture points are large fields: the fuzziness of acupuncture point localization by doctors in practice'
+  summary_en: Seventy-one physicians marked points on the same subject. The area covering 95% of marks ranged from 2.7 to 41.4 square centimetres across locations.
+paper-pmid-23840505:
+  name_en: Length of Acupuncture Training and Structural Plastic Brain Changes in Professional Acupuncturists
+  summary_en: The study compares brain anatomy in acupuncturists and controls and examines associations with practice duration.
+paper-pmid-42343518:
+  name_en: '[Identification and investigation of acupoint localization based on the surface morphological characteristics of governor vessel on the head: taking Baihui (GV20) as an example]'
+  summary_en: Using Baihui as an example, the authors compare measured distances between surface landmarks with textual proportions and find discrepancies for some landmarks.
+paper-pmid-38649213:
+  name_en: 'Brief discussion of the differences in the acupoint location between Meridians and Acupoints and Acupuncture and Moxibustion '
+  summary_en: The authors compare two textbooks with the 2006 and 2021 Chinese standards, separating layout and wording differences from possible changes in location.
+paper-pmid-33739620:
+  name_en: 'Interpretation of acupoint location in traditional Chinese medicine teaching: Implications for acupuncture in research and clinical practice'
+  summary_en: The article discusses anatomical landmarks and teaching language as sources of variation in how people locate a point.
+paper-pmid-37596915:
+  name_en: Accuracy analysis of traditional acupoint location and the coincidence of cutaneous arterial perforators and acupoints
+  summary_en: Five acupuncturists helped mark lower-limb points. The team separately mapped perforating vessels with Doppler ultrasound and measured distances between the marks.
+paper-pmid-29972014:
+  name_en: '[Design of new-style embedded acupoint recognition device]'
+  summary_en: The device combines skin-resistance acquisition, embedded control and mechanical parts, with wireless transmission and an interactive display.
+paper-pmid-22398924:
+  name_en: Acupuncture point localization varies among acupuncturists
+  summary_en: The team converted marks made by different participants at two sites on one assistant’s arm into coordinates and compared dispersion ellipses.
+paper-pmid-38654571:
+  name_en: Automatic pterygopalatine fossa segmentation and localisation based on DenseASPP
+  summary_en: The study adds DenseASPP and attention to U-Net for pterygopalatine fossa segmentation. It reports a Dice score of 93.89% and a 95th-percentile Hausdorff distance of 2.53 mm.
+paper-pmid-34779442:
+  name_en: 'Three-dimensional Finger Motion Tracking during Needling: A Solution for the Kinematic Analysis of Acupuncture Manipulation'
+  summary_en: The method tracks several finger joints along three axes and summarizes amplitude, velocity and timing for teaching and comparison.
+paper-pmid-33269840:
+  name_en: '[Design and application of moxibustion mechanical arm]'
+  summary_en: The design combines a controller, servos, feed mechanism, sensors and an operator panel. A main program and interrupt routines share tasks.
+paper-pmid-26406248:
+  name_en: Sensorimotor Learning of Acupuncture Needle Manipulation Using Visual Feedback
+  summary_en: Twenty-one beginners were randomized to concurrent or post-trial visual feedback. Both groups improved on selected trajectory and magnitude measures.
+paper-pmid-32872004:
+  name_en: 'Quality grade classification of China commercial moxa floss using electronic nose: A supervised learning approach'
+  summary_en: The study measured odour profiles of 15 commercial moxa samples using 12 sensors and compared classifiers including neural networks and random forests after feature selection.
+paper-pmid-41074511:
+  name_en: '[Automatic acquisition and analytic procedure of acupuncture manipulation based on optical navigation]'
+  summary_en: An optical navigation system captured motion in an experiment with one miniature pig. The authors processed the signal to study movement parameters.
+paper-pmid-35793897:
+  name_en: '[Study on the quantitative evaluation parameter system for basic acupuncture manipulations based on 3D motion tracking technology]'
+  summary_en: The researchers recorded movements from 19 teachers. A three-dimensional tracking system quantified spatial range, timing and stability.
+paper-pmid-41566741:
+  name_en: '[Acquisition and objective quantification analysis of acupuncture manipulation parameters based on the optical positioning system]'
+  summary_en: Researchers compared optical motion traces with a second measuring instrument and recorded six movement types for quantitative analysis.
+paper-pmid-28664111:
+  name_en: Quantification of the parameters of twisting-rotating acupuncture manipulation using a needle force measurement system
+  summary_en: The experiment measured torque across combinations of rotation angle and frequency and compared readings between conditions.
+paper-pmid-31724363:
+  name_en: '[Application of the interaction teaching mode integrated with virtual anatomy platform in teaching Meridian and Acupoints ]'
+  summary_en: Sixty students studied in two groups for ten class hours each. The authors report higher scores for the interactive group on several practical and feedback measures.
+paper-pmid-28844062:
+  name_en: 'Motion video-based quantitative analysis of the ''lifting-thrusting'' method: a comparison between teachers and students of acupuncture'
+  summary_en: The team extracted joint and motion features from videos of 30 teachers and 60 students and compared three movement tasks.
+paper-pmid-24761187:
+  name_en: Positioning Standardized Acupuncture Points on the Whole Body Based on X-Ray Computed Tomography Images
+  summary_en: Researchers reconstructed bone and surface models from CT and used anatomical landmarks and proportions for localization. About 37% of standard points linked automatically to reference landmarks.
+patent-jp4590627b2:
+  name_en: Haptic feedback in an acupuncture simulator
+  summary_en: The simulator detects contact between a virtual tip and a target region in a three-dimensional model and returns force cues.
+  orgs_en:
+  - Nagoya Institute of Technology
+patent-jp4899048b2:
+  name_en: Comparing measured force traces in acupuncture training
+  summary_en: A training instrument records force over time and displays the trace alongside a stored expert example.
+  orgs_en:
+  - Nagoya Institute of Technology
+patent-kr100824332b1:
+  name_en: Optical signals for acupoint localization
+  summary_en: This design uses differences in the intensity of light returning after scattering in skin to estimate locations.
+  orgs_en:
+  - 재단법인서울대학교산학협력재단
+  - 주식회사 제노시스
+  - 주식회사 모베이스
+patent-kr101256050b1:
+  name_en: An LED acupoint model for interactive quizzes
+  summary_en: The model links point identifiers to LEDs. Learners can press a location to answer a question, and the system can light selected points.
+  orgs_en:
+  - Dongguk University Gyeongju Campus Industry–Academic Cooperation Foundation
+patent-kr102199189b1:
+  name_en: How a mixed-reality simulator scores movement
+  summary_en: A headset overlays targets on a physical model. The system compares motion estimates from sensors with preset ranges and displays deviations.
+  orgs_en:
+  - 아주통신(주)

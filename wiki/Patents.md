@@ -4,11 +4,11 @@
 
 [English](Patents_EN.md) · [收录进度](Coverage.md)
 
-共 437 条题录，按主文献的公开或公告年份排列。已核对 436 条的同族编号，另有 1 条待核对。
+共 442 条题录，按主文献的公开或公告年份排列。已核对 441 条的同族编号，另有 1 条待核对。
 
-按主文献编号统计　CN 325 · KR 52 · JP 27 · US 16 · WO 12 · TW 3 · AU 1 · PL 1
+按主文献编号统计　CN 325 · KR 55 · JP 29 · US 16 · WO 12 · TW 3 · AU 1 · PL 1
 
-含同族链接可查到 716 个不同的文献号　CN 475 · KR 91 · JP 50 · US 45 · WO 31 · TW 9 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
+含同族链接可查到 725 个不同的文献号　CN 475 · KR 96 · JP 54 · US 45 · WO 31 · TW 9 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
 
 可搜索公开号、申请号或同族号。同族文献只计一项。WO 代表国际公布。标题概括技术内容，正式名称、权利要求与法律状态请查原文。
 
@@ -322,7 +322,7 @@
 <a name="catalog-year-2021"></a>
 
 <details>
-<summary>2021 · 22</summary>
+<summary>2021 · 23</summary>
 
 - [*CN113837986A*] **结合传统图像特征和网络特征识别舌象** 系统从同一张舌图分别提取传统视觉特征和神经网络学习的特征，再综合用于识别。 [京东科技控股股份有限公司] 同族 78962520 [[CN113837986A](https://patents.google.com/patent/CN113837986A/zh)] [[CN113837986B](https://patents.google.com/patent/CN113837986B/zh)] · 申请号 CN202011473756.XA
 - [*CN110929511B*] **从四诊记录匹配相关中药信息** 方案从病历中提取症状、舌脉与证候，按语义相似程度查找相关资料。 [清华大学] 同族 69855821 [[CN110929511B](https://patents.google.com/patent/CN110929511B/zh)] [[CN110929511A](https://patents.google.com/patent/CN110929511A/zh)] · 申请号 CN201811027747.0A
@@ -345,6 +345,7 @@
 - [*CN112614565A*] **用知识图谱查找经典名方** 把方剂组成与症状等信息分开整理，以知识图谱连接不同来源的记录，用于候选方检索。 [杨茜] 同族 75229231 [[CN112614565A](https://patents.google.com/patent/CN112614565A/zh)] [[公开文本 PDF](https://patentimages.storage.googleapis.com/24/b0/89/ba1e5600646fc5/CN112614565A.pdf)] · 申请号 CN202011407939.1A
 - [*WO2021028944A1*] **结合三维人体模型与探头反馈的穴位导航** 这项由印度提交的国际申请把影像、导航和探头测量放进同一套系统，在三维人体模型上定位关注区域和穴位。 [Curneu Medtech Innovations Pvt Ltd] 同族 74570935 [[WO2021028944A1](https://patents.google.com/patent/WO2021028944A1/en)] · 申请号 PCT/IN2020/050706
 - [*CN112216383A*] **问完症状，系统何时还需要看舌象？** 先分析已有症状，决定是否追问，再根据问答得到的证素决定是否加入舌诊结果。 [山东众阳健康科技集团有限公司] 同族 74056479 [[CN112216383A](https://patents.google.com/patent/CN112216383A/zh)] [[CN112216383B](https://patents.google.com/patent/CN112216383B/zh)] · 申请号 CN202011155816.3A
+- [*KR102199189B1*] **混合现实训练器怎样给动作打分？** 头戴显示器把虚拟标记叠到模型上。系统将传感器估计的动作参数与预设范围比较，再显示偏差。 [아주통신(주)] 同族 71407727 [[KR102199189B1](https://patents.google.com/patent/KR102199189B1/ko)] [[KR20200073492A](https://patents.google.com/patent/KR20200073492A/ko)] · 申请号 KR1020180161711A
 - [*CN112185567A*] **从临床叙述提取辨证线索** 系统先用 fastText 表示中医临床文本，再通过编码和解码模型把病例描述与证候结果联系起来。 [成都信息工程大学] 同族 73918168 [[CN112185567A](https://patents.google.com/patent/CN112185567A/zh)] [[CN112185567B](https://patents.google.com/patent/CN112185567B/zh)] · 申请号 CN202011368975.1A
 
 </details>
@@ -514,7 +515,7 @@
 <a name="catalog-year-2013"></a>
 
 <details>
-<summary>2013 · 7</summary>
+<summary>2013 · 8</summary>
 
 - [*KR101341065B1*] **可见光、紫外和红外舌图处理** 比较三种光源下的图像，分别提取舌质色泽和舌苔信息。 [尚志大学产学合作团] 同族 48994584 [[KR101341065B1](https://patents.google.com/patent/KR101341065B1/ko)] [[KR20130083613A](https://patents.google.com/patent/KR20130083613A/ko)] · 申请号 KR1020120004316A
 - [*KR101341067B1*] **从声门波形提取四象体质分类特征** 研究对象是声门振动周期内各阶段的时长，需要相应的波形记录。普通语音录音无法直接提供专利所述的测量条件。 [상지대학교산학협력단] 同族 48989175 [[KR101341067B1](https://patents.google.com/patent/KR101341067B1/ko)] [[KR20130075255A](https://patents.google.com/patent/KR20130075255A/ko)] · 申请号 KR1020110143560A
@@ -522,6 +523,7 @@
 - [*CN103366093A*] **早期数字化辨证如何给症状和药物编码** 文献将病症和药物分别编码，从病例文字中提取症状词，再比较不同编码之间的对应关系。 [成都中医药大学] 同族 49367420 [[CN103366093A](https://patents.google.com/patent/CN103366093A/zh)] · 申请号 CN2013103014726A
 - [*KR101265841B1*] **韩医声诊录音的质量检查与重录提示** 系统检查指定词句录音的声学参数，低于阈值时提示重录。用途是把好录音质量关，体质分类是后续任务。 [한국 한의학 연구원] 同族 48176863 [[KR101265841B1](https://patents.google.com/patent/KR101265841B1/ko)] [[KR20130025080A](https://patents.google.com/patent/KR20130025080A/ko)] · 申请号 KR1020110088394A
 - [*KR101265849B1*] **用网格辅助舌照拍摄姿态校正** 韩国韩医学研究院将网格叠加在舌照预览上，让使用者调整拍摄姿态。与拍摄后才自动裁剪的流程相比，这一设计将校正放到采集阶段。 [韩国韩医学研究院] 同族 48666513 [[KR101265849B1](https://patents.google.com/patent/KR101265849B1/en)] · 申请号 KR1020120073169A
+- [*KR101256050B1*] **按压会亮灯的穴位教学模型** 模型把穴位编号和指示灯关联起来，学生可以按压作答，系统也能按题目控制亮灯。 [东国大学庆州校区产学合作团] 同族 48178176 [[KR101256050B1](https://patents.google.com/patent/KR101256050B1/ko)] [[KR20130027160A](https://patents.google.com/patent/KR20130027160A/ko)] · 申请号 KR1020110090557A
 - [*KR101249528B1*] **按方名、出处和组成查韩医处方** 可以从方名、出处、类别、药材等不同入口定位同一条处方资料。题录同时列出公开和授权文本。 [한국 한의학 연구원] 同族 46687999 [[KR101249528B1](https://patents.google.com/patent/KR101249528B1/ko)] [[KR20120070045A](https://patents.google.com/patent/KR20120070045A/ko)] · 申请号 KR1020100131439A
 
 </details>
@@ -529,11 +531,12 @@
 <a name="catalog-year-2012"></a>
 
 <details>
-<summary>2012 · 3</summary>
+<summary>2012 · 4</summary>
 
 - [*AU2011241348A1*] **按三维体表扫描结果投影穴位** 从三维扫描取得体表曲面，按曲面分配显示位置，再投影标记。澳大利亚公开文本下合并列出本国后续版本及美、欧、韩、加和国际公布号。 [韩国韩医学研究院] 同族 44799116 [[AU2011241348A1](https://patents.google.com/patent/AU2011241348A1/en)] [[US9364391B2](https://patents.google.com/patent/US9364391B2/en)] [[EP2559413A4](https://patents.google.com/patent/EP2559413A4/en)] [[KR101157212B1](https://patents.google.com/patent/KR101157212B1/en)] [[AU2011241348B2](https://patents.google.com/patent/AU2011241348B2/en)] [[CA2800325C](https://patents.google.com/patent/CA2800325C/en)] [[WO2011129528A2](https://patents.google.com/patent/WO2011129528A2/en)] · 申请号 AU2011241348A / PCT/KR2011/001656 / KR1020100034254A / EP11768994.3A / US13/640,961 / CA2800325A
 - [*CN102509318A*] **用 24 块标准色校正数字舌照** 方案从蒙赛尔色样中挑选 24 个色块，其中 6 个为灰阶，用于检查拍摄时的亮度和偏色。 [哈尔滨工业大学（深圳）] 同族 46221396 [[CN102509318A](https://patents.google.com/patent/CN102509318A/zh)] · 申请号 CN201110290797XA
 - [*WO2012043935A1*] **综合面像、体型、语音与问卷的体质判别方法** 方案结合四类信息判别四象体质。可用中文公开文本对照韩文国际申请。中韩各有公开和授权文本，同族合并为一项。 [Korea Institute of Oriental Medicine] 同族 45893354 [[WO2012043935A1](https://patents.google.com/patent/WO2012043935A1/ko)] [[KR20120034475A](https://patents.google.com/patent/KR20120034475A/ko)] [[KR101220399B1](https://patents.google.com/patent/KR101220399B1/en)] [[CN103249353A](https://patents.google.com/patent/CN103249353A/zh)] [[CN103249353B](https://patents.google.com/patent/CN103249353B/zh)] · 申请号 PCT/KR2010/009264 / KR20100096068A / CN201080070478.1A
+- [*JP4899048B2*] **在屏幕上比较学员与熟练者的用力变化** 训练器记录压力随时间的变化，在屏幕上显示曲线，还可以与保存的熟练者记录比较。 [名古屋工业大学] 同族 38627394 [[JP4899048B2](https://patents.google.com/patent/JP4899048B2/ja)] [[JP2007252553A](https://patents.google.com/patent/JP2007252553A/ja)] · 申请号 JP2006079952A
 
 </details>
 
@@ -553,8 +556,9 @@
 <a name="catalog-year-2010"></a>
 
 <details>
-<summary>2010 · 7</summary>
+<summary>2010 · 8</summary>
 
+- [*JP4590627B2*] **虚拟接触如何变成手上的阻力？** 系统以三维模型中的目标区域判断虚拟针尖是否接触，再把接触信息转为力觉提示。 [名古屋工业大学] 同族 35321272 [[JP4590627B2](https://patents.google.com/patent/JP4590627B2/ja)] [[JP2005287656A](https://patents.google.com/patent/JP2005287656A/ja)] · 申请号 JP2004104740A
 - [*JP2010198343A*] **查找需要相互鉴别的汉方制剂** 系统保存汉方制剂资料以及容易混淆的制剂之间的链接，便于逐项比较。申请公开文本和授权公告可对照阅读。 [秋田大学] 同族 42823001 [[JP2010198343A](https://patents.google.com/patent/JP2010198343A/ja)] [[JP5470647B2](https://patents.google.com/patent/JP5470647B2/ja)] · 申请号 JP2009042694A
 - [*KR100979506B1*] **三维影像与问卷结合的四象体质分析设备** 装置将三维影像和问卷输入与数据库信息进行比较。可沿同一申请号查阅 2009 年公开文本和 2010 年授权公告。 [학교법인 동의학원] 同族 41359290 [[KR100979506B1](https://patents.google.com/patent/KR100979506B1/ko)] [[KR20090101557A](https://patents.google.com/patent/KR20090101557A/ko)] · 申请号 KR1020080026748A
 - [*CN101785664A*] **头面部成像仪怎样固定拍摄位置** 方案把头部定位、分光成像、照明和校准板放在同一装置内，便于比较不同位置和波段的观测。 [华东师范大学] 同族 42529151 [[CN101785664A](https://patents.google.com/patent/CN101785664A/zh)] [[CN101785664B](https://patents.google.com/patent/CN101785664B/zh)] · 申请号 CN 201010134702
@@ -585,10 +589,11 @@
 <a name="catalog-year-2008"></a>
 
 <details>
-<summary>2008 · 2</summary>
+<summary>2008 · 3</summary>
 
 - [*KR100874186B1*] **面向自主拍摄的舌象采集装置** 关注无人协助时如何完成舌照采集，适合与需要操作员引导的设备比较。 [韩国韩医学研究院] 同族 40150328 [[KR100874186B1](https://patents.google.com/patent/KR100874186B1/ko)] [[KR20080087965A](https://patents.google.com/patent/KR20080087965A/ko)] · 申请号 KR1020070030197A
 - [*US20080139966A1*] **香港理工大学的舌色与纹理贝叶斯分类方法** 从同一张舌照分别提取色彩和纹理特征，用贝叶斯网络综合两类信息。 [香港理工大学] 同族 39499078 [[US20080139966A1](https://patents.google.com/patent/US20080139966A1/en)] · 申请号 US11/608,243
+- [*KR100824332B1*] **用散射光强度推测穴位位置** 这项方案检测皮肤散射后返回的光强，用信号差异推测位置。 [재단법인서울대학교산학협력재단，주식회사 제노시스，주식회사 모베이스] 同族 39572269 [[KR100824332B1](https://patents.google.com/patent/KR100824332B1/ko)] · 申请号 KR1020060111262A
 
 </details>
 

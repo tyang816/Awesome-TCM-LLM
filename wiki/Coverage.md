@@ -15,9 +15,9 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 | --- | ---: | --- | --- |
 | [数据 · Data](Datasets.md) | 582 | 获取条件 Access 582 · 许可备注 Licence notes 582 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 162 | HF 目录 56 条，56 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 437 | 同族号 436 | 族号待查 1 |
+| [专利 · Patents](Patents.md) | 442 | 同族号 441 | 族号待查 1 |
 | [人物 · People](People.md) | 619 | 单列校方导师依据 271 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 1879 | 附代码 80 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 1907 | 附代码 80 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 276 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 141 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 436 patents. 271 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 441 patents. 271 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -95,7 +95,7 @@ Each entry has access and rights notes. Some require an application or have only
 | 赵汉青门诊处方（2025） | — |  [[数据集](https://doi.org/10.5281/zenodo.21947836)] [[代码](https://github.com/zhhqtt/zhao-hanqing-tcm-dataset-2025)] [[v1.3.1](https://zenodo.org/records/21973162)] |
 | AcuGRL 穴位与疾病表型关系图 | 2026-12-26 |  [[DOI](https://doi.org/10.21227/k31k-0335)] [[发布页](https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity)] |
 | 针刺提插与捻转的三维动作追踪数据 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)] |
-| AcuSim | 2026-12-27 |  [[论文](https://doi.org/10.1038/s41597-025-04934-9)] [[Dryad](https://doi.org/10.5061/dryad.zs7h44jkz)] [[示例与读取代码](https://github.com/ZoeApokalypse/acuSim)] [[版本目录](https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c)] [[第 6 版清单](https://datadryad.org/api/v2/versions/355967/files)] |
+| AcuSim | 2026-12-28 |  [[论文](https://doi.org/10.1038/s41597-025-04934-9)] [[Dryad](https://doi.org/10.5061/dryad.zs7h44jkz)] [[示例与读取代码](https://github.com/ZoeApokalypse/acuSim)] [[版本目录](https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c)] [[第 6 版清单](https://datadryad.org/api/v2/versions/355967/files)] |
 | OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系） | 2026-12-26 |  [[代码](https://github.com/OpenTCM01/OpenTCM)] [[论文](https://arxiv.org/abs/2504.20118)] |
 | 20 味常用中药知识图谱 | 2026-12-27 |  [[DOI](https://doi.org/10.57760/sciencedb.21294)] [[发布页](https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8)] |
 | 标准化舌象病理标注数据集 | 2026-12-26 |  [[论文](https://arxiv.org/abs/2507.18288)] [[数据](https://doi.org/10.5061/dryad.1c59zw48r)] [[代码](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset)] [[期刊论文](https://doi.org/10.62762/bish.2026.303296)] [[期刊配套项目](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)] [[DataCite](https://api.datacite.org/dois/10.5061/dryad.1c59zw48r)] |
