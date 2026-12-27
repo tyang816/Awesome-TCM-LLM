@@ -4,7 +4,7 @@
 
 [中文](Datasets.md) · English
 
-Browse 540 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
+Browse 542 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
 
 File counts include documentation, code and archives. A public listing may have restricted files. Check the terms for each component at the source.
 
@@ -410,6 +410,7 @@ File counts include documentation, code and archives. A public listing may have 
 
 ## Benchmarks
 
+- **YHCT V2.1 · 500 Vietnamese traditional medicine questions** · `files listed` — Both v2.0 and v2.1 list 500 questions. The update changes all identifiers and reports 200 AI-assisted rewrites of case descriptions. Answers are held separately. [[Dataset](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500)] [[Link](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d)] [[Link](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/9b063f4cce274f1ad7ae544f95bcf7ef337132e9)]
 - **CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models** · `project catalogue` — The Chinese medical benchmark spans 15 task types and 19 subsets. Its repository lists code covering extraction, applied knowledge and medical ethics. [[Paper](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)] [[Code](https://github.com/zhaozhao436/CMed-Eval)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** · `annotations only` · `CC BY 4.0` · `1 file listed` — The deposit lists 26,432 training pairs and 4,978 development pairs for evidence selection. [[Zenodo](https://zenodo.org/records/24035358)] [[Concept DOI](https://doi.org/10.5281/zenodo.24035357)] [[Version DOI](https://doi.org/10.5281/zenodo.24035358)]
 - **SM-Tongue Original512 · Expert tongue masks** · `check consent and usage rights` — The publisher describes 2,155 tongue images at 512 × 512 with expert masks and overlays. The archive also lists 20 Memory-SAM retrieval examples and has a checksum file. [[Dataset](https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512)]
@@ -491,6 +492,7 @@ File counts include documentation, code and archives. A public listing may have 
 
 ## Instruction / dialogue datasets
 
+- **YHCT-MCQ-Reasoning-10K · Vietnamese traditional medicine questions** · `files listed` — The release lists 10,174 training and 535 test records. Its schema includes source and page identifiers, question type, an answer letter and a message sequence. [[Dataset](https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K)] [[Link](https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K/tree/ca14075a06e2471979f9f2f61766767a19ba128b)]
 - **Xinghe Neijing SFT v3** · `files listed` — The card reports 570 instructions, split into 370 academic scenarios across 41 chapters, 50 definitions and 150 model identity prompts. [[Dataset](https://huggingface.co/datasets/zsyjsld/neijing-sft-v3)] [[v1.2](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)]
 - **HSQ-TD · Health Qigong instruction data** · `public record` · `CC BY-NC-SA 4.0` — The deposit describes 57,843 qigong instruction examples. Check the terms for source textbooks and articles separately from the dataset. [[Dataset](https://doi.org/10.57760/sciencedb.35843)]
 - **neijing-sft-v1.2** · `files listed` — The Xinghe 1.2 data listing contains a single JSONL file without an explicit licence tag. The count of 570 and licence on v3 apply only to v3. [[Dataset](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)] [[v3](https://huggingface.co/datasets/zsyjsld/neijing-sft-v3)]

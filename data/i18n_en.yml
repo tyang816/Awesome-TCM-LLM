@@ -12870,3 +12870,128 @@ ds-oasis-korean-keywords:
 ds-omop-korean-hospital-supplement:
   name_en: Korean hospital OMOP conversion supplement
   summary_en: The publisher registers one Word supplement for the hospital conversion study. Review it alongside the paper and project code. Its inventory lists no patient charts.
+patent-us20230178210a1:
+  name_en: Linking acupuncture sessions to symptom reports
+  summary_en: Patients select symptom levels before and after a session. The system stores both ratings with the technique used.
+  orgs_en:
+  - Seirin Corp
+patent-cn114996477a:
+  name_en: A graph of five concept types in the Treatise on Cold Damage
+  summary_en: The method organizes diseases, patterns, symptoms, treatment principles and formulas into a hierarchy before extracting relations from the text.
+  orgs_en:
+  - Hunan University of Chinese Medicine
+patent-cn118395021a:
+  name_en: Tracking changing attributes in a Chinese medicine graph
+  summary_en: The system identifies when graph attributes change and considers stability and regularity during retrieval.
+  orgs_en:
+  - First Affiliated Hospital of Anhui Medical University
+patent-cn119537544a:
+  name_en: Using a knowledge graph to train a model for herb processing questions
+  summary_en: The proposal extracts entities, attributes and relations from processing texts and uses the graph to train and fine-tune a language model for questions.
+  orgs_en:
+  - Guangzhou University of Traditional Chinese Medicine
+patent-cn117494811a:
+  name_en: Finding passages for a graph of medical classics
+  summary_en: The method maps terms from a table of contents to page ranges, checks them against a specialist vocabulary and assigns passages to categories.
+  orgs_en:
+  - Nanjing Dajing Tcm Information Technology Co ltd
+patent-cn116543414a:
+  name_en: Quantifying redness and purple hues after tongue classification
+  summary_en: An ensemble classifies tongue images. A second step estimates redness for four classes and purple hue for two others.
+  orgs_en:
+  - Guangdong Xinhuangpu Joint Innovation Institute Of Traditional Chinese Medicine
+patent-cn112216383a:
+  name_en: Deciding when a symptom interview needs tongue information
+  summary_en: The system uses symptom relationships to decide whether to ask more questions, then evaluates whether to include tongue information.
+  orgs_en:
+  - Shandong Msunhealth Technology Group Co Ltd
+patent-cn109102899a:
+  name_en: Normalizing symptom phrases before pattern matching
+  summary_en: The method separates clinical descriptions into phrases, matches standard symptom terms and estimates their weights from previous cases.
+  orgs_en:
+  - Sichuan Gooddoctor Cloud Clinic Technology Co ltd
+patent-cn106803012b:
+  name_en: Predicting formula categories from ingredients and dose
+  summary_en: A topic model links ingredients to functions. A support vector machine combines principal and supporting ingredients with term weights to classify formulas.
+  orgs_en:
+  - Qianjiang College of Hangzhou Normal University
+patent-cn1759804a:
+  name_en: Combining tongue and pulse features with interview data
+  summary_en: The design extracts pulse and tongue features and integrates them with listening, smelling and interview findings in a Bayesian network.
+  orgs_en:
+  - Zhejiang University ZJU
+patent-cn205215184u:
+  name_en: A device for collecting tongue, face and pulse information
+  summary_en: The utility model brings image and pulse acquisition together for comparing signals from different sources.
+  orgs_en:
+  - Nankai University
+patent-cn107729714a:
+  name_en: Scoring formulas with fuzzy representations of symptoms and herbs
+  summary_en: The proposal represents location, nature and state as fuzzy sets and combines matrices to obtain pattern and prescription indices.
+  orgs_en:
+  - Affiliated Hospital Of Henan Academy Of Traditional Chinese Medicine
+patent-cn117076689a:
+  name_en: Planning a manufacturing route with a process graph
+  summary_en: The proposal defines process concepts and relations and organizes production data into a graph for selecting manufacturing steps.
+  orgs_en:
+  - Zhejiang University ZJU
+patent-cn107066814a:
+  name_en: Following four-examination records through hospital analytics
+  summary_en: The workflow connects data capture and retrieval with comparisons of Chinese and conventional medicine records and hospital analysis.
+  orgs_en:
+  - Nanjing Post and Telecommunication University
+patent-cn116364278a:
+  name_en: Separating model training and uploaded records
+  summary_en: The proposed system separates model creation from data upload and learns features from records already stored in a data library.
+  orgs_en:
+  - Hunan Traditional Chinese Medical College
+patent-cn114528419a:
+  name_en: Retrieving similar cases while writing a clinical record
+  summary_en: The system structures cases as a graph and compares entities across dimensions to retrieve earlier records during documentation.
+  orgs_en:
+  - Nanjing Dajing Tcm Information Technology Co ltd
+patent-cn116580808a:
+  name_en: Separate predictions for patterns and formulas
+  summary_en: The method encodes interactions among symptoms and projects the results into separate spaces for pattern and formula networks.
+  orgs_en:
+  - Harbin Liman Artificial Intelligence Application Software Co ltd
+patent-cn118212977a:
+  name_en: Predicting herb pairs from historical records and graph features
+  summary_en: The proposal builds a network of herb pairs from historical texts and learns traditional and biological features with graph convolutions.
+  orgs_en:
+  - Institute of Materia Medica of CACMS
+patent-cn118349657b:
+  name_en: Turning a traversal of a herb graph into an answer
+  summary_en: The system locates entities from the question, follows relations in a herb graph and presents matches as a natural-language answer.
+  orgs_en:
+  - Hunan Vocational College of Science and Technology
+patent-cn119581064b:
+  name_en: Choosing the next symptom question
+  summary_en: The proposal ranks follow-up questions by relationships between symptoms, diseases and disease characteristics.
+  orgs_en:
+  - Qingdao Pangu Robot Co ltd
+patent-cn113593698b:
+  name_en: From symptom co-occurrence to pattern recognition
+  summary_en: Symptoms recorded together form graph edges. The method calculates pointwise mutual information and updates node representations with graph attention.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+ds-yhct-reasoning:
+  name_en: YHCT-MCQ-Reasoning-10K · Vietnamese traditional medicine questions
+  summary_en: The release lists 10,174 training and 535 test records. Its schema includes source and page identifiers, question type, an answer letter and a message sequence.
+  orgs_en:
+  - Maverfrick
+ds-yhct-pilot:
+  name_en: YHCT V2.1 · 500 Vietnamese traditional medicine questions
+  summary_en: Both v2.0 and v2.1 list 500 questions. The update changes all identifiers and reports 200 AI-assisted rewrites of case descriptions. Answers are held separately.
+  orgs_en:
+  - hoaiduc
+hf-hanviet-yhct:
+  name_en: Han–Viet medical translation · Qwen3.6-27B GGUF
+  summary_en: The configuration requests Vietnamese translations of classical texts, medicinal verses and modern Chinese with Sino-Vietnamese terminology. Q4_K_M and Q8_0 files are listed.
+  orgs_en:
+  - thuy99
+hf-hanviet-yhct-v2:
+  name_en: Han–Viet medical translation · Qwen3.6-27B with readings, v2
+  summary_en: The inference configuration adds character readings from hanviet.json. Unlisted characters remain unchanged. Both the source and its readings are supplied to the model.
+  orgs_en:
+  - thuy99

@@ -2,17 +2,17 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**3,993 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**4,018 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
 | **查论文** | [论文与工具 1626](wiki/Papers.md) · [综述 247](wiki/Surveys.md) · [附代码 79](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 540](wiki/Datasets.md) · [版本与访问 540](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
-| **选模型** | [模型与产品 152](wiki/Models.md) · [中医权重入口 58](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
+| **找数据** | [完整目录 542](wiki/Datasets.md) · [版本与访问 542](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **选模型** | [模型与产品 154](wiki/Models.md) · [中医权重入口 60](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 619](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 314](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **追踪进展** | [专利 335](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
 **按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 254](wiki/Topics.md#catalog-topic-2) · [脉象 80](wiki/Topics.md#catalog-topic-3) · [针灸 194](wiki/Topics.md#catalog-topic-4) · [安全评价 66](wiki/Topics.md#catalog-topic-5)
 
@@ -42,6 +42,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 评测多模态问答 | TCM-Ladder | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [代码](https://github.com/orangeshushu/TCM-Ladder) · [数据](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [榜单](https://tcmladder.com) |
 | 统一研究数据的标注 | [7 组国标与 ISO 对照](data/research/2026-12-27-standards-and-data.md) | 舌象、脉象、图谱与临床术语 |
 | 选择舌照数据 | [TCM-Tongue](https://doi.org/10.5061/dryad.1c59zw48r) · [DMT](https://github.com/yjy-97/DMT/blob/main/README.md) | [13 份资料与标注](data/research/2026-12-27-tongue.md) · [舌象、脉象和闻诊怎么比](data/research/2026-12-27-diagnostic-signals.md) |
+| 比较汉越医籍翻译 | [逐字读音设置](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json) · [YHCT](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d) | [版本、试题与 21 个专利族](data/research/2026-12-28-medical-translation.md) |
 | 核对数据与代码版本 | [脉搏波文件](https://doi.org/10.6084/m9.figshare.28287185.v1) · [IF-RCNet](https://doi.org/10.5281/zenodo.14874334) | [脉搏、舌图与体质问卷](data/research/2026-12-27-data-versions.md) |
 | 选择针灸 AI 数据 | [CS-A](https://doi.org/10.6084/m9.figshare.c.7030580.v1) · [AcuSim](https://doi.org/10.5061/dryad.zs7h44jkz) | [12 份资料与复现条件](data/research/2026-12-27-acupuncture.md) |
 | 复查图谱、处方数据与古籍底本 | [SCEIKG](https://doi.org/10.1145/3815178) · [Set2Set](https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set) | [图谱版本与 33 份馆藏对照](data/research/2026-12-27-graphs-and-editions.md) |
@@ -253,13 +254,15 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 </details>
 
 <details>
-<summary>Hugging Face 上的其他尺寸和 GGUF（47）</summary>
+<summary>Hugging Face 上的其他尺寸和 GGUF（49）</summary>
 
 - **知微 ZhiWei-TCM 0.8B** · `权重可见` — 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **知微 ZhiWei-TCM 27B** · `权重可见` — 知微 27B 基于 Qwen3.5-27B。可选择原版权重、量化版 GGUF，或需搭配底座使用的 LoRA 增量文件。模型卡限制商业使用。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
 - **韩医文本问答 · cnupo23 的 Qwen3.8-27B 合并版** · `文件可见` — 发布者在 Qwen3.8-27B 上用韩医文本问答做微调，再合并权重。训练用 159,498 条。模型卡只报告验证损失，尚无按题型划分的测试结果。 [[模型](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] [[底座](https://huggingface.co/Qwen/Qwen3.8-27B)]
 - **Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029** · `权重可见` — 发布者用中医文本继续训练 Qwen3.5-9B 的指令版，冻结视觉参数，再把新增参数并回模型。本次训练未新增视觉任务或指令微调。 [[模型](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029)] [[版本 7c660c17](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029/tree/7c660c1793e1811a68bb2af4b121c442476af171)]
 - **SHENNONG 神农 · 传统医药文本模型** · `权重可见` — 作者报告用 88,082 条传统医药样例微调 1.5B 版，另有较小的 0.5B 版。模型卡披露了 200 题测试的计分方法与局限，结果仅对应所测版本。第三方另列 12 个 GGUF 文件，含 F16。 [[1.5B](https://huggingface.co/cptlight/shennong-1.5b-sft)] [[0.5B](https://huggingface.co/cptlight/shennong-0.5b-sft)] [[代码](https://github.com/cptlight/shennong)] [[GGUF · mradermacher](https://huggingface.co/mradermacher/shennong-1.5b-sft-GGUF/tree/d1960c43be020499279dab06b7cb674ff66da264)]
+- **汉越医籍翻译 · Qwen3.6-27B 读音辅助版 v2** · `文件可见` — 推理配置增加汉越读音提示。先查 hanviet.json 逐字取音，未收录的字保留原样，再把读音和原句一起交给模型。 [[模型](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2)] [[版本目录](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/tree/9c43729001dc8c7cc0953544f3320fb03b7c5a92)] [[推理设置](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json)]
+- **汉越医籍翻译 · Qwen3.6-27B 量化版** · `文件可见` — 推理配置指定将古代医籍、药性歌诀和现代中文译为越南语，保留中医术语的汉越读法。提供 Q4_K_M 和 Q8_0 两种文件。 [[模型](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF)] [[版本目录](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF/tree/466f7654c290ccc31862cad6f0e483b19bd3ac70)] [[推理设置](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF/blob/466f7654c290ccc31862cad6f0e483b19bd3ac70/inference.json)]
 - **Qwen3-8B 中药学问答 LoRA** · `权重可见` — 增量文件需要 Qwen3-8B 底座。另一个仓库提供合并后的三种 GGUF 文件，可按精度查找。训练涉及教材材料，复用前应核对原始资料的使用范围。 [[模型](https://huggingface.co/chenhaodev/tcm-qwen3-8b-lora)] [[GGUF](https://huggingface.co/chenhaodev/tcm-qwen3-8b-gguf)]
 - **Qwen3-8B 中医体质与基础理论 LoRA** · `仅增量权重` — 侧重体质分类和中医基础理论。发布的是增量权重，运行需配套 Qwen3-8B，训练材料与模型文件的权限应分别核对。 [[模型](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-lora)]
 - **华佗视觉模型的舌图增量权重** · `仅增量权重` — 仓库列出一个增量文件，需另备 HuatuoGPT-Vision-7B。用途根据仓库名与底座记录归类。训练数据、评价结果和再使用许可待核。 [[模型](https://huggingface.co/wwabc/tongue-diagnosis-lora)]
@@ -335,9 +338,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 540 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 542 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（87） · 中药组方 / 提取物（61） · 临床结构化 / 处方（29） · 通用中文医疗（15） · 东亚传统医学（178） · 原始书籍 / 预训练语料（27） · 评测基准（58） · 考试数据集（13） · 指令/对话数据集（24） · 知识图谱（41） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（87） · 中药组方 / 提取物（61） · 临床结构化 / 处方（29） · 通用中文医疗（15） · 东亚传统医学（178） · 原始书籍 / 预训练语料（27） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -462,7 +465,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专利</summary>
 
 
-[查看 314 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
+[查看 335 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。已核对申请号、申请日和公开号，来源页的同族号仍为空。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)] [[公开记录核对](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 将证候拆成可以比较的要素，结合药材属性筛选候选组合。可沿记录追查筛选依据。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]

@@ -410,6 +410,7 @@
 
 ## 评测基准
 
+- **YHCT V2.1 · 越南传统医学 500 道试题** · `文件可见` — 第二版和 2.1 版各列 500 题。新版更换全部题号，200 项临床描述经 AI 辅助改写，答案单独保管。 [[数据集](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500)] [[版本目录](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d)] [[旧版目录](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/9b063f4cce274f1ad7ae544f95bcf7ef337132e9)]
 - **CMed-Eval 中文医学综合评测** · `项目目录` — 中文综合医学评测，含 15 类任务、19 个子数据集。项目列出评测代码，题目涉及知识抽取、临床知识运用与医学伦理。未核实完整题库的获取条件。 [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)] [[代码](https://github.com/zhaozhao436/CMed-Eval)]
 - **TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering** · `仅开放标注` · `CC BY 4.0` · `列出 1 个文件` — 面向中医问答的证据选择标注，训练集 26,432 对，开发集 4,978 对。公开包保留编号和标签，未附原文和逐题测试标签，需另行取得并对齐来源文本。 [[Zenodo](https://zenodo.org/records/24035358)] [[概念DOI](https://doi.org/10.5281/zenodo.24035357)] [[版本DOI](https://doi.org/10.5281/zenodo.24035358)]
 - **SM-Tongue Original512 舌体分割标注** · `需核对同意和使用范围` — 发布者称收录 2,155 张 512 × 512 舌照，配专家勾画的舌体边界和叠加图。另附 20 个 Memory-SAM 检索示例及压缩包校验文件。复用前需核对受试者授权与数据划分。 [[数据集](https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512)]
@@ -491,6 +492,7 @@
 
 ## 指令/对话数据集
 
+- **YHCT-MCQ-Reasoning-10K · 越南语传统医学问答记录** · `文件可见` — 版本说明列出 10,174 条训练记录和 535 条测试记录。每条包含来源、页码、题型、答案字母和对话等字段。 [[数据集](https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K)] [[版本目录](https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K/tree/ca14075a06e2471979f9f2f61766767a19ba128b)]
 - **杏核《黄帝内经》指令集 v3** · `文件可见` — 作者列出 570 条《黄帝内经》相关指令，含 370 个学术情景、50 条核心定义和 150 条模型身份设定。只有第一组涉及 41 篇原文的情景推演。 [[数据集](https://huggingface.co/datasets/zsyjsld/neijing-sft-v3)] [[v1.2](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)]
 - **HSQ-TD（健身气功指令微调数据集）** · `公开记录` · `CC BY-NC-SA 4.0` — 数据登记页介绍了健身气功相关的 57,843 条微调指令。样本由教材和文献整理而来，复用前需区分数据集许可和原始教材权利。 [[数据集](https://doi.org/10.57760/sciencedb.35843)]
 - **黄帝内经SFT指令集** · `文件可见` — v1.2 与杏核 1.2 模型配套。该数据页列出一份 JSONL 文件，未独立注明许可。请勿把 v3 公布的 570 条或其许可套到此版。 [[数据集](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2)] [[v3](https://huggingface.co/datasets/zsyjsld/neijing-sft-v3)]

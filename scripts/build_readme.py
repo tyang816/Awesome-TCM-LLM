@@ -1384,6 +1384,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[TCM-Tongue]({tongue}) · [DMT]({dmt}) | "
                      f"[{t('13 份资料与标注', '13 datasets and labels')}]({path}) · "
                      f"[{t('舌象、脉象和闻诊怎么比', 'Comparing tongue, pulse and voice')}](data/research/2026-12-27-diagnostic-signals.md{'' if zh else '#english'}) |")
+    if {"hf-hanviet-yhct", "hf-hanviet-yhct-v2", "ds-yhct-pilot"} <= index.keys():
+        path = "data/research/2026-12-28-medical-translation.md" + ("" if zh else "#english")
+        cfg = index["hf-hanviet-yhct-v2"]["links"]["推理设置"]
+        pilot = index["ds-yhct-pilot"]["links"]["版本目录"]
+        lines.append(f"| {t('比较汉越医籍翻译', 'Compare Han–Viet translation')} | "
+                     f"[{t('逐字读音设置', 'Character readings')}]({cfg}) · [YHCT]({pilot}) | "
+                     f"[{t('版本、试题与 21 个专利族', 'Revisions, questions and 21 patent families')}]({path}) |")
     if {"ds-pulse-vascular-age", "tool-ifrcnet-v1"} <= index.keys():
         path = "data/research/2026-12-27-data-versions.md" + ("" if zh else "#english")
         pulse = index["ds-pulse-vascular-age"]["links"]["DOI"]

@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（58）
+## 中医模型与权重（60）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -22,6 +22,8 @@
 | 2026 | 韩医文本问答 · cnupo23 的 Qwen3.8-27B 合并版 | [qwen3.8-27b-kiom](<https://huggingface.co/cnupo23/qwen3.8-27b-kiom>) |
 | 2026 | SHENNONG 神农 · 传统医药文本模型 | [1.5B](<https://huggingface.co/cptlight/shennong-1.5b-sft>) · [0.5B](<https://huggingface.co/cptlight/shennong-0.5b-sft>) · [代码](<https://github.com/cptlight/shennong>) |
 | 2026 | 小道 (Dao1) | [Dao1-30b-a3b](<https://huggingface.co/CMLM/Dao1-30b-a3b>) · [论文](<https://doi.org/10.57967/hf/7969>) |
+| 2026 | 汉越医籍翻译 · Qwen3.6-27B 量化版 | [Qwen3.6-27B-hanviet-yhct-GGUF](<https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF>) |
+| 2026 | 汉越医籍翻译 · Qwen3.6-27B 读音辅助版 v2 | [Qwen3.6-27B-hanviet-yhct-GGUF-v2](<https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2>) |
 | 2026 | 岐黄 AI · LSAN 中医分类模型 | [LSAN](<https://huggingface.co/zw1223/qihuang-ai-model>) |
 | 2026 | 舌照分类模型文件（somtamrich 发布） | [tcm-tongue-classification-model](<https://huggingface.co/somtamrich/tcm-tongue-classification-model>) |
 | 2026 | Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029 | [TCM-Qwen3.5-9B-Instruct-CPT-1029](<https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029>) |
@@ -163,7 +165,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（540）
+## 数据版本与访问（542）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -469,6 +471,8 @@
 | 2026 | 两版 WHO 标准中的 49 个脉诊术语中英对照 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21858469>) |
 | 2026 | 80 个中医术语的英译选择与模型回答 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21783713>) · [出处](<https://doi.org/10.1075/term.00097.yu>) |
 | 2026 | xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain · f0ec4cbd · 文件可见 | [记录](<https://huggingface.co/datasets/xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain>) · [版本](<https://huggingface.co/datasets/xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain/tree/f0ec4cbd805c8c3ed3d928377de12e8efe7480b9>) |
+| 2026 | YHCT V2.1 · 越南传统医学 500 道试题 · 003cddc5 · 文件可见 | [记录](<https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500>) · [版本](<https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d>) |
+| 2026 | YHCT-MCQ-Reasoning-10K · 越南语传统医学问答记录 · ca14075a · 文件可见 | [记录](<https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K>) · [版本](<https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K/tree/ca14075a06e2471979f9f2f61766767a19ba128b>) |
 | 2026 | 古今医案云平台 · 需登录 | [记录](<https://www.yiankb.com/>) |
 | 2026 | 医宗金鉴知识三元组 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.013fv>) |
 | 2026 | 中药饮片图像集 · Zenodo 归档 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23587575>) |

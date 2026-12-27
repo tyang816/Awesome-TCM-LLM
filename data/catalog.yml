@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tcmlm.cn/
-  updated_at: '2026-12-27'
+  updated_at: '2026-12-28'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -17714,7 +17714,7 @@ items:
   links:
     DOI: https://doi.org/10.1109/cibcb.2014.6845525
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - pulse-cnn9
   - hist-2021-ensemble-learning-based-puls
@@ -17722,6 +17722,7 @@ items:
   - surv-pmid-34247564
   - pulse-ppw-pregnancy
   - paper-pmid-29951104
+  - surv-pmid-28664048
 - id: pulse-ppw-pregnancy
   name: 脉搏压力波与妊娠的机器学习对应
   type: resource
@@ -22972,10 +22973,12 @@ items:
   links:
     主页: https://person.zju.edu.cn/chengyy
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://person.zju.edu.cn/chengyy
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - patent-cn117076689a
 - id: person-qu-haibin
   name: 瞿海斌
   type: person
@@ -22990,7 +22993,9 @@ items:
   links:
     主页: http://www.cps.zju.edu.cn/59113/list.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-28'
+  related_ids:
+  - patent-cn117076689a
 - id: person-liao-jie
   name: 廖杰
   type: person
@@ -23756,12 +23761,13 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/2517.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://xxgc.hnucm.edu.cn/info/1036/2517.htm
   supervision_checked_at: '2026-12-26'
   related_ids:
   - patent-cn117591655a
+  - patent-cn114996477a
 - id: person-wei-changfa
   name: 韦昌法
   type: person
@@ -23776,10 +23782,12 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/3990.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3990.htm
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - patent-cn114996477a
 - id: person-dong-changwu
   name: 董昌武
   type: person
@@ -26120,10 +26128,12 @@ items:
   links:
     主页: https://person.zju.edu.cn/gongxc
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://person.zju.edu.cn/gongxc
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - patent-cn117076689a
 - id: person-yang-ming
   name: 杨明
   type: person
@@ -29783,7 +29793,7 @@ items:
     论文: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1154294/full
   doi: 10.3389/fphys.2023.1154294
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - surv-pmid-38715181
   - paper-pmid-34242868
@@ -29799,6 +29809,7 @@ items:
   - paper-pmid-34423031
   - paper-pmid-39065853
   - paper-pmid-42180691
+  - paper-pmid-24108717
 - id: li2025-acugraph-protocol
   name: Li 等：计算机与手法选穴辅助膝骨关节炎物理治疗的随机对照试验方案
   type: resource
@@ -54794,8 +54805,10 @@ items:
     更正: https://doi.org/10.1371/journal.pdig.0001000
     Europe PMC: https://europepmc.org/article/MED/38100393
     更正题录: https://pubmed.ncbi.nlm.nih.gov/40901813/
+    预印本 v2: https://arxiv.org/abs/2303.17807v2
+    版本登记: https://api.datacite.org/dois/10.48550/arxiv.2303.17807
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.
   doi: 10.1371/journal.pdig.0000416
   pmid: '38100393'
@@ -54824,6 +54837,7 @@ items:
   - hist-2004-ontology-development-for-uni
   - paper-pmid-33665087
   - paper-pmid-34064891
+  - ds-yhct-pilot
   correction_doi: 10.1371/journal.pdig.0001000
   correction_date: '2025-09-03'
   first_publication_date: '2023-12-15'
@@ -64416,7 +64430,9 @@ items:
   links:
     数据集: https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-yhct-reasoning
 - id: ds-tcmindex-syn1-04
   name: TCM Index · 虚实夹杂证与肝相关证候
   type: dataset
@@ -98382,7 +98398,7 @@ items:
   year: 2026
   venue: IEEE J Biomed Health Inform
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '30'
   issue: '8'
   pages: 7204-7217
@@ -98403,6 +98419,8 @@ items:
   - paper-pmid-34242868
   - hkbu-smartphone-coating-2020
   - paper-pmid-42137180
+  - paper-pmid-38617943
+  - paper-pmid-39559704
 - id: paper-pmid-42826304
   type: resource
   name: 'Integrating tongue image and health examination records for MASLD risk prediction via multimodal deep learning: A prospective diagnostic accuracy study'
@@ -99668,7 +99686,7 @@ items:
   year: 2021
   venue: Artif Intell Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '118'
   article_number: '102110'
   date: 2021.05.26
@@ -99691,6 +99709,8 @@ items:
   - paper-doi-4ca214ca19e4
   - paper-pmid-40342857
   - paper-pmid-39118805
+  - paper-doi-251825f0de2d
+  - paper-pmid-24108717
 - id: paper-pmid-34423031
   type: resource
   name: A New Method for Syndrome Classification of Non-Small-Cell Lung Cancer Based on Data of Tongue and Pulse with Machine Learning
@@ -99723,7 +99743,7 @@ items:
   year: 2021
   venue: Biomed Res Int
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '2021'
   article_number: '1337558'
   date: 2021.08.11
@@ -99744,6 +99764,9 @@ items:
   - surv-pmid-38715181
   - paper-pmid-40342857
   - pulse-pcos-ml
+  - paper-pmid-24108717
+  - paper-pmid-25797918
+  - paper-pmid-32724328
 - id: paper-pmid-38784768
   type: resource
   name: 'Tongue feature recognition to monitor rehabilitation: deep neural network with visual attention mechanism'
@@ -101163,7 +101186,7 @@ items:
   year: 2024
   venue: Front Cell Infect Microbiol
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '14'
   article_number: '1477638'
   date: 2024.11.04
@@ -101183,6 +101206,7 @@ items:
   - paper-pmid-38914599
   - paper-pmid-38617943
   - paper-pmid-41054419
+  - paper-pmid-40601462
 - id: paper-pmid-36388160
   type: resource
   name: Machine Learning-Based Technique for the Severity Classification of Sublingual Varices according to Traditional Chinese Medicine
@@ -103737,7 +103761,7 @@ items:
   year: 2020
   venue: Evid Based Complement Alternat Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '2020'
   article_number: '9081641'
   date: 2020.11.26
@@ -103750,6 +103774,7 @@ items:
   - surv-pmid-38715181
   - paper-pmid-36873141
   - paper-pmid-37854059
+  - paper-pmid-32724328
 - id: paper-pmid-32614604
   type: resource
   name: 'A Quantitative Diagnostic Method for Phlegm and Blood Stasis Syndrome in Coronary Heart Disease Using Tongue, Face, and Pulse Indexes: An Exploratory Pilot Study'
@@ -103778,7 +103803,7 @@ items:
   year: 2020
   venue: J Altern Complement Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '26'
   issue: '8'
   pages: 729-737
@@ -103793,6 +103818,7 @@ items:
   - paper-pmid-41461706
   - surv-zhang2021
   - paper-pmid-42180691
+  - paper-pmid-19552599
 - id: paper-pmid-21954670
   type: resource
   name: Study on intelligent syndrome differentiation in traditional Chinese medicine based on multiple information fusion methods
@@ -105750,7 +105776,7 @@ items:
   year: 2022
   venue: JMIR Med Inform
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '10'
   issue: '4'
   article_number: e29290
@@ -105767,6 +105793,7 @@ items:
   - paper-pmid-38303427
   - surv-tian2024
   - tcm-bert-cnn-sd
+  - paper-pmid-33588265
 - id: paper-pmid-31495823
   type: resource
   name: 'Text and Practice in East Asian Medicine: The Structure of East Asian Medical Knowledge Examined by Donguibogam Currents in Contemporary South Korea'
@@ -106110,7 +106137,7 @@ items:
   year: 2015
   venue: Sci Rep
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '5'
   article_number: '9395'
   date: 2015.03.23
@@ -106124,6 +106151,7 @@ items:
   - paper-pmid-33588265
   - paper-pmid-29651775
   - paper-pmid-31614636
+  - paper-pmid-34423031
 - id: paper-pmid-28494849
   type: resource
   name: Identification and classification of traditional Chinese medicine syndrome types among senior patients with vascular mild cognitive impairment using latent tree analysis
@@ -106189,7 +106217,7 @@ items:
   year: 2020
   venue: Evid Based Complement Alternat Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '2020'
   article_number: '7854325'
   date: 2020.07.07
@@ -106200,6 +106228,8 @@ items:
   related_ids:
   - paper-pmid-30380087
   - paper-pmid-33588265
+  - paper-pmid-33294001
+  - paper-pmid-34423031
 - id: paper-pmid-28702077
   type: resource
   name: A research on syndrome element differentiation based on phenomenology and mathematical method
@@ -107718,7 +107748,7 @@ items:
     专利: https://patents.google.com/patent/CN117591655A/zh
     公开文本 PDF: https://patentimages.storage.googleapis.com/b1/fc/e9/b47f1c447e357a/CN117591655A.pdf
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202311718179.XA
   filing_date: '2023-12-13'
   publication_date: '2024-02-23'
@@ -107737,6 +107767,7 @@ items:
   related_ids:
   - person-yan-junfeng
   - person-liu-qingping
+  - patent-cn118349657b
 - id: patent-cn119943259a
   name: 用多层图谱整理方剂推理依据
   type: patent
@@ -107818,7 +107849,7 @@ items:
     授权公告 PDF: https://patentimages.storage.googleapis.com/68/ca/ea/a6c4bbd4ab40a8/CN107016438B.pdf
     CN107016438B: https://patents.google.com/patent/CN107016438B/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN201710244610.XA
   filing_date: '2017-04-14'
   publication_date: '2017-08-04'
@@ -107838,6 +107869,7 @@ items:
     date: '2020-08-11'
   related_ids:
   - patent-cn112168142b
+  - patent-cn107729714a
 - id: patent-cn110827990b
   name: 把《伤寒论》辨证要素连成分层图谱
   type: patent
@@ -108143,7 +108175,7 @@ items:
     专利: https://patents.google.com/patent/CN105808931B/zh
     CN105808931A: https://patents.google.com/patent/CN105808931A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN201610120318.2A
   filing_date: '2016-03-03'
   publication_date: '2019-05-07'
@@ -108161,6 +108193,8 @@ items:
     application_number: CN201610120318.2A
     source: https://patents.google.com/patent/CN105808931A/zh
     date: '2016-07-27'
+  related_ids:
+  - patent-us20230178210a1
 - id: patent-cn107977671b
   name: 用多任务网络区分舌象特征
   type: patent
@@ -108248,7 +108282,7 @@ items:
     公开文本 PDF: https://patentimages.storage.googleapis.com/5a/69/19/23ba5d8b43bf1b/CN110189383A.pdf
     CN110189383B: https://patents.google.com/patent/CN110189383B/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN201910568779.XA
   filing_date: '2019-06-27'
   publication_date: '2019-08-30'
@@ -108271,6 +108305,7 @@ items:
     date: '2021-07-02'
   related_ids:
   - pat-us20080139966a1
+  - patent-cn116543414a
 - id: patent-cn110334211a
   name: 从病案文字构建中医诊疗图谱
   type: patent
@@ -108286,7 +108321,7 @@ items:
   links:
     专利: https://patents.google.com/patent/CN110334211A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN201910518050.1A
   filing_date: '2019-06-14'
   publication_date: '2019-10-15'
@@ -108306,6 +108341,7 @@ items:
   - patent-cn110827990b
   - patent-cn110838368a
   - patent-cn116805013a
+  - patent-cn114528419a
 - id: patent-cn112168142b
   name: 用神经网络整理痛经辨证信息
   type: patent
@@ -108361,7 +108397,7 @@ items:
     专利: https://patents.google.com/patent/CN112614565A/zh
     公开文本 PDF: https://patentimages.storage.googleapis.com/24/b0/89/ba1e5600646fc5/CN112614565A.pdf
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202011407939.1A
   filing_date: '2020-12-04'
   publication_date: '2021-04-06'
@@ -108378,6 +108414,7 @@ items:
   priority_date: '2020-12-04'
   related_ids:
   - patent-cn113268511a
+  - patent-cn117076689a
 - id: patent-cn113268511a
   name: 从问诊描述检索古方
   type: patent
@@ -108439,7 +108476,7 @@ items:
     公开文本 PDF: https://patentimages.storage.googleapis.com/6e/33/b5/6d35d95cf949e4/CN113628726A.pdf
     CN113628726B: https://patents.google.com/patent/CN113628726B/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202110913252.3A
   filing_date: '2021-08-10'
   publication_date: '2021-11-09'
@@ -108460,6 +108497,8 @@ items:
     date: '2023-12-26'
   related_ids:
   - patent-cn112820375a
+  - patent-cn118395021a
+  - patent-cn116580808a
 - id: patent-cn113989269b
   name: 定位舌面图像里的齿痕
   type: patent
@@ -108513,7 +108552,7 @@ items:
     专利: https://patents.google.com/patent/CN115602273A/zh
     公开文本 PDF: https://patentimages.storage.googleapis.com/66/70/a3/ec493df351d3b2/CN115602273A.pdf
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202211281449.0A
   filing_date: '2022-10-19'
   publication_date: '2023-01-13'
@@ -108528,6 +108567,7 @@ items:
   priority_date: '2022-10-19'
   related_ids:
   - pat-cn106933994b
+  - patent-cn116364278a
 - id: patent-cn116805013a
   name: 利用术语图谱检索中医药视频
   type: patent
@@ -109209,7 +109249,7 @@ items:
   year: 2021
   venue: Biomed Pharmacother
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '137'
   article_number: '111367'
   date: 2021.02.13
@@ -109221,6 +109261,7 @@ items:
   - paper-pmid-25797918
   - paper-pmid-32724328
   - paper-pmid-39966886
+  - paper-pmid-35384854
 - id: paper-pmid-29983719
   type: resource
   name: Precise Detection of Wrist Pulse Using Digital Speckle Pattern Interferometry
@@ -109364,7 +109405,7 @@ items:
   year: 2013
   venue: Integr Med Res
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '2'
   issue: '1'
   pages: 7-17
@@ -109377,6 +109418,7 @@ items:
   - lee2015-pulse-htn-pilot
   - paper-doi-f58bb151218e
   - paper-doi-3364d4c53a5c
+  - pulse-dcnn-wrist
 - id: paper-pmid-28113961
   type: resource
   name: 'Generalized Feature Extraction for Wrist Pulse Analysis: From 1-D Time Series to 2-D Matrix'
@@ -109979,7 +110021,7 @@ items:
   year: 2009
   venue: J Altern Complement Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '15'
   issue: '7'
   pages: 727-734
@@ -109995,6 +110037,7 @@ items:
   - paper-pmid-36993786
   - tcm-bert-cnn-sd
   - paper-pmid-36873141
+  - paper-pmid-32614604
 - id: paper-pmid-18059676
   type: resource
   name: Automated tongue segmentation in hyperspectral images for medicine
@@ -110263,7 +110306,7 @@ items:
   pages: 148779-148789
   volume: '7'
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-39065853
   - paper-tongue-li-hsv-2017
@@ -110283,6 +110326,7 @@ items:
   - survey-pmid-35997110
   - paper-pmid-38372910
   - paper-doi-61d4b477cae8
+  - paper-pmid-34412836
 - id: paper-doi-d077160ed2c4
   type: resource
   name: 'Modernizing Tongue Diagnosis: AI Integration With Traditional Chinese Medicine for Precise Health Evaluation'
@@ -110432,7 +110476,7 @@ items:
   year: 2013
   venue: IEEE Trans Image Process
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '22'
   issue: '12'
   pages: 5336-5347
@@ -110469,6 +110513,9 @@ items:
   - paper-tongue-bhatnagar-2024
   - paper-tongue-kawanabe-2016
   - paper-pmid-36805220
+  - paper-pmid-34412836
+  - paper-pmid-34423031
+  - shi2023-tongue-lung-cancer
 - id: paper-doi-09137499d160
   type: resource
   name: Tongue diagnosis method for extraction of effective region and classification of tongue coating
@@ -111060,7 +111107,7 @@ items:
   year: 2024
   venue: Heliyon
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '10'
   issue: '7'
   article_number: e29269
@@ -111076,6 +111123,7 @@ items:
   - paper-pmid-41377689
   - paper-pmid-39246581
   - paper-pmid-39559704
+  - paper-pmid-40601462
 - id: paper-doi-19b8dc5d71e6
   type: resource
   name: 'TIM‐Net: A multi‐label classification network for TCM tongue images fusing global‐local features'
@@ -113220,3 +113268,878 @@ items:
   verified_at: '2026-12-27'
   related_ids:
   - park2026-tkm-omop
+- id: patent-us20230178210a1
+  name: 针灸前后的症状变化如何与操作记录对应？
+  type: patent
+  year: 2023
+  date: 2023.06.08
+  venue: US20230178210A1
+  orgs:
+  - Seirin Corp
+  summary_zh: 患者在针灸前后各选一次症状程度。系统把两次选择和当次操作保存在一起，供回看。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    专利: https://patents.google.com/patent/US20230178210A1/en
+    DE112021000738T5: https://patents.google.com/patent/DE112021000738T5/zh
+    CN115104158A: https://patents.google.com/patent/CN115104158A/zh
+    JP2022039510A: https://patents.google.com/patent/JP2022039510A/en
+    WO2022044912A1: https://patents.google.com/patent/WO2022044912A1/en
+    JP6892169B1: https://patents.google.com/patent/JP6892169B1/en
+  status: published
+  verified_at: '2026-12-28'
+  application_number: US17/912,772
+  filing_date: '2021-08-18'
+  publication_date: '2023-06-08'
+  family_checked_at: '2026-12-28'
+  original_title: Acupuncture and Moxibustion Treatment Support Apparatus, Acupuncture and Moxibustion Treatment Support Method, Acupuncture and MoxibustionTreatment Support Program, and Acupuncture and Moxibustion Treatment Support System
+  inventors:
+  - Ryoichi Nakano
+  - Masahiro Kikuchi
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '76464506'
+  priority_date: '2020-08-28'
+  family_members:
+  - publication: DE112021000738T5
+    application_number: DE112021000738.6T
+    source: https://patents.google.com/patent/DE112021000738T5/zh
+    date: '2022-12-22'
+  - publication: CN115104158A
+    application_number: CN202180014631.7A
+    source: https://patents.google.com/patent/CN115104158A/zh
+    date: '2022-09-23'
+  - publication: JP2022039510A
+    application_number: JP2020144579A
+    source: https://patents.google.com/patent/JP2022039510A/en
+    date: '2022-03-10'
+  - publication: WO2022044912A1
+    application_number: PCT/JP2021/030177
+    source: https://patents.google.com/patent/WO2022044912A1/en
+    date: '2022-03-03'
+  - publication: JP6892169B1
+    application_number: JP2020144579A
+    source: https://patents.google.com/patent/JP6892169B1/en
+    date: '2021-06-23'
+  related_ids:
+  - patent-cn105808931b
+- id: patent-cn114996477a
+  name: 怎样把《伤寒论》中的病、证、症、法、方连起来？
+  type: patent
+  year: 2022
+  date: 2022.09.02
+  venue: CN114996477A
+  orgs:
+  - 湖南中医药大学
+  summary_zh: 从原文区分疾病、证候、症状、治法和方剂，先整理概念层级，再提取实体之间的联系。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN114996477A/en
+    中文文本: https://patents.google.com/patent/CN114996477A/zh
+    CN114996477B: https://patents.google.com/patent/CN114996477B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202210673087.3A
+  filing_date: '2022-06-15'
+  publication_date: '2022-09-02'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于伤寒论的知识图谱构建方法和装置
+  inventors:
+  - 晏峻峰
+  - 刘东波
+  - 韦昌法
+  - 文志华
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '83035190'
+  priority_date: '2022-06-15'
+  family_members:
+  - publication: CN114996477B
+    application_number: CN202210673087.3A
+    source: https://patents.google.com/patent/CN114996477B/zh
+    date: '2025-04-18'
+  related_ids:
+  - person-yan-junfeng
+  - person-wei-changfa
+- id: patent-cn118395021a
+  name: 中医药知识图谱里的属性变了，查询结果怎么跟着变？
+  type: patent
+  year: 2024
+  date: 2024.07.26
+  venue: CN118395021A
+  orgs:
+  - 安徽中医药大学第一附属医院
+  summary_zh: 方案先找出属性发生变化的时间点，再用稳定性和变化规律来帮助查询。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN118395021A/en
+    中文文本: https://patents.google.com/patent/CN118395021A/zh
+    CN118395021B: https://patents.google.com/patent/CN118395021B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202410806456.0A
+  filing_date: '2024-06-21'
+  publication_date: '2024-07-26'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于知识图谱的中医药智能查询系统
+  inventors:
+  - 忻凌
+  - 汪瀚
+  - 王丽
+  - 方妍妍
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '91991436'
+  priority_date: '2024-06-21'
+  family_members:
+  - publication: CN118395021B
+    application_number: CN202410806456.0A
+    source: https://patents.google.com/patent/CN118395021B/zh
+    date: '2024-08-20'
+  related_ids:
+  - patent-cn113628726a
+- id: patent-cn119537544a
+  name: 大模型如何回答中药炮制问题？
+  type: patent
+  year: 2025
+  date: 2025.02.28
+  venue: CN119537544A
+  orgs:
+  - 广州中医药大学
+  summary_zh: 从炮制资料抽取实体、属性和关系，用整理后的图谱训练和微调语言模型，再接收自然语言提问。
+  tags:
+  - patent
+  - llm
+  links:
+    专利: https://patents.google.com/patent/CN119537544A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202411614574.8A
+  filing_date: '2024-11-13'
+  publication_date: '2025-02-28'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于中药炮制知识图谱的智能问答系统
+  inventors:
+  - 陈平平
+  - 汪颖
+  - 夏荃
+  - 唐跃豪
+  - 杨小雅
+  - 刘秀峰
+  - 彭少卓
+  - 谭定英
+  - 周子楠
+  - 何嘉政
+  - 黄静坡
+  - 何奕逊
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '94710295'
+  priority_date: '2024-11-13'
+- id: patent-cn117494811a
+  name: 怎样从中医古籍目录定位知识图谱的原文？
+  type: patent
+  year: 2024
+  date: 2024.02.02
+  venue: CN117494811A
+  orgs:
+  - 南京大经中医药信息技术有限公司
+  summary_zh: 从目录提取关键词，按页码找到候选段落，再用专业词表筛选内容并归入相应类别。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN117494811A/zh
+    CN117494811B: https://patents.google.com/patent/CN117494811B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202311549672.3A
+  filing_date: '2023-11-20'
+  publication_date: '2024-02-02'
+  family_checked_at: '2026-12-28'
+  original_title: 中医典籍的知识图谱构建方法及系统
+  inventors:
+  - 赵静
+  - 赵亚茹
+  - 吴冰
+  - 樊静
+  - 刘松
+  - 刘冬
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '89682763'
+  priority_date: '2023-11-20'
+  family_members:
+  - publication: CN117494811B
+    application_number: CN202311549672.3A
+    source: https://patents.google.com/patent/CN117494811B/zh
+    date: '2024-05-28'
+- id: patent-cn116543414a
+  name: 分完舌色后，怎样量化偏红或偏紫的程度？
+  type: patent
+  year: 2023
+  date: 2023.08.04
+  venue: CN116543414A
+  orgs:
+  - 广东省新黄埔中医药联合创新研究院
+  summary_zh: 先由多个模型合并判断舌色。四类舌色另算红度，两类舌色另算紫度。
+  tags:
+  - patent
+  - tongue
+  links:
+    专利: https://patents.google.com/patent/CN116543414A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202310305163.XA
+  filing_date: '2023-03-24'
+  publication_date: '2023-08-04'
+  family_checked_at: '2026-12-28'
+  original_title: 多模型融合的舌质颜色分类及舌质红度和紫度量化方法
+  inventors:
+  - 董秀
+  - 陈虹
+  - 郭朋
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '87454965'
+  priority_date: '2023-03-24'
+  related_ids:
+  - patent-cn110189383a
+- id: patent-cn112216383a
+  name: 问完症状，系统何时还需要看舌象？
+  type: patent
+  year: 2021
+  date: 2021.01.12
+  venue: CN112216383A
+  orgs:
+  - 山东众阳健康科技集团有限公司
+  summary_zh: 先分析已有症状，决定是否追问，再根据问答得到的证素决定是否加入舌诊结果。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN112216383A/zh
+    CN112216383B: https://patents.google.com/patent/CN112216383B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202011155816.3A
+  filing_date: '2020-10-26'
+  publication_date: '2021-01-12'
+  family_checked_at: '2026-12-28'
+  original_title: 基于证素和深度学习的中医智能问诊舌诊综合系统
+  inventors:
+  - 孙钊
+  - 吴军
+  - 王爱
+  - 高希余
+  - 樊昭磊
+  - 冯德杰
+  - 王琪琪
+  - 李涛
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '74056479'
+  priority_date: '2020-10-26'
+  family_members:
+  - publication: CN112216383B
+    application_number: CN202011155816.3A
+    source: https://patents.google.com/patent/CN112216383B/zh
+    date: '2023-02-21'
+- id: patent-cn109102899a
+  name: 病历里的不同说法怎样归成同一个症状？
+  type: patent
+  year: 2018
+  date: 2018.12.28
+  venue: CN109102899A
+  orgs:
+  - Sichuan Gooddoctor Cloud Clinic Technology Co Ltd
+  summary_zh: 把四诊描述拆成短语，映射到标准症状，再按既有医案计算区分不同证型的权重。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN109102899A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201810805208.9A
+  filing_date: '2018-07-20'
+  publication_date: '2018-12-28'
+  family_checked_at: '2026-12-28'
+  original_title: 基于机器学习与大数据的中医智能辅助系统及方法
+  inventors:
+  - 薛源
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '64846994'
+  priority_date: '2018-07-20'
+- id: patent-cn106803012b
+  name: 用药物组合和剂量预测方剂的功效类别
+  type: patent
+  year: 2019
+  date: 2019.03.22
+  venue: CN106803012B
+  orgs:
+  - 杭州师范大学钱江学院
+  summary_zh: 方案从方剂和中药资料中学习主题，结合君药、臣药和词频权重，用支持向量机给新方剂分类。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN106803012B/zh
+    CN106803012A: https://patents.google.com/patent/CN106803012A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201611244641.7A
+  filing_date: '2016-12-29'
+  publication_date: '2019-03-22'
+  family_checked_at: '2026-12-28'
+  original_title: 基于概率主题模型和中药基本属性的方剂功能预测方法
+  inventors:
+  - 王李冬
+  - 勾治践
+  - 胡克用
+  - 张赟
+  - 叶霞
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '58985228'
+  priority_date: '2016-12-29'
+  family_members:
+  - publication: CN106803012A
+    application_number: CN201611244641.7A
+    source: https://patents.google.com/patent/CN106803012A/zh
+    date: '2017-06-06'
+- id: patent-cn1759804a
+  name: 舌象、脉象和问诊信息怎样合在一起？
+  type: patent
+  year: 2006
+  date: 2006.04.19
+  venue: CN1759804A
+  orgs:
+  - 浙江大学
+  summary_zh: 先分别识别舌象和脉象特征，再用贝叶斯网络结合闻诊、问诊信息推断证候。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN1759804A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CNA2005100613726A
+  filing_date: '2005-11-02'
+  publication_date: '2006-04-19'
+  family_checked_at: '2026-12-28'
+  original_title: 中医四诊合参智能辨证方法
+  inventors:
+  - 王慧燕
+  - 程翼宇
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '36706116'
+  priority_date: '2005-11-02'
+- id: patent-cn205215184u
+  name: 怎样在一套装置里采集舌象、面象和脉象？
+  type: patent
+  year: 2016
+  date: 2016.05.11
+  venue: CN205215184U
+  orgs:
+  - 南开大学
+  summary_zh: 这份实用新型把图像采集和脉搏采集放在同一套系统里，便于对照不同来源的数据。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN205215184U/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201520592701.9U
+  filing_date: '2015-08-05'
+  publication_date: '2016-05-11'
+  family_checked_at: '2026-12-28'
+  original_title: 中医智能诊断专家系统
+  inventors:
+  - 刘国华
+  - 吴虹
+  - 李欣然
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '55890287'
+  priority_date: '2015-08-05'
+- id: patent-cn107729714a
+  name: 如何把病症和药物特征换算成组方分数？
+  type: patent
+  year: 2018
+  date: 2018.02.23
+  venue: CN107729714A
+  orgs:
+  - 河南省中医药研究院附属医院
+  summary_zh: 方案把位置、性质和状态分别编码为模糊集合，再由矩阵计算证候和处方指数。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN107729714A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201711011708.7A
+  filing_date: '2017-10-26'
+  publication_date: '2018-02-23'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中药组方设计及疗效评价数学模型构建方法
+  inventors:
+  - 范军铭
+  - 范航
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '61212790'
+  priority_date: '2017-10-26'
+  related_ids:
+  - patent-cn107016438a
+- id: patent-cn117076689a
+  name: 从中药工艺知识图谱到生产路线
+  type: patent
+  year: 2023
+  date: 2023.11.17
+  venue: CN117076689A
+  orgs:
+  - 浙江大学
+  summary_zh: 先定义工艺中有哪些对象和关系，再把采集到的工艺信息整理成图谱，供选择生产步骤。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN117076689A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202311058115.1A
+  filing_date: '2023-08-21'
+  publication_date: '2023-11-17'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中药制药工艺路线智能设计方法
+  inventors:
+  - 程翼宇
+  - 瞿海斌
+  - 龚行楚
+  - 兰婧
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '88716646'
+  priority_date: '2023-08-21'
+  related_ids:
+  - patent-cn112614565a
+  - person-cheng-yiyu
+  - person-qu-haibin
+  - person-gong-xingchu
+- id: patent-cn107066814a
+  name: 四诊资料进入医院数据系统后怎样使用？
+  type: patent
+  year: 2017
+  date: 2017.08.18
+  venue: CN107066814A
+  orgs:
+  - 南京邮电大学
+  summary_zh: 系统将四诊采集、资料查询、中西医信息对照和医院数据分析安排在同一流程中。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN107066814A/en
+    中文文本: https://patents.google.com/patent/CN107066814A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201710138130.5A
+  filing_date: '2017-03-09'
+  publication_date: '2017-08-18'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于望闻问切协同的中医智能辅助诊断系统
+  inventors:
+  - 郭永安
+  - 刘彤
+  - 郭晓敏
+  - 朱洪波
+  - 杨龙祥
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '59622067'
+  priority_date: '2017-03-09'
+- id: patent-cn116364278a
+  name: 中医辅助分析的训练数据和上传资料如何区分？
+  type: patent
+  year: 2023
+  date: 2023.06.30
+  venue: CN116364278A
+  orgs:
+  - 湖南中医药高等专科学校
+  summary_zh: 系统分别设计模型构建和数据上传环节。模型构建模块使用已有资料库的数据学习特征。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN116364278A/en
+    中文文本: https://patents.google.com/patent/CN116364278A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202310411425.0A
+  filing_date: '2023-04-18'
+  publication_date: '2023-06-30'
+  family_checked_at: '2026-12-28'
+  original_title: 基于中医大数据分析的人工智能辅助诊断方法及系统
+  inventors:
+  - 李强
+  - 董小艳
+  - 刘鑫烨
+  - 陈玲
+  - 唐振华
+  - 黄宇辉
+  - 张彬彬
+  - 汪厚莲
+  - 胡明岸
+  - 姚伟平
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '86908297'
+  priority_date: '2023-04-18'
+  related_ids:
+  - patent-cn115602273a
+- id: patent-cn114528419a
+  name: 写病历时怎样查找相似的旧医案？
+  type: patent
+  year: 2022
+  date: 2022.05.24
+  venue: CN114528419A
+  orgs:
+  - 南京大经中医药信息技术有限公司
+  summary_zh: 把病案中的信息整理成图谱，按多个维度找出关联，在书写病历时返回相近的历史案例。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN114528419A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202210436297.0A
+  filing_date: '2022-04-25'
+  publication_date: '2022-05-24'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中医智能病案推荐方法及推荐系统
+  inventors:
+  - 李文友
+  - 赵静
+  - 董桂峰
+  - 尹杰
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '81627977'
+  priority_date: '2022-04-25'
+  related_ids:
+  - patent-cn110334211a
+- id: patent-cn116580808a
+  name: 症状组合如何分别用于证型和方剂预测？
+  type: patent
+  year: 2023
+  date: 2023.08.11
+  venue: CN116580808A
+  orgs:
+  - 哈尔滨黎曼人工智能应用软件有限责任公司
+  summary_zh: 把多个症状之间的联系编码后，分别映射到证型和药方两个空间，交给不同的网络处理。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN116580808A/en
+    中文文本: https://patents.google.com/patent/CN116580808A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202310486491.4A
+  filing_date: '2023-04-28'
+  publication_date: '2023-08-11'
+  family_checked_at: '2026-12-28'
+  original_title: 基于机器学习的中医开方方法及系统
+  inventors:
+  - 曹瑜彬
+  - 姜淑君
+  - 姜维
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '87538930'
+  priority_date: '2023-04-28'
+  related_ids:
+  - patent-cn113628726a
+- id: patent-cn118212977a
+  name: 用古籍与图神经网络研究中药药对
+  type: patent
+  year: 2024
+  date: 2024.06.18
+  venue: CN118212977A
+  orgs:
+  - 中国中医科学院中药研究所
+  summary_zh: 将古籍药对整理成网络，用图卷积学习传统属性和现代生物信息两类特征，再用于药对配伍预测。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN118212977A/zh
+    NL2037986A: https://patents.google.com/patent/NL2037986A/en
+    NL2037986B1: https://patents.google.com/patent/NL2037986B1/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202410459468.0A
+  filing_date: '2024-04-17'
+  publication_date: '2024-06-18'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中药药对配伍预测方法及系统
+  inventors:
+  - 李兵
+  - 王晶爱
+  - 牛琪锴
+  - 曾子玲
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '91452190'
+  priority_date: '2024-04-17'
+  family_members:
+  - publication: NL2037986A
+    application_number: NL2037986A
+    source: https://patents.google.com/patent/NL2037986A/en
+    date: '2025-11-03'
+  - publication: NL2037986B1
+    application_number: NL2037986A
+    source: https://patents.google.com/patent/NL2037986B1/zh
+    date: '2025-11-11'
+- id: patent-cn118349657b
+  name: 如何从中药名称查到一段可读的回答？
+  type: patent
+  year: 2024
+  date: 2024.09.27
+  venue: CN118349657B
+  orgs:
+  - 湖南科技职业学院
+  summary_zh: 从中药资料中识别实体和关系，按提问中的实体遍历图谱，把找到的结果组织成自然语言。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN118349657B/zh
+    CN118349657A: https://patents.google.com/patent/CN118349657A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202410540264.XA
+  filing_date: '2024-04-30'
+  publication_date: '2024-09-27'
+  family_checked_at: '2026-12-28'
+  original_title: 基于知识图谱的中药智能查询问答系统及方法
+  inventors:
+  - 戴玲
+  - 刘向前
+  - 郑兴
+  - 张君
+  - 陈淑娟
+  - 贺天旭
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '91820735'
+  priority_date: '2024-04-30'
+  family_members:
+  - publication: CN118349657A
+    application_number: CN202410540264.XA
+    source: https://patents.google.com/patent/CN118349657A/zh
+    date: '2024-07-16'
+  related_ids:
+  - patent-cn117591655a
+- id: patent-cn119581064b
+  name: 问诊系统下一步该问什么？
+  type: patent
+  year: 2025
+  date: 2025.09.05
+  venue: CN119581064B
+  orgs:
+  - 青岛盘古机器人有限公司
+  summary_zh: 系统利用症状之间及其与疾病、病性之间的关系，给尚未询问的症状排序。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN119581064B/en
+    中文文本: https://patents.google.com/patent/CN119581064B/zh
+    CN119581064A: https://patents.google.com/patent/CN119581064A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202411640331.1A
+  filing_date: '2024-11-18'
+  publication_date: '2025-09-05'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于中医病症关系知识图谱的问诊优先级计算方法
+  inventors:
+  - 刘朝群
+  - 汪诗雨
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '94801229'
+  priority_date: '2024-11-18'
+  family_members:
+  - publication: CN119581064A
+    application_number: CN202411640331.1A
+    source: https://patents.google.com/patent/CN119581064A/zh
+    date: '2025-03-07'
+- id: patent-cn113593698b
+  name: 从症状共现到证型识别
+  type: patent
+  year: 2023
+  date: 2023.04.18
+  venue: CN113593698B
+  orgs:
+  - 电子科技大学
+  summary_zh: 把医案中共同出现的症状连成图，计算症状间的点互信息，再用图注意力网络更新节点表示。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN113593698B/en
+    中文文本: https://patents.google.com/patent/CN113593698B/zh
+    CN113593698A: https://patents.google.com/patent/CN113593698A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202110884629.7A
+  filing_date: '2021-08-03'
+  publication_date: '2023-04-18'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于图注意网络的中医证型识别方法
+  inventors:
+  - 张云
+  - 杨世刚
+  - 刘勇国
+  - 朱嘉静
+  - 李巧勤
+  - 杨尚明
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '78254495'
+  priority_date: '2021-08-03'
+  family_members:
+  - publication: CN113593698A
+    application_number: CN202110884629.7A
+    source: https://patents.google.com/patent/CN113593698A/zh
+    date: '2021-11-02'
+- id: ds-yhct-reasoning
+  type: dataset
+  name: YHCT-MCQ-Reasoning-10K · 越南语传统医学问答记录
+  orgs:
+  - Maverfrick
+  section: 指令/对话数据集
+  summary_zh: 版本说明列出 10,174 条训练记录和 535 条测试记录。每条包含来源、页码、题型、答案字母和对话等字段。
+  venue: Hugging Face
+  year: 2026
+  date: 2026.08.31
+  year_basis: 发布仓库修订时间
+  source_revision: ca14075a06e2471979f9f2f61766767a19ba128b
+  hf_releases:
+  - repo: Maverfrick/YHCT-MCQ-Reasoning-10K
+    revision: ca14075a06e2471979f9f2f61766767a19ba128b
+    checked_at: '2026-12-28'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    splits:
+      train: 10174
+      test: 535
+  links:
+    数据集: https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K
+    版本目录: https://huggingface.co/datasets/Maverfrick/YHCT-MCQ-Reasoning-10K/tree/ca14075a06e2471979f9f2f61766767a19ba128b
+  tags:
+  - qa
+  - corpus
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: No explicit license was found for this revision. Verify permissions with the publisher and upstream rights holders before reuse.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-yhct-pilot
+  - ds-vietnamese-tcm-cpt
+- id: ds-yhct-pilot
+  type: dataset
+  name: YHCT V2.1 · 越南传统医学 500 道试题
+  orgs:
+  - hoaiduc
+  section: 评测基准
+  summary_zh: 第二版和 2.1 版各列 500 题。新版更换全部题号，200 项临床描述经 AI 辅助改写，答案单独保管。
+  venue: Hugging Face
+  year: 2026
+  date: 2026.12.22
+  year_basis: 发布仓库修订时间
+  source_revision: 003cddc56c909101b727fd90e36ec20597d6988d
+  hf_releases:
+  - repo: hoaiduc/YHCT-V2-Pilot-500
+    revision: 003cddc56c909101b727fd90e36ec20597d6988d
+    checked_at: '2026-12-28'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+  links:
+    数据集: https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500
+    版本目录: https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d
+    旧版目录: https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/9b063f4cce274f1ad7ae544f95bcf7ef337132e9
+  tags:
+  - qa
+  - benchmark
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: No explicit license was found for this revision. Verify permissions with the publisher and upstream rights holders before reuse.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-yhct-reasoning
+  - paper-pmid-38100393
+- id: hf-hanviet-yhct
+  type: model_hf
+  name: 汉越医籍翻译 · Qwen3.6-27B 量化版
+  orgs:
+  - thuy99
+  section: Hugging Face 开源模型（精选）
+  summary_zh: 推理配置指定将古代医籍、药性歌诀和现代中文译为越南语，保留中医术语的汉越读法。提供 Q4_K_M 和 Q8_0 两种文件。
+  venue: Hugging Face
+  year: 2026
+  date: 2026.10.11
+  year_basis: 发布仓库修订时间
+  source_revision: 466f7654c290ccc31862cad6f0e483b19bd3ac70
+  hf_releases:
+  - repo: thuy99/Qwen3.6-27B-hanviet-yhct-GGUF
+    revision: 466f7654c290ccc31862cad6f0e483b19bd3ac70
+    checked_at: '2026-12-28'
+    gated: false
+    listing: weights
+    weight_files: 2
+  links:
+    模型: https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF
+    版本目录: https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF/tree/466f7654c290ccc31862cad6f0e483b19bd3ac70
+    推理设置: https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF/blob/466f7654c290ccc31862cad6f0e483b19bd3ac70/inference.json
+  tags:
+  - model
+  - translation
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: No explicit license was found for this revision. Verify permissions with the publisher and upstream rights holders before reuse.
+  reported_bytes: 45857796992
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - hf-hanviet-yhct-v2
+- id: hf-hanviet-yhct-v2
+  type: model_hf
+  name: 汉越医籍翻译 · Qwen3.6-27B 读音辅助版 v2
+  orgs:
+  - thuy99
+  section: Hugging Face 开源模型（精选）
+  summary_zh: 推理配置增加汉越读音提示。先查 hanviet.json 逐字取音，未收录的字保留原样，再把读音和原句一起交给模型。
+  venue: Hugging Face
+  year: 2026
+  date: 2026.11.03
+  year_basis: 发布仓库修订时间
+  source_revision: 9c43729001dc8c7cc0953544f3320fb03b7c5a92
+  hf_releases:
+  - repo: thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2
+    revision: 9c43729001dc8c7cc0953544f3320fb03b7c5a92
+    checked_at: '2026-12-28'
+    gated: false
+    listing: weights
+    weight_files: 2
+  links:
+    模型: https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2
+    版本目录: https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/tree/9c43729001dc8c7cc0953544f3320fb03b7c5a92
+    推理设置: https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json
+  tags:
+  - model
+  - translation
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: No explicit license was found for this revision. Verify permissions with the publisher and upstream rights holders before reuse.
+  reported_bytes: 45857797184
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - hf-hanviet-yhct

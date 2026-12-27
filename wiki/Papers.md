@@ -750,7 +750,7 @@ NER、关系抽取、BERT 类编码器
 <details>
 <summary>2023 · 8</summary>
 
-- [*PLOS Digit Health*] **GPT-4 在韩国韩医师资格考试中的表现** 研究比较多种提示方式下的考试成绩。论文于 2025 年更正作者姓名和研究者标识，引用时应采用更正后的署名。考试表现不能代替临床评价。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38100393/)] [[DOI](https://doi.org/10.1371/journal.pdig.0000416)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/)] [[更正](https://doi.org/10.1371/journal.pdig.0001000)] [[Europe PMC](https://europepmc.org/article/MED/38100393)] [[更正题录](https://pubmed.ncbi.nlm.nih.gov/40901813/)]
+- [*PLOS Digit Health*] **GPT-4 在韩国韩医师资格考试中的表现** 研究比较多种提示方式下的考试成绩。论文于 2025 年更正作者姓名和研究者标识，引用时应采用更正后的署名。考试表现不能代替临床评价。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38100393/)] [[DOI](https://doi.org/10.1371/journal.pdig.0000416)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/)] [[更正](https://doi.org/10.1371/journal.pdig.0001000)] [[Europe PMC](https://europepmc.org/article/MED/38100393)] [[更正题录](https://pubmed.ncbi.nlm.nih.gov/40901813/)] [[预印本 v2](https://arxiv.org/abs/2303.17807v2)] [[版本登记](https://api.datacite.org/dois/10.48550/arxiv.2303.17807)]
 - [*J Vis Exp*] **舌体分割模型的比较与操作演示** 比较多种图像分割模型。可对照像素准确率、召回率和平均交并比的不同含义，并关注复杂拍摄环境下的限制。PubMed 将这项工作列为视频资料。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37125807/)] [[DOI](https://doi.org/10.3791/65140)] [[Europe PMC](https://europepmc.org/article/MED/37125807)]
 - [*World Journal of Traditional Chinese Medicine*] **中医脉诊重测信度与评分者一致性** 两名印度中医执业者对300名受试者做双侧脉诊，评估重测信度和评分者之间是否一致。 [[DOI](https://doi.org/10.4103/2311-8571.388728)]
 - **中医新冠文献 LLM 命名实体识别** 大语言模型用于中医新冠文献命名实体识别的比较研究（预印本） [[DOI](https://doi.org/10.2196/preprints.54346)]
