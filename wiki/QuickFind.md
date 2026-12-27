@@ -163,7 +163,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（532）
+## 数据版本与访问（535）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -257,6 +257,7 @@
 | 2026 | 日本汉方不良反应图谱研究数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.19326538>) |
 | 2026 | 日本 JADER 汉方共同报告分组统计 · 1.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25384209>) |
 | 2026 | 日本汉方与其他用药的共同报告分析 · 10.5281/zenodo.25513132 · 访问受限 | [记录](<https://zenodo.org/records/25513132>) · [出处](<https://doi.org/10.5281/zenodo.25513132>) |
+| 2026 | 日本汉方与常规药物共同报告的分析资料 · 核对发布页 | [记录](<https://zenodo.org/doi/10.5281/zenodo.25521494>) · [出处](<https://doi.org/10.5281/zenodo.25521494>) |
 | 2026 | 医师修订的汉方问诊基准 · 1.3.0 · 访问受限 | [记录](<https://doi.org/10.64898/2026.10.07.26365005>) |
 | 2026 | 韩医药与古文献问答集 · 模型卡统计 · 核对发布页 | [记录](<https://huggingface.co/cnupo23/qwen3.8-27b-kiom>) |
 | 2026 | 韩医领域嵌入对比学习数据 · 8fa43049 · 文件可见 | [记录](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset>) · [版本](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset/tree/8fa43049611a0e5010816c0059068def4f03b745>) |
@@ -525,9 +526,11 @@
 | 2025 | TCMP-300 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-025-05522-7>) |
 | 2025 | 传统方剂—疾病关系标注语料 · v1 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-025-04377-2>) |
 | 2025 | TongueProjectTCM Color Classification · deea1723 · 文件可见 | [记录](<https://huggingface.co/datasets/TongueProjectTCM/color-classification-opensource>) · [版本](<https://huggingface.co/datasets/TongueProjectTCM/color-classification-opensource/tree/deea1723a21186cd16492b6be1f39d13c82bda02>) |
+| 2025 | 舌图筛查综述的第一份补充材料 · 1 · 核对发布页 | [记录](<https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Computerized_tongue_image_analysis_for_non-invasive_disease_screening_a_review/30673110/1>) · [出处](<https://doi.org/10.6084/m9.figshare.30673110.v1>) |
 | 2025 | 舌像分割和分类研究资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.15240589>) |
 | 2025 | TongueAtlas-4K · 10.5281/zenodo.17557646 · 访问受限 | [记录](<https://zenodo.org/records/17557646>) |
 | 2025 | TongueDx 远程舌诊多标签数据集 · 需确认访问条件 | [记录](<https://github.com/tonguedx/tonguedx>) · [出处](<https://arxiv.org/abs/2501.03053>) |
+| 2025 | TonguExpert 舌象数据库与在线分析平台 · 在线阅读 | [记录](<https://www.biosino.org/TonguExpert/index>) |
 | 2025 | tw-tcm · 核对发布页 | [记录](<https://huggingface.co/datasets/minyichen/tw-tcm>) |
 | 2025 | xihao1/Traditional-Chinese-Medicine-Knowledge · 4cb67c9a · 文件可见 | [记录](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge>) · [版本](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge/tree/4cb67c9a1fa825d4d16b3c3a2e51afb69bb1f173>) |
 | 2025 | 模拟舌象特征 · 乳腺癌六种证候分类 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.17066415>) |

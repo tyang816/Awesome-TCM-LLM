@@ -6358,7 +6358,9 @@ expert-natcm-nmpa-88-classical-formulas-draft-2026: NATCM and NMPA joint notice 
 expert-hunan-shicheng-exam-2026: Hunan Provincial Administration of TCM notice (2026-07-14) on the 2026 traditional medicine apprenticeship and special-expertise physician qualification examinations.
 expert-gbt-46946-2025-tibetan-disease-en-2026: Release of the English edition of GB/T 46946-2025 Classification and Codes of Tibetan Medicine Diseases (2026-10-18), China's first foreign-language national standard in ethnic medicine covering 3,036 terms aligned with WHO ICD-11.
 paper-traditional-chinese-medicine-2008-e0652043: 'The Lancet (2008.10.18) TCM study: Traditional Chinese medicine.'
-paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777: 'Science (2003.01.09) TCM study: The New Face of Traditional Chinese Medicine.'
+paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777:
+  summary_en: 'Science (2003.01.09) TCM study: The New Face of Traditional Chinese Medicine.'
+  name_en: The New Face of Traditional Chinese Medicine
 surv-ayurveda-and-traditional-chinese-medicine-a-comp-2005-f41f4381: 'Evidence-based Complementary and Alternative Medicine (2005.01.01, OA) TCM review: Ayurveda and Traditional Chinese Medicine: A Comparative Overview.'
 surv-progress-in-traditional-chinese-medicine-1995-2309fd78: 'Trends in Pharmacological Sciences (1995.06.01) TCM review: Progress in traditional Chinese medicine.'
 surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d: 'BMC Complementary and Alternative Medicine (2013.06.13, OA) TCM review: The quest for modernisation of traditional Chinese medicine.'
@@ -12515,3 +12517,225 @@ patent-cn120353938a:
   summary_en: Historical texts and case records feed an acupuncture graph with incremental updates for visualization.
   orgs_en:
   - Hunan University of Traditional Chinese Medicine
+paper-pmid-39957176:
+  name_en: Research and development of the pulse acquisition system and the pulse biomimetic reproduction system
+  summary_en: The system links pulse capture, physical reproduction and neural analysis of the recorded waveforms.
+paper-pmid-39789284:
+  name_en: Lightweight YOLOv8 for tongue teeth marks and fissures detection based on C2f_DCNv3
+  summary_en: A modified YOLOv8 localizes tooth marks and fissures against varied backgrounds. The study reports 92.77% mean average precision.
+paper-pmid-39344553:
+  name_en: Traditional Chinese Medicine (TCM)-Inspired Fully Printed Soft Pressure Sensor Array with Self-Adaptive Pressurization for Highly Reliable Individualized Long-Term Pulse Diagnostics
+  summary_en: Printed soft sensors and a pressure-adjustable wristband capture pulse signals at multiple wrist positions.
+paper-pmid-39065853:
+  name_en: A Novel Tongue Coating Segmentation Method Based on Improved TransUNet
+  summary_en: An adapted TransUNet combines multiscale features for coating segmentation and reports a Dice score of 96.76%.
+paper-pmid-39047932:
+  name_en: Prediction of hypertension risk based on multiple feature fusion
+  summary_en: Dynamic evidence fusion combines interview and pulse features for a hypertension risk task. Reported five-fold accuracy was 94.08%.
+paper-pmid-38867942:
+  name_en: Wearable multichannel-active pressurized pulse sensing platform
+  summary_en: A wearable platform combines flexible sensors, active pressure control, machine learning and a mobile interface.
+paper-pmid-35395592:
+  name_en: Pressure wrist pulse signal analysis by sparse decomposition using improved Gabor function
+  summary_en: A sparse decomposition represents pressure pulse recordings with a small set of components for binary and multiclass tests.
+surv-pmid-35203039:
+  name_en: 'Wrist pulse signal acquisition and analysis for disease diagnosis: A review'
+  summary_en: This review connects pulse acquisition, signal representation and classification and proposes a benchmark for comparing methods.
+paper-pmid-35062849:
+  name_en: Application research of pulse signal physiology and pathology feature mining in the field of disease diagnosis
+  summary_en: Optical pulse recordings are denoised, smoothed and corrected for drift before three image-based feature methods are compared.
+paper-pmid-33588265:
+  name_en: Modeling of diagnosis for metabolic syndrome by integrating symptoms into physiochemical indexes
+  summary_en: This four-hospital study of 586 people compares metabolic syndrome classifiers using clinical measures and TCM observations.
+paper-pmid-29983719:
+  name_en: Precise Detection of Wrist Pulse Using Digital Speckle Pattern Interferometry
+  summary_en: Digital speckle interferometry measures small changes in wrist surface displacement to recover pulse information.
+paper-pmid-29951104:
+  name_en: Pulse Wave Cycle Features Analysis of Different Blood Pressure Grades in the Elderly
+  summary_en: The study groups 6,075 pulse cycles and compares temporal, statistical and wavelet energy features across blood pressure groups.
+paper-pmid-29709314:
+  name_en: Radial artery pulse waveform analysis based on curve fitting using discrete Fourier series
+  summary_en: A discrete Fourier series fits radial pulse curves as sums of components and provides parameters for comparison.
+surv-pmid-28664048:
+  name_en: Development of pulse diagnostic devices in Korea
+  summary_en: The review traces more than four decades of electromechanical pulse instruments in Korean medicine.
+paper-pmid-28113961:
+  name_en: 'Generalized Feature Extraction for Wrist Pulse Analysis: From 1-D Time Series to 2-D Matrix'
+  summary_en: A matrix representation of wrist pulse series captures both periodic and nonperiodic information.
+paper-pmid-27562483:
+  name_en: A Distinguishing Arterial Pulse Waves Approach by Using Image Processing and Feature Extraction Technique
+  summary_en: Measured pulses are segmented into individual arterial curves before image-based comparisons.
+paper-pmid-26495414:
+  name_en: Syndrome Differentiation Analysis on Mars500 Data of Traditional Chinese Medicine
+  summary_en: The Mars500 analysis selected ten factors from four diagnostic modalities for multilabel pattern classification.
+paper-pmid-25875192:
+  name_en: A study of new pulse auscultation system
+  summary_en: Condenser microphones record pulse vibrations as acoustic signals at three wrist positions.
+paper-pmid-25608317:
+  name_en: An Optimal Pulse System Design by Multichannel Sensors Fusion
+  summary_en: The system combines pressure measurements with additional channels to capture information missed at one point.
+paper-pmid-25522334:
+  name_en: Neural network study for standardizing pulse-taking depth by the width of artery
+  summary_en: A neural network uses contact pressure and sensor displacement to estimate vessel width against ultrasound measurements.
+paper-pmid-23427391:
+  name_en: Recurrence quantification analysis on pulse morphological changes in patients with coronary heart disease
+  summary_en: Recurrence quantification analysis compares pulse morphology in 37 coronary disease inpatients and 37 controls.
+paper-pmid-23366061:
+  name_en: Characteristics of the pulse wave in patients with chronic gastritis and the healthy in Korean medicine
+  summary_en: A Korean medicine study compares right-wrist Guan pulse characteristics in a chronic gastritis study.
+paper-pmid-23057481:
+  name_en: Stringlike pulse quantification study by pulse wave in 3D pulse mapping
+  summary_en: An array of pulse signals is used to compare stringlike and other pulses at different measurement depths.
+paper-pmid-22690242:
+  name_en: Nonlinear Analysis of Auscultation Signals in TCM Using the Combination of Wavelet Packet Transform and Sample Entropy
+  summary_en: Wavelet packet features and sample entropy feed a support vector machine that compares two deficiency groups and healthy controls.
+paper-pmid-22237276:
+  name_en: '[Facial spectrum and color characteristics of five viscera reflecting on the face in sub-health status]'
+  summary_en: The study compares facial spectra and colour at multiple sites across questionnaire and pattern groups.
+paper-pmid-22152772:
+  name_en: '[Influence of brightness value of supranasal point and apex nasi on dominant wavelength and excitation purity in complexion inspection of healthy adults]'
+  summary_en: The study examines brightness, dominant wavelength and saturation at nasal landmarks in 516 healthy adults.
+paper-pmid-21918652:
+  name_en: Validation of a novel traditional chinese medicine pulse diagnostic model using an artificial neural network
+  summary_en: A practitioner rated six wrist sites in 260 people, including 139 in the normotensive and 121 in the hypertensive group.
+paper-pmid-21224202:
+  name_en: Objective research of auscultation signals in Traditional Chinese Medicine based on wavelet packet energy and support vector machine
+  summary_en: A support vector machine compares groups using statistics derived from wavelet packet decomposition of audio.
+paper-pmid-20939984:
+  name_en: Application of voice signal collection and analysis in traditional Chinese medicine syndrome differentiation of deficiency and excess
+  summary_en: The study compares frequency features in 308 recordings divided into four groups of 150, 52, 55 and 51 samples.
+paper-pmid-19552599:
+  name_en: Understanding the reliability of diagnostic variables in a Chinese Medicine examination
+  summary_en: Three practitioners examined 45 adults to study agreement on inspection, palpation and auscultation findings.
+paper-pmid-18059676:
+  name_en: Automated tongue segmentation in hyperspectral images for medicine
+  summary_en: A support vector machine combines spatial and spectral information to segment the tongue in hyperspectral images.
+paper-pmid-18002663:
+  name_en: Pulse image recognition using fuzzy neural network
+  summary_en: The fuzzy neural classifier outputs a label or graded memberships and reports 91% accuracy across 18 pulse patterns.
+paper-pmid-17281266:
+  name_en: Lempel-ziv decomposition based arrhythmic pulses recognition
+  summary_en: A Lempel–Ziv representation of rhythm yielded a reported 90.7% classification accuracy on 140 pulse samples.
+paper-pmid-15992224:
+  name_en: Variability in the traditional Chinese medicine (TCM) diagnoses and herbal prescriptions provided by three TCM practitioners for 40 patients with rheumatoid arthritis
+  summary_en: Three practitioners assessed 40 people with rheumatoid arthritis. The study separates agreement across practitioners from consistency within each treatment plan.
+paper-doi-8a5810dfb8d0:
+  name_en: An improved tongue image segmentation algorithm based on Deeplabv3+ framework
+  summary_en: A modified DeepLabv3+ combines multiscale and low-level features. Reported mean IoU rose from 98.77% to 99.13%.
+paper-doi-249a84d5955e:
+  name_en: A FAST AND EFFECTIVE SEGMENTATION ALGORITHM WITH AUTOMATIC REMOVAL OF INEFFECTIVE FEATURES ON TONGUE IMAGES
+  summary_en: Brightness thresholds around the lower mouth remove distracting regions before tongue colour measurement.
+paper-doi-92f933e414e1:
+  name_en: A Novel Approach for Color Tongue Image Extraction Based on Random Walk Algorithm
+  summary_en: The method connects local regions and uses a random walk to separate the tongue from its background.
+paper-doi-251825f0de2d:
+  name_en: 'Tonguenet: Accurate Localization and Segmentation for Tongue Images Using Deep Neural Networks'
+  summary_en: The 2019 TongueNet combines multiscale localization and segmentation using a feature pyramid.
+paper-doi-d077160ed2c4:
+  name_en: 'Modernizing Tongue Diagnosis: AI Integration With Traditional Chinese Medicine for Precise Health Evaluation'
+  summary_en: The study tests a Cv-Swin Transformer on a ten-class task with 5,365 tongue images.
+paper-doi-9970dfe08264:
+  name_en: 'TCMINet: Face Parsing for Traditional Chinese Medicine Inspection via a Hybrid Neural Network With Context Aggregation'
+  summary_en: The authors created TCMID annotations and used a hybrid network to parse facial regions for TCM inspection.
+paper-doi-4d264117842d:
+  name_en: Human Pulse Diagnosis for Medical Assessments Using a Wearable Piezoelectret Sensing System
+  summary_en: A wearable piezoelectret with a layered structure senses pressure changes associated with the pulse.
+paper-pmid-24108717:
+  name_en: Statistical analysis of tongue images for feature extraction and diagnostics
+  summary_en: The authors estimate a tongue colour gamut in a CIE diagram and derive features for classification.
+paper-doi-09137499d160:
+  name_en: Tongue diagnosis method for extraction of effective region and classification of tongue coating
+  summary_en: The method uses contour and colour differences to select regions for tongue coating classification.
+paper-pmid-25923936:
+  name_en: A non-contact pulse automatic positioning measurement system for traditional Chinese medicine
+  summary_en: An automatic positioning system locates wrist pulse measurement sites without direct skin contact.
+paper-doi-793d80affec0:
+  name_en: Feature extraction and recognition for pulse waveform in Traditional Chinese Medicine based on hemodynamics principle
+  summary_en: Pulse wave velocity and a reflection factor are evaluated as features for distinguishing pulse patterns.
+paper-doi-18757dd0301c:
+  name_en: Classification of Tongue Images Based on Doublet SVM
+  summary_en: The study combines oriented gradient histograms with a doublet SVM and reports 89.1% accuracy.
+paper-doi-e8cacce2e977:
+  name_en: Tongue Image Classification Based on the TSVM
+  summary_en: A transductive support vector machine uses labelled and unlabelled images to estimate a classification boundary.
+paper-doi-9231a0a5a3da:
+  name_en: Tongue image classification based on Universum SVM
+  summary_en: The study tests how auxiliary examples outside the target classes affect a Universum SVM.
+paper-doi-f5a373e11a66:
+  name_en: Classifying Tongue Images using Deep Transfer Learning
+  summary_en: A transfer learning pipeline reuses features from a pretrained network for tongue image classification.
+paper-pmid-35646381:
+  name_en: 'Perceptions of traditional Chinese medicine doctors about using wearable devices and traditional Chinese medicine diagnostic instruments: A mixed-methodology study'
+  summary_en: Survey responses from 385 TCM physicians address portability, operation, interaction and training needs.
+paper-doi-279ed74a9b1a:
+  name_en: Medical application of fuzzy theory to the diagnostic system of tongue inspection in traditional Chinese medicine
+  summary_en: An early fuzzy system represents tongue observations in rules for deficiency, excess, cold and heat patterns.
+paper-doi-0755cf1119cd:
+  name_en: Features for automated tongue image shape classification
+  summary_en: The authors propose shape descriptors and compare classifiers on 303 tongue images.
+paper-doi-b382d8035a1a:
+  name_en: Classification of tongue images based on doublet and color space dictionary
+  summary_en: A colour dictionary and doublet comparisons combine local features with similarities between images.
+paper-doi-0df1657bfe6e:
+  name_en: ZHENG classification in Traditional Chinese Medicine based on modified specular-free tongue images
+  summary_en: The study modifies highlight removal before extracting colour-space features for pattern classification.
+paper-doi-58fa69de747f:
+  name_en: SVR based color calibration for tongue image
+  summary_en: A reference colour chart and support vector regression provide a calibration method for tongue photographs.
+paper-doi-f5547a439ef2:
+  name_en: Extraction of tongue feature related to TCM physique based on image processing
+  summary_en: The authors use image processing to quantify tongue features studied in TCM constitution research.
+paper-doi-1221760e3f99:
+  name_en: Tongue Image Segmentation using Hybrid Multilevel Otsu Thresholding and Harmony Search Algorithm
+  summary_en: Multilevel Otsu thresholding and harmony search are combined to segment tongue images under different parameter settings.
+paper-doi-5ce5a16f4da0:
+  name_en: Research about Tongue Image of Traditional Chinese Medicine(TCM) Based on Artificial Intelligence Technology
+  summary_en: Tongue images from 200 participants were labelled for a multitask model that recognizes several visual features.
+paper-pmid-38617943:
+  name_en: Application of intelligent tongue image analysis in Conjunction with microbiomes in the diagnosis of MAFLD
+  summary_en: The study compares tongue image and oral microbiome features in 92 people with MAFLD and 74 healthy participants.
+paper-doi-19b8dc5d71e6:
+  name_en: 'TIM‐Net: A multi‐label classification network for TCM tongue images fusing global‐local features'
+  summary_en: TIM-Net combines global and local features and uses confidence to select regions for multilabel prediction.
+paper-doi-c6a47a789902:
+  name_en: Tongue image color correction method based on root polynomial regression
+  summary_en: Root-polynomial regression maps chart colours to reference values and evaluates the correction in CIELAB.
+paper-doi-7ef417dcd569:
+  name_en: Color tongue image segmentation using fuzzy Kohonen networks and genetic algorithm
+  summary_en: A two-stage approach combines fuzzy Kohonen clustering and a genetic algorithm for colour tongue segmentation.
+paper-doi-f90a7d410932:
+  name_en: The segmentation of the body of tongue based on the improved snake algorithm in traditional chinese medicine
+  summary_en: An improved active contour method initializes the boundary automatically before segmenting the tongue body.
+paper-doi-f5daf2833d56:
+  name_en: Machine learning for tongue diagnosis
+  summary_en: This early study compares tongue classification methods in the Weka machine learning environment.
+paper-doi-0dd9a3fbad96:
+  name_en: Computational complexity of image processing algorithms for an intelligent mobile enabled tongue diagnosis scheme
+  summary_en: The study assesses computational complexity to inform mobile implementations of tongue image processing.
+paper-doi-757ab52e667b:
+  name_en: Classification of TCM Pulse Diagnoses Based on Pulse and Periodic Features from Personal Health Data
+  summary_en: Random forests and deep learning use pulse waveforms and periodic personal health features for multilabel prediction.
+surv-doi-7f52caa5d8ae:
+  name_en: 'Application of artificial intelligence in tongue diagnosis of traditional Chinese medicine: A review'
+  summary_en: This review surveys AI analysis of tongue images and distinguishes TCM pattern prediction from disease classification.
+paper-doi-bc0d141c2cd0:
+  name_en: Using convolutional neural network for diabetes mellitus diagnosis based on tongue images
+  summary_en: A convolutional classifier was evaluated on 422 images in the diabetes group and 422 in the healthy group.
+paper-doi-4ca214ca19e4:
+  name_en: Tongue image segmentation and tongue color classification based on deep learning
+  summary_en: IAUNet isolates the tongue before networks are compared on a colour classification task.
+paper-dr-tongue-aaai-2025:
+  name_en: 'Dr. Tongue: Sign-Oriented Multi-label Detection for Remote Tongue Diagnosis'
+  summary_en: The model reduces acquisition variation before SignNet identifies local signs for multilabel prediction.
+ds-tonguexpert-phenotypes:
+  name_en: TonguExpert image and phenotype database
+  summary_en: The portal describes de-identified images from 5,992 people and 697 phenotypes. Four manual labels and five predictions form the nine categorical fields. Another 688 features are continuous.
+tool-tongue-sample-selection:
+  name_en: Tongue image sample selection
+  summary_en: This code compares white-coating annotations, fissure grades and sample selection in TMC-Tongue v5 and TonguExpert. It includes checks, an environment record and expected outputs.
+ds-tongue-screening-review-supplement:
+  name_en: Tongue screening review supplement
+  summary_en: The publisher registered the first supplement to the tongue screening review on Figshare. Version 1 lists one archive linked to the review DOI.
+ds-kampo-jader-screen:
+  name_en: Kampo and conventional medicine co-reporting in JADER
+  summary_en: This JADER research record describes 1,800 ingredient-level and 2,448 formula-level combinations, with code, frozen dictionaries and result tables.

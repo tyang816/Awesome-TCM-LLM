@@ -1382,7 +1382,8 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         path = "data/research/2026-12-27-tongue.md" + ("" if zh else "#english")
         lines.append(f"| {t('选择舌照数据', 'Choose tongue images')} | "
                      f"[TCM-Tongue]({tongue}) · [DMT]({dmt}) | "
-                     f"[{t('13 份资料、标注与复现代码', '13 resources, labels and code')}]({path}) |")
+                     f"[{t('13 份资料与标注', '13 datasets and labels')}]({path}) · "
+                     f"[{t('舌象、脉象和闻诊怎么比', 'Comparing tongue, pulse and voice')}](data/research/2026-12-27-diagnostic-signals.md{'' if zh else '#english'}) |")
     if {"ds-cs-a-acupoint-corpus", "ds-acusim", "ds-tcmacueval-091"} <= index.keys():
         path = "data/research/2026-12-27-acupuncture.md" + ("" if zh else "#english")
         corpus = index["ds-cs-a-acupoint-corpus"]["links"]["DOI"]
