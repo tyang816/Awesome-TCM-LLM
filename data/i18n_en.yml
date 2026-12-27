@@ -2489,7 +2489,7 @@ patent-cn122599028a:
   name_en: Four-dimensional assessment of environment, time and individual patterns
 person-li-shao:
   name_en: Shao Li
-  summary_en: Professor and doctoral supervisor directing the Institute for TCM-X at Tsinghua. His work spans drug target prediction, herb combinations and the GastroTCM consultation model. See the institute for current admissions.
+  summary_en: Professor and doctoral supervisor directing the Institute for TCM-X at Tsinghua. His work spans drug target prediction, herb combinations and the GastroTCM consultation model. See the institute for current admissions. The group uses bioinformatics and AI to study links between formulas and diseases in biological networks. Compare the network pharmacology papers with the diagnostic record matching patent.
   orgs_en:
   - Tsinghua University
 person-fan-xiaohui:
@@ -2500,7 +2500,7 @@ person-fan-xiaohui:
   - Zhejiang Chinese Medical University
 person-zhou-xuezhong:
   name_en: Xuezhong Zhou
-  summary_en: Professor and doctoral supervisor at Beijing Jiaotong University working on TCM informatics, network medicine and real-world data. Follow SymMap and HTINet2 for representation methods, then compare the prescription tasks in TCMLLM-PR and PrescDRL.
+  summary_en: Professor and doctoral supervisor at Beijing Jiaotong University working on TCM informatics, network medicine and real-world data. Follow SymMap and HTINet2 for representation methods, then compare the prescription tasks in TCMLLM-PR and PrescDRL. The profile reports over 40 current students and more than 100 trained across the team. It welcomes backgrounds in computing, AI, mathematics and interdisciplinary medical engineering.
   orgs_en:
   - School of Computer Science and Technology, Beijing Jiaotong University
 person-hu-kongfa:
@@ -2525,17 +2525,17 @@ person-wang-benyou:
   - School of Data Science, The Chinese University of Hong Kong, Shenzhen
 person-wang-xin:
   name_en: Xin Wang
-  summary_en: Professor and doctoral supervisor in the College of Intelligence and Computing, Tianjin University. Works on knowledge graphs and large models, and co-developed the TCM model Qibo with Tianjin University of Traditional Chinese Medicine.
+  summary_en: Professor and doctoral supervisor in the College of Intelligence and Computing, Tianjin University. Works on knowledge graphs and large models, and co-developed the TCM model Qibo with Tianjin University of Traditional Chinese Medicine. The curriculum spans undergraduate databases and knowledge engineering through graduate ontology. Research includes graph databases and knowledge graph learning.
   orgs_en:
   - College of Intelligence and Computing, Tianjin University
 person-lu-wenpeng:
   name_en: Wenpeng Lu
-  summary_en: Professor and doctoral supervisor who led BianCang. Corresponding author of the Task 9 overview and a named inventor on a patent combining symptoms with tongue images. His university profile documents student outcomes.
+  summary_en: Professor and doctoral supervisor who led BianCang. Corresponding author of the Task 9 overview and a named inventor on a patent combining symptoms with tongue images. His university profile documents student outcomes. The group reports 23 graduates across research areas, of whom 14 entered doctoral programs and nine entered employment. Examples of doctoral destinations include Beijing Institute of Technology, Southeast University and the University of Otago.
   orgs_en:
   - Qilu University of Technology (Shandong Academy of Sciences)
 person-zhang-junhua:
   name_en: Junhua Zhang
-  summary_en: Professor and doctoral supervisor at Tianjin University of Traditional Chinese Medicine, and executive deputy director of the Haihe Laboratory of Modern Chinese Medicine. Works on evidence-based TCM and released the evidence-review agent AireviewAgent.
+  summary_en: Professor and doctoral supervisor at Tianjin University of Traditional Chinese Medicine, and executive deputy director of the Haihe Laboratory of Modern Chinese Medicine. Works on evidence-based TCM and released the evidence-review agent AireviewAgent. The institute lists roles at Haihe Laboratory and an evidence evaluation laboratory. The study protocol patent illustrates how research questions are broken into evidence elements.
   orgs_en:
   - Institute of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
   - Haihe Laboratory of Modern Chinese Medicine
@@ -2604,7 +2604,7 @@ person-sun-maosong:
   - Institute for Artificial Intelligence, Tsinghua University
 person-zhang-dezheng:
   name_en: Dezheng Zhang
-  summary_en: Professor and doctoral supervisor at the University of Science and Technology Beijing. Works on TCM knowledge graphs and assisted diagnosis; his group released the Zhang Zhongjing TCM model and he is a distinguished professor at Henan University of Chinese Medicine.
+  summary_en: Professor and doctoral supervisor at the University of Science and Technology Beijing. Works on TCM knowledge graphs and assisted diagnosis; his group released the Zhang Zhongjing TCM model and he is a distinguished professor at Henan University of Chinese Medicine. The lab applies language processing and semantic mining to medical knowledge and expert experience. The classics patent details its vocabulary and relation extraction steps.
   orgs_en:
   - School of Computer and Communication Engineering, University of Science and Technology Beijing
 person-hao-bowen:
@@ -2640,7 +2640,7 @@ person-gu-xiaohong:
   - Beijing University of Chinese Medicine
 person-xu-bing:
   name_en: Bing Xu
-  summary_en: Professor, doctoral supervisor, and vice dean of the School of Chinese Materia Medica at Beijing University of Chinese Medicine. Works on intelligent TCM manufacturing, built the iTCM system, and leads construction of the Xinhuo Zhongguoyao model.
+  summary_en: Professor, doctoral supervisor, and vice dean of the School of Chinese Materia Medica at Beijing University of Chinese Medicine. Works on intelligent TCM manufacturing, built the iTCM system, and leads construction of the Xinhuo Zhongguoyao model. Work spans continuous manufacturing equipment, agents and a pharmaceutical database, linking production records with equipment design.
   orgs_en:
   - School of Chinese Materia Medica, Beijing University of Chinese Medicine
 person-zeng-fang:
@@ -2863,7 +2863,7 @@ person-li-bing:
   - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences
 person-zhang-yanqiong:
   name_en: Yanqiong Zhang
-  summary_en: Researcher, doctoral supervisor, and director of the Research Center for TCM Property Theory. Uses omics data and biological networks to study Chinese-medicine actions and rational use.
+  summary_en: Researcher, doctoral supervisor, and director of the Research Center for TCM Property Theory. Uses omics data and biological networks to study Chinese-medicine actions and rational use. The profile connects omics data and biological networks to theory and medicine use. The hosting university and the research institute affiliation are listed separately.
   orgs_en:
   - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences
 person-yang-hongjun:
@@ -2873,22 +2873,22 @@ person-yang-hongjun:
   - China Academy of Chinese Medical Sciences
 person-wu-zhisheng:
   name_en: Zhisheng Wu
-  summary_en: Researcher and doctoral supervisor at Beijing University of Chinese Medicine, leading intelligent Chinese-medicine manufacturing. Works on manufacturing measurement and the intelligent-manufacturing platform.
+  summary_en: Researcher and doctoral supervisor at Beijing University of Chinese Medicine, leading intelligent Chinese-medicine manufacturing. Works on manufacturing measurement and the intelligent-manufacturing platform. The profile identifies work at an engineering center for intelligent manufacturing of Chinese patent medicines. Process measurement and automation are two distinct collaboration topics.
   orgs_en:
   - Beijing University of Chinese Medicine
 person-wang-yun:
   name_en: Yun Wang
-  summary_en: Researcher, doctoral supervisor, and chair of the Department of Chinese Medicine Informatics, Beijing University of Chinese Medicine. Works on information fusion, intelligent property-based design, large models, and knowledge graphs.
+  summary_en: Researcher, doctoral supervisor, and chair of the Department of Chinese Medicine Informatics, Beijing University of Chinese Medicine. Works on information fusion, intelligent property-based design, large models, and knowledge graphs. The school lists books on herbal informatics and regulatory flow graph modeling. They offer starting points for studying property combinations and data integration.
   orgs_en:
   - School of Chinese Materia Medica, Beijing University of Chinese Medicine
 person-zhang-yanling:
   name_en: Yanling Zhang
-  summary_en: Researcher and doctoral supervisor in the School of Chinese Materia Medica, Beijing University of Chinese Medicine. Works from virtual screening to AI formula design.
+  summary_en: Researcher and doctoral supervisor in the School of Chinese Materia Medica, Beijing University of Chinese Medicine. Works from virtual screening to AI formula design. The profile covers herb properties, constituent mechanisms and design optimization, using methods ranging from virtual screening to AI.
   orgs_en:
   - School of Chinese Materia Medica, Beijing University of Chinese Medicine
 person-zhang-mei:
   name_en: Mei Zhang
-  summary_en: Researcher and doctoral supervisor at Beijing University of Chinese Medicine. Develops digital olfactory-diagnosis devices for objective TCM smelling and syndrome differentiation.
+  summary_en: Researcher and doctoral supervisor at Beijing University of Chinese Medicine. Develops digital olfactory-diagnosis devices for objective TCM smelling and syndrome differentiation. The team studies odor signals with portable mass spectrometry and digital analysis. Diagnostic and herbal samples need different provenance and labeling checks.
   orgs_en:
   - Beijing University of Chinese Medicine
 person-wang-ji:
@@ -2988,7 +2988,7 @@ person-qu-haibin:
   - College of Pharmaceutical Sciences, Zhejiang University
 person-liao-jie:
   name_en: Jie Liao
-  summary_en: Researcher and doctoral supervisor at Zhejiang University, leading the TCM direction of the Future Health Laboratory. Works on Chinese-medicine systems biology and TCM AI.
+  summary_en: Researcher and doctoral supervisor at Zhejiang University, leading the TCM direction of the Future Health Laboratory. Works on Chinese-medicine systems biology and TCM AI. The Future Health Laboratory uses single-cell and spatial data in herbal systems biology. The profile also records student competition mentoring.
   orgs_en:
   - Zhejiang University
 person-yang-tao:
@@ -3008,12 +3008,12 @@ person-dai-caiyan:
   - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
 person-wang-yinyin:
   name_en: Yinyin Wang
-  summary_en: Associate researcher and master's supervisor at China Pharmaceutical University. Uses AI and multi-omics to study formula mechanisms, compatibility, and meridian tropism.
+  summary_en: Associate researcher and master's supervisor at China Pharmaceutical University. Uses AI and multi-omics to study formula mechanisms, compatibility, and meridian tropism. The profile combines multi-omics and AI, including analysis of links between multiple herbal constituents and potential targets.
   orgs_en:
   - School of Traditional Chinese Pharmacy, China Pharmaceutical University
 person-jia-xiaobin:
   name_en: Xiaobin Jia
-  summary_en: Professor and doctoral supervisor at China Pharmaceutical University. Works on intelligent Chinese pharmacy, using AI and graph neural networks for material basis and compatibility.
+  summary_en: Professor and doctoral supervisor at China Pharmaceutical University. Works on intelligent Chinese pharmacy, using AI and graph neural networks for material basis and compatibility. The school lists intelligent Chinese pharmacy, pharmaceutical processing and active constituents. A featured paper considers AI in the study of medicinal constituents.
   orgs_en:
   - School of Traditional Chinese Pharmacy, China Pharmaceutical University
 person-bai-weimin:
@@ -3199,7 +3199,7 @@ person-wang-dexian:
   - Chengdu University of Traditional Chinese Medicine
 person-li-li-swu:
   name_en: Li Li
-  summary_en: Professor and doctoral supervisor at Southwest University. Corresponding author of the TCM model TCM-R1.
+  summary_en: Professor and doctoral supervisor at Southwest University. Corresponding author of the TCM model TCM-R1. The profile covers machine learning, the semantic web and social network analysis. It describes assistantships and exchanges, subject to the arrangements for each year.
   orgs_en:
   - College of Computer and Information Science, Southwest University
 person-xie-quan:
@@ -3224,12 +3224,12 @@ person-shen-shaowu:
   - Hubei University of Chinese Medicine
 person-yan-junfeng:
   name_en: Junfeng Yan
-  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine. Works on TCM artificial intelligence and computational Chinese medicine.
+  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine. Works on TCM artificial intelligence and computational Chinese medicine. The faculty page lists master’s and doctoral supervision in AI and computational Chinese medicine. Check the relevant intake notice for program and capacity.
   orgs_en:
   - Hunan University of Chinese Medicine
 person-wei-changfa:
   name_en: Changfa Wei
-  summary_en: Professor and master's supervisor at Hunan University of Chinese Medicine. Works on intelligent TCM assistance, large models, and knowledge-graph question answering.
+  summary_en: Professor and master's supervisor at Hunan University of Chinese Medicine. Works on intelligent TCM assistance, large models, and knowledge-graph question answering. Master’s supervision spans Chinese medicine informatics and electronic information. Research includes decision support, medical data mining and information security.
   orgs_en:
   - School of Information Science and Engineering, Hunan University of Chinese Medicine
 person-dong-changwu:
@@ -3274,17 +3274,17 @@ person-yan-haixia:
   - Shanghai University of Traditional Chinese Medicine
 person-wang-xu:
   name_en: Xu Wang
-  summary_en: Associate researcher and master's supervisor at Beijing University of Chinese Medicine. Uses images and AI for multimodal tongue, face, and brain syndrome analysis.
+  summary_en: Associate researcher and master's supervisor at Beijing University of Chinese Medicine. Uses images and AI for multimodal tongue, face, and brain syndrome analysis. The work combines tongue, face and brain images in syndrome and intervention studies. Check whether the modalities are matched within each participant.
   orgs_en:
   - School of Life Sciences, Beijing University of Chinese Medicine
 person-qiao-yanjiang:
   name_en: Yanjiang Qiao
-  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine. Works on Chinese-medicine informatics, property data, and intelligent manufacturing.
+  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine. Works on Chinese-medicine informatics, property data, and intelligent manufacturing. The center reports 40 doctoral and 77 master’s degree recipients, plus four postdoctoral fellows supervised. These cumulative figures are not broken down by year.
   orgs_en:
   - Beijing University of Chinese Medicine
 person-zhou-peng:
   name_en: Peng Zhou
-  summary_en: Associate professor and doctoral supervisor at Tianjin University. Builds intelligent TCM diagnostic devices and TCM big-data systems, and founded Yimai AI.
+  summary_en: Associate professor and doctoral supervisor at Tianjin University. Builds intelligent TCM diagnostic devices and TCM big-data systems, and founded Yimai AI. The host university files this page under master’s supervision. Its October 2026 biography reports doctoral supervision at Tianjin University and lists Chinese medicine diagnostics. Verify intake plans at each institution.
   orgs_en:
   - Tianjin University
   - Tianjin University of Traditional Chinese Medicine
@@ -3305,7 +3305,7 @@ person-wen-tiancai:
   - TCM Data Center, China Academy of Chinese Medical Sciences
 person-yan-jianjun:
   name_en: Jianjun Yan
-  summary_en: Associate professor and master's supervisor at East China University of Science and Technology. Works on pulse devices, tongue-image segmentation, and TCM signal analysis.
+  summary_en: Associate professor and master's supervisor at East China University of Science and Technology. Works on pulse devices, tongue-image segmentation, and TCM signal analysis. The faculty page lists Huawei, Intel, Lenovo, Bosch, DJI, Xiaomi and Siemens among graduate destinations. The list spans research areas and gives no breakdown by Chinese medicine project or cohort.
   orgs_en:
   - East China University of Science and Technology
 person-luo-zhiming:
@@ -3325,7 +3325,7 @@ person-jia-yuxiang:
   - School of Computer and Artificial Intelligence, Zhengzhou University
 person-wang-yu-tju:
   name_en: Yu Wang
-  summary_en: Professor and doctoral supervisor in the College of Intelligence and Computing, Tianjin University. Co-developed the proactive TCM consultation system DoPI.
+  summary_en: Professor and doctoral supervisor in the College of Intelligence and Computing, Tianjin University. Co-developed the proactive TCM consultation system DoPI. Tianjin University lists multi-agent collaboration, continual learning and hallucination analysis. Courses cover machine learning, deep learning and data mining.
   orgs_en:
   - College of Intelligence and Computing, Tianjin University
 person-zhang-peng-thu:
@@ -3360,7 +3360,7 @@ person-fan-guisheng:
   - School of Computer Science and Engineering, East China University of Science and Technology
 person-xie-yonghong:
   name_en: Yonghong Xie
-  summary_en: Associate professor and master's supervisor at the University of Science and Technology Beijing. Co-developed the Zhang Zhongjing TCM model and TCM knowledge graphs.
+  summary_en: Associate professor and master's supervisor at the University of Science and Technology Beijing. Co-developed the Zhang Zhongjing TCM model and TCM knowledge graphs. The university lists the Knowledge Engineering laboratory. The patent on graphs of Chinese medical classics names both Yonghong Xie and Dezheng Zhang as inventors.
   orgs_en:
   - School of Computer and Communication Engineering, University of Science and Technology Beijing
 person-pang-bo:
@@ -3676,12 +3676,12 @@ person-huang-xiaoyang:
   - School of Informatics, Xiamen University
 person-yu-zhifeng:
   name_en: Zhifeng Yu
-  summary_en: Professor, doctoral supervisor, and director of Chinese diagnostics at Tianjin University of Traditional Chinese Medicine. Uses tongue-capture systems to analyze tongue color, shape, and body in insomnia.
+  summary_en: Professor, doctoral supervisor, and director of Chinese diagnostics at Tianjin University of Traditional Chinese Medicine. Uses tongue-capture systems to analyze tongue color, shape, and body in insomnia. Teaching covers undergraduate, graduate and international students in Chinese medicine diagnostics. Research focuses on measurement and syndrome standards.
   orgs_en:
   - School of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-wang-yimin:
   name_en: Yimin Wang
-  summary_en: Professor of Chinese-medicine engineering and doctoral and master's supervisor at Tianjin University of Traditional Chinese Medicine. Uses image capture for standardized tongue diagnosis.
+  summary_en: Professor of Chinese-medicine engineering and doctoral and master's supervisor at Tianjin University of Traditional Chinese Medicine. Uses image capture for standardized tongue diagnosis. The institute describes image acquisition standards and pulse measurement methods. The two lines of work address image comparability and links between signals and syndromes.
   orgs_en:
   - Tianjin University of Traditional Chinese Medicine
 person-liang-hao:
@@ -3818,7 +3818,7 @@ person-su-songzhi:
   - Xiamen University
 person-guan-jing:
   name_en: Jing Guan
-  summary_en: Associate professor of Chinese diagnostics and master's supervisor at Beijing University of Chinese Medicine. Works on objective tongue diagnosis and intelligent tongue-diagnosis devices.
+  summary_en: Associate professor of Chinese diagnostics and master's supervisor at Beijing University of Chinese Medicine. Works on objective tongue diagnosis and intelligent tongue-diagnosis devices. The school lists work on historical tongue descriptions, objective measurements and an imaging instrument. These connect terminology with device records.
   orgs_en:
   - School of Traditional Chinese Medicine, Beijing University of Chinese Medicine
 person-ma-xingguang:
@@ -3838,12 +3838,12 @@ person-xiao-xiaoxia:
   - School of Informatics, Hunan University of Chinese Medicine
 person-liu-qingping:
   name_en: Qingping Liu
-  summary_en: Associate professor and master's supervisor at Hunan University of Chinese Medicine. Works on clinical decision support, data mining, and knowledge discovery for Chinese medicine.
+  summary_en: Associate professor and master's supervisor at Hunan University of Chinese Medicine. Works on clinical decision support, data mining, and knowledge discovery for Chinese medicine. The school lists clinical decision support, mining and knowledge discovery. A useful starting question is how case records become traceable evidence for decisions.
   orgs_en:
   - School of Informatics, Hunan University of Chinese Medicine
 person-yan-cheng:
   name_en: Cheng Yan
-  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine. Works on Chinese-medicine informatics, bioinformatics, and artificial intelligence.
+  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine. Works on Chinese-medicine informatics, bioinformatics, and artificial intelligence. The university lists supervision at both graduate levels. Research combines herbal informatics, bioinformatics and AI with teaching in data structures and algorithms.
   orgs_en:
   - School of Informatics, Hunan University of Chinese Medicine
 person-xie-dan:
@@ -3853,7 +3853,7 @@ person-xie-dan:
   - School of Information Engineering, Hubei University of Chinese Medicine
 person-zhang-xinyou:
   name_en: Xinyou Zhang
-  summary_en: Professor and doctoral supervisor at Jiangxi University of Chinese Medicine. Mines data on herb properties and formula compatibility.
+  summary_en: Professor and doctoral supervisor at Jiangxi University of Chinese Medicine. Mines data on herb properties and formula compatibility. The page sits in a master’s directory. The September 2026 biography explicitly lists doctoral supervision and a research unit on formula and syndrome data in oncology.
   orgs_en:
   - College of Intelligent Medicine and Information Engineering, Jiangxi University of Chinese Medicine
 person-cao-hui:
@@ -3878,17 +3878,17 @@ person-yang-shuo:
   - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 person-ye-qing:
   name_en: Qing Ye
-  summary_en: Faculty member at Jiangxi University of Chinese Medicine. Works on Chinese-medicine knowledge graphs.
+  summary_en: Faculty member at Jiangxi University of Chinese Medicine. Works on Chinese-medicine knowledge graphs. The profile lists a BERT project on knowledge graphs and decision support as well as a visualization project for Chinese patent medicines.
   orgs_en:
   - Jiangxi University of Chinese Medicine
 person-zhu-yanchen:
   name_en: Yanchen Zhu
-  summary_en: Faculty member at Jiangxi University of Chinese Medicine. Works on Chinese-medicine images.
+  summary_en: Faculty member at Jiangxi University of Chinese Medicine. Works on Chinese-medicine images. The faculty profile covers visual recognition, human pose assessment and a database and sharing platform for ethnic medicine resources.
   orgs_en:
   - College of Intelligent Medicine and Information Engineering, Jiangxi University of Chinese Medicine
 person-li-yang-hnucm:
   name_en: Yang Li
-  summary_en: Faculty member at Hunan University of Chinese Medicine. Works on Chinese-medicine information processing.
+  summary_en: Faculty member at Hunan University of Chinese Medicine. Works on Chinese-medicine information processing. The school lists master’s supervision in Chinese medicine informatics and electronic information. Topics include imaging, multimodal data and medical text processing.
   orgs_en:
   - School of Informatics, Hunan University of Chinese Medicine
 person-deng-wenping:
@@ -3943,7 +3943,7 @@ person-yu-yang:
   - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-shi-xinyuan:
   name_en: Xinyuan Shi
-  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine. Works on Chinese-medicine informatics, in-process quality control, and near-infrared quantitative models.
+  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine. Works on Chinese-medicine informatics, in-process quality control, and near-infrared quantitative models. Work on process control and quality includes quantitative modeling with near-infrared data. A replication question is how results vary across production batches.
   orgs_en:
   - School of Chinese Materia Medica, Beijing University of Chinese Medicine
 person-li-nan-bucm:
@@ -4514,7 +4514,7 @@ person-yang-deren:
   - Ningxia Medical University
 person-chen-yaogeng:
   name_en: Yaogeng Chen
-  summary_en: Yinchuan. Master's supervisor at Ningxia Medical University. Works on medical data mining and teaches Chinese-medicine informatics.
+  summary_en: Yinchuan. Master's supervisor at Ningxia Medical University. Works on medical data mining and teaches Chinese-medicine informatics. The university’s 2020 profile lists medical data mining and musculoskeletal simulation alongside courses in informetrics and medical modeling.
   orgs_en:
   - Ningxia Medical University
 person-yang-jihong:
@@ -4544,7 +4544,7 @@ person-qin-xuemei:
   - Shanxi University of Chinese Medicine
 person-che-zhiying:
   name_en: Zhiying Che
-  summary_en: Zhengzhou. Professor and doctoral supervisor at Henan University of Chinese Medicine. Works on intelligent syndrome informatization and artificial intelligence for the four examinations.
+  summary_en: Zhengzhou. Professor and doctoral supervisor at Henan University of Chinese Medicine. Works on intelligent syndrome informatization and artificial intelligence for the four examinations. The Henan university profile describes diagnostic teaching and work at the Wang Guobin studio. Its course and studio records offer a starting point for studying how experience is taught.
   orgs_en:
   - Henan University of Chinese Medicine
 person-song-xuekun:
@@ -4559,7 +4559,7 @@ person-wang-shaoxian:
   - Hebei University of Chinese Medicine
 person-feng-suxiang:
   name_en: Suxiang Feng
-  summary_en: Zhengzhou. Professor and doctoral supervisor at Henan University of Chinese Medicine. Works on intelligent Chinese-medicine analysis, multi-omics, and quality evaluation.
+  summary_en: Zhengzhou. Professor and doctoral supervisor at Henan University of Chinese Medicine. Works on intelligent Chinese-medicine analysis, multi-omics, and quality evaluation. The lab distinguishes measurable quality indicators for preparations from research combining herbal chemistry and multi-omics to study constituents in formulas.
   orgs_en:
   - Henan University of Chinese Medicine
 person-peng-yuzhong:
@@ -4624,7 +4624,7 @@ person-shu-jianhua:
   - Anhui University of Chinese Medicine
 person-zhang-helin:
   name_en: Helin Zhang
-  summary_en: Nanchang. Associate professor and master's supervisor at Jiangxi University of Chinese Medicine. Works on objective color diagnosis and automatic classification of tongue body and coating.
+  summary_en: Nanchang. Associate professor and master's supervisor at Jiangxi University of Chinese Medicine. Works on objective color diagnosis and automatic classification of tongue body and coating. The university lists a principal contributor role on a digital tongue segmentation project. Distinguish localization, coating separation and classification when reading the work.
   orgs_en:
   - Jiangxi University of Chinese Medicine
 person-xiong-wangping:
@@ -4634,7 +4634,7 @@ person-xiong-wangping:
   - Jiangxi University of Chinese Medicine
 person-nie-bin:
   name_en: Bin Nie
-  summary_en: Nanchang. Professor and master's supervisor at Jiangxi University of Chinese Medicine. Works on Chinese-medicine data analysis and health big data and artificial intelligence.
+  summary_en: Nanchang. Professor and master's supervisor at Jiangxi University of Chinese Medicine. Works on Chinese-medicine data analysis and health big data and artificial intelligence. University projects apply partial least squares to herbal data and explore statistical models of formula composition. Compare how the projects select variables.
   orgs_en:
   - Jiangxi University of Chinese Medicine
 person-guo-zhenghong:
@@ -13430,3 +13430,210 @@ ds-cmm-95:
 tool-herbmet-zenodo:
   name_en: HerbMet · metabolomics code and data
   summary_en: HerbMet uses a one-dimensional residual network on metabolomics data. Its README lists 70 samples with 253 features and 45 samples with 2,867 features.
+patent-wo2018205739a1:
+  name_en: Building and querying a Chinese medicine knowledge graph
+  summary_en: The proposal turns medical records into entities and relations for queries organized around user interests.
+  orgs_en:
+  - BOE Technology Group Co Ltd
+patent-us20230154589a1:
+  name_en: Symptom-based templates for acupuncture records
+  summary_en: The software selects a template by symptoms and organizes site and procedure fields.
+  orgs_en:
+  - Seirin Corp
+patent-wo2020078292a1:
+  name_en: Body image maps for remote guidance
+  summary_en: A computing device uses full-body images to link a guidance interface and a robot through a body map.
+  orgs_en:
+  - Midea Group Co Ltd
+patent-cn121687444a:
+  name_en: Combining images, pulse signals and interviews
+  summary_en: A graph-enhanced language model combines interview data with features extracted from images and pulse waves.
+  orgs_en:
+  - Guang'enhe Meiyuanchun Guangzhou Information Technology Industry Co ltd
+patent-cn110335684a:
+  name_en: Topic models for syndrome labels in case notes
+  summary_en: The proposal normalizes symptom terms and compares recurring topics with a textbook-derived syndrome index.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+patent-cn110929511b:
+  name_en: Semantic matching between observations and herbal records
+  summary_en: The method extracts symptoms, signs and syndrome mentions to retrieve related herbal records by meaning.
+  orgs_en:
+  - Tsinghua University
+patent-cn112002409a:
+  name_en: Two approaches to classifying clinical notes
+  summary_en: Paired notes and disease labels support separate bidirectional LSTM and BERT classifiers.
+  orgs_en:
+  - Shandong Normal University
+patent-cn111584040a:
+  name_en: An expert system organized by diagnostic modality
+  summary_en: The design separates observation, interview, pulse and prescription records across subsystems.
+  orgs_en:
+  - Ningbo Jugu Intelligent Equipment Co ltd
+patent-cn120340749b:
+  name_en: Tongue monitoring and health information selection
+  summary_en: The system groups tongue images and physiological records for selecting health information.
+  orgs_en:
+  - Shenzhen Yuandaomiao Medical Technology Co ltd
+patent-cn108597587a:
+  name_en: Making expert case experience searchable
+  summary_en: The proposal links the organization of expert case experience to retrieval from clinical records.
+  orgs_en:
+  - Nanjing Da Jing Traditional Chinese Medicine Information Technology Co Ltd
+patent-cn109190113a:
+  name_en: Extracting relations from Chinese medical classics
+  summary_en: The system uses entity and verb lists to identify relationships expressed in classical texts.
+  orgs_en:
+  - University of Science and Technology Beijing USTB
+patent-cn110619960a:
+  name_en: Supervised learning from historical incompatibility labels
+  summary_en: Recorded incompatibilities and herb attributes provide labels and features for classification.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+patent-cn117409923a:
+  name_en: Linking formula graphs to longitudinal records
+  summary_en: A graph of classical formulas and syndromes is combined with time-ordered records to rank candidates.
+  orgs_en:
+  - Longhua Hospital Affiliated to Shanghai University of TCM
+patent-cn118522404a:
+  name_en: Multiscale features for prescription generation
+  summary_en: The design separates preprocessing, multiscale representation and feature fusion for candidate generation.
+  orgs_en:
+  - Taiyuan Taigong Tianyu Education Technology Co ltd
+patent-cn119170206a:
+  name_en: Mining formula patterns in journal literature
+  summary_en: The method clusters published formulas and uses associations to examine component roles and combinations.
+  orgs_en:
+  - Weihai Mingrui Zhilin Biotechnology Co ltd
+patent-cn119580904b:
+  name_en: Retrieval and drafting for study protocols
+  summary_en: The system represents populations, interventions, comparators and outcomes in a graph. A language model retrieves entries and drafts missing content.
+  orgs_en:
+  - Haihe Laboratory Of Modern Chinese Medicine
+patent-cn120878096a:
+  name_en: Matching syndrome labels to care information
+  summary_en: Clinician-provided labels support a model that matches health records to a care knowledge base.
+  orgs_en:
+  - Liaoning Taiyang Pharmaceutical Technology Development Co ltd
+patent-cn121483483a:
+  name_en: Linking syndrome trajectories and constituent graphs
+  summary_en: Attention layers link time-varying symptom features with relationships between herbal constituents.
+  orgs_en:
+  - Dalian University
+patent-cn106778047a:
+  name_en: Multimodal facial imaging and record matching
+  summary_en: The design combines visible-light photos, thermal images and optical signals for matching.
+  orgs_en:
+  - Wuhan Chang'e Medical Anti - Aging Robot Ltd By Share Ltd
+patent-cn108564113a:
+  name_en: Complexity-aware tongue coating classification
+  summary_en: The method localizes the coating, extracts deep features and accounts for image complexity across individuals.
+  orgs_en:
+  - South China University of Technology SCUT
+patent-cn108814565a:
+  name_en: Sensor fusion in a health monitoring station
+  summary_en: A dresser integrates several sensors and models pulse sequences alongside other measurements.
+  orgs_en:
+  - Chongqing University of Posts and Telecommunications
+patent-cn109273079a:
+  name_en: Projecting body landmarks onto mobile photos
+  summary_en: The proposal maps body landmarks onto phone photos using augmented reality.
+  orgs_en:
+  - Guangxi Xiaoman Technology Co Ltd
+patent-cn109431463b:
+  name_en: Two diagnostic label sets for paired records
+  summary_en: The system stores diagnostic and physiological labels separately to model relationships between them.
+  orgs_en:
+  - Nankai University
+patent-cn109872299a:
+  name_en: Separating tongue body and coating for color analysis
+  summary_en: The proposal outlines the tongue and separates coating from body before measuring color.
+  orgs_en:
+  - Shanghai Yuanlu Jiajia Information Technology Co Ltd
+patent-cn110223749a:
+  name_en: Convolution and attention for syndrome labeling
+  summary_en: The method segments case notes, encodes them with a convolutional network and uses attention for labeling.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+patent-cn110288041a:
+  name_en: Segmenting herb photos before classification
+  summary_en: The proposal compares two ways of isolating the material in an image before training a classifier.
+  orgs_en:
+  - Qilu University of Technology
+patent-cn110660482a:
+  name_en: Prescription candidates from stored diagnostic records
+  summary_en: A model uses stored diagnosis and prescription information to retrieve candidates.
+  orgs_en:
+  - Beijing Yiyao Conscience Information Technology Co Ltd
+patent-cn110703965a:
+  name_en: Role-specific interfaces for health records
+  summary_en: The software uses different interfaces for creating and retrieving examination records according to user role.
+  orgs_en:
+  - Shanghai Taiyi Health Technology Co Ltd
+  - Shanghai University of Traditional Chinese Medicine
+patent-cn111312356a:
+  name_en: Adding herb function descriptions to clinical text
+  summary_en: The method pairs symptom descriptions with historical formulas and adds function descriptions to BERT representations.
+  orgs_en:
+  - Sichuan University
+patent-cn111382294a:
+  name_en: Searching with images and symptom descriptions
+  summary_en: The mobile interface collects photos and text for feature annotation, semantic analysis and similarity search.
+  orgs_en:
+  - Shanghai Weiyu Information Technology Co ltd
+patent-cn111477295a:
+  name_en: Latent patterns in symptoms and prescriptions
+  summary_en: The method learns latent patterns from historical symptom and formula records to rank combinations.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+patent-cn111524093a:
+  name_en: Fine-grained screening of tongue images
+  summary_en: The proposal uses convolution and attention to locate regions for further inspection.
+  orgs_en:
+  - Zhongrun Puda Shiyan Big Data Center Co ltd
+patent-cn112635078a:
+  name_en: Turning relational records into a browsable graph
+  summary_en: The method converts tables to RDF, aligns entities by attribute similarity and displays the resulting graph.
+  orgs_en:
+  - Liaoning Technical University
+patent-cn112735583a:
+  name_en: A voice interface for health knowledge retrieval
+  summary_en: A device receives spoken queries, locates relevant information and displays the results.
+  orgs_en:
+  - Shandong Msunhealth Technology Group Co Ltd
+patent-cn112992344a:
+  name_en: Separating syndrome analysis from formula rules
+  summary_en: The design separates case collection, syndrome analysis, a formula library and modification rules.
+  orgs_en:
+  - Hangzhou Congbao Technology Co ltd
+patent-cn113160966a:
+  name_en: Joint tongue segmentation and classification
+  summary_en: A mobile system uses multitask learning for both pixel-level localization and classification.
+  orgs_en:
+  - Xian University of Technology
+patent-cn114820603b:
+  name_en: Processing tongue and face photos in a health record system
+  summary_en: The method preprocesses tongue and face photos before linking recognition results with health records.
+  orgs_en:
+  - Shenzhen Zhongyi Health Technology Co ltd
+patent-cn115391494a:
+  name_en: Recognizing syndromes from symptom embeddings
+  summary_en: The system extracts terms with a dictionary and combines their embeddings for case classification.
+  orgs_en:
+  - Beijing Yuanzhi Chuangzhi Technology Co ltd
+patent-cn116230198a:
+  name_en: Combining questionnaires and observations in Tibetan medicine
+  summary_en: The proposal combines tongue, pulse, questionnaire and urine examination records and estimates input contributions.
+  orgs_en:
+  - Innotronics Medical Technology Chengdu Co ltd
+  - Sichuan Academy of Chinese Medicine Sciences SACMS
+patent-cn116386815a:
+  name_en: Clique-based analysis of symptom and herb combinations
+  summary_en: A graph derived from formula records captures groups of closely connected symptoms and herbs.
+  orgs_en:
+  - East China Normal University
+patent-jph09258803a:
+  name_en: An early Japanese dispensing support system
+  summary_en: A pharmacist enters interview, tongue examination and medication records. A host computer produces a candidate list.
+  orgs_en:
+  - KENSHIYOUDOU SEIYAKU KK

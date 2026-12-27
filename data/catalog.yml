@@ -6507,12 +6507,14 @@ items:
   year: 2025
   venue: arXiv
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: check-provider
   license_note: MIT covers the implementation. Corpora, extracted records, indexes and third-party materials have separate terms.
   access_checked_at: '2026-12-26'
   repository_revision: 52cefa4267f7d6ee06d0fefea405894bae015b05
   revision_url: https://github.com/OpenTCM01/OpenTCM/tree/52cefa4267f7d6ee06d0fefea405894bae015b05
+  related_ids:
+  - patent-cn109190113a
 - id: ds-lingshu
   name: LingShu（灵枢知识图谱）
   type: dataset
@@ -8129,13 +8131,14 @@ items:
     DOI: https://doi.org/10.1038/s41598-017-03039-7
     PubMed: https://pubmed.ncbi.nlm.nih.gov/28588237/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access: paper-only
   license_note: Europe PMC lists CC BY for the article. Reuse terms for the database and upstream sources remain unverified.
   access_checked_at: '2026-12-27'
   source_pmid: '28588237'
   related_ids:
   - paper-pmid-28588237
+  - patent-cn112635078a
 - id: ds-tcmgenedit
   name: TCMGeneDIT
   type: dataset
@@ -10836,7 +10839,7 @@ items:
   links:
     专利: https://patents.google.com/patent/CN119763764A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   patent_family_id: '95191976'
   application_number: CN202411818883.7A
   filing_date: '2024-12-11'
@@ -10851,6 +10854,8 @@ items:
   - 陈俞
   license_note: Bibliographic information only. Verify claims and current status with the relevant patent office.
   priority_date: '2024-12-11'
+  related_ids:
+  - patent-cn120878096a
 - id: pat-cn119416782
   name: 基于大语言模型的中医方学习方法、装置、设备及介质
   type: patent
@@ -10865,7 +10870,7 @@ items:
   links:
     专利: https://patents.google.com/patent/CN119416782A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   patent_family_id: '94471326'
   application_number: CN202510019236.8A
   filing_date: '2025-01-07'
@@ -10876,6 +10881,8 @@ items:
   - 陈益
   license_note: Bibliographic information only. Verify claims and current status with the relevant patent office.
   priority_date: '2025-01-07'
+  related_ids:
+  - patent-cn115391494a
 - id: pat-cn119092157
   name: 一种基于大语言模型的中药问答方法、装置、设备及介质
   type: patent
@@ -14029,7 +14036,7 @@ items:
     专利: https://patents.google.com/patent/CN117786590A/zh
     CN117786590B: https://patents.google.com/patent/CN117786590B/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   patent_family_id: '90397018'
   application_number: CN202311635858.0A
   filing_date: '2023-12-01'
@@ -14047,6 +14054,8 @@ items:
     application_number: CN202311635858.0A
     date: '2024-08-06'
     source: https://patents.google.com/patent/CN117786590B/zh
+  related_ids:
+  - patent-cn111584040a
 - id: pat-cn118899077
   name: 一种基于多模态大模型的中医舌诊分析系统及方法
   type: patent
@@ -21311,7 +21320,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 清华大学教授、博士生导师，北京市中医药交叉研究所所长。从 drugCIPHER 的药物靶点推断到 DMIM 的中药配伍分析，近年还参与了消化内科问诊模型 GastroTCM。招生安排请查研究所公告。
+  summary_zh: 清华大学教授、博士生导师，北京市中医药交叉研究所所长。从 drugCIPHER 的药物靶点推断到 DMIM 的中药配伍分析，近年还参与了消化内科问诊模型 GastroTCM。招生安排请查研究所公告。团队从生物网络研究方药与疾病之间的联系，结合生物信息学与人工智能。可对读网络药理学论文和四诊信息匹配专利。
   orgs:
   - 清华大学自动化系
   - 清华大学北京市中医药交叉研究所
@@ -21326,10 +21335,10 @@ items:
     DMIM: https://pubmed.ncbi.nlm.nih.gov/21172056/
     Review 2013: https://pubmed.ncbi.nlm.nih.gov/23787177/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm
-  supervision_checked_at: '2026-12-27'
+  supervision_checked_at: '2026-12-28'
   license_note: Bibliographic record, original summary and source links only. No permission for reuse of full text or images is inferred.
   related_ids:
   - gastro-tcm
@@ -21337,6 +21346,7 @@ items:
   - hist-2010-herb-network
   - surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde
   - patent-cn115376658b
+  - patent-cn110929511b
 - id: person-fan-xiaohui
   name: 范骁辉
   type: person
@@ -21363,7 +21373,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京交通大学教授、博士生导师，研究中医药人工智能、网络医学和真实世界数据。可从 SymMap 查看症状映射，从 HTINet2 了解图谱预测，再对读 TCMLLM-PR 和 PrescDRL 的处方任务。
+  summary_zh: 北京交通大学教授、博士生导师，研究中医药人工智能、网络医学和真实世界数据。可从 SymMap 查看症状映射，从 HTINet2 了解图谱预测，再对读 TCMLLM-PR 和 PrescDRL 的处方任务。团队介绍列出在读学生 40 余名、累计培养学生百余名，并欢迎计算机、人工智能、数学和医工交叉背景的学生联系。人数为团队口径。
   orgs:
   - 北京交通大学计算机学院
   tags:
@@ -21376,10 +21386,10 @@ items:
     JAMIA: https://doi.org/10.1093/jamia/ocae087
     TCMLLM-PR: https://doi.org/10.1016/j.dcmed.2025.01.007
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://faculty.bjtu.edu.cn/8029/
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - lingdan-jamia
   - paper-tcmllm-pr-2024
@@ -21495,7 +21505,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 天津大学人工智能学院教授、博士生导师。做知识图谱与大模型，与天津中医药大学合作发布中医大模型岐伯。
+  summary_zh: 天津大学人工智能学院教授、博士生导师。做知识图谱与大模型，与天津中医药大学合作发布中医大模型岐伯。学校列出的课程从本科数据库、知识工程延伸到研究生本体论。研究方向包括图数据库和知识图谱的管理与学习。
   orgs:
   - 天津大学智能与计算学部
   tags:
@@ -21506,16 +21516,16 @@ items:
     团队: http://www.tjudb.cn/dbgroup/Xin_Wang_zh
     论文: https://doi.org/10.1016/j.eswa.2025.127672
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://cic.tju.edu.cn/info/1114/2744.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-lu-wenpeng
   name: 鹿文鹏
   type: person
   year: 2026
   section: 高校
-  summary_zh: 教授、博士生导师，带领齐鲁工业大学团队研发扁仓。是 CCL 2025 中医评测总结的通讯作者，也参与了结合症状与舌象预测药名的发明。校方主页列有课题、学生培养和毕业去向。
+  summary_zh: 教授、博士生导师，带领齐鲁工业大学团队研发扁仓。是 CCL 2025 中医评测总结的通讯作者，也参与了结合症状与舌象预测药名的发明。校方主页列有课题、学生培养和毕业去向。课题组公布了 23 名已毕业研究生的去向，未单列中医方向，其中 14 人考取博士研究生、9 人就业。升学单位举例包括北京理工大学、东南大学和新西兰奥塔哥大学。
   orgs:
   - 齐鲁工业大学（山东省科学院）
   tags:
@@ -21529,10 +21539,10 @@ items:
     授权公告: https://patents.google.com/patent/CN121117287B/zh
     合作记录: https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://nlp.qlu.edu.cn/wenpeng_lu/
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - tcm-tbosd
   - patent-cn121117287b
@@ -21543,7 +21553,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 天津中医药大学教授、博士生导师，现代中医药海河实验室常务副主任。做循证中医药与组分中药，团队发布中医药循证评价智能体 AireviewAgent。
+  summary_zh: 天津中医药大学教授、博士生导师，现代中医药海河实验室常务副主任。做循证中医药与组分中药，团队发布中医药循证评价智能体 AireviewAgent。研究院介绍列出在现代中医药海河实验室和循证评价重点实验室的工作。临床研究方案生成专利可用于了解研究问题如何拆成证据要素。
   orgs:
   - 天津中医药大学中医药研究院
   - 现代中医药海河实验室
@@ -21554,10 +21564,12 @@ items:
     主页: https://institute.tjutcm.edu.cn/info/1049/2127.htm
     新闻: https://www.tjutcm.edu.cn/info/1047/1971.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://institute.tjutcm.edu.cn/info/1049/2127.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
+  related_ids:
+  - patent-cn119580904b
 - id: person-xu-haiyu
   name: 许海玉
   type: person
@@ -21769,7 +21781,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京科技大学计算机与通信工程学院教授、博士生导师。做中医知识图谱和智能辅助诊断，团队发布张仲景中医药大模型，并受聘河南中医药大学特聘教授。
+  summary_zh: 北京科技大学计算机与通信工程学院教授、博士生导师。做中医知识图谱和智能辅助诊断，团队发布张仲景中医药大模型，并受聘河南中医药大学特聘教授。实验室用自然语言处理和语义挖掘整理中医知识，研究怎样表示名老中医经验。典籍图谱专利可用于核查其中的词表和关系提取步骤。
   orgs:
   - 北京科技大学计算机与通信工程学院
   tags:
@@ -21779,12 +21791,13 @@ items:
     主页: https://faculty.ustb.edu.cn/DezhengZhang/zh_CN/index.htm
     新闻: https://news.ustb.edu.cn/info/1087/67760.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://faculty.ustb.edu.cn/DezhengZhang/zh_CN/index.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - patent-cn110827990b
+  - patent-cn109190113a
 - id: person-hao-bowen
   name: 郝博文
   type: person
@@ -21894,7 +21907,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学中药学院教授、博士生导师、副院长。做中药智能制药，建设 iTCM 智慧制药系统，并负责薪火中国药大模型建设。
+  summary_zh: 北京中医药大学中药学院教授、博士生导师、副院长。做中药智能制药，建设 iTCM 智慧制药系统，并负责薪火中国药大模型建设。团队列出药品连续制造装备、智能体和中药制药基础数据库三个方向，覆盖从生产记录整理到设备设计的不同环节。
   orgs:
   - 北京中医药大学中药学院
   tags:
@@ -21904,10 +21917,10 @@ items:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm
     新闻: https://zhongyao.bucm.edu.cn/yyxw/57d9fb0a8af1496b88ca404e51e4e7d1.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-zeng-fang
   name: 曾芳
   type: person
@@ -22004,9 +22017,10 @@ items:
   links:
     新闻: https://www.vbdata.cn/1518996221
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - patent-cn115423052a
+  - patent-cn108597587a
 - id: person-zhao-jing
   name: 赵静
   type: person
@@ -22022,9 +22036,10 @@ items:
   links:
     新闻: https://www.vbdata.cn/1518996221
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - patent-cn115423052a
+  - patent-cn108597587a
 - id: person-qiu-jianhua
   name: 邱建华
   type: person
@@ -22698,7 +22713,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 中国中医科学院中药研究所研究员、博士生导师，中药药性理论研究中心主任。用组学大数据和生物网络解析中药作用与合理用药。
+  summary_zh: 中国中医科学院中药研究所研究员、博士生导师，中药药性理论研究中心主任。用组学大数据和生物网络解析中药作用与合理用药。个人页介绍如何把组学数据与生物网络结合，研究中医药理论和中成药使用。资料由高校导师栏目发布，任职单位见研究所署名。
   orgs:
   - 中国中医科学院中药研究所
   tags:
@@ -22707,10 +22722,10 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-yang-hongjun
   name: 杨洪军
   type: person
@@ -22734,7 +22749,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学研究员、博士生导师，中药智能制造学科带头人。做中药制造测量和中药智造平台。
+  summary_zh: 北京中医药大学研究员、博士生导师，中药智能制造学科带头人。做中药制造测量和中药智造平台。个人页列出中成药智能制造工程研究中心的工作。查找合作方向时，可把生产过程测量与自动化设备分开考察。
   orgs:
   - 北京中医药大学
   tags:
@@ -22743,16 +22758,16 @@ items:
   links:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/44025.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/44025.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-wang-yun
   name: 王耘
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学中药学院研究员、博士生导师，中药信息学系主任。做中药信息融合、药性组合智能设计，以及大模型与知识图谱。
+  summary_zh: 北京中医药大学中药学院研究员、博士生导师，中药信息学系主任。做中药信息融合、药性组合智能设计，以及大模型与知识图谱。学院列出《中药信息学》和《调控流图建模原理与应用》两部著作，可用于追踪药性组合模式与信息融合方向的教学内容。
   orgs:
   - 北京中医药大学中药学院
   tags:
@@ -22761,16 +22776,16 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/sssds/szzyxssds/f55f7fd12b174137b01a59dd3d256dd1.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zhongyao.bucm.edu.cn/szdw/sssds/szzyxssds/f55f7fd12b174137b01a59dd3d256dd1.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-zhang-yanling
   name: 张燕玲
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学中药学院研究员、博士生导师。从虚拟筛选做到人工智能组方。
+  summary_zh: 北京中医药大学中药学院研究员、博士生导师。从虚拟筛选做到人工智能组方。学院将研究分为药性、中药成分与作用机制、设计与优化三个方向，涉及从虚拟筛选到人工智能的多类计算方法。
   orgs:
   - 北京中医药大学中药学院
   tags:
@@ -22779,16 +22794,16 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/bssds/szzyx_20220622170829152708/a2c5cdca5e504f91b7f702a883bdd762.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zhongyao.bucm.edu.cn/szdw/bssds/szzyx_20220622170829152708/a2c5cdca5e504f91b7f702a883bdd762.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-zhang-mei
   name: 张玫
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学研究员、博士生导师。研发数智中医嗅诊装备，推动闻诊与辨证客观化。
+  summary_zh: 北京中医药大学研究员、博士生导师。研发数智中医嗅诊装备，推动闻诊与辨证客观化。团队用便携质谱和数字分析研究气味信息，涉及中医嗅诊和中药检测。两项任务的样本来源与标注方式需要分别核对。
   orgs:
   - 北京中医药大学
   tags:
@@ -22797,10 +22812,10 @@ items:
   links:
     主页: https://zhongyao.bucm.edu.cn/szdw/bssds/zyfxxbsds_20220622170729411401/d86a8ba8fa764445b796a6f218c2a79d.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zhongyao.bucm.edu.cn/szdw/bssds/zyfxxbsds_20220622170729411401/d86a8ba8fa764445b796a6f218c2a79d.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-wang-ji
   name: 王济
   type: person
@@ -22955,9 +22970,10 @@ items:
     主页: https://faculty.ecnu.edu.cn/_s16/wxl2/main.psp
     代码: https://github.com/michael-wzhu/ShenNong-TCM-LLM
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - patent-cn116682536a
+  - patent-cn116386815a
 - id: person-ruan-tong
   name: 阮彤
   type: person
@@ -23124,7 +23140,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 浙江大学百人计划研究员、博士生导师，未来健康实验室中医药方向带头人。做中药系统生物学和中医药人工智能。
+  summary_zh: 浙江大学百人计划研究员、博士生导师，未来健康实验室中医药方向带头人。做中药系统生物学和中医药人工智能。未来健康实验室的研究把单细胞和空间组学用于中药系统生物学。个人页另列中医药传承创新竞赛的指导成果。
   orgs:
   - 浙江大学
   tags:
@@ -23133,10 +23149,10 @@ items:
   links:
     主页: https://yrd.zju.edu.cn/2026/0326/c90460a3144544/page.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://yrd.zju.edu.cn/2026/0326/c90460a3144544/page.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-yang-tao
   name: 杨涛
   type: person
@@ -23203,7 +23219,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 中国药科大学中药学院副研究员、硕士生导师。用人工智能和多组学解析中药复方机制、配伍与归经。
+  summary_zh: 中国药科大学中药学院副研究员、硕士生导师。用人工智能和多组学解析中药复方机制、配伍与归经。个人页列出多组学与人工智能结合的研究，重点之一是分析中药多种成分与多个靶点之间的关联。
   orgs:
   - 中国药科大学中药学院
   tags:
@@ -23213,16 +23229,16 @@ items:
     主页: http://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm
     校方依据: https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-jia-xiaobin
   name: 贾晓斌
   type: person
   year: 2026
   section: 高校
-  summary_zh: 中国药科大学中药学院教授、博士生导师。做智能中药学，用人工智能和图神经网络研究中药物质基础与配伍。
+  summary_zh: 中国药科大学中药学院教授、博士生导师。做智能中药学，用人工智能和图神经网络研究中药物质基础与配伍。学院列出的研究生方向涵盖智能中药学、中药制药和活性物质研究。代表作讨论人工智能如何支持中药物质基础研究。
   orgs:
   - 中国药科大学中药学院
   tags:
@@ -23231,10 +23247,10 @@ items:
   links:
     主页: https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-bai-weimin
   name: 白伟民
   type: person
@@ -23565,9 +23581,10 @@ items:
   links:
     主页: https://www2.scut.edu.cn/cs/2017/0629/c22284a328095/page.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - patent-cn108182967a
+  - patent-cn108564113a
 - id: person-zhang-ronghua
   name: 张荣华
   type: person
@@ -23794,7 +23811,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 西南大学计算机与信息科学学院教授、博士生导师。中医大模型 TCM-R1 通讯作者。
+  summary_zh: 西南大学计算机与信息科学学院教授、博士生导师。中医大模型 TCM-R1 通讯作者。实验室介绍涵盖机器学习、语义网和社会网络分析。培养说明列有助研、助教与交流机会，具体安排需按当年项目确认。
   orgs:
   - 西南大学计算机与信息科学学院
   tags:
@@ -23803,10 +23820,10 @@ items:
   links:
     主页: https://cis.swu.edu.cn/info/1184/4082.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://cis.swu.edu.cn/info/1184/4082.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-xie-quan
   name: 谢泉
   type: person
@@ -23875,7 +23892,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 湖南中医药大学教授、博士生导师。做中医人工智能与计算中医学。
+  summary_zh: 湖南中医药大学教授、博士生导师。做中医人工智能与计算中医学。学院同时列出硕士与博士指导资格，研究方向包括中医人工智能和计算中医学。招生专业和计划人数需按入学年份另查。
   orgs:
   - 湖南中医药大学
   tags:
@@ -23887,7 +23904,7 @@ items:
   verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://xxgc.hnucm.edu.cn/info/1036/2517.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - patent-cn117591655a
   - patent-cn114996477a
@@ -23896,7 +23913,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 湖南中医药大学教授、硕士生导师。做中医智能辅助诊疗，以及大模型与知识图谱问答。
+  summary_zh: 湖南中医药大学教授、硕士生导师。做中医智能辅助诊疗，以及大模型与知识图谱问答。学院列出的硕士方向包括中医药信息学和电子信息。研究涉及中医辅助诊疗、医学数据挖掘与网络信息安全。
   orgs:
   - 湖南中医药大学信息科学与工程学院
   tags:
@@ -23908,7 +23925,7 @@ items:
   verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3990.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - patent-cn114996477a
 - id: person-dong-changwu
@@ -24033,13 +24050,14 @@ items:
   links:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm
   supervision_checked_at: '2026-12-27'
   related_ids:
   - patent-cn123224298a
   - patent-cn123244424a
+  - patent-cn110703965a
 - id: person-yan-haixia
   name: 燕海霞
   type: person
@@ -24071,7 +24089,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学生命科学学院副研究员、硕士生导师。用图像和人工智能做舌、面、脑多模态证候分析。
+  summary_zh: 北京中医药大学生命科学学院副研究员、硕士生导师。用图像和人工智能做舌、面、脑多模态证候分析。研究把舌、面和脑影像放在一起分析，涉及证候识别与干预研究。关注多模态数据时，可查不同影像是否来自同一受试者。
   orgs:
   - 北京中医药大学生命科学学院
   tags:
@@ -24080,16 +24098,16 @@ items:
   links:
     主页: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/ede8719994ab4d14904fd1e3f67bc5cd.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/ede8719994ab4d14904fd1e3f67bc5cd.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-qiao-yanjiang
   name: 乔延江
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学教授、博士生导师。做中药信息学、药性数据和智能制造。
+  summary_zh: 北京中医药大学教授、博士生导师。做中药信息学、药性数据和智能制造。研究中心介绍列出 40 人获博士学位、77 人获硕士学位，另有 4 名博士后接受指导。数字为该页累计记录，未按年份列出。
   orgs:
   - 北京中医药大学
   tags:
@@ -24098,16 +24116,16 @@ items:
   links:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/31864.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/31864.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-zhou-peng
   name: 周鹏
   type: person
   year: 2026
   section: 高校
-  summary_zh: 天津大学副教授、博士生导师。做智能中医诊断装备和中医大数据，并创办依脉人工智能。
+  summary_zh: 天津大学副教授、博士生导师。做智能中医诊断装备和中医大数据，并创办依脉人工智能。天津中医药大学把页面放在硕导栏目。2026 年 10 月的个人简介写明天津大学博士生导师，另列中医诊断学招生专业。两校的招生计划需分别核对。
   orgs:
   - 天津大学
   - 天津中医药大学
@@ -24117,10 +24135,10 @@ items:
   links:
     主页: https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm
   status: published
-  verified_at: '2026-12-26'
-  supervision_level: masters
+  verified_at: '2026-12-28'
+  supervision_level: doctoral
   supervision_source: https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-wang-nanyue
   name: 汪南玥
   type: person
@@ -24184,7 +24202,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 华东理工大学副教授、硕士生导师。做脉诊仪、舌图像分割和中医信号分析。
+  summary_zh: 华东理工大学副教授、硕士生导师。做脉诊仪、舌图像分割和中医信号分析。教师主页列出的毕业去向包括华为、英特尔、联想、博世、大疆、小米和西门子。名单覆盖课题组多个研究方向，未按中医项目或毕业年份细分。
   orgs:
   - 华东理工大学
   tags:
@@ -24193,10 +24211,10 @@ items:
   links:
     主页: https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-luo-zhiming
   name: 罗志明
   type: person
@@ -24250,7 +24268,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 天津大学人工智能学院教授、博士生导师。参与中医主动问诊系统 DoPI。
+  summary_zh: 天津大学人工智能学院教授、博士生导师。参与中医主动问诊系统 DoPI。天津大学列出的方向包括多智能体协作、大模型持续学习和幻觉识别。课程覆盖机器学习、深度学习和数据挖掘。
   orgs:
   - 天津大学人工智能学院
   tags:
@@ -24259,10 +24277,10 @@ items:
   links:
     主页: https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-zhang-peng-thu
   name: 张鹏
   type: person
@@ -24377,7 +24395,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京科技大学计算机学院副教授、硕士生导师。参与张仲景中医药大模型，并做过中医知识图谱。
+  summary_zh: 北京科技大学计算机学院副教授、硕士生导师。参与张仲景中医药大模型，并做过中医知识图谱。校方列出的团队为知识工程（类脑智能）实验室。中医典籍图谱专利的发明人名单同时列有谢永红和张德政。
   orgs:
   - 北京科技大学计算机与通信工程学院
   tags:
@@ -24386,12 +24404,13 @@ items:
   links:
     主页: https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - patent-cn110827990b
+  - patent-cn109190113a
 - id: person-pang-bo
   name: 庞博
   type: person
@@ -25343,7 +25362,7 @@ items:
     主页: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm
     脉象采集专利: https://patents.google.com/patent/CN104224138A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm
   supervision_checked_at: '2026-12-27'
@@ -25351,6 +25370,7 @@ items:
   - patent-cn104224138a
   - patent-cn123224298a
   - patent-cn123244424a
+  - patent-cn110703965a
 - id: person-zhang-xinfeng
   name: 张新峰
   type: person
@@ -25446,7 +25466,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 天津中医药大学中医学院教授、博士生导师，中医诊断教研室主任。用舌象采集系统分析失眠舌色、舌形和舌质。
+  summary_zh: 天津中医药大学中医学院教授、博士生导师，中医诊断教研室主任。用舌象采集系统分析失眠舌色、舌形和舌质。学院介绍列出面向本科生、研究生和留学生的中医诊断学教学。研究关注四诊记录的客观测量和证候标准。
   orgs:
   - 天津中医药大学中医学院
   tags:
@@ -25455,16 +25475,16 @@ items:
   links:
     主页: https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-wang-yimin
   name: 王益民
   type: person
   year: 2026
   section: 高校
-  summary_zh: 天津中医药大学中医工程教授、博士生导师、硕士生导师。用图像采集做舌诊规范分析。
+  summary_zh: 天津中医药大学中医工程教授、博士生导师、硕士生导师。用图像采集做舌诊规范分析。研究院资料分别介绍舌象采集规范和脉象测量方法。前者关注图像记录能否比较，后者关注不同测量技术与证候的对应。
   orgs:
   - 天津中医药大学
   tags:
@@ -25473,10 +25493,10 @@ items:
   links:
     主页: https://institute.tjutcm.edu.cn/info/1049/2124.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://institute.tjutcm.edu.cn/info/1049/2124.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-liang-hao
   name: 梁昊
   type: person
@@ -25884,7 +25904,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学中医学院中医诊断学副教授、硕士生导师。做舌诊客观化，参与智能舌诊仪研制。
+  summary_zh: 北京中医药大学中医学院中医诊断学副教授、硕士生导师。做舌诊客观化，参与智能舌诊仪研制。学院列出的方向包括舌诊文献整理和客观测量。个人页还列出智能舌诊仪研制项目，适合对照文献术语与仪器记录。
   orgs:
   - 北京中医药大学中医学院
   tags:
@@ -25893,10 +25913,10 @@ items:
   links:
     主页: https://jichu.bucm.edu.cn/yjsjy/dsjs/zyzdx/78a37699a21e462bad60e04054b85890.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://jichu.bucm.edu.cn/yjsjy/dsjs/zyzdx/78a37699a21e462bad60e04054b85890.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-ma-xingguang
   name: 马星光
   type: person
@@ -26000,7 +26020,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 湖南中医药大学信息科学与工程学院副教授、硕士生导师。做中医临床决策支持、数据挖掘和知识发现。
+  summary_zh: 湖南中医药大学信息科学与工程学院副教授、硕士生导师。做中医临床决策支持、数据挖掘和知识发现。学院将中医临床决策支持、数据挖掘和知识发现并列为研究方向。可以从病案数据怎样转化为可核查的决策依据入手。
   orgs:
   - 湖南中医药大学信息科学与工程学院
   tags:
@@ -26009,10 +26029,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/3985.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3985.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - patent-cn117591655a
 - id: person-yan-cheng
@@ -26020,7 +26040,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 湖南中医药大学信息科学与工程学院教授、博士生导师。做中药信息学、生物信息学和人工智能。
+  summary_zh: 湖南中医药大学信息科学与工程学院教授、博士生导师。做中药信息学、生物信息学和人工智能。学校同时列出硕士与博士指导资格。研究涉及中药信息学、生物信息学和人工智能，主讲数据结构与算法分析。
   orgs:
   - 湖南中医药大学信息科学与工程学院
   tags:
@@ -26029,10 +26049,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/3989.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://xxgc.hnucm.edu.cn/info/1036/3989.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-xie-dan
   name: 解丹
   type: person
@@ -26056,7 +26076,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 江西中医药大学智能医学与信息工程学院教授、博士生导师。做中药性效和方剂配伍数据挖掘。
+  summary_zh: 江西中医药大学智能医学与信息工程学院教授、博士生导师。做中药性效和方剂配伍数据挖掘。学院网页位于硕导栏目，但 2026 年 9 月的教师正文明确列为博士生导师，并介绍癌病方证信息数据挖掘重点研究室。
   orgs:
   - 江西中医药大学智能医学与信息工程学院
   tags:
@@ -26065,10 +26085,10 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1071/1913.htm
   status: published
-  verified_at: '2026-12-26'
-  supervision_level: masters
+  verified_at: '2026-12-28'
+  supervision_level: doctoral
   supervision_source: https://jsj.jxutcm.edu.cn/info/1071/1913.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-cao-hui
   name: 曹慧
   type: person
@@ -26144,7 +26164,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 江西中医药大学教师。做中医知识图谱。
+  summary_zh: 江西中医药大学教师。做中医知识图谱。学院列出主持的中医知识图谱与决策支持项目，采用 BERT 处理文本。另有面向中成药数据的图谱可视化工作。
   orgs:
   - 江西中医药大学
   tags:
@@ -26153,16 +26173,16 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1036/1277.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://jsj.jxutcm.edu.cn/info/1036/1277.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-zhu-yanchen
   name: 朱彦陈
   type: person
   year: 2026
   section: 高校
-  summary_zh: 江西中医药大学智能医学与信息工程学院教师。做中医药图像。
+  summary_zh: 江西中医药大学智能医学与信息工程学院教师。做中医药图像。学院列出的方向包括中医药图像识别与人体姿态评估，项目还涉及民族药资源数据库和共享平台建设。
   orgs:
   - 江西中医药大学智能医学与信息工程学院
   tags:
@@ -26171,16 +26191,16 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1071/1917.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://jsj.jxutcm.edu.cn/info/1071/1917.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-li-yang-hnucm
   name: 李阳
   type: person
   year: 2026
   section: 高校
-  summary_zh: 湖南中医药大学信息科学与工程学院教师。做中医药信息处理。
+  summary_zh: 湖南中医药大学信息科学与工程学院教师。做中医药信息处理。学院列出中医药信息学和电子信息两个硕士指导方向。研究涉及医学图像、多模态医疗数据与中医药信息处理。
   orgs:
   - 湖南中医药大学信息科学与工程学院
   tags:
@@ -26189,10 +26209,10 @@ items:
   links:
     主页: https://xxgc.hnucm.edu.cn/info/1036/6061.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://xxgc.hnucm.edu.cn/info/1036/6061.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-deng-wenping
   name: 邓文萍
   type: person
@@ -26353,7 +26373,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 北京中医药大学中药学院教授、博士生导师。做中药信息学、生产过程质量控制和近红外定量建模。
+  summary_zh: 北京中医药大学中药学院教授、博士生导师。做中药信息学、生产过程质量控制和近红外定量建模。研究涉及中药生产过程控制和质量评价。学院列出的论文以近红外数据建立定量模型，可追查模型在不同生产批次上的表现。
   orgs:
   - 北京中医药大学中药学院
   tags:
@@ -26362,10 +26382,10 @@ items:
   links:
     主页: https://infopharm.bucm.edu.cn/kxyj/yjdw/31867.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://infopharm.bucm.edu.cn/kxyj/yjdw/31867.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-li-nan-bucm
   name: 李楠
   type: person
@@ -28246,7 +28266,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 银川。宁夏医科大学硕士生导师。做医药数据挖掘，并讲授中医药信息学。
+  summary_zh: 银川。宁夏医科大学硕士生导师。做医药数据挖掘，并讲授中医药信息学。宁夏医科大学 2020 年的介绍把医药数据挖掘与肌骨系统仿真并列，列出的课程包括信息计量分析和医药数学建模。
   orgs:
   - 宁夏医科大学
   tags:
@@ -28255,10 +28275,10 @@ items:
   links:
     主页: https://www.nxmu.edu.cn/lxy/info/1051/1120.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://www.nxmu.edu.cn/lxy/info/1051/1120.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-yang-jihong
   name: 杨继红
   type: person
@@ -28345,7 +28365,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 郑州。河南中医药大学教授、博士生导师。做证候智能信息化和四诊信息人工智能。
+  summary_zh: 郑州。河南中医药大学教授、博士生导师。做证候智能信息化和四诊信息人工智能。河南中医药大学的介绍列出中医诊断学教学和王国斌工作室的传承工作。关注名医经验如何进入课堂，可先查工作室和课程记录。
   orgs:
   - 河南中医药大学
   tags:
@@ -28354,10 +28374,10 @@ items:
   links:
     主页: https://zyxy.hactcm.edu.cn/info/2008/27315.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zyxy.hactcm.edu.cn/info/2008/27315.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-song-xuekun
   name: 宋学坤
   type: person
@@ -28393,7 +28413,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 郑州。河南中医药大学教授、博士生导师。做中药智能分析、多组学和质量评价。
+  summary_zh: 郑州。河南中医药大学教授、博士生导师。做中药智能分析、多组学和质量评价。实验室把制剂质量评价与多组学研究分开介绍。前者建立可测量的质量指标，后者结合中药化学研究复方中的成分与作用。
   orgs:
   - 河南中医药大学
   tags:
@@ -28402,10 +28422,10 @@ items:
   links:
     主页: https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-peng-yuzhong
   name: 彭昱忠
   type: person
@@ -28603,7 +28623,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 南昌。江西中医药大学副教授、硕士生导师。做中医色诊客观化和舌质舌苔自动分类。
+  summary_zh: 南昌。江西中医药大学副教授、硕士生导师。做中医色诊客观化和舌质舌苔自动分类。学院列出的课题包括数字舌图像分割，署名角色为主要参与人。阅读成果时可先区分舌体定位、舌苔分离与最终分类。
   orgs:
   - 江西中医药大学
   tags:
@@ -28612,10 +28632,10 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1071/1977.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://jsj.jxutcm.edu.cn/info/1071/1977.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-xiong-wangping
   name: 熊旺平
   type: person
@@ -28636,7 +28656,7 @@ items:
   type: person
   year: 2026
   section: 高校
-  summary_zh: 南昌。江西中医药大学教授、硕士生导师。做中药数据分析和健康大数据与人工智能。
+  summary_zh: 南昌。江西中医药大学教授、硕士生导师。做中药数据分析和健康大数据与人工智能。学校列出的项目把偏最小二乘法用于中药数据分析，也研究方剂配伍的统计建模。可从两项课题比较不同的变量筛选方法。
   orgs:
   - 江西中医药大学
   tags:
@@ -28645,10 +28665,10 @@ items:
   links:
     主页: https://jsj.jxutcm.edu.cn/info/1071/1921.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://jsj.jxutcm.edu.cn/info/1071/1921.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-guo-zhenghong
   name: 郭正红
   type: person
@@ -67555,7 +67575,7 @@ items:
     CN116680412B: https://patents.google.com/patent/CN116680412B/zh
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   inventors:
   - 张明川
   - 王琳
@@ -67573,6 +67593,7 @@ items:
   - patent-cn112820375a
   - patent-cn120199413b
   - patent-jp7847910b1
+  - patent-cn120878096a
 - id: patent-cn121393712a
   name: 一种基于图神经网络的中医证候与药方匹配推荐方法
   type: patent
@@ -75805,8 +75826,10 @@ items:
     application_number: CN201910293263.9A
     date: '2019-07-19'
     source: https://patents.google.com/patent/CN110032649A/zh
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   status: published
+  related_ids:
+  - patent-cn109190113a
 - id: patent-cn110134953b
   name: 识别中医古籍里的术语
   type: patent
@@ -75842,8 +75865,11 @@ items:
     application_number: CN201910367376.9A
     date: '2019-08-16'
     source: https://patents.google.com/patent/CN110134953A/zh
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   status: published
+  related_ids:
+  - patent-cn109190113a
+  - patent-cn111312356a
 - id: patent-cn111916169b
   name: 把中医病历整理成可检索的字段
   type: patent
@@ -75991,8 +76017,10 @@ items:
     application_number: CN202210976806.9A
     date: '2022-11-29'
     source: https://patents.google.com/patent/CN115409036A/zh
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   status: published
+  related_ids:
+  - patent-wo2018205739a1
 - id: patent-cn115510242a
   name: 同时抽取医案中的术语和关系
   type: patent
@@ -76128,8 +76156,10 @@ items:
     application_number: CN202310358357.6A
     date: '2023-06-27'
     source: https://patents.google.com/patent/CN116340544A/zh
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   status: published
+  related_ids:
+  - patent-cn109190113a
 - id: patent-cn117151102a
   name: 追踪医案中跨句出现的关系
   type: patent
@@ -76605,8 +76635,10 @@ items:
     application_number: KR1020100131439A
     date: '2012-06-29'
     source: https://patents.google.com/patent/KR20120070045A/ko
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   status: published
+  related_ids:
+  - patent-jph09258803a
 - id: patent-kr20160077674a
   name: 根据用户资料提供韩医养生信息
   type: patent
@@ -81194,7 +81226,7 @@ items:
 - id: patent-cn115050481b
   status: published
   summary_zh: 把方剂和中药画成两类节点，既记录药物属于哪些方剂，也记录药物间的联系。方法根据这些关系预测方剂的功效类别。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   name: 用方药关系图预测方剂功效
   type: patent
   year: 2023
@@ -81232,6 +81264,7 @@ items:
   license_note: Bibliographic references to the published application and grant. Check the national register for current rights and claims.
   related_ids:
   - person-ding-changsong
+  - patent-cn111312356a
 - id: patent-cn119517319b
   status: published
   summary_zh: 方法先统一症状和中药名称，再学习症状在方剂中的上下文，并综合多种关系给候选中药排序。阅读时可对照申请公开和授权文本的权利要求。
@@ -92910,7 +92943,7 @@ items:
   links:
     专利: https://patents.google.com/patent/CN109770875A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   patent_family_id: '66491530'
   application_number: CN201910239926.9A
   priority_date: '2019-03-27'
@@ -92927,6 +92960,7 @@ items:
   license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
   related_ids:
   - paper-pmid-36374441
+  - patent-cn108564113a
 - id: pat-cn107818822a
   name: 中医治未病辅助诊疗系统及其数据处理装置
   type: patent
@@ -97069,7 +97103,7 @@ items:
   links:
     CN110929740A: https://patents.google.com/patent/CN110929740A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   patent_family_id: '69850606'
   application_number: CN201911149900.1A
   priority_date: '2019-11-21'
@@ -97087,6 +97121,7 @@ items:
   original_title: 一种基于lgbm模型的舌质舌苔分离方法
   related_ids:
   - patent-jp2019180749a
+  - patent-cn109872299a
 - id: patent-cn117877686b
   name: 中医护理中的舌苔图像存储管理
   type: patent
@@ -97101,7 +97136,7 @@ items:
     CN117877686B: https://patents.google.com/patent/CN117877686B/zh
     CN117877686A: https://patents.google.com/patent/CN117877686A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   patent_family_id: '90590391'
   application_number: CN202410283390.1A
   priority_date: '2024-03-13'
@@ -97123,6 +97158,7 @@ items:
     source: https://patents.google.com/patent/CN117877686A/zh
   related_ids:
   - patent-jp2019180749a
+  - patent-cn108814565a
 - id: paper-pmid-32297869
   name: 'Symptom Distribution Regularity of Insomnia: Network and Spectral Clustering Analysis'
   type: resource
@@ -102704,7 +102740,7 @@ items:
     专利: https://patents.google.com/patent/CN115171842A/zh
     CN115171842B: https://patents.google.com/patent/CN115171842B/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202210870609.9A
   filing_date: '2022-07-22'
   publication_date: '2022-10-11'
@@ -102727,6 +102763,8 @@ items:
   - patent-cn112820375a
   - patent-cn116631612b
   - patent-cn116665849a
+  - patent-cn111477295a
+  - patent-cn116386815a
 - id: patent-cn115424696a
   name: 把常见病用药知识迁移到罕见病处方研究
   type: patent
@@ -102743,7 +102781,7 @@ items:
     专利: https://patents.google.com/patent/CN115424696A/zh
     CN115424696B: https://patents.google.com/patent/CN115424696B/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202211374618.5A
   filing_date: '2022-11-04'
   publication_date: '2022-12-02'
@@ -102762,6 +102800,8 @@ items:
     application_number: CN202211374618.5A
     date: '2023-02-03'
     source: https://patents.google.com/patent/CN115424696B/zh
+  related_ids:
+  - patent-cn111312356a
 - id: patent-cn116631612b
   name: 把处方共现与中药知识结合起来推荐草药
   type: patent
@@ -102875,7 +102915,7 @@ items:
     专利: https://patents.google.com/patent/CN120199413B/zh
     CN120199413A: https://patents.google.com/patent/CN120199413A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202510678911.8A
   filing_date: '2025-05-26'
   publication_date: '2025-10-31'
@@ -102903,6 +102943,7 @@ items:
     source: https://patents.google.com/patent/CN120199413A/zh
   related_ids:
   - patent-cn116680412a
+  - patent-cn119170206a
 - id: patent-cn120260795a
   name: 结合分子结构和症状编码推荐中药
   type: patent
@@ -108091,7 +108132,7 @@ items:
     专利: https://patents.google.com/patent/CN113539412B/zh
     CN113539412A: https://patents.google.com/patent/CN113539412A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202110811844.4A
   filing_date: '2021-07-19'
   publication_date: '2023-11-28'
@@ -108113,6 +108154,7 @@ items:
     date: '2021-10-22'
   related_ids:
   - patent-cn114255851a
+  - patent-cn110288041a
 - id: patent-cn117591655a
   name: 把中药问题转成图谱查询
   type: patent
@@ -108377,7 +108419,7 @@ items:
   links:
     专利: https://patents.google.com/patent/CN107242857A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN201710445067.XA
   filing_date: '2017-06-12'
   publication_date: '2017-10-13'
@@ -108395,6 +108437,10 @@ items:
   license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
   patent_family_id: '60018230'
   priority_date: '2017-06-12'
+  related_ids:
+  - patent-cn111584040a
+  - patent-cn109273079a
+  - patent-cn111382294a
 - id: patent-cn109166619a
   name: 把主诉拆成可比较的症状词
   type: patent
@@ -108592,7 +108638,7 @@ items:
     专利: https://patents.google.com/patent/CN107977671B/zh
     CN107977671A: https://patents.google.com/patent/CN107977671A/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN201711026169.4A
   filing_date: '2017-10-27'
   publication_date: '2021-10-26'
@@ -108613,6 +108659,8 @@ items:
     application_number: CN201711026169.4A
     source: https://patents.google.com/patent/CN107977671A/zh
     date: '2018-05-01'
+  related_ids:
+  - patent-cn113160966a
 - id: patent-cn109215797b
   name: 从医案里找出概念之间的联系
   type: patent
@@ -108687,6 +108735,7 @@ items:
   related_ids:
   - pat-us20080139966a1
   - patent-cn116543414a
+  - patent-cn109872299a
 - id: patent-cn110334211a
   name: 从病案文字构建中医诊疗图谱
   type: patent
@@ -108723,6 +108772,7 @@ items:
   - patent-cn110838368a
   - patent-cn116805013a
   - patent-cn114528419a
+  - patent-cn109190113a
 - id: patent-cn112168142b
   name: 用神经网络整理痛经辨证信息
   type: patent
@@ -108814,7 +108864,7 @@ items:
     公开文本 PDF: https://patentimages.storage.googleapis.com/c7/2d/ac/c1dad82d7680e3/CN113268511A.pdf
     CN113268511B: https://patents.google.com/patent/CN113268511B/zh
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   application_number: CN202110428884.0A
   filing_date: '2021-04-21'
   publication_date: '2021-08-17'
@@ -108840,6 +108890,7 @@ items:
     date: '2023-08-25'
   related_ids:
   - patent-cn112614565a
+  - patent-cn110660482a
 - id: patent-cn113628726a
   name: 用图神经网络分析辨治记录
   type: patent
@@ -113711,6 +113762,7 @@ items:
     date: '2021-06-23'
   related_ids:
   - patent-cn105808931b
+  - patent-wo2020078292a1
 - id: patent-cn114996477a
   name: 怎样把《伤寒论》中的病、证、症、法、方连起来？
   type: patent
@@ -113862,6 +113914,9 @@ items:
     application_number: CN202311549672.3A
     source: https://patents.google.com/patent/CN117494811B/zh
     date: '2024-05-28'
+  related_ids:
+  - patent-cn108597587a
+  - patent-cn109190113a
 - id: patent-cn116543414a
   name: 分完舌色后，怎样量化偏红或偏紫的程度？
   type: patent
@@ -113892,6 +113947,7 @@ items:
   priority_date: '2023-03-24'
   related_ids:
   - patent-cn110189383a
+  - patent-cn113160966a
 - id: patent-cn112216383a
   name: 问完症状，系统何时还需要看舌象？
   type: patent
@@ -113957,6 +114013,9 @@ items:
   license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
   patent_family_id: '64846994'
   priority_date: '2018-07-20'
+  related_ids:
+  - patent-cn112735583a
+  - patent-cn116230198a
 - id: patent-cn106803012b
   name: 用药物组合和剂量预测方剂的功效类别
   type: patent
@@ -113993,6 +114052,9 @@ items:
     application_number: CN201611244641.7A
     source: https://patents.google.com/patent/CN106803012A/zh
     date: '2017-06-06'
+  related_ids:
+  - patent-cn110335684a
+  - patent-cn110619960a
 - id: patent-cn1759804a
   name: 舌象、脉象和问诊信息怎样合在一起？
   type: patent
@@ -114020,6 +114082,8 @@ items:
   license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
   patent_family_id: '36706116'
   priority_date: '2005-11-02'
+  related_ids:
+  - patent-cn106778047a
 - id: patent-cn205215184u
   name: 怎样在一套装置里采集舌象、面象和脉象？
   type: patent
@@ -114048,6 +114112,9 @@ items:
   license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
   patent_family_id: '55890287'
   priority_date: '2015-08-05'
+  related_ids:
+  - patent-cn111584040a
+  - patent-cn106778047a
 - id: patent-cn107729714a
   name: 如何把病症和药物特征换算成组方分数？
   type: patent
@@ -114111,6 +114178,7 @@ items:
   - person-cheng-yiyu
   - person-qu-haibin
   - person-gong-xingchu
+  - patent-cn112635078a
 - id: patent-cn107066814a
   name: 四诊资料进入医院数据系统后怎样使用？
   type: patent
@@ -114142,6 +114210,9 @@ items:
   license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
   patent_family_id: '59622067'
   priority_date: '2017-03-09'
+  related_ids:
+  - patent-cn111382294a
+  - patent-cn116230198a
 - id: patent-cn116364278a
   name: 中医辅助分析的训练数据和上传资料如何区分？
   type: patent
@@ -114393,6 +114464,8 @@ items:
     application_number: CN202110884629.7A
     source: https://patents.google.com/patent/CN113593698A/zh
     date: '2021-11-02'
+  related_ids:
+  - patent-cn110223749a
 - id: ds-yhct-reasoning
   type: dataset
   name: YHCT-MCQ-Reasoning-10K · 越南语传统医学问答记录
@@ -119602,6 +119675,7 @@ items:
   - paper-pmid-26879404
   - paper-pmid-28588237
   - paper-pmid-28129750
+  - patent-cn119580904b
 - id: paper-pmid-28129750
   type: resource
   name: 'DisArticle: a web server for SVM-based discrimination of articles on traditional medicine'
@@ -119793,6 +119867,7 @@ items:
   - ds-tcmp-300
   - paper-doi-1caa98d02b69
   - surv-doi-73a7c8964da9
+  - patent-cn110288041a
 - id: tool-herbmet-zenodo
   type: resource
   name: HerbMet · metabolomics code and data
@@ -119825,3 +119900,1418 @@ items:
   related_ids:
   - paper-pmid-39165116
   - surv-pmid-36966435
+- id: patent-wo2018205739a1
+  name: 中医药知识图谱中的实体和关系
+  type: patent
+  year: 2018
+  date: 2018.11.15
+  venue: WO2018205739A1
+  orgs:
+  - 京东方科技集团股份有限公司
+  summary_zh: 方案把中医药数据库中的记录转成实体和关系，按用户关注的内容组织查询。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/WO2018205739A1/en
+    US10929440B2: https://patents.google.com/patent/US10929440B2/en
+    CN107169078A: https://patents.google.com/patent/CN107169078A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: PCT/CN2018/078875
+  filing_date: '2018-03-13'
+  publication_date: '2018-11-15'
+  family_checked_at: '2026-12-28'
+  original_title: Traditional chinese medicine knowledge graph and establishment method therefor, and computer system
+  inventors:
+  - 张超
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '59812707'
+  priority_date: '2017-05-10'
+  family_members:
+  - publication: US10929440B2
+    application_number: US16/313,837
+    source: https://patents.google.com/patent/US10929440B2/en
+    date: '2021-02-23'
+  - publication: CN107169078A
+    application_number: CN201710326041.3A
+    source: https://patents.google.com/patent/CN107169078A/zh
+    date: '2017-09-15'
+  related_ids:
+  - patent-cn115409036b
+- id: patent-us20230154589a1
+  name: 从症状到针灸记录模板
+  type: patent
+  year: 2023
+  date: 2023.05.18
+  venue: US20230154589A1
+  orgs:
+  - Seirin Corp
+  summary_zh: 软件按症状选择记录模板，在同一界面整理部位与操作信息。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    专利: https://patents.google.com/patent/US20230154589A1/en
+    JP6872279B1: https://patents.google.com/patent/JP6872279B1/en
+    WO2022044905A1: https://patents.google.com/patent/WO2022044905A1/en
+  status: published
+  verified_at: '2026-12-28'
+  application_number: US17/912,673
+  filing_date: '2021-08-18'
+  publication_date: '2023-05-18'
+  family_checked_at: '2026-12-28'
+  original_title: Acupuncture and Moxibustion Treatment Support Apparatus, Acupuncture and Moxibustion Treatment Support Method, Acupuncture and Moxibustion Treatment Support Program, and Acupuncture and Moxibustion Treatment Support System
+  inventors:
+  - Ryoichi Nakano
+  - Masahiro Kikuchi
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '75896312'
+  priority_date: '2020-08-28'
+  family_members:
+  - publication: JP6872279B1
+    application_number: JP2020144578A
+    source: https://patents.google.com/patent/JP6872279B1/en
+    date: '2021-05-19'
+  - publication: WO2022044905A1
+    application_number: PCT/JP2021/030147
+    source: https://patents.google.com/patent/WO2022044905A1/en
+    date: '2022-03-03'
+  related_ids:
+  - patent-wo2020078292a1
+- id: patent-wo2020078292a1
+  name: 从全身影像建立穴位位置图
+  type: patent
+  year: 2020
+  date: 2020.04.23
+  venue: WO2020078292A1
+  orgs:
+  - 美的集团股份有限公司
+  summary_zh: 方案将全身影像传给计算系统，把体表位置图用于远程引导与机器人之间的信息交换。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    专利: https://patents.google.com/patent/WO2020078292A1/en
+    CN111986316B: https://patents.google.com/patent/CN111986316B/zh
+    CN111868788B: https://patents.google.com/patent/CN111868788B/zh
+    US11475630B2: https://patents.google.com/patent/US11475630B2/en
+  status: published
+  verified_at: '2026-12-28'
+  application_number: PCT/CN2019/110898
+  filing_date: '2019-10-12'
+  publication_date: '2020-04-23'
+  family_checked_at: '2026-12-28'
+  original_title: System and method for generating acupuncture points and pressure point maps
+  inventors:
+  - Yuan Tian
+  - Suresh Mani
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '70279180'
+  priority_date: '2018-10-17'
+  family_members:
+  - publication: CN111986316B
+    application_number: CN202010899474.XA
+    source: https://patents.google.com/patent/CN111986316B/zh
+    date: '2024-05-31'
+  - publication: CN111868788B
+    application_number: CN201980009469.2A
+    source: https://patents.google.com/patent/CN111868788B/zh
+    date: '2023-07-14'
+  - publication: US11475630B2
+    application_number: US16/560,913
+    source: https://patents.google.com/patent/US11475630B2/en
+    date: '2022-10-18'
+  related_ids:
+  - patent-us20230178210a1
+  - patent-us20230154589a1
+- id: patent-cn121687444a
+  name: 舌面图像、脉搏和问诊记录怎样合用
+  type: patent
+  year: 2026
+  date: 2026.03.17
+  venue: CN121687444A
+  orgs:
+  - Guang'enhe Meiyuanchun Guangzhou Information Technology Industry Co ltd
+  summary_zh: 方案分别处理照片与脉搏波，再把提取的特征和问诊文本交给知识图谱增强的大模型。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN121687444A/en
+    中文文本: https://patents.google.com/patent/CN121687444A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202511778079.5A
+  filing_date: '2025-11-28'
+  publication_date: '2026-03-17'
+  family_checked_at: '2026-12-28'
+  original_title: System dialectical method and system based on AI traditional Chinese medicine large model
+  inventors:
+  - 任乾坤
+  - 任飞
+  - 杨子军
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '99039209'
+  priority_date: '2025-11-28'
+  related_ids:
+  - patent-cn109431463b
+- id: patent-cn110335684a
+  name: 借助主题模型给医案标注证候
+  type: patent
+  year: 2019
+  date: 2019.10.15
+  venue: CN110335684A
+  orgs:
+  - 电子科技大学
+  summary_zh: 方案先统一症状名称，从医案中提取常见主题，再与书中整理的证候词表比较。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN110335684A/en
+    中文文本: https://patents.google.com/patent/CN110335684A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201910517329.8A
+  filing_date: '2019-06-14'
+  publication_date: '2019-10-15'
+  family_checked_at: '2026-12-28'
+  original_title: TCM Intelligent Syndrome Differentiation Auxiliary Decision-Making Method Based on Topic Model Technology
+  inventors:
+  - 李巧勤
+  - 巩小强
+  - 张云
+  - 肖迪尹
+  - 刘勇国
+  - 杨尚明
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '68140985'
+  priority_date: '2019-06-14'
+  related_ids:
+  - patent-cn111477295a
+  - patent-cn106803012b
+- id: patent-cn110929511b
+  name: 从四诊记录匹配相关中药信息
+  type: patent
+  year: 2021
+  date: 2021.12.17
+  venue: CN110929511B
+  orgs:
+  - 清华大学
+  summary_zh: 方案从病历中提取症状、舌脉与证候，按语义相似程度查找相关资料。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN110929511B/zh
+    CN110929511A: https://patents.google.com/patent/CN110929511A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201811027747.0A
+  filing_date: '2018-09-04'
+  publication_date: '2021-12-17'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于语义相似性的个性化中医诊疗信息和中药信息智能匹配方法
+  inventors:
+  - 李梢
+  - 周武爱
+  - 赖新星
+  - 吴敏
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '69855821'
+  priority_date: '2018-09-04'
+  family_members:
+  - publication: CN110929511A
+    application_number: CN201811027747.0A
+    source: https://patents.google.com/patent/CN110929511A/zh
+    date: '2020-03-27'
+  related_ids:
+  - person-li-shao
+- id: patent-cn112002409a
+  name: 用两种文本模型比较中医病历分类
+  type: patent
+  year: 2020
+  date: 2020.11.27
+  venue: CN112002409A
+  orgs:
+  - 山东师范大学
+  summary_zh: 把诊断文本和对应疾病配对，分别训练双向 LSTM 和 BERT 模型处理分类任务。
+  tags:
+  - patent
+  - nlp
+  links:
+    专利: https://patents.google.com/patent/CN112002409A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202010732178.0A
+  filing_date: '2020-07-27'
+  publication_date: '2020-11-27'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中医辅助诊断系统
+  inventors:
+  - 袁锋
+  - 徐传杰
+  - 郑向伟
+  - 于凤洋
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '73467935'
+  priority_date: '2020-07-27'
+  related_ids:
+  - patent-cn110223749a
+- id: patent-cn111584040a
+  name: 把四诊采集与处方记录接入专家系统
+  type: patent
+  year: 2020
+  date: 2020.08.25
+  venue: CN111584040A
+  orgs:
+  - 宁波巨谷智能装备有限公司
+  summary_zh: 方案将望诊、闻问诊、脉诊与处方管理分成多个子系统，分别组织采集与记录。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN111584040A/en
+    中文文本: https://patents.google.com/patent/CN111584040A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202010295364.2A
+  filing_date: '2020-04-15'
+  publication_date: '2020-08-25'
+  family_checked_at: '2026-12-28'
+  original_title: Traditional Chinese medicine expert intelligent system and construction method thereof
+  inventors:
+  - 巨少华
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '72111553'
+  priority_date: '2020-04-15'
+  related_ids:
+  - pat-cn117786590
+  - patent-cn205215184u
+  - patent-cn107242857a
+- id: patent-cn120340749b
+  name: 连续舌象记录与健康管理信息
+  type: patent
+  year: 2025
+  date: 2025.10.03
+  venue: CN120340749B
+  orgs:
+  - 深圳市圆道妙医科技有限公司
+  summary_zh: 系统将舌体照片和生理信息一同整理，用于选择健康管理信息。
+  tags:
+  - patent
+  - tongue
+  links:
+    专利: https://patents.google.com/patent/CN120340749B/en
+    中文文本: https://patents.google.com/patent/CN120340749B/zh
+    CN120340749A: https://patents.google.com/patent/CN120340749A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202510786729.4A
+  filing_date: '2025-06-13'
+  publication_date: '2025-10-03'
+  family_checked_at: '2026-12-28'
+  original_title: Method, system and device for recommending health management solutions based on tongue image monitoring
+  inventors:
+  - 叶展
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '96362620'
+  priority_date: '2025-06-13'
+  family_members:
+  - publication: CN120340749A
+    application_number: CN202510786729.4A
+    source: https://patents.google.com/patent/CN120340749A/zh
+    date: '2025-07-18'
+  related_ids:
+  - patent-cn114820603b
+- id: patent-cn108597587a
+  name: 把名医经验整理成可查询的病案
+  type: patent
+  year: 2018
+  date: 2018.09.28
+  venue: CN108597587A
+  orgs:
+  - 南京大经中医药信息技术有限公司
+  summary_zh: 方案从病历与就诊信息出发，将经验整理和临床检索放在同一套系统中。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN108597587A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201810384529.6A
+  filing_date: '2018-04-26'
+  publication_date: '2018-09-28'
+  family_checked_at: '2026-12-28'
+  original_title: 一种名老中医经验智能化传承和临床辅助决策系统及方法
+  inventors:
+  - 李文友
+  - 赵静
+  - 董桂峰
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '63610063'
+  priority_date: '2018-04-26'
+  related_ids:
+  - patent-cn117494811a
+  - person-li-wenyou
+  - person-zhao-jing
+- id: patent-cn109190113a
+  name: 从中医典籍里的动词找知识关系
+  type: patent
+  year: 2019
+  date: 2019.01.11
+  venue: CN109190113A
+  orgs:
+  - 北京科技大学
+  summary_zh: 用实体词表识别人、物和概念，再结合动词词表提取它们在典籍中的关系。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN109190113A/zh
+    CN109190113B: https://patents.google.com/patent/CN109190113B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201810910004.1A
+  filing_date: '2018-08-10'
+  publication_date: '2019-01-11'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中医理论典籍的知识图谱构建方法
+  inventors:
+  - 张德政
+  - 金佩
+  - 谢永红
+  - 张妍
+  - 贾麒
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '64921038'
+  priority_date: '2018-08-10'
+  family_members:
+  - publication: CN109190113B
+    application_number: CN201810910004.1A
+    source: https://patents.google.com/patent/CN109190113B/zh
+    date: '2021-08-31'
+  related_ids:
+  - patent-cn110032649b
+  - patent-cn110134953b
+  - patent-cn110334211a
+  - patent-cn116340544b
+  - patent-cn117494811a
+  - person-zhang-dezheng
+  - person-xie-yonghong
+  - ds-opentcm-kg
+- id: patent-cn110619960a
+  name: 中药配伍禁忌资料的监督学习
+  type: patent
+  year: 2019
+  date: 2019.12.27
+  venue: CN110619960A
+  orgs:
+  - 电子科技大学
+  summary_zh: 方案把已有禁忌资料与药物属性整理成带标签的样本，用于研究分类模型。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN110619960A/zh
+    CN110619960B: https://patents.google.com/patent/CN110619960B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201910854792.1A
+  filing_date: '2019-09-10'
+  publication_date: '2019-12-27'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于监督学习框架的中药配伍禁忌预测方法
+  inventors:
+  - 李巧勤
+  - 刘勇国
+  - 杨尚明
+  - 朱嘉静
+  - 张云
+  - 肖迪尹
+  - 傅翀
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '68922714'
+  priority_date: '2019-09-10'
+  family_members:
+  - publication: CN110619960B
+    application_number: CN201910854792.1A
+    source: https://patents.google.com/patent/CN110619960B/zh
+    date: '2022-04-22'
+  related_ids:
+  - patent-cn106803012b
+- id: patent-cn117409923a
+  name: 结合方证图谱与历次就诊记录的处方研究
+  type: patent
+  year: 2024
+  date: 2024.01.16
+  venue: CN117409923A
+  orgs:
+  - 上海中医药大学附属龙华医院
+  summary_zh: 将经典方证图谱和带时间顺序的临床记录放在一起，研究处方候选的排序。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN117409923A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202210782381.8A
+  filing_date: '2022-07-05'
+  publication_date: '2024-01-16'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于活态传承的中医智能辅助处方方法和系统
+  inventors:
+  - 孙鼎
+  - 徐莹
+  - 张亚男
+  - 苏励
+  - 茅建春
+  - 田雨
+  - 王骁
+  - 杨晔颖
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '89496647'
+  priority_date: '2022-07-05'
+  related_ids:
+  - patent-cn121483483a
+- id: patent-cn118522404a
+  name: 用多尺度特征研究处方生成
+  type: patent
+  year: 2024
+  date: 2024.08.20
+  venue: CN118522404A
+  orgs:
+  - Taiyuan Taigong Tianyu Education Technology Co ltd
+  summary_zh: 系统分开处理原始数据、不同尺度的特征和特征融合，研究如何从病历生成候选处方。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN118522404A/en
+    中文文本: https://patents.google.com/patent/CN118522404A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202410727837.XA
+  filing_date: '2024-06-06'
+  publication_date: '2024-08-20'
+  family_checked_at: '2026-12-28'
+  original_title: Traditional Chinese medicine prescription generation system based on improved transducer
+  inventors:
+  - 朱晓军
+  - 侯校
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '92279364'
+  priority_date: '2024-06-06'
+  related_ids:
+  - patent-cn111312356a
+- id: patent-cn119170206a
+  name: 从期刊文献分析方剂中的用药搭配
+  type: patent
+  year: 2024
+  date: 2024.12.20
+  venue: CN119170206A
+  orgs:
+  - 威海明睿智琳生物科技有限公司
+  summary_zh: 方案从文献收集方剂，通过聚类和关联分析研究配伍角色与常见组合。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN119170206A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202411226125.6A
+  filing_date: '2024-09-03'
+  publication_date: '2024-12-20'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于数据挖掘和ai的中药有效组方的筛选识别方法
+  inventors:
+  - 楚江邦锐
+  - 孙振山
+  - 胡可凡
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '93890647'
+  priority_date: '2024-09-03'
+  related_ids:
+  - patent-cn120199413b
+- id: patent-cn119580904b
+  name: 让研究方案中的每个要素都能回查
+  type: patent
+  year: 2025
+  date: 2025.05.23
+  venue: CN119580904B
+  orgs:
+  - 现代中医药海河实验室
+  summary_zh: 系统把研究人群、干预、对照和结局整理成图谱。语言模型检索图中信息，也会补写缺失的内容。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN119580904B/zh
+    CN119580904A: https://patents.google.com/patent/CN119580904A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202510138779.1A
+  filing_date: '2025-02-08'
+  publication_date: '2025-05-23'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中医药临床研究方案生成方法及系统
+  inventors:
+  - 张俊华
+  - 陈哲
+  - 王辉
+  - 张冬
+  - 郑文科
+  - 刘春香
+  - 杨丰文
+  - 聂鹏飞
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '94796540'
+  priority_date: '2025-02-08'
+  family_members:
+  - publication: CN119580904A
+    application_number: CN202510138779.1A
+    source: https://patents.google.com/patent/CN119580904A/zh
+    date: '2025-03-07'
+  related_ids:
+  - person-zhang-junhua
+  - paper-pmid-39576697
+- id: patent-cn120878096a
+  name: 用证候标签查找护理资料
+  type: patent
+  year: 2025
+  date: 2025.10.31
+  venue: CN120878096A
+  orgs:
+  - 辽宁泰阳医药科技开发有限公司
+  summary_zh: 方案用医师标注的证候训练模型，再把不同来源的健康信息与护理知识库匹配。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN120878096A/en
+    中文文本: https://patents.google.com/patent/CN120878096A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202511387077.3A
+  filing_date: '2025-09-26'
+  publication_date: '2025-10-31'
+  family_checked_at: '2026-12-28'
+  original_title: AI-based traditional Chinese medicine nursing recommendation system
+  inventors:
+  - 廖方容
+  - 李俊
+  - 刘莉萍
+  - 高亚平
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '97454653'
+  priority_date: '2025-09-26'
+  related_ids:
+  - patent-cn116680412a
+  - pat-cn119763764
+- id: patent-cn121483483a
+  name: 连接证候变化与中药成分图谱
+  type: patent
+  year: 2026
+  date: 2026.02.06
+  venue: CN121483483A
+  orgs:
+  - 大连大学
+  summary_zh: 方案分别表示症状随时间的变化和药材成分之间的关系，再用注意力机制合并两类特征。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN121483483A/en
+    中文文本: https://patents.google.com/patent/CN121483483A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202511774564.5A
+  filing_date: '2025-11-28'
+  publication_date: '2026-02-06'
+  family_checked_at: '2026-12-28'
+  original_title: A method and system for intelligent generation of TCM prescriptions based on syndrome-molecular graph attention network
+  inventors:
+  - 季长清
+  - 蒋忪涛
+  - 汪祖民
+  - 秦静
+  - 孙哲
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '98619953'
+  priority_date: '2025-11-28'
+  related_ids:
+  - patent-cn117409923a
+- id: patent-cn106778047a
+  name: 把不同类型的面部影像放在一起分析
+  type: patent
+  year: 2017
+  date: 2017.05.31
+  venue: CN106778047A
+  orgs:
+  - 武汉嫦娥医学抗衰机器人股份有限公司
+  summary_zh: 系统分别处理可见光照片、红外热像和面部光电信号，再进行记录匹配。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN106778047A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201710126239.7A
+  filing_date: '2017-03-06'
+  publication_date: '2017-05-31'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于多维度医学图像的中医面诊综合系统
+  inventors:
+  - 李立
+  - 董杰
+  - 余翠
+  - 张原�
+  - 张梦颖
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '58961288'
+  priority_date: '2017-03-06'
+  related_ids:
+  - patent-cn1759804a
+  - patent-cn205215184u
+- id: patent-cn108564113a
+  name: 按图像复杂程度分析舌苔特征
+  type: patent
+  year: 2018
+  date: 2018.09.21
+  venue: CN108564113A
+  orgs:
+  - 华南理工大学
+  summary_zh: 系统先定位舌苔区域，用深度网络提取特征，再考虑不同个体图像的复杂程度。
+  tags:
+  - patent
+  - tongue
+  links:
+    专利: https://patents.google.com/patent/CN108564113A/en
+    中文文本: https://patents.google.com/patent/CN108564113A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201810259304.8A
+  filing_date: '2018-03-27'
+  publication_date: '2018-09-21'
+  family_checked_at: '2026-12-28'
+  original_title: A kind of tongue fur constitution recognition methods perceived based on deep neural network and complexity
+  inventors:
+  - 文贵华
+  - 马佳炯
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '63533461'
+  priority_date: '2018-03-27'
+  related_ids:
+  - pat-cn109770875a
+  - person-wen-guihua
+- id: patent-cn108814565a
+  name: 梳妆台怎样采集并整合多种信号
+  type: patent
+  year: 2018
+  date: 2018.11.16
+  venue: CN108814565A
+  orgs:
+  - 重庆邮电大学
+  summary_zh: 设计将多种传感器接入梳妆台，用序列模型处理脉搏信号，与其他测量信息一起分析。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN108814565A/en
+    中文文本: https://patents.google.com/patent/CN108814565A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201810724230.0A
+  filing_date: '2018-07-04'
+  publication_date: '2018-11-16'
+  family_checked_at: '2026-12-28'
+  original_title: A kind of intelligent Chinese medicine health detection dressing table based on multi-sensor information fusion and deep learning
+  inventors:
+  - 魏大鹏
+  - 郭云飞
+  - 陈乔松
+  - 刘文俊
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '64135412'
+  priority_date: '2018-07-04'
+  related_ids:
+  - patent-cn117877686b
+- id: patent-cn109273079a
+  name: 把人体位置标记叠加到手机照片上
+  type: patent
+  year: 2019
+  date: 2019.01.25
+  venue: CN109273079A
+  orgs:
+  - 广西小满科技有限公司
+  summary_zh: 设计采用人体识别和增强现实，将三维位置映射到移动端照片。
+  tags:
+  - patent
+  - acupuncture
+  links:
+    专利: https://patents.google.com/patent/CN109273079A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201811452061.6A
+  filing_date: '2018-11-30'
+  publication_date: '2019-01-25'
+  family_checked_at: '2026-12-28'
+  original_title: 基于中医的ai云诊疗系统
+  inventors:
+  - 唐雨沾
+  - 吴梓华
+  - 宋琦
+  - 陆忆
+  - 韦坚
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '65186046'
+  priority_date: '2018-11-30'
+  related_ids:
+  - patent-cn107242857a
+- id: patent-cn109431463b
+  name: 给同一组病例保留两套诊断标签
+  type: patent
+  year: 2022
+  date: 2022.08.02
+  venue: CN109431463B
+  orgs:
+  - 南开大学
+  summary_zh: 系统分别记录中医四诊和生理检查的标签，训练模型学习两种记录之间的联系。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN109431463B/zh
+    CN109431463A: https://patents.google.com/patent/CN109431463A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201811233337.1A
+  filing_date: '2018-10-23'
+  publication_date: '2022-08-02'
+  family_checked_at: '2026-12-28'
+  original_title: 基于中西医样本标记的深度学习中医智能诊疗系统
+  inventors:
+  - 刘国华
+  - 刘志昂
+  - 张全
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '65548406'
+  priority_date: '2018-10-23'
+  family_members:
+  - publication: CN109431463A
+    application_number: CN201811233337.1A
+    source: https://patents.google.com/patent/CN109431463A/zh
+    date: '2019-03-08'
+  related_ids:
+  - patent-cn121687444a
+- id: patent-cn109872299a
+  name: 先分离舌质和舌苔，再判断颜色
+  type: patent
+  year: 2019
+  date: 2019.06.11
+  venue: CN109872299A
+  orgs:
+  - 上海源庐加佳信息科技有限公司
+  summary_zh: 系统先找出舌体轮廓，再分离舌质和舌苔区域，分别提取颜色信息。
+  tags:
+  - patent
+  - tongue
+  links:
+    专利: https://patents.google.com/patent/CN109872299A/en
+    中文文本: https://patents.google.com/patent/CN109872299A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201811529131.3A
+  filing_date: '2018-12-14'
+  publication_date: '2019-06-11'
+  family_checked_at: '2026-12-28'
+  original_title: A kind of Chinese medicine tongue color coating colour recognition methods
+  inventors:
+  - 杨炜祖
+  - 李从恺
+  - 顾军
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '66917078'
+  priority_date: '2018-12-14'
+  related_ids:
+  - patent-cn110189383a
+  - patent-cn110929740a
+- id: patent-cn110223749a
+  name: 用卷积和注意力分析医案中的证候
+  type: patent
+  year: 2019
+  date: 2019.09.10
+  venue: CN110223749A
+  orgs:
+  - 电子科技大学
+  summary_zh: 系统把医案分词，用卷积网络提取特征，再用注意力机制预测证候标签。
+  tags:
+  - patent
+  - nlp
+  links:
+    专利: https://patents.google.com/patent/CN110223749A/zh
+    CN110223749B: https://patents.google.com/patent/CN110223749B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201910517325.XA
+  filing_date: '2019-06-14'
+  publication_date: '2019-09-10'
+  family_checked_at: '2026-12-28'
+  original_title: 基于pcnn网络和注意力机制的中医辨证辅助决策方法
+  inventors:
+  - 李巧勤
+  - 巩小强
+  - 郑子强
+  - 杜春慧
+  - 刘勇国
+  - 杨尚明
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '67817189'
+  priority_date: '2019-06-14'
+  family_members:
+  - publication: CN110223749B
+    application_number: CN201910517325.XA
+    source: https://patents.google.com/patent/CN110223749B/zh
+    date: '2022-12-20'
+  related_ids:
+  - patent-cn111477295a
+  - patent-cn113593698b
+  - patent-cn112002409a
+- id: patent-cn110288041a
+  name: 从照片中分出药材，再训练分类模型
+  type: patent
+  year: 2019
+  date: 2019.09.27
+  venue: CN110288041A
+  orgs:
+  - 齐鲁工业大学
+  summary_zh: 方案比较两种图像分割方法，从药材照片中选出目标区域，再用深度学习分类。
+  tags:
+  - patent
+  - identification
+  links:
+    专利: https://patents.google.com/patent/CN110288041A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201910583245.4A
+  filing_date: '2019-07-01'
+  publication_date: '2019-09-27'
+  family_checked_at: '2026-12-28'
+  original_title: 基于深度学习的中草药分类建模方法及系统
+  inventors:
+  - 陈维洋
+  - 刘树朋
+  - 董祥军
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '68020285'
+  priority_date: '2019-07-01'
+  related_ids:
+  - patent-cn113539412b
+  - ds-cmm-95
+- id: patent-cn110660482a
+  name: 从诊断记录检索处方候选
+  type: patent
+  year: 2020
+  date: 2020.01.07
+  venue: CN110660482A
+  orgs:
+  - 北京一药良心信息科技有限公司
+  summary_zh: 系统保存诊断信息与既往处方，用预先训练的模型生成候选记录。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN110660482A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201910931058.0A
+  filing_date: '2019-09-29'
+  publication_date: '2020-01-07'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于大数据的中医处方智能推荐系统及其控制方法
+  inventors:
+  - 张航
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '69039727'
+  priority_date: '2019-09-29'
+  related_ids:
+  - patent-cn113268511a
+  - patent-cn112992344a
+- id: patent-cn110703965a
+  name: 区分不同使用者的中医健康记录软件
+  type: patent
+  year: 2020
+  date: 2020.01.17
+  venue: CN110703965A
+  orgs:
+  - Shanghai Taiyi Health Technology Co Ltd
+  - Shanghai University of Traditional Chinese Medicine
+  summary_zh: 系统区分使用者角色，把新建诊察记录与已有数据查询组织成不同界面。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN110703965A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201910964769.8A
+  filing_date: '2019-10-11'
+  publication_date: '2020-01-17'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中医健康状态智能辨识软件及电子设备
+  inventors:
+  - 李福凤
+  - 杨帅
+  - 钱鹏
+  - 郭元成
+  - 周飞
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '69199369'
+  priority_date: '2019-10-11'
+  related_ids:
+  - person-li-fufeng
+  - person-qian-peng
+- id: patent-cn111312356a
+  name: 用中药功效说明补充病历文本
+  type: patent
+  year: 2020
+  date: 2020.06.19
+  venue: CN111312356A
+  orgs:
+  - 四川大学
+  summary_zh: 系统将症状描述与既往处方配对，并将功效信息引入 BERT 文本表示。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN111312356A/zh
+    CN111312356B: https://patents.google.com/patent/CN111312356B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202010054040.XA
+  filing_date: '2020-01-17'
+  publication_date: '2020-06-19'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于bert和融入功效信息的中药处方生成方法
+  inventors:
+  - 吕建成
+  - 李婵娟
+  - 桑永胜
+  - 蒲翊凡
+  - 孙亚楠
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '71161465'
+  priority_date: '2020-01-17'
+  family_members:
+  - publication: CN111312356B
+    application_number: CN202010054040.XA
+    source: https://patents.google.com/patent/CN111312356B/zh
+    date: '2022-07-01'
+  related_ids:
+  - patent-cn115050481b
+  - patent-cn115424696a
+  - patent-cn110134953b
+  - patent-cn118522404a
+- id: patent-cn111382294a
+  name: 将用户照片和症状描述一起检索
+  type: patent
+  year: 2020
+  date: 2020.07.07
+  venue: CN111382294A
+  orgs:
+  - 上海维域信息科技有限公司
+  summary_zh: 移动端接收照片和症状文字，后台分别标注图像特征、分析文本含义，再查找相似记录。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN111382294A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN201811513221.3A
+  filing_date: '2018-12-11'
+  publication_date: '2020-07-07'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于人工智能图像识别的中医辅助判断方法
+  inventors:
+  - 杨书昀
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '71214612'
+  priority_date: '2018-12-11'
+  related_ids:
+  - patent-cn107066814a
+  - patent-cn107242857a
+- id: patent-cn111477295a
+  name: 从症状和处方的共现关系推断证候
+  type: patent
+  year: 2020
+  date: 2020.07.31
+  venue: CN111477295A
+  orgs:
+  - 电子科技大学
+  summary_zh: 方案从既往病案寻找症状与方药之间的隐含关系，用来排列候选组合。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN111477295A/zh
+    CN111477295B: https://patents.google.com/patent/CN111477295B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202010279991.7A
+  filing_date: '2020-04-10'
+  publication_date: '2020-07-31'
+  family_checked_at: '2026-12-28'
+  original_title: 一种基于隐语义模型的中医组方推荐方法及系统
+  inventors:
+  - 李巧勤
+  - 巩小强
+  - 刘勇国
+  - 杨尚明
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '71751531'
+  priority_date: '2020-04-10'
+  family_members:
+  - publication: CN111477295B
+    application_number: CN202010279991.7A
+    source: https://patents.google.com/patent/CN111477295B/zh
+    date: '2022-06-03'
+  related_ids:
+  - patent-cn110335684a
+  - patent-cn110223749a
+  - patent-cn115171842a
+- id: patent-cn111524093a
+  name: 用图像局部特征筛查异常舌象
+  type: patent
+  year: 2020
+  date: 2020.08.11
+  venue: CN111524093A
+  orgs:
+  - Zhongrun Puda Shiyan Big Data Center Co ltd
+  summary_zh: 系统利用卷积和注意力机制寻找图像中值得进一步查看的局部区域。
+  tags:
+  - patent
+  - tongue
+  links:
+    专利: https://patents.google.com/patent/CN111524093A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202010209218.3A
+  filing_date: '2020-03-23'
+  publication_date: '2020-08-11'
+  family_checked_at: '2026-12-28'
+  original_title: 一种异常舌象的智能筛查方法及其系统
+  inventors:
+  - 杜登斌
+  - 杜乐
+  - 杜小军
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '71910531'
+  priority_date: '2020-03-23'
+  related_ids:
+  - patent-cn113160966a
+- id: patent-cn112635078a
+  name: 把中医药关系表转换成可浏览的图谱
+  type: patent
+  year: 2021
+  date: 2021.04.09
+  venue: CN112635078A
+  orgs:
+  - 辽宁工程技术大学
+  summary_zh: 设计将关系表转成 RDF，按属性相似程度合并重复实体，再生成可视化图谱。
+  tags:
+  - patent
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/CN112635078A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202011232041.5A
+  filing_date: '2020-11-06'
+  publication_date: '2021-04-09'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中医药知识图谱构建与可视化方法
+  inventors:
+  - 孟祥福
+  - 杨昕悦
+  - 温晶
+  - 薛琪
+  - 刘芃兰
+  - 缪琦
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '75302933'
+  priority_date: '2020-11-06'
+  related_ids:
+  - patent-cn117076689a
+  - ds-tcm-mesh
+- id: patent-cn112735583a
+  name: 用语音查询养生知识的机器人
+  type: patent
+  year: 2021
+  date: 2021.04.30
+  venue: CN112735583A
+  orgs:
+  - 山东众阳健康科技集团有限公司
+  summary_zh: 设备接收语音请求，在内部查找相关知识并显示给用户。
+  tags:
+  - patent
+  - diagnosis
+  links:
+    专利: https://patents.google.com/patent/CN112735583A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202011564317.XA
+  filing_date: '2020-12-25'
+  publication_date: '2021-04-30'
+  family_checked_at: '2026-12-28'
+  original_title: 一种中医养生机器人及方法
+  inventors:
+  - 席磊
+  - 吴军
+  - 樊昭磊
+  - 刘金龙
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '75616890'
+  priority_date: '2020-12-25'
+  related_ids:
+  - patent-cn109102899a
+- id: patent-cn112992344a
+  name: 把证候分析与处方规则分开管理
+  type: patent
+  year: 2021
+  date: 2021.06.18
+  venue: CN112992344A
+  orgs:
+  - Hangzhou Congbao Technology Co ltd
+  summary_zh: 系统将病例采集、证型分析、处方库和加减规则拆分为独立模块。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN112992344A/en
+    中文文本: https://patents.google.com/patent/CN112992344A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202110306251.2A
+  filing_date: '2021-03-23'
+  publication_date: '2021-06-18'
+  family_checked_at: '2026-12-28'
+  original_title: Intelligent auxiliary diagnosis and treatment system for traditional Chinese medicine
+  inventors:
+  - 顾高生
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '76332996'
+  priority_date: '2021-03-23'
+  related_ids:
+  - patent-cn110660482a
+- id: patent-cn113160966a
+  name: 同一套模型怎样定位和分类舌象
+  type: patent
+  year: 2021
+  date: 2021.07.23
+  venue: CN113160966A
+  orgs:
+  - 西安理工大学
+  summary_zh: 移动端连接舌体分割和分类模型，通过多任务学习同时处理区域定位和类别识别。
+  tags:
+  - patent
+  - tongue
+  links:
+    专利: https://patents.google.com/patent/CN113160966A/en
+    中文文本: https://patents.google.com/patent/CN113160966A/zh
+    CN113160966B: https://patents.google.com/patent/CN113160966B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202110207965.8A
+  filing_date: '2021-02-25'
+  publication_date: '2021-07-23'
+  family_checked_at: '2026-12-28'
+  original_title: Tongue picture diagnosis method and tongue picture diagnosis system based on multi-task learning
+  inventors:
+  - 吴学毅
+  - 李承颖
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '76883998'
+  priority_date: '2021-02-25'
+  family_members:
+  - publication: CN113160966B
+    application_number: CN202110207965.8A
+    source: https://patents.google.com/patent/CN113160966B/zh
+    date: '2023-07-07'
+  related_ids:
+  - patent-cn116543414a
+  - patent-cn107977671b
+  - patent-cn111524093a
+- id: patent-cn114820603b
+  name: 联合处理舌面照片的健康记录系统
+  type: patent
+  year: 2022
+  date: 2022.09.16
+  venue: CN114820603B
+  orgs:
+  - Shenzhen Zhongyi Health Technology Co ltd
+  summary_zh: 方案对初始舌像和面部照片分别做预处理，并将识别结果用于健康记录管理。
+  tags:
+  - patent
+  - tongue
+  links:
+    专利: https://patents.google.com/patent/CN114820603B/zh
+    CN114820603A: https://patents.google.com/patent/CN114820603A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202210736274.1A
+  filing_date: '2022-06-27'
+  publication_date: '2022-09-16'
+  family_checked_at: '2026-12-28'
+  original_title: 基于ai舌诊图像处理的智能健康管理方法及相关装置
+  inventors:
+  - 熊伟
+  - 刘远民
+  - 马志凌
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '82523049'
+  priority_date: '2022-06-27'
+  family_members:
+  - publication: CN114820603A
+    application_number: CN202210736274.1A
+    source: https://patents.google.com/patent/CN114820603A/zh
+    date: '2022-07-29'
+  related_ids:
+  - patent-cn120340749b
+- id: patent-cn115391494a
+  name: 从症状词向量识别医案中的证候
+  type: patent
+  year: 2022
+  date: 2022.11.25
+  venue: CN115391494A
+  orgs:
+  - 北京元知创智科技有限公司
+  summary_zh: 系统用词典找出医案中的症状词，查取词向量，合成整份医案的表示并预测标签。
+  tags:
+  - patent
+  - nlp
+  links:
+    专利: https://patents.google.com/patent/CN115391494A/zh
+    CN115391494B: https://patents.google.com/patent/CN115391494B/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202211323785.7A
+  filing_date: '2022-10-27'
+  publication_date: '2022-11-25'
+  family_checked_at: '2026-12-28'
+  original_title: 中医症候智能识别方法及装置
+  inventors:
+  - 雷亮
+  - 贺跃杰
+  - 丁宇
+  - 申冠生
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '84129130'
+  priority_date: '2022-10-27'
+  family_members:
+  - publication: CN115391494B
+    application_number: CN202211323785.7A
+    source: https://patents.google.com/patent/CN115391494B/zh
+    date: '2023-02-17'
+  related_ids:
+  - pat-cn119416782
+- id: patent-cn116230198a
+  name: 藏医问卷与多种诊察记录如何合用
+  type: patent
+  year: 2023
+  date: 2023.06.06
+  venue: CN116230198A
+  orgs:
+  - Innotronics Medical Technology Chengdu Co ltd
+  - Sichuan Academy of Chinese Medicine Sciences SACMS
+  summary_zh: 方案把舌象、脉象、电子问卷与尿诊记录分开采集，再估计各项输入对结果的贡献。
+  tags:
+  - patent
+  - multimodal
+  links:
+    专利: https://patents.google.com/patent/CN116230198A/en
+    中文文本: https://patents.google.com/patent/CN116230198A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202211089125.7A
+  filing_date: '2022-09-07'
+  publication_date: '2023-06-06'
+  family_checked_at: '2026-12-28'
+  original_title: Multidimensional Tibetan medicine AI intelligent auxiliary decision-making device and system
+  inventors:
+  - 赵军宁
+  - 华桦
+  - 张俊
+  - 张以涛
+  - 王云峰
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '86581165'
+  priority_date: '2021-09-07'
+  related_ids:
+  - patent-cn107066814a
+  - patent-cn109102899a
+- id: patent-cn116386815a
+  name: 用最大团算法研究症状与中药组合
+  type: patent
+  year: 2023
+  date: 2023.07.04
+  venue: CN116386815A
+  orgs:
+  - 华东师范大学
+  summary_zh: 方案根据处方数据构建症状与药物的关系图，在图中找联系紧密的组合。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/CN116386815A/zh
+  status: published
+  verified_at: '2026-12-28'
+  application_number: CN202310376542.8A
+  filing_date: '2023-04-10'
+  publication_date: '2023-07-04'
+  family_checked_at: '2026-12-28'
+  original_title: 基于最大团算法的中医药方推荐方法
+  inventors:
+  - 王晓玲
+  - 岳文静
+  - 王乙乔
+  - 栾金锋
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '86969020'
+  priority_date: '2023-04-10'
+  related_ids:
+  - patent-cn115171842a
+  - person-wang-xiaoling
+- id: patent-jph09258803a
+  name: 日本早期汉方调剂支持系统
+  type: patent
+  year: 1997
+  date: 1997.10.03
+  venue: JPH09258803A
+  orgs:
+  - KENSHIYOUDOU SEIYAKU KK
+  summary_zh: 药师在终端录入问诊、舌诊和用药记录，主机整理信息并列出候选。
+  tags:
+  - patent
+  - prescription
+  links:
+    专利: https://patents.google.com/patent/JPH09258803A/en
+  status: published
+  verified_at: '2026-12-28'
+  application_number: JP6417096A
+  filing_date: '1996-03-21'
+  publication_date: '1997-10-03'
+  family_checked_at: '2026-12-28'
+  original_title: Method for supporting chinese medicine formulation and its system
+  inventors:
+  - Takafumi Marutani (隆文 丸谷)
+  license_note: Bibliographic information only. Check claims and current status with the relevant patent office.
+  patent_family_id: '13250330'
+  priority_date: '1996-03-21'
+  related_ids:
+  - patent-kr101249528b1
