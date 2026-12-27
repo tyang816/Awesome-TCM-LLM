@@ -2,7 +2,7 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**3,842 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**3,876 条资料** · 更新于 2026-12-27 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 619](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 280](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **追踪进展** | [专利 314](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
 **按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 208](wiki/Topics.md#catalog-topic-2) · [脉象 38](wiki/Topics.md#catalog-topic-3) · [针灸 194](wiki/Topics.md#catalog-topic-4) · [安全评价 66](wiki/Topics.md#catalog-topic-5)
 
@@ -46,7 +46,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 复查图谱、处方数据与古籍底本 | [SCEIKG](https://doi.org/10.1145/3815178) · [Set2Set](https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set) | [图谱版本与 33 份馆藏对照](data/research/2026-12-27-graphs-and-editions.md) |
 | 从古籍与处方中提取信息 | [CHDSC](https://doi.org/10.1155/2020/1862168) · [TCM Index](https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub) | [19 篇方法实例与 11 份统计口径](data/research/2026-12-27-text-mining.md) |
 | 选中医大模型和训练数据 | [ChatTCM](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain) · [白泽语料](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3) | [60 个版本入口与文件类型](data/research/2026-12-27-model-files.md) |
-| 按同族查专利 | [脉象采集](https://patents.google.com/patent/CN104224138A/zh) · [中药推荐](https://patents.google.com/patent/CN115171842A/zh) | [17 个案例与去重方法](data/research/2026-12-27-patent-families.md) |
+| 按同族查专利 | [脉象采集](https://patents.google.com/patent/CN104224138A/zh) · [中药推荐](https://patents.google.com/patent/CN115171842A/zh) | [同族去重](data/research/2026-12-27-patent-families.md) · [按任务读 34 个专利族](data/research/2026-12-27-patent-evidence.md) |
 | 核对中医英译 | [术语与评测选用指南](wiki/Terminology.md) | [376 组对照](https://doi.org/10.5281/zenodo.21852354) |
 | 从论文提取关系 | [TFDR](https://doi.org/10.6084/m9.figshare.27073672.v1) · [MHDR](https://doi.org/10.6084/m9.figshare.29555549.v2) | [方剂与单味药语料对照](data/research/2026-12-27-evidence-corpora.md) |
 | 从病历中找出术语 | [人工标注](https://doi.org/10.1186/s12911-020-1079-2) · [DG-SpanTCM](https://doi.org/10.1038/s41598-025-22283-w) | [比较标注方法和数据申请条件](data/research/2026-12-27-clinical-text-and-versions.md) |
@@ -461,7 +461,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专利</summary>
 
 
-[查看 280 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
+[查看 314 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。已核对申请号、申请日和公开号，来源页的同族号仍为空。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)] [[公开记录核对](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 将证候拆成可以比较的要素，结合药材属性筛选候选组合。可沿记录追查筛选依据。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]

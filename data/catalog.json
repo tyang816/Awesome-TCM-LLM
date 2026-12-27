@@ -1699,7 +1699,8 @@
         "kdhr",
         "hist-2010-development-of-traditional-c",
         "tcm-gpt",
-        "paper-pmid-41734640"
+        "paper-pmid-41734640",
+        "paper-pmid-34570706"
       ]
     },
     {
@@ -3883,7 +3884,8 @@
         "paper-pmid-36660407",
         "paper-pmid-40168944",
         "paper-pmid-41734640",
-        "sceikg"
+        "sceikg",
+        "paper-pmid-34570706"
       ]
     },
     {
@@ -5107,7 +5109,8 @@
         "presrecrf",
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
         "paper-ptm-2018",
-        "paper-pmid-40989309"
+        "paper-pmid-40989309",
+        "paper-pmid-34570706"
       ]
     },
     {
@@ -13203,7 +13206,8 @@
         }
       ],
       "related_ids": [
-        "pat-cn120913881"
+        "pat-cn120913881",
+        "patent-cn120319499a"
       ]
     },
     {
@@ -13360,6 +13364,9 @@
         "邵鑫",
         "戴亿郑",
         "张金露"
+      ],
+      "related_ids": [
+        "patent-cn120429399a"
       ]
     },
     {
@@ -13439,7 +13446,8 @@
       "license_note": "Bibliographic information only. Verify claims and current status with the relevant patent office.",
       "priority_date": "2024-07-04",
       "related_ids": [
-        "patent-cn122245648b"
+        "patent-cn122245648b",
+        "patent-cn120086339a"
       ]
     },
     {
@@ -17193,7 +17201,10 @@
         "周昊"
       ],
       "license_note": "Bibliographic information only. Verify claims and current status with the relevant patent office.",
-      "priority_date": "2024-05-20"
+      "priority_date": "2024-05-20",
+      "related_ids": [
+        "patent-cn120429399a"
+      ]
     },
     {
       "id": "pat-cn117786590",
@@ -22152,7 +22163,8 @@
         "hist-2014-tcmsp",
         "paper-pmid-37897343",
         "presrecrf",
-        "paper-pmid-41734640"
+        "paper-pmid-41734640",
+        "paper-pmid-35639469"
       ]
     },
     {
@@ -23274,7 +23286,8 @@
         "mgcn-jep",
         "kdhr",
         "paper-pmid-40168944",
-        "paper-pmid-40989309"
+        "paper-pmid-40989309",
+        "paper-pmid-34570706"
       ]
     },
     {
@@ -26560,7 +26573,8 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "pat-cn120579560b"
+        "pat-cn120579560b",
+        "patent-cn112168142b"
       ]
     },
     {
@@ -26797,10 +26811,13 @@
         "新闻": "https://news.ustb.edu.cn/info/1087/67760.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "doctoral",
       "supervision_source": "https://faculty.ustb.edu.cn/DezhengZhang/zh_CN/index.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "patent-cn110827990b"
+      ]
     },
     {
       "id": "person-hao-bowen",
@@ -29520,10 +29537,13 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "doctoral",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "patent-cn117591655a"
+      ]
     },
     {
       "id": "person-wei-changfa",
@@ -30163,10 +30183,13 @@
         "主页": "https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "masters",
       "supervision_source": "https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "patent-cn110827990b"
+      ]
     },
     {
       "id": "person-pang-bo",
@@ -32280,10 +32303,13 @@
         "主页": "https://xxgc.hnucm.edu.cn/info/1036/3985.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "supervision_level": "masters",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3985.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "patent-cn117591655a"
+      ]
     },
     {
       "id": "person-yan-cheng",
@@ -33263,7 +33289,8 @@
       "supervision_checked_at": "2026-12-26",
       "related_ids": [
         "paper-pmid-41074512",
-        "paper-pmid-33859714"
+        "paper-pmid-33859714",
+        "patent-cn120089299a"
       ]
     },
     {
@@ -33287,7 +33314,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-41074512",
-        "paper-pmid-33859714"
+        "paper-pmid-33859714",
+        "patent-cn120089299a"
       ]
     },
     {
@@ -65342,7 +65370,10 @@
       "priority_date": "2006-12-07",
       "filing_date": "2006-12-07",
       "publication_date": "2008-06-12",
-      "family_checked_at": "2026-12-27"
+      "family_checked_at": "2026-12-27",
+      "related_ids": [
+        "patent-cn110189383a"
+      ]
     },
     {
       "id": "pat-kr102022163b1",
@@ -82699,7 +82730,8 @@
       "related_ids": [
         "patent-cn121565375b",
         "patent-cn112820375a",
-        "patent-cn120199413b"
+        "patent-cn120199413b",
+        "patent-jp7847910b1"
       ]
     },
     {
@@ -92487,7 +92519,10 @@
         }
       ],
       "verified_at": "2026-12-27",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "patent-cn120319499a"
+      ]
     },
     {
       "id": "patent-cn114783618b",
@@ -112131,6 +112166,10 @@
           "date": "2017-07-07",
           "source": "https://patents.google.com/patent/CN106933994A/zh"
         }
+      ],
+      "related_ids": [
+        "patent-cn110827990b",
+        "patent-cn115602273a"
       ]
     },
     {
@@ -113445,7 +113484,8 @@
         "surv-pmid-38715181",
         "paper-pmid-40182854",
         "wang2019-meridian-ml",
-        "paper-pmid-35002950"
+        "paper-pmid-35002950",
+        "paper-pmid-25797918"
       ]
     },
     {
@@ -117986,7 +118026,8 @@
         "presrecrf",
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
         "paper-pmid-40989309",
-        "sceikg"
+        "sceikg",
+        "paper-pmid-34570706"
       ]
     },
     {
@@ -123119,7 +123160,9 @@
       ],
       "related_ids": [
         "patent-cn115171842a",
-        "patent-cn116680412a"
+        "patent-cn116680412a",
+        "patent-cn114255851a",
+        "patent-cn113628726a"
       ]
     },
     {
@@ -123165,7 +123208,8 @@
         }
       ],
       "related_ids": [
-        "patent-cn116631612b"
+        "patent-cn116631612b",
+        "patent-cn117094393a"
       ]
     },
     {
@@ -126745,7 +126789,12 @@
       "related_ids": [
         "paper-ptm-2018",
         "paper-pmid-40989309",
-        "sceikg"
+        "sceikg",
+        "paper-pmid-36660407",
+        "pregenerator",
+        "presrecst",
+        "shanghan-gcn",
+        "tcm-kllama"
       ]
     },
     {
@@ -127133,7 +127182,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "gam-tcm-cdss"
+        "gam-tcm-cdss",
+        "tcm-mkg-gnn"
       ]
     },
     {
@@ -127588,7 +127638,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9"
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "paper-pmid-33407711"
       ]
     },
     {
@@ -129343,6 +129394,1435 @@
       "related_ids": [
         "ds-chiba-koisho"
       ]
+    },
+    {
+      "id": "patent-jp7847910b1",
+      "name": "按症状与个人特征筛选汉方药组合",
+      "type": "patent",
+      "year": 2026,
+      "date": "2026.04.20",
+      "venue": "JP7847910B1",
+      "orgs": [
+        "株式会社フローラベル"
+      ],
+      "summary_zh": "把两项主要症状和个人特征分开记录，再找需要一并考虑的次要症状，生成候选组合。",
+      "tags": [
+        "patent",
+        "kampo"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/JP7847910B1/en",
+        "日本語": "https://patents.google.com/patent/JP7847910B1/ja"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "JP2025558461A",
+      "filing_date": "2025-07-10",
+      "publication_date": "2026-04-20",
+      "family_checked_at": "2026-12-27",
+      "original_title": "漢方薬セット提示方法、漢方薬セット提示システム、漢方薬セット提示装置、漢方薬セット提示プログラム、及びそのプログラムを記録した記憶媒体",
+      "inventors": [
+        "久保田芹南"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "99512231",
+      "priority_date": "2025-07-10",
+      "related_ids": [
+        "patent-cn116680412a"
+      ]
+    },
+    {
+      "id": "patent-cn113539412b",
+      "name": "用《伤寒论》记录学习症状与药物的对应关系",
+      "type": "patent",
+      "year": 2023,
+      "date": "2023.11.28",
+      "venue": "CN113539412B",
+      "orgs": [
+        "闽江学院"
+      ],
+      "summary_zh": "把一条记录里的多种症状和用药编码为两组向量，交给卷积网络学习匹配。",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN113539412B/zh",
+        "CN113539412A": "https://patents.google.com/patent/CN113539412A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202110811844.4A",
+      "filing_date": "2021-07-19",
+      "publication_date": "2023-11-28",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于深度学习的中草药推荐系统",
+      "inventors": [
+        "李佐勇",
+        "陈灿宇",
+        "余兆钗",
+        "付阿敏",
+        "樊好义"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "78128620",
+      "priority_date": "2021-07-19",
+      "family_members": [
+        {
+          "publication": "CN113539412A",
+          "application_number": "CN202110811844.4A",
+          "source": "https://patents.google.com/patent/CN113539412A/zh",
+          "date": "2021-10-22"
+        }
+      ],
+      "related_ids": [
+        "patent-cn114255851a"
+      ]
+    },
+    {
+      "id": "patent-cn117591655a",
+      "name": "把中药问题转成图谱查询",
+      "type": "patent",
+      "year": 2024,
+      "date": "2024.02.23",
+      "venue": "CN117591655A",
+      "orgs": [
+        "湖南中医药大学"
+      ],
+      "summary_zh": "先识别问题里的药名和提问意图，再生成查询语句，从知识图谱中取回答案。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN117591655A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/b1/fc/e9/b47f1c447e357a/CN117591655A.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202311718179.XA",
+      "filing_date": "2023-12-13",
+      "publication_date": "2024-02-23",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于中药知识图谱的智能问答系统",
+      "inventors": [
+        "刘青萍",
+        "李冉",
+        "刘东波",
+        "晏峻峰",
+        "王伟杰",
+        "曹嘉璇"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "89920094",
+      "priority_date": "2023-12-13",
+      "related_ids": [
+        "person-yan-junfeng",
+        "person-liu-qingping"
+      ]
+    },
+    {
+      "id": "patent-cn119943259a",
+      "name": "用多层图谱整理方剂推理依据",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.05.06",
+      "venue": "CN119943259A",
+      "orgs": [
+        "山东浪潮科学研究院有限公司"
+      ],
+      "summary_zh": "系统把结构化记录连成动态知识图谱，从症状节点提取特征，筛出待进一步分析的证候。",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN119943259A/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510124263.1A",
+      "filing_date": "2025-01-26",
+      "publication_date": "2025-05-06",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种中医方剂智能推理方法、设备及介质",
+      "inventors": [
+        "张其来",
+        "段强",
+        "李雪",
+        "武寒波",
+        "张思嘉",
+        "黄登蓉"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "95532463",
+      "priority_date": "2025-01-26"
+    },
+    {
+      "id": "patent-cn120319499a",
+      "name": "用卷积网络整理中医证型库",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.07.15",
+      "venue": "CN120319499A",
+      "orgs": [
+        "Sichuan Huhui Software Co Ltd"
+      ],
+      "summary_zh": "对中医语料做扩充、清洗和去重，再用分类结果组织证型资料。",
+      "tags": [
+        "patent",
+        "diagnosis"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120319499A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510796731.XA",
+      "filing_date": "2025-06-16",
+      "publication_date": "2025-07-15",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于卷积神经网络的中医证型库构建方法及系统",
+      "inventors": [
+        "肖开辉",
+        "张平",
+        "谭治安"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "96335887",
+      "priority_date": "2025-06-16",
+      "related_ids": [
+        "patent-cn114512228b",
+        "pat-cn120067279"
+      ]
+    },
+    {
+      "id": "patent-cn107016438a",
+      "name": "把症状输入映射到证型分类",
+      "type": "patent",
+      "year": 2017,
+      "date": "2017.08.04",
+      "venue": "CN107016438A",
+      "orgs": [
+        "温川飙",
+        "陈菊",
+        "杨超"
+      ],
+      "summary_zh": "把症状数据作为神经网络的输入，分层处理后给出辨证分类。",
+      "tags": [
+        "patent",
+        "diagnosis"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN107016438A/zh",
+        "授权公告 PDF": "https://patentimages.storage.googleapis.com/68/ca/ea/a6c4bbd4ab40a8/CN107016438B.pdf",
+        "CN107016438B": "https://patents.google.com/patent/CN107016438B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201710244610.XA",
+      "filing_date": "2017-04-14",
+      "publication_date": "2017-08-04",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于中医辨证人工神经网络算法模型的系统",
+      "inventors": [
+        "温川飙",
+        "陈菊",
+        "杨超"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "59446768",
+      "priority_date": "2017-04-14",
+      "family_members": [
+        {
+          "publication": "CN107016438B",
+          "application_number": "CN201710244610.XA",
+          "source": "https://patents.google.com/patent/CN107016438B/zh",
+          "date": "2020-08-11"
+        }
+      ],
+      "related_ids": [
+        "patent-cn112168142b"
+      ]
+    },
+    {
+      "id": "patent-cn110827990b",
+      "name": "把《伤寒论》辨证要素连成分层图谱",
+      "type": "patent",
+      "year": 2022,
+      "date": "2022.08.19",
+      "venue": "CN110827990B",
+      "orgs": [
+        "中国中医科学院中医药信息研究所",
+        "北京科技大学"
+      ],
+      "summary_zh": "从经典和解释方证关系的著作中提取辨证要素，按六经等线索分层，连接可供推理的节点。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN110827990B/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/41/7f/3e/4e7b3f783cb754/CN110827990B.pdf",
+        "CN110827990A": "https://patents.google.com/patent/CN110827990A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201911052179.4A",
+      "filing_date": "2019-10-31",
+      "publication_date": "2022-08-19",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识图谱的伤寒辨证推理系统",
+      "inventors": [
+        "谢永红",
+        "蒋彦钊",
+        "石英杰",
+        "张德政"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "69551641",
+      "priority_date": "2019-10-31",
+      "family_members": [
+        {
+          "publication": "CN110827990A",
+          "application_number": "CN201911052179.4A",
+          "source": "https://patents.google.com/patent/CN110827990A/zh",
+          "date": "2020-02-21"
+        }
+      ],
+      "related_ids": [
+        "pat-cn106933994b",
+        "patent-cn110334211a",
+        "person-zhang-dezheng",
+        "person-xie-yonghong"
+      ]
+    },
+    {
+      "id": "patent-cn110838368a",
+      "name": "用知识图谱决定下一轮问什么",
+      "type": "patent",
+      "year": 2020,
+      "date": "2020.02.25",
+      "venue": "CN110838368A",
+      "orgs": [
+        "广州西思数字科技有限公司"
+      ],
+      "summary_zh": "每轮收集新的回答并更新候选证型，机器人据此选择下一次提问。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN110838368A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/3c/7c/9c/bb00d930e7e45f/CN110838368A.pdf",
+        "CN110838368B": "https://patents.google.com/patent/CN110838368B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201911137270.6A",
+      "filing_date": "2019-11-19",
+      "publication_date": "2020-02-25",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于中医临床知识图谱的机器人主动问诊方法",
+      "inventors": [
+        "梁锐",
+        "秦建增"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "69576841",
+      "priority_date": "2019-11-19",
+      "family_members": [
+        {
+          "publication": "CN110838368B",
+          "application_number": "CN201911137270.6A",
+          "source": "https://patents.google.com/patent/CN110838368B/zh",
+          "date": "2022-11-15"
+        }
+      ],
+      "related_ids": [
+        "patent-cn110334211a"
+      ]
+    },
+    {
+      "id": "patent-cn114255851a",
+      "name": "用超图比较多位患者的证型与状态",
+      "type": "patent",
+      "year": 2022,
+      "date": "2022.03.29",
+      "venue": "CN114255851A",
+      "orgs": [
+        "闽江学院"
+      ],
+      "summary_zh": "分别根据证型和状态要素建立超图，让模型同时比较一组记录中的共性。",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN114255851A/en"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202111577788.9A",
+      "filing_date": "2021-12-22",
+      "publication_date": "2022-03-29",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于超图神经网络的中草药方剂推荐方法",
+      "inventors": [
+        "李佐勇",
+        "卢维楷",
+        "陈健",
+        "樊好义",
+        "曹新容"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "80796615",
+      "priority_date": "2021-12-22",
+      "related_ids": [
+        "patent-cn112820375a",
+        "patent-cn113539412b"
+      ]
+    },
+    {
+      "id": "patent-cn107242857a",
+      "name": "把图像、声音、问答和脉象放在一起分析",
+      "type": "patent",
+      "year": 2017,
+      "date": "2017.10.13",
+      "venue": "CN107242857A",
+      "orgs": [
+        "南开大学"
+      ],
+      "summary_zh": "系统分别采集面舌图像、声音、问诊和脉诊资料，再交给综合分析模块。",
+      "tags": [
+        "patent",
+        "multimodal"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN107242857A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201710445067.XA",
+      "filing_date": "2017-06-12",
+      "publication_date": "2017-10-13",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于深度学习的智能中医综合诊疗系统",
+      "inventors": [
+        "刘国华",
+        "吴虹",
+        "李欣然",
+        "张维",
+        "赵迎新",
+        "蒋学垲",
+        "唐琦尧",
+        "张凯隆"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "60018230",
+      "priority_date": "2017-06-12"
+    },
+    {
+      "id": "patent-cn109166619a",
+      "name": "把主诉拆成可比较的症状词",
+      "type": "patent",
+      "year": 2019,
+      "date": "2019.01.08",
+      "venue": "CN109166619A",
+      "orgs": [
+        "上海溯斋网络科技有限公司"
+      ],
+      "summary_zh": "系统先拆分自然语言主诉，把不同说法映射到标准症状，再计算各项的区分权重。",
+      "tags": [
+        "patent",
+        "diagnosis"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN109166619A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201810815797.9A",
+      "filing_date": "2018-07-20",
+      "publication_date": "2019-01-08",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于神经网络算法的中医智能诊断辅助系统及方法",
+      "inventors": [
+        "姜智昂"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "64898196",
+      "priority_date": "2018-07-20"
+    },
+    {
+      "id": "patent-cn114582497a",
+      "name": "从处方图学习证型分类",
+      "type": "patent",
+      "year": 2022,
+      "date": "2022.06.03",
+      "venue": "CN114582497A",
+      "orgs": [
+        "闽江学院"
+      ],
+      "summary_zh": "用中医知识连接处方中的信息，经图卷积提取特征，再由分类器区分证型。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN114582497A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202210213917.4A",
+      "filing_date": "2022-03-04",
+      "publication_date": "2022-06-03",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于图卷积神经网络的中医证型分类方法",
+      "inventors": [
+        "李佐勇",
+        "付阿敏",
+        "樊好义",
+        "滕升华",
+        "刘伟霞"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "81773160",
+      "priority_date": "2022-03-04"
+    },
+    {
+      "id": "patent-cn120340777a",
+      "name": "先预测证型，再检索资料供大模型回答",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.07.18",
+      "venue": "CN120340777A",
+      "orgs": [
+        "中国科学技术大学"
+      ],
+      "summary_zh": "分类器先给出候选证型与置信度，系统把预测结果和检索到的相关段落一同写入提示词。",
+      "tags": [
+        "patent",
+        "llm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120340777A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510407504.3A",
+      "filing_date": "2025-04-02",
+      "publication_date": "2025-07-18",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于辨证分型预测和中医大模型的诊疗方法及系统",
+      "inventors": [
+        "宋骐",
+        "王雨凡",
+        "李向阳"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "96358171",
+      "priority_date": "2025-04-02"
+    },
+    {
+      "id": "patent-cn120429399a",
+      "name": "结合专门训练与多层检索的中医问答",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.08.05",
+      "venue": "CN120429399A",
+      "orgs": [
+        "华南理工大学"
+      ],
+      "summary_zh": "模型先学习识别中医实体与症状特征，再结合多层语义检索处理专业问题。",
+      "tags": [
+        "patent",
+        "llm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120429399A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510509412.6A",
+      "filing_date": "2025-04-22",
+      "publication_date": "2025-08-05",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于预训练和检索增强的中医知识问答方法",
+      "inventors": [
+        "黄双萍",
+        "林骏翔",
+        "柯衢辉",
+        "韩有为"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "96564719",
+      "priority_date": "2025-04-22",
+      "related_ids": [
+        "pat-cn118430833",
+        "pat-cn119092157"
+      ]
+    },
+    {
+      "id": "patent-cn121054227a",
+      "name": "方言语音与轻量化中医问答",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.12.02",
+      "venue": "CN121054227A",
+      "orgs": [
+        "Suzhou Onsheng Network Technology Co Ltd"
+      ],
+      "summary_zh": "把方言识别、对话模型、语音合成和持续学习分成四部分，支持语音交互。",
+      "tags": [
+        "patent",
+        "llm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN121054227A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202511199249.4A",
+      "filing_date": "2025-08-26",
+      "publication_date": "2025-12-02",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种轻量级智能中医问诊系统及其构建方法",
+      "inventors": [
+        "孟春伟",
+        "姚逸",
+        "黄蕊",
+        "何雨凡"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "97808975",
+      "priority_date": "2025-08-26"
+    },
+    {
+      "id": "patent-cn105808931b",
+      "name": "连接针灸文献与病历中的同一概念",
+      "type": "patent",
+      "year": 2019,
+      "date": "2019.05.07",
+      "venue": "CN105808931B",
+      "orgs": [
+        "北京大学深圳研究生院"
+      ],
+      "summary_zh": "先标注文献里的穴位和相关概念，再把病历中的实体映射到相应图谱节点。",
+      "tags": [
+        "patent",
+        "acupuncture"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN105808931B/zh",
+        "CN105808931A": "https://patents.google.com/patent/CN105808931A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201610120318.2A",
+      "filing_date": "2016-03-03",
+      "publication_date": "2019-05-07",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识图谱的针灸决策支持方法及装置",
+      "inventors": [
+        "沈颖",
+        "雷凯",
+        "陈辰"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "56466612",
+      "priority_date": "2016-03-03",
+      "family_members": [
+        {
+          "publication": "CN105808931A",
+          "application_number": "CN201610120318.2A",
+          "source": "https://patents.google.com/patent/CN105808931A/zh",
+          "date": "2016-07-27"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn107977671b",
+      "name": "用多任务网络区分舌象特征",
+      "type": "patent",
+      "year": 2021,
+      "date": "2021.10.26",
+      "venue": "CN107977671B",
+      "orgs": [
+        "浙江工业大学"
+      ],
+      "summary_zh": "网络同时提取舌体整体特征和局部区域信息，用多个标签描述一张图。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN107977671B/zh",
+        "CN107977671A": "https://patents.google.com/patent/CN107977671A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201711026169.4A",
+      "filing_date": "2017-10-27",
+      "publication_date": "2021-10-26",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于多任务卷积神经网络的舌象分类方法",
+      "inventors": [
+        "王丽冉",
+        "汤一平",
+        "何霞",
+        "陈朋",
+        "袁公萍",
+        "金宇杰"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "62012755",
+      "priority_date": "2017-10-27",
+      "family_members": [
+        {
+          "publication": "CN107977671A",
+          "application_number": "CN201711026169.4A",
+          "source": "https://patents.google.com/patent/CN107977671A/zh",
+          "date": "2018-05-01"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn109215797b",
+      "name": "从医案里找出概念之间的联系",
+      "type": "patent",
+      "year": 2022,
+      "date": "2022.04.08",
+      "venue": "CN109215797B",
+      "orgs": [
+        "山东管理学院"
+      ],
+      "summary_zh": "从医案中提取三元组模板，再用已有样例迭代扩展，寻找上下位分类以外的关系。",
+      "tags": [
+        "patent",
+        "diagnosis"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN109215797B/zh",
+        "CN109215797A": "https://patents.google.com/patent/CN109215797A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201811031738.9A",
+      "filing_date": "2018-09-05",
+      "publication_date": "2022-04-08",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于扩展关联规则的中医医案非分类关系抽取方法及系统",
+      "inventors": [
+        "孙云杰",
+        "陈阳"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "64986381",
+      "priority_date": "2018-09-05",
+      "family_members": [
+        {
+          "publication": "CN109215797A",
+          "application_number": "CN201811031738.9A",
+          "source": "https://patents.google.com/patent/CN109215797A/zh",
+          "date": "2019-01-15"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn110189383a",
+      "name": "分别量化舌体和舌苔的颜色",
+      "type": "patent",
+      "year": 2019,
+      "date": "2019.08.30",
+      "venue": "CN110189383A",
+      "orgs": [
+        "合肥云诊信息科技有限公司"
+      ],
+      "summary_zh": "先在图像中分离舌体区域，按颜色聚类形成色卡，再训练像素和整幅舌图的分类器。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN110189383A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/5a/69/19/23ba5d8b43bf1b/CN110189383A.pdf",
+        "CN110189383B": "https://patents.google.com/patent/CN110189383B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201910568779.XA",
+      "filing_date": "2019-06-27",
+      "publication_date": "2019-08-30",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于机器学习的中医舌色苔色定量分析方法",
+      "inventors": [
+        "彭成东",
+        "王勇",
+        "杨诺",
+        "黄稳",
+        "陈仁明",
+        "董昌武"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "67723854",
+      "priority_date": "2019-06-27",
+      "family_members": [
+        {
+          "publication": "CN110189383B",
+          "application_number": "CN201910568779.XA",
+          "source": "https://patents.google.com/patent/CN110189383B/zh",
+          "date": "2021-07-02"
+        }
+      ],
+      "related_ids": [
+        "pat-us20080139966a1"
+      ]
+    },
+    {
+      "id": "patent-cn110334211a",
+      "name": "从病案文字构建中医诊疗图谱",
+      "type": "patent",
+      "year": 2019,
+      "date": "2019.10.15",
+      "venue": "CN110334211A",
+      "orgs": [
+        "电子科技大学"
+      ],
+      "summary_zh": "对病案分句分词，标注理法方药等实体，再用双向长短期记忆网络识别实体并提取关系。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN110334211A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN201910518050.1A",
+      "filing_date": "2019-06-14",
+      "publication_date": "2019-10-15",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于深度学习的中医诊疗知识图谱自动构建方法",
+      "inventors": [
+        "李巧勤",
+        "郑子强",
+        "朱嘉静",
+        "巩小强",
+        "刘勇国",
+        "杨尚明"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "68141045",
+      "priority_date": "2019-06-14",
+      "related_ids": [
+        "patent-cn110827990b",
+        "patent-cn110838368a",
+        "patent-cn116805013a"
+      ]
+    },
+    {
+      "id": "patent-cn112168142b",
+      "name": "用神经网络整理痛经辨证信息",
+      "type": "patent",
+      "year": 2021,
+      "date": "2021.10.15",
+      "venue": "CN112168142B",
+      "orgs": [
+        "成都中医药大学"
+      ],
+      "summary_zh": "把症状采集、数据处理和交互界面连起来，用 DAELA-LSTM 处理特定病种的证型分类。",
+      "tags": [
+        "patent",
+        "diagnosis"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN112168142B/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/fd/72/fa/d704108b9e6bd0/CN112168142B.pdf",
+        "CN112168142A": "https://patents.google.com/patent/CN112168142A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202011041603.8A",
+      "filing_date": "2020-09-28",
+      "publication_date": "2021-10-15",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于daela-lstm神经网络的痛经中医辨证系统",
+      "inventors": [
+        "陈菊",
+        "温川飙",
+        "赵姝婷",
+        "高园"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "73944490",
+      "priority_date": "2020-09-28",
+      "family_members": [
+        {
+          "publication": "CN112168142A",
+          "application_number": "CN202011041603.8A",
+          "source": "https://patents.google.com/patent/CN112168142A/zh",
+          "date": "2021-01-05"
+        }
+      ],
+      "related_ids": [
+        "patent-cn107016438a",
+        "person-wen-chuanbiao"
+      ]
+    },
+    {
+      "id": "patent-cn112614565a",
+      "name": "用知识图谱查找经典名方",
+      "type": "patent",
+      "year": 2021,
+      "date": "2021.04.06",
+      "venue": "CN112614565A",
+      "orgs": [
+        "杨茜"
+      ],
+      "summary_zh": "把方剂组成与症状等信息分开整理，以知识图谱连接不同来源的记录，用于候选方检索。",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN112614565A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/24/b0/89/ba1e5600646fc5/CN112614565A.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202011407939.1A",
+      "filing_date": "2020-12-04",
+      "publication_date": "2021-04-06",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识图谱技术的中药经典名方智能推荐方法",
+      "inventors": [
+        "杨茜",
+        "王梦洲",
+        "苏岩",
+        "潘瑞",
+        "危永胜"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "75229231",
+      "priority_date": "2020-12-04",
+      "related_ids": [
+        "patent-cn113268511a"
+      ]
+    },
+    {
+      "id": "patent-cn113268511a",
+      "name": "从问诊描述检索古方",
+      "type": "patent",
+      "year": 2021,
+      "date": "2021.08.17",
+      "venue": "CN113268511A",
+      "orgs": [
+        "广东易生活信息科技有限公司",
+        "广州市第一人民医院"
+      ],
+      "summary_zh": "用问诊记录中的症状和预设规则，在古籍方剂库中筛选一组候选条目。",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN113268511A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/c7/2d/ac/c1dad82d7680e3/CN113268511A.pdf",
+        "CN113268511B": "https://patents.google.com/patent/CN113268511B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202110428884.0A",
+      "filing_date": "2021-04-21",
+      "publication_date": "2021-08-17",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于古籍古方的中医处方推荐方法及系统",
+      "inventors": [
+        "黄海铨",
+        "马军",
+        "胡涛",
+        "张彦红",
+        "程琦",
+        "宋雨鸿",
+        "陈自强",
+        "韩棉梅",
+        "李昕豪"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "77229201",
+      "priority_date": "2021-04-21",
+      "family_members": [
+        {
+          "publication": "CN113268511B",
+          "application_number": "CN202110428884.0A",
+          "source": "https://patents.google.com/patent/CN113268511B/zh",
+          "date": "2023-08-25"
+        }
+      ],
+      "related_ids": [
+        "patent-cn112614565a"
+      ]
+    },
+    {
+      "id": "patent-cn113628726a",
+      "name": "用图神经网络分析辨治记录",
+      "type": "patent",
+      "year": 2021,
+      "date": "2021.11.09",
+      "venue": "CN113628726A",
+      "orgs": [
+        "海南榕树家信息科技有限公司"
+      ],
+      "summary_zh": "把结构化辨治数据组织成知识图谱，学习节点之间的联系，用于候选结果排序。",
+      "tags": [
+        "patent",
+        "prescription"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN113628726A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/6e/33/b5/6d35d95cf949e4/CN113628726A.pdf",
+        "CN113628726B": "https://patents.google.com/patent/CN113628726B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202110913252.3A",
+      "filing_date": "2021-08-10",
+      "publication_date": "2021-11-09",
+      "family_checked_at": "2026-12-27",
+      "original_title": "基于图神经网络的中医辩治推荐系统、方法和电子设备",
+      "inventors": [
+        "郝文晖",
+        "刘毅",
+        "冯军",
+        "张少良"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "78384050",
+      "priority_date": "2021-08-10",
+      "family_members": [
+        {
+          "publication": "CN113628726B",
+          "application_number": "CN202110913252.3A",
+          "source": "https://patents.google.com/patent/CN113628726B/zh",
+          "date": "2023-12-26"
+        }
+      ],
+      "related_ids": [
+        "patent-cn112820375a"
+      ]
+    },
+    {
+      "id": "patent-cn113989269b",
+      "name": "定位舌面图像里的齿痕",
+      "type": "patent",
+      "year": 2024,
+      "date": "2024.04.02",
+      "venue": "CN113989269B",
+      "orgs": [
+        "北京工业大学"
+      ],
+      "summary_zh": "以 VGG16 为基础网络，把不同尺度的图像特征合并并增强，用来检测局部齿痕。",
+      "tags": [
+        "patent",
+        "tongue"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN113989269B/zh",
+        "CN113989269A": "https://patents.google.com/patent/CN113989269A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202111343980.1A",
+      "filing_date": "2021-11-14",
+      "publication_date": "2024-04-02",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于卷积神经网络多尺度特征融合的中医舌图像齿痕自动检测方法",
+      "inventors": [
+        "卓力",
+        "黄晓东",
+        "孙亮亮",
+        "张辉",
+        "李晓光",
+        "张菁"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "79748370",
+      "priority_date": "2021-11-14",
+      "family_members": [
+        {
+          "publication": "CN113989269A",
+          "application_number": "CN202111343980.1A",
+          "source": "https://patents.google.com/patent/CN113989269A/zh",
+          "date": "2022-01-28"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn115602273a",
+      "name": "把多种临床信息接入医案图谱",
+      "type": "patent",
+      "year": 2023,
+      "date": "2023.01.13",
+      "venue": "CN115602273A",
+      "orgs": [
+        "广东省中医院"
+      ],
+      "summary_zh": "通过异质网络表示和图学习，把验案里不同类型的记录放在同一分析框架中。",
+      "tags": [
+        "patent",
+        "multimodal"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN115602273A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/66/70/a3/ec493df351d3b2/CN115602273A.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202211281449.0A",
+      "filing_date": "2022-10-19",
+      "publication_date": "2023-01-13",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种结合临床知识图谱与多模态信息融合的中医辅助决策方法及系统",
+      "inventors": [
+        "翁衡",
+        "老膺荣",
+        "楚晓丽"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "84849230",
+      "priority_date": "2022-10-19",
+      "related_ids": [
+        "pat-cn106933994b"
+      ]
+    },
+    {
+      "id": "patent-cn116805013a",
+      "name": "利用术语图谱检索中医药视频",
+      "type": "patent",
+      "year": 2023,
+      "date": "2023.09.26",
+      "venue": "CN116805013A",
+      "orgs": [
+        "广州中医药大学"
+      ],
+      "summary_zh": "先用术语库辅助语音转写，人工校对后再标出实体和关系，方便按概念查找视频。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN116805013A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/5d/f5/67/366969709342fb/CN116805013A.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202310767339.3A",
+      "filing_date": "2023-06-27",
+      "publication_date": "2023-09-26",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识图谱的中医药视频检索模型",
+      "inventors": [
+        "刘秀峰",
+        "李荣耀",
+        "陈平平",
+        "吴雨璐",
+        "唐跃豪",
+        "彭少卓"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "88080525",
+      "priority_date": "2023-06-27",
+      "related_ids": [
+        "patent-cn110334211a"
+      ]
+    },
+    {
+      "id": "patent-cn117094393a",
+      "name": "把《本草纲目》草部整理成可查图谱",
+      "type": "patent",
+      "year": 2023,
+      "date": "2023.11.21",
+      "venue": "CN117094393A",
+      "orgs": [
+        "中国人民大学"
+      ],
+      "summary_zh": "以药名为中心，把原文里的属性、属性值和实体关系分开提取，组织成可查询的记录。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN117094393A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202311164063.6A",
+      "filing_date": "2023-09-11",
+      "publication_date": "2023-11-21",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种本草纲目草部知识图谱的构建方法及系统",
+      "inventors": [
+        "覃飙"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "88777297",
+      "priority_date": "2023-09-11",
+      "related_ids": [
+        "patent-cn114121212b"
+      ]
+    },
+    {
+      "id": "patent-cn119170258a",
+      "name": "联合向量检索与图谱检索的中医问答",
+      "type": "patent",
+      "year": 2024,
+      "date": "2024.12.20",
+      "venue": "CN119170258A",
+      "orgs": [
+        "中国科学技术大学"
+      ],
+      "summary_zh": "先从文本提取实体和关系，再用向量查找相关实体，把对应的图谱三元组交给语言模型。",
+      "tags": [
+        "patent",
+        "llm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN119170258A/zh",
+        "CN119170258B": "https://patents.google.com/patent/CN119170258B/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202411344767.6A",
+      "filing_date": "2024-09-25",
+      "publication_date": "2024-12-20",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识图谱检索增强生成的智能中医辅诊系统",
+      "inventors": [
+        "陈琪",
+        "倪林"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "93883801",
+      "priority_date": "2024-09-25",
+      "family_members": [
+        {
+          "publication": "CN119170258B",
+          "application_number": "CN202411344767.6A",
+          "source": "https://patents.google.com/patent/CN119170258B/zh",
+          "date": "2026-04-10"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn119811689b",
+      "name": "合并多种模型的证候预测结果",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.06.24",
+      "venue": "CN119811689B",
+      "orgs": [
+        "北京大学重庆大数据研究院",
+        "北京大学"
+      ],
+      "summary_zh": "综合分类器、语言模型和知识图谱给出的概率，分别处理大类证候和细分证候。",
+      "tags": [
+        "patent",
+        "llm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN119811689B/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/51/ce/a6/9ae2384eeb76e1/CN119811689B.pdf",
+        "CN119811689A": "https://patents.google.com/patent/CN119811689A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510293559.6A",
+      "filing_date": "2025-03-13",
+      "publication_date": "2025-06-24",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种融合大语言模型与知识图谱的中医证候预测方法",
+      "inventors": [
+        "周晓华",
+        "吕岩",
+        "李昊轩"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "95264567",
+      "priority_date": "2025-03-13",
+      "family_members": [
+        {
+          "publication": "CN119811689A",
+          "application_number": "CN202510293559.6A",
+          "source": "https://patents.google.com/patent/CN119811689A/zh",
+          "date": "2025-04-11"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn120086339a",
+      "name": "按问题提取子图辅助大模型回答",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.06.03",
+      "venue": "CN120086339A",
+      "orgs": [
+        "燕山大学"
+      ],
+      "summary_zh": "从文献建立知识图谱，根据问题取出有关节点和关系，把子图和原问题一起交给微调模型。",
+      "tags": [
+        "patent",
+        "llm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120086339A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510169903.0A",
+      "filing_date": "2025-02-17",
+      "publication_date": "2025-06-03",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种知识图谱增强大语言模型的中医问答系统",
+      "inventors": [
+        "杜国栋",
+        "杨麒然",
+        "韩敬轩",
+        "王化哲",
+        "路鹏伟",
+        "曹宇翔",
+        "刘焱楠"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "95856798",
+      "priority_date": "2025-02-17",
+      "related_ids": [
+        "pat-cn118838996"
+      ]
+    },
+    {
+      "id": "patent-cn120089299a",
+      "name": "从针灸医案整理症状、证型与方案关系",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.06.03",
+      "venue": "CN120089299A",
+      "orgs": [
+        "扬州市中医院",
+        "南京中医药大学",
+        "徐州医科大学",
+        "东南大学附属中大医院"
+      ],
+      "summary_zh": "以不孕症针灸案例和术语表为基础构建图谱，再按反馈评分更新记录间的联系。",
+      "tags": [
+        "patent",
+        "acupuncture"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120089299A/zh",
+        "公开文本 PDF": "https://patentimages.storage.googleapis.com/ab/68/69/2615aa25c598b1/CN120089299A.pdf"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510152197.9A",
+      "filing_date": "2025-02-12",
+      "publication_date": "2025-06-03",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识图谱的不孕症中医辅助诊疗方法及系统",
+      "inventors": [
+        "夏有兵",
+        "高友玲",
+        "徐天成",
+        "高照"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "95846431",
+      "priority_date": "2025-02-12",
+      "related_ids": [
+        "person-xia-youbing",
+        "person-xu-tiancheng"
+      ]
+    },
+    {
+      "id": "patent-cn120108762b",
+      "name": "线上问诊如何发现信息缺口",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.10.10",
+      "venue": "CN120108762B",
+      "orgs": [
+        "Shenzhen Wenzhi TCM Health Technology Co Ltd"
+      ],
+      "summary_zh": "系统从医生的问诊内容提取症状，再判断哪些缺失信息可通过追问或补充图像获得。",
+      "tags": [
+        "patent",
+        "multimodal"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120108762B/zh",
+        "CN120108762A": "https://patents.google.com/patent/CN120108762A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510589704.5A",
+      "filing_date": "2025-05-08",
+      "publication_date": "2025-10-10",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种中医医疗问诊系统的问答管理方法及系统",
+      "inventors": [
+        "崔祥瑞",
+        "林信嘉",
+        "陈志耿",
+        "李永丰"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "95885223",
+      "priority_date": "2025-05-08",
+      "family_members": [
+        {
+          "publication": "CN120108762A",
+          "application_number": "CN202510589704.5A",
+          "source": "https://patents.google.com/patent/CN120108762A/zh",
+          "date": "2025-06-06"
+        }
+      ]
+    },
+    {
+      "id": "patent-cn120353938a",
+      "name": "可视化针灸古籍和医案的知识联系",
+      "type": "patent",
+      "year": 2025,
+      "date": "2025.07.22",
+      "venue": "CN120353938A",
+      "orgs": [
+        "湖南中医药大学"
+      ],
+      "summary_zh": "汇集古籍和临床案例，构建针灸知识图谱，用增量学习更新可视化内容。",
+      "tags": [
+        "patent",
+        "acupuncture"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120353938A/zh"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "application_number": "CN202510411630.6A",
+      "filing_date": "2025-04-02",
+      "publication_date": "2025-07-22",
+      "family_checked_at": "2026-12-27",
+      "original_title": "一种基于知识图谱的中医针灸知识可视化展示系统",
+      "inventors": [
+        "刘伟",
+        "刘骐志",
+        "彭劲",
+        "贺晋文",
+        "匡淑莹",
+        "盛彦博"
+      ],
+      "license_note": "Bibliographic information only. Check claims and current status with the relevant patent office.",
+      "patent_family_id": "96403406",
+      "priority_date": "2025-04-02"
     }
   ]
 }

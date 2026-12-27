@@ -1414,7 +1414,8 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         formula = index["patent-cn115171842a"]["links"]["专利"]
         lines.append(f"| {t('按同族查专利', 'Trace patent families')} | "
                      f"[{t('脉象采集', 'Pulse recording')}]({pulse}) · [{t('中药推荐', 'Herb selection')}]({formula}) | "
-                     f"[{t('17 个案例与去重方法', '17 examples and counting rules')}]({path}) |")
+                     f"[{t('同族去重', 'Counting families')}]({path}) · "
+                     f"[{t('按任务读 34 个专利族', '34 families by task')}](data/research/2026-12-27-patent-evidence.md{'' if zh else '#english'}) |")
     contrasts = index.get("ds-tcm-term-llm-eval", {}).get("links", {}).get("版本 DOI")
     if contrasts and "ds-who-terminology-80-variants" in index:
         page = t("wiki/Terminology.md", "wiki/Terminology_EN.md")

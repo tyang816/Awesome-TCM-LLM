@@ -12339,3 +12339,179 @@ ds-chiba-300055011:
 ds-chiba-300054506:
   name_en: Danxi Zhu xiansheng yi'an · Chiba transcription
   summary_en: Cases are grouped by topic across two volumes. Locate case boundaries, descriptions of events and statements of outcome. The source has 56 images. AI-assisted text has not received complete manual proofreading.
+patent-jp7847910b1:
+  name_en: Kampo sets conditioned on symptoms and personal attributes
+  summary_en: The system distinguishes two main complaints from additional symptoms inferred from the profile when assembling candidate sets.
+  orgs_en:
+  - 株式会社フローラベル
+patent-cn113539412b:
+  name_en: Symptom and herb matching in Shanghan Lun records
+  summary_en: A convolutional network learns from separate multi-hot representations of symptoms and formula ingredients.
+  orgs_en:
+  - Minjiang University
+patent-cn117591655a:
+  name_en: Translating herbal questions into graph queries
+  summary_en: A BERT and slot-gated model identifies entities and intent before the system builds and runs a graph query.
+  orgs_en:
+  - Hunan University of Chinese Medicine
+patent-cn119943259a:
+  name_en: Multilayer graphs for formula reasoning
+  summary_en: The proposal builds a dynamic graph from structured records and uses symptom features to narrow candidate patterns.
+  orgs_en:
+  - Shandong Inspur Science Research Institute Co Ltd
+patent-cn120319499a:
+  name_en: Building a pattern catalogue with a convolutional network
+  summary_en: The workflow augments and cleans a TCM corpus before organizing classification outputs into a pattern catalogue.
+  orgs_en:
+  - Sichuan Huhui Software Co ltd
+patent-cn107016438a:
+  name_en: Neural classification from symptom inputs
+  summary_en: A layered neural system maps symptom entries to TCM pattern classes.
+  orgs_en:
+  - Individual applicants
+patent-cn110827990b:
+  name_en: A layered reasoning graph for Shanghan Lun
+  summary_en: The system organizes concepts from the text and commentaries into linked layers including the six channels.
+  orgs_en:
+  - Institute Of Information On Traditional Chinese Medicine Cacms
+  - University of Science and Technology Beijing USTB
+patent-cn110838368a:
+  name_en: Choosing follow-up questions with a clinical graph
+  summary_en: The system updates candidate patterns as answers arrive and uses the graph to guide the next question.
+  orgs_en:
+  - Guangzhou Sisi Digital Technology Co Ltd
+patent-cn114255851a:
+  name_en: Hypergraph learning across groups of patient records
+  summary_en: Separate hypergraphs capture group relationships induced by TCM patterns and state factors for formula ranking.
+  orgs_en:
+  - Minjiang University
+patent-cn107242857a:
+  name_en: Joint analysis of four diagnostic modalities
+  summary_en: Separate image, sound, interview and pulse inputs feed a common analysis module.
+  orgs_en:
+  - Nankai University
+patent-cn109166619a:
+  name_en: Normalizing symptoms in free-text complaints
+  summary_en: The method segments complaints, matches phrases to standard symptom labels and assigns distinguishing weights.
+  orgs_en:
+  - Shanghai Suzai Network Technology Co Ltd
+patent-cn114582497a:
+  name_en: Pattern classification over a prescription graph
+  summary_en: A graph built from prescription knowledge feeds a graph convolution stage and a pattern classifier.
+  orgs_en:
+  - Minjiang University
+patent-cn120340777a:
+  name_en: Pattern classification followed by passage retrieval
+  summary_en: A classifier scores patterns before retrieved passages and the leading prediction are passed to a language model.
+  orgs_en:
+  - University of Science and Technology of China
+patent-cn120429399a:
+  name_en: Domain training and multilevel retrieval for TCM questions
+  summary_en: Entity and symptom pretraining are combined with multilevel semantic retrieval for domain questions.
+  orgs_en:
+  - South China University of Technology SCUT
+patent-cn121054227a:
+  name_en: Dialect-aware voice interviews
+  summary_en: The design links dialect recognition, a dialogue model, speech synthesis and continual learning.
+  orgs_en:
+  - Suzhou Onsheng Network Technology Co ltd
+patent-cn105808931b:
+  name_en: Mapping acupuncture records to literature concepts
+  summary_en: The method connects annotated concepts in acupuncture literature with entities extracted from clinical records.
+  orgs_en:
+  - Peking University Shenzhen Graduate School
+patent-cn107977671b:
+  name_en: Multitask tongue image classification
+  summary_en: The network combines whole-image features with localized regions for multiple visual labels.
+  orgs_en:
+  - Zhejiang University of Technology ZJUT
+patent-cn109215797b:
+  name_en: Extracting non-taxonomic relations from case records
+  summary_en: Association rules produce triple templates that bootstrap further relations beyond the class hierarchy.
+  orgs_en:
+  - Shandong Management University
+patent-cn110189383a:
+  name_en: Quantifying tongue body and coating colours
+  summary_en: The workflow segments the tongue, groups colours into palettes and trains pixel and whole-image classifiers.
+  orgs_en:
+  - Hefei Yundian Information Technology Co Ltd
+patent-cn110334211a:
+  name_en: Building clinical graphs from case narratives
+  summary_en: Annotated case text trains a bidirectional LSTM for entity recognition within a graph extraction pipeline.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+patent-cn112168142b:
+  name_en: DAELA-LSTM for pattern labels in dysmenorrhoea records
+  summary_en: The design links symptom collection and an interactive interface to a disease-specific classifier.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+patent-cn112614565a:
+  name_en: Graph search for classical formulas
+  summary_en: Formula composition and symptom records are organized separately and connected for candidate retrieval.
+  orgs_en:
+  - Individual
+patent-cn113268511a:
+  name_en: Retrieving historical formulas from interview descriptions
+  summary_en: Prespecified rules match symptoms in interview records to entries in a historical formula collection.
+  orgs_en:
+  - Guangdong Yishenghuo Information Technology Co ltd
+  - Guangzhou First People's Hospital
+patent-cn113628726a:
+  name_en: Graph learning over structured TCM records
+  summary_en: A graph neural network learns links in a structured knowledge graph to rank candidate outputs.
+  orgs_en:
+  - Hainan Rongshujia Information Technology Co ltd
+patent-cn113989269b:
+  name_en: Multiscale detection of tooth marks on tongue images
+  summary_en: The design combines and enhances features from multiple VGG16 scales to detect local tooth marks.
+  orgs_en:
+  - Beijing University of Technology
+patent-cn115602273a:
+  name_en: Combining case graphs and multimodal features
+  summary_en: The design uses heterogeneous network representations and graph learning to combine information from clinical cases.
+  orgs_en:
+  - Guangdong Hospital of Traditional Chinese Medicine
+patent-cn116805013a:
+  name_en: Concept-based retrieval of TCM videos
+  summary_en: Domain vocabulary supports speech recognition. Reviewers normalize transcripts before graph-based indexing.
+  orgs_en:
+  - Guangzhou University of Traditional Chinese Medicine
+patent-cn117094393a:
+  name_en: Indexing the herb section of Bencao Gangmu
+  summary_en: Herb names anchor a graph of properties, values and entity relationships extracted from text.
+  orgs_en:
+  - Renmin University of China
+patent-cn119170258a:
+  name_en: Vector and graph retrieval for TCM questions
+  summary_en: Extracted entities are indexed as vectors. Matching graph triples provide context to a language model.
+  orgs_en:
+  - University of Science and Technology of China
+patent-cn119811689b:
+  name_en: Combining probability estimates for pattern prediction
+  summary_en: The method combines scores from a classifier, language model and knowledge graph across broad and fine labels.
+  orgs_en:
+  - Chongqing Big Data Research Institute Of Peking University
+  - Peking University
+patent-cn120086339a:
+  name_en: Passing question-specific subgraphs to a language model
+  summary_en: A fine-tuned model receives the question together with a relevant subgraph extracted from a literature graph.
+  orgs_en:
+  - Yanshan University
+patent-cn120089299a:
+  name_en: A feedback graph of acupuncture case records
+  summary_en: The proposal connects symptoms, patterns and plans in infertility case records and revises relationships using feedback scores.
+  orgs_en:
+  - Yangzhou Hospital Of Tcm
+  - Nanjing University of Chinese Medicine
+  - Xuzhou Medical College
+  - Zhongda Hospital Southeast University
+patent-cn120108762b:
+  name_en: Identifying missing information in online interviews
+  summary_en: The system extracts symptoms from an interview and identifies gaps that may be addressed by follow-up questions or images.
+  orgs_en:
+  - Shenzhen Wenzhi Tcm Health Technology Co ltd
+patent-cn120353938a:
+  name_en: Visualizing acupuncture literature and case records
+  summary_en: Historical texts and case records feed an acupuncture graph with incremental updates for visualization.
+  orgs_en:
+  - Hunan University of Traditional Chinese Medicine
