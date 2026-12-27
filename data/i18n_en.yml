@@ -912,7 +912,8 @@ tcm-ftp:
   summary_en: TCM-FTP studies language model fine-tuning for prescription prediction. Check input fields, the candidate list and the matching criterion before comparing results.
   name_en: 'TCM-FTP: Fine-Tuning Large Language Models for Herbal Prescription Prediction'
 acu-point-re:
-  summary_en: Relation extraction with LLMs — a case study on acupuncture point locations.
+  summary_en: Fine-tuned GPT-3.5 reached a micro F1 of 0.92 for relation extraction from 361 WHO point descriptions.
+  name_en: 'Relation extraction using large language models: a case study on acupuncture point locations'
 tcm-llm-bias:
   summary_en: Eight models answered 140 Chinese licensing exam questions in Chinese. An item counted as correct if at least two of three calls were correct. The models came from different countries. The first supplement is a PDF.
 tcm-kg-llm-electronics:
@@ -6328,7 +6329,9 @@ course-gzucm-jinsanzhen-mooc: Guangzhou University of Chinese Medicine Lingnan a
 course-gzucm-schools-cases: Guangzhou University of Chinese Medicine TCM Schools of Thought and Selected Medical Cases course on Xueyin Online.
 course-ynucm-tuina-manipulation: Yunnan University of Chinese Medicine Tuina Manipulation Techniques course on Zhihuishu.
 course-cdutcm-needling-moxibustion-techniques: Chengdu University of TCM Needling and Moxibustion Techniques course on XuetangX.
-course-cdutcm-meridians-acupoints: Chengdu University of TCM Meridians and Acupoints course on XuetangX.
+course-cdutcm-meridians-acupoints:
+  summary_en: Chengdu University of TCM Meridians and Acupoints course on XuetangX.
+  name_en: 成都中医药大学《经络腧穴学》国家高等教育智慧教育平台与学堂在线课程（曾芳、梁繁荣等）
 course-cdutcm-bone-setting: Chengdu University of TCM TCM Bone-setting (正骨学) course on XuetangX.
 expert-natcm-tcm-medical-technique-manual-2026: NATCM General Office notice issuing the TCM Medical Techniques Manual (2026 Edition) (国中医药综医政函〔2026〕212号), with 638-page official PDF.
 expert-iso-20255-2026-epimedium: ISO 20255:2026 Traditional Chinese medicine — Epimedium herb, published 28 Sep 2026; HKEX voluntary announcement by China TCM Holdings on 18 Dec 2026.
@@ -6478,7 +6481,9 @@ paper-deepseek-empowering-traditional-chinese-medicine-2025-956b9256: 'Digital C
 paper-classification-of-interventions-in-traditional-c-2018-b90214fd: 'Journal of Traditional Chinese Medicine (2018.04) TCM study: Classification of interventions in Traditional Chinese Medicine.'
 paper-effect-of-acupuncture-on-functional-connectivity-2015-0c733b81: 'Evidence-Based Complementary and Alternative Medicine (2015, OA) TCM study: Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration.'
 paper-scent-for-vent-exploring-traditional-chinese-med-2026-cfb7bf25: 'arXiv (2026.11.26, OA) TCM study: Scent for Vent: Exploring Traditional Chinese Medicine Scents on Driving Fatigue in Autonomous Vehicles.'
-paper-mratts-an-mr-based-acupoint-therapy-training-sys-2026-99891cbc: 'arXiv (2026.03.24, OA) TCM study: MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards.'
+paper-mratts-an-mr-based-acupoint-therapy-training-sys-2026-99891cbc:
+  summary_en: 'arXiv (2026.03.24, OA) TCM study: MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards.'
+  name_en: 'MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards'
 hf-traditional-chinese-medicine-agent-2025-14dd6cab:
   summary_en: The repository lists retrieval and application code for a Chinese medicine agent. No standalone model weights were identified in the file listing.
 ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b: TCMNetPharma (TCMNP v1.3.0) multi-source Traditional Chinese Medicine network pharmacology dataset on Hugging Face (Dec 2026).
@@ -14638,3 +14643,155 @@ patent-kr102199189b1:
   summary_en: A headset overlays targets on a physical model. The system compares motion estimates from sensors with preset ranges and displays deviations.
   orgs_en:
   - 아주통신(주)
+paper-pmid-31544396:
+  name_en: '[Development of teaching training and assessment system for warming acupuncture]'
+  summary_en: A training system separates practice into configurable units and displays their measurements in real time.
+paper-pmid-42116788:
+  name_en: '[Application experience of Huangdi Mingtang Jing Jijiao in the teaching of the course of Selected Readings of Acupuncture and Moxibustion Medical Classics ]'
+  summary_en: A classics lesson combines guided reading, small group discussion and textual collation.
+paper-pmid-37577897:
+  name_en: '[Development and application of visual analysis teaching software for acupoint compatibility laws]'
+  summary_en: An Excel plug-in uses partial orders to display patterns in combinations of acupoints.
+paper-pmid-39401817:
+  name_en: '[ CHENG Dan '' an ''s collection of books and his philosophy on traditional Chinese medicine acupuncture education]'
+  summary_en: Books studied and collected by Cheng Dan'an help reconstruct his approach to Chinese and Western medical education.
+paper-pmid-31930909:
+  name_en: '[Exploration of new teaching mode of Science of Meridians and Acupoints based on three-dimensional practice platform]'
+  summary_en: Teaching alternates theory and practice across the classroom, campus and community service.
+paper-pmid-36386571:
+  name_en: 'A national survey on how to improve traditional Chinese medicine learning internationally: Perceptions from both teachers and students'
+  summary_en: At 23 Chinese institutions, 34 instructors and 1,016 international undergraduates answered questions about case teaching and cross-cultural comparison.
+paper-pmid-34886699:
+  name_en: Exploring the perceptions of the educational environment in online acupuncture learning during the COVID-19 pandemic
+  summary_en: Students in the online group gave higher overall DREEM ratings to their learning environment.
+paper-pmid-31930908:
+  name_en: '[Exploration and practice of micro-video teaching of Characteristic Clinical Technology of Acupuncture and Moxibustion ]'
+  summary_en: The course organizes explanations and demonstrations into five to six minute videos.
+paper-pmid-31011356:
+  name_en: Observational Application Comparing Problem-Based Learning with the Conventional Teaching Method for Clinical Acupuncture Education
+  summary_en: An observational study of 36 students at Xiamen University Malaysia assessed learning satisfaction and self-esteem.
+paper-pmid-27501193:
+  name_en: Visualizing Motion Patterns in Acupuncture Manipulation
+  summary_en: A video paper demonstrates how to compare a trainee's motion trace with an intended movement.
+paper-pmid-29231578:
+  name_en: '[Learning method of self-evaluation and mutual-evaluation for practical teaching of Acupuncture and Moxibustion Technique curriculum:application and exploration]'
+  summary_en: The 100-point rubric assigns 10 points to self-rating, 20 each to the recipient and two peer groups, and 30 to the instructor.
+paper-pmid-42491821:
+  name_en: Decoding of fine hand motor control for kinematic acupuncture needling manipulation
+  summary_en: Video tracking of eight joints links finger timing and amplitude to differences between practitioners.
+paper-pmid-38373769:
+  name_en: 'Education and training of acupuncture-moxibustion professionals from the perspective of medicine-engineering interdiscipline: case analysis of China''s higher education reform and transformation under the background of "emerging medical education"'
+  summary_en: Case studies describe coordination between medical training, engineering, industry and research.
+paper-pmid-24938530:
+  name_en: Motion patterns in acupuncture needle manipulation
+  summary_en: A generalized additive mixed model compares motion amplitude and duration in recordings from eight experienced practitioners.
+paper-pmid-43177951:
+  name_en: The State of Acupuncture Education and Practice in Brazil
+  summary_en: The article surveys specialist courses, residency training and student groups in Brazilian acupuncture education.
+paper-pmid-42130694:
+  name_en: A Scoping Review of Ultrasound Visualization of Thin Acupuncture Needles Inserted into the Human Body and Reporting of Imaging Conditions
+  summary_en: A scoping review of 21 studies found that incomplete reporting of equipment and imaging conditions limited replication.
+paper-pmid-42618248:
+  name_en: '[Brief summary on acupuncture-moxibustion education in ancient China and thinking on disciplinary innovation]'
+  summary_en: A historical account of acupuncture training considers how classical texts fit into modern curricula.
+paper-pmid-38239145:
+  name_en: Development and application of the practical training instrument of warming needle moxibustion with quantifiable evaluation
+  summary_en: A practical training device translates observations into measurable parameters, including the stability of the moxa attachment.
+paper-pmid-29724984:
+  name_en: 'A Study on the Korean Medicine Education and the Changes in the Traditional Korean Medicine during the Japanese Colonial Era: Focused on the Korean Medicine Training Schools'
+  summary_en: This history examines how private schools sustained traditional Korean medicine education under Japanese colonial rule.
+paper-pmid-37372803:
+  name_en: A Survey on Perceptions of the Direction of Korean Medicine Education and National Licensing Examination
+  summary_en: A 2022 online survey gathered 1,244 voluntary responses from Korean medicine doctors on licensing exam priorities and skills tests.
+paper-sun-mixed-reality-2023:
+  name_en: Design and Development of a Mixed Reality Acupuncture Training System
+  summary_en: Qilei Sun and colleagues describe a mixed reality training system at IEEE VR 2023.
+paper-pmid-10977531:
+  name_en: A Virtual Reality System for Hand Acupuncture
+  summary_en: A 2000 book chapter describes a virtual learning environment for hand acupuncture.
+paper-mruct:
+  name_en: 'MRUCT: Mixed Reality Assistance for Acupuncture Guided by Ultrasonic Computed Tomography'
+  summary_en: MRUCT uses nonrigid registration for anatomical reconstruction and compares two 3D interfaces.
+paper-liu-mixed-teaching-2025:
+  name_en: 'A Mixed Reality Framework for Acupoint Therapy Teaching: Localization, Practice and Evaluation'
+  summary_en: A short 2025 conference paper combines detection, simulated practice and assessment in mixed reality.
+paper-su-augmented-acupoints:
+  name_en: An acupoint health care system with real-time acupoint localization and visualization in augmented reality
+  summary_en: The system integrates real-time acupoint localization with augmented reality visualization.
+paper-wu-mr-glasses:
+  name_en: Body Acupoint Localization and Visualization with Mixed Reality Glasses
+  summary_en: This conference paper examines body point localization and visualization with mixed reality glasses.
+paper-zhao-augmented-analysis:
+  name_en: Design of Real-time Interactive Healthcare System for Acupoint Analysis Based on Augmented Reality
+  summary_en: A Jetson Nano J1010 runs image processing with MediaPipe for augmented point mapping.
+paper-pham-learning-curves:
+  name_en: Exploring Learning Curves in Acupuncture Education Using Vision-Based Needle Tracking
+  summary_en: Vision tracking followed changes in depth for ten students over 100 minutes. The paper examines individual and group curves.
+paper-e-faceatlasar:
+  name_en: 'E-faceatlasAR: extend atlas of facial acupuncture points with auricular maps in augmented reality for self-acupressure'
+  summary_en: The authors extend a facial atlas to the ear and investigate augmented overlays across regions.
+paper-macedo-vr-simulator:
+  name_en: A Virtual Simulator for Acupuncture
+  summary_en: An SVR 2018 paper describes a virtual simulator for acupuncture.
+paper-shoda-vr-2006:
+  name_en: 3311 Development of an Acupuncture Educational Training System
+  summary_en: A Japanese system uses a 3D magnetic sensor to provide position and depth information during simulation.
+paper-pmid-27810858:
+  name_en: 'Quantifying Needle Motion during Acupuncture: Implications for Education and Future Research'
+  summary_en: A letter discusses how needle motion measurements can inform teaching and further research.
+paper-luu-vision-phantom:
+  name_en: Development and Validation of a Vision-Based Needling Training System for Acupuncture on a Phantom Model
+  summary_en: The team reports differences in pretraining speed between experienced participants and novices on a phantom.
+paper-faceatlasar:
+  name_en: 'FaceAtlasAR: Atlas of Facial Acupuncture Points in Augmented Reality'
+  summary_en: FaceAtlasAR combines face alignment and hair segmentation to generate landmarks in real time.
+paper-tian-force-imu:
+  name_en: Force-IMU Fusion-Based Sensing Acupuncture Needle and Quantitative Analysis System for Acupuncture Manipulations
+  summary_en: The team combines force and inertial measurements across four motion types. The preprint reports a displacement RMSE of 1.2 mm.
+preprint-vr-acupuncture-needs:
+  name_en: VR for Acupuncture? Exploring Needs and Opportunities for Acupuncture Training and Treatment in Virtual Reality
+  summary_en: Observations and interviews with eight doctors and nine students in China and the US identified eleven workflow challenges.
+protocol-osf-ws937:
+  name_en: Measuring learning curves in acupuncture education using a vision-based needle tracking system focusing on insertion depth
+  summary_en: This registration plans to follow individual depth measurements in five to ten students at Can Tho University of Medicine and Pharmacy.
+protocol-osf-duj65:
+  name_en: Measuring learning curves in acupuncture education using a vision-based needle tracking system
+  summary_en: The plan would randomize ten to twenty students to groups with or without instant feedback and compare their trajectories.
+thesis-sun-virtual-acupuncture:
+  name_en: Enhanced Precision and Natural Interaction for Virtual Acupuncture Training
+  summary_en: Qilei Sun's thesis covers mixed reality interaction, multisensor tracking and the AcuSim synthetic dataset.
+person-qilei-sun:
+  name_en: Qilei Sun
+  summary_en: The 2024 University of Liverpool thesis covers mixed reality interaction, multisensor tracking and synthetic head and neck data.
+  orgs_en:
+  - University of Liverpool
+person-xjtlu-paul-craig:
+  name_en: Paul Craig
+  summary_en: An associate professor at XJTLU working on visualization and interaction. He coauthored the mixed reality system paper and AcuSim with Qilei Sun.
+  orgs_en:
+  - Xi'an Jiaotong-Liverpool University
+person-xjtlu-jimin-xiao:
+  name_en: Jimin Xiao
+  summary_en: A professor in intelligent science at XJTLU working on computer vision and machine learning. He co-supervised Qilei Sun's research.
+  orgs_en:
+  - Xi'an Jiaotong-Liverpool University
+person-xjtlu-cheng-zhang:
+  name_en: Cheng Zhang
+  summary_en: A senior associate professor in civil engineering at XJTLU working on AI in the built environment and a co-supervisor of the virtual training thesis.
+  orgs_en:
+  - Xi'an Jiaotong-Liverpool University
+person-angel-garcia-fernandez:
+  name_en: Ángel F. García-Fernández
+  summary_en: His CV documents work at the University of Liverpool and a role at Universidad Politécnica de Madrid from 2025. His research includes multitarget tracking.
+  orgs_en:
+  - Universidad Politécnica de Madrid
+person-ucsd-nadir-weibel:
+  name_en: Nadir Weibel
+  summary_en: A UC San Diego professor of computer science and engineering and coauthor of the acupuncture needs study and AcuVR.
+  orgs_en:
+  - University of California San Diego
+person-hoang-long-cao:
+  name_en: Hoang Long Cao
+  summary_en: His work with Can Tho University and VUB covers phantom training and learning curves, with two OSF registrations.
+  orgs_en:
+  - Vrije Universiteit Brussel

@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 619 份人物档案。已单列 271 份校方导师依据，其中博士生导师 159 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
+共 626 份人物档案。已单列 275 份校方导师依据，其中博士生导师 163 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 271 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 275 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -74,6 +74,8 @@
 | 澳门 | 澳门科技大学 | [于丽丽](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [于希](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) · [伍建林](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [吴其标](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [孙志广](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [张康](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [徐友华](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李健维](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李婷](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李煜](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [杨观虎](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [梁秋语](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [武密山](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [王珏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [罗培](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [范竞](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [蒙梓棋](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [邵乐](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈卫平](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈敏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [韩子天](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [颜培宇](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [黄琛](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) | — |
 | 其他 | 南宁师范大学 | — | [彭昱忠](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640) |
 | 其他 | 杜伦大学 | [Hubert P. H. Shum](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5) | — |
+| 其他 | 西交利物浦大学 | [Cheng Zhang](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) · [Jimin Xiao](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) · [Paul Craig](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) | — |
+| 其他 | 马德里理工大学 | [Ángel F. García-Fernández](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) | — |
 
 </details>
 
@@ -1349,7 +1351,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（23）
+## 其他（30）
 
 ### Western Sydney University（6）
 
@@ -1367,6 +1369,12 @@
 - **Zhen Zheng** 墨尔本。RMIT University 官方人员页写明：Zhen Zheng 为教授，所属 School of Health and Biomedical Sciences，校区为 Bundoora West；ORCID 为 0000-0001-6777-1166。 [RMIT University] [[主页](https://www.rmit.edu.au/profiles/z/zhen-zheng)]
 - **Tony Zhang** 墨尔本。RMIT University 官方人员页写明：Tony Zhang 为教授，现任健康与生物医学学院副院长（国际事务）（Deputy Dean, International），所属 School of Health and Biomedical Sciences，校区为 Bundoora West。 [RMIT University] [[主页](https://www.rmit.edu.au/profiles/z/tony-zhang)]
 
+### 西交利物浦大学（3）
+
+- [*西交利物浦大学*] **Paul Craig** 西交利物浦大学副教授，研究信息可视化和人机交互，与 Qilei Sun 合作发表混合现实系统和 AcuSim 数据论文。 [西交利物浦大学] [博导 · 核查 2026-12-28](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) [[机构资料](https://www.xjtlu.edu.cn/en/study/departments/academy-of-artificial-intelligence-and-advanced-technology/academy-staff/academic-staff/page/2)] [[指导记录](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12)] [[博士论文](https://livrepository.liverpool.ac.uk/3187279/)] [[成果 4](https://doi.org/10.1109/vr55154.2023.00042)] [[成果 5](https://doi.org/10.1038/s41597-025-04934-9)]
+- [*西交利物浦大学*] **Jimin Xiao** 西交利物浦大学智能科学系教授，研究计算机视觉和机器学习，参与指导 Qilei Sun 的虚拟针灸训练研究。 [西交利物浦大学] [博导 · 核查 2026-12-28](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) [[机构资料](https://www.xjtlu.edu.cn/en/research/suzhou-key-lab/laboratory-of-cognitive-computation-and-applied-technology/research-team)] [[指导记录](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12)] [[博士论文](https://livrepository.liverpool.ac.uk/3187279/)]
+- [*西交利物浦大学*] **Cheng Zhang** 西交利物浦大学土木工程系高级副教授，研究人工智能在建成环境中的应用，参与指导虚拟针灸训练博士研究。 [西交利物浦大学] [博导 · 核查 2026-12-28](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) [[机构资料](https://www.xjtlu.edu.cn/en/research/research-institutes/institute-for-low-altitude-innovation/research-team)] [[指导记录](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12)] [[博士论文](https://livrepository.liverpool.ac.uk/3187279/)]
+
 ### 中医在线（2）
 
 - **何剑** 中医在线创始人、首席执行官。用名老中医课程数据推动伊尹中医大模型。 [中医在线] [[新闻](https://www.vbdata.cn/1519007974)]
@@ -1381,6 +1389,14 @@
 
 - **Kakit P. Hui** 洛杉矶。加州大学洛杉矶分校官方 UCLA Profiles 人员页写明：Kakit P. Hui 的职务为 Professor of Clinical, Medicine，所属医学院（School Medicine），邮箱为 khui@mednet.ucla.edu。页面概述写明：Dr. Kakit P。 [University of California, Los Angeles] [[主页](https://profiles.ucla.edu/kakit.hui)]
 
+### 利物浦大学（1）
+
+- [*利物浦大学*] **Qilei Sun** 2024 年利物浦大学博士论文作者，研究混合现实交互、多传感器追踪与头颈部穴位合成数据。 [利物浦大学] [[机构资料](https://livrepository.liverpool.ac.uk/3187279/)] [[指导记录](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12)] [[成果 3](https://doi.org/10.17638/03187279)] [[成果 4](https://doi.org/10.1109/vr55154.2023.00042)] [[成果 5](https://doi.org/10.1038/s41597-025-04934-9)]
+
+### 加州大学圣迭戈分校（1）
+
+- [*加州大学圣迭戈分校*] **Nadir Weibel** 加州大学圣迭戈分校计算机科学与工程教授，参与针灸教学需求访谈和 AcuVR 原型研究。 [加州大学圣迭戈分校] [[机构资料](https://hxi.ucsd.edu/weibel/)] [[成果 2](https://doi.org/10.48550/arxiv.2312.07772)] [[成果 3](https://doi.org/10.48550/arxiv.2407.02614)]
+
 ### 南宁师范大学（1）
 
 - **彭昱忠** 南宁师范大学教授、硕士生导师。做智能计算和机器学习的生物医学应用，并参与广西中医药交叉创新。广西中医药大学的导师介绍列出他参与共建广西中医药多学科交叉创新团队的经历。 [南宁师范大学] [硕导 · 核查 2026-12-28](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640) [[主页](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640)]
@@ -1388,6 +1404,10 @@
 ### 安顿健康（1）
 
 - **白伟民** 安顿健康创始人、董事长。发布七诊合参中医机器人和中医大模型。 [安顿健康] [[新闻](https://www.xinhuanet.com/finance/20260720/f6a8625c1be4412d9c311a232c7a35fa/c.html)]
+
+### 布鲁塞尔自由大学（VUB）（1）
+
+- [*布鲁塞尔自由大学（VUB）*] **Hoang Long Cao** 参与越南芹苴大学和比利时 VUB 团队的针灸仿体训练及学习曲线研究，另有两份 OSF 注册。 [布鲁塞尔自由大学（VUB）] [[机构资料](https://researchportal.vub.be/en/persons/hoang-long-cao/)] [[ORCID](https://orcid.org/0000-0003-2851-5527)] [[成果 3](https://doi.org/10.13045/jar.2022.00325)] [[成果 4](https://doi.org/10.3390/mti7070069)] [[成果 5](https://doi.org/10.17605/osf.io/ws937)] [[成果 6](https://doi.org/10.17605/osf.io/duj65)]
 
 ### 広島大学病院漢方診療センター（1）
 
@@ -1412,5 +1432,9 @@
 ### 苏黎世大学医学院（1）
 
 - **Claudia M. Witt** 苏黎世大学医学院教授，研究数字健康、人工智能和整合医学。她参与了针灸研究中的 AI 方法讨论、开放科学研究和期刊编辑调查，可沿论文查到不同角色对 AI 工具的看法。 [苏黎世大学医学院] [[大学主页](https://whoiswho-umzh.uzh.ch/people/claudia-witt)] [[数字社会研究](https://www.dsi.uzh.ch/en/people/directors/cwitt.html)] [[医院德文简介](https://www.usz.ch/team/claudia-witt/)] [[针灸与 AI](https://pubmed.ncbi.nlm.nih.gov/38578291/)] [[学会建议](https://pubmed.ncbi.nlm.nih.gov/41182266/)]
+
+### 马德里理工大学（1）
+
+- [*马德里理工大学*] **Ángel F. García-Fernández** 公开履历记录其利物浦大学任职经历和 2025 年起在马德里理工大学的岗位。研究方向包括多目标追踪。 [马德里理工大学] [博导 · 核查 2026-12-28](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) [[机构资料](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=1)] [[指导记录](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12)] [[博士论文](https://livrepository.liverpool.ac.uk/3187279/)] [[利物浦大学](https://www.liverpool.ac.uk/people/angel-garcia-fernandez)]
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

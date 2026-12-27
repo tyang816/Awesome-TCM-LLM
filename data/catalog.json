@@ -3580,26 +3580,56 @@
     },
     {
       "id": "acu-point-re",
-      "name": "LLM 腧穴定位关系抽取",
+      "name": "从 361 个穴位描述中抽取位置关系",
       "year": 2024,
       "venue": "Journal of the American Medical Informatics Association",
       "orgs": [
         "中国中医科学院",
         "The University of Texas MD Anderson Cancer Center , Houston, TX 77030"
       ],
-      "summary_zh": "大语言模型关系抽取案例研究：腧穴定位知识",
+      "summary_zh": "研究用世界卫生组织标准中的 361 个穴位描述评测关系抽取，微调后的 GPT-3.5 获得 0.92 的微平均 F1。",
       "tags": [
         "extract"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1093/jamia/ocae233"
+        "DOI": "https://doi.org/10.1093/jamia/ocae233",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39208311/",
+        "Europe PMC": "https://europepmc.org/article/MED/39208311",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11491641/",
+        "预印本": "https://arxiv.org/abs/2404.05415v2"
       },
       "type": "resource",
       "status": "published",
       "verified_at": "2026-12-28",
       "related_ids": [
-        "tcm-llm-acu-eval"
-      ]
+        "tcm-llm-acu-eval",
+        "paper-pmid-37577897",
+        "paper-faceatlasar"
+      ],
+      "doi": "10.1093/jamia/ocae233",
+      "pmid": "39208311",
+      "paper_title": "Relation extraction using large language models: a case study on acupuncture point locations",
+      "authors": [
+        "Yiming Li",
+        "Xueqing Peng",
+        "Jianfu Li",
+        "Xu Zuo",
+        "Suyuan Peng",
+        "Donghong Pei",
+        "Cui Tao",
+        "Hua Xu",
+        "Na Hong"
+      ],
+      "first_author": "Yiming Li",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "31",
+      "issue": "11",
+      "pages": "2622-2631",
+      "date": "2024.11.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "title_zh": "从 361 个穴位描述中抽取位置关系"
     },
     {
       "id": "tcm-llm-bias",
@@ -20511,7 +20541,8 @@
         "paper-pmid-43200434",
         "ds-dchchang-acupoint",
         "paper-pmid-38654571",
-        "paper-pmid-24761187"
+        "paper-pmid-24761187",
+        "thesis-sun-virtual-acupuncture"
       ],
       "version": "6",
       "source_file_count": 2,
@@ -44149,7 +44180,10 @@
         "智慧高教": "https://higher.smartedu.cn/course/671ad0d416d8a05eedca2ca7"
       },
       "status": "published",
-      "verified_at": "2026-11-28"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-42116788"
+      ]
     },
     {
       "id": "course-shutcm-orthopedics",
@@ -51939,7 +51973,10 @@
         "课程": "https://higher.smartedu.cn/course/6a5e9c1ab44e493c768f8e29"
       },
       "status": "published",
-      "verified_at": "2026-12-19"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-31930909"
+      ]
     },
     {
       "id": "course-cdutcm-bone-setting",
@@ -52800,7 +52837,8 @@
         "paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777",
         "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
         "paper-pmid-26101534",
-        "paper-pmid-24761187"
+        "paper-pmid-24761187",
+        "paper-pmid-37372803"
       ]
     },
     {
@@ -54923,10 +54961,13 @@
         "PDF": "https://arxiv.org/pdf/2603.23445v1"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-28",
       "date": "2026.03.24",
       "venue": "arXiv",
-      "summary_zh": "Jiacheng Liu、Bohan Chen、Qian Wang、Weichao Song、Fangfei Ye、Liang Zhou等 等于 2026.03.24 发表在 arXiv 的中医药研究论文（开放获取），围绕“MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards”展开系统研究与分析。"
+      "summary_zh": "Jiacheng Liu、Bohan Chen、Qian Wang、Weichao Song、Fangfei Ye、Liang Zhou等 等于 2026.03.24 发表在 arXiv 的中医药研究论文（开放获取），围绕“MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards”展开系统研究与分析。",
+      "related_ids": [
+        "paper-liu-mixed-teaching-2025"
+      ]
     },
     {
       "id": "hf-traditional-chinese-medicine-agent-2025-14dd6cab",
@@ -65323,7 +65364,7 @@
         "Europe PMC": "https://europepmc.org/article/MED/41232152"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
       "pmid": "41232152",
       "paper_title": "Deep learning in acupuncture: A systematic review",
@@ -65345,7 +65386,8 @@
       "related_ids": [
         "surv-pmid-35765020",
         "surv-pmid-34931589",
-        "surv-pmid-42729912"
+        "surv-pmid-42729912",
+        "paper-pmid-42491821"
       ]
     },
     {
@@ -66281,7 +66323,8 @@
         "paper-pmid-43019077",
         "paper-pmid-31502983",
         "paper-doi-652b65b810fe",
-        "paper-pmid-43200434"
+        "paper-pmid-43200434",
+        "paper-tian-force-imu"
       ]
     },
     {
@@ -96707,7 +96750,8 @@
         "surv-gu2013",
         "paper-pmid-25797918",
         "paper-pmid-41070078",
-        "paper-pmid-35966837"
+        "paper-pmid-35966837",
+        "paper-su-augmented-acupoints"
       ]
     },
     {
@@ -108125,14 +108169,17 @@
       "year": 2021,
       "venue": "JMIR Public Health Surveill",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "7",
       "issue": "1",
       "article_number": "e20236",
       "date": "2021.01.19",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-37372803"
+      ]
     },
     {
       "id": "paper-pmid-22255256",
@@ -109256,7 +109303,7 @@
         "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12000350/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access_checked_at": "2026-12-27",
       "title_zh": "AcuSim 如何自动生成头颈部穴位标注",
       "doi": "10.1038/s41597-025-04934-9",
@@ -109282,7 +109329,11 @@
         "paper-pmid-35660982",
         "ds-acusim",
         "acusimnet",
-        "paper-pmid-41373314"
+        "paper-pmid-41373314",
+        "paper-sun-mixed-reality-2023",
+        "person-xjtlu-paul-craig",
+        "person-qilei-sun",
+        "thesis-sun-virtual-acupuncture"
       ]
     },
     {
@@ -109371,7 +109422,9 @@
         "paper-pmid-41373314",
         "paper-pmid-34891785",
         "paper-pmid-31405133",
-        "surv-doi-c2a5a90060ca"
+        "surv-doi-c2a5a90060ca",
+        "paper-su-augmented-acupoints",
+        "paper-liu-mixed-teaching-2025"
       ]
     },
     {
@@ -109418,7 +109471,8 @@
         "paper-pmid-34891785",
         "paper-pmid-35660982",
         "paper-pmid-43019077",
-        "paper-pmid-16970533"
+        "paper-pmid-16970533",
+        "paper-su-augmented-acupoints"
       ]
     },
     {
@@ -109763,7 +109817,7 @@
         "Europe PMC": "https://europepmc.org/article/MED/40031188"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access_checked_at": "2026-12-27",
       "title_zh": "用深度学习分析脑电中的针刺刺激表征",
       "doi": "10.1109/jbhi.2025.3530922",
@@ -109787,7 +109841,8 @@
       "related_ids": [
         "paper-pmid-38949930",
         "paper-pmid-40933308",
-        "paper-pmid-41797935"
+        "paper-pmid-41797935",
+        "paper-pmid-42491821"
       ]
     },
     {
@@ -110483,7 +110538,10 @@
         "paper-pmid-42905943",
         "paper-pmid-31502983",
         "paper-pmid-21234792",
-        "paper-pmid-25689598"
+        "paper-pmid-25689598",
+        "paper-sun-mixed-reality-2023",
+        "paper-pmid-24938530",
+        "paper-pmid-27501193"
       ]
     },
     {
@@ -140555,7 +140613,8 @@
         "paper-pmid-42953647",
         "paper-pmid-41953554",
         "paper-doi-737e0507f501",
-        "surv-pmid-42633696"
+        "surv-pmid-42633696",
+        "paper-pmid-37372803"
       ]
     },
     {
@@ -140645,7 +140704,8 @@
         "preprint-acuvr",
         "paper-pmid-38322835",
         "paper-pmid-25689598",
-        "paper-pmid-26406248"
+        "paper-pmid-26406248",
+        "paper-pmid-27501193"
       ]
     },
     {
@@ -143315,7 +143375,9 @@
       "verified_at": "2026-12-28",
       "related_ids": [
         "paper-pmid-25020028",
-        "patent-kr102199189b1"
+        "patent-kr102199189b1",
+        "person-ucsd-nadir-weibel",
+        "preprint-vr-acupuncture-needs"
       ]
     },
     {
@@ -159084,7 +159146,10 @@
         "person-khu-chae-younbyoung",
         "patent-jp4899048b2",
         "paper-pmid-38322835",
-        "paper-pmid-41860974"
+        "paper-pmid-41860974",
+        "paper-luu-vision-phantom",
+        "paper-pham-learning-curves",
+        "paper-pmid-27501193"
       ]
     },
     {
@@ -159213,7 +159278,10 @@
       "related_ids": [
         "paper-pmid-33739620",
         "paper-pmid-32403998",
-        "ds-acu361"
+        "ds-acu361",
+        "paper-e-faceatlasar",
+        "paper-liu-mixed-teaching-2025",
+        "paper-mruct"
       ]
     },
     {
@@ -159390,7 +159458,8 @@
         "paper-pmid-32403998",
         "paper-pmid-22492604",
         "paper-pmid-37596915",
-        "acukg"
+        "acukg",
+        "paper-mruct"
       ]
     },
     {
@@ -159603,7 +159672,8 @@
         "paper-pmid-28844062",
         "person-tang-wenchao",
         "paper-pmid-40954051",
-        "ds-acupuncture-motion-cfa"
+        "ds-acupuncture-motion-cfa",
+        "paper-luu-vision-phantom"
       ]
     },
     {
@@ -159695,7 +159765,10 @@
         "paper-pmid-25689598",
         "person-khu-chae-younbyoung",
         "patent-kr102199189b1",
-        "ds-acupuncture-skill-video-tables"
+        "ds-acupuncture-skill-video-tables",
+        "paper-luu-vision-phantom",
+        "paper-pham-learning-curves",
+        "paper-pmid-27501193"
       ]
     },
     {
@@ -159927,7 +160000,9 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-38322835",
-        "patent-jp4899048b2"
+        "patent-jp4899048b2",
+        "paper-tian-force-imu",
+        "paper-pham-learning-curves"
       ]
     },
     {
@@ -160016,7 +160091,10 @@
         "paper-pmid-34779442",
         "person-tang-wenchao",
         "paper-pmid-23840505",
-        "ds-acupuncture-skill-video-tables"
+        "ds-acupuncture-skill-video-tables",
+        "paper-pmid-42491821",
+        "paper-luu-vision-phantom",
+        "paper-pham-learning-curves"
       ]
     },
     {
@@ -160058,7 +160136,8 @@
       "related_ids": [
         "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
         "ds-acu361",
-        "ds-acusim"
+        "ds-acusim",
+        "paper-mruct"
       ]
     },
     {
@@ -160286,6 +160365,1889 @@
         "paper-pmid-26406248",
         "paper-pmid-29231334",
         "paper-pmid-33269840"
+      ]
+    },
+    {
+      "id": "paper-pmid-31544396",
+      "type": "resource",
+      "name": "[Development of teaching training and assessment system for warming acupuncture]",
+      "title_zh": "温针教学系统能记录哪些训练参数？",
+      "summary_zh": "系统把多处训练分成独立单元，可分别调节参数，实时显示训练记录。",
+      "tags": [
+        "simulation",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.2019.09.032",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31544396/",
+        "Europe PMC": "https://europepmc.org/article/MED/31544396"
+      },
+      "doi": "10.13703/j.0255-2930.2019.09.032",
+      "paper_title": "[Development of teaching training and assessment system for warming acupuncture]",
+      "pmid": "31544396",
+      "authors": [
+        "Ming Gao",
+        "Gang Xu",
+        "Tang-Yi Liu",
+        "Wen-Chao Tang",
+        "Jun-Ling Wen",
+        "Shao-Xiong Li"
+      ],
+      "first_author": "Ming Gao",
+      "year": 2019,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "39",
+      "issue": "9",
+      "pages": "1021-1023",
+      "date": "2019.09.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-38239145",
+        "paper-pmid-29231578"
+      ]
+    },
+    {
+      "id": "paper-pmid-42116788",
+      "type": "resource",
+      "name": "[Application experience of Huangdi Mingtang Jing Jijiao in the teaching of the course of Selected Readings of Acupuncture and Moxibustion Medical Classics ]",
+      "title_zh": "用《黄帝明堂经辑校》练习读懂针灸医籍",
+      "summary_zh": "教师带读、分组讨论和动手校勘贯穿一堂医籍课，学生要解释字句差异如何影响理解。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20251010-k0005",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42116788/",
+        "Europe PMC": "https://europepmc.org/article/MED/42116788"
+      },
+      "doi": "10.13703/j.0255-2930.20251010-k0005",
+      "paper_title": "[Application experience of Huangdi Mingtang Jing Jijiao in the teaching of the course of Selected Readings of Acupuncture and Moxibustion Medical Classics ]",
+      "pmid": "42116788",
+      "authors": [
+        "Qiang Ma"
+      ],
+      "first_author": "Qiang Ma",
+      "year": 2026,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "46",
+      "issue": "5",
+      "pages": "819-825",
+      "date": "2026.02.25",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "course-shutcm-acu-classics",
+        "paper-pmid-39401817"
+      ]
+    },
+    {
+      "id": "paper-pmid-37577897",
+      "type": "resource",
+      "name": "[Development and application of visual analysis teaching software for acupoint compatibility laws]",
+      "title_zh": "用 Excel 图表读懂配穴规律",
+      "summary_zh": "作者把偏序分析做成 Excel 插件，用图和规则展示穴位组合之间的关系。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20221227-k0004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37577897/",
+        "Europe PMC": "https://europepmc.org/article/MED/37577897"
+      },
+      "doi": "10.13703/j.0255-2930.20221227-k0004",
+      "paper_title": "[Development and application of visual analysis teaching software for acupoint compatibility laws]",
+      "pmid": "37577897",
+      "authors": [
+        "Shao-Xiong Li",
+        "Ming Gao",
+        "Gang Xu",
+        "Tang-Yi Liu",
+        "Wen-Chao Tang",
+        "Jun-Ling Wen"
+      ],
+      "first_author": "Shao-Xiong Li",
+      "year": 2023,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "43",
+      "issue": "8",
+      "pages": "965-969",
+      "date": "2023.08.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-31930909",
+        "acu-point-re"
+      ]
+    },
+    {
+      "id": "paper-pmid-39401817",
+      "type": "resource",
+      "name": "[ CHENG Dan ' an 's collection of books and his philosophy on traditional Chinese medicine acupuncture education]",
+      "title_zh": "从承淡安的藏书看针灸教育",
+      "summary_zh": "作者据承淡安读过和收藏的书，讨论经典阅读、中西医学和新知识在其教学中的位置。",
+      "tags": [
+        "history",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20240407-0001",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39401817/",
+        "Europe PMC": "https://europepmc.org/article/MED/39401817"
+      },
+      "doi": "10.13703/j.0255-2930.20240407-0001",
+      "paper_title": "[ CHENG Dan ' an 's collection of books and his philosophy on traditional Chinese medicine acupuncture education]",
+      "pmid": "39401817",
+      "authors": [
+        "Qiao Chen",
+        "Yun Zhang",
+        "Hong Liu",
+        "Lin Jiang",
+        "Xike Hui",
+        "Shunong Shen"
+      ],
+      "first_author": "Qiao Chen",
+      "year": 2024,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "44",
+      "issue": "10",
+      "pages": "1181-1186",
+      "date": "2024.10.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42116788",
+        "paper-pmid-42618248"
+      ]
+    },
+    {
+      "id": "paper-pmid-31930909",
+      "type": "resource",
+      "name": "[Exploration of new teaching mode of Science of Meridians and Acupoints based on three-dimensional practice platform]",
+      "title_zh": "经络腧穴学如何串起课堂、校内实践和社会服务？",
+      "summary_zh": "课程让学生在讲解与实践之间往返，分三个场景组织学习。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20181223-0004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31930909/",
+        "Europe PMC": "https://europepmc.org/article/MED/31930909"
+      },
+      "doi": "10.13703/j.0255-2930.20181223-0004",
+      "paper_title": "[Exploration of new teaching mode of Science of Meridians and Acupoints based on three-dimensional practice platform]",
+      "pmid": "31930909",
+      "authors": [
+        "Xiao-Yan Wang",
+        "Chun-Yu Li",
+        "Yong-Chen Zhang"
+      ],
+      "first_author": "Xiao-Yan Wang",
+      "year": 2020,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "40",
+      "issue": "1",
+      "pages": "106-108",
+      "date": "2020.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "course-cdutcm-meridians-acupoints",
+        "paper-pmid-37577897"
+      ]
+    },
+    {
+      "id": "paper-pmid-36386571",
+      "type": "resource",
+      "name": "A national survey on how to improve traditional Chinese medicine learning internationally: Perceptions from both teachers and students",
+      "title_zh": "来华留学生希望怎样学中医？",
+      "summary_zh": "中国 23 所院校的 34 位教师和 1,016 名国际本科生回答问卷，内容包括案例教学和跨文化比较。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2022.100895",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36386571/",
+        "Europe PMC": "https://europepmc.org/article/MED/36386571",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9664354/"
+      },
+      "doi": "10.1016/j.imr.2022.100895",
+      "paper_title": "A national survey on how to improve traditional Chinese medicine learning internationally: Perceptions from both teachers and students",
+      "pmid": "36386571",
+      "authors": [
+        "Yuhang Zhu",
+        "Yan Wu",
+        "Hao Zhang",
+        "Yanfei Zhao",
+        "Yule Ren",
+        "Wei Hu",
+        "Pan Li",
+        "Huiyi Wang",
+        "Ying Wang",
+        "Boda Zhang",
+        "Yujie Wang",
+        "Hongwen Yuan",
+        "Jiping Zhang",
+        "Wenqiang Li",
+        "Yufang Zhao",
+        "Jie Zhao",
+        "Yedong Shi",
+        "Yanye Shu",
+        "Xiao Zhang",
+        "Yan Sun",
+        "Sheng Yu",
+        "Ling Yang",
+        "Zhenbo Geng",
+        "Jiali Chen",
+        "Kun Lv",
+        "Weilin Wang",
+        "Wenjuan Xue",
+        "Yinger Gu",
+        "Fangfang Wang",
+        "Xiangrong Xu",
+        "Fan Qu"
+      ],
+      "first_author": "Yuhang Zhu",
+      "year": 2022,
+      "venue": "Integr Med Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "11",
+      "issue": "4",
+      "article_number": "100895",
+      "date": "2022.10.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-43177951",
+        "paper-pmid-31011356"
+      ]
+    },
+    {
+      "id": "paper-pmid-34886699",
+      "type": "resource",
+      "name": "Exploring the perceptions of the educational environment in online acupuncture learning during the COVID-19 pandemic",
+      "title_zh": "线上与线下针灸课的学习体验有何差别？",
+      "summary_zh": "研究用 DREEM 量表比较两种教学环境，线上组对学习环境的总体评分较高。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/09645284211056657",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34886699/",
+        "Europe PMC": "https://europepmc.org/article/MED/34886699"
+      },
+      "doi": "10.1177/09645284211056657",
+      "paper_title": "Exploring the perceptions of the educational environment in online acupuncture learning during the COVID-19 pandemic",
+      "pmid": "34886699",
+      "authors": [
+        "Huijuan Mao",
+        "Linang Wang",
+        "Meng Qin",
+        "Jianzi Wei",
+        "Sheng Liu"
+      ],
+      "first_author": "Huijuan Mao",
+      "year": 2022,
+      "venue": "Acupunct Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "40",
+      "issue": "2",
+      "pages": "186-190",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-31011356",
+        "paper-pmid-31930908"
+      ]
+    },
+    {
+      "id": "paper-pmid-31930908",
+      "type": "resource",
+      "name": "[Exploration and practice of micro-video teaching of Characteristic Clinical Technology of Acupuncture and Moxibustion ]",
+      "title_zh": "把针灸特色技术课拆成短视频",
+      "summary_zh": "课程将每段视频控制在 5 至 6 分钟，分别组织知识讲解和操作演示。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20190625-0001",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31930908/",
+        "Europe PMC": "https://europepmc.org/article/MED/31930908"
+      },
+      "doi": "10.13703/j.0255-2930.20190625-0001",
+      "paper_title": "[Exploration and practice of micro-video teaching of Characteristic Clinical Technology of Acupuncture and Moxibustion ]",
+      "pmid": "31930908",
+      "authors": [
+        "Xi-Yan Gao",
+        "Min Qiao",
+        "Da-Wei Zhang",
+        "Shan Ren",
+        "Li-Xing Lao",
+        "Xu-Guang Yang",
+        "Yi-Cai Shen",
+        "Ming-Chang Zheng",
+        "Yang Lei",
+        "Xin-Wang Chen",
+        "Jing Wen"
+      ],
+      "first_author": "Xi-Yan Gao",
+      "year": 2020,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "40",
+      "issue": "1",
+      "pages": "103-105",
+      "date": "2020.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-34886699"
+      ]
+    },
+    {
+      "id": "paper-pmid-31011356",
+      "type": "resource",
+      "name": "Observational Application Comparing Problem-Based Learning with the Conventional Teaching Method for Clinical Acupuncture Education",
+      "title_zh": "马来西亚针灸课如何比较问题式学习和常规教学？",
+      "summary_zh": "厦门大学马来西亚分校的观察研究纳入 36 人，使用学习满意度问卷和自尊量表。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2019/2102304",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31011356/",
+        "Europe PMC": "https://europepmc.org/article/MED/31011356",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6442311/"
+      },
+      "doi": "10.1155/2019/2102304",
+      "paper_title": "Observational Application Comparing Problem-Based Learning with the Conventional Teaching Method for Clinical Acupuncture Education",
+      "pmid": "31011356",
+      "authors": [
+        "Yun Jin Kim"
+      ],
+      "first_author": "Yun Jin Kim",
+      "year": 2019,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2019",
+      "article_number": "2102304",
+      "date": "2019.03.18",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36386571",
+        "paper-pmid-34886699"
+      ]
+    },
+    {
+      "id": "paper-pmid-27501193",
+      "type": "resource",
+      "name": "Visualizing Motion Patterns in Acupuncture Manipulation",
+      "title_zh": "把针灸练习的实际轨迹与目标轨迹放在一起看",
+      "summary_zh": "视频论文演示用可视化反馈比较学员实际动作和预定动作。",
+      "tags": [
+        "multimodal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3791/54213",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27501193/",
+        "Europe PMC": "https://europepmc.org/article/MED/27501193"
+      },
+      "doi": "10.3791/54213",
+      "paper_title": "Visualizing Motion Patterns in Acupuncture Manipulation",
+      "pmid": "27501193",
+      "authors": [
+        "Ye-Seul Lee",
+        "Won-Mo Jung",
+        "In-Seon Lee",
+        "Hyangsook Lee",
+        "Hi-Joon Park",
+        "Younbyoung Chae"
+      ],
+      "first_author": "Ye-Seul Lee",
+      "year": 2016,
+      "venue": "J Vis Exp",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "issue": "113",
+      "date": "2016.07.16",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-16445247",
+        "paper-pmid-24938530",
+        "paper-pmid-25689598",
+        "paper-pmid-26406248",
+        "paper-pmid-25020028",
+        "paper-pmid-29231578"
+      ]
+    },
+    {
+      "id": "paper-pmid-29231578",
+      "type": "resource",
+      "name": "[Learning method of self-evaluation and mutual-evaluation for practical teaching of Acupuncture and Moxibustion Technique curriculum:application and exploration]",
+      "title_zh": "针灸实训课怎样分配自评、互评和教师评分？",
+      "summary_zh": "百分制中，操作者自评占 10 分，接受者、组内和组外评价各占 20 分，教师占 30 分。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.2016.08.027",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29231578/",
+        "Europe PMC": "https://europepmc.org/article/MED/29231578"
+      },
+      "doi": "10.13703/j.0255-2930.2016.08.027",
+      "paper_title": "[Learning method of self-evaluation and mutual-evaluation for practical teaching of Acupuncture and Moxibustion Technique curriculum:application and exploration]",
+      "pmid": "29231578",
+      "authors": [
+        "Hongyan Han",
+        "Peiyu Wang",
+        "Xinwang Chen",
+        "Xiyan Gao"
+      ],
+      "first_author": "Hongyan Han",
+      "year": 2016,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "36",
+      "issue": "8",
+      "pages": "877-879",
+      "date": "2016.08.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-31544396",
+        "paper-pmid-27501193"
+      ]
+    },
+    {
+      "id": "paper-pmid-42491821",
+      "type": "resource",
+      "name": "Decoding of fine hand motor control for kinematic acupuncture needling manipulation",
+      "title_zh": "用八个关节的运动读懂拇指与食指如何协作",
+      "summary_zh": "视频追踪结合非线性动力学分析，研究食指节律、拇指幅度和操作者之间的动作差异。",
+      "tags": [
+        "multimodal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.isci.2026.116585",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42491821/",
+        "Europe PMC": "https://europepmc.org/article/MED/42491821",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13378296/"
+      },
+      "doi": "10.1016/j.isci.2026.116585",
+      "paper_title": "Decoding of fine hand motor control for kinematic acupuncture needling manipulation",
+      "pmid": "42491821",
+      "authors": [
+        "Huigang Sun",
+        "Wenbo Zhao",
+        "Kaixuan Wu",
+        "Yingying Li",
+        "Chenming Xu",
+        "Xinyu Wang",
+        "Yidi Zhu",
+        "Yiider Tseng",
+        "Tian Lan"
+      ],
+      "first_author": "Huigang Sun",
+      "year": 2026,
+      "venue": "iScience",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "7",
+      "article_number": "116585",
+      "date": "2026.07.03",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-28844062",
+        "paper-pmid-40031188",
+        "surv-pmid-41232152",
+        "paper-tian-force-imu",
+        "paper-luu-vision-phantom"
+      ]
+    },
+    {
+      "id": "paper-pmid-38373769",
+      "type": "resource",
+      "name": "Education and training of acupuncture-moxibustion professionals from the perspective of medicine-engineering interdiscipline: case analysis of China's higher education reform and transformation under the background of \"emerging medical education\"",
+      "title_zh": "针灸推拿专业怎样让医学与工程团队一起培养学生？",
+      "summary_zh": "作者从培养案例梳理医学和工程协作中的难点，讨论教学、产业和科研的衔接。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20230512-0004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38373769/",
+        "Europe PMC": "https://europepmc.org/article/MED/38373769"
+      },
+      "doi": "10.13703/j.0255-2930.20230512-0004",
+      "paper_title": "Education and training of acupuncture-moxibustion professionals from the perspective of medicine-engineering interdiscipline: case analysis of China's higher education reform and transformation under the background of \"emerging medical education\"",
+      "pmid": "38373769",
+      "authors": [
+        "Tiancheng Xu",
+        "Dongdong Lu",
+        "Zhongmeng Wen",
+        "Qimin Zhang",
+        "Bin Xu"
+      ],
+      "first_author": "Tiancheng Xu",
+      "year": 2024,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "44",
+      "issue": "2",
+      "pages": "209-213",
+      "date": "2024.02.12",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-sun-mixed-reality-2023"
+      ]
+    },
+    {
+      "id": "paper-pmid-24938530",
+      "type": "resource",
+      "name": "Motion patterns in acupuncture needle manipulation",
+      "title_zh": "经验丰富的操作者也有不同的动作曲线",
+      "summary_zh": "研究采集 8 名有经验者的运动信号，用广义可加混合模型比较动作的幅度和时长。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/acupmed-2014-010585",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24938530/",
+        "Europe PMC": "https://europepmc.org/article/MED/24938530"
+      },
+      "doi": "10.1136/acupmed-2014-010585",
+      "paper_title": "Motion patterns in acupuncture needle manipulation",
+      "pmid": "24938530",
+      "authors": [
+        "Yoonjeong Seo",
+        "In-Seon Lee",
+        "Won-Mo Jung",
+        "Ho-Sun Ryu",
+        "Jinwoong Lim",
+        "Yeon-Hee Ryu",
+        "Jung-Won Kang",
+        "Younbyoung Chae"
+      ],
+      "first_author": "Yoonjeong Seo",
+      "year": 2014,
+      "venue": "Acupunct Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "32",
+      "issue": "5",
+      "pages": "394-399",
+      "date": "2014.06.17",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-16445247",
+        "paper-pmid-27810858",
+        "paper-pmid-27501193"
+      ]
+    },
+    {
+      "id": "paper-pmid-43177951",
+      "type": "resource",
+      "name": "The State of Acupuncture Education and Practice in Brazil",
+      "title_zh": "巴西针灸教育有哪些培养路径？",
+      "summary_zh": "文章梳理巴西的专门课程、住院医师培训和本科生社团，指出各医学院设置有差异。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/19336586261426892",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43177951/",
+        "Europe PMC": "https://europepmc.org/article/MED/43177951"
+      },
+      "doi": "10.1177/19336586261426892",
+      "paper_title": "The State of Acupuncture Education and Practice in Brazil",
+      "pmid": "43177951",
+      "authors": [
+        "João Bosco Guerreiro da Silva",
+        "Camilo Alberto Correa de Vasconcelo Dias"
+      ],
+      "first_author": "João Bosco Guerreiro da Silva",
+      "year": 2026,
+      "venue": "Med Acupunct",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "article_number": "19336586261426892",
+      "date": "2026.04.13",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36386571"
+      ]
+    },
+    {
+      "id": "paper-pmid-42130694",
+      "type": "survey",
+      "name": "A Scoping Review of Ultrasound Visualization of Thin Acupuncture Needles Inserted into the Human Body and Reporting of Imaging Conditions",
+      "title_zh": "超声影像里的细针能看清吗？",
+      "summary_zh": "这项范围综述纳入 21 项研究，指出设备规格和成像条件常有缺漏，限制了复现。",
+      "tags": [
+        "imaging",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/19336586251378820",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42130694/",
+        "Europe PMC": "https://europepmc.org/article/MED/42130694",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13158468/"
+      },
+      "doi": "10.1177/19336586251378820",
+      "paper_title": "A Scoping Review of Ultrasound Visualization of Thin Acupuncture Needles Inserted into the Human Body and Reporting of Imaging Conditions",
+      "pmid": "42130694",
+      "authors": [
+        "Miyono Okinaka",
+        "Tsunehiko Wada"
+      ],
+      "first_author": "Miyono Okinaka",
+      "year": 2026,
+      "venue": "Med Acupunct",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "38",
+      "issue": "3",
+      "pages": "192-199",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-mruct"
+      ]
+    },
+    {
+      "id": "paper-pmid-42618248",
+      "type": "resource",
+      "name": "[Brief summary on acupuncture-moxibustion education in ancient China and thinking on disciplinary innovation]",
+      "title_zh": "古代针灸教育如何组织知识传授？",
+      "summary_zh": "作者回顾古代针灸人才培养方式，讨论经典学习与现代学科建设如何衔接。",
+      "tags": [
+        "history",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20250214-0002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42618248/",
+        "Europe PMC": "https://europepmc.org/article/MED/42618248"
+      },
+      "doi": "10.13703/j.0255-2930.20250214-0002",
+      "paper_title": "[Brief summary on acupuncture-moxibustion education in ancient China and thinking on disciplinary innovation]",
+      "pmid": "42618248",
+      "authors": [
+        "Kunxiu Wang",
+        "Xiaoling Zhu",
+        "Siyu Li",
+        "Hui Qu",
+        "Yueyue Yang",
+        "Zengyan Li",
+        "Wenbin Fu"
+      ],
+      "first_author": "Kunxiu Wang",
+      "year": 2026,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "46",
+      "issue": "8",
+      "pages": "1337-1342",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-39401817",
+        "paper-pmid-29724984"
+      ]
+    },
+    {
+      "id": "paper-pmid-38239145",
+      "type": "resource",
+      "name": "Development and application of the practical training instrument of warming needle moxibustion with quantifiable evaluation",
+      "title_zh": "如何量化温针实训中的操作表现？",
+      "summary_zh": "训练仪把传统教学中的若干观察项目转成可测参数，包括艾团固定情况。",
+      "tags": [
+        "simulation",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13702/j.1000-0607.20221236",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38239145/",
+        "Europe PMC": "https://europepmc.org/article/MED/38239145"
+      },
+      "doi": "10.13702/j.1000-0607.20221236",
+      "paper_title": "Development and application of the practical training instrument of warming needle moxibustion with quantifiable evaluation",
+      "pmid": "38239145",
+      "authors": [
+        "Gang Xu",
+        "Ming Gao",
+        "Tang-Yi Liu",
+        "Wen-Chao Tang",
+        "Jun-Ling Wen",
+        "Shao-Xiong Li"
+      ],
+      "first_author": "Gang Xu",
+      "year": 2024,
+      "venue": "Zhen Ci Yan Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "49",
+      "issue": "1",
+      "pages": "99-102",
+      "date": "2024.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-31544396"
+      ]
+    },
+    {
+      "id": "paper-pmid-29724984",
+      "type": "resource",
+      "name": "A Study on the Korean Medicine Education and the Changes in the Traditional Korean Medicine during the Japanese Colonial Era: Focused on the Korean Medicine Training Schools",
+      "title_zh": "日据时期朝鲜半岛的传统医学教育",
+      "summary_zh": "文章回顾当时的制度环境和民间学校如何维持传统医学教学。",
+      "tags": [
+        "history",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13081/kjmh.2018.27.1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29724984/",
+        "Europe PMC": "https://europepmc.org/article/MED/29724984",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10565077/"
+      },
+      "doi": "10.13081/kjmh.2018.27.1",
+      "paper_title": "A Study on the Korean Medicine Education and the Changes in the Traditional Korean Medicine during the Japanese Colonial Era: Focused on the Korean Medicine Training Schools",
+      "pmid": "29724984",
+      "authors": [
+        "Yongyuan Huang"
+      ],
+      "first_author": "Yongyuan Huang",
+      "year": 2018,
+      "venue": "Uisahak",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "27",
+      "issue": "1",
+      "pages": "1-48",
+      "date": "2018.04.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42618248",
+        "paper-pmid-37372803"
+      ]
+    },
+    {
+      "id": "paper-pmid-37372803",
+      "type": "resource",
+      "name": "A Survey on Perceptions of the Direction of Korean Medicine Education and National Licensing Examination",
+      "title_zh": "韩医师如何看待执业考试的能力考核？",
+      "summary_zh": "2022 年网络调查收到 1,244 位韩医师的自愿回答，讨论考试重点与技能考核。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/healthcare11121685",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37372803/",
+        "Europe PMC": "https://europepmc.org/article/MED/37372803",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10297874/"
+      },
+      "doi": "10.3390/healthcare11121685",
+      "paper_title": "A Survey on Perceptions of the Direction of Korean Medicine Education and National Licensing Examination",
+      "pmid": "37372803",
+      "authors": [
+        "Han-Byul Cho",
+        "Won-Suk Sung",
+        "Jiseong Hong",
+        "Yeonseok Kang",
+        "Eun-Jung Kim"
+      ],
+      "first_author": "Han-Byul Cho",
+      "year": 2023,
+      "venue": "Healthcare (Basel)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "11",
+      "issue": "12",
+      "article_number": "1685",
+      "date": "2023.06.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-pmid-28462101",
+        "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
+        "paper-pmid-33342765",
+        "paper-pmid-29724984"
+      ]
+    },
+    {
+      "id": "paper-sun-mixed-reality-2023",
+      "type": "resource",
+      "name": "Design and Development of a Mixed Reality Acupuncture Training System",
+      "title_zh": "混合现实针灸教学系统的设计",
+      "summary_zh": "Qilei Sun 等在 IEEE VR 2023 介绍把虚拟内容放进真实练习空间的教学系统。",
+      "tags": [
+        "simulation",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/vr55154.2023.00042"
+      },
+      "doi": "10.1109/vr55154.2023.00042",
+      "paper_title": "Design and Development of a Mixed Reality Acupuncture Training System",
+      "document_type": "Conference paper",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Qilei Sun",
+        "Jiayou Huang",
+        "Haodong Zhang",
+        "Paul Craig",
+        "Lingyun Yu",
+        "Eng Gee Lim"
+      ],
+      "first_author": "Qilei Sun",
+      "venue": "2023 IEEE Conference Virtual Reality and 3D User Interfaces (VR)",
+      "year": 2023,
+      "pages": "265-275",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-40234485",
+        "paper-liu-mixed-teaching-2025",
+        "paper-pmid-16445247",
+        "paper-macedo-vr-simulator",
+        "paper-faceatlasar",
+        "paper-mruct",
+        "person-qilei-sun",
+        "person-xjtlu-paul-craig",
+        "thesis-sun-virtual-acupuncture",
+        "paper-pmid-38373769",
+        "paper-shoda-vr-2006"
+      ]
+    },
+    {
+      "id": "paper-pmid-10977531",
+      "type": "resource",
+      "name": "A Virtual Reality System for Hand Acupuncture",
+      "title_zh": "早期手针虚拟现实系统",
+      "summary_zh": "2000 年收录的手针模拟研究讨论如何让初学者使用虚拟环境学习。",
+      "tags": [
+        "simulation",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3233/978-1-60750-914-1-159",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/10977531/",
+        "Europe PMC": "https://europepmc.org/article/MED/10977531"
+      },
+      "doi": "10.3233/978-1-60750-914-1-159",
+      "paper_title": "A Virtual Reality System for Hand Acupuncture",
+      "document_type": "Book chapter",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "pmid": "10977531",
+      "authors": [
+        "K H Kim",
+        "Y K Choi",
+        "E T Lee",
+        "W B Ryou"
+      ],
+      "first_author": "K H Kim",
+      "year": 2000,
+      "venue": "Stud Health Technol Inform",
+      "year_basis": "书章出版年份",
+      "verified_at": "2026-12-28",
+      "volume": "70",
+      "pages": "159-161",
+      "status": "published",
+      "related_ids": [
+        "paper-shoda-vr-2006"
+      ]
+    },
+    {
+      "id": "paper-mruct",
+      "type": "resource",
+      "name": "MRUCT: Mixed Reality Assistance for Acupuncture Guided by Ultrasonic Computed Tomography",
+      "title_zh": "MRUCT 如何把超声断层图像带进混合现实？",
+      "summary_zh": "作者用非刚性配准重建解剖结构，并比较两种三维交互界面。",
+      "tags": [
+        "imaging",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/vr59515.2025.00092",
+        "预印本": "https://arxiv.org/abs/2502.08786v2"
+      },
+      "doi": "10.1109/vr59515.2025.00092",
+      "paper_title": "MRUCT: Mixed Reality Assistance for Acupuncture Guided by Ultrasonic Computed Tomography",
+      "document_type": "Conference paper",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Xinkai Wang",
+        "Yue Yang",
+        "Kehong Zhou",
+        "Xue Xie",
+        "Lifeng Zhu",
+        "Aiguo Song",
+        "Bruce Daniel"
+      ],
+      "first_author": "Xinkai Wang",
+      "venue": "2025 IEEE Conference Virtual Reality and 3D User Interfaces (VR)",
+      "year": 2025,
+      "pages": "697-707",
+      "date": "2025.03.08",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-24761187",
+        "paper-pmid-22492604",
+        "paper-sun-mixed-reality-2023",
+        "paper-e-faceatlasar",
+        "paper-pmid-33739620",
+        "paper-pmid-42130694"
+      ]
+    },
+    {
+      "id": "paper-liu-mixed-teaching-2025",
+      "type": "resource",
+      "name": "A Mixed Reality Framework for Acupoint Therapy Teaching: Localization, Practice and Evaluation",
+      "title_zh": "穴位教学怎样串起定位、练习和考核？",
+      "summary_zh": "2025 年会议短文把实时检测、模拟练习和评价放进一个混合现实框架。",
+      "tags": [
+        "simulation",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/ismar-adjunct68609.2025.00126"
+      },
+      "doi": "10.1109/ismar-adjunct68609.2025.00126",
+      "paper_title": "A Mixed Reality Framework for Acupoint Therapy Teaching: Localization, Practice and Evaluation",
+      "document_type": "Conference paper",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Jiacheng Liu",
+        "Bohan Chen",
+        "Weichao Song",
+        "Fangfei Ye",
+        "Haibin Ling",
+        "Bingyao Huang"
+      ],
+      "first_author": "Jiacheng Liu",
+      "venue": "2025 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)",
+      "year": 2025,
+      "pages": "626-627",
+      "date": "2025.10.08",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-35660982",
+        "paper-pmid-22492604",
+        "paper-sun-mixed-reality-2023",
+        "paper-e-faceatlasar",
+        "paper-mratts-an-mr-based-acupoint-therapy-training-sys-2026-99891cbc"
+      ]
+    },
+    {
+      "id": "paper-su-augmented-acupoints",
+      "type": "resource",
+      "name": "An acupoint health care system with real-time acupoint localization and visualization in augmented reality",
+      "title_zh": "把定位结果实时叠加在增强现实画面上",
+      "summary_zh": "研究将穴位定位与可视化放进同一套增强现实系统。",
+      "tags": [
+        "vision",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s00530-023-01104-y"
+      },
+      "doi": "10.1007/s00530-023-01104-y",
+      "paper_title": "An acupoint health care system with real-time acupoint localization and visualization in augmented reality",
+      "document_type": "Journal article",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Mei-Ting Su",
+        "Mei-Ling Chiang",
+        "Chia-Hsuan Tsai",
+        "Chi-Wei Lin",
+        "Rong-Xuan Liu",
+        "Yong-Ting Juang",
+        "Hsin-Hao Chen"
+      ],
+      "first_author": "Mei-Ting Su",
+      "venue": "Multimedia Systems",
+      "year": 2023,
+      "volume": "29",
+      "issue": "4",
+      "pages": "2217-2238",
+      "date": "2023.05.09",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-e-faceatlasar",
+        "paper-pmid-31614636",
+        "paper-pmid-31405133",
+        "paper-pmid-35660982",
+        "paper-wu-mr-glasses"
+      ]
+    },
+    {
+      "id": "paper-wu-mr-glasses",
+      "type": "resource",
+      "name": "Body Acupoint Localization and Visualization with Mixed Reality Glasses",
+      "title_zh": "用混合现实眼镜显示人体穴位",
+      "summary_zh": "这篇会议论文关注眼镜端的穴位定位与可视化。",
+      "tags": [
+        "vision",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/icce-taiwan62264.2024.10674542"
+      },
+      "doi": "10.1109/icce-taiwan62264.2024.10674542",
+      "paper_title": "Body Acupoint Localization and Visualization with Mixed Reality Glasses",
+      "document_type": "Conference paper",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Wen-Chuan Wu",
+        "Ya-Chun Kang"
+      ],
+      "first_author": "Wen-Chuan Wu",
+      "venue": "2024 International Conference on Consumer Electronics - Taiwan (ICCE-Taiwan)",
+      "year": 2024,
+      "pages": "517-518",
+      "date": "2024.07.09",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zhao-augmented-analysis",
+        "paper-su-augmented-acupoints"
+      ]
+    },
+    {
+      "id": "paper-zhao-augmented-analysis",
+      "type": "resource",
+      "name": "Design of Real-time Interactive Healthcare System for Acupoint Analysis Based on Augmented Reality",
+      "title_zh": "在边缘设备上实时显示穴位",
+      "summary_zh": "研究用 Jetson Nano J1010 和 MediaPipe 处理图像，再把穴位映射到增强现实画面。",
+      "tags": [
+        "vision",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.18494/sam5356",
+        "论文": "https://sensors.myu-group.co.jp/article.php?ss=5356"
+      },
+      "doi": "10.18494/sam5356",
+      "paper_title": "Design of Real-time Interactive Healthcare System for Acupoint Analysis Based on Augmented Reality",
+      "document_type": "Journal article",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Yu-Xiang Zhao",
+        "Chung-Yen Wei",
+        "Bo-Yuan Xu"
+      ],
+      "first_author": "Yu-Xiang Zhao",
+      "venue": "Sensors and Materials",
+      "year": 2025,
+      "volume": "37",
+      "issue": "8",
+      "pages": "3723-3743",
+      "date": "2025.08.28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-wu-mr-glasses"
+      ]
+    },
+    {
+      "id": "paper-pham-learning-curves",
+      "type": "resource",
+      "name": "Exploring Learning Curves in Acupuncture Education Using Vision-Based Needle Tracking",
+      "title_zh": "十名学生在练习垫上的学习曲线",
+      "summary_zh": "研究用视觉追踪记录 10 名学生在 100 分钟训练中的深度变化，分别分析个人曲线和整体趋势。",
+      "tags": [
+        "vision",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/mti7070069",
+        "全文": "https://www.mdpi.com/2414-4088/7/7/69",
+        "预注册": "https://osf.io/ws937/"
+      },
+      "doi": "10.3390/mti7070069",
+      "paper_title": "Exploring Learning Curves in Acupuncture Education Using Vision-Based Needle Tracking",
+      "document_type": "Journal article",
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "license_note": "The article is CC BY. Individual data require a request to the authors.",
+      "authors": [
+        "Duy Duc Pham",
+        "Trong Hieu Luu",
+        "Le Trung Chanh Tran",
+        "Hoai Trang Nguyen Thi",
+        "Hoang-Long Cao"
+      ],
+      "first_author": "Duy Duc Pham",
+      "venue": "Multimodal Technologies and Interaction",
+      "year": 2023,
+      "volume": "7",
+      "issue": "7",
+      "article_number": "69",
+      "date": "2023.07.06",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-26406248",
+        "paper-pmid-25689598",
+        "paper-pmid-28664111",
+        "paper-luu-vision-phantom",
+        "paper-pmid-28844062",
+        "person-hoang-long-cao",
+        "protocol-osf-ws937"
+      ]
+    },
+    {
+      "id": "paper-e-faceatlasar",
+      "type": "resource",
+      "name": "E-faceatlasAR: extend atlas of facial acupuncture points with auricular maps in augmented reality for self-acupressure",
+      "title_zh": "E-faceatlasAR 把增强现实图谱扩展到耳部",
+      "summary_zh": "作者在面部图谱基础上加入耳部区域，研究如何显示不同区域的穴位。",
+      "tags": [
+        "vision",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s10055-022-00663-1"
+      },
+      "doi": "10.1007/s10055-022-00663-1",
+      "paper_title": "E-faceatlasAR: extend atlas of facial acupuncture points with auricular maps in augmented reality for self-acupressure",
+      "document_type": "Journal article",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Menghe Zhang",
+        "Jürgen P. Schulze",
+        "Dong Zhang"
+      ],
+      "first_author": "Menghe Zhang",
+      "venue": "Virtual Reality",
+      "year": 2022,
+      "volume": "26",
+      "issue": "4",
+      "pages": "1763-1776",
+      "date": "2022.07.02",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-su-augmented-acupoints",
+        "paper-pmid-22492604",
+        "paper-faceatlasar",
+        "paper-liu-mixed-teaching-2025",
+        "paper-mruct"
+      ]
+    },
+    {
+      "id": "paper-macedo-vr-simulator",
+      "type": "resource",
+      "name": "A Virtual Simulator for Acupuncture",
+      "title_zh": "2018 年的针灸虚拟模拟器",
+      "summary_zh": "这篇 SVR 会议论文记录了早期虚拟针灸模拟器的设计。",
+      "tags": [
+        "simulation",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/svr.2018.00015"
+      },
+      "doi": "10.1109/svr.2018.00015",
+      "paper_title": "A Virtual Simulator for Acupuncture",
+      "document_type": "Conference paper",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Pedro Paulo Macêdo Neto",
+        "Maria Andréia Formico Rodrigues"
+      ],
+      "first_author": "Pedro Paulo Macêdo Neto",
+      "venue": "2018 20th Symposium on Virtual and Augmented Reality (SVR)",
+      "year": 2018,
+      "pages": "10-17",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-sun-mixed-reality-2023"
+      ]
+    },
+    {
+      "id": "paper-shoda-vr-2006",
+      "type": "resource",
+      "name": "3311 Development of an Acupuncture Educational Training System",
+      "title_zh": "日本三维针灸训练系统的即时反馈",
+      "summary_zh": "研究使用三维磁传感器记录位置，在训练窗口提供位置和深度信息。",
+      "tags": [
+        "simulation",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1299/jsmedsd.2006.16.353"
+      },
+      "doi": "10.1299/jsmedsd.2006.16.353",
+      "paper_title": "3311 Development of an Acupuncture Educational Training System",
+      "document_type": "Conference paper",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Atsushi SHODA",
+        "Hidetoshi ATSUMI",
+        "Makoto YAGIHASHI",
+        "Hideo FUJIMOTO",
+        "Lian-yi CHEN"
+      ],
+      "first_author": "Atsushi SHODA",
+      "venue": "The Proceedings of Design & Systems Conference",
+      "year": 2006,
+      "volume": "2006.16",
+      "issue": "0",
+      "pages": "353-354",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-10977531",
+        "paper-sun-mixed-reality-2023"
+      ]
+    },
+    {
+      "id": "paper-pmid-27810858",
+      "type": "resource",
+      "name": "Quantifying Needle Motion during Acupuncture: Implications for Education and Future Research",
+      "title_zh": "怎样量化针体的运动？",
+      "summary_zh": "作者来信讨论动作量化对针灸教育和后续研究的意义。",
+      "tags": [
+        "signal",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/acupmed-2016-011242",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27810858/",
+        "Europe PMC": "https://europepmc.org/article/MED/27810858"
+      },
+      "doi": "10.1136/acupmed-2016-011242",
+      "paper_title": "Quantifying Needle Motion during Acupuncture: Implications for Education and Future Research",
+      "document_type": "Letter",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "pmid": "27810858",
+      "authors": [
+        "Mabel Qi He Leow",
+        "Taige Cao",
+        "Shu Li Cui",
+        "Shian Chao Tay"
+      ],
+      "first_author": "Mabel Qi He Leow",
+      "year": 2016,
+      "venue": "Acupunct Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "34",
+      "issue": "6",
+      "pages": "482-484",
+      "date": "2016.11.03",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-24938530"
+      ]
+    },
+    {
+      "id": "paper-luu-vision-phantom",
+      "type": "resource",
+      "name": "Development and Validation of a Vision-Based Needling Training System for Acupuncture on a Phantom Model",
+      "title_zh": "在仿体上验证视觉追踪训练系统",
+      "summary_zh": "团队比较熟练者和初学者的运动记录，报告训练前两组在速度上存在差异。",
+      "tags": [
+        "vision",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13045/jar.2022.00325"
+      },
+      "doi": "10.13045/jar.2022.00325",
+      "paper_title": "Development and Validation of a Vision-Based Needling Training System for Acupuncture on a Phantom Model",
+      "document_type": "Journal article",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Trong Hieu Luu",
+        "Hoang-Long Cao",
+        "Duy Duc Pham",
+        "Le Trung Chanh Tran",
+        "Tom Verstraten"
+      ],
+      "first_author": "Trong Hieu Luu",
+      "venue": "Journal of Acupuncture Research",
+      "year": 2023,
+      "volume": "40",
+      "issue": "1",
+      "pages": "44-52",
+      "date": "2023.02.28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-25689598",
+        "paper-pmid-26406248",
+        "paper-pmid-28844062",
+        "paper-pmid-34779442",
+        "paper-pham-learning-curves",
+        "person-hoang-long-cao",
+        "paper-pmid-42491821"
+      ]
+    },
+    {
+      "id": "paper-faceatlasar",
+      "type": "resource",
+      "name": "FaceAtlasAR: Atlas of Facial Acupuncture Points in Augmented Reality",
+      "title_zh": "FaceAtlasAR 怎样找到面部参照点？",
+      "summary_zh": "系统结合人脸对齐与头发分割，实时生成标记面部位置所需的参照点。",
+      "tags": [
+        "vision",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5121/csit.2021.110701",
+        "预印本": "https://arxiv.org/abs/2111.14755v2"
+      },
+      "doi": "10.5121/csit.2021.110701",
+      "paper_title": "FaceAtlasAR: Atlas of Facial Acupuncture Points in Augmented Reality",
+      "document_type": "Conference paper",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Menghe Zhang",
+        "Jürgen P. Schulze",
+        "Dong Zhang"
+      ],
+      "first_author": "Menghe Zhang",
+      "venue": "Computer Science & Information Technology (CS & IT)",
+      "year": 2021,
+      "pages": "01-11",
+      "date": "2021.05.29",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-e-faceatlasar",
+        "paper-sun-mixed-reality-2023",
+        "acu-point-re"
+      ]
+    },
+    {
+      "id": "paper-tian-force-imu",
+      "type": "resource",
+      "name": "Force-IMU Fusion-Based Sensing Acupuncture Needle and Quantitative Analysis System for Acupuncture Manipulations",
+      "title_zh": "用力传感与惯性测量记录针体运动",
+      "summary_zh": "团队融合力与惯性测量信号，量化四类动作。预印本报告位移均方根误差为 1.2 毫米。",
+      "tags": [
+        "signal",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/tim.2025.3636660",
+        "预印本": "https://arxiv.org/abs/2507.04821v1"
+      },
+      "doi": "10.1109/tim.2025.3636660",
+      "paper_title": "Force-IMU Fusion-Based Sensing Acupuncture Needle and Quantitative Analysis System for Acupuncture Manipulations",
+      "document_type": "Journal article",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "Check article, code and data terms with the publisher.",
+      "authors": [
+        "Peng Tian",
+        "Kang Yu",
+        "Tianyun Jiang",
+        "Yuqi Wang",
+        "Haiying Zhang",
+        "Hao Yang",
+        "Yunfeng Wang",
+        "Jun Zhang",
+        "Shuo Gao",
+        "Junhong Gao"
+      ],
+      "first_author": "Peng Tian",
+      "venue": "IEEE Transactions on Instrumentation and Measurement",
+      "year": 2025,
+      "volume": "74",
+      "pages": "1-18",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "surv-pmid-35765020",
+        "paper-pmid-28664111",
+        "paper-pmid-42491821"
+      ]
+    },
+    {
+      "id": "preprint-vr-acupuncture-needs",
+      "type": "resource",
+      "name": "VR for Acupuncture? Exploring Needs and Opportunities for Acupuncture Training and Treatment in Virtual Reality",
+      "title_zh": "医生和学生希望虚拟现实解决什么问题？",
+      "summary_zh": "团队在中国和美国观察并访谈 8 位医生和 9 名学生，梳理出 11 个教学、交流等方面的难题。",
+      "tags": [
+        "education",
+        "preprint"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.48550/arxiv.2312.07772",
+        "预印本": "https://arxiv.org/abs/2312.07772",
+        "版本": "https://arxiv.org/abs/2312.07772v1"
+      },
+      "doi": "10.48550/arxiv.2312.07772",
+      "paper_title": "VR for Acupuncture? Exploring Needs and Opportunities for Acupuncture Training and Treatment in Virtual Reality",
+      "document_type": "Preprint",
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "license_note": "Preprint CC BY-NC-SA 4.0. Check supporting materials separately.",
+      "authors": [
+        "Zhang, Menghe",
+        "Chen, Chen",
+        "Yarmand, Matin",
+        "Weibel, Nadir"
+      ],
+      "first_author": "Zhang, Menghe",
+      "venue": "arXiv",
+      "year": 2023,
+      "version": "1",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-ucsd-nadir-weibel",
+        "preprint-acuvr"
+      ]
+    },
+    {
+      "id": "protocol-osf-ws937",
+      "type": "resource",
+      "name": "Measuring learning curves in acupuncture education using a vision-based needle tracking system focusing on insertion depth",
+      "title_zh": "预注册 ws937 要观察每个人怎样进步",
+      "summary_zh": "方案计划从芹苴医药大学课程招募 5 至 10 名学生，跟踪每个人的深度学习曲线。",
+      "tags": [
+        "protocol",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.17605/osf.io/ws937",
+        "预注册": "https://osf.io/ws937/",
+        "研究项目": "https://osf.io/sy6he/"
+      },
+      "doi": "10.17605/osf.io/ws937",
+      "paper_title": "Measuring learning curves in acupuncture education using a vision-based needle tracking system focusing on insertion depth",
+      "document_type": "Study protocol",
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "license_note": "OSF lists CC BY-NC-ND 4.0 for this registration. Raw data rights require separate review.",
+      "authors": [
+        "Cao, Hoang Long",
+        "Luu, Trong Hieu"
+      ],
+      "first_author": "Cao, Hoang Long",
+      "venue": "OSF Registries",
+      "year": 2023,
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-hoang-long-cao",
+        "paper-pham-learning-curves",
+        "protocol-osf-duj65"
+      ]
+    },
+    {
+      "id": "protocol-osf-duj65",
+      "type": "resource",
+      "name": "Measuring learning curves in acupuncture education using a vision-based needle tracking system",
+      "title_zh": "预注册 duj65 计划比较有无即时反馈",
+      "summary_zh": "研究拟将 10 至 20 名学生随机分成两组，对照个人和小组的变化。",
+      "tags": [
+        "protocol",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.17605/osf.io/duj65",
+        "预注册": "https://osf.io/duj65/",
+        "研究项目": "https://osf.io/sy6he/"
+      },
+      "doi": "10.17605/osf.io/duj65",
+      "paper_title": "Measuring learning curves in acupuncture education using a vision-based needle tracking system",
+      "document_type": "Study protocol",
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "license_note": "OSF lists CC BY-NC-ND 4.0 for this registration. Raw data rights require separate review.",
+      "authors": [
+        "Luu, Trong Hieu",
+        "Cao, Hoang Long"
+      ],
+      "first_author": "Luu, Trong Hieu",
+      "venue": "OSF Registries",
+      "year": 2023,
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-hoang-long-cao",
+        "protocol-osf-ws937"
+      ]
+    },
+    {
+      "id": "thesis-sun-virtual-acupuncture",
+      "type": "resource",
+      "name": "Enhanced Precision and Natural Interaction for Virtual Acupuncture Training",
+      "title_zh": "从手部交互到合成数据的虚拟针灸训练研究",
+      "summary_zh": "Qilei Sun 的博士论文介绍混合现实交互、多传感器追踪和 AcuSim 合成数据集。",
+      "tags": [
+        "simulation",
+        "education"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.17638/03187279",
+        "校方题录": "https://livrepository.liverpool.ac.uk/3187279/"
+      },
+      "doi": "10.17638/03187279",
+      "paper_title": "Enhanced Precision and Natural Interaction for Virtual Acupuncture Training",
+      "document_type": "Doctoral thesis",
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "license_note": "University metadata and abstract only. Manuscript embargoed until 1 January 2028.",
+      "authors": [
+        "Sun, Qilei"
+      ],
+      "first_author": "Sun, Qilei",
+      "venue": "University of Liverpool",
+      "year": 2024,
+      "year_basis": "以利物浦大学学位论文目录为准",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-qilei-sun",
+        "ds-acusim",
+        "paper-pmid-40234485",
+        "paper-sun-mixed-reality-2023"
+      ]
+    },
+    {
+      "id": "person-qilei-sun",
+      "type": "person",
+      "name": "Qilei Sun",
+      "section": "高校",
+      "year": 2024,
+      "year_basis": "公开研究、答辩或校方履历所载年份",
+      "orgs": [
+        "利物浦大学"
+      ],
+      "venue": "利物浦大学",
+      "summary_zh": "2024 年利物浦大学博士论文作者，研究混合现实交互、多传感器追踪与头颈部穴位合成数据。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "机构资料": "https://livrepository.liverpool.ac.uk/3187279/",
+        "指导记录": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+        "成果 3": "https://doi.org/10.17638/03187279",
+        "成果 4": "https://doi.org/10.1109/vr55154.2023.00042",
+        "成果 5": "https://doi.org/10.1038/s41597-025-04934-9"
+      },
+      "license_note": "Public academic records only. Confirm current appointments and openings independently.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "thesis-sun-virtual-acupuncture",
+        "paper-sun-mixed-reality-2023",
+        "paper-pmid-40234485",
+        "person-xjtlu-paul-craig",
+        "person-xjtlu-jimin-xiao",
+        "person-xjtlu-cheng-zhang",
+        "person-angel-garcia-fernandez"
+      ]
+    },
+    {
+      "id": "person-xjtlu-paul-craig",
+      "type": "person",
+      "name": "Paul Craig",
+      "section": "高校",
+      "year": 2024,
+      "year_basis": "公开研究、答辩或校方履历所载年份",
+      "orgs": [
+        "西交利物浦大学"
+      ],
+      "venue": "西交利物浦大学",
+      "summary_zh": "西交利物浦大学副教授，研究信息可视化和人机交互，与 Qilei Sun 合作发表混合现实系统和 AcuSim 数据论文。",
+      "tags": [
+        "mentor",
+        "university"
+      ],
+      "links": {
+        "机构资料": "https://www.xjtlu.edu.cn/en/study/departments/academy-of-artificial-intelligence-and-advanced-technology/academy-staff/academic-staff/page/2",
+        "指导记录": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+        "博士论文": "https://livrepository.liverpool.ac.uk/3187279/",
+        "成果 4": "https://doi.org/10.1109/vr55154.2023.00042",
+        "成果 5": "https://doi.org/10.1038/s41597-025-04934-9"
+      },
+      "license_note": "Public academic records only. Confirm current appointments and openings independently.",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+      "supervision_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-sun-mixed-reality-2023",
+        "paper-pmid-40234485",
+        "person-qilei-sun"
+      ]
+    },
+    {
+      "id": "person-xjtlu-jimin-xiao",
+      "type": "person",
+      "name": "Jimin Xiao",
+      "section": "高校",
+      "year": 2024,
+      "year_basis": "公开研究、答辩或校方履历所载年份",
+      "orgs": [
+        "西交利物浦大学"
+      ],
+      "venue": "西交利物浦大学",
+      "summary_zh": "西交利物浦大学智能科学系教授，研究计算机视觉和机器学习，参与指导 Qilei Sun 的虚拟针灸训练研究。",
+      "tags": [
+        "mentor",
+        "university"
+      ],
+      "links": {
+        "机构资料": "https://www.xjtlu.edu.cn/en/research/suzhou-key-lab/laboratory-of-cognitive-computation-and-applied-technology/research-team",
+        "指导记录": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+        "博士论文": "https://livrepository.liverpool.ac.uk/3187279/"
+      },
+      "license_note": "Public academic records only. Confirm current appointments and openings independently.",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+      "supervision_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-qilei-sun"
+      ]
+    },
+    {
+      "id": "person-xjtlu-cheng-zhang",
+      "type": "person",
+      "name": "Cheng Zhang",
+      "section": "高校",
+      "year": 2024,
+      "year_basis": "公开研究、答辩或校方履历所载年份",
+      "orgs": [
+        "西交利物浦大学"
+      ],
+      "venue": "西交利物浦大学",
+      "summary_zh": "西交利物浦大学土木工程系高级副教授，研究人工智能在建成环境中的应用，参与指导虚拟针灸训练博士研究。",
+      "tags": [
+        "mentor",
+        "university"
+      ],
+      "links": {
+        "机构资料": "https://www.xjtlu.edu.cn/en/research/research-institutes/institute-for-low-altitude-innovation/research-team",
+        "指导记录": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+        "博士论文": "https://livrepository.liverpool.ac.uk/3187279/"
+      },
+      "license_note": "Public academic records only. Confirm current appointments and openings independently.",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+      "supervision_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-qilei-sun"
+      ]
+    },
+    {
+      "id": "person-angel-garcia-fernandez",
+      "type": "person",
+      "name": "Ángel F. García-Fernández",
+      "section": "高校",
+      "year": 2025,
+      "year_basis": "公开研究、答辩或校方履历所载年份",
+      "orgs": [
+        "马德里理工大学"
+      ],
+      "venue": "马德里理工大学",
+      "summary_zh": "公开履历记录其利物浦大学任职经历和 2025 年起在马德里理工大学的岗位。研究方向包括多目标追踪。",
+      "tags": [
+        "mentor",
+        "university"
+      ],
+      "links": {
+        "机构资料": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=1",
+        "指导记录": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+        "博士论文": "https://livrepository.liverpool.ac.uk/3187279/",
+        "利物浦大学": "https://www.liverpool.ac.uk/people/angel-garcia-fernandez"
+      },
+      "license_note": "Public academic records only. Confirm current appointments and openings independently.",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12",
+      "supervision_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-qilei-sun"
+      ]
+    },
+    {
+      "id": "person-ucsd-nadir-weibel",
+      "type": "person",
+      "name": "Nadir Weibel",
+      "section": "高校",
+      "year": 2024,
+      "year_basis": "公开研究、答辩或校方履历所载年份",
+      "orgs": [
+        "加州大学圣迭戈分校"
+      ],
+      "venue": "加州大学圣迭戈分校",
+      "summary_zh": "加州大学圣迭戈分校计算机科学与工程教授，参与针灸教学需求访谈和 AcuVR 原型研究。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "机构资料": "https://hxi.ucsd.edu/weibel/",
+        "成果 2": "https://doi.org/10.48550/arxiv.2312.07772",
+        "成果 3": "https://doi.org/10.48550/arxiv.2407.02614"
+      },
+      "license_note": "Public academic records only. Confirm current appointments and openings independently.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "preprint-vr-acupuncture-needs",
+        "preprint-acuvr"
+      ]
+    },
+    {
+      "id": "person-hoang-long-cao",
+      "type": "person",
+      "name": "Hoang Long Cao",
+      "section": "高校",
+      "year": 2023,
+      "year_basis": "公开研究、答辩或校方履历所载年份",
+      "orgs": [
+        "布鲁塞尔自由大学（VUB）"
+      ],
+      "venue": "布鲁塞尔自由大学（VUB）",
+      "summary_zh": "参与越南芹苴大学和比利时 VUB 团队的针灸仿体训练及学习曲线研究，另有两份 OSF 注册。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "机构资料": "https://researchportal.vub.be/en/persons/hoang-long-cao/",
+        "ORCID": "https://orcid.org/0000-0003-2851-5527",
+        "成果 3": "https://doi.org/10.13045/jar.2022.00325",
+        "成果 4": "https://doi.org/10.3390/mti7070069",
+        "成果 5": "https://doi.org/10.17605/osf.io/ws937",
+        "成果 6": "https://doi.org/10.17605/osf.io/duj65"
+      },
+      "license_note": "Public academic records only. Confirm current appointments and openings independently.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-luu-vision-phantom",
+        "paper-pham-learning-curves",
+        "protocol-osf-ws937",
+        "protocol-osf-duj65"
       ]
     }
   ]
