@@ -381,19 +381,47 @@ class QuickFindTests(unittest.TestCase):
             self.assertLess(text.index("medchatzh.bib"), text.index(path))
             table = next(block for block in section.split("\n\n") if block.startswith("|"))
             entries = table.strip().splitlines()[2:]
-            self.assertEqual(len(entries), 12)
+            self.assertEqual(len(entries), 13)
             targets.append(set(re.findall(r"\]\((https://[^)]+)\)", section)))
             for line, key in zip(entries, [
                 "sciencedb-tongue-1194", "tcm-tongue", "sciencedb-tongue-stain",
                 "tongueimage-complex", "tongue-segmentation-ml-zenodo", "freqyolo-tongue-coating",
                 "tcm-yolo-clinical", "ftongue-4-faisalabad", "tongue-t2dm-mendeley",
-                "dmt-t2net", "constitution-tap-measures", "tongue-fld",
+                "dmt-t2net", "constitution-tap-measures", "tongue-fld", "geriatric-tongue-shanghai",
             ]):
                 self.assertTrue(any(url in line for url in by_id["ds-" + key]["links"].values()), key)
             self.assertIn("| xinfeitu | xinfeiao |", section)
             self.assertIn("| xinfeiao | xinfeitu |", section)
             self.assertIn("CC BY-NC-ND 4.0", section)
         self.assertEqual(targets[0], targets[1])
+
+
+    def test_paper_versions_and_linked_code(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        records = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))["items"]
+        by_id = {row["id"]: row for row in records}
+        guide = (root / "data/research/2026-12-27-tongue.md").read_text(encoding="utf-8")
+        for name, pmid in [
+            ("tongue-feature-detection", 38452007), ("auw-tongue", 40568472),
+            ("wstmd", 35492602), ("tuck-kgc", 40062244),
+        ]:
+            repo = by_id["repo-" + name]
+            paper = by_id[f"paper-pmid-{pmid}"]
+            project = repo["links"]["项目"]
+            self.assertEqual(paper["links"]["项目"], project)
+            self.assertIn(paper["id"], repo["related_ids"])
+            self.assertRegex(repo["repository_revision"], r"^[0-9a-f]{40}$")
+            pinned = project + "/tree/" + repo["repository_revision"]
+            self.assertEqual(repo["links"]["核对版本"], pinned)
+            if name != "tuck-kgc":
+                self.assertIn(pinned, guide)
+                self.assertIn(paper["links"]["DOI"], guide)
+        for pmid, kind in [(42827747, "更正"), (34996986, "更正"), (37773123, "预印本 v1")]:
+            refs = by_id[f"paper-pmid-{pmid}"]["links"]
+            self.assertNotEqual(refs["DOI"], refs[kind])
+            self.assertIn(refs[kind], guide)
 
     def test_medchatzh_opens_both_research_task_guides(self):
         import json

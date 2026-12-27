@@ -1382,7 +1382,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         path = "data/research/2026-12-27-tongue.md" + ("" if zh else "#english")
         lines.append(f"| {t('选择舌照数据', 'Choose tongue images')} | "
                      f"[TCM-Tongue]({tongue}) · [DMT]({dmt}) | "
-                     f"[{t('12 份资料的标注与申请条件', 'Labels and access for 12 resources')}]({path}) |")
+                     f"[{t('13 份资料、标注与复现代码', '13 resources, labels and code')}]({path}) |")
     contrasts = index.get("ds-tcm-term-llm-eval", {}).get("links", {}).get("版本 DOI")
     if contrasts and "ds-who-terminology-80-variants" in index:
         page = t("wiki/Terminology.md", "wiki/Terminology_EN.md")

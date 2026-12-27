@@ -11573,3 +11573,144 @@ paper-itaic-tcm-bert-2019:
 paper-spleen-cpe-2021:
   name_en: Deep learning models for diagnosing spleen and stomach diseases in smart Chinese medicine with cloud computing
   summary_en: The paper examines deep learning for spleen and stomach disease classification. It appeared online in 2019 and in volume 33 in 2021.
+paper-pmid-40062244:
+  name_en: 'Tuck-KGC: based on tensor decomposition for diabetes knowledge graph completion model integrating Chinese and Western medicine'
+  summary_en: Tuck-KGC uses entity types for link prediction on Dia, a Chinese and Western medicine graph with 10,294 entities and 214 relations.
+paper-pmid-36777631:
+  name_en: Combining the External Medical Knowledge Graph Embedding to Improve the Performance of Syndrome Differentiation Model
+  summary_en: The study combines record text with external graph embeddings and reports an improvement of about 1% in P@1 over BERT.
+paper-pmid-40601462:
+  name_en: 'Development of a Tongue Image-Based Machine Learning Tool for the Diagnosis of Colorectal Cancer: A Prospective Multicentre Clinical Cohort Study'
+  summary_en: A multicentre study combined colour, texture, shape and learned features from 1,389 colorectal cancer and 1,543 comparison images.
+paper-pmid-42826304:
+  name_en: 'Integrating tongue image and health examination records for MASLD risk prediction via multimodal deep learning: A prospective diagnostic accuracy study'
+  summary_en: A Shanghai hospital collected 711 image and examination pairs. Separate image and graph encoders fed an attention-based fusion model for MASLD risk.
+paper-pmid-39739087:
+  name_en: Research on multi-label recognition of tongue features in stroke patients based on deep learning
+  summary_en: This study evaluated joint recognition of multiple tongue features during stroke rehabilitation against single-task classifiers.
+paper-pmid-42827747:
+  name_en: Correlation analysis between tongue hyperspectral imaging and tongue coating microbiota and feasibility study for early screening of type 2 diabetes mellitus status
+  summary_en: The authors collected hyperspectral tongue images from 153 participants for a type 2 diabetes study. A correction is linked to the paper.
+paper-pmid-40792098:
+  name_en: 'Diagnosis of non-puerperal mastitis based on "whole tongue" features: non-invasive biomarker mining and diagnostic model construction'
+  summary_en: The study compared 100 patients with non-puerperal mastitis and 100 healthy volunteers, evaluating tongue features alongside other information.
+paper-pmid-42415771:
+  name_en: 'TongueNet-GYN: a multimodal deep learning framework for non-invasive gynecological disease screening in digital public health'
+  summary_en: TongueNet-GYN used 3,167 images, five-fold cross-validation on 85% of the data and a held-out 15% test split.
+paper-pmid-38914599:
+  name_en: Tongue image fusion and analysis of thermal and visible images in diabetes mellitus using machine learning techniques
+  summary_en: The authors tested wavelet fusion rules for thermal and visible tongue images in a comparison of diabetes and control groups.
+paper-pmid-41419633:
+  name_en: An AI-powered tongue image model for home-based monitoring of liver fibrosis
+  summary_en: TongVMoe used 2,202 images from 1,601 patients to model liver fibrosis and seven tongue features together.
+paper-pmid-41502884:
+  name_en: Development of a cold-heat syndrome classification model for children with allergic rhinitis based on multimodal data
+  summary_en: Of 391 children with allergic rhinitis, 92 had cold and 299 had heat patterns. The training and test sets held 176 and 215 children.
+paper-pmid-39979510:
+  name_en: Reliability of noninvasive hyperspectral tongue diagnosis for menstrual diseases using machine learning method
+  summary_en: The study separated tongue body and coating spectra for 429 participants across five menstrual disorder groups and 52 controls.
+paper-pmid-41234921:
+  name_en: Machine learning-assisted tongue image analysis for the diagnosis of Hashimoto's thyroiditis
+  summary_en: The study extracted 1,125 features from images of 120 patients with Hashimoto thyroiditis. External validation used 80 images of 40 patients at another hospital.
+paper-pmid-40529992:
+  name_en: A non-invasive prediction model for coronary artery stenosis severity based on multimodal data
+  summary_en: This analysis of 488 coronary artery disease patients combined face, lip and tongue data with wave amplitudes and laboratory measures to model stenosis severity.
+paper-pmid-41222764:
+  name_en: Automatic segmentation and measurement of tongue geometric features using TOSA-Net for obstructive sleep apnoea
+  summary_en: The study evaluated tongue geometry against manual measurements using frontal and profile views. Mean Dice in five-fold validation was 0.870.
+paper-pmid-38452007:
+  name_en: Tongue feature dataset construction and real-time detection
+  summary_en: The study used YOLOv4-tiny for fissures, tooth marks, thick coating and yellow coating, reporting over 40 frames per second on a GTX 1060.
+paper-pmid-40730130:
+  name_en: 'Investigating the relationship between tongue diagnosis features and gastric cancer: A machine learning-based prediction model'
+  summary_en: The team matched 146 participants per group by propensity score and assessed feature selection with five-fold validation and a held-out test set.
+paper-pmid-39966886:
+  name_en: 'Diabetic peripheral neuropathy detection of type 2 diabetes using machine learning from TCM features: a cross-sectional study'
+  summary_en: Of 4,723 participants, 293 were in the neuropathy group. The authors compared machine learning approaches using tongue features and symptoms.
+paper-pmid-41883546:
+  name_en: Intelligent tongue and facial image analysis for noninvasive prediction of glucolipid metabolic disorders
+  summary_en: Segmentation provided tongue and facial measurements for six machine learning methods evaluated on 296 cases and 318 healthy controls.
+paper-pmid-40568472:
+  name_en: Weakly supervised multiple-instance active learning for tooth-marked tongue recognition
+  summary_en: This multiple-instance approach selects examples for annotation and reports 93.88% accuracy on tooth-marked tongue recognition.
+paper-pmid-40642373:
+  name_en: A Machine Learning Model Integrating Tongue Image Features and Myocardial Injury Markers Predicts Major Adverse Cardiovascular Events in Patients with Coronary Heart Disease
+  summary_en: A retrospective cohort of 1,293 coronary heart disease patients examined tongue parameters and myocardial injury markers in relation to major adverse cardiovascular events.
+paper-pmid-39246581:
+  name_en: 'Feasibility of tongue image detection for coronary artery disease: based on deep learning'
+  summary_en: This four-hospital cross-sectional study included 684 participants. Tongue segmentation preceded feature extraction with a pretrained network.
+paper-pmid-36627326:
+  name_en: Tongue crack recognition using segmentation based deep learning
+  summary_en: The authors compared SBDL with U-Net, Mask R-CNN and other methods for segmenting tongue fissures and retaining fine detail.
+paper-pmid-38083193:
+  name_en: A Multi-stage Segmentation Method for Tongue Ecchymosis
+  summary_en: A multistage approach isolates areas of tongue ecchymosis and measures overlap with reference masks.
+paper-pmid-37840506:
+  name_en: Machine learning aided non-invasive diagnosis of coronary heart disease based on tongue features fusion
+  summary_en: The study combined measurements from a tongue analysis system with ResNet-50 features in a coronary heart disease classification task.
+paper-pmid-38951913:
+  name_en: Development of an artificial intelligent model for pre-endoscopic screening of precancerous lesions in gastric cancer
+  summary_en: A Fujian study collected tongue images and interview data from 1,034 participants to study pre-endoscopy screening of gastric precancerous lesions.
+paper-pmid-32904258:
+  name_en: An annotated dataset of tongue images supporting geriatric disease diagnosis
+  summary_en: The paper describes expert annotation of geriatric tongue images at one Shanghai hospital. The abstract says 688 images and the data access section says 668. Both mention a 100-image sample.
+paper-pmid-37773123:
+  name_en: 'Machine learning prediction models for different stages of non-small cell lung cancer based on tongue and tumor marker: a pilot study'
+  summary_en: Tongue features and tumour markers were compared in 109 non-advanced and 110 advanced non-small-cell lung cancer cases.
+paper-pmid-33647600:
+  name_en: Establishment of noninvasive diabetes risk prediction model based on tongue features and machine learning techniques
+  summary_en: The team recruited 1,512 people and prepared two datasets for experiments on diabetes risk using tongue features and machine learning.
+paper-pmid-34996986:
+  name_en: Panoramic tongue imaging and deep convolutional machine learning model for diabetes diagnosis in humans
+  summary_en: This work used ResNet-50 features and a radial basis function network for diabetes classification from panoramic tongue images. The publisher lists an author correction.
+paper-pmid-34412836:
+  name_en: Fully-channel regional attention network for disease-location recognition with tongue images
+  summary_en: The authors use regional attention to learn local tongue features for a disease-location classification task.
+paper-pmid-34423031:
+  name_en: A New Method for Syndrome Classification of Non-Small-Cell Lung Cancer Based on Data of Tongue and Pulse with Machine Learning
+  summary_en: The study recorded tongue and pulse data from 163 qi-deficiency cases, 174 yin-deficiency cases and 185 healthy controls.
+paper-pmid-38784768:
+  name_en: 'Tongue feature recognition to monitor rehabilitation: deep neural network with visual attention mechanism'
+  summary_en: TGANet adds attention to five pretrained VGG16 blocks. The study compares tongue classification with VGG16, ResNet18 and other baselines.
+paper-pmid-35492602:
+  name_en: Weakly Supervised Deep Learning for Tooth-Marked Tongue Recognition
+  summary_en: The study combines recognition and localization of tooth marks under weak supervision to reduce detailed annotation requirements.
+paper-pmid-34896205:
+  name_en: Constructing tongue coating recognition model using deep transfer learning to assist syndrome diagnosis and its potential in noninvasive ethnopharmacological evaluation
+  summary_en: GreasyCoatNet uses transfer learning for greasy tongue coating recognition. The paper also explores an application in COVID-19 research.
+paper-pmid-34462241:
+  name_en: Application of an extreme learning machine network with particle swarm optimization in syndrome classification of primary liver cancer
+  summary_en: From 10,602 records across three Nanchang hospitals, 10,060 entered cross-validation for syndrome classification with an optimized extreme learning machine.
+paper-pmid-42839153:
+  name_en: A Multi-Label Hyperspectral Tongue Coating Classification Network Based on Cross-Image Collaborative Learning and Second-Order Spectral Interaction
+  summary_en: HSTIC-Net addresses multi-label tongue coating classification with hyperspectral images. The paper reports mAP of 85.30% alongside overall and class-level F1.
+paper-pmid-40785942:
+  name_en: 'Deep learning-based classification of traditional Chinese medicine: a novel approach'
+  summary_en: A ResNet50-based classifier was assessed across 24 classes in an in-house Chinese herbal medicine image collection.
+paper-pmid-38475094:
+  name_en: Enhanced Knowledge Distillation for Advanced Recognition of Chinese Herbal Medicine
+  summary_en: The authors applied knowledge distillation to MobileNet_v3 for mobile herbal image recognition and compared learning-rate schedules.
+paper-pmid-35449192:
+  name_en: Deep learning-enabled mobile application for efficient and robust herb image recognition
+  summary_en: The paper explores herb image recognition in a mobile application under device resource constraints.
+paper-pmid-41052688:
+  name_en: Harnessing the application of artificial intelligence in identification of traditional Chinese medicines
+  summary_en: The review covers AI in visual identification, provenance, quality control and constituent studies, highlighting data and validation limits.
+paper-pmid-42361651:
+  name_en: 'Simplification strategy for transitioning hyperspectral to multispectral instruments for quality evaluation of traditional Chinese medicine: a case study of wild and cultivated Ophiocordyceps sinensis'
+  summary_en: The authors simulated an eight-band multispectral design for distinguishing wild and cultivated Ophiocordyceps sinensis by reconstructing spectral bands.
+repo-tongue-feature-detection:
+  name_en: Training configuration for four tongue features
+  summary_en: The study links these YOLOv4-tiny training configurations and commands. Hospital images require separate approval.
+repo-wstmd:
+  name_en: WSTMD for weakly supervised tooth-marked tongue recognition
+  summary_en: The paper links to WSTMD. The README only names the project. A repository revision can be identified, but reproduction requirements remain unverified.
+repo-auw-tongue:
+  name_en: AUW for active learning on tooth-marked tongues
+  summary_en: The study points to AUW as a basic implementation. Its README names a different title. Version equivalence is unverified.
+repo-tuck-kgc:
+  name_en: Tuck-KGC 1.0 archive for diabetes knowledge graph completion
+  summary_en: The paper cites GitHub and Zenodo. Version 1.0 lists a single ZIP archive of about 30.6 MB. Archive contents were not inspected.
+ds-geriatric-tongue-shanghai:
+  name_en: Annotated tongue images from geriatric inpatients in Shanghai
+  summary_en: Version 8 metadata refers to 95 of 668 images. The paper gives 688 in its abstract and 668 in its data table, both with a sample of 100. The number actually accessible needs verification.

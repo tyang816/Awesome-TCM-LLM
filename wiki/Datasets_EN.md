@@ -4,7 +4,7 @@
 
 [中文](Datasets.md) · English
 
-Browse 483 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
+Browse 484 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
 
 File counts include documentation, code and archives. A public listing may have restricted files. Check the terms for each component at the source.
 
@@ -81,6 +81,7 @@ File counts include documentation, code and archives. A public listing may have 
 - **Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network** · `check provider` — Version 2 splits 1,716 originals from 12 flower classes into 80% training, 10% validation and 10% test. Training and validation images were augmented. [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[Paper](https://doi.org/10.1016/j.dib.2021.107655)]
 - **Annotation guide and context examples for Chinese medicine clinical NER** · `public record` — The collection provides annotation guidelines and context examples for ten common syndromes. Access to the 10,197 clinical fragments described in the paper is handled separately. [[DOI](https://doi.org/10.6084/m9.figshare.c.4930026.v1)] [[Link](https://doi.org/10.6084/m9.figshare.12097455.v1)] [[Link](https://doi.org/10.6084/m9.figshare.12097461.v1)] [[Paper](https://doi.org/10.1186/s12911-020-1079-2)]
 - **kiang/tcml** · `files listed` — An independent archive of Taiwanese product licensing records in tables and JSON. Software is MIT and the data carry separate CC BY attribution terms. [[Code](https://github.com/kiang/tcml)] [[Data licence](https://github.com/kiang/tcml/blob/ed978adbe4213b0125a9fc44e06da93b04e551a7/LICENSE-DATA)]
+- **Annotated tongue images from geriatric inpatients in Shanghai** · `check provider` — Version 8 metadata refers to 95 of 668 images. The paper gives 688 in its abstract and 668 in its data table, both with a sample of 100. [[DOI](https://doi.org/10.7910/dvn/cojzmq)] [[Link](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/COJZMQ)] [[Paper](https://doi.org/10.1016/j.dib.2020.106153)]
 - **Portuguese acupuncture agreement data** · `files listed` · `CC BY 4.0` — Portuguese lists cover 69 diagnostic labels and 361 acupoints. Compare selections by six experts with textbook choices. The record also describes an R analysis script. [[DOI](https://doi.org/10.17632/kbgsnjtbvy.1)] [[Dataset](https://data.mendeley.com/datasets/kbgsnjtbvy/1)]
 - **Phantom acupuncture sensations and physiological signals** · `files listed` · `CC BY 4.0` · `1 file listed` — The description lists baseline information, sensation data, heart rate, skin conductance and pupil size. These allow comparison of subjective and instrument-based measures. [[DOI](https://doi.org/10.6084/m9.figshare.1094881.v1)] [[Repository](https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881)]
 
