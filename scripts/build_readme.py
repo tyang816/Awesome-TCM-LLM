@@ -1395,9 +1395,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         path = "data/research/2026-12-28-exam-signals.md" + ("" if zh else "#english")
         chart = index["patent-cn102509318a"]["links"]["专利"]
         notes = index["patent-cn117708338a"]["links"]["专利"]
+        family_link = ""
+        if {"patent-us20190163873a1", "patent-wo2024016992a1"} <= index.keys():
+            family = "data/research/2026-12-28-patent-reading.md" + ("" if zh else "#english")
+            family_link = f" · [{t('同族与研究团队', 'Families and teams')}]({family})"
         lines.append(f"| {t('怎样读四诊专利', 'Read examination patents')} | "
                      f"[{t('舌照校色', 'Color chart')}]({chart}) · [{t('病历抽取', 'Clinical text')}]({notes}) | "
-                     f"[{t('七个问题看采集、推理和同族', 'Acquisition, inference and patent families')}]({path}) |")
+                     f"[{t('七个问题看采集、推理和同族', 'Acquisition, inference and patent families')}]({path}){family_link} |")
     if {"paper-jimw-2007-0118", "paper-pmid-40481553"} <= index.keys():
         path = "data/research/2026-12-28-tongue-mining.md" + ("" if zh else "#english")
         contour = index["paper-jimw-2007-0118"]["links"]["原刊"]
