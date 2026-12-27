@@ -11177,3 +11177,144 @@ pat-cn107818822a:
   orgs_en:
   - Shenzhen Qianhai AnyCheck Information Technology Co Ltd
   - Shenzhen E Techco Information Technology Co Ltd
+surv-pmid-34247564:
+  name_en: The Impact of Artificial Intelligence on Traditional Chinese Medicine
+  summary_en: This review examines digital measurements in the four examinations and AI research on diagnosis and treatment in TCM.
+surv-pmid-38715181:
+  name_en: Development and Application of Traditional Chinese Medicine Using AI Machine Learning and Deep Learning Strategies
+  summary_en: The authors review computer vision and language processing for images and texts in TCM research.
+paper-pmid-36825238:
+  name_en: 'Development of a tongue image-based machine learning tool for the diagnosis of gastric cancer: a prospective multicentre clinical cohort study'
+  summary_en: The authors compared tongue image classification across centers and separately analyzed coating samples in gastric cancer research.
+paper-pmid-17088869:
+  name_en: Database of traditional Chinese medicine and its application to studies of mechanism and to prescription validation
+  summary_en: The 2006 TCM-ID paper lists 1,588 prescriptions, 1,313 herbs and 5,669 ingredients. A correction appeared in 2020.
+paper-pmid-17381164:
+  name_en: Phytochemical databases of Chinese herbal constituents and bioactive plant compounds with known target specificities
+  summary_en: The paper compares two phytochemical databases, tracing how names, botanical sources and structural classes identify a compound.
+paper-pmid-33264402:
+  name_en: 'HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine'
+  summary_en: The original HERB release reanalyzed 6,164 expression profiles from 1,037 experiments and connected them with curated literature.
+paper-pmid-10661393:
+  name_en: A novel approach based on computerized image analysis for traditional Chinese medical diagnosis of the tongue
+  summary_en: An early computer-assisted system used color and texture to describe tongue appearance and coating, with comparison to human assessment.
+paper-pmid-28050555:
+  name_en: The Classification of Tongue Colors with Standardized Acquisition and ICC Profile Correction in Traditional Chinese Medicine
+  summary_en: The study used a standardized imaging device, ICC color correction and three TCM experts to assign tongue color labels.
+surv-pmid-37417927:
+  name_en: 'Advances in the Application of Traditional Chinese Medicine Using Artificial Intelligence: A Review'
+  summary_en: This review discusses how clinical observations are quantified and where standardization remains difficult in TCM AI.
+paper-pmid-32237367:
+  name_en: '[Studies on the methodology for quality control in Chinese medicine manufacturing process based on knowledge graph]'
+  summary_en: The authors use a Shuxuening case study to illustrate how manufacturing records and quality information can be organized in a knowledge graph.
+paper-pmid-39558177:
+  name_en: 'HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine'
+  summary_en: HERB 2.0 catalogued 8,558 clinical trials and 8,032 meta-analyses and linked clinical and experimental evidence.
+paper-pmid-39606265:
+  name_en: Network pharmacology for traditional Chinese medicine in era of artificial intelligence
+  summary_en: This perspective examines high-dimensional data and interpretation in AI-assisted network pharmacology for TCM.
+paper-pmid-21509670:
+  name_en: Objectified study on tongue images of patients with lung cancer of different syndromes
+  summary_en: The study compared tongue image characteristics across four TCM pattern groups in 207 patients with lung cancer.
+paper-pmid-40182854:
+  name_en: 'Explainable machine learning model and nomogram for predicting the efficacy of Traditional Chinese Medicine in treating Long COVID: a retrospective study'
+  summary_en: Data from 1,331 patients at three hospitals in Zhejiang were used to model a defined long COVID outcome with interpretable machine learning and a nomogram.
+paper-pmid-34242868:
+  name_en: Application of computer tongue image analysis technology in the diagnosis of NAFLD
+  summary_en: The study compared tongue image features in 831 participants with nonalcoholic fatty liver disease and 947 controls.
+paper-pmid-33407711:
+  name_en: Research of insomnia on traditional Chinese medicine diagnosis and treatment based on machine learning
+  summary_en: The study applies machine learning to 654 insomnia cases from one practitioner to examine associations in the recorded care.
+paper-pmid-32351388:
+  name_en: 'TCMIO: A Comprehensive Database of Traditional Chinese Medicine on Immuno-Oncology'
+  summary_en: TCMIO connects formula, herb and ingredient records with immuno-oncology literature to support source tracing.
+paper-pmid-37904598:
+  name_en: 'BATMAN-TCM 2.0: an enhanced integrative database for known and predicted interactions between traditional Chinese medicine ingredients and target proteins'
+  summary_en: BATMAN-TCM 2.0 reports 17,068 curated interactions and about 2.3 million high-confidence predictions as distinct evidence groups.
+paper-pmid-30888812:
+  name_en: Deep Learning and Random Forest Approach for Finding the Optimal Traditional Chinese Medicine Formula for Treatment of Alzheimer's Disease
+  summary_en: The paper compares deep learning and random forests on a compound prediction task and reports separate training and test fits.
+paper-pmid-33631276:
+  name_en: Evaluating the Traditional Chinese Medicine (TCM) Officially Recommended in China for COVID-19 Using Ontology-Based Side-Effect Prediction Framework (OSPF) and Deep Learning
+  summary_en: A computational analysis compares risk signals from structured knowledge and neural networks for formulas listed early in the COVID-19 pandemic.
+surv-pmid-38197310:
+  name_en: 'Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine'
+  summary_en: The review organizes AI studies in TCM network pharmacology around relationship mining, target positioning and network navigation.
+paper-pmid-37035723:
+  name_en: Development and validation of predictive model based on deep learning method for classification of dyslipidemia in Chinese medicine
+  summary_en: The authors formulate pattern identification in dyslipidemia as a classification problem and compare 20 models.
+paper-pmid-35356545:
+  name_en: 'INPUT: An intelligent network pharmacology platform unique for traditional Chinese medicine'
+  summary_en: INPUT combines curated TCM records and network analysis tools. The paper describes its data sources and reports.
+paper-pmid-15350620:
+  name_en: Knowledge modeling and acquisition of traditional Chinese herbal drugs and formulae from text
+  summary_en: The authors modeled drug and formula concepts and extracted their relationships from semi-structured text.
+paper-pmid-23226834:
+  name_en: Integrating next-generation sequencing and traditional tongue diagnosis to determine tongue coating microbiome
+  summary_en: This exploratory study compares tongue coating observations with microbiome data. Read it alongside the 2012 erratum.
+paper-pmid-33834186:
+  name_en: Network-based modeling of herb combinations in traditional Chinese medicine
+  summary_en: This work uses a network representation to study associations within herb pairs at different levels.
+surv-pmid-37245871:
+  name_en: Network pharmacology approaches for research of Traditional Chinese Medicines
+  summary_en: The review discusses the uses of network pharmacology in TCM safety, effectiveness and mechanism research.
+paper-pmid-38694562:
+  name_en: Model informed precision medicine of Chinese herbal medicines formulas-A multi-scale mechanistic intelligent model
+  summary_en: The authors discuss a multiscale model that organizes pattern, disease and molecular information for formula research.
+paper-pmid-24064232:
+  name_en: Deciphering the combination principles of Traditional Chinese Medicine from a systems pharmacology perspective based on Ma-huang Decoction
+  summary_en: A formula case study illustrates how multilayer networks can represent relationships in traditional combination theory.
+surv-pmid-19683045:
+  name_en: Quality and safety of Chinese herbal medicines guided by a systems biology perspective
+  summary_en: The review examines herbal quality and safety against the background of the 2005 Chinese Pharmacopoeia.
+paper-pmid-26879404:
+  name_en: 'BATMAN-TCM: a Bioinformatics Analysis Tool for Molecular mechANism of Traditional Chinese Medicine'
+  summary_en: The 2016 paper describes how the first BATMAN-TCM release organized ingredients, targets, functional annotations and predictions.
+paper-pmid-29106634:
+  name_en: 'TCMID 2.0: a comprehensive resource for TCM'
+  summary_en: TCMID 2.0 added 18,203 ingredient entries and extended its prescription, target and disease records.
+paper-pmid-36719094:
+  name_en: Exploring pharmacological active ingredients of traditional Chinese medicine by pharmacotranscriptomic map in ITCM
+  summary_en: ITCM brings together herbal ingredient records, transcriptomic studies and published evidence in a single platform.
+paper-pmid-37486750:
+  name_en: 'DCABM-TCM: A Database of Constituents Absorbed into the Blood and Metabolites of Traditional Chinese Medicine'
+  summary_en: The project curated reported blood constituents from the literature and describes 1,816 records with chemical structures.
+paper-pmid-37897343:
+  name_en: 'CMAUP database update 2024: extended functional and association information of useful plants for biomedical research'
+  summary_en: The CMAUP update connects plant records with additional evidence, including 185 plants represented in 691 clinical trials.
+paper-pmid-36539203:
+  name_en: 'A benchmark for automatic medical consultation system: frameworks, tasks and datasets'
+  summary_en: The authors annotate pediatric consultations at multiple levels and use five tasks to evaluate automated consultation systems.
+paper-pmid-30961607:
+  name_en: 'Applying deep matching networks to Chinese medical question answering: a study and a dataset'
+  summary_en: The study compares question–answer matching methods and examines word segmentation and character representations for medical terms.
+paper-pmid-41373314:
+  name_en: 'MetaAcuPoint: MetaHuman-Generated Synthetic Data for Hand Acupoint Localization'
+  summary_en: MetaAcuPoint uses virtual humans to generate 900 hand images with position information for five acupoints.
+paper-pmid-41495061:
+  name_en: A Serum and Urine Metabolomics Dataset of TCM Syndromes in Cholelithiasis
+  summary_en: The study describes samples from 91 participants, including 33 controls and two pattern groups of 30 and 28 patients.
+paper-pmid-41786750:
+  name_en: An in-depth transcriptomic atlas deciphering traditional Chinese medicine mechanisms and disease associations
+  summary_en: This atlas harmonizes 362 expression profiles covering 27 traditional medicines and 137 derived ingredients.
+paper-pmid-42984981:
+  name_en: 'TongueBench: performance of prompt-engineered large multimodal models in Traditional Chinese Medicine tongue diagnosis'
+  summary_en: TongueBench compares nine multimodal models on 2,694 images with 22 adjudicated labels and three prompting strategies.
+paper-pmid-41243954:
+  name_en: 'NPASS database update 2026: comprehensive quantitative composition, bioactivity, and ADME-Tox data of natural products for biomedical research'
+  summary_en: The 2026 NPASS update expands species provenance and quantitative composition records for natural products.
+paper-pmid-41987665:
+  name_en: 'TCMToxDB: a comprehensive database for the toxicological analysis of traditional Chinese medicines'
+  summary_en: TCMToxDB separates formula, herb and ingredient records so readers can trace what each toxicological study examined.
+paper-pmid-21097881:
+  name_en: 'HIT: linking herbal active ingredients to targets'
+  summary_en: The original HIT database curated literature on links between herbal ingredients and protein targets.
+paper-ptm-2018:
+  name_en: A Topic Modeling Approach for Traditional Chinese Medicine Prescriptions
+  summary_en: PTM uses topic models to represent symptom and herb combinations in prescriptions. The project documents its encoded data.
+paper-cmedqa-2017:
+  name_en: Chinese Medical Question Answer Matching Using End-to-End Character-Level Multi-Scale CNNs
+  summary_en: The authors compare questions and candidate answers using character sequences and multiscale convolutional networks.
+paper-vietmedkg-2025:
+  name_en: 'VietMedKG: Knowledge Graph and Benchmark for Traditional Vietnamese Medicine'
+  summary_en: VietMedKG translates and filters TCM graph resources, distinguishes shared and Vietnamese concepts and builds a graph-based question-answering benchmark.

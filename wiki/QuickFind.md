@@ -75,7 +75,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（74）
+## 附代码的研究（77）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -121,6 +121,7 @@
 | 2026 | UniTCM | [代码](<https://doi.org/10.5281/zenodo.21711675>) |
 | 2026 | 吴鞠通温病技能 | [代码](<https://github.com/jangviktor-web/wujutong>) |
 | 2025 | OpenTCM | [代码](<https://github.com/OpenTCM01/OpenTCM>) · [论文](<https://arxiv.org/abs/2504.20118>) |
+| 2025 | VietMedKG 如何把中医知识图谱用于越南传统医学问答 | [代码](<https://github.com/HySonLab/VietMedKG>) · [论文](<https://doi.org/10.1145/3744740>) |
 | 2025 | pro_TCMLLM | [代码](<https://github.com/GT-Kai/TCMLLM>) |
 | 2025 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
 | 2025 | APUS 医疗问答 MCP 服务 | [代码](<https://github.com/quafulz/apus-medical-mcp-server>) |
@@ -154,6 +155,8 @@
 | 2019 | A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning | [代码](<https://github.com/chentao1999/MedicalRelationExtraction/tree/f91d4bd8821982fb1afb9f51dfe2122fca88cb99>) · [论文](<https://doi.org/10.1093/database/baz116>) |
 | 2019 | TCM-BERT | [代码](<https://github.com/yao8839836/tcm_bert>) · [论文](<https://doi.org/10.1093/jamia/ocz164>) |
 | 2019 | 用机器学习预测中药归经 | [代码](<https://github.com/herb-medicne/meridian-prediction>) · [论文](<https://doi.org/10.1371/journal.pcbi.1007249>) |
+| 2018 | 用主题模型描述中医处方中的症状和药物 | [代码](<https://github.com/yao8839836/PTM>) · [论文](<https://doi.org/10.1109/tkde.2017.2787158>) |
+| 2017 | cMedQA 的中文医疗问答匹配基线 | [代码](<https://github.com/zhangsheng93/cMedQA>) · [论文](<https://doi.org/10.3390/app7080767>) |
 | 2017 | OpenCV 舌像与视频处理早期示例 | [代码](<https://github.com/acharzuo/opencv_tongue>) |
 
 <a name="catalog-topic-3"></a>
@@ -647,7 +650,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 原文与更正（12）
+## 原文与更正（14）
 
 引用论文或复用表格前，请先对照期刊更正。已经撤稿的记录不进入此表。
 
@@ -664,6 +667,8 @@
 | 2017 | 脉搏波指标与体质分组研究及勘误 | [论文](<https://doi.org/10.1016/j.ctim.2016.12.005>) · [更正](<https://doi.org/10.1016/j.ctim.2017.09.004>) |
 | 2017 | 用机器学习梳理稳心颗粒的候选靶点 | [论文](<https://doi.org/10.1039/c7mb00003k>) · [更正](<https://doi.org/10.1039/c7mb90035j>) |
 | 2016 | 从中药数据库筛选候选化合物 | [论文](<https://doi.org/10.1038/srep25462>) · [更正](<https://doi.org/10.1038/srep34972>) |
+| 2012 | 舌苔观察与微生物研究的早期对照 | [论文](<https://doi.org/10.1038/srep00936>) · [更正](<https://doi.org/10.1038/srep01019>) |
 | 2006 | TCM-ID 中医药信息数据库（NUS BIDD） | [论文](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
+| 2006 | TCM-ID 初版如何组织方剂、药材和成分 | [论文](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

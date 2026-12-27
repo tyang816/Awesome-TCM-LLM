@@ -52111,10 +52111,35 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1002/pca.3437",
-        "Europe PMC": "https://europepmc.org/article/MED/39165116"
+        "Europe PMC": "https://europepmc.org/article/MED/39165116",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39165116/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "39165116",
+      "paper_title": "HerbMet: Enhancing metabolomics data analysis for accurate identification of Chinese herbal medicines using deep learning",
+      "authors": [
+        "Yuyang Sha",
+        "Meiting Jiang",
+        "Gang Luo",
+        "Weiyu Meng",
+        "Xiaobing Zhai",
+        "Hongxin Pan",
+        "Junrong Li",
+        "Yan Yan",
+        "Yongkang Qiao",
+        "Wenzhi Yang",
+        "Kefeng Li"
+      ],
+      "first_author": "Yuyang Sha",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "36",
+      "issue": "1",
+      "pages": "261-272",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2024-08-21"
     },
     {
       "id": "paper-pmid-38857077",
@@ -52479,10 +52504,27 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1109/tmi.2005.850552",
-        "Europe PMC": "https://europepmc.org/article/MED/16092327"
+        "Europe PMC": "https://europepmc.org/article/MED/16092327",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/16092327/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "16092327",
+      "paper_title": "The bi-elliptical deformable contour and its application to automated tongue segmentation in Chinese medicine",
+      "authors": [
+        "Bo Pang",
+        "David Zhang",
+        "Kuanquan Wang"
+      ],
+      "first_author": "Bo Pang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "24",
+      "issue": "8",
+      "pages": "946-956",
+      "date": "2005.08.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
     },
     {
       "id": "paper-pmid-15490827",
@@ -52499,10 +52541,28 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1109/tbme.2004.831534",
-        "Europe PMC": "https://europepmc.org/article/MED/15490827"
+        "Europe PMC": "https://europepmc.org/article/MED/15490827",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/15490827/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "15490827",
+      "paper_title": "Computerized tongue diagnosis based on Bayesian networks",
+      "authors": [
+        "Bo Pang",
+        "David Zhang",
+        "Naimin Li",
+        "Kuanquan Wang"
+      ],
+      "first_author": "Bo Pang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "51",
+      "issue": "10",
+      "pages": "1803-1810",
+      "date": "2004.10.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
     },
     {
       "id": "paper-pmid-43208884",
@@ -52696,10 +52756,30 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.jmb.2024.168874",
-        "Europe PMC": "https://europepmc.org/article/MED/39577557"
+        "Europe PMC": "https://europepmc.org/article/MED/39577557",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39577557/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "pmid": "39577557",
+      "paper_title": "TCM-ADIP: A Multidimensional Database Linking Traditional Chinese Medicine to Functional Brain Zones of Alzheimer's Disease",
+      "authors": [
+        "Lianjiang Hu",
+        "Qiang Tang",
+        "Fanbo Meng",
+        "Yixi Xu",
+        "Wei Chen",
+        "Shijun Xu"
+      ],
+      "first_author": "Lianjiang Hu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "437",
+      "issue": "6",
+      "article_number": "168874",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2024-12-04"
     },
     {
       "id": "paper-pmid-36508783",
@@ -55241,11 +55321,30 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3389/fbioe.2023.1199803",
-        "Europe PMC": "https://europepmc.org/article/MED/37545883"
+        "Europe PMC": "https://europepmc.org/article/MED/37545883",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37545883/",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10402920/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC: CC BY"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "37545883",
+      "paper_title": "Image recognition of traditional Chinese medicine based on deep learning",
+      "authors": [
+        "Junfeng Miao",
+        "Yanan Huang",
+        "Zhaoshun Wang",
+        "Zeqing Wu",
+        "Jianhui Lv"
+      ],
+      "first_author": "Junfeng Miao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "11",
+      "article_number": "1199803",
+      "date": "2023.07.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2023-07-21"
     },
     {
       "id": "paper-pmid-35186106",
@@ -56496,11 +56595,27 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1109/titb.2010.2076378",
-        "Europe PMC": "https://europepmc.org/article/MED/20840903"
+        "Europe PMC": "https://europepmc.org/article/MED/20840903",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20840903/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Metadata only. The index does not specify a reuse license. See IEEE terms."
+      "verified_at": "2026-12-27",
+      "license_note": "Metadata only. The index does not specify a reuse license. See IEEE terms.",
+      "pmid": "20840903",
+      "paper_title": "An optimized tongue image color correction scheme",
+      "authors": [
+        "Xingzheng Wang",
+        "David Zhang"
+      ],
+      "first_author": "Xingzheng Wang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "6",
+      "pages": "1355-1364",
+      "date": "2010.09.13",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2010-09-13"
     },
     {
       "id": "paper-tdccn-tongue-color",
@@ -56695,11 +56810,33 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.jpba.2023.115482",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37290179/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37290179/",
+        "Europe PMC": "https://europepmc.org/article/MED/37290179"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "37290179",
+      "paper_title": "A MS-feature-based medicinal plant database-driven strategy for ingredient identification of Chinese medicine prescriptions",
+      "authors": [
+        "Jianru Hou",
+        "Changliang Yao",
+        "Yun Li",
+        "Lin Yang",
+        "Xuebing Chen",
+        "Min Nie",
+        "Hua Qu",
+        "Shen Ji",
+        "De-An Guo"
+      ],
+      "first_author": "Jianru Hou",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "234",
+      "article_number": "115482",
+      "date": "2023.05.24",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2023-05-24"
     },
     {
       "id": "paper-pmid-36896476",
@@ -56716,11 +56853,31 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1002/tpg2.20317",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36896476/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36896476/",
+        "Europe PMC": "https://europepmc.org/article/MED/36896476",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807295/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "36896476",
+      "paper_title": "IGTCM: An integrative genome database of traditional Chinese medicine plants",
+      "authors": [
+        "Yuan-Nong Ye",
+        "Ding-Fa Liang",
+        "Jia-Hao Yi",
+        "Shuai Jin",
+        "Zhu Zeng"
+      ],
+      "first_author": "Yuan-Nong Ye",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "16",
+      "issue": "2",
+      "article_number": "e20317",
+      "date": "2023.03.09",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2023-03-09"
     },
     {
       "id": "paper-pmid-35300014",
@@ -56781,11 +56938,33 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2022/6933523",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35873634/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35873634/",
+        "Europe PMC": "https://europepmc.org/article/MED/35873634",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9300305/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "35873634",
+      "paper_title": "Construction of a Meta-Evidence Prototype Database of Traditional Chinese Medicine Splenogastric Diseases and Its Application in an Automatic Meta-Analysis System",
+      "authors": [
+        "Xueqin Zhang",
+        "Chunying Wang",
+        "Yanning Yao",
+        "Wenyu Sun",
+        "Yujie Guo",
+        "Lin Ma",
+        "Xinyuan Lu",
+        "Hongyong Deng"
+      ],
+      "first_author": "Xueqin Zhang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2022",
+      "article_number": "6933523",
+      "date": "2022.07.13",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-07-13"
     },
     {
       "id": "paper-pmid-36587232",
@@ -56804,11 +56983,33 @@
       "links": {
         "DOI": "https://doi.org/10.1186/s13321-022-00670-z",
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36587232/",
-        "网站": "https://tcm.scbdd.com/"
+        "网站": "https://tcm.scbdd.com/",
+        "Europe PMC": "https://europepmc.org/article/MED/36587232",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9805110/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "36587232",
+      "paper_title": "TCMSID: a simplified integrated database for drug discovery from traditional chinese medicine",
+      "authors": [
+        "Liu-Xia Zhang",
+        "Jie Dong",
+        "Hui Wei",
+        "Shao-Hua Shi",
+        "Ai-Ping Lu",
+        "Gui-Ming Deng",
+        "Dong-Sheng Cao"
+      ],
+      "first_author": "Liu-Xia Zhang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "1",
+      "article_number": "89",
+      "date": "2022.12.31",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-12-31"
     },
     {
       "id": "ds-chinese-medicinal-blossoms",
@@ -56856,11 +57057,32 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1002/pds.5208",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33611792/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33611792/",
+        "Europe PMC": "https://europepmc.org/article/MED/33611792"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "33611792",
+      "paper_title": "The Chang Gung Research Database: Multi-institutional real-world data source for traditional Chinese medicine in Taiwan",
+      "authors": [
+        "Shih-Chieh Shao",
+        "Edward Chia-Cheng Lai",
+        "Tse-Hung Huang",
+        "Ming-Jui Hung",
+        "Ming-Shao Tsai",
+        "Yao-Hsu Yang",
+        "Yuk-Ying Chan"
+      ],
+      "first_author": "Shih-Chieh Shao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "30",
+      "issue": "5",
+      "pages": "652-660",
+      "date": "2021.03.05",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2021-03-05"
     },
     {
       "id": "paper-pmid-26226774",
@@ -56878,11 +57100,27 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.4268/cjcmm20150643",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26226774/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26226774/",
+        "Europe PMC": "https://europepmc.org/article/MED/26226774"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "26226774",
+      "paper_title": "[Construction of traditional Chinese medicine resources information spatial database]",
+      "authors": [
+        "Yu-yang Zhao",
+        "Cheng-zhong Sun",
+        "Ze-dong Yang"
+      ],
+      "first_author": "Yu-yang Zhao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "40",
+      "issue": "6",
+      "pages": "1219-1222",
+      "date": "2015.03.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-17222283",
@@ -56900,11 +57138,35 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1111/j.1360-0443.2006.01660.x",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17222283/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17222283/",
+        "Europe PMC": "https://europepmc.org/article/MED/17222283"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "17222283",
+      "paper_title": "A database on treating drug addiction with traditional Chinese medicine",
+      "authors": [
+        "Xu Min",
+        "Dominic T S Lee",
+        "Xie Jinhua",
+        "Dai Wenjun",
+        "Chen Li",
+        "Deng Bin",
+        "Deng Pingxiang",
+        "Lam Wingho",
+        "Tian Xiaoyin",
+        "Zhang Xiaohui"
+      ],
+      "first_author": "Xu Min",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "102",
+      "issue": "2",
+      "pages": "282-288",
+      "date": "2007.02.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2006-11-28"
     },
     {
       "id": "surv-pmid-12126187",
@@ -56962,11 +57224,29 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1021/ci0003101",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/11277710/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/11277710/",
+        "Europe PMC": "https://europepmc.org/article/MED/11277710"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "11277710",
+      "paper_title": "Traditional Chinese medicine database and application on the Web",
+      "authors": [
+        "M He",
+        "X Yan",
+        "J Zhou",
+        "G Xie"
+      ],
+      "first_author": "M He",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "41",
+      "issue": "2",
+      "pages": "273-277",
+      "date": "2001.03.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2001-03-03"
     },
     {
       "id": "paper-pmid-41998246",
@@ -57914,11 +58194,42 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3389/fmedt.2023.1050909",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36993786/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36993786/",
+        "Europe PMC": "https://europepmc.org/article/MED/36993786",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10040798/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "36993786",
+      "paper_title": "Objective evaluation of tongue diagnosis ability using a tongue diagnosis e-learning/e-assessment system based on a standardized tongue image database",
+      "authors": [
+        "Makoto Segawa",
+        "Norio Iizuka",
+        "Hiroyuki Ogihara",
+        "Koichiro Tanaka",
+        "Hajime Nakae",
+        "Koichiro Usuku",
+        "Kojiro Yamaguchi",
+        "Kentaro Wada",
+        "Akihiro Uchizono",
+        "Yuji Nakamura",
+        "Yoshihiro Nishida",
+        "Toshiko Ueda",
+        "Atsuko Shiota",
+        "Naoko Hasunuma",
+        "Kyoko Nakahara",
+        "Miwa Hebiguchi",
+        "Yoshihiko Hamamoto"
+      ],
+      "first_author": "Makoto Segawa",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "5",
+      "article_number": "1050909",
+      "date": "2023.03.13",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2023-03-13"
     },
     {
       "id": "paper-pmid-36292140",
@@ -58005,11 +58316,32 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2022/6066640",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36570335/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36570335/",
+        "Europe PMC": "https://europepmc.org/article/MED/36570335",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9780003/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "36570335",
+      "paper_title": "Tongue Image Texture Classification Based on Image Inpainting and Convolutional Neural Network",
+      "authors": [
+        "Jianjun Yan",
+        "Bochang Chen",
+        "Rui Guo",
+        "Menghao Zeng",
+        "Haixia Yan",
+        "Zhaoxia Xu",
+        "Yiqin Wang"
+      ],
+      "first_author": "Jianjun Yan",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2022",
+      "article_number": "6066640",
+      "date": "2022.12.15",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2022-12-15"
     },
     {
       "id": "paper-pmid-35328206",
@@ -58050,11 +58382,32 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.3389/fmedt.2021.760542",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35047962/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35047962/",
+        "Europe PMC": "https://europepmc.org/article/MED/35047962",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8757883/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "35047962",
+      "paper_title": "Construction of a Standardized Tongue Image Database for Diagnostic Education: Development of a Tongue Diagnosis e-Learning System",
+      "authors": [
+        "Makoto Segawa",
+        "Norio Iizuka",
+        "Hiroyuki Ogihara",
+        "Koichiro Tanaka",
+        "Hajime Nakae",
+        "Koichiro Usuku",
+        "Yoshihiko Hamamoto"
+      ],
+      "first_author": "Makoto Segawa",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "3",
+      "article_number": "760542",
+      "date": "2021.12.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2021-12-22"
     },
     {
       "id": "paper-pmid-34367271",
@@ -58072,11 +58425,28 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2021/6370526",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34367271/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34367271/",
+        "Europe PMC": "https://europepmc.org/article/MED/34367271",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8342172/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "34367271",
+      "paper_title": "LSM-SEC: Tongue Segmentation by the Level Set Model with Symmetry and Edge Constraints",
+      "authors": [
+        "Shanshan Gao",
+        "Ningning Guo",
+        "Deqian Mao"
+      ],
+      "first_author": "Shanshan Gao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2021",
+      "article_number": "6370526",
+      "date": "2021.07.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2021-07-29"
     },
     {
       "id": "paper-pmid-32831901",
@@ -58094,11 +58464,30 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2020/6029258",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32831901/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32831901/",
+        "Europe PMC": "https://europepmc.org/article/MED/32831901",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428885/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "32831901",
+      "paper_title": "TISNet-Enhanced Fully Convolutional Network with Encoder-Decoder Structure for Tongue Image Segmentation in Traditional Chinese Medicine",
+      "authors": [
+        "Xiaodong Huang",
+        "Hui Zhang",
+        "Li Zhuo",
+        "Xiaoguang Li",
+        "Jing Zhang"
+      ],
+      "first_author": "Xiaodong Huang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2020",
+      "article_number": "6029258",
+      "date": "2020.08.07",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2020-08-07"
     },
     {
       "id": "paper-pmid-29307471",
@@ -58117,11 +58506,35 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1016/j.cmpb.2017.12.029",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29307471/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29307471/",
+        "Europe PMC": "https://europepmc.org/article/MED/29307471"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "No article reuse license confirmed. Metadata only. Check data and code terms separately.",
+      "pmid": "29307471",
+      "paper_title": "Automated tongue diagnosis on the smartphone and its applications",
+      "authors": [
+        "Min-Chun Hu",
+        "Kun-Chan Lan",
+        "Wen-Chieh Fang",
+        "Yu-Chia Huang",
+        "Tsung-Jung Ho",
+        "Chun-Pang Lin",
+        "Ming-Hsien Yeh",
+        "Paweeya Raknim",
+        "Ying-Hsiu Lin",
+        "Ming-Hsun Cheng",
+        "Yi-Ting He",
+        "Kuo-Chih Tseng"
+      ],
+      "first_author": "Min-Chun Hu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "174",
+      "pages": "51-64",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2017-12-24"
     },
     {
       "id": "paper-pmid-27088124",
@@ -58139,11 +58552,35 @@
       ],
       "links": {
         "DOI": "https://doi.org/10.1155/2015/859192",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27088124/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27088124/",
+        "Europe PMC": "https://europepmc.org/article/MED/27088124",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4814941/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and code terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "27088124",
+      "paper_title": "Pulse Diagnosis Signals Analysis of Fatty Liver Disease and Cirrhosis Patients by Using Machine Learning",
+      "authors": [
+        "Wang Nanyue",
+        "Yu Youhua",
+        "Huang Dawei",
+        "Xu Bin",
+        "Liu Jia",
+        "Li Tongda",
+        "Xue Liyuan",
+        "Shan Zengyu",
+        "Chen Yanping",
+        "Wang Jia"
+      ],
+      "first_author": "Wang Nanyue",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2015",
+      "article_number": "859192",
+      "date": "2015.11.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2015-11-28"
     },
     {
       "id": "paper-pmid-26246842",
@@ -63843,12 +64280,30 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34756217/",
-        "DOI": "https://doi.org/10.1016/j.artmed.2020.101951"
+        "DOI": "https://doi.org/10.1016/j.artmed.2020.101951",
+        "Europe PMC": "https://europepmc.org/article/MED/34756217"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic record and original summary only. Consult the publisher for article and data terms.",
-      "doi": "10.1016/j.artmed.2020.101951"
+      "doi": "10.1016/j.artmed.2020.101951",
+      "pmid": "34756217",
+      "paper_title": "Grouping attributes zero-shot learning for tongue constitution recognition",
+      "authors": [
+        "Guihua Wen",
+        "Jiajiong Ma",
+        "Yang Hu",
+        "Huihui Li",
+        "Lijun Jiang"
+      ],
+      "first_author": "Guihua Wen",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "109",
+      "article_number": "101951",
+      "date": "2020.08.21",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2020-08-21"
     },
     {
       "id": "paper-pmid-21137413",
@@ -63887,12 +64342,30 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17920813/",
-        "DOI": "https://doi.org/10.1016/j.compmedimag.2007.07.008"
+        "DOI": "https://doi.org/10.1016/j.compmedimag.2007.07.008",
+        "Europe PMC": "https://europepmc.org/article/MED/17920813"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic record and original summary only. Consult the publisher for article and data terms.",
-      "doi": "10.1016/j.compmedimag.2007.07.008"
+      "doi": "10.1016/j.compmedimag.2007.07.008",
+      "pmid": "17920813",
+      "paper_title": "Classification of hyperspectral medical tongue images for tongue diagnosis",
+      "authors": [
+        "Liu Zhi",
+        "David Zhang",
+        "Jing-qi Yan",
+        "Qing-Li Li",
+        "Qun-lin Tang"
+      ],
+      "first_author": "Liu Zhi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "31",
+      "issue": "8",
+      "pages": "672-678",
+      "date": "2007.12.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27"
     },
     {
       "id": "paper-pmid-16355442",
@@ -63910,12 +64383,30 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/16355442/",
-        "DOI": "https://doi.org/10.1142/s0192415x05003466"
+        "DOI": "https://doi.org/10.1142/s0192415x05003466",
+        "Europe PMC": "https://europepmc.org/article/MED/16355442"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Bibliographic record and original summary only. Consult the publisher for article and data terms.",
-      "doi": "10.1142/s0192415x05003466"
+      "doi": "10.1142/s0192415x05003466",
+      "pmid": "16355442",
+      "paper_title": "Computerized diagnosis from tongue appearance using quantitative feature classification",
+      "authors": [
+        "David Zhang",
+        "Bo Pang",
+        "Naimin Li",
+        "Kuanquan Wang",
+        "Hongzhi Zhang"
+      ],
+      "first_author": "David Zhang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "33",
+      "issue": "6",
+      "pages": "859-866",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2012-04-05"
     },
     {
       "id": "ds-tongue-fld",
@@ -65914,11 +66405,42 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39238154/",
-        "DOI": "https://doi.org/10.1111/jebm.12639"
+        "DOI": "https://doi.org/10.1111/jebm.12639",
+        "Europe PMC": "https://europepmc.org/article/MED/39238154"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually.",
+      "pmid": "39238154",
+      "paper_title": "Ontology of clinical practice guidelines for Integrated Traditional Chinese and Western Medicine",
+      "authors": [
+        "Yongbo Wang",
+        "Xiangying Ren",
+        "Kuang Gao",
+        "Mukun Chen",
+        "Qiao Huang",
+        "Siyu Yan",
+        "Yan Zhu",
+        "Xin Sun",
+        "Yaolong Chen",
+        "Long Ge",
+        "Jinguang Gu",
+        "Feng Gao",
+        "Wenbin Hu",
+        "Liang Hong",
+        "Chen Zhao",
+        "Hongcai Shang",
+        "Yinghui Jin"
+      ],
+      "first_author": "Yongbo Wang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "17",
+      "issue": "3",
+      "pages": "604-614",
+      "date": "2024.09.05",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2024-09-05"
     },
     {
       "id": "paper-pmid-40328309",
@@ -66131,11 +66653,27 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23533534/",
         "DOI": "https://doi.org/10.1155/2013/317803",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3590613/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3590613/",
+        "Europe PMC": "https://europepmc.org/article/MED/23533534"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Bibliographic metadata and original summary only. Verify article, data and code terms individually."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "23533534",
+      "paper_title": "Ontology-oriented diagnostic system for traditional Chinese medicine based on relation refinement",
+      "authors": [
+        "Peiqin Gu",
+        "Huajun Chen",
+        "Tong Yu"
+      ],
+      "first_author": "Peiqin Gu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2013",
+      "article_number": "317803",
+      "date": "2013.02.19",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2013-02-19"
     },
     {
       "id": "paper-pmid-29322929",
@@ -69004,11 +69542,34 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32310809/",
-        "DOI": "https://doi.org/10.1109/jbhi.2020.2986376"
+        "DOI": "https://doi.org/10.1109/jbhi.2020.2986376",
+        "Europe PMC": "https://europepmc.org/article/MED/32310809"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "32310809",
+      "paper_title": "Multi-Task Joint Learning Model for Segmenting and Classifying Tongue Images Using a Deep Neural Network",
+      "authors": [
+        "Qiang Xu",
+        "Yu Zeng",
+        "Wenjun Tang",
+        "Wei Peng",
+        "Tingwei Xia",
+        "Zongrun Li",
+        "Fei Teng",
+        "Weihong Li",
+        "Jinhong Guo"
+      ],
+      "first_author": "Qiang Xu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "24",
+      "issue": "9",
+      "pages": "2481-2489",
+      "date": "2020.04.17",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2020-04-17"
     },
     {
       "id": "paper-pmid-33952228",
@@ -69029,12 +69590,35 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33952228/",
         "DOI": "https://doi.org/10.1186/s12911-021-01508-8",
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8097848/",
-        "预印本": "https://doi.org/10.21203/rs.3.rs-91687/v1"
+        "预印本": "https://doi.org/10.21203/rs.3.rs-91687/v1",
+        "Europe PMC": "https://europepmc.org/article/MED/33952228"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
-      "related_publication_type": "Preprint in"
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "related_publication_type": "Preprint in",
+      "pmid": "33952228",
+      "paper_title": "Tongue image quality assessment based on a deep convolutional neural network",
+      "authors": [
+        "Tao Jiang",
+        "Xiao-Juan Hu",
+        "Xing-Hua Yao",
+        "Li-Ping Tu",
+        "Jing-Bin Huang",
+        "Xu-Xiang Ma",
+        "Ji Cui",
+        "Qing-Feng Wu",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Tao Jiang",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "21",
+      "issue": "1",
+      "article_number": "147",
+      "date": "2021.05.05",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2021-05-05"
     },
     {
       "id": "paper-pmid-28465706",
@@ -69394,11 +69978,29 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24507094/",
         "DOI": "https://doi.org/10.1186/1749-8546-9-7",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3922256/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3922256/",
+        "Europe PMC": "https://europepmc.org/article/MED/24507094"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "24507094",
+      "paper_title": "Computerized tongue image segmentation via the double geo-vector flow",
+      "authors": [
+        "Miao-Jing Shi",
+        "Guo-Zheng Li",
+        "Fu-Feng Li",
+        "Chao Xu"
+      ],
+      "first_author": "Miao-Jing Shi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "9",
+      "issue": "1",
+      "article_number": "7",
+      "date": "2014.02.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2014-02-08"
     },
     {
       "id": "paper-pmid-28465714",
@@ -69439,11 +70041,35 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30369958/",
         "DOI": "https://doi.org/10.1155/2018/8491057",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6189655/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6189655/",
+        "Europe PMC": "https://europepmc.org/article/MED/30369958"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "30369958",
+      "paper_title": "Tongue Image Database Construction Based on the Expert Opinions: Assessment for Individual Agreement and Methods for Expert Selection",
+      "authors": [
+        "Zhen Qi",
+        "Li-Ping Tu",
+        "Zhi-Yu Luo",
+        "Xiao-Juan Hu",
+        "Ling-Zhi Zeng",
+        "Wen Jiao",
+        "Xu-Xiang Ma",
+        "Cong-Cong Jing",
+        "Wei-Jian Wang",
+        "Zhi-Feng Zhang",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Zhen Qi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2018",
+      "article_number": "8491057",
+      "date": "2018.10.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2018-10-02"
     },
     {
       "id": "paper-pmid-25060159",
@@ -69548,11 +70174,31 @@
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30105076/",
         "DOI": "https://doi.org/10.1155/2018/9018271",
-        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6076951/"
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6076951/",
+        "Europe PMC": "https://europepmc.org/article/MED/30105076"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "pmid": "30105076",
+      "paper_title": "Different Harmonic Characteristics Were Found at Each Location on TCM Radial Pulse Diagnosis by Spectrum Analysis",
+      "authors": [
+        "Yun-Ning Tsai",
+        "Yi-Chia Huang",
+        "Sunny Jui-Shan Lin",
+        "Shen-Ming Lee",
+        "Yung-Yen Cheng",
+        "Yu-Hsin Chang",
+        "Yi-Chang Su"
+      ],
+      "first_author": "Yun-Ning Tsai",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2018",
+      "article_number": "9018271",
+      "date": "2018.07.05",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2018-07-05"
     },
     {
       "id": "paper-pmid-22954463",
@@ -69711,11 +70357,29 @@
       ],
       "links": {
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23384544/",
-        "DOI": "https://doi.org/10.1016/j.compbiomed.2012.12.010"
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2012.12.010",
+        "Europe PMC": "https://europepmc.org/article/MED/23384544"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately."
+      "verified_at": "2026-12-27",
+      "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
+      "pmid": "23384544",
+      "paper_title": "How to standardize the pulse-taking method of traditional Chinese medicine pulse diagnosis",
+      "authors": [
+        "Yu-Feng Chung",
+        "Chung-Shing Hu",
+        "Cheng-Chang Yeh",
+        "Ching-Hsing Luo"
+      ],
+      "first_author": "Yu-Feng Chung",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "43",
+      "issue": "4",
+      "pages": "342-349",
+      "date": "2013.02.04",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "first_publication_date": "2013-02-04"
     },
     {
       "id": "paper-pmid-24159343",
@@ -103565,6 +104229,2101 @@
           "source": "https://patents.google.com/patent/WO2019071837A1/zh"
         }
       ]
+    },
+    {
+      "id": "surv-pmid-34247564",
+      "name": "The Impact of Artificial Intelligence on Traditional Chinese Medicine",
+      "type": "survey",
+      "title_zh": "中医诊疗中哪些信息可以数字化",
+      "summary_zh": "综述从四诊仪器采集的数据谈起，梳理人工智能在中医诊断和治疗研究中的用途。",
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1142/s0192415x21500622",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34247564/",
+        "Europe PMC": "https://europepmc.org/article/MED/34247564"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1142/s0192415x21500622",
+      "pmid": "34247564",
+      "paper_title": "The Impact of Artificial Intelligence on Traditional Chinese Medicine",
+      "authors": [
+        "Yulin Wang",
+        "Xiuming Shi",
+        "Li Li",
+        "Thomas Efferth",
+        "Dong Shang"
+      ],
+      "first_author": "Yulin Wang",
+      "year": 2021,
+      "venue": "Am J Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "49",
+      "issue": "6",
+      "pages": "1297-1314",
+      "date": "2021.07.10",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2021-07-10"
+    },
+    {
+      "id": "surv-pmid-38715181",
+      "name": "Development and Application of Traditional Chinese Medicine Using AI Machine Learning and Deep Learning Strategies",
+      "type": "survey",
+      "title_zh": "计算机视觉和语言处理如何用于中医研究",
+      "summary_zh": "文章从图像和文本两类资料出发，介绍机器学习与深度学习在中医研究中的用途。",
+      "tags": [
+        "survey",
+        "multimodal",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1142/s0192415x24500265",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38715181/",
+        "Europe PMC": "https://europepmc.org/article/MED/38715181"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1142/s0192415x24500265",
+      "pmid": "38715181",
+      "paper_title": "Development and Application of Traditional Chinese Medicine Using AI Machine Learning and Deep Learning Strategies",
+      "authors": [
+        "Danping Pan",
+        "Yilei Guo",
+        "Yongfu Fan",
+        "Haitong Wan"
+      ],
+      "first_author": "Danping Pan",
+      "year": 2024,
+      "venue": "Am J Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "52",
+      "issue": "3",
+      "pages": "605-623",
+      "date": "2024.05.08",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2024-05-08"
+    },
+    {
+      "id": "paper-pmid-36825238",
+      "name": "Development of a tongue image-based machine learning tool for the diagnosis of gastric cancer: a prospective multicentre clinical cohort study",
+      "type": "resource",
+      "title_zh": "多中心研究如何评估胃癌人群的舌像分类",
+      "summary_zh": "研究比较不同中心的舌像，考察模型区分胃癌组和对照组的表现，并另行分析舌苔资料。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.eclinm.2023.101834",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36825238/",
+        "Europe PMC": "https://europepmc.org/article/MED/36825238",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9941057/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.eclinm.2023.101834",
+      "pmid": "36825238",
+      "paper_title": "Development of a tongue image-based machine learning tool for the diagnosis of gastric cancer: a prospective multicentre clinical cohort study",
+      "authors": [
+        "Li Yuan",
+        "Lin Yang",
+        "Shichuan Zhang",
+        "Zhiyuan Xu",
+        "Jiangjiang Qin",
+        "Yunfu Shi",
+        "Pengcheng Yu",
+        "Yi Wang",
+        "Zhehan Bao",
+        "Yuhang Xia",
+        "Jiancheng Sun",
+        "Weiyang He",
+        "Tianhui Chen",
+        "Xiaolei Chen",
+        "Can Hu",
+        "Yunlong Zhang",
+        "Changwu Dong",
+        "Ping Zhao",
+        "Yanan Wang",
+        "Nan Jiang",
+        "Bin Lv",
+        "Yingwei Xue",
+        "Baoping Jiao",
+        "Hongyu Gao",
+        "Kequn Chai",
+        "Jun Li",
+        "Hao Wang",
+        "Xibo Wang",
+        "Xiaoqing Guan",
+        "Xu Liu",
+        "Gang Zhao",
+        "Zhichao Zheng",
+        "Jie Yan",
+        "Haiyue Yu",
+        "Luchuan Chen",
+        "Zaisheng Ye",
+        "Huaqiang You",
+        "Yu Bao",
+        "Xi Cheng",
+        "Peizheng Zhao",
+        "Liang Wang",
+        "Wenting Zeng",
+        "Yanfei Tian",
+        "Ming Chen",
+        "You You",
+        "Guihong Yuan",
+        "Hua Ruan",
+        "Xiaole Gao",
+        "Jingli Xu",
+        "Handong Xu",
+        "Lingbin Du",
+        "Shengjie Zhang",
+        "Huanying Fu",
+        "Xiangdong Cheng"
+      ],
+      "first_author": "Li Yuan",
+      "year": 2023,
+      "venue": "EClinicalMedicine",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "57",
+      "article_number": "101834",
+      "date": "2023.02.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2023-02-06"
+    },
+    {
+      "id": "paper-pmid-17088869",
+      "name": "Database of traditional Chinese medicine and its application to studies of mechanism and to prescription validation",
+      "type": "resource",
+      "title_zh": "TCM-ID 初版如何组织方剂、药材和成分",
+      "summary_zh": "2006 年的 TCM-ID 收录 1,588 首方剂、1,313 种药材和 5,669 个成分。论文附有 2020 年更正记录。",
+      "tags": [
+        "database",
+        "herbal",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/sj.bjp.0706945",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17088869/",
+        "Europe PMC": "https://europepmc.org/article/MED/17088869",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2014641/",
+        "更正": "https://doi.org/10.1111/bph.15297",
+        "更正题录": "https://pubmed.ncbi.nlm.nih.gov/33219718/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1038/sj.bjp.0706945",
+      "pmid": "17088869",
+      "paper_title": "Database of traditional Chinese medicine and its application to studies of mechanism and to prescription validation",
+      "authors": [
+        "X Chen",
+        "H Zhou",
+        "Y B Liu",
+        "J F Wang",
+        "H Li",
+        "C Y Ung",
+        "L Y Han",
+        "Z W Cao",
+        "Y Z Chen"
+      ],
+      "first_author": "X Chen",
+      "year": 2006,
+      "venue": "Br J Pharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "149",
+      "issue": "8",
+      "pages": "1092-1103",
+      "date": "2006.11.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "correction_doi": "10.1111/bph.15297",
+      "correction_date": "2020-11-21",
+      "first_publication_date": "2009-01-29"
+    },
+    {
+      "id": "paper-pmid-17381164",
+      "name": "Phytochemical databases of Chinese herbal constituents and bioactive plant compounds with known target specificities",
+      "type": "resource",
+      "title_zh": "两种植物化学数据库怎样对齐中药名称",
+      "summary_zh": "论文比较中草药成分库与植物活性化合物库，说明俗名、系统名、植物来源和结构类别如何共同标识一条记录。",
+      "tags": [
+        "database",
+        "herbal",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1021/ci600288m",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17381164/",
+        "Europe PMC": "https://europepmc.org/article/MED/17381164"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1021/ci600288m",
+      "pmid": "17381164",
+      "paper_title": "Phytochemical databases of Chinese herbal constituents and bioactive plant compounds with known target specificities",
+      "authors": [
+        "Thomas M Ehrman",
+        "David J Barlow",
+        "Peter J Hylands"
+      ],
+      "first_author": "Thomas M Ehrman",
+      "year": 2007,
+      "venue": "J Chem Inf Model",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "47",
+      "issue": "2",
+      "pages": "254-263",
+      "date": "2007.01.09",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2007-01-09"
+    },
+    {
+      "id": "paper-pmid-33264402",
+      "name": "HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine",
+      "type": "resource",
+      "title_zh": "HERB 初版如何把实验和文献对应起来",
+      "summary_zh": "HERB 初版重新分析 1,037 项实验中的 6,164 份表达谱，并把结果和人工整理的文献记录关联起来。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/nar/gkaa1063",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33264402/",
+        "Europe PMC": "https://europepmc.org/article/MED/33264402",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7779036/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/nar/gkaa1063",
+      "pmid": "33264402",
+      "paper_title": "HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine",
+      "authors": [
+        "ShuangSang Fang",
+        "Lei Dong",
+        "Liu Liu",
+        "JinCheng Guo",
+        "LianHe Zhao",
+        "JiaYuan Zhang",
+        "DeChao Bu",
+        "XinKui Liu",
+        "PeiPei Huo",
+        "WanChen Cao",
+        "QiongYe Dong",
+        "JiaRui Wu",
+        "Xiaoxi Zeng",
+        "Yang Wu",
+        "Yi Zhao"
+      ],
+      "first_author": "ShuangSang Fang",
+      "year": 2021,
+      "venue": "Nucleic Acids Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "49",
+      "issue": "D1",
+      "pages": "D1197-D1206",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2020-12-02"
+    },
+    {
+      "id": "paper-pmid-10661393",
+      "name": "A novel approach based on computerized image analysis for traditional Chinese medical diagnosis of the tongue",
+      "type": "resource",
+      "title_zh": "早期计算机舌诊如何量化舌色与舌苔",
+      "summary_zh": "这项早期工作用图像颜色和纹理描述舌体、舌苔厚薄和腻苔，再与人工观察对照。",
+      "tags": [
+        "tongue",
+        "imaging",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s0169-2607(99)00031-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/10661393/",
+        "Europe PMC": "https://europepmc.org/article/MED/10661393"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/s0169-2607(99)00031-0",
+      "pmid": "10661393",
+      "paper_title": "A novel approach based on computerized image analysis for traditional Chinese medical diagnosis of the tongue",
+      "authors": [
+        "C C Chiu"
+      ],
+      "first_author": "C C Chiu",
+      "year": 2000,
+      "venue": "Comput Methods Programs Biomed",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "61",
+      "issue": "2",
+      "pages": "77-89",
+      "date": "2000.02.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-28050555",
+      "name": "The Classification of Tongue Colors with Standardized Acquisition and ICC Profile Correction in Traditional Chinese Medicine",
+      "type": "resource",
+      "title_zh": "统一拍摄和颜色校正后如何做舌色分类",
+      "summary_zh": "研究用固定设备采集舌照，经过 ICC 色彩校正后，由三位中医专家参与确定舌色标签。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2016/3510807",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28050555/",
+        "Europe PMC": "https://europepmc.org/article/MED/28050555",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5168476/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1155/2016/3510807",
+      "pmid": "28050555",
+      "paper_title": "The Classification of Tongue Colors with Standardized Acquisition and ICC Profile Correction in Traditional Chinese Medicine",
+      "authors": [
+        "Zhen Qi",
+        "Li-Ping Tu",
+        "Jing-Bo Chen",
+        "Xiao-Juan Hu",
+        "Jia-Tuo Xu",
+        "Zhi-Feng Zhang"
+      ],
+      "first_author": "Zhen Qi",
+      "year": 2016,
+      "venue": "Biomed Res Int",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2016",
+      "article_number": "3510807",
+      "date": "2016.12.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2016-12-06"
+    },
+    {
+      "id": "surv-pmid-37417927",
+      "name": "Advances in the Application of Traditional Chinese Medicine Using Artificial Intelligence: A Review",
+      "type": "survey",
+      "title_zh": "中医人工智能研究的应用与评价",
+      "summary_zh": "综述从临床资料如何量化入手，梳理人工智能在中医药领域的主要应用和标准化难题。",
+      "tags": [
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1142/s0192415x23500490",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37417927/",
+        "Europe PMC": "https://europepmc.org/article/MED/37417927"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1142/s0192415x23500490",
+      "pmid": "37417927",
+      "paper_title": "Advances in the Application of Traditional Chinese Medicine Using Artificial Intelligence: A Review",
+      "authors": [
+        "Sheng Zhang",
+        "Wei Wang",
+        "Xitian Pi",
+        "Zichun He",
+        "Hongying Liu"
+      ],
+      "first_author": "Sheng Zhang",
+      "year": 2023,
+      "venue": "Am J Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "51",
+      "issue": "5",
+      "pages": "1067-1083",
+      "date": "2023.07.07",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2023-07-07"
+    },
+    {
+      "id": "paper-pmid-32237367",
+      "name": "[Studies on the methodology for quality control in Chinese medicine manufacturing process based on knowledge graph]",
+      "type": "resource",
+      "title_zh": "中药生产质量控制知识图谱案例",
+      "summary_zh": "研究以舒血宁注射液为例，讨论怎样把生产记录和质量控制信息整理成知识图谱。",
+      "tags": [
+        "kg",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.19540/j.cnki.cjcmm.20191203.302",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32237367/",
+        "Europe PMC": "https://europepmc.org/article/MED/32237367"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.19540/j.cnki.cjcmm.20191203.302",
+      "pmid": "32237367",
+      "paper_title": "[Studies on the methodology for quality control in Chinese medicine manufacturing process based on knowledge graph]",
+      "authors": [
+        "Yi Zhong",
+        "Chen-Lei Ru",
+        "Bo-Li Zhang",
+        "Yi-Yu Cheng"
+      ],
+      "first_author": "Yi Zhong",
+      "year": 2019,
+      "venue": "Zhongguo Zhong Yao Za Zhi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "44",
+      "issue": "24",
+      "pages": "5269-5276",
+      "date": "2019.12.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-39558177",
+      "name": "HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine",
+      "type": "resource",
+      "title_zh": "HERB 2.0 增加了哪些临床研究资料",
+      "summary_zh": "论文报告 2.0 版整理了 8,558 项临床试验与 8,032 篇荟萃分析，并增加实验与临床研究间的对应信息。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/nar/gkae1037",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39558177/",
+        "Europe PMC": "https://europepmc.org/article/MED/39558177",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11701625/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/nar/gkae1037",
+      "pmid": "39558177",
+      "paper_title": "HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine",
+      "authors": [
+        "Kai Gao",
+        "Liu Liu",
+        "Shuangshuang Lei",
+        "Zhinong Li",
+        "Peipei Huo",
+        "Zhihao Wang",
+        "Lei Dong",
+        "Wenxin Deng",
+        "Dechao Bu",
+        "Xiaoxi Zeng",
+        "Chun Li",
+        "Yi Zhao",
+        "Wei Zhang",
+        "Wei Wang",
+        "Yang Wu"
+      ],
+      "first_author": "Kai Gao",
+      "year": 2025,
+      "venue": "Nucleic Acids Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "53",
+      "issue": "D1",
+      "pages": "D1404-D1414",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2024-11-18"
+    },
+    {
+      "id": "paper-pmid-39606265",
+      "name": "Network pharmacology for traditional Chinese medicine in era of artificial intelligence",
+      "type": "resource",
+      "title_zh": "中药网络药理学怎样处理多种数据",
+      "summary_zh": "文章讨论中药网络药理学如何组织高维数据，以及引入人工智能后如何解释多来源的分析结果。",
+      "tags": [
+        "herbal",
+        "kg"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.chmed.2024.08.004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39606265/",
+        "Europe PMC": "https://europepmc.org/article/MED/39606265",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589279/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.chmed.2024.08.004",
+      "pmid": "39606265",
+      "paper_title": "Network pharmacology for traditional Chinese medicine in era of artificial intelligence",
+      "authors": [
+        "Weibo Zhao",
+        "Boyang Wang",
+        "Shao Li"
+      ],
+      "first_author": "Weibo Zhao",
+      "year": 2024,
+      "venue": "Chin Herb Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "16",
+      "issue": "4",
+      "pages": "558-560",
+      "date": "2024.09.03",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2024-09-03"
+    },
+    {
+      "id": "paper-pmid-21509670",
+      "name": "Objectified study on tongue images of patients with lung cancer of different syndromes",
+      "type": "resource",
+      "title_zh": "肺癌人群不同证候的舌像对照",
+      "summary_zh": "研究对 207 名肺癌患者按四类中医证候分组，比较各组的舌像特征。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11655-011-0702-6",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/21509670/",
+        "Europe PMC": "https://europepmc.org/article/MED/21509670"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1007/s11655-011-0702-6",
+      "pmid": "21509670",
+      "paper_title": "Objectified study on tongue images of patients with lung cancer of different syndromes",
+      "authors": [
+        "Wan Su",
+        "Zhen-Ye Xu",
+        "Zhong-Qi Wang",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Wan Su",
+      "year": 2011,
+      "venue": "Chin J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "17",
+      "issue": "4",
+      "pages": "272-276",
+      "date": "2011.04.21",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2011-04-21"
+    },
+    {
+      "id": "paper-pmid-40182854",
+      "name": "Explainable machine learning model and nomogram for predicting the efficacy of Traditional Chinese Medicine in treating Long COVID: a retrospective study",
+      "type": "resource",
+      "title_zh": "长期新冠中医治疗结局的预测研究",
+      "summary_zh": "浙江三家医院的研究分析 1,331 名患者的记录，用可解释机器学习和列线图估计研究定义的治疗结局。",
+      "tags": [
+        "clinical",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2025.1529993",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40182854/",
+        "Europe PMC": "https://europepmc.org/article/MED/40182854",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11966431/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fmed.2025.1529993",
+      "pmid": "40182854",
+      "paper_title": "Explainable machine learning model and nomogram for predicting the efficacy of Traditional Chinese Medicine in treating Long COVID: a retrospective study",
+      "authors": [
+        "Jisheng Zhang",
+        "Yang Chen",
+        "Aijun Zhang",
+        "Yi Yang",
+        "Liqian Ma",
+        "Hangqi Meng",
+        "Jintao Wu",
+        "Kean Zhu",
+        "Jiangsong Zhang",
+        "Ke Lin",
+        "Xianming Lin"
+      ],
+      "first_author": "Jisheng Zhang",
+      "year": 2025,
+      "venue": "Front Med (Lausanne)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "12",
+      "article_number": "1529993",
+      "date": "2025.03.13",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2025-03-13"
+    },
+    {
+      "id": "paper-pmid-34242868",
+      "name": "Application of computer tongue image analysis technology in the diagnosis of NAFLD",
+      "type": "resource",
+      "title_zh": "脂肪肝研究中的计算机舌像分析",
+      "summary_zh": "作者比较 831 名非酒精性脂肪肝受试者和 947 名对照者的舌像，研究不同特征的分类表现。",
+      "tags": [
+        "tongue",
+        "imaging"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2021.104622",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34242868/",
+        "Europe PMC": "https://europepmc.org/article/MED/34242868"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.compbiomed.2021.104622",
+      "pmid": "34242868",
+      "paper_title": "Application of computer tongue image analysis technology in the diagnosis of NAFLD",
+      "authors": [
+        "Tao Jiang",
+        "Xiao-Jing Guo",
+        "Li-Ping Tu",
+        "Zhou Lu",
+        "Ji Cui",
+        "Xu-Xiang Ma",
+        "Xiao-Juan Hu",
+        "Xing-Hua Yao",
+        "Long-Tao Cui",
+        "Yong-Zhi Li",
+        "Jing-Bin Huang",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Tao Jiang",
+      "year": 2021,
+      "venue": "Comput Biol Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "135",
+      "article_number": "104622",
+      "date": "2021.07.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2021-07-01"
+    },
+    {
+      "id": "paper-pmid-33407711",
+      "name": "Research of insomnia on traditional Chinese medicine diagnosis and treatment based on machine learning",
+      "type": "resource",
+      "title_zh": "从一位医师的 654 份失眠医案中提取规律",
+      "summary_zh": "研究将一位中医师的 654 份失眠医案整理成可分析的记录，用机器学习研究诊疗信息之间的联系。",
+      "tags": [
+        "clinical",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-020-00409-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33407711/",
+        "Europe PMC": "https://europepmc.org/article/MED/33407711",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7789502/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/s13020-020-00409-8",
+      "pmid": "33407711",
+      "paper_title": "Research of insomnia on traditional Chinese medicine diagnosis and treatment based on machine learning",
+      "authors": [
+        "Yuqi Tang",
+        "Zechen Li",
+        "Dongdong Yang",
+        "Yu Fang",
+        "Shanshan Gao",
+        "Shan Liang",
+        "Tao Liu"
+      ],
+      "first_author": "Yuqi Tang",
+      "year": 2021,
+      "venue": "Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "16",
+      "issue": "1",
+      "article_number": "2",
+      "date": "2021.01.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2021-01-06"
+    },
+    {
+      "id": "paper-pmid-32351388",
+      "name": "TCMIO: A Comprehensive Database of Traditional Chinese Medicine on Immuno-Oncology",
+      "type": "resource",
+      "title_zh": "TCMIO 如何组织肿瘤免疫研究资料",
+      "summary_zh": "TCMIO 把方剂、药材、成分和肿瘤免疫相关的研究记录连起来，便于从不同名称追溯原始文献。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2020.00439",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32351388/",
+        "Europe PMC": "https://europepmc.org/article/MED/32351388",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7174671/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/fphar.2020.00439",
+      "pmid": "32351388",
+      "paper_title": "TCMIO: A Comprehensive Database of Traditional Chinese Medicine on Immuno-Oncology",
+      "authors": [
+        "Zhihong Liu",
+        "Chuipu Cai",
+        "Jiewen Du",
+        "Bingdong Liu",
+        "Lu Cui",
+        "Xiude Fan",
+        "Qihui Wu",
+        "Jiansong Fang",
+        "Liwei Xie"
+      ],
+      "first_author": "Zhihong Liu",
+      "year": 2020,
+      "venue": "Front Pharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "11",
+      "article_number": "439",
+      "date": "2020.04.15",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2020-04-15"
+    },
+    {
+      "id": "paper-pmid-37904598",
+      "name": "BATMAN-TCM 2.0: an enhanced integrative database for known and predicted interactions between traditional Chinese medicine ingredients and target proteins",
+      "type": "resource",
+      "title_zh": "BATMAN-TCM 2.0 怎样区分已知和预测关系",
+      "summary_zh": "2.0 论文分别报告 17,068 条人工整理的已知关系和约 230 万条高置信度预测关系，查询时应注明来源。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/nar/gkad926",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37904598/",
+        "Europe PMC": "https://europepmc.org/article/MED/37904598",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767940/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/nar/gkad926",
+      "pmid": "37904598",
+      "paper_title": "BATMAN-TCM 2.0: an enhanced integrative database for known and predicted interactions between traditional Chinese medicine ingredients and target proteins",
+      "authors": [
+        "Xiangren Kong",
+        "Chao Liu",
+        "Zuzhen Zhang",
+        "Meiqi Cheng",
+        "Zhijun Mei",
+        "Xiangdong Li",
+        "Peng Liu",
+        "Lihong Diao",
+        "Yajie Ma",
+        "Peng Jiang",
+        "Xiangya Kong",
+        "Shiyan Nie",
+        "Yingzi Guo",
+        "Ze Wang",
+        "Xinlei Zhang",
+        "Yan Wang",
+        "Liujun Tang",
+        "Shuzhen Guo",
+        "Zhongyang Liu",
+        "Dong Li"
+      ],
+      "first_author": "Xiangren Kong",
+      "year": 2024,
+      "venue": "Nucleic Acids Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "52",
+      "issue": "D1",
+      "pages": "D1110-D1120",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2023-10-30"
+    },
+    {
+      "id": "paper-pmid-30888812",
+      "name": "Deep Learning and Random Forest Approach for Finding the Optimal Traditional Chinese Medicine Formula for Treatment of Alzheimer's Disease",
+      "type": "resource",
+      "title_zh": "深度学习与随机森林的中药成分预测比较",
+      "summary_zh": "论文在同一预测任务上比较深度学习与随机森林，并分别报告训练集和测试集的拟合结果。",
+      "tags": [
+        "machine-learning",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1021/acs.jcim.9b00041",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30888812/",
+        "Europe PMC": "https://europepmc.org/article/MED/30888812"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1021/acs.jcim.9b00041",
+      "pmid": "30888812",
+      "paper_title": "Deep Learning and Random Forest Approach for Finding the Optimal Traditional Chinese Medicine Formula for Treatment of Alzheimer's Disease",
+      "authors": [
+        "Hsin-Yi Chen",
+        "Jian-Qiang Chen",
+        "Jun-Yan Li",
+        "Hung-Jin Huang",
+        "Xi Chen",
+        "Hao-Ying Zhang",
+        "Calvin Yu-Chian Chen"
+      ],
+      "first_author": "Hsin-Yi Chen",
+      "year": 2019,
+      "venue": "J Chem Inf Model",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "59",
+      "issue": "4",
+      "pages": "1605-1623",
+      "date": "2019.03.19",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2019-03-19"
+    },
+    {
+      "id": "paper-pmid-33631276",
+      "name": "Evaluating the Traditional Chinese Medicine (TCM) Officially Recommended in China for COVID-19 Using Ontology-Based Side-Effect Prediction Framework (OSPF) and Deep Learning",
+      "type": "resource",
+      "title_zh": "如何用结构化知识核查中医药研究中的风险信息",
+      "summary_zh": "研究回顾新冠疫情早期的中药方剂清单，对照知识库和神经网络给出的潜在副作用线索。",
+      "tags": [
+        "safety",
+        "kg"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2021.113957",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33631276/",
+        "Europe PMC": "https://europepmc.org/article/MED/33631276",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7899032/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.jep.2021.113957",
+      "pmid": "33631276",
+      "paper_title": "Evaluating the Traditional Chinese Medicine (TCM) Officially Recommended in China for COVID-19 Using Ontology-Based Side-Effect Prediction Framework (OSPF) and Deep Learning",
+      "authors": [
+        "Zeheng Wang",
+        "Liang Li",
+        "Miao Song",
+        "Jing Yan",
+        "Junjie Shi",
+        "Yuanzhe Yao"
+      ],
+      "first_author": "Zeheng Wang",
+      "year": 2021,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "272",
+      "article_number": "113957",
+      "date": "2021.02.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2021-02-22"
+    },
+    {
+      "id": "surv-pmid-38197310",
+      "name": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+      "type": "survey",
+      "title_zh": "从网络关系到模型解释的三类研究问题",
+      "summary_zh": "综述把中药网络药理学中的人工智能研究分为三类，讨论如何发现关系、定位网络中的对象和追踪联系。",
+      "tags": [
+        "survey",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/bib/bbad518",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38197310/",
+        "Europe PMC": "https://europepmc.org/article/MED/38197310",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10777171/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/bib/bbad518",
+      "pmid": "38197310",
+      "paper_title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+      "authors": [
+        "Peng Zhang",
+        "Dingfan Zhang",
+        "Wuai Zhou",
+        "Lan Wang",
+        "Boyang Wang",
+        "Tingyu Zhang",
+        "Shao Li"
+      ],
+      "first_author": "Peng Zhang",
+      "year": 2023,
+      "venue": "Brief Bioinform",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "25",
+      "issue": "1",
+      "article_number": "bbad518",
+      "date": "2023.11.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2024-01-09"
+    },
+    {
+      "id": "paper-pmid-37035723",
+      "name": "Development and validation of predictive model based on deep learning method for classification of dyslipidemia in Chinese medicine",
+      "type": "resource",
+      "title_zh": "血脂异常人群的中医证候分类研究",
+      "summary_zh": "作者将血脂异常人群的证候判断转为分类任务，在研究数据上比较 20 个模型。",
+      "tags": [
+        "clinical",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s13755-023-00215-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37035723/",
+        "Europe PMC": "https://europepmc.org/article/MED/37035723",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10079798/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1007/s13755-023-00215-0",
+      "pmid": "37035723",
+      "paper_title": "Development and validation of predictive model based on deep learning method for classification of dyslipidemia in Chinese medicine",
+      "authors": [
+        "Jinlei Liu",
+        "Wenchao Dan",
+        "Xudong Liu",
+        "Xiaoxue Zhong",
+        "Cheng Chen",
+        "Qingyong He",
+        "Jie Wang"
+      ],
+      "first_author": "Jinlei Liu",
+      "year": 2023,
+      "venue": "Health Inf Sci Syst",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "11",
+      "issue": "1",
+      "article_number": "21",
+      "date": "2023.04.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2023-04-06"
+    },
+    {
+      "id": "paper-pmid-35356545",
+      "name": "INPUT: An intelligent network pharmacology platform unique for traditional Chinese medicine",
+      "type": "resource",
+      "title_zh": "INPUT 平台怎样衔接中医药资料与分析报告",
+      "summary_zh": "INPUT 将经过整理的中医药数据与网络分析工具放在一个平台中，论文介绍数据来源和报告内容。",
+      "tags": [
+        "tool",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.csbj.2022.03.006",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35356545/",
+        "Europe PMC": "https://europepmc.org/article/MED/35356545",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8933636/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.csbj.2022.03.006",
+      "pmid": "35356545",
+      "paper_title": "INPUT: An intelligent network pharmacology platform unique for traditional Chinese medicine",
+      "authors": [
+        "Xianhai Li",
+        "Qiang Tang",
+        "Fanbo Meng",
+        "Pufeng Du",
+        "Wei Chen"
+      ],
+      "first_author": "Xianhai Li",
+      "year": 2022,
+      "venue": "Comput Struct Biotechnol J",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "20",
+      "pages": "1345-1351",
+      "date": "2022.03.16",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2022-03-16"
+    },
+    {
+      "id": "paper-pmid-15350620",
+      "name": "Knowledge modeling and acquisition of traditional Chinese herbal drugs and formulae from text",
+      "type": "resource",
+      "title_zh": "从半结构化文本提取方药知识的早期方法",
+      "summary_zh": "研究先定义药物和方剂的概念及关系，再从有固定格式的文本中抽取对应信息。",
+      "tags": [
+        "kg",
+        "nlp",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.artmed.2004.01.015",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/15350620/",
+        "Europe PMC": "https://europepmc.org/article/MED/15350620"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.artmed.2004.01.015",
+      "pmid": "15350620",
+      "paper_title": "Knowledge modeling and acquisition of traditional Chinese herbal drugs and formulae from text",
+      "authors": [
+        "Cungen Cao",
+        "Haitao Wang",
+        "Yuefei Sui"
+      ],
+      "first_author": "Cungen Cao",
+      "year": 2004,
+      "venue": "Artif Intell Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "32",
+      "issue": "1",
+      "pages": "3-13",
+      "date": "2004.09.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-23226834",
+      "name": "Integrating next-generation sequencing and traditional tongue diagnosis to determine tongue coating microbiome",
+      "type": "resource",
+      "title_zh": "舌苔观察与微生物研究的早期对照",
+      "summary_zh": "研究比较传统舌苔观察和微生物资料。阅读原文时请同时查阅同年刊出的勘误。",
+      "tags": [
+        "tongue",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/srep00936",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23226834/",
+        "Europe PMC": "https://europepmc.org/article/MED/23226834",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3515809/",
+        "更正": "https://doi.org/10.1038/srep01019"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1038/srep00936",
+      "pmid": "23226834",
+      "paper_title": "Integrating next-generation sequencing and traditional tongue diagnosis to determine tongue coating microbiome",
+      "authors": [
+        "Bai Jiang",
+        "Xujun Liang",
+        "Yang Chen",
+        "Tao Ma",
+        "Liyang Liu",
+        "Junfeng Li",
+        "Rui Jiang",
+        "Ting Chen",
+        "Xuegong Zhang",
+        "Shao Li"
+      ],
+      "first_author": "Bai Jiang",
+      "year": 2012,
+      "venue": "Sci Rep",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2",
+      "article_number": "936",
+      "date": "2012.12.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "correction_doi": "10.1038/srep01019",
+      "correction_date": "2012-12-14",
+      "first_publication_date": "2012-12-06"
+    },
+    {
+      "id": "paper-pmid-33834186",
+      "name": "Network-based modeling of herb combinations in traditional Chinese medicine",
+      "type": "resource",
+      "title_zh": "药对研究中网络关系怎样解释",
+      "summary_zh": "研究用中药组合相关的公开资料构建网络，讨论从不同层次解释药对联系的可能性。",
+      "tags": [
+        "herbal",
+        "kg"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/bib/bbab106",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33834186/",
+        "Europe PMC": "https://europepmc.org/article/MED/33834186",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8425426/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/bib/bbab106",
+      "pmid": "33834186",
+      "paper_title": "Network-based modeling of herb combinations in traditional Chinese medicine",
+      "authors": [
+        "Yinyin Wang",
+        "Hongbin Yang",
+        "Linxiao Chen",
+        "Mohieddin Jafari",
+        "Jing Tang"
+      ],
+      "first_author": "Yinyin Wang",
+      "year": 2021,
+      "venue": "Brief Bioinform",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "22",
+      "issue": "5",
+      "article_number": "bbab106",
+      "date": "2021.04.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2021-04-08"
+    },
+    {
+      "id": "surv-pmid-37245871",
+      "name": "Network pharmacology approaches for research of Traditional Chinese Medicines",
+      "type": "survey",
+      "title_zh": "中医药网络药理学研究如何选择证据",
+      "summary_zh": "综述按研究问题整理网络药理学在中医药安全性、有效性和机制研究中的用途。",
+      "tags": [
+        "survey",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/s1875-5364(23)60429-7",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37245871/",
+        "Europe PMC": "https://europepmc.org/article/MED/37245871"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/s1875-5364(23)60429-7",
+      "pmid": "37245871",
+      "paper_title": "Network pharmacology approaches for research of Traditional Chinese Medicines",
+      "authors": [
+        "Xiang Li",
+        "Ziqi Liu",
+        "Jie Liao",
+        "Qian Chen",
+        "Xiaoyan Lu",
+        "Xiaohui Fan"
+      ],
+      "first_author": "Xiang Li",
+      "year": 2023,
+      "venue": "Chin J Nat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "21",
+      "issue": "5",
+      "pages": "323-332",
+      "date": "2023.05.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+    },
+    {
+      "id": "paper-pmid-38694562",
+      "name": "Model informed precision medicine of Chinese herbal medicines formulas-A multi-scale mechanistic intelligent model",
+      "type": "resource",
+      "title_zh": "中药复方研究的多尺度模型",
+      "summary_zh": "文章讨论如何把证候、疾病和分子层面的信息组织在同一个复方研究模型中。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jpha.2023.12.004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38694562/",
+        "Europe PMC": "https://europepmc.org/article/MED/38694562",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11061219/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.jpha.2023.12.004",
+      "pmid": "38694562",
+      "paper_title": "Model informed precision medicine of Chinese herbal medicines formulas-A multi-scale mechanistic intelligent model",
+      "authors": [
+        "Yuanyuan Qian",
+        "Xiting Wang",
+        "Lulu Cai",
+        "Jiangxue Han",
+        "Zhu Huang",
+        "Yahui Lou",
+        "Bingyue Zhang",
+        "Yanjie Wang",
+        "Xiaoning Sun",
+        "Yan Zhang",
+        "Aisong Zhu"
+      ],
+      "first_author": "Yuanyuan Qian",
+      "year": 2024,
+      "venue": "J Pharm Anal",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "14",
+      "issue": "4",
+      "article_number": "100914",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2023-12-09"
+    },
+    {
+      "id": "paper-pmid-24064232",
+      "name": "Deciphering the combination principles of Traditional Chinese Medicine from a systems pharmacology perspective based on Ma-huang Decoction",
+      "type": "resource",
+      "title_zh": "系统药理学怎样描述复方配伍",
+      "summary_zh": "作者通过一项复方案例，讨论如何用多层网络描述传统配伍理论中的关系。",
+      "tags": [
+        "herbal",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2013.09.018",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24064232/",
+        "Europe PMC": "https://europepmc.org/article/MED/24064232"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.jep.2013.09.018",
+      "pmid": "24064232",
+      "paper_title": "Deciphering the combination principles of Traditional Chinese Medicine from a systems pharmacology perspective based on Ma-huang Decoction",
+      "authors": [
+        "Yao Yao",
+        "Xiaodong Zhang",
+        "Zhenzhong Wang",
+        "Chunli Zheng",
+        "Peng Li",
+        "Chao Huang",
+        "Weiyang Tao",
+        "Wei Xiao",
+        "Yonghua Wang",
+        "Luqi Huang",
+        "Ling Yang"
+      ],
+      "first_author": "Yao Yao",
+      "year": 2013,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "150",
+      "issue": "2",
+      "pages": "619-638",
+      "date": "2013.09.21",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2013-09-21"
+    },
+    {
+      "id": "surv-pmid-19683045",
+      "name": "Quality and safety of Chinese herbal medicines guided by a systems biology perspective",
+      "type": "survey",
+      "title_zh": "从药典版本看中药质量与安全研究",
+      "summary_zh": "这篇综述以 2005 年版《中国药典》为背景，讨论中药质量标准和安全资料的解读。",
+      "tags": [
+        "survey",
+        "herbal",
+        "safety"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2009.07.040",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19683045/",
+        "Europe PMC": "https://europepmc.org/article/MED/19683045"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1016/j.jep.2009.07.040",
+      "pmid": "19683045",
+      "paper_title": "Quality and safety of Chinese herbal medicines guided by a systems biology perspective",
+      "authors": [
+        "Jiangshan Wang",
+        "Rob van der Heijden",
+        "Shannon Spruit",
+        "Thomas Hankermeier",
+        "Kelvin Chan",
+        "Jan van der Greef",
+        "Guowang Xu",
+        "Mei Wang"
+      ],
+      "first_author": "Jiangshan Wang",
+      "year": 2009,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "126",
+      "issue": "1",
+      "pages": "31-41",
+      "date": "2009.08.13",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2009-08-13"
+    },
+    {
+      "id": "paper-pmid-26879404",
+      "name": "BATMAN-TCM: a Bioinformatics Analysis Tool for Molecular mechANism of Traditional Chinese Medicine",
+      "type": "resource",
+      "title_zh": "BATMAN-TCM 初版怎样组织中药成分与靶点资料",
+      "summary_zh": "2016 年论文介绍 BATMAN-TCM 初版如何汇集成分、靶点和功能资料，并展示预测关系。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/srep21146",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26879404/",
+        "Europe PMC": "https://europepmc.org/article/MED/26879404",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4754750/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1038/srep21146",
+      "pmid": "26879404",
+      "paper_title": "BATMAN-TCM: a Bioinformatics Analysis Tool for Molecular mechANism of Traditional Chinese Medicine",
+      "authors": [
+        "Zhongyang Liu",
+        "Feifei Guo",
+        "Yong Wang",
+        "Chun Li",
+        "Xinlei Zhang",
+        "Honglei Li",
+        "Lihong Diao",
+        "Lihong Diao",
+        "Jiangyong Gu",
+        "Wei Wang",
+        "Dong Li",
+        "Fuchu He"
+      ],
+      "first_author": "Zhongyang Liu",
+      "year": 2016,
+      "venue": "Sci Rep",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "6",
+      "article_number": "21146",
+      "date": "2016.02.16",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2016-02-16"
+    },
+    {
+      "id": "paper-pmid-29106634",
+      "name": "TCMID 2.0: a comprehensive resource for TCM",
+      "type": "resource",
+      "title_zh": "TCMID 2.0 的规模和新增资料",
+      "summary_zh": "TCMID 2.0 在早期版本上增加 18,203 条成分记录，同时扩充方剂、靶点和疾病资料。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/nar/gkx1028",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29106634/",
+        "Europe PMC": "https://europepmc.org/article/MED/29106634",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/nar/gkx1028",
+      "pmid": "29106634",
+      "paper_title": "TCMID 2.0: a comprehensive resource for TCM",
+      "authors": [
+        "Lin Huang",
+        "Duoli Xie",
+        "Yiran Yu",
+        "Huanlong Liu",
+        "Yan Shi",
+        "Tieliu Shi",
+        "Chengping Wen"
+      ],
+      "first_author": "Lin Huang",
+      "year": 2018,
+      "venue": "Nucleic Acids Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "46",
+      "issue": "D1",
+      "pages": "D1117-D1120",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2017-11-02"
+    },
+    {
+      "id": "paper-pmid-36719094",
+      "name": "Exploring pharmacological active ingredients of traditional Chinese medicine by pharmacotranscriptomic map in ITCM",
+      "type": "resource",
+      "title_zh": "ITCM 如何把方药与转录组文献关联起来",
+      "summary_zh": "ITCM 用统一入口整理中药成分、转录组研究与文献线索，论文介绍了平台的数据组织方式。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/bib/bbad027",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36719094/",
+        "Europe PMC": "https://europepmc.org/article/MED/36719094"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/bib/bbad027",
+      "pmid": "36719094",
+      "paper_title": "Exploring pharmacological active ingredients of traditional Chinese medicine by pharmacotranscriptomic map in ITCM",
+      "authors": [
+        "Saisai Tian",
+        "Jinbo Zhang",
+        "Shunling Yuan",
+        "Qun Wang",
+        "Chao Lv",
+        "Jinxing Wang",
+        "Jiansong Fang",
+        "Lu Fu",
+        "Jian Yang",
+        "Xianpeng Zu",
+        "Jing Zhao",
+        "Weidong Zhang"
+      ],
+      "first_author": "Saisai Tian",
+      "year": 2023,
+      "venue": "Brief Bioinform",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "24",
+      "issue": "2",
+      "article_number": "bbad027",
+      "date": "2023.01.31",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "first_publication_date": "2023-01-31"
+    },
+    {
+      "id": "paper-pmid-37486750",
+      "name": "DCABM-TCM: A Database of Constituents Absorbed into the Blood and Metabolites of Traditional Chinese Medicine",
+      "type": "resource",
+      "title_zh": "DCABM-TCM 如何记录入血成分的文献依据",
+      "summary_zh": "团队从文献中整理中药入血成分，论文报告 1,816 条带化学结构的成分记录。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1021/acs.jcim.3c00365",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37486750/",
+        "Europe PMC": "https://europepmc.org/article/MED/37486750",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10428213/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1021/acs.jcim.3c00365",
+      "pmid": "37486750",
+      "paper_title": "DCABM-TCM: A Database of Constituents Absorbed into the Blood and Metabolites of Traditional Chinese Medicine",
+      "authors": [
+        "Xinyue Liu",
+        "Jinying Liu",
+        "Bangze Fu",
+        "Ruzhen Chen",
+        "Jianzhou Jiang",
+        "He Chen",
+        "Runa Li",
+        "Lin Xing",
+        "Liying Yuan",
+        "Xuetai Chen",
+        "Jing Zhang",
+        "Honglei Li",
+        "Shuzhen Guo",
+        "Feifei Guo",
+        "Jiachen Guo",
+        "Yuan Liu",
+        "Yaning Qi",
+        "Biyue Yu",
+        "Feng Xu",
+        "Dong Li",
+        "Zhongyang Liu"
+      ],
+      "first_author": "Xinyue Liu",
+      "year": 2023,
+      "venue": "J Chem Inf Model",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "63",
+      "issue": "15",
+      "pages": "4948-4959",
+      "date": "2023.07.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2023-07-24"
+    },
+    {
+      "id": "paper-pmid-37897343",
+      "name": "CMAUP database update 2024: extended functional and association information of useful plants for biomedical research",
+      "type": "resource",
+      "title_zh": "CMAUP 2024 版如何连接植物和临床研究",
+      "summary_zh": "新版把植物来源和用途信息与更多研究资料联系起来，其中涉及 185 种植物和 691 项临床试验。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/nar/gkad921",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37897343/",
+        "Europe PMC": "https://europepmc.org/article/MED/37897343",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767869/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/nar/gkad921",
+      "pmid": "37897343",
+      "paper_title": "CMAUP database update 2024: extended functional and association information of useful plants for biomedical research",
+      "authors": [
+        "Dongyue Hou",
+        "Hanbo Lin",
+        "Yuhan Feng",
+        "Kaicheng Zhou",
+        "Xingxiu Li",
+        "Yuan Yang",
+        "Shuaiqi Wang",
+        "Xue Yang",
+        "Jiayu Wang",
+        "Hui Zhao",
+        "Xuyao Zhang",
+        "Jiajun Fan",
+        "SongLin Lu",
+        "Dan Wang",
+        "Lyuhan Zhu",
+        "Dianwen Ju",
+        "Yu Zong Chen",
+        "Xian Zeng"
+      ],
+      "first_author": "Dongyue Hou",
+      "year": 2024,
+      "venue": "Nucleic Acids Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "52",
+      "issue": "D1",
+      "pages": "D1508-D1518",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2023-10-28"
+    },
+    {
+      "id": "paper-pmid-36539203",
+      "name": "A benchmark for automatic medical consultation system: frameworks, tasks and datasets",
+      "type": "resource",
+      "title_zh": "IMCS-21 怎样把一场儿科咨询拆成多个任务",
+      "summary_zh": "研究把中文儿科咨询整理成多层标注的对话，构建五项任务来评估自动问诊系统。",
+      "tags": [
+        "benchmark",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/bioinformatics/btac817",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36539203/",
+        "Europe PMC": "https://europepmc.org/article/MED/36539203",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9848052/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/bioinformatics/btac817",
+      "pmid": "36539203",
+      "paper_title": "A benchmark for automatic medical consultation system: frameworks, tasks and datasets",
+      "authors": [
+        "Wei Chen",
+        "Zhiwei Li",
+        "Hongyi Fang",
+        "Qianyuan Yao",
+        "Cheng Zhong",
+        "Jianye Hao",
+        "Qi Zhang",
+        "Xuanjing Huang",
+        "Jiajie Peng",
+        "Zhongyu Wei"
+      ],
+      "first_author": "Wei Chen",
+      "year": 2023,
+      "venue": "Bioinformatics",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "39",
+      "issue": "1",
+      "article_number": "btac817",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2022-12-20"
+    },
+    {
+      "id": "paper-pmid-30961607",
+      "name": "Applying deep matching networks to Chinese medical question answering: a study and a dataset",
+      "type": "resource",
+      "title_zh": "webMedQA 中文医疗问答匹配实验",
+      "summary_zh": "研究比较问题与候选回答的匹配方法，考察中文分词和字符表示对医疗术语识别的影响。",
+      "tags": [
+        "benchmark",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12911-019-0761-8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30961607/",
+        "Europe PMC": "https://europepmc.org/article/MED/30961607",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6454599/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1186/s12911-019-0761-8",
+      "pmid": "30961607",
+      "paper_title": "Applying deep matching networks to Chinese medical question answering: a study and a dataset",
+      "authors": [
+        "Junqing He",
+        "Mingming Fu",
+        "Manshu Tu"
+      ],
+      "first_author": "Junqing He",
+      "year": 2019,
+      "venue": "BMC Med Inform Decis Mak",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "19",
+      "issue": "Suppl 2",
+      "article_number": "52",
+      "date": "2019.04.09",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2019-04-09"
+    },
+    {
+      "id": "paper-pmid-41373314",
+      "name": "MetaAcuPoint: MetaHuman-Generated Synthetic Data for Hand Acupoint Localization",
+      "type": "resource",
+      "title_zh": "MetaAcuPoint 如何生成手部穴位定位测试图",
+      "summary_zh": "论文使用虚拟人体构建 900 张手部图像，提供五个穴位的定位信息，用来研究自动定位。",
+      "tags": [
+        "acupuncture",
+        "imaging",
+        "benchmark"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/healthcare13233093",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41373314/",
+        "Europe PMC": "https://europepmc.org/article/MED/41373314",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12691809/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3390/healthcare13233093",
+      "pmid": "41373314",
+      "paper_title": "MetaAcuPoint: MetaHuman-Generated Synthetic Data for Hand Acupoint Localization",
+      "authors": [
+        "Kasunika Guruge",
+        "Prathiksha Padmanabha",
+        "H M K K M B Herath",
+        "Nuwan Madusanka",
+        "Hi-Joon Park",
+        "Chang-Su Na",
+        "Myunggi Yi",
+        "Byeong-Il Lee"
+      ],
+      "first_author": "Kasunika Guruge",
+      "year": 2025,
+      "venue": "Healthcare (Basel)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "issue": "23",
+      "article_number": "3093",
+      "date": "2025.11.27",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2025-11-27"
+    },
+    {
+      "id": "paper-pmid-41495061",
+      "name": "A Serum and Urine Metabolomics Dataset of TCM Syndromes in Cholelithiasis",
+      "type": "resource",
+      "title_zh": "胆石症证候研究的血清与尿液代谢数据",
+      "summary_zh": "论文描述 91 名参与者的样本资料，包括 33 名健康对照和两个证候组的 30 名、28 名患者。",
+      "tags": [
+        "database",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41597-025-06537-w",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41495061/",
+        "Europe PMC": "https://europepmc.org/article/MED/41495061",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12890932/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1038/s41597-025-06537-w",
+      "pmid": "41495061",
+      "paper_title": "A Serum and Urine Metabolomics Dataset of TCM Syndromes in Cholelithiasis",
+      "authors": [
+        "Anliang Huang",
+        "Jifeng Liu",
+        "Yunshu Zhang",
+        "Saiyu Shi",
+        "Yifeng Hao",
+        "Dong Shang",
+        "Qingkai Zhang",
+        "Shurong Ma",
+        "Peiyuan Yin"
+      ],
+      "first_author": "Anliang Huang",
+      "year": 2026,
+      "venue": "Sci Data",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "issue": "1",
+      "article_number": "219",
+      "date": "2026.01.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2026-01-06"
+    },
+    {
+      "id": "paper-pmid-41786750",
+      "name": "An in-depth transcriptomic atlas deciphering traditional Chinese medicine mechanisms and disease associations",
+      "type": "resource",
+      "title_zh": "中药转录组图谱怎样汇集多项研究",
+      "summary_zh": "团队将 362 份表达谱统一整理，论文说明其涉及 27 种中药和 137 种来源成分。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41597-026-06988-9",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41786750/",
+        "Europe PMC": "https://europepmc.org/article/MED/41786750",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13083922/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1038/s41597-026-06988-9",
+      "pmid": "41786750",
+      "paper_title": "An in-depth transcriptomic atlas deciphering traditional Chinese medicine mechanisms and disease associations",
+      "authors": [
+        "Hongying Zhao",
+        "Peiqi Ben",
+        "Zhimiao Liu",
+        "Marui Guan",
+        "Lin Lin",
+        "Dongchen Han",
+        "Jincheng Guo",
+        "Li Wang"
+      ],
+      "first_author": "Hongying Zhao",
+      "year": 2026,
+      "venue": "Sci Data",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "13",
+      "issue": "1",
+      "article_number": "608",
+      "date": "2026.03.05",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2026-03-05"
+    },
+    {
+      "id": "paper-pmid-42984981",
+      "name": "TongueBench: performance of prompt-engineered large multimodal models in Traditional Chinese Medicine tongue diagnosis",
+      "type": "resource",
+      "title_zh": "TongueBench 如何比较九个多模态模型的舌像判断",
+      "summary_zh": "研究用 2,694 张舌照和 22 个专家复核标签，比较九个多模态模型在三种提示方式下的表现。",
+      "tags": [
+        "tongue",
+        "benchmark",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/frai.2026.1943004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42984981/",
+        "Europe PMC": "https://europepmc.org/article/MED/42984981",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731349/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.3389/frai.2026.1943004",
+      "pmid": "42984981",
+      "paper_title": "TongueBench: performance of prompt-engineered large multimodal models in Traditional Chinese Medicine tongue diagnosis",
+      "authors": [
+        "Yihan Meng",
+        "Nuan Cui",
+        "Jingxin Yao",
+        "Shufeng Kong",
+        "Pei Liu",
+        "Zengbo Zhang",
+        "Hao Liang"
+      ],
+      "first_author": "Yihan Meng",
+      "year": 2026,
+      "venue": "Front Artif Intell",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "9",
+      "article_number": "1943004",
+      "date": "2026.10.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2026-10-21"
+    },
+    {
+      "id": "paper-pmid-41243954",
+      "name": "NPASS database update 2026: comprehensive quantitative composition, bioactivity, and ADME-Tox data of natural products for biomedical research",
+      "type": "resource",
+      "title_zh": "NPASS 2026 版新增了哪些天然产物资料",
+      "summary_zh": "2026 版扩展了天然产物的物种来源和定量组成信息，读者可按版本追溯来源记录。",
+      "tags": [
+        "database",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/nar/gkaf1196",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41243954/",
+        "Europe PMC": "https://europepmc.org/article/MED/41243954",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807772/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/nar/gkaf1196",
+      "pmid": "41243954",
+      "paper_title": "NPASS database update 2026: comprehensive quantitative composition, bioactivity, and ADME-Tox data of natural products for biomedical research",
+      "authors": [
+        "Hanbo Lin",
+        "Dongyue Hou",
+        "Xianhan Jiang",
+        "Ruining Yin",
+        "Shuntao Yu",
+        "Songlin Lu",
+        "Shanshan Wang",
+        "Dianwen Ju",
+        "Hui Zhao",
+        "Yuzong Chen",
+        "Xian Zeng"
+      ],
+      "first_author": "Hanbo Lin",
+      "year": 2026,
+      "venue": "Nucleic Acids Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "54",
+      "issue": "D1",
+      "pages": "D1519-D1527",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2025-11-17"
+    },
+    {
+      "id": "paper-pmid-41987665",
+      "name": "TCMToxDB: a comprehensive database for the toxicological analysis of traditional Chinese medicines",
+      "type": "resource",
+      "title_zh": "TCMToxDB 如何区分方剂、药材和成分的安全资料",
+      "summary_zh": "TCMToxDB 将方剂、单味药和成分分层收录，便于核对毒理研究指向的对象及文献出处。",
+      "tags": [
+        "database",
+        "herbal",
+        "safety"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/database/baag019",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41987665/",
+        "Europe PMC": "https://europepmc.org/article/MED/41987665",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13083690/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/database/baag019",
+      "pmid": "41987665",
+      "paper_title": "TCMToxDB: a comprehensive database for the toxicological analysis of traditional Chinese medicines",
+      "authors": [
+        "Yongzheng Zhu",
+        "Laihao Fang",
+        "Yunbo Miao",
+        "Longfei Ma",
+        "Rong Sun",
+        "Yimin Mao",
+        "Wei Guo",
+        "Jun Wang",
+        "Guoxian Yu"
+      ],
+      "first_author": "Yongzheng Zhu",
+      "year": 2026,
+      "venue": "Database (Oxford)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "2026",
+      "article_number": "baag019",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2026-04-16",
+      "date": "2026.04.16"
+    },
+    {
+      "id": "paper-pmid-21097881",
+      "name": "HIT: linking herbal active ingredients to targets",
+      "type": "resource",
+      "title_zh": "HIT 初版怎样整理中药成分的文献靶点",
+      "summary_zh": "HIT 初版从文献整理中药成分和蛋白靶点之间的关系，并记录证据来源。",
+      "tags": [
+        "database",
+        "herbal",
+        "history"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/nar/gkq1165",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/21097881/",
+        "Europe PMC": "https://europepmc.org/article/MED/21097881",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3013727/"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "doi": "10.1093/nar/gkq1165",
+      "pmid": "21097881",
+      "paper_title": "HIT: linking herbal active ingredients to targets",
+      "authors": [
+        "Hao Ye",
+        "Li Ye",
+        "Hong Kang",
+        "Duanfeng Zhang",
+        "Lin Tao",
+        "Kailin Tang",
+        "Xueping Liu",
+        "Ruixin Zhu",
+        "Qi Liu",
+        "Y Z Chen",
+        "Yixue Li",
+        "Zhiwei Cao"
+      ],
+      "first_author": "Hao Ye",
+      "year": 2011,
+      "venue": "Nucleic Acids Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "volume": "39",
+      "issue": "Database issue",
+      "pages": "D1055-9",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Dataset, code and platform terms must be checked separately.",
+      "first_publication_date": "2010-11-21"
+    },
+    {
+      "id": "paper-ptm-2018",
+      "name": "A Topic Modeling Approach for Traditional Chinese Medicine Prescriptions",
+      "type": "resource",
+      "title_zh": "用主题模型描述中医处方中的症状和药物",
+      "summary_zh": "PTM 用主题模型表示症状和用药的组合。论文可与作者提供的编号数据及预处理说明对照。",
+      "tags": [
+        "prescription",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/tkde.2017.2787158",
+        "代码": "https://github.com/yao8839836/PTM"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "year": 2018,
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "authors": [
+        "Liang Yao",
+        "Yin Zhang",
+        "Baogang Wei",
+        "Wenjin Zhang",
+        "Zhe Jin"
+      ],
+      "first_author": "Liang Yao",
+      "paper_title": "A Topic Modeling Approach for Traditional Chinese Medicine Prescriptions",
+      "doi": "10.1109/tkde.2017.2787158",
+      "volume": "30",
+      "issue": "6",
+      "year_basis": "按期刊卷期年记录。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "The authors restrict dataset use to research and prohibit commercial use. Consult the project terms.",
+      "pages": "1007-1021"
+    },
+    {
+      "id": "paper-cmedqa-2017",
+      "name": "Chinese Medical Question Answer Matching Using End-to-End Character-Level Multi-Scale CNNs",
+      "type": "resource",
+      "title_zh": "cMedQA 的中文医疗问答匹配基线",
+      "summary_zh": "研究把中文问题与候选回答编码为字符序列，用多尺度卷积网络进行匹配。",
+      "tags": [
+        "benchmark",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/app7080767",
+        "代码": "https://github.com/zhangsheng93/cMedQA"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "year": 2017,
+      "venue": "Applied Sciences",
+      "authors": [
+        "Sheng Zhang",
+        "Xin Zhang",
+        "Hui Wang",
+        "Jiajun Cheng",
+        "Pei Li",
+        "Zhaoyun Ding"
+      ],
+      "first_author": "Sheng Zhang",
+      "paper_title": "Chinese Medical Question Answer Matching Using End-to-End Character-Level Multi-Scale CNNs",
+      "doi": "10.3390/app7080767",
+      "volume": "7",
+      "issue": "8",
+      "year_basis": "按期刊卷期年记录。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public metadata and links only. Verify article, repository and data permissions separately.",
+      "article_number": "767",
+      "first_publication_date": "2017-07-28",
+      "date": "2017.07.28"
+    },
+    {
+      "id": "paper-vietmedkg-2025",
+      "name": "VietMedKG: Knowledge Graph and Benchmark for Traditional Vietnamese Medicine",
+      "type": "resource",
+      "title_zh": "VietMedKG 如何把中医知识图谱用于越南传统医学问答",
+      "summary_zh": "研究说明如何翻译和筛选已有中医知识图谱资料，区分共享内容和越南传统医学特有概念，并构建问答评测。",
+      "tags": [
+        "kg",
+        "benchmark"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1145/3744740",
+        "代码": "https://github.com/HySonLab/VietMedKG",
+        "预印本": "https://doi.org/10.1101/2024.08.07.606195"
+      },
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "year": 2025,
+      "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+      "authors": [
+        "Tam Trinh",
+        "Anh Dao",
+        "Thi Hong Nhung Hy",
+        "Truong Son Hy"
+      ],
+      "first_author": "Tam Trinh",
+      "paper_title": "VietMedKG: Knowledge Graph and Benchmark for Traditional Vietnamese Medicine",
+      "doi": "10.1145/3744740",
+      "volume": "24",
+      "issue": "7",
+      "year_basis": "按期刊卷期年记录。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public metadata and links only. Verify article, repository and data permissions separately.",
+      "pages": "1-17",
+      "first_publication_date": "2025-07-23",
+      "date": "2025.07.23"
     }
   ]
 }

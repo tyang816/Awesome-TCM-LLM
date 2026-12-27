@@ -2,9 +2,9 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 236 篇，按年份排列。
+共 242 篇，按年份排列。
 
-[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
@@ -199,7 +199,7 @@
 <a name="catalog-year-2024"></a>
 
 <details>
-<summary>2024 · 14</summary>
+<summary>2024 · 15</summary>
 
 - [*Int J Gen Med*] **中医机器学习研究的文献计量回顾** 作者分析 474 份文献，追踪 2000 至 2023 年的发文变化。适合了解领域演变和研究分布，发文数量不能用来比较模型表现。 [[DOI](https://doi.org/10.2147/ijgm.s495663)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39588057/)] [[Europe PMC](https://europepmc.org/article/MED/39588057)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11586268/)]
 - [*Chemical Science*] **AI empowering traditional Chinese medicine?** Zhilin Song、Guanxing Chen、Calvin Yu‐Chian Chen 等于 2024.10.23 发表在 Chemical Science 的中医药综述论文（开放获取），围绕“AI empowering traditional Chinese medicine?”展开系统研究与分析。 [Peking University，Sun Yat-sen University，Asia University，China Medical University Hospital] [[DOI](https://doi.org/10.1039/d4sc04107k)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39355231/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440359/)] [[PDF](https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc04107k)]
@@ -207,6 +207,7 @@
 - [*Engineering*] **系统论框架下整合人工智能与中医药整体物质基础研究（框架综述）** 曾敬其、贾晓斌通讯。发表于 Engineering 2024 年 40 卷第 9 期的框架性综述，提出用系统功能解码模型（SFDM）把人工智能接到中医药整体物质基础研究，整理自上而下五个维度与自下而上的要素—结构—功能路径，并展望“组分-证候”端到端模型与口服制剂 IVIVC 机理模型。这不是系统评价，两种技术方案在本文中没有实现和定量评测。 [中国药科大学中药学院，中国药科大学天然药物活性组分与药效国家重点实验室] [[DOI](https://doi.org/10.1016/j.eng.2024.04.009)] [[论文](https://www.engineering.org.cn/engi/CN/10.1016/j.eng.2024.04.009)]
 - [*Zhongguo Zhen Jiu*] **中英文数据库中的针灸人工智能研究趋势** 检索中国知网、万方、维普、PubMed 和 Web of Science，截止 2023 年 9 月 17 日。可与只收录英文文献的分析比较检索范围。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39111799/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20231128-k0007)] [[Europe PMC](https://europepmc.org/article/MED/39111799)]
 - [*Zhongguo Zhong Yao Za Zhi*] **生成式 AI 如何整理中药生产和供应链文件** 批生产记录、质检单和供应商文件常采用不同格式。文章梳理了从这些文件提取字段、按含义检索和辅助撰写报告的场景，给出的是设计设想。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20240402.301)] [[Europe PMC](https://europepmc.org/article/MED/39099369)] [[期目](https://www.tcmjc.com/zgzy/issue/49/14)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39099369/)]
+- [*Am J Chin Med*] **计算机视觉和语言处理如何用于中医研究** 文章从图像和文本两类资料出发，介绍机器学习与深度学习在中医研究中的用途。 [[DOI](https://doi.org/10.1142/s0192415x24500265)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38715181/)] [[Europe PMC](https://europepmc.org/article/MED/38715181)]
 - [*Front Pharmacol*] **人工智能与中医药产业现代化综述** 从产业应用角度整理人工智能方法及局限。可用来定位中药产业链相关的研究问题，再核对原论文中的数据来源和评价方式。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38464717/)] [[DOI](https://doi.org/10.3389/fphar.2024.1181183)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10921893/)] [[Europe PMC](https://europepmc.org/article/MED/38464717)]
 - [*中草药*] **萧文科 et al. 2024: 中医药大语言模型的关键技术与构建策略** 专论梳理中医药大模型的数据存储与处理、RAG、MoE、RLHF、知识蒸馏及训练评测方法，并提出面向中医药数据特点的构建策略与应用场景。 [成都中医药大学] [[DOI](https://doi.org/10.7501/j.issn.0253-2670.2024.17.001)] [[论文](http://www.tiprpress.com/zcy/article/pdf/20241701)]
 - [*计算机工程与应用*] **苏尤丽 et al. 2024: 人工智能在中医诊疗领域的研究综述** 中文综述：专家系统→机器学习→深度学习三阶段中医 AI 诊疗发展与挑战 [[DOI](https://doi.org/10.3778/j.issn.1002-8331.2312-0400)]
@@ -221,8 +222,11 @@
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 4</summary>
+<summary>2023 · 7</summary>
 
+- [*Brief Bioinform*] **从网络关系到模型解释的三类研究问题** 综述把中药网络药理学中的人工智能研究分为三类，讨论如何发现关系、定位网络中的对象和追踪联系。 [[DOI](https://doi.org/10.1093/bib/bbad518)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38197310/)] [[Europe PMC](https://europepmc.org/article/MED/38197310)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10777171/)]
+- [*Am J Chin Med*] **中医人工智能研究的应用与评价** 综述从临床资料如何量化入手，梳理人工智能在中医药领域的主要应用和标准化难题。 [[DOI](https://doi.org/10.1142/s0192415x23500490)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37417927/)] [[Europe PMC](https://europepmc.org/article/MED/37417927)]
+- [*Chin J Nat Med*] **中医药网络药理学研究如何选择证据** 综述按研究问题整理网络药理学在中医药安全性、有效性和机制研究中的用途。 [[DOI](https://doi.org/10.1016/s1875-5364(23)60429-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37245871/)] [[Europe PMC](https://europepmc.org/article/MED/37245871)]
 - [*Chinese Medicine*] **中医药与天然产物中的机器学习：现状与展望** Ma、Liu、Li 共同第一，Li 与 Wang 通讯。这是发表于 Chinese Medicine 的叙述性综述，回顾中医药与天然产物研究中的机器学习，介绍团队的冠心病证素模型，并提出把机器学习、中医理论和计算生物学结合起来的展望。不是系统评价，表中准确率来自被引文献。未见新代码或新数据。许可为 CC BY 4.0。 [中国中医科学院广安门医院，天津中医药大学] [[DOI](https://doi.org/10.1186/s13020-023-00741-9)] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-023-00741-9)]
 - [*Annals of Translational Medicine*] **中医四诊人工智能研究现状与趋势的科学计量研究** Tian、Hongwu Wang 通讯等。发表于 Annals of Translational Medicine 2023 年 11 卷第 3 期的科学计量研究，用 Web of Science、VOSviewer 和 CiteSpace 分析中医四诊人工智能文献。正文写 2007–2022 年 136 篇有效研究，不是系统评价，也没有 PRISMA。 [天津中医药大学健康科学与工程学院，华北理工大学中医学院，南京中医药大学研究生院，南京中医药大学附属医院高血压研究所] [[DOI](https://doi.org/10.21037/atm-22-6431)] [[论文](https://atm.amegroups.org/article/view/109099)]
 - [*Digit Health*] **从校色到辨证的舌像 AI 方法综述** 按颜色校正、检测和分割等环节回顾舌像分析，帮助读者区分图像预处理的改进和后续任务的表现。 [[DOI](https://doi.org/10.1177/20552076231191044)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37559828/)] [[Europe PMC](https://europepmc.org/article/MED/37559828)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10408356/)]
@@ -246,11 +250,12 @@
 <a name="catalog-year-2021"></a>
 
 <details>
-<summary>2021 · 6</summary>
+<summary>2021 · 7</summary>
 
 - [*Frontiers in Pharmacology*] **人工智能、深度学习与云计算用于中西医诊治类风湿关节炎** Wang、Hou 共同第一，Zhang 与 Wang 通讯。这是发表于 Frontiers in Pharmacology 的叙述性综述，讨论人工智能、深度学习和云计算在传统医学与西医诊治类风湿关节炎中的应用设想，并给出概念模型。不是系统评价，也不是已实现的诊疗系统。未见新代码或新数据。许可为 CC BY。 [成都中医药大学民族医药学院，成都中医药大学药学院，成都市第二人民医院，西南特色中药资源国家重点实验室，成都中医药大学中医药创新研究院] [[DOI](https://doi.org/10.3389/fphar.2021.765435)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.765435/full)]
 - [*Med Rev (2021)*] **数字舌照分析的颜色、形态与纹理方法** 综述将舌色、形态和纹理等特征放在图像处理流程里讨论。适合先了解常用特征的来源，再阅读具体分类模型。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37724302/)] [[DOI](https://doi.org/10.1515/mr-2021-0018)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10388765/)] [[Europe PMC](https://europepmc.org/article/MED/37724302)]
 - [*Acta Pharmaceutica Sinica B*] **Traditional Chinese medicine in COVID-19** Ming Lyu、Guanwei Fan、Guangxu Xiao、Taiyi Wang、Dong Wu Xu、Jie Gao等 等于 2021.09.19 发表在 Acta Pharmaceutica Sinica B 的中医药综述论文，围绕“Traditional Chinese medicine in COVID-19”展开系统研究与分析。 [Tianjin University of Traditional Chinese Medicine，China Academy of Chinese Medical Sciences，Institute of Chinese Materia Medica，First Teaching Hospital of Tianjin University of Traditional Chinese Medicine，University of Oxford] [[DOI](https://doi.org/10.1016/j.apsb.2021.09.008)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34567957/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8450055/)]
+- [*Am J Chin Med*] **中医诊疗中哪些信息可以数字化** 综述从四诊仪器采集的数据谈起，梳理人工智能在中医诊断和治疗研究中的用途。 [[DOI](https://doi.org/10.1142/s0192415x21500622)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34247564/)] [[Europe PMC](https://europepmc.org/article/MED/34247564)]
 - [*Evid Based Complement Alternat Med*] **从专家系统到神经网络的中医辨证方法综述** 综述比较专家系统、神经网络、数据挖掘及多变量分析在中医辨证中的应用，可用于追溯早期方法。 [[DOI](https://doi.org/10.1155/2021/6654545)] [[Europe PMC](https://europepmc.org/article/MED/33763146)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33763146/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7963904/)]
 - [*Evid Based Complement Alternat Med*] **中医辅助诊断的人工智能方法回顾** 文章回顾人工智能在中医辅助诊断中的应用与当时的技术瓶颈，适合与后来的多模态研究对读。 [[DOI](https://doi.org/10.1155/2021/6656053)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33763147/)] [[Europe PMC](https://europepmc.org/article/MED/33763147)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7955861/)]
 - [*Computers in Biology and Medicine*] **Zhang et al. 2021: 计算中医诊断文献综述** 计算化中医诊断的文献综述（症状采集、辨证建模与系统） [澳门大学] [[DOI](https://doi.org/10.1016/j.compbiomed.2021.104358)]
@@ -358,6 +363,15 @@
 <summary>2010 · 1</summary>
 
 - [*Planta Medica*] **Metabolomics: Towards Understanding Traditional Chinese Medicine** Aihua Zhang、Hui Juan Sun、Zhigang Wang、Wenjun Sun、Ping Wang、Xijun Wang 等于 2010.11.05 发表在 Planta Medica 的中医药综述论文（开放获取），围绕“Metabolomics: Towards Understanding Traditional Chinese Medi… [Heilongjiang University of Chinese Medicine] [[DOI](https://doi.org/10.1055/s-0030-1250542)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21058239/)] [[PDF](https://www.thieme-connect.de/products/ejournals/pdf/10.1055/s-0030-1250542.pdf)]
+
+</details>
+
+<a name="catalog-year-2009"></a>
+
+<details>
+<summary>2009 · 1</summary>
+
+- [*J Ethnopharmacol*] **从药典版本看中药质量与安全研究** 这篇综述以 2005 年版《中国药典》为背景，讨论中药质量标准和安全资料的解读。 [[DOI](https://doi.org/10.1016/j.jep.2009.07.040)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19683045/)] [[Europe PMC](https://europepmc.org/article/MED/19683045)]
 
 </details>
 
