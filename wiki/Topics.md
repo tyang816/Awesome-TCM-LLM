@@ -420,7 +420,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（216）
+## 针灸 · Acupuncture（228）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -432,10 +432,12 @@
 | 2026 | 数据 | 针刺手法视频标注与教学评估表 | [DOI](<https://doi.org/10.6084/m9.figshare.31878754.v1>) · [原站](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) |
 | 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
 | 2026 | 数据 | 体表穴位图像与检测框样例 | [来源](<https://github.com/dchchang/Acupoint>) |
+| 2026 | 数据 | 重症监护研究的检索式、日志和方案变更 | [DOI](<https://doi.org/10.6084/m9.figshare.34994536.v1>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 408 条腧穴资料 | [DOI](<https://doi.org/10.5281/zenodo.24518852>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 20 条经络资料 | [DOI](<https://doi.org/10.5281/zenodo.24546823>) |
 | 2026 | 数据 | PATE 慢性腰痛研究数据与变量字典 | [论文](<https://doi.org/10.1371/journal.pone.0268646>) · [DOI](<https://doi.org/10.5281/zenodo.23537175>) |
 | 2026 | 数据 | 叠放针灸针的单张照片计数与误差分析 | [DOI](<https://doi.org/10.17632/bfycdmcry8.3>) |
+| 2026 | 数据 | STRICTA 分项评分和试验报告的复现资料 | [DOI](<https://doi.org/10.5281/zenodo.22342963>) |
 | 2026 | 数据 | TCMAcuEval 针灸与中医多题型评测 | [来源](<https://doi.org/10.6084/m9.figshare.32616153.v3>) |
 | 2026 | 数据 | 英国针灸师培训需求调查 | [论文](<https://doi.org/10.1016/j.eujim.2026.102670>) · [DOI](<https://doi.org/10.5258/soton/d3948>) · [原站](<https://eprints.soton.ac.uk/511722/>) |
 | 2026 | 工具 | Meridian Bridge 离线穴位检索工具 | [DOI](<https://doi.org/10.5281/zenodo.24554027>) |
@@ -476,6 +478,11 @@
 | 2026 | 研究 | 背部穴位定位的视觉投影系统如何验证 | [DOI](<https://doi.org/10.1177/09287329261515559>) |
 | 2026 | 研究 | SMPLify-M 如何把穴位映射到运动人体模型 | [DOI](<https://doi.org/10.21203/rs.3.rs-9518260/v1>) |
 | 2026 | 研究 | Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine） | [DOI](<https://doi.org/10.1186/s13020-026-01482-1>) |
+| 2026 | 研究 | 针灸试验完成后，有多少在注册平台公布了结果？ | [DOI](<https://doi.org/10.5281/zenodo.24665966>) |
+| 2026 | 研究 | 冻结肩针刺试验怎样报告结局指标？ | [DOI](<https://doi.org/10.17605/osf.io/xnjd4>) |
+| 2026 | 研究 | 怎样区分单个穴位与组合干预的证据？ | [DOI](<https://doi.org/10.17605/osf.io/3gjht>) |
+| 2026 | 研究 | 重症监护病房的穴位干预研究交代了哪些实施细节？ | [DOI](<https://doi.org/10.17605/osf.io/ah6my>) |
+| 2026 | 研究 | 卒中后吞咽障碍研究选了哪些结局？ | [DOI](<https://doi.org/10.17605/osf.io/m5jrk>) |
 | 2026 | 工具 | CS-A 语料获取和标注一致性分析代码 | [来源](<https://github.com/Xiduoduosci/CS_A_corpus>) |
 | 2026 | 工具 | RT-DEMT 背部穴位定位项目 | [来源](<https://github.com/Sohyu1/RT-DEMT>) |
 | 2026 | 综述 | 深度学习用于针灸研究的系统综述 | [DOI](<https://doi.org/10.1016/j.artmed.2025.103300>) |
@@ -487,6 +494,7 @@
 | 2026 | 综述 | 能否用时空网络描述经络研究中的位置与反应 | [DOI](<https://doi.org/10.1016/j.joim.2026.08.004>) |
 | 2026 | 工具 | 观穴 · 三维经络图谱与网页组件 | [代码](<https://github.com/aicuc/3d-acupoint-atlas>) |
 | 2026 | 工具 | SMPLify-M 三维人体重建与穴位映射工具 | [来源](<https://github.com/wwwwwangg/smplify-m-new>) |
+| 2025 | 数据 | 针刺麻醉知识数据库 AAKD | [DOI](<https://doi.org/10.5281/zenodo.17529061>) |
 | 2025 | 数据 | AcuGRL 穴位与疾病表型关系图 | [DOI](<https://doi.org/10.21227/k31k-0335>) · [原站](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) |
 | 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | 数据 | 颈痛针灸反应预测研究的四份补充文档 | [论文](<https://doi.org/10.1080/07853890.2025.2548388>) · [DOI](<https://doi.org/10.6084/m9.figshare.29972938.v1>) |
@@ -539,6 +547,7 @@
 | 2025 | 综述 | 穴位自动定位研究如何构建数据和评价误差 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241002-k0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40369913/>) |
 | 2024 | 数据 | ACU-IKD 针灸适应证知识库 | [论文](<https://doi.org/10.1093/database/baae083>) |
 | 2024 | 数据 | Acusynth 选穴频率资料 | [论文](<https://doi.org/10.1089/acu.2024.0048>) |
+| 2024 | 数据 | 韩国针灸病例报告综述的两份补充材料 | [DOI](<https://doi.org/10.6084/m9.figshare.c.7120663.v1>) |
 | 2024 | 数据 | CS-A 症状与穴位标注语料 | [论文](<https://doi.org/10.1038/s41597-024-03321-0>) · [DOI](<https://doi.org/10.6084/m9.figshare.c.7030580.v1>) |
 | 2024 | 数据 | PSUI 研究的选穴与组合分析资料 | [来源](<https://doi.org/10.6084/m9.figshare.25403227.v1>) |
 | 2024 | 研究 | Efficacy of acupuncture as an adjunctive treatment to patients with stable COPD: a multicenter, randomized, sham-controlled trial protocol | [DOI](<https://doi.org/10.1186/s12906-024-04412-6>) |
@@ -589,6 +598,7 @@
 | 2022 | 研究 | 针灸知识怎样可视化并应用于研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210907-0001>) |
 | 2022 | 研究 | 机器人辅助激光针灸的发展展望 | [DOI](<https://doi.org/10.3390/life13010096>) |
 | 2022 | 综述 | 人工智能与针灸交叉研究的早期综述 | [DOI](<https://doi.org/10.1186/s13020-022-00636-1>) |
+| 2021 | 数据 | 针灸哮喘研究选穴分析的配套图表 | [DOI](<https://doi.org/10.6084/m9.figshare.17134775.v1>) |
 | 2021 | 数据 | 郄门穴与周围位置的血流灌注记录 | [DOI](<https://doi.org/10.6084/m9.figshare.16968352.v1>) |
 | 2021 | 研究 | 疼痛试验如何统计选穴频率 | [DOI](<https://doi.org/10.1177/0964528420926173>) |
 | 2021 | 研究 | 解剖学课堂怎样讲清穴位位置？ | [DOI](<https://doi.org/10.1002/ar.24618>) |
@@ -608,6 +618,7 @@
 | 2020 | 研究 | 针灸研究中的机器学习应用回顾 | [DOI](<https://doi.org/10.13703/j.0255-2930.20191026-0002>) |
 | 2020 | 综述 | 机器学习与针灸神经影像研究综述 | [DOI](<https://doi.org/10.1155/2020/8871712>) |
 | 2019 | 数据 | 日本 1681 年木制针灸模型的三维馆藏 | [DOI](<https://doi.org/10.5281/zenodo.10366166>) |
+| 2019 | 数据 | PRISMA 针灸清单的三份配套资料 | [DOI](<https://doi.org/10.6084/m9.figshare.c.4615412.v1>) |
 | 2019 | 研究 | 从历史记录中学习症状与选穴的关系 | [DOI](<https://doi.org/10.1007/s11684-017-0582-z>) |
 | 2019 | 研究 | 针灸机器人的早期研发方向 | [DOI](<https://doi.org/10.3390/medicines6030087>) |
 | 2019 | 研究 | 捻转和提插在脑电网络上有哪些差异 | [DOI](<https://doi.org/10.1109/tnsre.2019.2939655>) |
@@ -623,6 +634,7 @@
 | 2015 | 研究 | 同一组模拟病案，专家之间能有多一致？ | [DOI](<https://doi.org/10.1155/2015/469675>) |
 | 2015 | 研究 | 怎样在三维头部模型上标记标准穴位？ | [DOI](<https://doi.org/10.1155/2015/483805>) |
 | 2015 | 研究 | 怎样把《针灸经验方》的文字对应到身体部位 | [DOI](<https://doi.org/10.1155/2015/457071>) |
+| 2014 | 数据 | 韩国针灸试验 CONSORT 与 STRICTA 核查数据 | [DOI](<https://doi.org/10.5061/dryad.253q2>) |
 | 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
 | 2014 | 研究 | 模拟针刺研究怎样分开感受和预期 | [DOI](<https://doi.org/10.1371/journal.pone.0104582>) |
 | 2014 | 研究 | 《东医宝鉴》里哪些穴位常与某类证候同现 | [DOI](<https://doi.org/10.1155/2014/329563>) |

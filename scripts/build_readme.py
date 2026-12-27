@@ -1460,13 +1460,17 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         if {"thesis-sun-virtual-acupuncture", "protocol-osf-ws937", "paper-pham-learning-curves"} <= index.keys():
             evidence_path = "data/research/2026-12-28-training-evidence.md" + ("" if zh else "#english")
             evidence_link = f" · [{t('核对教学证据', 'Trace teaching evidence')}]({evidence_path})"
+        audit_link = ""
+        if {"paper-acupuncture-schema-qa", "tool-acugrl-zenodo", "ds-stricta-reproduction"} <= index.keys():
+            audit_path = "data/research/2026-12-28-acupuncture-evidence.md" + ("" if zh else "#english")
+            audit_link = f" · [{t('核对 AI 与试验证据', 'Check AI and trial evidence')}]({audit_path})"
         measurement_link = ""
         if {"paper-pmid-22492604", "patent-jp4899048b2", "ds-metaacupoint"} <= index.keys():
             measurement_path = "data/research/2026-12-28-acupoint-measurement.md" + ("" if zh else "#english")
             measurement_link = f" · [{t('定位误差与训练反馈', 'Location error and feedback')}]({measurement_path})"
         lines.append(f"| {t('选择针灸 AI 数据', 'Choose acupuncture AI data')} | "
                      f"[CS-A]({corpus}) · [AcuSim]({images}) | "
-                     f"[{t('12 份资料与复现条件', '12 resources and replication checks')}]({path}){measurement_link}{evidence_link} |")
+                     f"[{t('12 份资料与复现条件', '12 resources and replication checks')}]({path}){measurement_link}{evidence_link}{audit_link} |")
     if {"sceikg", "ds-smgcn-set2set", "ds-chiba-koisho"} <= index.keys():
         path = "data/research/2026-12-27-graphs-and-editions.md" + ("" if zh else "#english")
         lines.append(f"| {t('复查图谱、处方数据与古籍底本', 'Trace graphs, prescriptions and editions')} | "

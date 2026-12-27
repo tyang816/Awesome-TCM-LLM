@@ -84,7 +84,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（80）
+## 附代码的研究（82）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -124,6 +124,7 @@
 | 2026 | TCMI-F-6D | [代码](<https://github.com/123adf-dev/TCMI-F-6D-Benchmark>) · [论文](<https://doi.org/10.3389/frai.2026.1780967>) |
 | 2026 | MLLM-Enhanced Region-Aware Bidirectional Evidence-Based Model for Tongue Diagnosis | [代码](<https://github.com/NJU-MedAI-Lab/CycleTCM>) · [论文](<https://doi.org/10.1007/978-3-032-38098-2_44>) |
 | 2026 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
+| 2026 | 三个注册平台如何统一检索眩晕针灸试验？ | [代码](<https://github.com/1947314628-ui/acupuncture-vertigo-clinicaltrials-registry>) · [论文](<https://doi.org/10.5281/zenodo.23044710>) |
 | 2026 | CHM-39 · lightweight attention benchmark | [代码](<https://github.com/shaozigang/tcm-39class-yolo-lta>) · [论文](<https://doi.org/10.5281/zenodo.22153695>) |
 | 2026 | 观穴 · 三维经络图谱与网页组件 | [代码](<https://github.com/aicuc/3d-acupoint-atlas>) |
 | 2026 | SC-DHG | [代码](<https://github.com/wudachui3215-glitch/SC-DHG>) · [数据](<https://doi.org/10.5281/zenodo.21438148>) |
@@ -143,6 +144,7 @@
 | 2025 | TCM-Sage | [代码](<https://github.com/AndyZHENG0715/TCM-Sage>) |
 | 2025 | TCM-TBOSD 辨证论治评测 | [代码](<https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation>) · [论文](<https://aclanthology.org/2025.ccl-2.45/>) |
 | 2025 | 胰腺癌病历的证型识别 | [代码](<https://github.com/wangzaimieyoutou/PCSD_Bert>) · [论文](<https://doi.org/10.2196/70602>) |
+| 2025 | AcuGRL 异构图学习代码存档 | [代码](<https://github.com/8-K/AcuGRL/tree/AcuGRL>) · [论文](<https://doi.org/10.5281/zenodo.16037103>) |
 | 2025 | DGAT4TCMDDI · 中药成分相互作用预测代码和数据 | [代码](<https://github.com/dooliu/DGAT4TCMDDI>) |
 | 2024 | Chinese-LLaVA-Med | [代码](<https://github.com/BUAADreamer/Chinese-LLaVA-Med>) |
 | 2024 | 灵丹 JAMIA：面向临床推理的中医知识编码 | [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
@@ -173,7 +175,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（582）
+## 数据版本与访问（589）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -275,6 +277,7 @@
 | 2026 | HerbPairIAM · 10.5281/zenodo.20821998 · 文件可见 | [记录](<https://zenodo.org/records/19326537>) |
 | 2026 | MHGNN 的 HIT 和 TCMIO 两份药症关联数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21804201>) |
 | 2026 | HSQ-TD（健身气功指令微调数据集） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.35843>) |
+| 2026 | 重症监护研究的检索式、日志和方案变更 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.34994536.v1>) |
 | 2026 | 按物种和药用部位查五种传统医学中的药材 · 核对发布页 | [记录](<https://idmm.net/>) · [出处](<https://doi.org/10.1016/j.jep.2026.121533>) |
 | 2026 | JNUHERB 证候检索与药材鉴别的代码和数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25408768>) |
 | 2026 | 日本汉方不良反应图谱研究数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.19326538>) |
@@ -420,6 +423,7 @@
 | 2026 | SM-Tongue Original512 舌体分割标注 · 10579261 · 需核对同意和使用范围 | [记录](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512>) · [版本](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512/tree/10579261b9774c56ae43778195d3da368b694dc2>) |
 | 2026 | SQRCD 方剂区分与反事实评测资料 · 4 · 核对发布页 | [记录](<https://zenodo.org/records/22103254>) · [出处](<https://doi.org/10.5281/zenodo.22103254>) |
 | 2026 | 叠放针灸针的单张照片计数与误差分析 · 3 · 核对发布页 | [记录](<https://doi.org/10.17632/bfycdmcry8.3>) |
+| 2026 | STRICTA 分项评分和试验报告的复现资料 · v8.7 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22342963>) |
 | 2026 | 中药多语名称与属性对照样本（50 条） · 1a72c31b · 仅样本或子集 | [记录](<https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample>) |
 | 2026 | 肿瘤研究使用的中医证候积分表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=e26b47dcf53242689e511de2a037544c>) · [出处](<https://doi.org/10.57760/sciencedb.xbyxb.00200>) |
 | 2026 | Tao-Shanghan-Corpus · 10.5281/zenodo.21889089 · 文件可见 | [记录](<https://zenodo.org/records/21889089>) · [出处](<https://doi.org/10.5281/zenodo.21889089>) |
@@ -507,6 +511,7 @@
 | 2026 | 中医药古籍 OCR · 10 份样本，9 个书名 · bb0be8d8 · 仅样本或子集 | [记录](<https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10>) · [版本](<https://huggingface.co/datasets/SHPDRG/zhongyi-ancient-books-sample-10/tree/bb0be8d84f9177653a8f81a71744713242f8afc0>) |
 | 2026 | 中医世家 · 可在线查阅 | [记录](<https://www.zysjw.com.cn/>) |
 | 2026 | TCM-SO 中医症状本体 · 4.14 · 文件可见 | [记录](<https://github.com/Pinellia7ternata/TCM-Symptom-Ontology-v4.10>) |
+| 2025 | 针刺麻醉知识数据库 AAKD · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.17529061>) |
 | 2025 | AcuGRL 穴位与疾病表型关系图 · 10.21227/k31k-0335 · 核对发布页 | [记录](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) · [出处](<https://doi.org/10.21227/k31k-0335>) |
 | 2025 | AcuiQ · 公开入口 | [记录](<https://acuiq.com>) |
 | 2025 | 针灸知识图谱 · 文件可见 | [记录](<https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture>) · [出处](<https://doi.org/10.1093/jamia/ocaf179>) |
@@ -579,6 +584,7 @@
 | 2024 | Acusynth 选穴频率资料 · 仅核到论文 | [记录](<https://doi.org/10.1089/acu.2024.0048>) |
 | 2024 | BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine · 3e33f3b2 · 文件可见 | [记录](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine>) · [版本](<https://huggingface.co/datasets/BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine/tree/3e33f3b2c97b0f6540482c32a779b66478e939ec>) |
 | 2024 | BATMAN-TCM 2.0 中药成分–靶点注释库 · 公开入口 | [记录](<http://bionet.ncpsb.org.cn/batman-tcm/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767940/>) |
+| 2024 | 韩国针灸病例报告综述的两份补充材料 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.c.7120663.v1>) |
 | 2024 | 积雪草叶片图像数据第 2 版 · 2 · 文件可见 | [记录](<https://doi.org/10.17632/hrx2kgphy5.2>) |
 | 2024 | 中国药典指令数据集 · 文件可见 | [记录](<https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM>) · [出处](<https://arxiv.org/abs/2411.11027>) |
 | 2024 | 中医药慢性咳嗽研究摘要语料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ec1b16a2e48a4273af9b056e23ecce15>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00391>) |
@@ -687,6 +693,7 @@
 | 2022 | TCM-SD 中医辨证评测基准 · 文件可见 | [记录](<https://tianchi.aliyun.com/dataset/dataDetail?dataId=139034>) · [出处](<https://aclanthology.org/2022.ccl-1.80/>) |
 | 2022 | TCM-Suite · 公开入口 | [记录](<https://tcm-suite.geneis.cn/>) · [出处](<https://doi.org/10.1002/imt2.47>) |
 | 2022 | 明清浙江医家与学术传承数据库 · V3 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8e2a5a3742f24d60abaf0262a0fd7a4c>) · [出处](<https://doi.org/10.57760/sciencedb.j00001.00461>) |
+| 2021 | 针灸哮喘研究选穴分析的配套图表 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.17134775.v1>) |
 | 2021 | 中医体质量表计分代码 · 1.0 · 文件可见 | [记录](<https://zenodo.org/records/4431679>) · [出处](<https://doi.org/10.5281/zenodo.4431679>) |
 | 2021 | 12 类药用花卉图像分类数据 · 2 · 核对发布页 | [记录](<https://doi.org/10.17632/r3z6vp396m.2>) · [出处](<https://doi.org/10.1016/j.dib.2021.107655>) |
 | 2021 | 经穴名称与定位 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=397548AE7248D3D87DD15E0AB8107185>) |
@@ -714,6 +721,7 @@
 | 2019 | ICD-11 传统医学病情补充章 · 核对发布页 | [记录](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) |
 | 2019 | 日本 1681 年木制针灸模型的三维馆藏 · 10.5281/zenodo.10366166 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.10366166>) |
 | 2019 | 韩国传统医学研究关键词与词频附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.8795660.v1>) |
+| 2019 | PRISMA 针灸清单的三份配套资料 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.c.4615412.v1>) |
 | 2019 | 中医药知识服务平台 · 核对发布页 | [记录](<https://www.tcmkb.cn/>) |
 | 2019 | webMedQA 在线医疗咨询问答 · 文件可见 | [记录](<https://doi.org/10.1186/s12911-019-0761-8>) |
 | 2018 | cMedQA2 中文社区医疗问答 · 2.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA2>) |
@@ -740,6 +748,7 @@
 | 2015 | 韩国多中心四象体质资料库 · 仅核到论文 | [记录](<https://doi.org/10.1186/s12906-015-0553-3>) |
 | 2015 | PharmDB-K · 仅核到论文 | [记录](<https://doi.org/10.1371/journal.pone.0142624>) |
 | 2015 | TM-MC 东北亚传统药物成分库 · 2.0 · 文件可见 | [记录](<https://tm-mc.kr>) · [出处](<https://doi.org/10.1186/s12906-015-0758-5>) |
+| 2014 | 韩国针灸试验 CONSORT 与 STRICTA 核查数据 · 1 · 文件可见 | [记录](<https://doi.org/10.5061/dryad.253q2>) |
 | 2014 | 模拟针刺实验的感觉评分与生理信号 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) · [出处](<https://doi.org/10.6084/m9.figshare.1094881.v1>) |
 | 2014 | TCMSP 中药系统药理学数据库 · 公开入口 | [记录](<https://www.tcmsp-e.com/tcmsp.php>) · [出处](<https://doi.org/10.1186/1758-2946-6-13>) |
 | 2013 | CVDHD 心血管病本草数据库 · 仅核到论文 | [记录](<https://doi.org/10.1186/1758-2946-5-51>) |

@@ -4055,7 +4055,8 @@
         "paper-pmid-41070078",
         "kdhr",
         "paper-pmid-29651775",
-        "paper-pmid-32962229"
+        "paper-pmid-32962229",
+        "paper-acupuncture-schema-qa"
       ]
     },
     {
@@ -11810,7 +11811,7 @@
         "浙江大学",
         "Sichuan Academy of Traditional Chinese Medicine"
       ],
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "year": 2004,
       "related_ids": [
         "tcm-domain-kgc",
@@ -11824,7 +11825,8 @@
         "paper-pmid-33631276",
         "chen2007-tcm-semantic-escience",
         "paper-pmid-31662790",
-        "paper-pmid-38100393"
+        "paper-pmid-38100393",
+        "paper-pmid-16338802"
       ]
     },
     {
@@ -15508,7 +15510,8 @@
         "sceikg",
         "acubert",
         "paper-cfhr-tcm",
-        "paper-pmid-36643583"
+        "paper-pmid-36643583",
+        "paper-cheng-acupoint-cnn"
       ]
     },
     {
@@ -16592,7 +16595,7 @@
       "name": "AcuKG",
       "type": "resource",
       "year": 2025,
-      "venue": "JAMIA",
+      "venue": "Journal of the American Medical Informatics Association",
       "orgs": [
         "中国中医科学院"
       ],
@@ -16615,7 +16618,8 @@
         "paper-pmid-38650693",
         "acu-gnn-bert",
         "paper-pmid-41797935",
-        "paper-pmid-33739620"
+        "paper-pmid-33739620",
+        "paper-acupuncture-schema-qa"
       ],
       "doi": "10.1093/jamia/ocaf179",
       "paper_title": "AcuKG: a comprehensive knowledge graph for medical acupuncture",
@@ -16643,7 +16647,10 @@
       "issue_date": "2026-02-01",
       "license_note": "Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.",
       "published_online": "2025-10-22",
-      "issue": "2"
+      "issue": "2",
+      "pmid": "41124298",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28"
     },
     {
       "id": "kampobench",
@@ -16871,15 +16878,39 @@
       "type": "resource",
       "year": 2026,
       "venue": "Expert Systems with Applications",
-      "summary_zh": "分析大语言模型在针灸临床决策中的补偿机制",
+      "summary_zh": "团队在腧穴配伍任务中结合眼动和功能近红外信号，研究人在使用大语言模型辅助决策时如何分配注意力。",
       "tags": [
         "reasoning"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1016/j.eswa.2025.130870"
+        "DOI": "https://doi.org/10.1016/j.eswa.2025.130870",
+        "校方报道": "https://www.cdutcm.edu.cn/info/1075/138561.htm"
       },
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-28",
+      "doi": "10.1016/j.eswa.2025.130870",
+      "authors": [
+        "Wei Lin",
+        "Tao Yin",
+        "Zhen-Song Chen",
+        "Fang Zeng",
+        "Francisco Chiclana",
+        "Witold Pedrycz"
+      ],
+      "first_author": "Wei Lin",
+      "paper_title": "Brain compensation mechanisms of large language models in clinical decision-making in acupuncture: A fusion study using fNIRS and eye-tracking",
+      "volume": "306",
+      "article_number": "130870",
+      "license_note": "Check access and reuse with the journal. The institutional announcement covers the study design and byline.",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "related_ids": [
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang",
+        "person-cdutcm-lin-wei",
+        "acu-gnn-bert",
+        "paper-pmid-43162198"
+      ]
     },
     {
       "id": "acu-llm-jmir",
@@ -17393,7 +17424,8 @@
         "acukg",
         "paper-pmid-43034772",
         "ds-acu361",
-        "ds-vietmedkg"
+        "ds-vietmedkg",
+        "paper-pmid-16338802"
       ],
       "repository_revision": "426865f4e4bfb4c00243ba61e918bd2690192027",
       "revision_url": "https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/tree/426865f4e4bfb4c00243ba61e918bd2690192027"
@@ -24018,7 +24050,7 @@
       "name": "GNN-BERT 的症状–穴位推荐",
       "type": "resource",
       "year": 2026,
-      "venue": "Chin Med",
+      "venue": "Chinese Medicine",
       "summary_zh": "研究把症状和穴位表示为不同类型的节点，结合图神经网络与微调后的 BERT，预测文献或处方中的配穴。评估时需区分预测命中和临床疗效。",
       "tags": [
         "kg",
@@ -24031,7 +24063,7 @@
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13374231/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.1186/s13020-026-01458-1",
       "pmid": "42464393",
       "paper_title": "Modeling symptom-acupoint interactions via a heterogeneous graph learning framework for intelligent acupoint recommendation",
@@ -24046,13 +24078,19 @@
       "first_author": "Wei Lin",
       "volume": "21",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27",
-      "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for this article. Check the training data, code and weights separately.",
       "issue": "1",
       "article_number": "195",
       "related_ids": [
         "paper-pmid-33631381",
-        "acukg"
+        "acukg",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang",
+        "person-cdutcm-lin-wei",
+        "paper-pmid-40030942",
+        "paper-cheng-acupoint-cnn",
+        "acu-llm-eswa"
       ]
     },
     {
@@ -27607,10 +27645,32 @@
       ],
       "links": {
         "主页": "https://www.cdutcm.edu.cn/info/1004/1005.htm",
-        "新闻": "https://www.cdutcm.edu.cn/info/1075/138561.htm"
+        "新闻": "https://www.cdutcm.edu.cn/info/1075/138561.htm",
+        "导师资料": "https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1/content_143805",
+        "指导记录": "https://www.cdutcm.edu.cn/info/1074/43761.htm",
+        "人机协同论文": "https://doi.org/10.1016/j.eswa.2025.130870",
+        "图学习论文": "https://doi.org/10.1186/s13020-026-01458-1"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-28",
+      "supervision_source": "https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1/content_143805",
+      "supervision_level": "doctoral",
+      "supervision_checked_at": "2026-12-28",
+      "related_ids": [
+        "acu-llm-eswa",
+        "acu-gnn-bert",
+        "paper-pmid-43162198",
+        "paper-pmid-41548821",
+        "paper-pmid-39806354",
+        "paper-pmid-37584456",
+        "paper-pmid-34891153",
+        "paper-pmid-36255178",
+        "paper-pmid-33415886",
+        "paper-pmid-35273662",
+        "paper-pmid-35965072",
+        "paper-pmid-33240209",
+        "person-cdutcm-yin-tao"
+      ]
     },
     {
       "id": "person-cao-peng",
@@ -48467,7 +48527,11 @@
         "官网": "https://itmctr.ccebtcm.org.cn/"
       },
       "status": "published",
-      "verified_at": "2026-12-12"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "tool-acupuncture-vertigo-registry",
+        "paper-pmid-32680474"
+      ]
     },
     {
       "id": "expert-cacm-paozhi-2026-cfp",
@@ -53161,7 +53225,7 @@
         "PDF": "https://www.bmj.com/content/bmj/319/7203/160.full.pdf"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "date": "1999.07.17",
       "doi": "10.1136/bmj.319.7203.160",
       "venue": "BMJ",
@@ -53172,7 +53236,9 @@
       "summary_zh": "Jih‐Luh Tang、S.-Y. Zhan、Edzard Ernst 等于 1999.07.17 发表在 BMJ 的中医药综述论文（开放获取），围绕“Review of randomised controlled trials of traditional Chinese medicine”展开系统研究与分析。",
       "related_ids": [
         "paper-traditional-chinese-medicine-2008-e0652043",
-        "surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0"
+        "surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0",
+        "paper-pmid-32082988",
+        "paper-pmid-23864210"
       ]
     },
     {
@@ -53655,7 +53721,8 @@
         "tcm-3ceval",
         "tcm-llm-acu-eval",
         "paper-pmid-29502851",
-        "paper-pmid-30376987"
+        "paper-pmid-30376987",
+        "paper-pmid-43223736"
       ]
     },
     {
@@ -57907,7 +57974,7 @@
         "预印本 v4": "https://doi.org/10.21203/rs.2.22371/v4"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "pmid": "32680474",
       "paper_title": "WHO Trial Registration Data Set (TRDS) extension for traditional Chinese medicine 2020: recommendations, explanation, and elaboration",
       "authors": [
@@ -57932,7 +57999,12 @@
       "date": "2020.07.17",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "expert-itmctr-registry",
+        "paper-pmid-41507534",
+        "paper-pmid-43004753"
+      ]
     },
     {
       "id": "paper-pmid-42368505",
@@ -61559,11 +61631,14 @@
         "发布页": "https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.57760/sciencedb.014xy",
       "version": "V1",
       "access": "open",
-      "license_note": "cc-by-4.0"
+      "license_note": "cc-by-4.0",
+      "related_ids": [
+        "paper-acupuncture-schema-qa"
+      ]
     },
     {
       "id": "ds-acupoint-evidence-audit",
@@ -61593,7 +61668,9 @@
       "source_file_count": 1,
       "access_checked_at": "2026-12-28",
       "related_ids": [
-        "paper-pmid-22398924"
+        "paper-pmid-22398924",
+        "surv-pmid-42967503",
+        "ds-acupuncture-pain-arm-kg"
       ]
     },
     {
@@ -62130,11 +62207,15 @@
         "DOI": "https://doi.org/10.5281/zenodo.24710767"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.5281/zenodo.24710767",
       "access": "open",
       "license_note": "Zenodo record: CC BY 4.0. Check any file-specific terms separately.",
-      "concept_doi": "10.5281/zenodo.24710766"
+      "concept_doi": "10.5281/zenodo.24710766",
+      "related_ids": [
+        "tool-pain-trial-retrieval",
+        "ds-acupoint-evidence-audit"
+      ]
     },
     {
       "id": "ds-t2dm-dampness-heat-ml",
@@ -65775,7 +65856,7 @@
         "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11730462/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately.",
       "pmid": "39806354",
       "paper_title": "Exploring the role of moxibustion robots in teaching: a cross-sectional study",
@@ -65797,7 +65878,12 @@
       "article_number": "58",
       "date": "2025.01.13",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang",
+        "person-cdutcm-lin-wei"
+      ]
     },
     {
       "id": "paper-pmid-40954051",
@@ -66324,7 +66410,8 @@
         "paper-pmid-31502983",
         "paper-doi-652b65b810fe",
         "paper-pmid-43200434",
-        "paper-tian-force-imu"
+        "paper-tian-force-imu",
+        "paper-cheng-acupoint-cnn"
       ]
     },
     {
@@ -66428,7 +66515,8 @@
         "paper-pmid-41070078",
         "acubert",
         "paper-pmid-39253696",
-        "paper-pmid-35966837"
+        "paper-pmid-35966837",
+        "paper-cheng-acupoint-cnn"
       ]
     },
     {
@@ -70033,7 +70121,10 @@
         "发布页": "https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity"
       },
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "tool-acugrl-zenodo"
+      ]
     },
     {
       "id": "ds-uk-acupuncture-delphi",
@@ -75019,7 +75110,9 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-39957175",
-        "paper-pmid-41089742"
+        "paper-pmid-41089742",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang"
       ]
     },
     {
@@ -83290,7 +83383,7 @@
       "venue": "Harvard Dataverse",
       "year": 2026,
       "summary_zh": "研究者把 18 个注册平台的 58,821 条登记关联为 56,146 项研究，标出传统诊断如何用于试验设计。46,414 项归入核心或可能相关的传统、补充与整合医学研究。中医仅占其中一部分。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "links": {
         "DOI": "https://doi.org/10.7910/dvn/vs1lqn",
         "数据集": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/VS1LQN"
@@ -83309,6 +83402,9 @@
       ],
       "registered_sizes": [
         "122210401"
+      ],
+      "related_ids": [
+        "tool-acupuncture-vertigo-registry"
       ]
     },
     {
@@ -95862,10 +95958,11 @@
       "access": "check-provider",
       "access_checked_at": "2026-12-27",
       "license_note": "The article describes the resource. Access to source text, annotations, code and redistribution must be checked separately.",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "status": "published",
       "related_ids": [
-        "acubert"
+        "acubert",
+        "paper-pmid-39777888"
       ]
     },
     {
@@ -96147,7 +96244,7 @@
       "id": "ds-acusynth-study",
       "status": "published",
       "summary_zh": "论文说明研究者从 Acusynth 中提取 421 项临床研究的选穴频率，用于比较募穴和背俞穴的组合。尚未核实独立下载地址和再利用许可。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "name": "Acusynth 选穴频率资料",
       "type": "dataset",
       "year": 2024,
@@ -96166,7 +96263,8 @@
       "access": "paper-only",
       "access_checked_at": "2026-12-27",
       "related_ids": [
-        "paper-pmid-39712517"
+        "paper-pmid-39712517",
+        "paper-pmid-34875661"
       ]
     },
     {
@@ -101159,7 +101257,7 @@
       "id": "ds-acupuncture-pain-trial-links",
       "status": "published",
       "summary_zh": "题录涉及试验链接和大模型提取的信息如何核查。11 月 25 日和 12 月 2 日两份归档属于同一系列，后一份文件名带 v2。公开目录未说明样本数和核查准确率。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "name": "针灸疼痛试验 · 大模型抽取信息的核查材料",
       "source_title": "Verifying trial links and language model-extracted facts in acupuncture trials for pain",
       "authors": [
@@ -101190,7 +101288,11 @@
       "listed_file_names": [
         "Acupuncture_Pain_trial_verification_analysis_v2.zip"
       ],
-      "listed_files": 1
+      "listed_files": 1,
+      "related_ids": [
+        "tool-pain-trial-retrieval",
+        "paper-pmid-25626862"
+      ]
     },
     {
       "id": "ds-herb-insomnia-trial-design",
@@ -101491,7 +101593,7 @@
       "id": "paper-pmid-38799120",
       "status": "published",
       "summary_zh": "文章讨论如何用共享平台、透明报告和协作机制让其他团队复核传统、补充与整合医学研究。作者把开放数据与人工智能结合列为未来方向。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.1016/j.imr.2024.101047",
       "type": "resource",
       "name": "Open science practices in traditional, complementary, and integrative medicine research: A path to enhanced transparency and collaboration",
@@ -101529,7 +101631,8 @@
       "issue": "2",
       "article_number": "101047",
       "related_ids": [
-        "person-uzh-claudia-witt"
+        "person-uzh-claudia-witt",
+        "paper-pmid-42118131"
       ]
     },
     {
@@ -104678,7 +104781,8 @@
         "sceikg",
         "surv-pmid-36215788",
         "surv-pmid-38035021",
-        "surv-pmid-41260788"
+        "surv-pmid-41260788",
+        "paper-cheng-acupoint-cnn"
       ]
     },
     {
@@ -120128,7 +120232,8 @@
         "paper-pmid-34570706",
         "surv-tcm-xai",
         "surv-yin2025-ai-tcm",
-        "paper-pmid-28588237"
+        "paper-pmid-28588237",
+        "paper-cheng-acupoint-cnn"
       ]
     },
     {
@@ -123402,7 +123507,8 @@
         "paper-pmid-40031811",
         "paper-pmid-16445247",
         "surv-pmid-35765020",
-        "surv-pmid-39944111"
+        "surv-pmid-39944111",
+        "paper-pmid-41548821"
       ]
     },
     {
@@ -123572,7 +123678,7 @@
       "year": 2022,
       "venue": "EPMA J",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "13",
       "issue": "1",
       "pages": "137-147",
@@ -123585,7 +123691,10 @@
         "paper-pmid-37897838",
         "paper-pmid-35965072",
         "paper-pmid-36159564",
-        "paper-pmid-37443508"
+        "paper-pmid-37443508",
+        "paper-pmid-37584456",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang"
       ]
     },
     {
@@ -123629,7 +123738,7 @@
       "year": 2023,
       "venue": "Cereb Cortex",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "33",
       "issue": "7",
       "pages": "3511-3522",
@@ -123641,7 +123750,9 @@
       "related_ids": [
         "paper-pmid-35273662",
         "yu2020-pdm-acup-fc-predict",
-        "paper-pmid-39839881"
+        "paper-pmid-39839881",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang"
       ]
     },
     {
@@ -125199,9 +125310,10 @@
       "paper_doi": "10.1038/s41597-024-03321-0",
       "source_file_count": 7,
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "related_ids": [
-        "paper-pmid-38730023"
+        "paper-pmid-38730023",
+        "paper-acupuncture-schema-qa"
       ]
     },
     {
@@ -129467,7 +129579,8 @@
         "surv-sun2026-generative",
         "surv-zeng2024-sfdm",
         "paper-pmid-38101119",
-        "paper-cfhr-tcm"
+        "paper-cfhr-tcm",
+        "paper-cheng-acupoint-cnn"
       ]
     },
     {
@@ -148899,7 +149012,10 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-36299271",
-        "paper-pmid-37897838"
+        "paper-pmid-37897838",
+        "paper-pmid-34891153",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang"
       ]
     },
     {
@@ -162248,6 +162364,2756 @@
         "paper-pham-learning-curves",
         "protocol-osf-ws937",
         "protocol-osf-duj65"
+      ]
+    },
+    {
+      "id": "paper-pmid-25626862",
+      "type": "resource",
+      "name": "Empirical evidence for outcome reporting bias in randomized clinical trials of acupuncture: comparison of registered records and subsequent publications",
+      "title_zh": "注册了多少项针灸试验，最后发了多少篇论文？",
+      "summary_zh": "作者找到 88 项试验和 96 篇报告。其中 17 项在研究开始前注册，36 篇报告没有给出注册号。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13063-014-0545-5",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25626862/",
+        "Europe PMC": "https://europepmc.org/article/MED/25626862",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4320495/"
+      },
+      "doi": "10.1186/s13063-014-0545-5",
+      "paper_title": "Empirical evidence for outcome reporting bias in randomized clinical trials of acupuncture: comparison of registered records and subsequent publications",
+      "pmid": "25626862",
+      "authors": [
+        "Chun-Xiang Su",
+        "Mei Han",
+        "Jun Ren",
+        "Wen-Yuan Li",
+        "Shu-Jin Yue",
+        "Yu-Fang Hao",
+        "Jian-Ping Liu"
+      ],
+      "first_author": "Chun-Xiang Su",
+      "year": 2015,
+      "venue": "Trials",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "16",
+      "article_number": "28",
+      "date": "2015.01.27",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-32082988",
+        "paper-pmid-38772884",
+        "paper-pmid-36944314",
+        "paper-pmid-23864210",
+        "paper-pmid-31581278",
+        "ds-acupuncture-pain-trial-links"
+      ]
+    },
+    {
+      "id": "paper-pmid-32082988",
+      "type": "resource",
+      "name": "Clinical trial registration, and publication in acupuncture studies: A systematic review",
+      "title_zh": "哪些针灸试验登记后能找到发表记录？",
+      "summary_zh": "研究汇集 43 个国家和地区的 1,758 条注册信息，继续追踪其中的发表记录。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2020.01.008",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32082988/",
+        "Europe PMC": "https://europepmc.org/article/MED/32082988",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7021548/"
+      },
+      "doi": "10.1016/j.imr.2020.01.008",
+      "paper_title": "Clinical trial registration, and publication in acupuncture studies: A systematic review",
+      "pmid": "32082988",
+      "authors": [
+        "Yuto Matsuura",
+        "Naomi Takazawa Wlch",
+        "Tomomi Sakai",
+        "Kiichiro Tsutani"
+      ],
+      "first_author": "Yuto Matsuura",
+      "year": 2020,
+      "venue": "Integr Med Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "9",
+      "issue": "1",
+      "pages": "56-61",
+      "date": "2020.01.20",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09",
+        "paper-pmid-25626862",
+        "preprint-acupuncture-registry-completeness"
+      ]
+    },
+    {
+      "id": "paper-pmid-23555686",
+      "type": "resource",
+      "name": "Registration quality assessment of acupuncture clinical trials",
+      "title_zh": "针灸试验登记表的哪些字段容易缺失？",
+      "summary_zh": "团队抽查 11 个注册平台的 740 条记录，逐项核对 20 个字段。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1371/journal.pone.0059506",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23555686/",
+        "Europe PMC": "https://europepmc.org/article/MED/23555686",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3610907/"
+      },
+      "doi": "10.1371/journal.pone.0059506",
+      "paper_title": "Registration quality assessment of acupuncture clinical trials",
+      "pmid": "23555686",
+      "authors": [
+        "Jing Gu",
+        "Ye Zhao",
+        "Xiaogang Wang",
+        "Jianjun Jiang",
+        "Jinhui Tian",
+        "Kehu Yang"
+      ],
+      "first_author": "Jing Gu",
+      "year": 2013,
+      "venue": "PLoS One",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "8",
+      "issue": "3",
+      "article_number": "e59506",
+      "date": "2013.03.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-20543992"
+      ]
+    },
+    {
+      "id": "paper-pmid-36944314",
+      "type": "resource",
+      "name": "The Consistency between Registered Acupuncture-Moxibustion Clinical Studies and Their Published Studies and Update Status of Registered Information",
+      "title_zh": "针灸注册信息和正式发表的内容能否对上？",
+      "summary_zh": "研究从 425 项针灸临床研究登记出发，查到其中 46 项的结果论文，并核对注册信息的更新。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1159/000530245",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36944314/",
+        "Europe PMC": "https://europepmc.org/article/MED/36944314"
+      },
+      "doi": "10.1159/000530245",
+      "paper_title": "The Consistency between Registered Acupuncture-Moxibustion Clinical Studies and Their Published Studies and Update Status of Registered Information",
+      "pmid": "36944314",
+      "authors": [
+        "Yali Liu",
+        "Shu Wang",
+        "Wenjie Chen",
+        "Yingxin Tan",
+        "Wangqing Dun",
+        "Yuan Zhang",
+        "Tingting Lu",
+        "Xuejing Hou",
+        "Jia Liu"
+      ],
+      "first_author": "Yali Liu",
+      "year": 2023,
+      "venue": "Complement Med Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "30",
+      "issue": "4",
+      "pages": "307-316",
+      "date": "2023.03.21",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-25626862",
+        "paper-pmid-31581278",
+        "paper-pmid-20543992",
+        "tool-acupuncture-vertigo-registry"
+      ]
+    },
+    {
+      "id": "paper-pmid-40180445",
+      "type": "resource",
+      "name": "Incomplete reporting and spin in acupuncture randomised controlled trials: a cross-sectional meta-epidemiological study",
+      "title_zh": "如何发现针灸试验报告里被淡化的结果？",
+      "summary_zh": "研究检查 476 项试验的报告完整性、数据分享和对结果的选择性强调。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/bmjebm-2024-113364",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40180445/",
+        "Europe PMC": "https://europepmc.org/article/MED/40180445",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12320602/",
+        "OSF 2wte6": "https://doi.org/10.17605/osf.io/2wte6",
+        "OSF 9xdn4": "https://doi.org/10.17605/osf.io/9xdn4"
+      },
+      "doi": "10.1136/bmjebm-2024-113364",
+      "paper_title": "Incomplete reporting and spin in acupuncture randomised controlled trials: a cross-sectional meta-epidemiological study",
+      "pmid": "40180445",
+      "authors": [
+        "Yuting Duan",
+        "Pinge Zhao",
+        "Yuening Deng",
+        "Zhirui Xu",
+        "Siqi Wu",
+        "Lin Shi",
+        "Feng Jiang",
+        "Shujuan Liu",
+        "Xinyu Li",
+        "Binbin Tang",
+        "Jinjin Zhou",
+        "Lin Yu"
+      ],
+      "first_author": "Yuting Duan",
+      "year": 2025,
+      "venue": "BMJ Evid Based Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "30",
+      "issue": "4",
+      "pages": "259-267",
+      "date": "2025.07.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-31581278",
+        "paper-pmid-25079926"
+      ]
+    },
+    {
+      "id": "paper-pmid-38772884",
+      "type": "resource",
+      "name": "Exploration of registration and the risk of bias in acupuncture randomised controlled trials: a systematic review protocol",
+      "title_zh": "如何研究注册时间与偏倚风险之间的关系？",
+      "summary_zh": "作者预先列出筛选和评价针灸随机试验的方法，准备比较不同注册情况的研究。",
+      "tags": [
+        "protocol",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/bmjopen-2023-083213",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38772884/",
+        "Europe PMC": "https://europepmc.org/article/MED/38772884",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110577/"
+      },
+      "doi": "10.1136/bmjopen-2023-083213",
+      "paper_title": "Exploration of registration and the risk of bias in acupuncture randomised controlled trials: a systematic review protocol",
+      "pmid": "38772884",
+      "authors": [
+        "Yuting Duan",
+        "Yuening Deng",
+        "Binbin Tang",
+        "Zhirui Xu",
+        "Xiaolin Ye",
+        "Manyi Lu",
+        "Shujuan Liu",
+        "Linghui Xiong",
+        "Weifeng Zhu",
+        "Lin Yu",
+        "Pinge Zhao"
+      ],
+      "first_author": "Yuting Duan",
+      "year": 2024,
+      "venue": "BMJ Open",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "14",
+      "issue": "5",
+      "article_number": "e083213",
+      "date": "2024.05.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Study protocol",
+      "related_ids": [
+        "paper-pmid-25626862",
+        "paper-pmid-31581278"
+      ]
+    },
+    {
+      "id": "surv-pmid-40210575",
+      "type": "survey",
+      "name": "Current situation of clinical trial registration in acupuncture anesthesia: A scoping review",
+      "title_zh": "从注册平台看针刺麻醉研究的覆盖范围",
+      "summary_zh": "范围综述纳入 21 个国家的 166 项登记试验，整理研究关注的症状和设计。",
+      "tags": [
+        "research",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.joim.2025.03.003",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40210575/",
+        "Europe PMC": "https://europepmc.org/article/MED/40210575"
+      },
+      "doi": "10.1016/j.joim.2025.03.003",
+      "paper_title": "Current situation of clinical trial registration in acupuncture anesthesia: A scoping review",
+      "pmid": "40210575",
+      "authors": [
+        "Yue Li",
+        "You-Ning Liu",
+        "Zhen Guo",
+        "Mu-En Gu",
+        "Wen-Jia Wang",
+        "Yi Zhu",
+        "Xiao-Jun Zhuang",
+        "Li-Ming Chen",
+        "Jia Zhou",
+        "Jing Li"
+      ],
+      "first_author": "Yue Li",
+      "year": 2025,
+      "venue": "J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "23",
+      "issue": "3",
+      "pages": "256-263",
+      "date": "2025.03.22",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-aakd-zenodo",
+        "paper-pmid-36048280"
+      ]
+    },
+    {
+      "id": "paper-pmid-36048280",
+      "type": "resource",
+      "name": "The characteristics of registered acupuncture clinical trials enrolling cancer patients",
+      "title_zh": "肿瘤领域的针灸试验研究了哪些问题？",
+      "summary_zh": "作者按病种和症状整理 19 个国家的 222 项登记试验，区分了 17 类肿瘤和 32 种症状。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s00520-022-07331-9",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36048280/",
+        "Europe PMC": "https://europepmc.org/article/MED/36048280"
+      },
+      "doi": "10.1007/s00520-022-07331-9",
+      "paper_title": "The characteristics of registered acupuncture clinical trials enrolling cancer patients",
+      "pmid": "36048280",
+      "authors": [
+        "Ming Jin",
+        "Lulu Xie",
+        "Ni Mao",
+        "Jianzi Wei",
+        "Junchao Chen",
+        "Xuefen Chen",
+        "Huijuan Mao"
+      ],
+      "first_author": "Ming Jin",
+      "year": 2022,
+      "venue": "Support Care Cancer",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "30",
+      "issue": "12",
+      "pages": "10461-10470",
+      "date": "2022.09.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-23864210",
+        "surv-pmid-40210575"
+      ]
+    },
+    {
+      "id": "paper-pmid-31581278",
+      "type": "resource",
+      "name": "Trial registration as a safeguard against outcome reporting bias and spin? A case study of randomized controlled trials of acupuncture",
+      "title_zh": "提前注册后，论文里的主要结局还会变吗？",
+      "summary_zh": "研究纳入 322 项试验。在提前注册并明确主要结局的 64 项中，有 25 项发表时的主要结局与登记存在差异。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1371/journal.pone.0223305",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31581278/",
+        "Europe PMC": "https://europepmc.org/article/MED/31581278",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776391/"
+      },
+      "doi": "10.1371/journal.pone.0223305",
+      "paper_title": "Trial registration as a safeguard against outcome reporting bias and spin? A case study of randomized controlled trials of acupuncture",
+      "pmid": "31581278",
+      "authors": [
+        "Jiyoon Won",
+        "Seoyeon Kim",
+        "Inhu Bae",
+        "Hyangsook Lee"
+      ],
+      "first_author": "Jiyoon Won",
+      "year": 2019,
+      "venue": "PLoS One",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "14",
+      "issue": "10",
+      "article_number": "e0223305",
+      "date": "2019.10.03",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-40180445",
+        "paper-pmid-38772884",
+        "paper-pmid-36944314",
+        "paper-pmid-23864210",
+        "paper-pmid-25626862",
+        "protocol-osf-m5jrk"
+      ]
+    },
+    {
+      "id": "paper-pmid-23864210",
+      "type": "resource",
+      "name": "Prospective registration, bias risk and outcome-reporting bias in randomised clinical trials of traditional Chinese medicine: an empirical methodological study",
+      "title_zh": "怎样追踪中医临床试验的注册和发表？",
+      "summary_zh": "研究从 1,096 项已登记的中医随机试验中识别出 505 项完成的研究，继续检查报告偏倚。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/bmjopen-2013-002968",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23864210/",
+        "Europe PMC": "https://europepmc.org/article/MED/23864210",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3717464/"
+      },
+      "doi": "10.1136/bmjopen-2013-002968",
+      "paper_title": "Prospective registration, bias risk and outcome-reporting bias in randomised clinical trials of traditional Chinese medicine: an empirical methodological study",
+      "pmid": "23864210",
+      "authors": [
+        "Jian-Ping Liu",
+        "Mei Han",
+        "Xin-Xue Li",
+        "Yu-Jie Mu",
+        "George Lewith",
+        "Yu-Yi Wang",
+        "Claudia M Witt",
+        "Guo-Yan Yang",
+        "Eric Manheimer",
+        "Torkel Snellingen",
+        "Brian Berman",
+        "Christian Gluud"
+      ],
+      "first_author": "Jian-Ping Liu",
+      "year": 2013,
+      "venue": "BMJ Open",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "3",
+      "issue": "7",
+      "article_number": "e002968",
+      "date": "2013.07.16",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36048280",
+        "surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09",
+        "paper-pmid-25626862",
+        "paper-pmid-31581278"
+      ]
+    },
+    {
+      "id": "paper-pmid-31694626",
+      "type": "resource",
+      "name": "Placebo design in WHO-registered trials of Chinese herbal medicine need improvements",
+      "title_zh": "中药安慰剂设计在登记表中写清楚了吗？",
+      "summary_zh": "1999 至 2017 年间登记的 889 项中药干预试验中，有 363 项采用中药安慰剂对照设计。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-019-2722-2",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31694626/",
+        "Europe PMC": "https://europepmc.org/article/MED/31694626",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6836479/"
+      },
+      "doi": "10.1186/s12906-019-2722-2",
+      "paper_title": "Placebo design in WHO-registered trials of Chinese herbal medicine need improvements",
+      "pmid": "31694626",
+      "authors": [
+        "Xuan Zhang",
+        "Ran Tian",
+        "Chen Zhao",
+        "Xudong Tang",
+        "Aiping Lu",
+        "Zhaoxiang Bian"
+      ],
+      "first_author": "Xuan Zhang",
+      "year": 2019,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "19",
+      "issue": "1",
+      "article_number": "299",
+      "date": "2019.11.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-28654980"
+      ]
+    },
+    {
+      "id": "paper-pmid-41507534",
+      "type": "resource",
+      "name": "Application of patient-reported outcomes in clinical trials of traditional Chinese medicine registered in international clinical trials registry platform, from 2010 to 2022: a cross-sectional study",
+      "title_zh": "试验写了患者报告结局，能找到具体量表吗？",
+      "summary_zh": "作者核对 7,783 项试验，4,858 项列明测量工具，850 项提到患者报告结局却未说明工具。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s41687-025-00982-2",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41507534/",
+        "Europe PMC": "https://europepmc.org/article/MED/41507534",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12881188/"
+      },
+      "doi": "10.1186/s41687-025-00982-2",
+      "paper_title": "Application of patient-reported outcomes in clinical trials of traditional Chinese medicine registered in international clinical trials registry platform, from 2010 to 2022: a cross-sectional study",
+      "pmid": "41507534",
+      "authors": [
+        "Yuanyuan Lin",
+        "Xiaowen Zhang",
+        "Zhenqian Xu",
+        "Lin Liu",
+        "Chen Shen",
+        "Mei Han",
+        "Huijuan Cao",
+        "Yutong Fei",
+        "Jianping Liu",
+        "Hongguo Rong",
+        "Chunxia Zhou"
+      ],
+      "first_author": "Yuanyuan Lin",
+      "year": 2026,
+      "venue": "J Patient Rep Outcomes",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "10",
+      "issue": "1",
+      "article_number": "18",
+      "date": "2026.01.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-32680474"
+      ]
+    },
+    {
+      "id": "paper-pmid-43004753",
+      "type": "resource",
+      "name": "SPIRIT-A: An Extension of SPIRIT 2025 for Acupuncture Clinical Trial Protocols",
+      "title_zh": "SPIRIT-A 怎样核对针灸临床试验方案？",
+      "summary_zh": "来自 10 个国家的 34 位专家参与咨询。最终清单用 34 个条目、57 个子项补充 SPIRIT 2025。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1111/jebm.70208",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43004753/",
+        "Europe PMC": "https://europepmc.org/article/MED/43004753"
+      },
+      "doi": "10.1111/jebm.70208",
+      "paper_title": "SPIRIT-A: An Extension of SPIRIT 2025 for Acupuncture Clinical Trial Protocols",
+      "pmid": "43004753",
+      "authors": [
+        "Yuting Duan",
+        "Huishan Lin",
+        "Zifeng Zhou",
+        "Myeong Soo Lee",
+        "Terje Alraek",
+        "An-Wen Chan",
+        "Yaolong Chen",
+        "Ye-Seul Lee",
+        "Tae-Hun Kim",
+        "Jianping Liu",
+        "Cunzhi Liu",
+        "Yi Guo",
+        "Shiyan Yan",
+        "Xiangping He",
+        "Lin Shi",
+        "Zhirui Xu",
+        "Xufei Luo",
+        "Kim Sia Sng",
+        "Etienne Ngeh",
+        "Karen Spruyt",
+        "Boram Lee",
+        "Alessandra Poini",
+        "Carlo Maria Giovanardi",
+        "Janne Estill",
+        "Yuto Matsuura",
+        "Stephen Birch",
+        "Li Shih Min",
+        "Zhaoxiang Bian",
+        "Lin Yu"
+      ],
+      "first_author": "Yuting Duan",
+      "year": 2026,
+      "venue": "J Evid Based Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "19",
+      "issue": "4",
+      "article_number": "e70208",
+      "date": "2026.11.09",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "paper-pmid-32680474",
+        "paper-pmid-20543992"
+      ]
+    },
+    {
+      "id": "paper-pmid-20543992",
+      "type": "resource",
+      "name": "Revised STandards for Reporting Interventions in Clinical Trials of Acupuncture (STRICTA): extending the CONSORT statement",
+      "title_zh": "STRICTA 2010 针灸试验干预报告清单",
+      "summary_zh": "修订版补充 CONSORT 对针灸干预的描述要求，帮助读者找到研究依据、干预细节、人员背景和对照信息。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1371/journal.pmed.1000261",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20543992/",
+        "Europe PMC": "https://europepmc.org/article/MED/20543992",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2882429/",
+        "EQUATOR": "https://equator-network.org/reporting-guidelines/consort-stricta/index.html",
+        "同版 PMID 20615861": "https://pubmed.ncbi.nlm.nih.gov/20615861/",
+        "中文题录": "https://pubmed.ncbi.nlm.nih.gov/20836969/",
+        "同版 PMID 20954957": "https://pubmed.ncbi.nlm.nih.gov/20954957/",
+        "同版 PMID 21349059": "https://pubmed.ncbi.nlm.nih.gov/21349059/"
+      },
+      "doi": "10.1371/journal.pmed.1000261",
+      "paper_title": "Revised STandards for Reporting Interventions in Clinical Trials of Acupuncture (STRICTA): extending the CONSORT statement",
+      "pmid": "20543992",
+      "authors": [
+        "Hugh MacPherson",
+        "Douglas G Altman",
+        "Richard Hammerschlag",
+        "Li Youping",
+        "Wu Taixiang",
+        "Adrian White",
+        "David Moher",
+        "STRICTA Revision Group"
+      ],
+      "first_author": "Hugh MacPherson",
+      "year": 2010,
+      "venue": "PLoS Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "7",
+      "issue": "6",
+      "article_number": "e1000261",
+      "date": "2010.06.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "paper-pmid-31519276",
+        "paper-pmid-34091023",
+        "paper-pmid-25079926",
+        "paper-pmid-36944314",
+        "paper-pmid-23555686",
+        "paper-pmid-42118131",
+        "paper-pmid-43004753",
+        "ds-stricta-reproduction",
+        "protocol-osf-3gjht"
+      ]
+    },
+    {
+      "id": "paper-pmid-31405367",
+      "type": "resource",
+      "name": "Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist",
+      "title_zh": "针灸系统综述该交代哪些细节？",
+      "summary_zh": "PRISMA 针灸清单新增 5 个子项并修改 6 个条目，涉及题名、研究理由、检索、资料提取和研究特征。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-019-2624-3",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31405367/",
+        "Europe PMC": "https://europepmc.org/article/MED/31405367",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689876/",
+        "EQUATOR": "https://equator-network.org/reporting-guidelines/prisma-acupuncture/"
+      },
+      "doi": "10.1186/s12906-019-2624-3",
+      "paper_title": "Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist",
+      "pmid": "31405367",
+      "authors": [
+        "Xiaoqin Wang",
+        "Yaolong Chen",
+        "Yali Liu",
+        "Liang Yao",
+        "Janne Estill",
+        "Zhaoxiang Bian",
+        "Taixiang Wu",
+        "Hongcai Shang",
+        "Myeong Soo Lee",
+        "Dang Wei",
+        "Jinhui Tian",
+        "Bin Ma",
+        "Yongfeng Wang",
+        "Guihua Tian",
+        "Kehu Yang"
+      ],
+      "first_author": "Xiaoqin Wang",
+      "year": 2019,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "19",
+      "issue": "1",
+      "article_number": "208",
+      "date": "2019.08.12",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "paper-pmid-34091023",
+        "paper-pmid-42118131",
+        "ds-prisma-acupuncture-checklist",
+        "paper-pmid-36351510"
+      ]
+    },
+    {
+      "id": "paper-pmid-34091023",
+      "type": "resource",
+      "name": "RIGHT for acupuncture: An extension of the RIGHT statement for clinical practice guidelines on acupuncture",
+      "title_zh": "怎样读一份针灸临床实践指南？",
+      "summary_zh": "RIGHT 针灸扩展把指南报告分为七部分，包含 23 个一级条目和 43 个二级条目。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jclinepi.2021.05.021",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34091023/",
+        "Europe PMC": "https://europepmc.org/article/MED/34091023"
+      },
+      "doi": "10.1016/j.jclinepi.2021.05.021",
+      "paper_title": "RIGHT for acupuncture: An extension of the RIGHT statement for clinical practice guidelines on acupuncture",
+      "pmid": "34091023",
+      "authors": [
+        "Chunzhi Tang",
+        "Yuting Duan",
+        "Yu Zhang",
+        "Yuqing Zhang",
+        "Ze Chen",
+        "Xiaorong Tang",
+        "Jingchun Zeng",
+        "David Riley",
+        "Myeong Soo Lee",
+        "Yong-Suk Kim",
+        "Hong Zhao",
+        "Gaetano Marrone",
+        "Xiaoshu Zhu",
+        "Shuqi Ge",
+        "Hao Wen",
+        "Weixuan Zhao",
+        "Xiaoyan Zheng",
+        "Ioannis Solos",
+        "Yaolong Chen",
+        "Gordon Guyatt",
+        "Liming Lu",
+        "Nenggui Xu",
+        "RIGHT (Reporting Items for Practice Guidelines in Healthcare) for Acupuncture Working Group"
+      ],
+      "first_author": "Chunzhi Tang",
+      "year": 2021,
+      "venue": "J Clin Epidemiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "139",
+      "pages": "330-339",
+      "date": "2021.06.04",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "paper-pmid-20543992",
+        "paper-pmid-31405367",
+        "paper-pmid-42118131"
+      ]
+    },
+    {
+      "id": "paper-pmid-37906211",
+      "type": "resource",
+      "name": "The SHARE: SHam Acupuncture REporting guidelines and a checklist in clinical trials",
+      "title_zh": "SHARE 如何报告模拟针灸对照？",
+      "summary_zh": "这份指南专门讨论试验中模拟针灸对照的报告方式，并提供核对清单。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1111/jebm.12560",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37906211/",
+        "Europe PMC": "https://europepmc.org/article/MED/37906211"
+      },
+      "doi": "10.1111/jebm.12560",
+      "paper_title": "The SHARE: SHam Acupuncture REporting guidelines and a checklist in clinical trials",
+      "pmid": "37906211",
+      "authors": [
+        "Peihong Ma",
+        "Xiaoyu Liu",
+        "Zhishun Liu",
+        "Yi Guo",
+        "Kehua Zhou",
+        "Zhaoxiang Bian",
+        "Chengyi Sun",
+        "Tinglan Liu",
+        "Zhiyi Xiong",
+        "Yixuan Xie",
+        "Ying Lu",
+        "Lixing Lao",
+        "Liyun He",
+        "Baoyan Liu",
+        "Cunzhi Liu",
+        "Shiyan Yan",
+        "SHARE Workgroup"
+      ],
+      "first_author": "Peihong Ma",
+      "year": 2023,
+      "venue": "J Evid Based Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "16",
+      "issue": "4",
+      "pages": "428-431",
+      "date": "2023.10.31",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "paper-pmid-42118131"
+      ]
+    },
+    {
+      "id": "paper-pmid-41450187",
+      "type": "resource",
+      "name": "REporting Guidelines for aCupuncture-Related AdverSe Event Case Reports (RECASE): Elaboration and Explanation",
+      "title_zh": "RECASE 怎样记录针灸相关不良事件病例？",
+      "summary_zh": "作者解释了病例报告清单的各项要求，帮助读者复查事件经过和因果判断依据。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1111/jebm.70099",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41450187/",
+        "Europe PMC": "https://europepmc.org/article/MED/41450187",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750481/"
+      },
+      "doi": "10.1111/jebm.70099",
+      "paper_title": "REporting Guidelines for aCupuncture-Related AdverSe Event Case Reports (RECASE): Elaboration and Explanation",
+      "pmid": "41450187",
+      "authors": [
+        "Ye-Seul Lee",
+        "Tae-Hun Kim",
+        "Jung-Won Kang",
+        "Lin Ang",
+        "Jeremy Y Ng",
+        "Stephen Birch",
+        "Terje Alræk",
+        "Lin Yu",
+        "Yuting Duan",
+        "Zhirui Xu",
+        "Myeong Soo Lee"
+      ],
+      "first_author": "Ye-Seul Lee",
+      "year": 2025,
+      "venue": "J Evid Based Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "18",
+      "issue": "4",
+      "article_number": "e70099",
+      "date": "2025.12.26",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "surv-pmid-38481267",
+        "protocol-osf-ah6my"
+      ]
+    },
+    {
+      "id": "paper-pmid-42118131",
+      "type": "resource",
+      "name": "A Compendium of Reporting Guidelines for Traditional, Complementary, and Integrative Medicine from the Enhancing the QUAlity and Transparency Of health Research (EQUATOR) Network",
+      "title_zh": "怎样为传统医学研究选择报告指南？",
+      "summary_zh": "这篇社论按研究设计、医学领域和上位规范整理 EQUATOR 收录的指南，资料截至 2026 年 3 月。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1515/jcim-2026-0073",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42118131/",
+        "Europe PMC": "https://europepmc.org/article/MED/42118131"
+      },
+      "doi": "10.1515/jcim-2026-0073",
+      "paper_title": "A Compendium of Reporting Guidelines for Traditional, Complementary, and Integrative Medicine from the Enhancing the QUAlity and Transparency Of health Research (EQUATOR) Network",
+      "pmid": "42118131",
+      "authors": [
+        "Jeremy Y Ng",
+        "Niveen Syed",
+        "David Moher"
+      ],
+      "first_author": "Jeremy Y Ng",
+      "year": 2026,
+      "venue": "J Complement Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "23",
+      "issue": "2",
+      "pages": "206-227",
+      "date": "2026.05.12",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Editorial",
+      "related_ids": [
+        "paper-pmid-38799120",
+        "paper-pmid-20543992",
+        "paper-pmid-28654980",
+        "paper-pmid-31405367",
+        "paper-pmid-31519276",
+        "paper-pmid-34091023",
+        "paper-pmid-37906211"
+      ]
+    },
+    {
+      "id": "paper-pmid-28654980",
+      "type": "resource",
+      "name": "CONSORT Extension for Chinese Herbal Medicine Formulas 2017: Recommendations, Explanation, and Elaboration",
+      "title_zh": "中药复方随机试验的 CONSORT 2017 扩展",
+      "summary_zh": "这份扩展结合中药复方研究解释报告要求，并提供示例，涉及干预描述和不良事件。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.7326/m16-2977",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28654980/",
+        "Europe PMC": "https://europepmc.org/article/MED/28654980",
+        "EQUATOR": "https://equator-network.org/reporting-guidelines/consort-chinese-herbal-medicine-formulas/",
+        "译本 PMID 28654957": "https://pubmed.ncbi.nlm.nih.gov/28654957/",
+        "译本 PMID 28654988": "https://pubmed.ncbi.nlm.nih.gov/28654988/",
+        "学术评论": "https://pubmed.ncbi.nlm.nih.gov/28857507/"
+      },
+      "doi": "10.7326/m16-2977",
+      "paper_title": "CONSORT Extension for Chinese Herbal Medicine Formulas 2017: Recommendations, Explanation, and Elaboration",
+      "pmid": "28654980",
+      "authors": [
+        "Chung-Wah Cheng",
+        "Tai-Xiang Wu",
+        "Hong-Cai Shang",
+        "You-Ping Li",
+        "Douglas G Altman",
+        "David Moher",
+        "Zhao-Xiang Bian",
+        "CONSORT-CHM Formulas 2017 Group"
+      ],
+      "first_author": "Chung-Wah Cheng",
+      "year": 2017,
+      "venue": "Ann Intern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "167",
+      "issue": "2",
+      "pages": "112-121",
+      "date": "2017.06.27",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "paper-pmid-31519276",
+        "paper-pmid-31694626",
+        "paper-pmid-42118131",
+        "paper-pmid-38464724"
+      ]
+    },
+    {
+      "id": "paper-pmid-38464724",
+      "type": "resource",
+      "name": "Evaluation of compliance of CONSORT-CHM formula 2017 in randomized controlled trials of Chinese herbal medicine formulas: protocol of a five-year review",
+      "title_zh": "研究人员计划怎样检查中药复方试验的报告质量？",
+      "summary_zh": "作者设计了五年范围的回顾方案，安排成对评审者独立核对 CONSORT 中药复方扩展条目。",
+      "tags": [
+        "protocol",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2024.1287262",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38464724/",
+        "Europe PMC": "https://europepmc.org/article/MED/38464724",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921883/",
+        "OSF": "https://osf.io/xpn7f/"
+      },
+      "doi": "10.3389/fphar.2024.1287262",
+      "paper_title": "Evaluation of compliance of CONSORT-CHM formula 2017 in randomized controlled trials of Chinese herbal medicine formulas: protocol of a five-year review",
+      "pmid": "38464724",
+      "authors": [
+        "Juan Wang",
+        "Chung Wah Cheng",
+        "Yalin Jiao",
+        "Dongni Shi",
+        "Yaochen Wang",
+        "Han Li",
+        "Nana Wang",
+        "Xihong Wang",
+        "Yuqin Li",
+        "Feng Liang",
+        "Shufeng Luo",
+        "Fei Han",
+        "Ji Li",
+        "Ping Wang",
+        "Aiping Lyu",
+        "Zhaoxiang Bian",
+        "Xuan Zhang"
+      ],
+      "first_author": "Juan Wang",
+      "year": 2024,
+      "venue": "Front Pharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "15",
+      "article_number": "1287262",
+      "date": "2024.02.23",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Study protocol",
+      "related_ids": [
+        "paper-pmid-28654980"
+      ]
+    },
+    {
+      "id": "paper-pmid-31519276",
+      "type": "resource",
+      "name": "CONSORT extension for reporting N-of-1 trials for traditional Chinese medicine (CENT for TCM) : Recommendations, explanation and elaboration",
+      "title_zh": "单一受试者中医试验的 CENT 报告规范",
+      "summary_zh": "清单设六个领域、25 个条目，其中 8 项依据 CENT 2015 扩展说明。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ctim.2019.08.014",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31519276/",
+        "Europe PMC": "https://europepmc.org/article/MED/31519276"
+      },
+      "doi": "10.1016/j.ctim.2019.08.014",
+      "paper_title": "CONSORT extension for reporting N-of-1 trials for traditional Chinese medicine (CENT for TCM) : Recommendations, explanation and elaboration",
+      "pmid": "31519276",
+      "authors": [
+        "Jiang Li",
+        "Jia-Yuan Hu",
+        "Jing-Bo Zhai",
+        "Jun-Qiang Niu",
+        "Joey S W Kwong",
+        "Long Ge",
+        "Bo Li",
+        "Qi Wang",
+        "Xiao-Qin Wang",
+        "Dang Wei",
+        "Jin-Hui Tian",
+        "Bin Ma",
+        "Ke-Hu Yang",
+        "Min Dai",
+        "Gui-Hua Tian",
+        "Hong-Cai Shang",
+        "CENT for TCM Working Group"
+      ],
+      "first_author": "Jiang Li",
+      "year": 2019,
+      "venue": "Complement Ther Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "46",
+      "pages": "180-188",
+      "date": "2019.08.25",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "paper-pmid-20543992",
+        "paper-pmid-28654980",
+        "paper-pmid-42118131"
+      ]
+    },
+    {
+      "id": "paper-pmid-43223736",
+      "type": "resource",
+      "name": "CONSORT extension for randomized trials of integrative Chinese and Western medicine (ICWM): Explanation and elaboration",
+      "title_zh": "中西医结合试验如何说明两组的实际差别？",
+      "summary_zh": "CONSORT-ICWM 解释如何同时报告中医与生物医学框架下的干预和比较条件。",
+      "tags": [
+        "standard",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.joim.2026.12.005",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43223736/",
+        "Europe PMC": "https://europepmc.org/article/MED/43223736"
+      },
+      "doi": "10.1016/j.joim.2026.12.005",
+      "paper_title": "CONSORT extension for randomized trials of integrative Chinese and Western medicine (ICWM): Explanation and elaboration",
+      "pmid": "43223736",
+      "authors": [
+        "Juan Wang",
+        "Xuan Zhang",
+        "Ping Wang",
+        "Fei Han",
+        "Ji Li",
+        "Ai-Ping Lyu",
+        "Zhao-Xiang Bian"
+      ],
+      "first_author": "Juan Wang",
+      "year": 2026,
+      "venue": "J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "pages": "S2095-4964(26)00167-6",
+      "date": "2026.12.11",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "document_type": "Reporting guideline",
+      "related_ids": [
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9"
+      ]
+    },
+    {
+      "id": "paper-pmid-40030942",
+      "type": "resource",
+      "name": "A Feature-Aware Approach to Acupoint Compatibility Prediction Using Residual Graph Attention Networks and Matrix Factorization",
+      "title_zh": "用残差图注意力网络预测配穴关系",
+      "summary_zh": "FRGATMF 结合残差图注意力与矩阵分解，在一份针灸数据和三份公开数据上与七种方法比较。",
+      "tags": [
+        "graph",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/jbhi.2024.3525040",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40030942/",
+        "Europe PMC": "https://europepmc.org/article/MED/40030942"
+      },
+      "doi": "10.1109/jbhi.2024.3525040",
+      "paper_title": "A Feature-Aware Approach to Acupoint Compatibility Prediction Using Residual Graph Attention Networks and Matrix Factorization",
+      "pmid": "40030942",
+      "authors": [
+        "Ruiling Li",
+        "Ying Pan",
+        "Song Wu",
+        "Li Ma",
+        "Limei Peng"
+      ],
+      "first_author": "Ruiling Li",
+      "year": 2025,
+      "venue": "IEEE J Biomed Health Inform",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "5",
+      "pages": "3750-3761",
+      "date": "2025.05.06",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "tool-acugrl-zenodo",
+        "acu-gnn-bert"
+      ]
+    },
+    {
+      "id": "paper-pmid-16338802",
+      "type": "resource",
+      "name": "Representing different views of acupuncture in a single ontology",
+      "title_zh": "不同针灸理论可以放进同一本体吗？",
+      "summary_zh": "文章讨论如何让同一个知识系统容纳多种针灸观点，并保留概念之间的差别。",
+      "tags": [
+        "graph",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1080/14639230500298925",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/16338802/",
+        "Europe PMC": "https://europepmc.org/article/MED/16338802"
+      },
+      "doi": "10.1080/14639230500298925",
+      "paper_title": "Representing different views of acupuncture in a single ontology",
+      "pmid": "16338802",
+      "authors": [
+        "Y Gao",
+        "S Kay"
+      ],
+      "first_author": "Y Gao",
+      "year": 2005,
+      "venue": "Med Inform Internet Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "30",
+      "issue": "2",
+      "pages": "143-150",
+      "date": "2005.06.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "hist-2004-ontology-development-for-uni",
+        "ds-acukg"
+      ]
+    },
+    {
+      "id": "paper-pmid-39777888",
+      "type": "resource",
+      "name": "[Acupoint selection patterns for epilepsy in ancient texts based on visual network analysis]",
+      "title_zh": "从古籍中的 205 首针灸处方读选穴规律",
+      "summary_zh": "研究用可视化网络整理古籍中的癫痫相关针灸处方，比较古代病名、分类和选穴记录。",
+      "tags": [
+        "graph",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20240308-0001",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39777888/",
+        "Europe PMC": "https://europepmc.org/article/MED/39777888"
+      },
+      "doi": "10.13703/j.0255-2930.20240308-0001",
+      "paper_title": "[Acupoint selection patterns for epilepsy in ancient texts based on visual network analysis]",
+      "pmid": "39777888",
+      "authors": [
+        "Wentao Yang",
+        "Hua Cui",
+        "Chaojie Wang",
+        "Xuan Wang",
+        "Weiping Cheng"
+      ],
+      "first_author": "Wentao Yang",
+      "year": 2025,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "45",
+      "issue": "1",
+      "pages": "123-130",
+      "date": "2025.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-acupuncture-schema-qa",
+        "ds-acu-ikd"
+      ]
+    },
+    {
+      "id": "surv-pmid-42967503",
+      "type": "survey",
+      "name": "Evidence Mapping, Certainty Appraisal, and Acupoint Prescription Pattern Mining of Acupuncture for Poststroke Dysphagia: An Overview of Systematic Reviews",
+      "title_zh": "怎样把针灸处方规律与综述证据质量放在一起读？",
+      "summary_zh": "作者梳理卒中后吞咽障碍的 45 篇综述与荟萃分析，同时考察原始研究重叠、证据质量和处方模式。",
+      "tags": [
+        "research",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/brb3.71887",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42967503/",
+        "Europe PMC": "https://europepmc.org/article/MED/42967503",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13724206/"
+      },
+      "doi": "10.1002/brb3.71887",
+      "paper_title": "Evidence Mapping, Certainty Appraisal, and Acupoint Prescription Pattern Mining of Acupuncture for Poststroke Dysphagia: An Overview of Systematic Reviews",
+      "pmid": "42967503",
+      "authors": [
+        "Guohao Lan",
+        "Minmin Wu",
+        "Jiongliang Zhang",
+        "Yuxuan Li",
+        "Yuting Wang",
+        "Yumeng Su",
+        "Zhiliang Dong",
+        "Xiangyu Wei",
+        "Luwen Zhu"
+      ],
+      "first_author": "Guohao Lan",
+      "year": 2026,
+      "venue": "Brain Behav",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "16",
+      "issue": "11",
+      "article_number": "e71887",
+      "date": "2026.11.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-acupoint-evidence-audit",
+        "surv-pmid-35667716"
+      ]
+    },
+    {
+      "id": "paper-pmid-36351510",
+      "type": "resource",
+      "name": "Reporting and methodological quality of acupuncture network meta-analyses could be improved: an evidence mapping",
+      "title_zh": "113 项针灸网状荟萃分析报告得完整吗？",
+      "summary_zh": "作者从 113 项网状荟萃分析中梳理研究方法、报告情况和干预类型。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jclinepi.2022.11.004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36351510/",
+        "Europe PMC": "https://europepmc.org/article/MED/36351510"
+      },
+      "doi": "10.1016/j.jclinepi.2022.11.004",
+      "paper_title": "Reporting and methodological quality of acupuncture network meta-analyses could be improved: an evidence mapping",
+      "pmid": "36351510",
+      "authors": [
+        "Yan Wang",
+        "Nan Chen",
+        "Kangle Guo",
+        "Yanfei Li",
+        "Fenfen E",
+        "Chaoqun Yang",
+        "Xue Shang",
+        "Xiuxia Li",
+        "Kehu Yang"
+      ],
+      "first_author": "Yan Wang",
+      "year": 2023,
+      "venue": "J Clin Epidemiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "153",
+      "pages": "1-12",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-38521419",
+        "paper-pmid-31405367"
+      ]
+    },
+    {
+      "id": "surv-pmid-35667716",
+      "type": "survey",
+      "name": "Evidence mapping and overview of systematic reviews of the effects of acupuncture therapies",
+      "title_zh": "针灸证据地图包含哪些系统综述？",
+      "summary_zh": "研究找到 120 篇系统综述，梳理研究主题，并在加入新研究后重新分析部分结果。",
+      "tags": [
+        "research",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/bmjopen-2021-056803",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35667716/",
+        "Europe PMC": "https://europepmc.org/article/MED/35667716",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9171228/"
+      },
+      "doi": "10.1136/bmjopen-2021-056803",
+      "paper_title": "Evidence mapping and overview of systematic reviews of the effects of acupuncture therapies",
+      "pmid": "35667716",
+      "authors": [
+        "Liming Lu",
+        "Yuqing Zhang",
+        "Shuqi Ge",
+        "Hao Wen",
+        "Xiaorong Tang",
+        "Jing Chun Zeng",
+        "Lai Wang",
+        "Zhao Zeng",
+        "Gabriel Rada",
+        "Camila Ávila",
+        "Camilo Vergara",
+        "Rouhao Chen",
+        "Yu Dong",
+        "Xiaojing Wei",
+        "Wen Luo",
+        "Lin Wang",
+        "Gordon Guyatt",
+        "Chun-Zhi Tang",
+        "Neng-Gui Xu"
+      ],
+      "first_author": "Liming Lu",
+      "year": 2022,
+      "venue": "BMJ Open",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "12",
+      "issue": "6",
+      "article_number": "e056803",
+      "date": "2022.06.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-pmid-42967503"
+      ]
+    },
+    {
+      "id": "paper-pmid-38521419",
+      "type": "resource",
+      "name": "Reporting quality of acupuncture overviews: A methodological investigation based on the PRIOR statement",
+      "title_zh": "用 PRIOR 清单检查针灸综述再评价",
+      "summary_zh": "研究检查 2006 至 2022 年发表的 49 篇综述再评价，分析报告完整性及相关因素。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ctim.2024.103034",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38521419/",
+        "Europe PMC": "https://europepmc.org/article/MED/38521419"
+      },
+      "doi": "10.1016/j.ctim.2024.103034",
+      "paper_title": "Reporting quality of acupuncture overviews: A methodological investigation based on the PRIOR statement",
+      "pmid": "38521419",
+      "authors": [
+        "Tingting Lu",
+        "Bin Liu",
+        "Cuncun Lu",
+        "Zouxi Du",
+        "Kehu Yang",
+        "Long Ge"
+      ],
+      "first_author": "Tingting Lu",
+      "year": 2024,
+      "venue": "Complement Ther Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "82",
+      "article_number": "103034",
+      "date": "2024.03.21",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36351510"
+      ]
+    },
+    {
+      "id": "paper-pmid-32987161",
+      "type": "resource",
+      "name": "Agreement of Risk-of -Bias varied in systematic reviews on acupuncture and was associated with methodological quality",
+      "title_zh": "同一项针灸试验为什么会得到不同的偏倚判断？",
+      "summary_zh": "研究对照 109 篇系统综述涉及的 241 项试验，各评价领域内的分歧比例从 25% 到 44% 不等。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jclinepi.2020.08.017",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32987161/",
+        "Europe PMC": "https://europepmc.org/article/MED/32987161"
+      },
+      "doi": "10.1016/j.jclinepi.2020.08.017",
+      "paper_title": "Agreement of Risk-of -Bias varied in systematic reviews on acupuncture and was associated with methodological quality",
+      "pmid": "32987161",
+      "authors": [
+        "Youlin Long",
+        "Shanxia Luo",
+        "Rui Chen",
+        "Wenzhe Xiao",
+        "Xin Wang",
+        "Tengyue Hu",
+        "Qiong Guo",
+        "Liu Yang",
+        "Yifan Cheng",
+        "Yifei Lin",
+        "Jin Huang",
+        "Liang Du"
+      ],
+      "first_author": "Youlin Long",
+      "year": 2021,
+      "venue": "J Clin Epidemiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "129",
+      "pages": "12-20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-stricta-reproduction",
+        "paper-pmid-32811166"
+      ]
+    },
+    {
+      "id": "paper-pmid-25079926",
+      "type": "resource",
+      "name": "Assessment of the quality of reporting in randomised controlled trials of acupuncture in the Korean literature using the CONSORT statement and STRICTA guidelines",
+      "title_zh": "韩国期刊的针灸试验怎样报告干预细节？",
+      "summary_zh": "研究对 146 项试验核查 CONSORT，对其中 90 项涉及针刺的试验另用 STRICTA 核对。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/bmjopen-2014-005068",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25079926/",
+        "Europe PMC": "https://europepmc.org/article/MED/25079926",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4120411/"
+      },
+      "doi": "10.1136/bmjopen-2014-005068",
+      "paper_title": "Assessment of the quality of reporting in randomised controlled trials of acupuncture in the Korean literature using the CONSORT statement and STRICTA guidelines",
+      "pmid": "25079926",
+      "authors": [
+        "Kun Hyung Kim",
+        "Jung Won Kang",
+        "Myeong Soo Lee",
+        "Jae-Dong Lee"
+      ],
+      "first_author": "Kun Hyung Kim",
+      "year": 2014,
+      "venue": "BMJ Open",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "4",
+      "issue": "7",
+      "article_number": "e005068",
+      "date": "2014.07.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-40180445",
+        "paper-pmid-20543992",
+        "ds-consort-stricta-korea"
+      ]
+    },
+    {
+      "id": "surv-pmid-38481267",
+      "type": "survey",
+      "name": "The reporting quality of acupuncture-related traumatic adverse events: a systematic review of case studies in Korea",
+      "title_zh": "韩国针灸相关创伤病例的记录有多完整？",
+      "summary_zh": "作者从检索到的 1,154 份资料中纳入 28 项研究，核查病例报告内容和因果评价。",
+      "tags": [
+        "research",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-024-04421-5",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38481267/",
+        "Europe PMC": "https://europepmc.org/article/MED/38481267",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10935981/"
+      },
+      "doi": "10.1186/s12906-024-04421-5",
+      "paper_title": "The reporting quality of acupuncture-related traumatic adverse events: a systematic review of case studies in Korea",
+      "pmid": "38481267",
+      "authors": [
+        "Sung-A Kim",
+        "Ji-Su Lee",
+        "Tae-Hun Kim",
+        "Seunghoon Lee",
+        "Jae-Dong Lee",
+        "Jung Won Kang"
+      ],
+      "first_author": "Sung-A Kim",
+      "year": 2024,
+      "venue": "BMC Complement Med Ther",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "24",
+      "issue": "1",
+      "article_number": "120",
+      "date": "2024.03.13",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-41450187",
+        "ds-case-reporting-korea"
+      ]
+    },
+    {
+      "id": "paper-pmid-34875661",
+      "type": "resource",
+      "name": "Analysis of Acupoint Selection and Combinations in Acupuncture Treatment of Asthma Based on Data Mining",
+      "title_zh": "如何从哮喘针灸研究中提取选穴组合？",
+      "summary_zh": "研究检索到 183 项临床对照试验，分析穴位频率和组合模式。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1159/000521346",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34875661/",
+        "Europe PMC": "https://europepmc.org/article/MED/34875661",
+        "预印本": "https://europepmc.org/article/PPR/PPR262958"
+      },
+      "doi": "10.1159/000521346",
+      "paper_title": "Analysis of Acupoint Selection and Combinations in Acupuncture Treatment of Asthma Based on Data Mining",
+      "pmid": "34875661",
+      "authors": [
+        "Pan-Pan Shang",
+        "Cai-Tao Chen",
+        "Mi Cheng",
+        "Yang-Lin Shi",
+        "Yong-Qing Yang",
+        "Yu Wang",
+        "Yu-Dong Xu"
+      ],
+      "first_author": "Pan-Pan Shang",
+      "year": 2022,
+      "venue": "Complement Med Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "2",
+      "pages": "136-146",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-acusynth-study",
+        "ds-asthma-point-combinations"
+      ]
+    },
+    {
+      "id": "paper-pmid-32811166",
+      "type": "resource",
+      "name": "Use and reporting of risk of bias tools in 825 systematic reviews of acupuncture: a cross-sectional study",
+      "title_zh": "825 篇针灸综述怎样选择偏倚评价工具？",
+      "summary_zh": "在 825 篇系统综述中，48% 使用了 Cochrane 偏倚风险工具，作者还检查了手册版本。",
+      "tags": [
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/0964528420946043",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32811166/",
+        "Europe PMC": "https://europepmc.org/article/MED/32811166"
+      },
+      "doi": "10.1177/0964528420946043",
+      "paper_title": "Use and reporting of risk of bias tools in 825 systematic reviews of acupuncture: a cross-sectional study",
+      "pmid": "32811166",
+      "authors": [
+        "Youlin Long",
+        "Xin Wang",
+        "Wenzhe Xiao",
+        "Rui Chen",
+        "Qiong Guo",
+        "Jia Liu",
+        "Ruochen Shao",
+        "Jin Huang",
+        "Liang Du"
+      ],
+      "first_author": "Youlin Long",
+      "year": 2021,
+      "venue": "Acupunct Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "39",
+      "issue": "4",
+      "pages": "318-326",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-32987161"
+      ]
+    },
+    {
+      "id": "paper-pmid-43162198",
+      "type": "resource",
+      "name": "[Paradigm shift in acupuncture research from the perspective of AI4S]",
+      "title_zh": "AI 如何改变针灸研究中提出和检验问题的方式？",
+      "summary_zh": "成都中医药大学团队讨论用数据和计算方法组织针灸研究，梳理人工智能能参与的研究环节。",
+      "tags": [
+        "method",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13703/j.0255-2930.20251212-k0006",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43162198/",
+        "Europe PMC": "https://europepmc.org/article/MED/43162198"
+      },
+      "doi": "10.13703/j.0255-2930.20251212-k0006",
+      "paper_title": "[Paradigm shift in acupuncture research from the perspective of AI4S]",
+      "pmid": "43162198",
+      "authors": [
+        "Wei Lin",
+        "Jiaqi Chen",
+        "Tiancheng Xu",
+        "Tao Yin",
+        "Fang Zeng"
+      ],
+      "first_author": "Wei Lin",
+      "year": 2026,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "46",
+      "issue": "12",
+      "pages": "1938-1944",
+      "date": "2026.10.10",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang",
+        "person-cdutcm-lin-wei",
+        "acu-llm-eswa"
+      ]
+    },
+    {
+      "id": "paper-pmid-41548821",
+      "type": "resource",
+      "name": "The regulations on topological organization of prefrontal-sensorimotor cortical network elicited by tonifying and reducing manipulations of acupuncture: A graph theory analysis study based on fNIRS",
+      "title_zh": "用近红外信号比较三类手法下的脑网络",
+      "summary_zh": "35 名健康参与者接受三种实验条件，团队用功能近红外光谱记录信号，再用图论描述网络组织。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.neuroimage.2026.121726",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41548821/",
+        "Europe PMC": "https://europepmc.org/article/MED/41548821"
+      },
+      "doi": "10.1016/j.neuroimage.2026.121726",
+      "paper_title": "The regulations on topological organization of prefrontal-sensorimotor cortical network elicited by tonifying and reducing manipulations of acupuncture: A graph theory analysis study based on fNIRS",
+      "pmid": "41548821",
+      "authors": [
+        "Jingya Cao",
+        "Yuzhu Qu",
+        "Li Chen",
+        "Tianyu Liu",
+        "Jing Guo",
+        "Zilei Tian",
+        "Chongkai Luo",
+        "Yulai Gong",
+        "Zhenfang Lin",
+        "Xin Yang",
+        "Pengfei Zhang",
+        "Wei Lin",
+        "Tao Yin",
+        "Fang Zeng"
+      ],
+      "first_author": "Jingya Cao",
+      "year": 2026,
+      "venue": "Neuroimage",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "327",
+      "article_number": "121726",
+      "date": "2026.01.16",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-31502983",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang",
+        "person-cdutcm-lin-wei"
+      ]
+    },
+    {
+      "id": "paper-pmid-37584456",
+      "type": "resource",
+      "name": "Clinical-functional brain connectivity signature predicts longitudinal symptom improvement after acupuncture treatment in patients with functional dyspepsia",
+      "title_zh": "结合临床资料和脑连接预测四周后的症状变化",
+      "summary_zh": "研究用基线临床指标和功能连接特征，预测功能性消化不良患者四周后的个体症状变化。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/hbm.26449",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37584456/",
+        "Europe PMC": "https://europepmc.org/article/MED/37584456",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543106/"
+      },
+      "doi": "10.1002/hbm.26449",
+      "paper_title": "Clinical-functional brain connectivity signature predicts longitudinal symptom improvement after acupuncture treatment in patients with functional dyspepsia",
+      "pmid": "37584456",
+      "authors": [
+        "Tao Yin",
+        "Yuzhu Qu",
+        "Yangke Mao",
+        "Pan Zhang",
+        "Peihong Ma",
+        "Zhaoxuan He",
+        "Ruirui Sun",
+        "Jin Lu",
+        "Yuan Chen",
+        "Shuai Yin",
+        "Qiyong Gong",
+        "Yong Tang",
+        "Fanrong Liang",
+        "Fang Zeng"
+      ],
+      "first_author": "Tao Yin",
+      "year": 2023,
+      "venue": "Hum Brain Mapp",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "44",
+      "issue": "16",
+      "pages": "5416-5428",
+      "date": "2023.08.16",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-34891153",
+        "paper-pmid-35273662",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang"
+      ]
+    },
+    {
+      "id": "paper-pmid-34891153",
+      "type": "resource",
+      "name": "Subcortical-cortical functional connectivity as a potential biomarker for identifying patients with functional dyspepsia",
+      "title_zh": "脑功能连接能否区分两组受试者？",
+      "summary_zh": "研究纳入 100 名功能性消化不良患者和 100 名健康受试者，从影像提取网络特征并训练支持向量机。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1093/cercor/bhab419",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34891153/",
+        "Europe PMC": "https://europepmc.org/article/MED/34891153"
+      },
+      "doi": "10.1093/cercor/bhab419",
+      "paper_title": "Subcortical-cortical functional connectivity as a potential biomarker for identifying patients with functional dyspepsia",
+      "pmid": "34891153",
+      "authors": [
+        "Tao Yin",
+        "Ruirui Sun",
+        "Zhaoxuan He",
+        "Yuan Chen",
+        "Shuai Yin",
+        "Xiaoyan Liu",
+        "Jin Lu",
+        "Peihong Ma",
+        "Tingting Zhang",
+        "Liuyang Huang",
+        "Yuzhu Qu",
+        "Xueling Suo",
+        "Du Lei",
+        "Qiyong Gong",
+        "Fanrong Liang",
+        "Shenghong Li",
+        "Fang Zeng"
+      ],
+      "first_author": "Tao Yin",
+      "year": 2022,
+      "venue": "Cereb Cortex",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "32",
+      "issue": "15",
+      "pages": "3347-3358",
+      "date": "2022.07.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37584456",
+        "paper-pmid-33240209",
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang"
+      ]
+    },
+    {
+      "id": "paper-pmid-36255178",
+      "type": "resource",
+      "name": "The increased inter-brain neural synchronization in prefrontal cortex between simulated patient and acupuncturist during acupuncture stimulation: Evidence from functional near-infrared spectroscopy hyperscanning",
+      "title_zh": "模拟患者和针灸师之间的脑信号如何同步？",
+      "summary_zh": "70 名健康参与者扮演模拟患者，与一名针灸师配对。研究比较两种条件下的脑间同步特征。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/hbm.26120",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36255178/",
+        "Europe PMC": "https://europepmc.org/article/MED/36255178",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9875919/"
+      },
+      "doi": "10.1002/hbm.26120",
+      "paper_title": "The increased inter-brain neural synchronization in prefrontal cortex between simulated patient and acupuncturist during acupuncture stimulation: Evidence from functional near-infrared spectroscopy hyperscanning",
+      "pmid": "36255178",
+      "authors": [
+        "Li Chen",
+        "Yuzhu Qu",
+        "Jingya Cao",
+        "Tianyu Liu",
+        "Yulai Gong",
+        "Zilei Tian",
+        "Jing Xiong",
+        "Zhenfang Lin",
+        "Xin Yang",
+        "Tao Yin",
+        "Fang Zeng"
+      ],
+      "first_author": "Li Chen",
+      "year": 2023,
+      "venue": "Hum Brain Mapp",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "44",
+      "issue": "3",
+      "pages": "980-988",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-cdutcm-yin-tao",
+        "person-zeng-fang"
+      ]
+    },
+    {
+      "id": "paper-acupuncture-schema-qa",
+      "type": "resource",
+      "title_zh": "古籍针灸问答的高分能推广到新书吗？",
+      "summary_zh": "作者用 51 份病例比较五种抽取设置，再用图谱生成 87 道问题。GPT-4 单独回答的精确匹配率为 39.1%，结合图谱后为 69.0%。",
+      "tags": [
+        "graph",
+        "nlp"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "document_type": "Journal article",
+      "license_note": "Bibliographic record. Check text, software and benchmark rights with the publisher.",
+      "year": 2026,
+      "name": "A Source-Grounded, Schema-Constrained Framework for Knowledge Extraction and Knowledge Graph-Augmented Question Answering From a Classical Acupuncture Corpus",
+      "venue": "Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine",
+      "doi": "10.1177/03601293261516334",
+      "links": {
+        "DOI": "https://doi.org/10.1177/03601293261516334"
+      },
+      "authors": [
+        "Zhao Gao",
+        "Tiancheng Xu",
+        "Yueying Huang",
+        "Jing Wen",
+        "Dai Liu",
+        "Youling Gao",
+        "Youbing Xia"
+      ],
+      "first_author": "Zhao Gao",
+      "paper_title": "A Source-Grounded, Schema-Constrained Framework for Knowledge Extraction and Knowledge Graph-Augmented Question Answering From a Classical Acupuncture Corpus",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "acubert",
+        "acukg",
+        "ds-cs-a-acupoint-corpus",
+        "paper-pmid-39777888",
+        "ds-acupuncture-uc-llm-eval"
+      ]
+    },
+    {
+      "id": "paper-cheng-acupoint-cnn",
+      "type": "resource",
+      "title_zh": "用卷积网络推荐穴位并分析知识图谱",
+      "summary_zh": "会议论文把改进卷积网络和穴位知识图谱用于推荐研究。",
+      "tags": [
+        "graph",
+        "research"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "bibliographic",
+      "document_type": "Conference paper",
+      "license_note": "Bibliographic record. Check text, software and benchmark rights with the publisher.",
+      "year": 2026,
+      "name": "Acupoint recommendation and knowledge graph analysis based on improved convolutional network",
+      "venue": "2026 IEEE International Conference on Power, Electronics and Green Energy (ICPEGE)",
+      "doi": "10.1109/icpege67691.2026.11451381",
+      "links": {
+        "DOI": "https://doi.org/10.1109/icpege67691.2026.11451381"
+      },
+      "authors": [
+        "Wenxi Cheng",
+        "Jiarui Wang",
+        "Chengpeng Zhang"
+      ],
+      "first_author": "Wenxi Cheng",
+      "paper_title": "Acupoint recommendation and knowledge graph analysis based on improved convolutional network",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "surv-pmid-35765020",
+        "kdhr",
+        "paper-pmid-34481072",
+        "paper-pmid-29651775",
+        "paper-pmid-35639469",
+        "paper-pmid-36660407",
+        "acu-gnn-bert"
+      ]
+    },
+    {
+      "id": "protocol-osf-m5jrk",
+      "type": "resource",
+      "title_zh": "卒中后吞咽障碍研究选了哪些结局？",
+      "summary_zh": "OSF 方案拟检查针灸随机试验如何选择和报告研究结局。",
+      "tags": [
+        "protocol",
+        "acupuncture"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "document_type": "Study protocol",
+      "declared_licenses": [
+        "cc0-1.0"
+      ],
+      "license_note": "CC0 1.0 on the registered item. Verify third-party rights separately.",
+      "year": 2026,
+      "name": "Outcome Selection and Reporting Practices in Randomized Controlled Trials of Acupuncture for Post-Stroke Dysphagia",
+      "venue": "OSF Registries",
+      "doi": "10.17605/osf.io/m5jrk",
+      "links": {
+        "DOI": "https://doi.org/10.17605/osf.io/m5jrk",
+        "登记页": "https://osf.io/m5jrk/"
+      },
+      "authors": [
+        "HOU JUN"
+      ],
+      "first_author": "HOU JUN",
+      "paper_title": "Outcome Selection and Reporting Practices in Randomized Controlled Trials of Acupuncture for Post-Stroke Dysphagia",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-31581278",
+        "project-osf-xnjd4"
+      ]
+    },
+    {
+      "id": "protocol-osf-3gjht",
+      "type": "resource",
+      "title_zh": "怎样区分单个穴位与组合干预的证据？",
+      "summary_zh": "回顾性登记的综述方案拟核对乳腺癌相关研究如何描述足三里与其他干预，以及刺激参数是否完整。",
+      "tags": [
+        "protocol",
+        "acupuncture"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "document_type": "Study protocol",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "year": 2026,
+      "name": "Attribution of Zusanli (ST36) evidence and reporting of stimulation parameters in randomized trials of acupoint stimulation for breast cancer: protocol for a scoping review",
+      "venue": "OSF Registries",
+      "doi": "10.17605/osf.io/3gjht",
+      "links": {
+        "DOI": "https://doi.org/10.17605/osf.io/3gjht",
+        "登记页": "https://osf.io/3gjht/"
+      },
+      "authors": [
+        "Jing Li"
+      ],
+      "first_author": "Jing Li",
+      "paper_title": "Attribution of Zusanli (ST36) evidence and reporting of stimulation parameters in randomized trials of acupoint stimulation for breast cancer: protocol for a scoping review",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-20543992"
+      ]
+    },
+    {
+      "id": "protocol-osf-ah6my",
+      "type": "resource",
+      "title_zh": "重症监护病房的穴位干预研究交代了哪些实施细节？",
+      "summary_zh": "这份方法学综述方案关注成人重症监护研究中的床旁实施、监测和护理协作记录。",
+      "tags": [
+        "protocol",
+        "acupuncture"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "document_type": "Study protocol",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "year": 2026,
+      "name": "Reporting bedside delivery, safety monitoring, and nursing collaboration in studies of acupoint interventions in adult intensive care units: a systematic methodological review",
+      "venue": "OSF Registries",
+      "doi": "10.17605/osf.io/ah6my",
+      "links": {
+        "DOI": "https://doi.org/10.17605/osf.io/ah6my",
+        "登记页": "https://osf.io/ah6my/"
+      },
+      "authors": [
+        "Wan-Ling Chen",
+        "Kuo-Fan Liao"
+      ],
+      "first_author": "Wan-Ling Chen",
+      "paper_title": "Reporting bedside delivery, safety monitoring, and nursing collaboration in studies of acupoint interventions in adult intensive care units: a systematic methodological review",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-icu-reporting-search",
+        "paper-pmid-41450187"
+      ]
+    },
+    {
+      "id": "project-osf-xnjd4",
+      "type": "resource",
+      "title_zh": "冻结肩针刺试验怎样报告结局指标？",
+      "summary_zh": "这个 OSF 项目计划核对截至 2026 年 4 月发表的研究，并检查核心结局集的适用性。",
+      "tags": [
+        "research",
+        "acupuncture"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-reading",
+      "document_type": "Research project",
+      "declared_licenses": [
+        "cc0-1.0"
+      ],
+      "license_note": "CC0 1.0 on the registered item. Verify third-party rights separately.",
+      "year": 2026,
+      "name": "Reporting of outcome measures in randomized controlled trials of acupuncture for frozen shoulder and applicability of the core outcome set: a cross-sectional methodological survey",
+      "venue": "OSF Registries",
+      "doi": "10.17605/osf.io/xnjd4",
+      "links": {
+        "DOI": "https://doi.org/10.17605/osf.io/xnjd4",
+        "登记页": "https://osf.io/xnjd4/"
+      },
+      "authors": [
+        "徐希文"
+      ],
+      "first_author": "徐希文",
+      "paper_title": "Reporting of outcome measures in randomized controlled trials of acupuncture for frozen shoulder and applicability of the core outcome set: a cross-sectional methodological survey",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "protocol-osf-m5jrk"
+      ]
+    },
+    {
+      "id": "tool-pain-trial-retrieval",
+      "type": "resource",
+      "title_zh": "针灸疼痛试验的报告和注册核查工具",
+      "summary_zh": "存档提供一个复现压缩包，用来研究如何从论文和注册信息检索、核验试验证据。",
+      "tags": [
+        "tool",
+        "literature"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "concept_doi": "10.5281/zenodo.23935463",
+      "date": "2026.11.04",
+      "release_date": "2026-11-04",
+      "document_type": "Software",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 1,
+      "year": 2026,
+      "name": "Retrieval and verification of evidence across reports and registrations of acupuncture trials for pain",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23935464",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23935464",
+        "发布目录": "https://zenodo.org/records/23935464",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.23935463"
+      },
+      "authors": [
+        "liu"
+      ],
+      "first_author": "liu",
+      "source_title": "Retrieval and verification of evidence across reports and registrations of acupuncture trials for pain",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-acupuncture-pain-arm-kg",
+        "ds-acupuncture-pain-trial-links"
+      ]
+    },
+    {
+      "id": "tool-acugrl-zenodo",
+      "type": "resource",
+      "title_zh": "AcuGRL 异构图学习代码存档",
+      "summary_zh": "项目把穴位与疾病表型作为不同类型的节点，学习可用于后续分析的表示。Zenodo 存档关联 GitHub 的 AcuGRL 标签。",
+      "tags": [
+        "tool",
+        "graph"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "concept_doi": "10.5281/zenodo.16037102",
+      "date": "2025.07.17",
+      "release_date": "2025-07-17",
+      "version": "AcuGRL",
+      "document_type": "Software",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 1,
+      "year": 2025,
+      "name": "8-K/AcuGRL: AcuGRL: Knowledge-Guided Heterogeneous Graph Representation Learning for Exploring regularity in acupuncture records with auxiliary information",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.16037103",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.16037103",
+        "发布目录": "https://zenodo.org/records/16037103",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.16037102",
+        "代码": "https://github.com/8-K/AcuGRL/tree/AcuGRL"
+      },
+      "authors": [
+        "Zoya"
+      ],
+      "first_author": "Zoya",
+      "source_title": "8-K/AcuGRL: AcuGRL: Knowledge-Guided Heterogeneous Graph Representation Learning for Exploring regularity in acupuncture records with auxiliary information",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-acugrl",
+        "paper-pmid-40030942"
+      ]
+    },
+    {
+      "id": "tool-acupuncture-vertigo-registry",
+      "type": "resource",
+      "title_zh": "三个注册平台如何统一检索眩晕针灸试验？",
+      "summary_zh": "v2.0 在三个平台按疾病或病种字段检索同样的六组概念。作者报告取得 705 条登记，筛出 38 项试验。",
+      "tags": [
+        "tool",
+        "literature"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "concept_doi": "10.5281/zenodo.21110650",
+      "date": "2026.09.29",
+      "release_date": "2026-09-29",
+      "version": "v2.0",
+      "document_type": "Software",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 1,
+      "year": 2026,
+      "name": "Acupuncture clinical trial registration for vertigo: a descriptive multi-registry comparison of ClinicalTrials.gov, ChiCTR and ITMCTR (2015-2026) - data, code and manuscript",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23044710",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23044710",
+        "发布目录": "https://zenodo.org/records/23044710",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.21110650",
+        "代码": "https://github.com/1947314628-ui/acupuncture-vertigo-clinicaltrials-registry",
+        "v1.0": "https://doi.org/10.5281/zenodo.21110651"
+      },
+      "authors": [
+        "Zhang, Qin",
+        "Yin, Tong",
+        "Huang, Yueping",
+        "Chen, Chuyun"
+      ],
+      "first_author": "Zhang, Qin",
+      "source_title": "Acupuncture clinical trial registration for vertigo: a descriptive multi-registry comparison of ClinicalTrials.gov, ChiCTR and ITMCTR (2015-2026) - data, code and manuscript",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-itmctr-registry",
+        "ds-global-tcim-trials-atlas",
+        "paper-pmid-36944314",
+        "preprint-acupuncture-registry-completeness"
+      ]
+    },
+    {
+      "id": "preprint-acupuncture-registry-completeness",
+      "type": "resource",
+      "title_zh": "针灸试验完成后，有多少在注册平台公布了结果？",
+      "summary_zh": "这份预印本去重后纳入 ClinicalTrials.gov 的 2,350 项针灸干预试验，并以 13,133 项物理治疗试验为对照。",
+      "tags": [
+        "preprint",
+        "acupuncture"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "concept_doi": "10.5281/zenodo.24648201",
+      "date": "2026.11.30",
+      "release_date": "2026-11-30",
+      "document_type": "Preprint",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 3,
+      "year": 2026,
+      "name": "Registration Scale and Results Reporting Completeness of Acupuncture Trials",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24665966",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24665966",
+        "发布目录": "https://zenodo.org/records/24665966",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.24648201",
+        "Figshare": "https://doi.org/10.6084/m9.figshare.35152549.v1",
+        "初版": "https://doi.org/10.5281/zenodo.24648202"
+      },
+      "authors": [
+        "LIANG, JINGYAO"
+      ],
+      "first_author": "LIANG, JINGYAO",
+      "paper_title": "Registration Scale and Results Reporting Completeness of Acupuncture Trials",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "tool-acupuncture-vertigo-registry",
+        "paper-pmid-32082988"
+      ]
+    },
+    {
+      "id": "ds-stricta-reproduction",
+      "type": "dataset",
+      "title_zh": "STRICTA 分项评分和试验报告的复现资料",
+      "summary_zh": "v8.7 把 109 篇报告对应到 91 个独立试验家族。主分析纳入 63 项试验、6,218 人，另有 1,547 条分项共识评分。",
+      "tags": [
+        "acupuncture",
+        "dataset"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "concept_doi": "10.5281/zenodo.22141224",
+      "date": "2026.09.05",
+      "release_date": "2026-09-05",
+      "version": "v8.7",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 1,
+      "year": 2026,
+      "name": "Reproducibility package for \"Do reporting-checklist totals explain treatment-effect heterogeneity? A meta-epidemiological case study of STRICTA in contemporary acupuncture trials\"",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.22342963",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.22342963",
+        "发布目录": "https://zenodo.org/records/22342963",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.22141224"
+      },
+      "section": "公开资料整理",
+      "deposit_title": "Reproducibility package for \"Do reporting-checklist totals explain treatment-effect heterogeneity? A meta-epidemiological case study of STRICTA in contemporary acupuncture trials\"",
+      "deposit_creators": [
+        "Jiang, Yi-Cheng",
+        "Lu, Xuan",
+        "Li, Ying",
+        "Fu, Hai-Yang"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-20543992",
+        "paper-pmid-32987161"
+      ]
+    },
+    {
+      "id": "ds-aakd-zenodo",
+      "type": "dataset",
+      "title_zh": "针刺麻醉知识数据库 AAKD",
+      "summary_zh": "发布方列出 17,921 条临床记录、2,034 篇论文和 260 个穴位，下载目录有一个数据压缩包。",
+      "tags": [
+        "acupuncture",
+        "dataset"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "concept_doi": "10.5281/zenodo.17529060",
+      "date": "2025.11.05",
+      "release_date": "2025-11-05",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 1,
+      "year": 2025,
+      "name": "Acupuncture Anesthesia Knowledge Database (AAKD)",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.17529061",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.17529061",
+        "发布目录": "https://zenodo.org/records/17529061",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.17529060"
+      },
+      "section": "公开资料整理",
+      "deposit_title": "Acupuncture Anesthesia Knowledge Database (AAKD)",
+      "deposit_creators": [
+        "huang, honglian"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "surv-pmid-40210575"
+      ]
+    },
+    {
+      "id": "ds-icu-reporting-search",
+      "type": "dataset",
+      "title_zh": "重症监护研究的检索式、日志和方案变更",
+      "summary_zh": "四份文件分别提供说明、检索策略、检索日志和方案偏离记录。发布页关联 OSF 方案 ah6my。",
+      "tags": [
+        "acupuncture",
+        "dataset"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "version": "1",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 4,
+      "year": 2026,
+      "name": "Search strategies, search log and protocol deviations for \"Reporting delivery, safety monitoring and nursing in intensive care acupoint studies: a systematic methodological review\"",
+      "venue": "Figshare",
+      "doi": "10.6084/m9.figshare.34994536.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.34994536.v1",
+        "登记页": "https://figshare.com/articles/dataset/Search_strategies_search_log_and_protocol_deviations_for_Reporting_delivery_safety_monitoring_and_nursing_in_intensive_care_acupoint_studies_a_systematic_methodological_review_/34994536/1",
+        "OSF": "https://doi.org/10.17605/osf.io/ah6my"
+      },
+      "section": "公开资料整理",
+      "deposit_title": "Search strategies, search log and protocol deviations for \"Reporting delivery, safety monitoring and nursing in intensive care acupoint studies: a systematic methodological review\"",
+      "deposit_creators": [
+        "Wan-Ling Chen",
+        "Kuo-Fan Liao"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "protocol-osf-ah6my"
+      ]
+    },
+    {
+      "id": "ds-case-reporting-korea",
+      "type": "dataset",
+      "title_zh": "韩国针灸病例报告综述的两份补充材料",
+      "summary_zh": "集合下两份 Word 附件都指向同一篇病例报告综述，便于对照研究记录的完整性。",
+      "tags": [
+        "acupuncture",
+        "dataset"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "version": "1",
+      "paper_doi": "10.1186/s12906-024-04421-5",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately. Check the CC BY + CC0 notices on individual supplements.",
+      "source_file_count": 2,
+      "year": 2024,
+      "name": "The reporting quality of acupuncture-related traumatic adverse events: a systematic review of case studies in Korea",
+      "venue": "Figshare",
+      "doi": "10.6084/m9.figshare.c.7120663.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.c.7120663.v1",
+        "登记页": "https://springernature.figshare.com/collections/The_reporting_quality_of_acupuncture-related_traumatic_adverse_events_a_systematic_review_of_case_studies_in_Korea/7120663/1",
+        "附件 1": "https://doi.org/10.6084/m9.figshare.25405999.v1",
+        "附件 2": "https://doi.org/10.6084/m9.figshare.25406099.v1"
+      },
+      "section": "公开资料整理",
+      "deposit_title": "The reporting quality of acupuncture-related traumatic adverse events: a systematic review of case studies in Korea",
+      "deposit_creators": [
+        "Kim, Sung-A",
+        "Lee, Ji-Su",
+        "Kim, Tae-Hun",
+        "Lee, Seunghoon",
+        "Lee, Jae-Dong",
+        "Kang, Jung Won"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "surv-pmid-38481267"
+      ]
+    },
+    {
+      "id": "ds-prisma-acupuncture-checklist",
+      "type": "dataset",
+      "title_zh": "PRISMA 针灸清单的三份配套资料",
+      "summary_zh": "三份 Word 文件分别列出专家咨询结果、清单试用结果和报告实例。",
+      "tags": [
+        "acupuncture",
+        "dataset"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "version": "1",
+      "paper_doi": "10.1186/s12906-019-2624-3",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately. Check the CC BY + CC0 notices on individual supplements.",
+      "source_file_count": 3,
+      "year": 2019,
+      "name": "Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist",
+      "venue": "Figshare",
+      "doi": "10.6084/m9.figshare.c.4615412.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.c.4615412.v1",
+        "登记页": "https://springernature.figshare.com/collections/Reporting_items_for_systematic_reviews_and_meta-analyses_of_acupuncture_the_PRISMA_for_acupuncture_checklist/4615412/1",
+        "附件 1": "https://doi.org/10.6084/m9.figshare.9565802.v1",
+        "附件 2": "https://doi.org/10.6084/m9.figshare.9565808.v1",
+        "附件 3": "https://doi.org/10.6084/m9.figshare.9565811.v1"
+      },
+      "section": "公开资料整理",
+      "deposit_title": "Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist",
+      "deposit_creators": [
+        "Wang, Xiaoqin",
+        "Chen, Yaolong",
+        "Liu, Yali",
+        "Yao, Liang",
+        "Estill, Janne",
+        "Bian, Zhaoxiang",
+        "Wu, Taixiang",
+        "Shang, Hongcai",
+        "Lee, Myeong",
+        "Wei, Dang",
+        "Tian, Jinhui",
+        "Ma, Bin",
+        "Wang, Yongfeng",
+        "Tian, Guihua",
+        "Yang, Kehu"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-31405367"
+      ]
+    },
+    {
+      "id": "ds-asthma-point-combinations",
+      "type": "dataset",
+      "title_zh": "针灸哮喘研究选穴分析的配套图表",
+      "summary_zh": "目录列出两张图、三张附表和一份图注，均随同一研究发布。",
+      "tags": [
+        "acupuncture",
+        "dataset"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "version": "1",
+      "paper_doi": "10.1159/000521346",
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "license_note": "CC BY 4.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 6,
+      "year": 2021,
+      "name": "Supplementary Material for: Analysis of acupoint selection and combinations in acupuncture treatment of asthma based on data mining",
+      "venue": "Figshare",
+      "doi": "10.6084/m9.figshare.17134775.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.17134775.v1",
+        "登记页": "https://karger.figshare.com/articles/dataset/Supplementary_Material_for_Analysis_of_acupoint_selection_and_combinations_in_acupuncture_treatment_of_asthma_based_on_data_mining/17134775/1"
+      },
+      "section": "公开资料整理",
+      "deposit_title": "Supplementary Material for: Analysis of acupoint selection and combinations in acupuncture treatment of asthma based on data mining",
+      "deposit_creators": [
+        "P.-P., Shang",
+        "C.-T., Chen",
+        "M., Cheng",
+        "Y.-L., Shi",
+        "Y.-Q., Yang",
+        "Y., Wang",
+        "Y.-D., Xu"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-34875661"
+      ]
+    },
+    {
+      "id": "ds-consort-stricta-korea",
+      "type": "dataset",
+      "title_zh": "韩国针灸试验 CONSORT 与 STRICTA 核查数据",
+      "summary_zh": "Dryad 第 1 版列出一份 Stata 数据文件，并把韩国期刊的报告质量研究列为原论文。",
+      "tags": [
+        "acupuncture",
+        "dataset"
+      ],
+      "access_checked_at": "2026-12-28",
+      "access": "public-files",
+      "version": "1",
+      "paper_doi": "10.1136/bmjopen-2014-005068",
+      "declared_licenses": [
+        "cc0-1.0"
+      ],
+      "license_note": "CC0 1.0 on the registered item. Verify third-party rights separately.",
+      "source_file_count": 1,
+      "year": 2014,
+      "name": "Data from: Assessment of the quality of reporting in randomized controlled trials of acupuncture in the Korean literature using the CONSORT statement and the STRICTA guidelines",
+      "venue": "Dryad",
+      "doi": "10.5061/dryad.253q2",
+      "links": {
+        "DOI": "https://doi.org/10.5061/dryad.253q2",
+        "登记页": "https://datadryad.org/dataset/doi:10.5061/dryad.253q2"
+      },
+      "section": "公开资料整理",
+      "deposit_title": "Data from: Assessment of the quality of reporting in randomized controlled trials of acupuncture in the Korean literature using the CONSORT statement and the STRICTA guidelines",
+      "deposit_creators": [
+        "Kim, Kun Hyung",
+        "Kang, Jung Won",
+        "Lee, Myeong Soo",
+        "Lee, Jae-Dong"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-25079926"
+      ]
+    },
+    {
+      "id": "person-cdutcm-lin-wei",
+      "name": "林薇",
+      "title_zh": "林薇",
+      "type": "person",
+      "year": 2026,
+      "year_basis": "代表论文刊年",
+      "orgs": [
+        "成都中医药大学"
+      ],
+      "venue": "成都中医药大学",
+      "section": "高校",
+      "summary_zh": "成都中医药大学校方报道列林薇为副教授。她参与研究如何从症状推荐穴位，以及大模型怎样影响人的决策过程。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方报道": "https://www.cdutcm.edu.cn/info/1075/138561.htm",
+        "图学习论文": "https://doi.org/10.1186/s13020-026-01458-1",
+        "人机协同论文": "https://doi.org/10.1016/j.eswa.2025.130870"
+      },
+      "license_note": "Public academic information. Verify current roles and openings with the institution.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "acu-llm-eswa",
+        "acu-gnn-bert",
+        "paper-pmid-43162198",
+        "paper-pmid-41548821",
+        "paper-pmid-39806354"
+      ]
+    },
+    {
+      "id": "person-cdutcm-yin-tao",
+      "name": "尹涛",
+      "title_zh": "尹涛",
+      "type": "person",
+      "year": 2026,
+      "year_basis": "代表论文刊年",
+      "orgs": [
+        "成都中医药大学"
+      ],
+      "venue": "成都中医药大学",
+      "section": "高校",
+      "summary_zh": "成都中医药大学校方报道列尹涛为副教授。研究结合脑影像和临床信息，并关注人与人工智能共同完成任务时的决策过程。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方报道": "https://www.cdutcm.edu.cn/info/1075/138561.htm",
+        "图学习论文": "https://doi.org/10.1186/s13020-026-01458-1",
+        "人机协同论文": "https://doi.org/10.1016/j.eswa.2025.130870",
+        "指导记录": "https://www.cdutcm.edu.cn/info/1074/43761.htm",
+        "入学年级": "https://www.cdutcm.edu.cn/info/1073/6051.htm"
+      },
+      "license_note": "Public academic information. Verify current roles and openings with the institution.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "acu-llm-eswa",
+        "acu-gnn-bert",
+        "paper-pmid-43162198",
+        "paper-pmid-41548821",
+        "paper-pmid-39806354",
+        "paper-pmid-37584456",
+        "paper-pmid-34891153",
+        "paper-pmid-36255178",
+        "paper-pmid-33415886",
+        "paper-pmid-35273662",
+        "paper-pmid-35965072",
+        "paper-pmid-33240209",
+        "person-zeng-fang"
       ]
     }
   ]

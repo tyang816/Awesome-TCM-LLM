@@ -1670,7 +1670,8 @@ tcm-tongue-onto-llm:
 acu-cases-kg:
   summary_en: Builds a knowledge graph of famous acupuncturists' cases by extracting information with a large language model.
 acu-llm-eswa:
-  summary_en: Studies compensation mechanisms of large language models in acupuncture clinical decision-making.
+  summary_en: The study combines eye tracking and functional near-infrared signals to examine human decisions with language models in an acupoint pairing task.
+  name_en: 'Brain compensation mechanisms of large language models in clinical decision-making in acupuncture: A fusion study using fNIRS and eye-tracking'
 acu-llm-jmir:
   summary_en: Blinded experts assessed five sets of acupuncture plans from physicians, ChatGPT and DeepSeek, including language differences between Chinese and English prompts. The scores concern the plans.
 tcm-instr-ft-dlut:
@@ -6390,7 +6391,9 @@ surv-metabolomics-towards-understanding-traditional-c-2010-0c5f2d31: 'Planta Med
 paper-psychiatry-in-traditional-chinese-medicine-1981-384e8ef4: 'The British Journal of Psychiatry (1981.05.01) TCM study: Psychiatry in Traditional Chinese Medicine.'
 surv-traditional-chinese-medicine-and-infertility-2008-42867b20: 'Current Opinion in Obstetrics & Gynecology (2008.05.06) TCM review: Traditional Chinese medicine and infertility.'
 paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8: 'Evidence-based Complementary and Alternative Medicine (2013.01.01, OA) TCM study: The Relationship between Traditional Chinese Medicine and Modern Medicine.'
-surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09: 'BMJ (1999.07.17, OA) TCM review: Review of randomised controlled trials of traditional Chinese medicine.'
+surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09:
+  summary_en: 'BMJ (1999.07.17, OA) TCM review: Review of randomised controlled trials of traditional Chinese medicine.'
+  name_en: Review of randomised controlled trials of traditional Chinese medicine
 surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c:
   summary_en: 'Chemical Science (2024.10.23, OA) TCM review: AI empowering traditional Chinese medicine?.'
   name_en: AI empowering traditional Chinese medicine?
@@ -14795,3 +14798,184 @@ person-hoang-long-cao:
   summary_en: His work with Can Tho University and VUB covers phantom training and learning curves, with two OSF registrations.
   orgs_en:
   - Vrije Universiteit Brussel
+paper-pmid-25626862:
+  name_en: 'Empirical evidence for outcome reporting bias in randomized clinical trials of acupuncture: comparison of registered records and subsequent publications'
+  summary_en: The authors identified 88 trials and 96 reports. Seventeen trials were registered before starting and 36 reports lacked a registry ID.
+paper-pmid-32082988:
+  name_en: 'Clinical trial registration, and publication in acupuncture studies: A systematic review'
+  summary_en: The study tracked publication from 1,758 registrations across 43 countries and regions.
+paper-pmid-23555686:
+  name_en: Registration quality assessment of acupuncture clinical trials
+  summary_en: An audit checked 20 fields in 740 records across eleven registries.
+paper-pmid-36944314:
+  name_en: The Consistency between Registered Acupuncture-Moxibustion Clinical Studies and Their Published Studies and Update Status of Registered Information
+  summary_en: The authors traced results papers for 46 of 425 registered studies and checked registry updates.
+paper-pmid-40180445:
+  name_en: 'Incomplete reporting and spin in acupuncture randomised controlled trials: a cross-sectional meta-epidemiological study'
+  summary_en: The study examines completeness, data sharing and selective emphasis across 476 trials.
+paper-pmid-38772884:
+  name_en: 'Exploration of registration and the risk of bias in acupuncture randomised controlled trials: a systematic review protocol'
+  summary_en: A protocol sets out how to select and assess trials with different registration histories.
+surv-pmid-40210575:
+  name_en: 'Current situation of clinical trial registration in acupuncture anesthesia: A scoping review'
+  summary_en: A scoping review characterizes 166 registered trials across 21 countries by study focus and design.
+paper-pmid-36048280:
+  name_en: The characteristics of registered acupuncture clinical trials enrolling cancer patients
+  summary_en: The authors categorized 222 registered trials from 19 countries across 17 cancer types and 32 symptoms.
+paper-pmid-31581278:
+  name_en: Trial registration as a safeguard against outcome reporting bias and spin? A case study of randomized controlled trials of acupuncture
+  summary_en: Of 322 trials, 64 had prospective registration and specified primary outcomes. Twenty-five of those 64 showed discrepancies at publication.
+paper-pmid-23864210:
+  name_en: 'Prospective registration, bias risk and outcome-reporting bias in randomised clinical trials of traditional Chinese medicine: an empirical methodological study'
+  summary_en: From 1,096 registered randomized trials in Chinese medicine the authors identified 505 completed studies for further checks.
+paper-pmid-31694626:
+  name_en: Placebo design in WHO-registered trials of Chinese herbal medicine need improvements
+  summary_en: Among 889 herbal intervention trials registered between 1999 and 2017, 363 included a herbal placebo control.
+paper-pmid-41507534:
+  name_en: 'Application of patient-reported outcomes in clinical trials of traditional Chinese medicine registered in international clinical trials registry platform, from 2010 to 2022: a cross-sectional study'
+  summary_en: Of 7,783 trials, 4,858 named patient-reported outcome instruments and 850 referred to such outcomes without naming the tools.
+paper-pmid-43004753:
+  name_en: 'SPIRIT-A: An Extension of SPIRIT 2025 for Acupuncture Clinical Trial Protocols'
+  summary_en: Thirty-four experts from ten countries contributed. The checklist adds acupuncture guidance across 34 items and 57 subitems to SPIRIT 2025.
+paper-pmid-20543992:
+  name_en: 'Revised STandards for Reporting Interventions in Clinical Trials of Acupuncture (STRICTA): extending the CONSORT statement'
+  summary_en: The revision extends CONSORT for acupuncture reporting, covering rationale, intervention details, practitioner background and controls.
+paper-pmid-31405367:
+  name_en: 'Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist'
+  summary_en: The acupuncture checklist adds five subitems and revises six items covering the title, rationale, search, extraction and study characteristics.
+paper-pmid-34091023:
+  name_en: 'RIGHT for acupuncture: An extension of the RIGHT statement for clinical practice guidelines on acupuncture'
+  summary_en: The RIGHT extension organizes guideline reporting into seven sections with 23 first-level and 43 second-level items.
+paper-pmid-37906211:
+  name_en: 'The SHARE: SHam Acupuncture REporting guidelines and a checklist in clinical trials'
+  summary_en: SHARE provides guidance and a checklist for reporting sham acupuncture controls in trials.
+paper-pmid-41450187:
+  name_en: 'REporting Guidelines for aCupuncture-Related AdverSe Event Case Reports (RECASE): Elaboration and Explanation'
+  summary_en: RECASE explains how case reports can document the sequence of events and the basis for causal assessment.
+paper-pmid-42118131:
+  name_en: A Compendium of Reporting Guidelines for Traditional, Complementary, and Integrative Medicine from the Enhancing the QUAlity and Transparency Of health Research (EQUATOR) Network
+  summary_en: This editorial groups EQUATOR guidance by design, modality and parent guideline through March 2026.
+paper-pmid-28654980:
+  name_en: 'CONSORT Extension for Chinese Herbal Medicine Formulas 2017: Recommendations, Explanation, and Elaboration'
+  summary_en: The 2017 extension explains reporting for herbal formula trials with examples of intervention descriptions and harms.
+paper-pmid-38464724:
+  name_en: 'Evaluation of compliance of CONSORT-CHM formula 2017 in randomized controlled trials of Chinese herbal medicine formulas: protocol of a five-year review'
+  summary_en: This five-year review protocol assigns pairs of reviewers to check the herbal formula extension independently.
+paper-pmid-31519276:
+  name_en: 'CONSORT extension for reporting N-of-1 trials for traditional Chinese medicine (CENT for TCM) : Recommendations, explanation and elaboration'
+  summary_en: The checklist covers 25 items in six domains and expands eight items from CENT 2015.
+paper-pmid-43223736:
+  name_en: 'CONSORT extension for randomized trials of integrative Chinese and Western medicine (ICWM): Explanation and elaboration'
+  summary_en: CONSORT-ICWM explains intervention and comparison reporting across Chinese medicine and biomedical frameworks.
+paper-pmid-40030942:
+  name_en: A Feature-Aware Approach to Acupoint Compatibility Prediction Using Residual Graph Attention Networks and Matrix Factorization
+  summary_en: FRGATMF combines residual graph attention and matrix factorization. The authors compare it with seven methods on one acupuncture and three public datasets.
+paper-pmid-16338802:
+  name_en: Representing different views of acupuncture in a single ontology
+  summary_en: This paper explores how a single ontology can represent several perspectives on acupuncture.
+paper-pmid-39777888:
+  name_en: '[Acupoint selection patterns for epilepsy in ancient texts based on visual network analysis]'
+  summary_en: The study uses network visualization to explore historical categories and point choices across 205 prescriptions related to epilepsy.
+surv-pmid-42967503:
+  name_en: 'Evidence Mapping, Certainty Appraisal, and Acupoint Prescription Pattern Mining of Acupuncture for Poststroke Dysphagia: An Overview of Systematic Reviews'
+  summary_en: The authors map 45 reviews and meta-analyses on poststroke dysphagia, checking overlap, certainty and prescription patterns.
+paper-pmid-36351510:
+  name_en: 'Reporting and methodological quality of acupuncture network meta-analyses could be improved: an evidence mapping'
+  summary_en: The authors examine methods, reporting and intervention types across 113 network meta-analyses.
+surv-pmid-35667716:
+  name_en: Evidence mapping and overview of systematic reviews of the effects of acupuncture therapies
+  summary_en: The project maps 120 systematic reviews and reanalyses selected results after adding studies.
+paper-pmid-38521419:
+  name_en: 'Reporting quality of acupuncture overviews: A methodological investigation based on the PRIOR statement'
+  summary_en: The study examines reporting completeness in 49 overviews published from 2006 through 2022.
+paper-pmid-32987161:
+  name_en: Agreement of Risk-of -Bias varied in systematic reviews on acupuncture and was associated with methodological quality
+  summary_en: Across 241 trials in 109 reviews, disagreement in risk assessments ranged from 25% to 44% by domain.
+paper-pmid-25079926:
+  name_en: Assessment of the quality of reporting in randomised controlled trials of acupuncture in the Korean literature using the CONSORT statement and STRICTA guidelines
+  summary_en: The team used CONSORT for 146 trials and STRICTA for the 90 trials involving needling.
+surv-pmid-38481267:
+  name_en: 'The reporting quality of acupuncture-related traumatic adverse events: a systematic review of case studies in Korea'
+  summary_en: Of 1,154 records identified, 28 studies were included in an appraisal of case reporting and causal assessment.
+paper-pmid-34875661:
+  name_en: Analysis of Acupoint Selection and Combinations in Acupuncture Treatment of Asthma Based on Data Mining
+  summary_en: The authors retrieved 183 controlled clinical trials and analyzed point frequencies and combinations.
+paper-pmid-32811166:
+  name_en: 'Use and reporting of risk of bias tools in 825 systematic reviews of acupuncture: a cross-sectional study'
+  summary_en: Among 825 systematic reviews, 48% used the Cochrane risk of bias tool. The authors also checked handbook versions.
+paper-pmid-43162198:
+  name_en: '[Paradigm shift in acupuncture research from the perspective of AI4S]'
+  summary_en: The Chengdu team discusses how computation and data can support acupuncture research and the formulation of questions.
+paper-pmid-41548821:
+  name_en: 'The regulations on topological organization of prefrontal-sensorimotor cortical network elicited by tonifying and reducing manipulations of acupuncture: A graph theory analysis study based on fNIRS'
+  summary_en: The study records functional near-infrared signals from 35 healthy participants under three conditions and compares network topology.
+paper-pmid-37584456:
+  name_en: Clinical-functional brain connectivity signature predicts longitudinal symptom improvement after acupuncture treatment in patients with functional dyspepsia
+  summary_en: Baseline clinical and connectivity features are used to predict individual symptom changes at four weeks in functional dyspepsia.
+paper-pmid-34891153:
+  name_en: Subcortical-cortical functional connectivity as a potential biomarker for identifying patients with functional dyspepsia
+  summary_en: Researchers extracted brain network features from 100 patients and 100 healthy participants and trained a support vector machine.
+paper-pmid-36255178:
+  name_en: 'The increased inter-brain neural synchronization in prefrontal cortex between simulated patient and acupuncturist during acupuncture stimulation: Evidence from functional near-infrared spectroscopy hyperscanning'
+  summary_en: Seventy healthy volunteers acting as patients interacted with one practitioner. The study compared inter-brain synchrony across two conditions.
+paper-acupuncture-schema-qa:
+  name_en: A Source-Grounded, Schema-Constrained Framework for Knowledge Extraction and Knowledge Graph-Augmented Question Answering From a Classical Acupuncture Corpus
+  summary_en: Five extraction setups were compared on 51 cases. On 87 graph-derived questions, exact match rose from 39.1% with GPT-4 alone to 69.0% with graph support.
+paper-cheng-acupoint-cnn:
+  name_en: Acupoint recommendation and knowledge graph analysis based on improved convolutional network
+  summary_en: The conference paper combines an improved convolutional network with knowledge graph analysis for acupoint recommendation.
+protocol-osf-m5jrk:
+  name_en: Outcome Selection and Reporting Practices in Randomized Controlled Trials of Acupuncture for Post-Stroke Dysphagia
+  summary_en: An OSF protocol examines how randomized acupuncture trials for poststroke dysphagia select and report outcomes.
+protocol-osf-3gjht:
+  name_en: 'Attribution of Zusanli (ST36) evidence and reporting of stimulation parameters in randomized trials of acupoint stimulation for breast cancer: protocol for a scoping review'
+  summary_en: This retrospectively registered scoping review protocol asks how breast cancer studies attribute observations to ST36 and document parameters.
+protocol-osf-ah6my:
+  name_en: 'Reporting bedside delivery, safety monitoring, and nursing collaboration in studies of acupoint interventions in adult intensive care units: a systematic methodological review'
+  summary_en: The methodological review protocol focuses on bedside delivery, monitoring and nursing collaboration in adult intensive care studies.
+project-osf-xnjd4:
+  name_en: 'Reporting of outcome measures in randomized controlled trials of acupuncture for frozen shoulder and applicability of the core outcome set: a cross-sectional methodological survey'
+  summary_en: The OSF project plans to examine reports through April 2026 and assess applicability of a core outcome set.
+tool-pain-trial-retrieval:
+  name_en: Retrieval and verification of evidence across reports and registrations of acupuncture trials for pain
+  summary_en: The archive lists a reproducibility package for finding and checking evidence across pain trial reports and registrations.
+tool-acugrl-zenodo:
+  name_en: '8-K/AcuGRL: AcuGRL: Knowledge-Guided Heterogeneous Graph Representation Learning for Exploring regularity in acupuncture records with auxiliary information'
+  summary_en: The project learns representations of points and disease phenotypes in a heterogeneous graph. Zenodo links to the AcuGRL tag on GitHub.
+tool-acupuncture-vertigo-registry:
+  name_en: 'Acupuncture clinical trial registration for vertigo: a descriptive multi-registry comparison of ClinicalTrials.gov, ChiCTR and ITMCTR (2015-2026) - data, code and manuscript'
+  summary_en: Version 2.0 uses the same six concepts in condition fields across three registries. The authors report 705 records retrieved and 38 trials retained.
+preprint-acupuncture-registry-completeness:
+  name_en: Registration Scale and Results Reporting Completeness of Acupuncture Trials
+  summary_en: This preprint compares 2,350 deduplicated acupuncture trials on ClinicalTrials.gov with 13,133 physiotherapy trials.
+ds-stricta-reproduction:
+  name_en: Reproducibility package for "Do reporting-checklist totals explain treatment-effect heterogeneity? A meta-epidemiological case study of STRICTA in contemporary acupuncture trials"
+  summary_en: Version 8.7 links 109 reports to 91 trial families. The main analysis includes 63 trials and 6,218 people. The archive describes 1,547 consensus item ratings.
+ds-aakd-zenodo:
+  name_en: Acupuncture Anesthesia Knowledge Database (AAKD)
+  summary_en: The deposit describes 17,921 clinical records, 2,034 publications and 260 points. A single archive is listed.
+ds-icu-reporting-search:
+  name_en: 'Search strategies, search log and protocol deviations for "Reporting delivery, safety monitoring and nursing in intensive care acupoint studies: a systematic methodological review"'
+  summary_en: Four files cover instructions, search strategies, a search log and protocol deviations. Figshare links to OSF record ah6my.
+ds-case-reporting-korea:
+  name_en: 'The reporting quality of acupuncture-related traumatic adverse events: a systematic review of case studies in Korea'
+  summary_en: Two Word supplements link to the same review of case reporting in Korea.
+ds-prisma-acupuncture-checklist:
+  name_en: 'Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist'
+  summary_en: Three Word files cover the Delphi results, checklist pilot and reporting examples.
+ds-asthma-point-combinations:
+  name_en: 'Supplementary Material for: Analysis of acupoint selection and combinations in acupuncture treatment of asthma based on data mining'
+  summary_en: The deposit lists two figures, three tables and legends for one study.
+ds-consort-stricta-korea:
+  name_en: 'Data from: Assessment of the quality of reporting in randomized controlled trials of acupuncture in the Korean literature using the CONSORT statement and the STRICTA guidelines'
+  summary_en: Dryad version 1 lists a Stata file and identifies the reporting audit of Korean journals as its primary article.
+person-cdutcm-lin-wei:
+  name_en: Wei Lin
+  summary_en: The university identifies Wei Lin as an associate professor. Her work covers graph-based recommendation and human decisions with language models.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+person-cdutcm-yin-tao:
+  name_en: Tao Yin
+  summary_en: The university identifies Tao Yin as an associate professor. His work connects brain imaging and clinical information and examines decisions involving AI.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
