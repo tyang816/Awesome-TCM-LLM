@@ -1550,6 +1550,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('复现呼吸系统辨证实验', 'Replicate respiratory syndrome classification')} | "
                      f"[LEAF]({leaf}) · [{t('脚本和特征表', 'Scripts and features')}]({features}) | "
                      f"[{t('从 54,152 条病历中选出 3,253 条', 'From 54,152 records to 3,253')}]({guide}) |")
+    if {"tool-hkust-lantern", "paper-pmid-35994848", "ds-insomnia-latent-appendices"} <= index.keys():
+        primer = index["paper-pmid-35994848"]["links"]["DOI"]
+        lantern = index["tool-hkust-lantern"]["links"]["软件与教程"]
+        guide = "data/research/2026-12-28-syndrome-patterns.md" + ("" if zh else "#english")
+        lines.append(f"| {t('看懂证候分组', 'Understand pattern grouping')} | "
+                     f"[{t('隐树分析六步', 'Six-step primer')}]({primer}) · [Lantern]({lantern}) | "
+                     f"[{t('从症状清单到隐树与计分', 'From checklists to trees and scoring')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

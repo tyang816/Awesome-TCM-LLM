@@ -175,7 +175,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（591）
+## 数据版本与访问（595）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -482,7 +482,7 @@
 | 2026 | TCMLens 中医古籍版本目录 · 07d945db · 文件可见 | [记录](<https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions>) · [版本](<https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions/tree/07d945db63095435f80aa1e53098554c7d572c4d>) |
 | 2026 | TCMNER2026 中医医案实体识别 · 项目目录 | [记录](<https://ieee-dataport.org/documents/tcmner2026>) · [出处](<https://doi.org/10.21227/s6sh-nc79>) |
 | 2026 | TCMNP（tcmnetpharma runtime dataset） · a967fb3d · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23681367>) · [版本](<https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data/tree/a967fb3de536cd728a9f800eda29d0f88e6a4dcc>) · [另一存档](<https://zenodo.org/records/23974983>) |
-| 2026 | TCMNSCLC 非小细胞肺癌中医推理真实世界数据集 · ac7d3cae · 需确认访问条件 | [记录](<https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC>) · [版本](<https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC/tree/ac7d3caebde3c3f4024f28c31b614ab9e9435380>) · [出处](<https://doi.org/10.5281/zenodo.21027568>) |
+| 2026 | TCMNSCLC 非小细胞肺癌中医推理真实世界数据集 · ac7d3cae · 文件可见 | [记录](<https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC>) · [版本](<https://huggingface.co/datasets/zhangxinxin0428/TCMNSCLC/tree/ac7d3caebde3c3f4024f28c31b614ab9e9435380>) · [出处](<https://doi.org/10.5281/zenodo.21027568>) |
 | 2026 | TCMPHal 中药学问答幻觉检测数据集 · 文件可见 | [记录](<https://aclanthology.org/2026.lrec-1.552/>) |
 | 2026 | TCMProof 智能体推理评测与运行记录 · 1.9.6 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.23729476>) |
 | 2026 | 带执业医师参照的中医考试基准（公开版与论文口径不同） · a0f39cf0 · 文件可见 | [记录](<https://huggingface.co/datasets/TechTCM/TCMQA>) · [出处](<https://arxiv.org/abs/2609.33014>) |
@@ -607,6 +607,7 @@
 | 2024 | 教师和职业标准化病人的成本对照 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.26753344.v1>) |
 | 2024 | 国医典藏（中国中医古籍数字资源库） · 机构或授权 | [记录](<https://gydc-v4.cintcm.cn/>) |
 | 2024 | 中药异构网络结构集 · v6 · 公开记录 | [记录](<https://doi.org/10.1016/j.dib.2024.110962>) |
+| 2024 | 香港中医师对新冠康复期证候的三轮意见调查 · 公开记录 | [记录](<https://doi.org/10.17632/chs8n985w4.1>) |
 | 2024 | HWTCMBench 中医能力评测集 · dd9cdf56 · 文件可见 | [记录](<https://huggingface.co/datasets/Monor/hwtcm>) · [版本](<https://huggingface.co/datasets/Monor/hwtcm/tree/dd9cdf56c1d7d1a5c7b17d02f3ff5b50928b3b8f>) |
 | 2024 | hwtcm-sft-v1 · a508560d · 文件可见 | [记录](<https://huggingface.co/datasets/Monor/hwtcm-sft-v1>) · [版本](<https://huggingface.co/datasets/Monor/hwtcm-sft-v1/tree/a508560de1e51a16252b3a5a044b5b73473a8560>) |
 | 2024 | JTB Taiwan TCM Exam Questions · a46f0a86 · 需确认访问条件 | [记录](<https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions>) · [版本](<https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions/tree/a46f0a86d6b36f06a4782547ee988232526ca3bd>) |
@@ -676,6 +677,7 @@
 | 2022 | 中文医疗社区问答与知识图谱 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00066>) |
 | 2022 | 韩医推拿腰椎判读一致性研究数据 · 向作者申请 | [记录](<https://doi.org/10.3390/diagnostics12112732>) |
 | 2022 | CTCMD · 中医药资料归档的三个版本 · 3 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.20219069.v3>) |
+| 2022 | 功能性消化不良的证候术语表与症状组合 · 公开记录 | [记录](<https://doi.org/10.6084/m9.figshare.20727574.v1>) · [出处](<https://pubmed.ncbi.nlm.nih.gov/36038888/>) |
 | 2022 | 汉方临床考试的能力要求与考题设计 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424831.v1>) |
 | 2022 | 汉方临床考试的模拟病人脚本 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424834.v1>) |
 | 2022 | 汉方临床考试的评分表 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424837.v1>) |
@@ -744,6 +746,7 @@
 | 2017 | 日本住院医师培训后的汉方学习问卷 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.4720615.v1>) |
 | 2017 | 香港浸会大学中药方剂图像数据库 · 可在线查阅 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/cmfid/>) |
 | 2017 | TCM-Mesh 中药网络药理学分析库 · 仅核到论文 | [记录](<https://doi.org/10.1038/s41598-017-03039-7>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/>) |
+| 2016 | 持续失眠研究的症状清单、频数表和研究文件 · 公开记录 | [记录](<https://doi.org/10.6084/m9.figshare.c.3611393.v1>) · [出处](<https://pubmed.ncbi.nlm.nih.gov/26877762/>) |
 | 2016 | 韩医古典数据库 Mediclassics 检索指南 · 在线阅读 | [记录](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) |
 | 2016 | 韩医药素材银行药材目录 (KMMB) · 公开入口 | [记录](<https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11>) |
 | 2015 | CEMTDD 中国少数民族传统药物数据库 · 仅核到论文 | [记录](<https://doi.org/10.18632/oncotarget.3789>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/>) |
@@ -763,6 +766,7 @@
 | 2009 | 香港浸会大学药用植物图像数据库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/mpd/>) |
 | 2009 | 中医笈成 · 公开下载 | [记录](<https://jicheng.tw/tcm/book/>) |
 | 2009 | 东邦大学额田文库数字古医书 · 逐件核权 | [记录](<https://www.toho-u.ac.jp/archives/nukada_bunko/index.html>) |
+| 2008 | 肾虚症状调查与隐树模型 · 在线阅读 | [记录](<https://cse.hkust.edu.hk/faculty/lzhang/tcm/part1-summary.htm>) |
 | 2008 | TCMGeneDIT 中药–基因–疾病文本挖掘库 · 仅核到论文 | [记录](<https://doi.org/10.1186/1472-6882-8-58>) · [出处](<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584015/>) |
 | 2008 | WHO 西太平洋区标准针灸穴位定位 · 在线阅读 | [记录](<https://iris.who.int/handle/10665/353407>) |
 | 2007 | EKAT · 在线阅读 | [记录](<https://www.jsom.or.jp/ebm/ekat/>) |

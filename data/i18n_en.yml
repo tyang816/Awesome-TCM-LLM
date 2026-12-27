@@ -815,13 +815,13 @@ herb-drug-llm:
   orgs_en:
   - Shenzhen University
 tcm-stroke-bench:
-  summary_en: Quantitative benchmark study of LLMs in the TCM stroke domain.
-  name_en: TCM stroke LLM benchmark
+  summary_en: TCM-SED evaluates stroke knowledge with 203 multiple-choice, short-answer and essay questions spanning diagnosis, formulas, acupuncture, classical texts and patient communication.
+  name_en: 'Large Language Model Evaluation in Traditional Chinese Medicine for Stroke: Quantitative Benchmarking Study'
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
 tcm-5llm-comparison:
-  summary_en: Comparative study of 5 LLMs for TCM clinical decision-making.
-  name_en: 5-LLM TCM clinical decision comparison
+  summary_en: Five models answered 160 knowledge questions and analysed 30 cases. A later phase evaluated decisions made by clinicians working with a selected model.
+  name_en: 'Digitally Assisted Clinical Decision-Making in Traditional Chinese Medicine: Comparative Study of 5 Large Language Models'
   orgs_en:
   - Nanjing University of Chinese Medicine
 tcm-guideline-adherence:
@@ -879,7 +879,7 @@ ds-chimed2:
   summary_en: The paper reports 204.4 million characters across mixed medical fields including TCM. It lists 164.8k pretraining documents, 351.6k QA examples and 41.7k preference examples. The project link returned 404.
 ds-tcmnsclc:
   title_en: TCMNSCLC
-  summary_en: TCMNSCLC also appears as TCM4NSCLC. The 3,790 visits split into 3,032 training, 379 validation and 379 test records. Repeat visits may belong to one person. Cite the paper and data release separately.
+  summary_en: TCM4NSCLC contains 3,790 visits split into 3,032 training, 379 validation and 379 test records. A person may appear more than once. Zenodo lists seven open files. Hugging Face requires acceptance.
 eswa-acu-llm-diagnosis:
   summary_en: Taming LLMs for acupuncture & moxibustion diagnosis, with generation quality evaluated at the semantic-similarity level.
 sdt-thinking-llm:
@@ -15051,3 +15051,151 @@ ds-korean-medicine-prescription:
 ds-acupunctureeval-hf:
   name_en: AcupunctureEval file inventory
   summary_en: The repository separates text questions, visual questions and video. It lists 1,216 MP4 files. File access requires publisher approval.
+paper-pmid-35294133:
+  name_en: Applying latent tree analysis to classify Traditional Chinese Medicine syndromes (Zheng) in patients with psoriasis vulgari
+  summary_en: A two-stage analysis of 2,764 psoriasis cases in Beijing first identified 43 latent variables and then three patient groups.
+paper-pmid-35994848:
+  name_en: 'Latent tree analysis for the identification and differentiation of evidence-based Traditional Chinese Medicine diagnostic patterns: A primer for clinicians'
+  summary_en: This primer uses functional dyspepsia to explain six steps from latent tree analysis through expert interpretation to scoring.
+paper-pmid-39385695:
+  name_en: 'Data driven identification and classification of Chinese medicine syndrome types among functional dyspepsia patients: latent tree analysis (abridged secondary publication)'
+  summary_en: A Hong Kong Medical Journal project report examines pattern identification and classification in functional dyspepsia using latent trees.
+paper-pmid-36038888:
+  name_en: Quantification of prevalence, clinical characteristics, co-existence, and geographic variations of traditional Chinese medicine diagnostic patterns via latent tree analysis-based differentiation rules among functional dyspepsia patients
+  summary_en: The study compares pattern prevalence, overlap and geographic variation in 400 participants with functional dyspepsia in Hong Kong and Hunan.
+paper-pmid-26877762:
+  name_en: 'Identification of Chinese medicine syndromes in persistent insomnia associated with major depressive disorder: a latent tree analysis'
+  summary_en: A latent tree analysis of depression with persistent insomnia identified 13 co-occurrence patterns, four exclusion patterns and one single-feature pattern.
+paper-pmid-23692594:
+  name_en: Statistical validation of Traditional Chinese Medicine syndrome postulates in the context of patients with cardiovascular disease
+  summary_en: A study of 3,021 cardiovascular patients compares 34 latent variables learned from symptom data with proposed Chinese medicine pattern factors.
+paper-pmid-24444096:
+  name_en: Discovering symptom co-occurrence patterns from 604 cases of depressive patient data using latent tree models
+  summary_en: A latent tree fitted to 604 depression cases has 29 latent variables. Each partitions the same sample into two or more groups.
+paper-pmid-18554082:
+  name_en: Statistical validation of traditional chinese medicine theories
+  summary_en: The authors illustrate how to assess associations predicted by Chinese medicine theories using latent variables and an empirical dataset.
+paper-pmid-33665098:
+  name_en: 'Evaluating traditional Chinese medicine diagnostic instruments for functional dyspepsia: systematic review on measurement properties'
+  summary_en: A systematic review evaluates the development and measurement properties of five Chinese medicine diagnostic instruments for functional dyspepsia.
+paper-pmid-42015784:
+  name_en: Characterizing the distribution of Chinese medicine syndrome of cancer-related fatigue in childhood lymphoma based on latent structure model
+  summary_en: An analysis of 153 pediatric cancer-related fatigue cases starts from 72 observed variables and derives six groups.
+paper-pmid-32186141:
+  name_en: Traditional Chinese Medicine syndrome elements of male infertility revealed by latent tree model analysis
+  summary_en: The study analyzes 813 male infertility records with a latent tree to identify symptom groupings relevant to pattern elements.
+paper-pmid-41576380:
+  name_en: 'Traditional Chinese Medicine Syndrome Differentiation of Adult Patients With Type 2 Diabetes and Metabolic Syndrome: Protocol for a Cross-Sectional Study'
+  summary_en: The protocol sets a recruitment target of 470 participants and describes latent class analysis for pattern identification in adults with type 2 diabetes and comorbidities.
+paper-pmid-42388871:
+  name_en: 'Traditional Chinese medicine syndrome patterns and associated factors in adults with type 2 diabetes and metabolic syndrome: a data-driven analysis'
+  summary_en: The study examines 505 adults with type 2 diabetes and comorbidities. Principal component analysis groups symptoms and latent class analysis groups people.
+paper-pmid-24387737:
+  name_en: Identifying the Zheng in psoriatic patients based on latent class analysis of traditional Chinese medicine symptoms and signs
+  summary_en: Sixteen experts developed a psoriasis checklist by Delphi consensus. Latent class analysis then grouped participants using the recorded signs and symptoms.
+paper-pmid-27225292:
+  name_en: Key symptoms selection for two major syndromes diagnosis of Chinese medicine in chronic hepatitis B
+  summary_en: The authors selected symptoms using modified information gain and tested five classifiers on two Chinese medicine patterns in chronic hepatitis B.
+paper-pmid-40797512:
+  name_en: 'The association between genetic risk and traditional Chinese medicine syndromes in T2DM patients: A latent class analysis'
+  summary_en: The authors use latent class analysis to group people with type 2 diabetes and multinomial regression to examine associations with a genetic risk score.
+paper-pmid-21965117:
+  name_en: Syndrome evaluation in traditional Chinese medicine using second-order latent variable model
+  summary_en: This statistical paper uses a second-order latent variable model to quantify a pattern through multiple observed indicators.
+paper-pmid-25146895:
+  name_en: Latent variable analysis on Chinese medicine syndrome in patients with antituberculosis drug-induced liver injury
+  summary_en: The study uses exploratory factor analysis of questionnaires from 261 patients with anti-tuberculosis drug-induced liver injury.
+thesis-dong-hua-tcm:
+  name_en: 3-level latent structure models for TCM data analysis
+  summary_en: Dong Hua tested latent class models on two Chinese medicine datasets and then explored a three-level structure to better account for symptom relationships.
+paper-tcm-language-rag:
+  name_en: Generating Chinese language teaching materials for TCM using corpus-augmented retrieval
+  summary_en: The study evaluates retrieval from a specialized Chinese medicine corpus for lesson preparation, terminology and cultural explanation.
+survey-tcm-schools-data:
+  name_en: Data models for the transmission of Chinese medicine lineages and diagnostic knowledge
+  summary_en: This review links text mining and knowledge graphs for medical lineages with models built from the four examinations.
+paper-vietnam-latent-2022:
+  name_en: Latent tree analysis of haemorrhoid symptoms in Vietnam
+  summary_en: A Vietnamese study used a latent tree to analyze records from 965 patients with hemorrhoids and reported 42 symptoms and four traditional medicine patterns.
+paper-vietnam-latent-2024:
+  name_en: Symptom patterns in benign prostatic hyperplasia in Vietnam
+  summary_en: In 394 participants with benign prostatic hyperplasia, 65 symptoms led to 12 latent variables and five interpreted clinical groups.
+chapter-tcm-reasoning-2007:
+  name_en: Model-Based Reasoning and Diagnosis in Traditional Chinese Medicine (TCM)
+  summary_en: This book chapter examines model-based reasoning in Chinese medicine diagnosis within a wider volume on reasoning in science, technology and medicine.
+chapter-hierarchical-latent-tcm:
+  name_en: Hierarchical Latent Class Models and Statistical Foundation for Traditional Chinese Medicine
+  summary_en: Nevin Zhang and colleagues examine hierarchical latent class models as a statistical approach to Chinese medicine patterns.
+chapter-latent-semantic-diagnosis:
+  name_en: Latent Semantic Diagnosis in Traditional Chinese Medicine
+  summary_en: Ji and colleagues published a 2016 chapter on latent semantic diagnosis in Chinese medicine.
+paper-latent-semantic-diagnosis:
+  name_en: Latent semantic diagnosis in traditional chinese medicine
+  summary_en: This journal article on latent semantic diagnosis in Chinese medicine has a distinct publication record from the 2016 chapter.
+paper-dc-tscm:
+  name_en: 'DC-TSCM: an interpretable dual-channel traditional Chinese medicine syndrome classification model via semantic-structural fusion'
+  summary_en: DC-TSCM combines a text channel with a graph of medical entities. The authors report 8,280 prescriptions across 24 pattern types.
+tool-hkust-lantern:
+  name_en: Lantern for latent structure analysis
+  summary_en: Lantern helps prepare symptom tables, learn a latent tree and inspect groups of signs that often occur together. The team provides a tutorial and examples.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+ds-hkust-latent-kidney:
+  name_en: HKUST kidney deficiency survey and latent tree model
+  summary_en: The project reports 2,600 community participants aged 60 or older. The catalogue distinguishes the database, analysis variables, a structural diagram and a Bayesian network file.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+ds-insomnia-latent-appendices:
+  name_en: 'Identification of Chinese medicine syndromes in persistent insomnia associated with major depressive disorder: a latent tree analysis'
+  summary_en: Two files document the symptom checklist and aggregate frequencies for 142 people. Three cover ethics, the protocol and consent.
+ds-dyspepsia-lta-appendix:
+  name_en: Additional file 1 of Quantification of prevalence, clinical characteristics, co-existence, and geographic variations of traditional Chinese medicine diagnostic patterns via latent tree analysis-based differentiation rules among functional dyspepsia patients
+  summary_en: One document contains definitions and a list of clinical features likely to occur together under each latent variable in Figure 2.
+ds-hk-delphi-recovery:
+  name_en: 'Chinese medicine practitioners’ consensus on Traditional Chinese Medicine diagnostic patterns, symptoms, herbal formulas for COVID-19 survivors: A Delphi study'
+  summary_en: One workbook per round documents how practitioners reviewed symptoms, pattern labels and formula proposals for recovery after COVID-19.
+person-hkust-nevin-zhang:
+  name_en: Nevin Lianwen Zhang
+  summary_en: HKUST professor of computer science and engineering. His group studies Bayesian networks and machine learning and developed Lantern to investigate symptom patterns.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+person-hkust-dong-hua:
+  name_en: Dong Hua
+  summary_en: The HKUST MPhil project compared latent class and three-level models on two TCM datasets. The defence lists Dong Hua and the group page uses Hua Dong.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+person-hkust-tengfei-liu:
+  name_en: Tengfei Liu
+  summary_en: HKUST doctoral alumnus and coauthor of research on cardiovascular symptom patterns. The department records an algorithm engineering role at Ant Financial in Shanghai.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+person-hkust-kin-man-poon:
+  name_en: Leonard Kin-Man Poon
+  summary_en: A 2012 HKUST doctoral graduate who contributed to research on syndrome identification and classification under the byline Kin Man Poon.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+person-hkust-tao-chen:
+  name_en: Tao Chen
+  summary_en: HKUST doctoral alumnus and coauthor on hierarchical latent classes and kidney deficiency. The department lists a risk management and data science role at Ant Financial in Beijing.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+person-hkust-yi-wang:
+  name_en: Yi Wang
+  summary_en: The HKUST directory lists this 2009 doctoral graduate as Deputy Director at the National Supercomputing Centre Singapore. Research includes hierarchical latent classes for Chinese medicine.
+  orgs_en:
+  - Hong Kong University of Science and Technology
+pat-cn110970129b:
+  name_en: Syndrome identification with modified Bayesian statistics
+  summary_en: The method estimates weights from expert-labelled records, adds log odds and compares the result against pattern-specific thresholds.
+  orgs_en:
+  - Henan University of Traditional Chinese Medicine
+pat-cn107887022b:
+  name_en: SSTM symptom and syndrome topic modelling
+  summary_en: A topic model captures co-occurrence between symptoms and syndromes. The filing describes incremental updates from new cases.
+  orgs_en:
+  - Huaiyin Institute of Technology
+pat-kr20200022109a:
+  name_en: Ontology construction for Korean medicine data
+  summary_en: The filing describes coding Korean medicine data and using an ontology to connect terms and records for retrieval.
+  orgs_en:
+  - 주식회사 위담바이오

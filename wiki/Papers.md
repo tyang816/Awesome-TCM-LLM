@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 2013 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
+共 2042 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。
 
 [Agent](#catalog-topic-1) · [多模态 / 四诊](#catalog-topic-2) · [RAG / 知识图谱](#catalog-topic-3) · [处方 / 组方](#catalog-topic-4) · [抽取 / 编码器](#catalog-topic-5) · [评测论文](#catalog-topic-6) · [平台 / 工具](#catalog-topic-7) · [其他方法](#catalog-topic-8) · [更早的工作](#catalog-topic-9)
 
@@ -661,6 +661,7 @@ NER、关系抽取、BERT 类编码器
 - [*Future Internet (MDPI)*] **RAG+LoRA 中医执照考试推理架构** RAG+LoRA生成式架构，构建台湾中医师执照考试11,476题（2005–2025）数据集，准确率61.0%→89.0%+（Future Internet） [Chung Shan Medical University Hospital，Chung Shan Medical University] [[DOI](https://doi.org/10.3390/fi18060280)]
 - [*Int J Clin Pharm*] **七个大模型怎样回答围产期用药咨询中的中药问题** 研究团队从 15,280 条咨询记录中整理出 64 道题，由专业人员评价七个模型的回答。中药咨询是其中一个分组，阅读结果时需区分分组表现和总体表现。 [[DOI](https://doi.org/10.1007/s11096-026-02138-8)] [[Europe PMC](https://europepmc.org/article/MED/42043690)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42043690/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13369738/)] [[预印本](https://doi.org/10.21203/rs.3.rs-8696873/v1)]
 - [*proceedings-article*] **Evaluating Semantic Fidelity and Cohesion in NMT and LLM-based Translation of Traditional Chinese Medicine Classics** 作者用 BERTScore 比较几种中医经典英译与参考译文的语义接近程度，并考察句间衔接。两个指标关注的问题不同，均需结合具体译文理解。 [Northwestern Polytechnical University，Air Force Engineering University] [[DOI](https://doi.org/10.1109/icnlp69856.2026.11528039)]
+- [*JMIR Formative Research*] **五个大模型如何回答中医知识题、分析病例和辅助决策** 研究用 160 道中医知识题和 30 个病例评估五个大模型，随后选出模型，进一步考察医生与模型协作时的决策表现。 [南京中医药大学] [[DOI](https://doi.org/10.2196/80167)] [[预印本](https://doi.org/10.2196/preprints.80167)]
 - [*OSF Registries*] **Review protocol · TCM decision support** 计划整理大模型能为哪些中医决策环节提供信息，关注辨证场景、评价方式和已有研究局限。 [[DOI](https://doi.org/10.17605/osf.io/yhsg3)] [[登记页](https://osf.io/yhsg3/)] [[项目](https://osf.io/56yw4)]
 - [*Journal of Evidence-Based Medicine*] **中医考题大/轻量模型对比** 作者用中医教材编写 801 道问题，对 11 个模型分别做中英文测试，并比较有无示例时的回答表现，关注轻量模型的取舍。 [河南大学第一附属医院] [[DOI](https://doi.org/10.1111/jebm.70118)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41673512/)] [[Europe PMC](https://europepmc.org/article/MED/41673512)]
 - [*Front Med (Lausanne)*] **预测老年人体质类别及随时间的变化** 模型开发使用 54,990 条记录，外部验证使用 2,181 条。研究同时考查当前分类和后续变化，记录数与独立人数需要区分。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41626222/)] [[DOI](https://doi.org/10.3389/fmed.2026.1698576)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12852432/)] [[Europe PMC](https://europepmc.org/article/MED/41626222)]
@@ -676,7 +677,6 @@ NER、关系抽取、BERT 类编码器
 - [*Scientific Reports*] **中医执业考试三模型评估** Gemini等3个LLM在中医国家执业医师考试上的系统评估 [上海交通大学] [[DOI](https://doi.org/10.1038/s41598-026-49200-z)]
 - [*Guidelines and Standards of Chinese Medicine*] **中医大模型临床实践评测方法** 针对现有医学大模型评测以西医范式为主、缺少中医专用标准的问题，构建面向临床实践的中医大模型评测方法 [中国中医科学院] [[DOI](https://doi.org/10.1097/gscm.0000000000000123)]
 - [*npj Digital Medicine*] **中医场景中医疗大模型的提示词效应** 在中医任务上评估16个大模型，说明提示词效应随模型而变，制约医疗大模型在中医场景的稳定部署 [长庚纪念医院，阳明交通大学，长庚大学] [[DOI](https://doi.org/10.1038/s41746-026-03397-5)]
-- [*JMIR Formative Research*] **中医临床决策5-LLM对比** 5个LLM中医临床决策能力对比研究 [南京中医药大学] [[DOI](https://doi.org/10.2196/80167)]
 - [*arXiv*] **TongueDx2** 舌诊深度学习设计空间系统消融研究（20+模型版本），含5109图像/976专家标注 [[论文](https://arxiv.org/abs/2607.28148)]
 - [*arXiv*] **TCMQA** 论文报告38,279题和101名执业医师；当前HF数据卡为qa 33,872题、医师标注5,250题（102名医师、15,151次作答）。两个配置不可直接相加为独立题数，使用时需固定公开版本。CC BY-NC-SA 4.0。 [[论文](https://arxiv.org/abs/2609.33014)] [[数据集](https://huggingface.co/datasets/TechTCM/TCMQA)]
 - [*LREC*] **TCMPHal 怎样评测中药问答中的幻觉** LREC 2026 论文对照直接作答、给定知识和加入搜索结果三种条件，检查模型在中药学问答中能否识别错误说法。 [[论文](https://aclanthology.org/2026.lrec-1.552/)] [[DOI](https://doi.org/10.63317/2889b9sdvrsm)] [[项目](https://github.com/hanninaa/TCMP)]
@@ -718,6 +718,7 @@ NER、关系抽取、BERT 类编码器
 <details>
 <summary>2025 · 30</summary>
 
+- [*JMIR Formative Research*] **用 203 道题评估大模型的中医卒中知识** TCM-SED 把卒中相关知识分成选择、简答和论述三种题型，涵盖辨证论治、方药、针灸、经典理解和医患沟通。 [成都中医药大学] [[DOI](https://doi.org/10.2196/81545)] [[预印本](https://doi.org/10.2196/preprints.81545)]
 - [*arXiv*] **Conveying Imagistic Thinking in Traditional Chinese Medicine Translation: A Prompt Engineering and LLM-Based Evaluation Framework** 作者用《黄帝内经》四段原文比较不同英译方法。两种模型模拟三类读者，从五个角度打分。结果只反映模型评分，不能代替真实读者的理解测试。请引用 2511.23059，重复上传的另一份已撤回。 [[论文](https://arxiv.org/abs/2511.23059)] [[修订版](https://arxiv.org/abs/2511.23059v2)] [[DOI](https://doi.org/10.48550/arxiv.2511.23059)]
 - [*Healthcare (Basel)*] **MetaAcuPoint 如何生成手部穴位定位测试图** 论文使用虚拟人体构建 900 张手部图像，提供五个穴位的定位信息，用来研究自动定位。 [[DOI](https://doi.org/10.3390/healthcare13233093)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41373314/)] [[Europe PMC](https://europepmc.org/article/MED/41373314)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12691809/)]
 - [*J Integr Complement Med*] **针灸研究学会工作组对人工智能研究的建议** 针灸研究学会人工智能与数字健康小组发表的建议文章，共 11 名作者。2025 年 10 月在线发表，收录于 12 月卷期。核对具体建议请查第 1012 至 1020 页。 [[DOI](https://doi.org/10.1177/27683605251389440)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41182266/)] [[Europe PMC](https://europepmc.org/article/MED/41182266)] [[苏黎世大学题录](https://doi.org/10.5167/uzh-281546)]
@@ -732,7 +733,6 @@ NER、关系抽取、BERT 类编码器
 - [*Expert Systems with Applications*] **针灸大模型驯化与生成评估 (Taming LLMs for Acupuncture)** 面向针灸推拿诊断的大模型驯化方法，并在语义相似度层面评估生成质量 [[DOI](https://doi.org/10.1016/j.eswa.2024.125920)]
 - [*BMC Medical Informatics and Decision Making*] **中医症状的细粒度实体与关系抽取** 针对病历里半结构化、会嵌套的症状描述，做细粒度症状实体和关系抽取，避免粗标注把信息丢掉。 [[DOI](https://doi.org/10.1186/s12911-025-03257-4)]
 - [*UbiComp Companion 2025*] **中医大模型误导信息检测评测** 评估大语言模型的中医知识表现与误导信息检测能力。 [清华大学] [[DOI](https://doi.org/10.1145/3714394.3756275)]
-- [*JMIR Formative Research*] **中医卒中LLM评测** 中医卒中领域LLM定量基准研究 [成都中医药大学] [[DOI](https://doi.org/10.2196/81545)]
 - [*Frontiers in Pharmacology*] **中医临床指南遵循评估** LLM遵循中医临床实践指南的内容分析评估 [兰州大学] [[DOI](https://doi.org/10.3389/fphar.2025.1649041)]
 - [*CCL 2025*] **TCM-TBOSD 辨证论治评测** 怎样比较四篇参赛方法？先看辨证与辨病的平均准确率，再看药名列表的重合度和长度。评测有 10 种证型、4 种疾病、381 味药。它没有评估剂量或疗效。表 2 列出八队的 B 榜分数。 [齐鲁工业大学（山东省科学院），山东中医药大学附属医院] [[论文](https://aclanthology.org/2025.ccl-2.45/)] [[PDF](https://aclanthology.org/2025.ccl-2.45.pdf)] [[代码](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation)] [[申请说明](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md)] [[会议目录](https://cips-cl.org/static/anthology/CCL-2025/CCL2025.html)]
 - [*NeurIPS 2025*] **TCM-Ladder** 中医多模态问答基准，含 52,169 个问答对，并包含图像、音频和视频数据（NeurIPS 2025）。 [[论文](https://arxiv.org/abs/2505.24063)] [[代码](https://github.com/orangeshushu/TCM-Ladder)] [[HF](https://huggingface.co/datasets/timzzyus/TCM-Ladder)] [[榜单](https://tcmladder.com)] [[正式发表](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf)]
@@ -853,7 +853,7 @@ NER、关系抽取、BERT 类编码器
 
 <a name="catalog-topic-8"></a>
 
-## 其他方法（456）
+## 其他方法（465）
 
 对齐、提示、专科任务
 
@@ -866,7 +866,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2026 · 181</summary>
+<summary>2026 · 187</summary>
 
 - [*BMJ Open*] **Du L 等 2026：心力衰竭患者疾病自我管理与中医药辅助治疗知信行（KAP）中国横断面研究（BMJ Open）** Du L、Ren Y、Shang H、Wang S 等发表于 BMJ Open 的中国横断面临床研究（PMC13879404），系统评估心力衰竭患者在疾病自我管理及中医药作为辅助治疗融合应用中的知识、态度与实践（KAP）现状及影响因素。 [BMJ Open] [[论文](https://doi.org/10.1136/bmjopen-2025-114428)] [[PMC](https://europepmc.org/article/PMC/PMC13879404)]
 - [*Zenodo*] **中医古籍计算研究手册草稿** 手册从建立语料、提出可核验的问题讲到基准设计和结果复查，适合用来规划古籍数字研究。 [[DOI](https://doi.org/10.5281/zenodo.25245807)] [[文件目录](https://zenodo.org/records/25245807)] [[系列 DOI](https://doi.org/10.5281/zenodo.25001320)] [[GitHub](https://github.com/alexlihk/tcm-research-handbook)]
@@ -964,6 +964,7 @@ NER、关系抽取、BERT 类编码器
 - [*J Bodyw Mov Ther*] **针灸师怎样看待电脑给出的穴位提示？** 研究访谈七位有执业资格的针灸师，围绕膝骨关节炎康复，整理工具如何参与复核、判断和沟通。 [[DOI](https://doi.org/10.1016/j.jbmt.2026.06.028)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43200434/)] [[Europe PMC](https://europepmc.org/article/MED/43200434)]
 - [*PLoS One*] **日本报纸在什么时候使用“汉方”和“中医学”？** 研究分析 1984 至 2025 年《朝日新闻》报道，用主题分析和词向量比较两种说法所在的语境。 [[DOI](https://doi.org/10.1371/journal.pone.0351860)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42378239/)] [[Europe PMC](https://europepmc.org/article/MED/42378239)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13318050/)]
 - [*Integr Med Res*] **五输穴的顺序能当作等距坐标吗？** 研究把五输穴的先后次序与累积解剖距离对照，再分析用穴在空间上的分布。 [[DOI](https://doi.org/10.1016/j.imr.2026.101382)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43034772/)] [[Europe PMC](https://europepmc.org/article/MED/43034772)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13769310/)]
+- [*Front Endocrinol (Lausanne)*] **505 名糖尿病患者的证候与共病分析** 研究纳入 505 名成年人，用主成分分析归纳症状维度，再用潜在类别分析识别人群。 [[DOI](https://doi.org/10.3389/fendo.2026.1843491)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42388871/)] [[Europe PMC](https://europepmc.org/article/MED/42388871)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13318567/)] [[研究登记](https://clinicaltrials.gov/study/NCT06703684)]
 - [*Science of Traditional Chinese Medicine*] **Top 10 academic advances in traditional Chinese medicine in 2025** China Association of Chinese Medicine 等于 2026.06.17 发表在 Science of Traditional Chinese Medicine 的中医药研究论文，围绕“Top 10 academic advances in traditional Chinese medicine in 2025”展开系统研究与… [[DOI](https://doi.org/10.1097/st9.0000000000000133)]
 - [*Front Pediatr*] **青少年研究如何记录证候纳入条件** 这项单中心研究纳入 60 名青少年。文献表引用了 TCMEval-SDT，阅读时要区分临床研究中的证候入组条件和人工智能的辨证评测。 [[DOI](https://doi.org/10.3389/fped.2026.1787781)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42368280/)] [[Europe PMC](https://europepmc.org/article/MED/42368280)]
 - [*BMC Med Educ*] **肌骨超声入门训练中学生怎样迁移所学** 研究结合学习档案与客观表现，梳理学生从练习到尝试在新情境中使用技能的过程。 [[DOI](https://doi.org/10.1186/s12909-026-09583-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42231350/)] [[Europe PMC](https://europepmc.org/article/MED/42231350)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13449699/)]
@@ -982,12 +983,14 @@ NER、关系抽取、BERT 类编码器
 - [*Sci Rep*] **为中医研究生推荐个性化学习路径** 研究用深度学习安排学习内容，在安徽医科大学 120 名中医研究生中开展非随机对照研究。比较教学效果时要考虑不同入学年份的影响。 [[DOI](https://doi.org/10.1038/s41598-026-48811-w)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41998246/)] [[Europe PMC](https://europepmc.org/article/MED/41998246)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13250099/)]
 - [*Zhongguo Zhen Jiu*] **按固定比例推算的头部位置与实测一致吗？** 作者用百会作例子，比较体表标志间的实测距离和文献比例，发现部分标志与理论位置存在偏差。 [[DOI](https://doi.org/10.13703/j.0255-2930.20250402-k0003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42343518/)] [[Europe PMC](https://europepmc.org/article/MED/42343518)]
 - [*Med Acupunct*] **巴西针灸教育有哪些培养路径？** 文章梳理巴西的专门课程、住院医师培训和本科生社团，指出各医学院设置有差异。 [[DOI](https://doi.org/10.1177/19336586261426892)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43177951/)] [[Europe PMC](https://europepmc.org/article/MED/43177951)]
+- [*International Journal of Chinese Language Teaching*] **用中医语料库帮助教师备课** 研究者将专业语料检索接入大模型，考察备课材料中的中医术语、文化背景和解释是否更合适。 [[DOI](https://doi.org/10.46451/ijclt.260413)] [[厦大课题组](https://team.xmu.edu.cn/xinxijishufuzhudezhuanmenyongtuzhongwenjiaoyuyuceping/zh_CN/lwcg/1145379/content/298302.htm)]
 - [*Sci Rep*] **日本医师在衰弱照护中如何使用汉方** 全国调查比较不同专科、机构规模和医师年龄组的汉方使用情况。 [[DOI](https://doi.org/10.1038/s41598-026-48001-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41951901/)] [[Europe PMC](https://europepmc.org/article/MED/41951901)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13219555/)]
 - [*J Pain Res*] **网球肘针灸研究怎样整理处方与操作参数** 作者检索八个数据库，收录 42 篇符合条件的文章，分别统计选穴和研究中的操作参数。 [[DOI](https://doi.org/10.2147/jpr.s583466)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41938221/)] [[Europe PMC](https://europepmc.org/article/MED/41938221)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13050256/)]
 - [*Front Med (Lausanne)*] **中医骨科住培中的病例讨论与循证训练** 单中心回顾性研究比较两种带教方式下的理论和实践考核，其中一组同时使用病例与研究证据。 [[DOI](https://doi.org/10.3389/fmed.2026.1780896)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41982534/)] [[Europe PMC](https://europepmc.org/article/MED/41982534)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13070814/)]
 - [*JMIR Form Res*] **日本汉方课程该教哪些方剂** 研究者把各科开方频次画成热图，再按使用习惯给方剂分组。常用程度和证据等级未见显著相关。 [[DOI](https://doi.org/10.2196/88430)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41894534/)] [[Europe PMC](https://europepmc.org/article/MED/41894534)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13026446/)]
 - [*Zhongguo Zhen Jiu*] **腰椎间盘突出症研究中的可解释预测模型** 研究对 478 名患者的回顾性资料作特征筛选，建立针灸干预后的预后评估模型。 [[DOI](https://doi.org/10.13703/j.0255-2930.20250510-k0001)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42116769/)] [[Europe PMC](https://europepmc.org/article/MED/42116769)]
 - [*Research Square*] **AIAD 能否同时识别证素和证候** 作者把证素识别与证候分类放到同一模型里，使用 6,226 条记录进行训练和测试，再用另外 1,057 条记录评估。 [[DOI](https://doi.org/10.21203/rs.3.rs-9200456/v1)] [[预印本](https://www.researchsquare.com/article/rs-9200456/v1)] [[Europe PMC](https://europepmc.org/article/PPR/PPR1170809)]
+- [*临床医药循证研究*] **中医学术流派的经验如何整理成数据** 这篇综述讨论怎样用文本挖掘和知识图谱整理流派经验，以及四诊信息如何进入辨证模型。 [[DOI](https://doi.org/10.65140/ebcm202601.17)]
 - [*arXiv*] **MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards** Jiacheng Liu、Bohan Chen、Qian Wang、Weichao Song、Fangfei Ye、Liang Zhou等 等于 2026.03.24 发表在 arXiv 的中医药研究论文（开放获取），围绕“MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time… [[论文](https://arxiv.org/abs/2603.23445)] [[arXiv](https://arxiv.org/abs/2603.23445)] [[PDF](https://arxiv.org/pdf/2603.23445v1)]
 - [*PLoS One*] **韩国针灸培训怎样评价学生学会了什么？** 课程从需求调查和原型设计开始，用前后测和学习反馈评估培训。45 名答卷者中有 97.8% 给出积极反馈。 [[DOI](https://doi.org/10.1371/journal.pone.0345289)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41860974/)] [[Europe PMC](https://europepmc.org/article/MED/41860974)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13004403/)]
 - [*PLoS One*] **复杂背景下，模型能认出哪些有毒中药** 研究收集四千多张照片，覆盖 47 类有毒中药。模型在不同尺度寻找形状和纹理线索，再挑出对分类有用的区域。 [[DOI](https://doi.org/10.1371/journal.pone.0344262)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41855470/)] [[Europe PMC](https://europepmc.org/article/MED/41855470)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13002182/)]
@@ -1012,7 +1015,9 @@ NER、关系抽取、BERT 类编码器
 - [*Zhongguo Zhen Jiu*] **两组真实世界记录如何验证联合治疗的预测模型** 研究用 284 例训练、132 例验证，分析多囊卵巢综合征合并胰岛素抵抗患者在联合治疗后的变化。 [[DOI](https://doi.org/10.13703/j.0255-2930.20250530-k0003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42116768/)] [[Europe PMC](https://europepmc.org/article/MED/42116768)]
 - [*Talanta*] **怎样从多种色谱信号中找出中药质量标志物** 不同测量中的信号可能重叠。研究者把多种色谱和质谱数据放在一起，用信息熵评估特征，考察哪些信息有助于分辨样品。 [[DOI](https://doi.org/10.1016/j.talanta.2026.129500)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41643291/)] [[Europe PMC](https://europepmc.org/article/MED/41643291)] [[ScienceDB](https://doi.org/10.57760/sciencedb.32011)]
 - [*Research Square*] **从痛风医案中归纳哪些症状常一起出现** 预印本收集 295 份医案，用 41 个二元症状变量研究聚类和证候预测，来源包括知网和古今医案云平台。 [[DOI](https://doi.org/10.21203/rs.3.rs-8402309/v1)] [[预印本](https://www.researchsquare.com/article/rs-8402309/v1)] [[Europe PMC](https://europepmc.org/article/PPR/PPR1149809)]
+- [*PeerJ Computer Science*] **把症状文字和关系图一起用于证候分类** DC-TSCM 一路读取文本，另一路学习医学实体之间的关系。作者报告使用 8,280 张处方，覆盖 24 类证候。 [[DOI](https://doi.org/10.7717/peerj-cs.3555)] [[表 4](https://doi.org/10.7717/peerj-cs.3555/table-4)]
 - [*Medicine (Baltimore)*] **冠心病相关中医处方的文献挖掘流程** 研究检索维普、知网和万方的文献，建库后用频次、关联规则和聚类分析处方记录。 [[DOI](https://doi.org/10.1097/md.0000000000047570)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41686613/)] [[Europe PMC](https://europepmc.org/article/MED/41686613)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12908851/)]
+- [*JMIR Res Protoc*] **糖尿病合并代谢综合征的辨证研究方案** 这份研究方案列出计划招募的 470 名参与者，并说明如何用潜在类别分析识别证候组合。 [[DOI](https://doi.org/10.2196/86217)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41576380/)] [[Europe PMC](https://europepmc.org/article/MED/41576380)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12881900/)] [[研究登记](https://clinicaltrials.gov/study/NCT06703684)]
 - [*J Integr Med*] **从症状文本到选穴记录的分层分类** 作者把针灸文本整理为选穴记录，比较原始 5,000 个样本和增强样本的分类结果。阅读时请区分模型复现既有选择与实际疗效。 [[DOI](https://doi.org/10.1016/j.joim.2026.01.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41620365/)] [[Europe PMC](https://europepmc.org/article/MED/41620365)]
 - [*Neuroimage*] **用近红外信号比较三类手法下的脑网络** 35 名健康参与者接受三种实验条件，团队用功能近红外光谱记录信号，再用图论描述网络组织。 [[DOI](https://doi.org/10.1016/j.neuroimage.2026.121726)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41548821/)] [[Europe PMC](https://europepmc.org/article/MED/41548821)]
 - [*Zenodo*] **怎样把辨证推理写成可逐条检查的规则** 研究报告把症状、病机、证候和治则之间的关系拆开，展示读者可以怎样追溯一条推理依赖的知识。 [[DOI](https://doi.org/10.5281/zenodo.18274440)] [[文件目录](https://zenodo.org/records/18274440)] [[系列 DOI](https://doi.org/10.5281/zenodo.18274439)]
@@ -1042,6 +1047,7 @@ NER、关系抽取、BERT 类编码器
 - [*Journal of Ethnopharmacology*] **21 年汉方处方数据应该怎样计数** 研究回顾一家日本大学医院 21 年的记录，覆盖 111 种汉方制剂。288,815 张处方对应 57,634 名患者。 2026 年上线，卷期为 2027 年。 [[DOI](https://doi.org/10.1016/j.jep.2026.122292)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42580544/)]
 - [*Journal of Biomedical Semantics*] **From narrative evidence to computable knowledge: a decision-relevant corpus for medicinal herb-disease relationships** 三名传统医学专家从摘要中筛选直接说明关系的句子，标出 5,119 次药材提及和 6,621 次疾病提及。仅在同一篇摘要中出现的两个名称，还不能据此判断存在关系。 [[DOI](https://doi.org/10.1186/s13326-026-00355-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42129926/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13352773/)]
 - [*Digital Chinese Medicine*] **Fine-Med-Mental-T&P: a dual-track approach for high-quality instructional datasets of mental disorders in traditional Chinese medicine** Fine-Med-Mental-T&P用DeepSeek-V3生成、Qwen3-32B改写，从教材指南筛出16000条理论指令，并从600多个真实病例种子筛出4000条实践指令，合成20000条中医神志病指令数据。 [Hunan University of Traditional Chinese Medicine] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.004)]
+- [*J Tradit Chin Med*] **儿童淋巴瘤相关疲劳的证候分组** 研究用 153 例儿童资料建立包含 72 个观测变量的模型，再归纳出 6 组表现。 [[DOI](https://doi.org/10.19852/j.cnki.jtcm.2026.02.018)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42015784/)] [[Europe PMC](https://europepmc.org/article/MED/42015784)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13077115/)]
 - [*OSF Registries*] **怎样区分单个穴位与组合干预的证据？** 回顾性登记的综述方案拟核对乳腺癌相关研究如何描述足三里与其他干预，以及刺激参数是否完整。 [[DOI](https://doi.org/10.17605/osf.io/3gjht)] [[登记页](https://osf.io/3gjht/)]
 - [*Scientific Data*] **An Acupuncture Clinical Practice Guideline Dataset for Enhancing Clinical Usability** 作者把针灸指南中的推荐条目整理成中英文表格。论文指向 V1.0.0，复查时需记录所用文件是否为后来的 v1.0.1。 [[DOI](https://doi.org/10.1038/s41597-026-08112-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43108191/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13817004/)]
 - [*2026 IEEE International Conference on Power, Electronics and Green Energy (ICPEGE)*] **用卷积网络推荐穴位并分析知识图谱** 会议论文把改进卷积网络和穴位知识图谱用于推荐研究。 [[DOI](https://doi.org/10.1109/icpege67691.2026.11451381)]
@@ -1053,7 +1059,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2025 · 129</summary>
+<summary>2025 · 130</summary>
 
 - [*Sci Rep*] **用舌像研究冠心病识别和预测** 研究探索舌面图像信息与冠心病相关指标之间的联系，评价图像模型。 [[DOI](https://doi.org/10.1038/s41598-025-28417-4)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41461706/)] [[Europe PMC](https://europepmc.org/article/MED/41461706)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12749174/)]
 - [*J Evid Based Med*] **RECASE 怎样记录针灸相关不良事件病例？** 作者解释了病例报告清单的各项要求，帮助读者复查事件经过和因果判断依据。 [[DOI](https://doi.org/10.1111/jebm.70099)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41450187/)] [[Europe PMC](https://europepmc.org/article/MED/41450187)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12750481/)]
@@ -1173,6 +1179,7 @@ NER、关系抽取、BERT 类编码器
 - [*Adv Mater*] **用柔性压力传感器寻找清晰的腕脉信号** 印刷式柔性传感器配合腕带调压，记录寸、关、尺等位置的脉搏信息，并比较不同压力下的信号。 [[DOI](https://doi.org/10.1002/adma.202410312)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39344553/)] [[Europe PMC](https://europepmc.org/article/MED/39344553)]
 - [*IEEE Access*] **Tongue-LiteSAM 的轻量舌像分割研究** 研究以轻量化和零样本舌像分割为主题。期刊参考文献列出 TongueSAM 会议论文，复核时需区分两项工作。 [[DOI](https://doi.org/10.1109/access.2025.3528658)]
 - [*Front Public Health*] **1949 年以来中医药教育政策关注什么** 文章沿时间线整理中医药教育政策，追踪人才培养、院校教育等主题如何随不同时期的政策目标变化。 [[DOI](https://doi.org/10.3389/fpubh.2025.1692198)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41561867/)] [[Europe PMC](https://europepmc.org/article/MED/41561867)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12812884/)]
+- [*Medicine (Baltimore)*] **糖尿病患者证候分组与遗传风险的关联** 研究者用潜在类别分析对患者分组，再用多项逻辑回归考察遗传风险评分和分组之间的关系。 [[DOI](https://doi.org/10.1097/md.0000000000042424)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40797512/)] [[Europe PMC](https://europepmc.org/article/MED/40797512)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12338265/)]
 - [*数据分析与知识发现*] **一种融合语义特征和多层交叉注意力机制的中药专利文本实体关系联合抽取模型** TPSCRE 同时提取专利中的中药实体和它们之间的关系。在作者自建数据集上，两项 F1 分别为 94.71% 和 87.56%。论文和同名数据各有 DOI，实验采用的数据版本待核。 [[DOI](https://doi.org/10.11925/infotech.2096-3467.2024.0679)] [[期刊目录](https://manu44.magtech.com.cn/Jwk_infotech_wk3/CN/Y2025/V9/I7)]
 - [*SPIE*] **TCMHP** 面向中医养生（治未病）的大语言模型，用专业数据补理论体系难以直接智能化的问题 [郑州大学，国家超算郑州中心] [[DOI](https://doi.org/10.1117/12.3068496)]
 - [*Journal of Pharmacopuncture*] **National Health Insurance Data as a Research Tool in Korean Medicine: a guide to database utilization and methodological approaches** 这篇方法指南比较韩国两类医保研究数据，说明不同的覆盖范围和就诊定义如何影响统计。使用前要先确定研究单位是人、就诊还是费用记录。 [[DOI](https://doi.org/10.3831/kpi.2025.28.1.1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40165879/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11933915/)]
@@ -1188,7 +1195,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2024 · 83</summary>
+<summary>2024 · 85</summary>
 
 - [*Sci Rep*] **脑卒中康复期间的舌像多标签识别** 研究让模型同时识别同一张舌像中的多种特征，并与单任务分类模型比较。 [[DOI](https://doi.org/10.1038/s41598-024-84002-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39739087/)] [[Europe PMC](https://europepmc.org/article/MED/39739087)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11685935/)]
 - [*Research Square*] **把中医问题拆成多轮，模型表现会怎样？** 这份预印本研究如何安排多轮提示，让模型在前几轮积累语境，再回答中医问题。作者将这种方法与基线提示比较。 [[DOI](https://doi.org/10.21203/rs.3.rs-5671664/v1)]
@@ -1218,6 +1225,7 @@ NER、关系抽取、BERT 类编码器
 - [*J Clin Med*] **采集时间如何影响舌象特征** 15 名健康参与者按时段多次拍摄舌象。作者用 24 小时余弦曲线分析变化，提示比较舌象模型时应同时检查拍摄时间。 [[DOI](https://doi.org/10.3390/jcm13123549)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38930077/)] [[Europe PMC](https://europepmc.org/article/MED/38930077)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11204453/)]
 - [*Microsyst Nanoeng*] **边调压力边采集多路腕脉信号** 研究把柔性压力传感器、主动加压、机器学习和手机端显示整合到可穿戴设备中。 [[DOI](https://doi.org/10.1038/s41378-024-00703-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38867942/)] [[Europe PMC](https://europepmc.org/article/MED/38867942)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11166975/)]
 - [*J Pharmacopuncture*] **韩医住院医师接受科研训练时遇到的困难** 全国混合方法研究结合调查与访谈，梳理住院培训中研究设计和论文写作等环节的资源差异。 [[DOI](https://doi.org/10.3831/kpi.2024.27.2.142)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38948313/)] [[Europe PMC](https://europepmc.org/article/MED/38948313)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11194522/)]
+- [*Tạp chí Y học Cộng đồng*] **越南研究中 65 个问卷项目怎样归为 5 组？** 研究分析 394 名良性前列腺增生患者的 65 项症状，先得到 12 个隐变量，再结合传统医学理论归为 5 组。 [[DOI](https://doi.org/10.52163/yhc.v65icd4.1161)]
 - [*BMC Med Educ*] **从毕业生经历看韩医临床实习的不足** 研究访谈毕业生，追问哪些在校练习有助于入职，以及在哪些工作场景中仍感到准备不足。 [[DOI](https://doi.org/10.1186/s12909-024-05288-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38783257/)] [[Europe PMC](https://europepmc.org/article/MED/38783257)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11119396/)]
 - [*BMJ Open*] **如何研究注册时间与偏倚风险之间的关系？** 作者预先列出筛选和评价针灸随机试验的方法，准备比较不同注册情况的研究。 [[DOI](https://doi.org/10.1136/bmjopen-2023-083213)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38772884/)] [[Europe PMC](https://europepmc.org/article/MED/38772884)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11110577/)]
 - [*Sci Data*] **CS-A 怎样标注症状、疾病与穴位之间的关系** 作者手工标注 448 份文本，整理症状、疾病与穴位之间的树状关系。三轮修订标注指南后，标注者一致性为 86.05%。 [[DOI](https://doi.org/10.1038/s41597-024-03321-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38730023/)] [[Europe PMC](https://europepmc.org/article/MED/38730023)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11087536/)] [[项目](https://github.com/Xiduoduosci/CS_A_corpus)] [[数据](https://doi.org/10.6084/m9.figshare.c.7030580.v1)]
@@ -1266,6 +1274,7 @@ NER、关系抽取、BERT 类编码器
 - [*한약정보연구회지*] **Development of a Deep Learning Model to Predict the Evidence Levels of Research Papers Addressing Herbal Medicine Formula** 作者用四种微调模型判断方剂研究论文的证据等级。SciBERT 在这组实验中表现最好，按类别平均的 F1 为 89.11%，按样本统计的微平均 F1 为 94.59%。 [[期刊题录](https://www.earticle.net/Article/A458813)] [[卷期目录](https://kci.go.kr/kciportal/po/search/poSereArtiList.kci?sereId=SER000003794&volIsseId=VOL000172924)]
 - [*J Prosthodont Res*] **找到舌体以后，怎样给舌苔分级？** 作者分别训练舌体检测和舌苔分级网络。检测用轮廓重叠程度评估，分级还对照人工评分和舌苔指数。 [[DOI](https://doi.org/10.2186/jpr.jpr_d_23_00117)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37766551/)] [[Europe PMC](https://europepmc.org/article/MED/37766551)]
 - [*Simul Healthc*] **会随对话改变表情的中医虚拟病人** 团队在 Unity 中设计带情绪反馈的虚拟病人，在常州收集 65 份问卷并访谈 19 人。 [[DOI](https://doi.org/10.1097/sih.0000000000000730)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37651599/)] [[Europe PMC](https://europepmc.org/article/MED/37651599)]
+- [*Hong Kong Med J*] **香港功能性消化不良的隐树分析报告** 香港医学杂志收录了这份项目报告，研究者从功能性消化不良患者的资料出发，考察中医证候如何分组。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39385695/)] [[Europe PMC](https://europepmc.org/article/MED/39385695)]
 - [*Digital Chinese Medicine*] **BSG 中医智能问答** 基于 BSG 深度学习模型的中医智能问答系统（方剂与中药实例） [Hunan University of Traditional Chinese Medicine，Central South University] [[DOI](https://doi.org/10.1016/j.dcmed.2024.04.006)]
 - [*Heliyon*] **七种卷积网络如何识别 30 种药用植物** 研究用 5,878 张照片比较七种网络，覆盖 20 科、30 种药用植物，可用来观察哪些物种之间最容易认错。 [[DOI](https://doi.org/10.1016/j.heliyon.2023.e23655)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38187334/)] [[Europe PMC](https://europepmc.org/article/MED/38187334)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10767391/)]
 - [*J Integr Complement Med*] **人工智能与针灸研究的交叉议题** Claudia M. Witt、Sandro Graca 和 Ye-Seul Lee 合写的短文，刊于 2024 年 4 月，页码 316 至 318。适合与次年学会小组的研究建议对读。PubMed 未列摘要。 [[DOI](https://doi.org/10.1089/jicm.2024.0109)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38578291/)] [[Europe PMC](https://europepmc.org/article/MED/38578291)] [[苏黎世大学题录](https://doi.org/10.5167/uzh-259812)]
@@ -1346,14 +1355,14 @@ NER、关系抽取、BERT 类编码器
 
 <a name="catalog-topic-9"></a>
 
-## 更早的工作（929）
+## 更早的工作（949）
 
 专家系统、舌脉、本体、早期编码器
 
 [WHO 西太区与世界中联术语系列 · 58 篇按主题查阅](Terminology.md)
 
 <details>
-<summary>2020–2022 · 339</summary>
+<summary>2020–2022 · 344</summary>
 
 - [*Zhongguo Zhen Jiu*] **古代针灸教育如何组织知识传授？** 作者回顾古代针灸人才培养方式，讨论经典学习与现代学科建设如何衔接。 [[DOI](https://doi.org/10.13703/j.0255-2930.20250214-0002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42618248/)] [[Europe PMC](https://europepmc.org/article/MED/42618248)]
 - [*Zhongguo Zhen Jiu*] **Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time** 研究从《中华医典》第五版查到 18 部古籍的 43 条中风针灸医案，拆成 462 个知识单元和 315 个语义关联。检索时需保留原书与出处。 [[DOI](https://doi.org/10.13703/j.0255-2930.20240529-k0004)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40518792/)] [[Europe PMC](https://europepmc.org/article/MED/40518792)]
@@ -1401,10 +1410,12 @@ NER、关系抽取、BERT 类编码器
 - [*Physiol Rep*] **韩国八体质研究怎样比较两组健康志愿者** 研究把 63 名志愿者分为两组，分别为 32 人和 31 人，比较生理表型，并探索与分型有关的遗传线索。 [[DOI](https://doi.org/10.14814/phy2.15459)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36065883/)] [[Europe PMC](https://europepmc.org/article/MED/36065883)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9446411/)]
 - [*IEEE/ACM Trans Comput Biol Bioinform*] **把症状权重引入多图荐药模型** 论文把知识图谱和注意力机制引入多图神经网络。模型在处理一组症状时为各项分配不同权重。 [[DOI](https://doi.org/10.1109/tcbb.2021.3115489)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34570706/)] [[Europe PMC](https://europepmc.org/article/MED/34570706)]
 - [*J Healthc Eng*] **如何用关联规则分析九种体质的症状记录？** 作者在 Hadoop 环境下并行运行 FP-Growth，查找各类体质与常见症状之间的组合规律。 [[DOI](https://doi.org/10.1155/2022/9006096)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36081755/)] [[Europe PMC](https://europepmc.org/article/MED/36081755)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9448629/)]
+- [*Chin Med*] **同一患者可以同时符合几个证候吗** 研究比较香港和湖南共 400 名功能性消化不良患者，分别统计证候出现比例、共存情况及地区差异。 [[DOI](https://doi.org/10.1186/s13020-022-00656-x)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36038888/)] [[Europe PMC](https://europepmc.org/article/MED/36038888)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9425972/)]
 - [*Frontiers in Pharmacology*] **结构–活性与机器学习识别潜在保肝中药** He、Xie 通讯、Wang 通讯等用机器学习预测中药成分的保肝活性，并结合功效类别和药性聚类提出 12 味潜在保肝中药。投票模型在 178 个化合物的测试集上准确率为 0.871。12 味中有 9 味已有动物或细胞实验文献支持。这是计算预测和文献核对，不是新的临床试验。许可为 CC BY。 [湖州师范学院医学院，湖州市中心医院，湖州学院理工学部，新疆维吾尔自治区中药民族药研究所，浙江药科职业大学中医学院] [[DOI](https://doi.org/10.3389/fphar.2022.969979)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.969979/full)]
 - [*Comput Methods Programs Biomed*] **ResNet34 舌图分类与人机问答** 团队收集 1,420 张舌像，筛选并请专家标注后，比较 ResNet34 和 VGG16 对齿痕等特征的识别表现。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36191350/)] [[DOI](https://doi.org/10.1016/j.cmpb.2022.107096)] [[Europe PMC](https://europepmc.org/article/MED/36191350)]
 - [*Evid Based Complement Alternat Med*] **激光针灸研究如何评估自动定位** 研究开发低成本自动定位系统，考察装置能否找准预先指定的位置。 [[DOI](https://doi.org/10.1155/2022/8997051)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36045656/)] [[Europe PMC](https://europepmc.org/article/MED/36045656)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9423954/)]
 - [*Imeta*] **TCM-Suite 从药材鉴定到方剂关联检索** 平台把药材鉴定和网络药理查询放在一起。Holmes 处理鉴定问题，Watson 用于追查方剂、药材、化合物和疾病之间的关系。 [[DOI](https://doi.org/10.1002/imt2.47)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38867910/)] [[Europe PMC](https://europepmc.org/article/MED/38867910)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10989960/)]
+- [*Phytomedicine*] **如何从症状记录推导辨证规则** 作者以功能性消化不良为例，把隐树分析拆成六步，解释统计结果怎样交给专家解读，再转成可以计分的规则。 [[DOI](https://doi.org/10.1016/j.phymed.2022.154392)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35994848/)] [[Europe PMC](https://europepmc.org/article/MED/35994848)]
 - [*Comput Biol Med*] **糖尿病人群舌照的聚类与可视化** 研究先用 VQ-VAE 提取糖尿病人群的舌像特征，再聚成四组，比较各组的舌色和舌苔。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35986968/)] [[DOI](https://doi.org/10.1016/j.compbiomed.2022.105935)] [[Europe PMC](https://europepmc.org/article/MED/35986968)]
 - [*Zhongguo Zhong Yao Za Zhi*] **大建中汤的异名和版本考证** 作者从 67 部古籍中整理 211 条资料，比较大建中汤异名、来源、组成与炮制记载。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20210804.301)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36046891/)] [[Europe PMC](https://europepmc.org/article/MED/36046891)]
 - [*Database (Oxford)*] **CPMCP 怎样连接中成药与传统方剂** 数据库把中成药与传统复方的组成、适应证和禁忌信息整理到同一结构，便于按方剂或成分查找。 [[DOI](https://doi.org/10.1093/database/baac073)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36006844/)] [[Europe PMC](https://europepmc.org/article/MED/36006844)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9408024/)]
@@ -1448,6 +1459,7 @@ NER、关系抽取、BERT 类编码器
 - [*Biomed Res Int*] **一句话里多个症状怎样拆开再组合** 当不同症状共用部位或修饰词时，联合模型先识别实体，再恢复实体间可能重叠的关系。 [[DOI](https://doi.org/10.1155/2022/2146236)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35299894/)] [[Europe PMC](https://europepmc.org/article/MED/35299894)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8923793/)]
 - [*Evid Based Complement Alternat Med*] **用脑电节律特征研究抑郁症针刺后的变化** 研究从不同导联和节律中选择特征，比较线性与非线性模型如何区分随访结果。 [[DOI](https://doi.org/10.1155/2022/1381683)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35280515/)] [[Europe PMC](https://europepmc.org/article/MED/35280515)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8906952/)]
 - [*Front Plant Sci*] **药用植物与菌根关系数据库** 资料按植物物种记录是否形成菌根以及菌根类型。做物种统计时，要把“没有查到记录”和“明确没有共生关系”分开。 [[DOI](https://doi.org/10.3389/fpls.2022.840343)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35300014/)] [[Europe PMC](https://europepmc.org/article/MED/35300014)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8921535/)]
+- [*Tạp chí Y học Việt Nam*] **越南研究怎样用隐树分析痔病问卷** 作者分析 965 名患者的记录，报告 42 项症状及 4 个传统医学证型，原文使用越南语。 [[DOI](https://doi.org/10.51298/vmj.v510i1.1894)]
 - [*Technol Health Care*] **裂纹舌图像的整体与局部特征分类** 研究用 721 张裂纹舌图像，先定位裂纹区域，再让 TongueNet 同时看整张舌照和局部细节，比较分类效果。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35124604/)] [[DOI](https://doi.org/10.3233/thc-228026)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9028628/)] [[Europe PMC](https://europepmc.org/article/MED/35124604)]
 - [*Evid Based Complement Alternat Med*] **怎样从病历症状沿知识图谱寻找候选证候** DSDS 先把病历拆成若干症状，再预测知识图谱中症状与证候的关联。最后用打分和投票排出候选顺序，可从中查看每一步怎样影响结果。 [[DOI](https://doi.org/10.1155/2022/8693937)] [[Europe PMC](https://europepmc.org/article/MED/35186106)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35186106/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8853781/)]
 - [*Evid Based Complement Alternat Med*] **腕部脉搏波的复杂度会随受试者分组变化吗？** 研究用改进的多尺度熵描述青年人的腕部脉搏波，比较男女两组在不同尺度下的信号差异。 [[DOI](https://doi.org/10.1155/2022/7285312)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35178107/)] [[Europe PMC](https://europepmc.org/article/MED/35178107)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8846990/)]
@@ -1504,6 +1516,7 @@ NER、关系抽取、BERT 类编码器
 - [*Integrative Medicine Research*] **临床试验中的五输穴如何聚类** 作者从 30 类疾病的 421 项随机试验统计 60 个五输穴的使用频率，再通过多维尺度分析和聚类比较选穴模式。 [[DOI](https://doi.org/10.1016/j.imr.2021.100829)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35024336/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8733268/)] [[预印本](https://doi.org/10.21203/rs.3.rs-754198/v1)]
 - [*Zhongguo Zhen Jiu*] **如何从针灸临床文献中识别术语** 文章比较三类术语识别方法，把工作分为文献预处理、序列标注、模型训练和效果评价。可用来设计标注流程，阅读时留意作者提出的方案和实际完成的实验。 [[DOI](https://doi.org/10.13703/j.0255-2930.20211107-k0002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35272414/)] [[Europe PMC](https://europepmc.org/article/MED/35272414)]
 - [*Integr Med Res*] **中医标准化病人教学的五年评价** 研究比较接受标准化病人与常规训练的学生，分别观察临床能力和病历书写等任务。 [[DOI](https://doi.org/10.1016/j.imr.2021.100804)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35145853/)] [[Europe PMC](https://europepmc.org/article/MED/35145853)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8819389/)]
+- [*J Tradit Chin Med*] **银屑病证候怎样从症状中分组** 研究汇总北京 2,764 名银屑病患者的症状和体征。先用隐树发现 43 个潜在变量，再将患者分为三组。 [[DOI](https://doi.org/10.19852/j.cnki.jtcm.20210425.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35294133/)] [[Europe PMC](https://europepmc.org/article/MED/35294133)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10164626/)]
 - [*Complement Med Res*] **如何从哮喘针灸研究中提取选穴组合？** 研究检索到 183 项临床对照试验，分析穴位频率和组合模式。 [[DOI](https://doi.org/10.1159/000521346)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34875661/)] [[Europe PMC](https://europepmc.org/article/MED/34875661)] [[预印本](https://europepmc.org/article/PPR/PPR262958)]
 - [*Computers in Biology and Medicine*] **怎样构建气滞预测模型的参照标签** 研究以医师判断与两种既有量表一致的记录为参照，利用 202 项输入训练随机森林。理解结果时要看纳入了哪些病例。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35598353/)] [[DOI](https://doi.org/10.1016/j.compbiomed.2022.105619)]
 - [*Pharmacological Research - Modern Chinese Medicine*] **用 PageRank 给方剂与疾病网络中的靶点排序** 作者把方药、疾病和靶点之间的关系放进同一张网络，用两轮 PageRank 计算靶点的重要程度。 [[DOI](https://doi.org/10.1016/j.prmcm.2021.100016)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1016/j.prmcm.2021.100016)]
@@ -1605,6 +1618,7 @@ NER、关系抽取、BERT 类编码器
 - [*Nucleic Acids Res*] **HERB 初版如何把实验和文献对应起来** HERB 初版重新分析 1,037 项实验中的 6,164 份表达谱，并把结果和人工整理的文献记录关联起来。 [[DOI](https://doi.org/10.1093/nar/gkaa1063)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33264402/)] [[Europe PMC](https://europepmc.org/article/MED/33264402)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7779036/)]
 - [*Comput Struct Biotechnol J*] **FangNet 怎样从处方中整理症状和药物关系** FangNet 将输入词语与 1,717 个症状和 618 味药的标准词表匹配，再用网络结构分析处方中隐含的联系。 [[DOI](https://doi.org/10.1016/j.csbj.2020.11.036)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33363710/)] [[Europe PMC](https://europepmc.org/article/MED/33363710)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7753081/)]
 - [*Acupuncture in Medicine*] **疼痛试验如何统计选穴频率** 研究从七篇符合条件的系统综述追溯随机试验，比较不同疼痛问题中常用穴位的分布。 [[DOI](https://doi.org/10.1177/0964528420926173)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32567332/)]
+- [*Integr Med Res*] **功能性消化不良辨证量表可靠吗** 综述纳入 5 项研究的 5 份辨证工具，逐项评价工具的开发过程和测量表现。 [[DOI](https://doi.org/10.1016/j.imr.2020.100713)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33665098/)] [[Europe PMC](https://europepmc.org/article/MED/33665098)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7903347/)]
 - [*JMIR Medical Informatics*] **Ensemble Learning-Based Pulse Signal Recognition: Classification Model Development Study** SVM（时/频域结构特征）与 DCNN 决策级融合的脉象识别。 [华东理工大学，上海中医药大学] [[DOI](https://doi.org/10.2196/28039)]
 - [*Journal of Clinical Medicine*] **同样的 14 类问题，三部医书怎样选穴** 作者比较《东医宝鉴》等三部医书在 14 类疾病上的选穴差异。整理训练集时要保留每条记录的书名。 [[DOI](https://doi.org/10.3390/jcm10102059)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34064891/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8151004/)]
 - [*Concurrency and Computation: Practice and Experience*] **深度学习如何用于脾胃病资料分类** 文章研究脾胃病相关的深度学习分类方法。在线发表于 2019 年，正式编入 2021 年第 33 卷。 [[DOI](https://doi.org/10.1002/cpe.5252)]
@@ -1698,7 +1712,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2010s · 421</summary>
+<summary>2010s · 431</summary>
 
 - [*J Chem Inf Model*] **用四种溶剂得到的光谱怎样比较中药寒热属性** 研究比较四种溶剂条件下的紫外光谱，用多组相似度描述药材特征，再判断寒热分类。 [[DOI](https://doi.org/10.1021/acs.jcim.9b00682)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31765572/)] [[Europe PMC](https://europepmc.org/article/MED/31765572)]
 - [*Zhongguo Zhong Yao Za Zhi*] **中药生产质量控制知识图谱案例** 研究以舒血宁注射液为例，讨论怎样把生产记录和质量控制信息整理成知识图谱。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20191203.302)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32237367/)] [[Europe PMC](https://europepmc.org/article/MED/32237367)]
@@ -1795,6 +1809,7 @@ NER、关系抽取、BERT 类编码器
 - [*BMC Medical Informatics and Decision Making*] **中药不良反应信号的决策树分类** 用决策树给中药药物警戒里的信号检测做分类。2018 年发表在 BMC Medical Informatics and Decision Making。 [[DOI](https://doi.org/10.1186/s12911-018-0599-5)]
 - [*Zhongguo Zhong Yao Za Zhi*] **药材和方剂资料怎样存储和查询** 论文讨论中药和方剂记录的字段不统一、关系复杂时如何组织和检索。作者在 Hadoop 上用实际资料测试查询效率和信息完整性，适合用来追溯中医药数据库的设计思路。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20171208.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29600663/)] [[Europe PMC](https://europepmc.org/article/MED/29600663)]
 - [*Computational and Structural Biotechnology Journal*] **YaTCM: Yet another Traditional Chinese Medicine Database for Drug Discovery** YaTCM 将方剂组成同药材、天然产物和通路信息连接。文献可用于了解字段来源和数据库覆盖范围。 [[DOI](https://doi.org/10.1016/j.csbj.2018.11.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30546860/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6280608/)]
+- [*J Tradit Chin Med*] **从 813 例男性不育资料提取证候要素** 作者用隐树分析 813 例记录，观察哪些症状组合能为归纳证候要素提供依据。 [[DOI](https://doi.org/10.1016/s0254-6272(18)30993-2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32186141/)] [[Europe PMC](https://europepmc.org/article/MED/32186141)]
 - [*Medicine (Baltimore)*] **研究方案 · 上消化道疾病的自动舌象分析** 文章说明拟纳入的人群、拍摄方式和准备记录的九项舌象特征。引用时要区分计划样本和实际入组。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29480863/)] [[DOI](https://doi.org/10.1097/md.0000000000009607)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5943858/)] [[Europe PMC](https://europepmc.org/article/MED/29480863)]
 - [*Nucleic Acids Res*] **TCMID 2.0 的规模和新增资料** TCMID 2.0 在早期版本上增加 18,203 条成分记录，同时扩充方剂、靶点和疾病资料。 [[DOI](https://doi.org/10.1093/nar/gkx1028)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29106634/)] [[Europe PMC](https://europepmc.org/article/MED/29106634)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)]
 - [*Journal of Chemical Information and Modeling*] **TCMAnalyzer: A Chemo- and Bioinformatics Web Service for Analyzing Traditional Chinese Medicine** 论文介绍 TCMAnalyzer 怎样按结构特征、药材和文献关系检索成分。复核结果时需分别记录输入的名称和匹配到的条目。 [[DOI](https://doi.org/10.1021/acs.jcim.7b00549)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29420025/)]
@@ -1840,6 +1855,7 @@ NER、关系抽取、BERT 类编码器
 - [*J Healthc Eng*] **先聚类再识别三种舌色** 马来西亚和日本研究者先用聚类区分背景和不同颜色区域，再用支持向量机判断舌色。 [[DOI](https://doi.org/10.1155/2017/7460168)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29065640/)] [[Europe PMC](https://europepmc.org/article/MED/29065640)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5416652/)]
 - [*Evid Based Complement Alternat Med*] **舌照分类中的整体特征提取** 文章提出带约束的神经网络，从整幅舌照学习特征，并与依赖局部或低层特征的方法比较。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28465706/)] [[DOI](https://doi.org/10.1155/2017/7452427)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390589/)] [[Europe PMC](https://europepmc.org/article/MED/28465706)]
 - [*Comput Math Methods Med*] **用颜色和纹理查找相似舌照** 研究将颜色和纹理两类特征按不同权重组合，比较它们对相似图像检索的影响。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28465714/)] [[DOI](https://doi.org/10.1155/2017/8064743)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390548/)] [[Europe PMC](https://europepmc.org/article/MED/28465714)]
+- [*World Wide Web*] **中医诊断中的潜在语义方法，2017 年期刊论文** 这篇论文从潜在语义角度讨论中医诊断，和 2016 年同题章节有独立的期刊记录。 [[DOI](https://doi.org/10.1007/s11280-017-0443-3)]
 - [*BMC Complement Altern Med*] **日本培训医院与住院医师怎样看汉方教学** 研究分别询问培训医院和住院医师，医院侧收到 816 份有效回复，可对照教学安排和学习体验。 [[DOI](https://doi.org/10.1186/s12906-017-1634-2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28253878/)] [[Europe PMC](https://europepmc.org/article/MED/28253878)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5335720/)]
 - [*J Integr Med*] **没有现成证候标签，怎样从症状问卷开始？** 研究从未标注的问卷中找症状组合，以血管性轻度认知障碍资料演示，并介绍 Lantern 软件。 [[DOI](https://doi.org/10.1016/s2095-4964(17)60328-5)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28285616/)] [[Europe PMC](https://europepmc.org/article/MED/28285616)]
 - [*J Altern Complement Med*] **只看面部照片，专家判断有多一致** 10 位专家根据 174 人的标准化照片独立判断，论文报告观察者一致率为 2.9%。这个比例衡量专家间一致性，不能当作模型准确率。 [[DOI](https://doi.org/10.1089/acm.2016.0325)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28332849/)] [[Europe PMC](https://europepmc.org/article/MED/28332849)]
@@ -1853,6 +1869,7 @@ NER、关系抽取、BERT 类编码器
 - [*Scientific Reports*] **TCM-Mesh: The database and analytical system for network pharmacology analysis for TCM preparations** TCM-Mesh 汇集药材、化合物、基因、疾病和不良反应记录。文章介绍如何比较数据库覆盖范围和核对文献。 [[DOI](https://doi.org/10.1038/s41598-017-03039-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28588237/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/)]
 - [*Nucleic Acids Research*] **PharmMapper** 上传一个分子的三维结构，反查它可能落到哪些蛋白上。2017 年这一版扩到 23236 个蛋白，含 16159 个可成药药效团模型和 51431 个可配体药效团模型，序列聚类用的是 2016 年 1 月 1 日的 PDB 快照。中药成分只有结构、还没有实验靶点时可以用。 [[网站](https://www.lilab-ecust.cn/pharmmapper/)] [[说明](https://www.lilab-ecust.cn/pharmmapper/help.php)] [[DOI](https://doi.org/10.1093/nar/gkx374)]
 - [*Evidence-Based Complementary and Alternative Medicine*] **四象体质融合模型如何修订？** 研究回看 2012 年融合方法，重新筛选变量，并考虑年龄和类别分布来划分样本。文中重点报告部分亚组的灵敏度变化，不能当作全体准确率。 [[DOI](https://doi.org/10.1155/2017/9180159)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29317897/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5727843/)]
+- [*Chin J Integr Med*] **慢性乙肝两种证候如何筛选关键症状** 研究用改进的信息增益方法挑选症状，再用五种分类器检验这些症状对区分两类证候的帮助。 [[DOI](https://doi.org/10.1007/s11655-016-2253-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27225292/)] [[Europe PMC](https://europepmc.org/article/MED/27225292)]
 - [*IEEE J Biomed Health Inform*] **把一维腕脉序列改写成二维特征** 研究把腕脉序列转为二维矩阵，尝试同时表示重复周期与不规则变化。 [[DOI](https://doi.org/10.1109/jbhi.2016.2628238)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28113961/)] [[Europe PMC](https://europepmc.org/article/MED/28113961)]
 - [*China Journal of Chinese Materia Medica*] **GB/T 31774 与 ISO 18668 中药编码对照** 对照中国国家标准 GB/T 31774-2015 和国际标准 ISO 18668 第 1 至第 4 部分的中药编码，说明相同和不同之处。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20170426.003)]
 - [*Stud Health Technol Inform*] **Expert2OWL 如何将专家表格转为中药本体** 专家按模板填表，工具将表格转为 OWL 本体。作者以中药为例，用 SPARQL 和描述逻辑查询检验能否找出某个方剂含有哪些物质。 [[DOI](https://doi.org/10.3233/978-1-61499-808-2-165)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28883193/)] [[Europe PMC](https://europepmc.org/article/MED/28883193)]
@@ -1883,6 +1900,7 @@ NER、关系抽取、BERT 类编码器
 - [*Evid Based Complement Alternat Med*] **韩医卒中辨证模型在哪些样本上容易分错？** 研究纳入 15 家韩医医院的 3,306 名患者，分析不同评分和样本筛选条件下判别模型的误分类情况。 [[DOI](https://doi.org/10.1155/2016/1912897)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27087819/)] [[Europe PMC](https://europepmc.org/article/MED/27087819)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4806281/)]
 - [*Pharmacoepidemiol Drug Saf*] **从处方记录发现异常，怎样核对系统的提示？** 研究从台湾健保资料的 1,450 万份处方中提取关联规则，再由三位中医师评估 1,920 份处方，检查模型提示。 [[DOI](https://doi.org/10.1002/pds.3976)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26910512/)] [[Europe PMC](https://europepmc.org/article/MED/26910512)]
 - [*Sci Rep*] **BATMAN-TCM 初版怎样组织中药成分与靶点资料** 2016 年论文介绍 BATMAN-TCM 初版如何汇集成分、靶点和功能资料，并展示预测关系。 [[DOI](https://doi.org/10.1038/srep21146)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26879404/)] [[Europe PMC](https://europepmc.org/article/MED/26879404)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4754750/)]
+- [*Chin Med*] **持续失眠研究怎样区分共现与互斥表现** 团队分析伴持续失眠的抑郁症研究样本，找到 13 组共现表现、4 组互斥表现和一组单独表现。 [[DOI](https://doi.org/10.1186/s13020-016-0076-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26877762/)] [[Europe PMC](https://europepmc.org/article/MED/26877762)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4751631/)]
 - [*Complement Ther Med*] **古籍中银屑病相关术语如何检索** 研究从 33 部现代中医书籍整理候选词，再用 13 个词在《中华医典》第四版中检索并核读描述。 [[DOI](https://doi.org/10.1016/j.ctim.2015.12.014)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27062949/)] [[Europe PMC](https://europepmc.org/article/MED/27062949)]
 - [*Mol Inform*] **用分子特征研究中药寒热分类，测试集有多大？** 作者以 59 味药训练模型，再用另外 56 味药测试。最佳模型在训练和测试中分别达到 94.92% 和 83.93% 的准确率。 [[DOI](https://doi.org/10.1002/minf.201500115)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27491920/)] [[Europe PMC](https://europepmc.org/article/MED/27491920)]
 - [*J Nat Med*] **用因子分析梳理汉方处方与证候关系** 研究将方剂及相关证候描述转为可以比较的数据，借助多变量分析观察资料中的结构，适合与后来的机器学习研究对照。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26499965/)] [[DOI](https://doi.org/10.1007/s11418-015-0946-0)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4662717/)] [[Europe PMC](https://europepmc.org/article/MED/26499965)]
@@ -1899,6 +1917,7 @@ NER、关系抽取、BERT 类编码器
 - [*European Journal of Integrative Medicine*] **北里大学如何量化汉方舌诊中的颜色** 团队使用 DS01-B 采集 1,080 名日本受试者的舌照，用机器学习比较不同舌色的数值差异。 [[DOI](https://doi.org/10.1016/j.eujim.2016.04.002)] [[CiNii](https://cir.nii.ac.jp/crid/1360285707115186560)]
 - [*BMC Medical Informatics and Decision Making*] **Predicting Japanese Kampo formulas by analyzing database of medical records: a preliminary observational study** 日本庆应大学团队用 393 位初诊者的记录预测医师会选哪首汉方。候选范围从两首扩大到四首时，判别率从 87.0% 降到 47.5%。比较研究时要同时看候选数量。 [[DOI](https://doi.org/10.1186/s12911-016-0361-9)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27619018/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5020542/)]
 - [*European Journal of Integrative Medicine*] **用三维脉图核对脉诊测量** 这篇系列研究的第一篇讨论如何用三维脉图验证脉诊测量，适合与单点记录方法对照阅读。 [[DOI](https://doi.org/10.1016/j.eujim.2016.06.017)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1016/j.eujim.2016.06.017)]
+- [*Web Technologies and Applications*] **中医诊断中的潜在语义方法，2016 年章节** Ji 等人发表了讨论中医诊断的潜在语义方法的章节，可用 2016 年和章节编号定位。 [[DOI](https://doi.org/10.1007/978-3-319-45814-4_32)]
 - [*J Ethnopharmacol*] **痤疮用药研究为什么同时报告人数和处方数** 作者报告 2011 年有 91,129 名患者因痤疮使用中医服务，另统计了 279,823 张中药处方及其中的常见搭配。 [[DOI](https://doi.org/10.1016/j.jep.2015.12.032)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26721214/)] [[Europe PMC](https://europepmc.org/article/MED/26721214)]
 - [*Journal of the American Medical Informatics Association*] **Extracting relations from traditional Chinese medicine literature via heterogeneous entity networks** 作者从超过十万篇中医文献摘要构建网络，同时判断药物与证候、方剂与疾病等五类关系。研究发表于 2015 年网络版，卷期归入 2016 年。 [[DOI](https://doi.org/10.1093/jamia/ocv092)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26224335/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7784314/)]
 - [*2016 10th International Conference on Software, Knowledge, Information Management & Applications (SKIMA)*] **手机处理舌图需要多少计算量** 研究从算法复杂度出发，分析哪些图像处理步骤适合放在移动设备上运行。 [[DOI](https://doi.org/10.1109/skima.2016.7916193)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1109/skima.2016.7916193)]
@@ -1956,6 +1975,7 @@ NER、关系抽取、BERT 类编码器
 - [*J Altern Complement Med*] **如何系统检索古籍中的传统证据** 先梳理 14 种中医文献汇编等资料，再选择其中两种设计检索、筛选和整理流程。 [[DOI](https://doi.org/10.1089/acm.2013.0372)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25389563/)] [[Europe PMC](https://europepmc.org/article/MED/25389563)]
 - [*Int J Biomed Imaging*] **厚舌苔为什么会影响舌体分割？** 作者把颜色和空间位置结合起来寻找舌体，重点观察其他方法在厚苔图像上容易出错的部位。 [[DOI](https://doi.org/10.1155/2014/534507)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25505903/)] [[Europe PMC](https://europepmc.org/article/MED/25505903)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4258337/)]
 - [*Front Med*] **怎样从中医病历中提取术语？** 研究交替使用提取规则、医学主题词表和似然比，从病历中找术语。作者报告精确率 88.18%、召回率 94.21%。 [[DOI](https://doi.org/10.1007/s11684-014-0361-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25159995/)] [[Europe PMC](https://europepmc.org/article/MED/25159995)]
+- [*Chin J Integr Med*] **药物相关肝损伤问卷中的证候结构** 作者对 261 名抗结核药物相关肝损伤患者的问卷记录做探索性因子分析，研究症状与潜变量的关系。 [[DOI](https://doi.org/10.1007/s11655-014-1879-2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25146895/)] [[Europe PMC](https://europepmc.org/article/MED/25146895)]
 - [*Front Med*] **用本体重建中医临床术语体系** 文章讨论怎样把临床术语的分类思路变成计算机能处理、不同系统能共享的概念体系，并回顾已有的术语分析工作。 [[DOI](https://doi.org/10.1007/s11684-014-0348-9)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25129379/)] [[Europe PMC](https://europepmc.org/article/MED/25129379)]
 - [*PLoS One*] **模拟针刺研究怎样分开感受和预期** 研究利用模拟情境比较主观针感和生理测量，分析感觉与认知因素的作用。 [[DOI](https://doi.org/10.1371/journal.pone.0104582)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25101637/)] [[Europe PMC](https://europepmc.org/article/MED/25101637)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4125217/)]
 - [*Journal of Traditional Chinese Medicine*] **Similarities between “Big Data” and Traditional Chinese Medicine information** Meng Cui、Haiyan Li、Xueqin Hu 等于 2014.08 发表在 Journal of Traditional Chinese Medicine 的中医药研究论文，围绕“Similarities between “Big Data” and Traditional Chinese Medicine information”展开系统研究与… [[DOI](https://doi.org/10.1016/s0254-6272(15)30056-x)]
@@ -1972,7 +1992,9 @@ NER、关系抽取、BERT 类编码器
 - [*Comput Math Methods Med*] **用多标签深度学习处理慢性胃炎证候** 作者用深度学习表示症状和证候的非线性关系，并允许每条胃炎记录同时保留多个证候标签。 [[DOI](https://doi.org/10.1155/2014/938350)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24734118/)] [[Europe PMC](https://europepmc.org/article/MED/24734118)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3966423/)]
 - [*Chin Med*] **分区提取舌体轮廓** 算法分别处理舌体上下部的边界，在 100 张图像上评估。适合与后来的神经网络分割方法对照。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24507094/)] [[DOI](https://doi.org/10.1186/1749-8546-9-7)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3922256/)] [[Europe PMC](https://europepmc.org/article/MED/24507094)]
 - [*Med Acupunct*] **361 个标准穴位怎样映射到三维人体？** 研究从 CT 构建骨骼与体表模型，再用解剖标志和比例关系定位。约 37% 的标准穴位能自动关联到参照标志。 [[DOI](https://doi.org/10.1089/acu.2013.1002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24761187/)] [[Europe PMC](https://europepmc.org/article/MED/24761187)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3929431/)]
+- [*J Altern Complement Med*] **604 例抑郁症资料中的症状组合** 研究者用隐树对 604 例资料做多角度分组。模型得到 29 个隐变量，每个变量都可以把同一批人分成两组或更多组。 [[DOI](https://doi.org/10.1089/acm.2013.0178)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24444096/)] [[Europe PMC](https://europepmc.org/article/MED/24444096)]
 - [*BMC Complement Altern Med*] **皮肤水分和黏弹性怎样用于四象体质研究** 111 名 50 至 70 岁健康女性参与测量。研究比较不同身体部位的出汗与皮肤力学特征，解读时需注意年龄和性别范围。 [[DOI](https://doi.org/10.1186/1472-6882-14-24)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24422750/)] [[Europe PMC](https://europepmc.org/article/MED/24422750)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3897972/)]
+- [*Chin Med*] **用潜在类别分析研究银屑病证候** 研究先请 16 名专家通过德尔菲法确定症状与体征清单，再据观察资料寻找最合适的潜在类别分组。 [[DOI](https://doi.org/10.1186/1749-8546-9-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24387737/)] [[Europe PMC](https://europepmc.org/article/MED/24387737)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3883118/)]
 - [*IEEE BIBM*] **视频面部特征的中医望神分类** 用视频里的面部特征做中医望神的自动分类。视频没有公开。 [[DOI](https://doi.org/10.1109/bibm.2014.6999314)]
 - [*IEEE CIBCB*] **深度卷积网络分析腕部脉波** 用香农能量包络和希尔伯特变换抽出腕部脉波，再用深度卷积网络做中医脉诊识别。 [[DOI](https://doi.org/10.1109/cibcb.2014.6845525)]
 - [*Evidence-Based Complementary and Alternative Medicine*] **小波包分形维的闻诊** 用小波包分形维和支持向量机，把中医闻诊里的声音做成可计算的证候判断。2014 年发表。 [[DOI](https://doi.org/10.1155/2014/502348)]
@@ -2006,6 +2028,7 @@ NER、关系抽取、BERT 类编码器
 - [*BMJ Open*] **怎样追踪中医临床试验的注册和发表？** 研究从 1,096 项已登记的中医随机试验中识别出 505 项完成的研究，继续检查报告偏倚。 [[DOI](https://doi.org/10.1136/bmjopen-2013-002968)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23864210/)] [[Europe PMC](https://europepmc.org/article/MED/23864210)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3717464/)]
 - [*PLoS One*] **能从一次脑影像比较判断练习效果吗？** 研究比较针灸从业者与对照人群的脑结构，并分析影像特征与练习时间的关系。 [[DOI](https://doi.org/10.1371/journal.pone.0066591)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23840505/)] [[Europe PMC](https://europepmc.org/article/MED/23840505)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3686711/)]
 - [*Evid Based Complement Alternat Med*] **把面色、脉象、声音和问卷合成一个健康指数** 研究纳入 298 名 50 岁及以上女性，以两名韩医师的独立评价为参照，用回归模型整合多种信息。 [[DOI](https://doi.org/10.1155/2013/879420)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23843888/)] [[Europe PMC](https://europepmc.org/article/MED/23843888)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3694382/)]
+- [*J Altern Complement Med*] **用 3,021 例心血管疾病记录检验证候假设** 研究从心血管病患者的症状出发学习隐树，得到 34 个隐变量，再逐一对照中医证候要素。 [[DOI](https://doi.org/10.1089/acm.2012.0487)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23692594/)] [[Europe PMC](https://europepmc.org/article/MED/23692594)]
 - [*Microsc Res Tech*] **药材煎过以后，哪些显微特征还看得见** 研究比较来自三种植物的大青叶、板蓝根及其煎煮残渣，记录叶和根在处理前后还能辨认的显微结构。 [[DOI](https://doi.org/10.1002/jemt.22228)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23681767/)] [[Europe PMC](https://europepmc.org/article/MED/23681767)]
 - [*J Ethnopharmacol*] **荨麻疹用药调查中的就诊次数和患者人数** 研究报告 12,498 名患者共 33,355 次门诊，用关联规则分析常见方剂和药物搭配。 [[DOI](https://doi.org/10.1016/j.jep.2013.04.052)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23684721/)] [[Europe PMC](https://europepmc.org/article/MED/23684721)]
 - [*Evid Based Complement Alternat Med*] **把舌色写成 12 个比例** 研究先提取舌面像素，再把每个像素分到 12 种代表色之一，最后用各颜色的面积占比表示整幅图像。 [[DOI](https://doi.org/10.1155/2013/264742)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23737824/)] [[Europe PMC](https://europepmc.org/article/MED/23737824)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659485/)]
@@ -2061,6 +2084,7 @@ NER、关系抽取、BERT 类编码器
 - [*Zhong Xi Yi Jie He Xue Bao*] **临床中医术语的英译问题** 文章讨论临床场景中的术语英译。可用作设计翻译评测的线索，区分单个词条和完整临床语境。 [[DOI](https://doi.org/10.3736/jcim20120516)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22587983/)] [[Europe PMC](https://europepmc.org/article/MED/22587983)]
 - [*2012 IEEE International Conference on Bioinformatics and Biomedicine Workshops*] **去除舌面反光后再做证型分类** 研究先处理镜面反光，再从不同颜色空间提取舌象特征，比较证型分类结果。 [[DOI](https://doi.org/10.1109/bibmw.2012.6470318)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1109/bibmw.2012.6470318)]
 - [*Evid Based Complement Alternat Med*] **把双腕六处的脉诊记录转成可比较的数值** 研究纳入 260 人，其中血压正常组 139 人、高血压组 121 人。医师记录双侧寸关尺脉象，并将特征量化。 [[DOI](https://doi.org/10.1155/2012/685094)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21918652/)] [[Europe PMC](https://europepmc.org/article/MED/21918652)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3171770/)]
+- [*Stat Med*] **用二阶潜变量给证候量化** 论文研究怎样将多项观察指标组织成不同层次，进而估计难以直接测量的证候程度。 [[DOI](https://doi.org/10.1002/sim.4335)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21965117/)] [[Europe PMC](https://europepmc.org/article/MED/21965117)]
 - [*Evidence-Based Complementary and Alternative Medicine*] **只看体型能分清不同四象体质吗？** 研究从 23 家机构招募 2,677 人，用体型指标分别建模。不同类别预测表现差异明显，阅读时要看各类结果和概率分组。 [[DOI](https://doi.org/10.1155/2012/398759)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22792124/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3389671/)]
 - [*European Journal of Integrative Medicine*] **怎样给指下脉感设定共同参照** 系列论文的第二篇以健康状态的标准化为例，讨论中医切脉时的触感怎样用数值表达。 [[DOI](https://doi.org/10.1016/j.eujim.2012.03.004)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1016/j.eujim.2012.03.004)]
 - [*Plant and Cell Physiology*] **KNApSAcK Family Databases: Integrated Metabolite–Plant Species Databases for Multifaceted Plant Research** 这篇论文介绍 KNApSAcK 系列如何关联物种与代谢物。查日本汉方处方和生药关系时，请另查 KAMPO 分库与数据库 DOI。整套数据库的规模不等同于一个分库的记录数。 [[DOI](https://doi.org/10.1093/pcp/pcr165)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22123792/)] [[数据 DOI](https://doi.org/10.18908/lsdba.nbdc01343-000)]
@@ -2125,7 +2149,7 @@ NER、关系抽取、BERT 类编码器
 </details>
 
 <details>
-<summary>2000s · 102</summary>
+<summary>2000s · 107</summary>
 
 - [*The Journal of the Korea Contents Association*] **韩国四象体质分类用哪种算法** 从 2,848 名受试者中筛出 1,635 人参加分析，以专家判定为参照，比较判别分析、回归、决策树和神经网络。 [[DOI](https://doi.org/10.5392/jkca.2009.9.10.249)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.5392/jkca.2009.9.10.249)]
 - [*Zenodo*] **四象体质研究怎样用声音做分类** 论文从 309 名女性的五个持续元音和一句话提取 134 项语音特征，构建韩医四象体质分类规则。 [[DOI](https://doi.org/10.5281/zenodo.1060619)] [[Zenodo](https://zenodo.org/records/1060619)]
@@ -2135,6 +2159,7 @@ NER、关系抽取、BERT 类编码器
 - [*Evidence-Based Complementary and Alternative Medicine*] **用面部几何特征区分四象体质** 从面部照片提取距离、角度和距离比，用来区分四象体质。摘要给出的特征规模是距离 1225 项、角度 61250 项、距离比 749700 项。面像没有公开。 [Korea Institute of Oriental Medicine] [[DOI](https://doi.org/10.1093/ecam/nep065)]
 - [*2009 2nd International Congress on Image and Signal Processing*] **没有标签的舌图如何参与分类** 研究用直推式支持向量机，将已标注和未标注舌图一起用于学习分类边界。 [[DOI](https://doi.org/10.1109/cisp.2009.5304129)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1109/cisp.2009.5304129)]
 - [*IEEE CSIE*] **Syndrome Differentiation in Intelligent TCM Diagnosis System** 区间值直觉模糊集用于智能中医辨证决策。 [Xiamen University] [[DOI](https://doi.org/10.1109/csie.2009.782)]
+- [*Hong Kong University of Science and Technology*] **孔明灯隐结构分析软件** 从整理症状表到学习和查看隐树，孔明灯把常一起出现的表现归组，再由研究者解释各组含义。项目页提供教程和示例。 [香港科技大学] [[软件与教程](https://cse.hkust.edu.hk/~lzhang/tcm/resource.html)] [[项目总结](https://cse.hkust.edu.hk/faculty/lzhang/tcm/part1-summary.htm)] [[研究目录](https://cse.hkust.edu.hk/~lzhang/tcm/main.html)]
 - [*Int. J. Information Technology & Decision Making*] **Equilibrium and nonequilibrium modeling of YinYang WuXing for diagnostic decision support ** 双极线性代数刻画阴阳五行均衡/非均衡并原型化诊断 DSS。 [中国科学院] [[DOI](https://doi.org/10.1142/s0219622009003521)]
 - [*Tsinghua Science and Technology*] **从数字舌照中提取舌苔区域** 这项早期工作把舌苔从数字图像中单独提取出来，方便进一步分析舌苔特征。 [[DOI](https://doi.org/10.1016/s1007-0214(09)70026-4)]
 - [*2009 2nd International Conference on Biomedical Engineering and Informatics*] **自动舌诊系统的早期会议报告** 2009 年 BMEI 会议论文介绍自动舌诊系统，可沿作者和题名追溯后续研究。 [[DOI](https://doi.org/10.1109/bmei.2009.5304910)]
@@ -2157,6 +2182,7 @@ NER、关系抽取、BERT 类编码器
 - [*IEEE ITME*] **Traditional Chinese medical diagnosis based on fuzzy and certainty reasoning** 多层模糊筛选+多智能体协作诊断（MADHS）原型。 [Memorial University of Newfoundland] [[DOI](https://doi.org/10.1109/itme.2008.4743874)]
 - [*2008 First Workshops on Image Processing Theory, Tools and Applications*] **如何选择适合分析舌苔的区域** 研究通过图像边界和色差确定可分析区域，再判断舌苔类别。 [[DOI](https://doi.org/10.1109/ipta.2008.4743772)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1109/ipta.2008.4743772)]
 - [*BMC Complementary and Alternative Medicine*] **TCMGeneDIT: a database for associated traditional Chinese medicine, gene and disease information using text mining** TCMGeneDIT 通过文献挖掘建立中药、基因和疾病的关联。文章展示了文本证据和数据库知识如何汇到同一个入口。 [[DOI](https://doi.org/10.1186/1472-6882-8-58)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18854039/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584015/)]
+- [*J Altern Complement Med*] **如何用统计模型检验中医理论提出的分组** 作者介绍了用隐变量模型对照中医理论的方法，并用一组实测资料说明怎样检查症状之间的关系。 [[DOI](https://doi.org/10.1089/acm.2007.7019)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18554082/)] [[Europe PMC](https://europepmc.org/article/MED/18554082)]
 - [*Artif Intell Med*] **症状经常一起出现，能说明什么** 作者用潜在树模型寻找肾虚相关症状之间的共现规律，再把统计得到的症状组合与已有的辨证描述对照。 [[DOI](https://doi.org/10.1016/j.artmed.2007.10.004)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18096374/)] [[Europe PMC](https://europepmc.org/article/MED/18096374)]
 - [*WWW* (demo/industrial)*] **Information retrieval and knowledge discovery on the semantic web of traditional Chinese m** 大规模中医语义网与草药—药物相互作用图谱挖掘。 [浙江大学] [[DOI](https://doi.org/10.1145/1367497.1367668)]
 - [*Kampo Medicine*] **汉方腹诊模拟器如何重现按压反馈** 团队改造腹部模型，用不同阻力、声音和压力开关重现触诊时的反馈。 [[DOI](https://doi.org/10.3937/kampomed.59.595)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.3937/kampomed.59.595)]
@@ -2183,7 +2209,9 @@ NER、关系抽取、BERT 类编码器
 - [*WFCMS*] **世界中联《中医基本名词术语中英对照国际标准》** 世界中联介绍，第一版在 2007 年发布，第二版于 2013 年通过审议。修订说明列出 13 类 5,447 条，包含中文名、拼音、英文对应词及中英文定义。 [[第二版审议说明](https://www.wfcms.org/show/21/1419.html)]
 - [*World Health Organization*] **WHO 西太区传统医学术语** WHO 西太区于 2007 年出版的传统医学术语资料。电子版 ISBN 9789290612487，正文 356 页。做跨版本比较时，应先核对地区、语种和收词范围。 [[网站](https://iris.who.int/handle/10665/206952)] [[PDF](https://iris.who.int/server/api/core/bitstreams/24400634-2d52-4dde-bbb1-d28ee2c6fd42/content)]
 - [*2007 1st International Conference on Bioinformatics and Biomedical Engineering*] **反向传播神经网络怎样区分脉象** 研究用反向传播训练脉象分类网络，观察隐藏层节点数变化后，训练收敛速度和识别效果怎样改变。 [[DOI](https://doi.org/10.1109/icbbe.2007.164)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1109/icbbe.2007.164)]
+- [*Model-Based Reasoning in Science, Technology, and Medicine*] **从模型推理的角度理解中医诊断** 这是一章关于中医诊断与模型推理的研究，收在讨论科学、技术和医学推理的学术专著中。 [[DOI](https://doi.org/10.1007/978-3-540-71986-1_15)]
 - [*2007 6th International Conference on Information, Communications & Signal Processing*] **在同一套舌图上比较机器学习方法** 研究用 Weka 环境比较舌诊分类方法，提供了早期机器学习实验的对照。 [[DOI](https://doi.org/10.1109/icics.2007.4449631)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1109/icics.2007.4449631)]
+- [*Artificial Intelligence in Medicine*] **从潜在类别到分层证候模型** 张连文等人在这一章讨论怎样用分层的潜在类别模型，研究中医证候的统计基础。 [[DOI](https://doi.org/10.1007/978-3-540-73599-1_15)]
 - [*红外与毫米波学报*] **基于超光谱图像的舌体分割算法** 李庆利等把不同像素的光谱差异转成角度信息，再沿一维波形寻找舌体边缘。原刊为《红外与毫米波学报》2007 年第 26 卷第 1 期，77–80 页。 [[原刊](https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/20070118?st=article_issue)]
 - [*J Ethnopharmacol*] **计算机能否识别传统药对** 研究用 394 组传统药对和 2,470 组对照组合检验分类方法。复现这类研究时，应先看对照组合是如何定义的。 [[DOI](https://doi.org/10.1016/j.jep.2006.11.037)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17267151/)] [[Europe PMC](https://europepmc.org/article/MED/17267151)]
 - [*2007 IEEE/ICME International Conference on Complex Medical Engineering*] **把手指感到的脉动变成可记录的信号** 这项早期工作尝试用仪器记录桡动脉搏动，讨论怎样把不同操作者的指下感觉变成能比较的测量值。 [[DOI](https://doi.org/10.1109/iccme.2007.4382059)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1109/iccme.2007.4382059)]
@@ -2223,6 +2251,7 @@ NER、关系抽取、BERT 类编码器
 - [*European Review*] **The integration of traditional Chinese medicine and Western medicine** C Keji、Hao Xu 等于 2003.05.01 发表在 European Review 的中医药研究论文，围绕“The integration of traditional Chinese medicine and Western medicine”展开系统研究与分析。 [Xiyuan Hospital] [[DOI](https://doi.org/10.1017/s106279870300022x)]
 - [*Science*] **The New Face of Traditional Chinese Medicine** Dennis Normile 等于 2003.01.09 发表在 Science 的中医药研究论文，围绕“The New Face of Traditional Chinese Medicine”展开系统研究与分析。 [[DOI](https://doi.org/10.1126/science.299.5604.188)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/12522228/)]
 - [*Stud Health Technol Inform*] **早期针灸教学触觉模拟器** 作者介绍以触觉装置辅助针灸练习的模拟系统。 [[DOI](https://doi.org/10.3233/978-1-60750-938-7-187)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15455889/)] [[Europe PMC](https://europepmc.org/article/MED/15455889)]
+- [*Hong Kong University of Science and Technology*] **2002 年港科大硕士论文怎样给证候分层？** Dong Hua 先把潜在类别模型用于两组中医资料，再引入三级隐结构，考察能否更好地解释症状之间的联系。 [[DOI](https://doi.org/10.14711/thesis-b777049)] [[答辩公告](https://cse.hkust.edu.hk/pg/defenses/Summer02/calvin-25-07-2002.txt)] [[学位库](https://researchportal.hkust.edu.hk/en/studentTheses/3-level-latent-structure-models-for-tcm-data-analysis/)]
 - [*Diabetes Spectrum*] **Traditional Chinese Medicine in the Treatment of Diabetes** Maggie B. Covington 等于 2001.08.01 发表在 Diabetes Spectrum 的中医药研究论文（开放获取），围绕“Traditional Chinese Medicine in the Treatment of Diabetes”展开系统研究与分析。 [[DOI](https://doi.org/10.2337/diaspect.14.3.154)] [[PDF](https://diabetesjournals.org/spectrum/article-pdf/14/3/154/557531/0154.pdf)]
 - [*J Chem Inf Comput Sci*] **中医药数据库早期网页检索系统** 2001 年的论文介绍了网页端如何检索中医药记录、展示查询结果，并用三个例子说明系统怎样工作。可用于追溯中医药数字资源的发展。 [[DOI](https://doi.org/10.1021/ci0003101)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/11277710/)] [[Europe PMC](https://europepmc.org/article/MED/11277710)]
 - [*Complement Ther Med*] **日本医学院补充医学教学的早期调查** 调查记录当时 80 所日本医学院中有 16 所开设补充医学教学，可用于追溯课程普及过程。 [[DOI](https://doi.org/10.1054/ctim.2000.0415)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/11264967/)] [[Europe PMC](https://europepmc.org/article/MED/11264967)]

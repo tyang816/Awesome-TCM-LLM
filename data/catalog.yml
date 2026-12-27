@@ -1995,38 +1995,83 @@ items:
   name: 中医卒中LLM评测
   year: 2025
   venue: JMIR Formative Research
-  summary_zh: 中医卒中领域LLM定量基准研究
+  summary_zh: TCM-SED 把卒中相关知识分成选择、简答和论述三种题型，涵盖辨证论治、方药、针灸、经典理解和医患沟通。
   orgs:
   - 成都中医药大学
   tags:
   - benchmark
   links:
     DOI: https://doi.org/10.2196/81545
+    预印本: https://doi.org/10.2196/preprints.81545
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - surv-tcm-xai
   - surv-ren2025
   - tcm-case-qa
+  title_zh: 用 203 道题评估大模型的中医卒中知识
+  paper_title: 'Large Language Model Evaluation in Traditional Chinese Medicine for Stroke: Quantitative Benchmarking Study'
+  authors:
+  - Hulin Long
+  - Yang Deng
+  - Yaoguang Guo
+  - Zifan Shen
+  - Yuzhu Zhang
+  - Ji Bao
+  - Yang He
+  first_author: Hulin Long
+  doi: 10.2196/81545
+  date: 2025.12.11
+  preprint_doi: 10.2196/preprints.81545
+  article_number: e81545
+  access_checked_at: '2026-12-28'
+  access: bibliographic
+  license_note: Check the article and its preprint separately for reuse terms.
 - id: tcm-5llm-comparison
   name: 中医临床决策5-LLM对比
   year: 2026
   venue: JMIR Formative Research
-  summary_zh: 5个LLM中医临床决策能力对比研究
+  summary_zh: 研究用 160 道中医知识题和 30 个病例评估五个大模型，随后选出模型，进一步考察医生与模型协作时的决策表现。
   orgs:
   - 南京中医药大学
   tags:
   - evaluation
   links:
     DOI: https://doi.org/10.2196/80167
+    预印本: https://doi.org/10.2196/preprints.80167
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - surv-tcm-xai
   - survey-pmid-37724302
   - paper-pmid-38452007
+  title_zh: 五个大模型如何回答中医知识题、分析病例和辅助决策
+  paper_title: 'Digitally Assisted Clinical Decision-Making in Traditional Chinese Medicine: Comparative Study of 5 Large Language Models'
+  authors:
+  - Weiwei Liu
+  - Shuchang Miao
+  - Qun Ma
+  - Yuxin Li
+  - Yinxiang Deng
+  - Xiaoqiu Wang
+  - Xinwei Zhang
+  - Nuosha Ma
+  - Hanchi Miao
+  - Yang Si
+  - Qingxia Shi
+  - Lin Zhu
+  - Hongtao Shang
+  - Yue Wang
+  first_author: Weiwei Liu
+  doi: 10.2196/80167
+  date: 2026.03.02
+  preprint_doi: 10.2196/preprints.80167
+  article_number: e80167
+  access_checked_at: '2026-12-28'
+  access: bibliographic
+  license_note: Check the article and its preprint separately for reuse terms.
 - id: tcm-guideline-adherence
   name: 中医临床指南遵循评估
   year: 2025
@@ -5934,14 +5979,15 @@ items:
     论文: https://arxiv.org/abs/2512.02816
     正式发表: https://doi.org/10.1038/s41597-026-07587-4
     版本 DOI: https://doi.org/10.6084/m9.figshare.30615956.v8
+    代码版本: https://github.com/DYJG-research/TCM-BEST4SDT/tree/60407f21403b3097a84bc9bb206b4715c296ecc6
   type: dataset
   year: 2026
   venue: Scientific Data
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: public-files
   license_note: DataCite and the paper identify CC BY 4.0 for the Figshare deposit. The GitHub repository lists Apache-2.0. Verify case provenance separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: 60407f21403b3097a84bc9bb206b4715c296ecc6
   revision_url: https://github.com/DYJG-research/TCM-BEST4SDT/tree/60407f21403b3097a84bc9bb206b4715c296ecc6
   doi: 10.6084/m9.figshare.30615956.v8
@@ -5953,6 +5999,8 @@ items:
   release_date: '2026-02-09'
   related_ids:
   - tcm-best4sdt
+  code_revision: 60407f21403b3097a84bc9bb206b4715c296ecc6
+  code_checked_at: '2026-12-28'
 - id: ds-tcm-eval
   name: TCM-Eval
   section: 评测基准
@@ -6670,7 +6718,7 @@ items:
   venue: Zenodo
   section: 指令/对话数据集
   title_zh: TCMNSCLC 非小细胞肺癌中医推理真实世界数据集
-  summary_zh: TCMNSCLC 也称 TCM4NSCLC。共 3,790 条就诊记录，按训练、验证和测试分为 3,032、379 和 379 条。重复就诊可能来自同一人。引用时请分开注明论文与数据版本。
+  summary_zh: 共 3,790 条就诊记录，训练、验证和测试各有 3,032、379 和 379 条。一人可能多次就诊。Zenodo 公开列出 7 个文件，Hugging Face 需确认访问条件。
   tags:
   - corpus
   links:
@@ -6692,8 +6740,8 @@ items:
     declared_license: apache-2.0
     listing: data-files
   source_revision: ac7d3caebde3c3f4024f28c31b614ab9e9435380
-  license_note: Hugging Face requires access acceptance and lists Apache-2.0. The linked Zenodo supplement lists CC BY 4.0 and open files. Verify each release, patient privacy and permitted uses separately.
-  access: gated
+  license_note: Zenodo 10.5281/zenodo.21027568 lists seven files under CC BY 4.0. Hugging Face requires acceptance and lists Apache-2.0. Check each host separately.
+  access: public-files
   access_checked_at: '2026-12-28'
   archive_doi: 10.5281/zenodo.21027568
   archive_access: public-files
@@ -6711,6 +6759,9 @@ items:
   - Zhang, Chuchu
   related_ids:
   - paper-tcm4nsclc-2026
+  zenodo_access: open
+  zenodo_license: CC BY 4.0
+  zenodo_file_count: 7
 - id: ds-opentcm-kg
   name: OpenTCM-KG
   section: 知识图谱
@@ -6899,15 +6950,18 @@ items:
   links:
     代码: https://github.com/2020MEAI/PresRecST
     论文: https://doi.org/10.1093/jamia/ocae066
+    代码版本: https://github.com/2020MEAI/PresRecST/tree/3062364d11976f10ac1a5034746a70f01f9933a2
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access: sample
   license_note: Only a coded subset is described as public. No general reuse licence confirmed.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: 3062364d11976f10ac1a5034746a70f01f9933a2
   revision_url: https://github.com/2020MEAI/PresRecST/tree/3062364d11976f10ac1a5034746a70f01f9933a2
   related_ids:
   - presrecst
+  code_revision: 3062364d11976f10ac1a5034746a70f01f9933a2
+  code_checked_at: '2026-12-28'
 - id: ds-tcm-pd
   name: TCM-PD
   type: dataset
@@ -7706,19 +7760,22 @@ items:
     评分模型: https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B
     版本 DOI: https://doi.org/10.6084/m9.figshare.33054974.v2
     版本 a465f7ff: https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B/tree/a465f7ff7f6e9edd8e61e9577022f81d6a639f1e
+    代码版本: https://github.com/DYJG-research/TCM-RobustSDT/tree/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9
   type: dataset
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
   source_revision: 10.6084/m9.figshare.33054974.v2
   access: public-files
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   declared_licenses:
   - cc-by-4.0
   version: v2
   listed_files: 137
   related_ids:
   - hf-tcm-rm-qwen3-8b
+  code_revision: ddc6f2217d285824f3bc3bdb28c36ce871fd57b9
+  code_checked_at: '2026-12-28'
 - id: tcm-prescription-hybrid-retrieval
   name: Hybrid Retrieval + Re-ranking TCM Prescription Generation
   year: 2026
@@ -11885,8 +11942,8 @@ items:
   - 国家中医药局
   - 国家标准化管理委员会
   status: published
-  verified_at: '2026-12-26'
-  access_checked_at: '2026-12-26'
+  verified_at: '2026-12-28'
+  access_checked_at: '2026-12-28'
   standard_number: GB/T 15657-2021
   replaces: GB/T 15657-1995
   effective_date: '2021-10-11'
@@ -11909,8 +11966,8 @@ items:
   - 国家中医药局
   - 国家标准化管理委员会
   status: published
-  verified_at: '2026-12-26'
-  access_checked_at: '2026-12-26'
+  verified_at: '2026-12-28'
+  access_checked_at: '2026-12-28'
   standard_number: GB/T 16751.1-2023
   replaces: GB/T 16751.1-1997
   effective_date: '2023-03-17'
@@ -11933,8 +11990,8 @@ items:
   - 国家中医药局
   - 国家标准化管理委员会
   status: published
-  verified_at: '2026-12-27'
-  access_checked_at: '2026-12-26'
+  verified_at: '2026-12-28'
+  access_checked_at: '2026-12-28'
   standard_number: GB/T 16751.2-2021
   replaces: GB/T 16751.2-1997
   effective_date: '2021-11-26'
@@ -11959,8 +12016,8 @@ items:
   - 国家中医药局
   - 国家标准化管理委员会
   status: published
-  verified_at: '2026-12-26'
-  access_checked_at: '2026-12-26'
+  verified_at: '2026-12-28'
+  access_checked_at: '2026-12-28'
   standard_number: GB/T 16751.3-2023
   replaces: GB/T 16751.3-1997
   effective_date: '2023-03-17'
@@ -12070,10 +12127,10 @@ items:
   orgs:
   - 浙江中医药大学
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access: check-provider
   license_note: Europe PMC lists CC BY-NC-ND for the article. Reuse terms for the database and upstream sources remain unverified.
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   source_pmid: '38471316'
   related_ids:
   - paper-pmid-38471316
@@ -15594,7 +15651,7 @@ items:
     版本目录: https://zenodo.org/records/20061549
     早期存档: https://zenodo.org/records/18173424
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   venue: Zenodo
   orgs:
   - Li, Yuanbai
@@ -15602,7 +15659,7 @@ items:
   source_revision: 10.5281/zenodo.20061549
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   declared_licenses:
   - cc-by-4.0
   version: '2.0'
@@ -16948,11 +17005,11 @@ items:
     登记页: https://www.scidb.cn/detail?dataSetId=8af69e996c4f47b1b51714859a1bcbe1
     研究说明: https://doi.org/10.3724/j.pibb.2026.0141
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   source_revision: 10.57760/sciencedb.35044
   access: restricted
   license_note: Restricted access in the registry. No separate reuse licence confirmed.
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   version: V1
   related_ids:
   - pathogenesis-cot
@@ -17005,13 +17062,16 @@ items:
   - dataset
   links:
     数据集: https://github.com/JustinWYJ/TCMdataset
+    代码版本: https://github.com/JustinWYJ/TCMdataset/tree/12c26088826ead12c3421095e29d511268aea4f3
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: public-files
   license_note: No data licence confirmed on the project page. Check original sources separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: 12c26088826ead12c3421095e29d511268aea4f3
   revision_url: https://github.com/JustinWYJ/TCMdataset/tree/12c26088826ead12c3421095e29d511268aea4f3
+  code_revision: 12c26088826ead12c3421095e29d511268aea4f3
+  code_checked_at: '2026-12-28'
 - id: ds-tcmdi
   name: TCMDI
   type: dataset
@@ -20404,7 +20464,7 @@ items:
   source_revision: 10.5281/zenodo.4431679
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   declared_licenses:
   - cc-by-4.0
   version: '1.0'
@@ -21880,10 +21940,10 @@ items:
     主页: https://xxjs.njucm.edu.cn/2026/0424/c465a167934/pagem.htm
     新闻: http://xxjs.njucm.edu.cn/2025/0908/c467a160307/page.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://xxjs.njucm.edu.cn/2026/0424/c465a167934/pagem.htm
-  supervision_checked_at: '2026-12-27'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - pat-cn115588486a
   - paper-pmid-38221564
@@ -24630,7 +24690,7 @@ items:
   verified_at: '2026-12-28'
   supervision_level: doctoral
   supervision_source: https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm
-  supervision_checked_at: '2026-12-27'
+  supervision_checked_at: '2026-12-28'
   related_ids:
   - patent-cn123224298a
   - patent-cn123244424a
@@ -25292,10 +25352,14 @@ items:
   links:
     主页: https://glxy.hactcm.edu.cn/info/1062/10540.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://glxy.hactcm.edu.cn/info/1062/10540.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-35994848
+  - paper-pmid-36038888
+  - pat-cn110970129b
 - id: person-tong-xuming
   name: 通旭明
   type: person
@@ -28519,10 +28583,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11282.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://xxy.hbucm.edu.cn/info/1491/11282.htm
-  supervision_checked_at: '2026-12-27'
+  supervision_checked_at: '2026-12-28'
 - id: person-chang-kai
   name: 常凯
   type: person
@@ -28537,10 +28601,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11312.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://xxy.hbucm.edu.cn/info/1491/11312.htm
-  supervision_checked_at: '2026-12-27'
+  supervision_checked_at: '2026-12-28'
 - id: person-xiao-rui
   name: 肖瑞
   type: person
@@ -28609,10 +28673,10 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11792.htm
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://xxy.hbucm.edu.cn/info/1491/11792.htm
-  supervision_checked_at: '2026-12-27'
+  supervision_checked_at: '2026-12-28'
 - id: person-cai-xiaohong
   name: 蔡晓鸿
   type: person
@@ -28755,10 +28819,10 @@ items:
   links:
     主页: https://zyxy.hactcm.edu.cn/info/1110/2735.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://zyxy.hactcm.edu.cn/info/1110/2735.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-dang-hao
   name: 党豪
   type: person
@@ -28968,10 +29032,10 @@ items:
   links:
     主页: https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   supervision_level: masters
   supervision_source: https://zyxyx.sdutcm.edu.cn/info/1082/5763.htm
-  supervision_checked_at: '2026-12-26'
+  supervision_checked_at: '2026-12-28'
 - id: person-qin-xuemei
   name: 秦雪梅
   type: person
@@ -40737,13 +40801,16 @@ items:
   - llm
   links:
     GitHub: https://github.com/DYJG-research/TCWMSDT
+    代码版本: https://github.com/DYJG-research/TCWMSDT/tree/6b0b5763593e4719c4f0ca69f011bbaaf368edc4
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: public-files
   license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
   access_checked_at: '2026-12-26'
   repository_revision: 6b0b5763593e4719c4f0ca69f011bbaaf368edc4
   revision_url: https://github.com/DYJG-research/TCWMSDT/tree/6b0b5763593e4719c4f0ca69f011bbaaf368edc4
+  code_revision: 6b0b5763593e4719c4f0ca69f011bbaaf368edc4
+  code_checked_at: '2026-12-28'
 - id: course-hactcm-formula-mooc
   name: 河南中医药大学《方剂学》中国大学MOOC公开课
   type: resource
@@ -45294,7 +45361,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40470052/
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12133932/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   pmid: '40470052'
   paper_title: 'KGSD-Net: a knowledge graph syndrome differentiation network for syndrome classification'
   authors:
@@ -45317,6 +45384,7 @@ items:
   related_ids:
   - paper-pmid-35186106
   - paper-pmid-38471316
+  - paper-dc-tscm
 - id: paper-pmid-42948416
   name: 'Discovery of Q-Markers in traditional Chinese medicine based on machine learning: Application and verification in Xiaoyao Heji'
   title_zh: 用机器学习筛选中药复方的质量标志物
@@ -55311,13 +55379,17 @@ items:
     DOI: https://doi.org/10.17632/cxtph3tjsg.1
     论文: https://doi.org/10.1016/j.eujim.2019.04.001
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   deposit_title: 'Data for: Diagnosis of traditional Chinese medicine constitution by integrating indices of the tongue, the acoustic sound, and the pulse'
   deposit_creators:
   - Su, Shan-Yu
   paper_doi: 10.1016/j.eujim.2019.04.001
   related_ids:
   - constitution-tap
+  access_checked_at: '2026-12-28'
+  mendeley_version: '1'
+  mendeley_file_count: 1
+  mendeley_license: CC BY 4.0
 - id: ds-liver-symptoms-syndromes
   name: 肝病症状与证候对照数据
   type: dataset
@@ -55339,8 +55411,8 @@ items:
     ScienceDB V2: https://doi.org/10.57760/sciencedb.22083
     V2 配套论文: https://doi.org/10.1080/21642583.2025.2507261
   status: published
-  verified_at: '2026-12-27'
-  access_checked_at: '2026-12-27'
+  verified_at: '2026-12-28'
+  access_checked_at: '2026-12-28'
   repository_versions:
   - repository: Mendeley Data
     version: '1'
@@ -55354,6 +55426,9 @@ items:
     verified_at: '2026-12-27'
   related_ids:
   - paper-liver-evolutionary-fuzzy-2025
+  mendeley_version: '1'
+  mendeley_file_count: 1
+  mendeley_license: CC BY 4.0
 - id: ds-cwf-validation
   name: CWF 症状、疾病和中药编码验证子集
   type: dataset
@@ -64864,7 +64939,7 @@ items:
     专利: https://patents.google.com/patent/KR20230099938A/ko
     KR102766044B1: https://patents.google.com/patent/KR102766044B1/ko
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020210189390A
   patent_family_id: '87159231'
@@ -64884,6 +64959,8 @@ items:
     application_number: KR1020210189390A
     date: '2025-02-10'
     source: https://patents.google.com/patent/KR102766044B1/ko
+  related_ids:
+  - pat-kr20200022109a
 - id: pat-us20170258336a1
   name: 脉搏波形与症状信息的联合分析
   type: patent
@@ -107895,7 +107972,7 @@ items:
   year: 2017
   venue: J Integr Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '15'
   issue: '3'
   pages: 186-200
@@ -107904,6 +107981,8 @@ items:
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
   status: published
+  related_ids:
+  - person-hkust-nevin-zhang
 - id: paper-pmid-32724328
   type: resource
   name: Factor and Cluster Analysis for TCM Syndromes of Real-World Metabolic Syndrome at Different Age Stage
@@ -122969,6 +123048,18 @@ items:
   - paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777
   - inquiry-chd-mll
   - paper-pmid-33562368
+  - person-hkust-nevin-zhang
+  - person-hkust-tengfei-liu
+  - person-hkust-kin-man-poon
+  - tool-hkust-lantern
+  - paper-pmid-23692594
+  - paper-pmid-24387737
+  - paper-pmid-18096374
+  - paper-pmid-18554082
+  - paper-pmid-24444096
+  - paper-pmid-33665098
+  - paper-pmid-35994848
+  - paper-pmid-36038888
 - id: paper-pmid-29492098
   type: resource
   name: Development of models for classification of action between heat-clearing herbs and blood-activating stasis-resolving herbs based on theory of traditional Chinese medicine
@@ -127718,6 +127809,17 @@ items:
   status: published
   related_ids:
   - hist-2006-knowledge-discovery-in-tradi
+  - person-hkust-nevin-zhang
+  - person-hkust-yi-wang
+  - person-hkust-tao-chen
+  - ds-hkust-latent-kidney
+  - paper-pmid-23692594
+  - paper-pmid-24387737
+  - paper-pmid-24444096
+  - paper-pmid-26877762
+  - paper-pmid-28285616
+  - paper-pmid-33665098
+  - paper-pmid-35294133
 - id: paper-pmid-38244474
   type: resource
   title_zh: 从面照和舌照预测处方中出现的药名
@@ -138507,3 +138609,1505 @@ items:
   related_ids:
   - acupuncturebench
   - hf-shizhengpt
+- id: paper-pmid-35294133
+  type: resource
+  name: Applying latent tree analysis to classify Traditional Chinese Medicine syndromes (Zheng) in patients with psoriasis vulgari
+  title_zh: 银屑病证候怎样从症状中分组
+  summary_zh: 研究汇总北京 2,764 名银屑病患者的症状和体征。先用隐树发现 43 个潜在变量，再将患者分为三组。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.19852/j.cnki.jtcm.20210425.003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35294133/
+    Europe PMC: https://europepmc.org/article/MED/35294133
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10164626/
+  doi: 10.19852/j.cnki.jtcm.20210425.003
+  pmid: '35294133'
+  paper_title: Applying latent tree analysis to classify Traditional Chinese Medicine syndromes (Zheng) in patients with psoriasis vulgari
+  authors:
+  - Wen-Jie Xu
+  - Nevin-L Zhang
+  - Ping Li
+  - Tian-Fang Wang
+  - Wei-Wen Chen
+  - April-H Liu
+  - Meichun Mohler-Kuo
+  first_author: Wen-Jie Xu
+  year: 2022
+  venue: J Tradit Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '42'
+  issue: '1'
+  pages: 132-139
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - paper-pmid-18096374
+  - paper-pmid-24387737
+- id: paper-pmid-35994848
+  type: resource
+  name: 'Latent tree analysis for the identification and differentiation of evidence-based Traditional Chinese Medicine diagnostic patterns: A primer for clinicians'
+  title_zh: 如何从症状记录推导辨证规则
+  summary_zh: 作者以功能性消化不良为例，把隐树分析拆成六步，解释统计结果怎样交给专家解读，再转成可以计分的规则。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.phymed.2022.154392
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35994848/
+    Europe PMC: https://europepmc.org/article/MED/35994848
+  doi: 10.1016/j.phymed.2022.154392
+  pmid: '35994848'
+  paper_title: 'Latent tree analysis for the identification and differentiation of evidence-based Traditional Chinese Medicine diagnostic patterns: A primer for clinicians'
+  authors:
+  - Leonard Ho
+  - Nevin L Zhang
+  - Yulong Xu
+  - Fai Fai Ho
+  - Irene Xy Wu
+  - Shuijiao Chen
+  - Xiaowei Liu
+  - Wing Fai Yeung
+  - Justin Cy Wu
+  - Vincent Ch Chung
+  first_author: Leonard Ho
+  year: 2022
+  venue: Phytomedicine
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '106'
+  article_number: '154392'
+  date: 2022.08.13
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - person-xu-yulong
+  - paper-pmid-33665098
+  - paper-pmid-23692594
+  - paper-pmid-24387737
+  - paper-pmid-26877762
+  - paper-pmid-28285616
+  - paper-pmid-24444096
+  - paper-pmid-32186141
+- id: paper-pmid-39385695
+  type: resource
+  name: 'Data driven identification and classification of Chinese medicine syndrome types among functional dyspepsia patients: latent tree analysis (abridged secondary publication)'
+  title_zh: 香港功能性消化不良的隐树分析报告
+  summary_zh: 香港医学杂志收录了这份项目报告，研究者从功能性消化不良患者的资料出发，考察中医证候如何分组。
+  tags:
+  - syndrome
+  - research
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39385695/
+    Europe PMC: https://europepmc.org/article/MED/39385695
+  pmid: '39385695'
+  paper_title: 'Data driven identification and classification of Chinese medicine syndrome types among functional dyspepsia patients: latent tree analysis (abridged secondary publication)'
+  authors:
+  - L Ho
+  - Y Xu
+  - N L Zhang
+  - F F Ho
+  - I X Y Wu
+  - S Chen
+  - X Liu
+  - C H L Wong
+  - J Y L Ching
+  - P K Cheong
+  - W F Yeung
+  - J C Y Wu
+  - V C H Chung
+  first_author: L Ho
+  year: 2024
+  venue: Hong Kong Med J
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: 30 Suppl 5
+  issue: '4'
+  pages: 40-46
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-36038888
+- id: paper-pmid-36038888
+  type: resource
+  name: Quantification of prevalence, clinical characteristics, co-existence, and geographic variations of traditional Chinese medicine diagnostic patterns via latent tree analysis-based differentiation rules among functional dyspepsia patients
+  title_zh: 同一患者可以同时符合几个证候吗
+  summary_zh: 研究比较香港和湖南共 400 名功能性消化不良患者，分别统计证候出现比例、共存情况及地区差异。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1186/s13020-022-00656-x
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36038888/
+    Europe PMC: https://europepmc.org/article/MED/36038888
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9425972/
+  doi: 10.1186/s13020-022-00656-x
+  pmid: '36038888'
+  paper_title: Quantification of prevalence, clinical characteristics, co-existence, and geographic variations of traditional Chinese medicine diagnostic patterns via latent tree analysis-based differentiation rules among functional dyspepsia patients
+  authors:
+  - Leonard Ho
+  - Yulong Xu
+  - Nevin L Zhang
+  - Fai Fai Ho
+  - Irene X Y Wu
+  - Shuijiao Chen
+  - Xiaowei Liu
+  - Charlene H L Wong
+  - Jessica Y L Ching
+  - Pui Kuan Cheong
+  - Wing Fai Yeung
+  - Justin C Y Wu
+  - Vincent C H Chung
+  first_author: Leonard Ho
+  year: 2022
+  venue: Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '17'
+  issue: '1'
+  article_number: '101'
+  date: 2022.08.30
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - person-xu-yulong
+  - ds-dyspepsia-lta-appendix
+  - paper-pmid-28285616
+  - paper-pmid-33665098
+  - paper-pmid-42388871
+  - paper-pmid-39385695
+- id: paper-pmid-26877762
+  type: resource
+  name: 'Identification of Chinese medicine syndromes in persistent insomnia associated with major depressive disorder: a latent tree analysis'
+  title_zh: 持续失眠研究怎样区分共现与互斥表现
+  summary_zh: 团队分析伴持续失眠的抑郁症研究样本，找到 13 组共现表现、4 组互斥表现和一组单独表现。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1186/s13020-016-0076-y
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26877762/
+    Europe PMC: https://europepmc.org/article/MED/26877762
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4751631/
+  doi: 10.1186/s13020-016-0076-y
+  pmid: '26877762'
+  paper_title: 'Identification of Chinese medicine syndromes in persistent insomnia associated with major depressive disorder: a latent tree analysis'
+  authors:
+  - Wing-Fai Yeung
+  - Ka-Fai Chung
+  - Nevin Lian-Wen Zhang
+  - Shi Ping Zhang
+  - Kam-Ping Yung
+  - Pei-Xian Chen
+  - Yan-Yee Ho
+  first_author: Wing-Fai Yeung
+  year: 2016
+  venue: Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '11'
+  article_number: '4'
+  date: 2016.02.12
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - ds-insomnia-latent-appendices
+  - paper-pmid-18096374
+  - paper-pmid-24444096
+  - paper-pmid-23692594
+  - paper-pmid-18554082
+  - paper-pmid-33665098
+  - paper-pmid-35994848
+  - paper-pmid-42388871
+- id: paper-pmid-23692594
+  type: resource
+  name: Statistical validation of Traditional Chinese Medicine syndrome postulates in the context of patients with cardiovascular disease
+  title_zh: 用 3,021 例心血管疾病记录检验证候假设
+  summary_zh: 研究从心血管病患者的症状出发学习隐树，得到 34 个隐变量，再逐一对照中医证候要素。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acm.2012.0487
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23692594/
+    Europe PMC: https://europepmc.org/article/MED/23692594
+  doi: 10.1089/acm.2012.0487
+  pmid: '23692594'
+  paper_title: Statistical validation of Traditional Chinese Medicine syndrome postulates in the context of patients with cardiovascular disease
+  authors:
+  - Zhaoxia Xu
+  - Nevin L Zhang
+  - Yiqin Wang
+  - Guoping Liu
+  - Jin Xu
+  - Tengfei Liu
+  - April Hua Liu
+  first_author: Zhaoxia Xu
+  year: 2013
+  venue: J Altern Complement Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  issue: '10'
+  pages: 799-804
+  date: 2013.05.21
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - person-hkust-tengfei-liu
+  - paper-pmid-18096374
+  - paper-pmid-18554082
+  - paper-pmid-26877762
+  - paper-pmid-28285616
+  - paper-pmid-33665098
+  - paper-pmid-35994848
+  - paper-pmid-42388871
+- id: paper-pmid-24444096
+  type: resource
+  name: Discovering symptom co-occurrence patterns from 604 cases of depressive patient data using latent tree models
+  title_zh: 604 例抑郁症资料中的症状组合
+  summary_zh: 研究者用隐树对 604 例资料做多角度分组。模型得到 29 个隐变量，每个变量都可以把同一批人分成两组或更多组。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acm.2013.0178
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24444096/
+    Europe PMC: https://europepmc.org/article/MED/24444096
+  doi: 10.1089/acm.2013.0178
+  pmid: '24444096'
+  paper_title: Discovering symptom co-occurrence patterns from 604 cases of depressive patient data using latent tree models
+  authors:
+  - Yan Zhao
+  - Nevin L Zhang
+  - Tianfang Wang
+  - Qingguo Wang
+  first_author: Yan Zhao
+  year: 2014
+  venue: J Altern Complement Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '20'
+  issue: '4'
+  pages: 265-271
+  date: 2014.01.20
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - paper-pmid-18096374
+  - paper-pmid-26877762
+  - paper-pmid-28285616
+  - paper-pmid-33665098
+  - paper-pmid-35994848
+- id: paper-pmid-18554082
+  type: resource
+  name: Statistical validation of traditional chinese medicine theories
+  title_zh: 如何用统计模型检验中医理论提出的分组
+  summary_zh: 作者介绍了用隐变量模型对照中医理论的方法，并用一组实测资料说明怎样检查症状之间的关系。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acm.2007.7019
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18554082/
+    Europe PMC: https://europepmc.org/article/MED/18554082
+  doi: 10.1089/acm.2007.7019
+  pmid: '18554082'
+  paper_title: Statistical validation of traditional chinese medicine theories
+  authors:
+  - Nevin L Zhang
+  - Shihong Yuan
+  - Tao Chen
+  - Yi Wang
+  first_author: Nevin L Zhang
+  year: 2008
+  venue: J Altern Complement Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '14'
+  issue: '5'
+  pages: 583-587
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - person-hkust-yi-wang
+  - person-hkust-tao-chen
+  - paper-pmid-23692594
+  - paper-pmid-26877762
+  - paper-pmid-28285616
+- id: paper-pmid-33665098
+  type: resource
+  name: 'Evaluating traditional Chinese medicine diagnostic instruments for functional dyspepsia: systematic review on measurement properties'
+  title_zh: 功能性消化不良辨证量表可靠吗
+  summary_zh: 综述纳入 5 项研究的 5 份辨证工具，逐项评价工具的开发过程和测量表现。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2020.100713
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33665098/
+    Europe PMC: https://europepmc.org/article/MED/33665098
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7903347/
+  doi: 10.1016/j.imr.2020.100713
+  pmid: '33665098'
+  paper_title: 'Evaluating traditional Chinese medicine diagnostic instruments for functional dyspepsia: systematic review on measurement properties'
+  authors:
+  - Leonard Tf Ho
+  - Vincent Ch Chung
+  - Charlene Hl Wong
+  - Irene Xy Wu
+  - Kun Chan Lan
+  - Darong Wu
+  - Jerry Wf Yeung
+  - Nevin L Zhang
+  - Ting Hung Leung
+  - Justin Cy Wu
+  first_author: Leonard Tf Ho
+  year: 2021
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '10'
+  issue: '3'
+  article_number: '100713'
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  document_type: Systematic review
+  status: published
+  related_ids:
+  - person-hkust-nevin-zhang
+  - paper-pmid-35994848
+  - paper-pmid-23692594
+  - paper-pmid-24444096
+  - paper-pmid-18096374
+  - paper-pmid-28285616
+  - paper-pmid-26877762
+  - paper-pmid-36038888
+  - ds-hk-delphi-recovery
+- id: paper-pmid-42015784
+  type: resource
+  name: Characterizing the distribution of Chinese medicine syndrome of cancer-related fatigue in childhood lymphoma based on latent structure model
+  title_zh: 儿童淋巴瘤相关疲劳的证候分组
+  summary_zh: 研究用 153 例儿童资料建立包含 72 个观测变量的模型，再归纳出 6 组表现。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.19852/j.cnki.jtcm.2026.02.018
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42015784/
+    Europe PMC: https://europepmc.org/article/MED/42015784
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13077115/
+  doi: 10.19852/j.cnki.jtcm.2026.02.018
+  pmid: '42015784'
+  paper_title: Characterizing the distribution of Chinese medicine syndrome of cancer-related fatigue in childhood lymphoma based on latent structure model
+  authors:
+  - Dong Ziqi
+  - Huang Jing
+  - L U Lu
+  - Chen Yuru
+  - Gan Guoling
+  - Duan Yanlong
+  - Jin Ling
+  - Huang Shuang
+  - Zhang Meng
+  - L I Nan
+  - Gao Zhen
+  - Lü Jiaxuan
+  first_author: Dong Ziqi
+  year: 2026
+  venue: J Tradit Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '46'
+  issue: '2'
+  pages: 458-469
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-32186141
+- id: paper-pmid-32186141
+  type: resource
+  name: Traditional Chinese Medicine syndrome elements of male infertility revealed by latent tree model analysis
+  title_zh: 从 813 例男性不育资料提取证候要素
+  summary_zh: 作者用隐树分析 813 例记录，观察哪些症状组合能为归纳证候要素提供依据。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/s0254-6272(18)30993-2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32186141/
+    Europe PMC: https://europepmc.org/article/MED/32186141
+  doi: 10.1016/s0254-6272(18)30993-2
+  pmid: '32186141'
+  paper_title: Traditional Chinese Medicine syndrome elements of male infertility revealed by latent tree model analysis
+  authors:
+  - Zhijie Zhang
+  - Jingzhe Yang
+  - Tao Kong
+  - Chenli Wang
+  - Peng Ning
+  - Xiaochao Chen
+  - Xuesong Li
+  - Yusen Jia
+  - Xiaojun Chen
+  - Shaoming Liu
+  - Yueyang Zhang
+  first_author: Zhijie Zhang
+  year: 2018
+  venue: J Tradit Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '38'
+  issue: '6'
+  pages: 926-935
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-42015784
+  - paper-pmid-35994848
+- id: paper-pmid-41576380
+  type: resource
+  name: 'Traditional Chinese Medicine Syndrome Differentiation of Adult Patients With Type 2 Diabetes and Metabolic Syndrome: Protocol for a Cross-Sectional Study'
+  title_zh: 糖尿病合并代谢综合征的辨证研究方案
+  summary_zh: 这份研究方案列出计划招募的 470 名参与者，并说明如何用潜在类别分析识别证候组合。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.2196/86217
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41576380/
+    Europe PMC: https://europepmc.org/article/MED/41576380
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12881900/
+    研究登记: https://clinicaltrials.gov/study/NCT06703684
+  doi: 10.2196/86217
+  pmid: '41576380'
+  paper_title: 'Traditional Chinese Medicine Syndrome Differentiation of Adult Patients With Type 2 Diabetes and Metabolic Syndrome: Protocol for a Cross-Sectional Study'
+  authors:
+  - Jialing Zhang
+  - Hoi Ki Wong
+  - Zhilin Lin
+  - Shuyan Zhong
+  - Minxia Ma
+  - Xuejiao Wang
+  first_author: Jialing Zhang
+  year: 2026
+  venue: JMIR Res Protoc
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '15'
+  article_number: e86217
+  date: 2026.01.23
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  planned_enrollment: 470
+  document_type: Study protocol
+  status: published
+  related_ids:
+  - paper-pmid-42388871
+- id: paper-pmid-42388871
+  type: resource
+  name: 'Traditional Chinese medicine syndrome patterns and associated factors in adults with type 2 diabetes and metabolic syndrome: a data-driven analysis'
+  title_zh: 505 名糖尿病患者的证候与共病分析
+  summary_zh: 研究纳入 505 名成年人，用主成分分析归纳症状维度，再用潜在类别分析识别人群。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.3389/fendo.2026.1843491
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42388871/
+    Europe PMC: https://europepmc.org/article/MED/42388871
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13318567/
+    研究登记: https://clinicaltrials.gov/study/NCT06703684
+  doi: 10.3389/fendo.2026.1843491
+  pmid: '42388871'
+  paper_title: 'Traditional Chinese medicine syndrome patterns and associated factors in adults with type 2 diabetes and metabolic syndrome: a data-driven analysis'
+  authors:
+  - Jialing Zhang
+  - Zhilin Lin
+  - Shuyan Zhong
+  - Minxia Ma
+  - Hoi Ki Wong
+  - Liz Sin Li
+  - Kenneth Ka Hei Lo
+  - Zhaoxiang Bian
+  first_author: Jialing Zhang
+  year: 2026
+  venue: Front Endocrinol (Lausanne)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '17'
+  article_number: '1843491'
+  date: 2026.06.17
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  planned_enrollment: 470
+  analyzed_count: 505
+  status: published
+  related_ids:
+  - paper-pmid-41576380
+  - paper-pmid-24387737
+  - paper-pmid-40797512
+  - paper-pmid-23692594
+  - paper-pmid-36038888
+  - paper-pmid-26877762
+- id: paper-pmid-24387737
+  type: resource
+  name: Identifying the Zheng in psoriatic patients based on latent class analysis of traditional Chinese medicine symptoms and signs
+  title_zh: 用潜在类别分析研究银屑病证候
+  summary_zh: 研究先请 16 名专家通过德尔菲法确定症状与体征清单，再据观察资料寻找最合适的潜在类别分组。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1186/1749-8546-9-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24387737/
+    Europe PMC: https://europepmc.org/article/MED/24387737
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3883118/
+  doi: 10.1186/1749-8546-9-1
+  pmid: '24387737'
+  paper_title: Identifying the Zheng in psoriatic patients based on latent class analysis of traditional Chinese medicine symptoms and signs
+  authors:
+  - Xuesong Yang
+  - Virasakdi Chongsuvivatwong
+  - Sanguan Lerkiatbundit
+  - Jianzhou Ye
+  - Xiaoyong Ouyang
+  - Enpin Yang
+  - Hutcha Sriplung
+  first_author: Xuesong Yang
+  year: 2014
+  venue: Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '9'
+  issue: '1'
+  article_number: '1'
+  date: 2014.01.03
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-18096374
+  - paper-pmid-28285616
+  - paper-pmid-35294133
+  - paper-pmid-35994848
+  - paper-pmid-42388871
+- id: paper-pmid-27225292
+  type: resource
+  name: Key symptoms selection for two major syndromes diagnosis of Chinese medicine in chronic hepatitis B
+  title_zh: 慢性乙肝两种证候如何筛选关键症状
+  summary_zh: 研究用改进的信息增益方法挑选症状，再用五种分类器检验这些症状对区分两类证候的帮助。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1007/s11655-016-2253-3
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27225292/
+    Europe PMC: https://europepmc.org/article/MED/27225292
+  doi: 10.1007/s11655-016-2253-3
+  pmid: '27225292'
+  paper_title: Key symptoms selection for two major syndromes diagnosis of Chinese medicine in chronic hepatitis B
+  authors:
+  - Yu Zhao
+  - Hong Kang
+  - Jing-Hua Peng
+  - Lin Xu
+  - Zhi-Wei Cao
+  - Yi-Yang Hu
+  first_author: Yu Zhao
+  year: 2017
+  venue: Chin J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '23'
+  issue: '4'
+  pages: 253-260
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-25146895
+- id: paper-pmid-40797512
+  type: resource
+  name: 'The association between genetic risk and traditional Chinese medicine syndromes in T2DM patients: A latent class analysis'
+  title_zh: 糖尿病患者证候分组与遗传风险的关联
+  summary_zh: 研究者用潜在类别分析对患者分组，再用多项逻辑回归考察遗传风险评分和分组之间的关系。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1097/md.0000000000042424
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40797512/
+    Europe PMC: https://europepmc.org/article/MED/40797512
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12338265/
+  doi: 10.1097/md.0000000000042424
+  pmid: '40797512'
+  paper_title: 'The association between genetic risk and traditional Chinese medicine syndromes in T2DM patients: A latent class analysis'
+  authors:
+  - Xiaoyu Wang
+  - Ruiping Pan
+  - Na Zhang
+  - Rong Ma
+  - Huilian Shi
+  - Liqun Wang
+  - Yang Niu
+  first_author: Xiaoyu Wang
+  year: 2025
+  venue: Medicine (Baltimore)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '104'
+  issue: '32'
+  article_number: e42424
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-42388871
+- id: paper-pmid-21965117
+  type: resource
+  name: Syndrome evaluation in traditional Chinese medicine using second-order latent variable model
+  title_zh: 用二阶潜变量给证候量化
+  summary_zh: 论文研究怎样将多项观察指标组织成不同层次，进而估计难以直接测量的证候程度。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1002/sim.4335
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21965117/
+    Europe PMC: https://europepmc.org/article/MED/21965117
+  doi: 10.1002/sim.4335
+  pmid: '21965117'
+  paper_title: Syndrome evaluation in traditional Chinese medicine using second-order latent variable model
+  authors:
+  - Yang Li
+  - Danhui Yi
+  - Huiyun Zhang
+  - Yichen Qin
+  first_author: Yang Li
+  year: 2012
+  venue: Stat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '31'
+  issue: '7'
+  pages: 672-680
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - thesis-dong-hua-tcm
+- id: paper-pmid-25146895
+  type: resource
+  name: Latent variable analysis on Chinese medicine syndrome in patients with antituberculosis drug-induced liver injury
+  title_zh: 药物相关肝损伤问卷中的证候结构
+  summary_zh: 作者对 261 名抗结核药物相关肝损伤患者的问卷记录做探索性因子分析，研究症状与潜变量的关系。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1007/s11655-014-1879-2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25146895/
+    Europe PMC: https://europepmc.org/article/MED/25146895
+  doi: 10.1007/s11655-014-1879-2
+  pmid: '25146895'
+  paper_title: Latent variable analysis on Chinese medicine syndrome in patients with antituberculosis drug-induced liver injury
+  authors:
+  - Guo-Ling Ma
+  - Qin Hu
+  - Yan-Fei Cui
+  - Ying Han
+  - Xiao-Jian Li
+  - Xin Mou
+  first_author: Guo-Ling Ma
+  year: 2014
+  venue: Chin J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  date: 2014.08.21
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-27225292
+- id: thesis-dong-hua-tcm
+  type: resource
+  title_zh: 2002 年港科大硕士论文怎样给证候分层？
+  summary_zh: Dong Hua 先把潜在类别模型用于两组中医资料，再引入三级隐结构，考察能否更好地解释症状之间的联系。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.14711/thesis-b777049
+    答辩公告: https://cse.hkust.edu.hk/pg/defenses/Summer02/calvin-25-07-2002.txt
+    学位库: https://researchportal.hkust.edu.hk/en/studentTheses/3-level-latent-structure-models-for-tcm-data-analysis/
+  doi: 10.14711/thesis-b777049
+  name: 3-level latent structure models for TCM data analysis
+  paper_title: 3-level latent structure models for TCM data analysis
+  authors:
+  - Dong Hua
+  first_author: Dong Hua
+  venue: Hong Kong University of Science and Technology
+  year: 2002
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  document_type: MPhil thesis
+  defense_date: '2002-07-25'
+  supervisor: Nevin Zhang
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-dong-hua
+  - person-hkust-nevin-zhang
+  - paper-pmid-21965117
+- id: paper-tcm-language-rag
+  type: resource
+  title_zh: 用中医语料库帮助教师备课
+  summary_zh: 研究者将专业语料检索接入大模型，考察备课材料中的中医术语、文化背景和解释是否更合适。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.46451/ijclt.260413
+    厦大课题组: https://team.xmu.edu.cn/xinxijishufuzhudezhuanmenyongtuzhongwenjiaoyuyuceping/zh_CN/lwcg/1145379/content/298302.htm
+  doi: 10.46451/ijclt.260413
+  name: 语料库增强的 RAG 大模型在中医汉语教学资源生成中的应用研究
+  paper_title: 语料库增强的 RAG 大模型在中医汉语教学资源生成中的应用研究
+  authors:
+  - 周万勤
+  first_author: 周万勤
+  venue: International Journal of Chinese Language Teaching
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  date: 2026.04.09
+  volume: '7'
+  issue: '3'
+  pages: 168-181
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - survey-tcm-schools-data
+- id: survey-tcm-schools-data
+  type: resource
+  title_zh: 中医学术流派的经验如何整理成数据
+  summary_zh: 这篇综述讨论怎样用文本挖掘和知识图谱整理流派经验，以及四诊信息如何进入辨证模型。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.65140/ebcm202601.17
+  doi: 10.65140/ebcm202601.17
+  name: 大数据模型赋能中医学：流派知识传承与智能诊疗的研究进展与展望
+  paper_title: 大数据模型赋能中医学：流派知识传承与智能诊疗的研究进展与展望
+  authors:
+  - 王晟乾
+  - 李思琪
+  - 冯曦谊
+  - 王景年
+  - 陈炫羽
+  - 宣兴炜
+  - 顾任钧
+  first_author: 王晟乾
+  venue: 临床医药循证研究
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  date: 2026.03.24
+  volume: '2'
+  issue: '1'
+  pages: 39-42
+  article_number: '17'
+  document_type: Review
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-tcm-language-rag
+- id: paper-vietnam-latent-2022
+  type: resource
+  title_zh: 越南研究怎样用隐树分析痔病问卷
+  summary_zh: 作者分析 965 名患者的记录，报告 42 项症状及 4 个传统医学证型，原文使用越南语。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.51298/vmj.v510i1.1894
+  doi: 10.51298/vmj.v510i1.1894
+  name: KHẢO SÁT ĐẶC ĐIỂM LÂM SÀNG THEO Y HỌC CỔ TRUYỀN CỦA BỆNH NHÂN TRĨ SỬ DỤNG MÔ HÌNH CÂY TIỀM ẨN
+  paper_title: KHẢO SÁT ĐẶC ĐIỂM LÂM SÀNG THEO Y HỌC CỔ TRUYỀN CỦA BỆNH NHÂN TRĨ SỬ DỤNG MÔ HÌNH CÂY TIỀM ẨN
+  authors:
+  - Lê Mạnh Cường
+  - Ngô Thị Khuyên
+  first_author: Lê Mạnh Cường
+  venue: Tạp chí Y học Việt Nam
+  year: 2022
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  date: 2022.02.25
+  volume: '510'
+  issue: '1'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-vietnam-latent-2024
+- id: paper-vietnam-latent-2024
+  type: resource
+  title_zh: 越南研究中 65 个问卷项目怎样归为 5 组？
+  summary_zh: 研究分析 394 名良性前列腺增生患者的 65 项症状，先得到 12 个隐变量，再结合传统医学理论归为 5 组。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.52163/yhc.v65icd4.1161
+  doi: 10.52163/yhc.v65icd4.1161
+  name: 12. XÂY DỰNG TIÊU CHÍ CHẨN ĐOÁN THỂ BỆNH Y HỌC CỔ TRUYỀN TĂNG SINH LÀNH TÍNH TUYẾN TIỀN LIỆT BẰNG MÔ HÌNH CÂY TIỀM ẨN NĂM 2024
+  paper_title: 12. XÂY DỰNG TIÊU CHÍ CHẨN ĐOÁN THỂ BỆNH Y HỌC CỔ TRUYỀN TĂNG SINH LÀNH TÍNH TUYẾN TIỀN LIỆT BẰNG MÔ HÌNH CÂY TIỀM ẨN NĂM 2024
+  authors:
+  - Đoàn Minh Thụy
+  - Trần Văn Thế
+  first_author: Đoàn Minh Thụy
+  venue: Tạp chí Y học Cộng đồng
+  year: 2024
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  date: 2024.05.30
+  volume: '65'
+  issue: CD4
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-vietnam-latent-2022
+- id: chapter-tcm-reasoning-2007
+  type: resource
+  title_zh: 从模型推理的角度理解中医诊断
+  summary_zh: 这是一章关于中医诊断与模型推理的研究，收在讨论科学、技术和医学推理的学术专著中。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1007/978-3-540-71986-1_15
+  doi: 10.1007/978-3-540-71986-1_15
+  name: Model-Based Reasoning and Diagnosis in Traditional Chinese Medicine (TCM)
+  paper_title: Model-Based Reasoning and Diagnosis in Traditional Chinese Medicine (TCM)
+  authors:
+  - Zhikang Wang
+  first_author: Zhikang Wang
+  venue: Model-Based Reasoning in Science, Technology, and Medicine
+  year: 2007
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  pages: 261-272
+  document_type: Book chapter
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - chapter-hierarchical-latent-tcm
+- id: chapter-hierarchical-latent-tcm
+  type: resource
+  title_zh: 从潜在类别到分层证候模型
+  summary_zh: 张连文等人在这一章讨论怎样用分层的潜在类别模型，研究中医证候的统计基础。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1007/978-3-540-73599-1_15
+  doi: 10.1007/978-3-540-73599-1_15
+  name: Hierarchical Latent Class Models and Statistical Foundation for Traditional Chinese Medicine
+  paper_title: Hierarchical Latent Class Models and Statistical Foundation for Traditional Chinese Medicine
+  authors:
+  - Nevin L. Zhang
+  - Shihong Yuan
+  - Tao Chen
+  - Yi Wang
+  first_author: Nevin L. Zhang
+  venue: Artificial Intelligence in Medicine
+  year: 2007
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  pages: 139-143
+  document_type: Book chapter
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-nevin-zhang
+  - person-hkust-yi-wang
+  - person-hkust-tao-chen
+  - chapter-tcm-reasoning-2007
+- id: chapter-latent-semantic-diagnosis
+  type: resource
+  title_zh: 中医诊断中的潜在语义方法，2016 年章节
+  summary_zh: Ji 等人发表了讨论中医诊断的潜在语义方法的章节，可用 2016 年和章节编号定位。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1007/978-3-319-45814-4_32
+  doi: 10.1007/978-3-319-45814-4_32
+  name: Latent Semantic Diagnosis in Traditional Chinese Medicine
+  paper_title: Latent Semantic Diagnosis in Traditional Chinese Medicine
+  authors:
+  - Wendi Ji
+  - Ying Zhang
+  - Xiaoling Wang
+  - Yiping Zhou
+  first_author: Wendi Ji
+  venue: Web Technologies and Applications
+  year: 2016
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  pages: 395-407
+  document_type: Book chapter
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-latent-semantic-diagnosis
+- id: paper-latent-semantic-diagnosis
+  type: resource
+  title_zh: 中医诊断中的潜在语义方法，2017 年期刊论文
+  summary_zh: 这篇论文从潜在语义角度讨论中医诊断，和 2016 年同题章节有独立的期刊记录。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1007/s11280-017-0443-3
+  doi: 10.1007/s11280-017-0443-3
+  name: Latent semantic diagnosis in traditional chinese medicine
+  paper_title: Latent semantic diagnosis in traditional chinese medicine
+  authors:
+  - Wendi Ji
+  - Ying Zhang
+  - Xiaoling Wang
+  - Yiping Zhou
+  first_author: Wendi Ji
+  venue: World Wide Web
+  year: 2017
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  date: 2017.03.06
+  volume: '20'
+  issue: '5'
+  pages: 1071-1087
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - chapter-latent-semantic-diagnosis
+- id: paper-dc-tscm
+  type: resource
+  title_zh: 把症状文字和关系图一起用于证候分类
+  summary_zh: DC-TSCM 一路读取文本，另一路学习医学实体之间的关系。作者报告使用 8,280 张处方，覆盖 24 类证候。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.7717/peerj-cs.3555
+    表 4: https://doi.org/10.7717/peerj-cs.3555/table-4
+  doi: 10.7717/peerj-cs.3555
+  name: 'DC-TSCM: an interpretable dual-channel traditional Chinese medicine syndrome classification model via semantic-structural fusion'
+  paper_title: 'DC-TSCM: an interpretable dual-channel traditional Chinese medicine syndrome classification model via semantic-structural fusion'
+  authors:
+  - Jialu Tang
+  - Song He
+  first_author: Jialu Tang
+  venue: PeerJ Computer Science
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check rights and reuse terms with the source. Bibliographic metadata only.
+  date: 2026.02.02
+  volume: '12'
+  pages: e3555
+  article_number: e3555
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-40470052
+- id: tool-hkust-lantern
+  year: 2009
+  name: Lantern for latent structure analysis
+  title_zh: 孔明灯隐结构分析软件
+  type: resource
+  tags:
+  - tool
+  - syndrome
+  summary_zh: 从整理症状表到学习和查看隐树，孔明灯把常一起出现的表现归组，再由研究者解释各组含义。项目页提供教程和示例。
+  links:
+    软件与教程: https://cse.hkust.edu.hk/~lzhang/tcm/resource.html
+    项目总结: https://cse.hkust.edu.hk/faculty/lzhang/tcm/part1-summary.htm
+    研究目录: https://cse.hkust.edu.hk/~lzhang/tcm/main.html
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: No reuse terms verified on the project page. Contact the team about permissions.
+  venue: Hong Kong University of Science and Technology
+  orgs:
+  - 香港科技大学
+  document_type: Software
+  software_registration: 2009SR10907
+  year_basis: 按项目报告所列登记号年份。
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-hkust-latent-kidney
+  - person-hkust-nevin-zhang
+  - paper-pmid-28285616
+- id: ds-hkust-latent-kidney
+  year: 2008
+  name: HKUST kidney deficiency survey and latent tree model
+  title_zh: 肾虚症状调查与隐树模型
+  type: dataset
+  tags:
+  - dataset
+  - syndrome
+  summary_zh: 港科大项目报告收集了 2,600 例年满 60 岁的社区居民资料。目录将完整数据库、分析变量、模型结构图和贝叶斯网络文件分开列出。
+  links:
+    项目总结: https://cse.hkust.edu.hk/faculty/lzhang/tcm/part1-summary.htm
+    资源目录: https://cse.hkust.edu.hk/~lzhang/tcm/resource.html
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: No reuse terms verified on the project page. Contact the team about permissions.
+  venue: Hong Kong University of Science and Technology
+  orgs:
+  - 香港科技大学
+  year_basis: 按相关论文的期刊年份。
+  project_sample_size: 2600
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - tool-hkust-lantern
+  - person-hkust-nevin-zhang
+  - paper-pmid-18096374
+- id: ds-insomnia-latent-appendices
+  year: 2016
+  name: 'Identification of Chinese medicine syndromes in persistent insomnia associated with major depressive disorder: a latent tree analysis'
+  title_zh: 持续失眠研究的症状清单、频数表和研究文件
+  type: dataset
+  tags:
+  - dataset
+  - syndrome
+  summary_zh: 五个附件中，症状清单和 142 人的表现频数表适合用来核对研究变量，另三项记录伦理审批、研究方案和知情同意。
+  links:
+    论文: https://pubmed.ncbi.nlm.nih.gov/26877762/
+    症状清单: https://doi.org/10.6084/m9.figshare.4363514.v1
+    频数表: https://doi.org/10.6084/m9.figshare.4363499.v1
+    伦理批件: https://doi.org/10.6084/m9.figshare.4363544.v1
+    研究方案: https://doi.org/10.6084/m9.figshare.4363529.v1
+    知情同意书: https://doi.org/10.6084/m9.figshare.4363511.v1
+    DOI: https://doi.org/10.6084/m9.figshare.c.3611393.v1
+  access: open
+  access_checked_at: '2026-12-28'
+  license_note: Figshare lists CC BY + CC0. Verify terms for each component.
+  venue: Figshare
+  source_file_count: 5
+  supplement_index:
+  - doi: 10.6084/m9.figshare.4363514.v1
+    title_number: 1
+    filename: 13020_2016_76_MOESM4_ESM.doc
+  - doi: 10.6084/m9.figshare.4363499.v1
+    title_number: 2
+    filename: 13020_2016_76_MOESM5_ESM.docx
+  - doi: 10.6084/m9.figshare.4363544.v1
+    title_number: 3
+    filename: 13020_2016_76_MOESM1_ESM.pdf
+  - doi: 10.6084/m9.figshare.4363529.v1
+    title_number: 4
+    filename: 13020_2016_76_MOESM2_ESM.doc
+  - doi: 10.6084/m9.figshare.4363511.v1
+    title_number: 5
+    filename: 13020_2016_76_MOESM3_ESM.docx
+  source_version: '1'
+  doi: 10.6084/m9.figshare.c.3611393.v1
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-26877762
+- id: ds-dyspepsia-lta-appendix
+  year: 2022
+  name: Additional file 1 of Quantification of prevalence, clinical characteristics, co-existence, and geographic variations of traditional Chinese medicine diagnostic patterns via latent tree analysis-based differentiation rules among functional dyspepsia patients
+  title_zh: 功能性消化不良的证候术语表与症状组合
+  type: dataset
+  tags:
+  - dataset
+  - syndrome
+  summary_zh: 一个 Word 附件包含两份附录。第一份解释研究术语，第二份列出论文图 2 中各隐变量下可能同时出现的临床表现。
+  links:
+    论文: https://pubmed.ncbi.nlm.nih.gov/36038888/
+    DOI: https://doi.org/10.6084/m9.figshare.20727574.v1
+  access: open
+  access_checked_at: '2026-12-28'
+  license_note: Figshare lists CC BY + CC0. Verify terms for each component.
+  venue: Figshare
+  source_file_count: 1
+  source_version: '1'
+  doi: 10.6084/m9.figshare.20727574.v1
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-36038888
+- id: ds-hk-delphi-recovery
+  year: 2024
+  name: 'Chinese medicine practitioners’ consensus on Traditional Chinese Medicine diagnostic patterns, symptoms, herbal formulas for COVID-19 survivors: A Delphi study'
+  title_zh: 香港中医师对新冠康复期证候的三轮意见调查
+  type: dataset
+  tags:
+  - dataset
+  - syndrome
+  summary_zh: 每轮调查对应一个工作簿。可按轮次比较中医师如何修改症状条目、讨论证候分类和方药建议。
+  links:
+    数据目录: https://data.mendeley.com/datasets/chs8n985w4/1
+    DOI: https://doi.org/10.17632/chs8n985w4.1
+  access: open
+  access_checked_at: '2026-12-28'
+  license_note: CC BY 4.0. Attribute creators, link the licence and mark changes.
+  venue: Mendeley Data
+  source_file_count: 3
+  source_version: '1'
+  date: 2024.01.10
+  doi: 10.17632/chs8n985w4.1
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-33665098
+- id: person-hkust-nevin-zhang
+  name: 张连文
+  type: person
+  summary_zh: 香港科技大学计算机科学及工程学系教授。研究贝叶斯网络和机器学习，团队用隐树分析症状组合，开发了孔明灯软件。
+  section: 高校
+  orgs:
+  - 香港科技大学
+  tags:
+  - mentor
+  - university
+  - syndrome
+  year: 2026
+  links:
+    学院主页: https://cse.hkust.edu.hk/admin/people/faculty/profile/lzhang
+    中医研究: https://cse.hkust.edu.hk/~lzhang/tcm/main.html
+    研究组: https://cse.hkust.edu.hk/~lzhang/group.htm
+    博士校友: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+    硕士答辩: https://cse.hkust.edu.hk/pg/defenses/Summer02/calvin-25-07-2002.txt
+  supervision_level: doctoral
+  supervision_source: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+  supervision_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-dong-hua
+  - person-hkust-tengfei-liu
+  - person-hkust-kin-man-poon
+  - person-hkust-tao-chen
+  - person-hkust-yi-wang
+  - paper-pmid-35294133
+  - paper-pmid-35994848
+  - paper-pmid-36038888
+  - paper-pmid-26877762
+  - paper-pmid-23692594
+  - paper-pmid-24444096
+  - paper-pmid-18554082
+  - paper-pmid-33665098
+  - chapter-hierarchical-latent-tcm
+  - paper-pmid-28285616
+  - paper-pmid-28494849
+  - paper-pmid-18096374
+  - thesis-dong-hua-tcm
+  - tool-hkust-lantern
+  - ds-hkust-latent-kidney
+- id: person-hkust-dong-hua
+  name: Dong Hua
+  type: person
+  summary_zh: 港科大硕士研究使用两组中医数据比较潜在类别和三级隐结构模型。答辩公告署名 Dong Hua，课题组名录写作 Hua Dong。
+  section: 高校
+  orgs:
+  - 香港科技大学
+  tags:
+  - alumni
+  - university
+  - syndrome
+  year: 2002
+  links:
+    答辩公告: https://cse.hkust.edu.hk/pg/defenses/Summer02/calvin-25-07-2002.txt
+    课题组: https://cse.hkust.edu.hk/~lzhang/group.htm
+    论文: https://doi.org/10.14711/thesis-b777049
+  degree: MPhil
+  supervisor: Nevin L. Zhang
+  supervisor_source: https://cse.hkust.edu.hk/pg/defenses/Summer02/calvin-25-07-2002.txt
+  year_basis: 按院系校友名录或答辩年份。
+  degree_year: 2002
+  defense_date: '2002-07-25'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-nevin-zhang
+  - thesis-dong-hua-tcm
+- id: person-hkust-tengfei-liu
+  name: Tengfei Liu
+  type: person
+  summary_zh: 港科大计算机系博士校友，参与心血管疾病证候分组研究。院系列出的去向为上海蚂蚁金服算法工程岗位。
+  section: 高校
+  orgs:
+  - 香港科技大学
+  tags:
+  - alumni
+  - university
+  - syndrome
+  year: 2015
+  links:
+    院系校友: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+    研究组: https://cse.hkust.edu.hk/~lzhang/group.htm
+    答辩公告: https://cse.hkust.edu.hk/pg/defenses/F14/liutf-01-12-2014.html
+  degree: PhD
+  supervisor: Nevin L. Zhang
+  supervisor_source: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+  year_basis: 按院系校友名录或答辩年份。
+  degree_year: 2015
+  defense_date: '2014-12-01'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-nevin-zhang
+  - paper-pmid-28285616
+  - paper-pmid-23692594
+- id: person-hkust-kin-man-poon
+  name: Leonard Kin-Man Poon
+  type: person
+  summary_zh: 港科大 2012 年博士校友，参与中医证候识别与分类研究。论文署名 Kin Man Poon。
+  section: 高校
+  orgs:
+  - 香港科技大学
+  tags:
+  - alumni
+  - university
+  - syndrome
+  year: 2012
+  links:
+    院系校友: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+    研究组: https://cse.hkust.edu.hk/~lzhang/group.htm
+  degree: PhD
+  supervisor: Nevin L. Zhang
+  supervisor_source: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+  year_basis: 按院系校友名录或答辩年份。
+  degree_year: 2012
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-nevin-zhang
+  - paper-pmid-28285616
+- id: person-hkust-tao-chen
+  name: Tao Chen
+  type: person
+  summary_zh: 港科大博士校友，参与分层隐类模型和肾虚研究。院系名录记载了在北京蚂蚁金服从事安全与风险管理数据科学工作的经历。
+  section: 高校
+  orgs:
+  - 香港科技大学
+  tags:
+  - alumni
+  - university
+  - syndrome
+  year: 2009
+  links:
+    院系校友: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+    研究组: https://cse.hkust.edu.hk/~lzhang/group.htm
+  degree: PhD
+  supervisor: Nevin L. Zhang
+  supervisor_source: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+  year_basis: 按院系校友名录或答辩年份。
+  reported_degree_years:
+  - 2008
+  - 2009
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-nevin-zhang
+  - paper-pmid-18096374
+  - paper-pmid-18554082
+  - chapter-hierarchical-latent-tcm
+- id: person-hkust-yi-wang
+  name: Yi Wang
+  type: person
+  summary_zh: 港科大 2009 年博士校友，参与分层隐类模型与中医辨证研究。院系校友名录列出新加坡国家超级计算中心副主任岗位。
+  section: 高校
+  orgs:
+  - 香港科技大学
+  tags:
+  - alumni
+  - university
+  - syndrome
+  year: 2009
+  links:
+    院系校友: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+    研究组: https://cse.hkust.edu.hk/~lzhang/group.htm
+  degree: PhD
+  supervisor: Nevin L. Zhang
+  supervisor_source: https://cse.hkust.edu.hk/pg/ourgraduates/?s=nevin+l.+zhang
+  year_basis: 按院系校友名录或答辩年份。
+  degree_year: 2009
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-hkust-nevin-zhang
+  - paper-pmid-18096374
+  - paper-pmid-18554082
+  - chapter-hierarchical-latent-tcm
+- id: pat-cn110970129b
+  name: 改进贝叶斯统计的中医证候判断方法
+  original_title: 一种基于改进贝叶斯统计判断中医证候的方法
+  application_number: CN201911333121.7A
+  patent_family_id: '70035904'
+  orgs:
+  - 河南中医药大学
+  inventors:
+  - 许玉龙
+  - 马锦地
+  - 李新安
+  - 柳忠勇
+  - 王忠义
+  - 吕雅丽
+  - 朱红磊
+  - 宋婷
+  - 刘方方
+  type: patent
+  venue: CN110970129B
+  year: 2022
+  date: 2022.08.16
+  publication_date: '2022-08-16'
+  filing_date: '2019-12-23'
+  priority_date: '2019-12-23'
+  summary_zh: 方法从专家标注的记录中估计症状权重，再把对数比值相加，与各证候的阈值比较。
+  tags:
+  - patent
+  - syndrome
+  - machine-learning
+  links:
+    专利: https://patents.google.com/patent/CN110970129B/zh
+    CN110970129A: https://patents.google.com/patent/CN110970129A/zh
+  license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
+  family_checked_at: '2026-12-28'
+  family_members:
+  - publication: CN110970129A
+    date: '2020-04-07'
+    application_number: CN201911333121.7A
+    source: https://patents.google.com/patent/CN110970129A/zh
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-xu-yulong
+  - pat-cn107887022b
+- id: pat-cn107887022b
+  name: 用症状和证候主题模型做辨证分类
+  original_title: 一种基于sstm的中医证候智能诊断方法
+  application_number: CN201711096765.XA
+  patent_family_id: '61779638'
+  orgs:
+  - 淮阴工学院
+  inventors:
+  - 马甲林
+  - 陈伯伦
+  - 张琳
+  type: patent
+  venue: CN107887022B
+  year: 2021
+  date: 2021.10.29
+  publication_date: '2021-10-29'
+  filing_date: '2017-11-09'
+  priority_date: '2017-11-09'
+  summary_zh: 专利把症状和证候之间的共现关系写入主题模型，并说明加入新病例后如何逐步更新模型。
+  tags:
+  - patent
+  - syndrome
+  - machine-learning
+  links:
+    专利: https://patents.google.com/patent/CN107887022B/zh
+    CN107887022A: https://patents.google.com/patent/CN107887022A/zh
+  license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
+  family_checked_at: '2026-12-28'
+  family_members:
+  - publication: CN107887022A
+    date: '2018-04-06'
+    application_number: CN201711096765.XA
+    source: https://patents.google.com/patent/CN107887022A/zh
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - pat-cn110970129b
+- id: pat-kr20200022109a
+  name: 韩医数据如何用本体组织和检索
+  original_title: 한방 데이터의 온톨로지 정보체계 구축 시스템 및 방법
+  application_number: KR1020180097823A
+  patent_family_id: '69938178'
+  orgs:
+  - 주식회사 위담바이오
+  inventors:
+  - 최서형
+  - 최종원
+  - 서원균
+  - 박한수
+  - 권익진
+  - 정현규
+  type: patent
+  venue: KR20200022109A
+  year: 2020
+  date: 2020.03.03
+  publication_date: '2020-03-03'
+  filing_date: '2018-08-22'
+  priority_date: '2018-08-22'
+  summary_zh: 申请文本介绍如何为韩医数据编码，再用本体描述术语和记录之间的关系，支持关联查询。
+  tags:
+  - patent
+  - east-asian-tm
+  - knowledge-graph
+  links:
+    专利: https://patents.google.com/patent/KR20200022109A/ko
+  license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - pat-kr20230099938a

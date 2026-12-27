@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 591 | 获取条件 Access 591 · 许可备注 Licence notes 591 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 595 | 获取条件 Access 595 · 许可备注 Licence notes 595 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 162 | HF 目录 56 条，56 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 442 | 同族号 441 | 族号待查 1 |
-| [人物 · People](People.md) | 628 | 单列校方导师依据 276 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2013 | 附代码 82 | 补正式版、撤稿与更正 |
+| [专利 · Patents](Patents.md) | 445 | 同族号 444 | 族号待查 1 |
+| [人物 · People](People.md) | 634 | 单列校方导师依据 277 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2042 | 附代码 82 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 281 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 141 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 441 patents. 276 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 444 patents. 277 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -104,7 +104,7 @@ Each entry has access and rights notes. Some require an application or have only
 | ACU-IKD 针灸适应证知识库 | 2026-12-27 |  [[论文](https://doi.org/10.1093/database/baae083)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11363959/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39213389/)] |
 | CSXA 颈椎 X 线影像与标注 | 2026-12-27 |  [[DOI](https://doi.org/10.57760/sciencedb.15391)] [[ScienceDB](https://www.scidb.cn/detail?dataSetId=8e3b3d5e60a348ba961e19d48b881c90)] [[论文](https://doi.org/10.1038/s41597-024-03383-0)] [[代码](https://github.com/yran888/CSXA-dataset)] |
 | 中药植物基因组数据库 2.0 | 2026-12-27 |  [[网站](https://cbcb.cdutcm.edu.cn/TCMPG2/)] [[DOI](https://doi.org/10.48130/mpb-0024-0004)] [[TCMPG v1](https://doi.org/10.1093/hr/uhac060)] [[PubMed 初版](https://pubmed.ncbi.nlm.nih.gov/35591924/)] [[初版全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9113410/)] |
-| 中医证候标准化数据库 | 2026-12-27 |  [[网站](http://tcmssd.ratcm.cn/)] [[DOI](https://doi.org/10.1016/j.phymed.2024.155486)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38471316/)] |
+| 中医证候标准化数据库 | 2026-12-28 |  [[网站](http://tcmssd.ratcm.cn/)] [[DOI](https://doi.org/10.1016/j.phymed.2024.155486)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38471316/)] |
 | Tianchi 532222 · ABL-TCM Table 6 | 2026-12-27 |  [[天池](https://tianchi.aliyun.com/competition/entrance/532222)] [[复现说明](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md)] [[划分索引](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/main/new_data/split_indices.json)] [[论文](https://doi.org/10.1109/access.2024.3454278)] |
 | 中医证候本体与疾病–证候–方剂关联平台 | 2026-12-27 |  [[网站](http://www.tcmip.cn/Syndrome/front/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10989962/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38868426/)] |
 | TongueImage 复杂背景舌体分割资料 | — |  [[数据集](https://data.mendeley.com/datasets/ch5j8c8vg3/1)] [[DOI](https://doi.org/10.17632/ch5j8c8vg3.1)] |
@@ -114,7 +114,7 @@ Each entry has access and rights notes. Some require an application or have only
 | 郄门穴与周围位置的血流灌注记录 | 2026-12-27 |  [[DOI](https://doi.org/10.6084/m9.figshare.16968352.v1)] [[登记页](https://figshare.com/articles/dataset/Dataset_of_Blood_Perfusion_Changes_at_PC4_and_its_Surrounding_Points_Induced_by_Acupuncture_and_moxibustion/16968352/1)] |
 | 中医药中英术语数据集 | 2026-12-27 |  [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)] [[版本 DOI](https://doi.org/10.57760/sciencedb.j00001.00213)] [[来源说明](https://www.scidb.cn/en/detail?dataSetId=798559406290632704)] |
 | MedDialog 中英医疗对话 | 2026-12-26 |  [[正式发表](https://aclanthology.org/2020.emnlp-main.743/)] [[项目说明](https://github.com/sidney1994/Medical-Dialogue-System)] [[论文](https://arxiv.org/abs/2004.03329)] [[旧仓库（本次无法访问）](https://github.com/UCSD-AI4H/Medical-Dialogue-System)] |
-| 舌象、声音与脉象联合体质辨识配套数据 | — |  [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)] |
+| 舌象、声音与脉象联合体质辨识配套数据 | 2026-12-28 |  [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)] |
 | 上海老年住院患者舌像标注资料 | 2026-12-27 |  [[DOI](https://doi.org/10.7910/dvn/cojzmq)] [[数据登记](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/COJZMQ)] [[论文](https://doi.org/10.1016/j.dib.2020.106153)] [[第八版登记](https://api.datacite.org/dois/10.7910/dvn/cojzmq)] [[样本副本页](https://ieee-dataport.org/open-access/annotated-dataset-tongue-images)] [[副本登记一](https://doi.org/10.21227/hn2y-rh87)] [[副本登记二](https://doi.org/10.21227/7993-ng48)] [[副本登记三](https://doi.org/10.21227/9fzv-9h50)] |
 | 中医药知识服务平台 | 2026-12-27 |  [[网站](https://www.tcmkb.cn/)] [[分中心介绍](https://www.ckcest.cn/entry/center/tcm)] |
 | TCMID 2.0 中医药整合数据库 | 2026-12-26 |  [[原网站](http://www.megabionet.org/tcmid/)] [[数据](https://zenodo.org/records/8066910)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)] [[DOI](https://doi.org/10.1093/nar/gkx1028)] [[初版论文](https://doi.org/10.1093/nar/gks1100)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29106634/)] |
