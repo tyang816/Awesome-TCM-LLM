@@ -4802,7 +4802,7 @@ news-202607-tcm-qiangji-action:
 news-202611-shandong-15th-plan:
   summary_en: The People's Government of Shandong Province issued the Shandong 15th Five-Year Plan for TCM Development (Lu Zheng Fa [2026] No. 23; dated 23 October 2026 and published on 3 November). The plan adopts a 'six names and four modernizations' strategy, including making TCM smarter, and aims for universal access to TCM services by 2030. Official tasks include digitizing ancient texts, training talent in digital and intelligent applications, and promoting digital and intelligent empowerment of TCM. This is a provincial plan, not a model release.
 acupuncturebench:
-  summary_en: Tan Wenjun and colleagues at Northeastern University introduce AcupunctureBench, a multimodal benchmark for generative models in acupuncture, covering text, image, and video, with 58,526 questions and 1,216 video samples. The authors report evaluating 14 large language models, 14 large multimodal models, and 4 video foundation models, and they released a dedicated evaluation website. Counts and scores are author-reported. An anonymous, manually gated Hugging Face repository without a dataset card was not added as a separate public dataset.
+  summary_en: The authors report 58,526 questions and 1,216 videos across acupuncture theory, points, patterns and reasoning. They discuss AcupunctureEval as a separate benchmark.
 alpha-tcm:
   summary_en: Liu and Wang propose a nine-layer TCM-oriented system architecture that keeps semantics, multimodal acquisition, quality, knowledge priors, probabilistic inference, longitudinal updating, decisions, language interaction, and human governance distinct, and they audit the knowledge-evidence interface of layers 1-5 on synthetic data. The authors state that this is a system-design contribution and a synthetic prototype; it does not validate TCM theory or support clinical diagnostic or treatment claims.
 news-202611-guangdong-15th-plan:
@@ -5027,7 +5027,7 @@ omnitongue:
 tcm-hplc-llm:
   summary_en: Xingchu Gong and colleagues at Zhejiang University, with co-authors at Tianjin University of Traditional Chinese Medicine, Hangzhou Third People's Hospital, and the Jinhua Institute of Zhejiang University, present a human–machine workflow in which a large language model proposes HPLC schemes for a TCM formula, followed by experimental validation and iterative optimization, using the Eczema External Wash Formula as the case. Among five prompt strategies, expert-role setting with structured reasoning performed best according to the authors. The final method used a SunShell C18 column and a 0.1% formic-acid water–acetonitrile gradient, separating seven markers within 55 minutes, with 20 components characterized by LC-MS. The formula comprises seven herbs, including Saposhnikoviae Radix and Phellodendri Cortex. The arXiv abstract and PDF (2611.20994, submitted 16 November 2026) were opened. Method details and results are author-reported.
 acusimnet:
-  summary_en: acuSimNet, a multi-task network for multi-view, self-occlusion-aware visibility prediction of cranio-cervical acupuncture points, proposed by Jiatao Ma of the Georgia Institute of Technology and Qilei Sun of the University of Derby. The paper argues that acupoints are defined by abstract principles rather than clear anatomical landmarks and that prior methods are often single-view or rely on relative-position calculation, with limited attention to occlusion by the body, hair, or clothing. The authors report 99.97% validation accuracy on 174 cervicocranial acupoints and a reduction in the epochs needed to reach 99% accuracy from about 3,000 in prior work to 86. The official title retains the spelling Awared. The arXiv abstract (2611.20025, submitted 15 November 2026) was opened. Results are author-reported.
+  summary_en: The model estimates whether head and neck points are visible across views. Validation accuracy for visibility does not measure localisation error on people.
 retcm:
   summary_en: 'ReTCM, a TCM consultation model that combines a knowledge graph, a three-level external knowledge base aligned with theory–syndrome–treatment, retrieval-augmented generation, and an evidence-driven reflection mechanism, by Xiang Yang, Li Li, Han Dongxuan, and Yuan Zhongxu of Southwest University of Science and Technology, with co-authors at a Sichuan provincial AI engineering center and the University of Science and Technology of China. The authors report gains over several baselines on ROUGE-L, METEOR, FactScore, and CMB, including 5.8 and 6.9 percentage-point improvements on CMB over HuangDI and GPT-4o. The official journal page lists received 8 January 2026, revised 2 April 2026, online 1 November 2026, and published 30 October 2026, in Computer Engineering and Applications 62(21): 114–125. The official article page was opened. Metrics are author-reported.'
 surv-deng2026-tcm-cancer-ai:
@@ -5198,8 +5198,7 @@ tcm-hedpr:
   summary_en: TCM-HEDPR combines symptom representations with graph-based information on ingredients and their combinations. The authors evaluated recommendations on two public datasets and one clinical dataset. The paper appeared at CIKM 2025.
   name_en: TCM-HEDPR
 tom-tongue-seg:
-  summary_en: Jiacheng Xie, Ziyang Zhang, Biplab Poudel, Congyu Guo, Yang Yu, Guanghui An, Xiaoting Tang, Lening Zhao, Chunhui Xu, and Dong Xu posted an arXiv preprint introducing TOM, a tongue-image segmentation model based on multi-teacher knowledge distillation with diffusion-based data augmentation. The authors report that, after reducing the parameter count by 96.6% relative to the teacher models, the student model still achieved 95.22% mIoU. The official abstract states that the trained model was packaged as an online and offline segmentation tool at https://itongue.cn/, intended for use by TCM practitioners and researchers without programming experience. The authors also report a case study on TCM constitution classification using segmented tongue patches, stating that training with tongue patches yielded higher classification performance and better interpretability than original tongue images, and they describe TOM as, to their knowledge, the first open-source and freely available
-    tongue-image segmentation tool. The official abstract page lists the submission date as 19 August 2025 (arXiv 2508.14932). The official arXiv abstract page was opened; the official PDF returned HTTP 206, Content-Type application/pdf, and a %PDF-1.7 file header. These metrics are author-reported. Author affiliations were not present on the opened abstract page and are omitted. The itongue.cn tool site was not opened in this pass. This is a preprint; no journal version was opened in this pass.
+  summary_en: TOM uses multiple teachers and task-specific augmentation for tongue segmentation. A desktop tool is available. This record groups the 2026 journal article with its 2025 preprint.
 ds-tcm-eviselect:
   summary_en: The deposit lists 26,432 training pairs and 4,978 development pairs for evidence selection. It distributes identifiers and annotations, withholding source texts and item-level test labels.
 course-cdutcm-geriatric-nursing:
@@ -7322,6 +7321,8 @@ person-wei-guohui:
 person-jiang-tao-shutcm:
   name_en: Jiang Tao
   summary_en: Master’s supervisor. An associate professor studying AI for TCM diagnostic information, Jiang contributed to a national project on intelligent tongue imaging.
+  orgs_en:
+  - School of Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine
 person-zhang-pengfei-cdutcm:
   name_en: Zhang Pengfei
   summary_en: Master’s supervisor. Chengdu Medical College lists Zhang as an associate research fellow at Chengdu University of TCM. Topics include machine learning in Chinese medicine and multimodal data integration.
@@ -7334,6 +7335,8 @@ person-liu-xiaoyi-bucm:
 person-yang-mingxiao-ntu:
   name_en: Mingxiao Yang
   summary_en: The NTU assistant professor leads the iHEALTH Lab. Topics include acupuncture, herbal medicine, digital health, AI and remote delivery of integrative care.
+  orgs_en:
+  - School of Biological Sciences, Nanyang Technological University, Singapore
 person-zhang-shiping-hkbu:
   name_en: Shi Ping Zhang
   summary_en: Shi Ping Zhang leads an HKBU project on tongue image analysis. His team studies smartphone imaging, segmentation and clinician agreement. HKBU records his supervision of Zhichun Wang’s 2024 doctorate.
@@ -7501,6 +7504,8 @@ person-li-ziwei-sdutcm:
 person-cong-jinyu:
   name_en: Cong Jinyu
   summary_en: Listed for master’s supervision. Cong works on medical imaging and intelligent equipment for Chinese medicine. The directory describes a research visit to Western University’s imaging group.
+  orgs_en:
+  - Qingdao Academy of Chinese Medical Sciences, Shandong University of Traditional Chinese Medicine
 person-liu-kunmeng:
   name_en: Liu Kunmeng
   summary_en: Listed for master’s supervision. The institute lists Liu under medical AI in its master’s directory and describes her academic background in Macao and Hong Kong.
@@ -10803,3 +10808,171 @@ patent-kr101020001b1:
   summary_en: The device stabilises the radial measurement site and acquires both pulse wave and probe displacement signals.
   orgs_en:
   - Korea Institute of Oriental Medicine
+paper-pmid-40234485:
+  name_en: 'AcuSim: A Synthetic Dataset for Cervicocranial Acupuncture Points Localisation'
+  summary_en: AcuSim renders views of the head and neck with acupoint positions and visibility labels for localisation research.
+paper-pmid-36045656:
+  name_en: An Initial Study on Automated Acupoint Positioning for Laser Acupuncture
+  summary_en: A prototype for laser acupuncture tests automated positioning against reference locations.
+paper-pmid-35660982:
+  name_en: 3D Localization of Hand Acupoints Using Hand Geometry and Landmark Points Based on RGB-D CNN Fusion
+  summary_en: Hand geometry and anatomical landmarks support estimates of acupoint positions in three dimensions.
+paper-pmid-31405133:
+  name_en: Robot-Controlled Acupuncture-An Innovative Step towards Modernization of the Ancient Traditional Medical Treatment Method
+  summary_en: The paper reviews early acupuncture robot prototypes and discusses development priorities.
+paper-pmid-42618255:
+  name_en: '[A new model of precision acupuncture regulation for emotional disorders based on the AI4S paradigm]'
+  summary_en: The authors discuss AI-supported acupuncture research on emotion regulation and individual differences.
+paper-pmid-41074512:
+  name_en: '[Intelligent education of acupuncture and moxibustion: perspective of knowledge graph]'
+  summary_en: The paper discusses how acupuncture and moxibustion robots could support teaching, practice and assessment.
+paper-pmid-40670184:
+  name_en: '[Research status and frontier trends of acupuncture and moxibustion for gastroesophageal reflux disease: a CiteSpace visual analysis]'
+  summary_en: A CiteSpace analysis maps topics and changes in acupuncture research on gastroesophageal reflux disease.
+paper-pmid-40518789:
+  name_en: '[Rules of moxibustion for low back pain by ZHOU Meisheng based on data mining and knowledge graph technology]'
+  summary_en: Manuscripts and publications by Zhou Meisheng inform a graph of symptoms, tongue features and moxibustion records.
+paper-pmid-41385121:
+  name_en: 'The 28-year evolution of laser acupuncture: a CiteSpace knowledge graph visualization and analysis'
+  summary_en: A 28-year bibliometric analysis traces laser acupuncture publications and topic networks.
+paper-pmid-38949930:
+  name_en: Evaluation of Acupuncture Efficacy in Modulating Brain Activity With Periodic-Aperiodic EEG Measurements
+  summary_en: The study uses EEG monitoring and signal analysis to investigate changes in brain activity associated with acupuncture.
+paper-pmid-37161813:
+  name_en: '[Study on the explicitation of implicit knowledge and the construction of knowledge graph on moxibustion in medical case records of ZHOU Mei-sheng ''s Jiusheng ]'
+  summary_en: The authors extract information from Zhou Meisheng’s case records and combine frequency analysis, networks and a graph database.
+paper-pmid-40390611:
+  name_en: '[Technological innovation and future development of quantitative research on acupuncture manipulation techniques]'
+  summary_en: A review examines biomechanics, sensing devices and data processing for quantifying acupuncture movements.
+paper-pmid-40031188:
+  name_en: 'Neural Manifold Decoder for Acupuncture Stimulations With Representation Learning: An Acupuncture-Brain Interface'
+  summary_en: A neural decoder explores how EEG patterns relate to different acupuncture stimuli.
+paper-pmid-34190450:
+  name_en: '[Recognition system of acupuncture manipulations based on an array PVDF tactile sensor and machine learning]'
+  summary_en: An array of tactile sensors records physical signals for distinguishing types of acupuncture movement.
+paper-pmid-18002520:
+  name_en: A new acupuncture point detection using the impedance measurement system based on ANF and phase-space-method
+  summary_en: A phase-space measurement system is studied for impedance-based acupoint detection.
+paper-pmid-40670163:
+  name_en: '[Development and research of an AI-assisted decision-making platform in treatment of insomnia with acupuncture of Tongdu Yangxin acupoint prescription]'
+  summary_en: An interactive research platform uses insomnia records associated with a defined acupuncture prescription.
+paper-pmid-41287809:
+  name_en: 'AI-Assisted Knee Infrared Imaging Based Acupuncture for Treating Knee Osteoarthritis: A Randomized Controlled Study Protocol'
+  summary_en: This trial protocol plans a comparison of AI-assisted infrared imaging, conventional acupuncture and a sham comparator.
+paper-pmid-34190447:
+  name_en: '[Research progress in the integration of machine learning and acupunctology]'
+  summary_en: The article surveys the questions addressed by machine learning in acupuncture research.
+paper-pmid-42905943:
+  name_en: 'Application of Immersive and Semi-Immersive Extended Reality Training Systems in Acupuncture Education: Scoping Review'
+  summary_en: A review examines immersive and semi-immersive extended reality systems for acupuncture training.
+paper-pmid-42724017:
+  name_en: 'Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study'
+  summary_en: The study examines PainEaseVR training and student performance on knowledge and skill tests.
+paper-pmid-40308734:
+  name_en: '"Digital Intelligence Application, Three Abilities Improvement": Modernizing Acupuncture Education with Big Data and Virtual Reality at Chengdu University of Traditional Chinese Medicine'
+  summary_en: The paper outlines how digital teaching and practical training fit into acupuncture education.
+paper-pmid-40151441:
+  name_en: 'The Challenges and Solutions of Acupuncture Education in the Context of New Medicine: A Case Study of Beijing University of Chinese Medicine'
+  summary_en: The authors examine barriers in classroom and practical teaching and propose curriculum changes.
+paper-pmid-41305142:
+  name_en: Advancing Medical Training with Mixed Reality and Haptic Feedback Simulator for Acupuncture Needling
+  summary_en: A mixed reality simulator integrates wearable vibration cues with quantitative feedback on practice tasks.
+paper-pmid-39331086:
+  name_en: Acupuncture navigation method integrated with augmented reality
+  summary_en: An augmented reality system overlays acupoint positions on a view of the body for navigation research.
+paper-pmid-32869599:
+  name_en: '[Practical experience of virtual acupuncture and moxibustion teaching system in the operation teaching course of Acupuncture Sciences ]'
+  summary_en: The paper describes classroom use and assessment with a virtual acupuncture bronze figure.
+paper-pmid-24377234:
+  name_en: '[Study on force feedback of acupuncture at Fengchi (GB 20)]'
+  summary_en: The authors examine how measured tactile information can support force feedback in a digital human model.
+paper-pmid-16404043:
+  name_en: Virtual acupuncture human based on chinese visible human dataset
+  summary_en: An early visualisation system combines the Chinese Visible Human with acupuncture knowledge.
+paper-pmid-17432116:
+  name_en: '[Preliminary study on force feedback of acupuncture in virtual reality based on the visible human]'
+  summary_en: The study combines a three-dimensional human model with haptic feedback for simulated practice.
+paper-pmid-16445247:
+  name_en: Intelligent inferencing and haptic simulation for Chinese acupuncture learning and training
+  summary_en: A virtual learning environment combines knowledge-based inference and haptic simulation.
+paper-pmid-15455889:
+  name_en: A haptic needle manipulation simulator for Chinese acupuncture
+  summary_en: The paper presents an early haptic simulator for acupuncture training.
+paper-pmid-42106309:
+  name_en: Portable Moxibustion Robot With Intelligent Acupoint Positioning Guided by Visual Sensing
+  summary_en: The authors evaluate visual localisation in a portable moxibustion robot.
+paper-pmid-41987464:
+  name_en: '[Design of an Automated Multi-Point Acupoint Moxibustion Robot]'
+  summary_en: The article describes how recognition, positioning and control are integrated in a multi-point robot.
+paper-pmid-41368475:
+  name_en: A novel intelligent physiotherapy robot based on dynamic acupoint recognition method
+  summary_en: A physiotherapy robot uses dynamic acupoint recognition to track changing positions.
+paper-pmid-36676045:
+  name_en: The Future of Laser Acupuncture-Robot-Assisted Laser Stimulation and Evaluation
+  summary_en: An editorial discusses prospective work on combining laser acupuncture with robotics.
+paper-pmid-40843449:
+  name_en: 'A robot arm-assisted acupuncture system with motion and force monitoring: establishment and validation'
+  summary_en: The study examines motion and force monitoring in a robot arm system for movement reproduction.
+paper-pmid-39658389:
+  name_en: '[Preliminary experiment on simulated human manual acupuncture of intelligent acupuncture robot based on Bama miniature pigs]'
+  summary_en: An animal experiment compares recorded human movement parameters with robotic reproduction.
+paper-pmid-39957175:
+  name_en: Research on acupuncture robots based on the OptiTrack motion capture system and a robotic arm
+  summary_en: The paper examines recording and reproducing movements using OptiTrack and an acupuncture robot.
+paper-pmid-32952792:
+  name_en: From Basic Science to Robot-Assisted Acupuncture
+  summary_en: This editorial provides a starting point for tracing research on robot-assisted acupuncture.
+paper-pmid-37068825:
+  name_en: '[Feasibility analysis of puncture robot technology for the application of acupuncture robot]'
+  summary_en: The paper discusses the feasibility of transferring medical robotic technologies to acupuncture research.
+paper-pmid-33859714:
+  name_en: Guidance for Acupuncture Robot with Potentially Utilizing Medical Robotic Technologies
+  summary_en: The authors review medical robotics methods and acupuncture prototypes and discuss research priorities.
+paper-pmid-35152587:
+  name_en: '[Research and development of intelligent medical equipment and internationalization of acupuncture and moxibustion: thoughts from researchers of acupuncture robot]'
+  summary_en: The article examines developments in digital measurement and automation for acupuncture equipment.
+paper-pmid-29389477:
+  name_en: Inter-expert agreement and similarity analysis of traditional diagnoses and acupuncture prescriptions in textbook- and pragmatic-based practices
+  summary_en: The authors compare expert and textbook prescriptions and examine the relationship between diagnosis similarity and point selection.
+paper-pmid-25101637:
+  name_en: 'Phantom acupuncture: dissociating somatosensory and cognitive/affective components of acupuncture stimulation with a novel form of placebo acupuncture'
+  summary_en: A phantom acupuncture experiment examines subjective reports and physiological signals to distinguish sensory and cognitive factors.
+paper-pmid-40730801:
+  name_en: An improved lightweight tongue segmentation model with self-attention parallel network and progressive upsampling
+  summary_en: A lightweight neural network with self-attention separates tongue regions from their background.
+paper-pmid-41461706:
+  name_en: AI-driven tongue image analysis for diagnosing and predicting coronary artery disease
+  summary_en: The study examines tongue images in a prediction model for coronary artery disease.
+paper-pmid-40025207:
+  name_en: Tongue shape classification based on IF-RCNet
+  summary_en: IF-RCNet is evaluated on a tongue shape classification task.
+paper-pmid-40606562:
+  name_en: 'TonguExpert: A Deep Learning-Based Algorithm Platform for Fine-Grained Extraction and Classification of Tongue Phenotypes'
+  summary_en: TonguExpert is a platform for extracting fine-grained features from tongue images.
+paper-pmid-36677112:
+  name_en: A Framework to Predict Gastric Cancer Based on Tongue Features and Deep Learning
+  summary_en: The authors use tongue features to examine prediction performance in a gastric cancer study.
+paper-pmid-37035725:
+  name_en: A two-stage segmentation of sublingual veins based on compact fully convolutional networks for Traditional Chinese Medicine images
+  summary_en: A compact fully convolutional network segments sublingual veins in two stages.
+paper-edksanet:
+  name_en: 'EDKSANet: An Efficient Dual-Kernel Split Attention Neural Network for the Classification of Tibetan Medicinal Materials'
+  summary_en: A dual-kernel attention network classifies Tibetan medicinal materials. The paper states that its image collection covering 300 materials was not publicly released.
+paper-tonguesam:
+  name_en: 'TongueSAM: An Universal Tongue Segmentation Model Based on SAM with Zero-Shot'
+  summary_en: TongueSAM generates prompts for tongue segmentation. BIBM lists Qingfeng Wu as second author. The same-title arXiv v3 lists Qunsheng Ruan. Cite the byline of the version used.
+paper-tongue-litesam:
+  name_en: 'Tongue-LiteSAM: A Lightweight Model for Tongue Image Segmentation With Zero-Shot'
+  summary_en: The article studies lightweight zero-shot tongue segmentation and cites the TongueSAM conference paper.
+tool-guanxue-atlas:
+  name_en: GuanXue interactive 3D acupoint atlas
+  summary_en: The project separates the catalogue, 3D markers and browser component. Catalogue entries and points with 3D coordinates have different coverage.
+ds-dchchang-acupoint:
+  name_en: Acupoint image and bounding box samples
+  summary_en: The authors report 83,076 images and 563,757 boxes in the full collection. The sample directory lists 20 JPEGs. Contact the publisher for full access.
+ds-tongueset3:
+  name_en: TongueSet3 segmentation annotations
+  summary_en: The TongueSAM team describes 1,000 images manually labelled with Labelme for TongueSet3. Its first collection was withheld for privacy.
+hf-tom-tongue:
+  name_en: TOM tongue segmentation checkpoint and desktop releases
+  summary_en: The listing includes a 48.5 MB TOM_S.pth checkpoint and separate Windows and macOS applications. The installers are not additional models.

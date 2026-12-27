@@ -19,7 +19,7 @@
 | 当底座继续微调 | 同系列 Base / Instruct，以及通用中文医疗模型 |
 | 只做对照实验 | 通用中文医疗栏（华佗、孙思邈等） |
 
-中医专用 70 · 其中开源权重 22 · 通用医疗 30 · 闭源产品 4 · 日韩 1 · HF 精选 46。
+中医专用 70 · 其中开源权重 22 · 通用医疗 30 · 闭源产品 4 · 日韩 1 · HF 精选 47。
 
 <a name="catalog-topic-2"></a>
 
@@ -168,6 +168,7 @@
 - **TCM-RM-Qwen3-8B 中医临床推理评分模型** · `权重可见` — TCM-RobustSDT 团队用它给缺少专家标准答案的开放题评分。配套项目列出评分规则和评测任务，可用于复查自动评分与专家判断的差异。 [[模型](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)] [[评测代码](https://github.com/DYJG-research/TCM-RobustSDT)] [[评测数据](https://doi.org/10.6084/m9.figshare.33054974)]
 - **舌照分类模型文件（somtamrich 发布）** · `权重可见` — 仓库仅列出一个 best_model.pt 和简短许可信息。项目名表明用途为舌照分类，类别定义、网络结构、训练来源及评测尚待发布方说明。 [[模型](https://huggingface.co/somtamrich/tcm-tongue-classification-model)]
 - **扁仓推理版 7B（XenonAesir 发布）** · `权重可见` — 第三方发布的推理模型。模型卡列出扁仓与 Qwen2.5 两个 7B 指令模型，目录有 4 个权重分片。训练集、推理过程和独立测试结果待查。 [[模型](https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct)]
+- **TOM 舌像分割权重与桌面程序** · `文件可见` — 目录列出单独的 TOM_S.pth 权重和 Windows、macOS 安装文件。权重约 48.5 MB，安装包不是额外的模型。 [[模型](https://huggingface.co/orangeshushu/TOM)] [[版本目录](https://huggingface.co/orangeshushu/TOM/tree/9d6d43fa5c65a138bd0e2d2aa41b411be0d3a3ee)] [[项目](https://github.com/orangeshushu/TOM-Tongue-Segmentation-Model)] [[论文](https://doi.org/10.1016/j.eswa.2026.131499)]
 - **岐黄 AI · LSAN 中医分类模型** · `权重可见` — 用标签注意力网络做中医分类研究，附 PyTorch 权重和词表说明。模型卡未公布完整标签定义或独立测评。 [[LSAN](https://huggingface.co/zw1223/qihuang-ai-model)]
 - **小道 (Dao1)** · `权重可见` — 医哲未来人工智能研究院（IMPF-AI）开源中医大模型小道（Dao1-30b-a3b）。 [[模型](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **杏核内经推理模型** · `权重可见` [[模型](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]

@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（57）
+## 中医模型与权重（58）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -26,6 +26,7 @@
 | 2026 | 舌照分类模型文件（somtamrich 发布） | [tcm-tongue-classification-model](<https://huggingface.co/somtamrich/tcm-tongue-classification-model>) |
 | 2026 | Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029 | [TCM-Qwen3.5-9B-Instruct-CPT-1029](<https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029>) |
 | 2026 | TCM-RM-Qwen3-8B 中医临床推理评分模型 | [TCM-RM-Qwen3-8B](<https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B>) · [代码](<https://github.com/DYJG-research/TCM-RobustSDT>) · [评测数据](<https://doi.org/10.6084/m9.figshare.33054974>) |
+| 2026 | TOM 舌像分割权重与桌面程序 | [TOM](<https://huggingface.co/orangeshushu/TOM>) · [论文](<https://doi.org/10.1016/j.eswa.2026.131499>) |
 | 2026 | 华佗视觉模型的舌图增量权重 · 增量权重 | [tongue-diagnosis-lora](<https://huggingface.co/wwabc/tongue-diagnosis-lora>) |
 | 2026 | 扁仓推理版 7B（XenonAesir 发布） | [BianCang-Reasoner-7B-Instruct](<https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct>) |
 | 2026 | 知微 ZhiWei-TCM 0.8B | [ZhiWei-TCM-0.8B](<https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B>) |
@@ -74,7 +75,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（72）
+## 附代码的研究（74）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -115,6 +116,7 @@
 | 2026 | MLLM-Enhanced Region-Aware Bidirectional Evidence-Based Model for Tongue Diagnosis | [代码](<https://github.com/NJU-MedAI-Lab/CycleTCM>) · [论文](<https://doi.org/10.1007/978-3-032-38098-2_44>) |
 | 2026 | 舌图数字表型分析脚本 | [代码](<https://github.com/diyupeng0723/TCM-Tongue-Digital-Phenotyping>) |
 | 2026 | CHM-39 · lightweight attention benchmark | [代码](<https://github.com/shaozigang/tcm-39class-yolo-lta>) · [论文](<https://doi.org/10.5281/zenodo.22153695>) |
+| 2026 | 观穴 · 三维经络图谱与网页组件 | [代码](<https://github.com/aicuc/3d-acupoint-atlas>) |
 | 2026 | SC-DHG | [代码](<https://github.com/wudachui3215-glitch/SC-DHG>) · [数据](<https://doi.org/10.5281/zenodo.21438148>) |
 | 2026 | UniTCM | [代码](<https://doi.org/10.5281/zenodo.21711675>) |
 | 2026 | 吴鞠通温病技能 | [代码](<https://github.com/jangviktor-web/wujutong>) |
@@ -142,6 +144,7 @@
 | 2024 | 用 InternLM2 微调中药问答模型的示例 | [代码](<https://github.com/kofancy2023/internlm2-chat-cmed>) |
 | 2024 | HTINet2 中药靶点预测代码 | [代码](<https://github.com/2020MEAI/HTINet2>) |
 | 2023 | TCM2Vec · 用无标签方剂学习药物关系 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) · [论文](<https://link.springer.com/article/10.1007/s11042-023-14701-w>) |
+| 2023 | TongueSAM 怎样自动分割舌像 | [代码](<https://github.com/cshan-github/TongueSAM>) · [论文](<https://doi.org/10.1109/bibm58861.2023.10385570>) |
 | 2023 | TCM2Vec · 药物向量与方剂分类代码 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) |
 | 2023 | XrayGLM | [代码](<https://github.com/WangRongsheng/XrayGLM>) |
 | 2022 | KDHR | [代码](<https://github.com/Rao-Yulong/KDHR>) · [论文](<https://doi.org/10.1016/j.neunet.2021.11.010>) |
@@ -155,7 +158,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（475）
+## 数据版本与访问（477）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -193,6 +196,7 @@
 | 2026 | 数字中医校书郎（CMETA） · 需登录 | [记录](<https://cmeta.lctseng.csie.org/>) |
 | 2026 | 中国哲学书电子化计划·黄帝内经 · 在线阅读 | [记录](<https://ctext.org/huangdi-neijing>) |
 | 2026 | CWF 症状、疾病和中药编码验证子集 · 1 · 仅样本或子集 | [记录](<https://data.mendeley.com/datasets/d2j42jc3js/1>) · [出处](<https://doi.org/10.17632/d2j42jc3js.1>) |
+| 2026 | 体表穴位图像与检测框样例 · b6c8da7b · 核对发布页 | [记录](<https://github.com/dchchang/Acupoint>) |
 | 2026 | 中药功效术语切分与概念匹配评估 · 1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/25221188>) · [出处](<https://doi.org/10.5281/zenodo.25221188>) |
 | 2026 | EthnoMedOne · 10.5281/zenodo.23553718 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23553718>) |
 | 2026 | EviTCM 可追溯证据的中医药知识图谱 · 1.0.0 · 暂未开放 | [记录](<https://doi.org/10.5281/zenodo.25009493>) |
@@ -554,6 +558,7 @@
 | 2023 | 40 位中医药学者的论文题录 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=eee808a2506f4322a10774f2ba95523c>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00189>) |
 | 2023 | TCMBank 中药–成分–靶点–疾病库 · 公开入口 | [记录](<http://tcmbank.cn/>) · [出处](<https://doi.org/10.1038/s41392-023-01339-1>) |
 | 2023 | TongueImage 复杂背景舌体分割资料 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) · [出处](<https://doi.org/10.17632/ch5j8c8vg3.1>) |
+| 2023 | TongueSet3 舌像分割标注 · 核对发布页 | [记录](<https://github.com/cshan-github/TongueSAM>) · [出处](<https://arxiv.org/abs/2308.06444v3>) |
 | 2022 | CBLUE 中文生物医学语言理解评测 · 核对发布页 | [记录](<https://aclanthology.org/2022.acl-long.544/>) |
 | 2022 | 中文医疗社区问答与知识图谱 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00066>) |
 | 2022 | 韩医推拿腰椎判读一致性研究数据 · 向作者申请 | [记录](<https://doi.org/10.3390/diagnostics12112732>) |

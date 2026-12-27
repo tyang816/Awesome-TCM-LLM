@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,361 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,417 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1146](wiki/Papers.md) · [Surveys 234](wiki/Surveys.md) · [With code 72](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 475](wiki/Datasets_EN.md) · [Versions and access 475](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 151](wiki/Models.md) · [TCM checkpoints 57](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Research** | [Papers and tools 1199](wiki/Papers.md) · [Surveys 234](wiki/Surveys.md) · [With code 74](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 477](wiki/Datasets_EN.md) · [Versions and access 477](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Models** | [Models and products 152](wiki/Models.md) · [TCM checkpoints 58](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 616](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 253](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 8](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 120](wiki/Topics.md#catalog-topic-2) · [Pulse signals 33](wiki/Topics.md#catalog-topic-3) · [Acupuncture 102](wiki/Topics.md#catalog-topic-4) · [Safety 59](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 47](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 130](wiki/Topics.md#catalog-topic-2) · [Pulse signals 33](wiki/Topics.md#catalog-topic-3) · [Acupuncture 147](wiki/Topics.md#catalog-topic-4) · [Safety 59](wiki/Topics.md#catalog-topic-5)
 
 Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in.
 
@@ -245,7 +245,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (46)</summary>
+<summary>Other Hugging Face sizes and GGUF (47)</summary>
 
 - **ZhiWei-TCM 0.8B** · `public weights` — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **ZhiWei-TCM 27B** · `public weights` — ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -258,6 +258,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **TCM-RM-Qwen3-8B reward model** · `public weights` — This Qwen3-8B reward model scores open-ended TCM-RobustSDT criteria without expert reference answers. The project documents the scoring rubrics. [[Model](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)] [[Evaluation code](https://github.com/DYJG-research/TCM-RobustSDT)] [[Evaluation set](https://doi.org/10.6084/m9.figshare.33054974)]
 - **Tongue image classification file by somtamrich** · `public weights` — The title identifies tongue classification. The listing contains best_model.pt and minimal licence information. [[Model](https://huggingface.co/somtamrich/tcm-tongue-classification-model)]
 - **BianCang Reasoner 7B by XenonAesir** · `public weights` — A third-party release with four listed shards. The card references two 7B instruction models from BianCang and Qwen2.5. [[Model](https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct)]
+- **TOM tongue segmentation checkpoint and desktop releases** · `files listed` — The listing includes a 48.5 MB TOM_S.pth checkpoint and separate Windows and macOS applications. The installers are not additional models. [[Model](https://huggingface.co/orangeshushu/TOM)] [[Link](https://huggingface.co/orangeshushu/TOM/tree/9d6d43fa5c65a138bd0e2d2aa41b411be0d3a3ee)] [[Project](https://github.com/orangeshushu/TOM-Tongue-Segmentation-Model)] [[Paper](https://doi.org/10.1016/j.eswa.2026.131499)]
 - **Qihuang AI LSAN model for Chinese medicine** · `public weights` — Label-specific attention model for Chinese medicine research. The repository provides PyTorch weights and vocabulary metadata. [[LSAN](https://huggingface.co/zw1223/qihuang-ai-model)]
 - **Dao1 (小道)** · `public weights` — Open Traditional Chinese Medicine large model Dao1-30b-a3b (Chinese name 小道, English name Tao) from the Institute of Medical Philosophy & Future AI (IMPF-AI). [[Model](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)]
 - **Xinghe** · `public weights` — Xinghe Neijing reasoning model weights. [[Model](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)]
@@ -306,17 +307,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1146 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1199 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (28)
 - **Multimodal** (115)
-- **RAG / knowledge graphs** (114)
-- **Prescription** (79)
+- **RAG / knowledge graphs** (116)
+- **Prescription** (80)
 - **Extraction / PLM** (16)
 - **Evaluation** (121)
-- **Platforms / tools** (13)
-- **Other methods** (186)
-- **Before LLMs** (474)
+- **Platforms / tools** (14)
+- **Other methods** (216)
+- **Before LLMs** (493)
 
 
 </details>
@@ -326,9 +327,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 475 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 477 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (67) · Formula / extract databases (59) · Clinical structured / prescription sets (27) · General Chinese medical data (15) · East Asian traditional medicine (144) · Books / pretraining corpora (27) · Benchmarks (58) · Exam datasets (11) · Instruction / dialogue datasets (24) · Knowledge graphs (36) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (69) · Formula / extract databases (59) · Clinical structured / prescription sets (27) · General Chinese medical data (15) · East Asian traditional medicine (144) · Books / pretraining corpora (27) · Benchmarks (58) · Exam datasets (11) · Instruction / dialogue datasets (24) · Knowledge graphs (36) · Other (4) · Retrieval training corpora (3)
 
 
 </details>

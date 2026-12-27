@@ -62,7 +62,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（120）
+## 舌像 · Tongue imaging（130）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -73,6 +73,7 @@
 | 2026 | 数据 | TCM-YOLO 舌诊研究的临床资料目录 | [DOI](<https://doi.org/10.5281/zenodo.19480854>) |
 | 2026 | 数据 | Tongue-FLD 舌照与超声分组研究资料 | [来源](<https://github.com/MLDMXM2017/HSM-TDF>) |
 | 2026 | 模型 | 舌照分类模型文件（somtamrich 发布） | [模型](<https://huggingface.co/somtamrich/tcm-tongue-classification-model>) |
+| 2026 | 模型 | TOM 舌像分割权重与桌面程序 | [论文](<https://doi.org/10.1016/j.eswa.2026.131499>) · [模型](<https://huggingface.co/orangeshushu/TOM>) |
 | 2026 | 模型 | 华佗视觉模型的舌图增量权重 | [模型](<https://huggingface.co/wwabc/tongue-diagnosis-lora>) |
 | 2026 | 研究 | Pan L 等 2026：舌苔代谢物用于胃癌诊断——大规模多中心前瞻性研究（Cell Reports Medicine） | [论文](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00612-9>) · [DOI](<https://doi.org/10.1016/j.xcrm.2026.103195>) |
 | 2026 | 研究 | MFF-TDF 舌照与生理指标的多来源融合 | [DOI](<https://doi.org/10.1016/j.jare.2025.10.003>) · [代码](<https://github.com/MLDMXM2017/MFF-TDF>) |
@@ -90,14 +91,19 @@
 | 2025 | 研究 | 综述注册方案 · 心血管疾病研究中的人工智能舌诊 | [DOI](<https://doi.org/10.17605/osf.io/uwp45>) |
 | 2025 | 研究 | HPA-UNet 如何细化舌体边缘 | [DOI](<https://doi.org/10.1109/jbhi.2024.3446623>) |
 | 2025 | 研究 | 如何从舌下图像中提取静脉特征 | [DOI](<https://doi.org/10.1109/tnb.2024.3462461>) |
+| 2025 | 研究 | IF-RCNet 如何区分舌体形状 | [DOI](<https://doi.org/10.1038/s41598-025-91823-1>) |
 | 2025 | 研究 | 用跨模态注意力对齐舌照和文字描述 | [DOI](<https://doi.org/10.3389/fphys.2025.1580985>) |
 | 2025 | 研究 | SSC-Net 同时分割舌体和识别舌象标签 | [DOI](<https://doi.org/10.1177/20552076251343696>) |
+| 2025 | 研究 | TonguExpert 如何提取细粒度舌象特征 | [DOI](<https://doi.org/10.1007/s43657-024-00210-9>) |
 | 2025 | 研究 | GA-TongueNet 的复杂背景舌体分割 | [DOI](<https://doi.org/10.3389/fphys.2025.1617647>) |
+| 2025 | 研究 | 怎样让轻量网络分割出舌体区域 | [DOI](<https://doi.org/10.1038/s41598-025-05410-5>) |
 | 2025 | 研究 | 用对比学习提取舌像特征 | [DOI](<https://doi.org/10.1007/s13755-025-00365-3>) |
 | 2025 | 研究 | 急性呼吸道感染研究中的舌照分类 | [DOI](<https://doi.org/10.2196/74102>) |
 | 2025 | 研究 | 舌照与临床资料的多模态分组研究 | [DOI](<https://doi.org/10.1016/j.iliver.2025.100181>) |
 | 2025 | 研究 | TococoNet 用卷积网络校正舌像偏色 | [DOI](<https://doi.org/10.3390/jimaging11110381>) |
 | 2025 | 研究 | 结合面部与舌像特征研究失眠程度 | [DOI](<https://doi.org/10.1177/20552076251393331>) |
+| 2025 | 研究 | 用舌像研究冠心病识别和预测 | [DOI](<https://doi.org/10.1038/s41598-025-28417-4>) |
+| 2025 | 研究 | Tongue-LiteSAM 的轻量舌像分割研究 | [DOI](<https://doi.org/10.1109/access.2025.3528658>) |
 | 2025 | 综述 | 从舌面到舌下静脉的图像分析综述 | [DOI](<https://doi.org/10.1186/s13020-025-01242-7>) |
 | 2024 | 数据 | 舌象图像与三项特征标注 · 七种处理版本 | [来源](<https://huggingface.co/datasets/e1010101/tongue-images-384>) |
 | 2024 | 数据 | 糖尿病足研究中的舌象特征和临床指标 | [论文](<https://doi.org/10.3389/fphys.2024.1473659>) · [DOI](<https://doi.org/10.57760/sciencedb.17163>) · [原站](<https://www.scidb.cn/detail?dataSetId=501878dbe49d49a380cd3ef35d9a3503>) |
@@ -119,9 +125,12 @@
 | 2024 | 研究 | 五脏辨识研究如何划分舌面区域 | [DOI](<https://doi.org/10.3389/frai.2024.1501184>) |
 | 2023 | 数据 | 食物染色和非染色舌苔对照图像 | [论文](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) · [DOI](<https://doi.org/10.57760/sciencedb.j00001.00822>) · [原站](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) |
 | 2023 | 数据 | TongueImage 复杂背景舌体分割资料 | [DOI](<https://doi.org/10.17632/ch5j8c8vg3.1>) · [数据](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) |
+| 2023 | 数据 | TongueSet3 舌像分割标注 | [论文](<https://arxiv.org/abs/2308.06444v3>) |
 | 2023 | 研究 | 舌诊设备技术评价应核对哪些信息 | [DOI](<https://doi.org/10.3969/j.issn.1671-7104.2023.01.016>) |
 | 2023 | 研究 | 日本汉方舌诊教学中的颜色判断测试 | [DOI](<https://doi.org/10.3389/fmedt.2023.1050909>) |
+| 2023 | 研究 | 用两个阶段分割舌下静脉 | [DOI](<https://doi.org/10.1007/s13755-023-00214-1>) |
 | 2023 | 研究 | 舌体分割模型的比较与操作演示 | [DOI](<https://doi.org/10.3791/65140>) |
+| 2023 | 研究 | TongueSAM 怎样自动分割舌像 | [DOI](<https://doi.org/10.1109/bibm58861.2023.10385570>) · [代码](<https://github.com/cshan-github/TongueSAM>) |
 | 2023 | 综述 | 从校色到辨证的舌像 AI 方法综述 | [DOI](<https://doi.org/10.1177/20552076231191044>) |
 | 2022 | 研究 | 裂纹舌图像的整体与局部特征分类 | [DOI](<https://doi.org/10.3233/thc-228026>) |
 | 2022 | 研究 | SpurNet 如何处理模糊的舌体边缘 | [DOI](<https://doi.org/10.1155/2022/3943920>) |
@@ -135,6 +144,7 @@
 | 2022 | 研究 | 用多任务学习评估舌像采集质量 | [DOI](<https://doi.org/10.3389/fphys.2022.966214>) |
 | 2022 | 工具 | 在安卓设备上识别舌体与提取特征 | [DOI](<https://doi.org/10.3390/diagnostics12102451>) |
 | 2022 | 研究 | 图像修复怎样影响舌质老嫩分类 | [DOI](<https://doi.org/10.1155/2022/6066640>) |
+| 2022 | 研究 | 用深度学习研究舌象与胃癌的关系 | [DOI](<https://doi.org/10.3390/mi14010053>) |
 | 2022 | 综述 | 自动舌诊图像处理的难点与研究方法 | [DOI](<https://doi.org/10.1615/critrevbiomedeng.2022044392>) |
 | 2021 | 研究 | 先判断舌照是否合格 | [DOI](<https://doi.org/10.1186/s12911-021-01508-8>) |
 | 2021 | 研究 | LSM-SEC 用对称性和轮廓约束分割舌体 | [DOI](<https://doi.org/10.1155/2021/6370526>) |
@@ -229,7 +239,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（102）
+## 针灸 · Acupuncture（147）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -240,6 +250,7 @@
 | 2026 | 数据 | 针灸疼痛试验 · 大模型抽取信息的核查材料 | [DOI](<https://doi.org/10.5281/zenodo.24741451>) |
 | 2026 | 数据 | 针刺手法视频标注与教学评估表 | [DOI](<https://doi.org/10.6084/m9.figshare.31878754.v1>) · [原站](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) |
 | 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
+| 2026 | 数据 | 体表穴位图像与检测框样例 | [来源](<https://github.com/dchchang/Acupoint>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 408 条腧穴资料 | [DOI](<https://doi.org/10.5281/zenodo.24518852>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 20 条经络资料 | [DOI](<https://doi.org/10.5281/zenodo.24546823>) |
 | 2026 | 数据 | TCMAcuEval 针灸与中医多题型评测 | [来源](<https://doi.org/10.6084/m9.figshare.32616153.v3>) |
@@ -250,12 +261,17 @@
 | 2026 | 研究 | 耳穴定位模型如何与人工标注比较 | [DOI](<https://doi.org/10.1016/j.imr.2025.101226>) |
 | 2026 | 研究 | 从症状文本到选穴记录的分层分类 | [DOI](<https://doi.org/10.1016/j.joim.2026.01.003>) |
 | 2026 | 研究 | 手部穴位与反射区的联合图像识别 | [DOI](<https://doi.org/10.1016/j.isci.2026.114938>) |
+| 2026 | 研究 | 多点艾灸机器人如何整合识别与控制 | [DOI](<https://doi.org/10.12455/j.issn.1671-7104.250582>) |
+| 2026 | 研究 | 便携艾灸机器人怎样用视觉定位 | [DOI](<https://doi.org/10.1002/rcs.70177>) |
 | 2026 | 研究 | 重用综述数据时哪些试验可以进入网络分析 | [DOI](<https://doi.org/10.1155/prm/5799642>) |
 | 2026 | 研究 | CME-AQA 怎样从两个视角评估针灸与推拿训练？ | [DOI](<https://doi.org/10.1109/tnsre.2026.3705649>) · [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) |
 | 2026 | 研究 | 利用面部关键点研究穴位图像定位 | [DOI](<https://doi.org/10.19852/j.cnki.jtcm.2026.03.013>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42365420/>) |
+| 2026 | 研究 | 情绪相关针灸研究如何引入人工智能 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250804-k0004>) |
+| 2026 | 研究 | PainEaseVR 虚拟训练怎样评价学习表现 | [DOI](<https://doi.org/10.3389/fpubh.2026.1922688>) |
 | 2026 | 研究 | 手部穴位定位如何减少对体表标记的依赖 | [DOI](<https://doi.org/10.3390/s26175552>) |
 | 2026 | 研究 | 用计算机视觉比较不同经验组的艾灸动作 | [DOI](<https://doi.org/10.13703/j.0255-2930.20260311-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42744631/>) |
 | 2026 | 研究 | 疼痛门诊如何把证候评分与选穴记录对上 | [DOI](<https://doi.org/10.1097/md.0000000000050804>) |
+| 2026 | 研究 | 沉浸式与半沉浸式针灸教学如何比较 | [DOI](<https://doi.org/10.2196/93369>) |
 | 2026 | 研究 | 从 91 篇研究回查针灸数据库的记录缺口 | [DOI](<https://doi.org/10.13703/j.0255-2930.20251225-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/43039829/>) |
 | 2026 | 综述 | From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture | [DOI](<https://doi.org/10.13703/j.0255-2930.20250825-k0003>) |
 | 2026 | 研究 | 怎样把韩医指南中的共同推荐画成网络 | [DOI](<https://doi.org/10.1177/19336586261496162>) |
@@ -268,20 +284,31 @@
 | 2026 | 综述 | Tu et al. 2026: Publication growth and limited late-stage evidence in digital and intelligent acupuncture and moxibustion: a four-database systematic review | [论文](<https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1971781/full>) · [DOI](<https://doi.org/10.3389/fdgth.2026.1971781>) |
 | 2026 | 综述 | 人工智能如何参与针灸基础研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250131-k0002>) |
 | 2026 | 综述 | 能否用时空网络描述经络研究中的位置与反应 | [DOI](<https://doi.org/10.1016/j.joim.2026.08.004>) |
+| 2026 | 工具 | 观穴 · 三维经络图谱与网页组件 | [代码](<https://github.com/aicuc/3d-acupoint-atlas>) |
 | 2025 | 数据 | AcuGRL 穴位与疾病表型关系图 | [DOI](<https://doi.org/10.21227/k31k-0335>) · [原站](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) |
 | 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | 数据 | 足部穴位标记数据 | [DOI](<https://doi.org/10.57760/sciencedb.23717>) · [原站](<https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c>) |
 | 2025 | 研究 | 艾灸机器人教学中的学生参与度调查 | [DOI](<https://doi.org/10.1186/s12909-025-06669-y>) |
+| 2025 | 研究 | OptiTrack 动作捕捉如何用于针灸机器人 | [DOI](<https://doi.org/10.19852/j.cnki.jtcm.2025.01.020>) |
 | 2025 | 研究 | 背部图像特征不明显时如何评估定位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3511128>) |
+| 2025 | 研究 | 用深度学习分析脑电中的针刺刺激表征 | [DOI](<https://doi.org/10.1109/jbhi.2025.3530922>) |
 | 2025 | 研究 | 腹部图像中的多任务定位研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240207-0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40097227/>) |
 | 2025 | 研究 | 用深度学习监测针具图像的研究 | [DOI](<https://doi.org/10.1186/s12906-025-04853-7>) |
 | 2025 | 研究 | 日本医生如何接受针灸培训 | [DOI](<https://doi.org/10.1089/acu.2024.0095>) |
 | 2025 | 研究 | 上海中医药大学如何现场评估留学生针灸操作？ | [DOI](<https://doi.org/10.1089/acu.2024.0119>) |
+| 2025 | 研究 | 针灸教育改革面临哪些教学问题 | [DOI](<https://doi.org/10.1089/acu.2024.0129>) |
 | 2025 | 研究 | 针灸脑影像研究中使用人工智能的注意事项 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241124-0001>) |
+| 2025 | 研究 | AcuSim 如何自动生成头颈部穴位标注 | [DOI](<https://doi.org/10.1038/s41597-025-04934-9>) |
+| 2025 | 研究 | 数字工具怎样融入针灸人才培养 | [DOI](<https://doi.org/10.1089/acu.2024.0124>) |
 | 2025 | 研究 | 以手太阴肺经为例构建穴位解剖本体 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241223-k0004>) |
+| 2025 | 研究 | 针刺动作怎样转成可比较的测量值 | [DOI](<https://doi.org/10.13702/j.1000-0607.20250319>) |
+| 2025 | 研究 | 周楣声腰痛灸法资料如何整理成图谱 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240418-k0004>) |
 | 2025 | 研究 | Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time | [DOI](<https://doi.org/10.13703/j.0255-2930.20240529-k0004>) |
 | 2025 | 研究 | 针灸临床决策支持系统怎样评估 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241128-0007>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40670162/>) |
+| 2025 | 研究 | 失眠针灸资料如何进入辅助决策平台 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241122-k0003>) |
+| 2025 | 研究 | 用 CiteSpace 追踪胃食管反流相关针灸文献 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240505-k0002>) |
 | 2025 | 研究 | 比较五种 YOLOv11 模型的耳部关键点检测 | [DOI](<https://doi.org/10.3389/fphys.2025.1629238>) |
+| 2025 | 研究 | 机械臂如何记录和复现动作 | [DOI](<https://doi.org/10.3389/fbioe.2025.1563263>) |
 | 2025 | 研究 | 用治疗前脑功能连接研究颈痛针灸反应 | [DOI](<https://doi.org/10.1080/07853890.2025.2548388>) |
 | 2025 | 工具 | 如何用 AI 持续更新韩医药针研究证据图 | [DOI](<https://doi.org/10.1016/j.imr.2025.101217>) |
 | 2025 | 研究 | 把骨度分寸约束用于背部穴位定位 | [DOI](<https://doi.org/10.3389/fphys.2025.1662104>) |
@@ -289,8 +316,13 @@
 | 2025 | 研究 | 用时间序列模型研究针刺动作轨迹 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250117-0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40954051/>) |
 | 2025 | 研究 | 针灸与类风湿关节炎研究中的网络分析和机器学习 | [DOI](<https://doi.org/10.1186/s13020-025-01209-8>) |
 | 2025 | 研究 | 用深度相机和超声记录研究手法差异 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250117-0002>) |
+| 2025 | 研究 | 智能设备可以承担哪些针灸教学任务 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250120-0001>) |
 | 2025 | 研究 | 针灸研究学会工作组对人工智能研究的建议 | [DOI](<https://doi.org/10.1177/27683605251389440>) |
+| 2025 | 研究 | 膝关节红外影像与针灸研究的随机对照方案 | [DOI](<https://doi.org/10.2147/jpr.s560805>) |
 | 2025 | 研究 | 如何对齐红外和可见光图像中的穴位标注 | [DOI](<https://doi.org/10.3390/jimaging11110388>) |
+| 2025 | 研究 | 混合现实模拟训练如何提供触觉反馈 | [DOI](<https://doi.org/10.3390/s25226934>) |
+| 2025 | 研究 | 动态穴位识别怎样用于理疗机器人 | [DOI](<https://doi.org/10.3389/fnbot.2025.1696824>) |
+| 2025 | 研究 | 二十八年激光针灸研究的文献变化 | [DOI](<https://doi.org/10.1007/s10103-025-04777-1>) |
 | 2025 | 综述 | 人工智能如何用于针灸操作教学 | [DOI](<https://doi.org/10.1016/j.imr.2025.101123>) |
 | 2025 | 综述 | 穴位自动定位研究如何构建数据和评价误差 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241002-k0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40369913/>) |
 | 2024 | 数据 | ACU-IKD 针灸适应证知识库 | [论文](<https://doi.org/10.1093/database/baae083>) |
@@ -301,12 +333,17 @@
 | 2024 | 研究 | 皮肤电导信号能否区分穴位与非穴位 | [DOI](<https://doi.org/10.1109/jbhi.2024.3378211>) |
 | 2024 | 研究 | 人工智能与针灸研究的交叉议题 | [DOI](<https://doi.org/10.1089/jicm.2024.0109>) |
 | 2024 | 研究 | 用提示学习构建针灸推拿知识图谱 | [DOI](<https://doi.org/10.3389/fdata.2024.1346958>) |
+| 2024 | 研究 | 如何用脑电记录研究针灸前后的脑活动 | [DOI](<https://doi.org/10.1109/tnsre.2024.3421648>) |
+| 2024 | 研究 | 用增强现实显示穴位的导航研究 | [DOI](<https://doi.org/10.3233/bme-240073>) |
 | 2024 | 研究 | 在二维手部照片中比较两种穴位定位网络 | [DOI](<https://doi.org/10.2174/0115734056315235240820080406>) |
 | 2024 | 研究 | 比较解剖标志与姿态估计两种图像定位方法 | [DOI](<https://doi.org/10.3389/fnbot.2024.1484038>) |
+| 2024 | 研究 | 用动物实验比较人工与机器人动作记录 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240729-k0003>) |
 | 2024 | 研究 | 从 Acusynth 提取募穴与背俞穴共现关系 | [DOI](<https://doi.org/10.1089/acu.2024.0048>) |
 | 2024 | 综述 | 中英文数据库中的针灸人工智能研究趋势 | [DOI](<https://doi.org/10.13703/j.0255-2930.20231128-k0007>) |
 | 2023 | 研究 | Effect of transcutaneous electrical acupoint stimulation on remifentanil dosage during craniotomy aneurysm clipping: a prospective, randomized controlled study | [DOI](<https://doi.org/10.1186/s12906-023-04297-x>) |
 | 2023 | 研究 | 根据 ISO/TS 16843-6:2022 构建针刺效应本体 | [DOI](<https://doi.org/10.13703/j.0255-2930.20211204-k0004>) |
+| 2023 | 研究 | 医疗机器人技术能否用于针灸设备 | [DOI](<https://doi.org/10.13703/j.0255-2930.20220423-0001>) |
+| 2023 | 研究 | 如何把《灸绳》医案中的经验整理成知识图谱 | [DOI](<https://doi.org/10.13703/j.0255-2930.20220412-k0009>) |
 | 2023 | 研究 | 基于 Web of Science 的针灸人工智能文献计量 | [DOI](<https://doi.org/10.3934/mbe.2023504>) |
 | 2023 | 研究 | 如何记录韩医门诊辨证与选穴的关系 | [DOI](<https://doi.org/10.1097/md.0000000000034316>) |
 | 2023 | 研究 | 怎样比较两类消化问题的选穴网络 | [DOI](<https://doi.org/10.1016/j.imr.2023.100970>) |
@@ -314,27 +351,45 @@
 | 2023 | 研究 | 用双注意力网络研究手部图像定位 | [DOI](<https://doi.org/10.1364/boe.501663>) |
 | 2023 | 研究 | 结合视频与姿态传感器识别针刺动作 | [DOI](<https://doi.org/10.13702/j.1000-0607.20221145>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38146251/>) |
 | 2022 | 研究 | 临床试验中的五输穴如何聚类 | [DOI](<https://doi.org/10.1016/j.imr.2021.100829>) |
+| 2022 | 研究 | 智能针灸装备的研究与开发 | [DOI](<https://doi.org/10.13703/j.0255-2930.20201116-0005>) |
 | 2022 | 研究 | 如何从针灸临床文献中识别术语 | [DOI](<https://doi.org/10.13703/j.0255-2930.20211107-k0002>) |
 | 2022 | 研究 | 古籍和现代综述最常见的穴位一样吗 | [DOI](<https://doi.org/10.1016/j.imr.2022.100865>) |
+| 2022 | 研究 | 怎样用手部几何和标志点估计三维位置 | [DOI](<https://doi.org/10.1007/s10439-022-02986-1>) |
+| 2022 | 研究 | 激光针灸研究如何评估自动定位 | [DOI](<https://doi.org/10.1155/2022/8997051>) |
 | 2022 | 研究 | 经络与穴位的语义关系怎么表示 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210914-0002>) |
-| 2022 | 研究 | Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure | [DOI](<https://doi.org/10.13703/j.0255-2930.20210907-0001>) |
+| 2022 | 研究 | 针灸知识怎样可视化并应用于研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210907-0001>) |
+| 2022 | 研究 | 机器人辅助激光针灸的发展展望 | [DOI](<https://doi.org/10.3390/life13010096>) |
 | 2022 | 综述 | 人工智能与针灸交叉研究的早期综述 | [DOI](<https://doi.org/10.1186/s13020-022-00636-1>) |
 | 2021 | 研究 | 疼痛试验如何统计选穴频率 | [DOI](<https://doi.org/10.1177/0964528420926173>) |
+| 2021 | 研究 | 针灸机器人研究可以参考哪些医疗机器人技术 | [DOI](<https://doi.org/10.1155/2021/8883598>) |
 | 2021 | 研究 | 同样的 14 类问题，三部医书怎样选穴 | [DOI](<https://doi.org/10.3390/jcm10102059>) |
+| 2021 | 研究 | 机器学习与针灸研究怎样结合 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210160>) |
 | 2021 | 研究 | 用视频时序特征研究动作识别 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210154>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/34190449/>) |
+| 2021 | 研究 | 用阵列触觉传感器识别针刺动作 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210155>) |
 | 2021 | 研究 | 针灸设备与人工智能的交叉研究方向 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210017>) |
 | 2021 | 研究 | 结合深度学习和体表比例的机器人穴位定位 | [DOI](<https://doi.org/10.1109/embc46164.2021.9629761>) |
+| 2020 | 研究 | 虚拟针灸铜人如何用于教学与考核 | [DOI](<https://doi.org/10.13703/j.0255-2930.20190708-k0002>) |
 | 2020 | 研究 | 反过来查一个穴位常见于哪些研究 | [DOI](<https://doi.org/10.3390/jcm9093027>) |
 | 2020 | 研究 | 针灸研究中的机器学习应用回顾 | [DOI](<https://doi.org/10.13703/j.0255-2930.20191026-0002>) |
 | 2020 | 综述 | 机器学习与针灸神经影像研究综述 | [DOI](<https://doi.org/10.1155/2020/8871712>) |
 | 2019 | 研究 | 从历史记录中学习症状与选穴的关系 | [DOI](<https://doi.org/10.1007/s11684-017-0582-z>) |
+| 2019 | 研究 | 针灸机器人的早期研发方向 | [DOI](<https://doi.org/10.3390/medicines6030087>) |
 | 2019 | 研究 | 同看 10 份医案，医生判断有多大差别 | [DOI](<https://doi.org/10.3390/jcm8101663>) |
+| 2019 | 研究 | 从基础研究到机器人辅助针灸的社论 | [DOI](<https://doi.org/10.1089/acu.2019.29117.glt>) |
+| 2018 | 研究 | 葡萄牙针灸专家与教材的选穴有多一致 | [DOI](<https://doi.org/10.1016/j.ctcp.2017.12.002>) |
 | 2017 | 数据 | 葡语针灸诊断与选穴一致性资料 | [DOI](<https://doi.org/10.17632/kbgsnjtbvy.1>) · [数据](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
 | 2015 | 研究 | 怎样把《针灸经验方》的文字对应到身体部位 | [DOI](<https://doi.org/10.1155/2015/457071>) |
 | 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
+| 2014 | 研究 | 模拟针刺研究怎样分开感受和预期 | [DOI](<https://doi.org/10.1371/journal.pone.0104582>) |
 | 2014 | 研究 | 《东医宝鉴》里哪些穴位常与某类证候同现 | [DOI](<https://doi.org/10.1155/2014/329563>) |
 | 2013 | 研究 | 怎样识别腰痛研究中的常见配穴 | [DOI](<https://doi.org/10.1155/2013/402180>) |
+| 2013 | 研究 | 虚拟人体中的力反馈怎样验证 | [来源](<https://pubmed.ncbi.nlm.nih.gov/24377234/>) |
+| 2007 | 研究 | 三维虚拟针灸系统中的力反馈初探 | [来源](<https://pubmed.ncbi.nlm.nih.gov/17432116/>) |
+| 2007 | 研究 | 用阻抗测量研究穴位检测 | [DOI](<https://doi.org/10.1109/iembs.2007.4352854>) |
+| 2006 | 研究 | 基于中国可视人体的虚拟针灸模型 | [来源](<https://pubmed.ncbi.nlm.nih.gov/16404043/>) |
+| 2006 | 研究 | 虚拟针灸教学中的知识推理与触觉模拟 | [DOI](<https://doi.org/10.1109/titb.2005.855567>) |
+| 2003 | 研究 | 早期针灸教学触觉模拟器 | [DOI](<https://doi.org/10.3233/978-1-60750-938-7-187>) |
 
 <a name="catalog-topic-5"></a>
 

@@ -13911,14 +13911,17 @@ items:
   links:
     论文: https://doi.org/10.1038/s41597-025-04934-9
     Dryad: https://doi.org/10.5061/dryad.zs7h44jkz
+    示例与读取代码: https://github.com/ZoeApokalypse/acuSim
+    版本目录: https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   source_revision: 10.5061/dryad.zs7h44jkz
   access: check-provider
-  access_checked_at: '2026-12-26'
-  license_note: Dryad metadata lists CC0 1.0. Confirm the released revision before using it.
+  access_checked_at: '2026-12-27'
+  license_note: Dryad lists CC0 1.0. The separate GitHub repository states CC BY 4.0. Check the source used.
   declared_licenses:
   - cc0-1.0
+  doi: 10.5061/dryad.zs7h44jkz
 - id: ds-tf-disease-corpus
   name: 传统方剂—疾病关系标注语料
   type: dataset
@@ -26485,7 +26488,7 @@ items:
   - 天津中医药大学
   - 广东工业大学
   - 哈尔滨工业大学（深圳）
-  summary_zh: 东北大学谭文军等提出面向针灸领域的多模态大模型评测基准，覆盖文本、图像和视频，含58,526道题目与1,216条视频样本，并评测14个大语言模型、14个多模态大模型和4个视频基础模型。论文称另有专用评测网站。文中规模与结果均为作者自报；匿名Hugging Face仓库为手动门禁且无数据卡，本次未作为独立公开数据集收录。
+  summary_zh: 针灸领域的多模态生成模型评测。作者报告 58,526 道题和 1,216 条视频，涵盖理论、经穴、证候与临床推理等任务。AcupunctureEval 在文中作为另一项评测讨论。
   tags:
   - benchmark
   - multimodal
@@ -26493,8 +26496,30 @@ items:
   links:
     论文: https://arxiv.org/abs/2611.05399
     评测: https://acupunctureeval.daytime001.xin
+    HTML: https://arxiv.org/html/2611.05399v1
   status: published
-  verified_at: '2026-11-10'
+  verified_at: '2026-12-27'
+  paper_title: 'AcupunctureBench: A Multimodal Benchmark for Evaluating Generative Models in the Acupuncture Domain'
+  authors:
+  - Shusheng Li
+  - Yifei Qu
+  - Zichen Han
+  - Xingye Zhang
+  - Zhongxin Wei
+  - Yicheng Qiao
+  - Jiaxin Shen
+  - Changshuai Zhang
+  - Siyuan Guo
+  - Haiyan Ren
+  - Xingfang Pan
+  - Yangyang Liu
+  - Zhaoshui He
+  - Shuguo Hu
+  - Wenjun Tan
+  first_author: Shusheng Li
+  access_checked_at: '2026-12-27'
+  access: public-reading
+  license_note: Preprint. Check terms for text, software and data separately.
 - id: alpha-tcm
   name: 'Alpha-TCM: A Nine-Layer Framework for TCM-Guided Multimodal Inference and Structured-Prior Auditing'
   type: resource
@@ -28428,14 +28453,23 @@ items:
   orgs:
   - Georgia Institute of Technology
   - University of Derby
-  summary_zh: 佐治亚理工学院马佳涛与德比大学孙启磊提出面向头颈部穴位多视角、自遮挡可见性预测的多任务网络 acuSimNet。论文称穴位由抽象原则定义而非清晰解剖标志，现有方法多为单视角或依赖相对位置推算，对自身、毛发或衣物遮挡关注不足；该工作在174个头颈部穴位的高维分类设定下训练，作者报告验证集准确率达99.97%，并将达到99%准确率的训练轮次从既有方法的约3000轮降至86轮。标题按原文保留 Awared 拼写。本次打开了arXiv摘要页（2611.20025，2026年11月15日提交）。结果均为作者自报。
+  summary_zh: 研究从多个视角预测头颈部穴位是否被遮挡。作者报告的是可见性分类的验证集准确率，不能当作人体定位误差。
   tags:
   - multimodal
   links:
     论文: https://arxiv.org/abs/2611.20025
     PDF: https://arxiv.org/pdf/2611.20025
+    HTML: https://arxiv.org/html/2611.20025v1
   status: published
-  verified_at: '2026-11-19'
+  verified_at: '2026-12-27'
+  paper_title: 'acuSimNet: Multi-View Self-Occlusion-Awared Visibility Learning for Cranio-Cervical Acupuncture Points'
+  authors:
+  - Jiatao Ma
+  - Qilei Sun
+  first_author: Jiatao Ma
+  access_checked_at: '2026-12-27'
+  access: public-reading
+  license_note: Preprint. Check terms for text, software and data separately.
 - id: retcm
   name: ReTCM：融合反思机制与检索增强生成的中医问诊模型（向洋等）
   type: resource
@@ -29584,18 +29618,59 @@ items:
 - id: tom-tongue-seg
   name: 'TOM: An Open-Source Tongue Segmentation Method with Multi-Teacher Distillation and Task-Specific Data Augmentation'
   type: resource
-  year: 2025
+  year: 2026
   date: 2025.08.19
-  venue: arXiv
-  summary_zh: Xie Jiacheng、Zhang Ziyang、Poudel Biplab、Guo Congyu、Yu Yang、An Guanghui、Tang Xiaoting、Zhao Lening、Xu Chunhui 与 Xu Dong 在 arXiv 发布预印本，提出基于多教师知识蒸馏的舌象分割模型 TOM，并引入扩散数据增强。作者自报：学生模型参数量较教师模型减少 96.6% 后，分割性能仍为 95.22% mIoU；模型被封装为在线与离线分割工具，摘要页给出工具地址 https://itongue.cn/，并称中医师和研究人员无需编程即可使用。作者还报告以分割后的舌面斑块进行中医体质分类的案例研究，称用舌面斑块训练比用原始舌象有更高分类性能和更好可解释性，并称这是据其所知首个开源、可免费使用的舌象分割工具。官方摘要页标注 Submitted 19 Aug 2025，arXiv 编号 2508.14932。本次打开了 arXiv 官方摘要页；官方 PDF 返回 HTTP 206、Content-Type application/pdf，文件头为 %PDF-1.7。指标均为作者自报。已打开的摘要页未写明作者单位，故不编写机构。本次未打开 itongue.cn 工具站点。这是预印本，本次未见已打开的期刊正式发表页。
+  venue: Expert Systems with Applications
+  summary_zh: TOM 从照片中分离舌体和背景。团队用多个教师模型和针对舌像的数据增强方法训练分割网络，另提供可在本机运行的软件。2026 年期刊论文和 2025 年预印本合并列出。
   tags:
   - multimodal
   - tool
   links:
-    论文: https://arxiv.org/abs/2508.14932
-    PDF: https://arxiv.org/pdf/2508.14932
+    DOI: https://doi.org/10.1016/j.eswa.2026.131499
+    期刊: https://www.sciencedirect.com/science/article/pii/S0957417426004124
+    预印本: https://arxiv.org/abs/2508.14932
+    预印本 PDF: https://arxiv.org/pdf/2508.14932
+    项目: https://github.com/orangeshushu/TOM-Tongue-Segmentation-Model
+    权重: https://huggingface.co/orangeshushu/TOM
   status: published
-  verified_at: '2026-11-26'
+  verified_at: '2026-12-27'
+  paper_title: 'TOM: An open-source tongue segmentation method with multi-teacher distillation and task-specific data augmentation'
+  authors:
+  - Jiacheng Xie
+  - Ziyang Zhang
+  - Biplab Poudel
+  - Congyu Guo
+  - Yang Yu
+  - Guanghui An
+  - Xiaoting Tang
+  - Lening Zhao
+  - Chunhui Xu
+  - Dong Xu
+  first_author: Jiacheng Xie
+  doi: 10.1016/j.eswa.2026.131499
+  year_basis: 正式出版题录年
+  access_checked_at: '2026-12-27'
+  volume: '313'
+  article_number: '131499'
+  title_zh: TOM 如何用多个教师模型训练舌像分割工具
+  access: public-reading
+  license_note: Public preprint. The desktop release lists MIT. Confirm rights separately for the article, images and third-party components.
+  preprint_history:
+  - id: 2508.14932v1
+    date: '2025-08-19'
+    title: 'TOM: An Open-Source Tongue Segmentation Method with Multi-Teacher Distillation and Task-Specific Data Augmentation'
+    authors:
+    - Jiacheng Xie
+    - Ziyang Zhang
+    - Biplab Poudel
+    - Congyu Guo
+    - Yang Yu
+    - Guanghui An
+    - Xiaoting Tang
+    - Lening Zhao
+    - Chunhui Xu
+    - Dong Xu
+    source: https://arxiv.org/abs/2508.14932v1
 - id: ds-tcm-eviselect
   name: 'TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering'
   type: dataset
@@ -40629,8 +40704,26 @@ items:
   links:
     DOI: https://doi.org/10.1177/09287329261515559
     Europe PMC: https://europepmc.org/article/MED/43208884
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43208884/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  pmid: '43208884'
+  paper_title: 'A vision-based projection and laser guidance system for back acupoint localization: system design and evaluation'
+  authors:
+  - Ru Song
+  - Yuhang Chen
+  - Yishan Cao
+  - Min Yu
+  - Xiaoming Ying
+  - Ruijie Ma
+  - Xiaoyu Han
+  first_author: Ru Song
+  year_basis: 期刊题录年。首发时间另查出版方。
+  article_number: '9287329261515559'
+  date: 2026.12.18
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
 - id: paper-pmid-42740172
   name: Sparse Image Registration-Based Marker-Free Hand Acupoint Localization Using TCM Template Queries
   title_zh: 手部穴位定位如何减少对体表标记的依赖
@@ -40645,8 +40738,26 @@ items:
   links:
     DOI: https://doi.org/10.3390/s26175552
     Europe PMC: https://europepmc.org/article/MED/42740172
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42740172/
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13568375/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  pmid: '42740172'
+  paper_title: Sparse Image Registration-Based Marker-Free Hand Acupoint Localization Using TCM Template Queries
+  authors:
+  - Shujian Zhang
+  - Shuyue Zhang
+  - Chi Zhang
+  - Jianqing Peng
+  first_author: Shujian Zhang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '26'
+  issue: '17'
+  article_number: '5552'
+  date: 2026.09.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
 - id: paper-pmid-40933308
   name: Structure-guided deep learning for back acupoint localization via bone-measuring constraints
   title_zh: 把骨度分寸约束用于背部穴位定位
@@ -40661,8 +40772,27 @@ items:
   links:
     DOI: https://doi.org/10.3389/fphys.2025.1662104
     Europe PMC: https://europepmc.org/article/MED/40933308
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40933308/
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12417426/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  pmid: '40933308'
+  paper_title: Structure-guided deep learning for back acupoint localization via bone-measuring constraints
+  authors:
+  - Yulong Wang
+  - Tian Lan
+  - Wenjian Dou
+  - Zhi Chen
+  - Song Zhang
+  - Gong Chen
+  first_author: Yulong Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '16'
+  article_number: '1662104'
+  date: 2025.08.26
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
 - id: paper-pmid-38498747
   name: Skin Conductance-Based Acupoint and Non-Acupoint Recognition Using Machine Learning
   title_zh: 皮肤电导信号能否区分穴位与非穴位
@@ -40677,8 +40807,26 @@ items:
   links:
     DOI: https://doi.org/10.1109/jbhi.2024.3378211
     Europe PMC: https://europepmc.org/article/MED/38498747
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38498747/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  pmid: '38498747'
+  paper_title: Skin Conductance-Based Acupoint and Non-Acupoint Recognition Using Machine Learning
+  authors:
+  - Feifei Shi
+  - Huansheng Ning
+  - Ruoxiu Xiao
+  - Tao Zhu
+  - Nannan Li
+  first_author: Feifei Shi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '28'
+  issue: '5'
+  pages: 2569-2580
+  date: 2024.05.06
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
 - id: paper-pmid-39577557
   name: 'TCM-ADIP: A Multidimensional Database Linking Traditional Chinese Medicine to Functional Brain Zones of Alzheimer''s Disease'
   title_zh: TCM-ADIP 如何连接古方资料与脑区研究
@@ -40811,6 +40959,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/41286823
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41286823/
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12750692/
+    预印本: https://doi.org/10.21203/rs.3.rs-7382682/v1
   status: published
   verified_at: '2026-12-27'
   pmid: '41286823'
@@ -40835,6 +40984,20 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
   related_ids:
   - paper-pmid-38100393
+  preprint_history:
+  - id: 10.21203/rs.3.rs-7382682/v1
+    title: 'AI Chatbot–Facilitated Clinical Simulation and Peer Role-Play in OSCE Preparation: A Pilot Randomized Controlled Trial on Feasibility and Educational Impact'
+    date: '2025-09-17'
+    authors:
+    - Hye-Yoon Lee
+    - Jundong Kim
+    - Hyojae Choi
+    - Hyojin Bae
+    - Aram Jeong
+    - Sungyoul Choi
+    - Ji-Hwan Kim
+    - Chang-Eop Kim
+    source: https://doi.org/10.21203/rs.3.rs-7382682/v1
 - id: paper-pmid-41295105
   name: Evaluating Feature-Based Homography Pipelines for Dual-Camera Registration in Acupoint Annotation
   title_zh: 如何对齐红外和可见光图像中的穴位标注
@@ -40849,8 +41012,28 @@ items:
   links:
     DOI: https://doi.org/10.3390/jimaging11110388
     Europe PMC: https://europepmc.org/article/MED/41295105
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41295105/
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12653087/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  pmid: '41295105'
+  paper_title: Evaluating Feature-Based Homography Pipelines for Dual-Camera Registration in Acupoint Annotation
+  authors:
+  - Thathsara Nanayakkara
+  - Hadi Sedigh Malekroodi
+  - Jaeuk Sul
+  - Chang-Su Na
+  - Myunggi Yi
+  - Byeong-Il Lee
+  first_author: Thathsara Nanayakkara
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '11'
+  issue: '11'
+  article_number: '388'
+  date: 2025.11.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
 - id: paper-pmid-40988766
   name: Identification of auricular acupoints using a convolutional neural network
   title_zh: 耳穴定位模型如何与人工标注比较
@@ -43119,7 +43302,7 @@ items:
     DOI: https://doi.org/10.57760/sciencedb.014xy
     发布页: https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   doi: 10.57760/sciencedb.014xy
   version: V1
   access: open
@@ -43139,7 +43322,7 @@ items:
   links:
     DOI: https://doi.org/10.5281/zenodo.23833690
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   doi: 10.5281/zenodo.23833690
   version: '1.2'
   access: open
@@ -43490,7 +43673,7 @@ items:
   links:
     DOI: https://doi.org/10.5281/zenodo.24710767
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   doi: 10.5281/zenodo.24710767
   access: open
   license_note: 'Zenodo record: CC BY 4.0. Check any file-specific terms separately.'
@@ -43530,7 +43713,7 @@ items:
   links:
     DOI: https://doi.org/10.6084/m9.figshare.28720118.v1
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   doi: 10.6084/m9.figshare.28720118.v1
   version: '1'
   access: check-provider
@@ -43661,9 +43844,28 @@ items:
     DOI: https://doi.org/10.1080/07853890.2025.2548388
     Europe PMC: https://europepmc.org/article/MED/40847552
     补充材料: https://doi.org/10.6084/m9.figshare.29972938.v1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40847552/
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12377084/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: 'Article: CC BY-NC per Europe PMC. Figshare v1 supplementary documents: CC BY 4.0.'
+  pmid: '40847552'
+  paper_title: 'Predicting acupuncture efficacy for neck pain based on functional connectivity features: a machine learning study'
+  authors:
+  - Zhen Gao
+  - Mengjie Cui
+  - Cheng Xu
+  - Haijun Wang
+  - Yanlin Zhang
+  - Laixi Ji
+  first_author: Zhen Gao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '57'
+  issue: '1'
+  article_number: '2548388'
+  date: 2025.08.22
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-27145869
   name: In silico identification of anti-cancer compounds and plants from traditional Chinese medicine database
   title_zh: 从中药数据库筛选候选化合物
@@ -44791,9 +44993,25 @@ items:
   links:
     DOI: https://doi.org/10.1016/j.joim.2026.01.003
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41620365/
+    Europe PMC: https://europepmc.org/article/MED/41620365
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+  pmid: '41620365'
+  paper_title: A hierarchical and interpretable machine learning model for acupoint determination
+  authors:
+  - Hang Yang
+  - Ren Wu
+  - Mitsuru Nakata
+  - Qi-Wei Ge
+  first_author: Hang Yang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '24'
+  issue: '3'
+  pages: 340-351
+  date: 2026.01.19
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: surv-pmid-42729912
   name: 'AI-enabled comprehensive patient safety management in acupuncture: from risk identification to continuous quality improvement'
   title_zh: 针灸安全管理中的 AI 研究综述
@@ -44882,11 +45100,27 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/42365420/
     DOI: https://doi.org/10.19852/j.cnki.jtcm.2026.03.013
+    Europe PMC: https://europepmc.org/article/MED/42365420
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13266317/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '42365420'
+  paper_title: Face acupoint recognition and localization based on geometric topological relationships
+  authors:
+  - Deng Yifan
+  - Zhang Hongxing
+  - H E Qiang
+  first_author: Deng Yifan
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '3'
+  pages: 733-739
+  date: 2026.06.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-41797935
   name: Simultaneous multimodal detection of hand acupoints and reflex zones for acupuncture robots
   title_zh: 手部穴位与反射区的联合图像识别
@@ -44902,9 +45136,26 @@ items:
   links:
     DOI: https://doi.org/10.1016/j.isci.2026.114938
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41797935/
+    Europe PMC: https://europepmc.org/article/MED/41797935
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12962165/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Europe PMC lists CC BY-NC for the article. Check data and code terms separately.
+  pmid: '41797935'
+  paper_title: Simultaneous multimodal detection of hand acupoints and reflex zones for acupuncture robots
+  authors:
+  - Yi Zheng
+  - Cunyi Liao
+  - Hongxing Zhang
+  - Qiang He
+  first_author: Yi Zheng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '29'
+  issue: '3'
+  article_number: '114938'
+  date: 2026.02.07
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: surv-pmid-41741999
   name: 'Current research on intelligent acupuncture robots: breakthroughs and challenges in key technologies'
   title_zh: 智能针灸机器人还面临哪些技术问题
@@ -44958,11 +45209,38 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/43039829/
     DOI: https://doi.org/10.13703/j.0255-2930.20251225-k0003
+    Europe PMC: https://europepmc.org/article/MED/43039829
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '43039829'
+  paper_title: '[Dilemmas of acupuncture data in research databases and considerations for the construction of specialized databases based on literature analysis]'
+  authors:
+  - Yuying Wang
+  - Songjiao Li
+  - Hongbo Jia
+  - Kangchen Lei
+  - Weiwei Zhang
+  - Menglong Zhang
+  - Mengqi Li
+  - Zitong Li
+  - Xibin Xu
+  - Wenjun Zhao
+  - Wei Liu
+  - Hongwen Huang
+  - Chen Li
+  - Li Li
+  - Xiaonong Fan
+  first_author: Yuying Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '11'
+  pages: 1760-1766
+  date: 2026.03.19
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-42744631
   name: Research on manipulation acquisition and operational standardization assessment of dynamic moxibustion based on computer vision technology
   title_zh: 用计算机视觉比较不同经验组的艾灸动作
@@ -44978,11 +45256,29 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/42744631/
     DOI: https://doi.org/10.13703/j.0255-2930.20260311-k0003
+    Europe PMC: https://europepmc.org/article/MED/42744631
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '42744631'
+  paper_title: '[Research on manipulation acquisition and operational standardization assessment of dynamic moxibustion based on computer vision technology]'
+  authors:
+  - Xuanlei Miao
+  - Yanjun Chen
+  - Suizhuo Wang
+  - Dingyi Xie
+  - Yue Chen
+  - Rixin Chen
+  first_author: Xuanlei Miao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '9'
+  pages: 1449-1458
+  date: 2026.07.20
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40708787
   name: A YOLOv11-based AI system for keypoint detection of auricular acupuncture points in traditional Chinese medicine
   title_zh: 比较五种 YOLOv11 模型的耳部关键点检测
@@ -44998,9 +45294,27 @@ items:
   links:
     DOI: https://doi.org/10.3389/fphys.2025.1629238
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40708787/
+    Europe PMC: https://europepmc.org/article/MED/40708787
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12287118/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+  pmid: '40708787'
+  paper_title: A YOLOv11-based AI system for keypoint detection of auricular acupuncture points in traditional Chinese medicine
+  authors:
+  - Ganhong Wang
+  - Limei Yin
+  - Hanyue Zhang
+  - Kaijian Xia
+  - Yue Su
+  - Jian Chen
+  first_author: Ganhong Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '16'
+  article_number: '1629238'
+  date: 2025.07.10
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40102810
   name: 'Developing a deep learning model for the automated monitoring of acupuncture needle insertion: enhancing safety in traditional acupuncture practices'
   title_zh: 用深度学习监测针具图像的研究
@@ -45058,9 +45372,28 @@ items:
   links:
     DOI: https://doi.org/10.1109/jbhi.2024.3511128
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40030421/
+    Europe PMC: https://europepmc.org/article/MED/40030421
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  pmid: '40030421'
+  paper_title: Exploring an Innovative Deep Learning Solution for Acupuncture Point Localization on the Weak Feature Body Surface of the Human Back
+  authors:
+  - Shilong Yang
+  - Yalan Li
+  - Hao Zou
+  - Lingfeng Huang
+  - Jing Liu
+  - Yongsheng Teng
+  - Yaoqin Xie
+  first_author: Shilong Yang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '29'
+  issue: '7'
+  pages: 4599-4611
+  date: 2025.07.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-39806354
   name: 'Exploring the role of moxibustion robots in teaching: a cross-sectional study'
   title_zh: 艾灸机器人教学中的学生参与度调查
@@ -45076,9 +45409,31 @@ items:
   links:
     DOI: https://doi.org/10.1186/s12909-025-06669-y
     PubMed: https://pubmed.ncbi.nlm.nih.gov/39806354/
+    Europe PMC: https://europepmc.org/article/MED/39806354
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11730462/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately.
+  pmid: '39806354'
+  paper_title: 'Exploring the role of moxibustion robots in teaching: a cross-sectional study'
+  authors:
+  - Wei Lin
+  - Lin Xu
+  - Tao Yin
+  - Yujie Zhang
+  - Binxin Huang
+  - Xiabin Zhang
+  - Yang Chen
+  - Jiaqi Chen
+  - Fang Zeng
+  first_author: Wei Lin
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '25'
+  issue: '1'
+  article_number: '58'
+  date: 2025.01.13
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40954051
   name: A machine learning-based trajectory predictive modeling method for manual acupuncture manipulation
   title_zh: 用时间序列模型研究针刺动作轨迹
@@ -45093,11 +45448,35 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40954051/
     DOI: https://doi.org/10.13703/j.0255-2930.20250117-0001
+    Europe PMC: https://europepmc.org/article/MED/40954051
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '40954051'
+  paper_title: '[A machine learning-based trajectory predictive modeling method for manual acupuncture manipulation]'
+  authors:
+  - Jian Kang
+  - Li Li
+  - Shu Wang
+  - Xiaonong Fan
+  - Jie Chen
+  - Jinniu Li
+  - Wenqi Zhang
+  - Yuhe Wei
+  - Ziyi Chen
+  - Jingqi Yang
+  - Jingwen Yang
+  - Chong Su
+  first_author: Jian Kang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '9'
+  pages: 1221-1232
+  date: 2025.07.25
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40670162
   name: Acupuncture clinical decision support system：application of AI technology in acupuncture diagnosis and treatment
   title_zh: 针灸临床决策支持系统怎样评估
@@ -45113,11 +45492,31 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40670162/
     DOI: https://doi.org/10.13703/j.0255-2930.20241128-0007
+    Europe PMC: https://europepmc.org/article/MED/40670162
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '40670162'
+  paper_title: '[Acupuncture clinical decision support system：application of AI technology in acupuncture diagnosis and treatment]'
+  authors:
+  - Shuxin Zhang
+  - Xinyu Li
+  - Yanning Liu
+  - Xubo Hong
+  - Zhenhu Chen
+  - Hongda Zhang
+  - Jiaming Hong
+  - Nanbu Wang
+  first_author: Shuxin Zhang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '7'
+  pages: 875-880
+  date: 2025.03.06
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40097227
   name: Development of an abdominal acupoint localization system based on AI deep learning
   title_zh: 腹部图像中的多任务定位研究
@@ -45133,11 +45532,25 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40097227/
     DOI: https://doi.org/10.13703/j.0255-2930.20240207-0003
+    Europe PMC: https://europepmc.org/article/MED/40097227
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '40097227'
+  paper_title: '[Development of an abdominal acupoint localization system based on AI deep learning]'
+  authors:
+  - Mo Zhang
+  - Yuming Li
+  - Zongming Shi
+  first_author: Mo Zhang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '3'
+  pages: 391-396
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40954048
   name: Research on machine-learning quantitative evaluative model of manual acupuncture manipulation based on three-dimensional motion tracking technology
   title_zh: 基于三维动作采集的量化评估
@@ -45153,11 +45566,28 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40954048/
     DOI: https://doi.org/10.13703/j.0255-2930.20241209-0002
+    Europe PMC: https://europepmc.org/article/MED/40954048
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '40954048'
+  paper_title: '[Research on machine-learning quantitative evaluative model of manual acupuncture manipulation based on three-dimensional motion tracking technology]'
+  authors:
+  - Jiayao Wan
+  - Binggan Wang
+  - Tianai Huang
+  - Fan Wang
+  - Wenchao Tang
+  first_author: Jiayao Wan
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '9'
+  pages: 1201-1208
+  date: 2025.09.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: surv-pmid-40369913
   name: Research status of automatic localization of acupoint based on deep learning
   title_zh: 穴位自动定位研究如何构建数据和评价误差
@@ -45218,9 +45648,27 @@ items:
   links:
     DOI: https://doi.org/10.3389/fnbot.2024.1484038
     PubMed: https://pubmed.ncbi.nlm.nih.gov/39624458/
+    Europe PMC: https://europepmc.org/article/MED/39624458
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11609928/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+  pmid: '39624458'
+  paper_title: Real-time location of acupuncture points based on anatomical landmarks and pose estimation models
+  authors:
+  - Hadi Sedigh Malekroodi
+  - Seon-Deok Seo
+  - Jinseong Choi
+  - Chang-Soo Na
+  - Byeong-Il Lee
+  - Myunggi Yi
+  first_author: Hadi Sedigh Malekroodi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '18'
+  article_number: '1484038'
+  date: 2024.11.08
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-38403611
   name: Deep learning approach for automatic segmentation of auricular acupoint divisions
   title_zh: 耳部图像如何自动划分区域
@@ -45236,11 +45684,30 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/38403611/
     DOI: https://doi.org/10.7507/1001-5515.202309010
+    Europe PMC: https://europepmc.org/article/MED/38403611
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10894748/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '38403611'
+  paper_title: '[Deep learning approach for automatic segmentation of auricular acupoint divisions]'
+  authors:
+  - Zhenyue Gao
+  - Shijin Jia
+  - Qingfeng Li
+  - Dongxin Lu
+  - Sen Zhang
+  - Wendong Xiao
+  first_author: Zhenyue Gao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '41'
+  issue: '1'
+  pages: 114-120
+  date: 2024.02.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-38146251
   name: An acupuncture manipulation classification system based on three-axis attitude sensor and computer vision
   title_zh: 结合视频与姿态传感器识别针刺动作
@@ -45256,11 +45723,28 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/38146251/
     DOI: https://doi.org/10.13702/j.1000-0607.20221145
+    Europe PMC: https://europepmc.org/article/MED/38146251
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '38146251'
+  paper_title: An acupuncture manipulation classification system based on three-axis attitude sensor and computer vision
+  authors:
+  - Meng Zhu
+  - Da-Ming Liu
+  - Jian Pei
+  - Yi-Jun Zhan
+  - Hai-Yue Shen
+  first_author: Meng Zhu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '48'
+  issue: '12'
+  pages: 1274-1281
+  date: 2023.12.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-37776042
   name: Back acupoint location method based on prior information and deep learning
   title_zh: 背部定位怎样结合先验信息和图像特征
@@ -45276,9 +45760,24 @@ items:
   links:
     DOI: https://doi.org/10.1002/cnm.3776
     PubMed: https://pubmed.ncbi.nlm.nih.gov/37776042/
+    Europe PMC: https://europepmc.org/article/MED/37776042
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  pmid: '37776042'
+  paper_title: Back acupoint location method based on prior information and deep learning
+  authors:
+  - Ying-Bin Liu
+  - Jian-Hua Qin
+  - Gui-Fen Zeng
+  first_author: Ying-Bin Liu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '39'
+  issue: '12'
+  article_number: e3776
+  date: 2023.09.29
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-38021119
   name: Hand acupuncture point localization method based on a dual-attention mechanism and cascade network model
   title_zh: 用双注意力网络研究手部图像定位
@@ -45294,9 +45793,26 @@ items:
   links:
     DOI: https://doi.org/10.1364/boe.501663
     PubMed: https://pubmed.ncbi.nlm.nih.gov/38021119/
+    Europe PMC: https://europepmc.org/article/MED/38021119
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10659787/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  pmid: '38021119'
+  paper_title: Hand acupuncture point localization method based on a dual-attention mechanism and cascade network model
+  authors:
+  - Hao Wang
+  - Li Liu
+  - Ying Wang
+  - Senhao Du
+  first_author: Hao Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '14'
+  issue: '11'
+  pages: 5965-5978
+  date: 2023.10.26
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: surv-pmid-35765020
   name: 'Artificial intelligence-directed acupuncture: a review'
   title_zh: 人工智能与针灸交叉研究的早期综述
@@ -45355,11 +45871,29 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/34190449/
     DOI: https://doi.org/10.13702/j.1000-0607.20210154
+    Europe PMC: https://europepmc.org/article/MED/34190449
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
   doi_source: MEDLINE via Europe PMC
   doi_verification: Not independently matched in Crossref at review time.
+  pmid: '34190449'
+  paper_title: '[Development and application of computer vision-based acupuncture manipulation classification system]'
+  authors:
+  - Tao Tu
+  - Ye-Hao Su
+  - Chong Su
+  - Lei Wang
+  - Ya-Nan Zhao
+  - Jie Chen
+  first_author: Tao Tu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '6'
+  pages: 469-473
+  date: 2021.06.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-29651775
   name: Characterization of hidden rules linking symptoms and selection of acupoint using an artificial neural network model
   title_zh: 从历史记录中学习症状与选穴的关系
@@ -45375,9 +45909,29 @@ items:
   links:
     DOI: https://doi.org/10.1007/s11684-017-0582-z
     PubMed: https://pubmed.ncbi.nlm.nih.gov/29651775/
+    Europe PMC: https://europepmc.org/article/MED/29651775
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: No article reuse license confirmed. Metadata only. Check data and code terms separately.
+  pmid: '29651775'
+  paper_title: Characterization of hidden rules linking symptoms and selection of acupoint using an artificial neural network model
+  authors:
+  - Won-Mo Jung
+  - In-Soo Park
+  - Ye-Seul Lee
+  - Chang-Eop Kim
+  - Hyangsook Lee
+  - Dae-Hyun Hahm
+  - Hi-Joon Park
+  - Bo-Hyoung Jang
+  - Younbyoung Chae
+  first_author: Won-Mo Jung
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '13'
+  issue: '1'
+  pages: 112-120
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: pat-kr100889014b1
   name: 图分割提取舌体轮廓
   type: patent
@@ -46107,7 +46661,7 @@ items:
   links:
     主页: https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Link to public academic information with an original summary. No recruitment or reuse rights inferred.
   supervision_level: masters
   supervision_source: https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm
@@ -46185,7 +46739,7 @@ items:
     主页: https://www.ntu.edu.sg/sbs/Research/lab-pages/yang-mingxiao-lab
     实验室: https://yamiming.github.io/iHealth-Lab/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Link to public academic information with an original summary. No recruitment or reuse rights inferred.
 - id: person-zhang-shiping-hkbu
   name: Shi Ping Zhang
@@ -47674,7 +48228,7 @@ items:
   links:
     院所名录: https://qdacm.sdutcm.edu.cn/info/1129/1572.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional profile. Link and original summary only.
 - id: person-liu-kunmeng
   name: 刘坤孟
@@ -47830,7 +48384,7 @@ items:
     DOI: https://doi.org/10.6084/m9.figshare.31878754.v1
     发布页: https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
 - id: ds-acugrl
   name: AcuGRL 穴位与疾病表型关系图
   type: dataset
@@ -47853,7 +48407,7 @@ items:
     DOI: https://doi.org/10.21227/k31k-0335
     发布页: https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
 - id: ds-uk-acupuncture-delphi
   name: 英国针灸师培训需求调查
   type: dataset
@@ -47898,7 +48452,7 @@ items:
     DOI: https://doi.org/10.6084/m9.figshare.1094881.v1
     发布页: https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
 - id: ds-korean-pattern-pain-alignment
   name: 韩医证候与疼痛灾难化量表的语义对齐
   type: dataset
@@ -49382,7 +49936,7 @@ items:
     中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
     校方资料: https://wm-fs2.must.edu.mo/group1/M00/0A/E1/rBCDo2nhrxeAIfkRAAa6f0aC0yM975.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -49630,7 +50184,7 @@ items:
     中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
     校方资料: https://www.must.edu.mo/images/FC/files/%E6%9D%A8%E8%A7%82%E8%99%8E%E5%B1%A5%E5%8E%86-%E7%B0%A1.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -49652,7 +50206,7 @@ items:
     中医学博士名录: https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN
     校方资料: https://www.must.edu.mo/images/FC/files/%E9%A1%8F%E5%9F%B9%E5%AE%87.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -49675,7 +50229,7 @@ items:
     中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
     校方资料: https://wm-fs2.must.edu.mo/group1/M00/0A/FC/rBCDpGnvKtiAe003AAmEfWowqRY406.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -50823,9 +51377,32 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41074510/
     DOI: https://doi.org/10.13703/j.0255-2930.20250117-0002
+    Europe PMC: https://europepmc.org/article/MED/41074510
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  pmid: '41074510'
+  paper_title: '[An interpretable machine learning modeling method for the effect of manual acupuncture manipulations on subcutaneous muscle tissue]'
+  authors:
+  - Wenqi Zhang
+  - Yanan Zhang
+  - Yan Shen
+  - Chun Sun
+  - Jie Chen
+  - Yuhe Wei
+  - Jian Kang
+  - Ziyi Chen
+  - Jingqi Yang
+  - Jingwen Yang
+  - Chong Su
+  first_author: Wenqi Zhang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '10'
+  pages: 1371-1382
+  date: 2025.07.02
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40229151
   name: '[Application and considerations of artificial intelligence and neuroimaging in the study of brain effect mechanisms of acupuncture and moxibustion]'
   title_zh: 针灸脑影像研究中使用人工智能的注意事项
@@ -50841,9 +51418,24 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40229151/
     DOI: https://doi.org/10.13703/j.0255-2930.20241124-0001
+    Europe PMC: https://europepmc.org/article/MED/40229151
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  pmid: '40229151'
+  paper_title: '[Application and considerations of artificial intelligence and neuroimaging in the study of brain effect mechanisms of acupuncture and moxibustion]'
+  authors:
+  - Ruqi Zhang
+  - Yiding Zhao
+  - Shengchun Wang
+  first_author: Ruqi Zhang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '4'
+  pages: 428-434
+  date: 2025.01.21
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: survey-pmid-39111799
   name: '[Research status and prospect of the application of artificial intelligence in the acupuncture and moxibustion field based on bibliometric]'
   title_zh: 中英文数据库中的针灸人工智能研究趋势
@@ -50893,9 +51485,27 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/37322986/
     DOI: https://doi.org/10.3934/mbe.2023504
+    Europe PMC: https://europepmc.org/article/MED/37322986
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  pmid: '37322986'
+  paper_title: 'Artificial intelligence in acupuncture: A bibliometric study'
+  authors:
+  - Qiongyang Zhou
+  - Tianyu Zhao
+  - Kaidi Feng
+  - Rui Gong
+  - Yuhui Wang
+  - Huijun Yang
+  first_author: Qiongyang Zhou
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '20'
+  issue: '6'
+  pages: 11367-11378
+  date: 2023.04.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-33415886
   name: '[Progress and prospect of machine learning in research of acupuncture and moxibustion]'
   title_zh: 针灸研究中的机器学习应用回顾
@@ -50910,9 +51520,29 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/33415886/
     DOI: https://doi.org/10.13703/j.0255-2930.20191026-0002
+    Europe PMC: https://europepmc.org/article/MED/33415886
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  pmid: '33415886'
+  paper_title: '[Progress and prospect of machine learning in research of acupuncture and moxibustion]'
+  authors:
+  - Tao Yin
+  - Zhao-Xuan He
+  - Rui-Rui Sun
+  - Zheng-Jie Li
+  - Si-Yi Yu
+  - Lei Lan
+  - Jian Hou
+  - Fang Zeng
+  first_author: Tao Yin
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '40'
+  issue: '12'
+  pages: 1383-1386
+  date: 2020.12.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-34891785
   name: A Combined Deep Learning and Anatomical Inch Measurement Approach to Robotic Acupuncture Points Positioning
   title_zh: 结合深度学习和体表比例的机器人穴位定位
@@ -50928,9 +51558,24 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/34891785/
     DOI: https://doi.org/10.1109/embc46164.2021.9629761
+    Europe PMC: https://europepmc.org/article/MED/34891785
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata and original summary only. Verify article, data and code terms individually.
+  pmid: '34891785'
+  paper_title: A Combined Deep Learning and Anatomical Inch Measurement Approach to Robotic Acupuncture Points Positioning
+  authors:
+  - Tai Wing Chan
+  - Chris Zhang
+  - Wai Hung Ip
+  - Alex Wh Choy
+  first_author: Tai Wing Chan
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '2021'
+  pages: 2597-2600
+  date: 2021.11.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: survey-pmid-32908491
   name: 'Machine Learning in Neuroimaging: A New Approach to Understand Acupuncture for Neuroplasticity'
   title_zh: 机器学习与针灸神经影像研究综述
@@ -51643,7 +52288,7 @@ items:
     DOI: https://doi.org/10.57760/sciencedb.23717
     发布页: https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   version: V1
 - id: ds-tongue-t2dm-mendeley
   name: Type 2 Diabetes Mellitus Tongue Dataset
@@ -53312,9 +53957,27 @@ items:
   links:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/34190462/
     DOI: https://doi.org/10.13702/j.1000-0607.20210017
+    Europe PMC: https://europepmc.org/article/MED/34190462
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
+  pmid: '34190462'
+  paper_title: '[Discussion on current state and research strategies of inter-disciplines of acupuncture-moxibustion and artificial intelligence]'
+  authors:
+  - Dong Wu
+  - Han-Xu Sun
+  - Pei-Jing Rong
+  - Ru-Jun Dai
+  - Hai-Hong Lian
+  - Jing-Yi Sun
+  first_author: Dong Wu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '6'
+  pages: 541-545
+  date: 2021.06.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-33628316
   name: Metabolic Syndrome Prediction Models Using Machine Learning and Sasang Constitution Type
   title_zh: 将四象体质信息加入机器学习模型
@@ -55976,7 +56639,7 @@ items:
   venue: Figshare
   year: 2026
   summary_zh: 作者将多种题型放在同一个针灸与中医评测集中，并说明题目经过专家核对。数据集名称中的 0.9.1 与 Figshare 发布版 v3 指代不同。
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   links:
     版本 DOI: https://doi.org/10.6084/m9.figshare.32616153.v3
   access: public-files
@@ -56102,7 +56765,7 @@ items:
   venue: Figshare
   year: 2024
   summary_zh: 发布者将选穴与组合分析的相关材料打包为一份压缩档。可核对研究如何整理选穴资料，不能由选择频次推断临床效果。
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   links:
     版本 DOI: https://doi.org/10.6084/m9.figshare.25403227.v1
   access: public-files
@@ -56425,7 +57088,7 @@ items:
   venue: Mendeley Data
   year: 2017
   summary_zh: 收录 69 个葡语中医诊断名和 361 个穴位名，可比较六位专家与教材的选穴差异。登记页另列 R 分析脚本。这里只索引研究资料。
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   links:
     DOI: https://doi.org/10.17632/kbgsnjtbvy.1
     数据集: https://data.mendeley.com/datasets/kbgsnjtbvy/1
@@ -59673,6 +60336,10 @@ items:
   pages: 1421-1426
   doi: 10.13703/j.0255-2930.20210907-0001
   license_note: Public bibliographic record. Check publisher terms before using the text or images.
+  title_zh: 针灸知识怎样可视化并应用于研究
+  date: 2022.12.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-40518792
   name: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
   paper_title: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
@@ -76953,6 +77620,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/39994682/
     Europe PMC: https://europepmc.org/article/MED/39994682
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11854378/
+    预印本: https://doi.org/10.21203/rs.3.rs-4955048/v1
   status: published
   doi: 10.1186/s12909-025-06874-9
   pmid: '39994682'
@@ -76983,6 +77651,20 @@ items:
   - paper-pmid-30409153
   - paper-pmid-36420545
   - paper-pmid-34134610
+  preprint_history:
+  - id: 10.21203/rs.3.rs-4955048/v1
+    title: 'The effectiveness of a Kampo e-learning course incorporated into the medical education curriculum: a possible solution to instructor shortages and time constraints'
+    date: '2024-09-30'
+    authors:
+    - Yoshinobu Nakada
+    - Makoto Arai
+    - Ippei Yamato
+    - Tatsuya Nogami
+    - Hiroshi Odaguchi
+    - Daigo Taniguchi
+    - Jun Tomita
+    - Tomoaki Ishigami
+    source: https://doi.org/10.21203/rs.3.rs-4955048/v1
 - id: paper-pmid-34134610
   name: 'Development of Kampo（traditional Japanese medicine）e-learning program: evaluation of the flipped classroom for medical students'
   title_zh: 如何把汉方在线学习用于翻转课堂
@@ -77399,3 +78081,1914 @@ items:
     source: https://patents.google.com/patent/KR20100052608A/ko
   related_ids:
   - person-kiom-0851
+- id: paper-pmid-40234485
+  name: 'AcuSim: A Synthetic Dataset for Cervicocranial Acupuncture Points Localisation'
+  type: resource
+  year: 2025
+  venue: Sci Data
+  tags:
+  - acupuncture
+  - vision
+  summary_zh: 作者从不同视角渲染头颈部图像，同时记录穴位位置和可见性，用合成样本训练定位网络。
+  links:
+    DOI: https://doi.org/10.1038/s41597-025-04934-9
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40234485/
+    Europe PMC: https://europepmc.org/article/MED/40234485
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12000350/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: AcuSim 如何自动生成头颈部穴位标注
+  doi: 10.1038/s41597-025-04934-9
+  pmid: '40234485'
+  paper_title: 'AcuSim: A Synthetic Dataset for Cervicocranial Acupuncture Points Localisation'
+  authors:
+  - Qilei Sun
+  - Jiatao Ma
+  - Paul Craig
+  - Linjun Dai
+  - Eng Gee Lim
+  first_author: Qilei Sun
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '12'
+  issue: '1'
+  article_number: '625'
+  date: 2025.04.15
+  access: public-reading
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+- id: paper-pmid-36045656
+  name: An Initial Study on Automated Acupoint Positioning for Laser Acupuncture
+  type: resource
+  year: 2022
+  venue: Evid Based Complement Alternat Med
+  tags:
+  - acupuncture
+  - vision
+  summary_zh: 研究开发低成本自动定位系统，考察装置能否找准预先指定的位置。
+  links:
+    DOI: https://doi.org/10.1155/2022/8997051
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36045656/
+    Europe PMC: https://europepmc.org/article/MED/36045656
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9423954/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 激光针灸研究如何评估自动定位
+  doi: 10.1155/2022/8997051
+  pmid: '36045656'
+  paper_title: An Initial Study on Automated Acupoint Positioning for Laser Acupuncture
+  authors:
+  - Kun-Chan Lan
+  - Chang-Yin Lee
+  - Guan-Sheng Lee
+  - Tzu-Hao Tsai
+  - Yu-Chen Lee
+  - Chih-Yu Wang
+  first_author: Kun-Chan Lan
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '2022'
+  article_number: '8997051'
+  date: 2022.08.22
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-35660982
+  name: 3D Localization of Hand Acupoints Using Hand Geometry and Landmark Points Based on RGB-D CNN Fusion
+  type: resource
+  year: 2022
+  venue: Ann Biomed Eng
+  tags:
+  - acupuncture
+  - vision
+  summary_zh: 研究从手部形状与可识别的参考点推算三维穴位位置，补充二维图像缺少的深度信息。
+  links:
+    DOI: https://doi.org/10.1007/s10439-022-02986-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35660982/
+    Europe PMC: https://europepmc.org/article/MED/35660982
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 怎样用手部几何和标志点估计三维位置
+  doi: 10.1007/s10439-022-02986-1
+  pmid: '35660982'
+  paper_title: 3D Localization of Hand Acupoints Using Hand Geometry and Landmark Points Based on RGB-D CNN Fusion
+  authors:
+  - Danish Masood
+  - Jiang Qi
+  first_author: Danish Masood
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '50'
+  issue: '9'
+  pages: 1103-1115
+  date: 2022.06.04
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-31405133
+  name: Robot-Controlled Acupuncture-An Innovative Step towards Modernization of the Ancient Traditional Medical Treatment Method
+  type: resource
+  year: 2019
+  venue: Medicines (Basel)
+  tags:
+  - acupuncture
+  summary_zh: 文章回顾机器人参与针灸的早期工作，介绍研究原型和作者对发展方向的判断。
+  links:
+    DOI: https://doi.org/10.3390/medicines6030087
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31405133/
+    Europe PMC: https://europepmc.org/article/MED/31405133
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6789488/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 针灸机器人的早期研发方向
+  doi: 10.3390/medicines6030087
+  pmid: '31405133'
+  paper_title: Robot-Controlled Acupuncture-An Innovative Step towards Modernization of the Ancient Traditional Medical Treatment Method
+  authors:
+  - Kun-Chan Lan
+  - Gerhard Litscher
+  first_author: Kun-Chan Lan
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '6'
+  issue: '3'
+  article_number: E87
+  date: 2019.08.10
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-42618255
+  name: '[A new model of precision acupuncture regulation for emotional disorders based on the AI4S paradigm]'
+  type: resource
+  year: 2026
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  summary_zh: 作者讨论用人工智能支持针灸研究的设想，联系情绪调节、数据分析和个体差异。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20250804-k0004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42618255/
+    Europe PMC: https://europepmc.org/article/MED/42618255
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 情绪相关针灸研究如何引入人工智能
+  doi: 10.13703/j.0255-2930.20250804-k0004
+  pmid: '42618255'
+  paper_title: '[A new model of precision acupuncture regulation for emotional disorders based on the AI4S paradigm]'
+  authors:
+  - Yanan Zhao
+  - Yi Luo
+  - Xiaochai Gu
+  - Chen Xin
+  - Chen Zhao
+  - Peijing Rong
+  first_author: Yanan Zhao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '8'
+  pages: 1399-1404
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-41074512
+  name: '[Intelligent education of acupuncture and moxibustion: perspective of knowledge graph]'
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 文章从针灸与艾灸机器人出发，讨论课堂示教、练习和考核的分工。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20250120-0001
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41074512/
+    Europe PMC: https://europepmc.org/article/MED/41074512
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 智能设备可以承担哪些针灸教学任务
+  doi: 10.13703/j.0255-2930.20250120-0001
+  pmid: '41074512'
+  paper_title: '[Intelligent education of acupuncture and moxibustion: perspective of knowledge graph]'
+  authors:
+  - Tiancheng Xu
+  - Chengbiao Yang
+  - Wanling Mao
+  - Guanhu Yang
+  - Youbing Xia
+  first_author: Tiancheng Xu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '10'
+  pages: 1391-1395
+  date: 2025.04.15
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-40670184
+  name: '[Research status and frontier trends of acupuncture and moxibustion for gastroesophageal reflux disease: a CiteSpace visual analysis]'
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  summary_zh: 研究整理胃食管反流病相关针灸论文，分析研究主题和前沿变化。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20240505-k0002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40670184/
+    Europe PMC: https://europepmc.org/article/MED/40670184
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用 CiteSpace 追踪胃食管反流相关针灸文献
+  doi: 10.13703/j.0255-2930.20240505-k0002
+  pmid: '40670184'
+  paper_title: '[Research status and frontier trends of acupuncture and moxibustion for gastroesophageal reflux disease: a CiteSpace visual analysis]'
+  authors:
+  - Jing He
+  - Rensong Ye
+  - Mengdie Wu
+  - Zhihai Hu
+  - Guizhi Ma
+  - Huangan Wu
+  - Yeqing Dong
+  - Aijia Zhang
+  - Jing Li
+  first_author: Jing He
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '7'
+  pages: 1027-1036
+  date: 2025.02.17
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-40518789
+  name: '[Rules of moxibustion for low back pain by ZHOU Meisheng based on data mining and knowledge graph technology]'
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  - kg
+  summary_zh: 研究从手稿和著作提取症状、舌象及灸法记录，整理其中的共现关系。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20240418-k0004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40518789/
+    Europe PMC: https://europepmc.org/article/MED/40518789
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 周楣声腰痛灸法资料如何整理成图谱
+  doi: 10.13703/j.0255-2930.20240418-k0004
+  pmid: '40518789'
+  paper_title: '[Rules of moxibustion for low back pain by ZHOU Meisheng based on data mining and knowledge graph technology]'
+  authors:
+  - Chi Wang
+  - Caifeng Zhu
+  - Jiayu Zhang
+  - Bingyuan Zhou
+  - Xiaoyu Chen
+  - Le Cheng
+  - Miaomiao Xie
+  - Xuechun Ding
+  first_author: Chi Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '6'
+  pages: 823-833
+  date: 2025.02.19
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-41385121
+  name: 'The 28-year evolution of laser acupuncture: a CiteSpace knowledge graph visualization and analysis'
+  type: resource
+  year: 2025
+  venue: Lasers Med Sci
+  tags:
+  - acupuncture
+  summary_zh: 研究用 CiteSpace 追踪激光针灸论文、研究主题及其联系。
+  links:
+    DOI: https://doi.org/10.1007/s10103-025-04777-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41385121/
+    Europe PMC: https://europepmc.org/article/MED/41385121
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 二十八年激光针灸研究的文献变化
+  doi: 10.1007/s10103-025-04777-1
+  pmid: '41385121'
+  paper_title: 'The 28-year evolution of laser acupuncture: a CiteSpace knowledge graph visualization and analysis'
+  authors:
+  - Yunnan Liu
+  - Ruitian Zhang
+  - Yanpei Li
+  - Jian Xiong
+  - Yin Wei
+  - Zuoqin Yang
+  - Fanrong Liang
+  first_author: Yunnan Liu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '40'
+  issue: '1'
+  article_number: '521'
+  date: 2025.12.12
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-38949930
+  name: Evaluation of Acupuncture Efficacy in Modulating Brain Activity With Periodic-Aperiodic EEG Measurements
+  type: resource
+  year: 2024
+  venue: IEEE Trans Neural Syst Rehabil Eng
+  tags:
+  - acupuncture
+  summary_zh: 研究利用脑电监测与信号分析比较针灸相关的脑活动变化。
+  links:
+    DOI: https://doi.org/10.1109/tnsre.2024.3421648
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38949930/
+    Europe PMC: https://europepmc.org/article/MED/38949930
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 如何用脑电记录研究针灸前后的脑活动
+  doi: 10.1109/tnsre.2024.3421648
+  pmid: '38949930'
+  paper_title: Evaluation of Acupuncture Efficacy in Modulating Brain Activity With Periodic-Aperiodic EEG Measurements
+  authors:
+  - Haitao Yu
+  - Fan Li
+  - Jialin Liu
+  - Dongliang Liu
+  - Haolong Guo
+  - Jiang Wang
+  - Guiping Li
+  first_author: Haitao Yu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '32'
+  pages: 2450-2459
+  date: 2024.07.10
+  access: bibliographic
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-37161813
+  name: '[Study on the explicitation of implicit knowledge and the construction of knowledge graph on moxibustion in medical case records of ZHOU Mei-sheng ''s Jiusheng ]'
+  type: resource
+  year: 2023
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  - kg
+  summary_zh: 作者从周楣声医案中提取信息，结合频数分析、复杂网络和图数据库展示关系。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20220412-k0009
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37161813/
+    Europe PMC: https://europepmc.org/article/MED/37161813
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 如何把《灸绳》医案中的经验整理成知识图谱
+  doi: 10.13703/j.0255-2930.20220412-k0009
+  pmid: '37161813'
+  paper_title: '[Study on the explicitation of implicit knowledge and the construction of knowledge graph on moxibustion in medical case records of ZHOU Mei-sheng ''s Jiusheng ]'
+  authors:
+  - Bing-Yuan Zhou
+  - Cai-Feng Zhu
+  - Meng Li
+  - Na Zhang
+  - Yu-Mei Jia
+  - An-Qi Wu
+  first_author: Bing-Yuan Zhou
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '43'
+  issue: '5'
+  pages: 584-590
+  date: 2023.05.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-40390611
+  name: '[Technological innovation and future development of quantitative research on acupuncture manipulation techniques]'
+  type: resource
+  year: 2025
+  venue: Zhen Ci Yan Jiu
+  tags:
+  - acupuncture
+  summary_zh: 综述回顾手法量化研究中的生物力学、传感设备和数据处理技术。
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20250319
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40390611/
+    Europe PMC: https://europepmc.org/article/MED/40390611
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 针刺动作怎样转成可比较的测量值
+  doi: 10.13702/j.1000-0607.20250319
+  pmid: '40390611'
+  paper_title: '[Technological innovation and future development of quantitative research on acupuncture manipulation techniques]'
+  authors:
+  - Jun-Hong Gao
+  - Tian-Yun Jiang
+  - Xiang-Hong Jing
+  - Xiao-Chun Yu
+  first_author: Jun-Hong Gao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '50'
+  issue: '5'
+  pages: 531-537
+  date: 2025.05.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-40031188
+  name: 'Neural Manifold Decoder for Acupuncture Stimulations With Representation Learning: An Acupuncture-Brain Interface'
+  type: resource
+  year: 2025
+  venue: IEEE J Biomed Health Inform
+  tags:
+  - acupuncture
+  summary_zh: 研究构建神经信号解码框架，探索脑电变化怎样对应不同刺激。
+  links:
+    DOI: https://doi.org/10.1109/jbhi.2025.3530922
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40031188/
+    Europe PMC: https://europepmc.org/article/MED/40031188
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用深度学习分析脑电中的针刺刺激表征
+  doi: 10.1109/jbhi.2025.3530922
+  pmid: '40031188'
+  paper_title: 'Neural Manifold Decoder for Acupuncture Stimulations With Representation Learning: An Acupuncture-Brain Interface'
+  authors:
+  - Haitao Yu
+  - Fanyi Zeng
+  - Dongliang Liu
+  - Jiang Wang
+  - Jialin Liu
+  first_author: Haitao Yu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '29'
+  issue: '6'
+  pages: 4147-4160
+  date: 2025.06.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-34190450
+  name: '[Recognition system of acupuncture manipulations based on an array PVDF tactile sensor and machine learning]'
+  type: resource
+  year: 2021
+  venue: Zhen Ci Yan Jiu
+  tags:
+  - acupuncture
+  summary_zh: 研究以阵列传感器采集手法相关的物理量，比较不同动作的信号特征。
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20210155
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34190450/
+    Europe PMC: https://europepmc.org/article/MED/34190450
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用阵列触觉传感器识别针刺动作
+  doi: 10.13702/j.1000-0607.20210155
+  pmid: '34190450'
+  paper_title: '[Recognition system of acupuncture manipulations based on an array PVDF tactile sensor and machine learning]'
+  authors:
+  - Sheng-Yi Gou
+  - Chong Su
+  - Lei Wang
+  - Ya-Nan Zhao
+  - Jie Chen
+  first_author: Sheng-Yi Gou
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '6'
+  pages: 474-479
+  date: 2021.06.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-18002520
+  name: A new acupuncture point detection using the impedance measurement system based on ANF and phase-space-method
+  type: resource
+  year: 2007
+  venue: Annu Int Conf IEEE Eng Med Biol Soc
+  tags:
+  - acupuncture
+  summary_zh: 作者介绍基于相空间方法的阻抗测量装置和对应的信号分析方案。
+  links:
+    DOI: https://doi.org/10.1109/iembs.2007.4352854
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18002520/
+    Europe PMC: https://europepmc.org/article/MED/18002520
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用阻抗测量研究穴位检测
+  doi: 10.1109/iembs.2007.4352854
+  pmid: '18002520'
+  paper_title: A new acupuncture point detection using the impedance measurement system based on ANF and phase-space-method
+  authors:
+  - Ho Dong Park
+  - Mi Hye Song
+  - Hyoun Seok Myoung
+  - Kyoung Joung Lee
+  first_author: Ho Dong Park
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '2007'
+  pages: 2572-2574
+  date: 2007.01.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-40670163
+  name: '[Development and research of an AI-assisted decision-making platform in treatment of insomnia with acupuncture of Tongdu Yangxin acupoint prescription]'
+  type: resource
+  year: 2025
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  summary_zh: 研究围绕一种既定针灸方案整理失眠相关数据，开发交互式辅助决策工具。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20241122-k0003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40670163/
+    Europe PMC: https://europepmc.org/article/MED/40670163
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 失眠针灸资料如何进入辅助决策平台
+  doi: 10.13703/j.0255-2930.20241122-k0003
+  pmid: '40670163'
+  paper_title: '[Development and research of an AI-assisted decision-making platform in treatment of insomnia with acupuncture of Tongdu Yangxin acupoint prescription]'
+  authors:
+  - Chi Wang
+  - Chengyong Liu
+  - Xiaoqiu Wang
+  - Enqi Liu
+  - Juguang Sun
+  - Jin Lu
+  - Min Ding
+  - Wenzhong Wu
+  first_author: Chi Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '7'
+  pages: 881-888
+  date: 2025.04.24
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-41287809
+  name: 'AI-Assisted Knee Infrared Imaging Based Acupuncture for Treating Knee Osteoarthritis: A Randomized Controlled Study Protocol'
+  type: resource
+  year: 2025
+  venue: J Pain Res
+  tags:
+  - acupuncture
+  - vision
+  - protocol
+  summary_zh: 研究方案计划比较人工智能辅助红外影像、常规方法和模拟干预三个组。
+  links:
+    DOI: https://doi.org/10.2147/jpr.s560805
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41287809/
+    Europe PMC: https://europepmc.org/article/MED/41287809
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12640602/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 膝关节红外影像与针灸研究的随机对照方案
+  doi: 10.2147/jpr.s560805
+  pmid: '41287809'
+  paper_title: 'AI-Assisted Knee Infrared Imaging Based Acupuncture for Treating Knee Osteoarthritis: A Randomized Controlled Study Protocol'
+  authors:
+  - Muyun Yang
+  - Fengxi Qiu
+  - Xianfei Xie
+  - Lin Tao
+  - Weihong Zheng
+  - Yufeng Wu
+  - Zhaohong Xu
+  - Yan Xue
+  - Yuelong Cao
+  first_author: Muyun Yang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '18'
+  pages: 6181-6195
+  date: 2025.11.19
+  access: public-reading
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+- id: paper-pmid-34190447
+  name: '[Research progress in the integration of machine learning and acupunctology]'
+  type: resource
+  year: 2021
+  venue: Zhen Ci Yan Jiu
+  tags:
+  - acupuncture
+  summary_zh: 文章梳理机器学习在针灸研究中的问题类型和应用进展。
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20210160
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34190447/
+    Europe PMC: https://europepmc.org/article/MED/34190447
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 机器学习与针灸研究怎样结合
+  doi: 10.13702/j.1000-0607.20210160
+  pmid: '34190447'
+  paper_title: '[Research progress in the integration of machine learning and acupunctology]'
+  authors:
+  - Ji Liang
+  - Ming-Yuan Han
+  - Cheng-Bin Wang
+  - Xiao-Lin Lü
+  - Zhong-Ren Sun
+  - Hong-Na Yin
+  first_author: Ji Liang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '46'
+  issue: '6'
+  pages: 460-463
+  date: 2021.06.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-42905943
+  name: 'Application of Immersive and Semi-Immersive Extended Reality Training Systems in Acupuncture Education: Scoping Review'
+  type: resource
+  year: 2026
+  venue: JMIR Serious Games
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 综述整理扩展现实技术在针灸训练中的应用，区分不同沉浸程度的教学系统。
+  links:
+    DOI: https://doi.org/10.2196/93369
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42905943/
+    Europe PMC: https://europepmc.org/article/MED/42905943
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13686450/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 沉浸式与半沉浸式针灸教学如何比较
+  doi: 10.2196/93369
+  pmid: '42905943'
+  paper_title: 'Application of Immersive and Semi-Immersive Extended Reality Training Systems in Acupuncture Education: Scoping Review'
+  authors:
+  - Hyein Jeong
+  - Hyunsuk Park
+  - Junmoo Ahn
+  - Kyeong Han Kim
+  - Hojung Lee
+  - Taehoon Bang
+  - Min Jun Kang
+  - Sangjun Lee
+  - Youngju Rhee
+  - Seung Kyu Kim
+  - Seong-Gyu Ko
+  first_author: Hyein Jeong
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '14'
+  article_number: e93369
+  date: 2026.10.21
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-42724017
+  name: 'Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study'
+  type: resource
+  year: 2026
+  venue: Front Public Health
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 研究考察沉浸式教学系统和学生在针灸知识、技能测验中的表现。
+  links:
+    DOI: https://doi.org/10.3389/fpubh.2026.1922688
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42724017/
+    Europe PMC: https://europepmc.org/article/MED/42724017
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13558152/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: PainEaseVR 虚拟训练怎样评价学习表现
+  doi: 10.3389/fpubh.2026.1922688
+  pmid: '42724017'
+  paper_title: 'Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study'
+  authors:
+  - Lingyi Wu
+  - Vigneshkumar Chellappa
+  - Qi Xie
+  - Xuan Mao
+  - Yan Luximon
+  - Riji Yu
+  first_author: Lingyi Wu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '14'
+  article_number: '1922688'
+  date: 2026.08.27
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-40308734
+  name: '"Digital Intelligence Application, Three Abilities Improvement": Modernizing Acupuncture Education with Big Data and Virtual Reality at Chengdu University of Traditional Chinese Medicine'
+  type: resource
+  year: 2025
+  venue: Med Acupunct
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 作者从课程教学和实践训练讨论数字技术与能力培养的结合方式。
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0124
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40308734/
+    Europe PMC: https://europepmc.org/article/MED/40308734
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12038302/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 数字工具怎样融入针灸人才培养
+  doi: 10.1089/acu.2024.0124
+  pmid: '40308734'
+  paper_title: '"Digital Intelligence Application, Three Abilities Improvement": Modernizing Acupuncture Education with Big Data and Virtual Reality at Chengdu University of Traditional Chinese Medicine'
+  authors:
+  - Sha Yang
+  - Jing Guo
+  - Dingjun Cai
+  - Jun Ye
+  - Wei Zhang
+  - Yi Zhang
+  - Mingxun Hu
+  - Jiasi Wu
+  - Siying Huang
+  - Jielin Zhou
+  - Yong Tang
+  - Fang Zeng
+  - Shuguang Yu
+  first_author: Sha Yang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '37'
+  issue: '2'
+  pages: 139-146
+  date: 2025.04.17
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-40151441
+  name: 'The Challenges and Solutions of Acupuncture Education in the Context of New Medicine: A Case Study of Beijing University of Chinese Medicine'
+  type: resource
+  year: 2025
+  venue: Med Acupunct
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 文章总结针灸理论与实践教学中遇到的问题，讨论可行的课程调整。
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0129
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40151441/
+    Europe PMC: https://europepmc.org/article/MED/40151441
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11937751/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 针灸教育改革面临哪些教学问题
+  doi: 10.1089/acu.2024.0129
+  pmid: '40151441'
+  paper_title: 'The Challenges and Solutions of Acupuncture Education in the Context of New Medicine: A Case Study of Beijing University of Chinese Medicine'
+  authors:
+  - Anping Xu
+  - Zhigang Li
+  first_author: Anping Xu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '37'
+  issue: '1'
+  pages: 80-84
+  date: 2025.02.14
+  access: public-reading
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-41305142
+  name: Advancing Medical Training with Mixed Reality and Haptic Feedback Simulator for Acupuncture Needling
+  type: resource
+  year: 2025
+  venue: Sensors (Basel)
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 研究将混合现实、可穿戴振动反馈与操作评分结合，帮助学生获得练习反馈。
+  links:
+    DOI: https://doi.org/10.3390/s25226934
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41305142/
+    Europe PMC: https://europepmc.org/article/MED/41305142
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12656300/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 混合现实模拟训练如何提供触觉反馈
+  doi: 10.3390/s25226934
+  pmid: '41305142'
+  paper_title: Advancing Medical Training with Mixed Reality and Haptic Feedback Simulator for Acupuncture Needling
+  authors:
+  - Kasunika Guruge
+  - H M K K M B Herath
+  - Nuwan Madusanka
+  - Hi-Joon Park
+  - Chang-Su Na
+  - Myunggi Yi
+  - Byeong-Il Lee
+  first_author: Kasunika Guruge
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '25'
+  issue: '22'
+  article_number: '6934'
+  date: 2025.11.13
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-39331086
+  name: Acupuncture navigation method integrated with augmented reality
+  type: resource
+  year: 2024
+  venue: Biomed Mater Eng
+  tags:
+  - acupuncture
+  - vision
+  - education
+  summary_zh: 作者研究如何把穴位位置叠加到观察画面中，并检验导航方法。
+  links:
+    DOI: https://doi.org/10.3233/bme-240073
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39331086/
+    Europe PMC: https://europepmc.org/article/MED/39331086
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用增强现实显示穴位的导航研究
+  doi: 10.3233/bme-240073
+  pmid: '39331086'
+  paper_title: Acupuncture navigation method integrated with augmented reality
+  authors:
+  - Shin-Yan Chiou
+  - Meng-Ru He
+  first_author: Shin-Yan Chiou
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '35'
+  issue: '6'
+  pages: 536-547
+  date: 2024.11.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-32869599
+  name: '[Practical experience of virtual acupuncture and moxibustion teaching system in the operation teaching course of Acupuncture Sciences ]'
+  type: resource
+  year: 2020
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 研究介绍将虚拟针灸铜人用于教学、练习和考核的实践。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20190708-k0002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32869599/
+    Europe PMC: https://europepmc.org/article/MED/32869599
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 虚拟针灸铜人如何用于教学与考核
+  doi: 10.13703/j.0255-2930.20190708-k0002
+  pmid: '32869599'
+  paper_title: '[Practical experience of virtual acupuncture and moxibustion teaching system in the operation teaching course of Acupuncture Sciences ]'
+  authors:
+  - Xiao-Dan Rao
+  - Hai-Bo Yu
+  - Jian-Huang Wu
+  - Wei-Zheng Zhong
+  - Xing-Xian Huang
+  first_author: Xiao-Dan Rao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '40'
+  issue: '8'
+  pages: 877-879
+  date: 2020.08.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-24377234
+  name: '[Study on force feedback of acupuncture at Fengchi (GB 20)]'
+  type: resource
+  year: 2013
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 作者记录特定部位的触觉信息，将其用于数字人体的力反馈研究。
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24377234/
+    Europe PMC: https://europepmc.org/article/MED/24377234
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 虚拟人体中的力反馈怎样验证
+  pmid: '24377234'
+  paper_title: '[Study on force feedback of acupuncture at Fengchi (GB 20)]'
+  authors:
+  - Jun Jiang
+  - Fu-Bo Wang
+  - Hai-Dong Guo
+  - Shui-Jin Shao
+  - Peng Miao
+  - Qi Zhang
+  - Chun-Xia Guo
+  - Fang-Fang Mou
+  - Zhen-Guo Yan
+  first_author: Jun Jiang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '33'
+  issue: '10'
+  pages: 939-942
+  date: 2013.10.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-16404043
+  name: Virtual acupuncture human based on chinese visible human dataset
+  type: resource
+  year: 2006
+  venue: Stud Health Technol Inform
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 研究把数字人体资料与针灸知识结合，构建可视化研究环境。
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/16404043/
+    Europe PMC: https://europepmc.org/article/MED/16404043
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 基于中国可视人体的虚拟针灸模型
+  pmid: '16404043'
+  paper_title: Virtual acupuncture human based on chinese visible human dataset
+  authors:
+  - Pheng-Ann Heng
+  - Yongming Xie
+  - Xinghe Wang
+  - Yim-Pan Chui
+  - Tien-Tsin Wong
+  first_author: Pheng-Ann Heng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '119'
+  pages: 194-197
+  date: 2006.01.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-17432116
+  name: '[Preliminary study on force feedback of acupuncture in virtual reality based on the visible human]'
+  type: resource
+  year: 2007
+  venue: Zhongguo Yi Liao Qi Xie Za Zhi
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 研究结合三维可视人体和触觉设备，探索模拟练习中的力感呈现。
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17432116/
+    Europe PMC: https://europepmc.org/article/MED/17432116
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 三维虚拟针灸系统中的力反馈初探
+  pmid: '17432116'
+  paper_title: '[Preliminary study on force feedback of acupuncture in virtual reality based on the visible human]'
+  authors:
+  - Zhuo Cheng
+  - Hai-sheng Wang
+  - You-jiang Min
+  - Zhen-guo Yan
+  - Z Tan Hong
+  - Tian-ge Zhuang
+  first_author: Zhuo Cheng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '31'
+  issue: '1'
+  pages: 5-9
+  date: 2007.01.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-16445247
+  name: Intelligent inferencing and haptic simulation for Chinese acupuncture learning and training
+  type: resource
+  year: 2006
+  venue: IEEE Trans Inf Technol Biomed
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 研究将知识推理模块和触觉模拟放在同一虚拟现实学习环境中。
+  links:
+    DOI: https://doi.org/10.1109/titb.2005.855567
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/16445247/
+    Europe PMC: https://europepmc.org/article/MED/16445247
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 虚拟针灸教学中的知识推理与触觉模拟
+  doi: 10.1109/titb.2005.855567
+  pmid: '16445247'
+  paper_title: Intelligent inferencing and haptic simulation for Chinese acupuncture learning and training
+  authors:
+  - Pheng-Ann Heng
+  - Tien-Tsin Wong
+  - Rong Yang
+  - Yim-Pan Chui
+  - Yong Ming Xie
+  - Kwong-Sak Leung
+  - Ping-Chung Leung
+  first_author: Pheng-Ann Heng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '10'
+  issue: '1'
+  pages: 28-41
+  date: 2006.01.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-15455889
+  name: A haptic needle manipulation simulator for Chinese acupuncture
+  type: resource
+  year: 2003
+  venue: Stud Health Technol Inform
+  tags:
+  - acupuncture
+  - education
+  summary_zh: 作者介绍以触觉装置辅助针灸练习的模拟系统。
+  links:
+    DOI: https://doi.org/10.3233/978-1-60750-938-7-187
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/15455889/
+    Europe PMC: https://europepmc.org/article/MED/15455889
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 早期针灸教学触觉模拟器
+  doi: 10.3233/978-1-60750-938-7-187
+  pmid: '15455889'
+  paper_title: A haptic needle manipulation simulator for Chinese acupuncture
+  authors:
+  - Ka-Man Leung
+  - Pheng-Ann Heng
+  - Hanqiu Sun
+  - Tien-Tsin Wong
+  first_author: Ka-Man Leung
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '94'
+  pages: 187-189
+  date: 2003.01.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-42106309
+  name: Portable Moxibustion Robot With Intelligent Acupoint Positioning Guided by Visual Sensing
+  type: resource
+  year: 2026
+  venue: Int J Med Robot
+  tags:
+  - acupuncture
+  - vision
+  summary_zh: 研究结合视觉识别与机械装置，评价便携系统的穴位定位能力。
+  links:
+    DOI: https://doi.org/10.1002/rcs.70177
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42106309/
+    Europe PMC: https://europepmc.org/article/MED/42106309
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 便携艾灸机器人怎样用视觉定位
+  doi: 10.1002/rcs.70177
+  pmid: '42106309'
+  paper_title: Portable Moxibustion Robot With Intelligent Acupoint Positioning Guided by Visual Sensing
+  authors:
+  - Lanhui Wang
+  - Pengcheng Zhang
+  - Ziqi Wang
+  - Mingrui Hao
+  - Zhaokun Deng
+  - Ling Guan
+  - Ying Li
+  - Taizhong Wang
+  - Kairou Guo
+  - Shuangyi Wang
+  first_author: Lanhui Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '22'
+  issue: '3'
+  article_number: e70177
+  date: 2026.06.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-41987464
+  name: '[Design of an Automated Multi-Point Acupoint Moxibustion Robot]'
+  type: resource
+  year: 2026
+  venue: Zhongguo Yi Liao Qi Xie Za Zhi
+  tags:
+  - acupuncture
+  summary_zh: 论文介绍多点设备如何衔接穴位识别、定位和控制模块。
+  links:
+    DOI: https://doi.org/10.12455/j.issn.1671-7104.250582
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41987464/
+    Europe PMC: https://europepmc.org/article/MED/41987464
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 多点艾灸机器人如何整合识别与控制
+  doi: 10.12455/j.issn.1671-7104.250582
+  pmid: '41987464'
+  paper_title: '[Design of an Automated Multi-Point Acupoint Moxibustion Robot]'
+  authors:
+  - Jiale Huang
+  - Chao Yu
+  - Xu Zhou
+  - Mengfei Yuan
+  - Xianjun Yang
+  - Meng Li
+  first_author: Jiale Huang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '50'
+  issue: '2'
+  pages: 135-142
+  date: 2026.03.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-41368475
+  name: A novel intelligent physiotherapy robot based on dynamic acupoint recognition method
+  type: resource
+  year: 2025
+  venue: Front Neurorobot
+  tags:
+  - acupuncture
+  - vision
+  summary_zh: 研究把动态识别模块接入理疗机器人，关注位置变化时的跟踪表现。
+  links:
+    DOI: https://doi.org/10.3389/fnbot.2025.1696824
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41368475/
+    Europe PMC: https://europepmc.org/article/MED/41368475
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12682758/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 动态穴位识别怎样用于理疗机器人
+  doi: 10.3389/fnbot.2025.1696824
+  pmid: '41368475'
+  paper_title: A novel intelligent physiotherapy robot based on dynamic acupoint recognition method
+  authors:
+  - Yuhan Zhang
+  - Shiyang Sun
+  - Donghui Zhao
+  - Junyou Yang
+  - Shuoyu Wang
+  first_author: Yuhan Zhang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '19'
+  article_number: '1696824'
+  date: 2025.11.24
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-36676045
+  name: The Future of Laser Acupuncture-Robot-Assisted Laser Stimulation and Evaluation
+  type: resource
+  year: 2022
+  venue: Life (Basel)
+  tags:
+  - acupuncture
+  - editorial
+  summary_zh: 社论讨论激光针灸与机器人结合的研究方向。
+  links:
+    DOI: https://doi.org/10.3390/life13010096
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36676045/
+    Europe PMC: https://europepmc.org/article/MED/36676045
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9862117/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 机器人辅助激光针灸的发展展望
+  doi: 10.3390/life13010096
+  pmid: '36676045'
+  paper_title: The Future of Laser Acupuncture-Robot-Assisted Laser Stimulation and Evaluation
+  authors:
+  - Gerhard Litscher
+  first_author: Gerhard Litscher
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '13'
+  issue: '1'
+  article_number: '96'
+  date: 2022.12.29
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-40843449
+  name: 'A robot arm-assisted acupuncture system with motion and force monitoring: establishment and validation'
+  type: resource
+  year: 2025
+  venue: Front Bioeng Biotechnol
+  tags:
+  - acupuncture
+  summary_zh: 研究整合运动与力信号，评价机械臂辅助系统复现动作的表现。
+  links:
+    DOI: https://doi.org/10.3389/fbioe.2025.1563263
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40843449/
+    Europe PMC: https://europepmc.org/article/MED/40843449
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12364822/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 机械臂如何记录和复现动作
+  doi: 10.3389/fbioe.2025.1563263
+  pmid: '40843449'
+  paper_title: 'A robot arm-assisted acupuncture system with motion and force monitoring: establishment and validation'
+  authors:
+  - Ying-Chen Li
+  - Yi Yu
+  - Xuan Qiao
+  - Liu-Jie Ren
+  - Jing-Wen Xu
+  - Xin Wang
+  - Wei Gu
+  - Wei Yao
+  first_author: Ying-Chen Li
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '13'
+  article_number: '1563263'
+  date: 2025.08.06
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-39658389
+  name: '[Preliminary experiment on simulated human manual acupuncture of intelligent acupuncture robot based on Bama miniature pigs]'
+  type: resource
+  year: 2024
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  summary_zh: 研究在动物实验中比较预先采集的动作参数与机器人复现结果。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20240729-k0003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39658389/
+    Europe PMC: https://europepmc.org/article/MED/39658389
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用动物实验比较人工与机器人动作记录
+  doi: 10.13703/j.0255-2930.20240729-k0003
+  pmid: '39658389'
+  paper_title: '[Preliminary experiment on simulated human manual acupuncture of intelligent acupuncture robot based on Bama miniature pigs]'
+  authors:
+  - Weigang Ma
+  - Yuge Dong
+  - Changshuai Zhang
+  - Kaiyao Luo
+  - Yonglong Zhang
+  - Weifang Gao
+  - Yuzi Tang
+  - Jiwen Qiu
+  - Haiyan Ren
+  - Zhongzheng Li
+  - Xingfang Pan
+  first_author: Weigang Ma
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '44'
+  issue: '12'
+  pages: 1472-1478
+  date: 2024.12.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-39957175
+  name: Research on acupuncture robots based on the OptiTrack motion capture system and a robotic arm
+  type: resource
+  year: 2025
+  venue: J Tradit Chin Med
+  tags:
+  - acupuncture
+  summary_zh: 论文介绍动作捕捉与机器人系统的连接方式，研究动作记录和复现。
+  links:
+    DOI: https://doi.org/10.19852/j.cnki.jtcm.2025.01.020
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39957175/
+    Europe PMC: https://europepmc.org/article/MED/39957175
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11764947/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: OptiTrack 动作捕捉如何用于针灸机器人
+  doi: 10.19852/j.cnki.jtcm.2025.01.020
+  pmid: '39957175'
+  paper_title: Research on acupuncture robots based on the OptiTrack motion capture system and a robotic arm
+  authors:
+  - H E Ling
+  - Yang Hui
+  - L I Kang
+  - Wang Junwen
+  - Sun Zhibo
+  - Yang Jinsheng
+  - Zhang Jing
+  first_author: H E Ling
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '45'
+  issue: '1'
+  pages: 201-212
+  date: 2025.02.01
+  access: public-reading
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-32952792
+  name: From Basic Science to Robot-Assisted Acupuncture
+  type: resource
+  year: 2019
+  venue: Med Acupunct
+  tags:
+  - acupuncture
+  - editorial
+  summary_zh: 这是一篇介绍机器人辅助针灸研究方向的社论，可从题录继续追踪同期研究。
+  links:
+    DOI: https://doi.org/10.1089/acu.2019.29117.glt
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32952792/
+    Europe PMC: https://europepmc.org/article/MED/32952792
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7497952/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 从基础研究到机器人辅助针灸的社论
+  doi: 10.1089/acu.2019.29117.glt
+  pmid: '32952792'
+  paper_title: From Basic Science to Robot-Assisted Acupuncture
+  authors:
+  - Gerhard Litscher
+  first_author: Gerhard Litscher
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '31'
+  issue: '3'
+  pages: 139-140
+  date: 2019.06.17
+  access: public-reading
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-37068825
+  name: '[Feasibility analysis of puncture robot technology for the application of acupuncture robot]'
+  type: resource
+  year: 2023
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  summary_zh: 作者比较已有机器人技术与针灸设备研究需求，讨论技术迁移的可行性。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20220423-0001
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37068825/
+    Europe PMC: https://europepmc.org/article/MED/37068825
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 医疗机器人技术能否用于针灸设备
+  doi: 10.13703/j.0255-2930.20220423-0001
+  pmid: '37068825'
+  paper_title: '[Feasibility analysis of puncture robot technology for the application of acupuncture robot]'
+  authors:
+  - Wen-Yin Yang
+  - Guo-Jie Wang
+  - Ming-Xia Tang
+  - Qi Qian
+  - Xiao-Tong He
+  - Tian-Cheng Xu
+  first_author: Wen-Yin Yang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '43'
+  issue: '4'
+  pages: 463-468
+  date: 2023.04.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-33859714
+  name: Guidance for Acupuncture Robot with Potentially Utilizing Medical Robotic Technologies
+  type: resource
+  year: 2021
+  venue: Evid Based Complement Alternat Med
+  tags:
+  - acupuncture
+  summary_zh: 研究梳理相关技术和已开发的实验系统，提出后续研究问题。
+  links:
+    DOI: https://doi.org/10.1155/2021/8883598
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33859714/
+    Europe PMC: https://europepmc.org/article/MED/33859714
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8026281/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 针灸机器人研究可以参考哪些医疗机器人技术
+  doi: 10.1155/2021/8883598
+  pmid: '33859714'
+  paper_title: Guidance for Acupuncture Robot with Potentially Utilizing Medical Robotic Technologies
+  authors:
+  - Tiancheng Xu
+  - Youbing Xia
+  first_author: Tiancheng Xu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '2021'
+  article_number: '8883598'
+  date: 2021.03.31
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-35152587
+  name: '[Research and development of intelligent medical equipment and internationalization of acupuncture and moxibustion: thoughts from researchers of acupuncture robot]'
+  type: resource
+  year: 2022
+  venue: Zhongguo Zhen Jiu
+  tags:
+  - acupuncture
+  summary_zh: 文章讨论针灸设备从传统器具向数字测量和自动化研究演进的方向。
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20201116-0005
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35152587/
+    Europe PMC: https://europepmc.org/article/MED/35152587
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 智能针灸装备的研究与开发
+  doi: 10.13703/j.0255-2930.20201116-0005
+  pmid: '35152587'
+  paper_title: '[Research and development of intelligent medical equipment and internationalization of acupuncture and moxibustion: thoughts from researchers of acupuncture robot]'
+  authors:
+  - Tian-Cheng Xu
+  - You-Bing Xia
+  first_author: Tian-Cheng Xu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '42'
+  issue: '2'
+  pages: 199-202
+  date: 2022.02.01
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-29389477
+  name: Inter-expert agreement and similarity analysis of traditional diagnoses and acupuncture prescriptions in textbook- and pragmatic-based practices
+  type: resource
+  year: 2018
+  venue: Complement Ther Clin Pract
+  tags:
+  - acupuncture
+  summary_zh: 作者比较多位专家和教材中的选穴记录，并分析诊断相似度与选穴相似度的关系。
+  links:
+    DOI: https://doi.org/10.1016/j.ctcp.2017.12.002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29389477/
+    Europe PMC: https://europepmc.org/article/MED/29389477
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 葡萄牙针灸专家与教材的选穴有多一致
+  doi: 10.1016/j.ctcp.2017.12.002
+  pmid: '29389477'
+  paper_title: Inter-expert agreement and similarity analysis of traditional diagnoses and acupuncture prescriptions in textbook- and pragmatic-based practices
+  authors:
+  - Danielle Terra Alvim
+  - Arthur Sá Ferreira
+  first_author: Danielle Terra Alvim
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '30'
+  pages: 38-43
+  access: bibliographic
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-25101637
+  name: 'Phantom acupuncture: dissociating somatosensory and cognitive/affective components of acupuncture stimulation with a novel form of placebo acupuncture'
+  type: resource
+  year: 2014
+  venue: PLoS One
+  tags:
+  - acupuncture
+  summary_zh: 研究利用模拟情境比较主观针感和生理测量，分析感觉与认知因素的作用。
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0104582
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25101637/
+    Europe PMC: https://europepmc.org/article/MED/25101637
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4125217/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 模拟针刺研究怎样分开感受和预期
+  doi: 10.1371/journal.pone.0104582
+  pmid: '25101637'
+  paper_title: 'Phantom acupuncture: dissociating somatosensory and cognitive/affective components of acupuncture stimulation with a novel form of placebo acupuncture'
+  authors:
+  - Jeungchan Lee
+  - Vitaly Napadow
+  - Jieun Kim
+  - Seunggi Lee
+  - Woojin Choi
+  - Ted J Kaptchuk
+  - Kyungmo Park
+  first_author: Jeungchan Lee
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '9'
+  issue: '8'
+  article_number: e104582
+  date: 2014.08.07
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-40730801
+  name: An improved lightweight tongue segmentation model with self-attention parallel network and progressive upsampling
+  type: resource
+  year: 2025
+  venue: Sci Rep
+  tags:
+  - tongue
+  - vision
+  summary_zh: 研究用带自注意力机制的轻量网络分离舌体和背景。
+  links:
+    DOI: https://doi.org/10.1038/s41598-025-05410-5
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40730801/
+    Europe PMC: https://europepmc.org/article/MED/40730801
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12307722/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 怎样让轻量网络分割出舌体区域
+  doi: 10.1038/s41598-025-05410-5
+  pmid: '40730801'
+  paper_title: An improved lightweight tongue segmentation model with self-attention parallel network and progressive upsampling
+  authors:
+  - Xuan Wang
+  - Yifang Cao
+  - Yijia Chen
+  - Huixia Li
+  - Aiqing Han
+  - Yan Tang
+  first_author: Xuan Wang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '15'
+  issue: '1'
+  article_number: '27622'
+  date: 2025.07.29
+  access: public-reading
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+- id: paper-pmid-41461706
+  name: AI-driven tongue image analysis for diagnosing and predicting coronary artery disease
+  type: resource
+  year: 2025
+  venue: Sci Rep
+  tags:
+  - tongue
+  - vision
+  summary_zh: 研究探索舌面图像信息与冠心病相关指标之间的联系，评价图像模型。
+  links:
+    DOI: https://doi.org/10.1038/s41598-025-28417-4
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41461706/
+    Europe PMC: https://europepmc.org/article/MED/41461706
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12749174/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用舌像研究冠心病识别和预测
+  doi: 10.1038/s41598-025-28417-4
+  pmid: '41461706'
+  paper_title: AI-driven tongue image analysis for diagnosing and predicting coronary artery disease
+  authors:
+  - Alireza Hekmat-Ardakani
+  - Hamid R Rabiee
+  - Armin Behnamnia
+  - Amir Hooman Kazemi
+  - Amir Sobh Rakhshankhah
+  - Ramtin Mahmoudi Kashani
+  - Alireza Yargholi
+  - Bahar Morshed-Behbahani
+  - Abolfazl Malekahmadi
+  - Hamidreza Hekmat
+  - Mehrdad Karimi
+  first_author: Alireza Hekmat-Ardakani
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '15'
+  issue: '1'
+  article_number: '44722'
+  date: 2025.12.29
+  access: public-reading
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+- id: paper-pmid-40025207
+  name: Tongue shape classification based on IF-RCNet
+  type: resource
+  year: 2025
+  venue: Sci Rep
+  tags:
+  - tongue
+  - vision
+  summary_zh: 作者研究如何用图像模型区分舌形类别，评价不同形状的识别表现。
+  links:
+    DOI: https://doi.org/10.1038/s41598-025-91823-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40025207/
+    Europe PMC: https://europepmc.org/article/MED/40025207
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11873170/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: IF-RCNet 如何区分舌体形状
+  doi: 10.1038/s41598-025-91823-1
+  pmid: '40025207'
+  paper_title: Tongue shape classification based on IF-RCNet
+  authors:
+  - Tiantian Liang
+  - Haowei Wang
+  - Wei Yao
+  - Qi Yang
+  first_author: Tiantian Liang
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '15'
+  issue: '1'
+  article_number: '7301'
+  date: 2025.03.01
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-40606562
+  name: 'TonguExpert: A Deep Learning-Based Algorithm Platform for Fine-Grained Extraction and Classification of Tongue Phenotypes'
+  type: resource
+  year: 2025
+  venue: Phenomics
+  tags:
+  - tongue
+  - vision
+  summary_zh: 研究提出舌象分析平台，从图像提取多类细粒度特征。
+  links:
+    DOI: https://doi.org/10.1007/s43657-024-00210-9
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40606562/
+    Europe PMC: https://europepmc.org/article/MED/40606562
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12209108/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: TonguExpert 如何提取细粒度舌象特征
+  doi: 10.1007/s43657-024-00210-9
+  pmid: '40606562'
+  paper_title: 'TonguExpert: A Deep Learning-Based Algorithm Platform for Fine-Grained Extraction and Classification of Tongue Phenotypes'
+  authors:
+  - Ting Li
+  - Ling Zuo
+  - Pengyu Wang
+  - Liangfu Yang
+  - Zijia Liu
+  - Xu Wang
+  - Jingze Tan
+  - Yajun Yang
+  - Jiucun Wang
+  - Yong Zhou
+  - Li Jin
+  - Guangtao Zhai
+  - Jianxin Chen
+  - Qianqian Peng
+  - Guoqing Zhang
+  - Sijia Wang
+  first_author: Ting Li
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '5'
+  issue: '2'
+  pages: 109-122
+  date: 2025.03.26
+  access: public-reading
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-36677112
+  name: A Framework to Predict Gastric Cancer Based on Tongue Features and Deep Learning
+  type: resource
+  year: 2022
+  venue: Micromachines (Basel)
+  tags:
+  - tongue
+  - vision
+  summary_zh: 研究以舌象特征为输入，分析深度学习模型在研究数据中的预测表现。
+  links:
+    DOI: https://doi.org/10.3390/mi14010053
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36677112/
+    Europe PMC: https://europepmc.org/article/MED/36677112
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9865689/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用深度学习研究舌象与胃癌的关系
+  doi: 10.3390/mi14010053
+  pmid: '36677112'
+  paper_title: A Framework to Predict Gastric Cancer Based on Tongue Features and Deep Learning
+  authors:
+  - Xiaolong Zhu
+  - Yuhang Ma
+  - Dong Guo
+  - Jiuzhang Men
+  - Chenyang Xue
+  - Xiyuan Cao
+  - Zhidong Zhang
+  first_author: Xiaolong Zhu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '14'
+  issue: '1'
+  article_number: '53'
+  date: 2022.12.25
+  access: public-reading
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-37035725
+  name: A two-stage segmentation of sublingual veins based on compact fully convolutional networks for Traditional Chinese Medicine images
+  type: resource
+  year: 2023
+  venue: Health Inf Sci Syst
+  tags:
+  - tongue
+  - vision
+  summary_zh: 研究用紧凑的全卷积网络分阶段提取舌下静脉区域。
+  links:
+    DOI: https://doi.org/10.1007/s13755-023-00214-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37035725/
+    Europe PMC: https://europepmc.org/article/MED/37035725
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10079802/
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  title_zh: 用两个阶段分割舌下静脉
+  doi: 10.1007/s13755-023-00214-1
+  pmid: '37035725'
+  paper_title: A two-stage segmentation of sublingual veins based on compact fully convolutional networks for Traditional Chinese Medicine images
+  authors:
+  - Hua Xu
+  - Xiaofei Chen
+  - Peng Qian
+  - Fufeng Li
+  first_author: Hua Xu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '11'
+  issue: '1'
+  article_number: '19'
+  date: 2023.04.06
+  access: public-reading
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-edksanet
+  name: 'EDKSANet: An Efficient Dual-Kernel Split Attention Neural Network for the Classification of Tibetan Medicinal Materials'
+  type: resource
+  year: 2023
+  venue: Electronics
+  tags:
+  - vision
+  - herbal
+  summary_zh: 作者用双卷积核和注意力机制识别藏药材。研究使用自行整理的 300 种药材图像，论文声明发表时未公开该图像集。
+  links:
+    期刊: https://www.mdpi.com/2079-9292/12/20/4330
+    同题预印本: https://doi.org/10.21203/rs.3.rs-3138650/v1
+    DOI: https://doi.org/10.3390/electronics12204330
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  access: public-reading
+  license_note: The article is CC BY 4.0. The image collection was not made public at publication.
+  title_zh: EDKSANet 如何区分外观相似的藏药材
+  paper_title: 'EDKSANet: An Efficient Dual-Kernel Split Attention Neural Network for the Classification of Tibetan Medicinal Materials'
+  authors:
+  - Jindong Qi
+  - Bianba Wangdui
+  - Jun Jiang
+  - Jie Yang
+  - Yanxia Zhou
+  first_author: Jindong Qi
+  doi: 10.3390/electronics12204330
+  year_basis: 正式出版题录年
+  volume: '12'
+  issue: '20'
+  date: 2023.10.19
+  preprint_history:
+  - id: 10.21203/rs.3.rs-3138650/v1
+    date: '2023-07-14'
+    title: 'EDKSANet: An Efficient Dual-Kernel Split Attention Neural Network for the classification of Tibetan medicinal materials'
+    authors:
+    - Jindong Qi
+    - Bianba Wangdui
+    - Jun Jiang
+    - Jie Yang
+    - Yanxia Zhou
+    source: https://doi.org/10.21203/rs.3.rs-3138650/v1
+    match: Same title and author order. Crossref does not explicitly link the two versions.
+- id: paper-tonguesam
+  name: 'TongueSAM: An Universal Tongue Segmentation Model Based on SAM with Zero-Shot'
+  type: resource
+  year: 2023
+  venue: IEEE BIBM 2023
+  tags:
+  - vision
+  - tongue
+  summary_zh: 项目将自动提示模块接入 SAM，研究在新图像上的舌体分割。会议论文的第二作者是 Qingfeng Wu，同题预印本第 3 版列 Qunsheng Ruan。引用时请按所用版本核对。
+  links:
+    预印本: https://arxiv.org/abs/2308.06444v3
+    代码: https://github.com/cshan-github/TongueSAM
+    DOI: https://doi.org/10.1109/bibm58861.2023.10385570
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  access: public-reading
+  license_note: The preprint is readable. Separate terms apply to conference proceedings, code, weights and images.
+  title_zh: TongueSAM 怎样自动分割舌像
+  paper_title: 'TongueSAM: An Universal Tongue Segmentation Model Based on SAM with Zero-Shot'
+  authors:
+  - Shan Cao
+  - Qingfeng Wu
+  - Linjian Ma
+  first_author: Shan Cao
+  doi: 10.1109/bibm58861.2023.10385570
+  year_basis: 正式出版题录年
+  pages: 4520-4526
+  date: 2023.12.05
+  preprint_history:
+  - id: 2308.06444v3
+    date: '2023-12-06'
+    title: 'TongueSAM: An Universal Tongue Segmentation Model Based on SAM with Zero-Shot'
+    authors:
+    - Shan Cao
+    - Qunsheng Ruan
+    - Linjian Ma
+    source: https://arxiv.org/abs/2308.06444v3
+    match: Same title, different second author. Keep the two bylines separate.
+- id: paper-tongue-litesam
+  name: 'Tongue-LiteSAM: A Lightweight Model for Tongue Image Segmentation With Zero-Shot'
+  type: resource
+  year: 2025
+  venue: IEEE Access
+  tags:
+  - vision
+  - tongue
+  summary_zh: 研究以轻量化和零样本舌像分割为主题。期刊参考文献列出 TongueSAM 会议论文，复核时需区分两项工作。
+  links:
+    DOI: https://doi.org/10.1109/access.2025.3528658
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  access: bibliographic
+  license_note: Check the publisher and any separate software or data licences.
+  title_zh: Tongue-LiteSAM 的轻量舌像分割研究
+  paper_title: 'Tongue-LiteSAM: A Lightweight Model for Tongue Image Segmentation With Zero-Shot'
+  authors:
+  - Daiqing Tan
+  - Hao Zang
+  - Xinyue Zhang
+  - Han Gao
+  - Ji Wang
+  - Zaijian Wang
+  - Xing Zhai
+  - Huixia Li
+  - Yan Tang
+  - Aiqing Han
+  first_author: Daiqing Tan
+  doi: 10.1109/access.2025.3528658
+  year_basis: 正式出版题录年
+  volume: '13'
+  pages: 11689-11703
+- id: tool-guanxue-atlas
+  name: GuanXue interactive 3D acupoint atlas
+  type: resource
+  year: 2026
+  venue: GitHub
+  tags:
+  - tool
+  - acupuncture
+  summary_zh: 项目将经络目录、三维标记和网页组件分开。开发者可以只查结构化条目，也可以嵌入交互图谱。目录总数和已有三维位置的条目数不同。
+  links:
+    代码: https://github.com/aicuc/3d-acupoint-atlas
+    版本目录: https://github.com/aicuc/3d-acupoint-atlas/tree/5e032205a475ceebee4db65741599289f9e04597
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  access: public-files
+  license_note: The repository lists MIT. Confirm third-party asset terms separately.
+  source_revision: 5e032205a475ceebee4db65741599289f9e04597
+  title_zh: 观穴 · 三维经络图谱与网页组件
+- id: ds-dchchang-acupoint
+  name: 体表穴位图像与检测框样例
+  type: dataset
+  year: 2026
+  venue: GitHub
+  tags:
+  - vision
+  - acupuncture
+  summary_zh: 作者报告完整资料含 83,076 张图像和 563,757 个标注框。本次在样例目录核到 20 张 JPG 文件。其余图像须联系发布者，未经授权禁止商业使用。
+  links:
+    样例目录: https://github.com/dchchang/Acupoint
+    版本目录: https://github.com/dchchang/Acupoint/tree/b6c8da7b9808a19ccaff67cb86945f75c176bcb6
+    许可: https://github.com/dchchang/Acupoint/blob/b6c8da7b9808a19ccaff67cb86945f75c176bcb6/LICENSE
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  access: sample-only
+  section: 公开资料整理
+  source_revision: b6c8da7b9808a19ccaff67cb86945f75c176bcb6
+  license_note: The repository reserves copyright and prohibits commercial use without authorisation. Full collection by request.
+- id: ds-tongueset3
+  name: TongueSet3 舌像分割标注
+  type: dataset
+  year: 2023
+  venue: GitHub
+  tags:
+  - vision
+  - tongue
+  summary_zh: TongueSAM 作者说明从外部来源挑选 1,000 张图像，用 Labelme 手工标注。代码仓库给出获取说明。第一组资料因隐私原因未发布。
+  links:
+    发布说明: https://github.com/cshan-github/TongueSAM
+    论文: https://arxiv.org/abs/2308.06444v3
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  access: check-provider
+  section: 公开资料整理
+  license_note: Only the project description was reviewed. Image and annotation rights have not been established.
+- id: hf-tom-tongue
+  name: TOM 舌像分割权重与桌面程序
+  type: model_hf
+  year: 2026
+  venue: Hugging Face
+  tags:
+  - model
+  - tongue
+  - vision
+  summary_zh: 目录列出单独的 TOM_S.pth 权重和 Windows、macOS 安装文件。权重约 48.5 MB，安装包不是额外的模型。
+  links:
+    模型: https://huggingface.co/orangeshushu/TOM
+    版本目录: https://huggingface.co/orangeshushu/TOM/tree/9d6d43fa5c65a138bd0e2d2aa41b411be0d3a3ee
+    项目: https://github.com/orangeshushu/TOM-Tongue-Segmentation-Model
+    论文: https://doi.org/10.1016/j.eswa.2026.131499
+  status: published
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  access: public-files
+  section: Hugging Face 开源模型（精选）
+  orgs:
+  - Digital Biology Laboratory, University of Missouri
+  license_note: The model card lists MIT. Check licensing separately for training data and application components.
+  source_revision: 9d6d43fa5c65a138bd0e2d2aa41b411be0d3a3ee
+  date: 2026.05.27
+  year_basis: 模型目录修订日期
+  reported_bytes: 48488984
+  hf_releases:
+  - repo: orangeshushu/TOM
+    revision: 9d6d43fa5c65a138bd0e2d2aa41b411be0d3a3ee
+    checked_at: '2026-12-27'
+    gated: false
+    declared_license: mit
+    listing: weights
+    weight_files: 1
