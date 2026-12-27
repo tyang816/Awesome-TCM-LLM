@@ -953,7 +953,7 @@ njucm-rag-qa:
   orgs_en:
   - Nanjing University of Chinese Medicine
 gpt4-tcm-postgrad:
-  summary_en: GPT-4 vs mainstream Chinese LLMs on a TCM postgraduate examination dataset (preprint).
+  summary_en: This preprint compares GPT-4 and Chinese models on postgraduate TCM exam questions. It reports subject scores and evaluates reasoning and the use of internal and external information.
 rag-tcm-confidence:
   summary_en: Implementing retrieval-augmented generation to build LLM confidence in TCM (preprint).
 fcst-kg-llm-qa:
@@ -2124,7 +2124,7 @@ ds-zhao-hanqing:
   name_en: Zhao Hanqing outpatient prescription records (2025)
   summary_en: 'De-identified 2025 internal-medicine outpatient prescriptions from Zhao Hanqing: 122 patients, 335 prescriptions, and 5,951 herb rows with gram doses. 75 are initial visits and 260 are follow-ups. Routes: 315 oral decoctions, 8 oral dissolved, 8 external washes, and 4 external uses. Dosing is twice daily in 333 prescriptions and three times daily in 2. Herb-name rows containing processing marks, which can overlap: stir-fried 412, honey-fried 341, bran 289, vinegar 164, ginger 154, wine 89, calcined 67, prepared 63, and processed Pinellia (Fa Ban Xia) 99. CC BY 4.0. The repository describes the clinic as Beijing Heniantang Hospital.'
 ds-tcmcpd:
-  summary_en: 'Structured case-derived tables: 4,895 patients, 12,900 visits, 703 herbs, 11,879 visit–syndrome links, and 63,192 visit–herb rows. Dose units are mostly grams (61,386), plus 1,067 qian, 364 pieces, 240 tablets, 69 liang, 64 fen, and 2 millilitres. Rows also link symptoms, ingredients, and targets, with Neo4j files. Full copyrighted case texts are not redistributed. The describing manuscript is a Research Square preprint.'
+  summary_en: The released tables contain 4,895 patients, 12,900 visits and 703 herbs. The preprint reports 5,172 patients and 499 herbs. The deposit includes 11,879 visit–pattern links, 63,192 visit–herb rows and Neo4j files. Cite the specific release.
 ds-acu-cpg:
   name_en: Acupuncture and moxibustion clinical practice guideline dataset
   summary_en: Acu-CPGs organises recommendations from acupuncture guidelines in Chinese and English tables. The paper cites V1.0.0. The current archive is v1.0.1. Check the original guideline for context.
@@ -6703,7 +6703,7 @@ hf-chenhaodev-tcm-constitution-8b:
   summary_en: This LoRA covers constitution classification and basic theory and requires Qwen3-8B. Check the source materials separately.
 ds-mlec-qa-tcm-answer-audit:
   name_en: MLEC-QA TCM answer audit
-  summary_en: An independent audit of 3,087 questions separates disputed and quarantined entries. The annotations are unofficial.
+  summary_en: An independent audit reports agreement on 2,875 of 3,087 TCM test items, 208 disputes and four items put aside. The disputes have not been adjudicated by specialists.
 ds-open-crc-tcm:
   name_en: Open-CRC-TCM multimodal research collection
   summary_en: A colorectal cancer research collection with separate configurations for cases, dialogue, reference retrieval, questions and graphs. Terms vary by component.
@@ -10976,3 +10976,153 @@ ds-tongueset3:
 hf-tom-tongue:
   name_en: TOM tongue segmentation checkpoint and desktop releases
   summary_en: The listing includes a 48.5 MB TOM_S.pth checkpoint and separate Windows and macOS applications. The installers are not additional models.
+paper-pmid-42875245:
+  name_en: '[Comparison of generative artificial intelligence and physicians in differential diagnosis and treatment planning based on initial hospital medical records]'
+  summary_en: Experts scored differential diagnoses and plans from clinicians and generative AI for the same 96 inpatient records in separate Chinese and Western medicine groups.
+paper-pmid-41004131:
+  name_en: TCM-navigator, a deep learning-based workflow for generation and evaluation of traditional Chinese medicine-like compounds for drug development
+  summary_en: TCM-navigator separates molecule generation, structural quality checks and physics-based assessment of computational candidates.
+paper-pmid-38462291:
+  name_en: 'A novel intelligent model for visualized inference of medical diagnosis: A case of TCM'
+  summary_en: A directed graph traces the reasoning behind classification across four related patterns of yin deficiency.
+paper-pmid-38584602:
+  name_en: AI-assisted literature exploration of innovative Chinese medicine formulas
+  summary_en: The authors compare combinations found in historical texts with evidence retrieved from modern literature. A correction followed in 2026.
+paper-pmid-34880918:
+  name_en: Traditional Chinese Medicine Text Similarity Calculation Model Based on the Bidirectional Temporal Siamese Network
+  summary_en: An ERNIE character encoder and bidirectional sequence model compare short texts while reducing dependence on Chinese word segmentation.
+paper-pmid-39851398:
+  name_en: ViT-Based Face Diagnosis Images Analysis for Schizophrenia Detection
+  summary_en: A study of 921 facial images examines a vision transformer for schizophrenia classification and maps the contributions of facial regions.
+paper-pmid-40308737:
+  name_en: 'TCM Academy-Online Platform for Acupuncture and Traditional Chinese Medicine Education: Advancing Global Standards'
+  summary_en: A report on TCM Academy describes international teaching and the organization of more than 1,200 hours of online acupuncture and Chinese medicine content.
+paper-pmid-40031344:
+  name_en: 'NFFGRAM: Nonlinear Multi-Feature Fusion and Gated Recurrent Self-Attention Mechanism for Traditional Chinese Medicine Formula Recommendation'
+  summary_en: NFFGRAM combines bipartite graph features with a gated network to rank herbs from sparse symptom associations.
+paper-pmid-37143043:
+  name_en: 'SIAP: an intelligent algorithm for multiple prescription pattern recognition based on weighted similarity distances'
+  summary_en: SIAP uses 376 reference formulas and searches for constituent formula patterns in 1,438 clinical prescriptions.
+paper-pmid-31813485:
+  name_en: A novel Chinese herbal medicine clustering algorithm via artificial bee colony optimization
+  summary_en: An artificial bee colony search and density peaks are used to group herbs and are compared with several clustering baselines.
+paper-pmid-42239005:
+  name_en: 'Public perceptions and engagement with Traditional Chinese Medicine on Japanese social media (2010-2025): a text mining approach'
+  summary_en: Japanese posts from 2010 to 2025 are examined with BERTopic, sentiment analysis and co-occurrence networks to study TCM discourse and engagement.
+paper-pmid-41015814:
+  name_en: Study on subtyping and Traditional Chinese Medicine treatment of depression based on machine learning and text mining
+  summary_en: The study organized 3,522 clinical publications into symptom and herb tables and explored clusters of depression-related descriptions.
+paper-pmid-35299894:
+  name_en: Leveraging a Joint learning Model to Extract Mixture Symptom Mentions from Traditional Chinese Medicine Clinical Notes
+  summary_en: A joint model recovers overlapping relations when multiple symptom mentions share modifiers or body sites.
+paper-pmid-37854059:
+  name_en: A syndrome differentiation model of TCM based on multi-label deep forest using biomedical text mining
+  summary_en: A multilabel deep forest combines text mining with feature selection so that a record can receive several pattern labels.
+paper-pmid-36837398:
+  name_en: Using Text Mining and Data Visualization Approaches for Investigating Mental Illness from the Perspective of Traditional Chinese Medicine
+  summary_en: The authors combine language processing and visualization to organize terms concerning mental health in classical Chinese medicine into an ontology.
+paper-pmid-37545275:
+  name_en: Out-of-set association analysis of lung cancer drugs and symptoms based on clinical case data mining
+  summary_en: The authors use MedCase to study drug and symptom combinations in lung cancer records and look for associations beyond frequent sets.
+paper-pmid-37829020:
+  name_en: 'TCMBank: bridges between the largest herbal medicines, chemical ingredients, target proteins, and associated diseases with intelligence text mining'
+  summary_en: This Chemical Science paper describes TCMBank and reports 9,192 herbs, 61,966 distinct ingredients, 15,179 targets and 32,529 diseases.
+paper-pmid-32419824:
+  name_en: 'Chinese Herbal Medicines for Rheumatoid Arthritis: Text-Mining the Classical Literature for Potentially Effective Natural Products'
+  summary_en: A search of historical texts screened 3,174 citations after deduplication and retained 548 relevant passages for analysis.
+paper-pmid-34325669:
+  name_en: Mining a stroke knowledge graph from literature
+  summary_en: StrokeKG links mentions of herbs, genes, symptoms and other entities across stroke literature, with roughly 46,000 nodes and 157,000 edges.
+paper-pmid-25389563:
+  name_en: 'The systematic assessment of traditional evidence from the premodern Chinese medical literature: a text-mining approach'
+  summary_en: After surveying 14 collections and related sources, the authors develop a retrieval and screening procedure for two of them.
+paper-pmid-26980517:
+  name_en: 'HerDing: herb recommendation system to treat diseases using genes and chemicals'
+  summary_en: HerDing combines public databases and literature for searches by gene list, disease, chemical name or herb name.
+paper-pmid-22308673:
+  name_en: '[Symptom-based traditional Chinese medicine slices relationship network and its network pharmacology study]'
+  summary_en: A network study derives links between prepared herbal materials and symptoms from part one of the 2010 Chinese Pharmacopoeia.
+paper-pmid-21696640:
+  name_en: 'Discrete derivative: a data slicing algorithm for exploration of sharing biological networks between rheumatoid arthritis and coronary heart disease'
+  summary_en: A discrete-derivative approach compares literature on rheumatoid arthritis and coronary heart disease for shared networks.
+surv-pmid-23433049:
+  name_en: 'Chinese herbs for memory disorders: a review and systematic analysis of classical herbal literature'
+  summary_en: This review traces 731 citations across 127 texts and compares terminology and herb mentions concerning memory disorders over time.
+paper-pmid-17804209:
+  name_en: Integrative mining of traditional Chinese medicine literature and MEDLINE for functional gene networks
+  summary_en: MeDisco/3S uses disease terms to link syndrome information from Chinese medicine texts to gene information in MEDLINE.
+surv-pmid-40995027:
+  name_en: 'Artificial intelligence in traditional medicine: evidence, barriers, and a research roadmap for personalized care'
+  summary_en: A narrative review of research from 2017 through August 2025 compares digitization, telemedicine and herbal research across Chinese, Thai and Ayurvedic medicine.
+paper-pmid-39176546:
+  name_en: 'Factors Influencing Facial Paralysis Recovery: A Retrospective Cohort Study Using Electronic Medical Records'
+  summary_en: Researchers used Korean medicine hospital records from 2018–2022 to examine time to improvement in 1,049 people with facial palsy.
+paper-pmid-23449178:
+  name_en: 'Use of acupuncture for pain management in an academic Korean medicine hospital: a retrospective review of electronic medical records'
+  summary_en: A review at Pusan National University Korean Medicine Hospital describes acupuncture use among 2,167 patients with pain from March 2010 to February 2012.
+paper-pmid-42292209:
+  name_en: Integrative analysis links traditional Chinese medicine syndrome differentiation to multi-dimensional skin phenotypes and predicts therapeutic response in photographs
+  summary_en: The study pairs clinician-assigned patterns with facial imaging features and explores prediction. A July 2026 correction revises device and study details.
+paper-pmid-42401943:
+  name_en: 'Development and validation of a clinical prediction model for acupuncture response in community-dwelling patients with chronic low back pain: a retrospective cohort study'
+  summary_en: A single-center retrospective study used 350 of 500 records for model development and 150 for internal validation, with SHAP for interpretation.
+paper-pmid-31765572:
+  name_en: Multisolvent Similarity Measure of Chinese Herbal Medicine Ingredients for Cold-Hot Nature Identification
+  summary_en: The study combines similarities across ultraviolet spectra obtained with four solvents to classify the traditional cold and hot properties of herbs.
+paper-pmid-36204146:
+  name_en: Cold-hot nature identification of Chinese herbal medicines based on the similarity of HPLC fingerprints
+  summary_en: The authors learn distances between high-performance liquid chromatography fingerprints to classify traditional cold and hot labels.
+paper-pmid-35479454:
+  name_en: Cold-hot nature identification based on GC similarity analysis of Chinese herbal medicine ingredients
+  summary_en: A gas chromatography study compares volatile oil fingerprints and asks whether similar profiles share traditional cold or hot labels.
+paper-pmid-41768052:
+  name_en: Fine-grained few-shot class-incremental identification of medicinal plants via frequency-aware contrastive learning
+  summary_en: A frequency-aware contrastive approach investigates learning new medicinal plant classes from few examples while retaining earlier classes.
+paper-pmid-38822406:
+  name_en: Rapid identification of medicinal plants via visual feature-based deep learning
+  summary_en: The study uses random local crops to address imbalanced medicinal plant images and compares deep visual classifiers.
+paper-pmid-22719781:
+  name_en: Application of multilabel learning using the relevant feature for each label in chronic gastritis syndrome diagnosis
+  summary_en: A study of 919 patients with chronic gastritis evaluates symptom selection for predicting multiple concurrent patterns from standardized assessments.
+paper-pmid-24734118:
+  name_en: Deep learning based syndrome diagnosis of chronic gastritis
+  summary_en: The authors combine deep learning with multilabel classification to model nonlinear symptom relationships in chronic gastritis.
+paper-mlec-qa-2021:
+  name_en: 'MLEC-QA: A Chinese Multi-Choice Biomedical Question Answering Dataset'
+  summary_en: The EMNLP 2021 paper describes 136,236 questions across five medical fields. Chinese medicine and integrated medicine each have separate training, development and test files.
+paper-xonto-rag:
+  name_en: 'Medical Bilingualism: Cross-Ontology Graph Retrieval for Incommensurable Knowledge Bases'
+  summary_en: Xonto-RAG builds distinct graphs for Chinese and Western medicine and selects traceable paths across typed links between the two.
+paper-tcmphal:
+  name_en: 'TCMPHal: A Large-scale Dataset for Hallucination Detection in Traditional Chinese Medicine Pharmacy'
+  summary_en: The LREC 2026 study compares standard responses, supplied knowledge and search-augmented settings for hallucination detection in Chinese pharmacy.
+paper-smplify-m:
+  name_en: Efficient 3D Human Reconstruction and Dynamic Acupoint Mapping for Digital Traditional Chinese Medicine
+  summary_en: The preprint combines pose estimation and mesh refinement to map 361 points on 14 meridians onto a 3D body model.
+paper-tcmcpd:
+  name_en: 'TCMCPD: An Integrated TCM Case and Pharmacology Database'
+  summary_en: The preprint links visits, symptoms and patterns from six casebook volumes to herbs, ingredients and targets. It reports 5,172 patients, 12,900 records and 499 herbs.
+paper-aiad-syndrome:
+  name_en: 'AI-powered TCM Diagnosis: A Multi-Task Learning Approach for Syndrome Element Diagnosis and Syndrome Differentiation'
+  summary_en: AIAD learns pattern elements and pattern labels together. The preprint reports 6,226 records for development and testing and another 1,057 for evaluation.
+paper-gout-clusters:
+  name_en: 'Data Mining of Public Databases to Identify TCM Syndrome Patterns in Gout: A Retrospective Study'
+  summary_en: The preprint examines clustering and pattern prediction using 41 binary symptom variables from 295 cases gathered from CNKI and a historical case platform.
+paper-back-keypoints-tian:
+  name_en: A method for detecting key points of back acupoints based on deep learning
+  summary_en: The paper examines keypoint detection in back images. Its preprint describes MobileNetV2 feature extraction and multiscale fusion using HRNet.
+paper-pcos-phlegm-ml:
+  name_en: Identification of Differential Serum Metabolic Biomarkers in Polycystic Ovary Syndrome with Phlegm-Dampness Syndrome Based on Metabolomics and Machine Learning
+  summary_en: The preprint compares serum metabolic profiles in 90 women across two polycystic ovary syndrome groups and a healthy control group of 30 each.
+ds-mlec-qa:
+  name_en: MLEC-QA · TCM and integrated medicine subsets
+  summary_en: The original project uses TCM for Chinese medicine and CWM for integrated medicine. Each field has train, development and test files.
+ds-mlec-qa-test-export:
+  name_en: MLEC-QA · third-party test export
+  summary_en: The uploader reports 13,624 examples in a single test file. Counts by field and item-level alignment with the original release remain unverified.
+ds-stroke-graph-yang:
+  name_en: StrokeKG · entities and relations
+  summary_en: The repository separates entities, relations, keywords, mention offsets, extraction code and a graph viewer for the StrokeKG study.
+tool-smplify-m:
+  name_en: SMPLify-M · 3D acupoint mapping tools
+  summary_en: The repository lists inference scripts and a mapping from acupoints to mesh vertices. The v1.0.2 archive requires separately configured body models.

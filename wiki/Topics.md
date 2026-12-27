@@ -239,7 +239,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（147）
+## 针灸 · Acupuncture（152）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -256,6 +256,7 @@
 | 2026 | 数据 | TCMAcuEval 针灸与中医多题型评测 | [来源](<https://doi.org/10.6084/m9.figshare.32616153.v3>) |
 | 2026 | 数据 | 英国针灸师培训需求调查 | [论文](<https://doi.org/10.1016/j.eujim.2026.102670>) · [DOI](<https://doi.org/10.5258/soton/d3948>) · [原站](<https://eprints.soton.ac.uk/511722/>) |
 | 2026 | 工具 | Meridian Bridge 离线穴位检索工具 | [DOI](<https://doi.org/10.5281/zenodo.24554027>) |
+| 2026 | 研究 | 怎样用多尺度图像特征定位背部穴位 | [DOI](<https://doi.org/10.1007/s00530-026-02270-5>) |
 | 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
 | 2026 | 研究 | MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards | [论文](<https://arxiv.org/abs/2603.23445>) |
 | 2026 | 研究 | 耳穴定位模型如何与人工标注比较 | [DOI](<https://doi.org/10.1016/j.imr.2025.101226>) |
@@ -266,6 +267,7 @@
 | 2026 | 研究 | 重用综述数据时哪些试验可以进入网络分析 | [DOI](<https://doi.org/10.1155/prm/5799642>) |
 | 2026 | 研究 | CME-AQA 怎样从两个视角评估针灸与推拿训练？ | [DOI](<https://doi.org/10.1109/tnsre.2026.3705649>) · [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) |
 | 2026 | 研究 | 利用面部关键点研究穴位图像定位 | [DOI](<https://doi.org/10.19852/j.cnki.jtcm.2026.03.013>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/42365420/>) |
+| 2026 | 研究 | 慢性腰痛针灸反应预测模型如何验证 | [DOI](<https://doi.org/10.1186/s12913-026-15077-x>) |
 | 2026 | 研究 | 情绪相关针灸研究如何引入人工智能 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250804-k0004>) |
 | 2026 | 研究 | PainEaseVR 虚拟训练怎样评价学习表现 | [DOI](<https://doi.org/10.3389/fpubh.2026.1922688>) |
 | 2026 | 研究 | 手部穴位定位如何减少对体表标记的依赖 | [DOI](<https://doi.org/10.3390/s26175552>) |
@@ -276,6 +278,7 @@
 | 2026 | 综述 | From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture | [DOI](<https://doi.org/10.13703/j.0255-2930.20250825-k0003>) |
 | 2026 | 研究 | 怎样把韩医指南中的共同推荐画成网络 | [DOI](<https://doi.org/10.1177/19336586261496162>) |
 | 2026 | 研究 | 背部穴位定位的视觉投影系统如何验证 | [DOI](<https://doi.org/10.1177/09287329261515559>) |
+| 2026 | 研究 | SMPLify-M 如何把穴位映射到运动人体模型 | [DOI](<https://doi.org/10.21203/rs.3.rs-9518260/v1>) |
 | 2026 | 研究 | Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine） | [DOI](<https://doi.org/10.1186/s13020-026-01482-1>) |
 | 2026 | 综述 | 深度学习用于针灸研究的系统综述 | [DOI](<https://doi.org/10.1016/j.artmed.2025.103300>) |
 | 2026 | 综述 | 智能针灸机器人还面临哪些技术问题 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250115-k0004>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/41741999/>) |
@@ -285,6 +288,7 @@
 | 2026 | 综述 | 人工智能如何参与针灸基础研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250131-k0002>) |
 | 2026 | 综述 | 能否用时空网络描述经络研究中的位置与反应 | [DOI](<https://doi.org/10.1016/j.joim.2026.08.004>) |
 | 2026 | 工具 | 观穴 · 三维经络图谱与网页组件 | [代码](<https://github.com/aicuc/3d-acupoint-atlas>) |
+| 2026 | 工具 | SMPLify-M 三维人体重建与穴位映射工具 | [来源](<https://github.com/wwwwwangg/smplify-m-new>) |
 | 2025 | 数据 | AcuGRL 穴位与疾病表型关系图 | [DOI](<https://doi.org/10.21227/k31k-0335>) · [原站](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) |
 | 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | 数据 | 足部穴位标记数据 | [DOI](<https://doi.org/10.57760/sciencedb.23717>) · [原站](<https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c>) |
@@ -383,6 +387,7 @@
 | 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
 | 2014 | 研究 | 模拟针刺研究怎样分开感受和预期 | [DOI](<https://doi.org/10.1371/journal.pone.0104582>) |
 | 2014 | 研究 | 《东医宝鉴》里哪些穴位常与某类证候同现 | [DOI](<https://doi.org/10.1155/2014/329563>) |
+| 2013 | 研究 | 韩国大学医院针灸门诊和住院记录怎样统计 | [DOI](<https://doi.org/10.1136/acupmed-2012-010257>) |
 | 2013 | 研究 | 怎样识别腰痛研究中的常见配穴 | [DOI](<https://doi.org/10.1155/2013/402180>) |
 | 2013 | 研究 | 虚拟人体中的力反馈怎样验证 | [来源](<https://pubmed.ncbi.nlm.nih.gov/24377234/>) |
 | 2007 | 研究 | 三维虚拟针灸系统中的力反馈初探 | [来源](<https://pubmed.ncbi.nlm.nih.gov/17432116/>) |
@@ -393,7 +398,7 @@
 
 <a name="catalog-topic-5"></a>
 
-## 安全评价 · Safety（59）
+## 安全评价 · Safety（60）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -411,6 +416,7 @@
 | 2026 | 研究 | 七个大模型怎样回答围产期用药咨询中的中药问题 | [DOI](<https://doi.org/10.1007/s11096-026-02138-8>) |
 | 2026 | 研究 | HerbPairIAM 如何给复方成分排出优先核查顺序 | [DOI](<https://doi.org/10.1021/acs.jcim.6c01464>) |
 | 2026 | 研究 | 韩医师怎样使用大模型，又遇到过哪些错误回答 | [DOI](<https://doi.org/10.1016/j.ctim.2026.103510>) |
+| 2026 | 研究 | TCMPHal 怎样评测中药问答中的幻觉 | [论文](<https://aclanthology.org/2026.lrec-1.552/>) · [DOI](<https://doi.org/10.63317/2889b9sdvrsm>) |
 | 2026 | 研究 | 灵医多智能体协作研究原型 | [代码](<https://github.com/gstaryu/LingYi>) |
 | 2026 | 综述 | 针灸安全管理中的 AI 研究综述 | [DOI](<https://doi.org/10.3389/fmed.2026.1959255>) |
 | 2026 | 综述 | 面向临床的中西药联用安全性数智评价 | [DOI](<https://doi.org/10.1360/csb-2026-0084>) |

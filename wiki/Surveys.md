@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 234 篇，按年份排列。
+共 236 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -150,7 +150,7 @@
 <a name="catalog-year-2025"></a>
 
 <details>
-<summary>2025 · 40</summary>
+<summary>2025 · 41</summary>
 
 - [*Chinese Journal of Natural Medicines*] **Yan等：Artificial intelligence in traditional Chinese medicine: from systems biological mechanism discovery, real-world clinical evidence inference to personalized clinical decision support** Dengying Yan、Qiguang Zheng等在《中国天然药物》（Chinese Journal of Natural Medicines）2025年第23卷第11期（1342—1357页）发表的综述，通讯作者包括王文佳、刘保延和周雪忠。 [北京交通大学，湖北省中医院，天津天士力数智中药科技有限公司，河南中医药大学第一附属医院，中国中医科学院广安门医院，中国中医科学院] [[DOI](https://doi.org/10.1016/S1875-5364(25)60983-6)] [[论文](https://journal.hep.com.cn/cjnm/EN/10.1016/S1875-5364(25)60983-6)]
 - [*Chin Med*] **从舌面到舌下静脉的图像分析综述** 综述梳理舌面和舌下静脉图像在筛查研究中的用途。阅读时先区分拍摄部位，再看模型学习的是哪种特征。 [[DOI](https://doi.org/10.1186/s13020-025-01242-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41267018/)] [[Europe PMC](https://europepmc.org/article/MED/41267018)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636213/)]
@@ -158,6 +158,7 @@
 - [*Chin Med*] **中医古籍知识图谱与多智能体研究综述** 综述讨论古籍异名、术语统一和知识图谱构建，也介绍如何结合检索和多个智能体来查找原文、解释歧义。文中给出的是研究方向。 [北京大学] [[DOI](https://doi.org/10.1186/s13020-025-01226-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41057976/)] [[Europe PMC](https://europepmc.org/article/MED/41057976)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12502320/)]
 - [*Zhongguo Zhong Yao Za Zhi*] **中药新药研究怎样整理既往用药经验** 综述梳理了从文献、病历和既往用药记录提取信息的方法，也讨论了舌像、脉象和文字资料如何配合，用于描述证候和评价研究证据。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20250708.601)] [[Europe PMC](https://europepmc.org/article/MED/41508193)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41508193/)]
 - [*Pharmacological Research*] **Meng et al. 2025: 大模型+虚拟细胞助力中医变革** 综述以中风研究为例，讨论大模型如何整理中药资料、虚拟细胞如何用于提出研究假设，并梳理两类方法各自的限制。 [Northeastern University，Shenyang Medical College] [[DOI](https://doi.org/10.1016/j.phrs.2025.107953)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40953761/)] [[Europe PMC](https://europepmc.org/article/MED/40953761)]
+- [*Front Artif Intell*] **中医、泰医与阿育吠陀的 AI 研究怎样比较** 叙述性综述覆盖 2017 年至 2025 年 8 月的应用研究，讨论资料数字化、远程医疗及草药研究的共同障碍。 [[DOI](https://doi.org/10.3389/frai.2025.1659338)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40995027/)] [[Europe PMC](https://europepmc.org/article/MED/40995027)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12455356/)]
 - [*Frontiers in Medicine*] **Hou et al. 2025: Artificial intelligence in acupuncture: bridging traditional knowledge and precision integrative medicine** 辽宁中医药大学针灸推拿学院侯国梁、董宝强、于本祥、戴建宇、林星星、程泽忠在 Frontiers in Medicine 发表综述，整理人工智能用于针灸疗效预测及相关技术的进展，覆盖深度学习、元分析建模、自然语言处理、计算机视觉和神经影像分析等，并举卷积神经网络用于舌象分类与证型识别、基于 Transformer 的模型从经典文献中自动抽取临床知识等例子。 [Liaoning University of Traditional Chinese Medicine] [[论文](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1633416/full)] [[PDF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1633416/pdf)] [[DOI](https://doi.org/10.3389/fmed.2025.1633416)]
 - [*Front Public Health*] **大模型能否帮助医患沟通中西医方案** 这篇综述关注医患共同决策。作者指出模型理解中医知识和家庭参与方式仍有困难，提出用知识图谱连接中西医资料，便于解释不同选择。 [[DOI](https://doi.org/10.3389/fpubh.2025.1605212)] [[Europe PMC](https://europepmc.org/article/MED/40709042)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40709042/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12287014/)]
 - [*Basic Clin Pharmacol Toxicol*] **中医药研究和产业中的人工智能应用** 综述涉及中药质量、研究数据分析及产业化等环节。适合从任务入手查找质控和研究工具，再回到具体研究核查数据。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40491254/)] [[DOI](https://doi.org/10.1111/bcpt.70066)] [[Europe PMC](https://europepmc.org/article/MED/40491254)]
@@ -330,11 +331,12 @@
 <a name="catalog-year-2013"></a>
 
 <details>
-<summary>2013 · 4</summary>
+<summary>2013 · 5</summary>
 
 - [*BMC Complementary and Alternative Medicine*] **The quest for modernisation of traditional Chinese medicine** Qihe Xu、Rudolf Bauer、Bruce M. Hendry、Tai‐Ping Fan、Zhongzhen Zhao、Pierre Duez等 等于 2013.06.13 发表在 BMC Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“The quest for modernisa… [King's College London，University of Graz，University of Cambridge，Hong Kong Baptist University，Université libre de Bruxelles] [[DOI](https://doi.org/10.1186/1472-6882-13-132)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23763836/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3689083/)] [[PDF](https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132)]
 - [*J Acupunct Meridian Stud*] **当代中医脉诊体系的由来与概念** 文章回顾一种脉诊体系的形成过程及其术语，适合核对概念来源。该文没有提供分类模型的验证数据。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24139459/)] [[DOI](https://doi.org/10.1016/j.jams.2013.04.002)] [[Europe PMC](https://europepmc.org/article/MED/24139459)]
 - [*Chinese Journal of Natural Medicines*] **Traditional Chinese medicine network pharmacology: theory, methodology and application** 李梢和 Bo Zhang 用清络饮、六味地黄丸等例子介绍网络药理学。先看如何从处方中找常见配伍，再看怎样把成分、靶点和疾病联系起来，提出可供验证的解释。 [Tsinghua University] [[DOI](https://doi.org/10.1016/s1875-5364(13)60037-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23787177/)]
+- [*J Acupunct Meridian Stud*] **古代医籍如何记载记忆障碍** 这篇综述从医籍汇编检索出 127 部著作的 731 条相关引文，比较不同时期的用词和药物记载。 [[DOI](https://doi.org/10.1016/j.jams.2012.11.009)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23433049/)] [[Europe PMC](https://europepmc.org/article/MED/23433049)]
 - [*Briefings in Bioinformatics*] **Gu & Chen 2013: 生物信息学遇见中医** 回看大模型出现前，生物信息学怎样参与中医药研究。适合从组学和文本挖掘的早期工作追溯方法来源。文章 2013 年上线，收入 2014 年第 15 卷第 6 期。 [浙江大学] [[DOI](https://doi.org/10.1093/bib/bbt063)]
 
 </details>

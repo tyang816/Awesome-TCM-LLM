@@ -158,7 +158,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（477）
+## 数据版本与访问（480）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -503,6 +503,7 @@
 | 2024 | JTB Taiwan TCM Exam Questions · a46f0a86 · 需确认访问条件 | [记录](<https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions>) · [版本](<https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions/tree/a46f0a86d6b36f06a4782547ee988232526ca3bd>) |
 | 2024 | 健康成人韩医诊察数据集 · 向作者申请 | [记录](<https://doi.org/10.3390/healthcare12090918>) |
 | 2024 | 医疗大模型中文考试评估 · 文件可见 | [记录](<https://github.com/jingnant/Medical-LLMs-Chinese-Exam>) |
+| 2024 | MLEC-QA 测试集第三方整理版 · 8c8c9992 · 文件可见 | [记录](<https://huggingface.co/datasets/shuyuej/MLEC-QA-Benchmark>) · [版本](<https://huggingface.co/datasets/shuyuej/MLEC-QA-Benchmark/tree/8c8c9992d99b49166904e5eaa0fefd794d5ad0c6>) |
 | 2024 | PSUI 研究的选穴与组合分析资料 · v1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.25403227.v1>) |
 | 2024 | 糖尿病足研究中的舌象特征和临床指标 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=501878dbe49d49a380cd3ef35d9a3503>) · [出处](<https://doi.org/10.3389/fphys.2024.1473659>) |
 | 2024 | 中医专业词汇自定义词典 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.14758>) |
@@ -582,8 +583,10 @@
 | 2021 | 经穴名称与定位 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=397548AE7248D3D87DD15E0AB8107185>) |
 | 2021 | 中医病证分类与代码 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=41FD9D06E5BE4F84EA1D8D07101BED2C>) |
 | 2021 | 中医临床诊疗术语 第2部分：证候 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C71A9DAD24CB1252F12439D1F045DA6A>) |
+| 2021 | MLEC-QA 中医与中西医结合试题 · 69091283 · 公开入口 | [记录](<https://github.com/Judenpech/MLEC-QA>) · [出处](<https://aclanthology.org/2021.emnlp-main.698/>) |
 | 2021 | 中药化学成分晶体结构数据集 · V1 · 可查目录 | [记录](<https://doi.org/10.57760/sciencedb.01090>) |
 | 2021 | 上海中药使用量统计（第 2 版） · 2 · 公开记录 | [记录](<https://data.mendeley.com/datasets/m6454dskd5/2>) · [出处](<https://doi.org/10.17632/m6454dskd5.2>) |
+| 2021 | StrokeKG 卒中文献知识图谱材料 · e13aa7a6 · 文件可见 | [记录](<https://github.com/yangxi1016/Stroke>) · [出处](<https://doi.org/10.1186/s12859-021-04292-4>) · [更正](<https://doi.org/10.1186/s12859-021-04502-z>) |
 | 2021 | SuperTCM 中药生物文化数据库 · 仅核到论文 | [记录](<https://doi.org/10.1016/j.biopha.2021.112315>) · [出处](<https://europepmc.org/article/MED/34656056>) |
 | 2021 | 中医药中英术语数据集 · V2 · 核对发布页 | [记录](<https://doi.org/10.11922/csdata.2021.0009.zh>) |
 | 2020 | 成都中医病历片段细粒度标注语料 · 向作者申请 | [记录](<https://doi.org/10.1186/s12911-020-1079-2>) |
@@ -644,16 +647,20 @@
 
 <a name="catalog-topic-4"></a>
 
-## 原文与更正（8）
+## 原文与更正（12）
 
 引用论文或复用表格前，请先对照期刊更正。已经撤稿的记录不进入此表。
 
 | 年份 | 资料 | 直接打开 |
 | --- | --- | --- |
 | 2026 | 用舌像研究放化疗期间的营养风险评分 | [论文](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |
+| 2026 | 如何把面部多维影像与证候分类对照 | [论文](<https://doi.org/10.3389/fmed.2026.1810077>) · [更正](<https://doi.org/10.3389/fmed.2026.1895485>) |
+| 2024 | 如何从古方文献检索药物组合 | [论文](<https://doi.org/10.3389/fphar.2024.1347882>) · [更正](<https://doi.org/10.3389/fphar.2026.1788574>) |
 | 2024 | 寒热四类预测如何筛选样本 | [论文](<https://doi.org/10.3389/fphar.2024.1412593>) · [更正](<https://doi.org/10.3389/fphar.2026.1789439>) |
 | 2023 | GPT-4 在韩国韩医师资格考试中的表现 | [论文](<https://doi.org/10.1371/journal.pdig.0000416>) · [更正](<https://doi.org/10.1371/journal.pdig.0001000>) |
 | 2023 | 《伤寒论》问题意图分类（TinyBERT-CNN） | [论文](<https://doi.org/10.1016/j.compbiomed.2023.107075>) · [更正](<https://doi.org/10.1016/j.compbiomed.2026.112150>) |
+| 2021 | StrokeKG 卒中文献知识图谱材料 | [论文](<https://doi.org/10.1186/s12859-021-04292-4>) · [更正](<https://doi.org/10.1186/s12859-021-04502-z>) |
+| 2021 | StrokeKG 怎样连接中医和现代医学文献 | [论文](<https://doi.org/10.1186/s12859-021-04292-4>) · [更正](<https://doi.org/10.1186/s12859-021-04502-z>) |
 | 2017 | 脉搏波指标与体质分组研究及勘误 | [论文](<https://doi.org/10.1016/j.ctim.2016.12.005>) · [更正](<https://doi.org/10.1016/j.ctim.2017.09.004>) |
 | 2017 | 用机器学习梳理稳心颗粒的候选靶点 | [论文](<https://doi.org/10.1039/c7mb00003k>) · [更正](<https://doi.org/10.1039/c7mb90035j>) |
 | 2016 | 从中药数据库筛选候选化合物 | [论文](<https://doi.org/10.1038/srep25462>) · [更正](<https://doi.org/10.1038/srep34972>) |
