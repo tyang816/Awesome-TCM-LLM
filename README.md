@@ -2,19 +2,19 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**4,018 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**4,109 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 1626](wiki/Papers.md) · [综述 247](wiki/Surveys.md) · [附代码 79](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 542](wiki/Datasets.md) · [版本与访问 542](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **查论文** | [论文与工具 1692](wiki/Papers.md) · [综述 255](wiki/Surveys.md) · [附代码 79](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 559](wiki/Datasets.md) · [版本与访问 559](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 154](wiki/Models.md) · [中医权重入口 60](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 619](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 335](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 254](wiki/Topics.md#catalog-topic-2) · [脉象 80](wiki/Topics.md#catalog-topic-3) · [针灸 194](wiki/Topics.md#catalog-topic-4) · [安全评价 66](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 255](wiki/Topics.md#catalog-topic-2) · [脉象 80](wiki/Topics.md#catalog-topic-3) · [针灸 194](wiki/Topics.md#catalog-topic-4) · [安全评价 66](wiki/Topics.md#catalog-topic-5)
 
 GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。
 
@@ -42,6 +42,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 评测多模态问答 | TCM-Ladder | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [代码](https://github.com/orangeshushu/TCM-Ladder) · [数据](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [榜单](https://tcmladder.com) |
 | 统一研究数据的标注 | [7 组国标与 ISO 对照](data/research/2026-12-27-standards-and-data.md) | 舌象、脉象、图谱与临床术语 |
 | 选择舌照数据 | [TCM-Tongue](https://doi.org/10.5061/dryad.1c59zw48r) · [DMT](https://github.com/yjy-97/DMT/blob/main/README.md) | [13 份资料与标注](data/research/2026-12-27-tongue.md) · [舌象、脉象和闻诊怎么比](data/research/2026-12-27-diagnostic-signals.md) |
+| 评测多轮问诊 | [KampoBench](https://github.com/medicalcloud/kampobench) · [临床技能考试](https://doi.org/10.1186/s12909-022-03264-3) | [脚本、评分表与题库权限](data/research/2026-12-28-clinical-exams.md) |
 | 比较汉越医籍翻译 | [逐字读音设置](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json) · [YHCT](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d) | [版本、试题与 21 个专利族](data/research/2026-12-28-medical-translation.md) |
 | 核对数据与代码版本 | [脉搏波文件](https://doi.org/10.6084/m9.figshare.28287185.v1) · [IF-RCNet](https://doi.org/10.5281/zenodo.14874334) | [脉搏、舌图与体质问卷](data/research/2026-12-27-data-versions.md) |
 | 选择针灸 AI 数据 | [CS-A](https://doi.org/10.6084/m9.figshare.c.7030580.v1) · [AcuSim](https://doi.org/10.5061/dryad.zs7h44jkz) | [12 份资料与复现条件](data/research/2026-12-27-acupuncture.md) |
@@ -318,17 +319,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1626 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1692 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（30）：问诊流程、多智能体
 - **多模态 / 四诊**（147）：舌、面、脉
-- **RAG / 知识图谱**（129）：检索和医案、方剂图谱
+- **RAG / 知识图谱**（131）：检索和医案、方剂图谱
 - **处方 / 组方**（122）：荐药、组方、药对
 - **抽取 / 编码器**（17）：NER、关系抽取、BERT 类编码器
-- **评测论文**（131）：基准和考试；要下载评测集走「数据集」
+- **评测论文**（133）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（23）：编目、门户、可运行工具
-- **其他方法**（306）：对齐、提示、专科任务
-- **更早的工作**（721）：专家系统、舌脉、本体、早期编码器
+- **其他方法**（332）：对齐、提示、专科任务
+- **更早的工作**（757）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -338,9 +339,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 542 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 559 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（87） · 中药组方 / 提取物（61） · 临床结构化 / 处方（29） · 通用中文医疗（15） · 东亚传统医学（178） · 原始书籍 / 预训练语料（27） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（87） · 中药组方 / 提取物（61） · 临床结构化 / 处方（29） · 通用中文医疗（15） · 东亚传统医学（195） · 原始书籍 / 预训练语料（27） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -350,7 +351,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>综述</summary>
 
 
-完整列表共 247 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 255 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]

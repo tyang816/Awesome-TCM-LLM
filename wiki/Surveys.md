@@ -2,14 +2,14 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 247 篇，按年份排列。
+共 255 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
 <details>
-<summary>2026 · 133</summary>
+<summary>2026 · 134</summary>
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -84,6 +84,7 @@
 - [*Front Med (Lausanne)*] **针灸安全管理中的 AI 研究综述** 综述按风险识别和管理环节梳理已有方法，并指出部分研究仍停留在早期验证。适合查找安全评测需要哪些证据。 [[DOI](https://doi.org/10.3389/fmed.2026.1959255)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42729912/)] [[Europe PMC](https://europepmc.org/article/MED/42729912)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13563269/)]
 - [*Chinese herbal medicines*] **Systematic review of traditional Chinese medicine in treatment of dizziness** McMahon C、Zaslawski C、Vigar V、Hannan N、Gerontakos S、Schloss J 等于 2026.08.22 发表在 Chinese herbal medicines 的中医药综述论文（开放获取），围绕“Systematic review of traditional Chinese medicine in trea… [[DOI](https://doi.org/10.1016/j.chmed.2026.08.008)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42948396/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13712348/)] [[PDF](https://europepmc.org/articles/PMC13712348?pdf=render)]
 - [*兰州大学学报（医学版）*] **潘格言、周雪忠等 2026：中医临床辅助诊疗技术发展与展望：从大语言模型到智能体（兰州大学学报·医学版）** 潘格言、董鑫、唐聚贤、张润顺、张磊、刘保延、郭伟、曲志成、诸强、王瑞平、林威、周雪忠在《兰州大学学报（医学版）》2026年第52卷第4期（49–57页）发表综述《中医临床辅助诊疗技术发展与展望：从大语言模型到智能体》（DOI 10.13885/j.issn.2097-681X.T20260032，2026年8月14日出版）。 [北京交通大学，中国中医科学院广安门医院，中国中医科学院中医药数据中心，首都医科大学附属北京中医医院] [[论文](https://cjournal.hep.com.cn/1000-2812/CN/10.13885/j.issn.2097-681X.T20260032)] [[DOI](https://doi.org/10.13885/j.issn.2097-681X.T20260032)]
+- [*J Eval Clin Pract*] **中医临床带教从师承到当代教学** 回顾师徒带教如何传递难以写进教材的临床经验，以及如何融入现代课程。 [[DOI](https://doi.org/10.1111/jep.70568)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42633696/)] [[Europe PMC](https://europepmc.org/article/MED/42633696)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13500062/)]
 - [*Frontiers in Bioengineering and Biotechnology*] **Wu et al. 2026: Bridging physics and biology in acupuncture: flexible multimodal bioelectronics for decoding the deqi microenvironment** Wu Zhanhao、Hu Yinhu、Song Lei、Jin Juan、Zhu Chan、Chen Yalan、Zhang Yiyang、Zhuang Jie 与 Xu Gang 在 Frontiers in Bioengineering and Biotechnology 发表综述，讨论用柔性多模态生物电子学解码针刺得气微环境。 [Department of Rehabilitation Medicine, The Second Rehabilitation Hospital of Shanghai，College of Artificial Intelligence for Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine] [[官方全文](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/full)] [[官方PDF](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1881508/pdf)] [[DOI](https://doi.org/10.3389/fbioe.2026.1881508)]
 - [*Chinese Medicine*] **中医为何需要可解释人工智能** 认为中医人工智能的障碍不只是预测分数，而是数据驱动模型和证候、病机这类理论推理对不上，所以需要可解释性。 [[DOI](https://doi.org/10.1186/s13020-026-01455-4)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42449434/)] [[Europe PMC](https://europepmc.org/article/MED/42449434)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13366969/)]
 - [*中国实验方剂学杂志*] **曾玉秀等 2026: 大语言模型在中医领域使用的技术及研究应用** 曾玉秀、赵琼、席崇程、冯全生在《中国实验方剂学杂志》2026年第32卷第14期发表综述《大语言模型在中医领域使用的技术及研究应用》（50-59页，DOI 10.13422/j.cnki.syfjx.20251011），期刊文章页显示更新时间2026-06-18；作者单位为成都中医药大学，栏目为“中医特色理论交叉前沿”。 [成都中医药大学] [[论文](https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20251011)] [[DOI](https://doi.org/10.13422/j.cnki.syfjx.20251011)]
@@ -199,7 +200,7 @@
 <a name="catalog-year-2024"></a>
 
 <details>
-<summary>2024 · 15</summary>
+<summary>2024 · 16</summary>
 
 - [*Int J Gen Med*] **中医机器学习研究的文献计量回顾** 作者分析 474 份文献，追踪 2000 至 2023 年的发文变化。适合了解领域演变和研究分布，发文数量不能用来比较模型表现。 [[DOI](https://doi.org/10.2147/ijgm.s495663)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39588057/)] [[Europe PMC](https://europepmc.org/article/MED/39588057)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11586268/)]
 - [*Chemical Science*] **AI empowering traditional Chinese medicine?** Zhilin Song、Guanxing Chen、Calvin Yu‐Chian Chen 等于 2024.10.23 发表在 Chemical Science 的中医药综述论文（开放获取），围绕“AI empowering traditional Chinese medicine?”展开系统研究与分析。 [Peking University，Sun Yat-sen University，Asia University，China Medical University Hospital] [[DOI](https://doi.org/10.1039/d4sc04107k)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39355231/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440359/)] [[PDF](https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc04107k)]
@@ -215,6 +216,7 @@
 - [*Computers in Biology and Medicine*] **Tian et al. 2024: 四诊机器学习综述** 望闻问切四诊的 ML 传感与模型综述 [Northeastern University，Ningbo University，辽宁中医药大学] [[DOI](https://doi.org/10.1016/j.compbiomed.2024.108074)]
 - [*中国工程科学*] **Song et al. 2024: AI 辅助中医辨证关键问题与技术挑战** 战略研究综述：多模态数据融合、症状关联、证候量化与推理及中医药大模型关键问题 [Shanghai University of Engineering Science，Digital China Health (China)，Zhejiang Lab，中国医学科学院] [[DOI](https://doi.org/10.15302/J-SSCAE-2024.02.010)]
 - [*Computer Materials & Continua*] **Qu et al. 2024: 中医知识图谱综述** 中医知识图谱的分析、构建、应用与展望 [中国医学科学院，Beijing Forestry University] [[DOI](https://doi.org/10.32604/cmc.2024.055671)]
+- [*Med Teach*] **中医师承与现代教育怎样结合** 综述整理 70 篇文章，对比传统师承和现代课程在经验传递、教学组织与能力培养方面的作用。 [[DOI](https://doi.org/10.1080/0142159x.2023.2284661)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38052086/)] [[Europe PMC](https://europepmc.org/article/MED/38052086)]
 - [*Crit Rev Anal Chem*] **高光谱成像如何用于中药质量控制** 综述将高光谱图像与机器学习的结合方式按质量控制任务整理。选择方法时可以先对照成像对象和要测量的指标。 [[DOI](https://doi.org/10.1080/10408347.2023.2207652)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37246728/)] [[Europe PMC](https://europepmc.org/article/MED/37246728)]
 
 </details>
@@ -308,10 +310,16 @@
 <a name="catalog-year-2016"></a>
 
 <details>
-<summary>2016 · 2</summary>
+<summary>2016 · 8</summary>
 
 - [*J Altern Complement Med*] **人工脉诊的重复性有多高** 系统综述纳入 12 项研究，区分同一人重复判断与不同人相互判断的一致性。适合用来审视自动脉诊所依赖的人工标签。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27314975/)] [[DOI](https://doi.org/10.1089/acm.2016.0056)] [[Europe PMC](https://europepmc.org/article/MED/27314975)]
+- [*Integr Med Res*] **韩国传统医学教育的历史与课程沿革** 回顾韩国传统医学教育的发展脉络和当时的培养制度，便于理解后来课程改革的背景。 [[DOI](https://doi.org/10.1016/j.imr.2016.03.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28462101/)] [[Europe PMC](https://europepmc.org/article/MED/28462101)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5381420/)]
+- [*Explore (NY)*] **海外中医教学门诊记录了什么** 综述从七篇文章中识别出六项研究，梳理教学门诊记录的就诊者特征与主要症状等资料。 [[DOI](https://doi.org/10.1016/j.explore.2016.02.006)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27056584/)] [[Europe PMC](https://europepmc.org/article/MED/27056584)]
 - [*J Pharmacopuncture*] **《东医宝鉴》的医学史价值** 综述梳理《东医宝鉴》对以往医学知识的整理方式，讨论疾病分类在韩国医学史中的变化。 [[DOI](https://doi.org/10.3831/kpi.2016.19.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27280045/)] [[Europe PMC](https://europepmc.org/article/MED/27280045)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4887747/)]
+- [*Yakugaku Zasshi*] **日本药学核心课程中的汉方教学** 文章梳理新版药学核心课程对汉方的要求，并讨论怎样讲解具体方剂。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-5)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935081/)] [[Europe PMC](https://europepmc.org/article/MED/26935081)]
+- [*Yakugaku Zasshi*] **东邦大学药学院如何讲汉方** 介绍药学教师如何在讲解汉方作用的同时，引导学生阅读支持这些说法的研究。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935077/)] [[Europe PMC](https://europepmc.org/article/MED/26935077)]
+- [*Yakugaku Zasshi*] **面向国际学生怎样讲清汉方术语** 作者比较日本汉方和中医教学的语境，讨论学生在跨语言学习时容易混淆的概念。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935079/)] [[Europe PMC](https://europepmc.org/article/MED/26935079)]
+- [*Yakugaku Zasshi*] **京都药科大学如何衔接汉方课与实习** 介绍六年制药学课程如何围绕医院实习安排汉方教学，把课堂内容和药师实际工作联系起来。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935078/)] [[Europe PMC](https://europepmc.org/article/MED/26935078)]
 
 </details>
 

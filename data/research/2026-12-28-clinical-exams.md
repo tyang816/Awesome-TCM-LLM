@@ -1,0 +1,71 @@
+# 中医大模型怎么评测问诊？
+
+[English](#english) · [研究任务](../../README.md) · [MedChatZH](2026-12-27-medchatzh.md)
+
+先确认谁在接受考核，再选论文和附件。下面把问诊、打分、教学和证据检索分开。
+
+| 研究问题 | 怎样核对 | 论文与原始出处 |
+|---|---|---|
+| 让谁问诊，谁来打分？ | 把同一句“还有哪里不舒服？”放进两套测试。在 KampoBench 里，模型要向模拟病人追问。在韩国韩医临床考试练习系统里，模型要读完一段练习对话，再打分、写反馈。 先在实验表上写清模型扮演的角色。会指出遗漏的问题，和能在下一轮主动追问，需要分别测试。 | [KampoBench 论文](https://doi.org/10.64898/2026.10.07.26365005) · [韩医自动评分研究](https://doi.org/10.13048/jkm.24067) · [汉方虚拟病人](https://doi.org/10.1109/scisisis61014.2024.10759962) |
+| 怎样让每次问诊有可比性？ | 日本汉方临床技能考试把考什么、模拟病人怎么回答、考官怎么打分分成三份附件。设计对话测试时，也可以先把这三份材料分开。 例如，病人是否应该主动提到一条症状？如果一个版本开场就给出，另一个版本必须追问，把两者放在一起算分就很难解释。 | [能力与考题设计](https://doi.org/10.6084/m9.figshare.19424831.v1) · [模拟病人脚本](https://doi.org/10.6084/m9.figshare.19424834.v1) · [考官评分表](https://doi.org/10.6084/m9.figshare.19424837.v1) |
+| 评分一致，到底说明了什么？ | 这项汉方考试研究请三名考官依据录像评分，报告的组内相关系数为 0.973。这个数字描述考官给分的一致性，不能换算成问诊准确率。 韩国自动打分研究只编写了三段不同水平的样例对话。复核自动评分时，除了总分，还应标出哪一轮漏问、哪条标准产生了分歧。 | [汉方考试研究](https://doi.org/10.1186/s12909-022-03264-3) · [清单与整体评分](https://doi.org/10.1155/prm/1773806) · [编写考题的难点](https://doi.org/10.1097/md.0000000000039058) |
+| 教师扮病人和虚拟病人，能比较吗？ | 一项中医教学试验将 90 名学生分到教师扮演病人、职业标准化病人或常规教学组。另一项试验将 84 人平分为虚拟病人训练组和常规教学组。 两项试验考察学生学到了什么。想比较教学方式，先对齐训练时长、学生基础和评分表。它们没有直接比较两个大模型。 | [教师扮演病人试验](https://doi.org/10.1186/s12909-024-05779-3) · [虚拟病人随机试验](https://doi.org/10.2196/43763) · [Mini-CEX 及线下考试](https://doi.org/10.6084/m9.figshare.26753341.v1) |
+| 哪些信息能从文字问出来？ | 一家日本汉方专科区分了 120 项自述症状与舌诊 12 项、脉诊 6 项、腹诊 10 项。设计纯文字问诊时，要写清哪些发现已有记录，哪些需要额外检查。 如果题面只有文字，就不能默认模型看过舌像或做过腹诊。可以单列一项，观察模型会不会说明还缺什么资料。 | [症状与查体项目](https://doi.org/10.3937/kampomed.64.344) · [偏振舌像](https://doi.org/10.3390/app11219716) · [腹诊模拟教学](https://doi.org/10.1002/tkm2.1230) |
+| 找到了相似医案，就算答对吗？ | 一项医案图谱研究在一次返回五个候选方剂时报告 93.4% 的准确率。读者还需要知道正确结果排第几，以及引用的资料能否支持回答。 把返回数量、命中位置和证据来源逐项记录。藏医药中文问答预印本另用 CrossEv@5 检查跨库证据，指标定义不同，分数不能直接排在同一列。 | [五个候选的实验](https://doi.org/10.1109/cds49703.2020.00078) · [中医图谱问答](https://doi.org/10.1109/itaic49862.2020.9339040) · [跨库检索预印本](https://doi.org/10.48550/arxiv.2602.05195) |
+| 公开代码能复现哪些部分？ | KampoBench 的预印本描述 74 个日语汉方问诊场景和 310 条评分标准。评测程序可查，Zenodo 上 1.3.0 版的题库文件限制访问。 参考回答由模型起草、医师修订，引用时保留这一步。没有获准使用题库时，可先用自拟情境测试程序，并单独报告结果。 | [评测程序](https://github.com/medicalcloud/kampobench) · [题库版本及申请](https://doi.org/10.5281/zenodo.23129442) · [韩医大模型综述预注册](https://doi.org/10.17605/osf.io/rd6cs) |
+
+### 按教学任务找附件
+
+每一项均指向发布方的第 1 版文件记录。原文许可、题库访问和患者资料使用权限需分开确认。
+
+- [医学院如何评价汉方在线课程](https://doi.org/10.1186/s12909-025-06874-9) · [日本汉方在线教学研究演示附件](https://doi.org/10.6084/m9.figshare.28478854.v1)
+- [日本培训医院与住院医师怎样看汉方教学](https://doi.org/10.1186/s12906-017-1634-2) · [日本培训医院的汉方教学调查表](https://doi.org/10.6084/m9.figshare.4720606.v1) · [日本住院医师培训后的汉方学习问卷](https://doi.org/10.6084/m9.figshare.4720615.v1)
+- [日本药学院怎样讲授汉方](https://doi.org/10.1186/s12906-018-2368-5) · [日本六年制药学院校汉方教育问卷](https://doi.org/10.6084/m9.figshare.7320365.v1)
+- [日本汉方临床技能考试怎样设计和评分](https://doi.org/10.1186/s12909-022-03264-3) · [汉方临床考试的能力要求与考题设计](https://doi.org/10.6084/m9.figshare.19424831.v1) · [汉方临床考试的模拟病人脚本](https://doi.org/10.6084/m9.figshare.19424834.v1) · [汉方临床考试的评分表](https://doi.org/10.6084/m9.figshare.19424837.v1) · [汉方临床考试的参加者特征](https://doi.org/10.6084/m9.figshare.19424840.v1) · [汉方临床考试的时间安排](https://doi.org/10.6084/m9.figshare.19424843.v1)
+- [从毕业生经历看韩医临床实习的不足](https://doi.org/10.1186/s12909-024-05288-3) · [韩医毕业生实习访谈研究附件一](https://doi.org/10.6084/m9.figshare.25893770.v1) · [韩医毕业生实习访谈研究附件二](https://doi.org/10.6084/m9.figshare.25893900.v1)
+- [教师扮演中医标准化病人的随机试验](https://doi.org/10.1186/s12909-024-05779-3) · [中医标准化病人教学如何招募教师](https://doi.org/10.6084/m9.figshare.26367956.v1) · [中医教师和职业标准化病人的培训方法](https://doi.org/10.6084/m9.figshare.26368543.v1) · [标准化病人课程安排与过程评价](https://doi.org/10.6084/m9.figshare.26753338.v1) · [中医临床教学的 Mini-CEX 与线下考试评分表](https://doi.org/10.6084/m9.figshare.26753341.v1) · [教师和职业标准化病人的成本对照](https://doi.org/10.6084/m9.figshare.26753344.v1)
+
+### 相关研究从哪里接着读
+
+- **人工智能素养与自评问卷** · [圆光大学韩医学生的人工智能素养与课程需求](https://doi.org/10.21203/rs.3.rs-8525533/v1) · [韩国十二所韩医院校学生如何评价自己的 AI 准备程度](https://doi.org/10.21203/rs.3.rs-11780840/v1)
+- **虚拟现实与练习反馈** · [会随对话改变表情的中医虚拟病人](https://doi.org/10.1097/sih.0000000000000730) · [韩国韩医院校的全景虚拟现实教学](https://doi.org/10.3390/healthcare14101426) · [怎样给针刺模拟训练加入触觉反馈](https://doi.org/10.1089/acm.2013.0475) · [AcuVR 针灸虚拟现实教学系统](https://doi.org/10.48550/arxiv.2407.02614)
+- **古籍到知识图谱** · [九州大学藏《桑韓醫談》逐栏转写](https://doi.org/10.5281/zenodo.24442206) · [千叶大学藏《桑韓鏘鏗錄醫譚》转录本](https://doi.org/10.5281/zenodo.25465202) · [从中医古籍提取针灸与推拿知识](https://doi.org/10.1109/bibm52615.2021.9669508) · [从古代医籍串联病、症、方、药](https://doi.org/10.1145/3358695.3360938)
+- **诊断规则与路径推理** · [日本汉方诊断规则形式化的五个难点](https://doi.org/10.3937/kampomed.71.284) · [从症状到证候的图谱推理路径](https://doi.org/10.32604/cmc.2020.010297) · [中医辨证中如何给多条推理路径打分](https://doi.org/10.32604/cmc.2022.017295) · [用六类算法预测常见汉方处方](https://doi.org/10.1109/ccats.2015.38)
+
+核对日期为 2026-12-28。
+
+## English
+
+[Research tasks](../../README_EN.md) · [MedChatZH](2026-12-27-medchatzh.md#english)
+
+### Evaluating interviews in traditional medicine
+
+| Research question | What to check | Primary sources |
+|---|---|---|
+| Who interviews whom, and who grades the encounter? | Take one question, “Is anything else bothering you?” A model in KampoBench must decide when to ask it. In a Korean clinical exam exercise, a model reads a completed practice conversation and grades it. Write down the model’s role first. Finding a missing question in a transcript and asking it at the right moment require separate tests. | [KampoBench preprint](https://doi.org/10.64898/2026.10.07.26365005) · [Korean grading study](https://doi.org/10.13048/jkm.24067) · [Kampo virtual patient](https://doi.org/10.1109/scisisis61014.2024.10759962) |
+| How do you make two encounters comparable? | A Japanese Kampo clinical skills exam separates competencies, patient instructions and scoring into three supplements. These documents serve different purposes in a dialogue test. Decide which details the patient volunteers. If one script discloses a symptom immediately and another waits for a question, a combined score obscures the difference. | [Competencies and blueprint](https://doi.org/10.6084/m9.figshare.19424831.v1) · [Patient script](https://doi.org/10.6084/m9.figshare.19424834.v1) · [Assessment chart](https://doi.org/10.6084/m9.figshare.19424837.v1) |
+| What does agreement between graders tell us? | Three examiners graded recordings of Kampo encounters. The reported intraclass correlation of 0.973 measures consistency between their scores. It is not diagnostic accuracy. The Korean grading experiment used three constructed conversations at different skill levels. To audit a grader, locate the missed turn and the exact criterion on which it disagreed. | [Kampo examination study](https://doi.org/10.1186/s12909-022-03264-3) · [Checklists and global ratings](https://doi.org/10.1155/prm/1773806) · [Writing exam cases](https://doi.org/10.1097/md.0000000000039058) |
+| Can faculty role-play and virtual patients be compared? | One trial assigned 90 students to faculty role-play, professional standardized patients or conventional teaching. A separate trial split 84 students evenly between virtual patients and usual teaching. Both trials measured student learning. Compare training time, baseline skills and scoring rubrics before comparing results. Neither trial ranks language models. | [Faculty role-play trial](https://doi.org/10.1186/s12909-024-05779-3) · [Virtual patient trial](https://doi.org/10.2196/43763) · [Mini-CEX and in-person exam](https://doi.org/10.6084/m9.figshare.26753341.v1) |
+| Which findings are available in a text chat? | One Kampo service distinguished 120 reported symptoms from 12 tongue, six pulse and ten abdominal findings. In a text task, specify which examination findings are available. Without images or examination results, do not assume the model has seen a tongue or performed palpation. Score whether it identifies missing evidence. | [Interview and examination findings](https://doi.org/10.3937/kampomed.64.344) · [Polarized tongue imaging](https://doi.org/10.3390/app11219716) · [Palpation simulation](https://doi.org/10.1002/tkm2.1230) |
+| Is retrieving a similar case enough? | One graph study reported 93.4% accuracy when returning five candidate formulas. A reader still needs to know the rank of the match and whether the cited material supports the answer. Record the number returned, rank and source. A preprint on Tibetan medicine questions in Chinese uses CrossEv@5 for cross-source evidence. Keep the two metrics separate. | [Five-candidate experiment](https://doi.org/10.1109/cds49703.2020.00078) · [TCM graph questions](https://doi.org/10.1109/itaic49862.2020.9339040) · [Cross-source retrieval preprint](https://doi.org/10.48550/arxiv.2602.05195) |
+| What can you reproduce with public code? | The KampoBench preprint describes 74 Japanese encounters and 310 scoring criteria. The code is public. Zenodo restricts access to the 1.3.0 data files. Physicians edited model drafts for reference answers. Document this step. If you test the code on your own cases while awaiting access, report those results separately. | [Evaluation code](https://github.com/medicalcloud/kampobench) · [Data version and access](https://doi.org/10.5281/zenodo.23129442) · [Registered Korean medicine review](https://doi.org/10.17605/osf.io/rd6cs) |
+
+### Find a teaching supplement
+
+These are version 1 records from the publisher. Verify article permissions, question access and participant data rights separately.
+
+- [The effectiveness of a Kampo e-learning course incorporated into the medical education curriculum: a possible solution to instructor shortages and time constraints](https://doi.org/10.1186/s12909-025-06874-9) · [Kampo e-learning study slides](https://doi.org/10.6084/m9.figshare.28478854.v1)
+- [The education of traditional Japanese (Kampo) medicine: surveys of training hospitals and residents](https://doi.org/10.1186/s12906-017-1634-2) · [Kampo training hospital questionnaire](https://doi.org/10.6084/m9.figshare.4720606.v1) · [Kampo post-residency questionnaire](https://doi.org/10.6084/m9.figshare.4720615.v1)
+- [The actual conditions of traditional Japanese Kampo education in all the pharmacy schools in Japan: a questionnaire survey after the enforcement of the new national 2015 core curriculum](https://doi.org/10.1186/s12906-018-2368-5) · [Six-year pharmacy curriculum survey](https://doi.org/10.6084/m9.figshare.7320365.v1)
+- [Application of objective structured clinical examination (OSCE) for the evaluation of Kampo medicine training](https://doi.org/10.1186/s12909-022-03264-3) · [Kampo OSCE competencies and blueprint](https://doi.org/10.6084/m9.figshare.19424831.v1) · [Kampo OSCE simulated patient scenario](https://doi.org/10.6084/m9.figshare.19424834.v1) · [Kampo OSCE assessment chart](https://doi.org/10.6084/m9.figshare.19424837.v1) · [Kampo OSCE participant characteristics](https://doi.org/10.6084/m9.figshare.19424840.v1) · [Kampo OSCE timetable](https://doi.org/10.6084/m9.figshare.19424843.v1)
+- [Barriers and future improvements of workplace-based learning in Korean medicine clinical clerkship: perspectives of graduates](https://doi.org/10.1186/s12909-024-05288-3) · [Korean clerkship interviews, supplement 1](https://doi.org/10.6084/m9.figshare.25893770.v1) · [Korean clerkship interviews, supplement 2](https://doi.org/10.6084/m9.figshare.25893900.v1)
+- [Faculty standardized patients versus traditional teaching method to improve clinical competence among traditional Chinese medicine students: a prospective randomized controlled trial](https://doi.org/10.1186/s12909-024-05779-3) · [Faculty recruitment for TCM role-play](https://doi.org/10.6084/m9.figshare.26367956.v1) · [Preparing faculty and professional patients](https://doi.org/10.6084/m9.figshare.26368543.v1) · [Course schedule and formative assessment](https://doi.org/10.6084/m9.figshare.26753338.v1) · [Modified Mini-CEX and in-person scoring](https://doi.org/10.6084/m9.figshare.26753341.v1) · [Faculty and professional patient costs](https://doi.org/10.6084/m9.figshare.26753344.v1)
+
+### Further reading
+
+- **AI literacy and readiness** · [Artificial Intelligence Literacy and Educational Needs among Students at a Korean Medicine College: A Mixed-Methods Study](https://doi.org/10.21203/rs.3.rs-8525533/v1) · [Self-reported artificial intelligence readiness and educational exposure among Korean medicine students: a cross-sectional survey](https://doi.org/10.21203/rs.3.rs-11780840/v1)
+- **Simulation and feedback** · [Designing and Evaluating an Emotionally Responsive Virtual Patient Simulation](https://doi.org/10.1097/sih.0000000000000730) · [An Experimental Study on the Effectiveness and Usefulness of 360° Virtual Reality Simulation in Korean Medical Education: A Pilot Study](https://doi.org/10.3390/healthcare14101426) · [Haptic simulation for acupuncture needle manipulation](https://doi.org/10.1089/acm.2013.0475) · [AcuVR: Enhancing Acupuncture Training Workflow with Virtual Reality](https://doi.org/10.48550/arxiv.2407.02614)
+- **From classical texts to graphs** · [Sōkan idan · Kyushu transcription](https://doi.org/10.5281/zenodo.24442206) · [Sōkan shōkenroku idan · Chiba transcription](https://doi.org/10.5281/zenodo.25465202) · [Acupuncture and Tuina Knowledge Graph for Ancient Literature of Traditional Chinese Medicine](https://doi.org/10.1109/bibm52615.2021.9669508) · [Research on Construction and Application of TCM Knowledge Graph Based on Ancient Chinese Texts](https://doi.org/10.1145/3358695.3360938)
+- **Formalization and reasoning** · [Solution Proposal for 5 Challenges to be Resolved in Formalizing the Logical Format of Kampo-Based Diagnosis by Building Consensus Among 6 Medical Institutions Specialized in Kampo Herbal Medicine](https://doi.org/10.3937/kampomed.71.284) · [Auxiliary Diagnosis Based on the Knowledge Graph of TCM Syndrome](https://doi.org/10.32604/cmc.2020.010297) · [Traditional Chinese Medicine Automated Diagnosis Based on Knowledge Graph Reasoning](https://doi.org/10.32604/cmc.2022.017295) · [Prescription Prediction towards Computer-Assisted Diagnosis for Kampo Medicine](https://doi.org/10.1109/ccats.2015.38)
+
+Sources checked on 28 December 2026.

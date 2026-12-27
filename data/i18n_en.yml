@@ -1710,7 +1710,7 @@ ds-tcmqa:
 ds-tcm-clinical-reason:
   summary_en: Public inputs cover 2,000 cases. Submit all seven-part responses in one language. The team holds the reference answers and performs official scoring. Non-commercial research only.
 ds-kampobench:
-  summary_en: KampoBench covers 74 encounters and 310 criteria. Physicians revised model-drafted reference answers, so these cannot serve as an independent physician baseline. The v1.3.0 files are restricted on Zenodo. Evaluation code is linked.
+  summary_en: KampoBench covers 74 encounters and 310 criteria in Japanese. Physicians edited model drafts. The evaluation code is public and Zenodo restricts access to the 1.3.0 data files.
 ds-acukg:
   summary_en: The authors provide RDF and JSON directories, an acupoint vocabulary and the literature query. Sources include guidelines, papers and clinical trials. No blanket data licence was verified.
 pat-cn117493579:
@@ -1868,7 +1868,7 @@ ds-baize-botanical-images:
 evaluating-large-language:
   summary_en: The authors tested GPT-4o, GPT-5, DeepSeek-V3, and DeepSeek-R1 under six prompts for literature retrieval in CNKI, Wanfang, PubMed, and Embase on psoriasis, COVID-19, and type 2 diabetes; the deduplicated gold-standard set contained 182 records (50, 74, and 58).
 development-llm-based-cpx:
-  summary_en: In the Korean-medicine CPX practice chatbot, Claude-3.5-Sonnet scored every sample with perfect quantitative accuracy and averaged 43.2 seconds, faster than GPT-4.
+  summary_en: The authors wrote three practice chats at different performance levels to compare GPT-4 and Claude-3.5-Sonnet on scoring and feedback.
 knowledge-graphs-combined:
   summary_en: The study built a depression-specific acupuncture knowledge graph and used large language models to optimize knowledge integration for researchers and clinicians.
 study-intelligent-diagnosis:
@@ -6357,7 +6357,9 @@ expert-iso-21300-2026-cmm: ISO 21300:2026 (Edition 2, published 2026-11) specify
 expert-natcm-nmpa-88-classical-formulas-draft-2026: NATCM and NMPA joint notice (2026-10-20) seeking public comments on the Key Information Table for 88 Ancient Classical Formulas (59 Han, 10 Tibetan, 10 Mongolian, 9 Uyghur), with official PDFs.
 expert-hunan-shicheng-exam-2026: Hunan Provincial Administration of TCM notice (2026-07-14) on the 2026 traditional medicine apprenticeship and special-expertise physician qualification examinations.
 expert-gbt-46946-2025-tibetan-disease-en-2026: Release of the English edition of GB/T 46946-2025 Classification and Codes of Tibetan Medicine Diseases (2026-10-18), China's first foreign-language national standard in ethnic medicine covering 3,036 terms aligned with WHO ICD-11.
-paper-traditional-chinese-medicine-2008-e0652043: 'The Lancet (2008.10.18) TCM study: Traditional Chinese medicine.'
+paper-traditional-chinese-medicine-2008-e0652043:
+  summary_en: 'The Lancet (2008.10.18) TCM study: Traditional Chinese medicine.'
+  name_en: Traditional Chinese medicine
 paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777:
   summary_en: 'Science (2003.01.09) TCM study: The New Face of Traditional Chinese Medicine.'
   name_en: The New Face of Traditional Chinese Medicine
@@ -6367,7 +6369,9 @@ surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d: 'BMC Comple
 surv-traditional-chinese-medicine-in-covid-19-2021-f067988c: 'Acta Pharmaceutica Sinica B (2021.09.19) TCM review: Traditional Chinese medicine in COVID-19.'
 paper-traditional-chinese-medicine-for-dementia-2021-981307d1: 'Alzheimer''s & Dementia (2021.03.07) TCM study: Traditional Chinese medicine for dementia.'
 paper-the-development-of-traditional-chinese-medicine-2021-22073e17: 'Journal of Traditional Chinese Medical Sciences (2021.11.01, OA) TCM study: The development of traditional Chinese medicine.'
-paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73: 'Health Policy (2008.10.28, OA) TCM study: Traditional Chinese medicine in the Chinese health care system.'
+paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73:
+  summary_en: 'Health Policy (2008.10.28, OA) TCM study: Traditional Chinese medicine in the Chinese health care system.'
+  name_en: Traditional Chinese medicine in the Chinese health care system
 surv-artemisinin-a-miracle-of-traditional-chinese-med-2015-1e264fdd: 'Natural Product Reports (2015.12.19) TCM review: Artemisinin, a miracle of traditional Chinese medicine.'
 paper-traditional-chinese-medicine-in-treatment-of-met-2008-f5f0e0cb: 'Endocrine Metabolic & Immune Disorders - Drug Targets (2008.06.01, OA) TCM study: Traditional Chinese Medicine in Treatment of Metabolic Syndrome.'
 paper-traditional-chinese-medicine-in-the-treatment-of-2001-e000b536: 'Diabetes Spectrum (2001.08.01, OA) TCM study: Traditional Chinese Medicine in the Treatment of Diabetes.'
@@ -6379,7 +6383,9 @@ surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09: 'BMJ (1999.
 surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c:
   summary_en: 'Chemical Science (2024.10.23, OA) TCM review: AI empowering traditional Chinese medicine?.'
   name_en: AI empowering traditional Chinese medicine?
-paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba: 'BMC Health Services Research (2007.02.23, OA) TCM study: Use frequency of traditional Chinese medicine in Taiwan.'
+paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba:
+  summary_en: 'BMC Health Services Research (2007.02.23, OA) TCM study: Use frequency of traditional Chinese medicine in Taiwan.'
+  name_en: Use frequency of traditional Chinese medicine in Taiwan
 surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828: 'Clinical Reviews in Allergy & Immunology (2012.07.24) TCM review: Traditional Chinese Medicine and Immune Regulation.'
 surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8: 'Evidence-based Complementary and Alternative Medicine (2020.01.01, OA) TCM review: Applications of Network Pharmacology in Traditional Chinese Medicine Research.'
 surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0: 'Trends in Molecular Medicine (2007.07.18) TCM review: From traditional Chinese medicine to rational cancer therapy.'
@@ -12995,3 +13001,276 @@ hf-hanviet-yhct-v2:
   summary_en: The inference configuration adds character readings from hanviet.json. Unlisted characters remain unchanged. Both the source and its readings are supplied to the model.
   orgs_en:
   - thuy99
+paper-pmid-41894534:
+  name_en: 'An Empirical Approach to Curriculum Mapping in Traditional Kampo Medicine Education in Japan: Practical Methodological Study'
+  summary_en: The authors mapped Kampo prescriptions by department. Prescribing frequency did not correlate significantly with evidence level.
+paper-pmid-35337317:
+  name_en: Application of objective structured clinical examination (OSCE) for the evaluation of Kampo medicine training
+  summary_en: Three raters scored video recordings from a Kampo clinical exam. The study reported an inter-rater ICC of 0.973.
+surv-pmid-26935078:
+  name_en: '[Approach to Teaching Kampo Medicine at Kyoto Pharmaceutical University]'
+  summary_en: Kyoto Pharmaceutical University describes Kampo instruction before and after hospital placements in a six-year program.
+paper-pmid-28495839:
+  name_en: 'Medical residents'' interest in and current status of Japanese postgraduate education in acupuncture and moxibustion: a follow-up survey'
+  summary_en: A follow-up survey received 72 responses from 93 residents about acupuncture, moxibustion and postgraduate training.
+surv-pmid-26935081:
+  name_en: '[Kampo Medicine in the New Model Core Curriculum of Pharmaceutical Education]'
+  summary_en: An account of Japan’s pharmacy core curriculum connects learning objectives with teaching individual Kampo formulas.
+surv-pmid-26935077:
+  name_en: '[Kampo Education in the Faculty of Pharmaceutical Sciences at Toho University]'
+  summary_en: Toho University describes connecting lessons about Kampo effects to the evidence behind them.
+surv-pmid-26935079:
+  name_en: '[How to Teach Kampo Medicine in the Age of Internationalization?]'
+  summary_en: The author discusses teaching Kampo across languages and how its concepts compare with Chinese medicine in the classroom.
+paper-pmid-18827467:
+  name_en: '[Development and evaluation of fundamental education about Kampo medicine adopting an experimental program in clinical pharmacy using team-based format]'
+  summary_en: The course evaluation tracks responses to practical group learning, including students with little initial interest in Kampo.
+paper-pmid-11264967:
+  name_en: 'Complementary medicine education in Japanese medical schools: a survey'
+  summary_en: A historical survey identified complementary medicine teaching at 16 of 80 Japanese medical schools.
+paper-pmid-41491193:
+  name_en: 'Reframing learning interactions: transforming professional identity among students of traditional Korean medicine'
+  summary_en: The study follows how Korean medicine students adapt to and question professional expectations through learning interactions.
+paper-pmid-42231350:
+  name_en: 'Toward a sustainable model for novice ultrasound training: mixed-methods analysis of student portfolios and objective outcomes in Korean Medicine'
+  summary_en: Student portfolios and performance measures illuminate how beginners try to transfer ultrasound skills to new settings.
+paper-pmid-35538517:
+  name_en: Developing a best practice framework for clinical competency education in the traditional East-Asian medicine curriculum
+  summary_en: A teaching framework links clinical competency goals in traditional East Asian medicine to practice and assessment.
+paper-pmid-42194516:
+  name_en: 'An Experimental Study on the Effectiveness and Usefulness of 360° Virtual Reality Simulation in Korean Medical Education: A Pilot Study'
+  summary_en: HaniE-VR1 offered a 360-degree view of ultrasound-guided pharmacopuncture. Mean self-efficacy rose from 3.21 to 3.54.
+paper-pmid-42953647:
+  name_en: 'From observation to participation: a needs assessment of clinical clerkship in Korean medicine toward competency-based education'
+  summary_en: The study compares importance and performance in five domains and uses interviews to identify gaps in clerkship training.
+paper-pmid-43069489:
+  name_en: 'Competency Assessment for Ultrasound-Guided Pharmacopuncture in Pain Management: Development and Initial Validity Evidence for an OSCE Checklist'
+  summary_en: Two rater pairs achieved checklist ICCs of 0.972 and 0.986. The study also compared checklists with global ratings.
+paper-pmid-35885609:
+  name_en: 'Implementation of Objective Structured Clinical Examination on Diagnostic Musculoskeletal Ultrasonography Training in Undergraduate Traditional Korean Medicine Education: An Action Research'
+  summary_en: The paper describes a musculoskeletal ultrasound skills exam and reports questionnaire responses from 60 of 111 participants.
+paper-pmid-41018870:
+  name_en: Status and Needs Analysis of Korean Medicine Doctors' Continuing Professional Development
+  summary_en: A continuing education survey compares physicians’ needs with perceived gains, including social accountability.
+paper-pmid-41953548:
+  name_en: Student Satisfaction with Pharmacopuncture Education and the Need for Curriculum Improvement
+  summary_en: The study compares expectations and satisfaction among 56 students. The difference between 7.57 and 8.07 was not significant.
+paper-pmid-40589477:
+  name_en: Satisfaction with Clinical Clerkship and Its Determinants Among Korean Medicine Students
+  summary_en: Students reported limited and uneven patient contact. Instructor guidance was associated with clerkship satisfaction.
+paper-pmid-42798125:
+  name_en: Qualitative analysis of a health systems science (HSS) course incorporating early clinical exposure
+  summary_en: A qualitative study of early clinical exposure examines how students placed clinical work in a wider health system.
+paper-pmid-39093797:
+  name_en: 'Challenges and solutions in developing an objective and structured clinical examination for complementary and integrative medicine: A mixed-method approach'
+  summary_en: Exam designers describe difficulties writing cases, staging encounters and defining scoring items over several rounds.
+paper-pmid-38948313:
+  name_en: 'Overcoming Barriers to Research Competency: a nationwide mixed-method study on residency training in the field of Korean medicine'
+  summary_en: A national mixed-methods study explores uneven access to research and writing support during Korean medicine residency.
+paper-pmid-39444101:
+  name_en: 'The Transformation of Acupuncture Practice Using Ultrasonography: Expert Opinions'
+  summary_en: Experts describe ultrasound use in acupuncture, differences in practice and barriers to adoption.
+paper-pmid-31651181:
+  name_en: 'Teaching Clinical Trials in Korean Medicine: Novel Modules and Student Perceptions of Importance and Achievement'
+  summary_en: The course introduces clinical trials and asks students to rate both importance and their own achievement.
+surv-pmid-28462101:
+  name_en: The past, present, and future of traditional medicine education in Korea
+  summary_en: A historical account traces Korean traditional medicine education and its institutions before later curriculum reforms.
+paper-pmid-24062789:
+  name_en: Multivariate Analysis as a Method for Evaluating the Conceptual Perceptions of Korean Medicine Students regarding Phlegm Pattern
+  summary_en: Multidimensional scaling compares how 326 students grouped concepts related to phlegm patterns.
+paper-pmid-25020028:
+  name_en: Haptic simulation for acupuncture needle manipulation
+  summary_en: The study compares torque patterns at six points with agarose phantoms for haptic acupuncture simulation.
+paper-pmid-37651599:
+  name_en: Designing and Evaluating an Emotionally Responsive Virtual Patient Simulation
+  summary_en: The team built an emotionally responsive patient in Unity and collected 65 questionnaires and 19 interviews in Changzhou.
+paper-pmid-37728989:
+  name_en: 'Virtual Standardized Patients Versus Traditional Academic Training for Improving Clinical Competence Among Traditional Chinese Medicine Students: Prospective Randomized Controlled Trial'
+  summary_en: A randomized trial assigned 42 students per arm to virtual patients or usual instruction and assessed learning during and after training.
+paper-pmid-26256132:
+  name_en: Educational efficacy of objective structured clinical examination on clinical training of traditional Chinese medicine - A qualitative study
+  summary_en: Questionnaires from 37 trainees examine learning experiences across five structured clinical examinations.
+paper-doi-77d731e14fde:
+  name_en: Acupuncture and Tuina Knowledge Graph for Ancient Literature of Traditional Chinese Medicine
+  summary_en: The pipeline recognizes entities and extracts relations from classical acupuncture and tuina texts to build a graph.
+paper-doi-466a409f2d69:
+  name_en: Construction of a Traditional Chinese Medicine Dao Yin Science Knowledge Graph Based on Neo4j *
+  summary_en: BERT-CRF identifies Dao Yin terms. Seven types of relations in Neo4j support Cypher queries.
+paper-doi-b42f7d3318b0:
+  name_en: Auxiliary Diagnosis Based on the Knowledge Graph of TCM Syndrome
+  summary_en: Reasoning paths through symptoms and causes explain how several candidate patterns can arise from one presentation.
+paper-doi-1c581c6e8db7:
+  name_en: Study on application of knowledge graph in TCM pediatric treatment of Disease
+  summary_en: The paper considers how a pediatric medicine graph could help parents navigate scattered online learning materials.
+paper-doi-65e443db834c:
+  name_en: Personalized Diagnostic Modal Discovery of Traditional Chinese Medicine Knowledge Graph
+  summary_en: A general theory graph provides a baseline for studying diagnostic patterns in individual practitioners’ records.
+paper-doi-2784f5026dad:
+  name_en: Research and Construction of Marine Chinese Medicine Formulas Knowledge Graph
+  summary_en: Researchers organized 7,353 literature entries and additional modern sources to support retrieval of marine medicines and formulas.
+paper-doi-95ef99166e63:
+  name_en: Design of Knowledge Graph of Traditional Chinese Medicine Prescription and Knowledge Analysis of Implicit Relationship
+  summary_en: The authors examined co-occurrence in 41 formulas from early COVID-19 reports available through March 2020.
+paper-doi-853869d23058:
+  name_en: Research on Traditional Chinese Medicine Data Mining Model Based on Traditional Chinese Medicine Basic Theories and Knowledge Graphs
+  summary_en: Linking formulas to traditional properties, flavors and meridians enables a network analysis of prescription patterns.
+paper-doi-11a7d322a8ac:
+  name_en: Construction of traditional Chinese medicine Knowledge Graph using Data Mining and Expert Knowledge
+  summary_en: Frequent-pattern mining filters incidental combinations in electronic records before expert knowledge informs graph construction.
+paper-doi-aea002e62250:
+  name_en: Study on construction and application of knowledge graph of TCM diagnosis and treatment of viral hepatitis B
+  summary_en: A hepatitis B case study explores entity identification and visualization of traditional medicine concepts.
+paper-doi-4bce18b50c22:
+  name_en: Construction for ontology of stroke in Traditional Chinese Medicine
+  summary_en: The stroke ontology describes 69 classes, 456 instances and 2,219 axioms with object and data properties.
+paper-doi-e8d3067f95ff:
+  name_en: Knowledge Question-Answering System Based on Knowledge Graph of Traditional Chinese Medicine
+  summary_en: A question answering system maps natural-language questions to structured lookups in a Neo4j graph.
+paper-doi-b2b534a765d3:
+  name_en: Research and implementation of intelligent question answering system based on knowledge Graph of traditional Chinese medicine
+  summary_en: A herbal question answering system draws on about 7,000 entities in nine categories and seven relation types.
+paper-doi-f831d1694236:
+  name_en: TCM Intelligent Recommendation Based on Multimodal Knowledge Graph Attention Network
+  summary_en: MKGAN integrates heterogeneous resources and learns higher-order links for recommending TCM information.
+paper-doi-5736c449f5c0:
+  name_en: Traditional Chinese Medicine Automated Diagnosis Based on Knowledge Graph Reasoning
+  summary_en: Weighted paths from symptoms to patterns yield candidate scores that are evaluated against clinical records.
+paper-doi-de621bddca04:
+  name_en: A Method for Traditional Chinese Medicine Knowledge Graph Dynamic Construction
+  summary_en: The proposed method grows a knowledge graph from user input during search.
+paper-doi-2a228a27e41e:
+  name_en: Research on Construction and Application of TCM Knowledge Graph Based on Ancient Chinese Texts
+  summary_en: A graph connects diseases, symptoms, prescriptions and medicines extracted from historical Chinese texts.
+paper-doi-37002fb1c2ca:
+  name_en: Web‐based evaluation system for closing the education gap in Kampo medicine between facilities
+  summary_en: Two schools tested 105 and 123 fourth-year students after Kampo lessons and compared responses by school and score group.
+paper-doi-7aad7c71cd3b:
+  name_en: Solution Proposal for 5 Challenges to be Resolved in Formalizing the Logical Format of Kampo-Based Diagnosis by Building Consensus Among 6 Medical Institutions Specialized in Kampo Herbal Medicine
+  summary_en: A consensus process selected 33 formulas and defined ingredients, observations and judgment criteria for Kampo research.
+paper-doi-9ac338c394c6:
+  name_en: Attitudes of Pharmacy Students at Kyushu University of Health and Welfare Toward Kampo Medicine from a Questionnaire Survey Conducted in 2012
+  summary_en: Students expressed interest but limited confidence. Earlier cohorts wanted hands-on materials and senior students preferred cases and interactions.
+paper-doi-752978e059bd:
+  name_en: Prescription Prediction towards Computer-Assisted Diagnosis for Kampo Medicine
+  summary_en: Six methods including neural networks and random forests were compared for predicting common Kampo prescriptions at different sample sizes.
+paper-doi-f1c23dcc61f2:
+  name_en: Standardization of Kampo Medical Findings in a Specialized Kampo Medical Service Facility
+  summary_en: One specialist service defined criteria for 120 symptoms and 12 tongue, six pulse and ten abdominal observations.
+paper-doi-2964f62dcca9:
+  name_en: Development of a medical education program with abdominal palpation simulators to support the understanding of traditional Japanese (kampo) medicine in beginners
+  summary_en: A pilot abdominal palpation exercise had high accuracy but a design unsuited to measuring educational benefit. A subsequent program revisited the task.
+paper-doi-623031947998:
+  name_en: Improvement of A Simulator Production Project for Abdominal Palpation in Kampo Medical Training
+  summary_en: A simulator project used resistance, sound and pressure switches to model feedback during abdominal palpation.
+paper-pmid-28253878:
+  name_en: 'The education of traditional Japanese (Kampo) medicine: surveys of training hospitals and residents'
+  summary_en: Separate surveys captured hospital and resident perspectives on Kampo education, including 816 valid hospital responses.
+paper-doi-fe28405844cb:
+  name_en: A TCM Question and Answer System Based on Medical Records Knowledge Graph
+  summary_en: A record-based graph links herbs, prescriptions, diseases and symptoms. The reported accuracy was 93.4% with five candidates.
+paper-doi-513a7d684044:
+  name_en: Evaluation of Kampo disease states using facial images
+  summary_en: The study compares facial image estimates with a physician’s five-level ratings using mean squared error.
+paper-doi-b1de5d73685b:
+  name_en: Creating a Diagnostic Assistance System for Diseases in Kampo Medicine
+  summary_en: Paired glossy and non-glossy tongue images support a Kampo image assessment model with data augmentation.
+paper-pmid-39049066:
+  name_en: 'Faculty standardized patients versus traditional teaching method to improve clinical competence among traditional Chinese medicine students: a prospective randomized controlled trial'
+  summary_en: A randomized trial with 90 students compared faculty role-play, professional standardized patients and conventional teaching, including costs.
+paper-pmid-38783257:
+  name_en: 'Barriers and future improvements of workplace-based learning in Korean medicine clinical clerkship: perspectives of graduates'
+  summary_en: Graduate interviews examine how workplace learning prepared new practitioners for real duties and where gaps remained.
+paper-pmid-37020221:
+  name_en: 'Student standardized patients versus occupational standardized patients for improving clinical competency among TCM medical students: a 3-year prospective randomized study'
+  summary_en: The study compares peer role-play, professional standardized patients and usual teaching across knowledge and practical assessments.
+paper-pmid-35145853:
+  name_en: 'Assessment of clinical competency among TCM medical students using standardized patients of traditional Chinese medicine: A 5-year prospective randomized study'
+  summary_en: A five-year evaluation compares standardized patients with usual instruction on tasks including clinical documentation.
+surv-pmid-42633696:
+  name_en: 'Clinical Teaching Models in Traditional Chinese Medicine: Historical Evolution and Contemporary Integration'
+  summary_en: The review examines how apprenticeship transmits tacit knowledge and how programs combine it with modern instruction.
+paper-pmid-41488065:
+  name_en: A three-dimensional clinical teaching model integrating CBL and PBL for ophthalmology clerkship in traditional Chinese and Western medicine
+  summary_en: An ophthalmology clerkship combined case-based and problem-based learning. Mean satisfaction was 4.54 out of five.
+paper-pmid-41982534:
+  name_en: 'Impact of a combined case-based and evidence-based medicine teaching approach in traditional Chinese orthopedic residency training: a single-center, retrospective educational study'
+  summary_en: A single-center retrospective study compares conventional instruction with combined case and evidence-based learning in orthopedic residency.
+surv-pmid-38052086:
+  name_en: Integrating traditional apprenticeship and modern educational approaches in traditional Chinese medicine education
+  summary_en: A review of 70 articles compares how apprenticeship and contemporary courses support knowledge transfer and skill development.
+paper-pmid-37766919:
+  name_en: 'From the West to the East: an evidence-based educational reform for modern medical students in traditional Chinese medicine learning'
+  summary_en: A Xiangya survey drew on student and teacher feedback to identify learning barriers and inform curriculum changes.
+surv-pmid-27056584:
+  name_en: 'Critical Review of Data Evaluation in Teaching Clinics of Traditional Chinese Medicine Outside China: Implications for Education'
+  summary_en: Seven articles covering six studies informed this review of how teaching clinics outside China documented patient characteristics and complaints.
+paper-doi-cecff52b1fb1:
+  name_en: 'Artificial Intelligence Literacy and Educational Needs among Students at a Korean Medicine College: A Mixed-Methods Study'
+  summary_en: This preprint examines AI literacy and curriculum needs among 562 Wonkwang students using a survey and interviews.
+paper-doi-737e0507f501:
+  name_en: 'Self-reported artificial intelligence readiness and educational exposure among Korean medicine students: a cross-sectional survey'
+  summary_en: This preprint examines a Korean 22-item AI readiness scale across 12 schools, with 64 pilot and 119 main survey responses.
+ds-figshare-28478854:
+  name_en: Kampo e-learning study slides
+  summary_en: The publisher lists a PowerPoint file as Supplement 1 to the e-learning study.
+ds-figshare-4720606:
+  name_en: Kampo training hospital questionnaire
+  summary_en: The hospital form asks about Kampo instruction and complements the resident survey.
+ds-figshare-4720615:
+  name_en: Kampo post-residency questionnaire
+  summary_en: The resident form records learning experiences after training for comparison with the hospital form.
+ds-figshare-7320365:
+  name_en: Six-year pharmacy curriculum survey
+  summary_en: The questionnaire identifies how pharmacy schools organize Kampo teaching in six-year programs.
+ds-figshare-19424831:
+  name_en: Kampo OSCE competencies and blueprint
+  summary_en: Supplement 1 connects competencies, the exam blueprint and basic terms to define what the exam tests.
+ds-figshare-19424834:
+  name_en: Kampo OSCE simulated patient scenario
+  summary_en: Supplement 2 sets the encounter for the person playing the patient. Compare it with the examiner’s checklist.
+ds-figshare-19424837:
+  name_en: Kampo OSCE assessment chart
+  summary_en: Supplement 3 records performance. Read it with the paper’s agreement analysis to interpret examiner scores.
+ds-figshare-19424840:
+  name_en: Kampo OSCE participant characteristics
+  summary_en: Supplement 4 describes participants and helps readers assess relevance to other training stages.
+ds-figshare-19424843:
+  name_en: Kampo OSCE timetable
+  summary_en: Supplement 5 gives the schedule for checking time constraints on simulated encounters.
+ds-figshare-25893770:
+  name_en: Korean clerkship interviews, supplement 1
+  summary_en: The first Word file accompanies the graduate interview study. The registry supplies a file name but no itemized contents.
+ds-figshare-25893900:
+  name_en: Korean clerkship interviews, supplement 2
+  summary_en: The study lists a second Word attachment with a DOI distinct from Supplement 1.
+ds-figshare-26367956:
+  name_en: Faculty recruitment for TCM role-play
+  summary_en: Supplement 1 describes recruiting faculty members to portray patients.
+ds-figshare-26368543:
+  name_en: Preparing faculty and professional patients
+  summary_en: Supplement 2 describes how faculty and professional standardized patients prepared for their roles.
+ds-figshare-26753338:
+  name_en: Course schedule and formative assessment
+  summary_en: Supplement 3 links the timetable with formative assessment so readers can locate feedback in the course.
+ds-figshare-26753341:
+  name_en: Modified Mini-CEX and in-person scoring
+  summary_en: Supplement 4 provides separate tables for the modified Mini-CEX and in-person clinical exam scoring.
+ds-figshare-26753344:
+  name_en: Faculty and professional patient costs
+  summary_en: Supplement 5 compares costs for two staffing models. Local estimates require local time and pay assumptions.
+ds-kyushu-sokan-idan:
+  name_en: Sōkan idan · Kyushu transcription
+  summary_en: The 1713 volume includes medical exchanges between Japanese and Korean physicians. The depositor indexes columns across 47 images and marks readings and notes in TXT, JSON and TEI XML.
+paper-tibetan-rag:
+  name_en: Traceable Cross-Source RAG for Chinese Tibetan Medicine Question Answering
+  summary_en: This preprint allocates retrieval across knowledge bases, uses an alignment graph to combine evidence and generates answers with openPangu-Embedded-7B.
+preprint-acuvr:
+  name_en: 'AcuVR: Enhancing Acupuncture Training Workflow with Virtual Reality'
+  summary_en: This preprint combines medical imaging with anatomy models in a virtual practice environment evaluated by eight students and practitioners.
+paper-osf-rd6cs:
+  name_en: 'Large Language Models in Traditional Korean Medicine: A Scoping Review of Current Applications and Research Landscape'
+  summary_en: This registration outlines a review of language models in Korean medicine using JBI methods and PRISMA-ScR reporting.
+paper-osf-7zwqs:
+  name_en: 'An integrated AI workflow for a Korean medicine clinic: 3D facial diagnostics, RAG-based electronic medical records, and computational molecular prescription'
+  summary_en: This OSF project describes a proposed workflow combining 3D facial analysis, retrieval-augmented records and computational modeling.

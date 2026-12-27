@@ -1384,6 +1384,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[TCM-Tongue]({tongue}) · [DMT]({dmt}) | "
                      f"[{t('13 份资料与标注', '13 datasets and labels')}]({path}) · "
                      f"[{t('舌象、脉象和闻诊怎么比', 'Comparing tongue, pulse and voice')}](data/research/2026-12-27-diagnostic-signals.md{'' if zh else '#english'}) |")
+    if {"kampobench", "ds-kampobench", "paper-pmid-35337317"} <= index.keys():
+        path = "data/research/2026-12-28-clinical-exams.md" + ("" if zh else "#english")
+        rubric = index["paper-pmid-35337317"]["links"]["DOI"]
+        code = index["ds-kampobench"]["links"]["评测代码"]
+        lines.append(f"| {t('评测多轮问诊', 'Evaluate clinical interviews')} | "
+                     f"[KampoBench]({code}) · [{t('临床技能考试', 'Kampo OSCE')}]({rubric}) | "
+                     f"[{t('脚本、评分表与题库权限', 'Scripts, rubrics and access')}]({path}) |")
     if {"hf-hanviet-yhct", "hf-hanviet-yhct-v2", "ds-yhct-pilot"} <= index.keys():
         path = "data/research/2026-12-28-medical-translation.md" + ("" if zh else "#english")
         cfg = index["hf-hanviet-yhct-v2"]["links"]["推理设置"]

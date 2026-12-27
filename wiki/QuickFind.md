@@ -165,7 +165,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（542）
+## 数据版本与访问（559）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -365,6 +365,7 @@
 | 2026 | 京都藏《松斋医话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765637>) |
 | 2026 | 京都藏《祐之医话》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24766116>) |
 | 2026 | 京都藏《转翁医谭》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765922>) |
+| 2026 | 九州大学藏《桑韓醫談》逐栏转写 · 0.2.0 · 在线阅读 | [记录](<https://doi.org/10.5281/zenodo.24442206>) |
 | 2026 | LEAF · 呼吸系统病历筛选脚本与症状特征表 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22994254>) · [出处](<https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full>) |
 | 2026 | LingLanMedBench 多任务中医评测基准 · ce9d6819 · 文件可见 | [记录](<https://github.com/TCMAI-BJTU/LingLan>) · [版本](<https://huggingface.co/datasets/TCMLLM/LingLan/tree/ce9d6819df59691b20916ac18554fec46cbf761d>) · [出处](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | 灵枢症状中心上下文知识图谱 · 可在线查阅 | [记录](<https://www.tcmkg.com/>) · [出处](<https://arxiv.org/abs/2608.20402>) |
@@ -492,6 +493,7 @@
 | 2025 | 古代经典名方关键信息表 · 公开下载 | [记录](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) |
 | 2025 | 中成药公开数据集（RAG-CPMF） · 核对发布页 | [记录](<https://gitee.com/tcmdoc/cpm>) · [出处](<https://doi.org/10.1016/j.phrs.2025.107883>) |
 | 2025 | DG-SpanTCM 中医电子病历嵌套实体语料 · 向作者申请 | [记录](<https://doi.org/10.1038/s41598-025-22283-w>) |
+| 2025 | 日本汉方在线教学研究演示附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.28478854.v1>) |
 | 2025 | 174 首方剂的功效预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=d59629364a0c4b8dbb67e7f9a44c3ed2>) · [出处](<https://doi.org/10.57760/sciencedb.25859>) |
 | 2025 | 174 首经典方剂的标准化组成表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105>) · [出处](<https://doi.org/10.57760/sciencedb.25857>) |
 | 2025 | GPFD · Global Polyherbal Formulation Database · 公开入口 | [记录](<https://gtmpd.com/>) · [出处](<https://doi.org/10.1186/s13020-025-01145-7>) |
@@ -560,6 +562,13 @@
 | 2024 | DragonTCM · 57e19c6b · 文件可见 | [记录](<https://huggingface.co/datasets/f-galkin/DragonTCM>) · [版本](<https://huggingface.co/datasets/f-galkin/DragonTCM/tree/57e19c6bb7aaf62feacbba97aa84d9baecd05582>) |
 | 2024 | 舌象图像与三项特征标注 · 七种处理版本 · 5fdf03fe · 需核对同意和使用范围 | [记录](<https://huggingface.co/datasets/e1010101/tongue-images-384>) · [版本](<https://huggingface.co/datasets/e1010101/tongue-images-384/tree/5fdf03fe4958f3027cc87abce34f0712ecdafc99>) |
 | 2024 | Famous Old TCM Doctors Cases · 57d088e3 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors>) · [版本](<https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors/tree/57d088e30e780ba76b651a6807e23a15fd418027>) |
+| 2024 | 韩医毕业生实习访谈研究附件一 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.25893770.v1>) |
+| 2024 | 韩医毕业生实习访谈研究附件二 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.25893900.v1>) |
+| 2024 | 中医标准化病人教学如何招募教师 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.26367956.v1>) |
+| 2024 | 中医教师和职业标准化病人的培训方法 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.26368543.v1>) |
+| 2024 | 标准化病人课程安排与过程评价 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.26753338.v1>) |
+| 2024 | 中医临床教学的 Mini-CEX 与线下考试评分表 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.26753341.v1>) |
+| 2024 | 教师和职业标准化病人的成本对照 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.26753344.v1>) |
 | 2024 | 国医典藏（中国中医古籍数字资源库） · 机构或授权 | [记录](<https://gydc-v4.cintcm.cn/>) |
 | 2024 | 中药异构网络结构集 · v6 · 公开记录 | [记录](<https://doi.org/10.1016/j.dib.2024.110962>) |
 | 2024 | HWTCMBench 中医能力评测集 · dd9cdf56 · 文件可见 | [记录](<https://huggingface.co/datasets/Monor/hwtcm>) · [版本](<https://huggingface.co/datasets/Monor/hwtcm/tree/dd9cdf56c1d7d1a5c7b17d02f3ff5b50928b3b8f>) |
@@ -629,6 +638,11 @@
 | 2022 | 中文医疗社区问答与知识图谱 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=96a9880be8804cc1b69b4ec26d48a6c2>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00066>) |
 | 2022 | 韩医推拿腰椎判读一致性研究数据 · 向作者申请 | [记录](<https://doi.org/10.3390/diagnostics12112732>) |
 | 2022 | CTCMD · 中医药资料归档的三个版本 · 3 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.20219069.v3>) |
+| 2022 | 汉方临床考试的能力要求与考题设计 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424831.v1>) |
+| 2022 | 汉方临床考试的模拟病人脚本 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424834.v1>) |
+| 2022 | 汉方临床考试的评分表 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424837.v1>) |
+| 2022 | 汉方临床考试的参加者特征 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424840.v1>) |
+| 2022 | 汉方临床考试的时间安排 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424843.v1>) |
 | 2022 | HIT 2.0 草药成分靶点库 · 仅核到论文 | [记录](<http://hit2.badd-cao.net/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/>) |
 | 2022 | IMCS-21 智能医疗问诊对话 · 文件可见 | [记录](<https://doi.org/10.1093/bioinformatics/btac817>) |
 | 2022 | 韩医处方预测研究的 KDC 样本 · 向作者申请 | [记录](<https://www.mdpi.com/2218-273X/12/11/1604>) |
@@ -673,6 +687,7 @@
 | 2019 | webMedQA 在线医疗咨询问答 · 文件可见 | [记录](<https://doi.org/10.1186/s12911-019-0761-8>) |
 | 2018 | cMedQA2 中文社区医疗问答 · 2.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA2>) |
 | 2018 | 傣药基原植物数据库 · 公开入口 | [记录](<https://espc.cubg.cn/daim/index/index.html>) |
+| 2018 | 日本六年制药学院校汉方教育问卷 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.7320365.v1>) |
 | 2018 | 京都大学富士川文库数字古医书 · 逐件核权 | [记录](<https://rmda.kulib.kyoto-u.ac.jp/collection/fujikawa>) |
 | 2018 | KampoDB · 公开入口 | [记录](<https://wakanmoview.inm.u-toyama.ac.jp/kampo/>) · [出处](<https://doi.org/10.1038/s41598-018-29516-1>) |
 | 2018 | 庆应义塾大学富士川文库古医书 · 逐件核权 | [记录](<https://dcollections.lib.keio.ac.jp/ja/koisho>) |
@@ -684,6 +699,8 @@
 | 2017 | 葡语针灸诊断与选穴一致性资料 · 1 · 文件可见 | [记录](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) · [出处](<https://doi.org/10.17632/kbgsnjtbvy.1>) |
 | 2017 | cMedQA v1 中文社区医疗问答 · 1.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA>) · [出处](<https://doi.org/10.3390/app7080767>) |
 | 2017 | 《东医宝鉴》初刊与校勘本书目 · 核对发布页 | [记录](<https://info.mediclassics.kr/bookshelf/books/dybg_origin>) |
+| 2017 | 日本培训医院的汉方教学调查表 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.4720606.v1>) |
+| 2017 | 日本住院医师培训后的汉方学习问卷 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.4720615.v1>) |
 | 2017 | 香港浸会大学中药方剂图像数据库 · 可在线查阅 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/cmfid/>) |
 | 2017 | TCM-Mesh 中药网络药理学分析库 · 仅核到论文 | [记录](<https://doi.org/10.1038/s41598-017-03039-7>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/>) |
 | 2016 | 韩医古典数据库 Mediclassics 检索指南 · 在线阅读 | [记录](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) |
