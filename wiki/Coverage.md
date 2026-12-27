@@ -63,7 +63,7 @@ Each entry has access and rights notes. Some require an application or have only
 | --- | --- | --- |
 | ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料） | 2026-12-27 |  [[论文](https://arxiv.org/abs/2507.15275)] [[论文正文](https://arxiv.org/html/2507.15275v1)] |
 | Acusynth 选穴频率资料 | 2026-12-27 |  [[论文](https://doi.org/10.1089/acu.2024.0048)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39712517/)] [[学校档案](https://khu.elsevierpure.com/en/publications/front-mu-and-back-shu-acupoint-selection-patterns-data-mining-and/)] |
-| HIT 2.0 草药成分靶点库 | 2026-12-27 |  [[网站](http://hit2.badd-cao.net/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/)] [[DOI](https://doi.org/10.1093/nar/gkab1011)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34986599/)] |
+| HIT 2.0 草药成分靶点库 | 2026-12-27 |  [[网站](http://hit2.badd-cao.net/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/)] [[DOI](https://doi.org/10.1093/nar/gkab1011)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34986599/)] [[初版论文](https://doi.org/10.1093/nar/gkq1165)] |
 | LTM-TCM 中西医分子表型链接库 | 2026-12-27 |  [[原网站](http://cloud.tasly.com/#/tcm/home)] [[DOI](https://doi.org/10.1016/j.phrs.2022.106185)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35306140/)] |
 | SuperTCM 中药生物文化数据库 | 2026-12-27 |  [[原网站](http://tcm.charite.de/supertcm)] [[论文](https://europepmc.org/article/MED/34656056)] [[DOI](https://doi.org/10.1016/j.biopha.2021.112315)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34656056/)] |
 | TCMAnalyzer 中药化学信息学分析平台 | 2026-12-27 |  [[原网站](http://www.rcdd.org.cn/tcmanalyzer)] [[论文](https://pubmed.ncbi.nlm.nih.gov/29420025/)] [[DOI](https://doi.org/10.1021/acs.jcim.7b00549)] |
@@ -116,7 +116,7 @@ Each entry has access and rights notes. Some require an application or have only
 | MedDialog 中英医疗对话 | 2026-12-26 |  [[正式发表](https://aclanthology.org/2020.emnlp-main.743/)] [[项目说明](https://github.com/sidney1994/Medical-Dialogue-System)] [[论文](https://arxiv.org/abs/2004.03329)] [[旧仓库（本次无法访问）](https://github.com/UCSD-AI4H/Medical-Dialogue-System)] |
 | 舌象、声音与脉象联合体质辨识配套数据 | — |  [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)] |
 | 中医药知识服务平台 | 2026-12-27 |  [[网站](https://www.tcmkb.cn/)] [[分中心介绍](https://www.ckcest.cn/entry/center/tcm)] |
-| TCMID 2.0 中医药整合数据库 | 2026-12-26 |  [[原网站](http://www.megabionet.org/tcmid/)] [[数据](https://zenodo.org/records/8066910)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)] [[DOI](https://doi.org/10.1093/nar/gkx1028)] |
+| TCMID 2.0 中医药整合数据库 | 2026-12-26 |  [[原网站](http://www.megabionet.org/tcmid/)] [[数据](https://zenodo.org/records/8066910)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)] [[DOI](https://doi.org/10.1093/nar/gkx1028)] [[初版论文](https://doi.org/10.1093/nar/gks1100)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29106634/)] |
 
 </details>
 
