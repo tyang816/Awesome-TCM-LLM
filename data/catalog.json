@@ -1659,7 +1659,8 @@
         "medchatzh",
         "paper-pmid-41436487",
         "paper-pmid-40669043",
-        "surv-pmid-42388248"
+        "surv-pmid-42388248",
+        "paper-pmid-42649519"
       ]
     },
     {
@@ -1725,7 +1726,10 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "vitcm-llm",
@@ -2140,7 +2144,10 @@
         }
       ],
       "research_data_access": "author-request",
-      "base_model_note": "Methods: DeepSeek-LLM-7B. Abstract: DeepSeek R1. Checkpoint not independently verified."
+      "base_model_note": "Methods: DeepSeek-LLM-7B. Abstract: DeepSeek R1. Checkpoint not independently verified.",
+      "related_ids": [
+        "paper-pmid-42649519"
+      ]
     },
     {
       "id": "tcm-visresolve",
@@ -3549,7 +3556,10 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-09-13"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "tcm-mlkg-rag",
@@ -5022,7 +5032,8 @@
         "person-cuit-wang-yaqiang",
         "person-cdutcm-ye-ying",
         "ds-chengdu-ner-fragments",
-        "ds-chengdu-ner-supplements"
+        "ds-chengdu-ner-supplements",
+        "paper-pmid-34413968"
       ]
     },
     {
@@ -5350,7 +5361,8 @@
         "surv-tcm-xai",
         "tcm-exam-llm-eval",
         "surv-pmid-43078680",
-        "surv-pmid-42388248"
+        "surv-pmid-42388248",
+        "paper-pmid-40896354"
       ]
     },
     {
@@ -5439,7 +5451,8 @@
         "surv-han2026",
         "surv-pmid-33763147",
         "medchatzh",
-        "surv-tcm-xai"
+        "surv-tcm-xai",
+        "paper-pmid-41158176"
       ]
     },
     {
@@ -5557,7 +5570,10 @@
         "medchatzh",
         "surv-pmid-35765020",
         "survey-pmid-38464717",
-        "surv-yu2026-medcomm-ai-nano"
+        "surv-yu2026-medcomm-ai-nano",
+        "paper-pmid-40896351",
+        "paper-pmid-40896354",
+        "paper-pmid-42982505"
       ]
     },
     {
@@ -5692,7 +5708,10 @@
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "surv-chu2020",
@@ -9007,7 +9026,10 @@
       "verified_at": "2026-12-27",
       "access": "public-portal",
       "license_note": "The public landing page was checked. Interactive searches and bulk data access were not tested. No separate licence for redistributing the database was verified. Check provider and upstream terms before reuse.",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-37829020"
+      ]
     },
     {
       "id": "ds-itcm",
@@ -10769,7 +10791,11 @@
       "article_number": "53",
       "related_ids": [
         "paper-pmid-34603473",
-        "person-zhu-yan"
+        "person-zhu-yan",
+        "paper-pmid-38274445",
+        "paper-pmid-40328309",
+        "paper-pmid-40896351",
+        "paper-pmid-41158176"
       ]
     },
     {
@@ -11011,7 +11037,10 @@
       "first_author": "Yang Hu",
       "pages": "708-721",
       "volume": "51",
-      "arxiv_version": "1802.02203v4"
+      "arxiv_version": "1802.02203v4",
+      "related_ids": [
+        "paper-pmid-34413968"
+      ]
     },
     {
       "id": "hist-2022-deep-learning-multi-label-to",
@@ -13300,7 +13329,10 @@
         "DOI": "https://doi.org/10.1016/j.jep.2022.115109"
       },
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "kg-herb-fitee",
@@ -14203,7 +14235,10 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41830874/"
       },
       "status": "published",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-42909782"
+      ]
     },
     {
       "id": "acukg",
@@ -19127,7 +19162,8 @@
         "surv-wang2026-tcm-rd-ai",
         "survey-pmid-38464717",
         "surv-shataer2025",
-        "surv-han2026"
+        "surv-han2026",
+        "paper-pmid-42909782"
       ]
     },
     {
@@ -19552,7 +19588,10 @@
       "declared_licenses": [
         "cc-by-4.0"
       ],
-      "listed_files": 1
+      "listed_files": 1,
+      "related_ids": [
+        "paper-tcmcpd"
+      ]
     },
     {
       "id": "ds-acu-cpg",
@@ -19690,7 +19729,8 @@
       "license_note": "Check article, data and software terms separately. Access to bibliographic records does not grant reuse rights.",
       "article_number": "40",
       "related_ids": [
-        "paper-pmid-33631381"
+        "paper-pmid-33631381",
+        "paper-pmid-34671408"
       ]
     },
     {
@@ -20536,7 +20576,10 @@
         "DOI": "https://doi.org/10.2196/17821"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "shanghan-physica-net",
@@ -20620,7 +20663,10 @@
         "DOI": "https://doi.org/10.1016/j.imr.2023.101019"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "acu-gnn-bert",
@@ -22244,7 +22290,10 @@
         "DOI": "https://doi.org/10.2174/0113862073293191240212091028"
       },
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-gout-clusters"
+      ]
     },
     {
       "id": "pediatric-tuina-adhd",
@@ -34341,7 +34390,8 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "person-li-shao"
+        "person-li-shao",
+        "paper-pmid-31662790"
       ],
       "first_author": "Shao Li",
       "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
@@ -35078,7 +35128,10 @@
       },
       "doi": "10.1016/j.eng.2021.06.014",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "he2024-gpts-kg-extract",
@@ -47755,7 +47808,7 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18930523/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2008.10.18",
       "doi": "10.1016/s0140-6736(08)61354-9",
       "venue": "The Lancet",
@@ -47765,7 +47818,11 @@
         "Wellcome Trust Centre for the History of Medicine",
         "University College London"
       ],
-      "summary_zh": "Jin-Ling Tang、Baoyan Liu、Kan-Wen Ma 等于 2008.10.18 发表在 The Lancet 的中医药研究论文，围绕“Traditional Chinese medicine”展开系统研究与分析。"
+      "summary_zh": "Jin-Ling Tang、Baoyan Liu、Kan-Wen Ma 等于 2008.10.18 发表在 The Lancet 的中医药研究论文，围绕“Traditional Chinese medicine”展开系统研究与分析。",
+      "related_ids": [
+        "paper-pmid-41015814",
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777",
@@ -47780,11 +47837,14 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/12522228/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2003.01.09",
       "doi": "10.1126/science.299.5604.188",
       "venue": "Science",
-      "summary_zh": "Dennis Normile 等于 2003.01.09 发表在 Science 的中医药研究论文，围绕“The New Face of Traditional Chinese Medicine”展开系统研究与分析。"
+      "summary_zh": "Dennis Normile 等于 2003.01.09 发表在 Science 的中医药研究论文，围绕“The New Face of Traditional Chinese Medicine”展开系统研究与分析。",
+      "related_ids": [
+        "paper-pmid-37829020"
+      ]
     },
     {
       "id": "surv-ayurveda-and-traditional-chinese-medicine-a-comp-2005-f41f4381",
@@ -47824,14 +47884,17 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/7652926/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "1995.06.01",
       "doi": "10.1016/s0165-6147(00)89019-7",
       "venue": "Trends in Pharmacological Sciences",
       "orgs": [
         "Liverpool John Moores University"
       ],
-      "summary_zh": "Kelvin Chan 等于 1995.06.01 发表在 Trends in Pharmacological Sciences 的中医药综述论文，围绕“Progress in traditional Chinese medicine”展开系统研究与分析。"
+      "summary_zh": "Kelvin Chan 等于 1995.06.01 发表在 Trends in Pharmacological Sciences 的中医药综述论文，围绕“Progress in traditional Chinese medicine”展开系统研究与分析。",
+      "related_ids": [
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
@@ -47848,7 +47911,7 @@
         "PDF": "https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2013.06.13",
       "doi": "10.1186/1472-6882-13-132",
       "venue": "BMC Complementary and Alternative Medicine",
@@ -47859,7 +47922,11 @@
         "Hong Kong Baptist University",
         "Université libre de Bruxelles"
       ],
-      "summary_zh": "Qihe Xu、Rudolf Bauer、Bruce M. Hendry、Tai‐Ping Fan、Zhongzhen Zhao、Pierre Duez等 等于 2013.06.13 发表在 BMC Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“The quest for modernisation of traditional Chinese medicine”展开系统研究与分析。"
+      "summary_zh": "Qihe Xu、Rudolf Bauer、Bruce M. Hendry、Tai‐Ping Fan、Zhongzhen Zhao、Pierre Duez等 等于 2013.06.13 发表在 BMC Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“The quest for modernisation of traditional Chinese medicine”展开系统研究与分析。",
+      "related_ids": [
+        "paper-pmid-38584602",
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "surv-traditional-chinese-medicine-in-covid-19-2021-f067988c",
@@ -47876,7 +47943,7 @@
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8450055/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2021.09.19",
       "doi": "10.1016/j.apsb.2021.09.008",
       "venue": "Acta Pharmaceutica Sinica B",
@@ -47887,7 +47954,11 @@
         "First Teaching Hospital of Tianjin University of Traditional Chinese Medicine",
         "University of Oxford"
       ],
-      "summary_zh": "Ming Lyu、Guanwei Fan、Guangxu Xiao、Taiyi Wang、Dong Wu Xu、Jie Gao等 等于 2021.09.19 发表在 Acta Pharmaceutica Sinica B 的中医药综述论文，围绕“Traditional Chinese medicine in COVID-19”展开系统研究与分析。"
+      "summary_zh": "Ming Lyu、Guanwei Fan、Guangxu Xiao、Taiyi Wang、Dong Wu Xu、Jie Gao等 等于 2021.09.19 发表在 Acta Pharmaceutica Sinica B 的中医药综述论文，围绕“Traditional Chinese medicine in COVID-19”展开系统研究与分析。",
+      "related_ids": [
+        "paper-pmid-41015814",
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "paper-traditional-chinese-medicine-for-dementia-2021-981307d1",
@@ -48164,7 +48235,7 @@
         "PDF": "https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc04107k"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2024.10.23",
       "doi": "10.1039/d4sc04107k",
       "venue": "Chemical Science",
@@ -48174,7 +48245,11 @@
         "Asia University",
         "China Medical University Hospital"
       ],
-      "summary_zh": "Zhilin Song、Guanxing Chen、Calvin Yu‐Chian Chen 等于 2024.10.23 发表在 Chemical Science 的中医药综述论文（开放获取），围绕“AI empowering traditional Chinese medicine?”展开系统研究与分析。"
+      "summary_zh": "Zhilin Song、Guanxing Chen、Calvin Yu‐Chian Chen 等于 2024.10.23 发表在 Chemical Science 的中医药综述论文（开放获取），围绕“AI empowering traditional Chinese medicine?”展开系统研究与分析。",
+      "related_ids": [
+        "paper-pmid-40896351",
+        "surv-pmid-40995027"
+      ]
     },
     {
       "id": "paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba",
@@ -48309,7 +48384,7 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29747718/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2018.05.11",
       "doi": "10.1017/erm.2018.3",
       "venue": "Expert Reviews in Molecular Medicine",
@@ -48318,7 +48393,11 @@
         "China Academy of Chinese Medical Sciences",
         "Institute of Chinese Materia Medica"
       ],
-      "summary_zh": "Jigang Wang、Yin‐Kwan Wong、Fulong Liao 等于 2018.05.11 发表在 Expert Reviews in Molecular Medicine 的中医药综述论文，围绕“What has traditional Chinese medicine delivered for modern medicine?”展开系统研究与分析。"
+      "summary_zh": "Jigang Wang、Yin‐Kwan Wong、Fulong Liao 等于 2018.05.11 发表在 Expert Reviews in Molecular Medicine 的中医药综述论文，围绕“What has traditional Chinese medicine delivered for modern medicine?”展开系统研究与分析。",
+      "related_ids": [
+        "paper-pmid-42292209",
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8",
@@ -48410,7 +48489,8 @@
       ],
       "summary_zh": "李梢和 Bo Zhang 用清络饮、六味地黄丸等例子介绍网络药理学。先看如何从处方中找常见配伍，再看怎样把成分、靶点和疾病联系起来，提出可供验证的解释。",
       "related_ids": [
-        "person-li-shao"
+        "person-li-shao",
+        "paper-pmid-42705563"
       ],
       "first_author": "Shao LI",
       "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
@@ -48433,7 +48513,7 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22322251/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2012.02.01",
       "doi": "10.1016/j.jep.2012.01.033",
       "venue": "Journal of Ethnopharmacology",
@@ -48442,7 +48522,12 @@
         "The University of Sydney",
         "Western Sydney University"
       ],
-      "summary_zh": "Miao Jiang、Cheng Chang Lu、Chi Zhang、Jing Yang、Yong Tan、Aiping Lü等 等于 2012.02.01 发表在 Journal of Ethnopharmacology 的中医药综述论文，围绕“Syndrome differentiation in modern research of traditional Chinese medicine”展开系统研究与分析。"
+      "summary_zh": "Miao Jiang、Cheng Chang Lu、Chi Zhang、Jing Yang、Yong Tan、Aiping Lü等 等于 2012.02.01 发表在 Journal of Ethnopharmacology 的中医药综述论文，围绕“Syndrome differentiation in modern research of traditional Chinese medicine”展开系统研究与分析。",
+      "related_ids": [
+        "paper-pmid-31662790",
+        "paper-pmid-42292209",
+        "paper-aiad-syndrome"
+      ]
     },
     {
       "id": "paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565",
@@ -51453,7 +51538,14 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2026-09-07"
+      "first_publication_date": "2026-09-07",
+      "related_ids": [
+        "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde",
+        "paper-pmid-40031344",
+        "paper-pmid-29589568",
+        "paper-pmid-39175133",
+        "paper-pmid-30380087"
+      ]
     },
     {
       "id": "paper-pmid-42649519",
@@ -51494,7 +51586,11 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2026-08-26"
+      "first_publication_date": "2026-08-26",
+      "related_ids": [
+        "tcm-kllama",
+        "tcm-ds"
+      ]
     },
     {
       "id": "paper-pmid-41826748",
@@ -51575,7 +51671,11 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2025-05-21"
+      "first_publication_date": "2025-05-21",
+      "related_ids": [
+        "paper-pmid-35186106",
+        "paper-pmid-38471316"
+      ]
     },
     {
       "id": "paper-pmid-42948416",
@@ -51637,7 +51737,13 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2025-11-18"
+      "first_publication_date": "2025-11-18",
+      "related_ids": [
+        "paper-pmid-37324451",
+        "hist-2019-an-ontological-framework-for",
+        "survey-pmid-35600940",
+        "surv-shataer2025"
+      ]
     },
     {
       "id": "paper-pmid-41895302",
@@ -51891,7 +51997,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "related_ids": [
         "paper-pmid-42889100",
-        "tcm-diffrag"
+        "tcm-diffrag",
+        "paper-pmid-41158176"
       ]
     },
     {
@@ -51973,7 +52080,10 @@
       "date": "2021.03.09",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-37854059"
+      ]
     },
     {
       "id": "surv-pmid-42743664",
@@ -53095,7 +53205,10 @@
         }
       ],
       "access": "public-files",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "ds-mlec-qa"
+      ]
     },
     {
       "id": "ds-open-crc-tcm",
@@ -54520,7 +54633,8 @@
       "issue": "11",
       "pages": "1604",
       "related_ids": [
-        "ds-kdc-formula-study"
+        "ds-kdc-formula-study",
+        "paper-pmid-40031344"
       ]
     },
     {
@@ -54674,7 +54788,13 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "first_publication_date": "2026-10-23",
-      "document_type": "Letter"
+      "document_type": "Letter",
+      "related_ids": [
+        "paper-pmid-38274445",
+        "surv-tcm-xai",
+        "llm-sdat",
+        "paper-pmid-40896354"
+      ]
     },
     {
       "id": "paper-pmid-40176367",
@@ -54828,7 +54948,11 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "author_note": "The article XML and Crossref list six authors. Europe PMC repeats the third author.",
-      "first_publication_date": "2022-02-10"
+      "first_publication_date": "2022-02-10",
+      "related_ids": [
+        "paper-pmid-26224335",
+        "paper-pmid-40470052"
+      ]
     },
     {
       "id": "paper-pmid-36185091",
@@ -54915,7 +55039,10 @@
       "date": "2021.10.11",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2021-10-11"
+      "first_publication_date": "2021-10-11",
+      "related_ids": [
+        "tcm-symptom-norm"
+      ]
     },
     {
       "id": "ds-tcmphal",
@@ -54945,7 +55072,10 @@
       "access_checked_at": "2026-12-27",
       "repository_revision": "5fac16bc7c0396107e11113259da47ecce33a882",
       "revision_url": "https://github.com/hanninaa/TCMP/tree/5fac16bc7c0396107e11113259da47ecce33a882",
-      "paper_doi": "10.63317/2889b9sdvrsm"
+      "paper_doi": "10.63317/2889b9sdvrsm",
+      "related_ids": [
+        "paper-tcmphal"
+      ]
     },
     {
       "id": "ccl25-tcm-augmentation",
@@ -56290,7 +56420,10 @@
       "date": "2022.03.01",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2022-03-01"
+      "first_publication_date": "2022-03-01",
+      "related_ids": [
+        "paper-pmid-41768052"
+      ]
     },
     {
       "id": "paper-pmid-35873634",
@@ -56593,7 +56726,15 @@
       "date": "2025.08.05",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2025-08-05"
+      "first_publication_date": "2025-08-05",
+      "related_ids": [
+        "surv-ren2025",
+        "surv-wangl2025",
+        "surv-pmid-40099393",
+        "paper-pmid-34891785",
+        "paper-pmid-42909782",
+        "paper-pmid-42982505"
+      ]
     },
     {
       "id": "paper-pmid-40896351",
@@ -56652,7 +56793,13 @@
       "date": "2025.08.06",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2025-08-06"
+      "first_publication_date": "2025-08-06",
+      "related_ids": [
+        "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
+        "surv-wangl2025",
+        "paper-pmid-38759050",
+        "hist-2019-an-ontological-framework-for"
+      ]
     },
     {
       "id": "paper-pmid-41312144",
@@ -56717,7 +56864,8 @@
         "surv-wang2026-tcm-rd-ai",
         "surv-pmid-34931589",
         "surv-pmid-37246728",
-        "medchatzh"
+        "medchatzh",
+        "paper-pmid-40896354"
       ]
     },
     {
@@ -56915,7 +57063,9 @@
         "surv-pmid-39588057",
         "surv-pmid-41232152",
         "paper-pmid-42272668",
-        "paper-pmid-41377689"
+        "paper-pmid-41377689",
+        "paper-pmid-38462291",
+        "paper-pmid-41015814"
       ]
     },
     {
@@ -57008,7 +57158,8 @@
       "related_ids": [
         "surv-guo2026-ai-multimodal-tcm",
         "surv-shataer2025",
-        "surv-yu2026-medcomm-ai-nano"
+        "surv-yu2026-medcomm-ai-nano",
+        "paper-pmid-37829020"
       ]
     },
     {
@@ -57052,7 +57203,14 @@
       "date": "2019.10.01",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2019-10-01"
+      "first_publication_date": "2019-10-01",
+      "related_ids": [
+        "paper-pmid-17804209",
+        "hist-2010-herb-network",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "paper-pmid-27258404",
+        "paper-pmid-40031344"
+      ]
     },
     {
       "id": "paper-pmid-17267151",
@@ -57324,7 +57482,10 @@
       "date": "2024.01.01",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2024-01-01"
+      "first_publication_date": "2024-01-01",
+      "related_ids": [
+        "paper-pmid-40896351"
+      ]
     },
     {
       "id": "paper-pmid-38550262",
@@ -57460,7 +57621,10 @@
       "date": "2022.10.10",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2022-10-10"
+      "first_publication_date": "2022-10-10",
+      "related_ids": [
+        "paper-pmid-38274445"
+      ]
     },
     {
       "id": "paper-pmid-36203936",
@@ -58645,7 +58809,8 @@
         "paper-pmid-34891785",
         "paper-pmid-35660982",
         "paper-pmid-40933308",
-        "paper-pmid-42740172"
+        "paper-pmid-42740172",
+        "paper-back-keypoints-tian"
       ]
     },
     {
@@ -58699,7 +58864,8 @@
         "paper-pmid-39957175",
         "paper-pmid-39624458",
         "paper-pmid-41295105",
-        "paper-pmid-41620365"
+        "paper-pmid-41620365",
+        "paper-pmid-38274445"
       ]
     },
     {
@@ -59861,11 +60027,12 @@
         "主页": "https://xxjs.njucm.edu.cn/2024/0409/c465a125592/pagem.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125592/pagem.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-gong-qingyue",
@@ -59886,11 +60053,12 @@
         "主页": "https://xxjs.njucm.edu.cn/2018/0928/c465a43544/pagem.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://xxjs.njucm.edu.cn/2018/0928/c465a43544/pagem.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-ding-youwei",
@@ -59911,11 +60079,12 @@
         "主页": "https://xxjs.njucm.edu.cn/2024/0409/c465a125590/pagem.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125590/pagem.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-li-can-njucm",
@@ -59961,11 +60130,12 @@
         "主页": "https://xxjs.njucm.edu.cn/2022/0324/c465a96707/pagem.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://xxjs.njucm.edu.cn/2022/0324/c465a96707/pagem.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-wei-guohui",
@@ -59977,20 +60147,29 @@
       ],
       "year": 2026,
       "year_basis": "校方资料核查年份，不代表任职或招生年份",
-      "summary_zh": "教授，研究中医药人工智能、医学影像分析和机器学习。曾主持校内青年创新团队，讲授医学信息工程相关课程。",
+      "summary_zh": "教授、硕士生导师，研究医学影像与机器学习。校方列出的三项工作分别从紫外光谱、气相色谱和液相色谱研究中药的寒热分类。",
       "tags": [
         "supervisor",
         "university"
       ],
       "links": {
-        "主页": "https://zxxy.sdutcm.edu.cn/info/1109/2437.htm"
+        "主页": "https://zxxy.sdutcm.edu.cn/info/1109/2437.htm",
+        "2019 · J Chem Inf Model": "https://pubmed.ncbi.nlm.nih.gov/31765572/",
+        "2021 · RSC Adv": "https://pubmed.ncbi.nlm.nih.gov/35479454/",
+        "2022 · Front Chem": "https://pubmed.ncbi.nlm.nih.gov/36204146/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://zxxy.sdutcm.edu.cn/info/1109/2437.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "profile_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-31765572",
+        "paper-pmid-35479454",
+        "paper-pmid-36204146"
+      ]
     },
     {
       "id": "person-jiang-tao-shutcm",
@@ -60036,11 +60215,12 @@
         "主页": "https://dzy.cmc.edu.cn/info/1061/2697.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://dzy.cmc.edu.cn/info/1061/2697.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-tan-chaoqun",
@@ -60052,20 +60232,27 @@
       ],
       "year": 2026,
       "year_basis": "校方资料核查年份，不代表任职或招生年份",
-      "summary_zh": "学院研究生师资页列在中医药人工智能方向。具有工学背景，研究中药与人工智能的交叉应用。",
+      "summary_zh": "硕士生导师，研究用图像和成分数据评价药材与饮片质量。代表作比较药用植物的图像识别，以及新增种类只有少量样本时怎样保留旧类别的识别能力。",
       "tags": [
         "supervisor",
         "university"
       ],
       "links": {
-        "主页": "https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550"
+        "主页": "https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550",
+        "2024 · Plant Methods": "https://pubmed.ncbi.nlm.nih.gov/38822406/",
+        "2026 · Front Plant Sci": "https://pubmed.ncbi.nlm.nih.gov/41768052/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "profile_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38822406",
+        "paper-pmid-41768052"
+      ]
     },
     {
       "id": "person-liu-xiaoyi-bucm",
@@ -61505,7 +61692,8 @@
       "volume": "146",
       "pages": "105619",
       "related_ids": [
-        "person-keio-yoshino-tetsuhiro"
+        "person-keio-yoshino-tetsuhiro",
+        "paper-pmid-42401943"
       ]
     },
     {
@@ -61863,8 +62051,9 @@
         "主页": "https://medai.sdutcm.edu.cn/tdcy/zxcy1/szc.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Public institutional profile. Link and original summary only."
+      "verified_at": "2026-12-27",
+      "license_note": "Public institutional profile. Link and original summary only.",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-hu-fang-hbucm",
@@ -62013,8 +62202,9 @@
         "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Public institutional profile. Link and original summary only."
+      "verified_at": "2026-12-27",
+      "license_note": "Public institutional profile. Link and original summary only.",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-wang-pingping-sdutcm",
@@ -62038,8 +62228,9 @@
         "院所名录": "https://qdacm.sdutcm.edu.cn/info/1129/1572.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Public institutional profile. Link and original summary only."
+      "verified_at": "2026-12-27",
+      "license_note": "Public institutional profile. Link and original summary only.",
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-wang-tianhu",
@@ -65343,7 +65534,10 @@
       "date": "2022.09.01",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2022-09-01"
+      "first_publication_date": "2022-09-01",
+      "related_ids": [
+        "paper-pmid-40328309"
+      ]
     },
     {
       "id": "paper-pmid-39238154",
@@ -65422,7 +65616,12 @@
       "date": "2024.12.01",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2024-12-01"
+      "first_publication_date": "2024-12-01",
+      "related_ids": [
+        "paper-pmid-36321178",
+        "hist-2019-an-ontological-framework-for",
+        "paper-pmid-30380087"
+      ]
     },
     {
       "id": "paper-pmid-34603473",
@@ -65549,7 +65748,12 @@
       "date": "2021.08.07",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2021-08-07"
+      "first_publication_date": "2021-08-07",
+      "related_ids": [
+        "paper-pmid-24734118",
+        "tcm-clinical-ner",
+        "hist-2021-automatic-construction-of-ch"
+      ]
     },
     {
       "id": "paper-pmid-23533534",
@@ -65947,7 +66151,10 @@
       "date": "2021.10.05",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2021-10-05"
+      "first_publication_date": "2021-10-05",
+      "related_ids": [
+        "paper-pmid-38274445"
+      ]
     },
     {
       "id": "paper-pmid-34861617",
@@ -66379,7 +66586,8 @@
         "paper-pmid-40234485",
         "paper-pmid-39957175",
         "paper-pmid-38021119",
-        "paper-pmid-39624458"
+        "paper-pmid-39624458",
+        "paper-pmid-40896354"
       ]
     },
     {
@@ -66520,7 +66728,12 @@
       "date": "2026.01.01",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2026-01-01"
+      "first_publication_date": "2026-01-01",
+      "related_ids": [
+        "paper-pmid-40896354",
+        "surv-wangl2025",
+        "paper-pmid-38274445"
+      ]
     },
     {
       "id": "paper-pmid-41626222",
@@ -66591,7 +66804,8 @@
         "surv-yu2026-medcomm-ai-nano",
         "surv-pmid-39315188",
         "surv-pmid-40486280",
-        "paper-pmid-40933308"
+        "paper-pmid-40933308",
+        "surv-pmid-40995027"
       ]
     },
     {
@@ -66632,7 +66846,15 @@
       "article_number": "1336175",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2024-01-11"
+      "first_publication_date": "2024-01-11",
+      "related_ids": [
+        "surv-pmid-35765020",
+        "paper-pmid-33326391",
+        "paper-pmid-36292140",
+        "hist-2019-an-ontological-framework-for",
+        "paper-pmid-42909782",
+        "paper-pmid-42982505"
+      ]
     },
     {
       "id": "paper-pmid-40120454",
@@ -69878,7 +70100,7 @@
       "orgs": [
         "上海中医药大学中医学院"
       ],
-      "summary_zh": "中医诊断学博士生导师，研究如何记录诊法和证候信息，再用于智能分析。可对照学校的硕士和博士研究方向。",
+      "summary_zh": "中医诊断学博士生导师，研究四诊规范化与证候客观化。慢性胃炎研究比较症状筛选和多标签学习方法，允许一个病例对应多个证候。",
       "tags": [
         "university",
         "mentor"
@@ -69887,17 +70109,24 @@
         "学院简介": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157326/page.htm",
         "2026 博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf",
         "2026 硕士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
-        "博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf"
+        "博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf",
+        "2012 · Evid Based Complement Alternat Med": "https://pubmed.ncbi.nlm.nih.gov/22719781/",
+        "2014 · Comput Math Methods Med": "https://pubmed.ncbi.nlm.nih.gov/24734118/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.",
       "year_basis": "查阅公开目录或学校介绍的年份",
       "supervision_level": "doctoral",
       "supervision_source": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf",
       "supervision_checked_at": "2026-12-26",
       "supervision_source_year": 2027,
-      "supervision_source_page": 1
+      "supervision_source_page": 1,
+      "profile_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-22719781",
+        "paper-pmid-24734118"
+      ]
     },
     {
       "id": "person-lu-jianwei",
@@ -70171,14 +70400,15 @@
         "博士目录": "https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.",
       "year_basis": "查阅公开目录或学校介绍的年份",
       "supervision_level": "doctoral",
       "supervision_source": "https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf",
       "supervision_checked_at": "2026-12-26",
       "supervision_source_year": 2027,
-      "supervision_source_page": 2
+      "supervision_source_page": 2,
+      "profile_checked_at": "2026-12-27"
     },
     {
       "id": "person-sun-yan-bucm",
@@ -77578,7 +77808,10 @@
       "date": "2016.06.03",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "first_publication_date": "2016-06-03"
+      "first_publication_date": "2016-06-03",
+      "related_ids": [
+        "paper-pmid-31662790"
+      ]
     },
     {
       "id": "paper-pmid-34243140",
@@ -78160,7 +78393,8 @@
       "deposit_title": "TCM LLM Clinical Reasoning Evaluation Dataset",
       "deposit_creators": [
         "Laurel Stuart"
-      ]
+      ],
+      "title_zh": "中医大模型临床推理评测登记"
     },
     {
       "id": "ds-heilongjiang-medicinal-crop-production",
@@ -78487,7 +78721,9 @@
       "year_basis": "PubMed 卷期年。在线日期及跨库日期另核。",
       "related_ids": [
         "ds-icd11-tm",
-        "person-lyu-aiping"
+        "person-lyu-aiping",
+        "paper-pmid-38584602",
+        "paper-aiad-syndrome"
       ]
     },
     {
@@ -82634,7 +82870,8 @@
       "verified_at": "2026-12-27",
       "status": "published",
       "related_ids": [
-        "ds-tcm-mesh"
+        "ds-tcm-mesh",
+        "paper-pmid-34325669"
       ]
     },
     {
@@ -82666,7 +82903,9 @@
       "verified_at": "2026-12-27",
       "status": "published",
       "related_ids": [
-        "ds-tcm-taiwan"
+        "ds-tcm-taiwan",
+        "paper-pmid-37829020",
+        "paper-pmid-26980517"
       ]
     },
     {
@@ -82744,7 +82983,8 @@
       "verified_at": "2026-12-27",
       "status": "published",
       "related_ids": [
-        "ds-tcmgenedit"
+        "ds-tcmgenedit",
+        "paper-pmid-38584602"
       ]
     },
     {
@@ -82825,7 +83065,8 @@
       "verified_at": "2026-12-27",
       "status": "published",
       "related_ids": [
-        "ds-tcmssd"
+        "ds-tcmssd",
+        "paper-pmid-40470052"
       ]
     },
     {
@@ -83103,7 +83344,10 @@
       "issue": "2",
       "pages": "356-365",
       "verified_at": "2026-12-27",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35186106"
+      ]
     },
     {
       "id": "paper-pmid-38936309",
@@ -84935,7 +85179,9 @@
       "article_number": "1679589",
       "related_ids": [
         "person-cuit-wang-yaqiang",
-        "person-cdutcm-ye-ying"
+        "person-cdutcm-ye-ying",
+        "paper-pmid-41158176",
+        "paper-pmid-38584602"
       ]
     },
     {
@@ -85608,7 +85854,8 @@
       "pages": "873185",
       "related_ids": [
         "person-pnu-baek-jin-ung",
-        "ds-donguibogam-editions"
+        "ds-donguibogam-editions",
+        "paper-pmid-32419824"
       ]
     },
     {
@@ -85855,7 +86102,8 @@
       "pages": "1798364",
       "related_ids": [
         "person-pnu-baek-jin-ung",
-        "ds-donguibogam-editions"
+        "ds-donguibogam-editions",
+        "paper-pmid-32419824"
       ]
     },
     {
@@ -89496,7 +89744,8 @@
       "volume": "315",
       "article_number": "116693",
       "related_ids": [
-        "person-ding-changsong"
+        "person-ding-changsong",
+        "paper-pmid-40031344"
       ]
     },
     {
@@ -91781,7 +92030,10 @@
       "date": "2024.07.07",
       "volume": "13",
       "issue": "3",
-      "article_number": "101067"
+      "article_number": "101067",
+      "related_ids": [
+        "surv-pmid-40995027"
+      ]
     },
     {
       "id": "patent-kr100904084b1",
@@ -93482,7 +93734,8 @@
         "paper-pmid-41202382",
         "person-yang-kuo-bjtu",
         "person-zhou-xuezhong",
-        "tool-htinet2"
+        "tool-htinet2",
+        "paper-pmid-42705563"
       ]
     },
     {
@@ -93583,7 +93836,9 @@
         "paper-pmid-41606625",
         "paper-pmid-30380087",
         "paper-prescdrl-2024",
-        "person-yang-kuo-bjtu"
+        "person-yang-kuo-bjtu",
+        "paper-pmid-40031344",
+        "paper-aiad-syndrome"
       ]
     },
     {
@@ -93684,7 +93939,8 @@
         "paper-pmid-39175133",
         "paper-pmid-30867892",
         "person-yang-kuo-bjtu",
-        "person-zhou-xuezhong"
+        "person-zhou-xuezhong",
+        "paper-pmid-42705563"
       ]
     },
     {
@@ -93742,7 +93998,13 @@
         "paper-pmid-34603473",
         "person-yang-kuo-bjtu",
         "person-zhou-xuezhong",
-        "ds-symmap"
+        "ds-symmap",
+        "paper-pmid-40328309",
+        "paper-pmid-42705563",
+        "paper-pmid-38584602",
+        "paper-pmid-40031344",
+        "paper-pmid-37854059",
+        "paper-pmid-37829020"
       ]
     },
     {
@@ -100472,7 +100734,10 @@
       "date": "2025.08.01",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
-      "first_publication_date": "2025-08-01"
+      "first_publication_date": "2025-08-01",
+      "related_ids": [
+        "paper-pmid-37829020"
+      ]
     },
     {
       "id": "paper-pmid-38462291",
@@ -100510,7 +100775,10 @@
       "date": "2024.02.08",
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2024-02-08"
+      "first_publication_date": "2024-02-08",
+      "related_ids": [
+        "surv-pmid-34931589"
+      ]
     },
     {
       "id": "paper-pmid-38584602",
@@ -100554,7 +100822,14 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "first_publication_date": "2024-03-22",
       "correction_doi": "10.3389/fphar.2026.1788574",
-      "correction_date": "2026-02-09"
+      "correction_date": "2026-02-09",
+      "related_ids": [
+        "paper-pmid-31933225",
+        "survey-pmid-35600940",
+        "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
+        "paper-pmid-30380087",
+        "paper-pmid-18854039"
+      ]
     },
     {
       "id": "paper-pmid-34880918",
@@ -100717,7 +100992,15 @@
       "date": "2025.05.06",
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2025-05-06"
+      "first_publication_date": "2025-05-06",
+      "related_ids": [
+        "paper-pmid-42705563",
+        "paper-pmid-30380087",
+        "paper-pmid-34481072",
+        "paper-pmid-31662790",
+        "paper-pmid-36358954",
+        "paper-pmid-37257707"
+      ]
     },
     {
       "id": "paper-pmid-37143043",
@@ -100816,7 +101099,10 @@
       "date": "2019.11.10",
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2019-11-10"
+      "first_publication_date": "2019-11-10",
+      "related_ids": [
+        "paper-pmid-17804209"
+      ]
     },
     {
       "id": "paper-pmid-42239005",
@@ -100899,7 +101185,12 @@
       "date": "2025.10.01",
       "access": "public-reading",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2025-10-01"
+      "first_publication_date": "2025-10-01",
+      "related_ids": [
+        "surv-pmid-34931589",
+        "surv-traditional-chinese-medicine-in-covid-19-2021-f067988c",
+        "paper-traditional-chinese-medicine-2008-e0652043"
+      ]
     },
     {
       "id": "paper-pmid-35299894",
@@ -100984,7 +101275,12 @@
       "date": "2023.10.03",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2023-10-03"
+      "first_publication_date": "2023-10-03",
+      "related_ids": [
+        "surv-pmid-33763146",
+        "paper-pmid-30380087",
+        "paper-gout-clusters"
+      ]
     },
     {
       "id": "paper-pmid-36837398",
@@ -101113,7 +101409,15 @@
       "date": "2023.08.08",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
-      "first_publication_date": "2023-08-08"
+      "first_publication_date": "2023-08-08",
+      "related_ids": [
+        "paper-pmid-41004131",
+        "paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777",
+        "surv-pmid-33763147",
+        "paper-pmid-21253603",
+        "paper-pmid-30380087",
+        "ds-tcmbank"
+      ]
     },
     {
       "id": "paper-pmid-32419824",
@@ -101155,7 +101459,12 @@
       "date": "2020.04.28",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2020-04-28"
+      "first_publication_date": "2020-04-28",
+      "related_ids": [
+        "paper-pmid-25389563",
+        "paper-pmid-25861371",
+        "paper-pmid-31275404"
+      ]
     },
     {
       "id": "paper-pmid-34325669",
@@ -101200,7 +101509,11 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "first_publication_date": "2021-07-29",
       "correction_doi": "10.1186/s12859-021-04502-z",
-      "correction_date": "2021-12-08"
+      "correction_date": "2021-12-08",
+      "related_ids": [
+        "paper-pmid-28588237",
+        "ds-stroke-graph-yang"
+      ]
     },
     {
       "id": "paper-pmid-25389563",
@@ -101240,7 +101553,11 @@
       "date": "2014.12.01",
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2014-12-01"
+      "first_publication_date": "2014-12-01",
+      "related_ids": [
+        "paper-pmid-32419824",
+        "surv-pmid-23433049"
+      ]
     },
     {
       "id": "paper-pmid-26980517",
@@ -101281,7 +101598,10 @@
       "date": "2016.03.15",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2016-03-15"
+      "first_publication_date": "2016-03-15",
+      "related_ids": [
+        "paper-pmid-21253603"
+      ]
     },
     {
       "id": "paper-pmid-22308673",
@@ -101403,7 +101723,10 @@
       "access": "bibliographic",
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
       "title_zh": "古代医籍如何记载记忆障碍",
-      "first_publication_date": "2012-12-11"
+      "first_publication_date": "2012-12-11",
+      "related_ids": [
+        "paper-pmid-25389563"
+      ]
     },
     {
       "id": "paper-pmid-17804209",
@@ -101442,7 +101765,11 @@
       "date": "2007.09.05",
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2007-09-05"
+      "first_publication_date": "2007-09-05",
+      "related_ids": [
+        "paper-pmid-31662790",
+        "paper-pmid-31813485"
+      ]
     },
     {
       "id": "surv-pmid-40995027",
@@ -101481,7 +101808,12 @@
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "title_zh": "中医、泰医与阿育吠陀的 AI 研究怎样比较",
-      "first_publication_date": "2025-09-09"
+      "first_publication_date": "2025-09-09",
+      "related_ids": [
+        "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
+        "survey-pmid-38464717",
+        "paper-pmid-39253696"
+      ]
     },
     {
       "id": "paper-pmid-39176546",
@@ -101609,7 +101941,11 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "first_publication_date": "2026-05-29",
       "correction_doi": "10.3389/fmed.2026.1895485",
-      "correction_date": "2026-07-03"
+      "correction_date": "2026-07-03",
+      "related_ids": [
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9"
+      ]
     },
     {
       "id": "paper-pmid-42401943",
@@ -101665,6 +102001,9 @@
           ],
           "source": "https://doi.org/10.21203/rs.3.rs-9046927/v1"
         }
+      ],
+      "related_ids": [
+        "paper-pmid-35598353"
       ]
     },
     {
@@ -101703,7 +102042,12 @@
       "date": "2019.12.10",
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "first_publication_date": "2019-12-10"
+      "first_publication_date": "2019-12-10",
+      "related_ids": [
+        "paper-pmid-36204146",
+        "paper-pmid-35479454",
+        "person-wei-guohui"
+      ]
     },
     {
       "id": "paper-pmid-36204146",
@@ -101743,7 +102087,13 @@
       "date": "2022.09.20",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2022-09-20"
+      "first_publication_date": "2022-09-20",
+      "related_ids": [
+        "paper-pmid-35479454",
+        "paper-pmid-31765572",
+        "paper-pmid-38822406",
+        "person-wei-guohui"
+      ]
     },
     {
       "id": "paper-pmid-35479454",
@@ -101786,7 +102136,12 @@
       "date": "2021.07.27",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
-      "first_publication_date": "2021-07-27"
+      "first_publication_date": "2021-07-27",
+      "related_ids": [
+        "paper-pmid-36204146",
+        "paper-pmid-31765572",
+        "person-wei-guohui"
+      ]
     },
     {
       "id": "paper-pmid-41768052",
@@ -101826,7 +102181,12 @@
       "date": "2026.02.13",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2026-02-13"
+      "first_publication_date": "2026-02-13",
+      "related_ids": [
+        "paper-pmid-38822406",
+        "paper-pmid-35300014",
+        "person-tan-chaoqun"
+      ]
     },
     {
       "id": "paper-pmid-38822406",
@@ -101866,7 +102226,12 @@
       "date": "2024.05.31",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2024-05-31"
+      "first_publication_date": "2024-05-31",
+      "related_ids": [
+        "paper-pmid-41768052",
+        "paper-pmid-36204146",
+        "person-tan-chaoqun"
+      ]
     },
     {
       "id": "paper-pmid-22719781",
@@ -101908,7 +102273,11 @@
       "date": "2012.06.03",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2012-06-03"
+      "first_publication_date": "2012-06-03",
+      "related_ids": [
+        "paper-pmid-24734118",
+        "person-liu-guoping"
+      ]
     },
     {
       "id": "paper-pmid-24734118",
@@ -101950,7 +102319,12 @@
       "date": "2014.03.05",
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "first_publication_date": "2014-03-05"
+      "first_publication_date": "2014-03-05",
+      "related_ids": [
+        "paper-pmid-34413968",
+        "paper-pmid-22719781",
+        "person-liu-guoping"
+      ]
     },
     {
       "id": "paper-mlec-qa-2021",
@@ -101984,7 +102358,10 @@
       "document_type": "Conference paper",
       "access": "public-reading",
       "license_note": "ACL Anthology provides the paper. Check separate terms for text, datasets and code.",
-      "doi": "10.18653/v1/2021.emnlp-main.698"
+      "doi": "10.18653/v1/2021.emnlp-main.698",
+      "related_ids": [
+        "ds-mlec-qa"
+      ]
     },
     {
       "id": "paper-xonto-rag",
@@ -102021,7 +102398,10 @@
       "document_type": "Conference paper",
       "access": "public-reading",
       "license_note": "ACL Anthology provides the paper. Check separate terms for text, datasets and code.",
-      "doi": "10.18653/2026.emnlp-main.201"
+      "doi": "10.18653/2026.emnlp-main.201",
+      "related_ids": [
+        "ds-mlec-qa"
+      ]
     },
     {
       "id": "paper-tcmphal",
@@ -102060,7 +102440,10 @@
       "document_type": "Conference paper",
       "access": "public-reading",
       "license_note": "ACL Anthology provides the paper. Check separate terms for text, datasets and code.",
-      "doi": "10.63317/2889b9sdvrsm"
+      "doi": "10.63317/2889b9sdvrsm",
+      "related_ids": [
+        "ds-tcmphal"
+      ]
     },
     {
       "id": "paper-smplify-m",
@@ -102100,7 +102483,10 @@
       "document_type": "Preprint",
       "title_zh": "SMPLify-M 如何把穴位映射到运动人体模型",
       "version": "1",
-      "year_basis": "预印本首次发布年"
+      "year_basis": "预印本首次发布年",
+      "related_ids": [
+        "tool-smplify-m"
+      ]
     },
     {
       "id": "paper-tcmcpd",
@@ -102138,7 +102524,10 @@
       "document_type": "Preprint",
       "title_zh": "TCMCPD 怎样把医案接到药理数据",
       "version": "1",
-      "year_basis": "预印本首次发布年"
+      "year_basis": "预印本首次发布年",
+      "related_ids": [
+        "ds-tcmcpd"
+      ]
     },
     {
       "id": "paper-aiad-syndrome",
@@ -102176,7 +102565,24 @@
       "document_type": "Preprint",
       "title_zh": "AIAD 能否同时识别证素和证候",
       "version": "1",
-      "year_basis": "预印本首次发布年"
+      "year_basis": "预印本首次发布年",
+      "related_ids": [
+        "surv-traditional-chinese-medicine-in-covid-19-2021-f067988c",
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+        "paper-pmid-31933225",
+        "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
+        "surv-zhang2021",
+        "lungca-sd-e2e",
+        "tcm-bert-cnn-sd",
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "wang2022-syndrome-element-ai",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "mgcn-jep",
+        "tcmchat",
+        "paper-pmid-34481072",
+        "tcm-bert"
+      ]
     },
     {
       "id": "paper-gout-clusters",
@@ -102215,7 +102621,11 @@
       "document_type": "Preprint",
       "title_zh": "从痛风医案中归纳哪些症状常一起出现",
       "version": "1",
-      "year_basis": "预印本首次发布年"
+      "year_basis": "预印本首次发布年",
+      "related_ids": [
+        "paper-pmid-37854059",
+        "dysmenorrhea-svm"
+      ]
     },
     {
       "id": "paper-back-keypoints-tian",
@@ -102264,7 +102674,10 @@
       ],
       "article_number": "196",
       "volume": "32",
-      "issue": "3"
+      "issue": "3",
+      "related_ids": [
+        "paper-pmid-38021119"
+      ]
     },
     {
       "id": "paper-pcos-phlegm-ml",
@@ -102334,7 +102747,13 @@
       "section": "考试数据集",
       "access": "public-portal",
       "source_revision": "69091283f713529b2684089df9ce3a4dba88049f",
-      "license_note": "The 136,236 questions span all five fields. The repository lists MIT. Check rights for exam questions and figures separately."
+      "license_note": "The 136,236 questions span all five fields. The repository lists MIT. Check rights for exam questions and figures separately.",
+      "related_ids": [
+        "paper-mlec-qa-2021",
+        "ds-mlec-qa-test-export",
+        "ds-mlec-qa-tcm-answer-audit",
+        "paper-xonto-rag"
+      ]
     },
     {
       "id": "ds-mlec-qa-test-export",
@@ -102367,6 +102786,9 @@
           "declared_license": "apache-2.0",
           "listing": "data-files"
         }
+      ],
+      "related_ids": [
+        "ds-mlec-qa"
       ]
     },
     {
@@ -102392,7 +102814,10 @@
       "section": "知识图谱",
       "access": "public-files",
       "source_revision": "e13aa7a68a62d32c100065e79d08f2001741acc0",
-      "license_note": "Redistribution rights for the literature materials are unconfirmed. Use the pinned repository listing for inspection."
+      "license_note": "Redistribution rights for the literature materials are unconfirmed. Use the pinned repository listing for inspection.",
+      "related_ids": [
+        "paper-pmid-34325669"
+      ]
     },
     {
       "id": "tool-smplify-m",
@@ -102421,7 +102846,10 @@
       "access": "public-files",
       "license_note": "Zenodo lists CC BY 4.0. The tagged repository license specifies noncommercial scientific research. Check SMPL-X and VPoser terms separately.",
       "software_doi": "10.5281/zenodo.19674775",
-      "title_zh": "SMPLify-M 三维人体重建与穴位映射工具"
+      "title_zh": "SMPLify-M 三维人体重建与穴位映射工具",
+      "related_ids": [
+        "paper-smplify-m"
+      ]
     }
   ]
 }

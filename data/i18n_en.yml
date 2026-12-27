@@ -6926,7 +6926,7 @@ ds-tcmtheoryeval:
   name_en: 'TCMTheoryEval: A Benchmark Dataset for Evaluating Large Language Models on Six-Meridian Syndrome Differentiation'
   summary_en: Version 1.0.0 lists train, validation and test files and an ID mapping for six-meridian pattern identification. The registry does not specify the sample count or split procedure.
 ds-tcmproof:
-  name_en: 'TCMProof: evaluated-sample data and code for "Evidence or Assumption? Machine-Checkable Active Reasoning under Interpretation Uncertainty for Traditional Chinese Medicine Language-Model Agents'
+  name_en: TCMProof · evaluation samples and tool traces
   summary_en: The release covers 120 evaluated problem families and 480 traces across four systems, including queries and tool calls. These are constructed tasks. The full corpus is withheld. Data and documentation use CC BY 4.0 and code uses MIT.
 ds-zhiyuan-risk-eval:
   name_en: 'Zhiyu''an educational benchmark for risk screening of Chinese herbal prescriptions in Yu Zheng: reference labels, predictions and analysis code'
@@ -7303,21 +7303,31 @@ pat-tw202242903a:
 person-zhang-xia-njucm:
   name_en: Zhang Xia
   summary_en: Master’s supervisor. An associate professor working on TCM informatics, Zhang led a literature and patent database project on medicinal resource reuse and contributed to research on processed herbal materials.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
 person-gong-qingyue:
   name_en: Gong Qingyue
   summary_en: Master’s supervisor. An associate professor in TCM informatics and medical AI, Gong combines training in computer applications with the history and literature of Chinese medicine.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
 person-ding-youwei:
   name_en: Ding Youwei
   summary_en: Master’s supervisor. This associate professor studies TCM data analysis, data security and task scheduling in cloud computing.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
 person-li-can-njucm:
   name_en: Li Can
   summary_en: Master’s supervisor. This associate professor studies computational analysis of traditional herbal properties, biomedical signals, digital imaging and TCM information theory.
 person-she-kankan:
   name_en: She Kankan
   summary_en: Master’s supervisor. This associate professor combines computer science and formula studies in work on AI, information processing and large TCM datasets.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
 person-wei-guohui:
   name_en: Wei Guohui
-  summary_en: Master’s supervisor. A professor studying TCM AI, medical image analysis and machine learning, Wei has led a university research team and teaches medical information engineering.
+  summary_en: Professor and master’s supervisor in imaging and machine learning. Three university-listed studies examine cold and hot herb labels using UV spectra, gas chromatography and liquid chromatography.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine
 person-jiang-tao-shutcm:
   name_en: Jiang Tao
   summary_en: Master’s supervisor. An associate professor studying AI for TCM diagnostic information, Jiang contributed to a national project on intelligent tongue imaging.
@@ -7326,9 +7336,13 @@ person-jiang-tao-shutcm:
 person-zhang-pengfei-cdutcm:
   name_en: Zhang Pengfei
   summary_en: Master’s supervisor. Chengdu Medical College lists Zhang as an associate research fellow at Chengdu University of TCM. Topics include machine learning in Chinese medicine and multimodal data integration.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
 person-tan-chaoqun:
   name_en: Tan Chaoqun
-  summary_en: Master’s supervisor. The graduate faculty directory lists Tan under AI for Chinese medicine, with an engineering background and a focus on computational approaches to Chinese materia medica.
+  summary_en: A master’s supervisor studying botanical identification and quality assessment using images and chemical measurements. Publications cover medicinal plant recognition and few-shot learning of additional species.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
 person-liu-xiaoyi-bucm:
   name_en: Liu Xiaoyi
   summary_en: A lecturer working on quality control in Chinese medicine manufacturing, combining mathematical models and data with generative AI.
@@ -7489,6 +7503,8 @@ paper-pmid-34941072:
 person-sun-zhaocai:
   name_en: Sun Zhaocai
   summary_en: Listed for master’s supervision. An associate professor working on TCM data modelling and medical AI. The institute also describes his industry background and efforts to bring research into practice.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine
 person-hu-fang-hbucm:
   name_en: Hu Fang
   summary_en: Listed for master’s supervision. This professor studies graph machine learning, robotics and large-scale modelling. Chinese medicine is one application area of the group’s data analysis.
@@ -7509,9 +7525,13 @@ person-cong-jinyu:
 person-liu-kunmeng:
   name_en: Liu Kunmeng
   summary_en: Listed for master’s supervision. The institute lists Liu under medical AI in its master’s directory and describes her academic background in Macao and Hong Kong.
+  orgs_en:
+  - Qingdao Academy of Chinese Medical Sciences, Shandong University of Traditional Chinese Medicine
 person-wang-pingping-sdutcm:
   name_en: Wang Pingping
   summary_en: Listed for master’s supervision. An associate professor in medical AI working on integrative medical imaging, pattern recognition and intelligent systems. The Qingdao directory lists imaging and machine learning.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine
 person-wang-tianhu:
   name_en: Wang Tianhu
   summary_en: Listed for master’s supervision. The Qingdao programme lists this professor for medical AI and smart equipment, with work on embedded health devices and biophotonics.
@@ -8327,7 +8347,7 @@ pat-us20170258336a1:
   summary_en: Separates sensor data collection from record management and discusses consistency across operators. Related Chinese, Korean, US and international publications are linked.
 person-liu-guoping:
   name_en: Guoping Liu
-  summary_en: Doctoral supervisor in Chinese medicine diagnostics. Research concerns structured assessment of signs and patterns and their use in intelligent analysis.
+  summary_en: Doctoral supervisor studying standardization of the four examinations and measurement of patterns. Publications on chronic gastritis examine symptom selection and multilabel learning.
   orgs_en:
   - Shanghai University of Traditional Chinese Medicine
 person-lu-jianwei:

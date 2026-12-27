@@ -375,7 +375,7 @@
 | 2026 | TCM Term Prompt-Language Responses · 1.0 · 文件可见 | [记录](<https://zenodo.org/records/22208550>) |
 | 2026 | TCM-QM · 1.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25010167>) |
 | 2026 | TCM-QM 的 TCMSP 候选来源表 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25014086>) |
-| 2026 | TCM LLM Clinical Reasoning Evaluation Dataset · 15776168 · 可查目录 | [记录](<https://doi.org/10.34740/kaggle/dsv/15776168>) |
+| 2026 | 中医大模型临床推理评测登记 · 15776168 · 可查目录 | [记录](<https://doi.org/10.34740/kaggle/dsv/15776168>) |
 | 2026 | TCM-RobustSDT · v2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.33054974>) |
 | 2026 | TCM Disease-Pattern-Symptom-Herb KG v2 · 2.0 · 文件可见 | [记录](<https://zenodo.org/records/18173423>) · [出处](<https://doi.org/10.1055/a-2841-4549>) |
 | 2026 | WHO TCM Terminology LLM Evaluation Set · 10.5281/zenodo.21852354 · 文件可见 | [记录](<https://zenodo.org/records/21852354>) |
