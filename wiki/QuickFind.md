@@ -162,7 +162,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（489）
+## 数据版本与访问（499）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -187,16 +187,19 @@
 | 2026 | 本草典开放数据（本草、方剂、证型、腧穴） · v1 · 文件可见 | [记录](<https://bencaodian.org/zh/about/data/>) |
 | 2026 | TCM-BEST4SDT 辨证论治及知识、伦理与安全评测 · v8 · 文件可见 | [记录](<https://github.com/DYJG-research/TCM-BEST4SDT>) · [出处](<https://doi.org/10.1038/s41597-026-07587-4>) |
 | 2026 | 牛津藏《皮肤新编》与中英医名表转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24147444>) |
+| 2026 | 《知足齋毉辯》黑底白字摹刻本转录 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25646435>) |
 | 2026 | 千叶大学藏《仲景十二法考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25419493>) |
 | 2026 | 千叶大学藏《医学玄旨》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25432088>) |
 | 2026 | 千叶大学藏《脉学辑要》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25465224>) |
 | 2026 | 千叶大学藏《脉诀简略》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25646808>) |
 | 2026 | 千叶大学藏《伤寒金匮药方分量考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25426538>) |
+| 2026 | 《天文醫案》1773 年刊本逐栏转录 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25650477>) |
 | 2026 | 中国省级中医药卫生资源面板数据 · 文件受限 | [记录](<https://doi.org/10.5281/zenodo.23266115>) |
 | 2026 | CHM-315 · v1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.32745123>) |
 | 2026 | 有毒中药图像分类资料 · 2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.31136233.v2>) |
 | 2026 | 五种体质分类 · 舌面颜色分析代码 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25421963>) |
 | 2026 | 中医药智慧数字图书馆 · 可查目录 | [记录](<https://tsg.cintcm.cn/>) |
+| 2026 | 两首经典方的古今术语对照资料 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22646345>) |
 | 2026 | 数字中医校书郎（CMETA） · 需登录 | [记录](<https://cmeta.lctseng.csie.org/>) |
 | 2026 | 中国哲学书电子化计划·黄帝内经 · 在线阅读 | [记录](<https://ctext.org/huangdi-neijing>) |
 | 2026 | CWF 症状、疾病和中药编码验证子集 · 1 · 仅样本或子集 | [记录](<https://data.mendeley.com/datasets/d2j42jc3js/1>) · [出处](<https://doi.org/10.17632/d2j42jc3js.1>) |
@@ -212,6 +215,7 @@
 | 2026 | 广安门医院慢性胃炎数据集 · 机构或授权 | [记录](<https://www.cntcm.com.cn/content/202609/24/c505607.html>) |
 | 2026 | Gancao-TCM-Instruct · 38f42347 · 文件可见 | [记录](<https://huggingface.co/datasets/GancaoDoctorAI/gancao-tcm-instruct>) · [版本](<https://huggingface.co/datasets/GancaoDoctorAI/gancao-tcm-instruct/tree/38f42347a88a67ec67cff65cb0e4f6e774ad6d9b>) |
 | 2026 | 全球传统、补充与整合医学临床试验图谱 · 1.0 · 项目目录 | [记录](<https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/VS1LQN>) · [出处](<https://doi.org/10.7910/dvn/vs1lqn>) |
+| 2026 | 桂枝汤相关的异构图学习评测资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.24771271>) |
 | 2026 | 汉派中医骨伤诊疗数据集 · 授权使用 | [记录](<https://www.cntcm.com.cn/content/202610/16/c505880.html>) |
 | 2026 | Chinese Herbal Efficacy Relations · 2.1 · 文件可见 | [记录](<https://zenodo.org/records/18207409>) · [出处](<https://doi.org/10.1055/a-2841-4549>) |
 | 2026 | 失眠中药试验 · 研究设计与偏倚评估资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25295682>) |
@@ -221,6 +225,8 @@
 | 2026 | MHGNN 的 HIT 和 TCMIO 两份药症关联数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21804201>) |
 | 2026 | HSQ-TD（健身气功指令微调数据集） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.35843>) |
 | 2026 | 按物种和药用部位查五种传统医学中的药材 · 核对发布页 | [记录](<https://idmm.net/>) · [出处](<https://doi.org/10.1016/j.jep.2026.121533>) |
+| 2026 | JNUHERB 证候检索与药材鉴别的代码和数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25408768>) |
+| 2026 | 日本汉方不良反应图谱研究数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.19326538>) |
 | 2026 | 日本 JADER 汉方共同报告分组统计 · 1.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25384209>) |
 | 2026 | 日本汉方与其他用药的共同报告分析 · 10.5281/zenodo.25513132 · 访问受限 | [记录](<https://zenodo.org/records/25513132>) · [出处](<https://doi.org/10.5281/zenodo.25513132>) |
 | 2026 | 医师修订的汉方问诊基准 · 1.3.0 · 访问受限 | [记录](<https://doi.org/10.64898/2026.10.07.26365005>) |
@@ -356,6 +362,7 @@
 | 2026 | 上海中医药大学馆藏古籍库 · 校园访问 | [记录](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) |
 | 2026 | SM-Tongue Original512 舌体分割标注 · 10579261 · 需核对同意和使用范围 | [记录](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512>) · [版本](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512/tree/10579261b9774c56ae43778195d3da368b694dc2>) |
 | 2026 | SQRCD 方剂区分与反事实评测资料 · 4 · 核对发布页 | [记录](<https://zenodo.org/records/22103254>) · [出处](<https://doi.org/10.5281/zenodo.22103254>) |
+| 2026 | 叠放针灸针的单张照片计数与误差分析 · 3 · 核对发布页 | [记录](<https://doi.org/10.17632/bfycdmcry8.3>) |
 | 2026 | 中药多语名称与属性对照样本（50 条） · 1a72c31b · 仅样本或子集 | [记录](<https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample>) |
 | 2026 | 肿瘤研究使用的中医证候积分表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=e26b47dcf53242689e511de2a037544c>) · [出处](<https://doi.org/10.57760/sciencedb.xbyxb.00200>) |
 | 2026 | Tao-Shanghan-Corpus · 10.5281/zenodo.21889089 · 文件可见 | [记录](<https://zenodo.org/records/21889089>) · [出处](<https://doi.org/10.5281/zenodo.21889089>) |
@@ -365,6 +372,7 @@
 | 2026 | TCM Ancient-to-Modern Open Metadata · fb3e8204 · 说明与示例 | [记录](<https://huggingface.co/datasets/xs12345/TCM-Ancient-Modern-Open>) |
 | 2026 | TCM-Andrology-EMR · 67bbf081 · 需核对同意和使用范围 | [记录](<https://huggingface.co/datasets/johnson/TCM-Andrology-EMR>) |
 | 2026 | TCM-AQA61 / CME-AQA 针灸推拿动作质量评估 · 公开下载 | [记录](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) · [出处](<https://arxiv.org/abs/2606.28104>) |
+| 2026 | 中医药转录组图谱的跨研究重复与实体误差核查 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22046332>) |
 | 2026 | 胆石症中医证候代谢组 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-025-06537-w>) |
 | 2026 | tc_medical_base · 634fed80 · 需确认访问条件 | [记录](<https://huggingface.co/datasets/huckiyang/tc_medical_base>) · [版本](<https://huggingface.co/datasets/huckiyang/tc_medical_base/tree/634fed80112bcd351394346fa7d5d0c87244bcb5>) |
 | 2026 | 从病机到处方的真实病历推理基准 · a9861606 · 文件可见 | [记录](<https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/data>) · [出处](<https://arxiv.org/abs/2610.04215>) |
@@ -376,6 +384,7 @@
 | 2026 | TCM-Flow · 10.5281/zenodo.23600814 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23600814>) |
 | 2026 | Cross-linguistic TCM Formula Names · 10.5281/zenodo.18724305 · 文件可见 | [记录](<https://zenodo.org/records/18724305>) |
 | 2026 | TCM-LCR 中医知识、摘要与连贯推理评测 · v1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.33196971.v1>) |
+| 2026 | 图谱选路与独立证据的复核档案 · 1.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.24525204>) |
 | 2026 | TCM-MS2Link · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.31921>) |
 | 2026 | HerbBank、FormulaBank 和 CaseBank 三套语料 · 向作者申请 | [记录](<https://doi.org/10.1038/s41598-026-56313-y>) |
 | 2026 | 中医处方推荐评测的分组与数据泄漏核查 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.20625612>) |
@@ -411,6 +420,7 @@
 | 2026 | 带执业医师参照的中医考试基准（公开版与论文口径不同） · a0f39cf0 · 文件可见 | [记录](<https://huggingface.co/datasets/TechTCM/TCMQA>) · [出处](<https://arxiv.org/abs/2609.33014>) |
 | 2026 | TCMTheoryEval 六经辨证评测 · 1.0.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.22660878>) |
 | 2026 | TCMToxDB · 公开入口 | [记录](<https://www.sdu-idea.cn/TCMToxDB>) · [出处](<https://doi.org/10.1093/database/baag019>) |
+| 2026 | 丹参、黄芪、三七的中国发明专利标注 · V1 · 核对发布页 | [记录](<https://doi.org/10.57760/sciencedb.01g92>) |
 | 2026 | TibMed-CSP 藏医病历结构化与术语对照 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.24151220>) |
 | 2026 | 东京大学藏《医事报简》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765495>) |
 | 2026 | Tongue-FLD 舌照与超声分组研究资料 · 核对发布页 | [记录](<https://github.com/MLDMXM2017/HSM-TDF>) |

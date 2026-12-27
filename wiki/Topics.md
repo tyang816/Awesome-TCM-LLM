@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 智能体 · Agents（47）
+## 智能体 · Agents（49）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | 2026 | 研究 | Learning from Expert-Corrected Misdiagnoses: A Self-Evolving Consultation Agent for Traditional Chinese Medicine after Failed Treatment | [论文](<https://arxiv.org/abs/2610.40663>) |
 | 2026 | 工具 | TCMScience | [论文](<https://arxiv.org/abs/2610.24601>) |
 | 2026 | 研究 | 韩医CPX场景自动生成 | [DOI](<https://doi.org/10.3233/shti260671>) |
+| 2026 | 工具 | 杏林經緯中医问诊与资料整理工作台 | [DOI](<https://doi.org/10.5281/zenodo.23859423>) |
 | 2026 | 研究 | 周峰等 2026：基于临床实践指南的中西医诊疗智能体构建的方法学思考 | [论文](<https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/866cab845ebe6bf994dbec8596283d57>) · [DOI](<https://doi.org/10.13288/j.11-2166/r.2026.17.009>) |
 | 2025 | 研究 | AcuGPT-Agent | [DOI](<https://doi.org/10.1016/j.neucom.2025.131116>) |
 | 2025 | 研究 | DiagX-DT | [DOI](<https://doi.org/10.1007/s44443-025-00123-1>) |
@@ -52,6 +53,7 @@
 | 2025 | 模型 | 固生堂中医大脑 | [原站](<https://www.gstzy.cn/news/detail/10/14125.html>) |
 | 2025 | 模型 | 中医横琴 (Hengqin-R1) | [原站](<https://www.gzucm.edu.cn/info/1621/109561.htm>) |
 | 2025 | 模型 | 众星·长白岐黄 | [来源](<https://www.jlbtc.edu.cn/info/1042/93113.htm>) |
+| 2025 | 研究 | LUMIR 如何让大模型协助解读红外光谱 | [DOI](<https://doi.org/10.1016/j.aca.2025.344857>) |
 | 2025 | 工具 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
 | 2025 | 工具 | APUS 医疗问答 MCP 服务 | [代码](<https://github.com/quafulz/apus-medical-mcp-server>) |
 | 2025 | 研究 | 灵枢智联多模态中医智能体 | [代码](<https://github.com/LiangRichard13/LingshuSmartLink>) |
@@ -322,7 +324,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（188）
+## 针灸 · Acupuncture（189）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -337,6 +339,7 @@
 | 2026 | 数据 | Meridian Bridge 双语表 · 408 条腧穴资料 | [DOI](<https://doi.org/10.5281/zenodo.24518852>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 20 条经络资料 | [DOI](<https://doi.org/10.5281/zenodo.24546823>) |
 | 2026 | 数据 | PATE 慢性腰痛研究数据与变量字典 | [论文](<https://doi.org/10.1371/journal.pone.0268646>) · [DOI](<https://doi.org/10.5281/zenodo.23537175>) |
+| 2026 | 数据 | 叠放针灸针的单张照片计数与误差分析 | [DOI](<https://doi.org/10.17632/bfycdmcry8.3>) |
 | 2026 | 数据 | TCMAcuEval 针灸与中医多题型评测 | [来源](<https://doi.org/10.6084/m9.figshare.32616153.v3>) |
 | 2026 | 数据 | 英国针灸师培训需求调查 | [论文](<https://doi.org/10.1016/j.eujim.2026.102670>) · [DOI](<https://doi.org/10.5258/soton/d3948>) · [原站](<https://eprints.soton.ac.uk/511722/>) |
 | 2026 | 工具 | Meridian Bridge 离线穴位检索工具 | [DOI](<https://doi.org/10.5281/zenodo.24554027>) |

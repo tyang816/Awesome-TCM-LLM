@@ -364,6 +364,21 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn("/items/tcm-tbosd/", row)
             self.assertLess(page.index("MedChatZH"), page.index(row))
 
+    def test_model_directory_guide(self):
+        from pathlib import Path
+        import re
+        root = Path(__file__).resolve().parents[1]
+        path = "data/research/2026-12-27-model-files.md"
+        zh, en = (root / path).read_text(encoding="utf-8").split("## English")
+        def revisions(body):
+            return re.findall(r"https://huggingface[.]co/(?:datasets/)?[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/tree/[0-9a-f]{40}", body)
+        self.assertEqual(revisions(zh), revisions(en))
+        self.assertEqual(len(revisions(zh)), 60)
+        self.assertEqual(len(set(revisions(zh))), 60)
+        for name, term in (("README.md", "非商业研究"), ("README_EN.md", "non-commercial research")):
+            self.assertIn(path, (root / name).read_text(encoding="utf-8"))
+            self.assertIn(term, zh if name == "README.md" else en)
+
     def test_patent_guide_groups_publications_and_keeps_application_ids(self):
         import json
         import re

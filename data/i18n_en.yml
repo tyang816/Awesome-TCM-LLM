@@ -77,12 +77,12 @@ tcm-agent:
 tcm-diffrag:
   summary_en: TCM-DiffRAG combines general TCM and patient-specific knowledge graphs. Three test sets compare base models with retrieval-assisted reasoning.
 tonguevlm:
-  summary_en: Multimodal VLM for TCM tongue diagnosis, description generation, and constitution reasoning. JMIR page blocked; OpenAlex lists HFUT and Anhui University of Chinese Medicine et al.
+  summary_en: TongueVLM combines visual encoding and language generation for tongue descriptions and constitution reasoning. Report each evaluation task separately.
   orgs_en:
   - Hefei University of Technology
   - Anhui University of Chinese Medicine et al.
 xinghe:
-  summary_en: Xinghe-TCM Neijing reasoning model on Qwen3.5-9B (QLoRA, ~2009 instructions, no-prescription safety). HF page lists no paper and no university affiliation.
+  summary_en: Xinghe 1.2 studies reasoning grounded in the Huangdi Neijing. Its authors report 2,009 examples including 1,820 domain and 189 identity instructions.
   name_en: Xinghe
   orgs_en:
   - Xinghe-TCM
@@ -98,7 +98,7 @@ bencao-gpt:
   - University of Missouri
   - Shanghai University of Traditional Chinese Medicine et al.
 chattcm:
-  summary_en: SylvanL open TCM LLM (Qwen2-7B continual pretrain then full SFT) with public data and weights. Contact email sl18n19@soton.ac.uk only; no stated affiliation or paper.
+  summary_en: SylvanL supplies two ChatTCM checkpoints with separate corpora. Keep the question set fixed to compare continued pretraining with subsequent instruction tuning.
 diagx-dt:
   summary_en: Exclusionary syndrome-differentiation reasoning with CoT and an external TCM knowledge base.
 dopi:
@@ -142,7 +142,7 @@ tcm-r1:
   orgs_en:
   - Southwest University
 tcmchat:
-  summary_en: Generative TCM LLM built via pre-training and supervised fine-tuning, released with the 600k-sample TCMChat-600k dialogue dataset (Pharmacol. Res. 2024).
+  summary_en: TCMChat studies herbal knowledge questions and recommendation tasks across pretraining and instruction tuning. ZJUFanLab lists the data separately from model checkpoints.
 vitcm-llm:
   summary_en: Qwen2.5-VL + RAG tongue multimodal clinical framework; MedTCM dataset and TDEU metric (precursor to MMIR-TCM).
 yaoshi-rag:
@@ -177,7 +177,7 @@ qibo:
   - Tianjin University
   - Tianjin University of Traditional Chinese Medicine
 biancang:
-  summary_en: BianCang TCM LLM series (IEEE JBHI); 14B open-weight release in Dec 2025.
+  summary_en: BianCang offers six releases. Select an instruction checkpoint for dialogue and compare the matching base release for continued training.
   name_en: BianCang
   orgs_en:
   - Qilu University of Technology
@@ -511,7 +511,7 @@ shizhen-pretrain:
   title_en: TCM-Pretrain-Data-ShizhenGPT
   summary_en: The paper reports 11.92B tokens at stage one, including 6.3B TCM tokens. Multimodal stage two is given as 3.8B in the text and 3.84B in the appendix. All 61 listed paths and Git blob IDs match the mirror.
 sylvanl-pretrain:
-  summary_en: High-quality TCM pretraining dataset from non-Internet sources (~1GB; clinical cases, classics, encyclopedia), 99% simplified Chinese.
+  summary_en: SylvanL lists seven JSON files of case material, books and knowledge text plus a dataset descriptor for continued ChatTCM pretraining.
 classical-tcm-canon:
   summary_en: The v1 collection lists 115 works in Parquet format. Ten related collections each offer a three-work sample. The publisher requires separate permission for their full versions.
 ds-linglan:
@@ -572,7 +572,7 @@ ds-neijing-sft:
   summary_en: The Xinghe 1.2 data listing contains a single JSONL file without an explicit licence tag. The count of 570 and licence on v3 apply only to v3.
 ds-baize-corpus:
   title_en: Baize TCM question–answer corpus V1–V3
-  summary_en: The publisher reports 4,735 QA pairs for V1, 10,578 in the V2 description and 157,438 for V3. Versions may overlap. V3 lists two data files.
+  summary_en: The Baize V3 card reports 157,438 TCM question–answer pairs in two JSON files spanning formulas, diagnosis, acupuncture and classical texts.
   name_en: Baize TCM question–answer corpus V1–V3
 ds-cmtmedqa:
   title_en: CMtMedQA
@@ -593,10 +593,10 @@ ds-shizhen-sft:
   name_en: ShizhenGPT instruction data
 ds-tcmchat-600k:
   title_en: TCMChat-dataset-600k
-  summary_en: TCMChat herbal QA and recommendation instruction data (~600k).
+  summary_en: ZJUFanLab groups its herbal QA and recommendation files by training stage. The 600k label does not establish a deduplicated count.
 ds-sylvanl-sft:
   title_en: Traditional-Chinese-Medicine-Dataset-SFT
-  summary_en: High-quality TCM supervised fine-tuning dataset.
+  summary_en: SylvanL lists eight instruction files covering medical knowledge, disease and pattern recognition, structured prescriptions and translation, plus a dataset descriptor.
 ds-chp-tcm:
   title_en: ChP-TCM
   summary_en: A BianCang subdirectory for pharmacopoeia QA and prescription writing. Check rights to the source volume separately from derived tasks.
@@ -629,16 +629,20 @@ ds-tcm-qg:
   summary_en: A question generation collection. The earlier listing reported 3,500 documents with one to four QA pairs each. These counts remain unconfirmed. The Tianchi landing page was identified. File access and terms remain unconfirmed.
 hf-xinghe:
   title_en: Xinghe
-  summary_en: Xinghe Neijing reasoning model weights.
+  summary_en: Xinghe 1.2 merges fine-tuned parameters into Qwen3.5-9B. The publisher also lists five GGUF files for different inference environments.
+  name_en: Xinghe
 hf-biancang:
   title_en: BianCang
   summary_en: Compare base and instruction releases for Qwen2 7B, Qwen2.5 7B and Qwen2.5 14B. Training state files do not count as model shards.
+  name_en: BianCang
 hf-chattcm:
   title_en: ChatTCM
-  summary_en: ChatTCM pretrained weights.
+  summary_en: SylvanL continued pretraining from Qwen2-7B-Instruct. The release lists six weight shards and has a separate instruction-tuned successor.
+  name_en: ChatTCM
 hf-chattcm-sft:
   title_en: ChatTCM-7B-SFT
-  summary_en: ChatTCM full-parameter SFT checkpoint.
+  summary_en: SylvanL fine-tuned its ChatTCM pretrained release on instructions. The repository lists four weight shards and identifies a separate dataset.
+  name_en: ChatTCM-7B-SFT
 hf-lingdan:
   title_en: Lingdan
   summary_en: The Lingdan 13B base and prescription-recommendation releases each list three weight shards.
@@ -650,7 +654,8 @@ hf-shizhengpt:
   summary_en: Five publisher releases. For two third-party VL mirrors all four 7B and fourteen 32B weight shard names and LFS identifiers match the original releases.
 hf-tcmchat:
   title_en: TCMChat
-  summary_en: TCMChat weights.
+  summary_en: ZJUFanLab stores its TCMChat checkpoints in separate pretrain and sft folders. Record both the repository revision and the selected directory.
+  name_en: TCMChat
 hf-zhongjing:
   title_en: ZhongJing
   summary_en: The gated 13B release supplies a 1.67 MB delta for Baichuan2-13B-Chat. The 1.8B release uses Qwen1.5-1.8B-Chat. Three listings share the same 1.8B delta.
@@ -5561,8 +5566,7 @@ ds-tcmnp:
   orgs_en: '[''Haihe Laboratory of Modern Chinese Medicine, Tianjin University of Traditional Chinese Medicine'']'
 hf-deeppulse:
   name_en: DeepPulse (深度把脉)
-  summary_en: 'Open-source Traditional Chinese Medicine large-model series from 心语心言 (PneumaAI). The official Hugging Face model pages and README files for PneumaAI/DeepPulse-80B-Instruct-V0.1 and PneumaAI/DeepPulse-80B-Thinking-V0.1 were opened in this pass. The model card states that DeepPulse (深度把脉) is the core release of that series, is fine-tuned from Qwen3-Next-80B on a self-built high-quality TCM clinical dataset, and is licensed under Apache-2.0. Two versions are described: Thinking-V0.1, aimed at complex clinical reasoning and assisted diagnosis, and Instruct-V0.1, aimed at TCM instruction following and question answering. The card’s MedBench TCM-5CEval comparison table gives a release date of 23 December 2025 and organisation/team name 心语心言, with total scores of 71.3 (Thinking, first in the table) and 66.2 (Instruct, sixth). The Hugging Face API reports createdAt 24 December 2025 and lastModified 25 December 2025 for the Instruct repo. This is a distinct official TCM model project,
-    not a quantized or ordinary fine-tuned derivative of a model already in the catalogue. GGUF quantizations were not added as separate items.'
+  summary_en: DeepPulse 0.1 separates Instruct and Thinking releases. Each uses Qwen3-Next and lists 40 weight shards. Specify the chosen variant in comparisons.
   orgs_en: '[''心语心言'', ''PneumaAI'']'
 news-202602-shaanxi-qinyao-mingfang:
   summary_en: The Shaanxi Medical Products Administration, Shaanxi Provincial Department of Science and Technology, Shaanxi Provincial Healthcare Security Administration, and Shaanxi Provincial Administration of Traditional Chinese Medicine jointly issued the Notice on Selecting the First Batch of Shaanxi Medical-Institution TCM Preparations as “Qin-Medicine Famous Formulas” (Shaanxi MPA Letter [2026] No. 74). The official disclosure page lists document index 116100007197081306/2026-00016, the Medical Products Administration as the issuing body, a signature date of 28 February 2026, status “in force,” a page publication time of 08:56 on 5 March 2026, and an active-disclosure marking. The notice is addressed to municipal science and technology bureaus, health commissions (TCM authorities), healthcare security bureaus, and market-regulation bureaus (MPA branches), as well as relevant medical institutions. It states that the four departments will jointly select a first batch of “Qin-Medicine
@@ -5753,8 +5757,7 @@ person-yang-haiyan-jxutcm:
   orgs_en: '[''School of Traditional Chinese Medicine and Preventive Medicine, Jiangxi University of Chinese Medicine'']'
 hf-dao1:
   name_en: Dao1 (小道)
-  summary_en: 'Open Traditional Chinese Medicine large model Dao1-30b-a3b (Chinese name 小道, English name Tao) from the Institute of Medical Philosophy & Future AI (IMPF-AI). The official Hugging Face model page, raw README and model API were opened in this pass. The model card states that CMLM/Dao1-30b-a3b is a supervised fine-tune of Qwen3-30B-A3B, a sparse mixture-of-experts model with 30 billion total parameters and about 3 billion activated parameters, specialised in classical TCM theory, materia medica and formulae, syndrome differentiation and classical-text interpretation, defaulting to non-thinking mode, in float16. The licence is limited to non-commercial, non-clinical research and forbids use for diagnosis or prescription. The card’s bibtex cites the 2025 note “Dao1: Achieving Expert-Level Traditional Chinese Medicine Reasoning” by Yanlan Kang, Xin Li, Yue Chen and Yide Fang. The Hugging Face API reports createdAt 8 March 2026, lastModified 10 March 2026, and DOI 10.57967/hf/7969,
-    with 13 safetensor shards. This is a distinct official weight release, not a quantization or ordinary derivative of the catalogue’s existing ZhongJing model from the same organisation. The sibling repo CMLM/Tao1-30b-a3b has no weights and was not added.'
+  summary_en: Dao1 uses a Qwen3 mixture of experts with about 30 billion total and 3 billion active parameters. Its repository lists 13 weight shards.
   orgs_en: '[''Institute of Medical Philosophy & Future AI (IMPF-AI)'', ''CMLM'']'
 ds-tcm-evibase:
   name_en: TCM-EviBase
@@ -6457,7 +6460,8 @@ ds-lynricsy-traditionalchinesemedicine-benchmark-2025-aae872ba:
   summary_en: A TCM evaluation project. The repository listing contains documentation or demo assets without identifiable benchmark data files.
 ds-sylvanl-traditional-chinese-medicine-exam-2024-84b5fa10: Traditional Chinese Medicine examination question dataset on Hugging Face (Oct 2024) for fine-tuning and evaluation.
 ds-baai-industrycorpus2-medicine-health-psychology-2024-8156cad3: BAAI IndustryCorpus2 Traditional Chinese Medicine subset on Hugging Face (Sep 2024) for domain pretraining and adaptation.
-hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a: Open-source TCM LLM continually pretrained (CPT) from Qwen3.5-9B-Instruct for Traditional Chinese Medicine tasks (Nov 2026).
+hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a:
+  summary_en: The publisher continued training an instruction model on TCM text and merged the added parameters. Vision weights remained frozen and no new instruction stage was reported.
 repo-kiang-tcml-2020-cdb6ca77:
   summary_en: An independent archive of Taiwanese product licensing records in tables and JSON. Software is MIT and the data carry separate CC BY attribution terms. Check the issuing authority for current status.
 repo-liulun0826-oss-tcm-chain-2026-12069b47: Official GitHub implementation of TCM-Chain, a large-scale benchmark and neuro-symbolic baseline for interpretable TCM reasoning.
@@ -8144,7 +8148,7 @@ hf-qihuang-lsan:
   - zw1223
 ds-tcm-yian-structured:
   title_en: TCM-YIAN for structured extraction from TCM case histories
-  summary_en: Instruction data for extracting structured information from case histories. The October 2 record has restricted files and does not specify case counts, fields or splits.
+  summary_en: TCM-YIAN covers structured extraction from medical cases. Record 23096666 restricts files and does not specify case counts, fields or splits.
 ds-who-terminology-80-variants:
   title_en: English translation choices for 80 WHO TCM terms
   summary_en: Supplementary Table S1 lists 80 terms with candidate translations, the selection, its rationale and the stated response to a context shift. The three prompts form a sequence within a session.
@@ -11944,3 +11948,135 @@ patent-cn104224138a:
   summary_en: The instrument adjusts pressure during pulse acquisition. For signal comparisons, document pressure and sensor position alongside the waveform.
   orgs_en:
   - Shanghai University of Traditional Chinese Medicine
+paper-pmid-42538889:
+  name_en: Adulteration Detection for Poria cocos Based on Near-Infrared Two-Dimensional Correlation Spectroscopy and Deep Learning
+  summary_en: An attention-based recurrent model reads two-dimensional correlation spectra of pure Poria and mixtures with five adulterants.
+paper-pmid-40325052:
+  name_en: From image to insight deep learning solutions for accurate identification and object detection of Acorus species slices
+  summary_en: ResNet50 classified the two Acorus materials at 92.8% test accuracy. The authors report 98.6% detection accuracy for YOLOv8 on mixed pieces.
+paper-pmid-43225107:
+  name_en: Application of chemometrics based on digital images and deep learning for analyzing quality of Magnolia officinalis cortex during sweating processing
+  summary_en: Digital images track colour during Magnolia bark processing. The study relates colour distributions to stages and measured constituents.
+paper-pmid-38919153:
+  name_en: Rapid Mold Detection in Chinese Herbal Medicine Using Enhanced Deep Learning Technology
+  summary_en: Signals from eight electronic-nose sensors feed a temporal convolutional model after noise reduction. Reported accuracy was 94.3%.
+paper-pmid-40774009:
+  name_en: Development of direct infusion quadrupole mass spectrometry database and intelligent identification system for 100 root herbs
+  summary_en: A mass-spectral database covers 100 root and rhizome medicines. The study compares nearest neighbours, spectrum similarity and binary coding.
+paper-pmid-38626675:
+  name_en: A method for accurate identification of Uyghur medicinal components based on Raman spectroscopy and multi-label deep learning
+  summary_en: Mix2Com assigns several component labels to a Raman spectrum. The experiments used simulated mixtures of Uyghur medicinal components.
+paper-pmid-41812501:
+  name_en: Deep learning-assisted Raman spectroscopic quantification of total terpenes in Curcuma kwangsiensis
+  summary_en: A one-dimensional convolutional model and regression baselines estimate total terpenes in Curcuma kwangsiensis from Raman spectra against a UV reference.
+paper-pmid-42685560:
+  name_en: Comparative machine learning-assisted terahertz and ultraviolet-visible spectroscopy for rapid authentication and quantitative assessment of adulteration levels in Chinese medicinal herbs
+  summary_en: Paired terahertz and UV–visible spectra support Coptis identification, adulterant classification and estimation of mixture fractions.
+paper-pmid-42793885:
+  name_en: Hyperspectral Classification for Chinese Medicinal Herbs via Multi-Perspective Feature Extraction and Information-Theoretic Fusion
+  summary_en: An autoencoder, a 1D convolutional network and a gated recurrent unit extract complementary features for geographic classification of medicinal herbs.
+paper-pmid-40975916:
+  name_en: Efficient artificial intelligence algorithms for on-site discrimination of Angelica sinensis
+  summary_en: The study compares portable and benchtop near-infrared instruments and classifiers for three medicinal parts of Angelica sinensis.
+paper-pmid-41628526:
+  name_en: Qualitative identification of Bombyx batryticatus and its counterfeits using hyperspectral imaging and deep learning
+  summary_en: ResNeXt50-KS classified authentic and counterfeit Bombyx batryticatus with 98.58% reported accuracy on fused hyperspectral features.
+paper-pmid-42705058:
+  name_en: Origin traceability of Angelica dahurica based on multidimensional bionic sensory, near infrared spectroscopy combined with multi-source information fusion research on rapid identification method of index components
+  summary_en: The study combines sensor and spectral measurements for Angelica dahurica origin classification and prediction of five constituent levels.
+paper-pmid-41330688:
+  name_en: 'LUMIR: an LLM-driven unified agent framework for multi-task infrared spectroscopy reasoning'
+  summary_en: LUMIR combines literature-guided preprocessing and few-shot prompts for infrared classification, regression and anomaly detection. Tests include herbs and stored citrus peel.
+paper-pmid-40034863:
+  name_en: 'Application of spectroscopic technology with machine learning in Chinese herbs from seeds to medicinal materials: The case of genus Paris '
+  summary_en: This review follows Paris species from seed to medicinal material and surveys spectroscopic learning for identity, age, origin and processing.
+paper-pmid-40133431:
+  name_en: An effective microscopic image augmentation approach
+  summary_en: Conditional diffusion and semi-supervised augmentation address rare features and uneven coverage in microscopic herb images.
+paper-pmid-33496104:
+  name_en: '[Research on remote sensing recognition of wild planted Lonicera japonica based on deep convolutional neural network]'
+  summary_en: Drone imagery and GoogLeNet map Lonicera japonica. The study reports recognition and area estimation separately.
+paper-pmid-37945637:
+  name_en: Research on image recognition of three Fritillaria cirrhosa species based on deep learning
+  summary_en: A recognition network used 3,915 Fritillaria images. The validation subset contained 160 randomly selected images per class.
+paper-pmid-38890910:
+  name_en: Identification of Dendrobium Using Laser-Induced Breakdown Spectroscopy in Combination with a Multivariate Algorithm Model
+  summary_en: The authors combine several feature representations of laser-induced breakdown spectra to distinguish ten Dendrobium varieties.
+paper-pmid-36144775:
+  name_en: 'Deep Learning Combined with Hyperspectral Imaging Technology for Variety Discrimination of Fritillaria thunbergii '
+  summary_en: The study compares convolutional networks, support vector machines and partial least squares discrimination across 360 specimens from twelve Fritillaria varieties.
+paper-pmid-39594015:
+  name_en: 'Proto-DS: A Self-Supervised Learning-Based Nondestructive Testing Approach for Food Adulteration with Imbalanced Hyperspectral Data'
+  summary_en: Proto-DS studies class imbalance in hyperspectral adulteration detection across citrus peel, Chinese herbs and coffee beans.
+paper-pmid-36164863:
+  name_en: '[Rapid identification of geographic origins of Zingiberis Rhizoma by NIRS combined with chemometrics and machine learning algorithms]'
+  summary_en: The study compares near-infrared spectra from 280 batches of dried ginger across nine producing areas.
+paper-pmid-38459895:
+  name_en: Electronic eye and electronic tongue data fusion combined with a GETNet model for the traceability and detection of Astragalus
+  summary_en: GETNet integrates electronic-eye measurements and electronic-tongue taste fingerprints for Astragalus authentication and traceability.
+paper-pmid-36854014:
+  name_en: Origin identification of Cornus officinalis based on PCA-SVM combined model
+  summary_en: Infrared spectra from eleven Cornus officinalis origins are compressed with principal component analysis before support vector classification.
+paper-pmid-25210325:
+  name_en: A rapid identification of four medicinal chrysanthemum varieties with near infrared spectroscopy
+  summary_en: Near-infrared discrimination of four medicinal chrysanthemum varieties used 160 calibration batches and 84 prediction batches.
+paper-pmid-28911496:
+  name_en: Is it possible to rapidly and noninvasively identify different plants from Asteraceae using electronic nose with multiple mathematical algorithms?
+  summary_en: The study compares principal components and neural classifiers for electronic-nose discrimination of Asteraceae plants.
+paper-pmid-33294001:
+  name_en: A Microcosmic Syndrome Differentiation Model for Metabolic Syndrome with Multilabel Learning
+  summary_en: A multilabel nearest-neighbour model uses 39 measurements to assign coexisting syndrome elements in metabolic syndrome.
+paper-pmid-32614604:
+  name_en: 'A Quantitative Diagnostic Method for Phlegm and Blood Stasis Syndrome in Coronary Heart Disease Using Tongue, Face, and Pulse Indexes: An Exploratory Pilot Study'
+  summary_en: Logistic regression compares 83 participants with and 58 without the specified phlegm and blood stasis pattern among 141 participants.
+paper-pmid-21954670:
+  name_en: Study on intelligent syndrome differentiation in traditional Chinese medicine based on multiple information fusion methods
+  summary_en: Instrument-based observations from four diagnostic modalities were combined for pattern classification in 506 patients with heart-system conditions.
+ds-chiba-tenbun-ian:
+  name_en: Tenbun ian, 1773 edition, column-aligned transcription
+  summary_en: The transcription aligns 70 views of the 1773 casebook with column readings and corrections for comparison of kana, marginal glosses and editorial changes.
+ds-chiba-chisokusai-iben:
+  name_en: Chisokusai iben, transcription of a white-on-black facsimile
+  summary_en: The transcription aligns 16 views of a medical essay with inscriptions and variant forms. The catalogue, title leaf and main text use different titles.
+ds-classic-indications-mapping:
+  name_en: Classical indication terms and modern vocabularies
+  summary_en: The authors map 19 predefined classical terms to SNOMED CT, HPO and ICD-11 and record accepted and rejected translations.
+ds-kampo-adr-graph:
+  name_en: Graph data for Kampo adverse reaction research
+  summary_en: Three archives list graph nodes and edges, labels and multi-omics data. The deposit concerns attention and herb-level attribution in Kampo adverse reaction research.
+ds-tcm-atlas-dependence-audit:
+  name_en: Dependence and entity audit of TCM Transcriptomic Atlas v6
+  summary_en: The archive supplies calibration checks, audit records and descriptive outputs. Neither prespecified inferential route passed calibration.
+ds-stacked-needle-count:
+  name_en: Counting stacked acupuncture needles in a single image
+  summary_en: Version 3 documents weights, annotations, code and per-image results for counting 30 to 90 needles. A prediction must match the entire image count.
+ds-three-herbs-patent-annotations:
+  name_en: Annotated Chinese invention patents for Danshen, Huangqi and Sanqi
+  summary_en: The release describes 10,914 herb-level records and 10,455 distinct applications from 1988 to 2026, with annotation rules and analysis scripts.
+ds-guizhitang-graph-benchmark:
+  name_en: Heterogeneous graph benchmark for compound–disease associations
+  summary_en: The deposit describes a graph learning comparison for compound–disease links and lists one archive named GuizhiTang_Data_and_Code.zip.
+ds-jnuherb-snapshot:
+  name_en: JNUHERB data and code snapshots
+  summary_en: JNUHERB covers candidate pattern retrieval, botanical authentication and network research. The release lists a 19 December 2026 data snapshot and code labelled 6ecdfa4.
+ds-tcm-mr-routing-audit:
+  name_en: Audit archive for knowledge graph routing
+  summary_en: The revision archive supplies structure locks, analysis code, outputs and checksums so readers can trace decisions made before validation.
+tool-tcm-navigator:
+  name_en: TCM-Navigator software 0.3.0
+  summary_en: The record links the software to its paper and an earlier archive and describes fixed splits and stage records. Access is restricted.
+tool-tcm-meridian-workbench:
+  name_en: TCM-Meridian clinical documentation workbench
+  summary_en: This Traditional Chinese workbench combines record editing, retrieval and specialist agents under clinician review.
+tool-tcm-chemai:
+  name_en: TCM-ChemAI research software
+  summary_en: The project separates rule calculations, prediction outputs and language-model narration, allowing readers to trace reported values.
+tool-tcm-qm-atlas:
+  name_en: TCM-QM Atlas and software 1.1.2
+  summary_en: This software release includes the Atlas search interface and processing code. Zenodo restricts files while the GitHub tag provides documentation.
+tool-tcm-syndrome-gbt:
+  name_en: TCM-SD syndrome label alignment to the national standard
+  summary_en: The project maps 164 frequent labels to GB/T 16751.2-2021 and records match type, standard name and hierarchy alongside classifier code.
+tool-herbkg-schema:
+  name_en: HerbKG cross-lingual multimodal ontology and graph subset
+  summary_en: Version 3 supplies the ontology, a derived graph subset in CSV and Turtle formats and selected preprocessing and evaluation scripts.

@@ -1390,6 +1390,12 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('选择针灸 AI 数据', 'Choose acupuncture AI data')} | "
                      f"[CS-A]({corpus}) · [AcuSim]({images}) | "
                      f"[{t('12 份资料与复现条件', '12 resources and replication checks')}]({path}) |")
+    if {"hf-biancang", "hf-chattcm", "ds-baize-corpus"} <= index.keys():
+        path = "data/research/2026-12-27-model-files.md" + ("" if zh else "#english")
+        lines.append(f"| {t('选中医大模型和训练数据', 'Match models to training data')} | "
+                     f"[ChatTCM]({index['hf-chattcm']['links']['ChatTCM-7B-Pretrain']}) · "
+                     f"[{t('白泽语料', 'Baize corpus')}]({index['ds-baize-corpus']['links']['数据集']}) | "
+                     f"[{t('60 个版本入口与文件类型', '60 repository revisions and file types')}]({path}) |")
     if {"patent-cn104224138a", "patent-cn115171842a", "patent-cn116665849a"} <= index.keys():
         path = "data/research/2026-12-27-patent-families.md" + ("" if zh else "#english")
         pulse = index["patent-cn104224138a"]["links"]["专利"]
