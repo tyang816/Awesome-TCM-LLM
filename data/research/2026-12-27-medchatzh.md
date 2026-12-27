@@ -41,11 +41,12 @@ Yang Tan et al. · *Computers in Biology and Medicine* 172 (2024), 108290 · [Pu
 
 ### 按方向找引用这篇论文的研究
 
-下表选取本站收录且在参考文献中查到 MedChatZH 的 22 篇研究，核对日期为 2026 年 12 月 27 日。收录数会随检索范围变化，引用也不能证明作者运行或复测过模型。
+下表选取本站收录且在参考文献中查到 MedChatZH 的 24 篇研究，核对日期为 2026 年 12 月 27 日。收录数会随检索范围变化，引用也不能证明作者运行或复测过模型。
 
 | 研究方向 | 引用论文 |
 | --- | --- |
 | 中医大模型的生成任务 | [Chen 等的系统综述](https://journal.hep.com.cn/ahm/EN/1160125150270120878)检索至 2024 年 6 月，纳入 10 项研究。第 6 条参考文献列出 MedChatZH。 |
+| 医学问答的训练方法 | [MedicalGLM](https://pubmed.ncbi.nlm.nih.gov/40058479/) 在儿科问答训练中引入质量评分，第 40 条参考文献列出 MedChatZH。[MedKA](https://pubmed.ncbi.nlm.nih.gov/40639554/) 从知识图谱构造问答材料，第 22 条参考文献列出 MedChatZH。 |
 | 问诊与模型训练 | [DFGLM-TCM](https://pubmed.ncbi.nlm.nih.gov/42665833/) · [问答系统](https://pubmed.ncbi.nlm.nih.gov/42006621/) · [调优方法](https://pubmed.ncbi.nlm.nih.gov/41715125/) · [范围综述](https://pubmed.ncbi.nlm.nih.gov/39651543/) |
 | 知识组织与应用 | [古籍](https://pubmed.ncbi.nlm.nih.gov/41057976/) · [靳三针](https://pubmed.ncbi.nlm.nih.gov/42040550/) · [TCM-KLLaMA](https://pubmed.ncbi.nlm.nih.gov/40056842/) · [临床知识](https://pubmed.ncbi.nlm.nih.gov/42850622/) |
 | 辨证与评测 | [思维评测](https://pubmed.ncbi.nlm.nih.gov/40540614/) · [规则与神经网络](https://pubmed.ncbi.nlm.nih.gov/40176367/) · [韩医病例](https://pubmed.ncbi.nlm.nih.gov/41070078/) · [医学模型路线图](https://pubmed.ncbi.nlm.nih.gov/42388248/) |
@@ -85,11 +86,12 @@ These passages describe the project. Before comparing scores, check the evaluati
 
 ### Find citing papers by topic
 
-The 22 links below are an indexed selection checked against reference lists on 27 December 2026. A citation alone establishes neither model use nor independent evaluation.
+The 24 links below are an indexed selection checked against reference lists on 27 December 2026. A citation alone establishes neither model use nor independent evaluation.
 
 | Topic | Citing papers |
 | --- | --- |
 | Generative tasks in TCM | [Chen and colleagues](https://journal.hep.com.cn/ahm/EN/1160125150270120878) searched through June 2024 and included ten studies. Reference 6 lists MedChatZH. |
+| Training medical QA systems | [MedicalGLM](https://pubmed.ncbi.nlm.nih.gov/40058479/) feeds quality scores into pediatric QA training and cites MedChatZH in reference 40. [MedKA](https://pubmed.ncbi.nlm.nih.gov/40639554/) builds questions from a medical knowledge graph and cites MedChatZH in reference 22. |
 | Consultation and model training | [DFGLM-TCM](https://pubmed.ncbi.nlm.nih.gov/42665833/) · [Question answering](https://pubmed.ncbi.nlm.nih.gov/42006621/) · [Tuning](https://pubmed.ncbi.nlm.nih.gov/41715125/) · [Scoping review](https://pubmed.ncbi.nlm.nih.gov/39651543/) |
 | Knowledge and applications | [Classical texts](https://pubmed.ncbi.nlm.nih.gov/41057976/) · [Jin San Zhen](https://pubmed.ncbi.nlm.nih.gov/42040550/) · [TCM-KLLaMA](https://pubmed.ncbi.nlm.nih.gov/40056842/) · [Clinical knowledge](https://pubmed.ncbi.nlm.nih.gov/42850622/) |
 | Pattern reasoning and evaluation | [Reasoning assessment](https://pubmed.ncbi.nlm.nih.gov/40540614/) · [Hybrid methods](https://pubmed.ncbi.nlm.nih.gov/40176367/) · [Korean medicine cases](https://pubmed.ncbi.nlm.nih.gov/41070078/) · [Medical LLM roadmap](https://pubmed.ncbi.nlm.nih.gov/42388248/) |

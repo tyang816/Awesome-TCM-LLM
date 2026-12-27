@@ -8761,14 +8761,36 @@ items:
   venue: Frontiers in Medicine
   orgs:
   - 澳门科技大学
-  summary_zh: 树状组织语料+自反思检索的中医 QA 方法（Frontiers in Medicine 2026）
+  summary_zh: TOSRR 把中医知识按层次组织起来。模型先找相关材料，再检查检索结果能否支持回答，必要时重新查找。论文考察了知识利用、检索精度和噪声干扰。
   tags:
   - rag
   links:
     DOI: https://doi.org/10.3389/fmed.2026.1752778
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41907299/
+    Europe PMC: https://europepmc.org/article/MED/41907299
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13019696/
   type: resource
   status: published
-  verified_at: '2026-08-08'
+  verified_at: '2026-12-27'
+  doi: 10.3389/fmed.2026.1752778
+  pmid: '41907299'
+  paper_title: Improving TCM question answering through tree-organized self-reflective retrieval with LLMs
+  authors:
+  - Chang Liu
+  - Ying Chang
+  - Jianmin Li
+  - Yiqian Qu
+  - Yu Li
+  - Lingyong Cao
+  - Shuyuan Lin
+  first_author: Chang Liu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '13'
+  article_number: '1752778'
+  date: 2026.03.12
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
 - id: gpt-ernie-tcm-culture
   name: GPT vs ERNIE 中医文化背景对比研究
   year: 2025
@@ -10970,6 +10992,7 @@ items:
     网站: https://library.hkbu.edu.hk/electronic/libdbs/cmfid/
     English: https://sys01.lib.hkbu.edu.hk/cmed/cmfid/index.php?lang=eng
     HKBU 2018: https://library.hkbu.edu.hk/announcement/2018/20180322_e-resources_ChiMed_Formulae_Images_Database.html
+    项目团队: https://foundation.hkbu.edu.hk/en/node/8614
   orgs:
   - 香港浸会大学中医药学院
   status: published
@@ -23392,8 +23415,9 @@ items:
   - university
   links:
     主页: https://kmoa.khu.ac.kr/members
+    团队论文: https://kmoa.khu.ac.kr/publications
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
 - id: person-kim-changeop
   name: 金昌业
   type: person
@@ -47394,9 +47418,29 @@ items:
   links:
     DOI: https://doi.org/10.1186/s13020-024-00992-0
     PubMed: https://pubmed.ncbi.nlm.nih.gov/39278905/
+    Europe PMC: https://europepmc.org/article/MED/39278905
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11403957/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and code terms separately.
+  pmid: '39278905'
+  paper_title: Machine learning-assisted rapid determination for traditional Chinese Medicine Constitution
+  authors:
+  - Wen Sun
+  - Minghua Bai
+  - Ji Wang
+  - Bei Wang
+  - Yixing Liu
+  - Qi Wang
+  - Dongran Han
+  first_author: Wen Sun
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '19'
+  issue: '1'
+  article_number: '127'
+  date: 2024.09.15
+  access: public-reading
+  access_checked_at: '2026-12-27'
 - id: paper-pmid-35692572
   name: 'Establishing a Regulatory Science System for Supervising the Application of Artificial Intelligence for Traditional Chinese Medicine: A Methodological Framework'
   title_zh: 中医 AI 监管评价框架如何研究
@@ -50523,14 +50567,14 @@ items:
   - 南京中医药大学人工智能与信息技术学院
   year: 2026
   year_basis: 校方资料核查年份，不代表任职或招生年份
-  summary_zh: 副教授，研究如何用计算方法分析中药寒热属性，也关注生物医学信号、数字图像处理与中医信息理论。
+  summary_zh: 研究中药寒热属性预测、细胞热力学和医学信号处理。2019 年在东南大学获工学博士学位，导师为顾宁。2023 至 2025 年主持中药寒热药性研究项目 82205312。
   tags:
   - supervisor
   - university
   links:
     主页: https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Link to public academic information with an original summary. No recruitment or reuse rights inferred.
   supervision_level: masters
   supervision_source: https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm
@@ -54269,7 +54313,7 @@ items:
   - 澳门科技大学中医药学院
   year: 2026
   year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
-  summary_zh: 用机器学习研究方剂选药规律，另有针药结合与澳门中医药文化传播方向。
+  summary_zh: 李煜（Gabriel Li）在澳门科技大学研究中医四诊数据和知识增强大模型。校方简历列出树状检索问答研究，也列有针药结合和方剂学方面的教学研究。
   tags:
   - supervisor
   - university
@@ -54279,7 +54323,7 @@ items:
     中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
     校方资料: https://wm-fs2.must.edu.mo/group1/M00/0B/CB/rBCDo2pde7OADWJPAASQXfp4SeY388.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -54585,7 +54629,7 @@ items:
   - 澳门科技大学中医药学院
   year: 2026
   year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
-  summary_zh: 研究中药与糖尿病并发症，以及天然药物在心脑血管疾病中的相关问题。
+  summary_zh: 研究老年医学、肾病与组织固相色谱。校方博士名录还列出中药与糖尿病并发症、天然药物与心脑血管疾病等方向。
   tags:
   - supervisor
   - university
@@ -54595,7 +54639,7 @@ items:
     中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
     校方资料: https://wm-fs2.must.edu.mo/group1/M00/0B/AF/rBCDpGpPDVGAGfFiAAieNceM8H4034.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -54653,7 +54697,7 @@ items:
   - 澳门科技大学中医药学院
   year: 2026
   year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
-  summary_zh: 院校将研究方向列为中医药与重大内科疾病。具体病种和在研课题需再查近期成果。
+  summary_zh: 关注中医内科疾病，尤其是心脑疾病。澳门科技大学博士项目目录列有其姓名，所附个人简历另载硕士生导师经历。两个出处的培养层次和机构需要分别核对。
   tags:
   - supervisor
   - university
@@ -54663,7 +54707,7 @@ items:
     中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
     校方资料: https://www.must.edu.mo/images/FC/files/%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86-%E9%82%B5%E4%B9%90.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -54676,7 +54720,7 @@ items:
   - 澳门科技大学中医药学院
   year: 2026
   year_basis: 核查机构公开名录的年份，不能据此推断在岗时间或当年招生名额
-  summary_zh: 研究高通量数据分析及肿瘤预后特征。校方中药学名录亦用繁体姓氏“黃”。
+  summary_zh: 研究肿瘤多组学数据、代谢重编程和免疫治疗，也用机器学习分析肿瘤精准治疗问题。简历列有医学统计学和中药药理实验方法课程。
   tags:
   - supervisor
   - university
@@ -54686,7 +54730,7 @@ items:
     中药学博士名录: https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN
     校方资料: https://www.must.edu.mo/images/FC/files/HuangChen_%E7%B0%A1.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
@@ -60247,7 +60291,7 @@ items:
   section: 高校
   orgs:
   - 北京中医药大学生命科学学院
-  summary_zh: 研究中医药大数据、中医生命科学和医工交叉。两份博士目录将该方向列在中西医结合基础专业，学院另有导师简介。
+  summary_zh: 北京中医药大学生命科学学院药食同源大数据研究中心主任。研究古籍与现代文献数据挖掘、中医健康管理，参与体质问卷、颈椎影像和中医大模型考试评测研究。
   tags:
   - university
   - mentor
@@ -60256,7 +60300,7 @@ items:
     统考目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
     博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
   year_basis: 查阅公开目录或学校介绍的年份
   supervision_level: doctoral
@@ -92356,3 +92400,443 @@ items:
     source: https://patents.google.com/patent/CN117877686A/zh
   related_ids:
   - patent-jp2019180749a
+- id: paper-pmid-32297869
+  name: 'Symptom Distribution Regularity of Insomnia: Network and Spectral Clustering Analysis'
+  type: resource
+  title_zh: 失眠医案中的症状网络与聚类
+  summary_zh: 研究从电子病历提取 807 份样本，用网络中心性寻找常见症状组合中的关键节点，再用谱聚类分析症状与证候。
+  tags:
+  - kg
+  - clinical
+  links:
+    DOI: https://doi.org/10.2196/16749
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32297869/
+    Europe PMC: https://europepmc.org/article/MED/32297869
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7193440/
+  status: published
+  verified_at: '2026-12-27'
+  doi: 10.2196/16749
+  pmid: '32297869'
+  paper_title: 'Symptom Distribution Regularity of Insomnia: Network and Spectral Clustering Analysis'
+  authors:
+  - Fang Hu
+  - Liuhuan Li
+  - Xiaoyu Huang
+  - Xingyu Yan
+  - Panpan Huang
+  first_author: Fang Hu
+  year: 2020
+  venue: JMIR Med Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '8'
+  issue: '4'
+  article_number: e16749
+  date: 2020.04.16
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-33679271
+  name: An analysis model of diagnosis and treatment for COVID-19 pandemic based on medical information fusion
+  type: resource
+  title_zh: 从住院病历分析症状、证候与用药的关系
+  summary_zh: 研究将 570 名新冠住院患者的诊疗记录组织成网络，把症状、证候和用药分开表示，再分析它们之间的联系。
+  tags:
+  - kg
+  - clinical
+  links:
+    DOI: https://doi.org/10.1016/j.inffus.2021.02.016
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33679271/
+    Europe PMC: https://europepmc.org/article/MED/33679271
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7919532/
+  status: published
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.inffus.2021.02.016
+  pmid: '33679271'
+  paper_title: An analysis model of diagnosis and treatment for COVID-19 pandemic based on medical information fusion
+  authors:
+  - Fang Hu
+  - Mingfang Huang
+  - Jing Sun
+  - Xiong Zhang
+  - Jifen Liu
+  first_author: Fang Hu
+  year: 2021
+  venue: Inf Fusion
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '73'
+  pages: 11-21
+  date: 2021.03.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-38871800
+  name: A high-quality dataset featuring classified and annotated cervical spine X-ray atlas
+  type: resource
+  title_zh: CSXA 颈椎 X 线影像和标注是怎样整理的
+  summary_zh: 数据论文介绍 4,963 张颈椎 X 线图像及逐图配套的 JSON 标注，另有像素换算关系和脊柱曲度等信息。
+  tags:
+  - vision
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1038/s41597-024-03383-0
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38871800/
+    Europe PMC: https://europepmc.org/article/MED/38871800
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11176335/
+  status: published
+  verified_at: '2026-12-27'
+  document_type: Data paper
+  doi: 10.1038/s41597-024-03383-0
+  pmid: '38871800'
+  paper_title: A high-quality dataset featuring classified and annotated cervical spine X-ray atlas
+  authors:
+  - Yu Ran
+  - Wanli Qin
+  - Changlong Qin
+  - Xiaobin Li
+  - Yixing Liu
+  - Lin Xu
+  - Xiaohong Mu
+  - Li Yan
+  - Bei Wang
+  - Yuxiang Dai
+  - Jiang Chen
+  - Dongran Han
+  first_author: Yu Ran
+  year: 2024
+  venue: Sci Data
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '11'
+  issue: '1'
+  article_number: '625'
+  date: 2024.06.13
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-41052013
+  name: 'Machine Learning-Based Cough Tone Classification: Diagnostic Exploration of Chronic Obstructive Pulmonary Disease and Respiratory Tract Infections'
+  type: resource
+  title_zh: 两组呼吸系统疾病患者的声音分类实验
+  summary_zh: 研究比较 25 名慢阻肺患者和 25 名呼吸道感染患者的录音，提取声音特征后比较逻辑回归和随机森林。
+  tags:
+  - multimodal
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.3791/68222
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41052013/
+    Europe PMC: https://europepmc.org/article/MED/41052013
+  status: published
+  verified_at: '2026-12-27'
+  document_type: Video article
+  doi: 10.3791/68222
+  pmid: '41052013'
+  paper_title: 'Machine Learning-Based Cough Tone Classification: Diagnostic Exploration of Chronic Obstructive Pulmonary Disease and Respiratory Tract Infections'
+  authors:
+  - Xiaohan Liu
+  - Tengteng Li
+  - Jingxin Zhang
+  - Jiutang Sun
+  - Jinghua Li
+  - Zhulv Zhang
+  - Benzhang Zhao
+  - Jianjun Wu
+  - Yu Lu
+  - Tao Lu
+  first_author: Xiaohan Liu
+  year: 2025
+  venue: J Vis Exp
+  year_basis: 期刊题录年。首发时间另查出版方。
+  issue: '223'
+  date: 2025.09.19
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-40788935
+  name: Asthma Detection Research Based on Voice Signal Processing and Machine Learning
+  type: resource
+  title_zh: 用声音特征区分哮喘患者与健康对照
+  summary_zh: 研究收集 50 名哮喘患者和 50 名健康对照的声音，筛选特征并降维，再用支持向量机和随机森林分类。
+  tags:
+  - multimodal
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.3791/67742
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40788935/
+    Europe PMC: https://europepmc.org/article/MED/40788935
+  status: published
+  verified_at: '2026-12-27'
+  document_type: Video article
+  doi: 10.3791/67742
+  pmid: '40788935'
+  paper_title: Asthma Detection Research Based on Voice Signal Processing and Machine Learning
+  authors:
+  - Tengteng Li
+  - Jingxin Zhang
+  - Jianjun Wu
+  - Benzhang Zhao
+  - Xueshuai Zhang
+  - Pengfei Ye
+  - Jinghua Li
+  - Yinghui Wang
+  - Zhulv Zhang
+  - Xuan Wang
+  - Chao Wang
+  - Yu Lu
+  - Tao Lu
+  first_author: Tengteng Li
+  year: 2025
+  venue: J Vis Exp
+  year_basis: 期刊题录年。首发时间另查出版方。
+  issue: '221'
+  date: 2025.07.22
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-41282366
+  name: 'Effect of Contralateral Acupuncture (Geoja Technique) in Musculoskeletal Disorders Stratified by Pulse Strength Differences: A Retrospective Study'
+  type: resource
+  title_zh: 韩医针灸病例中的脉力分组与疼痛记录
+  summary_zh: 研究回顾 109 名单侧肌肉骨骼疼痛患者的记录，以两侧脉力差异分组，比较疼痛评分和活动范围。
+  tags:
+  - pulse
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.2147/jpr.s559379
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41282366/
+    Europe PMC: https://europepmc.org/article/MED/41282366
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12636775/
+  status: published
+  verified_at: '2026-12-27'
+  doi: 10.2147/jpr.s559379
+  pmid: '41282366'
+  paper_title: 'Effect of Contralateral Acupuncture (Geoja Technique) in Musculoskeletal Disorders Stratified by Pulse Strength Differences: A Retrospective Study'
+  authors:
+  - Sinwoo Park
+  - Dongmin Lee
+  - Go-Woon Kim
+  - Foo Young Cho
+  - Yeonhak Kim
+  - Yuna Kim
+  - Gongbin Kim
+  - Yonghyeon Baek
+  - Yeon-Cheol Park
+  first_author: Sinwoo Park
+  year: 2025
+  venue: J Pain Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '18'
+  pages: 6149-6163
+  date: 2025.11.17
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+- id: paper-pmid-41908492
+  name: 'The effects of mirror visual feedback involved network priming on embodiment perception in healthy subjects: a proof-of-concept study'
+  type: resource
+  title_zh: 镜像反馈实验如何测量身体归属感
+  summary_zh: 20 名健康参与者在不同准备活动后接受镜像视觉反馈。研究比较橡胶手错觉、动作观察等条件下的身体感受。
+  tags:
+  - rehabilitation
+  links:
+    DOI: https://doi.org/10.3389/fnins.2026.1781002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41908492/
+    Europe PMC: https://europepmc.org/article/MED/41908492
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13018146/
+  status: published
+  verified_at: '2026-12-27'
+  doi: 10.3389/fnins.2026.1781002
+  pmid: '41908492'
+  paper_title: 'The effects of mirror visual feedback involved network priming on embodiment perception in healthy subjects: a proof-of-concept study'
+  authors:
+  - Yongxin Luo
+  - Lin Cai
+  - Juan Li
+  - Jianwei Lu
+  - Li Ding
+  first_author: Yongxin Luo
+  year: 2026
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '20'
+  article_number: '1781002'
+  date: 2026.03.12
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+- id: paper-pmid-41146675
+  name: 'Electroencephalographic neural correlates and deep learning analysis of a single brief focused mindfulness meditation in young adults: A pilot study'
+  type: resource
+  title_zh: 短时专注冥想前后的脑电信号分类
+  summary_zh: 29 名参与者先静息 10 分钟，再进行 10 分钟专注冥想。研究比较两阶段的脑电特征，并用深度学习分析信号。
+  tags:
+  - multimodal
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1177/20552076251388138
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41146675/
+    Europe PMC: https://europepmc.org/article/MED/41146675
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12553933/
+  status: published
+  verified_at: '2026-12-27'
+  doi: 10.1177/20552076251388138
+  pmid: '41146675'
+  paper_title: 'Electroencephalographic neural correlates and deep learning analysis of a single brief focused mindfulness meditation in young adults: A pilot study'
+  authors:
+  - Yongxin Luo
+  - Yaoyao Zhang
+  - Yuqing Zhai
+  - Zhixiang Lu
+  - Lujia Shou
+  - Li Hu
+  - Wei He
+  - Yue Qin
+  - Nafisa Anwar
+  - Zhongfu Zhang
+  - Shutian Xu
+  - Pingping Sun
+  - Jianwei Lu
+  first_author: Yongxin Luo
+  year: 2025
+  venue: Digit Health
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '11'
+  article_number: '20552076251388138'
+  date: 2025.01.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+- id: paper-pmid-40058479
+  name: 'MedicalGLM: A Pediatric Medical Question Answering Model with a quality evaluation mechanism'
+  type: resource
+  title_zh: MedicalGLM 怎样把回答质量用于儿科问答训练
+  summary_zh: 研究先用奖励模型给儿科问答打分，再把评分反馈给问答模型，调整训练过程。论文引用了 MedChatZH，可对照两者怎样利用对话数据。
+  tags:
+  - llm
+  - qa
+  links:
+    DOI: https://doi.org/10.1016/j.jbi.2025.104793
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40058479/
+    Europe PMC: https://europepmc.org/article/MED/40058479
+  status: published
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.jbi.2025.104793
+  pmid: '40058479'
+  paper_title: 'MedicalGLM: A Pediatric Medical Question Answering Model with a quality evaluation mechanism'
+  authors:
+  - Xin Wang
+  - Zhaocai Sun
+  - Pingping Wang
+  - Benzheng Wei
+  first_author: Xin Wang
+  year: 2025
+  venue: J Biomed Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '165'
+  article_number: '104793'
+  date: 2025.03.07
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: paper-pmid-40639554
+  name: 'MedKA: A knowledge graph-augmented approach to improve factuality in medical Large Language Models'
+  type: resource
+  title_zh: MedKA 怎样把医学知识图谱变成问答材料
+  summary_zh: 作者按医学场景整理知识图谱中的多个字段，构建 cMKGQA 问答语料，用于模型微调与事实准确性评测。文章引用了 MedChatZH。
+  tags:
+  - llm
+  - kg
+  - qa
+  links:
+    DOI: https://doi.org/10.1016/j.jbi.2025.104871
+    代码: https://github.com/Yai017/MedKA
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40639554/
+    Europe PMC: https://europepmc.org/article/MED/40639554
+  status: published
+  verified_at: '2026-12-27'
+  doi: 10.1016/j.jbi.2025.104871
+  pmid: '40639554'
+  paper_title: 'MedKA: A knowledge graph-augmented approach to improve factuality in medical Large Language Models'
+  authors:
+  - Yiyan Deng
+  - Shen Zhao
+  - Yongming Miao
+  - Junjie Zhu
+  - Jin Li
+  first_author: Yiyan Deng
+  year: 2025
+  venue: J Biomed Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  volume: '168'
+  article_number: '104871'
+  date: 2025.07.08
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+- id: person-gu-ning-nju
+  name: 顾宁
+  type: person
+  section: 高校
+  orgs:
+  - 南京大学医学院
+  year: 2026
+  year_basis: 核对资料的年份，不代表任职或招生年份
+  summary_zh: 南京大学教授、博士生导师，主要研究生物医学纳米材料。南京中医药大学李灿的履历记载，在东南大学攻读生物医学工程博士期间师从顾宁。
+  tags:
+  - supervisor
+  - university
+  links:
+    主页: https://med.nju.edu.cn/gn/main.psp
+    师承记录: https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm
+  status: published
+  verified_at: '2026-12-27'
+  license_note: Original summary of public institutional information. Confirm admissions separately.
+  supervision_level: doctoral
+  supervision_source: https://med.nju.edu.cn/gn/main.psp
+  supervision_checked_at: '2026-12-27'
+- id: person-chen-hubiao-hkbu
+  name: 陈虎彪
+  type: person
+  section: 高校
+  orgs:
+  - 香港浸会大学中医药学院
+  year: 2026
+  year_basis: 核对资料的年份，不代表任职或招生年份
+  summary_zh: 从事生药学与中药鉴定研究。浸大在方剂图像数据库推出时介绍了他担任中医药数字化项目协调人的工作，以及长期积累药用植物照片的经历。
+  tags:
+  - university
+  links:
+    主页: https://scholars.hkbu.edu.hk/en/persons/HBCHEN/
+    项目团队: https://foundation.hkbu.edu.hk/en/node/8614
+  status: published
+  verified_at: '2026-12-27'
+  license_note: Original summary of public institutional information. Confirm admissions separately.
+- id: ds-csxa
+  name: CSXA 颈椎 X 线影像与标注
+  title_zh: CSXA 颈椎 X 线影像与标注
+  type: dataset
+  section: 临床结构化 / 处方
+  year: 2024
+  year_basis: Science Data Bank 公开登记年
+  summary_zh: 北京中医药大学团队的颈椎影像资料，含 4,963 张 PNG 影像和对应的 JSON 标注。题名写 V3.0，登记版本为 V1，引用时建议同时注明数据 DOI 和两个版本字段。
+  venue: Science Data Bank
+  deposit_title: Cervical Spine X-ray Atlas (CSXA) V3.0
+  version: V1
+  doi: 10.57760/sciencedb.15391
+  paper_doi: 10.1038/s41597-024-03383-0
+  orgs:
+  - 北京中医药大学
+  deposit_creators:
+  - Yu Ran
+  tags:
+  - dataset
+  - vision
+  - images
+  links:
+    DOI: https://doi.org/10.57760/sciencedb.15391
+    ScienceDB: https://www.scidb.cn/detail?dataSetId=8e3b3d5e60a348ba961e19d48b881c90
+    论文: https://doi.org/10.1038/s41597-024-03383-0
+    代码: https://github.com/yran888/CSXA-dataset
+  access: check-provider
+  access_checked_at: '2026-12-27'
+  license_note: The dataset record lists CC BY 4.0. Check the repository licence for code and the conditions for using clinical images separately.
+  status: published
+  verified_at: '2026-12-27'

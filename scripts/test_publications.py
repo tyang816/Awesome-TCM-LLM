@@ -398,6 +398,13 @@ class QuickFindTests(unittest.TestCase):
             self.assertIn(f"]({target})", first)
             body = (root / guide).read_text(encoding="utf-8")
             zh_notes, en_notes = body.split("## English\n")
+            heading = "按方向找引用这篇论文的研究" if lang == "zh" else "Find citing papers by topic"
+            anchor = heading.lower().replace(" ", "-")
+            self.assertIn(f"]({guide}#{anchor})", first)
+            for notes, section in ((zh_notes, "按方向找引用这篇论文的研究"), (en_notes, "Find citing papers by topic")):
+                links = notes.split("### " + section, 1)[1]
+                self.assertIn("https://pubmed.ncbi.nlm.nih.gov/40058479/", links)
+                self.assertIn("https://pubmed.ncbi.nlm.nih.gov/40639554/", links)
             early, = paper["preprint_history"]
             self.assertEqual(early["source"], "https://arxiv.org/abs/2309.01114v1")
             self.assertEqual(len(early["authors"]), 5)

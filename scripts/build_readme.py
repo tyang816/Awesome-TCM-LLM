@@ -1275,11 +1275,14 @@ def consultation_paper(entry: dict, lang: str, portal: str = DEFAULT_PORTAL) -> 
     resources.append("[RIS](data/citations/medchatzh.ris)")
     resources.extend(f"[{label}]({links[key]})" for label, key in zip(labels, ("代码", "数据集", "模型")))
     notes = "主站解读（需登录）" if zh else "Research notes (sign-in)"
-    guide = "复现与后续研究" if zh else "Replication and follow-up studies"
+    guide = "复现实验" if zh else "Replication guide"
     guide_path = "data/research/2026-12-27-medchatzh.md"
     if not zh:
         guide_path += "#english"
     resources.append(f"[{guide}]({guide_path})")
+    citing = "哪些论文引用了它" if zh else "Citing papers"
+    anchor = "按方向找引用这篇论文的研究" if zh else "find-citing-papers-by-topic"
+    resources.append(f"[{citing}]({guide_path.split('#')[0]}#{anchor})")
     resources.append(f"[{notes}]({portal.rstrip('/')}/items/medchatzh/)")
     return [
         "### MedChatZH 如何学习中医问诊？" if zh else "### How did MedChatZH learn to handle TCM consultations?",

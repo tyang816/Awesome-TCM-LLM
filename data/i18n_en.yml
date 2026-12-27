@@ -1128,7 +1128,7 @@ race-align:
   - Liaoning University of Traditional Chinese Medicine
 tree-organized-qa:
   name_en: Tree-organized self-reflective retrieval for TCM QA
-  summary_en: Tree-organized self-reflective retrieval for TCM question answering (Frontiers in Medicine 2026).
+  summary_en: TOSRR organizes Chinese medicine knowledge hierarchically and checks whether the retrieved material supports an answer. The authors evaluate knowledge use, retrieval precision and robustness to noise.
 gpt-ernie-tcm-culture:
   summary_en: Looks at how cultural background changes the way GPT and ERNIE handle the national TCM licensing exam. Journal of Integrative and Complementary Medicine, 2025.
 hist-1987-functional-structure-model-o:
@@ -7318,7 +7318,7 @@ person-ding-youwei:
   - Nanjing University of Chinese Medicine
 person-li-can-njucm:
   name_en: Li Can
-  summary_en: Master’s supervisor. This associate professor studies computational analysis of traditional herbal properties, biomedical signals, digital imaging and TCM information theory.
+  summary_en: A master’s supervisor studying herbal properties, cellular thermodynamics and biomedical signals. Li earned a doctorate at Southeast University under Ning Gu in 2019 and led project 82205312 from 2023 to 2025.
 person-she-kankan:
   name_en: She Kankan
   summary_en: Master’s supervisor. This associate professor combines computer science and formula studies in work on AI, information processing and large TCM datasets.
@@ -7790,7 +7790,7 @@ person-fan-jing-must:
   - Faculty of Chinese Medicine, Macau University of Science and Technology
 person-li-yu-must:
   name_en: Li Yu
-  summary_en: Studies patterns in formula composition with machine learning, integrated acupuncture research and the communication of TCM culture in Macao.
+  summary_en: Gabriel Li studies multimodal diagnostic data and knowledge-enhanced language models at MUST. His CV lists work on tree-based retrieval for TCM questions as well as research and teaching on acupuncture and herbal formulas.
   orgs_en:
   - Faculty of Chinese Medicine, Macau University of Science and Technology
 person-zhang-kang-must:
@@ -7860,7 +7860,7 @@ person-wu-mishan-must:
   - Faculty of Chinese Medicine, Macau University of Science and Technology
 person-xu-youhua-must:
   name_en: Xu Youhua
-  summary_en: Studies Chinese medicines in diabetes complications and natural products in cardiovascular and cerebrovascular research.
+  summary_en: Xu studies geriatrics, kidney disease and tissue solid-phase chromatography. The doctoral directory also covers Chinese medicine in diabetic complications and natural products in cardiovascular and cerebrovascular conditions.
   orgs_en:
   - Faculty of Chinese Medicine, Macau University of Science and Technology
 person-luo-pei-must:
@@ -7875,12 +7875,12 @@ person-li-jianwei-must:
   - Faculty of Chinese Medicine, Macau University of Science and Technology
 person-shao-le-must:
   name_en: Shao Le
-  summary_en: The faculty lists Chinese medicine and major internal medicine conditions. Specific projects need confirmation from recent publications.
+  summary_en: Shao studies Chinese internal medicine, especially cardiovascular and cerebrovascular conditions. The MUST doctoral directory lists Shao, while the linked CV describes master’s supervision. Confirm each role with the relevant programme.
   orgs_en:
   - Faculty of Chinese Medicine, Macau University of Science and Technology
 person-huang-chen-must:
   name_en: Huang Chen
-  summary_en: Studies large-scale data analysis and prognostic features in oncology. The faculty also uses the traditional surname character 黃.
+  summary_en: Huang studies tumour omics, metabolic reprogramming and immunotherapy, including machine learning for precision oncology. Courses listed include medical statistics and experimental methods in Chinese pharmacology.
   orgs_en:
   - Faculty of Chinese Medicine, Macau University of Science and Technology
 person-meng-ziqi-must:
@@ -8378,7 +8378,7 @@ person-li-chunquan-bucm:
   - Beijing University of Chinese Medicine
 person-han-dongran:
   name_en: Dongran Han
-  summary_en: Research spans Chinese medicine data, life sciences and medical engineering. Both doctoral catalogues place the topic within foundations of integrative medicine.
+  summary_en: Han directs a data research centre for medicinal foods at Beijing University of Chinese Medicine. Research includes mining classical and modern texts, health management, constitution questionnaires, cervical imaging and TCM exam evaluation.
   orgs_en:
   - Beijing University of Chinese Medicine
 person-lu-tao-bucm:
@@ -11435,3 +11435,42 @@ patent-cn117877686b:
   summary_en: The method tracks how memory is used while processing coating images and decides when to free it. The claims concern data management.
   orgs_en:
   - Zigong First People's Hospital
+paper-pmid-32297869:
+  name_en: 'Symptom Distribution Regularity of Insomnia: Network and Spectral Clustering Analysis'
+  summary_en: The team used centrality measures and spectral clustering on 807 electronic record samples to study insomnia symptoms and their relationship to syndromes.
+paper-pmid-33679271:
+  name_en: An analysis model of diagnosis and treatment for COVID-19 pandemic based on medical information fusion
+  summary_en: The authors used records from 570 COVID-19 inpatients to build a network that distinguishes symptoms, syndromes and medicines.
+paper-pmid-38871800:
+  name_en: A high-quality dataset featuring classified and annotated cervical spine X-ray atlas
+  summary_en: The data paper describes 4,963 cervical spine radiographs, matching JSON annotations and measurements including pixel calibration and spinal curvature.
+paper-pmid-41052013:
+  name_en: 'Machine Learning-Based Cough Tone Classification: Diagnostic Exploration of Chronic Obstructive Pulmonary Disease and Respiratory Tract Infections'
+  summary_en: The authors compared logistic regression with random forests on voice features from 25 people with COPD and 25 with respiratory tract infections.
+paper-pmid-40788935:
+  name_en: Asthma Detection Research Based on Voice Signal Processing and Machine Learning
+  summary_en: The team selected and reduced voice features from 50 asthma patients and 50 healthy controls before training support vector machines and random forests.
+paper-pmid-41282366:
+  name_en: 'Effect of Contralateral Acupuncture (Geoja Technique) in Musculoskeletal Disorders Stratified by Pulse Strength Differences: A Retrospective Study'
+  summary_en: This retrospective study grouped 109 patients with unilateral musculoskeletal pain by differences in pulse strength and compared pain scores and range of motion.
+paper-pmid-41908492:
+  name_en: 'The effects of mirror visual feedback involved network priming on embodiment perception in healthy subjects: a proof-of-concept study'
+  summary_en: Twenty healthy participants experienced mirror visual feedback under different conditions involving a rubber hand illusion or action observation.
+paper-pmid-41146675:
+  name_en: 'Electroencephalographic neural correlates and deep learning analysis of a single brief focused mindfulness meditation in young adults: A pilot study'
+  summary_en: The researchers compared EEG features during ten minutes of rest and ten minutes of focused meditation in the same 29 participants, using deep learning to classify signals.
+paper-pmid-40058479:
+  name_en: 'MedicalGLM: A Pediatric Medical Question Answering Model with a quality evaluation mechanism'
+  summary_en: MedicalGLM uses a reward model to rate pediatric answers and feed those scores into training. It cites MedChatZH, offering a comparison of approaches to dialogue data.
+paper-pmid-40639554:
+  name_en: 'MedKA: A knowledge graph-augmented approach to improve factuality in medical Large Language Models'
+  summary_en: MedKA groups fields from a medical knowledge graph by scenario to create cMKGQA for fine-tuning and factuality evaluation. The paper cites MedChatZH.
+person-gu-ning-nju:
+  name_en: Ning Gu
+  summary_en: A professor and doctoral supervisor at Nanjing University working on biomedical nanomaterials. Can Li’s NJUCM profile identifies Gu as the doctoral adviser at Southeast University.
+person-chen-hubiao-hkbu:
+  name_en: Hubiao Chen
+  summary_en: A pharmacognosy researcher at Hong Kong Baptist University. HKBU credits Chen with coordinating the Chinese medicine digitisation project and compiling photographs for the database series.
+ds-csxa:
+  name_en: CSXA cervical spine radiographs and annotations
+  summary_en: A Beijing University of Chinese Medicine collection of 4,963 PNG images and matching JSON annotations. Cite the DOI and distinguish V3.0 in the title from V1 in the registry version field.

@@ -75,7 +75,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（77）
+## 附代码的研究（78）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -121,6 +121,7 @@
 | 2026 | UniTCM | [代码](<https://doi.org/10.5281/zenodo.21711675>) |
 | 2026 | 吴鞠通温病技能 | [代码](<https://github.com/jangviktor-web/wujutong>) |
 | 2025 | OpenTCM | [代码](<https://github.com/OpenTCM01/OpenTCM>) · [论文](<https://arxiv.org/abs/2504.20118>) |
+| 2025 | MedKA 怎样把医学知识图谱变成问答材料 | [代码](<https://github.com/Yai017/MedKA>) · [论文](<https://doi.org/10.1016/j.jbi.2025.104871>) |
 | 2025 | VietMedKG 如何把中医知识图谱用于越南传统医学问答 | [代码](<https://github.com/HySonLab/VietMedKG>) · [论文](<https://doi.org/10.1145/3744740>) |
 | 2025 | pro_TCMLLM | [代码](<https://github.com/GT-Kai/TCMLLM>) |
 | 2025 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
@@ -161,7 +162,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（481）
+## 数据版本与访问（482）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -497,6 +498,7 @@
 | 2024 | CMAUP 有用植物集体分子活性库 · 文件可见 | [记录](<https://www.bidd.group/CMAUP/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767869/>) |
 | 2024 | CMMLU Traditional Chinese Medicine · 0008b9c5 · 文件可见 | [记录](<https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark>) · [版本](<https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark/tree/0008b9c567ed5c81f5c855312fe32abb07ea1742>) |
 | 2024 | 四模型中文医学文献标引测试集 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.o00130.03231>) |
+| 2024 | CSXA 颈椎 X 线影像与标注 · V1 · 核对发布页 | [记录](<https://doi.org/10.57760/sciencedb.15391>) · [出处](<https://doi.org/10.1038/s41597-024-03383-0>) |
 | 2024 | DragonTCM · 57e19c6b · 文件可见 | [记录](<https://huggingface.co/datasets/f-galkin/DragonTCM>) · [版本](<https://huggingface.co/datasets/f-galkin/DragonTCM/tree/57e19c6bb7aaf62feacbba97aa84d9baecd05582>) |
 | 2024 | 舌象图像与三项特征标注 · 七种处理版本 · 5fdf03fe · 需核对同意和使用范围 | [记录](<https://huggingface.co/datasets/e1010101/tongue-images-384>) · [版本](<https://huggingface.co/datasets/e1010101/tongue-images-384/tree/5fdf03fe4958f3027cc87abce34f0712ecdafc99>) |
 | 2024 | Famous Old TCM Doctors Cases · 57d088e3 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors>) · [版本](<https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors/tree/57d088e30e780ba76b651a6807e23a15fd418027>) |

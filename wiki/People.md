@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 617 份人物档案。已单列 270 份校方导师依据，其中博士生导师 156 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
+共 619 份人物档案。已单列 271 份校方导师依据，其中博士生导师 157 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 270 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 271 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | 上海 | 复旦大学 | [张文强](https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm) | — |
 | 江苏 | 中国药科大学 | [贾晓斌](https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm) | [王引引](https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm) |
 | 江苏 | 南京中医药大学 | [周作建](https://xxjs.njucm.edu.cn/2018/0928/c465a43551/pagem.htm) · [夏有兵](https://bmei.njmu.edu.cn/2025/1107/c11345a293500/page.htm) · [李海燕](https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf#page=4) · [胡孔法](https://xxjs.njucm.edu.cn/2026/0424/c465a167934/pagem.htm) · [顾万君](https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf#page=4) · [高峰](https://gra.njucm.edu.cn/_upload/article/files/8f/0a/bd6170cd44ad94f0d3108af24abe/aff48fcb-3589-4b90-a66d-c93ec91ba0d1.pdf#page=4) | [丁有伟](https://xxjs.njucm.edu.cn/2024/0409/c465a125590/pagem.htm) · [佘侃侃](https://xxjs.njucm.edu.cn/2022/0324/c465a96707/pagem.htm) · [张霞](https://xxjs.njucm.edu.cn/2024/0409/c465a125592/pagem.htm) · [戴彩艳](https://xxjs.njucm.edu.cn/2024/0409/c465a125589/pagem.htm) · [李灿](https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm) · [杨涛](https://xxjs.njucm.edu.cn/2022/0324/c465a96709/pagem.htm) · [王天舒](https://xxjs.njucm.edu.cn/2024/0409/c465a125588/page.htm) · [龚庆悦](https://xxjs.njucm.edu.cn/2018/0928/c465a43544/pagem.htm) |
+| 江苏 | 南京大学 | [顾宁](https://med.nju.edu.cn/gn/main.psp) | — |
 | 江苏 | 江苏省中医药研究院 | [瞿鼎](https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf#page=5) | — |
 | 江苏 | 江苏省中医院 | [吴婷](https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf#page=3) | — |
 | 浙江 | 浙江中医药大学 | [范骁辉](https://person.zju.edu.cn/fanxh) | — |
@@ -110,7 +111,7 @@
 - **郭淑贞** 北京中医药大学中医学院教授、博士生导师。做中西医结合药理，是 BATMAN-TCM 2.0 共同通讯作者。 [北京中医药大学中医学院] [博导 · 核查 2026-12-26](https://jichu.bucm.edu.cn/xygk/jxkyjg/syzx/kysyzx/szdw28/9c337b804aed4160aaa36a33703db7da.htm) [[主页](https://jichu.bucm.edu.cn/xygk/jxkyjg/syzx/kysyzx/szdw28/9c337b804aed4160aaa36a33703db7da.htm)]
 - **刘晓依** 讲师，研究中药智能制造中的质量控制、数据与数学模型结合，以及生成式人工智能的应用。 [北京中医药大学中药信息工程研究中心] [[主页](https://infopharm.bucm.edu.cn/kxyj/yjdw/dc87efce84264aa78e6a51827800a95c.htm)]
 - **李春权** 博士招生专业为中西医结合基础。目录将人工智能和大数据列为研究方向，可与中西医结合药理学下的同类方向比较。 [北京中医药大学] [博导 · 2027 年资料 · 第 3 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=3) [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf)]
-- **韩东燃** 研究中医药大数据、中医生命科学和医工交叉。两份博士目录将该方向列在中西医结合基础专业，学院另有导师简介。 [北京中医药大学生命科学学院] [博导 · 2027 年资料 · 第 5 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=5) [[学院简介](https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/3313239041dd4515a4a3dc99c047c377.htm)] [[统考目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)] [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf)]
+- **韩东燃** 北京中医药大学生命科学学院药食同源大数据研究中心主任。研究古籍与现代文献数据挖掘、中医健康管理，参与体质问卷、颈椎影像和中医大模型考试评测研究。 [北京中医药大学生命科学学院] [博导 · 2027 年资料 · 第 5 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=5) [[学院简介](https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/3313239041dd4515a4a3dc99c047c377.htm)] [[统考目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)] [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf)]
 - **卢涛** 学院博士目录列出中医现代化、抗衰老和整合医学。较早的导师介绍还列有中医药数字化与智能化的临床实证研究。 [北京中医药大学生命科学学院] [博导 · 2027 年资料 · 第 8 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=8) [[学院简介](https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/6cce30a3b08048948da43ef9e54c5f4b.htm)] [[较早目录](https://yanjiusheng.bucm.edu.cn/docs/2024-12/c2448d698eca42848387882e725da184.pdf)] [[申请审核](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf)] [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)]
 - **陈卫衡** 博士研究方向涵盖中医骨伤、运动康复和医工交叉。2027 年申请审核目录列有智能化研究，统考目录另列骨伤临床与基础研究。 [北京中医药大学第三附属医院] [博导 · 2027 年资料 · 第 18 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=18) [[统考目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)] [[2026 目录](https://yanjiusheng.bucm.edu.cn/docs/2026-01/e6eb0741553341a5a95eac1d8ecc9c9d.pdf)] [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf)]
 - **陈乃宏** 中药药理学博士目录列有人工智能与中药研究。该方向可与中医诊断、医案分析等偏临床数据的方向分开查找。 [北京中医药大学] [博导 · 2027 年资料 · 第 30 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=30) [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf)]
@@ -519,7 +520,7 @@
 
 <a name="catalog-topic-10"></a>
 
-## 江苏（26）
+## 江苏（27）
 
 ### 南京中医药大学（16）
 
@@ -537,7 +538,7 @@
 - **张霞** 副教授，研究中医药人工智能。主持过中药资源循环利用的文献专利数据库项目，参与饮片质量表征研究。 [南京中医药大学人工智能与信息技术学院] [硕导 · 核查 2026-12-26](https://xxjs.njucm.edu.cn/2024/0409/c465a125592/pagem.htm) [[主页](https://xxjs.njucm.edu.cn/2024/0409/c465a125592/pagem.htm)]
 - **龚庆悦** 副教授，研究中医药信息学和医学人工智能。个人经历结合计算机应用与中医医史文献，主页还列有学生创新项目。 [南京中医药大学人工智能与信息技术学院] [硕导 · 核查 2026-12-26](https://xxjs.njucm.edu.cn/2018/0928/c465a43544/pagem.htm) [[主页](https://xxjs.njucm.edu.cn/2018/0928/c465a43544/pagem.htm)]
 - **丁有伟** 副教授，研究中医药数据分析与安全，也研究云计算中的任务调度。可从主页追踪不同数据处理场景的研究项目。 [南京中医药大学人工智能与信息技术学院] [硕导 · 核查 2026-12-26](https://xxjs.njucm.edu.cn/2024/0409/c465a125590/pagem.htm) [[主页](https://xxjs.njucm.edu.cn/2024/0409/c465a125590/pagem.htm)]
-- **李灿** 副教授，研究如何用计算方法分析中药寒热属性，也关注生物医学信号、数字图像处理与中医信息理论。 [南京中医药大学人工智能与信息技术学院] [硕导 · 核查 2026-12-26](https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm) [[主页](https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm)]
+- **李灿** 研究中药寒热属性预测、细胞热力学和医学信号处理。2019 年在东南大学获工学博士学位，导师为顾宁。2023 至 2025 年主持中药寒热药性研究项目 82205312。 [南京中医药大学人工智能与信息技术学院] [硕导 · 核查 2026-12-26](https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm) [[主页](https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm)]
 - **佘侃侃** 副教授，具有计算机科学和方剂学背景。研究人工智能、信息处理与中医药大数据分析。 [南京中医药大学人工智能与信息技术学院] [硕导 · 核查 2026-12-26](https://xxjs.njucm.edu.cn/2022/0324/c465a96707/pagem.htm) [[主页](https://xxjs.njucm.edu.cn/2022/0324/c465a96707/pagem.htm)]
 
 ### 大经中医（3）
@@ -551,9 +552,10 @@
 - **王引引** 中国药科大学中药学院副研究员、硕士生导师。用人工智能和多组学解析中药复方机制、配伍与归经。 [中国药科大学中药学院] [硕导 · 核查 2026-12-26](https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm) [[主页](http://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm)] [[校方依据](https://zyxy.cpu.edu.cn/ab/53/c19966a240467/page.htm)]
 - **贾晓斌** 中国药科大学中药学院教授、博士生导师。做智能中药学，用人工智能和图神经网络研究中药物质基础与配伍。 [中国药科大学中药学院] [博导 · 核查 2026-12-26](https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm) [[主页](https://zyxy.cpu.edu.cn/ab/47/c19965a240455/page.htm)]
 
-### 南京大学（1）
+### 南京大学（2）
 
 - **黄奇** 南京大学信息管理学院教授、博士生导师。参与中医古籍大模型黄帝。 [南京大学信息管理学院] [[主页](https://im.nju.edu.cn/info/1099/33751.htm)]
+- **顾宁** 南京大学教授、博士生导师，主要研究生物医学纳米材料。南京中医药大学李灿的履历记载，在东南大学攻读生物医学工程博士期间师从顾宁。 [南京大学医学院] [博导 · 核查 2026-12-27](https://med.nju.edu.cn/gn/main.psp) [[主页](https://med.nju.edu.cn/gn/main.psp)] [[师承记录](https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm)]
 
 ### 康缘药业（1）
 
@@ -1159,9 +1161,9 @@
 
 <a name="catalog-topic-32"></a>
 
-## 香港（12）
+## 香港（13）
 
-### 香港浸会大学（8）
+### 香港浸会大学（9）
 
 - **吕爱平** 香港浸会大学副校长、中医药学院讲座教授。做中医药转化与系统医学，推动中医药和人工智能、数据科学结合。 [香港浸会大学中医药学院] [[主页](https://endowed-professorships.hkbu.edu.hk/zh-hk/endowed-professors/professor-lyu-aiping.html)] [[新闻](https://jumc.jju.edu.cn/info/1049/6997.htm)]
 - **张戈** 香港浸会大学中医药学院讲座教授、副院长。主持人工智能驱动的适配体发现。 [香港浸会大学中医药学院] [[主页](https://scholars.hkbu.edu.hk/en/persons/ZHANGGE/)]
@@ -1171,6 +1173,7 @@
 - **Shi Ping Zhang** 香港浸会大学中医药学院副教授张世平主持舌象机器学习项目。团队研究手机拍摄、舌面分割和医生判读的一致性，并探索怎样结合症状和临床指标。校方列明他指导了王之纯 2024 年的博士论文。 [香港浸会大学中医药学院] [博导 · 2024 年资料 · 核查 2026-12-27](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/) [[主页](https://interdisciplinary-research.hkbu.edu.hk/people/shi-ping-zhang)] [[CISP-BMEI 2017](https://scholars.hkbu.edu.hk/en/publications/development-of-a-mobile-phone-based-tongue-image-acquisition-syst-2/)] [[JMIR 2020](https://pubmed.ncbi.nlm.nih.gov/32459647/)] [[HKBU PhD 2024](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)] [[WO2024139588A1](https://patents.google.com/patent/WO2024139588A1/en)] [[舌象项目](https://research.hkbu.edu.hk/tc/page/detail/517)]
 - **Hongjie Zhang** 中医药学院教授，研究药用植物化学与中药现代化。校方介绍列有团队方向和跨机构研究经历。 [香港浸会大学中医药学院] [[主页](https://endowed-professorships.hkbu.edu.hk/en/endowed-professors/professor-zhang-hongjie.html)]
 - **阮邦志** 香港浸会大学计算机科学系讲座教授，研究计算机视觉和模式识别。与中医药学院团队共同发表手机舌照判读一致性论文，署名第三。 [香港浸会大学计算机科学系] [[主页](https://interdisciplinary-research.hkbu.edu.hk/people/pong-chi-yuen)] [[校方名录](https://expert.hkbu.edu.hk/zh-hant/list/detail/49?page=18)] [[JMIR 2020](https://mhealth.jmir.org/2020/7/e16018/)]
+- **陈虎彪** 从事生药学与中药鉴定研究。浸大在方剂图像数据库推出时介绍了他担任中医药数字化项目协调人的工作，以及长期积累药用植物照片的经历。 [香港浸会大学中医药学院] [[主页](https://scholars.hkbu.edu.hk/en/persons/HBCHEN/)] [[项目团队](https://foundation.hkbu.edu.hk/en/node/8614)]
 
 ### 香港中文大学（2）
 
@@ -1191,7 +1194,7 @@
 - **韩子天** 澳门科技大学教授。药食同源方剂推荐大模型 TCM-DS 的通讯作者。 [澳门科技大学] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[主页](https://fie.must.edu.mo/id-848/person/view/id-448.html)] [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/CV_HON_CHI_TIN.pdf)]
 - **李婷** 澳门科技大学中药质量研究国家重点实验室教授、人工智能跨学科应用研究院副院长。把人工智能用于中药机制和药物发现。 [澳门科技大学] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[简介](https://wm-fs2.must.edu.mo/group1/M00/0B/62/rBCDo2ohKsOAL4esAAMyNfTO-Ng912.pdf)] [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/LiTing_TC.pdf)]
 - **范竞** 将动态生理信号的复杂度分析和人工智能用于中医体质研究，也研究针灸与慢性疼痛。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0A/E1/rBCDo2nhrxeAIfkRAAa6f0aC0yM975.pdf)]
-- **李煜** 用机器学习研究方剂选药规律，另有针药结合与澳门中医药文化传播方向。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0B/CB/rBCDo2pde7OADWJPAASQXfp4SeY388.pdf)]
+- **李煜** 李煜（Gabriel Li）在澳门科技大学研究中医四诊数据和知识增强大模型。校方简历列出树状检索问答研究，也列有针药结合和方剂学方面的教学研究。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0B/CB/rBCDo2pde7OADWJPAASQXfp4SeY388.pdf)]
 - **张康** 校方博士名录列出人工智能与遗传学等方向。适合查找中医药学院中从事跨学科计算研究的团队。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/06/8C/rBCDpGbw7u2AdEPSAAfB172fWr8165.pdf)]
 - **于希** 中药学博士项目列出人工智能辅助的中药质量快速评价，也涉及质量安全与递送体系。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)]
 - **梁秋语** 研究中医药理论的跨文化翻译和传播实践。适合从概念翻译角度查找双语中医术语研究。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/LiangQiuYu_TC.pdf)]
@@ -1205,11 +1208,11 @@
 - **颜培宇** 研究针灸与机体调节的关系，也关注中药复方与肿瘤相关研究。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E9%A1%8F%E5%9F%B9%E5%AE%87.pdf)]
 - **陈敏** 研究针灸的临床效果及机制，同时关注经典方药的肿瘤研究。请按院校和项目区分同名作者。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0A/FC/rBCDpGnvKtiAe003AAmEfWowqRY406.pdf)]
 - **武密山** 关注复方开发和临床转化，涉及心脑血管疾病与风湿骨病。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/WuMiShan_TC.pdf)]
-- **徐友华** 研究中药与糖尿病并发症，以及天然药物在心脑血管疾病中的相关问题。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0B/AF/rBCDpGpPDVGAGfFiAAieNceM8H4034.pdf)]
+- **徐友华** 研究老年医学、肾病与组织固相色谱。校方博士名录还列出中药与糖尿病并发症、天然药物与心脑血管疾病等方向。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/0B/AF/rBCDpGpPDVGAGfFiAAieNceM8H4034.pdf)]
 - **罗培** 关注中药与缺血性心脏病研究，校方也列出可视化方法在药物研究中的应用。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://wm-fs2.must.edu.mo/group1/M00/05/A5/rBCDpGaYfxSAFQ_FAAPc8cVBoFs695.pdf)]
 - **李健维** 研究中西药制剂和中药超分子体系，适合查找药剂学方向的博士项目。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)]
-- **邵乐** 院校将研究方向列为中医药与重大内科疾病。具体病种和在研课题需再查近期成果。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86-%E9%82%B5%E4%B9%90.pdf)]
-- **黄琛** 研究高通量数据分析及肿瘤预后特征。校方中药学名录亦用繁体姓氏“黃”。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/HuangChen_%E7%B0%A1.pdf)]
+- **邵乐** 关注中医内科疾病，尤其是心脑疾病。澳门科技大学博士项目目录列有其姓名，所附个人简历另载硕士生导师经历。两个出处的培养层次和机构需要分别核对。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86-%E9%82%B5%E4%B9%90.pdf)]
+- **黄琛** 研究肿瘤多组学数据、代谢重编程和免疫治疗，也用机器学习分析肿瘤精准治疗问题。简历列有医学统计学和中药药理实验方法课程。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) [[中西医结合博士名录](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN)] [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/HuangChen_%E7%B0%A1.pdf)]
 - **蒙梓棋** 中医学博士名录列出认知、行为与神经药理学方向，涉及早年经历与神经科学的交叉研究。 [澳门科技大学中医药学院] [博导 · 核查 2026-12-26](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) [[中医学博士名录](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN)] [[中药学博士名录](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN)] [[校方资料](https://www.must.edu.mo/images/FC/files/Olivia_Monteiro_CHN_ENG_CV_SP.pdf)]
 
 ### 澳门大学（2）
@@ -1304,7 +1307,7 @@
 ### 庆熙大学（4）
 
 - **朴延澈** 庆熙大学韩医科大学针灸科副教授。主持韩医组学与人工智能实验室，用大数据和机器学习研究韩医诊断。 [庆熙大学韩医科大学] [[主页](https://kmoa.khu.ac.kr/members)]
-- **Yeonhak Kim** 釜山大学韩医学校兼任教授、庆熙大学研究员。把多组学和人工智能用于韩医研究。 [釜山大学韩医学校，庆熙大学] [[主页](https://kmoa.khu.ac.kr/members)]
+- **Yeonhak Kim** 釜山大学韩医学校兼任教授、庆熙大学研究员。把多组学和人工智能用于韩医研究。 [釜山大学韩医学校，庆熙大学] [[主页](https://kmoa.khu.ac.kr/members)] [[团队论文](https://kmoa.khu.ac.kr/publications)]
 - **Changwoog Yoon** K-Med Omics & AI 实验室研究人员，参与韩医数字化测量研究，开发接触角测量及临床数据分析软件。团队页列有负责人和分工。 [庆熙大学韩医科大学] [[主页](https://kmoa.khu.ac.kr/cv/changwoog-yoon)] [[团队](https://kmoa.khu.ac.kr/members)]
 - [*庆熙大学*] **채윤병** 庆熙大学韩医学院教授，研究经穴学。团队从古籍、医案和临床试验中提取穴位组合，比较不同资料呈现的规律。 [庆熙大学] [[学院](https://khglobal.khu.ac.kr/kmc_kor/user/contents/view.do?menuNo=4200079)] [[论文档案](https://khu.elsevierpure.com/en/publications/data-mining-of-acupoint-characteristics-from-the-classical-medica-2/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25574179/)]
 
