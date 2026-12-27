@@ -2457,7 +2457,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "surv-tcm-xai",
-        "survey-pmid-37724302"
+        "survey-pmid-37724302",
+        "paper-pmid-38452007"
       ]
     },
     {
@@ -6116,7 +6117,10 @@
         "tcm-epidemic-qa",
         "mgcn-jep",
         "tcm-prescription-gnn",
-        "paper-pmid-38471316"
+        "paper-pmid-38471316",
+        "paper-pmid-32237367",
+        "paper-pmid-36276852",
+        "paper-pmid-38694562"
       ]
     },
     {
@@ -6197,7 +6201,8 @@
         "paper-doi-9970dfe08264",
         "paper-pmid-22690242",
         "paper-doi-251825f0de2d",
-        "paper-pmid-21918652"
+        "paper-pmid-21918652",
+        "paper-pmid-35384854"
       ]
     },
     {
@@ -6258,7 +6263,10 @@
         "paper-pmid-25608317",
         "paper-pmid-28113961",
         "paper-pmid-29709314",
-        "paper-doi-4d264117842d"
+        "paper-doi-4d264117842d",
+        "paper-pmid-32614604",
+        "paper-pmid-42180691",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -6358,7 +6366,11 @@
         "hist-2017-diagnostic-method-of-diabete",
         "paper-pmid-36873141",
         "paper-pmid-29951104",
-        "paper-pmid-35646381"
+        "paper-pmid-35646381",
+        "paper-pmid-29181087",
+        "paper-pmid-36772488",
+        "paper-pmid-19157779",
+        "paper-doi-5bea08f89e8d"
       ]
     },
     {
@@ -10893,7 +10905,11 @@
         "surv-traditional-chinese-medicine-in-covid-19-2021-f067988c",
         "tang2022-crc-tcm-prognosis",
         "paper-pmid-43034661",
-        "paper-pmid-36660407"
+        "paper-pmid-36660407",
+        "paper-pmid-34462241",
+        "paper-pmid-36144775",
+        "paper-pmid-37928471",
+        "paper-pmid-38951913"
       ]
     },
     {
@@ -11637,7 +11653,8 @@
         "paper-pmid-15383248",
         "chen2007-tcm-semantic-escience",
         "paper-pmid-31662790",
-        "paper-pmid-28702077"
+        "paper-pmid-28702077",
+        "paper-doi-2d72c9278506"
       ]
     },
     {
@@ -11897,7 +11914,8 @@
         "pulse-gamma-index",
         "hist-2014-pulse-waveform-classificatio",
         "surv-pmid-37417927",
-        "paper-pmid-29709314"
+        "paper-pmid-29709314",
+        "paper-doi-25865c2220bb"
       ]
     },
     {
@@ -11997,7 +12015,8 @@
         "paper-pmid-41234921",
         "paper-pmid-39966886",
         "paper-pmid-34996986",
-        "paper-pmid-34423031"
+        "paper-pmid-34423031",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -12271,7 +12290,8 @@
         "hu2026-tongue-microbiome-masld",
         "surv-pmid-41267018",
         "paper-pmid-39559704",
-        "paper-pmid-39065853"
+        "paper-pmid-39065853",
+        "paper-pmid-39118805"
       ]
     },
     {
@@ -12340,7 +12360,9 @@
         "paper-pmid-33326391",
         "pulse-smartphone-impedance",
         "constitution-tap",
-        "paper-tongue-zhong-coating-2023"
+        "paper-tongue-zhong-coating-2023",
+        "paper-pmid-32614604",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -15882,7 +15904,8 @@
         "paper-pmid-33631276",
         "surv-pmid-37245871",
         "paper-pmid-33407711",
-        "paper-ptm-2018"
+        "paper-ptm-2018",
+        "paper-pmid-36660407"
       ]
     },
     {
@@ -15933,7 +15956,14 @@
         "presrecrf",
         "kg-tcm-health-2017",
         "tcm-kg-llm-electronics",
-        "pregenerator"
+        "pregenerator",
+        "paper-pmid-29106634",
+        "paper-pmid-35639469",
+        "paper-pmid-36719094",
+        "paper-pmid-39558177",
+        "paper-pmid-39606265",
+        "paper-pmid-40133431",
+        "paper-pmid-40168944"
       ]
     },
     {
@@ -20085,7 +20115,8 @@
         "paper-pmid-17920813",
         "surv-pmid-34247564",
         "surv-pmid-38715181",
-        "paper-pmid-42253198"
+        "paper-pmid-42253198",
+        "paper-pmid-35639469"
       ]
     },
     {
@@ -21819,7 +21850,12 @@
         "paper-pmid-37257707",
         "tcm-5llm-comparison",
         "tcm-guideline-adherence",
-        "paper-doi-d077160ed2c4"
+        "paper-doi-d077160ed2c4",
+        "paper-pmid-36660407",
+        "paper-pmid-38452007",
+        "paper-pmid-40182854",
+        "paper-pmid-40989309",
+        "paper-pmid-41502884"
       ]
     },
     {
@@ -21935,7 +21971,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "surv-yip2025",
-        "lee2015-pulse-htn-pilot"
+        "lee2015-pulse-htn-pilot",
+        "paper-pmid-34423031"
       ]
     },
     {
@@ -21961,7 +21998,8 @@
         "hist-2017-diagnostic-method-of-diabete",
         "paper-pmid-34423031",
         "paper-pmid-39047932",
-        "paper-pmid-35646381"
+        "paper-pmid-35646381",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -22004,7 +22042,8 @@
         "hist-2021-ensemble-learning-based-puls",
         "pulse-wgan",
         "surv-pmid-34247564",
-        "pulse-ppw-pregnancy"
+        "pulse-ppw-pregnancy",
+        "paper-pmid-29951104"
       ]
     },
     {
@@ -22132,7 +22171,8 @@
         "paper-tongue-shi-snake-2013",
         "paper-pmid-41377689",
         "paper-pmid-39492959",
-        "paper-doi-9970dfe08264"
+        "paper-doi-9970dfe08264",
+        "paper-pmid-41166218"
       ]
     },
     {
@@ -23535,7 +23575,8 @@
         "paper-pmid-40176367",
         "paper-pmid-34462241",
         "paper-pmid-19552599",
-        "paper-pmid-35646381"
+        "paper-pmid-35646381",
+        "paper-pmid-35384854"
       ]
     },
     {
@@ -23820,7 +23861,9 @@
         "paper-pmid-33264402",
         "paper-pmid-34986599",
         "surv-tcm-safety-outlook",
-        "tcm-ms-tox"
+        "tcm-ms-tox",
+        "paper-pmid-38316222",
+        "paper-pmid-39721810"
       ]
     },
     {
@@ -24104,7 +24147,8 @@
         "surv-wangl2025",
         "pulse-dcnn-wrist",
         "surv-pmid-34247564",
-        "pulse-ppw-pregnancy"
+        "pulse-ppw-pregnancy",
+        "paper-pmid-36772488"
       ]
     },
     {
@@ -25159,7 +25203,9 @@
         "surv-chu2022-ai-cam-scoping",
         "paper-pmid-32481403",
         "paper-pmid-28702077",
-        "paper-doi-9970dfe08264"
+        "paper-doi-9970dfe08264",
+        "paper-pmid-41166218",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -25223,7 +25269,8 @@
         "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
         "paper-pmid-21509670",
         "surv-lukman2007",
-        "paper-pmid-41626222"
+        "paper-pmid-41626222",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -37441,7 +37488,9 @@
         "paper-pmid-39979510",
         "paper-pmid-39246581",
         "paper-pmid-33647600",
-        "paper-pmid-34423031"
+        "paper-pmid-34423031",
+        "paper-pmid-39065853",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -37682,7 +37731,8 @@
         "surv-zhang2021",
         "survey-pmid-38464717",
         "paper-pmid-37035723",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-36627326"
       ]
     },
     {
@@ -37734,7 +37784,10 @@
       },
       "doi": "10.1186/s12911-026-03418-z",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "ds-omop-korean-hospital-supplement"
+      ]
     },
     {
       "id": "ruan2017-chinese-symptom-kb",
@@ -37811,7 +37864,9 @@
         "tang2022-crc-tcm-prognosis",
         "tcmpr-2022",
         "wang2019-meridian-ml",
-        "paper-pmid-40792098"
+        "paper-pmid-40792098",
+        "paper-pmid-35639469",
+        "paper-pmid-36388160"
       ]
     },
     {
@@ -37888,7 +37943,8 @@
         "paper-pmid-37773123",
         "paper-pmid-33647600",
         "paper-pmid-29951104",
-        "paper-pmid-24108717"
+        "paper-pmid-24108717",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -37971,7 +38027,8 @@
         "yu2020-pdm-acup-fc-predict",
         "paper-pmid-40176367",
         "paper-pmid-27783322",
-        "paper-pmid-31502983"
+        "paper-pmid-31502983",
+        "paper-pmid-29678043"
       ]
     },
     {
@@ -38113,7 +38170,8 @@
         "surv-chu2022-ai-cam-scoping",
         "paper-pmid-31614636",
         "paper-pmid-39897574",
-        "paper-pmid-34462241"
+        "paper-pmid-34462241",
+        "paper-pmid-21954670"
       ]
     },
     {
@@ -38214,7 +38272,8 @@
         "paper-ptm-2018",
         "surv-pmid-38197310",
         "tcm-bert",
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "paper-pmid-22610955"
       ]
     },
     {
@@ -38547,7 +38606,13 @@
         "surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8",
         "surv-traditional-chinese-medicine-in-covid-19-2021-f067988c",
         "tcmpr-2022",
-        "wang2019-meridian-ml"
+        "wang2019-meridian-ml",
+        "paper-pmid-30826421",
+        "paper-pmid-34570706",
+        "paper-pmid-34880839",
+        "paper-pmid-35639469",
+        "paper-pmid-36006844",
+        "paper-pmid-36276852"
       ]
     },
     {
@@ -40679,7 +40744,10 @@
         "paper-pmid-39669466",
         "paper-tm-mc-2024",
         "surv-pmid-37246728",
-        "lingdan-jamia"
+        "lingdan-jamia",
+        "paper-pmid-32481403",
+        "paper-pmid-34570706",
+        "paper-pmid-38459895"
       ]
     },
     {
@@ -52369,7 +52437,9 @@
         "paper-pmid-36719094",
         "surv-li2025-multi-metabolite",
         "paper-pmid-41052688",
-        "paper-pmid-36660407"
+        "paper-pmid-36660407",
+        "paper-pmid-35002950",
+        "paper-pmid-35639469"
       ]
     },
     {
@@ -52738,7 +52808,8 @@
         "paper-pmid-25797918",
         "paper-pmid-39344553",
         "paper-pmid-21918652",
-        "paper-pmid-15992224"
+        "paper-pmid-15992224",
+        "paper-doi-2d72c9278506"
       ]
     },
     {
@@ -56432,7 +56503,8 @@
         "surv-chu2022-ai-cam-scoping",
         "hist-2010-development-of-traditional-c",
         "paper-pmid-40031024",
-        "paper-pmid-35002950"
+        "paper-pmid-35002950",
+        "paper-pmid-41111998"
       ]
     },
     {
@@ -56584,7 +56656,9 @@
         "paper-doi-251825f0de2d",
         "paper-doi-0df1657bfe6e",
         "paper-doi-bc0d141c2cd0",
-        "paper-doi-9970dfe08264"
+        "paper-doi-9970dfe08264",
+        "paper-doi-320405183469",
+        "paper-doi-61d4b477cae8"
       ]
     },
     {
@@ -56656,7 +56730,8 @@
         "paper-doi-19b8dc5d71e6",
         "paper-doi-f5daf2833d56",
         "paper-pmid-24108717",
-        "paper-doi-09137499d160"
+        "paper-doi-09137499d160",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -59296,7 +59371,8 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "person-khu-chae-younbyoung",
-        "paper-pmid-39897574"
+        "paper-pmid-39897574",
+        "paper-pmid-35273662"
       ]
     },
     {
@@ -59698,7 +59774,8 @@
         "hist-2020-artificial-intelligence-in-t",
         "paper-traditional-chinese-medicine-2008-e0652043",
         "liu2025-constitution-tongue",
-        "paper-doi-f5547a439ef2"
+        "paper-doi-f5547a439ef2",
+        "paper-pmid-37840506"
       ]
     },
     {
@@ -61486,7 +61563,8 @@
         "surv-pmid-34247564",
         "paper-pmid-38914599",
         "paper-pmid-34423031",
-        "paper-pmid-19552599"
+        "paper-pmid-19552599",
+        "paper-pmid-33294001"
       ]
     },
     {
@@ -62217,7 +62295,10 @@
       "issue": "1",
       "pages": "98-104",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-37928471"
+      ]
     },
     {
       "id": "paper-pmid-40896354",
@@ -62450,7 +62531,8 @@
         "surv-pmid-34931589",
         "surv-pmid-37246728",
         "medchatzh",
-        "paper-pmid-40896354"
+        "paper-pmid-40896354",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -62973,7 +63055,8 @@
         "surv-pmid-39588057",
         "hist-2010-herb-network",
         "surv-chu2022-ai-cam-scoping",
-        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78"
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
+        "paper-pmid-15974487"
       ]
     },
     {
@@ -63200,7 +63283,10 @@
         "paper-pmid-24108717",
         "paper-doi-b382d8035a1a",
         "paper-pmid-39065853",
-        "ds-tongue-screening-review-supplement"
+        "ds-tongue-screening-review-supplement",
+        "paper-dr-tongue-aaai-2025",
+        "paper-pmid-36805220",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -63560,7 +63646,8 @@
         "paper-doi-58fa69de747f",
         "paper-doi-251825f0de2d",
         "paper-doi-f5a373e11a66",
-        "paper-doi-b382d8035a1a"
+        "paper-doi-b382d8035a1a",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -63846,7 +63933,8 @@
         "paper-pmid-38083193",
         "surv-pmid-41267018",
         "paper-pmid-39789284",
-        "paper-pmid-24108717"
+        "paper-pmid-24108717",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -64149,7 +64237,8 @@
         "paper-pmid-30105076",
         "surv-pmid-34931589",
         "tcm-clinical-ner",
-        "paper-pmid-35062849"
+        "paper-pmid-35062849",
+        "paper-pmid-40695810"
       ]
     },
     {
@@ -65018,7 +65107,8 @@
         "paper-pmid-41295105",
         "paper-pmid-42740172",
         "paper-pmid-43208884",
-        "paper-pmid-41373314"
+        "paper-pmid-41373314",
+        "paper-pmid-38362125"
       ]
     },
     {
@@ -65353,7 +65443,8 @@
         "hist-2010-development-of-traditional-c",
         "paper-pmid-31614636",
         "paper-pmid-39897574",
-        "paper-pmid-32567332"
+        "paper-pmid-32567332",
+        "paper-pmid-25797918"
       ]
     },
     {
@@ -70251,7 +70342,8 @@
         "paper-pmid-41626222",
         "paper-pmid-40606562",
         "paper-pmid-34880839",
-        "paper-pmid-24108717"
+        "paper-pmid-24108717",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -72982,7 +73074,9 @@
       "first_publication_date": "2025-04-23",
       "related_ids": [
         "paper-doi-0df1657bfe6e",
-        "paper-doi-5ce5a16f4da0"
+        "paper-doi-5ce5a16f4da0",
+        "paper-pmid-34412836",
+        "paper-pmid-34423031"
       ]
     },
     {
@@ -73035,7 +73129,9 @@
         "paper-pmid-32310809",
         "paper-pmid-39288059",
         "paper-tongue-litesam",
-        "paper-tonguesam"
+        "paper-tonguesam",
+        "paper-pmid-33647600",
+        "paper-pmid-35492602"
       ]
     },
     {
@@ -73189,7 +73285,8 @@
         "hist-2019-tooth-marked-tongue-recognit",
         "paper-pmid-32310809",
         "hu2026-tongue-microbiome-masld",
-        "paper-pmid-34896205"
+        "paper-pmid-34896205",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -73288,7 +73385,8 @@
         "paper-doi-18757dd0301c",
         "paper-doi-e8cacce2e977",
         "paper-doi-9231a0a5a3da",
-        "paper-doi-f5a373e11a66"
+        "paper-doi-f5a373e11a66",
+        "paper-pmid-38372910"
       ]
     },
     {
@@ -73430,7 +73528,9 @@
         "surv-hong2025-ml-jpa",
         "survey-pmid-38464717",
         "surv-pmid-38715181",
-        "tcm-inquiry-philosophy"
+        "tcm-inquiry-philosophy",
+        "paper-pmid-42180691",
+        "paper-pmid-36772488"
       ]
     },
     {
@@ -73477,7 +73577,8 @@
         "surv-pmid-38715181",
         "paper-pmid-28113961",
         "paper-pmid-25608317",
-        "paper-pmid-25875192"
+        "paper-pmid-25875192",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -73573,7 +73674,8 @@
         "paper-tongue-shi-snake-2013",
         "paper-tongue-wang-color-2013",
         "paper-pmid-24108717",
-        "paper-doi-251825f0de2d"
+        "paper-doi-251825f0de2d",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -74117,7 +74219,9 @@
         "voice-constitution-acoustic",
         "face-constitution-color",
         "paper-pmid-34756217",
-        "paper-pmid-39278905"
+        "paper-pmid-39278905",
+        "paper-pmid-37928471",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -74185,7 +74289,10 @@
         "paper-pmid-34481072",
         "tcmpr-2022",
         "paper-herb-apn-2021",
-        "paper-pmid-34840700"
+        "paper-pmid-34840700",
+        "paper-pmid-34896205",
+        "paper-pmid-35002950",
+        "paper-pmid-41111998"
       ]
     },
     {
@@ -75923,7 +76030,10 @@
         "paper-pmid-36836505",
         "paper-pmid-34242868",
         "paper-pmid-38051474",
-        "paper-pmid-38617943"
+        "paper-pmid-38617943",
+        "paper-pmid-39246581",
+        "paper-pmid-39492959",
+        "paper-pmid-39559704"
       ]
     },
     {
@@ -75974,7 +76084,8 @@
         "paper-pmid-22924055",
         "paper-pmid-32702810",
         "paper-pmid-23226834",
-        "surv-tian2023-atm-four-dx"
+        "surv-tian2023-atm-four-dx",
+        "paper-pmid-35492602"
       ]
     },
     {
@@ -76016,7 +76127,10 @@
       "article_number": "e36785",
       "date": "2024.08.28",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-42180691"
+      ]
     },
     {
       "id": "paper-pmid-39262664",
@@ -76126,7 +76240,8 @@
         "paper-pmid-34756217",
         "survey-pmid-30949431",
         "paper-pmid-28465706",
-        "paper-pmid-32310809"
+        "paper-pmid-32310809",
+        "paper-pmid-33647600"
       ]
     },
     {
@@ -76202,7 +76317,9 @@
         "surv-pmid-41267018",
         "paper-pmid-39559704",
         "paper-pmid-39492959",
-        "paper-doi-251825f0de2d"
+        "paper-doi-251825f0de2d",
+        "paper-pmid-39118805",
+        "paper-pmid-41166218"
       ]
     },
     {
@@ -76582,7 +76699,8 @@
         "paper-pmid-24108717",
         "paper-doi-b382d8035a1a",
         "paper-doi-0df1657bfe6e",
-        "paper-doi-18757dd0301c"
+        "paper-doi-18757dd0301c",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -76706,7 +76824,9 @@
         "paper-pmid-38951913",
         "paper-pmid-34996986",
         "paper-pmid-39789284",
-        "paper-pmid-24108717"
+        "paper-pmid-24108717",
+        "paper-pmid-27783322",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -76900,7 +77020,8 @@
       "first_publication_date": "2013-08-14",
       "related_ids": [
         "survey-pmid-37724302",
-        "paper-pmid-38459518"
+        "paper-pmid-38459518",
+        "paper-pmid-39118805"
       ]
     },
     {
@@ -77235,7 +77356,8 @@
         "paper-pmid-10661393",
         "paper-pmid-34367271",
         "paper-pmid-34242868",
-        "paper-pmid-39492959"
+        "paper-pmid-39492959",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -77610,7 +77732,8 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "tcm-sleep-anfis",
-        "paper-pmid-28702077"
+        "paper-pmid-28702077",
+        "paper-doi-5bea08f89e8d"
       ]
     },
     {
@@ -77648,7 +77771,10 @@
       "pages": "227-233",
       "date": "2013.04.24",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-doi-2d72c9278506"
+      ]
     },
     {
       "id": "paper-pmid-23662140",
@@ -77893,7 +78019,8 @@
         "paper-pmid-41467000",
         "paper-pmid-22954463",
         "paper-pmid-38867942",
-        "surv-pmid-35203039"
+        "surv-pmid-35203039",
+        "paper-pmid-36772488"
       ]
     },
     {
@@ -84143,7 +84270,8 @@
         "paper-pmid-20840903",
         "paper-pmid-16355442",
         "surv-pmid-41267018",
-        "surv-pmid-35203039"
+        "surv-pmid-35203039",
+        "paper-pmid-36805220"
       ],
       "status": "published",
       "verified_at": "2026-12-27",
@@ -95221,7 +95349,8 @@
         "paper-pmid-39897574",
         "paper-pmid-24734118",
         "paper-pmid-26539224",
-        "surv-gu2013"
+        "surv-gu2013",
+        "paper-pmid-25797918"
       ]
     },
     {
@@ -95452,7 +95581,8 @@
         "paper-pmid-25574179",
         "paper-pmid-29389477",
         "paper-pmid-31614636",
-        "paper-pmid-32962229"
+        "paper-pmid-32962229",
+        "surv-pmid-27280045"
       ]
     },
     {
@@ -98878,7 +99008,8 @@
         "surv-zeng2024-sfdm",
         "surv-pmid-33763146",
         "wang2019-meridian-ml",
-        "paper-pmid-17267151"
+        "paper-pmid-17267151",
+        "paper-pmid-28702077"
       ]
     },
     {
@@ -101857,7 +101988,8 @@
         "paper-pmid-33631381",
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
         "paper-pmid-35186106",
-        "paper-pmid-36248956"
+        "paper-pmid-36248956",
+        "paper-pmid-35384854"
       ]
     },
     {
@@ -106213,7 +106345,8 @@
         "paper-pmid-17920813",
         "paper-pmid-15490827",
         "paper-pmid-16355442",
-        "paper-pmid-39979510"
+        "paper-pmid-39979510",
+        "paper-pmid-35095336"
       ]
     },
     {
@@ -106367,7 +106500,8 @@
         "paper-pmid-16092327",
         "paper-pmid-16355442",
         "paper-pmid-39979510",
-        "paper-pmid-18059676"
+        "paper-pmid-18059676",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -109486,7 +109620,8 @@
         "paper-pmid-42827747",
         "paper-pmid-39246581",
         "paper-pmid-36993786",
-        "paper-pmid-39280030"
+        "paper-pmid-39280030",
+        "paper-pmid-32614604"
       ]
     },
     {
@@ -109536,7 +109671,10 @@
         "paper-pmid-26246842",
         "paper-pmid-41205239",
         "hist-2019-tooth-marked-tongue-recognit",
-        "paper-doi-251825f0de2d"
+        "paper-doi-251825f0de2d",
+        "paper-pmid-34996986",
+        "paper-pmid-35492602",
+        "tool-ifrcnet-v1"
       ]
     },
     {
@@ -109660,7 +109798,8 @@
         "paper-pmid-16092327",
         "paper-pmid-38951913",
         "paper-pmid-33647600",
-        "surv-pmid-41267018"
+        "surv-pmid-41267018",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -110646,7 +110785,9 @@
         "paper-gout-clusters",
         "surv-hong2025-ml-jpa",
         "eswa-tcm-2025",
-        "gam-tcm-cdss"
+        "gam-tcm-cdss",
+        "paper-pmid-33294001",
+        "paper-pmid-41111998"
       ]
     },
     {
@@ -111728,7 +111869,8 @@
         "surv-pmid-39588057",
         "surv-zhao2015",
         "paper-pmid-31614636",
-        "paper-pmid-34462241"
+        "paper-pmid-34462241",
+        "paper-pmid-29181087"
       ]
     },
     {
@@ -112851,7 +112993,8 @@
         "paper-pmid-38951913",
         "paper-pmid-34412836",
         "paper-pmid-40606562",
-        "surv-wangl2025"
+        "surv-wangl2025",
+        "paper-pmid-41166218"
       ]
     },
     {
@@ -113153,7 +113296,8 @@
         "paper-doi-f5daf2833d56",
         "paper-doi-bc0d141c2cd0",
         "paper-pmid-24108717",
-        "paper-doi-09137499d160"
+        "paper-doi-09137499d160",
+        "paper-doi-668e190d102d"
       ]
     },
     {
@@ -113332,7 +113476,10 @@
       "date": "2019.12.01",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "surv-qu2024"
+      ]
     },
     {
       "id": "paper-pmid-39558177",
@@ -113392,7 +113539,8 @@
         "paper-pmid-36719094",
         "paper-pmid-34986599",
         "tcm-mkg-gnn",
-        "tcm-compound-agent"
+        "tcm-compound-agent",
+        "surv-sun2026-generative"
       ]
     },
     {
@@ -113437,7 +113585,8 @@
         "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde",
         "surv-pmid-38197310",
         "paper-pmid-34481072",
-        "paper-pmid-42948398"
+        "paper-pmid-42948398",
+        "surv-sun2026-generative"
       ]
     },
     {
@@ -113492,7 +113641,9 @@
         "paper-tongue-kawanabe-2020",
         "paper-pmid-24868237",
         "paper-pmid-39691096",
-        "paper-pmid-24108717"
+        "paper-pmid-24108717",
+        "paper-pmid-29181087",
+        "paper-doi-19c890e646dc"
       ]
     },
     {
@@ -113543,7 +113694,8 @@
       "related_ids": [
         "surv-pmid-38715181",
         "surv-pmid-34247564",
-        "paper-pmid-33407711"
+        "paper-pmid-33407711",
+        "surv-tcm-xai"
       ]
     },
     {
@@ -113621,7 +113773,8 @@
         "paper-pmid-37773123",
         "surv-pmid-41267018",
         "paper-pmid-39246581",
-        "paper-pmid-38617943"
+        "paper-pmid-38617943",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -114361,7 +114514,9 @@
       "related_ids": [
         "surv-hong2025-ml-jpa",
         "paper-pmid-34481072",
-        "paper-pmid-33264402"
+        "paper-pmid-33264402",
+        "paper-pmid-33363710",
+        "surv-qu2024"
       ]
     },
     {
@@ -114413,7 +114568,8 @@
         "hist-2014-tcmsp",
         "paper-pmid-26879404",
         "hist-2010-herb-network",
-        "paper-pmid-28418441"
+        "paper-pmid-28418441",
+        "paper-pmid-15974487"
       ]
     },
     {
@@ -114609,7 +114765,8 @@
         "paper-tm-mc-2024",
         "wang2019-meridian-ml",
         "paper-pmid-34603473",
-        "tcm-compound-agent"
+        "tcm-compound-agent",
+        "surv-sun2026-generative"
       ]
     },
     {
@@ -114673,7 +114830,8 @@
         "hist-2019-etcm",
         "paper-pmid-32351388",
         "paper-pmid-17088869",
-        "tcmkd"
+        "tcmkd",
+        "surv-sun2026-generative"
       ]
     },
     {
@@ -115221,7 +115379,8 @@
         "an-ihp",
         "eswa-tcm-2025",
         "tcmkd",
-        "paper-pmid-36508783"
+        "paper-pmid-36508783",
+        "paper-pmid-36006844"
       ]
     },
     {
@@ -115917,7 +116076,9 @@
         "hist-2012-automated-tongue-feature-ext",
         "paper-the-development-of-traditional-chinese-medicine-2021-22073e17",
         "paper-doi-d077160ed2c4",
-        "paper-pmid-39065853"
+        "paper-pmid-39065853",
+        "paper-pmid-40601462",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -116073,7 +116234,8 @@
         "paper-pmid-17281356",
         "paper-pmid-23226834",
         "paper-pmid-40601462",
-        "hu2026-tongue-microbiome-masld"
+        "hu2026-tongue-microbiome-masld",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -116126,7 +116288,8 @@
         "paper-pmid-40529992",
         "paper-pmid-40642373",
         "paper-pmid-37840506",
-        "paper-pmid-41461706"
+        "paper-pmid-41461706",
+        "paper-pmid-32614604"
       ]
     },
     {
@@ -116171,7 +116334,8 @@
         "paper-pmid-20840903",
         "surv-pmid-41267018",
         "survey-pmid-35997110",
-        "paper-pmid-24108717"
+        "paper-pmid-24108717",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -116370,7 +116534,9 @@
         "paper-doi-0dd9a3fbad96",
         "paper-pmid-26495414",
         "paper-doi-58fa69de747f",
-        "paper-doi-f5daf2833d56"
+        "paper-doi-f5daf2833d56",
+        "paper-pmid-24108717",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -116454,7 +116620,8 @@
         "face-complexion-quant",
         "survey-pmid-35997110",
         "paper-doi-251825f0de2d",
-        "paper-doi-0dd9a3fbad96"
+        "paper-doi-0dd9a3fbad96",
+        "paper-doi-19c890e646dc"
       ]
     },
     {
@@ -116542,7 +116709,8 @@
         "survey-pmid-37724302",
         "paper-pmid-42740897",
         "paper-pmid-16092327",
-        "paper-doi-9970dfe08264"
+        "paper-doi-9970dfe08264",
+        "paper-pmid-38372910"
       ]
     },
     {
@@ -116667,7 +116835,8 @@
         "paper-pmid-16092327",
         "paper-pmid-32310809",
         "paper-tongue-litesam",
-        "paper-doi-8a5810dfb8d0"
+        "paper-doi-8a5810dfb8d0",
+        "paper-pmid-38372910"
       ]
     },
     {
@@ -116769,7 +116938,9 @@
         "hist-2012-automated-tongue-feature-ext",
         "hist-2022-deep-learning-multi-label-to",
         "paper-pmid-15490827",
-        "paper-doi-0dd9a3fbad96"
+        "paper-doi-0dd9a3fbad96",
+        "paper-pmid-24108717",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -116821,7 +116992,8 @@
         "paper-tongue-kawanabe-2016",
         "paper-pmid-15490827",
         "paper-pmid-20840903",
-        "paper-pmid-21509670"
+        "paper-pmid-21509670",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -118248,7 +118420,9 @@
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
         "paper-pmid-40989309",
         "sceikg",
-        "paper-pmid-34570706"
+        "paper-pmid-34570706",
+        "surv-tcm-xai",
+        "surv-yin2025-ai-tcm"
       ]
     },
     {
@@ -118347,7 +118521,8 @@
         "lingdan-jamia",
         "kg-tcm-health-2017",
         "tcmpr-2022",
-        "paper-pmid-41734640"
+        "paper-pmid-41734640",
+        "surv-sun2026-generative"
       ]
     },
     {
@@ -119074,7 +119249,8 @@
         "paper-tonguesam",
         "hist-2020-artificial-intelligence-in-t",
         "paper-pmid-34242868",
-        "hkbu-smartphone-coating-2020"
+        "hkbu-smartphone-coating-2020",
+        "paper-pmid-42137180"
       ]
     },
     {
@@ -119468,7 +119644,10 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "surv-tcm-xai"
+      ]
     },
     {
       "id": "paper-pmid-39979510",
@@ -119720,7 +119899,9 @@
         "paper-pmid-28465706",
         "paper-pmid-40730130",
         "repo-tongue-feature-detection",
-        "surv-wangl2025"
+        "surv-wangl2025",
+        "surv-tcm-xai",
+        "tcm-5llm-comparison"
       ]
     },
     {
@@ -120023,7 +120204,9 @@
         "survey-pmid-35997110",
         "paper-pmid-41461706",
         "paper-pmid-34242868",
-        "paper-pmid-38617943"
+        "paper-pmid-38617943",
+        "paper-pmid-41054419",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -120075,7 +120258,9 @@
         "paper-pmid-38459518",
         "paper-pmid-38051474",
         "surv-pmid-38715181",
-        "paper-pmid-39065853"
+        "paper-pmid-39065853",
+        "yu2025-ais-heat-syndrome",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -120166,7 +120351,8 @@
         "paper-pmid-36081819",
         "paper-pmid-29480863",
         "survey-pmid-30949431",
-        "paper-pmid-39280030"
+        "paper-pmid-39280030",
+        "paper-pmid-38875060"
       ]
     },
     {
@@ -120224,7 +120410,8 @@
         "survey-pmid-30949431",
         "surv-pmid-38197310",
         "t2dm-inquiry-lsm",
-        "surv-wangl2025"
+        "surv-wangl2025",
+        "surv-hong2025-ml-jpa"
       ]
     },
     {
@@ -120275,7 +120462,9 @@
       "related_ids": [
         "paper-pmid-23226834",
         "paper-pmid-10661393",
-        "ds-geriatric-tongue-shanghai"
+        "ds-geriatric-tongue-shanghai",
+        "paper-pmid-39118805",
+        "paper-pmid-38372910"
       ]
     },
     {
@@ -120394,7 +120583,9 @@
         "surv-pmid-41267018",
         "paper-pmid-39559704",
         "surv-wangl2025",
-        "paper-pmid-35646381"
+        "paper-pmid-35646381",
+        "paper-pmid-40630393",
+        "paper-pmid-40854033"
       ]
     },
     {
@@ -120456,7 +120647,8 @@
         "tonguenet",
         "paper-doi-d077160ed2c4",
         "paper-pmid-24108717",
-        "paper-doi-bc0d141c2cd0"
+        "paper-doi-bc0d141c2cd0",
+        "paper-pmid-40025207"
       ]
     },
     {
@@ -120511,7 +120703,9 @@
         "surv-pmid-38715181",
         "surv-pmid-41267018",
         "paper-pmid-39065853",
-        "paper-doi-4ca214ca19e4"
+        "paper-doi-4ca214ca19e4",
+        "paper-pmid-40342857",
+        "paper-pmid-39118805"
       ]
     },
     {
@@ -120568,7 +120762,9 @@
         "surv-pmid-37559828",
         "paper-pmid-36873141",
         "shi2023-tongue-lung-cancer",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-40342857",
+        "pulse-pcos-ml"
       ]
     },
     {
@@ -120680,7 +120876,10 @@
         "surv-pmid-37559828",
         "repo-wstmd",
         "paper-pmid-40606562",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-39831189",
+        "paper-pmid-40025207",
+        "paper-pmid-40630393"
       ]
     },
     {
@@ -120745,7 +120944,8 @@
         "paper-pmid-41047021",
         "surv-wangl2025",
         "paper-pmid-39065853",
-        "paper-doi-251825f0de2d"
+        "paper-doi-251825f0de2d",
+        "survey-pmid-38464717"
       ]
     },
     {
@@ -120791,7 +120991,8 @@
         "surv-pmid-37559828",
         "surv-pmid-38715181",
         "surv-pmid-41267018",
-        "tcm-bert-cnn-sd"
+        "tcm-bert-cnn-sd",
+        "surv-hong2025-ml-jpa"
       ]
     },
     {
@@ -120840,7 +121041,8 @@
         "paper-pmid-40416075",
         "paper-pmid-40606562",
         "surv-pmid-41267018",
-        "paper-doi-19b8dc5d71e6"
+        "paper-doi-19b8dc5d71e6",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -121209,7 +121411,12 @@
       "links": {
         "DOI": "https://doi.org/10.7910/dvn/cojzmq",
         "数据登记": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/COJZMQ",
-        "论文": "https://doi.org/10.1016/j.dib.2020.106153"
+        "论文": "https://doi.org/10.1016/j.dib.2020.106153",
+        "第八版登记": "https://api.datacite.org/dois/10.7910/dvn/cojzmq",
+        "样本副本页": "https://ieee-dataport.org/open-access/annotated-dataset-tongue-images",
+        "副本登记一": "https://doi.org/10.21227/hn2y-rh87",
+        "副本登记二": "https://doi.org/10.21227/7993-ng48",
+        "副本登记三": "https://doi.org/10.21227/9fzv-9h50"
       },
       "paper_doi": "10.1016/j.dib.2020.106153",
       "deposit_title": "Replication data for: An annotated dataset of tongue images",
@@ -121310,7 +121517,10 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-39624458"
+      ]
     },
     {
       "id": "paper-pmid-38730023",
@@ -121629,7 +121839,8 @@
       "related_ids": [
         "paper-pmid-37897838",
         "paper-pmid-35965072",
-        "paper-pmid-36159564"
+        "paper-pmid-36159564",
+        "paper-pmid-37443508"
       ]
     },
     {
@@ -122197,7 +122408,8 @@
         "paper-pmid-35986968",
         "paper-pmid-39262664",
         "paper-pmid-38914599",
-        "paper-pmid-38617943"
+        "paper-pmid-38617943",
+        "paper-pmid-41054419"
       ]
     },
     {
@@ -122244,7 +122456,9 @@
         "paper-pmid-32702810",
         "paper-pmid-29480863",
         "paper-pmid-17920813",
-        "paper-pmid-29307471"
+        "paper-pmid-29307471",
+        "surv-ma2023-chinmed-ml",
+        "paper-pmid-19157779"
       ]
     },
     {
@@ -122301,7 +122515,10 @@
         "face-complexion-quant",
         "paper-traditional-chinese-medicine-2008-e0652043",
         "paper-pmid-38914599",
-        "surv-tian2024"
+        "surv-tian2024",
+        "paper-pmid-41054419",
+        "surv-pmid-19671406",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -122463,7 +122680,10 @@
         "paper-traditional-chinese-medicine-2008-e0652043",
         "paper-pmid-33264402",
         "paper-pmid-34481072",
-        "hist-2010-herb-network"
+        "hist-2010-herb-network",
+        "paper-pmid-22610955",
+        "paper-pmid-32047530",
+        "paper-pmid-38694562"
       ]
     },
     {
@@ -122514,7 +122734,9 @@
         "paper-pmid-30380087",
         "paper-pmid-33264402",
         "hist-2014-tcmsp",
-        "paper-pmid-17088869"
+        "paper-pmid-17088869",
+        "paper-pmid-41987665",
+        "surv-zeng2024-sfdm"
       ]
     },
     {
@@ -122555,7 +122777,10 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "surv-zeng2024-sfdm"
+      ]
     },
     {
       "id": "paper-pmid-38316222",
@@ -122594,7 +122819,10 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "eswa-tcm-2025"
+      ]
     },
     {
       "id": "paper-pmid-39721810",
@@ -122633,7 +122861,10 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "eswa-tcm-2025"
+      ]
     },
     {
       "id": "paper-pmid-34880839",
@@ -122676,7 +122907,8 @@
       "status": "published",
       "related_ids": [
         "wang2019-meridian-ml",
-        "paper-pmid-34756217"
+        "paper-pmid-34756217",
+        "surv-zeng2024-sfdm"
       ]
     },
     {
@@ -122721,7 +122953,8 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "survey-pmid-30949431"
       ]
     },
     {
@@ -122767,7 +123000,8 @@
       "status": "published",
       "related_ids": [
         "lip-color-svm",
-        "surv-pmid-37417927"
+        "surv-pmid-37417927",
+        "surv-li2025-multi-metabolite"
       ]
     },
     {
@@ -122810,7 +123044,9 @@
       "status": "published",
       "related_ids": [
         "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
-        "paper-pmid-17088869"
+        "paper-pmid-17088869",
+        "paper-pmid-17267151",
+        "paper-pmid-24064232"
       ]
     },
     {
@@ -122899,7 +123135,10 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "surv-chu2020"
+        "surv-chu2020",
+        "paper-pmid-41242888",
+        "paper-pmid-41626222",
+        "surv-hong2025-ml-jpa"
       ]
     },
     {
@@ -124689,7 +124928,10 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "surv-sun2026-generative"
+      ]
     },
     {
       "id": "paper-pmid-33496104",
@@ -124852,7 +125094,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-42793885"
+        "paper-pmid-42793885",
+        "surv-hong2025-ml-jpa"
       ]
     },
     {
@@ -124977,7 +125220,10 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "surv-li2025-multi-metabolite"
+      ]
     },
     {
       "id": "paper-pmid-36854014",
@@ -125154,7 +125400,9 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-30380087",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-36873141",
+        "paper-pmid-37854059"
       ]
     },
     {
@@ -125197,7 +125445,14 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "hist-2022-data-driven-based-four-exami",
+        "paper-pmid-39280030",
+        "paper-pmid-41461706",
+        "surv-zhang2021",
+        "paper-pmid-42180691"
+      ]
     },
     {
       "id": "paper-pmid-21954670",
@@ -125242,7 +125497,8 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-35384854"
+        "paper-pmid-35384854",
+        "wang2014-cf-syndrome-cprf"
       ]
     },
     {
@@ -126255,7 +126511,11 @@
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "date": "2012.05.19",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "chen2021-herbal-group-hann",
+        "paper-pmid-33363710"
+      ]
     },
     {
       "id": "paper-pmid-33794580",
@@ -126467,7 +126727,10 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-33407711",
-        "surv-pmid-33763146"
+        "surv-pmid-33763146",
+        "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
+        "survey-pmid-38464717",
+        "paper-pmid-41111998"
       ]
     },
     {
@@ -126942,7 +127205,9 @@
         "hist-2010-development-of-traditional-c",
         "paper-pmid-16355442",
         "paper-pmid-35186106",
-        "paper-pmid-31662790"
+        "paper-pmid-31662790",
+        "surv-qu2024",
+        "surv-zeng2024-sfdm"
       ]
     },
     {
@@ -127032,7 +127297,9 @@
         "pregenerator",
         "presrecst",
         "shanghan-gcn",
-        "tcm-kllama"
+        "tcm-kllama",
+        "surv-li2025-multi-metabolite",
+        "surv-zeng2024-sfdm"
       ]
     },
     {
@@ -127083,7 +127350,11 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-33363710",
+        "paper-pmid-41111998"
+      ]
     },
     {
       "id": "paper-pmid-24660599",
@@ -127160,7 +127431,10 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "surv-chu2022-ai-cam-scoping"
+      ]
     },
     {
       "id": "paper-pmid-7934303",
@@ -127248,7 +127522,8 @@
         "paper-ptm-2018",
         "mgcn-jep",
         "pregenerator",
-        "paper-pmid-34481072"
+        "paper-pmid-34481072",
+        "surv-tcm-xai"
       ]
     },
     {
@@ -127421,7 +127696,12 @@
       "status": "published",
       "related_ids": [
         "gam-tcm-cdss",
-        "tcm-mkg-gnn"
+        "tcm-mkg-gnn",
+        "ai-tcm-cms",
+        "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
+        "surv-ma2023-chinmed-ml",
+        "surv-sun2026-generative",
+        "surv-zeng2024-sfdm"
       ]
     },
     {
@@ -127469,7 +127749,10 @@
         "surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8",
         "breast-tcm-nn",
         "paper-pmid-21954670",
-        "lungca-sd-e2e"
+        "lungca-sd-e2e",
+        "paper-pmid-38303427",
+        "surv-tian2024",
+        "tcm-bert-cnn-sd"
       ]
     },
     {
@@ -127580,7 +127863,10 @@
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-34064891"
+      ]
     },
     {
       "id": "paper-pmid-40661001",
@@ -127878,7 +128164,9 @@
       "related_ids": [
         "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
         "paper-pmid-33407711",
-        "paper-pmid-33588265"
+        "paper-pmid-33588265",
+        "paper-pmid-29651775",
+        "paper-pmid-31614636"
       ]
     },
     {
@@ -128009,7 +128297,8 @@
         "hist-2006-knowledge-discovery-in-tradi",
         "paper-pmid-17281544",
         "lip-color-svm",
-        "inquiry-chd-mll"
+        "inquiry-chd-mll",
+        "paper-pmid-35597515"
       ]
     },
     {
@@ -131251,7 +131540,8 @@
         "paper-doi-8a5810dfb8d0",
         "paper-doi-251825f0de2d",
         "paper-pmid-42137180",
-        "surv-pmid-41267018"
+        "surv-pmid-41267018",
+        "shi2023-tongue-lung-cancer"
       ]
     },
     {
@@ -131348,7 +131638,9 @@
         "surv-pmid-35203039",
         "paper-pmid-25608317",
         "paper-doi-4d264117842d",
-        "paper-pmid-41467000"
+        "paper-pmid-41467000",
+        "paper-doi-dcf1a64777c1",
+        "paper-doi-25865c2220bb"
       ]
     },
     {
@@ -131388,7 +131680,8 @@
       "status": "published",
       "related_ids": [
         "surv-lukman2007",
-        "paper-pmid-28113961"
+        "paper-pmid-28113961",
+        "paper-pmid-36772488"
       ]
     },
     {
@@ -131443,7 +131736,11 @@
         "paper-face-joint-2017",
         "paper-pmid-22732024",
         "surv-tian2024",
-        "paper-pmid-41368438"
+        "paper-pmid-41368438",
+        "paper-pmid-36772488",
+        "paper-doi-85c4bbcb17e3",
+        "paper-doi-5bea08f89e8d",
+        "paper-doi-2d72c9278506"
       ]
     },
     {
@@ -131492,7 +131789,9 @@
         "paper-pmid-27088124",
         "pulse-gamma-index",
         "paper-pmid-30839409",
-        "paper-pmid-23384544"
+        "paper-pmid-23384544",
+        "paper-pmid-42180691",
+        "paper-doi-2d72c9278506"
       ]
     },
     {
@@ -131580,7 +131879,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-21918652",
-        "paper-pmid-23366061"
+        "paper-pmid-23366061",
+        "paper-pmid-3425573"
       ]
     },
     {
@@ -131628,7 +131928,8 @@
         "surv-zhao2015",
         "pulse-waveform-htn",
         "lee2015-pulse-htn-pilot",
-        "shi2021-tongue-pulse-fatigue"
+        "shi2021-tongue-pulse-fatigue",
+        "pulse-dcnn-wrist"
       ]
     },
     {
@@ -131712,7 +132013,9 @@
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "lee2015-pulse-htn-pilot"
+        "lee2015-pulse-htn-pilot",
+        "paper-doi-f58bb151218e",
+        "paper-doi-3364d4c53a5c"
       ]
     },
     {
@@ -131757,7 +132060,8 @@
         "paper-pmid-23384544",
         "paper-pmid-25608317",
         "surv-zhang2021",
-        "paper-pmid-34861617"
+        "paper-pmid-34861617",
+        "paper-doi-5bea08f89e8d"
       ]
     },
     {
@@ -131796,7 +132100,10 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-doi-54ae20da7d98"
+      ]
     },
     {
       "id": "paper-pmid-26495414",
@@ -131852,7 +132159,8 @@
       "status": "published",
       "related_ids": [
         "inquiry-chd-mll",
-        "paper-tongue-kawanabe-2016"
+        "paper-tongue-kawanabe-2016",
+        "paper-pmid-42180691"
       ]
     },
     {
@@ -131893,7 +132201,8 @@
       "status": "published",
       "related_ids": [
         "paper-doi-4d264117842d",
-        "paper-pmid-34861617"
+        "paper-pmid-34861617",
+        "paper-pmid-3425573"
       ]
     },
     {
@@ -131937,7 +132246,8 @@
         "paper-pmid-28113961",
         "pulse-gamma-index",
         "surv-zhang2021",
-        "paper-pmid-34861617"
+        "paper-pmid-34861617",
+        "paper-doi-25865c2220bb"
       ]
     },
     {
@@ -131977,7 +132287,12 @@
       "related_ids": [
         "surv-pmid-35203039",
         "paper-pmid-23384544",
-        "paper-pmid-23057481"
+        "paper-pmid-23057481",
+        "paper-doi-2d72c9278506",
+        "paper-pmid-18077940",
+        "paper-doi-0808b3e11900",
+        "paper-doi-15c12b35586d",
+        "paper-doi-25865c2220bb"
       ]
     },
     {
@@ -132107,7 +132422,10 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-25522334"
+        "paper-pmid-25522334",
+        "paper-doi-2d72c9278506",
+        "paper-doi-15c12b35586d",
+        "paper-doi-25865c2220bb"
       ]
     },
     {
@@ -132612,7 +132930,10 @@
         "paper-tongue-guo-contour-2016",
         "paper-tongue-qu-dnn-2017",
         "chen2025-tongue-analysis",
-        "paper-pmid-39000825"
+        "paper-pmid-39000825",
+        "paper-doi-1a523d7e7464",
+        "paper-doi-19c890e646dc",
+        "paper-doi-61d4b477cae8"
       ]
     },
     {
@@ -132736,7 +133057,9 @@
         "paper-pmid-40025207",
         "surv-pmid-37559828",
         "paper-pmid-34896205",
-        "survey-pmid-35997110"
+        "survey-pmid-35997110",
+        "paper-pmid-38372910",
+        "paper-doi-61d4b477cae8"
       ]
     },
     {
@@ -132943,7 +133266,10 @@
         "paper-pmid-34996986",
         "paper-pmid-40606562",
         "survey-pmid-35997110",
-        "surv-pmid-41267018"
+        "surv-pmid-41267018",
+        "paper-tongue-bhatnagar-2024",
+        "paper-tongue-kawanabe-2016",
+        "paper-pmid-36805220"
       ]
     },
     {
@@ -133033,7 +133359,8 @@
         "surv-pmid-35203039",
         "paper-doi-4d264117842d",
         "paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777",
-        "pulse-smartphone-impedance"
+        "pulse-smartphone-impedance",
+        "paper-doi-25865c2220bb"
       ]
     },
     {
@@ -133698,7 +134025,9 @@
         "paper-pmid-15490827",
         "hist-2007-a-novel-computerized-method-",
         "paper-pmid-41205239",
-        "paper-pmid-42839153"
+        "paper-pmid-42839153",
+        "paper-pmid-19157779",
+        "paper-doi-668e190d102d"
       ]
     },
     {
@@ -133815,7 +134144,8 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "paper-tongue-li-level-set-2010"
+        "paper-tongue-li-level-set-2010",
+        "paper-doi-668e190d102d"
       ]
     },
     {
@@ -133898,7 +134228,9 @@
         "paper-pmid-26246842",
         "paper-pmid-17281824",
         "paper-tongue-kawanabe-2016",
-        "paper-tongue-bhatnagar-2024"
+        "paper-tongue-bhatnagar-2024",
+        "paper-doi-19c890e646dc",
+        "paper-doi-1a523d7e7464"
       ]
     },
     {
@@ -133936,7 +134268,8 @@
       "related_ids": [
         "paper-doi-793d80affec0",
         "pulse-gamma-index",
-        "paper-pmid-41368438"
+        "paper-pmid-41368438",
+        "paper-doi-54ae20da7d98"
       ]
     },
     {
@@ -134063,7 +134396,9 @@
         "paper-doi-251825f0de2d",
         "paper-pmid-34412836",
         "hist-2020-artificial-intelligence-in-t",
-        "paper-pmid-38784768"
+        "paper-pmid-38784768",
+        "paper-pmid-38372910",
+        "paper-doi-320405183469"
       ]
     },
     {
@@ -134105,7 +134440,10 @@
       "access_checked_at": "2026-12-27",
       "license_note": "Check terms for the AAAI paper and recorded talk separately.",
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-41267018"
+      ]
     },
     {
       "id": "ds-tonguexpert-phenotypes",
@@ -134246,6 +134584,1892 @@
       "reported_unit": "combinations",
       "status": "published",
       "verified_at": "2026-12-27"
+    },
+    {
+      "id": "paper-doi-dcf1a64777c1",
+      "type": "resource",
+      "name": "A preliminary Research on Analysis of Pulse Diagnosis",
+      "title_zh": "把手指感到的脉动变成可记录的信号",
+      "summary_zh": "这项早期工作尝试用仪器记录桡动脉搏动，讨论怎样把不同操作者的指下感觉变成能比较的测量值。",
+      "tags": [
+        "pulse",
+        "signal",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/iccme.2007.4382059",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/iccme.2007.4382059"
+      },
+      "doi": "10.1109/iccme.2007.4382059",
+      "paper_title": "A preliminary Research on Analysis of Pulse Diagnosis",
+      "authors": [
+        "Lian-yi Chen",
+        "Hidetoshi Atsumi",
+        "Makoto Yagihashi",
+        "Fumio Mizuno Hirohisa Narita",
+        "Hideo Fujimoto"
+      ],
+      "first_author": "Lian-yi Chen",
+      "year": 2007,
+      "venue": "2007 IEEE/ICME International Conference on Complex Medical Engineering",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "1807-1812",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38867942"
+      ]
+    },
+    {
+      "id": "paper-doi-25865c2220bb",
+      "type": "resource",
+      "name": "Possibility of quantifying TCM finger-reading sensations: II. An example of health standardization",
+      "title_zh": "怎样给指下脉感设定共同参照",
+      "summary_zh": "系列论文的第二篇以健康状态的标准化为例，讨论中医切脉时的触感怎样用数值表达。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.eujim.2012.03.004",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1016/j.eujim.2012.03.004"
+      },
+      "doi": "10.1016/j.eujim.2012.03.004",
+      "paper_title": "Possibility of quantifying TCM finger-reading sensations: II. An example of health standardization",
+      "authors": [
+        "Yu-Feng Chung",
+        "Chung-Shing Hu",
+        "Ching-Hsing Luo",
+        "Cheng-Chang Yeh",
+        "Xiao-Chen Si",
+        "Da-Hsuan Feng",
+        "Shu-Ming Yeh",
+        "Chi-Hsien Liang"
+      ],
+      "first_author": "Yu-Feng Chung",
+      "year": 2012,
+      "venue": "European Journal of Integrative Medicine",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "e263-e270",
+      "issue": "3",
+      "volume": "4",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-18077940",
+        "hist-2010-classification-of-pulse-wave",
+        "paper-doi-2d72c9278506",
+        "paper-pmid-38867942",
+        "paper-pmid-25608317",
+        "paper-pmid-25522334",
+        "paper-pmid-23057481",
+        "paper-pmid-25923936"
+      ]
+    },
+    {
+      "id": "paper-doi-85c4bbcb17e3",
+      "type": "resource",
+      "name": "Preliminary Study of an Objective Evaluation Method for Pulse Diagnosis using Radial Artery Pulse Measurement Device",
+      "title_zh": "用三个传感器同时记录加压时的脉搏",
+      "summary_zh": "研究把三个压力传感器排成一列，用袖带调节压力，比较 12 名成年男性的脉搏波与传统切脉判断。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.14326/abe.10.113",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.14326/abe.10.113"
+      },
+      "doi": "10.14326/abe.10.113",
+      "paper_title": "Preliminary Study of an Objective Evaluation Method for Pulse Diagnosis using Radial Artery Pulse Measurement Device",
+      "authors": [
+        "Akihiro Yamada",
+        "Yusuke Inoue",
+        "Yasuyuki Shiraishi",
+        "Takashi Seki",
+        "Tomoyuki Yambe"
+      ],
+      "first_author": "Akihiro Yamada",
+      "year": 2021,
+      "venue": "Advanced Biomedical Engineering",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "113-122",
+      "issue": "0",
+      "volume": "10",
+      "article_number": "10_113",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-35203039"
+      ]
+    },
+    {
+      "id": "paper-doi-5bea08f89e8d",
+      "type": "resource",
+      "name": "Wrist blood flow signal-based computerized pulse diagnosis using spatial and spectrum features",
+      "title_zh": "用多普勒血流速度分析腕脉",
+      "summary_zh": "研究记录腕部血流速度，定位波形特征点，再从时空和频谱两方面提取用于分组的特征。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.4236/jbise.2010.34050",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.4236/jbise.2010.34050"
+      },
+      "doi": "10.4236/jbise.2010.34050",
+      "paper_title": "Wrist blood flow signal-based computerized pulse diagnosis using spatial and spectrum features",
+      "authors": [
+        "Dong-Yu Zhang",
+        "Wang-Meng Zuo",
+        "David Zhang",
+        "Hong-Zhi Zhang",
+        "Nai-Min Li"
+      ],
+      "first_author": "Dong-Yu Zhang",
+      "year": 2010,
+      "venue": "Journal of Biomedical Science and Engineering",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "361-366",
+      "issue": "04",
+      "volume": "03",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-36772488",
+        "paper-pmid-17281544",
+        "surv-zhao2015",
+        "surv-pmid-35203039",
+        "paper-pmid-28113961"
+      ]
+    },
+    {
+      "id": "paper-doi-2d72c9278506",
+      "type": "resource",
+      "name": "Non-invasive holistic health measurements using pulse diagnosis: I. Validation by three-dimensional pulse mapping",
+      "title_zh": "用三维脉图核对脉诊测量",
+      "summary_zh": "这篇系列研究的第一篇讨论如何用三维脉图验证脉诊测量，适合与单点记录方法对照阅读。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.eujim.2016.06.017",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1016/j.eujim.2016.06.017"
+      },
+      "doi": "10.1016/j.eujim.2016.06.017",
+      "paper_title": "Non-invasive holistic health measurements using pulse diagnosis: I. Validation by three-dimensional pulse mapping",
+      "authors": [
+        "Ching-Hsing Luo",
+        "Chun-Jen Su",
+        "Ting-Yi Huang",
+        "Cheng-Ying Chung"
+      ],
+      "first_author": "Ching-Hsing Luo",
+      "year": 2016,
+      "venue": "European Journal of Integrative Medicine",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "921-925",
+      "issue": "6",
+      "volume": "8",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "hist-2006-knowledge-discovery-in-tradi",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "survey-pmid-24139459",
+        "paper-pmid-23057481",
+        "paper-doi-25865c2220bb",
+        "paper-pmid-25522334",
+        "paper-doi-15c12b35586d",
+        "paper-pmid-35062849",
+        "surv-pmid-35203039"
+      ]
+    },
+    {
+      "id": "paper-doi-f58bb151218e",
+      "type": "resource",
+      "name": "Comparisons of the Accuracy of Classification Methods in Sasang Constitution Diagnosis with Pulse Waves",
+      "title_zh": "韩国四象体质分类用哪种算法",
+      "summary_zh": "从 2,848 名受试者中筛出 1,635 人参加分析，以专家判定为参照，比较判别分析、回归、决策树和神经网络。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5392/jkca.2009.9.10.249",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.5392/jkca.2009.9.10.249"
+      },
+      "doi": "10.5392/jkca.2009.9.10.249",
+      "paper_title": "Comparisons of the Accuracy of Classification Methods in Sasang Constitution Diagnosis with Pulse Waves",
+      "authors": [
+        "Sang-Hoon Shin",
+        "Jong-Yeol Kim"
+      ],
+      "first_author": "Sang-Hoon Shin",
+      "year": 2009,
+      "venue": "The Journal of the Korea Contents Association",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "date": "2009.10.28",
+      "pages": "249-257",
+      "issue": "10",
+      "volume": "9",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-28664048",
+        "paper-pmid-36065883",
+        "ds-sasang-self-perception"
+      ]
+    },
+    {
+      "id": "paper-doi-3364d4c53a5c",
+      "type": "resource",
+      "name": "Comparative Study on the Pulse Wave Variables and Sasang Constitution in Cerebral Infarction Patients and Healthy Subjects",
+      "title_zh": "脑梗死研究中怎样比较脉波与四象体质",
+      "summary_zh": "研究在脑梗死组和健康组测量脉波，分别考察组间变量差异，以及这些变量和韩国四象体质分型的关系。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3831/kpi.2007.10.2.119",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.3831/kpi.2007.10.2.119"
+      },
+      "doi": "10.3831/kpi.2007.10.2.119",
+      "paper_title": "Comparative Study on the Pulse Wave Variables and Sasang Constitution in Cerebral Infarction Patients and Healthy Subjects",
+      "authors": [
+        "Ki-Duk Ko",
+        "Kyung-Yo Kim",
+        "Jong-Yeol Kim",
+        "Si-Woo Lee",
+        "Jong-Cheon Joo"
+      ],
+      "first_author": "Ki-Duk Ko",
+      "year": 2007,
+      "venue": "Journal of Korean Institute of Herbal Acupuncture",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "date": "2007.06.30",
+      "pages": "119-132",
+      "issue": "2",
+      "volume": "10",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "surv-pmid-28664048"
+      ]
+    },
+    {
+      "id": "paper-doi-54ae20da7d98",
+      "type": "resource",
+      "name": "TCM Pulse-Condition Classification Method Based on BP Neural Network",
+      "title_zh": "反向传播神经网络怎样区分脉象",
+      "summary_zh": "研究用反向传播训练脉象分类网络，观察隐藏层节点数变化后，训练收敛速度和识别效果怎样改变。",
+      "tags": [
+        "pulse",
+        "signal",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/icbbe.2007.164",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/icbbe.2007.164"
+      },
+      "doi": "10.1109/icbbe.2007.164",
+      "paper_title": "TCM Pulse-Condition Classification Method Based on BP Neural Network",
+      "authors": [
+        "Binghe Wang",
+        "Hongxia Guo",
+        "Siyi Zheng",
+        "Xilin Yang"
+      ],
+      "first_author": "Binghe Wang",
+      "year": 2007,
+      "venue": "2007 1st International Conference on Bioinformatics and Biomedical Engineering",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "629-632",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-27562483",
+        "paper-doi-757ab52e667b"
+      ]
+    },
+    {
+      "id": "paper-pmid-3425573",
+      "type": "resource",
+      "name": "An objective method of pulse diagnosis",
+      "title_zh": "早期脉诊设备如何模拟轻按和重按",
+      "summary_zh": "研究将三个压力传感器放在桡动脉上，使用 50、100 和 150 克三档负荷，对照各位置的波形变化。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1142/s0192415x87000199",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/3425573/",
+        "Europe PMC": "https://europepmc.org/article/MED/3425573"
+      },
+      "doi": "10.1142/s0192415x87000199",
+      "paper_title": "An objective method of pulse diagnosis",
+      "pmid": "3425573",
+      "authors": [
+        "S H Yoon",
+        "Y Koga",
+        "I Matsumoto",
+        "E Ikezono"
+      ],
+      "first_author": "S H Yoon",
+      "year": 1987,
+      "venue": "Am J Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "15",
+      "issue": "3-4",
+      "pages": "147-153",
+      "date": "1987.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-18077940",
+        "paper-pmid-29983719",
+        "paper-pmid-25875192"
+      ]
+    },
+    {
+      "id": "paper-pmid-18077940",
+      "type": "resource",
+      "name": "How to standardize 3 finger positions of examiner for palpating radial pulses at wrist in traditional Chinese medicine",
+      "title_zh": "寸关尺的手指位置如何统一",
+      "summary_zh": "研究用 200 人的腕部测量来讨论寸、关、尺的定位方法，男女各 100 人。重点是找到可重复的解剖参照。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3727/036012907815844156",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18077940/",
+        "Europe PMC": "https://europepmc.org/article/MED/18077940"
+      },
+      "doi": "10.3727/036012907815844156",
+      "paper_title": "How to standardize 3 finger positions of examiner for palpating radial pulses at wrist in traditional Chinese medicine",
+      "pmid": "18077940",
+      "authors": [
+        "Chu-Chang Tyan",
+        "Wen-Miin Liang",
+        "Haw-Yaw Shy",
+        "Hsien-Wen Kuo",
+        "Jaung-Geng Lin",
+        "Hung-Wei Chen",
+        "Jian-Jung Chen"
+      ],
+      "first_author": "Chu-Chang Tyan",
+      "year": 2007,
+      "venue": "Acupunct Electrother Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "32",
+      "issue": "1-2",
+      "pages": "87-96",
+      "date": "2007.01.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-doi-25865c2220bb",
+        "paper-pmid-3425573",
+        "paper-doi-0808b3e11900",
+        "paper-pmid-25522334"
+      ]
+    },
+    {
+      "id": "paper-doi-0808b3e11900",
+      "type": "resource",
+      "name": "The Wrist Fixer System of Three Position and Nine Indicators Pulse Diagnosis Instrument",
+      "title_zh": "怎样让手腕回到相同的测量位置",
+      "summary_zh": "三部九候脉诊仪配套的腕部固定装置结合控制器和两个加速度计，尝试记录并复现采集时的手腕姿态。",
+      "tags": [
+        "pulse",
+        "signal",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bmei.2011.6098633",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/bmei.2011.6098633"
+      },
+      "doi": "10.1109/bmei.2011.6098633",
+      "paper_title": "The Wrist Fixer System of Three Position and Nine Indicators Pulse Diagnosis Instrument",
+      "authors": [
+        "Yu-Wen Chu",
+        "Yu-Feng Chung",
+        "Chung-Shing Hu",
+        "Ching-Hsing Luo",
+        "Cheng-Chang Yeh",
+        "Xiao-Chen Si"
+      ],
+      "first_author": "Yu-Wen Chu",
+      "year": 2011,
+      "venue": "2011 4th International Conference on Biomedical Engineering and Informatics (BMEI)",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "1188-1191",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-18077940",
+        "paper-pmid-25522334"
+      ]
+    },
+    {
+      "id": "paper-doi-15c12b35586d",
+      "type": "resource",
+      "name": "Exploring the conventional pulse conditions using bi-sensing pulse diagnosis instrument",
+      "title_zh": "双传感脉诊仪如何描述脉象",
+      "summary_zh": "论文把脉位、速率与节律、形态、趋势分成四类，讨论怎样从双传感器测得的曲线读出对应变化。",
+      "tags": [
+        "pulse",
+        "signal",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bmei.2011.6098473",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/bmei.2011.6098473"
+      },
+      "doi": "10.1109/bmei.2011.6098473",
+      "paper_title": "Exploring the conventional pulse conditions using bi-sensing pulse diagnosis instrument",
+      "authors": [
+        "Yu-Feng Chung",
+        "Chung-Shing Hu",
+        "Yu-Wen Chu",
+        "Ching-Hsing Luo",
+        "Cheng-Chang Yeh",
+        "Xiao-Chen Si"
+      ],
+      "first_author": "Yu-Feng Chung",
+      "year": 2011,
+      "venue": "2011 4th International Conference on Biomedical Engineering and Informatics (BMEI)",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "744-748",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-doi-2d72c9278506",
+        "paper-pmid-25522334",
+        "paper-pmid-23057481"
+      ]
+    },
+    {
+      "id": "paper-doi-1a523d7e7464",
+      "type": "resource",
+      "name": "A Novel Approach for Tongue Image Extraction Based on Combination of Color and Space Information",
+      "title_zh": "同时用颜色和位置从照片里找到舌体",
+      "summary_zh": "算法把颜色和空间位置放在一起搜索，自动选择搜索起点、亮度阈值与色调阈值，提取舌体所在区域。",
+      "tags": [
+        "tongue",
+        "vision",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/icbbe.2009.5162213",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/icbbe.2009.5162213"
+      },
+      "doi": "10.1109/icbbe.2009.5162213",
+      "paper_title": "A Novel Approach for Tongue Image Extraction Based on Combination of Color and Space Information",
+      "authors": [
+        "Jianqiang Du",
+        "Ming-Feng Zhu",
+        "Kang Zhang",
+        "Cheng-Hua Ding"
+      ],
+      "first_author": "Jianqiang Du",
+      "year": 2009,
+      "venue": "2009 3rd International Conference on Bioinformatics and Biomedical Engineering",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "1-4",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-doi-8a5810dfb8d0",
+        "paper-doi-0dd9a3fbad96"
+      ]
+    },
+    {
+      "id": "paper-doi-19c890e646dc",
+      "type": "resource",
+      "name": "A novel automatic tongue image segmentation algorithm: Color enhancement method based on L*a*b* color space",
+      "title_zh": "先增强颜色再沿亮度变化寻找舌缘",
+      "summary_zh": "算法先用 HSV 的色调筛出候选区域并增强颜色，再利用 Lab 颜色空间的亮度信息补全舌体轮廓。",
+      "tags": [
+        "tongue",
+        "vision",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bibm.2015.7359818",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/bibm.2015.7359818"
+      },
+      "doi": "10.1109/bibm.2015.7359818",
+      "paper_title": "A novel automatic tongue image segmentation algorithm: Color enhancement method based on L*a*b* color space",
+      "authors": [
+        "Li Chen",
+        "Dongyi Wang",
+        "Yiqin Liu",
+        "Xiaohang Gao",
+        "Huiliang Shang"
+      ],
+      "first_author": "Li Chen",
+      "year": 2015,
+      "venue": "2015 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "990-993",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-tongue-shi-snake-2013",
+        "paper-pmid-21509670",
+        "paper-doi-320405183469",
+        "paper-doi-8a5810dfb8d0",
+        "paper-doi-0dd9a3fbad96"
+      ]
+    },
+    {
+      "id": "paper-doi-61d4b477cae8",
+      "type": "resource",
+      "name": "Automatic tongue image segmentation based on histogram projection and matting",
+      "title_zh": "用直方图定位舌体再细化边缘",
+      "summary_zh": "研究先从直方图投影估计舌头所在位置，再用基于学习的数字抠图方法区分舌体和周围背景。",
+      "tags": [
+        "tongue",
+        "vision",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bibm.2014.6999330",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/bibm.2014.6999330"
+      },
+      "doi": "10.1109/bibm.2014.6999330",
+      "paper_title": "Automatic tongue image segmentation based on histogram projection and matting",
+      "authors": [
+        "Xiaoqiang Li",
+        "Jide Li",
+        "Dan Wang"
+      ],
+      "first_author": "Xiaoqiang Li",
+      "year": 2014,
+      "venue": "2014 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "76-81",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-16092327",
+        "paper-doi-8a5810dfb8d0",
+        "paper-doi-251825f0de2d"
+      ]
+    },
+    {
+      "id": "paper-doi-668e190d102d",
+      "type": "resource",
+      "name": "The recognition of the teeth marks of tongue based on the improved level set in TCM",
+      "title_zh": "不明显的齿痕怎样从舌缘找出来",
+      "summary_zh": "研究先增强舌体和周围区域的对比，再结合改进的水平集、曲率和图像梯度寻找舌缘细小凹陷。",
+      "tags": [
+        "tongue",
+        "vision",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/cisp.2010.5647477",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/cisp.2010.5647477"
+      },
+      "doi": "10.1109/cisp.2010.5647477",
+      "paper_title": "The recognition of the teeth marks of tongue based on the improved level set in TCM",
+      "authors": [
+        "Wenshu Li",
+        "Jianfu Yao",
+        "Hong Song"
+      ],
+      "first_author": "Wenshu Li",
+      "year": 2010,
+      "venue": "2010 3rd International Congress on Image and Signal Processing",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "pages": "2700-2704",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-doi-f90a7d410932",
+        "paper-pmid-10661393",
+        "paper-doi-19b8dc5d71e6"
+      ]
+    },
+    {
+      "id": "paper-doi-320405183469",
+      "type": "resource",
+      "name": "Automatic Tongue Image Segmentation Based on Thresholding and an Improved Level Set Model",
+      "title_zh": "先估计初始轮廓，再让边界贴近舌体",
+      "summary_zh": "该方法结合颜色和灰度阈值得到初始轮廓，再用融合两类活动轮廓方法的水平集模型修正边界。",
+      "tags": [
+        "tongue",
+        "vision",
+        "conference"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/apccas50809.2020.9301710",
+        "OpenAlex": "https://api.openalex.org/works/https://doi.org/10.1109/apccas50809.2020.9301710"
+      },
+      "doi": "10.1109/apccas50809.2020.9301710",
+      "paper_title": "Automatic Tongue Image Segmentation Based on Thresholding and an Improved Level Set Model",
+      "authors": [
+        "Hongyu Gu",
+        "Zhecheng Yang",
+        "Hong Chen"
+      ],
+      "first_author": "Hongyu Gu",
+      "year": 2020,
+      "venue": "2020 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Check the publisher for full text and reuse terms. Data and code may have separate conditions.",
+      "date": "2020.12.08",
+      "pages": "149-152",
+      "document_type": "Conference paper",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-16092327",
+        "paper-doi-19c890e646dc",
+        "paper-doi-4ca214ca19e4"
+      ]
+    },
+    {
+      "id": "paper-pmid-35095336",
+      "type": "resource",
+      "name": "Development of telemedicine tools with an emphasis on visual observation",
+      "title_zh": "手机看诊怎样还原皮肤和舌头的颜色",
+      "summary_zh": "日本汉方远程观察系统把皮肤和舌色纳入色卡，支持在移动设备上校正颜色，并加入非接触式心率测量。",
+      "tags": [
+        "face",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s10015-022-00731-4",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35095336/",
+        "Europe PMC": "https://europepmc.org/article/MED/35095336",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783586/"
+      },
+      "doi": "10.1007/s10015-022-00731-4",
+      "paper_title": "Development of telemedicine tools with an emphasis on visual observation",
+      "pmid": "35095336",
+      "authors": [
+        "Masato Takahashi",
+        "Reimei Koike",
+        "Kazuki Nagasawa",
+        "Yasuhiro Manabe",
+        "Hirofumi Hirana",
+        "Mitsuyuki Takamura",
+        "Tetsuya Hongawa",
+        "Izumi Kimoto",
+        "Keiko Ogawa-Ochiai",
+        "Norimichi Tsumura"
+      ],
+      "first_author": "Masato Takahashi",
+      "year": 2022,
+      "venue": "Artif Life Robot",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "27",
+      "issue": "1",
+      "pages": "38-47",
+      "date": "2022.01.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-32837297",
+        "paper-pmid-22585104"
+      ]
+    },
+    {
+      "id": "paper-pmid-36065883",
+      "type": "resource",
+      "name": "Lung- and liver-dominant phenotypes of Korean eight constitution medicine have different profiles of genotype associated with each organ function",
+      "title_zh": "韩国八体质研究怎样比较两组健康志愿者",
+      "summary_zh": "研究把 63 名志愿者分为两组，分别为 32 人和 31 人，比较生理表型，并探索与分型有关的遗传线索。",
+      "tags": [
+        "multimodal",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.14814/phy2.15459",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36065883/",
+        "Europe PMC": "https://europepmc.org/article/MED/36065883",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9446411/"
+      },
+      "doi": "10.14814/phy2.15459",
+      "paper_title": "Lung- and liver-dominant phenotypes of Korean eight constitution medicine have different profiles of genotype associated with each organ function",
+      "pmid": "36065883",
+      "authors": [
+        "Changkeun Kim",
+        "Kyung-Won Hong",
+        "Da-Hyun Park",
+        "Sukyung Chun",
+        "Sooyeon Oh",
+        "Youngji Park",
+        "KyongChol Kim",
+        "Sang-Woon Choi",
+        "Heejin Jo"
+      ],
+      "first_author": "Changkeun Kim",
+      "year": 2022,
+      "venue": "Physiol Rep",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "10",
+      "issue": "17",
+      "article_number": "e15459",
+      "date": "2022.09.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-doi-f58bb151218e"
+      ]
+    },
+    {
+      "id": "paper-pmid-32837297",
+      "type": "resource",
+      "name": "Development of a camera-based remote diagnostic system focused on color reproduction using color charts",
+      "title_zh": "不同手机拍出的舌色怎样校准",
+      "summary_zh": "日本汉方远程观察研究把手机和光照带来的色差列为测量问题，利用专门设计的色卡自动校正照片颜色。",
+      "tags": [
+        "face",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s10015-020-00627-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32837297/",
+        "Europe PMC": "https://europepmc.org/article/MED/32837297",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7372208/"
+      },
+      "doi": "10.1007/s10015-020-00627-1",
+      "paper_title": "Development of a camera-based remote diagnostic system focused on color reproduction using color charts",
+      "pmid": "32837297",
+      "authors": [
+        "Masato Takahashi",
+        "Ryo Takahashi",
+        "Yasuhiro Morihara",
+        "Isseki Kin",
+        "Keiko Ogawa-Ochiai",
+        "Norimichi Tsumura"
+      ],
+      "first_author": "Masato Takahashi",
+      "year": 2020,
+      "venue": "Artif Life Robot",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "25",
+      "issue": "3",
+      "pages": "370-376",
+      "date": "2020.07.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35095336"
+      ]
+    },
+    {
+      "id": "paper-pmid-41166218",
+      "type": "resource",
+      "name": "Traditional Chinese medicine-based pattern differentiation system of deficiency and excess using traditional Chinese medicine-based inspection characteristics",
+      "title_zh": "从面部、嘴唇和舌象特征辨别虚实",
+      "summary_zh": "研究先用卷积网络提取望诊特征，再进行虚实分型。论文报告分型系统的平均准确率为 81.67%。",
+      "tags": [
+        "face",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/00368504251386320",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41166218/",
+        "Europe PMC": "https://europepmc.org/article/MED/41166218",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12679376/"
+      },
+      "doi": "10.1177/00368504251386320",
+      "paper_title": "Traditional Chinese medicine-based pattern differentiation system of deficiency and excess using traditional Chinese medicine-based inspection characteristics",
+      "pmid": "41166218",
+      "authors": [
+        "Hengcong Li",
+        "Jingqiao Lu",
+        "Fengming Jie",
+        "Shan Wu",
+        "Lijie Jiang",
+        "Chuanchi Wang",
+        "Jingqing Hu"
+      ],
+      "first_author": "Hengcong Li",
+      "year": 2025,
+      "venue": "Sci Prog",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "108",
+      "issue": "4",
+      "article_number": "368504251386320",
+      "date": "2025.10.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "lip-color-svm",
+        "paper-pmid-36825238",
+        "face-complexion-quant",
+        "paper-pmid-35986968"
+      ]
+    },
+    {
+      "id": "paper-pmid-41111998",
+      "type": "resource",
+      "name": "Diagnostic Features and Prescription Rules of Influenza-Like Illnesses in Traditional Chinese Medicine: A Data Mining Approach",
+      "title_zh": "流感样疾病病历里有哪些处方组合",
+      "summary_zh": "研究从一家中医门诊 2023 年 4 月至 12 月的病历提取诊断特征和处方，分析药物共同出现的规律。",
+      "tags": [
+        "formula",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2147/jmdh.s521388",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41111998/",
+        "Europe PMC": "https://europepmc.org/article/MED/41111998",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12533729/"
+      },
+      "doi": "10.2147/jmdh.s521388",
+      "paper_title": "Diagnostic Features and Prescription Rules of Influenza-Like Illnesses in Traditional Chinese Medicine: A Data Mining Approach",
+      "pmid": "41111998",
+      "authors": [
+        "Xiao Liu",
+        "Ruiyu Chang",
+        "Shengyi Feng",
+        "Guoying Deng",
+        "Lin Zhou"
+      ],
+      "first_author": "Xiao Liu",
+      "year": 2025,
+      "venue": "J Multidiscip Healthc",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "18",
+      "pages": "6653-6666",
+      "date": "2025.10.13",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "survey-pmid-38464717",
+        "paper-pmid-37854059",
+        "paper-pmid-35002950",
+        "surv-pmid-33763146",
+        "paper-pmid-32047530"
+      ]
+    },
+    {
+      "id": "paper-pmid-42180691",
+      "type": "resource",
+      "name": "Objective pulse wave amplitude as a potential systemic correlate in childhood myopia: a digital TCM-based study",
+      "title_zh": "儿童脉搏波幅度与近视的横断面研究",
+      "summary_zh": "研究对山东 873 名 7 至 14 岁儿童进行检查，分析主波幅度与近视的关系，并考虑户外活动和中医体质等因素。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fmed.2026.1815599",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42180691/",
+        "Europe PMC": "https://europepmc.org/article/MED/42180691",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13194474/"
+      },
+      "doi": "10.3389/fmed.2026.1815599",
+      "paper_title": "Objective pulse wave amplitude as a potential systemic correlate in childhood myopia: a digital TCM-based study",
+      "pmid": "42180691",
+      "authors": [
+        "Fang Sha",
+        "Bin Guo",
+        "Dongfang Wang",
+        "Yuanyuan Hu",
+        "Yane Gao",
+        "Xiujuan Du",
+        "Meihua Ding",
+        "Jiaojiao Feng",
+        "Jike Song",
+        "Hongsheng Bi"
+      ],
+      "first_author": "Fang Sha",
+      "year": 2026,
+      "venue": "Front Med (Lausanne)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "13",
+      "article_number": "1815599",
+      "date": "2026.05.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-zhang2021",
+        "surv-pmid-40099393",
+        "paper-pmid-34861617",
+        "pulse-htn-ml",
+        "paper-pmid-35062849",
+        "paper-pmid-36805220",
+        "shi2023-tongue-lung-cancer",
+        "paper-pmid-34242868",
+        "paper-pmid-36677112",
+        "paper-pmid-26495414",
+        "paper-pmid-39281508",
+        "paper-pmid-40012785",
+        "shi2021-tongue-pulse-fatigue",
+        "paper-pmid-32614604",
+        "paper-pmid-33326391"
+      ]
+    },
+    {
+      "id": "paper-pmid-35392642",
+      "type": "resource",
+      "name": "Traditional Chinese Medicine Constitution Identification Based on Objective Facial and Tongue Features: A Delphi Study and a Diagnostic Nomogram for Blood Stasis Constitution",
+      "title_zh": "面色和舌象如何用于体质辨识研究",
+      "summary_zh": "研究用德尔菲法汇总专家对九种体质望诊特征的意见，又为血瘀质单独建立并验证评分图。",
+      "tags": [
+        "face",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/6950529",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35392642/",
+        "Europe PMC": "https://europepmc.org/article/MED/35392642",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8983216/"
+      },
+      "doi": "10.1155/2022/6950529",
+      "paper_title": "Traditional Chinese Medicine Constitution Identification Based on Objective Facial and Tongue Features: A Delphi Study and a Diagnostic Nomogram for Blood Stasis Constitution",
+      "pmid": "35392642",
+      "authors": [
+        "Yue Meng",
+        "Li'an Liu",
+        "Yanfei Zheng",
+        "Lingru Li",
+        "Xing Liu",
+        "Junjun Qin",
+        "Jing Xia",
+        "Diankun Cui",
+        "Jinfeng Liang",
+        "Zhuqing Li",
+        "Tianxing Li",
+        "Taotao Wu",
+        "Yun Yan",
+        "Wenle Li",
+        "Yaoyao Zhou",
+        "Jianxiang Sun",
+        "Shujuan Hou",
+        "Qi Wang"
+      ],
+      "first_author": "Yue Meng",
+      "year": 2022,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2022",
+      "article_number": "6950529",
+      "date": "2022.03.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-29181087"
+      ]
+    },
+    {
+      "id": "paper-pmid-37481950",
+      "type": "resource",
+      "name": "Predicting blood pressure from face videos using face diagnosis theory and deep neural networks technique",
+      "title_zh": "从 652 段面部视频提取脉搏波",
+      "summary_zh": "论文从面部视频提取脉搏信号，对比九种神经网络，并考察选用不同面部区域对血压估计的影响。",
+      "tags": [
+        "face",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2023.107112",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37481950/",
+        "Europe PMC": "https://europepmc.org/article/MED/37481950"
+      },
+      "doi": "10.1016/j.compbiomed.2023.107112",
+      "paper_title": "Predicting blood pressure from face videos using face diagnosis theory and deep neural networks technique",
+      "pmid": "37481950",
+      "authors": [
+        "Weiying Xing",
+        "Yinni Shi",
+        "Chaoyong Wu",
+        "Yiqiao Wang",
+        "Xu Wang"
+      ],
+      "first_author": "Weiying Xing",
+      "year": 2023,
+      "venue": "Comput Biol Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "164",
+      "article_number": "107112",
+      "date": "2023.06.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36267751"
+      ]
+    },
+    {
+      "id": "paper-pmid-36267751",
+      "type": "resource",
+      "name": "Objective study of the facial parameters of observations in patients with type 2 diabetes mellitus by machine learning",
+      "title_zh": "怎样把面部关键点变成可比较的参数",
+      "summary_zh": "研究在糖尿病组和对照组的面部图像上筛选 81 个关键点，测量 18 项形态参数，再比较两种模型设置。",
+      "tags": [
+        "face",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.21037/atm-22-3580",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36267751/",
+        "Europe PMC": "https://europepmc.org/article/MED/36267751",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9577725/"
+      },
+      "doi": "10.21037/atm-22-3580",
+      "paper_title": "Objective study of the facial parameters of observations in patients with type 2 diabetes mellitus by machine learning",
+      "pmid": "36267751",
+      "authors": [
+        "Baozhi Cheng",
+        "Jianli Ma",
+        "Xiaolong Chen",
+        "Lingyan Yuan"
+      ],
+      "first_author": "Baozhi Cheng",
+      "year": 2022,
+      "venue": "Ann Transl Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "10",
+      "issue": "18",
+      "article_number": "960",
+      "date": "2022.09.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37481950"
+      ]
+    },
+    {
+      "id": "paper-pmid-29181087",
+      "type": "resource",
+      "name": "Deep Convolutional Neural Networks for Classifying Body Constitution Based on Face Image",
+      "title_zh": "将人脸的颜色和卷积特征用于体质分类",
+      "summary_zh": "网络先提取面部图像特征，再融合颜色信息交给分类器。作者在论文实验中报告 65.29% 的体质分类准确率。",
+      "tags": [
+        "face",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2017/9846707",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29181087/",
+        "Europe PMC": "https://europepmc.org/article/MED/29181087",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5664380/"
+      },
+      "doi": "10.1155/2017/9846707",
+      "paper_title": "Deep Convolutional Neural Networks for Classifying Body Constitution Based on Face Image",
+      "pmid": "29181087",
+      "authors": [
+        "Er-Yang Huan",
+        "Gui-Hua Wen",
+        "Shi-Jun Zhang",
+        "Dan-Yang Li",
+        "Yang Hu",
+        "Tian-Yuan Chang",
+        "Qing Wang",
+        "Bing-Lin Huang"
+      ],
+      "first_author": "Er-Yang Huan",
+      "year": 2017,
+      "venue": "Comput Math Methods Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2017",
+      "article_number": "9846707",
+      "date": "2017.10.18",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "lip-color-svm",
+        "paper-pmid-21509670",
+        "voice-constitution-acoustic",
+        "surv-zhao2015",
+        "paper-pmid-24734118",
+        "hist-2017-diagnostic-method-of-diabete",
+        "paper-pmid-35392642",
+        "surv-zhang2021",
+        "hist-2022-data-driven-based-four-exami",
+        "paper-pmid-41626222",
+        "paper-pmid-34756217"
+      ]
+    },
+    {
+      "id": "surv-pmid-19671406",
+      "type": "survey",
+      "name": "[Determination methods for inspection of the complexion in traditional Chinese medicine: a review]",
+      "title_zh": "中医面色观察怎样转为仪器测量",
+      "summary_zh": "这篇中文论文梳理面色观察从肉眼判读走向仪器测量的思路，讨论怎样减少操作者主观判断带来的差异。",
+      "tags": [
+        "face",
+        "vision",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3736/jcim20090801",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19671406/",
+        "Europe PMC": "https://europepmc.org/article/MED/19671406"
+      },
+      "doi": "10.3736/jcim20090801",
+      "paper_title": "[Determination methods for inspection of the complexion in traditional Chinese medicine: a review]",
+      "pmid": "19671406",
+      "authors": [
+        "Lu-Ming Lu",
+        "Xiao Chen",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Lu-Ming Lu",
+      "year": 2009,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "7",
+      "issue": "8",
+      "pages": "701-705",
+      "date": "2009.08.01",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-39492959"
+      ]
+    },
+    {
+      "id": "paper-pmid-41013286",
+      "type": "resource",
+      "name": "MedIENet: medical image enhancement network based on conditional latent diffusion model",
+      "title_zh": "生成图像能否帮助舌图分类",
+      "summary_zh": "MedIENet 把条件扩散模型生成的图像加入训练集，在舌图和两组胸部影像上分别比较加入前后的分类表现。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12880-025-01909-5",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41013286/",
+        "Europe PMC": "https://europepmc.org/article/MED/41013286",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465763/"
+      },
+      "doi": "10.1186/s12880-025-01909-5",
+      "paper_title": "MedIENet: medical image enhancement network based on conditional latent diffusion model",
+      "pmid": "41013286",
+      "authors": [
+        "Weizhen Yuan",
+        "Yue Feng",
+        "Tiancai Wen",
+        "Guancong Luo",
+        "Jiexin Liang",
+        "Qianshuai Sun",
+        "Shufen Liang"
+      ],
+      "first_author": "Weizhen Yuan",
+      "year": 2025,
+      "venue": "BMC Med Imaging",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "25",
+      "issue": "1",
+      "article_number": "372",
+      "date": "2025.09.26",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36772488"
+      ]
+    },
+    {
+      "id": "paper-pmid-39118805",
+      "type": "resource",
+      "name": "Using Advanced Convolutional Neural Network Approaches to Reveal Patient Age, Gender, and Weight Based on Tongue Images",
+      "title_zh": "舌背照片会透露哪些与任务无关的个人特征",
+      "summary_zh": "这项研究用卷积网络从舌背图像估计年龄、性别和体重。它提醒数据使用者关注模型可能利用的额外信息。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2024/5551209",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39118805/",
+        "Europe PMC": "https://europepmc.org/article/MED/39118805",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11309814/"
+      },
+      "doi": "10.1155/2024/5551209",
+      "paper_title": "Using Advanced Convolutional Neural Network Approaches to Reveal Patient Age, Gender, and Weight Based on Tongue Images",
+      "pmid": "39118805",
+      "authors": [
+        "Xiaoyan Li",
+        "Li Li",
+        "Jing Wei",
+        "Pengwei Zhang",
+        "Volodymyr Turchenko",
+        "Naresh Vempala",
+        "Evgueni Kabakov",
+        "Faisal Habib",
+        "Arvind Gupta",
+        "Huaxiong Huang",
+        "Kang Lee"
+      ],
+      "first_author": "Xiaoyan Li",
+      "year": 2024,
+      "venue": "Biomed Res Int",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "2024",
+      "article_number": "5551209",
+      "date": "2024.08.01",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-34412836",
+        "paper-pmid-35986968",
+        "paper-pmid-24311851",
+        "hist-2022-deep-learning-multi-label-to",
+        "paper-pmid-32904258"
+      ]
+    },
+    {
+      "id": "paper-pmid-38372910",
+      "type": "resource",
+      "name": "Deep Upscale U-Net for automatic tongue segmentation",
+      "title_zh": "舌体分割模型能否适应不同伸舌姿势",
+      "summary_zh": "DU-UNET 先在两个公开数据集上训练，再迁移到自采舌图，测试五种姿势下远距离拍摄的图像。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11517-024-03051-w",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38372910/",
+        "Europe PMC": "https://europepmc.org/article/MED/38372910"
+      },
+      "doi": "10.1007/s11517-024-03051-w",
+      "paper_title": "Deep Upscale U-Net for automatic tongue segmentation",
+      "pmid": "38372910",
+      "authors": [
+        "Worapan Kusakunniran",
+        "Thanandon Imaromkul",
+        "Sophon Mongkolluksamee",
+        "Kittikhun Thongkanchorn",
+        "Panrasee Ritthipravat",
+        "Pimchanok Tuakta",
+        "Paitoon Benjapornlert"
+      ],
+      "first_author": "Worapan Kusakunniran",
+      "year": 2024,
+      "venue": "Med Biol Eng Comput",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "62",
+      "issue": "6",
+      "pages": "1751-1762",
+      "date": "2024.02.19",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "survey-pmid-37724302",
+        "paper-doi-251825f0de2d",
+        "paper-doi-4ca214ca19e4",
+        "paper-pmid-32904258",
+        "paper-tongue-guo-contour-2016",
+        "paper-tongue-li-matting-2017"
+      ]
+    },
+    {
+      "id": "paper-pmid-40695810",
+      "type": "resource",
+      "name": "A short recorded pulse dataset for vascular age prediction in China",
+      "title_zh": "短时脉搏波数据怎样用于血管年龄研究",
+      "summary_zh": "研究用 226 名参与者的 1,364 个脉搏周期提取特征，比较一种统计方法和五种人工智能模型对血管年龄的估计。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41597-025-05598-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40695810/",
+        "Europe PMC": "https://europepmc.org/article/MED/40695810",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12284021/",
+        "分析代码": "https://github.com/dpc168/Vascular_age_prediction"
+      },
+      "doi": "10.1038/s41597-025-05598-1",
+      "paper_title": "A short recorded pulse dataset for vascular age prediction in China",
+      "pmid": "40695810",
+      "authors": [
+        "Qingfeng Tang",
+        "Pengcheng Ding",
+        "Guowei Dai",
+        "Liangliang Zhang",
+        "Guangjun Wang",
+        "Benyue Su",
+        "Xiaojuan Hu",
+        "Ji Cui",
+        "Haoyu Qu",
+        "Hui An"
+      ],
+      "first_author": "Qingfeng Tang",
+      "year": 2025,
+      "venue": "Sci Data",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "12",
+      "issue": "1",
+      "article_number": "1274",
+      "date": "2025.07.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-27088124",
+        "ds-pulse-vascular-age"
+      ]
+    },
+    {
+      "id": "paper-pmid-36805220",
+      "type": "resource",
+      "name": "Multiple color representation and fusion for diabetes mellitus diagnosis based on back tongue images",
+      "title_zh": "融合三种颜色表示分析舌背图像",
+      "summary_zh": "研究从舌背图像采样颜色点，比较 RGB、HSV 和 Lab 三种颜色表示及其融合方法在糖尿病分组任务中的表现。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.compbiomed.2023.106652",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36805220/",
+        "Europe PMC": "https://europepmc.org/article/MED/36805220"
+      },
+      "doi": "10.1016/j.compbiomed.2023.106652",
+      "paper_title": "Multiple color representation and fusion for diabetes mellitus diagnosis based on back tongue images",
+      "pmid": "36805220",
+      "authors": [
+        "Nannan Zhang",
+        "Zhixing Jiang",
+        "JinXing Li",
+        "David Zhang"
+      ],
+      "first_author": "Nannan Zhang",
+      "year": 2023,
+      "venue": "Comput Biol Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "155",
+      "article_number": "106652",
+      "date": "2023.02.14",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42180691",
+        "paper-tongue-kawanabe-2020",
+        "paper-pmid-15490827",
+        "paper-pmid-24108717",
+        "paper-face-joint-2017",
+        "paper-tongue-wang-color-2013",
+        "surv-pmid-41267018",
+        "paper-pmid-39492959",
+        "paper-pmid-39246581",
+        "paper-pmid-42137180",
+        "paper-pmid-41047021",
+        "surv-pmid-37559828"
+      ]
+    },
+    {
+      "id": "paper-pmid-36772488",
+      "type": "resource",
+      "name": "Towards Generating Realistic Wrist Pulse Signals Using Enhanced One Dimensional Wasserstein GAN",
+      "title_zh": "用生成对抗网络合成腕部脉搏波",
+      "summary_zh": "研究让一维生成网络从随机噪声学习真实腕脉信号的分布，并用带梯度惩罚的 Wasserstein 方法减轻生成波形过于单一的问题。",
+      "tags": [
+        "pulse",
+        "signal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/s23031450",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36772488/",
+        "Europe PMC": "https://europepmc.org/article/MED/36772488",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921956/"
+      },
+      "doi": "10.3390/s23031450",
+      "paper_title": "Towards Generating Realistic Wrist Pulse Signals Using Enhanced One Dimensional Wasserstein GAN",
+      "pmid": "36772488",
+      "authors": [
+        "Jiaxing Chang",
+        "Fei Hu",
+        "Huaxing Xu",
+        "Xiaobo Mao",
+        "Yuping Zhao",
+        "Luqi Huang"
+      ],
+      "first_author": "Jiaxing Chang",
+      "year": 2023,
+      "venue": "Sensors (Basel)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "23",
+      "issue": "3",
+      "article_number": "1450",
+      "date": "2023.01.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "survey-pmid-27314975",
+        "surv-pmid-35203039",
+        "surv-zhao2015",
+        "paper-pmid-35395592",
+        "paper-doi-5bea08f89e8d",
+        "pulse-cnn9",
+        "paper-pmid-33326391",
+        "paper-pmid-41013286"
+      ]
+    },
+    {
+      "id": "paper-pmid-19157779",
+      "type": "resource",
+      "name": "Tongue color analysis and discrimination based on hyperspectral images",
+      "title_zh": "用高光谱图像分析舌色",
+      "summary_zh": "研究选取 200 张高光谱舌图，利用光谱角匹配比较舌色，考察普通彩色照片之外的光谱信息。",
+      "tags": [
+        "tongue",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.compmedimag.2008.12.004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19157779/",
+        "Europe PMC": "https://europepmc.org/article/MED/19157779"
+      },
+      "doi": "10.1016/j.compmedimag.2008.12.004",
+      "paper_title": "Tongue color analysis and discrimination based on hyperspectral images",
+      "pmid": "19157779",
+      "authors": [
+        "Qingli Li",
+        "Zhi Liu"
+      ],
+      "first_author": "Qingli Li",
+      "year": 2009,
+      "venue": "Comput Med Imaging Graph",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "33",
+      "issue": "3",
+      "pages": "217-221",
+      "date": "2009.01.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "survey-pmid-30949431",
+        "paper-tongue-kawanabe-2016",
+        "paper-pmid-36627326",
+        "surv-pmid-41267018",
+        "paper-pmid-36388160",
+        "paper-tongue-bhatnagar-2024",
+        "surv-zhao2015",
+        "paper-doi-19b8dc5d71e6",
+        "paper-pmid-24507094",
+        "paper-pmid-28465706",
+        "paper-pmid-35328206",
+        "paper-pmid-20532648",
+        "paper-pmid-42839153",
+        "survey-pmid-35997110"
+      ]
+    },
+    {
+      "id": "paper-pmid-37821975",
+      "type": "resource",
+      "name": "Validation of the Cantonese version of the Traditional Chinese Medicine (TCM) Body constitution Questionnaire in elderly people",
+      "title_zh": "老年人中医体质量表怎样改成粤语版本",
+      "summary_zh": "研究从普通话问卷出发，先征求中医师和长者的意见，再由 270 名长者参与验证。附件列出不同版本如何改写和拆分问题。",
+      "tags": [
+        "multimodal",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-023-00805-w",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37821975/",
+        "Europe PMC": "https://europepmc.org/article/MED/37821975",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10566140/"
+      },
+      "doi": "10.1186/s13020-023-00805-w",
+      "paper_title": "Validation of the Cantonese version of the Traditional Chinese Medicine (TCM) Body constitution Questionnaire in elderly people",
+      "pmid": "37821975",
+      "authors": [
+        "Yiu Lin Wong",
+        "Jialing Zhang",
+        "Xingyao Wu",
+        "Suet Yee Wong",
+        "Zheng Wang",
+        "Linda L D Zhong",
+        "Zhaoxiang Bian"
+      ],
+      "first_author": "Yiu Lin Wong",
+      "year": 2023,
+      "venue": "Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "18",
+      "issue": "1",
+      "article_number": "129",
+      "date": "2023.10.11",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-tcmecq-c-wording"
+      ]
+    },
+    {
+      "id": "paper-pmid-31277641",
+      "type": "resource",
+      "name": "Research trends in Korean medicine based on temporal and network analysis",
+      "title_zh": "韩国传统医学研究主题如何随时间变化",
+      "summary_zh": "研究整理 OASIS 收录的 29,876 篇论文，分析 1963 至 2018 年间关键词的变化和彼此联系。",
+      "tags": [
+        "graph",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-019-2562-0",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31277641/",
+        "Europe PMC": "https://europepmc.org/article/MED/31277641",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6612192/"
+      },
+      "doi": "10.1186/s12906-019-2562-0",
+      "paper_title": "Research trends in Korean medicine based on temporal and network analysis",
+      "pmid": "31277641",
+      "authors": [
+        "Sang-Kyun Kim",
+        "Yongtaek Oh",
+        "SeJin Nam"
+      ],
+      "first_author": "Sang-Kyun Kim",
+      "year": 2019,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-27",
+      "volume": "19",
+      "issue": "1",
+      "article_number": "160",
+      "date": "2019.07.05",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-oasis-korean-keywords"
+      ]
+    },
+    {
+      "id": "tool-ifrcnet-v1",
+      "type": "resource",
+      "name": "IF-RCNet v1.0.0",
+      "title_zh": "IF-RCNet 舌形分类与分割代码",
+      "venue": "Zenodo",
+      "version": "v1.0.0",
+      "concept_doi": "10.5281/zenodo.14874333",
+      "summary_zh": "代码说明把 RCUNet 的舌体分割与 RCNet 的舌形分类结合起来。项目分别提供训练与测试入口，复现时要同时准备原图、掩膜和类别。",
+      "year": 2025,
+      "tags": [
+        "tongue",
+        "vision",
+        "software"
+      ],
+      "doi": "10.5281/zenodo.14874334",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.14874334",
+        "版本": "https://github.com/WhwHcc/IFRCNet/tree/v1.0.0"
+      },
+      "access": "public-reading",
+      "license_note": "Zenodo lists CC BY 4.0 for the archive. Check separate terms for code, source data and third-party materials.",
+      "access_checked_at": "2026-12-27",
+      "document_type": "Software",
+      "paper_title": "WhwHcc/IFRCNet: Tongue shape classification based on IF-RCNet",
+      "authors": [
+        "WhwHcc"
+      ],
+      "first_author": "WhwHcc",
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-40025207"
+      ]
+    },
+    {
+      "id": "ds-pulse-vascular-age",
+      "type": "dataset",
+      "name": "Short pulse recordings for vascular age prediction",
+      "title_zh": "血管年龄研究的短时脉搏信号与处理参数",
+      "venue": "Figshare",
+      "version": "1",
+      "concept_doi": "10.6084/m9.figshare.28287185",
+      "summary_zh": "Figshare 第 1 版列出原始波形、处理后波形和滤波参数三个文件。研究覆盖 226 人、1,364 个周期，可用来检查预处理如何改变波形。",
+      "year": 2025,
+      "tags": [
+        "pulse",
+        "signal",
+        "processing"
+      ],
+      "doi": "10.6084/m9.figshare.28287185.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.28287185.v1",
+        "文件目录": "https://springernature.figshare.com/articles/dataset/A_short_recorded_pulse_dataset_for_vascular_age_prediction_in_China/28287185"
+      },
+      "access": "public-reading",
+      "license_note": "Figshare lists CC BY. Check the scope of reuse for the supplement and any embedded materials.",
+      "access_checked_at": "2026-12-27",
+      "section": "公开资料整理",
+      "deposit_title": "A short recorded pulse dataset for vascular age prediction in China",
+      "deposit_creators": [
+        "Tang, Qingfen",
+        "Ding, Pengcheng",
+        "Dai, Guowei",
+        "Zhang, Liangliang",
+        "Wang, Guangjun",
+        "Su, Benyue",
+        "Hu, Xiaojuan",
+        "Cui, Ji",
+        "Qu, Haoyu",
+        "An, Hui"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-40695810"
+      ]
+    },
+    {
+      "id": "ds-sasang-self-perception",
+      "type": "dataset",
+      "name": "Sasang questionnaire responses and R analysis",
+      "title_zh": "韩国四象体质问卷与 R 分析程序",
+      "venue": "Zenodo",
+      "version": "v1.0.0",
+      "concept_doi": "10.5281/zenodo.20374964",
+      "summary_zh": "首个版本登记了 983 人的去标识问卷回答、八步 R 分析程序和关联矩阵，研究心理与身体自我感受的关系。",
+      "year": 2026,
+      "tags": [
+        "sasang",
+        "questionnaire"
+      ],
+      "doi": "10.5281/zenodo.20374965",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.20374965",
+        "版本": "https://github.com/sk2013ny/sasang-self-perception-psychometrics/tree/v1.0.0"
+      },
+      "access": "public-reading",
+      "license_note": "Zenodo lists CC BY 4.0 for the archive. Check separate terms for code, source data and third-party materials.",
+      "access_checked_at": "2026-12-27",
+      "section": "东亚传统医学",
+      "deposit_title": "Psychological and Somatic Self-Perception Are Weakly Coupled in a Sasang Constitutional Questionnaire",
+      "deposit_creators": [
+        "Kim, Seung-Nam"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-doi-f58bb151218e"
+      ]
+    },
+    {
+      "id": "ds-tcmecq-c-wording",
+      "type": "dataset",
+      "name": "TCMECQ-C wording comparison",
+      "title_zh": "粤语老年中医体质量表的题目修订对照",
+      "venue": "Figshare",
+      "version": "1",
+      "concept_doi": "10.6084/m9.figshare.26625598",
+      "summary_zh": "第二份补充材料是问卷版本对照表，可查从初版到第三版及定稿时改写或拆分的问题。另两份附件分别汇总试读与验证人群。",
+      "year": 2024,
+      "tags": [
+        "questionnaire",
+        "cantonese",
+        "supplement"
+      ],
+      "doi": "10.6084/m9.figshare.26625598.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.26625598.v1",
+        "文件目录": "https://springernature.figshare.com/articles/journal_contribution/Additional_file_2_of_Validation_of_the_Cantonese_version_of_the_Traditional_Chinese_Medicine_TCM_Body_constitution_Questionnaire_in_elderly_people/26625598",
+        "试读人群": "https://doi.org/10.6084/m9.figshare.26625601.v1",
+        "验证人群": "https://doi.org/10.6084/m9.figshare.26625604.v1"
+      },
+      "access": "public-reading",
+      "license_note": "Figshare lists CC BY + CC0. Check the scope of reuse for the supplement and any embedded materials.",
+      "access_checked_at": "2026-12-27",
+      "section": "公开资料整理",
+      "deposit_title": "Additional file 2 of Validation of the Cantonese version of the Traditional Chinese Medicine (TCM) Body constitution Questionnaire in elderly people",
+      "deposit_creators": [
+        "Wong, Yiu Lin",
+        "Zhang, Jialing",
+        "Wu, Xingyao",
+        "Wong, Suet Yee",
+        "Wang, Zheng",
+        "Zhong, Linda L. D.",
+        "Bian, Zhaoxiang"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-37821975"
+      ]
+    },
+    {
+      "id": "ds-oasis-korean-keywords",
+      "type": "dataset",
+      "name": "OASIS keyword tables and frequencies",
+      "title_zh": "韩国传统医学研究关键词与词频附件",
+      "venue": "Figshare",
+      "version": "1",
+      "concept_doi": "10.6084/m9.figshare.8795660",
+      "summary_zh": "论文配套压缩包列出 41,873 个关键词及一张含 1,123 个词的频次表，便于核对论文如何从词条形成主题网络。",
+      "year": 2019,
+      "tags": [
+        "keywords",
+        "graph",
+        "supplement"
+      ],
+      "doi": "10.6084/m9.figshare.8795660.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.8795660.v1",
+        "文件目录": "https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Research_trends_in_Korean_medicine_based_on_temporal_and_network_analysis/8795660"
+      },
+      "access": "public-reading",
+      "license_note": "Figshare lists CC BY + CC0. Check the scope of reuse for the supplement and any embedded materials.",
+      "access_checked_at": "2026-12-27",
+      "section": "东亚传统医学",
+      "deposit_title": "Additional file 1: of Research trends in Korean medicine based on temporal and network analysis",
+      "deposit_creators": [
+        "Sang-Kyun Kim",
+        "Yongtaek Oh",
+        "SeJin Nam"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-31277641"
+      ]
+    },
+    {
+      "id": "ds-omop-korean-hospital-supplement",
+      "type": "dataset",
+      "name": "Korean hospital OMOP conversion supplement",
+      "title_zh": "韩国传统医学医院病历转换为 OMOP 的补充材料",
+      "venue": "Figshare",
+      "version": "1",
+      "concept_doi": "10.6084/m9.figshare.32087368",
+      "summary_zh": "出版社为病历转换研究单独登记一份 Word 附件。可结合论文和项目代码核对转换方法，目录没有列出患者病历文件。",
+      "year": 2026,
+      "tags": [
+        "omop",
+        "ehr",
+        "supplement"
+      ],
+      "doi": "10.6084/m9.figshare.32087368.v1",
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.32087368.v1",
+        "文件目录": "https://springernature.figshare.com/articles/journal_contribution/Additional_file_1_of_Transforming_Traditional_Korean_Medicine_hospital_EHRs_into_the_OMOP_common_Data_Model_methodology_and_implications/32087368"
+      },
+      "access": "public-reading",
+      "license_note": "Figshare lists CC BY. Check the scope of reuse for the supplement and any embedded materials.",
+      "access_checked_at": "2026-12-27",
+      "section": "东亚传统医学",
+      "deposit_title": "Additional file 1 of Transforming Traditional Korean Medicine hospital EHRs into the OMOP common Data Model: methodology and implications",
+      "deposit_creators": [
+        "Park, Man Young",
+        "Kim, Jaeuk U.",
+        "Choi, SunMi",
+        "Yoon, Youngheum",
+        "Seo, Byung-Kwan",
+        "Lee, Sangkwan"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "park2026-tkm-omop"
+      ]
     }
   ]
 }

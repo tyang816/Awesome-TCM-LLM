@@ -6376,7 +6376,9 @@ paper-psychiatry-in-traditional-chinese-medicine-1981-384e8ef4: 'The British Jou
 surv-traditional-chinese-medicine-and-infertility-2008-42867b20: 'Current Opinion in Obstetrics & Gynecology (2008.05.06) TCM review: Traditional Chinese medicine and infertility.'
 paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8: 'Evidence-based Complementary and Alternative Medicine (2013.01.01, OA) TCM study: The Relationship between Traditional Chinese Medicine and Modern Medicine.'
 surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09: 'BMJ (1999.07.17, OA) TCM review: Review of randomised controlled trials of traditional Chinese medicine.'
-surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c: 'Chemical Science (2024.10.23, OA) TCM review: AI empowering traditional Chinese medicine?.'
+surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c:
+  summary_en: 'Chemical Science (2024.10.23, OA) TCM review: AI empowering traditional Chinese medicine?.'
+  name_en: AI empowering traditional Chinese medicine?
 paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba: 'BMC Health Services Research (2007.02.23, OA) TCM study: Use frequency of traditional Chinese medicine in Taiwan.'
 surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828: 'Clinical Reviews in Allergy & Immunology (2012.07.24) TCM review: Traditional Chinese Medicine and Immune Regulation.'
 surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8: 'Evidence-based Complementary and Alternative Medicine (2020.01.01, OA) TCM review: Applications of Network Pharmacology in Traditional Chinese Medicine Research.'
@@ -12739,3 +12741,132 @@ ds-tongue-screening-review-supplement:
 ds-kampo-jader-screen:
   name_en: Kampo and conventional medicine co-reporting in JADER
   summary_en: This JADER research record describes 1,800 ingredient-level and 2,448 formula-level combinations, with code, frozen dictionaries and result tables.
+paper-doi-dcf1a64777c1:
+  name_en: A preliminary Research on Analysis of Pulse Diagnosis
+  summary_en: An early instrument study asks how to turn the sensation of a radial pulse under the fingers into a measurement that different operators can compare.
+paper-doi-25865c2220bb:
+  name_en: 'Possibility of quantifying TCM finger-reading sensations: II. An example of health standardization'
+  summary_en: Part II examines how the sensations of pulse palpation could be quantified, using the definition of a health reference as its example.
+paper-doi-85c4bbcb17e3:
+  name_en: Preliminary Study of an Objective Evaluation Method for Pulse Diagnosis using Radial Artery Pulse Measurement Device
+  summary_en: Three pressure sensors in a row and a cuff recorded pulse waves in 12 adult men for comparison with manual pulse assessment.
+paper-doi-5bea08f89e8d:
+  name_en: Wrist blood flow signal-based computerized pulse diagnosis using spatial and spectrum features
+  summary_en: Doppler recordings of wrist blood flow were processed to locate waveform landmarks and derive spatial and spectral features for classification.
+paper-doi-2d72c9278506:
+  name_en: 'Non-invasive holistic health measurements using pulse diagnosis: I. Validation by three-dimensional pulse mapping'
+  summary_en: The first paper in this series examines validation by three-dimensional pulse mapping and provides a comparison point for single-site recordings.
+paper-doi-f58bb151218e:
+  name_en: Comparisons of the Accuracy of Classification Methods in Sasang Constitution Diagnosis with Pulse Waves
+  summary_en: Of 2,848 participants, 1,635 entered an analysis comparing discriminant methods, regression, decision trees and neural networks against expert Sasang assessments.
+paper-doi-3364d4c53a5c:
+  name_en: Comparative Study on the Pulse Wave Variables and Sasang Constitution in Cerebral Infarction Patients and Healthy Subjects
+  summary_en: A pulse analyzer was used to compare stroke and control groups and to examine how pulse variables varied across Sasang constitutional types.
+paper-doi-54ae20da7d98:
+  name_en: TCM Pulse-Condition Classification Method Based on BP Neural Network
+  summary_en: A pulse-pattern classifier trained by backpropagation tests how hidden-layer size changes convergence and recognition performance.
+paper-pmid-3425573:
+  name_en: An objective method of pulse diagnosis
+  summary_en: Three transducers recorded radial pulses under loads of 50, 100 and 150 grams to compare responses at different sites.
+paper-pmid-18077940:
+  name_en: How to standardize 3 finger positions of examiner for palpating radial pulses at wrist in traditional Chinese medicine
+  summary_en: Wrist measurements from 100 men and 100 women were used to examine anatomical landmarks for the three radial pulse positions.
+paper-doi-0808b3e11900:
+  name_en: The Wrist Fixer System of Three Position and Nine Indicators Pulse Diagnosis Instrument
+  summary_en: A wrist fixture with a controller and two accelerometers was designed to reproduce wrist posture during pulse acquisition.
+paper-doi-15c12b35586d:
+  name_en: Exploring the conventional pulse conditions using bi-sensing pulse diagnosis instrument
+  summary_en: A two-sensor instrument organizes measurable pulse features around position, rate and rhythm, shape, and trend.
+paper-doi-1a523d7e7464:
+  name_en: A Novel Approach for Tongue Image Extraction Based on Combination of Color and Space Information
+  summary_en: A greedy search combines color and spatial information to select the starting point and intensity and hue thresholds for tongue extraction.
+paper-doi-19c890e646dc:
+  name_en: 'A novel automatic tongue image segmentation algorithm: Color enhancement method based on L*a*b* color space'
+  summary_en: A hue threshold in HSV selects a region for color enhancement. Lightness in Lab space then helps recover the full outline.
+paper-doi-61d4b477cae8:
+  name_en: Automatic tongue image segmentation based on histogram projection and matting
+  summary_en: Histogram projections locate the tongue before learning-based digital matting separates it from the background.
+paper-doi-668e190d102d:
+  name_en: The recognition of the teeth marks of tongue based on the improved level set in TCM
+  summary_en: An improved level-set method combines curvature and image gradients to identify shallow indentations along the tongue boundary.
+paper-doi-320405183469:
+  name_en: Automatic Tongue Image Segmentation Based on Thresholding and an Improved Level Set Model
+  summary_en: A color and intensity threshold initializes the contour. A level-set model combining geodesic active contours and Chan–Vese then refines it.
+paper-pmid-35095336:
+  name_en: Development of telemedicine tools with an emphasis on visual observation
+  summary_en: A Kampo telemedicine system uses a chart with skin and tongue colors for mobile correction and adds contactless heart-rate measurement.
+paper-pmid-36065883:
+  name_en: Lung- and liver-dominant phenotypes of Korean eight constitution medicine have different profiles of genotype associated with each organ function
+  summary_en: A Korean Eight Constitution Medicine study compares phenotypes in 32 and 31 healthy volunteers from two groups and explores genetic associations.
+paper-pmid-32837297:
+  name_en: Development of a camera-based remote diagnostic system focused on color reproduction using color charts
+  summary_en: A Kampo imaging study uses a dedicated color chart to correct differences caused by lighting and smartphone cameras.
+paper-pmid-41166218:
+  name_en: Traditional Chinese medicine-based pattern differentiation system of deficiency and excess using traditional Chinese medicine-based inspection characteristics
+  summary_en: A convolutional network extracts visual signs from the face, lips and tongue for deficiency or excess classification. The authors report 81.67% average accuracy for the final task.
+paper-pmid-41111998:
+  name_en: 'Diagnostic Features and Prescription Rules of Influenza-Like Illnesses in Traditional Chinese Medicine: A Data Mining Approach'
+  summary_en: Records from one clinic between April and December 2023 were mined for diagnostic features and co-prescription patterns in influenza-like illness.
+paper-pmid-42180691:
+  name_en: 'Objective pulse wave amplitude as a potential systemic correlate in childhood myopia: a digital TCM-based study'
+  summary_en: A cross-sectional study of 873 children aged 7 to 14 in Shandong examines pulse amplitude and myopia while considering outdoor activity and TCM constitution.
+paper-pmid-35392642:
+  name_en: 'Traditional Chinese Medicine Constitution Identification Based on Objective Facial and Tongue Features: A Delphi Study and a Diagnostic Nomogram for Blood Stasis Constitution'
+  summary_en: Experts reviewed visual features of nine constitution types using a Delphi process. A separate nomogram was developed and validated for blood stasis constitution.
+paper-pmid-37481950:
+  name_en: Predicting blood pressure from face videos using face diagnosis theory and deep neural networks technique
+  summary_en: Pulse signals from 652 facial videos were compared across nine neural networks and different facial regions for blood pressure estimation.
+paper-pmid-36267751:
+  name_en: Objective study of the facial parameters of observations in patients with type 2 diabetes mellitus by machine learning
+  summary_en: The study selects 81 landmarks and measures 18 facial parameters in diabetes and control groups before comparing two model settings.
+paper-pmid-29181087:
+  name_en: Deep Convolutional Neural Networks for Classifying Body Constitution Based on Face Image
+  summary_en: The classifier combines learned facial features and color information. The study reports 65.29% accuracy for constitution classification.
+surv-pmid-19671406:
+  name_en: '[Determination methods for inspection of the complexion in traditional Chinese medicine: a review]'
+  summary_en: This Chinese-language article describes the move from visual inspection of complexion to instrumental measurement and discusses observer variation.
+paper-pmid-41013286:
+  name_en: 'MedIENet: medical image enhancement network based on conditional latent diffusion model'
+  summary_en: MedIENet augments training with images from a conditional diffusion model and evaluates classification on tongue images and two chest imaging datasets.
+paper-pmid-39118805:
+  name_en: Using Advanced Convolutional Neural Network Approaches to Reveal Patient Age, Gender, and Weight Based on Tongue Images
+  summary_en: Convolutional networks were evaluated on age, sex and weight prediction from tongue images, highlighting additional information such images may carry.
+paper-pmid-38372910:
+  name_en: Deep Upscale U-Net for automatic tongue segmentation
+  summary_en: DU-UNET transfers from two public datasets to a locally collected set covering five tongue postures at a distance from the camera.
+paper-pmid-40695810:
+  name_en: A short recorded pulse dataset for vascular age prediction in China
+  summary_en: A statistical approach and five AI models were compared using 1,364 pulse cycles from 226 participants to estimate vascular age.
+paper-pmid-36805220:
+  name_en: Multiple color representation and fusion for diabetes mellitus diagnosis based on back tongue images
+  summary_en: The study samples color points on tongue images and combines RGB, HSV and Lab representations for diabetes classification.
+paper-pmid-36772488:
+  name_en: Towards Generating Realistic Wrist Pulse Signals Using Enhanced One Dimensional Wasserstein GAN
+  summary_en: A one-dimensional generator learns the distribution of wrist pulses from random noise. A Wasserstein objective with gradient penalty addresses limited waveform diversity.
+paper-pmid-19157779:
+  name_en: Tongue color analysis and discrimination based on hyperspectral images
+  summary_en: The study evaluates spectral angle mapping for color recognition on 200 hyperspectral tongue images.
+paper-pmid-37821975:
+  name_en: Validation of the Cantonese version of the Traditional Chinese Medicine (TCM) Body constitution Questionnaire in elderly people
+  summary_en: A Mandarin questionnaire was adapted for Cantonese-speaking older adults. Practitioner and participant feedback preceded validation in 270 seniors. The supplements track changes in wording.
+paper-pmid-31277641:
+  name_en: Research trends in Korean medicine based on temporal and network analysis
+  summary_en: The study examines changing keyword patterns and networks in 29,876 papers from the OASIS index covering 1963 to 2018.
+tool-ifrcnet-v1:
+  name_en: IF-RCNet v1.0.0
+  summary_en: The program combines RCUNet segmentation with RCNet shape classification. Separate training and testing entry points use images, masks and class labels.
+ds-pulse-vascular-age:
+  name_en: Short pulse recordings for vascular age prediction
+  summary_en: Figshare lists raw and processed signals and filter parameters for 1,364 cycles from 226 people. The files support comparisons before and after processing.
+ds-sasang-self-perception:
+  name_en: Sasang questionnaire responses and R analysis
+  summary_en: Version 1.0.0 lists de-identified responses from 983 participants, an eight-step R analysis and association matrices for psychological and somatic self-perception.
+ds-tcmecq-c-wording:
+  name_en: TCMECQ-C wording comparison
+  summary_en: Supplement 2 tracks reworded and split items across the first, third and final questionnaire versions. Separate supplements summarize pilot and validation groups.
+ds-oasis-korean-keywords:
+  name_en: OASIS keyword tables and frequencies
+  summary_en: The study archive describes a list of 41,873 keywords and a frequency table for 1,123 terms used to examine research networks.
+ds-omop-korean-hospital-supplement:
+  name_en: Korean hospital OMOP conversion supplement
+  summary_en: The publisher registers one Word supplement for the hospital conversion study. Review it alongside the paper and project code. Its inventory lists no patient charts.

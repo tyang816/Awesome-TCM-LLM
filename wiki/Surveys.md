@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 246 篇，按年份排列。
+共 247 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -373,9 +373,10 @@
 <a name="catalog-year-2009"></a>
 
 <details>
-<summary>2009 · 1</summary>
+<summary>2009 · 2</summary>
 
 - [*J Ethnopharmacol*] **从药典版本看中药质量与安全研究** 这篇综述以 2005 年版《中国药典》为背景，讨论中药质量标准和安全资料的解读。 [[DOI](https://doi.org/10.1016/j.jep.2009.07.040)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19683045/)] [[Europe PMC](https://europepmc.org/article/MED/19683045)]
+- [*Zhong Xi Yi Jie He Xue Bao*] **中医面色观察怎样转为仪器测量** 这篇中文论文梳理面色观察从肉眼判读走向仪器测量的思路，讨论怎样减少操作者主观判断带来的差异。 [[DOI](https://doi.org/10.3736/jcim20090801)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19671406/)] [[Europe PMC](https://europepmc.org/article/MED/19671406)]
 
 </details>
 

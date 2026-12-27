@@ -163,7 +163,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（535）
+## 数据版本与访问（540）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -378,11 +378,13 @@
 | 2026 | 黄帝内经SFT指令集 · 75ba8126 · 文件可见 | [记录](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2>) · [版本](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2/tree/75ba812677835672720b8047b228e6443cacd49c>) |
 | 2026 | 杏核《黄帝内经》指令集 v3 · 7e98625a · 文件可见 | [记录](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v3>) · [版本](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v3/tree/7e98625a0479fec9785304e81501264893ca1143>) |
 | 2026 | 中华古籍智慧化服务平台 · 在线阅读 | [记录](<https://guji.nlc.cn/>) |
+| 2026 | 韩国传统医学医院病历转换为 OMOP 的补充材料 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.32087368.v1>) |
 | 2026 | Open-CRC-TCM 结直肠癌中医多模态研究资料 · e786fbb6 · 核对发布页 | [记录](<https://huggingface.co/datasets/huangrende/Open-CRC-TCM>) · [版本](<https://huggingface.co/datasets/huangrende/Open-CRC-TCM/tree/e786fbb6ee711c73e5a7347d5d43dac4a80139d7>) |
 | 2026 | PATE 慢性腰痛研究数据与变量字典 · 10.5281/zenodo.23537175 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23537175>) · [出处](<https://doi.org/10.1371/journal.pone.0268646>) |
 | 2026 | 病机思维链证候识别数据 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.35044>) |
 | 2026 | 普林斯顿藏《医学启蒙汇编》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733372>) |
 | 2026 | 普林斯顿藏《纂修医学入门》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733381>) |
+| 2026 | 韩国四象体质问卷与 R 分析程序 · v1.0.0 · 在线阅读 | [记录](<https://doi.org/10.5281/zenodo.20374965>) |
 | 2026 | SC-DHG 超图关联预测复现资料 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21438148>) |
 | 2026 | TCM Medical Case Commentary Generation · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00679>) |
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
@@ -500,6 +502,7 @@
 | 2025 | NPASS · NPASS-2026 · 文件可见 | [记录](<https://bidd.group/NPASS/>) · [出处](<https://doi.org/10.1093/nar/gkaf1196>) |
 | 2025 | 中药产品中文评论与情感分类 · 6b2b55d9 · 公开记录 | [记录](<https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment>) · [版本](<https://huggingface.co/datasets/OpenModels/Chinese-Herbal-Medicine-Sentiment/tree/6b2b55d97dd3b99b917aa637da501357f7b8adc0>) |
 | 2025 | OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系） · 核对发布页 | [记录](<https://github.com/OpenTCM01/OpenTCM>) · [出处](<https://arxiv.org/abs/2504.20118>) |
+| 2025 | 血管年龄研究的短时脉搏信号与处理参数 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.28287185.v1>) |
 | 2025 | 足部穴位标记数据 · V1 · 访问受限 | [记录](<https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c>) · [出处](<https://doi.org/10.57760/sciencedb.23717>) |
 | 2025 | 20 味常用中药知识图谱 · V3 · 核对发布页 | [记录](<https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8>) · [出处](<https://doi.org/10.57760/sciencedb.21294>) |
 | 2025 | TCM Knowledge Q&A · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00565>) |
@@ -575,6 +578,7 @@
 | 2024 | TCM_19W_DataSet-SFT (part) · ce24eb88 · 仅样本或子集 | [记录](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) · [版本](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT/tree/ce24eb8819aa86316ae70e398864fd16d7c8a817>) |
 | 2024 | TCMBench 中医药大模型全面评测基准 · 2.0 · 仅样本或子集 | [记录](<https://github.com/ywjawmw/TCMBench>) · [出处](<https://arxiv.org/abs/2406.01126>) |
 | 2024 | TCMChat-dataset-600k 中药知识问答与推荐指令数据 · c65f284f · 文件可见 | [记录](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k>) · [版本](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k/tree/c65f284fc43d7de94ecc83e58dac0db281d73295>) |
+| 2024 | 粤语老年中医体质量表的题目修订对照 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.26625598.v1>) |
 | 2024 | TCMEval 方剂分类示例 · 仅样本或子集 | [记录](<https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula>) · [出处](<https://doi.org/10.1109/BIBM58861.2023.10385776>) |
 | 2024 | 中药植物基因组数据库 2.0 · 核对发布页 | [记录](<https://cbcb.cdutcm.edu.cn/TCMPG2/>) · [出处](<https://doi.org/10.48130/mpb-0024-0004>) |
 | 2024 | 中医证候标准化数据库 · 核对发布页 | [记录](<http://tcmssd.ratcm.cn/>) · [出处](<https://doi.org/10.1016/j.phymed.2024.155486>) |
@@ -660,6 +664,7 @@
 | 2019 | 上海老年住院患者舌像标注资料 · 8.0 · 核对发布页 | [记录](<https://doi.org/10.7910/dvn/cojzmq>) · [出处](<https://doi.org/10.1016/j.dib.2020.106153>) |
 | 2019 | ICD-11 传统医学病情补充章 · 核对发布页 | [记录](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) |
 | 2019 | 日本 1681 年木制针灸模型的三维馆藏 · 10.5281/zenodo.10366166 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.10366166>) |
+| 2019 | 韩国传统医学研究关键词与词频附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.8795660.v1>) |
 | 2019 | 中医药知识服务平台 · 核对发布页 | [记录](<https://www.tcmkb.cn/>) |
 | 2019 | webMedQA 在线医疗咨询问答 · 文件可见 | [记录](<https://doi.org/10.1186/s12911-019-0761-8>) |
 | 2018 | cMedQA2 中文社区医疗问答 · 2.0 · 文件可见 | [记录](<https://github.com/zhangsheng93/cMedQA2>) |
