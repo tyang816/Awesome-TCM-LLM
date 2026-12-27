@@ -2494,7 +2494,7 @@ person-li-shao:
   - Tsinghua University
 person-fan-xiaohui:
   name_en: Xiaohui Fan
-  summary_en: Qiushi Distinguished Professor and doctoral supervisor at Zhejiang University, and vice president of Zhejiang Chinese Medical University. His TCM+X group works on AI for TCM and released TCMChat.
+  summary_en: Qiushi Distinguished Professor and doctoral supervisor at Zhejiang University, and vice president of Zhejiang Chinese Medical University. His TCM+X group works on AI for TCM and released TCMChat. The lab also studies single cells and spatial patterns in tissue, alongside work on herbal components and health products.
   orgs_en:
   - College of Pharmaceutical Sciences, Zhejiang University
   - Zhejiang Chinese Medical University
@@ -2520,7 +2520,7 @@ person-guo-jincheng:
   - School of Traditional Chinese Medicine, Beijing University of Chinese Medicine
 person-wang-benyou:
   name_en: Benyou Wang
-  summary_en: Assistant professor, doctoral supervisor, and Presidential Young Fellow at the School of Data Science, The Chinese University of Hong Kong, Shenzhen. Builds medical multimodal models; the group released the TCM model ShizhenGPT.
+  summary_en: Assistant professor, doctoral supervisor, and Presidential Young Fellow at the School of Data Science, The Chinese University of Hong Kong, Shenzhen. Builds medical multimodal models; the group released the TCM model ShizhenGPT. The Shenzhen Hetao profile also lists audio and video models, multilingual systems, mathematical reasoning and human interaction with agents.
   orgs_en:
   - School of Data Science, The Chinese University of Hong Kong, Shenzhen
 person-wang-xin:
@@ -2598,7 +2598,7 @@ person-hu-dan:
   - Shanghai Seventh People’s Hospital, Shanghai University of Traditional Chinese Medicine
 person-sun-maosong:
   name_en: Maosong Sun
-  summary_en: Professor and doctoral supervisor in the Department of Computer Science and Technology at Tsinghua University, and executive vice dean of the Institute for Artificial Intelligence. Works on natural language processing and large models; his group collaborates with Gushengtang on TCM models.
+  summary_en: Professor and doctoral supervisor in the Department of Computer Science and Technology at Tsinghua University, and executive vice dean of the Institute for Artificial Intelligence. Works on natural language processing and large models; his group collaborates with Gushengtang on TCM models. He studied computer science at Tsinghua for his first two degrees and completed a doctorate in computational linguistics at City University of Hong Kong in 2004.
   orgs_en:
   - Department of Computer Science and Technology, Tsinghua University
   - Institute for Artificial Intelligence, Tsinghua University
@@ -2625,7 +2625,7 @@ person-meng-zhaopeng:
   - Tianjin University of Traditional Chinese Medicine
 person-wang-yinglong:
   name_en: Yinglong Wang
-  summary_en: Professor and doctoral supervisor at Qilu University of Technology (Shandong Academy of Sciences). Works on medical AI and high-performance computing; the group released the TCM model BianCang.
+  summary_en: Professor and doctoral supervisor at Qilu University of Technology (Shandong Academy of Sciences). Works on medical AI and high-performance computing; the group released the TCM model BianCang. The institute’s 2022 biography lists a directorship at the joint China–Australia laboratory for health technology.
   orgs_en:
   - Qilu University of Technology (Shandong Academy of Sciences)
 person-chen-wei:
@@ -2635,7 +2635,7 @@ person-chen-wei:
   - Chengdu University of Traditional Chinese Medicine
 person-gu-xiaohong:
   name_en: Xiaohong Gu
-  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine, and dean of the Institute of TCM Epidemic Diseases. Works on warm-disease theory and digital inheritance of master physicians, and co-developed the Tianyi TCM model.
+  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine, and dean of the Institute of TCM Epidemic Diseases. Works on warm-disease theory and digital inheritance of master physicians, and co-developed the Tianyi TCM model. She leads a nationally recognized undergraduate course on warm diseases and heads its virtual teaching group.
   orgs_en:
   - Beijing University of Chinese Medicine
 person-xu-bing:
@@ -2948,7 +2948,7 @@ person-ruan-tong:
   - School of Information Science and Engineering, East China University of Science and Technology
 person-tang-yun:
   name_en: Yun Tang
-  summary_en: Doctoral supervisor at East China University of Science and Technology. Listed as Yun Tang in the MedChatZH paper with the School of Pharmacy.
+  summary_en: Doctoral supervisor at East China University of Science and Technology. Listed as Yun Tang in the MedChatZH paper with the School of Pharmacy. His team also developed admetSAR and studies how different molecular representations inform predictions of drug disposition and toxicity.
   orgs_en:
   - School of Pharmacy, East China University of Science and Technology
 person-ma-lizhuang:
@@ -2958,12 +2958,12 @@ person-ma-lizhuang:
   - School of Computer Science, Shanghai Jiao Tong University
 person-zhang-wenqiang:
   name_en: Wenqiang Zhang
-  summary_en: Researcher and doctoral supervisor in the School of Computer Science, Fudan University. Supervises the Zhongjing GPT line and TCM diagnosis robots.
+  summary_en: Researcher and doctoral supervisor in the School of Computer Science, Fudan University. Supervises the Zhongjing GPT line and TCM diagnosis robots. His Fudan biography describes work on a developmental robot and roles at the university’s robotics institute and intelligence processing lab.
   orgs_en:
   - School of Computer Science, Fudan University
 person-wang-haofen:
   name_en: Haofen Wang
-  summary_en: Researcher and doctoral supervisor at Tongji University. Works on knowledge graphs and dialogue systems, and supervises the Zhongjing TCM model.
+  summary_en: Researcher and doctoral supervisor at Tongji University. Works on knowledge graphs and dialogue systems, and supervises the Zhongjing TCM model. He helped launch the OpenKG initiative for open Chinese knowledge graphs and earned an engineering doctorate from Shanghai Jiao Tong University.
   orgs_en:
   - Tongji University
 person-lai-xiaobo:
@@ -3310,7 +3310,7 @@ person-yan-jianjun:
   - East China University of Science and Technology
 person-luo-zhiming:
   name_en: Zhiming Luo
-  summary_en: Associate professor and doctoral supervisor at Xiamen University. Works on temporal graphs of disease progression, clinical text extraction, and TCM evaluation platforms.
+  summary_en: Associate professor and doctoral supervisor at Xiamen University. Works on temporal graphs of disease progression, clinical text extraction, and TCM evaluation platforms. One pediatric project maps changes in illness over time to study word segmentation and medical entity recognition in clinical notes.
   orgs_en:
   - School of Informatics, Xiamen University
 person-zan-hongying:
@@ -3812,7 +3812,7 @@ person-chen-shilin:
   - China Academy of Chinese Medical Sciences
 person-su-songzhi:
   name_en: Songzhi Su
-  summary_en: Associate professor and master's supervisor in artificial intelligence at Xiamen University, and founder of Guanjianzai. Works on language models, intelligent Chinese diagnosis, and an all-in-one four-examination device.
+  summary_en: Associate professor and master's supervisor in artificial intelligence at Xiamen University, and founder of Guanjianzai. Works on language models, intelligent Chinese diagnosis, and an all-in-one four-examination device. The 2024 Xiamen University team page also lists 3D reconstruction, augmented reality and machine learning theory.
   orgs_en:
   - Guanjianzai (Xiamen)
   - Xiamen University
@@ -4079,12 +4079,12 @@ person-yan-cong:
   - School of Life Sciences, Beijing University of Chinese Medicine
 person-gao-junhong:
   name_en: Junhong Gao
-  summary_en: Researcher, doctoral supervisor, and director of the needling-technique lab at the Institute of Acupuncture and Moxibustion. Studies acupuncture mechanisms and develops acupuncture equipment.
+  summary_en: Researcher, doctoral supervisor, and director of the needling-technique lab at the Institute of Acupuncture and Moxibustion. Studies acupuncture mechanisms and develops acupuncture equipment. A 2025 institute profile credits him with leading two acupuncture society standards and lists three software copyrights.
   orgs_en:
   - Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences
 person-rong-peijing:
   name_en: Peijing Rong
-  summary_en: Chief researcher, doctoral supervisor, and deputy director of the Institute of Acupuncture and Moxibustion. Leads brain-representation research on meridians, including a meridian knowledge graph.
+  summary_en: Chief researcher, doctoral supervisor, and deputy director of the Institute of Acupuncture and Moxibustion. Leads brain-representation research on meridians, including a meridian knowledge graph. The institute’s 2021 profile also lists postdoctoral supervision and work spanning acupuncture mechanisms, clinical studies and translation.
   orgs_en:
   - Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences
 person-he-zhaoshui:
@@ -4099,7 +4099,7 @@ person-guo-jing:
   - School of Automation, Guangdong University of Technology
 person-qin-wenjun:
   name_en: Wenjun Qin
-  summary_en: Professor and doctoral supervisor at Northeastern University. Leads an acupuncture-robot project and a needling-technique database with a human acupoint knowledge graph.
+  summary_en: Professor and doctoral supervisor at Northeastern University. Leads an acupuncture-robot project and a needling-technique database with a human acupoint knowledge graph. The university reports that students he advised won two silver medals and a bronze at the national Internet Plus competition.
   orgs_en:
   - College of Computer Science and Engineering, Northeastern University
 person-liang-qiaokang:
@@ -4274,7 +4274,7 @@ person-yuan-yuan-cacms:
   - China Academy of Chinese Medical Sciences
 person-chen-kaixian:
   name_en: Kaixian Chen
-  summary_en: Researcher and doctoral supervisor at the Shanghai Institute of Materia Medica. Works on computer-aided drug design, with Chinese materia medica among the admission directions.
+  summary_en: Researcher and doctoral supervisor at the Shanghai Institute of Materia Medica. Works on computer-aided drug design, with Chinese materia medica among the admission directions. The UCAS profile lists drug design and Chinese materia medica as graduate fields and records a 2005–2014 term as president of Shanghai University of Traditional Chinese Medicine.
   orgs_en:
   - Shanghai Institute of Materia Medica, Chinese Academy of Sciences
 person-wang-yonghua:
@@ -4314,7 +4314,7 @@ person-li-dong-ncpsb:
   - National Center for Protein Sciences (Beijing)
 person-guo-shuzhen:
   name_en: Shuzhen Guo
-  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine. Works on integrative pharmacology and is a co-corresponding author of BATMAN-TCM 2.0.
+  summary_en: Professor and doctoral supervisor at Beijing University of Chinese Medicine. Works on integrative pharmacology and is a co-corresponding author of BATMAN-TCM 2.0. A 2017 faculty profile lists studies of a heat-clearing approach in heart failure and work on how to interpret qi deficiency in modern research.
   orgs_en:
   - School of Traditional Chinese Medicine, Beijing University of Chinese Medicine
 person-sun-hui:
@@ -13907,3 +13907,113 @@ paper-pmid-35756940:
 paper-pmid-32186143:
   name_en: 'Acupoint combinations used for treatment of Alzheimer''s disease: A data mining analysis'
   summary_en: The study draws on Chinese and English databases to examine points and combinations reported in the acupuncture literature on Alzheimer’s disease.
+patent-wo2019071836a1:
+  name_en: Combining examination signals and a constitution questionnaire
+  summary_en: The system brings together instrument readings, a touchscreen questionnaire and a risk category supplied by a separate platform.
+  orgs_en:
+  - Shenzhen Qianhai AnyCheck Information Technology Co Ltd
+patent-cn120260807a:
+  name_en: Mapping acupoints with synchronized sensors
+  summary_en: The system aligns sensor readings in time and space before predicting point location and state on a digital model of the body.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
+patent-cn120458529b:
+  name_en: Synchronized wrist pulse and microcirculation records
+  summary_en: A depth image supplies a wrist landmark for locating measurements. Pressure traces and blood flow images are then recorded together.
+  orgs_en:
+  - 6th Medical Center of PLA General Hospital
+patent-cn120596623a:
+  name_en: A knowledge graph for multimodal TCM questions
+  summary_en: The proposal extracts entities and relationships from multiple sources, stores them in Neo4j and connects the graph to a dialogue model.
+  orgs_en:
+  - Jiangsu Health Vocational College
+patent-cn121010568a:
+  name_en: Classifying tongue photos alongside text annotations
+  summary_en: The system standardizes light and color, checks image quality and sends the photo and two kinds of text to a multimodal classifier.
+  orgs_en:
+  - Shenzhen Xinyu Xinyan Intelligent Technology Co ltd
+patent-cn121506403b:
+  name_en: Retrieving existing prescriptions from notes and images
+  summary_en: The system indexes text and visual features from clinical records and returns matching prescriptions for a new query.
+  orgs_en:
+  - Sichuan Huhui Software Co ltd
+patent-cn102509318a:
+  name_en: A 24-patch color target for tongue photographs
+  summary_en: A set of 24 Munsell patches includes six gray levels for checking brightness and color shifts in tongue photography.
+  orgs_en:
+  - Harbin Institute of Technology Shenzhen
+patent-cn104586397a:
+  name_en: Relating tongue color categories to visual perception
+  summary_en: Clustering defines color boundaries. Human judgments then set intervals that appear equally spaced within each group.
+  orgs_en:
+  - Beijing University of Technology
+patent-cn105832296a:
+  name_en: Recording pulse signals with a sensor array
+  summary_en: An array of sensors mounted in a mechanical assembly captures pulse signals for a digital processing unit.
+  orgs_en:
+  - Institute of Microelectronics of CAS
+patent-cn106580257a:
+  name_en: Integrating imaging and pulse acquisition hardware
+  summary_en: The device houses an imaging box, an ear-point probe, a pulse sensing arm, a computer and an identification unit.
+  orgs_en:
+  - Tianjin Medvalley Technology Co Ltd
+patent-cn108042114a:
+  name_en: Positioning the seat and sensors in an examination booth
+  summary_en: Separate supports position the seat and instruments relative to one another inside an examination booth.
+  orgs_en:
+  - Fujian University of Traditional Chinese Medicine
+patent-cn110378882b:
+  name_en: Combining network layers to classify tongue body color
+  summary_en: The method combines image features from several network layers to train a classifier for tongue body color.
+  orgs_en:
+  - Beijing University of Technology
+patent-cn116824252a:
+  name_en: Categorical and numeric tongue color from hyperspectral images
+  summary_en: Two convolutional models process hyperspectral images. One predicts a color class and the other estimates a numerical value.
+  orgs_en:
+  - Guangdong Xinhuangpu Joint Innovation Institute Of Traditional Chinese Medicine
+patent-cn119067984a:
+  name_en: Using SAM to outline the tongue and coating
+  summary_en: The system encodes and enhances photos before using a pretrained model to separate regions of the tongue and its coating.
+  orgs_en:
+  - Shenzhen Huiyi Bida Medical Technology Co ltd
+patent-cn119479985a:
+  name_en: Retrieving graph evidence for draft prescriptions
+  summary_en: The proposal maps facts extracted from clinical notes to a knowledge graph, retrieves related records and collects feedback on generated drafts.
+  orgs_en:
+  - Institute Of Information On Traditional Chinese Medicine Cacms
+patent-cn120412893a:
+  name_en: Two checks in a prescription recommendation system
+  summary_en: The design connects symptom and herb databases and puts two checks and an evaluation after candidate generation.
+  orgs_en:
+  - Qihuang Lingshu Digital Technology Suzhou Co ltd
+patent-cn111986745a:
+  name_en: Separate inputs for four examination methods
+  summary_en: The design assigns separate collection steps to the four examination methods and routes facial images, tongue photos and sound to a processor.
+  orgs_en:
+  - Suzhou Science and Technology Town Hospital
+patent-cn116884648a:
+  name_en: Coordinating speech prompts and image capture
+  summary_en: A voice input triggers the camera. The system then processes facial and tongue images during the conversation.
+  orgs_en:
+  - Shenzhen Huiyi Bida Medical Technology Co ltd
+patent-cn120319395a:
+  name_en: Separating record completion from graph reasoning
+  summary_en: The system retrieves records, adds model-generated information and matches the expanded record to a knowledge graph before further reasoning.
+  orgs_en:
+  - Yiwei Shangshi Technology Shenzhen Co ltd
+patent-cn120878018a:
+  name_en: Indexing complaints, tongue photos and pulse traces
+  summary_en: The proposed index links three kinds of records, uses federated learning across institutions and draws on follow-up notes for updates.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+patent-cn206044608u:
+  name_en: Connecting local instruments to a cloud expert system
+  summary_en: This utility model links local instruments and a controller to a remote database for account-based retrieval of health records.
+  orgs_en:
+  - Nankai University
+patent-cn117708338a:
+  name_en: Extracting entities and examination categories from clinical notes
+  summary_en: The approach segments Chinese notes and trains an extraction model to identify medical entities and their examination categories.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
