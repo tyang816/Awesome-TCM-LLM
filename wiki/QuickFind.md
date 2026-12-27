@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（65）
+## 中医模型与权重（67）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -35,6 +35,7 @@
 | 2026 | 杏核 1 · 《黄帝内经》推理模型 | [模型](<https://huggingface.co/zsyjsld/Xinghe1-9B>) · [量化版](<https://huggingface.co/zsyjsld/Xinghe1-9B-GGUF>) |
 | 2026 | 知微 ZhiWei-TCM 0.8B | [ZhiWei-TCM-0.8B](<https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B>) |
 | 2026 | 知微 ZhiWei-TCM 27B · 含独立与增量权重 | [27B](<https://huggingface.co/JayShen0507/ZhiWei-TCM-27B>) · [GGUF](<https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF>) · [LoRA](<https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA>) |
+| 2026 | Zhongjing-ACP 三组角色微调权重 · 增量权重 | [模型](<https://huggingface.co/Cassiopeia2026/Zhongjing-ACP>) |
 | 2026 | 灵丹-V2 (Lingdan-V2) | [8B-R1](<https://huggingface.co/TCMLLM/Lingdan-8B-R1>) · [4B-R1](<https://huggingface.co/TCMLLM/Lingdan-4B-R1>) · [4B-SFT](<https://huggingface.co/TCMLLM/Lingdan-4B-SFT>) · [8B-SFT](<https://huggingface.co/TCMLLM/Lingdan-8B-SFT>) · [14B-SFT](<https://huggingface.co/TCMLLM/Lingdan-14B-SFT>) · [4B-Base](<https://huggingface.co/TCMLLM/Lingdan-4B-Base>) · [8B-Base](<https://huggingface.co/TCMLLM/Lingdan-8B-Base>) · [14B-Base](<https://huggingface.co/TCMLLM/Lingdan-14B-Base>) · [代码](<https://github.com/TCMAI-BJTU/Lingdan-V2>) · [论文](<https://arxiv.org/abs/2610.14705>) |
 | 2026 | MiMo-9B-TCM-Andrology-LoRA | [模型](<https://huggingface.co/johnson/MiMo-9B-TCM-Andrology-LoRA>) · [数据](<https://huggingface.co/datasets/johnson/TCM-Andrology-EMR>) |
 | 2026 | Qwen3.5-9B 中医继续预训练 | [模型](<https://huggingface.co/arthur789/qwen3.5-9b-tcm-cpt>) |
@@ -69,6 +70,7 @@
 | 2024 | ChatTCM全参SFT版 | [ChatTCM-7B-SFT](<https://huggingface.co/SylvanL/ChatTCM-7B-SFT>) |
 | 2024 | 仲景 2 · CMLL 发布版本 · 含独立与增量权重 | [1.8B merge](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge>) · [1.8B 4bit](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit>) · [0.5B LoRA](<https://huggingface.co/CMLL/ZhongJing-2-0_5b1>) · [1.8B GGUF](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF>) · [0.5B LoRA 2](<https://huggingface.co/CMLL/ZhongJing-2-0_5b2>) |
 | 2024 | HWTCMNER · 中医术语识别 | [模型](<https://huggingface.co/Monor/hwtcmner>) |
+| 2024 | ShangHanLun · Llama 3.1 微调与两种 GGUF 文件 | [模型](<https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun>) |
 | 2024 | TCMConverse-14B-SFT | [TCMConverse-14B-SFT](<https://huggingface.co/cduoduo/TCMConverse-14B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | TCMConverse-4B-SFT | [TCMConverse-4B-SFT](<https://huggingface.co/cduoduo/TCMConverse-4B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | TCMConverse-7B-SFT | [TCMConverse-7B-SFT](<https://huggingface.co/cduoduo/TCMConverse-7B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
@@ -171,7 +173,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（579）
+## 数据版本与访问（582）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -406,6 +408,7 @@
 | 2026 | 病机思维链证候识别数据 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.35044>) |
 | 2026 | 普林斯顿藏《医学启蒙汇编》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733372>) |
 | 2026 | 普林斯顿藏《纂修医学入门》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733381>) |
+| 2026 | CMExam 题目与解释字段 · HaimingW · 573c47c8 · 文件可见 | [记录](<https://huggingface.co/datasets/HaimingW/ptb-cmexam>) · [版本](<https://huggingface.co/datasets/HaimingW/ptb-cmexam/tree/573c47c8d4fc9f20a22b8eeb81fd2ba9f19ee6bb>) |
 | 2026 | R1-TCM-Data · 八部医籍的实验文件索引 · 624e4399 · 文件可见 | [记录](<https://huggingface.co/datasets/xs12345/R1-TCM-Data>) · [版本](<https://huggingface.co/datasets/xs12345/R1-TCM-Data/tree/624e43998fafa401a5af5b36d787174a532ebcfc>) |
 | 2026 | 韩国四象体质问卷与 R 分析程序 · v1.0.0 · 在线阅读 | [记录](<https://doi.org/10.5281/zenodo.20374965>) |
 | 2026 | SC-DHG 超图关联预测复现资料 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21438148>) |
@@ -513,6 +516,7 @@
 | 2025 | 白泽中医药问答语料库 V1–V3 · ba442936 · 文件可见 | [记录](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3>) · [版本](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/ba442936494d1fc680e20f63940928089d7a5ce5>) |
 | 2025 | ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料） · 核对发布页 | [记录](<https://arxiv.org/abs/2507.15275>) |
 | 2025 | 古代经典名方关键信息表 · 公开下载 | [记录](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) |
+| 2025 | CMExam 对话训练格式 · feinianyu · 6e377d18 · 文件可见 | [记录](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam>) · [版本](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam/tree/6e377d1841d480b65892c2e4d74542ed369e911c>) |
 | 2025 | 中成药公开数据集（RAG-CPMF） · 核对发布页 | [记录](<https://gitee.com/tcmdoc/cpm>) · [出处](<https://doi.org/10.1016/j.phrs.2025.107883>) |
 | 2025 | DG-SpanTCM 中医电子病历嵌套实体语料 · 向作者申请 | [记录](<https://doi.org/10.1038/s41598-025-22283-w>) |
 | 2025 | 日本汉方在线教学研究演示附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.28478854.v1>) |
@@ -579,6 +583,7 @@
 | 2024 | 中国药典指令数据集 · 文件可见 | [记录](<https://github.com/QLU-NLP/BianCang/tree/main/ChP-TCM>) · [出处](<https://arxiv.org/abs/2411.11027>) |
 | 2024 | 中医药慢性咳嗽研究摘要语料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ec1b16a2e48a4273af9b056e23ecce15>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00391>) |
 | 2024 | CMAUP 有用植物集体分子活性库 · 文件可见 | [记录](<https://www.bidd.group/CMAUP/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10767869/>) |
+| 2024 | CMExam 非官方预处理版 · fzkuji · a4aaeb2d · 文件可见 | [记录](<https://huggingface.co/datasets/fzkuji/CMExam>) · [版本](<https://huggingface.co/datasets/fzkuji/CMExam/tree/a4aaeb2d9bc021bb358f45803776f5fe6a06ebe9>) |
 | 2024 | CMMLU Traditional Chinese Medicine · 0008b9c5 · 文件可见 | [记录](<https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark>) · [版本](<https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark/tree/0008b9c567ed5c81f5c855312fe32abb07ea1742>) |
 | 2024 | 四模型中文医学文献标引测试集 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.o00130.03231>) |
 | 2024 | CS-A 症状与穴位标注语料 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.c.7030580.v1>) · [出处](<https://doi.org/10.1038/s41597-024-03321-0>) |

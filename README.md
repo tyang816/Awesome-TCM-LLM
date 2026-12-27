@@ -2,19 +2,19 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**4,411 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**4,450 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 1850](wiki/Papers.md) · [综述 271](wiki/Surveys.md) · [附代码 80](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 579](wiki/Datasets.md) · [版本与访问 579](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
-| **选模型** | [模型与产品 160](wiki/Models.md) · [中医权重入口 65](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
+| **查论文** | [论文与工具 1879](wiki/Papers.md) · [综述 276](wiki/Surveys.md) · [附代码 80](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 582](wiki/Datasets.md) · [版本与访问 582](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **选模型** | [模型与产品 162](wiki/Models.md) · [中医权重入口 67](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 619](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 437](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 260](wiki/Topics.md#catalog-topic-2) · [脉象 81](wiki/Topics.md#catalog-topic-3) · [针灸 202](wiki/Topics.md#catalog-topic-4) · [安全评价 66](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 260](wiki/Topics.md#catalog-topic-2) · [脉象 82](wiki/Topics.md#catalog-topic-3) · [针灸 206](wiki/Topics.md#catalog-topic-4) · [安全评价 66](wiki/Topics.md#catalog-topic-5)
 
 GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。
 
@@ -42,7 +42,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 评测多模态问答 | TCM-Ladder | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf) · [代码](https://github.com/orangeshushu/TCM-Ladder) · [数据](https://huggingface.co/datasets/timzzyus/TCM-Ladder) · [榜单](https://tcmladder.com) |
 | 统一研究数据的标注 | [7 组国标与 ISO 对照](data/research/2026-12-27-standards-and-data.md) | 舌象、脉象、图谱与临床术语 |
 | 选择舌照数据 | [TCM-Tongue](https://doi.org/10.5061/dryad.1c59zw48r) · [DMT](https://github.com/yjy-97/DMT/blob/main/README.md) | [13 份资料与标注](data/research/2026-12-27-tongue.md) · [舌象、脉象和闻诊怎么比](data/research/2026-12-27-diagnostic-signals.md) |
-| 评测多轮问诊 | [KampoBench](https://github.com/medicalcloud/kampobench) · [临床技能考试](https://doi.org/10.1186/s12909-022-03264-3) | [脚本、评分表与题库权限](data/research/2026-12-28-clinical-exams.md) |
+| 评测多轮问诊 | [KampoBench](https://github.com/medicalcloud/kampobench) · [临床技能考试](https://doi.org/10.1186/s12909-022-03264-3) | [脚本、评分表与题库权限](data/research/2026-12-28-clinical-exams.md) · [怎样读懂评测分数](data/research/2026-12-28-clinical-training.md) |
 | 怎样读四诊专利 | [舌照校色](https://patents.google.com/patent/CN102509318A/en) · [病历抽取](https://patents.google.com/patent/CN117708338A/en) | [七个问题看采集、推理和同族](data/research/2026-12-28-exam-signals.md) · [同族与研究团队](data/research/2026-12-28-patent-reading.md) |
 | 怎么比较中医 AI 实验 | [舌图分割](https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/20070118?st=article_issue) · [SinoMedminer](https://github.com/Tianyi-TCM/SinoMedMiner/tree/88e19c95a575251af61df6e0ea4a0150aa2d2dd6) | [从照片、病历到方剂的七个问题](data/research/2026-12-28-tongue-mining.md) |
 | 从病历找证据 | [识别术语](https://huggingface.co/Monor/hwtcmner) · [检索段落](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3) | [对照模型、数据版本与使用条件](data/research/2026-12-28-clinical-text.md) |
@@ -261,7 +261,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 </details>
 
 <details>
-<summary>Hugging Face 上的其他尺寸和 GGUF（54）</summary>
+<summary>Hugging Face 上的其他尺寸和 GGUF（56）</summary>
 
 - **知微 ZhiWei-TCM 0.8B** · `权重可见` — 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **知微 ZhiWei-TCM 27B** · `权重可见` — 知微 27B 基于 Qwen3.5-27B。可选择原版权重、量化版 GGUF，或需搭配底座使用的 LoRA 增量文件。模型卡限制商业使用。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -276,6 +276,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **华佗视觉模型的舌图增量权重** · `仅增量权重` — 仓库列出一个增量文件，需另备 HuatuoGPT-Vision-7B。用途根据仓库名与底座记录归类。训练数据、评价结果和再使用许可待核。 [[模型](https://huggingface.co/wwabc/tongue-diagnosis-lora)]
 - **TCM-RM-Qwen3-8B 中医临床推理评分模型** · `权重可见` — TCM-RobustSDT 团队用它给缺少专家标准答案的开放题评分。配套项目列出评分规则和评测任务，可用于复查自动评分与专家判断的差异。 [[模型](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B)] [[评测代码](https://github.com/DYJG-research/TCM-RobustSDT)] [[评测数据](https://doi.org/10.6084/m9.figshare.33054974)] [[版本 a465f7ff](https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B/tree/a465f7ff7f6e9edd8e61e9577022f81d6a639f1e)]
 - **杏核 1 · 《黄帝内经》推理模型** · `权重可见` — 作者基于 Qwen3.5-9B-Instruct 微调，报告训练三轮、195 步。原版完整权重和三种 GGUF 量化文件分别发布。 [[模型](https://huggingface.co/zsyjsld/Xinghe1-9B)] [[版本 a95f92cd](https://huggingface.co/zsyjsld/Xinghe1-9B/tree/a95f92cde25846e3a5cf36fcb9c477499b406d83)] [[模型配置](https://huggingface.co/zsyjsld/Xinghe1-9B/blob/a95f92cde25846e3a5cf36fcb9c477499b406d83/config.json)] [[量化版](https://huggingface.co/zsyjsld/Xinghe1-9B-GGUF)] [[版本 7cd52867](https://huggingface.co/zsyjsld/Xinghe1-9B-GGUF/tree/7cd52867566636bc18f546c55154244430784e9d)]
+- **Zhongjing-ACP 三组角色微调权重** · `权重可见` — 基于 Zhongjing-LLaMA-base 的预立医疗照护计划对话项目。助手、情境生成和评价三个角色各有一份微调权重，配置中的秩均为 32。 [[模型](https://huggingface.co/Cassiopeia2026/Zhongjing-ACP)] [[版本 9481d9b4](https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/tree/9481d9b45fba9e5d707c918d3de6870484bc24ff)] [[微调配置 1](https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/blob/9481d9b45fba9e5d707c918d3de6870484bc24ff/assistant_zhongjing/adapter_config.json)] [[微调配置 2](https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/blob/9481d9b45fba9e5d707c918d3de6870484bc24ff/evaluator_zhongjing/adapter_config.json)] [[微调配置 3](https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/blob/9481d9b45fba9e5d707c918d3de6870484bc24ff/vignette_zhongjing/adapter_config.json)]
 - **舌照分类模型文件（somtamrich 发布）** · `权重可见` — 仓库仅列出一个 best_model.pt 和简短许可信息。项目名表明用途为舌照分类，类别定义、网络结构、训练来源及评测尚待发布方说明。 [[模型](https://huggingface.co/somtamrich/tcm-tongue-classification-model)]
 - **扁仓推理版 7B（XenonAesir 发布）** · `权重可见` — 第三方发布的推理模型。模型卡列出扁仓与 Qwen2.5 两个 7B 指令模型，目录有 4 个权重分片。训练集、推理过程和独立测试结果待查。 [[模型](https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct)]
 - **TOM 舌像分割权重与桌面程序** · `文件可见` — 目录列出单独的 TOM_S.pth 权重和 Windows、macOS 安装文件。权重约 48.5 MB，安装包不是额外的模型。 [[模型](https://huggingface.co/orangeshushu/TOM)] [[版本目录](https://huggingface.co/orangeshushu/TOM/tree/9d6d43fa5c65a138bd0e2d2aa41b411be0d3a3ee)] [[项目](https://github.com/orangeshushu/TOM-Tongue-Segmentation-Model)] [[论文](https://doi.org/10.1016/j.eswa.2026.131499)]
@@ -308,6 +309,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **TCMConverse-7B-SFT** · `权重可见` — 以 Qwen2.5-7B-Instruct 为底座做中医问答微调，共 4 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 [[模型](https://huggingface.co/cduoduo/TCMConverse-7B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-4B-SFT** · `权重可见` — 以 Qwen1.5-4B-Chat 为底座做中医问答微调，共 2 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 同一作者的 DPO、PPO 两页仅有说明，未列出权重。 [[模型](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)] [[DPO 说明](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment)] [[PPO 说明](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment)]
 - **ViT-384 舌象特征识别** · `权重可见` — 三个版本均用于辨识裂纹、红点和齿痕。新增的两款分别以 ViT Base 16 和 ViT Large 32 为底座。三份权重不同，未确认同一独立测试集上的表现。 [[ViT-384](https://huggingface.co/e1010101/vit-384-tongue-image)] [[ViT Base 16 · augmented](https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented)] [[ViT Large 32](https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented)] [[相关图像](https://huggingface.co/datasets/e1010101/tongue-images-384)]
+- **ShangHanLun · Llama 3.1 微调与两种 GGUF 文件** · `权重可见` — 同一项目同时列出秩为 16 的 LoRA 权重、F16 和 Q4_K_M 两种 GGUF 文件。配置指向 Llama 3.1 8B Instruct 的四位版本。 [[模型](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun)] [[版本 f3461c2e](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/tree/f3461c2ec4810797e560de94f37df7277e92ae4d)] [[微调配置 1](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/blob/f3461c2ec4810797e560de94f37df7277e92ae4d/adapter_config.json)]
 - **仲景 2 · CMLL 发布版本** · `权重可见` — 1.8B 可查合并版、4bit 版和 GGUF 文件。0.5B 的两组 LoRA 需要配合 Qwen1.5-0.5B-Chat，主权重文件不同。仓库中的训练中间版本未单列。 [[1.8B merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)] [[1.8B 4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit)] [[0.5B LoRA](https://huggingface.co/CMLL/ZhongJing-2-0_5b1)] [[1.8B GGUF](https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF)] [[0.5B LoRA 2](https://huggingface.co/CMLL/ZhongJing-2-0_5b2)]
 - **HWTCMNER · 中医术语识别** · `权重可见` — 从文本中标出来源、方剂、证型、病名、症状和本草六类实体。配置包含 12 个起始或延续标签和 1 个实体外标签。 [[模型](https://huggingface.co/Monor/hwtcmner)] [[版本 d61d95ac](https://huggingface.co/Monor/hwtcmner/tree/d61d95ac41ef68d455a0571ac7d6b96dbb6f7299)] [[模型配置](https://huggingface.co/Monor/hwtcmner/blob/d61d95ac41ef68d455a0571ac7d6b96dbb6f7299/config.json)]
 - **MedChatZH** · `权重可见` — 作者提供 Safetensors 和 PyTorch 两种格式的权重文件，每个约 14 GB。按加载工具选择一种即可。另有第三方提供 12 个 GGUF 文件，量化效果需单独评测。项目限定非商业研究用途。 [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[代码](https://github.com/tyang816/MedChatZH)] [[配套论文](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[第三方 GGUF](https://huggingface.co/mradermacher/MedChatZH-GGUF)] [[版本 7f285beb](https://huggingface.co/tyang816/MedChatZH/tree/7f285beb0fdceb2c7358e1a27d43b1277c35d2ab)] [[版本 bb7b8708](https://huggingface.co/mradermacher/MedChatZH-GGUF/tree/bb7b87081c935615cdae5dc896058bfa5f818c96)]
@@ -330,17 +332,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1850 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 1879 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（30）：问诊流程、多智能体
 - **多模态 / 四诊**（151）：舌、面、脉
 - **RAG / 知识图谱**（131）：检索和医案、方剂图谱
 - **处方 / 组方**（130）：荐药、组方、药对
 - **抽取 / 编码器**（17）：NER、关系抽取、BERT 类编码器
-- **评测论文**（134）：基准和考试；要下载评测集走「数据集」
+- **评测论文**（137）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（27）：编目、门户、可运行工具
-- **其他方法**（376）：对齐、提示、专科任务
-- **更早的工作**（854）：专家系统、舌脉、本体、早期编码器
+- **其他方法**（392）：对齐、提示、专科任务
+- **更早的工作**（864）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -350,9 +352,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 579 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 582 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（89） · 中药组方 / 提取物（64） · 临床结构化 / 处方（30） · 通用中文医疗（15） · 东亚传统医学（208） · 原始书籍 / 预训练语料（28） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（92） · 中药组方 / 提取物（64） · 临床结构化 / 处方（30） · 通用中文医疗（15） · 东亚传统医学（208） · 原始书籍 / 预训练语料（28） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -362,7 +364,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>综述</summary>
 
 
-完整列表共 271 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 276 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]

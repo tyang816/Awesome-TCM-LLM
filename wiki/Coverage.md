@@ -13,19 +13,19 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 579 | 获取条件 Access 579 · 许可备注 Licence notes 579 | 缺访问说明 0 · 缺许可备注 0 |
-| [模型与产品 · Models](Models.md) | 160 | HF 目录 54 条，54 条有版本号 | 核实底座、分片和独立评测 |
+| [数据 · Data](Datasets.md) | 582 | 获取条件 Access 582 · 许可备注 Licence notes 582 | 缺访问说明 0 · 缺许可备注 0 |
+| [模型与产品 · Models](Models.md) | 162 | HF 目录 56 条，56 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 437 | 同族号 436 | 族号待查 1 |
 | [人物 · People](People.md) | 619 | 单列校方导师依据 271 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 1850 | 附代码 80 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 271 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [论文与工具 · Studies and tools](Papers.md) | 1879 | 附代码 80 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 276 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 141 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 436 patents. 271 profiles have separate supervision evidence. 54 of 54 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 436 patents. 271 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -86,7 +86,7 @@ Each entry has access and rights notes. Some require an application or have only
 | FreqYOLO 舌苔目标检测代码与图像资料 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)] |
 | 按物种和药用部位查五种传统医学中的药材 | 2026-12-27 |  [[数据库](https://idmm.net/)] [[资料来源](https://idmm.net/about/)] [[下载与使用说明](https://idmm.net/download/)] [[论文](https://doi.org/10.1016/j.jep.2026.121533)] |
 | 韩医药与古文献问答集 · 模型卡统计 | 2026-12-27 |  [[数据说明](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] |
-| MTCMB 中医多任务评测基准（知识/推理/安全） | — |  [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)] [[数据存档](https://zenodo.org/records/20465629)] |
+| MTCMB 中医多任务评测基准（知识/推理/安全） | 2026-12-28 |  [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)] [[数据存档](https://zenodo.org/records/20465629)] [[版本说明](https://github.com/Wayyuanyuan/MTCMB/blob/faffd813c67fe012cef74277a23270d5dd6db9b8/ReadMe_cn.md)] |
 | Open-CRC-TCM 结直肠癌中医多模态研究资料 | 2026-12-27 |  [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)] |
 | SQRCD 方剂区分与反事实评测资料 | 2026-12-27 |  [[数据集](https://zenodo.org/records/22103254)] [[DOI](https://doi.org/10.5281/zenodo.22103254)] [[各版记录](https://doi.org/10.5281/zenodo.21694012)] |
 | TCMDI | 2026-12-26 |  [[数据集](https://github.com/hellowangqian/TCMDI)] |
@@ -109,7 +109,7 @@ Each entry has access and rights notes. Some require an application or have only
 | 中医证候本体与疾病–证候–方剂关联平台 | 2026-12-27 |  [[网站](http://www.tcmip.cn/Syndrome/front/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10989962/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38868426/)] |
 | TongueImage 复杂背景舌体分割资料 | — |  [[数据集](https://data.mendeley.com/datasets/ch5j8c8vg3/1)] [[DOI](https://doi.org/10.17632/ch5j8c8vg3.1)] |
 | TongueSet3 舌像分割标注 | 2026-12-27 |  [[发布说明](https://github.com/cshan-github/TongueSAM)] [[论文](https://arxiv.org/abs/2308.06444v3)] |
-| CBLUE 中文生物医学语言理解评测 | 2026-12-26 |  [[论文](https://aclanthology.org/2022.acl-long.544/)] [[代码](https://github.com/CBLUEbenchmark/CBLUE)] |
+| CBLUE 中文生物医学语言理解评测 | 2026-12-28 |  [[论文](https://aclanthology.org/2022.acl-long.544/)] [[代码](https://github.com/CBLUEbenchmark/CBLUE)] [[版本说明](https://github.com/CBLUEbenchmark/CBLUE/blob/6a2c54f6a69265a33181c752a5350277149b8883/README.md)] |
 | 12 类药用花卉图像分类数据 | — |  [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[论文](https://doi.org/10.1016/j.dib.2021.107655)] |
 | 郄门穴与周围位置的血流灌注记录 | 2026-12-27 |  [[DOI](https://doi.org/10.6084/m9.figshare.16968352.v1)] [[登记页](https://figshare.com/articles/dataset/Dataset_of_Blood_Perfusion_Changes_at_PC4_and_its_Surrounding_Points_Induced_by_Acupuncture_and_moxibustion/16968352/1)] |
 | 中医药中英术语数据集 | 2026-12-27 |  [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)] [[版本 DOI](https://doi.org/10.57760/sciencedb.j00001.00213)] [[来源说明](https://www.scidb.cn/en/detail?dataSetId=798559406290632704)] |

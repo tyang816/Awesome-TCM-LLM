@@ -331,7 +331,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 脉象 · Pulse signals（81）
+## 脉象 · Pulse signals（82）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -364,6 +364,7 @@
 | 2023 | 研究 | 用生成对抗网络合成腕部脉搏波 | [DOI](<https://doi.org/10.3390/s23031450>) |
 | 2022 | 研究 | 从腕部脉搏声学信号提取分类特征 | [DOI](<https://doi.org/10.1016/j.cmpb.2021.106550>) |
 | 2022 | 研究 | 把光电脉搏信号画成二维图再提取特征 | [DOI](<https://doi.org/10.1080/10255842.2021.2002306>) |
+| 2022 | 研究 | 腕部脉搏波的复杂度会随受试者分组变化吗？ | [DOI](<https://doi.org/10.1155/2022/7285312>) |
 | 2022 | 研究 | 把腕脉波形分解为少量基本成分 | [DOI](<https://doi.org/10.1016/j.cmpb.2022.106766>) |
 | 2022 | 综述 | 腕脉研究怎么从采集走到评测 | [DOI](<https://doi.org/10.1016/j.compbiomed.2022.105312>) |
 | 2021 | 研究 | 用三个传感器同时记录加压时的脉搏 | [DOI](<https://doi.org/10.14326/abe.10.113>) |
@@ -419,7 +420,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（202）
+## 针灸 · Acupuncture（206）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -464,8 +465,10 @@
 | 2026 | 研究 | 从吞咽困难伴流涎的论文整理选穴规律 | [DOI](<https://doi.org/10.3389/fneur.2026.1849484>) |
 | 2026 | 研究 | 沉浸式与半沉浸式针灸教学如何比较 | [DOI](<https://doi.org/10.2196/93369>) |
 | 2026 | 研究 | RT-DEMT 怎样在背部照片上定位穴位 | [DOI](<https://doi.org/10.1038/s41598-025-23795-1>) |
+| 2026 | 研究 | 五输穴的顺序能当作等距坐标吗？ | [DOI](<https://doi.org/10.1016/j.imr.2026.101382>) |
 | 2026 | 研究 | 从 91 篇研究回查针灸数据库的记录缺口 | [DOI](<https://doi.org/10.13703/j.0255-2930.20251225-k0003>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/43039829/>) |
 | 2026 | 研究 | 卒中后语言恢复研究有哪些候选磁共振指标 | [DOI](<https://doi.org/10.3791/73435>) |
+| 2026 | 研究 | 访谈里说的定位偏差，能说明多大范围内有效吗？ | [DOI](<https://doi.org/10.1177/19336586261487162>) |
 | 2026 | 综述 | From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture | [DOI](<https://doi.org/10.13703/j.0255-2930.20250825-k0003>) |
 | 2026 | 研究 | 眼针研究怎样定义卒中后认知功能变化 | [DOI](<https://doi.org/10.13703/j.0255-2930.20260309-0005>) |
 | 2026 | 研究 | 怎样把韩医指南中的共同推荐画成网络 | [DOI](<https://doi.org/10.1177/19336586261496162>) |
@@ -608,7 +611,9 @@
 | 2018 | 研究 | 心痛与胸痹等古籍词条的选穴整理 | [DOI](<https://doi.org/10.13702/j.1000-0607.170940>) |
 | 2017 | 数据 | 葡语针灸诊断与选穴一致性资料 | [DOI](<https://doi.org/10.17632/kbgsnjtbvy.1>) · [数据](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
+| 2015 | 研究 | 多位专家在脸上标出不同位置，怎样合成参考点？ | [DOI](<https://doi.org/10.1016/s0254-6272(15)30017-0>) |
 | 2015 | 研究 | 同一组模拟病案，专家之间能有多一致？ | [DOI](<https://doi.org/10.1155/2015/469675>) |
+| 2015 | 研究 | 怎样在三维头部模型上标记标准穴位？ | [DOI](<https://doi.org/10.1155/2015/483805>) |
 | 2015 | 研究 | 怎样把《针灸经验方》的文字对应到身体部位 | [DOI](<https://doi.org/10.1155/2015/457071>) |
 | 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
 | 2014 | 研究 | 模拟针刺研究怎样分开感受和预期 | [DOI](<https://doi.org/10.1371/journal.pone.0104582>) |

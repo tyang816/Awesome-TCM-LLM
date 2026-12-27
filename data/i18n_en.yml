@@ -529,7 +529,7 @@ ds-hwtcm:
   title_en: HWTCMBench
   summary_en: HWTCMBench provides medical questions in hwtcm.json. Its changelog lists successive updates. Record the question revision and prompt settings together.
 ds-mtcmb:
-  summary_en: Multi-task TCM benchmark with 12 datasets and 7,100 samples covering knowledge, reasoning, formulas, and safety (Scientific Data 2026).
+  summary_en: MTCMB covers knowledge, reasoning, formulas and safety with 7,100 samples in 12 subsets. The project links a JSONL archive. Check scoring for each subset.
   title_en: MTCMB
 ds-tcm-3c:
   title_en: TCM-3CEval
@@ -1712,7 +1712,7 @@ ds-tcm-clinical-reason:
 ds-kampobench:
   summary_en: KampoBench covers 74 encounters and 310 criteria in Japanese. Physicians edited model drafts. The evaluation code is public and Zenodo restricts access to the 1.3.0 data files.
 ds-acukg:
-  summary_en: The authors provide RDF and JSON directories, an acupoint vocabulary and the literature query. Sources include guidelines, papers and clinical trials. No blanket data licence was verified.
+  summary_en: AcuKG groups 1,839 entities into five categories, including 361 acupoints and 404 anatomical locations. The RDF, JSON and vocabulary listings help trace spatial relations and their sources.
 pat-cn117493579:
   summary_en: An LLM extracts named entities and relations from TCM text, merges similar entities, and builds a TCM knowledge graph.
   name_en: Building a TCM knowledge graph with a language model
@@ -6369,7 +6369,9 @@ surv-ayurveda-and-traditional-chinese-medicine-a-comp-2005-f41f4381:
 surv-progress-in-traditional-chinese-medicine-1995-2309fd78:
   summary_en: 'Trends in Pharmacological Sciences (1995.06.01) TCM review: Progress in traditional Chinese medicine.'
   name_en: Progress in traditional Chinese medicine
-surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d: 'BMC Complementary and Alternative Medicine (2013.06.13, OA) TCM review: The quest for modernisation of traditional Chinese medicine.'
+surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d:
+  summary_en: 'BMC Complementary and Alternative Medicine (2013.06.13, OA) TCM review: The quest for modernisation of traditional Chinese medicine.'
+  name_en: The quest for modernisation of traditional Chinese medicine
 surv-traditional-chinese-medicine-in-covid-19-2021-f067988c: 'Acta Pharmaceutica Sinica B (2021.09.19) TCM review: Traditional Chinese medicine in COVID-19.'
 paper-traditional-chinese-medicine-for-dementia-2021-981307d1: 'Alzheimer''s & Dementia (2021.03.07) TCM study: Traditional Chinese medicine for dementia.'
 paper-the-development-of-traditional-chinese-medicine-2021-22073e17: 'Journal of Traditional Chinese Medical Sciences (2021.11.01, OA) TCM study: The development of traditional Chinese medicine.'
@@ -14406,3 +14408,120 @@ patent-cn104200120a:
   orgs_en:
   - Shanghai University of Traditional Chinese Medicine
   - Fudan University
+paper-pmid-35966837:
+  name_en: Deep autoencoder-powered pattern identification of sleep disturbance using multi-site cross-sectional survey data
+  summary_en: The authors selected 2,579 of 4,869 Korean military respondents and clustered compressed survey features, comparing sleep, diet and gastrointestinal symptoms.
+paper-pmid-37377392:
+  name_en: Construction of a virtual reality platform for computer-aided navigation Lingnan bone setting technique
+  summary_en: This prototype combines position tracking and depth cameras to compare learner movements with recorded expert movements in a virtual setting.
+paper-pmid-40169164:
+  name_en: 'Formula-S: Situated Visualization for Traditional Chinese Medicine Formula Learning'
+  summary_en: Thirty participants without formal TCM training used 3D, web and table interfaces for tasks including herb identification and formula composition. The study compared search speed and accuracy.
+paper-pmid-25842737:
+  name_en: A precise and accurate acupoint location obtained on the face using consistency matrix pointwise fusion method
+  summary_en: The study compares expert markings with a consistency matrix and combines their coordinates point by point to construct a facial landmark reference.
+paper-pmid-42777236:
+  name_en: 'Longitudinal Digital Phenotyping of Traditional Chinese Medicine Constitution From Routine Health Examination Records: Retrospective Clinical Informatics Study'
+  summary_en: In 47,417 records from 11,355 older adults, a BMI-only model nearly matched the discrimination of a larger model for phlegm-dampness labels when participants were kept separate.
+paper-pmid-39375729:
+  name_en: 'The industry demand oriented construction of intelligence medicine specialty in traditional Chinese medicine university: teachers'' perspective'
+  summary_en: A staged survey examines how teaching skills, career development and industry needs relate to the design of intelligent medicine programs at TCM universities.
+paper-pmid-42831133:
+  name_en: 'Internationalizing Chinese Medicine Education Across Selected Settings: A Critical Integrative Review and Six-Domain Framework for Curriculum Negotiation'
+  summary_en: This integrative review proposes six domains for cross-border Chinese medicine curricula, including cultural foundations, clinical competence, collaboration and responsible use of AI.
+paper-pmid-34881423:
+  name_en: Application and Development of Intelligent Medicine in Traditional Chinese Medicine
+  summary_en: The paper surveys uses of AI, mixed reality and remote technology in TCM assessment and teaching, providing a starting point for early applications.
+paper-pmid-33562368:
+  name_en: Can Traditional Chinese Medicine Diagnosis Be Parameterized and Standardized? A Narrative Review
+  summary_en: This narrative review compares tongue imaging, mechanical pulse recording and electrophysiological measurements at acupoints, including limits of interpretation.
+paper-pmid-37504195:
+  name_en: An AAM-Based Identification Method for Ear Acupoint Area
+  summary_en: The study uses 91 landmarks and an active appearance model to combine ear shape and texture for region segmentation.
+paper-pmid-35178107:
+  name_en: Refined Multiscale Entropy Analysis of Wrist Pulse for Gender Difference in Traditional Chinese Medicine among Young Individuals
+  summary_en: This study compares wrist pulse complexity across sex groups in young participants using refined multiscale entropy.
+paper-pmid-31650485:
+  name_en: Artificial Intelligence Meets Chinese Medicine
+  summary_en: This article discusses standardization in Chinese medicine, how diagnostic observations become model inputs and the technical obstacles faced at publication.
+paper-pmid-26101534:
+  name_en: Partially Automated Method for Localizing Standardized Acupuncture Points on the Heads of Digital Human Models
+  summary_en: The authors reconstruct a three-dimensional head from Korean CT data and explore partially automated localization of standardized acupoints.
+paper-pmid-42051738:
+  name_en: 'Problem-based learning in traditional Chinese medicine education: current applications and future directions'
+  summary_en: This review examines problem-based learning in foundational, clinical and classical text courses and the limits of comparisons across different assessments.
+paper-pmid-42453541:
+  name_en: Reshaping Smart Pharmacy in TCM Hospitals via High-Reliability Organization Theory
+  summary_en: The paper draws on high-reliability organization theory to connect pharmacy information systems, decision support and service workflows in TCM hospitals.
+paper-pmid-26910512:
+  name_en: An automated technique to identify potential inappropriate traditional Chinese medicine (TCM) prescriptions
+  summary_en: The study mines association rules from 14.5 million prescription records in Taiwan and compares model flags with three practitioners’ assessments of 1,920 prescriptions.
+paper-pmid-26495425:
+  name_en: 'ISMAC: An Intelligent System for Customized Clinical Case Management and Analysis'
+  summary_en: ISMAC supports customized clinical case management and flexible retrieval so researchers can assemble records for a particular analysis.
+paper-pmid-41860974:
+  name_en: Implementing a competency-based acupuncture training program in Korean Medicine education
+  summary_en: The program combined needs analysis and prototyping with before-and-after assessments. Of 45 respondents, 97.8% reported a positive reaction.
+paper-pmid-40308732:
+  name_en: Education of Acupuncture-Moxibustion and Tuina in Nanjing University of Chinese Medicine
+  summary_en: The authors describe the acupuncture, moxibustion and tuina curriculum at Nanjing University of Chinese Medicine, including classroom, online and clinical training.
+paper-pmid-43129607:
+  name_en: 'When Precision May Not Be Necessary: A Qualitative Challenge to the Acupoint Specificity Assumption in Parent-Delivered Pediatric Tuina '
+  summary_en: The authors discuss variation in parents’ practices and reported observations to develop hypotheses about spatial specificity.
+paper-pmid-43034772:
+  name_en: Spatial profiles of acupoint use across the distal-proximal Five-Shu sequence
+  summary_en: The study compares the sequence of the five transport points with cumulative anatomical distances and examines spatial patterns of use.
+paper-pmid-42099340:
+  name_en: 'Most Useful Acupuncture Points (MUAPs) Teaching Cluster: A Structured Narrative Review of Mechanistic Evidence for Biomedical Acupuncture Training'
+  summary_en: The review links commonly discussed acupoints to physiological outcomes measured in studies and proposes a framework for teaching.
+paper-pmid-40151434:
+  name_en: 3D Visualized Anatomy Model Software for Teaching Acupoints and Related Neurovascular Musculature in Korean Acupoint Practice Classes
+  summary_en: Dongguk University’s AcupointDG connects three-dimensional anatomy around acupoints with research links so learners can move between structures and papers.
+paper-pmid-40151432:
+  name_en: Perspectives on Teaching Acupuncture to Medical Students
+  summary_en: This account describes a senior clinical elective in the United States, student feedback and interest in further study.
+paper-pmid-40151436:
+  name_en: Integrating Medical Acupuncture Education into the Curriculum for Medical Students at Stanford University
+  summary_en: The authors describe the goals and structure of two Stanford courses, including workshops, research appraisal, discussion and final presentations.
+paper-pmid-40151443:
+  name_en: The Current Status of Acupuncture Education and Clinical Practices in Taiwan
+  summary_en: This institutional account follows acupuncture education at China Medical University in Taiwan, describing digital teaching tools and clinical training.
+paper-pmid-40308733:
+  name_en: 'Acupuncture Education for Nonphysician Practitioners in the UK: An Overview'
+  summary_en: The authors describe routes for nonphysician acupuncture education in the UK and how programs, accreditation and voluntary registration relate.
+paper-pmid-43200434:
+  name_en: 'Integration of computerized acupoint identification into clinical reasoning in knee osteoarthritis rehabilitation from acupuncturists'' perspectives: A qualitative study'
+  summary_en: Interviews with seven licensed acupuncturists explored how computerized suggestions support reflection, judgment and communication in knee osteoarthritis rehabilitation.
+paper-pmid-40308725:
+  name_en: Challenges and Issues in Acupuncture Education in Malaysia
+  summary_en: This paper discusses variation in Malaysian training programs, accreditation standards and integration with conventional medical education.
+paper-pmid-43015755:
+  name_en: 'Formulating and piloting assessment criteria for filiform needle manipulation techniques in acupuncture education: a sequential e-Delphi and feasibility study'
+  summary_en: The team drew up candidate items, refined them through two rounds of online expert consultation and piloted the assessment process on a small scale.
+paper-pmid-40308735:
+  name_en: 'Integrating Medical and Traditional Acupuncture Education in the United States: Enhancing Patient Care Through Combined Expertise'
+  summary_en: The review compares US medical acupuncture programs for physicians with traditional acupuncture education, including entry background and practical training.
+paper-pmid-41466761:
+  name_en: 'Impact of Holism Based Blended Learning Model on Medical Immunology Among Traditional Chinese Medicine Students: A Comparative Survey Study'
+  summary_en: This study compares learning outcomes in an immunology course that uses holistic concepts to organize material for TCM students.
+paper-pmid-32778088:
+  name_en: 'Effectiveness of blending E-learning with field trip on Chinese herbal medicine education: quasi-experimental study'
+  summary_en: A quasi-experiment with 49 second-year Chinese medicine students in Hong Kong examined a Moodle module used alongside a field trip.
+paper-pmid-33274038:
+  name_en: Personalized Body Constitution Inquiry Based on Machine Learning
+  summary_en: The study ranks constitution questionnaire items using tongue coating features. The authors report 68.3% fewer questions and 80.3% less answering time than with the full questionnaire.
+ds-ptb-cmexam:
+  name_en: CMExam test file from HaimingW
+  summary_en: The card lists 6,405 test rows with questions, five options, answers, explanations and a source index.
+ds-cmexam-medllm-train:
+  name_en: CMExam prompt training file from feinianyu
+  summary_en: The card describes 58,062 training records with separate prompt, reward reference and extra information fields.
+ds-cmexam-fzkuji:
+  name_en: CMExam unofficial preprocessing by fzkuji
+  summary_en: The publisher describes an unofficial conversion. The listing contains train, validation and test files plus two notebooks for loading and preprocessing.
+hf-zhongjing-acp:
+  name_en: Zhongjing-ACP role-specific LoRA weights
+  summary_en: This advance care planning project lists three rank-32 LoRA sets for an assistant, vignette generation and evaluation, all referencing Zhongjing-LLaMA-base.
+hf-shanghanlun-llama31:
+  name_en: ShangHanLun Llama 3.1 fine-tuning and two GGUF files
+  summary_en: One release lists a rank-16 LoRA file and F16 and Q4_K_M GGUF files. The configuration points to a four-bit Llama 3.1 8B Instruct base.

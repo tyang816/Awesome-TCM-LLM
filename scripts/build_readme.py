@@ -1388,9 +1388,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         path = "data/research/2026-12-28-clinical-exams.md" + ("" if zh else "#english")
         rubric = index["paper-pmid-35337317"]["links"]["DOI"]
         code = index["ds-kampobench"]["links"]["评测代码"]
+        training_link = ""
+        if {"paper-pmid-40169164", "ds-ptb-cmexam", "hf-zhongjing-acp"} <= index.keys():
+            teaching = "data/research/2026-12-28-clinical-training.md" + ("" if zh else "#english")
+            training_link = f" · [{t('怎样读懂评测分数', 'Interpret scores')}]({teaching})"
         lines.append(f"| {t('评测多轮问诊', 'Evaluate clinical interviews')} | "
                      f"[KampoBench]({code}) · [{t('临床技能考试', 'Kampo OSCE')}]({rubric}) | "
-                     f"[{t('脚本、评分表与题库权限', 'Scripts, rubrics and access')}]({path}) |")
+                     f"[{t('脚本、评分表与题库权限', 'Scripts, rubrics and access')}]({path}){training_link} |")
     if {"patent-cn102509318a", "patent-cn117708338a"} <= index.keys():
         path = "data/research/2026-12-28-exam-signals.md" + ("" if zh else "#english")
         chart = index["patent-cn102509318a"]["links"]["专利"]

@@ -3044,6 +3044,7 @@ items:
   - chen2021-herbal-group-hann
   - hist-2010-text-mining-for-traditional-
   - paper-pmid-40997298
+  - paper-pmid-38101119
 - id: tcm-mlkg-rag
   name: TCM MLKG-RAG
   year: 2024
@@ -5215,6 +5216,8 @@ items:
   - paper-pmid-32147085
   - surv-pmid-38035021
   - paper-pmid-30376987
+  - paper-pmid-35966837
+  - paper-pmid-35178107
 - id: surv-gu2013
   name: 'Gu & Chen 2013: 生物信息学遇见中医'
   year: 2013
@@ -5307,6 +5310,7 @@ items:
   - paper-pmid-23366061
   - paper-pmid-15992224
   - paper-pmid-41649195
+  - paper-pmid-35178107
 - id: ds-cpm
   name: CPM中成药数据集
   type: dataset
@@ -5664,12 +5668,13 @@ items:
     代码: https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-PA
     固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-PA
     版本记录: https://api.figshare.com/v2/articles/29651261/versions
+    版本说明: https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/readme_zh.md
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   source_revision: 10.6084/m9.figshare.29651261.v3
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   declared_licenses:
   - cc-by-4.0
   version: v3
@@ -5677,6 +5682,8 @@ items:
   related_ids:
   - ds-tcmeval-cpe
   - paper-pmid-41436487
+  - paper-pmid-26910512
+  - ds-tcmeval-sdt
   doi: 10.6084/m9.figshare.29651261.v3
   concept_doi: 10.6084/m9.figshare.29651261
   release_history:
@@ -5719,7 +5726,7 @@ items:
   access_checked_at: '2026-12-28'
 - id: ds-mtcmb
   name: MTCMB
-  summary_zh: 中医多任务评测基准，12 个数据集、7,100 个样本，覆盖知识、推理、方剂与安全任务（Scientific Data 2026）。
+  summary_zh: MTCMB 将知识、推理、方剂和安全等任务分为 12 个子集，共 7,100 条样本。项目说明给出 JSONL 数据存档，比较结果时要保留各子集的计分方式。
   section: 评测基准
   title_zh: MTCMB 中医多任务评测基准（知识/推理/安全）
   tags:
@@ -5729,16 +5736,20 @@ items:
     论文: https://arxiv.org/abs/2506.01252
     正式发表: https://doi.org/10.1038/s41597-026-07967-w
     数据存档: https://zenodo.org/records/20465629
+    版本说明: https://github.com/Wayyuanyuan/MTCMB/blob/faffd813c67fe012cef74277a23270d5dd6db9b8/ReadMe_cn.md
   type: dataset
   year: 2026
   venue: Scientific Data
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   source_revision: 10.5281/zenodo.20465629
   license_note: Zenodo deposit lists CC BY 4.0. Check the original source materials separately.
   access: check-provider
   related_ids:
   - mtcmb
+  - ds-tcmbench
+  - ds-tcm-clinical-reason
+  access_checked_at: '2026-12-28'
 - id: ds-tcm-3c
   name: TCM-3CEval
   section: 评测基准
@@ -5986,6 +5997,8 @@ items:
   access_checked_at: '2026-12-28'
   related_ids:
   - shizhengpt
+  - ds-tcm-text-exams
+  - ds-tcmbench
 - id: ds-tcmbench
   name: TCMBench
   summary_zh: 包含三个层次、13 个子任务。项目页提供示例和评分代码，另列 BARTScore、BERTScore、SKScore 等指标所需资源。评分资源可查，完整题库的开放情况仍待核对。
@@ -5997,18 +6010,23 @@ items:
     数据集: https://github.com/ywjawmw/TCMBench
     论文: https://arxiv.org/abs/2406.01126
     评分模型: https://huggingface.co/WJing123/TCMBench_code
+    版本说明: https://github.com/ywjawmw/TCMBench/blob/c3168875e299627472085c58a6b312c041ba6494/README.md
   type: dataset
   year: 2024
   venue: arXiv
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: sample
   license_note: No data licence confirmed on the project page. Check original sources separately. No separate licence for the scoring files was confirmed.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   version: '2.0'
   repository_revision: c3168875e299627472085c58a6b312c041ba6494
   revision_url: https://github.com/ywjawmw/TCMBench/tree/c3168875e299627472085c58a6b312c041ba6494
   scorer_revision: 2d3745e63a405357dc6b59cc945cd2b9d34d6b16
+  related_ids:
+  - ds-mtcmb
+  - ds-tcm-vision
+  - ds-tcmeval-formula-example
 - id: ds-tcmeval-sdt
   name: TCMEval-SDT
   summary_zh: 300 个案例分四步评测。论文引用第四版，列出三份数据、两个脚本和一份说明。第五版增加两份结果文本，文件数从 6 变为 8。
@@ -6024,10 +6042,11 @@ items:
     早期版本 DOI: https://doi.org/10.6084/m9.figshare.27184596.v4
     固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-SDT
     版本记录: https://api.figshare.com/v2/articles/27184596/versions
+    版本说明: https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-SDT/readme.md
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   venue: Scientific Data
   orgs:
   - 中国医学科学院
@@ -6036,7 +6055,7 @@ items:
   - 中国中医科学院
   access: public-files
   license_note: DataCite lists CC BY 4.0 for the v5 deposit. Confirm source case permissions separately.
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   repository_revision: 40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
   revision_url: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
   declared_licenses:
@@ -6050,6 +6069,8 @@ items:
   related_ids:
   - ds-tcmeval-cpe
   - paper-pmid-40082443
+  - ds-tcmeval-pa
+  - ds-tcm-clinical-reason
   release_history:
   - version: v1
     doi: 10.6084/m9.figshare.27184596.v1
@@ -6116,15 +6137,18 @@ items:
   - general-medical
   links:
     数据集: https://github.com/jingnant/Medical-LLMs-Chinese-Exam
+    版本说明: https://github.com/jingnant/Medical-LLMs-Chinese-Exam/blob/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c/README.md
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: public-files
   license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: 363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c
   revision_url: https://github.com/jingnant/Medical-LLMs-Chinese-Exam/tree/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c
+  related_ids:
+  - ds-cmexam
 - id: ds-tcm-text-exams
   name: TCM-Text-Exams
   section: 考试数据集
@@ -6151,6 +6175,9 @@ items:
   access: public-files
   related_ids:
   - shizhengpt
+  - ds-tcmeval-cpe
+  - ds-tcm-vision
+  - ds-cmexam
   access_checked_at: '2026-12-28'
   reported_questions: 1088
 - id: ds-neijing-sft
@@ -8341,13 +8368,21 @@ items:
   links:
     论文: https://arxiv.org/abs/2306.03030
     代码: https://github.com/williamliujl/CMExam
+    版本说明: https://github.com/williamliujl/CMExam/blob/fadb22c89beb1b7115dc36460ba792eb96b7b972/README.md
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: public-files
   license_note: The project lists Apache-2.0 but separately limits the questions to academic and research use.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: fadb22c89beb1b7115dc36460ba792eb96b7b972
   revision_url: https://github.com/williamliujl/CMExam/tree/fadb22c89beb1b7115dc36460ba792eb96b7b972
+  related_ids:
+  - ds-ptb-cmexam
+  - ds-cmexam-medllm-train
+  - ds-cmexam-fzkuji
+  - ds-med-exam
+  - ds-tcm-text-exams
+  - ds-cblue
 - id: ds-huatuo-26m
   name: Huatuo-26M
   type: dataset
@@ -8551,13 +8586,16 @@ items:
   links:
     论文: https://aclanthology.org/2022.acl-long.544/
     代码: https://github.com/CBLUEbenchmark/CBLUE
+    版本说明: https://github.com/CBLUEbenchmark/CBLUE/blob/6a2c54f6a69265a33181c752a5350277149b8883/README.md
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: check-provider
   license_note: The repository lists Apache-2.0. It does not establish rights to all source data.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: 6a2c54f6a69265a33181c752a5350277149b8883
   revision_url: https://github.com/CBLUEbenchmark/CBLUE/tree/6a2c54f6a69265a33181c752a5350277149b8883
+  related_ids:
+  - ds-cmexam
 - id: ds-imcs21
   name: IMCS-21
   type: dataset
@@ -9118,6 +9156,7 @@ items:
   - surv-ren2025
   - tree-organized-qa
   - tcm-3ceval
+  - hf-zhongjing-acp
   hf_releases:
   - repo: Suprit/Zhongjing-LLaMA-base
     revision: 1b53d10b830b864d88032ae467016f8a1d7ba239
@@ -9585,6 +9624,7 @@ items:
   - paper-doi-96ffe1664de6
   - paper-doi-9cf1d8400a1b
   - paper-pmid-29502851
+  - paper-pmid-26495425
 - id: hist-2010-text-mining-for-traditional-
   links:
     DOI: https://doi.org/10.1016/j.jbi.2010.01.002
@@ -9630,6 +9670,8 @@ items:
   - paper-pmid-30670255
   - paper-pmid-30376987
   - paper-pmid-40997298
+  - paper-pmid-26495425
+  - paper-pmid-40481553
 - id: hist-2019-an-ontological-framework-for
   links:
     DOI: https://doi.org/10.1186/s12911-019-0760-9
@@ -9769,6 +9811,7 @@ items:
   - paper-doi-0df1657bfe6e
   - paper-doi-18757dd0301c
   - surv-pmid-38035021
+  - paper-pmid-33562368
 - id: hist-2014-pulse-waveform-classificatio
   links:
     DOI: https://doi.org/10.1155/2014/947254
@@ -9802,7 +9845,7 @@ items:
   venue: BioMed Research International
   orgs:
   - 上海中医药大学
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   year: 2017
   related_ids:
   - pulse-htn-ml
@@ -9817,6 +9860,7 @@ items:
   - paper-pmid-34996986
   - paper-pmid-34423031
   - paper-pmid-29181087
+  - paper-pmid-37766551
 - id: hist-2021-ensemble-learning-based-puls
   links:
     DOI: https://doi.org/10.2196/28039
@@ -9968,6 +10012,7 @@ items:
   - paper-pmid-24108717
   - paper-doi-251825f0de2d
   - paper-pmid-33540076
+  - paper-pmid-42370002
 - id: hist-2021-automatic-construction-of-ch
   links:
     DOI: https://doi.org/10.1109/tcyb.2019.2909925
@@ -10254,6 +10299,7 @@ items:
   - paper-pmid-39576697
   - surv-pmid-34590468
   - surv-pmid-38035021
+  - paper-pmid-39253696
 - id: hist-2019-etcm
   links:
     DOI: https://doi.org/10.1093/nar/gky987
@@ -11675,6 +11721,9 @@ items:
   source_file_count: 1
   related_ids:
   - paper-pmid-17272040
+  - paper-pmid-26101534
+  - paper-pmid-40151434
+  - ds-acukg
 - id: ds-gbt-15657
   name: GB/T 15657-2021
   type: dataset
@@ -12417,6 +12466,7 @@ items:
   - paper-doi-f831d1694236
   - paper-doi-264b9ae72ca2
   - paper-cfhr-tcm
+  - paper-pmid-36643583
 - id: kg-herb-fitee
   name: 知识引导的中医荐药（FITEE）
   type: resource
@@ -12472,6 +12522,7 @@ items:
   - sceikg
   - acubert
   - paper-cfhr-tcm
+  - paper-pmid-36643583
 - id: presrecrf
   name: PresRecRF
   type: resource
@@ -13916,12 +13967,15 @@ items:
     申请表: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/form
     许可: https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/LICENSE
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   related_ids:
   - tcm-clinical-reason
+  - ds-tcm-diagcommit
+  - ds-mtcmb
+  - ds-tcmeval-sdt
   access: public-files
   license_note: The dataset README declares CC BY-NC 4.0 for non-commercial research. Reference labels remain private. Verify consent and source rights separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   declared_licenses:
   - cc-by-nc-4.0
   source_revision: a9861606e41ccb03a1f2f485452016db9fec2253
@@ -13961,20 +14015,24 @@ items:
   title_zh: 针灸知识图谱
   orgs:
   - 中国中医科学院
-  summary_zh: 作者提供 RDF、JSON 目录、穴位词表和文献检索式。可以从指南、论文、临床试验等来源追溯图谱中的概念。未核实统一的数据复用许可。
+  summary_zh: AcuKG 将 1,839 个实体分成五类，其中有 361 个穴位和 404 个解剖位置。项目提供 RDF、JSON 目录和词表，适合追查图谱里的位置关系和来源。
   tags:
   - kg
   links:
     论文: https://doi.org/10.1093/jamia/ocaf179
     数据集: https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12844574/
+    版本说明: https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/blob/426865f4e4bfb4c00243ba61e918bd2690192027/README
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: public-files
   license_note: A public repository is listed in the paper. No repository-wide data licence was verified. Check the terms of each underlying source.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   related_ids:
   - acukg
+  - paper-pmid-43034772
+  - ds-acu361
+  - ds-vietmedkg
   repository_revision: 426865f4e4bfb4c00243ba61e918bd2690192027
   revision_url: https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture/tree/426865f4e4bfb4c00243ba61e918bd2690192027
 - id: pat-cn117493579
@@ -16315,6 +16373,7 @@ items:
   - development-llm-based-cpx
   - gen-syndi
   - paper-pmid-39253696
+  - paper-pmid-38100393
 - id: tcmkg-qa
   name: 'TCMKG: Knowledge-Grounded question answering in Traditional Chinese Medicine via dynamic prompt evolution framework'
   type: resource
@@ -16452,7 +16511,7 @@ items:
     版本目录: https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c
     第 6 版清单: https://datadryad.org/api/v2/versions/355967/files
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   source_revision: 10.5061/dryad.zs7h44jkz
   access: check-provider
   access_checked_at: '2026-12-27'
@@ -16462,6 +16521,8 @@ items:
   doi: 10.5061/dryad.zs7h44jkz
   related_ids:
   - paper-pmid-40234485
+  - paper-pmid-43200434
+  - ds-dchchang-acupoint
   version: '6'
   source_file_count: 2
   repository_revision: aa32b7043e22baa89b080b5e15d2834c080c616c
@@ -16802,16 +16863,18 @@ items:
     数据集: https://github.com/HySonLab/VietMedKG
     正式发表: https://doi.org/10.1145/3744740
     预印本: https://doi.org/10.1101/2024.08.07.606195
+    版本说明: https://github.com/HySonLab/VietMedKG/blob/9fbbd52d2fa22f556f0c8b3a5cc2720b8445812e/README.md
   status: published
   verified_at: '2026-12-28'
   access: public-files
   license_note: Project README declares MIT. Check source graph and underlying references separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: 9fbbd52d2fa22f556f0c8b3a5cc2720b8445812e
   revision_url: https://github.com/HySonLab/VietMedKG/tree/9fbbd52d2fa22f556f0c8b3a5cc2720b8445812e
   related_ids:
   - paper-vietmedkg-2025
   - tool-safekg
+  - ds-acukg
 - id: cotke-tcm
   name: A TCM Syndrome Differentiation Thinking Method Based on Chain of Thought and Knowledge Retrieval Augmentation
   type: resource
@@ -17971,10 +18034,11 @@ items:
   links:
     DOI: https://doi.org/10.1155/2015/895749
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-34861617
   - pulse-gamma-index
+  - paper-pmid-35178107
 - id: pulse-dcnn-wrist
   name: 深度卷积网络分析腕部脉波
   type: resource
@@ -18466,9 +18530,11 @@ items:
     DOI: https://doi.org/10.1016/j.compbiomed.2023.107075
     更正: https://doi.org/10.1016/j.compbiomed.2026.112150
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   doi: 10.1016/j.compbiomed.2023.107075
   license_note: Bibliographic links only. Check Elsevier terms separately for each publication.
+  related_ids:
+  - hf-shanghanlun-llama31
 - id: face-rx-conv
   name: 由多尺度面容生成中药处方
   type: resource
@@ -18546,7 +18612,7 @@ items:
     arXiv: https://arxiv.org/abs/1402.6649
     PubMed: https://pubmed.ncbi.nlm.nih.gov/17709064/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   arxiv_url: https://arxiv.org/abs/1402.6649
   arxiv_submitted: '2014-02-21'
   year_basis: 按期刊网络首发年列出，另记卷期和 arXiv 上传日。
@@ -18575,6 +18641,7 @@ items:
   - paper-pmid-25608317
   - paper-pmid-23366061
   - paper-doi-757ab52e667b
+  - paper-pmid-33562368
 - id: tcm-ocular-moe
   name: 白睛异常分割（HD-DinoMoE）
   type: resource
@@ -20139,7 +20206,7 @@ items:
     DOI: https://doi.org/10.5281/zenodo.4431679
     数据: https://zenodo.org/records/4431679
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   source_revision: 10.5281/zenodo.4431679
   access: public-files
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
@@ -20148,6 +20215,9 @@ items:
   - cc-by-4.0
   version: '1.0'
   listed_files: 3
+  related_ids:
+  - paper-pmid-42777236
+  - paper-pmid-33274038
 - id: who-tcm-terms-2022
   name: WHO 中医药国际标准术语
   type: resource
@@ -20575,6 +20645,7 @@ items:
   - paper-pmid-41166218
   - paper-pmid-29181087
   - surv-doi-e24ad41d89fd
+  - paper-pmid-33274038
 - id: face-control-transformer
   name: 可控 Transformer 面诊
   type: resource
@@ -20654,6 +20725,7 @@ items:
   - paper-pmid-28285616
   - paper-pmid-31331566
   - paper-pmid-35598353
+  - paper-pmid-26495425
 - id: t2dm-inquiry-lsm
   name: 上海 2 型糖尿病问诊证候识别
   type: resource
@@ -20721,13 +20793,14 @@ items:
   links:
     DOI: https://doi.org/10.3389/fphar.2020.00670
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - surv-pmid-34931589
   - surv-pmid-38715181
   - paper-pmid-22101128
   - paper-pmid-39897574
   - paper-pmid-35384854
+  - paper-pmid-35966837
 - id: ggn-tcm-risk
   name: 肺磨玻璃结节的中医症状风险模型
   type: resource
@@ -20916,13 +20989,17 @@ items:
     数据集: https://github.com/Ethan-ai637/TCM-DiagCommit/tree/main/data
     任务许可: https://github.com/Ethan-ai637/TCM-DiagCommit/blob/5dfea9a6fd5ec826e4ab391548fac88e81a5be46/LICENSE-DATA.md
     源数据说明: https://github.com/Borororo/ZY-BERT
+    版本说明: https://github.com/Ethan-ai637/TCM-DiagCommit/blob/5dfea9a6fd5ec826e4ab391548fac88e81a5be46/README.md
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: public-files
   license_note: Authors label derived tasks CC BY 4.0 and code MIT. The source TCM-SD separately declares CC BY-NC-SA 4.0. Resolve the scope before reuse.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-28'
   repository_revision: 5dfea9a6fd5ec826e4ab391548fac88e81a5be46
   revision_url: https://github.com/Ethan-ai637/TCM-DiagCommit/tree/5dfea9a6fd5ec826e4ab391548fac88e81a5be46
+  related_ids:
+  - paper-pmid-26495425
+  - ds-tcm-clinical-reason
 - id: acumodel-acuagent
   name: AcuModel / AcuAgent
   type: resource
@@ -30289,6 +30366,7 @@ items:
   - paper-pmid-42180691
   - paper-pmid-24108717
   - paper-pmid-42839990
+  - paper-pmid-42755638
 - id: li2025-acugraph-protocol
   name: Li 等：计算机与手法选穴辅助膝骨关节炎物理治疗的随机对照试验方案
   type: resource
@@ -32596,7 +32674,9 @@ items:
     PDF: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1633416/pdf
     DOI: https://doi.org/10.3389/fmed.2025.1633416
   status: published
-  verified_at: '2026-11-21'
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-43200434
 - id: course-njutcm-pediatric-tuina
   name: 南京中医药大学《小儿推拿学》中国大学MOOC课程（吴云川等）
   type: resource
@@ -41647,6 +41727,7 @@ items:
   - paper-pmid-25865681
   - paper-pmid-30670255
   - surv-pmid-38035021
+  - paper-pmid-26495425
 - id: paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777
   name: The New Face of Traditional Chinese Medicine
   type: resource
@@ -41738,7 +41819,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3689083/
     PDF: https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   date: 2013.06.13
   doi: 10.1186/1472-6882-13-132
   venue: BMC Complementary and Alternative Medicine
@@ -41757,6 +41838,7 @@ items:
   - paper-pmid-35356545
   - paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777
   - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
+  - paper-pmid-26101534
 - id: surv-traditional-chinese-medicine-in-covid-19-2021-f067988c
   name: Traditional Chinese medicine in COVID-19
   type: survey
@@ -42142,6 +42224,7 @@ items:
   - paper-pmid-23684721
   - paper-pmid-28740539
   - paper-pmid-24066007
+  - paper-pmid-26910512
 - id: surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828
   name: Traditional Chinese Medicine and Immune Regulation
   type: survey
@@ -45584,6 +45667,7 @@ items:
   - paper-doi-61d4b477cae8
   - paper-doi-670f0529da83
   - paper-doi-dd8a818d1f50
+  - paper-pmid-33562368
 - id: paper-pmid-15490827
   name: Computerized tongue diagnosis based on Bayesian networks
   title_zh: 用贝叶斯网络研究计算机舌诊
@@ -51338,6 +51422,7 @@ items:
   - paper-pmid-36805220
   - paper-pmid-19157779
   - paper-doi-dd8a818d1f50
+  - paper-pmid-42370002
 - id: paper-pmid-39163187
   name: 'HPA-UNet: A Hybrid Post-Processing Attention U-Net for Tongue Segmentation'
   title_zh: HPA-UNet 如何细化舌体边缘
@@ -51543,7 +51628,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/38550262
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10976494/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Europe PMC lists CC BY-NC for the article. Image, data and software terms must be checked separately.
   pmid: '38550262'
   paper_title: 'RTC_TongueNet: An improved tongue image segmentation model based on DeepLabV3'
@@ -51575,6 +51660,7 @@ items:
   - paper-pmid-37035725
   - paper-pmid-42415771
   - paper-pmid-41883546
+  - paper-pmid-42370002
 - id: surv-pmid-37559828
   name: A survey of artificial intelligence in tongue image for disease diagnosis and syndrome differentiation
   title_zh: 从校色到辨证的舌像 AI 方法综述
@@ -51593,7 +51679,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/37559828
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10408356/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and code terms separately.
   pmid: '37559828'
   paper_title: A survey of artificial intelligence in tongue image for disease diagnosis and syndrome differentiation
@@ -51665,6 +51751,7 @@ items:
   - paper-doi-f5a373e11a66
   - paper-doi-b382d8035a1a
   - paper-pmid-36805220
+  - paper-pmid-42370002
 - id: paper-pmid-36993786
   name: Objective evaluation of tongue diagnosis ability using a tongue diagnosis e-learning/e-assessment system based on a standardized tongue image database
   title_zh: 日本汉方舌诊教学中的颜色判断测试
@@ -51737,6 +51824,7 @@ items:
   - paper-pmid-19552599
   - paper-doi-7aad7c71cd3b
   - paper-doi-37002fb1c2ca
+  - paper-pmid-42370002
 - id: paper-pmid-36292140
   name: An Intelligent Tongue Diagnosis System via Deep Learning on the Android Platform
   title_zh: 在安卓设备上识别舌体与提取特征
@@ -51836,6 +51924,7 @@ items:
   - paper-pmid-32310809
   - paper-pmid-42415771
   - paper-doi-670f0529da83
+  - paper-pmid-42370002
 - id: paper-pmid-36570335
   name: Tongue Image Texture Classification Based on Image Inpainting and Convolutional Neural Network
   title_zh: 图像修复怎样影响舌质老嫩分类
@@ -52153,6 +52242,7 @@ items:
   - paper-pmid-39065853
   - paper-pmid-24108717
   - paper-doi-767afb231d84
+  - paper-pmid-42370002
 - id: paper-pmid-27088124
   name: Pulse Diagnosis Signals Analysis of Fatty Liver Disease and Cirrhosis Patients by Using Machine Learning
   title_zh: 用机器学习比较不同人群的脉搏波形
@@ -53179,6 +53269,7 @@ items:
   - paper-pmid-43019077
   - paper-pmid-31502983
   - paper-doi-652b65b810fe
+  - paper-pmid-43200434
 - id: paper-pmid-34190449
   name: Development and application of computer vision-based acupuncture manipulation classification system
   title_zh: 用视频时序特征研究动作识别
@@ -53270,6 +53361,7 @@ items:
   - paper-pmid-41070078
   - acubert
   - paper-pmid-39253696
+  - paper-pmid-35966837
 - id: pat-kr100889014b1
   name: 图分割提取舌体轮廓
   type: patent
@@ -55485,6 +55577,7 @@ items:
   - gen-syndi
   - paper-pmid-39253696
   - surv-pmid-39944111
+  - km-cpx-pilot
   correction_doi: 10.1371/journal.pdig.0001000
   correction_date: '2025-09-03'
   first_publication_date: '2023-12-15'
@@ -59837,6 +59930,7 @@ items:
   - paper-doi-f5a373e11a66
   - paper-pmid-38372910
   - paper-jimw-2007-0118
+  - paper-pmid-42370002
 - id: paper-pmid-36752014
   name: '[Discussion on Technical Evaluation of Tongue Diagnosis Equipment of Traditional Chinese Medicine]'
   title_zh: 舌诊设备技术评价应核对哪些信息
@@ -59886,7 +59980,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9028628/
     Europe PMC: https://europepmc.org/article/MED/35124604
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Europe PMC lists CC BY-NC for this article. Check data and code terms separately.
   pmid: '35124604'
   paper_title: Classification of fissured tongue images using deep neural networks
@@ -59918,6 +60012,7 @@ items:
   - paper-doi-b382d8035a1a
   - paper-pmid-24108717
   - paper-doi-0755cf1119cd
+  - paper-pmid-42370002
 - id: paper-pmid-33326391
   name: Graph Based Multichannel Feature Fusion for Wrist Pulse Diagnosis
   title_zh: 用图卷积融合多通道腕脉信号
@@ -62766,7 +62861,7 @@ items:
     DOI: https://doi.org/10.1007/978-981-10-5717-5_5
     Europe PMC: https://europepmc.org/article/MED/28916930
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   pmid: '28916930'
   paper_title: Tongue Image Analysis and Its Mobile App Development for Health Diagnosis
@@ -62794,6 +62889,7 @@ items:
   - paper-pmid-37125807
   - paper-tongue-bhatnagar-2024
   - paper-pmid-16092327
+  - paper-pmid-34881423
 - id: survey-pmid-30949431
   name: Advances in automated tongue diagnosis techniques
   title_zh: 自动舌诊的主要图像处理环节
@@ -62866,6 +62962,7 @@ items:
   - paper-pmid-25505903
   - paper-doi-dd8a818d1f50
   - paper-doi-767afb231d84
+  - paper-pmid-42370002
 - id: paper-pmid-28137520
   name: The correlation between pulse diagnosis and constitution identification in traditional Chinese medicine
   title_zh: 脉搏波指标与体质分组研究及勘误
@@ -63054,7 +63151,7 @@ items:
     同行评论: https://doi.org/10.1097/jcma.0000000000000154
     Europe PMC: https://europepmc.org/article/MED/30839409
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   related_publication_type: Comment in
   pmid: '30839409'
@@ -63076,6 +63173,7 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - paper-pmid-35062849
+  - paper-pmid-35178107
 - id: paper-pmid-22924055
   name: The Study on the Agreement between Automatic Tongue Diagnosis System and Traditional Chinese Medicine Practitioners
   title_zh: 自动舌诊系统与医师判读的一致性
@@ -63221,6 +63319,7 @@ items:
   - paper-pmid-24868237
   - paper-pmid-39789284
   - paper-pmid-33540076
+  - paper-pmid-33562368
 - id: paper-pmid-24146488
   name: Three-dimensional motion of the radial artery and the spatiality, rhythmicity, formability and intensity of TCM pulse diagnosis
   title_zh: 脉诊研究中的桡动脉三维运动
@@ -63270,7 +63369,7 @@ items:
     DOI: https://doi.org/10.1007/s11655-015-2135-0
     Europe PMC: https://europepmc.org/article/MED/25967605
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   pmid: '25967605'
   paper_title: Education of Chinese medicine tongue diagnosis by automatic tongue diagnosis system
@@ -63292,6 +63391,7 @@ items:
   - tcm-tongue-icl
   - paper-pmid-21509670
   - paper-pmid-15992224
+  - paper-pmid-33562368
 - id: paper-pmid-24507094
   name: Computerized tongue image segmentation via the double geo-vector flow
   title_zh: 分区提取舌体轮廓
@@ -63443,7 +63543,7 @@ items:
     DOI: https://doi.org/10.1159/000365019
     Europe PMC: https://europepmc.org/article/MED/25060159
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   pmid: '25060159'
   paper_title: Introducing a computer-assisted, digital tongue-imaging device for standardization of traditional tongue diagnosis
@@ -63465,6 +63565,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   first_publication_date: '2014-06-13'
+  related_ids:
+  - paper-pmid-33562368
 - id: paper-pmid-29480863
   name: 'Tongue diagnosis indices for upper gastrointestinal disorders: Protocol for a cross-sectional, case-controlled observational study'
   title_zh: 研究方案 · 上消化道疾病的自动舌象分析
@@ -63701,6 +63803,7 @@ items:
   related_ids:
   - paper-doi-2d72c9278506
   - paper-pmid-30670255
+  - paper-pmid-33562368
 - id: paper-pmid-23662140
   name: A Study of Tongue and Pulse Diagnosis in Traditional Korean Medicine for Stroke Patients Based on Quantification Theory Type II
   title_zh: 韩医卒中研究怎样联合分析舌象和脉象
@@ -63782,6 +63885,7 @@ items:
   - paper-pmid-28113961
   - paper-pmid-25522334
   - paper-pmid-35598353
+  - paper-pmid-33562368
 - id: paper-pmid-24159343
   name: Availability of tongue diagnosis system for assessing tongue coating thickness in patients with functional dyspepsia
   title_zh: 研究方案 · 重复测量舌苔厚度
@@ -63850,7 +63954,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5481686/
     Europe PMC: https://europepmc.org/article/MED/28664042
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   pmid: '28664042'
   paper_title: Review on the current trends in tongue diagnosis systems
@@ -63881,6 +63985,7 @@ items:
   - paper-pmid-24159343
   - paper-pmid-24868237
   - paper-tongue-litesam
+  - paper-pmid-33562368
 - id: survey-pmid-27314975
   name: 'Reliability of Manual Pulse Diagnosis Methods in Traditional East Asian Medicine: A Systematic Narrative Literature Review'
   title_zh: 人工脉诊的重复性有多高
@@ -63898,7 +64003,7 @@ items:
     DOI: https://doi.org/10.1089/acm.2016.0056
     Europe PMC: https://europepmc.org/article/MED/27314975
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   pmid: '27314975'
   paper_title: 'Reliability of Manual Pulse Diagnosis Methods in Traditional East Asian Medicine: A Systematic Narrative Literature Review'
@@ -63920,6 +64025,7 @@ items:
   - paper-pmid-38867942
   - surv-pmid-35203039
   - paper-pmid-36772488
+  - paper-pmid-33562368
 - id: survey-pmid-15339625
   name: 'Researches into the modernization of tongue diagnosis: in retrospect and prospect'
   title_zh: 舌诊现代化研究的早期回顾
@@ -63972,7 +64078,7 @@ items:
     DOI: https://doi.org/10.1109/iembs.2005.1615586
     Europe PMC: https://europepmc.org/article/MED/17281356
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Original catalogue description and bibliographic links. Check publication and data terms separately.
   pmid: '17281356'
   paper_title: Tongue area extraction in tongue diagnosis of traditional chinese medicine
@@ -63993,6 +64099,7 @@ items:
   - paper-pmid-42137180
   - paper-pmid-40012785
   - paper-pmid-40601462
+  - paper-pmid-33562368
 - id: paper-pmid-15383248
   name: Analysis of studies on pattern recognition of tongue image in traditional Chinese medicine by computer technology
   title_zh: 舌象模式识别中的质量控制与分割
@@ -66899,15 +67006,16 @@ items:
   venue: Figshare
   year: 2025
   summary_zh: 项目说明列出 2023 年中医综合考研真题 165 道。第四版含中英文工作簿和测试笔记本。双语表对应同一项考试，统计样本前先按题号比对。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   links:
     版本 DOI: https://doi.org/10.6084/m9.figshare.28682180.v4
     代码: https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-CPE
     固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-CPE
     版本记录: https://api.figshare.com/v2/articles/28682180/versions
+    版本说明: https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-CPE/readme.md
   access: public-files
   license_note: DataCite lists CC BY 4.0 for the deposit. Original examination questions may have separate terms.
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   doi: 10.6084/m9.figshare.28682180.v4
   concept_doi: 10.6084/m9.figshare.28682180
   version: v4
@@ -66920,6 +67028,7 @@ items:
   - ds-tcmeval-sdt
   - ds-tcmeval-pa
   - ds-tcmeval-formula-example
+  - ds-tcm-text-exams
   release_history:
   - version: v1
     doi: 10.6084/m9.figshare.28682180.v1
@@ -66949,20 +67058,23 @@ items:
   venue: GitHub
   year: 2024
   summary_zh: 作者描述的完整任务涉及 2,442 条记录。当前项目目录只核到示例工作簿和说明，不能把 2,442 条当作已发布文件中的样本量。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   links:
     数据集: https://github.com/zhuyan166/TCMEval/tree/main/evaluation/TCMEval-Formula
     固定版本: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-Formula
     论文: https://doi.org/10.1109/BIBM58861.2023.10385776
+    版本说明: https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-Formula/readme.md
   access: sample
   license_note: Only the example listing was verified. No blanket licence for the full collection was established.
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
   repository_revision: 40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef
   revision_url: https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-Formula
   year_basis: 项目说明标注的示例发布年
   related_ids:
   - ds-tcmeval-cpe
   - tcm-formula-llm-clf
+  - paper-pmid-40169164
+  - ds-tcmbench
 - id: ds-psui-acupoint-selection
   type: dataset
   status: published
@@ -78381,6 +78493,7 @@ items:
   - paper-pmid-32952598
   - paper-pmid-29583014
   - paper-pmid-34394900
+  - paper-pmid-27087820
 - id: paper-pmid-26539224
   status: published
   summary_zh: 研究从《针灸经验方》整理穴位与病位的文字关联，再用空间图展示分布。该书与《东医宝鉴》要分开检索。
@@ -78689,6 +78802,7 @@ items:
   - surv-gu2013
   - paper-pmid-25797918
   - paper-pmid-41070078
+  - paper-pmid-35966837
 - id: paper-pmid-32147085
   status: published
   summary_zh: 研究收集六家汉方门诊的 153 项输入。把虚实和寒热交叉成四组，平衡抽样后用随机森林比较重要特征。
@@ -78776,6 +78890,9 @@ items:
   - paper-pmid-26539224
   - paper-pmid-29651775
   - paper-pmid-41070078
+  - paper-pmid-35966837
+  - paper-pmid-43034772
+  - paper-pmid-42099340
 - id: paper-pmid-32742921
   status: published
   summary_zh: 研究先从《东医宝鉴》中找出与 26 个词相关的 626 种药材，再用词频权重比较其中 52 种。
@@ -78854,6 +78971,7 @@ items:
   - paper-pmid-26539224
   - paper-pmid-32567332
   - acubert
+  - paper-pmid-35966837
 - id: paper-pmid-34064891
   status: published
   summary_zh: 作者比较《东医宝鉴》等三部医书在 14 类疾病上的选穴差异。整理训练集时要保留每条记录的书名。
@@ -78901,10 +79019,11 @@ items:
   - surv-pmid-38052086
   - paper-pmid-39253696
   - paper-pmid-25945109
+  - paper-pmid-43200434
 - id: paper-pmid-35024336
   status: published
   summary_zh: 作者从 30 类疾病的 421 项随机试验统计 60 个五输穴的使用频率，再通过多维尺度分析和聚类比较选穴模式。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   name: Characteristics of five-phase acupoints from data mining of randomized controlled clinical trials followed by multidimensional scaling
   title_zh: 临床试验中的五输穴如何聚类
   paper_title: Characteristics of five-phase acupoints from data mining of randomized controlled clinical trials followed by multidimensional scaling
@@ -78936,10 +79055,11 @@ items:
   pages: '100829'
   related_ids:
   - person-khu-chae-younbyoung
+  - paper-pmid-43034772
 - id: paper-pmid-35516161
   status: published
   summary_zh: 研究从《东医宝鉴》和 Cochrane 综述资料分别提取高频穴位，比较前十名和它们在网络中的位置。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   name: 'Diachronic analysis of major acupoints used in ancient and current acupuncture treatments: Changes in main acupoints over time'
   title_zh: 古籍和现代综述最常见的穴位一样吗
   paper_title: 'Diachronic analysis of major acupoints used in ancient and current acupuncture treatments: Changes in main acupoints over time'
@@ -78970,6 +79090,7 @@ items:
   related_ids:
   - person-khu-chae-younbyoung
   - ds-donguibogam-editions
+  - paper-pmid-43034772
 - id: paper-pmid-37559923
   status: published
   summary_zh: 作者比较功能性消化不良和肠易激综合征研究中的选穴组合，分别考察连接数、接近度、中介性和特征向量中心性。
@@ -79275,7 +79396,7 @@ items:
 - id: paper-pmid-40151438
   status: published
   summary_zh: 教师按准备、操作和反馈三个阶段使用观察量表。文章介绍现场反馈如何融入教学，AI 仅列为今后可探索的方向。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   name: Direct Observation of Procedural Skills as an Assessment Tool in Acupuncture Skills Training for International Students
   title_zh: 上海中医药大学如何现场评估留学生针灸操作？
   paper_title: Direct Observation of Procedural Skills as an Assessment Tool in Acupuncture Skills Training for International Students
@@ -79308,6 +79429,8 @@ items:
   volume: '37'
   issue: '1'
   pages: 73-79
+  related_ids:
+  - paper-pmid-43015755
 - id: paper-pmid-43041294
   status: published
   summary_zh: 研究用 25 通道触觉数据区分九种推拿动作，再选六种动作比较控制器。实体验证使用硅胶背部模型，结果只能说明所测条件下的力跟踪表现。
@@ -79506,6 +79629,7 @@ items:
   - person-pnu-baek-jin-ung
   - paper-pmid-29296561
   - paper-pmid-29583014
+  - paper-pmid-25861371
 - id: paper-pmid-26875630
   status: published
   summary_zh: 作者按医学主题词筛选文献，比较按主题检索与随机选取的结果。研究考察的是检索表现，文献相似不能直接支持临床替代。
@@ -82792,7 +82916,7 @@ items:
 - id: paper-pmid-41053877
   status: published
   summary_zh: 研究者整理已有数据库中的关联，结合网络结构和机器学习寻找值得后续验证的线索。论文附有 2 张图片、3 份文档和 5 份表格。附件按一项研究整理，不能用数量推算独立试验数。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1186/s13020-025-01209-8
   type: resource
   name: 'Potential mechanisms of acupuncture treatment for rheumatoid arthritis: a study based on network topology and machine learning'
@@ -82876,6 +83000,8 @@ items:
     doi: 10.6084/m9.figshare.30292164.v1
     filename: 13020_2025_1209_MOESM10_ESM.xlsx
   collection_doi: 10.6084/m9.figshare.c.8074113.v1
+  related_ids:
+  - paper-pmid-41868293
 - id: ds-sm-tongue-original512
   status: published
   summary_zh: 发布者称收录 2,155 张 512 × 512 舌照，配专家勾画的舌体边界和叠加图。另附 20 个 Memory-SAM 检索示例及压缩包校验文件。复用前需核对受试者授权与数据划分。
@@ -83818,6 +83944,7 @@ items:
   - paper-tm-mc-2024
   - surv-zhang2021
   - tcm-gpt
+  - hist-2014-tcmsp
 - id: patent-kr100904084b1
   status: published
   summary_zh: 先把舌照从 RGB 转到 HSV 空间，再按同一张图的色相分布划分舌苔区域。可对照申请公开文本与授权公告，查阅图像处理步骤。
@@ -85622,6 +85749,7 @@ items:
   - surv-pmid-38035021
   - surv-pmid-41260788
   - paper-doi-bd41dea0e38d
+  - paper-pmid-40169164
 - id: paper-pmid-41947916
   status: published
   summary_zh: 团队分析两家医院的住院记录，研究不同患者群体中的处方组合与临床指标。观察到的差异可用来提出后续问题，疗效仍需专门研究。
@@ -91149,7 +91277,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/40606562
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12209108/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access_checked_at: '2026-12-27'
   title_zh: TonguExpert 如何提取细粒度舌象特征
   doi: 10.1007/s43657-024-00210-9
@@ -91196,6 +91324,7 @@ items:
   - paper-doi-b382d8035a1a
   - paper-pmid-24108717
   - ds-tonguexpert-phenotypes
+  - paper-pmid-42370002
 - id: paper-pmid-36677112
   name: A Framework to Predict Gastric Cancer Based on Tongue Features and Deep Learning
   type: resource
@@ -91457,13 +91586,16 @@ items:
     版本目录: https://github.com/dchchang/Acupoint/tree/b6c8da7b9808a19ccaff67cb86945f75c176bcb6
     许可: https://github.com/dchchang/Acupoint/blob/b6c8da7b9808a19ccaff67cb86945f75c176bcb6/LICENSE
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access_checked_at: '2026-12-27'
   access: sample-only
   section: 公开资料整理
   source_revision: b6c8da7b9808a19ccaff67cb86945f75c176bcb6
   license_note: The repository reserves copyright and prohibits commercial use without authorisation. Full collection by request.
   repository_revision: b6c8da7b9808a19ccaff67cb86945f75c176bcb6
+  related_ids:
+  - paper-pmid-25842737
+  - ds-acusim
 - id: ds-tongueset3
   name: TongueSet3 舌像分割标注
   type: dataset
@@ -91915,7 +92047,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/31813485/
     Europe PMC: https://europepmc.org/article/MED/31813485
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access_checked_at: '2026-12-27'
   title_zh: 怎样把常一起出现的中药分组
   doi: 10.1016/j.artmed.2019.101760
@@ -91940,6 +92072,7 @@ items:
   - paper-pmid-17804209
   - surv-li2025-multi-metabolite
   - kg-tcm-health-2017
+  - paper-pmid-35966837
 - id: paper-pmid-42239005
   name: 'Public perceptions and engagement with Traditional Chinese Medicine on Japanese social media (2010-2025): a text mining approach'
   type: resource
@@ -93054,6 +93187,7 @@ items:
   - paper-pmid-29181087
   - paper-pmid-35564995
   - paper-pmid-30376987
+  - paper-pmid-34881423
 - id: paper-mlec-qa-2021
   name: 'MLEC-QA: A Chinese Multi-Choice Biomedical Question Answering Dataset'
   type: resource
@@ -93816,6 +93950,7 @@ items:
   - paper-doi-d077160ed2c4
   - paper-doi-3a0a8e2aad9d
   - surv-pmid-38035021
+  - paper-pmid-34881423
 - id: surv-pmid-38715181
   name: Development and Application of Traditional Chinese Medicine Using AI Machine Learning and Deep Learning Strategies
   type: survey
@@ -94321,6 +94456,7 @@ items:
   - paper-doi-670f0529da83
   - paper-doi-dd8a818d1f50
   - paper-pmid-36741196
+  - paper-pmid-33562368
 - id: paper-pmid-28050555
   name: The Classification of Tongue Colors with Standardized Acquisition and ICC Profile Correction in Traditional Chinese Medicine
   type: resource
@@ -94596,7 +94732,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/21509670/
     Europe PMC: https://europepmc.org/article/MED/21509670
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1007/s11655-011-0702-6
   pmid: '21509670'
   paper_title: Objectified study on tongue images of patients with lung cancer of different syndromes
@@ -94634,6 +94770,7 @@ items:
   - paper-pmid-24108717
   - paper-pmid-29181087
   - paper-doi-19c890e646dc
+  - paper-pmid-33562368
 - id: paper-pmid-40182854
   name: 'Explainable machine learning model and nomogram for predicting the efficacy of Traditional Chinese Medicine in treating Long COVID: a retrospective study'
   type: resource
@@ -96440,7 +96577,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/26525056/
     Europe PMC: https://europepmc.org/article/MED/26525056
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1007/s10916-015-0387-z
   pmid: '26525056'
   paper_title: Color Correction Parameter Estimation on the Smartphone and Its Application to Automatic Tongue Diagnosis
@@ -96474,6 +96611,8 @@ items:
   - hist-2017-diagnostic-method-of-diabete
   - surv-pmid-41267018
   - paper-doi-0dd9a3fbad96
+  - paper-pmid-33562368
+  - paper-pmid-42370002
 - id: paper-pmid-17281824
   name: Computer aided tongue diagnosis system
   type: resource
@@ -97274,7 +97413,7 @@ items:
   links:
     DOI: https://doi.org/10.1109/bmei.2009.5304910
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   document_type: Conference paper
   doi: 10.1109/bmei.2009.5304910
   year: 2009
@@ -97297,6 +97436,7 @@ items:
   - paper-pmid-34891960
   - paper-pmid-38452007
   - paper-pmid-39789284
+  - paper-pmid-33562368
 - id: paper-tongue-shi-snake-2013
   name: 'C2G2FSnake: automatic tongue image segmentation utilizing prior knowledge'
   type: resource
@@ -99888,7 +100028,7 @@ items:
   year: 2025
   venue: NPJ Digit Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '9'
   issue: '1'
   article_number: '67'
@@ -99903,6 +100043,7 @@ items:
   - paper-pmid-39262664
   - paper-pmid-38051474
   - paper-tonguesam
+  - paper-pmid-42370002
 - id: paper-pmid-41502884
   type: resource
   name: Development of a cold-heat syndrome classification model for children with allergic rhinitis based on multimodal data
@@ -100838,6 +100979,7 @@ items:
   - paper-doi-bc0d141c2cd0
   - paper-pmid-40025207
   - paper-pmid-41022952
+  - paper-pmid-42370002
 - id: paper-pmid-34412836
   type: resource
   name: Fully-channel regional attention network for disease-location recognition with tongue images
@@ -101605,7 +101747,7 @@ items:
   year: 2024
   venue: Front Neurorobot
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '18'
   article_number: '1355857'
   date: 2024.02.01
@@ -101615,6 +101757,7 @@ items:
   status: published
   related_ids:
   - paper-pmid-39624458
+  - paper-pmid-43200434
 - id: paper-pmid-38730023
   type: resource
   name: A tree-based corpus annotated with Cyber-Syndrome, symptoms, and acupoints
@@ -110434,7 +110577,7 @@ items:
   year: 2022
   venue: Comput Biol Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '143'
   article_number: '105312'
   date: 2022.02.15
@@ -110461,6 +110604,7 @@ items:
   - paper-doi-85c4bbcb17e3
   - paper-doi-5bea08f89e8d
   - paper-doi-2d72c9278506
+  - paper-pmid-43200434
 - id: paper-pmid-35062849
   type: resource
   name: Application research of pulse signal physiology and pathology feature mining in the field of disease diagnosis
@@ -110726,7 +110870,7 @@ items:
   year: 2017
   venue: IEEE J Biomed Health Inform
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '21'
   issue: '4'
   pages: 978-985
@@ -110743,6 +110887,7 @@ items:
   - surv-zhang2021
   - paper-pmid-34861617
   - paper-doi-5bea08f89e8d
+  - paper-pmid-35178107
 - id: paper-pmid-27562483
   type: resource
   name: A Distinguishing Arterial Pulse Waves Approach by Using Image Processing and Feature Extraction Technique
@@ -110945,6 +111090,7 @@ items:
   - paper-doi-15c12b35586d
   - paper-doi-25865c2220bb
   - surv-doi-e24ad41d89fd
+  - paper-pmid-33562368
 - id: paper-pmid-23427391
   type: resource
   name: Recurrence quantification analysis on pulse morphological changes in patients with coronary heart disease
@@ -111207,6 +111353,7 @@ items:
   - lee2015-pulse-htn-pilot
   - pulse-ppw-pregnancy
   - surv-doi-e24ad41d89fd
+  - paper-pmid-33562368
 - id: paper-pmid-21224202
   type: resource
   name: Objective research of auscultation signals in Traditional Chinese Medicine based on wavelet packet energy and support vector machine
@@ -111324,6 +111471,7 @@ items:
   - tcm-bert-cnn-sd
   - paper-pmid-36873141
   - paper-pmid-32614604
+  - paper-pmid-33562368
 - id: paper-pmid-18059676
   type: resource
   name: Automated tongue segmentation in hyperspectral images for medicine
@@ -111915,10 +112063,11 @@ items:
   pages: 972-976
   document_type: Conference paper
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - paper-doi-757ab52e667b
   - pulse-smartphone-impedance
+  - paper-pmid-35178107
 - id: paper-doi-18757dd0301c
   type: resource
   name: Classification of Tongue Images Based on Doublet SVM
@@ -113937,7 +114086,7 @@ items:
   year: 2017
   venue: Comput Math Methods Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '2017'
   article_number: '9846707'
   date: 2017.10.18
@@ -113957,6 +114106,7 @@ items:
   - hist-2022-data-driven-based-four-exami
   - paper-pmid-41626222
   - paper-pmid-34756217
+  - paper-pmid-33274038
 - id: surv-pmid-19671406
   type: survey
   name: '[Determination methods for inspection of the complexion in traditional Chinese medicine: a review]'
@@ -114329,7 +114479,7 @@ items:
   year: 2023
   venue: Chin Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '18'
   issue: '1'
   article_number: '129'
@@ -114340,6 +114490,7 @@ items:
   status: published
   related_ids:
   - ds-tcmecq-c-wording
+  - paper-pmid-42777236
 - id: paper-pmid-31277641
   type: resource
   name: Research trends in Korean medicine based on temporal and network analysis
@@ -116097,6 +116248,7 @@ items:
   - paper-pmid-26256132
   - paper-pmid-39444101
   - paper-pmid-38783257
+  - paper-pmid-41860974
 - id: paper-pmid-41018870
   type: resource
   name: Status and Needs Analysis of Korean Medicine Doctors' Continuing Professional Development
@@ -117962,6 +118114,10 @@ items:
   - gam-tcm-cdss
   - paper-pmid-41488065
   - tcm-3ceval
+  - paper-pmid-42051738
+  - paper-pmid-41860974
+  - paper-pmid-40151436
+  - paper-pmid-41466761
 - id: paper-pmid-37766919
   type: resource
   name: 'From the West to the East: an evidence-based educational reform for modern medical students in traditional Chinese medicine learning'
@@ -118940,6 +119096,7 @@ items:
   - surv-tian2024
   - gam-tcm-cdss
   - pulse-htn-ml
+  - paper-pmid-34881423
 - id: surv-doi-c2a5a90060ca
   type: survey
   name: 'Progress in the application of AI in the standardization of traditional Chinese medicine: A review based on machine learning and deep learning'
@@ -120262,6 +120419,7 @@ items:
   - hist-2006-knowledge-discovery-in-tradi
   - paper-pmid-23684721
   - paper-pmid-28740539
+  - paper-pmid-35665295
 - id: paper-pmid-30037150
   type: resource
   name: Investigation on the Use of Traditional Chinese Medicine for Polycystic Ovary Syndrome in a Nationwide Prescription Database in Taiwan
@@ -122439,6 +122597,7 @@ items:
   - hist-2022-data-driven-based-four-exami
   - paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777
   - inquiry-chd-mll
+  - paper-pmid-33562368
 - id: paper-pmid-29492098
   type: resource
   name: Development of models for classification of action between heat-clearing herbs and blood-activating stasis-resolving herbs based on theory of traditional Chinese medicine
@@ -123313,6 +123472,7 @@ items:
   - paper-doi-460a677a4303
   - paper-pmid-31713089
   - paper-doi-bb47c5ba8761
+  - paper-pmid-42370002
 - id: paper-pmid-36081755
   type: resource
   name: TCM Constitution Analysis Method Based on Parallel FP-Growth Algorithm in Hadoop Framework
@@ -123952,6 +124112,8 @@ items:
   status: published
   related_ids:
   - presrecrf
+  - kdhr
+  - mgcn-jep
 - id: paper-doi-da01430d4651
   type: resource
   name: Text Mining for Clinical Chinese Herbal Medical Knowledge Discovery
@@ -124096,6 +124258,7 @@ items:
   - paper-pmid-35384854
   - paper-pmid-35639469
   - paper-doi-bb47c5ba8761
+  - tcm-bert
 - id: paper-doi-652b65b810fe
   type: resource
   name: Knowledge Discovery of Selection Rules for Acupuncture Points in Respiratory Diseases Therapy Based on Partial-Ordered Structure Diagrams
@@ -124168,6 +124331,7 @@ items:
   related_ids:
   - surv-wang2021-ai-ra
   - paper-pmid-33540076
+  - paper-pmid-34881423
 - id: paper-pmid-25505903
   type: resource
   name: A Comparative Study of Contemporary Color Tongue Image Extraction Methods Based on HSI
@@ -124917,6 +125081,7 @@ items:
   - paper-pmid-36825238
   - surv-zhang2021
   - paper-pmid-31713089
+  - shi2023-tongue-lung-cancer
 - id: paper-pmid-37766551
   type: resource
   name: Developing tongue coating status assessment using image recognition with deep learning
@@ -124959,6 +125124,7 @@ items:
   - paper-pmid-34242868
   - paper-pmid-28050555
   - paper-doi-460a677a4303
+  - hist-2017-diagnostic-method-of-diabete
 - id: paper-pmid-39176227
   type: resource
   name: 'Evaluating deep learning techniques for identifying tongue features in subthreshold depression: a prospective observational study'
@@ -125035,6 +125201,21 @@ items:
   status: published
   related_ids:
   - paper-doi-dd8a818d1f50
+  - paper-pmid-33757181
+  - surv-pmid-37559828
+  - paper-pmid-40606562
+  - paper-pmid-35124604
+  - hist-2020-artificial-intelligence-in-t
+  - paper-pmid-36993786
+  - paper-pmid-41419633
+  - surv-pmid-41267018
+  - survey-pmid-37724302
+  - survey-pmid-30949431
+  - paper-pmid-29307471
+  - paper-pmid-26525056
+  - paper-pmid-36203936
+  - paper-pmid-38550262
+  - paper-pmid-34996986
 - id: paper-pmid-40481553
   type: resource
   name: 'SinoMedminer: an R package and shiny application for mining and visualizing traditional Chinese medicine herbal formulas'
@@ -125085,6 +125266,7 @@ items:
   - paper-doi-da01430d4651
   - paper-pmid-39363315
   - paper-doi-0aa2dc5780c0
+  - hist-2010-text-mining-for-traditional-
 - id: paper-pmid-35665295
   type: resource
   name: Discovery of Traditional Chinese Medicine Prescription Patterns Containing Herbal Dosage Based on Multilevel Top-K Weighted Association Rules
@@ -125117,6 +125299,7 @@ items:
   status: published
   related_ids:
   - paper-doi-9cf1d8400a1b
+  - paper-pmid-26721214
 - id: paper-pmid-39363315
   type: resource
   name: Application of association rules and simulated annealing algorithms in optimizing traditional Chinese medicine placement schemes
@@ -125442,6 +125625,7 @@ items:
   status: published
   related_ids:
   - paper-pmid-35756940
+  - paper-pmid-41053877
 - id: paper-pmid-38645789
   type: resource
   name: An Apriori algorithm-based association rule analysis to identify acupoint combinations for treating uremic pruritus
@@ -127124,6 +127308,7 @@ items:
   - tcm-symptom-ner
   - ds-tcm-sd
   - paper-pmid-39451948
+  - paper-pmid-33274038
 - id: paper-pmid-18096374
   type: resource
   title_zh: 症状经常一起出现，能说明什么
@@ -130373,3 +130558,1512 @@ items:
   - patent-cn108042114a
   - person-zhang-wenqiang
   - person-li-fufeng
+- id: paper-pmid-35966837
+  type: resource
+  name: Deep autoencoder-powered pattern identification of sleep disturbance using multi-site cross-sectional survey data
+  title_zh: 睡眠问卷里的三类人是怎么分出来的？
+  summary_zh: 研究从韩国军人匿名问卷的 4,869 名答卷者中筛出 2,579 人，用神经网络压缩问卷信息后聚类，比较睡眠、饮食和胃肠表现。
+  tags:
+  - machine-learning
+  - research
+  links:
+    DOI: https://doi.org/10.3389/fmed.2022.950327
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35966837/
+    Europe PMC: https://europepmc.org/article/MED/35966837
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9374171/
+  doi: 10.3389/fmed.2022.950327
+  paper_title: Deep autoencoder-powered pattern identification of sleep disturbance using multi-site cross-sectional survey data
+  pmid: '35966837'
+  authors:
+  - Hyeonhoon Lee
+  - Yujin Choi
+  - Byunwoo Son
+  - Jinwoong Lim
+  - Seunghoon Lee
+  - Jung Won Kang
+  - Kun Hyung Kim
+  - Eun Jung Kim
+  - Changsop Yang
+  - Jae-Dong Lee
+  first_author: Hyeonhoon Lee
+  year: 2022
+  venue: Front Med (Lausanne)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '9'
+  article_number: '950327'
+  date: 2022.07.29
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-zhao2015
+  - paper-pmid-31614636
+  - paper-pmid-32962229
+  - paper-pmid-32567332
+  - paper-pmid-29651775
+  - breast-tcm-nn
+  - paper-pmid-31813485
+  - paper-pmid-33274038
+- id: paper-pmid-37377392
+  type: resource
+  name: Construction of a virtual reality platform for computer-aided navigation Lingnan bone setting technique
+  title_zh: 怎样把岭南正骨的动作记录下来供学生回看？
+  summary_zh: 研究把位置追踪器和能记录深度的相机结合起来，在虚拟环境里对照学员与专家的动作。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1080/21655979.2023.2184546
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37377392/
+    Europe PMC: https://europepmc.org/article/MED/37377392
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10308865/
+  doi: 10.1080/21655979.2023.2184546
+  paper_title: Construction of a virtual reality platform for computer-aided navigation Lingnan bone setting technique
+  pmid: '37377392'
+  authors:
+  - Ruojing Huang
+  - Zhiqiang Xu
+  - Honggang Guan
+  - Jie Zhou
+  - Kuangyang Yang
+  - Shaowu Peng
+  - Haibo Yu
+  - Mingyun Fu
+  - Lilei He
+  - Yongzhan Zhu
+  - Yong Jiang
+  - Gai Zhang
+  - Huolong Zhou
+  - ChiHo Chow
+  first_author: Ruojing Huang
+  year: 2023
+  venue: Bioengineered
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '14'
+  issue: '1'
+  pages: 165-178
+  date: 2023.12.01
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40151434
+- id: paper-pmid-40169164
+  type: resource
+  name: 'Formula-S: Situated Visualization for Traditional Chinese Medicine Formula Learning'
+  title_zh: Formula-S 怎样帮助初学者查方剂？
+  summary_zh: 30 位没有系统学过中医的参与者使用三维、网页或表格界面完成药材识别和方剂组成等任务，研究比较了查找速度与准确性。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.24920/004462
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40169164/
+    Europe PMC: https://europepmc.org/article/MED/40169164
+  doi: 10.24920/004462
+  paper_title: 'Formula-S: Situated Visualization for Traditional Chinese Medicine Formula Learning'
+  pmid: '40169164'
+  authors:
+  - Zhi-Yue Wu
+  - Su-Yuan Peng
+  - Yan Zhu
+  - Liang Zhou
+  first_author: Zhi-Yue Wu
+  year: 2025
+  venue: Chin Med Sci J
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '40'
+  issue: '1'
+  pages: 57-67
+  date: 2025.03.01
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30380087
+  - ds-tcmeval-formula-example
+  - paper-pmid-32778088
+- id: paper-pmid-25842737
+  type: resource
+  name: A precise and accurate acupoint location obtained on the face using consistency matrix pointwise fusion method
+  title_zh: 多位专家在脸上标出不同位置，怎样合成参考点？
+  summary_zh: 研究用一致性矩阵比较专家的标记，再按点综合多个坐标，给出可重复计算的定位参考。
+  tags:
+  - acupuncture
+  - research
+  links:
+    DOI: https://doi.org/10.1016/s0254-6272(15)30017-0
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25842737/
+    Europe PMC: https://europepmc.org/article/MED/25842737
+  doi: 10.1016/s0254-6272(15)30017-0
+  paper_title: A precise and accurate acupoint location obtained on the face using consistency matrix pointwise fusion method
+  pmid: '25842737'
+  authors:
+  - Xuming Yanq
+  - Yijun Ye
+  - Yong Xia
+  - Xuanzhong Wei
+  - Zheyu Wang
+  - Hongmei Ni
+  - Ying Zhu
+  - Lingyu Xu
+  first_author: Xuming Yanq
+  year: 2015
+  venue: J Tradit Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '35'
+  issue: '1'
+  pages: 110-116
+  date: 2015.02.01
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - ds-dchchang-acupoint
+  - paper-pmid-37504195
+  - paper-pmid-43129607
+- id: paper-pmid-42777236
+  type: resource
+  name: 'Longitudinal Digital Phenotyping of Traditional Chinese Medicine Constitution From Routine Health Examination Records: Retrospective Clinical Informatics Study'
+  title_zh: 体检数据识别痰湿体质时，BMI 能解释多少？
+  summary_zh: 研究分析 11,355 名老年人的 47,417 条记录。按人分开训练和评测后，只用身体质量指数的模型已经接近多指标模型的区分能力。
+  tags:
+  - evaluation
+  - research
+  links:
+    DOI: https://doi.org/10.2196/100063
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42777236/
+    Europe PMC: https://europepmc.org/article/MED/42777236
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13600657/
+  doi: 10.2196/100063
+  paper_title: 'Longitudinal Digital Phenotyping of Traditional Chinese Medicine Constitution From Routine Health Examination Records: Retrospective Clinical Informatics Study'
+  pmid: '42777236'
+  authors:
+  - Yuzhi Huo
+  - Gao Deng
+  - Li Kang
+  - Haizhi Qin
+  - Li Xiao
+  - Ying Deng
+  - Xin Chen
+  - Dan Ding
+  - Fei Wang
+  - Mei Zhang
+  - Min Chen
+  first_author: Yuzhi Huo
+  year: 2026
+  venue: JMIR Med Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '14'
+  article_number: e100063
+  date: 2026.09.23
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37821975
+  - ds-ccmq-score
+- id: paper-pmid-39375729
+  type: resource
+  name: 'The industry demand oriented construction of intelligence medicine specialty in traditional Chinese medicine university: teachers'' perspective'
+  title_zh: 中医院校怎样把行业需求带进智能医学课程？
+  summary_zh: 作者用分阶段抽样的问卷调查，分析教师能力、职业发展与智能医学专业建设之间的关系。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1186/s12909-024-06110-w
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39375729/
+    Europe PMC: https://europepmc.org/article/MED/39375729
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11460166/
+  doi: 10.1186/s12909-024-06110-w
+  paper_title: 'The industry demand oriented construction of intelligence medicine specialty in traditional Chinese medicine university: teachers'' perspective'
+  pmid: '39375729'
+  authors:
+  - Wei Lin
+  - Xiaoxue Chen
+  - Yujie Zhang
+  - Yuxiang Fu
+  - Tao Jiang
+  - Lin Xu
+  first_author: Wei Lin
+  year: 2024
+  venue: BMC Med Educ
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '24'
+  issue: '1'
+  article_number: '1094'
+  date: 2024.10.07
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-41466761
+  - paper-pmid-42831133
+  - paper-pmid-42051738
+- id: paper-pmid-42831133
+  type: survey
+  name: 'Internationalizing Chinese Medicine Education Across Selected Settings: A Critical Integrative Review and Six-Domain Framework for Curriculum Negotiation'
+  title_zh: 中医课程到了不同国家，哪些能力还需要单独考？
+  summary_zh: 这篇整合性综述提出六类培养目标，涉及文化背景、临床能力、跨专业协作和负责任地使用 AI 等。
+  tags:
+  - survey
+  links:
+    DOI: https://doi.org/10.2147/amep.s641147
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42831133/
+    Europe PMC: https://europepmc.org/article/MED/42831133
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13634330/
+  doi: 10.2147/amep.s641147
+  paper_title: 'Internationalizing Chinese Medicine Education Across Selected Settings: A Critical Integrative Review and Six-Domain Framework for Curriculum Negotiation'
+  pmid: '42831133'
+  authors:
+  - Yijing Yang
+  - Shuting Yin
+  - Li Xiao
+  - Yasha Zhou
+  - Jing Lu
+  - Qinghua Peng
+  - Ying Deng
+  first_author: Yijing Yang
+  year: 2026
+  venue: Adv Med Educ Pract
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '17'
+  article_number: '641147'
+  date: 2026.09.30
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-39375729
+  - paper-pmid-40308735
+- id: paper-pmid-34881423
+  type: resource
+  name: Application and Development of Intelligent Medicine in Traditional Chinese Medicine
+  title_zh: 智能中医的研究如何从诊断工具延伸到课堂？
+  summary_zh: 作者梳理人工智能、混合现实和远程技术在中医诊断、教学等场景中的用途，适合查找早期应用。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1007/s11596-021-2483-2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34881423/
+    Europe PMC: https://europepmc.org/article/MED/34881423
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8654490/
+  doi: 10.1007/s11596-021-2483-2
+  paper_title: Application and Development of Intelligent Medicine in Traditional Chinese Medicine
+  pmid: '34881423'
+  authors:
+  - Yu-Yu Duan
+  - Peng-Ran Liu
+  - Tong-Tong Huo
+  - Song-Xiang Liu
+  - Song Ye
+  - Zhe-Wei Ye
+  first_author: Yu-Yu Duan
+  year: 2021
+  venue: Curr Med Sci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '41'
+  issue: '6'
+  pages: 1116-1122
+  date: 2021.12.07
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-doi-e24ad41d89fd
+  - survey-pmid-28916930
+  - paper-pmid-24734118
+  - paper-pmid-33969117
+  - surv-pmid-34247564
+  - paper-pmid-31650485
+- id: paper-pmid-33562368
+  type: survey
+  name: Can Traditional Chinese Medicine Diagnosis Be Parameterized and Standardized? A Narrative Review
+  title_zh: 舌、脉和穴位的测量值如何对应中医判断？
+  summary_zh: 这篇叙述性综述对照舌图分析、机械采脉和穴位电生理测量，讨论仪器能记录什么、怎样解释。
+  tags:
+  - survey
+  links:
+    DOI: https://doi.org/10.3390/healthcare9020177
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33562368/
+    Europe PMC: https://europepmc.org/article/MED/33562368
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7914658/
+  doi: 10.3390/healthcare9020177
+  paper_title: Can Traditional Chinese Medicine Diagnosis Be Parameterized and Standardized? A Narrative Review
+  pmid: '33562368'
+  authors:
+  - Luís Carlos Matos
+  - Jorge Pereira Machado
+  - Fernando Jorge Monteiro
+  - Henry Johannes Greten
+  first_author: Luís Carlos Matos
+  year: 2021
+  venue: Healthcare (Basel)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '9'
+  issue: '2'
+  article_number: '177'
+  date: 2021.02.07
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-19552599
+  - paper-pmid-26101534
+  - paper-pmid-28285616
+  - survey-pmid-28664042
+  - paper-pmid-10661393
+  - paper-pmid-26543494
+  - paper-pmid-16092327
+  - paper-pmid-17281356
+  - paper-tongue-lo-atds-2009
+  - paper-pmid-21509670
+  - hist-2012-automated-tongue-feature-ext
+  - paper-pmid-25060159
+  - paper-pmid-25967605
+  - paper-pmid-26525056
+  - survey-pmid-24139459
+  - paper-pmid-21918652
+  - survey-pmid-27314975
+  - pulse-gamma-index
+  - paper-pmid-23384544
+  - paper-pmid-25522334
+  - paper-pmid-43200434
+  - paper-pmid-35178107
+- id: paper-pmid-37504195
+  type: resource
+  name: An AAM-Based Identification Method for Ear Acupoint Area
+  title_zh: 一张耳部照片怎样划分耳穴区域？
+  summary_zh: 作者用 91 个特征点描述耳部形状，再用主动外观模型结合形状与图像纹理，划分耳部区域。
+  tags:
+  - vision
+  - research
+  links:
+    DOI: https://doi.org/10.3390/biomimetics8030307
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37504195/
+    Europe PMC: https://europepmc.org/article/MED/37504195
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10807013/
+  doi: 10.3390/biomimetics8030307
+  paper_title: An AAM-Based Identification Method for Ear Acupoint Area
+  pmid: '37504195'
+  authors:
+  - Qingfeng Li
+  - Yuhan Chen
+  - Yijie Pang
+  - Lei Kou
+  - Dongxin Lu
+  - Wende Ke
+  first_author: Qingfeng Li
+  year: 2023
+  venue: Biomimetics (Basel)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '8'
+  issue: '3'
+  article_number: '307'
+  date: 2023.07.12
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-25842737
+- id: paper-pmid-35178107
+  type: resource
+  name: Refined Multiscale Entropy Analysis of Wrist Pulse for Gender Difference in Traditional Chinese Medicine among Young Individuals
+  title_zh: 腕部脉搏波的复杂度会随受试者分组变化吗？
+  summary_zh: 研究用改进的多尺度熵描述青年人的腕部脉搏波，比较男女两组在不同尺度下的信号差异。
+  tags:
+  - pulse
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2022/7285312
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35178107/
+    Europe PMC: https://europepmc.org/article/MED/35178107
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8846990/
+  doi: 10.1155/2022/7285312
+  paper_title: Refined Multiscale Entropy Analysis of Wrist Pulse for Gender Difference in Traditional Chinese Medicine among Young Individuals
+  pmid: '35178107'
+  authors:
+  - Huaxing Xu
+  - Qia Wang
+  - Xiaobo Mao
+  - Zhigang Shang
+  - Yuping Zhao
+  - Luqi Huang
+  first_author: Huaxing Xu
+  year: 2022
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2022'
+  article_number: '7285312'
+  date: 2022.02.08
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-zhao2015
+  - surv-lukman2007
+  - paper-doi-793d80affec0
+  - pulse-chd-hht
+  - paper-pmid-28113961
+  - paper-pmid-30839409
+  - paper-pmid-33562368
+- id: paper-pmid-31650485
+  type: resource
+  name: Artificial Intelligence Meets Chinese Medicine
+  title_zh: 中医人工智能为什么要先统一记录方式？
+  summary_zh: 文章从中医诊断标准化谈起，梳理不同信息怎样变成可供算法使用的输入，以及当时的技术困难。
+  tags:
+  - diagnosis
+  - research
+  links:
+    DOI: https://doi.org/10.1007/s11655-019-3169-5
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31650485/
+    Europe PMC: https://europepmc.org/article/MED/31650485
+  doi: 10.1007/s11655-019-3169-5
+  paper_title: Artificial Intelligence Meets Chinese Medicine
+  pmid: '31650485'
+  authors:
+  - Yan Guo
+  - Xue Ren
+  - Yu-Xin Chen
+  - Teng-Jiao Wang
+  first_author: Yan Guo
+  year: 2019
+  venue: Chin J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '25'
+  issue: '9'
+  pages: 648-653
+  date: 2019.09.01
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34881423
+- id: paper-pmid-26101534
+  type: resource
+  name: Partially Automated Method for Localizing Standardized Acupuncture Points on the Heads of Digital Human Models
+  title_zh: 怎样在三维头部模型上标记标准穴位？
+  summary_zh: 研究用韩国人体断层影像重建三维头部，探索用部分自动化的方法标记穴位，便于记录空间位置。
+  tags:
+  - acupuncture
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2015/483805
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26101534/
+    Europe PMC: https://europepmc.org/article/MED/26101534
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4460256/
+  doi: 10.1155/2015/483805
+  paper_title: Partially Automated Method for Localizing Standardized Acupuncture Points on the Heads of Digital Human Models
+  pmid: '26101534'
+  authors:
+  - Jungdae Kim
+  - Dae-In Kang
+  first_author: Jungdae Kim
+  year: 2015
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2015'
+  article_number: '483805'
+  date: 2015.05.26
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-33562368
+  - surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d
+  - ds-acu361
+- id: paper-pmid-42051738
+  type: survey
+  name: 'Problem-based learning in traditional Chinese medicine education: current applications and future directions'
+  title_zh: 中医课堂用问题带动学习，怎样判断有没有帮助？
+  summary_zh: 综述整理基础课、临床课和经典课程采用问题式学习的研究，讨论不同考核方式给结论带来的限制。
+  tags:
+  - survey
+  links:
+    DOI: https://doi.org/10.3389/fmed.2026.1755513
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42051738/
+    Europe PMC: https://europepmc.org/article/MED/42051738
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13111018/
+  doi: 10.3389/fmed.2026.1755513
+  paper_title: 'Problem-based learning in traditional Chinese medicine education: current applications and future directions'
+  pmid: '42051738'
+  authors:
+  - Naihan Jiang
+  - Shuyan Li
+  first_author: Naihan Jiang
+  year: 2026
+  venue: Front Med (Lausanne)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '13'
+  article_number: '1755513'
+  date: 2026.04.13
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-38052086
+  - paper-pmid-39375729
+  - paper-pmid-41466761
+- id: paper-pmid-42453541
+  type: resource
+  name: Reshaping Smart Pharmacy in TCM Hospitals via High-Reliability Organization Theory
+  title_zh: 中医院的智慧药房怎样检查系统有没有漏报？
+  summary_zh: 文章借用高可靠性组织的管理思路，讨论如何把药品信息系统、决策支持与药学服务流程结合起来。
+  tags:
+  - evaluation
+  - research
+  links:
+    DOI: https://doi.org/10.2147/jmdh.s594106
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42453541/
+    Europe PMC: https://europepmc.org/article/MED/42453541
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13367274/
+  doi: 10.2147/jmdh.s594106
+  paper_title: Reshaping Smart Pharmacy in TCM Hospitals via High-Reliability Organization Theory
+  pmid: '42453541'
+  authors:
+  - Tiantian Cai
+  - Wendong Yao
+  - Xingxing Yan
+  - Yayun Weng
+  - Jianjun Zhang
+  - Lanyu Wang
+  - Weiling Wang
+  - Weijiang Zhan
+  - Jianping Wang
+  - Juan Jin
+  - Zheng Shi
+  first_author: Tiantian Cai
+  year: 2026
+  venue: J Multidiscip Healthc
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  article_number: '594106'
+  date: 2026.07.10
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-26910512
+- id: paper-pmid-26910512
+  type: resource
+  name: An automated technique to identify potential inappropriate traditional Chinese medicine (TCM) prescriptions
+  title_zh: 从处方记录发现异常，怎样核对系统的提示？
+  summary_zh: 研究从台湾健保资料的 1,450 万份处方中提取关联规则，再由三位中医师评估 1,920 份处方，检查模型提示。
+  tags:
+  - evaluation
+  - research
+  links:
+    DOI: https://doi.org/10.1002/pds.3976
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26910512/
+    Europe PMC: https://europepmc.org/article/MED/26910512
+  doi: 10.1002/pds.3976
+  paper_title: An automated technique to identify potential inappropriate traditional Chinese medicine (TCM) prescriptions
+  pmid: '26910512'
+  authors:
+  - Hsuan-Chia Yang
+  - Usman Iqbal
+  - Phung Anh Nguyen
+  - Shen-Hsien Lin
+  - Chih-Wei Huang
+  - Wen-Shan Jian
+  - Yu-Chuan Li
+  first_author: Hsuan-Chia Yang
+  year: 2016
+  venue: Pharmacoepidemiol Drug Saf
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '25'
+  issue: '4'
+  pages: 422-430
+  date: 2016.02.23
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba
+  - paper-pmid-42453541
+  - ds-tcmeval-pa
+- id: paper-pmid-26495425
+  type: resource
+  name: 'ISMAC: An Intelligent System for Customized Clinical Case Management and Analysis'
+  title_zh: ISMAC 如何让不同医生按自己的习惯整理医案？
+  summary_zh: 系统围绕临床医案的自定义管理和检索设计，让研究者按所需条件组织记录，再选出要分析的病例。
+  tags:
+  - clinical
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2015/473168
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26495425/
+    Europe PMC: https://europepmc.org/article/MED/26495425
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4606075/
+  doi: 10.1155/2015/473168
+  paper_title: 'ISMAC: An Intelligent System for Customized Clinical Case Management and Analysis'
+  pmid: '26495425'
+  authors:
+  - Mingyu You
+  - Chong Chen
+  - Guo-Zheng Li
+  - Shi-Xing Yan
+  - Sheng Sun
+  - Xue-Qiang Zeng
+  - Qing-Ce Zhao
+  - Liao-Yu Xu
+  - Su-Ying Huang
+  first_author: Mingyu You
+  year: 2015
+  venue: ScientificWorldJournal
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2015'
+  article_number: '473168'
+  date: 2015.10.01
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-traditional-chinese-medicine-2008-e0652043
+  - hist-2010-development-of-traditional-c
+  - hist-2010-text-mining-for-traditional-
+  - inquiry-chd-mll
+  - ds-tcm-diagcommit
+- id: paper-pmid-41860974
+  type: resource
+  name: Implementing a competency-based acupuncture training program in Korean Medicine education
+  title_zh: 韩国针灸培训怎样评价学生学会了什么？
+  summary_zh: 课程从需求调查和原型设计开始，用前后测和学习反馈评估培训。45 名答卷者中有 97.8% 给出积极反馈。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0345289
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41860974/
+    Europe PMC: https://europepmc.org/article/MED/41860974
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13004403/
+  doi: 10.1371/journal.pone.0345289
+  paper_title: Implementing a competency-based acupuncture training program in Korean Medicine education
+  pmid: '41860974'
+  authors:
+  - Eunbyul Cho
+  - Yeonkyeong Nam
+  - Jiseong Hong
+  - Yejin Han
+  - Jae-Hyo Kim
+  first_author: Eunbyul Cho
+  year: 2026
+  venue: PLoS One
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '21'
+  issue: '3'
+  article_number: e0345289
+  date: 2026.03.20
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-35885609
+  - surv-pmid-38052086
+  - paper-pmid-43015755
+- id: paper-pmid-40308732
+  type: resource
+  name: Education of Acupuncture-Moxibustion and Tuina in Nanjing University of Chinese Medicine
+  title_zh: 南京中医药大学如何安排针灸推拿教学？
+  summary_zh: 文章以南京中医药大学为例，介绍针灸推拿的培养体系、线上线下教学和临床训练安排。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0121
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40308732/
+    Europe PMC: https://europepmc.org/article/MED/40308732
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12038305/
+  doi: 10.1089/acu.2024.0121
+  paper_title: Education of Acupuncture-Moxibustion and Tuina in Nanjing University of Chinese Medicine
+  pmid: '40308732'
+  authors:
+  - Jinhong Yuan
+  - Yunchuan Wu
+  first_author: Jinhong Yuan
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '2'
+  pages: 132-138
+  date: 2025.04.17
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40151443
+- id: paper-pmid-43129607
+  type: resource
+  name: 'When Precision May Not Be Necessary: A Qualitative Challenge to the Acupoint Specificity Assumption in Parent-Delivered Pediatric Tuina '
+  title_zh: 访谈里说的定位偏差，能说明多大范围内有效吗？
+  summary_zh: 文章从家长的操作差异与主观观察出发，讨论穴位空间范围问题，提出可供进一步研究的假设。
+  tags:
+  - acupuncture
+  - research
+  links:
+    DOI: https://doi.org/10.1177/19336586261487162
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43129607/
+    Europe PMC: https://europepmc.org/article/MED/43129607
+  doi: 10.1177/19336586261487162
+  paper_title: 'When Precision May Not Be Necessary: A Qualitative Challenge to the Acupoint Specificity Assumption in Parent-Delivered Pediatric Tuina '
+  pmid: '43129607'
+  authors:
+  - Shu-Cheng Chen
+  - Wing-Fai Yeung
+  - Wing-Yan Shih
+  first_author: Shu-Cheng Chen
+  year: 2026
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '38'
+  issue: '5'
+  pages: 323-328
+  date: 2026.09.06
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-25842737
+- id: paper-pmid-43034772
+  type: resource
+  name: Spatial profiles of acupoint use across the distal-proximal Five-Shu sequence
+  title_zh: 五输穴的顺序能当作等距坐标吗？
+  summary_zh: 研究把五输穴的先后次序与累积解剖距离对照，再分析用穴在空间上的分布。
+  tags:
+  - acupuncture
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2026.101382
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43034772/
+    Europe PMC: https://europepmc.org/article/MED/43034772
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13769310/
+  doi: 10.1016/j.imr.2026.101382
+  paper_title: Spatial profiles of acupoint use across the distal-proximal Five-Shu sequence
+  pmid: '43034772'
+  authors:
+  - Seoyoung Lee
+  - In-Seon Lee
+  - Da-Eun Yoon
+  - Yeonhee Ryu
+  - Younbyoung Chae
+  first_author: Seoyoung Lee
+  year: 2026
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '15'
+  issue: '4'
+  article_number: '101382'
+  date: 2026.06.19
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-32567332
+  - paper-pmid-35024336
+  - paper-pmid-35516161
+  - ds-acukg
+- id: paper-pmid-42099340
+  type: survey
+  name: 'Most Useful Acupuncture Points (MUAPs) Teaching Cluster: A Structured Narrative Review of Mechanistic Evidence for Biomedical Acupuncture Training'
+  title_zh: 如何把常用穴位整理成一组教学主题？
+  summary_zh: 作者通过文献回顾，将常用穴位与研究中测量的生理指标对应，提出用于组织课程的框架。
+  tags:
+  - survey
+  links:
+    DOI: https://doi.org/10.7759/cureus.106511
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42099340/
+    Europe PMC: https://europepmc.org/article/MED/42099340
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13147905/
+  doi: 10.7759/cureus.106511
+  paper_title: 'Most Useful Acupuncture Points (MUAPs) Teaching Cluster: A Structured Narrative Review of Mechanistic Evidence for Biomedical Acupuncture Training'
+  pmid: '42099340'
+  authors:
+  - Yiangos Karavis
+  - Miltiades Karavis
+  first_author: Yiangos Karavis
+  year: 2026
+  venue: Cureus
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '18'
+  issue: '4'
+  article_number: e106511
+  date: 2026.04.06
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-32567332
+  - paper-pmid-40308733
+  - paper-pmid-40151436
+- id: paper-pmid-40151434
+  type: resource
+  name: 3D Visualized Anatomy Model Software for Teaching Acupoints and Related Neurovascular Musculature in Korean Acupoint Practice Classes
+  title_zh: AcupointDG 怎样从三维穴位图跳到研究文献？
+  summary_zh: 韩国东国大学的教学软件把穴位周围的三维解剖结构与文献入口放在一起，学生可以边看结构边查研究。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0112
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40151434/
+    Europe PMC: https://europepmc.org/article/MED/40151434
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11937797/
+  doi: 10.1089/acu.2024.0112
+  paper_title: 3D Visualized Anatomy Model Software for Teaching Acupoints and Related Neurovascular Musculature in Korean Acupoint Practice Classes
+  pmid: '40151434'
+  authors:
+  - Soo-Hyun Kim
+  - Seung-Nam Kim
+  first_author: Soo-Hyun Kim
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '1'
+  pages: 50-53
+  date: 2025.02.14
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37377392
+  - ds-acu361
+- id: paper-pmid-40151432
+  type: resource
+  name: Perspectives on Teaching Acupuncture to Medical Students
+  title_zh: 医学生选修针灸课后，对这门课怎么看？
+  summary_zh: 文章回顾美国一门高年级临床轮转选修课的安排和学生反馈，并讨论后续学习兴趣。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0110
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40151432/
+    Europe PMC: https://europepmc.org/article/MED/40151432
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11937752/
+  doi: 10.1089/acu.2024.0110
+  paper_title: Perspectives on Teaching Acupuncture to Medical Students
+  pmid: '40151432'
+  authors:
+  - Erik K Koda
+  - SongXuan Zhou-Niemtzow
+  - Stephen Burns
+  - Richard Niemtzow
+  first_author: Erik K Koda
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '1'
+  pages: 17-20
+  date: 2025.02.14
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40151436
+- id: paper-pmid-40151436
+  type: resource
+  name: Integrating Medical Acupuncture Education into the Curriculum for Medical Students at Stanford University
+  title_zh: 斯坦福医学生如何把动手练习与论文阅读结合？
+  summary_zh: 作者介绍两门课程的目标与安排，包含实践工作坊、研究分析、讨论和期末展示。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0120
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40151436/
+    Europe PMC: https://europepmc.org/article/MED/40151436
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11937794/
+  doi: 10.1089/acu.2024.0120
+  paper_title: Integrating Medical Acupuncture Education into the Curriculum for Medical Students at Stanford University
+  pmid: '40151436'
+  authors:
+  - James Xie
+  - Brenda Golianu
+  - May Loo
+  - Yuan-Chi Lin
+  first_author: James Xie
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '1'
+  pages: 21-24
+  date: 2025.02.14
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-38052086
+  - paper-pmid-42099340
+  - paper-pmid-40151432
+- id: paper-pmid-40151443
+  type: resource
+  name: The Current Status of Acupuncture Education and Clinical Practices in Taiwan
+  title_zh: 台湾中国医药大学怎样把课堂教学接到临床训练？
+  summary_zh: 文章按培养阶段介绍学校的针灸教育，梳理数字技术进入课堂后如何配合临床训练。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0103
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40151443/
+    Europe PMC: https://europepmc.org/article/MED/40151443
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11937768/
+  doi: 10.1089/acu.2024.0103
+  paper_title: The Current Status of Acupuncture Education and Clinical Practices in Taiwan
+  pmid: '40151443'
+  authors:
+  - Wan-Zhen Yu
+  - Yu-Chen Lee
+  first_author: Wan-Zhen Yu
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '1'
+  pages: 54-58
+  date: 2025.02.14
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40308732
+  - paper-pmid-40308725
+- id: paper-pmid-40308733
+  type: resource
+  name: 'Acupuncture Education for Nonphysician Practitioners in the UK: An Overview'
+  title_zh: 英国非医师针灸教育有哪些培训路径？
+  summary_zh: 作者介绍不同课程、课程认证与自愿注册的关系，为比较培训制度提供历史背景。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0133
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40308733/
+    Europe PMC: https://europepmc.org/article/MED/40308733
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12038304/
+  doi: 10.1089/acu.2024.0133
+  paper_title: 'Acupuncture Education for Nonphysician Practitioners in the UK: An Overview'
+  pmid: '40308733'
+  authors:
+  - Vivien Shaw
+  - Nina Paterson
+  - Felicity Moir
+  first_author: Vivien Shaw
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '2'
+  pages: 100-105
+  date: 2025.04.17
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-42099340
+  - paper-pmid-40308735
+  - paper-pmid-40308725
+- id: paper-pmid-43200434
+  type: resource
+  name: 'Integration of computerized acupoint identification into clinical reasoning in knee osteoarthritis rehabilitation from acupuncturists'' perspectives: A qualitative study'
+  title_zh: 针灸师怎样看待电脑给出的穴位提示？
+  summary_zh: 研究访谈七位有执业资格的针灸师，围绕膝骨关节炎康复，整理工具如何参与复核、判断和沟通。
+  tags:
+  - clinical
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.jbmt.2026.06.028
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43200434/
+    Europe PMC: https://europepmc.org/article/MED/43200434
+  doi: 10.1016/j.jbmt.2026.06.028
+  paper_title: 'Integration of computerized acupoint identification into clinical reasoning in knee osteoarthritis rehabilitation from acupuncturists'' perspectives: A qualitative study'
+  pmid: '43200434'
+  authors:
+  - Lee Chai Li
+  - Tan Chee Hou
+  - Devinder Kaur Ajit Singh
+  - Mohd Azzuan Ahmad
+  first_author: Lee Chai Li
+  year: 2026
+  venue: J Bodyw Mov Ther
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '48'
+  pages: 406-414
+  date: 2026.06.30
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-35203039
+  - surv-hou2025-ai-acupuncture
+  - paper-pmid-34064891
+  - paper-pmid-33562368
+  - surv-pmid-35765020
+  - paper-pmid-38362125
+  - ds-acusim
+- id: paper-pmid-40308725
+  type: resource
+  name: Challenges and Issues in Acupuncture Education in Malaysia
+  title_zh: 马来西亚的针灸教育如何比较不同课程？
+  summary_zh: 文章讨论培训项目、认证标准及其与常规医疗教育衔接时面临的差异。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0096
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40308725/
+    Europe PMC: https://europepmc.org/article/MED/40308725
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12038326/
+  doi: 10.1089/acu.2024.0096
+  paper_title: Challenges and Issues in Acupuncture Education in Malaysia
+  pmid: '40308725'
+  authors:
+  - Yun Jin Kim
+  first_author: Yun Jin Kim
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '2'
+  pages: 127-131
+  date: 2025.04.17
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-43015755
+  - paper-pmid-40151443
+  - paper-pmid-40308733
+- id: paper-pmid-43015755
+  type: resource
+  name: 'Formulating and piloting assessment criteria for filiform needle manipulation techniques in acupuncture education: a sequential e-Delphi and feasibility study'
+  title_zh: 针灸实操考试的评分表怎样制定？
+  summary_zh: 团队先整理待评分的项目，再用两轮线上专家咨询完善标准，最后用小规模试评检查流程能否实施。
+  tags:
+  - evaluation
+  - research
+  links:
+    DOI: https://doi.org/10.1186/s12906-026-05527-8
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43015755/
+    Europe PMC: https://europepmc.org/article/MED/43015755
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13756876/
+  doi: 10.1186/s12906-026-05527-8
+  paper_title: 'Formulating and piloting assessment criteria for filiform needle manipulation techniques in acupuncture education: a sequential e-Delphi and feasibility study'
+  pmid: '43015755'
+  authors:
+  - Jialin Jia
+  - Tie Li
+  - Jinghong Tan
+  - Qixin Zhang
+  - Yifan Zhang
+  - Cong Che
+  - Shuting Yuan
+  - Xueqi Teng
+  - Xiuli Sun
+  - Chao Wang
+  - Guojuan Dong
+  first_author: Jialin Jia
+  year: 2026
+  venue: BMC Complement Med Ther
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '26'
+  issue: '1'
+  article_number: '345'
+  date: 2026.08.17
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40308725
+  - paper-pmid-41860974
+  - paper-pmid-40151438
+- id: paper-pmid-40308735
+  type: survey
+  name: 'Integrating Medical and Traditional Acupuncture Education in the United States: Enhancing Patient Care Through Combined Expertise'
+  title_zh: 美国两种针灸培训路线为何不能直接比学时？
+  summary_zh: 综述对照面向执业医师的医学针灸课程与传统针灸教育，比较入学背景、课程重点和实践安排。
+  tags:
+  - survey
+  links:
+    DOI: https://doi.org/10.1089/acu.2024.0140
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40308735/
+    Europe PMC: https://europepmc.org/article/MED/40308735
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12038309/
+  doi: 10.1089/acu.2024.0140
+  paper_title: 'Integrating Medical and Traditional Acupuncture Education in the United States: Enhancing Patient Care Through Combined Expertise'
+  pmid: '40308735'
+  authors:
+  - Weidong Lu
+  first_author: Weidong Lu
+  year: 2025
+  venue: Med Acupunct
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '37'
+  issue: '2'
+  pages: 112-123
+  date: 2025.04.17
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-42831133
+  - paper-pmid-40308733
+- id: paper-pmid-41466761
+  type: resource
+  name: 'Impact of Holism Based Blended Learning Model on Medical Immunology Among Traditional Chinese Medicine Students: A Comparative Survey Study'
+  title_zh: 中医学生的免疫学混合课程考查了什么？
+  summary_zh: 课程尝试用中医整体观帮助学生组织抽象概念，研究比较不同教学组的学习表现与知识理解。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.2147/amep.s563848
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41466761/
+    Europe PMC: https://europepmc.org/article/MED/41466761
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12744225/
+  doi: 10.2147/amep.s563848
+  paper_title: 'Impact of Holism Based Blended Learning Model on Medical Immunology Among Traditional Chinese Medicine Students: A Comparative Survey Study'
+  pmid: '41466761'
+  authors:
+  - Yanchao Ma
+  - Bin Wang
+  - Yuzhu Jiang
+  - Qizhi Cao
+  - Tao Hu
+  - Xiying Luan
+  first_author: Yanchao Ma
+  year: 2025
+  venue: Adv Med Educ Pract
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '16'
+  pages: 2397-2407
+  date: 2025.12.23
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-38052086
+  - paper-pmid-39375729
+  - paper-pmid-42051738
+- id: paper-pmid-32778088
+  type: resource
+  name: 'Effectiveness of blending E-learning with field trip on Chinese herbal medicine education: quasi-experimental study'
+  title_zh: 药用植物实地课怎样搭配线上学习？
+  summary_zh: 香港一项准实验邀请 49 名中医专业二年级学生，比较实地考察配合 Moodle 学习材料后的学习效果。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1186/s12906-020-03034-y
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32778088/
+    Europe PMC: https://europepmc.org/article/MED/32778088
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7419198/
+  doi: 10.1186/s12906-020-03034-y
+  paper_title: 'Effectiveness of blending E-learning with field trip on Chinese herbal medicine education: quasi-experimental study'
+  pmid: '32778088'
+  authors:
+  - Lei Li
+  - Chi Wing Tam
+  - Ning Wang
+  - Fan Cheung
+  - Qing Zhou
+  - Cheng Zhang
+  - Chien-Shan Cheng
+  - Lei Xiong
+  - Yibin Feng
+  first_author: Lei Li
+  year: 2020
+  venue: BMC Complement Med Ther
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '20'
+  issue: '1'
+  article_number: '248'
+  date: 2020.08.10
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40169164
+- id: paper-pmid-33274038
+  type: resource
+  name: Personalized Body Constitution Inquiry Based on Machine Learning
+  title_zh: 能否根据舌苔图片调整体质问卷的提问顺序？
+  summary_zh: 研究用舌苔图像特征为体质问卷的问题排序。作者报告，相较完整问卷，答题数量减少 68.3%，时间减少 80.3%。
+  tags:
+  - machine-learning
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2020/8834465
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33274038/
+    Europe PMC: https://europepmc.org/article/MED/33274038
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7676967/
+  doi: 10.1155/2020/8834465
+  paper_title: Personalized Body Constitution Inquiry Based on Machine Learning
+  pmid: '33274038'
+  authors:
+  - Baochao Fan
+  - Yanghui Li
+  - Guihua Wen
+  - Yan Ren
+  - Yantong Lu
+  - Ziying Wang
+  - Yuan Zhang
+  - Changjun Wang
+  first_author: Baochao Fan
+  year: 2020
+  venue: J Healthc Eng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2020'
+  article_number: '8834465'
+  date: 2020.11.12
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30376987
+  - paper-pmid-29181087
+  - lip-color-svm
+  - paper-pmid-35966837
+  - ds-ccmq-score
+- id: ds-ptb-cmexam
+  type: dataset
+  name: CMExam 题目与解释字段 · HaimingW
+  section: 公开资料整理
+  venue: Hugging Face
+  year: 2026
+  date: 2026.07.09
+  year_basis: 所引版本在 Hugging Face 的更新日
+  orgs:
+  - HaimingW
+  summary_zh: 数据卡把 6,405 条记录列为测试集，字段含题目、五个备选项、答案、解释和原始序号。
+  tags:
+  - dataset
+  - evaluation
+  links:
+    数据集: https://huggingface.co/datasets/HaimingW/ptb-cmexam
+    版本 573c47c8: https://huggingface.co/datasets/HaimingW/ptb-cmexam/tree/573c47c8d4fc9f20a22b8eeb81fd2ba9f19ee6bb
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: No separate license was found. Verify the source questions’ research restrictions.
+  source_revision: 573c47c8d4fc9f20a22b8eeb81fd2ba9f19ee6bb
+  hf_releases:
+  - repo: HaimingW/ptb-cmexam
+    revision: 573c47c8d4fc9f20a22b8eeb81fd2ba9f19ee6bb
+    checked_at: '2026-12-28'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-cmexam
+- id: ds-cmexam-medllm-train
+  type: dataset
+  name: CMExam 对话训练格式 · feinianyu
+  section: 公开资料整理
+  venue: Hugging Face
+  year: 2025
+  date: 2025.10.14
+  year_basis: 所引版本在 Hugging Face 的更新日
+  orgs:
+  - feinianyu
+  summary_zh: 数据卡列出 58,062 条训练记录，分别存放对话提示、评分参考和附加信息。
+  tags:
+  - dataset
+  - evaluation
+  links:
+    数据集: https://huggingface.co/datasets/feinianyu/medllm-train-CMExam
+    版本 6e377d18: https://huggingface.co/datasets/feinianyu/medllm-train-CMExam/tree/6e377d1841d480b65892c2e4d74542ed369e911c
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: No separate license was found. Check both upstream questions and added annotations.
+  source_revision: 6e377d1841d480b65892c2e4d74542ed369e911c
+  hf_releases:
+  - repo: feinianyu/medllm-train-CMExam
+    revision: 6e377d1841d480b65892c2e4d74542ed369e911c
+    checked_at: '2026-12-28'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-cmexam
+- id: ds-cmexam-fzkuji
+  type: dataset
+  name: CMExam 非官方预处理版 · fzkuji
+  section: 公开资料整理
+  venue: Hugging Face
+  year: 2024
+  date: 2024.11.02
+  year_basis: 所引版本在 Hugging Face 的更新日
+  orgs:
+  - fzkuji
+  summary_zh: 发布者说明这是自行整理的版本，文件目录列出训练、验证、测试文件和两份读取及预处理笔记本。
+  tags:
+  - dataset
+  - evaluation
+  links:
+    数据集: https://huggingface.co/datasets/fzkuji/CMExam
+    版本 a4aaeb2d: https://huggingface.co/datasets/fzkuji/CMExam/tree/a4aaeb2d9bc021bb358f45803776f5fe6a06ebe9
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: The card lists Apache-2.0. Verify the original exam terms separately.
+  source_revision: a4aaeb2d9bc021bb358f45803776f5fe6a06ebe9
+  hf_releases:
+  - repo: fzkuji/CMExam
+    revision: a4aaeb2d9bc021bb358f45803776f5fe6a06ebe9
+    checked_at: '2026-12-28'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: apache-2.0
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-cmexam
+- id: hf-zhongjing-acp
+  type: model_hf
+  name: Zhongjing-ACP 三组角色微调权重
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  year: 2026
+  date: 2026.06.21
+  year_basis: 所引版本在 Hugging Face 的更新日
+  orgs:
+  - Cassiopeia2026
+  summary_zh: 基于 Zhongjing-LLaMA-base 的预立医疗照护计划对话项目。助手、情境生成和评价三个角色各有一份微调权重，配置中的秩均为 32。
+  tags:
+  - model
+  links:
+    模型: https://huggingface.co/Cassiopeia2026/Zhongjing-ACP
+    版本 9481d9b4: https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/tree/9481d9b45fba9e5d707c918d3de6870484bc24ff
+    微调配置 1: https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/blob/9481d9b45fba9e5d707c918d3de6870484bc24ff/assistant_zhongjing/adapter_config.json
+    微调配置 2: https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/blob/9481d9b45fba9e5d707c918d3de6870484bc24ff/evaluator_zhongjing/adapter_config.json
+    微调配置 3: https://huggingface.co/Cassiopeia2026/Zhongjing-ACP/blob/9481d9b45fba9e5d707c918d3de6870484bc24ff/vignette_zhongjing/adapter_config.json
+  access: public-weights
+  access_checked_at: '2026-12-28'
+  license_note: No specific license was found. Check the base model, fine-tuned files and training sources separately.
+  source_revision: 9481d9b45fba9e5d707c918d3de6870484bc24ff
+  hf_releases:
+  - repo: Cassiopeia2026/Zhongjing-ACP
+    revision: 9481d9b45fba9e5d707c918d3de6870484bc24ff
+    checked_at: '2026-12-28'
+    gated: false
+    listing: adapter
+    short_label: 模型
+    weight_files: 3
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - zhongjing-cmtmedqa
+- id: hf-shanghanlun-llama31
+  type: model_hf
+  name: ShangHanLun · Llama 3.1 微调与两种 GGUF 文件
+  section: Hugging Face 开源模型（精选）
+  venue: Hugging Face
+  year: 2024
+  date: 2024.08.17
+  year_basis: 所引版本在 Hugging Face 的更新日
+  orgs:
+  - Huanghaonan88
+  summary_zh: 同一项目同时列出秩为 16 的 LoRA 权重、F16 和 Q4_K_M 两种 GGUF 文件。配置指向 Llama 3.1 8B Instruct 的四位版本。
+  tags:
+  - model
+  - classics
+  links:
+    模型: https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun
+    版本 f3461c2e: https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/tree/f3461c2ec4810797e560de94f37df7277e92ae4d
+    微调配置 1: https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/blob/f3461c2ec4810797e560de94f37df7277e92ae4d/adapter_config.json
+  access: public-weights
+  access_checked_at: '2026-12-28'
+  license_note: The card lists Apache-2.0. Check the base model and source text permissions separately.
+  source_revision: f3461c2ec4810797e560de94f37df7277e92ae4d
+  hf_releases:
+  - repo: Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun
+    revision: f3461c2ec4810797e560de94f37df7277e92ae4d
+    checked_at: '2026-12-28'
+    gated: false
+    listing: weights
+    short_label: 模型
+    declared_license: apache-2.0
+    weight_files: 3
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - shanghan-tinybert
