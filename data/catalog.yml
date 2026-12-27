@@ -542,6 +542,10 @@ items:
   doi: 10.2196/87237
   related_ids:
   - paper-pmid-42984981
+  - biancang
+  - liu2025-constitution-tongue
+  - paper-pmid-36374441
+  - qibo
 - id: xinghe
   name: 杏核 (Xinghe)
   year: 2026
@@ -929,6 +933,7 @@ items:
   - surv-ren2025
   - paper-pmid-40082443
   - sdt-thinking-llm
+  - person-han-dongran
 - id: plant-mllm-bench
   name: 药用植物多模态大模型评测
   year: 2026
@@ -1524,6 +1529,7 @@ items:
   - mgcn-jep
   - paper-tcmllm-pr-2024
   - surv-pmid-34931589
+  - tonguevlm
 - id: biancang
   name: 扁仓 (BianCang)
   year: 2025
@@ -1545,6 +1551,7 @@ items:
   venue: IEEE Journal of Biomedical and Health Informatics
   related_ids:
   - surv-tcm-xai
+  - tonguevlm
 - id: zmt-m1
   name: 智明堂 (ZMT-M1)
   year: 2025
@@ -1780,6 +1787,8 @@ items:
   - paper-pmid-29307471
   - paper-pmid-25967605
   - paper-pmid-10661393
+  - paper-pmid-16092327
+  - paper-pmid-32310809
 - id: tcm-eval-wise
   name: TCM-Eval (WISE 2025)
   year: 2026
@@ -2332,6 +2341,8 @@ items:
   - surv-pmid-40486280
   - paper-pmid-38974044
   - surv-chen2025
+  - paper-pmid-40058479
+  - paper-pmid-40639554
   authors:
   - Yang Tan
   - Zhixing Zhang
@@ -2695,6 +2706,8 @@ items:
   verified_at: '2026-12-27'
   related_ids:
   - surv-chen2025
+  - paper-pmid-31800044
+  - paper-tcm2vec
 - id: tcm-ftp
   name: TCM-FTP
   year: 2024
@@ -4003,6 +4016,7 @@ items:
   - kg-tcm-rx-2018
   - paper-pmid-23533534
   - paper-vietmedkg-2025
+  - paper-pmid-39834879
 - id: kg-tcm-health-2017
   name: 中医养生知识图谱 (Yu et al. 2017)
   year: 2017
@@ -4031,6 +4045,9 @@ items:
   - paper-pmid-37324451
   - surv-pmid-37417927
   - paper-vietmedkg-2025
+  - paper-herb-apn-2021
+  - paper-pmid-31662790
+  - paper-pmid-31813485
 - id: kg-tcm-rx-2018
   name: 语义中医方剂知识图谱 (Miao et al. 2018)
   year: 2018
@@ -4181,6 +4198,8 @@ items:
   - hist-2010-text-mining-for-traditional-
   - paper-pmid-22101128
   - tcm-symptom-norm
+  - paper-pmid-39669466
+  - surv-chu2022-ai-cam-scoping
 - id: surv-han2026
   name: 'Han et al. 2026: LLM 在中医中的调优与临床应用（Scoping Review）'
   year: 2026
@@ -5039,6 +5058,7 @@ items:
   - wang2014-cf-syndrome-cprf
   - surv-pmid-37417927
   - paper-ptm-2018
+  - paper-pmid-31662790
 - id: ds-cpm
   name: CPM中成药数据集
   type: dataset
@@ -8791,6 +8811,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-li-yu-must
 - id: gpt-ernie-tcm-culture
   name: GPT vs ERNIE 中医文化背景对比研究
   year: 2025
@@ -8818,8 +8840,10 @@ items:
   venue: Physica Scripta
   orgs:
   - University of Science and Technology of China
-  verified_at: '2026-08-08'
+  verified_at: '2026-12-27'
   year: 1987
+  related_ids:
+  - hist-2009-equilibrium-and-nonequilibri
 - id: hist-1998-a-computer-model-of-the-five
   links:
     DOI: https://doi.org/10.1016/S0965-2299(98)80005-8
@@ -8848,8 +8872,10 @@ items:
   orgs:
   - Georgia Southern University
   - The University of Texas at Austin
-  verified_at: '2026-08-08'
+  verified_at: '2026-12-27'
   year: 2004
+  related_ids:
+  - hist-2009-equilibrium-and-nonequilibri
 - id: hist-2009-equilibrium-and-nonequilibri
   links:
     DOI: https://doi.org/10.1142/s0219622009003521
@@ -8867,6 +8893,8 @@ items:
   related_ids:
   - surv-chu2020
   - surv-pmid-34247564
+  - hist-1987-functional-structure-model-o
+  - hist-2004-yinyang-bipolar-logic-and-bi
 - id: hist-2014-a-disturbance-rejection-fram
   links:
     DOI: https://doi.org/10.1155/2014/787529
@@ -9031,6 +9059,9 @@ items:
   - surv-chu2020
   - surv-lukman2007
   - paper-pmid-33631276
+  - chen2007-tcm-semantic-escience
+  - paper-pmid-31662790
+  - paper-pmid-38100393
 - id: hist-2006-knowledge-discovery-in-tradi
   links:
     DOI: https://doi.org/10.1016/j.artmed.2006.07.005
@@ -9133,6 +9164,10 @@ items:
   - tcm-symptom-ner
   - surv-pmid-34247564
   - paper-ptm-2018
+  - paper-pmid-31662790
+  - surv-pmid-33763146
+  - lingdan-jamia
+  - paper-pmid-29651775
 - id: hist-2010-text-mining-for-traditional-
   links:
     DOI: https://doi.org/10.1016/j.jbi.2010.01.002
@@ -9296,6 +9331,15 @@ items:
   - paper-pmid-10661393
   - survey-pmid-37724302
   - surv-pmid-34247564
+  - paper-pmid-24808919
+  - paper-pmid-26543494
+  - paper-pmid-28465706
+  - paper-pmid-29065640
+  - paper-pmid-36836505
+  - paper-pmid-42137180
+  - paper-tongue-bhatnagar-2024
+  - hist-2017-diagnostic-method-of-diabete
+  - paper-pmid-24868237
 - id: hist-2014-pulse-waveform-classificatio
   links:
     DOI: https://doi.org/10.1155/2014/947254
@@ -9328,8 +9372,13 @@ items:
   venue: BioMed Research International
   orgs:
   - 上海中医药大学
-  verified_at: '2026-08-08'
+  verified_at: '2026-12-27'
   year: 2017
+  related_ids:
+  - pulse-htn-ml
+  - shi2023-tongue-lung-cancer
+  - hist-2012-automated-tongue-feature-ext
+  - paper-pmid-26525056
 - id: hist-2021-ensemble-learning-based-puls
   links:
     DOI: https://doi.org/10.2196/28039
@@ -9379,6 +9428,17 @@ items:
   - paper-pmid-33952228
   - survey-pmid-37724302
   - paper-pmid-36993786
+  - paper-pmid-36203936
+  - paper-pmid-36292140
+  - paper-pmid-38459518
+  - paper-pmid-39163187
+  - paper-pmid-40025207
+  - paper-pmid-40416075
+  - paper-pmid-40821894
+  - paper-pmid-41047021
+  - paper-pmid-41295098
+  - shi2021-tongue-pulse-fatigue
+  - surv-pmid-37559828
 - id: hist-2018-constitution-identification-
   links:
     DOI: https://doi.org/10.1109/cisp-bmei.2018.8633075
@@ -9486,6 +9546,11 @@ items:
   - survey-pmid-38464717
   - surv-pmid-38715181
   - paper-pmid-36825238
+  - paper-pmid-40821894
+  - paper-pmid-41601873
+  - surv-pmid-37559828
+  - tcm-inquiry-philosophy
+  - paper-tcm2vec
 - id: hist-2022-deep-learning-multi-label-to
   links:
     DOI: https://doi.org/10.1155/2022/3384209
@@ -9512,6 +9577,11 @@ items:
   - paper-pmid-34242868
   - surv-pmid-38715181
   - paper-pmid-42984981
+  - paper-pmid-38459518
+  - paper-pmid-39262664
+  - paper-pmid-39834879
+  - paper-tongue-bhatnagar-2024
+  - surv-pmid-37559828
 - id: hist-2022-research-and-application-of-
   links:
     DOI: https://doi.org/10.1177/20552076221124436
@@ -9533,6 +9603,7 @@ items:
   - paper-pmid-15490827
   - paper-pmid-24507094
   - paper-pmid-38274445
+  - surv-pmid-37559828
 - id: hist-2022-data-driven-based-four-exami
   links:
     DOI: https://doi.org/10.1016/j.dcmed.2022.12.004
@@ -9566,6 +9637,7 @@ items:
   - paper-pmid-33326391
   - pulse-smartphone-impedance
   - constitution-tap
+  - paper-tongue-zhong-coating-2023
 - id: hist-2013-tcmid
   links:
     DOI: https://doi.org/10.1093/nar/gks1100
@@ -9675,6 +9747,12 @@ items:
   - paper-pmid-37486750
   - paper-pmid-41987665
   - tcm-mkg-gnn
+  - he2022-hepatoprotective-tcm
+  - paper-pmid-26555441
+  - paper-pmid-34325669
+  - paper-pmid-36508783
+  - paper-tm-mc-2024
+  - tcmkd
 - id: hist-2019-etcm
   links:
     DOI: https://doi.org/10.1093/nar/gky987
@@ -9724,6 +9802,13 @@ items:
   - surv-pmid-37245871
   - paper-pmid-36719094
   - paper-pmid-37486750
+  - he2022-hepatoprotective-tcm
+  - paper-pmid-34325669
+  - paper-pmid-35591924
+  - paper-pmid-34413968
+  - paper-pmid-34603473
+  - paper-pmid-38868426
+  - tcm-ms-tox
 - id: hist-2023-etcm-v2-0
   links:
     DOI: https://doi.org/10.1016/j.apsb.2023.03.012
@@ -9795,6 +9880,8 @@ items:
   - surv-pmid-38197310
   - paper-pmid-41987665
   - paper-vietmedkg-2025
+  - eswa-tcm-2025
+  - paper-pmid-39834879
 - id: surv-mahaswetha2026-prmcm
   name: 'AI in TCM: multimodal data to pharmacology and clinical decision（PRMCM 综述）'
   year: 2026
@@ -11001,6 +11088,8 @@ items:
   license_note: The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.
   access_checked_at: '2026-12-27'
   reported_records: 182
+  related_ids:
+  - person-chen-hubiao-hkbu
 - id: ds-tradmpd
   name: TradMPD
   type: dataset
@@ -12125,12 +12214,14 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/39038795/
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11339528/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   related_ids:
   - lingdan
   - hf-lingdan
   - paper-tcmllm-pr-2024
   - person-zhou-xuezhong
+  - surv-li2025-multi-metabolite
+  - hist-2010-development-of-traditional-c
   doi: 10.1093/jamia/ocae087
   volume: '31'
   issue: '9'
@@ -16097,6 +16188,7 @@ items:
   verified_at: '2026-12-27'
   related_ids:
   - surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c
+  - eswa-tcm-2025
 - id: surv-tcm-insilico-tox
   name: 中药计算毒性研究小综述
   type: survey
@@ -16288,6 +16380,7 @@ items:
   - surv-pmid-34247564
   - surv-pmid-38715181
   - shi2021-tongue-pulse-fatigue
+  - hist-2017-diagnostic-method-of-diabete
 - id: pulse-chd-hht
   name: 希尔伯特–黄变换与随机森林的冠心病脉象识别
   type: resource
@@ -16320,6 +16413,7 @@ items:
   - hist-2021-ensemble-learning-based-puls
   - pulse-wgan
   - surv-pmid-34247564
+  - pulse-ppw-pregnancy
 - id: pulse-ppw-pregnancy
   name: 脉搏压力波与妊娠的机器学习对应
   type: resource
@@ -16356,6 +16450,8 @@ items:
   - surv-pmid-38715181
   - pulse-gamma-index
   - paper-pmid-22732024
+  - pulse-cnn9
+  - pulse-dcnn-wrist
 - id: face-mobilevit
   name: 统计特征与 MobileViT 的中医面色分类
   type: resource
@@ -16813,6 +16909,7 @@ items:
   - surv-tian2024
   - paper-ptm-2018
   - kg-tcm-health-2017
+  - tcm-inquiry-philosophy
 - id: face-tongue-dm
   name: 舌、面与舌下融合识别糖尿病
   type: resource
@@ -16942,6 +17039,9 @@ items:
   related_ids:
   - surv-pmid-38715181
   - tcm-bert-cnn-sd
+  - face-rx-conv
+  - hist-2021-automatic-construction-of-ch
+  - paper-pmid-33326391
 - id: kampo-virtual-patient
   name: 汉方问诊虚拟病人
   type: resource
@@ -17489,6 +17589,15 @@ items:
   - paper-pmid-41987665
   - hist-2023-etcm-v2-0
   - paper-tm-mc-2024
+  - hist-2014-tcmsp
+  - paper-pmid-30380087
+  - paper-pmid-33264402
+  - paper-pmid-34986599
+  - paper-pmid-35356545
+  - paper-pmid-36587232
+  - paper-pmid-36719094
+  - paper-pmid-37829020
+  - paper-pmid-38868426
 - id: tcm-bert-cnn-sd
   name: TCM-BERT-CNN 整体证候分类
   type: resource
@@ -17683,6 +17792,7 @@ items:
   related_ids:
   - surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c
   - paper-pmid-35003231
+  - an-ihp
 - id: aconite-incompat-rules
   name: 含反药的附子处方关联规则
   type: resource
@@ -17737,6 +17847,12 @@ items:
   related_ids:
   - paper-pmid-41987665
   - paper-pmid-37854059
+  - hist-2023-tcmbank
+  - paper-pmid-30380087
+  - paper-pmid-33264402
+  - paper-pmid-34986599
+  - surv-tcm-safety-outlook
+  - tcm-ms-tox
 - id: ds-classic-formula-key
   name: 古代经典名方关键信息表
   type: dataset
@@ -17846,6 +17962,9 @@ items:
   related_ids:
   - ds-kiom-kcmb
   - paper-pmid-29317897
+  - paper-pmid-24200041
+  - paper-pmid-33665087
+  - sasang-face-geom
 - id: sasang-face-geom
   name: 用面部几何特征区分四象体质
   type: resource
@@ -17859,7 +17978,10 @@ items:
   links:
     DOI: https://doi.org/10.1093/ecam/nep065
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-22899890
+  - sasang-fusion
 - id: constitution-body-image
   name: 面色与体型的中医体质图像辨识
   type: resource
@@ -17950,6 +18072,7 @@ items:
   - surv-wangl2025
   - pulse-dcnn-wrist
   - surv-pmid-34247564
+  - pulse-ppw-pregnancy
 - id: km-stroke-pi-agree
   name: 中风患者韩医四诊的观察者一致性
   type: resource
@@ -17993,6 +18116,8 @@ items:
   related_ids:
   - paper-pmid-41987665
   - paper-pmid-33834186
+  - ihpreten
+  - paper-pmid-30380087
 - id: ihp-cikm
   name: 配伍禁忌药对的监督学习框架
   type: resource
@@ -18072,6 +18197,10 @@ items:
   license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
   published_online: '2024-12-20'
   issue: '1'
+  related_ids:
+  - eswa-tcm-2025
+  - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
+  - hist-2019-etcm
 - id: tcm-cv-tox
   name: 基于结构相似的中药心血管毒性预测软件
   type: resource
@@ -18609,6 +18738,7 @@ items:
   - tcm-clinical-ner
   - tcm-symptom-ner
   - surv-pmid-38715181
+  - paper-pmid-36248956
 - id: gam-tcm-cdss
   name: 人工智能中医辅助诊断系统验证
   type: resource
@@ -18638,6 +18768,10 @@ items:
   - wang2022-syndrome-element-ai
   - surv-pmid-34247564
   - surv-pmid-38715181
+  - paper-pmid-34671408
+  - paper-pmid-37854059
+  - surv-chu2022-ai-cam-scoping
+  - surv-pmid-33763147
 - id: cpm-rx-monitor
   name: 基于知识图谱的中成药处方监测
   type: resource
@@ -18778,6 +18912,8 @@ items:
   - surv-zhao2015
   - wang2014-cf-syndrome-cprf
   - surv-pmid-37417927
+  - shi2021-tongue-pulse-fatigue
+  - surv-chu2022-ai-cam-scoping
 - id: face-control-transformer
   name: 可控 Transformer 面诊
   type: resource
@@ -18846,6 +18982,7 @@ items:
   - surv-zhao2015
   - wang2014-cf-syndrome-cprf
   - surv-pmid-34247564
+  - paper-pmid-22719781
 - id: t2dm-inquiry-lsm
   name: 上海 2 型糖尿病问诊证候识别
   type: resource
@@ -18915,6 +19052,7 @@ items:
   related_ids:
   - surv-pmid-34931589
   - surv-pmid-38715181
+  - paper-pmid-22101128
 - id: ggn-tcm-risk
   name: 肺磨玻璃结节的中医症状风险模型
   type: resource
@@ -23418,6 +23556,8 @@ items:
     团队论文: https://kmoa.khu.ac.kr/publications
   status: published
   verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-41282366
 - id: person-kim-changeop
   name: 金昌业
   type: person
@@ -28114,6 +28254,7 @@ items:
   - paper-tongue-qu-dnn-2017
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-33631276
+  - paper-pmid-32310809
 - id: hist-2010-drugcipher
   name: drugCIPHER（Zhao、李梢）：关联药理空间与基因组空间的药物靶点推断框架
   type: resource
@@ -28171,6 +28312,7 @@ items:
   - paper-pmid-36570335
   - paper-pmid-36825238
   - paper-pmid-42984981
+  - paper-pmid-42740897
 - id: shi2023-tongue-lung-cancer
   name: Shi 等：基于舌象的肺癌风险预警模型
   type: resource
@@ -28197,6 +28339,8 @@ items:
   - shi2021-tongue-pulse-fatigue
   - paper-pmid-36825238
   - paper-pmid-40854033
+  - hist-2017-diagnostic-method-of-diabete
+  - paper-pmid-32310809
 - id: li2025-acugraph-protocol
   name: Li 等：计算机与手法选穴辅助膝骨关节炎物理治疗的随机对照试验方案
   type: resource
@@ -28256,7 +28400,14 @@ items:
     论文: https://cmjournal.biomedcentral.com/articles/10.1186/s13020-025-01126-w
   doi: 10.1186/s13020-025-01126-w
   status: published
-  verified_at: '2026-11-12'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-42740897
+  - tonguevlm
+  - paper-pmid-38875060
+  - paper-pmid-39262664
+  - hkbu-smartphone-coating-2020
+  - paper-pmid-38459518
 - id: ahn2025-tci-research-priorities
   name: Ahn 等：世卫组织传统、补充与整合医学全球研究优先领域及与大语言模型的对照
   type: resource
@@ -28511,6 +28662,10 @@ items:
   related_ids:
   - surv-ma2023-chinmed-ml
   - surv-zeng2024-sfdm
+  - hist-2014-tcmsp
+  - hist-2019-etcm
+  - paper-pmid-29106634
+  - surv-artemisinin-a-miracle-of-traditional-chinese-med-2015-1e264fdd
 - id: shi2021-tongue-pulse-fatigue
   name: 用舌象和脉象区分疾病性与非疾病性疲劳
   type: resource
@@ -28538,6 +28693,8 @@ items:
   - hist-2020-artificial-intelligence-in-t
   - shi2023-tongue-lung-cancer
   - paper-pmid-39280030
+  - hist-2019-tooth-marked-tongue-recognit
+  - lip-color-svm
 - id: chen2022-dili-ai
   name: 用人工智能筛选中西药联用中的肝毒性化合物
   type: resource
@@ -28598,6 +28755,14 @@ items:
   - paper-pmid-33631276
   - paper-pmid-31662790
   - paper-pmid-34481072
+  - gam-tcm-cdss
+  - lip-color-svm
+  - paper-pmid-16092327
+  - paper-pmid-29651775
+  - paper-pmid-30546860
+  - paper-pmid-30888812
+  - tcm-symptom-ner
+  - yu2020-pdm-acup-fc-predict
 - id: surv-wang2021-ai-ra
   name: 人工智能、深度学习与云计算用于中西医诊治类风湿关节炎
   type: survey
@@ -28654,6 +28819,8 @@ items:
   - surv-wang2021-ai-ra
   - surv-zeng2024-sfdm
   - hist-2010-herb-network
+  - paper-pmid-29106634
+  - surv-progress-in-traditional-chinese-medicine-1995-2309fd78
 - id: tang2022-crc-tcm-prognosis
   name: 机器学习预后模型：中药对Ⅰ–Ⅲ期结直肠癌复发转移的影响
   type: resource
@@ -28760,7 +28927,9 @@ items:
     代码: https://github.com/cdutcmysy/ROIwise_FC_mancova
   doi: 10.3389/fnins.2020.559191
   status: published
-  verified_at: '2026-11-12'
+  verified_at: '2026-12-27'
+  related_ids:
+  - surv-chu2022-ai-cam-scoping
 - id: chen2021-herbal-group-hann
   name: 层次注意力网络检测中药处方中的功效特异药组
   type: resource
@@ -28808,6 +28977,7 @@ items:
   related_ids:
   - hist-2010-text-mining-for-traditional-
   - hist-2006-knowledge-discovery-in-tradi
+  - hist-2004-ontology-development-for-uni
 - id: cheung2010-cm-semantic-web
   name: 语义网用于中医药数据协调（社论）
   type: resource
@@ -28915,6 +29085,7 @@ items:
   verified_at: '2026-12-27'
   related_ids:
   - paper-pmid-42984981
+  - paper-mlec-qa-2021
 - id: surv-jing2018-hili
   name: 中药肝损伤与药物性肝损伤的比较（叙述性综述）
   type: survey
@@ -29139,6 +29310,7 @@ items:
   related_ids:
   - surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c
   - surv-zeng2024-sfdm
+  - paper-pmid-39831189
 - id: huang2020-pulse-highdim
   name: 基于高维特征的高精度脉诊分类
   type: resource
@@ -30702,6 +30874,7 @@ items:
   - paper-pmid-39669466
   - paper-tm-mc-2024
   - surv-pmid-37246728
+  - lingdan-jamia
 - id: surv-hanss2026-tcm-synthbio
   name: 'Han et al. 2026: Artificial intelligence and synthetic biology in traditional Chinese medicine: revolutionizing public health applications'
   type: survey
@@ -39026,6 +39199,11 @@ items:
   - surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d
   - survey-pmid-37724302
   - tcm-symptom-ner
+  - paper-pmid-36508783
+  - paper-pmid-38875060
+  - paper-pmid-39000825
+  - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
+  - paper-tongue-litesam
 - id: paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777
   name: The New Face of Traditional Chinese Medicine
   type: resource
@@ -39091,6 +39269,11 @@ items:
   - surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8
   - surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde
   - paper-pmid-17088869
+  - paper-pmid-17267151
+  - paper-pmid-36508783
+  - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
+  - wang2019-meridian-ml
+  - paper-tongue-litesam
 - id: surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d
   name: The quest for modernisation of traditional Chinese medicine
   type: survey
@@ -39150,6 +39333,7 @@ items:
   - paper-aiad-syndrome
   - surv-hong2025-ml-jpa
   - surv-zeng2024-sfdm
+  - surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828
 - id: paper-traditional-chinese-medicine-for-dementia-2021-981307d1
   name: Traditional Chinese medicine for dementia
   type: resource
@@ -39195,6 +39379,7 @@ items:
   - tcm-guideline-adherence
   - hist-2022-data-driven-based-four-exami
   - survey-pmid-38464717
+  - paper-pmid-42137180
 - id: paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73
   name: Traditional Chinese medicine in the Chinese health care system
   type: resource
@@ -39240,6 +39425,7 @@ items:
   summary_zh: Ling Yi Kong、Ren Xiang Tan 等于 2015.12.19 发表在 Natural Product Reports 的中医药综述论文，围绕“Artemisinin, a miracle of traditional Chinese medicine”展开系统研究与分析。
   related_ids:
   - surv-yip2025
+  - he2022-hepatoprotective-tcm
 - id: paper-traditional-chinese-medicine-in-treatment-of-met-2008-f5f0e0cb
   name: Traditional Chinese Medicine in Treatment of Metabolic Syndrome
   type: resource
@@ -39357,6 +39543,7 @@ items:
   related_ids:
   - surv-tian2024
   - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
+  - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
 - id: surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09
   name: Review of randomised controlled trials of traditional Chinese medicine
   type: survey
@@ -39509,6 +39696,7 @@ items:
   - surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c
   - paper-pmid-32351388
   - paper-pmid-36719094
+  - surv-traditional-chinese-medicine-in-covid-19-2021-f067988c
 - id: surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8
   name: Applications of Network Pharmacology in Traditional Chinese Medicine Research
   type: survey
@@ -39546,7 +39734,7 @@ items:
     DOI: https://doi.org/10.1016/j.molmed.2007.07.001
     PubMed: https://pubmed.ncbi.nlm.nih.gov/17644431/
   status: published
-  verified_at: '2026-12-21'
+  verified_at: '2026-12-27'
   date: 2007.07.18
   doi: 10.1016/j.molmed.2007.07.001
   venue: Trends in Molecular Medicine
@@ -39555,6 +39743,8 @@ items:
   - Simon Fraser University
   - Johannes Gutenberg University Mainz
   summary_zh: Thomas Efferth、Paul C. H. Li、V. Badireenath Konkimalla、Bernd Kaina 等于 2007.07.18 发表在 Trends in Molecular Medicine 的中医药综述论文，围绕“From traditional Chinese medicine to rational cancer therapy”展开系统研究与分析。
+  related_ids:
+  - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
 - id: paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49
   name: Anticancer Properties of Traditional Chinese Medicine
   type: resource
@@ -39599,6 +39789,12 @@ items:
   - paper-aiad-syndrome
   - paper-pmid-41786750
   - surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d
+  - paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8
+  - paper-traditional-chinese-medicine-2008-e0652043
+  - surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0
+  - surv-progress-in-traditional-chinese-medicine-1995-2309fd78
+  - paper-pmid-34603473
+  - tcm-ms-tox
 - id: surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8
   name: Traditional Chinese medicine and separation science
   type: survey
@@ -39742,6 +39938,8 @@ items:
   - wang2014-cf-syndrome-cprf
   - surv-pmid-34247564
   - surv-pmid-38197310
+  - hkbu-smartphone-coating-2020
+  - paper-pmid-38868426
 - id: paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565
   name: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine
   type: resource
@@ -42700,6 +42898,7 @@ items:
   - paper-pmid-37854059
   - paper-pmid-35597515
   - surv-chu2022-ai-cam-scoping
+  - hist-2010-development-of-traditional-c
 - id: surv-pmid-42743664
   name: 'From convolutional neural networks to large foundation models: A systematic review of deep learning for intelligent tongue diagnosis'
   title_zh: 从卷积网络到基础模型的智能舌诊系统综述
@@ -42815,6 +43014,17 @@ items:
   - paper-pmid-32831901
   - survey-pmid-37724302
   - paper-pmid-36825238
+  - paper-pmid-20532648
+  - paper-pmid-26246842
+  - paper-pmid-35300068
+  - paper-pmid-36677112
+  - paper-pmid-39000825
+  - paper-pmid-41601873
+  - paper-tongue-guo-contour-2016
+  - paper-tongue-li-matting-2017
+  - surv-chu2022-ai-cam-scoping
+  - survey-pmid-28916930
+  - tcm-tongue-icl
 - id: paper-pmid-15490827
   name: Computerized tongue diagnosis based on Bayesian networks
   title_zh: 用贝叶斯网络研究计算机舌诊
@@ -42863,6 +43073,15 @@ items:
   - surv-zhao2015
   - survey-pmid-30949431
   - surv-pmid-34247564
+  - paper-pmid-20532648
+  - paper-pmid-22585104
+  - paper-pmid-29065640
+  - paper-pmid-38550262
+  - paper-tongue-bhatnagar-2024
+  - paper-tongue-kawanabe-2016
+  - paper-tongue-kawanabe-2020
+  - paper-tongue-li-level-set-2010
+  - paper-pmid-37035725
 - id: paper-pmid-43208884
   name: 'A vision-based projection and laser guidance system for back acupoint localization: system design and evaluation'
   title_zh: 背部穴位定位的视觉投影系统如何验证
@@ -43109,6 +43328,9 @@ items:
   - paper-pmid-41987665
   - paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73
   - hist-2013-tcmid
+  - hist-2014-tcmsp
+  - paper-traditional-chinese-medicine-2008-e0652043
+  - surv-progress-in-traditional-chinese-medicine-1995-2309fd78
 - id: paper-pmid-32680474
   name: 'WHO Trial Registration Data Set (TRDS) extension for traditional Chinese medicine 2020: recommendations, explanation, and elaboration'
   title_zh: 中医药临床试验注册字段如何扩展
@@ -45041,6 +45263,9 @@ items:
   volume: '10'
   issue: '3'
   pages: '100668'
+  related_ids:
+  - paper-pmid-38100393
+  - sasang-fusion
 - id: paper-pmid-42253198
   name: A Multimodal Deep Learning Model for Objective Identification of Sub-health Status in Traditional Chinese Medicine
   title_zh: 舌像、面像和热成像加入专家经验后，分类结果怎样变化
@@ -45173,6 +45398,8 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - hist-2020-artificial-intelligence-in-t
+  - paper-traditional-chinese-medicine-2008-e0652043
+  - liu2025-constitution-tongue
 - id: paper-pmid-36374441
   name: Classifying Chinese Medicine Constitution Using Multimodal Deep-Learning Model
   title_zh: 舌、面、脉和问卷信息在哪一步合并更合适
@@ -45213,6 +45440,7 @@ items:
   - paper-pmid-33326391
   - paper-pmid-32310809
   - tcm-bert-cnn-sd
+  - tonguevlm
 - id: paper-pmid-37545883
   name: Image recognition of traditional Chinese medicine based on deep learning
   title_zh: 中药材图像识别怎样结合卷积与注意力机制
@@ -45430,6 +45658,7 @@ items:
   - surv-zeng2024-sfdm
   - tcm-bert-cnn-sd
   - surv-chu2020
+  - gam-tcm-cdss
 - id: ds-tcmphal
   name: TCMPHal
   title_zh: TCMPHal 中药学问答幻觉检测数据集
@@ -46429,6 +46658,13 @@ items:
   - paper-pmid-29307471
   - survey-pmid-30949431
   - survey-pmid-37724302
+  - paper-pmid-26246842
+  - paper-pmid-26525056
+  - paper-pmid-29065640
+  - paper-pmid-41295098
+  - paper-tdccn-tongue-color
+  - paper-tongue-kawanabe-2020
+  - paper-tongue-wang-color-2013
 - id: paper-tdccn-tongue-color
   name: 'TDCCN: A Two-Phase Deep Color Correction Network for Traditional Chinese Medicine Tongue Images'
   title_zh: TDCCN 分两步校正中医舌像颜色
@@ -46466,6 +46702,7 @@ items:
   related_ids:
   - surv-pmid-37559828
   - paper-pmid-41295098
+  - paper-pmid-20840903
 - id: paper-pmid-41295098
   name: A Deep Regression Model for Tongue Image Color Correction Based on CNN
   title_zh: TococoNet 用卷积网络校正舌像偏色
@@ -46508,6 +46745,8 @@ items:
   - paper-pmid-28050555
   - paper-pmid-36677112
   - paper-tdccn-tongue-color
+  - hist-2019-tooth-marked-tongue-recognit
+  - paper-pmid-20840903
 - id: paper-pmid-41601873
   name: 'Tongue image analysis for accurate prediction of nutritional risk screening in cancer patients during radiochemotherapy: a feature selection network and aliasing attention mechanism approach'
   title_zh: 用舌像研究放化疗期间的营养风险评分
@@ -46558,6 +46797,8 @@ items:
   date: 2026.01.12
   related_ids:
   - paper-pmid-34756217
+  - hist-2021-automatic-construction-of-ch
+  - paper-pmid-16092327
 - id: paper-pmid-36873141
   name: Application of machine learning in Chinese medicine differentiation of dampness-heat pattern in patients with type 2 diabetes mellitus
   title_zh: 从问卷信息辨识 2 型糖尿病湿热证
@@ -46856,6 +47097,7 @@ items:
   - paper-pmid-30380087
   - surv-li2025-multi-metabolite
   - paper-pmid-39577557
+  - tcmkd
 - id: ds-chinese-medicinal-blossoms
   name: Image dataset on the Chinese medicinal blossoms for classification through convolutional neural network
   title_zh: 12 类药用花卉图像分类数据
@@ -47076,6 +47318,7 @@ items:
   - surv-chu2020
   - surv-lukman2007
   - paper-pmid-17088869
+  - paper-pmid-34330257
 - id: paper-pmid-41998246
   name: Deep learning driven personalized paths for TCM graduate education
   title_zh: 为中医研究生推荐个性化学习路径
@@ -47441,6 +47684,8 @@ items:
   date: 2024.09.15
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - person-han-dongran
 - id: paper-pmid-35692572
   name: 'Establishing a Regulatory Science System for Supervising the Application of Artificial Intelligence for Traditional Chinese Medicine: A Methodological Framework'
   title_zh: 中医 AI 监管评价框架如何研究
@@ -47607,6 +47852,7 @@ items:
   - paper-pmid-31662790
   - paper-pmid-17281824
   - paper-pmid-24159343
+  - gam-tcm-cdss
 - id: paper-pmid-31662790
   name: 'An Ontology-Based Artificial Intelligence Model for Medicine Side-Effect Prediction: Taking Traditional Chinese Medicine as an Example'
   title_zh: 用本体组织中药不良反应预测信息
@@ -47656,6 +47902,11 @@ items:
   - paper-pmid-22732024
   - surv-chu2022-ai-cam-scoping
   - surv-pmid-33763147
+  - hist-2004-ontology-development-for-uni
+  - hist-2010-development-of-traditional-c
+  - kg-tcm-health-2017
+  - paper-pmid-15350620
+  - surv-lukman2007
 - id: paper-pmid-17267151
   name: Are herb-pairs of traditional Chinese medicine distinguishable from others? Pattern analysis and artificial intelligence classification study of traditionally defined herbal properties
   title_zh: 计算机能否识别传统药对
@@ -47699,6 +47950,7 @@ items:
   - surv-pmid-39588057
   - hist-2010-herb-network
   - surv-chu2022-ai-cam-scoping
+  - surv-progress-in-traditional-chinese-medicine-1995-2309fd78
 - id: plm-chinese-medicine-name-9pinus
   name: macbert-base-chinese-medicine-recognition
   title_zh: 中文药名识别模型
@@ -47878,6 +48130,7 @@ items:
   - paper-pmid-32831901
   - paper-pmid-40630393
   - paper-pmid-42137180
+  - hist-2019-tooth-marked-tongue-recognit
 - id: paper-pmid-40416075
   name: 'SSC-Net: A multi-task joint learning network for tongue image segmentation and multi-label classification'
   title_zh: SSC-Net 同时分割舌体和识别舌象标签
@@ -47921,6 +48174,8 @@ items:
   - surv-pmid-37559828
   - paper-pmid-35328206
   - hist-2020-artificial-intelligence-in-t
+  - hist-2019-tooth-marked-tongue-recognit
+  - paper-pmid-32310809
 - id: paper-pmid-40821894
   name: The contrastive learning method in tongue image representation learning and its significance in intelligent diagnosis
   title_zh: 用对比学习提取舌像特征
@@ -47966,6 +48221,8 @@ items:
   - surv-pmid-37559828
   - paper-pmid-34756217
   - paper-pmid-35986968
+  - hist-2019-tooth-marked-tongue-recognit
+  - hist-2021-automatic-construction-of-ch
 - id: paper-pmid-38759050
   name: Intelligent quality control of traditional chinese medical tongue diagnosis images based on deep learning
   title_zh: 拍摄后如何自动检查舌像质量
@@ -48054,6 +48311,8 @@ items:
   - constitution-tap
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-40630393
+  - paper-pmid-15490827
+  - paper-pmid-37035725
 - id: surv-pmid-37559828
   name: A survey of artificial intelligence in tongue image for disease diagnosis and syndrome differentiation
   title_zh: 从校色到辨证的舌像 AI 方法综述
@@ -48122,6 +48381,12 @@ items:
   - hkbu-smartphone-coating-2020
   - paper-pmid-35328206
   - paper-pmid-40821894
+  - hist-2019-tooth-marked-tongue-recognit
+  - hist-2021-automatic-construction-of-ch
+  - hist-2022-deep-learning-multi-label-to
+  - hist-2022-research-and-application-of-
+  - paper-pmid-32310809
+  - paper-pmid-37035725
 - id: paper-pmid-36993786
   name: Objective evaluation of tongue diagnosis ability using a tongue diagnosis e-learning/e-assessment system based on a standardized tongue image database
   title_zh: 日本汉方舌诊教学中的颜色判断测试
@@ -48235,6 +48500,7 @@ items:
   - paper-tongue-wang-color-2013
   - paper-pmid-34242868
   - paper-pmid-38459518
+  - hist-2019-tooth-marked-tongue-recognit
 - id: paper-pmid-36203936
   name: Automatic tongue image quality assessment using a multi-task deep learning model
   title_zh: 用多任务学习评估舌像采集质量
@@ -48281,6 +48547,8 @@ items:
   - survey-pmid-37724302
   - surv-pmid-37559828
   - paper-pmid-38459518
+  - hist-2019-tooth-marked-tongue-recognit
+  - paper-pmid-32310809
 - id: paper-pmid-36570335
   name: Tongue Image Texture Classification Based on Image Inpainting and Convolutional Neural Network
   title_zh: 图像修复怎样影响舌质老嫩分类
@@ -48668,6 +48936,10 @@ items:
   - paper-pmid-40025207
   - surv-pmid-37559828
   - paper-pmid-36185091
+  - paper-pmid-16092327
+  - paper-pmid-16355442
+  - paper-pmid-20840903
+  - paper-pmid-21509670
 - id: paper-pmid-41620365
   name: A hierarchical and interpretable machine learning model for acupoint determination
   title_zh: 从症状文本到选穴记录的分层分类
@@ -49672,6 +49944,8 @@ items:
   related_ids:
   - paper-pmid-25574179
   - paper-pmid-26539224
+  - surv-chu2022-ai-cam-scoping
+  - hist-2010-development-of-traditional-c
 - id: pat-kr100889014b1
   name: 图分割提取舌体轮廓
   type: patent
@@ -50579,6 +50853,8 @@ items:
   supervision_level: masters
   supervision_source: https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - person-gu-ning-nju
 - id: person-she-kankan
   name: 佘侃侃
   type: person
@@ -51820,6 +52096,9 @@ items:
   - paper-pmid-43126290
   - gpt4-tw-tcm-exam
   - surv-chu2020
+  - hist-2004-ontology-development-for-uni
+  - paper-pmid-33665087
+  - paper-pmid-34064891
   correction_doi: 10.1371/journal.pdig.0001000
   correction_date: '2025-09-03'
   first_publication_date: '2023-12-15'
@@ -52187,8 +52466,11 @@ items:
   links:
     主页: https://xxy.hbucm.edu.cn/info/1491/11352.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public institutional profile. Link and original summary only.
+  related_ids:
+  - paper-pmid-32297869
+  - paper-pmid-33679271
 - id: person-si-xingyong
   name: 司兴勇
   type: person
@@ -53285,6 +53567,7 @@ items:
   - survey-pmid-30949431
   - paper-pmid-34242868
   - paper-pmid-41054419
+  - paper-pmid-35308037
 - id: paper-pmid-37125807
   name: Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application
   title_zh: 舌体分割模型的比较与操作演示
@@ -53577,6 +53860,13 @@ items:
   - surv-pmid-34247564
   - paper-pmid-28050555
   - paper-pmid-23226834
+  - paper-pmid-20532648
+  - paper-pmid-20574797
+  - paper-pmid-22585104
+  - paper-pmid-26246842
+  - paper-tongue-zhang-fissure-2018
+  - paper-pmid-24868237
+  - paper-pmid-37035725
 - id: ds-tongue-fld
   name: Tongue-FLD 舌照与超声分组研究资料
   type: dataset
@@ -54328,6 +54618,8 @@ items:
   supervision_source: https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN
   supervision_level: doctoral
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - tree-organized-qa
 - id: person-zhang-kang-must
   name: 张康
   type: person
@@ -55187,6 +55479,7 @@ items:
   related_ids:
   - paper-pmid-40328309
   - paper-pmid-39238154
+  - paper-pmid-34603473
 - id: paper-pmid-39238154
   name: Ontology of clinical practice guidelines for Integrated Traditional Chinese and Western Medicine
   title_zh: 将中西医结合临床指南组织成可计算的知识
@@ -55330,6 +55623,10 @@ items:
   - hist-2019-an-ontological-framework-for
   - paper-pmid-30380087
   - person-zhu-yan
+  - paper-pmid-36321178
+  - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
+  - paper-pmid-29106634
+  - hist-2019-etcm
 - id: paper-pmid-35083328
   name: The Construction Model of the TCM Clinical Knowledge Coding Database Based on Knowledge Organization
   title_zh: 中医电子病历中的临床知识编码
@@ -55408,6 +55705,9 @@ items:
   - paper-pmid-24734118
   - tcm-clinical-ner
   - hist-2021-automatic-construction-of-ch
+  - paper-pmid-36248956
+  - paper-pmid-33264402
+  - hist-2019-etcm
 - id: paper-pmid-23533534
   name: Ontology-oriented diagnostic system for traditional Chinese medicine based on relation refinement
   title_zh: 早期本体推理与中医辅助问答系统
@@ -55637,6 +55937,10 @@ items:
   - paper-pmid-38550262
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-39163187
+  - paper-pmid-32310809
+  - paper-pmid-39288059
+  - paper-tongue-litesam
+  - paper-tonguesam
 - id: paper-pmid-38560340
   name: Suggestion for Objective Evaluation of Comparative Pulse Diagnosis
   title_zh: 韩医比较脉诊的强度记录方案
@@ -55703,6 +56007,10 @@ items:
   - paper-pmid-34367271
   - paper-tongue-guo-contour-2016
   - paper-pmid-32831901
+  - paper-pmid-16092327
+  - paper-pmid-31933225
+  - paper-pmid-32310809
+  - paper-traditional-chinese-medicine-2008-e0652043
 - id: paper-pmid-41047021
   name: Accurate fatty liver disease diagnosis with a multi-source feature fusion model on the segmented tongue image dataset
   title_zh: MFF-TDF 舌照与生理指标的多来源融合
@@ -55750,6 +56058,8 @@ items:
   - paper-pmid-34242868
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-36825238
+  - hist-2019-tooth-marked-tongue-recognit
+  - paper-pmid-32310809
 - id: survey-pmid-37724302
   name: Digital tongue image analyses for health assessment
   title_zh: 数字舌照分析的颜色、形态与纹理方法
@@ -55905,6 +56215,8 @@ items:
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-28050555
   - surv-pmid-38715181
+  - paper-pmid-38459518
+  - paper-tongue-zhang-fissure-2018
 - id: paper-pmid-33326391
   name: Graph Based Multichannel Feature Fusion for Wrist Pulse Diagnosis
   title_zh: 用图卷积融合多通道腕脉信号
@@ -55948,6 +56260,7 @@ items:
   - surv-hong2025-ml-jpa
   - survey-pmid-38464717
   - surv-pmid-38715181
+  - tcm-inquiry-philosophy
 - id: paper-pmid-34861617
   name: Wrist pulse diagnosis of stable coronary heart disease based on acoustics waveforms
   title_zh: 从腕部脉搏声学信号提取分类特征
@@ -56346,6 +56659,8 @@ items:
   - paper-pmid-40896354
   - paper-pmid-41373314
   - paper-pmid-35660982
+  - paper-pmid-18002520
+  - paper-pmid-31405133
 - id: survey-pmid-32908491
   name: 'Machine Learning in Neuroimaging: A New Approach to Understand Acupuncture for Neuroplasticity'
   title_zh: 机器学习与针灸神经影像研究综述
@@ -57903,6 +58218,11 @@ items:
   - paper-tongue-li-realtime-2019
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-36825238
+  - hist-2022-deep-learning-multi-label-to
+  - hist-2023-tcmbank
+  - paper-pllm-herb-2017
+  - paper-pmid-32310809
+  - tcmkg
 - id: paper-pmid-41054419
   name: 'AI-driven multimodal fusion of tongue images and clinical indicators for identifying MAFLD patients at risk of coronary artery disease: An exploratory study'
   title_zh: 舌照与临床资料的多模态分组研究
@@ -57995,6 +58315,8 @@ items:
   - paper-pmid-27313640
   - paper-pmid-22924055
   - paper-pmid-32702810
+  - paper-pmid-23226834
+  - surv-tian2023-atm-four-dx
 - id: paper-pmid-39281508
   name: Pulse signal may be a key bridge connecting cardiology and pulse diagnosis of TCM
   title_zh: 腕部六路脉搏信号的差异
@@ -58059,6 +58381,8 @@ items:
   - paper-pmid-34242868
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-41047021
+  - hist-2022-deep-learning-multi-label-to
+  - liu2025-constitution-tongue
 - id: paper-pmid-40854033
   name: 'Tongue Image-Based Diagnosis of Acute Respiratory Tract Infection Using Machine Learning: Algorithm Development and Validation'
   title_zh: 急性呼吸道感染研究中的舌照分类
@@ -58105,6 +58429,7 @@ items:
   - paper-pmid-34756217
   - survey-pmid-30949431
   - paper-pmid-28465706
+  - paper-pmid-32310809
 - id: paper-pmid-35986968
   name: A multi-step approach for tongue image classification in patients with diabetes
   title_zh: 糖尿病人群舌照的聚类与可视化
@@ -58290,6 +58615,8 @@ items:
   - paper-tongue-shi-snake-2013
   - paper-tongue-li-hsv-2017
   - paper-pmid-36185091
+  - paper-pmid-16092327
+  - paper-pmid-32310809
 - id: paper-pmid-32310809
   name: Multi-Task Joint Learning Model for Segmenting and Classifying Tongue Images Using a Deep Neural Network
   title_zh: 同时分割舌体与分类舌照
@@ -58345,6 +58672,20 @@ items:
   - survey-pmid-37724302
   - surv-pmid-38715181
   - paper-pmid-36825238
+  - paper-pmid-35300068
+  - paper-pmid-36203936
+  - paper-pmid-39000825
+  - paper-pmid-39834879
+  - paper-pmid-40416075
+  - paper-pmid-40630393
+  - paper-pmid-40854033
+  - paper-pmid-41047021
+  - shi2023-tongue-lung-cancer
+  - surv-pmid-37559828
+  - tcm-tongue-icl
+  - tonguenet
+  - paper-tongue-guo-contour-2016
+  - paper-pmid-39288059
 - id: paper-pmid-33952228
   name: Tongue image quality assessment based on a deep convolutional neural network
   title_zh: 先判断舌照是否合格
@@ -58459,6 +58800,7 @@ items:
   - paper-pmid-36185091
   - paper-pmid-40854033
   - paper-tongue-bhatnagar-2024
+  - hist-2012-automated-tongue-feature-ext
 - id: survey-pmid-28916930
   name: Tongue Image Analysis and Its Mobile App Development for Health Diagnosis
   title_zh: 舌照分析如何迁移到手机端
@@ -58503,6 +58845,7 @@ items:
   - paper-pmid-10661393
   - paper-pmid-37125807
   - paper-tongue-bhatnagar-2024
+  - paper-pmid-16092327
 - id: survey-pmid-30949431
   name: Advances in automated tongue diagnosis techniques
   title_zh: 自动舌诊的主要图像处理环节
@@ -58646,6 +58989,7 @@ items:
   - paper-pmid-22924055
   - paper-pmid-29480863
   - paper-pmid-39831189
+  - paper-pmid-23226834
 - id: paper-pmid-34840700
   name: Application of U-Net with Global Convolution Network Module in Computer-Aided Tongue Diagnosis
   title_zh: 舌裂纹图像的分割研究
@@ -58881,6 +59225,8 @@ items:
   related_ids:
   - paper-pmid-36677112
   - paper-pmid-17920813
+  - hist-2012-automated-tongue-feature-ext
+  - paper-pmid-24868237
 - id: paper-pmid-24146488
   name: Three-dimensional motion of the radial artery and the spatiality, rhythmicity, formability and intensity of TCM pulse diagnosis
   title_zh: 脉诊研究中的桡动脉三维运动
@@ -58935,6 +59281,7 @@ items:
   - paper-pmid-35047962
   - paper-pmid-36993786
   - tcm-tongue-icl
+  - paper-pmid-21509670
 - id: paper-pmid-24507094
   name: Computerized tongue image segmentation via the double geo-vector flow
   title_zh: 分区提取舌体轮廓
@@ -59569,6 +59916,8 @@ items:
   date: 2003.05.01
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-15383248
 - id: paper-pmid-17281356
   name: Tongue area extraction in tongue diagnosis of traditional chinese medicine
   title_zh: 用分水岭与活动轮廓提取舌体
@@ -59640,6 +59989,7 @@ items:
   related_ids:
   - hist-2006-knowledge-discovery-in-tradi
   - survey-pmid-37724302
+  - survey-pmid-15339625
 - id: paper-pmid-34190462
   name: Discussion on current state and research strategies of inter-disciplines of acupuncture-moxibustion and artificial intelligence
   title_zh: 针灸设备与人工智能的交叉研究方向
@@ -60188,7 +60538,7 @@ items:
     2026 博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf
     博士目录: https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
   year_basis: 查阅公开目录或学校介绍的年份
   supervision_level: doctoral
@@ -60196,6 +60546,9 @@ items:
   supervision_checked_at: '2026-12-26'
   supervision_source_year: 2027
   supervision_source_page: 7
+  related_ids:
+  - paper-pmid-41908492
+  - paper-pmid-41146675
 - id: person-xu-gang-shutcm
   name: 徐刚
   type: person
@@ -60308,6 +60661,10 @@ items:
   supervision_checked_at: '2026-12-26'
   supervision_source_year: 2027
   supervision_source_page: 5
+  related_ids:
+  - tcm-exam-llm-eval
+  - paper-pmid-39278905
+  - paper-pmid-38871800
 - id: person-lu-tao-bucm
   name: 卢涛
   type: person
@@ -60325,7 +60682,7 @@ items:
     申请审核: https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf
     博士目录: https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.
   year_basis: 查阅公开目录或学校介绍的年份
   supervision_level: doctoral
@@ -60333,6 +60690,9 @@ items:
   supervision_checked_at: '2026-12-26'
   supervision_source_year: 2027
   supervision_source_page: 8
+  related_ids:
+  - paper-pmid-41052013
+  - paper-pmid-40788935
 - id: person-chen-weiheng
   name: 陈卫衡
   type: person
@@ -63115,6 +63475,14 @@ items:
   - paper-pmid-17088869
   - hist-2013-tcmid
   - tcmkd
+  - hist-2014-tcmsp
+  - paper-pmid-21097881
+  - paper-pmid-21253603
+  - paper-pmid-28588237
+  - paper-pmid-29106634
+  - paper-pmid-30380087
+  - paper-pmid-33264402
+  - paper-pmid-34986599
   license_note: Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.
   status: published
   verified_at: '2026-12-27'
@@ -63723,6 +64091,9 @@ items:
   - paper-pmid-30369958
   - surv-pmid-37559828
   - surv-pmid-37417927
+  - paper-pmid-23226834
+  - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
+  - liu2025-constitution-tongue
   license_note: Europe PMC lists CC BY for this article. Check image and third-party rights separately. Only metadata and an original note are indexed.
   status: published
   verified_at: '2026-12-27'
@@ -63922,6 +64293,8 @@ items:
   license_note: The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.
   status: published
   verified_at: '2026-12-27'
+  related_ids:
+  - ds-hkbu-cmsd
 - id: ds-hkbu-cmsd
   type: dataset
   section: 中药组方 / 提取物
@@ -63946,6 +64319,8 @@ items:
   license_note: The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.
   status: published
   verified_at: '2026-12-27'
+  related_ids:
+  - ds-hkbu-mpid
 - id: ds-tcm-tbosd
   name: TCM-TBOSD
   type: dataset
@@ -66935,6 +67310,7 @@ items:
   related_ids:
   - paper-pmid-37545883
   - survey-pmid-38464717
+  - kg-tcm-health-2017
 - id: tool-tcm-sd-group-eval
   name: TCM-SD · group-controlled evaluation
   source_title: 'Long-tailed TCM-SD syndrome classification: code for group-controlled evaluation, calibration and selective prediction'
@@ -67423,6 +67799,7 @@ items:
   - paper-aiad-syndrome
   - surv-tian2024
   - surv-yip2025
+  - paper-pmid-39000825
 - id: paper-pmid-35773641
   type: resource
   name: Incorporation of complementary and traditional medicine in ICD-11
@@ -70586,6 +70963,9 @@ items:
   - paper-pmid-37486750
   - paper-pmid-17088869
   - hist-2013-tcmid
+  - hist-2014-tcmsp
+  - paper-pmid-18854039
+  - paper-pmid-21253603
 - id: ds-pharmdb-k
   type: dataset
   name: PharmDB-K
@@ -70703,6 +71083,7 @@ items:
   - paper-pmid-35306140
   - paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777
   - paper-pmid-17088869
+  - paper-pmid-21253603
 - id: paper-pmid-24344970
   name: 'CVDHD: a cardiovascular disease herbal database for drug discovery and network pharmacology'
   paper_title: 'CVDHD: a cardiovascular disease herbal database for drug discovery and network pharmacology'
@@ -70801,6 +71182,9 @@ items:
   - paper-pmid-41243954
   - paper-pmid-41987665
   - tcm-mkg-gnn
+  - eswa-tcm-2025
+  - paper-tm-mc-2024
+  - tcmkd
 - id: paper-pmid-35306140
   name: 'LTM-TCM: A comprehensive database for the linking of Traditional Chinese Medicine with modern medicine at molecular and phenotypic levels'
   paper_title: 'LTM-TCM: A comprehensive database for the linking of Traditional Chinese Medicine with modern medicine at molecular and phenotypic levels'
@@ -70887,6 +71271,9 @@ items:
   status: published
   related_ids:
   - ds-sofda
+  - tcmkd
+  - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
+  - hist-2019-etcm
 - id: paper-pmid-33294505
   name: 'Dataset of materia medica in Sowa Rigpa: Tibetan medicine botanicals and Gawé Dorjé''s classification system'
   paper_title: 'Dataset of materia medica in Sowa Rigpa: Tibetan medicine botanicals and Gawé Dorjé''s classification system'
@@ -71010,6 +71397,7 @@ items:
   - surv-li2025-multi-metabolite
   - surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8
   - paper-pmid-37486750
+  - paper-tm-mc-2024
 - id: paper-pmid-21253603
   name: 'TCM Database@Taiwan: the world''s largest traditional Chinese medicine database for drug screening in silico'
   paper_title: 'TCM Database@Taiwan: the world''s largest traditional Chinese medicine database for drug screening in silico'
@@ -71059,6 +71447,9 @@ items:
   - paper-pmid-29106634
   - paper-pmid-37486750
   - paper-vietmedkg-2025
+  - paper-pmid-25970778
+  - paper-pmid-26555441
+  - paper-tm-mc-2024
 - id: paper-pmid-29420025
   name: 'TCMAnalyzer: A Chemo- and Bioinformatics Web Service for Analyzing Traditional Chinese Medicine'
   paper_title: 'TCMAnalyzer: A Chemo- and Bioinformatics Web Service for Analyzing Traditional Chinese Medicine'
@@ -71153,6 +71544,7 @@ items:
   - surv-zhao2015
   - tcm-clinical-ner
   - surv-pmid-38197310
+  - paper-pmid-26555441
 - id: paper-pmid-35591924
   name: 'TCMPG: an integrative database for traditional Chinese medicine plant genomes'
   paper_title: 'TCMPG: an integrative database for traditional Chinese medicine plant genomes'
@@ -71186,6 +71578,9 @@ items:
   - ds-tcmpg
   - paper-pmid-37897343
   - hist-2013-tcmid
+  - hist-2019-etcm
+  - paper-pmid-29106634
+  - paper-pmid-33264402
 - id: paper-pmid-38471316
   name: 'TCMSSD: A comprehensive database focused on syndrome standardization'
   paper_title: 'TCMSSD: A comprehensive database focused on syndrome standardization'
@@ -71273,6 +71668,7 @@ items:
   - paper-pmid-33264402
   - paper-pmid-37486750
   - paper-pmid-37897343
+  - surv-chu2022-ai-cam-scoping
 - id: paper-tcmpg-2-2024
   name: 'TCMPG 2.0: an enhanced database of traditional Chinese medicine plant genomes'
   paper_title: 'TCMPG 2.0: an enhanced database of traditional Chinese medicine plant genomes'
@@ -71418,6 +71814,8 @@ items:
   article_number: '107466'
   verified_at: '2026-12-27'
   status: published
+  related_ids:
+  - paper-pmid-39669466
 - id: paper-pmid-39669466
   name: 'Enhancing traditional Chinese medical named entity recognition with Dyn-Att Net: a dynamic attention approach'
   paper_title: 'Enhancing traditional Chinese medical named entity recognition with Dyn-Att Net: a dynamic attention approach'
@@ -71447,6 +71845,8 @@ items:
   - surv-li2025-multi-metabolite
   - surv-chu2020
   - surv-pmid-37417927
+  - paper-pmid-37742417
+  - tcm-symptom-ner
 - id: paper-pmid-26224335
   name: Extracting relations from traditional Chinese medicine literature via heterogeneous entity networks
   paper_title: Extracting relations from traditional Chinese medicine literature via heterogeneous entity networks
@@ -71567,6 +71967,8 @@ items:
   - run_TCM.py
   - run_i2b2.py
   - text_model.py
+  related_ids:
+  - cpmi-chatglm
 - id: patent-cn108549639a
   name: 从医案句子里标出术语位置
   type: patent
@@ -72837,6 +73239,7 @@ items:
   - tcm-clinical-ner
   - tcm-symptom-ner
   - surv-pmid-37417927
+  - breast-tcm-nn
 - id: paper-pmid-38727475
   name: Establishment of a Dataset for the Traditional Korean Medicine Examination in Healthy Adults
   venue: Healthcare
@@ -72937,6 +73340,8 @@ items:
   article_number: '1495841'
   related_ids:
   - paper-pmid-38303427
+  - paper-pmid-34413968
+  - tcm-span-ds-ner
 - id: paper-pmid-38303474
   name: A study on pharmaceutical text relationship extraction based on heterogeneous graph neural networks
   venue: Mathematical Biosciences and Engineering
@@ -74032,6 +74437,7 @@ items:
   pages: '2059'
   related_ids:
   - ds-donguibogam-editions
+  - paper-pmid-38100393
 - id: paper-pmid-35024336
   status: published
   summary_zh: 作者从 30 类疾病的 421 项随机试验统计 60 个五输穴的使用频率，再通过多维尺度分析和聚类比较选穴模式。
@@ -74797,6 +75203,7 @@ items:
   pages: '307'
   related_ids:
   - lee2015-pulse-htn-pilot
+  - sasang-fusion
 - id: paper-pmid-29317897
   status: published
   summary_zh: 研究回看 2012 年融合方法，重新筛选变量，并考虑年龄和类别分布来划分样本。文中重点报告部分亚组的灵敏度变化，不能当作全体准确率。
@@ -76602,6 +77009,8 @@ items:
   date: 2017.11.06
   access_checked_at: '2026-12-27'
   source_title: Distributed Representation for Traditional Chinese Medicine Herb via Deep Learning Models
+  related_ids:
+  - paper-pmid-39834879
 - id: paper-osf-ec9d3
   status: published
   summary_zh: 计划梳理中医护理中有哪些人工智能应用、用于哪些场景。注册记录可用于核对综述问题和范围，尚不能据此判断效果。
@@ -76748,6 +77157,8 @@ items:
   related_ids:
   - tool-tcm2vec
   - person-ding-changsong
+  - cpmi-chatglm
+  - hist-2021-automatic-construction-of-ch
 - id: tool-tcm2vec
   status: published
   summary_zh: FMh2v 目录放预训练程序、无标签数据和中药别名表。DECNN 目录将单标签和多标签样例分开，另有分类模型。作者说明受商业数据限制，只公开了部分资料，不能按文件名推算样例数。
@@ -77312,6 +77723,9 @@ items:
   volume: '24'
   issue: '3'
   pages: 269-279
+  related_ids:
+  - paper-pmid-40630393
+  - paper-pmid-32310809
 - id: paper-pmid-42322934
   status: published
   summary_zh: 研究对 17 批共 3,670 份样本分别拍摄断面和侧面，涉及 2 个品种和 7 个产地。对比光谱和纹理特征时，先核对训练和测试是否按批次分开。
@@ -78298,6 +78712,7 @@ items:
   - paper-pmid-21423637
   - paper-pmid-24422750
   - lee2015-pulse-htn-pilot
+  - sasang-face-geom
 - id: paper-pmid-23843888
   status: published
   summary_zh: 研究纳入 298 名 50 岁及以上女性，以两名韩医师的独立评价为参照，用回归模型整合多种信息。
@@ -78421,6 +78836,10 @@ items:
   - person-kiom-0553
   - paper-pmid-30402119
   - paper-pmid-38930077
+  - paper-pmid-26543494
+  - hist-2012-automated-tongue-feature-ext
+  - paper-pmid-16355442
+  - paper-pmid-21509670
 - id: paper-pmid-30402119
   status: published
   summary_zh: 单中心研究招募 89 人，最终比较寒证 20 人和热证 30 人。研究结合舌象、身体测量与血液指标，并调整年龄、性别和收缩压。
@@ -80596,6 +81015,10 @@ items:
   - paper-pmid-37486750
   - paper-pmid-41987665
   - tcm-mkg-gnn
+  - an-ihp
+  - eswa-tcm-2025
+  - paper-tm-mc-2024
+  - tcmkd
 - id: paper-pmid-41947916
   status: published
   summary_zh: 团队分析两家医院的住院记录，研究不同患者群体中的处方组合与临床指标。观察到的差异可用来提出后续问题，疗效仍需专门研究。
@@ -80834,6 +81257,7 @@ items:
   - hist-2023-etcm-v2-0
   - hist-2013-tcmid
   - surv-pmid-37417927
+  - paper-pmid-11277710
 - id: paper-pmid-39508765
   status: published
   summary_zh: 作者用网络分析研究两千多年间方剂如何复用和重组已有成分。计数单位是文献收录的方剂，不能据此估计患者用药比例。
@@ -81905,6 +82329,7 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
   related_ids:
   - paper-pmid-32713918
+  - paper-pmid-34134610
 - id: paper-pmid-27314865
   name: 'Utilization Patterns of Korean Medicine: An Analysis of the National Health Insurance Cohort Database from 2002 to 2013'
   type: resource
@@ -82808,6 +83233,9 @@ items:
   - paper-pmid-25699260
   - paper-pmid-38560511
   - paper-pmid-40606562
+  - paper-pmid-38051474
+  - paper-pmid-26474972
+  - paper-tongue-kawanabe-2016
 - id: paper-pmid-38560511
   name: Effects of Sitting and Supine Positions on Tongue Color as Measured by Tongue Image Analyzing System and Its Relation to Biometric Information
   title_zh: 坐姿与仰卧时拍出的舌色是否一致
@@ -82953,6 +83381,7 @@ items:
   - paper-pmid-17281824
   - paper-pmid-36693892
   - paper-tongue-kawanabe-2016
+  - hist-2012-automated-tongue-feature-ext
 - id: paper-pmid-27682223
   name: Questionnaire-Based Development of an Educational Program of Traditional Japanese Kampo Medicine
   title_zh: 如何用问卷设计医学院汉方课程
@@ -83161,6 +83590,8 @@ items:
   - paper-tongue-kawanabe-2016
   - paper-tongue-kawanabe-2020
   - paper-pmid-17920813
+  - paper-pmid-15490827
+  - paper-pmid-16355442
 - id: paper-pmid-23122050
   name: Current status of Kampo medicine curricula in all Japanese medical schools
   title_zh: 日本医学院的汉方课程怎样安排
@@ -83291,6 +83722,9 @@ items:
   - paper-pmid-26474972
   - paper-tongue-kawanabe-2016
   - paper-pmid-17920813
+  - paper-pmid-15490827
+  - paper-pmid-16092327
+  - paper-pmid-16355442
 - id: paper-pmid-20574797
   name: Principal component vector rotation of the tongue color spectrum to predict "Mibyou" (disease-oriented state)
   title_zh: 用舌色光谱的主成分研究未病概念
@@ -83336,6 +83770,7 @@ items:
   - paper-pmid-28050555
   - paper-pmid-17920813
   - paper-tongue-kawanabe-2020
+  - paper-pmid-16355442
 - id: paper-pmid-33342765
   name: 'Telemedicine and the Use of Korean Medicine for Patients With COVID-19 in South Korea: Observational Study'
   title_zh: 韩国疫情期间的韩医远程服务如何运作
@@ -83924,6 +84359,7 @@ items:
   - paper-pmid-23122050
   - paper-pmid-35047962
   - paper-pmid-36993786
+  - surv-pmid-24701241
 - id: paper-pmid-36420545
   name: Development of Versatile and Interactive Model Lessons in Kampo Medicine Education
   title_zh: 汉方互动示范课怎样组织病例讨论
@@ -84417,6 +84853,7 @@ items:
   - paper-pmid-42365420
   - paper-pmid-41373314
   - paper-pmid-34891785
+  - paper-pmid-31405133
 - id: paper-pmid-31405133
   name: Robot-Controlled Acupuncture-An Innovative Step towards Modernization of the Ancient Traditional Medical Treatment Method
   type: resource
@@ -84454,6 +84891,8 @@ items:
   - paper-pmid-39957175
   - paper-pmid-33859714
   - paper-pmid-42365420
+  - paper-pmid-34891785
+  - paper-pmid-35660982
 - id: paper-pmid-42618255
   name: '[A new model of precision acupuncture regulation for emotional disorders based on the AI4S paradigm]'
   type: resource
@@ -84840,6 +85279,8 @@ items:
   date: 2007.01.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-34891785
 - id: paper-pmid-40670163
   name: '[Development and research of an AI-assisted decision-making platform in treatment of insomnia with acupuncture of Tongdu Yangxin acupoint prescription]'
   type: resource
@@ -86007,6 +86448,7 @@ items:
   - paper-pmid-35328206
   - paper-pmid-26246842
   - paper-pmid-41205239
+  - hist-2019-tooth-marked-tongue-recognit
 - id: paper-pmid-40606562
   name: 'TonguExpert: A Deep Learning-Based Algorithm Platform for Fine-Grained Extraction and Classification of Tongue Phenotypes'
   type: resource
@@ -86102,6 +86544,7 @@ items:
   - paper-pmid-41295098
   - paper-pmid-36836505
   - paper-pmid-38459518
+  - paper-pmid-16092327
 - id: paper-pmid-37035725
   name: A two-stage segmentation of sublingual veins based on compact fully convolutional networks for Traditional Chinese Medicine images
   type: resource
@@ -86138,6 +86581,10 @@ items:
   license_note: Article reuse licence not verified. Check data and software terms separately.
   related_ids:
   - paper-pmid-40730801
+  - paper-pmid-38550262
+  - surv-pmid-37559828
+  - paper-pmid-15490827
+  - paper-pmid-16355442
 - id: paper-edksanet
   name: 'EDKSANet: An Efficient Dual-Kernel Split Attention Neural Network for the Classification of Tibetan Medicinal Materials'
   type: resource
@@ -86224,6 +86671,7 @@ items:
   related_ids:
   - paper-tongue-litesam
   - ds-tongueset3
+  - paper-pmid-40630393
 - id: paper-tongue-litesam
   name: 'Tongue-LiteSAM: A Lightweight Model for Tongue Image Segmentation With Zero-Shot'
   type: resource
@@ -86260,6 +86708,10 @@ items:
   pages: 11689-11703
   related_ids:
   - paper-tonguesam
+  - paper-pmid-40630393
+  - surv-progress-in-traditional-chinese-medicine-1995-2309fd78
+  - paper-traditional-chinese-medicine-2008-e0652043
+  - paper-tongue-guo-contour-2016
 - id: tool-guanxue-atlas
   name: GuanXue interactive 3D acupoint atlas
   type: resource
@@ -86772,6 +87224,7 @@ items:
   related_ids:
   - paper-pmid-17804209
   - surv-li2025-multi-metabolite
+  - kg-tcm-health-2017
 - id: paper-pmid-42239005
   name: 'Public perceptions and engagement with Traditional Chinese Medicine on Japanese social media (2010-2025): a text mining approach'
   type: resource
@@ -86930,6 +87383,7 @@ items:
   - paper-gout-clusters
   - surv-hong2025-ml-jpa
   - eswa-tcm-2025
+  - gam-tcm-cdss
 - id: paper-pmid-36837398
   name: Using Text Mining and Data Visualization Approaches for Investigating Mental Illness from the Perspective of Traditional Chinese Medicine
   type: resource
@@ -87067,6 +87521,7 @@ items:
   - surv-li2025-multi-metabolite
   - surv-zeng2024-sfdm
   - tcm-mkg-gnn
+  - tcmkd
 - id: paper-pmid-32419824
   name: 'Chinese Herbal Medicines for Rheumatoid Arthritis: Text-Mining the Classical Literature for Potentially Effective Natural Products'
   type: resource
@@ -87152,6 +87607,9 @@ items:
   - paper-pmid-28588237
   - ds-stroke-graph-yang
   - paper-pmid-37324451
+  - hist-2014-tcmsp
+  - hist-2019-etcm
+  - paper-pmid-29106634
 - id: paper-pmid-25389563
   name: 'The systematic assessment of traditional evidence from the premodern Chinese medical literature: a text-mining approach'
   type: resource
@@ -87820,6 +88278,7 @@ items:
   - paper-pmid-24734118
   - person-liu-guoping
   - wang2014-cf-syndrome-cprf
+  - inquiry-chd-mll
 - id: paper-pmid-24734118
   name: Deep learning based syndrome diagnosis of chronic gastritis
   type: resource
@@ -87899,6 +88358,7 @@ items:
   doi: 10.18653/v1/2021.emnlp-main.698
   related_ids:
   - ds-mlec-qa
+  - liu2024-medbench
 - id: paper-xonto-rag
   name: 'Medical Bilingualism: Cross-Ontology Graph Retrieval for Incommensurable Knowledge Bases'
   type: resource
@@ -88988,6 +89448,11 @@ items:
   - paper-pmid-36719094
   - paper-pmid-37897343
   - paper-pmid-41987665
+  - eswa-tcm-2025
+  - paper-pmid-35591924
+  - paper-tm-mc-2024
+  - tcmkd
+  - paper-pmid-34413968
 - id: paper-pmid-10661393
   name: A novel approach based on computerized image analysis for traditional Chinese medical diagnosis of the tongue
   type: resource
@@ -89336,6 +89801,12 @@ items:
   - survey-pmid-37724302
   - voice-constitution-acoustic
   - paper-pmid-28050555
+  - paper-pmid-25967605
+  - paper-pmid-26246842
+  - paper-pmid-26474972
+  - paper-tongue-kawanabe-2016
+  - paper-tongue-kawanabe-2020
+  - paper-pmid-24868237
 - id: paper-pmid-40182854
   name: 'Explainable machine learning model and nomogram for predicting the efficacy of Traditional Chinese Medicine in treating Long COVID: a retrospective study'
   type: resource
@@ -89647,6 +90118,7 @@ items:
   - surv-yin2025-ai-tcm
   - paper-pmid-21253603
   - surv-pmid-38197310
+  - surv-chu2022-ai-cam-scoping
 - id: paper-pmid-33631276
   name: Evaluating the Traditional Chinese Medicine (TCM) Officially Recommended in China for COVID-19 Using Ontology-Based Side-Effect Prediction Framework (OSPF) and Deep Learning
   type: resource
@@ -89841,6 +90313,7 @@ items:
   - paper-pmid-29106634
   - hist-2019-etcm
   - surv-pmid-37245871
+  - tcmkd
 - id: paper-pmid-15350620
   name: Knowledge modeling and acquisition of traditional Chinese herbal drugs and formulae from text
   type: resource
@@ -89881,6 +90354,7 @@ items:
   - surv-gu2013
   - surv-lukman2007
   - surv-pmid-34247564
+  - paper-pmid-31662790
 - id: paper-pmid-23226834
   name: Integrating next-generation sequencing and traditional tongue diagnosis to determine tongue coating microbiome
   type: resource
@@ -89932,6 +90406,10 @@ items:
   - survey-pmid-37724302
   - paper-pmid-10661393
   - paper-pmid-16355442
+  - hkbu-smartphone-coating-2020
+  - paper-pmid-27313640
+  - paper-pmid-39831189
+  - paper-pmid-40012785
 - id: paper-pmid-33834186
   name: Network-based modeling of herb combinations in traditional Chinese medicine
   type: resource
@@ -90294,6 +90772,12 @@ items:
   - paper-pmid-41987665
   - tcm-mkg-gnn
   - hist-2013-tcmid
+  - he2022-hepatoprotective-tcm
+  - paper-pmid-34325669
+  - paper-pmid-35591924
+  - paper-tm-mc-2024
+  - wang2019-meridian-ml
+  - paper-pmid-34603473
 - id: paper-pmid-36719094
   name: Exploring pharmacological active ingredients of traditional Chinese medicine by pharmacotranscriptomic map in ITCM
   type: resource
@@ -90351,6 +90835,7 @@ items:
   - hist-2019-etcm
   - paper-pmid-32351388
   - paper-pmid-17088869
+  - tcmkd
 - id: paper-pmid-37486750
   name: 'DCABM-TCM: A Database of Constituents Absorbed into the Blood and Metabolites of Traditional Chinese Medicine'
   type: resource
@@ -90903,6 +91388,7 @@ items:
   - paper-pmid-26879404
   - paper-pmid-29106634
   - paper-pmid-17381164
+  - paper-tm-mc-2024
 - id: paper-ptm-2018
   name: A Topic Modeling Approach for Traditional Chinese Medicine Prescriptions
   type: resource
@@ -91078,6 +91564,8 @@ items:
   - paper-pmid-22924055
   - paper-tongue-bhatnagar-2024
   - paper-pmid-29307471
+  - paper-pmid-20840903
+  - hist-2017-diagnostic-method-of-diabete
 - id: paper-pmid-17281824
   name: Computer aided tongue diagnosis system
   type: resource
@@ -91168,6 +91656,7 @@ items:
   - paper-pmid-36677112
   - paper-pmid-34481072
   - paper-pmid-38459518
+  - hist-2012-automated-tongue-feature-ext
 - id: paper-pmid-38459518
   name: 'Artificial intelligence in tongue diagnosis: classification of tongue lesions and normal tongue images using deep convolutional neural network'
   type: resource
@@ -91222,6 +91711,10 @@ items:
   - paper-pmid-36292140
   - paper-pmid-42137180
   - paper-pmid-40956751
+  - hist-2019-tooth-marked-tongue-recognit
+  - hist-2022-deep-learning-multi-label-to
+  - paper-pmid-35124604
+  - liu2025-constitution-tongue
 - id: paper-pmid-36693892
   name: Reliability of non-contact tongue diagnosis for Sjögren's syndrome using machine learning method
   type: resource
@@ -91313,6 +91806,9 @@ items:
   - paper-tongue-kawanabe-2016
   - paper-pmid-17920813
   - paper-pmid-17281824
+  - hist-2012-automated-tongue-feature-ext
+  - paper-pmid-15490827
+  - paper-pmid-20840903
 - id: paper-pmid-26474972
   name: 'The association between objective tongue color and endoscopic findings: results from the Kyushu and Okinawa population study (KOPS)'
   type: resource
@@ -91366,6 +91862,8 @@ items:
   - paper-pmid-40012785
   - paper-tongue-kawanabe-2016
   - paper-tongue-kawanabe-2020
+  - paper-pmid-21509670
+  - paper-pmid-35308037
 - id: paper-pmid-42137180
   name: Prior-guided feature fusion for tongue image-based gastrointestinal disease auxiliary diagnosis
   type: resource
@@ -91410,6 +91908,8 @@ items:
   - paper-pmid-39163187
   - paper-pmid-36825238
   - paper-pmid-17281356
+  - hist-2012-automated-tongue-feature-ext
+  - paper-the-development-of-traditional-chinese-medicine-2021-22073e17
 - id: paper-pmid-42740897
   name: A cross-modal feature fusion model integrating tongue image phenotypes and accessible endocrine profiles for the screening of polycystic ovary syndrome
   type: resource
@@ -91449,6 +91949,8 @@ items:
   related_ids:
   - paper-tongue-li-matting-2017
   - paper-pmid-40012785
+  - chen2025-tongue-analysis
+  - liu2025-constitution-tongue
 - id: paper-pmid-40956751
   name: 'T2Net: Tongue Image-Based T2DM Detection via Simulated Clinical Diagnostic Reasoning'
   type: resource
@@ -91543,6 +92045,7 @@ items:
   - paper-pmid-22474492
   - paper-pmid-28050555
   - paper-pmid-17281356
+  - paper-pmid-23226834
 - id: paper-pmid-39280030
   name: 'Tongue color parameters in predicting the degree of coronary stenosis: a retrospective cohort study of 282 patients with coronary angiography'
   type: resource
@@ -91621,6 +92124,7 @@ items:
   - paper-pmid-17281824
   - paper-tongue-bhatnagar-2024
   - paper-pmid-29307471
+  - paper-pmid-20840903
 - id: paper-tongue-bai-coating-2009
   name: 'Automatic extraction of tongue coatings from digital images: A traditional Chinese medicine diagnostic tool'
   type: resource
@@ -91725,6 +92229,7 @@ items:
   license_note: Bibliographic record and original reading notes. Confirm article, software and data rights separately.
   related_ids:
   - paper-pmid-34367271
+  - paper-pmid-15490827
   book_series: Lecture Notes in Computer Science
 - id: paper-tongue-kawanabe-2016
   name: Quantification of tongue colour using machine learning in Kampo medicine
@@ -91778,6 +92283,9 @@ items:
   - paper-pmid-26474972
   - paper-tongue-bhatnagar-2024
   - paper-tongue-kawanabe-2020
+  - paper-pmid-15490827
+  - paper-pmid-21509670
+  - paper-pmid-35308037
 - id: paper-tongue-lo-atds-2009
   name: Automatic Tongue Diagnosis System
   type: resource
@@ -91916,6 +92424,7 @@ items:
   - surv-pmid-37559828
   - survey-pmid-37724302
   - paper-pmid-42740897
+  - paper-pmid-16092327
 - id: paper-tongue-zhang-fissure-2018
   name: Computer Identification and Quantification of Fissured Tongue Diagnosis
   type: resource
@@ -91949,6 +92458,8 @@ items:
   related_ids:
   - paper-pmid-34840700
   - survey-pmid-37724302
+  - paper-pmid-16355442
+  - paper-pmid-35124604
 - id: paper-tongue-gao-system-2008
   name: A Novel Computerized System for Tongue Diagnosis
   type: resource
@@ -92016,6 +92527,9 @@ items:
   - paper-tongue-qu-dnn-2017
   - paper-tongue-li-realtime-2019
   - paper-tongue-bai-coating-2009
+  - paper-pmid-16092327
+  - paper-pmid-32310809
+  - paper-tongue-litesam
 - id: paper-tongue-li-hsv-2017
   name: A Tongue Image Segmentation Method Based on Enhanced HSV Convolutional Neural Network
   type: resource
@@ -92100,6 +92614,9 @@ items:
   - hist-2020-artificial-intelligence-in-t
   - paper-pmid-28465706
   - survey-pmid-37724302
+  - hist-2012-automated-tongue-feature-ext
+  - hist-2022-deep-learning-multi-label-to
+  - paper-pmid-15490827
 - id: paper-tongue-kawanabe-2020
   name: Correlation between tongue body colour, as quantified by machine learning, and clinical indices
   type: resource
@@ -92143,6 +92660,9 @@ items:
   - paper-pmid-22585104
   - paper-pmid-17920813
   - paper-tongue-kawanabe-2016
+  - paper-pmid-15490827
+  - paper-pmid-20840903
+  - paper-pmid-21509670
 - id: paper-tongue-gao-bish-2026
   name: A Tongue Image Dataset with Pathological Annotations for AI-assisted Diagnosis in Traditional Chinese Medicine
   type: resource
@@ -92215,6 +92735,7 @@ items:
   date: 2023.08.22
   related_ids:
   - ds-sciencedb-tongue-stain
+  - hist-2022-data-driven-based-four-exami
 - id: ds-dmt-t2net
   name: DMT
   type: dataset
@@ -92435,6 +92956,9 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-hu-fang-hbucm
+  - paper-pmid-33679271
 - id: paper-pmid-33679271
   name: An analysis model of diagnosis and treatment for COVID-19 pandemic based on medical information fusion
   type: resource
@@ -92469,6 +92993,9 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-hu-fang-hbucm
+  - paper-pmid-32297869
 - id: paper-pmid-38871800
   name: A high-quality dataset featuring classified and annotated cervical spine X-ray atlas
   type: resource
@@ -92512,6 +93039,9 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-han-dongran
+  - ds-csxa
 - id: paper-pmid-41052013
   name: 'Machine Learning-Based Cough Tone Classification: Diagnostic Exploration of Chronic Obstructive Pulmonary Disease and Respiratory Tract Infections'
   type: resource
@@ -92550,6 +93080,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-lu-tao-bucm
 - id: paper-pmid-40788935
   name: Asthma Detection Research Based on Voice Signal Processing and Machine Learning
   type: resource
@@ -92591,6 +93123,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-lu-tao-bucm
 - id: paper-pmid-41282366
   name: 'Effect of Contralateral Acupuncture (Geoja Technique) in Musculoskeletal Disorders Stratified by Pulse Strength Differences: A Retrospective Study'
   type: resource
@@ -92629,6 +93163,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  related_ids:
+  - person-kim-yeonhak
 - id: paper-pmid-41908492
   name: 'The effects of mirror visual feedback involved network priming on embodiment perception in healthy subjects: a proof-of-concept study'
   type: resource
@@ -92662,6 +93198,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-lu-jianwei
 - id: paper-pmid-41146675
   name: 'Electroencephalographic neural correlates and deep learning analysis of a single brief focused mindfulness meditation in young adults: A pilot study'
   type: resource
@@ -92704,6 +93242,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  related_ids:
+  - person-lu-jianwei
 - id: paper-pmid-40058479
   name: 'MedicalGLM: A Pediatric Medical Question Answering Model with a quality evaluation mechanism'
   type: resource
@@ -92736,6 +93276,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - medchatzh
 - id: paper-pmid-40639554
   name: 'MedKA: A knowledge graph-augmented approach to improve factuality in medical Large Language Models'
   type: resource
@@ -92771,6 +93313,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - medchatzh
 - id: person-gu-ning-nju
   name: 顾宁
   type: person
@@ -92792,6 +93336,8 @@ items:
   supervision_level: doctoral
   supervision_source: https://med.nju.edu.cn/gn/main.psp
   supervision_checked_at: '2026-12-27'
+  related_ids:
+  - person-li-can-njucm
 - id: person-chen-hubiao-hkbu
   name: 陈虎彪
   type: person
@@ -92809,6 +93355,8 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Original summary of public institutional information. Confirm admissions separately.
+  related_ids:
+  - ds-hkbu-cmfid
 - id: ds-csxa
   name: CSXA 颈椎 X 线影像与标注
   title_zh: CSXA 颈椎 X 线影像与标注
@@ -92840,3 +93388,5 @@ items:
   license_note: The dataset record lists CC BY 4.0. Check the repository licence for code and the conditions for using clinical images separately.
   status: published
   verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-38871800

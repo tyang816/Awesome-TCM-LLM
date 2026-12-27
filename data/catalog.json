@@ -699,7 +699,11 @@
       "verified_at": "2026-12-27",
       "doi": "10.2196/87237",
       "related_ids": [
-        "paper-pmid-42984981"
+        "paper-pmid-42984981",
+        "biancang",
+        "liu2025-constitution-tongue",
+        "paper-pmid-36374441",
+        "qibo"
       ]
     },
     {
@@ -1202,7 +1206,8 @@
       "related_ids": [
         "surv-ren2025",
         "paper-pmid-40082443",
-        "sdt-thinking-llm"
+        "sdt-thinking-llm",
+        "person-han-dongran"
       ]
     },
     {
@@ -1932,7 +1937,8 @@
         "hist-2022-data-driven-based-four-exami",
         "mgcn-jep",
         "paper-tcmllm-pr-2024",
-        "surv-pmid-34931589"
+        "surv-pmid-34931589",
+        "tonguevlm"
       ]
     },
     {
@@ -1959,7 +1965,8 @@
       "verified_at": "2026-12-27",
       "venue": "IEEE Journal of Biomedical and Health Informatics",
       "related_ids": [
-        "surv-tcm-xai"
+        "surv-tcm-xai",
+        "tonguevlm"
       ]
     },
     {
@@ -2260,7 +2267,9 @@
         "paper-pmid-42984981",
         "paper-pmid-29307471",
         "paper-pmid-25967605",
-        "paper-pmid-10661393"
+        "paper-pmid-10661393",
+        "paper-pmid-16092327",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -2957,7 +2966,9 @@
         "surv-pmid-42388248",
         "surv-pmid-40486280",
         "paper-pmid-38974044",
-        "surv-chen2025"
+        "surv-chen2025",
+        "paper-pmid-40058479",
+        "paper-pmid-40639554"
       ],
       "authors": [
         "Yang Tan",
@@ -3403,7 +3414,9 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "surv-chen2025"
+        "surv-chen2025",
+        "paper-pmid-31800044",
+        "paper-tcm2vec"
       ]
     },
     {
@@ -5085,7 +5098,8 @@
         "kg-tcm-health-2017",
         "kg-tcm-rx-2018",
         "paper-pmid-23533534",
-        "paper-vietmedkg-2025"
+        "paper-vietmedkg-2025",
+        "paper-pmid-39834879"
       ]
     },
     {
@@ -5119,7 +5133,10 @@
         "paper-pmid-34756217",
         "paper-pmid-37324451",
         "surv-pmid-37417927",
-        "paper-vietmedkg-2025"
+        "paper-vietmedkg-2025",
+        "paper-herb-apn-2021",
+        "paper-pmid-31662790",
+        "paper-pmid-31813485"
       ]
     },
     {
@@ -5300,7 +5317,9 @@
         "hist-2010-development-of-traditional-c",
         "hist-2010-text-mining-for-traditional-",
         "paper-pmid-22101128",
-        "tcm-symptom-norm"
+        "tcm-symptom-norm",
+        "paper-pmid-39669466",
+        "surv-chu2022-ai-cam-scoping"
       ]
     },
     {
@@ -6308,7 +6327,8 @@
         "voice-constitution-acoustic",
         "wang2014-cf-syndrome-cprf",
         "surv-pmid-37417927",
-        "paper-ptm-2018"
+        "paper-ptm-2018",
+        "paper-pmid-31662790"
       ]
     },
     {
@@ -10968,7 +10988,10 @@
       "date": "2026.03.12",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "person-li-yu-must"
+      ]
     },
     {
       "id": "gpt-ernie-tcm-culture",
@@ -11006,8 +11029,11 @@
       "orgs": [
         "University of Science and Technology of China"
       ],
-      "verified_at": "2026-08-08",
-      "year": 1987
+      "verified_at": "2026-12-27",
+      "year": 1987,
+      "related_ids": [
+        "hist-2009-equilibrium-and-nonequilibri"
+      ]
     },
     {
       "id": "hist-1998-a-computer-model-of-the-five",
@@ -11046,8 +11072,11 @@
         "Georgia Southern University",
         "The University of Texas at Austin"
       ],
-      "verified_at": "2026-08-08",
-      "year": 2004
+      "verified_at": "2026-12-27",
+      "year": 2004,
+      "related_ids": [
+        "hist-2009-equilibrium-and-nonequilibri"
+      ]
     },
     {
       "id": "hist-2009-equilibrium-and-nonequilibri",
@@ -11069,7 +11098,9 @@
       "year": 2009,
       "related_ids": [
         "surv-chu2020",
-        "surv-pmid-34247564"
+        "surv-pmid-34247564",
+        "hist-1987-functional-structure-model-o",
+        "hist-2004-yinyang-bipolar-logic-and-bi"
       ]
     },
     {
@@ -11287,7 +11318,10 @@
         "paper-pmid-30380087",
         "surv-chu2020",
         "surv-lukman2007",
-        "paper-pmid-33631276"
+        "paper-pmid-33631276",
+        "chen2007-tcm-semantic-escience",
+        "paper-pmid-31662790",
+        "paper-pmid-38100393"
       ]
     },
     {
@@ -11411,7 +11445,11 @@
         "surv-chu2020",
         "tcm-symptom-ner",
         "surv-pmid-34247564",
-        "paper-ptm-2018"
+        "paper-ptm-2018",
+        "paper-pmid-31662790",
+        "surv-pmid-33763146",
+        "lingdan-jamia",
+        "paper-pmid-29651775"
       ]
     },
     {
@@ -11609,7 +11647,16 @@
         "paper-pmid-16092327",
         "paper-pmid-10661393",
         "survey-pmid-37724302",
-        "surv-pmid-34247564"
+        "surv-pmid-34247564",
+        "paper-pmid-24808919",
+        "paper-pmid-26543494",
+        "paper-pmid-28465706",
+        "paper-pmid-29065640",
+        "paper-pmid-36836505",
+        "paper-pmid-42137180",
+        "paper-tongue-bhatnagar-2024",
+        "hist-2017-diagnostic-method-of-diabete",
+        "paper-pmid-24868237"
       ]
     },
     {
@@ -11654,8 +11701,14 @@
       "orgs": [
         "上海中医药大学"
       ],
-      "verified_at": "2026-08-08",
-      "year": 2017
+      "verified_at": "2026-12-27",
+      "year": 2017,
+      "related_ids": [
+        "pulse-htn-ml",
+        "shi2023-tongue-lung-cancer",
+        "hist-2012-automated-tongue-feature-ext",
+        "paper-pmid-26525056"
+      ]
     },
     {
       "id": "hist-2021-ensemble-learning-based-puls",
@@ -11715,7 +11768,18 @@
         "paper-pmid-32310809",
         "paper-pmid-33952228",
         "survey-pmid-37724302",
-        "paper-pmid-36993786"
+        "paper-pmid-36993786",
+        "paper-pmid-36203936",
+        "paper-pmid-36292140",
+        "paper-pmid-38459518",
+        "paper-pmid-39163187",
+        "paper-pmid-40025207",
+        "paper-pmid-40416075",
+        "paper-pmid-40821894",
+        "paper-pmid-41047021",
+        "paper-pmid-41295098",
+        "shi2021-tongue-pulse-fatigue",
+        "surv-pmid-37559828"
       ]
     },
     {
@@ -11841,7 +11905,12 @@
         "paper-pmid-33952228",
         "survey-pmid-38464717",
         "surv-pmid-38715181",
-        "paper-pmid-36825238"
+        "paper-pmid-36825238",
+        "paper-pmid-40821894",
+        "paper-pmid-41601873",
+        "surv-pmid-37559828",
+        "tcm-inquiry-philosophy",
+        "paper-tcm2vec"
       ]
     },
     {
@@ -11873,7 +11942,12 @@
         "paper-pmid-30369958",
         "paper-pmid-34242868",
         "surv-pmid-38715181",
-        "paper-pmid-42984981"
+        "paper-pmid-42984981",
+        "paper-pmid-38459518",
+        "paper-pmid-39262664",
+        "paper-pmid-39834879",
+        "paper-tongue-bhatnagar-2024",
+        "surv-pmid-37559828"
       ]
     },
     {
@@ -11900,7 +11974,8 @@
         "hist-2012-automated-tongue-feature-ext",
         "paper-pmid-15490827",
         "paper-pmid-24507094",
-        "paper-pmid-38274445"
+        "paper-pmid-38274445",
+        "surv-pmid-37559828"
       ]
     },
     {
@@ -11939,7 +12014,8 @@
         "paper-pmid-23384544",
         "paper-pmid-33326391",
         "pulse-smartphone-impedance",
-        "constitution-tap"
+        "constitution-tap",
+        "paper-tongue-zhong-coating-2023"
       ]
     },
     {
@@ -12060,7 +12136,13 @@
         "paper-pmid-26879404",
         "paper-pmid-37486750",
         "paper-pmid-41987665",
-        "tcm-mkg-gnn"
+        "tcm-mkg-gnn",
+        "he2022-hepatoprotective-tcm",
+        "paper-pmid-26555441",
+        "paper-pmid-34325669",
+        "paper-pmid-36508783",
+        "paper-tm-mc-2024",
+        "tcmkd"
       ]
     },
     {
@@ -12115,7 +12197,14 @@
         "paper-pmid-35356545",
         "surv-pmid-37245871",
         "paper-pmid-36719094",
-        "paper-pmid-37486750"
+        "paper-pmid-37486750",
+        "he2022-hepatoprotective-tcm",
+        "paper-pmid-34325669",
+        "paper-pmid-35591924",
+        "paper-pmid-34413968",
+        "paper-pmid-34603473",
+        "paper-pmid-38868426",
+        "tcm-ms-tox"
       ]
     },
     {
@@ -12198,7 +12287,9 @@
         "surv-li2025-multi-metabolite",
         "surv-pmid-38197310",
         "paper-pmid-41987665",
-        "paper-vietmedkg-2025"
+        "paper-vietmedkg-2025",
+        "eswa-tcm-2025",
+        "paper-pmid-39834879"
       ]
     },
     {
@@ -13729,7 +13820,10 @@
       "access": "online-browser",
       "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
       "access_checked_at": "2026-12-27",
-      "reported_records": 182
+      "reported_records": 182,
+      "related_ids": [
+        "person-chen-hubiao-hkbu"
+      ]
     },
     {
       "id": "ds-tradmpd",
@@ -15151,12 +15245,14 @@
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11339528/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "related_ids": [
         "lingdan",
         "hf-lingdan",
         "paper-tcmllm-pr-2024",
-        "person-zhou-xuezhong"
+        "person-zhou-xuezhong",
+        "surv-li2025-multi-metabolite",
+        "hist-2010-development-of-traditional-c"
       ],
       "doi": "10.1093/jamia/ocae087",
       "volume": "31",
@@ -20222,7 +20318,8 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c"
+        "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
+        "eswa-tcm-2025"
       ]
     },
     {
@@ -20456,7 +20553,8 @@
         "surv-ma2023-chinmed-ml",
         "surv-pmid-34247564",
         "surv-pmid-38715181",
-        "shi2021-tongue-pulse-fatigue"
+        "shi2021-tongue-pulse-fatigue",
+        "hist-2017-diagnostic-method-of-diabete"
       ]
     },
     {
@@ -20498,7 +20596,8 @@
         "pulse-cnn9",
         "hist-2021-ensemble-learning-based-puls",
         "pulse-wgan",
-        "surv-pmid-34247564"
+        "surv-pmid-34247564",
+        "pulse-ppw-pregnancy"
       ]
     },
     {
@@ -20540,7 +20639,9 @@
       "related_ids": [
         "surv-pmid-38715181",
         "pulse-gamma-index",
-        "paper-pmid-22732024"
+        "paper-pmid-22732024",
+        "pulse-cnn9",
+        "pulse-dcnn-wrist"
       ]
     },
     {
@@ -21107,7 +21208,8 @@
       "related_ids": [
         "surv-tian2024",
         "paper-ptm-2018",
-        "kg-tcm-health-2017"
+        "kg-tcm-health-2017",
+        "tcm-inquiry-philosophy"
       ]
     },
     {
@@ -21267,7 +21369,10 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "surv-pmid-38715181",
-        "tcm-bert-cnn-sd"
+        "tcm-bert-cnn-sd",
+        "face-rx-conv",
+        "hist-2021-automatic-construction-of-ch",
+        "paper-pmid-33326391"
       ]
     },
     {
@@ -21949,7 +22054,16 @@
       "related_ids": [
         "paper-pmid-41987665",
         "hist-2023-etcm-v2-0",
-        "paper-tm-mc-2024"
+        "paper-tm-mc-2024",
+        "hist-2014-tcmsp",
+        "paper-pmid-30380087",
+        "paper-pmid-33264402",
+        "paper-pmid-34986599",
+        "paper-pmid-35356545",
+        "paper-pmid-36587232",
+        "paper-pmid-36719094",
+        "paper-pmid-37829020",
+        "paper-pmid-38868426"
       ]
     },
     {
@@ -22190,7 +22304,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
-        "paper-pmid-35003231"
+        "paper-pmid-35003231",
+        "an-ihp"
       ]
     },
     {
@@ -22261,7 +22376,13 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-41987665",
-        "paper-pmid-37854059"
+        "paper-pmid-37854059",
+        "hist-2023-tcmbank",
+        "paper-pmid-30380087",
+        "paper-pmid-33264402",
+        "paper-pmid-34986599",
+        "surv-tcm-safety-outlook",
+        "tcm-ms-tox"
       ]
     },
     {
@@ -22393,7 +22514,10 @@
       "first_publication_date": "2012-07-04",
       "related_ids": [
         "ds-kiom-kcmb",
-        "paper-pmid-29317897"
+        "paper-pmid-29317897",
+        "paper-pmid-24200041",
+        "paper-pmid-33665087",
+        "sasang-face-geom"
       ]
     },
     {
@@ -22413,7 +22537,11 @@
         "DOI": "https://doi.org/10.1093/ecam/nep065"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-22899890",
+        "sasang-fusion"
+      ]
     },
     {
       "id": "constitution-body-image",
@@ -22532,7 +22660,8 @@
       "related_ids": [
         "surv-wangl2025",
         "pulse-dcnn-wrist",
-        "surv-pmid-34247564"
+        "surv-pmid-34247564",
+        "pulse-ppw-pregnancy"
       ]
     },
     {
@@ -22589,7 +22718,9 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-41987665",
-        "paper-pmid-33834186"
+        "paper-pmid-33834186",
+        "ihpreten",
+        "paper-pmid-30380087"
       ]
     },
     {
@@ -22684,7 +22815,12 @@
       "issue_date": "2025-01-14",
       "license_note": "Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.",
       "published_online": "2024-12-20",
-      "issue": "1"
+      "issue": "1",
+      "related_ids": [
+        "eswa-tcm-2025",
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+        "hist-2019-etcm"
+      ]
     },
     {
       "id": "tcm-cv-tox",
@@ -23359,7 +23495,8 @@
         "surv-gu2013",
         "tcm-clinical-ner",
         "tcm-symptom-ner",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-36248956"
       ]
     },
     {
@@ -23393,7 +23530,11 @@
         "tcm-bert-cnn-sd",
         "wang2022-syndrome-element-ai",
         "surv-pmid-34247564",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-34671408",
+        "paper-pmid-37854059",
+        "surv-chu2022-ai-cam-scoping",
+        "surv-pmid-33763147"
       ]
     },
     {
@@ -23565,7 +23706,9 @@
         "surv-pmid-34931589",
         "surv-zhao2015",
         "wang2014-cf-syndrome-cprf",
-        "surv-pmid-37417927"
+        "surv-pmid-37417927",
+        "shi2021-tongue-pulse-fatigue",
+        "surv-chu2022-ai-cam-scoping"
       ]
     },
     {
@@ -23652,7 +23795,8 @@
         "surv-tian2024",
         "surv-zhao2015",
         "wang2014-cf-syndrome-cprf",
-        "surv-pmid-34247564"
+        "surv-pmid-34247564",
+        "paper-pmid-22719781"
       ]
     },
     {
@@ -23743,7 +23887,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "surv-pmid-34931589",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-22101128"
       ]
     },
     {
@@ -29510,7 +29655,10 @@
         "团队论文": "https://kmoa.khu.ac.kr/publications"
       },
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-41282366"
+      ]
     },
     {
       "id": "person-kim-changeop",
@@ -35621,7 +35769,8 @@
         "paper-pmid-35986968",
         "paper-tongue-qu-dnn-2017",
         "hist-2020-artificial-intelligence-in-t",
-        "paper-pmid-33631276"
+        "paper-pmid-33631276",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -35691,7 +35840,8 @@
         "paper-pmid-34367271",
         "paper-pmid-36570335",
         "paper-pmid-36825238",
-        "paper-pmid-42984981"
+        "paper-pmid-42984981",
+        "paper-pmid-42740897"
       ]
     },
     {
@@ -35723,7 +35873,9 @@
         "paper-pmid-33952228",
         "shi2021-tongue-pulse-fatigue",
         "paper-pmid-36825238",
-        "paper-pmid-40854033"
+        "paper-pmid-40854033",
+        "hist-2017-diagnostic-method-of-diabete",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -35800,7 +35952,15 @@
       },
       "doi": "10.1186/s13020-025-01126-w",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-42740897",
+        "tonguevlm",
+        "paper-pmid-38875060",
+        "paper-pmid-39262664",
+        "hkbu-smartphone-coating-2020",
+        "paper-pmid-38459518"
+      ]
     },
     {
       "id": "ahn2025-tci-research-priorities",
@@ -36104,7 +36264,11 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "surv-ma2023-chinmed-ml",
-        "surv-zeng2024-sfdm"
+        "surv-zeng2024-sfdm",
+        "hist-2014-tcmsp",
+        "hist-2019-etcm",
+        "paper-pmid-29106634",
+        "surv-artemisinin-a-miracle-of-traditional-chinese-med-2015-1e264fdd"
       ]
     },
     {
@@ -36137,7 +36301,9 @@
         "paper-pmid-30369958",
         "hist-2020-artificial-intelligence-in-t",
         "shi2023-tongue-lung-cancer",
-        "paper-pmid-39280030"
+        "paper-pmid-39280030",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "lip-color-svm"
       ]
     },
     {
@@ -36209,7 +36375,15 @@
         "wang2014-cf-syndrome-cprf",
         "paper-pmid-33631276",
         "paper-pmid-31662790",
-        "paper-pmid-34481072"
+        "paper-pmid-34481072",
+        "gam-tcm-cdss",
+        "lip-color-svm",
+        "paper-pmid-16092327",
+        "paper-pmid-29651775",
+        "paper-pmid-30546860",
+        "paper-pmid-30888812",
+        "tcm-symptom-ner",
+        "yu2020-pdm-acup-fc-predict"
       ]
     },
     {
@@ -36277,7 +36451,9 @@
         "surv-ma2023-chinmed-ml",
         "surv-wang2021-ai-ra",
         "surv-zeng2024-sfdm",
-        "hist-2010-herb-network"
+        "hist-2010-herb-network",
+        "paper-pmid-29106634",
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78"
       ]
     },
     {
@@ -36408,7 +36584,10 @@
       },
       "doi": "10.3389/fnins.2020.559191",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "surv-chu2022-ai-cam-scoping"
+      ]
     },
     {
       "id": "chen2021-herbal-group-hann",
@@ -36466,7 +36645,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "hist-2010-text-mining-for-traditional-",
-        "hist-2006-knowledge-discovery-in-tradi"
+        "hist-2006-knowledge-discovery-in-tradi",
+        "hist-2004-ontology-development-for-uni"
       ]
     },
     {
@@ -36601,7 +36781,8 @@
       "status": "published",
       "verified_at": "2026-12-27",
       "related_ids": [
-        "paper-pmid-42984981"
+        "paper-pmid-42984981",
+        "paper-mlec-qa-2021"
       ]
     },
     {
@@ -36873,7 +37054,8 @@
       "verified_at": "2026-12-27",
       "related_ids": [
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
-        "surv-zeng2024-sfdm"
+        "surv-zeng2024-sfdm",
+        "paper-pmid-39831189"
       ]
     },
     {
@@ -38887,7 +39069,8 @@
         "paper-pmid-31813485",
         "paper-pmid-39669466",
         "paper-tm-mc-2024",
-        "surv-pmid-37246728"
+        "surv-pmid-37246728",
+        "lingdan-jamia"
       ]
     },
     {
@@ -49565,7 +49748,12 @@
         "surv-ma2023-chinmed-ml",
         "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
         "survey-pmid-37724302",
-        "tcm-symptom-ner"
+        "tcm-symptom-ner",
+        "paper-pmid-36508783",
+        "paper-pmid-38875060",
+        "paper-pmid-39000825",
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+        "paper-tongue-litesam"
       ]
     },
     {
@@ -49646,7 +49834,12 @@
         "paper-pmid-28588237",
         "surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8",
         "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde",
-        "paper-pmid-17088869"
+        "paper-pmid-17088869",
+        "paper-pmid-17267151",
+        "paper-pmid-36508783",
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+        "wang2019-meridian-ml",
+        "paper-tongue-litesam"
       ]
     },
     {
@@ -49717,7 +49910,8 @@
         "paper-pmid-41015814",
         "paper-aiad-syndrome",
         "surv-hong2025-ml-jpa",
-        "surv-zeng2024-sfdm"
+        "surv-zeng2024-sfdm",
+        "surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828"
       ]
     },
     {
@@ -49774,7 +49968,8 @@
         "paper-pmid-38584602",
         "tcm-guideline-adherence",
         "hist-2022-data-driven-based-four-exami",
-        "survey-pmid-38464717"
+        "survey-pmid-38464717",
+        "paper-pmid-42137180"
       ]
     },
     {
@@ -49831,7 +50026,8 @@
       ],
       "summary_zh": "Ling Yi Kong、Ren Xiang Tan 等于 2015.12.19 发表在 Natural Product Reports 的中医药综述论文，围绕“Artemisinin, a miracle of traditional Chinese medicine”展开系统研究与分析。",
       "related_ids": [
-        "surv-yip2025"
+        "surv-yip2025",
+        "he2022-hepatoprotective-tcm"
       ]
     },
     {
@@ -49979,7 +50175,8 @@
       "summary_zh": "Jingcheng Dong 等于 2013.01.01 发表在 Evidence-based Complementary and Alternative Medicine 的中医药研究论文（开放获取），围绕“The Relationship between Traditional Chinese Medicine and Modern Medicine”展开系统研究与分析。",
       "related_ids": [
         "surv-tian2024",
-        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9"
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235"
       ]
     },
     {
@@ -50155,7 +50352,8 @@
         "hist-2019-etcm",
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
         "paper-pmid-32351388",
-        "paper-pmid-36719094"
+        "paper-pmid-36719094",
+        "surv-traditional-chinese-medicine-in-covid-19-2021-f067988c"
       ]
     },
     {
@@ -50204,7 +50402,7 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17644431/"
       },
       "status": "published",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-27",
       "date": "2007.07.18",
       "doi": "10.1016/j.molmed.2007.07.001",
       "venue": "Trends in Molecular Medicine",
@@ -50213,7 +50411,10 @@
         "Simon Fraser University",
         "Johannes Gutenberg University Mainz"
       ],
-      "summary_zh": "Thomas Efferth、Paul C. H. Li、V. Badireenath Konkimalla、Bernd Kaina 等于 2007.07.18 发表在 Trends in Molecular Medicine 的中医药综述论文，围绕“From traditional Chinese medicine to rational cancer therapy”展开系统研究与分析。"
+      "summary_zh": "Thomas Efferth、Paul C. H. Li、V. Badireenath Konkimalla、Bernd Kaina 等于 2007.07.18 发表在 Trends in Molecular Medicine 的中医药综述论文，围绕“From traditional Chinese medicine to rational cancer therapy”展开系统研究与分析。",
+      "related_ids": [
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235"
+      ]
     },
     {
       "id": "paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49",
@@ -50268,7 +50469,13 @@
         "paper-pmid-42292209",
         "paper-aiad-syndrome",
         "paper-pmid-41786750",
-        "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d"
+        "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
+        "paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0",
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
+        "paper-pmid-34603473",
+        "tcm-ms-tox"
       ]
     },
     {
@@ -50442,7 +50649,9 @@
         "voice-constitution-acoustic",
         "wang2014-cf-syndrome-cprf",
         "surv-pmid-34247564",
-        "surv-pmid-38197310"
+        "surv-pmid-38197310",
+        "hkbu-smartphone-coating-2020",
+        "paper-pmid-38868426"
       ]
     },
     {
@@ -54091,7 +54300,8 @@
       "related_ids": [
         "paper-pmid-37854059",
         "paper-pmid-35597515",
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "hist-2010-development-of-traditional-c"
       ]
     },
     {
@@ -54223,7 +54433,18 @@
         "paper-pmid-32310809",
         "paper-pmid-32831901",
         "survey-pmid-37724302",
-        "paper-pmid-36825238"
+        "paper-pmid-36825238",
+        "paper-pmid-20532648",
+        "paper-pmid-26246842",
+        "paper-pmid-35300068",
+        "paper-pmid-36677112",
+        "paper-pmid-39000825",
+        "paper-pmid-41601873",
+        "paper-tongue-guo-contour-2016",
+        "paper-tongue-li-matting-2017",
+        "surv-chu2022-ai-cam-scoping",
+        "survey-pmid-28916930",
+        "tcm-tongue-icl"
       ]
     },
     {
@@ -54277,7 +54498,16 @@
         "surv-lukman2007",
         "surv-zhao2015",
         "survey-pmid-30949431",
-        "surv-pmid-34247564"
+        "surv-pmid-34247564",
+        "paper-pmid-20532648",
+        "paper-pmid-22585104",
+        "paper-pmid-29065640",
+        "paper-pmid-38550262",
+        "paper-tongue-bhatnagar-2024",
+        "paper-tongue-kawanabe-2016",
+        "paper-tongue-kawanabe-2020",
+        "paper-tongue-li-level-set-2010",
+        "paper-pmid-37035725"
       ]
     },
     {
@@ -54559,7 +54789,10 @@
       "related_ids": [
         "paper-pmid-41987665",
         "paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73",
-        "hist-2013-tcmid"
+        "hist-2013-tcmid",
+        "hist-2014-tcmsp",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78"
       ]
     },
     {
@@ -56892,7 +57125,11 @@
       "first_publication_date": "2020-09-30",
       "volume": "10",
       "issue": "3",
-      "pages": "100668"
+      "pages": "100668",
+      "related_ids": [
+        "paper-pmid-38100393",
+        "sasang-fusion"
+      ]
     },
     {
       "id": "paper-pmid-42253198",
@@ -57045,7 +57282,9 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "related_ids": [
-        "hist-2020-artificial-intelligence-in-t"
+        "hist-2020-artificial-intelligence-in-t",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "liu2025-constitution-tongue"
       ]
     },
     {
@@ -57091,7 +57330,8 @@
         "hist-2018-constitution-identification-",
         "paper-pmid-33326391",
         "paper-pmid-32310809",
-        "tcm-bert-cnn-sd"
+        "tcm-bert-cnn-sd",
+        "tonguevlm"
       ]
     },
     {
@@ -57338,7 +57578,8 @@
         "tcm-symptom-norm",
         "surv-zeng2024-sfdm",
         "tcm-bert-cnn-sd",
-        "surv-chu2020"
+        "surv-chu2020",
+        "gam-tcm-cdss"
       ]
     },
     {
@@ -58525,7 +58766,14 @@
         "paper-pmid-16355442",
         "paper-pmid-29307471",
         "survey-pmid-30949431",
-        "survey-pmid-37724302"
+        "survey-pmid-37724302",
+        "paper-pmid-26246842",
+        "paper-pmid-26525056",
+        "paper-pmid-29065640",
+        "paper-pmid-41295098",
+        "paper-tdccn-tongue-color",
+        "paper-tongue-kawanabe-2020",
+        "paper-tongue-wang-color-2013"
       ]
     },
     {
@@ -58568,7 +58816,8 @@
       "date": "2020.03.05",
       "related_ids": [
         "surv-pmid-37559828",
-        "paper-pmid-41295098"
+        "paper-pmid-41295098",
+        "paper-pmid-20840903"
       ]
     },
     {
@@ -58616,7 +58865,9 @@
         "paper-pmid-26525056",
         "paper-pmid-28050555",
         "paper-pmid-36677112",
-        "paper-tdccn-tongue-color"
+        "paper-tdccn-tongue-color",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "paper-pmid-20840903"
       ]
     },
     {
@@ -58672,7 +58923,9 @@
       "first_publication_date": "2026-01-12",
       "date": "2026.01.12",
       "related_ids": [
-        "paper-pmid-34756217"
+        "paper-pmid-34756217",
+        "hist-2021-automatic-construction-of-ch",
+        "paper-pmid-16092327"
       ]
     },
     {
@@ -59015,7 +59268,8 @@
         "paper-pmid-21097881",
         "paper-pmid-30380087",
         "surv-li2025-multi-metabolite",
-        "paper-pmid-39577557"
+        "paper-pmid-39577557",
+        "tcmkd"
       ]
     },
     {
@@ -59269,7 +59523,8 @@
         "paper-tm-mc-2015",
         "surv-chu2020",
         "surv-lukman2007",
-        "paper-pmid-17088869"
+        "paper-pmid-17088869",
+        "paper-pmid-34330257"
       ]
     },
     {
@@ -59686,7 +59941,10 @@
       "article_number": "127",
       "date": "2024.09.15",
       "access": "public-reading",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "person-han-dongran"
+      ]
     },
     {
       "id": "paper-pmid-35692572",
@@ -59873,7 +60131,8 @@
         "paper-pmid-28465706",
         "paper-pmid-31662790",
         "paper-pmid-17281824",
-        "paper-pmid-24159343"
+        "paper-pmid-24159343",
+        "gam-tcm-cdss"
       ]
     },
     {
@@ -59928,7 +60187,12 @@
         "hist-2006-knowledge-discovery-in-tradi",
         "paper-pmid-22732024",
         "surv-chu2022-ai-cam-scoping",
-        "surv-pmid-33763147"
+        "surv-pmid-33763147",
+        "hist-2004-ontology-development-for-uni",
+        "hist-2010-development-of-traditional-c",
+        "kg-tcm-health-2017",
+        "paper-pmid-15350620",
+        "surv-lukman2007"
       ]
     },
     {
@@ -59977,7 +60241,8 @@
         "surv-pmid-34247564",
         "surv-pmid-39588057",
         "hist-2010-herb-network",
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78"
       ]
     },
     {
@@ -60186,7 +60451,8 @@
         "paper-pmid-34840700",
         "paper-pmid-32831901",
         "paper-pmid-40630393",
-        "paper-pmid-42137180"
+        "paper-pmid-42137180",
+        "hist-2019-tooth-marked-tongue-recognit"
       ]
     },
     {
@@ -60235,7 +60501,9 @@
         "paper-pmid-42984981",
         "surv-pmid-37559828",
         "paper-pmid-35328206",
-        "hist-2020-artificial-intelligence-in-t"
+        "hist-2020-artificial-intelligence-in-t",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -60286,7 +60554,9 @@
       "related_ids": [
         "surv-pmid-37559828",
         "paper-pmid-34756217",
-        "paper-pmid-35986968"
+        "paper-pmid-35986968",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "hist-2021-automatic-construction-of-ch"
       ]
     },
     {
@@ -60386,7 +60656,9 @@
       "related_ids": [
         "constitution-tap",
         "hist-2020-artificial-intelligence-in-t",
-        "paper-pmid-40630393"
+        "paper-pmid-40630393",
+        "paper-pmid-15490827",
+        "paper-pmid-37035725"
       ]
     },
     {
@@ -60460,7 +60732,13 @@
         "constitution-tap",
         "hkbu-smartphone-coating-2020",
         "paper-pmid-35328206",
-        "paper-pmid-40821894"
+        "paper-pmid-40821894",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "hist-2021-automatic-construction-of-ch",
+        "hist-2022-deep-learning-multi-label-to",
+        "hist-2022-research-and-application-of-",
+        "paper-pmid-32310809",
+        "paper-pmid-37035725"
       ]
     },
     {
@@ -60585,7 +60863,8 @@
         "surv-pmid-38715181",
         "paper-tongue-wang-color-2013",
         "paper-pmid-34242868",
-        "paper-pmid-38459518"
+        "paper-pmid-38459518",
+        "hist-2019-tooth-marked-tongue-recognit"
       ]
     },
     {
@@ -60637,7 +60916,9 @@
         "paper-pmid-33952228",
         "survey-pmid-37724302",
         "surv-pmid-37559828",
-        "paper-pmid-38459518"
+        "paper-pmid-38459518",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -61072,7 +61353,11 @@
         "paper-pmid-28465706",
         "paper-pmid-40025207",
         "surv-pmid-37559828",
-        "paper-pmid-36185091"
+        "paper-pmid-36185091",
+        "paper-pmid-16092327",
+        "paper-pmid-16355442",
+        "paper-pmid-20840903",
+        "paper-pmid-21509670"
       ]
     },
     {
@@ -62213,7 +62498,9 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-25574179",
-        "paper-pmid-26539224"
+        "paper-pmid-26539224",
+        "surv-chu2022-ai-cam-scoping",
+        "hist-2010-development-of-traditional-c"
       ]
     },
     {
@@ -63363,7 +63650,10 @@
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://xxjs.njucm.edu.cn/2024/0409/c465a125591/pagem.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "person-gu-ning-nju"
+      ]
     },
     {
       "id": "person-she-kankan",
@@ -64920,7 +65210,10 @@
         "paper-pmid-41286823",
         "paper-pmid-43126290",
         "gpt4-tw-tcm-exam",
-        "surv-chu2020"
+        "surv-chu2020",
+        "hist-2004-ontology-development-for-uni",
+        "paper-pmid-33665087",
+        "paper-pmid-34064891"
       ],
       "correction_doi": "10.1371/journal.pdig.0001000",
       "correction_date": "2025-09-03",
@@ -65349,8 +65642,12 @@
         "主页": "https://xxy.hbucm.edu.cn/info/1491/11352.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
-      "license_note": "Public institutional profile. Link and original summary only."
+      "verified_at": "2026-12-27",
+      "license_note": "Public institutional profile. Link and original summary only.",
+      "related_ids": [
+        "paper-pmid-32297869",
+        "paper-pmid-33679271"
+      ]
     },
     {
       "id": "person-si-xingyong",
@@ -66693,7 +66990,8 @@
         "paper-pmid-32702810",
         "survey-pmid-30949431",
         "paper-pmid-34242868",
-        "paper-pmid-41054419"
+        "paper-pmid-41054419",
+        "paper-pmid-35308037"
       ]
     },
     {
@@ -67025,7 +67323,14 @@
         "surv-zhao2015",
         "surv-pmid-34247564",
         "paper-pmid-28050555",
-        "paper-pmid-23226834"
+        "paper-pmid-23226834",
+        "paper-pmid-20532648",
+        "paper-pmid-20574797",
+        "paper-pmid-22585104",
+        "paper-pmid-26246842",
+        "paper-tongue-zhang-fissure-2018",
+        "paper-pmid-24868237",
+        "paper-pmid-37035725"
       ]
     },
     {
@@ -67944,7 +68249,10 @@
       "license_note": "Public institutional directory. Name, professional affiliation and original research summary only.",
       "supervision_source": "https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN",
       "supervision_level": "doctoral",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "tree-organized-qa"
+      ]
     },
     {
       "id": "person-zhang-kang-must",
@@ -69012,7 +69320,8 @@
       "first_publication_date": "2022-09-01",
       "related_ids": [
         "paper-pmid-40328309",
-        "paper-pmid-39238154"
+        "paper-pmid-39238154",
+        "paper-pmid-34603473"
       ]
     },
     {
@@ -69173,7 +69482,11 @@
       "related_ids": [
         "hist-2019-an-ontological-framework-for",
         "paper-pmid-30380087",
-        "person-zhu-yan"
+        "person-zhu-yan",
+        "paper-pmid-36321178",
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+        "paper-pmid-29106634",
+        "hist-2019-etcm"
       ]
     },
     {
@@ -69262,7 +69575,10 @@
       "related_ids": [
         "paper-pmid-24734118",
         "tcm-clinical-ner",
-        "hist-2021-automatic-construction-of-ch"
+        "hist-2021-automatic-construction-of-ch",
+        "paper-pmid-36248956",
+        "paper-pmid-33264402",
+        "hist-2019-etcm"
       ]
     },
     {
@@ -69527,7 +69843,11 @@
         "paper-pmid-29307471",
         "paper-pmid-38550262",
         "hist-2020-artificial-intelligence-in-t",
-        "paper-pmid-39163187"
+        "paper-pmid-39163187",
+        "paper-pmid-32310809",
+        "paper-pmid-39288059",
+        "paper-tongue-litesam",
+        "paper-tonguesam"
       ]
     },
     {
@@ -69603,7 +69923,11 @@
         "paper-tongue-li-realtime-2019",
         "paper-pmid-34367271",
         "paper-tongue-guo-contour-2016",
-        "paper-pmid-32831901"
+        "paper-pmid-32831901",
+        "paper-pmid-16092327",
+        "paper-pmid-31933225",
+        "paper-pmid-32310809",
+        "paper-traditional-chinese-medicine-2008-e0652043"
       ]
     },
     {
@@ -69656,7 +69980,9 @@
         "surv-pmid-34247564",
         "paper-pmid-34242868",
         "hist-2020-artificial-intelligence-in-t",
-        "paper-pmid-36825238"
+        "paper-pmid-36825238",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -69828,7 +70154,9 @@
         "hist-2019-tooth-marked-tongue-recognit",
         "hist-2020-artificial-intelligence-in-t",
         "paper-pmid-28050555",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "paper-pmid-38459518",
+        "paper-tongue-zhang-fissure-2018"
       ]
     },
     {
@@ -69877,7 +70205,8 @@
         "hist-2022-data-driven-based-four-exami",
         "surv-hong2025-ml-jpa",
         "survey-pmid-38464717",
-        "surv-pmid-38715181"
+        "surv-pmid-38715181",
+        "tcm-inquiry-philosophy"
       ]
     },
     {
@@ -70335,7 +70664,9 @@
         "paper-pmid-39624458",
         "paper-pmid-40896354",
         "paper-pmid-41373314",
-        "paper-pmid-35660982"
+        "paper-pmid-35660982",
+        "paper-pmid-18002520",
+        "paper-pmid-31405133"
       ]
     },
     {
@@ -72179,7 +72510,12 @@
         "paper-pmid-35986968",
         "paper-tongue-li-realtime-2019",
         "hist-2020-artificial-intelligence-in-t",
-        "paper-pmid-36825238"
+        "paper-pmid-36825238",
+        "hist-2022-deep-learning-multi-label-to",
+        "hist-2023-tcmbank",
+        "paper-pllm-herb-2017",
+        "paper-pmid-32310809",
+        "tcmkg"
       ]
     },
     {
@@ -72283,7 +72619,9 @@
         "paper-pmid-36081819",
         "paper-pmid-27313640",
         "paper-pmid-22924055",
-        "paper-pmid-32702810"
+        "paper-pmid-32702810",
+        "paper-pmid-23226834",
+        "surv-tian2023-atm-four-dx"
       ]
     },
     {
@@ -72357,7 +72695,9 @@
         "paper-pmid-29307471",
         "paper-pmid-34242868",
         "hist-2020-artificial-intelligence-in-t",
-        "paper-pmid-41047021"
+        "paper-pmid-41047021",
+        "hist-2022-deep-learning-multi-label-to",
+        "liu2025-constitution-tongue"
       ]
     },
     {
@@ -72409,7 +72749,8 @@
         "paper-pmid-36825238",
         "paper-pmid-34756217",
         "survey-pmid-30949431",
-        "paper-pmid-28465706"
+        "paper-pmid-28465706",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -72618,7 +72959,9 @@
       "related_ids": [
         "paper-tongue-shi-snake-2013",
         "paper-tongue-li-hsv-2017",
-        "paper-pmid-36185091"
+        "paper-pmid-36185091",
+        "paper-pmid-16092327",
+        "paper-pmid-32310809"
       ]
     },
     {
@@ -72679,7 +73022,21 @@
         "surv-pmid-39588057",
         "survey-pmid-37724302",
         "surv-pmid-38715181",
-        "paper-pmid-36825238"
+        "paper-pmid-36825238",
+        "paper-pmid-35300068",
+        "paper-pmid-36203936",
+        "paper-pmid-39000825",
+        "paper-pmid-39834879",
+        "paper-pmid-40416075",
+        "paper-pmid-40630393",
+        "paper-pmid-40854033",
+        "paper-pmid-41047021",
+        "shi2023-tongue-lung-cancer",
+        "surv-pmid-37559828",
+        "tcm-tongue-icl",
+        "tonguenet",
+        "paper-tongue-guo-contour-2016",
+        "paper-pmid-39288059"
       ]
     },
     {
@@ -72805,7 +73162,8 @@
         "surv-pmid-37559828",
         "paper-pmid-36185091",
         "paper-pmid-40854033",
-        "paper-tongue-bhatnagar-2024"
+        "paper-tongue-bhatnagar-2024",
+        "hist-2012-automated-tongue-feature-ext"
       ]
     },
     {
@@ -72855,7 +73213,8 @@
         "paper-pmid-32702810",
         "paper-pmid-10661393",
         "paper-pmid-37125807",
-        "paper-tongue-bhatnagar-2024"
+        "paper-tongue-bhatnagar-2024",
+        "paper-pmid-16092327"
       ]
     },
     {
@@ -73016,7 +73375,8 @@
         "paper-pmid-32702810",
         "paper-pmid-22924055",
         "paper-pmid-29480863",
-        "paper-pmid-39831189"
+        "paper-pmid-39831189",
+        "paper-pmid-23226834"
       ]
     },
     {
@@ -73285,7 +73645,9 @@
       "first_publication_date": "2015-10-12",
       "related_ids": [
         "paper-pmid-36677112",
-        "paper-pmid-17920813"
+        "paper-pmid-17920813",
+        "hist-2012-automated-tongue-feature-ext",
+        "paper-pmid-24868237"
       ]
     },
     {
@@ -73349,7 +73711,8 @@
       "related_ids": [
         "paper-pmid-35047962",
         "paper-pmid-36993786",
-        "tcm-tongue-icl"
+        "tcm-tongue-icl",
+        "paper-pmid-21509670"
       ]
     },
     {
@@ -74074,7 +74437,10 @@
       "pages": "66-70",
       "date": "2003.05.01",
       "access": "bibliographic",
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-15383248"
+      ]
     },
     {
       "id": "paper-pmid-17281356",
@@ -74156,7 +74522,8 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "hist-2006-knowledge-discovery-in-tradi",
-        "survey-pmid-37724302"
+        "survey-pmid-37724302",
+        "survey-pmid-15339625"
       ]
     },
     {
@@ -74829,14 +75196,18 @@
         "博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.",
       "year_basis": "查阅公开目录或学校介绍的年份",
       "supervision_level": "doctoral",
       "supervision_source": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf",
       "supervision_checked_at": "2026-12-26",
       "supervision_source_year": 2027,
-      "supervision_source_page": 7
+      "supervision_source_page": 7,
+      "related_ids": [
+        "paper-pmid-41908492",
+        "paper-pmid-41146675"
+      ]
     },
     {
       "id": "person-xu-gang-shutcm",
@@ -74973,7 +75344,12 @@
       "supervision_source": "https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf",
       "supervision_checked_at": "2026-12-26",
       "supervision_source_year": 2027,
-      "supervision_source_page": 5
+      "supervision_source_page": 5,
+      "related_ids": [
+        "tcm-exam-llm-eval",
+        "paper-pmid-39278905",
+        "paper-pmid-38871800"
+      ]
     },
     {
       "id": "person-lu-tao-bucm",
@@ -74996,14 +75372,18 @@
         "博士目录": "https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "license_note": "Public academic listing and original description. The source year identifies the academic catalogue and does not confirm current openings.",
       "year_basis": "查阅公开目录或学校介绍的年份",
       "supervision_level": "doctoral",
       "supervision_source": "https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf",
       "supervision_checked_at": "2026-12-26",
       "supervision_source_year": 2027,
-      "supervision_source_page": 8
+      "supervision_source_page": 8,
+      "related_ids": [
+        "paper-pmid-41052013",
+        "paper-pmid-40788935"
+      ]
     },
     {
       "id": "person-chen-weiheng",
@@ -78328,7 +78708,15 @@
         "surv-li2025-multi-metabolite",
         "paper-pmid-17088869",
         "hist-2013-tcmid",
-        "tcmkd"
+        "tcmkd",
+        "hist-2014-tcmsp",
+        "paper-pmid-21097881",
+        "paper-pmid-21253603",
+        "paper-pmid-28588237",
+        "paper-pmid-29106634",
+        "paper-pmid-30380087",
+        "paper-pmid-33264402",
+        "paper-pmid-34986599"
       ],
       "license_note": "Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.",
       "status": "published",
@@ -79090,7 +79478,10 @@
         "paper-pmid-29307471",
         "paper-pmid-30369958",
         "surv-pmid-37559828",
-        "surv-pmid-37417927"
+        "surv-pmid-37417927",
+        "paper-pmid-23226834",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "liu2025-constitution-tongue"
       ],
       "license_note": "Europe PMC lists CC BY for this article. Check image and third-party rights separately. Only metadata and an original note are indexed.",
       "status": "published",
@@ -79332,7 +79723,10 @@
       "access_checked_at": "2026-12-27",
       "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "ds-hkbu-cmsd"
+      ]
     },
     {
       "id": "ds-hkbu-cmsd",
@@ -79361,7 +79755,10 @@
       "access_checked_at": "2026-12-27",
       "license_note": "The library provides an online catalogue. We did not verify bulk download rights or a licence to redistribute images or train models. Check the collection and individual item terms.",
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "ds-hkbu-mpid"
+      ]
     },
     {
       "id": "ds-tcm-tbosd",
@@ -82882,7 +83279,8 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "paper-pmid-37545883",
-        "survey-pmid-38464717"
+        "survey-pmid-38464717",
+        "kg-tcm-health-2017"
       ]
     },
     {
@@ -83459,7 +83857,8 @@
         "paper-pmid-38584602",
         "paper-aiad-syndrome",
         "surv-tian2024",
-        "surv-yip2025"
+        "surv-yip2025",
+        "paper-pmid-39000825"
       ]
     },
     {
@@ -87195,7 +87594,10 @@
         "ds-pharmdb-k",
         "paper-pmid-37486750",
         "paper-pmid-17088869",
-        "hist-2013-tcmid"
+        "hist-2013-tcmid",
+        "hist-2014-tcmsp",
+        "paper-pmid-18854039",
+        "paper-pmid-21253603"
       ]
     },
     {
@@ -87334,7 +87736,8 @@
         "ds-cemtdd",
         "paper-pmid-35306140",
         "paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777",
-        "paper-pmid-17088869"
+        "paper-pmid-17088869",
+        "paper-pmid-21253603"
       ]
     },
     {
@@ -87444,7 +87847,10 @@
         "paper-pmid-37897343",
         "paper-pmid-41243954",
         "paper-pmid-41987665",
-        "tcm-mkg-gnn"
+        "tcm-mkg-gnn",
+        "eswa-tcm-2025",
+        "paper-tm-mc-2024",
+        "tcmkd"
       ]
     },
     {
@@ -87542,7 +87948,10 @@
       "verified_at": "2026-12-27",
       "status": "published",
       "related_ids": [
-        "ds-sofda"
+        "ds-sofda",
+        "tcmkd",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
+        "hist-2019-etcm"
       ]
     },
     {
@@ -87683,7 +88092,8 @@
         "paper-pmid-38867910",
         "surv-li2025-multi-metabolite",
         "surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8",
-        "paper-pmid-37486750"
+        "paper-pmid-37486750",
+        "paper-tm-mc-2024"
       ]
     },
     {
@@ -87738,7 +88148,10 @@
         "paper-pmid-26879404",
         "paper-pmid-29106634",
         "paper-pmid-37486750",
-        "paper-vietmedkg-2025"
+        "paper-vietmedkg-2025",
+        "paper-pmid-25970778",
+        "paper-pmid-26555441",
+        "paper-tm-mc-2024"
       ]
     },
     {
@@ -87844,7 +88257,8 @@
         "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde",
         "surv-zhao2015",
         "tcm-clinical-ner",
-        "surv-pmid-38197310"
+        "surv-pmid-38197310",
+        "paper-pmid-26555441"
       ]
     },
     {
@@ -87883,7 +88297,10 @@
       "related_ids": [
         "ds-tcmpg",
         "paper-pmid-37897343",
-        "hist-2013-tcmid"
+        "hist-2013-tcmid",
+        "hist-2019-etcm",
+        "paper-pmid-29106634",
+        "paper-pmid-33264402"
       ]
     },
     {
@@ -87982,7 +88399,8 @@
         "surv-li2025-multi-metabolite",
         "paper-pmid-33264402",
         "paper-pmid-37486750",
-        "paper-pmid-37897343"
+        "paper-pmid-37897343",
+        "surv-chu2022-ai-cam-scoping"
       ]
     },
     {
@@ -88156,7 +88574,10 @@
       "volume": "166",
       "article_number": "107466",
       "verified_at": "2026-12-27",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-39669466"
+      ]
     },
     {
       "id": "paper-pmid-39669466",
@@ -88190,7 +88611,9 @@
       "related_ids": [
         "surv-li2025-multi-metabolite",
         "surv-chu2020",
-        "surv-pmid-37417927"
+        "surv-pmid-37417927",
+        "paper-pmid-37742417",
+        "tcm-symptom-ner"
       ]
     },
     {
@@ -88329,6 +88752,9 @@
         "run_TCM.py",
         "run_i2b2.py",
         "text_model.py"
+      ],
+      "related_ids": [
+        "cpmi-chatglm"
       ]
     },
     {
@@ -89896,7 +90322,8 @@
         "surv-zhao2015",
         "tcm-clinical-ner",
         "tcm-symptom-ner",
-        "surv-pmid-37417927"
+        "surv-pmid-37417927",
+        "breast-tcm-nn"
       ]
     },
     {
@@ -90014,7 +90441,9 @@
       "volume": "2022",
       "article_number": "1495841",
       "related_ids": [
-        "paper-pmid-38303427"
+        "paper-pmid-38303427",
+        "paper-pmid-34413968",
+        "tcm-span-ds-ner"
       ]
     },
     {
@@ -91310,7 +91739,8 @@
       "issue": "10",
       "pages": "2059",
       "related_ids": [
-        "ds-donguibogam-editions"
+        "ds-donguibogam-editions",
+        "paper-pmid-38100393"
       ]
     },
     {
@@ -92211,7 +92641,8 @@
       "volume": "13",
       "pages": "307",
       "related_ids": [
-        "lee2015-pulse-htn-pilot"
+        "lee2015-pulse-htn-pilot",
+        "sasang-fusion"
       ]
     },
     {
@@ -94333,7 +94764,10 @@
       "year": 2017,
       "date": "2017.11.06",
       "access_checked_at": "2026-12-27",
-      "source_title": "Distributed Representation for Traditional Chinese Medicine Herb via Deep Learning Models"
+      "source_title": "Distributed Representation for Traditional Chinese Medicine Herb via Deep Learning Models",
+      "related_ids": [
+        "paper-pmid-39834879"
+      ]
     },
     {
       "id": "paper-osf-ec9d3",
@@ -94505,7 +94939,9 @@
       ],
       "related_ids": [
         "tool-tcm2vec",
-        "person-ding-changsong"
+        "person-ding-changsong",
+        "cpmi-chatglm",
+        "hist-2021-automatic-construction-of-ch"
       ]
     },
     {
@@ -95170,7 +95606,11 @@
       "license_note": "Check the publisher and separate data and code terms before reuse.",
       "volume": "24",
       "issue": "3",
-      "pages": "269-279"
+      "pages": "269-279",
+      "related_ids": [
+        "paper-pmid-40630393",
+        "paper-pmid-32310809"
+      ]
     },
     {
       "id": "paper-pmid-42322934",
@@ -96354,7 +96794,8 @@
         "person-kiom-0553",
         "paper-pmid-21423637",
         "paper-pmid-24422750",
-        "lee2015-pulse-htn-pilot"
+        "lee2015-pulse-htn-pilot",
+        "sasang-face-geom"
       ]
     },
     {
@@ -96495,7 +96936,11 @@
       "related_ids": [
         "person-kiom-0553",
         "paper-pmid-30402119",
-        "paper-pmid-38930077"
+        "paper-pmid-38930077",
+        "paper-pmid-26543494",
+        "hist-2012-automated-tongue-feature-ext",
+        "paper-pmid-16355442",
+        "paper-pmid-21509670"
       ]
     },
     {
@@ -99007,7 +99452,11 @@
         "paper-pmid-36719094",
         "paper-pmid-37486750",
         "paper-pmid-41987665",
-        "tcm-mkg-gnn"
+        "tcm-mkg-gnn",
+        "an-ihp",
+        "eswa-tcm-2025",
+        "paper-tm-mc-2024",
+        "tcmkd"
       ]
     },
     {
@@ -99280,7 +99729,8 @@
         "person-zhu-yan",
         "hist-2023-etcm-v2-0",
         "hist-2013-tcmid",
-        "surv-pmid-37417927"
+        "surv-pmid-37417927",
+        "paper-pmid-11277710"
       ]
     },
     {
@@ -100575,7 +101025,8 @@
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "related_ids": [
-        "paper-pmid-32713918"
+        "paper-pmid-32713918",
+        "paper-pmid-34134610"
       ]
     },
     {
@@ -101589,7 +102040,10 @@
         "paper-pmid-22585104",
         "paper-pmid-25699260",
         "paper-pmid-38560511",
-        "paper-pmid-40606562"
+        "paper-pmid-40606562",
+        "paper-pmid-38051474",
+        "paper-pmid-26474972",
+        "paper-tongue-kawanabe-2016"
       ]
     },
     {
@@ -101752,7 +102206,8 @@
         "paper-pmid-10661393",
         "paper-pmid-17281824",
         "paper-pmid-36693892",
-        "paper-tongue-kawanabe-2016"
+        "paper-tongue-kawanabe-2016",
+        "hist-2012-automated-tongue-feature-ext"
       ]
     },
     {
@@ -101984,7 +102439,9 @@
         "paper-pmid-26474972",
         "paper-tongue-kawanabe-2016",
         "paper-tongue-kawanabe-2020",
-        "paper-pmid-17920813"
+        "paper-pmid-17920813",
+        "paper-pmid-15490827",
+        "paper-pmid-16355442"
       ]
     },
     {
@@ -102132,7 +102589,10 @@
         "survey-pmid-28664042",
         "paper-pmid-26474972",
         "paper-tongue-kawanabe-2016",
-        "paper-pmid-17920813"
+        "paper-pmid-17920813",
+        "paper-pmid-15490827",
+        "paper-pmid-16092327",
+        "paper-pmid-16355442"
       ]
     },
     {
@@ -102183,7 +102643,8 @@
         "paper-pmid-20532648",
         "paper-pmid-28050555",
         "paper-pmid-17920813",
-        "paper-tongue-kawanabe-2020"
+        "paper-tongue-kawanabe-2020",
+        "paper-pmid-16355442"
       ]
     },
     {
@@ -102858,7 +103319,8 @@
         "paper-pmid-39994682",
         "paper-pmid-23122050",
         "paper-pmid-35047962",
-        "paper-pmid-36993786"
+        "paper-pmid-36993786",
+        "surv-pmid-24701241"
       ]
     },
     {
@@ -103447,7 +103909,8 @@
         "paper-pmid-38021119",
         "paper-pmid-42365420",
         "paper-pmid-41373314",
-        "paper-pmid-34891785"
+        "paper-pmid-34891785",
+        "paper-pmid-31405133"
       ]
     },
     {
@@ -103490,7 +103953,9 @@
         "paper-pmid-36676045",
         "paper-pmid-39957175",
         "paper-pmid-33859714",
-        "paper-pmid-42365420"
+        "paper-pmid-42365420",
+        "paper-pmid-34891785",
+        "paper-pmid-35660982"
       ]
     },
     {
@@ -103936,7 +104401,10 @@
       "pages": "2572-2574",
       "date": "2007.01.01",
       "access": "bibliographic",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-34891785"
+      ]
     },
     {
       "id": "paper-pmid-40670163",
@@ -105281,7 +105749,8 @@
         "paper-pmid-17281356",
         "paper-pmid-35328206",
         "paper-pmid-26246842",
-        "paper-pmid-41205239"
+        "paper-pmid-41205239",
+        "hist-2019-tooth-marked-tongue-recognit"
       ]
     },
     {
@@ -105388,7 +105857,8 @@
         "surv-pmid-37559828",
         "paper-pmid-41295098",
         "paper-pmid-36836505",
-        "paper-pmid-38459518"
+        "paper-pmid-38459518",
+        "paper-pmid-16092327"
       ]
     },
     {
@@ -105430,7 +105900,11 @@
       "access": "public-reading",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "related_ids": [
-        "paper-pmid-40730801"
+        "paper-pmid-40730801",
+        "paper-pmid-38550262",
+        "surv-pmid-37559828",
+        "paper-pmid-15490827",
+        "paper-pmid-16355442"
       ]
     },
     {
@@ -105535,7 +106009,8 @@
       ],
       "related_ids": [
         "paper-tongue-litesam",
-        "ds-tongueset3"
+        "ds-tongueset3",
+        "paper-pmid-40630393"
       ]
     },
     {
@@ -105577,7 +106052,11 @@
       "volume": "13",
       "pages": "11689-11703",
       "related_ids": [
-        "paper-tonguesam"
+        "paper-tonguesam",
+        "paper-pmid-40630393",
+        "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
+        "paper-traditional-chinese-medicine-2008-e0652043",
+        "paper-tongue-guo-contour-2016"
       ]
     },
     {
@@ -106170,7 +106649,8 @@
       "first_publication_date": "2019-11-10",
       "related_ids": [
         "paper-pmid-17804209",
-        "surv-li2025-multi-metabolite"
+        "surv-li2025-multi-metabolite",
+        "kg-tcm-health-2017"
       ]
     },
     {
@@ -106350,7 +106830,8 @@
         "paper-pmid-30380087",
         "paper-gout-clusters",
         "surv-hong2025-ml-jpa",
-        "eswa-tcm-2025"
+        "eswa-tcm-2025",
+        "gam-tcm-cdss"
       ]
     },
     {
@@ -106503,7 +106984,8 @@
         "surv-chu2020",
         "surv-li2025-multi-metabolite",
         "surv-zeng2024-sfdm",
-        "tcm-mkg-gnn"
+        "tcm-mkg-gnn",
+        "tcmkd"
       ]
     },
     {
@@ -106600,7 +107082,10 @@
       "related_ids": [
         "paper-pmid-28588237",
         "ds-stroke-graph-yang",
-        "paper-pmid-37324451"
+        "paper-pmid-37324451",
+        "hist-2014-tcmsp",
+        "hist-2019-etcm",
+        "paper-pmid-29106634"
       ]
     },
     {
@@ -107370,7 +107855,8 @@
       "related_ids": [
         "paper-pmid-24734118",
         "person-liu-guoping",
-        "wang2014-cf-syndrome-cprf"
+        "wang2014-cf-syndrome-cprf",
+        "inquiry-chd-mll"
       ]
     },
     {
@@ -107461,7 +107947,8 @@
       "license_note": "ACL Anthology provides the paper. Check separate terms for text, datasets and code.",
       "doi": "10.18653/v1/2021.emnlp-main.698",
       "related_ids": [
-        "ds-mlec-qa"
+        "ds-mlec-qa",
+        "liu2024-medbench"
       ]
     },
     {
@@ -108714,7 +109201,12 @@
         "paper-pmid-38694562",
         "paper-pmid-36719094",
         "paper-pmid-37897343",
-        "paper-pmid-41987665"
+        "paper-pmid-41987665",
+        "eswa-tcm-2025",
+        "paper-pmid-35591924",
+        "paper-tm-mc-2024",
+        "tcmkd",
+        "paper-pmid-34413968"
       ]
     },
     {
@@ -109103,7 +109595,13 @@
         "survey-pmid-30949431",
         "survey-pmid-37724302",
         "voice-constitution-acoustic",
-        "paper-pmid-28050555"
+        "paper-pmid-28050555",
+        "paper-pmid-25967605",
+        "paper-pmid-26246842",
+        "paper-pmid-26474972",
+        "paper-tongue-kawanabe-2016",
+        "paper-tongue-kawanabe-2020",
+        "paper-pmid-24868237"
       ]
     },
     {
@@ -109450,7 +109948,8 @@
         "surv-li2025-multi-metabolite",
         "surv-yin2025-ai-tcm",
         "paper-pmid-21253603",
-        "surv-pmid-38197310"
+        "surv-pmid-38197310",
+        "surv-chu2022-ai-cam-scoping"
       ]
     },
     {
@@ -109668,7 +110167,8 @@
         "paper-pmid-26879404",
         "paper-pmid-29106634",
         "hist-2019-etcm",
-        "surv-pmid-37245871"
+        "surv-pmid-37245871",
+        "tcmkd"
       ]
     },
     {
@@ -109714,7 +110214,8 @@
         "paper-pmid-18854039",
         "surv-gu2013",
         "surv-lukman2007",
-        "surv-pmid-34247564"
+        "surv-pmid-34247564",
+        "paper-pmid-31662790"
       ]
     },
     {
@@ -109771,7 +110272,11 @@
         "survey-pmid-30949431",
         "survey-pmid-37724302",
         "paper-pmid-10661393",
-        "paper-pmid-16355442"
+        "paper-pmid-16355442",
+        "hkbu-smartphone-coating-2020",
+        "paper-pmid-27313640",
+        "paper-pmid-39831189",
+        "paper-pmid-40012785"
       ]
     },
     {
@@ -110175,7 +110680,13 @@
         "paper-pmid-37486750",
         "paper-pmid-41987665",
         "tcm-mkg-gnn",
-        "hist-2013-tcmid"
+        "hist-2013-tcmid",
+        "he2022-hepatoprotective-tcm",
+        "paper-pmid-34325669",
+        "paper-pmid-35591924",
+        "paper-tm-mc-2024",
+        "wang2019-meridian-ml",
+        "paper-pmid-34603473"
       ]
     },
     {
@@ -110238,7 +110749,8 @@
         "paper-pmid-29106634",
         "hist-2019-etcm",
         "paper-pmid-32351388",
-        "paper-pmid-17088869"
+        "paper-pmid-17088869",
+        "tcmkd"
       ]
     },
     {
@@ -110856,7 +111368,8 @@
         "surv-pmid-37245871",
         "paper-pmid-26879404",
         "paper-pmid-29106634",
-        "paper-pmid-17381164"
+        "paper-pmid-17381164",
+        "paper-tm-mc-2024"
       ]
     },
     {
@@ -111055,7 +111568,9 @@
         "paper-tongue-wang-color-2013",
         "paper-pmid-22924055",
         "paper-tongue-bhatnagar-2024",
-        "paper-pmid-29307471"
+        "paper-pmid-29307471",
+        "paper-pmid-20840903",
+        "hist-2017-diagnostic-method-of-diabete"
       ]
     },
     {
@@ -111157,7 +111672,8 @@
         "paper-pmid-26474972",
         "paper-pmid-36677112",
         "paper-pmid-34481072",
-        "paper-pmid-38459518"
+        "paper-pmid-38459518",
+        "hist-2012-automated-tongue-feature-ext"
       ]
     },
     {
@@ -111217,7 +111733,11 @@
         "paper-pmid-24311851",
         "paper-pmid-36292140",
         "paper-pmid-42137180",
-        "paper-pmid-40956751"
+        "paper-pmid-40956751",
+        "hist-2019-tooth-marked-tongue-recognit",
+        "hist-2022-deep-learning-multi-label-to",
+        "paper-pmid-35124604",
+        "liu2025-constitution-tongue"
       ]
     },
     {
@@ -111320,7 +111840,10 @@
         "paper-pmid-35328206",
         "paper-tongue-kawanabe-2016",
         "paper-pmid-17920813",
-        "paper-pmid-17281824"
+        "paper-pmid-17281824",
+        "hist-2012-automated-tongue-feature-ext",
+        "paper-pmid-15490827",
+        "paper-pmid-20840903"
       ]
     },
     {
@@ -111379,7 +111902,9 @@
         "paper-pmid-20532648",
         "paper-pmid-40012785",
         "paper-tongue-kawanabe-2016",
-        "paper-tongue-kawanabe-2020"
+        "paper-tongue-kawanabe-2020",
+        "paper-pmid-21509670",
+        "paper-pmid-35308037"
       ]
     },
     {
@@ -111429,7 +111954,9 @@
         "paper-pmid-32702810",
         "paper-pmid-39163187",
         "paper-pmid-36825238",
-        "paper-pmid-17281356"
+        "paper-pmid-17281356",
+        "hist-2012-automated-tongue-feature-ext",
+        "paper-the-development-of-traditional-chinese-medicine-2021-22073e17"
       ]
     },
     {
@@ -111474,7 +112001,9 @@
       "first_publication_date": "2026-08-31",
       "related_ids": [
         "paper-tongue-li-matting-2017",
-        "paper-pmid-40012785"
+        "paper-pmid-40012785",
+        "chen2025-tongue-analysis",
+        "liu2025-constitution-tongue"
       ]
     },
     {
@@ -111580,7 +112109,8 @@
         "paper-pmid-26474972",
         "paper-pmid-22474492",
         "paper-pmid-28050555",
-        "paper-pmid-17281356"
+        "paper-pmid-17281356",
+        "paper-pmid-23226834"
       ]
     },
     {
@@ -111670,7 +112200,8 @@
         "paper-pmid-10661393",
         "paper-pmid-17281824",
         "paper-tongue-bhatnagar-2024",
-        "paper-pmid-29307471"
+        "paper-pmid-29307471",
+        "paper-pmid-20840903"
       ]
     },
     {
@@ -111792,7 +112323,8 @@
       "pages": "220-229",
       "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
       "related_ids": [
-        "paper-pmid-34367271"
+        "paper-pmid-34367271",
+        "paper-pmid-15490827"
       ],
       "book_series": "Lecture Notes in Computer Science"
     },
@@ -111851,7 +112383,10 @@
         "paper-pmid-17920813",
         "paper-pmid-26474972",
         "paper-tongue-bhatnagar-2024",
-        "paper-tongue-kawanabe-2020"
+        "paper-tongue-kawanabe-2020",
+        "paper-pmid-15490827",
+        "paper-pmid-21509670",
+        "paper-pmid-35308037"
       ]
     },
     {
@@ -112013,7 +112548,8 @@
       "related_ids": [
         "surv-pmid-37559828",
         "survey-pmid-37724302",
-        "paper-pmid-42740897"
+        "paper-pmid-42740897",
+        "paper-pmid-16092327"
       ]
     },
     {
@@ -112052,7 +112588,9 @@
       "license_note": "Bibliographic record and original reading notes. Confirm article, software and data rights separately.",
       "related_ids": [
         "paper-pmid-34840700",
-        "survey-pmid-37724302"
+        "survey-pmid-37724302",
+        "paper-pmid-16355442",
+        "paper-pmid-35124604"
       ]
     },
     {
@@ -112131,7 +112669,10 @@
         "paper-pmid-39000825",
         "paper-tongue-qu-dnn-2017",
         "paper-tongue-li-realtime-2019",
-        "paper-tongue-bai-coating-2009"
+        "paper-tongue-bai-coating-2009",
+        "paper-pmid-16092327",
+        "paper-pmid-32310809",
+        "paper-tongue-litesam"
       ]
     },
     {
@@ -112227,7 +112768,10 @@
         "paper-pmid-28465714",
         "hist-2020-artificial-intelligence-in-t",
         "paper-pmid-28465706",
-        "survey-pmid-37724302"
+        "survey-pmid-37724302",
+        "hist-2012-automated-tongue-feature-ext",
+        "hist-2022-deep-learning-multi-label-to",
+        "paper-pmid-15490827"
       ]
     },
     {
@@ -112276,7 +112820,10 @@
         "paper-pmid-20574797",
         "paper-pmid-22585104",
         "paper-pmid-17920813",
-        "paper-tongue-kawanabe-2016"
+        "paper-tongue-kawanabe-2016",
+        "paper-pmid-15490827",
+        "paper-pmid-20840903",
+        "paper-pmid-21509670"
       ]
     },
     {
@@ -112360,7 +112907,8 @@
       "first_publication_date": "2023-08-22",
       "date": "2023.08.22",
       "related_ids": [
-        "ds-sciencedb-tongue-stain"
+        "ds-sciencedb-tongue-stain",
+        "hist-2022-data-driven-based-four-exami"
       ]
     },
     {
@@ -112631,7 +113179,11 @@
       "date": "2020.04.16",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "person-hu-fang-hbucm",
+        "paper-pmid-33679271"
+      ]
     },
     {
       "id": "paper-pmid-33679271",
@@ -112670,7 +113222,11 @@
       "date": "2021.03.01",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "person-hu-fang-hbucm",
+        "paper-pmid-32297869"
+      ]
     },
     {
       "id": "paper-pmid-38871800",
@@ -112718,7 +113274,11 @@
       "date": "2024.06.13",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "person-han-dongran",
+        "ds-csxa"
+      ]
     },
     {
       "id": "paper-pmid-41052013",
@@ -112761,7 +113321,10 @@
       "date": "2025.09.19",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "person-lu-tao-bucm"
+      ]
     },
     {
       "id": "paper-pmid-40788935",
@@ -112807,7 +113370,10 @@
       "date": "2025.07.22",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "person-lu-tao-bucm"
+      ]
     },
     {
       "id": "paper-pmid-41282366",
@@ -112850,7 +113416,10 @@
       "date": "2025.11.17",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "related_ids": [
+        "person-kim-yeonhak"
+      ]
     },
     {
       "id": "paper-pmid-41908492",
@@ -112888,7 +113457,10 @@
       "date": "2026.03.12",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "related_ids": [
+        "person-lu-jianwei"
+      ]
     },
     {
       "id": "paper-pmid-41146675",
@@ -112935,7 +113507,10 @@
       "date": "2025.01.01",
       "access": "public-reading",
       "access_checked_at": "2026-12-27",
-      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately."
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "related_ids": [
+        "person-lu-jianwei"
+      ]
     },
     {
       "id": "paper-pmid-40058479",
@@ -112972,7 +113547,10 @@
       "date": "2025.03.07",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "paper-pmid-40639554",
@@ -113012,7 +113590,10 @@
       "date": "2025.07.08",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "medchatzh"
+      ]
     },
     {
       "id": "person-gu-ning-nju",
@@ -113038,7 +113619,10 @@
       "license_note": "Original summary of public institutional information. Confirm admissions separately.",
       "supervision_level": "doctoral",
       "supervision_source": "https://med.nju.edu.cn/gn/main.psp",
-      "supervision_checked_at": "2026-12-27"
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "person-li-can-njucm"
+      ]
     },
     {
       "id": "person-chen-hubiao-hkbu",
@@ -113060,7 +113644,10 @@
       },
       "status": "published",
       "verified_at": "2026-12-27",
-      "license_note": "Original summary of public institutional information. Confirm admissions separately."
+      "license_note": "Original summary of public institutional information. Confirm admissions separately.",
+      "related_ids": [
+        "ds-hkbu-cmfid"
+      ]
     },
     {
       "id": "ds-csxa",
@@ -113097,7 +113684,10 @@
       "access_checked_at": "2026-12-27",
       "license_note": "The dataset record lists CC BY 4.0. Check the repository licence for code and the conditions for using clinical images separately.",
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38871800"
+      ]
     }
   ]
 }
