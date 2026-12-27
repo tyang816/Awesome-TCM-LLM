@@ -1391,6 +1391,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评测多轮问诊', 'Evaluate clinical interviews')} | "
                      f"[KampoBench]({code}) · [{t('临床技能考试', 'Kampo OSCE')}]({rubric}) | "
                      f"[{t('脚本、评分表与题库权限', 'Scripts, rubrics and access')}]({path}) |")
+    if {"paper-jimw-2007-0118", "paper-pmid-40481553"} <= index.keys():
+        path = "data/research/2026-12-28-tongue-mining.md" + ("" if zh else "#english")
+        contour = index["paper-jimw-2007-0118"]["links"]["原刊"]
+        software = index["paper-pmid-40481553"]["links"]["固定版本"]
+        lines.append(f"| {t('怎么比较中医 AI 实验', 'Compare TCM AI studies')} | "
+                     f"[{t('舌图分割', 'Segmentation')}]({contour}) · [SinoMedminer]({software}) | "
+                     f"[{t('从照片、病历到方剂的七个问题', 'Seven questions on images, records and formulas')}]({path}) |")
     if {"hf-hwtcmner", "hf-deeppulse-embedding-m3", "ds-gancao-tcm-instruct"} <= index.keys():
         path = "data/research/2026-12-28-clinical-text.md" + ("" if zh else "#english")
         tagger = index["hf-hwtcmner"]["links"]["模型"]

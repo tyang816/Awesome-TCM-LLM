@@ -2,11 +2,11 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**4,241 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**4,286 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1759](wiki/Papers.md) · [Surveys 271](wiki/Surveys.md) · [With code 79](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Research** | [Papers and tools 1804](wiki/Papers.md) · [Surveys 271](wiki/Surveys.md) · [With code 80](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
 | **Datasets** | [All datasets 562](wiki/Datasets_EN.md) · [Versions and access 562](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 159](wiki/Models.md) · [TCM checkpoints 65](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
@@ -43,6 +43,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Align research labels | [7 Chinese and ISO pairs](data/research/2026-12-27-standards-and-data.md#english) | Tongue, pulse, graphs and clinical terms |
 | Choose tongue images | [TCM-Tongue](https://doi.org/10.5061/dryad.1c59zw48r) · [DMT](https://github.com/yjy-97/DMT/blob/main/README.md) | [13 datasets and labels](data/research/2026-12-27-tongue.md#english) · [Comparing tongue, pulse and voice](data/research/2026-12-27-diagnostic-signals.md#english) |
 | Evaluate clinical interviews | [KampoBench](https://github.com/medicalcloud/kampobench) · [Kampo OSCE](https://doi.org/10.1186/s12909-022-03264-3) | [Scripts, rubrics and access](data/research/2026-12-28-clinical-exams.md#english) |
+| Compare TCM AI studies | [Segmentation](https://journal.sitp.ac.cn/hwyhmb/hwyhmbcn/article/abstract/20070118?st=article_issue) · [SinoMedminer](https://github.com/Tianyi-TCM/SinoMedMiner/tree/88e19c95a575251af61df6e0ea4a0150aa2d2dd6) | [Seven questions on images, records and formulas](data/research/2026-12-28-tongue-mining.md#english) |
 | Find evidence in notes | [Tag terms](https://huggingface.co/Monor/hwtcmner) · [Retrieve passages](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3) | [Compare releases and terms](data/research/2026-12-28-clinical-text.md#english) |
 | Trace patents to teams | [Medical classics graph](https://patents.google.com/patent/CN109190113A/zh) · [Yonghong Xie](https://faculty.ustb.edu.cn/YonghongXie/zh_CN/index.htm) | [Check families, supervision and graduate outcomes](data/research/2026-12-28-patent-teams.md#english) |
 | Identify herbal materials | [95 image classes](https://figshare.com/articles/dataset/Chinese_Materia_Medica_Image_Dataset/13073087/1) · [HerbMet](https://github.com/syysha0k/HerbMet) | [Images, spectra or metabolomics?](data/research/2026-12-28-herbal-identification.md#english) |
@@ -327,7 +328,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1759 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1804 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (147)
@@ -336,8 +337,8 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 - **Extraction / PLM** (17)
 - **Evaluation** (133)
 - **Platforms / tools** (23)
-- **Other methods** (341)
-- **Before LLMs** (813)
+- **Other methods** (355)
+- **Before LLMs** (844)
 
 
 </details>

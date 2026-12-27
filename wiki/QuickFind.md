@@ -82,7 +82,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（79）
+## 附代码的研究（80）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -128,6 +128,7 @@
 | 2026 | UniTCM | [代码](<https://doi.org/10.5281/zenodo.21711675>) |
 | 2026 | 吴鞠通温病技能 | [代码](<https://github.com/jangviktor-web/wujutong>) |
 | 2025 | OpenTCM | [代码](<https://github.com/OpenTCM01/OpenTCM>) · [论文](<https://arxiv.org/abs/2504.20118>) |
+| 2025 | SinoMedminer 如何把处方整理成可分析的表？ | [代码](<https://github.com/Tianyi-TCM/SinoMedMiner>) · [论文](<https://doi.org/10.1186/s13020-025-01127-9>) |
 | 2025 | MedKA 怎样把医学知识图谱变成问答材料 | [代码](<https://github.com/Yai017/MedKA>) · [论文](<https://doi.org/10.1016/j.jbi.2025.104871>) |
 | 2025 | VietMedKG 如何把中医知识图谱用于越南传统医学问答 | [代码](<https://github.com/HySonLab/VietMedKG>) · [论文](<https://doi.org/10.1145/3744740>) |
 | 2025 | pro_TCMLLM | [代码](<https://github.com/GT-Kai/TCMLLM>) |

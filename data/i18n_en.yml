@@ -6408,7 +6408,9 @@ surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9:
   summary_en: 'Journal of Ethnopharmacology (2012.02.01) TCM review: Syndrome differentiation in modern research of traditional Chinese medicine.'
   name_en: Syndrome differentiation in modern research of traditional Chinese medicine
 paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565: 'Current Drug Metabolism (2011.11.21) TCM study: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine.'
-surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b: 'Drug Safety (2015.02.01, OA) TCM review: Safety Surveillance of Traditional Chinese Medicine: Current and Future.'
+surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b:
+  summary_en: 'Drug Safety (2015.02.01, OA) TCM review: Safety Surveillance of Traditional Chinese Medicine: Current and Future.'
+  name_en: 'Safety Surveillance of Traditional Chinese Medicine: Current and Future'
 surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8:
   summary_en: 'Frontiers in Pharmacology (2019.02.21, OA) TCM review: Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment.'
   name_en: 'Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment'
@@ -13770,3 +13772,138 @@ hf-tracemed:
 hf-xinghe1-9b:
   name_en: Xinghe 1 for reasoning over the Huangdi Neijing
   summary_en: The publisher reports three epochs and 195 steps on Qwen3.5-9B-Instruct. Full weights and three GGUF variants are listed separately.
+paper-jimw-2007-0118:
+  name_en: Automated tongue segmentation algorithm based on hyperspectral image
+  summary_en: Li and colleagues converted spectral differences into angles and traced tongue boundaries from one-dimensional waveforms. The Chinese journal record identifies volume 26, issue 1, pages 77–80.
+paper-pmid-36643583:
+  name_en: TCM Prescription Generation via Knowledge Source Guidance Network Combined with Herbal Candidate Mechanism
+  summary_en: DGSCAM used public and clinical records. The study reports an F1 score of 29.99% for matching reference prescriptions and a separate physician rating.
+paper-doi-da01430d4651:
+  name_en: Text Mining for Clinical Chinese Herbal Medical Knowledge Discovery
+  summary_en: MeDisco/3T extracted over 18,000 formulas from clinical literature. Frequent itemsets then revealed recurring pairs and groups of herbs.
+paper-doi-9cf1d8400a1b:
+  name_en: The Study of the Compatibility Rules of Traditional Chinese Medicine Based on Apriori and HMETIS Hypergraph Partitioning Algorithm
+  summary_en: The authors combined Apriori with HMETIS hypergraph partitioning and examined 15 herbs identified from lung cancer records.
+paper-doi-90ab377f8954:
+  name_en: China traditional Chinese Medicine (TCM) Patent Database
+  summary_en: This 2004 article describes a Chinese medicine patent database. It offers historical context for later work on entity recognition and rule mining in patents.
+paper-pmid-38101119:
+  name_en: 'TLDA: A transfer learning based dual-augmentation strategy for traditional Chinese Medicine syndrome differentiation in rare disease'
+  summary_en: TLDA augments both cases and features for syndrome classification with limited rare disease records. The authors compared it with 11 models.
+paper-doi-652b65b810fe:
+  name_en: Knowledge Discovery of Selection Rules for Acupuncture Points in Respiratory Diseases Therapy Based on Partial-Ordered Structure Diagrams
+  summary_en: This conference paper examines acupoint selection rules in records concerning respiratory diseases.
+paper-pmid-33969117:
+  name_en: 'Artificial Intelligence-Based Diagnosis of Diabetes Mellitus: Combining Fundus Photography with Traditional Chinese Medicine Diagnostic Methodology'
+  summary_en: The study combined fundus photographs with tongue and pulse features in a random forest. It reported accuracy of 0.85 and recall of 0.67.
+paper-pmid-25505903:
+  name_en: A Comparative Study of Contemporary Color Tongue Image Extraction Methods Based on HSI
+  summary_en: The study uses both color and spatial position to extract the tongue and compares methods on images with thick coating.
+paper-doi-670f0529da83:
+  name_en: Automated Tongue Segmentation in Chinese Medicine Based on Deep Learning
+  summary_en: This chapter treats segmentation as a pixel classification task. It combines a fully convolutional network with conventional image processing to refine the contour.
+paper-doi-3ec52257c182:
+  name_en: A Comparative Study of Color Correction Algorithms for Tongue Image Inspection
+  summary_en: This chapter compares polynomial regression, neural networks and support vector regression for color correction in tongue imaging.
+paper-pmid-21226952:
+  name_en: 'Misdiagnosis and undiagnosis due to pattern similarity in Chinese medicine: a stochastic simulation study using pattern differentiation algorithm'
+  summary_en: A simulation used 73 individual organ patterns and findings from the four examinations to study how similarity affects classification errors.
+paper-doi-dd8a818d1f50:
+  name_en: 'Lw-TISNet: Light-Weight Convolutional Neural Network Incorporating Attention Mechanism and Multiple Supervision Strategy for Tongue Image Segmentation'
+  summary_en: Lw-TISNet combines MobileNet v2, attention and supervision at several decoder levels. The study compares segmentation on two tongue image datasets.
+paper-doi-8395e6a01a0a:
+  name_en: Application of NER and Association Rules to Traditional Chinese Medicine Patent Mining
+  summary_en: This conference paper links named entity recognition and association rules in Chinese medicine patents. It distinguishes identifying terms from counting their co-occurrence.
+paper-doi-d3802b3792b5:
+  name_en: Cross-Domain Learning Based Traditional Chinese Medicine Medical Record Classification
+  summary_en: This conference study applies cross-domain learning to Chinese medical record classification. It offers a starting point for comparing training and target records.
+paper-doi-c98813acd9bd:
+  name_en: Classification of tongue color based on CNN
+  summary_en: The conference paper uses a convolutional network for tongue color classification. Read it alongside earlier work on color calibration.
+paper-pmid-33540076:
+  name_en: A tongue features fusion approach to predicting prediabetes and diabetes with machine learning
+  summary_en: The authors combined TDAS color and texture descriptors from TFDA-1 images with ResNet-50 features to study classification of glycemic status.
+paper-pmid-36741196:
+  name_en: 'ExpACVO-Hybrid Deep learning: Exponential Anti Corona Virus Optimization enabled Hybrid Deep learning for tongue image segmentation towards diabetes mellitus detection'
+  summary_en: The ExpACVO study links tongue segmentation with diabetes classification and reports a maximum test accuracy of 0.932.
+paper-doi-767afb231d84:
+  name_en: Attention guided tongue segmentation with geometric knowledge in complex environments
+  summary_en: The article combines attention and geometric information for segmenting the tongue in images with complex backgrounds.
+paper-doi-6d2e6d24d553:
+  name_en: 'An aided diagnosis model of sub-health based on rough set and fuzzy mathematics: A case of TCM'
+  summary_en: The authors selected features from records at the First Affiliated Hospital of Guangzhou University of Chinese Medicine and applied fuzzy weights to classify cases.
+paper-doi-0aa2dc5780c0:
+  name_en: Research on treatment and medication rule of insomnia treated by TCM based on data mining
+  summary_en: This conference study examines patterns of treatment and medication in Chinese medicine records concerning insomnia.
+paper-doi-4c6c99d6f9d9:
+  name_en: A hybrid rule mining approach for cardiovascular disease detection in traditional Chinese medicine
+  summary_en: This study applies evolutionary rule mining to meridian measurements and total cholesterol patterns.
+paper-doi-ae3cb9f88718:
+  name_en: An Analysis and Research of Type-2 Diabetes TCM Records Based On Text Mining
+  summary_en: This conference study examines text mining in Chinese medical records for type 2 diabetes. Related tasks include record classification and pattern association.
+paper-doi-150d3136ef80:
+  name_en: 'Research on Association Rules of Breast Cancer and TCM : Syndrome Based on Data Mining'
+  summary_en: The paper studies association rules involving breast cancer and Chinese medicine patterns. The citation identifies the task. Sample composition requires the full report.
+paper-doi-460a677a4303:
+  name_en: Classification of tongue coating using Gabor and Tamura features on unbalanced data set
+  summary_en: The study uses Gabor and Tamura texture features on an imbalanced tongue coating dataset, providing a conventional comparison for deep models.
+paper-pmid-31713089:
+  name_en: Tongue color clustering and visual application based on 2D information
+  summary_en: The study projects three-dimensional color information from 595 tongue images onto two principal components and examines the resulting clusters.
+paper-doi-bb47c5ba8761:
+  name_en: An iterative transfer learning framework for cross‐domain tongue segmentation
+  summary_en: An iterative method trains U-Net on a source dataset, selects target predictions with a quality filter and fine-tunes on source and selected target images.
+paper-pmid-42755638:
+  name_en: Fusion color space analysis of tongue image characteristics in different stages of metastatic colorectal cancer and three-class model construction
+  summary_en: The study groups tongue images by three levels of colorectal cancer spread and compares approaches involving modified YOLO, expert models and a multilayer perceptron.
+paper-pmid-37766551:
+  name_en: Developing tongue coating status assessment using image recognition with deep learning
+  summary_en: Separate networks detect the tongue and classify coating. Evaluation combines overlap for localization with agreement against coating grades and an index.
+paper-pmid-39176227:
+  name_en: 'Evaluating deep learning techniques for identifying tongue features in subthreshold depression: a prospective observational study'
+  summary_en: The authors compare five networks, including DenseNet169 and MobileNetV3Small, on tongue images in a study of subthreshold depression. They report accuracy, precision, recall and F1.
+paper-pmid-42370002:
+  name_en: A portable non-contact tongue imaging system with automated analysis for community and home settings
+  summary_en: The portable device uses a preview, voice prompts and lighting for acquisition. TSegNet segments the tongue and ResKAN evaluates fissures. Each stage has its own metrics.
+paper-pmid-40481553:
+  name_en: 'SinoMedminer: an R package and shiny application for mining and visualizing traditional Chinese medicine herbal formulas'
+  summary_en: SinoMedminer is an R package for cleaning formula records, mining rules, clustering, co-occurrence networks and similarity analysis. A Shiny interface accompanies the paper.
+paper-pmid-35665295:
+  name_en: Discovery of Traditional Chinese Medicine Prescription Patterns Containing Herbal Dosage Based on Multilevel Top-K Weighted Association Rules
+  summary_en: The authors weight formula records from osteoporosis trials and use multilevel Top-K association rules to examine combinations that retain dosage information.
+paper-pmid-39363315:
+  name_en: Application of association rules and simulated annealing algorithms in optimizing traditional Chinese medicine placement schemes
+  summary_en: A hospital used 2022 prescriptions to model co-occurrence and simulated annealing to optimize shelf positions. The proposed layout was evaluated on 2023 prescriptions.
+paper-pmid-29502851:
+  name_en: Symptom-based network classification identifies distinct clinical subgroups of liver diseases with common molecular pathways
+  summary_en: Using 6,475 inpatient records, the study constructs a liver disease comorbidity network and investigates symptom-defined subgroups.
+paper-pmid-27087819:
+  name_en: The Study of Misclassification Probability in Discriminant Model of Pattern Identification for Stroke
+  summary_en: The study includes 3,306 patients at 15 Korean medicine hospitals and examines errors under different scores and filtering conditions.
+paper-pmid-22536937:
+  name_en: Reliability and validity of the Korean Standard Pattern Identification for Stroke (K-SPI-Stroke) questionnaire
+  summary_en: The study collected questionnaires from 2,905 patients at 11 hospitals in Korea and compared four pattern categories against practitioner assessments.
+paper-pmid-42432719:
+  name_en: Quantitative comparison of similarities and differences in medicinal materials used by Tibetan medicine and the three traditional medicines (6th-10th Century AD)
+  summary_en: The authors compare medicinal materials in 20 texts from the sixth to tenth centuries across Tibetan, Chinese, Ayurvedic and Arabic traditions, including properties, distribution and parts used.
+paper-pmid-40963683:
+  name_en: 'A quantitative comparative analysis of the Four Medical Tantras of Tibetan medicine and the Aṣṭāṅga Hṛdaya Saṃhitā of Ayurveda: a focus on diet, medicinal materials, and preparations'
+  summary_en: The study compares foods, medicinal materials and preparations in the Four Medical Tantras and an Ayurvedic text. It distinguishes shared materials from similarity of recorded uses.
+paper-pmid-23234131:
+  name_en: '[Exploring application of data mining technology in researching composition rules of Tibetan medical formulas]'
+  summary_en: This Chinese article considers how to adapt formula mining methods from Chinese medicine while retaining Tibetan concepts of composition.
+paper-pmid-41868293:
+  name_en: 'Core Acupoint Prescription Patterns for Primary Dysmenorrhea: Data Mining and Network-Based Analysis'
+  summary_en: The authors searched nine Chinese and English databases through 18 January 2025 and examined point combinations. A separate network analysis generated hypotheses.
+paper-pmid-38645789:
+  name_en: An Apriori algorithm-based association rule analysis to identify acupoint combinations for treating uremic pruritus
+  summary_en: The authors examined 64 points across 40 trials on uremic pruritus and derived 71 association rules using Apriori.
+paper-pmid-33833818:
+  name_en: An Apriori Algorithm-Based Association Rule Analysis to Identify Acupoint Combinations for Treating Diabetic Gastroparesis
+  summary_en: The authors extracted point selections from 17 trials on diabetic gastroparesis and used Apriori to examine recurring combinations.
+paper-pmid-35756940:
+  name_en: 'Investigating Acupoint Selection and Combinations of Acupuncture for Tic Disorders: An Association Rule Mining and Network Analysis Study'
+  summary_en: The study extracted 257 prescriptions covering 121 points from 86 trials concerning tic disorders and examined combinations with association rules.
+paper-pmid-32186143:
+  name_en: 'Acupoint combinations used for treatment of Alzheimer''s disease: A data mining analysis'
+  summary_en: The study draws on Chinese and English databases to examine points and combinations reported in the acupuncture literature on Alzheimer’s disease.
