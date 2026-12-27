@@ -1390,6 +1390,12 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('选择针灸 AI 数据', 'Choose acupuncture AI data')} | "
                      f"[CS-A]({corpus}) · [AcuSim]({images}) | "
                      f"[{t('12 份资料与复现条件', '12 resources and replication checks')}]({path}) |")
+    if {"sceikg", "ds-smgcn-set2set", "ds-chiba-koisho"} <= index.keys():
+        path = "data/research/2026-12-27-graphs-and-editions.md" + ("" if zh else "#english")
+        lines.append(f"| {t('复查图谱、处方数据与古籍底本', 'Trace graphs, prescriptions and editions')} | "
+                     f"[SCEIKG]({index['sceikg']['links']['DOI']}) · "
+                     f"[Set2Set]({index['ds-smgcn-set2set']['links']['作者目录']}) | "
+                     f"[{t('图谱版本与 33 份馆藏对照', 'Graph versions and 33 library matches')}]({path}) |")
     if {"ds-tcmindex-f5-01", "paper-pmid-32952598"} <= index.keys():
         path = "data/research/2026-12-27-text-mining.md" + ("" if zh else "#english")
         lines.append(f"| {t('从古籍与处方中提取信息', 'Mine classical texts and formulas')} | "

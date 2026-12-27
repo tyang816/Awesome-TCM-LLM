@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 242 篇，按年份排列。
+共 243 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -306,9 +306,10 @@
 <a name="catalog-year-2016"></a>
 
 <details>
-<summary>2016 · 1</summary>
+<summary>2016 · 2</summary>
 
 - [*J Altern Complement Med*] **人工脉诊的重复性有多高** 系统综述纳入 12 项研究，区分同一人重复判断与不同人相互判断的一致性。适合用来审视自动脉诊所依赖的人工标签。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27314975/)] [[DOI](https://doi.org/10.1089/acm.2016.0056)] [[Europe PMC](https://europepmc.org/article/MED/27314975)]
+- [*J Pharmacopuncture*] **《东医宝鉴》的医学史价值** 综述梳理《东医宝鉴》对以往医学知识的整理方式，讨论疾病分类在韩国医学史中的变化。 [[DOI](https://doi.org/10.3831/kpi.2016.19.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27280045/)] [[Europe PMC](https://europepmc.org/article/MED/27280045)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4887747/)]
 
 </details>
 

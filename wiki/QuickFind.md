@@ -75,7 +75,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（78）
+## 附代码的研究（79）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -152,6 +152,7 @@
 | 2022 | KDHR | [代码](<https://github.com/Rao-Yulong/KDHR>) · [论文](<https://doi.org/10.1016/j.neunet.2021.11.010>) |
 | 2022 | 机器学习预后模型：中药对Ⅰ–Ⅲ期结直肠癌复发转移的影响 | [代码](<https://gitee.com/doctortangmo/TCM-CRC-prognostic-model>) · [论文](<https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.1044344/full>) |
 | 2022 | ZY-BERT | [代码](<https://github.com/Borororo/ZY-BERT>) · [论文](<https://aclanthology.org/2022.ccl-1.80/>) |
+| 2020 | SMGCN | [代码](<https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN>) · [论文](<https://arxiv.org/abs/2002.08575>) |
 | 2020 | 静息态功能连接预测原发性痛经针刺疗效 | [代码](<https://github.com/cdutcmysy/ROIwise_FC_mancova>) · [论文](<https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2020.559191/full>) |
 | 2019 | A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning | [代码](<https://github.com/chentao1999/MedicalRelationExtraction/tree/f91d4bd8821982fb1afb9f51dfe2122fca88cb99>) · [论文](<https://doi.org/10.1093/database/baz116>) |
 | 2019 | TCM-BERT | [代码](<https://github.com/yao8839836/tcm_bert>) · [论文](<https://doi.org/10.1093/jamia/ocz164>) |
@@ -162,7 +163,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（504）
+## 数据版本与访问（532）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -187,9 +188,36 @@
 | 2026 | 本草典开放数据（本草、方剂、证型、腧穴） · v1 · 文件可见 | [记录](<https://bencaodian.org/zh/about/data/>) |
 | 2026 | TCM-BEST4SDT 辨证论治及知识、伦理与安全评测 · v8 · 文件可见 | [记录](<https://github.com/DYJG-research/TCM-BEST4SDT>) · [出处](<https://doi.org/10.1038/s41597-026-07587-4>) |
 | 2026 | 牛津藏《皮肤新编》与中英医名表转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24147444>) |
+| 2026 | 千叶大学藏《丹溪朱先生醫案》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25420783>) |
+| 2026 | 千叶大学藏《醫宗仲景考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25656227>) |
+| 2026 | 千叶大学藏《辨斥醫斷》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25422548>) |
+| 2026 | 千叶大学藏《生生堂醫譚》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25649679>) |
+| 2026 | 千叶大学藏《傷寒論文字攷》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25430626>) |
+| 2026 | 千叶大学藏《傷寒六經志》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25653627>) |
+| 2026 | 千叶大学藏《醫則發揮》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25664672>) |
+| 2026 | 千叶大学藏《革谿醫砭》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25646319>) |
+| 2026 | 千叶大学藏《醫略抄》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25432549>) |
+| 2026 | 千叶大学藏《北山醫話》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25429864>) |
+| 2026 | 千叶大学藏《醫事古言》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25421599>) |
+| 2026 | 千叶大学藏《食醫要編》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25424760>) |
+| 2026 | 千叶大学藏《傷寒論方法瑣辨》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25670092>) |
+| 2026 | 千叶大学藏《傷寒名數解》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25674242>) |
+| 2026 | 千叶大学藏《傷寒考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25465274>) |
+| 2026 | 千叶大学藏《醫事啓源》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25427234>) |
+| 2026 | 千叶大学藏《骨度正誤圖説》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25425062>) |
+| 2026 | 千叶大学藏《青洲先生醫談拔萃》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25651917>) |
+| 2026 | 千叶大学藏《斥醫斷》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25649831>) |
+| 2026 | 千叶大学藏《醫書春風消息》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25649097>) |
+| 2026 | 千叶大学藏《孫真人大醫習業講義》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25428645>) |
+| 2026 | 千叶大学藏《桑韓鏘鏗錄醫譚》转录本 · 0.2.1 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25465202>) |
+| 2026 | 千叶大学藏《文政版江戶醫家人名錄》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25684063>) |
+| 2026 | 千叶大学藏《天保醫鑑》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25430960>) |
+| 2026 | 千叶大学藏《傷寒辨術》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25432402>) |
+| 2026 | 千叶大学藏《房總醫家人名錄》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25431467>) |
 | 2026 | 《知足齋毉辯》黑底白字摹刻本转录 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25646435>) |
 | 2026 | 千叶大学藏《仲景十二法考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25419493>) |
 | 2026 | 千叶大学藏《医学玄旨》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25432088>) |
+| 2026 | 千叶大学图书馆古医书收藏 · 可在线查阅 | [记录](<https://alc.chiba-u.jp/c-arc/koisho/>) |
 | 2026 | 千叶大学藏《脉学辑要》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25465224>) |
 | 2026 | 千叶大学藏《脉诀简略》数字转录本 · 0.2.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.25646808>) |
 | 2026 | 千叶大学藏《伤寒金匮药方分量考》转录本 · 0.2.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25426538>) |
@@ -620,6 +648,7 @@
 | 2020 | 成都中医临床实体标注指南与证候示例 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.c.4930026.v1>) · [出处](<https://doi.org/10.1186/s12911-020-1079-2>) |
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |
+| 2020 | SMGCN 的 Set2Set 处方基准入口 · 核对发布页 | [记录](<https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set>) |
 | 2020 | Sowa Rigpa Materia Medica Dataset · 文件可见 | [记录](<https://doi.org/10.1016/j.dib.2020.106498>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/>) |
 | 2020 | TCMIO 中医药免疫肿瘤学数据库 · 公开入口 | [记录](<http://tcmio.xielab.net/>) · [出处](<https://doi.org/10.3389/fphar.2020.00439>) |
 | 2020 | kiang/tcml · 文件可见 | [记录](<https://github.com/kiang/tcml>) |

@@ -1339,6 +1339,7 @@ items:
   - kdhr
   - hist-2010-development-of-traditional-c
   - tcm-gpt
+  - paper-pmid-41734640
 - id: tcm-ladder
   name: TCM-Ladder
   year: 2025
@@ -3087,6 +3088,8 @@ items:
   - lingdan-jamia
   - paper-pmid-36660407
   - paper-pmid-40168944
+  - paper-pmid-41734640
+  - sceikg
 - id: tcmd
   name: TCMD
   year: 2024
@@ -4034,6 +4037,7 @@ items:
   - presrecrf
   - surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c
   - paper-ptm-2018
+  - paper-pmid-40989309
 - id: tcm-ner-covid-llm
   name: 中医新冠文献 LLM 命名实体识别
   year: 2023
@@ -6437,7 +6441,7 @@ items:
   venue: arXiv
   section: 知识图谱
   title_zh: 灵枢症状中心上下文知识图谱
-  summary_zh: 灵枢以症状为线索连接中西医概念，可在门户浏览图谱。预印本将整库导出列为后续发布内容，本次未核实完整下载。
+  summary_zh: LingShu 用症状串联中西医概念。预印本报告的导出快照约有 1,733 万条原子级实体记录和 3,947 万条关系记录，其中既有三元组也有带条件的四元组。
   tags:
   - kg
   - rag
@@ -6445,16 +6449,17 @@ items:
   links:
     论文: https://arxiv.org/abs/2608.20402
     网站: https://www.tcmkg.com/
+    预印本 DOI: https://doi.org/10.48550/arxiv.2608.20402
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   access: online-browser
   license_note: Online browsing was identified. The preprint does not establish a reusable licence for a full database export.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
 - id: ds-tcm-mkg
   name: TCM-MKG
   section: 知识图谱
   title_zh: TCM-MKG 中医药多维知识图谱
-  summary_zh: TCM-MKG 汇集 30 多个来源，连接中医术语、饮片和药性。图谱可用于核对方剂关系。保留论文原有数据入口，另附 2026 年 10 月发布的版本，该版限非商业使用。
+  summary_zh: 同一项目下核到五个版本。2026 年 10 月 7 日的两次发布分别列出 29 和 26 个文件。第三方 JX-Lab 将早期材料整理为节点表和边表，文件结构已有变化。
   tags:
   - kg
   - herbal
@@ -6462,8 +6467,14 @@ items:
   links:
     数据: https://zenodo.org/records/15395588
     论文: https://doi.org/10.1016/j.jpha.2025.101342
-    2026 版: https://doi.org/10.5281/zenodo.23202835
     第三方图格式: https://huggingface.co/datasets/JX-Lab/TCM-MKG
+    Zenodo 13763953: https://doi.org/10.5281/zenodo.13763953
+    Zenodo 15395588: https://doi.org/10.5281/zenodo.15395588
+    Zenodo 19804367: https://doi.org/10.5281/zenodo.19804367
+    Zenodo 23202804: https://doi.org/10.5281/zenodo.23202804
+    Zenodo 23202835: https://doi.org/10.5281/zenodo.23202835
+    系列 DOI: https://doi.org/10.5281/zenodo.13763952
+    第三方说明: https://huggingface.co/datasets/JX-Lab/TCM-MKG/blob/fd0be5fdb7418484781d7e678edc5ffcc5410a06/README.md
   type: dataset
   year: 2025
   status: published
@@ -6474,6 +6485,23 @@ items:
   concept_doi: 10.5281/zenodo.13763952
   related_ids:
   - tcm-mkg-gnn
+  release_inventory:
+  - doi: 10.5281/zenodo.13763953
+    date: '2024-09-15'
+    files: 26
+  - doi: 10.5281/zenodo.15395588
+    date: '2025-05-13'
+    files: 26
+  - doi: 10.5281/zenodo.19804367
+    date: '2026-04-27'
+    files: 30
+  - doi: 10.5281/zenodo.23202804
+    date: '2026-10-07'
+    files: 29
+  - doi: 10.5281/zenodo.23202835
+    date: '2026-10-07'
+    files: 26
+  access_checked_at: '2026-12-27'
 - id: ds-chatmed-kg
   name: TCM_KG
   section: 知识图谱
@@ -9296,6 +9324,7 @@ items:
   - paper-pmid-15383248
   - chen2007-tcm-semantic-escience
   - paper-pmid-31662790
+  - paper-pmid-28702077
 - id: hist-2008-information-retrieval-and-kn
   links:
     DOI: https://doi.org/10.1145/1367497.1367668
@@ -9366,6 +9395,7 @@ items:
   - paper-pmid-29651775
   - tcm-kllama
   - paper-pmid-36777631
+  - paper-pmid-36276852
 - id: hist-2010-text-mining-for-traditional-
   links:
     DOI: https://doi.org/10.1016/j.jbi.2010.01.002
@@ -10128,6 +10158,7 @@ items:
   - paper-vietmedkg-2025
   - eswa-tcm-2025
   - paper-pmid-39834879
+  - sceikg
 - id: surv-mahaswetha2026-prmcm
   name: 'AI in TCM: multimodal data to pharmacology and clinical decision（PRMCM 综述）'
   year: 2026
@@ -12082,14 +12113,20 @@ items:
   - 华东师范大学
   - 中国科学技术大学
   - 同济大学
-  summary_zh: 证候感知的多图卷积荐药模型：在症状–草药图之外再建症状共现图和草药共现图，先融成隐式证候表示再推荐草药。
+  summary_zh: SMGCN 通过症状与药物的连接、症状共现和药物共现三种关系学习证候表示。已补 ICDE 2020 论文和作者提供的 Set2Set 入口。
   tags:
   - prescription
   - herbal
   links:
     论文: https://arxiv.org/abs/2002.08575
+    会议 DOI: https://doi.org/10.1109/icde48307.2020.00020
+    代码: https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN
+    Set2Set: https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set
   status: published
-  verified_at: '2026-10-10'
+  verified_at: '2026-12-27'
+  access_checked_at: '2026-12-27'
+  related_ids:
+  - ds-smgcn-set2set
 - id: mgcn-jep
   name: MGCN
   type: resource
@@ -12122,6 +12159,7 @@ items:
   - surv-pmid-38197310
   - paper-pmid-40168944
   - paper-pmid-40045358
+  - paper-pmid-40989309
 - id: kg-herb-fitee
   name: 知识引导的中医荐药（FITEE）
   type: resource
@@ -12171,6 +12209,8 @@ items:
   - paper-pmid-36660407
   - paper-pmid-40168944
   - paper-pmid-40031024
+  - paper-pmid-40989309
+  - sceikg
 - id: presrecrf
   name: PresRecRF
   type: resource
@@ -12203,6 +12243,7 @@ items:
   - tcm-mkg-gnn
   - paper-pmid-40168944
   - paper-pmid-36660407
+  - paper-pmid-41734640
 - id: ds-tonguedx
   name: TongueDx
   type: dataset
@@ -17752,6 +17793,7 @@ items:
   - hist-2014-tcmsp
   - paper-pmid-37897343
   - presrecrf
+  - paper-pmid-41734640
 - id: tcm-principle-quant
   name: 可解释框架量化中医症状–方药对应
   type: resource
@@ -18662,6 +18704,7 @@ items:
   - mgcn-jep
   - kdhr
   - paper-pmid-40168944
+  - paper-pmid-40989309
 - id: shanghan-textmine
   name: 用自然语言处理挖掘《伤寒论》
   type: resource
@@ -18719,6 +18762,7 @@ items:
   - surv-pmid-38715181
   - surv-pmid-38197310
   - paper-pmid-36777631
+  - paper-pmid-35384854
 - id: shanghan-physica-net
   name: 《伤寒论》的复杂网络模型
   type: resource
@@ -19647,18 +19691,19 @@ items:
   year: 2024
   venue: ScienceDB
   section: 知识图谱
-  summary_zh: 从《伤寒论》《伤寒类方》《伤寒悬解》《伤寒论浅注》《伤寒九十论》抽出的知识图谱。节点 26771 个，关系 8272 条，CSV 可以导入 Neo4j。2024 年发布在 ScienceDB。
+  summary_zh: 五部伤寒医书的图谱以两张 CSV 表存储。节点表列 26,771 个实体，关系表列 8,272 条三元组。导入时用实体编号匹配首尾两端。
   tags:
   - kg
   - ancient-books
   links:
     DOI: https://doi.org/10.57760/sciencedb.j00133.00432
+    登记说明: https://api.datacite.org/dois/10.57760/sciencedb.j00133.00432
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   source_revision: 10.57760/sciencedb.j00133.00432
   access: open
   license_note: cc-by-nc-sa-4.0 per deposit metadata. Check individual components and upstream terms separately.
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-27'
   declared_licenses:
   - cc-by-nc-sa-4.0
   version: V1
@@ -19970,6 +20015,7 @@ items:
   - surv-pmid-33763147
   - paper-pmid-35692572
   - paper-pmid-39897574
+  - paper-pmid-35639469
 - id: cpm-rx-monitor
   name: 基于知识图谱的中成药处方监测
   type: resource
@@ -20113,6 +20159,7 @@ items:
   - shi2021-tongue-pulse-fatigue
   - surv-chu2022-ai-cam-scoping
   - paper-pmid-32481403
+  - paper-pmid-28702077
 - id: face-control-transformer
   name: 可控 Transformer 面诊
   type: resource
@@ -20183,6 +20230,7 @@ items:
   - wang2014-cf-syndrome-cprf
   - surv-pmid-34247564
   - paper-pmid-22719781
+  - paper-pmid-28702077
 - id: t2dm-inquiry-lsm
   name: 上海 2 型糖尿病问诊证候识别
   type: resource
@@ -20256,6 +20304,7 @@ items:
   - surv-pmid-38715181
   - paper-pmid-22101128
   - paper-pmid-39897574
+  - paper-pmid-35384854
 - id: ggn-tcm-risk
   name: 肺磨玻璃结节的中医症状风险模型
   type: resource
@@ -41668,6 +41717,8 @@ items:
   - paper-pmid-34423031
   - hu2026-tongue-microbiome-masld
   - paper-pmid-40045358
+  - paper-pmid-32952598
+  - paper-pmid-25797918
 - id: paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565
   name: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine
   type: resource
@@ -41740,6 +41791,7 @@ items:
   - paper-pmid-21097881
   - paper-pmid-28588237
   - tcm-compound-agent
+  - paper-pmid-35384854
 - id: surv-repurposing-traditional-chinese-medicine-as-a-th-2026-95074445
   name: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease
   type: survey
@@ -44666,6 +44718,7 @@ items:
   - surv-chu2022-ai-cam-scoping
   - hist-2010-development-of-traditional-c
   - paper-pmid-40031024
+  - paper-pmid-35002950
 - id: surv-pmid-42743664
   name: 'From convolutional neural networks to large foundation models: A systematic review of deep learning for intelligent tongue diagnosis'
   title_zh: 从卷积网络到基础模型的智能舌诊系统综述
@@ -47557,6 +47610,7 @@ items:
   - tcm-case-qa
   - paper-pmid-38303427
   - paper-pmid-36777631
+  - paper-pmid-36276852
 - id: paper-pmid-36185091
   name: Deep Learning Based Tongue Prickles Detection in Traditional Chinese Medicine
   title_zh: 怎样在舌像上定位点刺并区分所在区域
@@ -48462,6 +48516,7 @@ items:
     馆藏: https://alc.chiba-u.jp/c-arc/koisho/
     0.1.0: https://doi.org/10.5281/zenodo.25431505
     系列 DOI: https://doi.org/10.5281/zenodo.25431504
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055451/manifest
   status: published
   verified_at: '2026-12-27'
   doi: 10.5281/zenodo.25432088
@@ -48470,6 +48525,10 @@ items:
   license_note: CC BY 4.0 (edition). Original images have separate terms.
   concept_doi: 10.5281/zenodo.25431504
   year_basis: 转录文本版本发布年份
+  source_canvases: 69
+  source_catalogue_label: 医学玄旨
+  related_ids:
+  - ds-chiba-koisho
 - id: ds-chiba-myakugaku-shuyo
   name: Myakugaku shūyō — A Compendium of Pulse Diagnosis by Taki Motoyasu (Preface dated 1795)
   type: dataset
@@ -48488,6 +48547,7 @@ items:
     馆藏: https://alc.chiba-u.jp/c-arc/koisho/
     0.1.0: https://doi.org/10.5281/zenodo.25465220
     系列 DOI: https://doi.org/10.5281/zenodo.25465219
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054564/manifest
   status: published
   verified_at: '2026-12-27'
   doi: 10.5281/zenodo.25465224
@@ -48496,6 +48556,10 @@ items:
   license_note: CC BY 4.0 (edition). Original images have separate terms.
   concept_doi: 10.5281/zenodo.25465219
   year_basis: 转录文本版本发布年份
+  source_canvases: 72
+  source_catalogue_label: 脈学輯要
+  related_ids:
+  - ds-chiba-koisho
 - id: ds-chiba-myakuketsu-kanryaku
   name: Myakuketsu kanryaku (Myakuyaku kanryaku) — A Japanese Guide to Pulse Diagnosis, 1680
   type: dataset
@@ -48514,6 +48578,7 @@ items:
     馆藏: https://alc.chiba-u.jp/c-arc/koisho/
     0.1.0: https://doi.org/10.5281/zenodo.25646717
     系列 DOI: https://doi.org/10.5281/zenodo.25646716
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055146/manifest
   status: published
   verified_at: '2026-12-27'
   doi: 10.5281/zenodo.25646808
@@ -48522,6 +48587,10 @@ items:
   license_note: CC BY 4.0 (edition). Original images have separate terms.
   concept_doi: 10.5281/zenodo.25646716
   year_basis: 转录文本版本发布年份
+  source_canvases: 22
+  source_catalogue_label: 脈訣簡略
+  related_ids:
+  - ds-chiba-koisho
 - id: ds-sciencedb-tcm-lexicon
   name: Traditional Chinese medicine vocabulary
   type: dataset
@@ -50200,6 +50269,7 @@ items:
   - kg-tcm-health-2017
   - paper-pmid-15350620
   - surv-lukman2007
+  - paper-pmid-36276852
 - id: paper-pmid-17267151
   name: Are herb-pairs of traditional Chinese medicine distinguishable from others? Pattern analysis and artificial intelligence classification study of traditionally defined herbal properties
   title_zh: 计算机能否识别传统药对
@@ -56462,6 +56532,7 @@ items:
   - paper-pmid-24868237
   - paper-pmid-37035725
   - surv-pmid-41267018
+  - paper-pmid-36276852
 - id: ds-tongue-fld
   name: Tongue-FLD 舌照与超声分组研究资料
   type: dataset
@@ -62555,6 +62626,7 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - tcm-sleep-anfis
+  - paper-pmid-28702077
 - id: survey-pmid-24139459
   name: 'Contemporary Chinese pulse diagnosis: a modern interpretation of an ancient and traditional method'
   title_zh: 当代中医脉诊体系的由来与概念
@@ -66069,6 +66141,9 @@ items:
   source_canvases: 23
   shelfmark: '300055425'
   transcription_topic: 术语与分类
+  source_catalogue_label: 仲景十二法考
+  related_ids:
+  - ds-chiba-koisho
 - id: ds-chiba-shokan-kinki-measures
   type: dataset
   status: published
@@ -66101,6 +66176,9 @@ items:
   source_canvases: 69
   shelfmark: '300055052'
   transcription_topic: 古籍识读与标注
+  source_catalogue_label: 傷寒／金匱薬方分量考
+  related_ids:
+  - ds-chiba-koisho
 - id: ds-tcmner2026
   type: dataset
   status: published
@@ -77045,6 +77123,7 @@ items:
   - person-pnu-baek-jin-ung
   - ds-donguibogam-editions
   - paper-pmid-32419824
+  - paper-pmid-32952598
 - id: paper-pmid-26539224
   status: published
   summary_zh: 研究从《针灸经验方》整理穴位与病位的文字关联，再用空间图展示分布。该书与《东医宝鉴》要分开检索。
@@ -80409,6 +80488,7 @@ items:
   - presrecrf
   - paper-ptm-2018
   - paper-pmid-40168944
+  - paper-pmid-40989309
 - id: paper-pmid-35597515
   status: published
   summary_zh: 研究从《金匮要略》《景岳全书》《医宗金鉴》等古籍整理 214 首补益方，把药性信息和方药关系放到图中。测试集宏平均 F1 为 83.51%，适合用来比较不同功效类别的分类表现。
@@ -83962,6 +84042,8 @@ items:
   - paper-pmid-38951913
   - paper-pmid-40045358
   - paper-pmid-33363710
+  - paper-pmid-40989309
+  - sceikg
 - id: paper-pmid-30867892
   status: published
   summary_zh: 作者从症状相关的网络中提取药物和蛋白的表示，再预测两者是否有关联。研究另用独立文献检查部分候选。
@@ -84156,6 +84238,7 @@ items:
   - paper-pmid-33363710
   - paper-pmid-36006844
   - paper-pmid-33294001
+  - paper-pmid-32724328
 - id: paper-pmid-41947916
   status: published
   summary_zh: 团队分析两家医院的住院记录，研究不同患者群体中的处方组合与临床指标。观察到的差异可用来提出后续问题，疗效仍需专门研究。
@@ -91028,6 +91111,7 @@ items:
   - hist-2006-knowledge-discovery-in-tradi
   - surv-chu2020
   - surv-gu2013
+  - paper-pmid-32952598
 - id: surv-pmid-40995027
   name: 中医、泰医与阿育吠陀的 AI 研究怎样比较
   type: survey
@@ -92271,6 +92355,7 @@ items:
   - paper-pmid-36873141
   - paper-pmid-41998246
   - surv-wangl2025
+  - paper-pmid-36276852
 - id: surv-pmid-38715181
   name: Development and Application of Traditional Chinese Medicine Using AI Machine Learning and Deep Learning Strategies
   type: survey
@@ -93218,6 +93303,7 @@ items:
   - surv-pmid-38715181
   - paper-pmid-40182854
   - wang2019-meridian-ml
+  - paper-pmid-35002950
 - id: paper-pmid-32351388
   name: 'TCMIO: A Comprehensive Database of Traditional Chinese Medicine on Immuno-Oncology'
   type: resource
@@ -93425,6 +93511,7 @@ items:
   - paper-pmid-31662790
   - surv-chu2022-ai-cam-scoping
   - tonguenet
+  - sceikg
 - id: surv-pmid-38197310
   name: 'Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine'
   type: survey
@@ -93493,6 +93580,7 @@ items:
   - paper-pmid-38951913
   - paper-pmid-40045358
   - paper-pmid-39261848
+  - sceikg
 - id: paper-pmid-37035723
   name: Development and validation of predictive model based on deep learning method for classification of dyslipidemia in Chinese medicine
   type: resource
@@ -94719,6 +94807,9 @@ items:
   - lingdan-jamia
   - tcm-kllama
   - paper-pmid-40168944
+  - paper-pmid-34570706
+  - paper-pmid-40989309
+  - sceikg
 - id: paper-cmedqa-2017
   name: Chinese Medical Question Answer Matching Using End-to-End Character-Level Multi-Scale CNNs
   type: resource
@@ -97176,6 +97267,8 @@ items:
   - surv-hong2025-ml-jpa
   - presrecrf
   - surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c
+  - paper-pmid-40989309
+  - sceikg
 - id: paper-pmid-42813671
   type: resource
   name: Source-Audited Mining and Visualization of Real-World Traditional Chinese Medicine Case Records Using Hegan Jianpi Formula
@@ -97263,6 +97356,7 @@ items:
   - lingdan-jamia
   - kg-tcm-health-2017
   - tcmpr-2022
+  - paper-pmid-41734640
 - id: paper-pmid-40031024
   type: resource
   name: 'SDPR: Prescription Recommendation With Syndrome Differentiation in Traditional Chinese Medicine'
@@ -97302,6 +97396,7 @@ items:
   - surv-pmid-33763146
   - paper-pmid-36660407
   - kdhr
+  - paper-pmid-41734640
 - id: paper-pmid-33716165
   type: resource
   name: Development status and prospects of international standardization of medical devices of Traditional Chinese Medicine
@@ -100756,6 +100851,7 @@ items:
   - paper-pmid-34481072
   - paper-pmid-39261848
   - hist-2014-tcmsp
+  - paper-pmid-41734640
 - id: paper-pmid-39261848
   type: resource
   name: Calculating the similarity between prescriptions to find their new indications based on graph neural network
@@ -103223,6 +103319,8 @@ items:
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
   status: published
+  related_ids:
+  - paper-pmid-35384854
 - id: ds-chiba-tenbun-ian
   name: Tenbun ian, 1773 edition, column-aligned transcription
   title_zh: 《天文醫案》1773 年刊本逐栏转录
@@ -103239,6 +103337,7 @@ items:
     馆藏: https://alc.chiba-u.jp/c-arc/koisho/
     前一版: https://doi.org/10.5281/zenodo.25650460
     登记信息: https://api.datacite.org/dois/10.5281/zenodo.25650477
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055487/manifest
   year: 2026
   date: 2026.12.26
   doi: 10.5281/zenodo.25650477
@@ -103257,6 +103356,10 @@ items:
   license_note: DataCite lists CC-BY-4.0. Check original sources and third-party terms separately. This describes the transcription, not the source images.
   status: published
   verified_at: '2026-12-27'
+  source_canvases: 70
+  source_catalogue_label: 天文医案
+  related_ids:
+  - ds-chiba-koisho
 - id: ds-chiba-chisokusai-iben
   name: Chisokusai iben, transcription of a white-on-black facsimile
   title_zh: 《知足齋毉辯》黑底白字摹刻本转录
@@ -103273,6 +103376,7 @@ items:
     馆藏: https://alc.chiba-u.jp/c-arc/koisho/
     前一版: https://doi.org/10.5281/zenodo.25646420
     登记信息: https://api.datacite.org/dois/10.5281/zenodo.25646435
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054999/manifest
   year: 2026
   date: 2026.12.26
   doi: 10.5281/zenodo.25646435
@@ -103291,6 +103395,10 @@ items:
   license_note: DataCite lists CC-BY-4.0. Check original sources and third-party terms separately. This describes the transcription, not the source images.
   status: published
   verified_at: '2026-12-27'
+  source_canvases: 16
+  source_catalogue_label: 知足斎医弁
+  related_ids:
+  - ds-chiba-koisho
 - id: ds-classic-indications-mapping
   name: Classical indication terms and modern vocabularies
   title_zh: 两首经典方的古今术语对照资料
@@ -104179,6 +104287,10 @@ items:
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
   status: published
+  related_ids:
+  - paper-pmid-17804209
+  - paper-pmid-25861371
+  - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
 - id: paper-pmid-31872676
   type: resource
   name: '[Textual research of "Huangbo" in classical prescriptions]'
@@ -104254,6 +104366,9 @@ items:
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
   status: published
+  related_ids:
+  - paper-pmid-33407711
+  - surv-pmid-33763146
 - id: paper-pmid-34738412
   type: resource
   name: '[Textual research on classical prescriptions in Mongolian medicine]'
@@ -104612,3 +104727,2360 @@ items:
   - tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327_multilingual_corpus.jsonl
   - tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327_quantitative.csv
   reported_unit: formulas
+- id: paper-pmid-36276852
+  type: resource
+  name: Knowledge-Based Recurrent Neural Network for TCM Cerebral Palsy Diagnosis
+  title_zh: 脑瘫辨证中的知识图谱和循环神经网络
+  summary_zh: 研究把脑瘫领域知识图谱接入循环神经网络，考察症状之间的联系怎样参与证候识别。
+  tags:
+  - kg
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1155/2022/7708376
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36276852/
+    Europe PMC: https://europepmc.org/article/MED/36276852
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9581687/
+  doi: 10.1155/2022/7708376
+  pmid: '36276852'
+  paper_title: Knowledge-Based Recurrent Neural Network for TCM Cerebral Palsy Diagnosis
+  authors:
+  - Dongmei Li
+  - Jintao Qu
+  - Ziwei Tian
+  - Zijun Mou
+  - Lei Zhang
+  - Xiaoping Zhang
+  first_author: Dongmei Li
+  year: 2022
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '2022'
+  article_number: '7708376'
+  date: 2022.10.12
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-34247564
+  - hist-2010-development-of-traditional-c
+  - paper-pmid-16355442
+  - paper-pmid-35186106
+  - paper-pmid-31662790
+- id: paper-pmid-33350258
+  type: resource
+  name: '[Knowledge discovery of Dao-di herbs based on traditional experience and literature data]'
+  title_zh: 道地药材的文献知识库怎样建成
+  summary_zh: 团队整理 1999 至 2019 年的中文文献，围绕 34 种道地药材规范性状、显微特征和生态信息。
+  tags:
+  - herbal
+  - literature
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20190727.101
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33350258/
+    Europe PMC: https://europepmc.org/article/MED/33350258
+  doi: 10.19540/j.cnki.cjcmm.20190727.101
+  pmid: '33350258'
+  paper_title: '[Knowledge discovery of Dao-di herbs based on traditional experience and literature data]'
+  authors:
+  - Jin Yan
+  - Meng Hu-Biao
+  - L I Yuan-Bai
+  - Peng Hua-Sheng
+  - Yuan Yuan
+  - Huang Lu-Qi
+  first_author: Jin Yan
+  year: 2020
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '45'
+  issue: '20'
+  pages: 4867-4874
+  date: 2020.10.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-34570706
+  type: resource
+  name: A KG-Enhanced Multi-Graph Neural Network for Attentive Herb Recommendation
+  title_zh: 把症状权重引入多图荐药模型
+  summary_zh: 论文把知识图谱和注意力机制引入多图神经网络。模型在处理一组症状时为各项分配不同权重。
+  tags:
+  - graph
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1109/tcbb.2021.3115489
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34570706/
+    Europe PMC: https://europepmc.org/article/MED/34570706
+  doi: 10.1109/tcbb.2021.3115489
+  pmid: '34570706'
+  paper_title: A KG-Enhanced Multi-Graph Neural Network for Attentive Herb Recommendation
+  authors:
+  - Yuanyuan Jin
+  - Wendi Ji
+  - Wei Zhang
+  - Xiangnan He
+  - Xinyu Wang
+  - Xiaoling Wang
+  first_author: Yuanyuan Jin
+  year: 2022
+  venue: IEEE/ACM Trans Comput Biol Bioinform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '19'
+  issue: '5'
+  pages: 2560-2571
+  date: 2022.09.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-ptm-2018
+  - paper-pmid-40989309
+  - sceikg
+- id: paper-pmid-32047530
+  type: resource
+  name: Data Mining-Based Analysis of Chinese Medicinal Herb Formulae in Chronic Kidney Disease Treatment
+  title_zh: 慢性肾病文献中的方剂组合挖掘
+  summary_zh: 研究整理慢性肾病相关处方，规范药名后分析单味药频次与方中组合。
+  tags:
+  - formula
+  - literature
+  links:
+    DOI: https://doi.org/10.1155/2020/9719872
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32047530/
+    Europe PMC: https://europepmc.org/article/MED/32047530
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7003280/
+  doi: 10.1155/2020/9719872
+  pmid: '32047530'
+  paper_title: Data Mining-Based Analysis of Chinese Medicinal Herb Formulae in Chronic Kidney Disease Treatment
+  authors:
+  - Ping Xia
+  - Kun Gao
+  - Jiadong Xie
+  - Wei Sun
+  - Ming Shi
+  - Wei Li
+  - Jing Zhao
+  - Jin Yan
+  - Qiong Liu
+  - Min Zheng
+  - Xin Wang
+  - Qijing Wu
+  - Enchao Zhou
+  - Jihong Chen
+  - Lingdong Xv
+  - Weiming He
+  first_author: Ping Xia
+  year: 2020
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '2020'
+  article_number: '9719872'
+  date: 2020.01.24
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-24660599
+  type: resource
+  name: 'Expert knowledge maps for knowledge management: a case study in Traditional Chinese Medicine research'
+  title_zh: 用中医研究案例绘制专家知识地图
+  summary_zh: 作者以中医研究机构为例，把专家、研究主题和知识积累经历放在相互关联的图中。
+  tags:
+  - kg
+  - literature
+  links:
+    DOI: https://doi.org/10.1016/s0254-6272(14)60045-5
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24660599/
+    Europe PMC: https://europepmc.org/article/MED/24660599
+  doi: 10.1016/s0254-6272(14)60045-5
+  pmid: '24660599'
+  paper_title: 'Expert knowledge maps for knowledge management: a case study in Traditional Chinese Medicine research'
+  authors:
+  - Meng Cui
+  - Shuo Yang
+  - Tong Yu
+  - Ce Yang
+  - Yonghong Gao
+  - Haiyan Zhu
+  first_author: Meng Cui
+  year: 2013
+  venue: J Tradit Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '33'
+  issue: '5'
+  pages: 698-702
+  date: 2013.10.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-29678043
+  type: resource
+  name: 'An Automated Technique to Construct a Knowledge Base of Traditional Chinese Herbal Medicine for Cancers: An Exploratory Study for Breast Cancer'
+  title_zh: 从申报记录抽取中药与疾病关联
+  summary_zh: 论文从台湾地区 1999 至 2013 年的保险申报记录提取用药关联，用另一套文本资料检查结果。
+  tags:
+  - kg
+  - literature
+  links:
+    DOI: https://doi.org/10.3233/978-1-61499-852-5-661
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29678043/
+    Europe PMC: https://europepmc.org/article/MED/29678043
+  doi: 10.3233/978-1-61499-852-5-661
+  pmid: '29678043'
+  paper_title: 'An Automated Technique to Construct a Knowledge Base of Traditional Chinese Herbal Medicine for Cancers: An Exploratory Study for Breast Cancer'
+  authors:
+  - Phung Anh Nguyen
+  - Hsuan-Chia Yang
+  - Rong Xu
+  - Yu-Chuan Jack Li
+  first_author: Phung Anh Nguyen
+  year: 2018
+  venue: Stud Health Technol Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '247'
+  pages: 661-665
+  date: 2018.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-7934303
+  type: resource
+  name: Design and development of an expert system to assist diagnosis and treatment of chronic hepatitis using traditional Chinese medicine
+  title_zh: 早期中医专家系统如何组织推理
+  summary_zh: 这篇 1994 年的论文用语义网络表达中医知识，以 Prolog 实现慢性肝炎相关的专家系统。
+  tags:
+  - history
+  - literature
+  links:
+    DOI: https://doi.org/10.3109/14639239409044719
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/7934303/
+    Europe PMC: https://europepmc.org/article/MED/7934303
+  doi: 10.3109/14639239409044719
+  pmid: '7934303'
+  paper_title: Design and development of an expert system to assist diagnosis and treatment of chronic hepatitis using traditional Chinese medicine
+  authors:
+  - Y K Zhao
+  - T Tsutsui
+  - A Endo
+  - K Minato
+  - T Takahashi
+  first_author: Y K Zhao
+  year: 1994
+  venue: Med Inform (Lond)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '19'
+  issue: '1'
+  pages: 37-45
+  date: 1994.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-40989309
+  type: resource
+  name: 'PRDAGE: a prescription recommendation framework for traditional Chinese medicine based on data augmentation and multi-graph embedding'
+  title_zh: PRDAGE 怎样表示症状和中药
+  summary_zh: 作者先统一医案里的症状和药名，再用分层表示与数据增强研究处方推荐。
+  tags:
+  - formula
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.7717/peerj-cs.2974
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40989309/
+    Europe PMC: https://europepmc.org/article/MED/40989309
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12453781/
+  doi: 10.7717/peerj-cs.2974
+  pmid: '40989309'
+  paper_title: 'PRDAGE: a prescription recommendation framework for traditional Chinese medicine based on data augmentation and multi-graph embedding'
+  authors:
+  - Zhihua Wen
+  - Yunchun Dong
+  - Lihong Peng
+  - Longxin Zhang
+  - Junfeng Yan
+  first_author: Zhihua Wen
+  year: 2025
+  venue: PeerJ Comput Sci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '11'
+  article_number: e2974
+  date: 2025.08.06
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-36660407
+  - paper-pmid-34570706
+  - shanghan-gcn
+  - paper-pmid-37257707
+  - kdhr
+  - paper-ptm-2018
+  - mgcn-jep
+  - pregenerator
+  - paper-pmid-34481072
+- id: paper-pmid-41734640
+  type: resource
+  name: 'CL-MHAD: Contrastive Learning-based Multi-Hypergraph Aggregation and Diffusion model for prescription recommendation'
+  title_zh: CL-MHAD 如何学习多个证候的关联
+  summary_zh: 研究将多超图聚合、扩散与对比学习用于多证候处方推荐，用消化系统疾病记录评估。
+  tags:
+  - graph
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1016/j.artmed.2026.103388
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41734640/
+    Europe PMC: https://europepmc.org/article/MED/41734640
+  doi: 10.1016/j.artmed.2026.103388
+  pmid: '41734640'
+  paper_title: 'CL-MHAD: Contrastive Learning-based Multi-Hypergraph Aggregation and Diffusion model for prescription recommendation'
+  authors:
+  - Juanzi Zhou
+  - Yin Zhang
+  - Fang Hu
+  - Xiong Zhang
+  - Pin-Han Ho
+  first_author: Juanzi Zhou
+  year: 2026
+  venue: Artif Intell Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '175'
+  article_number: '103388'
+  date: 2026.02.20
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40045358
+  - presrecst
+  - presrecrf
+  - paper-pmid-40168944
+  - tcm-mkg-gnn
+  - paper-pmid-40031024
+  - tcm-kllama
+- id: paper-pmid-35529541
+  type: resource
+  name: An Improved Multitask Learning Model with Matching Network and Its Application in Traditional Chinese Medicine Syndrome Recommendation
+  title_zh: 多任务匹配模型与中医医案推荐
+  summary_zh: MMOE-match 把匹配关系加入多任务学习，研究在不同中医检索任务中怎样给候选项排序。
+  tags:
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1155/2022/4072563
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35529541/
+    Europe PMC: https://europepmc.org/article/MED/35529541
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9072037/
+  doi: 10.1155/2022/4072563
+  pmid: '35529541'
+  paper_title: An Improved Multitask Learning Model with Matching Network and Its Application in Traditional Chinese Medicine Syndrome Recommendation
+  authors:
+  - Yingshuai Wang
+  - Jing-Han Xu
+  - Meng Zhang
+  - Dezheng Zhang
+  - Aziguli Wulamu
+  first_author: Yingshuai Wang
+  year: 2022
+  venue: J Healthc Eng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '2022'
+  article_number: '4072563'
+  date: 2022.04.26
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-38895691
+  type: resource
+  name: HHO optimized support vector machine classifier for traditional Chinese medicine syndrome differentiation of diabetic retinopathy
+  title_zh: 支持向量机如何分类糖尿病视网膜病变的证候
+  summary_zh: 研究将特征筛选与参数优化相结合，比较多种分类器和优化算法。
+  tags:
+  - classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.18240/ijo.2024.06.02
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38895691/
+    Europe PMC: https://europepmc.org/article/MED/38895691
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11144764/
+  doi: 10.18240/ijo.2024.06.02
+  pmid: '38895691'
+  paper_title: HHO optimized support vector machine classifier for traditional Chinese medicine syndrome differentiation of diabetic retinopathy
+  authors:
+  - Li Xiao
+  - Cheng-Wu Wang
+  - Ying Deng
+  - Yi-Jing Yang
+  - Jing Lu
+  - Jun-Feng Yan
+  - Qing-Hua Peng
+  first_author: Li Xiao
+  year: 2024
+  venue: Int J Ophthalmol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '17'
+  issue: '6'
+  pages: 991-1000
+  date: 2024.06.18
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-35639469
+  type: resource
+  name: 'Transformer- and Generative Adversarial Network-Based Inpatient Traditional Chinese Medicine Prescription Recommendation: Development Study'
+  title_zh: 按时间排列的住院记录与处方预测
+  summary_zh: 研究把住院病史和检查信息按时间排列，结合 Transformer 和生成对抗网络研究处方预测。
+  tags:
+  - formula
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.2196/35239
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35639469/
+    Europe PMC: https://europepmc.org/article/MED/35639469
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9198826/
+  doi: 10.2196/35239
+  pmid: '35639469'
+  paper_title: 'Transformer- and Generative Adversarial Network-Based Inpatient Traditional Chinese Medicine Prescription Recommendation: Development Study'
+  authors:
+  - Hong Zhang
+  - Jiajun Zhang
+  - Wandong Ni
+  - Youlin Jiang
+  - Kunjing Liu
+  - Daying Sun
+  - Jing Li
+  first_author: Hong Zhang
+  year: 2022
+  venue: JMIR Med Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '10'
+  issue: '5'
+  article_number: e35239
+  date: 2022.05.31
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - gam-tcm-cdss
+- id: paper-pmid-35384854
+  type: resource
+  name: 'A Traditional Chinese Medicine Syndrome Classification Model Based on Cross-Feature Generation by Convolution Neural Network: Model Development and Validation'
+  title_zh: 四诊稀疏特征如何交叉组合
+  summary_zh: 论文用卷积网络组合结构化病历中的四诊特征，研究如何处理症状记录稀疏的问题。
+  tags:
+  - classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.2196/29290
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35384854/
+    Europe PMC: https://europepmc.org/article/MED/35384854
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9021949/
+  doi: 10.2196/29290
+  pmid: '35384854'
+  paper_title: 'A Traditional Chinese Medicine Syndrome Classification Model Based on Cross-Feature Generation by Convolution Neural Network: Model Development and Validation'
+  authors:
+  - Zonghai Huang
+  - Jiaqing Miao
+  - Ju Chen
+  - Yanmei Zhong
+  - Simin Yang
+  - Yiyi Ma
+  - Chuanbiao Wen
+  first_author: Zonghai Huang
+  year: 2022
+  venue: JMIR Med Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '10'
+  issue: '4'
+  article_number: e29290
+  date: 2022.04.06
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8
+  - breast-tcm-nn
+  - paper-pmid-21954670
+  - lungca-sd-e2e
+- id: paper-pmid-31495823
+  type: resource
+  name: 'Text and Practice in East Asian Medicine: The Structure of East Asian Medical Knowledge Examined by Donguibogam Currents in Contemporary South Korea'
+  title_zh: 从《东医宝鉴》看东亚医学知识如何组织
+  summary_zh: 研究比较经典的编排与实际读法，讨论脉诊、病因等线索如何影响读者查找知识。
+  tags:
+  - classics
+  links:
+    DOI: https://doi.org/10.13081/kjmh.2019.28.591
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31495823/
+    Europe PMC: https://europepmc.org/article/MED/31495823
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10568153/
+  doi: 10.13081/kjmh.2019.28.591
+  pmid: '31495823'
+  paper_title: 'Text and Practice in East Asian Medicine: The Structure of East Asian Medical Knowledge Examined by Donguibogam Currents in Contemporary South Korea'
+  authors:
+  - Taewoo Kim
+  first_author: Taewoo Kim
+  year: 2019
+  venue: Uisahak
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '28'
+  issue: '2'
+  pages: 591-620
+  date: 2019.08.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-21569698
+  type: resource
+  name: '[Differential textural research on fabricator of the facsimile handwritten copy of Northern Song edition of Shang han lun]'
+  title_zh: 北宋本《伤寒论》影抄本的来源争议
+  summary_zh: 论文复查有关影抄本的著录与流传，讨论把抄本归于特定制作者的证据。
+  tags:
+  - history
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.issn.0255-7053.2011.01.008
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21569698/
+    Europe PMC: https://europepmc.org/article/MED/21569698
+  doi: 10.3760/cma.j.issn.0255-7053.2011.01.008
+  pmid: '21569698'
+  paper_title: '[Differential textural research on fabricator of the facsimile handwritten copy of Northern Song edition of Shang han lun]'
+  authors:
+  - Wen-Ren You
+  - Yi-Zhang Su
+  first_author: Wen-Ren You
+  year: 2011
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '41'
+  issue: '1'
+  pages: 31-39
+  date: 2011.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: surv-pmid-27280045
+  type: survey
+  name: Historical Medical Value of Donguibogam
+  title_zh: 《东医宝鉴》的医学史价值
+  summary_zh: 综述梳理《东医宝鉴》对以往医学知识的整理方式，讨论疾病分类在韩国医学史中的变化。
+  tags:
+  - history
+  - classics
+  - survey
+  links:
+    DOI: https://doi.org/10.3831/kpi.2016.19.002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27280045/
+    Europe PMC: https://europepmc.org/article/MED/27280045
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4887747/
+  doi: 10.3831/kpi.2016.19.002
+  pmid: '27280045'
+  paper_title: Historical Medical Value of Donguibogam
+  authors:
+  - Bong-Keun Song
+  - Jin-Hee Won
+  - Sungchul Kim
+  first_author: Bong-Keun Song
+  year: 2016
+  venue: J Pharmacopuncture
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '19'
+  issue: '1'
+  pages: 16-20
+  date: 2016.03.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-40661001
+  type: resource
+  name: '[Examining Shang Han Zheng Jie using the method of philology]'
+  title_zh: 清代一部《伤寒论》注本的版本与注释方式
+  summary_zh: 论文从这部四卷本的存本和注文出发，考察旧条文怎样被删改、拆分与合并。
+  tags:
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.cn112155-20240604-00080
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40661001/
+    Europe PMC: https://europepmc.org/article/MED/40661001
+  doi: 10.3760/cma.j.cn112155-20240604-00080
+  pmid: '40661001'
+  paper_title: '[Examining Shang Han Zheng Jie using the method of philology]'
+  authors:
+  - X Y Xunyan
+  - Y Deng
+  first_author: X Y Xunyan
+  year: 2025
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '55'
+  issue: '3'
+  pages: 177-182
+  date: 2025.05.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-39069509
+  type: resource
+  name: '[A Bibliophile in Shandong Province in the Republic of China Zhuang Enze and His Handwritten Copy of Shang Han Lun Xuan Zhu ( Annotation of Treatise on Febrile Diseases )]'
+  title_zh: 民国藏书家的《伤寒论》注本手抄本
+  summary_zh: 研究通过民国藏书家的手抄本考察藏书、过录及批注，讨论抄本保留了哪些版本线索。
+  tags:
+  - history
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.cn112155-20220915-00125
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39069509/
+    Europe PMC: https://europepmc.org/article/MED/39069509
+  doi: 10.3760/cma.j.cn112155-20220915-00125
+  pmid: '39069509'
+  paper_title: '[A Bibliophile in Shandong Province in the Republic of China Zhuang Enze and His Handwritten Copy of Shang Han Lun Xuan Zhu ( Annotation of Treatise on Febrile Diseases )]'
+  authors:
+  - X M Qi
+  - F C Zhang
+  - G Y Tang
+  first_author: X M Qi
+  year: 2023
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '53'
+  issue: '6'
+  pages: 360-365
+  date: 2023.11.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-20403262
+  type: resource
+  name: '[The activity of searching for books of Shang Han Lun (Treatise on Cold Pathogenic Diseases) of the Song edition]'
+  title_zh: 寻找宋本《伤寒论》的访书记录
+  summary_zh: 作者追溯宋本称谓和存本线索，讨论《仲景全书》所收《伤寒论》的版本问题。
+  tags:
+  - history
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.issn.0255-7053.2010.01.011
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/20403262/
+    Europe PMC: https://europepmc.org/article/MED/20403262
+  doi: 10.3760/cma.j.issn.0255-7053.2010.01.011
+  pmid: '20403262'
+  paper_title: '[The activity of searching for books of Shang Han Lun (Treatise on Cold Pathogenic Diseases) of the Song edition]'
+  authors:
+  - Chao-chen Qian
+  first_author: Chao-chen Qian
+  year: 2010
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '40'
+  issue: '1'
+  pages: 38-41
+  date: 2010.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-30970422
+  type: resource
+  name: '[The evidential research on the versions of Shanghan Lun Ben Zhi ]'
+  title_zh: 《伤寒论本旨》的版本考辨
+  summary_zh: 文章从不同刻本和丛书收录情况入手，追查《伤寒论本旨》的版本线索。
+  tags:
+  - history
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.issn.0255-7053.2019.01.006
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30970422/
+    Europe PMC: https://europepmc.org/article/MED/30970422
+  doi: 10.3760/cma.j.issn.0255-7053.2019.01.006
+  pmid: '30970422'
+  paper_title: '[The evidential research on the versions of Shanghan Lun Ben Zhi ]'
+  authors:
+  - X M Zhang
+  first_author: X M Zhang
+  year: 2019
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '49'
+  issue: '1'
+  pages: 29-33
+  date: 2019.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-32564534
+  type: resource
+  name: '[A textual research on the spreading of Jin Gui Yu Han Jing ]'
+  title_zh: 从引文追踪《金匮玉函经》的流传
+  summary_zh: 研究检索 1066 至 1717 年间医籍对《金匮玉函经》的征引，以引文追踪文本流传。
+  tags:
+  - literature
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.issn.0255-7053.2020.01.005
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32564534/
+    Europe PMC: https://europepmc.org/article/MED/32564534
+  doi: 10.3760/cma.j.issn.0255-7053.2020.01.005
+  pmid: '32564534'
+  paper_title: '[A textual research on the spreading of Jin Gui Yu Han Jing ]'
+  authors:
+  - D B Zhu
+  - Y Fu
+  - S N Shen
+  first_author: D B Zhu
+  year: 2020
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '50'
+  issue: '1'
+  pages: 28-32
+  date: 2020.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-21223704
+  type: resource
+  name: '[The Shanghan Lun held by the cabinet of Japan is not Zhao Kaimei''s original edition]'
+  title_zh: 日本内阁所藏《伤寒论》的版本辨认
+  summary_zh: 作者结合文字校勘和其他存本，提出内阁藏本属于翻刻本的判断。
+  tags:
+  - history
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.issn.0255-7053.2010.06.006
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21223704/
+    Europe PMC: https://europepmc.org/article/MED/21223704
+  doi: 10.3760/cma.j.issn.0255-7053.2010.06.006
+  pmid: '21223704'
+  paper_title: '[The Shanghan Lun held by the cabinet of Japan is not Zhao Kaimei''s original edition]'
+  authors:
+  - Chao-Chen Qian
+  first_author: Chao-Chen Qian
+  year: 2010
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '40'
+  issue: '6'
+  pages: 346-350
+  date: 2010.11.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-21781547
+  type: resource
+  name: '[Development of Zhu Gong'' thought on cold pathogenic diseases from Shanghan Baiwen to Huorenshu]'
+  title_zh: 从《伤寒百问》到《活人书》
+  summary_zh: 文章对比朱肱著作的前后文本，借增删内容梳理医家论述的变化。
+  tags:
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.issn.0255-7053.2011.03.010
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21781547/
+    Europe PMC: https://europepmc.org/article/MED/21781547
+  doi: 10.3760/cma.j.issn.0255-7053.2011.03.010
+  pmid: '21781547'
+  paper_title: '[Development of Zhu Gong'' thought on cold pathogenic diseases from Shanghan Baiwen to Huorenshu]'
+  authors:
+  - Mingxin Lu
+  first_author: Mingxin Lu
+  year: 2011
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '41'
+  issue: '3'
+  pages: 165-169
+  date: 2011.05.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-25797918
+  type: resource
+  name: Integrating clinical indexes into four-diagnostic information contributes to the Traditional Chinese Medicine (TCM) syndrome diagnosis of chronic hepatitis B
+  title_zh: 四诊资料和临床指标如何合并分类
+  summary_zh: 作者在慢性乙型肝炎资料中考察联合四诊信息与临床指标对证候分类的影响。
+  tags:
+  - classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1038/srep09395
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25797918/
+    Europe PMC: https://europepmc.org/article/MED/25797918
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4369723/
+  doi: 10.1038/srep09395
+  pmid: '25797918'
+  paper_title: Integrating clinical indexes into four-diagnostic information contributes to the Traditional Chinese Medicine (TCM) syndrome diagnosis of chronic hepatitis B
+  authors:
+  - Hong Kang
+  - Yu Zhao
+  - Chao Li
+  - Yujia Chen
+  - Kailin Tang
+  - Linlin Yang
+  - Chao Ma
+  - Jinghua Peng
+  - Ruixin Zhu
+  - Qi Liu
+  - Yiyang Hu
+  - Zhiwei Cao
+  first_author: Hong Kang
+  year: 2015
+  venue: Sci Rep
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '5'
+  article_number: '9395'
+  date: 2015.03.23
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
+- id: paper-pmid-28494849
+  type: resource
+  name: Identification and classification of traditional Chinese medicine syndrome types among senior patients with vascular mild cognitive impairment using latent tree analysis
+  title_zh: 血管性轻度认知障碍的证候分类研究
+  summary_zh: 论文在 50 岁及以上人群中探索以数据为依据的证候分型，关注医生判断之间的差异。
+  tags:
+  - classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1016/s2095-4964(17)60335-2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28494849/
+    Europe PMC: https://europepmc.org/article/MED/28494849
+  doi: 10.1016/s2095-4964(17)60335-2
+  pmid: '28494849'
+  paper_title: Identification and classification of traditional Chinese medicine syndrome types among senior patients with vascular mild cognitive impairment using latent tree analysis
+  authors:
+  - Chen Fu
+  - Nevin Lianwen Zhang
+  - Bao-Xin Chen
+  - Zhou Rong Chen
+  - Xiang Lan Jin
+  - Rong-Juan Guo
+  - Zhi-Gang Chen
+  - Yun-Ling Zhang
+  first_author: Chen Fu
+  year: 2017
+  venue: J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '15'
+  issue: '3'
+  pages: 186-200
+  date: 2017.05.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-32724328
+  type: resource
+  name: Factor and Cluster Analysis for TCM Syndromes of Real-World Metabolic Syndrome at Different Age Stage
+  title_zh: 不同年龄组的代谢综合征证候聚类
+  summary_zh: 研究用因子分析和聚类方法比较不同年龄组的证候分布。
+  tags:
+  - classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1155/2020/7854325
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32724328/
+    Europe PMC: https://europepmc.org/article/MED/32724328
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7366224/
+  doi: 10.1155/2020/7854325
+  pmid: '32724328'
+  paper_title: Factor and Cluster Analysis for TCM Syndromes of Real-World Metabolic Syndrome at Different Age Stage
+  authors:
+  - Shujie Xia
+  - Jing Cai
+  - Jianxin Chen
+  - Xuejuan Lin
+  - Shujiao Chen
+  - Bizhen Gao
+  - Candong Li
+  first_author: Shujie Xia
+  year: 2020
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '2020'
+  article_number: '7854325'
+  date: 2020.07.07
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30380087
+- id: paper-pmid-28702077
+  type: resource
+  name: A research on syndrome element differentiation based on phenomenology and mathematical method
+  title_zh: 证素辨识与集合间的映射
+  summary_zh: 文章用现象学和数学方法讨论症状、方剂与药物集合之间的关系，为知识表示提供思路。
+  tags:
+  - kg
+  - literature
+  links:
+    DOI: https://doi.org/10.1186/s13020-017-0141-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28702077/
+    Europe PMC: https://europepmc.org/article/MED/28702077
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5504654/
+  doi: 10.1186/s13020-017-0141-1
+  pmid: '28702077'
+  paper_title: A research on syndrome element differentiation based on phenomenology and mathematical method
+  authors:
+  - Enliang Yan
+  - Jialin Song
+  - Chaonan Liu
+  - Wenxue Hong
+  first_author: Enliang Yan
+  year: 2017
+  venue: Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '12'
+  article_number: '19'
+  date: 2017.07.10
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - hist-2006-knowledge-discovery-in-tradi
+  - paper-pmid-17281544
+  - lip-color-svm
+  - inquiry-chd-mll
+- id: paper-pmid-22693531
+  type: resource
+  name: Classification of Traditional Chinese Medicine Syndromes in Patients with Chronic Hepatitis B by SELDI-Based ProteinChip Analysis
+  title_zh: 以血清蛋白谱研究证候分类
+  summary_zh: 作者分析慢性乙型肝炎研究中的血清蛋白谱，探索哪些特征可以区分证候类别。
+  tags:
+  - classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1155/2012/626320
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22693531/
+    Europe PMC: https://europepmc.org/article/MED/22693531
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3369440/
+  doi: 10.1155/2012/626320
+  pmid: '22693531'
+  paper_title: Classification of Traditional Chinese Medicine Syndromes in Patients with Chronic Hepatitis B by SELDI-Based ProteinChip Analysis
+  authors:
+  - Ya-Nan Song
+  - Hui Zhang
+  - Yan Guan
+  - Jing-Hua Peng
+  - Yi-Yu Lu
+  - Yi-Yang Hu
+  - Shi-Bing Su
+  first_author: Ya-Nan Song
+  year: 2012
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '2012'
+  article_number: '626320'
+  date: 2012.05.30
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-18601849
+  type: resource
+  name: '[Laws of syndrome element combination in stable angina pectoris: a study based on cluster analysis and corresponding-correlation analysis]'
+  title_zh: 用聚类和对应分析整理证素组合
+  summary_zh: 研究以稳定型心绞痛四诊资料为例，对照证素聚类和对应分析得到的组合。
+  tags:
+  - classification
+  - literature
+  links:
+    DOI: https://doi.org/10.3736/jcim20080706
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18601849/
+    Europe PMC: https://europepmc.org/article/MED/18601849
+  doi: 10.3736/jcim20080706
+  pmid: '18601849'
+  paper_title: '[Laws of syndrome element combination in stable angina pectoris: a study based on cluster analysis and corresponding-correlation analysis]'
+  authors:
+  - Jie Wang
+  - Qing-yong He
+  first_author: Jie Wang
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '6'
+  issue: '7'
+  pages: 690-694
+  date: 2008.07.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-19361363
+  type: resource
+  name: '[Dynamic changes in traditional Chinese medicine syndromes in patients with ischemic stroke treated by acupuncture]'
+  title_zh: 缺血性卒中的证候记录如何随时间变化
+  summary_zh: 作者分析 264 例急性期记录，利用决策树等方法研究不同时间点的证候变化。
+  tags:
+  - classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.3736/jcim20090407
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19361363/
+    Europe PMC: https://europepmc.org/article/MED/19361363
+  doi: 10.3736/jcim20090407
+  pmid: '19361363'
+  paper_title: '[Dynamic changes in traditional Chinese medicine syndromes in patients with ischemic stroke treated by acupuncture]'
+  authors:
+  - Yi Song
+  - Jian Pei
+  - Zhi-Dan Liu
+  - Hai-Yan Li
+  - Ye-Feng Cai
+  - Jian-Wen Guo
+  - Yan Huang
+  first_author: Yi Song
+  year: 2009
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '7'
+  issue: '4'
+  pages: 334-341
+  date: 2009.04.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: sceikg
+  type: resource
+  name: SCEIKG
+  title_zh: SCEIKG 如何表示多次就诊间的变化
+  summary_zh: 模型按就诊顺序追踪状态变化，并通过图谱表示药物与患者状态之间的联系。作者仓库提供示例和格式说明，未随附完整的 ZzzTCM 临床数据。
+  tags:
+  - kg
+  - formula
+  - machine-learning
+  year: 2026
+  date: 2026.12.03
+  year_basis: Crossref 登记的在线发表日
+  venue: ACM Transactions on Intelligent Systems and Technology
+  doi: 10.1145/3815178
+  paper_title: A Sequential Condition Evolution and Interaction Knowledge Graph Framework for Traditional Chinese Medicine Recommendation
+  authors:
+  - Jingjin Liu
+  - Hankz Hankui Zhuo
+  - Kebing Jin
+  - Jiamin Yuan
+  - Zhimin Yang
+  - Sinno Jialin Pan
+  - Zheng-an Yao
+  first_author: Jingjin Liu
+  volume: '18'
+  pages: 1-34
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Check journal and code terms separately. The project documents example data only.
+  links:
+    DOI: https://doi.org/10.1145/3815178
+    代码和示例: https://github.com/jzephyrl/SCEIKG-TCM
+    相关预印本 2023: https://arxiv.org/abs/2305.17866
+    相关预印本 2024: https://doi.org/10.21203/rs.3.rs-4230895/v1
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - presrecst
+  - paper-pmid-36660407
+  - paper-pmid-34570706
+  - hist-2023-tcmbank
+  - paper-pmid-33631276
+  - kdhr
+  - paper-ptm-2018
+  - surv-pmid-38197310
+  - paper-pmid-34481072
+- id: tool-hsyngcn
+  name: HSynGCN
+  title_zh: HSynGCN 分层证候图卷积研究代码
+  summary_zh: HSynGCN 按层次归纳证候并调整常见特征的权重。发布说明区分 Set2Set 的原始划分、项目重分的数据和附加药性矩阵。
+  type: resource
+  paper_title: 'HSynGCN: Hierarchical Syndrome-aware IDF Reweighted Graph Convolutional Network for Herb Recommendation'
+  source_title: 'HSynGCN: Hierarchical Syndrome-aware IDF Reweighted Graph Convolutional Network for Herb Recommendation'
+  document_type: Software
+  venue: Zenodo
+  year: 2026
+  date: 2026.11.04
+  doi: 10.5281/zenodo.23941736
+  concept_doi: 10.5281/zenodo.23941735
+  authors:
+  - Li, Xin
+  - Zhai, Yuejing
+  - Chio, Kakit
+  - Luo, Wuman
+  first_author: Li, Xin
+  version: v1.0.0
+  links:
+    DOI: https://doi.org/10.5281/zenodo.23941736
+    代码版本: https://github.com/MPULiXin/HSynGCN/tree/v1.0.0
+    项目 DOI: https://doi.org/10.5281/zenodo.23941735
+  tags:
+  - tool
+  - graph
+  - formula
+  access: public-files
+  access_checked_at: '2026-12-27'
+  license_note: MIT for original software. Source datasets, labels and third-party components have separate terms.
+  declared_licenses:
+  - mit
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-smgcn-set2set
+- id: tool-msyn-gcn
+  name: MSyn-GCN
+  title_zh: MSyn-GCN 语言模型弱标注与多图学习代码
+  summary_zh: MSyn-GCN 把大模型产生的证候标签用于多图学习。论文配套仓库存有固定的输入说明、弱标签和配置，另有通用代码仓库。
+  type: resource
+  paper_title: 'MSyn-GCN: a knowledge-guided multi-graph network with LLM weak supervision for herb recommendation — submission code and weak labels'
+  source_title: 'MSyn-GCN: a knowledge-guided multi-graph network with LLM weak supervision for herb recommendation — submission code and weak labels'
+  document_type: Software
+  venue: Zenodo
+  year: 2026
+  date: 2026.09.11
+  doi: 10.5281/zenodo.22710750
+  concept_doi: 10.5281/zenodo.22710749
+  authors:
+  - Li, Xin
+  - Luo, Wuman
+  first_author: Li, Xin
+  version: v1.0.0
+  links:
+    DOI: https://doi.org/10.5281/zenodo.22710750
+    代码版本: https://github.com/MPULiXin/MSyn-GCN-Submission/tree/v1.0.0
+    项目 DOI: https://doi.org/10.5281/zenodo.22710749
+    通用仓库 v1.1.0: https://github.com/MPULiXin/MSyn-GCN/tree/v1.1.0
+    通用仓库 DOI: https://doi.org/10.5281/zenodo.22700753
+  tags:
+  - tool
+  - graph
+  - formula
+  access: public-files
+  access_checked_at: '2026-12-27'
+  license_note: MIT for original software. Source datasets, labels and third-party components have separate terms.
+  declared_licenses:
+  - mit
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-smgcn-set2set
+- id: ds-smgcn-set2set
+  name: SMGCN Set2Set
+  title_zh: SMGCN 的 Set2Set 处方基准入口
+  type: dataset
+  section: 临床结构化 / 处方
+  year: 2020
+  year_basis: 对应 ICDE 论文年份
+  venue: GitHub
+  tags:
+  - formula
+  - graph
+  links:
+    作者目录: https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set
+    项目说明: https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN
+    会议论文: https://doi.org/10.1109/icde48307.2020.00020
+  summary_zh: 用症状集与处方中的药物集合做推荐研究。下游研究可能重新划分样本、补充药性特征或引入证候弱标签。比较结果前要查输入是否相同。
+  access: public-listing
+  access_checked_at: '2026-12-27'
+  license_note: Public repository listing only. Data reuse permission not established.
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - smgcn
+  - tool-msyn-gcn
+  - tool-hsyngcn
+- id: ds-chiba-koisho
+  type: dataset
+  name: Chiba University Library · Early Medical Books
+  title_zh: 千叶大学图书馆古医书收藏
+  year: 2026
+  year_basis: 本轮馆藏目录核查年，非原书出版年
+  section: 东亚传统医学
+  venue: Chiba University Library
+  tags:
+  - classics
+  - ancient-books
+  - east-asian-tm
+  summary_zh: 馆藏包含汉文医书、日本医家著述与译本。本目录已核对其中 33 份馆藏与转录本的对应关系，可以从医案、问答、名录和《伤寒论》注本开始读。
+  access: online-browser
+  access_checked_at: '2026-12-27'
+  license_note: Consult the holding library for image reuse terms. Transcription licenses are separate.
+  links:
+    馆藏主页: https://alc.chiba-u.jp/c-arc/koisho/
+    馆藏利用条件: https://kokusho.nijl.ac.jp/page/list-cbul.html
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-300055488
+  - ds-chiba-300055268
+  - ds-chiba-300055227
+  - ds-chiba-300054932
+  - ds-chiba-300054539
+  - ds-chiba-300054888
+  - ds-chiba-300055392
+  - ds-chiba-300055444
+  - ds-chiba-300054586
+  - ds-chiba-300055446
+  - ds-chiba-300054989
+  - ds-chiba-300055275
+  - ds-chiba-300055465
+  - ds-chiba-300054992
+  - ds-chiba-300055543
+  - ds-chiba-300055641
+  - ds-chiba-300055495
+  - ds-chiba-300054849
+  - ds-chiba-300054994
+  - ds-chiba-300055458
+  - ds-chiba-300055276
+  - ds-chiba-300055350
+  - ds-chiba-300055148
+  - ds-chiba-300054556
+  - ds-chiba-300055011
+  - ds-chiba-300054506
+  - ds-chiba-igaku-genshi
+  - ds-chiba-myakugaku-shuyo
+  - ds-chiba-myakuketsu-kanryaku
+  - ds-chiba-chukei-juniho-ko
+  - ds-chiba-shokan-kinki-measures
+  - ds-chiba-tenbun-ian
+  - ds-chiba-chisokusai-iben
+- id: ds-chiba-300055488
+  type: dataset
+  name: Edo ika jinmeiroku · Chiba transcription
+  title_zh: 千叶大学藏《文政版江戶醫家人名錄》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.27
+  year_basis: 转录本发布日期
+  summary_zh: 1819 年江户医家名录按音序编排，同一栏里能找到姓名和科别。可用来测试竖排表格的字段识别。 馆藏目录有 49 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25684063
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055488
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055488/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25684007
+    项目发布: https://github.com/poplolioi11/chiba-300055488-edo-ika-jinmeiroku/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25684008
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25684063
+  concept_doi: 10.5281/zenodo.25684007
+  release_date: '2026-12-27'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 49
+  shelfmark: '300055488'
+  source_catalogue_label: 文政版／江戸医家人名録
+  deposit_title: 《文政版江戶醫家人名錄》(初編,1819 年,千葉大學附屬圖書館亥鼻分館,國書 300055488) / Edo ika jinmeiroku — A Directory of Medical Practitioners in Edo, First Series (1819)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055268
+  type: dataset
+  name: Shōkan meisūge · Chiba transcription
+  title_zh: 千叶大学藏《傷寒名數解》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.27
+  year_basis: 转录本发布日期
+  summary_zh: 中西惟忠用问答和引文辨析《伤寒论》的术语。可用原句和释义检验古籍问答的证据定位。 馆藏目录有 182 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25674242
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055268
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055268/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25674087
+    项目发布: https://github.com/poplolioi11/chiba-300055268-shokan-meisuge/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25674088
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25674242
+  concept_doi: 10.5281/zenodo.25674087
+  release_date: '2026-12-27'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 182
+  shelfmark: '300055268'
+  source_catalogue_label: 傷寒名数解
+  deposit_title: 《傷寒名數解》(中西惟忠,安永三年,千葉大學附屬圖書館亥鼻分館,國書 300055268) / Shōkan meisūge — Nakanishi Shinsai on the Terminology of the Treatise on Cold Damage (1774, Chiba University)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055227
+  type: dataset
+  name: Shōkanron hōhō saben · Chiba transcription
+  title_zh: 千叶大学藏《傷寒論方法瑣辨》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.27
+  year_basis: 转录本发布日期
+  summary_zh: 冈田省吾的三册注本把原文引句与日文解说编在一起。适合练习分辨引文和解释。 馆藏目录有 111 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25670092
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055227
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055227/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25665173
+    项目发布: https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25665175
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25670092
+  concept_doi: 10.5281/zenodo.25665173
+  release_date: '2026-12-27'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 111
+  shelfmark: '300055227'
+  source_catalogue_label: 傷寒論方法瑣弁
+  deposit_title: 《傷寒論方法瑣辨》(岡田省吾,嘉永二年,千葉大學附屬圖書館亥鼻分館,國書 300055227) / Shōkanron hōhō saben — Okada Shōgo's Commentary on the Treatise on Cold Damage (1849, Chiba University)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054932
+  type: dataset
+  name: Isoku hakki · Chiba transcription
+  title_zh: 千叶大学藏《醫則發揮》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.27
+  year_basis: 转录本发布日期
+  summary_zh: 河津省庵按自己的分类讨论人体和感知，也谈到西洋译书。可比较同一概念在不同书中的译法。 馆藏目录有 136 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25664672
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054932
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054932/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25664155
+    项目发布: https://github.com/poplolioi11/chiba-300054932-isoku-hakki/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25664156
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25664672
+  concept_doi: 10.5281/zenodo.25664155
+  release_date: '2026-12-27'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 136
+  shelfmark: '300054932'
+  source_catalogue_label: 医則発揮
+  deposit_title: 《醫則發揮》(河津省庵,五冊,千葉大學附屬圖書館亥鼻分館,國書 300054932) / Isoku hakki — Kawazu Shōan on the Human Body and the Senses (five volumes, Chiba University)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054539
+  type: dataset
+  name: Isō chūkeikō · Chiba transcription
+  title_zh: 千叶大学藏《醫宗仲景考》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.26
+  year_basis: 转录本发布日期
+  summary_zh: 平田笃胤从著述关系讨论张仲景。可抽取书名与引证关系，保留作者推断的依据。 馆藏目录有 59 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25656227
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054539
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054539/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25655610
+    项目发布: https://github.com/poplolioi11/chiba-300054539-iso-chukeiko/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25655611
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25656227
+  concept_doi: 10.5281/zenodo.25655610
+  release_date: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 59
+  shelfmark: '300054539'
+  source_catalogue_label: 医宗仲景考
+  deposit_title: 《醫宗仲景考》(平田篤胤輯考,文政十年序,千葉大學附屬圖書館亥鼻分館,國書 300054539) / Isō chūkeikō — Hirata Atsutane on Zhang Zhongjing and His Writings (prefaces dated 1827)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054888
+  type: dataset
+  name: Shōkan rokkyōshi · Chiba transcription
+  title_zh: 千叶大学藏《傷寒六經志》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.26
+  year_basis: 转录本发布日期
+  summary_zh: 加藤仲实按六经分列条文，卷首讨论古今度量差别。可比较篇名分组和正文检索的结果。 馆藏目录有 72 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25653627
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054888
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054888/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25653567
+    项目发布: https://github.com/poplolioi11/chiba-300054888-shokan-rokkyoshi/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25653568
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25653627
+  concept_doi: 10.5281/zenodo.25653567
+  release_date: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 72
+  shelfmark: '300054888'
+  source_catalogue_label: 傷寒六経志
+  deposit_title: 《傷寒六經志》(加藤仲實撰,寬政十年,千葉大學附屬圖書館亥鼻分館,國書 300054888) / Shōkan rokkyōshi — The Six Channels of Cold Damage in Edo Japan (1798)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055392
+  type: dataset
+  name: Seishū sensei idan bassui · Chiba transcription
+  title_zh: 千叶大学藏《青洲先生醫談拔萃》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.26
+  year_basis: 转录本发布日期
+  summary_zh: 这份写本把医谈、后附文字与问答放在一起。可逐段标记提问人和回答人，核对每段话的归属。 馆藏目录有 50 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25651917
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055392
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055392/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25651835
+    项目发布: https://github.com/poplolioi11/chiba-300055392-seishu-idan-bassui/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25651836
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25651917
+  concept_doi: 10.5281/zenodo.25651835
+  release_date: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 50
+  shelfmark: '300055392'
+  source_catalogue_label: 青洲先生医談抜萃
+  deposit_title: 《青洲先生醫談拔萃》(華岡青洲,日本寫本,千葉大學附屬圖書館亥鼻分館,國書 300055392) / Seishū sensei idan bassui — Selections from the Medical Talks of Hanaoka Seishū and Related Texts
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055444
+  type: dataset
+  name: Seki idan · Chiba transcription
+  title_zh: 千叶大学藏《斥醫斷》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.26
+  year_basis: 转录本发布日期
+  summary_zh: 畑惟和先引用《医断》再回应，版面保留了引文与答辩的区别。适合做观点归属标注。 馆藏目录有 47 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25649831
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055444
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055444/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25649752
+    项目发布: https://github.com/poplolioi11/chiba-300055444-seki-idan/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25649753
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25649831
+  concept_doi: 10.5281/zenodo.25649752
+  release_date: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 47
+  shelfmark: '300055444'
+  source_catalogue_label: 斥医断
+  deposit_title: 《斥醫斷》(畑惟和著,寶曆十二年序,千葉大學附屬圖書館亥鼻分館,國書 300055444) / Seki idan — Hata Korekazu's Critique of Yoshimasu's Idan in Edo Japan (Preface dated 1762)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054586
+  type: dataset
+  name: Seiseidō itan · Chiba transcription
+  title_zh: 千叶大学藏《生生堂醫譚》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.26
+  year_basis: 转录本发布日期
+  summary_zh: 中神琴溪口述，门人伊藤逑记录。问答与医案交替出现，可用来区分说话人、记录人和故事中的人物。 馆藏目录有 65 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25649679
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054586
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054586/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25649621
+    项目发布: https://github.com/poplolioi11/chiba-300054586-seiseido-idan/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25649622
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25649679
+  concept_doi: 10.5281/zenodo.25649621
+  release_date: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 65
+  shelfmark: '300054586'
+  source_catalogue_label: 生々堂医譚
+  deposit_title: 《生生堂醫譚》(中神琴溪口授,寬政八年刊,千葉大學附屬圖書館亥鼻分館,國書 300054586) / Seiseidō itan — Nakagami Kinkei on Medical Training and Case Histories in Edo Japan (1796)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055446
+  type: dataset
+  name: Isho Shunpū shōsoku · Chiba transcription
+  title_zh: 千叶大学藏《醫書春風消息》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.26
+  year_basis: 转录本发布日期
+  summary_zh: 日文正文前有汉文序，内容从医者修养转到家庭照护。可观察语言和主题边界是否一致。 馆藏目录有 29 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25649097
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055446
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055446/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25649008
+    项目发布: https://github.com/poplolioi11/chiba-300055446-shunpu-shosoku/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25649009
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25649097
+  concept_doi: 10.5281/zenodo.25649008
+  release_date: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 29
+  shelfmark: '300055446'
+  source_catalogue_label: 医書／春風消息
+  deposit_title: 《醫書春風消息》(杏隱居士,天保六年序,千葉大學附屬圖書館亥鼻分館,國書 300055446) / Isho Shunpū shōsoku — Medical Ethics and Infant Care in Edo Japan (Preface Dated 1835)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054989
+  type: dataset
+  name: Kakkei ihen · Chiba transcription
+  title_zh: 千叶大学藏《革谿醫砭》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.26
+  year_basis: 转录本发布日期
+  summary_zh: 平野元良讨论行医责任和读书取舍，涉及日本、中国与西洋医籍。可查不同来源的论述如何并列。 馆藏目录有 26 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25646319
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054989
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054989/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25646289
+    项目发布: https://github.com/poplolioi11/chiba-300054989-kakkei-ihen/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25646290
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25646319
+  concept_doi: 10.5281/zenodo.25646289
+  release_date: '2026-12-26'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 26
+  shelfmark: '300054989'
+  source_catalogue_label: 革谿医砭
+  deposit_title: 《革谿醫砭》(平野元良,1854 年,千葉大學附屬圖書館亥鼻分館,國書 300054989) / Kakkei ihen — Hirano Genryō's Critique of Medical Practice (1854)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055275
+  type: dataset
+  name: Shōkan kō · Chiba transcription
+  title_zh: 千叶大学藏《傷寒考》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.21
+  year_basis: 转录本发布日期
+  summary_zh: 山田图南逐条讨论《伤寒论》的文义与篇次。眉注、正文和附录要分层检索。 馆藏目录有 53 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25465274
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055275
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055275/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25465245
+    项目发布: https://github.com/poplolioi11/chiba-300055275-shokanko/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25465246
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25465274
+  concept_doi: 10.5281/zenodo.25465245
+  release_date: '2026-12-21'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 53
+  shelfmark: '300055275'
+  source_catalogue_label: 傷寒考
+  deposit_title: 《傷寒考》(山田圖南,安永八年序,千葉大學附屬圖書館亥鼻分館,國書 300055275) / Shōkan kō — Yamada Tonan's Reading of the Treatise on Cold Damage (Prefaces dated 1779)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055465
+  type: dataset
+  name: Sōkan shōkenroku idan · Chiba transcription
+  title_zh: 千叶大学藏《桑韓鏘鏗錄醫譚》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.21
+  year_basis: 转录本发布日期
+  summary_zh: 记录 1748 年朝鲜通信使访日期间的书信和笔谈。沿署名可追查一个问题在多位答者之间如何流转。 馆藏目录有 72 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25465202
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055465
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055465/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25465152
+    项目发布: https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/releases/tag/v0.2.1
+    0.2.0: https://doi.org/10.5281/zenodo.25465189
+    0.1.0: https://doi.org/10.5281/zenodo.25465153
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25465202
+  concept_doi: 10.5281/zenodo.25465152
+  release_date: '2026-12-21'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.1
+  listed_files: 1
+  source_canvases: 72
+  shelfmark: '300055465'
+  source_catalogue_label: 桑韓鏘鏗録医譚
+  deposit_title: 《桑韓鏘鏗錄醫譚》三冊(寬延元年刊,千葉大學附屬圖書館亥鼻分館,國書 300055465) / Sōkan shōkenroku idan — Medical Dialogues and Literary Exchanges with the Joseon Embassy to Japan (1748)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054992
+  type: dataset
+  name: Iryakushō · Chiba transcription
+  title_zh: 千叶大学藏《醫略抄》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 该本以题目组织前人引文，另有双行校语与片假名旁训。适合核对正文和校注的阅读顺序。 馆藏目录有 40 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25432549
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054992
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054992/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25432431
+    项目发布: https://github.com/poplolioi11/chiba-300054992-iryakusho/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25432432
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25432549
+  concept_doi: 10.5281/zenodo.25432431
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 40
+  shelfmark: '300054992'
+  source_catalogue_label: 医略抄
+  deposit_title: 《醫略抄》(丹波雅忠,千葉大學附屬圖書館亥鼻分館,國書 300054992) / Iryakushō — A Japanese Medical Compendium in Classical Chinese (1796)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055543
+  type: dataset
+  name: Shōkan benjutsu · Chiba transcription
+  title_zh: 千叶大学藏《傷寒辨術》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 浅田宗伯讨论重编和注释怎样影响张仲景著作的流传。可用朱笔句读检查断句模型的分歧。 馆藏目录有 42 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25432402
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055543
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055543/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25432171
+    项目发布: https://github.com/poplolioi11/chiba-300055543-shokan-benjutsu/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25432172
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25432402
+  concept_doi: 10.5281/zenodo.25432171
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 42
+  shelfmark: '300055543'
+  source_catalogue_label: 傷寒弁術
+  deposit_title: 《傷寒辨術》(淺田宗伯,千葉大學附屬圖書館亥鼻分館,國書 300055543) / Shōkan benjutsu — Reading Zhang Zhongjing in Edo Japan (1845)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055641
+  type: dataset
+  name: Bōsō ika jinmeiroku · Chiba transcription
+  title_zh: 千叶大学藏《房總醫家人名錄》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 房总医家名录按地域排列，科别、地名与人名分布在不同位置。适合比较字段对齐和人名识别。 馆藏目录有 29 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25431467
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055641
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055641/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25431143
+    项目发布: https://github.com/poplolioi11/chiba-300055641-boso-ika-jinmeiroku/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25431144
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25431467
+  concept_doi: 10.5281/zenodo.25431143
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 29
+  shelfmark: '300055641'
+  source_catalogue_label: 房総医家人名録
+  deposit_title: 《房總醫家人名錄》(河崎英齋,千葉大學附屬圖書館亥鼻分館,國書 300055641) / Bōsō ika jinmeiroku — A Directory of Medical Practitioners in the Bōsō Region of Japan (1825)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055495
+  type: dataset
+  name: Tenpō ikan · Chiba transcription
+  title_zh: 千叶大学藏《天保醫鑑》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 《天保医鉴》将医家姓名与职衔分栏，藏本另附手写《伤寒金匮备验册》。建库时应把附册单独标记。 馆藏目录有 40 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25430960
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055495
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055495/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25430052
+    项目发布: https://github.com/poplolioi11/chiba-300055495-tenpo-ikan/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25430053
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25430960
+  concept_doi: 10.5281/zenodo.25430052
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 40
+  shelfmark: '300055495'
+  source_catalogue_label: 天保医鑑
+  deposit_title: 《天保醫鑑》卷上附《傷寒金匱備驗冊》(伊佐治重光,千葉大學附屬圖書館亥鼻分館,國書 300055495) / Tenpō ikan — A Directory of Physicians in Kyoto and Nearby Towns, with a Manuscript Supplement
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054849
+  type: dataset
+  name: Shōkanron mojikō and Supplement · Chiba transcription
+  title_zh: 千叶大学藏《傷寒論文字攷》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 伊藤凤山用正文和续篇讨论字义与旧注，包括书题中的异文。可将原字、异体和校改理由分开标注。 馆藏目录有 165 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25430626
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054849
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054849/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25429523
+    项目发布: https://github.com/poplolioi11/chiba-300054849-shokanron-mojiko/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25429524
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25430626
+  concept_doi: 10.5281/zenodo.25429523
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 165
+  shelfmark: '300054849'
+  source_catalogue_label: 傷寒論文字攷／傷寒論文字考続
+  deposit_title: 《傷寒論文字攷》及續篇四冊(伊藤鳳山,千葉大學附屬圖書館亥鼻分館,國書 300054849) / Shōkanron mojikō and Supplement — Philological Notes on the Shanghan lun (1851, 1853)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054994
+  type: dataset
+  name: Kitayama iwa · Chiba transcription
+  title_zh: 千叶大学藏《北山醫話》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 前集三卷收短篇医论，目录、正文和手写页码可以交叉定位。可测试题目检索能否找到正确书页。 馆藏目录有 99 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25429864
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054994
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054994/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25427942
+    项目发布: https://github.com/poplolioi11/chiba-300054994-kitayama-iwa/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25427943
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25429864
+  concept_doi: 10.5281/zenodo.25427942
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 99
+  shelfmark: '300054994'
+  source_catalogue_label: 北山医話
+  deposit_title: 《北山醫話》前集三卷(正德四年,千葉大學附屬圖書館亥鼻分館,國書 300054994) / Kitayama iwa — Medical Essays in Edo Japan, First Collection (1714)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055458
+  type: dataset
+  name: Sonshinjin daii shūgyō kōgi · Chiba transcription
+  title_zh: 千叶大学藏《孫真人大醫習業講義》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 喜多村直宽以医者读书和修养为主题，逐项解释书名与《千金方》异文。适合查讲义与原典的对应。 馆藏目录有 18 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25428645
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055458
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055458/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25428233
+    项目发布: https://github.com/poplolioi11/chiba-300055458-sonshinjin-daii-shugyo-kogi/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25428234
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25428645
+  concept_doi: 10.5281/zenodo.25428233
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 18
+  shelfmark: '300055458'
+  source_catalogue_label: 孫真人大医習業講義
+  deposit_title: 《孫真人大醫習業講義》(喜多村直寬,江戶學訓堂,千葉大學附屬圖書館亥鼻分館,國書 300055458) / Sonshinjin daii shūgyō kōgi — Lectures on Medical Education and Ethics in Edo Japan (1849)
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055276
+  type: dataset
+  name: Iji keigen · Chiba transcription
+  title_zh: 千叶大学藏《醫事啓源》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 作者比较汉医与西洋医学的用语和论述。可对照序跋和正文，分清译词出现在哪里。 馆藏目录有 38 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25427234
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055276
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055276/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25426922
+    项目发布: https://github.com/poplolioi11/chiba-300055276-iji-keigen/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25426923
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25427234
+  concept_doi: 10.5281/zenodo.25426922
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 38
+  shelfmark: '300055276'
+  source_catalogue_label: 医事啓源
+  deposit_title: 《醫事啓源》部分轉錄(今邨亮,元治元年,千葉大學附屬圖書館亥鼻分館,國書 300055276) / Iji keigen — Chinese and Western Medicine in Late Edo Japan (1864), Partial Transcription
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055350
+  type: dataset
+  name: Kotsudo seigo zusetsu · Chiba transcription
+  title_zh: 千叶大学藏《骨度正誤圖説》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 人体度量的不同说法以图、表和文字并列呈现。图中的斜书和横排文字可用于测试版面识别。 馆藏目录有 40 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25425062
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055350
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055350/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25424356
+    项目发布: https://github.com/poplolioi11/chiba-300055350-kotsudo-seigo-zusetsu/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25424357
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25425062
+  concept_doi: 10.5281/zenodo.25424356
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 40
+  shelfmark: '300055350'
+  source_catalogue_label: 骨度正誤（図説）
+  deposit_title: 《骨度正誤圖説》(村上宗占,寶曆二年跋,千葉大學附屬圖書館亥鼻分館,國書 300055350) / Kotsudo seigo zusetsu — Body Measurements and Medical Illustrations in Edo Japan
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055148
+  type: dataset
+  name: Shokui yōhen (Shokui yōron) · Chiba transcription
+  title_zh: 千叶大学藏《食醫要編》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 食物按类别排列，汉字品名旁有日语读音。可将目录、正文和读音配对，核对跨语言检索。 馆藏目录有 57 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25424760
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055148
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055148/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25423227
+    项目发布: https://github.com/poplolioi11/chiba-300055148-shokui-yohen/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25423228
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25424760
+  concept_doi: 10.5281/zenodo.25423227
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 57
+  shelfmark: '300055148'
+  source_catalogue_label: 食医要論
+  deposit_title: 《食醫要編》(館目《食醫要論》,元政,文政七年刊,千葉大學附屬圖書館亥鼻分館,國書 300055148) / Shokui yōhen (Shokui yōron) — Food and Medicine in Edo Japan, 1824
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054556
+  type: dataset
+  name: Benseki idan · Chiba transcription
+  title_zh: 千叶大学藏《辨斥醫斷》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.20
+  year_basis: 转录本发布日期
+  summary_zh: 田中荣信用问答回应围绕《医断》的争论。和《斥医断》对读时，可区分问题、引文与作者自己的回答。 馆藏目录有 58 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25422548
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054556
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054556/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25421921
+    项目发布: https://github.com/poplolioi11/chiba-300054556-benseki-idan/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25421922
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25422548
+  concept_doi: 10.5281/zenodo.25421921
+  release_date: '2026-12-20'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 58
+  shelfmark: '300054556'
+  source_catalogue_label: 辨斥医断
+  deposit_title: 《辨斥醫斷》(田中榮信,天明三年刊,千葉大學附屬圖書館亥鼻分館,國書 300054556) / Benseki idan — A Defence of Idan in Japanese Medical Debate, 1783
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300055011
+  type: dataset
+  name: Iji kogen · Chiba transcription
+  title_zh: 千叶大学藏《醫事古言》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.19
+  year_basis: 转录本发布日期
+  summary_zh: 本书从《周礼》等古书摘录医者职责和疾病记载。可沿书名追查引文，并核对目录署名与序文。 馆藏目录有 53 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25421599
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300055011
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300055011/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25420904
+    项目发布: https://github.com/poplolioi11/chiba-300055011-iji-kogen/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25420905
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25421599
+  concept_doi: 10.5281/zenodo.25420904
+  release_date: '2026-12-19'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 53
+  shelfmark: '300055011'
+  source_catalogue_label: 医事古言
+  deposit_title: 《醫事古言》(吉益東洞,文化二年江戶刊,千葉大學附屬圖書館亥鼻分館,國書 300055011) / Iji kogen — Medicine in the Chinese Classics, Edo Edition of 1805
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho
+- id: ds-chiba-300054506
+  type: dataset
+  name: Danxi Zhu xiansheng yi'an · Chiba transcription
+  title_zh: 千叶大学藏《丹溪朱先生醫案》转录本
+  section: 东亚传统医学
+  tags:
+  - classics
+  - ancient-books
+  - ai-transcription
+  - east-asian-tm
+  venue: Zenodo
+  year: 2026
+  date: 2026.12.19
+  year_basis: 转录本发布日期
+  summary_zh: 上下卷按病类编排医案。适合研究一条医案从哪里开始、怎样描述经过，以及哪一句交代转归。 馆藏目录有 56 幅书影，AI 辅助转录尚未逐字人工校完。
+  links:
+    版本 DOI: https://doi.org/10.5281/zenodo.25420783
+    国书目录: https://kokusho.nijl.ac.jp/biblio/300054506
+    IIIF: https://kokusho.nijl.ac.jp/biblio/300054506/manifest
+    系列 DOI: https://doi.org/10.5281/zenodo.25420290
+    项目发布: https://github.com/poplolioi11/chiba-300054506-danxi-zhu-xiansheng-yian/releases/tag/v0.2.0
+    0.1.0: https://doi.org/10.5281/zenodo.25420291
+  access: public-files
+  license_note: CC BY 4.0 for this transcription. Consult Chiba University Library for image terms.
+  access_checked_at: '2026-12-27'
+  doi: 10.5281/zenodo.25420783
+  concept_doi: 10.5281/zenodo.25420290
+  release_date: '2026-12-19'
+  declared_licenses:
+  - cc-by-4.0
+  version: 0.2.0
+  listed_files: 1
+  source_canvases: 56
+  shelfmark: '300054506'
+  source_catalogue_label: 丹溪朱先生医案序
+  deposit_title: 《丹溪朱先生醫案》上下卷(享保十七年刊,千葉大學附屬圖書館亥鼻分館,國書 300054506) / Danxi Zhu xiansheng yi'an — Medical Cases of Zhu Danxi, Japanese Edition of 1732
+  deposit_creators:
+  - Chu, Chen-Yu
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-chiba-koisho

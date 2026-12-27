@@ -605,7 +605,7 @@ ds-opentcm-kg:
   summary_en: The project describes graph construction and citation handling for classical gynaecology sources. The MIT software licence is separate from corpus, index and extraction rights.
 ds-tcm-mkg:
   title_en: TCM-MKG
-  summary_en: TCM-MKG integrates more than 30 sources for graph-based research on terms, medicinal materials and properties. The original link is retained alongside an October 2026 release under CC BY-NC 4.0.
+  summary_en: Five releases belong to one project. The two releases on 7 October 2026 list 29 and 26 files. JX-Lab separately reorganizes earlier material into node and edge tables.
 ds-chatmed-kg:
   title_en: TCM_KG
   summary_en: The listed small triple file and Neo4j examples show how symptom nodes and relations can be queried. Availability of the complete graph is unconfirmed.
@@ -1069,7 +1069,7 @@ deeproot:
   summary_en: Multi-agent pipeline that turns the Shen Nong Ben Cao Jing into a verified Neo4j graph for therapeutic reasoning; code and evaluation scripts are public.
 ds-lingshu:
   title_en: LingShu
-  summary_en: LingShu links Chinese and Western medicine concepts around symptoms. The portal supports exploration. The preprint describes bulk release as future work and no complete download was verified.
+  summary_en: LingShu uses symptoms to bridge vocabularies. The preprint reports an export with 17.33 million atom-level entity records and 39.47 million relations, including triples and contextual quadruples.
 survey-key-tech-tcm-llm:
   summary_en: 'Survey of key technologies for TCM LLMs: knowledge organization, aided diagnosis, and clinical decision support (formally published in IJPRAI, World Scientific).'
 gat-llm-tcm-prescription:
@@ -1552,7 +1552,7 @@ cdm-pico-tcm-qa:
 jtcm-yayi-preconsult:
   summary_en: Liu et al. fine-tune YAYI 2-30B with DeepSpeed ZeRO-3 and couple it to a weighted symptom-graph agent. On the simulated tests, practitioner-exam accuracy is 94.09%, licensed Chinese-pharmacy exam accuracy 78.00%, symptom-term recognition 87.50%, and meridian recognition 68.80%. In the clinical test, syndrome accuracy is 88.33%, with fewer turns and less time than attending physicians.
 smgcn:
-  summary_en: Syndrome-aware multi-graph convolution for herb recommendation. Besides the symptom–herb graph, it adds symptom and herb co-occurrence graphs, fuses an implicit syndrome vector, then ranks herbs.
+  summary_en: SMGCN models symptom–herb links and co-occurrence within symptoms and herbs. The ICDE 2020 paper and the authors’ Set2Set directory are linked.
 mgcn-jep:
   summary_en: Multi-graph convolutional prescription model on the Treatise on Cold Damage. Symptom features are aggregated on state-element and syndrome graphs, then an MLP predicts the herb set.
 kg-herb-fitee:
@@ -2336,7 +2336,7 @@ ds-tao-shanghan:
   summary_en: A downloadable Shanghan Lun corpus that keeps clauses, commentaries, and textual variants apart. Version 1.0, released 11 August 2026, has 681 clause records, including 398 canonical clauses, 2,958 aligned commentaries, and 616 variants. CC BY 4.0.
 ds-shanghan-five-kg:
   name_en: Knowledge graph of five Shanghan texts
-  summary_en: A knowledge graph drawn from Shanghan Lun, Shanghan Leifang, Shanghan Xuanjie, Shanghan Lun Qianzhu, and Shanghan Jiushi Lun. It has 26,771 nodes and 8,272 relations in CSV files that can be loaded into Neo4j. Released on ScienceDB in 2024.
+  summary_en: Two CSV tables describe five works on cold damage. The record lists 26,771 entities and 8,272 triples. Use entity IDs to join endpoints.
 jingfang-pingren:
   summary_en: Matches the pattern expected by a formula in the Shanghan zabing lun with the patient's present pattern and scores the fit from 0% to 100%. The method is implemented as the online program Pingren. Inputs are the book's own words for symptoms and course. Released December 2021, CC BY 4.0.
 ds-ccmq-score:
@@ -6386,10 +6386,14 @@ paper-the-integration-of-traditional-chinese-medicine-2003-67f817bd: 'European R
 surv-metabolomics-and-traditional-chinese-medicine-2014-1fa9a2c6: 'TrAC Trends in Analytical Chemistry (2014.07.18) TCM review: Metabolomics and traditional Chinese medicine.'
 surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde:
   summary_en: Shao Li and Bo Zhang use Qing-Luo-Yin and Liu-Wei-Di-Huang to explain how patterns in prescriptions can lead to testable hypotheses about ingredients, targets and diseases.
-surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9: 'Journal of Ethnopharmacology (2012.02.01) TCM review: Syndrome differentiation in modern research of traditional Chinese medicine.'
+surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9:
+  summary_en: 'Journal of Ethnopharmacology (2012.02.01) TCM review: Syndrome differentiation in modern research of traditional Chinese medicine.'
+  name_en: Syndrome differentiation in modern research of traditional Chinese medicine
 paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565: 'Current Drug Metabolism (2011.11.21) TCM study: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine.'
 surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b: 'Drug Safety (2015.02.01, OA) TCM review: Safety Surveillance of Traditional Chinese Medicine: Current and Future.'
-surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8: 'Frontiers in Pharmacology (2019.02.21, OA) TCM review: Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment.'
+surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8:
+  summary_en: 'Frontiers in Pharmacology (2019.02.21, OA) TCM review: Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment.'
+  name_en: 'Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment'
 surv-repurposing-traditional-chinese-medicine-as-a-th-2026-95074445: 'Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer''s disease.'
 paper-ethical-challenges-of-traditional-chinese-medici-2026-6274339b: 'Nursing ethics (2026.12.15) TCM study: Ethical challenges of Traditional Chinese Medicine nursing in general hospitals.'
 surv-regulation-of-intestinal-microbiota-enhancement-2026-cf0e2228: 'Frontiers in immunology (2026.12.12, OA) TCM review: Regulation of intestinal microbiota enhancement of immune mechanisms by traditional Chinese medicine polysaccharides.'
@@ -12152,3 +12156,186 @@ ds-tcmindex-syn1-06:
 ds-tcmindex-f5-01:
   name_en: TCM Index · Formulas indexed by heat clearing, blood activation and exterior release
   summary_en: The report counts 1,437 formulas. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
+paper-pmid-36276852:
+  name_en: Knowledge-Based Recurrent Neural Network for TCM Cerebral Palsy Diagnosis
+  summary_en: KBRNN incorporates a domain graph into a recurrent network for pattern recognition in cerebral palsy records.
+paper-pmid-33350258:
+  name_en: '[Knowledge discovery of Dao-di herbs based on traditional experience and literature data]'
+  summary_en: The authors standardize descriptions of 34 medicinal materials from Chinese literature published between 1999 and 2019.
+paper-pmid-34570706:
+  name_en: A KG-Enhanced Multi-Graph Neural Network for Attentive Herb Recommendation
+  summary_en: A multi-graph network uses a knowledge graph and attention to weight symptoms within each presentation.
+paper-pmid-32047530:
+  name_en: Data Mining-Based Analysis of Chinese Medicinal Herb Formulae in Chronic Kidney Disease Treatment
+  summary_en: A study of kidney disease formulas normalizes herb names before counting ingredients and combinations.
+paper-pmid-24660599:
+  name_en: 'Expert knowledge maps for knowledge management: a case study in Traditional Chinese Medicine research'
+  summary_en: A case study links researchers, knowledge areas and expertise histories in a Chinese medicine organization.
+paper-pmid-29678043:
+  name_en: 'An Automated Technique to Construct a Knowledge Base of Traditional Chinese Herbal Medicine for Cancers: An Exploratory Study for Breast Cancer'
+  summary_en: The study extracts associations from insurance claims in Taiwan over 1999–2013 and compares them with a text reference.
+paper-pmid-7934303:
+  name_en: Design and development of an expert system to assist diagnosis and treatment of chronic hepatitis using traditional Chinese medicine
+  summary_en: A 1994 expert system represents knowledge in a semantic network and implements reasoning in Prolog.
+paper-pmid-40989309:
+  name_en: 'PRDAGE: a prescription recommendation framework for traditional Chinese medicine based on data augmentation and multi-graph embedding'
+  summary_en: PRDAGE normalizes symptom and herb names and studies layered representations and data augmentation for formula recommendation.
+paper-pmid-41734640:
+  name_en: 'CL-MHAD: Contrastive Learning-based Multi-Hypergraph Aggregation and Diffusion model for prescription recommendation'
+  summary_en: CL-MHAD combines multi-hypergraph aggregation, diffusion and contrastive learning in a gastrointestinal case study.
+paper-pmid-35529541:
+  name_en: An Improved Multitask Learning Model with Matching Network and Its Application in Traditional Chinese Medicine Syndrome Recommendation
+  summary_en: MMOE-match introduces matching features into a multitask model for ranking candidates in Chinese medicine applications.
+paper-pmid-38895691:
+  name_en: HHO optimized support vector machine classifier for traditional Chinese medicine syndrome differentiation of diabetic retinopathy
+  summary_en: The paper compares feature selection and parameter optimization for classifiers of patterns in diabetic retinopathy.
+paper-pmid-35639469:
+  name_en: 'Transformer- and Generative Adversarial Network-Based Inpatient Traditional Chinese Medicine Prescription Recommendation: Development Study'
+  summary_en: The authors order inpatient records by time and study prescription prediction with a transformer and a generative adversarial network.
+paper-pmid-35384854:
+  name_en: 'A Traditional Chinese Medicine Syndrome Classification Model Based on Cross-Feature Generation by Convolution Neural Network: Model Development and Validation'
+  summary_en: A convolutional model combines features from the four examinations in sparse structured records.
+paper-pmid-31495823:
+  name_en: 'Text and Practice in East Asian Medicine: The Structure of East Asian Medical Knowledge Examined by Donguibogam Currents in Contemporary South Korea'
+  summary_en: The paper uses Donguibogam to examine how topics such as pulse diagnosis and cause of illness organize reading.
+paper-pmid-21569698:
+  name_en: '[Differential textural research on fabricator of the facsimile handwritten copy of Northern Song edition of Shang han lun]'
+  summary_en: A study revisits the provenance of a handwritten facsimile of a Northern Song edition of the Shanghan Lun.
+surv-pmid-27280045:
+  name_en: Historical Medical Value of Donguibogam
+  summary_en: This review examines how Donguibogam reorganized inherited knowledge and disease classification in Korean medical history.
+paper-pmid-40661001:
+  name_en: '[Examining Shang Han Zheng Jie using the method of philology]'
+  summary_en: The study traces surviving copies and the division and recombination of passages in a four-volume commentary on the Shanghan Lun.
+paper-pmid-39069509:
+  name_en: '[A Bibliophile in Shandong Province in the Republic of China Zhuang Enze and His Handwritten Copy of Shang Han Lun Xuan Zhu ( Annotation of Treatise on Febrile Diseases )]'
+  summary_en: A study of Zhuang Enze's handwritten copy examines the evidence carried by copying and annotations.
+paper-pmid-20403262:
+  name_en: '[The activity of searching for books of Shang Han Lun (Treatise on Cold Pathogenic Diseases) of the Song edition]'
+  summary_en: The paper traces searches for copies described as Song editions, including the text in Zhongjing Quanshu.
+paper-pmid-30970422:
+  name_en: '[The evidential research on the versions of Shanghan Lun Ben Zhi ]'
+  summary_en: The authors compare printings and inclusion in larger collections to trace editions of Shanghan Lun Ben Zhi.
+paper-pmid-32564534:
+  name_en: '[A textual research on the spreading of Jin Gui Yu Han Jing ]'
+  summary_en: Citations in medical works dated between 1066 and 1717 provide evidence for the transmission of Jin Gui Yu Han Jing.
+paper-pmid-21223704:
+  name_en: '[The Shanghan Lun held by the cabinet of Japan is not Zhao Kaimei''s original edition]'
+  summary_en: The author uses collation to argue that a Japanese cabinet copy is a reproduction of an earlier edition.
+paper-pmid-21781547:
+  name_en: '[Development of Zhu Gong'' thought on cold pathogenic diseases from Shanghan Baiwen to Huorenshu]'
+  summary_en: A comparison of editions traces additions and omissions in the writings of Zhu Gong.
+paper-pmid-25797918:
+  name_en: Integrating clinical indexes into four-diagnostic information contributes to the Traditional Chinese Medicine (TCM) syndrome diagnosis of chronic hepatitis B
+  summary_en: The study compares clinical measurements and four-examination features for classifying patterns in chronic hepatitis B records.
+paper-pmid-28494849:
+  name_en: Identification and classification of traditional Chinese medicine syndrome types among senior patients with vascular mild cognitive impairment using latent tree analysis
+  summary_en: The paper studies data-driven pattern classification in people aged 50 and over with vascular mild cognitive impairment.
+paper-pmid-32724328:
+  name_en: Factor and Cluster Analysis for TCM Syndromes of Real-World Metabolic Syndrome at Different Age Stage
+  summary_en: Factor analysis and clustering are used to compare pattern distributions across age groups in metabolic syndrome.
+paper-pmid-28702077:
+  name_en: A research on syndrome element differentiation based on phenomenology and mathematical method
+  summary_en: A methodological paper explores mappings between symptom, formula and herb sets using phenomenology and mathematics.
+paper-pmid-22693531:
+  name_en: Classification of Traditional Chinese Medicine Syndromes in Patients with Chronic Hepatitis B by SELDI-Based ProteinChip Analysis
+  summary_en: The paper examines serum protein profiles as features for pattern classification in chronic hepatitis B research.
+paper-pmid-18601849:
+  name_en: '[Laws of syndrome element combination in stable angina pectoris: a study based on cluster analysis and corresponding-correlation analysis]'
+  summary_en: Clustering and correspondence analysis describe combinations of pattern elements in stable angina records.
+paper-pmid-19361363:
+  name_en: '[Dynamic changes in traditional Chinese medicine syndromes in patients with ischemic stroke treated by acupuncture]'
+  summary_en: The study examines changes in pattern records over time among 264 acute ischemic stroke cases using decision trees.
+sceikg:
+  name_en: A Sequential Condition Evolution and Interaction Knowledge Graph Framework for Traditional Chinese Medicine Recommendation
+  summary_en: SCEIKG follows changes between visits and uses an interaction graph to represent patient states and herbs. The repository provides examples and a schema without the full ZzzTCM records.
+tool-hsyngcn:
+  name_en: HSynGCN · research software
+  summary_en: HSynGCN combines a syndrome hierarchy with IDF weighting. Its documentation distinguishes the original Set2Set files from the study split and added herb features.
+tool-msyn-gcn:
+  name_en: MSyn-GCN · research software
+  summary_en: MSyn-GCN uses model-generated pattern labels for multi-graph learning. The submission package describes fixed inputs, weak labels and settings separately from the general repository.
+ds-smgcn-set2set:
+  name_en: SMGCN Set2Set prescription benchmark
+  summary_en: A symptom-set to herb-set benchmark. Later projects may change the split, add herb features or use weak labels. Check input equivalence before comparing results.
+ds-chiba-koisho:
+  name_en: Chiba University Library · Early Medical Books
+  summary_en: The collection includes medical works in literary Chinese, Japanese writings and translations. Our index matches 33 catalogue records to transcriptions, spanning cases, dialogues, historical directories and commentaries.
+ds-chiba-300055488:
+  name_en: Edo ika jinmeiroku · Chiba transcription
+  summary_en: An 1819 Edo directory groups physicians by sound. Test whether vertical columns keep names aligned with specialties. The source has 49 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055268:
+  name_en: Shōkan meisūge · Chiba transcription
+  summary_en: Nakanishi explains terms in the Shanghan Lun through questions and quotations. Pair each gloss with its cited wording. The source has 182 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055227:
+  name_en: Shōkanron hōhō saben · Chiba transcription
+  summary_en: Okada combines quoted passages with Japanese explanations across three volumes. Check where each quotation ends. The source has 111 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054932:
+  name_en: Isoku hakki · Chiba transcription
+  summary_en: Kawazu discusses anatomy, perception and translated works. Compare the terms used in different accounts. The source has 136 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054539:
+  name_en: Isō chūkeikō · Chiba transcription
+  summary_en: Hirata examines writings attributed to Zhang Zhongjing. Keep proposed authorship separate from explicit citations. The source has 59 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054888:
+  name_en: Shōkan rokkyōshi · Chiba transcription
+  summary_en: Kato arranges passages by six channels and discusses historical measures. Compare heading-based retrieval with text search. The source has 72 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055392:
+  name_en: Seishū sensei idan bassui · Chiba transcription
+  summary_en: The manuscript combines excerpts, appended texts and questions. Attribute each exchange to its speaker. The source has 50 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055444:
+  name_en: Seki idan · Chiba transcription
+  summary_en: Hata quotes Idan before responding. Layout helps distinguish the cited position from the critic's own argument. The source has 47 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054586:
+  name_en: Seiseidō itan · Chiba transcription
+  summary_en: The text records Nakagami's oral teaching and cases as written down by a pupil. Separate speaker, recorder and subject. The source has 65 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055446:
+  name_en: Isho Shunpū shōsoku · Chiba transcription
+  summary_en: A preface in literary Chinese precedes Japanese discussion of medical ethics and family care. Compare language and topic boundaries. The source has 29 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054989:
+  name_en: Kakkei ihen · Chiba transcription
+  summary_en: Hirano discusses professional judgement and reading across Japanese, Chinese and Western works. Trace the origin of each view. The source has 26 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055275:
+  name_en: Shōkan kō · Chiba transcription
+  summary_en: Yamada discusses wording and order in the Shanghan Lun. Index marginal notes, main text and appendix separately. The source has 53 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055465:
+  name_en: Sōkan shōkenroku idan · Chiba transcription
+  summary_en: Letters and written exchanges document a Korean mission to Japan in 1748. Follow signatures to trace questions across respondents. The source has 72 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054992:
+  name_en: Iryakushō · Chiba transcription
+  summary_en: The work groups quotations by topic and includes parallel notes and kana glosses. Check reading order across the different layers. The source has 40 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055543:
+  name_en: Shōkan benjutsu · Chiba transcription
+  summary_en: Asada discusses revisions to works attributed to Zhang Zhongjing. Compare sentence segmentation with the marks in red ink. The source has 42 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055641:
+  name_en: Bōsō ika jinmeiroku · Chiba transcription
+  summary_en: This regional directory places specialties, locations and names at different positions in each column. Test alignment before extracting people. The source has 29 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055495:
+  name_en: Tenpō ikan · Chiba transcription
+  summary_en: This directory includes a handwritten appendix on the Shanghan and Jingui texts. Mark the appendix separately from the roster. The source has 40 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054849:
+  name_en: Shōkanron mojikō and Supplement · Chiba transcription
+  summary_en: Ito examines variant wording and earlier notes in a main text and supplement. Distinguish the printed character from proposed readings. The source has 165 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054994:
+  name_en: Kitayama iwa · Chiba transcription
+  summary_en: Three volumes of essays retain headings and handwritten numbering. Test whether a title query retrieves the right page. The source has 99 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055458:
+  name_en: Sonshinjin daii shūgyō kōgi · Chiba transcription
+  summary_en: Kitamura discusses medical education and variants in the Qianjin Fang. Align lecture passages to the works they cite. The source has 18 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055276:
+  name_en: Iji keigen · Chiba transcription
+  summary_en: The work compares Chinese and Western medical terminology. Locate translated terms separately in prefaces and main text. The source has 38 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055350:
+  name_en: Kotsudo seigo zusetsu · Chiba transcription
+  summary_en: Diagrams, tables and prose present historical body measurements. Slanting and horizontal labels provide layout tests. The source has 40 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055148:
+  name_en: Shokui yōhen (Shokui yōron) · Chiba transcription
+  summary_en: Food terms are grouped by category and accompanied by Japanese readings. Match headings, names and glosses for multilingual retrieval. The source has 57 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054556:
+  name_en: Benseki idan · Chiba transcription
+  summary_en: Tanaka responds to the debate over Idan. Compare the questions, quotations and replies with Seki idan. The source has 58 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300055011:
+  name_en: Iji kogen · Chiba transcription
+  summary_en: Excerpts describe medical duties and illness in Chinese classics. Compare catalogue attribution with introductory notes. The source has 53 images. AI-assisted text has not received complete manual proofreading.
+ds-chiba-300054506:
+  name_en: Danxi Zhu xiansheng yi'an · Chiba transcription
+  summary_en: Cases are grouped by topic across two volumes. Locate case boundaries, descriptions of events and statements of outcome. The source has 56 images. AI-assisted text has not received complete manual proofreading.
