@@ -45915,7 +45915,7 @@ items:
   source_revision: feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9
   year: 2026
   date: 2026.12.25
-  summary_zh: 发布方在 Zenodo 总目录中报告四类语料、30,324 个专题。本轮逐项核到 Hugging Face 上的六个专题，各有独立版本。引用专题时请写明专题名和版本。
+  summary_zh: 这是专题总目录。发布方报告有 30,324 个专题，本次在 Hugging Face 核到其中 11 个。引用数据时要写清具体专题、统计单位和版本。
   tags:
   - herbal
   - tool
@@ -45925,6 +45925,7 @@ items:
     Kaggle DOI: https://doi.org/10.34740/kaggle/dsv/25032714
     Zenodo DOI: https://doi.org/10.5281/zenodo.25631330
     版本目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub/tree/feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9
+    Zenodo 项目: https://doi.org/10.5281/zenodo.25631329
   status: published
   verified_at: '2026-12-27'
   hf_releases:
@@ -45942,6 +45943,11 @@ items:
   - ds-tcmindex-syn1-02
   - ds-tcmindex-syn1-01
   - ds-tcmindex-herb3-01
+  - ds-tcmindex-herb3-02
+  - ds-tcmindex-syn2-01
+  - ds-tcmindex-syn1-05
+  - ds-tcmindex-syn1-06
+  - ds-tcmindex-f5-01
   hub_identifiers:
   - doi: 10.57967/hf/12804
     record: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
@@ -64050,7 +64056,7 @@ items:
   license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
   access: public-files
   access_checked_at: '2026-12-27'
-  summary_zh: 专题报告标注 N=1,465。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  summary_zh: 发布方按 1,465 条证候记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
   tags:
   - corpus
   - bibliography
@@ -64059,6 +64065,7 @@ items:
     数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc
     总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
     版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc/tree/8f966f121c64bbcfbd9bf938f00448ed89cc4628
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc/blob/8f966f121c64bbcfbd9bf938f00448ed89cc4628/03_review_paper_zh.md
   status: published
   verified_at: '2026-12-27'
   related_ids:
@@ -64069,6 +64076,7 @@ items:
   - tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc_chart.csv
   - tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc_multilingual_corpus.jsonl
   - tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc_quantitative.csv
+  reported_unit: pattern entries
 - id: ds-tcmindex-syn1-03
   name: TCM Index · 经络病证与药物配对
   type: dataset
@@ -64091,7 +64099,7 @@ items:
   license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
   access: public-files
   access_checked_at: '2026-12-27'
-  summary_zh: 专题报告标注 N=1,474。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  summary_zh: 发布方按 1,474 条证候记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
   tags:
   - corpus
   - bibliography
@@ -64100,6 +64108,7 @@ items:
     数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f
     总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
     版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f/tree/2ae9df989506b39a700efc2f0fc0494a805f0247
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f/blob/2ae9df989506b39a700efc2f0fc0494a805f0247/03_review_paper_zh.md
   status: published
   verified_at: '2026-12-27'
   related_ids:
@@ -64110,6 +64119,7 @@ items:
   - tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f_chart.csv
   - tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f_multilingual_corpus.jsonl
   - tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f_quantitative.csv
+  reported_unit: pattern entries
 - id: ds-tcmindex-herb1-01
   name: TCM Index · 归大肠经的寒性药物
   type: dataset
@@ -64132,7 +64142,7 @@ items:
   license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
   access: public-files
   access_checked_at: '2026-12-27'
-  summary_zh: 专题报告标注 N=1,476。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  summary_zh: 发布方按 1,476 条药材记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
   tags:
   - corpus
   - bibliography
@@ -64141,6 +64151,7 @@ items:
     数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531
     总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
     版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531/tree/9efe81d806a17123e074c461f74bb8d2d7b13454
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531/blob/9efe81d806a17123e074c461f74bb8d2d7b13454/03_review_paper_zh.md
   status: published
   verified_at: '2026-12-27'
   related_ids:
@@ -64151,6 +64162,7 @@ items:
   - tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531_chart.csv
   - tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531_multilingual_corpus.jsonl
   - tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531_quantitative.csv
+  reported_unit: herb entries
 - id: ds-tcmindex-syn1-02
   name: TCM Index · 外感热病与肺相关证候
   type: dataset
@@ -64173,7 +64185,7 @@ items:
   license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
   access: public-files
   access_checked_at: '2026-12-27'
-  summary_zh: 专题报告标注 N=1,487。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  summary_zh: 发布方按 1,487 条证候记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
   tags:
   - corpus
   - bibliography
@@ -64182,6 +64194,7 @@ items:
     数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c
     总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
     版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c/tree/0bbaf36b469a949f2f9c411748ebc12453adea90
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c/blob/0bbaf36b469a949f2f9c411748ebc12453adea90/03_review_paper_zh.md
   status: published
   verified_at: '2026-12-27'
   related_ids:
@@ -64192,6 +64205,7 @@ items:
   - tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c_chart.csv
   - tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c_multilingual_corpus.jsonl
   - tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c_quantitative.csv
+  reported_unit: pattern entries
 - id: ds-tcmindex-syn1-01
   name: TCM Index · 产后病与脾相关证候
   type: dataset
@@ -64214,7 +64228,7 @@ items:
   license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
   access: public-files
   access_checked_at: '2026-12-27'
-  summary_zh: 专题报告标注 N=1,499。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  summary_zh: 发布方按 1,499 条证候记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
   tags:
   - corpus
   - bibliography
@@ -64223,6 +64237,7 @@ items:
     数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849
     总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
     版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849/tree/28082cbda6d1a93a7d9dbd460f121cb717971c57
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849/blob/28082cbda6d1a93a7d9dbd460f121cb717971c57/03_review_paper_zh.md
   status: published
   verified_at: '2026-12-27'
   related_ids:
@@ -64233,6 +64248,7 @@ items:
   - tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849_chart.csv
   - tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849_multilingual_corpus.jsonl
   - tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849_quantitative.csv
+  reported_unit: pattern entries
 - id: ds-tcmindex-herb3-01
   name: TCM Index · 中药与 CYP2D6、非甾体抗炎药的相关文献
   type: dataset
@@ -64255,7 +64271,7 @@ items:
   license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
   access: public-files
   access_checked_at: '2026-12-27'
-  summary_zh: 专题报告标注 N=1,500。可查看频次表和由发布说明编成的多语文本，适合比较术语和做文献检索。样本单位要回查原报告，不能把 N 当作患者数。
+  summary_zh: 发布方按 1,500 条药材记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
   tags:
   - corpus
   - bibliography
@@ -64264,6 +64280,7 @@ items:
     数据集: https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e
     总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
     版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e/tree/0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e/blob/0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3/03_review_paper_zh.md
   status: published
   verified_at: '2026-12-27'
   related_ids:
@@ -64274,6 +64291,7 @@ items:
   - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_chart.csv
   - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_multilingual_corpus.jsonl
   - tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e_quantitative.csv
+  reported_unit: herb entries
 - id: paper-tcmllm-pr-2024
   name: 'TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine'
   type: resource
@@ -74315,6 +74333,7 @@ items:
   - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
   - hist-2019-etcm
   - paper-pmid-38867910
+  - paper-pmid-40774009
 - id: paper-pmid-33294505
   name: 'Dataset of materia medica in Sowa Rigpa: Tibetan medicine botanicals and Gawé Dorjé''s classification system'
   paper_title: 'Dataset of materia medica in Sowa Rigpa: Tibetan medicine botanicals and Gawé Dorjé''s classification system'
@@ -84136,6 +84155,7 @@ items:
   - paper-pmid-36660407
   - paper-pmid-33363710
   - paper-pmid-36006844
+  - paper-pmid-33294001
 - id: paper-pmid-41947916
   status: published
   summary_zh: 团队分析两家医院的住院记录，研究不同患者群体中的处方组合与临床指标。观察到的差异可用来提出后续问题，疗效仍需专门研究。
@@ -92340,6 +92360,7 @@ items:
   - paper-pmid-35492602
   - paper-pmid-36627326
   - surv-wangl2025
+  - paper-pmid-33294001
 - id: paper-pmid-36825238
   name: 'Development of a tongue image-based machine learning tool for the diagnosis of gastric cancer: a prospective multicentre clinical cohort study'
   type: resource
@@ -92859,6 +92880,7 @@ items:
   - paper-pmid-42826304
   - paper-pmid-34996986
   - surv-wangl2025
+  - paper-pmid-32481403
 - id: paper-pmid-32237367
   name: '[Studies on the methodology for quality control in Chinese medicine manufacturing process based on knowledge graph]'
   type: resource
@@ -100778,6 +100800,7 @@ items:
   - surv-pmid-38197310
   - paper-pmid-38471316
   - surv-pmid-37245871
+  - paper-pmid-40774009
 - id: paper-pmid-33363710
   type: resource
   name: 'FangNet: Mining herb hidden knowledge from TCM clinical effective formulas using structure network algorithm'
@@ -101093,6 +101116,7 @@ items:
   status: published
   related_ids:
   - lip-color-svm
+  - surv-pmid-37417927
 - id: paper-pmid-15974487
   type: resource
   name: A computer method for validating traditional Chinese medicine herbal prescriptions
@@ -102350,6 +102374,8 @@ items:
   status: published
   related_ids:
   - paper-pmid-36854014
+  - paper-pmid-38868426
+  - paper-pmid-39261848
 - id: paper-pmid-38626675
   type: resource
   name: A method for accurate identification of Uyghur medicinal components based on Raman spectroscopy and multi-label deep learning
@@ -103119,6 +103145,9 @@ items:
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
   status: published
+  related_ids:
+  - paper-pmid-30380087
+  - surv-pmid-38715181
 - id: paper-pmid-32614604
   type: resource
   name: 'A Quantitative Diagnostic Method for Phlegm and Blood Stasis Syndrome in Coronary Heart Disease Using Tongue, Face, and Pulse Indexes: An Exploratory Pilot Study'
@@ -103705,3 +103734,881 @@ items:
   license_note: DataCite lists CC-BY-4.0. Check original sources and third-party terms separately.
   status: published
   verified_at: '2026-12-27'
+- id: paper-pmid-41644463
+  type: resource
+  name: '[Examining ''Ao Tou'' format in ancient traditional Chinese medical texts]'
+  title_zh: 古医书的鳌头版式与上下栏关系
+  summary_zh: 研究用馆藏调查和实地考察辨认九部鳌头版医书，并与四十部近似版式医书比较。
+  tags:
+  - ancient-books
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.cn112155-20250614-00093
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41644463/
+    Europe PMC: https://europepmc.org/article/MED/41644463
+  doi: 10.3760/cma.j.cn112155-20250614-00093
+  pmid: '41644463'
+  paper_title: '[Examining ''Ao Tou'' format in ancient traditional Chinese medical texts]'
+  authors:
+  - X Liu
+  - J Wang
+  - Q Luo
+  first_author: X Liu
+  year: 2025
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '55'
+  issue: '6'
+  pages: 341-349
+  date: 2025.11.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-32869602
+  type: resource
+  name: '[Acupoint selection rules of neurogenic dysphagia treated with acupuncture and moxibustion in ancient times]'
+  title_zh: 先秦至晚清吞咽障碍针灸选穴的文献挖掘
+  summary_zh: 研究从《中华医典》第五版筛出 191 条针灸处方，用聚类和关联分析考察 45 个穴位如何搭配。
+  tags:
+  - acupuncture
+  - classics
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20190708-k0001
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32869602/
+    Europe PMC: https://europepmc.org/article/MED/32869602
+  doi: 10.13703/j.0255-2930.20190708-k0001
+  pmid: '32869602'
+  paper_title: '[Acupoint selection rules of neurogenic dysphagia treated with acupuncture and moxibustion in ancient times]'
+  authors:
+  - Rong-Rong Qiu
+  - Hong Zhang
+  - Dong-Feng Zhao
+  - Meng-Yang Chen
+  - Dan Li
+  - Jie Tan
+  first_author: Rong-Rong Qiu
+  year: 2020
+  venue: Zhongguo Zhen Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '40'
+  issue: '8'
+  pages: 891-896
+  date: 2020.08.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-30585460
+  type: resource
+  name: '[Data-mining-revealed Regularities of Application of Meridian Acupoints for Coronary Heart Disease in Ancient Chinese Medical Literature]'
+  title_zh: 心痛与胸痹等古籍词条的选穴整理
+  summary_zh: 作者用心痛、真心痛、胸痹等历史用语找原文，建库后分析穴位组合。
+  tags:
+  - acupuncture
+  - classics
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.170940
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30585460/
+    Europe PMC: https://europepmc.org/article/MED/30585460
+  doi: 10.13702/j.1000-0607.170940
+  pmid: '30585460'
+  paper_title: '[Data-mining-revealed Regularities of Application of Meridian Acupoints for Coronary Heart Disease in Ancient Chinese Medical Literature]'
+  authors:
+  - Jin Zhang
+  - Xia Kong
+  - Wei-Dong Shen
+  - Wen Ma
+  - Xu Guo
+  - Huan-Song Li
+  - Li Hu
+  first_author: Jin Zhang
+  year: 2018
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '43'
+  issue: '12'
+  pages: 801-805
+  date: 2018.12.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-35616422
+  type: resource
+  name: '[Analysis on combination regularities of Houxi (SI3) in ancient times of China based on latent structure model]'
+  title_zh: 后溪穴配伍的隐结构模型
+  summary_zh: 研究从 26 部医籍的 240 篇相关条文中提取配伍资料，用隐结构模型归纳常见穴位组合。
+  tags:
+  - acupuncture
+  - classics
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20210134
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35616422/
+    Europe PMC: https://europepmc.org/article/MED/35616422
+  doi: 10.13702/j.1000-0607.20210134
+  pmid: '35616422'
+  paper_title: '[Analysis on combination regularities of Houxi (SI3) in ancient times of China based on latent structure model]'
+  authors:
+  - Quan-Mei Song
+  - Xue-Cheng Zhang
+  - Yong-Chen Zhang
+  - Hong-Ling Jia
+  first_author: Quan-Mei Song
+  year: 2022
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '47'
+  issue: '5'
+  pages: 459-465
+  date: 2022.05.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-36301172
+  type: resource
+  name: '[Biblio-metrology analysis on clinical application of Chengshan (BL57) in ancient Chinese medical literature]'
+  title_zh: 古籍中的承山穴记载与分类
+  summary_zh: 作者从《中华医典》第五版找出 196 条符合条件的文献，分开整理主治、配伍、用法和禁忌。
+  tags:
+  - acupuncture
+  - classics
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20210777
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36301172/
+    Europe PMC: https://europepmc.org/article/MED/36301172
+  doi: 10.13702/j.1000-0607.20210777
+  pmid: '36301172'
+  paper_title: '[Biblio-metrology analysis on clinical application of Chengshan (BL57) in ancient Chinese medical literature]'
+  authors:
+  - Yu Gu
+  - Xin-Yi Wang
+  - Yu-Fei Zhang
+  - Jie Cheng
+  - Dan Mao
+  - Yuan-Sheng Tian
+  first_author: Yu Gu
+  year: 2022
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '47'
+  issue: '10'
+  pages: 927-932
+  date: 2022.10.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-30200744
+  type: resource
+  name: '[Analysis on medication rules for treatment of dementia by ancient physicians based on data mining methods]'
+  title_zh: 痴呆相关古医案的处方整理与关联挖掘
+  summary_zh: 研究将古医案规范化，整理 156 张处方、123 种中药，比较频次、关联规则和聚类结果。
+  tags:
+  - formula
+  - classics
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20180419.004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30200744/
+    Europe PMC: https://europepmc.org/article/MED/30200744
+  doi: 10.19540/j.cnki.cjcmm.20180419.004
+  pmid: '30200744'
+  paper_title: '[Analysis on medication rules for treatment of dementia by ancient physicians based on data mining methods]'
+  authors:
+  - Ya-Qiao Yi
+  - Rui Fang
+  - Jin-Wen Ge
+  - Shao-Wu Cheng
+  - Guo-Zuo Wang
+  - Lin Liu
+  first_author: Ya-Qiao Yi
+  year: 2018
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '43'
+  issue: '16'
+  pages: 3376-3381
+  date: 2018.08.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-32144913
+  type: resource
+  name: '[Knowledge structure of lumbago''s symptoms and employed acupoints in book A-B Classic of Acupuncture and Moxibustion and Compendium of Acupuncture and Moxibustion based on Weka preprocessing association rules]'
+  title_zh: 《针灸甲乙经》和《针灸大成》的腰痛条文对读
+  summary_zh: 作者以两部书的腰痛症状和穴位为线索，建表比较症状与选穴之间的关联。
+  tags:
+  - acupuncture
+  - classics
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.1803016
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32144913/
+    Europe PMC: https://europepmc.org/article/MED/32144913
+  doi: 10.13702/j.1000-0607.1803016
+  pmid: '32144913'
+  paper_title: '[Knowledge structure of lumbago''s symptoms and employed acupoints in book A-B Classic of Acupuncture and Moxibustion and Compendium of Acupuncture and Moxibustion based on Weka preprocessing association rules]'
+  authors:
+  - Jun He
+  - Hui Liu
+  - Miao Miao Yan
+  first_author: Jun He
+  year: 2020
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '45'
+  issue: '1'
+  pages: 74-76
+  date: 2020.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-28810350
+  type: resource
+  name: '[Analysis of compiling date of Huang di nei jing ( Huangdi '' s Internal Classic )]'
+  title_zh: 《黄帝内经》成书年代与版本辨析
+  summary_zh: 论文从《汉书·艺文志》的著录出发，讨论十八卷《黄帝内经》和现存《灵枢》《素问》之间的关系。
+  tags:
+  - history
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.issn.0255-7053.2017.03.009
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28810350/
+    Europe PMC: https://europepmc.org/article/MED/28810350
+  doi: 10.3760/cma.j.issn.0255-7053.2017.03.009
+  pmid: '28810350'
+  paper_title: '[Analysis of compiling date of Huang di nei jing ( Huangdi '' s Internal Classic )]'
+  authors:
+  - W B Zhang
+  - Y T Gao
+  - H Y Li
+  first_author: W B Zhang
+  year: 2017
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '47'
+  issue: '3'
+  pages: 173-177
+  date: 2017.05.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-27062949
+  type: resource
+  name: 'Terms referring to psoriasis vulgaris in the classical Chinese medicine literature: a systematic analysis'
+  title_zh: 古籍中银屑病相关术语如何检索
+  summary_zh: 研究从 33 部现代中医书籍整理候选词，再用 13 个词在《中华医典》第四版中检索并核读描述。
+  tags:
+  - literature
+  - classics
+  links:
+    DOI: https://doi.org/10.1016/j.ctim.2015.12.014
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27062949/
+    Europe PMC: https://europepmc.org/article/MED/27062949
+  doi: 10.1016/j.ctim.2015.12.014
+  pmid: '27062949'
+  paper_title: 'Terms referring to psoriasis vulgaris in the classical Chinese medicine literature: a systematic analysis'
+  authors:
+  - Claire Shuiqing Zhang
+  - Brian May
+  - Yuhong Yan
+  - Jason Jingjie Yu
+  - Danni Yao
+  - Suyueh Chang
+  - Anthony Lin Zhang
+  - Xinfeng Guo
+  - Chuanjian Lu
+  - Charlie Changli Xue
+  first_author: Claire Shuiqing Zhang
+  year: 2016
+  venue: Complement Ther Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '25'
+  pages: 55-60
+  date: 2016.01.11
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-22610955
+  type: resource
+  name: Study of the distribution patterns of the constituent herbs in classical Chinese medicine prescriptions treating respiratory disease by data mining methods
+  title_zh: 经典方组成药物的频繁项集分析
+  summary_zh: 作者整理 562 首处方，以频繁项集和关联规则描述呼吸系统疾病相关方剂中药物的共同出现。
+  tags:
+  - formula
+  - text-mining
+  links:
+    DOI: https://doi.org/10.1007/s11655-012-1090-2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22610955/
+    Europe PMC: https://europepmc.org/article/MED/22610955
+  doi: 10.1007/s11655-012-1090-2
+  pmid: '22610955'
+  paper_title: Study of the distribution patterns of the constituent herbs in classical Chinese medicine prescriptions treating respiratory disease by data mining methods
+  authors:
+  - Xian-Jun Fu
+  - Xu-Xia Song
+  - Lin-Bo Wei
+  - Zhen-Guo Wang
+  first_author: Xian-Jun Fu
+  year: 2012
+  venue: Chin J Integr Med
+  year_basis: 2012 年首次发表，2013 年卷期。
+  verified_at: '2026-12-27'
+  volume: '19'
+  issue: '8'
+  pages: 621-628
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  date: 2012.05.19
+  status: published
+- id: paper-pmid-33794580
+  type: resource
+  name: '[Textual research on lost ancient Chinese medical books in Bencao Tujing ]'
+  title_zh: 从《本草图经》追索佚失医书
+  summary_zh: 论文根据方书题名和人名引文追索约 46 种佚书，为建立古籍引文索引提供线索。
+  tags:
+  - ancient-books
+  - classics
+  links:
+    DOI: https://doi.org/10.3760/cma.j.cn112155-20201229-00204
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33794580/
+    Europe PMC: https://europepmc.org/article/MED/33794580
+  doi: 10.3760/cma.j.cn112155-20201229-00204
+  pmid: '33794580'
+  paper_title: '[Textual research on lost ancient Chinese medical books in Bencao Tujing ]'
+  authors:
+  - F Wan
+  - Z Ge
+  first_author: F Wan
+  year: 2021
+  venue: Zhonghua Yi Shi Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '51'
+  issue: '1'
+  pages: 24-27
+  date: 2021.01.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-33982490
+  type: resource
+  name: '[Textual research principles and suggestions on function and indication of ancient classical formulas]'
+  title_zh: 古代经典名方功效与主治的考证原则
+  summary_zh: 研究讨论原文歧义、术语变化和方义变迁，解释为什么同一条记载可能有多种现代释义。
+  tags:
+  - classical-formula
+  - classics
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20201216.501
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33982490/
+    Europe PMC: https://europepmc.org/article/MED/33982490
+  doi: 10.19540/j.cnki.cjcmm.20201216.501
+  pmid: '33982490'
+  paper_title: '[Textual research principles and suggestions on function and indication of ancient classical formulas]'
+  authors:
+  - Bing Li
+  - Si-Hong Liu
+  - Chu-Chu Zhang
+  - Zhi-Lai Zhan
+  - Qiu-Jie Cai
+  - Sha-Sha Li
+  - Yan Dong
+  - Hong-Jun Yang
+  - Hua-Min Zhang
+  first_author: Bing Li
+  year: 2021
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '46'
+  issue: '7'
+  pages: 1846-1850
+  date: 2021.04.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-32952598
+  type: resource
+  name: 'A Semantic Analysis and Community Detection-Based Artificial Intelligence Model for Core Herb Discovery from the Literature: Taking Chronic Glomerulonephritis Treatment as a Case Study'
+  title_zh: CHDSC 如何从文献识别方剂中的核心药物
+  summary_zh: 研究先建语料和药物关系网，再结合汉字语义特征与社群发现，寻找网络中的核心药物。
+  tags:
+  - machine-learning
+  - text-mining
+  links:
+    DOI: https://doi.org/10.1155/2020/1862168
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32952598/
+    Europe PMC: https://europepmc.org/article/MED/32952598
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7481937/
+  doi: 10.1155/2020/1862168
+  pmid: '32952598'
+  paper_title: 'A Semantic Analysis and Community Detection-Based Artificial Intelligence Model for Core Herb Discovery from the Literature: Taking Chronic Glomerulonephritis Treatment as a Case Study'
+  authors:
+  - Yun Zhang
+  - Yongguo Liu
+  - Jiajing Zhu
+  - Shuangqing Zhai
+  - Rongjiang Jin
+  - Chuanbiao Wen
+  first_author: Yun Zhang
+  year: 2020
+  venue: Comput Math Methods Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '2020'
+  article_number: '1862168'
+  date: 2020.09.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-31872676
+  type: resource
+  name: '[Textual research of "Huangbo" in classical prescriptions]'
+  title_zh: 黄柏在本草和古方中的名称与来源
+  summary_zh: 作者对读古医籍和本草记录，梳理黄柏名称、基原与炮制方式的历史变化。
+  tags:
+  - herbal
+  - classics
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20190909.101
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31872676/
+    Europe PMC: https://europepmc.org/article/MED/31872676
+  doi: 10.19540/j.cnki.cjcmm.20190909.101
+  pmid: '31872676'
+  paper_title: '[Textual research of "Huangbo" in classical prescriptions]'
+  authors:
+  - Ming-En Cheng
+  - Zhi-Lai Zhan
+  - Wei Zhang
+  - Hong-Jun Yang
+  - Jin-Zhan Shen
+  - Hua-Sheng Peng
+  first_author: Ming-En Cheng
+  year: 2019
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '44'
+  issue: '21'
+  pages: 4768-4771
+  date: 2019.11.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-35002950
+  type: resource
+  name: 'Syndrome Differentiation and Treatment Regularity in Traditional Chinese Medicine for Type 2 Diabetes: A Text Mining Analysis'
+  title_zh: 糖尿病研究中的证候分类与主题建模
+  summary_zh: 研究以三家中文数据库的试验文献为语料，用词频、聚类、关联规则和主题模型整理辨证记录。
+  tags:
+  - literature
+  - text-mining
+  links:
+    DOI: https://doi.org/10.3389/fendo.2021.728032
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35002950/
+    Europe PMC: https://europepmc.org/article/MED/35002950
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8733618/
+  doi: 10.3389/fendo.2021.728032
+  pmid: '35002950'
+  paper_title: 'Syndrome Differentiation and Treatment Regularity in Traditional Chinese Medicine for Type 2 Diabetes: A Text Mining Analysis'
+  authors:
+  - Zhili Dou
+  - Ye Xia
+  - Jiawei Zhang
+  - Yizhen Li
+  - Yunan Zhang
+  - Lei Zhao
+  - Zhe Huang
+  - Haonan Sun
+  - Lin Wu
+  - Dongran Han
+  - Yixing Liu
+  first_author: Zhili Dou
+  year: 2021
+  venue: Front Endocrinol (Lausanne)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '12'
+  article_number: '728032'
+  date: 2021.12.23
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+- id: paper-pmid-34738412
+  type: resource
+  name: '[Textual research on classical prescriptions in Mongolian medicine]'
+  title_zh: 蒙古医药经典方的文献源流
+  summary_zh: 文章按历史阶段整理蒙古医药方剂文献，追溯经典方和代表性医籍之间的联系。
+  tags:
+  - history
+  - classics
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20210427.501
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34738412/
+    Europe PMC: https://europepmc.org/article/MED/34738412
+  doi: 10.19540/j.cnki.cjcmm.20210427.501
+  pmid: '34738412'
+  paper_title: '[Textual research on classical prescriptions in Mongolian medicine]'
+  authors:
+  - Bi-Lige Menghe
+  - Wu-Li-Ji Ao
+  - Xiu-Lan Wang
+  - Li-Guo Yang
+  - Na-Bu-Qi Sudu
+  - Guang Guo
+  - Zhi-Jie Bao
+  - Qi-Er Mu
+  - Xiao-Hua Bao
+  first_author: Bi-Lige Menghe
+  year: 2021
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '46'
+  issue: '19'
+  pages: 5137-5143
+  date: 2021.10.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-39701777
+  type: resource
+  name: '[Textual research on ancient geo-authentic producing areas of Chaenomeles speciosa based on literature and historical records from materia medica and local chronicles]'
+  title_zh: 从地方志考证木瓜历史产区
+  summary_zh: 文章结合本草与地方志，核查药用木瓜的栽培记录、产区地名和时间线。
+  tags:
+  - herbal
+  - classics
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20240716.101
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39701777/
+    Europe PMC: https://europepmc.org/article/MED/39701777
+  doi: 10.19540/j.cnki.cjcmm.20240716.101
+  pmid: '39701777'
+  paper_title: '[Textual research on ancient geo-authentic producing areas of Chaenomeles speciosa based on literature and historical records from materia medica and local chronicles]'
+  authors:
+  - Ao-Yu Ren
+  - Hua-Sheng Peng
+  first_author: Ao-Yu Ren
+  year: 2024
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '49'
+  issue: '19'
+  pages: 5388-5396
+  date: 2024.10.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-36046891
+  type: resource
+  name: '[Textual research on classical famous prescription Dajianzhong Decoction]'
+  title_zh: 大建中汤的异名和版本考证
+  summary_zh: 作者从 67 部古籍中整理 211 条资料，比较大建中汤异名、来源、组成与炮制记载。
+  tags:
+  - classical-formula
+  - classics
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20210804.301
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36046891/
+    Europe PMC: https://europepmc.org/article/MED/36046891
+  doi: 10.19540/j.cnki.cjcmm.20210804.301
+  pmid: '36046891'
+  paper_title: '[Textual research on classical famous prescription Dajianzhong Decoction]'
+  authors:
+  - Ming-Xi Liu
+  - Ning Zhang
+  - Qi Gao
+  - Zi-Hang Xu
+  - Bing Wang
+  - Guo-Qin Zhu
+  - Chun-Pu Zou
+  first_author: Ming-Xi Liu
+  year: 2022
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '47'
+  issue: '15'
+  pages: 4025-4032
+  date: 2022.08.01
+  access: bibliographic
+  access_checked_at: '2026-12-27'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+- id: paper-pmid-41686613
+  type: resource
+  name: 'Medication patterns and therapeutic strategies in Traditional Chinese Medicine for coronary heart disease: A text mining analysis of clinical literature'
+  title_zh: 冠心病相关中医处方的文献挖掘流程
+  summary_zh: 研究检索维普、知网和万方的文献，建库后用频次、关联规则和聚类分析处方记录。
+  tags:
+  - formula
+  - text-mining
+  links:
+    DOI: https://doi.org/10.1097/md.0000000000047570
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41686613/
+    Europe PMC: https://europepmc.org/article/MED/41686613
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12908851/
+  doi: 10.1097/md.0000000000047570
+  pmid: '41686613'
+  paper_title: 'Medication patterns and therapeutic strategies in Traditional Chinese Medicine for coronary heart disease: A text mining analysis of clinical literature'
+  authors:
+  - Shuxian Qu
+  - Liping Pan
+  - Hanpeng Liang
+  - Lanxin Zhu
+  - Yaxin Chen
+  - Siya Cai
+  - Xuejing Zhao
+  - Huihui Zhao
+  first_author: Shuxian Qu
+  year: 2026
+  venue: Medicine (Baltimore)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-27'
+  volume: '105'
+  issue: '7'
+  article_number: e47570
+  date: 2026.02.01
+  access: public-reading
+  access_checked_at: '2026-12-27'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+- id: ds-tcmindex-herb3-02
+  name: TCM Index · 中药与 CYP3A4、口服降糖药
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.27
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 488b398158b94f08289c38f5047520c3ae4bd1e5
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e
+    revision: 488b398158b94f08289c38f5047520c3ae4bd1e5
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-27'
+  summary_zh: 发布方按 1,461 条药材记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
+  tags:
+  - corpus
+  - bibliography
+  - herbal
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+    版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e/tree/488b398158b94f08289c38f5047520c3ae4bd1e5
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e/blob/488b398158b94f08289c38f5047520c3ae4bd1e5/03_review_paper_zh.md
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: herb3-02
+  reported_n: 1461
+  topic_files:
+  - tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e_chart.csv
+  - tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e_multilingual_corpus.jsonl
+  - tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e_quantitative.csv
+  reported_unit: herb entries
+- id: ds-tcmindex-syn2-01
+  name: TCM Index · 肺系病证与气阴两虚证
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.27
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 149cd76ce6de55546a930e0b4d0308865a93b906
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd
+    revision: 149cd76ce6de55546a930e0b4d0308865a93b906
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-27'
+  summary_zh: 发布方按 1,446 条证候记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
+  tags:
+  - corpus
+  - bibliography
+  - syndrome
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+    版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd/tree/149cd76ce6de55546a930e0b4d0308865a93b906
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd/blob/149cd76ce6de55546a930e0b4d0308865a93b906/03_review_paper_zh.md
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: syn2-01
+  reported_n: 1446
+  topic_files:
+  - tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd_chart.csv
+  - tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd_multilingual_corpus.jsonl
+  - tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd_quantitative.csv
+  reported_unit: pattern entries
+- id: ds-tcmindex-syn1-05
+  name: TCM Index · 脏腑病证与胃相关证候
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.27
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 5cccab077c09e8587f46f4aea146775c48d121b9
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3
+    revision: 5cccab077c09e8587f46f4aea146775c48d121b9
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-27'
+  summary_zh: 发布方按 1,442 条证候记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
+  tags:
+  - corpus
+  - bibliography
+  - syndrome
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+    版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3/tree/5cccab077c09e8587f46f4aea146775c48d121b9
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3/blob/5cccab077c09e8587f46f4aea146775c48d121b9/03_review_paper_zh.md
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: syn1-05
+  reported_n: 1442
+  topic_files:
+  - tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3_chart.csv
+  - tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3_multilingual_corpus.jsonl
+  - tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3_quantitative.csv
+  reported_unit: pattern entries
+- id: ds-tcmindex-syn1-06
+  name: TCM Index · 心系病证与心相关证候
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.27
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: 722ef99062308094197c387e23d0b193c3f3734c
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e
+    revision: 722ef99062308094197c387e23d0b193c3f3734c
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-27'
+  summary_zh: 发布方按 1,440 条证候记录汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
+  tags:
+  - corpus
+  - bibliography
+  - syndrome
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+    版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e/tree/722ef99062308094197c387e23d0b193c3f3734c
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e/blob/722ef99062308094197c387e23d0b193c3f3734c/03_review_paper_zh.md
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: syn1-06
+  reported_n: 1440
+  topic_files:
+  - tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e_chart.csv
+  - tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e_multilingual_corpus.jsonl
+  - tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e_quantitative.csv
+  reported_unit: pattern entries
+- id: ds-tcmindex-f5-01
+  name: TCM Index · 清热、活血、解表方剂
+  type: dataset
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - TCMINDEX
+  year: 2026
+  date: 2026.12.27
+  year_basis: 所列主要版本的仓库更新日
+  source_revision: bc84a3ddc0eb84f0136567efc1efa9f1c629141d
+  hf_releases:
+  - repo: TCMINDEX/tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327
+    revision: bc84a3ddc0eb84f0136567efc1efa9f1c629141d
+    checked_at: '2026-12-27'
+    gated: false
+    listing: data-files
+    short_label: 数据集
+    declared_license: cc-by-4.0
+  license_note: The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.
+  access: public-files
+  access_checked_at: '2026-12-27'
+  summary_zh: 发布方按 1,437 首方剂汇总频次。可对照报告、统计表和多语说明核对术语。这里的数字不能当作患者人数。
+  tags:
+  - corpus
+  - bibliography
+  - formula
+  links:
+    数据集: https://huggingface.co/datasets/TCMINDEX/tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327
+    总目录: https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub
+    版本目录: https://huggingface.co/datasets/TCMINDEX/tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327/tree/bc84a3ddc0eb84f0136567efc1efa9f1c629141d
+    统计方法: https://huggingface.co/datasets/TCMINDEX/tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327/blob/bc84a3ddc0eb84f0136567efc1efa9f1c629141d/03_review_paper_zh.md
+  status: published
+  verified_at: '2026-12-27'
+  related_ids:
+  - ds-tcmindex-hub
+  source_topic_label: f5-01
+  reported_n: 1437
+  topic_files:
+  - tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327_chart.csv
+  - tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327_multilingual_corpus.jsonl
+  - tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327_quantitative.csv
+  reported_unit: formulas

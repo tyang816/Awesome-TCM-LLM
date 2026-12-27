@@ -6717,7 +6717,7 @@ ds-shizhengpt-derived-kb:
   summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
 ds-tcmindex-hub:
   name_en: TCM Index multilingual topic directory
-  summary_en: The Zenodo descriptor reports four corpora and 30,324 topics overall. Six topic repositories were checked individually on Hugging Face. Cite each topic by its own name and revision.
+  summary_en: The publisher reports 30,324 topics. Eleven topic repositories were checked on Hugging Face. Cite the topic, unit of analysis and revision separately.
 repo-lingshu-smart-link:
   name_en: LingshuSmartLink
   summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
@@ -8432,22 +8432,22 @@ ds-vietnamese-tcm-cpt:
   summary_en: The repository identifies this as Vietnamese TCM pretraining text. A single text field contains 1,549 training and 82 test records. Provenance, language composition and licence remain unverified.
 ds-tcmindex-syn1-04:
   name_en: TCM Index · Mixed deficiency and excess patterns with liver involvement
-  summary_en: The topic reports N=1,465. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+  summary_en: The report counts 1,465 pattern entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
 ds-tcmindex-syn1-03:
   name_en: TCM Index · Meridian patterns and herb pairing
-  summary_en: The topic reports N=1,474. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+  summary_en: The report counts 1,474 pattern entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
 ds-tcmindex-herb1-01:
   name_en: TCM Index · Cold-natured herbs associated with the large intestine channel
-  summary_en: The topic reports N=1,476. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+  summary_en: The report counts 1,476 herb entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
 ds-tcmindex-syn1-02:
   name_en: TCM Index · External heat disorders and lung-related patterns
-  summary_en: The topic reports N=1,487. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+  summary_en: The report counts 1,487 pattern entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
 ds-tcmindex-syn1-01:
   name_en: TCM Index · Postpartum conditions and spleen-related patterns
-  summary_en: The topic reports N=1,499. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+  summary_en: The report counts 1,499 pattern entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
 ds-tcmindex-herb3-01:
   name_en: TCM Index · Literature on herbs, CYP2D6 and NSAIDs
-  summary_en: The topic reports N=1,500. It supplies aggregate tables and a multilingual corpus derived from repository descriptions. Check the source for the unit of analysis. N is not a verified patient count.
+  summary_en: The report counts 1,500 herb entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
 paper-tcmllm-pr-2024:
   summary_en: The authors adapted ChatGLM-6B with P-Tuning v2. They report within-source tests and transfer experiments using 68,654 examples from eight sources. The project restricts use to research.
   orgs_en:
@@ -12080,3 +12080,75 @@ tool-tcm-syndrome-gbt:
 tool-herbkg-schema:
   name_en: HerbKG cross-lingual multimodal ontology and graph subset
   summary_en: Version 3 supplies the ontology, a derived graph subset in CSV and Turtle formats and selected preprocessing and evaluation scripts.
+paper-pmid-41644463:
+  name_en: '[Examining ''Ao Tou'' format in ancient traditional Chinese medical texts]'
+  summary_en: The authors examine nine medical books with an Ao Tou layout alongside forty comparable works.
+paper-pmid-32869602:
+  name_en: '[Acupoint selection rules of neurogenic dysphagia treated with acupuncture and moxibustion in ancient times]'
+  summary_en: Clustering and association analysis cover 45 points in 191 prescriptions retrieved from the fifth edition of Zhonghua Yidian.
+paper-pmid-30585460:
+  name_en: '[Data-mining-revealed Regularities of Application of Meridian Acupoints for Coronary Heart Disease in Ancient Chinese Medical Literature]'
+  summary_en: Historical expressions for chest and heart complaints guide the retrieval of point combinations in classical texts.
+paper-pmid-35616422:
+  name_en: '[Analysis on combination regularities of Houxi (SI3) in ancient times of China based on latent structure model]'
+  summary_en: A latent structure model groups point combinations from 240 passages across 26 books mentioning Houxi (SI3).
+paper-pmid-36301172:
+  name_en: '[Biblio-metrology analysis on clinical application of Chengshan (BL57) in ancient Chinese medical literature]'
+  summary_en: The authors classify 196 passages on Chengshan (BL57) by indication, point combination, technique and caution.
+paper-pmid-30200744:
+  name_en: '[Analysis on medication rules for treatment of dementia by ancient physicians based on data mining methods]'
+  summary_en: The authors normalize historical cases and examine 156 prescriptions and 123 herbs using frequencies, association rules and clustering.
+paper-pmid-32144913:
+  name_en: '[Knowledge structure of lumbago''s symptoms and employed acupoints in book A-B Classic of Acupuncture and Moxibustion and Compendium of Acupuncture and Moxibustion based on Weka preprocessing association rules]'
+  summary_en: A comparison of two acupuncture classics maps descriptions of low back pain to the points named in each text.
+paper-pmid-28810350:
+  name_en: '[Analysis of compiling date of Huang di nei jing ( Huangdi '' s Internal Classic )]'
+  summary_en: The paper considers how a historical catalogue entry for the Huangdi Neijing relates to the surviving Lingshu and Suwen.
+paper-pmid-27062949:
+  name_en: 'Terms referring to psoriasis vulgaris in the classical Chinese medicine literature: a systematic analysis'
+  summary_en: Terms from 33 modern books inform a search with 13 expressions in the fourth edition of Zhonghua Yidian.
+paper-pmid-22610955:
+  name_en: Study of the distribution patterns of the constituent herbs in classical Chinese medicine prescriptions treating respiratory disease by data mining methods
+  summary_en: Frequent itemsets and association rules describe combinations in 562 prescriptions selected for a respiratory medicine study.
+paper-pmid-33794580:
+  name_en: '[Textual research on lost ancient Chinese medical books in Bencao Tujing ]'
+  summary_en: The study traces about 46 lost works through titles and attributed formulas cited in Bencao Tujing.
+paper-pmid-33982490:
+  name_en: '[Textual research principles and suggestions on function and indication of ancient classical formulas]'
+  summary_en: The authors examine ambiguous wording and changes in terminology when interpreting indications in historical formula texts.
+paper-pmid-32952598:
+  name_en: 'A Semantic Analysis and Community Detection-Based Artificial Intelligence Model for Core Herb Discovery from the Literature: Taking Chronic Glomerulonephritis Treatment as a Case Study'
+  summary_en: CHDSC uses character features and community detection to identify central herbs in a network built from the literature.
+paper-pmid-31872676:
+  name_en: '[Textual research of "Huangbo" in classical prescriptions]'
+  summary_en: The paper follows the changing names, botanical origins and processing descriptions of Huangbo through historical sources.
+paper-pmid-35002950:
+  name_en: 'Syndrome Differentiation and Treatment Regularity in Traditional Chinese Medicine for Type 2 Diabetes: A Text Mining Analysis'
+  summary_en: Trial publications from three Chinese databases form the corpus for frequency analysis, clustering, association rules and topic modelling.
+paper-pmid-34738412:
+  name_en: '[Textual research on classical prescriptions in Mongolian medicine]'
+  summary_en: The authors organize Mongolian medical formula literature by historical period and trace links to representative works.
+paper-pmid-39701777:
+  name_en: '[Textual research on ancient geo-authentic producing areas of Chaenomeles speciosa based on literature and historical records from materia medica and local chronicles]'
+  summary_en: A study of Chaenomeles speciosa compares records of cultivation and production areas across materia medica and local gazetteers.
+paper-pmid-36046891:
+  name_en: '[Textual research on classical famous prescription Dajianzhong Decoction]'
+  summary_en: A comparison of 211 records across 67 books examines names, ingredients and processing descriptions for Dajianzhong Decoction.
+paper-pmid-41686613:
+  name_en: 'Medication patterns and therapeutic strategies in Traditional Chinese Medicine for coronary heart disease: A text mining analysis of clinical literature'
+  summary_en: The authors compile records from VIP, CNKI and Wanfang and analyse prescriptions with counts, association rules and clustering.
+ds-tcmindex-herb3-02:
+  name_en: TCM Index · Herb entries indexed by CYP3A4 and oral antidiabetics
+  summary_en: The report counts 1,461 herb entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
+ds-tcmindex-syn2-01:
+  name_en: TCM Index · Lung patterns and dual qi and yin deficiency
+  summary_en: The report counts 1,446 pattern entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
+ds-tcmindex-syn1-05:
+  name_en: TCM Index · Organ patterns involving the stomach
+  summary_en: The report counts 1,442 pattern entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
+ds-tcmindex-syn1-06:
+  name_en: TCM Index · Heart-related patterns
+  summary_en: The report counts 1,440 pattern entries. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.
+ds-tcmindex-f5-01:
+  name_en: TCM Index · Formulas indexed by heat clearing, blood activation and exterior release
+  summary_en: The report counts 1,437 formulas. Compare the tables with the multilingual descriptions for terminology work. This figure does not count patients.

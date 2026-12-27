@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**3,757 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**3,781 entries** · Updated 2026-12-27 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1470](wiki/Papers.md) · [Surveys 242](wiki/Surveys.md) · [With code 78](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 499](wiki/Datasets_EN.md) · [Versions and access 499](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 1489](wiki/Papers.md) · [Surveys 242](wiki/Surveys.md) · [With code 78](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 504](wiki/Datasets_EN.md) · [Versions and access 504](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 152](wiki/Models.md) · [TCM checkpoints 58](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 619](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 280](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 208](wiki/Topics.md#catalog-topic-2) · [Pulse signals 38](wiki/Topics.md#catalog-topic-3) · [Acupuncture 189](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 208](wiki/Topics.md#catalog-topic-2) · [Pulse signals 38](wiki/Topics.md#catalog-topic-3) · [Acupuncture 194](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
 
 Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in.
 
@@ -43,6 +43,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Align research labels | [7 Chinese and ISO pairs](data/research/2026-12-27-standards-and-data.md#english) | Tongue, pulse, graphs and clinical terms |
 | Choose tongue images | [TCM-Tongue](https://doi.org/10.5061/dryad.1c59zw48r) · [DMT](https://github.com/yjy-97/DMT/blob/main/README.md) | [13 resources, labels and code](data/research/2026-12-27-tongue.md#english) |
 | Choose acupuncture AI data | [CS-A](https://doi.org/10.6084/m9.figshare.c.7030580.v1) · [AcuSim](https://doi.org/10.5061/dryad.zs7h44jkz) | [12 resources and replication checks](data/research/2026-12-27-acupuncture.md#english) |
+| Mine classical texts and formulas | [CHDSC](https://doi.org/10.1155/2020/1862168) · [TCM Index](https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub) | [19 studies and 11 reporting units](data/research/2026-12-27-text-mining.md#english) |
 | Match models to training data | [ChatTCM](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain) · [Baize corpus](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3) | [60 repository revisions and file types](data/research/2026-12-27-model-files.md#english) |
 | Trace patent families | [Pulse recording](https://patents.google.com/patent/CN104224138A/zh) · [Herb selection](https://patents.google.com/patent/CN115171842A/zh) | [17 examples and counting rules](data/research/2026-12-27-patent-families.md#english) |
 | Compare TCM translations | [Terminology and evaluation guide](wiki/Terminology_EN.md) | [376 contrasts](https://doi.org/10.5281/zenodo.21852354) |
@@ -312,17 +313,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1470 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1489 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (145)
 - **RAG / knowledge graphs** (128)
-- **Prescription** (121)
+- **Prescription** (122)
 - **Extraction / PLM** (17)
 - **Evaluation** (131)
 - **Platforms / tools** (21)
-- **Other methods** (279)
-- **Before LLMs** (598)
+- **Other methods** (281)
+- **Before LLMs** (614)
 
 
 </details>
@@ -332,9 +333,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 499 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 504 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (78) · Formula / extract databases (61) · Clinical structured / prescription sets (28) · General Chinese medical data (15) · East Asian traditional medicine (147) · Books / pretraining corpora (27) · Benchmarks (58) · Exam datasets (13) · Instruction / dialogue datasets (24) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (83) · Formula / extract databases (61) · Clinical structured / prescription sets (28) · General Chinese medical data (15) · East Asian traditional medicine (147) · Books / pretraining corpora (27) · Benchmarks (58) · Exam datasets (13) · Instruction / dialogue datasets (24) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
 
 
 </details>

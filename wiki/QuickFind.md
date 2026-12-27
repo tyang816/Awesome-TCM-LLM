@@ -162,7 +162,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（499）
+## 数据版本与访问（504）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -404,13 +404,18 @@
 | 2026 | TCMCPD · 10.5281/zenodo.20929034 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.20929034>) |
 | 2026 | TCMDI · 核对发布页 | [记录](<https://github.com/hellowangqian/TCMDI>) |
 | 2026 | TCMEFO · v2 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.32677743>) |
+| 2026 | TCM Index · 清热、活血、解表方剂 · bc84a3dd · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-f5-0001-qingre-huoxue-jiebiao-formulas-n1437-f68327/tree/bc84a3ddc0eb84f0136567efc1efa9f1c629141d>) |
 | 2026 | TCM Index · 归大肠经的寒性药物 · 9efe81d8 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531/tree/9efe81d806a17123e074c461f74bb8d2d7b13454>) |
 | 2026 | TCM Index · 中药与 CYP2D6、非甾体抗炎药的相关文献 · 0fffcccf · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e/tree/0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3>) |
+| 2026 | TCM Index · 中药与 CYP3A4、口服降糖药 · 488b3981 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e/tree/488b398158b94f08289c38f5047520c3ae4bd1e5>) |
 | 2026 | TCM Index 中医药专题资料导航 · feaf1fc7 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub>) · [版本](<https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub/tree/feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9>) |
 | 2026 | TCM Index · 产后病与脾相关证候 · 28082cbd · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849/tree/28082cbda6d1a93a7d9dbd460f121cb717971c57>) |
 | 2026 | TCM Index · 外感热病与肺相关证候 · 0bbaf36b · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c/tree/0bbaf36b469a949f2f9c411748ebc12453adea90>) |
 | 2026 | TCM Index · 经络病证与药物配对 · 2ae9df98 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f/tree/2ae9df989506b39a700efc2f0fc0494a805f0247>) |
 | 2026 | TCM Index · 虚实夹杂证与肝相关证候 · 8f966f12 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc/tree/8f966f121c64bbcfbd9bf938f00448ed89cc4628>) |
+| 2026 | TCM Index · 脏腑病证与胃相关证候 · 5cccab07 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3/tree/5cccab077c09e8587f46f4aea146775c48d121b9>) |
+| 2026 | TCM Index · 心系病证与心相关证候 · 722ef990 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e/tree/722ef99062308094197c387e23d0b193c3f3734c>) |
+| 2026 | TCM Index · 肺系病证与气阴两虚证 · 149cd76c · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd/tree/149cd76ce6de55546a930e0b4d0308865a93b906>) |
 | 2026 | TCMLens 中医古籍版本目录 · 07d945db · 文件可见 | [记录](<https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions>) · [版本](<https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions/tree/07d945db63095435f80aa1e53098554c7d572c4d>) |
 | 2026 | TCMNER2026 中医医案实体识别 · 项目目录 | [记录](<https://ieee-dataport.org/documents/tcmner2026>) · [出处](<https://doi.org/10.21227/s6sh-nc79>) |
 | 2026 | TCMNP（tcmnetpharma runtime dataset） · a967fb3d · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23681367>) · [版本](<https://huggingface.co/datasets/Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Data/tree/a967fb3de536cd728a9f800eda29d0f88e6a4dcc>) · [另一存档](<https://zenodo.org/records/23974983>) |
