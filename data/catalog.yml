@@ -13161,6 +13161,8 @@ items:
   listed_files: 9
   doi: 10.5281/zenodo.20821998
   concept_doi: 10.5281/zenodo.19326537
+  related_ids:
+  - paper-pmid-42475524
 - id: ds-baize-botanical-images
   name: Baize TCM Botanical Origin Images
   type: dataset
@@ -21942,7 +21944,22 @@ items:
     论坛: https://www.m.chiba-u.jp/class/wakan/tongue2021/
     舌诊设备: https://www.cn.chiba-u.jp/story_230104/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-42835142
+  - paper-pmid-35308037
+  - paper-pmid-38560511
+  - paper-pmid-24808919
+  - paper-pmid-25699260
+  - paper-pmid-22585104
+  - paper-pmid-21095726
+  - paper-pmid-20532648
+  - paper-pmid-20574797
+  - patent-jp2016209313a
+  - patent-jp6593866b2
+  - patent-jp5454791b2
+  - patent-jp5605534b2
+  - patent-jp6783444b2
 - id: person-namiki-takao
   name: 并木隆雄
   type: person
@@ -21958,7 +21975,24 @@ items:
     主页: https://www.m.chiba-u.jp/class/wakan/outline/staff.html
     论坛: https://www.m.chiba-u.jp/class/wakan/tongue2021/
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-42835142
+  - paper-pmid-35308037
+  - paper-pmid-38560511
+  - paper-pmid-35571074
+  - paper-pmid-24808919
+  - paper-pmid-25699260
+  - paper-pmid-22585104
+  - paper-pmid-23122050
+  - paper-pmid-21095726
+  - paper-pmid-20532648
+  - paper-pmid-20574797
+  - paper-pmid-26499965
+  - paper-pmid-34661849
+  - patent-jp6593866b2
+  - patent-jp5454791b2
+  - patent-jp5605534b2
 - id: person-kawanabe-tadaaki
   name: 川锅伊晃
   type: person
@@ -40759,6 +40793,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-38100393
 - id: paper-pmid-41286823
   name: 'Comparing AI chatbot simulation and peer role-play for OSCE preparation: a pilot randomized controlled trial'
   title_zh: 韩医学生用对话机器人练习临床技能考试
@@ -40797,6 +40833,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-38100393
 - id: paper-pmid-41295105
   name: Evaluating Feature-Based Homography Pipelines for Dual-Camera Registration in Acupoint Annotation
   title_zh: 如何对齐红外和可见光图像中的穴位标注
@@ -40915,6 +40953,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-38100393
 - id: paper-pmid-39525633
   name: 'Machine learning model for predicting the cold-heat pattern in Kampo medicine: a multicenter prospective observational study'
   title_zh: 寒热四类预测如何筛选样本
@@ -42269,6 +42309,8 @@ items:
   date: 2025.02.07
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - person-khu-chae-younbyoung
 - id: paper-pmid-39518385
   name: Development of a Short-Form Hwa-Byung Symptom Scale Using Machine Learning Approaches
   title_zh: 机器学习如何帮助缩短韩国火病症状量表
@@ -42323,6 +42365,8 @@ items:
   date: 2023.07.01
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - person-khu-chae-younbyoung
 - id: paper-pmid-36852049
   name: Compound-level identification of sasang constitution type-specific personalized herbal medicine using data science approach
   title_zh: 药材成分信息能否区分四象用药类别？
@@ -45351,10 +45395,30 @@ items:
     EP2188779B1: https://patents.google.com/patent/EP2188779B1/en
     WO2009038376A1: https://patents.google.com/patent/WO2009038376A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2009-03-17'
+  priority_date: '2007-09-21'
+  filing_date: '2007-09-21'
+  original_title: 그래프 기반 접근 방법을 이용한 설진 영역 추출 방법
+  inventors:
+  - 김근호
+  - 이전
+  - 최은지
+  - 유현희
+  - 김종열
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: WO2009038376A1
+    application_number: PCT/KR2008/005543
+    date: '2009-03-26'
+    source: https://patents.google.com/patent/WO2009038376A1/en
+  - publication: EP2188779B1
+    application_number: EP08831511.4A
+    date: '2014-04-23'
+    source: https://patents.google.com/patent/EP2188779B1/en
 - id: pat-jp2004113581a
   name: 结合舌象和自述信息的健康管理装置
   type: patent
@@ -45371,10 +45435,22 @@ items:
     专利: https://patents.google.com/patent/JP2004113581A/ja
     JP4195269B2: https://patents.google.com/patent/JP4195269B2/ja
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - Asahi Kogaku Kogyo Co Ltd
+  publication_date: '2004-04-15'
+  priority_date: '2002-09-27'
+  filing_date: '2002-09-27'
+  original_title: 健康管理装置
+  inventors:
+  - 硲 孝之
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: JP4195269B2
+    application_number: JP2002282838A
+    date: '2008-12-10'
+    source: https://patents.google.com/patent/JP4195269B2/ja
 - id: pat-us20080139966a1
   name: 香港理工大学的舌色与纹理贝叶斯分类方法
   type: patent
@@ -45409,11 +45485,26 @@ items:
   - tongue
   links:
     专利: https://patents.google.com/patent/KR102022163B1/ko
+    KR20190043776A: https://patents.google.com/patent/KR20190043776A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2019-09-17'
+  priority_date: '2017-10-19'
+  filing_date: '2017-10-19'
+  original_title: 깊이 정보를 이용한 혀 영상 촬영장치 및 방법
+  inventors:
+  - 최우수
+  - 장준수
+  - 김근호
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR20190043776A
+    application_number: KR1020170135744A
+    date: '2019-04-29'
+    source: https://patents.google.com/patent/KR20190043776A/ko
 - id: pat-kr101341065b1
   name: 可见光、紫外和红外舌图处理
   type: patent
@@ -45430,10 +45521,28 @@ items:
     专利: https://patents.google.com/patent/KR101341065B1/ko
     KR20130083613A: https://patents.google.com/patent/KR20130083613A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 尚志大学产学合作团
+  publication_date: '2013-12-11'
+  priority_date: '2012-01-13'
+  filing_date: '2012-01-13'
+  original_title: 3파장 영상을 이용한 설진 영상 처리 방법
+  inventors:
+  - 이우범
+  - 남동현
+  - 이상석
+  - 최창열
+  - 김지혜
+  - 장명수
+  - 노재혁
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR20130083613A
+    application_number: KR1020120004316A
+    date: '2013-07-23'
+    source: https://patents.google.com/patent/KR20130083613A/ko
 - id: pat-kr101726505b1
   name: 结合深度和彩色图像界定舌面范围
   type: patent
@@ -45448,11 +45557,30 @@ items:
   - tongue
   links:
     专利: https://patents.google.com/patent/KR101726505B1/ko
+    KR20170019200A: https://patents.google.com/patent/KR20170019200A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2017-04-12'
+  priority_date: '2015-08-11'
+  filing_date: '2015-08-11'
+  original_title: 설 촬영 장치 및 설 영상의 프로세싱 방법
+  inventors:
+  - 정창진
+  - 김근호
+  - 전영주
+  - 장준수
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR20170019200A
+    application_number: KR1020150113302A
+    date: '2017-02-21'
+    source: https://patents.google.com/patent/KR20170019200A/ko
+  related_ids:
+  - person-kiom-0851
+  - person-kiom-1237
 - id: pat-kr100874186b1
   name: 面向自主拍摄的舌象采集装置
   type: patent
@@ -45467,11 +45595,31 @@ items:
   - tongue
   links:
     专利: https://patents.google.com/patent/KR100874186B1/ko
+    KR20080087965A: https://patents.google.com/patent/KR20080087965A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2008-12-15'
+  priority_date: '2007-03-28'
+  filing_date: '2007-03-28'
+  original_title: 피검사자의 설진 영상을 스스로 촬영할 수 있는 방법 및 그장치
+  inventors:
+  - 박경모
+  - 이영명
+  - 이인현
+  - 이정찬
+  - 김지은
+  - 김제균
+  - 어윤혜
+  - 김기왕
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR20080087965A
+    application_number: KR1020070030197A
+    date: '2008-10-02'
+    source: https://patents.google.com/patent/KR20080087965A/ko
 - id: pat-kr101559253b1
   name: 按舌根亮度调节舌象采集
   type: patent
@@ -45487,10 +45635,22 @@ items:
   links:
     专利: https://patents.google.com/patent/KR101559253B1/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2015-10-14'
+  priority_date: '2014-08-07'
+  filing_date: '2014-08-07'
+  original_title: 조명을 이용한 설 촬영 장치 및 방법
+  inventors:
+  - 전영주
+  - 정창진
+  - 김근호
+  family_checked_at: '2026-12-27'
+  related_ids:
+  - person-kiom-0851
+  - person-kiom-1237
 - id: pat-kr100971541b1
   name: 使用反射镜和扩散板的舌象成像装置
   type: patent
@@ -45527,6 +45687,8 @@ items:
   - 유현희
   - 이전
   - 김종열
+  related_ids:
+  - person-kiom-0851
 - id: pat-kr102788264b1
   name: 根据不同压力下的图像判断舌苔状态
   type: patent
@@ -45541,11 +45703,29 @@ items:
   - tongue
   links:
     专利: https://patents.google.com/patent/KR102788264B1/ko
+    KR20240080931A: https://patents.google.com/patent/KR20240080931A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2025-03-31'
+  priority_date: '2022-11-30'
+  filing_date: '2022-11-30'
+  original_title: 혀 표면을 가압하며 촬영한 영상으로부터 설태의 상태를 분석하는 장치 및 방법
+  inventors:
+  - 정창진
+  - 전영주
+  - 이상훈
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR20240080931A
+    application_number: KR1020220164732A
+    date: '2024-06-07'
+    source: https://patents.google.com/patent/KR20240080931A/ko
+  related_ids:
+  - person-kiom-0851
+  - person-kiom-1237
 - id: pat-kr20090055172a
   name: 通过亮度和饱和度校正区分厚苔与薄苔
   type: patent
@@ -45563,10 +45743,26 @@ items:
     专利: https://patents.google.com/patent/KR20090055172A/ko
     KR100926769B1: https://patents.google.com/patent/KR100926769B1/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2009-06-02'
+  priority_date: '2007-11-28'
+  filing_date: '2007-11-28'
+  original_title: 혀 영상을 이용한 후태 박태 판별 방법
+  inventors:
+  - 김근호
+  - 최은지
+  - 이혜정
+  - 이시우
+  - 김종열
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: KR100926769B1
+    application_number: KR1020070121952A
+    date: '2009-11-16'
+    source: https://patents.google.com/patent/KR100926769B1/ko
 - id: pat-us20240374154a1
   name: 加压过程中的桡动脉脉波测量
   type: patent
@@ -46079,6 +46275,10 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Link to public academic information with an original summary. No recruitment or reuse rights inferred.
+  related_ids:
+  - paper-pmid-40151433
+  - paper-pmid-27682223
+  - paper-pmid-27890870
 - id: hf-tcm-rm-qwen3-8b
   name: TCM-RM-Qwen3-8B 中医临床推理评分模型
   type: model_hf
@@ -47009,6 +47209,8 @@ items:
   date: 2026.07.20
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - person-keio-yoshino-tetsuhiro
 - id: paper-pmid-38100393
   name: GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors
   title_zh: GPT-4 在韩国韩医师资格考试中的表现
@@ -47046,6 +47248,11 @@ items:
   date: 2023.12.15
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-20647520
+  - paper-pmid-40896350
+  - paper-pmid-41286823
+  - paper-pmid-43126290
 - id: paper-pmid-35598353
   name: 'A prediction model of qi stagnation: A prospective observational study referring to two existing models'
   title_zh: 怎样构建气滞预测模型的参照标签
@@ -47186,6 +47393,8 @@ items:
   date: 2022.05.13
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-20532648
 - id: paper-pmid-34661849
   name: Formula features and Kampo deficiency–excess categories in a cheminformatics study
   title_zh: 汉方虚实分类与方剂特征的相关性分析
@@ -47219,6 +47428,9 @@ items:
   pages: 306-313
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - person-namiki-takao
+  - paper-pmid-26499965
 - id: paper-pmid-26499965
   name: Informatics framework of traditional Sino-Japanese medicine (Kampo) unveiled by factor analysis
   title_zh: 用因子分析梳理汉方处方与证候关系
@@ -47260,6 +47472,9 @@ items:
   date: 2016.01.01
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - person-namiki-takao
+  - paper-pmid-34661849
 - id: paper-pmid-43240287
   name: 'TCM-IntelliGraph: An end-to-end LLM-agent framework for interpretable network pharmacology'
   title_zh: TCM-IntelliGraph 如何追踪大模型回答中的数据库依据
@@ -48109,7 +48324,7 @@ items:
   - imaging
   links:
     专利: https://patents.google.com/patent/KR101809819B1/ko
-    KR20170099066A: https://patents.google.com/patent/KR20170099066A/en
+    KR20170099066A: https://patents.google.com/patent/KR20170099066A/ko
   status: published
   verified_at: '2026-12-27'
   license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
@@ -48122,7 +48337,7 @@ items:
   - publication: KR20170099066A
     application_number: KR1020160020966A
     date: '2017-08-31'
-    source: https://patents.google.com/patent/KR20170099066A/en
+    source: https://patents.google.com/patent/KR20170099066A/ko
   inventors:
   - 정종율
   - 이진수
@@ -48163,8 +48378,15 @@ items:
   links:
     专利: https://patents.google.com/patent/KR820001334B1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  publication_date: '1982-07-28'
+  priority_date: '1981-01-15'
+  filing_date: '1981-01-15'
+  original_title: 침구치료를 위한 맥진 기록 영상장치
+  inventors:
+  - 백희수
+  family_checked_at: '2026-12-27'
 - id: pat-cn118942638a
   name: 融合舌照与诊断文字的多模态舌诊模型
   type: patent
@@ -48200,8 +48422,15 @@ items:
   links:
     专利: https://patents.google.com/patent/KR102765622B1/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  publication_date: '2025-02-12'
+  priority_date: '2024-05-28'
+  filing_date: '2024-05-28'
+  original_title: 맥진 센서를 포함하는 웨어러블 장치
+  inventors:
+  - 전상현
+  family_checked_at: '2026-12-27'
 - id: hf-xenon-biancang-reasoner
   name: 扁仓推理版 7B（XenonAesir 发布）
   type: model_hf
@@ -48919,10 +49148,20 @@ items:
   links:
     专利: https://patents.google.com/patent/JP2015226154A/ja
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
   orgs:
   - 日立
+  publication_date: '2015-12-14'
+  priority_date: '2014-05-27'
+  filing_date: '2014-05-27'
+  original_title: 舌画像撮影装置、方法及びプログラム
+  inventors:
+  - 公一 曽我
+  - 谷崎 正明
+  - 洋美 別府
+  - 甲斐 隆嗣
+  family_checked_at: '2026-12-27'
 - id: pat-jp2009028058a
   name: 汉方舌诊的图像特征提取与对照
   type: patent
@@ -48939,10 +49178,17 @@ items:
   links:
     专利: https://patents.google.com/patent/JP2009028058A/ja
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
   orgs:
   - Saieco
+  publication_date: '2009-02-12'
+  priority_date: '2007-07-24'
+  filing_date: '2007-07-24'
+  original_title: 舌診システム、舌診装置、舌診方法、舌診プログラム
+  inventors:
+  - 高典 乾
+  family_checked_at: '2026-12-27'
 - id: pat-jp6450085b2
   name: 用日语拟声拟态词检索舌色记录
   type: patent
@@ -48958,12 +49204,25 @@ items:
   - nlp
   links:
     专利: https://patents.google.com/patent/JP6450085B2/en
-    JP2015202208A: https://patents.google.com/patent/JP2015202208A/en
+    JP2015202208A: https://patents.google.com/patent/JP2015202208A/ja
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
   orgs:
   - Femto Deployments Inc
+  publication_date: '2019-01-09'
+  priority_date: '2014-04-14'
+  filing_date: '2014-04-14'
+  original_title: 健康状態検査装置
+  inventors:
+  - 渡部 明
+  - 奥野 雅史
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: JP2015202208A
+    application_number: JP2014083088A
+    date: '2015-11-16'
+    source: https://patents.google.com/patent/JP2015202208A/ja
 - id: pat-us9445732b2
   name: 中医脉搏传感器的定位与信号干扰
   type: patent
@@ -49000,10 +49259,18 @@ items:
   links:
     专利: https://patents.google.com/patent/KR20170143047A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
   orgs:
   - 주식회사 파트너스앤코
+  publication_date: '2017-12-29'
+  priority_date: '2016-06-17'
+  filing_date: '2016-06-17'
+  original_title: 한방건강증진 서비스를 위한 진단설문 평가 방법
+  inventors:
+  - 천세철
+  - 최원정
+  family_checked_at: '2026-12-27'
 - id: pat-kr20250153619a
   name: 按韩医诊查流程排序候选项并记录反馈
   type: patent
@@ -49021,8 +49288,20 @@ items:
     专利: https://patents.google.com/patent/KR20250153619A/ko
     US20250325227A1: https://patents.google.com/patent/US20250325227A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
+  publication_date: '2025-10-27'
+  priority_date: '2024-04-18'
+  filing_date: '2024-04-18'
+  original_title: 한방 진단 프로토콜에 기반한 진단 및 처방 장치 및 방법
+  inventors:
+  - 노의준
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: US20250325227A1
+    application_number: US18/912,815
+    date: '2025-10-23'
+    source: https://patents.google.com/patent/US20250325227A1/en
 - id: pat-kr20200022110a
   name: 韩医临床数据采集与深度学习分析系统
   type: patent
@@ -49039,8 +49318,20 @@ items:
   links:
     专利: https://patents.google.com/patent/KR20200022110A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
+  publication_date: '2020-03-03'
+  priority_date: '2018-08-22'
+  filing_date: '2018-08-22'
+  original_title: 한의학 임상데이터 수집 및 딥러닝 기반 데이터 분석 시스템
+  inventors:
+  - 최서형
+  - 최종원
+  - 서원균
+  - 박한수
+  - 권익진
+  - 정현규
+  family_checked_at: '2026-12-27'
 - id: pat-kr101265849b1
   name: 用网格辅助舌照拍摄姿态校正
   type: patent
@@ -49057,10 +49348,22 @@ items:
   links:
     专利: https://patents.google.com/patent/KR101265849B1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  publication_date: '2013-05-20'
+  priority_date: '2012-07-05'
+  filing_date: '2012-07-05'
+  original_title: 혀 영상 촬영 장치 및 방법
+  inventors:
+  - 김근호
+  - 정창진
+  - 김종열
+  - 이시우
+  family_checked_at: '2026-12-27'
+  related_ids:
+  - person-kiom-1237
 - id: person-fan-jing-must
   name: 范竞
   type: person
@@ -49616,6 +49919,8 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  related_ids:
+  - paper-tm-mc-2024
 - id: person-kiom-1918
   name: 김대혁
   type: person
@@ -49648,6 +49953,13 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  related_ids:
+  - paper-pmid-19162934
+  - pat-kr100971541b1
+  - pat-kr101559253b1
+  - pat-kr101726505b1
+  - pat-kr102788264b1
+  - patent-kr101020001b1
 - id: person-kiom-10245
   name: 안은경
   type: person
@@ -49765,6 +50077,10 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  related_ids:
+  - paper-pmid-20647520
+  - paper-tm-mc-2015
+  - paper-tm-mc-2024
 - id: person-kiom-0409
   name: 김철
   type: person
@@ -49781,6 +50097,8 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  related_ids:
+  - paper-pmid-20647520
 - id: person-kiom-1237
   name: 정창진
   type: person
@@ -49797,6 +50115,11 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  related_ids:
+  - pat-kr101265849b1
+  - pat-kr101559253b1
+  - pat-kr101726505b1
+  - pat-kr102788264b1
 - id: person-chiba-yoshiro-hirasaki
   name: 平崎能郎
   type: person
@@ -49814,6 +50137,9 @@ items:
   status: published
   verified_at: '2026-12-27'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
+  related_ids:
+  - paper-pmid-35308037
+  - paper-pmid-24808919
 - id: person-chiba-eriko-saito
   name: 齋藤江里子
   type: person
@@ -50103,6 +50429,10 @@ items:
   date: 2010.07.20
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - person-kiom-0409
+  - person-kiom-0698
+  - paper-pmid-38100393
 - id: paper-pmid-36142090
   name: Machine Learning Applications for the Development of a Questionnaire to Identify Sasang Constitution Typology
   title_zh: 四象体质问卷怎样筛选和归类题目？
@@ -53100,13 +53430,18 @@ items:
   links:
     专利: https://patents.google.com/patent/JP2015016268A/ja
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: JP2013147147A
   patent_family_id: '52437883'
   date: 2015.01.29
   priority_date: '2013-07-15'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
+  publication_date: '2015-01-29'
+  filing_date: '2013-07-15'
+  original_title: 東洋医学における脈診の測定分析方法と測定分析システム及び簡易で携帯できる人工智能脈診測定分析装置
+  inventors:
+  - 忠浩 崔
 - id: pat-jp2025068199a
   name: 沿血管走向定位的脉压测量设备
   type: patent
@@ -53119,20 +53454,50 @@ items:
   - pulse
   links:
     专利: https://patents.google.com/patent/JP2025068199A/ja
-    CN117982111A: https://patents.google.com/patent/CN117982111A/en
-    JP7664460B1: https://patents.google.com/patent/JP7664460B1/en
-    TWI863818B: https://patents.google.com/patent/TWI863818B/en
+    CN117982111A: https://patents.google.com/patent/CN117982111A/zh
+    JP7664460B1: https://patents.google.com/patent/JP7664460B1/ja
+    TWI863818B: https://patents.google.com/patent/TWI863818B/zh
     US20250107721A1: https://patents.google.com/patent/US20250107721A1/en
+    JP7741343B2: https://patents.google.com/patent/JP7741343B2/ja
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: JP2024091125A
   patent_family_id: '90900374'
   date: 2025.04.25
   priority_date: '2023-10-02'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - Guangzhou Lijing Innovation Tech Co Ltd
+  publication_date: '2025-04-25'
+  filing_date: '2024-06-05'
+  original_title: 脈圧測定装置
+  inventors:
+  - 志儒 林
+  - 士傑 顏
+  - 怡緯 劉
+  - 維瀚 呉
+  family_members:
+  - publication: CN117982111A
+    application_number: CN202410142705.0A
+    date: '2024-05-07'
+    source: https://patents.google.com/patent/CN117982111A/zh
+  - publication: TWI863818B
+    application_number: TW113103901A
+    date: '2024-11-21'
+    source: https://patents.google.com/patent/TWI863818B/zh
+  - publication: US20250107721A1
+    application_number: US18/621,060
+    date: '2025-04-03'
+    source: https://patents.google.com/patent/US20250107721A1/en
+  - publication: JP7664460B1
+    application_number: JP2024091125A
+    date: '2025-04-17'
+    source: https://patents.google.com/patent/JP7664460B1/ja
+  - publication: JP7741343B2
+    application_number: JP2025046055A
+    date: '2025-09-17'
+    source: https://patents.google.com/patent/JP7741343B2/ja
 - id: pat-kr101033295b1
   name: 用压电传感器阵列记录脉搏的系统
   type: patent
@@ -53145,16 +53510,27 @@ items:
   - pulse
   links:
     专利: https://patents.google.com/patent/KR101033295B1/ko
+    KR20110037512A: https://patents.google.com/patent/KR20110037512A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020090094990A
   patent_family_id: '44044976'
   date: 2011.05.09
   priority_date: '2009-10-07'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - 광주과학기술원
+  publication_date: '2011-05-09'
+  filing_date: '2009-10-07'
+  original_title: 맥진 시스템 및 방법
+  inventors:
+  - 양성
+  family_members:
+  - publication: KR20110037512A
+    application_number: KR1020090094990A
+    date: '2011-04-13'
+    source: https://patents.google.com/patent/KR20110037512A/ko
 - id: pat-kr102794450b1
   name: 结合声音、颜色与脉搏信息的韩医分析系统
   type: patent
@@ -53167,14 +53543,25 @@ items:
   - multimodal
   links:
     专利: https://patents.google.com/patent/KR102794450B1/ko
+    KR20250075539A: https://patents.google.com/patent/KR20250075539A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020230162035A
   patent_family_id: '95478074'
   date: 2025.04.09
   priority_date: '2023-11-21'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
+  publication_date: '2025-04-09'
+  filing_date: '2023-11-21'
+  original_title: 한방 진단 시스템 및 그 방법
+  inventors:
+  - 이상석
+  family_members:
+  - publication: KR20250075539A
+    application_number: KR1020250044873A
+    date: '2025-05-28'
+    source: https://patents.google.com/patent/KR20250075539A/ko
 - id: pat-kr20140058806a
   name: 结合症状问卷与辨证问题的韩医系统
   type: patent
@@ -53188,15 +53575,23 @@ items:
   links:
     专利: https://patents.google.com/patent/KR20140058806A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020120125023A
   patent_family_id: '50888881'
   date: 2014.05.15
   priority_date: '2012-11-06'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - 한국 한의학 연구원
+  publication_date: '2014-05-15'
+  filing_date: '2012-11-06'
+  original_title: 변증 진단 시스템 및 방법
+  inventors:
+  - 진희정
+  - 이재철
+  - 동상옥
+  - 이시우
 - id: pat-kr20190001382a
   name: 用于脉诊标准化研究的模拟脉搏系统
   type: patent
@@ -53210,17 +53605,28 @@ items:
   - evaluation
   links:
     专利: https://patents.google.com/patent/KR20190001382A/ko
-    KR101938482B1: https://patents.google.com/patent/KR101938482B1/en
+    KR101938482B1: https://patents.google.com/patent/KR101938482B1/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020170081291A
   patent_family_id: '65017792'
   date: 2019.01.04
   priority_date: '2017-06-27'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - 대구한의대학교산학협력단
+  publication_date: '2019-01-04'
+  filing_date: '2017-06-27'
+  original_title: 인 비트로 맥 재현 시스템
+  inventors:
+  - 송지청
+  - 김희영
+  family_members:
+  - publication: KR101938482B1
+    application_number: KR1020170081291A
+    date: '2019-01-14'
+    source: https://patents.google.com/patent/KR101938482B1/ko
 - id: pat-kr20190129342a
   name: 人工智能辅助腕部脉搏测量
   type: patent
@@ -53235,15 +53641,21 @@ items:
   links:
     专利: https://patents.google.com/patent/KR20190129342A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020180053824A
   patent_family_id: '68729028'
   date: 2019.11.20
   priority_date: '2018-05-10'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - (주)에이치피케이
+  publication_date: '2019-11-20'
+  filing_date: '2018-05-10'
+  original_title: 인공지능 기반 맥진측정장치 및 상기 장치에서의 맥진측정방법
+  inventors:
+  - 조창현
+  - 임창하
 - id: pat-kr20200022106a
   name: 结合知识推理和深度学习的韩医信息系统
   type: patent
@@ -53258,15 +53670,25 @@ items:
   links:
     专利: https://patents.google.com/patent/KR20200022106A/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020180097820A
   patent_family_id: '69938227'
   date: 2020.03.03
   priority_date: '2018-08-22'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - 주식회사 위담바이오
+  publication_date: '2020-03-03'
+  filing_date: '2018-08-22'
+  original_title: 한방 진단 처방 서비스 시스템 및 방법
+  inventors:
+  - 최서형
+  - 최종원
+  - 서원균
+  - 박한수
+  - 권익진
+  - 정현규
 - id: pat-kr20230099938a
   name: 从临床资料中学习辨证分组
   type: patent
@@ -53280,17 +53702,28 @@ items:
   - machine-learning
   links:
     专利: https://patents.google.com/patent/KR20230099938A/ko
-    KR102766044B1: https://patents.google.com/patent/KR102766044B1/en
+    KR102766044B1: https://patents.google.com/patent/KR102766044B1/ko
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: KR1020210189390A
   patent_family_id: '87159231'
   date: 2023.07.05
   priority_date: '2021-12-28'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - 경희대학교 산학협력단
+  publication_date: '2023-07-05'
+  filing_date: '2021-12-28'
+  original_title: 변증 진단 방법 및 그 시스템
+  inventors:
+  - 이재동
+  - 이현훈
+  family_members:
+  - publication: KR102766044B1
+    application_number: KR1020210189390A
+    date: '2025-02-10'
+    source: https://patents.google.com/patent/KR102766044B1/ko
 - id: pat-us20170258336a1
   name: 脉搏波形与症状信息的联合分析
   type: patent
@@ -56195,9 +56628,10 @@ items:
   related_ids:
   - ds-tm-mc
   - paper-tm-mc-2024
+  - person-kiom-0698
   license_note: Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
 - id: paper-tm-mc-2024
   type: resource
   name: 'TM-MC 2.0: an enhanced chemical database of medicinal materials in Northeast Asian traditional medicine'
@@ -56231,6 +56665,8 @@ items:
   - ds-tm-mc
   - paper-tm-mc-2015
   - person-kiom-10069
+  - person-kiom-0698
+  - person-kiom-10117
   license_note: Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.
   status: published
   verified_at: '2026-12-27'
@@ -56533,6 +56969,10 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  original_title: 기계학습 기반의 경혈 위치 인식 시스템 및 그 방법
+  inventors:
+  - 이병일
+  - 이명기
 - id: patent-us20240173207a1
   name: 根据人体关节点显示经穴位置
   type: patent
@@ -57333,6 +57773,14 @@ items:
     source: https://patents.google.com/patent/JP2017148386A/ja
   orgs:
   - Dai Nippon Printing Co Ltd
+  inventors:
+  - 龍 李
+  - 直樹 下袴田
+  - 勝浩 梅海
+  - 仁郎 太田
+  - 公香 新納
+  - 保明 柿木
+  - 達次 西原
 - id: patent-jp2019180749a
   type: patent
   name: 对像素分组以分离舌面和背景
@@ -57358,6 +57806,9 @@ items:
   orgs:
   - Fujitsu Ltd
   - Kitasato University
+  inventors:
+  - Xiaoyu Mi
+  - Tadaaki Kawanabe
 - id: patent-jp5385948b2
   type: patent
   name: 按寒热虚实筛选舌象参考图
@@ -57386,6 +57837,9 @@ items:
     application_number: JP2011153433A
     date: '2013-01-31'
     source: https://patents.google.com/patent/JP2013017660A/ja
+  inventors:
+  - 耕一 平田
+  - 健悟 吉井
 - id: patent-jp6593866b2
   type: patent
   name: 同步测量舌面颜色与三维形状
@@ -57416,6 +57870,13 @@ items:
     source: https://patents.google.com/patent/JP2016221212A/ja
   orgs:
   - Chiba University
+  inventors:
+  - 俊哉 中口
+  - 剛 王子
+  - 隆雄 並木
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
 - id: patent-jp7104913b2
   type: patent
   name: 分别对齐嘴部与伸出的舌头
@@ -57447,6 +57908,12 @@ items:
   orgs:
   - Kumamoto University
   - Yamaguchi University
+  inventors:
+  - 義彦 浜本
+  - 宏是 荻原
+  - 徳男 飯塚
+  - 悠介 藤田
+  - 功市郎 宇宿
 - id: patent-jp2016209313a
   type: patent
   name: 让舌照实时画面对齐屏幕轮廓
@@ -57472,6 +57939,14 @@ items:
   orgs:
   - Kao Corp
   - Chiba University
+  inventors:
+  - 俊希 市橋
+  - 祥 菊池
+  - 智 内藤
+  - 修平 飯野
+  - 俊哉 中口
+  related_ids:
+  - person-nakaguchi-toshiya
 - id: patent-jp6650205b2
   type: patent
   name: 稳定舌头位置的拍摄支架
@@ -57502,6 +57977,10 @@ items:
     source: https://patents.google.com/patent/JP2016185281A/ja
   orgs:
   - Kao Corp
+  inventors:
+  - 俊希 市橋
+  - 祥 菊池
+  - 智 内藤
 - id: patent-jp2005137680a
   type: patent
   name: 从照片中测量舌色的色度坐标
@@ -57526,6 +58005,8 @@ items:
   license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
   orgs:
   - Konica Minolta Inc
+  inventors:
+  - 伸也 松田
 - id: patent-jp2016018224a
   type: patent
   name: 结合东洋医学资料的移动健康信息服务
@@ -57550,6 +58031,9 @@ items:
   license_note: Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.
   orgs:
   - Cyberwaon LLC
+  inventors:
+  - 渡部 明
+  - 奥野 雅史
 - id: patent-kr101028999b1
   type: patent
   name: 依次切换三种波长的舌象拍摄装置
@@ -66036,6 +66520,7 @@ items:
   - paper-pmid-37442993
   - paper-pmid-39525633
   - paper-pmid-27619018
+  - paper-pmid-42366780
 - id: person-khu-chae-younbyoung
   status: published
   summary_zh: 庆熙大学韩医学院教授，研究经穴学。团队从古籍、医案和临床试验中提取穴位组合，比较不同资料呈现的规律。
@@ -66073,6 +66558,8 @@ items:
   - paper-pmid-43177947
   - paper-pmid-40988766
   - paper-pmid-41070078
+  - paper-pmid-37443508
+  - paper-pmid-40004602
 - id: person-pnu-baek-jin-ung
   status: published
   summary_zh: 釜山大学 2015 年报道了백진웅 教授团队对《东医宝鉴》的检索研究。可沿署名查找词语筛选、药材共现和现代文献对照工作。当前职务待核。
@@ -75377,6 +75864,13 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - paper-pmid-35308037
+  - paper-pmid-24808919
+  - paper-pmid-38560511
+  - paper-pmid-25699260
 - id: paper-pmid-40151433
   name: Current Status of Licensing and Education of Acupuncture and Moxibustion for Physicians and Acupuncturists/Moxibustionists in Japan
   title_zh: 日本医生如何接受针灸培训
@@ -75414,6 +75908,9 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-takayama-shin
+  - paper-pmid-27890870
 - id: paper-pmid-35308037
   name: Combination Image Analysis of Tongue Color and Sublingual Vein Improves the Diagnostic Accuracy of Oketsu (Blood Stasis) in Kampo Medicine
   title_zh: 舌色与舌下静脉怎样共同参与瘀血判读
@@ -75451,6 +75948,15 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - person-chiba-yoshiro-hirasaki
+  - paper-pmid-42835142
+  - paper-pmid-24808919
+  - paper-pmid-22585104
+  - paper-pmid-25699260
+  - paper-pmid-38560511
 - id: paper-pmid-38560511
   name: Effects of Sitting and Supine Positions on Tongue Color as Measured by Tongue Image Analyzing System and Its Relation to Biometric Information
   title_zh: 坐姿与仰卧时拍出的舌色是否一致
@@ -75487,6 +75993,15 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - paper-pmid-42835142
+  - paper-pmid-24808919
+  - paper-pmid-22585104
+  - paper-pmid-35308037
+  - paper-pmid-25699260
+  - paper-pmid-35571074
 - id: paper-pmid-35571074
   name: 'Kampo Formula-Pattern Models: The Development of 13 New Clinically Useful Standard Abdominal Pattern Models in the Fukushin Simulator'
   title_zh: 用十三种腹诊教具演示汉方方证
@@ -75528,6 +76043,9 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - paper-pmid-38560511
 - id: paper-pmid-24808919
   name: Study of factors involved in tongue color diagnosis by kampo medical practitioners using the farnsworth-munsell 100 hue test and tongue color images
   title_zh: 汉方医师的经验与舌色判断有何关系
@@ -75565,6 +76083,16 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - person-chiba-yoshiro-hirasaki
+  - paper-pmid-42835142
+  - paper-pmid-35308037
+  - paper-pmid-38560511
+  - paper-pmid-20532648
+  - paper-pmid-20574797
+  - paper-pmid-22585104
 - id: paper-pmid-27682223
   name: Questionnaire-Based Development of an Educational Program of Traditional Japanese Kampo Medicine
   title_zh: 如何用问卷设计医学院汉方课程
@@ -75614,6 +76142,10 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-takayama-shin
+  - paper-pmid-27890870
+  - paper-pmid-30409153
 - id: paper-pmid-27890870
   name: 'Improving the Quality of Postgraduate Education in Traditional Japanese Kampo Medicine for Junior Residents: An Exploratory Survey Conducted in Five Institutions in the Tohoku Area'
   title_zh: 毕业后汉方教学需要补什么
@@ -75664,6 +76196,10 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-takayama-shin
+  - paper-pmid-40151433
+  - paper-pmid-27682223
 - id: paper-pmid-25699260
   name: Proposal for a new noncontact method for measuring tongue moisture to assist in tongue diagnosis and development of the tongue image analyzing system, which can separately record the gloss components of the tongue
   title_zh: 用反光测量舌面湿润程度
@@ -75703,6 +76239,12 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - paper-pmid-42835142
+  - paper-pmid-35308037
+  - paper-pmid-38560511
 - id: paper-pmid-22585104
   name: Temporal changes in tongue color as criterion for tongue diagnosis in Kampo medicine
   title_zh: 伸舌三十秒内颜色如何变化
@@ -75740,6 +76282,14 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - paper-pmid-35308037
+  - paper-pmid-38560511
+  - paper-pmid-24808919
+  - paper-pmid-20532648
+  - paper-pmid-20574797
 - id: paper-pmid-23122050
   name: Current status of Kampo medicine curricula in all Japanese medical schools
   title_zh: 日本医学院的汉方课程怎样安排
@@ -75775,6 +76325,12 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - paper-pmid-39994682
+  - paper-pmid-34134610
+  - paper-pmid-30409153
+  - paper-pmid-27738440
 - id: paper-pmid-21095726
   name: Early detection of disease-oriented state from hyperspectral tongue images with principal component analysis and vector rotation
   title_zh: 用高光谱舌像寻找与症状相关的颜色特征
@@ -75810,6 +76366,10 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - paper-pmid-20532648
 - id: paper-pmid-20532648
   name: Regional image analysis of the tongue color spectrum
   title_zh: 如何从舌面分区提取颜色光谱
@@ -75845,6 +76405,14 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - paper-pmid-24808919
+  - paper-pmid-22585104
+  - paper-pmid-21095726
+  - paper-pmid-20574797
+  - paper-pmid-35569769
 - id: paper-pmid-20574797
   name: Principal component vector rotation of the tongue color spectrum to predict "Mibyou" (disease-oriented state)
   title_zh: 用舌色光谱的主成分研究未病概念
@@ -75881,6 +76449,12 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+  - paper-pmid-24808919
+  - paper-pmid-22585104
+  - paper-pmid-20532648
 - id: paper-pmid-33342765
   name: 'Telemedicine and the Use of Korean Medicine for Patients With COVID-19 in South Korea: Observational Study'
   title_zh: 韩国疫情期间的韩医远程服务如何运作
@@ -76030,6 +76604,10 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-37242461
+  - paper-pmid-35370270
+  - ds-herbpairiam
 - id: paper-pmid-37242461
   name: 'Identifying Crude Drugs in Kampo Medicines Associated with Drug-Induced Liver Injury Using the Japanese Adverse Drug Event Report Database: A Comprehensive Survey'
   title_zh: 如何从汉方不良事件报告追查与肝损伤有关的药材
@@ -76064,6 +76642,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42475524
 - id: paper-pmid-38165850
   name: Analysis of clinical factors associated with Kampo formula-induced pseudoaldosteronism based on self-reported information from the Japanese Adverse Drug Event Report database
   title_zh: 哪些因素与汉方相关假性醛固酮增多症报告有关
@@ -76103,6 +76683,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-32999167
 - id: paper-pmid-35370270
   name: Analysis of Drug-Induced Liver Injury from Bofutsushosan Administration Using Japanese Adverse Drug Event Report (JADER) Database
   title_zh: 日本自发报告中的防风通圣散与肝损伤
@@ -76138,6 +76720,9 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42475524
+  - paper-pmid-32999167
 - id: paper-pmid-32999167
   name: 'Risk Factors for Pseudoaldosteronism with Yokukansan Use: Analysis Using the Japanese Adverse Drug Report (JADER) Database'
   title_zh: 日本报告库中的抑肝散与假性醛固酮增多症
@@ -76173,6 +76758,9 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-38165850
+  - paper-pmid-35370270
 - id: paper-pmid-19162934
   name: Variations in non-invasive radial artery pulse waveform at different measuring positions
   title_zh: 桡动脉测量位置怎样影响脉搏波
@@ -76205,6 +76793,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-kiom-0851
 - id: paper-pmid-42448042
   name: Feature Selection and Intelligent Classification of Dietary Nature Based on Tibetan Medicine Pharmacological Theory and Nutritional Components
   title_zh: 用营养特征分类藏医饮食寒热属性
@@ -76388,6 +76978,11 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-23122050
+  - paper-pmid-30409153
+  - paper-pmid-36420545
+  - paper-pmid-34134610
 - id: paper-pmid-34134610
   name: 'Development of Kampo（traditional Japanese medicine）e-learning program: evaluation of the flipped classroom for medical students'
   title_zh: 如何把汉方在线学习用于翻转课堂
@@ -76427,6 +77022,9 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39994682
+  - paper-pmid-23122050
 - id: paper-pmid-36420545
   name: Development of Versatile and Interactive Model Lessons in Kampo Medicine Education
   title_zh: 汉方互动示范课怎样组织病例讨论
@@ -76460,6 +77058,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39994682
 - id: paper-pmid-30409153
   name: 'The actual conditions of traditional Japanese Kampo education in all the pharmacy schools in Japan: a questionnaire survey after the enforcement of the new national 2015 core curriculum'
   title_zh: 日本药学院怎样讲授汉方
@@ -76492,6 +77092,10 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39994682
+  - paper-pmid-27682223
+  - paper-pmid-23122050
 - id: paper-pmid-27738440
   name: Web-Based Evaluation System to Measure Learning Effectiveness in Kampo Medicine
   title_zh: 怎样用在线测验评价汉方基础知识
@@ -76531,6 +77135,8 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-23122050
 - id: paper-korean-sasang-voice-2009
   name: Automatic Voice Classification System Based on Traditional Korean Medicine
   title_zh: 四象体质研究怎样用声音做分类
@@ -76642,3 +77248,154 @@ items:
   access: public-files
   concept_doi: 10.5281/zenodo.21297571
   source_revision: 1.2.0
+- id: patent-jp5454791b2
+  type: patent
+  name: 切换照明拍摄舌面光泽和纹理
+  year: 2014
+  date: 2014.03.26
+  venue: JP5454791B2
+  summary_zh: 配合积分球、漫射光和光泽光源控制拍摄时点，分别记录舌面的反射特征。
+  tags:
+  - patent
+  - tongue
+  links:
+    JP5454791B2: https://patents.google.com/patent/JP5454791B2/ja
+    JP2011239926A: https://patents.google.com/patent/JP2011239926A/ja
+  status: published
+  orgs:
+  - 日本千叶大学
+  license_note: Public patent metadata only. Check current legal status and scope with the issuing office.
+  application_number: JP2010114335A
+  patent_family_id: '45407226'
+  publication_date: '2014-03-26'
+  priority_date: '2010-05-18'
+  filing_date: '2010-05-18'
+  original_title: 舌表面質感撮影システム
+  inventors:
+  - 中口俊哉
+  - 山本智史
+  - 並木隆雄
+  - 津村徳道
+  - 三宅洋一
+  family_checked_at: '2026-12-27'
+  verified_at: '2026-12-27'
+  family_members:
+  - publication: JP2011239926A
+    application_number: JP2010114335A
+    date: '2011-12-01'
+    source: https://patents.google.com/patent/JP2011239926A/ja
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+- id: patent-jp5605534b2
+  type: patent
+  name: 床面与触诊探头联动的腹诊装置
+  year: 2014
+  date: 2014.10.15
+  venue: JP5605534B2
+  summary_zh: 调节床面角度和触诊部件的位置，让探头的倾斜角度与床面配合。
+  tags:
+  - patent
+  - kampo
+  links:
+    JP5605534B2: https://patents.google.com/patent/JP5605534B2/ja
+    JP2010274011A: https://patents.google.com/patent/JP2010274011A/ja
+  status: published
+  orgs:
+  - 日本千叶大学
+  license_note: Public patent metadata only. Check current legal status and scope with the issuing office.
+  application_number: JP2009131655A
+  patent_family_id: '43421506'
+  publication_date: '2014-10-15'
+  priority_date: '2009-05-30'
+  filing_date: '2009-05-30'
+  original_title: 触診装置、寝台装置及びこれらを用いた腹診装置
+  inventors:
+  - 俊哉 中口
+  - 智史 山本
+  - 隆雄 並木
+  - 洋一 三宅
+  - 捷年 寺澤
+  family_checked_at: '2026-12-27'
+  verified_at: '2026-12-27'
+  family_members:
+  - publication: JP2010274011A
+    application_number: JP2009131655A
+    date: '2010-12-09'
+    source: https://patents.google.com/patent/JP2010274011A/ja
+  related_ids:
+  - person-namiki-takao
+  - person-nakaguchi-toshiya
+- id: patent-jp6783444b2
+  type: patent
+  name: 用荧光强度估算舌苔量
+  year: 2020
+  date: 2020.11.11
+  venue: JP6783444B2
+  summary_zh: 环形排列的光源照射舌面，装置根据接收的荧光量估计舌苔量。
+  tags:
+  - patent
+  - tongue
+  links:
+    JP6783444B2: https://patents.google.com/patent/JP6783444B2/ja
+    JP2018011736A: https://patents.google.com/patent/JP2018011736A/ja
+  status: published
+  orgs:
+  - 日本千叶大学
+  license_note: Public patent metadata only. Check current legal status and scope with the issuing office.
+  application_number: JP2016142876A
+  patent_family_id: '61018817'
+  publication_date: '2020-11-11'
+  priority_date: '2016-07-20'
+  filing_date: '2016-07-20'
+  original_title: 舌苔量推定システム及び舌苔量推定方法
+  inventors:
+  - 俊哉 中口
+  - 修平 飯野
+  family_checked_at: '2026-12-27'
+  verified_at: '2026-12-27'
+  family_members:
+  - publication: JP2018011736A
+    application_number: JP2016142876A
+    date: '2018-01-25'
+    source: https://patents.google.com/patent/JP2018011736A/ja
+  related_ids:
+  - person-nakaguchi-toshiya
+- id: patent-kr101020001b1
+  type: patent
+  name: 同步测量桡动脉脉搏波与探头位移
+  year: 2011
+  date: 2011.03.09
+  venue: KR101020001B1
+  summary_zh: 装置固定腕部测量位置，采集脉搏波和加压部件的位移信号。
+  tags:
+  - patent
+  - pulse
+  links:
+    KR101020001B1: https://patents.google.com/patent/KR101020001B1/ko
+    KR20100052608A: https://patents.google.com/patent/KR20100052608A/ko
+  status: published
+  orgs:
+  - 韩国韩医学研究院
+  license_note: Public patent metadata only. Check current legal status and scope with the issuing office.
+  application_number: KR1020080111408A
+  patent_family_id: '42277828'
+  publication_date: '2011-03-09'
+  priority_date: '2008-11-11'
+  filing_date: '2008-11-11'
+  original_title: 맥파 측정 장치 및 방법
+  inventors:
+  - 이전
+  - 우영재
+  - 김종열
+  - 전영주
+  - 이유정
+  family_checked_at: '2026-12-27'
+  verified_at: '2026-12-27'
+  family_members:
+  - publication: KR20100052608A
+    application_number: KR1020080111408A
+    date: '2010-05-20'
+    source: https://patents.google.com/patent/KR20100052608A/ko
+  related_ids:
+  - person-kiom-0851

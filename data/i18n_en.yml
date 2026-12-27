@@ -10783,3 +10783,23 @@ paper-tibetan-slices-complex:
 tool-kampo-jader-encoding:
   name_en: 'Shared Crude-Drug Encoding and Kampo Formula Identity in Adverse-Event Report Prediction: Matched-Model Reanalysis Software and Aggregate Results'
   summary_en: The analysis compares formula identity with 122 binary crude-drug indicators. It supplies aggregate results and synthetic checks, not the source JADER reports.
+patent-jp5454791b2:
+  name_en: Switchable lighting for tongue surface texture
+  summary_en: An integrating sphere and synchronised lighting capture the tongue under different reflection conditions.
+  orgs_en:
+  - Chiba University
+patent-jp5605534b2:
+  name_en: An abdominal palpation bed with an adjustable probe
+  summary_en: The design matches the angle of the palpation probe to the adjustable bed and allows lateral and vertical repositioning.
+  orgs_en:
+  - Chiba University
+patent-jp6783444b2:
+  name_en: Estimating tongue coating with fluorescence
+  summary_en: An array of light sources illuminates the tongue and a detector measures fluorescence for coating estimation.
+  orgs_en:
+  - Chiba University
+patent-kr101020001b1:
+  name_en: Measuring radial pulse and probe displacement together
+  summary_en: The device stabilises the radial measurement site and acquires both pulse wave and probe displacement signals.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
