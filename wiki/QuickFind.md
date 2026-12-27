@@ -162,7 +162,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（482）
+## 数据版本与访问（483）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -205,6 +205,7 @@
 | 2026 | 中药功效术语切分与概念匹配评估 · 1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/25221188>) · [出处](<https://doi.org/10.5281/zenodo.25221188>) |
 | 2026 | EthnoMedOne · 10.5281/zenodo.23553718 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23553718>) |
 | 2026 | EviTCM 可追溯证据的中医药知识图谱 · 1.0.0 · 暂未开放 | [记录](<https://doi.org/10.5281/zenodo.25009493>) |
+| 2026 | 174 首经典方剂的 1,249 条组成记录 · v1.0 · 文件可见 | [记录](<https://zenodo.org/doi/10.5281/zenodo.18222225>) · [出处](<https://doi.org/10.5281/zenodo.18222225>) |
 | 2026 | FreqYOLO 舌苔目标检测代码与图像资料 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.35236300>) |
 | 2026 | FTongue-4 巴基斯坦手机舌照 · 1.0 · 访问受限 | [记录](<https://doi.org/10.5281/zenodo.25425230>) |
 | 2026 | Fu_TCM · f55c3328 · 文件可见 | [记录](<https://huggingface.co/datasets/fudanxai/Fu_TCM>) |
@@ -415,7 +416,7 @@
 | 2026 | TongueBench · 10.5281/zenodo.20701289 · 文件可见 | [记录](<https://zenodo.org/records/20701288>) · [出处](<https://doi.org/10.3389/frai.2026.1943004>) |
 | 2026 | TreeProbe · 公开入口 | [记录](<https://arxiv.org/abs/2608.00640>) |
 | 2026 | TriCM-DF Acupuncture Corpus · 30b1137c · 文件可见 | [记录](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF>) · [版本](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF/tree/30b1137cebb50f206d402972c90ef7ea43fcea5c>) |
-| 2026 | 英国针灸师培训需求调查 · 10.5258/soton/d3948 · 核对发布页 | [记录](<https://eprints.soton.ac.uk/511722/>) · [出处](<https://doi.org/10.1016/j.eujim.2026.102670>) |
+| 2026 | 英国针灸师培训需求调查 · 10.5258/soton/d3948 · 访问受限 | [记录](<https://eprints.soton.ac.uk/511722/>) · [出处](<https://doi.org/10.1016/j.eujim.2026.102670>) |
 | 2026 | 越南语中医药继续预训练文本 · 仓库题录 · 6462dc12 · 核对发布页 | [记录](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM>) · [版本](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM/tree/6462dc12867195463f92be4307875b7bb86e07ea>) |
 | 2026 | VTM-TDA Benchmark · v1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/23075405>) |
 | 2026 | 两版 WHO 标准中的 49 个脉诊术语中英对照 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21858469>) |
@@ -440,7 +441,8 @@
 | 2025 | 古代经典名方关键信息表 · 公开下载 | [记录](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) |
 | 2025 | 中成药公开数据集（RAG-CPMF） · 核对发布页 | [记录](<https://gitee.com/tcmdoc/cpm>) · [出处](<https://doi.org/10.1016/j.phrs.2025.107883>) |
 | 2025 | DG-SpanTCM 中医电子病历嵌套实体语料 · 向作者申请 | [记录](<https://doi.org/10.1038/s41598-025-22283-w>) |
-| 2025 | 174 首经典方剂结构表与预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105>) · [出处](<https://doi.org/10.57760/sciencedb.25857>) |
+| 2025 | 174 首方剂的功效预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=d59629364a0c4b8dbb67e7f9a44c3ed2>) · [出处](<https://doi.org/10.57760/sciencedb.25859>) |
+| 2025 | 174 首经典方剂的标准化组成表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105>) · [出处](<https://doi.org/10.57760/sciencedb.25857>) |
 | 2025 | GPFD · Global Polyherbal Formulation Database · 公开入口 | [记录](<https://gtmpd.com/>) · [出处](<https://doi.org/10.1186/s13020-025-01145-7>) |
 | 2025 | 中医妇科专科症状同义词表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=ae0eabd45b64455bb55c2828fa158021>) · [出处](<https://doi.org/10.57760/sciencedb.25613>) |
 | 2025 | HERB 2.0 本草组鉴 · 公开入口 | [记录](<http://herb.ac.cn/v2>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11701625/>) |
@@ -598,7 +600,6 @@
 | 2020 | 成都中医病历片段细粒度标注语料 · 向作者申请 | [记录](<https://doi.org/10.1186/s12911-020-1079-2>) |
 | 2020 | 成都中医临床实体标注指南与证候示例 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.c.4930026.v1>) · [出处](<https://doi.org/10.1186/s12911-020-1079-2>) |
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
-| 2020 | 中医失眠医案的机器学习研究资料 · 10.21227/bws0-nm98 · 核对发布页 | [记录](<https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine>) · [出处](<https://doi.org/10.21227/bws0-nm98>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |
 | 2020 | Sowa Rigpa Materia Medica Dataset · 文件可见 | [记录](<https://doi.org/10.1016/j.dib.2020.106498>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/>) |
 | 2020 | TCMIO 中医药免疫肿瘤学数据库 · 公开入口 | [记录](<http://tcmio.xielab.net/>) · [出处](<https://doi.org/10.3389/fphar.2020.00439>) |

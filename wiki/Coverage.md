@@ -13,14 +13,14 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 482 | 获取条件 Access 482 · 许可备注 Licence notes 482 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 483 | 获取条件 Access 483 · 许可备注 Licence notes 483 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 152 | HF 目录 47 条，47 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 263 | 同族号 262 | 族号待查 1 |
 | [人物 · People](People.md) | 619 | 单列校方导师依据 271 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 1324 | 附代码 78 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 1346 | 附代码 78 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 242 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
-| [专业资料 · References](Expert.md) | 132 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
+| [专业资料 · References](Expert.md) | 141 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
@@ -79,7 +79,7 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 35</summary>
+<summary>使用前需核对发布页 · Check with the provider · 33</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
@@ -87,21 +87,20 @@ Each entry has access and rights notes. Some require an application or have only
 | 按物种和药用部位查五种传统医学中的药材 | 2026-12-27 |  [[数据库](https://idmm.net/)] [[资料来源](https://idmm.net/about/)] [[下载与使用说明](https://idmm.net/download/)] [[论文](https://doi.org/10.1016/j.jep.2026.121533)] |
 | 韩医药与古文献问答集 · 模型卡统计 | 2026-12-27 |  [[数据说明](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] |
 | MTCMB 中医多任务评测基准（知识/推理/安全） | — |  [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)] [[数据存档](https://zenodo.org/records/20465629)] |
-| Open-CRC-TCM 结直肠癌中医多模态研究资料 | — |  [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)] |
+| Open-CRC-TCM 结直肠癌中医多模态研究资料 | 2026-12-27 |  [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)] |
 | SQRCD 方剂区分与反事实评测资料 | 2026-12-27 |  [[数据集](https://zenodo.org/records/22103254)] [[DOI](https://doi.org/10.5281/zenodo.22103254)] [[各版记录](https://doi.org/10.5281/zenodo.21694012)] |
 | TCMDI | 2026-12-26 |  [[数据集](https://github.com/hellowangqian/TCMDI)] |
 | Tongue-FLD 舌照与超声分组研究资料 | 2026-12-26 |  [[HSM-TDF](https://github.com/MLDMXM2017/HSM-TDF)] [[HM-TDF](https://github.com/MLDMXM2017/HM-TDF)] [[MFF-TDF](https://github.com/MLDMXM2017/MFF-TDF)] [[关联论文](https://doi.org/10.1016/j.jare.2025.10.003)] [[开放论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316548/)] |
-| 英国针灸师培训需求调查 | 2026-12-26 |  [[DOI](https://doi.org/10.5258/soton/d3948)] [[发布页](https://eprints.soton.ac.uk/511722/)] [[论文](https://doi.org/10.1016/j.eujim.2026.102670)] |
 | 越南语中医药继续预训练文本 · 仓库题录 | 2026-12-26 |  [[数据集](https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM)] |
 | 赵汉青门诊处方（2025） | — |  [[数据集](https://doi.org/10.5281/zenodo.21947836)] [[代码](https://github.com/zhhqtt/zhao-hanqing-tcm-dataset-2025)] [[v1.3.1](https://zenodo.org/records/21973162)] |
 | AcuGRL 穴位与疾病表型关系图 | 2026-12-26 |  [[DOI](https://doi.org/10.21227/k31k-0335)] [[发布页](https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity)] |
 | 针刺提插与捻转的三维动作追踪数据 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)] |
 | AcuSim | 2026-12-27 |  [[论文](https://doi.org/10.1038/s41597-025-04934-9)] [[Dryad](https://doi.org/10.5061/dryad.zs7h44jkz)] [[示例与读取代码](https://github.com/ZoeApokalypse/acuSim)] [[版本目录](https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c)] |
 | OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系） | 2026-12-26 |  [[代码](https://github.com/OpenTCM01/OpenTCM)] [[论文](https://arxiv.org/abs/2504.20118)] |
-| 20 味常用中药知识图谱 | — |  [[DOI](https://doi.org/10.57760/sciencedb.21294)] [[发布页](https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8)] |
+| 20 味常用中药知识图谱 | 2026-12-27 |  [[DOI](https://doi.org/10.57760/sciencedb.21294)] [[发布页](https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8)] |
 | 标准化舌象病理标注数据集 | 2026-12-26 |  [[论文](https://arxiv.org/abs/2507.18288)] [[数据](https://doi.org/10.5061/dryad.1c59zw48r)] [[代码](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset)] [[期刊论文](https://doi.org/10.62762/bish.2026.303296)] [[期刊配套项目](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)] [[DataCite](https://api.datacite.org/dois/10.5061/dryad.1c59zw48r)] |
 | tw-tcm | — |  [[数据集](https://huggingface.co/datasets/minyichen/tw-tcm)] |
-| 中医典籍与教材文本 · 21 份 Markdown | 2026-12-26 |  [[数据集](https://huggingface.co/datasets/wobure/zhongyi-books)] |
+| 中医典籍与教材文本 · 21 份 Markdown | 2026-12-27 |  [[数据集](https://huggingface.co/datasets/wobure/zhongyi-books)] |
 | ACU-IKD 针灸适应证知识库 | 2026-12-27 |  [[论文](https://doi.org/10.1093/database/baae083)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11363959/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39213389/)] |
 | CSXA 颈椎 X 线影像与标注 | 2026-12-27 |  [[DOI](https://doi.org/10.57760/sciencedb.15391)] [[ScienceDB](https://www.scidb.cn/detail?dataSetId=8e3b3d5e60a348ba961e19d48b881c90)] [[论文](https://doi.org/10.1038/s41597-024-03383-0)] [[代码](https://github.com/yran888/CSXA-dataset)] |
 | 中药植物基因组数据库 2.0 | 2026-12-27 |  [[网站](https://cbcb.cdutcm.edu.cn/TCMPG2/)] [[DOI](https://doi.org/10.48130/mpb-0024-0004)] [[TCMPG v1](https://doi.org/10.1093/hr/uhac060)] [[PubMed 初版](https://pubmed.ncbi.nlm.nih.gov/35591924/)] [[初版全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9113410/)] |
@@ -113,7 +112,6 @@ Each entry has access and rights notes. Some require an application or have only
 | CBLUE 中文生物医学语言理解评测 | 2026-12-26 |  [[论文](https://aclanthology.org/2022.acl-long.544/)] [[代码](https://github.com/CBLUEbenchmark/CBLUE)] |
 | 12 类药用花卉图像分类数据 | — |  [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[论文](https://doi.org/10.1016/j.dib.2021.107655)] |
 | 中医药中英术语数据集 | 2026-12-27 |  [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)] [[版本 DOI](https://doi.org/10.57760/sciencedb.j00001.00213)] [[来源说明](https://www.scidb.cn/en/detail?dataSetId=798559406290632704)] |
-| 中医失眠医案的机器学习研究资料 | 2026-12-26 |  [[DOI](https://doi.org/10.21227/bws0-nm98)] [[发布页](https://ieee-dataport.org/documents/research-insomnia-traditional-chinese-medicine-diagnosis-and-treatment-based-machine)] |
 | MedDialog 中英医疗对话 | 2026-12-26 |  [[正式发表](https://aclanthology.org/2020.emnlp-main.743/)] [[项目说明](https://github.com/sidney1994/Medical-Dialogue-System)] [[论文](https://arxiv.org/abs/2004.03329)] [[旧仓库（本次无法访问）](https://github.com/UCSD-AI4H/Medical-Dialogue-System)] |
 | 舌象、声音与脉象联合体质辨识配套数据 | — |  [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)] |
 | 中医药知识服务平台 | 2026-12-27 |  [[网站](https://www.tcmkb.cn/)] [[分中心介绍](https://www.ckcest.cn/entry/center/tcm)] |

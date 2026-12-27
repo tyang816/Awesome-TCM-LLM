@@ -270,6 +270,22 @@ class DatasetIdentityTests(unittest.TestCase):
         self.assertFalse(dataset_alias_matches(dict(other, release_match={"doi": doi}), first))
         self.assertFalse(dataset_alias_matches(dict(other, release_match=None), first))
 
+    def test_ieee_alias_requires_both_identifiers_and_the_same_reviewed_deposit(self):
+        url = "https://ieee-dataport.org/documents/test-set"
+        a, b = "10.21227/abcd-test", "10.21227/test-1234"
+        common = dict(type="dataset", deposit_title="Examples", date="2020.01.02",
+                      venue="IEEE DataPort", deposit_creators=["Example"])
+        target = dict(common, id="first", doi=b, links={"registry": url, "DOI": "https://doi.org/" + b})
+        proof = dict(source_doi=a, target_doi=b, url=url, review_note="Checked registry descriptions")
+        other = dict(common, id="second", doi=a, same_dataset_as="first", registry_match=proof,
+                     links={"registry": url, "DOI": "https://doi.org/" + a})
+        self.assertTrue(dataset_alias_matches(other, target))
+        for change in (dict(doi=a), dict(date="2021.02.03"), dict(links={}), dict(deposit_title="Changed"),
+                       dict(deposit_creators=["Unknown"]), dict(same_dataset_as="third")):
+            self.assertFalse(dataset_alias_matches(other, dict(target, **change)))
+        for change in (dict(url="https://example.com"), dict(review_note=" "), dict(target_doi=a)):
+            self.assertFalse(dataset_alias_matches(dict(other, registry_match=dict(proof, **change)), target))
+
     def test_registry_alias_needs_distinct_releases(self):
         first = dict(id="main", type="dataset", concept_doi="10.1/repo", doi="10.1/v1")
         other = dict(first, id="alias", same_dataset_as="main", doi="10.1/v2")

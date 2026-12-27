@@ -1371,6 +1371,11 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         if weight:
             name = f"[{name}]({weight})"
         lines.append(f"| {t(cn, en)} | {name} | {' · '.join(refs)} |")
+    if {"expert-gb-t-47335-2-2026", "expert-iso-23961-2-2021", "repo-evitcm-zenodo"} <= index.keys():
+        path = "data/research/2026-12-27-standards-and-data.md" + ("" if zh else "#english")
+        lines.append(f"| {t('统一研究数据的标注', 'Align research labels')} | "
+                     f"[{t('7 组国标与 ISO 对照', '7 Chinese and ISO pairs')}]({path}) | "
+                     f"{t('舌象、脉象、图谱与临床术语', 'Tongue, pulse, graphs and clinical terms')} |")
     tongue = index.get("ds-tcm-tongue", {}).get("links", {}).get("数据")
     dmt = index.get("ds-dmt-t2net", {}).get("links", {}).get("申请说明")
     if tongue and dmt:

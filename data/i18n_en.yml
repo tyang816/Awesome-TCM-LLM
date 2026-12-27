@@ -7553,7 +7553,7 @@ ds-acugrl:
   summary_en: The study represents acupoints and disease phenotypes as a heterogeneous graph. Check IEEE DataPort for the graph files and any model weights.
 ds-uk-acupuncture-delphi:
   name_en: UK Delphi study of training needs in acupuncture
-  summary_en: A University of Southampton deposit for a Delphi study of training needs in supporting health behaviour change. The study is linked separately. Reuse terms need checking.
+  summary_en: A UK Delphi study of training needs in health behaviour support for acupuncturists. Southampton lists a README and a data request form. Check access and reuse conditions before applying.
 ds-phantom-acupuncture-signals:
   name_en: Phantom acupuncture sensations and physiological signals
   summary_en: The description lists baseline information, sensation data, heart rate, skin conductance and pupil size. These allow comparison of subjective and instrument-based measures.
@@ -7585,8 +7585,8 @@ ds-gynecology-symptom-synonyms:
   name_en: Synonym mapping for TCM gynaecology symptoms
   summary_en: Maps alternate expressions to preferred terms for four gynaecological conditions. It targets specialty terminology and excludes general tongue and pulse descriptions.
 ds-formulas-174-structure:
-  name_en: 174 classical formulas and separate prediction results
-  summary_en: ScienceDB lists 174 formulas under CC BY-NC 4.0. The same authors list 1,249 rows for 174 formulas on Zenodo under CC BY 4.0. File equivalence is unverified.
+  name_en: Standardised composition of 174 classical formulas
+  summary_en: The ScienceDB table covers 174 formulas and uses the 2020 Chinese Pharmacopoeia for names and units. The prediction file and the Zenodo deposit have separate identifiers. Check overlap before merging.
 ds-tcm-scholars-publications-40:
   name_en: Bibliographies of 40 TCM researchers
   summary_en: The publication tables cover 40 researchers through August 2022. Each has 72 fields including authorship, affiliations and citations. Co-authorship does not prove supervision or current recruitment.
@@ -10153,7 +10153,7 @@ ds-cielab-analysis-code:
   summary_en: The Python workflow compares five constitution types using tongue and facial colour features in university students. It includes internal validation, ablations and SHAP. The archive excludes images and participant records. Features and labels are available on request.
   name_en: Five constitution types · Tongue and face colour analysis code
 ds-ieee-insomnia-654:
-  summary_en: A machine learning study organizes 654 insomnia cases from a single practitioner by patient background, diagnostic observations and treatment. The catalogue entry is verified. File availability and generalization to other settings remain open.
+  summary_en: The authors describe 654 insomnia cases from one clinician. Both DOIs have the same title, authors, date, description and IEEE DataPort page. Count this collection once. Access to individual records remains unverified.
   name_en: Insomnia · 654 cases from one TCM practitioner
 paper-pllm-herb-2017:
   summary_en: PLLM learns relationships between herbs across a whole prescription, where distant ingredients can still be related. The authors compare model similarity scores with professional judgments. The task measures agreement on similarity.
@@ -11474,3 +11474,102 @@ person-chen-hubiao-hkbu:
 ds-csxa:
   name_en: CSXA cervical spine radiographs and annotations
   summary_en: A Beijing University of Chinese Medicine collection of 4,963 PNG images and matching JSON annotations. Cite the DOI and distinguish V3.0 in the title from V1 in the registry version field.
+expert-iso-ts-17938-2014:
+  name_en: ISO/TS 17938:2014 · Semantic network framework for TCM terminology
+  summary_en: The specification separates types of TCM concepts from the relations between them. A revision is in development. Cite the published 2014 edition by year.
+expert-iso-19465-2017:
+  name_en: ISO 19465:2017 · Categories of clinical terminology systems in TCM
+  summary_en: Defines upper-level categories and how their hierarchy is named. Consult a specialist vocabulary for individual terms.
+expert-iso-ts-22990-2019:
+  name_en: ISO/TS 22990:2019 · Clinical terminology categories for integrating Chinese and Western medicine
+  summary_en: Provides a framework for organising technical and everyday language from Chinese and Western medicine within the same clinical record.
+expert-iso-23961-1-2021:
+  name_en: ISO 23961-1:2021 · Tongue diagnosis vocabulary
+  summary_en: Covers tongue terminology and classification. Use the English names, Chinese characters and definitions to compare annotation schemes.
+expert-iso-23961-2-2021:
+  name_en: ISO 23961-2:2021 · Pulse diagnosis vocabulary
+  summary_en: A reference for the vocabulary of pulse diagnosis. Waveform storage and sensor performance are covered separately.
+expert-iso-18615-1-2026:
+  name_en: ISO 18615-1:2026 · General requirements for electric radial pulse tonometry devices
+  summary_en: Covers basic safety and essential performance of pressure-based radial pulse devices. Diagnostic accuracy and interpretation fall outside the scope.
+expert-iso-19614-2017:
+  name_en: ISO 19614:2017 · Force transducers for pulse graphs
+  summary_en: Covers classification, technical requirements and testing of force transducers used for radial pulse graph acquisition.
+expert-gb-t-47335-2-2026:
+  name_en: GB/T 47335.2-2026 · TCM diagnostic vocabulary, part 2, pulse
+  summary_en: Effective July 2026. A modified adoption of ISO 23961-2:2021 for comparing pulse terms in Chinese and English.
+expert-gb-t-47336-2026:
+  name_en: GB/T 47336-2026 · Quality control in TCM clinical research
+  summary_en: Effective July 2026. A reference for reviewing clinical research quality controls, including agreement on syndrome assessments and collection of diagnostic observations.
+ds-formulas-174-prediction:
+  name_en: Predicted effects for 174 formulas
+  summary_en: A companion to the formula composition table from the same ScienceDB project. These are model predictions based on a hypergeometric distribution, with no claim of clinical validation.
+ds-formulas-174-components:
+  name_en: 1,249 ingredient records for 174 classical formulas
+  summary_en: This Zenodo deposit organises 1,249 entries by formula and ingredient. Compare with the authors’ ScienceDB deposit before combining records.
+repo-evitcm-zenodo:
+  name_en: EviTCM graph construction code
+  summary_en: The project associates each edge with provenance, evidence strength and applicability conditions. Zenodo lists an embargo until 30 September 2027. The code has not been run.
+paper-pmid-40669055:
+  name_en: 'Detection and Analysis of Circadian Biomarkers for Metabolic Syndrome Using Wearable Data: Cross-Sectional Study'
+  summary_en: The study examines wearable-derived circadian features in 272 participants from the Korean Medicine Daejeon Citizen Cohort and uses interpretable models to assess feature contributions.
+paper-pmid-35387629:
+  name_en: Prediction of metabolic and pre-metabolic syndromes using machine learning models with anthropometric, lifestyle, and biochemical factors from a middle-aged population in Korea
+  summary_en: A study of 1,991 people from the Korean Medicine Daejeon Citizen Cohort compared models using anthropometric, lifestyle and blood measurements.
+paper-pmid-43107580:
+  name_en: 'SBCM-ITI: a structure-informed multimodal framework with bidirectional cross-attention for natural-product constituent-target interaction prediction'
+  summary_en: SBCM-ITI examines association prediction for herbal constituents and targets. The study contrasts familiar and unseen entities across evaluation splits.
+paper-pmid-43034661:
+  name_en: 'Rapid adulteration detection of herbal powder using AI-driven multiple digital fingerprints: A case of Bajiaohuixiang (<i>Illicium verum</i> Hook. f.)'
+  summary_en: The study uses star anise powder to compare individual and combined digital fingerprints for adulteration detection.
+paper-pmid-36660407:
+  name_en: Meta-path guided graph attention network for explainable herb recommendation
+  summary_en: The authors use a graph attention network to study how different paths between symptoms and herbs influence recommendation rankings.
+paper-pmid-42813671:
+  name_en: Source-Audited Mining and Visualization of Real-World Traditional Chinese Medicine Case Records Using Hegan Jianpi Formula
+  summary_en: A workflow demonstrated on 555 eligible prescription visits keeps mappings between source expressions and normalised terms and audits reported counts.
+paper-pmid-40168944:
+  name_en: Utilizing semantically enhanced self-supervised graph convolution and multi-head attention fusion for herb recommendation
+  summary_en: The paper studies herb recommendation with semantic information and self-supervised graph convolutions on a public prescription dataset.
+paper-pmid-40031024:
+  name_en: 'SDPR: Prescription Recommendation With Syndrome Differentiation in Traditional Chinese Medicine'
+  summary_en: SDPR separates symptoms, syndromes, treatment principles and herbs. It evaluates herb recommendation and prescription retrieval on public and real-world data.
+paper-pmid-33716165:
+  name_en: Development status and prospects of international standardization of medical devices of Traditional Chinese Medicine
+  summary_en: The authors examine device classification and the development of international standards for equipment used in Chinese medicine.
+paper-pmid-34186191:
+  name_en: Status and prospect of international standardization of TCM diagnosis
+  summary_en: The authors review the development of international TCM diagnostic standards and challenges in organising terminology and methods.
+paper-pmid-33636352:
+  name_en: Features and development trends in international standardization of Chinese materia medica in ISO/TC 249
+  summary_en: The paper compares ISO/TC 249 standards on Chinese materia medica with pharmacopoeias from different regions.
+paper-pmid-32650056:
+  name_en: ISO/TC 249 platform promotes the development of international standardization and trade for the Chinese medicines industry
+  summary_en: An editorial on ISO/TC 249 and quality assurance across the Chinese medicine supply chain. It provides historical context for standards development.
+paper-pmid-42708553:
+  name_en: A Hybrid Network Integrating 1DCNN, GRU, and ISENet for Pulse Signal Pattern Analysis
+  summary_en: The authors evaluate a hybrid neural network for pulse pattern classification on a locally collected dataset. The results depend on the study population and acquisition setup.
+paper-pmid-31080732:
+  name_en: Development and validation of Sasang Urination and Defecation Inventory (SUDI) for pathophysiological symptoms of Sasang typology
+  summary_en: The authors study urinary and bowel symptom subscales in 48 healthy participants and compare them with established measures.
+paper-pmid-24187572:
+  name_en: 'Development and validation of the digestive function assessment instrument for traditional korean medicine: sasang digestive function inventory'
+  summary_en: The study evaluates the structure of a digestive function scale in 193 healthy participants and examines stability across repeated measurements.
+paper-pmid-22567034:
+  name_en: 'Development and validation of a personality assessment instrument for traditional korean medicine: sasang personality questionnaire'
+  summary_en: The study selects items for the Sasang Personality Questionnaire and examines factor structure and repeatability using data from 245 healthy participants.
+paper-pinto-acupuncture-delphi-2026:
+  name_en: 'Training needs for acupuncturists in supporting patients’ healthy behaviours and lifestyles: A UK Delphi study'
+  summary_en: A UK Delphi study of training needs for acupuncturists supporting health behaviour change. The University of Southampton separately registered the study data.
+paper-tcm-crystals-2022:
+  name_en: A dataset of crystal structure of chemical constituents in traditional Chinese medicines
+  summary_en: This data paper documents a collection of crystal structures for constituents of Chinese medicines. The accompanying record distinguishes herbs, compounds and files.
+paper-zhejiang-medical-lineages-2022:
+  name_en: A dataset of Chinese medicine physicians from Zhejiang academic school of Ming and Qing Dynasties(1368-1912)
+  summary_en: The paper describes historical records of physicians and medical schools in Zhejiang, with spreadsheet and XML material in the companion deposit.
+paper-itaic-tcm-bert-2019:
+  name_en: Classification of Traditional Chinese Medicine Cases based on Character-level Bert and Deep Learning
+  summary_en: This 2019 conference paper studies character-level BERT for TCM case classification and offers a comparison with word-segmented approaches.
+paper-spleen-cpe-2021:
+  name_en: Deep learning models for diagnosing spleen and stomach diseases in smart Chinese medicine with cloud computing
+  summary_en: The paper examines deep learning for spleen and stomach disease classification. It appeared online in 2019 and in volume 33 in 2021.

@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 141 条，包括 132 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
+共 150 条，包括 141 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
 
 [临床规范](#catalog-topic-1) · [标准](#catalog-topic-2) · [药典与质量规范](#catalog-topic-3) · [医保与药品目录](#catalog-topic-4) · [经典名方与制剂](#catalog-topic-5) · [古籍与医案](#catalog-topic-6) · [传承与人才](#catalog-topic-7) · [科研与项目](#catalog-topic-8) · [民族医药与国际化](#catalog-topic-9) · [药材与产业](#catalog-topic-10)
 
@@ -34,7 +34,7 @@
 
 ## 标准
 
-43 条。
+52 条。
 
 - **国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第4部分：痛风》等9项中医药行业标准（ZY/T 1.4—2026 等）** (2026) — 国家中医药管理局政策法规与监督司于2026年12月18日发布通告，正式发布并施行9项中医药行业标准：ZY/T 1.4—2026（内科·痛风）、ZY/T 2.1—2026（外科·肠痈）、ZY/T 4.2—2026（儿科·小儿感冒）、ZY/T 4.3—2026（儿科·小儿水肿）、ZY/T 6.1—2026（耳鼻喉科·暴聋）、ZY/T 7。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-18/39413.html)]
 - **国家中医药管理局关于征求《中医内科病证诊断与疗效评价规范 第5部分：喘病（征求意见稿）》等5项中医药行业标准意见的通知** (2026) — 国家中医药管理局政策法规与监督司2026年12月14日发布公开征求意见通知，涵盖喘病、痫病、不孕症、颈椎病、腰椎间盘突出症5项修订中医药行业标准征求意见稿及编制说明（征求意见截止2027年1月13日）。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-14/39349.html)]
@@ -42,13 +42,16 @@
 - **ISO 21300:2026《中医药－中药材规范指南》（Traditional Chinese medicine — Guidelines and specification for Chinese materia medica）** (2026) — 国际标准 ISO 21300:2026（第2版，Stage 60.60，2026年11月发布）由 ISO/TC 249 归口，规定中药材规范的通用指南，适用于将中药材划分为不同类别并制定相应质量规范。ISO 官网标准详情页（standard/91414）可打开。此前目录未收录。 [[ISO](https://www.iso.org/standard/91414.html)]
 - **中医药行业标准《肝豆状核变性中医诊疗规范》（ZY/T 11—2026）** (2026) — 国家中医药管理局发布《国家中医药管理局关于发布〈肝豆状核变性中医诊疗规范〉中医药行业标准的通告》，通告成文日期2026年10月14日，官网标注时间2026-10-16。通告发布中医药行业标准 ZY/T 11—2026《肝豆状核变性中医诊疗规范》，自发布之日起施行，附件包括标准文本及外文版。国家中医药管理局官网政策法规与监督司工作动态页可打开通告。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-10-16/38922.html)]
 - **ISO 20255:2026《中医药－淫羊藿》（Traditional Chinese medicine — Epimedium herb）国际标准** (2026) — 国际标准 ISO 20255:2026《Traditional Chinese medicine — Epimedium brevicornu, Epimedium sagittatum, Epimedium pubescens, and Epimedium koreanum herb》由 ISO/TC 249/SC 1 归口，2026年9月28日发布（阶段… [[港交所披露易公告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801471.pdf)] [[标准目录（genorma）](https://genorma.com/en/standards/iso-20255-2026)]
+- **ISO 18615-1:2026 电动桡动脉脉诊设备的一般要求** (2026) — 适用于压力式桡动脉测量设备，涉及基本安全和主要性能。范围不含诊断准确性与诊断数据解读。 [[ISO](https://www.iso.org/standard/87212.html)]
 - **中华中医药学会关于中华中医药学会团体标准申报工作安排的通知（中会标准发〔2026〕240号）** (2026) — 中华中医药学会2026年8月24日印发团体标准申报工作安排通知（中会标准发〔2026〕240号），围绕《中医药振兴发展“十五五”规划》与《中医药标准化行动计划（2024—2026年）》，明确以临床、教学、科研、产业需求为导向并强化真实数据支撑的团体标准立项要求。 [[中华中医药学会](https://www.cacm.org.cn/2026/08/24/40877/)]
+- **GB/T 47336-2026 中医药临床研究质量控制规范** (2026) — 2026 年 7 月实施。可从临床研究质量控制的角度检查证候诊断一致性和四诊信息采集等环节的记录。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=4E64ADE7310F8554E06397BE0A0AB633)] [[总局解读](https://www.samr.gov.cn/xw/sj/art/2026/art_52b1996611e44158847d84dfc7c38a03.html)]
+- **GB/T 47335.2-2026 中医药 诊断词汇 第2部分：脉象** (2026) — 2026 年 7 月实施，修改采用 ISO 23961-2:2021。可用于核对不同脉诊数据和教学材料中的中文、英文脉名。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=4E64ADE7310D8554E06397BE0A0AB633)] [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BCF7A3A13DFC31CCF8CFF75895889652)]
 - **GB/T 47335.1-2026 中医药 诊断词汇 第1部分：舌象** (2026) — 为舌象术语提供核对入口。合并不同舌照数据集前，宜按术语回查各自的分类定义，避免直接按标签编号拼接。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=369784A51660276390A717F144F37400)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=4E64ADE7310E8554E06397BE0A0AB633)]
 - **GB/T 33414-2026 穴位贴敷用药规范** (2026) — 推荐性国家标准《穴位贴敷用药规范》（GB/T 33414-2026），2026年3月31日发布、2026年10月1日实施，主管部门与归口为国家中医药局。全国标准信息公共服务平台标准详情页可核验标准号、中英文名称、状态与日期。 [[国家标准信息公共服务平台](https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6301701FEE180E9FB749CB74DB75D0BB)]
 - **GB/T 20348-2026 中医基础理论术语** (2026) — 2026 年 7 月实施，替代 GB/T 20348-2006。用旧版术语标注的语料应保留原版号，以便回查概念差异。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CD9F14D738093AED0C76FE33A1ACB702)] [[标准详情](https://std.samr.gov.cn//gb/search/gbDetailed?id=4E64ADE731018554E06397BE0A0AB633)]
 - **ISO/TS 16601:2026 中医临床研究的 PICO 信息模型** (2026) — 按研究对象、干预、比较和结局整理中医临床研究。用模型抽取文献证据时，可据此检查漏掉了哪一类字段。 [[ISO](https://www.iso.org/standard/84649.html)]
-- **GB/Z 112-2026 中医药 中西医结合临床术语系统分类框架** (2026) — 国家标准化指导性技术文件。用于参考中西医结合临床术语的类别设置，具体词义和对应关系仍须逐项核对。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FD1825357CDE255B6247162D58D2D4A4)]
-- **GB/T 46940-2025 中医药 中医临床术语系统分类框架** (2025) — 关注临床术语系统如何分类。用于跨库对齐时，可先比较类别边界，再逐词核对。2026 年 4 月实施。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=422C459E72161A195B68B2DAF45EC791)]
+- **GB/Z 112-2026 中医药 中西医结合临床术语系统分类框架** (2026) — 国家标准化指导性技术文件。用于参考中西医结合临床术语的类别设置，具体词义和对应关系仍须逐项核对。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FD1825357CDE255B6247162D58D2D4A4)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=48438D1A4CEA5363E06397BE0A0AD12F)]
+- **GB/T 46940-2025 中医药 中医临床术语系统分类框架** (2025) — 关注临床术语系统如何分类。用于跨库对齐时，可先比较类别边界，再逐词核对。2026 年 4 月实施。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=422C459E72161A195B68B2DAF45EC791)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=473EBB99D72A455EE06397BE0A0ABB9A)]
 - **中医药标准体系表（2025年版）** (2025) — 国家中医药管理局综合司印发《中医药标准体系表（2025年版）》（国中医药综法监函〔2025〕269号，成文2025年11月26日），用于指导中医药国家标准、行业标准制修订，按基础、技术、管理、工作四类标准子体系定位紧缺度与优先级。 [[四川省中医药管理局](https://sctcm.sc.gov.cn/sctcm/gjxwj/2025/12/2/af789446ecb24138a5147ce233c0799e.shtml)] [[中国中医药科技发展中心](https://cstdccm.cn/?m=home&c=View&a=index&aid=267)]
 - **《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准** (2025) — 国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准（通告成文2025年11月11日，官网发布2025年11月26日），包括 ZY/T 1.1—2025 中医内科病证诊断与疗效评价规范 第1部分：哮病、ZY/T 1.2—2025 第2部分：中风、ZY/T 1.3—2025 第3部分：眩晕、ZY/T 3。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-26/37324.html)]
 - **《中医药国家（行业）标准管理办法》** (2025) — 国家中医药管理局印发《中医药国家（行业）标准管理办法》（国中医药法监发〔2025〕8号，成文2025年10月25日，官网发布2025年11月5日），系对《中医药标准管理办法》的修订，适用于中医药国家标准、行业标准的制定、实施和监督，规范立项、起草、审查、批准发布、复审等环节。国家中医药管理局官网政策文件页可打开通知及办法全文。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-05/37194.html)]
@@ -66,19 +69,25 @@
 - **GB/T 42467.3-2023 中医临床名词术语 第3部分：皮肤科学** (2023) — 皮肤科学分册。用于整理皮损描述与疾病名称时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9BB223E05397BE0A0AE533)]
 - **GB/T 42467.2-2023 中医临床名词术语 第2部分：外科学** (2023) — 外科学分册。用于整理外科病名与操作名称时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F99B223E05397BE0A0AE533)]
 - **GB/T 42467.1-2023 中医临床名词术语 第1部分：内科学** (2023) — 中医临床名词术语系列的内科学分册。整理内科病历时可与疾病、证候和治法三份临床诊疗术语标准对照。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=036B34CB8913DADF375D34AD1664C9B2)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9AB223E05397BE0A0AE533)]
-- **GB/T 42410-2023 健康信息学 中医药信息标准特征描述框架** (2023) — 用于整理信息标准本身的特征。制作可搜索的标准目录时，可对照检查不同来源的描述字段。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FE3F4BFC45142B6B23411649F507D56D)]
+- **GB/T 42410-2023 健康信息学 中医药信息标准特征描述框架** (2023) — 用于整理信息标准本身的特征。制作可搜索的标准目录时，可对照检查不同来源的描述字段。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FE3F4BFC45142B6B23411649F507D56D)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F789206610A7B223E05397BE0A0AE533)]
 - **ISO/TS 5346:2022 中医临床决策支持系统的概念关系** (2022) — 说明临床决策支持中的概念类别及关系约束。适合校对知识表示。ISO 明确排除 AI 诊疗系统的设计与管理，不能据此评价模型安全性。 [[ISO](https://www.iso.org/standard/81136.html)]
 - **ISO/TS 16843-6:2022 针灸术语分类结构 · 针刺效应** (2022) — 研究中记录了什么效应、如何表达这些概念，可查本部分。下方论文用它构建本体，区分实验对象、过程和结果。 修订项目另列，引用时请确认版次。 [[ISO](https://www.iso.org/standard/81368.html)] [[修订项目](https://www.iso.org/standard/93587.html)]
+- **ISO 23961-2:2021 中医诊断词汇中的脉象** (2021) — 用于核对脉诊术语的名称和含义。波形文件的存储、传感器的性能另有对应标准。 [[ISO](https://www.iso.org/standard/77470.html)]
+- **ISO 23961-1:2021 中医诊断词汇中的舌象** (2021) — 覆盖舌诊术语和分类。用来查英文名称、对应汉字和定义，适合比较舌像数据集中的标注用语。 [[ISO](https://www.iso.org/standard/77468.html)]
 - **GB/T 40670-2021 中医药学主题词表编制规则** (2021) — 供编制主题词表和整理检索词使用。检索论文时，可区分规范主题词、作者关键词与研究者自拟的同义表达。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DD15D9D892C32A7665A9396D870FD308)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=CE1E6A1DD56258F6E05397BE0A0A68DF)]
 - **ISO 22894:2020 中医脉搏波形记录格式** (2020) — 给出医学波形编码规则在中医脉搏信号上的应用范围。比较不同设备的数据时，可先核对记录格式，再讨论信号处理。ISO 于 2026 年确认这一版。 [[ISO](https://www.iso.org/standard/74088.html)]
-- **GB/T 38327-2019 健康信息学 中医药数据集分类** (2019) — 做中医数据目录时可用来核查一项数据集如何归类。可并读 ISO/TS 22558 的适用范围。公开系统提示该页不提供全文阅读。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4D629E067D549CCEB3567AAF60CAC82A)]
-- **GB/T 38324-2019 健康信息学 中医药学语言系统语义网络框架** (2019) — 给构建中医药语义网络的研究提供框架参考。整理知识图谱时，可用来复查节点类型和关系命名。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2232EE282778781129324CBCA2567988)]
+- **GB/T 38327-2019 健康信息学 中医药数据集分类** (2019) — 做中医数据目录时可用来核查一项数据集如何归类。可并读 ISO/TS 22558 的适用范围。公开系统提示该页不提供全文阅读。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4D629E067D549CCEB3567AAF60CAC82A)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=996A838ABFF98372E05397BE0A0AD949)]
+- **GB/T 38324-2019 健康信息学 中医药学语言系统语义网络框架** (2019) — 给构建中医药语义网络的研究提供框架参考。整理知识图谱时，可用来复查节点类型和关系命名。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2232EE282778781129324CBCA2567988)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=996A838AC0078372E05397BE0A0AD949)]
 - **ISO/TS 22558:2019 中医药数据集的分类与编码** (2019) — 用于中医药数据资源分类和编码。做跨库目录时，可比较各库的分类单位和登记方式。发布方明确将日本汉方排除在该文件范围外。 [[ISO](https://www.iso.org/standard/73437.html)]
+- **ISO/TS 22990:2019 中西医临床术语的整合分类** (2019) — 为电子病历中两套术语共同出现的情况提供分类框架，涵盖专业用语和一般表达。 [[ISO](https://www.iso.org/standard/74298.html)]
 - **ISO/TS 16843-5:2019 针灸术语分类结构 · 拔罐** (2019) — 面向拔罐术语的分类和表达。给针灸文献做标注时，可单独记录文中的拔罐方法，方便按技术检索。 [[ISO](https://www.iso.org/standard/71053.html)]
 - **ISO/TS 16843-4:2017 针灸术语分类结构 · 经脉** (2017) — 供整理经脉概念和名称时查阅。将经脉与穴位两类记录分开，有助于把文献里的归属关系保留下来。 修订项目另列，引用时请确认版次。 [[ISO](https://www.iso.org/standard/68587.html)] [[修订项目](https://www.iso.org/standard/92402.html)]
 - **ISO/TS 16843-3:2017 针灸术语分类结构 · 灸法** (2017) — 面向灸法术语的概念结构。整理文献时，可用它来核对灸法名称和类别，避免把所有技术都标成针刺。 [[ISO](https://www.iso.org/standard/67899.html)]
+- **ISO 19614:2017 脉图采集用力传感器** (2017) — 讨论桡动脉脉图采集所用力传感器的技术要求、类别和测试方法。 [[ISO](https://www.iso.org/standard/65479.html)]
+- **ISO 19465:2017 中医临床术语系统的分类** (2017) — 讨论中医临床术语有哪些上层类别、层级如何命名。查单个术语的具体含义时，仍需回到相应专业词表。 [[ISO](https://www.iso.org/standard/64962.html)]
 - **ISO/TS 18790-1:2015 中医药信息标准描述与分类** (2015) — 提供描述标准的共同概念。适合整理标准目录，比较不同规范涉及的业务范围与信息对象。ISO 于 2022 年确认这一版。 [[ISO](https://www.iso.org/standard/63381.html)]
 - **ISO/TS 16277-1:2015 中日韩传统医学临床发现的分类结构** (2015) — 可查三种传统医学如何组织临床发现。它给出部分概念的分类结构，逐词翻译和术语定义需另找对应词表。ISO 于 2026 年确认这一版。 [[ISO](https://www.iso.org/standard/56044.html)]
+- **ISO/TS 17938:2014 中医药语言系统的语义网络框架** (2014) — 用来区分中医药概念的类别和类别之间的关系。ISO 另有修订项目，引用已发布的技术规范时请保留 2014 年版号。 [[ISO](https://www.iso.org/standard/61071.html)] [[修订项目](https://www.iso.org/standard/92403.html)]
 
 <a name="catalog-topic-3"></a>
 

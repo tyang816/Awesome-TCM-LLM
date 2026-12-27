@@ -236,7 +236,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 脉象 · Pulse signals（35）
+## 脉象 · Pulse signals（36）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -247,6 +247,7 @@
 | 2026 | 数据 | 两版 WHO 标准中的 49 个脉诊术语中英对照 | [DOI](<https://doi.org/10.5281/zenodo.21858469>) |
 | 2026 | 研究 | Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv） | [论文](<https://arxiv.org/abs/2612.27769>) |
 | 2026 | 研究 | 把脉象与血管年龄指标放在一起研究的方案 | [DOI](<https://doi.org/10.3831/kpi.2026.29.2.155>) |
+| 2026 | 研究 | 脉搏信号分类中的混合神经网络 | [DOI](<https://doi.org/10.1155/jp/2147025>) |
 | 2025 | 研究 | 用脑活动、脉搏和心电信号研究功能性消化不良辨证 | [DOI](<https://doi.org/10.3390/jcm14041072>) |
 | 2025 | 研究 | 神经信号和脉搏信号怎样帮助研究韩医辨证 | [DOI](<https://doi.org/10.1016/j.imr.2025.101257>) |
 | 2025 | 研究 | 韩医针灸病例中的脉力分组与疼痛记录 | [DOI](<https://doi.org/10.2147/jpr.s559379>) |
@@ -278,7 +279,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（154）
+## 针灸 · Acupuncture（155）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -298,6 +299,7 @@
 | 2026 | 研究 | 怎样用多尺度图像特征定位背部穴位 | [DOI](<https://doi.org/10.1007/s00530-026-02270-5>) |
 | 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
 | 2026 | 研究 | MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards | [论文](<https://arxiv.org/abs/2603.23445>) |
+| 2026 | 研究 | 英国针灸师希望获得哪些健康行为支持培训 | [DOI](<https://doi.org/10.1016/j.eujim.2026.102670>) |
 | 2026 | 研究 | 耳穴定位模型如何与人工标注比较 | [DOI](<https://doi.org/10.1016/j.imr.2025.101226>) |
 | 2026 | 研究 | 从症状文本到选穴记录的分层分类 | [DOI](<https://doi.org/10.1016/j.joim.2026.01.003>) |
 | 2026 | 研究 | 手部穴位与反射区的联合图像识别 | [DOI](<https://doi.org/10.1016/j.isci.2026.114938>) |

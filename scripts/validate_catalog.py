@@ -106,6 +106,25 @@ def dataset_alias_matches(item: dict, target: dict | None) -> bool:
     if (not target or item.get("type") != "dataset" or target.get("type") != "dataset"
             or target.get("same_dataset_as") or item.get("id") == target.get("id")):
         return False
+    # Two DataCite registrations can describe a single IEEE DataPort collection.
+    # Require a reviewed match and both DOI records. Never infer it from a title alone.
+    if "registry_match" in item:
+        match = item["registry_match"]
+        if not isinstance(match, dict) or not str(match.get("review_note") or "").strip():
+            return False
+        url = match.get("url")
+        if not isinstance(url, str) or not re.fullmatch(r"https://ieee-dataport\.org/documents/[a-z0-9-]+", url):
+            return False
+        if item.get("doi") == target.get("doi"):
+            return False
+        for row, key in ((item, "source_doi"), (target, "target_doi")):
+            doi = row.get("doi")
+            if not isinstance(doi, str) or not re.fullmatch(r"10\.21227/[a-z0-9]{4}-[a-z0-9]{4}", doi):
+                return False
+            if match.get(key) != doi or not {url, "https://doi.org/" + doi} <= set(row.get("links", {}).values()):
+                return False
+        return all(item.get(field) and item[field] == target.get(field)
+                   for field in ("date", "deposit_title", "deposit_creators", "venue"))
     # A deposit can name the same collection in two ways. Require explicit
     # review, a shared record, and the same independent repository link.
     if "archive_match" in item:
