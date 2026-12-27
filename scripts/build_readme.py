@@ -1485,10 +1485,14 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[{t('19 篇方法实例与 11 份统计口径', '19 studies and 11 reporting units')}]({path}) |")
     if {"hf-biancang", "hf-chattcm", "ds-baize-corpus"} <= index.keys():
         path = "data/research/2026-12-27-model-files.md" + ("" if zh else "#english")
+        versions_link = ""
+        if {"tool-abstention-tcm", "paper-zhongjing-local-tcmeval", "ds-acupunctureeval-hf"} <= index.keys():
+            versions_path = "data/research/2026-12-28-model-versions.md" + ("" if zh else "#english")
+            versions_link = f" · [{t('下载前查版本', 'Check before downloading')}]({versions_path})"
         lines.append(f"| {t('选中医大模型和训练数据', 'Match models to training data')} | "
                      f"[ChatTCM]({index['hf-chattcm']['links']['ChatTCM-7B-Pretrain']}) · "
                      f"[{t('白泽语料', 'Baize corpus')}]({index['ds-baize-corpus']['links']['数据集']}) | "
-                     f"[{t('60 个版本入口与文件类型', '60 repository revisions and file types')}]({path}) |")
+                     f"[{t('60 个版本入口与文件类型', '60 repository revisions and file types')}]({path}){versions_link} |")
     if {"patent-cn104224138a", "patent-cn115171842a", "patent-cn116665849a"} <= index.keys():
         path = "data/research/2026-12-27-patent-families.md" + ("" if zh else "#english")
         pulse = index["patent-cn104224138a"]["links"]["专利"]

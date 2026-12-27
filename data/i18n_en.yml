@@ -645,7 +645,7 @@ hf-chattcm-sft:
   name_en: ChatTCM-7B-SFT
 hf-lingdan:
   title_en: Lingdan
-  summary_en: The Lingdan 13B base and prescription-recommendation releases each list three weight shards.
+  summary_en: The original Lingdan 13B base and prescription models each have three weight shards. A third party lists twelve base GGUF files and eleven prescription GGUF files.
 hf-shennong:
   title_en: ShenNong-TCM-LLM
   summary_en: A rank-16 LoRA release for LLaMA. The model card links to the v0.2 instruction set and describes how the team generated it.
@@ -8729,7 +8729,7 @@ hkbu-smartphone-telehealth-thesis-2024:
   - Hong Kong Baptist University
 hf-zhongyi315:
   title_en: zhongyi315
-  summary_en: A rank-16 LoRA update for TCM questions, pattern identification and formula analysis. It requires the matching DeepSeek-R1-Distill-Llama-8B base. No independent evaluation or redistribution licence was verified.
+  summary_en: The main directory lists about 168 MB of tuning parameters for DeepSeek-R1-Distill-Llama-8B. Three similarly named releases from the same account do not list weight files.
 paper-avdd-tcmi-2026:
   title_en: 'When audio-visual deep learning meets TCM facial inspection: A novel depression detection method for Chinese population'
   summary_en: This multimodal study combines features from facial regions with audio and video cues. Review cohort composition and splitting procedures before comparing results. The study does not support individual diagnosis.
@@ -14941,7 +14941,7 @@ tool-pain-trial-retrieval:
   summary_en: The archive lists a reproducibility package for finding and checking evidence across pain trial reports and registrations.
 tool-acugrl-zenodo:
   name_en: '8-K/AcuGRL: AcuGRL: Knowledge-Guided Heterogeneous Graph Representation Learning for Exploring regularity in acupuncture records with auxiliary information'
-  summary_en: The project learns representations of points and disease phenotypes in a heterogeneous graph. Zenodo links to the AcuGRL tag on GitHub.
+  summary_en: AcuGRL represents points and disease phenotypes in a graph. A pinned release lists five Python scripts and three edge lists for tasks including node classification, link prediction and recommendation.
 tool-acupuncture-vertigo-registry:
   name_en: 'Acupuncture clinical trial registration for vertigo: a descriptive multi-registry comparison of ClinicalTrials.gov, ChiCTR and ITMCTR (2015-2026) - data, code and manuscript'
   summary_en: Version 2.0 uses the same six concepts in condition fields across three registries. The authors report 705 records retrieved and 38 trials retained.
@@ -14979,3 +14979,75 @@ person-cdutcm-yin-tao:
   summary_en: The university identifies Tao Yin as an associate professor. His work connects brain imaging and clinical information and examines decisions involving AI.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
+paper-pmid-18601864:
+  name_en: '[Practice of Chinese-English computer-aided translation of traditional Chinese medicine]'
+  summary_en: This 2008 article looks at computer-assisted translation of Chinese medicine before the rise of generative models.
+paper-pmid-16009122:
+  name_en: '[Disposal of dittograph and repeated structure in Chinese-English translation for traditional Chinese medicine]'
+  summary_en: The paper focuses on repeated words and constructions in Chinese medicine translation. The examples can help test whether omission changes meaning.
+paper-pmid-15885184:
+  name_en: '[Words expressing category in Chinese-English translation of traditional Chinese medicine]'
+  summary_en: The article examines class terms in Chinese medicine translation. It offers a starting point for checking whether English wording preserves the category of a concept.
+paper-pmid-15339460:
+  name_en: '[Exploring into the principles of Chinese-English translation of traditional Chinese medicine]'
+  summary_en: This 2004 article examines principles of Chinese–English translation in Chinese medicine. It may inform the choice of criteria for evaluating machine translations.
+paper-pmid-35894147:
+  name_en: 'Tongue Manifestation in Patients with Osteonecrosis of the Femoral Head: A Cross-sectional Study'
+  summary_en: This cross-sectional study selected cases from an osteonecrosis registry and used an imaging device to record shape, body color, coating thickness, coating color and moisture.
+paper-pmid-37854324:
+  name_en: Tongue texture may contribute to the assessment of malignant risk of thyroid nodules
+  summary_en: The authors used TFDA-1 for capture and TDAS 2.0 for analysis, comparing tongue texture across thyroid nodule groups.
+paper-pmid-23737824:
+  name_en: Tongue color analysis for medical application
+  summary_en: The study assigns each tongue pixel to one of twelve representative colors and summarizes each image by their proportions.
+paper-pmid-32817820:
+  name_en: 'Tongue features of patients with coronavirus disease 2019: a retrospective cross-sectional study'
+  summary_en: Investigators selected tongue images from a COVID-19 symptom database in Tianjin. Experts assessed body color, coating color, shape and coating features.
+paper-pmid-24058014:
+  name_en: Detecting diabetes mellitus and nonproliferative diabetic retinopathy using tongue color, texture, and geometry features
+  summary_en: This early study extracted color, texture and geometry from tongue images for classification experiments on diabetes and nonproliferative diabetic retinopathy.
+paper-pmid-28550741:
+  name_en: Exploring syndrome differentiation using non-negative matrix factorization and cluster analysis in patients with atopic dermatitis
+  summary_en: The Korean team screened 80 people and enrolled 73. It used nonnegative matrix factorization and clustering to explore symptom patterns in atopic dermatitis.
+paper-pmid-23193251:
+  name_en: A new tongue colorchecker design by space representation for precise correction
+  summary_en: Researchers selected reference colors from tongue images and designed a dedicated color chart to study correction accuracy.
+preprint-tcm-multi-turn-prompts:
+  name_en: Large Language Models for Traditional Chinese Medicine Question Answering
+  summary_en: This preprint compares a sequence of context-building prompts with baseline prompting for Chinese medicine questions.
+paper-tcm-textbook-mqm:
+  name_en: 'Quality Assessment of Large Language Models Empowering Traditional Chinese Medicine English Translation: A Comparative Study with Online Translation Tools'
+  summary_en: Two translation experts rated terminology, omissions, mistranslations and grammar in translations of a selected textbook passage.
+paper-tcm-insert-ner:
+  name_en: Entity Recognition in Traditional Chinese Medicine Package Inserts Based on Large Language Models
+  summary_en: The study uses DeepSeek-V3.2-exp and iteratively adds domain knowledge and reasoning rules to prompts for identifying entities in package inserts.
+paper-tcm-diagnosis-tutor:
+  name_en: A large language model tutor in Chinese medicine diagnosis education
+  summary_en: A tutoring system built on ERNIE Bot 3.5 offered questions, case analysis and practice. A quasi-experiment followed two groups of 32 students for twelve weeks.
+paper-bencao-llm-knowledge:
+  name_en: Large language models and health preservation knowledge in the Bencao Gangmu
+  summary_en: The paper considers how large language models might organize and transmit knowledge about health preservation in the Bencao Gangmu.
+paper-tcm-prevention-teaching-graph:
+  name_en: A Knowledge Graph-Constrained Large Language Model Approach to Preventive Medicine Course Reform at Universities of Chinese Medicine
+  summary_en: The teaching paper discusses a graph-constrained language model approach to preventive medicine courses at Chinese medicine universities.
+preprint-mac-tcm-zbn:
+  name_en: A knowledge graph-constrained multi-agent workflow for constructing a benchmark for large language model evaluation in traditional Chinese medicine
+  summary_en: The preprint presents ZBN-Bench. A graph with 3,300 nodes and 12,370 edges constrains question generation. Four experts independently rated a sample of 300 items.
+preprint-tcm-progressive-qwen3:
+  name_en: A Progressive Chain-of-Thought Augmentation Training Framework for a Large Language Model of Traditional Chinese Medicine
+  summary_en: This preprint separates training of Qwen3-8B into domain pretraining, instruction tuning and explicit supervision of reasoning steps.
+paper-zhongjing-local-tcmeval:
+  name_en: 'ZhongJing: A Locally Deployed Large Language Model for Traditional Chinese Medicine and Corresponding Evaluation Methodology: A Large Language Model for data fine-tuning in the field of Traditional Chinese Medicine, and a new evaluation method called TCMEval are proposed'
+  summary_en: This conference paper by Jinyang Zhu and colleagues describes a locally deployed ZhongJing model and an evaluation method named TCMEval.
+paper-deepseek-tcm-terms:
+  name_en: 'Traditional Chinese Medicine Terminology Translation via Large Language Model: A DeepSeek-Based Study'
+  summary_en: The article discusses accuracy, consistency, interdisciplinary collaboration and quality control when translating Chinese medicine terms with DeepSeek.
+tool-abstention-tcm:
+  name_en: 'Controllable Abstention and Confidence Calibration for Medical LLMs: A Preregistered Research Program with a Traditional Chinese Medicine Transfer Study'
+  summary_en: This release contains code and per-run results on abstention and confidence calibration, including a transfer study on Chinese medicine. Compare accuracy on answered questions across familiar and held-out sets.
+ds-korean-medicine-prescription:
+  name_en: Korean medicine prescription file inventory
+  summary_en: Access requires approval. The directory lists ten training shards in Parquet format. The listing does not establish the numbers of prescriptions or patients.
+ds-acupunctureeval-hf:
+  name_en: AcupunctureEval file inventory
+  summary_en: The repository separates text questions, visual questions and video. It lists 1,216 MP4 files. File access requires publisher approval.

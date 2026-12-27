@@ -175,7 +175,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（589）
+## 数据版本与访问（591）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -193,6 +193,7 @@
 | 2026 | 针灸疼痛试验 · 大模型抽取信息的核查材料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.24741451>) |
 | 2026 | 针刺手法视频标注与教学评估表 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) · [出处](<https://doi.org/10.6084/m9.figshare.31878754.v1>) |
 | 2026 | 针灸与溃疡性结肠炎咨询的五模型评分资料 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) · [出处](<https://doi.org/10.57760/sciencedb.014xy>) |
+| 2026 | AcupunctureEval 针灸问答与视频目录 · 411f1771 · 文件受限 | [记录](<https://huggingface.co/datasets/hf-anon-9-1/AcupunctureEval>) |
 | 2026 | 东亚医学协会医学古典文本 · 可查目录 | [记录](<https://aeam.jp/koten/>) |
 | 2026 | 东亚医学协会针灸经络图版库 · 公开图像目录 | [记录](<https://aeam.jp/keiraku/>) |
 | 2026 | 根尖周炎文献中的 49 张中药处方 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/gybscbscfm/1>) · [出处](<https://doi.org/10.17632/gybscbscfm.1>) |
@@ -654,6 +655,7 @@
 | 2023 | 黑龙江主要中药材品种与别名表（1979–1984） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.iga.00566>) |
 | 2023 | Huatuo-26M 大规模中文医疗问答 · 90ce6169 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/Huatuo26M-Lite/tree/90ce61699e90568db82cdce4c4035c6918d70aa6>) · [出处](<https://aclanthology.org/2025.findings-naacl.211/>) |
 | 2023 | ITCM 整合中医药与药效转录组平台 · 文件可见 | [记录](<http://itcm.biotcm.net/>) · [出处](<https://doi.org/10.1093/bib/bbad027>) |
+| 2023 | 韩医处方资料的申请与文件目录 · 17a8982a · 文件受限 | [记录](<https://huggingface.co/datasets/brainer/korean-medicine-prescription>) |
 | 2023 | MedChatZH 中医问诊数据集 · c3ec8b78 · 文件可见 | [记录](<https://huggingface.co/datasets/tyang816/MedChatZH>) · [版本](<https://huggingface.co/datasets/tyang816/MedChatZH/tree/c3ec8b78a39f103e8b608a44d092baea00485769>) |
 | 2023 | 宁波中药果实图像集 NB-TCM-CHM · 2 · 核对发布页 | [记录](<https://doi.org/10.17632/2kjmzjyrmd.2>) · [出处](<https://doi.org/10.1016/j.dib.2024.110405>) |
 | 2023 | 内蒙古自治区民族药目录 · 公开文本 | [记录](<https://ylbzj.nmg.gov.cn/zwgk/zfxxgk/fdzdgknr/bmwj/202312/P020231225623619008689.pdf>) |

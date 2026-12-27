@@ -410,10 +410,13 @@ items:
     DOI: https://doi.org/10.1186/s13020-025-01295-8
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - person-li-shao
   - person-zhang-peng-thu
+  - surv-wangl2025
+  - paper-pmid-38951913
+  - tcm-ds
   first_author: Lan Wang
   license_note: The version of record is listed as CC BY 4.0 by Crossref. Check separate permissions for data and model weights.
   doi: 10.1186/s13020-025-01295-8
@@ -535,10 +538,11 @@ items:
     论文: https://doi.org/10.2196/87237
     JMIR: https://medinform.jmir.org/2026/1/e87237
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41818740/
+    预印本: https://doi.org/10.2196/preprints.87237
   align_note: 主链 DOI，JMIR 备选
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.2196/87237
   related_ids:
   - paper-pmid-42984981
@@ -546,6 +550,22 @@ items:
   - liu2025-constitution-tongue
   - paper-pmid-36374441
   - qibo
+  - paper-pmid-37854324
+  - shizhengpt
+  paper_title: 'Application of a Large Visual Language Model on Tongue Image Description Generation and Physical Constitution Reasoning in Traditional Chinese Medicine (TongueVLM): Model Development and Validation Study'
+  authors:
+  - Chengdong Peng
+  - Jun Gao
+  - Nuo Yang
+  - Yong Wang
+  - Renming Chen
+  - Changwu Dong
+  first_author: Chengdong Peng
+  pages: e87237
+  date: 2026.03.12
+  pmid: '41818740'
+  volume: '14'
+  access_checked_at: '2026-12-28'
 - id: xinghe
   name: 杏核 (Xinghe)
   year: 2026
@@ -1137,9 +1157,10 @@ items:
     版本 fb0a6e45: https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927
     版本 86871c8f: https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark/tree/86871c8fb48f0a678efe839cebe1936ed4dcf495
     版本 eba6bb64: https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni/tree/eba6bb64df2712c856a4b905e4fa4835eb558e4d
+    预印本登记: https://doi.org/10.48550/arxiv.2508.14706
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.18653/2026.findings-emnlp.2037
   related_ids:
   - shizhen-pretrain
@@ -1148,6 +1169,8 @@ items:
   - hf-shizhengpt
   - ds-shizhen-sft
   - ds-tcm-text-exams
+  - hf-medchatzh
+  - tonguevlm
   paper_title: 'ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine'
   authors:
   - Junying Chen
@@ -1331,7 +1354,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/40056842
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1016/j.compbiomed.2025.109887
   pmid: '40056842'
   paper_title: 'TCM-KLLaMA: Intelligent generation model for Traditional Chinese Medicine Prescriptions based on knowledge graph and large language model'
@@ -1364,6 +1387,9 @@ items:
   - tcm-gpt
   - paper-pmid-41734640
   - paper-pmid-34570706
+  - tcm-ds
+  - ds-korean-medicine-prescription
+  - ds-acugrl
 - id: tcm-ladder
   name: TCM-Ladder
   year: 2025
@@ -1462,7 +1488,9 @@ items:
     DOI: https://doi.org/10.2196/75279
   type: resource
   status: published
-  verified_at: '2026-08-02'
+  verified_at: '2026-12-28'
+  related_ids:
+  - tcm-ds
 - id: renshu-ai
   name: 仁术AI (RenShu-AI)
   year: 2025
@@ -1497,7 +1525,7 @@ items:
     版本 305d040d: https://huggingface.co/CMLM/ZhongjingGPT1_13B/tree/305d040d71bb401682c3464339f3d2bed8733d91
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: 'ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine'
   doi: 10.26599/tst.2025.9010046
   authors:
@@ -1530,6 +1558,16 @@ items:
   - person-wang-haofen
   - person-zhang-wenqiang
   - hf-zhongjing
+  - paper-pmid-37324451
+  - tcm-sleep-anfis
+  - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
+  - chatgpt-tcm-feasibility
+  - cpmi-chatglm
+  - medchatzh
+  - huatuogpt
+  - surv-pmid-37417927
+  - preprint-tcm-multi-turn-prompts
+  - paper-zhongjing-local-tcmeval
   access_checked_at: '2026-12-27'
 - id: tianyi
   name: 天医 (Tianyi)
@@ -1607,12 +1645,13 @@ items:
     版本 cd3e8614: https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct/tree/cd3e86142ed04a6d2d40b262e8bf36c3c3b267bc
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   venue: IEEE Journal of Biomedical and Health Informatics
   related_ids:
   - surv-tcm-xai
   - tonguevlm
   - hf-biancang
+  - dfglm-tcm
   access_checked_at: '2026-12-27'
 - id: zmt-m1
   name: 智明堂 (ZMT-M1)
@@ -1634,14 +1673,30 @@ items:
     TCM-PQ-Exam: https://tcmeval.bamaidical.com/leaderboard
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - ds-tcm-eval
+  - paper-zhongjing-local-tcmeval
+  - tool-abstention-tcm
   paper_title: 'TCM-Eval: An Expert-Level Dynamic and Extensible Benchmark for Traditional Chinese Medicine'
   first_author: Zihao Cheng
   doi: 10.48550/arXiv.2511.07148
   paper_version: v2
   license_note: The project leaderboard lists ZMT-M1 as closed. Public results and the preprint do not grant access to weights or exam questions.
+  authors:
+  - Zihao Cheng
+  - Yuheng Lu
+  - Huaiqian Ye
+  - Zeming Liu
+  - Minqi Wang
+  - Jingjing Liu
+  - Zihan Li
+  - Wei Fan
+  - Yuanfang Guo
+  - Ruiji Fu
+  - Shifeng She
+  - Gang Wang
+  - Yunhong Wang
 - id: baize-tcm
   name: 白泽 (Baize-TCM-LLM)
   year: 2025
@@ -1671,6 +1726,7 @@ items:
   related_ids:
   - ds-baize-corpus
   - hf-baize
+  - paper-bencao-llm-knowledge
   access_checked_at: '2026-12-28'
 - id: zhifangdantai
   name: 知方丹台 (ZhiFangDanTai)
@@ -1756,7 +1812,7 @@ items:
     附件集合: https://doi.org/10.6084/m9.figshare.c.8150720.v1
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: 'TCM-DS: a large language model for intelligent traditional Chinese medicine edible herbal formulas recommendations'
   pmid: '41243110'
   authors:
@@ -1788,6 +1844,12 @@ items:
   base_model_note: 'Methods: DeepSeek-LLM-7B. Abstract: DeepSeek R1. Checkpoint not independently verified.'
   related_ids:
   - paper-pmid-42649519
+  - tcm-gpt
+  - paper-ptm-2018
+  - tcm-kllama
+  - yaoshi-rag
+  - gastro-tcm
+  - dfglm-tcm
 - id: tcm-visresolve
   name: TCM-VisResolve (TCM-VR)
   year: 2025
@@ -2436,6 +2498,8 @@ items:
   - patent-cn120596623a
   - ds-tcm-explanation-ratings
   - patent-cn117854713a
+  - zhongjing
+  - preprint-tcm-multi-turn-prompts
   authors:
   - Yang Tan
   - Zhixing Zhang
@@ -2487,10 +2551,11 @@ items:
     Lingdan-PR: https://huggingface.co/TCMLLM/Lingdan-13B-PR
   type: resource
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   related_ids:
   - lingdan-jamia
   - hf-lingdan
+  - lingdan-v2
 - id: lingdan-v2
   name: 灵丹-V2 (Lingdan-V2)
   year: 2026
@@ -2522,6 +2587,9 @@ items:
     版本 9c62a2e3: https://huggingface.co/TCMLLM/Lingdan-4B-Base/tree/9c62a2e3b0a31195e3f75618d229aadf243c67dd
     版本 02bda921: https://huggingface.co/TCMLLM/Lingdan-8B-Base/tree/02bda921ab287337fc916914f8674da4cdf2ae33
     版本 15735d9e: https://huggingface.co/TCMLLM/Lingdan-14B-Base/tree/15735d9e71903ec5a977db12224b772451b07544
+    预印本登记: https://doi.org/10.48550/arxiv.2610.14705
+    8B-R1 量化版文件表: https://huggingface.co/mradermacher/Lingdan-8B-R1-GGUF/tree/81e5428065e8859e2111d1f55d3749978d7ed6e5
+    8B-R1 量化版上一提交: https://huggingface.co/mradermacher/Lingdan-8B-R1-GGUF/tree/15d4daed482ce1bec4039fcf1b0c4c323e2022bf
   type: resource
   status: published
   verified_at: '2026-12-28'
@@ -2640,8 +2708,8 @@ items:
     declared_license: apache-2.0
     evidence: model-card-and-file-list
   - repo: mradermacher/Lingdan-8B-R1-GGUF
-    revision: 15d4daed482ce1bec4039fcf1b0c4c323e2022bf
-    checked_at: '2026-12-26'
+    revision: 81e5428065e8859e2111d1f55d3749978d7ed6e5
+    checked_at: '2026-12-28'
     variant: GGUF
     base_repo: TCMLLM/Lingdan-8B-R1
     gguf_files: 12
@@ -2649,6 +2717,11 @@ items:
     declared_license: apache-2.0
     evidence: model-card-and-file-list
   access_checked_at: '2026-12-28'
+  related_ids:
+  - preprint-tcm-progressive-qwen3
+  - hf-lingdan
+  - lingdan
+  - hf-dao1
 - id: dfglm-tcm
   name: DFGLM-TCM
   year: 2026
@@ -2668,7 +2741,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/42665833
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: 'DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice'
   pmid: '42665833'
   authors:
@@ -2715,6 +2788,13 @@ items:
   - surv-ren2025
   - surv-xiang2025-kg-classics
   - medchatzh
+  - paper-pmid-41606625
+  - surv-pmid-38715181
+  - biancang
+  - acukg
+  - surv-pmid-37417927
+  - preprint-mac-tcm-zbn
+  - tcm-ds
 - id: bigdatatcm
   name: 大数中医 (BigDataTCM)
   year: 2024
@@ -2795,6 +2875,7 @@ items:
   - paper-pmid-40176367
   - paper-pmid-39253696
   - paper-cfhr-tcm
+  - tcm-ds
 - id: cpmi-chatglm
   name: CPMI-ChatGLM
   year: 2024
@@ -2816,6 +2897,7 @@ items:
   - paper-tcm2vec
   - performance-assessment-chatgpt-4
   - paper-doi-9b551364d0a0
+  - zhongjing
 - id: tcm-ftp
   name: TCM-FTP
   year: 2024
@@ -3021,6 +3103,7 @@ items:
   - tcm-case-qa
   - surv-pmid-34247564
   - tcm-llm-acu-eval
+  - zhongjing
 - id: evi-bert
   name: Evi-BERT
   year: 2024
@@ -3376,10 +3459,11 @@ items:
     代码: https://github.com/FreedomIntelligence/HuatuoGPT
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - surv-yip2025
   - tcm-epidemic-qa
+  - zhongjing
 - id: qizhengpt
   name: 启真医学大模型 (QiZhenGPT)
   year: 2023
@@ -4816,7 +4900,7 @@ items:
     引用题录: https://api.crossref.org/works/10.1142/s0192415x25500259
   type: survey
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1142/s0192415x25500259
   pmid: '40374369'
   paper_title: Advancements in Artificial Intelligence-Driven Diagnostic Models for Traditional Chinese Medicine
@@ -4876,6 +4960,7 @@ items:
   - surv-pmid-34247564
   - surv-pmid-37417927
   - surv-pmid-38715181
+  - gastro-tcm
 - id: surv-yip2025
   name: 'Yip et al. 2025: 中西医结合 LLM 进展与挑战'
   year: 2025
@@ -5248,6 +5333,7 @@ items:
   - paper-pmid-30376987
   - paper-pmid-35966837
   - paper-pmid-35178107
+  - paper-pmid-28550741
 - id: surv-gu2013
   name: 'Gu & Chen 2013: 生物信息学遇见中医'
   year: 2013
@@ -5714,6 +5800,7 @@ items:
   - paper-pmid-41436487
   - paper-pmid-26910512
   - ds-tcmeval-sdt
+  - tool-abstention-tcm
   doi: 10.6084/m9.figshare.29651261.v3
   concept_doi: 10.6084/m9.figshare.29651261
   release_history:
@@ -6101,6 +6188,7 @@ items:
   - paper-pmid-40082443
   - ds-tcmeval-pa
   - ds-tcm-clinical-reason
+  - preprint-mac-tcm-zbn
   release_history:
   - version: v1
     doi: 10.6084/m9.figshare.27184596.v1
@@ -6133,6 +6221,7 @@ items:
   links:
     数据集: https://huggingface.co/datasets/CMLM/ZhongJing-OMNI
     项目说明: https://github.com/pariskang/ZhongJing-OMNI
+    核对版本 873206cf: https://huggingface.co/datasets/chen30w/ZhongJing-OMNI/tree/873206cf5695e489bf52d54a1858cdee46a89007
   type: dataset
   year: 2024
   status: published
@@ -6157,6 +6246,8 @@ items:
     scope: Full public file listing, no benchmark payload found
     matching_files: 4
     basis: Hub blob IDs or LFS SHA-256
+  related_ids:
+  - hf-shizhengpt
 - id: ds-med-exam
   name: Medical-LLMs-Chinese-Exam
   section: 考试数据集
@@ -6478,10 +6569,11 @@ items:
     固定版本: https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT/tree/718596f04350cc6c4c7735f8d62899a5a1649cb8
     预印本表格: https://arxiv.org/html/2508.14706v1
     项目说明: https://github.com/FreedomIntelligence/ShizhenGPT/tree/e0644499d22db211e3363337afe236b47246a51e
+    另存目录对照: https://huggingface.co/datasets/CarsonnnNN/TCM-Instruction-Tuning-ShizhenGPT/tree/c1c08f6159e997372fdb55a5cd5fdae6f478f330
   type: dataset
   year: 2025
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   hf_releases:
   - repo: FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT
     revision: 718596f04350cc6c4c7735f8d62899a5a1649cb8
@@ -6494,7 +6586,8 @@ items:
   access: public-files
   related_ids:
   - shizhengpt
-  access_checked_at: '2026-12-27'
+  - hf-shizhengpt
+  access_checked_at: '2026-12-28'
 - id: ds-tcmchat-600k
   name: TCMChat-dataset-600k
   section: 指令/对话数据集
@@ -6787,6 +6880,7 @@ items:
   - ds-tcm-explanation-ratings
   - paper-pmid-30376987
   - patent-cn117854713a
+  - paper-pmid-28550741
 - id: ds-tcm-lung
   name: TCM-Lung
   type: dataset
@@ -7060,6 +7154,8 @@ items:
     Lingdan-13B-Base: https://huggingface.co/TCMLLM/Lingdan-13B-Base
     Lingdan-13B-PR: https://huggingface.co/TCMLLM/Lingdan-13B-PR
     代码: https://github.com/TCMAI-BJTU/LingdanLLM
+    13B 处方版 GGUF: https://huggingface.co/mradermacher/Lingdan-13B-PR-GGUF/tree/f29d330eca0acb7d2b6036405e3b68a1e0f2ce11
+    13B 底座 GGUF: https://huggingface.co/mradermacher/Lingdan-13B-Base-GGUF/tree/554ef29e665742ad61737a9392ab4643b9843c9a
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2024
@@ -7067,7 +7163,7 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   hf_releases:
   - repo: TCMLLM/Lingdan-13B-Base
     revision: eba505414b932dcac1c4060c4dd08fe14b7ca759
@@ -7085,13 +7181,14 @@ items:
     weight_files: 3
   source_revision: eba505414b932dcac1c4060c4dd08fe14b7ca759
   license_note: HF metadata for TCMLLM/Lingdan-13B-Base lists apache-2.0. Check upstream terms separately.
-  summary_zh: 13B 底座与处方推荐版各列 3 个权重分片。使用时核对仓库版本和模型用途。
+  summary_zh: 原团队的灵丹 13B 底座和处方版各有 3 个权重分片。第三方另外提供 12 个底座 GGUF 文件和 11 个处方版 GGUF 文件。
   related_ids:
   - lingdan
+  - lingdan-v2
   gguf_conversions:
   - repo: mradermacher/Lingdan-13B-Base-GGUF
     revision: 554ef29e665742ad61737a9392ab4643b9843c9a
-    checked_at: '2026-12-26'
+    checked_at: '2026-12-28'
     variant: GGUF
     base_repo: TCMLLM/Lingdan-13B-Base
     gguf_files: 12
@@ -7100,7 +7197,7 @@ items:
     evidence: model-card-and-file-list
   - repo: mradermacher/Lingdan-13B-PR-GGUF
     revision: f29d330eca0acb7d2b6036405e3b68a1e0f2ce11
-    checked_at: '2026-12-26'
+    checked_at: '2026-12-28'
     variant: GGUF
     base_repo: TCMLLM/Lingdan-13B-PR
     gguf_files: 11
@@ -7108,7 +7205,7 @@ items:
     declared_license: apache-2.0
     evidence: model-card-and-file-list
   access: public-weights
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-28'
 - id: hf-shennong
   name: ShenNong-TCM-LLM
   title_zh: 神农
@@ -7283,6 +7380,9 @@ items:
   access_checked_at: '2026-12-28'
   related_ids:
   - shizhengpt
+  - ds-acupunctureeval-hf
+  - ds-shizhen-sft
+  - ds-zhongjing-omni
 - id: hf-tcmchat
   name: TCMChat
   title_zh: TCMChat
@@ -7327,6 +7427,7 @@ items:
     版本 305d040d: https://huggingface.co/CMLM/ZhongjingGPT1_13B/tree/305d040d71bb401682c3464339f3d2bed8733d91
     版本 4174d275: https://huggingface.co/CMLM/ZhongJing-2-1_8b/tree/4174d2755677b5fb3f9339ba6a31cb31d8f4052e
     版本 a96f8540: https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge/tree/a96f8540b7d23a7c72e66ded2b534a065577864c
+    1.8B 版本 DOI: https://doi.org/10.57967/hf/2548
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2025
@@ -7360,6 +7461,8 @@ items:
   related_ids:
   - hf-cmll-zhongjing-13b-merged
   - zhongjing
+  - paper-zhongjing-local-tcmeval
+  - hf-zhongyi315
   matching_releases:
   - repo: yanderong/ZhongJing-2-1_8b
     revision: e784380badf95bab4c1a8136de28aad3f6f49b91
@@ -7391,7 +7494,7 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   hf_releases:
   - repo: tyang816/MedChatZH
     revision: 7f285beb0fdceb2c7358e1a27d43b1277c35d2ab
@@ -7405,6 +7508,8 @@ items:
   related_ids:
   - medchatzh
   - ds-medchatzh
+  - hf-zhongyi315
+  - shizhengpt
   summary_zh: 作者提供 Safetensors 和 PyTorch 两种格式的权重文件，每个约 14 GB。按加载工具选择一种即可。另有第三方提供 12 个 GGUF 文件，量化效果需单独评测。项目限定非商业研究用途。
   gguf_conversions:
   - repo: mradermacher/MedChatZH-GGUF
@@ -9173,6 +9278,7 @@ items:
     版本 324816c7: https://huggingface.co/Suprit/Zhongjing-LLaMA-lora/tree/324816c72d8a0152a7cf608360dd19d07c3375d4
     版本 8fa1e6e6: https://huggingface.co/Suprit/Zhongjing-LLaMA-reward-v1/tree/8fa1e6e6ff216b4336b8d3664cb8b6d5d2569df3
     版本 20ad72ce: https://huggingface.co/datasets/Suprit/CMtMedQA/tree/20ad72ce62bfa4ffb7a6f79740b6e42405fd195d
+    预印本登记: https://doi.org/10.48550/arxiv.2308.03549
   type: resource
   status: published
   verified_at: '2026-12-28'
@@ -9187,6 +9293,7 @@ items:
   - tree-organized-qa
   - tcm-3ceval
   - hf-zhongjing-acp
+  - paper-zhongjing-local-tcmeval
   hf_releases:
   - repo: Suprit/Zhongjing-LLaMA-base
     revision: 1b53d10b830b864d88032ae467016f8a1d7ba239
@@ -13454,6 +13561,7 @@ items:
   - paper-pmid-41797935
   - paper-pmid-33739620
   - paper-acupuncture-schema-qa
+  - dfglm-tcm
   doi: 10.1093/jamia/ocaf179
   paper_title: 'AcuKG: a comprehensive knowledge graph for medical acupuncture'
   authors:
@@ -15367,6 +15475,7 @@ items:
   access_checked_at: '2026-12-28'
   related_ids:
   - paper-pmid-41022952
+  - paper-pmid-23737824
 - id: ds-tcm19w-sft-part
   name: TCM_19W_DataSet-SFT (part)
   type: dataset
@@ -15546,6 +15655,8 @@ items:
   related_ids:
   - who-tcm-terms-2022
   - paper-vacmi-llm
+  - paper-tcm-textbook-mqm
+  - paper-tcm-insert-ner
 - id: ds-tcm-prompt-lang
   name: TCM Term Prompt-Language Responses
   type: dataset
@@ -15560,7 +15671,7 @@ items:
     WHO 2007: https://iris.who.int/handle/10665/206952
     WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   venue: Zenodo
   orgs: []
   source_revision: 10.5281/zenodo.22208550
@@ -15592,6 +15703,7 @@ items:
   related_ids:
   - who-wpro-tm-2007
   - who-tcm-terms-2022
+  - paper-deepseek-tcm-terms
 - id: ds-herb-efficacy-relations
   name: Chinese Herbal Efficacy Relations
   type: dataset
@@ -18447,7 +18559,7 @@ items:
     版本 DOI: https://doi.org/10.57760/sciencedb.j00001.00213
     来源说明: https://www.scidb.cn/en/detail?dataSetId=798559406290632704
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   source_revision: 10.57760/sciencedb.j00001.00213
   access: check-provider
   license_note: ScienceDB registration lists CC BY 4.0. Check the underlying terminology sources separately.
@@ -18468,6 +18580,7 @@ items:
   - who-wpro-tm-2007
   - wfcms-cn-en-terms
   - paper-tcm-terms-sciencedb-2021
+  - paper-pmid-15885184
 - id: ds-km-exam
   name: 健康成人韩医诊察数据集
   type: dataset
@@ -18864,6 +18977,7 @@ items:
   - paper-pmid-17281544
   - paper-doi-279ed74a9b1a
   - surv-doi-b384239d6718
+  - zhongjing
 - id: ds-tcmtoxdb
   name: TCMToxDB
   type: dataset
@@ -20310,7 +20424,7 @@ items:
     网站: https://www.who.int/publications/i/item/9789240042322
     PDF: https://iris.who.int/bitstream/handle/10665/352306/9789240042322-eng.pdf
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   isbn: '9789240042322'
   pages: '453'
   license_note: WHO publication. Check its rights notice separately from third-party research datasets.
@@ -20320,6 +20434,7 @@ items:
   - ds-tcm-prompt-lang
   - ds-tcm-terminology-variation-six-models
   - ds-tcm-term-llm-eval
+  - paper-pmid-15339460
 - id: wujutong-skill
   name: 吴鞠通温病技能
   type: resource
@@ -20917,6 +21032,8 @@ items:
     declared_license: apache-2.0
     checked_at: '2026-12-28'
   access_checked_at: '2026-12-28'
+  related_ids:
+  - hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a
 - id: qwen35-9b-tcm-cpt
   name: Qwen3.5-9B 中医继续预训练
   type: resource
@@ -21184,13 +21301,15 @@ items:
   links:
     权重: https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-SFT-R2
   status: published
-  verified_at: '2026-11-05'
+  verified_at: '2026-12-28'
   orgs:
   - Xxiao2023 (Hugging Face)
   access: public-weights
   license_note: 模型卡未声明；不能推定无限制再利用
   source_revision: ddbeda6283f2ca96bc43d02d687f148ea6c63a6c
   evidence_level: repository-api-and-card
+  related_ids:
+  - hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a
 - id: mimo-tcm-andrology-lora
   name: MiMo-9B-TCM-Andrology-LoRA
   type: resource
@@ -30151,7 +30270,7 @@ items:
     评测: https://acupunctureeval.daytime001.xin
     HTML: https://arxiv.org/html/2611.05399v1
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: 'AcupunctureBench: A Multimodal Benchmark for Evaluating Generative Models in the Acupuncture Domain'
   authors:
   - Shusheng Li
@@ -30176,6 +30295,7 @@ items:
   related_ids:
   - person-ren-haiyan
   - person-pan-xingfang
+  - ds-acupunctureeval-hf
 - id: alpha-tcm
   name: 'Alpha-TCM: A Nine-Layer Framework for TCM-Guided Multimodal Inference and Structured-Prior Auditing'
   type: resource
@@ -36578,6 +36698,9 @@ items:
   license_note: HF metadata for CMLM/Dao1-30b-a3b has no specific licence tag. Check upstream terms separately.
   access: public-weights
   access_checked_at: '2026-12-28'
+  related_ids:
+  - paper-tcm-diagnosis-tutor
+  - lingdan-v2
 - id: ds-tcm-evibase
   name: TCM-EviBase
   type: dataset
@@ -42635,6 +42758,7 @@ items:
   - paper-pmid-29502851
   - paper-pmid-30376987
   - paper-pmid-43223736
+  - zhongjing
 - id: paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565
   name: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine
   type: resource
@@ -43932,6 +44056,10 @@ items:
   license_note: HF metadata for Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029 has no specific licence tag. Check upstream terms separately.
   access: public-weights
   access_checked_at: '2026-12-28'
+  related_ids:
+  - preprint-tcm-progressive-qwen3
+  - tcm-qwen25-7b-sft
+  - tcm-qwen35-9b-sft-r2
 - id: repo-kiang-tcml-2020-cdb6ca77
   name: kiang/tcml
   type: dataset
@@ -45532,7 +45660,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/37324451/
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10264574/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   pmid: '37324451'
   paper_title: The construction of a TCM knowledge graph and application of potential knowledge discovery in diabetic kidney disease by integrating diagnosis and treatment guidelines and real-world clinical data
   authors:
@@ -45565,6 +45693,7 @@ items:
   - paper-pmid-36053574
   - tree-organized-qa
   - paper-pmid-36660407
+  - zhongjing
 - id: paper-pmid-36053574
   name: 'Leveraging Representation Learning for the Construction and Application of a Knowledge Graph for Traditional Chinese Medicine: Framework Development Study'
   title_zh: 从中医诊疗记录构建知识图谱和学习实体表示
@@ -45789,6 +45918,8 @@ items:
   - paper-doi-670f0529da83
   - paper-doi-dd8a818d1f50
   - paper-pmid-33562368
+  - paper-pmid-23737824
+  - paper-pmid-24058014
 - id: paper-pmid-15490827
   name: Computerized tongue diagnosis based on Bayesian networks
   title_zh: 用贝叶斯网络研究计算机舌诊
@@ -49796,7 +49927,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/20840903
     PubMed: https://pubmed.ncbi.nlm.nih.gov/20840903/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Metadata only. The index does not specify a reuse license. See IEEE terms.
   pmid: '20840903'
   paper_title: An optimized tongue image color correction scheme
@@ -49832,6 +49963,9 @@ items:
   - paper-doi-251825f0de2d
   - paper-doi-bc0d141c2cd0
   - paper-pmid-24108717
+  - paper-pmid-23737824
+  - paper-pmid-24058014
+  - paper-pmid-23193251
 - id: paper-tdccn-tongue-color
   name: 'TDCCN: A Two-Phase Deep Color Correction Network for Traditional Chinese Medicine Tongue Images'
   title_zh: TDCCN 分两步校正中医舌像颜色
@@ -49848,7 +49982,7 @@ items:
     DOI: https://doi.org/10.3390/app10051784
     论文: https://www.mdpi.com/2076-3417/10/5/1784
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: 'Article: CC BY 4.0. Check the source images separately.'
   authors:
   - Yunxi Lu
@@ -49872,6 +50006,7 @@ items:
   - paper-pmid-20840903
   - paper-pmid-42839153
   - surv-pmid-41267018
+  - paper-pmid-23193251
 - id: paper-pmid-41295098
   name: A Deep Regression Model for Tongue Image Color Correction Based on CNN
   title_zh: TococoNet 用卷积网络校正舌像偏色
@@ -56430,6 +56565,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - tool-acugrl-zenodo
+  - tcm-kllama
 - id: ds-uk-acupuncture-delphi
   name: 英国针灸师培训需求调查
   type: dataset
@@ -57650,7 +57786,7 @@ items:
     DOI: https://doi.org/10.1142/s0192415x05003466
     Europe PMC: https://europepmc.org/article/MED/16355442
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Bibliographic record and original summary only. Consult the publisher for article and data terms.
   doi: 10.1142/s0192415x05003466
   pmid: '16355442'
@@ -57689,6 +57825,8 @@ items:
   - surv-pmid-41267018
   - paper-pmid-36276852
   - paper-pmid-24108717
+  - paper-pmid-23737824
+  - paper-pmid-24058014
 - id: ds-tongue-fld
   name: Tongue-FLD 舌照与超声分组研究资料
   type: dataset
@@ -63187,7 +63325,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4897669/
     Europe PMC: https://europepmc.org/article/MED/27313640
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Europe PMC lists CC BY for the article. Image, data and software terms must be checked separately.
   pmid: '27313640'
   paper_title: 'Traditional Chinese Medicine for Metabolic Syndrome via TCM Pattern Differentiation: Tongue Diagnosis for Predictor'
@@ -63210,6 +63348,7 @@ items:
   - paper-pmid-29480863
   - paper-pmid-39831189
   - paper-pmid-23226834
+  - paper-pmid-35894147
 - id: paper-pmid-34840700
   name: Application of U-Net with Global Convolution Network Module in Computer-Aided Tongue Diagnosis
   title_zh: 舌裂纹图像的分割研究
@@ -63688,6 +63827,7 @@ items:
   - shi2021-tongue-pulse-fatigue
   - paper-pmid-36185091
   - paper-pmid-31713089
+  - paper-pmid-35894147
 - id: paper-pmid-25060159
   name: Introducing a computer-assisted, digital tongue-imaging device for standardization of traditional tongue diagnosis
   title_zh: 数字舌照设备如何验证颜色还原
@@ -68601,7 +68741,7 @@ items:
   - model
   - lora
   - qa
-  summary_zh: 在 DeepSeek-R1-Distill-Llama-8B 上针对中医问答、辨证与方剂分析做的微调。这里只提供训练后变化的参数，使用时还需要原模型。未核实独立评测或权重再分发许可。
+  summary_zh: 主目录提供约 168 MB 的微调参数文件，需配合 DeepSeek-R1-Distill-Llama-8B。另查同一账号的三个相近入口，均未列出可用的权重文件。
   access: public-adapter
   license_note: The model card does not specify a licence. Confirm permission for the fine-tuned parameters, base model and training material separately.
   hf_releases:
@@ -68616,9 +68756,15 @@ items:
   links:
     模型: https://huggingface.co/yyxa9/zhongyi315
     LoRA: https://huggingface.co/yyxa9/zhongyi315/blob/6a2fa3df4c286fb4ac1936bb2d3af826b6d428ce/adapter_config.json
+    zhongyi315-4 文件表: https://huggingface.co/yyxa9/zhongyi315-4/tree/a5b70fa5ad6db3091714b0ba7e0276303358b34c
+    zhongyi315-3 文件表: https://huggingface.co/yyxa9/zhongyi315-3/tree/d2ecbf20619fdd643114cd86680393a3c9ec5c18
+    zhongyi315-gguf 文件表: https://huggingface.co/yyxa9/zhongyi315-gguf/tree/815121557a17a7cc7f3741a527021c9c0569c784
   status: published
-  verified_at: '2026-12-27'
-  access_checked_at: '2026-12-27'
+  verified_at: '2026-12-28'
+  access_checked_at: '2026-12-28'
+  related_ids:
+  - hf-zhongjing
+  - hf-medchatzh
 - id: paper-avdd-tcmi-2026
   type: resource
   name: AVDD-TCMI 结合面部区域特征和声音的多模态研究
@@ -85465,7 +85611,7 @@ items:
 - id: paper-pmid-41606625
   status: published
   summary_zh: 作者用协同过滤学习症状和中药的关联，研究一个来源的记录能否改善另一个来源的推荐。比较结果时要核对不同来源是否共享病人、处方或术语表。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1186/s13020-025-01294-9
   type: resource
   name: Cross-domain neural collaborative filtering for personalized herbal prescription recommendation
@@ -85508,6 +85654,7 @@ items:
   - paper-pmid-30380087
   - person-yang-kuo-bjtu
   - person-zhou-xuezhong
+  - dfglm-tcm
 - id: paper-pmid-42258626
   status: published
   summary_zh: 论文区分已有研究记录的相互作用与按同源关系推算的候选。前者涉及 8 个物种、4,856 种成分和 27,981 个靶点。引用库的规模时要说明采用了哪一组。
@@ -88533,6 +88680,7 @@ items:
   - paper-pmid-39979510
   - paper-pmid-35095336
   - paper-doi-b1de5d73685b
+  - paper-pmid-32817820
 - id: paper-pmid-23122050
   name: Current status of Kampo medicine curricula in all Japanese medical schools
   title_zh: 日本医学院的汉方课程怎样安排
@@ -94232,6 +94380,7 @@ items:
   - paper-doi-d077160ed2c4
   - tcm-llm-acu-eval
   - paper-cfhr-tcm
+  - dfglm-tcm
 - id: paper-pmid-36825238
   name: 'Development of a tongue image-based machine learning tool for the diagnosis of gastric cancer: a prospective multicentre clinical cohort study'
   type: resource
@@ -94645,6 +94794,8 @@ items:
   - paper-doi-dd8a818d1f50
   - paper-pmid-36741196
   - paper-pmid-33562368
+  - paper-pmid-23737824
+  - paper-pmid-24058014
 - id: paper-pmid-28050555
   name: The Classification of Tongue Colors with Standardized Acquisition and ICC Profile Correction in Traditional Chinese Medicine
   type: resource
@@ -94776,6 +94927,8 @@ items:
   - surv-wangl2025
   - paper-pmid-32481403
   - tcm-3ceval
+  - dfglm-tcm
+  - zhongjing
 - id: paper-pmid-32237367
   name: '[Studies on the methodology for quality control in Chinese medicine manufacturing process based on knowledge graph]'
   type: resource
@@ -94959,6 +95112,8 @@ items:
   - paper-pmid-29181087
   - paper-doi-19c890e646dc
   - paper-pmid-33562368
+  - paper-pmid-23737824
+  - paper-pmid-24058014
 - id: paper-pmid-40182854
   name: 'Explainable machine learning model and nomogram for predicting the efficacy of Traditional Chinese Medicine in treating Long COVID: a retrospective study'
   type: resource
@@ -95605,6 +95760,7 @@ items:
   - paper-pmid-39559704
   - paper-pmid-38617943
   - paper-pmid-24062789
+  - paper-pmid-35894147
 - id: paper-pmid-33834186
   name: Network-based modeling of herb combinations in traditional Chinese medicine
   type: resource
@@ -96672,6 +96828,7 @@ items:
   - paper-pmid-38044249
   - paper-pmid-38244474
   - paper-cfhr-tcm
+  - tcm-ds
 - id: paper-cmedqa-2017
   name: Chinese Medical Question Answer Matching Using End-to-End Character-Level Multi-Scale CNNs
   type: resource
@@ -97380,7 +97537,7 @@ items:
   links:
     DOI: https://doi.org/10.1016/j.eswa.2013.04.031
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1016/j.eswa.2013.04.031
   year: 2013
   venue: Expert Systems with Applications
@@ -97409,6 +97566,7 @@ items:
   - survey-pmid-35997110
   - paper-pmid-24108717
   - paper-pmid-36805220
+  - paper-pmid-23193251
 - id: paper-tongue-bai-coating-2009
   name: 'Automatic extraction of tongue coatings from digital images: A traditional Chinese medicine diagnostic tool'
   type: resource
@@ -100929,7 +101087,7 @@ items:
   year: 2024
   venue: Chin Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '19'
   issue: '1'
   article_number: '90'
@@ -100951,6 +101109,7 @@ items:
   - t2dm-inquiry-lsm
   - surv-wangl2025
   - surv-hong2025-ml-jpa
+  - gastro-tcm
 - id: paper-pmid-32904258
   type: resource
   name: An annotated dataset of tongue images supporting geriatric disease diagnosis
@@ -112624,6 +112783,8 @@ items:
   - paper-tongue-kawanabe-2016
   - surv-pmid-37559828
   - paper-doi-3ec52257c182
+  - paper-pmid-24058014
+  - paper-pmid-23193251
 - id: paper-doi-f5547a439ef2
   type: resource
   name: Extraction of tongue feature related to TCM physique based on image processing
@@ -124651,6 +124812,7 @@ items:
   - paper-pmid-41295098
   - paper-doi-58fa69de747f
   - paper-doi-c98813acd9bd
+  - paper-pmid-23193251
 - id: paper-pmid-21226952
   type: resource
   name: 'Misdiagnosis and undiagnosis due to pattern similarity in Chinese medicine: a stochastic simulation study using pattern differentiation algorithm'
@@ -137104,7 +137266,7 @@ items:
 - id: tool-acugrl-zenodo
   type: resource
   title_zh: AcuGRL 异构图学习代码存档
-  summary_zh: 项目把穴位与疾病表型作为不同类型的节点，学习可用于后续分析的表示。Zenodo 存档关联 GitHub 的 AcuGRL 标签。
+  summary_zh: AcuGRL 把穴位与疾病表型放在同一张图里。固定版本列出 5 个 Python 脚本和 3 个关系文件，可查节点分类、链接预测和推荐的实现。
   tags:
   - tool
   - graph
@@ -137128,6 +137290,8 @@ items:
     发布目录: https://zenodo.org/records/16037103
     系列 DOI: https://doi.org/10.5281/zenodo.16037102
     代码: https://github.com/8-K/AcuGRL/tree/AcuGRL
+    代码清单: https://github.com/Gao-Zoya/AcuGRL/tree/cb3bf812fa8ad3b68d28554c1b64c9a7fa7e5b96/code
+    关系文件清单: https://github.com/Gao-Zoya/AcuGRL/tree/cb3bf812fa8ad3b68d28554c1b64c9a7fa7e5b96/data
   authors:
   - Zoya
   first_author: Zoya
@@ -137137,6 +137301,8 @@ items:
   related_ids:
   - ds-acugrl
   - paper-pmid-40030942
+  - preprint-mac-tcm-zbn
+  repository_revision: cb3bf812fa8ad3b68d28554c1b64c9a7fa7e5b96
 - id: tool-acupuncture-vertigo-registry
   type: resource
   title_zh: 三个注册平台如何统一检索眩晕针灸试验？
@@ -137165,6 +137331,7 @@ items:
     系列 DOI: https://doi.org/10.5281/zenodo.21110650
     代码: https://github.com/1947314628-ui/acupuncture-vertigo-clinicaltrials-registry
     v1.0: https://doi.org/10.5281/zenodo.21110651
+    代码快照: https://github.com/1947314628-ui/acupuncture-vertigo-clinicaltrials-registry/tree/c69ce2c58321182d85b5f7da4fd6c087b4239376
   authors:
   - Zhang, Qin
   - Yin, Tong
@@ -137179,6 +137346,7 @@ items:
   - ds-global-tcim-trials-atlas
   - paper-pmid-36944314
   - preprint-acupuncture-registry-completeness
+  - tool-abstention-tcm
 - id: preprint-acupuncture-registry-completeness
   type: resource
   title_zh: 针灸试验完成后，有多少在注册平台公布了结果？
@@ -137532,3 +137700,810 @@ items:
   - paper-pmid-35965072
   - paper-pmid-33240209
   - person-zeng-fang
+- id: paper-pmid-18601864
+  type: resource
+  title_zh: 中医英译怎样使用计算机辅助工具？
+  summary_zh: 2008 年的文章讨论中医英译中怎样使用计算机辅助工具，提供了生成式模型出现前的翻译研究线索。
+  tags:
+  - nlp
+  - research
+  links:
+    DOI: https://doi.org/10.3736/jcim20080721
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18601864/
+    Europe PMC: https://europepmc.org/article/MED/18601864
+  doi: 10.3736/jcim20080721
+  name: '[Practice of Chinese-English computer-aided translation of traditional Chinese medicine]'
+  paper_title: '[Practice of Chinese-English computer-aided translation of traditional Chinese medicine]'
+  pmid: '18601864'
+  authors:
+  - Guo-shun Tang
+  - Hua Su
+  - Lin-lin Chen
+  first_author: Guo-shun Tang
+  year: 2008
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '6'
+  issue: '7'
+  pages: 766-770
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-tcm-textbook-mqm
+- id: paper-pmid-16009122
+  type: resource
+  title_zh: 重叠词和重复结构在英文里怎么处理？
+  summary_zh: 文章专门讨论中医汉译英时遇到的重叠字词和重复结构。可从这些例子入手，观察省略后是否改变了原意。
+  tags:
+  - nlp
+  - research
+  links:
+    DOI: https://doi.org/10.3736/jcim20050426
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/16009122/
+    Europe PMC: https://europepmc.org/article/MED/16009122
+  doi: 10.3736/jcim20050426
+  name: '[Disposal of dittograph and repeated structure in Chinese-English translation for traditional Chinese medicine]'
+  paper_title: '[Disposal of dittograph and repeated structure in Chinese-English translation for traditional Chinese medicine]'
+  pmid: '16009122'
+  authors:
+  - Lei Luo
+  first_author: Lei Luo
+  year: 2005
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '3'
+  issue: '4'
+  pages: 334-336
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-deepseek-tcm-terms
+  - paper-pmid-15339460
+- id: paper-pmid-15885184
+  type: resource
+  title_zh: 中医术语中表示类别的词怎么译？
+  summary_zh: 这篇文章把注意力放在表示类别的词上，适合用来检查一个中医概念译成英文后，能否看出它属于哪一类。
+  tags:
+  - nlp
+  - research
+  links:
+    DOI: https://doi.org/10.3736/jcim20050326
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/15885184/
+    Europe PMC: https://europepmc.org/article/MED/15885184
+  doi: 10.3736/jcim20050326
+  name: '[Words expressing category in Chinese-English translation of traditional Chinese medicine]'
+  paper_title: '[Words expressing category in Chinese-English translation of traditional Chinese medicine]'
+  pmid: '15885184'
+  authors:
+  - Lei Luo
+  first_author: Lei Luo
+  year: 2005
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '3'
+  issue: '3'
+  pages: 251-252
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - ds-tcm-term-enzh
+- id: paper-pmid-15339460
+  type: resource
+  title_zh: 怎样为中医英译选定评价原则？
+  summary_zh: 这篇 2004 年的文章讨论中医汉英翻译原则。设计大模型评测时，可沿这条线索查找判断译文是否恰当的依据。
+  tags:
+  - nlp
+  - research
+  links:
+    DOI: https://doi.org/10.3736/jcim20040329
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/15339460/
+    Europe PMC: https://europepmc.org/article/MED/15339460
+  doi: 10.3736/jcim20040329
+  name: '[Exploring into the principles of Chinese-English translation of traditional Chinese medicine]'
+  paper_title: '[Exploring into the principles of Chinese-English translation of traditional Chinese medicine]'
+  pmid: '15339460'
+  authors:
+  - Lei Luo
+  first_author: Lei Luo
+  year: 2004
+  venue: Zhong Xi Yi Jie He Xue Bao
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2'
+  issue: '3'
+  pages: 239-240
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - who-tcm-terms-2022
+  - paper-pmid-16009122
+- id: paper-pmid-35894147
+  type: resource
+  title_zh: 专病数据库里怎样记录舌象？
+  summary_zh: 研究从股骨头坏死专病数据库选取病例，使用舌象采集设备记录舌形、舌色、苔厚、苔色和润燥。
+  tags:
+  - tongue
+  - research
+  links:
+    DOI: https://doi.org/10.1111/os.13388
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35894147/
+    Europe PMC: https://europepmc.org/article/MED/35894147
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9483080/
+  doi: 10.1111/os.13388
+  name: 'Tongue Manifestation in Patients with Osteonecrosis of the Femoral Head: A Cross-sectional Study'
+  paper_title: 'Tongue Manifestation in Patients with Osteonecrosis of the Femoral Head: A Cross-sectional Study'
+  pmid: '35894147'
+  authors:
+  - Yan Jia
+  - Jigao Sun
+  - Zhaoxu Jia
+  - Zhipeng Xue
+  - Rongtian Wang
+  - Haijun He
+  - Weiheng Chen
+  first_author: Yan Jia
+  year: 2022
+  venue: Orthop Surg
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '14'
+  issue: '9'
+  pages: 2023-2030
+  date: 2022.07.27
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-23226834
+  - paper-pmid-30369958
+  - paper-pmid-27313640
+  - paper-pmid-32817820
+- id: paper-pmid-37854324
+  type: resource
+  title_zh: 怎样从舌照提取纹理特征？
+  summary_zh: 研究使用 TFDA-1 采集舌面图像，用 TDAS 2.0 分析图像，比较甲状腺结节相关分组的舌面纹理。
+  tags:
+  - tongue
+  - research
+  links:
+    DOI: https://doi.org/10.3892/mco.2023.2684
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37854324/
+    Europe PMC: https://europepmc.org/article/MED/37854324
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10580254/
+  doi: 10.3892/mco.2023.2684
+  name: Tongue texture may contribute to the assessment of malignant risk of thyroid nodules
+  paper_title: Tongue texture may contribute to the assessment of malignant risk of thyroid nodules
+  pmid: '37854324'
+  authors:
+  - Jia-Liang Li
+  - Zhi-Hui Zhao
+  - Sha Rong
+  - Ke Zhu
+  - Xiao-Bo Zhang
+  - Wei-Hong Li
+  first_author: Jia-Liang Li
+  year: 2023
+  venue: Mol Clin Oncol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  issue: '5'
+  article_number: '88'
+  date: 2023.09.21
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - tonguevlm
+- id: paper-pmid-23737824
+  type: resource
+  title_zh: 把舌色写成 12 个比例
+  summary_zh: 研究先提取舌面像素，再把每个像素分到 12 种代表色之一，最后用各颜色的面积占比表示整幅图像。
+  tags:
+  - tongue
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2013/264742
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23737824/
+    Europe PMC: https://europepmc.org/article/MED/23737824
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3659485/
+  doi: 10.1155/2013/264742
+  name: Tongue color analysis for medical application
+  paper_title: Tongue color analysis for medical application
+  pmid: '23737824'
+  authors:
+  - Bob Zhang
+  - Xingzheng Wang
+  - Jane You
+  - David Zhang
+  first_author: Bob Zhang
+  year: 2013
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2013'
+  article_number: '264742'
+  date: 2013.04.22
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-10661393
+  - paper-pmid-16092327
+  - paper-pmid-21509670
+  - paper-pmid-20840903
+  - paper-pmid-16355442
+  - ds-tongue-color-cls
+  - paper-pmid-24058014
+- id: paper-pmid-32817820
+  type: resource
+  title_zh: 回顾性舌照研究如何组织专家标注？
+  summary_zh: 研究者从天津中医药大学相关数据库筛选舌照，由中医专家记录舌质颜色、苔色、舌形和舌苔特征。
+  tags:
+  - tongue
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2020.100493
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32817820/
+    Europe PMC: https://europepmc.org/article/MED/32817820
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7424212/
+  doi: 10.1016/j.imr.2020.100493
+  name: 'Tongue features of patients with coronavirus disease 2019: a retrospective cross-sectional study'
+  paper_title: 'Tongue features of patients with coronavirus disease 2019: a retrospective cross-sectional study'
+  pmid: '32817820'
+  authors:
+  - Wentai Pang
+  - Dong Zhang
+  - Junhua Zhang
+  - Nan Li
+  - Wenke Zheng
+  - Hui Wang
+  - Chunxiang Liu
+  - Fengwen Yang
+  - Bo Pang
+  first_author: Wentai Pang
+  year: 2020
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '9'
+  issue: '3'
+  article_number: '100493'
+  date: 2020.07.25
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-22585104
+  - paper-pmid-35894147
+- id: paper-pmid-24058014
+  type: resource
+  title_zh: 把舌色、纹理和形状放在一起比较
+  summary_zh: 这项早期研究从舌图提取颜色、纹理和几何三组特征，用于糖尿病及非增殖性糖尿病视网膜病变的分类实验。
+  tags:
+  - tongue
+  - research
+  links:
+    DOI: https://doi.org/10.1109/tbme.2013.2282625
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24058014/
+    Europe PMC: https://europepmc.org/article/MED/24058014
+  doi: 10.1109/tbme.2013.2282625
+  name: Detecting diabetes mellitus and nonproliferative diabetic retinopathy using tongue color, texture, and geometry features
+  paper_title: Detecting diabetes mellitus and nonproliferative diabetic retinopathy using tongue color, texture, and geometry features
+  pmid: '24058014'
+  authors:
+  - Bob Zhang
+  - B V K Vijaya Kumar
+  - David Zhang
+  first_author: Bob Zhang
+  year: 2014
+  venue: IEEE Trans Biomed Eng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '61'
+  issue: '2'
+  pages: 491-501
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-10661393
+  - paper-pmid-16355442
+  - paper-pmid-21509670
+  - paper-pmid-20840903
+  - paper-pmid-16092327
+  - paper-doi-58fa69de747f
+  - paper-pmid-23737824
+- id: paper-pmid-28550741
+  type: resource
+  title_zh: 韩国团队怎样从症状记录中寻找分组？
+  summary_zh: 研究筛查 80 人，纳入 73 人。团队用非负矩阵分解和聚类分析特应性皮炎患者的症状组合。
+  tags:
+  - method
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.compbiomed.2017.05.023
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28550741/
+    Europe PMC: https://europepmc.org/article/MED/28550741
+  doi: 10.1016/j.compbiomed.2017.05.023
+  name: Exploring syndrome differentiation using non-negative matrix factorization and cluster analysis in patients with atopic dermatitis
+  paper_title: Exploring syndrome differentiation using non-negative matrix factorization and cluster analysis in patients with atopic dermatitis
+  pmid: '28550741'
+  authors:
+  - Younghee Yun
+  - Wonmo Jung
+  - Hyunho Kim
+  - Bo-Hyoung Jang
+  - Min-Hee Kim
+  - Jiseong Noh
+  - Seong-Gyu Ko
+  - Inhwa Choi
+  first_author: Younghee Yun
+  year: 2017
+  venue: Comput Biol Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '87'
+  pages: 70-76
+  date: 2017.05.22
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-zhao2015
+  - ds-tcm-sd
+  - ds-korean-medicine-prescription
+- id: paper-pmid-23193251
+  type: resource
+  title_zh: 校正舌色为什么要选专用色卡？
+  summary_zh: 研究从舌图的颜色分布中挑选参考色，设计舌色专用色卡，考察颜色校正的准确性。
+  tags:
+  - tongue
+  - research
+  links:
+    DOI: https://doi.org/10.1109/titb.2012.2226736
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23193251/
+    Europe PMC: https://europepmc.org/article/MED/23193251
+  doi: 10.1109/titb.2012.2226736
+  name: A new tongue colorchecker design by space representation for precise correction
+  paper_title: A new tongue colorchecker design by space representation for precise correction
+  pmid: '23193251'
+  authors:
+  - Xingzheng Wang
+  - David Zhang
+  first_author: Xingzheng Wang
+  year: 2013
+  venue: IEEE J Biomed Health Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '17'
+  issue: '2'
+  pages: 381-391
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-20840903
+  - paper-doi-3ec52257c182
+  - paper-doi-58fa69de747f
+  - paper-tdccn-tongue-color
+  - paper-tongue-wang-color-2013
+- id: preprint-tcm-multi-turn-prompts
+  type: resource
+  title_zh: 把中医问题拆成多轮，模型表现会怎样？
+  summary_zh: 这份预印本研究如何安排多轮提示，让模型在前几轮积累语境，再回答中医问题。作者将这种方法与基线提示比较。
+  tags:
+  - llm
+  - research
+  - preprint
+  links:
+    DOI: https://doi.org/10.21203/rs.3.rs-5671664/v1
+  doi: 10.21203/rs.3.rs-5671664/v1
+  name: Large Language Models for Traditional Chinese Medicine Question Answering
+  paper_title: Large Language Models for Traditional Chinese Medicine Question Answering
+  authors:
+  - Yuen-Peng Lee
+  - Sean Brooks
+  - Connor Gilbert
+  first_author: Yuen-Peng Lee
+  venue: Research Square
+  year: 2024
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  document_type: Preprint
+  date: 2024.12.19
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - medchatzh
+  - zhongjing
+- id: paper-tcm-textbook-mqm
+  type: resource
+  title_zh: 专家怎样给模型翻译的中医教材打分？
+  summary_zh: 研究选取一段中医基础教材，两位翻译专家分别检查术语、漏译、误译和语法，并以扣分比较不同工具。
+  tags:
+  - nlp
+  - research
+  links:
+    DOI: https://doi.org/10.22158/elsr.v7n1p110
+  doi: 10.22158/elsr.v7n1p110
+  name: 'Quality Assessment of Large Language Models Empowering Traditional Chinese Medicine English Translation: A Comparative Study with Online Translation Tools'
+  paper_title: 'Quality Assessment of Large Language Models Empowering Traditional Chinese Medicine English Translation: A Comparative Study with Online Translation Tools'
+  authors:
+  - Li Xu
+  - Zhe Zhang
+  first_author: Li Xu
+  venue: Education, Language and Sociology Research
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  date: 2026.03.08
+  volume: '7'
+  issue: '1'
+  pages: p110
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-deepseek-tcm-terms
+  - ds-tcm-term-llm-eval
+  - paper-pmid-18601864
+- id: paper-tcm-insert-ner
+  type: resource
+  title_zh: 怎么让模型在中药说明书里找准实体？
+  summary_zh: 研究以 DeepSeek-V3.2-exp 为基础，从任务定义和领域知识起步，逐步加入判断规则，比较提示变化对实体识别的影响。
+  tags:
+  - nlp
+  - research
+  links:
+    DOI: https://doi.org/10.62517/jike.202504401
+  doi: 10.62517/jike.202504401
+  name: Entity Recognition in Traditional Chinese Medicine Package Inserts Based on Large Language Models
+  paper_title: Entity Recognition in Traditional Chinese Medicine Package Inserts Based on Large Language Models
+  authors:
+  - Yali Wan
+  - Deyi Xiong
+  first_author: Yali Wan
+  venue: Journal of Intelligence and Knowledge Engineering
+  year: 2025
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  volume: '3'
+  issue: '4'
+  pages: 1-6
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - ds-tcm-term-llm-eval
+  - paper-bencao-llm-knowledge
+- id: paper-tcm-diagnosis-tutor
+  type: resource
+  title_zh: 64 名学生怎样使用中医诊断学辅导系统？
+  summary_zh: 研究用文心一言 3.5 开发问答、病例分析和练习系统。64 名学生分为两组，每组 32 人，对照观察 12 周。
+  tags:
+  - llm
+  - research
+  links:
+    DOI: https://doi.org/10.65140/ebcm202603.32
+  doi: 10.65140/ebcm202603.32
+  name: 大语言模型智能辅导系统在中医诊断学教学中的应用研究
+  paper_title: 大语言模型智能辅导系统在中医诊断学教学中的应用研究
+  authors:
+  - 顾任钧
+  - 任威铭
+  first_author: 顾任钧
+  venue: 临床医药循证研究
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  date: 2026.09.25
+  volume: '2'
+  issue: '3'
+  pages: 47-52
+  article_number: '32'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-tcm-prevention-teaching-graph
+  - hf-dao1
+- id: paper-bencao-llm-knowledge
+  type: resource
+  title_zh: 用大模型整理《本草纲目》的养生知识
+  summary_zh: 论文以《本草纲目》为对象，讨论大语言模型在养生知识整理与传承中的用途。可按卷期页码查到原文。
+  tags:
+  - llm
+  - research
+  links:
+    DOI: https://doi.org/10.70976/j.1008-0805.szgygy-2025-0828
+  doi: 10.70976/j.1008-0805.szgygy-2025-0828
+  name: 大语言模型赋能《本草纲目》中医养生知识传承与创新应用
+  paper_title: 大语言模型赋能《本草纲目》中医养生知识传承与创新应用
+  authors:
+  - 李旺
+  - 邹阳
+  - 刘英杰
+  - 孙玲
+  first_author: 李旺
+  venue: Lishizhen medicine and materia medica research
+  year: 2025
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  date: 2025.04.01
+  volume: '36'
+  issue: '8'
+  pages: 1566-1569
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-tcm-insert-ner
+  - baize-tcm
+- id: paper-tcm-prevention-teaching-graph
+  type: resource
+  title_zh: 中医院校的预防医学课怎样引入知识图谱？
+  summary_zh: 这篇教学论文把知识图谱约束下的大语言模型用于预防医学课程改革的讨论，提供了一个面向中医院校的案例线索。
+  tags:
+  - graph
+  - research
+  links:
+    DOI: https://doi.org/10.12677/ae.2026.16122731
+  doi: 10.12677/ae.2026.16122731
+  name: A Knowledge Graph-Constrained Large Language Model Approach to Preventive Medicine Course Reform at Universities of Chinese Medicine
+  paper_title: A Knowledge Graph-Constrained Large Language Model Approach to Preventive Medicine Course Reform at Universities of Chinese Medicine
+  authors:
+  - 叶亦心
+  first_author: 叶亦心
+  venue: Advances in Education
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  volume: '16'
+  issue: '12'
+  pages: 506-519
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-tcm-diagnosis-tutor
+- id: preprint-mac-tcm-zbn
+  type: resource
+  title_zh: MAC-TCM 如何把赵炳南学派知识变成考题？
+  summary_zh: 预印本介绍 ZBN-Bench。团队以 3,300 个节点、12,370 条边的知识图谱约束出题路径，并请 4 位专家独立评价抽出的 300 道题。
+  tags:
+  - graph
+  - research
+  - preprint
+  links:
+    DOI: https://doi.org/10.2139/ssrn.6736926
+  doi: 10.2139/ssrn.6736926
+  name: A knowledge graph-constrained multi-agent workflow for constructing a benchmark for large language model evaluation in traditional Chinese medicine
+  paper_title: A knowledge graph-constrained multi-agent workflow for constructing a benchmark for large language model evaluation in traditional Chinese medicine
+  authors:
+  - Shuqi Xia
+  - Jingyao Chen
+  - Jinghua Li
+  - Wei Jiang
+  - Yang Wu
+  - Tong Yu
+  first_author: Shuqi Xia
+  venue: SSRN
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  document_type: Preprint
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - dfglm-tcm
+  - ds-tcmeval-sdt
+  - tool-acugrl-zenodo
+- id: preprint-tcm-progressive-qwen3
+  type: resource
+  title_zh: Qwen3-8B 怎样分阶段学习中医推理？
+  summary_zh: 预印本把训练拆成中医领域继续预训练、指令微调和推理过程监督三步，研究术语理解与多步推理。
+  tags:
+  - llm
+  - research
+  - preprint
+  links:
+    DOI: https://doi.org/10.2139/ssrn.6313247
+  doi: 10.2139/ssrn.6313247
+  name: A Progressive Chain-of-Thought Augmentation Training Framework for a Large Language Model of Traditional Chinese Medicine
+  paper_title: A Progressive Chain-of-Thought Augmentation Training Framework for a Large Language Model of Traditional Chinese Medicine
+  authors:
+  - Abudukelimu Abulizi
+  - Peng Wang
+  - Halidanmu Abudukelimu
+  - Nihemaiti Abudukelimu
+  - Gulimiremu Yehaiya
+  - Yajun Zhang
+  - Mayilamu Musideke
+  first_author: Abudukelimu Abulizi
+  venue: SSRN
+  year: 2026
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  document_type: Preprint
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a
+  - lingdan-v2
+- id: paper-zhongjing-local-tcmeval
+  type: resource
+  title_zh: 2023 年会议论文里的 ZhongJing 如何评测？
+  summary_zh: 这篇会议论文讨论本地部署的中医大模型 ZhongJing，并提出名为 TCMEval 的评价方法。作者署名从 Jinyang Zhu 开始。
+  tags:
+  - llm
+  - research
+  links:
+    DOI: https://doi.org/10.1145/3644116.3644294
+  doi: 10.1145/3644116.3644294
+  name: 'ZhongJing: A Locally Deployed Large Language Model for Traditional Chinese Medicine and Corresponding Evaluation Methodology: A Large Language Model for data fine-tuning in the field of Traditional Chinese Medicine, and a new evaluation method called TCMEval are proposed'
+  paper_title: 'ZhongJing: A Locally Deployed Large Language Model for Traditional Chinese Medicine and Corresponding Evaluation Methodology: A Large Language Model for data fine-tuning in the field of Traditional Chinese Medicine, and a new evaluation method called TCMEval are proposed'
+  authors:
+  - Jinyang Zhu
+  - Qingyue Gong
+  - Chunfang Zhou
+  - Huidan Luan
+  first_author: Jinyang Zhu
+  venue: Proceedings of the 2023 4th International Symposium on Artificial Intelligence for Medicine Science
+  year: 2023
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  document_type: Conference paper
+  date: 2023.10.20
+  pages: 1036-1042
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - zhongjing
+  - hf-zhongjing
+  - zmt-m1
+  - zhongjing-cmtmedqa
+- id: paper-deepseek-tcm-terms
+  type: resource
+  title_zh: 用 DeepSeek 翻译中医术语要查哪些问题？
+  summary_zh: 文章从 DeepSeek 的应用讨论中医术语翻译的准确性、规范性、跨学科协作和质量控制。
+  tags:
+  - nlp
+  - research
+  links:
+    DOI: https://doi.org/10.22158/eltls.v7n3p7
+  doi: 10.22158/eltls.v7n3p7
+  name: 'Traditional Chinese Medicine Terminology Translation via Large Language Model: A DeepSeek-Based Study'
+  paper_title: 'Traditional Chinese Medicine Terminology Translation via Large Language Model: A DeepSeek-Based Study'
+  authors:
+  - Meng Xia
+  - Sili Wu
+  - Yingqin Yang
+  - Yuhang Yang
+  first_author: Meng Xia
+  venue: English Language Teaching and Linguistics Studies
+  year: 2025
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  date: 2025.05.21
+  volume: '7'
+  issue: '3'
+  pages: p7
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-tcm-textbook-mqm
+  - ds-tcm-prompt-lang
+  - paper-pmid-16009122
+- id: tool-abstention-tcm
+  type: resource
+  title_zh: 怎样评估医学模型知道何时暂不回答？
+  summary_zh: 作者公开了医学大模型拒答与置信度校准研究的代码和逐次实验记录，并在中医任务上检验。可对照见过与未见过的题目，检查模型选择回答时的正确率。
+  name: 'Controllable Abstention and Confidence Calibration for Medical LLMs: A Preregistered Research Program with a Traditional Chinese Medicine Transfer Study'
+  paper_title: 'Controllable Abstention and Confidence Calibration for Medical LLMs: A Preregistered Research Program with a Traditional Chinese Medicine Transfer Study'
+  venue: Zenodo
+  tags:
+  - tool
+  - llm
+  document_type: Software
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25619480
+    发布目录: https://zenodo.org/records/25619480
+    系列 DOI: https://doi.org/10.5281/zenodo.25619479
+    前版核对: https://doi.org/10.5281/zenodo.25205084
+  doi: 10.5281/zenodo.25619480
+  authors:
+  - Ranxi Zhou
+  first_author: Ranxi Zhou
+  year: 2026
+  date: 2026.12.16
+  release_date: '2026-12-16'
+  source_file_count: 90
+  concept_doi: 10.5281/zenodo.25619479
+  version: v1.20.0
+  declared_licenses:
+  - mit-license
+  access: public-files
+  access_checked_at: '2026-12-28'
+  license_note: The deposit declares the MIT license. Check model and data licenses independently.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - zmt-m1
+  - ds-tcmeval-pa
+  - tool-acupuncture-vertigo-registry
+- id: ds-korean-medicine-prescription
+  name: Korean medicine prescription file inventory
+  title_zh: 韩医处方资料的申请与文件目录
+  type: dataset
+  summary_zh: 发布页需要申请访问。目录列出 10 个训练集分片，采用 Parquet 格式。公开清单没有给出处方条数和患者数。
+  section: 东亚传统医学
+  venue: Hugging Face
+  orgs:
+  - brainer
+  year: 2023
+  tags:
+  - dataset
+  - formula
+  links:
+    发布页: https://huggingface.co/datasets/brainer/korean-medicine-prescription
+    版本目录: https://huggingface.co/datasets/brainer/korean-medicine-prescription/tree/17a8982a5f7eba732bbb52467e9827689c7263ce
+  source_revision: 17a8982a5f7eba732bbb52467e9827689c7263ce
+  source_file_count: 12
+  access: restricted-files
+  access_checked_at: '2026-12-28'
+  license_note: Access requires approval. No specific license tag was found in the public metadata.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-28550741
+  - tcm-kllama
+- id: ds-acupunctureeval-hf
+  name: AcupunctureEval file inventory
+  title_zh: AcupunctureEval 针灸问答与视频目录
+  type: dataset
+  summary_zh: 目录按文本问答、图文问答和视频分区，列出 1,216 个 MP4 文件。查看文件内容需要获得发布者批准。
+  section: 公开资料整理
+  venue: Hugging Face
+  orgs:
+  - hf-anon-9-1
+  year: 2026
+  tags:
+  - dataset
+  - acupuncture
+  links:
+    发布页: https://huggingface.co/datasets/hf-anon-9-1/AcupunctureEval
+    版本目录: https://huggingface.co/datasets/hf-anon-9-1/AcupunctureEval/tree/411f17714fcf2be00349bb84ac7c29c21c37953a
+  source_revision: 411f17714fcf2be00349bb84ac7c29c21c37953a
+  source_file_count: 1838
+  access: restricted-files
+  access_checked_at: '2026-12-28'
+  license_note: Access requires approval. No specific license tag was found in the public metadata.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - acupuncturebench
+  - hf-shizhengpt

@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 589 | 获取条件 Access 589 · 许可备注 Licence notes 589 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 591 | 获取条件 Access 591 · 许可备注 Licence notes 591 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 162 | HF 目录 56 条，56 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 442 | 同族号 441 | 族号待查 1 |
 | [人物 · People](People.md) | 628 | 单列校方导师依据 276 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 1991 | 附代码 82 | 补正式版、撤稿与更正 |
+| [论文与工具 · Studies and tools](Papers.md) | 2013 | 附代码 82 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 281 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 141 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |

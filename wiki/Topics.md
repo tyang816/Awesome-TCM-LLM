@@ -64,7 +64,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（260）
+## 舌像 · Tongue imaging（266）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -193,6 +193,7 @@
 | 2023 | 研究 | 用两个阶段分割舌下静脉 | [DOI](<https://doi.org/10.1007/s13755-023-00214-1>) |
 | 2023 | 研究 | 舌体分割模型的比较与操作演示 | [DOI](<https://doi.org/10.3791/65140>) |
 | 2023 | 研究 | 不同分期非小细胞肺癌的舌像特征 | [DOI](<https://doi.org/10.1186/s12911-023-02266-5>) |
+| 2023 | 研究 | 怎样从舌照提取纹理特征？ | [DOI](<https://doi.org/10.3892/mco.2023.2684>) |
 | 2023 | 研究 | 舌面瘀斑的多阶段分割 | [DOI](<https://doi.org/10.1109/embc40787.2023.10340439>) |
 | 2023 | 研究 | 中医舌诊染苔图像数据说明 | [DOI](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) |
 | 2023 | 研究 | TongueSAM 怎样自动分割舌像 | [DOI](<https://doi.org/10.1109/bibm58861.2023.10385570>) · [代码](<https://github.com/cshan-github/TongueSAM>) |
@@ -207,6 +208,7 @@
 | 2022 | 研究 | 舌像和当天的血压记录怎样用于同一项预测任务 | [DOI](<https://doi.org/10.1155/2022/9372807>) |
 | 2022 | 研究 | 用弱监督方法定位齿痕 | [DOI](<https://doi.org/10.3389/fphys.2022.847267>) |
 | 2022 | 研究 | 舌照、胸部 CT 与 X 光的分类对照 | [DOI](<https://doi.org/10.1155/2022/6825576>) |
+| 2022 | 研究 | 专病数据库里怎样记录舌象？ | [DOI](<https://doi.org/10.1111/os.13388>) |
 | 2022 | 研究 | 糖尿病人群舌照的聚类与可视化 | [DOI](<https://doi.org/10.1016/j.compbiomed.2022.105935>) |
 | 2022 | 研究 | 脑卒中组与对照组的舌照特征 | [DOI](<https://doi.org/10.1016/j.jtcme.2022.04.001>) |
 | 2022 | 研究 | 怎样在舌像上定位点刺并区分所在区域 | [DOI](<https://doi.org/10.1155/2022/5899975>) |
@@ -238,6 +240,7 @@
 | 2020 | 研究 | 把预训练图像特征用于舌图分类 | [DOI](<https://doi.org/10.1109/iccia49625.2020.00027>) |
 | 2020 | 研究 | 同时分割舌体与分类舌照 | [DOI](<https://doi.org/10.1109/jbhi.2020.2986376>) |
 | 2020 | 研究 | 胃食管反流研究的九项舌象指标 | [DOI](<https://doi.org/10.1097/md.0000000000020471>) |
+| 2020 | 研究 | 回顾性舌照研究如何组织专家标注？ | [DOI](<https://doi.org/10.1016/j.imr.2020.100493>) |
 | 2020 | 研究 | TISNet 的舌体分割与边缘误差评估 | [DOI](<https://doi.org/10.1155/2020/6029258>) |
 | 2020 | 研究 | 上海老年住院患者舌像数据说明 | [DOI](<https://doi.org/10.1016/j.dib.2020.106153>) · [数据](<https://doi.org/10.7910/dvn/cojzmq>) |
 | 2020 | 研究 | 用属性分组识别样本不足的体质类别 | [DOI](<https://doi.org/10.1016/j.artmed.2020.101951>) |
@@ -281,12 +284,15 @@
 | 2015 | 研究 | 日本研究如何对照舌色与内镜记录 | [DOI](<https://doi.org/10.1186/s12906-015-0904-0>) |
 | 2015 | 研究 | 用 ROC-Boosting 选择舌照特征 | [DOI](<https://doi.org/10.1155/2015/362806>) |
 | 2014 | 研究 | 用直方图定位舌体再细化边缘 | [DOI](<https://doi.org/10.1109/bibm.2014.6999330>) |
+| 2014 | 研究 | 把舌色、纹理和形状放在一起比较 | [DOI](<https://doi.org/10.1109/tbme.2013.2282625>) |
 | 2014 | 研究 | 分区提取舌体轮廓 | [DOI](<https://doi.org/10.1186/1749-8546-9-7>) |
 | 2014 | 研究 | 汉方医师的经验与舌色判断有何关系 | [DOI](<https://doi.org/10.1155/2014/783102>) |
 | 2014 | 研究 | 老年人睡眠分组与舌色分布 | [DOI](<https://doi.org/10.1155/2014/323645>) |
 | 2014 | 研究 | 数字舌照设备如何验证颜色还原 | [DOI](<https://doi.org/10.1159/000365019>) |
 | 2013 | 研究 | 用随机游走划分舌体与背景 | [DOI](<https://doi.org/10.4028/www.scientific.net/amm.462-463.338>) |
+| 2013 | 研究 | 校正舌色为什么要选专用色卡？ | [DOI](<https://doi.org/10.1109/titb.2012.2226736>) |
 | 2013 | 研究 | 韩医卒中研究怎样联合分析舌象和脉象 | [DOI](<https://doi.org/10.1155/2013/508918>) |
+| 2013 | 研究 | 把舌色写成 12 个比例 | [DOI](<https://doi.org/10.1155/2013/264742>) |
 | 2013 | 研究 | 用舌图统计颜色分布 | [DOI](<https://doi.org/10.1109/tip.2013.2284070>) |
 | 2013 | 研究 | 研究方案 · 重复测量舌苔厚度 | [DOI](<https://doi.org/10.1155/2013/348272>) |
 | 2013 | 研究 | 舌体与舌下络脉如何配对采集 | [DOI](<https://doi.org/10.4314/ajtcam.v10i5.24>) |
@@ -420,7 +426,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（228）
+## 针灸 · Acupuncture（229）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -431,6 +437,7 @@
 | 2026 | 数据 | 针灸疼痛试验 · 大模型抽取信息的核查材料 | [DOI](<https://doi.org/10.5281/zenodo.24741451>) |
 | 2026 | 数据 | 针刺手法视频标注与教学评估表 | [DOI](<https://doi.org/10.6084/m9.figshare.31878754.v1>) · [原站](<https://figshare.com/articles/dataset/_b_Video-based_acupuncture_manipulation_dataset_with_multi-dimensional_expert_annotations_and_RCT_outcome_data_for_AI-assisted_psychomotor_skill_training_b_/31878754/1>) |
 | 2026 | 数据 | 针灸与溃疡性结肠炎咨询的五模型评分资料 | [DOI](<https://doi.org/10.57760/sciencedb.014xy>) · [原站](<https://www.scidb.cn/detail?dataSetId=b6ea61266b634cc0b17e16d4cc4d8841>) |
+| 2026 | 数据 | AcupunctureEval 针灸问答与视频目录 | [原站](<https://huggingface.co/datasets/hf-anon-9-1/AcupunctureEval>) |
 | 2026 | 数据 | 体表穴位图像与检测框样例 | [来源](<https://github.com/dchchang/Acupoint>) |
 | 2026 | 数据 | 重症监护研究的检索式、日志和方案变更 | [DOI](<https://doi.org/10.6084/m9.figshare.34994536.v1>) |
 | 2026 | 数据 | Meridian Bridge 双语表 · 408 条腧穴资料 | [DOI](<https://doi.org/10.5281/zenodo.24518852>) |
