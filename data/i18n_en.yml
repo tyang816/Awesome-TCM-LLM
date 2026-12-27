@@ -6766,7 +6766,7 @@ expert-nhc-ai-health-scenarios-2024:
   summary_en: The TCM sections describe tasks such as prescription review, record checks and preservation of expert knowledge. Use the document to identify use cases and seek separate evaluation reports.
 pat-cn120579560b:
   name_en: Normalizing symptom terms in classical Chinese medicine texts with an LLM
-  summary_en: The patent describes separating compound symptom expressions before matching them against a controlled vocabulary. The publication number distinguishes it from similarly titled applications.
+  summary_en: Rules and a language model split symptom descriptions for terminology matching. One inventor name is corrupted on both pages and has been omitted.
 ds-toho-nukada-bunko:
   name_en: Nukada Collection of medical books at Toho University
   summary_en: Toho digitised 275 volumes covering 43 works. Use titles, volumes and image numbers to compare copies. Confirm image reuse with the library.

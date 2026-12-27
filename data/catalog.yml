@@ -11242,6 +11242,7 @@ items:
   - ds-acukg
   - paper-pmid-38650693
   - acu-gnn-bert
+  - paper-pmid-41797935
   doi: 10.1093/jamia/ocaf179
   paper_title: 'AcuKG: a comprehensive knowledge graph for medical acupuncture'
   authors:
@@ -13922,6 +13923,8 @@ items:
   declared_licenses:
   - cc0-1.0
   doi: 10.5061/dryad.zs7h44jkz
+  related_ids:
+  - paper-pmid-40234485
 - id: ds-tf-disease-corpus
   name: 传统方剂—疾病关系标注语料
   type: dataset
@@ -18311,6 +18314,7 @@ items:
   - hist-2010-drugcipher
   - hist-2010-herb-network
   - surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde
+  - patent-cn115376658b
 - id: person-fan-xiaohui
   name: 范骁辉
   type: person
@@ -18565,7 +18569,9 @@ items:
     新闻: https://www.cdutcm.edu.cn/info/1074/138321.htm
     论坛: https://www.cdutcm.edu.cn/info/1074/136241.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - pat-cn120579560b
 - id: person-liu-baoyan
   name: 刘保延
   type: person
@@ -18969,7 +18975,9 @@ items:
   links:
     新闻: https://www.vbdata.cn/1518996221
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - patent-cn115423052a
 - id: person-zhao-jing
   name: 赵静
   type: person
@@ -18985,7 +18993,9 @@ items:
   links:
     新闻: https://www.vbdata.cn/1518996221
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - patent-cn115423052a
 - id: person-qiu-jianhua
   name: 邱建华
   type: person
@@ -19916,7 +19926,9 @@ items:
     主页: https://faculty.ecnu.edu.cn/_s16/wxl2/main.psp
     代码: https://github.com/michael-wzhu/ShenNong-TCM-LLM
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - patent-cn116682536a
 - id: person-ruan-tong
   name: 阮彤
   type: person
@@ -20516,7 +20528,9 @@ items:
   links:
     主页: https://www2.scut.edu.cn/cs/2017/0629/c22284a328095/page.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - patent-cn108182967a
 - id: person-zhang-ronghua
   name: 张荣华
   type: person
@@ -23625,7 +23639,10 @@ items:
   links:
     主页: https://www.tjutcm.edu.cn/info/1039/1393.htm
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-39658389
+  - acupuncturebench
 - id: person-ren-haiyan
   name: 任海燕
   type: person
@@ -23640,10 +23657,13 @@ items:
   links:
     主页: https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   supervision_level: masters
   supervision_source: https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - paper-pmid-39658389
+  - acupuncturebench
 - id: person-xia-youbing
   name: 夏有兵
   type: person
@@ -23659,10 +23679,13 @@ items:
   links:
     主页: https://bmei.njmu.edu.cn/2025/1107/c11345a293500/page.htm
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   supervision_level: doctoral
   supervision_source: https://bmei.njmu.edu.cn/2025/1107/c11345a293500/page.htm
   supervision_checked_at: '2026-12-26'
+  related_ids:
+  - paper-pmid-41074512
+  - paper-pmid-33859714
 - id: person-xu-tiancheng
   name: 徐天成
   type: person
@@ -23677,7 +23700,10 @@ items:
   links:
     主页: https://zgze.cbpt.cnki.net/portal/journal/portal/client/news/zgze_b164694d-d190-4244-838a-908efa219f6e
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-41074512
+  - paper-pmid-33859714
 - id: person-yan-cong
   name: 闫聪
   type: person
@@ -26520,6 +26546,9 @@ items:
   access_checked_at: '2026-12-27'
   access: public-reading
   license_note: Preprint. Check terms for text, software and data separately.
+  related_ids:
+  - person-ren-haiyan
+  - person-pan-xingfang
 - id: alpha-tcm
   name: 'Alpha-TCM: A Nine-Layer Framework for TCM-Guided Multimodal Inference and Structured-Prior Auditing'
   type: resource
@@ -28470,6 +28499,8 @@ items:
   access_checked_at: '2026-12-27'
   access: public-reading
   license_note: Preprint. Check terms for text, software and data separately.
+  related_ids:
+  - paper-pmid-40234485
 - id: retcm
   name: ReTCM：融合反思机制与检索增强生成的中医问诊模型（向洋等）
   type: resource
@@ -29671,6 +29702,8 @@ items:
     - Chunhui Xu
     - Dong Xu
     source: https://arxiv.org/abs/2508.14932v1
+  related_ids:
+  - hf-tom-tongue
 - id: ds-tcm-eviselect
   name: 'TCM-EviSelect: Evidence Selection Labels for Chinese Traditional Medicine Question Answering'
   type: dataset
@@ -40724,6 +40757,11 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-37776042
+  - paper-pmid-39624458
+  - paper-pmid-40933308
+  - paper-pmid-40030421
 - id: paper-pmid-42740172
   name: Sparse Image Registration-Based Marker-Free Hand Acupoint Localization Using TCM Template Queries
   title_zh: 手部穴位定位如何减少对体表标记的依赖
@@ -40758,6 +40796,10 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42319862
+  - paper-pmid-38021119
+  - paper-pmid-39624458
 - id: paper-pmid-40933308
   name: Structure-guided deep learning for back acupoint localization via bone-measuring constraints
   title_zh: 把骨度分寸约束用于背部穴位定位
@@ -40793,6 +40835,13 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-38021119
+  - paper-pmid-40030421
+  - paper-pmid-40031188
+  - paper-pmid-38949930
+  - survey-pmid-38464717
+  - paper-pmid-43208884
 - id: paper-pmid-38498747
   name: Skin Conductance-Based Acupoint and Non-Acupoint Recognition Using Machine Learning
   title_zh: 皮肤电导信号能否区分穴位与非穴位
@@ -41034,6 +41083,10 @@ items:
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39592902
+  - surv-pmid-35765020
+  - paper-pmid-39624458
 - id: paper-pmid-40988766
   name: Identification of auricular acupoints using a convolutional neural network
   title_zh: 耳穴定位模型如何与人工标注比较
@@ -41223,6 +41276,9 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-41368475
+  - paper-pmid-41295105
 - id: paper-pmid-37442993
   name: Development of a novel drug information provision system for Kampo medicine using natural language processing technology
   title_zh: 日语提问如何匹配到汉方药品信息
@@ -41346,6 +41402,7 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
   related_ids:
   - surv-pmid-35765020
+  - paper-pmid-42724017
 - id: hf-zhiwei-tcm-08b
   name: 知微 ZhiWei-TCM 0.8B
   type: model_hf
@@ -41950,18 +42007,39 @@ items:
   venue: CN120579560B
   orgs:
   - 成都中医药大学
-  summary_zh: 先用规则和语言模型拆分复合症状，再按多种相似度匹配标准词库。与黑龙江中医药大学同类申请的公开号不同，检索时请以编号区分。
+  summary_zh: 用规则和语言模型拆分复合症状，再按相似度匹配标准词库。公开与授权文本有一位发明人的姓名显示不全，只列其余可辨认的姓名。
   tags:
   - patent
   - llm
   - extract
   links:
     专利: https://patents.google.com/patent/CN120579560B/zh
+    CN120579560A: https://patents.google.com/patent/CN120579560A/zh
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   patent_family_id: '96860799'
   application_number: CN202511088093.2A
-  license_note: Public bibliographic metadata only. Check source records and status separately.
+  license_note: The A and B texts contain one damaged name. Only clearly displayed names are indexed. Verify current status with the issuing office.
+  inventors_incomplete: true
+  inventors:
+  - 杨静
+  - 邓垚
+  - 张婷婷
+  - 卢鹏
+  - 蒲婉瑶
+  - 温川飙
+  original_title: 基于大语言模型的中医古籍症状标准化处理方法
+  priority_date: '2025-08-05'
+  filing_date: '2025-08-05'
+  publication_date: '2025-10-21'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN120579560A
+    application_number: CN202511088093.2A
+    date: '2025-09-02'
+    source: https://patents.google.com/patent/CN120579560A/zh
+  related_ids:
+  - person-wen-chuanbiao
 - id: ds-toho-nukada-bunko
   name: 东邦大学额田文库数字古医书
   type: dataset
@@ -45012,6 +45090,9 @@ items:
   date: 2026.01.19
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - surv-pmid-35765020
+  - paper-pmid-34190447
 - id: surv-pmid-42729912
   name: 'AI-enabled comprehensive patient safety management in acupuncture: from risk identification to continuous quality improvement'
   title_zh: 针灸安全管理中的 AI 研究综述
@@ -45121,6 +45202,10 @@ items:
   date: 2026.06.01
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-35660982
+  - paper-pmid-31405133
+  - paper-pmid-35152587
 - id: paper-pmid-41797935
   name: Simultaneous multimodal detection of hand acupoints and reflex zones for acupuncture robots
   title_zh: 手部穴位与反射区的联合图像识别
@@ -45156,6 +45241,9 @@ items:
   date: 2026.02.07
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-40031188
+  - acukg
 - id: surv-pmid-41741999
   name: 'Current research on intelligent acupuncture robots: breakthroughs and challenges in key technologies'
   title_zh: 智能针灸机器人还面临哪些技术问题
@@ -45394,6 +45482,10 @@ items:
   date: 2025.07.01
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-41368475
+  - paper-pmid-40933308
+  - paper-pmid-43208884
 - id: paper-pmid-39806354
   name: 'Exploring the role of moxibustion robots in teaching: a cross-sectional study'
   title_zh: 艾灸机器人教学中的学生参与度调查
@@ -45669,6 +45761,15 @@ items:
   date: 2024.11.08
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-41305142
+  - paper-pmid-41368475
+  - paper-pmid-37776042
+  - paper-pmid-34891785
+  - surv-pmid-35765020
+  - paper-pmid-41295105
+  - paper-pmid-42740172
+  - paper-pmid-43208884
 - id: paper-pmid-38403611
   name: Deep learning approach for automatic segmentation of auricular acupoint divisions
   title_zh: 耳部图像如何自动划分区域
@@ -45778,6 +45879,9 @@ items:
   date: 2023.09.29
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-39624458
+  - paper-pmid-43208884
 - id: paper-pmid-38021119
   name: Hand acupuncture point localization method based on a dual-attention mechanism and cascade network model
   title_zh: 用双注意力网络研究手部图像定位
@@ -45813,6 +45917,12 @@ items:
   date: 2023.10.26
   access: public-reading
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-41368475
+  - paper-pmid-34891785
+  - paper-pmid-35660982
+  - paper-pmid-40933308
+  - paper-pmid-42740172
 - id: surv-pmid-35765020
   name: 'Artificial intelligence-directed acupuncture: a review'
   title_zh: 人工智能与针灸交叉研究的早期综述
@@ -45855,6 +45965,12 @@ items:
   - surv-pmid-39944111
   - surv-pmid-41232152
   - surv-pmid-40486280
+  - paper-pmid-41287809
+  - paper-pmid-42724017
+  - paper-pmid-39957175
+  - paper-pmid-39624458
+  - paper-pmid-41295105
+  - paper-pmid-41620365
 - id: paper-pmid-34190449
   name: Development and application of computer vision-based acupuncture manipulation classification system
   title_zh: 用视频时序特征研究动作识别
@@ -45894,6 +46010,8 @@ items:
   date: 2021.06.01
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-39957175
 - id: paper-pmid-29651775
   name: Characterization of hidden rules linking symptoms and selection of acupoint using an artificial neural network model
   title_zh: 从历史记录中学习症状与选穴的关系
@@ -45932,6 +46050,9 @@ items:
   pages: 112-120
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-25574179
+  - paper-pmid-26539224
 - id: pat-kr100889014b1
   name: 图分割提取舌体轮廓
   type: patent
@@ -46021,10 +46142,18 @@ items:
   links:
     专利: https://patents.google.com/patent/US20080139966A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 香港理工大学
+  inventors:
+  - David Zhang
+  - Bo PANG
+  original_title: Automatic tongue diagnosis based on chromatic and textural features classification using bayesian belief networks
+  priority_date: '2006-12-07'
+  filing_date: '2006-12-07'
+  publication_date: '2008-06-12'
+  family_checked_at: '2026-12-27'
 - id: pat-kr102022163b1
   name: 用深度图判断舌照是否需要重拍
   type: patent
@@ -46334,10 +46463,28 @@ items:
     CN117562513A: https://patents.google.com/patent/CN117562513A/zh
     TWI833648B: https://patents.google.com/patent/TWI833648B/zh
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 友达光电
+  inventors:
+  - Jung-Teng Pan
+  - Chin-Tang Chuang
+  - Wen Ching Kao
+  original_title: Arterial pulse wave measurement system and pulse wave measurement method
+  priority_date: '2023-05-12'
+  filing_date: '2023-08-21'
+  publication_date: '2024-11-14'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN117562513A
+    application_number: CN202311684671.XA
+    date: '2024-02-20'
+    source: https://patents.google.com/patent/CN117562513A/zh
+  - publication: TWI833648B
+    application_number: TW112117709A
+    date: '2024-02-21'
+    source: https://patents.google.com/patent/TWI833648B/zh
 - id: pat-us20040230125a1
   name: 用波形失真程度描述动脉脉波
   type: patent
@@ -46360,9 +46507,72 @@ items:
     US20040267141A1: https://patents.google.com/patent/US20040267141A1/en
     US6261235B1: https://patents.google.com/patent/US6261235B1/en
     WO1994015526A1: https://patents.google.com/patent/WO1994015526A1/en
+    US6364842B1: https://patents.google.com/patent/US6364842B1/en
+    US6767329B2: https://patents.google.com/patent/US6767329B2/en
+    US7192402B2: https://patents.google.com/patent/US7192402B2/en
+    US7465274B2: https://patents.google.com/patent/US7465274B2/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  inventors:
+  - Kazuhiko Amano
+  - Hiroshi Kasahara
+  - Hitoshi Ishiyama
+  - Kazuo Kodama
+  original_title: Diagnostic apparatus for analyzing arterial pulse waves
+  priority_date: '1993-01-07'
+  filing_date: '2004-06-17'
+  publication_date: '2004-11-18'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: WO1994015526A1
+    application_number: PCT/JP1994/000011
+    date: '1994-07-21'
+    source: https://patents.google.com/patent/WO1994015526A1/en
+  - publication: US6261235B1
+    application_number: US08/302,705
+    date: '2001-07-17'
+    source: https://patents.google.com/patent/US6261235B1/en
+  - publication: US6364842B1
+    application_number: US09/587,050
+    date: '2002-04-02'
+    source: https://patents.google.com/patent/US6364842B1/en
+  - publication: US20020065471A1
+    application_number: US10/002,823
+    date: '2002-05-30'
+    source: https://patents.google.com/patent/US20020065471A1/en
+  - publication: EP0630608B1
+    application_number: EP94904004A
+    date: '2002-10-23'
+    source: https://patents.google.com/patent/EP0630608B1/en
+  - publication: KR100358508B1
+    application_number: KR1019940703175A
+    date: '2003-01-10'
+    source: https://patents.google.com/patent/KR100358508B1/ko
+  - publication: DE69431575T2
+    application_number: DE69431575T
+    date: '2003-03-06'
+    source: https://patents.google.com/patent/DE69431575T2/en
+  - publication: US6767329B2
+    application_number: US10/002,823
+    date: '2004-07-27'
+    source: https://patents.google.com/patent/US6767329B2/en
+  - publication: US20040267141A1
+    application_number: US10/869,587
+    date: '2004-12-30'
+    source: https://patents.google.com/patent/US20040267141A1/en
+  - publication: CN1273077C
+    application_number: CNB031249515A
+    date: '2006-09-06'
+    source: https://patents.google.com/patent/CN1273077C/zh
+  - publication: US7192402B2
+    application_number: US10/869,613
+    date: '2007-03-20'
+    source: https://patents.google.com/patent/US7192402B2/en
+  - publication: US7465274B2
+    application_number: US10/869,587
+    date: '2008-12-16'
+    source: https://patents.google.com/patent/US7465274B2/en
 - id: pat-us20170071481a1
   name: 面向远程脉诊的可穿戴读脉设备
   type: patent
@@ -46379,8 +46589,20 @@ items:
     专利: https://patents.google.com/patent/US20170071481A1/en
     CN106419859A: https://patents.google.com/patent/CN106419859A/zh
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  inventors:
+  - Be Xie
+  original_title: Wearable device for pulse reading
+  priority_date: '2015-09-12'
+  filing_date: '2015-09-12'
+  publication_date: '2017-03-16'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN106419859A
+    application_number: CN201610819505.XA
+    date: '2017-02-22'
+    source: https://patents.google.com/patent/CN106419859A/zh
 - id: pat-us20260290618a1
   name: 远程中医问诊中的脉搏采集与重现
   type: patent
@@ -46396,10 +46618,23 @@ items:
   links:
     专利: https://patents.google.com/patent/US20260290618A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - Logistics and Supply Chain MultiTech R&D Centre
+  inventors:
+  - Leung Chiu
+  - Chi Po Chong
+  - Chun Pong Fu
+  - Yuan Li Yin
+  - Ying Lu Xu
+  - Wing Leung Chow
+  - Ka Lun Fan
+  original_title: System for assisting tele-practice in traditional chinese medicine
+  priority_date: '2025-03-21'
+  filing_date: '2025-03-21'
+  publication_date: '2026-09-24'
+  family_checked_at: '2026-12-27'
 - id: pat-us20240138771a1
   name: 从反向脉波识别可用信号区间
   type: patent
@@ -46417,10 +46652,28 @@ items:
     CN116327156B: https://patents.google.com/patent/CN116327156B/zh
     TWI838937B: https://patents.google.com/patent/TWI838937B/zh
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 友达光电
+  inventors:
+  - Chien Cheng Wang
+  - Jung-Teng Pan
+  - Chin-Tang Chuang
+  original_title: Pulse manifestation determining method
+  priority_date: '2022-11-01'
+  filing_date: '2023-07-31'
+  publication_date: '2024-05-02'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: TWI838937B
+    application_number: TW111141490A
+    date: '2024-04-11'
+    source: https://patents.google.com/patent/TWI838937B/zh
+  - publication: CN116327156B
+    application_number: CN202310365926.XA
+    date: '2025-09-19'
+    source: https://patents.google.com/patent/CN116327156B/zh
 - id: pat-us20100168592a1
   name: 用可移动压力传感器阵列分析脉搏
   type: patent
@@ -46441,10 +46694,39 @@ items:
     US8257269B2: https://patents.google.com/patent/US8257269B2/en
     WO2007148841A1: https://patents.google.com/patent/WO2007148841A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - Daeyomedi Co Ltd
+  inventors:
+  - Hee-Jung Kang
+  - Young-Sang Kwon
+  original_title: Apparatus for analysing pulse using array of pressure sensors
+  priority_date: '2006-06-21'
+  filing_date: '2006-06-21'
+  publication_date: '2010-07-01'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: WO2007148841A1
+    application_number: PCT/KR2006/002396
+    date: '2007-12-27'
+    source: https://patents.google.com/patent/WO2007148841A1/en
+  - publication: EP2034884A4
+    application_number: EP06768978A
+    date: '2009-11-04'
+    source: https://patents.google.com/patent/EP2034884A4/en
+  - publication: JP2009540915A
+    application_number: JP2009516386A
+    date: '2009-11-26'
+    source: https://patents.google.com/patent/JP2009540915A/ja
+  - publication: CN101193587B
+    application_number: CN2006800005757A
+    date: '2010-05-19'
+    source: https://patents.google.com/patent/CN101193587B/zh
+  - publication: US8257269B2
+    application_number: US12/305,859
+    date: '2012-09-04'
+    source: https://patents.google.com/patent/US8257269B2/en
 - id: pat-tw201806551a
   name: 脉搏信号分解和频谱量化
   type: patent
@@ -46461,10 +46743,23 @@ items:
     专利: https://patents.google.com/patent/TW201806551A/zh
     TWI573562B: https://patents.google.com/patent/TWI573562B/zh
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 華邦電子股份有限公司
+  inventors:
+  - 張家齊
+  - 許弘毅
+  original_title: 脈搏分析方法及其裝置
+  priority_date: '2016-08-30'
+  filing_date: '2016-08-30'
+  publication_date: '2018-03-01'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: TWI573562B
+    application_number: TW105127805A
+    date: '2017-03-11'
+    source: https://patents.google.com/patent/TWI573562B/zh
 - id: pat-tw202329877a
   name: 用三色光在桡动脉处采集脉象
   type: patent
@@ -46483,10 +46778,30 @@ items:
     JP7542047B2: https://patents.google.com/patent/JP7542047B2/ja
     TWI790907B: https://patents.google.com/patent/TWI790907B/zh
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 宏正自動科技股份有限公司
+  inventors:
+  - 張立人
+  original_title: 脈診系統及方法
+  priority_date: '2022-01-27'
+  filing_date: '2022-01-27'
+  publication_date: '2023-08-01'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: TWI790907B
+    application_number: TW111103763A
+    date: '2023-01-21'
+    source: https://patents.google.com/patent/TWI790907B/zh
+  - publication: JP7542047B2
+    application_number: JP2022188494A
+    date: '2024-08-29'
+    source: https://patents.google.com/patent/JP7542047B2/ja
+  - publication: CN116548915B
+    application_number: CN202211172934.4A
+    date: '2025-10-28'
+    source: https://patents.google.com/patent/CN116548915B/zh
 - id: pat-us20090124914a1
   name: 从脉位、脉率、脉形和脉力描述脉象
   type: patent
@@ -46502,8 +46817,19 @@ items:
   links:
     专利: https://patents.google.com/patent/US20090124914A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
+  inventors:
+  - Terry B. J. Kuo
+  - Cheryl C. H. Yang
+  - Hsin-Yo Chen
+  - Tian-Shung Wu
+  - Hsien-Chang Wu
+  original_title: Analysis system and a method for pulse diagnosis in chinese medicine
+  priority_date: '2007-11-08'
+  filing_date: '2007-11-08'
+  publication_date: '2009-05-14'
+  family_checked_at: '2026-12-27'
 - id: pat-tw202242903a
   name: 可伸缩气囊上的脉诊传感器定位
   type: patent
@@ -46522,10 +46848,35 @@ items:
     TWI759186B: https://patents.google.com/patent/TWI759186B/zh
     US12551123B2: https://patents.google.com/patent/US12551123B2/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 友達光電股份有限公司
+  inventors:
+  - 黃仲欽
+  - 林柏宏
+  - 江旻謙
+  - 張倚涵
+  - 謝昊倫
+  - 徐文斌
+  original_title: 脈診裝置
+  priority_date: '2021-04-23'
+  filing_date: '2021-04-23'
+  publication_date: '2022-11-01'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: TWI759186B
+    application_number: TW110114789A
+    date: '2022-03-21'
+    source: https://patents.google.com/patent/TWI759186B/zh
+  - publication: CN114027796B
+    application_number: CN202111340873.3A
+    date: '2023-06-06'
+    source: https://patents.google.com/patent/CN114027796B/zh
+  - publication: US12551123B2
+    application_number: US17/533,673
+    date: '2026-02-17'
+    source: https://patents.google.com/patent/US12551123B2/en
 - id: person-zhang-xia-njucm
   name: 张霞
   type: person
@@ -48453,6 +48804,8 @@ items:
     发布页: https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881
   status: published
   verified_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-25101637
 - id: ds-korean-pattern-pain-alignment
   name: 韩医证候与疼痛灾难化量表的语义对齐
   type: dataset
@@ -48816,10 +49169,44 @@ items:
     CA2800325C: https://patents.google.com/patent/CA2800325C/en
     WO2011129528A2: https://patents.google.com/patent/WO2011129528A2/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 韩国韩医学研究院
+  inventors:
+  - Sun Mi Choi
+  - Sang Hun Lee
+  - Yeon Hee Ryu
+  original_title: Apparatus for displaying acupuncture points
+  priority_date: '2010-04-14'
+  filing_date: '2011-03-10'
+  publication_date: '2012-12-06'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: WO2011129528A2
+    application_number: PCT/KR2011/001656
+    date: '2011-10-20'
+    source: https://patents.google.com/patent/WO2011129528A2/en
+  - publication: KR101157212B1
+    application_number: KR1020100034254A
+    date: '2012-06-20'
+    source: https://patents.google.com/patent/KR101157212B1/en
+  - publication: AU2011241348B2
+    application_number: AU2011241348A
+    date: '2014-02-20'
+    source: https://patents.google.com/patent/AU2011241348B2/en
+  - publication: EP2559413A4
+    application_number: EP11768994.3A
+    date: '2016-05-04'
+    source: https://patents.google.com/patent/EP2559413A4/en
+  - publication: US9364391B2
+    application_number: US13/640,961
+    date: '2016-06-14'
+    source: https://patents.google.com/patent/US9364391B2/en
+  - publication: CA2800325C
+    application_number: CA2800325A
+    date: '2017-11-07'
+    source: https://patents.google.com/patent/CA2800325C/en
 - id: pat-pl242569b1
   name: 无线电刺激装置与穴位定位
   type: patent
@@ -48838,10 +49225,32 @@ items:
     WO2021177845A1: https://patents.google.com/patent/WO2021177845A1/en
     PL433134A1: https://patents.google.com/patent/PL433134A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - Wroclaw Medical University
+  inventors:
+  - Siddarth AGRAWAL
+  - Anil AGRAWAL
+  - Piotr PRUCHNICKI
+  original_title: Wireless electrostimulating applicator and method of the determination of acupuncture points
+  priority_date: '2020-03-04'
+  filing_date: '2020-03-04'
+  publication_date: '2023-03-13'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: PL433134A1
+    application_number: PL433134A
+    date: '2021-09-06'
+    source: https://patents.google.com/patent/PL433134A1/en
+  - publication: WO2021177845A1
+    application_number: PCT/PL2021/000013
+    date: '2021-09-10'
+    source: https://patents.google.com/patent/WO2021177845A1/en
+  - publication: EP4114513A4
+    application_number: EP21764930.0A
+    date: '2024-03-13'
+    source: https://patents.google.com/patent/EP4114513A4/en
 - id: pat-us20200211706a1
   name: 利用复核记录更新中医辅助判断模型
   type: patent
@@ -48859,10 +49268,34 @@ items:
     CN107451407A: https://patents.google.com/patent/CN107451407A/en
     WO2019024380A1: https://patents.google.com/patent/WO2019024380A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 广东工业大学
+  inventors:
+  - Everett Xiaolin WANG
+  - Anhui Liang
+  - Xiaosa WANG
+  - Hongwu Wang
+  - Bin Cao
+  - Shiyu Li
+  - Yonghuang WU
+  - Mei Liu
+  - Dong Cao
+  original_title: Intelligent traditional chinese medicine diagnosis method, system and traditional chinese medicine system
+  priority_date: '2017-07-31'
+  filing_date: '2017-12-14'
+  publication_date: '2020-07-02'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN107451407A
+    application_number: CN201710639260.7A
+    date: '2017-12-08'
+    source: https://patents.google.com/patent/CN107451407A/en
+  - publication: WO2019024380A1
+    application_number: PCT/CN2017/116065
+    date: '2019-02-07'
+    source: https://patents.google.com/patent/WO2019024380A1/en
 - id: pat-kr101809819b1
   name: 舌照校正与辅助分析系统
   type: patent
@@ -48912,10 +49345,23 @@ items:
     专利: https://patents.google.com/patent/CN105117611A/en
     CN105117611B: https://patents.google.com/patent/CN105117611B/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 北京科技大学
+  inventors:
+  - 王志良
+  - 张佳伟
+  original_title: 基于卷积神经元网络的中医舌诊模型的确定方法及系统
+  priority_date: '2015-09-23'
+  filing_date: '2015-09-23'
+  publication_date: '2015-12-02'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: CN105117611B
+    application_number: CN201510612871.3A
+    date: '2018-06-12'
+    source: https://patents.google.com/patent/CN105117611B/en
 - id: pat-kr820001334b1
   name: 针灸场景中的脉搏波记录与影像回看
   type: patent
@@ -48957,10 +49403,20 @@ items:
   links:
     专利: https://patents.google.com/patent/CN118942638A/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
   orgs:
   - 北京大学第一医院
+  inventors:
+  - 张默
+  - 金雪
+  - 王自成
+  - 冯有宣
+  original_title: 多模态模型的中医舌诊方法及系统
+  priority_date: '2024-08-08'
+  filing_date: '2024-08-08'
+  publication_date: '2024-11-12'
+  family_checked_at: '2026-12-27'
 - id: pat-kr102765622b1
   name: 带脉诊传感器的可穿戴记录设备
   type: patent
@@ -49793,10 +50249,23 @@ items:
     专利: https://patents.google.com/patent/US9445732B2/en
     US20140323886A1: https://patents.google.com/patent/US20140323886A1/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Public bibliographic information only. No assessment of patent status, protection scope or clinical performance.
   orgs:
   - 香港应用科技研究院
+  inventors:
+  - Francis Chee Shuen LEE
+  - Ho Yin Chan
+  original_title: Methods and device for sensing a person's pulse in traditional chinese medicine
+  priority_date: '2013-04-28'
+  filing_date: '2013-04-28'
+  publication_date: '2016-09-20'
+  family_checked_at: '2026-12-27'
+  family_members:
+  - publication: US20140323886A1
+    application_number: US13/872,135
+    date: '2014-10-30'
+    source: https://patents.google.com/patent/US20140323886A1/en
 - id: pat-kr20170143047a
   name: 韩医症状问卷的分期对比
   type: patent
@@ -51156,6 +51625,7 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - survey-pmid-28664042
+  - paper-pmid-41461706
 - id: paper-pmid-36752014
   name: '[Discussion on Technical Evaluation of Tongue Diagnosis Equipment of Traditional Chinese Medicine]'
   title_zh: 舌诊设备技术评价应核对哪些信息
@@ -51506,6 +51976,8 @@ items:
   date: 2023.04.01
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - survey-pmid-32908491
 - id: paper-pmid-33415886
   name: '[Progress and prospect of machine learning in research of acupuncture and moxibustion]'
   title_zh: 针灸研究中的机器学习应用回顾
@@ -51543,6 +52015,8 @@ items:
   date: 2020.12.01
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-39957175
 - id: paper-pmid-34891785
   name: A Combined Deep Learning and Anatomical Inch Measurement Approach to Robotic Acupuncture Points Positioning
   title_zh: 结合深度学习和体表比例的机器人穴位定位
@@ -51576,6 +52050,11 @@ items:
   date: 2021.11.01
   access: bibliographic
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-40234485
+  - paper-pmid-39957175
+  - paper-pmid-38021119
+  - paper-pmid-39624458
 - id: survey-pmid-32908491
   name: 'Machine Learning in Neuroimaging: A New Approach to Understand Acupuncture for Neuroplasticity'
   title_zh: 机器学习与针灸神经影像研究综述
@@ -51616,6 +52095,7 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - surv-pmid-35765020
+  - paper-pmid-37322986
 - id: survey-pmid-40491254
   name: Application of Artificial Intelligence in the Development of Traditional Chinese Medicine
   title_zh: 中医药研究和产业中的人工智能应用
@@ -51736,6 +52216,7 @@ items:
   - surv-yu2026-medcomm-ai-nano
   - surv-pmid-39315188
   - surv-pmid-40486280
+  - paper-pmid-40933308
 - id: paper-pmid-38274445
   name: Opportunities and challenges of traditional Chinese medicine doctors in the era of artificial intelligence
   title_zh: 人工智能时代中医师的角色与挑战
@@ -53308,6 +53789,9 @@ items:
   - surv-pmid-41267018
   - survey-pmid-28664042
   - survey-pmid-35997110
+  - paper-pmid-40025207
+  - paper-pmid-40606562
+  - paper-pmid-36677112
 - id: paper-pmid-28137520
   name: The correlation between pulse diagnosis and constitution identification in traditional Chinese medicine
   title_zh: 脉搏波指标与体质分组研究及勘误
@@ -53843,6 +54327,7 @@ items:
   - survey-pmid-30949431
   - survey-pmid-35997110
   - survey-pmid-37724302
+  - paper-pmid-41461706
 - id: survey-pmid-27314975
   name: 'Reliability of Manual Pulse Diagnosis Methods in Traditional East Asian Medicine: A Systematic Narrative Literature Review'
   title_zh: 人工脉诊的重复性有多高
@@ -54404,16 +54889,46 @@ items:
     KR20170087855A: https://patents.google.com/patent/KR20170087855A/en
     US20160051203A1: https://patents.google.com/patent/US20160051203A1/en
     WO2016029166A1: https://patents.google.com/patent/WO2016029166A1/en
+    US10299735B2: https://patents.google.com/patent/US10299735B2/en
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-27'
   license_note: Bibliographic metadata only. Check the issuing office for scope, status and the original document.
   application_number: US15/505,844
   patent_family_id: '55347228'
   date: 2017.09.14
   priority_date: '2014-08-22'
-  family_checked_at: '2026-12-26'
+  family_checked_at: '2026-12-27'
   orgs:
   - Pulse Tectonics LLC
+  inventors:
+  - Thomas Adrian Furness, III
+  - Ross Melville
+  - Robert Doane
+  - Brian Pal
+  original_title: Automated diagnosis based at least in part on pulse waveforms
+  filing_date: '2015-08-21'
+  publication_date: '2017-09-14'
+  family_members:
+  - publication: US20160051203A1
+    application_number: US14/832,896
+    date: '2016-02-25'
+    source: https://patents.google.com/patent/US20160051203A1/en
+  - publication: WO2016029166A1
+    application_number: PCT/US2015/046386
+    date: '2016-02-25'
+    source: https://patents.google.com/patent/WO2016029166A1/en
+  - publication: KR20170087855A
+    application_number: KR1020177007945A
+    date: '2017-07-31'
+    source: https://patents.google.com/patent/KR20170087855A/en
+  - publication: CN107205671A
+    application_number: CN201580053598.3A
+    date: '2017-09-26'
+    source: https://patents.google.com/patent/CN107205671A/en
+  - publication: US10299735B2
+    application_number: US15/505,844
+    date: '2019-05-28'
+    source: https://patents.google.com/patent/US10299735B2/en
 - id: person-liu-guoping
   name: 刘国萍
   type: person
@@ -56579,7 +57094,7 @@ items:
   patent_family_id: '84058443'
   priority_date: '2021-03-02'
   filing_date: '2021-06-30'
-  publication_date: '2022-11-22'
+  publication_date: '2025-08-19'
   family_checked_at: '2026-12-27'
   orgs:
   - Tsinghua University
@@ -56599,6 +57114,16 @@ items:
     application_number: CN202110736888.5A
     date: '2022-11-22'
     source: https://patents.google.com/patent/CN115376658A/zh
+  inventors:
+  - 李梢
+  - 李艳
+  - 周武爱
+  - 杨扩
+  - 王鑫
+  - 吴敏
+  original_title: 一种基于深度神经网络的融合表型和分子信息的中药处方人工智能评价方法
+  related_ids:
+  - person-li-shao
 - id: preprint-kampo-insomnia-omn
   name: 汉方方剂分类与睡眠研究的两层假说（日英预印本）
   type: resource
@@ -57099,6 +57624,8 @@ items:
   declared_licenses:
   - cc-by-4.0
   version: '1'
+  related_ids:
+  - paper-pmid-29389477
 - id: ds-global-tcim-trials-atlas
   type: dataset
   status: published
@@ -57475,6 +58002,11 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - 周昌伟
+  - 周建国
+  - 张东
+  original_title: Tongue image processing method and apparatus, device, and storage medium
 - id: patent-wo2006115826a2
   name: 利用面部参照比较两次拍摄的舌象
   type: patent
@@ -57530,6 +58062,9 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - Shoupu Chen
+  original_title: Method for diagnosing disease from tongue image
 - id: patent-cn108553081a
   name: 一种基于舌苔图像的诊断系统
   type: patent
@@ -57569,6 +58104,11 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - 柴栋
+  - 张锁
+  - 王洪
+  original_title: 一种基于舌苔图像的诊断系统
 - id: patent-cn109461154a
   name: 一种舌象检测方法、装置、客户端、服务器及系统
   type: patent
@@ -57603,6 +58143,10 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - 徐志红
+  - 朱红文
+  original_title: 一种舌象检测方法、装置、客户端、服务器及系统
 - id: patent-kr20230141175a
   name: 基于机器学习的经穴位置识别系统及方法
   type: patent
@@ -57675,6 +58219,11 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - Myunggi Yi
+  - Jaewoong Han
+  - Byeong-Il Lee
+  original_title: Method of displaying locations of acupuncture points in human body using artificial intelligence
 - id: patent-wo2021028944a1
   name: 结合三维人体模型与探头反馈的穴位导航
   type: patent
@@ -57698,6 +58247,10 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - Fredrick Johnson JOSEPH
+  - David Roshan CYRIL
+  original_title: System and method for therapy guidance and navigation assistance
 - id: patent-cn115423052a
   name: 一种基于多图注意力的中医证型分类方法
   type: patent
@@ -57737,6 +58290,16 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - 赵静
+  - 李文友
+  - 江肇洋
+  - 尹杰
+  - 陈莹
+  original_title: 一种基于多图注意力的中医证型分类方法
+  related_ids:
+  - person-li-wenyou
+  - person-zhao-jing
 - id: patent-cn116680412a
   name: 一种基于知识图谱的中医处方推荐方法
   type: patent
@@ -57771,6 +58334,18 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - 张明川
+  - 王琳
+  - 吴庆涛
+  - 徐文萱
+  - 朱军龙
+  - 赵旭辉
+  - 刘牧华
+  - 郑瑞娟
+  - 冀治航
+  - 张茉莉
+  original_title: 一种基于知识图谱的中医处方推荐方法
 - id: patent-cn121393712a
   name: 一种基于图神经网络的中医证候与药方匹配推荐方法
   type: patent
@@ -57794,6 +58369,14 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - 张青
+  - 宋春玲
+  - 佘荣荣
+  - 李韵冰
+  - 颜凤蛟
+  - 张吉寅
+  original_title: 基于图神经网络的中医证候与药方匹配推荐方法
 - id: patent-cn121506450a
   name: 基于多模态数据融合的中医智能诊断系统及方法
   type: patent
@@ -57817,6 +58400,9 @@ items:
   license_note: Bibliographic metadata and original notes only. Check national registers for current status and scope. Publication does not establish clinical performance or permission to use the invention.
   status: published
   verified_at: '2026-12-27'
+  inventors:
+  - 赵成义
+  original_title: 基于多模态数据融合的中医智能诊断系统及其诊断方法
 - id: hkbu-mobile-tongue-imaging-2017
   name: Development of a mobile phone based tongue image acquisition system
   type: resource
@@ -58199,6 +58785,8 @@ items:
   - 王科文
   orgs:
   - South China University of Technology
+  related_ids:
+  - person-wen-guihua
 - id: patent-cn116682536a
   type: patent
   name: 改进 Bert4Rec 的中医药方推荐方法
@@ -58228,6 +58816,8 @@ items:
   - 梅忆寒
   orgs:
   - East China Normal University
+  related_ids:
+  - person-wang-xiaoling
 - id: patent-cn116884567a
   type: patent
   name: 结合舌象特征与处方库检索的中药推荐
@@ -67354,6 +67944,7 @@ items:
   pages: '402180'
   related_ids:
   - person-khu-chae-younbyoung
+  - paper-pmid-33859714
 - id: paper-pmid-24616742
   status: published
   summary_zh: 研究从 2,830 名初诊者的问卷出发，分步比较清洗数据、加入体重指数后测试集判别率的变化。
@@ -67458,6 +68049,7 @@ items:
   related_ids:
   - person-khu-chae-younbyoung
   - ds-donguibogam-editions
+  - paper-pmid-29651775
 - id: paper-pmid-25861371
   status: published
   summary_zh: 研究从《东医宝鉴》筛出 102 个描述性词语，归纳 97 种候选药材，并对其中 47 种继续查文献。
@@ -67529,6 +68121,7 @@ items:
   pages: '457071'
   related_ids:
   - person-khu-chae-younbyoung
+  - paper-pmid-29651775
 - id: paper-pmid-26773844
   status: published
   summary_zh: 作者先从《东医宝鉴》按认知相关词筛选候选药材，之后另做实验。古籍词频与实验指标要分别解读。
@@ -68328,6 +68921,7 @@ items:
   - ds-tcm-aqa61
   - person-francis-xiatian-zhang
   - person-durham-hubert-shum
+  - paper-pmid-42740172
 - id: paper-pmid-40151438
   status: published
   summary_zh: 教师按准备、操作和反馈三个阶段使用观察量表。文章介绍现场反馈如何融入教学，AI 仅列为今后可探索的方向。
@@ -76624,6 +77218,7 @@ items:
   - paper-pmid-22585104
   - paper-pmid-25699260
   - paper-pmid-38560511
+  - paper-pmid-40606562
 - id: paper-pmid-38560511
   name: Effects of Sitting and Supine Positions on Tongue Color as Measured by Tongue Image Analyzing System and Its Relation to Biometric Information
   title_zh: 坐姿与仰卧时拍出的舌色是否一致
@@ -78116,6 +78711,11 @@ items:
   date: 2025.04.15
   access: public-reading
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-34891785
+  - paper-pmid-35660982
+  - ds-acusim
+  - acusimnet
 - id: paper-pmid-36045656
   name: An Initial Study on Automated Acupoint Positioning for Laser Acupuncture
   type: resource
@@ -78151,6 +78751,9 @@ items:
   date: 2022.08.22
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-36676045
+  - paper-pmid-39957175
 - id: paper-pmid-35660982
   name: 3D Localization of Hand Acupoints Using Hand Geometry and Landmark Points Based on RGB-D CNN Fusion
   type: resource
@@ -78182,6 +78785,10 @@ items:
   date: 2022.06.04
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-40234485
+  - paper-pmid-38021119
+  - paper-pmid-42365420
 - id: paper-pmid-31405133
   name: Robot-Controlled Acupuncture-An Innovative Step towards Modernization of the Ancient Traditional Medical Treatment Method
   type: resource
@@ -78213,6 +78820,12 @@ items:
   date: 2019.08.10
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-32952792
+  - paper-pmid-36676045
+  - paper-pmid-39957175
+  - paper-pmid-33859714
+  - paper-pmid-42365420
 - id: paper-pmid-42618255
   name: '[A new model of precision acupuncture regulation for emotional disorders based on the AI4S paradigm]'
   type: resource
@@ -78280,6 +78893,9 @@ items:
   date: 2025.04.15
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-xia-youbing
+  - person-xu-tiancheng
 - id: paper-pmid-40670184
   name: '[Research status and frontier trends of acupuncture and moxibustion for gastroesophageal reflux disease: a CiteSpace visual analysis]'
   type: resource
@@ -78423,6 +79039,9 @@ items:
   date: 2024.07.10
   access: bibliographic
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-40031188
+  - paper-pmid-40933308
 - id: paper-pmid-37161813
   name: '[Study on the explicitation of implicit knowledge and the construction of knowledge graph on moxibustion in medical case records of ZHOU Mei-sheng ''s Jiusheng ]'
   type: resource
@@ -78523,6 +79142,10 @@ items:
   date: 2025.06.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-38949930
+  - paper-pmid-40933308
+  - paper-pmid-41797935
 - id: paper-pmid-34190450
   name: '[Recognition system of acupuncture manipulations based on an array PVDF tactile sensor and machine learning]'
   type: resource
@@ -78556,6 +79179,8 @@ items:
   date: 2021.06.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39957175
 - id: paper-pmid-18002520
   name: A new acupuncture point detection using the impedance measurement system based on ANF and phase-space-method
   type: resource
@@ -78662,6 +79287,8 @@ items:
   date: 2025.11.19
   access: public-reading
   license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  related_ids:
+  - surv-pmid-35765020
 - id: paper-pmid-34190447
   name: '[Research progress in the integration of machine learning and acupunctology]'
   type: resource
@@ -78696,6 +79323,8 @@ items:
   date: 2021.06.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-41620365
 - id: paper-pmid-42905943
   name: 'Application of Immersive and Semi-Immersive Extended Reality Training Systems in Acupuncture Education: Scoping Review'
   type: resource
@@ -78736,6 +79365,15 @@ items:
   date: 2026.10.21
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-32869599
+  - paper-pmid-42724017
+  - paper-pmid-41305142
+  - paper-pmid-16445247
+  - paper-pmid-16404043
+  - paper-pmid-17432116
+  - paper-pmid-40151441
+  - paper-pmid-39331086
 - id: paper-pmid-42724017
   name: 'Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study'
   type: resource
@@ -78771,6 +79409,10 @@ items:
   date: 2026.08.27
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
+  - surv-pmid-35765020
+  - surv-pmid-39944111
 - id: paper-pmid-40308734
   name: '"Digital Intelligence Application, Three Abilities Improvement": Modernizing Acupuncture Education with Big Data and Virtual Reality at Chengdu University of Traditional Chinese Medicine'
   type: resource
@@ -78846,6 +79488,8 @@ items:
   date: 2025.02.14
   access: public-reading
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
 - id: paper-pmid-41305142
   name: Advancing Medical Training with Mixed Reality and Haptic Feedback Simulator for Acupuncture Needling
   type: resource
@@ -78883,6 +79527,9 @@ items:
   date: 2025.11.13
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
+  - paper-pmid-39624458
 - id: paper-pmid-39331086
   name: Acupuncture navigation method integrated with augmented reality
   type: resource
@@ -78915,6 +79562,8 @@ items:
   date: 2024.11.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
 - id: paper-pmid-32869599
   name: '[Practical experience of virtual acupuncture and moxibustion teaching system in the operation teaching course of Acupuncture Sciences ]'
   type: resource
@@ -78949,6 +79598,8 @@ items:
   date: 2020.08.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
 - id: paper-pmid-24377234
   name: '[Study on force feedback of acupuncture at Fengchi (GB 20)]'
   type: resource
@@ -79016,6 +79667,8 @@ items:
   date: 2006.01.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
 - id: paper-pmid-17432116
   name: '[Preliminary study on force feedback of acupuncture in virtual reality based on the visible human]'
   type: resource
@@ -79049,6 +79702,8 @@ items:
   date: 2007.01.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
 - id: paper-pmid-16445247
   name: Intelligent inferencing and haptic simulation for Chinese acupuncture learning and training
   type: resource
@@ -79085,6 +79740,8 @@ items:
   date: 2006.01.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-42905943
 - id: paper-pmid-15455889
   name: A haptic needle manipulation simulator for Chinese acupuncture
   type: resource
@@ -79224,6 +79881,11 @@ items:
   date: 2025.11.24
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39592902
+  - paper-pmid-38021119
+  - paper-pmid-40030421
+  - paper-pmid-39624458
 - id: paper-pmid-36676045
   name: The Future of Laser Acupuncture-Robot-Assisted Laser Stimulation and Evaluation
   type: resource
@@ -79255,6 +79917,10 @@ items:
   date: 2022.12.29
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-31405133
+  - paper-pmid-36045656
+  - paper-pmid-32952792
 - id: paper-pmid-40843449
   name: 'A robot arm-assisted acupuncture system with motion and force monitoring: establishment and validation'
   type: resource
@@ -79291,6 +79957,8 @@ items:
   date: 2025.08.06
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39658389
 - id: paper-pmid-39658389
   name: '[Preliminary experiment on simulated human manual acupuncture of intelligent acupuncture robot based on Bama miniature pigs]'
   type: resource
@@ -79330,6 +79998,10 @@ items:
   date: 2024.12.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - person-ren-haiyan
+  - person-pan-xingfang
+  - paper-pmid-40843449
 - id: paper-pmid-39957175
   name: Research on acupuncture robots based on the OptiTrack motion capture system and a robotic arm
   type: resource
@@ -79366,6 +80038,16 @@ items:
   date: 2025.02.01
   access: public-reading
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-31405133
+  - paper-pmid-33415886
+  - paper-pmid-33859714
+  - paper-pmid-36045656
+  - paper-pmid-35152587
+  - paper-pmid-34891785
+  - paper-pmid-34190450
+  - surv-pmid-35765020
+  - paper-pmid-34190449
 - id: paper-pmid-32952792
   name: From Basic Science to Robot-Assisted Acupuncture
   type: resource
@@ -79397,6 +80079,10 @@ items:
   date: 2019.06.17
   access: public-reading
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-31405133
+  - paper-pmid-36676045
+  - paper-pmid-33859714
 - id: paper-pmid-37068825
   name: '[Feasibility analysis of puncture robot technology for the application of acupuncture robot]'
   type: resource
@@ -79461,6 +80147,13 @@ items:
   date: 2021.03.31
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - person-xia-youbing
+  - person-xu-tiancheng
+  - paper-pmid-39957175
+  - paper-pmid-23956769
+  - paper-pmid-31405133
+  - paper-pmid-32952792
 - id: paper-pmid-35152587
   name: '[Research and development of intelligent medical equipment and internationalization of acupuncture and moxibustion: thoughts from researchers of acupuncture robot]'
   type: resource
@@ -79491,6 +80184,9 @@ items:
   date: 2022.02.01
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-39957175
+  - paper-pmid-42365420
 - id: paper-pmid-29389477
   name: Inter-expert agreement and similarity analysis of traditional diagnoses and acupuncture prescriptions in textbook- and pragmatic-based practices
   type: resource
@@ -79519,6 +80215,8 @@ items:
   pages: 38-43
   access: bibliographic
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - ds-acupuncture-portuguese-agreement
 - id: paper-pmid-25101637
   name: 'Phantom acupuncture: dissociating somatosensory and cognitive/affective components of acupuncture stimulation with a novel form of placebo acupuncture'
   type: resource
@@ -79555,6 +80253,8 @@ items:
   date: 2014.08.07
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - ds-phantom-acupuncture-signals
 - id: paper-pmid-40730801
   name: An improved lightweight tongue segmentation model with self-attention parallel network and progressive upsampling
   type: resource
@@ -79591,6 +80291,8 @@ items:
   date: 2025.07.29
   access: public-reading
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-37035725
 - id: paper-pmid-41461706
   name: AI-driven tongue image analysis for diagnosing and predicting coronary artery disease
   type: resource
@@ -79632,6 +80334,9 @@ items:
   date: 2025.12.29
   access: public-reading
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  related_ids:
+  - survey-pmid-28664042
+  - survey-pmid-37724302
 - id: paper-pmid-40025207
   name: Tongue shape classification based on IF-RCNet
   type: resource
@@ -79666,6 +80371,8 @@ items:
   date: 2025.03.01
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - survey-pmid-30949431
 - id: paper-pmid-40606562
   name: 'TonguExpert: A Deep Learning-Based Algorithm Platform for Fine-Grained Extraction and Classification of Tongue Phenotypes'
   type: resource
@@ -79712,6 +80419,9 @@ items:
   date: 2025.03.26
   access: public-reading
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-35308037
+  - survey-pmid-30949431
 - id: paper-pmid-36677112
   name: A Framework to Predict Gastric Cancer Based on Tongue Features and Deep Learning
   type: resource
@@ -79749,6 +80459,8 @@ items:
   date: 2022.12.25
   access: public-reading
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  related_ids:
+  - survey-pmid-30949431
 - id: paper-pmid-37035725
   name: A two-stage segmentation of sublingual veins based on compact fully convolutional networks for Traditional Chinese Medicine images
   type: resource
@@ -79783,6 +80495,8 @@ items:
   date: 2023.04.06
   access: public-reading
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - paper-pmid-40730801
 - id: paper-edksanet
   name: 'EDKSANet: An Efficient Dual-Kernel Split Attention Neural Network for the Classification of Tibetan Medicinal Materials'
   type: resource
@@ -79866,6 +80580,9 @@ items:
     - Linjian Ma
     source: https://arxiv.org/abs/2308.06444v3
     match: Same title, different second author. Keep the two bylines separate.
+  related_ids:
+  - paper-tongue-litesam
+  - ds-tongueset3
 - id: paper-tongue-litesam
   name: 'Tongue-LiteSAM: A Lightweight Model for Tongue Image Segmentation With Zero-Shot'
   type: resource
@@ -79900,6 +80617,8 @@ items:
   year_basis: 正式出版题录年
   volume: '13'
   pages: 11689-11703
+  related_ids:
+  - paper-tonguesam
 - id: tool-guanxue-atlas
   name: GuanXue interactive 3D acupoint atlas
   type: resource
@@ -79957,6 +80676,8 @@ items:
   access: check-provider
   section: 公开资料整理
   license_note: Only the project description was reviewed. Image and annotation rights have not been established.
+  related_ids:
+  - paper-tonguesam
 - id: hf-tom-tongue
   name: TOM 舌像分割权重与桌面程序
   type: model_hf
@@ -79992,3 +80713,5 @@ items:
     declared_license: mit
     listing: weights
     weight_files: 1
+  related_ids:
+  - tom-tongue-seg
