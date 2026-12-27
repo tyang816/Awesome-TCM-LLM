@@ -4,7 +4,7 @@
 
 [中文](Datasets.md) · English
 
-Browse 559 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
+Browse 560 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks.md).
 
 File counts include documentation, code and archives. A public listing may have restricted files. Check the terms for each component at the source.
 
@@ -149,6 +149,7 @@ File counts include documentation, code and archives. A public listing may have 
 - **HIT 2.0** (site issue) · `paper only` — HIT 2.0 curates publications from 2000 to 2020. The authors report 1,237 constituents and 2,208 targets. The article describes literature selection and curation. [[Website](http://hit2.badd-cao.net/)] [[Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/)] [[DOI](https://doi.org/10.1093/nar/gkab1011)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34986599/)] [[Link](https://doi.org/10.1093/nar/gkq1165)]
 - **SuperTCM** (site down) · `paper only` — SuperTCM distinguishes 6,516 drugs from 5,372 botanical species and reports 55,772 constituents. Use separate identifiers for species and medicinal materials. [[Original site](http://tcm.charite.de/supertcm)] [[Paper](https://europepmc.org/article/MED/34656056)] [[DOI](https://doi.org/10.1016/j.biopha.2021.112315)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34656056/)]
 - **Crystal structures of TCM constituents** · `catalogue public, full text unverified` — The catalogue maps 527 medicines to 270 compounds and 345 crystallographic files. Counts refer to different entities. The linked data paper documents the source collection. [[DOI](https://doi.org/10.57760/sciencedb.01090)] [[Link](https://www.scidb.cn/en/detail?dataSetId=e29e10d34e224b3792f9fc3eb029ce16)] [[Data paper](https://doi.org/10.11922/11-6035.csd.2021.0052.zh)]
+- **Chinese Materia Medica Image Dataset** · `public reading` — The deposit reports 5,640 images across 95 categories. It lists one archive. Class counts and train–test splits require separate checks. [[DOI](https://doi.org/10.6084/m9.figshare.13073087.v1)] [[Figshare](https://figshare.com/articles/dataset/Chinese_Materia_Medica_Image_Dataset/13073087/1)] [[DataCite](https://api.datacite.org/dois/10.6084/m9.figshare.13073087.v1)]
 - **TCMIO** · `public portal` — The database covers formulas, ingredients, targets and pathways in immuno-oncology. Its download page documents a JSON API. Live API responses were not tested. [[Website](http://tcmio.xielab.net/)] [[Data](http://tcmio.xielab.net/download)] [[DOI](https://doi.org/10.3389/fphar.2020.00439)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32351388/)]
 - **Sowa Rigpa Materia Medica Dataset** · `files listed` — The Sowa Rigpa tables align Tibetan names, Wylie transliteration and Latin names for nearly 700 materials. Check source notes for ambiguous mappings. [[Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/)] [[DOI](https://doi.org/10.1016/j.dib.2020.106498)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33294505/)]
 - **Botanical sources of Dai medicines** (site issue) · `public portal` — The Dai medicinal plants project describes botanical sources and the traditional concepts used to catalogue them. The project introduction and registration link are visible. [[Website](https://espc.cubg.cn/daim/index/index.html)]

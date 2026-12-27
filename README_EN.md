@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**4,109 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**4,159 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 1692](wiki/Papers.md) · [Surveys 255](wiki/Surveys.md) · [With code 79](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 559](wiki/Datasets_EN.md) · [Versions and access 559](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 1729](wiki/Papers.md) · [Surveys 267](wiki/Surveys.md) · [With code 79](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 560](wiki/Datasets_EN.md) · [Versions and access 560](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 154](wiki/Models.md) · [TCM checkpoints 60](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
 | **People** | [By region and institution 619](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
 | **Updates** | [Patents 335](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 255](wiki/Topics.md#catalog-topic-2) · [Pulse signals 80](wiki/Topics.md#catalog-topic-3) · [Acupuncture 194](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 255](wiki/Topics.md#catalog-topic-2) · [Pulse signals 81](wiki/Topics.md#catalog-topic-3) · [Acupuncture 194](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
 
 Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in.
 
@@ -43,6 +43,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Align research labels | [7 Chinese and ISO pairs](data/research/2026-12-27-standards-and-data.md#english) | Tongue, pulse, graphs and clinical terms |
 | Choose tongue images | [TCM-Tongue](https://doi.org/10.5061/dryad.1c59zw48r) · [DMT](https://github.com/yjy-97/DMT/blob/main/README.md) | [13 datasets and labels](data/research/2026-12-27-tongue.md#english) · [Comparing tongue, pulse and voice](data/research/2026-12-27-diagnostic-signals.md#english) |
 | Evaluate clinical interviews | [KampoBench](https://github.com/medicalcloud/kampobench) · [Kampo OSCE](https://doi.org/10.1186/s12909-022-03264-3) | [Scripts, rubrics and access](data/research/2026-12-28-clinical-exams.md#english) |
+| Identify herbal materials | [95 image classes](https://figshare.com/articles/dataset/Chinese_Materia_Medica_Image_Dataset/13073087/1) · [HerbMet](https://github.com/syysha0k/HerbMet) | [Images, spectra or metabolomics?](data/research/2026-12-28-herbal-identification.md#english) |
 | Compare Han–Viet translation | [Character readings](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json) · [YHCT](https://huggingface.co/datasets/hoaiduc/YHCT-V2-Pilot-500/tree/003cddc56c909101b727fd90e36ec20597d6988d) | [Revisions, questions and 21 patent families](data/research/2026-12-28-medical-translation.md#english) |
 | Verify data and code versions | [Pulse files](https://doi.org/10.6084/m9.figshare.28287185.v1) · [IF-RCNet](https://doi.org/10.5281/zenodo.14874334) | [Pulse, tongue and questionnaire records](data/research/2026-12-27-data-versions.md#english) |
 | Choose acupuncture AI data | [CS-A](https://doi.org/10.6084/m9.figshare.c.7030580.v1) · [AcuSim](https://doi.org/10.5061/dryad.zs7h44jkz) | [12 resources and replication checks](data/research/2026-12-27-acupuncture.md#english) |
@@ -319,17 +320,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1692 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 1729 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (147)
 - **RAG / knowledge graphs** (131)
-- **Prescription** (122)
+- **Prescription** (124)
 - **Extraction / PLM** (17)
 - **Evaluation** (133)
 - **Platforms / tools** (23)
-- **Other methods** (332)
-- **Before LLMs** (757)
+- **Other methods** (335)
+- **Before LLMs** (789)
 
 
 </details>
@@ -339,9 +340,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 559 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 560 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (87) · Formula / extract databases (61) · Clinical structured / prescription sets (29) · General Chinese medical data (15) · East Asian traditional medicine (195) · Books / pretraining corpora (27) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (87) · Formula / extract databases (62) · Clinical structured / prescription sets (29) · General Chinese medical data (15) · East Asian traditional medicine (195) · Books / pretraining corpora (27) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -351,7 +352,7 @@ Full list of 559 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 255 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 267 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]

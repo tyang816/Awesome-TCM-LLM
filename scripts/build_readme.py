@@ -1391,6 +1391,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评测多轮问诊', 'Evaluate clinical interviews')} | "
                      f"[KampoBench]({code}) · [{t('临床技能考试', 'Kampo OSCE')}]({rubric}) | "
                      f"[{t('脚本、评分表与题库权限', 'Scripts, rubrics and access')}]({path}) |")
+    if {"ds-cmm-95", "tool-herbmet-zenodo", "paper-pmid-39165116"} <= index.keys():
+        path = "data/research/2026-12-28-herbal-identification.md" + ("" if zh else "#english")
+        photos = index["ds-cmm-95"]["links"]["Figshare"]
+        code = index["tool-herbmet-zenodo"]["links"]["GitHub"]
+        lines.append(f"| {t('识别中药材', 'Identify herbal materials')} | "
+                     f"[{t('95 类药材图像', '95 image classes')}]({photos}) · [HerbMet]({code}) | "
+                     f"[{t('图像、光谱和代谢组怎么选', 'Images, spectra or metabolomics?')}]({path}) |")
     if {"hf-hanviet-yhct", "hf-hanviet-yhct-v2", "ds-yhct-pilot"} <= index.keys():
         path = "data/research/2026-12-28-medical-translation.md" + ("" if zh else "#english")
         cfg = index["hf-hanviet-yhct-v2"]["links"]["推理设置"]

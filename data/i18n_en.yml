@@ -6363,8 +6363,12 @@ paper-traditional-chinese-medicine-2008-e0652043:
 paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777:
   summary_en: 'Science (2003.01.09) TCM study: The New Face of Traditional Chinese Medicine.'
   name_en: The New Face of Traditional Chinese Medicine
-surv-ayurveda-and-traditional-chinese-medicine-a-comp-2005-f41f4381: 'Evidence-based Complementary and Alternative Medicine (2005.01.01, OA) TCM review: Ayurveda and Traditional Chinese Medicine: A Comparative Overview.'
-surv-progress-in-traditional-chinese-medicine-1995-2309fd78: 'Trends in Pharmacological Sciences (1995.06.01) TCM review: Progress in traditional Chinese medicine.'
+surv-ayurveda-and-traditional-chinese-medicine-a-comp-2005-f41f4381:
+  summary_en: 'Evidence-based Complementary and Alternative Medicine (2005.01.01, OA) TCM review: Ayurveda and Traditional Chinese Medicine: A Comparative Overview.'
+  name_en: 'Ayurveda and Traditional Chinese Medicine: A Comparative Overview'
+surv-progress-in-traditional-chinese-medicine-1995-2309fd78:
+  summary_en: 'Trends in Pharmacological Sciences (1995.06.01) TCM review: Progress in traditional Chinese medicine.'
+  name_en: Progress in traditional Chinese medicine
 surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d: 'BMC Complementary and Alternative Medicine (2013.06.13, OA) TCM review: The quest for modernisation of traditional Chinese medicine.'
 surv-traditional-chinese-medicine-in-covid-19-2021-f067988c: 'Acta Pharmaceutica Sinica B (2021.09.19) TCM review: Traditional Chinese medicine in COVID-19.'
 paper-traditional-chinese-medicine-for-dementia-2021-981307d1: 'Alzheimer''s & Dementia (2021.03.07) TCM study: Traditional Chinese medicine for dementia.'
@@ -6389,7 +6393,9 @@ paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba:
 surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828: 'Clinical Reviews in Allergy & Immunology (2012.07.24) TCM review: Traditional Chinese Medicine and Immune Regulation.'
 surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8: 'Evidence-based Complementary and Alternative Medicine (2020.01.01, OA) TCM review: Applications of Network Pharmacology in Traditional Chinese Medicine Research.'
 surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0: 'Trends in Molecular Medicine (2007.07.18) TCM review: From traditional Chinese medicine to rational cancer therapy.'
-paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49: 'Combinatorial Chemistry & High Throughput Screening (2017.09.07) TCM study: Anticancer Properties of Traditional Chinese Medicine.'
+paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49:
+  summary_en: 'Combinatorial Chemistry & High Throughput Screening (2017.09.07) TCM study: Anticancer Properties of Traditional Chinese Medicine.'
+  name_en: Anticancer Properties of Traditional Chinese Medicine
 surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235: 'Expert Reviews in Molecular Medicine (2018.05.11) TCM review: What has traditional Chinese medicine delivered for modern medicine?.'
 surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8: 'Journal of Separation Science (2008.06.01) TCM review: Traditional Chinese medicine and separation science.'
 paper-the-integration-of-traditional-chinese-medicine-2003-67f817bd: 'European Review (2003.05.01) TCM study: The integration of traditional Chinese medicine and Western medicine.'
@@ -13274,3 +13280,153 @@ paper-osf-rd6cs:
 paper-osf-7zwqs:
   name_en: 'An integrated AI workflow for a Korean medicine clinic: 3D facial diagnostics, RAG-based electronic medical records, and computational molecular prescription'
   summary_en: This OSF project describes a proposed workflow combining 3D facial analysis, retrieval-augmented records and computational modeling.
+paper-doi-3a0a8e2aad9d:
+  name_en: Definition of the molecular bases of cold and hot properties of traditional Chinese medicine through machine learning
+  summary_en: Three classifiers and a voting model linked molecular features to cold and hot labels across 393 herbs.
+surv-doi-e24ad41d89fd:
+  name_en: 'Artificial intelligence meets traditional Chinese medicine: a bridge to opening the magic box of sphygmopalpation for pulse pattern recognition'
+  summary_en: This review traces how pulse recordings become features for automated classification in Chinese medicine.
+surv-doi-c2a5a90060ca:
+  name_en: 'Progress in the application of AI in the standardization of traditional Chinese medicine: A review based on machine learning and deep learning'
+  summary_en: The review draws on CNKI, PubMed and Web of Science to examine how AI supports standardization in Chinese medicine.
+paper-doi-264b9ae72ca2:
+  name_en: Approaching High-Accuracy Side Effect Prediction of Traditional Chinese Medicine Compound Prescription Using Network Embedding and Deep Learning
+  summary_en: A random walk over a bag-of-words representation of formulas supplied features for predicting adverse-effect labels.
+surv-doi-6b2891b544e4:
+  name_en: Research progress on knowledge discovery in traditional Chinese medicine medical records based on artificial intelligence
+  summary_en: The review examines how digitized case records can support the discovery of interpretable clinical patterns.
+paper-doi-2ba3c9339860:
+  name_en: Named Entity Recognition of Traditional Chinese Medicine Patents Based on BiLSTM‐CRF
+  summary_en: A BiLSTM reads patent text in both directions and a CRF resolves adjacent entity tags with less manual feature engineering.
+paper-doi-4d9dc9980668:
+  name_en: Named entity recognition of Traditional Chinese Medicine cases based on RoBERTa-BiLSTM-CRF
+  summary_en: The authors annotated six entity types and combined RoBERTa, BiLSTM and a CRF to find symptoms, tongue and pulse signs, formulas and other mentions.
+paper-doi-1caa98d02b69:
+  name_en: Recognition of Easily-confused TCM Herbs Using Deep Learning
+  summary_en: This conference demo sent herb photos from a phone to a cloud classifier and returned details about the predicted material.
+surv-pmid-15674011:
+  name_en: Online research databases and journals of Chinese medicine
+  summary_en: This historical directory organizes web resources into databases, general journals, acupuncture journals, and history and philosophy.
+paper-pmid-22738405:
+  name_en: 'Drug-likeness analysis of traditional Chinese medicines: prediction of drug-likeness using machine learning approaches'
+  summary_en: The authors varied class balance and training size to compare structural fingerprints with molecular properties in Bayesian drug-likeness classifiers.
+paper-pmid-30670255:
+  name_en: Neural network analysis of Chinese herbal medicine prescriptions for patients with colorectal cancer
+  summary_en: The team normalized symptoms, signs and formulas before using neural networks to study prescribing patterns in colorectal cancer records.
+paper-doi-7034dcdaa5c3:
+  name_en: A study of Chinese herbal properties based on machine learning
+  summary_en: A prototype uses machine learning to estimate formula properties from the properties of its constituent herbs.
+paper-doi-2782f1f17b8f:
+  name_en: Research on Text Mining of Syndrome Element Syndrome Differentiation by Natural Language Processing
+  summary_en: Selected chapters on syndrome elements were segmented and normalized to build a dictionary, a document-term matrix and visual summaries.
+surv-pmid-36215788:
+  name_en: Computer especially AI-assisted drug virtual screening and design in traditional Chinese medicine
+  summary_en: This systematic review compares computational and AI methods for virtual screening and molecular design in Chinese medicine.
+surv-pmid-36116517:
+  name_en: 'Deep learning and machine intelligence: New computational modeling techniques for discovery of the combination rules and pharmacodynamic characteristics of Traditional Chinese Medicine'
+  summary_en: The review considers how machine learning can connect the many constituents of herbal formulas with multiple potential targets.
+surv-pmid-36966435:
+  name_en: 'Quality assessment of traditional Chinese medicine based on data fusion combined with machine learning: A review'
+  summary_en: The review examines how combining measurements from several instruments can extend quality assessment beyond a single class of constituents.
+paper-pmid-32244028:
+  name_en: Network topology and machine learning analyses reveal microstructural white matter changes underlying Chinese medicine Dengzhan Shengmai treatment on patients with vascular cognitive impairment
+  summary_en: This two-arm study assigned 82 participants and analyzed white matter networks using diffusion imaging, graph theory and machine learning over six months.
+paper-pmid-32687952:
+  name_en: Exploration of the mechanism of traditional Chinese medicine by AI approach using unsupervised machine learning for cellular functional similarity of compounds in heterogeneous networks, XiaoErFuPi granules as an example
+  summary_en: The study uses hierarchical clustering by functional similarity to relate groups of chemical constituents to cellular functions.
+paper-doi-27d5fa6e483a:
+  name_en: A method of mechanism analysis about a traditional chinese medicine prescription on a disease based on PageRank algorithm and network pharmacology
+  summary_en: Two rounds of PageRank rank targets in a network that brings together a formula, a disease and their relationships.
+surv-doi-b384239d6718:
+  name_en: 'Diagnosis in Traditional Chinese Medicine Using Artificial Neural Networks: State-of-the-art and Perspectives'
+  summary_en: This conference review groups early neural-network studies in Chinese medicine diagnosis into five application areas.
+paper-doi-9b551364d0a0:
+  name_en: Named entity recognition of TCM electronic medical records based on the ALBERT-BiLSTM-CRF model
+  summary_en: An ALBERT, BiLSTM and CRF pipeline tags manifestations, body parts, syndromes and disease names in Chinese medicine records.
+paper-doi-96ffe1664de6:
+  name_en: Research on Assistant Diagnostic Method of TCM Based on BERT and BiGRU Recurrent Neural Network
+  summary_en: BERT encodes Chinese medicine text, a bidirectional GRU reads the context and a final layer predicts the disease label.
+surv-pmid-38035021:
+  name_en: 'Multi-level advances in databases related to systems pharmacology in traditional Chinese medicine: a 60-year review'
+  summary_en: This 60-year review follows databases across formulas, herbs, constituents, targets, phenotypes and syndromes, including overlap between resources.
+paper-pmid-26322951:
+  name_en: Combination of counterpropagation artificial neural networks and antioxidant activities for comprehensive evaluation of associated-extraction efficiency of various cyclodextrins in the traditional Chinese formula Xue-Zhi-Ning
+  summary_en: The study uses a counterpropagation neural network to compare chromatographic profiles of extracts obtained with different cyclodextrins.
+surv-pmid-41260788:
+  name_en: 'TCM network pharmacology: new perspective integrating network target with artificial intelligence and multi-modal multi-omics technologies'
+  summary_en: The authors review how network pharmacology combines computation and experiments with AI and multi-omics analysis.
+surv-pmid-34590468:
+  name_en: Current strategies and technologies for finding drug targets of active components from traditional Chinese medicine
+  summary_en: The review organizes methods for studying targets of active constituents by purpose and discusses their limitations.
+surv-doi-73a7c8964da9:
+  name_en: Applications of Artificial Intelligence in the Detection of Traditional Chinese Herbal Medicines and Prepared Slices
+  summary_en: The review distinguishes classification, authentication, provenance and constituent measurements, including challenges in data sharing and standardization.
+paper-pmid-24066007:
+  name_en: 'Identifying core herbal treatments for children with asthma: implication from a chinese herbal medicine database in taiwan'
+  summary_en: Association rules and network analysis reveal prescribing patterns for children aged 6 to 18 in Taiwan from 1997 to 2009.
+paper-doi-066879cadd9d:
+  name_en: Classification of Chinese Herbal Medicine by Laser-Induced Breakdown Spectroscopy with Principal Component Analysis and Artificial Neural Network
+  summary_en: The study combines principal components of laser-induced breakdown spectra with a neural network to distinguish root samples from three origins.
+paper-doi-44d9a1ac33d4:
+  name_en: 'Integrating Generative AI into Clinical Practice Education: Enhancing Personalized Medicine Delivery Skills for Korean Medicine Students'
+  summary_en: Third-year Korean medicine students used ChatGPT 4o in four modules to draft educational materials and symptom diaries for simulated cases.
+paper-pmid-25856438:
+  name_en: Unique macrocycles in the Taiwan traditional Chinese medicine database
+  summary_en: A comparison against a reference distribution identified macrocyclic scaffolds enriched in TCM Database@Taiwan.
+paper-pmid-29425647:
+  name_en: Predicting tyrosinase inhibition by 3D QSAR pharmacophore models and designing potential tyrosinase inhibitors from Traditional Chinese medicine database
+  summary_en: This computational study separates training and test compounds from candidates drawn from TCM Database@Taiwan and a second collection.
+paper-pmid-25685167:
+  name_en: 'Identifying chinese herbal medicine network for eczema: implications from a nationwide prescription database'
+  summary_en: The authors mined 381,282 eczema prescriptions from Taiwan’s health insurance database in 2011 using association rules and network analysis.
+paper-pmid-25865681:
+  name_en: 'Chinese herbal medicine network and core treatments for allergic skin diseases: Implications from a nationwide database'
+  summary_en: The authors compared networks from 27,350 atopic dermatitis prescriptions and 97,188 urticaria prescriptions.
+paper-pmid-28740539:
+  name_en: 'Identifying Chinese Herbal Medicine Network for Endometriosis: Implications from a Population-Based Database in Taiwan'
+  summary_en: Association rules and network analysis map co-prescribing patterns across 12,986 endometriosis prescriptions in Taiwan.
+paper-pmid-26721214:
+  name_en: 'Identifying Chinese herbal medicine network for treating acne: Implications from a nationwide database'
+  summary_en: The study distinguishes 91,129 people using Chinese medicine for acne in 2011 from 279,823 herbal prescriptions and their co-occurrence patterns.
+paper-pmid-30037150:
+  name_en: Investigation on the Use of Traditional Chinese Medicine for Polycystic Ovary Syndrome in a Nationwide Prescription Database in Taiwan
+  summary_en: Health insurance records from 1997 to 2010 describe use of Chinese medicine, individual herbs and formulas among newly diagnosed patients in Taiwan.
+paper-pmid-26226771:
+  name_en: '[Analysis on composition and medication regularities of prescriptions treating hypochondriac pain based on traditional Chinese medicine inheritance support system inheritance support platform]'
+  summary_en: The authors mined 192 published prescriptions for hypochondriac pain, examining traditional properties, syndromes and frequent pairs.
+paper-pmid-24842326:
+  name_en: 'Virtual screening of traditional Chinese medicine (TCM) database: identification of fragment-like lead molecules for filariasis target asparaginyl-tRNA synthetase'
+  summary_en: This virtual screening study reports candidate structures from a Chinese medicine collection and compares several computational assessments.
+paper-pmid-24559826:
+  name_en: 'Investigation on Chinese herbal medicine for primary dysmenorrhea: implication from a nationwide prescription database in Taiwan'
+  summary_en: Association rules capture repeated combinations in prescriptions for primary dysmenorrhea alone from 1998 to 2008.
+paper-pmid-23684721:
+  name_en: Identifying core herbal treatments for urticaria using Taiwan's nationwide prescription database
+  summary_en: This study reports 33,355 outpatient visits by 12,498 patients and uses association rules to identify recurrent combinations.
+paper-pmid-21647737:
+  name_en: 'iScreen: world''s first cloud-computing web server for virtual screening and de novo drug design based on TCM database@Taiwan'
+  summary_en: The iScreen paper describes how TCM Database@Taiwan connects a structural collection to web-based screening and result displays.
+paper-pmid-21824510:
+  name_en: 'Prescription patterns of Chinese herbal products for menopausal syndrome: analysis of a nationwide prescription database'
+  summary_en: The authors examined outpatient prescriptions in 2002 for women aged 45 to 55 with menopausal syndrome as the primary diagnosis.
+paper-pmid-39576697:
+  name_en: 'Web-Based Platform for Systematic Reviews and Meta-Analyses of Traditional Chinese Medicine: Platform Development Study'
+  summary_en: The TCMeta study walks through protocols, screening, analysis and plots using test data in an online Chinese medicine review platform.
+paper-pmid-28129750:
+  name_en: 'DisArticle: a web server for SVM-based discrimination of articles on traditional medicine'
+  summary_en: DisArticle uses a support vector machine to identify East Asian traditional medicine papers in MEDLINE and compares text, herbal features and MeSH terms.
+paper-pmid-29635469:
+  name_en: Toward a normalized clinical drug knowledge base in China-applying the RxNorm model to Chinese clinical drugs
+  summary_en: NCCD extends RxNorm with text processing and expert review. The reported release includes 2,663 Chinese patent medicines.
+paper-pmid-17002708:
+  name_en: The prescriptions frequencies and patterns of Chinese herbal medicine for allergic rhinitis in Taiwan
+  summary_en: Using Taiwan records from 2002, the study examines co-prescription frequencies for visits coded only for allergic rhinitis.
+paper-doi-bd41dea0e38d:
+  name_en: 'TCM Fingerprint database: A digital approach to scientifically reflect the internal quality of traditional Chinese medicine'
+  summary_en: This paper describes digital fingerprints for recording internal quality features of Chinese medicines. Volume 7 and article number 100261 identify it in the publisher record.
+ds-cmm-95:
+  name_en: Chinese Materia Medica Image Dataset
+  summary_en: The deposit reports 5,640 images across 95 categories. It lists one archive. Class counts and train–test splits require separate checks.
+tool-herbmet-zenodo:
+  name_en: HerbMet · metabolomics code and data
+  summary_en: HerbMet uses a one-dimensional residual network on metabolomics data. Its README lists 70 samples with 253 features and 45 samples with 2,867 features.
