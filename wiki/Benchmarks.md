@@ -100,7 +100,7 @@ Numbers count files. The syndrome paper cites SDT v4. Version 5 adds two result 
 - **医疗大模型中文考试评估** · `文件可见` — 整理多种中文医考题供大模型测试。仓库有处理后的数据目录，比较模型前要对照考试种类、题目年份和所用子集。 [[数据集](https://github.com/jingnant/Medical-LLMs-Chinese-Exam)]
 - **MLEC-QA 测试集第三方整理版** · `文件可见` — 发布者说明测试集共 13,624 条，目录提供一个 JSON 文件。未确认各专业条数及与原始测试题的逐题对应关系。 [[数据集](https://huggingface.co/datasets/shuyuej/MLEC-QA-Benchmark)] [[版本目录](https://huggingface.co/datasets/shuyuej/MLEC-QA-Benchmark/tree/8c8c9992d99b49166904e5eaa0fefd794d5ad0c6)]
 - **JTB Taiwan TCM Exam Questions** · `需确认访问条件` — JTB Tech 整理的台湾考选部中医相关试题，README 写明覆盖民国 90 年至 113 年，科目包括中医内科学、中医基础医学和中医临床医学。 [[数据集](https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions)]
-- **HWTCMBench 中医能力评测集** · `文件可见` [[数据集](https://huggingface.co/datasets/Monor/hwtcm)]
+- **HWTCMBench 中医能力评测集** · `文件可见` — HWTCMBench 将中医问答放在 hwtcm.json 中。数据卡分次记录题量更新，评测时要同时注明题库版本和提示词设置。 [[数据集](https://huggingface.co/datasets/Monor/hwtcm)]
 - **CMMLU Traditional Chinese Medicine** · `文件可见` — CMMLU 中医测试集，数据卡写明可用 load_dataset 加载 185 条样本，文件为 traditional_chinese_medicine.json。 [[数据集](https://huggingface.co/datasets/shuyuej/CMMLU-Traditional-Chinese-Medicine-Benchmark)]
 - **PromptCBLUE 中文医疗NLP指令化评测** · `仅样本或子集` — 把 16 项中文医疗理解任务改写为生成式指令。仓库的 toy_examples 只展示格式，完整评测数据需经竞赛平台另取。 [[代码](https://github.com/michael-wzhu/PromptCBLUE)]
 - **CMExam 中文执业医师考试评测集** · `文件可见` — 六万多道中文医考选择题，带疾病组、科室等多维标注。项目说明将用途限于学术研究，不应把仓库的 Apache 2.0 标签直接套到考试题目上。 [[论文](https://arxiv.org/abs/2306.03030)] [[代码](https://github.com/williamliujl/CMExam)]

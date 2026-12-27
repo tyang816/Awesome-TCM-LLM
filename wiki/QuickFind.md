@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（60）
+## 中医模型与权重（65）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -29,8 +29,10 @@
 | 2026 | Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029 | [TCM-Qwen3.5-9B-Instruct-CPT-1029](<https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029>) |
 | 2026 | TCM-RM-Qwen3-8B 中医临床推理评分模型 | [TCM-RM-Qwen3-8B](<https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B>) · [代码](<https://github.com/DYJG-research/TCM-RobustSDT>) · [评测数据](<https://doi.org/10.6084/m9.figshare.33054974>) |
 | 2026 | TOM 舌像分割权重与桌面程序 | [TOM](<https://huggingface.co/orangeshushu/TOM>) · [论文](<https://doi.org/10.1016/j.eswa.2026.131499>) |
+| 2026 | TraceMed · 中医问答示例与模型权重 | [模型](<https://huggingface.co/GancaoDoctorAI/TraceMed>) |
 | 2026 | 华佗视觉模型的舌图增量权重 · 增量权重 | [tongue-diagnosis-lora](<https://huggingface.co/wwabc/tongue-diagnosis-lora>) |
 | 2026 | 扁仓推理版 7B（XenonAesir 发布） | [BianCang-Reasoner-7B-Instruct](<https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct>) |
+| 2026 | 杏核 1 · 《黄帝内经》推理模型 | [模型](<https://huggingface.co/zsyjsld/Xinghe1-9B>) · [量化版](<https://huggingface.co/zsyjsld/Xinghe1-9B-GGUF>) |
 | 2026 | 知微 ZhiWei-TCM 0.8B | [ZhiWei-TCM-0.8B](<https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B>) |
 | 2026 | 知微 ZhiWei-TCM 27B · 含独立与增量权重 | [27B](<https://huggingface.co/JayShen0507/ZhiWei-TCM-27B>) · [GGUF](<https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF>) · [LoRA](<https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA>) |
 | 2026 | 灵丹-V2 (Lingdan-V2) | [8B-R1](<https://huggingface.co/TCMLLM/Lingdan-8B-R1>) · [4B-R1](<https://huggingface.co/TCMLLM/Lingdan-4B-R1>) · [4B-SFT](<https://huggingface.co/TCMLLM/Lingdan-4B-SFT>) · [8B-SFT](<https://huggingface.co/TCMLLM/Lingdan-8B-SFT>) · [14B-SFT](<https://huggingface.co/TCMLLM/Lingdan-14B-SFT>) · [4B-Base](<https://huggingface.co/TCMLLM/Lingdan-4B-Base>) · [8B-Base](<https://huggingface.co/TCMLLM/Lingdan-8B-Base>) · [14B-Base](<https://huggingface.co/TCMLLM/Lingdan-14B-Base>) · [代码](<https://github.com/TCMAI-BJTU/Lingdan-V2>) · [论文](<https://arxiv.org/abs/2610.14705>) |
@@ -48,6 +50,8 @@
 | 2025 | 仲景 GPT1 13B · CMLL 合并版 | [13B merge（需授权）](<https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge>) |
 | 2025 | 仲景 3 · 1.5B V2（CMLL） | [1.5B V2](<https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2>) · [1.5B original（需授权）](<https://huggingface.co/CMLL/ZhongJing-3-1_5b>) |
 | 2025 | 深度把脉 (DeepPulse) | [DeepPulse-80B-Instruct-V0.1](<https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1>) · [DeepPulse-80B-Thinking-V0.1](<https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1>) |
+| 2025 | DeepPulse 0.6B · 中医段落检索 | [模型](<https://huggingface.co/PneumaAI/DeepPulse-Embedding-0.6b>) |
+| 2025 | DeepPulse M3 · 中医段落检索 | [模型](<https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3>) |
 | 2025 | DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调 | [7B main](<https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM>) · [7B -50](<https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50>) · [GGUF](<https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF>) · [训练数据](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset>) |
 | 2025 | TCMquestion 中医问答微调 · Q8_0 | [GGUF](<https://huggingface.co/Jingfenglin/TCMquestion>) |
 | 2025 | NYCU 中医证型检索 · Qwen3 Embedding | [0.6B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD>) · [4B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD>) · [代码](<https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel>) |
@@ -64,6 +68,7 @@
 | 2024 | ChatTCM | [ChatTCM-7B-Pretrain](<https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain>) · [数据](<https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Dataset-Pretrain>) |
 | 2024 | ChatTCM全参SFT版 | [ChatTCM-7B-SFT](<https://huggingface.co/SylvanL/ChatTCM-7B-SFT>) |
 | 2024 | 仲景 2 · CMLL 发布版本 · 含独立与增量权重 | [1.8B merge](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge>) · [1.8B 4bit](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit>) · [0.5B LoRA](<https://huggingface.co/CMLL/ZhongJing-2-0_5b1>) · [1.8B GGUF](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF>) · [0.5B LoRA 2](<https://huggingface.co/CMLL/ZhongJing-2-0_5b2>) |
+| 2024 | HWTCMNER · 中医术语识别 | [模型](<https://huggingface.co/Monor/hwtcmner>) |
 | 2024 | TCMConverse-14B-SFT | [TCMConverse-14B-SFT](<https://huggingface.co/cduoduo/TCMConverse-14B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | TCMConverse-4B-SFT | [TCMConverse-4B-SFT](<https://huggingface.co/cduoduo/TCMConverse-4B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
 | 2024 | TCMConverse-7B-SFT | [TCMConverse-7B-SFT](<https://huggingface.co/cduoduo/TCMConverse-7B-SFT>) · [部分训练数据](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) |
@@ -165,7 +170,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（560）
+## 数据版本与访问（562）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -387,6 +392,7 @@
 | 2026 | 病机思维链证候识别数据 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.35044>) |
 | 2026 | 普林斯顿藏《医学启蒙汇编》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733372>) |
 | 2026 | 普林斯顿藏《纂修医学入门》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733381>) |
+| 2026 | R1-TCM-Data · 八部医籍的实验文件索引 · 624e4399 · 文件可见 | [记录](<https://huggingface.co/datasets/xs12345/R1-TCM-Data>) · [版本](<https://huggingface.co/datasets/xs12345/R1-TCM-Data/tree/624e43998fafa401a5af5b36d787174a532ebcfc>) |
 | 2026 | 韩国四象体质问卷与 R 分析程序 · v1.0.0 · 在线阅读 | [记录](<https://doi.org/10.5281/zenodo.20374965>) |
 | 2026 | SC-DHG 超图关联预测复现资料 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21438148>) |
 | 2026 | TCM Medical Case Commentary Generation · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00679>) |
@@ -527,6 +533,7 @@
 | 2025 | 中医辨证辨病与处方推荐评测数据 · 访问受限 | [记录](<https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md>) |
 | 2025 | TCM-Text-Exams 近年中医执业/考研真题文本基准 · fb0a6e45 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927>) |
 | 2025 | 标准化舌象病理标注数据集 · 核对发布页 | [记录](<https://doi.org/10.5061/dryad.1c59zw48r>) · [出处](<https://arxiv.org/abs/2507.18288>) |
+| 2025 | 舌图像资料 · 仅有训练划分 · 30e80ea3 · 文件可见 | [记录](<https://huggingface.co/datasets/Jiahao123/TCM-tongue-nosplit>) · [版本](<https://huggingface.co/datasets/Jiahao123/TCM-tongue-nosplit/tree/30e80ea39bb484e9d428e9f0a38bec5905b173e1>) |
 | 2025 | TCM-Vision-Benchmark 中医视觉评测（药材识别/望诊等，约 7k 题） · 86871c8f · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Vision-Benchmark/tree/86871c8fb48f0a678efe839cebe1936ed4dcf495>) |
 | 2025 | TCMEval-CPE 中医考研评测 · v4 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.28682180.v4>) |
 | 2025 | 中药处方审核评测基准 · v3 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.29651261.v3>) · [出处](<https://doi.org/10.1038/s41597-025-06387-6>) |

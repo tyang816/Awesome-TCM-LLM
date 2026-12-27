@@ -2,9 +2,9 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 267 篇，按年份排列。
+共 271 篇，按年份排列。
 
-[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
@@ -245,9 +245,10 @@
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 8</summary>
+<summary>2022 · 9</summary>
 
 - [*Phytomedicine*] **中药虚拟筛选和分子设计的计算方法综述** 系统综述归纳计算方法和人工智能如何用于筛选中药候选成分与分子设计，讨论不同方法适用的问题。 [[DOI](https://doi.org/10.1016/j.phymed.2022.154481)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36215788/)] [[Europe PMC](https://europepmc.org/article/MED/36215788)]
+- [*Chin J Integr Med*] **体质研究怎样把四诊信息变成可比较的数据？** 这篇综述梳理四诊信息在体质识别中的用法，涉及传感器采集、数据处理和分类。 [[DOI](https://doi.org/10.1007/s11655-022-3585-9)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36169875/)] [[Europe PMC](https://europepmc.org/article/MED/36169875)]
 - [*Eur J Pharmacol*] **深度学习如何研究中药复方的多成分作用** 综述从复方中成分多、作用环节多的问题切入，讨论机器学习在成分分析和靶点研究中的应用。 [[DOI](https://doi.org/10.1016/j.ejphar.2022.175260)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36116517/)] [[Europe PMC](https://europepmc.org/article/MED/36116517)]
 - [*Chin Med*] **人工智能与针灸交叉研究的早期综述** 这篇综述梳理截至发表时的研究方向，适合作为了解后续定位、机器人和决策支持研究的起点。 [[DOI](https://doi.org/10.1186/s13020-022-00636-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35765020/)] [[Europe PMC](https://europepmc.org/article/MED/35765020)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9237974/)]
 - [*Frontiers in Pharmacology*] **人工智能在补充替代医学中的应用：系统性范围综述** Chu、Youn 通讯等按 JBI 和 PRISMA-ScR 梳理人工智能在补充替代医学中的应用，检索三个英文库，终选 32 篇，主要涉及针灸、舌唇诊和草药。这是系统性范围综述，不是元分析。正文、流程图和表 1 的计数不完全一致。未见新代码或新数据。许可为 CC BY。 [仁川 Daecheong Public Health Subcenter，庆熙大学研究生院，圆光大学韩医学院，韩国韩医药振兴院，庆熙大学韩医学院预防医学科] [[DOI](https://doi.org/10.3389/fphar.2022.826044)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.826044/full)]
@@ -357,8 +358,9 @@
 <a name="catalog-year-2013"></a>
 
 <details>
-<summary>2013 · 6</summary>
+<summary>2013 · 7</summary>
 
+- [*J Tradit Chin Med*] **中医案例教学的研究证据有多扎实？** 系统综述纳入 22 篇研究，其中一篇被评为高质量，两篇为低质量，其余为中等质量。 [[DOI](https://doi.org/10.1016/s0254-6272(14)60044-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24660598/)] [[Europe PMC](https://europepmc.org/article/MED/24660598)]
 - [*BMC Complementary and Alternative Medicine*] **The quest for modernisation of traditional Chinese medicine** Qihe Xu、Rudolf Bauer、Bruce M. Hendry、Tai‐Ping Fan、Zhongzhen Zhao、Pierre Duez等 等于 2013.06.13 发表在 BMC Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“The quest for modernisa… [King's College London，University of Graz，University of Cambridge，Hong Kong Baptist University，Université libre de Bruxelles] [[DOI](https://doi.org/10.1186/1472-6882-13-132)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23763836/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3689083/)] [[PDF](https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132)]
 - [*J Acupunct Meridian Stud*] **当代中医脉诊体系的由来与概念** 文章回顾一种脉诊体系的形成过程及其术语，适合核对概念来源。该文没有提供分类模型的验证数据。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24139459/)] [[DOI](https://doi.org/10.1016/j.jams.2013.04.002)] [[Europe PMC](https://europepmc.org/article/MED/24139459)]
 - [*Chinese Journal of Natural Medicines*] **Traditional Chinese medicine network pharmacology: theory, methodology and application** 李梢和 Bo Zhang 用清络饮、六味地黄丸等例子介绍网络药理学。先看如何从处方中找常见配伍，再看怎样把成分、靶点和疾病联系起来，提出可供验证的解释。 [Tsinghua University] [[DOI](https://doi.org/10.1016/s1875-5364(13)60037-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23787177/)]
@@ -371,11 +373,21 @@
 <a name="catalog-year-2012"></a>
 
 <details>
-<summary>2012 · 3</summary>
+<summary>2012 · 4</summary>
 
 - [*Integr Med Res*] **舌诊设备与成像技术综述** 综述讨论传统二维图像的局限，以及其他成像方式能提供哪些信息，可用于梳理设备和研究方法的发展。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28664042/)] [[DOI](https://doi.org/10.1016/j.imr.2012.09.001)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5481686/)] [[Europe PMC](https://europepmc.org/article/MED/28664042)]
 - [*Clinical Reviews in Allergy & Immunology*] **Traditional Chinese Medicine and Immune Regulation** Hongdi Ma、Yanru Deng、Zhigang Tian、Zhe-Xiong Lian 等于 2012.07.24 发表在 Clinical Reviews in Allergy & Immunology 的中医药综述论文，围绕“Traditional Chinese Medicine and Immune Regulation”展开系统研究与分析… [University of Science and Technology of China] [[DOI](https://doi.org/10.1007/s12016-012-8332-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22826112/)]
 - [*Journal of Ethnopharmacology*] **Syndrome differentiation in modern research of traditional Chinese medicine** Miao Jiang、Cheng Chang Lu、Chi Zhang、Jing Yang、Yong Tan、Aiping Lü等 等于 2012.02.01 发表在 Journal of Ethnopharmacology 的中医药综述论文，围绕“Syndrome differentiation in modern research of traditio… [China Academy of Chinese Medical Sciences，The University of Sydney，Western Sydney University] [[DOI](https://doi.org/10.1016/j.jep.2012.01.033)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22322251/)]
+- [*J Ethnopharmacol*] **如何在同一份研究里记录疾病和证候？** 作者回顾证候分类与疾病诊断的关系，讨论如何从同一疾病中进一步区分不同证候。 [[DOI](https://doi.org/10.1016/j.jep.2011.08.045)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21896324/)] [[Europe PMC](https://europepmc.org/article/MED/21896324)]
+
+</details>
+
+<a name="catalog-year-2011"></a>
+
+<details>
+<summary>2011 · 1</summary>
+
+- [*Am J Chin Med*] **体质分类的依据从哪里来？** 综述回顾中医体质学说的发展，讨论流行病学调查、信息学和分子研究提供的不同证据。 [[DOI](https://doi.org/10.1142/s0192415x11009093)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21721146/)] [[Europe PMC](https://europepmc.org/article/MED/21721146)]
 
 </details>
 

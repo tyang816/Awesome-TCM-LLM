@@ -1391,6 +1391,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评测多轮问诊', 'Evaluate clinical interviews')} | "
                      f"[KampoBench]({code}) · [{t('临床技能考试', 'Kampo OSCE')}]({rubric}) | "
                      f"[{t('脚本、评分表与题库权限', 'Scripts, rubrics and access')}]({path}) |")
+    if {"hf-hwtcmner", "hf-deeppulse-embedding-m3", "ds-gancao-tcm-instruct"} <= index.keys():
+        path = "data/research/2026-12-28-clinical-text.md" + ("" if zh else "#english")
+        tagger = index["hf-hwtcmner"]["links"]["模型"]
+        retriever = index["hf-deeppulse-embedding-m3"]["links"]["模型"]
+        lines.append(f"| {t('从病历找证据', 'Find evidence in notes')} | "
+                     f"[{t('识别术语', 'Tag terms')}]({tagger}) · [{t('检索段落', 'Retrieve passages')}]({retriever}) | "
+                     f"[{t('对照模型、数据版本与使用条件', 'Compare releases and terms')}]({path}) |")
     if {"patent-cn109190113a", "person-xie-yonghong", "person-zhang-dezheng"} <= index.keys():
         path = "data/research/2026-12-28-patent-teams.md" + ("" if zh else "#english")
         patent = index["patent-cn109190113a"]["links"]["专利"]

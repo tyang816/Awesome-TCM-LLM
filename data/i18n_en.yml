@@ -396,7 +396,7 @@ ds-cmexam:
   summary_en: Over 60,000 examination questions have annotations such as disease group and department. The authors specify research use. The repository software label does not settle question rights.
 ds-huatuo-26m:
   title_en: Huatuo-26M
-  summary_en: Largest open Chinese medical QA resource (~26M pairs from encyclopedias, KGs, and consults); Huatuo-Lite is the usual SFT/RAG subset.
+  summary_en: Huatuo-26M is a Chinese medical QA project. The checked Huatuo26M-Lite card reports about 178,000 examples. Cite the subset separately from the full project.
 ds-promptcblue:
   title_en: PromptCBLUE
   summary_en: Sixteen Chinese medical tasks are reformulated as generation prompts. The repository examples illustrate format only. Check the competition platform for complete data.
@@ -527,7 +527,7 @@ ds-tcmeval-pa:
   name_en: TCMEval-PA · Prescription audit
 ds-hwtcm:
   title_en: HWTCMBench
-  summary_en: HWTCMBench TCM capability evaluation set.
+  summary_en: HWTCMBench provides medical questions in hwtcm.json. Its changelog lists successive updates. Record the question revision and prompt settings together.
 ds-mtcmb:
   summary_en: Multi-task TCM benchmark with 12 datasets and 7,100 samples covering knowledge, reasoning, formulas, and safety (Scientific Data 2026).
   title_en: MTCMB
@@ -1812,7 +1812,7 @@ news-202601-08:
 news-202603-17:
   summary_en: China News of Traditional Chinese Medicine reported that on 17 March 2026 Li Haiyan said the Yiyuan TCM model is being tried for case structuring, intelligent inquiry, prescription recommendation, and rational use of Chinese patent medicines.
 ds-gancao-tcm-instruct:
-  summary_en: Public Gancao-TCM-Instruct release with 25,000 cases and 125,000 samples covering disease diagnosis, syndrome diagnosis, treatment selection, base-formula selection, and herb selection.
+  summary_en: The release describes 125,000 instructions from 25,000 cases across five tasks. The LICENSE file is empty at the checked revision. Confirm permission before reuse.
 ds-tricmdf-acupuncture:
   summary_en: Expert-verified instruction corpus for TCM models, instantiated for acupuncture across consensus, experiential, and perception tables; the repository releases text, not the image or video files.
 ds-tcm-classics-clauses:
@@ -6398,7 +6398,9 @@ paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49:
   name_en: Anticancer Properties of Traditional Chinese Medicine
 surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235: 'Expert Reviews in Molecular Medicine (2018.05.11) TCM review: What has traditional Chinese medicine delivered for modern medicine?.'
 surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8: 'Journal of Separation Science (2008.06.01) TCM review: Traditional Chinese medicine and separation science.'
-paper-the-integration-of-traditional-chinese-medicine-2003-67f817bd: 'European Review (2003.05.01) TCM study: The integration of traditional Chinese medicine and Western medicine.'
+paper-the-integration-of-traditional-chinese-medicine-2003-67f817bd:
+  summary_en: 'European Review (2003.05.01) TCM study: The integration of traditional Chinese medicine and Western medicine.'
+  name_en: The integration of traditional Chinese medicine and Western medicine
 surv-metabolomics-and-traditional-chinese-medicine-2014-1fa9a2c6: 'TrAC Trends in Analytical Chemistry (2014.07.18) TCM review: Metabolomics and traditional Chinese medicine.'
 surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde:
   summary_en: Shao Li and Bo Zhang use Qing-Luo-Yin and Liu-Wei-Di-Huang to explain how patterns in prescriptions can lead to testable hypotheses about ingredients, targets and diseases.
@@ -6474,12 +6476,20 @@ paper-mratts-an-mr-based-acupoint-therapy-training-sys-2026-99891cbc: 'arXiv (20
 hf-traditional-chinese-medicine-agent-2025-14dd6cab:
   summary_en: The repository lists retrieval and application code for a Chinese medicine agent. No standalone model weights were identified in the file listing.
 ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b: TCMNetPharma (TCMNP v1.3.0) multi-source Traditional Chinese Medicine network pharmacology dataset on Hugging Face (Dec 2026).
-ds-xsw22-traditional-chinese-medicine-dataset-pretr-2026-67a6c607: Traditional Chinese Medicine Chinese pretraining corpus hosted on Hugging Face (Jun 2026).
-ds-xihao1-traditional-chinese-medicine-knowledge-2025-1f0cb393: Structured Traditional Chinese Medicine knowledge dataset hosted on Hugging Face (Jul 2025).
+ds-xsw22-traditional-chinese-medicine-dataset-pretr-2026-67a6c607:
+  summary_en: Traditional Chinese Medicine Chinese pretraining corpus hosted on Hugging Face (Jun 2026).
+  name_en: xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain
+ds-xihao1-traditional-chinese-medicine-knowledge-2025-1f0cb393:
+  summary_en: Structured Traditional Chinese Medicine knowledge dataset hosted on Hugging Face (Jul 2025).
+  name_en: xihao1/Traditional-Chinese-Medicine-Knowledge
 ds-lynricsy-traditionalchinesemedicine-benchmark-2025-aae872ba:
   summary_en: A TCM evaluation project. The repository listing contains documentation or demo assets without identifiable benchmark data files.
-ds-sylvanl-traditional-chinese-medicine-exam-2024-84b5fa10: Traditional Chinese Medicine examination question dataset on Hugging Face (Oct 2024) for fine-tuning and evaluation.
-ds-baai-industrycorpus2-medicine-health-psychology-2024-8156cad3: BAAI IndustryCorpus2 Traditional Chinese Medicine subset on Hugging Face (Sep 2024) for domain pretraining and adaptation.
+ds-sylvanl-traditional-chinese-medicine-exam-2024-84b5fa10:
+  summary_en: Traditional Chinese Medicine examination question dataset on Hugging Face (Oct 2024) for fine-tuning and evaluation.
+  name_en: SylvanL/Traditional-Chinese-Medicine-Exam
+ds-baai-industrycorpus2-medicine-health-psychology-2024-8156cad3:
+  summary_en: BAAI IndustryCorpus2 Traditional Chinese Medicine subset on Hugging Face (Sep 2024) for domain pretraining and adaptation.
+  name_en: BAAI/IndustryCorpus2_medicine_health_psychology_traditional_chinese_medicine
 hf-tcm-qwen3-5-9b-instruct-cpt-1029-2026-8c858e1a:
   summary_en: The publisher continued training an instruction model on TCM text and merged the added parameters. Vision weights remained frozen and no new instruction stage was reported.
 repo-kiang-tcml-2020-cdb6ca77:
@@ -13637,3 +13647,126 @@ patent-jph09258803a:
   summary_en: A pharmacist enters interview, tongue examination and medication records. A host computer produces a candidate list.
   orgs_en:
   - KENSHIYOUDOU SEIYAKU KK
+paper-pmid-36169875:
+  name_en: Current Status of Objectification of Four Diagnostic Methods on Constitution Recognition of Chinese Medicine
+  summary_en: This review follows the use of recorded diagnostic observations in constitution recognition, from sensor measurements to classification.
+paper-pmid-21721146:
+  name_en: Cognition research and constitutional classification in Chinese medicine
+  summary_en: The authors trace the development of constitution theory and review evidence from surveys, informatics and molecular research.
+paper-pmid-21896324:
+  name_en: An integrative approach of linking traditional Chinese medicine pattern classification and biomedicine diagnosis
+  summary_en: This review examines how pattern classification can describe variation among people with the same disease.
+paper-pmid-15644152:
+  name_en: '[Combined use of factor analysis and cluster analysis in classification of traditional Chinese medical syndromes in patients with posthepatitic cirrhosis]'
+  summary_en: The study combines factor and cluster analysis of symptoms, signs, tongue and pulse observations from 310 people with posthepatitic cirrhosis.
+paper-pmid-28285616:
+  name_en: A data-driven method for syndrome type identification and classification in traditional Chinese medicine
+  summary_en: The authors derive symptom groups from unlabeled questionnaires and illustrate their method with vascular mild cognitive impairment data and the Lantern software.
+paper-pmid-29492098:
+  name_en: Development of models for classification of action between heat-clearing herbs and blood-activating stasis-resolving herbs based on theory of traditional Chinese medicine
+  summary_en: The team compiled 88 heat-clearing and 45 blood-activating herbs, used the 2015 pharmacopoeia for features and split the samples with the Kennard–Stone method.
+paper-pmid-25159995:
+  name_en: Extracting terms from clinical records of traditional Chinese medicine
+  summary_en: Rules, medical subject headings and a likelihood ratio were used iteratively to identify terms in records. Reported precision was 88.18% and recall 94.21%.
+paper-pmid-34876190:
+  name_en: 'Traditional chinese medicine syndromes classification associates with tumor cell and microenvironment heterogeneity in colorectal cancer: a single cell RNA sequencing analysis'
+  summary_en: The study compares pattern labels with single-cell expression. It grouped 662 cells from 11 primary colorectal tumors into 14 clusters.
+paper-pmid-21531109:
+  name_en: Neural specificity of acupuncture stimulation from support vector machine classification analysis
+  summary_en: A support vector machine distinguished brain activity during stimulation at GB40 and KI3, points assigned to the same nerve segment.
+paper-pmid-27491920:
+  name_en: Classification of Mixtures of Chinese Herbal Medicines Based on a Self-organizing Map (SOM)
+  summary_en: The authors trained on 59 herbs and tested on 56 others. Their best model reached 94.92% training accuracy and 83.93% test accuracy.
+paper-pmid-16970533:
+  name_en: 'Acupuncture needle sensations associated with De Qi: a classification based on experts'' ratings'
+  summary_en: Of 29 invited experts, 22 rated 25 sensations for their association with de qi and acute needling pain.
+paper-pmid-17381165:
+  name_en: Virtual screening of Chinese herbs with Random Forest
+  summary_en: The researchers used random forests for a computational screen covering 8,264 compounds from 240 herbs.
+paper-pmid-28412226:
+  name_en: Expression profiling-based clustering of healthy subjects recapitulates classifications defined by clinical observation in Chinese medicine
+  summary_en: The researchers compared expression clusters with constitution labels in groups of 12, 12 and eight participants.
+paper-pmid-24660587:
+  name_en: A quantification model of Traditional Chinese Medicine syndromes in children with idiopathic precocious puberty and early puberty
+  summary_en: The authors related 47 symptoms to three patterns in a study of idiopathic precocious puberty in children.
+paper-pmid-28664079:
+  name_en: 'Recognition of and interventions for Mibyeong (subhealth) in South Korea: a national web-based survey of Korean medicine practitioners'
+  summary_en: A Korean survey drew 849 responses from 17,279 invited practitioners. A seven-point scale measured agreement with concepts of Mibyeong.
+paper-pmid-24660598:
+  name_en: 'Case-based learning in education of Traditional Chinese Medicine: a systematic review'
+  summary_en: The review included 22 studies, with one rated high quality, two low and the remainder moderate.
+paper-pmid-34763509:
+  name_en: Study on the medication rule of traditional Chinese medicine in the treatment of acute pancreatitis based on machine learning technology
+  summary_en: The authors assembled 516 formula records from two decades of literature on acute pancreatitis, pairing ingredients with reported outcomes.
+paper-pmid-23431345:
+  name_en: Classification and Progression Based on CFS-GA and C5.0 Boost Decision Tree of TCM Zheng in Chronic Hepatitis B
+  summary_en: The study combined correlation-based feature selection and a genetic algorithm before comparing decision trees for chronic hepatitis B patterns.
+paper-pmid-41649195:
+  name_en: Real-Time Named Entity Recognition from Textual Electronic Clinical Records in Cancer Therapy Using Low-Latency Neural Networks
+  summary_en: The study examines low-latency entity recognition for transcribed speech, combining TCM corpora with other biomedical resources.
+paper-pmid-42378239:
+  name_en: 'From a shared origin to divergent frames: A computational analysis of media representations of Kampo Medicine and Traditional Chinese Medicine in Asahi Shimbun'
+  summary_en: The study used topics and word embeddings to compare mentions of Kampo and Chinese medicine in Asahi Shimbun from 1984 to 2025.
+paper-pmid-34394900:
+  name_en: A Core Drug Discovery Framework from Large-Scale Literature for Cold Pathogenic Disease Treatment in Traditional Chinese Medicine
+  summary_en: SSP2VEC representations linked drugs by semantic similarity across 4,681 CNKI records. The network yielded 12 communities.
+paper-pmid-35564995:
+  name_en: Multi-Task Joint Learning Model for Chinese Word Segmentation and Syndrome Differentiation in Traditional Chinese Medicine
+  summary_en: A joint model learned word segmentation and pattern classification. The authors reported accuracies of 0.93 and 0.80 respectively.
+paper-pmid-42745917:
+  name_en: 'Carotid vulnerable plaque in coronary heart disease: a machine learning-based diagnostic model integrating tongue parameters and blood metabolic biomarkers'
+  summary_en: The study split 523 coronary heart disease records 60:40 to examine tongue features and metabolic measures in relation to carotid plaques.
+paper-pmid-42839990:
+  name_en: A preliminary study of a machine-learning prediction model for lung cancer diagnosis based on routine blood indicators and traditional chinese medicine diagnostic parameters
+  summary_en: The Longhua Hospital cohort included 309 people with lung cancer and 205 without cancer. The split assigned 358 to training and 156 to validation.
+paper-pmid-41022952:
+  name_en: Advanced deep feature engineering with crayfish optimization for diabetes detection using tongue images
+  summary_en: The authors report 96.91% accuracy for diabetes classification from tongue images using deep features and an optimization algorithm.
+paper-pmid-33757181:
+  name_en: Deep sparse transfer learning for remote smart tongue diagnosis
+  summary_en: The study combines transfer learning with pruning to reduce the need for clinical images and model parameters in remote tongue analysis.
+paper-pmid-36081755:
+  name_en: TCM Constitution Analysis Method Based on Parallel FP-Growth Algorithm in Hadoop Framework
+  summary_en: A parallel FP-Growth approach on Hadoop explored associations between symptoms and nine constitution categories.
+paper-pmid-41089742:
+  name_en: 'Predicting Individual Response to Acupuncture in Sensorineural Tinnitus Using Integrated Functional Near-Infrared Spectroscopy and Machine Learning: Protocol for a Model Development and Validation Study'
+  summary_en: The protocol plans to enroll 500 people and use a 70:30 train–test split. It gives registration NCT06364670.
+paper-pmid-36299271:
+  name_en: 'Efficacy prediction of acupuncture treatment for migraine without aura based on multimodal MRI: A study protocol'
+  summary_en: The protocol plans 72 participants with migraine without aura and 72 healthy controls for a multimodal MRI study of response prediction.
+paper-pmid-33240209:
+  name_en: The Spontaneous Activity Pattern of the Middle Occipital Gyrus Predicts the Clinical Efficacy of Acupuncture Treatment for Migraine Without Aura
+  summary_en: The team compared imaging from 40 migraine patients and 40 controls, then used support vector regression for symptom changes in the 40 patients.
+paper-pmid-29292098:
+  name_en: On standardization of basic datasets of electronic medical records in traditional Chinese medicine
+  summary_en: The authors checked coverage against 170,000 records and proposed extending fields, adding elements and grouping TCM-specific subsets.
+paper-pmid-25945109:
+  name_en: 'Effects of diagnostic errors in pattern differentiation and acupuncture prescription: a single-blinded, interrater agreement study'
+  summary_en: Six experts reviewed 90 simulated cases. The study compared agreement for individual patterns and broader internal systems.
+paper-pmid-18644313:
+  name_en: The reconstruction and application of virtual Chinese human female
+  summary_en: The paper describes reconstruction and educational uses of the VCH-F1 female anatomical dataset, including acupuncture visualization.
+paper-pmid-17272040:
+  name_en: Segmentation of muscles for 3D representation of acupoints
+  summary_en: The researchers used the male Visible Human data and VOXEL-MAN for interactive color-based muscle segmentation in a 3D acupoint display.
+ds-r1-tcm-data-index:
+  name_en: R1-TCM-Data experiment inventory
+  summary_en: The listing separates test files for eight classics, reference answers, experimental outputs and training materials.
+ds-tcm-tongue-nosplit:
+  name_en: TCM tongue images with a single training split
+  summary_en: The card lists 1,066 training examples in four Parquet shards. Its schema contains images and pixel values without a disease or pattern field.
+hf-hwtcmner:
+  name_en: HWTCMNER for Chinese medical entities
+  summary_en: The model identifies sources, formulas, patterns, diseases, symptoms and herbs. Its configuration has 12 beginning or inside labels and one outside label.
+hf-deeppulse-embedding-06b:
+  name_en: DeepPulse Embedding 0.6B
+  summary_en: The publisher fine-tuned Qwen3-Embedding-0.6B for retrieving medical passages. The configuration has a hidden size of 1,024.
+hf-deeppulse-embedding-m3:
+  name_en: DeepPulse Embedding M3
+  summary_en: The BGE-M3 variant retrieves medical passages. Its configuration lists XLM-RoBERTa and a hidden size of 1,024.
+hf-tracemed:
+  name_en: TraceMed generation model and examples
+  summary_en: The repository provides Qwen3 generation weights, configuration and a chat template, with examples covering patterns, formula comparisons and multiple choice.
+hf-xinghe1-9b:
+  name_en: Xinghe 1 for reasoning over the Huangdi Neijing
+  summary_en: The publisher reports three epochs and 195 steps on Qwen3.5-9B-Instruct. Full weights and three GGUF variants are listed separately.
