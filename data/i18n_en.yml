@@ -1008,7 +1008,8 @@ surv-lu2026:
 surv-ren2025:
   summary_en: Arksey-O'Malley scoping review (29 studies to 2024-04) covering knowledge management, assisted care, and exam accuracy.
 surv-chen2025:
-  summary_en: Systematic review of 10 studies (to mid-2024) on LLMs in TCM generative tasks.
+  name_en: 'Large language models in traditional Chinese medicine: a systematic review'
+  summary_en: Chen and colleagues reviewed ten studies of generative tasks in TCM, searching through June 2024. Reference 6 cites MedChatZH.
 surv-guo2025:
   summary_en: Survey plus empirical analysis of whether GPTs can accelerate intelligent TCM diagnosis and treatment.
 surv-shataer2025:

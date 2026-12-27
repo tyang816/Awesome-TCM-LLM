@@ -2947,7 +2947,8 @@
         "surv-hong2025-ml-jpa",
         "surv-pmid-42388248",
         "surv-pmid-40486280",
-        "paper-pmid-38974044"
+        "paper-pmid-38974044",
+        "surv-chen2025"
       ],
       "authors": [
         "Yang Tan",
@@ -5571,12 +5572,13 @@
         "现代中药海河实验室",
         "Italian National Institute of Health, Rome, Italy"
       ],
-      "summary_zh": "系统综述，纳入 10 篇（至 2024 年中），聚焦生成任务证据",
+      "summary_zh": "Chen 等检索至 2024 年 6 月，纳入 10 项研究，比较中医大语言模型在生成任务上的评测证据。第 6 条参考文献为 MedChatZH。",
       "tags": [
         "survey"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1097/HM9.0000000000000143"
+        "DOI": "https://doi.org/10.1097/HM9.0000000000000143",
+        "期刊与参考文献": "https://journal.hep.com.cn/ahm/EN/1160125150270120878"
       },
       "type": "survey",
       "status": "published",
@@ -5585,8 +5587,31 @@
         "tcm-guideline-adherence",
         "tcm-bert-cnn-sd",
         "tcm-gpt",
-        "surv-pmid-34247564"
-      ]
+        "surv-pmid-34247564",
+        "medchatzh"
+      ],
+      "doi": "10.1097/hm9.0000000000000143",
+      "authors": [
+        "Zhe Chen",
+        "Hui Wang",
+        "Chengxian Li",
+        "Chunxiang Liu",
+        "Fengwen Yang",
+        "Dong Zhang",
+        "Alice Josephine Fauci",
+        "Junhua Zhang"
+      ],
+      "first_author": "Zhe Chen",
+      "paper_title": "Large language models in traditional Chinese medicine: a systematic review",
+      "volume": "5",
+      "issue": "1",
+      "pages": "57-67",
+      "date": "2025.03.31",
+      "first_publication_date": "2025-03-31",
+      "year_basis": "按期刊卷期年记录。",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-27",
+      "license_note": "Public metadata and original notes. Check article and source material reuse terms with the publisher."
     },
     {
       "id": "surv-guo2025",
