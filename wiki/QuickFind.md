@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（67）
+## 中医模型与权重（68）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -22,6 +22,7 @@
 | 2026 | 韩医文本问答 · cnupo23 的 Qwen3.8-27B 合并版 | [qwen3.8-27b-kiom](<https://huggingface.co/cnupo23/qwen3.8-27b-kiom>) |
 | 2026 | SHENNONG 神农 · 传统医药文本模型 | [1.5B](<https://huggingface.co/cptlight/shennong-1.5b-sft>) · [0.5B](<https://huggingface.co/cptlight/shennong-0.5b-sft>) · [代码](<https://github.com/cptlight/shennong>) |
 | 2026 | 小道 (Dao1) | [Dao1-30b-a3b](<https://huggingface.co/CMLM/Dao1-30b-a3b>) · [论文](<https://doi.org/10.57967/hf/7969>) |
+| 2026 | 越南药材图像分类 Duoclieu（104 个标签） | [Duoclieu](<https://huggingface.co/Tunghoangtrung/Duoclieu>) |
 | 2026 | 汉越医籍翻译 · Qwen3.6-27B 量化版 | [Qwen3.6-27B-hanviet-yhct-GGUF](<https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF>) |
 | 2026 | 汉越医籍翻译 · Qwen3.6-27B 读音辅助版 v2 | [Qwen3.6-27B-hanviet-yhct-GGUF-v2](<https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2>) |
 | 2026 | 岐黄 AI · LSAN 中医分类模型 | [LSAN](<https://huggingface.co/zw1223/qihuang-ai-model>) |
@@ -175,7 +176,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（599）
+## 数据版本与访问（607）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -196,6 +197,7 @@
 | 2026 | AcupunctureEval 针灸问答与视频目录 · 411f1771 · 文件受限 | [记录](<https://huggingface.co/datasets/hf-anon-9-1/AcupunctureEval>) |
 | 2026 | 东亚医学协会医学古典文本 · 可查目录 | [记录](<https://aeam.jp/koten/>) |
 | 2026 | 东亚医学协会针灸经络图版库 · 公开图像目录 | [记录](<https://aeam.jp/keiraku/>) |
+| 2026 | 新疆阿勒泰野生药用植物生态图像（2000—2025） · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.agriculture.0000b>) |
 | 2026 | 根尖周炎文献中的 49 张中药处方 · 1 · 公开记录 | [记录](<https://data.mendeley.com/datasets/gybscbscfm/1>) · [出处](<https://doi.org/10.17632/gybscbscfm.1>) |
 | 2026 | 白泽中医药基原鉴定图像数据集 · V2 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.41638>) |
 | 2026 | 本草典开放数据（本草、方剂、证型、腧穴） · v1 · 文件可见 | [记录](<https://bencaodian.org/zh/about/data/>) |
@@ -275,6 +277,7 @@
 | 2026 | 失眠中药试验 · 研究设计与偏倚评估资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25295682>) |
 | 2026 | 中药功效图谱推断关系与专家复核 · v2.0 · 文件可见 | [记录](<https://zenodo.org/records/25444495>) · [出处](<https://doi.org/10.5281/zenodo.25444495>) |
 | 2026 | 药材横切面图像与专家标注的形成层位置 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23913572>) |
+| 2026 | HerbLens-VN 药用植物增量与未知类别评测 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25017102>) |
 | 2026 | HerbPairIAM · 10.5281/zenodo.20821998 · 文件可见 | [记录](<https://zenodo.org/records/19326537>) |
 | 2026 | MHGNN 的 HIT 和 TCMIO 两份药症关联数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21804201>) |
 | 2026 | HSQ-TD（健身气功指令微调数据集） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.35843>) |
@@ -409,6 +412,7 @@
 | 2026 | 韩国传统医学医院病历转换为 OMOP 的补充材料 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.32087368.v1>) |
 | 2026 | Open-CRC-TCM 结直肠癌中医多模态研究资料 · e786fbb6 · 核对发布页 | [记录](<https://huggingface.co/datasets/huangrende/Open-CRC-TCM>) · [版本](<https://huggingface.co/datasets/huangrende/Open-CRC-TCM/tree/e786fbb6ee711c73e5a7347d5d43dac4a80139d7>) |
 | 2026 | PATE 慢性腰痛研究数据与变量字典 · 10.5281/zenodo.23537175 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23537175>) · [出处](<https://doi.org/10.1371/journal.pone.0268646>) |
+| 2026 | 百类中药材 YOLO 标注资料说明 · 96336b12aa · 核对发布页 | [记录](<https://github.com/popxoq/chinese-herb-dataset>) |
 | 2026 | 病机思维链证候识别数据 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.35044>) |
 | 2026 | 普林斯顿藏《医学启蒙汇编》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733372>) |
 | 2026 | 普林斯顿藏《纂修医学入门》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733381>) |
@@ -418,6 +422,7 @@
 | 2026 | SC-DHG 超图关联预测复现资料 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21438148>) |
 | 2026 | TCM Medical Case Commentary Generation · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00679>) |
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
+| 2026 | 中草药原植物形态图像集（18 类） · f128c059ea · 核对发布页 | [记录](<https://github.com/secanter/Plant-morphology-of-Chinese-herbal-medicine>) |
 | 2026 | 《伤寒论》注家资料中的方药与症状语句 · v178_zhujia2c-r6 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25471901>) |
 | 2026 | ShizhenGPT 语料的第三方检索索引 · 3bb655ac · 文件可见 | [记录](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt>) · [版本](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt/tree/3bb655ac777eacb675c60349ae6078e57175f53f>) |
 | 2026 | 上海中医药大学馆藏古籍库 · 校园访问 | [记录](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) |
@@ -461,6 +466,7 @@
 | 2026 | 六个模型的中医术语译法比较 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22209064>) |
 | 2026 | 中药化学成分毒性实验库 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.015ml>) |
 | 2026 | 中药扰动转录组图谱 · v6 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-026-06988-9>) |
+| 2026 | TCM-Vision-Benchmark-Augmented 独立登记 · 97d4dbedf2 · 核对发布页 | [记录](<https://huggingface.co/datasets/huangyixin447/TCM-Vision-Benchmark-Augmented>) |
 | 2026 | TCM-YIAN 中医医案结构化抽取 · 访问受限 | [记录](<https://doi.org/10.5281/zenodo.23096666>) |
 | 2026 | TCM-YOLO 舌诊研究的临床资料目录 · 访问受限 | [记录](<https://doi.org/10.5281/zenodo.19480854>) |
 | 2026 | TCMAcuEval 针灸与中医多题型评测 · v3 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.32616153.v3>) |
@@ -497,6 +503,7 @@
 | 2026 | TriCM-DF Acupuncture Corpus · 30b1137c · 文件可见 | [记录](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF>) · [版本](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF/tree/30b1137cebb50f206d402972c90ef7ea43fcea5c>) |
 | 2026 | 英国针灸师培训需求调查 · 10.5258/soton/d3948 · 访问受限 | [记录](<https://eprints.soton.ac.uk/511722/>) · [出处](<https://doi.org/10.1016/j.eujim.2026.102670>) |
 | 2026 | 支持地区用词差异的中医术语翻译资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22712269>) |
+| 2026 | 越南药用生物图像库 Viet Medi Species 2026 · V1 · 文件可见 | [记录](<https://doi.org/10.57760/sciencedb.013q9>) |
 | 2026 | 越南语中医药继续预训练文本 · 仓库题录 · 6462dc12 · 核对发布页 | [记录](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM>) · [版本](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM/tree/6462dc12867195463f92be4307875b7bb86e07ea>) |
 | 2026 | VTM-TDA Benchmark · v1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/23075405>) |
 | 2026 | 两版 WHO 标准中的 49 个脉诊术语中英对照 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21858469>) |
@@ -525,6 +532,7 @@
 | 2025 | CMExam 对话训练格式 · feinianyu · 6e377d18 · 文件可见 | [记录](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam>) · [版本](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam/tree/6e377d1841d480b65892c2e4d74542ed369e911c>) |
 | 2025 | 中成药公开数据集（RAG-CPMF） · 核对发布页 | [记录](<https://gitee.com/tcmdoc/cpm>) · [出处](<https://doi.org/10.1016/j.phrs.2025.107883>) |
 | 2025 | DG-SpanTCM 中医电子病历嵌套实体语料 · 向作者申请 | [记录](<https://doi.org/10.1038/s41598-025-22283-w>) |
+| 2025 | FewMedical-XJAU 新疆药用植物识别集 · 核对发布页 | [记录](<https://doi.org/10.3390/s25175499>) |
 | 2025 | 日本汉方在线教学研究演示附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.28478854.v1>) |
 | 2025 | 174 首方剂的功效预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=d59629364a0c4b8dbb67e7f9a44c3ed2>) · [出处](<https://doi.org/10.57760/sciencedb.25859>) |
 | 2025 | 174 首经典方剂的标准化组成表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=975ad8c99352465da519add9135ca105>) · [出处](<https://doi.org/10.57760/sciencedb.25857>) |
@@ -754,6 +762,7 @@
 | 2016 | 韩医古典数据库 Mediclassics 检索指南 · 在线阅读 | [记录](<https://info.mediclassics.kr/document/guide/mediclassics-guide>) |
 | 2016 | 韩医药素材银行药材目录 (KMMB) · 公开入口 | [记录](<https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11>) |
 | 2015 | CEMTDD 中国少数民族传统药物数据库 · 仅核到论文 | [记录](<https://doi.org/10.18632/oncotarget.3789>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/>) |
+| 2015 | 香港浸会大学中草药化学图像数据库 · 核对发布页 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/pid/>) |
 | 2015 | 韩国多中心四象体质资料库 · 仅核到论文 | [记录](<https://doi.org/10.1186/s12906-015-0553-3>) |
 | 2015 | PharmDB-K · 仅核到论文 | [记录](<https://doi.org/10.1371/journal.pone.0142624>) |
 | 2015 | TM-MC 东北亚传统药物成分库 · 2.0 · 文件可见 | [记录](<https://tm-mc.kr>) · [出处](<https://doi.org/10.1186/s12906-015-0758-5>) |

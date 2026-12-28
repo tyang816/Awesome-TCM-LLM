@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 599 | 获取条件 Access 599 · 许可备注 Licence notes 599 | 缺访问说明 0 · 缺许可备注 0 |
-| [模型与产品 · Models](Models.md) | 162 | HF 目录 56 条，56 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 459 | 同族号 457 | 族号待查 2 |
-| [人物 · People](People.md) | 647 | 单列校方导师依据 279 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2155 | 附代码 82 | 补正式版、撤稿与更正 |
+| [数据 · Data](Datasets.md) | 607 | 获取条件 Access 607 · 许可备注 Licence notes 607 | 缺访问说明 0 · 缺许可备注 0 |
+| [模型与产品 · Models](Models.md) | 163 | HF 目录 57 条，57 条有版本号 | 核实底座、分片和独立评测 |
+| [专利 · Patents](Patents.md) | 465 | 同族号 463 | 族号待查 2 |
+| [人物 · People](People.md) | 649 | 单列校方导师依据 280 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2206 | 附代码 82 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 281 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 146 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 457 patents. 279 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 463 patents. 280 profiles have separate supervision evidence. 57 of 57 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -79,7 +79,7 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 37</summary>
+<summary>使用前需核对发布页 · Check with the provider · 38</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
@@ -88,6 +88,7 @@ Each entry has access and rights notes. Some require an application or have only
 | 韩医药与古文献问答集 · 模型卡统计 | 2026-12-27 |  [[数据说明](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] |
 | MTCMB 中医多任务评测基准（知识/推理/安全） | 2026-12-28 |  [[数据集](https://github.com/Wayyuanyuan/MTCMB)] [[论文](https://arxiv.org/abs/2506.01252)] [[正式发表](https://doi.org/10.1038/s41597-026-07967-w)] [[数据存档](https://zenodo.org/records/20465629)] [[版本说明](https://github.com/Wayyuanyuan/MTCMB/blob/faffd813c67fe012cef74277a23270d5dd6db9b8/ReadMe_cn.md)] [[仓库许可](https://github.com/Wayyuanyuan/MTCMB/blob/faffd813c67fe012cef74277a23270d5dd6db9b8/LICENSE.txt)] |
 | Open-CRC-TCM 结直肠癌中医多模态研究资料 | 2026-12-27 |  [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)] |
+| 百类中药材 YOLO 标注资料说明 | 2026-12-28 |  [[项目](https://github.com/popxoq/chinese-herb-dataset)] [[固定版本](https://github.com/popxoq/chinese-herb-dataset/tree/96336b12aa0d3803ed58950b31e24ef8e7b89d63)] |
 | SQRCD 方剂区分与反事实评测资料 | 2026-12-27 |  [[数据集](https://zenodo.org/records/22103254)] [[DOI](https://doi.org/10.5281/zenodo.22103254)] [[各版记录](https://doi.org/10.5281/zenodo.21694012)] |
 | TCMDI | 2026-12-28 |  [[数据集](https://github.com/hellowangqian/TCMDI)] [[提交目录](https://github.com/hellowangqian/TCMDI/tree/2658876870d39064e7770c3db819a6284a21fc2a)] |
 | Tongue-FLD 舌照与超声分组研究资料 | 2026-12-26 |  [[HSM-TDF](https://github.com/MLDMXM2017/HSM-TDF)] [[HM-TDF](https://github.com/MLDMXM2017/HM-TDF)] [[MFF-TDF](https://github.com/MLDMXM2017/MFF-TDF)] [[关联论文](https://doi.org/10.1016/j.jare.2025.10.003)] [[开放论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316548/)] |

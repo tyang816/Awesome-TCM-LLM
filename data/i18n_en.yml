@@ -2633,7 +2633,7 @@ person-wang-yinglong:
   - Qilu University of Technology (Shandong Academy of Sciences)
 person-chen-wei:
   name_en: Wei Chen
-  summary_en: Chair professor at Chengdu University of Traditional Chinese Medicine. His group released Bencao Zhiku, a large model covering the Chinese-medicine industrial chain, from genomes and ingredient–target links to knowledge graphs.
+  summary_en: Chengdu University of Traditional Chinese Medicine identifies Wei Chen as the team lead for Bencao Zhiku, which combines graph retrieval and language generation across the herbal supply chain.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
 person-gu-xiaohong:
@@ -3167,7 +3167,7 @@ person-zhang-lu:
   - Hong Kong Baptist University
 person-zhu-furong:
   name_en: Furong Zhu
-  summary_en: Professor at Hong Kong Baptist University. Uses near-infrared spectroscopy and AI to identify the authenticity and quality of Chinese medicinal materials.
+  summary_en: Furong Zhu is a professor at Hong Kong Baptist University. Zhu and Baojun Xu study near-infrared organic detectors and AI for herbal authentication and quality assessment.
   orgs_en:
   - Hong Kong Baptist University
 person-han-zitian:
@@ -3252,7 +3252,7 @@ person-li-peng:
   - Henan University of Technology
 person-lyu-lei:
   name_en: Lei Lyu
-  summary_en: Professor and doctoral supervisor at Henan University of Technology. Works on 3D tongue perception and visual quality analysis of Chinese medicinal materials.
+  summary_en: Lei Lyu is a professor and doctoral supervisor at Henan University of Technology. His team studies machine vision and 3D scanning for herbal materials and tongue images.
   orgs_en:
   - Henan University of Technology
 person-zhu-zhengzhong:
@@ -3886,7 +3886,7 @@ person-ye-qing:
   - Jiangxi University of Chinese Medicine
 person-zhu-yanchen:
   name_en: Yanchen Zhu
-  summary_en: Faculty member at Jiangxi University of Chinese Medicine. Works on Chinese-medicine images. The faculty profile covers visual recognition, human pose assessment and a database and sharing platform for ethnic medicine resources.
+  summary_en: Yanchen Zhu is an associate professor and master’s supervisor at Jiangxi University of Chinese Medicine studying image recognition, machine vision and posture assessment.
   orgs_en:
   - College of Intelligent Medicine and Information Engineering, Jiangxi University of Chinese Medicine
 person-li-yang-hnucm:
@@ -4132,7 +4132,7 @@ person-wang-sicen:
   - Tibet University
 person-zhou-ze:
   name_en: Ze Zhou
-  summary_en: Xining. Master's supervisor at the College of Tibetan Medicine, Qinghai University. Leads a Tibetan medicinal-plant image library and a Tibetan-formula database.
+  summary_en: Ze Zhou teaches Tibetan formulations and identification of medicinal materials at Qinghai University. The faculty profile covers medicinal plant images and prescriptions in historical texts.
   orgs_en:
   - College of Tibetan Medicine, Qinghai University
 person-duojie:
@@ -4182,7 +4182,7 @@ person-li-minhui:
   - Inner Mongolia Institute of Chinese and Mongolian Medicine
 person-zhu-hua:
   name_en: Hua Zhu
-  summary_en: Nanning. Doctoral and master's supervisor at Guangxi University of Chinese Medicine. Supervises image recognition, spectroscopy, and data-mining identification of Zhuang and Yao decoction pieces.
+  summary_en: Hua Zhu is a professor at Guangxi University of Chinese Medicine. The team studies Zhuang and Yao materials through images, spectra and data analysis.
   orgs_en:
   - Guangxi University of Chinese Medicine
 person-ma-wenfang:
@@ -4242,7 +4242,7 @@ person-zhang-weidong:
   - Institute of Interdisciplinary Integrative Medicine Research, Shanghai University of Traditional Chinese Medicine
 person-tu-pengfei:
   name_en: Pengfei Tu
-  summary_en: Professor and doctoral supervisor at Peking University and director of its modern Chinese-medicine research center. Identifies herb targets and chemical isomers with quantum-chemical calculation.
+  summary_en: Pengfei Tu is a professor and doctoral supervisor at Peking University. His work spans natural products, medicinal resources and quality control.
   orgs_en:
   - School of Pharmaceutical Sciences, Peking University
 person-wang-xijun:
@@ -4267,12 +4267,12 @@ person-liang-xinmiao:
   - Dalian Institute of Chemical Physics, Chinese Academy of Sciences
 person-huang-luqi:
   name_en: Luqi Huang
-  summary_en: President and researcher of the China Academy of Chinese Medical Sciences. Works on molecular pharmacognosy and molecular identification of Chinese medicines.
+  summary_en: Luqi Huang is president of the China Academy of Chinese Medical Sciences. His research covers molecular pharmacognosy and medicinal resources.
   orgs_en:
   - China Academy of Chinese Medical Sciences
 person-yuan-yuan-cacms:
   name_en: Yuan Yuan
-  summary_en: Chief researcher and doctoral supervisor at the China Academy of Chinese Medical Sciences. Works on identification of Chinese medicines and molecular pharmacognosy.
+  summary_en: Yuan Yuan is a chief researcher and doctoral supervisor at the China Academy of Chinese Medical Sciences and deputy director of its medicinal resources centre. Her work covers authentication and molecular pharmacognosy.
   orgs_en:
   - China Academy of Chinese Medical Sciences
 person-chen-kaixian:
@@ -4297,7 +4297,7 @@ person-bai-gang:
   - College of Pharmacy, Nankai University
 person-zeng-kewu:
   name_en: Kewu Zeng
-  summary_en: Researcher and doctoral supervisor at Peking University. Uses proteomics to identify direct targets of Chinese-medicine constituents.
+  summary_en: Kewu Zeng is a researcher and doctoral supervisor at Peking University studying chemical biology of natural products and the identification of drug targets.
   orgs_en:
   - School of Pharmaceutical Sciences, Peking University
 person-wu-yang-ict:
@@ -4392,7 +4392,7 @@ person-zhang-chao-ynucm:
   - Yunnan University of Chinese Medicine
 person-qian-zigang:
   name_en: Zigang Qian
-  summary_en: Kunming. Doctoral supervisor at Yunnan University of Chinese Medicine. Built a DNA-barcode identification database and website for Dai and Yi medicinal materials.
+  summary_en: Zigang Qian is a professor and doctoral supervisor at Yunnan University of Chinese Medicine. He leads work on standards for ethnic medicinal materials and slices in its Dai and Yi medicine laboratory.
   orgs_en:
   - Yunnan University of Chinese Medicine
 person-zhou-kaiqing:
@@ -4592,7 +4592,7 @@ person-yang-ningxian:
   - Guizhou Medical University
 person-zhang-yun-gzy:
   name_en: Yun Zhang
-  summary_en: Guiyang. Master's supervisor at Guizhou University of Traditional Chinese Medicine. Uses machine learning on noncoding RNA and deep learning on medicinal-plant small RNA.
+  summary_en: Yun Zhang teaches bioinformatics at Guizhou University of Traditional Chinese Medicine and studies machine learning for non-coding RNA data.
   orgs_en:
   - Guizhou University of Traditional Chinese Medicine
 person-jiao-hongguan:
@@ -4602,7 +4602,7 @@ person-jiao-hongguan:
   - Guizhou University of Traditional Chinese Medicine
 person-xiao-qiaoqiao:
   name_en: Qiaoqiao Xiao
-  summary_en: Guiyang. Master's supervisor at Guizhou University of Traditional Chinese Medicine. Builds gene-function databases of medicinal plants with bioinformatics. Her research on constituent accumulation in medicinal plants draws on genomic, transcriptomic and proteomic information for functional prediction.
+  summary_en: Qiaoqiao Xiao is a master’s supervisor at Guizhou University of Traditional Chinese Medicine. Her publications describe research databases for Angelica sinensis, Gastrodia elata, Dendrobium huoshanense and Lonicera japonica.
   orgs_en:
   - School of Pharmacy, Guizhou University of Traditional Chinese Medicine
 person-yu-lei:
@@ -6336,7 +6336,9 @@ course-cdutcm-meridians-acupoints:
   name_en: 成都中医药大学《经络腧穴学》国家高等教育智慧教育平台与学堂在线课程（曾芳、梁繁荣等）
 course-cdutcm-bone-setting: Chengdu University of TCM TCM Bone-setting (正骨学) course on XuetangX.
 expert-natcm-tcm-medical-technique-manual-2026: NATCM General Office notice issuing the TCM Medical Techniques Manual (2026 Edition) (国中医药综医政函〔2026〕212号), with 638-page official PDF.
-expert-iso-20255-2026-epimedium: ISO 20255:2026 Traditional Chinese medicine — Epimedium herb, published 28 Sep 2026; HKEX voluntary announcement by China TCM Holdings on 18 Dec 2026.
+expert-iso-20255-2026-epimedium:
+  summary_en: ISO 20255:2026, published in September 2026, sets minimum requirements and test methods for wild and cultivated Epimedium herb. Its catalogue title names four source species.
+  name_en: ISO 20255:2026《中医药－淫羊藿》（Traditional Chinese medicine — Epimedium herb）国际标准
 expert-natcm-cuba-mou-traditional-medicine-2026: NATCM and the Cuban Ministry of Public Health signed an MoU on traditional medicine cooperation in Havana (15 Dec 2026; NATCM posted 18 Dec 2026).
 expert-beijing-7th-shicheng-list-2026: Beijing Administration of TCM notice (京中医药科字〔2026〕87号, 26 Oct 2026) publishing 200 mentors and 399 apprentices for the 7th municipal TCM academic inheritance program.
 news-202612-hkbu-lzu-ace-imed: Hong Kong Baptist University and Lanzhou University launched ACE-iMed (2026-12-16), an AI-empowered clinical evidence platform for integrated Chinese-Western medicine covering 8 common diseases, 120+ clinical questions, and 120,000+ Chinese and English papers in trilingual search.
@@ -15706,3 +15708,225 @@ expert-iso-ts-20498-4-2020:
 expert-iso-tr-20498-5-2019:
   name_en: 'ISO/TR 20498-5:2019 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 5: Method of acquisition and expression of tongue colour and tongue coating colour'
   summary_en: Part 5 is a technical report on acquiring and expressing tongue and coating colour.
+paper-pmid-42991496:
+  name_en: Knowledge distillation-based rapid identification of Ligustici Rhizoma et Radix decoction piece varieties
+  summary_en: A compact network learned from larger image classifiers. The authors report 99.73% accuracy for a student with 2.23 million parameters.
+paper-pmid-40959171:
+  name_en: An Efficient Lightweight Object Detection Algorithm for Defect Identification in <i>Paeoniae Radix Alba</i> With Rapid Area and Diameter Estimation Using OpenCV
+  summary_en: The study adapts a detector to locate defects on white peony slices and estimates area and diameters. YOLOv8 provides the baseline.
+paper-pmid-38052559:
+  name_en: Boosting microscopic object detection via feature activation map guided poisson blending
+  summary_en: A feature activation map guides Poisson blending of microscopic structures into new backgrounds. Two detectors were compared before and after augmentation.
+paper-pmid-29318817:
+  name_en: '[Application of image recognition technology in census of national traditional Chinese medicine resources]'
+  summary_en: The paper follows image analysis from survey planning and estimation of cultivation area to identification of individual specimens.
+paper-pmid-36713220:
+  name_en: Application of spectral image processing with different dimensions combined with large-screen visualization in the identification of boletes species
+  summary_en: The authors compared spectral representations of 1,707 specimens from eight bolete species. The 11,949 images include transformations of those specimens.
+paper-pmid-40876349:
+  name_en: A dual-branch CNN-encoder model for rapid geographic traceability of Astragalus using near-infrared spectroscopy
+  summary_en: Dual-TCNet used near-infrared spectra from 588 Astragalus samples across five regions. Baselines included SVM, random forest and a 1D CNN.
+paper-pmid-39323837:
+  name_en: Rapid identification of moxa wool storage period based on hyperspectral imaging technology and machine learning
+  summary_en: The authors selected informative spectral bands and compared machine learning approaches to distinguish moxa wool storage periods.
+paper-pmid-36523615:
+  name_en: Hyperspectral imaging with machine learning for non-destructive classification of Astragalus membranaceus var. mongholicus , Astragalus membranaceus , and similar seeds
+  summary_en: Separate models for seed morphology and spectra compare machine vision and hyperspectral imaging in seed discrimination.
+paper-pmid-39777925:
+  name_en: Rapid Determination of Crocin-I in Gardenia Fruits (Gardenia jasminoides Ellis) by Combining Spectral and Image Data Through Hyperspectral Imaging
+  summary_en: The study predicts crocin I in gardenia fruit using spectra alone and in combination with colour and texture.
+paper-pmid-38345564:
+  name_en: Improving the geographical origin classification of Radix glycyrrhizae (licorice) through hyperspectral imaging assisted by U-Net fine structure recognition
+  summary_en: A U-Net divides licorice images into three regions. The authors compare how spectra from each region support origin classification.
+paper-pmid-36371812:
+  name_en: Deep residual network enabled smart hyperspectral image analysis and its application to monitoring moisture, size distribution and contents of four bioactive compounds of granules in the fluid-bed granulation process of Guanxinning tablets
+  summary_en: A residual network analyses hyperspectral images of 132 granule samples from Guanxinning tablet manufacture for moisture and particle size distribution.
+paper-pmid-39541642:
+  name_en: Rapid qualitative and quantitative detection for adulteration of Atractylodis Rhizoma using hyperspectral imaging combined with chemometric methods
+  summary_en: The study treats detection of adulteration and estimation of its proportion in Atractylodis Rhizoma as classification and regression tasks.
+paper-pmid-41613403:
+  name_en: 'ORBMO-RF: a non-destructive classification method for ginseng seeds based on multimodal fusion and improved red-billed blue magpie optimization algorithm'
+  summary_en: The study selects morphological variables and spectral bands and combines them in a random forest classifier for ginseng seeds.
+paper-pmid-37802862:
+  name_en: '[Hyperspectral imaging technology distinguishes between Puerariae Lobatae Radix and Puerariae Lobatae Caulis]'
+  summary_en: The authors compared visible and near-infrared imaging with shortwave infrared imaging to distinguish kudzu roots from stems.
+paper-pmid-32726060:
+  name_en: '[A rapid identification of authenticity and specifications of Chinese medicine Fritillariae Cirrhosae Bulbus based on E-eye technology]'
+  summary_en: An electronic eye was evaluated on 80 batches of Fritillariae Cirrhosae Bulbus against expert and instrumental assessments.
+paper-pmid-28832506:
+  name_en: Determination and Visualization of Peimine and Peiminine Content in Fritillaria thunbergii Bulbi Treated by Sulfur Fumigation Using Hyperspectral Imaging with Chemometrics
+  summary_en: Near-infrared hyperspectral models estimate peimine and peiminine separately and map their predicted distribution across images.
+paper-pmid-28932243:
+  name_en: Sensitive Wavelengths Selection in Identification of Ophiopogon japonicus Based on Near-Infrared Hyperspectral Imaging Technology
+  summary_en: Ten wavelength selection methods are compared for discriminating the geographic origin of Ophiopogon japonicus.
+paper-pmid-38621862:
+  name_en: '[Intelligent material classification of traditional Chinese medicine based on semantic analysis]'
+  summary_en: The authors build a vocabulary and segmentation rules for texture descriptions and use them to classify medicinal materials.
+paper-pmid-34472247:
+  name_en: '[Material classification of decoction pieces based on physical properties of powder]'
+  summary_en: Measurements of powders prepared from 55 representative medicines support classification of material properties.
+paper-pmid-35845589:
+  name_en: Traditional Chinese Medicine Recognition Based on Target Detection
+  summary_en: Pharmacy images of 100 medicines were used to compare Faster R-CNN, SSD and YOLOv5 on detection and classification.
+paper-pmid-38581849:
+  name_en: Identification of Panax notoginseng origin using terahertz precision spectroscopy and neural network algorithm
+  summary_en: The study uses reference analyses and terahertz spectra to compare approaches to identifying the origin of Panax notoginseng.
+paper-pmid-40942928:
+  name_en: 'FewMedical-XJAU: A Challenging Benchmark for Fine-Grained Medicinal Plant Classification'
+  summary_en: FewMedical-XJAU covers medicinal plants in varied light, backgrounds and viewpoints. The paper introduces BDCC for fine-grained recognition.
+paper-pmid-43127323:
+  name_en: 'MP-CBA-YOLO: a morphology-preserving class-balanced object detection method for small-sample imbalanced ginseng grade detection'
+  summary_en: MP-CBA-YOLO addresses four ginseng grades in 679 high-resolution images. The paper varies resolution, augmentation and architecture.
+paper-pmid-42513128:
+  name_en: Interpretable Spectral Evidence Learning from Vis/NIR Imaging for Non-Destructive Authentication of Herbal Medicines
+  summary_en: The authors evaluate 31-band mean grey values at region and sample level for Codonopsis Radix and Aurantii Fructus.
+paper-pmid-37005675:
+  name_en: Identifying and mapping individual medicinal plant Lamiophlomis rotata at high elevations by using unmanned aerial vehicles and deep learning
+  summary_en: Mask R-CNN identifies individual Lamiophlomis rotata plants in UAV imagery. The study compares two residual backbones.
+paper-pmid-35406818:
+  name_en: Medicinal Chrysanthemum Detection under Complex Environments Using the MC-LCNN Model
+  summary_en: MC-LCNN locates medicinal chrysanthemums under field conditions. The paper reports speed for a specified GPU and image resolution.
+paper-pmid-38262929:
+  name_en: 'ASAP: a platform for gene functional analysis in Angelica sinensis'
+  summary_en: ASAP consolidates public records for functional research on Angelica sinensis. A university report credits the undergraduate lead author and her two project advisers.
+paper-pmid-41340034:
+  name_en: 'ASAPv2: an improved platform for exploring gene function in Angelica sinensis'
+  summary_en: ASAPv2 integrates two reference genomes, 97 transcriptome datasets and metabolomic records from prior work on Angelica sinensis.
+paper-pmid-33193491:
+  name_en: 'GelFAP: Gene Functional Analysis Platform for Gastrodia elata '
+  summary_en: The first GelFAP paper describes 39 transcriptome records and a shared catalogue of functional annotations for Gastrodia elata.
+paper-pmid-37016293:
+  name_en: 'GelFAP v2.0: an improved platform for Gene functional analysis in Gastrodia elata'
+  summary_en: GelFAP v2.0 incorporates a chromosome-level reference genome and additional transcriptome records for Gastrodia elata.
+paper-pmid-38575876:
+  name_en: 'DhuFAP: a platform for gene functional analysis in Dendrobium huoshanense'
+  summary_en: DhuFAP documents functional annotations and expression relationships for Dendrobium huoshanense drawn from 69 RNA sequencing samples.
+paper-pmid-33982879:
+  name_en: 'LjaFGD: Lonicera japonica functional genomics database'
+  summary_en: LjaFGD collects records for Lonicera japonica. The study describes expression relationships based on 77 sequencing samples.
+paper-pmid-40170166:
+  name_en: 'LoniComp: a platform for gene function comparison and analysis between Lonicera japonica and Lonicera macranthoides'
+  summary_en: LoniComp places Lonicera japonica and Lonicera macranthoides side by side for comparison of annotations.
+paper-pmid-43133177:
+  name_en: 'PeuDB: a comprehensive genomic and transcriptomic platform for gene function analysis in Peucedanum praeruptorum'
+  summary_en: PeuDB links two reference assemblies of Peucedanum praeruptorum to expression records from multiple projects and provides identifier mappings.
+paper-pmid-39805771:
+  name_en: '[Establishment of a standard DSS library for identification of original plants of medicinal materials in Chinese Pharmacopoeia]'
+  summary_en: The paper compiles 203 identification markers for source plants listed in the Chinese Pharmacopoeia.
+paper-pmid-32627506:
+  name_en: '[Evolution of commercial specification and experimental identification terms of Gastrodiae Rhizoma]'
+  summary_en: The authors trace changes in commercial grades and descriptive terms for Gastrodia as cultivation expanded.
+paper-pmid-37381970:
+  name_en: '[Characteristics, origin, and processing of Poria in Qing Dynasty Palace:evidence of both historical relics and documents]'
+  summary_en: The study examines surviving specimens alongside documents on the appearance, origin and processing of Poria at the Qing court.
+paper-pmid-35253946:
+  name_en: Microscopic characterization of five Artemisia crude herbs using light microscopy, scanning electron microscopy, and microscopic quantitative analysis
+  summary_en: Light and scanning electron microscopy document distinguishing features of five Artemisia materials.
+paper-pmid-33164417:
+  name_en: '[Biological research of color and quality evaluation in "quality discrimination by character" of Chinese medicine]'
+  summary_en: The article reviews how traditional visual assessment relates colour descriptions to quality evaluation.
+paper-doi-d8efebf6bc60:
+  name_en: 'Viet Medi Species 2026: A Web-Accessible Multilingual Dataset for Vietnamese Medicinal Biodiversity'
+  summary_en: The paper introduces Viet Medi Species 2026, linking Vietnamese names to taxonomic and image records.
+paper-doi-70e209d0cbeb:
+  name_en: 'Resource-Efficient Continual Learning for Medicinal Plant Identification: A Periodic Retraining Approach for Edge-Deployed Agricultural IoT Applications'
+  summary_en: The study compares periodic retraining on 2,719 species with at least 25 images each from Viet Medi Species 2026.
+paper-doi-bbc8ab8b2d0a:
+  name_en: An easy method for identifying 315 categories of commonly-used Chinese herbal medicines based on automated image recognition using AutoML platforms
+  summary_en: The study compares automated modelling platforms on herbal images. Crossref links the 2020 preprint to the 2021 journal article in both directions.
+paper-doi-7ba8fca63d75:
+  name_en: A Multi-Scale Feature Extraction Algorithm for Chinese Herbal Medicine Image Classification
+  summary_en: MSPyraNet extracts features at several scales from 4,485 images of 20 medicinal materials to study subtle visual differences.
+paper-doi-914e45c32fa2:
+  name_en: An adaptive traditional Chinese herbal medicine image recognition model via ED-HLOA-optimized DenseNet201
+  summary_en: The paper compares ED-HLOA with other methods for selecting settings for a DenseNet201 herbal image classifier.
+paper-doi-0a8228c3f986:
+  name_en: Study on image detection and target recognition based on traditional Chinese medicine
+  summary_en: RT-DETR-FDN propagates features across scales for 201 types of herbal slices. The authors report mAP50–95 of 0.851.
+paper-doi-6f992d4369ee:
+  name_en: Image Texture Feature Extraction & Recognition of Chinese Herbal Medicine Based on Gray Level Co-Occurrence Matrix
+  summary_en: The method converts colour images to greyscale and describes texture using angular second moment, inertia, entropy and correlation.
+pat-cn224206817u:
+  name_en: Hyperspectral and structured light capture for tongue imaging
+  summary_en: This utility model combines hyperspectral and structured-light acquisition to capture spectral and surface information.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn114903436a:
+  name_en: Diffuse lighting for still and moving tongue images
+  summary_en: A spherical interior, LEDs and diffuse coating provide controlled lighting for still images and video.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine
+pat-cn117297564a:
+  name_en: A wristband combining electrical, optical and pressure pulse signals
+  summary_en: The filing describes a wearable that brings ECG, optical and pressure pulse signals together.
+  orgs_en:
+  - East China University of Science and Technology
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn115781686a:
+  name_en: Remote pulse sensing with an articulated arm
+  summary_en: The proposed arm uses fingertip pressure sensors, joint movement and lateral positioning to vary angle, force and contact location.
+  orgs_en:
+  - Beijing Xuansi Medical Technology Co., Ltd.
+pat-cn200994769y:
+  name_en: Collecting tongue and facial images in one instrument
+  summary_en: An early utility model for combined tongue and head or facial imaging lists Jiatuo Xu and Zhifeng Zhang as inventors.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn115965607a:
+  name_en: Managing images and examination records in a tongue analysis system
+  summary_en: The application describes storing participant information alongside tongue images and analysis records for later retrieval.
+  orgs_en:
+  - East China University of Science and Technology
+  - Shanghai University of Traditional Chinese Medicine
+person-yang-jiaotong-gzy:
+  name_en: Jiaotong Yang
+  summary_en: An associate professor at Guizhou University of Traditional Chinese Medicine, Yang helps build research databases for Angelica sinensis, Gastrodia elata and other plants.
+  orgs_en:
+  - Guizhou University of Traditional Chinese Medicine
+person-xu-baojun-bnbu:
+  name_en: Baojun Xu
+  summary_en: A chair professor at Beijing Normal-Hong Kong Baptist University, Xu teaches food and analytical chemistry and works with Furong Zhu on near-infrared analysis of herbal materials.
+  orgs_en:
+  - Beijing Normal-Hong Kong Baptist University
+ds-viet-medi-species-2026:
+  name_en: Viet Medi Species 2026
+  summary_en: Version 1 lists 310,647 images covering 4,799 species. These include 4,667 plants plus fungi, chromists and bacteria. Vietnamese names are recorded for 4,031 species.
+ds-herblens-vn:
+  name_en: HerbLens-VN
+  summary_en: Three nested tiers of 100, 200 and 500 species test incremental learning and rejection of unknown plants. The largest endpoint has 5,000 known and 600 unknown queries.
+ds-altay-wild-medicinal:
+  name_en: Altay wild medicinal plant photographs, 2000–2025
+  summary_en: The record describes 6,198 field images of 510 species across lighting conditions, backgrounds, viewpoints and seasons.
+tool-epimedium-wbe:
+  name_en: Epimedium detection scripts and model configuration
+  summary_en: YOLOv11n-WBE combines wavelet convolution, a bidirectional feature pyramid and channel attention to localise small targets.
+ds-hkbu-phytochemical:
+  name_en: HKBU Phytochemical Images Database
+  summary_en: HKBU introduced the database in 2015. It connects plant and medicinal material records with compounds and spectra including NMR, MS and IR.
+ds-fewmedical-xjau:
+  name_en: FewMedical-XJAU
+  summary_en: Field photographs of uncommon medicinal plants in Xinjiang support fine-grained recognition with BDCC under varied conditions.
+tool-herblens-vn-scorer:
+  name_en: HerbLens-VN score evaluator
+  summary_en: The evaluator replays supplied predictions and scores submissions aligned to the manifest. Tools, benchmark material and research supplements are packaged separately.
+ds-secanter-morphology:
+  name_en: Plant Morphology of Chinese Herbal Medicine
+  summary_en: The collection covers 18 classes in natural growth settings, with two archive parts before augmentation and twelve afterwards.
+tool-secanter-morphology:
+  name_en: Six classifiers for Chinese herbal plant morphology
+  summary_en: Six archives cover SVM, KNN, AlexNet, VGG16, ResNet and ViT. The README points to a companion 18-class dataset.
+tool-work-med:
+  name_en: Five-class Chinese herbal image exercise
+  summary_en: The exercise describes five classes with 150 training and 30 test pictures each. Separate scripts cover partitioning, training, testing and the interface.
+tool-herbal-paddlex:
+  name_en: PaddleX and ResNet-50 classifier for 163 herbs
+  summary_en: A Flask application serves a ResNet-50 classifier. The project reports 256,767 training and 10,000 test images.
+ds-popxoq-herb:
+  name_en: One hundred herbal categories with YOLO annotations
+  summary_en: The README describes 9,200 images, split into 8,000 for training and 1,200 for validation. The GitHub tree contains only the README.
+hf-duoclieu-vit:
+  name_en: Duoclieu ViT classifier with 104 labels
+  summary_en: This vision transformer lists 104 labels and one safetensors weight file. Its processor resizes images to 224 × 224 and applies rescaling and normalisation. Weight licensing is unverified.
+ds-tcm-vision-augmented:
+  name_en: TCM-Vision-Benchmark-Augmented
+  summary_en: The user deposit lists one data.zip archive. Its card states MIT and gives no augmentation protocol.
