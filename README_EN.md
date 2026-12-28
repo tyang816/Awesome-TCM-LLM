@@ -2,19 +2,19 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**4,749 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**4,803 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 2124](wiki/Papers.md) · [Surveys 281](wiki/Surveys.md) · [With code 82](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 596](wiki/Datasets_EN.md) · [Versions and access 596](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Research** | [Papers and tools 2155](wiki/Papers.md) · [Surveys 281](wiki/Surveys.md) · [With code 82](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 599](wiki/Datasets_EN.md) · [Versions and access 599](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
 | **Models** | [Models and products 162](wiki/Models.md) · [TCM checkpoints 67](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 643](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **People** | [By region and institution 647](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 448](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 459](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 266](wiki/Topics.md#catalog-topic-2) · [Pulse signals 82](wiki/Topics.md#catalog-topic-3) · [Acupuncture 241](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 281](wiki/Topics.md#catalog-topic-2) · [Pulse signals 82](wiki/Topics.md#catalog-topic-3) · [Acupuncture 241](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
 
 Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in.
 
@@ -64,6 +64,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Replicate respiratory syndrome classification | [LEAF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full) · [Scripts and features](https://zenodo.org/records/22994254) | [From 54,152 records to 3,253](data/research/2026-12-27-leaf-replication.md) |
 | Understand pattern grouping | [Six-step primer](https://doi.org/10.1016/j.phymed.2022.154392) · [Lantern](https://cse.hkust.edu.hk/~lzhang/tcm/resource.html) | [From checklists to trees and scoring](data/research/2026-12-28-syndrome-patterns.md#english) |
 | Evaluate AI patient interviews | [Virtual patient](https://doi.org/10.13048/jkm.24013) · [Scoring](https://doi.org/10.13048/jkm.24067) | [Compare role-play, checklists and palpation models](data/research/2026-12-28-clinical-teaching.md#english) |
+| Trace tongue images, pulse and palpation data | [Colour report](https://www.iso.org/standard/70523.html) · [Pulse and ECG](https://pubmed.ncbi.nlm.nih.gov/40800731/) | [Devices, data, mentors and papers](data/research/2026-12-28-diagnostic-evidence.md#english) |
 | Reproduce TCM evaluations | [KampoBench](https://github.com/medicalcloud/kampobench/tree/322623d45428a15df44d820d7f7e366c0e4d70c7) · [MTCMB](https://github.com/Wayyuanyuan/MTCMB/tree/faffd813c67fe012cef74277a23270d5dd6db9b8) | [Versions, scoring and terms for 15 tools](data/research/2026-12-28-benchmark-reproduction.md#english) |
 | Compare pattern and herb prediction | [TCM-TBOSD](https://aclanthology.org/2025.ccl-2.45/) · CCL 2025 | [Compare four reports](data/research/2026-12-27-ccl-and-patents.md) · [Data access](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md) · [Research notes (sign-in)](https://tcmlm.cn/items/tcm-tbosd/) |
 | Check a historical transcription | [Xing yi ba shi tu](https://doi.org/10.5281/zenodo.24763564) | [Library copy](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002347) · [Compare scans and transcriptions](data/research/2026-12-27-kyoto-and-ai.md) |
@@ -335,7 +336,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2124 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2155 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (152)
@@ -344,8 +345,8 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 - **Extraction / PLM** (17)
 - **Evaluation** (148)
 - **Platforms / tools** (35)
-- **Other methods** (492)
-- **Before LLMs** (989)
+- **Other methods** (503)
+- **Before LLMs** (1009)
 
 
 </details>
@@ -355,9 +356,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 596 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 599 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (104) · Formula / extract databases (64) · Clinical structured / prescription sets (30) · General Chinese medical data (15) · East Asian traditional medicine (210) · Books / pretraining corpora (28) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (107) · Formula / extract databases (64) · Clinical structured / prescription sets (30) · General Chinese medical data (15) · East Asian traditional medicine (210) · Books / pretraining corpora (28) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -383,16 +384,16 @@ Full list of 281 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 643 faculty and researcher profiles](wiki/People.md) by region and institution. 277 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 647 faculty and researcher profiles](wiki/People.md) by region and institution. 279 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 528 |
+| Universities | 531 |
 | Research institutes | 18 |
 | Industry | 47 |
-| Hospitals | 50 |
+| Hospitals | 51 |
 
 **By region**
 
@@ -406,7 +407,7 @@ Full list of 281 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Liaoning | 9 |
 | Jilin | 4 |
 | Heilongjiang | 4 |
-| Shanghai | 53 |
+| Shanghai | 56 |
 | Jiangsu | 27 |
 | Zhejiang | 16 |
 | Anhui | 12 |
@@ -437,7 +438,7 @@ Full list of 281 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Singapore | 3 |
 | United States | 1 |
 | Australia | 1 |
-| Other | 36 |
+| Other | 37 |
 
 
 </details>
@@ -459,12 +460,12 @@ Open courses and lecture series with verifiable first-hand links (no videos down
 <summary>Expert references</summary>
 
 
-The full list of 150 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
+The full list of 155 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
 
 | Category | Count |
 | --- | ---: |
 | Clinical norms | 17 |
-| Standards | 52 |
+| Standards | 57 |
 | Pharmacopoeia & quality | 5 |
 | Insurance & drug lists | 6 |
 | Classic formulas & preparations | 6 |
@@ -482,7 +483,7 @@ The full list of 150 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 448 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 459 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

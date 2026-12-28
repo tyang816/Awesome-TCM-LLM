@@ -3639,7 +3639,7 @@ person-guo-rui:
   - School of Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine
 person-cui-ji:
   name_en: Ji Cui
-  summary_en: Associate professor and master's supervisor at Shanghai University of Traditional Chinese Medicine. Works on array-based three-dimensional pulse graphs and digitized four examinations. Sensor arrays record pulse changes across positions. His work reconstructs three-dimensional pulse maps and compares their features.
+  summary_en: Professor and master’s supervisor at Shanghai University of Traditional Chinese Medicine. Cui studies pulse arrays and tongue imaging. The faculty profile lists professor, while the 2023 college biography lists associate professor.
   orgs_en:
   - School of Basic Medical Sciences, Shanghai University of Traditional Chinese Medicine
 person-qian-peng:
@@ -7376,8 +7376,8 @@ person-wei-guohui:
   orgs_en:
   - Shandong University of Traditional Chinese Medicine
 person-jiang-tao-shutcm:
-  name_en: Jiang Tao
-  summary_en: Master’s supervisor. An associate professor studying AI for TCM diagnostic information, Jiang contributed to a national project on intelligent tongue imaging.
+  name_en: Tao Jiang
+  summary_en: Associate professor and master’s supervisor at Shanghai University of Traditional Chinese Medicine. Jiang completed a doctorate in 2020, undertook postdoctoral research in 2021–2023 and joined the faculty. His work covers deep learning for tongue images.
   orgs_en:
   - School of Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine
 person-zhang-pengfei-cdutcm:
@@ -15509,3 +15509,200 @@ tool-tcmnetpharma-workflow:
 tool-tonguebench-workflow:
   name_en: TongueBench single-image evaluation demo
   summary_en: The demo parses model output, normalizes labels and compares them with a reference table. Inspect each stage independently.
+person-he-jiancheng:
+  name_en: Jiancheng He
+  summary_en: The university lists He as director of its four-examination informatics laboratory. His work connects diagnostic training with multimodal pattern research.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-zhang-zhifeng-shutcm:
+  name_en: Zhifeng Zhang
+  summary_en: Zhang studied pulse theory and tongue imaging. His profile records a master’s degree in 1990, a doctorate in 2000 and teaching across medicine and software engineering.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-yan-shiyun:
+  name_en: Shiyun Yan
+  summary_en: Yan studies the history, education and standardisation of Chinese medicine. Zhang’s biography identifies Yan as his supervisor in doctoral work on the history of pulse diagnosis.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+person-wang-dazeng:
+  name_en: Dazeng Wang
+  summary_en: Longhua Hospital lists a gynaecology studio bearing Wang’s name. Zhang’s university biography identifies Wang as his master’s supervisor in integrative gynaecology.
+  orgs_en:
+  - Longhua Hospital gynaecology tradition
+paper-pmid-38043028:
+  name_en: Study on the difference and regularity of tongue images in 309 patients with different pathological stages of non-small cell lung cancer
+  summary_en: The authors compared tongue features in 309 people with non-small cell lung cancer and 206 controls, then examined pathological stages.
+paper-pmid-40800731:
+  name_en: Fusing wrist pulse and ECG data for enhanced identification of coronary heart disease and its complications
+  summary_en: Synchronous wrist pressure and ECG signals came from 748 participants, with 463 used for modelling and 285 for external validation.
+paper-pmid-38544476:
+  name_en: Objective Evaluation of Pulse Width Using an Array Pulse Diagram
+  summary_en: The study estimated pulse width from amplitudes across sensor positions and compared normal and high blood pressure groups.
+paper-pmid-35287309:
+  name_en: A Study of Logistic Regression for Fatigue Classification Based on Data of Tongue and Pulse
+  summary_en: Logistic models compared healthy controls with fatigue in subhealth and disease groups of 252 and 1,160 people respectively.
+paper-pmid-39285363:
+  name_en: Classification of coronary artery disease using radial artery pulse wave analysis via machine learning
+  summary_en: The study classified 608 participants in healthy, hypertension and coronary disease groups using radial pulse wave features.
+paper-pmid-38633637:
+  name_en: 'An innovative approach for assessing coronary artery lesions: Fusion of wrist pulse and photoplethysmography using a multi-sensor pulse diagnostic device'
+  summary_en: The authors evaluated random forests with different sets of signal features in a cohort undergoing coronary angiography.
+paper-pmid-35433494:
+  name_en: Relationships Between Diurnal Changes of Tongue Coating Microbiota and Intestinal Microbiota
+  summary_en: The authors studied daily changes in tongue coating microbiota and their associations with gut microbiota in 39 healthy students.
+paper-pmid-35547654:
+  name_en: Characteristics of Pulse Parameters in Patients with Polycystic Ovary Syndrome Varied at Different Body Mass Index Levels
+  summary_en: Pulse parameters were compared across body mass index groups in 152 patients with polycystic ovary syndrome.
+paper-pmid-35222674:
+  name_en: Assessment Parameters for Arrayed Pulse Wave Analysis and Application in Hypertensive Disorders
+  summary_en: The authors derived measures from pulse waves recorded at multiple sites and explored them across blood pressure groups.
+paper-pmid-36961673:
+  name_en: A novel method for assessing cardiac function in patients with coronary heart disease based on wrist pulse analysis
+  summary_en: The study grouped 419 patients with coronary disease by BNP level and examined wrist pulse features across groups.
+paper-pmid-37343374:
+  name_en: Uncertainty quantification of microcirculatory characteristic parameters for recognition of cardiovascular diseases
+  summary_en: The authors examined uncertainty in estimates of microcirculatory features used for cardiovascular classification.
+paper-pmid-36046449:
+  name_en: Automated Segmentation of the Systolic and Diastolic Phases in Wrist Pulse Signal Using Long Short-Term Memory Network
+  summary_en: A long short-term memory network locates boundaries within wrist pulse cycles for automated segmentation.
+paper-pmid-32419802:
+  name_en: Radial Pulse Wave Signals Combined with Ba-PWV for the Risk Prediction of Hypertension and the Monitoring of Its Accompanying Metabolic Risk Factors
+  summary_en: In 523 participants, the study examined radial pulse signals, brachial-ankle pulse wave velocity and hypertension risk.
+paper-pmid-35005017:
+  name_en: 'Identifying Coronary Artery Lesions by Feature Analysis of Radial Pulse Wave: A Case-Control Study'
+  summary_en: This case-control study examined pulse features against angiography findings in 529 people with suspected coronary disease.
+paper-pmid-29790062:
+  name_en: Analysis of Pulse Signals Based on Array Pulse Volume
+  summary_en: The study recorded pulse signals with an array at the left Guan position in 105 volunteers.
+paper-pmid-30622604:
+  name_en: The Association of Radial Artery Pulse Wave Variables with the Pulse Wave Velocity and Echocardiographic Parameters in Hypertension
+  summary_en: Left Guan pulse features were examined alongside pulse wave velocity and echocardiographic measures in different blood pressure groups.
+paper-pmid-23737839:
+  name_en: Research on zheng classification fusing pulse parameters in coronary heart disease
+  summary_en: Pulse records from 334 patients with coronary disease and 117 controls were used to compare combinations of interview and nonlinear pulse features.
+paper-pmid-23073193:
+  name_en: '[Analysis on pulse diagram characteristics of subjects with subhealth state]'
+  summary_en: Researchers enrolled 1,275 people without diagnosed disease and compared pulse profiles across questionnaire-defined health groups.
+paper-pmid-19435555:
+  name_en: '[Analysis of tongue color under natural daylight based on chromatic aberration correction]'
+  summary_en: The study compared colour correction on 413 tongue photographs collected indoors under natural light.
+paper-pmid-19852301:
+  name_en: '[Study on the objectivity of traditional Chinese medicinal tongue inspection]'
+  summary_en: The paper examines how acquisition, image resolution and feature analysis affect objective recording of tongue characteristics.
+paper-pmid-22088589:
+  name_en: '[Study of traditional Chinese medicine pulse signals in patients with coronary heart disease based on recurrence quantification analysis]'
+  summary_en: The authors used recurrence quantification analysis to compare nonlinear features of recorded pulse signals between groups.
+paper-pmid-42651617:
+  name_en: 'From Traditional Inspection to Quantitative Imaging: Tongue and Facial Color Features for Automated Machine Learning-Driven Depression and Schizophrenia Classification'
+  summary_en: The study analysed facial and tongue images from 84 controls, 246 participants with depression and 419 with schizophrenia.
+paper-pmid-40866986:
+  name_en: A heart failure classification model from radial artery pulse wave using LSTM neural networks
+  summary_en: The study used radial pulse waves from 462 participants across healthy, coronary disease and heart failure groups with tenfold cross-validation.
+paper-pmid-25935143:
+  name_en: Pulse signal analysis of patients with coronary heart diseases using Hilbert-Huang transformation and time-domain method
+  summary_en: Four centres recruited 407 patients. The authors compared pulse timing features in patients with and without coronary disease and healthy adults.
+paper-pmid-22805082:
+  name_en: '[Metabolite changes in the greasy tongue coating of patients with chronic gastritis]'
+  summary_en: The study compared tongue coating samples from 40 patients with greasy coating, 30 without it and 20 healthy controls.
+paper-pmid-24041039:
+  name_en: Metabolic markers and microecological characteristics of tongue coating in patients with chronic gastritis
+  summary_en: Tongue coating samples from 70 chronic gastritis patients were examined for metabolic and microbial features.
+paper-pmid-31583028:
+  name_en: Metabolomic Markers in Tongue-Coating Samples from Damp Phlegm Pattern Patients of Coronary Heart Disease and Chronic Renal Failure
+  summary_en: The authors compared tongue coating metabolites across coronary disease and chronic renal failure in a study of the damp phlegm pattern.
+paper-pmid-19284949:
+  name_en: '[Changes of tongue and pulse parameters in 50 lung cancer patients treated with integrated traditional Chinese and Western medicine]'
+  summary_en: Tongue images and pulse traces were compared before and after treatment in 50 people with lung cancer.
+paper-pmid-40648839:
+  name_en: Feasibility Study for the Quantification of Fullness and Discomfort in the Chest and Hypochondrium
+  summary_en: The Korean team screened 60 people with functional dyspepsia and 60 controls, using 3D shape and pressure pain measures to study chest and flank discomfort.
+paper-pmid-42000886:
+  name_en: Interactive multimodal disease risk evaluation using a self-service non-invasive device
+  summary_en: A cohort of 2,423 participants was used to evaluate a self-service system combining facial images, tongue images and pulse signals.
+thesis-jiang-tao-tongue:
+  name_en: Deep learning for intelligent tongue diagnosis and its applications
+  summary_en: Tao Jiang studied deep learning for tongue diagnosis at Shanghai University of Traditional Chinese Medicine. A university announcement identifies Jiatuo Xu as the doctoral supervisor.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+ds-shutcm-four-examinations:
+  name_en: Shanghai four-examination laboratory database inventory
+  summary_en: The 2023 institutional profile describes over 100,000 records across five modalities and a multimodal database with over 10,000 records.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+ds-ieee-tang-tongue-index:
+  name_en: A labeled dataset of tongue images (IEEE DataPort registrations)
+  summary_en: Two dataset registrations share a landing page. A light-field camera recorded colour. Additional labels cover shape, tooth marks and fissures.
+ds-ieee-tang-tongue-samples:
+  name_en: A sample of the labeled dataset of tongue images (IEEE DataPort registrations)
+  summary_en: Four sample registrations share a landing page. A light-field camera recorded colour. Additional labels cover shape, tooth marks and fissures.
+pat-kr102593810b1:
+  name_en: Combined contact and contactless abdominal measurements
+  summary_en: The design positions contact and contactless instruments to gather complementary abdominal measurements.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr102011749b1:
+  name_en: Recording abdominal stiffness during compression
+  summary_en: A driven compression unit measures the response of the abdomen to applied pressure.
+  orgs_en:
+  - Korea University Research and Business Foundation
+pat-cn108926327a:
+  name_en: Desktop imaging for tongue and facial photographs
+  summary_en: The desktop design places a camera, light source and curved reflector inside a hood.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn109615628b:
+  name_en: Tracking tongue features over time
+  summary_en: Measurements from two visits are projected against a reference point to quantify change.
+  orgs_en:
+  - Shanghai Heshen Intelligent Medical Technology Co ltd
+pat-cn201814563u:
+  name_en: Enclosed camera system for tongue and facial colour
+  summary_en: The enclosure uses a reflective lining, diffused light and front and side camera openings.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn201814562u:
+  name_en: Handheld imaging with a detachable ring
+  summary_en: A detachable ring, telescopic barrel, LED light and camera form a handheld device.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn112349427a:
+  name_en: Residual networks for diabetes risk classification from tongue images
+  summary_en: The filing describes image preprocessing, labels, training and validation for a residual network.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn102551684b:
+  name_en: Three-channel sensing and pressure control
+  summary_en: Three sensing and pressure channels feed analogue conditioning and processing stages.
+  orgs_en:
+  - Institute of Computing Technology of CAS
+pat-cn104665779a:
+  name_en: Tactile arrays for two-dimensional pulse sensing
+  summary_en: Multiple groups of tactile elements capture pulse variations across positions.
+  orgs_en:
+  - GE Medical Systems Global Technology Co LLC
+pat-cn102551696a:
+  name_en: Flexible sensor arrays for pulse width and propagation
+  summary_en: Flexible sensors, pressure control and multiple channels map pulse width and propagation.
+  orgs_en:
+  - Tianjin University
+pat-cn116128793a:
+  name_en: Measuring moisture features in Tibetan medicine images
+  summary_en: The method isolates tongue and facial regions, extracts features and compares them with a reference database.
+  orgs_en:
+  - Innotronics Medical Technology Chengdu Co ltd
+  - Sichuan Academy of Traditional Chinese Medicine
+expert-iso-20498-1-2019:
+  name_en: 'ISO 20498-1:2019 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 1: General requirements'
+  summary_en: Part 1 sets out general requirements for a computerised tongue image analysis system.
+expert-iso-20498-2-2017:
+  name_en: 'ISO 20498-2:2017 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 2: Light environment'
+  summary_en: Part 2 covers the lighting environment for tongue imaging.
+expert-iso-ts-20498-3-2020:
+  name_en: 'ISO/TS 20498-3:2020 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 3: Colour chart'
+  summary_en: Part 3 is a technical specification for colour charts.
+expert-iso-ts-20498-4-2020:
+  name_en: 'ISO/TS 20498-4:2020 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 4: Peripheral visual instruments'
+  summary_en: Part 4 is a technical specification for peripheral visual instruments.
+expert-iso-tr-20498-5-2019:
+  name_en: 'ISO/TR 20498-5:2019 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 5: Method of acquisition and expression of tongue colour and tongue coating colour'
+  summary_en: Part 5 is a technical report on acquiring and expressing tongue and coating colour.

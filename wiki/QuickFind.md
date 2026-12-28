@@ -175,7 +175,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（596）
+## 数据版本与访问（599）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -667,6 +667,7 @@
 | 2023 | 滑脉、弦脉与沉脉的 2,758 条记录 · V1 · 访问受限 | [记录](<https://www.scidb.cn/detail?dataSetId=05669defa1344275b6f4557c771d131c>) · [出处](<https://doi.org/10.57760/sciencedb.09756>) |
 | 2023 | 食物染色和非染色舌苔对照图像 · V2 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=223214839b224f798a40120dcec4576a>) · [出处](<https://doi.org/10.11922/11-6035.csd.2023.0114.zh>) |
 | 2023 | 中医药指令数据集 ShenNong_TCM_Dataset · 7356f4f7 · 文件可见 | [记录](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset>) · [版本](<https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset/tree/7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718>) |
+| 2023 | 上海中医药大学四诊信息化实验室数据库概况 · 项目目录 | [记录](<https://zhongyi.shutcm.edu.cn/2023/1218/c7136a157429/page.htm>) |
 | 2023 | 中医证候本体与疾病–证候–方剂关联平台 · 核对发布页 | [记录](<http://www.tcmip.cn/Syndrome/front/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10989962/>) |
 | 2023 | 40 位中医药学者的论文题录 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=eee808a2506f4322a10774f2ba95523c>) · [出处](<https://doi.org/10.57760/sciencedb.j00133.00189>) |
 | 2023 | TCMBank 中药–成分–靶点–疾病库 · 公开入口 | [记录](<http://tcmbank.cn/>) · [出处](<https://doi.org/10.1038/s41392-023-01339-1>) |
@@ -724,6 +725,8 @@
 | 2019 | 舌象、声音与脉象联合体质辨识配套数据 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) · [出处](<https://doi.org/10.1016/j.eujim.2019.04.001>) |
 | 2019 | 上海老年住院患者舌像标注资料 · 8.0 · 核对发布页 | [记录](<https://doi.org/10.7910/dvn/cojzmq>) · [出处](<https://doi.org/10.1016/j.dib.2020.106153>) |
 | 2019 | ICD-11 传统医学病情补充章 · 核对发布页 | [记录](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) |
+| 2019 | 上海老年住院患者舌照的 IEEE 数据集登记 · 核对发布页 | [记录](<https://ieee-dataport.org/open-access/labeled-dataset-tongue-images>) |
+| 2019 | 上海老年住院患者舌照的 IEEE 样例登记 · 核对发布页 | [记录](<https://ieee-dataport.org/open-access/sample-labeled-dataset-tongue-images>) |
 | 2019 | 日本 1681 年木制针灸模型的三维馆藏 · 10.5281/zenodo.10366166 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.10366166>) |
 | 2019 | 韩国传统医学研究关键词与词频附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.8795660.v1>) |
 | 2019 | PRISMA 针灸清单的三份配套资料 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.c.4615412.v1>) |

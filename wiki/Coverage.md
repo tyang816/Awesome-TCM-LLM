@@ -13,19 +13,19 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 596 | 获取条件 Access 596 · 许可备注 Licence notes 596 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 599 | 获取条件 Access 599 · 许可备注 Licence notes 599 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 162 | HF 目录 56 条，56 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 448 | 同族号 446 | 族号待查 2 |
-| [人物 · People](People.md) | 643 | 单列校方导师依据 277 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2124 | 附代码 82 | 补正式版、撤稿与更正 |
+| [专利 · Patents](Patents.md) | 459 | 同族号 457 | 族号待查 2 |
+| [人物 · People](People.md) | 647 | 单列校方导师依据 279 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2155 | 附代码 82 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 281 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
-| [专业资料 · References](Expert.md) | 141 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
+| [专业资料 · References](Expert.md) | 146 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 446 patents. 277 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 457 patents. 279 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -79,7 +79,7 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 35</summary>
+<summary>使用前需核对发布页 · Check with the provider · 37</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
@@ -116,6 +116,8 @@ Each entry has access and rights notes. Some require an application or have only
 | MedDialog 中英医疗对话 | 2026-12-28 |  [[正式发表](https://aclanthology.org/2020.emnlp-main.743/)] [[项目说明](https://github.com/sidney1994/Medical-Dialogue-System)] [[论文](https://arxiv.org/abs/2004.03329)] [[旧仓库（本次无法访问）](https://github.com/UCSD-AI4H/Medical-Dialogue-System)] [[提交目录](https://github.com/sidney1994/Medical-Dialogue-System/tree/2f64c82e5e4ae42bccd6d6dc68ea7dfe2e313296)] |
 | 舌象、声音与脉象联合体质辨识配套数据 | 2026-12-28 |  [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)] |
 | 上海老年住院患者舌像标注资料 | 2026-12-27 |  [[DOI](https://doi.org/10.7910/dvn/cojzmq)] [[数据登记](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/COJZMQ)] [[论文](https://doi.org/10.1016/j.dib.2020.106153)] [[第八版登记](https://api.datacite.org/dois/10.7910/dvn/cojzmq)] [[样本副本页](https://ieee-dataport.org/open-access/annotated-dataset-tongue-images)] [[副本登记一](https://doi.org/10.21227/hn2y-rh87)] [[副本登记二](https://doi.org/10.21227/7993-ng48)] [[副本登记三](https://doi.org/10.21227/9fzv-9h50)] |
+| 上海老年住院患者舌照的 IEEE 数据集登记 | 2026-12-28 |  [[IEEE DataPort](https://ieee-dataport.org/open-access/labeled-dataset-tongue-images)] [[登记 1](https://doi.org/10.21227/azdg-sb30)] [[登记 2](https://doi.org/10.21227/knp5-0e73)] |
+| 上海老年住院患者舌照的 IEEE 样例登记 | 2026-12-28 |  [[IEEE DataPort](https://ieee-dataport.org/open-access/sample-labeled-dataset-tongue-images)] [[登记 1](https://doi.org/10.21227/6rd3-k325)] [[登记 2](https://doi.org/10.21227/90cb-wy23)] [[登记 3](https://doi.org/10.21227/mtt8-q366)] [[登记 4](https://doi.org/10.21227/t9qt-f241)] |
 | 中医药知识服务平台 | 2026-12-27 |  [[网站](https://www.tcmkb.cn/)] [[分中心介绍](https://www.ckcest.cn/entry/center/tcm)] |
 | TCMID 2.0 中医药整合数据库 | 2026-12-26 |  [[原网站](http://www.megabionet.org/tcmid/)] [[数据](https://zenodo.org/records/8066910)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)] [[DOI](https://doi.org/10.1093/nar/gkx1028)] [[初版论文](https://doi.org/10.1093/nar/gks1100)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29106634/)] |
 

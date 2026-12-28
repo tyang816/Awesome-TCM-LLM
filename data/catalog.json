@@ -952,7 +952,9 @@
       "status": "published",
       "verified_at": "2026-12-28",
       "related_ids": [
-        "tool-tonguebench-workflow"
+        "tool-tonguebench-workflow",
+        "ds-tongue-segmentation-ml-zenodo",
+        "ds-tongueatlas-4k"
       ]
     },
     {
@@ -12987,7 +12989,11 @@
       "access_checked_at": "2026-12-28",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "related_ids": [
-        "person-liu-guoping"
+        "person-liu-guoping",
+        "person-guo-rui",
+        "person-yan-haixia",
+        "person-li-fufeng",
+        "person-xu-zhaoxia"
       ]
     },
     {
@@ -20081,7 +20087,8 @@
       "access_checked_at": "2026-12-28",
       "related_ids": [
         "paper-pmid-41022952",
-        "paper-pmid-23737824"
+        "paper-pmid-23737824",
+        "expert-iso-ts-20498-4-2020"
       ]
     },
     {
@@ -20454,7 +20461,8 @@
         "paper-pmid-42984981",
         "preprint-tongue-reference-audit",
         "patent-wo2024016992a1",
-        "tool-tonguebench-workflow"
+        "tool-tonguebench-workflow",
+        "ds-tongueatlas-4k"
       ],
       "checked_repositories": [
         {
@@ -22931,13 +22939,18 @@
         "版本 DOI": "https://doi.org/10.5281/zenodo.17557646"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-28",
       "source_revision": "10.5281/zenodo.17557646",
       "access": "restricted",
       "license_note": "cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.",
       "access_checked_at": "2026-12-26",
       "declared_licenses": [
         "cc-by-4.0"
+      ],
+      "related_ids": [
+        "tonguedx2",
+        "ds-tonguebench-2694",
+        "paper-pmid-42984981"
       ]
     },
     {
@@ -29307,7 +29320,8 @@
         "university"
       ],
       "links": {
-        "招生": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf"
+        "招生": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
+        "台式舌面采集装置": "https://patents.google.com/patent/CN108926327A/zh"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -29322,6 +29336,25 @@
           "program": "1005Z5",
           "url": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39"
         }
+      ],
+      "related_ids": [
+        "paper-pmid-38544476",
+        "paper-pmid-35287309",
+        "paper-pmid-35433494",
+        "paper-pmid-35222674",
+        "paper-pmid-33540076",
+        "paper-pmid-34242868",
+        "paper-pmid-29951104",
+        "paper-pmid-28050555",
+        "paper-pmid-35986968",
+        "paper-pmid-33952228",
+        "paper-pmid-33647600",
+        "paper-pmid-39559704",
+        "paper-pmid-38617943",
+        "paper-pmid-40442807",
+        "pat-cn108926327a",
+        "pat-cn109615628b",
+        "pat-cn112349427a"
       ]
     },
     {
@@ -29339,7 +29372,8 @@
         "university"
       ],
       "links": {
-        "招生": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf"
+        "招生": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
+        "台式舌面采集装置": "https://patents.google.com/patent/CN108926327A/zh"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -29354,6 +29388,30 @@
           "program": "1005Z5",
           "url": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39"
         }
+      ],
+      "related_ids": [
+        "paper-pmid-38043028",
+        "paper-pmid-35287309",
+        "paper-pmid-35433494",
+        "paper-pmid-29790062",
+        "paper-pmid-30622604",
+        "paper-pmid-19435555",
+        "paper-pmid-33540076",
+        "paper-pmid-34242868",
+        "paper-pmid-29951104",
+        "paper-pmid-28050555",
+        "paper-pmid-35986968",
+        "paper-pmid-33952228",
+        "paper-pmid-40529992",
+        "paper-pmid-33647600",
+        "paper-pmid-39559704",
+        "paper-pmid-38617943",
+        "paper-pmid-40442807",
+        "pat-cn108926327a",
+        "pat-cn109615628b",
+        "pat-cn201814563u",
+        "pat-cn201814562u",
+        "pat-cn112349427a"
       ]
     },
     {
@@ -30456,13 +30514,52 @@
         "university"
       ],
       "links": {
-        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm"
+        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm",
+        "导师主页": "https://faculty.shutcm.edu.cn/XJT/zh_CN/index.htm",
+        "学生栏目": "https://faculty.shutcm.edu.cn/XJT/zh_CN/xsxx/77707/list/index.htm",
+        "招生栏目": "https://faculty.shutcm.edu.cn/XJT/zh_CN/zsxx/77706/list/index.htm",
+        "博士论文提名": "https://wmzx.shutcm.edu.cn/2024/0119/c1262a158200/page.htm",
+        "研究中心": "https://zhongyi.shutcm.edu.cn/2023/1218/c7136a157427/page.htm",
+        "台式舌面采集装置": "https://patents.google.com/patent/CN108926327A/zh",
+        "校方科研项目": "https://faculty.shutcm.edu.cn/XJT/zh_CN/kyxm/77755/list/index.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "supervision_level": "doctoral",
       "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm",
-      "supervision_checked_at": "2026-12-27"
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38043028",
+        "paper-pmid-38544476",
+        "paper-pmid-35287309",
+        "paper-pmid-35433494",
+        "paper-pmid-35222674",
+        "paper-pmid-32419802",
+        "paper-pmid-29790062",
+        "paper-pmid-30622604",
+        "paper-pmid-23073193",
+        "paper-pmid-19435555",
+        "paper-pmid-33540076",
+        "paper-pmid-34242868",
+        "paper-pmid-29951104",
+        "paper-pmid-28050555",
+        "paper-pmid-35986968",
+        "paper-pmid-33952228",
+        "paper-pmid-40529992",
+        "paper-pmid-41883546",
+        "paper-pmid-33647600",
+        "paper-pmid-39559704",
+        "paper-pmid-38617943",
+        "paper-pmid-40442807",
+        "person-jiang-tao-shutcm",
+        "thesis-jiang-tao-tongue",
+        "pat-cn108926327a",
+        "pat-cn109615628b",
+        "pat-cn201814563u",
+        "pat-cn201814562u",
+        "pat-cn112349427a",
+        "ds-shutcm-four-examinations"
+      ]
     },
     {
       "id": "person-wang-xiaoling",
@@ -31878,7 +31975,10 @@
       "links": {
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157327/page.htm",
         "2020 年培养报道": "https://www.shutcm.edu.cn/2020/0429/c751a121598/page.htm",
-        "脉象采集专利": "https://patents.google.com/patent/CN104224138A/zh"
+        "脉象采集专利": "https://patents.google.com/patent/CN104224138A/zh",
+        "四诊实验室": "https://zhongyi.shutcm.edu.cn/2023/1218/c7136a157429/page.htm",
+        "诊断学教材馆藏": "https://lib.shutcm.edu.cn/home/bookrecdetails?recid=9904ed10-50a1-4ece-8925-a1ee990990f7",
+        "研究论文": "https://doi.org/10.1155/2013/602672"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -31889,7 +31989,30 @@
         "patent-cn104224138a",
         "paper-pmid-25078360",
         "paper-pmid-19134453",
-        "inquiry-symptoms-2011"
+        "inquiry-symptoms-2011",
+        "paper-pmid-39285363",
+        "paper-pmid-35547654",
+        "paper-pmid-36961673",
+        "paper-pmid-37343374",
+        "paper-pmid-36046449",
+        "paper-pmid-35005017",
+        "paper-pmid-23737839",
+        "paper-pmid-19852301",
+        "paper-pmid-22088589",
+        "paper-pmid-40866986",
+        "paper-pmid-25935143",
+        "paper-pmid-22805082",
+        "paper-pmid-24041039",
+        "paper-pmid-31583028",
+        "paper-pmid-19284949",
+        "paper-pmid-23427391",
+        "paper-pmid-27783322",
+        "paper-pmid-22719781",
+        "paper-pmid-21954670",
+        "ds-shutcm-four-examinations",
+        "expert-iso-23961-1-2021",
+        "expert-iso-23961-2-2021",
+        "expert-iso-tr-20498-5-2019"
       ]
     },
     {
@@ -31907,7 +32030,11 @@
         "university"
       ],
       "links": {
-        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm"
+        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm",
+        "导师主页": "https://faculty.shutcm.edu.cn/LFF/zh_CN/index.htm",
+        "学生栏目": "https://faculty.shutcm.edu.cn/LFF/zh_CN/xsxx/89185/list/index.htm",
+        "招生栏目": "https://faculty.shutcm.edu.cn/LFF/zh_CN/zsxx/89184/list/index.htm",
+        "校方科研项目": "https://faculty.shutcm.edu.cn/LFF/zh_CN/kyxm/89195/list/index.htm"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -31918,7 +32045,15 @@
         "patent-cn123224298a",
         "patent-cn123244424a",
         "patent-cn110703965a",
-        "patent-cn104200120a"
+        "patent-cn104200120a",
+        "paper-pmid-23737839",
+        "paper-pmid-42651617",
+        "paper-pmid-25935143",
+        "paper-pmid-22805082",
+        "paper-pmid-24041039",
+        "paper-pmid-19134453",
+        "paper-pmid-21954670",
+        "hist-2010-feature-extraction-and-recog"
       ]
     },
     {
@@ -31938,7 +32073,12 @@
       "links": {
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157316/page.htm",
         "2027 招生目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf",
-        "2026 硕导目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf"
+        "2026 硕导目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
+        "导师主页": "https://faculty.shutcm.edu.cn/YHX/zh_CN/index.htm",
+        "学生栏目": "https://faculty.shutcm.edu.cn/YHX/zh_CN/xsxx/83424/list/index.htm",
+        "招生栏目": "https://faculty.shutcm.edu.cn/YHX/zh_CN/zsxx/83423/list/index.htm",
+        "校方论文目录": "https://faculty.shutcm.edu.cn/YHX/zh_CN/lwcg/83431/list/index.htm",
+        "校方科研项目": "https://faculty.shutcm.edu.cn/YHX/zh_CN/kyxm/83434/list/index.htm"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -31960,6 +32100,23 @@
           "program": "100505",
           "url": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=1"
         }
+      ],
+      "related_ids": [
+        "paper-pmid-39285363",
+        "paper-pmid-38633637",
+        "paper-pmid-36961673",
+        "paper-pmid-37343374",
+        "paper-pmid-36046449",
+        "paper-pmid-35005017",
+        "paper-pmid-23737839",
+        "paper-pmid-40866986",
+        "paper-pmid-25935143",
+        "paper-pmid-22805082",
+        "paper-pmid-19284949",
+        "paper-pmid-19134453",
+        "paper-pmid-27783322",
+        "paper-pmid-21954670",
+        "hist-2010-feature-extraction-and-recog"
       ]
     },
     {
@@ -33568,13 +33725,23 @@
         "university"
       ],
       "links": {
-        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm"
+        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm",
+        "研究论文": "https://doi.org/10.1155/2022/7220011"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "supervision_level": "doctoral",
       "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm",
-      "supervision_checked_at": "2026-12-27"
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-35547654",
+        "paper-pmid-23737839",
+        "paper-pmid-19134453",
+        "paper-pmid-27783322",
+        "paper-pmid-22719781",
+        "paper-pmid-21954670",
+        "hist-2010-feature-extraction-and-recog"
+      ]
     },
     {
       "id": "person-guo-rui",
@@ -33591,13 +33758,32 @@
         "university"
       ],
       "links": {
-        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm"
+        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm",
+        "研究论文": "https://doi.org/10.3389/fphys.2025.1628309"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "supervision_level": "masters",
       "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm",
-      "supervision_checked_at": "2026-12-27"
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-40800731",
+        "paper-pmid-39285363",
+        "paper-pmid-38633637",
+        "paper-pmid-36961673",
+        "paper-pmid-37343374",
+        "paper-pmid-36046449",
+        "paper-pmid-35005017",
+        "paper-pmid-23737839",
+        "paper-pmid-19852301",
+        "paper-pmid-22088589",
+        "paper-pmid-19134453",
+        "paper-pmid-23427391",
+        "paper-pmid-27783322",
+        "paper-pmid-22719781",
+        "paper-pmid-21954670",
+        "hist-2010-feature-extraction-and-recog"
+      ]
     },
     {
       "id": "person-cui-ji",
@@ -33605,7 +33791,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "上海中医药大学基础医学院副教授、硕士生导师。做阵列式三维脉图和中医四诊信息化。用传感器阵列记录多个位置的脉搏变化，构建三维脉图，再比较不同脉象的特征。",
+      "summary_zh": "上海中医药大学中医学院教授、硕士生导师。研究阵列式脉搏波、舌诊仪和四诊信息采集。学院 2023 年的旧介绍列为副教授，职称按导师主页更新。",
       "orgs": [
         "上海中医药大学基础医学院"
       ],
@@ -33614,13 +33800,38 @@
         "university"
       ],
       "links": {
-        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157317/page.htm"
+        "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157317/page.htm",
+        "导师主页": "https://faculty.shutcm.edu.cn/CJ/zh_CN/index.htm",
+        "学生栏目": "https://faculty.shutcm.edu.cn/CJ/zh_CN/xsxx/83642/list/index.htm",
+        "招生栏目": "https://faculty.shutcm.edu.cn/CJ/zh_CN/zsxx/83641/list/index.htm",
+        "校方论文目录": "https://faculty.shutcm.edu.cn/CJ/zh_CN/lwcg/83649/list/index.htm",
+        "台式舌面采集装置": "https://patents.google.com/patent/CN108926327A/zh"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "supervision_level": "masters",
       "supervision_source": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157317/page.htm",
-      "supervision_checked_at": "2026-12-27"
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-pmid-38043028",
+        "paper-pmid-38544476",
+        "paper-pmid-35287309",
+        "paper-pmid-35433494",
+        "paper-pmid-35222674",
+        "paper-pmid-29790062",
+        "paper-pmid-33540076",
+        "paper-pmid-34242868",
+        "paper-pmid-29951104",
+        "paper-pmid-35986968",
+        "paper-pmid-33952228",
+        "paper-pmid-33647600",
+        "paper-pmid-39559704",
+        "paper-pmid-38617943",
+        "paper-pmid-40442807",
+        "pat-cn108926327a",
+        "pat-cn109615628b",
+        "pat-cn112349427a"
+      ]
     },
     {
       "id": "person-qian-peng",
@@ -33638,7 +33849,8 @@
       ],
       "links": {
         "主页": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm",
-        "脉象采集专利": "https://patents.google.com/patent/CN104224138A/zh"
+        "脉象采集专利": "https://patents.google.com/patent/CN104224138A/zh",
+        "研究论文": "https://doi.org/10.1007/s11655-015-2173-7"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -33649,7 +33861,14 @@
         "patent-cn104224138a",
         "patent-cn123224298a",
         "patent-cn123244424a",
-        "patent-cn110703965a"
+        "patent-cn110703965a",
+        "paper-pmid-42651617",
+        "paper-pmid-25935143",
+        "paper-pmid-22805082",
+        "paper-pmid-24041039",
+        "paper-pmid-31583028",
+        "paper-pmid-19134453",
+        "paper-pmid-22719781"
       ]
     },
     {
@@ -59052,7 +59271,10 @@
         "pulse-matrix",
         "surv-pmid-35203039",
         "paper-pmid-35646381",
-        "surv-doi-e24ad41d89fd"
+        "surv-doi-e24ad41d89fd",
+        "paper-pmid-30622604",
+        "paper-pmid-32419802",
+        "paper-pmid-35287309"
       ]
     },
     {
@@ -63840,7 +64062,7 @@
         "DOI": "https://doi.org/10.5281/zenodo.15240589"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.5281/zenodo.15240589",
       "access": "open",
       "license_note": "Zenodo record: CC BY 4.0. Check any file-specific terms separately.",
@@ -63848,6 +64070,10 @@
       "deposit_title": "Dataset---Research on Tongue Image Segmentation and Classification Methods Based on Deep Learning and Machine Learning",
       "deposit_creators": [
         "Liu, Bin"
+      ],
+      "related_ids": [
+        "pat-cn116128793a",
+        "tonguedx2"
       ]
     },
     {
@@ -63909,7 +64135,8 @@
         "paper-pmid-24108717",
         "paper-pmid-23737824",
         "paper-pmid-24058014",
-        "paper-pmid-23193251"
+        "paper-pmid-23193251",
+        "paper-pmid-42000886"
       ]
     },
     {
@@ -66230,7 +66457,8 @@
         "paper-doi-f5a373e11a66",
         "paper-doi-b382d8035a1a",
         "paper-pmid-36805220",
-        "paper-pmid-42370002"
+        "paper-pmid-42370002",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -66309,7 +66537,8 @@
         "paper-pmid-19552599",
         "paper-doi-7aad7c71cd3b",
         "paper-doi-37002fb1c2ca",
-        "paper-pmid-42370002"
+        "paper-pmid-42370002",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -66775,7 +67004,8 @@
         "paper-pmid-39065853",
         "paper-pmid-24108717",
         "paper-doi-767afb231d84",
-        "paper-pmid-42370002"
+        "paper-pmid-42370002",
+        "paper-pmid-35287309"
       ]
     },
     {
@@ -69294,20 +69524,45 @@
       ],
       "year": 2026,
       "year_basis": "校方资料核查年份，不代表任职或招生年份",
-      "summary_zh": "副教授，研究如何把人工智能用于中医诊断信息分析。曾参与国家重点研发计划的中医智能舌诊系统项目。",
+      "summary_zh": "上海中医药大学中医学院副教授、硕士生导师。2020 年获得博士学位，2021 至 2023 年从事博士后研究，后留校任教。研究深度学习怎样从舌照提取特征。",
       "tags": [
         "supervisor",
         "university"
       ],
       "links": {
-        "主页": "https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm"
+        "主页": "https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm",
+        "学生栏目": "https://faculty.shutcm.edu.cn/JT/zh_CN/xsxx/92563/list/index.htm",
+        "招生栏目": "https://faculty.shutcm.edu.cn/JT/zh_CN/zsxx/92562/list/index.htm",
+        "校方论文目录": "https://faculty.shutcm.edu.cn/JT/zh_CN/lwcg/92630/list/index.htm",
+        "博士与博士后经历": "https://zhongyi.shutcm.edu.cn/2024/0122/c2093a158215/page.htm",
+        "论文提名公告": "https://wmzx.shutcm.edu.cn/2024/0119/c1262a158200/page.htm",
+        "台式舌面采集装置": "https://patents.google.com/patent/CN108926327A/zh"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "license_note": "Link to public academic information with an original summary. No recruitment or reuse rights inferred.",
       "supervision_level": "masters",
       "supervision_source": "https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "paper-pmid-38043028",
+        "paper-pmid-35287309",
+        "paper-pmid-35433494",
+        "paper-pmid-33540076",
+        "paper-pmid-34242868",
+        "paper-pmid-35986968",
+        "paper-pmid-33952228",
+        "paper-pmid-40529992",
+        "paper-pmid-41883546",
+        "paper-pmid-33647600",
+        "paper-pmid-39559704",
+        "paper-pmid-38617943",
+        "paper-pmid-40442807",
+        "thesis-jiang-tao-tongue",
+        "person-xu-jiatuo",
+        "pat-cn108926327a",
+        "pat-cn112349427a"
+      ]
     },
     {
       "id": "person-zhang-pengfei-cdutcm",
@@ -72789,7 +73044,7 @@
         "Europe PMC": "https://europepmc.org/article/MED/38051474"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "license_note": "Bibliographic record and original summary only. Consult the publisher for article and data terms.",
       "doi": "10.1007/s11655-023-3616-1",
       "pmid": "38051474",
@@ -72819,7 +73074,8 @@
         "paper-pmid-35308037",
         "paper-pmid-41419633",
         "paper-pmid-41883546",
-        "paper-pmid-36627326"
+        "paper-pmid-36627326",
+        "paper-pmid-42000886"
       ]
     },
     {
@@ -76089,7 +76345,8 @@
         "paper-doi-f5a373e11a66",
         "paper-pmid-38372910",
         "paper-jimw-2007-0118",
-        "paper-pmid-42370002"
+        "paper-pmid-42370002",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -77794,13 +78051,17 @@
         "版本比较": "https://data.mendeley.com/datasets/compare/hyb44jf936"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "concept_doi": "10.17632/hyb44jf936",
       "version": "V2",
       "deposit_title": "Type 2 Diabetes Mellitus Tongue Dataset",
       "deposit_creators": [
         "Dalimunthe, Muhammad Saddam Zikri",
         "Nurhasanah, Rossy"
+      ],
+      "related_ids": [
+        "pat-cn112349427a",
+        "paper-pmid-33540076"
       ]
     },
     {
@@ -79071,7 +79332,12 @@
         "paper-pmid-39118805",
         "paper-pmid-41166218",
         "paper-doi-767afb231d84",
-        "paper-pmid-40442807"
+        "paper-pmid-40442807",
+        "person-jiang-tao-shutcm",
+        "person-tu-liping",
+        "person-cui-ji",
+        "person-hu-xiaojuan",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -79391,7 +79657,12 @@
         "paper-doi-251825f0de2d",
         "paper-pmid-39253696",
         "paper-pmid-39176227",
-        "paper-pmid-40442807"
+        "paper-pmid-40442807",
+        "person-jiang-tao-shutcm",
+        "person-hu-xiaojuan",
+        "person-tu-liping",
+        "person-cui-ji",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -79589,7 +79860,8 @@
         "paper-pmid-25505903",
         "paper-doi-dd8a818d1f50",
         "paper-doi-767afb231d84",
-        "paper-pmid-42370002"
+        "paper-pmid-42370002",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -79639,7 +79911,8 @@
         "constitution-tap",
         "paper-pmid-34756217",
         "paper-pmid-38867942",
-        "paper-pmid-36169875"
+        "paper-pmid-36169875",
+        "paper-pmid-29790062"
       ]
     },
     {
@@ -79888,7 +80161,8 @@
         "paper-pmid-40568472",
         "paper-pmid-35492602",
         "paper-pmid-36388160",
-        "surv-pmid-38052086"
+        "surv-pmid-38052086",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -80495,7 +80769,7 @@
         "Europe PMC": "https://europepmc.org/article/MED/17281544"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "license_note": "Original catalogue description and bibliographic links. Check publication and data terms separately.",
       "pmid": "17281544",
       "paper_title": "A quantitative system for pulse diagnosis in Traditional Chinese Medicine",
@@ -80512,7 +80786,8 @@
       "related_ids": [
         "tcm-sleep-anfis",
         "paper-pmid-28702077",
-        "paper-doi-5bea08f89e8d"
+        "paper-doi-5bea08f89e8d",
+        "paper-pmid-30622604"
       ]
     },
     {
@@ -80647,7 +80922,8 @@
         "paper-pmid-28113961",
         "paper-pmid-25522334",
         "paper-pmid-35598353",
-        "paper-pmid-33562368"
+        "paper-pmid-33562368",
+        "paper-pmid-29790062"
       ]
     },
     {
@@ -80759,7 +81035,8 @@
         "paper-pmid-24159343",
         "paper-pmid-24868237",
         "paper-tongue-litesam",
-        "paper-pmid-33562368"
+        "paper-pmid-33562368",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -81575,7 +81852,12 @@
         "2026 硕士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
         "博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf",
         "2012 · Evid Based Complement Alternat Med": "https://pubmed.ncbi.nlm.nih.gov/22719781/",
-        "2014 · Comput Math Methods Med": "https://pubmed.ncbi.nlm.nih.gov/24734118/"
+        "2014 · Comput Math Methods Med": "https://pubmed.ncbi.nlm.nih.gov/24734118/",
+        "导师主页": "https://faculty.shutcm.edu.cn/LGP/zh_CN/index.htm",
+        "学生栏目": "https://faculty.shutcm.edu.cn/LGP/zh_CN/xsxx/87990/list/index.htm",
+        "招生栏目": "https://faculty.shutcm.edu.cn/LGP/zh_CN/zsxx/87989/list/index.htm",
+        "校方论文目录": "https://faculty.shutcm.edu.cn/LGP/zh_CN/lwcg/87997/list/index.htm",
+        "校方科研项目": "https://faculty.shutcm.edu.cn/LGP/zh_CN/kyxm/88000/list/index.htm"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -81594,7 +81876,8 @@
         "paper-pmid-25078360",
         "paper-pmid-19134453",
         "inquiry-symptoms-2011",
-        "hist-2010-feature-extraction-and-recog"
+        "hist-2010-feature-extraction-and-recog",
+        "paper-pmid-21954670"
       ]
     },
     {
@@ -110886,7 +111169,9 @@
       "related_ids": [
         "person-namiki-takao",
         "person-nakaguchi-toshiya",
-        "patent-cn104586397a"
+        "patent-cn104586397a",
+        "pat-cn108926327a",
+        "paper-pmid-19435555"
       ]
     },
     {
@@ -112949,7 +113234,7 @@
         "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12749174/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access_checked_at": "2026-12-27",
       "title_zh": "用舌像研究冠心病识别和预测",
       "doi": "10.1038/s41598-025-28417-4",
@@ -112983,7 +113268,8 @@
         "paper-pmid-39246581",
         "paper-pmid-36993786",
         "paper-pmid-39280030",
-        "paper-pmid-32614604"
+        "paper-pmid-32614604",
+        "paper-pmid-42000886"
       ]
     },
     {
@@ -115170,7 +115456,7 @@
         "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3376946/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access_checked_at": "2026-12-27",
       "title_zh": "同一病例有多个证候时如何挑选症状",
       "doi": "10.1155/2012/135387",
@@ -115197,7 +115483,12 @@
         "paper-pmid-24734118",
         "person-liu-guoping",
         "wang2014-cf-syndrome-cprf",
-        "inquiry-chd-mll"
+        "inquiry-chd-mll",
+        "paper-pmid-23737839",
+        "person-wang-yiqin",
+        "person-xu-zhaoxia",
+        "person-guo-rui",
+        "person-qian-peng"
       ]
     },
     {
@@ -116777,7 +117068,12 @@
         "surv-wangl2025",
         "paper-pmid-35646381",
         "paper-pmid-33757181",
-        "paper-pmid-37766551"
+        "paper-pmid-37766551",
+        "paper-pmid-42651617",
+        "person-tu-liping",
+        "person-hu-xiaojuan",
+        "person-xu-jiatuo",
+        "person-zhang-zhifeng-shutcm"
       ]
     },
     {
@@ -117193,7 +117489,13 @@
         "paper-pmid-38617943",
         "paper-pmid-42180691",
         "paper-pmid-37766551",
-        "paper-pmid-40442807"
+        "paper-pmid-40442807",
+        "paper-pmid-38043028",
+        "person-jiang-tao-shutcm",
+        "person-tu-liping",
+        "person-cui-ji",
+        "person-hu-xiaojuan",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -117779,7 +118081,8 @@
         "paper-pmid-39559704",
         "paper-pmid-38617943",
         "paper-pmid-24062789",
-        "paper-pmid-35894147"
+        "paper-pmid-35894147",
+        "paper-pmid-24041039"
       ]
     },
     {
@@ -118713,7 +119016,8 @@
         "paper-pmid-40416075",
         "paper-tongue-bhatnagar-2024",
         "paper-pmid-38459518",
-        "tool-tonguebench-workflow"
+        "tool-tonguebench-workflow",
+        "ds-tongueatlas-4k"
       ]
     },
     {
@@ -121427,11 +121731,13 @@
         "ISO": "https://www.iso.org/standard/77468.html"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access": "catalog-public-fulltext-unverified",
       "license_note": "Public catalogue information and original reading notes. Check the standards body for access to and reuse of the full text.",
       "related_ids": [
-        "expert-gb-t-47335-1-2026"
+        "expert-gb-t-47335-1-2026",
+        "person-wang-yiqin",
+        "expert-iso-tr-20498-5-2019"
       ]
     },
     {
@@ -121451,11 +121757,12 @@
         "ISO": "https://www.iso.org/standard/77470.html"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access": "catalog-public-fulltext-unverified",
       "license_note": "Public catalogue information and original reading notes. Check the standards body for access to and reuse of the full text.",
       "related_ids": [
-        "expert-gb-t-47335-2-2026"
+        "expert-gb-t-47335-2-2026",
+        "person-wang-yiqin"
       ]
     },
     {
@@ -123284,7 +123591,7 @@
       "year": 2025,
       "venue": "Front Physiol",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "16",
       "article_number": "1592593",
       "date": "2025.06.02",
@@ -123295,7 +123602,10 @@
       "related_ids": [
         "paper-pmid-39246581",
         "paper-pmid-37840506",
-        "paper-pmid-39280030"
+        "paper-pmid-39280030",
+        "person-xu-jiatuo",
+        "person-tu-liping",
+        "person-jiang-tao-shutcm"
       ]
     },
     {
@@ -123526,7 +123836,7 @@
       "year": 2026,
       "venue": "Digit Health",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "12",
       "article_number": "20552076261435866",
       "date": "2026.01.01",
@@ -123547,7 +123857,9 @@
         "paper-pmid-38051474",
         "paper-pmid-33952228",
         "paper-pmid-38550262",
-        "paper-pmid-38914599"
+        "paper-pmid-38914599",
+        "person-jiang-tao-shutcm",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -124080,7 +124392,12 @@
         "paper-pmid-40630393",
         "paper-pmid-40854033",
         "surv-pmid-36116517",
-        "paper-pmid-36741196"
+        "paper-pmid-36741196",
+        "person-hu-xiaojuan",
+        "person-tu-liping",
+        "person-cui-ji",
+        "person-jiang-tao-shutcm",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -124936,9 +125253,11 @@
         "Tang, Chunlei"
       ],
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "related_ids": [
-        "paper-pmid-32904258"
+        "paper-pmid-32904258",
+        "ds-ieee-tang-tongue-index",
+        "ds-ieee-tang-tongue-samples"
       ]
     },
     {
@@ -125935,7 +126254,12 @@
         "paper-pmid-38617943",
         "paper-pmid-41054419",
         "paper-pmid-40601462",
-        "paper-pmid-40442807"
+        "paper-pmid-40442807",
+        "person-tu-liping",
+        "person-cui-ji",
+        "person-hu-xiaojuan",
+        "person-jiang-tao-shutcm",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -126027,7 +126351,7 @@
       "year": 2024,
       "venue": "Diabetes Metab Syndr Obes",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "17",
       "pages": "4049-4068",
       "date": "2024.10.29",
@@ -126044,7 +126368,8 @@
         "surv-tian2024",
         "paper-pmid-41054419",
         "surv-pmid-19671406",
-        "paper-pmid-36805220"
+        "paper-pmid-36805220",
+        "paper-pmid-42000886"
       ]
     },
     {
@@ -126471,7 +126796,7 @@
       "year": 2016,
       "venue": "Chin J Integr Med",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "22",
       "issue": "11",
       "pages": "867-871",
@@ -126482,7 +126807,12 @@
       "status": "published",
       "related_ids": [
         "surv-chu2022-ai-cam-scoping",
-        "survey-pmid-30949431"
+        "survey-pmid-30949431",
+        "paper-pmid-35005017",
+        "person-xu-zhaoxia",
+        "person-guo-rui",
+        "person-yan-haixia",
+        "person-wang-yiqin"
       ]
     },
     {
@@ -129030,7 +129360,7 @@
       "year": 2011,
       "venue": "Int J Data Min Bioinform",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "5",
       "issue": "4",
       "pages": "369-382",
@@ -129041,7 +129371,14 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-35384854",
-        "wang2014-cf-syndrome-cprf"
+        "wang2014-cf-syndrome-cprf",
+        "paper-pmid-23737839",
+        "person-wang-yiqin",
+        "person-yan-haixia",
+        "person-guo-rui",
+        "person-li-fufeng",
+        "person-xu-zhaoxia",
+        "person-liu-guoping"
       ]
     },
     {
@@ -135331,7 +135668,7 @@
       "year": 2022,
       "venue": "Comput Methods Programs Biomed",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "219",
       "article_number": "106766",
       "date": "2022.03.26",
@@ -135342,7 +135679,8 @@
       "related_ids": [
         "surv-lukman2007",
         "paper-pmid-28113961",
-        "paper-pmid-36772488"
+        "paper-pmid-36772488",
+        "paper-pmid-40800731"
       ]
     },
     {
@@ -135402,7 +135740,8 @@
         "paper-doi-85c4bbcb17e3",
         "paper-doi-5bea08f89e8d",
         "paper-doi-2d72c9278506",
-        "paper-pmid-43200434"
+        "paper-pmid-43200434",
+        "paper-pmid-38633637"
       ]
     },
     {
@@ -135435,7 +135774,7 @@
       "year": 2022,
       "venue": "Comput Methods Biomech Biomed Engin",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "25",
       "issue": "10",
       "pages": "1111-1124",
@@ -135453,7 +135792,8 @@
         "paper-pmid-30839409",
         "paper-pmid-23384544",
         "paper-pmid-42180691",
-        "paper-doi-2d72c9278506"
+        "paper-doi-2d72c9278506",
+        "paper-pmid-39285363"
       ]
     },
     {
@@ -135579,7 +135919,7 @@
       "year": 2018,
       "venue": "Evid Based Complement Alternat Med",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "2018",
       "article_number": "1976041",
       "date": "2018.05.22",
@@ -135592,7 +135932,12 @@
         "pulse-waveform-htn",
         "lee2015-pulse-htn-pilot",
         "shi2021-tongue-pulse-fatigue",
-        "pulse-dcnn-wrist"
+        "pulse-dcnn-wrist",
+        "paper-pmid-35287309",
+        "person-hu-xiaojuan",
+        "person-xu-jiatuo",
+        "person-tu-liping",
+        "person-cui-ji"
       ]
     },
     {
@@ -135758,7 +136103,7 @@
       "year": 2016,
       "venue": "J Med Syst",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "40",
       "issue": "10",
       "article_number": "215",
@@ -135768,7 +136113,9 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-doi-54ae20da7d98"
+        "paper-doi-54ae20da7d98",
+        "paper-pmid-30622604",
+        "paper-pmid-32419802"
       ]
     },
     {
@@ -135901,7 +136248,7 @@
       "year": 2016,
       "venue": "IEEE J Biomed Health Inform",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "20",
       "issue": "2",
       "pages": "450-459",
@@ -135916,7 +136263,10 @@
         "pulse-gamma-index",
         "surv-zhang2021",
         "paper-pmid-34861617",
-        "paper-doi-25865c2220bb"
+        "paper-doi-25865c2220bb",
+        "paper-pmid-30622604",
+        "paper-pmid-32419802",
+        "paper-pmid-35222674"
       ]
     },
     {
@@ -135994,7 +136344,7 @@
       "year": 2012,
       "venue": "J Tradit Chin Med",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "32",
       "issue": "4",
       "pages": "571-577",
@@ -136002,7 +136352,12 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36961673",
+        "person-guo-rui",
+        "person-wang-yiqin"
+      ]
     },
     {
       "id": "paper-pmid-23366061",
@@ -136083,7 +136438,7 @@
       "year": 2012,
       "venue": "J Altern Complement Med",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "18",
       "issue": "10",
       "pages": "924-931",
@@ -136096,7 +136451,8 @@
         "paper-pmid-25522334",
         "paper-doi-2d72c9278506",
         "paper-doi-15c12b35586d",
-        "paper-doi-25865c2220bb"
+        "paper-doi-25865c2220bb",
+        "paper-pmid-29790062"
       ]
     },
     {
@@ -137027,7 +137383,7 @@
       "year": 2015,
       "venue": "Sensors (Basel)",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "15",
       "issue": "5",
       "pages": "9899-9914",
@@ -137041,7 +137397,9 @@
         "paper-doi-4d264117842d",
         "paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777",
         "pulse-smartphone-impedance",
-        "paper-doi-25865c2220bb"
+        "paper-doi-25865c2220bb",
+        "paper-pmid-30622604",
+        "paper-pmid-32419802"
       ]
     },
     {
@@ -137667,7 +138025,12 @@
         "paper-pmid-39246581",
         "paper-pmid-39559704",
         "paper-pmid-40601462",
-        "paper-pmid-40442807"
+        "paper-pmid-40442807",
+        "person-tu-liping",
+        "person-hu-xiaojuan",
+        "person-cui-ji",
+        "person-jiang-tao-shutcm",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -143555,7 +143918,8 @@
         "paper-tongue-kawanabe-2016",
         "paper-doi-7aad7c71cd3b",
         "ds-kampobench",
-        "tool-meiji-fukushin"
+        "tool-meiji-fukushin",
+        "paper-pmid-36401383"
       ]
     },
     {
@@ -151961,7 +152325,15 @@
         "paper-pmid-31713089",
         "paper-pmid-39176227",
         "paper-pmid-33969117",
-        "paper-pmid-40442807"
+        "paper-pmid-40442807",
+        "paper-pmid-35287309",
+        "paper-pmid-38043028",
+        "person-hu-xiaojuan",
+        "person-cui-ji",
+        "person-jiang-tao-shutcm",
+        "person-tu-liping",
+        "person-xu-jiatuo",
+        "ds-tongue-t2dm-mendeley"
       ]
     },
     {
@@ -152530,7 +152902,8 @@
         "paper-pmid-33952228",
         "paper-pmid-36191350",
         "surv-pmid-36116517",
-        "paper-pmid-33540076"
+        "paper-pmid-33540076",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -155386,7 +155759,12 @@
         "paper-pmid-24868237",
         "paper-pmid-39559704",
         "paper-pmid-38930077",
-        "preprint-tongue-reference-audit"
+        "preprint-tongue-reference-audit",
+        "person-tu-liping",
+        "person-cui-ji",
+        "person-hu-xiaojuan",
+        "person-jiang-tao-shutcm",
+        "person-xu-jiatuo"
       ]
     },
     {
@@ -159425,7 +159803,8 @@
         "paper-pmid-23384544",
         "paper-pmid-25522334",
         "paper-pmid-43200434",
-        "paper-pmid-35178107"
+        "paper-pmid-35178107",
+        "paper-pmid-42651617"
       ]
     },
     {
@@ -167148,7 +167527,8 @@
         "paper-pmid-20840903",
         "paper-pmid-16355442",
         "ds-tongue-color-cls",
-        "paper-pmid-24058014"
+        "paper-pmid-24058014",
+        "paper-pmid-35287309"
       ]
     },
     {
@@ -167241,7 +167621,8 @@
         "paper-pmid-20840903",
         "paper-pmid-16092327",
         "paper-doi-58fa69de747f",
-        "paper-pmid-23737824"
+        "paper-pmid-23737824",
+        "paper-pmid-42000886"
       ]
     },
     {
@@ -169627,7 +170008,9 @@
       "related_ids": [
         "paper-pmid-25974704",
         "paper-pmid-27073401",
-        "pat-kr102462821b1"
+        "pat-kr102462821b1",
+        "paper-pmid-40648839",
+        "paper-doi-f1c23dcc61f2"
       ]
     },
     {
@@ -169673,7 +170056,8 @@
         "paper-pmid-27073401",
         "paper-pmid-25974704",
         "person-kiom-0553",
-        "pat-kr102462821b1"
+        "pat-kr102462821b1",
+        "paper-pmid-40648839"
       ]
     },
     {
@@ -169768,7 +170152,8 @@
         "paper-pmid-25974704",
         "paper-pmid-32477864",
         "paper-pmid-34141577",
-        "paper-pmid-36401383"
+        "paper-pmid-36401383",
+        "paper-pmid-40648839"
       ]
     },
     {
@@ -169816,7 +170201,8 @@
         "paper-pmid-32477864",
         "paper-pmid-34141577",
         "paper-pmid-36401383",
-        "pulse-gamma-index"
+        "pulse-gamma-index",
+        "paper-pmid-40648839"
       ]
     },
     {
@@ -171280,7 +171666,8 @@
       "related_ids": [
         "person-yakubo-shuji",
         "pat-jp6153190b2",
-        "paper-pmid-35571074"
+        "paper-pmid-35571074",
+        "pat-kr102462821b1"
       ]
     },
     {
@@ -171331,7 +171718,9 @@
       "related_ids": [
         "paper-pmid-34141577",
         "patent-jp5605534b2",
-        "paper-pmid-36401383"
+        "paper-pmid-36401383",
+        "pat-jp6341562b2",
+        "pat-kr102593810b1"
       ]
     },
     {
@@ -171521,7 +171910,14 @@
         "paper-pmid-25078360",
         "person-wang-yiqin",
         "person-liu-guoping",
-        "inquiry-symptoms-2011"
+        "inquiry-symptoms-2011",
+        "paper-pmid-23737839",
+        "paper-pmid-40800731",
+        "person-xu-zhaoxia",
+        "person-li-fufeng",
+        "person-yan-haixia",
+        "person-qian-peng",
+        "person-guo-rui"
       ]
     },
     {
@@ -173507,6 +173903,2371 @@
         "paper-pmid-42984981",
         "ds-tcm-vision",
         "tonguedx2"
+      ]
+    },
+    {
+      "id": "person-he-jiancheng",
+      "type": "person",
+      "name": "何建成",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "按资料核对年编目，历史身份见出处",
+      "summary_zh": "校方列为四诊信息化实验室主任，研究如何把舌、面、声音、问诊和脉搏资料用于证候研究，承担中医诊断学课程。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "导师主页": "https://faculty.shutcm.edu.cn/HJC/zh_CN/index.htm",
+        "学院": "https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157322/page.htm",
+        "实验室": "https://zhongyi.shutcm.edu.cn/2023/1218/c7136a157429/page.htm",
+        "学校报道": "https://dwgk.shutcm.edu.cn/2019/0910/c2000a129081/page.htm"
+      },
+      "license_note": "Public academic history. Check dated admissions documents for supervision availability.",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://faculty.shutcm.edu.cn/HJC/zh_CN/index.htm",
+      "supervision_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-shutcm-four-examinations"
+      ]
+    },
+    {
+      "id": "person-zhang-zhifeng-shutcm",
+      "type": "person",
+      "name": "张志枫",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "按资料核对年编目，历史身份见出处",
+      "summary_zh": "研究舌诊、脉诊及其信息化。校方履历列出 1990 年硕士毕业、2000 年博士毕业，随后指导中医诊断学硕士研究生，也参与厦门大学软件学院博士培养。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方履历": "https://tcm2011.shutcm.edu.cn/2017/1102/c420a6379/page.htm"
+      },
+      "license_note": "Public academic history. Check dated admissions documents for supervision availability.",
+      "supervision_level": "masters",
+      "supervision_source": "https://tcm2011.shutcm.edu.cn/2017/1102/c420a6379/page.htm",
+      "supervision_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-32419802",
+        "paper-pmid-29790062",
+        "paper-pmid-30622604",
+        "paper-pmid-19435555",
+        "paper-pmid-28050555",
+        "person-wang-dazeng",
+        "person-yan-shiyun",
+        "pat-cn201814563u",
+        "pat-cn201814562u"
+      ]
+    },
+    {
+      "id": "person-yan-shiyun",
+      "type": "person",
+      "name": "严世芸",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "按资料核对年编目，历史身份见出处",
+      "summary_zh": "研究中医学术发展史、各家学说、教育与标准化。张志枫的履历明确记录了严世芸对脉诊学术史博士研究的指导。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方介绍": "https://www.shutcm.edu.cn/2022/1216/c6602a149953/page.htm",
+        "学生履历": "https://tcm2011.shutcm.edu.cn/2017/1102/c420a6379/page.htm",
+        "学校年鉴": "https://zynj.shutcm.edu.cn/2023/0504/c4347a152804/page.htm"
+      },
+      "license_note": "Public academic history. Check dated admissions documents for supervision availability.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-zhang-zhifeng-shutcm"
+      ]
+    },
+    {
+      "id": "person-wang-dazeng",
+      "type": "person",
+      "name": "王大增",
+      "orgs": [
+        "龙华医院妇科学术传承"
+      ],
+      "section": "医院",
+      "year": 2026,
+      "year_basis": "按资料核对年编目，历史身份见出处",
+      "summary_zh": "龙华医院妇科列出王大增工作室。张志枫的校方履历将王大增列为其中西医结合妇科硕士阶段导师。",
+      "tags": [
+        "researcher",
+        "hospital"
+      ],
+      "links": {
+        "学生履历": "https://tcm2011.shutcm.edu.cn/2017/1102/c420a6379/page.htm",
+        "医院科室": "https://www.longhua.net/info/1050/61671.htm"
+      },
+      "license_note": "Public academic history. Check dated admissions documents for supervision availability.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-zhang-zhifeng-shutcm"
+      ]
+    },
+    {
+      "id": "paper-pmid-38043028",
+      "type": "resource",
+      "name": "Study on the difference and regularity of tongue images in 309 patients with different pathological stages of non-small cell lung cancer",
+      "title_zh": "肺癌不同病理分期的舌照有哪些差异",
+      "summary_zh": "研究比较 309 名非小细胞肺癌患者和 206 名对照者的舌象参数，进一步按病理分期观察差异。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3233/thc-230372",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38043028/",
+        "Europe PMC": "https://europepmc.org/article/MED/38043028",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11091635/"
+      },
+      "doi": "10.3233/thc-230372",
+      "pmid": "38043028",
+      "paper_title": "Study on the difference and regularity of tongue images in 309 patients with different pathological stages of non-small cell lung cancer",
+      "authors": [
+        "Ling-Zhi Zeng",
+        "Ji Cui",
+        "Tao Jiang",
+        "Li-Ping Tu",
+        "Hai-Dan Liu",
+        "Ya-Bin Gong",
+        "Ling Xu",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Ling-Zhi Zeng",
+      "year": 2024,
+      "venue": "Technol Health Care",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "32",
+      "issue": "3",
+      "pages": "1403-1420",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-33540076",
+        "paper-pmid-34242868",
+        "person-cui-ji",
+        "person-jiang-tao-shutcm",
+        "person-tu-liping",
+        "person-xu-jiatuo",
+        "thesis-jiang-tao-tongue"
+      ]
+    },
+    {
+      "id": "paper-pmid-40800731",
+      "type": "resource",
+      "name": "Fusing wrist pulse and ECG data for enhanced identification of coronary heart disease and its complications",
+      "title_zh": "腕部脉搏和心电信号一起用，怎样验证效果",
+      "summary_zh": "研究同步采集腕部压力脉搏波和心电信号。748 人中，463 人用于建模，285 人用于外部验证。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphys.2025.1628309",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40800731/",
+        "Europe PMC": "https://europepmc.org/article/MED/40800731",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12339523/"
+      },
+      "doi": "10.3389/fphys.2025.1628309",
+      "pmid": "40800731",
+      "paper_title": "Fusing wrist pulse and ECG data for enhanced identification of coronary heart disease and its complications",
+      "authors": [
+        "Lei-Xin Hong",
+        "Wen-Jie Wu",
+        "Xia Chen",
+        "Dan-Qun Xiong",
+        "Ye-Qing Zhang",
+        "Xiang-Dong Xu",
+        "Jian-Jun Yan",
+        "Rui Guo"
+      ],
+      "first_author": "Lei-Xin Hong",
+      "year": 2025,
+      "venue": "Front Physiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "16",
+      "article_number": "1628309",
+      "date": "2025.07.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35005017",
+        "paper-pmid-38633637",
+        "paper-pmid-35395592",
+        "paper-pmid-36961673",
+        "paper-pmid-19134453",
+        "paper-pmid-39285363",
+        "person-guo-rui"
+      ]
+    },
+    {
+      "id": "paper-pmid-38544476",
+      "type": "resource",
+      "name": "Objective Evaluation of Pulse Width Using an Array Pulse Diagram",
+      "title_zh": "如何从多通道脉图测量脉宽",
+      "summary_zh": "研究用阵列中不同位置的波幅估算脉宽，并比较血压正常组和高血压组。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1177/2515690x241241859",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38544476/",
+        "Europe PMC": "https://europepmc.org/article/MED/38544476",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11119526/"
+      },
+      "doi": "10.1177/2515690x241241859",
+      "pmid": "38544476",
+      "paper_title": "Objective Evaluation of Pulse Width Using an Array Pulse Diagram",
+      "authors": [
+        "Zi-Juan Bi",
+        "Ji Cui",
+        "Xing-Hua Yao",
+        "Xiao-Juan Hu",
+        "Si-Han Wang",
+        "Meng-Chen Liang",
+        "Zhi-Hui Zhou",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Zi-Juan Bi",
+      "year": 2024,
+      "venue": "J Evid Based Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "article_number": "2515690X241241859",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35222674",
+        "person-cui-ji",
+        "person-hu-xiaojuan",
+        "person-xu-jiatuo",
+        "pat-cn102551696a",
+        "paper-pmid-29790062"
+      ]
+    },
+    {
+      "id": "paper-pmid-35287309",
+      "type": "resource",
+      "name": "A Study of Logistic Regression for Fatigue Classification Based on Data of Tongue and Pulse",
+      "title_zh": "用舌象和脉象特征区分不同类型的疲劳",
+      "summary_zh": "研究用逻辑回归比较健康对照、亚健康疲劳与疾病疲劳。后两组各有 252 人和 1,160 人。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/2454678",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35287309/",
+        "Europe PMC": "https://europepmc.org/article/MED/35287309",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8917949/"
+      },
+      "doi": "10.1155/2022/2454678",
+      "pmid": "35287309",
+      "paper_title": "A Study of Logistic Regression for Fatigue Classification Based on Data of Tongue and Pulse",
+      "authors": [
+        "Yu Lin Shi",
+        "Tao Jiang",
+        "Xiao Juan Hu",
+        "Ji Cui",
+        "Long Tao Cui",
+        "Li Ping Tu",
+        "Xing Hua Yao",
+        "Jing Bin Huang",
+        "Jia Tuo Xu"
+      ],
+      "first_author": "Yu Lin Shi",
+      "year": 2022,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2022",
+      "article_number": "2454678",
+      "date": "2022.03.05",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-33540076",
+        "paper-pmid-29951104",
+        "paper-pmid-29307471",
+        "paper-pmid-22732024",
+        "paper-pmid-23737824",
+        "paper-pmid-30622604",
+        "person-jiang-tao-shutcm",
+        "person-hu-xiaojuan",
+        "person-cui-ji",
+        "person-tu-liping",
+        "person-xu-jiatuo",
+        "paper-pmid-42000886",
+        "paper-pmid-23737839"
+      ]
+    },
+    {
+      "id": "paper-pmid-39285363",
+      "type": "resource",
+      "name": "Classification of coronary artery disease using radial artery pulse wave analysis via machine learning",
+      "title_zh": "从桡动脉波形区分三类受试者",
+      "summary_zh": "608 人分为健康、高血压和冠心病三组。研究从桡动脉脉搏波提取特征并训练分类模型。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12911-024-02666-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39285363/",
+        "Europe PMC": "https://europepmc.org/article/MED/39285363",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11403788/",
+        "早期预印本线索": "https://doi.org/10.21203/rs.3.rs-4672991/v1"
+      },
+      "doi": "10.1186/s12911-024-02666-1",
+      "pmid": "39285363",
+      "paper_title": "Classification of coronary artery disease using radial artery pulse wave analysis via machine learning",
+      "authors": [
+        "Yi Lyu",
+        "Hai-Mei Wu",
+        "Hai-Xia Yan",
+        "Rui Guo",
+        "Yu-Jie Xiong",
+        "Rui Chen",
+        "Wen-Yue Huang",
+        "Jing Hong",
+        "Rong Lyu",
+        "Yi-Qin Wang",
+        "Jin Xu"
+      ],
+      "first_author": "Yi Lyu",
+      "year": 2024,
+      "venue": "BMC Med Inform Decis Mak",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "24",
+      "issue": "1",
+      "article_number": "256",
+      "date": "2024.09.16",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37343374",
+        "paper-pmid-35062849",
+        "paper-pmid-36961673",
+        "paper-pmid-35005017",
+        "paper-pmid-40800731",
+        "paper-pmid-40866986",
+        "person-yan-haixia",
+        "person-guo-rui",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-38633637",
+      "type": "resource",
+      "name": "An innovative approach for assessing coronary artery lesions: Fusion of wrist pulse and photoplethysmography using a multi-sensor pulse diagnostic device",
+      "title_zh": "用腕部信号估计冠脉病变程度",
+      "summary_zh": "作者在接受冠脉造影的人群中提取信号特征，用随机森林比较不同输入组合。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.heliyon.2024.e28652",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38633637/",
+        "Europe PMC": "https://europepmc.org/article/MED/38633637",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11021889/"
+      },
+      "doi": "10.1016/j.heliyon.2024.e28652",
+      "pmid": "38633637",
+      "paper_title": "An innovative approach for assessing coronary artery lesions: Fusion of wrist pulse and photoplethysmography using a multi-sensor pulse diagnostic device",
+      "authors": [
+        "M A Xiaotian",
+        "Rui Guo",
+        "Chunke Zhang",
+        "Jianjun Yan",
+        "Guangyao Zhu",
+        "Wenjie Wu",
+        "Haixia Yan",
+        "Leixin Hong"
+      ],
+      "first_author": "M A Xiaotian",
+      "year": 2024,
+      "venue": "Heliyon",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "10",
+      "issue": "7",
+      "article_number": "e28652",
+      "date": "2024.03.27",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-pmid-35203039",
+        "paper-pmid-40800731",
+        "person-guo-rui",
+        "person-yan-haixia"
+      ]
+    },
+    {
+      "id": "paper-pmid-35433494",
+      "type": "resource",
+      "name": "Relationships Between Diurnal Changes of Tongue Coating Microbiota and Intestinal Microbiota",
+      "title_zh": "一天中舌苔微生物怎样变化",
+      "summary_zh": "39 名健康大学生参加研究。作者比较不同时间的舌苔微生物，并分析其与肠道微生物的关联。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fcimb.2022.813790",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35433494/",
+        "Europe PMC": "https://europepmc.org/article/MED/35433494",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008461/"
+      },
+      "doi": "10.3389/fcimb.2022.813790",
+      "pmid": "35433494",
+      "paper_title": "Relationships Between Diurnal Changes of Tongue Coating Microbiota and Intestinal Microbiota",
+      "authors": [
+        "Xiao-Jing Guo",
+        "Tao Jiang",
+        "Xu-Xiang Ma",
+        "Xiao-Juan Hu",
+        "Jing-Bin Huang",
+        "Long-Tao Cui",
+        "Ji Cui",
+        "Xing-Hua Yao",
+        "Yu-Lin Shi",
+        "Jun Li",
+        "Zhi-Ling Guo",
+        "Jin-di Lou",
+        "Meng-Chen Liang",
+        "Hong-Yuan Fu",
+        "Pei Yuan",
+        "Jia-Yi Liu",
+        "Li-Ping Tu",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Xiao-Jing Guo",
+      "year": 2022,
+      "venue": "Front Cell Infect Microbiol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "12",
+      "article_number": "813790",
+      "date": "2022.03.31",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-jiang-tao-shutcm",
+        "person-hu-xiaojuan",
+        "person-cui-ji",
+        "person-tu-liping",
+        "person-xu-jiatuo"
+      ]
+    },
+    {
+      "id": "paper-pmid-35547654",
+      "type": "resource",
+      "name": "Characteristics of Pulse Parameters in Patients with Polycystic Ovary Syndrome Varied at Different Body Mass Index Levels",
+      "title_zh": "按体重指数比较多囊卵巢综合征患者脉图",
+      "summary_zh": "作者把 152 名多囊卵巢综合征患者按体重指数分组，比较脉图参数。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/7220011",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35547654/",
+        "Europe PMC": "https://europepmc.org/article/MED/35547654",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9085316/"
+      },
+      "doi": "10.1155/2022/7220011",
+      "pmid": "35547654",
+      "paper_title": "Characteristics of Pulse Parameters in Patients with Polycystic Ovary Syndrome Varied at Different Body Mass Index Levels",
+      "authors": [
+        "Xiao Feng",
+        "Lu Feng",
+        "Hui Gao",
+        "Qing-Sheng Wang",
+        "Yu-Mo Xia",
+        "Zhao-Xia Xu",
+        "Yi-Qin Wang"
+      ],
+      "first_author": "Xiao Feng",
+      "year": 2022,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2022",
+      "article_number": "7220011",
+      "date": "2022.05.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-xu-zhaoxia",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-35222674",
+      "type": "resource",
+      "name": "Assessment Parameters for Arrayed Pulse Wave Analysis and Application in Hypertensive Disorders",
+      "title_zh": "阵列脉搏波的评价指标如何定义",
+      "summary_zh": "研究把多个位置测得的脉搏波整理成可比较的参数，再观察这些参数在不同血压组中的表现。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/6652028",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35222674/",
+        "Europe PMC": "https://europepmc.org/article/MED/35222674",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872656/"
+      },
+      "doi": "10.1155/2022/6652028",
+      "pmid": "35222674",
+      "paper_title": "Assessment Parameters for Arrayed Pulse Wave Analysis and Application in Hypertensive Disorders",
+      "authors": [
+        "Zi-Juan Bi",
+        "Xing-Hua Yao",
+        "Xiao-Juan Hu",
+        "Pei Yuan",
+        "Xiao-Jing Guo",
+        "Zhi-Ling Guo",
+        "Si-Han Wang",
+        "Jun Li",
+        "Yu-Lin Shi",
+        "Jia-Cai Li",
+        "Ji Cui",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Zi-Juan Bi",
+      "year": 2022,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2022",
+      "article_number": "6652028",
+      "date": "2022.02.17",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-30622604",
+        "paper-pmid-25608317",
+        "paper-pmid-29790062",
+        "paper-pmid-38544476",
+        "person-hu-xiaojuan",
+        "person-cui-ji",
+        "person-xu-jiatuo"
+      ]
+    },
+    {
+      "id": "paper-pmid-36961673",
+      "type": "resource",
+      "name": "A novel method for assessing cardiac function in patients with coronary heart disease based on wrist pulse analysis",
+      "title_zh": "用腕部脉搏波研究冠心病患者的心功能分组",
+      "summary_zh": "研究按脑钠肽水平对 419 名冠心病患者分组，分析腕部脉搏波与分组之间的关系。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11845-023-03341-6",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36961673/",
+        "Europe PMC": "https://europepmc.org/article/MED/36961673",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10692030/"
+      },
+      "doi": "10.1007/s11845-023-03341-6",
+      "pmid": "36961673",
+      "paper_title": "A novel method for assessing cardiac function in patients with coronary heart disease based on wrist pulse analysis",
+      "authors": [
+        "Wen-Jie Wu",
+        "Rui Chen",
+        "Rui Guo",
+        "Jian-Jun Yan",
+        "Chun-Ke Zhang",
+        "Yi-Qin Wang",
+        "Hai-Xia Yan",
+        "Ye-Qing Zhang"
+      ],
+      "first_author": "Wen-Jie Wu",
+      "year": 2023,
+      "venue": "Ir J Med Sci",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "192",
+      "issue": "6",
+      "pages": "2697-2706",
+      "date": "2023.03.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-23427391",
+        "paper-pmid-25935143",
+        "paper-pmid-32419802",
+        "paper-pmid-39285363",
+        "paper-pmid-40800731",
+        "paper-pmid-40866986",
+        "person-guo-rui",
+        "person-wang-yiqin",
+        "person-yan-haixia"
+      ]
+    },
+    {
+      "id": "paper-pmid-37343374",
+      "type": "resource",
+      "name": "Uncertainty quantification of microcirculatory characteristic parameters for recognition of cardiovascular diseases",
+      "title_zh": "脉搏波研究如何表达参数的不确定性",
+      "summary_zh": "研究分析微循环相关参数的估计误差，讨论这些参数用于心血管疾病识别时的不确定性。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.cmpb.2023.107674",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37343374/",
+        "Europe PMC": "https://europepmc.org/article/MED/37343374"
+      },
+      "doi": "10.1016/j.cmpb.2023.107674",
+      "pmid": "37343374",
+      "paper_title": "Uncertainty quantification of microcirculatory characteristic parameters for recognition of cardiovascular diseases",
+      "authors": [
+        "Jianjun Yan",
+        "Shiyu Cai",
+        "Xianglei Cai",
+        "Guangyao Zhu",
+        "Wei Zhou",
+        "Rui Guo",
+        "Haixia Yan",
+        "Yiqin Wang"
+      ],
+      "first_author": "Jianjun Yan",
+      "year": 2023,
+      "venue": "Comput Methods Programs Biomed",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "240",
+      "article_number": "107674",
+      "date": "2023.06.09",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-39285363",
+        "person-guo-rui",
+        "person-yan-haixia",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-36046449",
+      "type": "resource",
+      "name": "Automated Segmentation of the Systolic and Diastolic Phases in Wrist Pulse Signal Using Long Short-Term Memory Network",
+      "title_zh": "怎样从腕部脉搏信号切分收缩期和舒张期",
+      "summary_zh": "作者用长短期记忆网络定位脉搏周期内的分界点，评估自动分段的表现。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2022/2766321",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36046449/",
+        "Europe PMC": "https://europepmc.org/article/MED/36046449",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9420585/"
+      },
+      "doi": "10.1155/2022/2766321",
+      "pmid": "36046449",
+      "paper_title": "Automated Segmentation of the Systolic and Diastolic Phases in Wrist Pulse Signal Using Long Short-Term Memory Network",
+      "authors": [
+        "Lin Huang",
+        "Jianjun Yan",
+        "Shiyu Cai",
+        "Rui Guo",
+        "Haixia Yan",
+        "Yiqin Wang"
+      ],
+      "first_author": "Lin Huang",
+      "year": 2022,
+      "venue": "Biomed Res Int",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2022",
+      "article_number": "2766321",
+      "date": "2022.08.21",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-guo-rui",
+        "person-yan-haixia",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-32419802",
+      "type": "resource",
+      "name": "Radial Pulse Wave Signals Combined with Ba-PWV for the Risk Prediction of Hypertension and the Monitoring of Its Accompanying Metabolic Risk Factors",
+      "title_zh": "桡动脉脉搏波为血压风险研究增加了什么",
+      "summary_zh": "研究纳入 523 人，考察桡动脉信号、肱踝脉搏波传导速度和血压风险的关联。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2020/3926851",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32419802/",
+        "Europe PMC": "https://europepmc.org/article/MED/32419802",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7210560/"
+      },
+      "doi": "10.1155/2020/3926851",
+      "pmid": "32419802",
+      "paper_title": "Radial Pulse Wave Signals Combined with Ba-PWV for the Risk Prediction of Hypertension and the Monitoring of Its Accompanying Metabolic Risk Factors",
+      "authors": [
+        "Zhen Qi",
+        "Zhi-Yue Zhao",
+        "Jia-Tuo Xu",
+        "Li-Ping Zhu",
+        "Yu Zhang",
+        "Yi-Min Bao",
+        "Zhi-Feng Zhang"
+      ],
+      "first_author": "Zhen Qi",
+      "year": 2020,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2020",
+      "article_number": "3926851",
+      "date": "2020.04.29",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-22732024",
+        "paper-pmid-25608317",
+        "paper-pmid-25923936",
+        "paper-pmid-30622604",
+        "paper-pmid-27562483",
+        "paper-pmid-35005017",
+        "paper-pmid-36961673",
+        "person-xu-jiatuo",
+        "person-zhang-zhifeng-shutcm"
+      ]
+    },
+    {
+      "id": "paper-pmid-35005017",
+      "type": "resource",
+      "name": "Identifying Coronary Artery Lesions by Feature Analysis of Radial Pulse Wave: A Case-Control Study",
+      "title_zh": "如何用桡动脉脉搏波特征研究冠脉病变",
+      "summary_zh": "病例对照研究纳入 529 名疑似冠心病患者，用造影结果核对波形特征与冠脉病变的关系。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2021/5047501",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35005017/",
+        "Europe PMC": "https://europepmc.org/article/MED/35005017",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8739924/"
+      },
+      "doi": "10.1155/2021/5047501",
+      "pmid": "35005017",
+      "paper_title": "Identifying Coronary Artery Lesions by Feature Analysis of Radial Pulse Wave: A Case-Control Study",
+      "authors": [
+        "Chun-Ke Zhang",
+        "Lu Liu",
+        "Wen-Jie Wu",
+        "Yi-Qin Wang",
+        "Hai-Xia Yan",
+        "Rui Guo",
+        "Jian-Jun Yan"
+      ],
+      "first_author": "Chun-Ke Zhang",
+      "year": 2021,
+      "venue": "Biomed Res Int",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2021",
+      "article_number": "5047501",
+      "date": "2021.12.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-22088589",
+        "paper-pmid-27783322",
+        "paper-pmid-32419802",
+        "paper-pmid-39285363",
+        "paper-pmid-40800731",
+        "person-wang-yiqin",
+        "person-yan-haixia",
+        "person-guo-rui"
+      ]
+    },
+    {
+      "id": "paper-pmid-29790062",
+      "type": "resource",
+      "name": "Analysis of Pulse Signals Based on Array Pulse Volume",
+      "title_zh": "105 名志愿者的左手关脉阵列测量",
+      "summary_zh": "研究在左腕关部用阵列记录脉搏，比较 105 名志愿者在不同传感位置的信号。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11655-018-2776-y",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29790062/",
+        "Europe PMC": "https://europepmc.org/article/MED/29790062"
+      },
+      "doi": "10.1007/s11655-018-2776-y",
+      "pmid": "29790062",
+      "paper_title": "Analysis of Pulse Signals Based on Array Pulse Volume",
+      "authors": [
+        "Ji Cui",
+        "Li-Ping Tu",
+        "Jian-Feng Zhang",
+        "Shao-Liang Zhang",
+        "Zhi-Feng Zhang",
+        "Jia-Tuo Xu"
+      ],
+      "first_author": "Ji Cui",
+      "year": 2019,
+      "venue": "Chin J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "25",
+      "issue": "2",
+      "pages": "103-107",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-23057481",
+        "paper-pmid-23384544",
+        "paper-pmid-28137520",
+        "paper-pmid-35222674",
+        "person-cui-ji",
+        "person-tu-liping",
+        "person-zhang-zhifeng-shutcm",
+        "person-xu-jiatuo",
+        "paper-pmid-38544476"
+      ]
+    },
+    {
+      "id": "paper-pmid-30622604",
+      "type": "resource",
+      "name": "The Association of Radial Artery Pulse Wave Variables with the Pulse Wave Velocity and Echocardiographic Parameters in Hypertension",
+      "title_zh": "脉图变量与超声心动图如何对读",
+      "summary_zh": "作者对照左腕关部脉图、脉搏波传导速度和超声心动图参数，分别观察健康与高血压相关分组。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2018/5291759",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30622604/",
+        "Europe PMC": "https://europepmc.org/article/MED/30622604",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6304622/"
+      },
+      "doi": "10.1155/2018/5291759",
+      "pmid": "30622604",
+      "paper_title": "The Association of Radial Artery Pulse Wave Variables with the Pulse Wave Velocity and Echocardiographic Parameters in Hypertension",
+      "authors": [
+        "Li-Jie Qiao",
+        "Zhen Qi",
+        "Li-Ping Tu",
+        "Yu-Hang Zhang",
+        "Li-Ping Zhu",
+        "Jia-Tuo Xu",
+        "Zhi-Feng Zhang"
+      ],
+      "first_author": "Li-Jie Qiao",
+      "year": 2018,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2018",
+      "article_number": "5291759",
+      "date": "2018.12.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-25608317",
+        "paper-pmid-17281544",
+        "paper-pmid-27562483",
+        "paper-pmid-22732024",
+        "paper-pmid-25923936",
+        "paper-pmid-32419802",
+        "paper-pmid-35222674",
+        "paper-pmid-35287309",
+        "person-tu-liping",
+        "person-xu-jiatuo",
+        "person-zhang-zhifeng-shutcm"
+      ]
+    },
+    {
+      "id": "paper-pmid-23737839",
+      "type": "resource",
+      "name": "Research on zheng classification fusing pulse parameters in coronary heart disease",
+      "title_zh": "把问诊资料与脉搏波特征合并做证候分类",
+      "summary_zh": "研究收集 334 名冠心病患者和 117 名正常对照者的脉搏记录，对比问诊信息与非线性脉搏特征的不同组合。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2013/602672",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23737839/",
+        "Europe PMC": "https://europepmc.org/article/MED/23737839",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3657409/"
+      },
+      "doi": "10.1155/2013/602672",
+      "pmid": "23737839",
+      "paper_title": "Research on zheng classification fusing pulse parameters in coronary heart disease",
+      "authors": [
+        "Rui Guo",
+        "Yi-Qin Wang",
+        "Jin Xu",
+        "Hai-Xia Yan",
+        "Jian-Jun Yan",
+        "Fu-Feng Li",
+        "Zhao-Xia Xu",
+        "Wen-Jie Xu"
+      ],
+      "first_author": "Rui Guo",
+      "year": 2013,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2013",
+      "article_number": "602672",
+      "date": "2013.04.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-22719781",
+        "paper-pmid-21954670",
+        "paper-pmid-19134453",
+        "person-guo-rui",
+        "person-wang-yiqin",
+        "person-yan-haixia",
+        "person-li-fufeng",
+        "person-xu-zhaoxia",
+        "paper-pmid-35287309"
+      ]
+    },
+    {
+      "id": "paper-pmid-23073193",
+      "type": "resource",
+      "name": "[Analysis on pulse diagram characteristics of subjects with subhealth state]",
+      "title_zh": "健康量表分组与脉图参数的对应关系",
+      "summary_zh": "研究招募 1,275 名未确诊疾病的受试者，用量表评估健康状态并比较脉图。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3736/jcim20121006",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23073193/",
+        "Europe PMC": "https://europepmc.org/article/MED/23073193"
+      },
+      "doi": "10.3736/jcim20121006",
+      "pmid": "23073193",
+      "paper_title": "[Analysis on pulse diagram characteristics of subjects with subhealth state]",
+      "authors": [
+        "Gui-xiang Chu",
+        "Qing-guang Chen",
+        "Jia-tuo Xu",
+        "Bo Yu",
+        "Min Zhang",
+        "Long-tao Cui",
+        "Hong-jin Wu",
+        "Zhao-fu Fei"
+      ],
+      "first_author": "Gui-xiang Chu",
+      "year": 2012,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "10",
+      "issue": "10",
+      "pages": "1099-1105",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-xu-jiatuo"
+      ]
+    },
+    {
+      "id": "paper-pmid-19435555",
+      "type": "resource",
+      "name": "[Analysis of tongue color under natural daylight based on chromatic aberration correction]",
+      "title_zh": "自然光下拍舌照如何校色",
+      "summary_zh": "研究用数码相机在室内自然光下采集 413 例舌照，比较颜色校正前后的差异。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3736/jcim20090505",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19435555/",
+        "Europe PMC": "https://europepmc.org/article/MED/19435555"
+      },
+      "doi": "10.3736/jcim20090505",
+      "pmid": "19435555",
+      "paper_title": "[Analysis of tongue color under natural daylight based on chromatic aberration correction]",
+      "authors": [
+        "Jia-tuo Xu",
+        "Zhi-feng Zhang",
+        "Zhu-juan Yan",
+        "Li-ping Tu",
+        "Lu-ming Lu",
+        "Mei-yu Shi",
+        "Feng-lan Zhu"
+      ],
+      "first_author": "Jia-tuo Xu",
+      "year": 2009,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "7",
+      "issue": "5",
+      "pages": "422-427",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-xu-jiatuo",
+        "person-zhang-zhifeng-shutcm",
+        "person-tu-liping",
+        "expert-iso-ts-20498-3-2020",
+        "patent-jp5454791b2"
+      ]
+    },
+    {
+      "id": "paper-pmid-19852301",
+      "type": "resource",
+      "name": "[Study on the objectivity of traditional Chinese medicinal tongue inspection]",
+      "title_zh": "舌象采集与特征分析怎样衔接",
+      "summary_zh": "文章讨论舌象观察中采集、图像分辨和特征分析各环节怎样影响客观记录。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19852301/",
+        "Europe PMC": "https://europepmc.org/article/MED/19852301"
+      },
+      "pmid": "19852301",
+      "paper_title": "[Study on the objectivity of traditional Chinese medicinal tongue inspection]",
+      "authors": [
+        "Rui Guo",
+        "Yi-Qin Wang",
+        "Jian-Jun Yan"
+      ],
+      "first_author": "Rui Guo",
+      "year": 2009,
+      "venue": "Zhongguo Zhong Xi Yi Jie He Za Zhi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "7",
+      "pages": "642-645",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-guo-rui",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-22088589",
+      "type": "resource",
+      "name": "[Study of traditional Chinese medicine pulse signals in patients with coronary heart disease based on recurrence quantification analysis]",
+      "title_zh": "用递归量化分析比较冠心病脉搏信号",
+      "summary_zh": "作者用脉象采集仪记录信号，再以递归量化分析提取非线性指标并比较不同组。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3736/jcim20111111",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22088589/",
+        "Europe PMC": "https://europepmc.org/article/MED/22088589"
+      },
+      "doi": "10.3736/jcim20111111",
+      "pmid": "22088589",
+      "paper_title": "[Study of traditional Chinese medicine pulse signals in patients with coronary heart disease based on recurrence quantification analysis]",
+      "authors": [
+        "Rui Guo",
+        "Yi-qin Wang",
+        "Jian-jun Yan",
+        "Han-xia Yan",
+        "Yu-ci Yang"
+      ],
+      "first_author": "Rui Guo",
+      "year": 2011,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "9",
+      "issue": "11",
+      "pages": "1226-1233",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-25935143",
+        "paper-pmid-35005017",
+        "person-guo-rui",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-42651617",
+      "type": "resource",
+      "name": "From Traditional Inspection to Quantitative Imaging: Tongue and Facial Color Features for Automated Machine Learning-Driven Depression and Schizophrenia Classification",
+      "title_zh": "面部和舌面颜色如何用于分组研究",
+      "summary_zh": "研究分析 749 名参与者的面部和舌面图像，包括 84 名对照者、246 名抑郁症患者和 419 名精神分裂症患者。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/bs16081442",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42651617/",
+        "Europe PMC": "https://europepmc.org/article/MED/42651617",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510007/"
+      },
+      "doi": "10.3390/bs16081442",
+      "pmid": "42651617",
+      "paper_title": "From Traditional Inspection to Quantitative Imaging: Tongue and Facial Color Features for Automated Machine Learning-Driven Depression and Schizophrenia Classification",
+      "authors": [
+        "Limin Gao",
+        "Mengmeng Zhang",
+        "Yuanhao Li",
+        "Lijuan Wang",
+        "Peng Qian",
+        "Jie Tong",
+        "Haojie Fu",
+        "Xirong Sun",
+        "Fufeng Li"
+      ],
+      "first_author": "Limin Gao",
+      "year": 2026,
+      "venue": "Behav Sci (Basel)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "16",
+      "issue": "8",
+      "article_number": "1442",
+      "date": "2026.08.20",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "survey-pmid-28664042",
+        "paper-pmid-28050555",
+        "paper-pmid-39176227",
+        "survey-pmid-30949431",
+        "paper-pmid-22924055",
+        "survey-pmid-37724302",
+        "paper-pmid-33562368",
+        "surv-pmid-37559828",
+        "paper-pmid-36993786",
+        "person-qian-peng",
+        "person-li-fufeng"
+      ]
+    },
+    {
+      "id": "paper-pmid-40866986",
+      "type": "resource",
+      "name": "A heart failure classification model from radial artery pulse wave using LSTM neural networks",
+      "title_zh": "用桡动脉脉搏波区分心衰和其他人群",
+      "summary_zh": "462 人按健康、冠心病和心衰分组。研究用桡动脉波形建立分类模型，并进行十折交叉验证。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12911-025-03167-5",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40866986/",
+        "Europe PMC": "https://europepmc.org/article/MED/40866986",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382015/",
+        "早期预印本线索": "https://doi.org/10.21203/rs.3.rs-5442852/v1"
+      },
+      "doi": "10.1186/s12911-025-03167-5",
+      "pmid": "40866986",
+      "paper_title": "A heart failure classification model from radial artery pulse wave using LSTM neural networks",
+      "authors": [
+        "Yi Lyu",
+        "Wen-Yue Huang",
+        "Hai-Mei Wu",
+        "Jing Hong",
+        "Yi-Qin Wang",
+        "Hai-Xia Yan",
+        "Jin Xu"
+      ],
+      "first_author": "Yi Lyu",
+      "year": 2025,
+      "venue": "BMC Med Inform Decis Mak",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "25",
+      "issue": "1",
+      "article_number": "318",
+      "date": "2025.08.27",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36961673",
+        "paper-pmid-39285363",
+        "person-wang-yiqin",
+        "person-yan-haixia"
+      ]
+    },
+    {
+      "id": "paper-pmid-25935143",
+      "type": "resource",
+      "name": "Pulse signal analysis of patients with coronary heart diseases using Hilbert-Huang transformation and time-domain method",
+      "title_zh": "四个协作单位怎样采集和比较冠心病脉搏信号",
+      "summary_zh": "研究在四个协作单位纳入 407 名患者，比较冠心病与非冠心病患者以及健康成人的脉搏时域特征。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s11655-015-2173-7",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25935143/",
+        "Europe PMC": "https://europepmc.org/article/MED/25935143"
+      },
+      "doi": "10.1007/s11655-015-2173-7",
+      "pmid": "25935143",
+      "paper_title": "Pulse signal analysis of patients with coronary heart diseases using Hilbert-Huang transformation and time-domain method",
+      "authors": [
+        "Fu-feng Li",
+        "Ren Sun",
+        "Song Xue",
+        "Peng Qian",
+        "Hai-xia Yan",
+        "Wei-fei Zhang",
+        "Zhu-mei Sun",
+        "Hong-kai Zhang",
+        "Yi-qin Wang"
+      ],
+      "first_author": "Fu-feng Li",
+      "year": 2015,
+      "venue": "Chin J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "21",
+      "issue": "5",
+      "pages": "355-360",
+      "date": "2015.05.03",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-22088589",
+        "paper-pmid-36961673",
+        "person-li-fufeng",
+        "person-qian-peng",
+        "person-yan-haixia",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-22805082",
+      "type": "resource",
+      "name": "[Metabolite changes in the greasy tongue coating of patients with chronic gastritis]",
+      "title_zh": "慢性胃炎研究中的腻苔分组和代谢物",
+      "summary_zh": "作者比较 40 名腻苔患者、30 名非腻苔患者和 20 名健康对照的舌苔样本。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3736/jcim20120706",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22805082/",
+        "Europe PMC": "https://europepmc.org/article/MED/22805082"
+      },
+      "doi": "10.3736/jcim20120706",
+      "pmid": "22805082",
+      "paper_title": "[Metabolite changes in the greasy tongue coating of patients with chronic gastritis]",
+      "authors": [
+        "Fu-feng Li",
+        "Jie Zhao",
+        "Peng Qian",
+        "Yi-qin Wang",
+        "Jing-jing Fu",
+        "Zhu-mei Sun",
+        "Hai-xia Yan",
+        "Li Yang"
+      ],
+      "first_author": "Fu-feng Li",
+      "year": 2012,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "10",
+      "issue": "7",
+      "pages": "757-765",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-24041039",
+        "person-li-fufeng",
+        "person-qian-peng",
+        "person-wang-yiqin",
+        "person-yan-haixia"
+      ]
+    },
+    {
+      "id": "paper-pmid-24041039",
+      "type": "resource",
+      "name": "Metabolic markers and microecological characteristics of tongue coating in patients with chronic gastritis",
+      "title_zh": "怎样同时研究舌苔代谢物和微生态",
+      "summary_zh": "研究采集 70 名慢性胃炎患者的舌苔样本，考察代谢物与微生态特征。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/1472-6882-13-227",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24041039/",
+        "Europe PMC": "https://europepmc.org/article/MED/24041039",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3852724/"
+      },
+      "doi": "10.1186/1472-6882-13-227",
+      "pmid": "24041039",
+      "paper_title": "Metabolic markers and microecological characteristics of tongue coating in patients with chronic gastritis",
+      "authors": [
+        "Zhu-Mei Sun",
+        "Jie Zhao",
+        "Peng Qian",
+        "Yi-Qin Wang",
+        "Wei-Fei Zhang",
+        "Chun-Rong Guo",
+        "Xiao-Yan Pang",
+        "Shun-Chun Wang",
+        "Fu-Feng Li",
+        "Qi Li"
+      ],
+      "first_author": "Zhu-Mei Sun",
+      "year": 2013,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "13",
+      "article_number": "227",
+      "date": "2013.09.17",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-23226834",
+        "paper-pmid-22805082",
+        "person-qian-peng",
+        "person-wang-yiqin",
+        "person-li-fufeng"
+      ]
+    },
+    {
+      "id": "paper-pmid-31583028",
+      "type": "resource",
+      "name": "Metabolomic Markers in Tongue-Coating Samples from Damp Phlegm Pattern Patients of Coronary Heart Disease and Chronic Renal Failure",
+      "title_zh": "两种疾病的痰湿证研究如何比较舌苔样本",
+      "summary_zh": "研究比较冠心病和慢性肾衰竭患者的舌苔代谢物，考察不同疾病中痰湿证可能共有的特征。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2019/4106293",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31583028/",
+        "Europe PMC": "https://europepmc.org/article/MED/31583028",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6754907/"
+      },
+      "doi": "10.1155/2019/4106293",
+      "pmid": "31583028",
+      "paper_title": "Metabolomic Markers in Tongue-Coating Samples from Damp Phlegm Pattern Patients of Coronary Heart Disease and Chronic Renal Failure",
+      "authors": [
+        "Yiming Hao",
+        "Xue Yuan",
+        "Jin Yan",
+        "Minh Pham",
+        "Dekai Rohlsen",
+        "Peng Qian",
+        "Feng Cheng",
+        "Yiqin Wang"
+      ],
+      "first_author": "Yiming Hao",
+      "year": 2019,
+      "venue": "Dis Markers",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2019",
+      "article_number": "4106293",
+      "date": "2019.09.08",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-qian-peng",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-19284949",
+      "type": "resource",
+      "name": "[Changes of tongue and pulse parameters in 50 lung cancer patients treated with integrated traditional Chinese and Western medicine]",
+      "title_zh": "50 名肺癌患者治疗前后的舌脉记录",
+      "summary_zh": "研究比较 50 名肺癌患者在中西医结合治疗前后的舌照和脉图参数。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3736/jcim20090304",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19284949/",
+        "Europe PMC": "https://europepmc.org/article/MED/19284949"
+      },
+      "doi": "10.3736/jcim20090304",
+      "pmid": "19284949",
+      "paper_title": "[Changes of tongue and pulse parameters in 50 lung cancer patients treated with integrated traditional Chinese and Western medicine]",
+      "authors": [
+        "Hai-xia Yan",
+        "Yi-qin Wang",
+        "Hui-rong Zhu",
+        "Li-hong Zhao",
+        "Ci-bin Lin",
+        "Qi-miao Gong",
+        "Peng-nian Liu"
+      ],
+      "first_author": "Hai-xia Yan",
+      "year": 2009,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "7",
+      "issue": "3",
+      "pages": "218-222",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-yan-haixia",
+        "person-wang-yiqin"
+      ]
+    },
+    {
+      "id": "paper-pmid-40648839",
+      "type": "resource",
+      "name": "Feasibility Study for the Quantification of Fullness and Discomfort in the Chest and Hypochondrium",
+      "title_zh": "用三维相机和测压仪记录胸胁苦满",
+      "summary_zh": "韩国团队筛查 60 名功能性消化不良受试者和 60 名健康对照，探索用三维外形和压痛数据记录胸胁苦满。",
+      "tags": [
+        "signal",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/jcm14134465",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40648839/",
+        "Europe PMC": "https://europepmc.org/article/MED/40648839",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250067/"
+      },
+      "doi": "10.3390/jcm14134465",
+      "pmid": "40648839",
+      "paper_title": "Feasibility Study for the Quantification of Fullness and Discomfort in the Chest and Hypochondrium",
+      "authors": [
+        "Keun Ho Kim",
+        "Jeong Hwan Park",
+        "Seok-Jae Ko",
+        "Jae-Woo Park"
+      ],
+      "first_author": "Keun Ho Kim",
+      "year": 2025,
+      "venue": "J Clin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "14",
+      "issue": "13",
+      "article_number": "4465",
+      "date": "2025.06.23",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-34141577",
+        "paper-pmid-27073401",
+        "paper-pmid-25974704",
+        "pat-kr102011749b1",
+        "paper-pmid-36401383"
+      ]
+    },
+    {
+      "id": "paper-pmid-42000886",
+      "type": "resource",
+      "name": "Interactive multimodal disease risk evaluation using a self-service non-invasive device",
+      "title_zh": "自助设备怎样组合面照、舌照和脉搏信号",
+      "summary_zh": "研究用 2,423 名参与者的资料评估自助采集设备，分析面照、舌照和脉搏信号组合后的风险分类。",
+      "tags": [
+        "tongue",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s43856-026-01594-7",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42000886/",
+        "Europe PMC": "https://europepmc.org/article/MED/42000886",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276061/"
+      },
+      "doi": "10.1038/s43856-026-01594-7",
+      "pmid": "42000886",
+      "paper_title": "Interactive multimodal disease risk evaluation using a self-service non-invasive device",
+      "authors": [
+        "Ziqing Ye",
+        "Chenglong Zhang",
+        "Baoyuan Wu",
+        "David Zhang"
+      ],
+      "first_author": "Ziqing Ye",
+      "year": 2026,
+      "venue": "Commun Med (Lond)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "6",
+      "issue": "1",
+      "article_number": "349",
+      "date": "2026.04.18",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-20840903",
+        "paper-pmid-24058014",
+        "paper-pmid-41461706",
+        "paper-pmid-39492959",
+        "paper-pmid-38051474",
+        "paper-pmid-35287309"
+      ]
+    },
+    {
+      "id": "thesis-jiang-tao-tongue",
+      "type": "resource",
+      "name": "基于深度学习的舌象智能诊断研究与应用",
+      "paper_title": "基于深度学习的舌象智能诊断研究与应用",
+      "title_zh": "基于深度学习的舌象智能诊断研究与应用",
+      "document_type": "Doctoral thesis",
+      "authors": [
+        "江涛"
+      ],
+      "first_author": "江涛",
+      "year": 2020,
+      "degree_year": 2020,
+      "year_basis": "按学院公布的博士毕业年份，提名公告于 2024 年刊出",
+      "venue": "Shanghai University of Traditional Chinese Medicine",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "tags": [
+        "tongue",
+        "education"
+      ],
+      "summary_zh": "江涛在上海中医药大学攻读中医诊断学博士时研究舌象与深度学习。学校的优秀博士学位论文评选公告列出这篇提名论文及导师许家佗。",
+      "links": {
+        "学校提名公告": "https://wmzx.shutcm.edu.cn/2024/0119/c1262a158200/page.htm",
+        "个人履历": "https://zhongyi.shutcm.edu.cn/2024/0122/c2093a158215/page.htm",
+        "导师主页": "https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm"
+      },
+      "supervisor": "许家佗",
+      "supervisor_source": "https://wmzx.shutcm.edu.cn/2024/0119/c1262a158200/page.htm",
+      "access": "bibliographic",
+      "license_note": "University notice only. Full thesis access and reuse are unverified.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-jiang-tao-shutcm",
+        "person-xu-jiatuo",
+        "paper-pmid-38043028"
+      ]
+    },
+    {
+      "id": "ds-shutcm-four-examinations",
+      "name": "上海中医药大学四诊信息化实验室数据库概况",
+      "year": 2023,
+      "type": "dataset",
+      "section": "公开资料整理",
+      "summary_zh": "2023 年机构简介提到舌、面、声音、问诊和脉诊资料十万余例，另列四诊合参数据库一万余例。页面介绍了这些资料如何用于研究与教学。",
+      "tags": [
+        "dataset",
+        "tongue"
+      ],
+      "links": {
+        "实验室简介": "https://zhongyi.shutcm.edu.cn/2023/1218/c7136a157429/page.htm",
+        "中心介绍": "https://zhongyi.shutcm.edu.cn/2023/1218/c7136a157427/page.htm"
+      },
+      "license_note": "Institutional description only. No individual records or reuse rights are provided.",
+      "access": "project-catalogue",
+      "access_checked_at": "2026-12-28",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-he-jiancheng",
+        "person-wang-yiqin",
+        "person-xu-jiatuo"
+      ]
+    },
+    {
+      "id": "ds-ieee-tang-tongue-index",
+      "name": "上海老年住院患者舌照的 IEEE 数据集登记",
+      "year": 2019,
+      "type": "dataset",
+      "section": "公开资料整理",
+      "summary_zh": "两条数据集登记指向同一页面，登记资料描述智能镜采集的舌、苔、唇、面颜色，另有人工作出的舌形、齿痕和裂纹标注。",
+      "tags": [
+        "dataset",
+        "tongue"
+      ],
+      "links": {
+        "IEEE DataPort": "https://ieee-dataport.org/open-access/labeled-dataset-tongue-images",
+        "登记 1": "https://doi.org/10.21227/azdg-sb30",
+        "登记 2": "https://doi.org/10.21227/knp5-0e73"
+      },
+      "license_note": "DataCite lists CC BY 4.0. File access and permissions for images of people remain unverified.",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "deposit_creators": [
+        "Tang, Chunlei",
+        "Shi, Dan",
+        "Shi, Xiao",
+        "Xiong, Yun"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-geriatric-tongue-shanghai",
+        "ds-ieee-tang-tongue-samples",
+        "pat-cn108926327a"
+      ]
+    },
+    {
+      "id": "ds-ieee-tang-tongue-samples",
+      "name": "上海老年住院患者舌照的 IEEE 样例登记",
+      "year": 2019,
+      "type": "dataset",
+      "section": "公开资料整理",
+      "summary_zh": "四个样例登记指向同一页面，登记资料描述智能镜采集的舌、苔、唇、面颜色，另有人工作出的舌形、齿痕和裂纹标注。",
+      "tags": [
+        "dataset",
+        "tongue"
+      ],
+      "links": {
+        "IEEE DataPort": "https://ieee-dataport.org/open-access/sample-labeled-dataset-tongue-images",
+        "登记 1": "https://doi.org/10.21227/6rd3-k325",
+        "登记 2": "https://doi.org/10.21227/90cb-wy23",
+        "登记 3": "https://doi.org/10.21227/mtt8-q366",
+        "登记 4": "https://doi.org/10.21227/t9qt-f241"
+      },
+      "license_note": "DataCite lists CC BY 4.0. File access and permissions for images of people remain unverified.",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "deposit_creators": [
+        "Tang, Chunlei",
+        "Shi, Dan",
+        "Shi, Xiao",
+        "Xiong, Yun"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-geriatric-tongue-shanghai",
+        "ds-ieee-tang-tongue-index"
+      ]
+    },
+    {
+      "id": "pat-kr102593810b1",
+      "type": "patent",
+      "name": "结合接触和非接触测量的腹诊系统",
+      "original_title": "복부 측정 시스템",
+      "venue": "KR102593810B1",
+      "year": 2023,
+      "date": "2023.10.25",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "inventors": [
+        "김근호",
+        "김대혁",
+        "최우수"
+      ],
+      "application_number": "KR1020220104966A",
+      "priority_date": "2022-08-22",
+      "filing_date": "2022-08-22",
+      "publication_date": "2023-10-25",
+      "patent_family_id": "88515506",
+      "summary_zh": "系统安排不同测量部件的位置，分别采集腹部外形和接触测量信息。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR102593810B1/ko"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr102011749b1",
+        "pat-kr102462821b1"
+      ]
+    },
+    {
+      "id": "pat-kr102011749b1",
+      "type": "patent",
+      "name": "怎样记录腹部受压后的硬度",
+      "original_title": "복부 경직도 측정 장치 및 방법",
+      "venue": "KR102011749B1",
+      "year": 2019,
+      "date": "2019.08.19",
+      "orgs": [
+        "高丽大学产学合作团"
+      ],
+      "inventors": [
+        "홍정화",
+        "김훈희",
+        "김재민"
+      ],
+      "application_number": "KR1020170100103A",
+      "priority_date": "2017-08-08",
+      "filing_date": "2017-08-08",
+      "publication_date": "2019-08-19",
+      "patent_family_id": "65561720",
+      "summary_zh": "装置用驱动部件带动加压部件，记录腹部受压时的反应。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR102011749B1/ko",
+        "KR20190016206A": "https://patents.google.com/patent/KR20190016206A/ko"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "KR20190016206A",
+          "date": "2019-02-18",
+          "application_number": "KR1020170100103A",
+          "source": "https://patents.google.com/patent/KR20190016206A/ko"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr102593810b1",
+        "paper-pmid-40648839"
+      ]
+    },
+    {
+      "id": "pat-cn108926327a",
+      "type": "patent",
+      "name": "用台式设备在固定光线下采集舌照和面照",
+      "original_title": "一种小型台式舌面诊数字图像采集装置及方法",
+      "venue": "CN108926327A",
+      "year": 2018,
+      "date": "2018.12.04",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "inventors": [
+        "许家佗",
+        "崔骥",
+        "屠立平",
+        "黄景斌",
+        "江涛",
+        "崔龙涛",
+        "胡晓娟",
+        "齐真",
+        "焦文"
+      ],
+      "application_number": "CN201810759953.4A",
+      "priority_date": "2018-07-11",
+      "filing_date": "2018-07-11",
+      "publication_date": "2018-12-04",
+      "patent_family_id": "64447393",
+      "summary_zh": "设备把遮光罩、曲面反光罩、光源和相机装进一套台式结构，控制拍摄环境。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN108926327A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-xu-jiatuo",
+        "person-cui-ji",
+        "person-jiang-tao-shutcm",
+        "person-tu-liping",
+        "person-hu-xiaojuan",
+        "expert-iso-20498-1-2019",
+        "pat-cn201814562u",
+        "patent-jp5454791b2",
+        "ds-ieee-tang-tongue-index"
+      ]
+    },
+    {
+      "id": "pat-cn109615628b",
+      "type": "patent",
+      "name": "比较同一个人不同时期的舌象变化",
+      "original_title": "一种舌象图像的评价方法",
+      "venue": "CN109615628B",
+      "year": 2023,
+      "date": "2023.06.02",
+      "orgs": [
+        "Shanghai Heshen Intelligent Medical Technology Co ltd"
+      ],
+      "inventors": [
+        "许家佗",
+        "屠立平",
+        "胡晓娟",
+        "崔骥",
+        "马旭翔",
+        "黄景斌"
+      ],
+      "application_number": "CN201811583911.6A",
+      "priority_date": "2018-12-24",
+      "filing_date": "2018-12-24",
+      "publication_date": "2023-06-02",
+      "patent_family_id": "66010847",
+      "summary_zh": "把两次舌照和参照舌照的特征画到同一坐标系，用投影量化变化。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN109615628B/zh",
+        "CN109615628A": "https://patents.google.com/patent/CN109615628A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "CN109615628A",
+          "date": "2019-04-12",
+          "application_number": "CN201811583911.6A",
+          "source": "https://patents.google.com/patent/CN109615628A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-xu-jiatuo",
+        "person-cui-ji",
+        "person-tu-liping",
+        "person-hu-xiaojuan"
+      ]
+    },
+    {
+      "id": "pat-cn201814563u",
+      "type": "patent",
+      "name": "用暗箱采集舌象与面色",
+      "original_title": "舌诊与面色诊数字图像采集装置",
+      "venue": "CN201814563U",
+      "year": 2011,
+      "date": "2011.05.04",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "inventors": [
+        "许家佗",
+        "张志枫",
+        "屠立平"
+      ],
+      "application_number": "CN2010205440931U",
+      "priority_date": "2010-09-27",
+      "filing_date": "2010-09-27",
+      "publication_date": "2011-05-04",
+      "patent_family_id": "43912533",
+      "summary_zh": "装置用反光涂层和柔光罩控制照明，并设置正面与侧面的采集孔。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN201814563U/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-xu-jiatuo",
+        "person-tu-liping",
+        "person-zhang-zhifeng-shutcm",
+        "expert-iso-20498-2-2017",
+        "pat-cn201814562u"
+      ]
+    },
+    {
+      "id": "pat-cn201814562u",
+      "type": "patent",
+      "name": "带可拆卸采集环的手持舌诊装置",
+      "original_title": "小型化手持式舌象采集装置",
+      "venue": "CN201814562U",
+      "year": 2011,
+      "date": "2011.05.04",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "inventors": [
+        "许家佗",
+        "张志枫",
+        "屠立平"
+      ],
+      "application_number": "CN2010205438880U",
+      "priority_date": "2010-09-27",
+      "filing_date": "2010-09-27",
+      "publication_date": "2011-05-04",
+      "patent_family_id": "43912532",
+      "summary_zh": "可拆卸采集环、伸缩筒、LED 光源和相机模块组成手持设备。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN201814562U/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-xu-jiatuo",
+        "person-tu-liping",
+        "person-zhang-zhifeng-shutcm",
+        "pat-cn201814563u",
+        "pat-cn108926327a"
+      ]
+    },
+    {
+      "id": "pat-cn112349427a",
+      "type": "patent",
+      "name": "用舌照训练糖尿病风险分类模型",
+      "original_title": "一种基于舌象和深度残差卷积神经网络的糖尿病预测方法",
+      "venue": "CN112349427A",
+      "year": 2021,
+      "date": "2021.02.09",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "inventors": [
+        "许家佗",
+        "屠立平",
+        "崔骥",
+        "李军",
+        "胡晓娟",
+        "江涛"
+      ],
+      "application_number": "CN202011135277.7A",
+      "priority_date": "2020-10-21",
+      "filing_date": "2020-10-21",
+      "publication_date": "2021-02-09",
+      "patent_family_id": "74359548",
+      "summary_zh": "申请文本描述舌照预处理、分类标注、训练与验证，并提出用残差网络预测风险。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN112349427A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-xu-jiatuo",
+        "person-cui-ji",
+        "person-jiang-tao-shutcm",
+        "person-tu-liping",
+        "person-hu-xiaojuan",
+        "ds-tongue-t2dm-mendeley"
+      ]
+    },
+    {
+      "id": "pat-cn102551684b",
+      "type": "patent",
+      "name": "三路传感与加压的脉象检测系统",
+      "original_title": "脉象检测系统",
+      "venue": "CN102551684B",
+      "year": 2014,
+      "date": "2014.04.16",
+      "orgs": [
+        "中国科学院计算技术研究所"
+      ],
+      "inventors": [
+        "张静静",
+        "王睿",
+        "陆世龙",
+        "崔莉"
+      ],
+      "application_number": "CN201010620376.4A",
+      "priority_date": "2010-12-31",
+      "filing_date": "2010-12-31",
+      "publication_date": "2014-04-16",
+      "patent_family_id": "46399270",
+      "summary_zh": "系统把三路脉象传感与加压装置接入模拟信号调理模块和处理器。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN102551684B/zh",
+        "CN102551684A": "https://patents.google.com/patent/CN102551684A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "CN102551684A",
+          "date": "2012-07-11",
+          "application_number": "CN201010620376.4A",
+          "source": "https://patents.google.com/patent/CN102551684A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-cn104665779a"
+      ]
+    },
+    {
+      "id": "pat-cn104665779a",
+      "type": "patent",
+      "name": "用多个触觉单元采集二维脉象",
+      "original_title": "脉象传感器和脉象检测装置",
+      "venue": "CN104665779A",
+      "year": 2015,
+      "date": "2015.06.03",
+      "orgs": [
+        "GE Medical Systems Global Technology Co LLC"
+      ],
+      "inventors": [
+        "唐轶男",
+        "冯阳",
+        "王尧",
+        "谭思黎"
+      ],
+      "application_number": "CN201310629076.6A",
+      "priority_date": "2013-11-29",
+      "filing_date": "2013-11-29",
+      "publication_date": "2015-06-03",
+      "patent_family_id": "53301758",
+      "summary_zh": "传感器分为多组，每组含多个触觉单元，以记录不同位置的脉动。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN104665779A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-cn102551684b",
+        "pat-cn102551696a"
+      ]
+    },
+    {
+      "id": "pat-cn102551696a",
+      "type": "patent",
+      "name": "用柔性阵列记录脉宽和空间分布",
+      "original_title": "基于柔性阵列传感器的多路脉象检测装置",
+      "venue": "CN102551696A",
+      "year": 2012,
+      "date": "2012.07.11",
+      "orgs": [
+        "天津大学"
+      ],
+      "inventors": [
+        "王学民",
+        "罗鸣",
+        "周鹏",
+        "杨成",
+        "李想"
+      ],
+      "application_number": "CN2011104396610A",
+      "priority_date": "2011-12-23",
+      "filing_date": "2011-12-23",
+      "publication_date": "2012-07-11",
+      "patent_family_id": "46399279",
+      "summary_zh": "装置结合柔性传感器、压力控制和多路信号处理，用于观察脉宽和脉搏波传播。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN102551696A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-cn104665779a",
+        "paper-pmid-38544476"
+      ]
+    },
+    {
+      "id": "pat-cn116128793a",
+      "type": "patent",
+      "name": "藏医舌面图像中的润燥特征怎样提取",
+      "original_title": "一种藏医用舌面相分析方法及装置",
+      "venue": "CN116128793A",
+      "year": 2023,
+      "date": "2023.05.16",
+      "orgs": [
+        "Innotronics Medical Technology Chengdu Co ltd",
+        "四川省中医药科学院"
+      ],
+      "inventors": [
+        "赵军宁",
+        "张俊",
+        "华桦",
+        "张以涛",
+        "王云峰"
+      ],
+      "application_number": "CN202211089403.9A",
+      "priority_date": "2021-09-07",
+      "filing_date": "2022-09-07",
+      "publication_date": "2023-05-16",
+      "patent_family_id": "86305069",
+      "summary_zh": "方法先定位和分割舌部、面部，再提取特征，与预设数据库比较润燥程度。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN116128793A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tongue-segmentation-ml-zenodo"
+      ]
+    },
+    {
+      "id": "expert-iso-20498-1-2019",
+      "type": "expert",
+      "name": "ISO 20498-1:2019 计算机舌象分析系统的一般要求",
+      "standard_number": "ISO 20498-1:2019",
+      "section": "标准",
+      "year": 2019,
+      "summary_zh": "第一部分介绍系统的总体要求。对照不同设备的研究，可从系统构成和用途开始。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/68216.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Public catalogue information and original reading notes. Check the standards body for access to and reuse of the full text.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-iso-20498-2-2017",
+        "expert-iso-ts-20498-3-2020",
+        "expert-iso-ts-20498-4-2020",
+        "expert-iso-tr-20498-5-2019",
+        "pat-cn108926327a"
+      ]
+    },
+    {
+      "id": "expert-iso-20498-2-2017",
+      "type": "expert",
+      "name": "ISO 20498-2:2017 舌象采集的光照环境",
+      "standard_number": "ISO 20498-2:2017",
+      "section": "标准",
+      "year": 2017,
+      "summary_zh": "第二部分讨论采集时的光照环境。比较两份舌照资料前，先查有没有记录光源与环境。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/68215.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Public catalogue information and original reading notes. Check the standards body for access to and reuse of the full text.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-iso-20498-1-2019",
+        "pat-cn201814563u"
+      ]
+    },
+    {
+      "id": "expert-iso-ts-20498-3-2020",
+      "type": "expert",
+      "name": "ISO/TS 20498-3:2020 舌象分析的色卡",
+      "standard_number": "ISO/TS 20498-3:2020",
+      "section": "标准",
+      "year": 2020,
+      "summary_zh": "第三部分是关于色卡的技术规范。读校色研究时可以先找参照物的类型和摆放方式。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/70794.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Public catalogue information and original reading notes. Check the standards body for access to and reuse of the full text.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-iso-20498-1-2019",
+        "paper-pmid-19435555"
+      ]
+    },
+    {
+      "id": "expert-iso-ts-20498-4-2020",
+      "type": "expert",
+      "name": "ISO/TS 20498-4:2020 舌象系统的外围视觉设备",
+      "standard_number": "ISO/TS 20498-4:2020",
+      "section": "标准",
+      "year": 2020,
+      "summary_zh": "第四部分是关于外围视觉设备的技术规范，用于核查系统中的显示等环节。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/70795.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Public catalogue information and original reading notes. Check the standards body for access to and reuse of the full text.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-iso-20498-1-2019",
+        "ds-tongue-color-cls"
+      ]
+    },
+    {
+      "id": "expert-iso-tr-20498-5-2019",
+      "type": "expert",
+      "name": "ISO/TR 20498-5:2019 舌色和苔色怎样采集和表达",
+      "standard_number": "ISO/TR 20498-5:2019",
+      "section": "标准",
+      "year": 2019,
+      "summary_zh": "第五部分是技术报告，讨论舌色和舌苔颜色的采集与表达。",
+      "tags": [
+        "standard",
+        "informatics"
+      ],
+      "links": {
+        "ISO": "https://www.iso.org/standard/70523.html"
+      },
+      "access": "catalog-public-fulltext-unverified",
+      "license_note": "Public catalogue information and original reading notes. Check the standards body for access to and reuse of the full text.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-wang-yiqin",
+        "expert-iso-20498-1-2019",
+        "expert-iso-23961-1-2021"
       ]
     }
   ]

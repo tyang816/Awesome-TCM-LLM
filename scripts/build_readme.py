@@ -1564,6 +1564,11 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评估 AI 模拟问诊', 'Evaluate AI patient interviews')} | "
                      f"[{t('模拟患者', 'Virtual patient')}]({pilot}) · [{t('评分与反馈', 'Scoring')}]({rubric}) | "
                      f"[{t('对照真人训练、考试评分表和腹诊教具', 'Compare role-play, checklists and palpation models')}]({guide}) |")
+    if {"thesis-jiang-tao-tongue","ds-shutcm-four-examinations","paper-pmid-40800731"} <= index.keys():
+        guide = "data/research/2026-12-28-diagnostic-evidence.md" + ("" if zh else "#english")
+        lines.append(f"| {t('追溯舌照、脉搏波和腹诊数据', 'Trace tongue images, pulse and palpation data')} | "
+                     f"[{t('舌色标准','Colour report')}]({index['expert-iso-tr-20498-5-2019']['links']['ISO']}) · [{t('腕脉与心电','Pulse and ECG')}]({index['paper-pmid-40800731']['links']['PubMed']}) | "
+                     f"[{t('设备、数据、师承和论文', 'Devices, data, mentors and papers')}]({guide}) |")
     if {"tool-kampobench-workflow","tool-mtcmb-workflow","tool-diagcommit-workflow"} <= index.keys():
         guide = "data/research/2026-12-28-benchmark-reproduction.md" + ("" if zh else "#english")
         lines.append(f"| {t('复核中医大模型成绩', 'Reproduce TCM evaluations')} | "
