@@ -4,15 +4,15 @@
 
 [English](Patents_EN.md) · [收录进度](Coverage.md)
 
-共 517 条题录，按主文献的公开或公告年份排列。已核对 515 条的同族编号，另有 2 条待核对。
+共 523 条题录，按主文献的公开或公告年份排列。已核对 521 条的同族编号，另有 2 条待核对。
 
-按主文献编号统计　CN 376 · KR 72 · JP 32 · US 17 · WO 12 · TW 6 · AU 1 · PL 1
+按主文献编号统计　CN 378 · KR 74 · JP 33 · US 17 · WO 12 · TW 7 · AU 1 · PL 1
 
-含同族链接可查到 838 个不同的文献号　CN 546 · KR 123 · JP 60 · US 48 · WO 32 · TW 14 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
+含同族链接可查到 845 个不同的文献号　CN 548 · KR 125 · JP 62 · US 48 · WO 32 · TW 15 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
 
 可搜索公开号、申请号或同族号。同族文献只计一项。WO 代表国际公布。标题概括技术内容，正式名称、权利要求与法律状态请查原文。
 
-[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2006](#catalog-year-2006) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2001](#catalog-year-2001) · [1997](#catalog-year-1997) · [1982](#catalog-year-1982)
+[2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2006](#catalog-year-2006) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2001](#catalog-year-2001) · [1997](#catalog-year-1997) · [1982](#catalog-year-1982)
 
 <a name="catalog-year-2026"></a>
 
@@ -119,7 +119,7 @@
 <a name="catalog-year-2025"></a>
 
 <details>
-<summary>2025 · 79</summary>
+<summary>2025 · 80</summary>
 
 - [*CN121210613A*] **基于检索增强生成的针灸大模型构建方法、系统及装置** 训练针灸大语言模型，问答请求做知识库向量检索后生成回答，诊断请求再检索针灸方案库给出治疗条目。2025年12月26日公开。 [北京科技大学] 同族 98114612 [[CN121210613A](https://patents.google.com/patent/CN121210613A/zh)] · 申请号 CN202511347202.8A
 - [*CN121212280A*] **一种基于大语言模型的人-信息-物理三元数据融合中药制造知识图谱构建系统、电子设备及存储介质** 用大语言模型按中药术语和关系约束从制造文本抽取三元组，再按人-信息-物理本体构建中药制造知识图谱。2025年12月25日公开。 [北京中医药大学] 同族 98103665 [[CN121212280A](https://patents.google.com/patent/CN121212280A/zh)] · 申请号 CN202511323544.6A
@@ -177,6 +177,7 @@
 - [*CN119943259A*] **用多层图谱整理方剂推理依据** 系统把结构化记录连成动态知识图谱，从症状节点提取特征，筛出待进一步分析的证候。 [山东浪潮科学研究院有限公司] 同族 95532463 [[CN119943259A](https://patents.google.com/patent/CN119943259A/en)] · 申请号 CN202510124263.1A
 - [*CN119941636A*] **中医药多模态LLM训练方法及其应用** 分别提取舌苔与脉象特征，经跨模态注意力与文本特征融合后接入大语言模型，训练中医药多模态LLM。2025年5月6日公开。 [粤港澳大湾区精准医学研究院（广州）] 同族 95540376 [[CN119941636A](https://patents.google.com/patent/CN119941636A/zh)] [[CN119941636B](https://patents.google.com/patent/CN119941636B/zh)] · 申请号 CN202411905586.6A
 - [*CN119905208A*] **基于多源特征融合的中医方剂智能推荐方法、介质和设备** 融合内容推荐、协同过滤，并用大语言模型分析症状文本，按加权得分推荐个性化方剂。 [福建中医药大学] 同族 95467425 [[CN119905208A](https://patents.google.com/patent/CN119905208A/zh)] · 申请号 CN202411931820.2A
+- [*CN119905209A*] **中药配方的总量检查与信息传递** 系统管理用户及配方信息，在传递前对处方总量等项目做检查。 [703rd Research Institute of CSIC] 同族 95465966 [[CN119905209A](https://patents.google.com/patent/CN119905209A/zh)] · 申请号 CN202411986456.XA
 - [*JP2025068199A*] **沿血管走向定位的脉压测量设备** 该设备通过多点压力信号估计血管走向。可从日本公开文本回查中国、美国及中国台湾地区的关联文献。 [Guangzhou Lijing Innovation Tech Co Ltd] 同族 90900374 [[JP2025068199A](https://patents.google.com/patent/JP2025068199A/ja)] [[CN117982111A](https://patents.google.com/patent/CN117982111A/zh)] [[JP7664460B1](https://patents.google.com/patent/JP7664460B1/ja)] [[TWI863818B](https://patents.google.com/patent/TWI863818B/zh)] [[US20250107721A1](https://patents.google.com/patent/US20250107721A1/en)] [[JP7741343B2](https://patents.google.com/patent/JP7741343B2/ja)] · 申请号 JP2024091125A / CN202410142705.0A / TW113103901A / US18/621,060 / JP2025046055A
 - [*CN119833154A*] **用大语言模型把医案整理成知识图谱** 先整理医案文字，由语言模型找出多种实体并确定关系，再把它们写入图数据库。 [Anhui University of Traditional Chinese Medicine] 同族 95294729 [[CN119833154A](https://patents.google.com/patent/CN119833154A/zh)] · 申请号 CN202411811516.4A
 - [*CN119811630A*] **应用大语言模型的泌尿科中医问诊结果预测方法和系统** 用大语言模型从泌尿科中医问诊描述预测病灶核心关键词，并按反馈数据实时调整模型参数。2025年4月11日公开。 [中医药广东省实验室] 同族 95273445 [[CN119811630A](https://patents.google.com/patent/CN119811630A/zh)] [[CN119811630B](https://patents.google.com/patent/CN119811630B/zh)] · 申请号 CN202411787703.3A
@@ -319,7 +320,7 @@
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 32</summary>
+<summary>2022 · 33</summary>
 
 - [*CN115510242A*] **同时抽取医案中的术语和关系** 把单字、词语和中医词典中的信息结合起来，用图卷积帮助判断一段医案提到哪些概念、它们怎样关联。 [Henan University of Science and Technology] 同族 84508552 [[CN115510242A](https://patents.google.com/patent/CN115510242A/zh)] · 申请号 CN202211217451.1A
 - [*CN109918644B*] **把其他领域的标注经验用于中医问诊** 先用其他领域的标注资料和未标注的中医问诊文本训练模型，最后用少量标注过的问诊文本微调。 [South China University of Technology] 同族 66960757 [[CN109918644B](https://patents.google.com/patent/CN109918644B/zh)] [[CN109918644A](https://patents.google.com/patent/CN109918644A/zh)] · 申请号 CN201910076463.9A
@@ -350,6 +351,7 @@
 - [*CN114255851A*] **用超图比较多位患者的证型与状态** 分别根据证型和状态要素建立超图，让模型同时比较一组记录中的共性。 [闽江学院] 同族 80796615 [[CN114255851A](https://patents.google.com/patent/CN114255851A/en)] · 申请号 CN202111577788.9A
 - [*KR102376173B1*] **把食材和药材的不同称呼对应到同一条记录** 从食疗古籍与烹饪资料提取材料、加工和配伍等信息。按同一种材料汇集多条原文，便于追查出处。 [한국식품연구원，한국한의학연구원，한국화학연구원] 同族 76575640 [[KR102376173B1](https://patents.google.com/patent/KR102376173B1/ko)] [[KR20210083945A](https://patents.google.com/patent/KR20210083945A/ko)] [[WO2021132988A1](https://patents.google.com/patent/WO2021132988A1/en)] · 申请号 KR1020190176762A / PCT/KR2020/018596
 - [*TW202211249A*] **中医智能处方系统如何合并复方和单味药** 系统把复方还原为组成药材，把重复出现的单味药合并统计，便于核对原料量。 [中国医药大学，台北医学大学] 同族 81731789 [[TW202211249A](https://patents.google.com/patent/TW202211249A/en)] [[TWI797477B](https://patents.google.com/patent/TWI797477B/zh)] · 申请号 TW109131521A
+- [*CN114187993A*] **一张处方里多张复方的组成怎样核对** 申请描述如何通过数据库展开复方和单方的组成，再用服务器处理同一处方中的多项输入。 [Hong Mingqi，Taipei Medical University] 同族 80600758 [[CN114187993A](https://patents.google.com/patent/CN114187993A/zh)] · 申请号 CN202010959279.1A
 - [*CN113080853B*] **从触觉信号识别针刺动作** 装置记录手指接触产生的传感信号，再用动作特征识别手法类别。 [北京化工大学] 同族 76670677 [[CN113080853B](https://patents.google.com/patent/CN113080853B/en)] [[CN113080853A](https://patents.google.com/patent/CN113080853A/zh)] · 申请号 CN202110336396.7A
 - [*CN114067625A*] **用压力信号和相机记录背部取穴练习** 训练模型配有压力传感器和相机，帮助记录练习者选取的位置和动作。 [Beijing Tianwei Traditional Chinese Medicine Development Promotion Center] 同族 80231395 [[CN114067625A](https://patents.google.com/patent/CN114067625A/zh)] · 申请号 CN202010764227.9A
 - [*CN113989525A*] **用高光谱图像的小块特征鉴别药材** 方案先筛选有区分力的波段，再用图像局部区域生成卷积核，分析药材高光谱图像。 [湖南大学] 同族 79734180 [[CN113989525A](https://patents.google.com/patent/CN113989525A/zh)] [[CN113989525B](https://patents.google.com/patent/CN113989525B/zh)] · 申请号 CN202111593705.5A
@@ -359,7 +361,7 @@
 <a name="catalog-year-2021"></a>
 
 <details>
-<summary>2021 · 28</summary>
+<summary>2021 · 30</summary>
 
 - [*CN113837986A*] **结合传统图像特征和网络特征识别舌象** 系统从同一张舌图分别提取传统视觉特征和神经网络学习的特征，再综合用于识别。 [京东科技控股股份有限公司] 同族 78962520 [[CN113837986A](https://patents.google.com/patent/CN113837986A/zh)] [[CN113837986B](https://patents.google.com/patent/CN113837986B/zh)] · 申请号 CN202011473756.XA
 - [*CN110929511B*] **从四诊记录匹配相关中药信息** 方案从病历中提取症状、舌脉与证候，按语义相似程度查找相关资料。 [清华大学] 同族 69855821 [[CN110929511B](https://patents.google.com/patent/CN110929511B/zh)] [[CN110929511A](https://patents.google.com/patent/CN110929511A/zh)] · 申请号 CN201811027747.0A
@@ -372,12 +374,14 @@
 - [*CN107977671B*] **用多任务网络区分舌象特征** 网络同时提取舌体整体特征和局部区域信息，用多个标签描述一张图。 [浙江工业大学] 同族 62012755 [[CN107977671B](https://patents.google.com/patent/CN107977671B/zh)] [[CN107977671A](https://patents.google.com/patent/CN107977671A/zh)] · 申请号 CN201711026169.4A
 - [*CN112168142B*] **用神经网络整理痛经辨证信息** 把症状采集、数据处理和交互界面连起来，用 DAELA-LSTM 处理特定病种的证型分类。 [成都中医药大学] 同族 73944490 [[CN112168142B](https://patents.google.com/patent/CN112168142B/zh)] [[公开文本 PDF](https://patentimages.storage.googleapis.com/fd/72/fa/d704108b9e6bd0/CN112168142B.pdf)] [[CN112168142A](https://patents.google.com/patent/CN112168142A/zh)] · 申请号 CN202011041603.8A
 - [*CN113488188A*] **从经方古籍的术语关系查找证候** 研究先区分术语所指的实体，再把关系写入图数据库，方便从经方、症状等条目追查证候线索。 [浙江中医药大学] 同族 77945182 [[CN113488188A](https://patents.google.com/patent/CN113488188A/zh)] · 申请号 CN202110885758.8A
+- [*TWM617562U*] **怎样合并复方与单方里的同一种药材** 台湾地区的实用新型把方剂组成和原始用量保存在资料库中，输入多张方剂后，可以按药材对照重复项。 [中國醫藥大學，臺北醫學大學] 同族 79602828 [[TWM617562U](https://patents.google.com/patent/TWM617562U/en)] · 申请号 TW109212034U
 - [*CN110032649B*] **怎样判断中医文献里两个术语的关系** 先找到可能相关的术语对，用因子图估计两者有关联的可能性，再结合句法确定关系类别。 [University of Science and Technology Beijing] 同族 67238140 [[CN110032649B](https://patents.google.com/patent/CN110032649B/zh)] [[CN110032649A](https://patents.google.com/patent/CN110032649A/zh)] · 申请号 CN201910293263.9A
 - [*CN113409911A*] **怎样按临床表现寻找可对照的历史处方** 方案先按人口信息和中医诊断缩小病例范围，再根据临床表现的关联度给候选组方排序。 [浙江大学] 同族 77686337 [[CN113409911A](https://patents.google.com/patent/CN113409911A/zh)] [[CN113409911B](https://patents.google.com/patent/CN113409911B/zh)] · 申请号 CN202110794868.3A
 - [*CN110378882B*] **结合神经网络多层特征区分舌质颜色** 方法把网络不同层提取的图像特征合在一起，再用这些特征训练舌质颜色分类器。 [北京工业大学] 同族 68250733 [[CN110378882B](https://patents.google.com/patent/CN110378882B/zh)] [[CN110378882A](https://patents.google.com/patent/CN110378882A/zh)] · 申请号 CN201910616863.4A
 - [*CN113268511A*] **从问诊描述检索古方** 用问诊记录中的症状和预设规则，在古籍方剂库中筛选一组候选条目。 [广东易生活信息科技有限公司，广州市第一人民医院] 同族 77229201 [[CN113268511A](https://patents.google.com/patent/CN113268511A/zh)] [[公开文本 PDF](https://patentimages.storage.googleapis.com/c7/2d/ac/c1dad82d7680e3/CN113268511A.pdf)] [[CN113268511B](https://patents.google.com/patent/CN113268511B/zh)] · 申请号 CN202110428884.0A
 - [*CN113160966A*] **同一套模型怎样定位和分类舌象** 移动端连接舌体分割和分类模型，通过多任务学习同时处理区域定位和类别识别。 [西安理工大学] 同族 76883998 [[CN113160966A](https://patents.google.com/patent/CN113160966A/zh)] [[CN113160966B](https://patents.google.com/patent/CN113160966B/zh)] · 申请号 CN202110207965.8A
 - [*KR102276155B1*] **韩国古方检索与配药系统** 系统按医书与方名组织记录，让使用者在配药时查找方中药材的基础、物理和药理资料。 [구태훈] 同族 74238472 [[KR102276155B1](https://patents.google.com/patent/KR102276155B1/ko)] [[KR20210009636A](https://patents.google.com/patent/KR20210009636A/ko)] · 申请号 KR1020190086417A
+- [*JP2021096687A*] **日本生药筛选装置与程序** 日本申请把生药选择写成装置和程序。公开文本与授权文本可按同一个申请号核对。 [SHINMEIWA KK] 同族 76431441 [[JP2021096687A](https://patents.google.com/patent/JP2021096687A/en)] [[JP7418795B2](https://patents.google.com/patent/JP7418795B2/ja)] · 申请号 JP2019228177A
 - [*CN112992344A*] **把证候分析与处方规则分开管理** 系统将病例采集、证型分析、处方库和加减规则拆分为独立模块。 [Hangzhou Congbao Technology Co ltd] 同族 76332996 [[CN112992344A](https://patents.google.com/patent/CN112992344A/zh)] · 申请号 CN202110306251.2A
 - [*CN112820375A*] **用两张图汇总症状和证型，再推荐中药** 两个图卷积网络分别汇总症状、证型等信息，分类器再给出候选中药集合。没有给药顺序的输出可用集合指标比较。 [闽江学院] 同族 75861504 [[CN112820375A](https://patents.google.com/patent/CN112820375A/zh)] [[CN112820375B](https://patents.google.com/patent/CN112820375B/zh)] · 申请号 CN202110156972.XA
 - [*CN112735583A*] **用语音查询养生知识的机器人** 设备接收语音请求，在内部查找相关知识并显示给用户。 [山东众阳健康科技集团有限公司] 同族 75616890 [[CN112735583A](https://patents.google.com/patent/CN112735583A/zh)] · 申请号 CN202011564317.XA
@@ -612,8 +616,9 @@
 <a name="catalog-year-2011"></a>
 
 <details>
-<summary>2011 · 7</summary>
+<summary>2011 · 8</summary>
 
+- [*KR20110107918A*] **按已有处方自动调配韩药** 这份申请从已经开出的方剂出发，说明如何用设备完成后续调配。 [디엔씨엔지니어링 주식회사] 同族 45218024 [[KR20110107918A](https://patents.google.com/patent/KR20110107918A/en)] · 申请号 KR1020100027093A
 - [*KR101049473B1*] **用脑电反应区分四象体质** 记录受试者看见视觉刺激后的脑电变化，再比较信号峰值的比例。专利描述的是分类方法，未据此核实人群中的准确率。 [한국 한의학 연구원] 同族 44393184 [[KR101049473B1](https://patents.google.com/patent/KR101049473B1/ko)] [[KR20110057575A](https://patents.google.com/patent/KR20110057575A/ko)] · 申请号 KR1020090114036A
 - [*KR20110060087A*] **把教材里的辨证线索做成检索工具** 把教材中的证候和症状整理成层级清楚的概念。输入症状后，系统按诊断要点和症状匹配情况排列候选证候。 [한국 한의학 연구원] 同族 44394921 [[KR20110060087A](https://patents.google.com/patent/KR20110060087A/ko)] · 申请号 KR1020090116568A
 - [*KR101033295B1*] **用压电传感器阵列记录脉搏的系统** 韩国公开文本介绍阵列式脉搏采集垫，便于比较单点测量和多个位置同时记录的设计。 [광주과학기술원] 同族 44044976 [[KR101033295B1](https://patents.google.com/patent/KR101033295B1/ko)] [[KR20110037512A](https://patents.google.com/patent/KR20110037512A/ko)] · 申请号 KR1020090094990A
@@ -709,6 +714,15 @@
 - [*US20040230125A1*] **用波形失真程度描述动脉脉波** 计算波形失真指标来区分脉形。这一族有多个美国公开号，可用关联编号追溯不同文本。 同族 27547609 [[US20040230125A1](https://patents.google.com/patent/US20040230125A1/en)] [[CN1273077C](https://patents.google.com/patent/CN1273077C/zh)] [[DE69431575T2](https://patents.google.com/patent/DE69431575T2/en)] [[EP0630608B1](https://patents.google.com/patent/EP0630608B1/en)] [[KR100358508B1](https://patents.google.com/patent/KR100358508B1/ko)] [[US20020065471A1](https://patents.google.com/patent/US20020065471A1/en)] [[US20040267141A1](https://patents.google.com/patent/US20040267141A1/en)] [[US6261235B1](https://patents.google.com/patent/US6261235B1/en)] [[WO1994015526A1](https://patents.google.com/patent/WO1994015526A1/en)] [[US6364842B1](https://patents.google.com/patent/US6364842B1/en)] [[US6767329B2](https://patents.google.com/patent/US6767329B2/en)] [[US7192402B2](https://patents.google.com/patent/US7192402B2/en)] [[US7465274B2](https://patents.google.com/patent/US7465274B2/en)] · 申请号 US10/869,613 / PCT/JP1994/000011 / US08/302,705 / US09/587,050 / US10/002,823 / EP94904004A / KR1019940703175A / DE69431575T / US10/869,587 / CNB031249515A
 - [*KR20040083751A*] **把体质调查接入网络配餐的早期方案** 这份 2004 年公开的韩国申请介绍如何收集体质和过敏等资料，再把菜单与配送订单联系起来。 [종 해 김] 同族 37367425 [[KR20040083751A](https://patents.google.com/patent/KR20040083751A/ko)] · 申请号 KR1020030018341A
 - [*JP2004113581A*] **结合舌象和自述信息的健康管理装置** 将舌色、舌形和舌苔特征与参考表比对，同时纳入使用者自述和环境信息。 [Asahi Kogaku Kogyo Co Ltd] 同族 32276885 [[JP2004113581A](https://patents.google.com/patent/JP2004113581A/ja)] [[JP4195269B2](https://patents.google.com/patent/JP4195269B2/ja)] · 申请号 JP2002282838A
+
+</details>
+
+<a name="catalog-year-2003"></a>
+
+<details>
+<summary>2003 · 1</summary>
+
+- [*KR20030013694A*] **韩药处方怎样传递到下一个环节** 这份韩国早期申请记录了韩药处方的传递流程，可用于追溯处方信息怎样从开方端进入后续环节。 [(주)하니케어] 同族 27718424 [[KR20030013694A](https://patents.google.com/patent/KR20030013694A/en)] · 申请号 KR1020010047831A
 
 </details>
 

@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 311 篇，按年份排列。
+共 314 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -254,13 +254,14 @@
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 8</summary>
+<summary>2023 · 9</summary>
 
 - [*Front Pharmacol*] **六十年来中医系统药理学数据库怎样组织知识** 综述沿方剂、中药、成分、靶点、表型和证候六个层次梳理数据库的发展，讨论资源重复建设问题。 [[DOI](https://doi.org/10.3389/fphar.2023.1289901)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38035021/)] [[Europe PMC](https://europepmc.org/article/MED/38035021)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10682728/)]
 - [*Brief Bioinform*] **从网络关系到模型解释的三类研究问题** 综述把中药网络药理学中的人工智能研究分为三类，讨论如何发现关系、定位网络中的对象和追踪联系。 [[DOI](https://doi.org/10.1093/bib/bbad518)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38197310/)] [[Europe PMC](https://europepmc.org/article/MED/38197310)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10777171/)]
 - [*Am J Chin Med*] **中医人工智能研究的应用与评价** 综述从临床资料如何量化入手，梳理人工智能在中医药领域的主要应用和标准化难题。 [[DOI](https://doi.org/10.1142/s0192415x23500490)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37417927/)] [[Europe PMC](https://europepmc.org/article/MED/37417927)] [[引用题录](https://api.crossref.org/works/10.1142/s0192415x23500490)]
 - [*Chin J Nat Med*] **中医药网络药理学研究如何选择证据** 综述按研究问题整理网络药理学在中医药安全性、有效性和机制研究中的用途。 [[DOI](https://doi.org/10.1016/s1875-5364(23)60429-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37245871/)] [[Europe PMC](https://europepmc.org/article/MED/37245871)]
 - [*Chinese Medicine*] **中医药与天然产物中的机器学习：现状与展望** Ma、Liu、Li 共同第一，Li 与 Wang 通讯。这是发表于 Chinese Medicine 的叙述性综述，回顾中医药与天然产物研究中的机器学习，介绍团队的冠心病证素模型，并提出把机器学习、中医理论和计算生物学结合起来的展望。不是系统评价，表中准确率来自被引文献。未见新代码或新数据。许可为 CC BY 4.0。 [中国中医科学院广安门医院，天津中医药大学] [[DOI](https://doi.org/10.1186/s13020-023-00741-9)] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-023-00741-9)]
+- [*J Integr Complement Med*] **日本汉方怎样进入常规医疗服务** 叙述性综述从人口老龄化、医师培养和药房服务几个角度，介绍日本汉方与现代医疗的衔接。 [[DOI](https://doi.org/10.1089/jicm.2022.0643)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36961400/)] [[Europe PMC](https://europepmc.org/article/MED/36961400)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10280171/)]
 - [*Annals of Translational Medicine*] **中医四诊人工智能研究现状与趋势的科学计量研究** Tian、Hongwu Wang 通讯等。发表于 Annals of Translational Medicine 2023 年 11 卷第 3 期的科学计量研究，用 Web of Science、VOSviewer 和 CiteSpace 分析中医四诊人工智能文献。正文写 2007–2022 年 136 篇有效研究，不是系统评价，也没有 PRISMA。 [天津中医药大学健康科学与工程学院，华北理工大学中医学院，南京中医药大学研究生院，南京中医药大学附属医院高血压研究所] [[DOI](https://doi.org/10.21037/atm-22-6431)] [[论文](https://atm.amegroups.org/article/view/109099)]
 - [*Digit Health*] **从校色到辨证的舌像 AI 方法综述** 按颜色校正、检测和分割等环节回顾舌像分析，帮助读者区分图像预处理的改进和后续任务的表现。 [[DOI](https://doi.org/10.1177/20552076231191044)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37559828/)] [[Europe PMC](https://europepmc.org/article/MED/37559828)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10408356/)]
 - [*Current Opinion in Structural Biology*] **中药计算毒性研究小综述** 综述用计算方法研究中药毒性的工作。 [[DOI](https://doi.org/10.1016/j.sbi.2023.102588)]
@@ -337,8 +338,10 @@
 <a name="catalog-year-2018"></a>
 
 <details>
-<summary>2018 · 2</summary>
+<summary>2018 · 4</summary>
 
+- [*Jpn Dent Sci Rev*] **日本牙科教学怎样引入汉方药** 综述从日本牙科教育和口腔用药的背景出发，梳理汉方知识怎样进入课程与专业资料。 [[DOI](https://doi.org/10.1016/j.jdsr.2018.03.004)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30302138/)] [[Europe PMC](https://europepmc.org/article/MED/30302138)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6175774/)]
+- [*Evid Based Complement Alternat Med*] **韩医研究常用哪些现代检查设备** 综述检索了 2012 至 2016 年发表的研究，按设备种类整理诊断与评价方法，包括磁共振和 X 线检查。 [[DOI](https://doi.org/10.1155/2018/3987019)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30174702/)] [[Europe PMC](https://europepmc.org/article/MED/30174702)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6106956/)]
 - [*Expert Reviews in Molecular Medicine*] **What has traditional Chinese medicine delivered for modern medicine?** Jigang Wang、Yin‐Kwan Wong、Fulong Liao 等于 2018.05.11 发表在 Expert Reviews in Molecular Medicine 的中医药综述论文，围绕“What has traditional Chinese medicine delivered for modern medicine?”展开系统研究… [National University of Singapore，China Academy of Chinese Medical Sciences，Institute of Chinese Materia Medica] [[DOI](https://doi.org/10.1017/erm.2018.3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29747718/)]
 - [*Journal of Clinical and Translational Hepatology*] **中药肝损伤与药物性肝损伤的比较（叙述性综述）** Jing 与 Teschke 通讯。2018 年发表于 Journal of Clinical and Translational Hepatology 的叙述性综述，比较中药／草药性肝损伤与化学药物性肝损伤的流行病学、临床特征和 RUCAM 分级。不是系统评价，主要比较表转述既有队列。摘要与表 4、正文与表 6／图 2 存在文字和数字冲突。 [中国人民解放军医学院，解放军第302医院整合医学中心，哈瑙医院内科II消化与肝病科（歌德大学教学医院）] [[DOI](https://doi.org/10.14218/JCTH.2017.00033)] [[论文](https://www.xiahepublishing.com/ArticleFullText.aspx?sid=2&jid=1&id=10.14218%2fJCTH.2017.00033)]
 

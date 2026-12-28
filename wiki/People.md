@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 671 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
+共 673 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -153,7 +153,7 @@
 
 ### 清华大学（5）
 
-- **李梢** 清华大学教授、博士生导师，北京市中医药交叉研究所所长。从 drugCIPHER 的药物靶点推断到 DMIM 的中药配伍分析，近年还参与了消化内科问诊模型 GastroTCM。招生安排请查研究所公告。团队从生物网络研究方药与疾病之间的联系，结合生物信息学与人工智能。可对读网络药理学论文和四诊信息匹配专利。 [清华大学自动化系，清华大学北京市中医药交叉研究所] [博导 · 核查 2026-12-28](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm) [[主页](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm)] [[招生](https://www.tcm-x.tsinghua.edu.cn/zszp.htm)] [[GastroTCM](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[drugCIPHER](https://pubmed.ncbi.nlm.nih.gov/20668676/)] [[DMIM](https://pubmed.ncbi.nlm.nih.gov/21172056/)] [[Review 2013](https://pubmed.ncbi.nlm.nih.gov/23787177/)]
+- **李梢** 清华大学教授、博士生导师，北京市中医药交叉研究所所长。从 drugCIPHER 的药物靶点推断到 DMIM 的中药配伍分析，近年还参与了消化内科问诊模型 GastroTCM。招生安排请查研究所公告。团队从生物网络研究方药与疾病之间的联系，结合生物信息学与人工智能。可对读网络药理学论文和四诊信息匹配专利。 [清华大学自动化系，清华大学北京市中医药交叉研究所] [博导 · 核查 2026-12-28](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm) [[主页](https://www.tcm-x.tsinghua.edu.cn/info/1512/2662.htm)] [[招生](https://www.tcm-x.tsinghua.edu.cn/zszp.htm)] [[GastroTCM](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[drugCIPHER](https://pubmed.ncbi.nlm.nih.gov/20668676/)] [[DMIM](https://pubmed.ncbi.nlm.nih.gov/21172056/)] [[Review 2013](https://pubmed.ncbi.nlm.nih.gov/23787177/)] [[博士论文指导](https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=277798)] [[硕士论文指导](https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=302028)]
 - **孙茂松** 清华大学计算机系长聘教授、博士生导师，人工智能研究院常务副院长。做自然语言处理与大模型，团队与固生堂合作研发中医药大模型。他的学术背景从计算机转向语言研究。本科和硕士在清华读计算机，2004 年在香港城市大学完成计算语言学博士学业。 [清华大学计算机系，清华大学人工智能研究院] [博导 · 核查 2026-12-28](https://nlp.csai.tsinghua.edu.cn/staff/sms/) [[主页](https://nlp.csai.tsinghua.edu.cn/staff/sms/)] [[新闻](https://www.gstzy.cn/news/detail/10/14076.html)]
 - **张鹏** 清华大学自动化系副研究员、北京市中医药交叉研究所副所长。研究中医药人工智能、网络药理学、胃癌等消化道肿瘤的早期防治。GastroTCM 论文第五作者。 [清华大学自动化系，清华大学北京市中医药交叉研究所] [[主页](https://www.tcm-x.tsinghua.edu.cn/kydw.htm)] [[个人页](https://www.tcm-x.tsinghua.edu.cn/info/1533/2881.htm)] [[GastroTCM](https://pubmed.ncbi.nlm.nih.gov/41566401/)]
 - **罗国安** 清华大学化学系教授。提出中医药系统对系统研究，并做中药指纹图谱。 [清华大学化学系] [[主页](https://www.chem.tsinghua.edu.cn/info/1089/1941.htm)]
@@ -189,7 +189,7 @@
 ### 北京交通大学（2）
 
 - **周雪忠** 北京交通大学教授、博士生导师，研究中医药人工智能、网络医学和真实世界数据。可从 SymMap 查看症状映射，从 HTINet2 了解图谱预测，再对读 TCMLLM-PR 和 PrescDRL 的处方任务。团队介绍列出在读学生 40 余名、累计培养学生百余名，并欢迎计算机、人工智能、数学和医工交叉背景的学生联系。人数为团队口径。 [北京交通大学计算机学院] [博导 · 核查 2026-12-28](https://faculty.bjtu.edu.cn/8029/) [[主页](https://faculty.bjtu.edu.cn/8029/)] [[论文](https://arxiv.org/abs/2610.14705)] [[代码](https://github.com/TCMAI-BJTU/Lingdan-V2)] [[JAMIA](https://doi.org/10.1093/jamia/ocae087)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)]
-- **杨扩** 北京交通大学助理研究员，研究中药处方推荐、药物与靶点预测及中医知识组织。参与 PrescDRL、HTINet2 和 TCMLLM-PR。校方列有硕士招生专业与联合指导博士生经历，具体名额请查当年目录。 [北京交通大学] [[主页](https://faculty.bjtu.edu.cn/9815/)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)] [[专利](https://patents.google.com/patent/CN114141361B/zh)]
+- **杨扩** 北京交通大学助理研究员，研究中药处方推荐、药物与靶点预测及中医知识组织。参与 PrescDRL、HTINet2 和 TCMLLM-PR。校方列有硕士招生专业与联合指导博士生经历，具体名额请查当年目录。 [北京交通大学] [[主页](https://faculty.bjtu.edu.cn/9815/)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)] [[专利](https://patents.google.com/patent/CN114141361B/zh)] [[清华成果报道](https://tcmx.tsinghua.edu.cn/info/1529/2620.htm)]
 
 ### 北京大学（2）
 
@@ -1321,9 +1321,9 @@
 
 <a name="catalog-topic-36"></a>
 
-## 韩国（27）
+## 韩国（29）
 
-### 韩国韩医学研究院（17）
+### 韩国韩医学研究院（19）
 
 - **소지호** 成果页列有使用机器学习分析中药研究数据的工作，也涉及四象体质与健康评估设备。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1387?d=D00071&mid=a20103020402)]
 - **손윤희** 关注聊天机器人如何采集日常健康记录。成果包括睡眠日志与穿戴设备数据对照，以及韩医数据去标识化研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10062?d=D00072&mid=a20103020502)]
@@ -1342,6 +1342,8 @@
 - **정창진** 成果包括结合影像和自主神经指标的机器学习研究，以及桡动脉脉搏测量变异因素分析。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202)]
 - [*韩国韩医学研究院*] **장호** 研究怎样把方剂简称和全称对应到同一个概念，比较过 BERT 和 GPT-4o，还参与方剂、单味药与疾病关系语料的建设。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/10069?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 - [*韩国韩医学研究院*] **김재욱** 参与 TFDR 和 MHDR 语料建设，两篇论文都标出疾病与方剂或单味药之间的关系。可在研究院成果目录逐年核对。 [韩国韩医学研究院] [[研究院名录](https://kiom.re.kr/organization/department/0804?d=D00088&mid=a10604020202)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
+- [*韩国韩医学研究院*] **김상균** 김상균研究怎样把韩医概念组织成计算机能查询的关系。从教材术语规范、处方检索到 RippleNet 推荐，可以沿四篇论文追踪方法变化。 [韩国韩医学研究院] [[机构主页](https://kiom.re.kr/organization/department/0635?d=D00072&mid=a10604020502)] [[研究院成果表](https://kiom.re.kr/organizationEng/department/0635?d=D00085&mid=a20103020302)] [[处方推荐论文](https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205085)]
+- [*韩国韩医学研究院*] **김안나** 김안나研究韩医知识表示和信息标准化。她参与 TM-MC、基于本体的处方系统和 RippleNet 推荐研究。 [韩国韩医学研究院] [[机构主页](https://kiom.re.kr/organization/department/1300?d=D00085&mid=a10604020302)] [[研究院成果表](https://kiom.re.kr/organizationEng/department/1300?d=D00085&mid=a20103020302)] [[处方推荐论文](https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205085)]
 
 ### 圆光大学（4）
 

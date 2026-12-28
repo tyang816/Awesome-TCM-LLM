@@ -1820,7 +1820,8 @@
         "paper-pmid-34570706",
         "tcm-ds",
         "ds-korean-medicine-prescription",
-        "ds-acugrl"
+        "ds-acugrl",
+        "paper-pmid-41456610"
       ]
     },
     {
@@ -3763,7 +3764,7 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.1109/bibm62325.2024.10822451",
       "paper_title": "TCM-FTP: Fine-Tuning Large Language Models for Herbal Prescription Prediction",
       "authors": [
@@ -3785,7 +3786,8 @@
       "access_checked_at": "2026-12-27",
       "license_note": "Check IEEE and the authors for reuse terms.",
       "related_ids": [
-        "person-zhou-xuezhong"
+        "person-zhou-xuezhong",
+        "paper-pmid-41456610"
       ]
     },
     {
@@ -11162,7 +11164,9 @@
       "related_ids": [
         "paper-tm-mc-2015",
         "paper-tm-mc-2024",
-        "paper-pmid-22230935"
+        "paper-pmid-22230935",
+        "paper-kiom-ripplenet",
+        "ds-kiom-ctd-api"
       ]
     },
     {
@@ -11759,7 +11763,8 @@
       "license_note": "The portal indexes studies. Consult publishers for article and download rights.",
       "access_checked_at": "2026-12-27",
       "related_ids": [
-        "paper-pmid-32455110"
+        "paper-pmid-32455110",
+        "ds-kiom-papers-api"
       ]
     },
     {
@@ -13438,7 +13443,8 @@
         "surv-pmid-36116517",
         "paper-pmid-41649195",
         "paper-doi-767afb231d84",
-        "paper-pmid-38244474"
+        "paper-pmid-38244474",
+        "paper-pmid-35115127"
       ]
     },
     {
@@ -15697,7 +15703,8 @@
       "links": {
         "网站": "http://www.tcmip.cn/Syndrome/front/",
         "论文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989962/",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38868426/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38868426/",
+        "研究所说明": "https://www.icmm.ac.cn/sndt/content_2060.html"
       },
       "orgs": [
         "中国中医科学院中药研究所",
@@ -15712,7 +15719,8 @@
       "source_pmid": "38868426",
       "related_ids": [
         "paper-pmid-38868426",
-        "tool-tcmnet-liannecha"
+        "tool-tcmnet-liannecha",
+        "ds-kiom-ctd-api"
       ]
     },
     {
@@ -15910,7 +15918,8 @@
       "license_note": "Results require a free sign-in. Confirm redistribution terms separately.",
       "access_checked_at": "2026-12-28",
       "related_ids": [
-        "paper-pmid-42036311"
+        "paper-pmid-42036311",
+        "ds-toyama-wakan-wiki"
       ]
     },
     {
@@ -15930,7 +15939,8 @@
         "关于": "https://wakanmoview.inm.u-toyama.ac.jp/kampo/about/",
         "DOI": "https://doi.org/10.1038/s41598-018-29516-1",
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30046160/",
-        "许可": "https://wakanmoview.inm.u-toyama.ac.jp/kampo/about/#copyright"
+        "许可": "https://wakanmoview.inm.u-toyama.ac.jp/kampo/about/#copyright",
+        "九州工业大学项目说明": "https://www.kyutech.ac.jp/whats-new/press/entry-5698.html"
       },
       "orgs": [
         "University of Toyama",
@@ -15943,7 +15953,8 @@
       "access_checked_at": "2026-12-26",
       "related_ids": [
         "paper-kampodb-2018",
-        "paper-pmid-22230935"
+        "paper-pmid-22230935",
+        "ds-toyama-wakan-wiki"
       ]
     },
     {
@@ -16012,7 +16023,8 @@
       ],
       "links": {
         "网站": "https://ethmed.toyama-wakan.net/",
-        "条款": "https://www.inm.u-toyama.ac.jp/mmmw/permission.html"
+        "条款": "https://www.inm.u-toyama.ac.jp/mmmw/permission.html",
+        "馆方分库与译本说明": "https://www.inm.u-toyama.ac.jp/mmmw/dbs.html"
       },
       "orgs": [
         "University of Toyama",
@@ -16020,10 +16032,14 @@
         "Museum of Materia Medica"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-28",
       "access": "public-portal",
       "license_note": "The museum requires advance permission and credit for images. A different purpose requires another application.",
-      "access_checked_at": "2026-12-26"
+      "access_checked_at": "2026-12-28",
+      "related_ids": [
+        "ds-toyama-zhenglei-bencao",
+        "ds-kumamoto-botanical"
+      ]
     },
     {
       "id": "ds-ktkp-tm",
@@ -22683,7 +22699,7 @@
         "专利": "https://patents.google.com/patent/CN122436116A/zh"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "patent_family_id": "100551935",
       "application_number": "CN202610328981.5A",
       "filing_date": "2026-03-18",
@@ -22694,7 +22710,10 @@
         "钟东"
       ],
       "license_note": "Bibliographic information only. Verify claims and current status with the relevant patent office.",
-      "priority_date": "2026-03-18"
+      "priority_date": "2026-03-18",
+      "related_ids": [
+        "thesis-tsinghua-gong-multimodal"
+      ]
     },
     {
       "id": "pat-cn119905208",
@@ -24384,7 +24403,9 @@
         "surv-gu2013",
         "tcm-symptom-ner",
         "hist-2006-knowledge-discovery-in-tradi",
-        "paper-pmid-30670255"
+        "paper-pmid-30670255",
+        "paper-pmid-40030577",
+        "paper-pmid-29234434"
       ]
     },
     {
@@ -28377,7 +28398,9 @@
         "GastroTCM": "https://pubmed.ncbi.nlm.nih.gov/41566401/",
         "drugCIPHER": "https://pubmed.ncbi.nlm.nih.gov/20668676/",
         "DMIM": "https://pubmed.ncbi.nlm.nih.gov/21172056/",
-        "Review 2013": "https://pubmed.ncbi.nlm.nih.gov/23787177/"
+        "Review 2013": "https://pubmed.ncbi.nlm.nih.gov/23787177/",
+        "博士论文指导": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=277798",
+        "硕士论文指导": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=302028"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -28393,7 +28416,11 @@
         "patent-cn115376658b",
         "patent-cn110929511b",
         "patent-cn104298983a",
-        "patent-cn110827304a"
+        "patent-cn110827304a",
+        "paper-pmid-34481072",
+        "thesis-tsinghua-zhou-fordnet",
+        "thesis-tsinghua-gong-multimodal",
+        "person-yang-kuo-bjtu"
       ]
     },
     {
@@ -40142,14 +40169,16 @@
         "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde",
         "hist-2010-herb-network",
         "paper-pmid-42948398",
-        "surv-pmid-41260788"
+        "surv-pmid-41260788",
+        "paper-pmid-36941113"
       ],
       "first_author": "Shiwen Zhao",
-      "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
+      "license_note": "Europe PMC lists CC BY for this article. Check external data and figures separately.",
       "authors": [
         "Shiwen Zhao",
         "Shao Li"
-      ]
+      ],
+      "paper_title": "Network-based relating pharmacological and genomic spaces for drug target identification"
     },
     {
       "id": "chen2025-tongue-analysis",
@@ -40424,17 +40453,20 @@
         "paper-pmid-33363710",
         "paper-pmid-25685167",
         "paper-pmid-27491920",
-        "surv-pmid-38035021"
+        "surv-pmid-38035021",
+        "paper-pmid-39615211",
+        "paper-pmid-33658066"
       ],
       "first_author": "Shao Li",
-      "license_note": "Public scholarly metadata and original notes. Consult the publisher for reuse conditions.",
+      "license_note": "Europe PMC lists CC BY for this article. Check external data and figures separately.",
       "authors": [
         "Shao Li",
         "Bo Zhang",
         "Duo Jiang",
         "Yingying Wei",
         "Ningbo Zhang"
-      ]
+      ],
+      "paper_title": "Herb network construction and co-module analysis for uncovering the combination rule of traditional Chinese herbal formulae"
     },
     {
       "id": "yu2025-ais-heat-syndrome",
@@ -55035,7 +55067,7 @@
         "PDF": "https://www.sciencedirect.com/science/article/pii/S2095754821000909/pdf"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "date": "2021.11.01",
       "doi": "10.1016/j.jtcms.2021.11.002",
       "venue": "Journal of Traditional Chinese Medical Sciences",
@@ -55048,7 +55080,8 @@
         "tcm-guideline-adherence",
         "hist-2022-data-driven-based-four-exami",
         "survey-pmid-38464717",
-        "paper-pmid-42137180"
+        "paper-pmid-42137180",
+        "paper-pmid-39615211"
       ]
     },
     {
@@ -55424,7 +55457,9 @@
         "paper-pmid-23684721",
         "paper-pmid-28740539",
         "paper-pmid-24066007",
-        "paper-pmid-26910512"
+        "paper-pmid-26910512",
+        "paper-pmid-25380563",
+        "paper-pmid-19905906"
       ]
     },
     {
@@ -55472,7 +55507,7 @@
         "PDF": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2020/1646905"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "date": "2020.01.01",
       "doi": "10.1155/2020/1646905",
       "venue": "Evidence-based Complementary and Alternative Medicine",
@@ -55486,7 +55521,8 @@
         "surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde",
         "surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8",
         "hist-2013-tcmid",
-        "paper-pmid-24344970"
+        "paper-pmid-24344970",
+        "paper-pmid-40794950"
       ]
     },
     {
@@ -55559,7 +55595,7 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29747718/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "date": "2018.05.11",
       "doi": "10.1017/erm.2018.3",
       "venue": "Expert Reviews in Molecular Medicine",
@@ -55579,7 +55615,8 @@
         "surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0",
         "surv-progress-in-traditional-chinese-medicine-1995-2309fd78",
         "paper-pmid-34603473",
-        "tcm-ms-tox"
+        "tcm-ms-tox",
+        "paper-pmid-36941113"
       ]
     },
     {
@@ -55783,7 +55820,8 @@
         "paper-pmid-29502851",
         "paper-pmid-30376987",
         "paper-pmid-43223736",
-        "zhongjing"
+        "zhongjing",
+        "paper-pmid-25172790"
       ]
     },
     {
@@ -61655,11 +61693,12 @@
       },
       "license_note": "KIOM’s 2026-06-29 terms allow ordinary personal non-commercial browsing. Prior written approval is required for research collection, AI, bulk use and redistribution. The guide footer does not license the database.",
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access": "public-reading",
       "access_checked_at": "2026-12-26",
       "related_ids": [
-        "ds-donguibogam-editions"
+        "ds-donguibogam-editions",
+        "ds-kiom-classics-api"
       ]
     },
     {
@@ -62577,7 +62616,8 @@
       "related_ids": [
         "ds-kdc-formula-study",
         "paper-pmid-40031344",
-        "paper-pmid-39253696"
+        "paper-pmid-39253696",
+        "paper-pmid-36941113"
       ]
     },
     {
@@ -65127,7 +65167,8 @@
         "surv-li2025-multi-metabolite",
         "paper-pmid-39577557",
         "tcmkd",
-        "surv-pmid-38035021"
+        "surv-pmid-38035021",
+        "paper-pmid-40575773"
       ]
     },
     {
@@ -66075,7 +66116,9 @@
         "paper-pmid-39834879",
         "paper-pmid-30670255",
         "paper-doi-7034dcdaa5c3",
-        "paper-doi-2782f1f17b8f"
+        "paper-doi-2782f1f17b8f",
+        "paper-pmid-36941113",
+        "paper-pmid-40794951"
       ]
     },
     {
@@ -66247,7 +66290,8 @@
         "paper-pmid-15974487",
         "paper-doi-264b9ae72ca2",
         "paper-pmid-21824510",
-        "paper-pmid-29492098"
+        "paper-pmid-29492098",
+        "paper-pmid-21910065"
       ]
     },
     {
@@ -72482,7 +72526,10 @@
         "各版记录": "https://doi.org/10.5281/zenodo.25218755"
       },
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-40648644"
+      ]
     },
     {
       "id": "expert-usc-don-baker-korean-medicine",
@@ -84863,10 +84910,11 @@
       "links": {
         "主页": "https://faculty.bjtu.edu.cn/9815/",
         "TCMLLM-PR": "https://doi.org/10.1016/j.dcmed.2025.01.007",
-        "专利": "https://patents.google.com/patent/CN114141361B/zh"
+        "专利": "https://patents.google.com/patent/CN114141361B/zh",
+        "清华成果报道": "https://tcmx.tsinghua.edu.cn/info/1529/2620.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "year_basis": "学校教师名录的查阅年份",
       "license_note": "Public academic profile and publication metadata. Listed programmes and co-supervision do not establish current vacancies or independent doctoral supervision.",
       "related_ids": [
@@ -84885,7 +84933,9 @@
         "patent-cn119207726b",
         "patent-cn113779265a",
         "patent-cn114564959b",
-        "patent-cn116110594b"
+        "patent-cn116110594b",
+        "person-li-shao",
+        "patent-cn115376658b"
       ]
     },
     {
@@ -84985,7 +85035,9 @@
       "original_title": "一种基于深度神经网络的融合表型和分子信息的中药处方人工智能评价方法",
       "related_ids": [
         "person-li-shao",
-        "patent-cn116741407a"
+        "patent-cn116741407a",
+        "paper-pmid-34481072",
+        "person-yang-kuo-bjtu"
       ]
     },
     {
@@ -85928,7 +85980,9 @@
         "paper-pmid-39577557",
         "paper-pmid-37486750",
         "paper-pmid-20647520",
-        "paper-pmid-42335642"
+        "paper-pmid-42335642",
+        "person-kiom-0635",
+        "person-kiom-1300"
       ],
       "license_note": "Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.",
       "status": "published",
@@ -85987,7 +86041,9 @@
         "paper-pmid-34986599",
         "surv-pmid-41260788",
         "paper-pmid-39253696",
-        "paper-pmid-41991344"
+        "paper-pmid-41991344",
+        "person-kiom-0635",
+        "person-kiom-1300"
       ],
       "license_note": "Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.",
       "status": "published",
@@ -86034,7 +86090,8 @@
         "paper-pmid-41991344",
         "paper-pmid-41120019",
         "person-nagoya-yamanishi",
-        "person-kyutech-iwata"
+        "person-kyutech-iwata",
+        "ds-kiom-ctd-api"
       ],
       "license_note": "Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.",
       "status": "published",
@@ -95063,7 +95120,8 @@
       "related_ids": [
         "person-keio-yoshino-tetsuhiro",
         "paper-pmid-24489584",
-        "person-imoto-seiya"
+        "person-imoto-seiya",
+        "course-mukogawa-kampo-2026"
       ]
     },
     {
@@ -95406,7 +95464,8 @@
         "surv-pmid-38035021",
         "surv-pmid-41260788",
         "paper-pmid-39392404",
-        "paper-pmid-40945250"
+        "paper-pmid-40945250",
+        "paper-pmid-41547391"
       ]
     },
     {
@@ -95514,7 +95573,8 @@
         "hist-2019-etcm",
         "paper-pmid-38867910",
         "paper-pmid-40774009",
-        "paper-pmid-31056517"
+        "paper-pmid-31056517",
+        "ds-kiom-rx-api"
       ]
     },
     {
@@ -98410,7 +98470,7 @@
       "id": "ds-km-classics-qa",
       "status": "published",
       "summary_zh": "模型卡说明共有 200,325 条问答、28 类题目。训练、验证、测试分别为 159,498、20,216 和 20,611 条。未找到独立数据下载页。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "name": "韩医药与古文献问答集 · 模型卡统计",
       "name_variants": [
         "한의약 및 고문헌 종합 데이터"
@@ -98430,7 +98490,8 @@
       "access": "check-provider",
       "access_checked_at": "2026-12-27",
       "related_ids": [
-        "hf-cnupo23-korean-medicine"
+        "hf-cnupo23-korean-medicine",
+        "ds-kiom-classics-api"
       ]
     },
     {
@@ -100456,7 +100517,7 @@
       "id": "ds-kdc-formula-study",
       "status": "published",
       "summary_zh": "研究使用 2013 至 2015 年十家机构的观察资料，筛选后分析 973 人和 54 项症状。申请需获 KDC 和韩国韩医学研究院相关委员会许可，当前受理情况待核。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "name": "KDC formula prediction cohort",
       "title_zh": "韩医处方预测研究的 KDC 样本",
       "type": "dataset",
@@ -100475,7 +100536,8 @@
       },
       "license_note": "Reasonable request through the authors with KDC and KIOM committee permission, per the 2022 article. Access to individual data is unverified.",
       "related_ids": [
-        "paper-pmid-36358954"
+        "paper-pmid-36358954",
+        "ds-kiom-rx-api"
       ]
     },
     {
@@ -102942,7 +103004,8 @@
         "paper-ptm-2018",
         "paper-pmid-40168944",
         "paper-pmid-40989309",
-        "paper-cfhr-tcm"
+        "paper-cfhr-tcm",
+        "paper-pmid-39615211"
       ]
     },
     {
@@ -107053,7 +107116,7 @@
       "id": "paper-pmid-33551800",
       "status": "published",
       "summary_zh": "作者把药物画成节点，用一张处方中共同出现的频率给连线赋权，构建五张配伍网络。少数药对频繁出现，多数药对出现较少。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.3389/fphar.2020.590824",
       "type": "resource",
       "name": "Network Patterns of Herbal Combinations in Traditional Chinese Clinical Prescriptions",
@@ -107100,7 +107163,8 @@
       "related_ids": [
         "paper-pmid-30380087",
         "person-yang-kuo-bjtu",
-        "person-zhou-xuezhong"
+        "person-zhou-xuezhong",
+        "paper-pmid-36941113"
       ]
     },
     {
@@ -107132,7 +107196,8 @@
       "links": {
         "DOI": "https://doi.org/10.1016/j.phrs.2021.105752",
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34481072/",
-        "Europe PMC": "https://europepmc.org/article/MED/34481072"
+        "Europe PMC": "https://europepmc.org/article/MED/34481072",
+        "清华成果报道": "https://tcmx.tsinghua.edu.cn/info/1529/2620.htm"
       },
       "year": 2021,
       "venue": "Pharmacol Res",
@@ -107179,7 +107244,13 @@
         "surv-pmid-36215788",
         "surv-pmid-38035021",
         "surv-pmid-41260788",
-        "paper-cheng-acupoint-cnn"
+        "paper-cheng-acupoint-cnn",
+        "paper-pmid-36941113",
+        "person-li-shao",
+        "paper-kiom-ripplenet",
+        "thesis-tsinghua-zhou-fordnet",
+        "thesis-tsinghua-gong-multimodal",
+        "patent-cn115376658b"
       ]
     },
     {
@@ -107242,14 +107313,15 @@
         "paper-pmid-32297869",
         "paper-pmid-43107580",
         "paper-pmid-41901260",
-        "paper-pmid-37264453"
+        "paper-pmid-37264453",
+        "paper-pmid-41547391"
       ]
     },
     {
       "id": "paper-pmid-29589568",
       "status": "published",
       "summary_zh": "研究把药物、靶点及其关联放进一张网络，利用随机游走为候选关系排序。可以和后来的 HTINet 对照，看不同网络信息如何用于同一任务。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.1186/s12911-018-0592-z",
       "type": "resource",
       "name": "Heterogeneous network propagation for herb target identification",
@@ -107291,7 +107363,8 @@
         "paper-pmid-30867892",
         "person-yang-kuo-bjtu",
         "person-zhou-xuezhong",
-        "paper-pmid-42705563"
+        "paper-pmid-42705563",
+        "paper-pmid-41547391"
       ]
     },
     {
@@ -107406,7 +107479,10 @@
         "paper-pmid-41901260",
         "paper-pmid-41991344",
         "person-chen-jianxin",
-        "person-wu-yang-ict"
+        "person-wu-yang-ict",
+        "paper-pmid-41547391",
+        "paper-pmid-41456610",
+        "paper-pmid-40794950"
       ]
     },
     {
@@ -115493,7 +115569,8 @@
         "surv-chu2020",
         "surv-gu2013",
         "paper-pmid-32952598",
-        "paper-doi-bd41dea0e38d"
+        "paper-doi-bd41dea0e38d",
+        "paper-pmid-36941113"
       ]
     },
     {
@@ -116070,7 +116147,8 @@
         "paper-pmid-29181087",
         "paper-pmid-35564995",
         "paper-pmid-30376987",
-        "paper-pmid-34881423"
+        "paper-pmid-34881423",
+        "paper-pmid-35115127"
       ]
     },
     {
@@ -117436,7 +117514,9 @@
         "paper-pmid-39392404",
         "paper-pmid-41155084",
         "paper-pmid-41322003",
-        "paper-pmid-41901260"
+        "paper-pmid-41901260",
+        "paper-pmid-35115127",
+        "paper-kiom-ripplenet"
       ]
     },
     {
@@ -117784,7 +117864,8 @@
         "tcm-compound-agent",
         "surv-sun2026-generative",
         "paper-pmid-41155084",
-        "paper-pmid-41991344"
+        "paper-pmid-41991344",
+        "paper-pmid-41547391"
       ]
     },
     {
@@ -117804,7 +117885,7 @@
         "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589279/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.1016/j.chmed.2024.08.004",
       "pmid": "39606265",
       "paper_title": "Network pharmacology for traditional Chinese medicine in era of artificial intelligence",
@@ -117830,7 +117911,8 @@
         "surv-pmid-38197310",
         "paper-pmid-34481072",
         "paper-pmid-42948398",
-        "surv-sun2026-generative"
+        "surv-sun2026-generative",
+        "paper-pmid-41877167"
       ]
     },
     {
@@ -118147,7 +118229,8 @@
         "surv-pmid-38035021",
         "paper-pmid-39392404",
         "paper-pmid-41322003",
-        "paper-pmid-36065918"
+        "paper-pmid-36065918",
+        "paper-pmid-40575773"
       ]
     },
     {
@@ -118330,7 +118413,9 @@
         "surv-chu2022-ai-cam-scoping",
         "tonguenet",
         "sceikg",
-        "surv-pmid-36215788"
+        "surv-pmid-36215788",
+        "paper-pmid-36941113",
+        "paper-pmid-39615211"
       ]
     },
     {
@@ -118528,7 +118613,7 @@
         "Europe PMC": "https://europepmc.org/article/MED/15350620"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "doi": "10.1016/j.artmed.2004.01.015",
       "pmid": "15350620",
       "paper_title": "Knowledge modeling and acquisition of traditional Chinese herbal drugs and formulae from text",
@@ -118555,7 +118640,8 @@
         "surv-gu2013",
         "surv-lukman2007",
         "surv-pmid-34247564",
-        "paper-pmid-31662790"
+        "paper-pmid-31662790",
+        "paper-pmid-40030577"
       ]
     },
     {
@@ -118749,7 +118835,8 @@
         "pharmmapper",
         "surv-chu2022-ai-cam-scoping",
         "paper-pmid-39261848",
-        "paper-pmid-38915462"
+        "paper-pmid-38915462",
+        "paper-pmid-40794950"
       ]
     },
     {
@@ -118803,7 +118890,9 @@
         "paper-pmid-33264402",
         "paper-pmid-33363710",
         "surv-qu2024",
-        "paper-cfhr-tcm"
+        "paper-cfhr-tcm",
+        "paper-pmid-39615211",
+        "paper-kiom-ripplenet"
       ]
     },
     {
@@ -119069,7 +119158,8 @@
         "paper-pmid-41322003",
         "paper-pmid-37264453",
         "person-shi-tieliu",
-        "person-wen-chengping"
+        "person-wen-chengping",
+        "paper-pmid-40575773"
       ]
     },
     {
@@ -119834,7 +119924,9 @@
         "paper-pmid-38244474",
         "paper-cfhr-tcm",
         "tcm-ds",
-        "tool-tcmnetpharma-workflow"
+        "tool-tcmnetpharma-workflow",
+        "paper-pmid-36941113",
+        "paper-pmid-35115127"
       ]
     },
     {
@@ -123431,7 +123523,7 @@
         "DOI": "https://doi.org/10.1002/cpe.5252"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "paper_title": "Deep learning models for diagnosing spleen and stomach diseases in smart Chinese medicine with cloud computing",
       "doi": "10.1002/cpe.5252",
       "year": 2021,
@@ -123455,7 +123547,8 @@
       "article_number": "e5252",
       "online_year": 2019,
       "related_ids": [
-        "paper-tcm2vec"
+        "paper-tcm2vec",
+        "paper-pmid-31056517"
       ]
     },
     {
@@ -127121,7 +127214,8 @@
         "paper-pmid-22610955",
         "paper-pmid-32047530",
         "paper-pmid-38694562",
-        "paper-pmid-24066007"
+        "paper-pmid-24066007",
+        "paper-pmid-36941113"
       ]
     },
     {
@@ -128643,7 +128737,7 @@
         "JP5470647B2": "https://patents.google.com/patent/JP5470647B2/ja"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "application_number": "JP2009042694A",
       "filing_date": "2009-02-25",
       "publication_date": "2010-09-09",
@@ -128664,6 +128758,9 @@
           "date": "2014-04-16",
           "source": "https://patents.google.com/patent/JP5470647B2/ja"
         }
+      ],
+      "related_ids": [
+        "pat-jp2021096687a"
       ]
     },
     {
@@ -130136,7 +130233,10 @@
       ],
       "license_note": "DataCite lists CC-BY-4.0. Check original sources and third-party terms separately.",
       "status": "published",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-40648644"
+      ]
     },
     {
       "id": "ds-tcm-atlas-dependence-audit",
@@ -131760,7 +131860,7 @@
       "year": 2022,
       "venue": "IEEE/ACM Trans Comput Biol Bioinform",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "19",
       "issue": "5",
       "pages": "2560-2571",
@@ -131779,7 +131879,8 @@
         "shanghan-gcn",
         "tcm-kllama",
         "surv-li2025-multi-metabolite",
-        "surv-zeng2024-sfdm"
+        "surv-zeng2024-sfdm",
+        "paper-pmid-40030577"
       ]
     },
     {
@@ -131823,7 +131924,7 @@
       "year": 2020,
       "venue": "Evid Based Complement Alternat Med",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "2020",
       "article_number": "9719872",
       "date": "2020.01.24",
@@ -131833,7 +131934,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-33363710",
-        "paper-pmid-41111998"
+        "paper-pmid-41111998",
+        "paper-pmid-32829446"
       ]
     },
     {
@@ -146434,7 +146536,8 @@
         "paper-pmid-27258404",
         "paper-pmid-31662790",
         "paper-pmid-26224335",
-        "mgcn-jep"
+        "mgcn-jep",
+        "paper-pmid-39615211"
       ]
     },
     {
@@ -148786,7 +148889,8 @@
       ],
       "related_ids": [
         "person-li-shao",
-        "patent-cn103823848a"
+        "patent-cn103823848a",
+        "thesis-tsinghua-zhou-fordnet"
       ]
     },
     {
@@ -153769,7 +153873,9 @@
       "related_ids": [
         "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9",
         "hist-2010-development-of-traditional-c",
-        "paper-doi-d3802b3792b5"
+        "paper-doi-d3802b3792b5",
+        "paper-pmid-40030577",
+        "paper-pmid-41456610"
       ]
     },
     {
@@ -168813,7 +168919,8 @@
       "verified_at": "2026-12-28",
       "related_ids": [
         "paper-pmid-28550741",
-        "tcm-kllama"
+        "tcm-kllama",
+        "ds-kiom-rx-api"
       ]
     },
     {
@@ -171786,7 +171893,9 @@
         "paper-pmid-35571074",
         "person-yakubo-shuji",
         "course-meiji-fukushin-workshop",
-        "paper-yakubo-abdominal-resistance-2015"
+        "paper-yakubo-abdominal-resistance-2015",
+        "course-mukogawa-kampo-2026",
+        "paper-pmid-42186740"
       ]
     },
     {
@@ -173908,7 +174017,9 @@
         "person-imoto-seiya",
         "person-ito-hidenori",
         "curriculum-kampo-2016-history",
-        "paper-pmid-35030376"
+        "paper-pmid-35030376",
+        "course-mukogawa-kampo-2026",
+        "paper-pmid-41953559"
       ]
     },
     {
@@ -193795,7 +193906,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-40030577",
-        "paper-pmid-38868426"
+        "paper-pmid-38868426",
+        "paper-spleen-cpe-2021"
       ]
     },
     {
@@ -193840,7 +193952,11 @@
       "related_ids": [
         "paper-traditional-chinese-medicine-2008-e0652043",
         "paper-pmid-31056517",
-        "paper-pmid-35115127"
+        "paper-pmid-35115127",
+        "paper-pmid-34570706",
+        "paper-pmid-29502851",
+        "tcm-symptom-norm",
+        "paper-pmid-15350620"
       ]
     },
     {
@@ -193893,7 +194009,17 @@
         "surv-gu2013",
         "paper-pmid-40794951",
         "tool-lq-herb-graph",
-        "pat-cn101744843a"
+        "pat-cn101744843a",
+        "surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235",
+        "hist-2010-drugcipher",
+        "paper-pmid-17804209",
+        "paper-pmid-36358954",
+        "paper-pmid-35003231",
+        "paper-pmid-34481072",
+        "paper-pmid-33631276",
+        "paper-ptm-2018",
+        "paper-pmid-33363710",
+        "paper-pmid-33551800"
       ]
     },
     {
@@ -193940,7 +194066,11 @@
         "paper-tcmllm-pr-2024",
         "hf-lingdan",
         "lingdan",
-        "lingdan-v2"
+        "lingdan-v2",
+        "paper-pmid-33264402",
+        "paper-pmid-24734118",
+        "hist-2021-automatic-construction-of-ch",
+        "paper-ptm-2018"
       ]
     },
     {
@@ -194028,7 +194158,12 @@
       "related_ids": [
         "paper-pmid-39175133",
         "surv-ai-empowering-traditional-chinese-medicine-2024-7d51c38c",
-        "paper-pmid-40575773"
+        "paper-pmid-40575773",
+        "paper-pmid-39558177",
+        "paper-pmid-30867892",
+        "paper-pmid-30380087",
+        "paper-pmid-34986599",
+        "paper-pmid-29589568"
       ]
     },
     {
@@ -194075,7 +194210,10 @@
       "related_ids": [
         "paper-pmid-33834186",
         "wang2019-meridian-ml",
-        "paper-pmid-41547391"
+        "paper-pmid-41547391",
+        "paper-pmid-29106634",
+        "paper-pmid-32351388",
+        "paper-pmid-36587232"
       ]
     },
     {
@@ -194117,7 +194255,13 @@
       "related_ids": [
         "paper-pmid-33834186",
         "paper-pmid-42956504",
-        "paper-pmid-29234434"
+        "paper-pmid-29234434",
+        "hist-2010-herb-network",
+        "paper-the-development-of-traditional-chinese-medicine-2021-22073e17",
+        "paper-pmid-38694562",
+        "paper-pmid-33631276",
+        "paper-doi-264b9ae72ca2",
+        "paper-pmid-37257707"
       ]
     },
     {
@@ -194286,7 +194430,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-35132326",
-        "paper-pmid-18481335"
+        "paper-pmid-18481335",
+        "paper-pmid-32047530"
       ]
     },
     {
@@ -194417,7 +194562,8 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-29027440"
+        "paper-pmid-29027440",
+        "surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9"
       ]
     },
     {
@@ -194464,7 +194610,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-23046537"
+        "paper-pmid-23046537",
+        "hist-2010-herb-network"
       ]
     },
     {
@@ -194512,7 +194659,8 @@
       "status": "published",
       "related_ids": [
         "paper-traditional-chinese-medicine-2008-e0652043",
-        "paper-pmid-23297551"
+        "paper-pmid-23297551",
+        "paper-pmid-17267151"
       ]
     },
     {
@@ -194688,7 +194836,8 @@
       "related_ids": [
         "paper-pmid-18481335",
         "paper-pmid-23093986",
-        "paper-pmid-26048045"
+        "paper-pmid-26048045",
+        "paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba"
       ]
     },
     {
@@ -194736,7 +194885,11 @@
       "related_ids": [
         "paper-tcmllm-pr-2024",
         "paper-pmid-35115127",
-        "paper-hpr-gtcl"
+        "paper-hpr-gtcl",
+        "paper-pmid-29502851",
+        "paper-pmid-30380087",
+        "tcm-ftp",
+        "tcm-kllama"
       ]
     },
     {
@@ -194786,7 +194939,8 @@
       "related_ids": [
         "surv-pmid-38197310",
         "paper-pmid-40385480",
-        "ds-herbpairiam"
+        "ds-herbpairiam",
+        "paper-pmid-39606265"
       ]
     },
     {
@@ -194882,7 +195036,8 @@
         "paper-pmid-33834186",
         "paper-pmid-36719094",
         "paper-traditional-chinese-medicine-2008-e0652043",
-        "paper-pmid-36941113"
+        "paper-pmid-36941113",
+        "paper-pmid-35003231"
       ]
     },
     {
@@ -194925,7 +195080,10 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-38867910",
-        "paper-pmid-42956504"
+        "paper-pmid-42956504",
+        "surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8",
+        "surv-pmid-37245871",
+        "paper-pmid-30380087"
       ]
     },
     {
@@ -194971,7 +195129,8 @@
         "paper-pmid-41895302",
         "ds-herb-efficacy-relations",
         "ds-tcm-semkg-v2",
-        "pat-cn102122325b"
+        "pat-cn102122325b",
+        "tcm-symptom-norm"
       ]
     },
     {
@@ -195067,7 +195226,8 @@
       "related_ids": [
         "ds-classic-formula-key",
         "ds-tcm-formula-names",
-        "pat-tw202211249a"
+        "pat-tw202211249a",
+        "pat-kr20110107918a"
       ]
     },
     {
@@ -195120,7 +195280,9 @@
       "related_ids": [
         "person-huang-shengteng",
         "pat-kr102276155b1",
-        "pat-twm627460u"
+        "pat-twm627460u",
+        "pat-twm617562u",
+        "pat-cn114187993a"
       ]
     },
     {
@@ -196038,6 +196200,1308 @@
         "tcmkg",
         "ds-chatmed-kg",
         "ds-tcm-mkg"
+      ]
+    },
+    {
+      "id": "paper-pmid-42186740",
+      "type": "resource",
+      "name": "Developing clinical skills assessment modules for traditional, complementary, and integrative medicine in Korea: a participatory action research study",
+      "title_zh": "如何给韩医临床技能考试设计评分表",
+      "summary_zh": "研究者为针刺、推拿等操作试做了四个考核模块，再通过访谈找出评分标准和考场布置里的问题。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3352/jeehp.2026.23.10",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42186740/",
+        "Europe PMC": "https://europepmc.org/article/MED/42186740",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311766/"
+      },
+      "doi": "10.3352/jeehp.2026.23.10",
+      "pmid": "42186740",
+      "paper_title": "Developing clinical skills assessment modules for traditional, complementary, and integrative medicine in Korea: a participatory action research study",
+      "authors": [
+        "Yoonjin Jeong",
+        "Seung Hwan Mun",
+        "Eunbyul Cho",
+        "Hye-Yoon Lee",
+        "Sang Woo Shin",
+        "Soyeon Kim",
+        "Eui-Hyoung Hwang",
+        "Man-Suk Hwang",
+        "Eunseok Kim",
+        "Jungyun Lee"
+      ],
+      "first_author": "Yoonjin Jeong",
+      "year": 2026,
+      "venue": "J Educ Eval Health Prof",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "23",
+      "article_number": "10",
+      "date": "2026.05.26",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "education-kampo-simulator-2009",
+        "paper-pmid-30174702"
+      ]
+    },
+    {
+      "id": "paper-pmid-41953559",
+      "type": "resource",
+      "name": "User Experience and Clinical Utility of a Smartphone-Based Application for Hwa-Byung Treatment: a protocol for a single-arm prospective pilot study",
+      "title_zh": "韩国研究者准备怎样测试火病管理应用",
+      "summary_zh": "这项研究方案计划让 30 人在原有照护基础上使用手机应用四周，记录日记、呼吸练习和使用体验。",
+      "tags": [
+        "herbal",
+        "literature",
+        "protocol"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3831/kpi.2026.29.1.118",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41953559/",
+        "Europe PMC": "https://europepmc.org/article/MED/41953559",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054850/"
+      },
+      "doi": "10.3831/kpi.2026.29.1.118",
+      "pmid": "41953559",
+      "paper_title": "User Experience and Clinical Utility of a Smartphone-Based Application for Hwa-Byung Treatment: a protocol for a single-arm prospective pilot study",
+      "authors": [
+        "Chan-Young Kwon",
+        "Boram Lee",
+        "Minjae Kim",
+        "Dohee Yoon"
+      ],
+      "first_author": "Chan-Young Kwon",
+      "year": 2026,
+      "venue": "J Pharmacopuncture",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "1",
+      "pages": "118-125",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "document_type": "Study protocol",
+      "status": "published",
+      "related_ids": [
+        "kampo-undergraduate-practice-2025"
+      ]
+    },
+    {
+      "id": "paper-pmid-40648644",
+      "type": "resource",
+      "name": "The Knowledge, Attitudes, and Experiences of Traditional Korean Medicine Doctors in the Spontaneous Reporting of Adverse Drug Events: A Cross-Sectional Survey",
+      "title_zh": "韩医师知道怎样报告药物不良事件吗",
+      "summary_zh": "1,021 名韩医师完成问卷，只有约 5% 表示自己曾提交不良事件报告。研究还调查了报告流程中的困难。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/healthcare13131620",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40648644/",
+        "Europe PMC": "https://europepmc.org/article/MED/40648644",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250134/"
+      },
+      "doi": "10.3390/healthcare13131620",
+      "pmid": "40648644",
+      "paper_title": "The Knowledge, Attitudes, and Experiences of Traditional Korean Medicine Doctors in the Spontaneous Reporting of Adverse Drug Events: A Cross-Sectional Survey",
+      "authors": [
+        "Mikyung Kim",
+        "Hyunkyung Sung",
+        "Jiyun Jung",
+        "Dongjun Choi"
+      ],
+      "first_author": "Mikyung Kim",
+      "year": 2025,
+      "venue": "Healthcare (Basel)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "13",
+      "issue": "13",
+      "article_number": "1620",
+      "date": "2025.07.07",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-kampo-jader-reporting",
+        "ds-kampo-adr-graph"
+      ]
+    },
+    {
+      "id": "paper-pmid-39153935",
+      "type": "resource",
+      "name": "A survey on the real-world clinical utilization of a traditional acupuncture in Republic of Korea: Sa-am acupuncture",
+      "title_zh": "韩国诊所怎样使用舍岩针法",
+      "summary_zh": "作者分析了 572 份回复，了解舍岩针法在诊所的使用情境和常见搭配。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.joim.2024.07.005",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39153935/",
+        "Europe PMC": "https://europepmc.org/article/MED/39153935"
+      },
+      "doi": "10.1016/j.joim.2024.07.005",
+      "pmid": "39153935",
+      "paper_title": "A survey on the real-world clinical utilization of a traditional acupuncture in Republic of Korea: Sa-am acupuncture",
+      "authors": [
+        "Ji-Yeun Park",
+        "Ye-Seul Lee",
+        "Hi-Joon Park",
+        "Seungmin Kathy Lee",
+        "Ji-Won Lee",
+        "Song-Yi Kim"
+      ],
+      "first_author": "Ji-Yeun Park",
+      "year": 2024,
+      "venue": "J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "22",
+      "issue": "5",
+      "pages": "570-578",
+      "date": "2024.07.31",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-25380563"
+      ]
+    },
+    {
+      "id": "paper-pmid-30174702",
+      "type": "survey",
+      "name": "韩医研究常用哪些现代检查设备",
+      "title_zh": "韩医研究常用哪些现代检查设备",
+      "summary_zh": "综述检索了 2012 至 2016 年发表的研究，按设备种类整理诊断与评价方法，包括磁共振和 X 线检查。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2018/3987019",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30174702/",
+        "Europe PMC": "https://europepmc.org/article/MED/30174702",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6106956/"
+      },
+      "doi": "10.1155/2018/3987019",
+      "pmid": "30174702",
+      "paper_title": "The Utilization of Medical Devices by Traditional Korean Medicine Doctors Investigated through Traditional Korean Medicine Clinical Studies",
+      "authors": [
+        "Soo-Hyun Sung",
+        "Hee-Ju Sim",
+        "Eu-Gene Kim",
+        "Angela Dongmin Sung",
+        "Jung-Youn Park",
+        "Byung-Cheul Shin",
+        "Min-Jung Park",
+        "Chang Hyun Han",
+        "Jang-Kyung Park"
+      ],
+      "first_author": "Soo-Hyun Sung",
+      "year": 2018,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2018",
+      "article_number": "3987019",
+      "date": "2018.08.09",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42186740"
+      ]
+    },
+    {
+      "id": "paper-pmid-41110515",
+      "type": "resource",
+      "name": "Cross-Cultural Exchange in Pharmacy Practice: An International APPE Experience in Japan",
+      "title_zh": "日本药学实践课怎样安排汉方药房见习",
+      "summary_zh": "文章介绍跨国药学实践课程，把城市汉方药房跟诊观察和乡村居家照护见习安排在同一个项目中。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.ajpe.2025.101888",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41110515/",
+        "Europe PMC": "https://europepmc.org/article/MED/41110515"
+      },
+      "doi": "10.1016/j.ajpe.2025.101888",
+      "pmid": "41110515",
+      "paper_title": "Cross-Cultural Exchange in Pharmacy Practice: An International APPE Experience in Japan",
+      "authors": [
+        "Mikiko Y Takeda",
+        "Tracy Hunter",
+        "Barry E Bleske",
+        "Donald Godwin",
+        "Mana Miyakoda",
+        "Shintaro Fumoto",
+        "Hirotaka Miyamoto",
+        "Kaname Ohyama",
+        "Tomoaki Kurosaki",
+        "Mikiro Nakashima",
+        "Koyo Nishida"
+      ],
+      "first_author": "Mikiko Y Takeda",
+      "year": 2025,
+      "venue": "Am J Pharm Educ",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "89",
+      "issue": "12",
+      "article_number": "101888",
+      "date": "2025.10.17",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "course-mukogawa-kampo-2026",
+        "paper-pmid-36961400"
+      ]
+    },
+    {
+      "id": "paper-pmid-30302138",
+      "type": "survey",
+      "name": "日本牙科教学怎样引入汉方药",
+      "title_zh": "日本牙科教学怎样引入汉方药",
+      "summary_zh": "综述从日本牙科教育和口腔用药的背景出发，梳理汉方知识怎样进入课程与专业资料。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jdsr.2018.03.004",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/30302138/",
+        "Europe PMC": "https://europepmc.org/article/MED/30302138",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6175774/"
+      },
+      "doi": "10.1016/j.jdsr.2018.03.004",
+      "pmid": "30302138",
+      "paper_title": "Introduction to Kampo medicine for dental treatment - Oral pharmacotherapy that utilizes the advantages of Western and Kampo medicines",
+      "authors": [
+        "Pao-Li Wang",
+        "Akihiro Kaneko"
+      ],
+      "first_author": "Pao-Li Wang",
+      "year": 2018,
+      "venue": "Jpn Dent Sci Rev",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "54",
+      "issue": "4",
+      "pages": "197-204",
+      "date": "2018.08.25",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "course-mukogawa-kampo-2026"
+      ]
+    },
+    {
+      "id": "paper-pmid-36961400",
+      "type": "survey",
+      "name": "日本汉方怎样进入常规医疗服务",
+      "title_zh": "日本汉方怎样进入常规医疗服务",
+      "summary_zh": "叙述性综述从人口老龄化、医师培养和药房服务几个角度，介绍日本汉方与现代医疗的衔接。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/jicm.2022.0643",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36961400/",
+        "Europe PMC": "https://europepmc.org/article/MED/36961400",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10280171/"
+      },
+      "doi": "10.1089/jicm.2022.0643",
+      "pmid": "36961400",
+      "paper_title": "The Integration of Traditional Medicine with Conventional Biomedicine: A Narrative Review of the Japanese Perspective",
+      "authors": [
+        "Tetsuhiro Yoshino",
+        "Akihiko Kashio",
+        "Yoshihiro Terasawa",
+        "Marina Hachiki",
+        "Ryo Yoshinaga",
+        "Ryutaro Arita"
+      ],
+      "first_author": "Tetsuhiro Yoshino",
+      "year": 2023,
+      "venue": "J Integr Complement Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "6-7",
+      "pages": "372-379",
+      "date": "2023.03.24",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-41110515",
+        "paper-pmid-23476682"
+      ]
+    },
+    {
+      "id": "paper-pmid-25380563",
+      "type": "resource",
+      "name": "Changes in attitudes toward and patterns in traditional Korean medicine among the general population in South Korea: a comparison between 2008 and 2011",
+      "title_zh": "韩国公众使用韩医服务的习惯怎样变化",
+      "summary_zh": "研究用不同时期的调查比较公众对韩医的态度、就诊频次和就诊目的。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/1472-6882-14-436",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25380563/",
+        "Europe PMC": "https://europepmc.org/article/MED/25380563",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4233081/"
+      },
+      "doi": "10.1186/1472-6882-14-436",
+      "pmid": "25380563",
+      "paper_title": "Changes in attitudes toward and patterns in traditional Korean medicine among the general population in South Korea: a comparison between 2008 and 2011",
+      "authors": [
+        "Jong-Min Woo",
+        "Eun-Ji Park",
+        "Minhee Lee",
+        "Miyoung Ahn",
+        "Soohyun Kwon",
+        "Ki Hoon Koo"
+      ],
+      "first_author": "Jong-Min Woo",
+      "year": 2014,
+      "venue": "BMC Complement Altern Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "14",
+      "article_number": "436",
+      "date": "2014.11.07",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba",
+        "paper-pmid-39153935",
+        "paper-pmid-23476682"
+      ]
+    },
+    {
+      "id": "paper-pmid-23476682",
+      "type": "resource",
+      "name": "Medical practices and attitudes of dual-licensed medical doctors in Korea",
+      "title_zh": "同时持有两类执照的韩国医生怎样安排诊疗",
+      "summary_zh": "问卷调查了解双执照医生怎样在诊断、患者沟通和治疗环节选择不同的医学方法。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2013/183643",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23476682/",
+        "Europe PMC": "https://europepmc.org/article/MED/23476682",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3576794/"
+      },
+      "doi": "10.1155/2013/183643",
+      "pmid": "23476682",
+      "paper_title": "Medical practices and attitudes of dual-licensed medical doctors in Korea",
+      "authors": [
+        "Jiseon Ryu",
+        "Byunghee Choi",
+        "Byungmook Lim",
+        "Sina Kim",
+        "Youngju Yun"
+      ],
+      "first_author": "Jiseon Ryu",
+      "year": 2013,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2013",
+      "article_number": "183643",
+      "date": "2013.02.05",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-25380563",
+        "paper-pmid-36961400"
+      ]
+    },
+    {
+      "id": "pat-twm617562u",
+      "type": "patent",
+      "name": "怎样合并复方与单方里的同一种药材",
+      "original_title": "A device of intelligent prescription for traditional chinese medicine",
+      "venue": "TWM617562U",
+      "year": 2021,
+      "date": "2021.10.01",
+      "orgs": [
+        "中國醫藥大學",
+        "臺北醫學大學"
+      ],
+      "inventors": [
+        "黃升騰",
+        "黃維德",
+        "歐世宸",
+        "洪皓脩",
+        "洪暉鈞",
+        "張瀞文"
+      ],
+      "application_number": "TW109212034U",
+      "priority_date": "2020-09-14",
+      "filing_date": "2020-09-14",
+      "publication_date": "2021-10-01",
+      "patent_family_id": "79602828",
+      "summary_zh": "台湾地区的实用新型把方剂组成和原始用量保存在资料库中，输入多张方剂后，可以按药材对照重复项。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "formula"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/TWM617562U/en"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-tw202211249a",
+        "pat-cn114187993a",
+        "pat-cn119905209a"
+      ]
+    },
+    {
+      "id": "pat-jp2021096687a",
+      "type": "patent",
+      "name": "日本生药筛选装置与程序",
+      "original_title": "Device and program for selecting herbal medicine",
+      "venue": "JP2021096687A",
+      "year": 2021,
+      "date": "2021.06.24",
+      "orgs": [
+        "SHINMEIWA KK"
+      ],
+      "inventors": [
+        "伊藤譲",
+        "伊藤喜子",
+        "山路祐子",
+        "宇佐美文"
+      ],
+      "application_number": "JP2019228177A",
+      "priority_date": "2019-12-18",
+      "filing_date": "2019-12-18",
+      "publication_date": "2021-06-24",
+      "patent_family_id": "76431441",
+      "summary_zh": "日本申请把生药选择写成装置和程序。公开文本与授权文本可按同一个申请号核对。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "formula"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/JP2021096687A/en",
+        "JP7418795B2": "https://patents.google.com/patent/JP7418795B2/ja"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "JP7418795B2",
+          "date": "2024-01-22",
+          "application_number": "JP2019228177A",
+          "source": "https://patents.google.com/patent/JP7418795B2/ja"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "patent-jp2010198343a"
+      ]
+    },
+    {
+      "id": "pat-kr20030013694a",
+      "type": "patent",
+      "name": "韩药处方怎样传递到下一个环节",
+      "original_title": "korean medicine prescription transfering process",
+      "venue": "KR20030013694A",
+      "year": 2003,
+      "date": "2003.02.15",
+      "orgs": [
+        "(주)하니케어"
+      ],
+      "inventors": [
+        "이세훈"
+      ],
+      "application_number": "KR1020010047831A",
+      "priority_date": "2001-08-09",
+      "filing_date": "2001-08-09",
+      "publication_date": "2003-02-15",
+      "patent_family_id": "27718424",
+      "summary_zh": "这份韩国早期申请记录了韩药处方的传递流程，可用于追溯处方信息怎样从开方端进入后续环节。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "formula"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR20030013694A/en"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr20110107918a"
+      ]
+    },
+    {
+      "id": "pat-kr20110107918a",
+      "type": "patent",
+      "name": "按已有处方自动调配韩药",
+      "original_title": "Chinese medicine automatic preparation system and herbal method according to herbal prescription",
+      "venue": "KR20110107918A",
+      "year": 2011,
+      "date": "2011.10.05",
+      "orgs": [
+        "디엔씨엔지니어링 주식회사"
+      ],
+      "inventors": [
+        "이윤석"
+      ],
+      "application_number": "KR1020100027093A",
+      "priority_date": "2010-03-26",
+      "filing_date": "2010-03-26",
+      "publication_date": "2011-10-05",
+      "patent_family_id": "45218024",
+      "summary_zh": "这份申请从已经开出的方剂出发，说明如何用设备完成后续调配。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "formula"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR20110107918A/en"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr20030013694a",
+        "pat-kr102276155b1"
+      ]
+    },
+    {
+      "id": "pat-cn119905209a",
+      "type": "patent",
+      "name": "中药配方的总量检查与信息传递",
+      "original_title": "一种中药配方信息管理与通信系统及方法",
+      "venue": "CN119905209A",
+      "year": 2025,
+      "date": "2025.04.29",
+      "orgs": [
+        "703rd Research Institute of CSIC"
+      ],
+      "inventors": [
+        "高斌",
+        "王翠鸣",
+        "唐晓彬",
+        "金磊",
+        "刘亮亮",
+        "王震",
+        "曲媛",
+        "魏骁"
+      ],
+      "application_number": "CN202411986456.XA",
+      "priority_date": "2024-12-31",
+      "filing_date": "2024-12-31",
+      "publication_date": "2025-04-29",
+      "patent_family_id": "95465966",
+      "summary_zh": "系统管理用户及配方信息，在传递前对处方总量等项目做检查。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "formula"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN119905209A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-twm617562u"
+      ]
+    },
+    {
+      "id": "pat-cn114187993a",
+      "type": "patent",
+      "name": "一张处方里多张复方的组成怎样核对",
+      "original_title": "一种中医智能处方系统及方法",
+      "venue": "CN114187993A",
+      "year": 2022,
+      "date": "2022.03.15",
+      "orgs": [
+        "Hong Mingqi",
+        "Taipei Medical University"
+      ],
+      "inventors": [
+        "黄升腾",
+        "黄维德",
+        "欧世宸",
+        "洪皓修",
+        "洪晖钧",
+        "张瀞文"
+      ],
+      "application_number": "CN202010959279.1A",
+      "priority_date": "2020-09-14",
+      "filing_date": "2020-09-14",
+      "publication_date": "2022-03-15",
+      "patent_family_id": "80600758",
+      "summary_zh": "申请描述如何通过数据库展开复方和单方的组成，再用服务器处理同一处方中的多项输入。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "formula"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN114187993A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-tw202211249a",
+        "pat-twm617562u"
+      ]
+    },
+    {
+      "id": "paper-kiom-ripplenet",
+      "type": "resource",
+      "name": "Construction of Korean Medicine Knowledge Graph and Development of Prescription Recommendation System based on RippleNet",
+      "paper_title": "Construction of Korean Medicine Knowledge Graph and Development of Prescription Recommendation System based on RippleNet",
+      "title_zh": "RippleNet 怎样在韩医知识图谱中筛选方剂",
+      "summary_zh": "作者用 TM-MC 资料建立含 16,977 个节点、142,924 条边的图谱，让模型沿图中的多条路径为方剂排序。",
+      "year": 2025,
+      "authors": [
+        "Sang-Kyun Kim",
+        "DongHyoung Lee",
+        "Anna Kim",
+        "SeJin Nam"
+      ],
+      "first_author": "Sang-Kyun Kim",
+      "links": {
+        "原始题录": "https://www.jkom.org/journal/view.php?doi=10.13048/jkm.25017",
+        "DOI": "https://doi.org/10.13048/jkm.25017",
+        "韩国引文索引": "https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205085"
+      },
+      "venue": "The Journal of Korean Medicine",
+      "tags": [
+        "formula",
+        "machine-learning"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Public bibliographic record. Check with the publisher before reusing text, figures or data.",
+      "doi": "10.13048/jkm.25017",
+      "pages": "51-62",
+      "volume": "46",
+      "issue": "2",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "date": "2025.06.01",
+      "related_ids": [
+        "person-kiom-0635",
+        "person-kiom-1300",
+        "paper-pmid-34481072",
+        "paper-pmid-38694562",
+        "paper-pmid-33264402",
+        "ds-tm-mc",
+        "paper-kiom-ontology-support"
+      ]
+    },
+    {
+      "id": "paper-kiom-ontology-support",
+      "type": "resource",
+      "name": "Construction of Prescription Support System Based on Korean Medicine Ontology",
+      "paper_title": "Construction of Prescription Support System Based on Korean Medicine Ontology",
+      "title_zh": "怎样把韩医教材里的概念用在处方检索中",
+      "summary_zh": "作者把教材中整理的 OWL 本体转换成关系表，方便系统按症状检索方剂，并与其他软件交换信息。",
+      "year": 2020,
+      "authors": [
+        "김상균",
+        "이승호",
+        "김태홍",
+        "김안나",
+        "장윤지",
+        "이상훈"
+      ],
+      "first_author": "김상균",
+      "links": {
+        "原始题录": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002617152",
+        "DOI": "https://doi.org/10.34163/jkits.2020.15.4.011"
+      },
+      "venue": "한국지식정보기술학회 논문지",
+      "tags": [
+        "formula",
+        "kg"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Public bibliographic record. Check with the publisher before reusing text, figures or data.",
+      "doi": "10.34163/jkits.2020.15.4.011",
+      "pages": "561-571",
+      "volume": "15",
+      "issue": "4",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-kiom-0635",
+        "person-kiom-1300",
+        "paper-kiom-ripplenet",
+        "paper-kiom-herb-normalization",
+        "paper-kiom-basic-ontology",
+        "ds-kiom-rx-api"
+      ]
+    },
+    {
+      "id": "paper-kiom-herb-normalization",
+      "type": "resource",
+      "name": "Status Analysis of Medicinal Materials Constituting Prescriptions in Internal Medicine Textbooks of Korean Medicine University",
+      "paper_title": "Status Analysis of Medicinal Materials Constituting Prescriptions in Internal Medicine Textbooks of Korean Medicine University",
+      "title_zh": "五本韩医内科学教材怎样统一药材名称",
+      "summary_zh": "作者处理异体编码和同义词，把药材名与炮制方法分开，再统计五本教材中的配方用药。",
+      "year": 2021,
+      "authors": [
+        "김상균"
+      ],
+      "first_author": "김상균",
+      "links": {
+        "原始题录": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002769681",
+        "DOI": "https://doi.org/10.34163/jkits.2021.16.5.016"
+      },
+      "venue": "한국지식정보기술학회 논문지",
+      "tags": [
+        "formula",
+        "kg"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Public bibliographic record. Check with the publisher before reusing text, figures or data.",
+      "doi": "10.34163/jkits.2021.16.5.016",
+      "pages": "1059-1066",
+      "volume": "16",
+      "issue": "5",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-kiom-0635",
+        "paper-kiom-ontology-support",
+        "ds-kiom-herbs-api"
+      ]
+    },
+    {
+      "id": "paper-kiom-basic-ontology",
+      "type": "resource",
+      "name": "Traditional Korean Medicine Diagnosis System Based on Basic Ontology",
+      "paper_title": "Traditional Korean Medicine Diagnosis System Based on Basic Ontology",
+      "title_zh": "韩医诊断原型怎样比较症状、舌象和脉象",
+      "summary_zh": "研究将症状、舌象和脉象作为输入，通过基础本体推理和相似度计算产生候选结果。",
+      "year": 2010,
+      "authors": [
+        "김상균",
+        "장현철",
+        "김진현",
+        "오용택",
+        "김철",
+        "예상준",
+        "송미영"
+      ],
+      "first_author": "김상균",
+      "links": {
+        "原始题录": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART001502587"
+      },
+      "venue": "동의생리병리학회지",
+      "tags": [
+        "formula",
+        "kg"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Public bibliographic record. Check with the publisher before reusing text, figures or data.",
+      "pages": "1111-1116",
+      "volume": "24",
+      "issue": "6",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-kiom-0635",
+        "paper-kiom-ontology-support"
+      ]
+    },
+    {
+      "id": "thesis-tsinghua-zhou-fordnet",
+      "type": "resource",
+      "name": "Research on the Experience of Famous Doctors’s Prescription and Mechanism of Action of Traditional Chinese Medicine Based on Biological Network",
+      "paper_title": "Research on the Experience of Famous Doctors’s Prescription and Mechanism of Action of Traditional Chinese Medicine Based on Biological Network",
+      "title_zh": "周武爱博士论文中的 FordNet 与名医处方经验",
+      "summary_zh": "论文把病历表型与生物网络放在一起，说明 FordNet 怎样把诊断记录联系到候选方剂，再选取具体方剂讨论作用机制。",
+      "year": 2022,
+      "authors": [
+        "周武爱"
+      ],
+      "first_author": "周武爱",
+      "links": {
+        "原始题录": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=277798"
+      },
+      "venue": "清华大学自动化系",
+      "tags": [
+        "formula",
+        "machine-learning"
+      ],
+      "access": "public-listing",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Public bibliographic record. Check with the publisher before reusing text, figures or data.",
+      "document_type": "Doctoral thesis",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "supervisor": "李梢",
+      "supervisor_source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=277798",
+      "defense_date": "2022-05-19",
+      "degree": "博士",
+      "degree_year": 2022,
+      "related_ids": [
+        "person-li-shao",
+        "paper-pmid-34481072",
+        "thesis-tsinghua-gong-multimodal",
+        "patent-cn110929511b"
+      ]
+    },
+    {
+      "id": "thesis-tsinghua-gong-multimodal",
+      "type": "resource",
+      "name": "Research on an Intelligent Prescription Recommendation System for Spleen and Stomach Diseases Integrating Multimodal and Multilevel Information",
+      "paper_title": "Research on an Intelligent Prescription Recommendation System for Spleen and Stomach Diseases Integrating Multimodal and Multilevel Information",
+      "title_zh": "龚广宇硕士论文怎样把舌图、脉象和文字用于处方推荐",
+      "summary_zh": "研究用图像模型提取舌象特征，再与诊断描述、脉象标签和药材关系图结合，研究脾胃病的多标签推荐。",
+      "year": 2025,
+      "authors": [
+        "龚广宇"
+      ],
+      "first_author": "龚广宇",
+      "links": {
+        "原始题录": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=302028"
+      },
+      "venue": "清华大学自动化系",
+      "tags": [
+        "formula",
+        "machine-learning"
+      ],
+      "access": "public-listing",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Public bibliographic record. Check with the publisher before reusing text, figures or data.",
+      "document_type": "Master's thesis",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "supervisor": "李梢",
+      "supervisor_source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=302028",
+      "defense_date": "2025-05-07",
+      "degree": "硕士",
+      "degree_year": 2025,
+      "related_ids": [
+        "person-li-shao",
+        "thesis-tsinghua-zhou-fordnet",
+        "paper-pmid-34481072",
+        "pat-cn122436116"
+      ]
+    },
+    {
+      "id": "person-kiom-0635",
+      "name": "김상균",
+      "type": "person",
+      "section": "科研院所",
+      "venue": "韩国韩医学研究院",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "links": {
+        "机构主页": "https://kiom.re.kr/organization/department/0635?d=D00072&mid=a10604020502",
+        "研究院成果表": "https://kiom.re.kr/organizationEng/department/0635?d=D00085&mid=a20103020302",
+        "处方推荐论文": "https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205085"
+      },
+      "year": 2026,
+      "year_basis": "公开机构资料核对年",
+      "summary_zh": "김상균研究怎样把韩医概念组织成计算机能查询的关系。从教材术语规范、处方检索到 RippleNet 推荐，可以沿四篇论文追踪方法变化。",
+      "license_note": "Public academic profile. Check current appointments and admissions separately.",
+      "tags": [
+        "researcher"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-kiom-ripplenet",
+        "paper-kiom-ontology-support",
+        "paper-kiom-herb-normalization",
+        "paper-kiom-basic-ontology",
+        "paper-tm-mc-2015",
+        "paper-tm-mc-2024"
+      ]
+    },
+    {
+      "id": "person-kiom-1300",
+      "name": "김안나",
+      "type": "person",
+      "section": "科研院所",
+      "venue": "韩国韩医学研究院",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "links": {
+        "机构主页": "https://kiom.re.kr/organization/department/1300?d=D00085&mid=a10604020302",
+        "研究院成果表": "https://kiom.re.kr/organizationEng/department/1300?d=D00085&mid=a20103020302",
+        "处方推荐论文": "https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205085"
+      },
+      "year": 2026,
+      "year_basis": "公开机构资料核对年",
+      "summary_zh": "김안나研究韩医知识表示和信息标准化。她参与 TM-MC、基于本体的处方系统和 RippleNet 推荐研究。",
+      "license_note": "Public academic profile. Check current appointments and admissions separately.",
+      "tags": [
+        "researcher"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-kiom-ripplenet",
+        "paper-kiom-ontology-support",
+        "paper-tm-mc-2015",
+        "paper-tm-mc-2024"
+      ]
+    },
+    {
+      "id": "ds-kiom-rx-api",
+      "name": "KIOM prescription lookup API",
+      "title_zh": "韩医处方检索接口",
+      "type": "dataset",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "venue": "韩国韩医学研究院",
+      "tags": [
+        "dataset",
+        "east-asian-tm",
+        "api"
+      ],
+      "summary_zh": "用方名查处方列表，再凭处方代码查组成药材和文献出处。支持韩文与汉字名称。",
+      "links": {
+        "开放数据门户": "https://www.data.go.kr/data/15179472/openapi.do"
+      },
+      "year_basis": "开放数据门户的修订日期",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The portal lists free use with no stated scope restriction. Check third-party content separately.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "version": "2026-12-10",
+      "date": "2026.12.10",
+      "related_ids": [
+        "ds-kiom-herbs-api",
+        "ds-kiom-ctd-api",
+        "ds-kiom-papers-api",
+        "ds-kdc-formula-study",
+        "ds-korean-medicine-prescription",
+        "paper-kiom-ontology-support",
+        "paper-pmid-38868426"
+      ]
+    },
+    {
+      "id": "ds-kiom-herbs-api",
+      "name": "KIOM multilingual medicinal material API",
+      "title_zh": "韩医药材多语名称与图像接口",
+      "type": "dataset",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "venue": "韩国韩医学研究院",
+      "tags": [
+        "dataset",
+        "east-asian-tm",
+        "api"
+      ],
+      "summary_zh": "同一条记录提供韩文、汉字、拉丁文和英文名，还列出药用部位、分类信息和图片。",
+      "links": {
+        "开放数据门户": "https://www.data.go.kr/data/15179466/openapi.do"
+      },
+      "year_basis": "开放数据门户的修订日期",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The portal lists free use with no stated scope restriction. Check third-party content separately.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "version": "2026-12-10",
+      "date": "2026.12.10",
+      "related_ids": [
+        "ds-kiom-rx-api",
+        "ds-kumamoto-botanical",
+        "paper-kiom-herb-normalization"
+      ]
+    },
+    {
+      "id": "ds-kiom-ctd-api",
+      "name": "KIOM compounds, targets and diseases API",
+      "title_zh": "从药材查成分、靶点和疾病的三组接口",
+      "type": "dataset",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "venue": "韩国韩医学研究院",
+      "tags": [
+        "dataset",
+        "east-asian-tm",
+        "api"
+      ],
+      "summary_zh": "按药材查成分，按成分查靶点，再查靶点关联的疾病。记录提供 PubChem CID 等标识和证据来源。",
+      "links": {
+        "开放数据门户": "https://www.data.go.kr/data/15179482/openapi.do"
+      },
+      "year_basis": "开放数据门户的修订日期",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The portal lists free use with no stated scope restriction. Check third-party content separately.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "version": "2026-12-10",
+      "date": "2026.12.10",
+      "related_ids": [
+        "ds-kiom-rx-api",
+        "ds-tm-mc",
+        "ds-sofda",
+        "paper-kampodb-2018"
+      ]
+    },
+    {
+      "id": "ds-kiom-papers-api",
+      "name": "KIOM bibliographic and abstract API",
+      "title_zh": "韩医研究的英文论文检索接口",
+      "type": "dataset",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "venue": "韩国韩医学研究院",
+      "tags": [
+        "dataset",
+        "east-asian-tm",
+        "api"
+      ],
+      "summary_zh": "查询针刺和韩药相关英文题录与摘要。读者可以凭 PMC 编号返回档案，继续核对版本和原文许可。",
+      "links": {
+        "开放数据门户": "https://www.data.go.kr/data/15179486/openapi.do"
+      },
+      "year_basis": "开放数据门户的修订日期",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The portal lists free use with no stated scope restriction. Check third-party content separately.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "version": "2026-12-10",
+      "date": "2026.12.10",
+      "related_ids": [
+        "ds-oasis-kiom",
+        "ds-kiom-rx-api"
+      ]
+    },
+    {
+      "id": "ds-kiom-classics-api",
+      "name": "KIOM historical texts, translations and QA API",
+      "title_zh": "韩医古籍原文、韩译与问答接口",
+      "type": "dataset",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "venue": "韩国韩医学研究院",
+      "tags": [
+        "dataset",
+        "east-asian-tm",
+        "api"
+      ],
+      "summary_zh": "古籍服务分别提供汉文与韩译对照、内容摘要和问答。适合查同一段文字在不同任务中怎样表达。",
+      "links": {
+        "开放数据门户": "https://www.data.go.kr/data/15179584/openapi.do"
+      },
+      "year_basis": "开放数据门户的修订日期",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The portal lists free use with no stated scope restriction. Check third-party content separately.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "version": "2026-12-10",
+      "date": "2026.12.10",
+      "related_ids": [
+        "ds-kiom-mediclassics-guide",
+        "ds-km-classics-qa",
+        "ds-toyama-zhenglei-bencao"
+      ]
+    },
+    {
+      "id": "ds-toyama-zhenglei-bencao",
+      "name": "Toyama Japanese translation of Zhenglei Bencao",
+      "title_zh": "富山大学《证类本草》日译数据库",
+      "type": "dataset",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "orgs": [
+        "富山大学和汉医药学综合研究所"
+      ],
+      "venue": "富山大学和汉医药学综合研究所",
+      "tags": [
+        "dataset",
+        "east-asian-tm"
+      ],
+      "summary_zh": "馆方说明原书共 31 卷，约含 1,700 种药物和相关条目。项目将汉文古籍译成日文，适合追踪药材名称的历史变化。",
+      "links": {
+        "项目页": "https://ethmed.toyama-wakan.net/honzou",
+        "资料馆说明": "https://www.inm.u-toyama.ac.jp/mmmw/dbs.html"
+      },
+      "year_basis": "公开说明更新年或本轮核对年",
+      "access": "check-provider",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Permission is required for museum images. Translation rights require a separate check.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-ethmedmmm",
+        "ds-kiom-classics-api",
+        "ds-toyama-wakan-wiki"
+      ]
+    },
+    {
+      "id": "ds-toyama-wakan-wiki",
+      "name": "Toyama Wakan Wiki and Honzo Tsugan",
+      "title_zh": "富山大学和汉药 Wiki 与《本草通串》",
+      "type": "dataset",
+      "year": 2025,
+      "section": "东亚传统医学",
+      "orgs": [
+        "富山大学和汉医药学综合研究所"
+      ],
+      "venue": "富山大学和汉医药学综合研究所",
+      "tags": [
+        "dataset",
+        "east-asian-tm"
+      ],
+      "summary_zh": "把综述、天然化合物、研究样品的液相色谱质谱分析结果和江户时期《本草通串》扫描资料放在同一入口。",
+      "links": {
+        "和汉药 Wiki": "https://www.inm.u-toyama.ac.jp/wiki/",
+        "校方总目录": "https://www.inm.u-toyama.ac.jp/database/"
+      },
+      "year_basis": "公开说明更新年或本轮核对年",
+      "access": "public-portal",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Check terms for each scan, linked repository and analytical record.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-toyama-zhenglei-bencao",
+        "ds-tradmpd",
+        "ds-kampodb"
+      ]
+    },
+    {
+      "id": "ds-kumamoto-botanical",
+      "name": "Kumamoto botanical directory of Kampo plants",
+      "title_zh": "熊本大学药用植物园的汉方植物图鉴",
+      "type": "dataset",
+      "year": 2026,
+      "section": "东亚传统医学",
+      "orgs": [
+        "熊本大学药学部药用植物园"
+      ],
+      "venue": "熊本大学药学部药用植物园",
+      "tags": [
+        "dataset",
+        "east-asian-tm"
+      ],
+      "summary_zh": "从日本汉方用植物名录进入物种页，可以对照日文名、拉丁学名、科属和图像。半夏条目还提供语音导览。",
+      "links": {
+        "图鉴": "https://www.pharm.kumamoto-u.ac.jp/yakusodb/cat1/",
+        "半夏样例": "https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/003355.php"
+      },
+      "year_basis": "公开说明更新年或本轮核对年",
+      "access": "public-portal",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Bulk reuse of images or audio has not been verified.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-kiom-herbs-api",
+        "ds-ethmedmmm",
+        "course-mukogawa-kampo-2026"
+      ]
+    },
+    {
+      "id": "course-mukogawa-kampo-2026",
+      "type": "resource",
+      "name": "武库川女子大学 2026 年汉方治疗学课程大纲",
+      "title_zh": "武库川女子大学 2026 年汉方治疗学课程大纲",
+      "year": 2026,
+      "orgs": [
+        "武库川女子大学"
+      ],
+      "venue": "武库川女子大学",
+      "tags": [
+        "course"
+      ],
+      "links": {
+        "课程大纲": "https://www.mukogawa-u.ac.jp/~kyoumuka/syllabus/2026/html/111010890.html"
+      },
+      "summary_zh": "这门一学分的日语课采用点播教学。15 次课从基础理论和辨证入手，逐步转入分系统的案例和药师考试题。",
+      "access": "public-listing",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Public syllabus only. Verify course access and redistribution rights with the university.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-kumamoto-botanical",
+        "kampo-undergraduate-practice-2025",
+        "education-kampo-simulator-2009",
+        "paper-pmid-27619018",
+        "paper-pmid-41110515",
+        "paper-pmid-30302138"
       ]
     }
   ]

@@ -1592,6 +1592,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[TCMPR]({index['tool-xdong-tcmpr']['links']['固定版本']}) | "
                      f"[{t('检查训练集划分', 'Check splits')}]({index['ds-tcm-prescription-split-audit']['links']['版本 DOI']}) · "
                      f"[{t('代码、指标和专利', 'Code, metrics and patents')}]({guide}) |")
+    if {"ds-kiom-rx-api", "paper-kiom-ripplenet", "thesis-tsinghua-zhou-fordnet"} <= index.keys():
+        guide = "data/research/2026-12-28-east-asian-formulas.md" + ("" if zh else "#english")
+        lines.append(f"| {t('追溯方剂推荐的资料来源', 'Trace formula data and evidence')} | "
+                     f"[{t('韩医处方接口', 'KIOM API')}]({index['ds-kiom-rx-api']['links']['开放数据门户']}) · "
+                     f"[RippleNet]({index['paper-kiom-ripplenet']['links']['DOI']}) | "
+                     f"[{t('清华学位论文', 'Tsinghua thesis')}]({index['thesis-tsinghua-zhou-fordnet']['links']['原始题录']}) · "
+                     f"[{t('中日韩资料对照', 'China, Japan and Korea')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "

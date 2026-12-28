@@ -195,7 +195,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（649）
+## 数据版本与访问（657）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -320,9 +320,15 @@
 | 2026 | 日本汉方与其他用药的共同报告分析 · 10.5281/zenodo.25513132 · 访问受限 | [记录](<https://zenodo.org/records/25513132>) · [出处](<https://doi.org/10.5281/zenodo.25513132>) |
 | 2026 | 日本汉方与常规药物共同报告的分析资料 · 核对发布页 | [记录](<https://zenodo.org/doi/10.5281/zenodo.25521494>) · [出处](<https://doi.org/10.5281/zenodo.25521494>) |
 | 2026 | 医师修订的汉方问诊基准 · 1.3.0 · 访问受限 | [记录](<https://doi.org/10.64898/2026.10.07.26365005>) |
+| 2026 | 韩医古籍原文、韩译与问答接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179584/openapi.do>) |
+| 2026 | 从药材查成分、靶点和疾病的三组接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179482/openapi.do>) |
+| 2026 | 韩医药材多语名称与图像接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179466/openapi.do>) |
+| 2026 | 韩医研究的英文论文检索接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179486/openapi.do>) |
+| 2026 | 韩医处方检索接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179472/openapi.do>) |
 | 2026 | 韩医药与古文献问答集 · 模型卡统计 · 核对发布页 | [记录](<https://huggingface.co/cnupo23/qwen3.8-27b-kiom>) |
 | 2026 | 韩医领域嵌入对比学习数据 · 8fa43049 · 文件可见 | [记录](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset>) · [版本](<https://huggingface.co/datasets/cnupo23/korean-medicine-embedding-dataset/tree/8fa43049611a0e5010816c0059068def4f03b745>) |
 | 2026 | 韩医证候与疼痛灾难化量表的语义对齐 · 10.5281/zenodo.22972963 · 文件可见 | [记录](<https://zenodo.org/records/22972963>) · [出处](<https://doi.org/10.5281/zenodo.22972963>) |
+| 2026 | 熊本大学药用植物园的汉方植物图鉴 · 公开入口 | [记录](<https://www.pharm.kumamoto-u.ac.jp/yakusodb/cat1/>) |
 | 2026 | 京都藏《本朝方今医林传》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24727529>) |
 | 2026 | 京都藏《本朝医书目录》转录本 · 0.1.1 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24733358>) |
 | 2026 | 京都藏《本朝书籍目录·医书部》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24727855>) |
@@ -544,6 +550,7 @@
 | 2026 | 东京大学藏《医事报简》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765495>) |
 | 2026 | Tongue-FLD 舌照与超声分组研究资料 · 核对发布页 | [记录](<https://github.com/MLDMXM2017/HSM-TDF>) |
 | 2026 | TongueBench · 10.5281/zenodo.20701289 · 文件可见 | [记录](<https://zenodo.org/records/20701288>) · [出处](<https://doi.org/10.3389/frai.2026.1943004>) |
+| 2026 | 富山大学《证类本草》日译数据库 · 核对发布页 | [记录](<https://ethmed.toyama-wakan.net/honzou>) |
 | 2026 | TreeProbe · 公开入口 | [记录](<https://arxiv.org/abs/2608.00640>) |
 | 2026 | TriCM-DF Acupuncture Corpus · 30b1137c · 文件可见 | [记录](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF>) · [版本](<https://huggingface.co/datasets/Shutcm-TCME/TriCMDF/tree/30b1137cebb50f206d402972c90ef7ea43fcea5c>) |
 | 2026 | 英国针灸师培训需求调查 · 10.5258/soton/d3948 · 访问受限 | [记录](<https://eprints.soton.ac.uk/511722/>) · [出处](<https://doi.org/10.1016/j.eujim.2026.102670>) |
@@ -633,6 +640,7 @@
 | 2025 | TongueAtlas-4K · 10.5281/zenodo.17557646 · 访问受限 | [记录](<https://zenodo.org/records/17557646>) |
 | 2025 | TongueDx 远程舌诊多标签数据集 · 需确认访问条件 | [记录](<https://github.com/tonguedx/tonguedx>) · [出处](<https://arxiv.org/abs/2501.03053>) |
 | 2025 | TonguExpert 舌象数据库与在线分析平台 · 在线阅读 | [记录](<https://www.biosino.org/TonguExpert/index>) |
+| 2025 | 富山大学和汉药 Wiki 与《本草通串》 · 公开入口 | [记录](<https://www.inm.u-toyama.ac.jp/wiki/>) |
 | 2025 | tw-tcm · 核对发布页 | [记录](<https://huggingface.co/datasets/minyichen/tw-tcm>) |
 | 2025 | xihao1/Traditional-Chinese-Medicine-Knowledge · 4cb67c9a · 文件可见 | [记录](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge>) · [版本](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge/tree/4cb67c9a1fa825d4d16b3c3a2e51afb69bb1f173>) |
 | 2025 | 模拟舌象特征 · 乳腺癌六种证候分类 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.17066415>) |

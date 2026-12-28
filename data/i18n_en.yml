@@ -6390,7 +6390,9 @@ surv-traditional-chinese-medicine-in-covid-19-2021-f067988c:
   summary_en: 'Acta Pharmaceutica Sinica B (2021.09.19) TCM review: Traditional Chinese medicine in COVID-19.'
   name_en: Traditional Chinese medicine in COVID-19
 paper-traditional-chinese-medicine-for-dementia-2021-981307d1: 'Alzheimer''s & Dementia (2021.03.07) TCM study: Traditional Chinese medicine for dementia.'
-paper-the-development-of-traditional-chinese-medicine-2021-22073e17: 'Journal of Traditional Chinese Medical Sciences (2021.11.01, OA) TCM study: The development of traditional Chinese medicine.'
+paper-the-development-of-traditional-chinese-medicine-2021-22073e17:
+  summary_en: 'Journal of Traditional Chinese Medical Sciences (2021.11.01, OA) TCM study: The development of traditional Chinese medicine.'
+  name_en: The development of traditional Chinese medicine
 paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73:
   summary_en: 'Health Policy (2008.10.28, OA) TCM study: Traditional Chinese medicine in the Chinese health care system.'
   name_en: Traditional Chinese medicine in the Chinese health care system
@@ -6411,12 +6413,16 @@ paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba:
   summary_en: 'BMC Health Services Research (2007.02.23, OA) TCM study: Use frequency of traditional Chinese medicine in Taiwan.'
   name_en: Use frequency of traditional Chinese medicine in Taiwan
 surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828: 'Clinical Reviews in Allergy & Immunology (2012.07.24) TCM review: Traditional Chinese Medicine and Immune Regulation.'
-surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8: 'Evidence-based Complementary and Alternative Medicine (2020.01.01, OA) TCM review: Applications of Network Pharmacology in Traditional Chinese Medicine Research.'
+surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8:
+  summary_en: 'Evidence-based Complementary and Alternative Medicine (2020.01.01, OA) TCM review: Applications of Network Pharmacology in Traditional Chinese Medicine Research.'
+  name_en: Applications of Network Pharmacology in Traditional Chinese Medicine Research
 surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0: 'Trends in Molecular Medicine (2007.07.18) TCM review: From traditional Chinese medicine to rational cancer therapy.'
 paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49:
   summary_en: 'Combinatorial Chemistry & High Throughput Screening (2017.09.07) TCM study: Anticancer Properties of Traditional Chinese Medicine.'
   name_en: Anticancer Properties of Traditional Chinese Medicine
-surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235: 'Expert Reviews in Molecular Medicine (2018.05.11) TCM review: What has traditional Chinese medicine delivered for modern medicine?.'
+surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235:
+  summary_en: 'Expert Reviews in Molecular Medicine (2018.05.11) TCM review: What has traditional Chinese medicine delivered for modern medicine?.'
+  name_en: What has traditional Chinese medicine delivered for modern medicine?
 surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8: 'Journal of Separation Science (2008.06.01) TCM review: Traditional Chinese medicine and separation science.'
 paper-the-integration-of-traditional-chinese-medicine-2003-67f817bd:
   summary_en: 'European Review (2003.05.01) TCM study: The integration of traditional Chinese medicine and Western medicine.'
@@ -17230,3 +17236,138 @@ ds-synergy-global-local:
 ds-aieathumberger-tcmkg:
   name_en: TCMKG graph store snapshot by AIeathumberger
   summary_en: The release lists Neo4j store files and indexes. Its card lacks provenance, relation definitions and construction details. Only the publisher, revision and listing are verified.
+paper-pmid-42186740:
+  name_en: 'Developing clinical skills assessment modules for traditional, complementary, and integrative medicine in Korea: a participatory action research study'
+  summary_en: Researchers piloted four clinical skills modules including acupuncture and Chuna, using interviews to identify problems with scoring and the physical setting.
+paper-pmid-41953559:
+  name_en: 'User Experience and Clinical Utility of a Smartphone-Based Application for Hwa-Byung Treatment: a protocol for a single-arm prospective pilot study'
+  summary_en: A protocol plans four weeks of app use alongside usual care for 30 participants, combining journaling, breathing exercises and user feedback.
+paper-pmid-40648644:
+  name_en: 'The Knowledge, Attitudes, and Experiences of Traditional Korean Medicine Doctors in the Spontaneous Reporting of Adverse Drug Events: A Cross-Sectional Survey'
+  summary_en: Among 1,021 Korean medicine doctors surveyed, about 5% said they had filed an adverse event report. The study examined reporting barriers.
+paper-pmid-39153935:
+  name_en: 'A survey on the real-world clinical utilization of a traditional acupuncture in Republic of Korea: Sa-am acupuncture'
+  summary_en: The authors analysed 572 responses about how clinics use Sa-am acupuncture and which techniques commonly accompany it.
+paper-pmid-30174702:
+  name_en: The Utilization of Medical Devices by Traditional Korean Medicine Doctors Investigated through Traditional Korean Medicine Clinical Studies
+  summary_en: This review groups devices such as MRI and X-ray by their roles in Korean medicine studies published from 2012 to 2016.
+paper-pmid-41110515:
+  name_en: 'Cross-Cultural Exchange in Pharmacy Practice: An International APPE Experience in Japan'
+  summary_en: An international pharmacy placement combines observation at an urban Kampo pharmacy with exposure to rural home care in Japan.
+paper-pmid-30302138:
+  name_en: Introduction to Kampo medicine for dental treatment - Oral pharmacotherapy that utilizes the advantages of Western and Kampo medicines
+  summary_en: The review traces how Kampo entered dental education and professional references in Japan.
+paper-pmid-36961400:
+  name_en: 'The Integration of Traditional Medicine with Conventional Biomedicine: A Narrative Review of the Japanese Perspective'
+  summary_en: A narrative review examines how Kampo fits into Japanese healthcare, with attention to ageing, professional training and pharmacy services.
+paper-pmid-25380563:
+  name_en: 'Changes in attitudes toward and patterns in traditional Korean medicine among the general population in South Korea: a comparison between 2008 and 2011'
+  summary_en: Surveys from different periods were compared to track attitudes, visit frequency and reasons for seeking Korean medicine care.
+paper-pmid-23476682:
+  name_en: Medical practices and attitudes of dual-licensed medical doctors in Korea
+  summary_en: A questionnaire examined how dual-licensed physicians in Korea chose approaches to diagnosis, communication and treatment.
+pat-twm617562u:
+  name_en: Combining repeated ingredients across formulas and single herbs
+  summary_en: A utility model describes storing formula composition and original amounts so that overlapping ingredients can be traced across inputs.
+  orgs_en:
+  - China Medical University
+  - Taipei Medical University
+pat-jp2021096687a:
+  name_en: A Japanese device and program for selecting crude drugs
+  summary_en: The Japanese filing describes a selection device and its program. The application and grant can be matched by their application number.
+  orgs_en:
+  - SHINMEIWA KK
+pat-kr20030013694a:
+  name_en: Transmitting a Korean herbal prescription
+  summary_en: This early Korean application documents a process for transmitting herbal prescriptions from one stage to the next.
+  orgs_en:
+  - Hanicare (주)하니케어
+pat-kr20110107918a:
+  name_en: Automated preparation from an existing herbal prescription
+  summary_en: The application takes an existing prescription as input and describes automated preparation downstream.
+  orgs_en:
+  - DNC Engineering (디엔씨엔지니어링 주식회사)
+pat-cn119905209a:
+  name_en: Formula quantity checks and information transfer
+  summary_en: The filing describes managing user and formula records and checking quantities before passing information on.
+  orgs_en:
+  - 703rd Research Institute of CSIC
+pat-cn114187993a:
+  name_en: Reconciling overlapping ingredients in a prescription
+  summary_en: A database represents the components of compound and single preparations. A server then processes multiple entries on an order.
+  orgs_en:
+  - Hong Mingqi
+  - Taipei Medical University
+paper-kiom-ripplenet:
+  name_en: Construction of Korean Medicine Knowledge Graph and Development of Prescription Recommendation System based on RippleNet
+  summary_en: The team built a graph of 16,977 nodes and 142,924 edges from TM-MC and ranked formulas along multiple paths.
+paper-kiom-ontology-support:
+  name_en: Construction of Prescription Support System Based on Korean Medicine Ontology
+  summary_en: The team converted an OWL ontology drawn from textbooks into relational tables for symptom-based lookup and exchange with other software.
+paper-kiom-herb-normalization:
+  name_en: Status Analysis of Medicinal Materials Constituting Prescriptions in Internal Medicine Textbooks of Korean Medicine University
+  summary_en: The author reconciled variant character codes and synonyms and separated preparation methods from ingredient names before counting use across five textbooks.
+paper-kiom-basic-ontology:
+  name_en: Traditional Korean Medicine Diagnosis System Based on Basic Ontology
+  summary_en: The prototype takes symptoms, tongue signs and pulse features as input. Ontology reasoning and similarity measures generate candidates.
+thesis-tsinghua-zhou-fordnet:
+  name_en: Research on the Experience of Famous Doctors’s Prescription and Mechanism of Action of Traditional Chinese Medicine Based on Biological Network
+  summary_en: The dissertation links clinical features to biological networks, describes how FordNet selects formulas and examines mechanisms for an example formula.
+thesis-tsinghua-gong-multimodal:
+  name_en: Research on an Intelligent Prescription Recommendation System for Spleen and Stomach Diseases Integrating Multimodal and Multilevel Information
+  summary_en: The study combines image features with text, pulse labels and a herb network for multilabel recommendation in a digestive disease setting.
+person-kiom-0635:
+  name_en: Sang-Kyun Kim
+  summary_en: Sang-Kyun Kim studies how to represent Korean medicine knowledge for computation. Four papers trace a path from ontology design and terminology work to RippleNet ranking.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-kiom-1300:
+  name_en: Anna Kim
+  summary_en: Anna Kim works on information standards and knowledge representation. Her publications include TM-MC, ontology-based prescription support and RippleNet.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-kiom-rx-api:
+  name_en: KIOM prescription lookup API
+  summary_en: Search a Korean or Hanja name and use a prescription code to retrieve ingredients and source texts.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-kiom-herbs-api:
+  name_en: KIOM multilingual medicinal material API
+  summary_en: A record can list Korean, Hanja, Latin and English names, parts used, classifications and images.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-kiom-ctd-api:
+  name_en: KIOM compounds, targets and diseases API
+  summary_en: Follow three queries from a medicinal material to compounds, targets and diseases. The records include identifiers such as PubChem CID and source information.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-kiom-papers-api:
+  name_en: KIOM bibliographic and abstract API
+  summary_en: Retrieve English records on acupuncture and herbal research. Follow a PMC identifier to check versions and article licences.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-kiom-classics-api:
+  name_en: KIOM historical texts, translations and QA API
+  summary_en: The service separates Classical Chinese and Korean translations, summaries, and question–answer pairs for historical works.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-toyama-zhenglei-bencao:
+  name_en: Toyama Japanese translation of Zhenglei Bencao
+  summary_en: Toyama describes a 31-volume work with about 1,700 entries. Its Japanese translation supports research on historical changes in drug names.
+  orgs_en:
+  - Institute of Natural Medicine, University of Toyama
+ds-toyama-wakan-wiki:
+  name_en: Toyama Wakan Wiki and Honzo Tsugan
+  summary_en: The portal links reviews, isolated compounds, LC–MS results from research samples and scans of the Edo-period Honzo Tsugan.
+  orgs_en:
+  - Institute of Natural Medicine, University of Toyama
+ds-kumamoto-botanical:
+  name_en: Kumamoto botanical directory of Kampo plants
+  summary_en: The Kampo list leads to species pages with Japanese names, scientific names, families and photographs. The Pinellia entry includes audio.
+  orgs_en:
+  - Medicinal Botanical Garden, Kumamoto University
+course-mukogawa-kampo-2026:
+  name_en: Mukogawa Women’s University Kampo therapeutics syllabus, 2026
+  summary_en: The one-credit Japanese course has 15 on-demand sessions. It moves from pattern recognition to cases organised by body system and pharmacy examination questions.
+  orgs_en:
+  - Mukogawa Women’s University
