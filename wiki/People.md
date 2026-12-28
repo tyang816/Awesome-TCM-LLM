@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 639 份人物档案。已单列 277 份校方导师依据，其中博士生导师 165 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
+共 643 份人物档案。已单列 277 份校方导师依据，其中博士生导师 165 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -84,7 +84,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 北京（91）
+## 北京（92）
 
 ### 北京中医药大学（33）
 
@@ -122,7 +122,7 @@
 - **孙燕** 中医临床基础博士目录列出经方研究及中医信息学。学校同时列有交叉学科背景要求，申请前需查对应年度说明。 [北京中医药大学中医学院] [博导 · 2027 年资料 · 第 2 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=2) [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)]
 - **穆晓红** 中医骨伤科学博士研究方向包括医工结合与人工智能研发。目录还列有神经修复方向，可按研究问题查找。 [北京中医药大学东直门医院] [博导 · 2027 年资料 · 第 10 页 · 核查 2026-12-26](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=10) [[博士目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)]
 
-### 中国中医科学院（20）
+### 中国中医科学院（21）
 
 - **许海玉** 中国中医科学院首席研究员，中药研究所整合中药学研究中心主任。做整合药理学与中医药大数据，建设 ETCM、SoFDA。2026 年在辽宁中医药大学招收中医人工智能科学与技术方向博士。2026 年目录第 1 页（1005Z2）、第 2 页（100800）。辽宁中医药大学基础医学院和药学院均列出这一研究方向，涉及复方药理和生物信息学。 [中国中医科学院中药研究所] [博导 · 2026 年资料 · 第 1 页 · 核查 2026-12-28](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) [[主页](https://www.icmm.ac.cn/zjjj/sxyjyd/content_128.html)] [[招生](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf)]
 - **刘保延** 中国中医科学院首席研究员。做中医临床疗效评价与中医药大数据，参与灵丹-V2，并与固生堂合作中医药大模型和真实世界数据。 [中国中医科学院] [[简介](https://www.ch-s.wtcmaw.events/%E5%8F%82%E4%BC%9A%E5%8D%95%E4%BD%8D/%E4%B8%BB%E5%B8%AD%E5%9B%A2/speaker-bio-%E5%88%98%E4%BF%9D%E5%BB%B6)] [[论文](https://arxiv.org/abs/2610.14705)] [[新闻](https://www.gstzy.cn/news/detail/10/14073.html)]
@@ -144,6 +144,7 @@
 - **荣培晶** 中国中医科学院首席研究员、博士生导师，针灸研究所副所长。主持经脉功能脑表征研究，其中含经脉知识图谱。研究所 2021 年的介绍还列出博士后合作指导工作，研究涉及针灸作用机制、临床和成果转化。 [中国中医科学院针灸研究所] [博导 · 核查 2026-12-28](https://www.acuworld.ac.cn/info_content.jsp?id=1583) [[主页](http://www.acuworld.ac.cn/info_content.jsp?id=1583)] [[校方依据](https://www.acuworld.ac.cn/info_content.jsp?id=1583)]
 - **黄璐琦** 中国中医科学院院长、研究员。做分子生药学和中药分子鉴定。 [中国中医科学院] [[主页](https://www.nrc.ac.cn/rcyjy/rcdw/yjy/eb9d33d888a14d189c75d46fc19ced5b.htm)]
 - **袁媛** 中国中医科学院首席研究员、博士生导师。做中药鉴定和分子生药学。 [中国中医科学院] [博导 · 核查 2026-12-26](https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm) [[主页](https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm)]
+- **李国正** 研究中医问诊数据中的症状筛选与多标签分类，也参与舌象特征处理和面部光泽分类。 [中国中医科学院] [[学术报告](https://xxjs.njucm.edu.cn/2016/0913/c468a6807/pagem.htm)] [[河南中医药大学](https://nic.hactcm.edu.cn/info/1061/2163.htm)] [[研究报告](https://xxjs.njucm.edu.cn/2018/1203/c468a45419/pagem.htm)] [[期刊论文](https://www.sciengine.com/doi/pdf/c4d56269f6bf4c698e4627af32afe3e0)]
 
 ### 清华大学（5）
 
@@ -1253,7 +1254,7 @@
 
 <a name="catalog-topic-35"></a>
 
-## 日本（11）
+## 日本（12）
 
 ### 千叶大学（6）
 
@@ -1264,13 +1265,14 @@
 - **鈴木昌彦** 校方经历列有前沿医工学中心与骨科背景，2025 年列入和汉诊疗科。可追踪医工交叉与康复研究。 [日本千叶大学和汉诊疗学讲座] [[团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html)]
 - **根津雅彦** 科室公开经历涵盖血液肿瘤科与和汉诊疗科，可从团队名录核对转入时间。 [日本千叶大学和汉诊疗学讲座] [[团队名录](https://www.m.chiba-u.jp/class/wakan/outline/staff.html)]
 
+### 北里大学北里研究所医院（2）
+
+- **川锅伊晃** 日本北里大学北里研究所医院副部长。2014 至 2017 年主持健康人舌诊特征数据库项目，研究如何用机器学习量化舌色。另有两件舌照图像处理专利申请公开。 [北里大学北里研究所医院] [[主页](https://nrid.nii.ac.jp/en/nrid/1000040445523/)] [[科研项目报告](https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-26860420/26860420seika.pdf)] [[舌色分析](https://pubmed.ncbi.nlm.nih.gov/29065640/)]
+- **伊東秀憲** 在汉方与针灸临床工作之外，参与医师问卷和汉方诊断支持系统与医师判断的对照研究。 [北里大学北里研究所医院] [[J-GLOBAL](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202001011324294560)] [[汉方与针灸中心](https://www.kitasato-u.ac.jp/toui-ken/center/k_doctor.html)]
+
 ### 东北大学（1）
 
 - **髙山真** 汉方与整合医疗讲座特任教授。个人页列有学术成果，讲座页可查汉方临床研究方向和医学生、毕业后教育安排。 [日本东北大学医学系研究科] [[主页](https://www.r-info.tohoku.ac.jp/ja/3566a5222f23fac91656f7cb07ba3bce.html)] [[研究室](https://www.med.tohoku.ac.jp/lab/199/)]
-
-### 北里大学北里研究所医院（1）
-
-- **川锅伊晃** 日本北里大学北里研究所医院副部长。2014 至 2017 年主持健康人舌诊特征数据库项目，研究如何用机器学习量化舌色。另有两件舌照图像处理专利申请公开。 [北里大学北里研究所医院] [[主页](https://nrid.nii.ac.jp/en/nrid/1000040445523/)] [[科研项目报告](https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-26860420/26860420seika.pdf)] [[舌色分析](https://pubmed.ncbi.nlm.nih.gov/29065640/)]
 
 ### 北里大学北里研究所医院汉方针灸治疗中心（1）
 
@@ -1364,7 +1366,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（34）
+## 其他（36）
 
 ### Western Sydney University（6）
 
@@ -1406,6 +1408,10 @@
 ### University of California, Los Angeles（1）
 
 - **Kakit P. Hui** 洛杉矶。加州大学洛杉矶分校官方 UCLA Profiles 人员页写明：Kakit P. Hui 的职务为 Professor of Clinical, Medicine，所属医学院（School Medicine），邮箱为 khui@mednet.ucla.edu。页面概述写明：Dr. Kakit P。 [University of California, Los Angeles] [[主页](https://profiles.ucla.edu/kakit.hui)]
+
+### 东京大学（1）
+
+- **井元清哉** 统计科学和基因组信息学研究者，参与汉方处方统计、寒热判断的机器学习研究及诊断软件评价。 [东京大学] [[校方档案](https://www.u-tokyo.ac.jp/focus/ja/people/people002945.html)] [[英文目录](https://www.is.s.u-tokyo.ac.jp/en/lab-members/)] [[机构](https://www.ims.u-tokyo.ac.jp/imsut/en/about/organization/index.html)]
 
 ### 利物浦大学（1）
 
@@ -1454,6 +1460,10 @@
 ### 爱丁堡大学（1）
 
 - [*爱丁堡大学*] **Francis Xiatian Zhang** CME-AQA 第一作者，在杜伦大学攻读博士期间由 Hubert P. H. Shum 指导。个人主页列出其后在爱丁堡大学的研究岗位，可从项目查数据与代码。 [爱丁堡大学] [[个人主页](https://francisxzhang.github.io/)] [[博士论文致谢](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5)] [[课题组档案](https://www.hubertshum.com/ppl_francisxiatianzhang.htm)] [[论文](https://doi.org/10.1109/TNSRE.2026.3705649)] [[代码](https://github.com/FrancisXZhang/cme-aqa)]
+
+### 福岛县立医科大学（1）
+
+- **畝田一司** 研究日本医师使用汉方的习惯和对诊断软件的需求，参与汉方问诊模型评测、临床判断一致性和药物警戒研究。 [福岛县立医科大学] [[学校档案](https://www.fmu.ac.jp/research/researcher/detail.php?id=AecLYLbz9BXtv7B)] [[获奖公告](https://www.fmu.ac.jp/hospitals/aizu/topics/academic/20260924.html)] [[ORCID](https://orcid.org/0000-0002-9660-142X)]
 
 ### 苏黎世大学医学院（1）
 

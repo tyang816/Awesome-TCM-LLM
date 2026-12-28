@@ -1185,7 +1185,8 @@ hist-2019-an-ontological-framework-for:
 hist-2007-a-novel-computerized-method-:
   summary_en: 'Historical anchor: A Novel Computerized Method Based on Support Vector Machine for Tongue Diagnosis.'
 hist-2010-feature-extraction-and-recog:
-  summary_en: 'Historical anchor: Feature extraction and recognition of traditional Chinese medicine pulse based on hemodyna.'
+  name_en: Feature extraction and recognition of traditional Chinese medicine pulse based on hemodynamic principles
+  summary_en: The authors used a support vector machine to distinguish wiry, slippery and normal pulses. Wave velocity and reflection coefficients help interpret the inputs.
 hist-2010-classification-of-pulse-wave:
   summary_en: 'Historical anchor: Classification of Pulse Waveforms Using Edit Distance with Real Penalty.'
 hist-2012-automated-tongue-feature-ext:
@@ -6276,7 +6277,7 @@ surv-dus2026-biosensors-tcm-chinmed:
   summary_en: 'Du S et al. (Chinese Medicine, 8 Jun 2026, OA, PMC13245035): Systematic review on biosensor applications in traditional Chinese medicine research.'
 bench-tcwmsdt-2026:
   name_en: TCWMSDT · Evaluation of language models on digestive disorders in Chinese and Western medicine
-  summary_en: A benchmark on digestive disorders with separate task data, examination material, prompts and evaluators. Specify task selection and scoring when reporting results.
+  summary_en: This digestive case benchmark covers ten dimensions. It shuffles choices for three rounds and uses a model to judge complex answers. It supports local and API-based evaluation.
 course-hactcm-formula-mooc:
   summary_en: Henan University of Chinese Medicine Formula Science (Fangjixue) open course on China University MOOC.
 course-hactcm-shanghanlun-mooc:
@@ -15344,3 +15345,167 @@ pat-kr102462821b1:
   summary_en: The device derives features from sensor readings at multiple abdominal sites to estimate probabilities of examination findings.
   orgs_en:
   - Korea Institute of Oriental Medicine
+paper-pmid-22475180:
+  name_en: Inquiry diagnosis of coronary heart disease in Chinese medicine based on symptom-syndrome interactions
+  summary_en: The study uses relative associated density to screen inquiry items by directional associations in coronary disease records.
+paper-pmid-26399893:
+  name_en: Patient classification of hypertension in Traditional Chinese Medicine using multi-label learning techniques
+  summary_en: The authors compare multi-label methods for 12 patterns using 129 observations in hypertension records, including an approach with minority oversampling.
+paper-pmid-25078360:
+  name_en: Analysis of the diagnostic consistency of Chinese medicine specialists in cardiovascular disease cases and syndrome identification based on the relevant feature for each label learning method
+  summary_en: Researchers examined agreement on patterns across 2,218 cardiovascular cases and varied the size of the expert group.
+paper-pmid-19134453:
+  name_en: '[Development and evaluation of an inquiry scale for diagnosis of heart system syndromes in traditional Chinese medicine]'
+  summary_en: A heart-system inquiry scale covers complaints and medical history. The authors report 66 symptom variables and examine reliability.
+paper-pmid-33861620:
+  name_en: Inter-Rater Reliability of Kampo Diagnosis for Chronic Diseases
+  summary_en: Clinicians assessed records for 64 people. Weighted agreement reached 85.9% for deficiency versus excess. Other modules were scored separately.
+paper-pmid-24550992:
+  name_en: Prescription of kampo drugs in the Japanese health care insurance program
+  summary_en: The authors analyse over 67 million claims to describe Kampo use from a patient perspective, complementing physician surveys.
+paper-pmid-24489584:
+  name_en: Statistical analysis of hie (cold sensation) and hiesho (cold disorder) in kampo clinic
+  summary_en: The study examines how reported cold sensation and its location relate to clinical classification in 4,016 first visits.
+paper-pmid-31828010:
+  name_en: 'Japanese government research grants for Kampo medicine: aAn overview of 10 years (1997-2017)'
+  summary_en: A review of three databases identified 2,246 Japanese Kampo grant records for 1997–2017, including 985 new proposals.
+paper-pmid-42724176:
+  name_en: 'Reported Distribution Patterns of Five Kampo Formulations in the United States: Observations from a Single Manufacturer and Comparison with Japanese Prescribing Trends'
+  summary_en: The authors examine a manufacturer's US distribution ranking for five Kampo products and discuss how it differs from Japanese use statistics.
+paper-pmid-27041330:
+  name_en: Classification of facial diagnosis gloss in Chinese medicine based on different algorithms
+  summary_en: Six feature extraction methods were compared across four colour spaces for classifying facial gloss.
+paper-pmid-22701510:
+  name_en: Intelligent ZHENG Classification of Hypertension Depending on ML-kNN and Information Fusion
+  summary_en: The authors combine feature-level information fusion with multi-label nearest neighbours to classify co-occurring patterns in hypertension records.
+paper-pmid-40825702:
+  name_en: '[Key questions of translational research on international standards of acupuncture-moxibustion techniques: an example from the WFAS <i>Technical Benchmark of Acupuncture and Moxibustion</i>: <i>General Rules for Drafting</i>]'
+  summary_en: Questionnaires, literature, interviews and expert consultation inform a study of how acupuncture standards are put into practice.
+paper-pmid-39401820:
+  name_en: '[Interpretation of WFAS Clinical practice guideline on acupuncture and moxibustion : smoking cessation ]'
+  summary_en: The article explains the development and structure of WFAS 007.2-2023 on smoking cessation.
+paper-pmid-34603478:
+  name_en: 'Investigation and Analysis of the Key Objectives of WFAS "Technical Specifications of Acupuncture and Moxibustion: General Rules for the Drafting"'
+  summary_en: The team received 51 valid responses from nine countries after circulating 60 questionnaires on priorities for acupuncture specifications.
+paper-pmid-37429666:
+  name_en: '[Developing process and term analysis of WFAS standard: General Requirements for the Risk Control in the Safe Use of Acupuncture ]'
+  summary_en: A development history and terminology analysis help trace definitions in WFAS requirements for risk control in acupuncture.
+paper-pmid-38092547:
+  name_en: 'Application of clinical value assessment of treatment protocols in guideline development: taking the WFAS Clinical Practice Guideline of Acupuncture and Moxibustion for Migraine as an example'
+  summary_en: This paper describes the evaluation of 59 candidate protocols during development of the WFAS migraine guideline.
+paper-pmid-38092548:
+  name_en: 'Exploring the application value of the modified Delphi method in the development process of acupuncture and moxibustion guideline recommendations based on the WFAS Clinical Practice Guideline for Female Urinary Incontinence '
+  summary_en: A WFAS guideline on female urinary incontinence illustrates panel composition and the modified Delphi process.
+wfas-moxibustion-2024:
+  name_en: 'World Federation of Acupuncture–Moxibustion Societies (WFAS) Technical Benchmark of Acupuncture and Moxibustion: Moxibustion'
+  summary_en: Journal text of the WFAS technical specification for moxibustion. Use its pages and DOI to align terminology across languages.
+wfas-scalp-2024:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Technical Benchmark of Acupuncture and Moxibustion: Scalp Acupuncture'
+  summary_en: Journal text of the WFAS technical specification for scalp acupuncture. Use its pages and DOI to align terminology across languages.
+wfas-cupping-2024:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Technical Benchmark of Acupuncture and Moxibustion: Cupping'
+  summary_en: Journal text of the WFAS technical specification for cupping. Use its pages and DOI to align terminology across languages.
+wfas-electro-2024:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Technical Benchmark of Acupuncture and Moxibustion: Electroacupuncture'
+  summary_en: Journal text of the WFAS technical specification for electroacupuncture. Use its pages and DOI to align terminology across languages.
+wfas-filiform-2024:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Technical Benchmark of Acupuncture and Moxibustion: Filiform Needle'
+  summary_en: Journal text of the WFAS technical specification for filiform needle. Use its pages and DOI to align terminology across languages.
+wfas-drafting-2025:
+  name_en: Interpretation of World Federation of Acupuncture-Moxibustion Societies standard, Technical benchmark of acupuncture and moxibustion—General Rules for Drafting
+  summary_en: This article explains how WFAS technical specifications are drafted and helps compare their common structure.
+wfas-summary-smoking:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies clinical practice guideline on acupuncture and moxibustion: smoking cessation recommendation summaries'
+  summary_en: English summary of the WFAS recommendations on smoking cessation. The full guideline is needed to check underlying evidence.
+wfas-summary-migraine:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Clinical Practice Guideline on Acupuncture and Moxibustion: Migraine recommendation summaries'
+  summary_en: English summary of the WFAS recommendations on migraine. The full guideline is needed to check underlying evidence.
+wfas-summary-rhinitis:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Clinical Practice Guideline on Acupuncture and Moxibustion: Allergic Rhinitis recommendation summaries'
+  summary_en: English summary of the WFAS recommendations on allergic rhinitis. The full guideline is needed to check underlying evidence.
+wfas-summary-incontinence:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Clinical Practice Guidelines on Acupuncture and Moxibustion: Female Urinary Incontinence recommendation summaries'
+  summary_en: English summary of the WFAS recommendations on female urinary incontinence. The full guideline is needed to check underlying evidence.
+wfas-summary-low-back:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies Clinical Practice Guideline on Acupuncture-Moxibustion: Non-Specific Low Back Pain recommendation summaries'
+  summary_en: English summary of the WFAS recommendations on non-specific low back pain. The full guideline is needed to check underlying evidence.
+wfas-summary-gerd:
+  name_en: 'World Federation of Acupuncture-Moxibustion Societies (WFAS) Clinical Practice Guideline on Acupuncture and Moxibustion: Gastroesophageal Reflux Disease (GERD) recommendation summaries'
+  summary_en: English summary of the WFAS recommendations on gastroesophageal reflux disease. The full guideline is needed to check underlying evidence.
+inquiry-symptoms-2011:
+  name_en: Selecting symptoms from multi-label Chinese medicine inquiry data
+  summary_en: A study on coronary disease inquiries and a yeast dataset compares the number of retained features with multi-label classification results.
+llm-classics-interpretation-2026:
+  name_en: The Application of LLM in the Intelligent Interpretation of Classical Chinese Medical Texts and Clinical Diagnostic Support
+  summary_en: This study combines classical texts, medical cases, terminology and a knowledge graph for retrieval-assisted interpretation. Check term recognition and citation support separately.
+kampo-physician-survey-2024:
+  name_en: 'Current situation and future issues with Kampo medicine: A survey of Japanese physicians'
+  summary_en: A 28-question survey on 23–24 January 2024 analysed 652 physicians’ responses on prescribing, pattern use and interest in software.
+kampo-undergraduate-practice-2025:
+  name_en: Japanese Online Survey Evaluating the Association Between Undergraduate Education and Clinical Practice in Kampo Medicine
+  summary_en: The authors compared 220 physicians with undergraduate Kampo training and 331 without. Age distributions also differed, limiting causal interpretation.
+person-uneda-kazushi:
+  name_en: Kazushi Uneda
+  summary_en: Studies physicians’ use of Kampo and demand for diagnostic support. His publications span chatbot evaluation, clinical agreement and pharmacovigilance.
+  orgs_en:
+  - Fukushima Medical University
+person-imoto-seiya:
+  name_en: Seiya Imoto
+  summary_en: A statistician and genome informatics researcher whose collaborations include Kampo prescribing, cold–heat classification and decision support evaluation.
+  orgs_en:
+  - The University of Tokyo
+person-ito-hidenori:
+  name_en: Hidenori Ito
+  summary_en: His work spans clinical Kampo and acupuncture, physician surveys and comparisons of software with clinicians’ judgements.
+  orgs_en:
+  - Kitasato University Kitasato Institute Hospital
+person-li-guozheng:
+  name_en: Guo-Zheng Li
+  summary_en: Li studies symptom selection and multi-label classification in Chinese medicine, with related work on tongue segmentation and facial gloss.
+  orgs_en:
+  - China Academy of Chinese Medical Sciences
+tool-kampobench-workflow:
+  name_en: KampoBench consultation grader
+  summary_en: The grader applies item-level criteria. The results file covers ten models and three graders. The 74 scenarios and 310 criteria are in a separate restricted deposit.
+tool-sasang-r-workflow:
+  name_en: Sasang self-perception analysis in R
+  summary_en: An R workflow for 983 questionnaires covers categorical coding, pairwise associations, bootstrap intervals and latent classes for mental and somatic self-perception.
+tool-mtcmb-workflow:
+  name_en: MTCMB scoring across twelve subsets
+  summary_en: A common runner generates and scores answers. Herb sets use overlap, precision and recall among other measures. The twelve subsets do not all use accuracy.
+tool-tcwmsdt-workflow:
+  name_en: TCWMSDT evaluation for digestive case reasoning
+  summary_en: This framework covers ten dimensions. It shuffles choices across three runs and provides a separate model-based judge.
+tool-best4sdt-workflow:
+  name_en: TCM-BEST4SDT benchmark runner
+  summary_en: The runner covers 600 questions spanning foundational knowledge, ethics, content safety and pattern-based reasoning.
+tool-cmekg-workflow:
+  name_en: CMeKG medical entity and relation tools
+  summary_en: The project documents segmentation, entity recognition and relation extraction. Trace how a sentence becomes entities and a relation.
+tool-opentcm-workflow:
+  name_en: OpenTCM retrieval and citation application
+  summary_en: The application separates retrieval from classical knowledge graphs and modern literature and exposes citations. The project also explains its prepared example.
+tool-clinicalreason-workflow:
+  name_en: TCMClinicalReason inference and submission tools
+  summary_en: Separate API and local inference scripts produce submissions. Assessment covers case-grounded content and consistency between reasoning steps.
+tool-diagcommit-workflow:
+  name_en: TCM-DiagCommit staged evidence evaluator
+  summary_en: With different evidence and candidate sets, the model can commit, request information, defer or abstain. The evaluator accounts for the cost of each action.
+tool-evibase-workflow:
+  name_en: TCM-EviBase evidence explorer and deployment tools
+  summary_en: The repository documents search services, database deployment and the PMTSP module. Separate published evidence from computed relationships.
+tool-robustsdt-workflow:
+  name_en: TCM-RobustSDT robustness evaluation suite
+  summary_en: Four single-visit sets contain 700 cases each. A longitudinal task covers 501 visits in 150 records to test continuity of reasoning.
+tool-shizhengpt-workflow:
+  name_en: ShizhenGPT multimodal demo
+  summary_en: The demo shows how to load ShizhenGPT-7B-Omni. Locate the application, model weights, pretraining corpus and vision benchmark separately.
+tool-tcmbench-workflow:
+  name_en: TCMBench choice and explanation evaluation
+  summary_en: The project spans three levels and thirteen subtasks. A dedicated script evaluates explanations separately from answer choices.
+tool-tcmnetpharma-workflow:
+  name_en: tcmnetpharma R toolkit
+  summary_en: The R package provides network pharmacology analyses and plots. The data guide documents table origins, processing and version dates.
+tool-tonguebench-workflow:
+  name_en: TongueBench single-image evaluation demo
+  summary_en: The demo parses model output, normalizes labels and compares them with a reference table. Inspect each stage independently.

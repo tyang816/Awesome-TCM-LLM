@@ -1564,6 +1564,11 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评估 AI 模拟问诊', 'Evaluate AI patient interviews')} | "
                      f"[{t('模拟患者', 'Virtual patient')}]({pilot}) · [{t('评分与反馈', 'Scoring')}]({rubric}) | "
                      f"[{t('对照真人训练、考试评分表和腹诊教具', 'Compare role-play, checklists and palpation models')}]({guide}) |")
+    if {"tool-kampobench-workflow","tool-mtcmb-workflow","tool-diagcommit-workflow"} <= index.keys():
+        guide = "data/research/2026-12-28-benchmark-reproduction.md" + ("" if zh else "#english")
+        lines.append(f"| {t('复核中医大模型成绩', 'Reproduce TCM evaluations')} | "
+                     f"[KampoBench]({index['tool-kampobench-workflow']['links']['代码版本']}) · [MTCMB]({index['tool-mtcmb-workflow']['links']['代码版本']}) | "
+                     f"[{t('15 个工具的版本、评分方法与许可', 'Versions, scoring and terms for 15 tools')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

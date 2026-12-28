@@ -426,7 +426,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（229）
+## 针灸 · Acupuncture（241）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -552,6 +552,8 @@
 | 2025 | 研究 | 临床与影像信息如何共同预测急性缺血性卒中研究结局 | [DOI](<https://doi.org/10.3389/fneur.2025.1682842>) |
 | 2025 | 综述 | 人工智能如何用于针灸操作教学 | [DOI](<https://doi.org/10.1016/j.imr.2025.101123>) |
 | 2025 | 综述 | 穴位自动定位研究如何构建数据和评价误差 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241002-k0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40369913/>) |
+| 2025 | 研究 | 世界针联技术规范 · 技术规范的起草规则 | [DOI](<https://doi.org/10.1097/gscm.0000000000000055>) |
+| 2025 | 研究 | 世界针联针灸指南推荐摘要 · 戒烟 | [DOI](<https://doi.org/10.1097/gscm.0000000000000048>) |
 | 2024 | 数据 | ACU-IKD 针灸适应证知识库 | [论文](<https://doi.org/10.1093/database/baae083>) |
 | 2024 | 数据 | Acusynth 选穴频率资料 | [论文](<https://doi.org/10.1089/acu.2024.0048>) |
 | 2024 | 数据 | 韩国针灸病例报告综述的两份补充材料 | [DOI](<https://doi.org/10.6084/m9.figshare.c.7120663.v1>) |
@@ -575,6 +577,16 @@
 | 2024 | 研究 | 从 Acusynth 提取募穴与背俞穴共现关系 | [DOI](<https://doi.org/10.1089/acu.2024.0048>) |
 | 2024 | 研究 | 两家医院卒中后上肢功能记录的预测研究 | [DOI](<https://doi.org/10.3389/fneur.2024.1441886>) |
 | 2024 | 综述 | 中英文数据库中的针灸人工智能研究趋势 | [DOI](<https://doi.org/10.13703/j.0255-2930.20231128-k0007>) |
+| 2024 | 研究 | 世界针联技术规范 · 拔罐 | [DOI](<https://doi.org/10.1016/j.wjam.2024.07.002>) |
+| 2024 | 研究 | 世界针联技术规范 · 电针 | [DOI](<https://doi.org/10.1016/j.wjam.2024.03.006>) |
+| 2024 | 研究 | 世界针联技术规范 · 毫针 | [DOI](<https://doi.org/10.1016/j.wjam.2024.05.001>) |
+| 2024 | 研究 | 世界针联技术规范 · 灸法 | [DOI](<https://doi.org/10.1016/j.wjam.2024.07.001>) |
+| 2024 | 研究 | 世界针联技术规范 · 头针 | [DOI](<https://doi.org/10.1016/j.wjam.2024.05.002>) |
+| 2024 | 研究 | 世界针联针灸指南推荐摘要 · 胃食管反流病 | [DOI](<https://doi.org/10.1016/j.wjam.2024.03.008>) |
+| 2024 | 研究 | 世界针联针灸指南推荐摘要 · 女性尿失禁 | [DOI](<https://doi.org/10.1016/j.wjam.2024.06.004>) |
+| 2024 | 研究 | 世界针联针灸指南推荐摘要 · 非特异性腰痛 | [DOI](<https://doi.org/10.1016/j.wjam.2024.06.005>) |
+| 2024 | 研究 | 世界针联针灸指南推荐摘要 · 偏头痛 | [DOI](<https://doi.org/10.1016/j.wjam.2024.06.003>) |
+| 2024 | 研究 | 世界针联针灸指南推荐摘要 · 过敏性鼻炎 | [DOI](<https://doi.org/10.1016/j.wjam.2024.06.002>) |
 | 2023 | 研究 | Effect of transcutaneous electrical acupoint stimulation on remifentanil dosage during craniotomy aneurysm clipping: a prospective, randomized controlled study | [DOI](<https://doi.org/10.1186/s12906-023-04297-x>) |
 | 2023 | 研究 | 用功能脑网络预测消化不良患者的症状变化 | [DOI](<https://doi.org/10.1093/cercor/bhac288>) |
 | 2023 | 研究 | 根据 ISO/TS 16843-6:2022 构建针刺效应本体 | [DOI](<https://doi.org/10.13703/j.0255-2930.20211204-k0004>) |
