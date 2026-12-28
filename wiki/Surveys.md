@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 285 篇，按年份排列。
+共 288 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -335,7 +335,7 @@
 <a name="catalog-year-2016"></a>
 
 <details>
-<summary>2016 · 8</summary>
+<summary>2016 · 9</summary>
 
 - [*J Altern Complement Med*] **人工脉诊的重复性有多高** 系统综述纳入 12 项研究，区分同一人重复判断与不同人相互判断的一致性。适合用来审视自动脉诊所依赖的人工标签。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27314975/)] [[DOI](https://doi.org/10.1089/acm.2016.0056)] [[Europe PMC](https://europepmc.org/article/MED/27314975)]
 - [*Integr Med Res*] **韩国传统医学教育的历史与课程沿革** 回顾韩国传统医学教育的发展脉络和当时的培养制度，便于理解后来课程改革的背景。 [[DOI](https://doi.org/10.1016/j.imr.2016.03.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28462101/)] [[Europe PMC](https://europepmc.org/article/MED/28462101)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5381420/)]
@@ -345,6 +345,7 @@
 - [*Yakugaku Zasshi*] **东邦大学药学院如何讲汉方** 介绍药学教师如何在讲解汉方作用的同时，引导学生阅读支持这些说法的研究。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935077/)] [[Europe PMC](https://europepmc.org/article/MED/26935077)]
 - [*Yakugaku Zasshi*] **面向国际学生怎样讲清汉方术语** 作者比较日本汉方和中医教学的语境，讨论学生在跨语言学习时容易混淆的概念。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935079/)] [[Europe PMC](https://europepmc.org/article/MED/26935079)]
 - [*Yakugaku Zasshi*] **京都药科大学如何衔接汉方课与实习** 介绍六年制药学课程如何围绕医院实习安排汉方教学，把课堂内容和药师实际工作联系起来。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935078/)] [[Europe PMC](https://europepmc.org/article/MED/26935078)]
+- [*Yakugaku Zasshi*] **药学生在实习前需要学哪些汉方知识** 这篇教学综述讨论怎样把汉方基础、药物合用和相互作用放进药学实习前课程。 [[DOI](https://doi.org/10.1248/yakushi.15-00232-4)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26935080/)] [[Europe PMC](https://europepmc.org/article/MED/26935080)]
 
 </details>
 
@@ -399,18 +400,20 @@
 <a name="catalog-year-2011"></a>
 
 <details>
-<summary>2011 · 1</summary>
+<summary>2011 · 2</summary>
 
 - [*Am J Chin Med*] **体质分类的依据从哪里来？** 综述回顾中医体质学说的发展，讨论流行病学调查、信息学和分子研究提供的不同证据。 [[DOI](https://doi.org/10.1142/s0192415x11009093)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21721146/)] [[Europe PMC](https://europepmc.org/article/MED/21721146)]
+- [*Sheng Wu Yi Xue Gong Cheng Xue Za Zhi*] **针刺手法模拟研究从机械装置走向虚拟环境** 综述把模拟研究分为机械装置与虚拟环境两类，讨论怎样记录专家动作和检验重现程度。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21936390/)] [[Europe PMC](https://europepmc.org/article/MED/21936390)]
 
 </details>
 
 <a name="catalog-year-2010"></a>
 
 <details>
-<summary>2010 · 1</summary>
+<summary>2010 · 2</summary>
 
 - [*Planta Medica*] **Metabolomics: Towards Understanding Traditional Chinese Medicine** Aihua Zhang、Hui Juan Sun、Zhigang Wang、Wenjun Sun、Ping Wang、Xijun Wang 等于 2010.11.05 发表在 Planta Medica 的中医药综述论文（开放获取），围绕“Metabolomics: Towards Understanding Traditional Chinese Medi… [Heilongjiang University of Chinese Medicine] [[DOI](https://doi.org/10.1055/s-0030-1250542)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21058239/)] [[PDF](https://www.thieme-connect.de/products/ejournals/pdf/10.1055/s-0030-1250542.pdf)]
+- [*Zhen Ci Yan Jiu*] **针刺动作参数是怎样采集和分析的** 综述整理手法差异、动作参数、信号采集设备及分析软件，讨论不同研究间的比较难点。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20458913/)] [[Europe PMC](https://europepmc.org/article/MED/20458913)]
 
 </details>
 

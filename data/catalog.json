@@ -645,7 +645,10 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-07-19"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "tool-zhongyiyao-skill"
+      ]
     },
     {
       "id": "tcm-diffrag",
@@ -8548,7 +8551,8 @@
       "related_ids": [
         "medchatzh",
         "hf-medchatzh",
-        "ds-meddialog"
+        "ds-meddialog",
+        "hf-tain-medchatzh-distill"
       ],
       "access_checked_at": "2026-12-27"
     },
@@ -9913,7 +9917,8 @@
         "medchatzh",
         "ds-medchatzh",
         "hf-zhongyi315",
-        "shizhengpt"
+        "shizhengpt",
+        "hf-tain-medchatzh-distill"
       ],
       "summary_zh": "作者提供 Safetensors 和 PyTorch 两种格式的权重文件，每个约 14 GB。按加载工具选择一种即可。另有第三方提供 12 个 GGUF 文件，量化效果需单独评测。项目限定非商业研究用途。",
       "gguf_conversions": [
@@ -15345,7 +15350,8 @@
       "related_ids": [
         "ds-meridian-bridge-acupoints",
         "paper-pmid-32403998",
-        "expert-iso-16843-1-2025"
+        "expert-iso-16843-1-2025",
+        "pat-twi910531b"
       ]
     },
     {
@@ -33314,11 +33320,17 @@
         "university"
       ],
       "links": {
+        "校方报道": "https://www.cmu.edu.tw/news_detail.php?id=5387",
         "主页": "http://webap.cmu.edu.tw/TchEportfolio/index_1/sthuang",
-        "新闻": "https://chmed.cmu.edu.tw/news/293/"
+        "新闻": "https://chmed.cmu.edu.tw/news/293/",
+        "研究记录 2023": "https://www.cmu.edu.tw/news_detail.php?id=5387"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-twi910531b",
+        "tool-cmu-vr-acupuncture"
+      ]
     },
     {
       "id": "person-yang-sienhung",
@@ -33456,7 +33468,8 @@
       ],
       "links": {
         "主页": "https://www.m.chiba-u.jp/class/wakan/outline/staff.html",
-        "论坛": "https://www.m.chiba-u.jp/class/wakan/tongue2021/"
+        "论坛": "https://www.m.chiba-u.jp/class/wakan/tongue2021/",
+        "研究记录 2015": "https://doi.org/10.1002/tkm2.1015"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -33479,7 +33492,8 @@
         "patent-jp5605534b2",
         "paper-pmid-36693892",
         "paper-pmid-26474972",
-        "paper-pmid-39525633"
+        "paper-pmid-39525633",
+        "paper-yakubo-abdominal-resistance-2015"
       ]
     },
     {
@@ -35681,7 +35695,8 @@
         "2026 博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf",
         "团队研究": "https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm",
         "评测论文": "https://doi.org/10.1038/s43856-026-01631-5",
-        "五维评测": "https://arxiv.org/html/2511.13169v1"
+        "五维评测": "https://arxiv.org/html/2511.13169v1",
+        "研究记录 2026": "https://doi.org/10.1186/s13020-026-01492-z"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -35695,7 +35710,10 @@
         "ds-tcm-3c",
         "tcm-5ceval",
         "paper-pmid-34779442",
-        "paper-pmid-28844062"
+        "paper-pmid-28844062",
+        "paper-pmid-21936390",
+        "paper-pmid-42773471",
+        "paper-pmid-39878933"
       ],
       "programme_evidence": [
         {
@@ -35720,9 +35738,11 @@
         "university"
       ],
       "links": {
+        "校方导师介绍": "https://zt.shutcm.edu.cn/2017/0419/c2558a28689/page.htm",
         "主页": "http://school.freekaoyan.com/sh/shutcm/daoshi/2021/01-23/16113955791334845.shtml",
         "2026 招生目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
-        "校方简介": "https://zt.shutcm.edu.cn/2017/0419/c2558a28689/page.htm"
+        "校方简介": "https://zt.shutcm.edu.cn/2017/0419/c2558a28689/page.htm",
+        "研究记录 2009": "https://pubmed.ncbi.nlm.nih.gov/19994696/"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -35737,6 +35757,11 @@
           "program": "086000",
           "url": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39"
         }
+      ],
+      "related_ids": [
+        "paper-pmid-21936390",
+        "paper-pmid-19994696",
+        "paper-pmid-20458910"
       ]
     },
     {
@@ -38686,7 +38711,9 @@
       "links": {
         "主页": "https://www.shutcm.edu.cn/2023/0921/c751a155057/page.htm",
         "2027 招生目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf",
-        "2026 博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf"
+        "2026 博士目录": "https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf",
+        "校方档案": "https://www.shutcm.edu.cn/2022/1127/c6615a148203/page.htm",
+        "研究记录 2010": "https://pubmed.ncbi.nlm.nih.gov/20458910/"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -38701,6 +38728,11 @@
           "program": "1005Z5",
           "url": "https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=8"
         }
+      ],
+      "related_ids": [
+        "paper-pmid-21936390",
+        "paper-pmid-19994696",
+        "paper-pmid-20458910"
       ]
     },
     {
@@ -43812,7 +43844,7 @@
         "東海大学医学部"
       ],
       "section": "高校",
-      "summary_zh": "神奈川。東海大学医学部専門診療学系漢方医学教授、博士（医学）。学校官方教員・研究者ガイド写明：研究关键词为传统医学、漢方医学；日本东洋医学会理事、和汉医药学会理事。学部漢方医学科室介绍页写明：1973年生，1998年毕业于富山医科药科大学医学部，2010年获博士学位，2020年任准教授，2025年任教授；为日本东洋医学会漢方专门医・指导医。本次打开了东海大学官方教員指南页、医学研究科教員页和科室スタッフ页。教員指南页结构化数据的 dateModified 为 2026-11-02T23:05:29+00:00（2026年11月3日 07:05，Asia/Shanghai）。",
+      "summary_zh": "东海大学医学部教授，研究汉方医学。以第一作者比较日本医学院 2011 年和 2019 年的汉方课时和教学安排。",
       "tags": [
         "mentor",
         "university"
@@ -43820,7 +43852,8 @@
       "links": {
         "主页": "https://www.u-tokai.ac.jp/facultyguide/faculty/4480/",
         "研究科": "https://www.med.u-tokai.ac.jp/grad_school/teacher/nogami_tatsuya/",
-        "科室": "https://kampo.med.u-tokai.ac.jp/staff.html"
+        "科室": "https://kampo.med.u-tokai.ac.jp/staff.html",
+        "研究记录 2021": "https://pubmed.ncbi.nlm.nih.gov/34216479/"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -43830,7 +43863,8 @@
         "kampobench",
         "kampo-physician-survey-2024",
         "kampo-undergraduate-practice-2025",
-        "paper-pmid-42366780"
+        "paper-pmid-42366780",
+        "paper-pmid-34216479"
       ]
     },
     {
@@ -64158,7 +64192,8 @@
       "access": "check-provider",
       "license_note": "DataCite lists CC BY 4.0. The Figshare version 1 license fields are empty. Verify the terms for the data and code separately.",
       "related_ids": [
-        "paper-pmid-34779442"
+        "paper-pmid-34779442",
+        "paper-pmid-42773471"
       ]
     },
     {
@@ -78344,12 +78379,13 @@
         "Zenodo": "https://zenodo.org/records/24518852"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "concept_doi": "10.5281/zenodo.24518851",
       "listed_files": 2,
       "related_ids": [
         "meridian-bridge-offline",
-        "ds-who-acupoint"
+        "ds-who-acupoint",
+        "tool-cmu-vr-acupuncture"
       ],
       "reported_bytes": 723791,
       "orgs": [
@@ -98176,7 +98212,8 @@
       "links": {
         "学院": "https://khglobal.khu.ac.kr/kmc_kor/user/contents/view.do?menuNo=4200079",
         "论文档案": "https://khu.elsevierpure.com/en/publications/data-mining-of-acupoint-characteristics-from-the-classical-medica-2/",
-        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25574179/"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/25574179/",
+        "研究记录 2026": "https://doi.org/10.1186/s13020-026-01492-z"
       },
       "license_note": "Public institutional and publication records only. No current recruitment or supervision status inferred.",
       "related_ids": [
@@ -98201,7 +98238,8 @@
         "paper-pmid-39897574",
         "paper-pmid-25689598",
         "paper-pmid-26406248",
-        "paper-pmid-32455110"
+        "paper-pmid-32455110",
+        "paper-pmid-42773471"
       ]
     },
     {
@@ -112749,7 +112787,7 @@
         "Europe PMC": "https://europepmc.org/article/MED/15455889"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access_checked_at": "2026-12-27",
       "title_zh": "早期针灸教学触觉模拟器",
       "doi": "10.3233/978-1-60750-938-7-187",
@@ -112767,7 +112805,10 @@
       "pages": "187-189",
       "date": "2003.01.01",
       "access": "bibliographic",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "paper-pmid-19803245"
+      ]
     },
     {
       "id": "paper-pmid-42106309",
@@ -121058,7 +121099,8 @@
       "links": {
         "主页": "https://www.kitasato-u.ac.jp/toui-ken/research/rin_research.html",
         "舌色研究": "https://pubmed.ncbi.nlm.nih.gov/29065640/",
-        "教学研究": "https://pubmed.ncbi.nlm.nih.gov/39994682/"
+        "教学研究": "https://pubmed.ncbi.nlm.nih.gov/39994682/",
+        "研究记录 2021": "https://pubmed.ncbi.nlm.nih.gov/34216479/"
       },
       "tags": [
         "mentor",
@@ -121066,13 +121108,14 @@
         "kampo"
       ],
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "related_ids": [
         "paper-tongue-kawanabe-2016",
         "paper-tongue-kawanabe-2020",
         "paper-pmid-29065640",
         "paper-pmid-35571074",
-        "paper-pmid-39994682"
+        "paper-pmid-39994682",
+        "paper-pmid-34216479"
       ]
     },
     {
@@ -137082,7 +137125,8 @@
         "surv-lukman2007",
         "survey-pmid-37724302",
         "paper-pmid-25967605",
-        "paper-pmid-25945109"
+        "paper-pmid-25945109",
+        "paper-pmid-18576921"
       ]
     },
     {
@@ -141956,7 +142000,10 @@
         "kampobench",
         "paper-pmid-39049066",
         "development-llm-based-cpx",
-        "km-cpx-ankle-raters"
+        "km-cpx-ankle-raters",
+        "paper-pmid-41204583",
+        "person-amitani-marie",
+        "paper-kampo-pbl-2021"
       ]
     },
     {
@@ -142237,7 +142284,8 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-23122050"
+        "paper-pmid-23122050",
+        "paper-pmid-22849549"
       ]
     },
     {
@@ -142367,7 +142415,8 @@
         "paper-pmid-42953647",
         "paper-pmid-38783257",
         "surv-pmid-42633696",
-        "paper-pmid-41982534"
+        "paper-pmid-41982534",
+        "paper-pmid-41204583"
       ]
     },
     {
@@ -143038,7 +143087,8 @@
         "paper-pmid-38322835",
         "paper-pmid-25689598",
         "paper-pmid-26406248",
-        "paper-pmid-27501193"
+        "paper-pmid-27501193",
+        "paper-pmid-42773471"
       ]
     },
     {
@@ -144832,7 +144882,8 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "surv-pmid-38052086"
+        "surv-pmid-38052086",
+        "paper-pmid-33413274"
       ]
     },
     {
@@ -150565,7 +150616,8 @@
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "tcm-3ceval"
+        "tcm-3ceval",
+        "paper-pmid-33413274"
       ]
     },
     {
@@ -161556,7 +161608,8 @@
         "paper-pmid-41860974",
         "paper-luu-vision-phantom",
         "paper-pham-learning-curves",
-        "paper-pmid-27501193"
+        "paper-pmid-27501193",
+        "paper-pmid-42773471"
       ]
     },
     {
@@ -162501,7 +162554,9 @@
         "ds-acupuncture-skill-video-tables",
         "paper-pmid-42491821",
         "paper-luu-vision-phantom",
-        "paper-pham-learning-curves"
+        "paper-pham-learning-curves",
+        "paper-pmid-42773471",
+        "paper-tang-small-group-2019"
       ]
     },
     {
@@ -163228,7 +163283,8 @@
         "paper-pmid-25689598",
         "paper-pmid-26406248",
         "paper-pmid-25020028",
-        "paper-pmid-29231578"
+        "paper-pmid-29231578",
+        "paper-pmid-42773471"
       ]
     },
     {
@@ -163410,7 +163466,8 @@
       "related_ids": [
         "paper-pmid-16445247",
         "paper-pmid-27810858",
-        "paper-pmid-27501193"
+        "paper-pmid-27501193",
+        "paper-pmid-42773471"
       ]
     },
     {
@@ -163659,7 +163716,8 @@
         "surv-pmid-28462101",
         "surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d",
         "paper-pmid-33342765",
-        "paper-pmid-29724984"
+        "paper-pmid-29724984",
+        "paper-pmid-41204583"
       ]
     },
     {
@@ -171134,7 +171192,9 @@
         "paper-doi-9ac338c394c6",
         "curriculum-kampo-2016-history",
         "ds-figshare-7320365",
-        "kampo-undergraduate-practice-2025"
+        "kampo-undergraduate-practice-2025",
+        "paper-pmid-34216479",
+        "paper-pmid-26935080"
       ]
     },
     {
@@ -171301,7 +171361,8 @@
       "related_ids": [
         "paper-pmid-35571074",
         "person-yakubo-shuji",
-        "course-meiji-fukushin-workshop"
+        "course-meiji-fukushin-workshop",
+        "paper-yakubo-abdominal-resistance-2015"
       ]
     },
     {
@@ -171556,7 +171617,8 @@
         "course-meiji-fukushin-workshop",
         "person-yakubo-shuji",
         "paper-pmid-35571074",
-        "paper-doi-f1c23dcc61f2"
+        "paper-doi-f1c23dcc61f2",
+        "paper-yakubo-abdominal-resistance-2015"
       ]
     },
     {
@@ -171586,7 +171648,8 @@
         "tool-meiji-fukushin",
         "person-yakubo-shuji",
         "person-takayama-shin",
-        "education-kampo-simulator-2009"
+        "education-kampo-simulator-2009",
+        "education-kyoto-fukushin"
       ]
     },
     {
@@ -171635,7 +171698,8 @@
       "links": {
         "研究室沿革": "https://kampomed.lab.my-pharm.ac.jp/page/history",
         "演示": "https://kampomed.lab.my-pharm.ac.jp/page/simulator/manual",
-        "成果": "https://kampomed.lab.my-pharm.ac.jp/page/achievements"
+        "成果": "https://kampomed.lab.my-pharm.ac.jp/page/achievements",
+        "研究记录 2015": "https://doi.org/10.1002/tkm2.1015"
       },
       "license_note": "Public academic profiles only. Check current appointments and openings with the institution.",
       "status": "published",
@@ -171647,7 +171711,8 @@
         "pat-jp6153190b2",
         "pat-jp6341562b2",
         "course-meiji-fukushin-workshop",
-        "tool-meiji-fukushin"
+        "tool-meiji-fukushin",
+        "paper-yakubo-abdominal-resistance-2015"
       ]
     },
     {
@@ -180444,7 +180509,8 @@
         "ds-viet-medi-species-2026",
         "paper-vietherb70-2026",
         "expert-sgu-vinif-da13",
-        "paper-pmid-37360141"
+        "paper-pmid-37360141",
+        "paper-vn-herb-ctu-mobile-2025"
       ]
     },
     {
@@ -181138,7 +181204,8 @@
       "related_ids": [
         "expert-vn-medicinal-checklist-2016",
         "ds-hkbu-mpid",
-        "ds-hkbu-cmmid"
+        "ds-hkbu-cmmid",
+        "paper-vietnam-southern-garden-2023"
       ]
     },
     {
@@ -181230,6 +181297,1934 @@
       "related_ids": [
         "person-pham-the-bao-sgu",
         "paper-vn-herb-mobile-2019"
+      ]
+    },
+    {
+      "id": "paper-pmid-21936390",
+      "type": "survey",
+      "name": "针刺手法模拟研究从机械装置走向虚拟环境",
+      "title_zh": "针刺手法模拟研究从机械装置走向虚拟环境",
+      "summary_zh": "综述把模拟研究分为机械装置与虚拟环境两类，讨论怎样记录专家动作和检验重现程度。",
+      "tags": [
+        "education",
+        "east-asian-tm",
+        "survey"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/21936390/",
+        "Europe PMC": "https://europepmc.org/article/MED/21936390"
+      },
+      "pmid": "21936390",
+      "paper_title": "[Thoughts on and probes into computer simulation of acupuncture manipulation]",
+      "authors": [
+        "Yin'e Hu",
+        "Tangyi Liu",
+        "Wenchao Tang",
+        "Gang Xu",
+        "Ming Gao",
+        "Huayuan Yang"
+      ],
+      "first_author": "Yin'e Hu",
+      "year": 2011,
+      "venue": "Sheng Wu Yi Xue Gong Cheng Xue Za Zhi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "28",
+      "issue": "4",
+      "pages": "830-833",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-tang-wenchao",
+        "person-liu-tangyi",
+        "person-yang-huayuan",
+        "paper-pmid-19803245",
+        "paper-pmid-20458913"
+      ]
+    },
+    {
+      "id": "paper-pmid-19803245",
+      "type": "resource",
+      "name": "[Study on force feedback of acupuncture manipulation at Jianliao (TE 14) based on VOXEL-MAN]",
+      "title_zh": "怎样在肩髎穴的三维模型中加入力反馈",
+      "summary_zh": "研究用 VOXEL-MAN 重建肩髎穴周围组织，再把力学模型连接到触觉设备。",
+      "tags": [
+        "education",
+        "sensors"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19803245/",
+        "Europe PMC": "https://europepmc.org/article/MED/19803245"
+      },
+      "pmid": "19803245",
+      "paper_title": "[Study on force feedback of acupuncture manipulation at Jianliao (TE 14) based on VOXEL-MAN]",
+      "authors": [
+        "Hai-sheng Wang",
+        "Zhen-guo Yan",
+        "Zhuo Cheng",
+        "Shui-jin Shao",
+        "Tian-ge Zhuang"
+      ],
+      "first_author": "Hai-sheng Wang",
+      "year": 2009,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "9",
+      "pages": "745-748",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "pat-kr20190067966a",
+        "paper-pmid-15455889",
+        "paper-pmid-21936390"
+      ]
+    },
+    {
+      "id": "paper-pmid-34216479",
+      "type": "resource",
+      "name": "Comparison of the 2011 and 2019 Kampo Medicine Curricula Across All Japanese Medical Schools",
+      "title_zh": "日本医学院的汉方课程在八年间有何变化",
+      "summary_zh": "研究比较 2011 年与 2019 年面向日本医学院的问卷，关注课时、课程安排和教学标准。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34216479/",
+        "Europe PMC": "https://europepmc.org/article/MED/34216479"
+      },
+      "pmid": "34216479",
+      "paper_title": "Comparison of the 2011 and 2019 Kampo Medicine Curricula Across All Japanese Medical Schools",
+      "authors": [
+        "Tatsuya Nogami",
+        "Makoto Arai",
+        "Tomoaki Ishigami",
+        "Yoshinobu Nakada",
+        "Takahide Matsuda",
+        "Hiroshi Odaguchi",
+        "Toshihiko Hanawa"
+      ],
+      "first_author": "Tatsuya Nogami",
+      "year": 2021,
+      "venue": "Tokai J Exp Clin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "46",
+      "issue": "2",
+      "pages": "75-82",
+      "date": "2021.07.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-nogami-tatsuya",
+        "person-odaguchi-hiroshi",
+        "paper-pmid-35030376",
+        "paper-pmid-22849549"
+      ]
+    },
+    {
+      "id": "paper-pmid-32602103",
+      "type": "resource",
+      "name": "\"Kampo-sommelier Practice\": A Trial for an Active Learning Program in Kampo (Japanese Traditional) Medicine",
+      "title_zh": "原形、切片和粉末会怎样影响生药辨认练习",
+      "summary_zh": "东海大学把 10 种生药做成三种形态，让 18 个小组在 20 分钟内盲辨。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32602103/",
+        "Europe PMC": "https://europepmc.org/article/MED/32602103"
+      },
+      "pmid": "32602103",
+      "paper_title": "\"Kampo-sommelier Practice\": A Trial for an Active Learning Program in Kampo (Japanese Traditional) Medicine",
+      "authors": [
+        "Takaaki Kinoue",
+        "Makoto Arai",
+        "Yoshinobu Nakada",
+        "Kagemasa Kajiwara"
+      ],
+      "first_author": "Takaaki Kinoue",
+      "year": 2020,
+      "venue": "Tokai J Exp Clin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "45",
+      "issue": "2",
+      "pages": "63-68",
+      "date": "2020.07.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-23564570",
+        "hf-funkepal-medicinal-41"
+      ]
+    },
+    {
+      "id": "paper-pmid-27344997",
+      "type": "resource",
+      "name": "Educational Importance of Acupuncture and Moxibustion: A Survey at the Tokai University School of Medicine Japan",
+      "title_zh": "东海大学医学生上针灸课前后怎么看这门课",
+      "summary_zh": "研究向 117 名四年级学生发放课前和课后问卷，比较他们对针灸的认识。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27344997/",
+        "Europe PMC": "https://europepmc.org/article/MED/27344997"
+      },
+      "pmid": "27344997",
+      "paper_title": "Educational Importance of Acupuncture and Moxibustion: A Survey at the Tokai University School of Medicine Japan",
+      "authors": [
+        "Masanori Takashi",
+        "Yoshinobu Nakada",
+        "Katsuhiko Arai",
+        "Makoto Arai"
+      ],
+      "first_author": "Masanori Takashi",
+      "year": 2016,
+      "venue": "Tokai J Exp Clin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "41",
+      "issue": "2",
+      "pages": "76-80",
+      "date": "2016.06.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-23564570"
+      ]
+    },
+    {
+      "id": "paper-pmid-28003851",
+      "type": "resource",
+      "name": "Perception Study of Traditional Korean Medical Students on the Medical Education Using the Dundee Ready Educational Environment Measure",
+      "title_zh": "用 DREEM 量表调查韩医学生的学习环境",
+      "summary_zh": "一所韩医学院的 325 名学生填写学习环境量表。研究同时比较总分、各分项和具体题目。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2016/6042967",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/28003851/",
+        "Europe PMC": "https://europepmc.org/article/MED/28003851",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5149675/"
+      },
+      "doi": "10.1155/2016/6042967",
+      "pmid": "28003851",
+      "paper_title": "Perception Study of Traditional Korean Medical Students on the Medical Education Using the Dundee Ready Educational Environment Measure",
+      "authors": [
+        "Hyunho Kim",
+        "Hanyoung Jeong",
+        "Pyeongjin Jeon",
+        "Seungju Kim",
+        "Young-Bae Park",
+        "Yeonseok Kang"
+      ],
+      "first_author": "Hyunho Kim",
+      "year": 2016,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2016",
+      "article_number": "6042967",
+      "date": "2016.11.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-41204583"
+      ]
+    },
+    {
+      "id": "paper-pmid-23564570",
+      "type": "resource",
+      "name": "Evaluation of Kampo education with a focus on the selected core concepts",
+      "title_zh": "把汉方基础概念放进小组体验课",
+      "summary_zh": "东海大学为 117 名四年级学生安排讲授、笔试和每组 12 至 14 人的体验课。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/23564570/",
+        "Europe PMC": "https://europepmc.org/article/MED/23564570"
+      },
+      "pmid": "23564570",
+      "paper_title": "Evaluation of Kampo education with a focus on the selected core concepts",
+      "authors": [
+        "Makoto Arai",
+        "Katsuhiko Arai",
+        "Chizuko Hioki",
+        "Masanori Takashi",
+        "Masamitsu Honda"
+      ],
+      "first_author": "Makoto Arai",
+      "year": 2013,
+      "venue": "Tokai J Exp Clin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "38",
+      "issue": "1",
+      "pages": "12-20",
+      "date": "2013.04.20",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-kampo-pbl-2021",
+        "paper-pmid-32602103",
+        "paper-pmid-27344997"
+      ]
+    },
+    {
+      "id": "paper-pmid-26935080",
+      "type": "survey",
+      "name": "药学生在实习前需要学哪些汉方知识",
+      "title_zh": "药学生在实习前需要学哪些汉方知识",
+      "summary_zh": "这篇教学综述讨论怎样把汉方基础、药物合用和相互作用放进药学实习前课程。",
+      "tags": [
+        "education",
+        "east-asian-tm",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1248/yakushi.15-00232-4",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26935080/",
+        "Europe PMC": "https://europepmc.org/article/MED/26935080"
+      },
+      "doi": "10.1248/yakushi.15-00232-4",
+      "pmid": "26935080",
+      "paper_title": "[Education Program of Kampo-medicine for Undergraduates in Preparation for Clinical Setting]",
+      "authors": [
+        "Masato Homma"
+      ],
+      "first_author": "Masato Homma",
+      "year": 2016,
+      "venue": "Yakugaku Zasshi",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "136",
+      "issue": "3",
+      "pages": "417-422",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35030376"
+      ]
+    },
+    {
+      "id": "paper-pmid-22849549",
+      "type": "resource",
+      "name": "Complementary and alternative medicine in the undergraduate medical curriculum: a survey of Korean medical schools",
+      "title_zh": "韩国医学院怎样安排补充与替代医学课程",
+      "summary_zh": "研究在 2007 至 2010 年间向韩国 41 所医学院调查课程内容、覆盖范围和教学安排。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acm.2011.0179",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22849549/",
+        "Europe PMC": "https://europepmc.org/article/MED/22849549"
+      },
+      "doi": "10.1089/acm.2011.0179",
+      "pmid": "22849549",
+      "paper_title": "Complementary and alternative medicine in the undergraduate medical curriculum: a survey of Korean medical schools",
+      "authors": [
+        "Do Yeun Kim",
+        "Wan Beom Park",
+        "Hee Cheol Kang",
+        "Mi Jung Kim",
+        "Kyu-Hyun Park",
+        "Byung-Il Min",
+        "Duk-Joon Suh",
+        "Hye Won Lee",
+        "Seung Pil Jung",
+        "Mison Chun",
+        "Soon Nam Lee"
+      ],
+      "first_author": "Do Yeun Kim",
+      "year": 2012,
+      "venue": "J Altern Complement Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "18",
+      "issue": "9",
+      "pages": "870-874",
+      "date": "2012.07.31",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-11264967",
+        "paper-pmid-34216479"
+      ]
+    },
+    {
+      "id": "paper-pmid-29270203",
+      "type": "resource",
+      "name": "Development of a Cardiovascular Simulator for Studying Pulse Diagnosis Mechanisms",
+      "title_zh": "脉诊模拟器怎样重现桡动脉波形",
+      "summary_zh": "研究搭建心血管模拟装置，把脉搏波传递、反射和压力变化纳入设计，再与临床波形对照。",
+      "tags": [
+        "education",
+        "sensors"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2017/6790292",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29270203/",
+        "Europe PMC": "https://europepmc.org/article/MED/29270203",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5706088/"
+      },
+      "doi": "10.1155/2017/6790292",
+      "pmid": "29270203",
+      "paper_title": "Development of a Cardiovascular Simulator for Studying Pulse Diagnosis Mechanisms",
+      "authors": [
+        "Min Jang",
+        "Min-Woo Lee",
+        "Jaeuk U Kim",
+        "See-Yoon Seo",
+        "Sang-Hoon Shin"
+      ],
+      "first_author": "Min Jang",
+      "year": 2017,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2017",
+      "article_number": "6790292",
+      "date": "2017.11.15",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-yakubo-abdominal-resistance-2015"
+      ]
+    },
+    {
+      "id": "paper-pmid-18576921",
+      "type": "resource",
+      "name": "Improvement of agreement in TCM diagnosis among TCM practitioners for persons with the conventional diagnosis of rheumatoid arthritis: effect of training",
+      "title_zh": "统一诊断标准后，中医师的判断更接近吗",
+      "summary_zh": "美国研究让三名针灸师参与诊断标准培训，考察对 42 名类风湿关节炎患者的判断一致性。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acm.2007.0712",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18576921/",
+        "Europe PMC": "https://europepmc.org/article/MED/18576921"
+      },
+      "doi": "10.1089/acm.2007.0712",
+      "pmid": "18576921",
+      "paper_title": "Improvement of agreement in TCM diagnosis among TCM practitioners for persons with the conventional diagnosis of rheumatoid arthritis: effect of training",
+      "authors": [
+        "Grant G Zhang",
+        "Betsy Singh",
+        "Wenlin Lee",
+        "Barry Handwerger",
+        "Lixing Lao",
+        "Brian Berman"
+      ],
+      "first_author": "Grant G Zhang",
+      "year": 2008,
+      "venue": "J Altern Complement Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "14",
+      "issue": "4",
+      "pages": "381-386",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-15992224",
+        "thesis-lam-acupuncture-1994"
+      ]
+    },
+    {
+      "id": "paper-pmid-41204583",
+      "type": "resource",
+      "name": "Nationwide cross-sectional survey on the necessity of including a clinical skills assessment in the national licensure examination for Doctors of Korean Medicine",
+      "title_zh": "韩医师希望执业考试怎样考临床技能",
+      "summary_zh": "全国调查征求韩医师对考核内容、引入时间和实施办法的意见。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/md.0000000000045366",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41204583/",
+        "Europe PMC": "https://europepmc.org/article/MED/41204583",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12599686/"
+      },
+      "doi": "10.1097/md.0000000000045366",
+      "pmid": "41204583",
+      "paper_title": "Nationwide cross-sectional survey on the necessity of including a clinical skills assessment in the national licensure examination for Doctors of Korean Medicine",
+      "authors": [
+        "Aram Jeong",
+        "Eunbyul Cho",
+        "Chan-Young Kwon",
+        "Sanghoon Lee",
+        "Chungsik Cho",
+        "Sangwoo Shin",
+        "Min Hwangbo",
+        "Dong-Hyeon Kim",
+        "Hye-Yoon Lee"
+      ],
+      "first_author": "Aram Jeong",
+      "year": 2025,
+      "venue": "Medicine (Baltimore)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "104",
+      "issue": "45",
+      "article_number": "e45366",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37372803",
+        "paper-pmid-35538517",
+        "paper-pmid-35337317",
+        "paper-pmid-28003851"
+      ]
+    },
+    {
+      "id": "paper-pmid-24843965",
+      "type": "resource",
+      "name": "[Quantitative research on operation behavior of acupuncture manipulation]",
+      "title_zh": "两名评分者怎样给针刺动作打分",
+      "summary_zh": "研究先用德尔菲法完善量表，再由两名评分者独立评价 12 名针灸师和 12 名初学者。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/24843965/",
+        "Europe PMC": "https://europepmc.org/article/MED/24843965"
+      },
+      "pmid": "24843965",
+      "paper_title": "[Quantitative research on operation behavior of acupuncture manipulation]",
+      "authors": [
+        "Jing Li",
+        "Lawrence Grierson",
+        "Mary X Wu",
+        "Ronny Breuer",
+        "Heather Carnahan"
+      ],
+      "first_author": "Jing Li",
+      "year": 2014,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "34",
+      "issue": "3",
+      "pages": "247-251",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "pat-cn118429157a",
+        "paper-pmid-22493931",
+        "paper-tang-small-group-2019"
+      ]
+    },
+    {
+      "id": "paper-pmid-19994696",
+      "type": "resource",
+      "name": "[Application of \"Acupuncture Manipulation Information Analyzing System\" in acupuncture manipulation education]",
+      "title_zh": "学生怎样根据教师动作的录像和波形练习",
+      "summary_zh": "系统记录教师的动作视频、波形和参数。学生参照示范调整动作，完成训练后再由系统评分。",
+      "tags": [
+        "education",
+        "sensors"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19994696/",
+        "Europe PMC": "https://europepmc.org/article/MED/19994696"
+      },
+      "pmid": "19994696",
+      "paper_title": "[Application of \"Acupuncture Manipulation Information Analyzing System\" in acupuncture manipulation education]",
+      "authors": [
+        "Tang-yi Liu",
+        "Hua-yuan Yang",
+        "Kuai Le",
+        "Ming Gao",
+        "Yin-e Hu",
+        "Gang Xu"
+      ],
+      "first_author": "Tang-yi Liu",
+      "year": 2009,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "29",
+      "issue": "11",
+      "pages": "927-930",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-liu-tangyi",
+        "person-yang-huayuan",
+        "pat-cn109242369b",
+        "paper-pmid-20458910"
+      ]
+    },
+    {
+      "id": "paper-pmid-20458913",
+      "type": "survey",
+      "name": "针刺动作参数是怎样采集和分析的",
+      "title_zh": "针刺动作参数是怎样采集和分析的",
+      "summary_zh": "综述整理手法差异、动作参数、信号采集设备及分析软件，讨论不同研究间的比较难点。",
+      "tags": [
+        "education",
+        "east-asian-tm",
+        "survey"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20458913/",
+        "Europe PMC": "https://europepmc.org/article/MED/20458913"
+      },
+      "pmid": "20458913",
+      "paper_title": "[Progress of researches on acupuncture manipulation and its quantification]",
+      "authors": [
+        "Zu-guang Li",
+        "Meng-meng Wu",
+        "Cun-zhi Liu"
+      ],
+      "first_author": "Zu-guang Li",
+      "year": 2010,
+      "venue": "Zhen Ci Yan Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "35",
+      "issue": "1",
+      "pages": "78-81",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-21936390",
+        "paper-pmid-20458910"
+      ]
+    },
+    {
+      "id": "paper-pmid-22493931",
+      "type": "resource",
+      "name": "[Review and reflection on 2010' Hwato Cup National University Students' Acupuncture Manipulation Skills Competition]",
+      "title_zh": "从全国大学生针灸技能竞赛看教学难点",
+      "summary_zh": "作者一起分析 2010 年大学生针灸技能竞赛的问卷与比赛结果，讨论教学中容易遗漏的细节。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22493931/",
+        "Europe PMC": "https://europepmc.org/article/MED/22493931"
+      },
+      "pmid": "22493931",
+      "paper_title": "[Review and reflection on 2010' Hwato Cup National University Students' Acupuncture Manipulation Skills Competition]",
+      "authors": [
+        "Le Kuai",
+        "Xiao-Yi Qu",
+        "Hai-Meng Zhang",
+        "Ting-Ting Zhang",
+        "Jian-Min Xu",
+        "Xue-Yong Shen"
+      ],
+      "first_author": "Le Kuai",
+      "year": 2012,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "32",
+      "issue": "2",
+      "pages": "173-176",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-24843965"
+      ]
+    },
+    {
+      "id": "paper-pmid-32632357",
+      "type": "resource",
+      "name": "The evaluation of online course of Traditional Chinese Medicine for MBBS international students during the COVID-19 epidemic period",
+      "title_zh": "浙江大学留学生怎样评价线上中医基础课",
+      "summary_zh": "研究面向 2020 学年参加线上中医基础课的 84 名医学留学生，调查学习体验和课程效果。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.imr.2020.100449",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32632357/",
+        "Europe PMC": "https://europepmc.org/article/MED/32632357",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7280829/"
+      },
+      "doi": "10.1016/j.imr.2020.100449",
+      "pmid": "32632357",
+      "paper_title": "The evaluation of online course of Traditional Chinese Medicine for MBBS international students during the COVID-19 epidemic period",
+      "authors": [
+        "Qing Zhang",
+        "Yi-Jing He",
+        "Yu-Hang Zhu",
+        "Min-Chen Dai",
+        "Man-Man Pan",
+        "Jia-Qi Wu",
+        "Xian Zhang",
+        "Ying-Er Gu",
+        "Fang-Fang Wang",
+        "Xiang-Rong Xu",
+        "Fan Qu"
+      ],
+      "first_author": "Qing Zhang",
+      "year": 2020,
+      "venue": "Integr Med Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "9",
+      "issue": "3",
+      "article_number": "100449",
+      "date": "2020.06.09",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-33413274"
+      ]
+    },
+    {
+      "id": "paper-pmid-33413274",
+      "type": "resource",
+      "name": "An evaluation survey of traditional Chinese medicine learning among international students majoring in conventional medicine: a study from a university in China",
+      "title_zh": "浙江大学医学留学生学中医时遇到什么困难",
+      "summary_zh": "研究面向 2018 和 2019 学年 157 名医学留学生，收到 133 名学生的回答，内容涉及学习背景、课程体验和后续需求。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-020-03174-1",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/33413274/",
+        "Europe PMC": "https://europepmc.org/article/MED/33413274",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7791796/"
+      },
+      "doi": "10.1186/s12906-020-03174-1",
+      "pmid": "33413274",
+      "paper_title": "An evaluation survey of traditional Chinese medicine learning among international students majoring in conventional medicine: a study from a university in China",
+      "authors": [
+        "Fan Qu",
+        "Qing Zhang",
+        "Minchen Dai",
+        "Yijing He",
+        "Jiaqi Wu",
+        "Xian Zhang",
+        "Yuhang Zhu",
+        "Ying'er Gu",
+        "Fangfang Wang",
+        "Xiangrong Xu"
+      ],
+      "first_author": "Fan Qu",
+      "year": 2021,
+      "venue": "BMC Complement Med Ther",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "21",
+      "issue": "1",
+      "article_number": "16",
+      "date": "2021.01.07",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-24660598",
+        "surv-pmid-27056584",
+        "paper-pmid-32632357",
+        "ds-zju-tcm-course-2019"
+      ]
+    },
+    {
+      "id": "paper-pmid-42773471",
+      "type": "resource",
+      "name": "From art to metrics: a closed-loop framework for quantifying dose, manipulation, and feedback",
+      "title_zh": "怎样把刺激量、动作记录和结果放在同一研究设计中",
+      "summary_zh": "作者在来信中提出针刺研究框架，把刺激参数、动作测量和结果反馈串起来，讨论重复实验需要报告什么。",
+      "tags": [
+        "education",
+        "sensors"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-026-01492-z",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42773471/",
+        "Europe PMC": "https://europepmc.org/article/MED/42773471",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595726/"
+      },
+      "doi": "10.1186/s13020-026-01492-z",
+      "pmid": "42773471",
+      "paper_title": "From art to metrics: a closed-loop framework for quantifying dose, manipulation, and feedback",
+      "authors": [
+        "Wen-Chao Tang",
+        "Da-Eun Yoon",
+        "Younbyoung Chae"
+      ],
+      "first_author": "Wen-Chao Tang",
+      "year": 2026,
+      "venue": "Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "21",
+      "issue": "1",
+      "article_number": "221",
+      "date": "2026.09.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "document_type": "Letter",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-28844062",
+        "paper-pmid-24938530",
+        "paper-pmid-25689598",
+        "paper-pmid-27501193",
+        "paper-pmid-25020028",
+        "person-tang-wenchao",
+        "person-khu-chae-younbyoung",
+        "paper-pmid-39878933",
+        "ds-acupuncture-motion-cfa"
+      ]
+    },
+    {
+      "id": "paper-pmid-39878933",
+      "type": "resource",
+      "name": "A Mechanical Construction to Enhance the Stability and Safety of Lifting and Thrusting Manipulation of Acupuncture",
+      "title_zh": "用三维打印装置控制提插动作的幅度",
+      "summary_zh": "视频论文介绍一种可调节幅度的机械装置，研究者用它减少实验中手动操作带来的变化。",
+      "tags": [
+        "education",
+        "sensors"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3791/66941",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39878933/",
+        "Europe PMC": "https://europepmc.org/article/MED/39878933"
+      },
+      "doi": "10.3791/66941",
+      "pmid": "39878933",
+      "paper_title": "A Mechanical Construction to Enhance the Stability and Safety of Lifting and Thrusting Manipulation of Acupuncture",
+      "authors": [
+        "Jia-Ying Xia",
+        "Mu He",
+        "Liu-Liu Xu",
+        "Wen-Chao Tang",
+        "Fan Wang"
+      ],
+      "first_author": "Jia-Ying Xia",
+      "year": 2025,
+      "venue": "J Vis Exp",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "issue": "215",
+      "date": "2025.01.10",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "document_type": "Video article",
+      "status": "published",
+      "related_ids": [
+        "person-tang-wenchao",
+        "paper-pmid-42773471",
+        "paper-pmid-20458910"
+      ]
+    },
+    {
+      "id": "paper-pmid-20458910",
+      "type": "resource",
+      "name": "[Classification and characters of physical parameters of lifting-thrusting and twirling manipulations of acupuncture]",
+      "title_zh": "怎样从波形区分提插手法的时间特征",
+      "summary_zh": "研究用手法分析系统记录模拟动作，分别测量波形上升段和下降段的时间。",
+      "tags": [
+        "education",
+        "sensors"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/20458910/",
+        "Europe PMC": "https://europepmc.org/article/MED/20458910"
+      },
+      "pmid": "20458910",
+      "paper_title": "[Classification and characters of physical parameters of lifting-thrusting and twirling manipulations of acupuncture]",
+      "authors": [
+        "Tang-yi Liu",
+        "Hua-yuan Yang",
+        "Le Kuai",
+        "Gao Ming"
+      ],
+      "first_author": "Tang-yi Liu",
+      "year": 2010,
+      "venue": "Zhen Ci Yan Jiu",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "35",
+      "issue": "1",
+      "pages": "61-66",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-liu-tangyi",
+        "person-yang-huayuan",
+        "paper-pmid-20458913",
+        "paper-pmid-19994696",
+        "paper-pmid-39878933"
+      ]
+    },
+    {
+      "id": "paper-vn-herb-ctu-mobile-2025",
+      "type": "resource",
+      "name": "Nhận dạng một số loại cây thuốc bằng mô hình Convolutional Neural Network (CNN) trên ứng dụng di động",
+      "paper_title": "Nhận dạng một số loại cây thuốc bằng mô hình Convolutional Neural Network (CNN) trên ứng dụng di động",
+      "title_zh": "越南手机识药应用怎样比较两种卷积网络",
+      "authors": [
+        "Nguyễn Đức Tấn",
+        "Thái Thuận Thương"
+      ],
+      "first_author": "Nguyễn Đức Tấn",
+      "year": 2025,
+      "venue": "CTU Journal of Science",
+      "summary_zh": "越南研究汇集 41 类药用植物和药材图像，比较 EfficientB0 和 MobileNetV2 在手机识别任务中的表现。",
+      "tags": [
+        "herbal",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.22144/ctujos.2025.048",
+        "Crossref": "https://api.crossref.org/works/10.22144/ctujos.2025.048",
+        "期刊": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/6576"
+      },
+      "document_type": "Journal article",
+      "access": "bibliographic",
+      "license_note": "Bibliographic entry. Check the article and data rights separately.",
+      "access_checked_at": "2026-12-28",
+      "doi": "10.22144/ctujos.2025.048",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-vn-herb-mobile-2019",
+        "hf-ayush-xception-7"
+      ]
+    },
+    {
+      "id": "paper-yakubo-abdominal-resistance-2015",
+      "type": "resource",
+      "name": "Modification of an abdominal diagnosis teaching simulator to reproduce patterns of resistance to pressure",
+      "paper_title": "Modification of an abdominal diagnosis teaching simulator to reproduce patterns of resistance to pressure",
+      "title_zh": "怎样让腹诊模型的不同部位软硬有别",
+      "authors": [
+        "Shuji Yakubo",
+        "Yukiko Ueda",
+        "Kazuhiro Muroga",
+        "Naomichi Tanekura",
+        "Tomoyuki Okudaira",
+        "Toshifumi Sasanuma",
+        "Hideki Adachi",
+        "Shogo Ishino",
+        "Takashi Nakayama",
+        "Kazufumi Yamanaka",
+        "Takao Namiki"
+      ],
+      "first_author": "Shuji Yakubo",
+      "year": 2015,
+      "venue": "Traditional & Kampo Medicine",
+      "summary_zh": "研究用硅胶和泡沫材料调整模型不同区域的按压阻力，让学生能够比较多种腹部触感。",
+      "tags": [
+        "education",
+        "sensors"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/tkm2.1015",
+        "Crossref": "https://api.crossref.org/works/10.1002/tkm2.1015"
+      },
+      "document_type": "Journal article",
+      "access": "bibliographic",
+      "license_note": "Bibliographic entry. Check the article and data rights separately.",
+      "access_checked_at": "2026-12-28",
+      "doi": "10.1002/tkm2.1015",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-yakubo-shuji",
+        "person-namiki-takao",
+        "education-kampo-simulator-2009",
+        "tool-meiji-fukushin",
+        "paper-pmid-29270203"
+      ]
+    },
+    {
+      "id": "paper-kampo-pbl-2021",
+      "type": "resource",
+      "name": "Effective learning strategies for Japanese Kampo medicine using problem‐based learning and simulator training for medical students: A questionnaire survey",
+      "paper_title": "Effective learning strategies for Japanese Kampo medicine using problem‐based learning and simulator training for medical students: A questionnaire survey",
+      "title_zh": "加入病例讨论和模拟练习后，学生如何评价汉方课",
+      "authors": [
+        "Marie Amitani",
+        "Haruka Amitani",
+        "Hajime Suzuki",
+        "Suguru Kawazu",
+        "Takamasa Fukumoto",
+        "Kojiro Yamaguchi",
+        "Toshimichi Oki",
+        "Hideaki Nitta",
+        "Takuro Sonoda",
+        "Nanami Uto",
+        "Mayumi Numata",
+        "Kimiko Mizuma",
+        "Rie Ibusuki",
+        "Toshiro Takezaki",
+        "Tetsuhiro Owaki",
+        "Akihiro Asakawa"
+      ],
+      "first_author": "Marie Amitani",
+      "year": 2021,
+      "venue": "Traditional & Kampo Medicine",
+      "summary_zh": "鹿儿岛大学比较四种课程安排，从单纯讲授逐步加入煎药、问题讨论和模拟训练，用 12 项问卷收集评价。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1002/tkm2.1281",
+        "Crossref": "https://api.crossref.org/works/10.1002/tkm2.1281"
+      },
+      "document_type": "Journal article",
+      "access": "bibliographic",
+      "license_note": "Bibliographic entry. Check the article and data rights separately.",
+      "access_checked_at": "2026-12-28",
+      "doi": "10.1002/tkm2.1281",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-amitani-marie",
+        "education-kyoto-fukushin",
+        "paper-pmid-35337317",
+        "paper-pmid-23564570"
+      ]
+    },
+    {
+      "id": "paper-vietnam-southern-garden-2023",
+      "type": "resource",
+      "name": "ĐA DẠNG VÀ BẢO TỒN CÂY THUỐC CHUYỂN VỊ TẠI VƯỜN BẢO TỒN GEN VÀ GIỐNG CÂY THUỐC KHU VỰC NAM BỘ, TRUNG TÂM SÂM VÀ DƯỢC LIỆU THÀNH PHỐ HỒ CHÍ MINH",
+      "paper_title": "ĐA DẠNG VÀ BẢO TỒN CÂY THUỐC CHUYỂN VỊ TẠI VƯỜN BẢO TỒN GEN VÀ GIỐNG CÂY THUỐC KHU VỰC NAM BỘ, TRUNG TÂM SÂM VÀ DƯỢC LIỆU THÀNH PHỐ HỒ CHÍ MINH",
+      "title_zh": "越南南部药用植物保育园记录了哪些物种",
+      "authors": [
+        "Ngô Thị Minh Huyền"
+      ],
+      "first_author": "Ngô Thị Minh Huyền",
+      "year": 2023,
+      "venue": "Tạp chí Điện tử về Nông nghiệp và Môi trường",
+      "summary_zh": "研究在迁地保护园登记 221 种药用植物，分属 172 属、76 科，另为 200 份种质制作彩色图像。",
+      "tags": [
+        "herbal",
+        "database"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.71254/bwseg989",
+        "Crossref": "https://api.crossref.org/works/10.71254/bwseg989",
+        "期刊": "https://tapchikhoahoc.nnmt.net.vn/index.php/vjae/article/view/1682"
+      },
+      "document_type": "Journal article",
+      "access": "bibliographic",
+      "license_note": "Bibliographic entry. Check the article and data rights separately.",
+      "access_checked_at": "2026-12-28",
+      "doi": "10.71254/bwseg989",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tdtu-herbal-garden"
+      ]
+    },
+    {
+      "id": "paper-tang-small-group-2019",
+      "type": "resource",
+      "name": "Development of a Small-Group Teaching Method for Enhancing the Learning of Basic Acupuncture Manipulation Optimized with the Theory of Motor Learning",
+      "paper_title": "Development of a Small-Group Teaching Method for Enhancing the Learning of Basic Acupuncture Manipulation Optimized with the Theory of Motor Learning",
+      "title_zh": "按拇指运动曲线为针刺练习分组",
+      "authors": [
+        "Wen-Chao Tang",
+        "Tang-Yi Liu",
+        "Ming Gao",
+        "Gang Xu",
+        "Hua-Yuan Yang"
+      ],
+      "first_author": "Wen-Chao Tang",
+      "year": 2019,
+      "venue": "Zenodo",
+      "summary_zh": "研究记录 60 名学生和教师的动作，用视频提取拇指尖的速度曲线，再按动作特征分组。",
+      "tags": [
+        "education",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.3566317",
+        "馆藏": "https://zenodo.org/record/3566317",
+        "DataCite": "https://api.datacite.org/dois/10.5281/zenodo.3566317",
+        "系列登记": "https://doi.org/10.5281/zenodo.3566316"
+      },
+      "document_type": "Journal article",
+      "access": "bibliographic",
+      "license_note": "CC BY 4.0 for the Zenodo publication. Verify video rights separately.",
+      "access_checked_at": "2026-12-28",
+      "doi": "10.5281/zenodo.3566317",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-24843965",
+        "paper-pmid-28844062"
+      ]
+    },
+    {
+      "id": "thesis-lam-acupuncture-1994",
+      "type": "resource",
+      "name": "Acupuncturists' clinical problem-solving strategies",
+      "paper_title": "Acupuncturists' clinical problem-solving strategies",
+      "title_zh": "针灸从业者怎样分析熟悉和陌生的病例",
+      "authors": [
+        "Siu-Yuk Rebecca Lam"
+      ],
+      "first_author": "Siu-Yuk Rebecca Lam",
+      "year": 1994,
+      "venue": "McGill University",
+      "summary_zh": "麦吉尔大学博士论文比较四组共 56 名参与者，研究专业背景与经验怎样影响常规和非常规病例的推理。",
+      "tags": [
+        "education",
+        "research"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.82308/47226",
+        "馆藏": "https://mcgill.scholaris.ca/handle/20.500.14905/103691",
+        "DataCite": "https://api.datacite.org/dois/10.82308/47226"
+      },
+      "document_type": "Doctoral thesis",
+      "access": "bibliographic",
+      "license_note": "Bibliographic entry. Check the article and data rights separately.",
+      "access_checked_at": "2026-12-28",
+      "doi": "10.82308/47226",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-18576921"
+      ]
+    },
+    {
+      "id": "pat-cn118429157a",
+      "type": "patent",
+      "name": "怎样给模拟病例中的选穴作业评分",
+      "original_title": "一种针灸教学模拟训练结果的评价系统及方法",
+      "venue": "CN118429157A",
+      "year": 2024,
+      "date": "2024.08.02",
+      "orgs": [
+        "皖南医学院"
+      ],
+      "inventors": [
+        "王秀",
+        "胡慧娴",
+        "李田",
+        "纪超凡",
+        "张子瑜",
+        "黄磊",
+        "张云",
+        "徐争元"
+      ],
+      "application_number": "CN202410576531.9A",
+      "priority_date": "2024-05-10",
+      "filing_date": "2024-05-10",
+      "publication_date": "2024-08-02",
+      "patent_family_id": "92310147",
+      "summary_zh": "系统给出模拟病例，把学生选穴记录与该病例的参考方案逐项对照，再合并各项得分。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN118429157A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-cn117727213a",
+        "paper-pmid-24843965"
+      ]
+    },
+    {
+      "id": "pat-cn109242369b",
+      "type": "patent",
+      "name": "如何比较教师和学生的针刺捻转动作",
+      "original_title": "一种针刺捻转手法教学的实时、在体评定方法及装置",
+      "venue": "CN109242369B",
+      "year": 2020,
+      "date": "2020.09.25",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "inventors": [
+        "杨旭明",
+        "唐晓斌",
+        "起润"
+      ],
+      "application_number": "CN201811353855.7A",
+      "priority_date": "2018-11-14",
+      "filing_date": "2018-11-14",
+      "publication_date": "2020-09-25",
+      "patent_family_id": "65074699",
+      "summary_zh": "系统记录师生动作，用互信息衡量两组信号的关联程度，分别比较基础特征和组合特征。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN109242369B/zh",
+        "CN109242369A": "https://patents.google.com/patent/CN109242369A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "CN109242369A",
+          "date": "2019-01-18",
+          "application_number": "CN201811353855.7A",
+          "source": "https://patents.google.com/patent/CN109242369A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-19994696"
+      ]
+    },
+    {
+      "id": "pat-kr102444058b1",
+      "type": "patent",
+      "name": "用人体模型和手持控制器练习针灸的混合现实系统",
+      "original_title": "인체모형 및 침술 콘트롤러를 이용한 혼합현실 침술 훈련 시스템",
+      "venue": "KR102444058B1",
+      "year": 2022,
+      "date": "2022.09.16",
+      "orgs": [
+        "아주통신(주)"
+      ],
+      "inventors": [
+        "류창주"
+      ],
+      "application_number": "KR1020200162031A",
+      "priority_date": "2020-11-27",
+      "filing_date": "2020-11-27",
+      "publication_date": "2022-09-16",
+      "patent_family_id": "81982625",
+      "summary_zh": "学习者用手持控制器在人体模型上定位，画面同时呈现模拟接触位置和压力数值。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR102444058B1/en",
+        "KR20220074008A": "https://patents.google.com/patent/KR20220074008A/ko"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "KR20220074008A",
+          "date": "2022-06-03",
+          "application_number": "KR1020200162031A",
+          "source": "https://patents.google.com/patent/KR20220074008A/ko"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr20190067966a",
+        "pat-kr102330972b1"
+      ]
+    },
+    {
+      "id": "pat-kr102330972b1",
+      "type": "patent",
+      "name": "用相机和屏幕参考线辅助针刺练习",
+      "original_title": "침술 훈련기구",
+      "venue": "KR102330972B1",
+      "year": 2021,
+      "date": "2021.12.02",
+      "orgs": [
+        "주식회사 글림시스템즈"
+      ],
+      "inventors": [
+        "김두완",
+        "남효주",
+        "심현우",
+        "김봉수",
+        "김성호"
+      ],
+      "application_number": "KR1020200160642A",
+      "priority_date": "2020-11-26",
+      "filing_date": "2020-11-26",
+      "publication_date": "2021-12-02",
+      "patent_family_id": "78867008",
+      "summary_zh": "装置把练习垫、支臂和相机组合起来，让使用者在屏幕上对照参考线查看练习针的位置。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR102330972B1/en"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr102444058b1"
+      ]
+    },
+    {
+      "id": "pat-kr20190067966a",
+      "type": "patent",
+      "name": "把仿体练习记录映射到三维人体模型",
+      "original_title": "클라우드 기반 학습자 중심의 침술훈련과 평가를 위한 인체모형 및 가상 시뮬레이터",
+      "venue": "KR20190067966A",
+      "year": 2019,
+      "date": "2019.06.18",
+      "orgs": [
+        "주식회사 비온시이노베이터"
+      ],
+      "inventors": [
+        "하태진",
+        "이강준"
+      ],
+      "application_number": "KR1020170167880A",
+      "priority_date": "2017-12-08",
+      "filing_date": "2017-12-08",
+      "publication_date": "2019-06-18",
+      "patent_family_id": "67103324",
+      "summary_zh": "练习工具带有位移传感器。系统处理位置与深度记录，再把练习结果显示给学习者。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "sensors"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR20190067966A/en"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr102444058b1",
+        "paper-pmid-19803245"
+      ]
+    },
+    {
+      "id": "pat-twi910531b",
+      "type": "patent",
+      "name": "用虚拟现实显示三维穴位的针灸系统",
+      "original_title": "虛擬實境針灸系統",
+      "venue": "TWI910531B",
+      "year": 2026,
+      "date": "2026.01.01",
+      "orgs": [
+        "中国医药大学"
+      ],
+      "inventors": [
+        "黃升騰",
+        "洪明奇",
+        "林昭庚",
+        "孫茂峰",
+        "趙坤山",
+        "黃維德",
+        "張晉維",
+        "歐世宸",
+        "洪皓脩",
+        "林于娟",
+        "陳伯恩",
+        "黃廷宇"
+      ],
+      "application_number": "TW113100552A",
+      "priority_date": "2023-01-06",
+      "filing_date": "2024-01-05",
+      "publication_date": "2026-01-01",
+      "patent_family_id": "91761881",
+      "summary_zh": "系统把头戴显示器、控制器和穴位资料库连起来，让学习者在虚拟人体模型上观察穴位的空间位置。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/TWI910531B/zh",
+        "TW202429248A": "https://patents.google.com/patent/TW202429248A/zh",
+        "US20240233572A1": "https://patents.google.com/patent/US20240233572A1/en",
+        "US12810744B2": "https://patents.google.com/patent/US12810744B2/en"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "TW202429248A",
+          "date": "2024-07-16",
+          "application_number": "TW113100552A",
+          "source": "https://patents.google.com/patent/TW202429248A/zh"
+        },
+        {
+          "publication": "US20240233572A1",
+          "date": "2024-07-11",
+          "application_number": "US18/404,890",
+          "source": "https://patents.google.com/patent/US20240233572A1/en"
+        },
+        {
+          "publication": "US12810744B2",
+          "date": "2026-11-24",
+          "application_number": "US18/404,890",
+          "source": "https://patents.google.com/patent/US12810744B2/en"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-huang-shengteng",
+        "person-cmu-lin-jaung-geng",
+        "person-cmu-sun-mao-feng",
+        "tool-cmu-vr-acupuncture",
+        "ds-who-acupoint"
+      ]
+    },
+    {
+      "id": "pat-cn117727213a",
+      "type": "patent",
+      "name": "把经络仿体练习和课堂测验放在一起管理",
+      "original_title": "一种人体针灸模拟教学管理系统",
+      "venue": "CN117727213A",
+      "year": 2024,
+      "date": "2024.03.19",
+      "orgs": [
+        "重庆城市管理职业学院"
+      ],
+      "inventors": [
+        "雷靳灿",
+        "陶科",
+        "黄晶",
+        "田奇恒",
+        "张莉莉",
+        "胡荣海",
+        "王玉茹",
+        "刘兴敏"
+      ],
+      "application_number": "CN202410035557.2A",
+      "priority_date": "2024-01-10",
+      "filing_date": "2024-01-10",
+      "publication_date": "2024-03-19",
+      "patent_family_id": "90203567",
+      "summary_zh": "教师端管理病例、试题和成绩，学生端连接经络模型及定位教具，两端经云端交换课程内容。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "vision"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN117727213A/en"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "tool-cmu-vr-acupuncture",
+        "pat-cn118429157a"
+      ]
+    },
+    {
+      "id": "person-amitani-marie",
+      "type": "person",
+      "name": "網谷真理恵",
+      "orgs": [
+        "鹿儿岛大学"
+      ],
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "校方履历或教学项目的核对年",
+      "summary_zh": "研究社区医疗、心身医学、汉方与医学教育。她参与比较汉方教学方法，也研究怎样用临床技能考试评价学生表现。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "院系团队": "https://www3.kufm.kagoshima-u.ac.jp/ecdr/staff.html",
+        "校方档案": "https://ris.kuas.kagoshima-u.ac.jp/html/100005596_ja.html",
+        "课程研究": "https://doi.org/10.1002/tkm2.1281"
+      },
+      "license_note": "Public academic profile. Check the year-specific admissions notice for availability.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-kampo-pbl-2021",
+        "paper-pmid-35337317"
+      ]
+    },
+    {
+      "id": "person-cmu-lin-jaung-geng",
+      "type": "person",
+      "name": "林昭庚",
+      "orgs": [
+        "中国医药大学"
+      ],
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "校方履历或教学项目的核对年",
+      "summary_zh": "校方履历列有针刺穴位深度研究、针灸教学著作及针灸研究中心经历。虚拟现实针灸系统的发明人名单中也有林昭庚。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方档案": "https://webap.cmu.edu.tw/TchEportfolio/index_1/jglin",
+        "发明人记录": "https://patents.google.com/patent/TWI910531B/zh"
+      },
+      "license_note": "Public academic profile. Check the year-specific admissions notice for availability.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-twi910531b"
+      ]
+    },
+    {
+      "id": "person-cmu-sun-mao-feng",
+      "type": "person",
+      "name": "孙茂峰",
+      "orgs": [
+        "中国医药大学"
+      ],
+      "section": "高校",
+      "year": 2026,
+      "year_basis": "校方履历或教学项目的核对年",
+      "summary_zh": "校方档案以孫茂峰和 Mao-Feng Sun 列名，记录中医学训练和高校教学经历。参与虚拟现实针灸系统发明。",
+      "tags": [
+        "researcher",
+        "university"
+      ],
+      "links": {
+        "校方档案": "https://webap.cmu.edu.tw/TchEportfolio/index_1/maofeng",
+        "发明人记录": "https://patents.google.com/patent/TWI910531B/zh"
+      },
+      "license_note": "Public academic profile. Check the year-specific admissions notice for availability.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-twi910531b"
+      ]
+    },
+    {
+      "id": "hf-ayush-xception-7",
+      "name": "AYUSH 七类药用植物叶片识别",
+      "year": 2025,
+      "type": "model_hf",
+      "summary_zh": "模型用 Xception 给叶片照片分类。配置指定 299 像素输入，七个标签包含姜、姜黄和印度楝。",
+      "tags": [
+        "model",
+        "herbal",
+        "multimodal"
+      ],
+      "links": {
+        "资料页": "https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier",
+        "固定版本": "https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/tree/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8",
+        "模型说明": "https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/blob/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8/README.md",
+        "配置": "https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/blob/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8/config.json"
+      },
+      "license_note": "Apache 2.0 on the release page. Check base model and data rights separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "date": "2025.10.11",
+      "year_basis": "核查版本更新日",
+      "orgs": [
+        "Tushansh"
+      ],
+      "version": "4f2fd5f0be",
+      "source_revision": "4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8",
+      "hf_releases": [
+        {
+          "repo": "Tushansh/ayush-medicinal-plant-classifier",
+          "revision": "4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "weights",
+          "short_label": "Tushansh",
+          "weight_files": 1
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-vn-herb-ctu-mobile-2025",
+        "hf-funkepal-medicinal-41"
+      ]
+    },
+    {
+      "id": "hf-funkepal-medicinal-41",
+      "name": "funkepal 药用植物图像分类与非植物标签",
+      "year": 2024,
+      "type": "model_hf",
+      "summary_zh": "模型有 41 个输出，第 32 号是 Not_a_plant。统计植物类别时要把这个标签单独列出。",
+      "tags": [
+        "model",
+        "herbal",
+        "multimodal"
+      ],
+      "links": {
+        "资料页": "https://huggingface.co/funkepal/vit-medicinal-plant-finetune",
+        "固定版本": "https://huggingface.co/funkepal/vit-medicinal-plant-finetune/tree/fdefbffedb6798b982684e8a67d55a87957c13e6",
+        "模型说明": "https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/README.md",
+        "配置": "https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/config.json"
+      },
+      "license_note": "No licence confirmed. Ask the publisher before reuse.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "date": "2024.06.25",
+      "year_basis": "核查版本更新日",
+      "orgs": [
+        "funkepal"
+      ],
+      "version": "fdefbffedb",
+      "source_revision": "fdefbffedb6798b982684e8a67d55a87957c13e6",
+      "hf_releases": [
+        {
+          "repo": "funkepal/vit-medicinal-plant-finetune",
+          "revision": "fdefbffedb6798b982684e8a67d55a87957c13e6",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "weights",
+          "short_label": "funkepal",
+          "weight_files": 1
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "hf-ayush-xception-7",
+        "paper-pmid-32602103"
+      ]
+    },
+    {
+      "id": "hf-tain-medchatzh-gguf",
+      "name": "第三方 DeepSeek-R1-MedChatZH 的 GGUF 转换",
+      "year": 2025,
+      "type": "model_hf",
+      "summary_zh": "mradermacher 列出 12 个 GGUF 文件，来源为 tain198127 发布的模型。文件包含多种量化精度和 F16。",
+      "tags": [
+        "model",
+        "llm"
+      ],
+      "links": {
+        "资料页": "https://huggingface.co/mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF",
+        "固定版本": "https://huggingface.co/mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF/tree/caa90a4cf961361075affb8ae569c2cde3fd22ac",
+        "模型说明": "https://huggingface.co/mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF/blob/caa90a4cf961361075affb8ae569c2cde3fd22ac/README.md"
+      },
+      "license_note": "Apache 2.0 on the release page. Check base model and data rights separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "date": "2025.02.07",
+      "year_basis": "核查版本更新日",
+      "orgs": [
+        "mradermacher"
+      ],
+      "version": "caa90a4cf9",
+      "source_revision": "caa90a4cf961361075affb8ae569c2cde3fd22ac",
+      "hf_releases": [
+        {
+          "repo": "mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF",
+          "revision": "caa90a4cf961361075affb8ae569c2cde3fd22ac",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "weights",
+          "short_label": "mradermacher",
+          "weight_files": 12
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "hf-tain-medchatzh-distill"
+      ]
+    },
+    {
+      "id": "hf-tain-medchatzh-distill",
+      "name": "tain198127 发布的 DeepSeek-R1-DeepSeek-R1-MedChatZH",
+      "year": 2025,
+      "type": "model_hf",
+      "summary_zh": "第三方发布页列出的基础模型是 DeepSeek-R1-Distill-Llama-8B 的四位版本。目录包括四个 PyTorch 分片和一份微调参数。",
+      "tags": [
+        "model",
+        "llm"
+      ],
+      "links": {
+        "资料页": "https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH",
+        "固定版本": "https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH/tree/d245e58af8028d2ca3a6530e92dc04e1242c5b9a",
+        "模型说明": "https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH/blob/d245e58af8028d2ca3a6530e92dc04e1242c5b9a/README.md",
+        "配置": "https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH/blob/d245e58af8028d2ca3a6530e92dc04e1242c5b9a/config.json"
+      },
+      "license_note": "Apache 2.0 on the release page. Check base model and data rights separately.",
+      "access": "public-weights",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "date": "2025.02.06",
+      "year_basis": "核查版本更新日",
+      "orgs": [
+        "tain198127"
+      ],
+      "version": "d245e58af8",
+      "source_revision": "d245e58af8028d2ca3a6530e92dc04e1242c5b9a",
+      "hf_releases": [
+        {
+          "repo": "tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH",
+          "revision": "d245e58af8028d2ca3a6530e92dc04e1242c5b9a",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "weights",
+          "short_label": "tain198127",
+          "weight_files": 5
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "hf-tain-medchatzh-gguf",
+        "hf-medchatzh",
+        "ds-medchatzh"
+      ]
+    },
+    {
+      "id": "ds-dhaivat01-acupuncture",
+      "name": "针灸 JSON 资料目录",
+      "year": 2025,
+      "type": "dataset",
+      "summary_zh": "dhaivat01 发布了一份 84,964 字节的针灸 JSON 文件，资料卡标注 MIT，未说明字段和样本来源。",
+      "tags": [
+        "acupuncture",
+        "database"
+      ],
+      "links": {
+        "资料页": "https://huggingface.co/datasets/dhaivat01/acupuncture_data",
+        "固定版本": "https://huggingface.co/datasets/dhaivat01/acupuncture_data/tree/da70fd8a5eb73b1888ddbe6cc0b85a16251c2f8d"
+      },
+      "license_note": "MIT on the card. Verify underlying content rights.",
+      "access": "public-listing",
+      "access_checked_at": "2026-12-28",
+      "date": "2025.03.08",
+      "venue": "Hugging Face",
+      "version": "da70fd8a5e",
+      "source_revision": "da70fd8a5eb73b1888ddbe6cc0b85a16251c2f8d",
+      "listed_files": 3,
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-dhaivat01-acupuncture-more"
+      ]
+    },
+    {
+      "id": "ds-dhaivat01-acupuncture-more",
+      "name": "需申请访问的针灸 JSON 资料目录",
+      "year": 2025,
+      "type": "dataset",
+      "summary_zh": "同一发布者的另一份目录列出 97,859 字节的 JSON 文件。平台要求先申请访问。",
+      "tags": [
+        "acupuncture",
+        "database"
+      ],
+      "links": {
+        "资料页": "https://huggingface.co/datasets/dhaivat01/acupuncture_more_data",
+        "固定版本": "https://huggingface.co/datasets/dhaivat01/acupuncture_more_data/tree/f6ae28fcd82990eedf6697ca1c7a06570f5f78cb"
+      },
+      "license_note": "No licence verified. Access conditions apply.",
+      "access": "gated",
+      "access_checked_at": "2026-12-28",
+      "date": "2025.03.16",
+      "venue": "Hugging Face",
+      "version": "f6ae28fcd8",
+      "source_revision": "f6ae28fcd82990eedf6697ca1c7a06570f5f78cb",
+      "listed_files": 2,
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-dhaivat01-acupuncture"
+      ]
+    },
+    {
+      "id": "tool-zhongyiyao-skill",
+      "name": "Local Chinese medicine literature lookup 0.7.1",
+      "year": 2026,
+      "type": "resource",
+      "summary_zh": "发布页介绍如何在本地检索医书及学习资料，并提供来源说明、版本记录和校验清单。",
+      "tags": [
+        "tool",
+        "rag"
+      ],
+      "links": {
+        "资料页": "https://huggingface.co/datasets/xohaohe/zhongyiyao-skill",
+        "固定版本": "https://huggingface.co/datasets/xohaohe/zhongyiyao-skill/tree/b0f29fc306def9e6e373a82af13ceae385354958",
+        "来源说明": "https://huggingface.co/datasets/xohaohe/zhongyiyao-skill/blob/b0f29fc306def9e6e373a82af13ceae385354958/THIRD_PARTY_NOTICES.md"
+      },
+      "license_note": "Mixed terms. Check the third-party notices.",
+      "access": "public-listing",
+      "access_checked_at": "2026-12-28",
+      "date": "2026.10.24",
+      "venue": "Hugging Face",
+      "version": "0.7.1",
+      "source_revision": "b0f29fc306def9e6e373a82af13ceae385354958",
+      "listed_files": 54,
+      "title_zh": "中医药文献本地检索工具 0.7.1",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "tcm-agent"
+      ]
+    },
+    {
+      "id": "ds-zju-tcm-course-2019",
+      "name": "浙江大学医学留学生中医课程问卷（2018–2019）",
+      "year": 2020,
+      "type": "dataset",
+      "summary_zh": "这份问卷有 18 道封闭式问题，涉及学习背景、学习成效和课程需求。登记列出 157 名调查对象。",
+      "tags": [
+        "education",
+        "database"
+      ],
+      "links": {
+        "数据登记": "https://data.mendeley.com/datasets/7rdppkyzy2/1",
+        "DOI": "https://doi.org/10.17632/7rdppkyzy2.1",
+        "DataCite": "https://api.datacite.org/dois/10.17632/7rdppkyzy2.1",
+        "系列登记": "https://doi.org/10.17632/7rdppkyzy2"
+      },
+      "license_note": "CC BY 4.0 on the data record.",
+      "access": "open",
+      "access_checked_at": "2026-12-28",
+      "version": "1",
+      "venue": "Mendeley Data",
+      "doi": "10.17632/7rdppkyzy2.1",
+      "deposit_creators": [
+        "Fan Qu"
+      ],
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-33413274"
+      ]
+    },
+    {
+      "id": "tool-cmu-vr-acupuncture",
+      "name": "China Medical University’s shared VR acupuncture classroom",
+      "year": 2023,
+      "type": "resource",
+      "summary_zh": "学校介绍多个校区的师生如何进同一间虚拟教室，观察组织层次和三维穴位，完成互动教学与测验。",
+      "tags": [
+        "tool",
+        "education",
+        "vision"
+      ],
+      "links": {
+        "校方演示": "https://www.cmu.edu.tw/news_detail.php?id=5387"
+      },
+      "license_note": "Public report only. Software rights unverified.",
+      "access": "public-description",
+      "access_checked_at": "2026-12-28",
+      "date": "2023.05.12",
+      "venue": "China Medical University",
+      "title_zh": "中国医药大学跨校 VR 针灸教室",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-huang-shengteng",
+        "pat-twi910531b",
+        "pat-cn117727213a",
+        "ds-meridian-bridge-acupoints"
+      ]
+    },
+    {
+      "id": "education-kyoto-fukushin",
+      "type": "resource",
+      "name": "Case matching with Kampo simulators at Kyoto University",
+      "paper_title": "Case matching with Kampo simulators at Kyoto University",
+      "title_zh": "京都大学怎样用病例和腹诊模型带教",
+      "authors": [
+        "Kyoto NEXT"
+      ],
+      "first_author": "Kyoto NEXT",
+      "year": 2026,
+      "venue": "Kyoto University",
+      "summary_zh": "两届活动都先看教学视频，再根据病例选择腹诊模拟器并动手比较触感。2026 年也有京都府立医科大学人员参加。",
+      "tags": [
+        "education",
+        "east-asian-tm"
+      ],
+      "links": {
+        "2026 年活动": "https://kyoto-next.med.kyoto-u.ac.jp/news/976/",
+        "2025 年活动": "https://kyoto-next.med.kyoto-u.ac.jp/news/718/"
+      },
+      "document_type": "Workshop report",
+      "access": "bibliographic",
+      "license_note": "University workshop reports. Check permission for materials and recordings.",
+      "access_checked_at": "2026-12-28",
+      "date": "2026.11.12",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "course-meiji-fukushin-workshop",
+        "paper-kampo-pbl-2021"
       ]
     }
   ]

@@ -441,7 +441,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（241）
+## 针灸 · Acupuncture（243）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -519,6 +519,8 @@
 | 2025 | 数据 | 针刺麻醉知识数据库 AAKD | [DOI](<https://doi.org/10.5281/zenodo.17529061>) |
 | 2025 | 数据 | AcuGRL 穴位与疾病表型关系图 | [DOI](<https://doi.org/10.21227/k31k-0335>) · [原站](<https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity>) |
 | 2025 | 数据 | 针刺提插与捻转的三维动作追踪数据 | [DOI](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
+| 2025 | 数据 | 针灸 JSON 资料目录 | [来源](<https://huggingface.co/datasets/dhaivat01/acupuncture_data>) |
+| 2025 | 数据 | 需申请访问的针灸 JSON 资料目录 | [来源](<https://huggingface.co/datasets/dhaivat01/acupuncture_more_data>) |
 | 2025 | 数据 | 颈痛针灸反应预测研究的四份补充文档 | [论文](<https://doi.org/10.1080/07853890.2025.2548388>) · [DOI](<https://doi.org/10.6084/m9.figshare.29972938.v1>) |
 | 2025 | 数据 | 足部穴位标记数据 | [DOI](<https://doi.org/10.57760/sciencedb.23717>) · [原站](<https://www.scidb.cn/detail?dataSetId=7734c81d4c814d738d97b319d6294e7c>) |
 | 2025 | 研究 | 艾灸机器人教学中的学生参与度调查 | [DOI](<https://doi.org/10.1186/s12909-025-06669-y>) |

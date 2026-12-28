@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 中医模型与权重（72）
+## 中医模型与权重（76）
 
 模型链接可能指向完整权重、增量文件或模型卡。运行前先看底座要求与许可。
 
@@ -49,6 +49,7 @@
 | 2025 | 白泽 (Baize-TCM-LLM) | [Baize-Traditional-Chinese-Medicine-Large-Language-Model](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model>) · [V3 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit>) · [V3 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit>) · [V2 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit>) · [V2 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit>) · [V1 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit>) · [V1 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit>) · [数据](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3>) |
 | 2025 | 扁仓 (BianCang) | [BianCang-Qwen2.5-7B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct>) · [BianCang-Qwen2.5-14B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B-Instruct>) · [Qwen2-7B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B>) · [Qwen2-7B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B-Instruct>) · [Qwen2.5-7B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B>) · [Qwen2.5-14B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B>) · [代码](<https://github.com/QLU-NLP/BianCang>) · [论文](<https://arxiv.org/abs/2411.11027>) |
 | 2025 | AttenUNet 舌体分割 | [AttenUNet](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet>) · [YC split](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split>) |
+| 2025 | AYUSH 七类药用植物叶片识别 | [Tushansh](<https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier>) |
 | 2025 | catmeomeo 越南语药材图像分类（78 类） | [catmeomeo](<https://huggingface.co/catmeomeo/herbal_identification>) |
 | 2025 | 仲景 GPT1 13B · CMLL 合并版 | [13B merge（需授权）](<https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge>) |
 | 2025 | 仲景 3 · 1.5B V2（CMLL） | [1.5B V2](<https://huggingface.co/CMLL/ZhongJing-3-1_5b_V2>) · [1.5B original（需授权）](<https://huggingface.co/CMLL/ZhongJing-3-1_5b>) |
@@ -59,6 +60,8 @@
 | 2025 | TCMquestion 中医问答微调 · Q8_0 | [GGUF](<https://huggingface.co/Jingfenglin/TCMquestion>) |
 | 2025 | NYCU 中医证型检索 · Qwen3 Embedding | [0.6B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD>) · [4B](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD>) · [代码](<https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel>) |
 | 2025 | NYCU 中医证型重排 · Qwen3 Reranker | [0.6B Reranker](<https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD>) · [代码](<https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel>) |
+| 2025 | tain198127 发布的 DeepSeek-R1-DeepSeek-R1-MedChatZH | [tain198127](<https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH>) |
+| 2025 | 第三方 DeepSeek-R1-MedChatZH 的 GGUF 转换 | [mradermacher](<https://huggingface.co/mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF>) |
 | 2025 | TCM-m3 中医检索向量模型 | [TCM-m3](<https://huggingface.co/cduoduo/TCM-m3>) · [检索数据](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) |
 | 2025 | TCM-Rerank-v2-m3 中医检索重排序 | [TCM-Rerank-v2-m3](<https://huggingface.co/cduoduo/TCM-Rerank-v2-m3>) · [排序数据](<https://huggingface.co/datasets/cduoduo/TCM-Rerank-v2-m3-SFT-dataset>) |
 | 2025 | 中药植物图像分类 · 300 类 ResNet | [TCMP CLS](<https://huggingface.co/winycg/TCMP_CLS_MODEL>) · [TCM ResNet50d](<https://huggingface.co/winycg/TCM-resnet50d>) |
@@ -71,6 +74,7 @@
 | 2024 | ChatTCM | [ChatTCM-7B-Pretrain](<https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain>) · [数据](<https://huggingface.co/datasets/SylvanL/Traditional-Chinese-Medicine-Dataset-Pretrain>) |
 | 2024 | ChatTCM全参SFT版 | [ChatTCM-7B-SFT](<https://huggingface.co/SylvanL/ChatTCM-7B-SFT>) |
 | 2024 | 仲景 2 · CMLL 发布版本 · 含独立与增量权重 | [1.8B merge](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge>) · [1.8B 4bit](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit>) · [0.5B LoRA](<https://huggingface.co/CMLL/ZhongJing-2-0_5b1>) · [1.8B GGUF](<https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF>) · [0.5B LoRA 2](<https://huggingface.co/CMLL/ZhongJing-2-0_5b2>) |
+| 2024 | funkepal 药用植物图像分类与非植物标签 | [funkepal](<https://huggingface.co/funkepal/vit-medicinal-plant-finetune>) |
 | 2024 | HWTCMNER · 中医术语识别 | [模型](<https://huggingface.co/Monor/hwtcmner>) |
 | 2024 | Laimaimai 越南语药材图像分类（78 类） | [Laimaimai](<https://huggingface.co/Laimaimai/herbal_identification>) |
 | 2024 | LongLe3102000 越南语药材图像分类（77 类） | [LongLe3102000](<https://huggingface.co/LongLe3102000/herbal_identification>) |
@@ -180,7 +184,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（614）
+## 数据版本与访问（617）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -537,6 +541,8 @@
 | 2025 | CMExam 对话训练格式 · feinianyu · 6e377d18 · 文件可见 | [记录](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam>) · [版本](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam/tree/6e377d1841d480b65892c2e4d74542ed369e911c>) |
 | 2025 | 中成药公开数据集（RAG-CPMF） · 核对发布页 | [记录](<https://gitee.com/tcmdoc/cpm>) · [出处](<https://doi.org/10.1016/j.phrs.2025.107883>) |
 | 2025 | DG-SpanTCM 中医电子病历嵌套实体语料 · 向作者申请 | [记录](<https://doi.org/10.1038/s41598-025-22283-w>) |
+| 2025 | 针灸 JSON 资料目录 · da70fd8a5e · 核对发布页 | [记录](<https://huggingface.co/datasets/dhaivat01/acupuncture_data>) |
+| 2025 | 需申请访问的针灸 JSON 资料目录 · f6ae28fcd8 · 需确认访问条件 | [记录](<https://huggingface.co/datasets/dhaivat01/acupuncture_more_data>) |
 | 2025 | FewMedical-XJAU 新疆药用植物识别集 · 核对发布页 | [记录](<https://doi.org/10.3390/s25175499>) |
 | 2025 | 日本汉方在线教学研究演示附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.28478854.v1>) |
 | 2025 | 174 首方剂的功效预测结果 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=d59629364a0c4b8dbb67e7f9a44c3ed2>) · [出处](<https://doi.org/10.57760/sciencedb.25859>) |
@@ -738,6 +744,7 @@
 | 2020 | SMGCN 的 Set2Set 处方基准入口 · 核对发布页 | [记录](<https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set>) |
 | 2020 | Sowa Rigpa Materia Medica Dataset · 文件可见 | [记录](<https://doi.org/10.1016/j.dib.2020.106498>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/>) |
 | 2020 | TCMIO 中医药免疫肿瘤学数据库 · 公开入口 | [记录](<http://tcmio.xielab.net/>) · [出处](<https://doi.org/10.3389/fphar.2020.00439>) |
+| 2020 | 浙江大学医学留学生中医课程问卷（2018–2019） · 1 · 公开记录 | [记录](<https://doi.org/10.17632/7rdppkyzy2.1>) |
 | 2020 | kiang/tcml · 文件可见 | [记录](<https://github.com/kiang/tcml>) |
 | 2019 | CMeKG 中文医学知识图谱 · 说明与示例 | [记录](<https://github.com/king-yyf/CMeKG_tools>) |
 | 2019 | 舌象、声音与脉象联合体质辨识配套数据 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) · [出处](<https://doi.org/10.1016/j.eujim.2019.04.001>) |

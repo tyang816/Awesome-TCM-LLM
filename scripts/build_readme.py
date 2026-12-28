@@ -1563,7 +1563,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         guide = "data/research/2026-12-28-clinical-teaching.md" + ("" if zh else "#english")
         lines.append(f"| {t('评估 AI 模拟问诊', 'Evaluate AI patient interviews')} | "
                      f"[{t('模拟患者', 'Virtual patient')}]({pilot}) · [{t('评分与反馈', 'Scoring')}]({rubric}) | "
-                     f"[{t('对照真人训练、考试评分表和腹诊教具', 'Compare role-play, checklists and palpation models')}]({guide}) |")
+                     f"[{t('考试与评分表','Exams and scoring')}]({guide}) · [{t('模拟训练与反馈','Simulation and feedback')}](data/research/2026-12-28-simulation.md{'' if zh else '#english'}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "

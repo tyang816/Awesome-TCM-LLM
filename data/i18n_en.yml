@@ -5180,7 +5180,10 @@ person-li-xianjia:
 person-gazang-duoji:
   summary_en: Xining. Professor and Doctor of Medicine at the Tibetan Medicine College of Qinghai University. The college's official young-faculty profile (dated 21 May 2017) states that he is Tibetan, from Xunhua County, Qinghai, born in June 1978; he earned bachelor's and master's degrees at the Tibet Tibetan Medical College and a Doctor of Medicine degree from Qinghai University in 2014, and has worked at the college since November 2005. He teaches clinical courses including Tibetan internal medicine, the three-humor doctrine and Tibetan surgery, and his research is in Tibetan materia medica pharmacology and the standardisation of Tibetan clinical diagnosis and treatment. The page records supervision of more than 80 graduation theses but does not state a master's or doctoral supervisory title. The official faculty page was opened in this pass.
 person-nogami-tatsuya:
-  summary_en: Kanagawa. Professor of Kampo Medicine in the Department of Specialized Clinical Medicine, Tokai University School of Medicine, with a Doctor of Medicine degree. The university's official faculty and researcher guide lists his research keywords as traditional medicine and Kampo medicine, and notes roles including director of the Japan Society for Oriental Medicine and the Medical and Pharmaceutical Society for WAKAN-YAKU. The department staff page states that he was born in 1973, graduated from the Faculty of Medicine of Toyama Medical and Pharmaceutical University in 1998, received his doctorate in 2010, became associate professor at Tokai in 2020 and professor in 2025, and is a Kampo specialist and supervising physician of the Japan Society for Oriental Medicine. The official faculty guide, graduate-school faculty page and department staff page were opened in this pass. The faculty guide's structured dateModified is 2026-11-02T23:05:29+00:00 (07:05 on 3 November 2026, Asia/Shanghai).
+  summary_en: Tatsuya Nogami is a professor at Tokai University School of Medicine. He studies Kampo and led a published comparison of medical school curricula in 2011 and 2019.
+  name_en: Tatsuya Nogami
+  orgs_en:
+  - Tokai University
 person-ogawa-keiko:
   summary_en: Hiroshima. Professor at the Kampo Clinical Center, Hiroshima University Hospital, with a Doctor of Medicine degree from Nagoya University. The official researcher directory lists the English name KEIKO OGAWA and Last Updated :2026/11/05, and shows 2026 undergraduate, master's and doctoral teaching assignments. The School of Medicine Kampo Medicine laboratory page states that the Kampo Medicine chair in the Graduate School of Biomedical and Health Sciences was established in December 2022, and that the group works on automated inspection diagnosis with machine learning and on clinical trials of Kampo treatment for intractable diseases. The official researcher directory and laboratory pages were opened in this pass.
 news-202611-diabetes-classic-formula-consensus:
@@ -16080,3 +16083,164 @@ expert-sgu-vinif-da13:
   summary_en: VINIF.2019.DA13 proposed a medicinal leaf image database and species records, covering professional and ordinary cameras in different settings.
   orgs_en:
   - Saigon University
+paper-pmid-21936390:
+  name_en: '[Thoughts on and probes into computer simulation of acupuncture manipulation]'
+  summary_en: This review separates mechanical and virtual simulation and discusses how to record and reproduce expert movements.
+paper-pmid-19803245:
+  name_en: '[Study on force feedback of acupuncture manipulation at Jianliao (TE 14) based on VOXEL-MAN]'
+  summary_en: The team reconstructed tissue around Jianliao (TE 14) in VOXEL-MAN and linked a mechanical model to a haptic device.
+paper-pmid-34216479:
+  name_en: Comparison of the 2011 and 2019 Kampo Medicine Curricula Across All Japanese Medical Schools
+  summary_en: National questionnaires in 2011 and 2019 compared class duration, curriculum organisation and standards in Japanese Kampo education.
+paper-pmid-32602103:
+  name_en: '"Kampo-sommelier Practice": A Trial for an Active Learning Program in Kampo (Japanese Traditional) Medicine'
+  summary_en: At Tokai University, 18 teams worked with ten crude drugs in three forms during a 20-minute blinded exercise.
+paper-pmid-27344997:
+  name_en: 'Educational Importance of Acupuncture and Moxibustion: A Survey at the Tokai University School of Medicine Japan'
+  summary_en: Researchers distributed questionnaires to 117 fourth-year students before and after acupuncture and moxibustion teaching.
+paper-pmid-28003851:
+  name_en: Perception Study of Traditional Korean Medical Students on the Medical Education Using the Dundee Ready Educational Environment Measure
+  summary_en: At one Korean medicine college, 325 respondents rated their educational environment. The study reports item, domain and total scores.
+paper-pmid-23564570:
+  name_en: Evaluation of Kampo education with a focus on the selected core concepts
+  summary_en: Tokai University combined lectures, written exams and experiential sessions in groups of 12 to 14 for 117 fourth-year students.
+paper-pmid-26935080:
+  name_en: '[Education Program of Kampo-medicine for Undergraduates in Preparation for Clinical Setting]'
+  summary_en: This teaching review considers how to introduce Kampo concepts, concurrent medication and interactions before pharmacy placements.
+paper-pmid-22849549:
+  name_en: 'Complementary and alternative medicine in the undergraduate medical curriculum: a survey of Korean medical schools'
+  summary_en: A 2007–2010 survey covered 41 Korean medical schools and examined the scope and content of complementary medicine teaching.
+paper-pmid-29270203:
+  name_en: Development of a Cardiovascular Simulator for Studying Pulse Diagnosis Mechanisms
+  summary_en: A cardiovascular simulator models pulse transmission, reflection and pressure variation. Researchers compare its radial waveform with clinical data.
+paper-pmid-18576921:
+  name_en: 'Improvement of agreement in TCM diagnosis among TCM practitioners for persons with the conventional diagnosis of rheumatoid arthritis: effect of training'
+  summary_en: A US study involved three acupuncturists and 42 patients with rheumatoid arthritis to examine diagnostic agreement after consensus training.
+paper-pmid-41204583:
+  name_en: Nationwide cross-sectional survey on the necessity of including a clinical skills assessment in the national licensure examination for Doctors of Korean Medicine
+  summary_en: A national survey asked Korean medicine doctors what clinical skills a licensing exam should assess and when and how to introduce them.
+paper-pmid-24843965:
+  name_en: '[Quantitative research on operation behavior of acupuncture manipulation]'
+  summary_en: After Delphi review, two independent raters used a scale to assess 12 acupuncturists and 12 beginners.
+paper-pmid-19994696:
+  name_en: '[Application of "Acupuncture Manipulation Information Analyzing System" in acupuncture manipulation education]'
+  summary_en: A system records the teacher’s video, waveforms and movement parameters. Learners compare their practice with the recording and receive a score after training.
+paper-pmid-20458913:
+  name_en: '[Progress of researches on acupuncture manipulation and its quantification]'
+  summary_en: This review covers manipulation differences, parameters, recording devices and software used to analyse motion.
+paper-pmid-22493931:
+  name_en: '[Review and reflection on 2010'' Hwato Cup National University Students'' Acupuncture Manipulation Skills Competition]'
+  summary_en: The authors examine questionnaires and performance at a 2010 student acupuncture competition to identify teaching gaps.
+paper-pmid-32632357:
+  name_en: The evaluation of online course of Traditional Chinese Medicine for MBBS international students during the COVID-19 epidemic period
+  summary_en: The study covered 84 international medical students taking an online introductory TCM course at Zhejiang University in 2020.
+paper-pmid-33413274:
+  name_en: 'An evaluation survey of traditional Chinese medicine learning among international students majoring in conventional medicine: a study from a university in China'
+  summary_en: Of 157 international medical students enrolled in 2018 and 2019, 133 responded to a survey on prior learning, course experience and further needs.
+paper-pmid-42773471:
+  name_en: 'From art to metrics: a closed-loop framework for quantifying dose, manipulation, and feedback'
+  summary_en: This letter links stimulation parameters, movement measurement and outcome feedback in a proposed framework for reproducible studies.
+paper-pmid-39878933:
+  name_en: A Mechanical Construction to Enhance the Stability and Safety of Lifting and Thrusting Manipulation of Acupuncture
+  summary_en: This video article presents a 3D-printed device with adjustable travel designed to reduce variation in experimental movements.
+paper-pmid-20458910:
+  name_en: '[Classification and characters of physical parameters of lifting-thrusting and twirling manipulations of acupuncture]'
+  summary_en: A manipulation analysis system records simulated movements and compares durations of the rising and falling parts of each waveform.
+paper-vn-herb-ctu-mobile-2025:
+  name_en: Comparing two convolutional networks for a Vietnamese medicinal plant app
+  summary_en: A Vietnamese mobile recognition study compared EfficientB0 and MobileNetV2 on images from 41 medicinal plant and material classes.
+paper-yakubo-abdominal-resistance-2015:
+  name_en: Modification of an abdominal diagnosis teaching simulator to reproduce patterns of resistance to pressure
+  summary_en: The authors varied silicone and foam across an abdominal model so students could compare different patterns of resistance.
+paper-kampo-pbl-2021:
+  name_en: 'Effective learning strategies for Japanese Kampo medicine using problem‐based learning and simulator training for medical students: A questionnaire survey'
+  summary_en: Kagoshima University compared four course designs that progressively added decoction, problem-based learning and simulation to lectures. Students completed a 12-item survey.
+paper-vietnam-southern-garden-2023:
+  name_en: Medicinal plant diversity in a southern Vietnamese conservation garden
+  summary_en: A southern Vietnamese conservation garden recorded 221 medicinal plant species in 172 genera and 76 families and prepared photographs for 200 accessions.
+paper-tang-small-group-2019:
+  name_en: Development of a Small-Group Teaching Method for Enhancing the Learning of Basic Acupuncture Manipulation Optimized with the Theory of Motor Learning
+  summary_en: A study of 60 students and their teacher used video to track thumb-tip velocity and organise practice groups by movement patterns.
+thesis-lam-acupuncture-1994:
+  name_en: Acupuncturists' clinical problem-solving strategies
+  summary_en: A McGill doctoral thesis compared 56 participants in four groups to study how background and experience relate to reasoning about routine and unfamiliar cases.
+pat-cn118429157a:
+  name_en: Scoring point selection in simulated cases
+  summary_en: The system presents a simulated case, compares the learner’s point choices with a reference and combines several scores.
+  orgs_en:
+  - Wannan Medical College
+pat-cn109242369b:
+  name_en: Comparing teacher and student rotation signals
+  summary_en: The method records movements and uses mutual information to compare teacher and learner signals across basic and combined features.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-kr102444058b1:
+  name_en: Mixed reality training with a mannequin and a controller
+  summary_en: A learner moves a controller over a mannequin. The display pairs the contact location with pressure readings.
+  orgs_en:
+  - 아주통신(주)
+pat-kr102330972b1:
+  name_en: Camera and screen guides for needling practice
+  summary_en: A pad, support arm and camera let learners compare the practice needle with a reference line on screen.
+  orgs_en:
+  - 주식회사 글림시스템즈
+pat-kr20190067966a:
+  name_en: Mapping practice on a mannequin to a 3D model
+  summary_en: A displacement sensor on the training tool feeds position and depth records into a simulator that displays results to the learner.
+  orgs_en:
+  - 주식회사 비온시이노베이터
+pat-twi910531b:
+  name_en: Virtual reality for three-dimensional acupuncture points
+  summary_en: The system connects a headset and controller to a point database so learners can inspect spatial positions on a virtual body.
+  orgs_en:
+  - China Medical University
+pat-cn117727213a:
+  name_en: Managing mannequin practice and classroom tests
+  summary_en: The instructor manages cases, questions and grades. Students work with a meridian model and a positioning aid connected to the course service.
+  orgs_en:
+  - Chongqing City Management College
+person-amitani-marie:
+  name_en: Marie Amitani
+  summary_en: Marie Amitani studies community care, psychosomatic medicine, Kampo and medical education. Her work spans teaching methods and structured clinical examinations.
+  orgs_en:
+  - Kagoshima University
+person-cmu-lin-jaung-geng:
+  name_en: Jaung-Geng Lin
+  summary_en: His university profile lists work on point depth, teaching texts and experience at the acupuncture research centre. He is a named inventor on a VR acupuncture system.
+  orgs_en:
+  - China Medical University
+person-cmu-sun-mao-feng:
+  name_en: Mao-Feng Sun
+  summary_en: The university lists 孫茂峰 as Mao-Feng Sun and documents his Chinese medicine training and teaching posts. He is a co-inventor of a VR acupuncture system.
+  orgs_en:
+  - China Medical University
+hf-ayush-xception-7:
+  name_en: AYUSH Xception for seven medicinal plant labels
+  summary_en: The Xception classifier uses a 299-pixel input. Its seven leaf labels include ginger, turmeric and neem.
+hf-funkepal-medicinal-41:
+  name_en: A medicinal plant ViT with a non-plant label
+  summary_en: The ViT has 41 outputs, including Not_a_plant at zero-based index 32. Keep this label separate when counting plants.
+hf-tain-medchatzh-gguf:
+  name_en: GGUF files for the third-party DeepSeek-R1-MedChatZH model
+  summary_en: mradermacher lists 12 GGUF files made from the model published by tain198127. The directory includes multiple quantisation levels and F16.
+hf-tain-medchatzh-distill:
+  name_en: DeepSeek-R1-DeepSeek-R1-MedChatZH by tain198127
+  summary_en: The publisher names a four-bit DeepSeek-R1-Distill-Llama-8B build as the base. The directory lists four PyTorch shards and a separate set of fine-tuning parameters.
+ds-dhaivat01-acupuncture:
+  name_en: Acupuncture JSON file listing
+  summary_en: The directory lists one 84,964-byte JSON file. The card names MIT but does not explain fields or sample provenance.
+ds-dhaivat01-acupuncture-more:
+  name_en: Gated acupuncture JSON file listing
+  summary_en: A second directory by dhaivat01 lists a 97,859-byte JSON file. Access requires a request through the platform.
+tool-zhongyiyao-skill:
+  name_en: Local Chinese medicine literature lookup 0.7.1
+  summary_en: The release describes local lookup across medical texts and teaching materials. It lists provenance notes, a version history and verification files.
+ds-zju-tcm-course-2019:
+  name_en: The results of questionnaires of Traditional Chinese Medicine Course for international undergraduates
+  summary_en: The 18 closed questions cover prior study, perceived learning and demand for course content. The record describes 157 eligible students.
+tool-cmu-vr-acupuncture:
+  name_en: China Medical University’s shared VR acupuncture classroom
+  summary_en: The university describes instructors and students joining a shared virtual classroom across campuses to explore tissue layers and points and take interactive tests.
+education-kyoto-fukushin:
+  name_en: Case matching with Kampo simulators at Kyoto University
+  summary_en: Both workshops combined video, case matching and palpation practice. The 2026 event also included participants from Kyoto Prefectural University of Medicine.
