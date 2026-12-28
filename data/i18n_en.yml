@@ -16538,3 +16538,221 @@ ds-hf-saffron-verify:
 tool-mediflora-study:
   name_en: Medicinal plant identification training and plotting code
   summary_en: The linked repository lists model definitions, baselines, a run script and plotting code.
+paper-pmid-43205761:
+  name_en: Structured network representation of EEG-based brain state transition dynamics under acupuncture stimulation
+  summary_en: A hidden Markov model represents EEG states during ST36 experiments as nodes with directed transitions.
+paper-pmid-40844954:
+  name_en: Spatiospectral Representation and Neural Decoding of Somatic Perception of Acupuncture Stimulations
+  summary_en: A Transformer decoded experimental states from separated spatial and spectral features. The highest reported accuracy was 95.71%.
+paper-pmid-41647148:
+  name_en: Spatial-temporal representation of cortical neural activity evoked by acupuncture stimulation
+  summary_en: The study identifies cortical hubs and analyses the timing and distance of signal propagation between regions.
+paper-pmid-39499594:
+  name_en: Spatiotemporal Dynamics of Periodic and Aperiodic Brain Activity Under Peripheral Nerve Stimulation With Acupuncture
+  summary_en: The authors separate periodic rhythms from the aperiodic background and compare their spatial patterns.
+paper-pmid-29752232:
+  name_en: Modulation of Spectral Power and Functional Connectivity in Human Brain by Acupuncture Stimulation
+  summary_en: Multichannel EEG from healthy participants supports comparisons of band power and connectivity between channels.
+paper-pmid-25206935:
+  name_en: WLPVG approach to the analysis of EEG-based functional brain network under manual acupuncture
+  summary_en: The authors turn EEG series from 15 healthy participants into graphs to compare sub-band complexity during right ST36 stimulation.
+paper-pmid-35271443:
+  name_en: Latent Characteristics and Neural Manifold of Brain Functional Network Under Acupuncture
+  summary_en: Supervised ISOMAP reduces changing EEG networks to a few dimensions before recurrent classification of manual techniques.
+paper-pmid-35290193:
+  name_en: Gating Attractor Dynamics of Frontal Cortex Under Acupuncture via Recurrent Neural Network
+  summary_en: The team combines ST36 EEG and recurrent models to examine a proposed role for the frontal cortex in routing information.
+paper-pmid-21942182:
+  name_en: '[Influence of acupuncture of Zusanli (ST 36) on connectivity of brain functional network in healthy subjects]'
+  summary_en: EEG from 22 scalp electrodes in nine healthy students was analysed across several thresholds for drawing connections.
+paper-pmid-34190456:
+  name_en: '[Review on characteristics of acupuncture-activated network regulatory effect based on brain connectomics]'
+  summary_en: This review organises connectivity studies by the location, conditions and timing of reported changes.
+paper-pmid-34720853:
+  name_en: 'The Temporal Dynamics of EEG Microstate Reveals the Neuromodulation Effect of Acupuncture With Deqi '
+  summary_en: The study follows EEG in 16 healthy participants across manipulation and tactile and resting controls.
+paper-pmid-34483822:
+  name_en: Acupuncture With deqi Modulates the Hemodynamic Response and Functional Connectivity of the Prefrontal-Motor Cortical Network
+  summary_en: A near-infrared study of 20 healthy participants compares prefrontal and motor responses across manipulation and control periods.
+paper-pmid-40031051:
+  name_en: Short-Term Longitudinal Study on Brain Network Informatics of Stroke Patients Under Acupuncture and Motor Imagery Intervention
+  summary_en: A short longitudinal stroke study combines EEG, near-infrared measurements and clinical scales.
+paper-pmid-39397172:
+  name_en: Modulation of Brain Activities in Healthy Individuals by Acupuncture at Quchi (LI11)
+  summary_en: The study compares four EEG microstates across four periods in groups of 16 and 18 participants.
+paper-pmid-37066942:
+  name_en: 'Altered brain functional networks after Quchi (LI 11) acupuncture: An EEG analysis'
+  summary_en: Power spectra and functional networks from the same EEG recordings are compared around LI11 stimulation.
+paper-pmid-40099217:
+  name_en: 'The potential associations between acupuncture sensation and brain functional network: a EEG study'
+  summary_en: Thirty healthy participants provided sensation ratings alongside multichannel EEG. Insertion and retention were analysed separately.
+paper-pmid-38652551:
+  name_en: Multi-scale analysis of acupuncture mechanisms for motor and sensory cortex activity based on SEEG data
+  summary_en: The study examines brain activity at several scales, from global organisation to interactions between motor and sensory areas.
+paper-pmid-37090802:
+  name_en: Neural oscillations during acupuncture imagery partially parallel that of real needling
+  summary_en: Healthy volunteers watched videos of left and right KI3 stimulation. The study compares rhythms during imagery and actual stimulation.
+paper-pmid-29176684:
+  name_en: Acupuncture analgesia involves modulation of pain-induced gamma oscillations and cortical network connectivity
+  summary_en: A double-blind crossover experiment compares subjective ratings, EEG oscillations and ECG under two acupuncture conditions during laser pain.
+paper-pmid-42871136:
+  name_en: 'Dynamic EEG network responses to acupuncture stimulation in patients with stroke: a neurophysiological study'
+  summary_en: The authors examine spectral power, synchronisation between channels and overall network structure in stroke participants.
+paper-pmid-43141237:
+  name_en: 'Brain-computer interfaces in acupuncture research: current evidence and methodological challenges'
+  summary_en: A review of three databases through September 2026 proposes five levels for assessing observation, decoding and feedback in acupuncture research.
+paper-pmid-42744649:
+  name_en: '[Research status and prospects of electroencephalogram characteristics in acupuncture for cognitive dysfunction]'
+  summary_en: This review compares EEG rhythms, transient states and network measures in acupuncture studies of cognition.
+paper-pmid-42908451:
+  name_en: '[Discussion on the closed-loop regulation strategy for acupuncture "<i>Deqi</i>" based on brain-computer interface and its peripheral-central mechanisms]'
+  summary_en: The authors discuss links between subjective sensations, peripheral signals and brain activity and propose dynamic decoding studies.
+paper-pmid-36911106:
+  name_en: 'Methodological issues of the central mechanism of two classic acupuncture manipulations based on fNIRS: suggestions for a pilot study'
+  summary_en: Near-infrared recordings from 30 healthy participants were used to compare two compound techniques, Shaoshanhuo and Toutianliang.
+paper-pmid-37206312:
+  name_en: The regulations on cortical activation and functional connectivity of the dorsolateral prefrontal cortex-primary somatosensory cortex elicited by acupuncture with reinforcing-reducing manipulation
+  summary_en: A near-infrared study in 35 healthy participants compares cortical responses and connectivity across three manual techniques.
+paper-pmid-40398702:
+  name_en: Characteristic of motor-related cortical network during stimulating at the affected or bilateral limbs of stroke patients by acupuncture
+  summary_en: A stroke study compares motor-area signals and interactions between hemispheres under unilateral and bilateral conditions.
+paper-pmid-30669377:
+  name_en: 'Cortical Network Response to Acupuncture and the Effect of the Hegu Point: An fNIRS Study'
+  summary_en: Near-infrared recordings from 11 healthy participants were analysed to compare cortical connections across frequency bands in a Hegu study.
+paper-pmid-31964691:
+  name_en: An fMRI-based neural marker for migraine without aura
+  summary_en: Resting-state fMRI from 230 participants informed migraine classification. A separate analysis tracked marker changes around acupuncture.
+paper-pmid-29763448:
+  name_en: Modulation of functional activity and connectivity by acupuncture in patients with Alzheimer disease as measured by resting-state fMRI
+  summary_en: The study compares resting activity and functional connectivity in 14 participants with Alzheimer’s disease and 14 controls.
+paper-pmid-32684924:
+  name_en: 'Spatial Information of Somatosensory Stimuli in the Brain: Multivariate Pattern Analysis of Functional Magnetic Resonance Imaging Data'
+  summary_en: Multivoxel pattern analysis tests whether brain responses distinguish stimulus locations across different sensory modalities.
+paper-pmid-37804240:
+  name_en: Graded brain fMRI response to somatic and visual acupuncture stimulation
+  summary_en: Twenty-four healthy participants completed physical and visual conditions at three levels during functional MRI.
+paper-pmid-27242911:
+  name_en: The Status of the Quality Control in Acupuncture-Neuroimaging Studies
+  summary_en: The review examines PubMed literature from 1995 to 2014 for participant, practitioner and procedural controls in acupuncture imaging.
+paper-pmid-39368604:
+  name_en: Integration patterns of functional brain networks can predict the response to abdominal acupuncture in patients with major depressive disorder
+  summary_en: Forty-six women were allocated to real or sham acupuncture with common background medication. The analysis examines within-network and between-network integration.
+paper-pmid-38651018:
+  name_en: Neural Biomarkers for Identifying Atopic Dermatitis and Assessing Acupuncture Treatment Response Using Resting-State fMRI
+  summary_en: The study examines itch-related imaging features in 41 participants with atopic dermatitis and 40 healthy controls.
+paper-pmid-34093119:
+  name_en: 'Revealing the Neural Mechanism Underlying the Effects of Acupuncture on Migraine: A Systematic Review'
+  summary_en: This review covers roughly a decade of neuroimaging work on migraine and acupuncture across several analysis methods.
+paper-pmid-41601526:
+  name_en: 'Localization of brain networks activated by acupuncture at anatomically adjacent acupoints in healthy participants: neuroimaging evidence and implications for migraine and stroke'
+  summary_en: The study maps ST36 and GB34 to functional networks and compares them with canonical networks and neurotransmitter distributions.
+paper-pmid-35585847:
+  name_en: 'Brain Mechanism of Acupuncture Treatment of Chronic Pain: An Individual-Level Positron Emission Tomography Study'
+  summary_en: A randomised study of 42 participants examines multivariate prediction from PET metabolic patterns over three cycles.
+paper-pmid-42255938:
+  name_en: 'Functional brain alterations associated with acupuncture for chronic pain: a scoping review of fMRI studies'
+  summary_en: The review searched eight databases through 27 March 2025 for fMRI studies of acupuncture in chronic pain.
+paper-pmid-35937886:
+  name_en: Coordinate-based (ALE) meta-analysis of acupuncture for musculoskeletal pain
+  summary_en: A coordinate-based analysis tests convergence across 183 activation foci from 15 imaging studies of musculoskeletal pain.
+pat-cn105160205a:
+  name_en: FPGA analysis of neural signals during acupuncture
+  summary_en: The Tianjin University filing describes a programmable hardware platform for analysing neural encoding during acupuncture.
+  orgs_en:
+  - Tianjin University
+pat-cn107153760a:
+  name_en: Combining movement and local sensor readings
+  summary_en: The design links manual movements with temperature, blood flow and muscle signals and describes a feedback device.
+  orgs_en:
+  - Tianjin University
+pat-cn116807873a:
+  name_en: An electroacupuncture device with simulated manual motion
+  summary_en: The filing describes a design that combines rotation with electrical stimulation as two distinct inputs.
+  orgs_en:
+  - Second Affiliated Hospital and Yuying Children’s Hospital of Wenzhou Medical University
+pat-cn103784143a:
+  name_en: Coordinating an acupuncture MRI experiment
+  summary_en: The application describes MRI acquisition, stimulus output, audiovisual monitoring and data analysis in one research system.
+  orgs_en:
+  - Jiangsu Provincial Hospital of Chinese Medicine
+pat-kr20140102879a:
+  name_en: KAIST electroacupuncture feedback system
+  summary_en: The Korean application describes sensing electrodes and a controller that uses physiological signals for feedback.
+  orgs_en:
+  - Korea Advanced Institute of Science and Technology
+pat-cn114067625a:
+  name_en: Pressure and camera data in back-point localisation training
+  summary_en: A back simulator uses pressure sensors and a camera to record site selection and movement.
+  orgs_en:
+  - Beijing Tianwei Traditional Chinese Medicine Development Promotion Center
+pat-cn111524433a:
+  name_en: Registering a physical simulator to a virtual model
+  summary_en: The design registers a virtual 3D model to a physical simulator with sensors for mixed-reality practice.
+  orgs_en:
+  - Shenzhen Huaquejing Medical Technology Co Ltd
+pat-cn120617053a:
+  name_en: A patent proposal for EEG feature scoring and feedback
+  summary_en: The application describes extracting EEG features, assigning candidate scores and updating them using feedback.
+  orgs_en:
+  - Shandong Haitian Intelligent Engineering Co Ltd
+pat-cn117497134b:
+  name_en: Combining neural models of several physiological pathways
+  summary_en: The inventors propose separate neural models for nervous, endocrine and immune pathways and combine their predictions.
+  orgs_en:
+  - Tianjin University
+pat-cn111540263a:
+  name_en: Body pose and position in virtual acupuncture training
+  summary_en: A virtual trainer varies body pose and displays the position and direction of a tracked controller.
+  orgs_en:
+  - Shenzhen Huaquejing Medical Technology Co Ltd
+  - Fujian University of Traditional Chinese Medicine
+person-tju-yu-haitao:
+  name_en: Haitao Yu
+  summary_en: His projects include dynamic modelling of brain activity, measurement of manual techniques and coding of ST36-related neural signals.
+  orgs_en:
+  - Tianjin University
+person-tju-wang-jiang:
+  name_en: Jiang Wang
+  summary_en: His research includes modelling neural systems and examining how intrinsic neuronal properties influence the encoding of acupuncture signals.
+  orgs_en:
+  - Tianjin University
+person-tju-deng-bin:
+  name_en: Bin Deng
+  summary_en: His control engineering work includes acupuncture techniques and neural encoding across several time scales.
+  orgs_en:
+  - Tianjin University
+person-tju-wei-xile:
+  name_en: Xile Wei
+  summary_en: His work in measurement and neural signals includes a project on the role of firing history in encoding acupuncture responses.
+  orgs_en:
+  - Tianjin University
+person-tju-si-xiaopeng:
+  name_en: Xiaopeng Si
+  summary_en: His work covers brain signal recognition, neural engineering education, near-infrared responses and EEG microstates during acupuncture.
+  orgs_en:
+  - Tianjin University
+person-tju-ming-dong:
+  name_en: Dong Ming
+  summary_en: His profile lists leadership in brain–computer interaction and intelligent medical engineering. His co-authored papers examine EEG and haemodynamic changes during acupuncture.
+  orgs_en:
+  - Tianjin University
+ds-foot-yangming-code:
+  name_en: 'Analysis code and summary data: Shared and Differential Brain Responses to Adjacent Foot Yangming Acupoint Combinations'
+  summary_en: ScienceDB lists analysis code and de-identified summary data comparing adjacent Foot Yangming point combinations.
+ds-ht7-gv20-network:
+  name_en: 'From “Regulating Spirit” to Brain Networks: Clinical and Resting-State Connectivity Changes Following Baihui–Shenmen Acupuncture in Depression'
+  summary_en: Eighty patients with a first episode of depression were allocated equally to two arms. Forty healthy controls were recruited separately. The deposit lists one spreadsheet.
+ds-migraine-mri-supplement:
+  name_en: 'Data from: An fMRI-based neural marker for migraine without aura'
+  summary_en: The Dryad deposit links to a machine learning paper. Its one listed file is a 493,920-byte Word supplement.
+ds-dryad-ad-acupuncture:
+  name_en: 'Data from: Modulation of functional activity and connectivity by acupuncture in patients with Alzheimer disease as measured by resting-state fMRI'
+  summary_en: Dryad version 1 lists two RAR files for before and after stimulation, totalling 1,726,476,479 bytes.
+ds-eeg-acupuncture-dyads:
+  name_en: Inter-brain similarity and connectivity based on EEG hyperscanning during patient‒acupuncturist interactions
+  summary_en: The study pairs one acupuncturist with 60 healthy volunteers for simultaneous EEG. The 60 dyads were assigned to real or sham stimulation.
+tool-shutcm-ama:
+  name_en: Acupuncture Manipulation Analysis (AMA)
+  summary_en: The software takes 3D trajectories of six finger joints. Users can review detected peaks and troughs before computing velocity, amplitude and cycle duration.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine

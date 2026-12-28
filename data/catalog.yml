@@ -23442,6 +23442,7 @@ items:
     指导记录: https://www.cdutcm.edu.cn/info/1074/43761.htm
     人机协同论文: https://doi.org/10.1016/j.eswa.2025.130870
     图学习论文: https://doi.org/10.1186/s13020-026-01458-1
+    偏头痛脑影像研究: https://doi.org/10.1212/wnl.0000000000008962
   status: published
   verified_at: '2026-12-28'
   supervision_source: https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1/content_143805
@@ -23461,6 +23462,12 @@ items:
   - paper-pmid-35965072
   - paper-pmid-33240209
   - person-cdutcm-yin-tao
+  - paper-pmid-34190456
+  - paper-pmid-36911106
+  - paper-pmid-37206312
+  - paper-pmid-31964691
+  - paper-pmid-27242911
+  - paper-pmid-35937886
 - id: person-cao-peng
   name: 曹鹏
   type: person
@@ -28587,6 +28594,7 @@ items:
     评测论文: https://doi.org/10.1038/s43856-026-01631-5
     五维评测: https://arxiv.org/html/2511.13169v1
     研究记录 2026: https://doi.org/10.1186/s13020-026-01492-z
+    动作分析项目: https://github.com/SHUTCM-tcme/AMA
   status: published
   verified_at: '2026-12-28'
   supervision_level: doctoral
@@ -28603,6 +28611,7 @@ items:
   - paper-pmid-21936390
   - paper-pmid-42773471
   - paper-pmid-39878933
+  - tool-shutcm-ama
   programme_evidence:
   - page: 8
     program: 1005Z5
@@ -47604,6 +47613,7 @@ items:
   - survey-pmid-38464717
   - paper-pmid-43208884
   - paper-pmid-38362125
+  - pat-cn114067625a
 - id: paper-pmid-38498747
   name: Skin Conductance-Based Acupoint and Non-Acupoint Recognition Using Machine Learning
   title_zh: 皮肤电导信号能否区分穴位与非穴位
@@ -51397,6 +51407,7 @@ items:
   related_ids:
   - paper-pmid-34779442
   - paper-pmid-42773471
+  - tool-shutcm-ama
 - id: ds-tongue-segmentation-ml-zenodo
   name: Dataset---Research on Tongue Image Segmentation and Classification Methods Based on Deep Learning and Machine Learning
   type: dataset
@@ -51692,7 +51703,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40847552/
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12377084/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: 'Article: CC BY-NC per Europe PMC. Figshare v1 supplementary documents: CC BY 4.0.'
   pmid: '40847552'
   paper_title: 'Predicting acupuncture efficacy for neck pain based on functional connectivity features: a machine learning study'
@@ -51713,6 +51724,8 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - ds-neck-pain-connectivity-supplement
+  - paper-pmid-43141237
+  - paper-pmid-39368604
 - id: paper-pmid-27145869
   name: In silico identification of anti-cancer compounds and plants from traditional Chinese medicine database
   title_zh: 从中药数据库筛选候选化合物
@@ -58112,6 +58125,7 @@ items:
   related_ids:
   - paper-pmid-26406248
   - paper-pmid-28844062
+  - tool-shutcm-ama
 - id: ds-acugrl
   name: AcuGRL 穴位与疾病表型关系图
   type: dataset
@@ -58190,9 +58204,10 @@ items:
     DOI: https://doi.org/10.6084/m9.figshare.1094881.v1
     发布页: https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-25101637
+  - paper-pmid-37090802
 - id: ds-korean-pattern-pain-alignment
   name: 韩医证候与疼痛灾难化量表的语义对齐
   type: dataset
@@ -91902,7 +91917,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/38949930/
     Europe PMC: https://europepmc.org/article/MED/38949930
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access_checked_at: '2026-12-27'
   title_zh: 如何用脑电记录研究针灸前后的脑活动
   doi: 10.1109/tnsre.2024.3421648
@@ -91927,6 +91942,10 @@ items:
   - paper-pmid-40031188
   - paper-pmid-40933308
   - paper-pmid-40031811
+  - paper-pmid-40844954
+  - paper-pmid-41647148
+  - paper-pmid-43205761
+  - person-tju-wang-jiang
 - id: paper-pmid-37161813
   name: '[Study on the explicitation of implicit knowledge and the construction of knowledge graph on moxibustion in medical case records of ZHOU Mei-sheng ''s Jiusheng ]'
   type: resource
@@ -92032,6 +92051,12 @@ items:
   - paper-pmid-40933308
   - paper-pmid-41797935
   - paper-pmid-42491821
+  - paper-pmid-40844954
+  - paper-pmid-41647148
+  - paper-pmid-43141237
+  - paper-pmid-43205761
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
 - id: paper-pmid-34190450
   name: '[Recognition system of acupuncture manipulations based on an array PVDF tactile sensor and machine learning]'
   type: resource
@@ -103927,7 +103952,7 @@ items:
   year: 2025
   venue: IEEE J Biomed Health Inform
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '29'
   issue: '6'
   pages: 4023-4034
@@ -103939,6 +103964,10 @@ items:
   related_ids:
   - paper-pmid-38949930
   - paper-pmid-31502983
+  - paper-pmid-41647148
+  - paper-pmid-43141237
+  - paper-pmid-43205761
+  - paper-pmid-40844954
 - id: paper-pmid-31502983
   type: resource
   name: Modulation Effect of Acupuncture on Functional Brain Networks and Classification of Its Manipulation With EEG Signals
@@ -103979,6 +104008,17 @@ items:
   - surv-pmid-35765020
   - surv-pmid-39944111
   - paper-pmid-41548821
+  - paper-pmid-34483822
+  - paper-pmid-35271443
+  - paper-pmid-35290193
+  - paper-pmid-36911106
+  - paper-pmid-39499594
+  - paper-pmid-40099217
+  - paper-pmid-40844954
+  - paper-pmid-41647148
+  - paper-pmid-35930958
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
 - id: paper-pmid-42785392
   type: resource
   name: 'Toward precision acupuncture for depression: EEG microstate biomarkers and explainable machine learning for TECAS response'
@@ -104011,7 +104051,7 @@ items:
   year: 2026
   venue: J Affect Disord
   year_basis: 2026 年在线发表，2027 年卷期。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   volume: '416'
   article_number: '122550'
   access: bibliographic
@@ -104019,6 +104059,8 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
   date: 2026.09.24
   status: published
+  related_ids:
+  - paper-pmid-34720853
 - id: paper-pmid-37897838
   type: resource
   name: 'Predicting acupuncture efficacy for major depressive disorder using baseline clinical variables: A machine learning study'
@@ -104195,6 +104237,7 @@ items:
   - paper-pmid-39839881
   - person-cdutcm-yin-tao
   - person-zeng-fang
+  - paper-pmid-31964691
 - id: paper-pmid-36159564
   type: resource
   name: 'Deqi Sensation to Predict Acupuncture Effect on Functional Dyspepsia: A Machine Learning Study'
@@ -136086,6 +136129,7 @@ items:
   - surv-pmid-41232152
   - paper-tian-force-imu
   - paper-luu-vision-phantom
+  - tool-shutcm-ama
 - id: paper-pmid-38373769
   type: resource
   name: 'Education and training of acupuncture-moxibustion professionals from the perspective of medicine-engineering interdiscipline: case analysis of China''s higher education reform and transformation under the background of "emerging medical education"'
@@ -136912,6 +136956,7 @@ items:
   - surv-pmid-35765020
   - paper-pmid-28664111
   - paper-pmid-42491821
+  - pat-cn107153760a
 - id: preprint-vr-acupuncture-needs
   type: resource
   name: VR for Acupuncture? Exploring Needs and Opportunities for Acupuncture Training and Treatment in Virtual Reality
@@ -138809,6 +138854,8 @@ items:
   - person-cdutcm-yin-tao
   - person-zeng-fang
   - person-cdutcm-lin-wei
+  - paper-pmid-43141237
+  - paper-pmid-37206312
 - id: paper-pmid-37584456
   type: resource
   name: Clinical-functional brain connectivity signature predicts longitudinal symptom improvement after acupuncture treatment in patients with functional dyspepsia
@@ -138952,6 +138999,11 @@ items:
   related_ids:
   - person-cdutcm-yin-tao
   - person-zeng-fang
+  - paper-pmid-34483822
+  - paper-pmid-30669377
+  - paper-pmid-36911106
+  - paper-pmid-43141237
+  - ds-eeg-acupuncture-dyads
 - id: paper-acupuncture-schema-qa
   type: resource
   title_zh: 古籍针灸问答的高分能推广到新书吗？
@@ -151929,6 +151981,7 @@ items:
   - person-yang-huayuan
   - pat-cn109242369b
   - paper-pmid-20458910
+  - pat-cn111524433a
 - id: paper-pmid-20458913
   type: survey
   name: 针刺动作参数是怎样采集和分析的
@@ -152128,6 +152181,7 @@ items:
   - person-khu-chae-younbyoung
   - paper-pmid-39878933
   - ds-acupuncture-motion-cfa
+  - pat-cn116807873a
 - id: paper-pmid-39878933
   type: resource
   name: A Mechanical Construction to Enhance the Stability and Safety of Lifting and Thrusting Manipulation of Acupuncture
@@ -154171,6 +154225,7 @@ items:
   related_ids:
   - paper-pmid-28844062
   - person-buct-su-chong
+  - paper-pmid-31502983
 - id: paper-pcvm-herbal-2025
   type: resource
   name: A Study on Image Recognition of Chinese Herbal Medicine Based on Probabilistic Convolution Voting Model
@@ -155841,3 +155896,2395 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-40974619
+- id: paper-pmid-43205761
+  type: resource
+  name: Structured network representation of EEG-based brain state transition dynamics under acupuncture stimulation
+  title_zh: 脑电状态怎样从一种转到另一种
+  summary_zh: 作者用隐马尔可夫模型把足三里实验的脑电分成若干状态，再把状态间的转换画成有向网络。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1016/j.neuroscience.2026.12.015
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43205761/
+    Europe PMC: https://europepmc.org/article/MED/43205761
+  doi: 10.1016/j.neuroscience.2026.12.015
+  pmid: '43205761'
+  paper_title: Structured network representation of EEG-based brain state transition dynamics under acupuncture stimulation
+  authors:
+  - Haitao Yu
+  - Zhengze Jin
+  - Chenrui Zhang
+  - Zhiwen Hu
+  - Jiang Wang
+  - Jialin Liu
+  first_author: Haitao Yu
+  year: 2026
+  venue: Neuroscience
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '622'
+  pages: 1-12
+  date: 2026.12.17
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-35290193
+  - paper-pmid-25206935
+  - paper-pmid-40031051
+  - paper-pmid-40031811
+  - paper-pmid-41647148
+  - paper-pmid-38949930
+  - paper-pmid-39499594
+  - paper-pmid-29752232
+  - paper-pmid-40031188
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+- id: paper-pmid-40844954
+  type: resource
+  name: Spatiospectral Representation and Neural Decoding of Somatic Perception of Acupuncture Stimulations
+  title_zh: 怎样从脑电的空间和频率信息识别针刺状态
+  summary_zh: 研究把电极位置和频率特征分开表征，用 Transformer 识别实验状态，最高准确率为 95.71%。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1109/jbhi.2025.3601173
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40844954/
+    Europe PMC: https://europepmc.org/article/MED/40844954
+  doi: 10.1109/jbhi.2025.3601173
+  pmid: '40844954'
+  paper_title: Spatiospectral Representation and Neural Decoding of Somatic Perception of Acupuncture Stimulations
+  authors:
+  - Haitao Yu
+  - Zaidong Lin
+  - Fan Li
+  - Jialin Liu
+  - Chen Liu
+  - Jiang Wang
+  first_author: Haitao Yu
+  year: 2026
+  venue: IEEE J Biomed Health Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '30'
+  issue: '3'
+  pages: 2694-2707
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-39499594
+  - paper-pmid-29752232
+  - paper-pmid-31502983
+  - paper-pmid-35271443
+  - paper-pmid-38949930
+  - paper-pmid-40031188
+  - paper-pmid-43141237
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - paper-pmid-40031811
+- id: paper-pmid-41647148
+  type: resource
+  name: Spatial-temporal representation of cortical neural activity evoked by acupuncture stimulation
+  title_zh: 针刺相关脑活动怎样随时间和距离变化
+  summary_zh: 作者从皮层活动中寻找主要节点，再分析信号在脑区之间的传播次序和距离。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1007/s11571-025-10408-w
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41647148/
+    Europe PMC: https://europepmc.org/article/MED/41647148
+  doi: 10.1007/s11571-025-10408-w
+  pmid: '41647148'
+  paper_title: Spatial-temporal representation of cortical neural activity evoked by acupuncture stimulation
+  authors:
+  - Haitao Yu
+  - Zhiwen Hu
+  - Zaidong Lin
+  - Jiang Wang
+  - Chen Liu
+  - Jialin Liu
+  - Guiping Li
+  first_author: Haitao Yu
+  year: 2026
+  venue: Cogn Neurodyn
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '20'
+  issue: '1'
+  article_number: '36'
+  date: 2026.02.03
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34483822
+  - paper-pmid-40031188
+  - paper-pmid-29752232
+  - paper-pmid-39499594
+  - paper-pmid-38949930
+  - paper-pmid-31502983
+  - paper-pmid-40031811
+  - paper-pmid-25206935
+  - paper-pmid-43141237
+  - paper-pmid-43205761
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+- id: paper-pmid-39499594
+  type: resource
+  name: Spatiotemporal Dynamics of Periodic and Aperiodic Brain Activity Under Peripheral Nerve Stimulation With Acupuncture
+  title_zh: 脑电频谱中的节律和背景怎样分开
+  summary_zh: 研究分别估计有明显周期的脑电活动和没有固定周期的背景变化，比较两者在不同区域的分布。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1109/tnsre.2024.3492014
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39499594/
+    Europe PMC: https://europepmc.org/article/MED/39499594
+  doi: 10.1109/tnsre.2024.3492014
+  pmid: '39499594'
+  paper_title: Spatiotemporal Dynamics of Periodic and Aperiodic Brain Activity Under Peripheral Nerve Stimulation With Acupuncture
+  authors:
+  - Haitao Yu
+  - Fan Li
+  - Jialin Liu
+  - Chen Liu
+  - Guiping Li
+  - Jiang Wang
+  first_author: Haitao Yu
+  year: 2024
+  venue: IEEE Trans Neural Syst Rehabil Eng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '32'
+  pages: 3993-4003
+  date: 2024.11.12
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34483822
+  - paper-pmid-29752232
+  - paper-pmid-35271443
+  - paper-pmid-35290193
+  - paper-pmid-25206935
+  - paper-pmid-31502983
+  - paper-pmid-40844954
+  - paper-pmid-41647148
+  - paper-pmid-43205761
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+- id: paper-pmid-29752232
+  type: resource
+  name: Modulation of Spectral Power and Functional Connectivity in Human Brain by Acupuncture Stimulation
+  title_zh: 足三里实验中的脑电功率和脑区联系
+  summary_zh: 研究在健康人中记录多通道脑电，比较单个频段的功率和不同通道之间的联系。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1109/tnsre.2018.2828143
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29752232/
+    Europe PMC: https://europepmc.org/article/MED/29752232
+  doi: 10.1109/tnsre.2018.2828143
+  pmid: '29752232'
+  paper_title: Modulation of Spectral Power and Functional Connectivity in Human Brain by Acupuncture Stimulation
+  authors:
+  - Haitao Yu
+  - Xinyu Wu
+  - Lihui Cai
+  - Bin Deng
+  - Jiang Wang
+  first_author: Haitao Yu
+  year: 2018
+  venue: IEEE Trans Neural Syst Rehabil Eng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '26'
+  issue: '5'
+  pages: 977-986
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-25206935
+  - paper-pmid-34483822
+  - paper-pmid-34720853
+  - paper-pmid-35271443
+  - paper-pmid-36911106
+  - paper-pmid-37066942
+  - paper-pmid-38652551
+  - paper-pmid-39499594
+  - paper-pmid-40844954
+  - paper-pmid-41647148
+  - paper-pmid-42871136
+  - paper-pmid-43205761
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - person-tju-deng-bin
+- id: paper-pmid-25206935
+  type: resource
+  name: WLPVG approach to the analysis of EEG-based functional brain network under manual acupuncture
+  title_zh: 怎样把脑电曲线转成网络再比较
+  summary_zh: 研究使用 15 名健康参与者右侧足三里实验的脑电，把波形中的点连成图，分析各频段的复杂程度。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1007/s11571-014-9297-x
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25206935/
+    Europe PMC: https://europepmc.org/article/MED/25206935
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4155065/
+  doi: 10.1007/s11571-014-9297-x
+  pmid: '25206935'
+  paper_title: WLPVG approach to the analysis of EEG-based functional brain network under manual acupuncture
+  authors:
+  - Xin Pei
+  - Jiang Wang
+  - Bin Deng
+  - Xile Wei
+  - Haitao Yu
+  first_author: Xin Pei
+  year: 2014
+  venue: Cogn Neurodyn
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '8'
+  issue: '5'
+  pages: 417-428
+  date: 2014.06.03
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29752232
+  - paper-pmid-37066942
+  - paper-pmid-39499594
+  - paper-pmid-40099217
+  - paper-pmid-41647148
+  - paper-pmid-43205761
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - person-tju-deng-bin
+  - person-tju-wei-xile
+  - pat-cn105160205a
+- id: paper-pmid-35271443
+  type: resource
+  name: Latent Characteristics and Neural Manifold of Brain Functional Network Under Acupuncture
+  title_zh: 怎样压缩脑电网络来识别不同手法
+  summary_zh: 研究用带标签的 ISOMAP 将随时间变化的网络压缩到少数维度，再交给循环神经网络识别手法。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1109/tnsre.2022.3157380
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35271443/
+    Europe PMC: https://europepmc.org/article/MED/35271443
+  doi: 10.1109/tnsre.2022.3157380
+  pmid: '35271443'
+  paper_title: Latent Characteristics and Neural Manifold of Brain Functional Network Under Acupuncture
+  authors:
+  - Kai Li
+  - Jiang Wang
+  - Shanshan Li
+  - Bin Deng
+  - Haitao Yu
+  first_author: Kai Li
+  year: 2022
+  venue: IEEE Trans Neural Syst Rehabil Eng
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '30'
+  pages: 758-769
+  date: 2022.03.29
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29752232
+  - paper-pmid-31502983
+  - paper-pmid-39499594
+  - paper-pmid-40844954
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - person-tju-deng-bin
+  - paper-pmid-38652551
+- id: paper-pmid-35290193
+  type: resource
+  name: Gating Attractor Dynamics of Frontal Cortex Under Acupuncture via Recurrent Neural Network
+  title_zh: 用循环神经网络研究额叶怎样参与信号传递
+  summary_zh: 作者结合足三里实验的脑电与循环神经网络，研究额叶是否会影响信息流向。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1109/jbhi.2022.3158963
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35290193/
+    Europe PMC: https://europepmc.org/article/MED/35290193
+  doi: 10.1109/jbhi.2022.3158963
+  pmid: '35290193'
+  paper_title: Gating Attractor Dynamics of Frontal Cortex Under Acupuncture via Recurrent Neural Network
+  authors:
+  - Kai Li
+  - Jiang Wang
+  - Zhicai Hu
+  - Bin Deng
+  - Haitao Yu
+  first_author: Kai Li
+  year: 2022
+  venue: IEEE J Biomed Health Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '26'
+  issue: '8'
+  pages: 3836-3847
+  date: 2022.08.11
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-31502983
+  - paper-pmid-39499594
+  - paper-pmid-43205761
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - person-tju-deng-bin
+- id: paper-pmid-21942182
+  type: resource
+  name: '[Influence of acupuncture of Zusanli (ST 36) on connectivity of brain functional network in healthy subjects]'
+  title_zh: 九名志愿者的脑电网络如何随连线门槛变化
+  summary_zh: 研究记录 9 名健康学生的 22 个头皮电极信号，在不同门槛下计算网络节点和路径的性质。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21942182/
+    Europe PMC: https://europepmc.org/article/MED/21942182
+  pmid: '21942182'
+  paper_title: '[Influence of acupuncture of Zusanli (ST 36) on connectivity of brain functional network in healthy subjects]'
+  authors:
+  - Nuo Li
+  - Pang Wang
+  - Bin Deng
+  - Xi-le Wei
+  - Yan-qiu Che
+  - Chen-hui Jia
+  - Yi Guo
+  - Wang Chao
+  first_author: Nuo Li
+  year: 2011
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '36'
+  issue: '4'
+  pages: 278-287
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37066942
+  - person-tju-deng-bin
+  - person-tju-wei-xile
+- id: paper-pmid-34190456
+  type: survey
+  name: 综述如何解释针刺研究中的脑网络变化
+  title_zh: 综述如何解释针刺研究中的脑网络变化
+  summary_zh: 综述从脑连接研究出发，整理针刺相关网络的作用位置、出现条件和时间变化。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20210130
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34190456/
+    Europe PMC: https://europepmc.org/article/MED/34190456
+  doi: 10.13702/j.1000-0607.20210130
+  pmid: '34190456'
+  paper_title: '[Review on characteristics of acupuncture-activated network regulatory effect based on brain connectomics]'
+  authors:
+  - Kun-Nan Xie
+  - Tao Yin
+  - Pei-Hong Ma
+  - Li Chen
+  - Rui-Rui Sun
+  - Fang Zeng
+  first_author: Kun-Nan Xie
+  year: 2021
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '46'
+  issue: '6'
+  pages: 510-514
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-zeng-fang
+  - paper-pmid-42744649
+- id: paper-pmid-34720853
+  type: resource
+  name: 'The Temporal Dynamics of EEG Microstate Reveals the Neuromodulation Effect of Acupuncture With Deqi '
+  title_zh: 得气评分与短暂脑电状态的切换
+  summary_zh: 16 名健康参与者接受脑电记录。研究把手法过程与前后的触觉及静息时段分开比较。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fnins.2021.715512
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34720853/
+    Europe PMC: https://europepmc.org/article/MED/34720853
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8549605/
+  doi: 10.3389/fnins.2021.715512
+  pmid: '34720853'
+  paper_title: 'The Temporal Dynamics of EEG Microstate Reveals the Neuromodulation Effect of Acupuncture With Deqi '
+  authors:
+  - Xiaopeng Si
+  - Shunli Han
+  - Kuo Zhang
+  - Ludan Zhang
+  - Yulin Sun
+  - Jiayue Yu
+  - Dong Ming
+  first_author: Xiaopeng Si
+  year: 2021
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '15'
+  article_number: '715512'
+  date: 2021.10.07
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29752232
+  - paper-pmid-39397172
+  - paper-pmid-43141237
+  - person-tju-si-xiaopeng
+  - person-tju-ming-dong
+  - paper-pmid-42785392
+  - paper-pmid-40099217
+- id: paper-pmid-34483822
+  type: resource
+  name: Acupuncture With deqi Modulates the Hemodynamic Response and Functional Connectivity of the Prefrontal-Motor Cortical Network
+  title_zh: 得气实验中额叶和运动区的血氧变化
+  summary_zh: 20 名健康参与者参加近红外实验。作者将手法期与多种对照比较，观察前额叶与运动区的血氧信号。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fnins.2021.693623
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34483822/
+    Europe PMC: https://europepmc.org/article/MED/34483822
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8415569/
+    补图勘误: https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.773069/full
+  doi: 10.3389/fnins.2021.693623
+  pmid: '34483822'
+  paper_title: Acupuncture With deqi Modulates the Hemodynamic Response and Functional Connectivity of the Prefrontal-Motor Cortical Network
+  authors:
+  - Xiaopeng Si
+  - Shaoxin Xiang
+  - Ludan Zhang
+  - Sicheng Li
+  - Kuo Zhang
+  - Dong Ming
+  first_author: Xiaopeng Si
+  year: 2021
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '15'
+  article_number: '693623'
+  date: 2021.08.16
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  correction_doi: 10.3389/fnins.2021.773069
+  status: published
+  related_ids:
+  - paper-pmid-31502983
+  - paper-pmid-29752232
+  - paper-pmid-29763448
+  - paper-pmid-30669377
+  - paper-pmid-36255178
+  - paper-pmid-36911106
+  - paper-pmid-39499594
+  - paper-pmid-40099217
+  - paper-pmid-41647148
+  - person-tju-si-xiaopeng
+  - person-tju-ming-dong
+- id: paper-pmid-40031051
+  type: resource
+  name: Short-Term Longitudinal Study on Brain Network Informatics of Stroke Patients Under Acupuncture and Motor Imagery Intervention
+  title_zh: 卒中随访中怎样同时读脑电、血氧和量表
+  summary_zh: 研究跟踪卒中患者短期内的脑网络变化，分别采集脑电、近红外血氧和临床量表资料。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1109/jbhi.2025.3527074
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40031051/
+    Europe PMC: https://europepmc.org/article/MED/40031051
+  doi: 10.1109/jbhi.2025.3527074
+  pmid: '40031051'
+  paper_title: Short-Term Longitudinal Study on Brain Network Informatics of Stroke Patients Under Acupuncture and Motor Imagery Intervention
+  authors:
+  - Jing Qu
+  - Yijun Du
+  - Jing Jing
+  - Jie Wang
+  - Lingguo Bu
+  - Yonghui Wang
+  first_author: Jing Qu
+  year: 2025
+  venue: IEEE J Biomed Health Inform
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '29'
+  issue: '5'
+  pages: 3356-3365
+  date: 2025.05.06
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-43141237
+  - paper-pmid-43205761
+  - paper-pmid-42871136
+  - paper-pmid-40398702
+- id: paper-pmid-39397172
+  type: resource
+  name: Modulation of Brain Activities in Healthy Individuals by Acupuncture at Quchi (LI11)
+  title_zh: 曲池实验中哪些脑电状态持续得更久
+  summary_zh: 研究比较 16 名实验组与 18 名对照组参与者，分针刺前、针刺、留针和结束后观察四类脑电微状态。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1007/s10548-024-01077-9
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39397172/
+    Europe PMC: https://europepmc.org/article/MED/39397172
+  doi: 10.1007/s10548-024-01077-9
+  pmid: '39397172'
+  paper_title: Modulation of Brain Activities in Healthy Individuals by Acupuncture at Quchi (LI11)
+  authors:
+  - Ke Zhang
+  - Jianhui Shen
+  - Tangyi Liu
+  - Huayuan Yang
+  first_author: Ke Zhang
+  year: 2024
+  venue: Brain Topogr
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '38'
+  issue: '1'
+  article_number: '5'
+  date: 2024.10.13
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34720853
+  - paper-pmid-37066942
+  - paper-pmid-37090802
+- id: paper-pmid-37066942
+  type: resource
+  name: 'Altered brain functional networks after Quchi (LI 11) acupuncture: An EEG analysis'
+  title_zh: 曲池实验中脑电功率和连接效率如何变化
+  summary_zh: 作者从同一组脑电中提取功率谱和脑网络特征，观察曲池刺激前后通道间联系的变化。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3233/thc-236037
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37066942/
+    Europe PMC: https://europepmc.org/article/MED/37066942
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10200224/
+  doi: 10.3233/thc-236037
+  pmid: '37066942'
+  paper_title: 'Altered brain functional networks after Quchi (LI 11) acupuncture: An EEG analysis'
+  authors:
+  - Ke Zhang
+  - Huayuan Yang
+  first_author: Ke Zhang
+  year: 2023
+  venue: Technol Health Care
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '31'
+  issue: S1
+  pages: 429-440
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-21942182
+  - paper-pmid-25206935
+  - paper-pmid-29752232
+  - paper-pmid-38652551
+  - paper-pmid-39397172
+- id: paper-pmid-40099217
+  type: resource
+  name: 'The potential associations between acupuncture sensation and brain functional network: a EEG study'
+  title_zh: 主观针感怎样与脑电记录对应
+  summary_zh: 30 名健康参与者填写针感量表并接受多通道脑电记录。研究将进针和留针两个阶段分开。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1007/s11571-025-10233-1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40099217/
+    Europe PMC: https://europepmc.org/article/MED/40099217
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11910458/
+  doi: 10.1007/s11571-025-10233-1
+  pmid: '40099217'
+  paper_title: 'The potential associations between acupuncture sensation and brain functional network: a EEG study'
+  authors:
+  - Dongyang Shen
+  - Banghua Yang
+  - Jing Li
+  - Jiayang Zhang
+  - Yongcong Li
+  - Guofu Zhang
+  - Yanyan Zheng
+  first_author: Dongyang Shen
+  year: 2025
+  venue: Cogn Neurodyn
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  issue: '1'
+  article_number: '49'
+  date: 2025.03.15
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37206312
+  - paper-pmid-25206935
+  - paper-pmid-30669377
+  - paper-pmid-34483822
+  - paper-pmid-31502983
+  - paper-pmid-42871136
+  - paper-pmid-34720853
+- id: paper-pmid-38652551
+  type: resource
+  name: Multi-scale analysis of acupuncture mechanisms for motor and sensory cortex activity based on SEEG data
+  title_zh: 把全脑网络和感觉运动区放在一起看
+  summary_zh: 研究从多个尺度描述脑活动，分别讨论全脑组织和运动区、感觉区的相互联系。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1093/cercor/bhae127
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38652551/
+    Europe PMC: https://europepmc.org/article/MED/38652551
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11484309/
+  doi: 10.1093/cercor/bhae127
+  pmid: '38652551'
+  paper_title: Multi-scale analysis of acupuncture mechanisms for motor and sensory cortex activity based on SEEG data
+  authors:
+  - Xiaoyu Chang
+  - Pengliang Hao
+  - Shuhua Zhang
+  - Yuanyuan Dang
+  - Aijun Liu
+  - Nan Zheng
+  - Zhao Dong
+  - Hulin Zhao
+  first_author: Xiaoyu Chang
+  year: 2024
+  venue: Cereb Cortex
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '34'
+  issue: '4'
+  article_number: bhae127
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37066942
+  - paper-pmid-29752232
+  - paper-pmid-35271443
+- id: paper-pmid-37090802
+  type: resource
+  name: Neural oscillations during acupuncture imagery partially parallel that of real needling
+  title_zh: 观看针刺视频和实际刺激有哪些共同脑电特征
+  summary_zh: 健康参与者观看左右太溪穴的针刺视频并进行想象。研究比较想象与真实刺激中的脑节律。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fnins.2023.1123466
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37090802/
+    Europe PMC: https://europepmc.org/article/MED/37090802
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10115979/
+  doi: 10.3389/fnins.2023.1123466
+  pmid: '37090802'
+  paper_title: Neural oscillations during acupuncture imagery partially parallel that of real needling
+  authors:
+  - Hao Zhang
+  - Qingxia Liu
+  - Menglin Yao
+  - Zhiling Zhang
+  - Xiu Chen
+  - Hua Luo
+  - Lili Ruan
+  - Tianpeng Liu
+  - Yingshuang Chen
+  - Jianghai Ruan
+  first_author: Hao Zhang
+  year: 2023
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '17'
+  article_number: '1123466'
+  date: 2023.04.06
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-39397172
+  - ds-phantom-acupuncture-signals
+  - paper-pmid-37804240
+  - paper-pmid-29176684
+- id: paper-pmid-29176684
+  type: resource
+  name: Acupuncture analgesia involves modulation of pain-induced gamma oscillations and cortical network connectivity
+  title_zh: 激光痛实验怎样同时观察脑电和心电
+  summary_zh: 双盲交叉实验比较两种针刺条件下的主观评分、脑电振荡和心电记录。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1038/s41598-017-13633-4
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29176684/
+    Europe PMC: https://europepmc.org/article/MED/29176684
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5701238/
+  doi: 10.1038/s41598-017-13633-4
+  pmid: '29176684'
+  paper_title: Acupuncture analgesia involves modulation of pain-induced gamma oscillations and cortical network connectivity
+  authors:
+  - Michael Hauck
+  - Sven Schröder
+  - Gesa Meyer-Hamme
+  - Jürgen Lorenz
+  - Sunja Friedrichs
+  - Guido Nolte
+  - Christian Gerloff
+  - Andreas K Engel
+  first_author: Michael Hauck
+  year: 2017
+  venue: Sci Rep
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '7'
+  issue: '1'
+  article_number: '16307'
+  date: 2017.11.24
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-42871136
+  - paper-pmid-37090802
+- id: paper-pmid-42871136
+  type: resource
+  name: 'Dynamic EEG network responses to acupuncture stimulation in patients with stroke: a neurophysiological study'
+  title_zh: 卒中患者短期脑电变化出现在哪些指标上
+  summary_zh: 作者分析多通道脑电中的频谱功率、通道之间的同步和全网结构。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fnins.2026.1946735
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42871136/
+    Europe PMC: https://europepmc.org/article/MED/42871136
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13658174/
+  doi: 10.3389/fnins.2026.1946735
+  pmid: '42871136'
+  paper_title: 'Dynamic EEG network responses to acupuncture stimulation in patients with stroke: a neurophysiological study'
+  authors:
+  - Jianxin Tan
+  - Juanjuan Zhao
+  - Chen Zhang
+  - Xulong Fan
+  first_author: Jianxin Tan
+  year: 2026
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '20'
+  article_number: '1946735'
+  date: 2026.09.29
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29176684
+  - paper-pmid-29752232
+  - paper-pmid-40099217
+  - paper-pmid-40031051
+- id: paper-pmid-43141237
+  type: survey
+  name: 针灸脑机接口从观察到反馈还差什么
+  title_zh: 针灸脑机接口从观察到反馈还差什么
+  summary_zh: 综述检索三个数据库至 2026 年 9 月，提出五级框架，用来区分观察信号、识别状态与反馈调节。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.3389/fbioe.2026.1977706
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43141237/
+    Europe PMC: https://europepmc.org/article/MED/43141237
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13834745/
+  doi: 10.3389/fbioe.2026.1977706
+  pmid: '43141237'
+  paper_title: 'Brain-computer interfaces in acupuncture research: current evidence and methodological challenges'
+  authors:
+  - Jinhuan Zhang
+  - Bin Yan
+  - Yawen Yang
+  - Qiongfang Zhang
+  - Yongfeng Liu
+  first_author: Jinhuan Zhang
+  year: 2026
+  venue: Front Bioeng Biotechnol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '14'
+  article_number: '1977706'
+  date: 2026.11.20
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-41647148
+  - paper-pmid-40031051
+  - paper-pmid-36255178
+  - paper-pmid-38651018
+  - paper-pmid-40031188
+  - paper-pmid-34720853
+  - paper-pmid-40844954
+  - paper-pmid-40031811
+  - paper-pmid-40847552
+  - paper-pmid-41548821
+  - pat-cn120617053a
+  - paper-pmid-42908451
+- id: paper-pmid-42744649
+  type: survey
+  name: 认知相关针刺研究用了哪些脑电指标
+  title_zh: 认知相关针刺研究用了哪些脑电指标
+  summary_zh: 综述覆盖脑电节律、短暂状态和脑功能网络等分析方式，讨论它们和认知研究的关系。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20250814-k0004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42744649/
+    Europe PMC: https://europepmc.org/article/MED/42744649
+  doi: 10.13703/j.0255-2930.20250814-k0004
+  pmid: '42744649'
+  paper_title: '[Research status and prospects of electroencephalogram characteristics in acupuncture for cognitive dysfunction]'
+  authors:
+  - Xiaome Wang
+  - Sixian Wu
+  - Hanbo Yu
+  - Yid Zhang
+  - Dingchen Zhang
+  - Guiping Li
+  first_author: Xiaome Wang
+  year: 2026
+  venue: Zhongguo Zhen Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '46'
+  issue: '9'
+  pages: 1572-1578
+  date: 2026.05.29
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34190456
+- id: paper-pmid-42908451
+  type: survey
+  name: 怎样研究得气的实时反馈
+  title_zh: 怎样研究得气的实时反馈
+  summary_zh: 作者讨论怎样把主观针感、外周信号和脑活动联系起来，并提出动态解码的研究方向。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20260385
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42908451/
+    Europe PMC: https://europepmc.org/article/MED/42908451
+  doi: 10.13702/j.1000-0607.20260385
+  pmid: '42908451'
+  paper_title: '[Discussion on the closed-loop regulation strategy for acupuncture "<i>Deqi</i>" based on brain-computer interface and its peripheral-central mechanisms]'
+  authors:
+  - Ling Yin
+  - Yong Ye
+  - Yuxiang Li
+  - Jing Luo
+  - Hui Zhou
+  - Yuelun Tian
+  - Rong Luo
+  first_author: Ling Yin
+  year: 2026
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '51'
+  issue: '10'
+  pages: 1354-1366
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-43141237
+- id: paper-pmid-36911106
+  type: resource
+  name: 'Methodological issues of the central mechanism of two classic acupuncture manipulations based on fNIRS: suggestions for a pilot study'
+  title_zh: 烧山火和透天凉的近红外实验怎样设对照
+  summary_zh: 研究分析 30 名健康参与者的近红外记录，比较两种复合手法引发的脑区反应。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fnhum.2022.1103872
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36911106/
+    Europe PMC: https://europepmc.org/article/MED/36911106
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9999014/
+  doi: 10.3389/fnhum.2022.1103872
+  pmid: '36911106'
+  paper_title: 'Methodological issues of the central mechanism of two classic acupuncture manipulations based on fNIRS: suggestions for a pilot study'
+  authors:
+  - Yuzhu Qu
+  - Jingya Cao
+  - Li Chen
+  - Jing Guo
+  - Zilei Tian
+  - Tianyu Liu
+  - Yulai Gong
+  - Jing Xiong
+  - Zhenfang Lin
+  - Xin Yang
+  - Tao Yin
+  - Fang Zeng
+  first_author: Yuzhu Qu
+  year: 2022
+  venue: Front Hum Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '16'
+  article_number: '1103872'
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30669377
+  - paper-pmid-36255178
+  - paper-pmid-29752232
+  - paper-pmid-31502983
+  - paper-pmid-34483822
+  - person-zeng-fang
+- id: paper-pmid-37206312
+  type: resource
+  name: The regulations on cortical activation and functional connectivity of the dorsolateral prefrontal cortex-primary somatosensory cortex elicited by acupuncture with reinforcing-reducing manipulation
+  title_zh: 三种补泻手法的血氧信号有何异同
+  summary_zh: 35 名健康参与者参加近红外研究。研究分别分析皮层活动和脑区之间的功能联系。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fnhum.2023.1159378
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37206312/
+    Europe PMC: https://europepmc.org/article/MED/37206312
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10188977/
+  doi: 10.3389/fnhum.2023.1159378
+  pmid: '37206312'
+  paper_title: The regulations on cortical activation and functional connectivity of the dorsolateral prefrontal cortex-primary somatosensory cortex elicited by acupuncture with reinforcing-reducing manipulation
+  authors:
+  - Jingya Cao
+  - Yuzhu Qu
+  - Li Chen
+  - Tianyu Liu
+  - Jing Guo
+  - Yulai Gong
+  - Zilei Tian
+  - Jing Xiong
+  - Zhenfang Lin
+  - Xin Yang
+  - Tao Yin
+  - Fang Zeng
+  first_author: Jingya Cao
+  year: 2023
+  venue: Front Hum Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '17'
+  article_number: '1159378'
+  date: 2023.05.03
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30669377
+  - paper-pmid-27242911
+  - paper-pmid-40099217
+  - person-zeng-fang
+  - paper-pmid-41548821
+- id: paper-pmid-40398702
+  type: resource
+  name: Characteristic of motor-related cortical network during stimulating at the affected or bilateral limbs of stroke patients by acupuncture
+  title_zh: 怎样比较单侧与双侧条件下的运动区网络
+  summary_zh: 这项卒中研究在不同侧别的刺激条件下记录运动区信号，比较两个半球之间的活动。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1016/j.brainresbull.2025.111393
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40398702/
+    Europe PMC: https://europepmc.org/article/MED/40398702
+  doi: 10.1016/j.brainresbull.2025.111393
+  pmid: '40398702'
+  paper_title: Characteristic of motor-related cortical network during stimulating at the affected or bilateral limbs of stroke patients by acupuncture
+  authors:
+  - Ziwen Yuan
+  - Fei Mao
+  - Zimo Liu
+  - Shubo Xing
+  - Liu Yang
+  - Wenping Wu
+  - Weiwei Xu
+  - Jingyuan Deng
+  - Gang Wang
+  first_author: Ziwen Yuan
+  year: 2025
+  venue: Brain Res Bull
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '227'
+  article_number: '111393'
+  date: 2025.05.19
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-40031051
+- id: paper-pmid-30669377
+  type: resource
+  name: 'Cortical Network Response to Acupuncture and the Effect of the Hegu Point: An fNIRS Study'
+  title_zh: 合谷实验怎样从血氧波动中提取网络
+  summary_zh: 作者记录 11 名健康参与者的近红外信号，考察不同频段下的皮层联系。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3390/s19020394
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30669377/
+    Europe PMC: https://europepmc.org/article/MED/30669377
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6359459/
+  doi: 10.3390/s19020394
+  pmid: '30669377'
+  paper_title: 'Cortical Network Response to Acupuncture and the Effect of the Hegu Point: An fNIRS Study'
+  authors:
+  - Raul Fernandez Rojas
+  - Mingyu Liao
+  - Julio Romero
+  - Xu Huang
+  - Keng-Liang Ou
+  first_author: Raul Fernandez Rojas
+  year: 2019
+  venue: Sensors (Basel)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  issue: '2'
+  article_number: E394
+  date: 2019.01.18
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34483822
+  - paper-pmid-36255178
+  - paper-pmid-36911106
+  - paper-pmid-37206312
+  - paper-pmid-40099217
+- id: paper-pmid-31964691
+  type: resource
+  name: An fMRI-based neural marker for migraine without aura
+  title_zh: 静息态脑影像怎样用于无先兆偏头痛研究
+  summary_zh: 作者用 230 名参与者的静息态功能磁共振资料研究偏头痛识别，并在另一项分析中跟踪针刺前后的指标变化。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1212/wnl.0000000000008962
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31964691/
+    Europe PMC: https://europepmc.org/article/MED/31964691
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7176301/
+    同期评论: https://pubmed.ncbi.nlm.nih.gov/31964692/
+  doi: 10.1212/wnl.0000000000008962
+  pmid: '31964691'
+  paper_title: An fMRI-based neural marker for migraine without aura
+  authors:
+  - Yiheng Tu
+  - Fang Zeng
+  - Lei Lan
+  - Zhengjie Li
+  - Nasim Maleki
+  - Bo Liu
+  - Jun Chen
+  - Chenchen Wang
+  - Joel Park
+  - Courtney Lang
+  - Gao Yujie
+  - Mailan Liu
+  - Zening Fu
+  - Zhiguo Zhang
+  - Fanrong Liang
+  - Jian Kong
+  first_author: Yiheng Tu
+  year: 2020
+  venue: Neurology
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '94'
+  issue: '7'
+  pages: e741-e751
+  date: 2020.01.21
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34093119
+  - person-zeng-fang
+  - ds-migraine-mri-supplement
+  - paper-pmid-35965072
+  - paper-pmid-38651018
+- id: paper-pmid-29763448
+  type: resource
+  name: Modulation of functional activity and connectivity by acupuncture in patients with Alzheimer disease as measured by resting-state fMRI
+  title_zh: 阿尔茨海默病研究怎样比较针刺前后的脑活动
+  summary_zh: 研究纳入 14 名阿尔茨海默病患者和 14 名对照，比较静息状态的局部活动与脑区之间的联系。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0196933
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29763448/
+    Europe PMC: https://europepmc.org/article/MED/29763448
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5953467/
+  doi: 10.1371/journal.pone.0196933
+  pmid: '29763448'
+  paper_title: Modulation of functional activity and connectivity by acupuncture in patients with Alzheimer disease as measured by resting-state fMRI
+  authors:
+  - Weimin Zheng
+  - Zhuangzhi Su
+  - Xingyun Liu
+  - Hao Zhang
+  - Ying Han
+  - Haiqing Song
+  - Jie Lu
+  - Kuncheng Li
+  - Zhiqun Wang
+  first_author: Weimin Zheng
+  year: 2018
+  venue: PLoS One
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '13'
+  issue: '5'
+  article_number: e0196933
+  date: 2018.05.15
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34483822
+  - ds-dryad-ad-acupuncture
+- id: paper-pmid-32684924
+  type: resource
+  name: 'Spatial Information of Somatosensory Stimuli in the Brain: Multivariate Pattern Analysis of Functional Magnetic Resonance Imaging Data'
+  title_zh: 从脑影像能否分辨身体何处受到刺激
+  summary_zh: 研究用多体素模式分析检验刺激位置能否从脑部反应中区分，并比较不同触觉刺激方式。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1155/2020/8307580
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32684924/
+    Europe PMC: https://europepmc.org/article/MED/32684924
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7341392/
+  doi: 10.1155/2020/8307580
+  pmid: '32684924'
+  paper_title: 'Spatial Information of Somatosensory Stimuli in the Brain: Multivariate Pattern Analysis of Functional Magnetic Resonance Imaging Data'
+  authors:
+  - In-Seon Lee
+  - Won-Mo Jung
+  - Hi-Joon Park
+  - Younbyoung Chae
+  first_author: In-Seon Lee
+  year: 2020
+  venue: Neural Plast
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2020'
+  article_number: '8307580'
+  date: 2020.06.29
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37804240
+- id: paper-pmid-37804240
+  type: resource
+  name: Graded brain fMRI response to somatic and visual acupuncture stimulation
+  title_zh: 身体感受到的刺激和看到的视频如何分开比较
+  summary_zh: 24 名健康参与者接受身体刺激与观看视频两类实验，研究在三个强度下记录功能磁共振信号。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1093/cercor/bhad364
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37804240/
+    Europe PMC: https://europepmc.org/article/MED/37804240
+  doi: 10.1093/cercor/bhad364
+  pmid: '37804240'
+  paper_title: Graded brain fMRI response to somatic and visual acupuncture stimulation
+  authors:
+  - Da-Eun Yoon
+  - Seoyoung Lee
+  - Jundong Kim
+  - Kyuseok Kim
+  - Hi-Joon Park
+  - Vitaly Napadow
+  - In-Seon Lee
+  - Younbyoung Chae
+  first_author: Da-Eun Yoon
+  year: 2023
+  venue: Cereb Cortex
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '33'
+  issue: '23'
+  pages: 11269-11278
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - pat-cn103784143a
+  - paper-pmid-37090802
+  - paper-pmid-32684924
+- id: paper-pmid-27242911
+  type: survey
+  name: 怎样检查针灸脑影像研究的质量控制
+  title_zh: 怎样检查针灸脑影像研究的质量控制
+  summary_zh: 综述检查 1995 至 2014 年的 PubMed 文献，整理参与者、操作者和实验过程的控制方式。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.1155/2016/3685785
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27242911/
+    Europe PMC: https://europepmc.org/article/MED/27242911
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4875991/
+  doi: 10.1155/2016/3685785
+  pmid: '27242911'
+  paper_title: The Status of the Quality Control in Acupuncture-Neuroimaging Studies
+  authors:
+  - Ke Qiu
+  - Miaomiao Jing
+  - Ruirui Sun
+  - Jie Yang
+  - Xiaoyan Liu
+  - Zhaoxuan He
+  - Shuai Yin
+  - Ying Lan
+  - Shirui Cheng
+  - Feifei Gao
+  - Fanrong Liang
+  - Fang Zeng
+  first_author: Ke Qiu
+  year: 2016
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2016'
+  article_number: '3685785'
+  date: 2016.05.08
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37206312
+  - person-zeng-fang
+- id: paper-pmid-39368604
+  type: resource
+  name: Integration patterns of functional brain networks can predict the response to abdominal acupuncture in patients with major depressive disorder
+  title_zh: 腹针研究怎样用脑网络预测症状变化
+  summary_zh: 46 名女性参与者分两组，均接受相同的药物背景治疗，另分别接受真实或模拟针刺。研究分析网络内和网络间的联系。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.1016/j.neuroscience.2024.10.002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39368604/
+    Europe PMC: https://europepmc.org/article/MED/39368604
+  doi: 10.1016/j.neuroscience.2024.10.002
+  pmid: '39368604'
+  paper_title: Integration patterns of functional brain networks can predict the response to abdominal acupuncture in patients with major depressive disorder
+  authors:
+  - Lan Ma
+  - Shiyin Chen
+  - Yue Zhang
+  - Xin Qin
+  - Xiao Wu
+  first_author: Lan Ma
+  year: 2024
+  venue: Neuroscience
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '560'
+  pages: 286-296
+  date: 2024.10.03
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - ds-ht7-gv20-network
+  - paper-pmid-40847552
+  - paper-pmid-35585847
+- id: paper-pmid-38651018
+  type: resource
+  name: Neural Biomarkers for Identifying Atopic Dermatitis and Assessing Acupuncture Treatment Response Using Resting-State fMRI
+  title_zh: 皮炎识别与针刺反应分组是两道题
+  summary_zh: 研究纳入 41 名特应性皮炎患者和 40 名健康对照，分析瘙痒相关脑区的影像特征。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.2147/jaa.s454807
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38651018/
+    Europe PMC: https://europepmc.org/article/MED/38651018
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11034564/
+  doi: 10.2147/jaa.s454807
+  pmid: '38651018'
+  paper_title: Neural Biomarkers for Identifying Atopic Dermatitis and Assessing Acupuncture Treatment Response Using Resting-State fMRI
+  authors:
+  - In-Seon Lee
+  - Da-Eun Yoon
+  - Seoyoung Lee
+  - Jae-Hwan Kang
+  - Younbyoung Chae
+  - Hi-Joon Park
+  - Junsuk Kim
+  first_author: In-Seon Lee
+  year: 2024
+  venue: J Asthma Allergy
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '17'
+  pages: 383-389
+  date: 2024.04.18
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-43141237
+  - paper-pmid-31964691
+- id: paper-pmid-34093119
+  type: survey
+  name: 偏头痛针灸研究怎样组合多种脑影像证据
+  title_zh: 偏头痛针灸研究怎样组合多种脑影像证据
+  summary_zh: 这篇综述回顾约十年的偏头痛针灸脑影像工作，梳理不同分析方法观察到的变化。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.3389/fnins.2021.674852
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34093119/
+    Europe PMC: https://europepmc.org/article/MED/34093119
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8172773/
+  doi: 10.3389/fnins.2021.674852
+  pmid: '34093119'
+  paper_title: 'Revealing the Neural Mechanism Underlying the Effects of Acupuncture on Migraine: A Systematic Review'
+  authors:
+  - Lu Liu
+  - Tian Tian
+  - Xiang Li
+  - Yanan Wang
+  - Tao Xu
+  - Xixiu Ni
+  - Xiao Li
+  - Zhenxi He
+  - Shan Gao
+  - Mingsheng Sun
+  - Fanrong Liang
+  - Ling Zhao
+  first_author: Lu Liu
+  year: 2021
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '15'
+  article_number: '674852'
+  date: 2021.05.20
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-31964691
+- id: paper-pmid-41601526
+  type: resource
+  name: 'Localization of brain networks activated by acupuncture at anatomically adjacent acupoints in healthy participants: neuroimaging evidence and implications for migraine and stroke'
+  title_zh: 足三里和阳陵泉对应的脑网络怎样比较
+  summary_zh: 研究把两个位置接近的穴位分别映射到功能连接网络，再与常见脑网络和神经递质分布图比较。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fnins.2025.1740153
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41601526/
+    Europe PMC: https://europepmc.org/article/MED/41601526
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12833230/
+  doi: 10.3389/fnins.2025.1740153
+  pmid: '41601526'
+  paper_title: 'Localization of brain networks activated by acupuncture at anatomically adjacent acupoints in healthy participants: neuroimaging evidence and implications for migraine and stroke'
+  authors:
+  - Zhiyang Zhang
+  - Xu Ouyang
+  - Chaorong Xie
+  - Lichuan Zeng
+  - Qixuan Fu
+  - Qinyi Yan
+  - Tong Wang
+  - Xiao Wang
+  - Ling Zhao
+  first_author: Zhiyang Zhang
+  year: 2025
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  article_number: '1740153'
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - ds-foot-yangming-code
+- id: paper-pmid-35585847
+  type: resource
+  name: 'Brain Mechanism of Acupuncture Treatment of Chronic Pain: An Individual-Level Positron Emission Tomography Study'
+  title_zh: 用代谢影像研究痛经参与者的疼痛变化
+  summary_zh: 研究随机分配 42 人，利用正电子发射断层成像的代谢特征进行多变量预测，观察三个周期。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    DOI: https://doi.org/10.3389/fneur.2022.884770
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35585847/
+    Europe PMC: https://europepmc.org/article/MED/35585847
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9108276/
+  doi: 10.3389/fneur.2022.884770
+  pmid: '35585847'
+  paper_title: 'Brain Mechanism of Acupuncture Treatment of Chronic Pain: An Individual-Level Positron Emission Tomography Study'
+  authors:
+  - Jin Xu
+  - Hongjun Xie
+  - Liying Liu
+  - Zhifu Shen
+  - Lu Yang
+  - Wei Wei
+  - Xiaoli Guo
+  - Fanrong Liang
+  - Siyi Yu
+  - Jie Yang
+  first_author: Jin Xu
+  year: 2022
+  venue: Front Neurol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '13'
+  article_number: '884770'
+  date: 2022.05.02
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-42255938
+  - paper-pmid-39368604
+- id: paper-pmid-42255938
+  type: survey
+  name: 慢性疼痛脑影像研究怎样报告刺激和对照
+  title_zh: 慢性疼痛脑影像研究怎样报告刺激和对照
+  summary_zh: 研究者检索八个数据库至 2025 年 3 月 27 日，整理慢性疼痛针刺研究中的功能磁共振结果。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.3389/fnins.2026.1819418
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42255938/
+    Europe PMC: https://europepmc.org/article/MED/42255938
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13233432/
+  doi: 10.3389/fnins.2026.1819418
+  pmid: '42255938'
+  paper_title: 'Functional brain alterations associated with acupuncture for chronic pain: a scoping review of fMRI studies'
+  authors:
+  - Yuxin Wu
+  - Leyang Song
+  - Yunyang Zhang
+  - Suwei Liu
+  - Haoyang Yu
+  - Feifei Hao
+  - Yuxia Ma
+  - Na Zhang
+  first_author: Yuxin Wu
+  year: 2026
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '20'
+  article_number: '1819418'
+  date: 2026.05.21
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-35585847
+  - paper-pmid-35937886
+- id: paper-pmid-35937886
+  type: survey
+  name: 把十五项疼痛影像研究的坐标放在一起看
+  title_zh: 把十五项疼痛影像研究的坐标放在一起看
+  summary_zh: 研究汇总 15 项肌肉骨骼疼痛影像研究的 183 个激活位置，分析不同研究的坐标是否聚集。
+  tags:
+  - sensors
+  - multimodal
+  - survey
+  links:
+    DOI: https://doi.org/10.3389/fnins.2022.906875
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35937886/
+    Europe PMC: https://europepmc.org/article/MED/35937886
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9354890/
+  doi: 10.3389/fnins.2022.906875
+  pmid: '35937886'
+  paper_title: Coordinate-based (ALE) meta-analysis of acupuncture for musculoskeletal pain
+  authors:
+  - Guodong Ha
+  - Zilei Tian
+  - Jiyao Chen
+  - Shuo Wang
+  - Aga Luo
+  - Yunyu Liu
+  - Juan Tang
+  - Ningyuan Lai
+  - Fang Zeng
+  - Lei Lan
+  first_author: Guodong Ha
+  year: 2022
+  venue: Front Neurosci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '16'
+  article_number: '906875'
+  date: 2022.07.22
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-zeng-fang
+  - paper-pmid-42255938
+- id: pat-cn105160205a
+  type: patent
+  name: 用可编程芯片分析针刺神经电信号
+  original_title: 基于lnc模型的针刺神经电信号fpga编码分析平台
+  venue: CN105160205A
+  year: 2015
+  date: 2015.12.16
+  orgs:
+  - 天津大学
+  inventors:
+  - 于海涛
+  - 石丁天
+  - 魏熙乐
+  - 王江
+  - 邓斌
+  - 张镇
+  - 韩春晓
+  - 曹亦宾
+  - 刘静
+  application_number: CN201510582631.3A
+  priority_date: '2015-09-14'
+  filing_date: '2015-09-14'
+  publication_date: '2015-12-16'
+  patent_family_id: '54801061'
+  summary_zh: 天津大学的专利把针刺神经电信号的编码分析放在可编程芯片平台上。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/CN105160205A/es
+    CN105160205B: https://patents.google.com/patent/CN105160205B/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  family_members:
+  - publication: CN105160205B
+    date: '2018-07-27'
+    application_number: CN201510582631.3A
+    source: https://patents.google.com/patent/CN105160205B/zh
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - person-tju-deng-bin
+  - person-tju-wei-xile
+  - paper-pmid-25206935
+  - pat-cn117497134b
+- id: pat-cn107153760a
+  type: patent
+  name: 把手法动作和局部信号放在同一套记录里
+  original_title: 针刺手法与穴位效应的量化分析系统
+  venue: CN107153760A
+  year: 2017
+  date: 2017.09.12
+  orgs:
+  - 天津大学
+  inventors:
+  - 邓斌
+  - 马明宇
+  - 王江
+  - 杨双鸣
+  - 张镇
+  - 魏熙乐
+  - 于海涛
+  - 李会艳
+  application_number: CN201710306897.4A
+  priority_date: '2017-05-04'
+  filing_date: '2017-05-04'
+  publication_date: '2017-09-12'
+  patent_family_id: '59793529'
+  summary_zh: 系统把手法记录与温度、血流和肌电等局部测量联系起来，并描述动作反馈装置。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/CN107153760A/zh
+    CN107153760B: https://patents.google.com/patent/CN107153760B/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  family_members:
+  - publication: CN107153760B
+    date: '2019-06-04'
+    application_number: CN201710306897.4A
+    source: https://patents.google.com/patent/CN107153760B/zh
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - person-tju-deng-bin
+  - person-tju-wei-xile
+  - paper-tian-force-imu
+- id: pat-cn116807873a
+  type: patent
+  name: 在电针装置中记录手法模拟的设计
+  original_title: 一种仿针刺手法的电针设备
+  venue: CN116807873A
+  year: 2023
+  date: 2023.09.29
+  orgs:
+  - 温州医科大学附属第二医院（育英儿童医院）
+  inventors:
+  - 陈海军
+  - 姜方琦
+  - 黄婷婷
+  - 辛松建
+  application_number: CN202310215289.8A
+  priority_date: '2023-03-01'
+  filing_date: '2023-03-01'
+  publication_date: '2023-09-29'
+  patent_family_id: '88111585'
+  summary_zh: 申请文本讨论把手法中的旋转动作与电刺激结合起来，便于分开描述两种输入。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/CN116807873A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-42773471
+- id: pat-cn103784143a
+  type: patent
+  name: 磁共振环境中的针刺实验怎样同步记录
+  original_title: 一种基于磁共振成像的针刺实验系统
+  venue: CN103784143A
+  year: 2014
+  date: 2014.05.14
+  orgs:
+  - 江苏省中医院
+  inventors:
+  - 陈功
+  - 于洁
+  - 刘兰英
+  - 王和生
+  - 殷长俊
+  - 朱敬荣
+  - 李建兵
+  - 沈宫建
+  - 王婷
+  - 方涛
+  application_number: CN201410054254.1A
+  priority_date: '2014-02-17'
+  filing_date: '2014-02-17'
+  publication_date: '2014-05-14'
+  patent_family_id: '50660508'
+  summary_zh: 申请文件把影像采集、刺激输出、声像监护和数据分析纳入一套实验系统。
+  tags:
+  - patent
+  - east-asian-tm
+  - vision
+  links:
+    专利: https://patents.google.com/patent/CN103784143A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-37804240
+- id: pat-kr20140102879a
+  type: patent
+  name: 韩国科学技术院的生理信号反馈电针系统
+  original_title: 전기 침술 시스템
+  venue: KR20140102879A
+  year: 2014
+  date: 2014.08.25
+  orgs:
+  - 韩国科学技术院
+  inventors:
+  - 유회준
+  - 송기석
+  - 임재원
+  application_number: KR1020130016312A
+  priority_date: '2013-02-15'
+  filing_date: '2013-02-15'
+  publication_date: '2014-08-25'
+  patent_family_id: '51747452'
+  summary_zh: 韩国公开文本描述由传感电极读取生理信号，再经控制芯片生成反馈的设计。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/KR20140102879A/ko
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - pat-cn120617053a
+- id: pat-cn114067625a
+  type: patent
+  name: 用压力信号和相机记录背部取穴练习
+  original_title: 一种背部针刺技能实训仿真系统
+  venue: CN114067625A
+  year: 2022
+  date: 2022.02.18
+  orgs:
+  - Beijing Tianwei Traditional Chinese Medicine Development Promotion Center
+  inventors:
+  - 王樯
+  - 靳松
+  - 姚斌彬
+  - 王巍强
+  application_number: CN202010764227.9A
+  priority_date: '2020-08-02'
+  filing_date: '2020-08-02'
+  publication_date: '2022-02-18'
+  patent_family_id: '80231395'
+  summary_zh: 训练模型配有压力传感器和相机，帮助记录练习者选取的位置和动作。
+  tags:
+  - patent
+  - east-asian-tm
+  - vision
+  links:
+    专利: https://patents.google.com/patent/CN114067625A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-40933308
+- id: pat-cn111524433a
+  type: patent
+  name: 把实体针灸模型与虚拟模型对齐
+  original_title: 一种针灸训练系统和方法
+  venue: CN111524433A
+  year: 2020
+  date: 2020.08.11
+  orgs:
+  - Shenzhen Huaquejing Medical Technology Co Ltd
+  inventors:
+  - 吴剑煌
+  - 王浩宇
+  application_number: CN202010479298.4A
+  priority_date: '2020-05-29'
+  filing_date: '2020-05-29'
+  publication_date: '2020-08-11'
+  patent_family_id: '71910934'
+  summary_zh: 系统读取实体模型上的传感器，并将三维虚拟模型和实物对齐，用于混合现实训练。
+  tags:
+  - patent
+  - east-asian-tm
+  - vision
+  links:
+    专利: https://patents.google.com/patent/CN111524433A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-19994696
+  - pat-cn111540263a
+- id: pat-cn120617053a
+  type: patent
+  name: 用脑电特征和反馈更新评分的专利方案
+  original_title: 基于脑机接口技术的人体针灸方案智能筛选方法及系统
+  venue: CN120617053A
+  year: 2025
+  date: 2025.09.12
+  orgs:
+  - Shandong Haitian Intelligent Engineering Co Ltd
+  inventors:
+  - 张海燕
+  - 赵绍晴
+  - 郭新峰
+  - 张虎
+  - 张海峰
+  application_number: CN202510962969.5A
+  priority_date: '2025-07-14'
+  filing_date: '2025-07-14'
+  publication_date: '2025-09-12'
+  patent_family_id: '96962338'
+  summary_zh: 申请书描述从脑电中提取特征、生成候选评分并随反馈调整的计算流程。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/CN120617053A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - pat-kr20140102879a
+  - paper-pmid-43141237
+- id: pat-cn117497134b
+  type: patent
+  name: 把多条生理通路的预测合并起来
+  original_title: A Method for Constructing a Neural Network Stacked Acupuncture Prediction Model
+  venue: CN117497134B
+  year: 2026
+  date: 2026.06.12
+  orgs:
+  - 天津大学
+  inventors:
+  - 王江
+  - 巩博
+  - 胡方舟
+  - 刘维桐
+  - 于海涛
+  - 邓斌
+  application_number: CN202311532785.2A
+  priority_date: '2023-11-16'
+  filing_date: '2023-11-16'
+  publication_date: '2026-06-12'
+  patent_family_id: '89684684'
+  summary_zh: 申请团队为神经、内分泌和免疫通路分别设计网络，再将预测结果组合。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/CN117497134B/en
+    CN117497134A: https://patents.google.com/patent/CN117497134A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  family_members:
+  - publication: CN117497134A
+    date: '2024-02-02'
+    application_number: CN202311532785.2A
+    source: https://patents.google.com/patent/CN117497134A/zh
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-tju-yu-haitao
+  - person-tju-wang-jiang
+  - person-tju-deng-bin
+  - pat-cn105160205a
+- id: pat-cn111540263a
+  type: patent
+  name: 虚拟针灸训练怎样记录人体姿态和操作位置
+  original_title: 基于虚拟现实技术的针灸训练方法、装置、设备、存储介质及系统
+  venue: CN111540263A
+  year: 2020
+  date: 2020.08.14
+  orgs:
+  - Shenzhen Huaquejing Medical Technology Co Ltd
+  - 福建中医药大学
+  inventors:
+  - 陈立典
+  - 陶静
+  - 吴剑煌
+  - 吴劲松
+  - 黄佳
+  - 王浩宇
+  application_number: CN202010477430.8A
+  priority_date: '2020-05-29'
+  filing_date: '2020-05-29'
+  publication_date: '2020-08-14'
+  patent_family_id: '71978095'
+  summary_zh: 系统允许改变虚拟人体姿态，并按照控制器数据展示操作位置和方向。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/CN111540263A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - pat-cn111524433a
+- id: person-tju-yu-haitao
+  type: person
+  name: 于海涛
+  orgs:
+  - 天津大学
+  section: 高校
+  year: 2026
+  year_basis: 校方履历或教学项目的核对年
+  summary_zh: 校方列出的主持项目研究针刺脑活动的动态建模及手法量化，也涉及足三里相关神经信号的编码。
+  tags:
+  - researcher
+  - university
+  links:
+    学院履历: https://seea.tju.edu.cn/info/1013/1594.htm
+    英文主页: https://faculty.tju.edu.cn/YuHaitao/en/index.htm
+  license_note: Public academic profile. Check the year-specific admissions notice for availability.
+  supervision_level: doctoral
+  supervision_source: https://seea.tju.edu.cn/info/1013/1594.htm
+  supervision_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-43205761
+  - paper-pmid-40844954
+  - paper-pmid-41647148
+  - paper-pmid-39499594
+  - paper-pmid-29752232
+  - paper-pmid-25206935
+  - paper-pmid-35271443
+  - paper-pmid-35290193
+  - paper-pmid-31502983
+  - paper-pmid-40031188
+  - pat-cn105160205a
+  - pat-cn107153760a
+  - pat-cn117497134b
+- id: person-tju-wang-jiang
+  type: person
+  name: 王江
+  orgs:
+  - 天津大学
+  section: 高校
+  year: 2026
+  year_basis: 校方履历或教学项目的核对年
+  summary_zh: 主要研究神经系统建模。学院记录的项目包括神经元内在特性与针刺信号编码，以及神经元特性预测。
+  tags:
+  - researcher
+  - university
+  links:
+    学院档案: https://seie.tju.edu.cn/info/1032/25102.htm
+    项目与成果: https://seea.tju.edu.cn/info/1384/4889.htm
+  license_note: Public academic profile. Check the year-specific admissions notice for availability.
+  supervision_level: doctoral
+  supervision_source: https://seie.tju.edu.cn/info/1032/25102.htm
+  supervision_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-43205761
+  - paper-pmid-40844954
+  - paper-pmid-41647148
+  - paper-pmid-39499594
+  - paper-pmid-29752232
+  - paper-pmid-25206935
+  - paper-pmid-35271443
+  - paper-pmid-35290193
+  - paper-pmid-31502983
+  - paper-pmid-40031188
+  - paper-pmid-38949930
+  - pat-cn105160205a
+  - pat-cn107153760a
+  - pat-cn117497134b
+- id: person-tju-deng-bin
+  type: person
+  name: 邓斌
+  orgs:
+  - 天津大学
+  section: 高校
+  year: 2026
+  year_basis: 校方履历或教学项目的核对年
+  summary_zh: 研究控制科学和神经信息处理。校方项目记录包括针刺手法和多个时间尺度下的神经信号编码。
+  tags:
+  - researcher
+  - university
+  links:
+    学院档案: https://seea.tju.edu.cn/info/1384/4881.htm
+    教师主页: https://faculty.tju.edu.cn/096013/zh_CN/index.htm
+  license_note: Public academic profile. Check the year-specific admissions notice for availability.
+  supervision_level: doctoral
+  supervision_source: https://seea.tju.edu.cn/info/1384/4881.htm
+  supervision_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-29752232
+  - paper-pmid-25206935
+  - paper-pmid-35271443
+  - paper-pmid-35290193
+  - paper-pmid-21942182
+  - pat-cn105160205a
+  - pat-cn107153760a
+  - pat-cn117497134b
+- id: person-tju-wei-xile
+  type: person
+  name: 魏熙乐
+  orgs:
+  - 天津大学
+  section: 高校
+  year: 2026
+  year_basis: 校方履历或教学项目的核对年
+  summary_zh: 研究检测技术与神经信号。校方资料列有研究放电历史与针刺编码关系的项目及手法相关论文。
+  tags:
+  - researcher
+  - university
+  links:
+    学院项目与成果: https://seea.tju.edu.cn/info/1013/1514.htm
+  license_note: Public academic profile. Check the year-specific admissions notice for availability.
+  supervision_level: doctoral
+  supervision_source: https://seea.tju.edu.cn/info/1013/1514.htm
+  supervision_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-25206935
+  - paper-pmid-21942182
+  - pat-cn105160205a
+  - pat-cn107153760a
+- id: person-tju-si-xiaopeng
+  type: person
+  name: 司霄鹏
+  orgs:
+  - 天津大学
+  section: 高校
+  year: 2026
+  year_basis: 校方履历或教学项目的核对年
+  summary_zh: 研究脑信号与智能识别，参与神经工程教学。校方列出用近红外记录研究针感的成果，论文还包括脑电微状态分析。
+  tags:
+  - researcher
+  - university
+  links:
+    学院履历与毕业去向: https://mstu.tju.edu.cn/info/1221/3371.htm
+    英文主页: https://faculty.tju.edu.cn/186052/en/index.htm
+  license_note: Public academic profile. Check the year-specific admissions notice for availability.
+  supervision_level: doctoral
+  supervision_source: https://mstu.tju.edu.cn/info/1221/3371.htm
+  supervision_checked_at: '2026-12-28'
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-34720853
+  - paper-pmid-34483822
+- id: person-tju-ming-dong
+  type: person
+  name: 明东
+  orgs:
+  - 天津大学
+  section: 高校
+  year: 2026
+  year_basis: 校方履历或教学项目的核对年
+  summary_zh: 校方列出脑机交互与人机共融海河实验室、智能医学工程研究中心等平台负责人经历。署名工作包括得气期间的脑电和血氧变化。
+  tags:
+  - researcher
+  - university
+  links:
+    医学院履历: https://mstu.tju.edu.cn/info/1193/1324.htm
+  license_note: Public academic profile. Check the year-specific admissions notice for availability.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-34720853
+  - paper-pmid-34483822
+- id: ds-foot-yangming-code
+  name: 相邻足阳明穴位组合的分析代码与汇总资料
+  year: 2026
+  type: dataset
+  summary_zh: ScienceDB 登记了比较相邻足阳明穴位组合的分析代码和去标识汇总数据。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    登记页: https://www.scidb.cn/detail?dataSetId=64aeb8e6b4cc4dc290acf54573c3cf46
+    DOI: https://doi.org/10.57760/sciencedb.01c00
+    DataCite: https://api.datacite.org/dois/10.57760/sciencedb.01c00
+  license_note: CC BY 4.0 on DataCite. Check dependencies separately.
+  access: public-listing
+  access_checked_at: '2026-12-28'
+  version: V1
+  venue: ScienceDB
+  doi: 10.57760/sciencedb.01c00
+  deposit_creators:
+  - Huibin Tan
+  deposit_title: 'Analysis code and summary data: Shared and Differential Brain Responses to Adjacent Foot Yangming Acupoint Combinations'
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-41601526
+- id: ds-ht7-gv20-network
+  name: 针刺与模拟对照研究的临床和脑网络工作簿
+  year: 2026
+  type: dataset
+  summary_zh: 研究将 80 名首次发病的抑郁症患者分成两组，各 40 人，另招募 40 名健康对照。目录列出一份 Excel 工作簿。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    登记页: https://figshare.com/articles/dataset/_b_From_Regulating_Spirit_to_Brain_Networks_Clinical_and_Resting-State_Connectivity_Changes_Following_Baihui_Shenmen_Acupuncture_in_Depression_b_/35117683/1
+    DOI: https://doi.org/10.6084/m9.figshare.35117683.v1
+    DataCite: https://api.datacite.org/dois/10.6084/m9.figshare.35117683.v1
+    文件目录: https://api.figshare.com/v2/articles/35117683
+  license_note: DataCite says CC BY 4.0. The Figshare API licence field was empty. Confirm rights before reuse.
+  access: public-listing
+  access_checked_at: '2026-12-28'
+  version: '1'
+  venue: Figshare
+  doi: 10.6084/m9.figshare.35117683.v1
+  deposit_creators:
+  - Xiufang Zhou
+  - Yang Yu
+  - Yichong Feng
+  deposit_title: 'From “Regulating Spirit” to Brain Networks: Clinical and Resting-State Connectivity Changes Following Baihui–Shenmen Acupuncture in Depression'
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-39368604
+- id: ds-migraine-mri-supplement
+  name: 无先兆偏头痛脑影像研究的补充文档
+  year: 2020
+  type: dataset
+  summary_zh: Dryad 登记指向一篇机器学习研究。当前版本只有一份 Word 补充文档，文件大小为 493,920 字节。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    登记页: https://datadryad.org/dataset/doi:10.5061/dryad.2f82381
+    DOI: https://doi.org/10.5061/dryad.2f82381
+    DataCite: https://api.datacite.org/dois/10.5061/dryad.2f82381
+    文件目录: https://datadryad.org/api/v2/versions/32231/files
+  license_note: CC0 1.0 in the record. Check privacy and research ethics conditions separately.
+  access: public-listing
+  access_checked_at: '2026-12-28'
+  version: '1'
+  venue: Dryad
+  doi: 10.5061/dryad.2f82381
+  deposit_creators:
+  - Tu, Yiheng
+  - Zeng, Fang
+  - Lan, Lei
+  - Li, Zhengjie
+  - Maleki, Nasim
+  - Liu, Bo
+  - Chen, Jun
+  - Wang, Chenchen
+  - Park, Joel
+  - Lang, Courtney
+  - Gao, Yujie
+  - Liu, Mailan
+  - Fu, Zening
+  - Zhang, Zhiguo
+  - Liang, Fanrong
+  - Kong, Jian
+  deposit_title: 'Data from: An fMRI-based neural marker for migraine without aura'
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  paper_doi: 10.1212/wnl.0000000000008962
+  related_ids:
+  - paper-pmid-31964691
+- id: ds-dryad-ad-acupuncture
+  name: 阿尔茨海默病脑影像研究的两份压缩包
+  year: 2019
+  type: dataset
+  summary_zh: Dryad 第 1 版按针刺前和针刺后分别列出两份 RAR 文件，合计 1,726,476,479 字节。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    登记页: https://datadryad.org/dataset/doi:10.5061/dryad.6r74j69
+    DOI: https://doi.org/10.5061/dryad.6r74j69
+    DataCite: https://api.datacite.org/dois/10.5061/dryad.6r74j69
+    文件目录: https://datadryad.org/api/v2/versions/19079/files
+  license_note: CC0 1.0 in the record. Check privacy and research ethics conditions separately.
+  access: public-listing
+  access_checked_at: '2026-12-28'
+  version: '1'
+  venue: Dryad
+  doi: 10.5061/dryad.6r74j69
+  deposit_creators:
+  - Zheng, Weimin
+  - Su, Zhuangzhi
+  - Liu, Xingyun
+  - Zhang, Hao
+  - Han, Ying
+  - Song, Haiqing
+  - Lu, Jie
+  - Li, Kuncheng
+  - Wang, Zhiqun
+  deposit_title: 'Data from: Modulation of functional activity and connectivity by acupuncture in patients with Alzheimer disease as measured by resting-state fMRI'
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  paper_doi: 10.1371/journal.pone.0196933
+  related_ids:
+  - paper-pmid-29763448
+- id: ds-eeg-acupuncture-dyads
+  name: 一名针灸师与六十名模拟患者的同步脑电资料
+  year: 2026
+  type: dataset
+  summary_zh: 研究记录一名针灸师和 60 名健康参与者的同步脑电。60 对互动记录分成真实和模拟刺激两组。
+  tags:
+  - sensors
+  - multimodal
+  links:
+    登记页: https://figshare.com/articles/dataset/Inter-brain_similarity_and_connectivity_based_on_EEG_hyperscanning_during_patient_acupuncturist_interactions/33286716/1
+    DOI: https://doi.org/10.6084/m9.figshare.33286716.v1
+    DataCite: https://api.datacite.org/dois/10.6084/m9.figshare.33286716.v1
+    文件目录: https://api.figshare.com/v2/articles/33286716
+  license_note: DataCite says CC BY 4.0. The Figshare API licence field was empty. Confirm rights before reuse.
+  access: public-listing
+  access_checked_at: '2026-12-28'
+  version: '1'
+  venue: Figshare
+  doi: 10.6084/m9.figshare.33286716.v1
+  deposit_creators:
+  - Shuyong Jia
+  - Qi Liu
+  - Qizhen Wang
+  - Liyun He
+  - Yi Guo
+  - Guangjun Wang
+  deposit_title: Inter-brain similarity and connectivity based on EEG hyperscanning during patient‒acupuncturist interactions
+  section: 公开资料整理
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-36255178
+- id: tool-shutcm-ama
+  name: Acupuncture Manipulation Analysis (AMA)
+  year: 2026
+  type: resource
+  summary_zh: 软件说明列出六处手指关节的三维跟踪数据。它先标出波峰和波谷供人工检查，再计算平均速度、幅度和周期。
+  tags:
+  - sensors
+  - tool
+  - education
+  links:
+    项目: https://github.com/SHUTCM-tcme/AMA
+    固定版本: https://github.com/SHUTCM-tcme/AMA/tree/b061d411c8181d8440445b6502904e5b6b6d99cf
+    说明: https://github.com/SHUTCM-tcme/AMA/blob/b061d411c8181d8440445b6502904e5b6b6d99cf/README.md
+  license_note: The README identifies a copyright holder. No explicit open source licence was confirmed. Ask before reuse.
+  access: public-listing
+  access_checked_at: '2026-12-28'
+  version: '1.1'
+  source_revision: b061d411c8181d8440445b6502904e5b6b6d99cf
+  orgs:
+  - 上海中医药大学
+  venue: GitHub
+  year_basis: 目录核对年
+  title_zh: 上海中医药大学针刺动作分析工具 AMA
+  document_type: Software
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-tang-wenchao
+  - paper-pmid-42491821
+  - ds-acupuncture-skill-video-tables
+  - ds-acupuncture-motion-cfa

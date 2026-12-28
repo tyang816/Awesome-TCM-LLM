@@ -195,7 +195,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（632）
+## 数据版本与访问（637）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -280,9 +280,11 @@
 | 2026 | CWF 症状、疾病和中药编码验证子集 · 1 · 仅样本或子集 | [记录](<https://data.mendeley.com/datasets/d2j42jc3js/1>) · [出处](<https://doi.org/10.17632/d2j42jc3js.1>) |
 | 2026 | 体表穴位图像与检测框样例 · b6c8da7b · 核对发布页 | [记录](<https://github.com/dchchang/Acupoint>) |
 | 2026 | DMT 糖尿病分组舌照与使用协议 · 访问受限 | [记录](<https://github.com/yjy-97/DMT/blob/main/README.md>) · [出处](<https://doi.org/10.1109/jbhi.2025.3609982>) |
+| 2026 | 一名针灸师与六十名模拟患者的同步脑电资料 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.33286716.v1>) |
 | 2026 | 中药功效术语切分与概念匹配评估 · 1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/25221188>) · [出处](<https://doi.org/10.5281/zenodo.25221188>) |
 | 2026 | EthnoMedOne · 10.5281/zenodo.23553718 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23553718>) |
 | 2026 | EviTCM 可追溯证据的中医药知识图谱 · 1.0.0 · 暂未开放 | [记录](<https://doi.org/10.5281/zenodo.25009493>) |
+| 2026 | 相邻足阳明穴位组合的分析代码与汇总资料 · V1 · 核对发布页 | [记录](<https://doi.org/10.57760/sciencedb.01c00>) |
 | 2026 | 174 首经典方剂的 1,249 条组成记录 · v1.0 · 文件可见 | [记录](<https://zenodo.org/doi/10.5281/zenodo.18222225>) · [出处](<https://doi.org/10.5281/zenodo.18222225>) |
 | 2026 | FreqYOLO 舌苔目标检测代码与图像资料 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.35236300>) |
 | 2026 | FTongue-4 巴基斯坦手机舌照 · 1.0 · 访问受限 | [记录](<https://doi.org/10.5281/zenodo.25425230>) |
@@ -308,6 +310,7 @@
 | 2026 | 南印度药用植物图像 SIMPD 整理版 · 3c00924fa2 · 核对发布页 | [记录](<https://huggingface.co/datasets/InriaXagriscienceFM/simpdv1_south_indian_medicinal_plant_dat_classification>) |
 | 2026 | MHGNN 的 HIT 和 TCMIO 两份药症关联数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21804201>) |
 | 2026 | HSQ-TD（健身气功指令微调数据集） · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.35843>) |
+| 2026 | 针刺与模拟对照研究的临床和脑网络工作簿 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.35117683.v1>) |
 | 2026 | 重症监护研究的检索式、日志和方案变更 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.34994536.v1>) |
 | 2026 | 按物种和药用部位查五种传统医学中的药材 · 核对发布页 | [记录](<https://idmm.net/>) · [出处](<https://doi.org/10.1016/j.jep.2026.121533>) |
 | 2026 | JNUHERB 证候检索与药材鉴别的代码和数据 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25408768>) |
@@ -767,6 +770,7 @@
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
 | 2020 | 韩医儿科德尔菲调查表与问卷草稿 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.c.4819377.v1>) · [出处](<https://doi.org/10.1186/s12906-019-2796-x>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |
+| 2020 | 无先兆偏头痛脑影像研究的补充文档 · 1 · 核对发布页 | [记录](<https://doi.org/10.5061/dryad.2f82381>) |
 | 2020 | SMGCN 的 Set2Set 处方基准入口 · 核对发布页 | [记录](<https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set>) |
 | 2020 | Sowa Rigpa Materia Medica Dataset · 文件可见 | [记录](<https://doi.org/10.1016/j.dib.2020.106498>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/>) |
 | 2020 | TCMIO 中医药免疫肿瘤学数据库 · 公开入口 | [记录](<http://tcmio.xielab.net/>) · [出处](<https://doi.org/10.3389/fphar.2020.00439>) |
@@ -774,6 +778,7 @@
 | 2020 | kiang/tcml · 文件可见 | [记录](<https://github.com/kiang/tcml>) |
 | 2019 | CMeKG 中文医学知识图谱 · 说明与示例 | [记录](<https://github.com/king-yyf/CMeKG_tools>) |
 | 2019 | 舌象、声音与脉象联合体质辨识配套数据 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) · [出处](<https://doi.org/10.1016/j.eujim.2019.04.001>) |
+| 2019 | 阿尔茨海默病脑影像研究的两份压缩包 · 1 · 核对发布页 | [记录](<https://doi.org/10.5061/dryad.6r74j69>) |
 | 2019 | 上海老年住院患者舌像标注资料 · 8.0 · 核对发布页 | [记录](<https://doi.org/10.7910/dvn/cojzmq>) · [出处](<https://doi.org/10.1016/j.dib.2020.106153>) |
 | 2019 | ICD-11 传统医学病情补充章 · 核对发布页 | [记录](<https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine>) |
 | 2019 | 上海老年住院患者舌照的 IEEE 数据集登记 · 核对发布页 | [记录](<https://ieee-dataport.org/open-access/labeled-dataset-tongue-images>) |

@@ -1564,6 +1564,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('评估 AI 模拟问诊', 'Evaluate AI patient interviews')} | "
                      f"[{t('模拟患者', 'Virtual patient')}]({pilot}) · [{t('评分与反馈', 'Scoring')}]({rubric}) | "
                      f"[{t('考试与评分表','Exams and scoring')}]({guide}) · [{t('模拟训练与反馈','Simulation and feedback')}](data/research/2026-12-28-simulation.md{'' if zh else '#english'}) |")
+    if {"paper-pmid-35930958", "paper-pmid-31502983", "ds-eeg-acupuncture-dyads"} <= index.keys():
+        guide = "data/research/2026-12-28-acupuncture-brain.md" + ("" if zh else "#english")
+        lines.append(f"| {t('比较针刺动作与脑信号', 'Compare needling and brain signals')} | "
+                     f"[{t('指套传感器', 'Tactile sensing')}]({index['paper-pmid-35930958']['links']['DOI']}) · "
+                     f"[{t('脑电分类', 'EEG decoding')}]({index['paper-pmid-31502983']['links']['DOI']}) | "
+                     f"[{t('双人脑电', 'Paired EEG')}]({index['ds-eeg-acupuncture-dyads']['links']['DOI']}) · "
+                     f"[{t('脑影像与对照组', 'Imaging and controls')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "
