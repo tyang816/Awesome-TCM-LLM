@@ -1197,7 +1197,8 @@
       "verified_at": "2026-12-28",
       "related_ids": [
         "gpt-ernie-tcm-culture",
-        "paper-pmid-38573944"
+        "paper-pmid-38573944",
+        "ds-tcm-text-exams"
       ]
     },
     {
@@ -1268,7 +1269,8 @@
         "paper-pmid-40082443",
         "sdt-thinking-llm",
         "person-han-dongran",
-        "supporting-chinese"
+        "supporting-chinese",
+        "gpt-ernie-tcm-culture"
       ]
     },
     {
@@ -1944,7 +1946,9 @@
       "status": "published",
       "verified_at": "2026-12-28",
       "related_ids": [
-        "tcm-ds"
+        "tcm-ds",
+        "paper-pmid-42649519",
+        "paper-zenodo-24750598"
       ]
     },
     {
@@ -2570,7 +2574,10 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-42335642"
+      ]
     },
     {
       "id": "tcm-stroke-bench",
@@ -7563,7 +7570,8 @@
         "ds-tcmbench",
         "ds-tcm-clinical-reason",
         "ds-tcm-3c",
-        "tool-mtcmb-workflow"
+        "tool-mtcmb-workflow",
+        "bench-cmed-eval-2026"
       ],
       "access_checked_at": "2026-12-28",
       "checked_repositories": [
@@ -7593,7 +7601,8 @@
         "正式发表": "https://doi.org/10.1038/s43856-026-01631-5",
         "获取说明": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392112/",
         "评测": "https://medbench.opencompass.org.cn/track",
-        "团队说明": "https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm"
+        "团队说明": "https://www.shutcm.edu.cn/2026/0519/c6665a173384/page.htm",
+        "论文登记": "https://api.crossref.org/works/10.1038/s43856-026-01631-5"
       },
       "type": "dataset",
       "year": 2026,
@@ -7601,7 +7610,7 @@
       "status": "published",
       "verified_at": "2026-12-28",
       "access": "restricted",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-28",
       "year_basis": "正式发表年份，预印本发布于 2025 年",
       "first_published_year": 2025,
       "license_note": "The paper directs data requests to MedBench or the corresponding author. Processing and scoring scripts are available on reasonable request. No blanket redistribution licence confirmed.",
@@ -7610,7 +7619,8 @@
         "person-tang-wenchao",
         "ds-tcm-5c",
         "ds-mtcmb",
-        "tool-mtcmb-workflow"
+        "tool-mtcmb-workflow",
+        "ds-tcm-eval"
       ]
     },
     {
@@ -7625,7 +7635,8 @@
       "links": {
         "论文": "https://arxiv.org/abs/2511.13169",
         "获取说明": "https://arxiv.org/html/2511.13169v1",
-        "评测": "https://medbench.opencompass.org.cn/home"
+        "评测": "https://medbench.opencompass.org.cn/home",
+        "预印本登记": "https://doi.org/10.48550/arxiv.2511.13169"
       },
       "type": "dataset",
       "year": 2025,
@@ -7635,11 +7646,12 @@
       "related_ids": [
         "tcm-5ceval",
         "ds-tcm-3c",
-        "tool-best4sdt-workflow"
+        "tool-best4sdt-workflow",
+        "ds-tcm-text-exams"
       ],
       "access": "restricted",
       "license_note": "The preprint directs access requests to MedBench or a corresponding author. No licence for bulk reuse of the question bank was verified.",
-      "access_checked_at": "2026-12-26",
+      "access_checked_at": "2026-12-28",
       "question_counts": {
         "TCM-Exam": 270,
         "TCM-LitQA": 628,
@@ -7714,19 +7726,21 @@
         "论文": "https://arxiv.org/abs/2511.07148",
         "平台": "https://tcmeval.bamaidical.com",
         "arXiv v2": "https://arxiv.org/html/2511.07148v2",
-        "TCM-PQ-Exam": "https://tcmeval.bamaidical.com/leaderboard"
+        "TCM-PQ-Exam": "https://tcmeval.bamaidical.com/leaderboard",
+        "预印本登记": "https://doi.org/10.48550/arxiv.2511.07148"
       },
       "align_note": "arxiv 链接标论文非数据集",
       "type": "dataset",
       "year": 2025,
       "venue": "arXiv",
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access": "public-portal",
       "license_note": "The publisher portal and paper are linked. The terms for redistribution of the underlying examination questions were not verified.",
-      "access_checked_at": "2026-12-27",
+      "access_checked_at": "2026-12-28",
       "related_ids": [
-        "zmt-m1"
+        "zmt-m1",
+        "ds-tcm-3c"
       ]
     },
     {
@@ -8041,7 +8055,9 @@
         "paper-pmid-40082443",
         "ds-tcmeval-pa",
         "ds-tcm-clinical-reason",
-        "preprint-mac-tcm-zbn"
+        "preprint-mac-tcm-zbn",
+        "ds-tcm-diagcommit",
+        "ds-tcm-robustsdt"
       ],
       "release_history": [
         {
@@ -8238,7 +8254,9 @@
         "ds-tcmeval-cpe",
         "ds-tcm-vision",
         "ds-cmexam",
-        "tool-tcmbench-workflow"
+        "tool-tcmbench-workflow",
+        "ds-tcm-5c",
+        "tcm-license-3llm"
       ],
       "access_checked_at": "2026-12-28",
       "reported_questions": 1088,
@@ -8389,7 +8407,8 @@
       "access": "public-files",
       "related_ids": [
         "baize-tcm",
-        "hf-baize"
+        "hf-baize",
+        "ds-meddialog"
       ],
       "verified_mirrors": [
         {
@@ -10180,7 +10199,9 @@
       "listed_files": 137,
       "related_ids": [
         "hf-tcm-rm-qwen3-8b",
-        "tool-robustsdt-workflow"
+        "tool-robustsdt-workflow",
+        "paper-zenodo-24750655",
+        "ds-tcmeval-sdt"
       ],
       "code_revision": "ddc6f2217d285824f3bc3bdb28c36ce871fd57b9",
       "code_checked_at": "2026-12-28",
@@ -11415,7 +11436,8 @@
         "项目说明": "https://github.com/sidney1994/Medical-Dialogue-System",
         "论文": "https://arxiv.org/abs/2004.03329",
         "旧仓库（本次无法访问）": "https://github.com/UCSD-AI4H/Medical-Dialogue-System",
-        "提交目录": "https://github.com/sidney1994/Medical-Dialogue-System/tree/2f64c82e5e4ae42bccd6d6dc68ea7dfe2e313296"
+        "提交目录": "https://github.com/sidney1994/Medical-Dialogue-System/tree/2f64c82e5e4ae42bccd6d6dc68ea7dfe2e313296",
+        "正式版 DOI": "https://doi.org/10.18653/v1/2020.emnlp-main.743"
       },
       "align_note": "2026-10-21 复核 GitHub 仓库返回 404，论文页仍在",
       "status": "published",
@@ -11434,7 +11456,8 @@
       ],
       "repository_revision": "2f64c82e5e4ae42bccd6d6dc68ea7dfe2e313296",
       "related_ids": [
-        "ds-medchatzh"
+        "ds-medchatzh",
+        "ds-baize-corpus"
       ]
     },
     {
@@ -12365,7 +12388,8 @@
       "verified_at": "2026-12-28",
       "related_ids": [
         "paper-pmid-38573944",
-        "tcm-license-3llm"
+        "tcm-license-3llm",
+        "tcm-exam-llm-eval"
       ]
     },
     {
@@ -17487,7 +17511,10 @@
         "DOI": "https://doi.org/10.1109/jbhi.2025.3563289"
       },
       "status": "published",
-      "verified_at": "2026-10-21"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-35637377"
+      ]
     },
     {
       "id": "tcm-cot-rag",
@@ -18355,7 +18382,8 @@
         "ds-tcm-diagcommit",
         "ds-mtcmb",
         "ds-tcmeval-sdt",
-        "tool-clinicalreason-workflow"
+        "tool-clinicalreason-workflow",
+        "paper-zenodo-24750652"
       ],
       "access": "public-files",
       "license_note": "The dataset README declares CC BY-NC 4.0 for non-commercial research. Reference labels remain private. Verify consent and source rights separately.",
@@ -19948,7 +19976,8 @@
         }
       ],
       "related_ids": [
-        "ds-jtb-tw-tcm-exam"
+        "ds-jtb-tw-tcm-exam",
+        "gpt4-tw-tcm-exam"
       ]
     },
     {
@@ -19997,7 +20026,9 @@
         }
       ],
       "related_ids": [
-        "ds-tw-moe-tcm-mcq"
+        "ds-tw-moe-tcm-mcq",
+        "ds-tw-tcm-cot",
+        "gpt4-tw-tcm-exam"
       ]
     },
     {
@@ -20169,7 +20200,10 @@
       ],
       "access": "check-provider",
       "license_note": "The public metadata request returned HTTP 401. Current licensing and file availability could not be verified.",
-      "access_checked_at": "2026-12-28"
+      "access_checked_at": "2026-12-28",
+      "related_ids": [
+        "ds-jtb-tw-tcm-exam"
+      ]
     },
     {
       "id": "ds-tcm-humanities-mcq",
@@ -20336,7 +20370,8 @@
         "who-tcm-terms-2022",
         "paper-vacmi-llm",
         "paper-tcm-textbook-mqm",
-        "paper-tcm-insert-ner"
+        "paper-tcm-insert-ner",
+        "ds-tcm-term-enzh"
       ]
     },
     {
@@ -23414,7 +23449,10 @@
         "DOI": "https://doi.org/10.1145/3760269.3760325"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-35637377"
+      ]
     },
     {
       "id": "surv-tcm-safety-outlook",
@@ -24184,7 +24222,7 @@
       "source_revision": "10.57760/sciencedb.j00001.00213",
       "access": "check-provider",
       "license_note": "ScienceDB registration lists CC BY 4.0. Check the underlying terminology sources separately.",
-      "access_checked_at": "2026-12-27",
+      "access_checked_at": "2026-12-28",
       "declared_licenses": [
         "cc-by-4.0"
       ],
@@ -24203,7 +24241,8 @@
         "who-wpro-tm-2007",
         "wfcms-cn-en-terms",
         "paper-tcm-terms-sciencedb-2021",
-        "paper-pmid-15885184"
+        "paper-pmid-15885184",
+        "ds-tcm-term-llm-eval"
       ]
     },
     {
@@ -26218,7 +26257,10 @@
         "DOI": "https://doi.org/10.1186/s13020-025-01156-4"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-42306966"
+      ]
     },
     {
       "id": "surv-ai-drug-herb",
@@ -26235,7 +26277,10 @@
         "DOI": "https://doi.org/10.3390/ph18030282"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-37264453"
+      ]
     },
     {
       "id": "gpt4-tw-tcm-exam",
@@ -26260,7 +26305,9 @@
         "surv-pmid-34247564",
         "paper-pmid-38274445",
         "paper-pmid-38100393",
-        "supporting-chinese"
+        "supporting-chinese",
+        "ds-tw-moe-tcm-mcq",
+        "ds-jtb-tw-tcm-exam"
       ],
       "doi": "10.2196/58897",
       "authors": [
@@ -26985,7 +27032,10 @@
         "网站": "https://www.imgateway.net"
       },
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-34697080"
+      ]
     },
     {
       "id": "ccrin-tcm-emr",
@@ -27498,7 +27548,9 @@
       "related_ids": [
         "paper-pmid-26495425",
         "ds-tcm-clinical-reason",
-        "tool-diagcommit-workflow"
+        "tool-diagcommit-workflow",
+        "paper-zenodo-24750652",
+        "ds-tcmeval-sdt"
       ],
       "checked_repositories": [
         {
@@ -42933,7 +42985,10 @@
         "DOI": "https://doi.org/10.3389/fneur.2025.1689061"
       },
       "status": "published",
-      "verified_at": "2026-11-21"
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-43141237"
+      ]
     },
     {
       "id": "surv-nie2026-ai-acupuncture",
@@ -44216,7 +44271,7 @@
         "版本DOI": "https://doi.org/10.5281/zenodo.24035358"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-28",
       "source_revision": "10.5281/zenodo.24035358",
       "access": "annotations-only",
       "license_note": "cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.",
@@ -44224,7 +44279,10 @@
       "declared_licenses": [
         "cc-by-4.0"
       ],
-      "listed_files": 1
+      "listed_files": 1,
+      "related_ids": [
+        "paper-zenodo-24750598"
+      ]
     },
     {
       "id": "course-cdutcm-geriatric-nursing",
@@ -58067,7 +58125,8 @@
         "论文": "https://arxiv.org/abs/2612.16947",
         "PDF": "https://arxiv.org/pdf/2612.16947.pdf",
         "代码": "https://github.com/zhaozhao436/CMed-Eval",
-        "仓库许可": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/LICENSE"
+        "仓库许可": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/LICENSE",
+        "预印本登记": "https://doi.org/10.48550/arxiv.2612.16947"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -58090,7 +58149,8 @@
       ],
       "related_ids": [
         "ds-cmexam",
-        "ds-ptb-cmexam"
+        "ds-ptb-cmexam",
+        "ds-mtcmb"
       ]
     },
     {
@@ -58732,7 +58792,7 @@
         "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13508355/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "pmid": "42649519",
       "paper_title": "ShenNongDiet: a medicine diet recommendation system based on graph-semantic hybrid retrieval and evidence constraint generation",
       "authors": [
@@ -58753,7 +58813,13 @@
       "first_publication_date": "2026-08-26",
       "related_ids": [
         "tcm-kllama",
-        "tcm-ds"
+        "tcm-ds",
+        "ds-shennongdiet-supplement",
+        "yaoshi-rag",
+        "paper-zenodo-24616292",
+        "paper-pmid-34007288",
+        "pat-cn114388101a",
+        "pat-cn111584039a"
       ]
     },
     {
@@ -60898,7 +60964,7 @@
       "source_revision": "feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9",
       "year": 2026,
       "date": "2026.12.25",
-      "summary_zh": "这是专题总目录。发布方报告有 30,324 个专题，本次在 Hugging Face 核到其中 11 个。引用数据时要写清具体专题、统计单位和版本。",
+      "summary_zh": "发布者报告总目录有 30,324 个专题。本次可逐项回查其中 16 个。请按具体专题、单位与发布版本引用，跨专题的记录可能重叠。",
       "tags": [
         "herbal",
         "tool"
@@ -60912,7 +60978,7 @@
         "Zenodo 项目": "https://doi.org/10.5281/zenodo.25631329"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "hf_releases": [
         {
           "repo": "TCMINDEX/Tcm-Index-Hub",
@@ -60935,7 +61001,12 @@
         "ds-tcmindex-syn2-01",
         "ds-tcmindex-syn1-05",
         "ds-tcmindex-syn1-06",
-        "ds-tcmindex-f5-01"
+        "ds-tcmindex-f5-01",
+        "ds-tcmindex-syn1-07",
+        "ds-tcmindex-herb3-03",
+        "ds-tcmindex-herb3-04",
+        "ds-tcmindex-herb3-05",
+        "ds-tcmindex-syn1-08"
       ],
       "hub_identifiers": [
         {
@@ -60951,7 +61022,7 @@
           "record": "https://zenodo.org/doi/10.5281/zenodo.25631330"
         }
       ],
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-28"
     },
     {
       "id": "repo-lingshu-smart-link",
@@ -67740,7 +67811,7 @@
         "训练图 5": "https://doi.org/10.6084/m9.figshare.28621855.v1"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "license_note": "Europe PMC lists CC BY for the article. Check the publisher and separate data and code terms before reuse.",
       "paper_title": "Developing a deep learning model for the automated monitoring of acupuncture needle insertion: enhancing safety in traditional acupuncture practices",
       "first_author": "Shun-Ku Lin",
@@ -67758,7 +67829,10 @@
       "volume": "25",
       "issue": "1",
       "article_number": "108",
-      "data_access": "request-from-author"
+      "data_access": "request-from-author",
+      "related_ids": [
+        "paper-pmid-42255938"
+      ]
     },
     {
       "id": "paper-pmid-40030421",
@@ -83164,9 +83238,10 @@
         "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e/blob/0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3/03_review_paper_zh.md"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "related_ids": [
-        "ds-tcmindex-hub"
+        "ds-tcmindex-hub",
+        "ds-tcmindex-herb3-03"
       ],
       "source_topic_label": "herb3-01",
       "reported_n": 1500,
@@ -90613,13 +90688,16 @@
       "summary_zh": "这份预印本测试重新排序能否改善模型的候选结果。DeepSeek-chat 经拓扑重排后，首选命中率从 24.8% 降至 22.8%，前三命中率从 25.5% 升至 28.3%。两个指标反映不同的使用需求。",
       "license_note": "DataCite lists cc-by-4.0. Check separate terms for any underlying sources.",
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "date": "2026.12.07",
       "concept_doi": "10.5281/zenodo.24914139",
       "paper_title": "HoloAuditor at Scale: A Corpus-Level Audit and a 1,000-Case In-Loop Evaluation of a Topological Guardrail for TCM Polypharmacy Diagnosis",
       "publication_status": "preprint",
       "access_checked_at": "2026-12-27",
-      "document_type": "Preprint"
+      "document_type": "Preprint",
+      "related_ids": [
+        "paper-zenodo-24616347"
+      ]
     },
     {
       "id": "protocol-osf-3azxy",
@@ -97452,8 +97530,11 @@
           "source": "https://patents.google.com/patent/KR20210059200A/ko"
         }
       ],
-      "verified_at": "2026-12-27",
-      "status": "published"
+      "verified_at": "2026-12-28",
+      "status": "published",
+      "related_ids": [
+        "pat-kr102122763b1"
+      ]
     },
     {
       "id": "patent-kr102376173b1",
@@ -107569,7 +107650,7 @@
       "id": "ds-shanghan-commentators-statements",
       "status": "published",
       "summary_zh": "第六次修订收录 49,010 行，涉及 42 个书目编号。发布者说明机器抽取和核对尚未经过逐行人工校验。方名、药物和症状常有错配，引用前请回查印本。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "type": "dataset",
       "name": "《伤寒论》注家资料中的方药与症状语句",
       "title_zh": "《伤寒论》注家资料中的方药与症状语句",
@@ -107601,7 +107682,10 @@
         "corpus",
         "ner"
       ],
-      "version": "v178_zhujia2c-r6"
+      "version": "v178_zhujia2c-r6",
+      "related_ids": [
+        "paper-zenodo-24750624"
+      ]
     },
     {
       "id": "ds-hit-tcmio-mhgnn",
@@ -113407,7 +113491,7 @@
         "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4125217/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access_checked_at": "2026-12-27",
       "title_zh": "模拟针刺研究怎样分开感受和预期",
       "doi": "10.1371/journal.pone.0104582",
@@ -113431,7 +113515,8 @@
       "access": "public-reading",
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "related_ids": [
-        "ds-phantom-acupuncture-signals"
+        "ds-phantom-acupuncture-signals",
+        "paper-pmid-37804240"
       ]
     },
     {
@@ -126270,7 +126355,7 @@
       "year": 2025,
       "venue": "Zhongguo Zhen Jiu",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "45",
       "issue": "4",
       "pages": "405-412",
@@ -126278,7 +126363,10 @@
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
-      "status": "published"
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42255938"
+      ]
     },
     {
       "id": "paper-pmid-43162200",
@@ -131108,9 +131196,11 @@
         "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e/blob/488b398158b94f08289c38f5047520c3ae4bd1e5/03_review_paper_zh.md"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "related_ids": [
-        "ds-tcmindex-hub"
+        "ds-tcmindex-hub",
+        "ds-tcmindex-herb3-04",
+        "paper-pmid-40287102"
       ],
       "source_topic_label": "herb3-02",
       "reported_n": 1461,
@@ -131267,9 +131357,10 @@
         "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e/blob/722ef99062308094197c387e23d0b193c3f3734c/03_review_paper_zh.md"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "related_ids": [
-        "ds-tcmindex-hub"
+        "ds-tcmindex-hub",
+        "ds-tcmindex-syn1-07"
       ],
       "source_topic_label": "syn1-06",
       "reported_n": 1440,
@@ -150393,7 +150484,9 @@
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "surv-chu2022-ai-cam-scoping"
+        "surv-chu2022-ai-cam-scoping",
+        "paper-pmid-40099217",
+        "paper-pmid-27242911"
       ]
     },
     {
@@ -156995,7 +157088,8 @@
       "status": "published",
       "verified_at": "2026-12-28",
       "related_ids": [
-        "ds-chiba-300054589"
+        "ds-chiba-300054589",
+        "paper-zenodo-24616292"
       ]
     },
     {
@@ -162548,7 +162642,8 @@
         "paper-pmid-38322835",
         "patent-jp4899048b2",
         "paper-tian-force-imu",
-        "paper-pham-learning-curves"
+        "paper-pham-learning-curves",
+        "paper-pmid-37804240"
       ]
     },
     {
@@ -162645,7 +162740,8 @@
         "paper-tang-small-group-2019",
         "paper-pmid-35930958",
         "paper-pmid-39878933",
-        "paper-pmid-24308192"
+        "paper-pmid-24308192",
+        "paper-pmid-37206312"
       ]
     },
     {
@@ -187514,7 +187610,8 @@
         "paper-pmid-34483822",
         "paper-pmid-31502983",
         "paper-pmid-42871136",
-        "paper-pmid-34720853"
+        "paper-pmid-34720853",
+        "paper-pmid-21531109"
       ]
     },
     {
@@ -187756,7 +187853,8 @@
         "paper-pmid-40847552",
         "paper-pmid-41548821",
         "pat-cn120617053a",
-        "paper-pmid-42908451"
+        "paper-pmid-42908451",
+        "surv-chan2026-acu-ml"
       ]
     },
     {
@@ -187950,7 +188048,8 @@
         "paper-pmid-27242911",
         "paper-pmid-40099217",
         "person-zeng-fang",
-        "paper-pmid-41548821"
+        "paper-pmid-41548821",
+        "paper-pmid-28844062"
       ]
     },
     {
@@ -188236,7 +188335,9 @@
       "related_ids": [
         "pat-cn103784143a",
         "paper-pmid-37090802",
-        "paper-pmid-32684924"
+        "paper-pmid-32684924",
+        "paper-pmid-28664111",
+        "paper-pmid-25101637"
       ]
     },
     {
@@ -188287,7 +188388,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-37206312",
-        "person-zeng-fang"
+        "person-zeng-fang",
+        "paper-pmid-21531109"
       ]
     },
     {
@@ -188565,7 +188667,9 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-35585847",
-        "paper-pmid-35937886"
+        "paper-pmid-35937886",
+        "paper-pmid-40229148",
+        "paper-pmid-40102810"
       ]
     },
     {
@@ -189503,6 +189607,2137 @@
         "paper-pmid-42491821",
         "ds-acupuncture-skill-video-tables",
         "ds-acupuncture-motion-cfa"
+      ]
+    },
+    {
+      "id": "paper-pmid-42335642",
+      "type": "resource",
+      "name": "Metapath-guided transfer learning with clinical validation for identifying herb-drug interactions",
+      "title_zh": "从相互作用预测到交叉试验，研究验证了哪一对？",
+      "summary_zh": "研究把药物之间已有的相互作用知识迁移到草药与药物组合，再选取具体组合，开展 18 人交叉试验和体外实验。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.phymed.2026.158421",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42335642/",
+        "Europe PMC": "https://europepmc.org/article/MED/42335642"
+      },
+      "doi": "10.1016/j.phymed.2026.158421",
+      "pmid": "42335642",
+      "paper_title": "Metapath-guided transfer learning with clinical validation for identifying herb-drug interactions",
+      "authors": [
+        "Won-Yung Lee",
+        "Kyoung Hoon Mo",
+        "Surin Kim",
+        "Do Hoon Keum",
+        "Byung Hak Jin",
+        "Sangjin Kim",
+        "Yewon Han",
+        "Youngsoo Kim",
+        "Sun-Dong Park",
+        "Hye Hyun Yoo",
+        "Min Soo Park",
+        "Naoto Hoshi",
+        "Choon Ok Kim",
+        "Young Woo Kim"
+      ],
+      "first_author": "Won-Yung Lee",
+      "year": 2026,
+      "venue": "Phytomedicine",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "159",
+      "article_number": "158421",
+      "date": "2026.06.11",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "herb-drug-llm",
+        "paper-pmid-43211277"
+      ]
+    },
+    {
+      "id": "paper-pmid-43211277",
+      "type": "resource",
+      "name": "\"Artificial natural intelligence\"? Testing the ability of generative AI platforms to provide accurate medical advice about drug-herb interactions in a natural medicines course",
+      "title_zh": "聊天模型怎样回答草药和药物能否同用的问题",
+      "summary_zh": "研究把 ChatGPT 4.0 和 Bard PaLM 2 的回答按风险分级，用混淆矩阵与参考资料逐项对照。两种模型都常给出不确定的回答。",
+      "tags": [
+        "evaluation",
+        "benchmark"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.cptl.2026.102842",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43211277/",
+        "Europe PMC": "https://europepmc.org/article/MED/43211277"
+      },
+      "doi": "10.1016/j.cptl.2026.102842",
+      "pmid": "43211277",
+      "paper_title": "\"Artificial natural intelligence\"? Testing the ability of generative AI platforms to provide accurate medical advice about drug-herb interactions in a natural medicines course",
+      "authors": [
+        "Terry-Elinor R Reid",
+        "McKenna Anderson",
+        "Allyson Conger",
+        "Peter Le",
+        "Nickania Pryce",
+        "Cora J Quirk",
+        "Satjinder Singh",
+        "Vajloogzaj Thoj",
+        "Elizabeth A Laubach",
+        "Uvidelio F Castillo",
+        "Christopher W Cunningham"
+      ],
+      "first_author": "Terry-Elinor R Reid",
+      "year": 2026,
+      "venue": "Curr Pharm Teach Learn",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "19",
+      "issue": "3",
+      "article_number": "102842",
+      "date": "2026.12.18",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42335642",
+        "paper-zenodo-24750598"
+      ]
+    },
+    {
+      "id": "paper-pmid-35637377",
+      "type": "survey",
+      "name": "HDI Highlighter 怎样从文献里找出可能的相互作用",
+      "title_zh": "HDI Highlighter 怎样从文献里找出可能的相互作用",
+      "summary_zh": "作者用关键词突出论文中涉及草药与药物相互作用的段落，在 120 篇已发表文章上试用这一工具。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s40262-022-01131-4",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35637377/",
+        "Europe PMC": "https://europepmc.org/article/MED/35637377"
+      },
+      "doi": "10.1007/s40262-022-01131-4",
+      "pmid": "35637377",
+      "paper_title": "HDI Highlighter, The First Intelligent Tool to Screen the Literature on Herb-Drug Interactions",
+      "authors": [
+        "Anthony Cnudde",
+        "Patrick Watrin",
+        "Florence Souard"
+      ],
+      "first_author": "Anthony Cnudde",
+      "year": 2022,
+      "venue": "Clin Pharmacokinet",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "61",
+      "issue": "6",
+      "pages": "761-788",
+      "date": "2022.05.31",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "tembed-ddi",
+        "biobert-hdi",
+        "paper-pmid-34697080"
+      ]
+    },
+    {
+      "id": "paper-pmid-37264453",
+      "type": "resource",
+      "name": "Expanding potential targets of herbal chemicals by node2vec based on herb-drug interactions",
+      "title_zh": "把化合物和蛋白质放进同一张图，能找到哪些候选靶点",
+      "summary_zh": "研究逐步加入化合物之间、蛋白质之间的联系，比较五种算法。作者报告了 32 种草药成分与药物靶点之间的 43 条候选关联。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s13020-023-00763-3",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37264453/",
+        "Europe PMC": "https://europepmc.org/article/MED/37264453",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233865/"
+      },
+      "doi": "10.1186/s13020-023-00763-3",
+      "pmid": "37264453",
+      "paper_title": "Expanding potential targets of herbal chemicals by node2vec based on herb-drug interactions",
+      "authors": [
+        "Dai-Yan Zhang",
+        "Wen-Qing Cui",
+        "Ling Hou",
+        "Jing Yang",
+        "Li-Yang Lyu",
+        "Ze-Yu Wang",
+        "Ke-Gang Linghu",
+        "Wen-Bin He",
+        "Hua Yu",
+        "Yuan-Jia Hu"
+      ],
+      "first_author": "Dai-Yan Zhang",
+      "year": 2023,
+      "venue": "Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "18",
+      "issue": "1",
+      "article_number": "64",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-32497719",
+        "paper-pmid-36065918",
+        "surv-ai-drug-herb"
+      ]
+    },
+    {
+      "id": "paper-pmid-34697080",
+      "type": "survey",
+      "name": "草药与药物相互作用数据库需要保存哪些信息",
+      "title_zh": "草药与药物相互作用数据库需要保存哪些信息",
+      "summary_zh": "综述比较这类数据库如何查找文献、识别药物名称、提取实验条件和评价结果，说明了自动抽取容易遗漏的环节。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1124/dmd.121.000420",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34697080/",
+        "Europe PMC": "https://europepmc.org/article/MED/34697080"
+      },
+      "doi": "10.1124/dmd.121.000420",
+      "pmid": "34697080",
+      "paper_title": "Overview of Current Herb-Drug Interaction Databases",
+      "authors": [
+        "Yufeng Zhang",
+        "Chung Man Ip",
+        "Yuen Sze Lai",
+        "Zhong Zuo"
+      ],
+      "first_author": "Yufeng Zhang",
+      "year": 2022,
+      "venue": "Drug Metab Dispos",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "50",
+      "issue": "1",
+      "pages": "86-94",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-40287102",
+        "imgateway-hdi",
+        "paper-pmid-35637377",
+        "paper-pmid-32288885"
+      ]
+    },
+    {
+      "id": "paper-pmid-32497719",
+      "type": "survey",
+      "name": "抗血栓相关草药与心血管药物的证据从哪里来",
+      "title_zh": "抗血栓相关草药与心血管药物的证据从哪里来",
+      "summary_zh": "综述梳理草药与心血管药物相互作用资料，讨论如何从网络预测共同靶点，再与体外实验等证据对照。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.phrs.2020.104963",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32497719/",
+        "Europe PMC": "https://europepmc.org/article/MED/32497719"
+      },
+      "doi": "10.1016/j.phrs.2020.104963",
+      "pmid": "32497719",
+      "paper_title": "Interactions of antithrombotic herbal medicines with Western cardiovascular drugs",
+      "authors": [
+        "Hua-Li Zuo",
+        "Ke-Gang Linghu",
+        "Ya-Li Wang",
+        "Kun-Meng Liu",
+        "Yan Gao",
+        "Hua Yu",
+        "Feng-Qing Yang",
+        "Yuan-Jia Hu"
+      ],
+      "first_author": "Hua-Li Zuo",
+      "year": 2020,
+      "venue": "Pharmacol Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "159",
+      "article_number": "104963",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37264453",
+        "paper-pmid-32288885"
+      ]
+    },
+    {
+      "id": "paper-pmid-42306966",
+      "type": "survey",
+      "name": "研究者如何整理草药补充剂与抗结核治疗的相互作用",
+      "title_zh": "研究者如何整理草药补充剂与抗结核治疗的相互作用",
+      "summary_zh": "文章按代谢酶和转运蛋白等途径梳理已有研究，比较不同来源的相互作用证据。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1080/03602532.2026.2688186",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42306966/",
+        "Europe PMC": "https://europepmc.org/article/MED/42306966"
+      },
+      "doi": "10.1080/03602532.2026.2688186",
+      "pmid": "42306966",
+      "paper_title": "Herbal supplements and anti-tuberculosis therapy: unlocking hidden interactions for better multidrug-resistant tuberculosis management",
+      "authors": [
+        "Siva Bhukya",
+        "Ravi Adinarayan Somabattini",
+        "Neelanjan Chowdhury",
+        "Sathi Sarkar",
+        "Anish Kumar Das",
+        "Kabita Mahato",
+        "Hanumu Korra",
+        "Satheesh Kumar Nanjappan"
+      ],
+      "first_author": "Siva Bhukya",
+      "year": 2026,
+      "venue": "Drug Metab Rev",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "58",
+      "issue": "3",
+      "pages": "505-522",
+      "date": "2026.06.25",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "surv-hdi-onco"
+      ]
+    },
+    {
+      "id": "paper-pmid-40287102",
+      "type": "resource",
+      "name": "Integrative CYP450 and network pharmacology approach for the assessment of Corilagin's influence on Sitagliptin pharmacokinetics",
+      "title_zh": "酶实验和网络分析如何研究柯里拉京与西格列汀",
+      "summary_zh": "研究用网络分析筛选候选联系，并在酶抑制实验中比较两种成分单独和合并时的结果。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.bcp.2025.116960",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40287102/",
+        "Europe PMC": "https://europepmc.org/article/MED/40287102"
+      },
+      "doi": "10.1016/j.bcp.2025.116960",
+      "pmid": "40287102",
+      "paper_title": "Integrative CYP450 and network pharmacology approach for the assessment of Corilagin's influence on Sitagliptin pharmacokinetics",
+      "authors": [
+        "Bhukya Siva",
+        "Sahla Sherin",
+        "Ravi Adinarayan Somabattni",
+        "Satheesh Kumar Nanjappan"
+      ],
+      "first_author": "Bhukya Siva",
+      "year": 2025,
+      "venue": "Biochem Pharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "237",
+      "article_number": "116960",
+      "date": "2025.04.24",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-34697080",
+        "ds-tcmindex-herb3-02",
+        "paper-pmid-36304105"
+      ]
+    },
+    {
+      "id": "paper-pmid-36304105",
+      "type": "resource",
+      "name": "Machine learning and structure-based modeling for the prediction of UDP-glucuronosyltransferase inhibition",
+      "title_zh": "预测 UGT1A1 抑制作用时，蛋白结构提供了什么信息",
+      "summary_zh": "研究在机器学习模型中引入蛋白质结构与动态信息，用来预测候选化合物对代谢酶 UGT1A1 的抑制作用。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.isci.2022.105290",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36304105/",
+        "Europe PMC": "https://europepmc.org/article/MED/36304105",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9593791/"
+      },
+      "doi": "10.1016/j.isci.2022.105290",
+      "pmid": "36304105",
+      "paper_title": "Machine learning and structure-based modeling for the prediction of UDP-glucuronosyltransferase inhibition",
+      "authors": [
+        "Balint Dudas",
+        "Youcef Bagdad",
+        "Milan Picard",
+        "David Perahia",
+        "Maria A Miteva"
+      ],
+      "first_author": "Balint Dudas",
+      "year": 2022,
+      "venue": "iScience",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "25",
+      "issue": "11",
+      "article_number": "105290",
+      "date": "2022.10.06",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-40287102"
+      ]
+    },
+    {
+      "id": "paper-pmid-41120019",
+      "type": "survey",
+      "name": "生成式 AI 能怎样辅助传统药物研究",
+      "title_zh": "生成式 AI 能怎样辅助传统药物研究",
+      "summary_zh": "综述从文献处理、知识图谱到分子建模，梳理生成式 AI 在民族药研究中的用途，并讨论传统知识的来源和权益。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.phrs.2025.108002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41120019/",
+        "Europe PMC": "https://europepmc.org/article/MED/41120019"
+      },
+      "doi": "10.1016/j.phrs.2025.108002",
+      "pmid": "41120019",
+      "paper_title": "Reimagining ethnopharmacology with generative AI: Towards inclusive, ethical, and data-driven traditional medicine",
+      "authors": [
+        "Santanu Bhadra",
+        "Charu Pundir",
+        "Maria Mukherjee",
+        "Amit Kar",
+        "Subhadip Banerjee",
+        "Rawiwan Charoensup",
+        "Thidarat Duangyod",
+        "Pulok K Mukherjee"
+      ],
+      "first_author": "Santanu Bhadra",
+      "year": 2025,
+      "venue": "Pharmacol Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "221",
+      "article_number": "108002",
+      "date": "2025.10.19",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-zenodo-24616321"
+      ]
+    },
+    {
+      "id": "paper-pmid-34007288",
+      "type": "resource",
+      "name": "Application of Artificial Intelligence in the Establishment of an Association Model between Metabolic Syndrome, TCM Constitution, and the Guidance of Medicated Diet Care",
+      "title_zh": "体检资料能怎样用于中医体质与食养研究",
+      "summary_zh": "研究利用台湾北部一家医院的体检资料，比较逻辑回归、贝叶斯网络和决策树怎样描述代谢综合征与中医体质的关联。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2021/5530717",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/34007288/",
+        "Europe PMC": "https://europepmc.org/article/MED/34007288",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8110390/"
+      },
+      "doi": "10.1155/2021/5530717",
+      "pmid": "34007288",
+      "paper_title": "Application of Artificial Intelligence in the Establishment of an Association Model between Metabolic Syndrome, TCM Constitution, and the Guidance of Medicated Diet Care",
+      "authors": [
+        "Pei-Li Chien",
+        "Chi-Feng Liu",
+        "Hui-Ting Huang",
+        "Hei-Jen Jou",
+        "Shih-Ming Chen",
+        "Tzuu-Guang Young",
+        "Yi-Feng Wang",
+        "Pei-Hung Liao"
+      ],
+      "first_author": "Pei-Li Chien",
+      "year": 2021,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2021",
+      "article_number": "5530717",
+      "date": "2021.04.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-27852126",
+        "paper-pmid-42649519",
+        "pat-cn117727426a"
+      ]
+    },
+    {
+      "id": "paper-pmid-27852126",
+      "type": "survey",
+      "name": "怎样阅读高血压相关的中医食疗文献",
+      "title_zh": "怎样阅读高血压相关的中医食疗文献",
+      "summary_zh": "这篇叙述性综述向英文读者介绍中医食疗概念及相关中文研究，可以用来追查术语和早期文献。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1142/s0192415x16500889",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27852126/",
+        "Europe PMC": "https://europepmc.org/article/MED/27852126"
+      },
+      "doi": "10.1142/s0192415x16500889",
+      "pmid": "27852126",
+      "paper_title": "Traditional Chinese Medicine, Food Therapy, and Hypertension Control: A Narrative Review of Chinese Literature",
+      "authors": [
+        "Ping Zou"
+      ],
+      "first_author": "Ping Zou",
+      "year": 2016,
+      "venue": "Am J Chin Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "44",
+      "issue": "8",
+      "pages": "1579-1594",
+      "date": "2016.11.16",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-diet-herbs-arrhythmia",
+        "paper-pmid-34007288"
+      ]
+    },
+    {
+      "id": "paper-pmid-41465975",
+      "type": "resource",
+      "name": "Formulation principles and mechanisms of TCM patent prescriptions for PCOS: A data mining study from CNIPA",
+      "title_zh": "研究如何从多囊卵巢综合征相关中成药里找配伍规律",
+      "summary_zh": "论文整理 2007 至 2024 年的处方资料，识别出 320 种不同药材，再通过频次、组合与聚类分析寻找共同特征。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/md.0000000000046633",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41465975/",
+        "Europe PMC": "https://europepmc.org/article/MED/41465975",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12746980/"
+      },
+      "doi": "10.1097/md.0000000000046633",
+      "pmid": "41465975",
+      "paper_title": "Formulation principles and mechanisms of TCM patent prescriptions for PCOS: A data mining study from CNIPA",
+      "authors": [
+        "Na Shi",
+        "Shuhua Ji",
+        "Yan Zhang",
+        "Huiling Qu",
+        "Jinwei Hou",
+        "Longhuan Jiang",
+        "Haiping Liu"
+      ],
+      "first_author": "Na Shi",
+      "year": 2025,
+      "venue": "Medicine (Baltimore)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "104",
+      "issue": "52",
+      "article_number": "e46633",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-zenodo-24616347"
+      ]
+    },
+    {
+      "id": "paper-pmid-42587884",
+      "type": "resource",
+      "name": "Volatile Fingerprinting and Interpretable Machine Learning for Quality Differentiation of Astragali Radix from Different Cultivation Patterns",
+      "title_zh": "怎样用挥发性成分区分黄芪的栽培方式",
+      "summary_zh": "研究比较两种挥发性指纹测量方法，再用随机森林、支持向量机等模型区分不同栽培方式的黄芪样品。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/foods15152624",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42587884/",
+        "Europe PMC": "https://europepmc.org/article/MED/42587884",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13465424/"
+      },
+      "doi": "10.3390/foods15152624",
+      "pmid": "42587884",
+      "paper_title": "Volatile Fingerprinting and Interpretable Machine Learning for Quality Differentiation of Astragali Radix from Different Cultivation Patterns",
+      "authors": [
+        "Shulin Yu",
+        "Ziyue Song",
+        "Yunqi Sun",
+        "Wanying Li",
+        "Jiayi Dong",
+        "Huiqin Zou",
+        "Yonghong Yan"
+      ],
+      "first_author": "Shulin Yu",
+      "year": 2026,
+      "venue": "Foods",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "15",
+      "issue": "15",
+      "article_number": "2624",
+      "date": "2026.07.27",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42275719",
+        "paper-pmid-42558629"
+      ]
+    },
+    {
+      "id": "paper-pmid-42558629",
+      "type": "resource",
+      "name": "Mould deterioration monitoring of Citri Reticulatae Pericarpium using Vis/NIR imaging and an improved Inception ResNet",
+      "title_zh": "用可见光和近红外图像识别陈皮霉变",
+      "summary_zh": "研究使用 26 个中心波长采集陈皮图像，比较多种算法。改进的 Inception ResNet 在独立测试中的准确率约为 94%。",
+      "tags": [
+        "herbal",
+        "vision"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fpls.2026.1883465",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42558629/",
+        "Europe PMC": "https://europepmc.org/article/MED/42558629",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13437627/"
+      },
+      "doi": "10.3389/fpls.2026.1883465",
+      "pmid": "42558629",
+      "paper_title": "Mould deterioration monitoring of Citri Reticulatae Pericarpium using Vis/NIR imaging and an improved Inception ResNet",
+      "authors": [
+        "Chao Ma",
+        "Mingkun Zhang",
+        "Sen Wang",
+        "Zhenzhen Chen",
+        "Sudan Chen",
+        "Yuxiang Li",
+        "Shaowen Jing",
+        "Mingtong Du",
+        "Jianwei Ma"
+      ],
+      "first_author": "Chao Ma",
+      "year": 2026,
+      "venue": "Front Plant Sci",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "17",
+      "article_number": "1883465",
+      "date": "2026.07.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42587884"
+      ]
+    },
+    {
+      "id": "paper-pmid-42275719",
+      "type": "resource",
+      "name": "Metabolomics coupled with machine learning highlights metabolite profile differences of Scutellaria baicalensis Georgi from different specifications and geographical origins",
+      "title_zh": "黄芩的产地和商品规格能从代谢图谱中分开吗",
+      "summary_zh": "研究把黄芩的商品规格和产地作为两个分类问题，结合代谢物筛选、误分类代价和机器学习建立判别模型。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.talanta.2026.130128",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42275719/",
+        "Europe PMC": "https://europepmc.org/article/MED/42275719"
+      },
+      "doi": "10.1016/j.talanta.2026.130128",
+      "pmid": "42275719",
+      "paper_title": "Metabolomics coupled with machine learning highlights metabolite profile differences of Scutellaria baicalensis Georgi from different specifications and geographical origins",
+      "authors": [
+        "Xiuhuan Wang",
+        "Axiang Yu",
+        "Juan Qin",
+        "Jianling Yao",
+        "Yu Cao",
+        "Yuqing Yang",
+        "Letian Ying",
+        "Yongqi Yang",
+        "Xinru Wu",
+        "Jiaqian Xing",
+        "Lingzi Wu",
+        "Wanzhu Wang",
+        "Gaimei She"
+      ],
+      "first_author": "Xiuhuan Wang",
+      "year": 2026,
+      "venue": "Talanta",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "310",
+      "article_number": "130128",
+      "date": "2026.06.09",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42587884",
+        "paper-pmid-41249171",
+        "paper-pmid-40932545"
+      ]
+    },
+    {
+      "id": "paper-pmid-41249171",
+      "type": "resource",
+      "name": "Assessing the ecological quality of Rheum tanguticum based on machine learning models and cultivation verification",
+      "title_zh": "用生态信息预测唐古特大黄的成分差异",
+      "summary_zh": "研究比较随机森林等算法预测总蒽醌含量的表现。随机森林报告的决定系数为 0.56，作者用它进行区域预测。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1038/s41538-025-00598-2",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41249171/",
+        "Europe PMC": "https://europepmc.org/article/MED/41249171",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623935/"
+      },
+      "doi": "10.1038/s41538-025-00598-2",
+      "pmid": "41249171",
+      "paper_title": "Assessing the ecological quality of Rheum tanguticum based on machine learning models and cultivation verification",
+      "authors": [
+        "Bo Wang",
+        "Feng Xiong",
+        "Jianan Li",
+        "Lingling Wang",
+        "Xue Yang",
+        "Guoying Zhou"
+      ],
+      "first_author": "Bo Wang",
+      "year": 2025,
+      "venue": "NPJ Sci Food",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "9",
+      "issue": "1",
+      "article_number": "230",
+      "date": "2025.11.17",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42275719"
+      ]
+    },
+    {
+      "id": "paper-pmid-37959800",
+      "type": "resource",
+      "name": "Integration of Deep Learning and Sequential Metabolism to Rapidly Screen Dipeptidyl Peptidase (DPP)-IV Inhibitors from Gardenia jasminoides Ellis ",
+      "title_zh": "研究如何从大规模筛选缩小到栀子成分",
+      "summary_zh": "作者先对 11,549 个化合物做亲和力预测，再结合栀子成分的吸收研究，记录了 38 种可检出的原型成分。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/molecules28217381",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37959800/",
+        "Europe PMC": "https://europepmc.org/article/MED/37959800",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649927/"
+      },
+      "doi": "10.3390/molecules28217381",
+      "pmid": "37959800",
+      "paper_title": "Integration of Deep Learning and Sequential Metabolism to Rapidly Screen Dipeptidyl Peptidase (DPP)-IV Inhibitors from Gardenia jasminoides Ellis ",
+      "authors": [
+        "Huining Liu",
+        "Shuang Yu",
+        "Xueyan Li",
+        "Xinyu Wang",
+        "Dongying Qi",
+        "Fulu Pan",
+        "Xiaoyu Chai",
+        "Qianqian Wang",
+        "Yanli Pan",
+        "Lei Zhang",
+        "Yang Liu"
+      ],
+      "first_author": "Huining Liu",
+      "year": 2023,
+      "venue": "Molecules",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "28",
+      "issue": "21",
+      "article_number": "7381",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36065918"
+      ]
+    },
+    {
+      "id": "paper-pmid-40932545",
+      "type": "survey",
+      "name": "黄芩苷的食品研究和药理研究分别看什么",
+      "title_zh": "黄芩苷的食品研究和药理研究分别看什么",
+      "summary_zh": "综述从不同应用场景梳理黄芩苷的理化性质、制剂研究与应用限制，包括水溶性等问题。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s00210-025-04523-y",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40932545/",
+        "Europe PMC": "https://europepmc.org/article/MED/40932545"
+      },
+      "doi": "10.1007/s00210-025-04523-y",
+      "pmid": "40932545",
+      "paper_title": "Baicalin: bridging traditional medicine and modern science in food and functional applications",
+      "authors": [
+        "Chen-Qin Xu",
+        "Yi-Lang Zhong",
+        "Tao Liu",
+        "Xiao-Hui Yang",
+        "Miao-Miao Wang",
+        "Chuang Ke",
+        "Yong-Bing Cao",
+        "Jian Chen"
+      ],
+      "first_author": "Chen-Qin Xu",
+      "year": 2026,
+      "venue": "Naunyn Schmiedebergs Arch Pharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "399",
+      "issue": "2",
+      "pages": "1917-1949",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-42275719",
+        "paper-pmid-38915462"
+      ]
+    },
+    {
+      "id": "paper-pmid-38915462",
+      "type": "survey",
+      "name": "山楂研究中哪些结果来自提取物，哪些来自单体",
+      "title_zh": "山楂研究中哪些结果来自提取物，哪些来自单体",
+      "summary_zh": "综述梳理山楂提取物和多种单体的肿瘤相关基础研究，按成分和实验途径组织文献。",
+      "tags": [
+        "herbal",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fphar.2024.1384189",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38915462/",
+        "Europe PMC": "https://europepmc.org/article/MED/38915462",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11194443/"
+      },
+      "doi": "10.3389/fphar.2024.1384189",
+      "pmid": "38915462",
+      "paper_title": "Hawthorn with \"homology of medicine and food\": a review of anticancer effects and mechanisms",
+      "authors": [
+        "Ziying Zhou",
+        "Yi Nan",
+        "Xiangyang Li",
+        "Ping Ma",
+        "Yuhua Du",
+        "Guoqing Chen",
+        "Na Ning",
+        "Shicong Huang",
+        "Qian Gu",
+        "Weiqiang Li",
+        "Ling Yuan"
+      ],
+      "first_author": "Ziying Zhou",
+      "year": 2024,
+      "venue": "Front Pharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "15",
+      "article_number": "1384189",
+      "date": "2024.06.10",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-40932545"
+      ]
+    },
+    {
+      "id": "paper-pmid-36065918",
+      "type": "resource",
+      "name": "Exploring Anti-osteoporosis Medicinal Herbs using Cheminformatics and Deep Learning Approaches",
+      "title_zh": "怎样用计算方法筛查骨质疏松相关的药材研究线索",
+      "summary_zh": "研究结合化学信息学、网络分析和深度学习预测药材成分与靶点的关联，再利用分子对接等方法进一步筛选。",
+      "tags": [
+        "herbal",
+        "machine-learning"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2174/1386207325666220905155923",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/36065918/",
+        "Europe PMC": "https://europepmc.org/article/MED/36065918"
+      },
+      "doi": "10.2174/1386207325666220905155923",
+      "pmid": "36065918",
+      "paper_title": "Exploring Anti-osteoporosis Medicinal Herbs using Cheminformatics and Deep Learning Approaches",
+      "authors": [
+        "Ziying Lin",
+        "Shengjun Wang",
+        "Zhihong Liu",
+        "Bingdong Liu",
+        "Liwei Xie",
+        "Jingwei Zhou"
+      ],
+      "first_author": "Ziying Lin",
+      "year": 2023,
+      "venue": "Comb Chem High Throughput Screen",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "26",
+      "issue": "9",
+      "pages": "1802-1811",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37264453",
+        "paper-pmid-37959800"
+      ]
+    },
+    {
+      "id": "paper-pmid-32288885",
+      "type": "resource",
+      "name": "Developing clinical practice guidelines for the integration of Chinese medicine and biomedicine: A new process",
+      "title_zh": "中西医结合指南如何处理计算预测的相互作用",
+      "summary_zh": "方法论文讨论在指南制定中使用文本挖掘和生物信息学的步骤，重点分析怎样处理草药与药物相互作用预测。",
+      "tags": [
+        "herbal",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.eujim.2016.11.013",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32288885/",
+        "Europe PMC": "https://europepmc.org/article/MED/32288885",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7102766/"
+      },
+      "doi": "10.1016/j.eujim.2016.11.013",
+      "pmid": "32288885",
+      "paper_title": "Developing clinical practice guidelines for the integration of Chinese medicine and biomedicine: A new process",
+      "authors": [
+        "Nannan Shi",
+        "Linda L D Zhong",
+        "Chi Zhang",
+        "Xuejie Han",
+        "Yuexi Wang",
+        "Yuqi Liu",
+        "Liying Wang",
+        "Mengyu Liu",
+        "Aiping Lu"
+      ],
+      "first_author": "Nannan Shi",
+      "year": 2016,
+      "venue": "Eur J Integr Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "8",
+      "issue": "6",
+      "pages": "916-920",
+      "date": "2016.11.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-34697080",
+        "paper-pmid-32497719"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24750598",
+      "name": "ShiYao-Bench 怎样给食药同源问答打分",
+      "source_title": "ShiYao-Bench v2: A Rule-Ground-Truth Benchmark for Evaluating Large Language Models on Food–Medicine Homology Compliance, Contraindication Recognition, and Evidence Assessment",
+      "paper_title": "ShiYao-Bench v2: A Rule-Ground-Truth Benchmark for Evaluating Large Language Models on Food–Medicine Homology Compliance, Contraindication Recognition, and Evidence Assessment",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Chen, Hui",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24750598",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24750598",
+        "登记页": "https://zenodo.org/records/24750598",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616265",
+        "历史版本 24750420": "https://doi.org/10.5281/zenodo.24750420",
+        "历史版本 24654048": "https://doi.org/10.5281/zenodo.24654048",
+        "历史版本 24653904": "https://doi.org/10.5281/zenodo.24653904",
+        "历史版本 24616266": "https://doi.org/10.5281/zenodo.24616266"
+      },
+      "tags": [
+        "benchmark",
+        "preprint"
+      ],
+      "summary_zh": "作者把 300 道题均分为目录核对、禁忌识别和证据判断三组，答案由规则生成。修订稿把输出格式与内容正确性分开计分。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.12.02",
+      "concept_doi": "10.5281/zenodo.24616265",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 3,
+      "source_version_count": 5,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750611",
+        "paper-zenodo-24812608",
+        "yaoshi-rag",
+        "paper-pmid-43211277",
+        "ds-tcm-eviselect"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24616321",
+      "name": "古代医案与现代论文的证据怎样对照",
+      "source_title": "Convergent Evidence Mapping: Cross-over Analysis of 102 Food–Medicine Homology Substances Between Classical Real-World Data (4,259 Cases) and Modern Clinical Evidence, with Multi-LLM Adversarial Deliberation",
+      "paper_title": "Convergent Evidence Mapping: Cross-over Analysis of 102 Food–Medicine Homology Substances Between Classical Real-World Data (4,259 Cases) and Modern Clinical Evidence, with Multi-LLM Adversarial Deliberation",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24616321",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24616321",
+        "登记页": "https://zenodo.org/records/24616321",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616320"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "预印本以 102 种物质为线索，把 28 部医籍中的 4,259 则医案与现代研究对照，并尝试让多个模型讨论分歧。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.11.28",
+      "concept_doi": "10.5281/zenodo.24616320",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 2,
+      "source_version_count": 1,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750611",
+        "paper-pmid-41120019"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24812608",
+      "name": "比较食药目录时怎样追查原始记录",
+      "source_title": "Regulatory Alignment of Food-Medicine Homology Substances: Cross-Analysis of China's FMH Catalog with US Food Regulatory Status",
+      "paper_title": "Regulatory Alignment of Food-Medicine Homology Substances: Cross-Analysis of China's FMH Catalog with US Food Regulatory Status",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Chen, Hui",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24812608",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24812608",
+        "登记页": "https://zenodo.org/records/24812608",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616333",
+        "历史版本 24750621": "https://doi.org/10.5281/zenodo.24750621",
+        "历史版本 24750466": "https://doi.org/10.5281/zenodo.24750466",
+        "历史版本 24669302": "https://doi.org/10.5281/zenodo.24669302",
+        "历史版本 24616334": "https://doi.org/10.5281/zenodo.24616334"
+      },
+      "tags": [
+        "evaluation",
+        "research"
+      ],
+      "summary_zh": "作者逐项比较目录记录。修订稿进一步区分能回查原始记录的条目和仅由作者归类的条目，并更正了两处引文。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.12.04",
+      "concept_doi": "10.5281/zenodo.24616333",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Publication",
+      "source_file_count": 3,
+      "source_version_count": 5,
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750598",
+        "paper-zenodo-24616340"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24750655",
+      "name": "单人交叉研究中，证候改变会怎样影响估计",
+      "source_title": "State-Aware N-of-1 Trials: Individualized Effect Estimation with Syndrome State as a Stratification Variable",
+      "paper_title": "State-Aware N-of-1 Trials: Individualized Effect Estimation with Syndrome State as a Stratification Variable",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24750655",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24750655",
+        "登记页": "https://zenodo.org/records/24750655",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616369",
+        "历史版本 24669310": "https://doi.org/10.5281/zenodo.24669310",
+        "历史版本 24750491": "https://doi.org/10.5281/zenodo.24750491",
+        "历史版本 24616370": "https://doi.org/10.5281/zenodo.24616370"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "作者在模拟中改变证候状态，比较忽略变化和按状态分层两种估计方法，并检查状态误判等因素的影响。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.12.02",
+      "concept_doi": "10.5281/zenodo.24616369",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 3,
+      "source_version_count": 4,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcm-robustsdt",
+        "paper-zenodo-24750652"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24750652",
+      "name": "问诊智能体下一步应该问什么",
+      "source_title": "Active Interrogation for Syndrome Differentiation: The Information-Theoretic Watershed of Negative Evidence",
+      "paper_title": "Active Interrogation for Syndrome Differentiation: The Information-Theoretic Watershed of Negative Evidence",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Chen, Hui",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24750652",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24750652",
+        "登记页": "https://zenodo.org/records/24750652",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616364",
+        "历史版本 24669307": "https://doi.org/10.5281/zenodo.24669307",
+        "历史版本 24616365": "https://doi.org/10.5281/zenodo.24616365"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "研究以 78 组方证为基础，比较按预期信息增益、随机顺序、常见程度或只保留阳性回答来提问，分析缺失与否定信息的作用。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.12.02",
+      "concept_doi": "10.5281/zenodo.24616364",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 3,
+      "source_version_count": 3,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750655",
+        "paper-zenodo-24750624",
+        "ds-tcm-diagcommit",
+        "ds-tcm-clinical-reason"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24750624",
+      "name": "《伤寒论》方证的区分需要哪些线索",
+      "source_title": "傷寒論方證體系的信息論解剖:概念格、辨證級聯與完全可分離性",
+      "paper_title": "傷寒論方證體系的信息論解剖:概念格、辨證級聯與完全可分離性",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24750624",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24750624",
+        "登记页": "https://zenodo.org/records/24750624",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616352",
+        "历史版本 24750471": "https://doi.org/10.5281/zenodo.24750471",
+        "历史版本 24669306": "https://doi.org/10.5281/zenodo.24669306",
+        "历史版本 24616353": "https://doi.org/10.5281/zenodo.24616353"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "作者把 78 首方、209 个症状和 74 味药编码成表，用概念分析和聚类比较症状、病程与药物各能区分哪些方证。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.12.02",
+      "concept_doi": "10.5281/zenodo.24616352",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 4,
+      "source_version_count": 4,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750652",
+        "ds-shanghan-commentators-statements",
+        "paper-zenodo-24616347"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24750611",
+      "name": "怎样给古籍里 102 种食药物质的记录分级",
+      "source_title": "Evidence Grading of 102 Food–Medicine Homology Substances From 4,259 Classical Cases: A Reproducible Registry With an Internally Locked, Untimestamped Uncertainty Audit",
+      "paper_title": "Evidence Grading of 102 Food–Medicine Homology Substances From 4,259 Classical Cases: A Reproducible Registry With an Internally Locked, Untimestamped Uncertainty Audit",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24750611",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24750611",
+        "登记页": "https://zenodo.org/records/24750611",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616279",
+        "历史版本 24750427": "https://doi.org/10.5281/zenodo.24750427",
+        "历史版本 24669246": "https://doi.org/10.5281/zenodo.24669246",
+        "历史版本 24616280": "https://doi.org/10.5281/zenodo.24616280"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "预印本以 4,259 则医案为基础，按出现次数与集中程度给记录分级，并核对别名和不同语料的影响。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.12.02",
+      "concept_doi": "10.5281/zenodo.24616279",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 3,
+      "source_version_count": 4,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750598",
+        "paper-zenodo-24616321",
+        "paper-zenodo-24616313",
+        "paper-zenodo-24616292",
+        "ds-scfnt-106"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24616347",
+      "name": "按原方名查古籍医案，会漏掉多少处方记录",
+      "source_title": "经方注册表与临床医案处方的匹配率分析——基于 4259 案古籍医案的量化研究",
+      "paper_title": "经方注册表与临床医案处方的匹配率分析——基于 4259 案古籍医案的量化研究",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24616347",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24616347",
+        "登记页": "https://zenodo.org/records/24616347",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616346"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "研究以 4,259 则古籍医案检验经方表的覆盖度。按方名精确匹配，作者报告覆盖率为 6.8%。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.11.28",
+      "concept_doi": "10.5281/zenodo.24616346",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 2,
+      "source_version_count": 1,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750624",
+        "paper-holoauditor-zenodo",
+        "paper-pmid-41465975"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24616340",
+      "name": "同一种食药物质在不同目录里叫什么",
+      "source_title": "中国\"食药同源\"目录中外差距的四区域图谱:16个仅中国收录物质在美国、欧盟、加拿大、日本的准入路线交叉研究(论著摘要)",
+      "paper_title": "中国\"食药同源\"目录中外差距的四区域图谱:16个仅中国收录物质在美国、欧盟、加拿大、日本的准入路线交叉研究(论著摘要)",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Chen, Hui",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24616340",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24616340",
+        "登记页": "https://zenodo.org/records/24616340",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616339"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "这份论著摘要选取 16 种物质，比较美国、欧盟、加拿大和日本资料中使用的名称、物种与加工形态。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.11.28",
+      "concept_doi": "10.5281/zenodo.24616339",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 1,
+      "source_version_count": 1,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24812608"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24616313",
+      "name": "怎样统计医案中食药物质与脉象的共现",
+      "source_title": "食药同源物质的脉象指纹:4,259 案医案的初步分析",
+      "paper_title": "食药同源物质的脉象指纹:4,259 案医案的初步分析",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24616313",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24616313",
+        "登记页": "https://zenodo.org/records/24616313",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616312"
+      },
+      "tags": [
+        "evaluation",
+        "preprint"
+      ],
+      "summary_zh": "研究把复合脉象拆成多个词项，再统计与食药物质同时出现的次数。作者报告 102 种物质中有 35 种达到设定的筛选条件。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.11.28",
+      "concept_doi": "10.5281/zenodo.24616312",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 1,
+      "source_version_count": 1,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750611"
+      ]
+    },
+    {
+      "id": "paper-zenodo-24616292",
+      "name": "食药知识图谱怎样保留出处",
+      "source_title": "A provenance-rich knowledge graph of food–medicine homology: substances, symptoms, patterns, formulas, herb pairs, and contraindication rules from 4,259 classical Chinese medical cases",
+      "paper_title": "A provenance-rich knowledge graph of food–medicine homology: substances, symptoms, patterns, formulas, herb pairs, and contraindication rules from 4,259 classical Chinese medical cases",
+      "authors": [
+        "Li, Tak Ho Alex",
+        "Liu, Kaijie",
+        "Wen, Jian",
+        "Wen, Weicong"
+      ],
+      "type": "resource",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24616292",
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24616292",
+        "登记页": "https://zenodo.org/records/24616292",
+        "版本索引": "https://doi.org/10.5281/zenodo.24616291"
+      },
+      "tags": [
+        "graph",
+        "preprint"
+      ],
+      "summary_zh": "作者报告 FMDH-Graph v2 有 1,267 个节点、2,009 条边，资料来自 28 部医籍的 4,259 则医案、目录和方剂表等。",
+      "license_note": "Zenodo lists CC BY 4.0. Underlying editions and third-party materials have separate terms.",
+      "date": "2026.11.28",
+      "concept_doi": "10.5281/zenodo.24616291",
+      "access_checked_at": "2026-12-28",
+      "document_type": "Preprint",
+      "source_file_count": 2,
+      "source_version_count": 1,
+      "publication_status": "preprint",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750611",
+        "paper-pmid-42649519",
+        "book-tcm-research-handbook"
+      ]
+    },
+    {
+      "id": "pat-kr102122763b1",
+      "type": "patent",
+      "name": "韩国专利怎样用体质和食材资料生成菜单",
+      "original_title": "빅데이터 기반의 체질을 고려한 음식 추천 시스템 및 방법",
+      "venue": "KR102122763B1",
+      "year": 2020,
+      "date": "2020.06.15",
+      "orgs": [
+        "최동양"
+      ],
+      "inventors": [
+        "최동양"
+      ],
+      "application_number": "KR1020190142369A",
+      "priority_date": "2019-11-08",
+      "filing_date": "2019-11-08",
+      "publication_date": "2020-06-15",
+      "patent_family_id": "71081885",
+      "summary_zh": "韩国授权文本描述如何把体质、食材和健康资料整理成不同的表，再按用户信息选择菜单。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "constitution"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR102122763B1/ko"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "patent-kr102331795b1",
+        "pat-kr20040083751a",
+        "pat-jp7378224b2"
+      ]
+    },
+    {
+      "id": "pat-kr20040083751a",
+      "type": "patent",
+      "name": "把体质调查接入网络配餐的早期方案",
+      "original_title": "개인별 체질에 따른 인터넷 케터링 상거래 시스템과 방법",
+      "venue": "KR20040083751A",
+      "year": 2004,
+      "date": "2004.10.06",
+      "orgs": [
+        "종 해 김"
+      ],
+      "inventors": [
+        "종 해 김"
+      ],
+      "application_number": "KR1020030018341A",
+      "priority_date": "2003-03-24",
+      "filing_date": "2003-03-24",
+      "publication_date": "2004-10-06",
+      "patent_family_id": "37367425",
+      "summary_zh": "这份 2004 年公开的韩国申请介绍如何收集体质和过敏等资料，再把菜单与配送订单联系起来。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "constitution"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR20040083751A/ko"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr102122763b1"
+      ]
+    },
+    {
+      "id": "pat-cn114388101a",
+      "type": "patent",
+      "name": "健康食谱系统中的药膳分享功能",
+      "original_title": "一种健康食谱管理系统及其方法",
+      "venue": "CN114388101A",
+      "year": 2022,
+      "date": "2022.04.22",
+      "orgs": [
+        "个人申请人"
+      ],
+      "inventors": [
+        "陈廷婷",
+        "蒋锋"
+      ],
+      "application_number": "CN202111563977.0A",
+      "priority_date": "2021-12-20",
+      "filing_date": "2021-12-20",
+      "publication_date": "2022-04-22",
+      "patent_family_id": "81197909",
+      "summary_zh": "申请把食谱定制、科普、药膳分享和用户交流放在同一系统中，便于研究早期食疗平台的信息组织。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "constitution"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN114388101A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-42649519"
+      ]
+    },
+    {
+      "id": "pat-jp7378224b2",
+      "type": "patent",
+      "name": "日本汉方体质信息怎样与健康状态一起呈现",
+      "original_title": "情報処理システム、情報処理方法、情報処理装置、および、情報処理プログラム",
+      "venue": "JP7378224B2",
+      "year": 2023,
+      "date": "2023.11.13",
+      "orgs": [
+        "尤妮佳"
+      ],
+      "inventors": [
+        "愛 三室",
+        "浩樹 石川",
+        "喬 磯野"
+      ],
+      "application_number": "JP2019086845A",
+      "priority_date": "2019-04-26",
+      "filing_date": "2019-04-26",
+      "publication_date": "2023-11-13",
+      "patent_family_id": "72985128",
+      "summary_zh": "日本授权文本描述如何由状态信息得到健康程度和汉方体质信息，随后一并展示。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "constitution"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/JP7378224B2/ja",
+        "JP2020184121A": "https://patents.google.com/patent/JP2020184121A/ja"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "JP2020184121A",
+          "date": "2020-11-12",
+          "application_number": "JP2019086845A",
+          "source": "https://patents.google.com/patent/JP2020184121A/ja"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-kr102122763b1"
+      ]
+    },
+    {
+      "id": "pat-cn117727426a",
+      "type": "patent",
+      "name": "先识别体质，再匹配药膳材料的两阶段系统",
+      "original_title": "基于深度学习的体质鉴别并匹配药膳方案的方法和系统",
+      "venue": "CN117727426A",
+      "year": 2024,
+      "date": "2024.03.19",
+      "orgs": [
+        "Nanbo Medical Technology Guangzhou Co ltd"
+      ],
+      "inventors": [
+        "曲戎梅",
+        "宫凤英",
+        "戴景兴",
+        "吴斐洋",
+        "林卓锋"
+      ],
+      "application_number": "CN202311831852.0A",
+      "priority_date": "2023-12-28",
+      "filing_date": "2023-12-28",
+      "publication_date": "2024-03-19",
+      "patent_family_id": "90201552",
+      "summary_zh": "申请描述用图像等资料进行体质鉴别，再将鉴别结果输入单独的药膳材料匹配模型。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "constitution"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN117727426A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-34007288",
+        "pat-cn120613103a"
+      ]
+    },
+    {
+      "id": "pat-cn111584039a",
+      "type": "patent",
+      "name": "中西医结合膳食方案的生成方法与终端",
+      "original_title": "中西医结合膳食方案生成方法、系统及终端",
+      "venue": "CN111584039A",
+      "year": 2020,
+      "date": "2020.08.25",
+      "orgs": [
+        "中南大学湘雅医院"
+      ],
+      "inventors": [
+        "黄君"
+      ],
+      "application_number": "CN202010399743.6A",
+      "priority_date": "2020-05-12",
+      "filing_date": "2020-05-12",
+      "publication_date": "2020-08-25",
+      "patent_family_id": "72110930",
+      "summary_zh": "中南大学湘雅医院申请，公开文本把膳食方案生成分为方法、系统和终端三种实现形式。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "constitution"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN111584039A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-42649519"
+      ]
+    },
+    {
+      "id": "pat-cn120613103a",
+      "type": "patent",
+      "name": "把体质识别和食材搭配连起来的系统",
+      "original_title": "一种基于Al的中医诊疗建议系统",
+      "venue": "CN120613103A",
+      "year": 2025,
+      "date": "2025.09.09",
+      "orgs": [
+        "个人申请人"
+      ],
+      "inventors": [
+        "阎晓冬"
+      ],
+      "application_number": "CN202510759649.XA",
+      "priority_date": "2025-06-09",
+      "filing_date": "2025-06-09",
+      "publication_date": "2025-09-09",
+      "patent_family_id": "96932176",
+      "summary_zh": "公开文本描述采集多种体征信息，使用体质分析、食材属性匹配和图模型生成搭配方案。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "constitution"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120613103A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-cn117727426a"
+      ]
+    },
+    {
+      "id": "ds-tcmindex-syn1-07",
+      "name": "TCM Index · 虚劳与脾相关证候",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "发布者整理 1,429 条虚劳涉及脾的证候记录，分别列出症状、方剂、药物和穴位的出现频次。",
+      "tags": [
+        "corpus",
+        "bibliography",
+        "herbal"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281",
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281/tree/70accbeec9fcc2f33b8058e1b3bdb4e5c0f355fe",
+        "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281/blob/70accbeec9fcc2f33b8058e1b3bdb4e5c0f355fe/03_review_paper_zh.md",
+        "汇总表": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281/blob/70accbeec9fcc2f33b8058e1b3bdb4e5c0f355fe/00_cluster_stats_report.json"
+      },
+      "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "orgs": [
+        "TCMINDEX"
+      ],
+      "date": "2026.12.28",
+      "year_basis": "所列主要版本的仓库更新日",
+      "source_revision": "70accbeec9fcc2f33b8058e1b3bdb4e5c0f355fe",
+      "hf_releases": [
+        {
+          "repo": "TCMINDEX/tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281",
+          "revision": "70accbeec9fcc2f33b8058e1b3bdb4e5c0f355fe",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "data-files",
+          "short_label": "数据集",
+          "declared_license": "cc-by-4.0"
+        }
+      ],
+      "source_topic_label": "syn1-07",
+      "reported_n": 1429,
+      "reported_unit": "syndrome entries",
+      "topic_files": [
+        "tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281_chart.csv",
+        "tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281_multilingual_corpus.jsonl",
+        "tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281_quantitative.csv"
+      ],
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcmindex-hub",
+        "ds-tcmindex-syn1-08",
+        "ds-tcmindex-syn1-06"
+      ]
+    },
+    {
+      "id": "ds-tcmindex-herb3-03",
+      "name": "TCM Index · 中药与 CYP1A2、口服降糖药",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "专题按 CYP1A2 和口服降糖药筛选，汇总 1,428 条药材记录，列出靶点、搭配和加工品等统计表。",
+      "tags": [
+        "corpus",
+        "bibliography",
+        "herbal"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321",
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321/tree/5c82b899f1b468c5835a498a7a066f313ec84e49",
+        "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321/blob/5c82b899f1b468c5835a498a7a066f313ec84e49/03_review_paper_zh.md",
+        "汇总表": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321/blob/5c82b899f1b468c5835a498a7a066f313ec84e49/00_cluster_stats_report.json"
+      },
+      "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "orgs": [
+        "TCMINDEX"
+      ],
+      "date": "2026.12.28",
+      "year_basis": "所列主要版本的仓库更新日",
+      "source_revision": "5c82b899f1b468c5835a498a7a066f313ec84e49",
+      "hf_releases": [
+        {
+          "repo": "TCMINDEX/tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321",
+          "revision": "5c82b899f1b468c5835a498a7a066f313ec84e49",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "data-files",
+          "short_label": "数据集",
+          "declared_license": "cc-by-4.0"
+        }
+      ],
+      "source_topic_label": "herb3-03",
+      "reported_n": 1428,
+      "reported_unit": "herb entries",
+      "topic_files": [
+        "tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321_chart.csv",
+        "tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321_multilingual_corpus.jsonl",
+        "tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321_quantitative.csv"
+      ],
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcmindex-hub",
+        "ds-tcmindex-herb3-01",
+        "ds-tcmindex-herb3-04"
+      ]
+    },
+    {
+      "id": "ds-tcmindex-herb3-04",
+      "name": "TCM Index · 中药与 CYP2C9、口服降糖药",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "专题按 CYP2C9 和口服降糖药筛选，汇总 1,427 条药材记录，列出靶点、搭配和加工品等统计表。",
+      "tags": [
+        "corpus",
+        "bibliography",
+        "herbal"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d",
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d/tree/d390a0555bd5966f003c5037a4b22163ace52e9d",
+        "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d/blob/d390a0555bd5966f003c5037a4b22163ace52e9d/03_review_paper_zh.md",
+        "汇总表": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d/blob/d390a0555bd5966f003c5037a4b22163ace52e9d/00_cluster_stats_report.json"
+      },
+      "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "orgs": [
+        "TCMINDEX"
+      ],
+      "date": "2026.12.28",
+      "year_basis": "所列主要版本的仓库更新日",
+      "source_revision": "d390a0555bd5966f003c5037a4b22163ace52e9d",
+      "hf_releases": [
+        {
+          "repo": "TCMINDEX/tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d",
+          "revision": "d390a0555bd5966f003c5037a4b22163ace52e9d",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "data-files",
+          "short_label": "数据集",
+          "declared_license": "cc-by-4.0"
+        }
+      ],
+      "source_topic_label": "herb3-04",
+      "reported_n": 1427,
+      "reported_unit": "herb entries",
+      "topic_files": [
+        "tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d_chart.csv",
+        "tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d_multilingual_corpus.jsonl",
+        "tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d_quantitative.csv"
+      ],
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcmindex-hub",
+        "ds-tcmindex-herb3-02",
+        "ds-tcmindex-herb3-05",
+        "ds-tcmindex-herb3-03"
+      ]
+    },
+    {
+      "id": "ds-tcmindex-herb3-05",
+      "name": "TCM Index · 中药与 P-gp、口服降糖药",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "专题按 P-gp 和口服降糖药筛选，汇总 1,427 条药材记录，列出靶点、搭配和加工品等统计表。",
+      "tags": [
+        "corpus",
+        "bibliography",
+        "herbal"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994",
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994/tree/c43538d9e1e59ee7080b4d89d2ae5deaa5c03c1b",
+        "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994/blob/c43538d9e1e59ee7080b4d89d2ae5deaa5c03c1b/03_review_paper_zh.md",
+        "汇总表": "https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994/blob/c43538d9e1e59ee7080b4d89d2ae5deaa5c03c1b/00_cluster_stats_report.json"
+      },
+      "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "orgs": [
+        "TCMINDEX"
+      ],
+      "date": "2026.12.28",
+      "year_basis": "所列主要版本的仓库更新日",
+      "source_revision": "c43538d9e1e59ee7080b4d89d2ae5deaa5c03c1b",
+      "hf_releases": [
+        {
+          "repo": "TCMINDEX/tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994",
+          "revision": "c43538d9e1e59ee7080b4d89d2ae5deaa5c03c1b",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "data-files",
+          "short_label": "数据集",
+          "declared_license": "cc-by-4.0"
+        }
+      ],
+      "source_topic_label": "herb3-05",
+      "reported_n": 1427,
+      "reported_unit": "herb entries",
+      "topic_files": [
+        "tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994_chart.csv",
+        "tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994_multilingual_corpus.jsonl",
+        "tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994_quantitative.csv"
+      ],
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcmindex-hub",
+        "ds-tcmindex-herb3-04"
+      ]
+    },
+    {
+      "id": "ds-tcmindex-syn1-08",
+      "name": "TCM Index · 虚劳与肾相关证候",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "发布者整理 1,427 条虚劳涉及肾的证候记录，分别列出症状、方剂、药物和穴位的出现频次。",
+      "tags": [
+        "corpus",
+        "bibliography",
+        "herbal"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b",
+        "总目录": "https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub",
+        "版本目录": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b/tree/056e28db9a977cdcd5ef219bde8ee07fedb29c6a",
+        "统计方法": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b/blob/056e28db9a977cdcd5ef219bde8ee07fedb29c6a/03_review_paper_zh.md",
+        "汇总表": "https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b/blob/056e28db9a977cdcd5ef219bde8ee07fedb29c6a/00_cluster_stats_report.json"
+      },
+      "license_note": "The topic repository lists CC BY 4.0. This does not establish permission to reuse underlying papers or third-party materials.",
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "venue": "Hugging Face",
+      "orgs": [
+        "TCMINDEX"
+      ],
+      "date": "2026.12.28",
+      "year_basis": "所列主要版本的仓库更新日",
+      "source_revision": "056e28db9a977cdcd5ef219bde8ee07fedb29c6a",
+      "hf_releases": [
+        {
+          "repo": "TCMINDEX/tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b",
+          "revision": "056e28db9a977cdcd5ef219bde8ee07fedb29c6a",
+          "checked_at": "2026-12-28",
+          "gated": false,
+          "listing": "data-files",
+          "short_label": "数据集",
+          "declared_license": "cc-by-4.0"
+        }
+      ],
+      "source_topic_label": "syn1-08",
+      "reported_n": 1427,
+      "reported_unit": "syndrome entries",
+      "topic_files": [
+        "tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b_chart.csv",
+        "tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b_multilingual_corpus.jsonl",
+        "tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b_quantitative.csv"
+      ],
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcmindex-hub",
+        "ds-tcmindex-syn1-07"
+      ]
+    },
+    {
+      "id": "ds-scfnt-106",
+      "name": "SCFNT 食药物质参数表（106 项）",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "发布者把 106 种物质的寒热、升降、补泻、归经等属性编码成参数，另记润燥、轻重等描述。",
+      "tags": [
+        "corpus",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.01c3d",
+        "数据登记": "https://www.scidb.cn/detail?dataSetId=1ce5fc98d74340148e7b80c42d4875dc"
+      },
+      "license_note": "CC BY 4.0 in the deposit. Check underlying sources.",
+      "access": "public-listing",
+      "access_checked_at": "2026-12-28",
+      "version": "V1",
+      "venue": "ScienceDB",
+      "doi": "10.57760/sciencedb.01c3d",
+      "date": "2026.11.30",
+      "deposit_creators": [
+        "Yang Guanfeng"
+      ],
+      "deposit_title": "SCFNT Full-Parameter Dataset of 106 Food-Medicine Substances (4+1 Architecture)",
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-zenodo-24750611"
+      ]
+    },
+    {
+      "id": "ds-diet-herbs-arrhythmia",
+      "name": "心律失常相关食药物质文献整理表",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "登记说明列出文献检索数量调整和药性、药味归属资料。文件需要申请，尚未核实逐项记录。",
+      "tags": [
+        "corpus",
+        "herbal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.57760/sciencedb.nprd.00021",
+        "数据登记": "https://www.scidb.cn/detail?dataSetId=b40300be952f4387aac31d939fcc7725"
+      },
+      "license_note": "Restricted access. Consult the depositor before reuse.",
+      "access": "restricted",
+      "access_checked_at": "2026-12-28",
+      "version": "V1",
+      "venue": "ScienceDB",
+      "doi": "10.57760/sciencedb.nprd.00021",
+      "date": "2026.03.05",
+      "deposit_creators": [
+        "wu yao"
+      ],
+      "deposit_title": "Original data on the application of medicinal and dietary homology herbs in the treatment of arrhythmia",
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-27852126"
+      ]
+    },
+    {
+      "id": "ds-shennongdiet-supplement",
+      "name": "ShenNongDiet 论文补充文档",
+      "year": 2026,
+      "type": "dataset",
+      "summary_zh": "原论文的 Figshare 集合列出一份 Word 附件。研究中的知识图谱、模型程序和整套输入数据能否取得，需要另向作者核实。",
+      "tags": [
+        "supplement",
+        "graph"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.6084/m9.figshare.33346790.v1",
+        "附件目录": "https://doi.org/10.6084/m9.figshare.c.8676647.v1",
+        "论文": "https://doi.org/10.1186/s13020-026-01505-x"
+      },
+      "license_note": "Figshare lists CC BY + CC0. Check file and metadata terms separately.",
+      "access": "public-listing",
+      "access_checked_at": "2026-12-28",
+      "version": "1",
+      "venue": "Figshare",
+      "doi": "10.6084/m9.figshare.33346790.v1",
+      "date": "2026.08.27",
+      "deposit_creators": [
+        "Xiangying Yan",
+        "Zhuang Guo",
+        "Na Lin",
+        "Yanqiong Zhang"
+      ],
+      "deposit_title": "Additional file 1 of ShenNongDiet: a medicine diet recommendation system based on graph-semantic hybrid retrieval and evidence constraint generation",
+      "source_file_count": 1,
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-42649519"
       ]
     }
   ]

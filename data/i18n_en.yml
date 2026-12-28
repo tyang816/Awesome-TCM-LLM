@@ -6769,7 +6769,7 @@ ds-shizhengpt-derived-kb:
   summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
 ds-tcmindex-hub:
   name_en: TCM Index multilingual topic directory
-  summary_en: The publisher reports 30,324 topics. Eleven topic repositories were checked on Hugging Face. Cite the topic, unit of analysis and revision separately.
+  summary_en: The publisher reports 30,324 topics. Sixteen have individually checked entries here. Cite the topic, unit and release. Records may overlap across topics.
 repo-lingshu-smart-link:
   name_en: LingshuSmartLink
   summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
@@ -16756,3 +16756,161 @@ tool-shutcm-ama:
   summary_en: The software takes 3D trajectories of six finger joints. Users can review detected peaks and troughs before computing velocity, amplitude and cycle duration.
   orgs_en:
   - Shanghai University of Traditional Chinese Medicine
+paper-pmid-42335642:
+  name_en: Metapath-guided transfer learning with clinical validation for identifying herb-drug interactions
+  summary_en: The study transferred drug interaction knowledge to herbal combinations and tested selected predictions in an 18-person crossover trial and laboratory assays.
+paper-pmid-43211277:
+  name_en: '"Artificial natural intelligence"? Testing the ability of generative AI platforms to provide accurate medical advice about drug-herb interactions in a natural medicines course'
+  summary_en: Researchers compared ChatGPT 4.0 and Bard PaLM 2 with reference sources using risk categories and confusion matrices. Both often returned tentative answers.
+paper-pmid-35637377:
+  name_en: HDI Highlighter, The First Intelligent Tool to Screen the Literature on Herb-Drug Interactions
+  summary_en: HDI Highlighter uses keywords to flag herb–drug interaction passages. The authors tried it on 120 published articles.
+paper-pmid-37264453:
+  name_en: Expanding potential targets of herbal chemicals by node2vec based on herb-drug interactions
+  summary_en: The authors added chemical and protein links in stages, compared five algorithms and reported 43 predicted links involving 32 herbal compounds.
+paper-pmid-34697080:
+  name_en: Overview of Current Herb-Drug Interaction Databases
+  summary_en: This review compares literature search, entity recognition, extraction of experimental conditions and appraisal of interaction evidence.
+paper-pmid-32497719:
+  name_en: Interactions of antithrombotic herbal medicines with Western cardiovascular drugs
+  summary_en: The review follows evidence on antithrombotic herbs and cardiovascular medicines from network predictions of shared targets to laboratory studies.
+paper-pmid-42306966:
+  name_en: 'Herbal supplements and anti-tuberculosis therapy: unlocking hidden interactions for better multidrug-resistant tuberculosis management'
+  summary_en: The review organises interaction studies on herbal supplements and tuberculosis treatment by metabolic enzymes, transport proteins and other pathways.
+paper-pmid-40287102:
+  name_en: Integrative CYP450 and network pharmacology approach for the assessment of Corilagin's influence on Sitagliptin pharmacokinetics
+  summary_en: This study coupled network analysis with enzyme inhibition assays comparing corilagin and sitagliptin separately and together.
+paper-pmid-36304105:
+  name_en: Machine learning and structure-based modeling for the prediction of UDP-glucuronosyltransferase inhibition
+  summary_en: The authors incorporated protein structure and dynamics into machine learning for predicting UGT1A1 inhibition by candidate compounds.
+paper-pmid-41120019:
+  name_en: 'Reimagining ethnopharmacology with generative AI: Towards inclusive, ethical, and data-driven traditional medicine'
+  summary_en: The review covers language processing, knowledge graphs and molecular modelling in ethnopharmacology, alongside questions about the origins and stewardship of traditional knowledge.
+paper-pmid-34007288:
+  name_en: Application of Artificial Intelligence in the Establishment of an Association Model between Metabolic Syndrome, TCM Constitution, and the Guidance of Medicated Diet Care
+  summary_en: The authors used check-up records from a hospital in northern Taiwan to study constitution and metabolic syndrome with logistic regression, Bayesian networks and decision trees.
+paper-pmid-27852126:
+  name_en: 'Traditional Chinese Medicine, Food Therapy, and Hypertension Control: A Narrative Review of Chinese Literature'
+  summary_en: This narrative review introduces Chinese food therapy concepts and Chinese-language hypertension literature to English readers.
+paper-pmid-41465975:
+  name_en: 'Formulation principles and mechanisms of TCM patent prescriptions for PCOS: A data mining study from CNIPA'
+  summary_en: The authors identified 320 herbs in formula records from 2007 to 2024 and analysed frequencies, combinations and clusters.
+paper-pmid-42587884:
+  name_en: Volatile Fingerprinting and Interpretable Machine Learning for Quality Differentiation of Astragali Radix from Different Cultivation Patterns
+  summary_en: The study compared two volatile fingerprinting methods and used models including random forests and support vector machines to distinguish cultivation patterns of Astragali Radix.
+paper-pmid-42558629:
+  name_en: Mould deterioration monitoring of Citri Reticulatae Pericarpium using Vis/NIR imaging and an improved Inception ResNet
+  summary_en: A 26-wavelength imaging system recorded citrus peel samples. The modified Inception ResNet reached about 94% accuracy in an independent test.
+paper-pmid-42275719:
+  name_en: Metabolomics coupled with machine learning highlights metabolite profile differences of Scutellaria baicalensis Georgi from different specifications and geographical origins
+  summary_en: The authors modelled grade and origin of Scutellaria baicalensis separately with metabolite selection, cost-sensitive methods and machine learning.
+paper-pmid-41249171:
+  name_en: Assessing the ecological quality of Rheum tanguticum based on machine learning models and cultivation verification
+  summary_en: The study compared models for total anthraquinone content in Rheum tanguticum. Random forest had a reported R² of 0.56 and was used for regional predictions.
+paper-pmid-37959800:
+  name_en: 'Integration of Deep Learning and Sequential Metabolism to Rapidly Screen Dipeptidyl Peptidase (DPP)-IV Inhibitors from Gardenia jasminoides Ellis '
+  summary_en: The study began with affinity prediction for 11,549 compounds and integrated absorption experiments that identified 38 intact constituents from Gardenia jasminoides.
+paper-pmid-40932545:
+  name_en: 'Baicalin: bridging traditional medicine and modern science in food and functional applications'
+  summary_en: The review examines baicalin across food and pharmacology research, including solubility and formulation limitations.
+paper-pmid-38915462:
+  name_en: 'Hawthorn with "homology of medicine and food": a review of anticancer effects and mechanisms'
+  summary_en: The review organises preclinical cancer research on hawthorn extracts and individual compounds by substance and experimental pathway.
+paper-pmid-36065918:
+  name_en: Exploring Anti-osteoporosis Medicinal Herbs using Cheminformatics and Deep Learning Approaches
+  summary_en: The study combines cheminformatics, networks and deep learning to prioritise compound–target associations for further computational checks.
+paper-pmid-32288885:
+  name_en: 'Developing clinical practice guidelines for the integration of Chinese medicine and biomedicine: A new process'
+  summary_en: This methods paper discusses text mining and bioinformatics during guideline development, with attention to predicted herb–drug interactions.
+paper-zenodo-24750598:
+  name_en: ShiYao-Bench v2 and rule-based scoring
+  summary_en: The benchmark splits 300 rule-generated items equally between catalogue checks, contraindication labels and evidence thresholds. The revision separates output format from content.
+paper-zenodo-24616321:
+  name_en: Comparing classical case records and modern evidence
+  summary_en: This preprint compares 4,259 cases from 28 books with modern studies across 102 substances and explores multi-model deliberation.
+paper-zenodo-24812608:
+  name_en: Tracing source records behind food and medicine catalogue comparisons
+  summary_en: The revision distinguishes classifications backed by traceable source records from the authors’ own classification and corrects two citations.
+paper-zenodo-24750655:
+  name_en: State changes in single-participant crossover simulations
+  summary_en: Simulations compare a constant-effect estimator with one stratified by changing syndrome state, including sensitivity to misclassification.
+paper-zenodo-24750652:
+  name_en: Choosing the next question in a simulated interview
+  summary_en: Across 78 formula–pattern units the authors compare expected information gain, random and frequency orders and a positive-only policy.
+paper-zenodo-24750624:
+  name_en: Separating formula patterns in the Shanghan Lun
+  summary_en: The preprint encodes 78 formulas, 209 symptoms and 74 herbs and compares symptom, time and ingredient features through concept analysis and clustering.
+paper-zenodo-24750611:
+  name_en: Grading historical records for 102 food–medicine substances
+  summary_en: The authors grade records from 4,259 historical cases using frequency and concentration, with checks for aliases and corpus effects.
+paper-zenodo-24616347:
+  name_en: Exact formula names and coverage of historical prescriptions
+  summary_en: The authors report 6.8% coverage when exact formula names from a registry are matched against 4,259 historical cases.
+paper-zenodo-24616340:
+  name_en: Matching names and material forms across four regional catalogues
+  summary_en: This research abstract compares the names, species and forms of 16 substances in records from the US, EU, Canada and Japan.
+paper-zenodo-24616313:
+  name_en: Counting pulse descriptors in historical food–medicine records
+  summary_en: Composite pulse descriptions are split into terms. The authors report that 35 of 102 substances met their co-occurrence filter.
+paper-zenodo-24616292:
+  name_en: Tracing the sources of a food–medicine knowledge graph
+  summary_en: The authors report 1,267 nodes and 2,009 edges in FMDH-Graph v2, drawing on 4,259 cases from 28 books, catalogues and formula registries.
+pat-kr102122763b1:
+  name_en: Food suggestions using constitution and ingredient records
+  summary_en: The Korean grant describes separate tables for constitution, ingredients and health information used to select menus.
+  orgs_en:
+  - 최동양
+pat-kr20040083751a:
+  name_en: Early online catering with constitution profiles
+  summary_en: This Korean application published in 2004 links constitution and allergy records with menus and delivery orders.
+  orgs_en:
+  - 종 해 김
+pat-cn114388101a:
+  name_en: Sharing medicinal recipes in a meal planning system
+  summary_en: The filing groups menu customisation, educational material, medicinal recipes and community discussion in one system.
+  orgs_en:
+  - Individual
+pat-jp7378224b2:
+  name_en: Displaying Kampo constitution alongside health status
+  summary_en: The Japanese grant derives a health measure and Kampo constitution information from status inputs and displays them together.
+  orgs_en:
+  - Unicharm Corp
+pat-cn117727426a:
+  name_en: Two-stage constitution classification and ingredient matching
+  summary_en: The application describes a classifier using images and other inputs, followed by a separate model to match medicinal food ingredients.
+  orgs_en:
+  - Nanbo Medical Technology Guangzhou Co ltd
+pat-cn111584039a:
+  name_en: Generating meal plans that integrate Chinese and Western medicine
+  summary_en: Xiangya Hospital’s application describes a method, system and terminal for meal planning across the two medical traditions.
+  orgs_en:
+  - Xiangya Hospital of Central South University
+pat-cn120613103a:
+  name_en: Combining constitution analysis with ingredient matching
+  summary_en: The filing describes collecting multiple signs, analysing constitution and using ingredient properties and a graph model to propose combinations.
+  orgs_en:
+  - Individual
+ds-tcmindex-syn1-07:
+  name_en: TCM Index · Xu Lao patterns involving the spleen
+  summary_en: The publisher summarises 1,429 Xu Lao syndrome entries involving the spleen, with frequencies for symptoms, formulas, herbs and points.
+ds-tcmindex-herb3-03:
+  name_en: TCM Index · CYP1A2 and oral antidiabetic drugs
+  summary_en: This topic uses CYP1A2 and oral antidiabetic drugs as filters for 1,428 herb entries. Tables cover targets, combinations and processed products.
+ds-tcmindex-herb3-04:
+  name_en: TCM Index · CYP2C9 and oral antidiabetic drugs
+  summary_en: This topic uses CYP2C9 and oral antidiabetic drugs as filters for 1,427 herb entries. Tables cover targets, combinations and processed products.
+ds-tcmindex-herb3-05:
+  name_en: TCM Index · P-gp and oral antidiabetic drugs
+  summary_en: This topic uses P-gp and oral antidiabetic drugs as filters for 1,427 herb entries. Tables cover targets, combinations and processed products.
+ds-tcmindex-syn1-08:
+  name_en: TCM Index · Xu Lao patterns involving the kidney
+  summary_en: The publisher summarises 1,427 Xu Lao syndrome entries involving the kidney, with frequencies for symptoms, formulas, herbs and points.
+ds-scfnt-106:
+  name_en: SCFNT Full-Parameter Dataset of 106 Food-Medicine Substances (4+1 Architecture)
+  summary_en: This deposit encodes 106 substances by temperature, direction, supplementation and channel entry, with additional descriptors.
+ds-diet-herbs-arrhythmia:
+  name_en: Original data on the application of medicinal and dietary homology herbs in the treatment of arrhythmia
+  summary_en: The record describes literature search count adjustments and classification by medicinal properties and flavour. Files require permission.
+ds-shennongdiet-supplement:
+  name_en: 'Additional file 1 of ShenNongDiet: a medicine diet recommendation system based on graph-semantic hybrid retrieval and evidence constraint generation'
+  summary_en: The paper’s Figshare collection lists one Word supplement. Availability of the full graph, software and input data requires separate confirmation.

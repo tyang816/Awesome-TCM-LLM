@@ -13,19 +13,19 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 637 | 获取条件 Access 637 · 许可备注 Licence notes 637 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 645 | 获取条件 Access 645 · 许可备注 Licence notes 645 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 182 | HF 目录 76 条，76 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 501 | 同族号 499 | 族号待查 2 |
+| [专利 · Patents](Patents.md) | 508 | 同族号 506 | 族号待查 2 |
 | [人物 · People](People.md) | 665 | 单列校方导师依据 289 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2322 | 附代码 82 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 298 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [论文与工具 · Studies and tools](Papers.md) | 2347 | 附代码 82 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 306 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 148 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 499 patents. 289 profiles have separate supervision evidence. 76 of 76 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 506 patents. 289 profiles have separate supervision evidence. 76 of 76 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -113,8 +113,8 @@ Each entry has access and rights notes. Some require an application or have only
 | CBLUE 中文生物医学语言理解评测 | 2026-12-28 |  [[论文](https://aclanthology.org/2022.acl-long.544/)] [[代码](https://github.com/CBLUEbenchmark/CBLUE)] [[版本说明](https://github.com/CBLUEbenchmark/CBLUE/blob/6a2c54f6a69265a33181c752a5350277149b8883/README.md)] |
 | 12 类药用花卉图像分类数据 | — |  [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[论文](https://doi.org/10.1016/j.dib.2021.107655)] |
 | 郄门穴与周围位置的血流灌注记录 | 2026-12-27 |  [[DOI](https://doi.org/10.6084/m9.figshare.16968352.v1)] [[登记页](https://figshare.com/articles/dataset/Dataset_of_Blood_Perfusion_Changes_at_PC4_and_its_Surrounding_Points_Induced_by_Acupuncture_and_moxibustion/16968352/1)] |
-| 中医药中英术语数据集 | 2026-12-27 |  [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)] [[版本 DOI](https://doi.org/10.57760/sciencedb.j00001.00213)] [[来源说明](https://www.scidb.cn/en/detail?dataSetId=798559406290632704)] |
-| MedDialog 中英医疗对话 | 2026-12-28 |  [[正式发表](https://aclanthology.org/2020.emnlp-main.743/)] [[项目说明](https://github.com/sidney1994/Medical-Dialogue-System)] [[论文](https://arxiv.org/abs/2004.03329)] [[旧仓库（本次无法访问）](https://github.com/UCSD-AI4H/Medical-Dialogue-System)] [[提交目录](https://github.com/sidney1994/Medical-Dialogue-System/tree/2f64c82e5e4ae42bccd6d6dc68ea7dfe2e313296)] |
+| 中医药中英术语数据集 | 2026-12-28 |  [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)] [[版本 DOI](https://doi.org/10.57760/sciencedb.j00001.00213)] [[来源说明](https://www.scidb.cn/en/detail?dataSetId=798559406290632704)] |
+| MedDialog 中英医疗对话 | 2026-12-28 |  [[正式发表](https://aclanthology.org/2020.emnlp-main.743/)] [[项目说明](https://github.com/sidney1994/Medical-Dialogue-System)] [[论文](https://arxiv.org/abs/2004.03329)] [[旧仓库（本次无法访问）](https://github.com/UCSD-AI4H/Medical-Dialogue-System)] [[提交目录](https://github.com/sidney1994/Medical-Dialogue-System/tree/2f64c82e5e4ae42bccd6d6dc68ea7dfe2e313296)] [[正式版 DOI](https://doi.org/10.18653/v1/2020.emnlp-main.743)] |
 | 舌象、声音与脉象联合体质辨识配套数据 | 2026-12-28 |  [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)] |
 | 上海老年住院患者舌像标注资料 | 2026-12-27 |  [[DOI](https://doi.org/10.7910/dvn/cojzmq)] [[数据登记](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/COJZMQ)] [[论文](https://doi.org/10.1016/j.dib.2020.106153)] [[第八版登记](https://api.datacite.org/dois/10.7910/dvn/cojzmq)] [[样本副本页](https://ieee-dataport.org/open-access/annotated-dataset-tongue-images)] [[副本登记一](https://doi.org/10.21227/hn2y-rh87)] [[副本登记二](https://doi.org/10.21227/7993-ng48)] [[副本登记三](https://doi.org/10.21227/9fzv-9h50)] |
 | 上海老年住院患者舌照的 IEEE 数据集登记 | 2026-12-28 |  [[IEEE DataPort](https://ieee-dataport.org/open-access/labeled-dataset-tongue-images)] [[登记 1](https://doi.org/10.21227/azdg-sb30)] [[登记 2](https://doi.org/10.21227/knp5-0e73)] |

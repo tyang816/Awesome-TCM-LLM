@@ -195,7 +195,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（637）
+## 数据版本与访问（645）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -279,6 +279,7 @@
 | 2026 | 中国哲学书电子化计划·黄帝内经 · 在线阅读 | [记录](<https://ctext.org/huangdi-neijing>) |
 | 2026 | CWF 症状、疾病和中药编码验证子集 · 1 · 仅样本或子集 | [记录](<https://data.mendeley.com/datasets/d2j42jc3js/1>) · [出处](<https://doi.org/10.17632/d2j42jc3js.1>) |
 | 2026 | 体表穴位图像与检测框样例 · b6c8da7b · 核对发布页 | [记录](<https://github.com/dchchang/Acupoint>) |
+| 2026 | 心律失常相关食药物质文献整理表 · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.nprd.00021>) |
 | 2026 | DMT 糖尿病分组舌照与使用协议 · 访问受限 | [记录](<https://github.com/yjy-97/DMT/blob/main/README.md>) · [出处](<https://doi.org/10.1109/jbhi.2025.3609982>) |
 | 2026 | 一名针灸师与六十名模拟患者的同步脑电资料 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.33286716.v1>) |
 | 2026 | 中药功效术语切分与概念匹配评估 · 1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/25221188>) · [出处](<https://doi.org/10.5281/zenodo.25221188>) |
@@ -454,10 +455,12 @@
 | 2026 | 摩洛哥三地西红花影像 Saffron-DB · 3 · 公开记录 | [记录](<https://doi.org/10.17632/hm6jfgvwsm.3>) |
 | 2026 | 韩国四象体质问卷与 R 分析程序 · v1.0.0 · 在线阅读 | [记录](<https://doi.org/10.5281/zenodo.20374965>) |
 | 2026 | SC-DHG 超图关联预测复现资料 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21438148>) |
+| 2026 | SCFNT 食药物质参数表（106 项） · V1 · 核对发布页 | [记录](<https://doi.org/10.57760/sciencedb.01c3d>) |
 | 2026 | TCM Medical Case Commentary Generation · V1 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00679>) |
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
 | 2026 | 中草药原植物形态图像集（18 类） · f128c059ea · 核对发布页 | [记录](<https://github.com/secanter/Plant-morphology-of-Chinese-herbal-medicine>) |
 | 2026 | 《伤寒论》注家资料中的方药与症状语句 · v178_zhujia2c-r6 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25471901>) |
+| 2026 | ShenNongDiet 论文补充文档 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.33346790.v1>) · [出处](<https://doi.org/10.1186/s13020-026-01505-x>) |
 | 2026 | ShizhenGPT 语料的第三方检索索引 · 3bb655ac · 文件可见 | [记录](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt>) · [版本](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt/tree/3bb655ac777eacb675c60349ae6078e57175f53f>) |
 | 2026 | 上海中医药大学馆藏古籍库 · 校园访问 | [记录](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) |
 | 2026 | SM-Tongue Original512 舌体分割标注 · 10579261 · 需核对同意和使用范围 | [记录](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512>) · [版本](<https://huggingface.co/datasets/chunmao1127/SM-Tongue-Public-Original512/tree/10579261b9774c56ae43778195d3da368b694dc2>) |
@@ -511,6 +514,9 @@
 | 2026 | TCM Index · 归大肠经的寒性药物 · 9efe81d8 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531/tree/9efe81d806a17123e074c461f74bb8d2d7b13454>) |
 | 2026 | TCM Index · 中药与 CYP2D6、非甾体抗炎药的相关文献 · 0fffcccf · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e/tree/0fffcccfc9c6f7ba075e530c8ec7dc4084fb3cb3>) |
 | 2026 | TCM Index · 中药与 CYP3A4、口服降糖药 · 488b3981 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0002-cyp-oral-antidiabetic-herb-n1461-ecfc6e/tree/488b398158b94f08289c38f5047520c3ae4bd1e5>) |
+| 2026 | TCM Index · 中药与 CYP1A2、口服降糖药 · 5c82b899 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0003-herbs-affecting-cyp-oral-n1428-a85321/tree/5c82b899f1b468c5835a498a7a066f313ec84e49>) |
+| 2026 | TCM Index · 中药与 CYP2C9、口服降糖药 · d390a055 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0004-cyp-oral-antidiabetic-interaction-n1427-8a436d/tree/d390a0555bd5966f003c5037a4b22163ace52e9d>) |
+| 2026 | TCM Index · 中药与 P-gp、口服降糖药 · c43538d9 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-herb3-0005-oral-hypoglycemic-interactions-systems-n1427-e43994/tree/c43538d9e1e59ee7080b4d89d2ae5deaa5c03c1b>) |
 | 2026 | TCM Index 中医药专题资料导航 · feaf1fc7 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub>) · [版本](<https://huggingface.co/datasets/TCMINDEX/Tcm-Index-Hub/tree/feaf1fc7731a56d5a3bc6b32d668727f0e47a7b9>) |
 | 2026 | TCM Index · 产后病与脾相关证候 · 28082cbd · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849/tree/28082cbda6d1a93a7d9dbd460f121cb717971c57>) |
 | 2026 | TCM Index · 外感热病与肺相关证候 · 0bbaf36b · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c/tree/0bbaf36b469a949f2f9c411748ebc12453adea90>) |
@@ -518,6 +524,8 @@
 | 2026 | TCM Index · 虚实夹杂证与肝相关证候 · 8f966f12 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc/tree/8f966f121c64bbcfbd9bf938f00448ed89cc4628>) |
 | 2026 | TCM Index · 脏腑病证与胃相关证候 · 5cccab07 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0005-stomach-involved-zang-syndromes-n1442-22bdc3/tree/5cccab077c09e8587f46f4aea146775c48d121b9>) |
 | 2026 | TCM Index · 心系病证与心相关证候 · 722ef990 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e/tree/722ef99062308094197c387e23d0b193c3f3734c>) |
+| 2026 | TCM Index · 虚劳与脾相关证候 · 70accbee · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0007-xulao-spleen-syndrome-herb-n1429-f04281/tree/70accbeec9fcc2f33b8058e1b3bdb4e5c0f355fe>) |
+| 2026 | TCM Index · 虚劳与肾相关证候 · 056e28db · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn1-0008-kidney-involved-lao-consumptive-n1427-032d7b/tree/056e28db9a977cdcd5ef219bde8ee07fedb29c6a>) |
 | 2026 | TCM Index · 肺系病证与气阴两虚证 · 149cd76c · 文件可见 | [记录](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd>) · [版本](<https://huggingface.co/datasets/TCMINDEX/tcm-index-syn2-0001-lung-yin-deficiency-case-n1446-ee35cd/tree/149cd76ce6de55546a930e0b4d0308865a93b906>) |
 | 2026 | TCMLens 中医古籍版本目录 · 07d945db · 文件可见 | [记录](<https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions>) · [版本](<https://huggingface.co/datasets/TCMLens/chinese-medical-classics-editions/tree/07d945db63095435f80aa1e53098554c7d572c4d>) |
 | 2026 | TCMNER2026 中医医案实体识别 · 项目目录 | [记录](<https://ieee-dataport.org/documents/tcmner2026>) · [出处](<https://doi.org/10.21227/s6sh-nc79>) |

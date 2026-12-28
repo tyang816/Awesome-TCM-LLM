@@ -1571,6 +1571,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[{t('脑电分类', 'EEG decoding')}]({index['paper-pmid-31502983']['links']['DOI']}) | "
                      f"[{t('双人脑电', 'Paired EEG')}]({index['ds-eeg-acupuncture-dyads']['links']['DOI']}) · "
                      f"[{t('脑影像与对照组', 'Imaging and controls')}]({guide}) |")
+    if {"paper-zenodo-24750598", "paper-pmid-42649519", "ds-shennongdiet-supplement"} <= index.keys():
+        guide = "data/research/2026-12-28-food-evidence.md" + ("" if zh else "#english")
+        lines.append(f"| {t('追查食药问答的证据', 'Trace food and medicine evidence')} | "
+                     f"[ShiYao-Bench]({index['paper-zenodo-24750598']['links']['DOI']}) · "
+                     f"[ShenNongDiet]({index['paper-pmid-42649519']['links']['DOI']}) | "
+                     f"[{t('补充文档', 'Supplement')}]({index['ds-shennongdiet-supplement']['links']['DOI']}) · "
+                     f"[{t('目录、医案与验证', 'Sources and validation')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "
