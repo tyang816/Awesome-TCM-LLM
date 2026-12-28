@@ -6333,7 +6333,9 @@ course-bucm-qigong-intro-mooc: Beijing University of Chinese Medicine Introducti
 course-gzucm-jinsanzhen-mooc: Guangzhou University of Chinese Medicine Lingnan acupuncture school Jin's Three-Needle therapy course on China University MOOC.
 course-gzucm-schools-cases: Guangzhou University of Chinese Medicine TCM Schools of Thought and Selected Medical Cases course on Xueyin Online.
 course-ynucm-tuina-manipulation: Yunnan University of Chinese Medicine Tuina Manipulation Techniques course on Zhihuishu.
-course-cdutcm-needling-moxibustion-techniques: Chengdu University of TCM Needling and Moxibustion Techniques course on XuetangX.
+course-cdutcm-needling-moxibustion-techniques:
+  summary_en: Chengdu University of TCM Needling and Moxibustion Techniques course on XuetangX.
+  name_en: Needling and moxibustion techniques at Chengdu University of Traditional Chinese Medicine
 course-cdutcm-meridians-acupoints:
   summary_en: Chengdu University of TCM Meridians and Acupoints course on XuetangX.
   name_en: 成都中医药大学《经络腧穴学》国家高等教育智慧教育平台与学堂在线课程（曾芳、梁繁荣等）
@@ -16244,3 +16246,295 @@ tool-cmu-vr-acupuncture:
 education-kyoto-fukushin:
   name_en: Case matching with Kampo simulators at Kyoto University
   summary_en: Both workshops combined video, case matching and palpation practice. The 2026 event also included participants from Kyoto Prefectural University of Medicine.
+paper-pmid-18085147:
+  name_en: '[Measurement and analysis of acupuncture manipulation]'
+  summary_en: The authors review how engineering measurements describe needle movement and the way signals are analysed.
+paper-pmid-21089655:
+  name_en: '[Design and implementation of the platform for clustering analysis on acupuncture manipulation parameters]'
+  summary_en: The team built a platform that groups movements by similarity across recorded parameters.
+paper-pmid-24308192:
+  name_en: '[Research on action features of acupuncturist experts'' acupuncture needle twirling skills]'
+  summary_en: Researchers recorded force and movement on a practice pad across repeated trials with practitioners and novices.
+paper-pmid-18652329:
+  name_en: '[Preliminary research on the standardization of acupuncture manipulation]'
+  summary_en: A recording system helped compare movements that practitioners described with the same technique name.
+paper-pmid-29071901:
+  name_en: '[An Introduction to A Newly-developed "Acupuncture Needle Manipulation Training-evaluation System" Based on Optical Motion Capture Technique]'
+  summary_en: An optical motion capture system records hand movements and provides feedback during practice.
+paper-pmid-30091548:
+  name_en: '[Evolvement of Acupuncture Needle Manipulation Techniques Described in Textbooks of Acupuncture and Moxibustion of Successive Editions]'
+  summary_en: The authors trace how descriptions of movements changed across editions of acupuncture textbooks.
+paper-pmid-41481954:
+  name_en: Rapid identification of adulteration in American ginseng powder using near-infrared spectroscopy combined with machine learning
+  summary_en: The study compares classifiers on 1,680 samples covering several admixtures at four concentration levels.
+paper-pmid-41750876:
+  name_en: 'From Fingerprint Spectra to Intelligent Perception: Research Advances in Spectral Techniques for Ginseng Species Identification'
+  summary_en: This review compares spectral methods for identifying species, tracing origin and estimating chemical constituents in Panax materials.
+paper-pmid-43068610:
+  name_en: Rapid discrimination of Panax notoginseng powder adulteration using FT-NIR spectroscopy combined with chemometrics
+  summary_en: The authors compare preprocessing, feature selection and classification methods for near-infrared spectra of mixed notoginseng powders.
+paper-pmid-42835408:
+  name_en: A growth-year classification model for cultivated ginseng based on feature-decision-level fusion of leaf hyperspectral and RGB image features
+  summary_en: The study combines leaf colour images with hyperspectral features and merges predictions to classify growth years.
+paper-pmid-41197414:
+  name_en: ATR-FTIR spectroscopy coupled with deep learning for the identification and quantitative detection of Panax notoginseng adulteration
+  summary_en: The study compares convolutional networks and transformers for identifying and quantifying admixtures in notoginseng powder.
+paper-pmid-40032453:
+  name_en: Developing a quantitative adulteration discrimination model for forest-grown Panax notoginseng using near-infrared spectroscopy with a dual-branch network
+  summary_en: A study of prepared mixtures combines near-infrared sequences and time–frequency images to estimate proportions in forest-grown notoginseng.
+paper-pmid-39987608:
+  name_en: Non-destructive origin and ginsenoside analysis of American ginseng via NIR and deep learning
+  summary_en: A model uses separate outputs for origin classification and ginsenoside regression from American ginseng spectra.
+paper-pmid-41483668:
+  name_en: Deep learning regression model based on data pairing and pseudo-label fusion for NIR predictive modeling in food and pharmaceutical quality analysis
+  summary_en: DeepSS learns differences between paired spectra and combines pseudo-labels for prediction. Its evaluations include American ginseng.
+paper-pmid-36907229:
+  name_en: Rapid, simultaneous and non-destructive determination of multiple adulterants in Panax notoginseng powder by front-face total synchronous fluorescence spectroscopy
+  summary_en: Fluorescence measurements and partial least squares regression estimate several admixtures in notoginseng powder.
+paper-pmid-39147491:
+  name_en: Rapid and non-destructive identification of Panax ginseng origins using hyperspectral imaging, visible light imaging, and X-ray imaging combined with multi-source data fusion strategies
+  summary_en: The team compares hyperspectral, visible-light and X-ray images for tracing the geographical origin of ginseng.
+paper-pmid-41997678:
+  name_en: 'GAN-FixMatch: A generative-semi-supervised deep learning framework for small-sample quantitative analysis in near-infrared spectroscopy of agricultural and pharmaceutical materials'
+  summary_en: GAN-FixMatch combines generative augmentation with semi-supervised learning for quantitative near-infrared analysis.
+paper-pmid-37976570:
+  name_en: Hyperspectral discrimination of ginseng variety and age from Changbai Mountain area
+  summary_en: Researchers compare support vector machines and spectral angle mapping to distinguish varieties and ages of Changbai Mountain ginseng.
+paper-pmid-37672885:
+  name_en: Geographical origin identification of ginseng using near-infrared spectroscopy coupled with subspace-based ensemble classifiers
+  summary_en: The authors train classifiers on subsets of near-infrared features and study the effects of subspace size and ensemble size.
+paper-pmid-38371692:
+  name_en: Rapid discrimination of Panax ginseng powder adulterated with various root plants by FT-IR spectroscopy coupled with multivariate analysis
+  summary_en: The Korean team uses infrared spectra and multivariate analysis to compare ginseng powder with mixtures containing three other root materials.
+paper-pmid-27077839:
+  name_en: The Application of Vibrational Spectroscopy Techniques in the Qualitative Assessment of Material Traded as Ginseng
+  summary_en: The study compares botanical materials traded under the name ginseng using vibrational spectra and statistical classification.
+paper-pmid-30056357:
+  name_en: Rapid discrimination of Notoginseng powder adulteration of different grades using FT-MIR spectroscopy combined with chemometrics
+  summary_en: The authors examine grade differences and admixture detection in notoginseng powders with mid-infrared spectra and chemometrics.
+paper-pmid-19485229:
+  name_en: 'Infrared authentication of ginseng species: the use of the 2-6PC rule'
+  summary_en: The study evaluates an infrared fingerprint rule for identifying ginseng materials and products.
+paper-pmid-42195865:
+  name_en: A Validation-Driven Explainable Deep Ensemble Framework for Image-Based Saffron Adulteration Detection
+  summary_en: The study combines DenseNet169, ResNet50 and VGG16 for saffron adulteration detection and examines influential image regions.
+paper-pmid-41185342:
+  name_en: Solvent-based mid-infrared spectroscopy paired with modern machine learning approaches for saffron authentication
+  summary_en: Researchers collected 111 authentic samples from six Iranian regions for mid-infrared analysis and machine-learning authentication.
+paper-pmid-42235343:
+  name_en: Flexible electrospun microcone-array SERS swab for rapid on-site detection of saffron adulteration
+  summary_en: The paper examines flexible sampling and enhanced Raman signals for detecting contaminants on irregular saffron surfaces.
+paper-pmid-40792566:
+  name_en: 'Combating saffron fraud: a systematic review of adulteration practices, detection technologies, recommendations and challenges'
+  summary_en: This systematic review compares adulteration types, detection methods and validation conditions across 23 studies.
+paper-pmid-39967086:
+  name_en: Characterizing Chinese saffron Origin, Age and grade using VNlR hyperspectral imaging and Machine learning
+  summary_en: The study examines origin, age and grade of Chinese saffron using visible and near-infrared hyperspectral imaging and machine learning.
+paper-pmid-42994264:
+  name_en: Integrating spectral and image features of hyperspectral imaging for rapid detection of crocins and picrocrocin in saffron
+  summary_en: The study combines image and spectral features to predict crocins and picrocrocin in saffron.
+paper-pmid-35930958:
+  name_en: An action recognition method for manual acupuncture techniques using a tactile array finger cot
+  summary_en: A tactile array finger cot recorded movements from 15 practitioners for classification from contact signals.
+paper-pcvm-herbal-2025:
+  name_en: A Study on Image Recognition of Chinese Herbal Medicine Based on Probabilistic Convolution Voting Model
+  summary_en: The study compares pretrained networks and combines predictions through voting for herbal image classification.
+paper-hkbu-yam-nir:
+  name_en: Hierarchical classification of sulfur-fumigated yam slices by near-infrared spectroscopy combining ensemble learning and 1D-CNN
+  summary_en: A study of 2,353 yam slices first distinguishes untreated from fumigated material and then uses a 1D convolutional network to distinguish the two treated groups.
+paper-cuhk-haptic-2004:
+  name_en: A haptic needle manipulation simulator for chinese acupuncture learning and training
+  summary_en: A conference paper from the Chinese University of Hong Kong describes a virtual learning environment that couples 3D scenes with force feedback.
+pat-cn114755198a:
+  name_en: Terahertz spectra for tracing notoginseng origins
+  summary_en: The application compares time-domain terahertz spectra from different origins and optimises a classifier.
+  orgs_en:
+  - Guilin University of Electronic Technology
+pat-cn115131293b:
+  name_en: Combining laser spectra and images for slice provenance
+  summary_en: The system combines features from laser-induced breakdown spectra and corresponding images to trace medicinal slices.
+  orgs_en:
+  - Zhejiang University of Technology
+pat-cn110376153b:
+  name_en: Tracing commercial saffron with infrared spectra and a neural network
+  summary_en: The patent describes an infrared workflow that uses a radial basis function network to predict saffron origin.
+  orgs_en:
+  - Huzhou Central Hospital
+pat-cn113989525a:
+  name_en: Patch-based hyperspectral classification of medicinal materials
+  summary_en: The method selects informative bands and derives convolution kernels from local image patches to classify medicinal materials.
+  orgs_en:
+  - Hunan University
+pat-cn102636452b:
+  name_en: Near-infrared classification of wild and crafted ginseng
+  summary_en: The patent uses principal components of near-infrared spectra to classify intact wild and crafted specimens.
+  orgs_en:
+  - Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences
+pat-cn108593825b:
+  name_en: Searching mass spectra for differences between red and white ginseng
+  summary_en: The method aligns chromatographic and mass spectral features to distinguish red and white ginseng products.
+  orgs_en:
+  - Dalian Institute of Chemical Physics, Chinese Academy of Sciences
+pat-kr101445303b1:
+  name_en: Markers for the origin and age of processed ginseng
+  summary_en: The Korean team examines markers for estimating origin or age in white and red ginseng products.
+  orgs_en:
+  - Korea Research Institute of Bioscience and Biotechnology
+pat-cn107132194a:
+  name_en: Distinguishing notoginseng from lookalikes with UV-visible spectra
+  summary_en: The application applies chemical pattern recognition to ultraviolet and visible spectra of notoginseng and potential substitutes.
+  orgs_en:
+  - Tianjin Polytechnic University
+pat-cn117132843a:
+  name_en: Classifying wild, forest-grown and garden-grown ginseng
+  summary_en: The system combines two model decisions from principal components of shortwave near-infrared images.
+  orgs_en:
+  - Changchun University of Chinese Medicine
+pat-kr20120054803a:
+  name_en: Estimating ginseng age from NMR data
+  summary_en: The two university teams combine proton NMR signals with multivariate statistics to classify ginseng by age.
+  orgs_en:
+  - Chung-Ang University Industry-Academic Cooperation Foundation
+  - Korea University Research and Business Foundation
+pat-cn113080853b:
+  name_en: Recognising manual acupuncture movements from tactile signals
+  summary_en: A sensor records contact signals at the fingers and the system classifies movements from extracted features.
+  orgs_en:
+  - Beijing University of Chemical Technology
+pat-cn106991889a:
+  name_en: A training mannequin with contact sensors at several levels
+  summary_en: The mannequin uses contacts, counts and angular readings to provide feedback during practice.
+  orgs_en:
+  - Guiyang College of Traditional Chinese Medicine
+pat-cn117953758a:
+  name_en: Multi-camera tracking for simulated acupuncture practice
+  summary_en: One main and two auxiliary cameras view the practice area from different directions.
+  orgs_en:
+  - Chengdu Zhishu Yilian Technology Co Ltd
+pat-cn120183046b:
+  name_en: Accounting for posture differences in movement trajectories
+  summary_en: The system compares key positions in recorded movements and adjusts the trajectory measure for posture differences.
+  orgs_en:
+  - Wallach Dalian Intelligent Technology Co Ltd
+pat-cn113763793a:
+  name_en: Sensor feedback for practice on an acupoint model
+  summary_en: A marked model uses sensors at target locations to assess performance during practice.
+  orgs_en:
+  - Heilongjiang University of Chinese Medicine
+pat-kr20160064771a:
+  name_en: Determining the origin of red ginseng concentrate by near-infrared spectroscopy
+  summary_en: The method uses near-infrared reflectance spectra to distinguish sources of red ginseng concentrates.
+  orgs_en:
+  - National Agricultural Products Quality Management Service, Republic of Korea
+  - Rural Development Administration, Republic of Korea
+person-haut-yang-yu:
+  name_en: Yu Yang
+  summary_en: Yu Yang studies spectral analysis for quality assessment of medicinal materials and grain. The university lists a small-sample project and the GAN-FixMatch paper.
+  orgs_en:
+  - Henan University of Technology
+person-buct-su-chong:
+  name_en: Chong Su
+  summary_en: Chong Su leads a laboratory for intelligent medical instruments and Chinese medicine equipment. The team studies tactile arrays, video and movement trajectories.
+  orgs_en:
+  - Beijing University of Chemical Technology
+person-cuhk-heng-pheng-ann:
+  name_en: Pheng-Ann Heng
+  summary_en: His work covers medical AI, virtual reality and surgical simulation. Two 2004 publications describe haptic simulation for acupuncture.
+  orgs_en:
+  - The Chinese University of Hong Kong
+person-cuhk-sun-hanqiu:
+  name_en: Hanqiu Sun
+  summary_en: The university page documents work in virtual environments and computer graphics. Her acupuncture simulation papers combine 3D interaction and force feedback.
+  orgs_en:
+  - The Chinese University of Hong Kong
+person-cdutcm-zhao-ling:
+  name_en: Ling Zhao
+  summary_en: Ling Zhao studies acupuncture and pain. The university lists teaching in acupuncture therapeutics and needling and moxibustion techniques.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+person-cdutcm-liang-fanrong:
+  name_en: Fanrong Liang
+  summary_en: The faculty lists research on point sensitisation and teaching in acupuncture and selected classical texts. Public course records identify co-instructors.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+hf-dima806-herbs:
+  name_en: dima806 ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Amla and Curry.
+hf-yadnyeshkhotre2001-herbs:
+  name_en: yadnyeshkhotre2001 ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Ashwagandha and Basale.
+hf-janr317-herbs:
+  name_en: JanR317 ViT with 99 medicinal plant labels
+  summary_en: This 224 × 224 ViT assigns Ginger to 0 and includes all 52 names in the smaller dima806 vocabulary.
+hf-rahulgawade-herbs:
+  name_en: rahulgawade ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Aloevera and Jackfruit.
+hf-hom-ksd-herbs:
+  name_en: Hom-ksd ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Doddapatre and Ganike.
+hf-ayush7871-herbs:
+  name_en: Ayush7871 ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Jackfruit and Ashoka.
+hf-tayyab786-herbs:
+  name_en: tayyab786 ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Doddpathre and Arali.
+hf-ak1818-herbs:
+  name_en: AK1818 ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Amla and Curry.
+hf-hareeshr-herbs:
+  name_en: hareeshr ViT for 52 medicinal plant labels
+  summary_en: This ViT takes 224 × 224 images. Indices 0 and 1 denote Amla and Curry.
+hf-s1pitz-herbs:
+  name_en: s1pitz ConvNeXt for 100 medicinal plant classes
+  summary_en: Labels pair scientific and common names. Class 0 is okra. The processor sets the shortest edge to 224 pixels.
+hf-arko007-saffron:
+  name_en: Saffron Verify ConvNeXt for three image labels
+  summary_en: The 512 × 512 ConvNeXt distinguishes Lacha, Mogra and adulterated samples. Its reported 98.96% uses 192 augmented validation images derived from 41 originals.
+ds-ginseng-optical:
+  name_en: Optical Constants of Ginseng Tablets
+  summary_en: The deposit provides terahertz optical constants and labels for comparing feature combinations and ensemble classification.
+ds-ginseng-complex:
+  name_en: Complex Refractive Indices of Ginseng/American Ginseng Tablets
+  summary_en: There are 42 computed records. Headers use G and AG to distinguish the two groups and include internal IDs.
+ds-medicinalleafbd:
+  name_en: 'MedicinalLeafBD: A complete image dataset for classification of medicinal plant leaves found in Bangladesh'
+  summary_en: The team collected 8,500 leaf images across 20 plant classes and four locations from March to June 2025.
+ds-mpbd-18:
+  name_en: 'MPBD-18: A Large-Scale Real-World Medicinal Plant Image Dataset from Bangladesh for Automated Plant Species Identification'
+  summary_en: The collection contains 17,383 images from 18 plant classes photographed in different settings in Dhaka.
+ds-medileaf-23:
+  name_en: 'MediLeaf-23: Leaf Images of 23 Medicinal Plant Categories Collected in Bangladesh'
+  summary_en: The 9,817 photographs cover 23 plant groups collected in a university garden in Dhaka in September and October 2026.
+ds-ginseng-reid:
+  name_en: Ginseng Dataset For re-ID
+  summary_en: Version 2 contains 1,075 high-resolution JPEGs of 271 roots. Each folder shows one specimen in different orientations.
+ds-saffron-db:
+  name_en: 'Saffron-DB: A High-Resolution Image Dataset for Saffron Quality Control, Classification, and Automated Assessment Using Image Analysis and Deep Learning'
+  summary_en: The 318 specimens account for 318 original JPEGs, 214 raw files and 1,590 augmented images, totalling 2,122 files.
+ds-indian-leaves-v3:
+  name_en: Indian Medicinal Leaves Image Datasets
+  summary_en: Version 3 contains images of Indian medicinal plants taken against varied backgrounds without a fixed scene.
+ds-leaf-disease-bd:
+  name_en: Medicinal Plant Leaf Disease Dataset
+  summary_en: The Noakhali collection covers Kalanchoe pinnata, neem and holy basil across 2,547 leaf images.
+ds-hf-dimpsar:
+  name_en: AgML DIMPSAR medicinal plant classification
+  summary_en: The AgML version lists 5,945 rows and 40 labels and identifies the Indian medicinal plant collection as its source.
+ds-hf-holy-basil:
+  name_en: Inria leaf health classification across three medicinal plants
+  summary_en: Despite the holy basil title, the 12 labels span several species including neem. The release has 2,547 rows.
+ds-hf-simpd:
+  name_en: Inria SIMPD classification release
+  summary_en: The converted release lists 20 labels and 2,513 rows, with a link to the South Indian collection.
+ds-hf-ginseng-reid:
+  name_en: Inria ginseng identification classification release
+  summary_en: The conversion has 1,182 rows and 292 classes. The original version 2 reports 1,075 labelled images of 271 roots.
+ds-hf-saffron-db:
+  name_en: Inria classification release of Moroccan saffron JPEGs
+  summary_en: There are 318 rows with three original JPEG folder codes beginning 101B, 102B and 103B.
+ds-hf-saffron-verify:
+  name_en: Saffron Verify training and validation image listing
+  summary_en: The directories contain 167 training and 41 validation images for Lacha, Mogra and adulterated samples.
+tool-mediflora-study:
+  name_en: Medicinal plant identification training and plotting code
+  summary_en: The linked repository lists model definitions, baselines, a run script and plotting code.

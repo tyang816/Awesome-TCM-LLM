@@ -2,17 +2,17 @@
 
 中文 · [English](README_EN.md) ｜ [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**4,964 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**5,046 条资料** · 更新于 2026-12-28 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 2258](wiki/Papers.md) · [综述 288](wiki/Surveys.md) · [附代码 82](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 617](wiki/Datasets.md) · [版本与访问 617](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
-| **选模型** | [模型与产品 171](wiki/Models.md) · [中医权重入口 76](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
+| **查论文** | [论文与工具 2290](wiki/Papers.md) · [综述 290](wiki/Surveys.md) · [附代码 82](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 632](wiki/Datasets.md) · [版本与访问 632](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **选模型** | [模型与产品 182](wiki/Models.md) · [中医权重入口 87](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
-| **找导师** | [按地区与机构 653](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **找导师** | [按地区与机构 659](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [公开课 193](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 475](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **追踪进展** | [专利 491](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
 **按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 281](wiki/Topics.md#catalog-topic-2) · [脉象 82](wiki/Topics.md#catalog-topic-3) · [针灸 243](wiki/Topics.md#catalog-topic-4) · [安全评价 66](wiki/Topics.md#catalog-topic-5)
 
@@ -64,7 +64,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 复现呼吸系统辨证实验 | [LEAF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full) · [脚本和特征表](https://zenodo.org/records/22994254) | [从 54,152 条病历中选出 3,253 条](data/research/2026-12-27-leaf-replication.md) |
 | 看懂证候分组 | [隐树分析六步](https://doi.org/10.1016/j.phymed.2022.154392) · [Lantern](https://cse.hkust.edu.hk/~lzhang/tcm/resource.html) | [从症状清单到隐树与计分](data/research/2026-12-28-syndrome-patterns.md) |
 | 评估 AI 模拟问诊 | [模拟患者](https://doi.org/10.13048/jkm.24013) · [评分与反馈](https://doi.org/10.13048/jkm.24067) | [考试与评分表](data/research/2026-12-28-clinical-teaching.md) · [模拟训练与反馈](data/research/2026-12-28-simulation.md) |
-| 用照片识别药用植物和饮片 | [原图与物种](https://doi.org/10.57760/sciencedb.013q9) · [增量评测](https://doi.org/10.5281/zenodo.25017102) | [选图与评分](data/research/2026-12-28-herbal-images.md) · [越南标签对照](data/research/2026-12-28-herbal-labels.md) |
+| 用照片识别药用植物和饮片 | [原图与物种](https://doi.org/10.57760/sciencedb.013q9) · [增量评测](https://doi.org/10.5281/zenodo.25017102) | [选图评分](data/research/2026-12-28-herbal-images.md) · [越南标签](data/research/2026-12-28-herbal-labels.md) · [真伪与产地](data/research/2026-12-28-herbal-auth.md) |
 | 追溯舌照、脉搏波和腹诊数据 | [舌色标准](https://www.iso.org/standard/70523.html) · [腕脉与心电](https://pubmed.ncbi.nlm.nih.gov/40800731/) | [设备、数据、师承和论文](data/research/2026-12-28-diagnostic-evidence.md) |
 | 复核中医大模型成绩 | [KampoBench](https://github.com/medicalcloud/kampobench/tree/322623d45428a15df44d820d7f7e366c0e4d70c7) · [MTCMB](https://github.com/Wayyuanyuan/MTCMB/tree/faffd813c67fe012cef74277a23270d5dd6db9b8) | [15 个工具的版本、评分方法与许可](data/research/2026-12-28-benchmark-reproduction.md) |
 | 比较辨证与药名预测 | [TCM-TBOSD](https://aclanthology.org/2025.ccl-2.45/) · CCL 2025 | [四篇报告对照](data/research/2026-12-27-ccl-and-patents.md) · [数据申请](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md) · [主站解读（需登录）](https://tcmlm.cn/items/tcm-tbosd/) |
@@ -266,7 +266,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 </details>
 
 <details>
-<summary>Hugging Face 上的其他尺寸和 GGUF（65）</summary>
+<summary>Hugging Face 上的其他尺寸和 GGUF（76）</summary>
 
 - **知微 ZhiWei-TCM 0.8B** · `权重可见` — 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **知微 ZhiWei-TCM 27B** · `权重可见` — 知微 27B 基于 Qwen3.5-27B。可选择原版权重、量化版 GGUF，或需搭配底座使用的 LoRA 增量文件。模型卡限制商业使用。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -288,11 +288,13 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **越南药材图像分类 Duoclieu（104 个标签）** · `权重可见` — 模型用视觉 Transformer 分类。配置列出 104 个标签，目录有一份 safetensors 权重。图像处理器将图片缩放至 224 × 224，再缩放像素值和归一化。未查到权重许可。 [[资料页](https://huggingface.co/Tunghoangtrung/Duoclieu)] [[固定版本](https://huggingface.co/Tunghoangtrung/Duoclieu/tree/f1d1be60b9295023c7e50e99398c7d905c125c12)] [[类别表](https://huggingface.co/Tunghoangtrung/Duoclieu/blob/f1d1be60b9295023c7e50e99398c7d905c125c12/config.json)] [[图像处理](https://huggingface.co/Tunghoangtrung/Duoclieu/blob/f1d1be60b9295023c7e50e99398c7d905c125c12/preprocessor_config.json)]
 - **岐黄 AI · LSAN 中医分类模型** · `权重可见` — 用标签注意力网络做中医分类研究，附 PyTorch 权重和词表说明。模型卡未公布完整标签定义或独立测评。 [[LSAN](https://huggingface.co/zw1223/qihuang-ai-model)]
 - **小道 (Dao1)** · `权重可见` — 小道使用 Qwen3 的混合专家架构。30B 表示总参数约 300 亿，每次计算激活约 30 亿。目录列出 13 个权重分片。 [[模型](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)] [[版本 931d8507](https://huggingface.co/CMLM/Dao1-30b-a3b/tree/931d85072cd42c9e002ff69eb5dc1a2adbe3dca3)]
+- **西红花图像分类模型 Saffron Verify** · `权重可见` — 模型卡列出 512 × 512 输入，区分 Lacha、Mogra 和掺假样本。作者报告的 98.96% 来自增强后的 192 个验证样本，原目录只有 41 张验证图。 [[资料页](https://huggingface.co/Arko007/saffron-verify-pretrained)] [[固定版本](https://huggingface.co/Arko007/saffron-verify-pretrained/tree/7f0437393cb7d6a0ea7df4c564c7861a2976e631)] [[模型说明](https://huggingface.co/Arko007/saffron-verify-pretrained/blob/7f0437393cb7d6a0ea7df4c564c7861a2976e631/README.md)]
 - **杏核内经推理模型** · `权重可见` — 杏核 1.2 基于 Qwen3.5-9B，训练后将新增参数合入底座。原发布者还提供五种 GGUF 文件，可按推理环境选择。 [[模型](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)] [[版本 e2efac2f](https://huggingface.co/zsyjsld/Xinghe1.2-9B/tree/e2efac2f264a344c4f57d45853d478f958ef702f)] [[版本 83ebe445](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF/tree/83ebe44589a4a849a039e57b453b87d02d379ffa)]
 - **ABL-TCM 中医实体识别实验权重** · `权重可见` — 24 个参数文件对应多组模型和消融实验。复算表 3 至表 5 要向作者申请主数据。复算表 6 可配合天池数据和公开权重，完整重训还要核对额外文件。 [[权重](https://huggingface.co/henry1211/ABL-TCM)] [[代码](https://github.com/Zshiner/ABL-TCM)] [[论文](https://doi.org/10.1109/access.2024.3454278)] [[权重目录说明](https://huggingface.co/henry1211/ABL-TCM/blob/dbc371f1c834d6381716b88c6c7d1fa33b97c57d/README.md)] [[复算步骤](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md)]
 - **DeepPulse M3 · 中医段落检索** · `权重可见` — 基于 BGE-M3 微调，按语义查找医学文献片段。配置列出 XLM-RoBERTa 架构和 1,024 的隐藏层宽度。 [[模型](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3)] [[版本 a7e0fbfb](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3/tree/a7e0fbfb496b7153eab736184af8ee344e6faa8f)] [[模型配置](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3/blob/a7e0fbfb496b7153eab736184af8ee344e6faa8f/config.json)]
 - **DeepPulse 0.6B · 中医段落检索** · `权重可见` — 发布方从 Qwen3-Embedding-0.6B 微调，用于按问题查找相关医学段落。模型配置中的隐藏层宽度为 1,024。 [[模型](https://huggingface.co/PneumaAI/DeepPulse-Embedding-0.6b)] [[版本 3cc142bc](https://huggingface.co/PneumaAI/DeepPulse-Embedding-0.6b/tree/3cc142bc6acd063364e3d749fb822919544d33bb)] [[模型配置](https://huggingface.co/PneumaAI/DeepPulse-Embedding-0.6b/blob/3cc142bc6acd063364e3d749fb822919544d33bb/config.json)]
 - **深度把脉 (DeepPulse)** · `权重可见` — DeepPulse 0.1 提供指令版和推理版。两者均采用 Qwen3-Next 架构，各有 40 个权重分片。比较结果时要写清所用版本。 [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)] [[版本 d042a278](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1/tree/d042a278557ea3d84512cf39043c4defe4a42e39)] [[版本 af26eafb](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1/tree/af26eafbce9fbfd9ff0e6c10f2cf61a1ebb586ce)]
+- **s1pitz 的百类药用植物识别模型** · `权重可见` — 标签同时列学名和常用名，例如第 0 号是秋葵。预处理文件把短边设为 224 像素。 [[资料页](https://huggingface.co/s1pitz/convnext-medicinal-plants)] [[固定版本](https://huggingface.co/s1pitz/convnext-medicinal-plants/tree/9a94ea6e858e8cc852f646c6779f2f2669dc22af)] [[配置](https://huggingface.co/s1pitz/convnext-medicinal-plants/blob/9a94ea6e858e8cc852f646c6779f2f2669dc22af/config.json)] [[图像预处理](https://huggingface.co/s1pitz/convnext-medicinal-plants/blob/9a94ea6e858e8cc852f646c6779f2f2669dc22af/preprocessor_config.json)]
 - **NYCU 中医证型重排 · Qwen3 Reranker** · `权重可见` — 拿到候选证型后，按与病例的相关程度重新排序。发布页列出 0.6B 权重。项目文档中的 4B 训练示例没有对应的公开权重链接。 [[0.6B Reranker](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD)] [[代码](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **NYCU 中医证型检索 · Qwen3 Embedding** · `权重可见` — 把病例和证型转成可比较的向量，用来找出相关证型。0.6B 版有一个权重文件，4B 版分两片。项目另附训练和检索评估说明。 [[0.6B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD)] [[4B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD)] [[代码](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **AYUSH 七类药用植物叶片识别** · `权重可见` — 模型用 Xception 给叶片照片分类。配置指定 299 像素输入，七个标签包含姜、姜黄和印度楝。 [[资料页](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier)] [[固定版本](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/tree/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8)] [[模型说明](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/blob/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8/README.md)] [[配置](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/blob/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8/config.json)]
@@ -319,6 +321,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **TCMConverse-7B-SFT** · `权重可见` — 以 Qwen2.5-7B-Instruct 为底座做中医问答微调，共 4 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 [[模型](https://huggingface.co/cduoduo/TCMConverse-7B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-4B-SFT** · `权重可见` — 以 Qwen1.5-4B-Chat 为底座做中医问答微调，共 2 个权重分片。作者称训练使用完整的 TCM_19W 数据，公开链接只提供其中一部分。 同一作者的 DPO、PPO 两页仅有说明，未列出权重。 [[模型](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[部分训练数据](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)] [[DPO 说明](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment)] [[PPO 说明](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment)]
 - **ViT-384 舌象特征识别** · `权重可见` — 三个版本均用于辨识裂纹、红点和齿痕。新增的两款分别以 ViT Base 16 和 ViT Large 32 为底座。三份权重不同，未确认同一独立测试集上的表现。 [[ViT-384](https://huggingface.co/e1010101/vit-384-tongue-image)] [[ViT Base 16 · augmented](https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented)] [[ViT Large 32](https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented)] [[相关图像](https://huggingface.co/datasets/e1010101/tongue-images-384)]
+- **dima806 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Amla，第 1 号是 Curry。 [[资料页](https://huggingface.co/dima806/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/dima806/medicinal_plants_image_detection/tree/ee9577b422c1e26c2db18b010572cfea6db66d6c)] [[配置](https://huggingface.co/dima806/medicinal_plants_image_detection/blob/ee9577b422c1e26c2db18b010572cfea6db66d6c/config.json)] [[图像预处理](https://huggingface.co/dima806/medicinal_plants_image_detection/blob/ee9577b422c1e26c2db18b010572cfea6db66d6c/preprocessor_config.json)]
 - **Laimaimai 越南语药材图像分类（78 类）** · `权重可见` — 这份 78 类模型的第 74 号输出为 78_Cam_thao_day。与 77 类表相比，后面三个标签的位置都向后移动了一位。 [[资料页](https://huggingface.co/Laimaimai/herbal_identification)] [[固定版本](https://huggingface.co/Laimaimai/herbal_identification/tree/d96f404b9cedeb227af3eb4215ce5c2a464c4313)] [[类别表](https://huggingface.co/Laimaimai/herbal_identification/blob/d96f404b9cedeb227af3eb4215ce5c2a464c4313/config.json)] [[图像处理](https://huggingface.co/Laimaimai/herbal_identification/blob/d96f404b9cedeb227af3eb4215ce5c2a464c4313/preprocessor_config.json)] [[文件清单](https://huggingface.co/Laimaimai/herbal_identification/tree/d96f404b9cedeb227af3eb4215ce5c2a464c4313)]
 - **ShangHanLun · Llama 3.1 微调与两种 GGUF 文件** · `权重可见` — 同一项目同时列出秩为 16 的 LoRA 权重、F16 和 Q4_K_M 两种 GGUF 文件。配置指向 Llama 3.1 8B Instruct 的四位版本。 [[模型](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun)] [[版本 f3461c2e](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/tree/f3461c2ec4810797e560de94f37df7277e92ae4d)] [[微调配置 1](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/blob/f3461c2ec4810797e560de94f37df7277e92ae4d/adapter_config.json)]
 - **LongLe3102000 v3 越南语药材图像分类（77 类）** · `权重可见` — v3 与同一账号的另一份分类器使用相同的 77 项标签顺序，权重文件标识不同。两份均按 224 × 224 输入。 [[资料页](https://huggingface.co/LongLe3102000/herbal_identification_v3)] [[固定版本](https://huggingface.co/LongLe3102000/herbal_identification_v3/tree/9cda562f92798c6772db41681baaab13cf9f8b4d)] [[类别表](https://huggingface.co/LongLe3102000/herbal_identification_v3/blob/9cda562f92798c6772db41681baaab13cf9f8b4d/config.json)] [[图像处理](https://huggingface.co/LongLe3102000/herbal_identification_v3/blob/9cda562f92798c6772db41681baaab13cf9f8b4d/preprocessor_config.json)] [[文件清单](https://huggingface.co/LongLe3102000/herbal_identification_v3/tree/9cda562f92798c6772db41681baaab13cf9f8b4d)]
@@ -326,11 +329,19 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **funkepal 药用植物图像分类与非植物标签** · `权重可见` — 模型有 41 个输出，第 32 号是 Not_a_plant。统计植物类别时要把这个标签单独列出。 [[资料页](https://huggingface.co/funkepal/vit-medicinal-plant-finetune)] [[固定版本](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/tree/fdefbffedb6798b982684e8a67d55a87957c13e6)] [[模型说明](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/README.md)] [[配置](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/config.json)]
 - **仲景 2 · CMLL 发布版本** · `权重可见` — 1.8B 可查合并版、4bit 版和 GGUF 文件。0.5B 的两组 LoRA 需要配合 Qwen1.5-0.5B-Chat，主权重文件不同。仓库中的训练中间版本未单列。 [[1.8B merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)] [[1.8B 4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit)] [[0.5B LoRA](https://huggingface.co/CMLL/ZhongJing-2-0_5b1)] [[1.8B GGUF](https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF)] [[0.5B LoRA 2](https://huggingface.co/CMLL/ZhongJing-2-0_5b2)]
 - **HWTCMNER · 中医术语识别** · `权重可见` — 从文本中标出来源、方剂、证型、病名、症状和本草六类实体。配置包含 12 个起始或延续标签和 1 个实体外标签。 [[模型](https://huggingface.co/Monor/hwtcmner)] [[版本 d61d95ac](https://huggingface.co/Monor/hwtcmner/tree/d61d95ac41ef68d455a0571ac7d6b96dbb6f7299)] [[模型配置](https://huggingface.co/Monor/hwtcmner/blob/d61d95ac41ef68d455a0571ac7d6b96dbb6f7299/config.json)]
+- **hareeshr 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Amla，第 1 号是 Curry。 [[资料页](https://huggingface.co/hareeshr/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/hareeshr/medicinal_plants_image_detection/tree/237c5204982511aee0b17bf7adfc307078551f6f)] [[配置](https://huggingface.co/hareeshr/medicinal_plants_image_detection/blob/237c5204982511aee0b17bf7adfc307078551f6f/config.json)] [[图像预处理](https://huggingface.co/hareeshr/medicinal_plants_image_detection/blob/237c5204982511aee0b17bf7adfc307078551f6f/preprocessor_config.json)]
+- **AK1818 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Amla，第 1 号是 Curry。 [[资料页](https://huggingface.co/AK1818/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/AK1818/medicinal_plants_image_detection/tree/6ef3bac3bd22a9457ee6dc22a713977687d73bbf)] [[配置](https://huggingface.co/AK1818/medicinal_plants_image_detection/blob/6ef3bac3bd22a9457ee6dc22a713977687d73bbf/config.json)] [[图像预处理](https://huggingface.co/AK1818/medicinal_plants_image_detection/blob/6ef3bac3bd22a9457ee6dc22a713977687d73bbf/preprocessor_config.json)]
 - **MedChatZH** · `权重可见` — 作者提供 Safetensors 和 PyTorch 两种格式的权重文件，每个约 14 GB。按加载工具选择一种即可。另有第三方提供 12 个 GGUF 文件，量化效果需单独评测。项目限定非商业研究用途。 [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[代码](https://github.com/tyang816/MedChatZH)] [[配套论文](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[第三方 GGUF](https://huggingface.co/mradermacher/MedChatZH-GGUF)] [[版本 7f285beb](https://huggingface.co/tyang816/MedChatZH/tree/7f285beb0fdceb2c7358e1a27d43b1277c35d2ab)] [[版本 bb7b8708](https://huggingface.co/mradermacher/MedChatZH-GGUF/tree/bb7b87081c935615cdae5dc896058bfa5f818c96)]
 - **TCMChat** · `权重可见` — ZJUFanLab 把 TCMChat-600k 的预训练与指令微调文件分别放在 pretrain 和 sft 目录，选择时要同时记录目录名和仓库版本。 [[TCMChat-600k](https://huggingface.co/ZJUFanLab/TCMChat-600k)] [[版本 fe48b065](https://huggingface.co/ZJUFanLab/TCMChat-600k/tree/fe48b0658edca575ffac004d7de18b9883a8d59d)]
 - **灵丹** · `权重可见` — 原团队的灵丹 13B 底座和处方版各有 3 个权重分片。第三方另外提供 12 个底座 GGUF 文件和 11 个处方版 GGUF 文件。 [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)] [[代码](https://github.com/TCMAI-BJTU/LingdanLLM)] [[13B 处方版 GGUF](https://huggingface.co/mradermacher/Lingdan-13B-PR-GGUF/tree/f29d330eca0acb7d2b6036405e3b68a1e0f2ce11)] [[13B 底座 GGUF](https://huggingface.co/mradermacher/Lingdan-13B-Base-GGUF/tree/554ef29e665742ad61737a9392ab4643b9843c9a)]
 - **ChatTCM全参SFT版** · `权重可见` — ChatTCM 在同团队的预训练版本上继续学习指令与回答。目录列出四个权重分片，训练数据另有独立入口。 [[模型](https://huggingface.co/SylvanL/ChatTCM-7B-SFT)] [[版本 af1efcad](https://huggingface.co/SylvanL/ChatTCM-7B-SFT/tree/af1efcad5902405f98a062734ee9f1cf5b4ebebe)]
 - **ChatTCM** · `权重可见` — ChatTCM 的第一阶段从 Qwen2-7B-Instruct 出发，用中医语料继续预训练。本版列出六个权重分片，另有后续指令微调版。 [[ChatTCM-7B-Pretrain](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain)] [[版本 a3257079](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain/tree/a3257079370fea7ac3c7743a1490b457411d6d71)]
+- **rahulgawade 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Aloevera，第 1 号是 Jackfruit。 [[资料页](https://huggingface.co/rahulgawade/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/rahulgawade/medicinal_plants_image_detection/tree/f7f1a71fc10d89986dcbb0542cd63f02556aa467)] [[配置](https://huggingface.co/rahulgawade/medicinal_plants_image_detection/blob/f7f1a71fc10d89986dcbb0542cd63f02556aa467/config.json)] [[图像预处理](https://huggingface.co/rahulgawade/medicinal_plants_image_detection/blob/f7f1a71fc10d89986dcbb0542cd63f02556aa467/preprocessor_config.json)]
+- **tayyab786 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Doddpathre，第 1 号是 Arali。 [[资料页](https://huggingface.co/tayyab786/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/tayyab786/medicinal_plants_image_detection/tree/37da1953167166f29319bbfb36ae5fe97e7ff254)] [[配置](https://huggingface.co/tayyab786/medicinal_plants_image_detection/blob/37da1953167166f29319bbfb36ae5fe97e7ff254/config.json)] [[图像预处理](https://huggingface.co/tayyab786/medicinal_plants_image_detection/blob/37da1953167166f29319bbfb36ae5fe97e7ff254/preprocessor_config.json)]
+- **Ayush7871 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Jackfruit，第 1 号是 Ashoka。 [[资料页](https://huggingface.co/Ayush7871/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/Ayush7871/medicinal_plants_image_detection/tree/009da15aa78eb1fbe066bad13d359797dbbc5acc)] [[配置](https://huggingface.co/Ayush7871/medicinal_plants_image_detection/blob/009da15aa78eb1fbe066bad13d359797dbbc5acc/config.json)] [[图像预处理](https://huggingface.co/Ayush7871/medicinal_plants_image_detection/blob/009da15aa78eb1fbe066bad13d359797dbbc5acc/preprocessor_config.json)]
+- **Hom-ksd 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Doddapatre，第 1 号是 Ganike。 [[资料页](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection/tree/baeb2cd857f199e8aa9d866024c3f98421c1e195)] [[配置](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection/blob/baeb2cd857f199e8aa9d866024c3f98421c1e195/config.json)] [[图像预处理](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection/blob/baeb2cd857f199e8aa9d866024c3f98421c1e195/preprocessor_config.json)]
+- **JanR317 的 99 类药用植物识别模型** · `权重可见` — 模型按 224 × 224 像素图像分类，0 号为姜（Ginger）。另一个常见版本的 52 个标签名都能在这里找到。 [[资料页](https://huggingface.co/JanR317/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/JanR317/medicinal_plants_image_detection/tree/395a9c1d8c2e51008ba10ab3134c0c9c1952f8fe)] [[配置](https://huggingface.co/JanR317/medicinal_plants_image_detection/blob/395a9c1d8c2e51008ba10ab3134c0c9c1952f8fe/config.json)] [[图像预处理](https://huggingface.co/JanR317/medicinal_plants_image_detection/blob/395a9c1d8c2e51008ba10ab3134c0c9c1952f8fe/preprocessor_config.json)]
+- **yadnyeshkhotre2001 的 52 类药用植物识别模型** · `权重可见` — 输入为 224 × 224 像素。第 0 号是 Ashwagandha，第 1 号是 Basale。 [[资料页](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection)] [[固定版本](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection/tree/b3a412b42733fddf935f62f4d60f1775ef12c1a0)] [[配置](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection/blob/b3a412b42733fddf935f62f4d60f1775ef12c1a0/config.json)] [[图像预处理](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection/blob/b3a412b42733fddf935f62f4d60f1775ef12c1a0/preprocessor_config.json)]
 - **五种中药图像分类示例** · `权重可见` — 页面展示百合、党参、枸杞、槐花、金银花的样图和分类权重，未交代如何划分训练集与测试集。 [[模型](https://huggingface.co/Bazaar/cv_chinese_medicine_classification)]
 - **神农** · `文件可见` — 神农基于 LLaMA，发布的是秩为 16 的 LoRA 增量权重。模型卡列出配套的神农 v0.2 指令数据和生成方法。 [[ShenNong-TCM-LLM](https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM)] [[训练数据](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
 
@@ -346,17 +357,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 2258 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 2290 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（30）：问诊流程、多智能体
 - **多模态 / 四诊**（152）：舌、面、脉
 - **RAG / 知识图谱**（132）：检索和医案、方剂图谱
-- **处方 / 组方**（184）：荐药、组方、药对
+- **处方 / 组方**（205）：荐药、组方、药对
 - **抽取 / 编码器**（17）：NER、关系抽取、BERT 类编码器
 - **评测论文**（148）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（36）：编目、门户、可运行工具
 - **其他方法**（507）：对齐、提示、专科任务
-- **更早的工作**（1052）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（1063）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -366,9 +377,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 617 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 632 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（125） · 中药组方 / 提取物（64） · 临床结构化 / 处方（30） · 通用中文医疗（15） · 东亚传统医学（210） · 原始书籍 / 预训练语料（28） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（140） · 中药组方 / 提取物（64） · 临床结构化 / 处方（30） · 通用中文医疗（15） · 东亚传统医学（210） · 原始书籍 / 预训练语料（28） · 评测基准（59） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -378,7 +389,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>综述</summary>
 
 
-完整列表共 288 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 290 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -394,13 +405,13 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 653 份人物档案，其中 280 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 659 份人物档案，其中 284 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 
 | 分类 | 人数 |
 | --- | ---: |
-| 高校 | 537 |
+| 高校 | 543 |
 | 科研院所 | 18 |
 | 产业 | 47 |
 | 医院 | 51 |
@@ -409,7 +420,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 
 | 分类 | 人数 |
 | --- | ---: |
-| 北京 | 92 |
+| 北京 | 93 |
 | 天津 | 28 |
 | 河北 | 5 |
 | 山西 | 4 |
@@ -424,14 +435,14 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 福建 | 13 |
 | 江西 | 17 |
 | 山东 | 32 |
-| 河南 | 12 |
+| 河南 | 13 |
 | 湖北 | 16 |
 | 湖南 | 17 |
 | 广东 | 30 |
 | 广西 | 12 |
 | 海南 | 16 |
 | 重庆 | 8 |
-| 四川 | 13 |
+| 四川 | 15 |
 | 贵州 | 14 |
 | 云南 | 9 |
 | 西藏 | 3 |
@@ -440,7 +451,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 青海 | 15 |
 | 宁夏 | 6 |
 | 新疆 | 3 |
-| 香港 | 20 |
+| 香港 | 22 |
 | 澳门 | 25 |
 | 台湾 | 9 |
 | 日本 | 12 |
@@ -493,7 +504,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专利</summary>
 
 
-[查看 475 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
+[查看 491 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。已核对申请号、申请日和公开号，来源页的同族号仍为空。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)] [[公开记录核对](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 将证候拆成可以比较的要素，结合药材属性筛选候选组合。可沿记录追查筛选依据。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]

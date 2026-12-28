@@ -2,17 +2,17 @@
 
 [中文](README.md) · English ｜ [Search](https://tcmlm.cn/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**4,964 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**5,046 entries** · Updated 2026-12-28 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 2258](wiki/Papers.md) · [Surveys 288](wiki/Surveys.md) · [With code 82](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
-| **Datasets** | [All datasets 617](wiki/Datasets_EN.md) · [Versions and access 617](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
-| **Models** | [Models and products 171](wiki/Models.md) · [TCM checkpoints 76](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
+| **Research** | [Papers and tools 2290](wiki/Papers.md) · [Surveys 290](wiki/Surveys.md) · [With code 82](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/) |
+| **Datasets** | [All datasets 632](wiki/Datasets_EN.md) · [Versions and access 632](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/) |
+| **Models** | [Models and products 182](wiki/Models.md) · [TCM checkpoints 87](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/) |
-| **People** | [By region and institution 653](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
+| **People** | [By region and institution 659](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/) |
 | **Learn** | [Courses 193](wiki/Courses.md) · [Getting started](wiki/Getting-Started.md) | [Browse](https://tcmlm.cn/materials/) |
-| **Updates** | [Patents 475](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 491](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 281](wiki/Topics.md#catalog-topic-2) · [Pulse signals 82](wiki/Topics.md#catalog-topic-3) · [Acupuncture 243](wiki/Topics.md#catalog-topic-4) · [Safety 66](wiki/Topics.md#catalog-topic-5)
 
@@ -64,7 +64,7 @@ The project limits use to non-commercial research. Hugging Face lists Apache-2.0
 | Replicate respiratory syndrome classification | [LEAF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full) · [Scripts and features](https://zenodo.org/records/22994254) | [From 54,152 records to 3,253](data/research/2026-12-27-leaf-replication.md) |
 | Understand pattern grouping | [Six-step primer](https://doi.org/10.1016/j.phymed.2022.154392) · [Lantern](https://cse.hkust.edu.hk/~lzhang/tcm/resource.html) | [From checklists to trees and scoring](data/research/2026-12-28-syndrome-patterns.md#english) |
 | Evaluate AI patient interviews | [Virtual patient](https://doi.org/10.13048/jkm.24013) · [Scoring](https://doi.org/10.13048/jkm.24067) | [Exams and scoring](data/research/2026-12-28-clinical-teaching.md#english) · [Simulation and feedback](data/research/2026-12-28-simulation.md#english) |
-| Identify medicinal plants and herbal slices | [Source data](https://doi.org/10.57760/sciencedb.013q9) · [Benchmark](https://doi.org/10.5281/zenodo.25017102) | [Data and scoring](data/research/2026-12-28-herbal-images.md#english) · [Vietnamese labels](data/research/2026-12-28-herbal-labels.md#english) |
+| Identify medicinal plants and herbal slices | [Source data](https://doi.org/10.57760/sciencedb.013q9) · [Benchmark](https://doi.org/10.5281/zenodo.25017102) | [Data and scoring](data/research/2026-12-28-herbal-images.md#english) · [Vietnamese labels](data/research/2026-12-28-herbal-labels.md#english) · [Authentication](data/research/2026-12-28-herbal-auth.md#english) |
 | Trace tongue images, pulse and palpation data | [Colour report](https://www.iso.org/standard/70523.html) · [Pulse and ECG](https://pubmed.ncbi.nlm.nih.gov/40800731/) | [Devices, data, mentors and papers](data/research/2026-12-28-diagnostic-evidence.md#english) |
 | Reproduce TCM evaluations | [KampoBench](https://github.com/medicalcloud/kampobench/tree/322623d45428a15df44d820d7f7e366c0e4d70c7) · [MTCMB](https://github.com/Wayyuanyuan/MTCMB/tree/faffd813c67fe012cef74277a23270d5dd6db9b8) | [Versions, scoring and terms for 15 tools](data/research/2026-12-28-benchmark-reproduction.md#english) |
 | Compare pattern and herb prediction | [TCM-TBOSD](https://aclanthology.org/2025.ccl-2.45/) · CCL 2025 | [Compare four reports](data/research/2026-12-27-ccl-and-patents.md) · [Data access](https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md) · [Research notes (sign-in)](https://tcmlm.cn/items/tcm-tbosd/) |
@@ -266,7 +266,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (65)</summary>
+<summary>Other Hugging Face sizes and GGUF (76)</summary>
 
 - **ZhiWei-TCM 0.8B** · `public weights` — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **ZhiWei-TCM 27B** · `public weights` — ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -288,11 +288,13 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **Duoclieu ViT classifier with 104 labels** · `public weights` — This vision transformer lists 104 labels and one safetensors weight file. Its processor resizes images to 224 × 224 and applies rescaling and normalisation. [[Link](https://huggingface.co/Tunghoangtrung/Duoclieu)] [[Link](https://huggingface.co/Tunghoangtrung/Duoclieu/tree/f1d1be60b9295023c7e50e99398c7d905c125c12)] [[Link](https://huggingface.co/Tunghoangtrung/Duoclieu/blob/f1d1be60b9295023c7e50e99398c7d905c125c12/config.json)] [[Link](https://huggingface.co/Tunghoangtrung/Duoclieu/blob/f1d1be60b9295023c7e50e99398c7d905c125c12/preprocessor_config.json)]
 - **Qihuang AI LSAN model for Chinese medicine** · `public weights` — Label-specific attention model for Chinese medicine research. The repository provides PyTorch weights and vocabulary metadata. [[LSAN](https://huggingface.co/zw1223/qihuang-ai-model)]
 - **Dao1 (小道)** · `public weights` — Dao1 uses a Qwen3 mixture of experts with about 30 billion total and 3 billion active parameters. Its repository lists 13 weight shards. [[Model](https://huggingface.co/CMLM/Dao1-30b-a3b)] [[DOI](https://doi.org/10.57967/hf/7969)] [[931d8507](https://huggingface.co/CMLM/Dao1-30b-a3b/tree/931d85072cd42c9e002ff69eb5dc1a2adbe3dca3)]
+- **Saffron Verify ConvNeXt for three image labels** · `public weights` — The 512 × 512 ConvNeXt distinguishes Lacha, Mogra and adulterated samples. Its reported 98.96% uses 192 augmented validation images derived from 41 originals. [[Link](https://huggingface.co/Arko007/saffron-verify-pretrained)] [[Link](https://huggingface.co/Arko007/saffron-verify-pretrained/tree/7f0437393cb7d6a0ea7df4c564c7861a2976e631)] [[Link](https://huggingface.co/Arko007/saffron-verify-pretrained/blob/7f0437393cb7d6a0ea7df4c564c7861a2976e631/README.md)]
 - **Xinghe** · `public weights` — Xinghe 1.2 merges fine-tuned parameters into Qwen3.5-9B. The publisher also lists five GGUF files for different inference environments. [[Model](https://huggingface.co/zsyjsld/Xinghe1.2-9B)] [[GGUF](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF)] [[e2efac2f](https://huggingface.co/zsyjsld/Xinghe1.2-9B/tree/e2efac2f264a344c4f57d45853d478f958ef702f)] [[83ebe445](https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF/tree/83ebe44589a4a849a039e57b453b87d02d379ffa)]
 - **ABL-TCM experiment checkpoints** · `public weights` — The 24 parameter files span several models and ablations. Rescoring Tables 3–5 needs the authors’ corpus. [[Weights](https://huggingface.co/henry1211/ABL-TCM)] [[Code](https://github.com/Zshiner/ABL-TCM)] [[Paper](https://doi.org/10.1109/access.2024.3454278)] [[Link](https://huggingface.co/henry1211/ABL-TCM/blob/dbc371f1c834d6381716b88c6c7d1fa33b97c57d/README.md)] [[Link](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md)]
 - **DeepPulse Embedding M3** · `public weights` — The BGE-M3 variant retrieves medical passages. Its configuration lists XLM-RoBERTa and a hidden size of 1,024. [[Model](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3)] [[a7e0fbfb](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3/tree/a7e0fbfb496b7153eab736184af8ee344e6faa8f)] [[Link](https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3/blob/a7e0fbfb496b7153eab736184af8ee344e6faa8f/config.json)]
 - **DeepPulse Embedding 0.6B** · `public weights` — The publisher fine-tuned Qwen3-Embedding-0.6B for retrieving medical passages. The configuration has a hidden size of 1,024. [[Model](https://huggingface.co/PneumaAI/DeepPulse-Embedding-0.6b)] [[3cc142bc](https://huggingface.co/PneumaAI/DeepPulse-Embedding-0.6b/tree/3cc142bc6acd063364e3d749fb822919544d33bb)] [[Link](https://huggingface.co/PneumaAI/DeepPulse-Embedding-0.6b/blob/3cc142bc6acd063364e3d749fb822919544d33bb/config.json)]
 - **DeepPulse (深度把脉)** · `public weights` — DeepPulse 0.1 separates Instruct and Thinking releases. Each uses Qwen3-Next and lists 40 weight shards. Specify the chosen variant in comparisons. [[Instruct](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1)] [[Thinking](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1)] [[d042a278](https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1/tree/d042a278557ea3d84512cf39043c4defe4a42e39)] [[af26eafb](https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1/tree/af26eafbce9fbfd9ff0e6c10f2cf61a1ebb586ce)]
+- **s1pitz ConvNeXt for 100 medicinal plant classes** · `public weights` — Labels pair scientific and common names. Class 0 is okra. The processor sets the shortest edge to 224 pixels. [[Link](https://huggingface.co/s1pitz/convnext-medicinal-plants)] [[Link](https://huggingface.co/s1pitz/convnext-medicinal-plants/tree/9a94ea6e858e8cc852f646c6779f2f2669dc22af)] [[Link](https://huggingface.co/s1pitz/convnext-medicinal-plants/blob/9a94ea6e858e8cc852f646c6779f2f2669dc22af/config.json)] [[Link](https://huggingface.co/s1pitz/convnext-medicinal-plants/blob/9a94ea6e858e8cc852f646c6779f2f2669dc22af/preprocessor_config.json)]
 - **NYCU Qwen3 Reranker for TCM-SD** · `public weights` — Reranks candidate syndromes for a case. The publisher lists 0.6B weights. The project shows a 4B training example, but we found no matching 4B release in that account. [[0.6B Reranker](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Reranker-0.6B-TCM-SD)] [[Code](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **NYCU Qwen3 Embedding for TCM-SD** · `public weights` — Embeds cases and syndrome descriptions for first-stage retrieval. The 0.6B release lists one weight file and the 4B release lists two shards. [[0.6B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-0.6B-TCM-SD)] [[4B](https://huggingface.co/NYCU-CGI-LLM/Qwen3-Embedding-4B-TCM-SD)] [[Code](https://github.com/NYCU-CGI-LLM/TCMEmbeddingModel)] [[TCM-SD](https://github.com/Borororo/ZY-BERT)]
 - **AYUSH Xception for seven medicinal plant labels** · `public weights` — The Xception classifier uses a 299-pixel input. Its seven leaf labels include ginger, turmeric and neem. [[Link](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier)] [[Link](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/tree/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8)] [[Link](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/blob/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8/README.md)] [[Link](https://huggingface.co/Tushansh/ayush-medicinal-plant-classifier/blob/4f2fd5f0bead7dcc9cf068c361c52bf36e1abaa8/config.json)]
@@ -319,6 +321,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **TCMConverse-7B-SFT** · `public weights` — Qwen2.5-7B-Instruct fine-tuned for TCM conversations, with 4 weight shards. The authors report using the full TCM_19W dataset. Only a subset is linked publicly. [[Model](https://huggingface.co/cduoduo/TCMConverse-7B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)]
 - **TCMConverse-4B-SFT** · `public weights` — Qwen1.5-4B-Chat fine-tuned on TCM_19W. The SFT release lists two shards. Only part of the training data is linked. [[Model](https://huggingface.co/cduoduo/TCMConverse-4B-SFT)] [[Training subset](https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT)] [[DPO notes](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-DPO-Alignment)] [[PPO notes](https://huggingface.co/cduoduo/TCMConverse-4B-SFT-PPO-MultiReward-Alignment)]
 - **ViT-384 for tongue features** · `public weights` — Three distinct checkpoints classify tongue cracks, red dots and tooth marks. The two segmented-image variants use ViT Base patch 16 and Large patch 32. [[ViT-384](https://huggingface.co/e1010101/vit-384-tongue-image)] [[ViT Base 16 · augmented](https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented)] [[ViT Large 32](https://huggingface.co/e1010101/vit-384-large-patch-tongue-image-segmented)] [[Related images](https://huggingface.co/datasets/e1010101/tongue-images-384)]
+- **dima806 ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Amla and Curry. [[Link](https://huggingface.co/dima806/medicinal_plants_image_detection)] [[Link](https://huggingface.co/dima806/medicinal_plants_image_detection/tree/ee9577b422c1e26c2db18b010572cfea6db66d6c)] [[Link](https://huggingface.co/dima806/medicinal_plants_image_detection/blob/ee9577b422c1e26c2db18b010572cfea6db66d6c/config.json)] [[Link](https://huggingface.co/dima806/medicinal_plants_image_detection/blob/ee9577b422c1e26c2db18b010572cfea6db66d6c/preprocessor_config.json)]
 - **Laimaimai ViT for 78 Vietnamese herbal labels** · `public weights` — The 78-class configuration puts 78_Cam_thao_day at zero-based index 74. The final three labels from the 77-class table each move one place. [[Link](https://huggingface.co/Laimaimai/herbal_identification)] [[Link](https://huggingface.co/Laimaimai/herbal_identification/tree/d96f404b9cedeb227af3eb4215ce5c2a464c4313)] [[Link](https://huggingface.co/Laimaimai/herbal_identification/blob/d96f404b9cedeb227af3eb4215ce5c2a464c4313/config.json)] [[Link](https://huggingface.co/Laimaimai/herbal_identification/blob/d96f404b9cedeb227af3eb4215ce5c2a464c4313/preprocessor_config.json)] [[Link](https://huggingface.co/Laimaimai/herbal_identification/tree/d96f404b9cedeb227af3eb4215ce5c2a464c4313)]
 - **ShangHanLun Llama 3.1 fine-tuning and two GGUF files** · `public weights` — One release lists a rank-16 LoRA file and F16 and Q4_K_M GGUF files. The configuration points to a four-bit Llama 3.1 8B Instruct base. [[Model](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun)] [[f3461c2e](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/tree/f3461c2ec4810797e560de94f37df7277e92ae4d)] [[1](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/blob/f3461c2ec4810797e560de94f37df7277e92ae4d/adapter_config.json)]
 - **LongLe3102000 v3 ViT for 77 Vietnamese herbal labels** · `public weights` — The v3 model preserves the order of all 77 labels from another classifier under the same account. The weight identifiers differ. Both expect 224 × 224 images. [[Link](https://huggingface.co/LongLe3102000/herbal_identification_v3)] [[Link](https://huggingface.co/LongLe3102000/herbal_identification_v3/tree/9cda562f92798c6772db41681baaab13cf9f8b4d)] [[Link](https://huggingface.co/LongLe3102000/herbal_identification_v3/blob/9cda562f92798c6772db41681baaab13cf9f8b4d/config.json)] [[Link](https://huggingface.co/LongLe3102000/herbal_identification_v3/blob/9cda562f92798c6772db41681baaab13cf9f8b4d/preprocessor_config.json)] [[Link](https://huggingface.co/LongLe3102000/herbal_identification_v3/tree/9cda562f92798c6772db41681baaab13cf9f8b4d)]
@@ -326,11 +329,19 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **A medicinal plant ViT with a non-plant label** · `public weights` — The ViT has 41 outputs, including Not_a_plant at zero-based index 32. Keep this label separate when counting plants. [[Link](https://huggingface.co/funkepal/vit-medicinal-plant-finetune)] [[Link](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/tree/fdefbffedb6798b982684e8a67d55a87957c13e6)] [[Link](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/README.md)] [[Link](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/config.json)]
 - **ZhongJing 2 releases by CMLL** · `public weights` — The 1.8B releases include merged, 4-bit and GGUF options. Two 0.5B LoRA releases require Qwen1.5-0.5B-Chat and have different top-level adapter files. [[1.8B merge](https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge)] [[1.8B 4bit](https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit)] [[0.5B LoRA](https://huggingface.co/CMLL/ZhongJing-2-0_5b1)] [[1.8B GGUF](https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF)] [[0.5B LoRA 2](https://huggingface.co/CMLL/ZhongJing-2-0_5b2)]
 - **HWTCMNER for Chinese medical entities** · `public weights` — The model identifies sources, formulas, patterns, diseases, symptoms and herbs. Its configuration has 12 beginning or inside labels and one outside label. [[Model](https://huggingface.co/Monor/hwtcmner)] [[d61d95ac](https://huggingface.co/Monor/hwtcmner/tree/d61d95ac41ef68d455a0571ac7d6b96dbb6f7299)] [[Link](https://huggingface.co/Monor/hwtcmner/blob/d61d95ac41ef68d455a0571ac7d6b96dbb6f7299/config.json)]
+- **hareeshr ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Amla and Curry. [[Link](https://huggingface.co/hareeshr/medicinal_plants_image_detection)] [[Link](https://huggingface.co/hareeshr/medicinal_plants_image_detection/tree/237c5204982511aee0b17bf7adfc307078551f6f)] [[Link](https://huggingface.co/hareeshr/medicinal_plants_image_detection/blob/237c5204982511aee0b17bf7adfc307078551f6f/config.json)] [[Link](https://huggingface.co/hareeshr/medicinal_plants_image_detection/blob/237c5204982511aee0b17bf7adfc307078551f6f/preprocessor_config.json)]
+- **AK1818 ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Amla and Curry. [[Link](https://huggingface.co/AK1818/medicinal_plants_image_detection)] [[Link](https://huggingface.co/AK1818/medicinal_plants_image_detection/tree/6ef3bac3bd22a9457ee6dc22a713977687d73bbf)] [[Link](https://huggingface.co/AK1818/medicinal_plants_image_detection/blob/6ef3bac3bd22a9457ee6dc22a713977687d73bbf/config.json)] [[Link](https://huggingface.co/AK1818/medicinal_plants_image_detection/blob/6ef3bac3bd22a9457ee6dc22a713977687d73bbf/preprocessor_config.json)]
 - **medchatzh** · `public weights` — The authors list Safetensors and PyTorch weight files of about 14 GB each. Choose the format supported by your loader. [[medchatzh](https://huggingface.co/tyang816/MedChatZH)] [[Code](https://github.com/tyang816/MedChatZH)] [[Related paper](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[GGUF](https://huggingface.co/mradermacher/MedChatZH-GGUF)] [[7f285beb](https://huggingface.co/tyang816/MedChatZH/tree/7f285beb0fdceb2c7358e1a27d43b1277c35d2ab)] [[bb7b8708](https://huggingface.co/mradermacher/MedChatZH-GGUF/tree/bb7b87081c935615cdae5dc896058bfa5f818c96)]
 - **TCMChat** · `public weights` — ZJUFanLab stores its TCMChat checkpoints in separate pretrain and sft folders. Record both the repository revision and the selected directory. [[TCMChat-600k](https://huggingface.co/ZJUFanLab/TCMChat-600k)] [[fe48b065](https://huggingface.co/ZJUFanLab/TCMChat-600k/tree/fe48b0658edca575ffac004d7de18b9883a8d59d)]
 - **Lingdan** · `public weights` — The original Lingdan 13B base and prescription models each have three weight shards. A third party lists twelve base GGUF files and eleven prescription GGUF files. [[Lingdan-13B-Base](https://huggingface.co/TCMLLM/Lingdan-13B-Base)] [[Lingdan-13B-PR](https://huggingface.co/TCMLLM/Lingdan-13B-PR)] [[Code](https://github.com/TCMAI-BJTU/LingdanLLM)] [[13B  GGUF](https://huggingface.co/mradermacher/Lingdan-13B-PR-GGUF/tree/f29d330eca0acb7d2b6036405e3b68a1e0f2ce11)] [[13B  GGUF](https://huggingface.co/mradermacher/Lingdan-13B-Base-GGUF/tree/554ef29e665742ad61737a9392ab4643b9843c9a)]
 - **ChatTCM-7B-SFT** · `public weights` — SylvanL fine-tuned its ChatTCM pretrained release on instructions. The repository lists four weight shards and identifies a separate dataset. [[Model](https://huggingface.co/SylvanL/ChatTCM-7B-SFT)] [[af1efcad](https://huggingface.co/SylvanL/ChatTCM-7B-SFT/tree/af1efcad5902405f98a062734ee9f1cf5b4ebebe)]
 - **ChatTCM** · `public weights` — SylvanL continued pretraining from Qwen2-7B-Instruct. The release lists six weight shards and has a separate instruction-tuned successor. [[ChatTCM-7B-Pretrain](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain)] [[a3257079](https://huggingface.co/SylvanL/ChatTCM-7B-Pretrain/tree/a3257079370fea7ac3c7743a1490b457411d6d71)]
+- **rahulgawade ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Aloevera and Jackfruit. [[Link](https://huggingface.co/rahulgawade/medicinal_plants_image_detection)] [[Link](https://huggingface.co/rahulgawade/medicinal_plants_image_detection/tree/f7f1a71fc10d89986dcbb0542cd63f02556aa467)] [[Link](https://huggingface.co/rahulgawade/medicinal_plants_image_detection/blob/f7f1a71fc10d89986dcbb0542cd63f02556aa467/config.json)] [[Link](https://huggingface.co/rahulgawade/medicinal_plants_image_detection/blob/f7f1a71fc10d89986dcbb0542cd63f02556aa467/preprocessor_config.json)]
+- **tayyab786 ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Doddpathre and Arali. [[Link](https://huggingface.co/tayyab786/medicinal_plants_image_detection)] [[Link](https://huggingface.co/tayyab786/medicinal_plants_image_detection/tree/37da1953167166f29319bbfb36ae5fe97e7ff254)] [[Link](https://huggingface.co/tayyab786/medicinal_plants_image_detection/blob/37da1953167166f29319bbfb36ae5fe97e7ff254/config.json)] [[Link](https://huggingface.co/tayyab786/medicinal_plants_image_detection/blob/37da1953167166f29319bbfb36ae5fe97e7ff254/preprocessor_config.json)]
+- **Ayush7871 ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Jackfruit and Ashoka. [[Link](https://huggingface.co/Ayush7871/medicinal_plants_image_detection)] [[Link](https://huggingface.co/Ayush7871/medicinal_plants_image_detection/tree/009da15aa78eb1fbe066bad13d359797dbbc5acc)] [[Link](https://huggingface.co/Ayush7871/medicinal_plants_image_detection/blob/009da15aa78eb1fbe066bad13d359797dbbc5acc/config.json)] [[Link](https://huggingface.co/Ayush7871/medicinal_plants_image_detection/blob/009da15aa78eb1fbe066bad13d359797dbbc5acc/preprocessor_config.json)]
+- **Hom-ksd ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Doddapatre and Ganike. [[Link](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection)] [[Link](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection/tree/baeb2cd857f199e8aa9d866024c3f98421c1e195)] [[Link](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection/blob/baeb2cd857f199e8aa9d866024c3f98421c1e195/config.json)] [[Link](https://huggingface.co/Hom-ksd/medicinal_plants_image_detection/blob/baeb2cd857f199e8aa9d866024c3f98421c1e195/preprocessor_config.json)]
+- **JanR317 ViT with 99 medicinal plant labels** · `public weights` — This 224 × 224 ViT assigns Ginger to 0 and includes all 52 names in the smaller dima806 vocabulary. [[Link](https://huggingface.co/JanR317/medicinal_plants_image_detection)] [[Link](https://huggingface.co/JanR317/medicinal_plants_image_detection/tree/395a9c1d8c2e51008ba10ab3134c0c9c1952f8fe)] [[Link](https://huggingface.co/JanR317/medicinal_plants_image_detection/blob/395a9c1d8c2e51008ba10ab3134c0c9c1952f8fe/config.json)] [[Link](https://huggingface.co/JanR317/medicinal_plants_image_detection/blob/395a9c1d8c2e51008ba10ab3134c0c9c1952f8fe/preprocessor_config.json)]
+- **yadnyeshkhotre2001 ViT for 52 medicinal plant labels** · `public weights` — This ViT takes 224 × 224 images. Indices 0 and 1 denote Ashwagandha and Basale. [[Link](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection)] [[Link](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection/tree/b3a412b42733fddf935f62f4d60f1775ef12c1a0)] [[Link](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection/blob/b3a412b42733fddf935f62f4d60f1775ef12c1a0/config.json)] [[Link](https://huggingface.co/yadnyeshkhotre2001/medicinal_plants_image_detection/blob/b3a412b42733fddf935f62f4d60f1775ef12c1a0/preprocessor_config.json)]
 - **Image classifier with five Chinese materia medica examples** · `public weights` — The model card shows examples labelled baihe, dangshen, gouqi, huaihua and jinyinhua. It lists classification weights but gives no train and test split. [[Model](https://huggingface.co/Bazaar/cv_chinese_medicine_classification)]
 - **ShenNong-TCM-LLM** · `files listed` — A rank-16 LoRA release for LLaMA. The model card links to the v0.2 instruction set and describes how the team generated it. [[ShenNong-TCM-LLM](https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM)] [[Training data](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)]
 
@@ -346,17 +357,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2258 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2290 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (152)
 - **RAG / knowledge graphs** (132)
-- **Prescription** (184)
+- **Prescription** (205)
 - **Extraction / PLM** (17)
 - **Evaluation** (148)
 - **Platforms / tools** (36)
 - **Other methods** (507)
-- **Before LLMs** (1052)
+- **Before LLMs** (1063)
 
 
 </details>
@@ -366,9 +377,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 617 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 632 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (125) · Formula / extract databases (64) · Clinical structured / prescription sets (30) · General Chinese medical data (15) · East Asian traditional medicine (210) · Books / pretraining corpora (28) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (140) · Formula / extract databases (64) · Clinical structured / prescription sets (30) · General Chinese medical data (15) · East Asian traditional medicine (210) · Books / pretraining corpora (28) · Benchmarks (59) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (41) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -378,7 +389,7 @@ Full list of 617 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 288 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 290 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -394,13 +405,13 @@ Full list of 288 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 653 faculty and researcher profiles](wiki/People.md) by region and institution. 280 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 659 faculty and researcher profiles](wiki/People.md) by region and institution. 284 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 537 |
+| Universities | 543 |
 | Research institutes | 18 |
 | Industry | 47 |
 | Hospitals | 51 |
@@ -409,7 +420,7 @@ Full list of 288 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 
 | Category | Count |
 | --- | ---: |
-| Beijing | 92 |
+| Beijing | 93 |
 | Tianjin | 28 |
 | Hebei | 5 |
 | Shanxi | 4 |
@@ -424,14 +435,14 @@ Full list of 288 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Fujian | 13 |
 | Jiangxi | 17 |
 | Shandong | 32 |
-| Henan | 12 |
+| Henan | 13 |
 | Hubei | 16 |
 | Hunan | 17 |
 | Guangdong | 30 |
 | Guangxi | 12 |
 | Hainan | 16 |
 | Chongqing | 8 |
-| Sichuan | 13 |
+| Sichuan | 15 |
 | Guizhou | 14 |
 | Yunnan | 9 |
 | Tibet | 3 |
@@ -440,7 +451,7 @@ Full list of 288 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Qinghai | 15 |
 | Ningxia | 6 |
 | Xinjiang | 3 |
-| Hong Kong | 20 |
+| Hong Kong | 22 |
 | Macao | 25 |
 | Taiwan | 9 |
 | Japan | 12 |
@@ -493,7 +504,7 @@ The full list of 157 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 475 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 491 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source. [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]
