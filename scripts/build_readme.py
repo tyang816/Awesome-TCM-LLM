@@ -1578,6 +1578,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[ShenNongDiet]({index['paper-pmid-42649519']['links']['DOI']}) | "
                      f"[{t('补充文档', 'Supplement')}]({index['ds-shennongdiet-supplement']['links']['DOI']}) · "
                      f"[{t('目录、医案与验证', 'Sources and validation')}]({guide}) |")
+    if {"paper-pmid-41155084", "ds-tcmid", "ds-tcm-id"} <= index.keys():
+        guide = "data/research/2026-12-28-herbal-databases.md" + ("" if zh else "#english")
+        lines.append(f"| {t('选择中药数据库', 'Choose a herbal database')} | "
+                     f"[TCMID]({index['paper-pmid-29106634']['links']['DOI']}) · "
+                     f"[TCM-ID]({index['ds-tcm-id']['links']['网站']}) | "
+                     f"[MAMGN-HTI]({index['paper-pmid-41155084']['links']['DOI']}) · "
+                     f"[{t('版本、证据与团队', 'Versions, evidence and teams')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "

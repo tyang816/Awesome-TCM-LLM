@@ -16914,3 +16914,128 @@ ds-diet-herbs-arrhythmia:
 ds-shennongdiet-supplement:
   name_en: 'Additional file 1 of ShenNongDiet: a medicine diet recommendation system based on graph-semantic hybrid retrieval and evidence constraint generation'
   summary_en: The paper’s Figshare collection lists one Word supplement. Availability of the full graph, software and input data requires separate confirmation.
+paper-pmid-41155084:
+  name_en: 'MAMGN-HTI: A Graph Neural Network Model with Metapath and Attention Mechanisms for Hyperthyroidism Herb-Target Interaction Prediction'
+  summary_en: MAMGN-HTI combines typed paths and attention to score herb–target pairs. The authors check candidates against papers and databases.
+paper-pmid-40945250:
+  name_en: 'rweChemScreener: high-dimension mediation analysis detects potential effective chemical ingredients of traditional Chinese medicine from real-world clinical data'
+  summary_en: The workflow maps herbs to ingredients, fits a proxy mediator with boosted trees and uses SHAP to rank contributions.
+paper-pmid-41901260:
+  name_en: 'NovelHTI: An Interpretable Pathway-Enhanced Framework for De Novo Target Prediction of Medicinal Herbs via Cross-Scale Heterogeneous Information Fusion'
+  summary_en: NovelHTI adds pathway features and tests predictions with unseen herbs and deliberately reduced knowledge.
+paper-pmid-39392404:
+  name_en: 'TarKG: a comprehensive biomedical knowledge graph for target discovery'
+  summary_en: TarKG combines structures, protein sequences and text. Its authors compare embeddings on missing links between diseases and targets.
+paper-pmid-30923274:
+  name_en: 'Design Considerations for a Knowledge Graph: The WATRIMed Use Case'
+  summary_en: The WATRIMed team aligns West African traditional medicine entities with public resources and the BioTopLite ontology.
+paper-pmid-32590099:
+  name_en: The database-based strategy may overstate the potential effects of traditional Chinese medicine against COVID-19
+  summary_en: A letter questions claims made from database screening of Chinese medicines for COVID-19.
+paper-pmid-22230935:
+  name_en: Database for crude drugs and Kampo medicine
+  summary_en: A wiki checks terminology during entry and links taxonomic and chemical records for 158 crude drugs and 348 prescriptions.
+paper-pmid-21696236:
+  name_en: 'iSMART: an integrated cloud computing web server for traditional Chinese medicine for online virtual screening, de novo evolution and drug design'
+  summary_en: This early article describes a cloud service for screening and molecular design. PubMed also links a subsequent comment.
+paper-pmid-23866767:
+  name_en: 'AcuTrials®: an online database of randomized controlled trials and systematic reviews of acupuncture'
+  summary_en: AcuTrials indexes acupuncture research in 14 domains, adding specialist terms when MeSH lacks a suitable heading.
+paper-pmid-35571049:
+  name_en: 'HerbKG: Constructing a Herbal-Molecular Medicine Knowledge Graph Using a Two-Stage Framework Based on Deep Transfer Learning'
+  summary_en: The 2022 HerbKG paper describes learning links across herbs, chemicals, genes and diseases.
+paper-pmid-29524650:
+  name_en: 'HMOD: An Omics Database for Herbal Medicine Plants'
+  summary_en: This letter introduces an omics resource for medicinal plants and provides an early bibliographic lead.
+paper-pmid-26074488:
+  name_en: 'CancerHSP: anticancer herbs database of systems pharmacology'
+  summary_en: CancerHSP records structures, pharmacokinetic descriptors and activity across 492 cancer cell lines. Targets include predictions and literature reports.
+paper-pmid-21473396:
+  name_en: 'Drug-herb interaction: database of medicinal plants of the Caribbean, their indications, toxicities and possible interactions with conventional medication'
+  summary_en: The authors describe preparation, constituents and toxicity in a Caribbean resource and examine interactions for 30 frequently used herbs.
+paper-pmid-41991344:
+  name_en: 'Published Database Resources for Traditional, Complementary, and Integrative Medicine: Update of a Systematic Review'
+  summary_en: The review identifies 37 additional databases and 16 older resources still accessible at the time of review across 18 countries.
+paper-pmid-41322003:
+  name_en: 'HerbComb: An integrated database for the discovery of novel combinational therapies from herbal medicines'
+  summary_en: HerbComb combines gene expression signatures and molecular properties with combination analysis and illustrates the search with Tongxinluo.
+paper-pmid-41654607:
+  name_en: 'CDMMM: a comprehensive platform of traditional Indian medicinal plant DNA barcodes and metabolite fingerprints database'
+  summary_en: CDMMM brings DNA barcode sequences, metabolites and target information together for Indian medicinal plants.
+paper-pmid-31412866:
+  name_en: 'ETM-DB: integrated Ethiopian traditional herbal medicine and phytochemicals database'
+  summary_en: ETM-DB links Ethiopian prescriptions, herbs, compounds and phenotypes and includes predicted chemical properties.
+paper-pmid-34378141:
+  name_en: Global Pharmacopoeia Genome Database is an integrated and mineable genomic database for traditional medicines derived from eight international pharmacopoeias
+  summary_en: The project standardizes genomes, organellar sequences, transcriptomes and DNA barcodes and groups them by species.
+paper-pmid-36512929:
+  name_en: OSADHI - An online structural and analytics based database for herbs of India
+  summary_en: OSADHI maps Indian medicinal plants and compounds, classifies products with NPClassifier and computes property estimates.
+paper-pmid-24952908:
+  name_en: 'CEMTDD: Chinese Ethnic Minority Traditional Drug Database'
+  summary_en: A 2014 paper documents the CEMTDD name before the later database article and provides a starting point for tracing its history.
+paper-pmid-25244735:
+  name_en: '[Integrated DNA barcoding database for identifying Chinese animal medicine]'
+  summary_en: The database connects animal medicine specimens, sequences and papers and includes substitutes and closely related species.
+paper-pmid-21420479:
+  name_en: 'Traditional Medicine Collection Tracking System (TM-CTS): a database for ethnobotanically driven drug-discovery programs'
+  summary_en: TM-CTS tracks collection, processing, quality checks and extraction across languages in ethnobotanical projects.
+paper-pmid-33863373:
+  name_en: 'IrGO: Iranian traditional medicine General Ontology and knowledge base'
+  summary_en: IrGO records Persian and English labels, synonyms and definitions and documents ontology construction and evaluation.
+paper-pmid-32454857:
+  name_en: 'UNaProd: A Universal Natural Product Database for Materia Medica of Iranian Traditional Medicine'
+  summary_en: UNaProd records origin, scientific names and other attributes for plant, animal and mineral materials in Iranian medicine.
+paper-pmid-33193666:
+  name_en: 'HpeNet: Co-expression Network Database for de novo Transcriptome Assembly of Paeonia lactiflora Pall'
+  summary_en: HpeNet uses co-expression to help annotate peony transcripts and illustrates lipid metabolism analysis across cultivars.
+paper-pmid-30101702:
+  name_en: 'Chinese Herbal Medicine Hepatotoxicity: The Evaluation and Recognization Based on Large-scale Evidence Database'
+  summary_en: The authors discuss data gaps in causality assessment and explore how enzyme and reactive metabolite information could contribute.
+paper-pmid-39567284:
+  name_en: 'China TCM Cardio Bank (CTC Bank): a high-quality, large-sample and real-world research database'
+  summary_en: The article introduces China TCM Cardio Bank as a real-world cardiovascular research database.
+paper-pmid-38122913:
+  name_en: 'Traditional Chinese medicine for insomnia: Recommendation mapping of the global clinical guidelines'
+  summary_en: The study maps recommendations for insomnia by intervention and distinguishes evidence certainty from recommendation strength.
+paper-pmid-38941141:
+  name_en: 'AI: Bridging Ancient Wisdom and Modern Innovation in Traditional Chinese Medicine'
+  summary_en: The article uses tongue imaging to illustrate pattern recognition and discusses data quality and ethics in TCM research.
+paper-pmid-42036311:
+  name_en: 'Modern research on formulated granules of traditional Chinese medicines and Japanese Kampo medicines: A narrative review'
+  summary_en: This narrative review compares production, standards and research for Chinese granules and Japanese Kampo preparations.
+paper-pmid-33145165:
+  name_en: How can the concurrent use of conventional medicine and Korean medicine be defined in the National Health Insurance Service database?
+  summary_en: This brief report addresses how concurrent conventional and Korean medicine use can be defined in insurance records.
+paper-pmid-42599543:
+  name_en: 'Nationwide Practice Patterns of Early Postoperative Kampo Medicine after Gastrectomy for Gastric Cancer: A Japanese Administrative Database Study'
+  summary_en: A nationwide Japanese analysis examines early postoperative Kampo prescriptions by gastrectomy procedure and hospital characteristics.
+paper-pmid-34869533:
+  name_en: 'Prescription of Kampo Formulations for Pre-natal and Post-partum Women in Japan: Data From an Administrative Health Database'
+  summary_en: The study compares Kampo prescribing during pregnancy and in the 180 days before and after it.
+paper-pmid-42536629:
+  name_en: 'Herbal medicine use disclosure, database-flagged potential herb-drug interactions, and inter - interaction database concordance among patients with non-communicable diseases in Vietnam: A multicenter cross-sectional study'
+  summary_en: The study combines reported herbal use with interaction checks and measures agreement across databases using Fleiss’ kappa.
+person-shi-tieliu:
+  name_en: Tieliu Shi
+  summary_en: Shi works on bioinformatics and computational systems biology and co-authored both TCMID papers.
+  orgs_en:
+  - East China Normal University
+person-wen-chengping:
+  name_en: Chengping Wen
+  summary_en: Wen co-authored both TCMID papers. University pages also document his work on a preparation platform with process simulation and quality control.
+  orgs_en:
+  - Zhejiang Chinese Medical University
+person-nagoya-yamanishi:
+  name_en: Yoshihiro Yamanishi
+  summary_en: Yamanishi works in bioinformatics and cheminformatics. The KampoDB announcement documents his Kyushu Institute of Technology affiliation at the time.
+  orgs_en:
+  - Nagoya University
+person-kyutech-iwata:
+  name_en: Michio Iwata
+  summary_en: Iwata co-authored the KampoDB article. His lab models gene activity and drug response to screen candidates.
+  orgs_en:
+  - Kyushu Institute of Technology
+ds-masld-mining-aggregate:
+  name_en: Herb vocabulary and aggregate tables for MASLD prescription mining
+  summary_en: The 67 listed files include normalization rules, a derived herb vocabulary, aggregate results and analysis scripts. They support checking how name variants affect counts.

@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 665 份人物档案。已单列 289 份校方导师依据，其中博士生导师 173 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
+共 669 份人物档案。已单列 291 份校方导师依据，其中博士生导师 175 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 289 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 291 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | 上海 | 上海中医药大学附属第七人民医院 | — | [曾艺鹏](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=32) |
 | 上海 | 上海中医药大学附属龙华医院 | [刘嘉湘](https://syls.shutcm.edu.cn/2017/1205/c928a150193/page.htm) | — |
 | 上海 | 中国科学院上海药物研究所 | [陈凯先](https://people.ucas.ac.cn/~0009438) | — |
+| 上海 | 华东师范大学 | [石铁流](https://siwe.ecnu.edu.cn/5b/57/c48059a678743/page.htm) | — |
 | 上海 | 华东理工大学 | [唐赟](https://pharmacy.ecust.edu.cn/2008/1203/c2795a29378/page.htm) · [范贵生](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm) · [虞慧群](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm) | [颜建军](https://mech.ecust.edu.cn/2019/0516/c11271a90164/page.htm) |
 | 上海 | 同济大学 | [王昊奋](https://faculty.tongji.edu.cn/wanghaofen/zh_CN/index.htm) | — |
 | 上海 | 复旦大学 | [张文强](https://iipl.fudan.edu.cn/70/e4/c45863a684260/page.htm) | — |
@@ -39,7 +40,7 @@
 | 江苏 | 南京大学 | [顾宁](https://med.nju.edu.cn/gn/main.psp) | — |
 | 江苏 | 江苏省中医药研究院 | [瞿鼎](https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf#page=5) | — |
 | 江苏 | 江苏省中医院 | [吴婷](https://gra.njucm.edu.cn/_upload/article/files/69/4f/90badc1f4e238ef01e08cf30e770/caac9243-df3c-4435-8167-f3f4d2f44416.pdf#page=3) | — |
-| 浙江 | 浙江中医药大学 | [范骁辉](https://person.zju.edu.cn/fanxh) | — |
+| 浙江 | 浙江中医药大学 | [温成平](https://zhezhonglab.zcmu.edu.cn/gywm/yjyld.htm) · [范骁辉](https://person.zju.edu.cn/fanxh) | — |
 | 浙江 | 浙江大学 | [廖杰](https://yrd.zju.edu.cn/2026/0326/c90460a3144544/page.htm) · [王毅](https://person.zju.edu.cn/yiwang) · [程翼宇](https://person.zju.edu.cn/chengyy) · [龚行楚](https://person.zju.edu.cn/gongxc) | — |
 | 福建 | 厦门大学 | [罗志明](https://faculty.xmu.edu.cn/luozhiming/zh_CN/index.htm) | [苏松志](https://iai.xmu.edu.cn/team/PI/PI2024/jcll/zndmtjs.htm) |
 | 福建 | 福耀科技大学 | [朱正忠](https://cs.fyust.edu.cn/szdw/jsdw/zzz.htm) | — |
@@ -90,7 +91,7 @@
 
 ### 北京中医药大学（33）
 
-- **陈建新** 北京中医药大学生命科学学院教授、博士生导师。做中医药数据挖掘和中西医结合人工智能，建设 SymMap。2026 年招收中医信息学、中医药大数据方向博士。2027 年目录第 8 页（1006Z8）。统考目录将中医信息学和中医药大数据列在中西医结合药理学下。 [北京中医药大学生命科学学院] [博导 · 2027 年资料 · 第 8 页 · 核查 2026-12-28](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=8) [[主页](https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/584c26a2af124c56841daf796c2d24c4.htm)] [[招生](https://shengming.bucm.edu.cn/docs/2026-03/094923d029c745a7aa5b3f7493ee8d2c.pdf)] [[2027 招生目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)]
+- **陈建新** 北京中医药大学生命科学学院教授、博士生导师。做中医药数据挖掘和中西医结合人工智能，建设 SymMap。2026 年招收中医信息学、中医药大数据方向博士。2027 年目录第 8 页（1006Z8）。统考目录将中医信息学和中医药大数据列在中西医结合药理学下。 [北京中医药大学生命科学学院] [博导 · 2027 年资料 · 第 8 页 · 核查 2026-12-28](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=8) [[主页](https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/584c26a2af124c56841daf796c2d24c4.htm)] [[招生](https://shengming.bucm.edu.cn/docs/2026-03/094923d029c745a7aa5b3f7493ee8d2c.pdf)] [[2027 招生目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf)] [[SymMap 论文](https://doi.org/10.1093/nar/gky1021)]
 - **郭津丞** 北京中医药大学中医学院教授、博士生导师。做中医药生物信息学、数字孪生与智能体，建设 HERB、POINT。2026 年与中国科学院赵屹联合招收中医药生物信息学博士。2027 年目录第 5 页（1006Z8）。申请审核目录在中西医结合药理学下列出人工智能与大数据研究。 [北京中医药大学中医学院] [博导 · 2027 年资料 · 第 5 页 · 核查 2026-12-28](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=5) [[主页](https://jichu.bucm.edu.cn/xygk/jxkyjg/yjstpt/zyxxxyjzx/szdw22/b1fbbc5c520c4cd88e780576f381dc05.htm)] [[招生](https://shengming.bucm.edu.cn/docs/2026-03/445adae3d9514d6580b200fb317f602c.pdf)] [[2027 招生目录](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf)]
 - **谷晓红** 北京中医药大学教授、博士生导师，中医疫病研究院院长。做温病与名医数智传承，并与曹鹏等合作发表中医大模型天医。她也是《温病学》国家级一流本科课程带头人，主持该课程的虚拟教研室。 [北京中医药大学] [博导 · 核查 2026-12-28](https://jichu.bucm.edu.cn/xygk/jxkyjg/jys/wbjys/szdw6/220d8b80aef84862a6355b25dfef5f29.htm) [[主页](https://jichu.bucm.edu.cn/xygk/jxkyjg/jys/wbjys/szdw6/220d8b80aef84862a6355b25dfef5f29.htm)] [[新闻](https://www.njucm.edu.cn/2025/0910/c6754a160459/page.htm)]
 - **徐冰** 北京中医药大学中药学院教授、博士生导师、副院长。做中药智能制药，建设 iTCM 智慧制药系统，并负责薪火中国药大模型建设。团队列出药品连续制造装备、智能体和中药制药基础数据库三个方向，覆盖从生产记录整理到设备设计的不同环节。 [北京中医药大学中药学院] [博导 · 核查 2026-12-28](https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm) [[主页](https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm)] [[新闻](https://zhongyao.bucm.edu.cn/yyxw/57d9fb0a8af1496b88ca404e51e4e7d1.htm)]
@@ -126,14 +127,14 @@
 
 ### 中国中医科学院（21）
 
-- **许海玉** 中国中医科学院首席研究员，中药研究所整合中药学研究中心主任。做整合药理学与中医药大数据，建设 ETCM、SoFDA。2026 年在辽宁中医药大学招收中医人工智能科学与技术方向博士。2026 年目录第 1 页（1005Z2）、第 2 页（100800）。辽宁中医药大学基础医学院和药学院均列出这一研究方向，涉及复方药理和生物信息学。 [中国中医科学院中药研究所] [博导 · 2026 年资料 · 第 1 页 · 核查 2026-12-28](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) [[主页](https://www.icmm.ac.cn/zjjj/sxyjyd/content_128.html)] [[招生](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf)]
+- **许海玉** 中国中医科学院首席研究员，中药研究所整合中药学研究中心主任。做整合药理学与中医药大数据，建设 ETCM、SoFDA。2026 年在辽宁中医药大学招收中医人工智能科学与技术方向博士。2026 年目录第 1 页（1005Z2）、第 2 页（100800）。辽宁中医药大学基础医学院和药学院均列出这一研究方向，涉及复方药理和生物信息学。 [中国中医科学院中药研究所] [博导 · 2026 年资料 · 第 1 页 · 核查 2026-12-28](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) [[主页](https://www.icmm.ac.cn/zjjj/sxyjyd/content_128.html)] [[招生](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf)] [[ETCM 2.0 论文](https://doi.org/10.1016/j.apsb.2023.03.012)]
 - **刘保延** 中国中医科学院首席研究员。做中医临床疗效评价与中医药大数据，参与灵丹-V2，并与固生堂合作中医药大模型和真实世界数据。 [中国中医科学院] [[简介](https://www.ch-s.wtcmaw.events/%E5%8F%82%E4%BC%9A%E5%8D%95%E4%BD%8D/%E4%B8%BB%E5%B8%AD%E5%9B%A2/speaker-bio-%E5%88%98%E4%BF%9D%E5%BB%B6)] [[论文](https://arxiv.org/abs/2610.14705)] [[新闻](https://www.gstzy.cn/news/detail/10/14073.html)]
 - **于彤** 中国中医科学院中医药信息研究所研究员、硕士生导师。做中医药知识图谱、术语系统和垂直领域大模型。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8370)]
 - **于琦** 中国中医科学院中医药信息研究所研究员、硕士生导师。做名医传承信息化、临床知识库和中医药人工智能。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8272)]
 - **李敬华** 中国中医科学院中医药信息研究所研究员、博士生导师，大健康智能研发中心主任。做中医临床辅助决策、古今医案平台和四诊机器人。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8351)]
 - **李海燕** 中国中医科学院中医药信息研究所研究员、博士生导师。做大模型中成药推荐，并用于医源中医大模型。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8065)]
 - **李兵** 中国中医科学院中药研究所研究员，本草数智中心副主任。做中医典籍知识图谱、古籍大模型和临床辅助决策。 [中国中医科学院中药研究所] [[主页](https://wenxian.sdutcm.edu.cn/info/1040/2352.htm)]
-- **张彦琼** 中国中医科学院中药研究所研究员、博士生导师，中药药性理论研究中心主任。用组学大数据和生物网络解析中药作用与合理用药。个人页介绍如何把组学数据与生物网络结合，研究中医药理论和中成药使用。资料由高校导师栏目发布，任职单位见研究所署名。 [中国中医科学院中药研究所] [博导 · 核查 2026-12-28](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm) [[主页](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm)]
+- **张彦琼** 中国中医科学院中药研究所研究员、博士生导师，中药药性理论研究中心主任。用组学大数据和生物网络解析中药作用与合理用药。个人页介绍如何把组学数据与生物网络结合，研究中医药理论和中成药使用。资料由高校导师栏目发布，任职单位见研究所署名。 [中国中医科学院中药研究所] [博导 · 核查 2026-12-28](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm) [[主页](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm)] [[ETCM 2.0 论文](https://doi.org/10.1016/j.apsb.2023.03.012)]
 - **杨洪军** 中国中医科学院副院长，研究员、博士生导师。做整合药理学和中医传承辅助平台，并提出 AI4TCM。 [中国中医科学院] [博导 · 核查 2026-12-26](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13) [[主页](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13)]
 - **汪南玥** 中国中医科学院医学实验中心研究员、博士生导师。做四诊设备和人工智能四诊合参。研究从医院和家庭使用的四诊设备延伸到综合分析多路信息的证候模型。 [中国中医科学院医学实验中心] [博导 · 核查 2026-12-28](https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13) [[主页](https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13)]
 - **朱彦** 中国中医科学院中医药信息研究所副研究员、硕士生导师。代表工作涵盖中医术语和本体、方剂检索、处方审核及辨证评测。可从 AMFormulaS 和 TCMEval 两个项目查到配套论文。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8343)] [[研究者编号](https://orcid.org/0000-0002-5592-8258)] [[机构署名](https://pubmed.ncbi.nlm.nih.gov/41436487/)]
@@ -209,7 +210,7 @@
 
 ### 中国科学院计算技术研究所（1）
 
-- **吴杨** 中国科学院计算技术研究所副研究员、课题负责人。建设 HERB、SymMap、POINT 等中药大数据平台。 [中国科学院计算技术研究所] [[主页](https://www.ict.ac.cn/sourcedb/cn/jssrck/202211/t20221101_6543064.html)]
+- **吴杨** 中国科学院计算技术研究所副研究员、课题负责人。建设 HERB、SymMap、POINT 等中药大数据平台。 [中国科学院计算技术研究所] [[主页](https://www.ict.ac.cn/sourcedb/cn/jssrck/202211/t20221101_6543064.html)] [[SymMap 论文](https://doi.org/10.1093/nar/gky1021)]
 
 ### 中科闻歌（1）
 
@@ -438,7 +439,7 @@
 
 <a name="catalog-topic-9"></a>
 
-## 上海（56）
+## 上海（57）
 
 ### 上海中医药大学（30）
 
@@ -490,6 +491,12 @@
 - **虞慧群** 华东理工大学计算机学院教授、博士生导师。参与中医问诊模型 MedChatZH。研究涉及软件工程和大数据。学校简介还列出 2001 年至 2004 年在美国佛罗里达国际大学的访问研究经历。 [华东理工大学计算机学院] [博导 · 核查 2026-12-27](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm) [[主页](https://cise.ecust.edu.cn/2026/0615/c16487a191279/page.htm)] [[MedChatZH](https://pubmed.ncbi.nlm.nih.gov/38503097/)] [[ECUST](https://faculty.ecust.edu.cn/cise/yhq/main.htm)]
 - **范贵生** 华东理工大学计算机学院副研究员、博士生导师。参与中医问诊模型 MedChatZH。院系名录列出智能软件开发、云边协同和数据流通等方向。他参与的 MedChatZH 论文可从研究关联中查阅。 [华东理工大学计算机学院] [博导 · 核查 2026-12-27](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm) [[主页](https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm)] [[MedChatZH](https://pubmed.ncbi.nlm.nih.gov/38503097/)]
 
+### 华东师范大学（3）
+
+- **李洪林** 华东师范大学药学院院长、博士生导师。做人工智能药物设计。学校联合上海中医药大学等发布数智岐黄中医药大模型。 [华东师范大学药学院，临港实验室] [[主页](https://pharm.ecnu.edu.cn/46547/list.htm)] [[新闻](https://www.ecnu.edu.cn/info/1426/65503.htm)]
+- **王晓玲** 华东师范大学计算机学院教授。主持中医教育大模型关键技术，并参与神农中医药大模型。 [华东师范大学计算机学院] [[主页](https://faculty.ecnu.edu.cn/_s16/wxl2/main.psp)] [[代码](https://github.com/michael-wzhu/ShenNong-TCM-LLM)]
+- **石铁流** 石铁流的研究涉及生物信息学和计算系统生物学。他参与了 TCMID 初版和 2.0 版论文。 [华东师范大学] [博导 · 核查 2026-12-28](https://siwe.ecnu.edu.cn/5b/57/c48059a678743/page.htm) [[学校介绍](https://siwe.ecnu.edu.cn/5b/57/c48059a678743/page.htm)]
+
 ### 上海中医药大学附属曙光医院（2）
 
 - **元唯安** 上海中医药大学附属曙光医院副院长、博士生导师。负责临床试验全生命周期平台和虚拟临床试验。 [上海中医药大学附属曙光医院] [[主页](https://zyyyjy.gdpu.edu.cn/info/1082/1370.htm)]
@@ -504,11 +511,6 @@
 
 - **果德安** 中国科学院上海药物研究所研究员，中药标准化技术国家工程研究中心主任。做中药分析、质量标准和中药质量检测数据库。 [中国科学院上海药物研究所] [[主页](http://www.caim.org.cn/info_content_ds.jsp?id=10009)]
 - **陈凯先** 中国科学院上海药物研究所研究员、博士生导师。做计算机辅助药物设计，招生方向含中药学。国科大主页列出药物设计学和中药学两个招生专业，并记录他曾于 2005 至 2014 年担任上海中医药大学校长。 [中国科学院上海药物研究所] [博导 · 核查 2026-12-28](https://people.ucas.ac.cn/~0009438) [[主页](https://people.ucas.ac.cn/~0009438)]
-
-### 华东师范大学（2）
-
-- **李洪林** 华东师范大学药学院院长、博士生导师。做人工智能药物设计。学校联合上海中医药大学等发布数智岐黄中医药大模型。 [华东师范大学药学院，临港实验室] [[主页](https://pharm.ecnu.edu.cn/46547/list.htm)] [[新闻](https://www.ecnu.edu.cn/info/1426/65503.htm)]
-- **王晓玲** 华东师范大学计算机学院教授。主持中医教育大模型关键技术，并参与神农中医药大模型。 [华东师范大学计算机学院] [[主页](https://faculty.ecnu.edu.cn/_s16/wxl2/main.psp)] [[代码](https://github.com/michael-wzhu/ShenNong-TCM-LLM)]
 
 ### 上海中医药大学附属岳阳中西医结合医院（1）
 
@@ -595,7 +597,7 @@
 
 <a name="catalog-topic-11"></a>
 
-## 浙江（16）
+## 浙江（17）
 
 ### 浙江大学（7）
 
@@ -607,12 +609,13 @@
 - **陈勇** 浙江大学药学院研究员、博士生导师。做中药先进制造技术。 [浙江大学药学院] [[主页](http://www.cps.zju.edu.cn/59114/list.htm)]
 - **龚行楚** 浙江大学药学院副教授、博士生导师。做中药质量控制、制药工艺和装备。 [浙江大学药学院] [博导 · 核查 2026-12-26](https://person.zju.edu.cn/gongxc) [[主页](https://person.zju.edu.cn/gongxc)]
 
-### 浙江中医药大学（4）
+### 浙江中医药大学（5）
 
 - **范骁辉** 浙江大学求是特聘教授、博士生导师，浙江中医药大学副校长。方向是中医药人工智能，课题组 TCM+X 发布 TCMChat。实验室还做单细胞和空间组学，研究方向覆盖中药组分和健康产品研发。 [浙江大学药学院，浙江中医药大学] [博导 · 核查 2026-12-28](https://person.zju.edu.cn/fanxh) [[主页](https://person.zju.edu.cn/fanxh)] [[论文](https://doi.org/10.1016/j.phrs.2024.107530)] [[代码](https://github.com/ZJUFanLab/TCMChat)]
 - **赖小波** 浙江中医药大学教授、博士生导师，医学技术与信息工程学院副院长。做智慧中医药和医学影像人工智能。 [浙江中医药大学] [[主页](https://yjxx.zcmu.edu.cn/info/1071/9229.htm)]
 - **林树元** 浙江中医药大学副教授，中医药人工智能联合工程中心主任。用大模型和知识图谱做经方问诊系统轩岐问对。 [浙江中医药大学] [[主页](https://xhhos.com/department/doctor/5/30/233)]
 - **周岳君** 浙江中医药大学教授、主任中医师、硕士生导师，中医诊断学教研室主任。做舌象辨证和诊法研究。 [浙江中医药大学] [[主页](https://jc.zcmu.edu.cn/info/1164/3346.htm)]
+- **温成平** 温成平参与两版 TCMID 论文。校方还介绍了他负责的中药制剂平台，以及工艺模拟和质量控制的研究工作。 [浙江中医药大学] [博导 · 核查 2026-12-28](https://zhezhonglab.zcmu.edu.cn/gywm/yjyld.htm) [[学校介绍](https://zhezhonglab.zcmu.edu.cn/gywm/yjyld.htm)] [[平台介绍](https://zhezhonglab.zcmu.edu.cn/info/1184/9331.htm)]
 
 ### 微医（1）
 
@@ -1390,7 +1393,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（39）
+## 其他（41）
 
 ### Western Sydney University（6）
 
@@ -1437,6 +1440,10 @@
 
 - **井元清哉** 统计科学和基因组信息学研究者，参与汉方处方统计、寒热判断的机器学习研究及诊断软件评价。 [东京大学] [[校方档案](https://www.u-tokyo.ac.jp/focus/ja/people/people002945.html)] [[英文目录](https://www.is.s.u-tokyo.ac.jp/en/lab-members/)] [[机构](https://www.ims.u-tokyo.ac.jp/imsut/en/about/organization/index.html)]
 
+### 九州工业大学（1）
+
+- **岩田通夫** 岩田通夫参与 KampoDB 论文。实验室用基因和药物反应数据建立模型，研究如何筛选候选分子。 [九州工业大学] [[实验室](https://www.iizuka.kyutech.ac.jp/bio/m-iwata)] [[项目发布](https://www.kyutech.ac.jp/whats-new/press/entry-5698.html)]
+
 ### 利物浦大学（1）
 
 - [*利物浦大学*] **Qilei Sun** 2024 年利物浦大学博士论文作者，研究混合现实交互、多传感器追踪与头颈部穴位合成数据。 [利物浦大学] [[机构资料](https://livrepository.liverpool.ac.uk/3187279/)] [[指导记录](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12)] [[成果 3](https://doi.org/10.17638/03187279)] [[成果 4](https://doi.org/10.1109/vr55154.2023.00042)] [[成果 5](https://doi.org/10.1038/s41597-025-04934-9)]
@@ -1448,6 +1455,10 @@
 ### 南宁师范大学（1）
 
 - **彭昱忠** 南宁师范大学教授、硕士生导师。做智能计算和机器学习的生物医学应用，并参与广西中医药交叉创新。广西中医药大学的导师介绍列出他参与共建广西中医药多学科交叉创新团队的经历。 [南宁师范大学] [硕导 · 核查 2026-12-28](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640) [[主页](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640)]
+
+### 名古屋大学（1）
+
+- **山西芳裕** 山西芳裕研究生物信息学和化学信息学。参与开发 KampoDB 时在九州工业大学，后续研究方向可查名古屋大学介绍。 [名古屋大学] [[学校介绍](https://tamatebako.i.nagoya-u.ac.jp/10069/)] [[项目发布](https://www.kyutech.ac.jp/whats-new/press/entry-5698.html)]
 
 ### 嘉泉大学（1）
 

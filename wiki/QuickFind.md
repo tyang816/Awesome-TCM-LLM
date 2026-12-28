@@ -195,7 +195,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（645）
+## 数据版本与访问（646）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -428,6 +428,7 @@
 | 2026 | LEAF · 呼吸系统病历筛选脚本与症状特征表 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22994254>) · [出处](<https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full>) |
 | 2026 | LingLanMedBench 多任务中医评测基准 · ce9d6819 · 文件可见 | [记录](<https://github.com/TCMAI-BJTU/LingLan>) · [版本](<https://huggingface.co/datasets/TCMLLM/LingLan/tree/ce9d6819df59691b20916ac18554fec46cbf761d>) · [出处](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | 灵枢症状中心上下文知识图谱 · 可在线查阅 | [记录](<https://www.tcmkg.com/>) · [出处](<https://arxiv.org/abs/2608.20402>) |
+| 2026 | 代谢相关脂肪性肝病的中成药与文献挖掘资料 · 1.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23202043>) |
 | 2026 | 代谢相关脂肪性肝病中医试验 · 结局报告资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23934545>) |
 | 2026 | 孟加拉国四地药用植物叶片 MedicinalLeafBD · 3 · 公开记录 | [记录](<https://doi.org/10.17632/2p2k5bt2pg.3>) |
 | 2026 | 白纸背景的药用植物单叶照片 MediLeaf-23 · 1 · 公开记录 | [记录](<https://doi.org/10.17632/w9nnvf3t6p.1>) |
