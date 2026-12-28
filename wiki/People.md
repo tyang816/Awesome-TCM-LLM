@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 669 份人物档案。已单列 291 份校方导师依据，其中博士生导师 175 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
+共 671 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 291 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 293 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | 河北 | 河北大学 | — | [赵汉青](https://zyxy.hbu.edu.cn/info/1037/2368.htm) |
 | 辽宁 | 东北大学 | [覃文军](https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm) | — |
 | 辽宁 | 辽宁中医药大学 | [冷锦红](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaoheboshiyanjiushengzhaoshengzhuanyemuluzhuanyexuewei.pdf#page=1) · [赵相轩](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) | — |
+| 辽宁 | 辽宁科技大学 | [赵琪](https://www.ustl.edu.cn/dxxy/info/1029/4134.htm) | — |
 | 上海 | 上海中医药大学 | [何建成](https://faculty.shutcm.edu.cn/HJC/zh_CN/index.htm) · [刘国萍](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=1) · [唐文超](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=8) · [李福凤](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157323/page.htm) · [李颉](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=8) · [杨华元](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=8) · [燕海霞](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=1) · [王忆勤](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157327/page.htm) · [许家佗](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157325/page.htm) · [许朝霞](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157324/page.htm) · [路建伟](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=7) | [关晓青](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=33) · [刘堂义](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) · [孙继佳](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) · [屠立平](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) · [崔骥](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157317/page.htm) · [张志枫](https://tcm2011.shutcm.edu.cn/2017/1102/c420a6379/page.htm) · [徐刚](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) · [徐捷](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) · [李少雄](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) · [江涛](https://faculty.shutcm.edu.cn/JT/zh_CN/index.htm) · [胡晓娟](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) · [郑广勇](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=33) · [郝一鸣](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157321/page.htm) · [郭睿](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157318/page.htm) · [钱鹏](https://zhongyi.shutcm.edu.cn/2023/1213/c7141a157320/page.htm) · [陆冬](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=7) · [高明](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) |
 | 上海 | 上海中医药大学附属岳阳中西医结合医院 | — | [冯圣一](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=21) |
 | 上海 | 上海中医药大学附属第七人民医院 | — | [曾艺鹏](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=32) |
@@ -78,6 +79,7 @@
 | 澳门 | 澳门科技大学 | [于丽丽](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [于希](https://fc.must.edu.mo/page/id-16053.html?locale=zh_CN) · [伍建林](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [吴其标](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [孙志广](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [张康](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [徐友华](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李健维](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李婷](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [李煜](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [杨观虎](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [梁秋语](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [武密山](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [王珏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [罗培](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [范竞](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [蒙梓棋](https://fc.must.edu.mo/page/id-16049.html?locale=zh_CN) · [邵乐](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈卫平](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [陈敏](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [韩子天](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [颜培宇](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) · [黄琛](https://fc.must.edu.mo/page/id-16054.html?locale=zh_CN) | — |
 | 其他 | 南宁师范大学 | — | [彭昱忠](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640) |
 | 其他 | 杜伦大学 | [Hubert P. H. Shum](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5) | — |
+| 其他 | 江南大学 | [陈兴](https://science.jiangnan.edu.cn/info/1017/8499.htm) | — |
 | 其他 | 西交利物浦大学 | [Cheng Zhang](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) · [Jimin Xiao](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) · [Paul Craig](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) | — |
 | 其他 | 马德里理工大学 | [Ángel F. García-Fernández](https://iptc.upm.es/wp-content/uploads/2025/05/CV_Garcia_Fernandez_IPTC-1.pdf#page=12) | — |
 
@@ -383,7 +385,7 @@
 
 <a name="catalog-topic-6"></a>
 
-## 辽宁（9）
+## 辽宁（10）
 
 ### 辽宁中医药大学（3）
 
@@ -411,6 +413,10 @@
 ### 辽宁中医药大学附属第二医院（1）
 
 - **李国信** 沈阳。辽宁中医药大学附属第二医院博士生导师。招生方向含中西医结合临床和人工智能。 [辽宁中医药大学附属第二医院] [[主页](https://www.lnpatcm.com/product/170.html)]
+
+### 辽宁科技大学（1）
+
+- **赵琪** 赵琪研究机器学习和生物信息学，参与 HPR-GTCL 研究。合作团队用图模型研究症状与处方之间的对应。 [辽宁科技大学] [博导 · 核查 2026-12-28](https://www.ustl.edu.cn/dxxy/info/1029/4134.htm) [[高校履历](https://www.ustl.edu.cn/dxxy/info/1029/4134.htm)] [[合作报道](https://math.jiangnan.edu.cn/info/1024/5951.htm)]
 
 <a name="catalog-topic-7"></a>
 
@@ -1265,7 +1271,7 @@
 
 - **罗纶谦** 中国医药大学中医诊断学科教授、台湾中医诊断学会理事长。做中医诊断。 [中国医药大学中医学系] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/lclo)]
 - **张恒鸿** 中国医药大学中医诊断学科教授。做中医诊断辅助仪器。 [中国医药大学中医学系] [[主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/tcmchh55)]
-- **黄升腾** 中国医药大学中医学系教授兼系主任、附设医院中医部主任。研发人工智能中医临床教学。 [中国医药大学中医学系] [[校方报道](https://www.cmu.edu.tw/news_detail.php?id=5387)] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/sthuang)] [[新闻](https://chmed.cmu.edu.tw/news/293/)] [[研究记录 2023](https://www.cmu.edu.tw/news_detail.php?id=5387)]
+- **黄升腾** 中国医药大学中医学系教授兼系主任、附设医院中医部主任。研发人工智能中医临床教学。 [中国医药大学中医学系] [[校方报道](https://www.cmu.edu.tw/news_detail.php?id=5387)] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/sthuang)] [[新闻](https://chmed.cmu.edu.tw/news/293/)] [[研究记录 2023](https://www.cmu.edu.tw/news_detail.php?id=5387)] [[智能处方系统](https://www.cmu.edu.tw/news_detail.php?id=4687)]
 - **林昭庚** 校方履历列有针刺穴位深度研究、针灸教学著作及针灸研究中心经历。虚拟现实针灸系统的发明人名单中也有林昭庚。 [中国医药大学] [[校方档案](https://webap.cmu.edu.tw/TchEportfolio/index_1/jglin)] [[发明人记录](https://patents.google.com/patent/TWI910531B/zh)]
 - **孙茂峰** 校方档案以孫茂峰和 Mao-Feng Sun 列名，记录中医学训练和高校教学经历。参与虚拟现实针灸系统发明。 [中国医药大学] [[校方档案](https://webap.cmu.edu.tw/TchEportfolio/index_1/maofeng)] [[发明人记录](https://patents.google.com/patent/TWI910531B/zh)]
 
@@ -1393,7 +1399,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（41）
+## 其他（42）
 
 ### Western Sydney University（6）
 
@@ -1491,6 +1497,10 @@
 ### 杜伦大学（1）
 
 - [*杜伦大学*] **Hubert P. H. Shum** 杜伦大学教授，研究计算机视觉与人体动作。Francis Xiatian Zhang 在博士论文致谢中列其为导师。两人合作研究双视角针灸和推拿动作评估。 [杜伦大学] [博导 · 核查 2026-12-27](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5) [[校方档案](https://www.durham.ac.uk/staff/hubert-shum/)] [[博士论文致谢](https://hubertshum.com/others/thesisfrancisxiatianzhang.pdf#page=5)] [[课题组档案](https://www.hubertshum.com/ppl_francisxiatianzhang.htm)] [[论文](https://doi.org/10.1109/TNSRE.2026.3705649)]
+
+### 江南大学（1）
+
+- **陈兴** 陈兴团队与辽宁科技大学合作研究中药处方推荐。团队将症状语义、药材关系和对比学习结合，又从分子靶点角度分析模型给出的候选。 [江南大学] [博导 · 核查 2026-12-28](https://science.jiangnan.edu.cn/info/1017/8499.htm) [[高校履历](https://science.jiangnan.edu.cn/info/1017/8499.htm)] [[团队报道](https://math.jiangnan.edu.cn/info/1024/5951.htm)]
 
 ### 爱丁堡大学（1）
 

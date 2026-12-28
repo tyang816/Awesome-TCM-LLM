@@ -6386,7 +6386,9 @@ surv-progress-in-traditional-chinese-medicine-1995-2309fd78:
 surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d:
   summary_en: 'BMC Complementary and Alternative Medicine (2013.06.13, OA) TCM review: The quest for modernisation of traditional Chinese medicine.'
   name_en: The quest for modernisation of traditional Chinese medicine
-surv-traditional-chinese-medicine-in-covid-19-2021-f067988c: 'Acta Pharmaceutica Sinica B (2021.09.19) TCM review: Traditional Chinese medicine in COVID-19.'
+surv-traditional-chinese-medicine-in-covid-19-2021-f067988c:
+  summary_en: 'Acta Pharmaceutica Sinica B (2021.09.19) TCM review: Traditional Chinese medicine in COVID-19.'
+  name_en: Traditional Chinese medicine in COVID-19
 paper-traditional-chinese-medicine-for-dementia-2021-981307d1: 'Alzheimer''s & Dementia (2021.03.07) TCM study: Traditional Chinese medicine for dementia.'
 paper-the-development-of-traditional-chinese-medicine-2021-22073e17: 'Journal of Traditional Chinese Medical Sciences (2021.11.01, OA) TCM study: The development of traditional Chinese medicine.'
 paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73:
@@ -17039,3 +17041,192 @@ person-kyutech-iwata:
 ds-masld-mining-aggregate:
   name_en: Herb vocabulary and aggregate tables for MASLD prescription mining
   summary_en: The 67 listed files include normalization rules, a derived herb vocabulary, aggregate results and analysis scripts. They support checking how name variants affect counts.
+paper-pmid-31056517:
+  name_en: A Unified Smart Chinese Medicine Framework for Healthcare and Medical Services
+  summary_en: The framework shares work between local devices and the cloud and compares models on syndrome recognition for hypertension and colds.
+paper-pmid-40030577:
+  name_en: 'RTGN: Robust Traditional Chinese Medicine Graph Networks for Patient Similarity Learning'
+  summary_en: RTGN represents records from 719 patients at Guang’anmen Hospital as a graph and considers variation in clinical descriptions when estimating patient similarity.
+paper-pmid-36941113:
+  name_en: 'TCMFP: a novel herbal formula prediction method based on network target''s score integrated with semi-supervised learning genetic algorithms'
+  summary_en: TCMFP combines network targets, herb scores and genetic search to rank candidate formulas and examines measures such as functional similarity.
+paper-pmid-35115127:
+  name_en: A novel transfer learning model for traditional herbal medicine prescription generation from unstructured resources and knowledge
+  summary_en: TCMBERT first learns from TCM books and then adapts to prescription generation with a limited set of clinical records.
+paper-pmid-42956504:
+  name_en: Dual-stream decoupled hypergraph learning for compound-target interaction prediction in traditional Chinese medicine
+  summary_en: Two streams represent compound–herb and target–disease groups. The model combines random walks and higher-order associations to predict interactions.
+paper-pmid-41547391:
+  name_en: 'MAGED: Multimodal attentive graph learning with gene expression dynamics on knowledge graphs for TCM target prediction'
+  summary_en: MAGED combines herb properties, symptom hierarchies and changes in gene expression after an intervention in a multimodal graph model.
+paper-pmid-40575773:
+  name_en: Understanding the molecular basis of herbal medicines for cough variant asthma under the guidance of traditional herbal theories
+  summary_en: The study combines transcriptional perturbations, graph learning and network distance to examine links between herb targets and disease genes in cough-variant asthma.
+paper-pmid-39615211:
+  name_en: Advances in the application of network analysis methods in traditional Chinese medicine research
+  summary_en: This review organizes network measures, clustering, paths, modules and functional annotation by their use in TCM research.
+paper-pmid-35132326:
+  name_en: 'Herbal Medicine Prescriptions for Functional Dyspepsia: A Nationwide Population-Based Study in Korea'
+  summary_en: The Korean study examines herbal prescribing, costs and comorbidities in nationwide records for functional dyspepsia.
+paper-pmid-29751723:
+  name_en: '[Study on medication laws of Tibetan medicine in treatment of plateau disease based on data mining technology]'
+  summary_en: The study counts combinations in Tibetan prescriptions for altitude illness and uses entropy clustering to identify 13 core groups.
+paper-pmid-29027440:
+  name_en: '[Analysis on composition principles of Tibetan medicine containing Terminalia chebula by data mining]'
+  summary_en: The authors examine Tibetan formulas containing Terminalia chebula and summarize 14 recurring combinations.
+paper-pmid-32829446:
+  name_en: Data Mining Study on Prescription Patterns of Different Dosage Forms of Chinese Herbal Medicines for Treating and Improving Immune-Inflammatory Indices in Patients with Rheumatoid Arthritis
+  summary_en: The study compares dosage forms in 35,898 prescriptions from 6,829 patients with rheumatoid arthritis.
+paper-pmid-23093986:
+  name_en: 'Prescription patterns of chinese herbal products for osteoporosis in taiwan: a population-based study'
+  summary_en: The authors apply association rules to identify frequently co-prescribed herbal products in Taiwanese insurance data for osteoporosis.
+paper-pmid-26048045:
+  name_en: 'Frequency and co-prescription pattern of Chinese herbal products for hypertension in Taiwan: a Cohort study'
+  summary_en: The authors count formulas and single herbs separately and examine co-prescribing patterns for hypertension.
+paper-pmid-25172790:
+  name_en: Data mining and frequency analysis for licorice as a "Two-Face" herb in Chinese Formulae based on Chinese Formulae Database
+  summary_en: The paper examines how often licorice appears with other ingredients and discusses how those combinations vary by context.
+paper-pmid-33658066:
+  name_en: The important herbal pair for the treatment of COVID-19 and its possible mechanisms
+  summary_en: The study mines recurring pairs from TCM recommendations for COVID-19 and explores potential mechanisms using network evidence.
+paper-pmid-21910065:
+  name_en: Patterns of herbal combination for the treatment of insomnia commonly employed by highly experienced Chinese medicine physicians
+  summary_en: The paper compares methods for identifying herbal combinations in insomnia prescriptions from experienced practitioners.
+paper-pmid-23046537:
+  name_en: Using association rules mining to explore pattern of Chinese medicinal formulae (prescription) in treating and preventing breast cancer recurrence and metastasis
+  summary_en: Association rules describe recurring properties and combinations in formulas discussed in the breast cancer recurrence and metastasis literature.
+paper-pmid-18481335:
+  name_en: 'The prescribing of Chinese herbal products in Taiwan: a cross-sectional analysis of the national health insurance reimbursement database'
+  summary_en: The sample contains 220,123 prescriptions and 1,073,030 entries for herbal products. Each prescription can list several products.
+paper-pmid-23297551:
+  name_en: Herbal compatibility of traditional Chinese medical formulas for acquired immunodeficiency syndrome
+  summary_en: The study examines the distribution of herbs and combinations in a collection of TCM formulas concerning AIDS.
+paper-pmid-19905906:
+  name_en: Prescription pattern of traditional Chinese medicine for climacteric women in Taiwan
+  summary_en: The study groups Taiwanese records for women of menopausal age by reason for visit and service type, including prescriptions and acupuncture.
+paper-pmid-41456610:
+  name_en: A deep neural network model for optimizing traditional Chinese medicine prescriptions with data augmentation
+  summary_en: DA-TCMPO introduces a disease and prescription dataset, augments it with a diffusion model and uses a noise-aware module to refine samples.
+paper-pmid-41877167:
+  name_en: 'OptiSyn: an interpretable, multi-omics-driven graph convolutional network framework for synergy-oriented drug combination design in disease treatment'
+  summary_en: OptiSyn combines network topology, docking and prior medication knowledge in a graph convolutional model of compound combinations.
+paper-pmid-40385480:
+  name_en: Compatibility optimization of the traditional Chinese medicines 'Eczema mixture' based on back-propagation artificial neural network and non-dominated sorting genetic algorithm
+  summary_en: The study identifies 136 compounds by chromatography and mass spectrometry and examines a formula with a backpropagation network.
+paper-pmid-40794951:
+  name_en: 'Prioritizing pathway signature using deep learning approach: a novel strategy for traditional Chinese medicine formula generation and optimization'
+  summary_en: The study derives herb–pathway links from transcriptomes and gene set enrichment and uses a multilayer perceptron for candidate selection.
+paper-pmid-40794950:
+  name_en: Identifying novel therapeutic targets of natural compounds in traditional Chinese medicine herbs with hypergraph representation learning
+  summary_en: Two hypergraphs represent herb–compound and disease–target groups, connected by compound–target links.
+paper-pmid-29234434:
+  name_en: Prescription Function Prediction Using Topic Model and Multilabel Classifiers
+  summary_en: The study compares a compatibility-aware topic model with multilabel classifiers using term weights and herb attributes.
+paper-pmid-39295942:
+  name_en: A general prediction model for compound-protein interactions based on deep learning
+  summary_en: This work models compound–protein interactions across multiple proteins and discusses potential applications in TCM research.
+pat-kr102276155b1:
+  name_en: Korean formula lookup and dispensing system
+  summary_en: The system indexes formulas by book and name and displays material properties and pharmacological information during dispensing.
+  orgs_en:
+  - Koo Tae-hoon
+pat-tw202211249a:
+  name_en: Combining formula and single-herb records in an intelligent prescription system
+  summary_en: The system expands formulas into ingredients and aggregates repeated herbs to review total raw material amounts.
+  orgs_en:
+  - China Medical University
+  - Taipei Medical University
+pat-twm627460u:
+  name_en: Herbal traceability from storage to dispensing
+  summary_en: Identifiers connect cabinet locations, preparation and dispensing records to trace handling steps.
+  orgs_en:
+  - Kuang Tien General Hospital
+  - Ko Da Pharmaceutical Co., Ltd.
+pat-cn101744843a:
+  name_en: Formula design using a reference property profile
+  summary_en: The application encodes herb properties in a matrix and compares candidate formulas with a reference profile.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+pat-cn102122325b:
+  name_en: Vector analysis of functions assigned to herbal formulas
+  summary_en: The method represents functions of herbs and combinations as vectors and computes a formula-level profile.
+  orgs_en:
+  - Tianjin Normal University
+pat-cn116049426b:
+  name_en: Building a TCM graph from entities and relations extracted from text
+  summary_en: Rules extract initial entities and relations. A reviewed subset trains a model to process the remaining records.
+  orgs_en:
+  - Hangzhou Pulse Health Technology Co Ltd
+pat-us20070059386a1:
+  name_en: US publication on modular Chinese herbal formulas
+  summary_en: The application describes a limited set of formula modules that can be combined in different ways.
+  orgs_en:
+  - Individual applicant
+pat-cn116469527b:
+  name_en: Adjusting a candidate prescription for accompanying symptoms
+  summary_en: The method uses coefficients and weights to rank possible changes to an existing formula for accompanying symptoms.
+  orgs_en:
+  - Maijing Hangzhou Health Management Co Ltd
+pat-cn106446498a:
+  name_en: Representing formulas with a semantic network of functions
+  summary_en: A semantic network organizes functional descriptions and visualizes results from aggregation and inference.
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, CACMS
+person-jiangnan-chen-xing:
+  name_en: Xing Chen
+  summary_en: Chen’s group collaborates with the University of Science and Technology Liaoning on prescription recommendation, combining symptom semantics and graph learning with analysis of molecular targets.
+  orgs_en:
+  - Jiangnan University
+person-ustl-zhao-qi:
+  name_en: Qi Zhao
+  summary_en: Zhao works on machine learning and bioinformatics. Zhao co-authored HPR-GTCL on graph-based analysis of symptoms and prescriptions.
+  orgs_en:
+  - University of Science and Technology Liaoning
+paper-hpr-gtcl:
+  name_en: Graph Transformer Architecture with Semantic Enhancement and Contrastive Learning for Herbal Prescription Recommendation
+  summary_en: HPR-GTCL combines domain-specific language representations with graph attention and contrastive learning. The paper evaluates two datasets and examines molecular links.
+tool-lq-herb-graph:
+  name_en: Graph-based prescription scoring by LingQiong AI Lab
+  summary_en: Node2Vec represents herb, compound and target links. A multilayer perceptron then scores formulas.
+tool-crossherb:
+  name_en: CrossHerb
+  summary_en: This repository provides cross-domain contrastive learning code for herbal prediction with phenotype and molecular knowledge.
+tool-tcmnet-liannecha:
+  name_en: TCMNet by liannecha
+  summary_en: The model links symptoms to TCM concepts for joint syndrome prediction and herb recommendation. The repository includes inference code.
+ds-haust-textbook-rx:
+  name_en: Textbook symptom, disease and formula tables
+  summary_en: The project describes 343 disease categories and over 900 classic prescriptions from textbooks and lists modeling scripts alongside tables.
+tool-xdong-tcmpr:
+  name_en: TCMPR symptom mapping and prescription code
+  summary_en: TCMPR uses local network structure to map symptom variants before prediction. The listing includes embeddings and model code.
+tool-herbconsensus:
+  name_en: HerbConsensus
+  summary_en: The project combines a two-tower model trained on course data with statistics from product labels to select five of 805 herbs.
+tool-cookie-rx-fusion:
+  name_en: Four-branch ranking by 4everCookie
+  summary_en: The method combines weighted symptom frequencies, a neural branch and other signals for a five-item shortlist.
+tool-tcmprm:
+  name_en: TCMPRM
+  summary_en: The project studies individual prescribing preferences through synthetic cases and verifiable questions. It separates generation, case evaluation and general tests.
+tool-lamgcn:
+  name_en: LAMGCN
+  summary_en: The repository lists graph construction, preprocessing and model code for a multilabel herb recommendation task.
+tool-sa-sdn:
+  name_en: SA-SDN
+  summary_en: SA-SDN studies syndrome-aware herb recommendation and separates attention, model and data routines.
+tool-plantann-residual:
+  name_en: Sparse residual and bilinear herb ranking
+  summary_en: The project ranks 805 candidates and includes training, ablations and an offline verification procedure.
+tool-mww-rx-rerank:
+  name_en: HerbRecommendation 2026 by MWW197
+  summary_en: A fixed configuration accompanies scripts for initial scoring, training and reranking. Course inputs are acquired separately.
+tool-liyi-herb-top5:
+  name_en: Top-five herb ranking course project
+  summary_en: The course project documents input files, name vectors, training and result checks for selecting five of 805 herbs.
+ds-synergy-global-local:
+  name_en: Synergy-aware global and local prescription recommendation dataset
+  summary_en: The deposit lists one archive for a prescription recommendation project by Xinyi Jiang and Qi Zhao. Sample size and evaluation splits are undocumented in the record.
+ds-aieathumberger-tcmkg:
+  name_en: TCMKG graph store snapshot by AIeathumberger
+  summary_en: The release lists Neo4j store files and indexes. Its card lacks provenance, relation definitions and construction details. Only the publisher, revision and listing are verified.

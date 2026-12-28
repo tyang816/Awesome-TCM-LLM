@@ -1585,6 +1585,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[TCM-ID]({index['ds-tcm-id']['links']['网站']}) | "
                      f"[MAMGN-HTI]({index['paper-pmid-41155084']['links']['DOI']}) · "
                      f"[{t('版本、证据与团队', 'Versions, evidence and teams')}]({guide}) |")
+    if {"paper-hpr-gtcl", "tool-xdong-tcmpr", "ds-tcm-prescription-split-audit"} <= index.keys():
+        guide = "data/research/2026-12-28-prescription-ranking.md" + ("" if zh else "#english")
+        lines.append(f"| {t('比较中药处方推荐方法', 'Compare herb recommenders')} | "
+                     f"[HPR-GTCL]({index['paper-hpr-gtcl']['links']['期刊']}) · "
+                     f"[TCMPR]({index['tool-xdong-tcmpr']['links']['固定版本']}) | "
+                     f"[{t('检查训练集划分', 'Check splits')}]({index['ds-tcm-prescription-split-audit']['links']['版本 DOI']}) · "
+                     f"[{t('代码、指标和专利', 'Code, metrics and patents')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "

@@ -195,7 +195,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（646）
+## 数据版本与访问（649）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -470,6 +470,7 @@
 | 2026 | STRICTA 分项评分和试验报告的复现资料 · v8.7 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22342963>) |
 | 2026 | 中药多语名称与属性对照样本（50 条） · 1a72c31b · 仅样本或子集 | [记录](<https://huggingface.co/datasets/AdamGoldman/TCM-Herbal-Dataset-Structured-Sample>) |
 | 2026 | 肿瘤研究使用的中医证候积分表 · V1 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=e26b47dcf53242689e511de2a037544c>) · [出处](<https://doi.org/10.57760/sciencedb.xbyxb.00200>) |
+| 2026 | 全局与局部协同建模的处方推荐资料 · 核对发布页 | [记录](<https://doi.org/10.5281/zenodo.24035595>) |
 | 2026 | Tao-Shanghan-Corpus · 10.5281/zenodo.21889089 · 文件可见 | [记录](<https://zenodo.org/records/21889089>) · [出处](<https://doi.org/10.5281/zenodo.21889089>) |
 | 2026 | TCM-3CEval 核心知识·经典理解·临床决策三轴评测 · 访问受限 | [记录](<https://arxiv.org/abs/2503.07041>) · [出处](<https://doi.org/10.1038/s43856-026-01631-5>) |
 | 2026 | 医务人员使用中医 AI 辅助诊断的意愿 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22030247>) |
@@ -569,6 +570,7 @@
 | 2025 | 针灸知识图谱 · 文件可见 | [记录](<https://github.com/yimingli99/AcuKG-Knowledge-graph-for-medical-acupuncture>) · [出处](<https://doi.org/10.1093/jamia/ocaf179>) |
 | 2025 | 针刺提插与捻转的三维动作追踪数据 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.28720118.v1>) |
 | 2025 | AcuSim · 6 · 核对发布页 | [记录](<https://doi.org/10.1038/s41597-025-04934-9>) |
+| 2025 | TCMKG 图数据库快照（AIeathumberger） · 281b3fe6af · 核对发布页 | [记录](<https://huggingface.co/datasets/AIeathumberger/TCMKG/tree/281b3fe6aff192202190db8daae1942f5267ce6e>) |
 | 2025 | AVDD-TCMI 面诊与音视频研究数据说明 · 4372c828 · 需核对同意和使用范围 | [记录](<https://github.com/Mar-rill3/AVDD-TCMI-dataset>) · [出处](<https://doi.org/10.1016/j.eswa.2026.132655>) |
 | 2025 | 白泽中医药问答语料库 V1–V3 · ba442936 · 文件可见 | [记录](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3>) · [版本](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/ba442936494d1fc680e20f63940928089d7a5ce5>) |
 | 2025 | ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料） · 核对发布页 | [记录](<https://arxiv.org/abs/2507.15275>) |
@@ -746,6 +748,7 @@
 | 2022 | 汉方临床考试的评分表 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424837.v1>) |
 | 2022 | 汉方临床考试的参加者特征 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424840.v1>) |
 | 2022 | 汉方临床考试的时间安排 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.19424843.v1>) |
+| 2022 | 教材中的症状、疾病与方剂对应表 · 685dd86927 · 核对发布页 | [记录](<https://github.com/lin-haust/TCM-Prescription-Recommendation/tree/685dd86927df0278d05ecd1280ac233a83a86340>) |
 | 2022 | HIT 2.0 草药成分靶点库 · 仅核到论文 | [记录](<http://hit2.badd-cao.net/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/>) |
 | 2022 | IMCS-21 智能医疗问诊对话 · 文件可见 | [记录](<https://doi.org/10.1093/bioinformatics/btac817>) |
 | 2022 | 韩医处方预测研究的 KDC 样本 · 向作者申请 | [记录](<https://www.mdpi.com/2218-273X/12/11/1604>) |
