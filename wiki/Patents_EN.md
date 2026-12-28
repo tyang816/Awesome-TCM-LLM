@@ -4,11 +4,11 @@
 
 [中文](Patents.md)
 
-465 records by year of publication or grant. Verified family IDs　463 · Awaiting verification　2
+468 records by year of publication or grant. Verified family IDs　466 · Awaiting verification　2
 
-Main records　CN 342 · KR 59 · JP 31 · US 16 · WO 12 · TW 3 · AU 1 · PL 1
+Main records　CN 342 · KR 62 · JP 31 · US 16 · WO 12 · TW 3 · AU 1 · PL 1
 
-756 publication numbers including related documents　CN 496 · KR 102 · JP 58 · US 45 · WO 31 · TW 9 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
+763 publication numbers including related documents　CN 496 · KR 108 · JP 58 · US 45 · WO 32 · TW 9 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
 
 Search by publication, application or family number. Each family counts once. WO indicates an international publication. English headings describe the work. Check the original documents for titles, claims and legal status.
 
@@ -199,7 +199,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2024"></a>
 
 <details>
-<summary>2024 · 45</summary>
+<summary>2024 · 46</summary>
 
 - [*CN114783618B*] **Training with term hierarchies and examination notes** Training first uses hierarchical relations between medical concepts, then masked portions of four-examination notes. [Ping An Technology Shenzhen Co Ltd] Family 82408086 [[CN114783618B](https://patents.google.com/patent/CN114783618B/zh)] [[CN114783618A](https://patents.google.com/patent/CN114783618A/zh)] · Application CN202210540736.2A
 - [*CN119170258A*] **Vector and graph retrieval for TCM questions** Extracted entities are indexed as vectors. Matching graph triples provide context to a language model. [University of Science and Technology of China] Family 93883801 [[CN119170258A](https://patents.google.com/patent/CN119170258A/zh)] [[CN119170258B](https://patents.google.com/patent/CN119170258B/zh)] · Application CN202411344767.6A
@@ -209,6 +209,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN119069137A*] **Analysing tongue images with a large AI model** Uses a large model to read tongue images by constitution, symptoms, and an overall interpretation. Family 93633026 [[CN119069137A](https://patents.google.com/patent/CN119069137A/zh)] · Application CN202411073565.2A
 - [*CN119049664A*] **Tracking vitality in a TCM health management system** Converts wearable signals into TCM terms and passes them to a TCM large model (published; deemed withdrawn on 6 February 2026). Family 93574226 [[CN119049664A](https://patents.google.com/patent/CN119049664A/zh)] · Application CN202411276402.4A
 - [*CN119049665A*] **Six-channel pattern dialogue using a body area network** A six-meridian TCM dialogue system over a body-area network and a large model (published; deemed withdrawn on 6 February 2026). Family 93573720 [[CN119049665A](https://patents.google.com/patent/CN119049665A/zh)] · Application CN202411350368.0A
+- [*KR102734993B1*] **An infrared image measure for abdominal cold sensation** The device selects an infrared image region and compares its mean edge magnitude with a threshold. [Korea Institute of Oriental Medicine] Family 74126914 [[KR102734993B1](https://patents.google.com/patent/KR102734993B1/en)] [[KR20210001271A](https://patents.google.com/patent/KR20210001271A/ko)] · Application KR1020190077122A
 - [*KR20240164277A*] **A diagnostic support device based on Korean medicine** The application describes a model trained on Korean medicine information to analyse user inputs. This entry covers an application publication. [채호진, 이상덕] Family 93670477 [[KR20240164277A](https://patents.google.com/patent/KR20240164277A/ko)] · Application KR1020230061981A
 - [*US20240374154A1*] **Radial pulse measurement during pressurisation** The device tracks radial pulse amplitude as sensor pressure changes, addressing acquisition at different palpation depths. Family 89888145 [[US20240374154A1](https://patents.google.com/patent/US20240374154A1/en)] [[CN117562513A](https://patents.google.com/patent/CN117562513A/zh)] [[TWI833648B](https://patents.google.com/patent/TWI833648B/zh)] · Application US18/453,278 / CN202311684671.XA / TW112117709A
 - [*CN118942638A*] **Multimodal tongue analysis with images and diagnostic text** Separate image and text feature extraction precedes pairing and fusion. The document helps identify where the text enters training compared with image-only methods. [Peking University First Hospital] Family 93347904 [[CN118942638A](https://patents.google.com/patent/CN118942638A/en)] · Application CN202411084715.XA
@@ -252,7 +253,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 42</summary>
+<summary>2023 · 43</summary>
 
 - [*CN117297564A*] **A wristband combining electrical, optical and pressure pulse signals** The filing describes a wearable that brings ECG, optical and pressure pulse signals together. [East China University of Science and Technology, Shanghai University of Traditional Chinese Medicine] Family 89249704 [[CN117297564A](https://patents.google.com/patent/CN117297564A/zh)] · Application CN202311322757.8A
 - [*CN115713083B*] **Finding spans before assigning entity types** The first model marks the start and end of a term. A second model compares each span with class prototypes. [Beijing Yuelai Health Technology Co ltd] Family 85234366 [[CN115713083B](https://patents.google.com/patent/CN115713083B/zh)] [[CN115713083A](https://patents.google.com/patent/CN115713083A/zh)] · Application CN202211475281.7A
@@ -262,6 +263,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN113539412B*] **Symptom and herb matching in Shanghan Lun records** A convolutional network learns from separate multi-hot representations of symptoms and formula ingredients. [Minjiang University] Family 78128620 [[CN113539412B](https://patents.google.com/patent/CN113539412B/zh)] [[CN113539412A](https://patents.google.com/patent/CN113539412A/zh)] · Application CN202110811844.4A
 - [*CN117094393A*] **Indexing the herb section of Bencao Gangmu** Herb names anchor a graph of properties, values and entity relationships extracted from text. [Renmin University of China] Family 88777297 [[CN117094393A](https://patents.google.com/patent/CN117094393A/zh)] · Application CN202311164063.6A
 - [*CN117076689A*] **Planning a manufacturing route with a process graph** The proposal defines process concepts and relations and organizes production data into a graph for selecting manufacturing steps. [Zhejiang University ZJU] Family 88716646 [[CN117076689A](https://patents.google.com/patent/CN117076689A/zh)] · Application CN202311058115.1A
+- [*KR102601951B1*] **Dividing the abdomen into comparable measurement regions** The patent divides the abdomen into location-based regions to align examination measurements and stimulation sites. [Korea Institute of Oriental Medicine] Family 88420112 [[KR102601951B1](https://patents.google.com/patent/KR102601951B1/en)] [[KR20230149700A](https://patents.google.com/patent/KR20230149700A/ko)] [[WO2023204596A1](https://patents.google.com/patent/WO2023204596A1/en)] · Application KR1020220120598A / PCT/KR2023/005299
 - [*CN115050481B*] **Formula efficacy prediction with graph convolutions** The method connects formulas and herbs in a graph and models links between herbs to predict efficacy categories. [Hunan University of Chinese Medicine] Family 83160800 [[CN115050481B](https://patents.google.com/patent/CN115050481B/zh)] [[CN115050481A](https://patents.google.com/patent/CN115050481A/zh)] · Application CN202210683366.8A
 - [*KR102593810B1*] **Combined contact and contactless abdominal measurements** The design positions contact and contactless instruments to gather complementary abdominal measurements. [Korea Institute of Oriental Medicine] Family 88515506 [[KR102593810B1](https://patents.google.com/patent/KR102593810B1/ko)] · Application KR1020220104966A
 - [*CN116884648A*] **Coordinating speech prompts and image capture** A voice input triggers the camera. The system then processes facial and tongue images during the conversation. [Shenzhen Huiyi Bida Medical Technology Co ltd] Family 88271332 [[CN116884648A](https://patents.google.com/patent/CN116884648A/zh)] · Application CN202310927381.7A
@@ -302,7 +304,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 22</summary>
+<summary>2022 · 23</summary>
 
 - [*CN115510242A*] **Joint entity and relation extraction from case notes** Character and word representations, dictionary entries and graph convolutions contribute to joint prediction of terms and relations. [Henan University of Science and Technology] Family 84508552 [[CN115510242A](https://patents.google.com/patent/CN115510242A/zh)] · Application CN202211217451.1A
 - [*CN109918644B*] **Transferring entity recognition to TCM consultations** Training combines labels from another field with unlabelled consultation text. Labelled TCM examples are used for fine-tuning. [South China University of Technology] Family 66960757 [[CN109918644B](https://patents.google.com/patent/CN109918644B/zh)] [[CN109918644A](https://patents.google.com/patent/CN109918644A/zh)] · Application CN201910076463.9A
@@ -310,6 +312,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN115424696A*] **Transfer learning for rare disease prescription research** The system first generates herb names and then estimates the amount for each herb. Selection and dose errors require separate measures. [Zhejiang Lab] Family 84208084 [[CN115424696A](https://patents.google.com/patent/CN115424696A/zh)] [[CN115424696B](https://patents.google.com/patent/CN115424696B/zh)] · Application CN202211374618.5A
 - [*CN115423052A*] **TCM pattern classification with attention across two graphs** The model combines a graph of symptom pairs with a graph connecting symptoms to pattern elements, then classifies the TCM pattern. [Nanjing Dajing Tcm Information Technology Co ltd] Family 84207782 [[CN115423052A](https://patents.google.com/patent/CN115423052A/zh)] [[CN115423052B](https://patents.google.com/patent/CN115423052B/zh)] [[US20230335296A1](https://patents.google.com/patent/US20230335296A1/en)] [[US11948693B2](https://patents.google.com/patent/US11948693B2/en)] · Application CN202211381693.4A / US18/337,459
 - [*CN115391494A*] **Recognizing syndromes from symptom embeddings** The system extracts terms with a dictionary and combines their embeddings for case classification. [Beijing Yuanzhi Chuangzhi Technology Co ltd] Family 84129130 [[CN115391494A](https://patents.google.com/patent/CN115391494A/zh)] [[CN115391494B](https://patents.google.com/patent/CN115391494B/zh)] · Application CN202211323785.7A
+- [*KR102462825B1*] **Multi-site abdominal measurements for functional dyspepsia** This filing describes estimating pattern probabilities from tenderness features at several abdominal sites. Deep learning is one implementation in the specification. [Korea Institute of Oriental Medicine] Family 81584781 [[KR102462825B1](https://patents.google.com/patent/KR102462825B1/en)] [[KR20220056778A](https://patents.google.com/patent/KR20220056778A/ko)] · Application KR1020210039139A
 - [*KR102462821B1*] **Estimating abdominal examination findings from multiple measurements** The device derives features from sensor readings at multiple abdominal sites to estimate probabilities of examination findings. [Korea Institute of Oriental Medicine] Family 81584636 [[KR102462821B1](https://patents.google.com/patent/KR102462821B1/ko)] [[KR20220056777A](https://patents.google.com/patent/KR20220056777A/ko)] · Application KR1020210039078A
 - [*TW202242903A*] **Sensor placement on an expandable pulse measurement bag** The design specifies how a sensing area sits relative to the edge of an expandable bag and its positioning element. Family 80137443 [[TW202242903A](https://patents.google.com/patent/TW202242903A/zh)] [[CN114027796B](https://patents.google.com/patent/CN114027796B/zh)] [[TWI759186B](https://patents.google.com/patent/TWI759186B/zh)] [[US12551123B2](https://patents.google.com/patent/US12551123B2/en)] · Application TW110114789A / CN202111340873.3A / US17/533,673
 - [*CN115171842A*] **Herb recommendation with pattern-specific graphs** The method constructs a symptom and herb matrix for each diagnostic pattern. Check whether the pattern label is available at prediction time. [East China Normal University] Family 83497841 [[CN115171842A](https://patents.google.com/patent/CN115171842A/zh)] [[CN115171842B](https://patents.google.com/patent/CN115171842B/zh)] · Application CN202210870609.9A

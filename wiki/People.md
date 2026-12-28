@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 649 份人物档案。已单列 280 份校方导师依据，其中博士生导师 166 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
+共 650 份人物档案。已单列 280 份校方导师依据，其中博士生导师 166 份、硕士生导师 114 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -1299,7 +1299,7 @@
 
 - **소지호** 成果页列有使用机器学习分析中药研究数据的工作，也涉及四象体质与健康评估设备。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1387?d=D00071&mid=a20103020402)]
 - **손윤희** 关注聊天机器人如何采集日常健康记录。成果包括睡眠日志与穿戴设备数据对照，以及韩医数据去标识化研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10062?d=D00072&mid=a20103020502)]
-- **김지혜** 成果涉及舌象特征在一天中的变化与桡动脉脉搏波。适合追踪采集时间对数字化四诊研究的影响。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1462?d=D00071&mid=a20103020402)]
+- **김지혜** 成果涉及舌象特征在一天中的变化与桡动脉脉搏波。适合追踪采集时间对数字化四诊研究的影响。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1462?d=D00071&mid=a20103020402)] [[KR102734993B1](https://patents.google.com/patent/KR102734993B1/en)]
 - **성보석** 研究成果覆盖韩药材数据库和移动采集工具，也涉及将传统知识引入 K-herb 网络分析系统。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1109?d=D00072&mid=a20103020502)]
 - **이명구** 可从成果页追踪东北亚传统药材数据库 TM-MC 2.0 及成分信息的计算研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/10117?d=D00072&mid=a20103020502)]
 - **김대혁** 研究目录列有舌体和舌苔颜色参考标准及韩医数据集建设，适合查找颜色测量和标注的依据。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1918?d=D00071&mid=a20103020402)]
@@ -1308,7 +1308,7 @@
 - **예상준** 研究中医药文献的自动标注与证据分级。以第一作者发表方剂和单味药两套疾病关系语料，另有用深度学习判断论文研究证据等级的工作。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0699?d=D00072&mid=a20103020502)] [[研究院名录](https://kiom.re.kr/organization/department/0699?d=D00072&mid=a10604020502)] [[方剂语料论文](https://pubmed.ncbi.nlm.nih.gov/39774689/)] [[药材语料论文](https://pubmed.ncbi.nlm.nih.gov/42129926/)]
 - **구현희** 从韩文医学古籍与文献史切入，研究包括用韩文字母记录的传统医学文本。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0873?d=D00072&mid=a20103020502)]
 - **서수민** 关注基于诊断和辨证信息的多模态模拟患者，另有聊天机器人睡眠记录和个人健康数据研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1290?d=D00072&mid=a20103020502)]
-- **김근호** 韩国韩医学研究院研究员。参与用语音和面部特征研究四象体质，也研究舌象随拍摄时段的变化、皮肤测量和腹诊量化。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402)] [[韩文成果目录](https://kiom.re.kr/organization/department/0553?d=D00071&mid=a10103020402)]
+- **김근호** 韩国韩医学研究院研究员。参与用语音和面部特征研究四象体质，也研究舌象随拍摄时段的变化、皮肤测量和腹诊量化。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402)] [[韩文成果目录](https://kiom.re.kr/organization/department/0553?d=D00071&mid=a10103020402)] [[KR102601951B1](https://patents.google.com/patent/KR102601951B1/en)] [[KR102734993B1](https://patents.google.com/patent/KR102734993B1/en)] [[KR102462825B1](https://patents.google.com/patent/KR102462825B1/en)] [[韩文成果](https://kiom.re.kr/organization/department/0553?d=D00071&mid=a10604020402)]
 - **장현철** 从文献关系抽取到 TM-MC 2.0 药材数据库，另有对话式健康日志采集研究。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0698?d=D00072&mid=a20103020502)]
 - **김철** 研究韩药材信息追踪、传统处方文献证据整理及 K-herb 网络分析系统。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/0409?d=D00072&mid=a20103020502)]
 - **정창진** 成果包括结合影像和自主神经指标的机器学习研究，以及桡动脉脉搏测量变异因素分析。 [韩国韩医学研究院] [[研究院成果页](https://kiom.re.kr/organizationEng/department/1237?d=D00069&mid=a20103020202)]
@@ -1371,7 +1371,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（37）
+## 其他（38）
 
 ### Western Sydney University（6）
 
@@ -1473,6 +1473,10 @@
 ### 苏黎世大学医学院（1）
 
 - **Claudia M. Witt** 苏黎世大学医学院教授，研究数字健康、人工智能和整合医学。她参与了针灸研究中的 AI 方法讨论、开放科学研究和期刊编辑调查，可沿论文查到不同角色对 AI 工具的看法。 [苏黎世大学医学院] [[大学主页](https://whoiswho-umzh.uzh.ch/people/claudia-witt)] [[数字社会研究](https://www.dsi.uzh.ch/en/people/directors/cwitt.html)] [[医院德文简介](https://www.usz.ch/team/claudia-witt/)] [[针灸与 AI](https://pubmed.ncbi.nlm.nih.gov/38578291/)] [[学会建议](https://pubmed.ncbi.nlm.nih.gov/41182266/)]
+
+### 西贡大学（1）
+
+- **Phạm Thế Bảo** 西贡大学 2019 年公告列其为信息技术学院负责人，主持越南药用植物叶片识别和资料库建设项目。 [西贡大学] [[西贡大学](https://en.sgu.edu.vn/vi/du-an-khoa-hoc-cong-nghe-cua-truong-dai-hoc-sai-gon-duoc-tai-tro-boi-vinif/)] [[VINIF.2019.DA13](https://vinif.org/en/annual/vinif-2019-da13-constructing-a-database-and-developing-platforms-to-recognize-vietnamese-medicinal-plants-based-on-morphological-image/)]
 
 ### 马德里理工大学（1）
 

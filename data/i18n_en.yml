@@ -15930,3 +15930,153 @@ hf-duoclieu-vit:
 ds-tcm-vision-augmented:
   name_en: TCM-Vision-Benchmark-Augmented
   summary_en: The user deposit lists one data.zip archive. Its card states MIT and gives no augmentation protocol.
+paper-pmid-41305288:
+  name_en: A Progressive Feature Learning Network for <i>Cordyceps sinensis</i> Image Recognition
+  summary_en: PFL-Net learns fine visual differences at multiple scales. Its first prediction was correct on 94.43% of the CSD test images.
+paper-pmid-41772086:
+  name_en: A unified EfficientSwinB-based framework for medicinal plant recognition and safflower germplasm classification
+  summary_en: EfficientSwinB variants reached 99.75% and 97.70% on Indian and Indonesian medicinal plant sets. A fine-grained variant reached 91.63% on safflower germplasm.
+paper-pmid-40028126:
+  name_en: 'FT-NIR Spectra of Different Dimensions Combined with Machine Learning and Image Recognition for Origin Identification: An Example of Panax notoginseng '
+  summary_en: The authors compared forms of Fourier transform near-infrared spectra and classification methods for assigning notoginseng samples to growing areas.
+paper-pmid-26740340:
+  name_en: An authenticity survey of herbal medicines from markets in China using DNA barcoding
+  summary_en: Of 1,436 samples from seven Chinese medicine markets, 1,260 yielded ITS2 sequences for comparison. About 4.2% of that subset were classified as adulterants.
+paper-pmid-36360175:
+  name_en: Phylogenetic Analysis Based on DNA Barcoding and Genetic Diversity Assessment of Morinda officinalis How in Vietnam Inferred by Microsatellites
+  summary_en: Four DNA barcodes supported species checks in three Vietnamese populations of Morinda officinalis. Microsatellite markers assessed genetic variation.
+paper-pmid-32166968:
+  name_en: 'Application of Identification and Evaluation Techniques for Ethnobotanical Medicinal Plant of Genus Panax : A Review'
+  summary_en: The review draws on over 210 articles and related books spanning three decades to compare Panax species, distributions and methods for identifying raw and formulated products.
+paper-pmid-24793595:
+  name_en: Identification and quantitation of the ingredients in a counterfeit Vietnamese herbal medicine against rheumatic diseases
+  summary_en: NMR and liquid chromatography–mass spectrometry detected several pharmaceutical compounds in a powder marketed as a Vietnamese herbal product.
+paper-pmid-42080054:
+  name_en: Fusing appearance and vein morphology using dual-branch deep networks for accurate medicinal plant identification
+  summary_en: Two branches process colour and vein skeletons separately before combining features. Across 14,344 pairs from seven species, the paper reports 97% overall accuracy.
+paper-pmid-39500241:
+  name_en: 'Misidentifications in ayurvedic medicinal plants: Convolutional neural network (CNN) to overcome identification confusions'
+  summary_en: A literature and questionnaire survey flagged 53 medicinal plants prone to confusion. The image experiment focused on five Bauhinia species.
+paper-pmid-40529110:
+  name_en: 'Medicinal plants of South India: A comprehensive dataset for species identification'
+  summary_en: SIMPD documents plants photographed in real settings in South India. Its data paper explains taxonomic metadata and variation in lighting and surroundings.
+paper-pmid-41140852:
+  name_en: An extensive visual data for reliable identification of medicinal plant leaves
+  summary_en: A phone captured 1,380 originals in natural light. Seven transformations produced another 9,660 images for 11,040 samples at 512 × 512 pixels.
+paper-pmid-41140625:
+  name_en: 'CISCS: Classification of inter-class similarity based medicinal plant species groups with machine learning'
+  summary_en: CISCS groups medicinal plants by visual similarity and combines colour, texture and shape features in a voting ensemble to examine difficult groups.
+paper-pmid-42482972:
+  name_en: 'FloraMediX: AI-enabled recognition and therapeutic profiling analysis of indian medicinal flora'
+  summary_en: FloraMediX uses a Swin Transformer to classify plants and retrieves information by species. Top-1 accuracy was 93.70% on 20,880 test images across 75 Indian species.
+paper-pmid-40974619:
+  name_en: 'MediFlora-Net: Quantum-enhanced deep learning for precision medicinal plant identification'
+  summary_en: MediFlora-Net combines deep learning, quantum-inspired feature extraction and an ensemble classifier for plant recognition. The abstract points to an implementation.
+paper-pmid-43143019:
+  name_en: Deep learning-assisted leaf classification and literature-informed phytochemical hypothesis generation for multitarget bioactive compound discovery in Algerian Lamiaceae
+  summary_en: A study of Algerian Lamiaceae pooled 19,145 leaf images from three sources, then used literature to prioritise reported constituents for further investigation.
+paper-pmid-40028706:
+  name_en: RESNET-50 with ontological visual features based medicinal plants classification
+  summary_en: The study encodes visible leaf traits as an ontology and combines a regression network with ResNet-50 on 15 medicinal leaf categories.
+paper-pmid-40733470:
+  name_en: 'Chemotaxonomy, an Efficient Tool for Medicinal Plant Identification: Current Trends and Limitations'
+  summary_en: This review examines how metabolite profiles can distinguish medicinal plants and where chemical classification becomes uncertain.
+paper-pmid-40559262:
+  name_en: Micro- and Nanoengineered Devices for Rapid Chemotaxonomic Profiling of Medicinal Plants
+  summary_en: The review compares lab-on-chip, optical and electrochemical sensors for profiling plant metabolites, including options for field measurement.
+paper-pmid-42535626:
+  name_en: 'Integrating Artificial Intelligence Into Drug Discovery From Medicinal Plants: Current Applications and Infrastructural Challenges'
+  summary_en: The review follows AI applications across plant identification and compound research, including naming ambiguity, complex extracts and rediscovery of known compounds.
+paper-pmid-40521157:
+  name_en: 'PriBeL: A primary betel leaf dataset from field and controlled environment'
+  summary_en: PriBeL records 1,800 betel leaf images across healthy, dried and diseased states under field and controlled conditions.
+paper-pmid-38161654:
+  name_en: 'Plumbago Zeylanica ( Chitrak ) leaf image dataset: A comprehensive collection for botanical studies, herbal medicine research, and environmental analyses'
+  summary_en: The data paper reports 10,660 Plumbago zeylanica images, comprising 5,288 healthy, 3,343 unhealthy and 2,029 dried leaves.
+paper-pmid-37360141:
+  name_en: An Efficient Mobile Application for Identification of Immunity Boosting Medicinal Plants using Shape Descriptor Algorithm
+  summary_en: The mobile approach turns closed leaf outlines into shape descriptors. The paper reports 96% accuracy for 64 × 64 images.
+paper-pmid-36203732:
+  name_en: A Novel Computer Vision Model for Medicinal Plant Identification Using Log-Gabor Filters and Deep Learning Algorithms
+  summary_en: OTAMNet adds Log-Gabor filtering to DenseNet201 transitions and reports results separately for the authors’ collection and four leaf benchmarks.
+paper-pmid-30407009:
+  name_en: 'VIETHERB: A Database for Vietnamese Herbal Species'
+  summary_en: The VIETHERB paper describes a scientific-name index linking Vietnamese medicinal species to metabolites, morphology, distribution and documented uses.
+paper-pmid-35156141:
+  name_en: In silico screening of potential β-secretase (BACE1) inhibitors from VIETHERB database
+  summary_en: The study drew over 4,000 compounds from VIETHERB and compared predicted binding to BACE1 through docking and simulation.
+paper-vn-herb-mobile-2019:
+  name_en: Vietnamese Herbal Plant Recognition Using Deep Convolutional Features
+  summary_en: The authors photographed ten Vietnamese medicinal plant species in natural settings, collecting 10,000 phone images. They compared seven classifiers on a common set of deep features.
+paper-vietherb70-2026:
+  name_en: "A Vision Foundation Model-Based System for Recognizing and Collecting Data on 70 Vietnamese Medicinal Plant Species\n\t\t\t\t\t\t\t| Hội thảo khoa học cấp Khoa - FIT.IUH"
+  summary_en: The application suggests three species and requires expert review before accepting submissions. The study pairs three frozen vision encoders with five classifiers on 23,574 images of 70 species.
+paper-vietnam-indonesia-medicinal-flora-2024:
+  name_en: 'Medicinal flowering plants distributed in both Vietnam and Indonesia: The diversity and proposing some solutions for development'
+  summary_en: The study lists 922 medicinal flowering plant species across 600 genera and 140 families recorded in both Vietnam and Indonesia.
+paper-kiom-abdominal-thermal-2022:
+  name_en: A Study on the Characteristics of Abdominal Coldness in Thermal Imaging
+  summary_en: Korea Institute of Oriental Medicine researchers divided each abdominal thermal range into four equal intervals and compared areas and mean temperatures between an abdominal pain group and controls.
+pat-kr102601951b1:
+  name_en: Dividing the abdomen into comparable measurement regions
+  summary_en: The patent divides the abdomen into location-based regions to align examination measurements and stimulation sites.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr102734993b1:
+  name_en: An infrared image measure for abdominal cold sensation
+  summary_en: The device selects an infrared image region and compares its mean edge magnitude with a threshold. The specification relates the measure to cold and heat patterns in Korean medicine.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr102462825b1:
+  name_en: Multi-site abdominal measurements for functional dyspepsia
+  summary_en: This filing describes estimating pattern probabilities from tenderness features at several abdominal sites. Deep learning is one implementation in the specification.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-pham-the-bao-sgu:
+  name_en: Phạm Thế Bảo
+  summary_en: A 2019 Saigon University notice names Phạm Thế Bảo as head of its information technology faculty and lead of a project on medicinal leaf recognition and records.
+  orgs_en:
+  - Saigon University
+hf-longle-herbal:
+  name_en: LongLe3102000 ViT for 77 Vietnamese herbal labels
+  summary_en: This ViT uses 77 Vietnamese herbal labels and resizes images to 224 × 224. Zero-based output 74 maps to 7_Can_khuong.
+hf-longle-herbal-v3:
+  name_en: LongLe3102000 v3 ViT for 77 Vietnamese herbal labels
+  summary_en: The v3 model preserves the order of all 77 labels from another classifier under the same account. The weight identifiers differ. Both expect 224 × 224 images.
+hf-laimaimai-herbal:
+  name_en: Laimaimai ViT for 78 Vietnamese herbal labels
+  summary_en: The 78-class configuration puts 78_Cam_thao_day at zero-based index 74. The final three labels from the 77-class table each move one place.
+hf-catmeomeo-herbal:
+  name_en: catmeomeo ViT for 78 Vietnamese herbal labels
+  summary_en: All 78 Vietnamese labels match the Laimaimai listing in order. The weight identifiers differ. Test outputs separately.
+ds-simpd-mendeley:
+  name_en: South Indian Medicinal Plants (SIMPD), deposit 2
+  summary_en: The deposit lists 2,503 images across 20 classes, including herbs, shrubs and trees photographed in varied surroundings.
+ds-fj93rrfv2y:
+  name_en: Medicinal Plant Identification Dataset, release 2
+  summary_en: This collection combines field photographs and transformed copies, expanding 1,380 originals to 11,040 images.
+ds-pribel-leaves:
+  name_en: PriBeL betel leaf photographs, release 1
+  summary_en: The deposit lists 669 healthy, 622 dried and 509 diseased betel leaf images from field and controlled settings.
+ds-chitrak-leaves:
+  name_en: Plumbago zeylanica leaf images, release 2
+  summary_en: The release describes training and test partitions. The data paper gives counts for healthy, unhealthy and dried leaves.
+ds-fmpf798zcn:
+  name_en: Five herb species with original and augmented leaf images, release 1
+  summary_en: The deposit describes 2,500 captured images and 30,000 augmented copies. Researchers can investigate how transformations affect recognition.
+ds-tdtu-herbal-garden:
+  name_en: Ton Duc Thang University herbal garden
+  summary_en: The teaching garden pairs photographs with Vietnamese names, scientific names, synonyms, morphology, microscopy and plant parts.
+ds-vietherb-2018:
+  name_en: VIETHERB species and metabolites in the published release
+  summary_en: The reported release connects 2,881 species, 10,887 metabolites and 458 locations through scientific names.
+expert-vn-medicinal-checklist-2016:
+  name_en: Checklist of Medicinal Plants in Vietnam (2016)
+  summary_en: The institute reports 5,117 species and infraspecific taxa across 1,823 genera and 360 families in this 1,191-page checklist.
+  orgs_en:
+  - National Institute of Medicinal Materials
+expert-sgu-vinif-da13:
+  name_en: Saigon University project on Vietnamese medicinal leaf recognition
+  summary_en: VINIF.2019.DA13 proposed a medicinal leaf image database and species records, covering professional and ordinary cameras in different settings.
+  orgs_en:
+  - Saigon University

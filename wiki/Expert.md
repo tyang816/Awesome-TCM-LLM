@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 155 条，包括 146 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
+共 157 条，包括 148 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
 
 [临床规范](#catalog-topic-1) · [标准](#catalog-topic-2) · [药典与质量规范](#catalog-topic-3) · [医保与药品目录](#catalog-topic-4) · [经典名方与制剂](#catalog-topic-5) · [古籍与医案](#catalog-topic-6) · [传承与人才](#catalog-topic-7) · [科研与项目](#catalog-topic-8) · [民族医药与国际化](#catalog-topic-9) · [药材与产业](#catalog-topic-10)
 
@@ -174,7 +174,7 @@
 
 ## 科研与项目
 
-27 条。
+28 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
 - **国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南征求意见** (2026) — 国家中医药管理局主责的国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南（征求意见稿）于2026年12月初在国家科技管理信息系统公共服务平台公开征求意见，相关高校科研通知页面（中国科学技术大学2026-12-01）可核验公开公示渠道与征求意见要求。此前目录未收录。 [[中国科学技术大学通知](http://jcyx.ustc.edu.cn/2026/1202/c27507a761486/page.htm)]
@@ -195,6 +195,7 @@
 - **广岛大学汉方舌诊教学研究计划** (2022) — 研究计划以专家标记和舌像训练教学系统。日期采用公告所列的研究许可日期，材料没有发布可下载的病例数据或完成后的模型。 [[链接](https://med.ethics-system.hiroshima-u.ac.jp/rinri/publish_document.aspx?ID=2375)]
 - **The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis（NCT06173882）** (2022) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06173882，登记/启动时间 2022.08.01），研究主题为“The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06173882)]
 - **The Construction of Precision Medicine in Chinese Medicine（NCT04434924）** (2020) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT04434924，登记/启动时间 2020.06.24），研究主题为“The Construction of Precision Medicine in Chinese Medicine”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04434924)]
+- **西贡大学越南药用植物叶片识别项目** (2019) — VINIF.2019.DA13 计划建设药用植物叶片图像和物种资料库，研究专业设备与普通相机在不同背景下的识别问题。 [[校方](https://en.sgu.edu.vn/vi/du-an-khoa-hoc-cong-nghe-cua-truong-dai-hoc-sai-gon-duoc-tai-tro-boi-vinif/)] [[基金项目](https://vinif.org/annual/vinif-2019-da13-xay-dung-mo-hinh-loai-cay-duoc-lieu-vn-dua-vao-la-cay-va-bo-co-so-du-lieu-ve-tinh-nang-cua-cac-cay-duoc-lieu/)] [[English](https://vinif.org/en/annual/vinif-2019-da13-constructing-a-database-and-developing-platforms-to-recognize-vietnamese-medicinal-plants-based-on-morphological-image/)]
 - **The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial（NCT03091634）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03091634，登记/启动时间 2017.05.06），研究主题为“The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a M… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03091634)]
 - **Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial（NCT03169504）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03169504，登记/启动时间 2017.05），研究主题为“Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Contro… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03169504)]
 - **Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study（NCT02996604）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02996604，登记/启动时间 2017.01），研究主题为“Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02996604)]
@@ -208,7 +209,7 @@
 
 ## 民族医药与国际化
 
-8 条。
+9 条。
 
 - **国家中医药管理局与古巴公共卫生部签署传统医药领域合作谅解备忘录** (2026) — 国家中医药管理局国际合作司工作动态，官网发布时间2026-12-18 18:23。2026年12月15日，国家中医药管理局副局长黄璐琦与古巴公共卫生部副部长胡利奥·格拉在古巴哈瓦那共同签署《中华人民共和国国家中医药管理局与古巴共和国公共卫生部关于传统医药领域合作的谅解备忘录》。 [[国家中医药管理局](http://www.natcm.gov.cn/guohesi/gongzuodongtai/2026-12-18/39416.html)]
 - **国家中医药管理局关于十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号）：促进中医药及少数民族医药规范发展** (2026) — 国家中医药管理局2026年12月15日公开发布对十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号），系统介绍少数民族医药特色品种与优势病种科研专项资助、传承创新中心建设以及院内制剂备案与调剂使用等规范发展举措。 [[国家中医药管理局](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39355.html)]
@@ -218,6 +219,7 @@
 - **韩医健康人群核心生理指标白皮书** (2026) — 白皮书依据约 1.3 万名健康成人的资料整理问卷、仪器测量和标准流程。发布方限制转载与商用，白皮书公开不代表个体数据开放。 [[链接](https://kiom.re.kr/gallery.es?act=view&b_list_cnt=8&bid=0003&list_no=1707&mid=a10204000000&nPage=1&vlist_no_npage=0)]
 - **世界卫生组织与国际电信联盟的传统医学人工智能技术简报** (2025) — 简报汇集不同地区的应用实例，讨论人工智能怎样支持传统医学的证据整理与政策研究。范围涵盖多个传统医学体系。 [[链接](https://www.who.int/publications/i/item/9789240107663)]
 - **关于加强新时代少数民族医药工作的若干意见（国中医药医政发〔2018〕15号）** (2018) — 十三部门印发《关于加强新时代少数民族医药工作的若干意见》（国中医药医政发〔2018〕15号，成文2018年7月12日），就藏、蒙、维、壮等少数民族医药的服务体系、人才培养、科技创新与产业发展提出政策要求。中国政府网可打开全文。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5429167.htm)]
+- **越南药用植物名录（2016）** (2016) — 《Danh lục cây thuốc Việt Nam》共 1,191 页。研究院列出 5,117 个种及种下分类单元，涉及 1,823 属、360 科。 [[研究院](https://www.vienduoclieu.org.vn/tin-tuc/Vien_Duoc_lieu_xuat_ban_cuon_sach_Danh_luc_cay_thuoc_Viet_Nam_358)] [[国家书目](https://nlv.gov.vn/dmdocuments/TMQG_2017_Q2.pdf#page=646)] [[馆藏](https://lib.hpmu.edu.vn/Catalog/BibInfo.aspx?bib_id=5008)]
 
 <a name="catalog-topic-10"></a>
 

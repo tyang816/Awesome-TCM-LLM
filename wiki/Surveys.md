@@ -2,14 +2,14 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 281 篇，按年份排列。
+共 285 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
 <details>
-<summary>2026 · 139</summary>
+<summary>2026 · 140</summary>
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -142,6 +142,7 @@
 - [*OSF Registries*] **Cai R et al. 中医辨证分类范围综述（OSF 预注册）** 2026 年 4 月 3 日在 OSF 登记的一份范围综述计划，准备梳理大模型怎样做中医辨证、证素和辨证推理，并按 PRISMA-ScR 来写。综述还在做。 [[DOI](https://doi.org/10.17605/osf.io/2hyeq)]
 - [*Intelligence-Based Medicine*] **Artificial intelligence: A catalyst for the modernization of traditional Chinese medicine** 这篇范围综述检索PubMed、Web of Science和中国知网截至2025年的文献，并写道深度学习和大语言模型在舌象分析与辨证上表现有前景，部分研究接近专家水平。 [[DOI](https://doi.org/10.1016/j.ibmed.2026.100415)]
 - [*Journal of Advanced Research*] **AI-driven multi-scale target analysis of traditional Chinese medicine: From the pharmacological effects of single compounds to the synergistic mechanisms of formulae** 这篇中药多尺度靶点分析综述把研发面向中医的专用大语言模型列为未来方向，用来解码中药的药理逻辑。 [[DOI](https://doi.org/10.1016/j.jare.2026.03.050)]
+- [*Chem Biol Drug Des*] **AI 如何衔接药用植物鉴定和成分研究** 综述按研究步骤讨论 AI 的用途，涉及物种名称歧义、复杂提取物、重复发现已知成分和结构鉴定。 [[DOI](https://doi.org/10.1111/cbdd.70372)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42535626/)] [[Europe PMC](https://europepmc.org/article/MED/42535626)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13425709/)]
 - [*Pharmacological Research - Modern Chinese Medicine*] **AI in TCM: multimodal data to pharmacology and clinical decision（PRMCM 综述）** 一篇英文综述，从多模态数据、药理研究写到临床决策。2026 年发表在 Pharmacological Research - Modern Chinese Medicine。 [Saveetha University] [[DOI](https://doi.org/10.1016/j.prmcm.2026.100842)]
 - [*Research*] **AI in TCM: Unraveling Herbal Medicine's Mechanisms（Research）** 主张AI从相关分析范式走向重建证候辨证与方剂配伍生物逻辑的药材机制中心宽口径综述（Research 2026;9:1224） [Zhejiang Chinese Medical University] [[DOI](https://doi.org/10.34133/research.1224)]
 - [*Journal of Integrative Medicine*] **AI empowers the innovation of TCM（J Integr Med 评论）** 单作者评论性综述：古籍挖掘、诊疗标准化、药物研发周期三痛点×AI（J Integr Med 2026） [上海中医药大学] [[DOI](https://doi.org/10.1016/j.joim.2026.05.004)]
@@ -156,7 +157,7 @@
 <a name="catalog-year-2025"></a>
 
 <details>
-<summary>2025 · 45</summary>
+<summary>2025 · 47</summary>
 
 - [*Chinese Journal of Natural Medicines*] **Yan等：Artificial intelligence in traditional Chinese medicine: from systems biological mechanism discovery, real-world clinical evidence inference to personalized clinical decision support** Dengying Yan、Qiguang Zheng等在《中国天然药物》（Chinese Journal of Natural Medicines）2025年第23卷第11期（1342—1357页）发表的综述，通讯作者包括王文佳、刘保延和周雪忠。 [北京交通大学，湖北省中医院，天津天士力数智中药科技有限公司，河南中医药大学第一附属医院，中国中医科学院广安门医院，中国中医科学院] [[DOI](https://doi.org/10.1016/S1875-5364(25)60983-6)] [[论文](https://journal.hep.com.cn/cjnm/EN/10.1016/S1875-5364(25)60983-6)]
 - [*Chin Med*] **从舌面到舌下静脉的图像分析综述** 综述梳理舌面和舌下静脉图像在筛查研究中的用途。阅读时先区分拍摄部位，再看模型学习的是哪种特征。 [[DOI](https://doi.org/10.1186/s13020-025-01242-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41267018/)] [[Europe PMC](https://europepmc.org/article/MED/41267018)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636213/)] [[参考文献的撤稿通知](https://doi.org/10.1007/s10586-022-03939-y)]
@@ -167,9 +168,11 @@
 - [*Pharmacological Research*] **Meng et al. 2025: 大模型+虚拟细胞助力中医变革** 综述以中风研究为例，讨论大模型如何整理中药资料、虚拟细胞如何用于提出研究假设，并梳理两类方法各自的限制。 [Northeastern University，Shenyang Medical College] [[DOI](https://doi.org/10.1016/j.phrs.2025.107953)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40953761/)] [[Europe PMC](https://europepmc.org/article/MED/40953761)]
 - [*Front Artif Intell*] **中医、泰医与阿育吠陀的 AI 研究怎样比较** 叙述性综述覆盖 2017 年至 2025 年 8 月的应用研究，讨论资料数字化、远程医疗及草药研究的共同障碍。 [[DOI](https://doi.org/10.3389/frai.2025.1659338)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40995027/)] [[Europe PMC](https://europepmc.org/article/MED/40995027)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12455356/)]
 - [*Frontiers in Medicine*] **Hou et al. 2025: Artificial intelligence in acupuncture: bridging traditional knowledge and precision integrative medicine** 辽宁中医药大学针灸推拿学院侯国梁、董宝强、于本祥、戴建宇、林星星、程泽忠在 Frontiers in Medicine 发表综述，整理人工智能用于针灸疗效预测及相关技术的进展，覆盖深度学习、元分析建模、自然语言处理、计算机视觉和神经影像分析等，并举卷积神经网络用于舌象分类与证型识别、基于 Transformer 的模型从经典文献中自动抽取临床知识等例子。 [Liaoning University of Traditional Chinese Medicine] [[论文](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1633416/full)] [[PDF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1633416/pdf)] [[DOI](https://doi.org/10.3389/fmed.2025.1633416)]
+- [*Plants (Basel)*] **植物化学分类怎样补充外观鉴定** 综述讨论如何按代谢物特征比较药用植物，并梳理化学分类用于物种鉴别时的依据和限制。 [[DOI](https://doi.org/10.3390/plants14142234)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40733470/)] [[Europe PMC](https://europepmc.org/article/MED/40733470)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12299962/)]
 - [*Front Public Health*] **大模型能否帮助医患沟通中西医方案** 这篇综述关注医患共同决策。作者指出模型理解中医知识和家庭参与方式仍有困难，提出用知识图谱连接中西医资料，便于解释不同选择。 [[DOI](https://doi.org/10.3389/fpubh.2025.1605212)] [[Europe PMC](https://europepmc.org/article/MED/40709042)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40709042/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12287014/)]
 - [*Basic Clin Pharmacol Toxicol*] **中医药研究和产业中的人工智能应用** 综述涉及中药质量、研究数据分析及产业化等环节。适合从任务入手查找质控和研究工具，再回到具体研究核查数据。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40491254/)] [[DOI](https://doi.org/10.1111/bcpt.70066)] [[Europe PMC](https://europepmc.org/article/MED/40491254)]
 - [*American Journal of Chinese Medicine*] **Shataer et al. 2025: LLM 在中医应用（State-of-the-Art Review）** 文章按诊疗问答、教学、翻译和科研梳理中医大模型的应用，适合查找每个场景的研究实例和局限。 [Centre for Intelligent Healthcare, Coventry University, Coventry CV1 5RW, UK] [[DOI](https://doi.org/10.1142/S0192415X25500375)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40582721/)] [[Europe PMC](https://europepmc.org/article/MED/40582721)]
+- [*Nanomaterials (Basel)*] **用微型传感器读取药用植物化学特征** 综述比较芯片实验室、光学和电化学传感器怎样检测植物代谢物，讨论现场测量的可行性。 [[DOI](https://doi.org/10.3390/nano15120899)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40559262/)] [[Europe PMC](https://europepmc.org/article/MED/40559262)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12195743/)]
 - [*Med Acupunct*] **美国两种针灸培训路线为何不能直接比学时？** 综述对照面向执业医师的医学针灸课程与传统针灸教育，比较入学背景、课程重点和实践安排。 [[DOI](https://doi.org/10.1089/acu.2024.0140)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40308735/)] [[Europe PMC](https://europepmc.org/article/MED/40308735)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12038309/)]
 - [*Frontiers in Pharmacology*] **Li et al. 2025: Artificial intelligence in traditional Chinese medicine: advances in multi-metabolite multi-target interaction modeling** 上海中医药大学附属市中医医院检验科李昱、刘湘君、周静雯、李凤娇、王钰婷与刘庆忠在 Frontiers in Pharmacology 发表综述，整理人工智能用于中药多成分、多靶点相互作用建模的进展，讨论如何识别活性代谢物、治疗靶点及配伍机制，并对照单靶点疗法指出中药多成分干预复杂疾病的特点与现有证据缺口。 [Shanghai Municipal Hospital of Traditional Chinese Medicine，Shanghai University of Traditional Chinese Medicine] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1541509/full)] [[PDF](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1541509/pdf)] [[DOI](https://doi.org/10.3389/fphar.2025.1541509)]
 - [*Acupuncture and Herbal Medicine*] **Chen et al. 2025: 中医大语言模型系统综述** Chen 等检索至 2024 年 6 月，纳入 10 项研究，比较中医大语言模型在生成任务上的评测证据。第 6 条参考文献为 MedChatZH。 [天津大学，现代中药海河实验室，Italian National Institute of Health, Rome, Italy] [[DOI](https://doi.org/10.1097/HM9.0000000000000143)] [[期刊与参考文献](https://journal.hep.com.cn/ahm/EN/1160125150270120878)]
@@ -271,7 +274,7 @@
 <a name="catalog-year-2021"></a>
 
 <details>
-<summary>2021 · 11</summary>
+<summary>2021 · 12</summary>
 
 - [*Frontiers in Pharmacology*] **人工智能、深度学习与云计算用于中西医诊治类风湿关节炎** Wang、Hou 共同第一，Zhang 与 Wang 通讯。这是发表于 Frontiers in Pharmacology 的叙述性综述，讨论人工智能、深度学习和云计算在传统医学与西医诊治类风湿关节炎中的应用设想，并给出概念模型。不是系统评价，也不是已实现的诊疗系统。未见新代码或新数据。许可为 CC BY。 [成都中医药大学民族医药学院，成都中医药大学药学院，成都市第二人民医院，西南特色中药资源国家重点实验室，成都中医药大学中医药创新研究院] [[DOI](https://doi.org/10.3389/fphar.2021.765435)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.765435/full)]
 - [*Med Rev (2021)*] **数字舌照分析的颜色、形态与纹理方法** 综述将舌色、形态和纹理等特征放在图像处理流程里讨论。适合先了解常用特征的来源，再阅读具体分类模型。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37724302/)] [[DOI](https://doi.org/10.1515/mr-2021-0018)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10388765/)] [[Europe PMC](https://europepmc.org/article/MED/37724302)]
@@ -281,6 +284,7 @@
 - [*Evid Based Complement Alternat Med*] **从专家系统到神经网络的中医辨证方法综述** 综述比较专家系统、神经网络、数据挖掘及多变量分析在中医辨证中的应用，可用于追溯早期方法。 [[DOI](https://doi.org/10.1155/2021/6654545)] [[Europe PMC](https://europepmc.org/article/MED/33763146)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33763146/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7963904/)]
 - [*Evid Based Complement Alternat Med*] **中医辅助诊断的人工智能方法回顾** 文章回顾人工智能在中医辅助诊断中的应用与当时的技术瓶颈，适合与后来的多模态研究对读。 [[DOI](https://doi.org/10.1155/2021/6656053)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33763147/)] [[Europe PMC](https://europepmc.org/article/MED/33763147)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7955861/)]
 - [*Healthcare (Basel)*] **舌、脉和穴位的测量值如何对应中医判断？** 这篇叙述性综述对照舌图分析、机械采脉和穴位电生理测量，讨论仪器能记录什么、怎样解释。 [[DOI](https://doi.org/10.3390/healthcare9020177)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33562368/)] [[Europe PMC](https://europepmc.org/article/MED/33562368)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7914658/)]
+- [*Crit Rev Anal Chem*] **人参属药材的种类、分布和鉴定方法** 综述回看约三十年的 210 多篇文献及相关书籍，梳理人参属植物、药材和中成药的分类、分布与鉴定技术。 [[DOI](https://doi.org/10.1080/10408347.2020.1736506)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32166968/)] [[Europe PMC](https://europepmc.org/article/MED/32166968)]
 - [*Computers in Biology and Medicine*] **Zhang et al. 2021: 计算中医诊断文献综述** 计算化中医诊断的文献综述（症状采集、辨证建模与系统） [澳门大学] [[DOI](https://doi.org/10.1016/j.compbiomed.2021.104358)]
 - [*Digital Chinese Medicine*] **从传感器到分类器，人工智能如何分析脉象** 综述梳理脉诊数字化的思路，讨论如何把采集的脉搏信号变成可供计算机识别的特征。 [[DOI](https://doi.org/10.1016/j.dcmed.2021.03.001)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1016/j.dcmed.2021.03.001)]
 - [*TMR Modern Herbal Medicine*] **人工智能舌诊研究主要在预测什么** 综述整理人工智能分析舌图的方法，区分证型预测和疾病分类等不同用途。 [[DOI](https://doi.org/10.53388/mhm2021b0329001)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.53388/mhm2021b0329001)]

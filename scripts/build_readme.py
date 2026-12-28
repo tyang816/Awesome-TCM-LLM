@@ -1568,7 +1568,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "
                      f"[{t('原图与物种','Source data')}]({index['ds-viet-medi-species-2026']['links']['DOI']}) · [{t('增量评测','Benchmark')}]({index['ds-herblens-vn']['links']['DOI']}) | "
-                     f"[{t('选数据、核对标签和评分','Check labels, data and scoring')}]({guide}) |")
+                     f"[{t('选图与评分','Data and scoring')}]({guide}) · [{t('越南标签对照','Vietnamese labels')}](data/research/2026-12-28-herbal-labels.md{'' if zh else '#english'}) |")
     if {"thesis-jiang-tao-tongue","ds-shutcm-four-examinations","paper-pmid-40800731"} <= index.keys():
         guide = "data/research/2026-12-28-diagnostic-evidence.md" + ("" if zh else "#english")
         lines.append(f"| {t('追溯舌照、脉搏波和腹诊数据', 'Trace tongue images, pulse and palpation data')} | "
