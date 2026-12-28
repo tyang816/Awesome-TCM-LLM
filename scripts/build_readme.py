@@ -1557,6 +1557,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         lines.append(f"| {t('看懂证候分组', 'Understand pattern grouping')} | "
                      f"[{t('隐树分析六步', 'Six-step primer')}]({primer}) · [Lantern]({lantern}) | "
                      f"[{t('从症状清单到隐树与计分', 'From checklists to trees and scoring')}]({guide}) |")
+    if {"km-cpx-pilot", "development-llm-based-cpx", "paper-pmid-41286823"} <= index.keys():
+        pilot = index["km-cpx-pilot"]["links"]["DOI"]
+        rubric = index["development-llm-based-cpx"]["links"]["DOI"]
+        guide = "data/research/2026-12-28-clinical-teaching.md" + ("" if zh else "#english")
+        lines.append(f"| {t('评估 AI 模拟问诊', 'Evaluate AI patient interviews')} | "
+                     f"[{t('模拟患者', 'Virtual patient')}]({pilot}) · [{t('评分与反馈', 'Scoring')}]({rubric}) | "
+                     f"[{t('对照真人训练、考试评分表和腹诊教具', 'Compare role-play, checklists and palpation models')}]({guide}) |")
     task = index.get("tcm-tbosd", {})
     access = index.get("ds-tcm-tbosd", {}).get("links", {}).get("申请说明")
     overview = task.get("links", {}).get("论文")

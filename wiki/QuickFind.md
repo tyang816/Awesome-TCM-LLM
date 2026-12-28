@@ -175,7 +175,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（595）
+## 数据版本与访问（596）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -714,6 +714,7 @@
 | 2020 | 成都中医临床实体标注指南与证候示例 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.c.4930026.v1>) · [出处](<https://doi.org/10.1186/s12911-020-1079-2>) |
 | 2020 | 中药材图像集，95 类 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.13073087.v1>) |
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
+| 2020 | 韩医儿科德尔菲调查表与问卷草稿 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.c.4819377.v1>) · [出处](<https://doi.org/10.1186/s12906-019-2796-x>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |
 | 2020 | SMGCN 的 Set2Set 处方基准入口 · 核对发布页 | [记录](<https://github.com/yuanyuansiyuan/ICDE-2020-SMGCN/tree/main/Data/Set2Set>) |
 | 2020 | Sowa Rigpa Materia Medica Dataset · 文件可见 | [记录](<https://doi.org/10.1016/j.dib.2020.106498>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7689029/>) |

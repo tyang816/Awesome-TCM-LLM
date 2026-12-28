@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 634 份人物档案。已单列 277 份校方导师依据，其中博士生导师 165 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
+共 639 份人物档案。已单列 277 份校方导师依据，其中博士生导师 165 份、硕士生导师 112 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -369,7 +369,7 @@
 
 <a name="catalog-topic-6"></a>
 
-## 辽宁（8）
+## 辽宁（9）
 
 ### 辽宁中医药大学（3）
 
@@ -377,9 +377,10 @@
 - **赵相轩** 辽宁中医药大学基础医学院博士生导师。方向是中医药人工智能科学。2026 年目录第 1 页（1005Z2）。基础医学院将中医药人工智能列为这一专业下的研究方向。 [辽宁中医药大学基础医学院] [博导 · 2026 年资料 · 第 1 页 · 核查 2026-12-28](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) [[招生](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf)]
 - **乔铁** 辽宁中医药大学副教授、硕士生导师，中医人工智能学科负责人。做舌诊标准化采集与算法评估。 [辽宁中医药大学] [[主页](https://www.lnutcm.edu.cn/info/2231/55271.htm)]
 
-### 东北大学（1）
+### 东北大学（2）
 
 - **覃文军** 东北大学计算机科学与工程学院教授、博士生导师。针灸机器人国家重点研发课题负责人，主持施针手法数据库和人体穴位知识图谱。学校记录了学生团队的竞赛成果，他指导的学生曾获“互联网+”全国赛两项银奖和一项铜奖。 [东北大学计算机科学与工程学院] [博导 · 核查 2026-12-28](https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm) [[主页](https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm)]
+- **有田龍太郎** 参与日本汉方医学教育项目，研究如何安排实习与观察学生学习情况。校方档案可查医院和研究生院的任职时间。 [东北大学（日本）] [[学校档案](https://www.r-info.tohoku.ac.jp/ja/19dd474d8d00918e4b6679af6dfcfdf9.html)] [[English](https://www.r-info.tohoku.ac.jp/en/19dd474d8d00918e4b6679af6dfcfdf9.html)] [[ORCID](https://orcid.org/0000-0003-4676-7242)]
 
 ### 中国科学院大连化学物理研究所（1）
 
@@ -1363,7 +1364,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（30）
+## 其他（34）
 
 ### Western Sydney University（6）
 
@@ -1392,6 +1393,11 @@
 - **何剑** 中医在线创始人、首席执行官。用名老中医课程数据推动伊尹中医大模型。 [中医在线] [[新闻](https://www.vbdata.cn/1519007974)]
 - **任毅** 中医在线首席技术官。带领团队部署并微调中医大模型。 [中医在线] [[新闻](https://www.vbdata.cn/1519007974)]
 
+### 明治药科大学（2）
+
+- **矢久保修嗣** 用腹部模型教学生区分按压时的触感。可沿模拟器制作、学习者反馈、方证教具三项研究了解设计演变。 [明治药科大学] [[研究室沿革](https://kampomed.lab.my-pharm.ac.jp/page/history)] [[演示](https://kampomed.lab.my-pharm.ac.jp/page/simulator/manual)] [[成果](https://kampomed.lab.my-pharm.ac.jp/page/achievements)]
+- **馬場正樹** 研究天然产物化学、汉方药和传统药物的质量与药效评价。参与十三种方证腹诊教具研究。 [明治药科大学] [[成员](https://kampomed.lab.my-pharm.ac.jp/member)] [[研究成果](https://kampomed.lab.my-pharm.ac.jp/page/achievements)]
+
 ### 马来亚大学语言与语言学学院（2）
 
 - [*马来亚大学语言与语言学学院*] **Amin Amirdabbaghian** 研究翻译和口译。校方履历列其为 2024 至 2027 年 WHO 中医术语标准化研究项目负责人。博士指导栏目列出 Xiaoxia Yu 的中医术语翻译课题，标注 2026 年。未核实毕业及就业情况。 [马来亚大学语言与语言学学院] [[校方主页](https://umexpert.um.edu.my/amirdabbaghian)] [[项目与指导](https://umexpert.um.edu.my/amirdabbaghian.html)] [[项目成员](https://umexpert.um.edu.my/cv_dashboard_view.php?viewid=amirdabbaghian)] [[脉诊术语论文](https://doi.org/10.1186/s13010-026-00236-z)]
@@ -1413,9 +1419,17 @@
 
 - **彭昱忠** 南宁师范大学教授、硕士生导师。做智能计算和机器学习的生物医学应用，并参与广西中医药交叉创新。广西中医药大学的导师介绍列出他参与共建广西中医药多学科交叉创新团队的经历。 [南宁师范大学] [硕导 · 核查 2026-12-28](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640) [[主页](https://www.gxtcmu.edu.cn/yjsy/dsdw1/sssds/1053ggws/content_68640)]
 
+### 嘉泉大学（1）
+
+- **김준동** 将临床问诊训练拆成模拟患者对话、自动评分和反馈，并参与聊天机器人与同伴练习的比较。 [嘉泉大学] [[学校获奖公告](https://www.gachon.ac.kr/pr/1444/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGcHIlMkY0NjUlMkYxMTY1NTElMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNnNyY2hDb2x1bW4lM0QlMjZzcmNoV3JkJTNEJTI2YmJzQ2xTZXElM0QlMjZiYnNPcGVuV3JkU2VxJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNmlzVmlld01pbmUlM0RmYWxzZSUyNnBhc3N3b3JkJTNEJTI2)] [[研究组](https://sites.google.com/view/nnsm/members)]
+
 ### 安顿健康（1）
 
 - **白伟民** 安顿健康创始人、董事长。发布七诊合参中医机器人和中医大模型。 [安顿健康] [[新闻](https://www.xinhuanet.com/finance/20260720/f6a8625c1be4412d9c311a232c7a35fa/c.html)]
+
+### 尚志大学（1）
+
+- **김민정** 韩医针灸方向教师。以踝关节损伤模拟就诊为例，研究评分者对相同操作的判断是否一致。 [尚志大学] [[院系](https://www.sangji.ac.kr/medi/sub02_01_06_02.do)] [[KCI](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003113196)]
 
 ### 布鲁塞尔自由大学（VUB）（1）
 

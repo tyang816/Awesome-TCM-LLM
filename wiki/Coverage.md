@@ -13,11 +13,11 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 595 | 获取条件 Access 595 · 许可备注 Licence notes 595 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 596 | 获取条件 Access 596 · 许可备注 Licence notes 596 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 162 | HF 目录 56 条，56 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 445 | 同族号 444 | 族号待查 1 |
-| [人物 · People](People.md) | 634 | 单列校方导师依据 277 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2042 | 附代码 82 | 补正式版、撤稿与更正 |
+| [专利 · Patents](Patents.md) | 448 | 同族号 446 | 族号待查 2 |
+| [人物 · People](People.md) | 639 | 单列校方导师依据 277 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2076 | 附代码 82 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 281 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 193 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 141 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 444 patents. 277 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 446 patents. 277 profiles have separate supervision evidence. 56 of 56 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -33,7 +33,7 @@ Family IDs are recorded for 444 patents. 277 profiles have separate supervision 
 
 点击编号查主文献的 Family 栏，先按族号与申请号排重，再补关联公开号。
 
-- [CN123299704A](https://patents.google.com/patent/CN123299704A/zh)
+- [CN123299704A](https://patents.google.com/patent/CN123299704A/zh) · [JP6341562B2](https://patents.google.com/patent/JP6341562B2/ja)
 
 <a name="catalog-topic-3"></a>
 

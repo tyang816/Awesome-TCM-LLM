@@ -449,8 +449,28 @@ items:
     项目说明: https://github.com/jw-chae/MMIR-TCM
   type: resource
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   license_note: The project mentions MIT. Implementation availability and data reuse require separate confirmation.
+  doi: 10.48550/arxiv.2607.01814
+  authors:
+  - Lihui Luo
+  - Joongwon Chae
+  - Ziyan Chen
+  - Yang Liu
+  - Siyi Cheng
+  - Weihan Gao
+  - Zelin Zeng
+  - Xiaoming Yin
+  - Samaneh Beheshti Kashi
+  - Dongmei Yu
+  - Lian Zhang
+  - Jing Sui
+  - Zeming Liang
+  - Jiansong Ji
+  - Peter E. Lobie
+  - Peiwu Qin
+  first_author: Lihui Luo
+  paper_title: 'MMIR-TCM: Memory-Integrated Multimodal Inference and Retrieval for TCM Clinical Decision Support'
 - id: qwen-tcm-dia
   name: Qwen-TCM-Dia
   year: 2026
@@ -934,7 +954,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/41673512
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1111/jebm.70118
   pmid: '41673512'
   paper_title: 'Evaluating Large-Scale and Lightweight Large Language Models for Traditional Chinese Medicine Exam Questions: A Comparative Study'
@@ -962,6 +982,7 @@ items:
   - paper-pmid-40082443
   - sdt-thinking-llm
   - person-han-dongran
+  - supporting-chinese
 - id: plant-mllm-bench
   name: 药用植物多模态大模型评测
   year: 2026
@@ -1077,10 +1098,33 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/43052320/
   type: resource
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - ds-mtcmb
   - taiyi
+  doi: 10.1038/s41597-026-07967-w
+  authors:
+  - Shufeng Kong
+  - Yuanyuan Wei
+  - Xingru Yang
+  - Zijie Wang
+  - Hao Tang
+  - Jiuqi Qin
+  - Shuting Lan
+  - Nuan Cui
+  - Lei Gao
+  - Yingheng Wang
+  - Junwen Bai
+  - Zhuangbin Chen
+  - Zibin Zheng
+  - Caihua Liu
+  - Hao Liang
+  first_author: Shufeng Kong
+  paper_title: A multi-task benchmark dataset for assessing large language models in traditional Chinese medicine
+  volume: '13'
+  issue: '1'
+  article_number: '1641'
+  pmid: '43052320'
 - id: opentcm
   name: OpenTCM
   year: 2025
@@ -1287,11 +1331,12 @@ items:
     评测: https://medbench.opencompass.org.cn/home
   type: resource
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   related_ids:
   - ds-tcm-5c
   - person-tang-wenchao
   - tcm-3ceval
+  - surv-li2026-llm-tcm-knowledge-practice
   paper_title: 'TCM-5CEval: Extended Deep Evaluation Benchmark for LLM''s Comprehensive Clinical Research Competence in Traditional Chinese Medicine'
   doi: 10.48550/arxiv.2511.13169
   first_author: Tianai Huang
@@ -5911,6 +5956,7 @@ items:
   - mtcmb
   - ds-tcmbench
   - ds-tcm-clinical-reason
+  - ds-tcm-3c
   access_checked_at: '2026-12-28'
 - id: ds-tcm-3c
   name: TCM-3CEval
@@ -5929,7 +5975,7 @@ items:
   year: 2026
   venue: Communications Medicine
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   access: restricted
   access_checked_at: '2026-12-26'
   year_basis: 正式发表年份，预印本发布于 2025 年
@@ -5939,6 +5985,7 @@ items:
   - tcm-3ceval
   - person-tang-wenchao
   - ds-tcm-5c
+  - ds-mtcmb
 - id: ds-tcm-5c
   name: TCM-5CEval
   section: 评测基准
@@ -8916,10 +8963,12 @@ items:
     研究院服务目录: https://kiom.re.kr/board.es?bid=0002&mid=a10205000000
     英文说明: https://kiom.re.kr/menu.es?mid=a20302000000
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   access: public-portal
   license_note: The portal indexes studies. Consult publishers for article and download rights.
   access_checked_at: '2026-12-27'
+  related_ids:
+  - paper-pmid-32455110
 - id: cpm-pediatric-influenza
   name: 儿童流感中成药知识图谱增强问答系统（KG+LLM）
   type: resource
@@ -10422,6 +10471,19 @@ items:
   - paper-pmid-36006844
   - surv-pmid-34590468
   - surv-pmid-38035021
+  doi: 10.1093/nar/gks1100
+  authors:
+  - Ruichao Xue
+  - Zhao Fang
+  - Meixia Zhang
+  - Zhenghui Yi
+  - Chengping Wen
+  - Tieliu Shi
+  first_author: Ruichao Xue
+  paper_title: 'TCMID: traditional Chinese medicine integrative database for herb molecular mechanism analysis'
+  volume: '41'
+  issue: D1
+  pages: D1089-D1095
 - id: hist-2014-tcmsp
   links:
     DOI: https://doi.org/10.1186/1758-2946-6-13
@@ -10606,6 +10668,32 @@ items:
   - surv-pmid-38035021
   - surv-pmid-41260788
   - paper-pmid-40481553
+  doi: 10.1016/j.apsb.2023.03.012
+  authors:
+  - Yanqiong Zhang
+  - Xin Li
+  - Yulong Shi
+  - Tong Chen
+  - Zhijian Xu
+  - Ping Wang
+  - Meng Yu
+  - Wenjia Chen
+  - Bing Li
+  - Zhiwei Jing
+  - Hong Jiang
+  - Lu Fu
+  - Wenjing Gao
+  - Yanhua Jiang
+  - Xia Du
+  - Zipeng Gong
+  - Weiliang Zhu
+  - Hongjun Yang
+  - Haiyu Xu
+  first_author: Yanqiong Zhang
+  paper_title: 'ETCM v2.0: An update with comprehensive resource and rich annotations for traditional Chinese medicine'
+  volume: '13'
+  issue: '6'
+  pages: 2559-2571
 - id: hist-2023-tcmbank
   links:
     DOI: https://doi.org/10.1038/s41392-023-01339-1
@@ -13589,9 +13677,23 @@ items:
     DOI: https://doi.org/10.1016/j.neunet.2026.108812
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41830874/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-42909782
+  doi: 10.1016/j.neunet.2026.108812
+  authors:
+  - Bingtao Guan
+  - Shangde Gao
+  - Dawei Zheng
+  - Haoxiang Xia
+  - Zhiyuan Wu
+  - Jian Wu
+  - Hongxia Xu
+  first_author: Bingtao Guan
+  paper_title: 'LLM-SDaT: A knowledge-informed LLM framework for syndrome differentiation in TCM'
+  volume: '200'
+  pages: '108812'
+  article_number: '108812'
 - id: acukg
   name: AcuKG
   type: resource
@@ -13673,6 +13775,7 @@ items:
   - person-nogami-tatsuya
   - paper-pmid-35337317
   - development-llm-based-cpx
+  - paper-pmid-41286823
   paper_title: 'From examinations to consultations: a physician-reviewed Japanese benchmark for large language models in traditional Kampo medicine'
   doi: 10.64898/2026.10.07.26365005
   authors:
@@ -13699,7 +13802,7 @@ items:
     DOI: https://doi.org/10.3233/shti260671
     PubMed: https://pubmed.ncbi.nlm.nih.gov/42175339/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: Overcoming the Limitations of Standardized Patients Through Dynamic CPX Scenario Automation and Multimodal Clinical Representation
   doi: 10.3233/shti260671
   pmid: '42175339'
@@ -13711,6 +13814,8 @@ items:
   license_note: Bibliographic information and original notes only. Check publication, data and software terms separately.
   volume: '336'
   pages: 2270-2271
+  related_ids:
+  - development-llm-based-cpx
 - id: sdt-treat-bench
   name: 辨证论治大模型基准数据集
   type: resource
@@ -14235,6 +14340,7 @@ items:
   related_ids:
   - kampobench
   - paper-doi-f1c23dcc61f2
+  - ds-figshare-19424837
   access_checked_at: '2026-12-28'
 - id: ds-acukg
   name: AcuKG
@@ -16021,6 +16127,22 @@ items:
   - paper-osf-rd6cs
   - km-cpx-pilot
   - paper-pmid-39253696
+  - paper-pmid-41286823
+  - person-kim-jundong
+  - person-kim-changeop
+  - tkm-cpx-agent
+  - km-cpx-ankle-raters
+  - ds-figshare-19424837
+  authors:
+  - Jundong Kim
+  - Hye-Yoon Lee
+  - Ji-Hwan Kim
+  - Chang-Eop Kim
+  first_author: Jundong Kim
+  paper_title: 'Development of an LLM-based CPX Practicing Chatbot for Korean Medicine Education: Implementation of Automated Scoring and Feedback Generation Framework'
+  volume: '45'
+  issue: '4'
+  pages: 215-230
 - id: knowledge-graphs-combined
   name: 'Knowledge Graphs Combined with ChatGPT in the Field of Acupuncture: A Case Study on the Treatment of Depression'
   type: resource
@@ -16076,6 +16198,21 @@ items:
   related_ids:
   - gpt4-tw-tcm-exam
   - paper-pmid-38100393
+  - tcm-exam-llm-eval
+  doi: 10.3389/fmed.2025.1667104
+  authors:
+  - Baifeng Wang
+  - Meiwei Zhang
+  - Zhe Wang
+  - Keyu Yao
+  - Meng Hao
+  - Junhui Wang
+  - Suyuan Peng
+  - Yan Zhu
+  first_author: Baifeng Wang
+  paper_title: 'Supporting postgraduate exam preparation with large language models: implications for traditional Chinese medicine education'
+  volume: '12'
+  article_number: '1667104'
 - id: ic-bert-instruction-classifier
   name: 'IC-BERT: An Instruction Classifier Model Alleviates the Hallucination of Large Language Models in Traditional Chinese Medicine'
   type: resource
@@ -16357,10 +16494,21 @@ items:
   links:
     DOI: https://doi.org/10.1109/icitda68167.2025.11332301
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2026-12-28'
   orgs:
   - Universiti Sains Malaysia
   - Sultan Qaboos University
+  doi: 10.1109/icitda68167.2025.11332301
+  authors:
+  - Dongliang Li
+  - Syaheerah Lebai Lutfi
+  first_author: Dongliang Li
+  paper_title: 'Smart Virtual Patients for TCM: Combining Knowledge Graphs and Language Models'
+  pages: 1-8
+  related_ids:
+  - paper-pmid-37728989
+  - kampo-virtual-patient
+  - paper-pmid-37651599
 - id: llm-driven-unsupervised-discovery
   name: 'LLM-Driven Unsupervised Discovery of Semantic Decision Dimensions for Dynamic Scheduling and Intelligent Systems: A Traditional Chinese Medicine Case Study'
   type: resource
@@ -16609,6 +16757,22 @@ items:
   - gen-syndi
   - paper-pmid-39253696
   - paper-pmid-38100393
+  - km-education-specialized-llm
+  - person-kim-jundong
+  - person-kim-changeop
+  - training-wonkwang-km
+  - ds-figshare-19424834
+  doi: 10.13048/jkm.24013
+  authors:
+  - Jundong Kim
+  - Hye-Yoon Lee
+  - Ji-Hwan Kim
+  - Chang-Eop Kim
+  first_author: Jundong Kim
+  paper_title: Pilot Development of a 'Clinical Performance Examination (CPX) Practicing Chatbot' Utilizing Prompt Engineering
+  volume: '45'
+  issue: '1'
+  pages: 200-212
 - id: tcmkg-qa
   name: 'TCMKG: Knowledge-Grounded question answering in Traditional Chinese Medicine via dynamic prompt evolution framework'
   type: resource
@@ -16669,8 +16833,18 @@ items:
     DOI: https://doi.org/10.1007/978-3-032-38098-2_44
     代码: https://github.com/NJU-MedAI-Lab/CycleTCM
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
   license_note: Public research project and source listing. Verify code and data terms independently.
+  doi: 10.1007/978-3-032-38098-2_44
+  authors:
+  - Yiwei Du
+  - Chenyang Lu
+  - Baochen Fu
+  - Yuqi Fang
+  - Caifeng Shan
+  first_author: Yiwei Du
+  paper_title: MLLM-Enhanced Region-Aware Bidirectional Evidence-Based Model for Tongue Diagnosis
+  pages: 463-473
 - id: ai-tongue-abdominal
   name: 'AI Tongue Diagnosis: Expert System with LLMs for Abdominal Disease Detection Through Mobile App'
   type: resource
@@ -18447,7 +18621,7 @@ items:
     arXiv: https://arxiv.org/abs/2411.11474
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40893436/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - ds-tcm-mkg
   - surv-zeng2024-sfdm
@@ -18467,6 +18641,16 @@ items:
   - presrecrf
   - paper-pmid-41734640
   - paper-pmid-35639469
+  doi: 10.1016/j.jpha.2025.101342
+  authors:
+  - Jingqi Zeng
+  - Xiaobin Jia
+  first_author: Jingqi Zeng
+  paper_title: Quantifying compatibility mechanisms in traditional Chinese medicine with interpretable graph neural networks
+  volume: '15'
+  issue: '8'
+  pages: '101342'
+  article_number: '101342'
 - id: tcm-principle-quant
   name: 可解释框架量化中医症状–方药对应
   type: resource
@@ -18499,7 +18683,7 @@ items:
     预印本: https://arxiv.org/abs/2409.19531
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40946676/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   doi: 10.1016/j.compbiomed.2025.111081
   paper_title: 'Understanding clinical decision-making in traditional East Asian medicine through dimensionality reduction: An empirical investigation'
   authors:
@@ -18514,6 +18698,8 @@ items:
   license_note: Publisher text-mining terms are listed separately. Check reuse rights for each edition.
   volume: '197'
   article_number: '111081'
+  related_ids:
+  - paper-pmid-41286823
 - id: syndrome-cnn-diabetes
   name: 糖尿病证候的多实例多任务卷积网络
   type: resource
@@ -18780,6 +18966,19 @@ items:
   license_note: Bibliographic links only. Check Elsevier terms separately for each publication.
   related_ids:
   - hf-shanghanlun-llama31
+  authors:
+  - Helong Yu
+  - Chunliu Liu
+  - Lina Zhang
+  - Chengwen Wu
+  - Guoxi Liang
+  - José Escorcia-Gutierrez
+  - Osama A. Ghoneim
+  first_author: Helong Yu
+  paper_title: An intent classification method for questions in "Treatise on Febrile diseases" based on TinyBERT-CNN fusion model
+  volume: '162'
+  pages: '107075'
+  article_number: '107075'
 - id: face-rx-conv
   name: 由多尺度面容生成中药处方
   type: resource
@@ -18831,7 +19030,7 @@ items:
   links:
     论文: https://arxiv.org/abs/1604.03443
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: Multi-modal Fusion for Diabetes Mellitus and Impaired Glucose Regulation Detection
   authors:
   - Jinxing Li
@@ -18844,6 +19043,7 @@ items:
   related_ids:
   - paper-face-joint-2017
   license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  doi: 10.48550/arxiv.1604.03443
 - id: pulse-gamma-index
   name: 用伽马密度拟合中医脉图
   type: resource
@@ -18887,6 +19087,7 @@ items:
   - paper-pmid-23366061
   - paper-doi-757ab52e667b
   - paper-pmid-33562368
+  - paper-pmid-25974704
 - id: tcm-ocular-moe
   name: 白睛异常分割（HD-DinoMoE）
   type: resource
@@ -18910,7 +19111,7 @@ items:
   links:
     论文: https://arxiv.org/abs/2304.12828
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: A optimization framework for herbal prescription planning based on deep reinforcement learning
   authors:
   - Kuo Yang
@@ -18929,6 +19130,7 @@ items:
   related_ids:
   - paper-prescdrl-2024
   license_note: Bibliographic references and original notes only. Consult the publisher and repository separately for full text and reuse terms.
+  doi: 10.48550/arxiv.2304.12828
 - id: tcm-constitution-aaai
   name: 多模态中医体质端到端评估
   type: resource
@@ -18974,6 +19176,17 @@ items:
   related_ids:
   - kampobench
   - paper-pmid-37651599
+  - smart-virtual-patients
+  doi: 10.1109/scisisis61014.2024.10759962
+  authors:
+  - Tomoki Takata
+  - Rie Yamada
+  - António Oliveira Nzinga René
+  - Kuangzhe Xu
+  - Makoto Fujimoto
+  first_author: Tomoki Takata
+  paper_title: 'Development of a Virtual Patient Model for Kampo Medical Interview: New Approach for Enhancing Empathy and Understanding of Kampo Medicine Pathological Concepts'
+  pages: 1-5
 - id: face-htn-color
   name: 高血压的中医面色分类
   type: resource
@@ -20264,6 +20477,18 @@ items:
   - paper-pmid-38274445
   - paper-pmid-38100393
   - supporting-chinese
+  doi: 10.2196/58897
+  authors:
+  - Liang-Wei Tseng
+  - Yi-Chin Lu
+  - Liang-Chi Tseng
+  - Yu-Chun Chen
+  - Hsing-Yu Chen
+  first_author: Liang-Wei Tseng
+  paper_title: 'Performance of ChatGPT-4 on Taiwanese Traditional Chinese Medicine Licensing Examinations: Cross-Sectional Study'
+  volume: '11'
+  pages: e58897-e58897
+  article_number: v11i3e58897
 - id: jingfang-name-nn
   name: 神经网络判别经方方名
   type: resource
@@ -25810,7 +26035,13 @@ items:
   links:
     主页: https://scholar.dgist.ac.kr/researcher/0b0c2fa5-3add-421e-95cc-aeb8f8beb679
   status: published
-  verified_at: '2026-11-06'
+  verified_at: '2026-12-28'
+  related_ids:
+  - development-llm-based-cpx
+  - km-cpx-pilot
+  - paper-pmid-41286823
+  - km-education-specialized-llm
+  - person-kim-jundong
 - id: person-lee-wonyung
   name: 李元融
   type: person
@@ -30541,7 +30772,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/40352152/
   doi: 10.3389/fphys.2025.1527751
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-42984981
   - paper-pmid-10661393
@@ -30554,6 +30785,15 @@ items:
   - paper-pmid-32310809
   - paper-pmid-41377689
   - paper-pmid-34996986
+  authors:
+  - Lijuan Yang
+  - Qiumei Dong
+  - Da Lin
+  - Xinliang Lü
+  first_author: Lijuan Yang
+  paper_title: 'TongueNet: a multi-modal fusion and multi-label classification model for traditional Chinese Medicine tongue diagnosis'
+  volume: '16'
+  article_number: '1527751'
 - id: hist-2010-drugcipher
   name: drugCIPHER（Zhao、李梢）：关联药理空间与基因组空间的药物靶点推断框架
   type: resource
@@ -32640,7 +32880,7 @@ items:
     PDF: https://arxiv.org/pdf/2611.20025
     HTML: https://arxiv.org/html/2611.20025v1
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: 'acuSimNet: Multi-View Self-Occlusion-Awared Visibility Learning for Cranio-Cervical Acupuncture Points'
   authors:
   - Jiatao Ma
@@ -32651,6 +32891,7 @@ items:
   license_note: Preprint. Check terms for text, software and data separately.
   related_ids:
   - paper-pmid-40234485
+  doi: 10.48550/arxiv.2611.20025
 - id: retcm
   name: ReTCM：融合反思机制与检索增强生成的中医问诊模型（向洋等）
   type: resource
@@ -34556,7 +34797,29 @@ items:
     DOI: https://doi.org/10.14218/JCTH.2025.00631
     PubMed: https://pubmed.ncbi.nlm.nih.gov/42181845/
   status: published
-  verified_at: '2026-12-26'
+  verified_at: '2026-12-28'
+  authors:
+  - Chen-Xia Lu
+  - Chuan-Xi Tian
+  - Yi-Bo Jiao
+  - Hui Zhu
+  - Hai-Yan Yu
+  - Zi-Xin Shu
+  - Ling-Han Zhang
+  - Jia Zhang
+  - Lan Wang
+  - Qi Hao
+  - Wen-Bin Zou
+  - Ming-Zhong Xiao
+  - Cheng-Hai Liu
+  - Qiu-Yang He
+  - Bee Luan Khoo
+  - Xiao-Dong Li
+  first_author: Chen-Xia Lu
+  paper_title: 'Tongue Image Analysis and Clinical Data Fusion: A Novel Approach for Non-invasive Diagnosis of Metabolic Dysfunction-associated Fatty Liver Disease'
+  volume: '000'
+  issue: '000'
+  pages: 000-000
 - id: li2026-bingzheng-intelligent
   name: 李新龙等 2026：从疾病“模糊性与精确性”再议病证结合模式下中医智能辨证的思路
   type: resource
@@ -35848,7 +36111,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41648057/
     Europe PMC: https://europepmc.org/article/MED/41648057
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   pmid: '41648057'
   paper_title: 'Traditional Chinese Medicine Modernization in Diagnosis and Treatment: Utilizing Artificial Intelligence and Nanotechnology'
   authors:
@@ -35873,6 +36136,7 @@ items:
   - surv-wangl2025
   - surv-pmid-33763147
   - survey-pmid-38464717
+  - surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde
 - id: surv-zhong2026-oculomics
   name: 'Zhong et al. 2026: Oculomics: advances and perspectives from traditional Chinese medicine to modern multimodal biomarkers'
   type: survey
@@ -37672,7 +37936,7 @@ items:
     附件集合: https://doi.org/10.6084/m9.figshare.c.8762719.v1
     Europe PMC: https://europepmc.org/article/MED/42850622
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   paper_title: Large language models linking traditional Chinese medicine knowledge and clinical practice
   pmid: '42850622'
   authors:
@@ -37708,6 +37972,7 @@ items:
   - medchatzh
   - tcm-kllama
   - paper-pmid-40082443
+  - tcm-5ceval
 - id: mr-wang2026-tcm-llm-eval
   name: 'Wang等：Rethinking large language model evaluation in traditional Chinese medicine: toward quality-grounded standards and fine-grained assessment'
   type: resource
@@ -42754,6 +43019,7 @@ items:
   - paper-pmid-35996250
   - paper-pmid-25685167
   - surv-pmid-38035021
+  - surv-yu2026-medcomm-ai-nano
   first_author: Shao LI
   license_note: Public scholarly metadata and original notes. Consult the publisher for reuse conditions.
   authors:
@@ -46442,7 +46708,7 @@ items:
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12750692/
     预印本: https://doi.org/10.21203/rs.3.rs-7382682/v1
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   pmid: '41286823'
   paper_title: 'Comparing AI chatbot simulation and peer role-play for OSCE preparation: a pilot randomized controlled trial'
   authors:
@@ -46465,6 +46731,14 @@ items:
   license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
   related_ids:
   - paper-pmid-38100393
+  - shanghan-eppi
+  - development-llm-based-cpx
+  - person-kim-jundong
+  - person-kim-changeop
+  - paper-pmid-39049066
+  - paper-pmid-37020221
+  - kampobench
+  - ds-figshare-19424840
   preprint_history:
   - id: 10.21203/rs.3.rs-7382682/v1
     title: 'AI Chatbot–Facilitated Clinical Simulation and Peer Role-Play in OSCE Preparation: A Pilot Randomized Controlled Trial on Feasibility and Educational Impact'
@@ -54877,6 +55151,9 @@ items:
   - paper-pmid-27682223
   - paper-pmid-27890870
   - paper-pmid-35337317
+  - curriculum-kampo-2016-history
+  - paper-doi-2964f62dcca9
+  - course-meiji-fukushin-workshop
 - id: hf-tcm-rm-qwen3-8b
   name: TCM-RM-Qwen3-8B 中医临床推理评分模型
   type: model_hf
@@ -59338,7 +59615,7 @@ items:
     研究院成果页: https://kiom.re.kr/organizationEng/department/0553?d=D00071&mid=a20103020402
     韩文成果目录: https://kiom.re.kr/organization/department/0553?d=D00071&mid=a10103020402
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   license_note: Public institutional directory. Name, professional affiliation and original research summary only.
   related_ids:
   - paper-pmid-22529874
@@ -59349,6 +59626,8 @@ items:
   - paper-pmid-30402119
   - paper-pmid-38930077
   - paper-pmid-42513399
+  - paper-pmid-34141577
+  - paper-pmid-27141228
 - id: person-kiom-0698
   name: 장현철
   type: person
@@ -78597,6 +78876,7 @@ items:
   - paper-pmid-39897574
   - paper-pmid-25689598
   - paper-pmid-26406248
+  - paper-pmid-32455110
 - id: person-pnu-baek-jin-ung
   status: published
   summary_zh: 釜山大学 2015 年报道了백진웅 教授团队对《东医宝鉴》的检索研究。可沿署名查找词语筛选、药材共现和现代文献对照工作。当前职务待核。
@@ -88484,6 +88764,12 @@ items:
   - person-odaguchi-hiroshi
   - paper-doi-2964f62dcca9
   - paper-doi-623031947998
+  - education-kampo-simulator-2009
+  - person-yakubo-shuji
+  - person-baba-masaki
+  - tool-meiji-fukushin
+  - pat-jp6341562b2
+  - paper-doi-7aad7c71cd3b
 - id: paper-pmid-24808919
   name: Study of factors involved in tongue color diagnosis by kampo medical practitioners using the farnsworth-munsell 100 hue test and tongue color images
   title_zh: 汉方医师的经验与舌色判断有何关系
@@ -89623,6 +89909,8 @@ items:
   - surv-pmid-26935078
   - paper-doi-9ac338c394c6
   - ds-figshare-7320365
+  - paper-pmid-23564575
+  - paper-pmid-35030376
 - id: paper-pmid-27738440
   name: Web-Based Evaluation System to Measure Learning Effectiveness in Kampo Medicine
   title_zh: 怎样用在线测验评价汉方基础知识
@@ -89849,7 +90137,7 @@ items:
   - 洋一 三宅
   - 捷年 寺澤
   family_checked_at: '2026-12-27'
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   family_members:
   - publication: JP2010274011A
     application_number: JP2009131655A
@@ -89858,6 +90146,7 @@ items:
   related_ids:
   - person-namiki-takao
   - person-nakaguchi-toshiya
+  - pat-kr102462821b1
 - id: patent-jp6783444b2
   type: patent
   name: 用荧光强度估算舌苔量
@@ -107983,6 +108272,7 @@ items:
   status: published
   related_ids:
   - person-hkust-nevin-zhang
+  - paper-pmid-27170350
 - id: paper-pmid-32724328
   type: resource
   name: Factor and Cluster Analysis for TCM Syndromes of Real-World Metabolic Syndrome at Different Age Stage
@@ -115059,9 +115349,10 @@ items:
   deposit_creators:
   - Kim, Seung-Nam
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-28'
   related_ids:
   - paper-doi-f58bb151218e
+  - paper-pmid-27141228
 - id: ds-tcmecq-c-wording
   type: dataset
   name: TCMECQ-C wording comparison
@@ -116175,6 +116466,7 @@ items:
   - kampobench
   - paper-pmid-39049066
   - development-llm-based-cpx
+  - km-cpx-ankle-raters
 - id: surv-pmid-26935078
   type: survey
   name: '[Approach to Teaching Kampo Medicine at Kyoto Pharmaceutical University]'
@@ -117141,6 +117433,7 @@ items:
   related_ids:
   - paper-pmid-37728989
   - kampo-virtual-patient
+  - smart-virtual-patients
 - id: paper-pmid-37728989
   type: resource
   name: 'Virtual Standardized Patients Versus Traditional Academic Training for Improving Clinical Competence Among Traditional Chinese Medicine Students: Prospective Randomized Controlled Trial'
@@ -117187,6 +117480,7 @@ items:
   - paper-pmid-39049066
   - paper-pmid-41982534
   - paper-pmid-37651599
+  - smart-virtual-patients
 - id: paper-pmid-26256132
   type: resource
   name: Educational efficacy of objective structured clinical examination on clinical training of traditional Chinese medicine - A qualitative study
@@ -117884,6 +118178,7 @@ items:
   related_ids:
   - paper-pmid-36993786
   - paper-doi-f1c23dcc61f2
+  - paper-pmid-35571074
 - id: paper-doi-9ac338c394c6
   type: resource
   name: Attitudes of Pharmacy Students at Kyushu University of Health and Welfare Toward Kampo Medicine from a Questionnaire Survey Conducted in 2012
@@ -117916,6 +118211,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-30409153
+  - paper-pmid-35030376
 - id: paper-doi-752978e059bd
   type: resource
   name: Prescription Prediction towards Computer-Assisted Diagnosis for Kampo Medicine
@@ -117995,6 +118291,7 @@ items:
   - paper-tongue-kawanabe-2016
   - paper-doi-7aad7c71cd3b
   - ds-kampobench
+  - tool-meiji-fukushin
 - id: paper-doi-2964f62dcca9
   type: resource
   name: Development of a medical education program with abdominal palpation simulators to support the understanding of traditional Japanese (kampo) medicine in beginners
@@ -118035,6 +118332,8 @@ items:
   related_ids:
   - paper-pmid-35571074
   - paper-doi-623031947998
+  - person-arita-ryutaro
+  - person-takayama-shin
 - id: paper-doi-623031947998
   type: resource
   name: Improvement of A Simulator Production Project for Abdominal Palpation in Kampo Medical Training
@@ -118067,6 +118366,8 @@ items:
   related_ids:
   - paper-pmid-35571074
   - paper-doi-2964f62dcca9
+  - person-yakubo-shuji
+  - pat-jp6153190b2
 - id: paper-pmid-28253878
   type: resource
   name: 'The education of traditional Japanese (Kampo) medicine: surveys of training hospitals and residents'
@@ -118262,6 +118563,7 @@ items:
   - ds-figshare-26753344
   - paper-pmid-35337317
   - gen-syndi
+  - paper-pmid-41286823
 - id: paper-pmid-38783257
   type: resource
   name: 'Barriers and future improvements of workplace-based learning in Korean medicine clinical clerkship: perspectives of graduates'
@@ -118354,6 +118656,7 @@ items:
   - paper-pmid-37728989
   - paper-pmid-35145853
   - paper-pmid-39049066
+  - paper-pmid-41286823
 - id: paper-pmid-35145853
   type: resource
   name: 'Assessment of clinical competency among TCM medical students using standardized patients of traditional Chinese medicine: A 5-year prospective randomized study'
@@ -118828,6 +119131,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-30409153
+  - paper-pmid-35030376
 - id: ds-figshare-19424831
   type: dataset
   name: Kampo OSCE competencies and blueprint
@@ -118873,6 +119177,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-35337317
+  - curriculum-kampo-2016-history
 - id: ds-figshare-19424834
   type: dataset
   name: Kampo OSCE simulated patient scenario
@@ -118918,6 +119223,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-35337317
+  - km-cpx-pilot
 - id: ds-figshare-19424837
   type: dataset
   name: Kampo OSCE assessment chart
@@ -118963,6 +119269,8 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-35337317
+  - ds-kampobench
+  - development-llm-based-cpx
 - id: ds-figshare-19424840
   type: dataset
   name: Kampo OSCE participant characteristics
@@ -119008,6 +119316,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-35337317
+  - paper-pmid-41286823
 - id: ds-figshare-19424843
   type: dataset
   name: Kampo OSCE timetable
@@ -119053,6 +119362,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-35337317
+  - training-wonkwang-km
 - id: ds-figshare-25893770
   type: dataset
   name: Korean clerkship interviews, supplement 1
@@ -138649,6 +138959,7 @@ items:
   - person-hkust-nevin-zhang
   - paper-pmid-18096374
   - paper-pmid-24387737
+  - paper-pmid-25664017
 - id: paper-pmid-35994848
   type: resource
   name: 'Latent tree analysis for the identification and differentiation of evidence-based Traditional Chinese Medicine diagnostic patterns: A primer for clinicians'
@@ -138697,6 +139008,7 @@ items:
   - paper-pmid-28285616
   - paper-pmid-24444096
   - paper-pmid-32186141
+  - paper-pmid-22410195
 - id: paper-pmid-39385695
   type: resource
   name: 'Data driven identification and classification of Chinese medicine syndrome types among functional dyspepsia patients: latent tree analysis (abridged secondary publication)'
@@ -138789,6 +139101,7 @@ items:
   - paper-pmid-33665098
   - paper-pmid-42388871
   - paper-pmid-39385695
+  - paper-pmid-39684953
 - id: paper-pmid-26877762
   type: resource
   name: 'Identification of Chinese medicine syndromes in persistent insomnia associated with major depressive disorder: a latent tree analysis'
@@ -139816,6 +140129,7 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - paper-pmid-33665098
+  - ds-km-paediatric-delphi
 - id: person-hkust-nevin-zhang
   name: 张连文
   type: person
@@ -140111,3 +140425,1482 @@ items:
   verified_at: '2026-12-28'
   related_ids:
   - pat-kr20230099938a
+- id: paper-pmid-36401383
+  type: resource
+  name: 'Abdominal examination using pressure pain threshold algometer reflecting clinical characteristics of complementary and alternative medicine in Korea: A systematic review and a brief proposal'
+  title_zh: 腹诊压力测量怎样才能互相比较
+  summary_zh: 研究从 652 条文献线索中纳入 22 篇，整理腹部压痛阈值的测量方式，讨论哪些条件需要统一。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1097/md.0000000000031417
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36401383/
+    Europe PMC: https://europepmc.org/article/MED/36401383
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9678555/
+  doi: 10.1097/md.0000000000031417
+  pmid: '36401383'
+  paper_title: 'Abdominal examination using pressure pain threshold algometer reflecting clinical characteristics of complementary and alternative medicine in Korea: A systematic review and a brief proposal'
+  authors:
+  - Yohwan Kim
+  - Kyuseok Kim
+  first_author: Yohwan Kim
+  year: 2022
+  venue: Medicine (Baltimore)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '101'
+  issue: '46'
+  article_number: e31417
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  document_type: Literature review
+  status: published
+  related_ids:
+  - paper-pmid-25974704
+  - paper-pmid-27073401
+  - pat-kr102462821b1
+- id: paper-pmid-34141577
+  type: resource
+  name: Development of a patient-report pressure algometer for the quantification of abdominal examination
+  title_zh: 让受试者报告腹部压痛的测量装置
+  summary_zh: 研究纳入 44 名功能性消化不良患者和 44 名健康参与者，比较仪器测得的按压深度、压痛阈值和医生的腹诊判断。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2021.100742
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34141577/
+    Europe PMC: https://europepmc.org/article/MED/34141577
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8185239/
+  doi: 10.1016/j.imr.2021.100742
+  pmid: '34141577'
+  paper_title: Development of a patient-report pressure algometer for the quantification of abdominal examination
+  authors:
+  - Seok-Jae Ko
+  - Keun Ho Kim
+  - Sang Hun Lee
+  - Mi Hong Yim
+  - Jae-Woo Park
+  first_author: Seok-Jae Ko
+  year: 2021
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '10'
+  issue: '4'
+  article_number: '100742'
+  date: 2021.05.24
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-27073401
+  - paper-pmid-25974704
+  - person-kiom-0553
+  - pat-kr102462821b1
+- id: paper-pmid-32477864
+  type: resource
+  name: What is the source of pressure pain during abdominal examination in Korean medicine?
+  title_zh: 按压腹部时，哪些组织的厚度会改变
+  summary_zh: 研究结合超声观察腹部受压前后的组织间距，用来探索腹诊压痛可能来自哪一层。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2020.100406
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32477864/
+    Europe PMC: https://europepmc.org/article/MED/32477864
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7251760/
+  doi: 10.1016/j.imr.2020.100406
+  pmid: '32477864'
+  paper_title: What is the source of pressure pain during abdominal examination in Korean medicine?
+  authors:
+  - Hyun Il Go
+  - Eunbyul Cho
+  - Hyun-Jong Jung
+  - Sanghun Lee
+  - Jae-Hyo Kim
+  - O Sang Kwon
+  first_author: Hyun Il Go
+  year: 2020
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '9'
+  issue: '2'
+  article_number: '100406'
+  date: 2020.03.19
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-25974704
+  - paper-pmid-27073401
+  - paper-pmid-33868438
+- id: paper-pmid-27073401
+  type: resource
+  name: Reliability and Validity of Modified Algometer in Abdominal Examination
+  title_zh: 改装测压仪的重复测量是否稳定
+  summary_zh: 研究以 23 名没有压痛和 13 名伴有压痛的受试者为例，比较重复测量的一致性和仪器区分两组的能力。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2016/3052954
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27073401/
+    Europe PMC: https://europepmc.org/article/MED/27073401
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4814660/
+  doi: 10.1155/2016/3052954
+  pmid: '27073401'
+  paper_title: Reliability and Validity of Modified Algometer in Abdominal Examination
+  authors:
+  - Seok-Jae Ko
+  - Honggeol Kim
+  - Seul-Ki Kim
+  - Kyungmo Park
+  - Jeungchan Lee
+  - Beom-Joon Lee
+  - Jayoung Oh
+  - Kyungjin Lee
+  - Jae-Woo Park
+  first_author: Seok-Jae Ko
+  year: 2016
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2016'
+  article_number: '3052954'
+  date: 2016.03.17
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-25974704
+  - paper-pmid-32477864
+  - paper-pmid-34141577
+  - paper-pmid-36401383
+- id: paper-pmid-25974704
+  type: resource
+  name: 'Development of the quantitative indicator of abdominal examination for clinical application: a pilot study'
+  title_zh: 怎样把腹部压痛记录为可比较的数字
+  summary_zh: 研究纳入健康参与者和 21 名功能性消化不良患者，考察不同测量者之间以及同一人重复测量的一致性。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1089/acm.2014.0185
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25974704/
+    Europe PMC: https://europepmc.org/article/MED/25974704
+  doi: 10.1089/acm.2014.0185
+  pmid: '25974704'
+  paper_title: 'Development of the quantitative indicator of abdominal examination for clinical application: a pilot study'
+  authors:
+  - Seok-Jae Ko
+  - Hyunju Lee
+  - Seul-Ki Kim
+  - Minji Kim
+  - Jinsung Kim
+  - Beom-Joon Lee
+  - Jae-Woo Park
+  first_author: Seok-Jae Ko
+  year: 2015
+  venue: J Altern Complement Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '21'
+  issue: '6'
+  pages: 358-363
+  date: 2015.05.14
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-27073401
+  - paper-pmid-32477864
+  - paper-pmid-34141577
+  - paper-pmid-36401383
+  - pulse-gamma-index
+- id: paper-pmid-33868438
+  type: resource
+  name: 'The Relationship between "Shofuku-Fujin" (Abnormality of Abdominal Examination in Japanese Kampo Medicine) and Body Composition by Bioelectrical Impedance Analysis: A Cross-Sectional Study'
+  title_zh: 日本汉方腹诊所见与身体组成有何关联
+  summary_zh: 研究回顾 1,330 名就诊者的资料，用生物电阻抗测量的身体组成指标，对照汉方腹诊中的小腹不仁记录。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2021/6610593
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33868438/
+    Europe PMC: https://europepmc.org/article/MED/33868438
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8032532/
+  doi: 10.1155/2021/6610593
+  pmid: '33868438'
+  paper_title: 'The Relationship between "Shofuku-Fujin" (Abnormality of Abdominal Examination in Japanese Kampo Medicine) and Body Composition by Bioelectrical Impedance Analysis: A Cross-Sectional Study'
+  authors:
+  - Tatsuya Ishige
+  - Hiroshi Odaguchi
+  - Toshihiko Hanawa
+  first_author: Tatsuya Ishige
+  year: 2021
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2021'
+  article_number: '6610593'
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-32477864
+- id: paper-pmid-39684953
+  type: resource
+  name: 'Development of a Standard Tool of Pattern Identification for Functional Dyspepsia: A Cross-Sectional Study from Korea'
+  title_zh: 功能性消化不良辨证量表怎样筛题
+  summary_zh: 研究检查量表题项之间的一致性，去掉两道影响可靠性的题，保留 36 道题形成修订版。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.3390/healthcare12232331
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39684953/
+    Europe PMC: https://europepmc.org/article/MED/39684953
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11641813/
+  doi: 10.3390/healthcare12232331
+  pmid: '39684953'
+  paper_title: 'Development of a Standard Tool of Pattern Identification for Functional Dyspepsia: A Cross-Sectional Study from Korea'
+  authors:
+  - Na-Yeon Ha
+  - Seok-Jae Ko
+  - Jae-Woo Park
+  - Jinsung Kim
+  first_author: Na-Yeon Ha
+  year: 2024
+  venue: Healthcare (Basel)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '12'
+  issue: '23'
+  article_number: '2331'
+  date: 2024.11.21
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-32455110
+  - paper-pmid-36038888
+- id: paper-pmid-32455110
+  type: resource
+  name: Analysis of diagnostic decision in acupuncture from the actual functional dyspepsia patient's clinical information
+  title_zh: 看同一份消化不良病例，医生怎样做判断
+  summary_zh: 研究者根据真实临床资料设计模拟患者，记录韩医师选择的证候、穴位和理由，并询问哪些症状影响了决定。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2020.100419
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32455110/
+    Europe PMC: https://europepmc.org/article/MED/32455110
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7236055/
+  doi: 10.1016/j.imr.2020.100419
+  pmid: '32455110'
+  paper_title: Analysis of diagnostic decision in acupuncture from the actual functional dyspepsia patient's clinical information
+  authors:
+  - Song-Yi Kim
+  - San Hwa Hong
+  - Jae-Woo Park
+  - Hyangsook Lee
+  - Jaeyoung Kim
+  - Yangseok Kim
+  - You-Sang Baik
+  - Seok-Jae Ko
+  - Seul-Ki Kim
+  - In-Seon Lee
+  - Younbyoung Chae
+  - Hi-Joon Park
+  first_author: Song-Yi Kim
+  year: 2020
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '9'
+  issue: '4'
+  article_number: '100419'
+  date: 2020.04.28
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-khu-chae-younbyoung
+  - paper-pmid-39684953
+  - ds-oasis-kiom
+- id: paper-pmid-29387132
+  type: resource
+  name: 'A Study on the Diagnostic Elements of Cold-Heat Pattern Identification by Korean Medicine Doctors: Association with Objective and Subjective Body Temperature'
+  title_zh: 韩医师区分寒热时关注哪些日常表现
+  summary_zh: 作者根据既往用方把参与者分为两组，再比较两组的日常症状和对冷热的主观感受。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2017/7593056
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29387132/
+    Europe PMC: https://europepmc.org/article/MED/29387132
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5745660/
+  doi: 10.1155/2017/7593056
+  pmid: '29387132'
+  paper_title: 'A Study on the Diagnostic Elements of Cold-Heat Pattern Identification by Korean Medicine Doctors: Association with Objective and Subjective Body Temperature'
+  authors:
+  - Young Joo Park
+  - Ji-Ho Nam
+  - Mi Hong Yim
+  - Honggie Kim
+  - Jong Yeol Kim
+  first_author: Young Joo Park
+  year: 2017
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2017'
+  article_number: '7593056'
+  date: 2017.12.13
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-20953392
+  - paper-pmid-23564575
+- id: paper-pmid-28462141
+  type: resource
+  name: 'Perception of cold and heat pattern identification in diseases: a survey of Korean medicine doctors'
+  title_zh: 699 名韩医师怎样看待寒热辨证
+  summary_zh: 在 699 名受访者中，591 人报告开具草药方时会考虑寒热。调查还比较了不同疾病下的判断习惯。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2016.10.004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28462141/
+    Europe PMC: https://europepmc.org/article/MED/28462141
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5395675/
+  doi: 10.1016/j.imr.2016.10.004
+  pmid: '28462141'
+  paper_title: 'Perception of cold and heat pattern identification in diseases: a survey of Korean medicine doctors'
+  authors:
+  - Kwang-Ho Bae
+  - Youngseop Lee
+  - Ki-Hyun Park
+  - Youngheum Yoon
+  - Sujeong Mun
+  - Siwoo Lee
+  first_author: Kwang-Ho Bae
+  year: 2017
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '6'
+  issue: '1'
+  pages: 26-32
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-24992767
+  - paper-pmid-33144871
+- id: paper-pmid-24992767
+  type: resource
+  name: 'Perception of pattern identification in traditional medicine: a survey of Korean medical practitioners'
+  title_zh: 韩医师使用辨证时遇到哪些难点
+  summary_zh: 1,646 名受访者中有 1,562 人表示会用辨证。调查还询问了诊断标准、临床用途和使用困难。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1016/s0254-6272(14)60104-7
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24992767/
+    Europe PMC: https://europepmc.org/article/MED/24992767
+  doi: 10.1016/s0254-6272(14)60104-7
+  pmid: '24992767'
+  paper_title: 'Perception of pattern identification in traditional medicine: a survey of Korean medical practitioners'
+  authors:
+  - Mimi Ko
+  - Juah Lee
+  - Kyungjin Yun
+  - Sooseong You
+  - Myeongsoo Lee
+  first_author: Mimi Ko
+  year: 2014
+  venue: J Tradit Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '34'
+  issue: '3'
+  pages: 369-372
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-22410195
+  - paper-pmid-28462141
+  - paper-pmid-20953392
+- id: paper-pmid-27141228
+  type: resource
+  name: Validation of the qi blood yin yang deficiency questionnaire on chronic fatigue
+  title_zh: 慢性疲劳问卷如何区分气血阴阳不足
+  summary_zh: 研究请 159 名参与者填写问卷，其中 129 人有慢性疲劳。团队对照两种疲劳量表，检验气血阴阳四类不足的计分表现。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1186/s13020-016-0092-y
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27141228/
+    Europe PMC: https://europepmc.org/article/MED/27141228
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4852426/
+  doi: 10.1186/s13020-016-0092-y
+  pmid: '27141228'
+  paper_title: Validation of the qi blood yin yang deficiency questionnaire on chronic fatigue
+  authors:
+  - Jihye Kim
+  - Boncho Ku
+  - Keun Ho Kim
+  first_author: Jihye Kim
+  year: 2016
+  venue: Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '11'
+  article_number: '24'
+  date: 2016.05.02
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-kiom-0553
+  - ds-sasang-self-perception
+- id: paper-pmid-22410195
+  type: resource
+  name: Developing indicators of pattern identification in patients with stroke using traditional Korean medicine
+  title_zh: 韩国卒中辨证指标怎样从文献走到现场
+  summary_zh: 团队先从文献归纳 5 种证候，提取 117 项候选指标，再通过现场检验和专家复核筛选。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1186/1756-0500-5-136
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22410195/
+    Europe PMC: https://europepmc.org/article/MED/22410195
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3348051/
+  doi: 10.1186/1756-0500-5-136
+  pmid: '22410195'
+  paper_title: Developing indicators of pattern identification in patients with stroke using traditional Korean medicine
+  authors:
+  - Ju Ah Lee
+  - Tae-Yong Park
+  - Jungsup Lee
+  - Tae-Woong Moon
+  - Jiae Choi
+  - Byoung-Kab Kang
+  - Mi Mi Ko
+  - Myeong Soo Lee
+  first_author: Ju Ah Lee
+  year: 2012
+  venue: BMC Res Notes
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '5'
+  article_number: '136'
+  date: 2012.03.13
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-20953392
+  - paper-pmid-24992767
+  - paper-pmid-25664017
+  - paper-pmid-35994848
+- id: paper-pmid-25664017
+  type: resource
+  name: Ranking clinical indicators for stroke pattern identification according to clinical importance in traditional Korean medicine
+  title_zh: 卒中辨证量表的 44 项指标怎样排序
+  summary_zh: 研究以韩国卒中辨证量表第三版为基础，比较 4 类证候下 44 项表现的临床重要性。
+  tags:
+  - syndrome
+  - research
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25664017/
+    Europe PMC: https://europepmc.org/article/MED/25664017
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4307464/
+  pmid: '25664017'
+  paper_title: Ranking clinical indicators for stroke pattern identification according to clinical importance in traditional Korean medicine
+  authors:
+  - Tae-Yong Park
+  - Ju Ah Lee
+  - Byoung-Kab Kang
+  - Tae-Woong Moon
+  - Mi Mi Ko
+  - Myeong Soo Lee
+  first_author: Tae-Yong Park
+  year: 2014
+  venue: Int J Clin Exp Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '7'
+  issue: '12'
+  pages: 5146-5157
+  date: 2014.12.15
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-22410195
+  - paper-pmid-20953392
+  - paper-pmid-35294133
+- id: paper-pmid-20953392
+  type: resource
+  name: Clinical approach to the standardization of oriental medical diagnostic pattern identification in stroke patients
+  title_zh: 医生意见一致的卒中病例如何用于建模
+  summary_zh: 研究纳入 806 名卒中患者，按两位医生意见一致的规则确定证候，再探索哪些指标与分组有关。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2011/768492
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/20953392/
+    Europe PMC: https://europepmc.org/article/MED/20953392
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC2952328/
+  doi: 10.1155/2011/768492
+  pmid: '20953392'
+  paper_title: Clinical approach to the standardization of oriental medical diagnostic pattern identification in stroke patients
+  authors:
+  - Han Jung Kim
+  - Hyung Sup Bae
+  - Seong Uk Park
+  - Sang Kwan Moon
+  - Jung Mi Park
+  - Woo Sang Jung
+  first_author: Han Jung Kim
+  year: 2011
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2011'
+  article_number: '768492'
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-22410195
+  - paper-pmid-25664017
+  - paper-pmid-29387132
+  - paper-pmid-24992767
+  - paper-pmid-27170350
+- id: paper-pmid-27170350
+  type: resource
+  name: Inter-observer reliability of indicators and decision of pattern identification using diagnostic flowchart with traditional Korean medicine
+  title_zh: 统一判断流程能否减少医生间的分歧
+  summary_zh: 研究比较两个年度的判断记录，分析加入诊断流程图后，观察指标和辨证结论的一致程度。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1007/s11655-016-2580-4
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27170350/
+    Europe PMC: https://europepmc.org/article/MED/27170350
+  doi: 10.1007/s11655-016-2580-4
+  pmid: '27170350'
+  paper_title: Inter-observer reliability of indicators and decision of pattern identification using diagnostic flowchart with traditional Korean medicine
+  authors:
+  - Ju Ah Lee
+  - Jeeyoun Jung
+  - Mi Mi Ko
+  - Myeong Soo Lee
+  first_author: Ju Ah Lee
+  year: 2017
+  venue: Chin J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '23'
+  issue: '5'
+  pages: 338-344
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-20953392
+  - paper-pmid-28494849
+- id: paper-pmid-32020878
+  type: resource
+  name: 'Expert consensus on the development of a health-related questionnaire for the pediatric field of Korean medicine: a Delphi study'
+  title_zh: 韩国儿科健康问卷如何征求专家意见
+  summary_zh: 研究邀请 91 名专家参与，18 人完成三轮德尔菲调查。论文说明哪些内容达成共识，附录保留调查表和问卷草稿。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1186/s12906-019-2796-x
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32020878/
+    Europe PMC: https://europepmc.org/article/MED/32020878
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7076900/
+  doi: 10.1186/s12906-019-2796-x
+  pmid: '32020878'
+  paper_title: 'Expert consensus on the development of a health-related questionnaire for the pediatric field of Korean medicine: a Delphi study'
+  authors:
+  - Jihong Lee
+  - Sun Haeng Lee
+  - Gyu Tae Chang
+  first_author: Jihong Lee
+  year: 2020
+  venue: BMC Complement Med Ther
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '20'
+  issue: '1'
+  article_number: '10'
+  date: 2020.01.15
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - ds-km-paediatric-delphi
+- id: paper-pmid-19142042
+  type: resource
+  name: 'BCQ+: a body constitution questionnaire to assess Yang-Xu. Part I: establishment of a first final version through a Delphi process'
+  title_zh: 阳虚体质量表的题目从哪来
+  summary_zh: 研究从文献提取 35 项相关内容，组织专家讨论，再用 81 名参与者试填的结果修改题目。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1159/000175938
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19142042/
+    Europe PMC: https://europepmc.org/article/MED/19142042
+  doi: 10.1159/000175938
+  pmid: '19142042'
+  paper_title: 'BCQ+: a body constitution questionnaire to assess Yang-Xu. Part I: establishment of a first final version through a Delphi process'
+  authors:
+  - Yi-Chang Su
+  - Li-Li Chen
+  - Jun-Dai Lin
+  - Jui-Shan Lin
+  - Yi-Chia Huang
+  - Jim-Shoung Lai
+  first_author: Yi-Chang Su
+  year: 2008
+  venue: Forsch Komplementmed
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '15'
+  issue: '6'
+  pages: 327-334
+  date: 2008.12.05
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-23128097
+  - paper-pmid-23343583
+- id: paper-pmid-19295226
+  type: resource
+  name: 'BCQ+: a body constitution questionnaire to assess Yang-Xu. Part II: Evaluation of reliability and validity'
+  title_zh: 阳虚体质量表在 1,310 人中怎样验证
+  summary_zh: 作者在 1,310 名符合条件的参与者中检查阳虚体质量表的可靠性和效度，承接第一部分的题项开发。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1159/000197770
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19295226/
+    Europe PMC: https://europepmc.org/article/MED/19295226
+  doi: 10.1159/000197770
+  pmid: '19295226'
+  paper_title: 'BCQ+: a body constitution questionnaire to assess Yang-Xu. Part II: Evaluation of reliability and validity'
+  authors:
+  - Li-Li Chen
+  - Jui-Shan Lin
+  - Jun-Dai Lin
+  - Chih-Hung Chang
+  - Hsien-Wen Kuo
+  - Wen-Miin Liang
+  - Yi-Chang Su
+  first_author: Li-Li Chen
+  year: 2009
+  venue: Forsch Komplementmed
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '16'
+  issue: '1'
+  pages: 20-27
+  date: 2009.02.17
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-23128097
+  - paper-pmid-23343583
+- id: paper-pmid-23128097
+  type: resource
+  name: 'BCQ-: a body constitution questionnaire to assess Yin-Xu. Part I: establishment of a provisional version through a Delphi process'
+  title_zh: 阴虚体质量表怎样把术语改成日常问题
+  summary_zh: 研究经过两轮专家咨询，整理成 22 道便于理解的题，再由 81 名参与者试填，形成暂定版。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1159/000343580
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23128097/
+    Europe PMC: https://europepmc.org/article/MED/23128097
+  doi: 10.1159/000343580
+  pmid: '23128097'
+  paper_title: 'BCQ-: a body constitution questionnaire to assess Yin-Xu. Part I: establishment of a provisional version through a Delphi process'
+  authors:
+  - Jun-Dai Lin
+  - Li-Li Chen
+  - Jui-Shan Lin
+  - Chih-Hung Chang
+  - Yi-Chia Huang
+  - Yi-Chang Su
+  first_author: Jun-Dai Lin
+  year: 2012
+  venue: Forsch Komplementmed
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  issue: '5'
+  pages: 234-241
+  date: 2012.10.18
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-19142042
+  - paper-pmid-19295226
+  - paper-pmid-23343583
+- id: paper-pmid-23343583
+  type: resource
+  name: 'BCQ-: A Body Constitution Questionnaire to assess Yin-Xu. Part II: evaluation of reliability and validity'
+  title_zh: 阴虚体质量表的五个维度怎样得出
+  summary_zh: 研究纳入 1,272 名符合条件的参与者，从暂定版的 22 道题出发，用探索性因子分析观察题目如何分组。
+  tags:
+  - syndrome
+  - research
+  links:
+    DOI: https://doi.org/10.1159/000346060
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23343583/
+    Europe PMC: https://europepmc.org/article/MED/23343583
+  doi: 10.1159/000346060
+  pmid: '23343583'
+  paper_title: 'BCQ-: A Body Constitution Questionnaire to assess Yin-Xu. Part II: evaluation of reliability and validity'
+  authors:
+  - Jui-Shan Lin
+  - Li-Li Chen
+  - Jun-Dai Lin
+  - Chih-Hung Chang
+  - Chien-Hsun Huang
+  - Peter Karl Mayer
+  - Yi-Chang Su
+  first_author: Jui-Shan Lin
+  year: 2012
+  venue: Forsch Komplementmed
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '19'
+  issue: '6'
+  pages: 285-292
+  date: 2012.12.18
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-19142042
+  - paper-pmid-19295226
+  - paper-pmid-23128097
+- id: paper-pmid-35030376
+  type: resource
+  name: Survey of problems in Kampo curriculum and the need for interdisciplinary collaboration education in Japanese medical, pharmacy, dental, and nursing departments
+  title_zh: 医药、牙科和护理院校怎样安排汉方课
+  summary_zh: 研究向日本大学的医学、药学、牙科与护理院系发放问卷，比较各专业的教学安排和跨学科协作需求。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1016/j.npep.2021.102225
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35030376/
+    Europe PMC: https://europepmc.org/article/MED/35030376
+    勘误: https://pubmed.ncbi.nlm.nih.gov/35526467/
+    更正 DOI: https://doi.org/10.1016/j.npep.2022.102249
+  doi: 10.1016/j.npep.2021.102225
+  pmid: '35030376'
+  paper_title: Survey of problems in Kampo curriculum and the need for interdisciplinary collaboration education in Japanese medical, pharmacy, dental, and nursing departments
+  authors:
+  - Nanami Uto
+  - Marie Amitani
+  - Haruka Amitani
+  - Shugo Kurazono
+  - Yoshiki Kobayashi
+  - Mika Sakaki
+  - Hajime Suzuki
+  - Akio Inui
+  - Tetsuhiro Owaki
+  - Akihiro Asakawa
+  first_author: Nanami Uto
+  year: 2022
+  venue: Neuropeptides
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '92'
+  article_number: '102225'
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  correction_doi: 10.1016/j.npep.2022.102249
+  status: published
+  related_ids:
+  - paper-pmid-30409153
+  - paper-doi-9ac338c394c6
+  - curriculum-kampo-2016-history
+  - ds-figshare-7320365
+- id: paper-pmid-25504206
+  type: resource
+  name: 'Postgraduate education of traditional Japanese (Kampo) medicine: a current survey on the training hospitals in Kanagawa prefecture'
+  title_zh: 日本临床带教老师怎样看汉方毕业后教育
+  summary_zh: 日本神奈川县的临床培训医院收到问卷，共有 49 份回复。研究调查带教人员如何看待汉方培训需求和教学安排。
+  tags:
+  - education
+  - research
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25504206/
+    Europe PMC: https://europepmc.org/article/MED/25504206
+  pmid: '25504206'
+  paper_title: 'Postgraduate education of traditional Japanese (Kampo) medicine: a current survey on the training hospitals in Kanagawa prefecture'
+  authors:
+  - Makoto Arai
+  - Ayako Arai
+  - Shun-ichiro Izumi
+  first_author: Makoto Arai
+  year: 2014
+  venue: Tokai J Exp Clin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '39'
+  issue: '4'
+  pages: 186-192
+  date: 2014.12.20
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - curriculum-kampo-2016-history
+- id: paper-pmid-23564575
+  type: resource
+  name: Evaluation of medical students using the "qi, blood, and fluid" system of Kampo medicine
+  title_zh: 日本医学生怎样使用气血水自评表
+  summary_zh: 研究组织 652 名医学生用汉方气、血、水框架评估自身情况，分析各类表现如何分布。
+  tags:
+  - education
+  - research
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23564575/
+    Europe PMC: https://europepmc.org/article/MED/23564575
+  pmid: '23564575'
+  paper_title: Evaluation of medical students using the "qi, blood, and fluid" system of Kampo medicine
+  authors:
+  - Makoto Arai
+  - Katsuhiko Arai
+  - Chizuko Hioki
+  - Masanori Takashi
+  - Kaori Matsumoto
+  - Masamitsu Honda
+  - Shun-ichiro Izumi
+  first_author: Makoto Arai
+  year: 2013
+  venue: Tokai J Exp Clin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '38'
+  issue: '1'
+  pages: 37-41
+  date: 2013.04.20
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30409153
+  - paper-pmid-29387132
+- id: paper-pmid-33144871
+  type: resource
+  name: Development, Reliability, and Validity of the"Knowledge-Attitude-Practice" Questionnaire of Foreigners on Traditional Chinese Medicine Treatment
+  title_zh: 怎样调查海外受访者对中医治疗的认识
+  summary_zh: 作者从知识、态度和行为三个方面设计问卷，由 10 名专家分两轮提出修改意见，再考察测量表现。
+  tags:
+  - education
+  - research
+  links:
+    DOI: https://doi.org/10.1155/2020/8527320
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33144871/
+    Europe PMC: https://europepmc.org/article/MED/33144871
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7596425/
+  doi: 10.1155/2020/8527320
+  pmid: '33144871'
+  paper_title: Development, Reliability, and Validity of the"Knowledge-Attitude-Practice" Questionnaire of Foreigners on Traditional Chinese Medicine Treatment
+  authors:
+  - Lusha Li
+  - Junlu Zhang
+  - Qiaohua Qiao
+  - Lihong Wu
+  - Liying Chen
+  first_author: Lusha Li
+  year: 2020
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-28'
+  volume: '2020'
+  article_number: '8527320'
+  date: 2020.10.21
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-28462141
+- id: education-kampo-simulator-2009
+  type: resource
+  name: 漢方医学的腹診学習用シミュレータに対する学習者の評価
+  title_zh: 149 名参加者怎样评价汉方腹诊模拟器
+  summary_zh: 研究团队制作了六种腹部模型，收集 149 份匿名问卷，询问讲座参加者对汉方腹诊的理解和模拟器体验。
+  authors:
+  - Shuji Yakubo
+  - Yuko Kinoshita
+  - Hiroshi Ota
+  first_author: Shuji Yakubo
+  paper_title: 漢方医学的腹診学習用シミュレータに対する学習者の評価
+  tags:
+  - education
+  - east-asian-tm
+  venue: 医学教育
+  year: 2009
+  volume: '40'
+  issue: '1'
+  pages: 55-60
+  doi: 10.11307/mededjapan.40.55
+  links:
+    DOI: https://doi.org/10.11307/mededjapan.40.55
+    期刊: https://www.jstage.jst.go.jp/article/mededjapan/40/1/40_1_55/_article/-char/ja
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check reuse terms for articles and teaching materials separately.
+  original_authors:
+  - 矢久保修嗣
+  - 木下優子
+  - 太田浩
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-35571074
+  - person-yakubo-shuji
+  - course-meiji-fukushin-workshop
+- id: curriculum-kampo-2016-history
+  type: resource
+  name: '“Standardization of Pre-Graduate Curriculum” in Kampo Medical Education: Purpose and Background of the Establishment of the Japan Council for Kampo Medical Education'
+  title_zh: 日本汉方基础课程怎样确定教学目标
+  summary_zh: 日本汉方医学教育协议会先调查课时条件，再按 240 分钟的安排讨论学习目标。2016 年形成课程，随后补充讲义、幻灯片和教材。
+  authors:
+  - Shin TAKAYAMA
+  - Marie AMITANI
+  - Takahide MATSUDA
+  - Juichi SATO
+  - Masayuki KASHIMA
+  - Tomoaki ISHIGAMI
+  first_author: Shin TAKAYAMA
+  paper_title: '“Standardization of Pre-Graduate Curriculum” in Kampo Medical Education: Purpose and Background of the Establishment of the Japan Council for Kampo Medical Education'
+  tags:
+  - education
+  - east-asian-tm
+  venue: Kampo Medicine
+  year: 2023
+  volume: '74'
+  issue: '2'
+  pages: 180-187
+  doi: 10.3937/kampomed.74.180
+  links:
+    DOI: https://doi.org/10.3937/kampomed.74.180
+    期刊: https://www.jstage.jst.go.jp/article/kampomed/74/2/74_180/_article/-char/ja
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check reuse terms for articles and teaching materials separately.
+  original_title: 漢方医学教育の「卒前カリキュラムの標準化」日本漢方医学教育協議会設立の趣旨と経緯
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-takayama-shin
+  - paper-pmid-35030376
+  - paper-pmid-25504206
+  - ds-figshare-19424831
+- id: km-physiology-practice
+  type: resource
+  name: Analysis of Current Status of Korean Medicine Physiology Practice Education and Suggestions for Improvement
+  title_zh: 韩医生理学课怎样组织实习
+  summary_zh: 文章梳理韩医生理学的实践教学现状和改进建议。可从课程目标、课堂活动和考核方式三个角度阅读。
+  authors:
+  - Sang Yun Han
+  first_author: Sang Yun Han
+  paper_title: Analysis of Current Status of Korean Medicine Physiology Practice Education and Suggestions for Improvement
+  tags:
+  - education
+  - east-asian-tm
+  venue: Journal of Physiology & Pathology in Korean Medicine
+  year: 2023
+  volume: '37'
+  issue: '5'
+  pages: 100-103
+  doi: 10.15188/kjopp.2023.10.37.5.100
+  links:
+    DOI: https://doi.org/10.15188/kjopp.2023.10.37.5.100
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003011779
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check reuse terms for articles and teaching materials separately.
+  date: 2023.10.25
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - training-wonkwang-km
+- id: km-education-specialized-llm
+  type: resource
+  name: 'Enhancing Korean Medicine Education with Large Language Models: Focusing on the Development of Educational Artificial Intelligence'
+  title_zh: 韩医教学大模型怎样引入专业知识
+  summary_zh: 文章讨论怎样让通用大模型利用韩医资料，分别考虑模型训练和使用时提供专业信息，应用场景涉及课程内容与个性化学习。
+  authors:
+  - Sa-Yoon Park
+  - Chang-Eop Kim
+  first_author: Sa-Yoon Park
+  paper_title: 'Enhancing Korean Medicine Education with Large Language Models: Focusing on the Development of Educational Artificial Intelligence'
+  tags:
+  - education
+  - east-asian-tm
+  - llm
+  venue: Journal of Physiology & Pathology in Korean Medicine
+  year: 2023
+  volume: '37'
+  issue: '5'
+  pages: 134-138
+  doi: 10.15188/kjopp.2023.10.37.5.134
+  links:
+    DOI: https://doi.org/10.15188/kjopp.2023.10.37.5.134
+    DBpia: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11713770
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check reuse terms for articles and teaching materials separately.
+  date: 2023.10.25
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - km-cpx-pilot
+  - person-kim-changeop
+- id: km-cpx-ankle-raters
+  type: resource
+  name: Pilot application and Comparative Study between inter-raters in Clinical Performance Examination (CPX) of Ankle Sprain
+  title_zh: 模拟踝关节损伤问诊，不同评分人给分一致吗
+  summary_zh: 韩医专业四年级学生参加模拟临床考试，扮演患者的学生也填写了满分 50 分的医患互动评价表。研究比较不同评分人的记录。
+  authors:
+  - Minjeong Kim
+  first_author: Minjeong Kim
+  paper_title: Pilot application and Comparative Study between inter-raters in Clinical Performance Examination (CPX) of Ankle Sprain
+  tags:
+  - education
+  - east-asian-tm
+  venue: Journal of Korean Medicine
+  year: 2024
+  volume: '45'
+  issue: '3'
+  pages: 112-121
+  doi: 10.13048/jkm.24042
+  links:
+    DOI: https://doi.org/10.13048/jkm.24042
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003113196
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check reuse terms for articles and teaching materials separately.
+  date: 2024.09.01
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-kim-minjeong-sangji
+  - development-llm-based-cpx
+  - km-national-exam-structure
+  - paper-pmid-35337317
+- id: km-national-exam-structure
+  type: resource
+  name: Correlation Analysis of Achievement Patterns among Subjects in the Korean National Licensing Examination for Korean Medicine Doctors
+  title_zh: 韩国韩医师资格考试中，哪些科目的成绩一起变化
+  summary_zh: 研究分析 2019 至 2025 年的 5,412 条考试资料，逐年对各科答对比例做标准化，比较科目之间的成绩关联。
+  authors:
+  - Inseong Lee
+  first_author: Inseong Lee
+  paper_title: Correlation Analysis of Achievement Patterns among Subjects in the Korean National Licensing Examination for Korean Medicine Doctors
+  tags:
+  - education
+  - east-asian-tm
+  venue: Journal of Korean Medicine
+  year: 2026
+  volume: '47'
+  issue: '2'
+  pages: 99-107
+  doi: 10.13048/jkm.26022
+  links:
+    DOI: https://doi.org/10.13048/jkm.26022
+    期刊: https://www.jkom.org/journal/view.php?doi=10.13048/jkm.26022
+  access: bibliographic
+  access_checked_at: '2026-12-28'
+  license_note: Check reuse terms for articles and teaching materials separately.
+  date: 2026.06.01
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - km-cpx-ankle-raters
+- id: ds-km-paediatric-delphi
+  year: 2020
+  name: Korean medicine pediatric Delphi questionnaires
+  title_zh: 韩医儿科德尔菲调查表与问卷草稿
+  type: dataset
+  tags:
+  - questionnaire
+  - east-asian-tm
+  - education
+  summary_zh: 附件一用来收集专家意见，附件二是给儿童健康调查拟的题目。这里能查到两份表格，不能据此还原专家逐轮作答或患儿记录。
+  links:
+    DOI: https://doi.org/10.6084/m9.figshare.c.4819377.v1
+    专家调查表: https://doi.org/10.6084/m9.figshare.11626767.v1
+    问卷草稿: https://doi.org/10.6084/m9.figshare.11626773.v1
+    论文: https://doi.org/10.1186/s12906-019-2796-x
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Both records show CC BY + CC0. Credit the authors and version and check terms for translation and use.
+  venue: Figshare
+  source_file_count: 2
+  source_version: v1
+  date: 2020.01.16
+  doi: 10.6084/m9.figshare.c.4819377.v1
+  section: 东亚传统医学
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-32020878
+  - ds-hk-delphi-recovery
+- id: tool-meiji-fukushin
+  name: Meiji Pharmaceutical University guide to the Fukushin simulator
+  title_zh: 明治药科大学汉方腹诊模拟器操作指南
+  year: 2019
+  year_basis: 研究会举办年
+  type: resource
+  venue: Meiji Pharmaceutical University
+  document_type: Teaching model
+  links:
+    使用演示: https://kampomed.lab.my-pharm.ac.jp/page/simulator/manual
+    借用说明: https://kampomed.lab.my-pharm.ac.jp/page/simulator/rental
+    研究会: https://kampomed.lab.my-pharm.ac.jp/page/simulator/report
+  tags:
+  - education
+  - kampo
+  summary_zh: 矢久保修嗣演示如何使用实体腹诊模型。借用页另列学校、医院和学会的申请办法。
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Link to the university page. Check permissions for media and teaching materials.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - course-meiji-fukushin-workshop
+  - person-yakubo-shuji
+  - paper-pmid-35571074
+  - paper-doi-f1c23dcc61f2
+- id: course-meiji-fukushin-workshop
+  name: Teaching Kampo palpation across Japanese universities
+  title_zh: 日本各校怎样用模拟器教腹诊
+  year: 2019
+  year_basis: 研究会举办年
+  type: resource
+  venue: Meiji Pharmaceutical University
+  document_type: Workshop recording
+  links:
+    讲义与录像: https://kampomed.lab.my-pharm.ac.jp/page/simulator/report
+    操作: https://kampomed.lab.my-pharm.ac.jp/page/simulator/manual
+  tags:
+  - education
+  - kampo
+  summary_zh: 2019 年 10 月 20 日研究会页面提供讲义和 1 小时 39 分 45 秒录像，可按学校分段观看。
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Link to the university page. Check permissions for media and teaching materials.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - tool-meiji-fukushin
+  - person-yakubo-shuji
+  - person-takayama-shin
+  - education-kampo-simulator-2009
+- id: training-wonkwang-km
+  name: Clinical skills training at Wonkwang University
+  title_zh: 圆光大学韩医临床技能中心实习记录
+  year: 2015
+  year_basis: 校方页面发布年
+  type: resource
+  venue: Wonkwang University
+  document_type: Teaching report
+  links:
+    学校记录: https://kmed.wku.ac.kr/?p=1450
+  tags:
+  - education
+  - east-asian-tm
+  summary_zh: 校方图文记录学生如何讨论病例、练习超声和耳镜检查，以及如何在诊室外通过屏幕观察模拟接诊。
+  access: public-reading
+  access_checked_at: '2026-12-28'
+  license_note: Link to the university page. Check permissions for media and teaching materials.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - km-cpx-pilot
+  - km-physiology-practice
+  - ds-figshare-19424843
+- id: person-yakubo-shuji
+  name: 矢久保修嗣
+  type: person
+  section: 高校
+  orgs:
+  - 明治药科大学
+  year: 2026
+  year_basis: 资料核对年，职务以所列来源及日期为准
+  summary_zh: 用腹部模型教学生区分按压时的触感。可沿模拟器制作、学习者反馈、方证教具三项研究了解设计演变。
+  tags:
+  - researcher
+  - university
+  links:
+    研究室沿革: https://kampomed.lab.my-pharm.ac.jp/page/history
+    演示: https://kampomed.lab.my-pharm.ac.jp/page/simulator/manual
+    成果: https://kampomed.lab.my-pharm.ac.jp/page/achievements
+  license_note: Public academic profiles only. Check current appointments and openings with the institution.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-doi-623031947998
+  - education-kampo-simulator-2009
+  - paper-pmid-35571074
+  - pat-jp6153190b2
+  - pat-jp6341562b2
+  - course-meiji-fukushin-workshop
+  - tool-meiji-fukushin
+- id: person-baba-masaki
+  name: 馬場正樹
+  type: person
+  section: 高校
+  orgs:
+  - 明治药科大学
+  year: 2026
+  year_basis: 资料核对年，职务以所列来源及日期为准
+  summary_zh: 研究天然产物化学、汉方药和传统药物的质量与药效评价。参与十三种方证腹诊教具研究。
+  tags:
+  - researcher
+  - university
+  links:
+    成员: https://kampomed.lab.my-pharm.ac.jp/member
+    研究成果: https://kampomed.lab.my-pharm.ac.jp/page/achievements
+  license_note: Public academic profiles only. Check current appointments and openings with the institution.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-35571074
+- id: person-arita-ryutaro
+  name: 有田龍太郎
+  type: person
+  section: 高校
+  orgs:
+  - 东北大学（日本）
+  year: 2026
+  year_basis: 资料核对年，职务以所列来源及日期为准
+  summary_zh: 参与日本汉方医学教育项目，研究如何安排实习与观察学生学习情况。校方档案可查医院和研究生院的任职时间。
+  tags:
+  - researcher
+  - university
+  links:
+    学校档案: https://www.r-info.tohoku.ac.jp/ja/19dd474d8d00918e4b6679af6dfcfdf9.html
+    English: https://www.r-info.tohoku.ac.jp/en/19dd474d8d00918e4b6679af6dfcfdf9.html
+    ORCID: https://orcid.org/0000-0003-4676-7242
+  license_note: Public academic profiles only. Check current appointments and openings with the institution.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-doi-2964f62dcca9
+- id: person-kim-jundong
+  name: 김준동
+  type: person
+  section: 高校
+  orgs:
+  - 嘉泉大学
+  year: 2026
+  year_basis: 资料核对年，职务以所列来源及日期为准
+  summary_zh: 将临床问诊训练拆成模拟患者对话、自动评分和反馈，并参与聊天机器人与同伴练习的比较。
+  tags:
+  - researcher
+  - university
+  links:
+    学校获奖公告: https://www.gachon.ac.kr/pr/1444/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGcHIlMkY0NjUlMkYxMTY1NTElMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNnNyY2hDb2x1bW4lM0QlMjZzcmNoV3JkJTNEJTI2YmJzQ2xTZXElM0QlMjZiYnNPcGVuV3JkU2VxJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNmlzVmlld01pbmUlM0RmYWxzZSUyNnBhc3N3b3JkJTNEJTI2
+    研究组: https://sites.google.com/view/nnsm/members
+  license_note: Public academic profiles only. Check current appointments and openings with the institution.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - development-llm-based-cpx
+  - km-cpx-pilot
+  - paper-pmid-41286823
+  - person-kim-changeop
+- id: person-kim-minjeong-sangji
+  name: 김민정
+  type: person
+  section: 高校
+  orgs:
+  - 尚志大学
+  year: 2026
+  year_basis: 资料核对年，职务以所列来源及日期为准
+  summary_zh: 韩医针灸方向教师。以踝关节损伤模拟就诊为例，研究评分者对相同操作的判断是否一致。
+  tags:
+  - researcher
+  - university
+  links:
+    院系: https://www.sangji.ac.kr/medi/sub02_01_06_02.do
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003113196
+  license_note: Public academic profiles only. Check current appointments and openings with the institution.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - km-cpx-ankle-raters
+- id: pat-jp6153190b2
+  name: 通过滑动层模拟腹部触感的汉方教具
+  original_title: 漢方医学用腹部模型
+  application_number: JP2012273531A
+  patent_family_id: '51174444'
+  orgs:
+  - 日本大学
+  inventors:
+  - 矢久保修嗣
+  - 中山隆
+  type: patent
+  venue: JP6153190B2
+  year: 2017
+  date: 2017.06.28
+  publication_date: '2017-06-28'
+  filing_date: '2012-12-14'
+  priority_date: '2012-12-14'
+  summary_zh: 模型在表皮与可变形的填充物之间增加润滑层，让表面受压时能相对移动。
+  tags:
+  - patent
+  - east-asian-tm
+  - education
+  links:
+    专利: https://patents.google.com/patent/JP6153190B2/ja
+    JP2014119548A: https://patents.google.com/patent/JP2014119548A/ja
+  license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
+  family_checked_at: '2026-12-28'
+  family_members:
+  - publication: JP2014119548A
+    date: '2014-06-30'
+    application_number: JP2012273531A
+    source: https://patents.google.com/patent/JP2014119548A/ja
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-yakubo-shuji
+  - pat-jp6341562b2
+  - paper-doi-623031947998
+- id: pat-jp6341562b2
+  name: 用不同硬度材料和压力传感器训练汉方腹诊
+  original_title: 漢方医学用腹部模型
+  application_number: JP2014114004A
+  orgs:
+  - 日本大学
+  inventors:
+  - 矢久保修嗣
+  - 山中一文
+  type: patent
+  venue: JP6341562B2
+  year: 2018
+  date: 2018.06.13
+  publication_date: '2018-06-13'
+  filing_date: '2014-06-02'
+  priority_date: '2014-06-02'
+  summary_zh: 以浸渍硅胶的聚氨酯材料表现不同硬度，用压力传感器记录按压。
+  tags:
+  - patent
+  - east-asian-tm
+  - education
+  links:
+    专利: https://patents.google.com/patent/JP6341562B2/ja
+    JP2015227980A: https://patents.google.com/patent/JP2015227980A/ja
+  license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - person-yakubo-shuji
+  - pat-jp6153190b2
+  - paper-pmid-35571074
+- id: pat-kr102462821b1
+  name: 把多处腹部测量转换为腹诊所见概率的装置
+  original_title: 한의 복진 장치
+  application_number: KR1020210039078A
+  patent_family_id: '81584636'
+  orgs:
+  - 韩国韩医学研究院
+  inventors:
+  - 김근호
+  - 임미홍
+  - 박정환
+  - 이상훈
+  - 장준수
+  type: patent
+  venue: KR102462821B1
+  year: 2022
+  date: 2022.11.04
+  publication_date: '2022-11-04'
+  filing_date: '2021-03-25'
+  priority_date: '2020-10-28'
+  summary_zh: 将多个腹部位置的传感器读数转换成特征，估计出现各项腹诊所见的概率。
+  tags:
+  - patent
+  - east-asian-tm
+  - sensors
+  links:
+    专利: https://patents.google.com/patent/KR102462821B1/ko
+    KR20220056777A: https://patents.google.com/patent/KR20220056777A/ko
+  license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
+  family_checked_at: '2026-12-28'
+  family_members:
+  - publication: KR20220056777A
+    date: '2022-05-06'
+    application_number: KR1020210039078A
+    source: https://patents.google.com/patent/KR20220056777A/ko
+  status: published
+  verified_at: '2026-12-28'
+  related_ids:
+  - paper-pmid-34141577
+  - patent-jp5605534b2
+  - paper-pmid-36401383
