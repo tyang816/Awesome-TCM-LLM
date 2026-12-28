@@ -1599,6 +1599,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[RippleNet]({index['paper-kiom-ripplenet']['links']['DOI']}) | "
                      f"[{t('清华学位论文', 'Tsinghua thesis')}]({index['thesis-tsinghua-zhou-fordnet']['links']['原始题录']}) · "
                      f"[{t('中日韩资料对照', 'China, Japan and Korea')}]({guide}) |")
+    if {"ds-ctcmb-criteria", "tool-linglanmedbench", "expert-ahtcm-osce-2023"} <= index.keys():
+        guide = "data/research/2026-12-28-tcm-assessment.md" + ("" if zh else "#english")
+        lines.append(f"| {t('从考题到临床技能，怎样评测中医 AI', 'Assess TCM AI from exam questions to clinical skills')} | "
+                     f"[CTCMB]({index['ds-ctcmb-criteria']['links']['固定版本']}) · "
+                     f"[{t('灵兰代码', 'LingLan code')}]({index['tool-linglanmedbench']['links']['固定版本']}) | "
+                     f"[{t('六站考核', 'Six-station OSCE')}]({index['expert-ahtcm-osce-2023']['links']['校方报道']}) · "
+                     f"[{t('选题与评分指南', 'Choosing tasks and scores')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "

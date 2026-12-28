@@ -195,13 +195,13 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（657）
+## 数据版本与访问（658）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
 | 年份 | 资料 | 直接打开 |
 | --- | --- | --- |
-| 2026 | CMed-Eval 中文医学综合评测 · 项目目录 | [记录](<https://arxiv.org/abs/2612.16947>) |
+| 2026 | CMed-Eval 中文医学综合评测 · 89c6cc421484 · 核对发布页 | [记录](<https://arxiv.org/abs/2612.16947>) |
 | 2026 | TCWMSDT：面向脾胃病中西医辨证论治任务的大模型多维度评测框架 · 文件可见 | [记录](<https://github.com/DYJG-research/TCWMSDT>) |
 | 2026 | 中医经典全文语料（内经/伤寒/金匮/温病等 115 部） · b0d3f91b · 机构或授权 | [记录](<https://huggingface.co/datasets/wangekxy/classical-tcm-canon>) · [版本](<https://huggingface.co/datasets/wangekxy/classical-tcm-canon/tree/b0d3f91b90554350363e1dd86fba30f0f5d8abfd>) |
 | 2026 | 针灸临床实践指南数据集 · v1.0.1 · 文件可见 | [记录](<https://doi.org/10.1038/s41597-026-08112-3>) |
@@ -584,6 +584,7 @@
 | 2025 | 古代经典名方关键信息表 · 公开下载 | [记录](<http://www.natcm.gov.cn/kejisi/zhengcewenjian/2020-11-10/18132.html>) |
 | 2025 | CMExam 对话训练格式 · feinianyu · 6e377d18 · 文件可见 | [记录](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam>) · [版本](<https://huggingface.co/datasets/feinianyu/medllm-train-CMExam/tree/6e377d1841d480b65892c2e4d74542ed369e911c>) |
 | 2025 | 中成药公开数据集（RAG-CPMF） · 核对发布页 | [记录](<https://gitee.com/tcmdoc/cpm>) · [出处](<https://doi.org/10.1016/j.phrs.2025.107883>) |
+| 2025 | CTCMB 中医知识、语言与辨证评测资料 · a191fd0c8496 · 文件可见 | [记录](<https://github.com/TrustedGPT/CTCMB/tree/a191fd0c8496a8785b16514837b510e004931bce>) |
 | 2025 | DG-SpanTCM 中医电子病历嵌套实体语料 · 向作者申请 | [记录](<https://doi.org/10.1038/s41598-025-22283-w>) |
 | 2025 | 针灸 JSON 资料目录 · da70fd8a5e · 核对发布页 | [记录](<https://huggingface.co/datasets/dhaivat01/acupuncture_data>) |
 | 2025 | 需申请访问的针灸 JSON 资料目录 · f6ae28fcd8 · 需确认访问条件 | [记录](<https://huggingface.co/datasets/dhaivat01/acupuncture_more_data>) |

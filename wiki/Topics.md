@@ -441,7 +441,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（243）
+## 针灸 · Acupuncture（245）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -670,6 +670,8 @@
 | 2015 | 研究 | 同一组模拟病案，专家之间能有多一致？ | [DOI](<https://doi.org/10.1155/2015/469675>) |
 | 2015 | 研究 | 怎样在三维头部模型上标记标准穴位？ | [DOI](<https://doi.org/10.1155/2015/483805>) |
 | 2015 | 研究 | 怎样把《针灸经验方》的文字对应到身体部位 | [DOI](<https://doi.org/10.1155/2015/457071>) |
+| 2015 | 综述 | 膝骨关节炎中医研究如何区分疼痛和功能结局 | [DOI](<https://doi.org/10.1016/j.jtcme.2015.06.002>) |
+| 2015 | 综述 | 耳穴疗法的历史、研究假说与证据范围 | [DOI](<https://doi.org/10.1155/2015/495684>) |
 | 2014 | 数据 | 韩国针灸试验 CONSORT 与 STRICTA 核查数据 | [DOI](<https://doi.org/10.5061/dryad.253q2>) |
 | 2014 | 数据 | 模拟针刺实验的感觉评分与生理信号 | [DOI](<https://doi.org/10.6084/m9.figshare.1094881.v1>) · [原站](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) |
 | 2014 | 研究 | 模拟针刺研究怎样分开感受和预期 | [DOI](<https://doi.org/10.1371/journal.pone.0104582>) |

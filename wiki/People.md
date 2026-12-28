@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 673 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
+共 675 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -188,7 +188,7 @@
 
 ### 北京交通大学（2）
 
-- **周雪忠** 北京交通大学教授、博士生导师，研究中医药人工智能、网络医学和真实世界数据。可从 SymMap 查看症状映射，从 HTINet2 了解图谱预测，再对读 TCMLLM-PR 和 PrescDRL 的处方任务。团队介绍列出在读学生 40 余名、累计培养学生百余名，并欢迎计算机、人工智能、数学和医工交叉背景的学生联系。人数为团队口径。 [北京交通大学计算机学院] [博导 · 核查 2026-12-28](https://faculty.bjtu.edu.cn/8029/) [[主页](https://faculty.bjtu.edu.cn/8029/)] [[论文](https://arxiv.org/abs/2610.14705)] [[代码](https://github.com/TCMAI-BJTU/Lingdan-V2)] [[JAMIA](https://doi.org/10.1093/jamia/ocae087)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)]
+- **周雪忠** 北京交通大学教授、博士生导师，研究中医药人工智能、网络医学和真实世界数据。可从 SymMap 查看症状映射，从 HTINet2 了解图谱预测，再对读 TCMLLM-PR 和 PrescDRL 的处方任务。团队介绍列出在读学生 40 余名、累计培养学生百余名，并欢迎计算机、人工智能、数学和医工交叉背景的学生联系。人数为团队口径。 [北京交通大学计算机学院] [博导 · 核查 2026-12-28](https://faculty.bjtu.edu.cn/8029/) [[主页](https://faculty.bjtu.edu.cn/8029/)] [[论文](https://arxiv.org/abs/2610.14705)] [[代码](https://github.com/TCMAI-BJTU/Lingdan-V2)] [[JAMIA](https://doi.org/10.1093/jamia/ocae087)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)] [[灵兰评测](https://arxiv.org/abs/2602.01779v2)]
 - **杨扩** 北京交通大学助理研究员，研究中药处方推荐、药物与靶点预测及中医知识组织。参与 PrescDRL、HTINet2 和 TCMLLM-PR。校方列有硕士招生专业与联合指导博士生经历，具体名额请查当年目录。 [北京交通大学] [[主页](https://faculty.bjtu.edu.cn/9815/)] [[TCMLLM-PR](https://doi.org/10.1016/j.dcmed.2025.01.007)] [[专利](https://patents.google.com/patent/CN114141361B/zh)] [[清华成果报道](https://tcmx.tsinghua.edu.cn/info/1529/2620.htm)]
 
 ### 北京大学（2）
@@ -764,7 +764,7 @@
 
 ### 齐鲁工业大学（3）
 
-- **鹿文鹏** 教授、博士生导师，带领齐鲁工业大学团队研发扁仓。是 CCL 2025 中医评测总结的通讯作者，也参与了结合症状与舌象预测药名的发明。校方主页列有课题、学生培养和毕业去向。课题组公布了 23 名已毕业研究生的去向，未单列中医方向，其中 14 人考取博士研究生、9 人就业。升学单位举例包括北京理工大学、东南大学和新西兰奥塔哥大学。 [齐鲁工业大学（山东省科学院）] [博导 · 核查 2026-12-28](https://nlp.qlu.edu.cn/wenpeng_lu/) [[主页](https://nlp.qlu.edu.cn/wenpeng_lu/)] [[论文](https://arxiv.org/abs/2411.11027)] [[代码](https://github.com/QLU-NLP/BianCang)] [[评测论文](https://aclanthology.org/2025.ccl-2.45/)] [[授权公告](https://patents.google.com/patent/CN121117287B/zh)] [[合作记录](https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm)]
+- **鹿文鹏** 教授、博士生导师，带领齐鲁工业大学团队研发扁仓。是 CCL 2025 中医评测总结的通讯作者，也参与了结合症状与舌象预测药名的发明。校方主页列有课题、学生培养和毕业去向。课题组公布了 23 名已毕业研究生的去向，未单列中医方向，其中 14 人考取博士研究生、9 人就业。升学单位举例包括北京理工大学、东南大学和新西兰奥塔哥大学。 [齐鲁工业大学（山东省科学院）] [博导 · 核查 2026-12-28](https://nlp.qlu.edu.cn/wenpeng_lu/) [[主页](https://nlp.qlu.edu.cn/wenpeng_lu/)] [[论文](https://arxiv.org/abs/2411.11027)] [[代码](https://github.com/QLU-NLP/BianCang)] [[评测论文](https://aclanthology.org/2025.ccl-2.45/)] [[授权公告](https://patents.google.com/patent/CN121117287B/zh)] [[合作记录](https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm)] [[正式论文](https://pubmed.ncbi.nlm.nih.gov/40991600/)]
 - **王英龙** 齐鲁工业大学（山东省科学院）教授、博士生导师。做医学人工智能与高性能计算，与团队发布扁仓中医大模型。大数据研究院 2022 年发布的简介还列出他担任中澳国际健康技术联合实验室主任的经历。 [齐鲁工业大学（山东省科学院）] [博导 · 核查 2026-12-28](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm) [[主页](https://bdi.qlu.edu.cn/2021/1222/c10714a176991/page.htm)] [[代码](https://github.com/QLU-NLP/BianCang)]
 - **管红娇** 副教授、硕士生导师，研究医疗信息处理和大语言模型。参与中医辨证与药名推荐评测，也是舌象补全和草药推荐专利的发明人之一。校方在论文报道中列出她指导的硕士生。 [齐鲁工业大学（山东省科学院）] [硕导 · 核查 2026-12-27](https://nlp.qlu.edu.cn/2026/0201/c12219a272202/page.htm) [[论文](http://jsxb.scsc.cn/introlist_76/794.html)] [[校方介绍](https://nlp.qlu.edu.cn/2026/0201/c12219a272202/page.htm)] [[评测论文](https://aclanthology.org/2025.ccl-2.45/)] [[授权公告](https://patents.google.com/patent/CN121117287B/zh)] [[团队专利目录](https://nlp.qlu.edu.cn/wenpeng_lu/)]
 
@@ -1265,15 +1265,17 @@
 
 <a name="catalog-topic-34"></a>
 
-## 台湾（9）
+## 台湾（11）
 
-### 中国医药大学（5）
+### 中国医药大学（7）
 
 - **罗纶谦** 中国医药大学中医诊断学科教授、台湾中医诊断学会理事长。做中医诊断。 [中国医药大学中医学系] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/lclo)]
 - **张恒鸿** 中国医药大学中医诊断学科教授。做中医诊断辅助仪器。 [中国医药大学中医学系] [[主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/tcmchh55)]
 - **黄升腾** 中国医药大学中医学系教授兼系主任、附设医院中医部主任。研发人工智能中医临床教学。 [中国医药大学中医学系] [[校方报道](https://www.cmu.edu.tw/news_detail.php?id=5387)] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/sthuang)] [[新闻](https://chmed.cmu.edu.tw/news/293/)] [[研究记录 2023](https://www.cmu.edu.tw/news_detail.php?id=5387)] [[智能处方系统](https://www.cmu.edu.tw/news_detail.php?id=4687)]
 - **林昭庚** 校方履历列有针刺穴位深度研究、针灸教学著作及针灸研究中心经历。虚拟现实针灸系统的发明人名单中也有林昭庚。 [中国医药大学] [[校方档案](https://webap.cmu.edu.tw/TchEportfolio/index_1/jglin)] [[发明人记录](https://patents.google.com/patent/TWI910531B/zh)]
 - **孙茂峰** 校方档案以孫茂峰和 Mao-Feng Sun 列名，记录中医学训练和高校教学经历。参与虚拟现实针灸系统发明。 [中国医药大学] [[校方档案](https://webap.cmu.edu.tw/TchEportfolio/index_1/maofeng)] [[发明人记录](https://patents.google.com/patent/TWI910531B/zh)]
+- [*中国医药大学（台湾）*] **侯甫苇** 侯甫葦在台中中国医药大学任教。校方记录了他在附设医院中医伤科的临床工作，也列出物理治疗与中医两方面的教育经历。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/gsuresearch)] [[考核报道](https://www.cmu.edu.tw/news_detail.php?id=5165)] [[ORCID](https://orcid.org/0000-0002-4496-5870)]
+- [*中国医药大学（台湾）*] **颜宏融** 顏宏融的校方履历列出中医儿科和中西医结合工作。研究可从免疫学、转化医学以及使用台湾医保资料的服务利用分析三个方向查找。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/hungrongyen)] [[考核报道](https://www.cmu.edu.tw/news_detail.php?id=5165)] [[ORCID](https://orcid.org/0000-0002-0131-1658)] [[学院](https://cchimed.cmu.edu.tw/teacher-dept/5)]
 
 ### 长庚大学（3）
 

@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 314 篇，按年份排列。
+共 316 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -378,9 +378,11 @@
 <a name="catalog-year-2015"></a>
 
 <details>
-<summary>2015 · 3</summary>
+<summary>2015 · 5</summary>
 
+- [*Evid Based Complement Alternat Med*] **耳穴疗法的历史、研究假说与证据范围** 这篇综述分开介绍耳针、按压、电刺激等不同做法，回顾相关机制假说和临床研究范围。 [[DOI](https://doi.org/10.1155/2015/495684)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26823672/)] [[Europe PMC](https://europepmc.org/article/MED/26823672)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4707384/)]
 - [*Natural Product Reports*] **Artemisinin, a miracle of traditional Chinese medicine** Ling Yi Kong、Ren Xiang Tan 等于 2015.12.19 发表在 Natural Product Reports 的中医药综述论文，围绕“Artemisinin, a miracle of traditional Chinese medicine”展开系统研究与分析。 [China Pharmaceutical University，State Key Laboratory of Natural Medicine，State Key Laboratory of Pharmaceutical Biotechnology，Nanjing University] [[DOI](https://doi.org/10.1039/c5np00133a)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26561737/)]
+- [*J Tradit Complement Med*] **膝骨关节炎中医研究如何区分疼痛和功能结局** 作者系统检索至 2013 年 8 月，纳入 18 项随机对照试验，分别检查疼痛、身体功能及研究偏倚。 [[DOI](https://doi.org/10.1016/j.jtcme.2015.06.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26587390/)] [[Europe PMC](https://europepmc.org/article/MED/26587390)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4624358/)]
 - [*Drug Safety*] **Safety Surveillance of Traditional Chinese Medicine: Current and Future** Shwu-Huey Liu、Wu‐Chang Chuang、Wing Lam、Zaoli Jiang、Yung‐Chi Cheng 等于 2015.02.01 发表在 Drug Safety 的中医药综述论文（开放获取），围绕“Safety Surveillance of Traditional Chinese Medicine: Current and F… [Yale University] [[DOI](https://doi.org/10.1007/s40264-014-0250-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25647717/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4348117/)] [[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4348117/pdf/nihms660655.pdf)]
 - [*Evidence-Based Complementary and Alternative Medicine*] **Zhao et al. 2015: 中医患者分类进展（ML 视角）** ML 驱动的中医病人/证候分类综述 [同济大学] [[DOI](https://doi.org/10.1155/2015/376716)]
 

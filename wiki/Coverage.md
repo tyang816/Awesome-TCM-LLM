@@ -13,19 +13,19 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 657 | 获取条件 Access 657 · 许可备注 Licence notes 657 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 658 | 获取条件 Access 658 · 许可备注 Licence notes 658 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 182 | HF 目录 76 条，76 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 523 | 同族号 521 | 族号待查 2 |
-| [人物 · People](People.md) | 673 | 单列校方导师依据 293 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2430 | 附代码 82 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 314 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [专利 · Patents](Patents.md) | 528 | 同族号 526 | 族号待查 2 |
+| [人物 · People](People.md) | 675 | 单列校方导师依据 293 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2453 | 附代码 82 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 316 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 194 | 课程来源 | 核开课期与登录限制 |
-| [专业资料 · References](Expert.md) | 148 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
+| [专业资料 · References](Expert.md) | 152 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 521 patents. 293 profiles have separate supervision evidence. 76 of 76 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 526 patents. 293 profiles have separate supervision evidence. 76 of 76 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -79,10 +79,11 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 44</summary>
+<summary>使用前需核对发布页 · Check with the provider · 45</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
+| CMed-Eval 中文医学综合评测 | 2026-12-28 |  [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)] [[代码](https://github.com/zhaozhao436/CMed-Eval)] [[仓库许可](https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/LICENSE)] [[预印本登记](https://doi.org/10.48550/arxiv.2612.16947)] [[核对目录](https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f)] |
 | FreqYOLO 舌苔目标检测代码与图像资料 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)] |
 | 按物种和药用部位查五种传统医学中的药材 | 2026-12-27 |  [[数据库](https://idmm.net/)] [[资料来源](https://idmm.net/about/)] [[下载与使用说明](https://idmm.net/download/)] [[论文](https://doi.org/10.1016/j.jep.2026.121533)] |
 | 韩医古籍原文、韩译与问答接口 | 2026-12-28 |  [[开放数据门户](https://www.data.go.kr/data/15179584/openapi.do)] |

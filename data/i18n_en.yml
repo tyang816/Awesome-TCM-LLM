@@ -399,7 +399,8 @@ ds-huatuo-26m:
   summary_en: Huatuo-26M is a Chinese medical QA project. The checked Huatuo26M-Lite card reports about 178,000 examples. Cite the subset separately from the full project.
 ds-promptcblue:
   title_en: PromptCBLUE
-  summary_en: Sixteen Chinese medical tasks are reformulated as generation prompts. The repository examples illustrate format only. Check the competition platform for complete data.
+  summary_en: PromptCBLUE recasts 16 Chinese medical tasks as generation instructions. It provides post-processing and scoring code with examples illustrating the format.
+  name_en: PromptCBLUE
 ds-disc-med-sft:
   title_en: DISC-Med-SFT
   summary_en: Fudan DISC medical-dialogue SFT set (~470k examples from KG triples and reconstructed consults; no preference data).
@@ -562,10 +563,11 @@ ds-zhongjing-omni:
   summary_en: The card describes multiple choice, open questions, cases and tongue-image QA. Both matching repositories list four files, including documentation and a demo image. Access to the full question set remains unverified.
 ds-med-exam:
   title_en: Medical-LLMs-Chinese-Exam
-  summary_en: Processed Chinese medical examination questions are listed in the repository. Match exam type, year and subset before comparing models.
+  summary_en: MLCE lists 6,600 Chinese exam items from 2017–2021. It reports 3,000 physician, 2,400 pharmacist and 1,200 nursing questions.
+  name_en: Chinese medical examinations for language models
 ds-tcm-text-exams:
   title_en: TCM-Text-Exams
-  summary_en: The five rows sum to 1,088 questions. Three 2024 professional exams contribute 802 items. The 2024 and 2025 graduate entrance exams contribute 147 and 139. Compare results within each exam.
+  summary_en: The card lists 1,088 questions. Three professional exams in 2024 contribute 802, with another 147 and 139 from two postgraduate groups.
   name_en: ShizhenGPT text exam benchmark
 ds-neijing-sft:
   title_en: neijing-sft-v1.2
@@ -1059,7 +1061,8 @@ tcmiies:
 survey-agentic-tcm-osf:
   summary_en: A review plan registered on OSF in July 2026. It will look at agentic and knowledge-grounded language models in TCM through evidence maps, text mining, and whether they are ready for clinical use. The review is still underway.
 ds-tcm-robustsdt:
-  summary_en: The benchmark evaluates TCM reasoning on single visits and longitudinal records with eight and six metrics respectively. The project links evaluation code and a reward model.
+  summary_en: TCM-RobustSDT reports four single-visit conditions of 700 each, covering original, reduced, colloquial and conflicting information. A separate longitudinal set has 150 records and 501 visits.
+  name_en: TCM-RobustSDT
 tcm-prescription-hybrid-retrieval:
   summary_en: Hybrid retrieval with re-ranking to enhance LLM-based TCM prescription generation (Springer CCIS conference paper).
 deeptcm:
@@ -1657,7 +1660,8 @@ kampobench:
 tkm-cpx-agent:
   summary_en: A language model, retrieval and multimodal cues generated Korean medicine examination scenarios. Ten experts rated the scenarios 4.61 out of 5 on average.
 sdt-treat-bench:
-  summary_en: Scientific Data benchmark for evaluating syndrome differentiation and treatment in large language models.
+  summary_en: This legacy entry points to the TCM-BEST4SDT paper covering 300 reasoning cases and three other tasks of 100 items each.
+  name_en: TCM-BEST4SDT journal article, legacy listing
 tcm-llm-practice-cm:
   summary_en: Discusses how large language models can link implicit TCM knowledge with syndrome-based clinical practice.
 tcm-kg-qa-bigcomp:
@@ -1707,11 +1711,12 @@ linglan-mm-llm:
   summary_en: A multimodal TCM diagnosis model over the four examinations. Not the LingLan benchmark paper (arXiv 2602.01779).
 ds-sdt-treat-bench:
   name_en: Pattern differentiation and treatment benchmark
-  summary_en: Scientific Data benchmark for syndrome differentiation and treatment with large language models.
+  summary_en: This listing shares Figshare version 8 with TCM-BEST4SDT. Its 25 files include data, evaluation code and illustrations.
 ds-tcmqa:
   summary_en: The paper reports 38,279 questions and 101 practitioners. The current HF release documents 33,872 qa rows and 5,250 doctor-annotated rows with 102 practitioners and 15,151 responses. Configurations overlap, so their counts must not be summed as unique questions. Pin the release; CC BY-NC-SA 4.0.
 ds-tcm-clinical-reason:
-  summary_en: Public inputs cover 2,000 cases. Submit all seven-part responses in one language. The team holds the reference answers and performs official scoring. Non-commercial research only.
+  summary_en: TCMClinicalReason-Bench lists 2,000 test inputs. Responses must cover seven reasoning blocks in one language for central scoring. The release includes inference scripts and application forms in two languages.
+  name_en: TCMClinicalReason-Bench
 ds-kampobench:
   summary_en: KampoBench covers 74 encounters and 310 criteria in Japanese. Physicians edited model drafts. The evaluation code is public and Zenodo restricts access to the 1.3.0 data files.
 ds-acukg:
@@ -1829,7 +1834,8 @@ ds-pharmacist-tcm-2023:
 ds-tw-moe-tcm-mcq:
   summary_en: Past national TCM exam questions from Taiwan's Ministry of Examination; the README gives ROC years 96–111 excluding 110, and the repository file is basic theory of traditional Chinese medicine.csv.
 ds-jtb-tw-tcm-exam:
-  summary_en: JTB Tech compilation of Taiwan Ministry of Examination TCM questions for ROC years 90–113, covering TCM internal medicine, basic medicine, and clinical medicine.
+  summary_en: JTB Tech lists combined.csv for Taiwan examination material spanning 2001–2024. The dataset is gated.
+  name_en: JTB Taiwan TCM examination questions
 ds-cmmlu-tcm:
   summary_en: CMMLU Traditional Chinese Medicine test split; the card shows a 185-example load and the file traditional_chinese_medicine.json.
 ds-tcm-drug-name-overrely:
@@ -2420,7 +2426,8 @@ who-wpro-tm-2007:
 syndrome-element-term-map:
   summary_en: Maps clinical wordings of TCM syndromes onto standard syndrome names with syndrome-element knowledge. Information Science, 2025, volume 43, issue 7.
 ds-tcm-diagcommit:
-  summary_en: The tasks disclose evidence in three stages, with 23,842 rows from 1,834 cases. The project labels tasks CC BY 4.0 and code MIT. Source TCM-SD has separate non-commercial share-alike terms.
+  summary_en: TCM-DiagCommit derives 23,842 task records from 1,834 source cases and provides clues in three stages. Compare when the model commits or revises its answer.
+  name_en: TCM-DiagCommit
 acumodel-acuagent:
   summary_en: Combines AcuModel, an acupuncture knowledge graph, semantic routing and rule constraints for follow-up inquiry and acupuncture reasoning. Project documentation and samples are public; full weights and training data require an author request.
 news-202611-data-elements-tcm:
@@ -6561,7 +6568,7 @@ expert-zcwj-34860-2024-f0a7256d: NATCM policy opinion on accelerating high-quali
 expert-zcwj-34152-2024-0ed42267: NATCM notice issuing the revised Administrative Measures for Registration of TCM Scientific and Technological Achievements (May 2024).
 bench-cmed-eval-2026:
   name_en: 'CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models'
-  summary_en: The Chinese medical benchmark spans 15 task types and 19 subsets. Its repository lists code covering extraction, applied knowledge and medical ethics. Access to the complete question bank was not verified.
+  summary_en: CMed-Eval reports 215,152 examples across 15 tasks and 19 datasets. The CME1 task includes 1,997 examples of entity extraction from Chinese medicine leaflets.
 paper-du-2026-bmjopen-hf-tcm-kap:
   name_en: 'Du L et al. 2026: Knowledge, attitudes and practices among patients with heart failure towards disease management and integration of TCM as complementary therapy (BMJ Open)'
   summary_en: Cross-sectional study in China published in BMJ Open (Dec 2026, PMC13879404) assessing heart failure patients' knowledge, attitudes, and practices regarding disease self-management and integration of traditional Chinese medicine as complementary therapy.
@@ -17371,3 +17378,137 @@ course-mukogawa-kampo-2026:
   summary_en: The one-credit Japanese course has 15 on-demand sessions. It moves from pattern recognition to cases organised by body system and pharmacy examination questions.
   orgs_en:
   - Mukogawa Women’s University
+paper-pmid-39844187:
+  name_en: A pre- and post-course survey of an elective Chinese medicine curriculum among junior Western medical students in Taiwan
+  summary_en: Among 89 junior students completing both surveys, mean knowledge scores rose from 3.82 to 4.05. The change in positive attitudes was not statistically significant.
+paper-pmid-41100420:
+  name_en: Perception of traditional Chinese medicine (TCM) among Chinese medical and non-medical students taking the all-English-taught TCM course
+  summary_en: A survey at four Chinese universities compared medical and nonmedical students in English-taught TCM courses. Both groups valued cultural context and modern research.
+paper-pmid-40165877:
+  name_en: 'Experience and Prior-Education in Medical Volunteering among Korean Medicine Students: a survey study'
+  summary_en: Students from three Korean medicine clubs at one university all reported preparation for volunteering. Only 11.5% received formal university training and 67.3% wanted improvements in regular classes.
+paper-pmid-37082691:
+  name_en: Investigating the factors affecting the competence of a traditional Chinese medicine practitioner using structural equation model
+  summary_en: The analysis grouped 21 questionnaire items into professional values, basic medical knowledge, communication, clinical skills and information management.
+paper-pmid-18234119:
+  name_en: 'Desired Chinese medicine practitioner capabilities and professional development needs: a survey of registered practitioners in Victoria, Australia'
+  summary_en: A Victorian survey received 228 responses, a 32.5% return rate. Respondents placed particular weight on practical work such as acupuncture and dispensing herbal prescriptions.
+paper-pmid-32345028:
+  name_en: Developing, Integrating, and Implementing Evidence-Informed Practice Curricula Throughout a Chinese Medicine Degree Program
+  summary_en: A New York college trained academic and clinical staff before integrating evidence-informed practice into teaching. Formal training reached 91% of faculty and 97% of clinical supervisors.
+paper-pmid-27473310:
+  name_en: Survey of Chinese Medicine Students to Determine Research and Evidence-Based Medicine Perspectives at Pacific College of Oriental Medicine
+  summary_en: Of 420 master’s students contacted, 176 responded. Students across years valued research, while later cohorts reported less interest in research after graduation and in doctoral study.
+paper-pmid-19538100:
+  name_en: Effects of questionnaire-based diagnosis and training on inter-rater reliability among practitioners of traditional Chinese medicine
+  summary_en: Ten practitioners received questionnaire-based calibration for temporomandibular joint disorders. The reported inter-rater correlation rose from 0.112 to 0.618, with variation by diagnosis.
+paper-pmid-19292655:
+  name_en: The development of a prospective data collection process in a traditional Chinese medicine teaching clinic
+  summary_en: A teaching clinic revised forms, follow-up procedures, staff training and resources for prospective data collection.
+paper-pmid-22989942:
+  name_en: 'Teaching acupuncture: the Brazilian Medical Residency Programme'
+  summary_en: A 2012 account describes Brazil’s acupuncture residency, including a two-year, 5,760-hour programme and the history of specialty examinations.
+paper-pmid-35509879:
+  name_en: 'Integration of Doctor of Acupuncture and Oriental Medicine (DAOM) Students in a Trauma Center''s Acute Pain Service: In-Person and Remote Training and Patient Care'
+  summary_en: A collaboration brought doctoral acupuncture students into a trauma centre and reviewed 323 consecutive patients receiving inpatient acupuncture for pain.
+paper-pmid-29085435:
+  name_en: The Optimal Cut-Off Value of Blood Stasis Syndrome Score in BSS Diagnosis in Korea
+  summary_en: The study included 887 participants and used separate years for modelling and validation. The 2014 set yielded 84.6% sensitivity and 83.1% specificity.
+paper-pmid-37759722:
+  name_en: In Silico Analysis of Pyeongwi-San Involved in Inflammatory Bowel Disease Treatment Using Network Pharmacology, Molecular Docking, and Molecular Dynamics
+  summary_en: The authors screened TM-MC compounds, combined ChEMBL and disease records and identified 26 candidate targets in an inflammatory bowel disease network.
+paper-pmid-31376514:
+  name_en: A systems pharmacology approach to investigate the mechanism of Oryeong-san formula for the treatment of hypertension
+  summary_en: Starting with TM-MC, the study retained 232 candidate compounds using drug-likeness and oral bioavailability criteria and mapped links to hypertension-related targets.
+paper-pmid-39539667:
+  name_en: 'Effectiveness of Korean medicine treatments in improving cognitive function and prefrontal cortex activity in older individuals with mild cognitive impairment: retrospective observational study'
+  summary_en: A retrospective Korean programme tracked cognition and prefrontal activity over six months in 17 completers receiving a combined herbal and acupuncture intervention.
+paper-pmid-26587390:
+  name_en: Traditional Chinese medicine in patients with osteoarthritis of the knee
+  summary_en: The authors reviewed trials available through August 2013, including 18 randomised trials, and examined pain, physical function and risk of bias separately.
+paper-pmid-26823672:
+  name_en: The History, Mechanism, and Clinical Application of Auricular Therapy in Traditional Chinese Medicine
+  summary_en: This review distinguishes approaches including auricular acupuncture, pressure and electrical stimulation, then surveys proposed mechanisms and areas of clinical research.
+pat-cn107154188a:
+  name_en: Mobile learning for a flipped course in formula studies
+  summary_en: The design combines multimedia preparation, peer discussion and interaction with instructors in a mobile course on formulas.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn113140310b:
+  name_en: A TCM diagnostic support system and its construction
+  summary_en: The system links symptoms, pattern elements, treatment principles and combinations of herbal properties in stages.
+  orgs_en:
+  - Individual applicant
+pat-jp7588425b2:
+  name_en: Interactive three-dimensional meridian display
+  summary_en: The design combines three-dimensional anatomy, point information and videos of meridian pathways in an interactive display.
+  orgs_en:
+  - China Medical University, Taiwan
+pat-jp6857333b2:
+  name_en: Kampo selection support incorporating taste and smell preferences
+  summary_en: After selection based on symptoms or constitution, the system uses taste and odour preferences to explain palatability.
+  orgs_en:
+  - Takizawa Kampo, as listed in Japanese
+pat-kr20250039353a:
+  name_en: Korean medicine clinical simulation in a virtual environment
+  summary_en: The system supplies practice scenarios for Korean medicine consultation and assessment in a virtual environment.
+  orgs_en:
+  - Kyung Hee University Industry Cooperation Foundation
+  - (주)에이알씨엔에스
+person-cmu-pu-wei-hou:
+  name_en: Pu-Wei Hou
+  summary_en: Pu-Wei Hou teaches at China Medical University in Taichung. His profile lists Chinese traumatology at its hospital and training in physical therapy and Chinese medicine.
+  orgs_en:
+  - China Medical University, Taiwan
+person-cmu-hung-rong-yen:
+  name_en: Hung-Rong Yen
+  summary_en: The university profile covers Chinese paediatrics and integrative practice. Research includes immunology, translation and studies of healthcare use based on Taiwan insurance data.
+  orgs_en:
+  - China Medical University, Taiwan
+expert-shutcm-longhua-training:
+  name_en: Longhua Hospital links simulated interviews to 3D practice
+  summary_en: Longhua’s first training release connects simulated patient interviews, reasoning exercises and 3D practice in a Chinese surgery course, with feedback for teachers.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+expert-ahtcm-osce-2023:
+  name_en: Six-station graduation assessment in Anhui
+  summary_en: Six stations assessed 1,222 graduates. Three used standardised patients and three did not. Tasks covered reasoning, procedures and herb identification.
+  orgs_en:
+  - Anhui University of Chinese Medicine
+expert-sdutcm-osce-2026:
+  name_en: Mock residency assessment in Shandong
+  summary_en: A mock assessment involved 177 trainees and covered pattern reasoning, physical examination, interpretation of tests, herb identification and procedural skills.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine
+expert-cmu-osce-2022:
+  name_en: Clinical communication and procedures in a Taichung OSCE
+  summary_en: On 10 July 2022, 14 residents took a clinical skills examination involving standardised patients, interviewing, explanations, communication, acupuncture and traumatology.
+  orgs_en:
+  - China Medical University, Taiwan
+ds-ctcmb-criteria:
+  name_en: CTCMB task files and evaluation criteria
+  summary_en: CTCMB compares knowledge, generation, comprehension, diagnosis and reasoning. The selected revision lists 14 JSONL files and corresponding descriptions.
+tool-ctcmb-eval:
+  name_en: CTCMB answer generation and scoring tools
+  summary_en: The repository separates model calls, answer handling and task-specific scoring. Start with the entry point and inspect each scoring module.
+tool-zhongjing-tcm-synthesis:
+  name_en: ZhongJing-TCM generation and evaluation pipeline
+  summary_en: The code organises texts, generates questions, filters them and produces statistics. The README describes 12,000 questions across 175 topics in nine categories. The final directory lists only a placeholder.
+tool-shennong-exam-archive:
+  name_en: Early ShenNong multiple-choice evaluation fork
+  summary_en: This TCMBench fork preserves an early ShenNong design. It reports 1,600 individual items, 642 subquestions in 198 case groups and 3,231 subquestions in 1,481 shared-option groups.
+tool-cmed-eval:
+  name_en: CMed-Eval extraction and scoring code
+  summary_en: The repository lists entity extraction, relation extraction and score aggregation. Its CME1 table includes 1,997 traditional medicine leaflet records.
+tool-tcm-physician-analysis:
+  name_en: Analysis tools for a blinded physician and LLM comparison
+  summary_en: The release provides model call templates, aggregate figures and analysis code. Models and physicians responded to 60 selected cases for scoring along nine dimensions.
+tool-jueming-tcmeval:
+  name_en: TCMEval diagnostic scoring and option construction
+  summary_en: The TCMEval repository lists scoring and option generation for pattern reasoning, graduate exam examples and prescription review materials.
+tool-linglanmedbench:
+  name_en: LingLanMedBench task runners
+  summary_en: LingLan separates exam, extraction and decision tasks. Its 25,620 full items include a hard selection of 400 from each of 13 tasks.
+tool-promptcblue-evaluation:
+  name_en: PromptCBLUE post-processing and scoring scripts
+  summary_en: The scripts convert generated text into task-specific formats before scoring. They help separate formatting and parsing issues from task scores.

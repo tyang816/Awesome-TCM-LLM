@@ -797,11 +797,41 @@
       "links": {
         "论文": "https://arxiv.org/abs/2602.01779v2",
         "代码": "https://github.com/TCMAI-BJTU/LingLan",
-        "网站": "http://tcmnlp.com"
+        "网站": "http://tcmnlp.com",
+        "程序版本": "https://github.com/TCMAI-BJTU/LingLan/tree/ab76a50018de65d2b9de44b3292105e80cf2a2e0"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-29"
+      "verified_at": "2026-12-28",
+      "paper_title": "LingLanMedBench: A Unified Benchmark for Evaluating Large Language Models in Traditional Chinese Medicine",
+      "authors": [
+        "Rui Hua",
+        "Yu Wei",
+        "Zixin Shu",
+        "Kai Chang",
+        "Dengying Yan",
+        "Jianan Xia",
+        "Hui Zhu",
+        "Xiaodong Li",
+        "Dongmei Jia",
+        "Zhuye Gao",
+        "Yanyan Meng",
+        "Haibin Yu",
+        "Fei Dong",
+        "Kan Ding",
+        "Runshun Zhang",
+        "Jian Yu",
+        "Jiansheng Li",
+        "Baoyan Liu",
+        "Wenjia Wang",
+        "Xuezhong Zhou"
+      ],
+      "first_author": "Rui Hua",
+      "related_ids": [
+        "person-zhou-xuezhong",
+        "tool-linglanmedbench",
+        "ds-linglan"
+      ]
     },
     {
       "id": "atcmd-bench",
@@ -1198,7 +1228,8 @@
       "related_ids": [
         "gpt-ernie-tcm-culture",
         "paper-pmid-38573944",
-        "ds-tcm-text-exams"
+        "ds-tcm-text-exams",
+        "gpt4-tw-tcm-exam"
       ]
     },
     {
@@ -1736,7 +1767,8 @@
         "DOI": "https://doi.org/10.1038/s41597-026-07587-4",
         "预印本": "https://arxiv.org/abs/2512.02816",
         "代码": "https://github.com/DYJG-research/TCM-BEST4SDT",
-        "数据集": "https://doi.org/10.6084/m9.figshare.30615956.v8"
+        "数据集": "https://doi.org/10.6084/m9.figshare.30615956.v8",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43058165/"
       },
       "type": "resource",
       "status": "published",
@@ -1760,7 +1792,8 @@
       ],
       "related_ids": [
         "ds-best4sdt",
-        "tool-best4sdt-workflow"
+        "tool-best4sdt-workflow",
+        "ds-tcm-robustsdt"
       ]
     },
     {
@@ -2144,9 +2177,25 @@
         "tonguevlm",
         "hf-biancang",
         "dfglm-tcm",
-        "ds-chp-tcm"
+        "ds-chp-tcm",
+        "person-lu-wenpeng"
       ],
-      "access_checked_at": "2026-12-27"
+      "access_checked_at": "2026-12-27",
+      "paper_title": "BianCang: A Traditional Chinese Medicine Large Language Model",
+      "authors": [
+        "Sibo Wei",
+        "Xueping Peng",
+        "Yifei Wang",
+        "Tao Shen",
+        "Jiasheng Si",
+        "Weiyu Zhang",
+        "Fa Zhu",
+        "Athanasios V Vasilakos",
+        "Wenpeng Lu",
+        "Xiaoming Wu",
+        "Yinglong Wang"
+      ],
+      "first_author": "Sibo Wei"
     },
     {
       "id": "zmt-m1",
@@ -7382,7 +7431,9 @@
       "links": {
         "数据集": "https://github.com/TCMAI-BJTU/LingLan",
         "论文": "https://arxiv.org/abs/2602.01779v2",
-        "Hugging Face": "https://huggingface.co/datasets/TCMLLM/LingLan"
+        "Hugging Face": "https://huggingface.co/datasets/TCMLLM/LingLan",
+        "程序版本": "https://github.com/TCMAI-BJTU/LingLan/tree/ab76a50018de65d2b9de44b3292105e80cf2a2e0",
+        "数据许可": "https://github.com/TCMAI-BJTU/LingLan/blob/ab76a50018de65d2b9de44b3292105e80cf2a2e0/data/LICENSE"
       },
       "type": "dataset",
       "status": "published",
@@ -7400,7 +7451,14 @@
       "source_revision": "ce9d6819df59691b20916ac18554fec46cbf761d",
       "license_note": "HF metadata for TCMLLM/LingLan lists cc-by-4.0. Check upstream terms separately.",
       "access": "public-files",
-      "access_checked_at": "2026-12-28"
+      "access_checked_at": "2026-12-28",
+      "related_ids": [
+        "tool-linglanmedbench",
+        "linglan",
+        "ds-ctcmb-criteria",
+        "ds-tcm-text-exams",
+        "ds-tcm-3c"
+      ]
     },
     {
       "id": "ds-tcm-aqa61",
@@ -7484,7 +7542,8 @@
         "paper-pmid-41436487",
         "paper-pmid-26910512",
         "ds-tcmeval-sdt",
-        "tool-abstention-tcm"
+        "tool-abstention-tcm",
+        "tool-jueming-tcmeval"
       ],
       "doi": "10.6084/m9.figshare.29651261.v3",
       "concept_doi": "10.6084/m9.figshare.29651261",
@@ -7581,7 +7640,8 @@
         "ds-tcm-clinical-reason",
         "ds-tcm-3c",
         "tool-mtcmb-workflow",
-        "bench-cmed-eval-2026"
+        "bench-cmed-eval-2026",
+        "ds-ctcmb-criteria"
       ],
       "access_checked_at": "2026-12-28",
       "checked_repositories": [
@@ -7631,7 +7691,8 @@
         "ds-mtcmb",
         "tool-mtcmb-workflow",
         "ds-tcm-eval",
-        "tool-tcmprm"
+        "tool-tcmprm",
+        "ds-linglan"
       ]
     },
     {
@@ -7658,7 +7719,8 @@
         "tcm-5ceval",
         "ds-tcm-3c",
         "tool-best4sdt-workflow",
-        "ds-tcm-text-exams"
+        "ds-tcm-text-exams",
+        "ds-jtb-tw-tcm-exam"
       ],
       "access": "restricted",
       "license_note": "The preprint directs access requests to MedBench or a corresponding author. No licence for bulk reuse of the question bank was verified.",
@@ -7686,7 +7748,8 @@
         "正式发表": "https://doi.org/10.1038/s41597-026-07587-4",
         "版本 DOI": "https://doi.org/10.6084/m9.figshare.30615956.v8",
         "代码版本": "https://github.com/DYJG-research/TCM-BEST4SDT/tree/60407f21403b3097a84bc9bb206b4715c296ecc6",
-        "仓库许可": "https://github.com/DYJG-research/TCM-BEST4SDT/blob/60407f21403b3097a84bc9bb206b4715c296ecc6/LICENSE"
+        "仓库许可": "https://github.com/DYJG-research/TCM-BEST4SDT/blob/60407f21403b3097a84bc9bb206b4715c296ecc6/LICENSE",
+        "版本清单": "https://api.figshare.com/v2/articles/30615956/versions/8"
       },
       "type": "dataset",
       "year": 2026,
@@ -8005,7 +8068,8 @@
         "ds-mtcmb",
         "ds-tcm-vision",
         "ds-tcmeval-formula-example",
-        "tool-tcmbench-workflow"
+        "tool-tcmbench-workflow",
+        "tool-shennong-exam-archive"
       ],
       "checked_repositories": [
         {
@@ -8068,7 +8132,8 @@
         "ds-tcm-clinical-reason",
         "preprint-mac-tcm-zbn",
         "ds-tcm-diagcommit",
-        "ds-tcm-robustsdt"
+        "ds-tcm-robustsdt",
+        "tool-jueming-tcmeval"
       ],
       "release_history": [
         {
@@ -8197,7 +8262,7 @@
       "name": "Medical-LLMs-Chinese-Exam",
       "section": "考试数据集",
       "title_zh": "医疗大模型中文考试评估",
-      "summary_zh": "整理多种中文医考题供大模型测试。仓库有处理后的数据目录，比较模型前要对照考试种类、题目年份和所用子集。",
+      "summary_zh": "MLCE 项目整理 2017 至 2021 年三类中文医考。目录分医师 3,000 题、药师 2,400 题、护士 1,200 题，合计 6,600 题。",
       "tags": [
         "benchmark",
         "general-medical"
@@ -8205,7 +8270,8 @@
       "links": {
         "数据集": "https://github.com/jingnant/Medical-LLMs-Chinese-Exam",
         "版本说明": "https://github.com/jingnant/Medical-LLMs-Chinese-Exam/blob/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c/README.md",
-        "仓库许可": "https://github.com/jingnant/Medical-LLMs-Chinese-Exam/blob/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c/LICENSE"
+        "仓库许可": "https://github.com/jingnant/Medical-LLMs-Chinese-Exam/blob/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c/LICENSE",
+        "核对目录": "https://github.com/jingnant/Medical-LLMs-Chinese-Exam/tree/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c"
       },
       "type": "dataset",
       "year": 2024,
@@ -8217,7 +8283,8 @@
       "repository_revision": "363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c",
       "revision_url": "https://github.com/jingnant/Medical-LLMs-Chinese-Exam/tree/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c",
       "related_ids": [
-        "ds-cmexam"
+        "ds-cmexam",
+        "ds-tcm-text-exams"
       ],
       "checked_repositories": [
         {
@@ -8228,20 +8295,22 @@
           "checked": "2026-12-28",
           "licenseURL": "https://github.com/jingnant/Medical-LLMs-Chinese-Exam/blob/363d2236dc3eaeaaac2c2a98e042772a8bb3dc5c/LICENSE"
         }
-      ]
+      ],
+      "reported_questions": 6600
     },
     {
       "id": "ds-tcm-text-exams",
       "name": "TCM-Text-Exams",
       "section": "考试数据集",
       "title_zh": "TCM-Text-Exams 近年中医执业/考研真题文本基准",
-      "summary_zh": "数据卡列有五组考试，按表中题数相加为 1,088。2024 年药师、医师和助理医师三组共 802 题，两年考研题分别为 147 和 139 题。不同考试要分别看结果。",
+      "summary_zh": "数据卡列出 1,088 题。2024 年执业药师、医师和助理医师三组共 802 题，另两组考研题分别有 147 和 139 题。",
       "tags": [
         "benchmark"
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams",
-        "固定版本": "https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927"
+        "固定版本": "https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927",
+        "目录元数据": "https://huggingface.co/api/datasets/FreedomIntelligence/TCM-Text-Exams"
       },
       "type": "dataset",
       "year": 2025,
@@ -8267,7 +8336,11 @@
         "ds-cmexam",
         "tool-tcmbench-workflow",
         "ds-tcm-5c",
-        "tcm-license-3llm"
+        "tcm-license-3llm",
+        "tool-shennong-exam-archive",
+        "ds-med-exam",
+        "ds-jtb-tw-tcm-exam",
+        "ds-linglan"
       ],
       "access_checked_at": "2026-12-28",
       "reported_questions": 1088,
@@ -9417,7 +9490,8 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "biancang",
-        "tool-robustsdt-workflow"
+        "tool-robustsdt-workflow",
+        "tool-linglanmedbench"
       ]
     },
     {
@@ -10185,7 +10259,7 @@
       "year": 2026,
       "venue": "Figshare",
       "date": "2026.07",
-      "summary_zh": "分别评估单次就诊和连续病历中的中医临床推理。项目给出 8 项单次就诊指标和 6 项连续病历指标，并公布自动评分模型及使用说明。",
+      "summary_zh": "TCM-RobustSDT 有 2,800 份单次就诊样本，分原始、信息删减、口语改写和线索冲突四组，每组 700。另有 150 份连续病历，合计 501 次就诊。",
       "section": "评测基准",
       "tags": [
         "benchmark",
@@ -10198,7 +10272,8 @@
         "版本 DOI": "https://doi.org/10.6084/m9.figshare.33054974.v2",
         "版本 a465f7ff": "https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B/tree/a465f7ff7f6e9edd8e61e9577022f81d6a639f1e",
         "代码版本": "https://github.com/DYJG-research/TCM-RobustSDT/tree/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9",
-        "仓库许可": "https://github.com/DYJG-research/TCM-RobustSDT/blob/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9/LICENSE"
+        "仓库许可": "https://github.com/DYJG-research/TCM-RobustSDT/blob/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9/LICENSE",
+        "核对目录": "https://github.com/DYJG-research/TCM-RobustSDT/tree/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9"
       },
       "type": "dataset",
       "status": "published",
@@ -10216,7 +10291,11 @@
         "hf-tcm-rm-qwen3-8b",
         "tool-robustsdt-workflow",
         "paper-zenodo-24750655",
-        "ds-tcmeval-sdt"
+        "ds-tcmeval-sdt",
+        "tcm-best4sdt",
+        "ds-tcm-diagcommit",
+        "ds-tcm-clinical-reason",
+        "paper-pmid-39539667"
       ],
       "code_revision": "ddc6f2217d285824f3bc3bdb28c36ce871fd57b9",
       "code_checked_at": "2026-12-28",
@@ -10231,7 +10310,17 @@
           "licenseURL": "https://github.com/DYJG-research/TCM-RobustSDT/blob/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9/LICENSE"
         }
       ],
-      "repository_revision": "ddc6f2217d285824f3bc3bdb28c36ce871fd57b9"
+      "repository_revision": "ddc6f2217d285824f3bc3bdb28c36ce871fd57b9",
+      "revision_url": "https://github.com/DYJG-research/TCM-RobustSDT/tree/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9",
+      "reported_records": 2950,
+      "question_counts": {
+        "reference": 700,
+        "reduced": 700,
+        "colloquial": 700,
+        "conflict": 700,
+        "longitudinal_records": 150,
+        "visits": 501
+      }
     },
     {
       "id": "tcm-prescription-hybrid-retrieval",
@@ -11166,7 +11255,9 @@
         "paper-tm-mc-2024",
         "paper-pmid-22230935",
         "paper-kiom-ripplenet",
-        "ds-kiom-ctd-api"
+        "ds-kiom-ctd-api",
+        "paper-pmid-37759722",
+        "paper-pmid-31376514"
       ]
     },
     {
@@ -11237,7 +11328,8 @@
         "ds-med-exam",
         "ds-tcm-text-exams",
         "ds-cblue",
-        "bench-cmed-eval-2026"
+        "bench-cmed-eval-2026",
+        "ds-ctcmb-criteria"
       ]
     },
     {
@@ -11283,14 +11375,15 @@
       "year": 2023,
       "section": "通用中文医疗",
       "title_zh": "PromptCBLUE 中文医疗NLP指令化评测",
-      "summary_zh": "把 16 项中文医疗理解任务改写为生成式指令。仓库的 toy_examples 只展示格式，完整评测数据需经竞赛平台另取。",
+      "summary_zh": "PromptCBLUE 把 16 项中文医疗任务写成生成式指令。代码包括输出整理、格式转换和评分，示例目录只供查看格式。",
       "tags": [
         "benchmark",
         "general-medical"
       ],
       "links": {
         "代码": "https://github.com/michael-wzhu/PromptCBLUE",
-        "提交目录": "https://github.com/michael-wzhu/PromptCBLUE/tree/b0753a61a7c1f4e1ae171109f8a59037ff0a5543"
+        "提交目录": "https://github.com/michael-wzhu/PromptCBLUE/tree/b0753a61a7c1f4e1ae171109f8a59037ff0a5543",
+        "核对目录": "https://github.com/michael-wzhu/PromptCBLUE/tree/b0753a61a7c1f4e1ae171109f8a59037ff0a5543"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -11309,7 +11402,9 @@
         }
       ],
       "related_ids": [
-        "ds-cblue"
+        "ds-cblue",
+        "tool-promptcblue-evaluation",
+        "bench-cmed-eval-2026"
       ]
     },
     {
@@ -11569,7 +11664,8 @@
       "revision_url": "https://github.com/CBLUEbenchmark/CBLUE/tree/6a2c54f6a69265a33181c752a5350277149b8883",
       "related_ids": [
         "ds-cmexam",
-        "ds-promptcblue"
+        "ds-promptcblue",
+        "bench-cmed-eval-2026"
       ]
     },
     {
@@ -16715,7 +16811,7 @@
         "原始题录": "https://patents.google.com/patent/CN120299726A/zh"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "patent_family_id": "96272258",
       "application_number": "CN202510385785.7A",
       "filing_date": "2025-03-29",
@@ -16729,7 +16825,10 @@
         "李婷婷"
       ],
       "license_note": "Bibliographic information only. Verify claims and current status with the relevant patent office.",
-      "priority_date": "2025-03-29"
+      "priority_date": "2025-03-29",
+      "related_ids": [
+        "expert-shutcm-longhua-training"
+      ]
     },
     {
       "id": "pat-cn120148827",
@@ -17844,16 +17943,17 @@
         "中国科学院",
         "天津大学"
       ],
-      "summary_zh": "Scientific Data发布的辨证论治基准，用来评估大模型在中医个体化、整体性临床任务上的能力",
+      "summary_zh": "这是 TCM-BEST4SDT 期刊论文的旧入口。论文分析 600 个项目，其中辨证论治占 300 个，其余三类各 100 个。",
       "tags": [
         "benchmark",
         "evaluation"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1038/s41597-026-07587-4"
+        "DOI": "https://doi.org/10.1038/s41597-026-07587-4",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43058165/"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-28",
       "doi": "10.1038/s41597-026-07587-4",
       "same_publication_as": "tcm-best4sdt"
     },
@@ -18386,16 +18486,17 @@
         "中国科学院",
         "天津大学"
       ],
-      "summary_zh": "Scientific Data发布的辨证论治基准，用来评估大模型的中医临床应用能力",
+      "summary_zh": "这个数据入口与 TCM-BEST4SDT 指向同一份 Figshare 第 8 版。25 个文件包含数据、评测程序和插图。",
       "tags": [
         "benchmark"
       ],
       "links": {
         "论文": "https://doi.org/10.1038/s41597-026-07587-4",
-        "版本 DOI": "https://doi.org/10.6084/m9.figshare.30615956.v8"
+        "版本 DOI": "https://doi.org/10.6084/m9.figshare.30615956.v8",
+        "版本清单": "https://api.figshare.com/v2/articles/30615956/versions/8"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-28",
       "same_dataset_as": "ds-best4sdt",
       "doi": "10.6084/m9.figshare.30615956.v8",
       "concept_doi": "10.6084/m9.figshare.30615956",
@@ -18441,7 +18542,7 @@
       "orgs": [
         "南京中医药大学"
       ],
-      "summary_zh": "项目公开 2,000 份测试输入。每份回答分七部分，须用同一种语言提交全部结果。参考答案未公开，由项目组统一评分。数据集标注限非商业研究。",
+      "summary_zh": "TCMClinicalReason-Bench 列出 2,000 份测试输入。需要用一种语言依次写完七部分推理，再交给项目组评分。发布目录包含推理程序与中英文申请表。",
       "tags": [
         "benchmark"
       ],
@@ -18451,7 +18552,8 @@
         "版本说明": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/README.md",
         "代码": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/code",
         "申请表": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253/form",
-        "许可": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/LICENSE"
+        "许可": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/LICENSE",
+        "核对目录": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -18461,7 +18563,11 @@
         "ds-mtcmb",
         "ds-tcmeval-sdt",
         "tool-clinicalreason-workflow",
-        "paper-zenodo-24750652"
+        "paper-zenodo-24750652",
+        "ds-tcm-robustsdt",
+        "large-language-models",
+        "pat-cn113140310b",
+        "ds-tcm-eviselect"
       ],
       "access": "public-files",
       "license_note": "The dataset README declares CC BY-NC 4.0 for non-commercial research. Reference labels remain private. Verify consent and source rights separately.",
@@ -18482,7 +18588,8 @@
           "licenseURL": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/blob/a9861606e41ccb03a1f2f485452016db9fec2253/LICENSE"
         }
       ],
-      "repository_revision": "a9861606e41ccb03a1f2f485452016db9fec2253"
+      "repository_revision": "a9861606e41ccb03a1f2f485452016db9fec2253",
+      "revision_url": "https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench/tree/a9861606e41ccb03a1f2f485452016db9fec2253"
     },
     {
       "id": "ds-kampobench",
@@ -18517,7 +18624,8 @@
         "kampobench",
         "paper-doi-f1c23dcc61f2",
         "ds-figshare-19424837",
-        "tool-kampobench-workflow"
+        "tool-kampobench-workflow",
+        "large-language-models"
       ],
       "access_checked_at": "2026-12-28",
       "checked_repositories": [
@@ -20055,7 +20163,8 @@
       ],
       "related_ids": [
         "ds-jtb-tw-tcm-exam",
-        "gpt4-tw-tcm-exam"
+        "gpt4-tw-tcm-exam",
+        "tool-shennong-exam-archive"
       ]
     },
     {
@@ -20064,14 +20173,15 @@
       "type": "dataset",
       "year": 2024,
       "section": "考试数据集",
-      "summary_zh": "JTB Tech 整理的台湾考选部中医相关试题，README 写明覆盖民国 90 年至 113 年，科目包括中医内科学、中医基础医学和中医临床医学。",
+      "summary_zh": "JTB Tech 将台湾考选部中医试题整理为 combined.csv，来源跨民国 90 至 113 年（2001 至 2024 年）。文件需按平台流程取得访问权限。",
       "tags": [
         "taiwan",
         "benchmark"
       ],
       "links": {
         "数据集": "https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions",
-        "发布目录": "https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions/tree/a46f0a86d6b36f06a4782547ee988232526ca3bd"
+        "发布目录": "https://huggingface.co/datasets/JTBTechnology/tcm_exam_questions/tree/a46f0a86d6b36f06a4782547ee988232526ca3bd",
+        "目录元数据": "https://huggingface.co/api/datasets/JTBTechnology/tcm_exam_questions"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -20089,7 +20199,7 @@
         }
       ],
       "source_revision": "a46f0a86d6b36f06a4782547ee988232526ca3bd",
-      "license_note": "HF metadata for JTBTechnology/tcm_exam_questions has no specific licence tag. Check upstream terms separately.",
+      "license_note": "Gated dataset. No redistribution licence confirmed for the questions.",
       "access": "gated",
       "access_checked_at": "2026-12-28",
       "checked_repositories": [
@@ -20106,7 +20216,9 @@
       "related_ids": [
         "ds-tw-moe-tcm-mcq",
         "ds-tw-tcm-cot",
-        "gpt4-tw-tcm-exam"
+        "gpt4-tw-tcm-exam",
+        "ds-tcm-text-exams",
+        "ds-tcm-5c"
       ]
     },
     {
@@ -21078,15 +21190,40 @@
         "benchmark"
       ],
       "links": {
-        "论文": "https://arxiv.org/abs/2609.17544"
+        "论文": "https://arxiv.org/abs/2609.17544",
+        "分析程序": "https://github.com/orangeshushu/TCM-Evaluation/tree/3838bd9e61039beedeaded56b476e88519e4e80d",
+        "公开范围": "https://github.com/orangeshushu/TCM-Evaluation/blob/3838bd9e61039beedeaded56b476e88519e4e80d/DATA_AVAILABILITY.md"
       },
       "status": "published",
-      "verified_at": "2026-10-21",
+      "verified_at": "2026-12-28",
       "orgs": [
         "University of Missouri",
         "Seventh People's Hospital of Shanghai",
         "Yunnan University of Traditional Chinese Medicine",
         "Northwestern University"
+      ],
+      "paper_title": "Large Language Models Versus Physicians in Traditional Chinese Medicine: A Real-World Clinical Case Evaluation",
+      "authors": [
+        "Jiacheng Xie",
+        "Xiaoting Tang",
+        "Yang Yu",
+        "Jinpu Li",
+        "Shouli Li",
+        "Congcong Jing",
+        "Yantao Yang",
+        "Zhiyong Zhao",
+        "Ziyang Zhang",
+        "Qilin Song",
+        "Guanghui An",
+        "Dong Xu"
+      ],
+      "first_author": "Jiacheng Xie",
+      "related_ids": [
+        "tool-tcm-physician-analysis",
+        "ds-tcm-clinical-reason",
+        "paper-pmid-19538100",
+        "ds-kampobench",
+        "hf-tcm-rm-qwen3-8b"
       ]
     },
     {
@@ -24353,12 +24490,13 @@
         "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11083928/"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access": "request-from-author",
       "license_note": "The data availability statement requires contacting the corresponding author. The paper licence does not grant access to participant data.",
       "access_checked_at": "2026-12-27",
       "related_ids": [
-        "paper-pmid-38727475"
+        "paper-pmid-38727475",
+        "paper-pmid-29085435"
       ]
     },
     {
@@ -26404,7 +26542,8 @@
         "paper-pmid-38100393",
         "supporting-chinese",
         "ds-tw-moe-tcm-mcq",
-        "ds-jtb-tw-tcm-exam"
+        "ds-jtb-tw-tcm-exam",
+        "tcm-license-3llm"
       ],
       "doi": "10.2196/58897",
       "authors": [
@@ -27622,7 +27761,7 @@
       "year": 2026,
       "section": "评测基准",
       "venue": "arXiv",
-      "summary_zh": "从 1,834 个源病例生成 23,842 条任务记录，分三次提供线索。衍生任务标为 CC BY 4.0，代码为 MIT，原始 TCM-SD 另标 CC BY-NC-SA 4.0。复用前需核对各部分授权。",
+      "summary_zh": "TCM-DiagCommit 从 1,834 个源病例生成 23,842 条任务记录，在三个阶段逐步提供线索。可检查模型在哪一步确定或改变判断。",
       "tags": [
         "benchmark",
         "evaluation",
@@ -27637,7 +27776,8 @@
         "源数据说明": "https://github.com/Borororo/ZY-BERT",
         "版本说明": "https://github.com/Ethan-ai637/TCM-DiagCommit/blob/5dfea9a6fd5ec826e4ab391548fac88e81a5be46/README.md",
         "仓库许可": "https://github.com/Ethan-ai637/TCM-DiagCommit/blob/5dfea9a6fd5ec826e4ab391548fac88e81a5be46/LICENSE",
-        "仓库许可 2": "https://github.com/Borororo/ZY-BERT/blob/72a89518392ec28f5dc1c8ed252a6c127ca2145b/LICENSE"
+        "仓库许可 2": "https://github.com/Borororo/ZY-BERT/blob/72a89518392ec28f5dc1c8ed252a6c127ca2145b/LICENSE",
+        "核对目录": "https://github.com/Ethan-ai637/TCM-DiagCommit/tree/5dfea9a6fd5ec826e4ab391548fac88e81a5be46"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -27651,7 +27791,10 @@
         "ds-tcm-clinical-reason",
         "tool-diagcommit-workflow",
         "paper-zenodo-24750652",
-        "ds-tcmeval-sdt"
+        "ds-tcmeval-sdt",
+        "tool-zhongjing-tcm-synthesis",
+        "ds-tcm-robustsdt",
+        "paper-pmid-19538100"
       ],
       "checked_repositories": [
         {
@@ -28468,7 +28611,8 @@
         "论文": "https://arxiv.org/abs/2610.14705",
         "代码": "https://github.com/TCMAI-BJTU/Lingdan-V2",
         "JAMIA": "https://doi.org/10.1093/jamia/ocae087",
-        "TCMLLM-PR": "https://doi.org/10.1016/j.dcmed.2025.01.007"
+        "TCMLLM-PR": "https://doi.org/10.1016/j.dcmed.2025.01.007",
+        "灵兰评测": "https://arxiv.org/abs/2602.01779v2"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -28493,7 +28637,8 @@
         "patent-cn119207726b",
         "patent-cn113779265a",
         "patent-cn114564959b",
-        "patent-cn116110594b"
+        "patent-cn116110594b",
+        "linglan"
       ]
     },
     {
@@ -28672,7 +28817,8 @@
         "代码": "https://github.com/QLU-NLP/BianCang",
         "评测论文": "https://aclanthology.org/2025.ccl-2.45/",
         "授权公告": "https://patents.google.com/patent/CN121117287B/zh",
-        "合作记录": "https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm"
+        "合作记录": "https://nlp.qlu.edu.cn/2026/0213/c12219a272487/page.htm",
+        "正式论文": "https://pubmed.ncbi.nlm.nih.gov/40991600/"
       },
       "status": "published",
       "verified_at": "2026-12-28",
@@ -28682,7 +28828,8 @@
       "related_ids": [
         "tcm-tbosd",
         "patent-cn121117287b",
-        "person-li-yunlun-sdutcm"
+        "person-li-yunlun-sdutcm",
+        "biancang"
       ],
       "license_note": "Only public institutional roles, research activities and sources are listed. No current student openings or reuse rights inferred."
     },
@@ -44414,7 +44561,8 @@
       ],
       "listed_files": 1,
       "related_ids": [
-        "paper-zenodo-24750598"
+        "paper-zenodo-24750598",
+        "ds-tcm-clinical-reason"
       ]
     },
     {
@@ -55459,7 +55607,8 @@
         "paper-pmid-24066007",
         "paper-pmid-26910512",
         "paper-pmid-25380563",
-        "paper-pmid-19905906"
+        "paper-pmid-19905906",
+        "paper-pmid-39844187"
       ]
     },
     {
@@ -58269,7 +58418,7 @@
         "哈尔滨工业大学（深圳）",
         "中山大学附属第八医院"
       ],
-      "summary_zh": "中文综合医学评测，含 15 类任务、19 个子数据集。项目列出评测代码，题目涉及知识抽取、临床知识运用与医学伦理。未核实完整题库的获取条件。",
+      "summary_zh": "CMed-Eval 覆盖 15 项任务、19 个子数据集，共 215,152 条样本。中医药说明书实体抽取占 1,997 条，归入 CME1。",
       "tags": [
         "benchmark",
         "eval",
@@ -58281,12 +58430,13 @@
         "PDF": "https://arxiv.org/pdf/2612.16947.pdf",
         "代码": "https://github.com/zhaozhao436/CMed-Eval",
         "仓库许可": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/LICENSE",
-        "预印本登记": "https://doi.org/10.48550/arxiv.2612.16947"
+        "预印本登记": "https://doi.org/10.48550/arxiv.2612.16947",
+        "核对目录": "https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f"
       },
       "status": "published",
       "verified_at": "2026-12-28",
-      "access": "project-catalogue",
-      "license_note": "The repository declares Apache-2.0. Check the terms for each underlying dataset independently.",
+      "access": "check-provider",
+      "license_note": "Code is marked Apache-2.0. Check the source data and any redistribution terms separately.",
       "access_checked_at": "2026-12-28",
       "title_zh": "CMed-Eval 中文医学综合评测",
       "repository_revision": "89c6cc421484815749a7d0bf5a9f7c0f569eae2f",
@@ -58305,8 +58455,13 @@
       "related_ids": [
         "ds-cmexam",
         "ds-ptb-cmexam",
-        "ds-mtcmb"
-      ]
+        "ds-mtcmb",
+        "tool-cmed-eval",
+        "ds-promptcblue",
+        "ds-cblue"
+      ],
+      "reported_records": 215152,
+      "version": "89c6cc421484"
     },
     {
       "id": "paper-du-2026-bmjopen-hf-tcm-kap",
@@ -60303,7 +60458,9 @@
         "paper-pmid-39049066",
         "paper-pmid-37020221",
         "kampobench",
-        "ds-figshare-19424840"
+        "ds-figshare-19424840",
+        "expert-shutcm-longhua-training",
+        "pat-kr20250039353a"
       ],
       "preprint_history": [
         {
@@ -70274,7 +70431,8 @@
       "access_checked_at": "2026-12-27",
       "related_ids": [
         "ds-tcm-robustsdt",
-        "tool-robustsdt-workflow"
+        "tool-robustsdt-workflow",
+        "large-language-models"
       ]
     },
     {
@@ -82080,7 +82238,7 @@
         "KR101938482B1": "https://patents.google.com/patent/KR101938482B1/ko"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "license_note": "Bibliographic metadata only. Check the issuing office for scope, status and the original document.",
       "application_number": "KR1020170081291A",
       "patent_family_id": "65017792",
@@ -82104,6 +82262,9 @@
           "date": "2019-01-14",
           "source": "https://patents.google.com/patent/KR101938482B1/ko"
         }
+      ],
+      "related_ids": [
+        "pat-kr20250039353a"
       ]
     },
     {
@@ -85178,7 +85339,8 @@
         "ds-tcmeval-pa",
         "ds-tcmeval-formula-example",
         "ds-tcm-text-exams",
-        "tool-tcmbench-workflow"
+        "tool-tcmbench-workflow",
+        "tool-jueming-tcmeval"
       ],
       "release_history": [
         {
@@ -85239,7 +85401,8 @@
         "tcm-formula-llm-clf",
         "paper-pmid-40169164",
         "ds-tcmbench",
-        "tool-mtcmb-workflow"
+        "tool-mtcmb-workflow",
+        "tool-jueming-tcmeval"
       ]
     },
     {
@@ -95792,7 +95955,9 @@
         "paper-pmid-24952908",
         "paper-pmid-31412866",
         "paper-pmid-41322003",
-        "paper-pmid-41654607"
+        "paper-pmid-41654607",
+        "paper-pmid-37082691",
+        "paper-pmid-37759722"
       ]
     },
     {
@@ -98030,7 +98195,7 @@
         "east-asian-tm",
         "multimodal"
       ],
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "status": "published",
       "paper_title": "Establishment of a Dataset for the Traditional Korean Medicine Examination in Healthy Adults",
       "doi": "10.3390/healthcare12090918",
@@ -98053,7 +98218,8 @@
       "issue": "9",
       "pages": "918",
       "related_ids": [
-        "ds-km-exam"
+        "ds-km-exam",
+        "paper-pmid-29085435"
       ]
     },
     {
@@ -110812,13 +110978,16 @@
       "year": 2011,
       "venue": "Annu Int Conf IEEE Eng Med Biol Soc",
       "year_basis": "期刊题录年。首发时间另查出版方。",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "volume": "2011",
       "pages": "4163-4166",
       "date": "2011.01.01",
       "access": "bibliographic",
       "access_checked_at": "2026-12-27",
-      "license_note": "Article reuse licence not verified. Check data and software terms separately."
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "related_ids": [
+        "education-kampo-simulator-2009"
+      ]
     },
     {
       "id": "paper-pmid-41534754",
@@ -111511,7 +111680,8 @@
         "paper-doi-9ac338c394c6",
         "ds-figshare-7320365",
         "paper-pmid-23564575",
-        "paper-pmid-35030376"
+        "paper-pmid-35030376",
+        "paper-pmid-36961400"
       ]
     },
     {
@@ -112966,7 +113136,7 @@
         "Europe PMC": "https://europepmc.org/article/MED/32869599"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-28",
       "access_checked_at": "2026-12-27",
       "title_zh": "虚拟针灸铜人如何用于教学与考核",
       "doi": "10.13703/j.0255-2930.20190708-k0002",
@@ -112988,7 +113158,8 @@
       "access": "bibliographic",
       "license_note": "Article reuse licence not verified. Check data and software terms separately.",
       "related_ids": [
-        "paper-pmid-42905943"
+        "paper-pmid-42905943",
+        "pat-jp7588425b2"
       ]
     },
     {
@@ -118946,7 +119117,8 @@
         "hist-2010-herb-network",
         "paper-pmid-28418441",
         "paper-pmid-15974487",
-        "surv-pmid-38035021"
+        "surv-pmid-38035021",
+        "paper-pmid-31376514"
       ]
     },
     {
@@ -142505,7 +142677,8 @@
         "km-cpx-ankle-raters",
         "paper-pmid-41204583",
         "person-amitani-marie",
-        "paper-kampo-pbl-2021"
+        "paper-kampo-pbl-2021",
+        "paper-pmid-19538100"
       ]
     },
     {
@@ -142918,7 +143091,8 @@
         "paper-pmid-38783257",
         "surv-pmid-42633696",
         "paper-pmid-41982534",
-        "paper-pmid-41204583"
+        "paper-pmid-41204583",
+        "paper-pmid-42186740"
       ]
     },
     {
@@ -143107,7 +143281,8 @@
         "paper-pmid-26256132",
         "paper-pmid-39444101",
         "paper-pmid-38783257",
-        "paper-pmid-41860974"
+        "paper-pmid-41860974",
+        "expert-ahtcm-osce-2023"
       ]
     },
     {
@@ -143323,7 +143498,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-22474492",
-        "paper-pmid-35047962"
+        "paper-pmid-35047962",
+        "expert-cmu-osce-2022"
       ]
     },
     {
@@ -143684,7 +143860,8 @@
         "paper-pmid-39049066",
         "paper-pmid-41982534",
         "paper-pmid-37651599",
-        "smart-virtual-patients"
+        "smart-virtual-patients",
+        "expert-shutcm-longhua-training"
       ]
     },
     {
@@ -143731,7 +143908,9 @@
         "paper-pmid-37728989",
         "paper-pmid-35885609",
         "paper-pmid-35145853",
-        "gen-syndi"
+        "gen-syndi",
+        "paper-pmid-42186740",
+        "expert-sdutcm-osce-2026"
       ]
     },
     {
@@ -145106,7 +145285,8 @@
         "paper-pmid-37020221",
         "paper-pmid-26256132",
         "paper-pmid-39049066",
-        "paper-pmid-41982534"
+        "paper-pmid-41982534",
+        "expert-ahtcm-osce-2023"
       ]
     },
     {
@@ -148018,7 +148198,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-24559826"
+        "paper-pmid-24559826",
+        "person-cmu-hung-rong-yen"
       ]
     },
     {
@@ -163626,7 +163807,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-43177951",
-        "paper-pmid-31011356"
+        "paper-pmid-31011356",
+        "paper-pmid-41100420"
       ]
     },
     {
@@ -171895,7 +172077,8 @@
         "course-meiji-fukushin-workshop",
         "paper-yakubo-abdominal-resistance-2015",
         "course-mukogawa-kampo-2026",
-        "paper-pmid-42186740"
+        "paper-pmid-42186740",
+        "paper-pmid-22255256"
       ]
     },
     {
@@ -172401,7 +172584,8 @@
       "related_ids": [
         "person-yakubo-shuji",
         "pat-jp6341562b2",
-        "paper-doi-623031947998"
+        "paper-doi-623031947998",
+        "pat-jp7588425b2"
       ]
     },
     {
@@ -174331,7 +174515,8 @@
         "ds-best4sdt",
         "tcm-best4sdt",
         "ds-tcm-5c",
-        "tcm-3ceval"
+        "tcm-3ceval",
+        "tool-linglanmedbench"
       ]
     },
     {
@@ -174611,7 +174796,8 @@
       "related_ids": [
         "ds-tcmbench",
         "ds-tcmeval-cpe",
-        "ds-tcm-text-exams"
+        "ds-tcm-text-exams",
+        "tool-shennong-exam-archive"
       ]
     },
     {
@@ -182319,7 +182505,8 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-15992224",
-        "thesis-lam-acupuncture-1994"
+        "thesis-lam-acupuncture-1994",
+        "paper-pmid-19538100"
       ]
     },
     {
@@ -182581,7 +182768,8 @@
       "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-33413274"
+        "paper-pmid-33413274",
+        "paper-pmid-41100420"
       ]
     },
     {
@@ -183052,7 +183240,8 @@
       "verified_at": "2026-12-28",
       "related_ids": [
         "pat-cn117727213a",
-        "paper-pmid-24843965"
+        "paper-pmid-24843965",
+        "pat-jp7588425b2"
       ]
     },
     {
@@ -193672,7 +193861,8 @@
       "related_ids": [
         "paper-pmid-42599543",
         "paper-pmid-32713918",
-        "paper-pmid-24550992"
+        "paper-pmid-24550992",
+        "paper-pmid-36961400"
       ]
     },
     {
@@ -194301,7 +194491,8 @@
       "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
       "status": "published",
       "related_ids": [
-        "paper-pmid-32829446"
+        "paper-pmid-32829446",
+        "paper-pmid-37759722"
       ]
     },
     {
@@ -196247,7 +196438,11 @@
       "status": "published",
       "related_ids": [
         "education-kampo-simulator-2009",
-        "paper-pmid-30174702"
+        "paper-pmid-30174702",
+        "paper-pmid-35538517",
+        "paper-pmid-26256132",
+        "expert-cmu-osce-2022",
+        "paper-pmid-37082691"
       ]
     },
     {
@@ -196307,7 +196502,8 @@
         "DOI": "https://doi.org/10.3390/healthcare13131620",
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40648644/",
         "Europe PMC": "https://europepmc.org/article/MED/40648644",
-        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250134/"
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250134/",
+        "第一版预印本": "https://doi.org/10.20944/preprints202505.2133.v1"
       },
       "doi": "10.3390/healthcare13131620",
       "pmid": "40648644",
@@ -196333,8 +196529,10 @@
       "status": "published",
       "related_ids": [
         "ds-kampo-jader-reporting",
-        "ds-kampo-adr-graph"
-      ]
+        "ds-kampo-adr-graph",
+        "paper-pmid-40165877"
+      ],
+      "preprint_doi": "10.20944/preprints202505.2133.v1"
     },
     {
       "id": "paper-pmid-39153935",
@@ -196559,7 +196757,9 @@
       "status": "published",
       "related_ids": [
         "paper-pmid-41110515",
-        "paper-pmid-23476682"
+        "paper-pmid-23476682",
+        "paper-pmid-30409153",
+        "paper-pmid-34869533"
       ]
     },
     {
@@ -197502,6 +197702,1525 @@
         "paper-pmid-27619018",
         "paper-pmid-41110515",
         "paper-pmid-30302138"
+      ]
+    },
+    {
+      "id": "paper-pmid-39844187",
+      "type": "resource",
+      "name": "A pre- and post-course survey of an elective Chinese medicine curriculum among junior Western medical students in Taiwan",
+      "title_zh": "中医选修课前后，医学生的知识和态度如何变化",
+      "summary_zh": "89 名一、二年级学生完成课前课后两份问卷，知识平均分从 3.82 升到 4.05，积极态度比例的差异没有达到统计显著。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/s12906-024-04704-x",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39844187/",
+        "Europe PMC": "https://europepmc.org/article/MED/39844187",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11753140/"
+      },
+      "doi": "10.1186/s12906-024-04704-x",
+      "pmid": "39844187",
+      "paper_title": "A pre- and post-course survey of an elective Chinese medicine curriculum among junior Western medical students in Taiwan",
+      "authors": [
+        "Sunny Jui-Shan Lin",
+        "Shung-Tai Ho",
+        "Yi-Chang Su",
+        "Chien-Sung Tsai",
+        "Shu-Meng Cheng",
+        "Cheng-Yi Cheng",
+        "Tso-Chou Lin",
+        "Chien-Jung Lin"
+      ],
+      "first_author": "Sunny Jui-Shan Lin",
+      "year": 2025,
+      "venue": "BMC Complement Med Ther",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "25",
+      "issue": "1",
+      "article_number": "16",
+      "date": "2025.01.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-32345028",
+        "paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba",
+        "paper-pmid-41100420"
+      ]
+    },
+    {
+      "id": "paper-pmid-41100420",
+      "type": "resource",
+      "name": "Perception of traditional Chinese medicine (TCM) among Chinese medical and non-medical students taking the all-English-taught TCM course",
+      "title_zh": "全英文中医课程中，医学和非医学学生关注什么",
+      "summary_zh": "国内四所大学以问卷比较两类学生。两组都希望课程融入中国文化，也看重现代研究对理解中医的帮助。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.25259/nmji_21_2023",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41100420/",
+        "Europe PMC": "https://europepmc.org/article/MED/41100420"
+      },
+      "doi": "10.25259/nmji_21_2023",
+      "pmid": "41100420",
+      "paper_title": "Perception of traditional Chinese medicine (TCM) among Chinese medical and non-medical students taking the all-English-taught TCM course",
+      "authors": [
+        "Yan Wu",
+        "Yuhang Zhu",
+        "Yanfei Zhao",
+        "Ying Wang",
+        "Jie Zhao",
+        "Ling Yang",
+        "Minchen Dai",
+        "Fangfang Wang",
+        "Xiangrong Xu",
+        "Fan Qu"
+      ],
+      "first_author": "Yan Wu",
+      "year": 2025,
+      "venue": "Natl Med J India",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "38",
+      "issue": "4",
+      "pages": "221-225",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-36386571",
+        "paper-pmid-32632357",
+        "paper-pmid-39844187"
+      ]
+    },
+    {
+      "id": "paper-pmid-40165877",
+      "type": "resource",
+      "name": "Experience and Prior-Education in Medical Volunteering among Korean Medicine Students: a survey study",
+      "title_zh": "韩医学生在参加医疗志愿活动前接受了哪些训练",
+      "summary_zh": "韩国一所大学调查了三个学生社团。受访者都接受过准备培训，只有 11.5% 接受了校级正规培训，67.3% 希望改进常规课程。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3831/kpi.2025.28.1.24",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40165877/",
+        "Europe PMC": "https://europepmc.org/article/MED/40165877",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11933914/"
+      },
+      "doi": "10.3831/kpi.2025.28.1.24",
+      "pmid": "40165877",
+      "paper_title": "Experience and Prior-Education in Medical Volunteering among Korean Medicine Students: a survey study",
+      "authors": [
+        "Ju Yeob Kim",
+        "So Yeong Park",
+        "Min Jeong Shin",
+        "Seon-Kyoung Kim",
+        "Chan-Young Kwon"
+      ],
+      "first_author": "Ju Yeob Kim",
+      "year": 2025,
+      "venue": "J Pharmacopuncture",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "28",
+      "issue": "1",
+      "pages": "24-34",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35509879",
+        "paper-pmid-40648644"
+      ]
+    },
+    {
+      "id": "paper-pmid-37082691",
+      "type": "resource",
+      "name": "Investigating the factors affecting the competence of a traditional Chinese medicine practitioner using structural equation model",
+      "title_zh": "中医师的胜任力怎样拆成可调查的项目",
+      "summary_zh": "研究从问卷中提取 21 项，归为职业价值、基础医学知识、沟通、临床技能和信息管理五类，进一步分析各类与胜任力的关系。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.21037/atm-23-888",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37082691/",
+        "Europe PMC": "https://europepmc.org/article/MED/37082691",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10113108/"
+      },
+      "doi": "10.21037/atm-23-888",
+      "pmid": "37082691",
+      "paper_title": "Investigating the factors affecting the competence of a traditional Chinese medicine practitioner using structural equation model",
+      "authors": [
+        "Qing Tao",
+        "Lan Mu",
+        "Jinyi Wu",
+        "Xiaohe Wang"
+      ],
+      "first_author": "Qing Tao",
+      "year": 2023,
+      "venue": "Ann Transl Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "11",
+      "issue": "6",
+      "article_number": "256",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-21253603",
+        "paper-pmid-18234119",
+        "paper-pmid-42186740"
+      ]
+    },
+    {
+      "id": "paper-pmid-18234119",
+      "type": "resource",
+      "name": "Desired Chinese medicine practitioner capabilities and professional development needs: a survey of registered practitioners in Victoria, Australia",
+      "title_zh": "澳大利亚注册中医师认为哪些能力最重要",
+      "summary_zh": "维多利亚州调查收回 228 份问卷，回复率为 32.5%。受访者最看重针灸操作和调配草药处方等实务能力。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1186/1472-6963-8-27",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18234119/",
+        "Europe PMC": "https://europepmc.org/article/MED/18234119",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2267189/"
+      },
+      "doi": "10.1186/1472-6963-8-27",
+      "pmid": "18234119",
+      "paper_title": "Desired Chinese medicine practitioner capabilities and professional development needs: a survey of registered practitioners in Victoria, Australia",
+      "authors": [
+        "Charlie C Xue",
+        "Wenyu Zhou",
+        "Anthony L Zhang",
+        "Kenneth Greenwood",
+        "Cliff Da Costa",
+        "Alex Radloff",
+        "Vivian Lin",
+        "David F Story"
+      ],
+      "first_author": "Charlie C Xue",
+      "year": 2008,
+      "venue": "BMC Health Serv Res",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "8",
+      "article_number": "27",
+      "date": "2008.01.31",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-37082691"
+      ]
+    },
+    {
+      "id": "paper-pmid-32345028",
+      "type": "resource",
+      "name": "Developing, Integrating, and Implementing Evidence-Informed Practice Curricula Throughout a Chinese Medicine Degree Program",
+      "title_zh": "纽约一所中医院校怎样把循证实践放进课程",
+      "summary_zh": "项目先培训教师和临床带教人员，再由课程委员会把循证实践纳入教学。91% 的教师和 97% 的临床带教人员参加了正式培训。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acm.2019.0456",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32345028/",
+        "Europe PMC": "https://europepmc.org/article/MED/32345028",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7310291/"
+      },
+      "doi": "10.1089/acm.2019.0456",
+      "pmid": "32345028",
+      "paper_title": "Developing, Integrating, and Implementing Evidence-Informed Practice Curricula Throughout a Chinese Medicine Degree Program",
+      "authors": [
+        "Belinda J Anderson",
+        "Benjamin E Kligler",
+        "Paul R Marantz",
+        "Stacy Gomes",
+        "William J Casalaina",
+        "Marianne Fuenmayor",
+        "Jason Ginsberg",
+        "Kathleen A Greenough",
+        "Olga Reznikova",
+        "Robert L Saronson",
+        "Helen Zhang",
+        "Roni Evans"
+      ],
+      "first_author": "Belinda J Anderson",
+      "year": 2020,
+      "venue": "J Altern Complement Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "26",
+      "issue": "6",
+      "pages": "463-472",
+      "date": "2020.04.27",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-27473310",
+        "paper-pmid-39844187"
+      ]
+    },
+    {
+      "id": "paper-pmid-27473310",
+      "type": "resource",
+      "name": "Survey of Chinese Medicine Students to Determine Research and Evidence-Based Medicine Perspectives at Pacific College of Oriental Medicine",
+      "title_zh": "中医硕士生对毕业后参与研究有多大兴趣",
+      "summary_zh": "研究向 420 名学生发出问卷，收回 176 份。各年级普遍认可研究价值，较高年级对毕业后参与科研和攻读博士的兴趣较低。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.explore.2016.06.002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/27473310/",
+        "Europe PMC": "https://europepmc.org/article/MED/27473310",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5021631/"
+      },
+      "doi": "10.1016/j.explore.2016.06.002",
+      "pmid": "27473310",
+      "paper_title": "Survey of Chinese Medicine Students to Determine Research and Evidence-Based Medicine Perspectives at Pacific College of Oriental Medicine",
+      "authors": [
+        "Belinda J Anderson",
+        "Benjamin Kligler",
+        "Hillel W Cohen",
+        "Paul R Marantz"
+      ],
+      "first_author": "Belinda J Anderson",
+      "year": 2016,
+      "venue": "Explore (NY)",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "12",
+      "issue": "5",
+      "pages": "366-374",
+      "date": "2016.06.22",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-32345028"
+      ]
+    },
+    {
+      "id": "paper-pmid-19538100",
+      "type": "resource",
+      "name": "Effects of questionnaire-based diagnosis and training on inter-rater reliability among practitioners of traditional Chinese medicine",
+      "title_zh": "用同一份问卷和校准训练，医师辨证能否更一致",
+      "summary_zh": "10 名中医从业者围绕颞下颌关节问题进行诊断训练。研究报告的评分者间相关系数从 0.112 升到 0.618，不同诊断的变化不一。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acm.2008.0488",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19538100/",
+        "Europe PMC": "https://europepmc.org/article/MED/19538100",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3188999/"
+      },
+      "doi": "10.1089/acm.2008.0488",
+      "pmid": "19538100",
+      "paper_title": "Effects of questionnaire-based diagnosis and training on inter-rater reliability among practitioners of traditional Chinese medicine",
+      "authors": [
+        "Scott Mist",
+        "Cheryl Ritenbaugh",
+        "Mikel Aickin"
+      ],
+      "first_author": "Scott Mist",
+      "year": 2009,
+      "venue": "J Altern Complement Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "15",
+      "issue": "7",
+      "pages": "703-709",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-18576921",
+        "large-language-models",
+        "ds-tcm-diagcommit",
+        "paper-pmid-29085435",
+        "paper-pmid-35337317"
+      ]
+    },
+    {
+      "id": "paper-pmid-19292655",
+      "type": "resource",
+      "name": "The development of a prospective data collection process in a traditional Chinese medicine teaching clinic",
+      "title_zh": "中医教学门诊如何设计前瞻性资料采集",
+      "summary_zh": "研究记录了门诊如何减轻填表负担、调整随访、培训人员，并为数据维护配置人力。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acm.2008.0224",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19292655/",
+        "Europe PMC": "https://europepmc.org/article/MED/19292655",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3189004/"
+      },
+      "doi": "10.1089/acm.2008.0224",
+      "pmid": "19292655",
+      "paper_title": "The development of a prospective data collection process in a traditional Chinese medicine teaching clinic",
+      "authors": [
+        "Michele Maiers",
+        "Eileen McKenzie",
+        "Roni Evans",
+        "Mark McKenzie"
+      ],
+      "first_author": "Michele Maiers",
+      "year": 2009,
+      "venue": "J Altern Complement Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "15",
+      "issue": "3",
+      "pages": "305-320",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35509879"
+      ]
+    },
+    {
+      "id": "paper-pmid-22989942",
+      "type": "resource",
+      "name": "Teaching acupuncture: the Brazilian Medical Residency Programme",
+      "title_zh": "巴西针灸住院医师培训是怎样安排的",
+      "summary_zh": "2012 年的文章介绍巴西针灸专科培训沿革和两年共 5,760 小时的课程安排，并说明培训与专科考试的关系。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1136/acupmed-2012-010184",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/22989942/",
+        "Europe PMC": "https://europepmc.org/article/MED/22989942"
+      },
+      "doi": "10.1136/acupmed-2012-010184",
+      "pmid": "22989942",
+      "paper_title": "Teaching acupuncture: the Brazilian Medical Residency Programme",
+      "authors": [
+        "Jéssica Maria Costi",
+        "João Bosco Guerreiro da Silva",
+        "Li Shih Min",
+        "Ari Ojeda Ocampo Moré",
+        "André Luis Hokama"
+      ],
+      "first_author": "Jéssica Maria Costi",
+      "year": 2012,
+      "venue": "Acupunct Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "30",
+      "issue": "4",
+      "pages": "350-353",
+      "date": "2012.09.18",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35509879"
+      ]
+    },
+    {
+      "id": "paper-pmid-35509879",
+      "type": "resource",
+      "name": "Integration of Doctor of Acupuncture and Oriental Medicine (DAOM) Students in a Trauma Center's Acute Pain Service: In-Person and Remote Training and Patient Care",
+      "title_zh": "针灸博士生如何参与创伤中心的临床教学",
+      "summary_zh": "这份教学合作报告说明如何把针灸与东方医学博士生带入医院的疼痛管理场景，并回顾 323 名连续收治且接受针灸的患者记录。",
+      "tags": [
+        "education",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1089/acu.2021.0041",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35509879/",
+        "Europe PMC": "https://europepmc.org/article/MED/35509879",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057894/"
+      },
+      "doi": "10.1089/acu.2021.0041",
+      "pmid": "35509879",
+      "paper_title": "Integration of Doctor of Acupuncture and Oriental Medicine (DAOM) Students in a Trauma Center's Acute Pain Service: In-Person and Remote Training and Patient Care",
+      "authors": [
+        "Kathleen Lumiere",
+        "Raymond Zhang",
+        "Ivan Lesnik",
+        "Sara Bayer",
+        "Carol Metcalf",
+        "Debra B Gordon"
+      ],
+      "first_author": "Kathleen Lumiere",
+      "year": 2022,
+      "venue": "Med Acupunct",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "34",
+      "issue": "2",
+      "pages": "88-95",
+      "date": "2022.04.19",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Article reuse licence not verified. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-40165877",
+        "paper-pmid-19292655",
+        "paper-pmid-22989942"
+      ]
+    },
+    {
+      "id": "paper-pmid-29085435",
+      "type": "resource",
+      "name": "The Optimal Cut-Off Value of Blood Stasis Syndrome Score in BSS Diagnosis in Korea",
+      "title_zh": "韩国瘀血证量表如何分年验证",
+      "summary_zh": "研究涉及 887 人，用 2013 年资料建模，再用 2014 年资料复核。验证集报告的灵敏度为 84.6%，特异度为 83.1%。",
+      "tags": [
+        "clinical",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2017/8049481",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29085435/",
+        "Europe PMC": "https://europepmc.org/article/MED/29085435",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5612313/"
+      },
+      "doi": "10.1155/2017/8049481",
+      "pmid": "29085435",
+      "paper_title": "The Optimal Cut-Off Value of Blood Stasis Syndrome Score in BSS Diagnosis in Korea",
+      "authors": [
+        "Byoung-Kab Kang",
+        "Tae-Yong Park",
+        "Jeeyoun Jung",
+        "Mimi Ko",
+        "Myeong Soo Lee",
+        "Ju Ah Lee"
+      ],
+      "first_author": "Byoung-Kab Kang",
+      "year": 2017,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2017",
+      "article_number": "8049481",
+      "date": "2017.09.11",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-km-exam",
+        "paper-pmid-19538100",
+        "paper-pmid-38727475"
+      ]
+    },
+    {
+      "id": "paper-pmid-37759722",
+      "type": "resource",
+      "name": "In Silico Analysis of Pyeongwi-San Involved in Inflammatory Bowel Disease Treatment Using Network Pharmacology, Molecular Docking, and Molecular Dynamics",
+      "title_zh": "平胃散研究如何从成分库找到候选靶点",
+      "summary_zh": "研究从 TM-MC 筛选候选成分，再结合 ChEMBL 和疾病数据库构建网络，列出 26 个与炎症性肠病相关的核心候选靶点。",
+      "tags": [
+        "herbal",
+        "formula"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3390/biom13091322",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37759722/",
+        "Europe PMC": "https://europepmc.org/article/MED/37759722",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10526905/"
+      },
+      "doi": "10.3390/biom13091322",
+      "pmid": "37759722",
+      "paper_title": "In Silico Analysis of Pyeongwi-San Involved in Inflammatory Bowel Disease Treatment Using Network Pharmacology, Molecular Docking, and Molecular Dynamics",
+      "authors": [
+        "Chang-Hwan Bae",
+        "Hee-Young Kim",
+        "Ji Eun Seo",
+        "Hanul Lee",
+        "Seungtae Kim"
+      ],
+      "first_author": "Chang-Hwan Bae",
+      "year": 2023,
+      "venue": "Biomolecules",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "13",
+      "issue": "9",
+      "article_number": "1322",
+      "date": "2023.08.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-35132326",
+        "paper-pmid-21253603",
+        "paper-pmid-31376514",
+        "ds-tm-mc"
+      ]
+    },
+    {
+      "id": "paper-pmid-31376514",
+      "type": "resource",
+      "name": "A systems pharmacology approach to investigate the mechanism of Oryeong-san formula for the treatment of hypertension",
+      "title_zh": "五苓散系统药理研究如何界定输入成分",
+      "summary_zh": "作者以 TM-MC 为起点，按类药性和口服生物利用度得到 232 个候选成分，再分析与高血压相关的成分、靶点和疾病关系。",
+      "tags": [
+        "herbal",
+        "formula"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jep.2019.112129",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/31376514/",
+        "Europe PMC": "https://europepmc.org/article/MED/31376514"
+      },
+      "doi": "10.1016/j.jep.2019.112129",
+      "pmid": "31376514",
+      "paper_title": "A systems pharmacology approach to investigate the mechanism of Oryeong-san formula for the treatment of hypertension",
+      "authors": [
+        "Sang-Kyun Kim",
+        "Seungho Lee",
+        "Myung-Ku Lee",
+        "Sanghun Lee"
+      ],
+      "first_author": "Sang-Kyun Kim",
+      "year": 2019,
+      "venue": "J Ethnopharmacol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "244",
+      "article_number": "112129",
+      "date": "2019.07.31",
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "paper-pmid-24064232",
+        "paper-pmid-37759722",
+        "ds-tm-mc"
+      ]
+    },
+    {
+      "id": "paper-pmid-39539667",
+      "type": "resource",
+      "name": "Effectiveness of Korean medicine treatments in improving cognitive function and prefrontal cortex activity in older individuals with mild cognitive impairment: retrospective observational study",
+      "title_zh": "韩国轻度认知障碍项目如何记录随访变化",
+      "summary_zh": "这项回顾性研究报告 17 名完成者六个月内的认知测评和前额叶活动变化，项目同时包含韩药和针灸。",
+      "tags": [
+        "clinical",
+        "literature"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3389/fneur.2024.1440111",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/39539667/",
+        "Europe PMC": "https://europepmc.org/article/MED/39539667",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557411/"
+      },
+      "doi": "10.3389/fneur.2024.1440111",
+      "pmid": "39539667",
+      "paper_title": "Effectiveness of Korean medicine treatments in improving cognitive function and prefrontal cortex activity in older individuals with mild cognitive impairment: retrospective observational study",
+      "authors": [
+        "Yujin Choi",
+        "Kyungseok Lee",
+        "Changsop Yang",
+        "Chan-Young Kwon",
+        "Jongchul Keum",
+        "Jung-Hee Jang"
+      ],
+      "first_author": "Yujin Choi",
+      "year": 2024,
+      "venue": "Front Neurol",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "15",
+      "article_number": "1440111",
+      "date": "2024.10.30",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "ds-tcm-robustsdt"
+      ]
+    },
+    {
+      "id": "paper-pmid-26587390",
+      "type": "survey",
+      "name": "膝骨关节炎中医研究如何区分疼痛和功能结局",
+      "title_zh": "膝骨关节炎中医研究如何区分疼痛和功能结局",
+      "summary_zh": "作者系统检索至 2013 年 8 月，纳入 18 项随机对照试验，分别检查疼痛、身体功能及研究偏倚。",
+      "tags": [
+        "acupuncture",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.jtcme.2015.06.002",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26587390/",
+        "Europe PMC": "https://europepmc.org/article/MED/26587390",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624358/"
+      },
+      "doi": "10.1016/j.jtcme.2015.06.002",
+      "pmid": "26587390",
+      "paper_title": "Traditional Chinese medicine in patients with osteoarthritis of the knee",
+      "authors": [
+        "Pu-Wei Hou",
+        "Pin-Kuei Fu",
+        "Hsin-Cheng Hsu",
+        "Ching-Liang Hsieh"
+      ],
+      "first_author": "Pu-Wei Hou",
+      "year": 2015,
+      "venue": "J Tradit Complement Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "5",
+      "issue": "4",
+      "pages": "182-196",
+      "date": "2015.07.02",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-cmu-pu-wei-hou",
+        "paper-pmid-26823672"
+      ]
+    },
+    {
+      "id": "paper-pmid-26823672",
+      "type": "survey",
+      "name": "耳穴疗法的历史、研究假说与证据范围",
+      "title_zh": "耳穴疗法的历史、研究假说与证据范围",
+      "summary_zh": "这篇综述分开介绍耳针、按压、电刺激等不同做法，回顾相关机制假说和临床研究范围。",
+      "tags": [
+        "acupuncture",
+        "literature",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1155/2015/495684",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26823672/",
+        "Europe PMC": "https://europepmc.org/article/MED/26823672",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4707384/"
+      },
+      "doi": "10.1155/2015/495684",
+      "pmid": "26823672",
+      "paper_title": "The History, Mechanism, and Clinical Application of Auricular Therapy in Traditional Chinese Medicine",
+      "authors": [
+        "Pu-Wei Hou",
+        "Hsin-Cheng Hsu",
+        "Yi-Wen Lin",
+        "Nou-Ying Tang",
+        "Chin-Yi Cheng",
+        "Ching-Liang Hsieh"
+      ],
+      "first_author": "Pu-Wei Hou",
+      "year": 2015,
+      "venue": "Evid Based Complement Alternat Med",
+      "year_basis": "期刊题录年。首发时间另查出版方。",
+      "verified_at": "2026-12-28",
+      "volume": "2015",
+      "article_number": "495684",
+      "date": "2015.12.28",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Europe PMC lists CC BY for the article. Check data and software terms separately.",
+      "status": "published",
+      "related_ids": [
+        "person-cmu-pu-wei-hou",
+        "paper-pmid-26587390"
+      ]
+    },
+    {
+      "id": "pat-cn107154188a",
+      "type": "patent",
+      "name": "一种支持方剂学翻转课堂的移动学习平台",
+      "original_title": "一种支持方剂学翻转课堂的移动学习平台",
+      "venue": "CN107154188A",
+      "year": 2017,
+      "date": "2017.09.12",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "inventors": [
+        "陈子珺",
+        "文小平",
+        "都广李",
+        "周博文",
+        "于倢森"
+      ],
+      "application_number": "CN201710597037.0A",
+      "priority_date": "2017-07-20",
+      "filing_date": "2017-07-20",
+      "publication_date": "2017-09-12",
+      "patent_family_id": "59797216",
+      "summary_zh": "把课前多媒体学习、同学讨论和师生交流放到移动平台，便于分开观察自学和课堂互动。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "education"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN107154188A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-shutcm-longhua-training"
+      ]
+    },
+    {
+      "id": "pat-cn113140310b",
+      "type": "patent",
+      "name": "一种中医药智能诊疗系统及创建方法",
+      "original_title": "一种中医药智能诊疗系统及创建方法",
+      "venue": "CN113140310B",
+      "year": 2024,
+      "date": "2024.02.27",
+      "orgs": [
+        "个人申请"
+      ],
+      "inventors": [
+        "王耘",
+        "舒琛洁",
+        "纪徐维晟"
+      ],
+      "application_number": "CN202110489849.XA",
+      "priority_date": "2021-05-06",
+      "filing_date": "2021-05-06",
+      "publication_date": "2024-02-27",
+      "patent_family_id": "76817665",
+      "summary_zh": "系统将症状、证候要素、治法和药性组合分步关联，便于查看每一步输入和输出。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "decision-support"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN113140310B/zh",
+        "CN113140310A": "https://patents.google.com/patent/CN113140310A/zh"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "CN113140310A",
+          "date": "2021-07-20",
+          "application_number": "CN202110489849.XA",
+          "source": "https://patents.google.com/patent/CN113140310A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcm-clinical-reason",
+        "pat-jp6857333b2"
+      ]
+    },
+    {
+      "id": "pat-jp7588425b2",
+      "type": "patent",
+      "name": "动态三维人体经络系统",
+      "original_title": "動的三次元人体経絡システム",
+      "venue": "JP7588425B2",
+      "year": 2024,
+      "date": "2024.11.22",
+      "orgs": [
+        "中国医药大学（台湾）"
+      ],
+      "inventors": [
+        "昭庚 林",
+        "尚徳 高",
+        "育臣 李",
+        "明正 黄"
+      ],
+      "application_number": "JP2022132789A",
+      "priority_date": "2021-08-24",
+      "filing_date": "2022-08-23",
+      "publication_date": "2024-11-22",
+      "patent_family_id": "85287945",
+      "summary_zh": "把人体三维解剖图像、穴位资料和经络循行视频放在一个可交互的显示系统里。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "education"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/JP7588425B2/ja",
+        "JP2023031308A": "https://patents.google.com/patent/JP2023031308A/ja"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "JP2023031308A",
+          "date": "2023-03-08",
+          "application_number": "JP2022132789A",
+          "source": "https://patents.google.com/patent/JP2023031308A/ja"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-32869599",
+        "pat-jp6153190b2",
+        "pat-cn118429157a"
+      ]
+    },
+    {
+      "id": "pat-jp6857333b2",
+      "type": "patent",
+      "name": "把口味偏好纳入汉方药选择提示",
+      "original_title": "漢方薬選択支援装置、漢方薬選択支援方法、及びプログラム",
+      "venue": "JP6857333B2",
+      "year": 2021,
+      "date": "2021.04.14",
+      "orgs": [
+        "株式会社タキザワ漢方廠"
+      ],
+      "inventors": [
+        "努 瀧沢"
+      ],
+      "application_number": "JP2019008570A",
+      "priority_date": "2019-01-22",
+      "filing_date": "2019-01-22",
+      "publication_date": "2021-04-14",
+      "patent_family_id": "71890808",
+      "summary_zh": "先根据症状或体质筛选，再把对味道和气味的偏好用于说明候选药是否容易服用。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "decision-support"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/JP6857333B2/ja",
+        "JP2020119144A": "https://patents.google.com/patent/JP2020119144A/ja"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "JP2020119144A",
+          "date": "2020-08-06",
+          "application_number": "JP2019008570A",
+          "source": "https://patents.google.com/patent/JP2020119144A/ja"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "pat-cn113140310b"
+      ]
+    },
+    {
+      "id": "pat-kr20250039353a",
+      "type": "patent",
+      "name": "基于虚拟环境的韩医临床模拟系统",
+      "original_title": "System of Korean medicine clinical simulation based on metaverse platform",
+      "venue": "KR20250039353A",
+      "year": 2025,
+      "date": "2025.03.20",
+      "orgs": [
+        "庆熙大学产学合作团",
+        "(주)에이알씨엔에스"
+      ],
+      "inventors": [
+        "이의주",
+        "김병수"
+      ],
+      "application_number": "KR1020250032832A",
+      "priority_date": "2022-10-17",
+      "filing_date": "2025-03-13",
+      "publication_date": "2025-03-20",
+      "patent_family_id": "90884320",
+      "summary_zh": "针对不同韩医诊疗和考核场景生成模拟训练信息，适合与标准化病人和对话式模拟训练比较。",
+      "tags": [
+        "patent",
+        "east-asian-tm",
+        "education"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR20250039353A/en",
+        "KR20240053366A": "https://patents.google.com/patent/KR20240053366A/ko"
+      },
+      "license_note": "Bibliographic metadata only. Check claims and legal status with the issuing office.",
+      "family_checked_at": "2026-12-28",
+      "family_members": [
+        {
+          "publication": "KR20240053366A",
+          "date": "2024-04-24",
+          "application_number": "KR1020220133366A",
+          "source": "https://patents.google.com/patent/KR20240053366A/ko"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-41286823",
+        "expert-shutcm-longhua-training",
+        "pat-kr20190001382a"
+      ]
+    },
+    {
+      "id": "person-cmu-pu-wei-hou",
+      "name": "侯甫苇",
+      "type": "person",
+      "section": "高校",
+      "venue": "中国医药大学（台湾）",
+      "orgs": [
+        "中国医药大学（台湾）"
+      ],
+      "links": {
+        "机构主页": "https://webap.cmu.edu.tw/TchEportfolio/index_1/gsuresearch",
+        "考核报道": "https://www.cmu.edu.tw/news_detail.php?id=5165",
+        "ORCID": "https://orcid.org/0000-0002-4496-5870"
+      },
+      "year": 2026,
+      "year_basis": "公开任职资料核对年",
+      "summary_zh": "侯甫葦在台中中国医药大学任教。校方记录了他在附设医院中医伤科的临床工作，也列出物理治疗与中医两方面的教育经历。",
+      "license_note": "Public academic profile. Check current appointments and admissions separately.",
+      "tags": [
+        "researcher",
+        "education"
+      ],
+      "orcid": "0000-0002-4496-5870",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-26587390",
+        "paper-pmid-26823672",
+        "expert-cmu-osce-2022"
+      ]
+    },
+    {
+      "id": "person-cmu-hung-rong-yen",
+      "name": "颜宏融",
+      "type": "person",
+      "section": "高校",
+      "venue": "中国医药大学（台湾）",
+      "orgs": [
+        "中国医药大学（台湾）"
+      ],
+      "links": {
+        "机构主页": "https://webap.cmu.edu.tw/TchEportfolio/index_1/hungrongyen",
+        "考核报道": "https://www.cmu.edu.tw/news_detail.php?id=5165",
+        "ORCID": "https://orcid.org/0000-0002-0131-1658",
+        "学院": "https://cchimed.cmu.edu.tw/teacher-dept/5"
+      },
+      "year": 2026,
+      "year_basis": "公开任职资料核对年",
+      "summary_zh": "顏宏融的校方履历列出中医儿科和中西医结合工作。研究可从免疫学、转化医学以及使用台湾医保资料的服务利用分析三个方向查找。",
+      "license_note": "Public academic profile. Check current appointments and admissions separately.",
+      "tags": [
+        "researcher",
+        "education"
+      ],
+      "orcid": "0000-0002-0131-1658",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-30037150",
+        "expert-cmu-osce-2022"
+      ]
+    },
+    {
+      "id": "expert-shutcm-longhua-training",
+      "name": "龙华医院怎样把智能问诊和三维操作放进一门课",
+      "type": "expert",
+      "section": "传承与人才",
+      "year": 2025,
+      "date": "2025.09.26",
+      "venue": "上海中医药大学",
+      "orgs": [
+        "上海中医药大学"
+      ],
+      "links": {
+        "校方报道": "https://xxgk.shutcm.edu.cn/_t89/2025/0926/c1341a169212/page.htm"
+      },
+      "summary_zh": "龙华智学一期以《中医外科学》为示范，把模拟病人问诊、临床思维练习和三维操作连起来，教师可以查看学习反馈。",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Institutional report. Check permission separately for teaching materials, cases and scoring forms.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "paper-pmid-37728989",
+        "paper-pmid-41286823",
+        "pat-cn120299726",
+        "pat-cn107154188a",
+        "pat-kr20250039353a"
+      ]
+    },
+    {
+      "id": "expert-ahtcm-osce-2023",
+      "name": "安徽中医药大学的六站毕业考核",
+      "type": "expert",
+      "section": "传承与人才",
+      "year": 2023,
+      "date": "2023.06.01",
+      "venue": "安徽中医药大学",
+      "orgs": [
+        "安徽中医药大学"
+      ],
+      "links": {
+        "校方报道": "https://jwc.ahtcm.edu.cn/info/1161/5641.htm"
+      },
+      "summary_zh": "1,222 名毕业生参加了六站考核。三站有标准化病人，另三站没有，内容涉及辨证、技能操作和中药辨识。",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Institutional report. Check permission separately for teaching materials, cases and scoring forms.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-cmu-osce-2022",
+        "expert-sdutcm-osce-2026",
+        "paper-pmid-35145853",
+        "paper-pmid-35885609"
+      ]
+    },
+    {
+      "id": "expert-sdutcm-osce-2026",
+      "name": "山东中医住院医师结业前的模拟考核",
+      "type": "expert",
+      "section": "传承与人才",
+      "year": 2026,
+      "date": "2026.03.27",
+      "venue": "山东中医药大学",
+      "orgs": [
+        "山东中医药大学"
+      ],
+      "links": {
+        "校方报道": "https://syzx.sdutcm.edu.cn/info/1112/3738.htm"
+      },
+      "summary_zh": "177 名规培学员参加模拟考核，分别练习辨证论治、查体、辅助检查判读、中药辨识及中西医基本操作。",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Institutional report. Check permission separately for teaching materials, cases and scoring forms.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "expert-ahtcm-osce-2023",
+        "paper-pmid-26256132"
+      ]
+    },
+    {
+      "id": "expert-cmu-osce-2022",
+      "name": "台中中医住院医师如何考沟通与临床操作",
+      "type": "expert",
+      "section": "传承与人才",
+      "year": 2022,
+      "date": "2022.07.12",
+      "venue": "中国医药大学（台湾）",
+      "orgs": [
+        "中国医药大学（台湾）"
+      ],
+      "links": {
+        "校方报道": "https://www.cmu.edu.tw/news_detail.php?id=5165"
+      },
+      "summary_zh": "2022 年 7 月 10 日，14 名中医住院医师参加临床技能测验。标准化病人配合考官观察问诊、病情解释、沟通、针灸和伤科操作。",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "access": "public-reading",
+      "access_checked_at": "2026-12-28",
+      "license_note": "Institutional report. Check permission separately for teaching materials, cases and scoring forms.",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "person-cmu-pu-wei-hou",
+        "person-cmu-hung-rong-yen",
+        "expert-ahtcm-osce-2023",
+        "paper-pmid-42186740",
+        "paper-pmid-39093797"
+      ]
+    },
+    {
+      "id": "ds-ctcmb-criteria",
+      "name": "CTCMB task files and evaluation criteria",
+      "title_zh": "CTCMB 中医知识、语言与辨证评测资料",
+      "year": 2025,
+      "year_basis": "固定提交年份",
+      "source_title": "TrustedGPT/CTCMB",
+      "venue": "GitHub",
+      "type": "dataset",
+      "summary_zh": "项目按中医知识问答、语言生成、语言理解、诊断和推理五类能力组织比较。固定版本列有 14 个 JSONL 数据文件及对应说明。",
+      "links": {
+        "固定版本": "https://github.com/TrustedGPT/CTCMB/tree/a191fd0c8496a8785b16514837b510e004931bce",
+        "ReadMe_cn.md": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/ReadMe_cn.md",
+        "12.SPD.md": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/dataset_info/12.SPD.md",
+        "8.TCMeEE.md": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/dataset_info/8.TCMeEE.md",
+        "LICENSE.txt": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/LICENSE.txt"
+      },
+      "repository_revision": "a191fd0c8496a8785b16514837b510e004931bce",
+      "source_revision": "a191fd0c8496a8785b16514837b510e004931bce",
+      "revision_url": "https://github.com/TrustedGPT/CTCMB/tree/a191fd0c8496a8785b16514837b510e004931bce",
+      "version": "a191fd0c8496",
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The repository lists Apache-2.0. Check exams, clinical material and model rights separately.",
+      "section": "评测基准",
+      "source_file_count": 14,
+      "source_version": "a191fd0c8496",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "tool-ctcmb-eval",
+        "tool-zhongjing-tcm-synthesis",
+        "ds-linglan",
+        "ds-mtcmb",
+        "ds-cmexam"
+      ]
+    },
+    {
+      "id": "tool-ctcmb-eval",
+      "name": "CTCMB answer generation and scoring tools",
+      "title_zh": "CTCMB 的作答和评分程序",
+      "year": 2025,
+      "year_basis": "固定提交年份",
+      "source_title": "TrustedGPT/CTCMB",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "同一仓库分开提供模型调用、答案整理和各类任务的评分代码。可从主程序追到各任务独立的处理文件。",
+      "links": {
+        "固定版本": "https://github.com/TrustedGPT/CTCMB/tree/a191fd0c8496a8785b16514837b510e004931bce",
+        "main.py": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/main.py",
+        "main_answer.py": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/make_answer/main_answer.py",
+        "TCM_Clin_score.py": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/make_answer/works/TCM_Clin_score.py",
+        "LICENSE.txt": "https://github.com/TrustedGPT/CTCMB/blob/a191fd0c8496a8785b16514837b510e004931bce/LICENSE.txt"
+      },
+      "repository_revision": "a191fd0c8496a8785b16514837b510e004931bce",
+      "source_revision": "a191fd0c8496a8785b16514837b510e004931bce",
+      "revision_url": "https://github.com/TrustedGPT/CTCMB/tree/a191fd0c8496a8785b16514837b510e004931bce",
+      "version": "a191fd0c8496",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The repository lists Apache-2.0. Check exams, clinical material and model rights separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-ctcmb-criteria"
+      ]
+    },
+    {
+      "id": "tool-zhongjing-tcm-synthesis",
+      "name": "ZhongJing-TCM generation and evaluation pipeline",
+      "title_zh": "ZhongJing-TCM 出题与筛选程序",
+      "year": 2026,
+      "year_basis": "固定提交年份",
+      "source_title": "pariskang/ZhongJing-TCM-Benchmark",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "先整理文本和主题，再生成问题、过滤题目和统计结果。说明称目标题库有 9 类、175 个主题、12,000 题，固定提交的成品目录只列占位文件。",
+      "links": {
+        "固定版本": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/tree/80a6758153874147ab5310103d6d56d09f1b3173",
+        "README.md": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/80a6758153874147ab5310103d6d56d09f1b3173/README.md",
+        "PIPELINE.md": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/80a6758153874147ab5310103d6d56d09f1b3173/docs/PIPELINE.md",
+        ".gitkeep": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/80a6758153874147ab5310103d6d56d09f1b3173/data/final/.gitkeep",
+        "m8_evaluate.py": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/80a6758153874147ab5310103d6d56d09f1b3173/src/m8_evaluate.py",
+        "test_m8_evaluate.py": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/blob/80a6758153874147ab5310103d6d56d09f1b3173/tests/test_m8_evaluate.py"
+      },
+      "repository_revision": "80a6758153874147ab5310103d6d56d09f1b3173",
+      "source_revision": "80a6758153874147ab5310103d6d56d09f1b3173",
+      "revision_url": "https://github.com/pariskang/ZhongJing-TCM-Benchmark/tree/80a6758153874147ab5310103d6d56d09f1b3173",
+      "version": "80a675815387",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "No repository-wide software licence confirmed. Ask the provider and check underlying materials separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-ctcmb-criteria",
+        "ds-tcm-diagcommit"
+      ]
+    },
+    {
+      "id": "tool-shennong-exam-archive",
+      "name": "Early ShenNong multiple-choice evaluation fork",
+      "title_zh": "神农中医选择题评测的早期代码副本",
+      "year": 2024,
+      "year_basis": "固定提交年份",
+      "source_title": "kermit3322/TCMEB",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "TCMBench 的分支保留早期神农评测说明。单题干有 1,600 题，198 组病例题对应 642 个子题，1,481 组配伍题对应 3,231 个子题。",
+      "links": {
+        "固定版本": "https://github.com/kermit3322/TCMEB/tree/6723615441547f8bccb9909406b2f8cfd6144111",
+        "README.md": "https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/README.md",
+        "A12_bench.py": "https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/evaluate/A12_bench.py",
+        "A3-B1_bench.py": "https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/evaluate/A3-B1_bench.py",
+        "correct_analyse.py": "https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/evaluate/correct_analyse.py"
+      },
+      "repository_revision": "6723615441547f8bccb9909406b2f8cfd6144111",
+      "source_revision": "6723615441547f8bccb9909406b2f8cfd6144111",
+      "revision_url": "https://github.com/kermit3322/TCMEB/tree/6723615441547f8bccb9909406b2f8cfd6144111",
+      "version": "672361544154",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "No repository-wide software licence confirmed. Ask the provider and check underlying materials separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcmbench",
+        "tool-tcmbench-workflow",
+        "ds-tcm-text-exams",
+        "ds-tw-moe-tcm-mcq"
+      ]
+    },
+    {
+      "id": "tool-cmed-eval",
+      "name": "CMed-Eval extraction and scoring code",
+      "title_zh": "CMed-Eval 的抽取与综合评分程序",
+      "year": 2026,
+      "year_basis": "固定提交年份",
+      "source_title": "zhaozhao436/CMed-Eval",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "程序提供实体识别、关系抽取和汇总评分入口。项目把中医药说明书抽取放在 CME1，列有 1,997 条样本。",
+      "links": {
+        "固定版本": "https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f",
+        "README.md": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/README.md",
+        "dataset_cfg.py": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/code/dataset_cfg.py",
+        "eval_entity_extraction.py": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/code/eval_entity_extraction.py",
+        "get_score.py": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/code/get_score.py",
+        "LICENSE": "https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/LICENSE"
+      },
+      "repository_revision": "89c6cc421484815749a7d0bf5a9f7c0f569eae2f",
+      "source_revision": "89c6cc421484815749a7d0bf5a9f7c0f569eae2f",
+      "revision_url": "https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f",
+      "version": "89c6cc421484",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The repository lists Apache-2.0. Check exams, clinical material and model rights separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "bench-cmed-eval-2026",
+        "tool-promptcblue-evaluation"
+      ]
+    },
+    {
+      "id": "tool-tcm-physician-analysis",
+      "name": "Analysis tools for a blinded physician and LLM comparison",
+      "title_zh": "中医师与大模型盲评分的分析程序",
+      "year": 2026,
+      "year_basis": "固定提交年份",
+      "source_title": "orangeshushu/TCM-Evaluation",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "项目给出模型调用模板、汇总图和分析代码。60 个入选病例由模型和医师分别作答，评审按九个维度打分。",
+      "links": {
+        "固定版本": "https://github.com/orangeshushu/TCM-Evaluation/tree/3838bd9e61039beedeaded56b476e88519e4e80d",
+        "README.md": "https://github.com/orangeshushu/TCM-Evaluation/blob/3838bd9e61039beedeaded56b476e88519e4e80d/model_api_calls/README.md",
+        "DATA_AVAILABILITY.md": "https://github.com/orangeshushu/TCM-Evaluation/blob/3838bd9e61039beedeaded56b476e88519e4e80d/DATA_AVAILABILITY.md",
+        "heat_map_all_results.py": "https://github.com/orangeshushu/TCM-Evaluation/blob/3838bd9e61039beedeaded56b476e88519e4e80d/Figure%20code/heat_map_all_results.py"
+      },
+      "repository_revision": "3838bd9e61039beedeaded56b476e88519e4e80d",
+      "source_revision": "3838bd9e61039beedeaded56b476e88519e4e80d",
+      "revision_url": "https://github.com/orangeshushu/TCM-Evaluation/tree/3838bd9e61039beedeaded56b476e88519e4e80d",
+      "version": "3838bd9e6103",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "No repository-wide software licence confirmed. Ask the provider and check underlying materials separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "large-language-models"
+      ]
+    },
+    {
+      "id": "tool-jueming-tcmeval",
+      "name": "TCMEval diagnostic scoring and option construction",
+      "title_zh": "决明评测系统的辨证评分和选项生成程序",
+      "year": 2026,
+      "year_basis": "固定提交年份",
+      "source_title": "zhuyan166/TCMEval",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "决明仓库分别列出辨证评分程序、候选项生成代码、考研试题样例和处方审核材料。",
+      "links": {
+        "固定版本": "https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
+        "readme_zh.md": "https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/readme_zh.md",
+        "evaluate.py": "https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-SDT/evaluate.py",
+        "generate_multiple_choice_options.py": "https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-SDT/generate_multiple_choice_options.py",
+        "readme.md": "https://github.com/zhuyan166/TCMEval/blob/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef/evaluation/TCMEval-CPE/readme.md"
+      },
+      "repository_revision": "40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
+      "source_revision": "40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
+      "revision_url": "https://github.com/zhuyan166/TCMEval/tree/40f94f4c4e80dc37ea6a9ab7e9008bfd3fb7dfef",
+      "version": "40f94f4c4e80",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "No repository-wide software licence confirmed. Ask the provider and check underlying materials separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-tcmeval-sdt",
+        "ds-tcmeval-pa",
+        "ds-tcmeval-cpe",
+        "ds-tcmeval-formula-example"
+      ]
+    },
+    {
+      "id": "tool-linglanmedbench",
+      "name": "LingLanMedBench task runners",
+      "title_zh": "灵兰多任务中医评测程序",
+      "year": 2026,
+      "year_basis": "固定提交年份",
+      "source_title": "TCMAI-BJTU/LingLan",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "灵兰为考试选择、实体提取和诊疗决策提供不同程序。完整集有 25,620 项，困难集从 13 个任务各取 400 项。",
+      "links": {
+        "固定版本": "https://github.com/TCMAI-BJTU/LingLan/tree/ab76a50018de65d2b9de44b3292105e80cf2a2e0",
+        "README_zh.md": "https://github.com/TCMAI-BJTU/LingLan/blob/ab76a50018de65d2b9de44b3292105e80cf2a2e0/README_zh.md",
+        "README.md": "https://github.com/TCMAI-BJTU/LingLan/blob/ab76a50018de65d2b9de44b3292105e80cf2a2e0/data/README.md",
+        "simple_evals.py": "https://github.com/TCMAI-BJTU/LingLan/blob/ab76a50018de65d2b9de44b3292105e80cf2a2e0/simple-evals/simple_evals.py",
+        "tcpe_eval.py": "https://github.com/TCMAI-BJTU/LingLan/blob/ab76a50018de65d2b9de44b3292105e80cf2a2e0/simple-evals/evals/tcm_evals/tcpe_eval.py",
+        "LICENSE": "https://github.com/TCMAI-BJTU/LingLan/blob/ab76a50018de65d2b9de44b3292105e80cf2a2e0/data/LICENSE"
+      },
+      "repository_revision": "ab76a50018de65d2b9de44b3292105e80cf2a2e0",
+      "source_revision": "ab76a50018de65d2b9de44b3292105e80cf2a2e0",
+      "revision_url": "https://github.com/TCMAI-BJTU/LingLan/tree/ab76a50018de65d2b9de44b3292105e80cf2a2e0",
+      "version": "ab76a50018de",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "The data are marked CC BY 4.0. Check code and dependency licences separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-linglan",
+        "linglan",
+        "hf-biancang",
+        "tool-best4sdt-workflow"
+      ]
+    },
+    {
+      "id": "tool-promptcblue-evaluation",
+      "name": "PromptCBLUE post-processing and scoring scripts",
+      "title_zh": "PromptCBLUE 的输出整理与计分工具",
+      "year": 2026,
+      "year_basis": "目录核验年份",
+      "source_title": "michael-wzhu/PromptCBLUE",
+      "venue": "GitHub",
+      "type": "resource",
+      "summary_zh": "脚本先把生成文本处理成各项任务需要的格式，再交给对应的评价程序。可查输出样式、解析失败和任务得分的区别。",
+      "links": {
+        "固定版本": "https://github.com/michael-wzhu/PromptCBLUE/tree/b0753a61a7c1f4e1ae171109f8a59037ff0a5543",
+        "README.md": "https://github.com/michael-wzhu/PromptCBLUE/blob/b0753a61a7c1f4e1ae171109f8a59037ff0a5543/README.md",
+        "evaluate.py": "https://github.com/michael-wzhu/PromptCBLUE/blob/b0753a61a7c1f4e1ae171109f8a59037ff0a5543/src/evaluation/evaluate.py",
+        "evaluators.py": "https://github.com/michael-wzhu/PromptCBLUE/blob/b0753a61a7c1f4e1ae171109f8a59037ff0a5543/src/evaluation/evaluators.py",
+        "post_generate_process.py": "https://github.com/michael-wzhu/PromptCBLUE/blob/b0753a61a7c1f4e1ae171109f8a59037ff0a5543/src/evaluation/post_generate_process.py"
+      },
+      "repository_revision": "b0753a61a7c1f4e1ae171109f8a59037ff0a5543",
+      "source_revision": "b0753a61a7c1f4e1ae171109f8a59037ff0a5543",
+      "revision_url": "https://github.com/michael-wzhu/PromptCBLUE/tree/b0753a61a7c1f4e1ae171109f8a59037ff0a5543",
+      "version": "b0753a61a7c1",
+      "tags": [
+        "tool",
+        "evaluation",
+        "research"
+      ],
+      "access": "public-files",
+      "access_checked_at": "2026-12-28",
+      "license_note": "No repository-wide software licence confirmed. Ask the provider and check underlying materials separately.",
+      "document_type": "Software",
+      "status": "published",
+      "verified_at": "2026-12-28",
+      "related_ids": [
+        "ds-promptcblue",
+        "tool-cmed-eval"
       ]
     }
   ]
