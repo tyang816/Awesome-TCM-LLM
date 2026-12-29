@@ -41,6 +41,8 @@ class TopicGuides(unittest.TestCase):
             self.assertIn("/topics/medchatzh/", text)
             self.assertIn("/topics/entity-recognition/", text)
             self.assertIn("/topics/four-examinations/", text)
+            self.assertIn("/topics/evaluation-units/", text)
+            self.assertLess(text.index("/topics/medchatzh/"), text.index("/topics/evaluation-units/"))
             self.assertLess(text.index("/topics/medchatzh/"), text.index("/topics/four-examinations/"))
         self.assertEqual(*counts)
 
@@ -82,3 +84,34 @@ class TopicGuides(unittest.TestCase):
             self.assertIn("doi = {" + row["doi"] + "}", bib)
         with self.assertRaises(ValueError):
             build.journal_bibliography(self.index, keys + keys[:1])
+
+
+    def test_evaluation_guide_and_file_exports(self):
+        keys = build.EVALUATION_READING_IDS
+        guide = (build.ROOT / "data/research/2026-12-29-evaluation-units.md").read_text(encoding="utf-8")
+        self.assertEqual(len(keys), 16)
+        ris, bib = build.journal_bibliography(self.index, keys)
+        self.assertEqual(ris.count("TY  - JOUR"), len(keys))
+        self.assertEqual(bib.count("@article{"), len(keys))
+        self.assertIn("AU  - Ta Thu Thuy", ris)
+        self.assertIn("{Ta Thu Thuy}", bib)
+        for suffix, content in (("ris", ris), ("bib", bib)):
+            path = build.ROOT / f"data/citations/evaluation-units.{suffix}"
+            self.assertEqual(path.read_text(encoding="utf-8"), content)
+        for key in keys:
+            paper = self.index[key]
+            self.assertEqual(guide.count(paper["links"]["DOI"]), 2)
+            self.assertIn("DO  - " + paper["doi"], ris)
+            self.assertIn("doi = {" + paper["doi"] + "}", bib)
+
+    def test_database_source_table(self):
+        guide = (build.ROOT / "data/research/2026-12-29-database-sources.md").read_text(encoding="utf-8")
+        links = set(re.findall(r"https://ngdc[.]cncb[.]ac[.]cn/databasecommons/database/id/[0-9]+", guide))
+        checked = {v["registry_record"]["source"] for v in self.index.values() if v.get("registry_record")}
+        self.assertEqual(len(links), 18)
+        self.assertTrue(links <= checked)
+
+    def test_patent_follow_up_matches_pending_count(self):
+        coverage = build.build_coverage(self.buckets)
+        empty = all(t.get("patent_family_id") for t in self.buckets["patent"])
+        self.assertEqual(empty, "Each listed patent has a family ID." in coverage)

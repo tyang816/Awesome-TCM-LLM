@@ -113,6 +113,74 @@
             }
           }
         },
+        "same_person_as": {
+          "description": "Retained role ID referring to a person whose appointments share a verified public source",
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "identity_source": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "identity_checked_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "literal_author_names": {
+          "description": "Names to export in printed order without guessing the family name",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "registry_record": {
+          "type": "object",
+          "required": [
+            "provider",
+            "registry_id",
+            "source",
+            "checked_at",
+            "publication_pmids"
+          ],
+          "properties": {
+            "provider": {
+              "const": "Database Commons"
+            },
+            "registry_id": {
+              "type": "string",
+              "pattern": "^[1-9][0-9]*$"
+            },
+            "source": {
+              "type": "string",
+              "format": "uri"
+            },
+            "checked_at": {
+              "type": "string",
+              "format": "date"
+            },
+            "year_founded": {
+              "type": "string",
+              "pattern": "^[0-9]{4}$"
+            },
+            "last_update": {
+              "type": "string",
+              "pattern": "^[0-9]{4}(-[0-9]{2}){0,2}$"
+            },
+            "publication_pmids": {
+              "type": "array",
+              "uniqueItems": true,
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^[1-9][0-9]*$"
+              }
+            }
+          }
+        },
         "same_dataset_as": {
           "description": "Retained deposit ID with the same concept DOI as another listed dataset",
           "type": "string",

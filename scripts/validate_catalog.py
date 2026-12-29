@@ -257,7 +257,8 @@ def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
 def validate_related_ids(items: list[dict], errors: list[str]) -> None:
     """A public cross-reference must point to a distinct, public, canonical record."""
     active = build_readme.published(items)
-    canonical = {x.get("id") for x in active if not x.get("same_publication_as") and not x.get("same_dataset_as")}
+    canonical = {x.get("id") for x in active if not x.get("same_publication_as")
+                 and not x.get("same_dataset_as") and not x.get("same_person_as")}
     for item in active:
         targets = item.get("related_ids", [])
         key = item.get("id")
@@ -310,6 +311,27 @@ def check_arxiv_notices(items: list[dict], errors: list[str]) -> None:
                     errors.append(f"{item.get('id')}: withdrawn arXiv link under {label}")
 
 
+def person_alias_matches(item: dict, target: dict | None) -> bool:
+    """Require a reviewed cross-appointment source linked from both profiles."""
+    if (not target or item.get("type") != "person" or target.get("type") != "person"
+            or item.get("id") == target.get("id")
+            or any(key in target for key in ("same_person_as", "same_publication_as", "same_dataset_as"))
+            or not item.get("orgs") or not target.get("orgs")):
+        return False
+    source = item.get("identity_source")
+    if not isinstance(source, str) or not source.startswith("https://") or not urlsplit(source).hostname:
+        return False
+    for record in (item, target):
+        if source not in (record.get("links") or {}).values():
+            return False
+    try:
+        date.fromisoformat(item.get("identity_checked_at", ""))
+    except (TypeError, ValueError):
+        return False
+    name = " ".join(str(item.get("name") or "").split()).casefold()
+    return bool(name) and name == " ".join(str(target.get("name") or "").split()).casefold()
+
+
 def validate_publications(items: list[dict], errors: list[str]) -> None:
     """Keep old IDs resolvable, but require one public listing per paper DOI."""
     # An archived withdrawal remains a guard against adding the paper again under a new ID.
@@ -335,6 +357,21 @@ def validate_publications(items: list[dict], errors: list[str]) -> None:
         doi = publication_doi(item)
         if doi in blocked:
             errors.append(f"{item_id}: retracted DOI {doi} already archived as {blocked[doi]}")
+        if "same_person_as" in item:
+            ref = item["same_person_as"]
+            target = by_id.get(ref) if isinstance(ref, str) else None
+            if not person_alias_matches(item, target):
+                errors.append(f"{item_id}: invalid same_person_as target {ref!r}")
+        if "literal_author_names" in item:
+            names = item.get("literal_author_names")
+            if not isinstance(names, list) or not all(n in (item.get("authors") or []) for n in names):
+                errors.append(f"{item_id}: literal names must occur in the byline")
+        if "registry_record" in item:
+            reg = item["registry_record"]
+            if (not isinstance(reg, dict) or reg.get("provider") != "Database Commons"
+                    or reg.get("source") not in (item.get("links") or {}).values()
+                    or reg.get("source") != "https://ngdc.cncb.ac.cn/databasecommons/database/id/" + str(reg.get("registry_id"))):
+                errors.append(f"{item_id}: invalid Database Commons reference")
         if "same_dataset_as" in item:
             ref = item["same_dataset_as"]
             target = by_id.get(ref) if isinstance(ref, str) else None

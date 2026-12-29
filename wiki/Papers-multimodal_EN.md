@@ -2,14 +2,14 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-multimodal.md) · [Research guide](https://tcmlm.cn/en/topics/diagnostic-signals/)
 
-173 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+176 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 63](#year-2026) · [2025 · 51](#year-2025) · [2024 · 38](#year-2024) · [2023 · 21](#year-2023)
+[2026 · 64](#year-2026) · [2025 · 52](#year-2025) · [2024 · 39](#year-2024) · [2023 · 21](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 63</summary>
+<summary>2026 · 64</summary>
 
 - [*Journal of Ethnopharmacology*] **Ruan YQ 等 2026：融合多模态分析与表面等离子体共振精准筛选中药复方活性成分——以心可舒为例（Journal of Ethnopharmacology）** Journal of Ethnopharmacology (2026-12-18) study integrating multimodal analysis with surface plasmon resonance (SPR) for precise screening of functional constituents in the Xin-Ke-… [[DOI](https://doi.org/10.1016/j.jep.2026.122818)]
 - [*Chinese Medicine*] **Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine）** Multicenter RCT and multimodal MRI study in Chinese Medicine (2026-12-17, OA) demonstrating that acupuncture improves post-stroke non-fluent aphasia recovery and promotes brain lan… [[DOI](https://doi.org/10.1186/s13020-026-01482-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878932/)]
@@ -60,6 +60,7 @@
 - [*arXiv*] **白睛异常分割（HD-DinoMoE）** Segments scleral-surface anomalies with a hierarchical mixture-of-experts network, to quantify TCM inspection of the whites of the eyes. [[Paper](https://arxiv.org/abs/2606.04888)]
 - [*Medicine in Novel Technology and Devices*] **基于中医脉诊矩阵的客观脉象分析** Objective pulse analysis with a TCM pulse matrix. The authors argue that current waveform definitions and objectification standards are incomplete. [[DOI](https://doi.org/10.1016/j.medntd.2026.100429)]
 - [*IEEE Journal of Biomedical and Health Informatics*] **可控 Transformer 面诊** A controllable Transformer for several traditional Chinese medicine facial-inspection tasks at once. IEEE Journal of Biomedical and Health Informatics, 2026. [[DOI](https://doi.org/10.1109/jbhi.2026.3706751)]
+- [*中国中医药信息杂志*] **Research Pathway of Disease and Syndrome Characteristics of Diabetes Mellitus Complicated with Cardiovascular Diseases Enabled by Artificial Intelligence:Integrating Syndrome Differentiation and Disease Differentiation** For diabetes with cardiovascular disease, the authors propose using clinical notes as the main input and cross-attention to connect them with tongue, facial, pulse and interview in… [[Link](https://opaj.napstic.cn/periodicalArticle/0120260601195250)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202509421)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=005&activeYear=2026&prePage=2&page=2&titleAuthor=)]
 - [*IEEE J Biomed Health Inform*] **Spatiospectral Representation and Neural Decoding of Somatic Perception of Acupuncture Stimulations** A Transformer decoded experimental states from separated spatial and spectral features. The highest reported accuracy was 95.71%. [[DOI](https://doi.org/10.1109/jbhi.2025.3601173)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40844954/)] [[Europe PMC](https://europepmc.org/article/MED/40844954)]
 - [*Journal of Pharmacopuncture*] **Protocol for a Radial Pulse-Based Vascular Age Index Integrated with Traditional Korean Medicine Pulse Diagnosis** The protocol plans bilateral radial pulse recordings and comparisons with traditional pulse features and vascular measures. Performance estimates await validation. [[DOI](https://doi.org/10.3831/kpi.2026.29.2.155)] [[Europe PMC](https://europepmc.org/article/MED/42368505)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42368505/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13303343/)]
 - [*proceedings-article*] **Multimodal TCM Seven-Emotion Recognition: A Three-Modality Joint Consultation Framework Based on LLMs and Cross-Attention Fusion** The seven-emotion framework reached a macro F1 of 87.6% on 10,593 IEMOCAP samples, then used a frozen large language model to turn the neural predictions into traditional Chinese m… [Zhejiang University of Technology] [[DOI](https://doi.org/10.1145/3829441.3829486)]
@@ -81,7 +82,7 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 51</summary>
+<summary>2025 · 52</summary>
 
 - [*Transl Pediatr*] **Development of a cold-heat syndrome classification model for children with allergic rhinitis based on multimodal data** Of 391 children with allergic rhinitis, 92 had cold and 299 had heat patterns. The training and test sets held 176 and 215 children. [[DOI](https://doi.org/10.21037/tp-2025-397)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41502884/)] [[Europe PMC](https://europepmc.org/article/MED/41502884)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12771228/)]
 - [*NPJ Digit Med*] **An AI-powered tongue image model for home-based monitoring of liver fibrosis** TongVMoe used 2,202 images from 1,601 patients to model liver fibrosis and seven tongue features together. [[DOI](https://doi.org/10.1038/s41746-025-02246-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41419633/)] [[Europe PMC](https://europepmc.org/article/MED/41419633)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12827268/)]
@@ -129,6 +130,7 @@
 - [*Medical Engineering & Physics*] **TPC-GCN：中医脉象分类** Improved SMOTE augments pulse samples, multi-domain features are extracted, and a graph convolutional network classifies TCM pulse patterns. [[DOI](https://doi.org/10.1016/j.medengphy.2025.104401)]
 - [*Sci Data*] **TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition** TCMP-300 contains 52,089 images across 300 medicinal plant classes. Model filtering and human review followed web collection. The authors report 89. [[DOI](https://doi.org/10.1038/s41597-025-05522-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40634310/)] [[Europe PMC](https://europepmc.org/article/MED/40634310)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12241305/)] [[Dataset](https://doi.org/10.6084/m9.figshare.29432726.v2)]
 - [*arXiv*] **TCDiff** Triplet cascaded diffusion model generating high-fidelity multimodal TCM EHRs, with the **TCM-SZ1** benchmark dataset. [[Paper](https://arxiv.org/abs/2508.01615)]
+- [*arXiv*] **Memory-SAM** Memory-SAM retrieves a labeled tongue image and uses matches to generate point prompts for SAM2. The authors report a mean intersection over union of 0. [[Paper](https://arxiv.org/abs/2510.15849)] [[Link](https://arxiv.org/abs/2510.15849v3)] [[Code](https://github.com/jw-chae/memory-sam)] [[Link](https://github.com/jw-chae/memory-sam/tree/d601af9205358f68e79782c9eb60935f92cbccd6)] [[Dataset](https://huggingface.co/datasets/Mark-CHAE/SM-Tongue-Public-Original512)]
 - [*Front Neurosci*] **Localization of brain networks activated by acupuncture at anatomically adjacent acupoints in healthy participants: neuroimaging evidence and implications for migraine and stroke** The study maps ST36 and GB34 to functional networks and compares them with canonical networks and neurotransmitter distributions. [[DOI](https://doi.org/10.3389/fnins.2025.1740153)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41601526/)] [[Europe PMC](https://europepmc.org/article/MED/41601526)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12833230/)]
 - [*Zhongguo Zhen Jiu*] **Development of an abdominal acupoint localization system based on AI deep learning** A multitask convolutional network studies landmark localization in abdominal images. It provides a comparison point for work on hand and ear images. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40097227/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20240207-0003)] [[Europe PMC](https://europepmc.org/article/MED/40097227)]
 - [*Sci Rep*] **Chinese herbal medicine recognition network based on knowledge distillation and cross-attention** ShuffleCANet combines knowledge distillation and cross-attention. The authors report 98.8% accuracy and F1 on 20 NB-TCM-CHM classes. Check how web and pharmacy images were split. [[DOI](https://doi.org/10.1038/s41598-025-85697-6)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39799240/)] [[Europe PMC](https://europepmc.org/article/MED/39799240)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11724962/)] [[Evaluation set](https://data.mendeley.com/datasets/2kjmzjyrmd/2)]
@@ -141,7 +143,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 38</summary>
+<summary>2024 · 39</summary>
 
 - [*Front Plant Sci*] **A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification** The study addresses microscopic images of medicinal materials. Segment recombination balances classes, while attention at two depths targets small, blurred or incomplete structures… [[DOI](https://doi.org/10.3389/fpls.2024.1442968)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39678011/)] [[Europe PMC](https://europepmc.org/article/MED/39678011)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11637872/)]
 - [*IEEE Trans Neural Syst Rehabil Eng*] **Spatiotemporal Dynamics of Periodic and Aperiodic Brain Activity Under Peripheral Nerve Stimulation With Acupuncture** The authors separate periodic rhythms from the aperiodic background and compare their spatial patterns. [[DOI](https://doi.org/10.1109/tnsre.2024.3492014)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39499594/)] [[Europe PMC](https://europepmc.org/article/MED/39499594)]
@@ -171,6 +173,7 @@
 - [*IEEE ECBIOS*] **高血压的中医面色分类** A classification model for TCM facial-color diagnosis of hypertension. [[DOI](https://doi.org/10.1109/ecbios61468.2024.10885481)]
 - [*Digital Chinese Medicine*] **面色与体型的中医体质图像辨识** Full-body standing photos of healthy people, labeled with the Constitution in Chinese Medicine Questionnaire. [[DOI](https://doi.org/10.1016/j.dcmed.2024.09.002)]
 - [*Bioengineering*] **面向糖尿病的中医脉诊卷积神经网络** Data processing so a convolutional network can read TCM pulse signals for diabetes, addressing the low repeatability of fingertip pulse diagnosis. [[DOI](https://doi.org/10.3390/bioengineering11060561)]
+- [*中国中医药信息杂志*] **Building a knowledge graph for pattern differentiation using facial colour observations** The authors linked texts, standards and facial images from 30 people with expert interpretations. The graph contains 194 nodes and 361 relations. [[Link](https://opaj.napstic.cn/periodicalArticle/0120241200657398)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202311005)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=012&activeYear=2024&prePage=2&page=2&titleAuthor=)]
 - [*IEEE ITNEC*] **统计特征与 MobileViT 的中医面色分类** Statistical features and MobileViT for automatic TCM facial-complexion classification. [[DOI](https://doi.org/10.1109/itnec60942.2024.10733073)]
 - [*HKBU doctoral thesis*] **Research and Development of Smartphone Tongue Imaging Technologies for Traditional Chinese Medicine Telehealth** Zhichun Wang studied smartphone tongue imaging for remote TCM services. HKBU lists Shi Ping Zhang as supervisor and 28 August 2024 as the award date. [Hong Kong Baptist University] [[HKBU](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)]
 - [*Front Physiol*] **Predicting the diabetic foot in the population of type 2 diabetes mellitus from tongue images and clinical information using multi-modal deep learning** Study of 391 participants, 267 of whom had diabetic foot. The paper compares tongue images, clinical information and their combination. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39691096/)] [[DOI](https://doi.org/10.3389/fphys.2024.1473659)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11649646/)] [[Data](https://doi.org/10.57760/sciencedb.17163)] [[Europe PMC](https://europepmc.org/article/MED/39691096)]

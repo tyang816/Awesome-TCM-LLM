@@ -253,6 +253,41 @@ class DatasetReviewTests(unittest.TestCase):
             self.assertNotIn(f"`{key}`", page)
 
 
+class PersonIdentityTests(unittest.TestCase):
+    def setUp(self):
+        source = "https://institution.example/appointments"
+        self.person = dict(id="academic", type="person", name="Example Person", orgs=["University"],
+                           links={"profile": source}, status="published")
+        self.role = dict(self.person, id="industry", orgs=["Company"], identity_source=source,
+                         identity_checked_at="2026-12-29", same_person_as="academic")
+
+    def test_preserve_roles_and_count_the_person_once(self):
+        rows = [self.person, self.role]
+        errors = []
+        validate_publications(rows, errors)
+        self.assertEqual(errors, [])
+        self.assertEqual(len(build_readme.published(rows)), 2)
+        self.assertEqual(build_readme.classify_items(rows)["person"], [self.person])
+
+    def test_a_name_alone_is_not_an_identity_match(self):
+        for patch in ({"name": "Other Person"}, {"links": {}}, {"type": "dataset"},
+                      {"identity_checked_at": "unknown"}, {"identity_source": None},
+                      {"same_person_as": "industry"}, {"same_person_as": "missing"}):
+            errors = []
+            validate_publications([self.person, dict(self.role, **patch)], errors)
+            self.assertTrue(any("invalid same_person_as" in e for e in errors), patch)
+
+    def test_reject_chains_and_unverified_destinations(self):
+        for patch in ({"status": "archived"}, {"same_person_as": "industry"}, {"links": {}}):
+            errors = []
+            validate_publications([dict(self.person, **patch), self.role], errors)
+            self.assertTrue(any("invalid same_person_as" in e for e in errors), patch)
+        errors = []
+        validate_related_ids([self.person, self.role, dict(id="paper", status="published",
+                                                        related_ids=["industry"])], errors)
+        self.assertTrue(any("invalid related record" in e for e in errors))
+
+
 class DatasetIdentityTests(unittest.TestCase):
     def test_archive_alias_needs_the_exact_record_and_the_repository(self):
         doi = "10.5281/zenodo.4567"

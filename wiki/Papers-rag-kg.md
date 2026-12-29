@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-rag-kg_EN.md) · [主站案例](https://tcmlm.cn/topics/graph-versions/)
 
-138 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+142 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 27](#year-2024) · [2023 · 13](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 31](#year-2024) · [2023 · 13](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -125,7 +125,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 27</summary>
+<summary>2024 · 31</summary>
 
 - [*Methods Inf Med*] **ISPO 症状表型本体与跨来源术语对齐** 团队从 21 本中医经典教材和 78,696 份住院病历提取症状用语，再与其他医学术语对齐。收录的是本体研究论文，原始病历访问另核。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40328309/)] [[DOI](https://doi.org/10.1055/a-2576-1847)] [[Europe PMC](https://europepmc.org/article/MED/40328309)]
 - [*Data Brief*] **怎样把药材、症状和靶点组织成网络** 论文逐张解释异构网络。以药材和症状为例，1,254 个药材节点与 1,027 个症状节点之间有 16,739 条关系。不同网络的节点会重复出现，不能简单加总。 [[DOI](https://doi.org/10.1016/j.dib.2024.110962)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39957729/)] [[Europe PMC](https://europepmc.org/article/MED/39957729)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11827087/)] [[数据存档](https://doi.org/10.5061/dryad.wh70rxwx9)]
@@ -137,8 +137,12 @@
 - [*Front Big Data*] **用提示学习构建针灸推拿知识图谱** 团队用 TemplateFC 在现代文献中找出实体，再按规则提取关系。图谱包含 10,346 个实体、40,919 条关系。可与 AcuKG 比较收录对象和建图方法。 [[DOI](https://doi.org/10.3389/fdata.2024.1346958)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38650693/)] [[Europe PMC](https://europepmc.org/article/MED/38650693)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11033463/)]
 - [*Chin J Integr Med*] **用知识图谱增强 Transformer 生成中医诊断文本** 作者把诊断标签选择改写为文本生成任务，考察引入图谱知识后模型怎样表达诊断。 [[DOI](https://doi.org/10.1007/s11655-023-3612-5)] [[Europe PMC](https://europepmc.org/article/MED/38221564)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38221564/)]
 - [*中国数字医学*] **循证中医指南 PICO 知识图谱问答** 崔唐明、孙美玲、孙华君、李海燕以多囊卵巢综合征指南为例，用文心一言抽取 PICO 知识，Neo4j 存成 13 类、248 节点、337 条关系的指南图谱，并预设 12 类临床问题、24 个问句模板。2024 年第 19 卷第 5 期 20–27 页。 [中国中医科学院中医药信息研究所] [[论文](https://www.zgszyx.org.cn/CN/Y2024/V19/I5/20)]
+- [*中国中医药信息杂志*] **同一批古籍医案为什么要做两张图？** 研究纳入 86 部古籍中的 517 则医案。保留原文的图有 6,363 个节点，融合图有 1,229 个节点，读者可以对照原始表述和归并后的概念。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120241103688435)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202404191)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=011&activeYear=2024&prePage=3&page=3&titleAuthor=)]
+- [*中国中医药信息杂志*] **怎样发现古籍图谱中可能遗漏的关系？** 作者结合单步补全和多步路径搜索，在基准图谱与中医古籍图谱上分别评测。摘要给出的古籍任务最高指标为 0.776。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120240602065536)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202310597)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=006&activeYear=2024&prePage=1)]
+- [*中国中医药信息杂志*] **从《神农本草经》标注到图谱查询** 研究团队先在原文标出实体，再用 BERT 识别名称，按规则和语义建立联系。图谱含 14 类实体、16 类关系，共 5,273 个节点和 11,064 条关系。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120240801103231)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202305234)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=008&activeYear=2024&prePage=1)]
 - [*南京中医药大学学报*] **新安医案怎样进入本地知识库问答** 作者先把新安医案整理成标准字段并提取关系，再建图，用 LangChain 把本地知识库接入大语言模型。 [[DOI](https://doi.org/10.14148/j.issn.1672-0482.2024.1348)] [[来源](https://xb.njucm.edu.cn/article/doi/10.14148/j.issn.1672-0482.2024.1348)] [[期刊全文](https://xb.njucm.edu.cn/cn/article/pdf/preview/10.14148/j.issn.1672-0482.2024.1348.pdf)]
 - [*IEEE BIBM 2024*] **名老中医针灸医案知识图谱** 用大模型做信息抽取，构建名老中医针灸医案知识图谱 [中国中医科学院] [[DOI](https://doi.org/10.1109/bibm62325.2024.10821904)]
+- [*中国中医药信息杂志*] **怎样让 643 则医案可以相互检索？** 团队从截至 2022 年 11 月 30 日的期刊文献中，选取 144 位医家的 643 则冠心病医案，整理成含 2,744 个节点和 23,795 条关系的图谱。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120240306852416)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202303447)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=003&activeYear=2024&prePage=3&page=3&titleAuthor=)]
 - [*JMIR Medical Informatics*] **中医领域知识图谱补全** 中医领域知识图谱补全与质量评估研究 [Zhejiang Chinese Medical University，Guangdong Provincial Hospital of Traditional Chinese Medicine] [[DOI](https://doi.org/10.2196/55090)]
 - [*南京中医药大学学报*] **中医药问答大语言模型** RAG 结合 P-Tuning v2 微调的中医药问答大模型（ChatGLM2-6B） [南京中医药大学] [[DOI](https://doi.org/10.14148/j.issn.1672-0482.2024.1375)]
 - [*计算机科学与探索*] **中医药大模型知识增强方法** 面向中医药大模型的知识增强方法，基于约十万首经典方剂构建图谱并保持方剂结构性 [天津大学] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2407082)]
@@ -173,7 +177,7 @@
 - [*IEEE ICIEA*] **温病文献的 BERT 命名实体识别** 用 BERT 识别中医温病文献中的命名实体。 [[DOI](https://doi.org/10.1109/iciea58696.2023.10241595)]
 - [*计算机科学与探索*] **大模型融合知识图谱问答系统** LLM 与知识图谱深度融合的中医药方剂垂直领域问答系统 [天津大学] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2308070)]
 - [*中国实验方剂学杂志*] **基于知识图谱的中西医结合急腹症诊疗推理分析** 研究者把专家经验和指南整理成含 1,320 个节点、2,464 条关系的图谱，比较三种补全缺失关系的方法。表 7 评价的是链接预测。 [[期刊原文](https://www.syfjxzz.com/zh/article/doi/10.13422/j.cnki.syfjx.20230512/)] [[DOI](https://doi.org/10.13422/j.cnki.syfjx.20230512)] [[校方题录](https://mstu.tju.edu.cn/info/1194/2996.htm)]
-- [*中国中医药信息杂志*] **基于多路链接预测推理的中医脏腑辨证研究** 天津大学列出的论文以脏腑辨证为任务，研究如何用多路链接预测进行推理。 [[校方题录](https://mstu.tju.edu.cn/info/1194/2996.htm)]
+- [*中国中医药信息杂志*] **基于多路链接预测推理的中医脏腑辨证研究** 作者在 1,263 个节点、4,105 条关系的知识图谱中，用规则给关系设定初始权重，再用马尔可夫逻辑网学习权重。评测覆盖 70 个证候。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120230505176228)] [[校方题录](https://mstu.tju.edu.cn/info/1194/2996.htm)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202208037)]
 - [*Computers in Biology and Medicine*] **《伤寒论》问题意图分类（TinyBERT-CNN）** 研究用 TinyBERT 和卷积网络判断读者对《伤寒论》提出的问题属于哪一类。期刊于 2026 年 12 月发布勘误，引用时请一并核对。 [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107075)] [[更正](https://doi.org/10.1016/j.compbiomed.2026.112150)]
 - [*世界科学技术-中医药现代化*] **MMKGQA（海洋中药知识图谱问答）** 以细粒度海洋中药图谱 MMKG 为库，用 Aho-Corasick 与 Word2Vec 做实体识别和问题分类，建成 MMKGQA。问卷调查语料上平均精确率 97.93%、召回率 83.41%、F1 89.10%。不是大语言模型系统。 [南京中医药大学人工智能与信息技术学院] [[DOI](https://doi.org/10.11842/wst.20220514002)]
 

@@ -2,9 +2,9 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-rag-kg.md) · [Research guide](https://tcmlm.cn/en/topics/graph-versions/)
 
-138 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+142 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 27](#year-2024) · [2023 · 13](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 31](#year-2024) · [2023 · 13](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -125,7 +125,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 27</summary>
+<summary>2024 · 31</summary>
 
 - [*Methods Inf Med*] **ISPO: An Integrated Ontology of Symptom Phenotypes for Semantic Integration of Traditional Chinese Medical Data** The team draws on 21 textbooks and 78,696 inpatient records to align symptom concepts across vocabularies. Access to underlying clinical records is separate. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40328309/)] [[DOI](https://doi.org/10.1055/a-2576-1847)] [[Europe PMC](https://europepmc.org/article/MED/40328309)]
 - [*Data Brief*] **Connecting herbs, symptoms and targets in heterogeneous networks** The paper describes several networks. One contains 1,254 herbs, 1,027 symptoms and 16,739 links. [[DOI](https://doi.org/10.1016/j.dib.2024.110962)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39957729/)] [[Europe PMC](https://europepmc.org/article/MED/39957729)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11827087/)] [[Data archive](https://doi.org/10.5061/dryad.wh70rxwx9)]
@@ -137,8 +137,12 @@
 - [*Front Big Data*] **Prompt learning for an acupuncture and tuina graph** TemplateFC identifies entities in modern publications and rules extract relations. The graph has 10,346 entities and 40,919 relations. [[DOI](https://doi.org/10.3389/fdata.2024.1346958)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38650693/)] [[Europe PMC](https://europepmc.org/article/MED/38650693)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11033463/)]
 - [*Chin J Integr Med*] **Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine** The authors formulate Chinese medicine diagnosis as text generation and incorporate graph knowledge into a Transformer. [[DOI](https://doi.org/10.1007/s11655-023-3612-5)] [[Europe PMC](https://europepmc.org/article/MED/38221564)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38221564/)]
 - [*中国数字医学*] **循证中医指南 PICO 知识图谱问答** Cui et al. use ERNIE Bot to extract PICO triples from a polycystic-ovary guideline, store 248 nodes and 337 relations in Neo4j, and draft 12 question classes with 24 templates for… [[Paper](https://www.zgszyx.org.cn/CN/Y2024/V19/I5/20)]
+- [*中国中医药信息杂志*] **Representing stroke cases in classical medical texts with parallel historical and harmonised knowledge graphs** The study used 517 cases from 86 classical works. The text-based graph has 6,363 nodes and the integrated graph has 1,229, offering two views of the same material. [[Link](https://opaj.napstic.cn/periodicalArticle/0120241103688435)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202404191)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=011&activeYear=2024&prePage=3&page=3&titleAuthor=)]
+- [*中国中医药信息杂志*] **Reasoning over graphs of classical medical texts with deep reinforcement learning** The team combined one-step completion and multi-hop search, then tested on a benchmark and a graph of classical texts. The highest reported value on the latter was 0.776. [[Link](https://opaj.napstic.cn/periodicalArticle/0120240602065536)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202310597)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=006&activeYear=2024&prePage=1)]
+- [*中国中医药信息杂志*] **Knowledge Graph Construction and Visualization Analysis of Shen Nong Ben Cao Jing Based on Named Entity Recognition** The team annotated entities, used BERT for recognition and linked mentions using rules and meaning. [[Link](https://opaj.napstic.cn/periodicalArticle/0120240801103231)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202305234)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=008&activeYear=2024&prePage=1)]
 - [*南京中医药大学学报*] **AI-assisted organization and retrieval of Xin’an medical cases** The team structures Xin’an medical cases, extracts relations, builds a graph and uses LangChain to connect a language model to the local collection. [[DOI](https://doi.org/10.14148/j.issn.1672-0482.2024.1348)] [[Source](https://xb.njucm.edu.cn/article/doi/10.14148/j.issn.1672-0482.2024.1348)] [[Link](https://xb.njucm.edu.cn/cn/article/pdf/preview/10.14148/j.issn.1672-0482.2024.1348.pdf)]
 - [*IEEE BIBM 2024*] **名老中医针灸医案知识图谱** Builds a knowledge graph of famous acupuncturists' cases by extracting information with a large language model. [[DOI](https://doi.org/10.1109/bibm62325.2024.10821904)]
+- [*中国中医药信息杂志*] **Construction and Application of Clinical Experience Knowledge Graph for Renowned TCM Doctors in Treating Coronary Heart Disease** The team used journal literature through 30 November 2022 to link 643 records from 144 practitioners. The graph has 2,744 nodes and 23,795 relations. [[Link](https://opaj.napstic.cn/periodicalArticle/0120240306852416)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202303447)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=003&activeYear=2024&prePage=3&page=3&titleAuthor=)]
 - [*JMIR Medical Informatics*] **中医领域知识图谱补全** Domain knowledge graph completion and quality evaluation for Traditional Chinese Medicine. [Zhejiang Chinese Medical University, Guangdong Provincial Hospital of Traditional Chinese Medicine] [[DOI](https://doi.org/10.2196/55090)]
 - [*南京中医药大学学报*] **中医药问答大语言模型** TCM QA LLM combining RAG with P-Tuning v2 fine-tuning on ChatGLM2-6B. [Nanjing University of Chinese Medicine] [[DOI](https://doi.org/10.14148/j.issn.1672-0482.2024.1375)]
 - [*计算机科学与探索*] **中医药大模型知识增强方法** Knowledge augmentation for TCM LLMs — a graph built from ~100k classical formulas preserving prescription structure. [Tianjin University] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2407082)]
@@ -173,7 +177,7 @@
 - [*IEEE ICIEA*] **温病文献的 BERT 命名实体识别** BERT named-entity recognition for warm-disease texts in traditional Chinese medicine. [[DOI](https://doi.org/10.1109/iciea58696.2023.10241595)]
 - [*计算机科学与探索*] **大模型融合知识图谱问答系统** Vertical-domain QA system deeply integrating LLMs with knowledge graphs for TCM formulas. [Tianjin University] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2308070)]
 - [*中国实验方剂学杂志*] **Knowledge-graph reasoning in an integrative study of acute abdominal conditions** The team converted expert accounts and guidelines into a graph of 1,320 nodes and 2,464 relations. Table 7 compares three methods for predicting missing links. [[Link](https://www.syfjxzz.com/zh/article/doi/10.13422/j.cnki.syfjx.20230512/)] [[DOI](https://doi.org/10.13422/j.cnki.syfjx.20230512)] [[Link](https://mstu.tju.edu.cn/info/1194/2996.htm)]
-- [*中国中医药信息杂志*] **Multiple routes of link prediction for organ-pattern differentiation in Chinese medicine** A Tianjin University bibliography identifies a study of link prediction for reasoning about organ patterns in Chinese medicine. [[Link](https://mstu.tju.edu.cn/info/1194/2996.htm)]
+- [*中国中医药信息杂志*] **Research on Viscera Syndrome Differentiation in TCM Based on Multiple Link Prediction Reasoning** The study used a graph with 1,263 nodes and 4,105 relations. Rules supplied initial weights and a Markov logic network learned them. The evaluation covered 70 patterns. [[Link](https://opaj.napstic.cn/periodicalArticle/0120230505176228)] [[Link](https://mstu.tju.edu.cn/info/1194/2996.htm)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202208037)]
 - [*Computers in Biology and Medicine*] **Intent classification for questions on the Treatise on Febrile Diseases** The study uses TinyBERT and a convolutional network to classify questions about the text. Read it with the December 2026 corrigendum. [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107075)] [[Correction](https://doi.org/10.1016/j.compbiomed.2026.112150)]
 - [*世界科学技术-中医药现代化*] **MMKGQA（海洋中药知识图谱问答）** MMKGQA answers marine Chinese materia medica questions from the MMKG graph using Aho-Corasick and Word2Vec. On a questionnaire corpus, mean precision, recall, and F1 are 97. [[DOI](https://doi.org/10.11842/wst.20220514002)]
 

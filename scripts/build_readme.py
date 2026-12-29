@@ -832,8 +832,8 @@ def compact_model_links(entry: dict, lang: str) -> str:
 def classify_items(items: list[dict]) -> dict[str, list[dict]]:
     buckets: dict[str, list[dict]] = defaultdict(list)
     for entry in published(items):
-        # Preserve historical IDs in JSON while counting each paper only once.
-        if entry.get("same_publication_as") or entry.get("same_dataset_as"):
+        # Retain historical IDs in JSON while counting each verified entity once.
+        if any(entry.get(key) for key in ("same_publication_as", "same_dataset_as", "same_person_as")):
             continue
         kind = entry.get("type")
         tags = tags_of(entry)
@@ -1226,7 +1226,10 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         "",
         "## 同族待查 · Missing family IDs",
         "",
-        "点击编号查主文献的 Family 栏，先按族号与申请号排重，再补关联公开号。",
+        ("按公开号核查 Family 栏，确认申请号和同族号。 / Check family and application numbers."
+         if pending else
+         "本目录中的专利均已登记同族号。各国后续公开与法律状态仍需单独核对。 / "
+         "Each listed patent has a family ID. National publications and legal status require separate checks."),
         "",
     ]
     for i in range(0, len(pending), 5):
@@ -1235,6 +1238,10 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
     lines += [
         "",
         "## 来源与下一批 · Sources and next searches",
+        "",
+        "[评测样本与指标 · Evaluation units](../data/research/2026-12-29-evaluation-units.md) · "
+        "[16 篇选读 · RIS](../data/citations/evaluation-units.ris) · [BibTeX](../data/citations/evaluation-units.bib) · "
+        "[18 份数据库登记 · Database sources](../data/research/2026-12-29-database-sources.md)",
         "",
         "[四诊、电子鼻与药材图像 · Signals and herbal identification](../data/research/2026-12-29-four-examinations.md) · "
         "[14 篇选读 · RIS](../data/citations/four-examinations.ris) · [BibTeX](../data/citations/four-examinations.bib)",
@@ -1322,6 +1329,8 @@ TASK_AREAS = (
     ("teams", "研究团队与专利", "Teams and patents"),
 )
 TASK_LABELS = {
+    "核对评测样本与指标": "clinical",
+    "Check samples and metrics": "clinical",
     "读懂四诊和药材感知实验": "clinical",
     "Interpret TCM signal studies": "clinical",
     "运行文本模型": "models",
@@ -1828,6 +1837,15 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
             f"| [{t('96 次录音来自几个人？', 'Who made the 96 recordings?')}]({guide}) "
             f"| [{t('从采集到评价', 'From collection to evaluation')}]({root}/topics/four-examinations/) · "
             "[RIS](data/citations/four-examinations.ris) · [BibTeX](data/citations/four-examinations.bib) |"
+        )
+    if all(key in index for key in EVALUATION_READING_IDS):
+        guide = "data/research/2026-12-29-evaluation-units.md"
+        root = portal.rstrip("/") + ("" if zh else "/en")
+        lines.append(
+            f"| {t('核对评测样本与指标', 'Check samples and metrics')} "
+            f"| [{t('5,120 道题来自多少张图？', 'How many images underlie 5,120 questions?')}]({guide}) "
+            f"| [{t('看懂评测数字', 'Reading the numbers')}]({root}/topics/evaluation-units/) · "
+            "[RIS](data/citations/evaluation-units.ris) · [BibTeX](data/citations/evaluation-units.bib) |"
         )
     return grouped_reading_paths(lines, lang, portal) + [""]
 
@@ -2990,6 +3008,26 @@ def is_terminology_article(entry: dict) -> bool:
 
 
 # A short, fixed reading list. Preserve original titles and author order on export.
+EVALUATION_READING_IDS = (
+    "paper-doi-6e26363c1db5",
+    "paper-doi-29796c97c490",
+    "paper-doi-086ff86aaa52",
+    "paper-doi-b616b709e76b",
+    "paper-doi-0a29fe9c3c3c",
+    "paper-doi-dec64a5a1807",
+    "paper-doi-d63589fb2707",
+    "paper-doi-589500a0be6d",
+    "paper-pmid-24159343",
+    "paper-pmid-24933221",
+    "paper-pmid-31730402",
+    "paper-pmid-31730401",
+    "paper-pmid-36358954",
+    "evi-bert",
+    "paper-pmid-39815209",
+    "paper-pmid-32646426",
+)
+
+
 FOUR_EXAM_READING_IDS = (
     "paper-doi-a078677f735c",
     "paper-doi-07df877ed004",
@@ -3047,7 +3085,7 @@ def journal_bibliography(index: dict[str, dict], keys: tuple[str, ...]) -> tuple
         authors = []
         ris.extend(["TY  - JOUR", "TI  - " + x["paper_title"]])
         for name in x["authors"]:
-            if " " in name and name.isascii():
+            if " " in name and name.isascii() and name not in x.get("literal_author_names", []):
                 given, family = name.rsplit(" ", 1)
                 name = family + ", " + given
                 authors.append(literal(name))
@@ -3430,6 +3468,9 @@ def main() -> None:
         encoding="utf-8",
     )
     index = {item["id"]: item for item in payload["items"]}
+    for extension, content in zip(("ris", "bib"), journal_bibliography(index, EVALUATION_READING_IDS)):
+        path = ROOT / f"data/citations/evaluation-units.{extension}"
+        path.write_text(content, encoding="utf-8", newline="\n")
     refs = journal_bibliography(index, FOUR_EXAM_READING_IDS)
     for extension, content in zip(("ris", "bib"), refs):
         path = ROOT / f"data/citations/four-examinations.{extension}"

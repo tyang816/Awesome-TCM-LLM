@@ -292,7 +292,7 @@ huatuogpt-vision:
 disc-medllm:
   title_en: DISC-MedLLM
   name_en: DISC-MedLLM
-  summary_en: Fudan DISC conversational medical LLM on Baichuan-13B, with DISC-Med-SFT built from knowledge graphs and reconstructed consultations.
+  summary_en: Fudan’s Chinese consultation model combines rewritten conversations and knowledge graph questions on Baichuan-13B. The public training file omits manually selected behavioral preferences.
   orgs_en:
   - Fudan University
 pulse:
@@ -328,16 +328,18 @@ taiyi-2:
 qilin-med:
   title_en: Qilin-Med
   name_en: Qilin-Med
-  summary_en: Multi-stage Chinese medical LLM (CPT+SFT+DPO on Baichuan-7B) releasing the ~3GB ChiMed corpus, optionally with RAG. arXiv PDF authors at Peking University and HKUST (Guangzhou) et al.
+  summary_en: The team trains a Chinese medical text model in stages. The project lists separate inputs for pretraining, instruction tuning and preference learning.
   orgs_en:
   - Peking University
   - Hong Kong University of Science and Technology (Guangzhou) et al.
 chimed-gpt:
   title_en: ChiMed-GPT
   name_en: ChiMed-GPT
-  summary_en: USTC Chinese medical LLM continued from Ziya-v2 with pretraining, SFT, and RLHF for extraction, QA, and multi-turn dialogue.
+  summary_en: The ACL 2024 paper on this Chinese medical model distinguishes documents, questions with answers, dialogues and human preferences in Table 2. The third-party GGUF is a quantized variant of release 1.0.
   orgs_en:
   - University of Science and Technology of China
+  - University of Washington
+  - International Digital Economy Academy
 apollo:
   title_en: Apollo
   name_en: Apollo
@@ -403,10 +405,10 @@ ds-promptcblue:
   name_en: PromptCBLUE
 ds-disc-med-sft:
   title_en: DISC-Med-SFT
-  summary_en: Fudan DISC medical-dialogue SFT set (~470k examples from KG triples and reconstructed consults; no preference data).
+  summary_en: The public train split lists 464,898 rows. The project describes over 470,000 training examples overall and says behavioral preference data are excluded from this release.
 ds-qilin-chimed:
   title_en: ChiMed (Qilin)
-  summary_en: Qilin-Med's ~3GB Chinese medical corpus (CPT/SFT/DPO); not the same resource as the ChiMed 2.0 pretraining set.
+  summary_en: The williamliu release for Qilin-Med covers pretraining, instruction and preference data. Use the account to distinguish it from similarly named question and image collections.
 ds-cmedqa:
   title_en: cMedQA
   summary_en: Chinese community QA version 1.0 separates questions, answers and candidate sets. The authors specify non-commercial research use.
@@ -514,7 +516,7 @@ shizhen-pretrain:
 sylvanl-pretrain:
   summary_en: SylvanL lists seven JSON files of case material, books and knowledge text plus a dataset descriptor for continued ChatTCM pretraining.
 classical-tcm-canon:
-  summary_en: The v1 collection lists 115 works in Parquet format. Ten related collections each offer a three-work sample. The publisher requires separate permission for their full versions.
+  summary_en: The main catalog lists 115 works. Two deposits report an identical Parquet checksum. Ten topical collections each provide a sample covering three works. Access to the full collections requires separate authorization.
 ds-linglan:
   title_en: LingLanMedBench
   summary_en: 'LingLanMedBench (formerly LingLanMiDian): 25,620 expert-verified items across 13 subtasks and five domains. Each subtask has a 400-item Hard subset selected from its full set.'
@@ -926,7 +928,7 @@ tcm-domain-kgc:
 chatgpt-tcm-feasibility:
   summary_en: Feasibility and challenges of interactive AI for TCM, using ChatGPT as an example.
 evi-bert:
-  summary_en: Automated information-extraction model (Evi-BERT) enhancing RCT evidence extraction for TCM.
+  summary_en: Evi-BERT extracts ten evidence elements from Chinese reports of randomised trials of traditional Chinese medicine. The combined model and rules achieved precision of 0.926, recall of 0.952 and F1 of 0.938.
 zy-bert:
   summary_en: Domain TCM encoder from the TCM-SD paper (~0.4B-token corpus); weights are on cloud drive, with syndrome-differentiation fine-tune code in the repo. Not the same work as arXiv 2411.00897.
 tcm-bert:
@@ -1360,7 +1362,7 @@ ds-etcm:
   summary_en: ETCM 2.0 links formulas, patent medicines, herbs and constituents. Check the formulation and distinguish predicted targets. Current bulk download terms remain unverified.
 ds-herb:
   title_en: HERB 2.0
-  summary_en: HERB 2.0 adds clinical trial and meta-analysis records. Identify whether an association comes from experimental, literature or clinical evidence. The portal was verified but bulk access remains unclear.
+  summary_en: HERB 2.0 adds trials and meta-analyses. Distinguish published associations, experiments and clinical evidence. The portal returned a gateway error on recheck.
 ds-symmap:
   title_en: SymMap 2.0
   summary_en: The v2 download page lists 698 herbs, 2,285 TCM symptoms and 1,148 modern medical symptoms. Data tables and search keys are separate. Retain the source IDs when mapping terms.
@@ -1414,7 +1416,7 @@ ds-cvdhd:
   summary_en: The CVDHD paper reports 35,230 natural product structures and links to 2,395 target proteins. The original site returned a gateway error on this check. The paper describes coverage. A current full export remains unverified.
 ds-tm-mc:
   title_en: TM-MC
-  summary_en: TM-MC 2.0 covers materials in Korean, Chinese and Japanese pharmacopoeias. The 15 June 2026 listing separates material, compound, protein, disease and prescription tables.
+  summary_en: TM-MC 2.0 covers constituents of materials in Korean, Chinese and Japanese pharmacopoeias. The 15 June 2026 page lists separate tables. The latest connection timed out.
 model-guangyi-qizhi:
   summary_en: Guangyi Qizhi is Guang'anmen Hospital's TCM service model for triage, pre-consultation, charting, and syndrome-formula advice; version 2.0 adds an agent doctor and the system has completed algorithm filing.
 model-shuzhi-qihuang:
@@ -3769,7 +3771,7 @@ person-ma-junang:
   - Maijing
 person-zhou-peng-yimai:
   name_en: Peng Zhou
-  summary_en: Chair of Yimai Artificial Intelligence Medical Technology in Tianjin. Builds tongue, pulse, and other four-examination devices.
+  summary_en: The university profile lists Peng Zhou as an associate professor at Tianjin University and chair and chief scientist at Yimai in Tianjin. This industry record refers to the same person as the academic profile.
   orgs_en:
   - Yimai Artificial Intelligence Medical Technology (Tianjin)
 person-cheng-jing:
@@ -6602,7 +6604,7 @@ survey-wang-2026-chinmed-tcm-notch-ibd:
   summary_en: Open-access review in Chinese Medicine (Nov 2026, PMC13783980) detailing how TCM modulates Notch signaling in inflammatory bowel disease from restorative inhibition to context-dependent fine-tuning.
 patent-cn123299704a:
   name_en: Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)
-  summary_en: The proposal combines two co-occurrence graphs and symptom–herb links. The publication, application and filing date are confirmed. The family ID is blank at the source.
+  summary_en: The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543.
 news-202612-lancang-mekong-tm:
   name_en: 2026 Lancang-Mekong Regional Conference on Traditional Medicine held in Phnom Penh, Cambodia
   summary_en: Xinhua reported on Dec 21, 2026 that traditional medicine experts from Lancang-Mekong countries convened in Phnom Penh to advance regional collaboration and exchange of traditional healing practices.
@@ -8377,7 +8379,7 @@ paper-pmid-23662140:
 paper-pmid-23384544:
   summary_en: Compares waveform and pressure measures under different recording conditions in a study of standardisation in pulse assessment.
 paper-pmid-24159343:
-  summary_en: A prospective protocol for 60 participants describes two recordings 30 minutes apart and comparison with visual grading of coating thickness.
+  summary_en: The protocol planned to recruit 60 participants and compare instrument readings with human ratings of tongue coating thickness. The results paper cites the same registration, NCT01864837.
 survey-pmid-28664042:
   summary_en: Reviews tongue imaging systems and the limitations of two-dimensional visible-light images, with a discussion of alternative imaging approaches.
 survey-pmid-27314975:
@@ -8439,7 +8441,7 @@ person-lu-jianwei:
   - Shanghai University of Traditional Chinese Medicine
 person-xu-gang-shutcm:
   name_en: Gang Xu
-  summary_en: The master’s catalogue lists medical information technology and instrument development in the bioengineering and medicine programme.
+  summary_en: A 2023 university report lists Gang Xu as head of the TCM engineering teaching and research section in the School of Acupuncture and Tuina. The master’s directory lists medical information technology and instrumentation.
   orgs_en:
   - Shanghai University of Traditional Chinese Medicine
 person-xu-jie-shutcm:
@@ -10072,10 +10074,10 @@ paper-pmid-29317897:
   summary_en: The revision of the 2012 approach changes variable selection and accounts for age and class balance in data splitting. Reported gains concern sensitivity in specific subgroups.
   name_en: Modification of the Integrated Sasang Constitutional Diagnostic Model
 ds-kiom-kcmb:
-  summary_en: The 2012 overview reports 10,412 people at 28 institutions. The 2015 paper describes 3,711 at 24, and the fusion study 2,973 at 23. Scopes differ. Participant-level access is unverified.
+  summary_en: KIOM reported about 14,900 records in 2013. A bank overview, a later paper and a fusion study describe 10,412, 3,711 and 2,973 participants under different dates and selection criteria.
   name_en: Korea Constitutional Multicenter Bank (KCMB)
 ds-kdc-formula-study:
-  summary_en: This study selected 973 patients and 54 symptoms from a 2013–2015 observational study at ten clinics. The paper requires KDC and KIOM committee permission. Current intake is unverified.
+  summary_en: Ten institutions supplied observational data. Among 973 selected participants, 709 had complete features. The authors separately evaluated 23 published cases. The paper describes the required permissions.
   name_en: KDC cohort for formula prediction
 patent-wo2012043935a1:
   summary_en: The method combines four information sources for Sasang classification. Compare the Chinese publication with the Korean-language international text. Korean and Chinese applications and grants share this family.
@@ -10353,7 +10355,7 @@ paper-pmid-41053877:
   summary_en: The study combines network analysis and machine learning to explore associations in existing databases. Its supplements comprise two images, three documents and five spreadsheets. These are files from a single study.
   name_en: Network analysis and machine learning in acupuncture research on rheumatoid arthritis
 ds-sm-tongue-original512:
-  summary_en: The publisher describes 2,155 tongue images at 512 × 512 with expert masks and overlays. The archive also lists 20 Memory-SAM retrieval examples and has a checksum file. Verify participant permissions and split boundaries before reuse.
+  summary_en: The release describes 2,155 tongue images at 512 × 512 with masks and overlays, plus 20 retrieval examples. Both listings report the same archive checksum. Count the archive once.
   name_en: SM-Tongue Original512 · Expert tongue masks
 patent-kr101049473b1:
   summary_en: The method compares ratios of EEG peaks after visual stimuli. No population-level classification accuracy was verified from the patent.
@@ -15367,12 +15369,12 @@ person-kim-minjeong-sangji:
   - Sangji University
 pat-jp6153190b2:
   name_en: Kampo palpation model with a sliding layer
-  summary_en: A lubricating layer between the surface and deformable filling lets the skin move during palpation.
+  summary_en: A sliding layer allows relative movement between the surface and the filling. This 2012 filing has the same Japanese title as the separate model with a sensor.
   orgs_en:
   - Nihon University
 pat-jp6341562b2:
   name_en: Kampo teaching model with differing stiffness and pressure sensing
-  summary_en: Silicone-impregnated urethane provides different levels of stiffness. A sensor measures applied pressure.
+  summary_en: Different material stiffnesses and a pressure sensor simulate abdominal palpation. The 2015 publication and 2018 grant trace to the same filing of 2 June 2014.
   orgs_en:
   - Nihon University
 pat-kr102462821b1:
@@ -18651,13 +18653,13 @@ paper-doi-07df877ed004:
   summary_en: A methods article separates four ways of observing clinical information and examines completeness, consistency and accuracy of recording.
 paper-cn-4dc29c48bced:
   name_en: Multi-label modeling of Chinese medicine patterns in 1,331 people with hypertension
-  summary_en: A Shanghai university bibliography identifies a 1,331-person study using label-specific features for multi-label pattern modeling.
+  summary_en: The team used questionnaire and examination data from 1,331 patients with hypertension. With ten relevant features, the five pattern-specific recognition rates ranged from 77.5% to 93.9%.
 paper-cn-3e633214d094:
   name_en: Tongue and facial features in 487 cases spanning three Chinese medicine patterns
-  summary_en: The university lists a 487-case study of tongue and facial features in three pattern groups. Compare its scope with the team's multi-label work.
+  summary_en: A single imaging system recorded tongue and facial features in 487 cases. The authors compared three pattern groups and reported differences in colour and fissure measurements.
 paper-cn-d5fb251d76e9:
-  name_en: Multiple routes of link prediction for organ-pattern differentiation in Chinese medicine
-  summary_en: A Tianjin University bibliography identifies a study of link prediction for reasoning about organ patterns in Chinese medicine.
+  name_en: Research on Viscera Syndrome Differentiation in TCM Based on Multiple Link Prediction Reasoning
+  summary_en: The study used a graph with 1,263 nodes and 4,105 relations. Rules supplied initial weights and a Markov logic network learned them. The evaluation covered 70 patterns.
 paper-cn-fe11554c7a13:
   name_en: Knowledge-graph reasoning in an integrative study of acute abdominal conditions
   summary_en: The team converted expert accounts and guidelines into a graph of 1,320 nodes and 2,464 relations. Table 7 compares three methods for predicting missing links.
@@ -18784,3 +18786,348 @@ hf-soaring0616-tcm-faq:
   summary_en: The FAQ releases rely on Qwen1.5 and Llama 3.1. A third release is labelled multistage. Check the exact base and instruction variant.
   orgs_en:
   - soaring0616
+paper-doi-d8f0d86c6767:
+  name_en: Study on the Methodological Shift and Cognitive Modeling in TCM Clinical Decision Support in the Era of Large Language Models
+  summary_en: The authors review decision support and propose modelling knowledge constraints, intermediate reasoning and feedback together.
+paper-doi-6e26363c1db5:
+  name_en: Performance Evaluation of Multimodal Large Language Models in TCM Tongue Feature Recognition and Assisted Diagnosis
+  summary_en: Six books supplied 1,278 images for 5,120 multiple-choice questions. The leading general model scored 67.38% on feature recognition and 80.91% on diagnostic questions.
+paper-doi-d79aa8ada190:
+  name_en: Knowledge graphs in the study of TCM diagnosis and treatment
+  summary_en: The review groups uses of graphs into organising basic knowledge, recording expert experience, answering questions and supporting decisions.
+paper-doi-75f3c75361f1:
+  name_en: An entity–relationship model for connecting traditional Chinese medicine standards
+  summary_en: The study models seven kinds of links inferred from the titles of standards and illustrates their use in retrieval.
+paper-doi-d4249d134591:
+  name_en: Reasoning over graphs of classical medical texts with deep reinforcement learning
+  summary_en: The team combined one-step completion and multi-hop search, then tested on a benchmark and a graph of classical texts. The highest reported value on the latter was 0.776.
+paper-doi-2e32e703f556:
+  name_en: Knowledge Graph Construction and Visualization Analysis of Shen Nong Ben Cao Jing Based on Named Entity Recognition
+  summary_en: The team annotated entities, used BERT for recognition and linked mentions using rules and meaning. The graph contains 5,273 nodes in 14 entity classes and 11,064 links of 16 types.
+paper-doi-369b5b2b2779:
+  name_en: Methodological Discussion and Case Interpretation of Constructing Research Database Based on Existing Medical Data(Ⅰ):Determination of Variable List and Database Structure
+  summary_en: The first article works from the research question to a list of variables, their sources and a choice between cross-sectional and longitudinal records.
+paper-doi-0196546c36f3:
+  name_en: Methodological Discussion and Case Interpretation of Construction Research Database Based on Existing Medical Data(Ⅱ):Methods of Data Governance
+  summary_en: The second article examines record linkage, extraction, verification and cleaning, with examples of duplicate records and variation between reviewers.
+paper-doi-29796c97c490:
+  name_en: Using a dynamic uncertain causality graph to model and test Zhao Shaoqin’s reasoning about fever patterns
+  summary_en: The authors calibrated a causal graph on 12 visits and ran three rounds on the other 83, comparing four language models. Reported accuracy for the graph was 85.54%.
+paper-doi-adbe05dd6992:
+  name_en: Developing a lexical network for clinical decision support in traditional Chinese medicine
+  summary_en: The team combined standards, dictionaries and web texts with vector similarity and rules. The wordnet contains over 110,000 concept terms and over 300,000 synonyms.
+paper-doi-569e4144aa8c:
+  name_en: Construction and Application of Clinical Experience Knowledge Graph for Renowned TCM Doctors in Treating Coronary Heart Disease
+  summary_en: The team used journal literature through 30 November 2022 to link 643 records from 144 practitioners. The graph has 2,744 nodes and 23,795 relations.
+paper-doi-d322b8178457:
+  name_en: Representing stroke cases in classical medical texts with parallel historical and harmonised knowledge graphs
+  summary_en: The study used 517 cases from 86 classical works. The text-based graph has 6,363 nodes and the integrated graph has 1,229, offering two views of the same material.
+paper-doi-5ec982deeb74:
+  name_en: Building a knowledge graph for pattern differentiation using facial colour observations
+  summary_en: The authors linked texts, standards and facial images from 30 people with expert interpretations. The graph contains 194 nodes and 361 relations.
+paper-doi-3c14316643b0:
+  name_en: Study on Construction of TCM Intelligent Syndrome Differentiation Model of Perimenopausal Syndrome Based on Machine Learning
+  summary_en: The authors assembled perimenopausal syndrome cases from five sources and used a 70/30 split. The support vector machine had the highest reported accuracy of the six models, 86%.
+paper-doi-2a11b8377d2e:
+  name_en: Review of Research on Intelligent Analysis Methods of TCM Pulse
+  summary_en: This review compares recordings at a single point or position with signals from several sites. It discusses combining directly measured features with learned representations.
+paper-doi-086ff86aaa52:
+  name_en: Construction and Analysis of a Machine Learning Model for Risk Prediction of Essential Hypertension with Left Ventricular Hypertrophy Based on Pulse Chart Parameters
+  summary_en: Echocardiography defined the groups for 295 inpatients across three hospitals. Three models achieved AUCs of 0.887, 0.962 and 0.873. The authors also evaluated calibration and decision curves.
+paper-doi-b39c716ec12f:
+  name_en: Application Prospects and Issues of Generative Artificial Intelligence in TCM Research
+  summary_en: The paper examines generative AI in clinical studies, devices and drug research, focusing on reasoning reliability, data quality and training needs.
+paper-doi-5b69930050de:
+  name_en: Review and Prospects of Research on Artificial Intelligence TCM Tongue Diagnosis Technology
+  summary_en: The review surveys imaging equipment and standards, then examines quality control, segmentation, colour classification, shape recognition and 3D reconstruction.
+paper-doi-0dcb9e16c2e0:
+  name_en: Bibliometric mapping of research on traditional Chinese medicine databases from 2002 to 2021
+  summary_en: The authors selected 372 articles from four Chinese bibliographic sources covering 2002–2021. Keyword co-occurrence yielded 12 clusters.
+paper-doi-5720a7d9d084:
+  name_en: Research Progress in Informatization of Four-methods Diagnosis for Chronic Obstructive Pulmonary Disease
+  summary_en: The review organises work on chronic obstructive pulmonary disease by the four examinations, relating visual, auditory and tactile measurements to their research questions.
+paper-doi-bff30debcd23:
+  name_en: Study on TCM Syndrome Differentiation of Breast Cancer Based on Latent Structure Model and D-S Evidence Theory
+  summary_en: The researchers looked for co-occurring symptoms in records from 927 patients with breast cancer. They then combined expert opinions and demonstrated how they assigned a pattern to one ambiguous cluster, Y1.
+paper-doi-a95f548b649e:
+  name_en: Multivariable logistic regression of tongue features by TCM pattern after colorectal cancer surgery
+  summary_en: Images from 213 patients after colorectal cancer surgery came from the same type of imaging system. The coating index perAll increased across the yin deficiency, qi deficiency, blood stasis and phlegm-dampness groups, in that order.
+paper-doi-0a29fe9c3c3c:
+  name_en: Study on TCM Influenza Syndrome Differentiation Model Based on Machine Learning
+  summary_en: The 1,011 influenza samples from one fever clinic were divided into groups of 453, 152 and 406. Random forest had the highest reported macro F1 among seven classifiers at 0.8153.
+paper-doi-f9e1afabe222:
+  name_en: Study on Lung Cancer Risk Warning Model Based on Tongue Image Feature Logistic Regression
+  summary_en: The study included 263 patients with lung cancer, 292 with benign nodules and 307 healthy controls. The reported AUC rose from 0.769 for tongue features alone to 0.812 after adding baseline variables.
+paper-doi-858ced924e13:
+  name_en: Visualization Analysis of Research on Application of Artificial Intelligence in the Field of TCM
+  summary_en: The authors retained 1,852 articles in 409 journals from four Chinese indexes. Keyword clusters highlighted data mining, tongue diagnosis and expert systems.
+paper-doi-1bf9fee96bf5:
+  name_en: Comparative Study on Traditional Statistics and Machine Learning in Constructing an Integrated Chinese and Western Medicine Predictive Model for Coronary Heart Disease
+  summary_en: Model development used 138 coronary disease cases and 125 controls. In a separate validation group of 100 people referred for angiography or CT, AUC was 0.946 for nearest neighbours and 0.754 for logistic regression.
+paper-doi-58468f7995a9:
+  name_en: Research Pathway of Disease and Syndrome Characteristics of Diabetes Mellitus Complicated with Cardiovascular Diseases Enabled by Artificial Intelligence:Integrating Syndrome Differentiation and Disease Differentiation
+  summary_en: For diabetes with cardiovascular disease, the authors propose using clinical notes as the main input and cross-attention to connect them with tongue, facial, pulse and interview information.
+paper-doi-717a4e4a9254:
+  name_en: Progress in Research on Syndrome Standardization and Objectification of Four Diagnostic Methods in Chronic Heart Failure
+  summary_en: The review follows changes in pattern definitions and examines research on sublingual vessels, facial colour, voice, questionnaires and pulse traces in chronic heart failure.
+paper-doi-51f984fd2e39:
+  name_en: Application of Bibliography in Collation of TCM Ancient Books
+  summary_en: The article uses an example from the health preservation volume of Zhonghua Yizang to show how edition lists, authenticity studies and citations can help reconstruct the history and order of a medical text.
+paper-doi-b616b709e76b:
+  name_en: Machine learning for identifying the phlegm-turbidity obstruction pattern in stable angina
+  summary_en: Eight features from 305 patients with stable angina at one hospital went into a Gaussian naive Bayes classifier for a TCM pattern. Mean training and validation AUCs were 0.938 and 0.927. The test AUC was 0.856.
+paper-doi-222e6f3ac62a:
+  name_en: Analysis on Latent Class and Latent Structure of TCM Syndrome Characteristics in Post-stroke Depression Patients
+  summary_en: Using questionnaires from 365 participants with post-stroke depression, the team selected 61 findings by frequency and expert judgement. Latent class and latent structure analyses informed four main pattern groups.
+paper-doi-aecb2a9646fc:
+  name_en: Exploration on the Current Situation and Strategy of the Research on the Objectification of Eye Diagnosis Based on the TCM Theory of"Syndrome Differentiation by Observing the Eyes"
+  summary_en: The authors review visible vessels on the white of the eye, fundus findings and eye movements. They discuss imaging devices, eye trackers, computational methods and gaps in data standards.
+paper-doi-0c8abbce744d:
+  name_en: Tongue characteristics and airway mucus plugs in children with Mycoplasma pneumoniae pneumonia
+  summary_en: Bronchoscopy identified mucus plugs in 108 of 418 children with pneumonia. The other 310 had no plugs. The reported AUC was 0.830 for the tongue score and 0.930 for the six measures combined.
+paper-doi-6011a86c10bc:
+  name_en: Tongue images across TCM patterns and levels of fatigue severity
+  summary_en: The team compared tongue body and coating colour features by pattern and group at one centre. The groups comprised 917 severe and 351 mild cases of chronic fatigue syndrome and 1,216 healthy controls.
+paper-doi-64d0fdfa3fab:
+  name_en: Study on Correlation between Atherogenic Index of Plasma and Tongue Image Objectivity in Diabetic Kidney Disease
+  summary_en: The authors used a YZAI-02 imaging device in a cross-sectional study of 451 people with type 2 diabetes. Some colour measurements at the tip and centre differed across groups defined by the atherogenic index of plasma.
+paper-pmid-31730402:
+  name_en: 'Experimental Studies of Inter-Rater Agreement in Traditional Chinese Medicine: A Systematic Review'
+  summary_en: This review included 21 English-language articles. Nine studies reported pairwise agreement, averaging 57%. Seven reported Cohen’s kappa, averaging 0.34.
+paper-pmid-16398591:
+  name_en: 'Development of a Chinese medicine assessment measure: an interdisciplinary approach using the delphi method'
+  summary_en: Ten experts took part in three rounds of assessment to develop a structured interview for clinical trials. The overall rating rose from 7.4 to 9.1 and varied less across experts.
+paper-pmid-31730401:
+  name_en: Can Reliability of the Chinese Medicine Diagnostic Process Be Improved? Results of a Prospective Randomized Controlled Trial
+  summary_en: Thirty-eight acupuncturists assessed the same ten participants using interview recordings, tongue images and pulse descriptions. Four groups varied the questionnaire and training. Neither intervention significantly improved agreement.
+paper-pmid-21626532:
+  name_en: Random effects models for assessing diagnostic accuracy of traditional Chinese doctors in absence of a gold standard
+  summary_en: The authors modelled dependence between clinicians’ ordinal ratings when the underlying state is unknown. They illustrated the method with five practitioners assessing the same patients.
+paper-pmid-20025772:
+  name_en: 'Diagnostic accuracy of pattern differentiation algorithm based on Chinese medicine theory: a stochastic simulation study'
+  summary_en: For each of 69 single patterns, the authors simulated 100 positive and 100 negative profiles. Across four combinations ranging from inspection alone to all four examinations, the full combination gave the highest accuracy.
+paper-pmid-24906588:
+  name_en: A novel model for exploring the correlation between patterns and prescriptions in clinical practice of traditional Chinese medicine for systemic lupus erythematosus
+  summary_en: The authors mapped 46 patterns and 193 prescriptions to 57 shared codes across 261 eligible visits for systemic lupus erythematosus. This allowed them to compare the concepts on each side.
+paper-pmid-32646408:
+  name_en: A semi-supervised approach for extracting TCM clinical terms based on feature words
+  summary_en: The authors combined feature words and semi-supervised learning with a sequence tagger for five types of TCM terms, including symptoms and formulas. The best reported test F1 was 78.70%.
+paper-pmid-39815209:
+  name_en: Efficient evidence selection for systematic reviews in traditional Chinese medicine
+  summary_en: The researchers combined Evi-BERT, rules and Boolean retrieval. They compared the workflow with conventional screening on ten Chinese-language systematic reviews of TCM. They reported shorter screening times and a traceable selection history.
+paper-pmid-29175431:
+  name_en: A cloud-based framework for large-scale traditional Chinese medical record retrieval
+  summary_en: The framework separates building indexes, serving concurrent requests and refreshing records. It adds semantic query expansion, ranking by multiple factors and templates for presenting reports.
+paper-pmid-21893906:
+  name_en: Electronic medical record information system for patient consultations in Chinese medicine
+  summary_en: This design paper discusses entry, storage, retrieval and display of clinical notes for Chinese medicine practitioners in Australia. It uses interaction alerts as an example of decision support.
+paper-pmid-24081559:
+  name_en: A cloud system for mobile medical services of traditional Chinese medicine
+  summary_en: The authors describe a system for inpatient Chinese medicine services across wards at a medical centre in Taiwan. Android devices and a server share software for reviewing and updating records.
+paper-pmid-23668036:
+  name_en: Mobile phone based data acquisition and evaluation system for the alternative four diagnostic methods of traditional Chinese medicine
+  summary_en: This 2013 paper describes and demonstrates an Android prototype for collecting and evaluating information from the four TCM examinations.
+paper-pmid-30195286:
+  name_en: Tongue Coat Information Extraction of the Traditional Chinese Medicine with Hyperspectral Image
+  summary_en: The study used 343-band hyperspectral images. After removing the background, the authors compared spectra from the tongue body and coating. The largest differences occurred around 525–600 nm.
+paper-pmid-40524310:
+  name_en: Traditional Chinese Medicine five-tone intelligent diagnosis and treatment system
+  summary_en: This system design connects sound capture, affect analysis, monitoring and music selection. The authors discuss virtual reality as one way of presenting the output.
+paper-pmid-41074513:
+  name_en: Current status and reflections on research of intelligent acupuncture-moxibustion medical equipment
+  summary_en: This review follows changes in the size, portability and intelligent control of acupuncture devices. It discusses gaps between development, evaluation, standards and routine deployment.
+paper-pmid-17090367:
+  name_en: Progress and prospects of research on information processing techniques for intelligent diagnosis of traditional Chinese medicine
+  summary_en: The review identifies four research priorities in 2006, covering pattern reasoning, system design, data mining and the acquisition and analysis of examination data.
+paper-pmid-41636294:
+  name_en: 'A Japanese five-constitution model: validation and characterization using the constitution in Chinese medicine questionnaire – Japanese version'
+  summary_en: Researchers drew 18 items from 60-item responses by 851 healthy Japanese participants. They derived five clusters and trained a decision tree using the same items. Ten-fold validation gave 81.6% overall and 81.3% balanced accuracy.
+paper-pmid-33384923:
+  name_en: 'Clinical reasoning in traditional medicine exemplified by the clinical encounter of Korean medicine: a narrative review'
+  summary_en: Drawing on expert discussion, this narrative review describes how four schools of Korean medicine approach information and reasoning during a clinical encounter, or Jinchal.
+paper-pmid-28883886:
+  name_en: Differences in Complexion between Cold- and Heat-Prescription Groups in Sasang Medicine
+  summary_en: The study grouped 528 prescriptions from the Korea Constitutional Multicenter Bank by cold or heat and compared complexion measures. Adjusted differences within constitution types were absent when constitution was ignored.
+paper-pmid-27547483:
+  name_en: A Pilot Study of Psychological Traits in the Sasang Constitution According to the Braverman Nature Assessment
+  summary_en: This Korean pilot compared Sasang classifications with a temperament inventory. Of the 174 students who participated, 142 with a clearly identified constitution were included in the analysis.
+paper-pmid-20663193:
+  name_en: Publishing Chinese medicine knowledge as Linked Data on the Web
+  summary_en: The paper describes how English associations from TCMGeneDIT were published as RDF-TCM and used in queries across sources through standard interfaces.
+paper-pmid-30357356:
+  name_en: 'CMAUP: a database of collective molecular activities of useful plants'
+  summary_en: The initial CMAUP paper describes 5,645 plants collected or used in 153 countries and regions, including 2,567 medicinal plants. Search dimensions include use, taxonomy and geography.
+paper-pmid-32646426:
+  name_en: A benchmark dataset and case study for Chinese medical question intent classification
+  summary_en: CMID contains 12,000 Chinese medical questions with intent, segmentation and entity annotations. The leading classifier differed between four broad intent classes and 36 subtypes.
+paper-pmid-37222830:
+  name_en: 'Intelligent Chinese Medicine: A New Direction Approach for Integrative Medicine in Diagnosis and Treatment of Cardiovascular Diseases'
+  summary_en: The article discusses artificial intelligence in Chinese medicine research on cardiovascular disease, including clinical decision support, health management and outcome assessment.
+paper-pmid-35851136:
+  name_en: Construction of knowledge base of Chinese medicine manufacturing
+  summary_en: The paper describes an early knowledge base for Chinese medicine manufacturing. It combines information from publications and process records with case-based reasoning and prediction.
+paper-pmid-24933221:
+  name_en: 'Tongue diagnosis system for quantitative assessment of tongue coating in patients with functional dyspepsia: a clinical trial'
+  summary_en: Sixty participants had two imaging sessions within 30 minutes. Weighted kappa was 0.840 against a reference formed by five assessors and 0.851 for repeat measurements by the imaging system.
+paper-pmid-22863646:
+  name_en: Development of differential criteria on tongue coating thickness in tongue diagnosis
+  summary_en: Sixty doctors graded 50 tongue photographs. The researchers retained 24 assessors whose ratings matched a decision standard at least 80% of the time. Kappa was 0.56 in this selected group.
+paper-pmid-18564955:
+  name_en: 'Traditional Chinese medicine tongue inspection: an examination of the inter- and intrapractitioner reliability for specific tongue characteristics'
+  summary_en: Thirty practitioners assessed ten tongue images in two sessions. Using an 80% agreement criterion, 17.3% and 19.1% of comparisons across practitioners reached the threshold in the two rounds.
+paper-pmid-19420955:
+  name_en: On the reliability of the description of morphological characteristics in traditional Chinese tongue diagnostics
+  summary_en: Two pilot studies of 15 each preceded a study of 101. Physicians assessed tongue photographs under blinded conditions using a rating form. Kappa ranged from 0.15 to 0.83 in the confirmatory study.
+paper-pmid-23762155:
+  name_en: Interrater reliability of chinese medicine diagnosis in people with prediabetes
+  summary_en: Two practitioners used TEAMSI-TCM to assess 27 participants with prediabetes. They agreed on 70% of primary diagnoses, with a chance-adjusted kappa of 0.56.
+paper-pmid-22897413:
+  name_en: Reliability of Chinese medicine diagnostic variables in the examination of patients with osteoarthritis of the knee
+  summary_en: Two practitioners independently collected examination findings in a knee osteoarthritis substudy. Agreement tended to be higher for inquiry and listening variables than for inspection and palpation.
+paper-pmid-22909254:
+  name_en: Reliability of the Eight Guiding Principles and Syndrome Diagnosis in Chinese Medicine Diagnosis of Patients with Knee Osteoarthritis
+  summary_en: Two practitioners separately examined 40 people with knee osteoarthritis within two hours of each other. They broadly agreed on the main organ systems involved, with no clear agreement on the specific patterns.
+paper-pmid-16813508:
+  name_en: 'The testing of classical pulse concepts in Chinese medicine: left- and right-hand pulse strength discrepancy between males and females and its clinical implications'
+  summary_en: Two raters with previously demonstrated agreement used a standard procedure with 65 participants. They agreed 86% of the time when choosing a stronger side or neither.
+paper-pmid-42958680:
+  name_en: Quality criteria for measuring properties of diagnostic scale for Traditional Chinese Medicine syndromes
+  summary_en: The authors cover item selection, weighting, cut-offs and evaluation. They distinguish internal consistency, repeatability over time, agreement between raters and several forms of validity.
+paper-pmid-40453809:
+  name_en: 'Developing a transparent reporting tool for AI-based diagnostic prediction models of disease and syndrome in Chinese medicine: a Delphi protocol'
+  summary_en: The proposed TRAPODS-CM reporting tool addresses AI prediction of diseases and patterns in Chinese medicine. A literature review and rounds of multidisciplinary expert assessment are planned.
+paper-pmid-25609367:
+  name_en: 'SimTCM: A human patient simulator with application to diagnostic accuracy studies of Chinese medicine'
+  summary_en: The researchers checked simulated pattern frequencies against expectations based on data from hypertension and post-stroke sensorimotor impairment. They found no significant frequency differences and also reported time to convergence.
+paper-pmid-23663296:
+  name_en: 'Developing a diagnostic checklist of traditional Chinese medicine symptoms and signs for psoriasis: a Delphi study'
+  summary_en: A literature review produced 130 candidate signs and symptoms for psoriasis. Sixteen experts from Beijing and Yunnan reviewed them over three rounds, retaining 96 items in eight domains.
+paper-pmid-11926429:
+  name_en: Variation in diagnosis and treatment of chronic low back pain by traditional Chinese medicine acupuncturists
+  summary_en: Six acupuncturists in Seattle independently assessed the same six patients with chronic low back pain on one day. They shared some broad judgements but varied on detailed diagnoses and most point selections.
+paper-pmid-15165421:
+  name_en: 'Yin scores and yang scores: A new method for quantitative diagnostic evaluation in traditional Chinese medicine research'
+  summary_en: Six acupuncturists scored 12 volunteers on one day while masked to each other’s scores. Intraclass correlations for yin and yang were 0.35 and 0.36 for single ratings and 0.77 and 0.78 for mean ratings across six raters.
+paper-pmid-19249997:
+  name_en: An investigation into the reliability of Chinese medicine diagnosis according to Eight Guiding Principles and Zang-Fu Theory in Australians with hypercholesterolemia
+  summary_en: Three practitioners assessed 45 adults with mild hypercholesterolaemia. Under an agreement rule requiring at least two raters, the guiding principles showed relatively good agreement. Spleen qi deficiency stood out among specific patterns.
+paper-pmid-21245237:
+  name_en: Low inter-rater reliability in traditional Chinese medicine for female infertility
+  summary_en: Two acupuncturists assessed 54 women with a shared interview guide. They used 39 patterns and 36 points. Broader categories showed some agreement while agreement on point selection was low.
+paper-pmid-32349153:
+  name_en: 'Development and Evaluation of Ontologies in Traditional Medicine: A Review Study'
+  summary_en: The review retained 22 of 761 articles identified through six sources. The authors described five development approaches and found that about 32% of studies considered ontology evaluation.
+paper-pmid-39825356:
+  name_en: Determining the required data elements to develop the information management system for Iranian traditional medicine
+  summary_en: A review of publications and existing forms followed by two rounds of expert input produced a minimum dataset for Iranian traditional medicine with 291 elements in seven groups.
+paper-pmid-31438225:
+  name_en: 'Enabling West African Herbal-Based Traditional Medicine Digitizing: The WATRIMed Knowledge Graph'
+  summary_en: The first WATRIMed release reports 556 concepts linked with public knowledge bases. Its coverage includes 143 identified West African medicinal plants and 108 recipe records.
+paper-pmid-32570491:
+  name_en: Visual Representation of African Traditional Medicine Recipes Using Icons and a Formal Ontology, ontoMEDTRAD
+  summary_en: The ontoMEDTRAD work combines plant photographs with formal icon descriptions to represent African traditional medicine knowledge across language and literacy barriers.
+paper-doi-d63589fb2707:
+  name_en: A Study on the Reliability Assessment of Sasang Constitution Questionnaire Developed by KIOM for Japanese
+  summary_en: Of 119 participants in Japan, 112 completed a retest. Among 77 items in the KIOM questionnaire, four could not be scored for agreement and 56 had kappa between 0.4 and 0.8.
+paper-doi-03e6242382ca:
+  name_en: A Comparative Study on Responses to the Sasang Constitution Questionnaire for Patients between Korean and Japanese
+  summary_en: The authors compared item responses from 301 patients using SSCQ-P in Busan with those of 361 using SSCQ-J in Tokyo. They examined response patterns for questions related to different constitutions.
+paper-doi-589500a0be6d:
+  name_en: Reliability of Sasang Constitution Questionnaire Developed by KIOM for Vietnamese
+  summary_en: In Hanoi, 135 participants completed both rounds eight weeks apart. Of 91 items, 13 with continuous or multiple responses were excluded. Kappa was computable for 75 of the 78 analysed items.
+paper-doi-dec64a5a1807:
+  name_en: 'Application of text-mining technique and machine-learning model with clinical text data obtained from case reports for Sasang constitution diagnosis: a feasibility study'
+  summary_en: The authors extracted 454 cases from 343 publications and compared five classifiers on weighted terms. Logistic regression led on accuracy at about 83.94%. XGBoost led on F1 at about 0.740.
+paper-doi-c2fd52a7aef4:
+  name_en: Kampo diagnosis through inspection, with a focus on the tongue
+  summary_en: Kazuo Mitani’s lecture discusses four aspects of tongue observation in Kampo and interprets local findings in the context of the whole clinical encounter.
+paper-doi-5660b7e2483d:
+  name_en: For Universal Understanding of Kampo Medicine in which Context is a Keyword
+  summary_en: Toshiaki Kita uses context to discuss the conceptual structure of Kampo and the interpretation of terms across systems of knowledge.
+paper-doi-3b87c2deecf4:
+  name_en: A Survey on the Awareness of Students in a National Registered Dietitian Training Program about Kampo Medicine
+  summary_en: At nine institutions in Japan, 509 students answered a 13-item anonymous questionnaire. Interest in Kampo was reported by 59.3%, and 81.3% said they would attend if lectures were offered in the curriculum.
+thesis-pdx-mist-diagnosis:
+  name_en: Prediction of Traditional Chinese Medicine Diagnosis from Psychosocial Questionnaires
+  summary_en: This Portland State dissertation uses baseline questionnaires from 195 participants with temporomandibular joint disorder. It compares prevalence-based prediction with logistic regression and models that add interaction terms.
+thesis-chula-tungkwampian-thmo:
+  name_en: Development of Thai herbal medicine ontology of Thai Traditional medicine information service of Chao phya Abhaibhubejhr hospital
+  summary_en: This Chulalongkorn master’s thesis describes the Thai Herbal Medicine Ontology and a prototype for semantic retrieval. Two ontology specialists and six traditional practitioners evaluated concepts, relationships and reuse.
+paper-doi-c680e471784a:
+  name_en: Development Thai herbal medicine knowledge base using ontology technique
+  summary_en: The 2015 paper describes an ontology-based Thai herbal knowledge base for semantic search. Its journal record can be read alongside the first author’s 2014 thesis.
+person-xmu-zhou-changle:
+  name_en: Changle Zhou
+  summary_en: The Xiamen University profile lists a professorship, doctoral advising and research on brain-inspired intelligence and natural language processing. It also records an adjunct doctoral advising role in TCM diagnostics at Shanghai University of Traditional Chinese Medicine starting in 2003.
+  orgs_en:
+  - Xiamen University
+person-psu-wayne-wakeland:
+  name_en: Wayne Wakeland
+  summary_en: Professor emeritus in systems science at Portland State University. The dissertation record lists Wayne W. Wakeland as first advisor to Scott David Mist in a 2007 study of prediction in Chinese medicine.
+  orgs_en:
+  - Portland State University
+person-chula-anuchai-theeraroungchaisri:
+  name_en: Anuchai Theeraroungchaisri
+  summary_en: First advisor on a 2014 Chulalongkorn master’s thesis on Thai herbal ontologies. University records also document advising on health data sharing and work with pharmacy students.
+  orgs_en:
+  - Chulalongkorn University
+person-nectec-marut-buranarach:
+  name_en: Marut Buranarach
+  summary_en: NECTEC lists work on data governance, semantic technology and knowledge engineering. The Chulalongkorn repository credits Marut Buranarach as the second advisor on the THMO project.
+  orgs_en:
+  - National Electronics and Computer Technology Center
+memory-sam:
+  name_en: Memory-SAM
+  summary_en: Memory-SAM retrieves a labeled tongue image and uses matches to generate point prompts for SAM2. The authors report a mean intersection over union of 0.9863 on a mixed set of 300 controlled and 300 everyday images.
+qilin-med-vl:
+  name_en: Qilin-Med-VL
+  summary_en: Training aligns medical images with text before instruction tuning for captions and question answering. Two weight releases are listed for this general Chinese medical comparator.
+ds-chimed-vl:
+  name_en: ChiMed-VL
+  summary_en: The project describes 580,014 image–text pairs and 469,441 question–answer pairs. The listing also contains a Chat file of unconfirmed count. Neither count gives the number of unique images.
+paper-chimed-bionlp:
+  name_en: 'ChiMed: A Chinese Medical Corpus for Question Answering'
+  summary_en: The paper groups 46,731 Chinese medical questions by answer count and studies relevance and user adoption separately. The largest group has two answers per question.
+ds-chimed-39ask:
+  name_en: ChiMed (39ask)
+  summary_en: The authors list 200,744 questions and 401,488 answers across 15 departments in an expanded corpus. Access requires an application.
+paper-chimst-lrec:
+  name_en: 'ChiMST: A Chinese Medical Corpus for Word Segmentation and Medical Term Recognition'
+  summary_en: The team randomly sampled 1,000 records from ChiMed and marked word boundaries and medical terms in the questions and answers. It reports separate tests for both tasks.
+ds-chimst:
+  name_en: ChiMST
+  summary_en: Word boundaries and medical terms annotated on 1,000 ChiMed records. The project lists user agreements in Chinese and English.
+ds-cmid-intent:
+  name_en: CMID
+  summary_en: The paper reports 12,000 questions with 4 broad and 36 fine categories. The migrated repository lists CMID.json, manual intent labels and model-generated entity annotations. Research use only.
+person-tian-yuanhe:
+  name_en: Yuanhe Tian
+  summary_en: A faculty mentor at Beijing Zhongguancun Academy working on multimodal medical information and generation. The academy lists a University of Washington linguistics PhD in June 2025 and appointments in Beijing from September 2025.
+  orgs_en:
+  - Beijing Zhongguancun Academy
+person-ustc-song-yan-nlp:
+  name_en: Yan Song
+  summary_en: USTC professor working on natural language processing, information extraction and multimodal medical information. The university lists ChiMed-GPT among his publications and the NLP research direction in the 2026 and 2027 supervisor directories.
+  orgs_en:
+  - University of Science and Technology of China
+person-fudan-wei-zhongyu:
+  name_en: Zhongyu Wei
+  summary_en: Professor and doctoral supervisor in Fudan’s School of Data Science and head of Fudan DISC. University profiles discuss agents and social simulation. He is a coauthor of the DISC-MedLLM paper on Chinese consultations.
+  orgs_en:
+  - Fudan University
+ds-rdf-tcm:
+  name_en: RDF-TCM
+  summary_en: A linked representation of English TCMGeneDIT records. The paper counts 848 herbs, 1,064 ingredients and 553 diseases. Availability of the original query service is unconfirmed.
+ds-tcmsid:
+  name_en: TCMSID
+  summary_en: The paper covers 499 herbs, 20,015 ingredients and 3,270 targets. It also identifies representative ingredients by herb. The registry and paper are available. The original portal needs verification.
+ds-kiom-kmpedia:
+  name_en: Korean Medicine Encyclopedia (KMPEDIA)
+  summary_en: KIOM’s clinical knowledge service offers terminology, illustrations and practice questions. Its 2018 redesign describes 15 clinical systems as entry points for Korean-language searches.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-kiom-kdc:
+  name_en: Korean Medicine Data Center (KDC)
+  summary_en: KIOM lists KDC as a clinical data resource. A 2022 study describes access and approvals for one cohort. Full coverage and current application routes require confirmation.
+  orgs_en:
+  - Korea Institute of Oriental Medicine

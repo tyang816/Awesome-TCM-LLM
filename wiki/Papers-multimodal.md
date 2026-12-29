@@ -2,14 +2,14 @@
 
 [全部方向](Papers.md) · [English](Papers-multimodal_EN.md) · [主站案例](https://tcmlm.cn/topics/diagnostic-signals/)
 
-173 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+176 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 63](#year-2026) · [2025 · 51](#year-2025) · [2024 · 38](#year-2024) · [2023 · 21](#year-2023)
+[2026 · 64](#year-2026) · [2025 · 52](#year-2025) · [2024 · 39](#year-2024) · [2023 · 21](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 63</summary>
+<summary>2026 · 64</summary>
 
 - [*Journal of Ethnopharmacology*] **Ruan YQ 等 2026：融合多模态分析与表面等离子体共振精准筛选中药复方活性成分——以心可舒为例（Journal of Ethnopharmacology）** Ruan YQ、Li JR、Bao SM、Zhong MQ 等（中国医学科学院药用植物研究所等）在 Journal of Ethnopharmacology 发表《Integrating Multimodal Analysis and Surface Plasmon Resonance for Precise Screening of Functional… [中国医学科学院药用植物研究所] [[DOI](https://doi.org/10.1016/j.jep.2026.122818)]
 - [*Chinese Medicine*] **Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine）** Zhang B、Chang J、Li X、Huang X 等（北京中医药大学东直门医院神经内科等）在 Chinese Medicine 2026年第21卷发表《Acupuncture improves the recovery and language network reorganization in post-stroke non-fluent apha… [北京中医药大学东直门医院] [[DOI](https://doi.org/10.1186/s13020-026-01482-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878932/)]
@@ -60,6 +60,7 @@
 - [*arXiv*] **白睛异常分割（HD-DinoMoE）** 中医目诊看白睛缺少定量。这篇用分层混合专家网络，在复杂拍摄条件下分割巩膜表面异常。 [[论文](https://arxiv.org/abs/2606.04888)]
 - [*Medicine in Novel Technology and Devices*] **基于中医脉诊矩阵的客观脉象分析** 用中医脉诊矩阵做客观脉象分析。文章认为现有脉图定义不完整，客观化标准也不统一。 [[DOI](https://doi.org/10.1016/j.medntd.2026.100429)]
 - [*IEEE Journal of Biomedical and Health Informatics*] **可控 Transformer 面诊** 用一个可控的 Transformer，同时做多项中医面诊任务。2026 年发表。 [[DOI](https://doi.org/10.1109/jbhi.2026.3706751)]
+- [*中国中医药信息杂志*] **病历文字怎样和舌、面、脉资料一起用？** 作者梳理糖尿病合并心血管疾病的辨病和辨证资料，提出以病历文字为主线，通过交叉注意力将舌面、脉象和问诊信息联系起来。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120260601195250)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202509421)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=005&activeYear=2026&prePage=2&page=2&titleAuthor=)]
 - [*IEEE J Biomed Health Inform*] **怎样从脑电的空间和频率信息识别针刺状态** 研究把电极位置和频率特征分开表征，用 Transformer 识别实验状态，最高准确率为 95.71%。 [[DOI](https://doi.org/10.1109/jbhi.2025.3601173)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40844954/)] [[Europe PMC](https://europepmc.org/article/MED/40844954)]
 - [*Journal of Pharmacopuncture*] **把脉象与血管年龄指标放在一起研究的方案** 作者计划在同一次观察中记录双侧桡动脉信号，对照传统脉诊特征和血管指标。文章描述后续验证计划，尚不能提供指标性能。 [[DOI](https://doi.org/10.3831/kpi.2026.29.2.155)] [[Europe PMC](https://europepmc.org/article/MED/42368505)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42368505/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13303343/)]
 - [*proceedings-article*] **Multimodal TCM Seven-Emotion Recognition: A Three-Modality Joint Consultation Framework Based on LLMs and Cross-Attention Fusion** 该七情识别框架在IEMOCAP的10593个样本上宏观F1为87.6%，再用冻结的大语言模型把神经预测写成中医辨证报告。 [Zhejiang University of Technology] [[DOI](https://doi.org/10.1145/3829441.3829486)]
@@ -81,7 +82,7 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 51</summary>
+<summary>2025 · 52</summary>
 
 - [*Transl Pediatr*] **儿童过敏性鼻炎的寒热证分类** 391 名儿童中，寒证 92 名、热证 299 名。研究用 176 名训练，另外 215 名测试多模态分类模型。 [[DOI](https://doi.org/10.21037/tp-2025-397)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41502884/)] [[Europe PMC](https://europepmc.org/article/MED/41502884)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12771228/)]
 - [*NPJ Digit Med*] **TongVMoe 如何同时识别舌象和肝纤维化** 研究用 1,601 名患者的 2,202 张图训练多任务模型，同时处理肝纤维化分类和七项舌象识别。 [[DOI](https://doi.org/10.1038/s41746-025-02246-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41419633/)] [[Europe PMC](https://europepmc.org/article/MED/41419633)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12827268/)]
@@ -129,6 +130,7 @@
 - [*Medical Engineering & Physics*] **TPC-GCN：中医脉象分类** 先用改进的 SMOTE 扩充脉象样本，再提取多域特征，用图卷积网络做中医脉象分类。 [[DOI](https://doi.org/10.1016/j.medengphy.2025.104401)]
 - [*Sci Data*] **TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition** TCMP-300 收录 300 类药用植物的 52,089 张图像。团队用视觉模型筛选网络图片，再由人工复核。论文在其验证条件下报告 89.64% 分类准确率。 [[DOI](https://doi.org/10.1038/s41597-025-05522-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40634310/)] [[Europe PMC](https://europepmc.org/article/MED/40634310)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12241305/)] [[数据集](https://doi.org/10.6084/m9.figshare.29432726.v2)]
 - [*arXiv*] **TCDiff** 三联级联扩散模型生成高保真多模态中医EHR，并构建**TCM-SZ1**基准数据集 [[论文](https://arxiv.org/abs/2508.01615)]
+- [*arXiv*] **Memory-SAM 如何自动勾出舌体边界** 从标注示例中找一张相似舌照，自动给 SAM2 标出舌体内外的参考点。600 张测试照片中，规范拍摄与自然场景各 300 张。混合测试集的平均交并比为 0.9863。 [[论文](https://arxiv.org/abs/2510.15849)] [[核对版本](https://arxiv.org/abs/2510.15849v3)] [[代码](https://github.com/jw-chae/memory-sam)] [[代码版本](https://github.com/jw-chae/memory-sam/tree/d601af9205358f68e79782c9eb60935f92cbccd6)] [[数据集](https://huggingface.co/datasets/Mark-CHAE/SM-Tongue-Public-Original512)]
 - [*Front Neurosci*] **足三里和阳陵泉对应的脑网络怎样比较** 研究把两个位置接近的穴位分别映射到功能连接网络，再与常见脑网络和神经递质分布图比较。 [[DOI](https://doi.org/10.3389/fnins.2025.1740153)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41601526/)] [[Europe PMC](https://europepmc.org/article/MED/41601526)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12833230/)]
 - [*Zhongguo Zhen Jiu*] **腹部图像中的多任务定位研究** 论文用多任务卷积网络研究腹部图像的标志点与定位任务。适合与手部、耳部等不同图像场景对读。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40097227/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20240207-0003)] [[Europe PMC](https://europepmc.org/article/MED/40097227)]
 - [*Sci Rep*] **Chinese herbal medicine recognition network based on knowledge distillation and cross-attention** ShuffleCANet 结合知识蒸馏和交叉注意力，在 NB-TCM-CHM 的 20 类药材上评估。作者报告准确率和 F1 均为 98.8%，复核时要确认网络图与实拍图如何划分。 [[DOI](https://doi.org/10.1038/s41598-025-85697-6)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39799240/)] [[Europe PMC](https://europepmc.org/article/MED/39799240)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11724962/)] [[评测数据](https://data.mendeley.com/datasets/2kjmzjyrmd/2)]
@@ -141,7 +143,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 38</summary>
+<summary>2024 · 39</summary>
 
 - [*Front Plant Sci*] **A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification** 研究处理的是中药显微图像。作者用分割和重组来补充样本较少的类别，再结合深浅层注意力识别细小、模糊或不完整的特征。 [[DOI](https://doi.org/10.3389/fpls.2024.1442968)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39678011/)] [[Europe PMC](https://europepmc.org/article/MED/39678011)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11637872/)]
 - [*IEEE Trans Neural Syst Rehabil Eng*] **脑电频谱中的节律和背景怎样分开** 研究分别估计有明显周期的脑电活动和没有固定周期的背景变化，比较两者在不同区域的分布。 [[DOI](https://doi.org/10.1109/tnsre.2024.3492014)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39499594/)] [[Europe PMC](https://europepmc.org/article/MED/39499594)]
@@ -171,6 +173,7 @@
 - [*IEEE ECBIOS*] **高血压的中医面色分类** 建立用于高血压的中医面色分类模型。 [[DOI](https://doi.org/10.1109/ecbios61468.2024.10885481)]
 - [*Digital Chinese Medicine*] **面色与体型的中医体质图像辨识** 给健康人拍全身站立照，按中医体质量表标上体质。面色和体型用颜色空间和局部二值模式提取，全身图像再用双分支网络提取深度特征，合在一起用随机森林辨认体质。准确率 0.842，精确率 0.868，F1 0.790。 [[DOI](https://doi.org/10.1016/j.dcmed.2024.09.002)]
 - [*Bioengineering*] **面向糖尿病的中医脉诊卷积神经网络** 整理脉诊信号供卷积神经网络使用，以提高中医脉诊判断糖尿病的一致性。脉诊长期依赖指下感觉，重复性差。 [[DOI](https://doi.org/10.3390/bioengineering11060561)]
+- [*中国中医药信息杂志*] **怎样把面部图像测量值连到辨证术语？** 研究者把书籍、标准文献和 30 位社区体检者的图像信息放在一起，结合专家判读建立了 194 个节点、361 条关系的图谱。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120241200657398)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202311005)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=012&activeYear=2024&prePage=2&page=2&titleAuthor=)]
 - [*IEEE ITNEC*] **统计特征与 MobileViT 的中医面色分类** 用统计特征和 MobileViT 做中医面色自动分类。 [[DOI](https://doi.org/10.1109/itnec60942.2024.10733073)]
 - [*HKBU doctoral thesis*] **Research and Development of Smartphone Tongue Imaging Technologies for Traditional Chinese Medicine Telehealth** 王之纯的博士论文研究如何用智能手机采集舌象，用于远程中医服务。校方记载导师为张世平，授予学位日期为 2024 年 8 月 28 日。 [香港浸会大学] [[HKBU](https://scholars.hkbu.edu.hk/en/studentTheses/research-and-development-of-smartphone-tongue-imaging-technologie/)]
 - [*Front Physiol*] **舌照与临床信息联合分析糖尿病足的研究** 研究纳入 391 人，其中 267 人为糖尿病足患者。论文比较舌照、临床信息和两者结合的分类表现，配套数据页列出可用的数值特征。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39691096/)] [[DOI](https://doi.org/10.3389/fphys.2024.1473659)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11649646/)] [[数据](https://doi.org/10.57760/sciencedb.17163)] [[Europe PMC](https://europepmc.org/article/MED/39691096)]

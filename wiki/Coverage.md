@@ -13,31 +13,32 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 683 | 获取条件 Access 683 · 许可备注 Licence notes 683 | 缺访问说明 0 · 缺许可备注 0 |
-| [模型与产品 · Models](Models.md) | 190 | HF 目录 84 条，84 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 571 | 同族号 569 | 族号待查 2 |
-| [人物 · People](People.md) | 695 | 单列校方导师依据 299 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2640 | 附代码 82 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 335 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [数据 · Data](Datasets.md) | 691 | 获取条件 Access 691 · 许可备注 Licence notes 691 | 缺访问说明 0 · 缺许可备注 0 |
+| [模型与产品 · Models](Models.md) | 191 | HF 目录 84 条，84 条有版本号 | 核实底座、分片和独立评测 |
+| [专利 · Patents](Patents.md) | 571 | 同族号 571 | 族号待查 0 |
+| [人物 · People](People.md) | 701 | 单列校方导师依据 301 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2719 | 附代码 83 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 349 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 196 | 课程来源 | 核开课期与登录限制 |
 | [专业资料 · References](Expert.md) | 193 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 569 patents. 299 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 571 patents. 301 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
 ## 同族待查 · Missing family IDs
 
-点击编号查主文献的 Family 栏，先按族号与申请号排重，再补关联公开号。
+本目录中的专利均已登记同族号。各国后续公开与法律状态仍需单独核对。 / Each listed patent has a family ID. National publications and legal status require separate checks.
 
-- [CN123299704A](https://patents.google.com/patent/CN123299704A/zh) · [JP6341562B2](https://patents.google.com/patent/JP6341562B2/ja)
 
 <a name="catalog-topic-3"></a>
 
 ## 来源与下一批 · Sources and next searches
+
+[评测样本与指标 · Evaluation units](../data/research/2026-12-29-evaluation-units.md) · [16 篇选读 · RIS](../data/citations/evaluation-units.ris) · [BibTeX](../data/citations/evaluation-units.bib) · [18 份数据库登记 · Database sources](../data/research/2026-12-29-database-sources.md)
 
 [四诊、电子鼻与药材图像 · Signals and herbal identification](../data/research/2026-12-29-four-examinations.md) · [14 篇选读 · RIS](../data/citations/four-examinations.ris) · [BibTeX](../data/citations/four-examinations.bib)
 
@@ -59,7 +60,7 @@ Priorities include regional model hubs, publication updates, library editions, i
 Each entry has access and rights notes. Some require an application or have only a paper available.
 
 <details>
-<summary>论文可查，数据入口待确认 · Find a current data source · 14</summary>
+<summary>论文可查，数据入口待确认 · Find a current data source · 16</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
@@ -67,21 +68,23 @@ Each entry has access and rights notes. Some require an application or have only
 | Acusynth 选穴频率资料 | 2026-12-27 |  [[论文](https://doi.org/10.1089/acu.2024.0048)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39712517/)] [[学校档案](https://khu.elsevierpure.com/en/publications/front-mu-and-back-shu-acupoint-selection-patterns-data-mining-and/)] |
 | HIT 2.0 草药成分靶点库 | 2026-12-27 |  [[网站](http://hit2.badd-cao.net/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/)] [[DOI](https://doi.org/10.1093/nar/gkab1011)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34986599/)] [[初版论文](https://doi.org/10.1093/nar/gkq1165)] |
 | LTM-TCM 中西医分子表型链接库 | 2026-12-27 |  [[原网站](http://cloud.tasly.com/#/tcm/home)] [[DOI](https://doi.org/10.1016/j.phrs.2022.106185)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35306140/)] |
-| SuperTCM 中药生物文化数据库 | 2026-12-27 |  [[原网站](http://tcm.charite.de/supertcm)] [[论文](https://europepmc.org/article/MED/34656056)] [[DOI](https://doi.org/10.1016/j.biopha.2021.112315)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34656056/)] |
+| TCMSID 中药代表成分数据库 | 2026-12-29 |  [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/8401)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9805110/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36587232/)] |
+| SuperTCM 中药生物文化数据库 | 2026-12-29 |  [[原网站](http://tcm.charite.de/supertcm)] [[论文](https://europepmc.org/article/MED/34656056)] [[DOI](https://doi.org/10.1016/j.biopha.2021.112315)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34656056/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/7838)] |
 | TCMAnalyzer 中药化学信息学分析平台 | 2026-12-27 |  [[原网站](http://www.rcdd.org.cn/tcmanalyzer)] [[论文](https://pubmed.ncbi.nlm.nih.gov/29420025/)] [[DOI](https://doi.org/10.1021/acs.jcim.7b00549)] |
-| YaTCM 中药方剂–成分–靶点库 | 2026-12-27 |  [[原网站](http://cadd.pharmacy.nankai.edu.cn/yatcm/home)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6280608/)] [[DOI](https://doi.org/10.1016/j.csbj.2018.11.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30546860/)] |
+| YaTCM 中药方剂–成分–靶点库 | 2026-12-29 |  [[原网站](http://cadd.pharmacy.nankai.edu.cn/yatcm/home)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6280608/)] [[DOI](https://doi.org/10.1016/j.csbj.2018.11.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30546860/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/6220)] |
 | TCM-Mesh 中药网络药理学分析库 | 2026-12-27 |  [[原网站](http://mesh.tcm.microbioinformatics.org/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/)] [[DOI](https://doi.org/10.1038/s41598-017-03039-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28588237/)] |
-| CEMTDD 中国少数民族传统药物数据库 | 2026-12-27 |  [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/)] [[DOI](https://doi.org/10.18632/oncotarget.3789)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25970778/)] |
-| 韩国多中心四象体质资料库 | 2026-12-27 |  [[建库论文](https://doi.org/10.1186/s12906-015-0553-3)] [[融合研究](https://link.springer.com/article/10.1186/1472-6882-12-85)] [[2012 年建库概述](https://doi.org/10.7730/jscm.2012.24.2.047)] |
-| PharmDB-K | 2026-12-27 |  [[论文](https://doi.org/10.1371/journal.pone.0142624)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640719/)] [[原网站](http://pharmdb-k.org/)] |
-| CVDHD 心血管病本草数据库 | 2026-12-27 |  [[原网站](http://pkuxxj.pku.edu.cn/CVDHD)] [[DOI](https://doi.org/10.1186/1758-2946-5-51)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24344970/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3878363/)] |
-| TCM Database@Taiwan 中药三维结构库 | 2026-12-27 |  [[原网站](http://tcm.cmu.edu.tw/)] [[论文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015939)] [[DOI](https://doi.org/10.1371/journal.pone.0015939)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21253603/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3017089/)] [[应用研究撤稿公告](https://doi.org/10.1371/journal.pcbi.1014363)] |
-| TCMGeneDIT 中药–基因–疾病文本挖掘库 | 2026-12-27 |  [[原网站](http://tcm.lifescience.ntu.edu.tw/)] [[论文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584015/)] [[DOI](https://doi.org/10.1186/1472-6882-8-58)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18854039/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584015/)] |
+| CEMTDD 中国少数民族传统药物数据库 | 2026-12-29 |  [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/)] [[DOI](https://doi.org/10.18632/oncotarget.3789)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25970778/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/4219)] |
+| 韩国多中心四象体质资料库 | 2026-12-27 |  [[建库论文](https://doi.org/10.1186/s12906-015-0553-3)] [[融合研究](https://link.springer.com/article/10.1186/1472-6882-12-85)] [[2012 年建库概述](https://doi.org/10.7730/jscm.2012.24.2.047)] [[2013 年机构介绍](https://kiom.re.kr/board.es?act=view&bid=0018&list_no=3093&mid=a10502010000&tag=)] |
+| PharmDB-K | 2026-12-29 |  [[论文](https://doi.org/10.1371/journal.pone.0142624)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640719/)] [[原网站](http://pharmdb-k.org/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/4441)] |
+| CVDHD 心血管病本草数据库 | 2026-12-29 |  [[原网站](http://pkuxxj.pku.edu.cn/CVDHD)] [[DOI](https://doi.org/10.1186/1758-2946-5-51)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24344970/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3878363/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/4292)] |
+| TCM Database@Taiwan 中药三维结构库 | 2026-12-29 |  [[原网站](http://tcm.cmu.edu.tw/)] [[论文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015939)] [[DOI](https://doi.org/10.1371/journal.pone.0015939)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21253603/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3017089/)] [[应用研究撤稿公告](https://doi.org/10.1371/journal.pcbi.1014363)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/4554)] |
+| RDF-TCM 中医药关联数据 | 2026-12-29 |  [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/4801)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936390/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20663193/)] |
+| TCMGeneDIT 中药–基因–疾病文本挖掘库 | 2026-12-29 |  [[原网站](http://tcm.lifescience.ntu.edu.tw/)] [[论文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584015/)] [[DOI](https://doi.org/10.1186/1472-6882-8-58)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18854039/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584015/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/3846)] |
 
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 45</summary>
+<summary>使用前需核对发布页 · Check with the provider · 49</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
@@ -106,6 +109,7 @@ Each entry has access and rights notes. Some require an application or have only
 | AcuGRL 穴位与疾病表型关系图 | 2026-12-26 |  [[DOI](https://doi.org/10.21227/k31k-0335)] [[发布页](https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity)] |
 | 针刺提插与捻转的三维动作追踪数据 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)] |
 | AcuSim | 2026-12-28 |  [[论文](https://doi.org/10.1038/s41597-025-04934-9)] [[Dryad](https://doi.org/10.5061/dryad.zs7h44jkz)] [[示例与读取代码](https://github.com/ZoeApokalypse/acuSim)] [[版本目录](https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c)] [[第 6 版清单](https://datadryad.org/api/v2/versions/355967/files)] |
+| HERB 2.0 本草组鉴 | 2026-12-29 |  [[网站](http://herb.ac.cn/v2)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701625/)] [[DOI](https://doi.org/10.1093/nar/gkae1037)] [[HERB v1](https://doi.org/10.1093/nar/gkaa1063)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39558177/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/7435)] |
 | OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系） | 2026-12-28 |  [[代码](https://github.com/OpenTCM01/OpenTCM)] [[论文](https://arxiv.org/abs/2504.20118)] [[仓库许可](https://github.com/OpenTCM01/OpenTCM/blob/52cefa4267f7d6ee06d0fefea405894bae015b05/LICENSE)] |
 | 20 味常用中药知识图谱 | 2026-12-27 |  [[DOI](https://doi.org/10.57760/sciencedb.21294)] [[发布页](https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8)] |
 | 标准化舌象病理标注数据集 | 2026-12-28 |  [[论文](https://arxiv.org/abs/2507.18288)] [[数据](https://doi.org/10.5061/dryad.1c59zw48r)] [[代码](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset)] [[期刊论文](https://doi.org/10.62762/bish.2026.303296)] [[期刊配套项目](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)] [[DataCite](https://api.datacite.org/dois/10.5061/dryad.1c59zw48r)] [[提交目录](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset/tree/cec2d7f9d25db08453a5e1178412bca538de0cec)] [[提交目录 2](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset/tree/80efa13e848095780d3411e1288cbbcfaa930ca5)] |
@@ -120,6 +124,7 @@ Each entry has access and rights notes. Some require an application or have only
 | TongueImage 复杂背景舌体分割资料 | — |  [[数据集](https://data.mendeley.com/datasets/ch5j8c8vg3/1)] [[DOI](https://doi.org/10.17632/ch5j8c8vg3.1)] |
 | TongueSet3 舌像分割标注 | 2026-12-27 |  [[发布说明](https://github.com/cshan-github/TongueSAM)] [[论文](https://arxiv.org/abs/2308.06444v3)] |
 | CBLUE 中文生物医学语言理解评测 | 2026-12-28 |  [[论文](https://aclanthology.org/2022.acl-long.544/)] [[代码](https://github.com/CBLUEbenchmark/CBLUE)] [[版本说明](https://github.com/CBLUEbenchmark/CBLUE/blob/6a2c54f6a69265a33181c752a5350277149b8883/README.md)] |
+| 韩国韩医学研究院临床信息库 KDC | 2026-12-29 |  [[机构服务目录](https://kiom.re.kr/board.es?bid=0002&mid=a10205000000)] [[研究中的申请说明](https://www.mdpi.com/2218-273X/12/11/1604)] [[原入口](https://kdc.kiom.re.kr/)] |
 | 12 类药用花卉图像分类数据 | — |  [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[论文](https://doi.org/10.1016/j.dib.2021.107655)] |
 | 郄门穴与周围位置的血流灌注记录 | 2026-12-27 |  [[DOI](https://doi.org/10.6084/m9.figshare.16968352.v1)] [[登记页](https://figshare.com/articles/dataset/Dataset_of_Blood_Perfusion_Changes_at_PC4_and_its_Surrounding_Points_Induced_by_Acupuncture_and_moxibustion/16968352/1)] |
 | 中医药中英术语数据集 | 2026-12-28 |  [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)] [[版本 DOI](https://doi.org/10.57760/sciencedb.j00001.00213)] [[来源说明](https://www.scidb.cn/en/detail?dataSetId=798559406290632704)] |
@@ -129,7 +134,9 @@ Each entry has access and rights notes. Some require an application or have only
 | 上海老年住院患者舌照的 IEEE 数据集登记 | 2026-12-28 |  [[IEEE DataPort](https://ieee-dataport.org/open-access/labeled-dataset-tongue-images)] [[登记 1](https://doi.org/10.21227/azdg-sb30)] [[登记 2](https://doi.org/10.21227/knp5-0e73)] |
 | 上海老年住院患者舌照的 IEEE 样例登记 | 2026-12-28 |  [[IEEE DataPort](https://ieee-dataport.org/open-access/sample-labeled-dataset-tongue-images)] [[登记 1](https://doi.org/10.21227/6rd3-k325)] [[登记 2](https://doi.org/10.21227/90cb-wy23)] [[登记 3](https://doi.org/10.21227/mtt8-q366)] [[登记 4](https://doi.org/10.21227/t9qt-f241)] |
 | 中医药知识服务平台 | 2026-12-27 |  [[网站](https://www.tcmkb.cn/)] [[分中心介绍](https://www.ckcest.cn/entry/center/tcm)] |
-| TCMID 2.0 中医药整合数据库 | 2026-12-28 |  [[原网站](http://www.megabionet.org/tcmid/)] [[数据](https://zenodo.org/records/8066910)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)] [[DOI](https://doi.org/10.1093/nar/gkx1028)] [[初版论文](https://doi.org/10.1093/nar/gks1100)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29106634/)] |
+| TCMID 2.0 中医药整合数据库 | 2026-12-28 |  [[原网站](http://www.megabionet.org/tcmid/)] [[数据](https://zenodo.org/records/8066910)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)] [[DOI](https://doi.org/10.1093/nar/gkx1028)] [[初版论文](https://doi.org/10.1093/nar/gks1100)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29106634/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/437)] |
+| KMPEDIA 韩医临床知识与术语检索 | 2026-12-29 |  [[机构服务目录](https://kiom.re.kr/board.es?bid=0002&mid=a10205000000)] [[机构介绍](https://kiom.re.kr/board.es?act=view&bid=0018&list_no=2081&mid=a30303000000&tag=)] [[检索入口](https://www.kmpedia.kr/)] |
+| TM-MC 东北亚传统药物成分库 | 2026-12-29 |  [[网站](https://tm-mc.kr)] [[原网站](http://informatics.kiom.re.kr/compound/)] [[DOI](https://doi.org/10.1186/s12906-015-0758-5)] [[2.0论文](https://doi.org/10.1186/s12906-023-04331-y)] [[下载](https://tm-mc.kr/download.jsp)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/9081)] |
 
 </details>
 
