@@ -3,7 +3,34 @@
 import unittest
 
 import build_readme
+from validate_catalog import valid_isbn, validate_book_identifiers
 from validate_catalog import validate_kyoto_records, validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
+
+
+class BibliographicIdentifiers(unittest.TestCase):
+    def test_isbn10_and_isbn13(self):
+        for number in ("9290611057", "0-8044-2957-X", "978-92-4-001796-2", "9789290612483"):
+            with self.subTest(number=number):
+                self.assertTrue(valid_isbn(number))
+
+    def test_bad_check_digit_and_invalid_forms(self):
+        for number in ("9789290612487", "9789240017961", "9290611058", "9770000000001",
+                       "0000000X00", "929061105", None, 9789240017962):
+            with self.subTest(number=number):
+                self.assertFalse(valid_isbn(number))
+
+    def test_citation_note_can_preserve_an_invalid_source_field(self):
+        errors = []
+        validate_book_identifiers([dict(id="book", paperback_isbn="9789290612483",
+                                        catalogue_identifier_note="PDF lists 9789290612487")], errors)
+        self.assertFalse(errors)
+
+    def test_bad_format_identifies_the_edition(self):
+        errors = []
+        validate_book_identifiers([dict(id="book", isbn="9789240017962",
+                                        print_isbn="9789240017978")], errors)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("book: check print_isbn", errors[0])
 
 
 class KyotoHoldingTests(unittest.TestCase):

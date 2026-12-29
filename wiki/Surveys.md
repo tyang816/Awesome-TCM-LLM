@@ -2,14 +2,14 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 316 篇，按年份排列。
+共 319 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
 <a name="catalog-year-2026"></a>
 
 <details>
-<summary>2026 · 150</summary>
+<summary>2026 · 151</summary>
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -125,6 +125,7 @@
 - [*Naunyn Schmiedebergs Arch Pharmacol*] **黄芩苷的食品研究和药理研究分别看什么** 综述从不同应用场景梳理黄芩苷的理化性质、制剂研究与应用限制，包括水溶性等问题。 [[DOI](https://doi.org/10.1007/s00210-025-04523-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40932545/)] [[Europe PMC](https://europepmc.org/article/MED/40932545)]
 - [*Chinese Science Bulletin*] **面向临床的中西药联用安全性数智评价** 中西药联用的不良反应隐匿、机制复杂，且个体差异大。文章提出一条从智能预测、风险识别、机制验证到数智决策的评价路径，覆盖用药前预警和用药中识别。 [[DOI](https://doi.org/10.1360/csb-2026-0084)]
 - [*世界科学技术-中医药现代化*] **陈芷芊等：基于人工智能构建名老中医诊疗模型的困点堵点和突破路径** 陈芷芊、邓诗敏、傅昊阳、王国、徐飞龙、钟涛、曾宇平在《世界科学技术-中医药现代化》2026年第8期（2562—2569页）发表的论文，讨论基于大模型构建名老中医诊疗算法时面临的主要问题，包括多模态数据整合难、术语标准化不足、技术逻辑冲突、理论方法隔阂以及应用落地障碍，并提出多模态数据治理、中医辨证逻辑可计算化、小样本学习、理论范式重构及人机协同诊疗体系优化等… [广州中医药大学，广东省中医院] [[DOI](https://doi.org/10.11842/wst.20250626002)] [[国家科技期刊平台](https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120261000469739)]
+- [*J Integr Med*] **跨专业医疗团队如何分配中医师的工作** 范围综述纳入 31 篇文献，归纳出八类工作，涵盖症状管理、康复支持等。阅读时可以按场景追问谁负责评估、谁跟进。 [[DOI](https://doi.org/10.1016/j.joim.2025.11.004)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41242889/)] [[Europe PMC](https://europepmc.org/article/MED/41242889)]
 - [*环球中医药*] **赵新妍等：人工智能在中医领域的发展及挑战:从数据驱动到人机协同的数智化新范式** 赵新妍、张秉睿、沈洋在《环球中医药》2026年第19卷第6期第1150—1157页发表《人工智能在中医领域的发展及挑战:从数据驱动到人机协同的数智化新范式》（英文题名 The development and challenges of artificial intelligence in the field of traditional Chinese me… [北京中医药大学东直门医院] [[论文](https://opaj.napstic.cn/periodicalArticle/0120260702012447)] [[DOI](https://doi.org/10.3969/j.issn.1674-1749.2026.06.002)]
 - [*中国中药杂志*] **许海玉、杨洪军等 2026：中医药数字人：中药整合药理学2.0的创新引擎（中国中药杂志）** 许海玉、李森、滕丹、张明波、赵彦辉、王萍、杨洪军在《中国中药杂志》2026年第51卷第16期4517–4536页发表《中医药数字人：中药整合药理学2.0的创新引擎》（英文题名 TCM digital human: an innovation engine driving TCM integrative pharmacology 2.0，DOI 10。 [辽宁中医药大学，辽宁何氏医学院人工智能与大数据学院，中国中医科学院中药研究所，中国中医科学院] [[论文](https://opaj.napstic.cn/periodicalArticle/0120260903164033)] [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20260522.401)]
 - [*Crit Rev Food Sci Nutr*] **西红花掺混研究综述如何比较检测办法** 系统综述汇总 23 项研究，比较常见掺混类型、检测方法及验证条件。 [[DOI](https://doi.org/10.1080/10408398.2025.2544767)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40792566/)] [[Europe PMC](https://europepmc.org/article/MED/40792566)]
@@ -224,9 +225,10 @@
 <a name="catalog-year-2024"></a>
 
 <details>
-<summary>2024 · 22</summary>
+<summary>2024 · 23</summary>
 
 - [*Int J Gen Med*] **中医机器学习研究的文献计量回顾** 作者分析 474 份文献，追踪 2000 至 2023 年的发文变化。适合了解领域演变和研究分布，发文数量不能用来比较模型表现。 [[DOI](https://doi.org/10.2147/ijgm.s495663)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39588057/)] [[Europe PMC](https://europepmc.org/article/MED/39588057)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11586268/)]
+- [*Am J Chin Med*] **针灸安全综述如何区分不同的不良事件** 作者整理了文献报告的轻微与严重事件，讨论如何描述事件类型、可能原因和风险控制。可用来检查教学案例是否记录了风险。 [[DOI](https://doi.org/10.1142/s0192415x24500617)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39460372/)] [[Europe PMC](https://europepmc.org/article/MED/39460372)]
 - [*Chemical Science*] **AI empowering traditional Chinese medicine?** Zhilin Song、Guanxing Chen、Calvin Yu‐Chian Chen 等于 2024.10.23 发表在 Chemical Science 的中医药综述论文（开放获取），围绕“AI empowering traditional Chinese medicine?”展开系统研究与分析。 [Peking University，Sun Yat-sen University，Asia University，China Medical University Hospital] [[DOI](https://doi.org/10.1039/d4sc04107k)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39355231/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440359/)] [[PDF](https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc04107k)]
 - [*Guidelines and Standards of Chinese Medicine*] **怎样从中医病案中提取可复查的知识** 综述回顾病案数字化和知识发现，关注如何从诊疗记录中找出便于解释的规律。 [[DOI](https://doi.org/10.1097/gscm.0000000000000035)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.1097/gscm.0000000000000035)]
 - [*Heliyon*] **中医人工智能研究主题如何变化** 这项文献计量研究通过发文和研究主题分布梳理中医 AI 发展，用于寻找相关工作和检索关键词。 [[DOI](https://doi.org/10.1016/j.heliyon.2024.e37439)] [[Europe PMC](https://europepmc.org/article/MED/39315188)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39315188/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11417164/)]
@@ -488,9 +490,10 @@
 <a name="catalog-year-2004"></a>
 
 <details>
-<summary>2004 · 1</summary>
+<summary>2004 · 2</summary>
 
 - [*J Altern Complement Med*] **早期中医药在线数据库和期刊目录** 作者将当时的网络资源分成数据库、综合期刊、针灸期刊、医学史与哲学四组。 [[DOI](https://doi.org/10.1089/acm.2004.10.1123)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15674011/)] [[Europe PMC](https://europepmc.org/article/MED/15674011)]
+- [*Acupunct Med*] **针灸从业者怎样记录继续学习** 这篇英国综述把继续教育、职业登记和再认证放在一起讨论，关注已经把针灸纳入日常工作的医务人员。 [[DOI](https://doi.org/10.1136/aim.22.2.75)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15253583/)] [[Europe PMC](https://europepmc.org/article/MED/15253583)]
 
 </details>
 

@@ -668,6 +668,7 @@ hf-medchatzh:
 hf-baize:
   title_en: Baize
   summary_en: The publisher provides 16-bit and 4-bit releases for each of V1, V2 and V3. Compare quantisation within a generation and check training data terms separately.
+  name_en: Baize TCM language model
 atcmd-bench:
   summary_en: First agentic TCM diagnosis benchmark, evaluating LLMs through multi-agent simulated consultations.
   orgs_en:
@@ -2353,6 +2354,7 @@ ds-ccmq-score:
   summary_en: SAS code, SPSS syntax, and an Excel test sheet for scoring the Constitution in Chinese Medicine Questionnaire. Released January 2021, CC BY 4.0.
 who-tcm-terms-2022:
   summary_en: The 453-page WHO terminology published in 2022 provides common definitions and English forms. Keep synonyms, context and publication year when evaluating model translations.
+  name_en: WHO international standard terminologies on traditional Chinese medicine
 wujutong-skill:
   summary_en: A warm-disease skill set drawn from Wenbing Tiaobian, Yiyi Bingshu, Wu Jutong's case records, and Wenre Jingwei, set beside six-meridian formula patterns. The repository description lists 359 cases and 22 warm-disease formulas, using sanjiao and wei-qi-ying-xue.
 aconite-tci:
@@ -2422,7 +2424,8 @@ tcm-constitution-gguf:
 tcmdata:
   summary_en: An R package for target-oriented network pharmacology and AI-assisted interpretation in traditional Chinese medicine. Current Molecular Pharmacology, 2026.
 who-wpro-tm-2007:
-  summary_en: The WHO Western Pacific publication dates to 2007. Its electronic ISBN is 9789290612487 with 356 numbered pages. Check regional, linguistic and subject scope before comparing later standards.
+  summary_en: The 2007 Western Pacific terminology volume has 356 numbered pages. Use IRIS handle 10665/206952 for the digital copy. Compare languages, regions and scope before aligning editions.
+  name_en: WHO international standard terminologies on traditional medicine in the Western Pacific Region
 syndrome-element-term-map:
   summary_en: Maps clinical wordings of TCM syndromes onto standard syndrome names with syndrome-element knowledge. Information Science, 2025, volume 43, issue 7.
 ds-tcm-diagcommit:
@@ -5231,8 +5234,8 @@ course-cdutcm-wenbing:
   summary_en: A national Smart Education Platform / XuetangX open course on Warm Disease (Wenbing), taught by Feng Quansheng, Guo Yinling, Zheng Xiuli, Wang Haozhong, Liu Xiyang, Wang Baojia and Wu Wenjun of Chengdu University of Traditional Chinese Medicine. The official page describes it as a core clinical-foundations course and one of the four TCM classical courses, covering basic concepts of warm disease and defence-qi-nutrient-blood and triple-energizer pattern differentiation. It also states that the school's Wenbing discipline is a first-batch National Administration of TCM key discipline and a Sichuan first-class blended course, and that the course went online on Zhihuishu in 2015, with a MOOC platform built in 2020. The official platform page was opened in this pass. The current term runs from 23 July 2026 to 12 January 2027 and is listed as in session. The year is recorded as 2015 from the first online offering stated on the page. This is a formal university open course, distinct
     from the already catalogued Beijing University of Chinese Medicine Wenbing MOOC.
 course-cdutcm-acupuncture:
-  summary_en: A national Smart Education Platform / XuetangX open course on Acupuncture and Moxibustion, taught by Liang Fanrong, Zeng Fang, Wu Ping, Zhu Yihui, Yang Jie, Zhou Haiyan and Chen Jiao of Chengdu University of Traditional Chinese Medicine. The official page describes it as a required clinical-foundations course on meridians, acupoints and needling and moxibustion methods, covering channel pathways, point location and indications, needling, moxibustion and cupping, and the acupuncture treatment of conditions in internal medicine, gynaecology, paediatrics, ENT and orthopaedics. It names the 13th Five-Year Plan textbook Acupuncture and Moxibustion, edited by Liang Fanrong and Wang Hua and published by China Press of Traditional Chinese Medicine in August 2006. The official platform page was opened in this pass. The current term runs from 23 July 2026 to 12 January 2027 and is listed as in session; the page update date is 26 November 2026. No earlier online term is recorded on the
-    page, so the year is provisionally 2026. This is a formal university open course; it had previously been held back because the XuetangX page alone did not yield a verifiable current-term record.
+  summary_en: A national Smart Education Platform / XuetangX open course on Acupuncture and Moxibustion, taught by Liang Fanrong, Zeng Fang, Wu Ping, Zhu Yihui, Yang Jie, Zhou Haiyan and Chen Jiao of Chengdu University of Traditional Chinese Medicine. The official page describes it as a required clinical-foundations course on meridians, acupoints and needling and moxibustion methods, covering channel pathways, point location and indications, needling, moxibustion and cupping, and the acupuncture treatment of conditions in internal medicine, gynaecology, paediatrics, ENT and orthopaedics. It names the 13th Five-Year Plan textbook Acupuncture and Moxibustion, edited by Liang Fanrong and Wang Hua and published by China Press of Traditional Chinese Medicine in August 2006. The official platform page was opened in this pass. The current term runs from 23 July 2026 to 12 January 2027 and is listed as in session; the page update date is 26 November 2026. No earlier online term is recorded on the page, so the year is provisionally 2026. This is a formal university open course; it had previously been held back because the XuetangX page alone did not yield a verifiable current-term record.
+  name_en: Acupuncture and Moxibustion at Chengdu University of Traditional Chinese Medicine
 course-cdutcm-elderly-nursing:
   summary_en: 'A national Smart Education Platform / XuetangX open course on Geriatric Nursing, taught by Gao Jing, Yang Jing, Wu Chenxi, Bai Dingxi, Yang Xiangyu and Liang Qingfang of Chengdu University of Traditional Chinese Medicine. The official page sets out four modules: general principles of geriatric nursing, nursing for common health problems and diseases in older people, and commonly used TCM nursing techniques, including moxa-stick moxibustion, salt ironing and cupping. It also states that the course leader served as chief editor of the national TCM-series planning textbook Geriatric Nursing published by China Press of Traditional Chinese Medicine. The official platform page was opened in this pass. The current term runs from 23 July 2026 to 12 January 2027 and is listed as in session. No earlier term is recorded on the page, so the year is provisionally 2026. This is a formal TCM-university open course with an explicit TCM nursing-technique module, distinct from the school''s
     TCM Geriatrics course.'
@@ -5580,8 +5583,8 @@ ds-tcmnp:
   summary_en: Both TCMNP deposits for tcmnetpharma use the label v1.3.0 and list 19 tables. Mirror file identifiers differ. Cite the specific deposit DOI and check upstream terms.
   orgs_en: '[''Haihe Laboratory of Modern Chinese Medicine, Tianjin University of Traditional Chinese Medicine'']'
 hf-deeppulse:
-  name_en: DeepPulse (深度把脉)
-  summary_en: DeepPulse 0.1 separates Instruct and Thinking releases. Each uses Qwen3-Next and lists 40 weight shards. Specify the chosen variant in comparisons.
+  name_en: DeepPulse 80B Instruct and Thinking
+  summary_en: Instruct and Thinking each have 40 shards totaling 159,358,036,600 bytes per release. Their file identifiers differ. A third party lists 11 GGUF files for each.
   orgs_en: '[''心语心言'', ''PneumaAI'']'
 news-202602-shaanxi-qinyao-mingfang:
   summary_en: The Shaanxi Medical Products Administration, Shaanxi Provincial Department of Science and Technology, Shaanxi Provincial Healthcare Security Administration, and Shaanxi Provincial Administration of Traditional Chinese Medicine jointly issued the Notice on Selecting the First Batch of Shaanxi Medical-Institution TCM Preparations as “Qin-Medicine Famous Formulas” (Shaanxi MPA Letter [2026] No. 74). The official disclosure page lists document index 116100007197081306/2026-00016, the Medical Products Administration as the issuing body, a signature date of 28 February 2026, status “in force,” a page publication time of 08:56 on 5 March 2026, and an active-disclosure marking. The notice is addressed to municipal science and technology bureaus, health commissions (TCM authorities), healthcare security bureaus, and market-regulation bureaus (MPA branches), as well as relevant medical institutions. It states that the four departments will jointly select a first batch of “Qin-Medicine
@@ -5937,8 +5940,8 @@ course-hnucm-formula-jiedu:
   summary_en: Hunan University of Chinese Medicine offers the course Interpreting Formulary Studies (Fangjixue Jiedu) on the National Smart Education Platform for Higher Education, with Zhihuishu as the offering platform. The instructors are Yuan Zhenyi, Yin Zhouan, Wen Lexi, Long Ling, Luo Chengyu, Zeng Meiyan and Mao Yanan. The platform page lists a term from 21 July 2026 to 20 January 2027 (27 weeks, currently in session), a page update date of 8 December 2026, and more than 20,000 learners. The course description says it restructures existing formulary textbooks around the principle that formulas follow treatment methods, replacing the conventional classification by effect with the eight methods (sweating, vomiting, purging, harmonizing, warming, clearing, reducing and tonifying; the vomiting method is not included), and emphasizes treating the same condition differently and different diseases similarly. The syllabus runs from an overview to sections such as the sweating method, covering
     formulas such as Mahuang Decoction, Guizhi Decoction, Xiao Qinglong Decoction, Yinqiao Powder and Sangju Decoction. This update opened the official platform course page. It is a formal university course, not the already catalogued formulary courses from Guangzhou, Zhejiang or Liaoning universities of Chinese medicine, and no video files were downloaded.
 course-cdutcm-tuina:
-  summary_en: Chengdu University of Traditional Chinese Medicine offers the course Tuina (Chinese therapeutic massage) on the National Smart Education Platform for Higher Education, with XuetangX as the offering platform. The instructors are Peng Dezhong, Feng Yue, Zhao Zhengyu, Zhu Jun, Su Chengguo and Shi Yunzhou. The platform page lists a term from 23 July 2026 to 12 January 2027 (25 weeks, currently in session), a page update date of 8 December 2026, and more than 20,000 learners. The description explains that tuina technique courses are mainly hands-on, so the MOOC filmed demonstrations of the techniques and divides the course into micro-lessons of about ten minutes. The syllabus covers the one-finger meditation pushing technique, rolling, kneading, pulling and pressing/rubbing techniques, then conditions such as stiff neck, cervical spondylosis, frozen shoulder, lumbar muscle strain, lumbar disc herniation and knee osteoarthritis, followed by pediatric tuina and a final examination.
-    This update opened the official platform course page. It is a formal university course, not the already catalogued tuina courses from Hunan University of Chinese Medicine, Zhejiang Chinese Medical University, or the pediatric tuina courses at Nanjing and Fujian, and no video files were downloaded.
+  summary_en: Chengdu University of Traditional Chinese Medicine offers the course Tuina (Chinese therapeutic massage) on the National Smart Education Platform for Higher Education, with XuetangX as the offering platform. The instructors are Peng Dezhong, Feng Yue, Zhao Zhengyu, Zhu Jun, Su Chengguo and Shi Yunzhou. The platform page lists a term from 23 July 2026 to 12 January 2027 (25 weeks, currently in session), a page update date of 8 December 2026, and more than 20,000 learners. The description explains that tuina technique courses are mainly hands-on, so the MOOC filmed demonstrations of the techniques and divides the course into micro-lessons of about ten minutes. The syllabus covers the one-finger meditation pushing technique, rolling, kneading, pulling and pressing/rubbing techniques, then conditions such as stiff neck, cervical spondylosis, frozen shoulder, lumbar muscle strain, lumbar disc herniation and knee osteoarthritis, followed by pediatric tuina and a final examination. This update opened the official platform course page. It is a formal university course, not the already catalogued tuina courses from Hunan University of Chinese Medicine, Zhejiang Chinese Medical University, or the pediatric tuina courses at Nanjing and Fujian, and no video files were downloaded.
+  name_en: Tuina at Chengdu University of Traditional Chinese Medicine
 course-gzucm-shanghan:
   summary_en: Guangzhou University of Chinese Medicine offers the course Treatise on Cold Damage (Shanghan Lun) on the National Smart Education Platform for Higher Education, with Xueyin Online as the offering platform. The teaching team is Li Saimei, Wang Baohua, Xu Sunjing, Liu Chaonan, Liu Min, Liu Shulin, Shen Chuangpeng, Zhu Zhangzhi, Wan Xiaogang, Fang Zhihui, Huang Kaiyan, Li Qiao, Zhang Zhe, Lu Weichi and Lin Yongkai. The platform page lists a term from 7 September 2026 to 24 February 2027 (25 weeks, currently in session), a page update date of 5 December 2026, and more than 20,000 learners. The description presents the course as a bridge from TCM theory to clinical practice, using interpretation of the classical text to help students master the six-channel pattern differentiation and treatment system, focusing on clinical thinking, and including original case discussions and exam questions; the page refers to a national-level TCM classics teaching team. The syllabus is organized
     into an introduction, the Taiyang, Yangming, Shaoyang, Taiyin, Shaoyin and Jueyin chapters, the chapters on sudden turmoil disorder and on yin-yang exchange and relapse after recovery, and an appendix. This update opened the official platform course page. It is a formal university course, not the already catalogued Shanghan Lun courses at Nanjing University of Chinese Medicine, Hubei University of Chinese Medicine or Hebei North University, and no video files were downloaded.
@@ -6335,7 +6338,9 @@ patent-cn123277661a:
 patent-cn123142873a:
   summary_en: A mapping between clinical expressions and standardized terms helps reconcile different names for the same concept.
   name_en: Processing text in traditional Chinese medicine
-course-njutcm-tuina-manipulation-mooc: Nanjing University of Chinese Medicine Tuina Manipulation Techniques (推拿手法学) course on China University MOOC.
+course-njutcm-tuina-manipulation-mooc:
+  summary_en: Nanjing University of Chinese Medicine Tuina Manipulation Techniques (推拿手法学) course on China University MOOC.
+  name_en: Tuina Manipulation Techniques at Nanjing University of Chinese Medicine
 course-bucm-qigong-intro-mooc: Beijing University of Chinese Medicine Introduction to TCM Qigong course on China University MOOC.
 course-gzucm-jinsanzhen-mooc: Guangzhou University of Chinese Medicine Lingnan acupuncture school Jin's Three-Needle therapy course on China University MOOC.
 course-gzucm-schools-cases: Guangzhou University of Chinese Medicine TCM Schools of Thought and Selected Medical Cases course on Xueyin Online.
@@ -6345,7 +6350,7 @@ course-cdutcm-needling-moxibustion-techniques:
   name_en: Needling and moxibustion techniques at Chengdu University of Traditional Chinese Medicine
 course-cdutcm-meridians-acupoints:
   summary_en: Chengdu University of TCM Meridians and Acupoints course on XuetangX.
-  name_en: 成都中医药大学《经络腧穴学》国家高等教育智慧教育平台与学堂在线课程（曾芳、梁繁荣等）
+  name_en: Meridians and Acupoints at Chengdu University of Traditional Chinese Medicine
 course-cdutcm-bone-setting: Chengdu University of TCM TCM Bone-setting (正骨学) course on XuetangX.
 expert-natcm-tcm-medical-technique-manual-2026: NATCM General Office notice issuing the TCM Medical Techniques Manual (2026 Edition) (国中医药综医政函〔2026〕212号), with 638-page official PDF.
 expert-iso-20255-2026-epimedium:
@@ -6409,7 +6414,9 @@ paper-traditional-chinese-medicine-in-the-treatment-of-2001-e000b536: 'Diabetes 
 surv-metabolomics-towards-understanding-traditional-c-2010-0c5f2d31: 'Planta Medica (2010.11.05, OA) TCM review: Metabolomics: Towards Understanding Traditional Chinese Medicine.'
 paper-psychiatry-in-traditional-chinese-medicine-1981-384e8ef4: 'The British Journal of Psychiatry (1981.05.01) TCM study: Psychiatry in Traditional Chinese Medicine.'
 surv-traditional-chinese-medicine-and-infertility-2008-42867b20: 'Current Opinion in Obstetrics & Gynecology (2008.05.06) TCM review: Traditional Chinese medicine and infertility.'
-paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8: 'Evidence-based Complementary and Alternative Medicine (2013.01.01, OA) TCM study: The Relationship between Traditional Chinese Medicine and Modern Medicine.'
+paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8:
+  summary_en: 'Evidence-based Complementary and Alternative Medicine (2013.01.01, OA) TCM study: The Relationship between Traditional Chinese Medicine and Modern Medicine.'
+  name_en: The Relationship between Traditional Chinese Medicine and Modern Medicine
 surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09:
   summary_en: 'BMJ (1999.07.17, OA) TCM review: Review of randomised controlled trials of traditional Chinese medicine.'
   name_en: Review of randomised controlled trials of traditional Chinese medicine
@@ -6423,7 +6430,9 @@ surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828: 'Clinical R
 surv-applications-of-network-pharmacology-in-traditio-2020-9f224eb8:
   summary_en: 'Evidence-based Complementary and Alternative Medicine (2020.01.01, OA) TCM review: Applications of Network Pharmacology in Traditional Chinese Medicine Research.'
   name_en: Applications of Network Pharmacology in Traditional Chinese Medicine Research
-surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0: 'Trends in Molecular Medicine (2007.07.18) TCM review: From traditional Chinese medicine to rational cancer therapy.'
+surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0:
+  summary_en: 'Trends in Molecular Medicine (2007.07.18) TCM review: From traditional Chinese medicine to rational cancer therapy.'
+  name_en: From traditional Chinese medicine to rational cancer therapy
 paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49:
   summary_en: 'Combinatorial Chemistry & High Throughput Screening (2017.09.07) TCM study: Anticancer Properties of Traditional Chinese Medicine.'
   name_en: Anticancer Properties of Traditional Chinese Medicine
@@ -6440,7 +6449,9 @@ surv-traditional-chinese-medicine-network-pharmacolog-2013-d0e98fde:
 surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9:
   summary_en: 'Journal of Ethnopharmacology (2012.02.01) TCM review: Syndrome differentiation in modern research of traditional Chinese medicine.'
   name_en: Syndrome differentiation in modern research of traditional Chinese medicine
-paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565: 'Current Drug Metabolism (2011.11.21) TCM study: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine.'
+paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565:
+  summary_en: 'Current Drug Metabolism (2011.11.21) TCM study: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine.'
+  name_en: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine
 surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b:
   summary_en: 'Drug Safety (2015.02.01, OA) TCM review: Safety Surveillance of Traditional Chinese Medicine: Current and Future.'
   name_en: 'Safety Surveillance of Traditional Chinese Medicine: Current and Future'
@@ -13800,7 +13811,7 @@ hf-deeppulse-embedding-06b:
   summary_en: The publisher fine-tuned Qwen3-Embedding-0.6B for retrieving medical passages. The configuration has a hidden size of 1,024.
 hf-deeppulse-embedding-m3:
   name_en: DeepPulse Embedding M3
-  summary_en: The BGE-M3 variant retrieves medical passages. Its configuration lists XLM-RoBERTa and a hidden size of 1,024.
+  summary_en: The BGE-M3 retrieval model has a mirror with the same listed weight digest and configuration. Count it once. A third party also provides one Q8_0 GGUF file.
 hf-tracemed:
   name_en: TraceMed generation model and examples
   summary_en: The repository provides Qwen3 generation weights, configuration and a chat template, with examples covering patterns, formula comparisons and multiple choice.
@@ -17441,7 +17452,7 @@ pat-cn113140310b:
   - Individual applicant
 pat-jp7588425b2:
   name_en: Interactive three-dimensional meridian display
-  summary_en: The design combines three-dimensional anatomy, point information and videos of meridian pathways in an interactive display.
+  summary_en: The display combines anatomy and meridian paths. Seven publications from Japan, Taiwan, the US, mainland China and the international filing are grouped as one invention family.
   orgs_en:
   - China Medical University, Taiwan
 pat-jp6857333b2:
@@ -17512,3 +17523,164 @@ tool-linglanmedbench:
 tool-promptcblue-evaluation:
   name_en: PromptCBLUE post-processing and scoring scripts
   summary_en: The scripts convert generated text into task-specific formats before scoring. They help separate formatting and parsing issues from task scores.
+paper-pmid-15253583:
+  name_en: Education, training and continuing professional development in medical acupuncture--a contemporary overview
+  summary_en: A UK review connects continuing education with registration and revalidation for clinicians who had incorporated acupuncture in their work.
+paper-pmid-19055334:
+  name_en: 'Patient outcomes at a traditional Chinese medicine teaching clinic: a prospective data collection project'
+  summary_en: One teaching clinic prospectively recorded reasons for visits, referral routes and follow-up responses. Pain was the leading reason for attending and many patients came through student referrals.
+paper-pmid-20129309:
+  name_en: Attitudes and interests toward research among students at two colleges of acupuncture and Oriental medicine
+  summary_en: Two colleges surveyed students about research interest and its role in clinical decisions. First-year respondents reported greater interest than those in later cohorts.
+paper-pmid-28930131:
+  name_en: Why We Need Minimum Basic Requirements in Science for Acupuncture Education
+  summary_en: The author argues for biology, evidence appraisal and critical reasoning in acupuncture education, using study design to show how assumptions affect the choice of controls.
+paper-pmid-29231616:
+  name_en: '[Recertification and continuing education of NCCAOM Diplomates of Acupuncture and Oriental Medicine]'
+  summary_en: A Chinese article from 2017 describes NCCAOM certification status, renewal cycles and categories of continuing education credit at that time.
+paper-pmid-32008417:
+  name_en: 'Traditional Chinese Medicine: A Qualitative Study for Reconsidering Nursing Care in the United States'
+  summary_en: Interviews with five Hong Kong practitioners yielded five themes for teaching nurses how different professions understand illness and care.
+paper-pmid-33163357:
+  name_en: 'Professionals'' experiences and attitudes toward use of Traditional Chinese Medicine in hospice palliative inpatient care units: A multicenter survey in Taiwan'
+  summary_en: A questionnaire from 251 palliative care staff covers expectations, concerns and experience of collaboration. The topics can inform interprofessional case discussions.
+paper-pmid-35361171:
+  name_en: 'The changing clinical landscape in acupuncture for women''s health: a cross-sectional online survey in New Zealand and Australia'
+  summary_en: An online survey of 170 registered practitioners recorded prior-year practice, training and other services. About six in ten respondents were based in Australia.
+paper-pmid-37924090:
+  name_en: 'Continuing medical education in China: evidence from primary health workers'' preferences for continuing traditional Chinese medicine education'
+  summary_en: A discrete choice experiment compared seven course attributes. Of 1,063 respondents, 1,001 passed the consistency check. The analysis distinguished three preference groups.
+paper-pmid-39792346:
+  name_en: 'Similar but Different Three Major Traditional Medicines in East Asia: A Bibliometric Analysis'
+  summary_en: The authors mapped keyword co-occurrence in MEDLINE records from 2014 to 2023 for Chinese medicine, Korean medicine and Kampo, then compared topic patterns.
+paper-pmid-41242889:
+  name_en: 'The roles of traditional Chinese medicine within an interdisciplinary team in predominantly Western medical settings: A scoping review'
+  summary_en: A scoping review of 31 papers maps eight roles, including symptom management and rehabilitation support. The map helps trace assessment and follow-up responsibilities.
+paper-pmid-43162199:
+  name_en: '[Development and application prospects of a research methodology system for intelligent anatomical analysis of acupoints in children based on CNC cryogenic milling and three-dimensional visualization technology]'
+  summary_en: One pediatric anatomical specimen provided a series of sections for annotation, 3D reconstruction and simulation in digital anatomy education.
+paper-pmid-29634741:
+  name_en: 'Trends in use of acupuncture among adults in Taiwan from 2002 to 2011: A nationwide population-based study'
+  summary_en: Using a one-million-person insurance sample from Taiwan, the study followed annual changes in adult acupuncture use from 2002 through 2011.
+paper-pmid-35063355:
+  name_en: 'Preserving residual renal function: Is interdialytic acupuncture an add-on option? A case series report'
+  summary_en: A case series followed urine volume and estimated residual kidney function across eight sessions between dialysis visits and reported changes relative to baseline.
+paper-pmid-39460372:
+  name_en: 'Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention'
+  summary_en: The review groups published reports of minor and serious events and discusses their circumstances and prevention. Its categories can support review of safety reporting in training cases.
+paper-pmid-39399823:
+  name_en: 'Acupuncture treatment is associated with a decreased risk of dementia in patients with rheumatoid arthritis in Taiwan: A propensity-score matched cohort study'
+  summary_en: A Taiwanese claims study matched patients with rheumatoid arthritis by propensity score and compared later dementia diagnoses by recorded acupuncture use.
+paper-pmid-38351113:
+  name_en: 'Effect of acupuncture on ischaemic stroke in patients with rheumatoid arthritis: a nationwide propensity score-matched study'
+  summary_en: A matched cohort of 23,226 people with newly diagnosed rheumatoid arthritis was assembled by acupuncture use and followed for ischemic stroke.
+paper-pmid-33002009:
+  name_en: 'Acupuncture decreased the risk of stroke among patients with fibromyalgia in Taiwan: A nationwide matched cohort study'
+  summary_en: The study compared stroke records across two matched fibromyalgia cohorts in Taiwan. A 2024 correction replaced the participant flowchart in Figure 1.
+paper-pmid-37186204:
+  name_en: '[Anatomical observation and CT three-dimensional reconstruction of Five-shu acupoints of Shaoyin Heart Meridian in rabbit''s forelimb]'
+  summary_en: The authors compared dissection and CT reconstructions of five points on the rabbit forelimb and documented surrounding structures for anatomical reference.
+paper-pmid-21785620:
+  name_en: Locating the Acupoint Baihui (GV20) Beneath the Cerebral Cortex with MRI Reconstructed 3D Neuroimages
+  summary_en: The study used MRI and image processing to examine distances between a scalp marker for Baihui and internal anatomical landmarks.
+paper-pmid-17425796:
+  name_en: '3D-MRI rendering of the anatomical structures related to acupuncture points of the Dai mai, Yin qiao mai and Yang qiao mai meridians within the context of the WOMED concept of lateral tension: implications for musculoskeletal disease'
+  summary_en: A single participant's MRI was rendered in 3D to inspect tissue around surface markers associated with the Dai, Yin Qiao and Yang Qiao meridians.
+paper-pmid-17359521:
+  name_en: 'In-vivo visualisation of the anatomical structures related to the acupuncture points Dai mai and Shen mai by MRI: a single-case pilot study'
+  summary_en: The investigators first examined imaging artifacts and then explored anatomy around Daimai and Shenmai in a single participant.
+paper-pmid-33612432:
+  name_en: 'Intradialytic hypotension: Is intradialytic acupuncture a complementary option? A case report'
+  summary_en: A case report follows blood pressure and hypotensive episodes across dialysis sessions in one patient.
+paper-pmid-34764650:
+  name_en: 'Acupuncture Treatment is Associated with a Decreased Risk of Dementia in Patients with Depression: A Propensity Score-Matched Cohort Study'
+  summary_en: A matched cohort study grouped adults with newly diagnosed depression by acupuncture use and followed subsequent dementia records.
+paper-pmid-30577824:
+  name_en: 'Acupuncture decreased the risk of coronary heart disease in patients with rheumatoid arthritis in Taiwan: a Nationwide propensity score-matched study'
+  summary_en: The researchers identified 29,741 people with incident rheumatoid arthritis in claims data and compared coronary heart disease records by acupuncture use.
+paper-pmid-28245860:
+  name_en: 'Acupuncture decreased the risk of coronary heart disease in patients with fibromyalgia in Taiwan: a nationwide matched cohort study'
+  summary_en: Insurance records from Taiwan supported a one-to-one matched comparison of later coronary disease in people with fibromyalgia by acupuncture use.
+paper-pmid-26481605:
+  name_en: 'Characteristics of traditional Chinese medicine use in patients with rheumatoid arthritis in Taiwan: A nationwide population-based study'
+  summary_en: A service-use study compared people with rheumatoid arthritis. Recorded Chinese medicine users were younger on average, more frequently female and more likely to live in urban areas.
+pat-twm622486u:
+  name_en: Taiwan utility model for a dynamic 3D meridian display
+  summary_en: The team combined meridian paths, point information and anatomical views in an interactive teaching device.
+  orgs_en:
+  - China Medical University, Taiwan
+pat-cn112581817b:
+  name_en: Replaying pulse information in apprenticeship teaching
+  summary_en: The system sends observations from the teacher to a student terminal equipped with a device that reproduces pulse signals.
+  orgs_en:
+  - Jiangsu Jeda Software Engineering Co Ltd
+pat-cn208156892u:
+  name_en: Recording movement and force in Chinese medicine skills training
+  summary_en: A simulator with motion tracking and force sensors records movements during acupuncture and tuina practice for later assessment.
+  orgs_en:
+  - Beijing Tian Wei Chinese Medicine Development Promotion Center
+person-cmu-kao-shung-te:
+  name_en: Shung-Te Kao
+  summary_en: Shung-Te Kao teaches at China Medical University in Taichung. His profile covers studies in Chinese medicine and research on asthma, immunity and liver disease.
+  orgs_en:
+  - China Medical University, Taiwan
+person-cmu-lee-yu-chen:
+  name_en: Yu-Chen Lee
+  summary_en: Yu-Chen Lee teaches at the Graduate Institute of Acupuncture Science in Taichung. His university profile lists clinical trials and training in Chinese medicine.
+  orgs_en:
+  - China Medical University, Taiwan
+person-cmu-huang-ming-cheng:
+  name_en: Ming-Cheng Huang
+  summary_en: Ming-Cheng Huang works at the Graduate Institute of Acupuncture Science. The university lists post-baccalaureate medical training, a doctorate and interests in acupuncture and integrative medicine.
+  orgs_en:
+  - China Medical University, Taiwan
+expert-who-acupuncture-training-2020:
+  name_en: WHO benchmarks for the training of acupuncture
+  summary_en: When comparing curricula, distinguish learners by prior professional training and map knowledge and skill goals to the relevant pathway.
+  orgs_en:
+  - World Health Organization
+expert-who-acupuncture-practice-2020:
+  name_en: WHO benchmarks for the practice of acupuncture
+  summary_en: This technical publication concerns service delivery and practice conditions. In teaching evaluations, distinguish the setting and professional responsibilities from individual skills.
+  orgs_en:
+  - World Health Organization
+expert-who-tuina-practice-2020:
+  name_en: WHO benchmarks for the practice of tuina
+  summary_en: Read this account of tuina practice settings, personnel and service organization alongside the training document when designing simulations.
+  orgs_en:
+  - World Health Organization
+expert-who-tuina-training-2020:
+  name_en: WHO benchmarks for the training of tuina
+  summary_en: Compare learner background, content and competencies across tuina curricula. A distinct ISBN separates this record from the 2010 publication.
+  orgs_en:
+  - World Health Organization
+expert-who-cupping-training-2026:
+  name_en: 'Cupping therapy: descriptive synthesis of training'
+  summary_en: The report surveys how cupping training is described and organized across settings, including differences in education and oversight.
+  orgs_en:
+  - World Health Organization
+expert-who-tuina-training-2010:
+  name_en: 'Benchmarks for training in traditional / complementary and alternative medicine: benchmarks for training in tuina'
+  summary_en: This early tuina training publication is a historical reference. Identify the edition before comparing learner groups and content with later guidance.
+  orgs_en:
+  - World Health Organization
+expert-who-tcm-training-2010:
+  name_en: 'Benchmarks for training in traditional / complementary and alternative medicine: benchmarks for training in traditional Chinese medicine'
+  summary_en: The document distinguishes training for practitioners, dispensers and distributors. Those roles can guide how a question set is divided.
+  orgs_en:
+  - World Health Organization
+expert-who-acupuncture-names-1993:
+  name_en: 'Standard acupuncture nomenclature : a brief explanation of 361 classical acupuncture point names and their multilingual comparative list'
+  summary_en: The Western Pacific publication explains 361 classical point names and provides a multilingual comparison for checking identifiers across languages.
+  orgs_en:
+  - World Health Organization
+expert-tcm-cme-2023-supplement:
+  name_en: Supplement to the study of continuing Chinese medicine education preferences
+  summary_en: The supplement record lists a single 125,973-byte PDF. Separate identifiers lead to the article, the collection and the individual item.
+  orgs_en:
+  - Springer Nature
+expert-cmu-3d-meridian-system:
+  name_en: Development and classroom use of an interactive 3D meridian display
+  summary_en: China Medical University Hospital describes a teaching device with 3D anatomical views, animated meridian paths and narration in Chinese and English.
+  orgs_en:
+  - China Medical University Hospital, Taiwan

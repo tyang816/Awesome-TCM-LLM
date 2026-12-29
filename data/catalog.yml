@@ -5,7 +5,7 @@ meta:
   description_en: Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.
   repo_url: https://github.com/tyang816/Awesome-TCM-LLM
   portal_url: https://tcmlm.cn/
-  updated_at: '2026-12-28'
+  updated_at: '2026-12-29'
   catalog_version: 1
 items:
 - id: news-202609-27
@@ -2617,7 +2617,7 @@ items:
     版本 c3ec8b78: https://huggingface.co/datasets/tyang816/MedChatZH/tree/c3ec8b78a39f103e8b608a44d092baea00485769
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   paper_title: 'MedChatZH: A tuning LLM for traditional Chinese medicine consultations'
   doi: 10.1016/j.compbiomed.2024.108290
   first_author: Yang Tan
@@ -2660,6 +2660,7 @@ items:
   - zhongjing
   - preprint-tcm-multi-turn-prompts
   - paper-cmedqa-2017
+  - hf-tcm-rm-qwen3-8b
   authors:
   - Yang Tan
   - Zhixing Zhang
@@ -6074,7 +6075,7 @@ items:
     推拿标注: https://researchdata.durham.ac.uk/files/r12z10wq32r
     馆藏说明: https://researchdata.durham.ac.uk/files/r10z708w527
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   access: public-source-downloads
   license_note: Durham lists CC BY-NC 4.0 on all eleven records. The project licence mentions CSV, while the repository and project README list XLSX. Check software rights separately.
   access_checked_at: '2026-12-27'
@@ -6084,6 +6085,8 @@ items:
   - cc-by-nc-4.0
   related_ids:
   - paper-pmid-42319862
+  - pat-cn208156892u
+  - expert-who-tuina-practice-2020
 - id: ds-tcmeval-pa
   name: TCMEval-PA
   type: dataset
@@ -6651,7 +6654,7 @@ items:
   type: dataset
   year: 2024
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: CMLM/ZhongJing-OMNI
     revision: 532cdb4c26aedab99d4f64d32249c1df51e349c7
@@ -6674,6 +6677,7 @@ items:
     basis: Hub blob IDs or LFS SHA-256
   related_ids:
   - hf-shizhengpt
+  - hf-cmll-zhongjing-2
   checked_repositories:
   - provider: GitHub
     repo: pariskang/ZhongJing-OMNI
@@ -6844,7 +6848,7 @@ items:
     发布目录 2: https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V1/tree/0d39468e01a6f9077047d58b2f7cef97976afd43
     发布目录 3: https://huggingface.co/datasets/Awwsomes/Baize-TCM-Corpus-for-Large-Language-Models-V3/tree/a61b32657601e924e3d2d0eae483e89cc0337664
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
     revision: ba442936494d1fc680e20f63940928089d7a5ce5
@@ -6888,6 +6892,8 @@ items:
   - baize-tcm
   - hf-baize
   - ds-meddialog
+  - ds-shennong
+  - ds-medchatzh
   verified_mirrors:
   - repo: Awwsomes/Baize-TCM-Corpus-for-Large-Language-Models-V3
     of: DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3
@@ -7000,7 +7006,7 @@ items:
   type: dataset
   year: 2023
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: tyang816/MedChatZH
     revision: c3ec8b78a39f103e8b608a44d092baea00485769
@@ -7016,6 +7022,7 @@ items:
   - hf-medchatzh
   - ds-meddialog
   - hf-tain-medchatzh-distill
+  - ds-baize-corpus
   access_checked_at: '2026-12-27'
 - id: ds-shennong
   name: ShenNong_TCM_Dataset
@@ -7031,7 +7038,7 @@ items:
   type: dataset
   year: 2023
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: michaelwzhu/ShenNong_TCM_Dataset
     revision: 7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718
@@ -7089,6 +7096,8 @@ items:
   - ds-chatmed-kg
   - shennong-tcm-llm
   - hf-deepseek-r1-qwen-tcm-jasonxt
+  - ds-baize-corpus
+  - hf-cptlight-shennong
 - id: ds-shizhen-sft
   name: TCM-Instruction-Tuning-ShizhenGPT
   section: 指令/对话数据集
@@ -7812,6 +7821,7 @@ items:
   links:
     ShenNong-TCM-LLM: https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM
     训练数据: https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset
+    版本 e2c08ef3: https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM/tree/e2c08ef328a1b965ac7058cb60f44479e5e732ef
   type: model_hf
   section: Hugging Face 开源模型（精选）
   year: 2023
@@ -7819,11 +7829,11 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: michaelwzhu/ShenNong-TCM-LLM
     revision: e2c08ef328a1b965ac7058cb60f44479e5e732ef
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     declared_license: apache-2.0
     listing: adapter
@@ -7836,6 +7846,8 @@ items:
   related_ids:
   - ds-shennong
   - shennong-tcm-llm
+  - hf-cptlight-shennong
+  - hf-zhongjing
 - id: hf-shizhengpt
   name: ShizhenGPT
   title_zh: ShizhenGPT 系列
@@ -8036,7 +8048,7 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: CMLM/ZhongjingGPT1_13B
     revision: 305d040d71bb401682c3464339f3d2bed8733d91
@@ -8064,6 +8076,7 @@ items:
   - zhongjing
   - paper-zhongjing-local-tcmeval
   - hf-zhongyi315
+  - hf-shennong
   matching_releases:
   - repo: yanderong/ZhongJing-2-1_8b
     revision: e784380badf95bab4c1a8136de28aad3f6f49b91
@@ -8095,11 +8108,11 @@ items:
   - open-weights
   - model
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: tyang816/MedChatZH
     revision: 7f285beb0fdceb2c7358e1a27d43b1277c35d2ab
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     declared_license: apache-2.0
     listing: weights
@@ -8112,11 +8125,15 @@ items:
   - hf-zhongyi315
   - shizhengpt
   - hf-tain-medchatzh-distill
+  - hf-deeppulse
+  - hf-tain-medchatzh-gguf
+  - hf-baize
+  - ds-tcm-robustsdt
   summary_zh: 作者提供 Safetensors 和 PyTorch 两种格式的权重文件，每个约 14 GB。按加载工具选择一种即可。另有第三方提供 12 个 GGUF 文件，量化效果需单独评测。项目限定非商业研究用途。
   gguf_conversions:
   - repo: mradermacher/MedChatZH-GGUF
     revision: bb7b87081c935615cdae5dc896058bfa5f818c96
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     variant: GGUF
     base_repo: tyang816/MedChatZH
     gguf_files: 12
@@ -8152,12 +8169,13 @@ items:
     版本 f37afea3: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit/tree/f37afea3e4961a286d706c1b77cab33da1b1c937
     版本 7ea983ed: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit/tree/7ea983ed794dcdd9d1af4f1a73b3043d166fd14c
     版本 40ac0af7: https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit/tree/40ac0af787b47b1b626167632cc20e01e21f4bd4
+    GGUF f8599a2b: https://huggingface.co/mradermacher/Baize-Traditional-Chinese-Medicine-Large-Language-Model-GGUF/tree/f8599a2bb09bca92e897ba878bb52b7fdfccfdd8
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model
     revision: 7520dc083543cc1eab851cfed61e70d0a89df03e
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     declared_license: apache-2.0
     listing: weights
@@ -8218,6 +8236,17 @@ items:
   related_ids:
   - baize-tcm
   - ds-baize-corpus
+  - hf-medchatzh
+  gguf_conversions:
+  - repo: mradermacher/Baize-Traditional-Chinese-Medicine-Large-Language-Model-GGUF
+    revision: f8599a2bb09bca92e897ba878bb52b7fdfccfdd8
+    checked_at: '2026-12-29'
+    variant: GGUF
+    base_repo: DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model
+    gguf_files: 12
+    auxiliary_files: 0
+    evidence: model-card-and-file-list
+    declared_license: apache-2.0
 - id: pcdh-tcm
   name: Patient-Conditioned Dual Hypergraph Reasoning
   year: 2026
@@ -8313,7 +8342,7 @@ items:
     核对目录: https://github.com/DYJG-research/TCM-RobustSDT/tree/ddc6f2217d285824f3bc3bdb28c36ce871fd57b9
   type: dataset
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   license_note: cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.
   source_revision: 10.6084/m9.figshare.33054974.v2
   access: public-files
@@ -8331,6 +8360,7 @@ items:
   - ds-tcm-diagcommit
   - ds-tcm-clinical-reason
   - paper-pmid-39539667
+  - hf-medchatzh
   code_revision: ddc6f2217d285824f3bc3bdb28c36ce871fd57b9
   code_checked_at: '2026-12-28'
   checked_repositories:
@@ -11103,7 +11133,7 @@ items:
   - 四川大学
   - Shanghai Mental Health Center
   - 华东师范大学
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   year: 2013
   related_ids:
   - hist-2014-tcmsp
@@ -11147,6 +11177,7 @@ items:
   - paper-pmid-24952908
   - person-shi-tieliu
   - person-wen-chengping
+  - paper-pmid-37759722
   doi: 10.1093/nar/gks1100
   authors:
   - Ruichao Xue
@@ -12613,15 +12644,17 @@ items:
   orgs:
   - 世界卫生组织西太平洋区办事处
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   access: public-reading
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-29'
   license_note: WHO publication record. Check the rights notice in the source edition. The Meridian Bridge licence does not apply to this book.
   related_ids:
   - ds-meridian-bridge-acupoints
   - paper-pmid-32403998
   - expert-iso-16843-1-2025
   - pat-twi910531b
+  - expert-who-acupuncture-names-1993
+  isbn: '9789290613831'
 - id: ds-gbt-12346
   name: GB/T 12346-2021
   type: dataset
@@ -16628,7 +16661,7 @@ items:
     版本 DOI: https://doi.org/10.5281/zenodo.21852354
     WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   venue: Zenodo
   orgs: []
   source_revision: 10.5281/zenodo.21852354
@@ -16661,6 +16694,8 @@ items:
   - paper-tcm-textbook-mqm
   - paper-tcm-insert-ner
   - ds-tcm-term-enzh
+  - who-wpro-tm-2007
+  - hf-deeppulse-embedding-06b
 - id: ds-tcm-prompt-lang
   name: TCM Term Prompt-Language Responses
   type: dataset
@@ -21696,8 +21731,9 @@ items:
   links:
     网站: https://www.who.int/publications/i/item/9789240042322
     PDF: https://iris.who.int/bitstream/handle/10665/352306/9789240042322-eng.pdf
+    馆藏: https://iris.who.int/handle/10665/352306
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   isbn: '9789240042322'
   pages: '453'
   license_note: WHO publication. Check its rights notice separately from third-party research datasets.
@@ -21708,6 +21744,10 @@ items:
   - ds-tcm-terminology-variation-six-models
   - ds-tcm-term-llm-eval
   - paper-pmid-15339460
+  - who-wpro-tm-2007
+  - expert-who-acupuncture-names-1993
+  access_checked_at: '2026-12-29'
+  print_isbn: '9789240042339'
 - id: wujutong-skill
   name: 吴鞠通温病技能
   type: resource
@@ -22354,15 +22394,14 @@ items:
   type: resource
   year: 2007
   venue: World Health Organization
-  summary_zh: WHO 西太区于 2007 年出版的传统医学术语资料。电子版 ISBN 9789290612487，正文 356 页。做跨版本比较时，应先核对地区、语种和收词范围。
+  summary_zh: 这本 2007 年的西太区传统医学术语资料有 356 页正文。电子版可按馆藏号 10665/206952 检索。跨版本比较应先核对语言、地区和收词范围。
   tags:
   - glossary
   links:
     网站: https://iris.who.int/handle/10665/206952
     PDF: https://iris.who.int/server/api/core/bitstreams/24400634-2d52-4dde-bbb1-d28ee2c6fd42/content
   status: published
-  verified_at: '2026-12-27'
-  isbn: '9789290612487'
+  verified_at: '2026-12-29'
   pages: vii, 356
   license_note: Refer to the WHO IRIS publication record for rights.
   related_ids:
@@ -22430,6 +22469,13 @@ items:
   - paper-pmid-25609373
   - paper-pmid-25797644
   - paper-pmid-26006033
+  - paper-pmid-39792346
+  - who-tcm-terms-2022
+  - ds-tcm-term-llm-eval
+  access_checked_at: '2026-12-29'
+  paperback_isbn: '9789290612483'
+  hardbound_isbn: '9789290613053'
+  catalogue_identifier_note: IRIS lists 9789290612487 for the PDF. The check digit fails. Use handle 10665/206952 for the digital edition.
 - id: syndrome-element-term-map
   name: 融合证素知识的中医证候术语映射
   type: resource
@@ -35623,9 +35669,10 @@ items:
   links:
     课程: https://higher.smartedu.cn/course/66a031c4711dc30c34ab782a
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - person-cdutcm-liang-fanrong
+  - expert-who-acupuncture-training-2020
 - id: course-cdutcm-elderly-nursing
   name: 成都中医药大学《老年护理学》国家高等教育智慧教育平台课程（高静等）
   type: resource
@@ -37451,7 +37498,7 @@ items:
   orgs:
   - 心语心言
   - PneumaAI
-  summary_zh: DeepPulse 0.1 提供指令版和推理版。两者均采用 Qwen3-Next 架构，各有 40 个权重分片。比较结果时要写清所用版本。
+  summary_zh: 指令版和推理版各有 40 个分片，每版的分片合计 159,358,036,600 字节。两版文件标识不同。另有第三方为两版各提供 11 个 GGUF 文件。
   tags:
   - model
   - open-weights
@@ -37460,29 +37507,58 @@ items:
     Thinking: https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1
     版本 d042a278: https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1/tree/d042a278557ea3d84512cf39043c4defe4a42e39
     版本 af26eafb: https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1/tree/af26eafbce9fbfd9ff0e6c10f2cf61a1ebb586ce
+    GGUF fb539fa1: https://huggingface.co/mradermacher/DeepPulse-80B-Thinking-V0.1-GGUF/tree/fb539fa18335c9a3fb86fd6e4986582af5fc0958
+    GGUF 7cb55e90: https://huggingface.co/mradermacher/DeepPulse-80B-Instruct-V0.1-GGUF/tree/7cb55e90e555adf5529610014d8182ab2cc11eaf
+    分片索引 af26eafb: https://huggingface.co/PneumaAI/DeepPulse-80B-Thinking-V0.1/blob/af26eafbce9fbfd9ff0e6c10f2cf61a1ebb586ce/model.safetensors.index.json
+    分片索引 d042a278: https://huggingface.co/PneumaAI/DeepPulse-80B-Instruct-V0.1/blob/d042a278557ea3d84512cf39043c4defe4a42e39/model.safetensors.index.json
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: PneumaAI/DeepPulse-80B-Instruct-V0.1
     revision: d042a278557ea3d84512cf39043c4defe4a42e39
-    checked_at: '2026-12-28'
+    checked_at: '2026-12-29'
     gated: false
     declared_license: apache-2.0
     listing: weights
     weight_files: 40
+    indexed_shards: 40
+    shard_file_bytes: 159358036600
   - repo: PneumaAI/DeepPulse-80B-Thinking-V0.1
     revision: af26eafbce9fbfd9ff0e6c10f2cf61a1ebb586ce
-    checked_at: '2026-12-28'
+    checked_at: '2026-12-29'
     gated: false
     declared_license: apache-2.0
     listing: weights
     weight_files: 40
+    indexed_shards: 40
+    shard_file_bytes: 159358036600
   source_revision: d042a278557ea3d84512cf39043c4defe4a42e39
   license_note: HF metadata for PneumaAI/DeepPulse-80B-Instruct-V0.1 lists apache-2.0. Check upstream terms separately.
   access: public-weights
-  access_checked_at: '2026-12-28'
+  access_checked_at: '2026-12-29'
   related_ids:
   - hf-deeppulse-embedding-06b
+  - hf-tcm-rm-qwen3-8b
+  - hf-medchatzh
+  gguf_conversions:
+  - repo: mradermacher/DeepPulse-80B-Thinking-V0.1-GGUF
+    revision: fb539fa18335c9a3fb86fd6e4986582af5fc0958
+    checked_at: '2026-12-29'
+    variant: GGUF
+    base_repo: PneumaAI/DeepPulse-80B-Thinking-V0.1
+    gguf_files: 11
+    auxiliary_files: 0
+    evidence: model-card-and-file-list
+    declared_license: apache-2.0
+  - repo: mradermacher/DeepPulse-80B-Instruct-V0.1-GGUF
+    revision: 7cb55e90e555adf5529610014d8182ab2cc11eaf
+    checked_at: '2026-12-29'
+    variant: GGUF
+    base_repo: PneumaAI/DeepPulse-80B-Instruct-V0.1
+    gguf_files: 11
+    auxiliary_files: 0
+    evidence: model-card-and-file-list
+    declared_license: apache-2.0
 - id: news-202602-shaanxi-qinyao-mingfang
   name: 陕西省药监局、科技厅、医保局、中医药管理局印发《关于开展首批陕西省医疗机构中药制剂“秦药名方”遴选工作的通知》（陕药监函〔2026〕74号）
   type: news
@@ -39521,7 +39597,9 @@ items:
   links:
     课程: https://www.chinaooc.com.cn/course/66a96cc8711dc30c34d55201
   status: published
-  verified_at: '2026-12-08'
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-tuina-training-2020
 - id: course-gzucm-shanghan
   name: 广州中医药大学《伤寒论》国家高等教育智慧教育平台课程（李赛美等）
   type: resource
@@ -43064,7 +43142,9 @@ items:
   links:
     课程: https://higher.smartedu.cn/course/6b19def0b44e493c765230af
   status: published
-  verified_at: '2026-12-19'
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-tuina-training-2020
 - id: course-bucm-qigong-intro-mooc
   name: 北京中医药大学《中医气功学导论》中国大学MOOC课程（魏玉龙、李弘飞等）
   type: resource
@@ -43159,10 +43239,11 @@ items:
   links:
     课程: https://higher.smartedu.cn/course/6a5e9c1ab44e493c768f8e29
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-31930909
   - person-cdutcm-liang-fanrong
+  - expert-who-acupuncture-names-1993
 - id: course-cdutcm-bone-setting
   name: 成都中医药大学《中医正骨学》国家高等教育智慧教育平台与学堂在线课程（黄勇、樊效鸿等）
   type: resource
@@ -43702,7 +43783,7 @@ items:
     DOI: https://doi.org/10.1016/s0140-6736(08)61354-9
     PubMed: https://pubmed.ncbi.nlm.nih.gov/18930523/
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   date: 2008.10.18
   doi: 10.1016/s0140-6736(08)61354-9
   venue: The Lancet
@@ -43748,6 +43829,7 @@ items:
   - paper-pmid-21910065
   - paper-pmid-40794951
   - paper-pmid-40945250
+  - paper-pmid-33163357
 - id: paper-the-new-face-of-traditional-chinese-medicine-2003-d86fe777
   name: The New Face of Traditional Chinese Medicine
   type: resource
@@ -43874,7 +43956,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/34567957/
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC8450055/
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   date: 2021.09.19
   doi: 10.1016/j.apsb.2021.09.008
   venue: Acta Pharmaceutica Sinica B
@@ -43892,6 +43974,7 @@ items:
   - surv-zeng2024-sfdm
   - surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828
   - paper-pmid-40945250
+  - paper-pmid-39792346
 - id: paper-traditional-chinese-medicine-for-dementia-2021-981307d1
   name: Traditional Chinese medicine for dementia
   type: resource
@@ -43951,7 +44034,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7114631/
     PDF: https://pmc.ncbi.nlm.nih.gov/articles/PMC7114631/pdf/
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   date: 2008.10.28
   doi: 10.1016/j.healthpol.2008.09.003
   venue: Health Policy
@@ -43964,6 +44047,7 @@ items:
   - paper-pmid-41998246
   - paper-pmid-26256132
   - paper-pmid-23122050
+  - paper-pmid-41242889
 - id: surv-artemisinin-a-miracle-of-traditional-chinese-med-2015-1e264fdd
   name: Artemisinin, a miracle of traditional Chinese medicine
   type: survey
@@ -44094,7 +44178,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3745867/
     PDF: https://downloads.hindawi.com/journals/ecam/2013/153148.pdf
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   date: 2013.01.01
   doi: 10.1155/2013/153148
   venue: Evidence-based Complementary and Alternative Medicine
@@ -44108,6 +44192,7 @@ items:
   - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
   - paper-pmid-39966886
   - paper-pmid-34996986
+  - paper-pmid-32008417
 - id: surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09
   name: Review of randomised controlled trials of traditional Chinese medicine
   type: survey
@@ -44234,7 +44319,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC1810531/
     PDF: https://bmchealthservres.biomedcentral.com/counter/pdf/10.1186/1472-6963-7-26
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   date: 2007.02.23
   doi: 10.1186/1472-6963-7-26
   venue: BMC Health Services Research
@@ -44257,6 +44342,8 @@ items:
   - paper-pmid-25380563
   - paper-pmid-19905906
   - paper-pmid-39844187
+  - paper-pmid-33163357
+  - paper-pmid-29634741
 - id: surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828
   name: Traditional Chinese Medicine and Immune Regulation
   type: survey
@@ -44318,7 +44405,7 @@ items:
     DOI: https://doi.org/10.1016/j.molmed.2007.07.001
     PubMed: https://pubmed.ncbi.nlm.nih.gov/17644431/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   date: 2007.07.18
   doi: 10.1016/j.molmed.2007.07.001
   venue: Trends in Molecular Medicine
@@ -44331,6 +44418,7 @@ items:
   - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
   - surv-review-of-randomised-controlled-trials-of-tradit-1999-08ad5a09
   - paper-pmid-27145869
+  - paper-pmid-33163357
 - id: paper-anticancer-properties-of-traditional-chinese-med-2017-8ae13c49
   name: Anticancer Properties of Traditional Chinese Medicine
   type: resource
@@ -44363,7 +44451,7 @@ items:
     DOI: https://doi.org/10.1017/erm.2018.3
     PubMed: https://pubmed.ncbi.nlm.nih.gov/29747718/
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   date: 2018.05.11
   doi: 10.1017/erm.2018.3
   venue: Expert Reviews in Molecular Medicine
@@ -44384,6 +44472,7 @@ items:
   - paper-pmid-34603473
   - tcm-ms-tox
   - paper-pmid-36941113
+  - paper-pmid-32008417
 - id: surv-traditional-chinese-medicine-and-separation-scie-2008-a0f311d8
   name: Traditional Chinese medicine and separation science
   type: survey
@@ -44569,7 +44658,7 @@ items:
     DOI: https://doi.org/10.2174/138920011798062328
     PubMed: https://pubmed.ncbi.nlm.nih.gov/21892916/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   date: 2011.11.21
   doi: 10.2174/138920011798062328
   venue: Current Drug Metabolism
@@ -44578,6 +44667,7 @@ items:
   summary_zh: Thomas Efferth、Bernd Kaina 等于 2011.11.21 发表在 Current Drug Metabolism 的中医药研究论文，围绕“Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine”展开系统研究与分析。
   related_ids:
   - surv-jing2018-hili
+  - paper-pmid-33163357
 - id: surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b
   name: 'Safety Surveillance of Traditional Chinese Medicine: Current and Future'
   type: survey
@@ -51337,7 +51427,7 @@ items:
     WHO 2007: https://iris.who.int/handle/10665/206952
     WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   doi: 10.5281/zenodo.21858469
   access: open
   license_note: cc-by-4.0
@@ -51346,6 +51436,7 @@ items:
   - yu2026-who-pulse-terms
   - who-wpro-tm-2007
   - who-tcm-terms-2022
+  - expert-who-acupuncture-names-1993
   listed_files: 1
   authors:
   - Yu, Xiaoxia
@@ -51757,7 +51848,7 @@ items:
   links:
     DOI: https://doi.org/10.6084/m9.figshare.28720118.v1
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   doi: 10.6084/m9.figshare.28720118.v1
   version: '1'
   access: check-provider
@@ -51766,6 +51857,7 @@ items:
   - paper-pmid-34779442
   - paper-pmid-42773471
   - tool-shutcm-ama
+  - pat-cn208156892u
 - id: ds-tongue-segmentation-ml-zenodo
   name: Dataset---Research on Tongue Image Segmentation and Classification Methods Based on Deep Learning and Machine Learning
   type: dataset
@@ -56763,22 +56855,27 @@ items:
     评测代码: https://github.com/DYJG-research/TCM-RobustSDT
     评测数据: https://doi.org/10.6084/m9.figshare.33054974
     版本 a465f7ff: https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B/tree/a465f7ff7f6e9edd8e61e9577022f81d6a639f1e
+    分片索引 a465f7ff: https://huggingface.co/DYJG-research/TCM-RM-Qwen3-8B/blob/a465f7ff7f6e9edd8e61e9577022f81d6a639f1e/model.safetensors.index.json
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   hf_releases:
   - repo: DYJG-research/TCM-RM-Qwen3-8B
     revision: a465f7ff7f6e9edd8e61e9577022f81d6a639f1e
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     listing: weights
     weight_files: 4
     declared_license: apache-2.0
+    indexed_shards: 4
+    shard_file_bytes: 16381516824
   access: public-weights
   access_checked_at: '2026-12-27'
   related_ids:
   - ds-tcm-robustsdt
   - tool-robustsdt-workflow
   - large-language-models
+  - hf-deeppulse
+  - medchatzh
 - id: hf-deepseek-r1-qwen-tcm-jasonxt
   name: DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调
   type: model_hf
@@ -58541,7 +58638,7 @@ items:
     发布页: https://eprints.soton.ac.uk/511722/
     论文: https://doi.org/10.1016/j.eujim.2026.102670
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   deposit_title: Acupuncture health behaviour change - Delphi Dataset
   deposit_creators:
   - Bishop, Flis
@@ -58550,6 +58647,9 @@ items:
   paper_doi: 10.1016/j.eujim.2026.102670
   related_ids:
   - paper-pinto-acupuncture-delphi-2026
+  - paper-pmid-15253583
+  - paper-pmid-35361171
+  - paper-pmid-37924090
 - id: ds-phantom-acupuncture-signals
   name: 模拟针刺实验的感觉评分与生理信号
   type: dataset
@@ -63226,7 +63326,7 @@ items:
     1.5B original: https://huggingface.co/CMLL/ZhongJing-3-1_5b
     GGUF · moonlitwolf: https://huggingface.co/moonlitwolf/ZhongJing-3-1_5b_V2-Q8_0-GGUF/tree/2ac1e6d84f56afc354b7ec7052a9a0e8cb2a4ac6
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   gguf_conversions:
   - repo: moonlitwolf/ZhongJing-3-1_5b_V2-Q8_0-GGUF
     revision: 2ac1e6d84f56afc354b7ec7052a9a0e8cb2a4ac6
@@ -63237,6 +63337,8 @@ items:
     auxiliary_files: 0
     evidence: model-card-and-file-list
   access_checked_at: '2026-12-27'
+  related_ids:
+  - hf-cmll-zhongjing-2
 - id: hf-cmll-zhongjing-2
   name: 仲景 2 · CMLL 发布版本
   type: model_hf
@@ -63251,7 +63353,7 @@ items:
   hf_releases:
   - repo: CMLL/ZhongJing-2-1_8b-merge
     revision: e04f3c823353953f7cd3225624dc8d4dba016fd5
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     listing: weights
     weight_files: 2
@@ -63259,7 +63361,7 @@ items:
     declared_license: other
   - repo: CMLL/ZhongJing-2-1_8b-4bit
     revision: bd470f933958954fcfb8fcc631fd6285171da8ec
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     listing: weights
     weight_files: 2
@@ -63267,7 +63369,7 @@ items:
     declared_license: other
   - repo: CMLL/ZhongJing-2-0_5b1
     revision: 30c199d4897681c310ae85f94a25567e1a4e6dde
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     listing: adapter
     weight_files: 1
@@ -63275,7 +63377,7 @@ items:
     declared_license: other
   - repo: CMLL/ZhongJing-2-1_8b-GGUF
     revision: dd034b056cdf8b146d09ee290677ef6679218bee
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     listing: weights
     short_label: 1.8B GGUF
@@ -63283,7 +63385,7 @@ items:
     declared_license: other
   - repo: CMLL/ZhongJing-2-0_5b2
     revision: 5561d3aba3e0acbbd829710c06a5f8b9f759b1dd
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     listing: adapter
     short_label: 0.5B LoRA 2
@@ -63301,9 +63403,18 @@ items:
     0.5B LoRA: https://huggingface.co/CMLL/ZhongJing-2-0_5b1
     1.8B GGUF: https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF
     0.5B LoRA 2: https://huggingface.co/CMLL/ZhongJing-2-0_5b2
+    版本 30c199d4: https://huggingface.co/CMLL/ZhongJing-2-0_5b1/tree/30c199d4897681c310ae85f94a25567e1a4e6dde
+    版本 5561d3ab: https://huggingface.co/CMLL/ZhongJing-2-0_5b2/tree/5561d3aba3e0acbbd829710c06a5f8b9f759b1dd
+    版本 bd470f93: https://huggingface.co/CMLL/ZhongJing-2-1_8b-4bit/tree/bd470f933958954fcfb8fcc631fd6285171da8ec
+    版本 e04f3c82: https://huggingface.co/CMLL/ZhongJing-2-1_8b-merge/tree/e04f3c823353953f7cd3225624dc8d4dba016fd5
+    版本 dd034b05: https://huggingface.co/CMLL/ZhongJing-2-1_8b-GGUF/tree/dd034b056cdf8b146d09ee290677ef6679218bee
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
+  related_ids:
+  - hf-cmll-zhongjing-3-v2
+  - ds-zhongjing-omni
+  - hf-tain-medchatzh-distill
 - id: hf-vit-384-tongue-features
   name: ViT-384 舌象特征识别
   type: model_hf
@@ -63414,7 +63525,7 @@ items:
   hf_releases:
   - repo: cptlight/shennong-1.5b-sft
     revision: 6ace62d7ce633598dbdd49110a9f02daf290cd4e
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     gated: false
     listing: weights
     weight_files: 4
@@ -63440,12 +63551,13 @@ items:
     0.5B: https://huggingface.co/cptlight/shennong-0.5b-sft
     代码: https://github.com/cptlight/shennong
     GGUF · mradermacher: https://huggingface.co/mradermacher/shennong-1.5b-sft-GGUF/tree/d1960c43be020499279dab06b7cb674ff66da264
+    版本 6ace62d7: https://huggingface.co/cptlight/shennong-1.5b-sft/tree/6ace62d7ce633598dbdd49110a9f02daf290cd4e
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   gguf_conversions:
   - repo: mradermacher/shennong-1.5b-sft-GGUF
     revision: d1960c43be020499279dab06b7cb674ff66da264
-    checked_at: '2026-12-27'
+    checked_at: '2026-12-29'
     variant: GGUF
     base_repo: cptlight/shennong-1.5b-sft
     gguf_files: 12
@@ -63453,6 +63565,9 @@ items:
     evidence: model-card-and-file-list
     declared_license: apache-2.0
   access_checked_at: '2026-12-27'
+  related_ids:
+  - hf-shennong
+  - ds-shennong
 - id: hf-bazaar-medicinal-plant
   name: 五种中药图像分类示例
   type: model_hf
@@ -63566,12 +63681,13 @@ items:
     WHO 2007: https://iris.who.int/handle/10665/206952
     WHO 2022: https://www.who.int/publications/i/item/9789240042322
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   concept_doi: 10.5281/zenodo.21783712
   related_ids:
   - from
   - who-wpro-tm-2007
   - who-tcm-terms-2022
+  - hf-deeppulse-embedding-m3
   listed_files: 1
   authors:
   - Yu, Xiaoxia
@@ -63791,13 +63907,14 @@ items:
     WHO 原书: https://iris.who.int/handle/10665/353407
     Zenodo: https://zenodo.org/records/24518852
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   concept_doi: 10.5281/zenodo.24518851
   listed_files: 2
   related_ids:
   - meridian-bridge-offline
   - ds-who-acupoint
   - tool-cmu-vr-acupuncture
+  - expert-who-acupuncture-names-1993
   reported_bytes: 723791
   orgs:
   - Fuyunxiong Beijing Health Technology Co., Ltd.
@@ -70016,9 +70133,10 @@ items:
   - paper-pmid-42335642
   - person-kiom-0635
   - person-kiom-1300
+  - paper-pmid-37759722
   license_note: Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
 - id: paper-tm-mc-2024
   type: resource
   name: 'TM-MC 2.0: an enhanced chemical database of medicinal materials in Northeast Asian traditional medicine'
@@ -79848,8 +79966,10 @@ items:
   - 장태은
   orgs:
   - 장태은
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   status: published
+  related_ids:
+  - expert-cmu-3d-meridian-system
 - id: patent-kr102188176b1
   name: 针灸超声图像上的风险区域提示
   type: patent
@@ -87424,7 +87544,7 @@ items:
 - id: expert-iso-ts-16843-4-2017
   status: published
   summary_zh: 供整理经脉概念和名称时查阅。将经脉与穴位两类记录分开，有助于把文献里的归属关系保留下来。 修订项目另列，引用时请确认版次。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   type: expert
   section: 标准
   name: ISO/TS 16843-4:2017 针灸术语分类结构 · 经脉
@@ -87441,10 +87561,12 @@ items:
   access: catalog-public-fulltext-unverified
   access_checked_at: '2026-12-27'
   license_note: Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard.
+  related_ids:
+  - expert-who-acupuncture-names-1993
 - id: expert-iso-ts-16843-5-2019
   status: published
   summary_zh: 面向拔罐术语的分类和表达。给针灸文献做标注时，可单独记录文中的拔罐方法，方便按技术检索。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   type: expert
   section: 标准
   name: ISO/TS 16843-5:2019 针灸术语分类结构 · 拔罐
@@ -87462,6 +87584,7 @@ items:
   license_note: Public catalogue metadata and original guide. Consult ISO for terms on access and use of the standard.
   related_ids:
   - wfas-cupping-2024
+  - expert-who-cupping-training-2026
 - id: expert-iso-ts-16843-6-2022
   status: published
   summary_zh: 研究中记录了什么效应、如何表达这些概念，可查本部分。下方论文用它构建本体，区分实验对象、过程和结果。 修订项目另列，引用时请确认版次。
@@ -89865,7 +89988,7 @@ items:
   year: 2026
   venue: Zhongguo Zhen Jiu
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   volume: '46'
   issue: '5'
   pages: 687-691
@@ -89873,6 +89996,8 @@ items:
   access: bibliographic
   access_checked_at: '2026-12-27'
   license_note: Article reuse licence not verified. Check data and software terms separately.
+  related_ids:
+  - expert-who-acupuncture-training-2020
 - id: paper-pmid-40669043
   name: 'A Machine Learning Approach to Differentiate Cold and Hot Syndrome in Viral Pneumonia Integrating Traditional Chinese Medicine and Modern Medicine: Machine Learning Model Development and Validation'
   type: resource
@@ -92081,7 +92206,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/36045656
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9423954/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 激光针灸研究如何评估自动定位
   doi: 10.1155/2022/8997051
@@ -92104,6 +92229,8 @@ items:
   related_ids:
   - paper-pmid-36676045
   - paper-pmid-39957175
+  - person-cmu-lee-yu-chen
+  - expert-cmu-3d-meridian-system
 - id: paper-pmid-35660982
   name: 3D Localization of Hand Acupoints Using Hand Geometry and Landmark Points Based on RGB-D CNN Fusion
   type: resource
@@ -92234,7 +92361,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41074512/
     Europe PMC: https://europepmc.org/article/MED/41074512
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 智能设备可以承担哪些针灸教学任务
   doi: 10.13703/j.0255-2930.20250120-0001
@@ -92257,6 +92384,7 @@ items:
   related_ids:
   - person-xia-youbing
   - person-xu-tiancheng
+  - expert-who-acupuncture-training-2020
 - id: paper-pmid-40670184
   name: '[Research status and frontier trends of acupuncture and moxibustion for gastroesophageal reflux disease: a CiteSpace visual analysis]'
   type: resource
@@ -92718,7 +92846,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/42905943
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13686450/
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 沉浸式与半沉浸式针灸教学如何比较
   doi: 10.2196/93369
@@ -92752,6 +92880,7 @@ items:
   - paper-pmid-17432116
   - paper-pmid-40151441
   - paper-pmid-39331086
+  - expert-cmu-3d-meridian-system
 - id: paper-pmid-42724017
   name: 'Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study'
   type: resource
@@ -92923,7 +93052,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/39331086/
     Europe PMC: https://europepmc.org/article/MED/39331086
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 用增强现实显示穴位的导航研究
   doi: 10.3233/bme-240073
@@ -92943,6 +93072,7 @@ items:
   related_ids:
   - paper-pmid-42905943
   - paper-pmid-41488065
+  - expert-cmu-3d-meridian-system
 - id: paper-pmid-32869599
   name: '[Practical experience of virtual acupuncture and moxibustion teaching system in the operation teaching course of Acupuncture Sciences ]'
   type: resource
@@ -92957,7 +93087,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/32869599/
     Europe PMC: https://europepmc.org/article/MED/32869599
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 虚拟针灸铜人如何用于教学与考核
   doi: 10.13703/j.0255-2930.20190708-k0002
@@ -92980,6 +93110,7 @@ items:
   related_ids:
   - paper-pmid-42905943
   - pat-jp7588425b2
+  - expert-cmu-3d-meridian-system
 - id: paper-pmid-24377234
   name: '[Study on force feedback of acupuncture at Fengchi (GB 20)]'
   type: resource
@@ -93029,7 +93160,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/16404043/
     Europe PMC: https://europepmc.org/article/MED/16404043
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 基于中国可视人体的虚拟针灸模型
   pmid: '16404043'
@@ -93049,6 +93180,7 @@ items:
   license_note: Article reuse licence not verified. Check data and software terms separately.
   related_ids:
   - paper-pmid-42905943
+  - paper-pmid-43162199
 - id: paper-pmid-17432116
   name: '[Preliminary study on force feedback of acupuncture in virtual reality based on the visible human]'
   type: resource
@@ -93062,7 +93194,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/17432116/
     Europe PMC: https://europepmc.org/article/MED/17432116
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 三维虚拟针灸系统中的力反馈初探
   pmid: '17432116'
@@ -93084,6 +93216,7 @@ items:
   license_note: Article reuse licence not verified. Check data and software terms separately.
   related_ids:
   - paper-pmid-42905943
+  - pat-cn208156892u
 - id: paper-pmid-16445247
   name: Intelligent inferencing and haptic simulation for Chinese acupuncture learning and training
   type: resource
@@ -93098,7 +93231,7 @@ items:
     PubMed: https://pubmed.ncbi.nlm.nih.gov/16445247/
     Europe PMC: https://europepmc.org/article/MED/16445247
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   access_checked_at: '2026-12-27'
   title_zh: 虚拟针灸教学中的知识推理与触觉模拟
   doi: 10.1109/titb.2005.855567
@@ -93128,6 +93261,7 @@ items:
   - paper-sun-mixed-reality-2023
   - paper-pmid-24938530
   - paper-pmid-27501193
+  - pat-cn208156892u
 - id: paper-pmid-15455889
   name: A haptic needle manipulation simulator for Chinese acupuncture
   type: resource
@@ -98345,7 +98479,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/29106634
     全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   doi: 10.1093/nar/gkx1028
   pmid: '29106634'
   paper_title: 'TCMID 2.0: a comprehensive resource for TCM'
@@ -98416,6 +98550,7 @@ items:
   - person-shi-tieliu
   - person-wen-chengping
   - paper-pmid-40575773
+  - paper-pmid-31376514
 - id: paper-pmid-36719094
   name: Exploring pharmacological active ingredients of traditional Chinese medicine by pharmacotranscriptomic map in ITCM
   type: resource
@@ -109947,7 +110082,7 @@ items:
   year: 2016
   venue: J Pharmacopuncture
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   volume: '19'
   issue: '1'
   pages: 16-20
@@ -109958,6 +110093,7 @@ items:
   status: published
   related_ids:
   - paper-pmid-34064891
+  - paper-pmid-39792346
 - id: paper-pmid-40661001
   type: resource
   name: '[Examining Shang Han Zheng Jie using the method of philology]'
@@ -114197,7 +114333,7 @@ items:
   year: 2009
   venue: J Altern Complement Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '15'
   issue: '7'
   pages: 727-734
@@ -114215,6 +114351,7 @@ items:
   - paper-pmid-36873141
   - paper-pmid-32614604
   - paper-pmid-33562368
+  - paper-pmid-28930131
 - id: paper-pmid-18059676
   type: resource
   name: Automated tongue segmentation in hyperspectral images for medicine
@@ -120984,7 +121121,7 @@ items:
   year: 2016
   venue: Explore (NY)
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '12'
   issue: '3'
   pages: 188-195
@@ -120996,6 +121133,8 @@ items:
   related_ids:
   - surv-pmid-38052086
   - paper-pmid-33413274
+  - paper-pmid-28930131
+  - paper-pmid-32008417
 - id: paper-doi-cecff52b1fb1
   type: resource
   name: 'Artificial Intelligence Literacy and Educational Needs among Students at a Korean Medicine College: A Mixed-Methods Study'
@@ -123258,7 +123397,7 @@ items:
   year: 2018
   venue: J Clin Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '7'
   issue: '7'
   article_number: E179
@@ -123270,6 +123409,7 @@ items:
   related_ids:
   - paper-pmid-24559826
   - person-cmu-hung-rong-yen
+  - paper-pmid-29634741
 - id: paper-pmid-26226771
   type: resource
   name: '[Analysis on composition and medication regularities of prescriptions treating hypochondriac pain based on traditional Chinese medicine inheritance support system inheritance support platform]'
@@ -126748,17 +126888,18 @@ items:
   hf_releases:
   - repo: PneumaAI/DeepPulse-Embedding-0.6b
     revision: 3cc142bc6acd063364e3d749fb822919544d33bb
-    checked_at: '2026-12-28'
+    checked_at: '2026-12-29'
     gated: false
     listing: weights
     short_label: 模型
     declared_license: apache-2.0
     weight_files: 1
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - hf-deeppulse-embedding-m3
   - hf-deeppulse
+  - ds-tcm-term-llm-eval
 - id: hf-deeppulse-embedding-m3
   type: model_hf
   name: DeepPulse M3 · 中医段落检索
@@ -126769,7 +126910,7 @@ items:
   year_basis: 所引版本在 Hugging Face 的更新日
   orgs:
   - PneumaAI
-  summary_zh: 基于 BGE-M3 微调，按语义查找医学文献片段。配置列出 XLM-RoBERTa 架构和 1,024 的隐藏层宽度。
+  summary_zh: 这款检索模型从 BGE-M3 微调。另一个发布页面的模型文件标识和配置与原版相同，合并计数。第三方还提供一份 Q8_0 格式的 GGUF 文件。
   tags:
   - model
   - retrieval
@@ -126777,24 +126918,45 @@ items:
     模型: https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3
     版本 a7e0fbfb: https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3/tree/a7e0fbfb496b7153eab736184af8ee344e6faa8f
     模型配置: https://huggingface.co/PneumaAI/DeepPulse-Embedding-m3/blob/a7e0fbfb496b7153eab736184af8ee344e6faa8f/config.json
+    GGUF 00c08828: https://huggingface.co/Merlinoz11/DeepPulse-Embedding-m3-Q8_0-GGUF/tree/00c088285c547b9188ddd3d6f6e58ec88e92de5c
+    镜像目录: https://huggingface.co/WangLong213/DeepPulse-Embedding-m3/tree/e9c0cb976139b259a6ab69edefdf4a1977fe3556
   access: public-weights
-  access_checked_at: '2026-12-28'
+  access_checked_at: '2026-12-29'
   license_note: The card lists Apache-2.0. Check the corpus and base model separately.
   source_revision: a7e0fbfb496b7153eab736184af8ee344e6faa8f
   hf_releases:
   - repo: PneumaAI/DeepPulse-Embedding-m3
     revision: a7e0fbfb496b7153eab736184af8ee344e6faa8f
-    checked_at: '2026-12-28'
+    checked_at: '2026-12-29'
     gated: false
     listing: weights
     short_label: 模型
     declared_license: apache-2.0
     weight_files: 1
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - hf-deeppulse-embedding-06b
   - hf-tcm-m3
+  - ds-who-terminology-80-variants
+  gguf_conversions:
+  - repo: Merlinoz11/DeepPulse-Embedding-m3-Q8_0-GGUF
+    revision: 00c088285c547b9188ddd3d6f6e58ec88e92de5c
+    checked_at: '2026-12-29'
+    variant: Q8_0
+    base_repo: PneumaAI/DeepPulse-Embedding-m3
+    gguf_files: 1
+    auxiliary_files: 0
+    evidence: model-card-and-file-list
+    declared_license: apache-2.0
+  weight_mirrors:
+  - repo: WangLong213/DeepPulse-Embedding-m3
+    revision: e9c0cb976139b259a6ab69edefdf4a1977fe3556
+    matches_repo: PneumaAI/DeepPulse-Embedding-m3
+    matches_revision: a7e0fbfb496b7153eab736184af8ee344e6faa8f
+    evidence: matching-weight-digest-and-configuration
+    file: model.safetensors
+    checked_at: '2026-12-29'
 - id: hf-tracemed
   type: model_hf
   name: TraceMed · 中医问答示例与模型权重
@@ -134454,7 +134616,7 @@ items:
   year: 2025
   venue: Med Acupunct
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '37'
   issue: '1'
   pages: 54-58
@@ -134466,6 +134628,8 @@ items:
   related_ids:
   - paper-pmid-40308732
   - paper-pmid-40308725
+  - person-cmu-lee-yu-chen
+  - expert-cmu-3d-meridian-system
 - id: paper-pmid-40308733
   type: resource
   name: 'Acupuncture Education for Nonphysician Practitioners in the UK: An Overview'
@@ -136023,7 +136187,7 @@ items:
   year: 2014
   venue: Med Acupunct
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '26'
   issue: '1'
   pages: 40-49
@@ -136037,6 +136201,7 @@ items:
   - ds-acu361
   - ds-acusim
   - paper-mruct
+  - paper-pmid-17425796
 - id: patent-jp4590627b2
   name: 虚拟接触如何变成手上的阻力？
   type: patent
@@ -144375,7 +144540,7 @@ items:
   year: 2019
   venue: Integr Med Res
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '8'
   issue: '4'
   pages: 279-283
@@ -144388,6 +144553,7 @@ items:
   - paper-pmid-24550992
   - person-keio-yoshino-tetsuhiro
   - kampo-physician-survey-2024
+  - paper-pmid-39792346
 - id: paper-pmid-42724176
   type: resource
   name: 'Reported Distribution Patterns of Five Kampo Formulations in the United States: Observations from a Single Manufacturer and Comparison with Japanese Prescribing Trends'
@@ -153270,13 +153436,14 @@ items:
     application_number: US18/404,890
     source: https://patents.google.com/patent/US12810744B2/en
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - person-huang-shengteng
   - person-cmu-lin-jaung-geng
   - person-cmu-sun-mao-feng
   - tool-cmu-vr-acupuncture
   - ds-who-acupoint
+  - expert-cmu-3d-meridian-system
 - id: pat-cn117727213a
   type: patent
   name: 把经络仿体练习和课堂测验放在一起管理
@@ -153351,11 +153518,19 @@ items:
   links:
     校方档案: https://webap.cmu.edu.tw/TchEportfolio/index_1/jglin
     发明人记录: https://patents.google.com/patent/TWI910531B/zh
+    三维经络项目: https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1
+    新型专利: https://patents.google.com/patent/TWM622486U/zh
   license_note: Public academic profile. Check the year-specific admissions notice for availability.
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - pat-twi910531b
+  - paper-pmid-35063355
+  - paper-pmid-39460372
+  - paper-pmid-33612432
+  - pat-twm622486u
+  - pat-jp7588425b2
+  - expert-cmu-3d-meridian-system
 - id: person-cmu-sun-mao-feng
   type: person
   name: 孙茂峰
@@ -153483,9 +153658,10 @@ items:
     short_label: mradermacher
     weight_files: 12
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - hf-tain-medchatzh-distill
+  - hf-medchatzh
 - id: hf-tain-medchatzh-distill
   name: tain198127 发布的 DeepSeek-R1-DeepSeek-R1-MedChatZH
   year: 2025
@@ -153518,11 +153694,12 @@ items:
     short_label: tain198127
     weight_files: 5
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - hf-tain-medchatzh-gguf
   - hf-medchatzh
   - ds-medchatzh
+  - hf-cmll-zhongjing-2
 - id: ds-dhaivat01-acupuncture
   name: 针灸 JSON 资料目录
   year: 2025
@@ -165370,7 +165547,7 @@ items:
   year: 2025
   venue: BMC Complement Med Ther
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '25'
   issue: '1'
   article_number: '16'
@@ -165383,6 +165560,7 @@ items:
   - paper-pmid-32345028
   - paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba
   - paper-pmid-41100420
+  - expert-who-tcm-training-2010
 - id: paper-pmid-41100420
   type: resource
   name: Perception of traditional Chinese medicine (TCM) among Chinese medical and non-medical students taking the all-English-taught TCM course
@@ -165528,7 +165706,7 @@ items:
   year: 2008
   venue: BMC Health Serv Res
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '8'
   article_number: '27'
   date: 2008.01.31
@@ -165538,6 +165716,7 @@ items:
   status: published
   related_ids:
   - paper-pmid-37082691
+  - expert-who-acupuncture-training-2020
 - id: paper-pmid-32345028
   type: resource
   name: Developing, Integrating, and Implementing Evidence-Informed Practice Curricula Throughout a Chinese Medicine Degree Program
@@ -165571,7 +165750,7 @@ items:
   year: 2020
   venue: J Altern Complement Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '26'
   issue: '6'
   pages: 463-472
@@ -165583,6 +165762,8 @@ items:
   related_ids:
   - paper-pmid-27473310
   - paper-pmid-39844187
+  - paper-pmid-35361171
+  - paper-pmid-20129309
 - id: paper-pmid-27473310
   type: resource
   name: Survey of Chinese Medicine Students to Determine Research and Evidence-Based Medicine Perspectives at Pacific College of Oriental Medicine
@@ -165608,7 +165789,7 @@ items:
   year: 2016
   venue: Explore (NY)
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '12'
   issue: '5'
   pages: 366-374
@@ -165619,6 +165800,7 @@ items:
   status: published
   related_ids:
   - paper-pmid-32345028
+  - paper-pmid-20129309
 - id: paper-pmid-19538100
   type: resource
   name: Effects of questionnaire-based diagnosis and training on inter-rater reliability among practitioners of traditional Chinese medicine
@@ -165717,7 +165899,7 @@ items:
   year: 2012
   venue: Acupunct Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '30'
   issue: '4'
   pages: 350-353
@@ -165728,6 +165910,7 @@ items:
   status: published
   related_ids:
   - paper-pmid-35509879
+  - expert-who-acupuncture-training-2020
 - id: paper-pmid-35509879
   type: resource
   name: 'Integration of Doctor of Acupuncture and Oriental Medicine (DAOM) Students in a Trauma Center''s Acute Pain Service: In-Person and Remote Training and Patient Care'
@@ -165833,7 +166016,7 @@ items:
   year: 2023
   venue: Biomolecules
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '13'
   issue: '9'
   article_number: '1322'
@@ -165847,6 +166030,8 @@ items:
   - paper-pmid-21253603
   - paper-pmid-31376514
   - ds-tm-mc
+  - paper-tm-mc-2015
+  - hist-2013-tcmid
 - id: paper-pmid-31376514
   type: resource
   name: A systems pharmacology approach to investigate the mechanism of Oryeong-san formula for the treatment of hypertension
@@ -165871,7 +166056,7 @@ items:
   year: 2019
   venue: J Ethnopharmacol
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '244'
   article_number: '112129'
   date: 2019.07.31
@@ -165883,6 +166068,7 @@ items:
   - paper-pmid-24064232
   - paper-pmid-37759722
   - ds-tm-mc
+  - paper-pmid-29106634
 - id: paper-pmid-39539667
   type: resource
   name: 'Effectiveness of Korean medicine treatments in improving cognitive function and prefrontal cortex activity in older individuals with mild cognitive impairment: retrospective observational study'
@@ -165946,7 +166132,7 @@ items:
   year: 2015
   venue: J Tradit Complement Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '5'
   issue: '4'
   pages: 182-196
@@ -165958,6 +166144,7 @@ items:
   related_ids:
   - person-cmu-pu-wei-hou
   - paper-pmid-26823672
+  - paper-pmid-39460372
 - id: paper-pmid-26823672
   type: survey
   name: 耳穴疗法的历史、研究假说与证据范围
@@ -166087,7 +166274,7 @@ items:
   filing_date: '2022-08-23'
   publication_date: '2024-11-22'
   patent_family_id: '85287945'
-  summary_zh: 把人体三维解剖图像、穴位资料和经络循行视频放在一个可交互的显示系统里。
+  summary_zh: 这套互动装置把解剖图像与经络循行画面结合。已查到日本、台湾、美国、中国大陆和国际公布文本，共七份文献，按一组发明记录。
   tags:
   - patent
   - east-asian-tm
@@ -166095,19 +166282,56 @@ items:
   links:
     专利: https://patents.google.com/patent/JP7588425B2/ja
     JP2023031308A: https://patents.google.com/patent/JP2023031308A/ja
+    TWI799964B: https://patents.google.com/patent/TWI799964B/ja
+    TW202308581A: https://patents.google.com/patent/TW202308581A/zh
+    US20230065958A1: https://patents.google.com/patent/US20230065958A1/en
+    CN115937401A: https://patents.google.com/patent/CN115937401A/en
+    WO2023028065A1: https://patents.google.com/patent/WO2023028065A1/ja
   license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
-  family_checked_at: '2026-12-28'
+  family_checked_at: '2026-12-29'
   family_members:
   - publication: JP2023031308A
     date: '2023-03-08'
     application_number: JP2022132789A
     source: https://patents.google.com/patent/JP2023031308A/ja
+  - publication: TWI799964B
+    date: '2023-04-21'
+    application_number: TW110131309A
+    source: https://patents.google.com/patent/TWI799964B/ja
+    listed_applicant: 中國醫藥大學
+  - publication: TW202308581A
+    date: '2023-03-01'
+    application_number: TW110131309A
+    source: https://patents.google.com/patent/TW202308581A/zh
+    listed_applicant: 中國醫藥大學
+  - publication: US20230065958A1
+    date: '2023-03-02'
+    application_number: US17/893,322
+    source: https://patents.google.com/patent/US20230065958A1/en
+    listed_applicant: China Medical University
+  - publication: CN115937401A
+    date: '2023-04-07'
+    application_number: CN202211000887.5A
+    source: https://patents.google.com/patent/CN115937401A/en
+    listed_applicant: Hong Mingqi
+  - publication: WO2023028065A1
+    date: '2023-03-02'
+    application_number: PCT/US2022/041236
+    source: https://patents.google.com/patent/WO2023028065A1/ja
+    listed_applicant: China Medical University
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-32869599
   - pat-jp6153190b2
   - pat-cn118429157a
+  - person-cmu-lin-jaung-geng
+  - person-cmu-kao-shung-te
+  - person-cmu-lee-yu-chen
+  - person-cmu-huang-ming-cheng
+  - pat-twm622486u
+  - expert-cmu-3d-meridian-system
+  access_checked_at: '2026-12-29'
 - id: pat-jp6857333b2
   type: patent
   name: 把口味偏好纳入汉方药选择提示
@@ -166228,10 +166452,18 @@ items:
   - education
   orcid: 0000-0002-0131-1658
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-30037150
   - expert-cmu-osce-2022
+  - paper-pmid-29634741
+  - paper-pmid-39399823
+  - paper-pmid-38351113
+  - paper-pmid-33002009
+  - paper-pmid-34764650
+  - paper-pmid-30577824
+  - paper-pmid-28245860
+  - paper-pmid-26481605
 - id: expert-shutcm-longhua-training
   name: 龙华医院怎样把智能问诊和三维操作放进一门课
   type: expert
@@ -166251,13 +166483,14 @@ items:
   access_checked_at: '2026-12-28'
   license_note: Institutional report. Check permission separately for teaching materials, cases and scoring forms.
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-37728989
   - paper-pmid-41286823
   - pat-cn120299726
   - pat-cn107154188a
   - pat-kr20250039353a
+  - pat-cn112581817b
 - id: expert-ahtcm-osce-2023
   name: 安徽中医药大学的六站毕业考核
   type: expert
@@ -166277,12 +166510,13 @@ items:
   access_checked_at: '2026-12-28'
   license_note: Institutional report. Check permission separately for teaching materials, cases and scoring forms.
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - expert-cmu-osce-2022
   - expert-sdutcm-osce-2026
   - paper-pmid-35145853
   - paper-pmid-35885609
+  - pat-cn112581817b
 - id: expert-sdutcm-osce-2026
   name: 山东中医住院医师结业前的模拟考核
   type: expert
@@ -166325,13 +166559,14 @@ items:
   access_checked_at: '2026-12-28'
   license_note: Institutional report. Check permission separately for teaching materials, cases and scoring forms.
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - person-cmu-pu-wei-hou
   - person-cmu-hung-rong-yen
   - expert-ahtcm-osce-2023
   - paper-pmid-42186740
   - paper-pmid-39093797
+  - paper-pmid-19055334
 - id: ds-ctcmb-criteria
   name: CTCMB task files and evaluation criteria
   title_zh: CTCMB 中医知识、语言与辨证评测资料
@@ -166630,3 +166865,1601 @@ items:
   related_ids:
   - ds-promptcblue
   - tool-cmed-eval
+- id: paper-pmid-15253583
+  type: survey
+  name: 针灸从业者怎样记录继续学习
+  title_zh: 针灸从业者怎样记录继续学习
+  summary_zh: 这篇英国综述把继续教育、职业登记和再认证放在一起讨论，关注已经把针灸纳入日常工作的医务人员。
+  tags:
+  - education
+  - acupuncture
+  - survey
+  links:
+    DOI: https://doi.org/10.1136/aim.22.2.75
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/15253583/
+    Europe PMC: https://europepmc.org/article/MED/15253583
+  doi: 10.1136/aim.22.2.75
+  pmid: '15253583'
+  paper_title: Education, training and continuing professional development in medical acupuncture--a contemporary overview
+  authors:
+  - Jo Tait
+  - Mike Cummings
+  first_author: Jo Tait
+  year: 2004
+  venue: Acupunct Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '22'
+  issue: '2'
+  pages: 75-82
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29231616
+  - ds-uk-acupuncture-delphi
+- id: paper-pmid-19055334
+  type: resource
+  name: 'Patient outcomes at a traditional Chinese medicine teaching clinic: a prospective data collection project'
+  title_zh: 美国中医教学门诊怎样追踪就诊体验
+  summary_zh: 一所教学门诊前瞻性记录来诊原因、转介渠道和随访反馈。疼痛是最常见的来诊原因，很多患者由学生转介。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1089/acm.2008.0225
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19055334/
+    Europe PMC: https://europepmc.org/article/MED/19055334
+  doi: 10.1089/acm.2008.0225
+  pmid: '19055334'
+  paper_title: 'Patient outcomes at a traditional Chinese medicine teaching clinic: a prospective data collection project'
+  authors:
+  - Michele Maiers
+  - Eileen McKenzie
+  - Roni Evans
+  - Mark McKenzie
+  first_author: Michele Maiers
+  year: 2008
+  venue: J Altern Complement Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '14'
+  issue: '9'
+  pages: 1083-1088
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - expert-cmu-osce-2022
+- id: paper-pmid-20129309
+  type: resource
+  name: Attitudes and interests toward research among students at two colleges of acupuncture and Oriental medicine
+  title_zh: 针灸院校学生对科研的兴趣有何差别
+  summary_zh: 两所院校分别调查不同年级。低年级学生表现出较高的研究兴趣，问卷还询问研究如何影响临床判断。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1016/j.explore.2009.10.003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/20129309/
+    Europe PMC: https://europepmc.org/article/MED/20129309
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC2846631/
+  doi: 10.1016/j.explore.2009.10.003
+  pmid: '20129309'
+  paper_title: Attitudes and interests toward research among students at two colleges of acupuncture and Oriental medicine
+  authors:
+  - Peter M Wayne
+  - Richard Hammerschlag
+  - Jacqueline Savetsky-German
+  - Tim F Chapman
+  first_author: Peter M Wayne
+  year: 2010
+  venue: Explore (NY)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '6'
+  issue: '1'
+  pages: 22-28
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-32345028
+  - paper-pmid-28930131
+  - paper-pmid-27473310
+- id: paper-pmid-28930131
+  type: resource
+  name: Why We Need Minimum Basic Requirements in Science for Acupuncture Education
+  title_zh: 针灸课程需要哪些科学训练
+  summary_zh: 作者讨论如何把生物学基础、证据阅读和批判性思考纳入针灸课，并用研究设计举例说明机制假设如何影响对照选择。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.3390/medicines3030021
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28930131/
+    Europe PMC: https://europepmc.org/article/MED/28930131
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5456252/
+  doi: 10.3390/medicines3030021
+  pmid: '28930131'
+  paper_title: Why We Need Minimum Basic Requirements in Science for Acupuncture Education
+  authors:
+  - Narda G Robinson
+  first_author: Narda G Robinson
+  year: 2016
+  venue: Medicines (Basel)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '3'
+  issue: '3'
+  article_number: E21
+  date: 2016.08.05
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-27056584
+  - paper-pmid-19552599
+  - paper-pmid-20129309
+- id: paper-pmid-29231616
+  type: resource
+  name: '[Recertification and continuing education of NCCAOM Diplomates of Acupuncture and Oriental Medicine]'
+  title_zh: 美国针灸专业认证当时如何计算继续教育学分
+  summary_zh: 这篇 2017 年的中文文章区分认证状态和继续教育类别，介绍当时 NCCAOM 的续证周期及学分构成。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.2017.05.022
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29231616/
+    Europe PMC: https://europepmc.org/article/MED/29231616
+  doi: 10.13703/j.0255-2930.2017.05.022
+  pmid: '29231616'
+  paper_title: '[Recertification and continuing education of NCCAOM Diplomates of Acupuncture and Oriental Medicine]'
+  authors:
+  - Kaiyu Tian
+  - Yunyi Tian
+  - Susu Li
+  - Qiang Chen
+  - Teng Yuan
+  first_author: Kaiyu Tian
+  year: 2017
+  venue: Zhongguo Zhen Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '37'
+  issue: '5'
+  pages: 537-540
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-15253583
+- id: paper-pmid-32008417
+  type: resource
+  name: 'Traditional Chinese Medicine: A Qualitative Study for Reconsidering Nursing Care in the United States'
+  title_zh: 香港中医师的访谈如何用于护理教学
+  summary_zh: 研究者访谈了 5 位香港中医从业者，整理出 5 个主题，讨论护理教育如何介绍不同专业对病因和照护的理解。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1177/0898010120903167
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32008417/
+    Europe PMC: https://europepmc.org/article/MED/32008417
+  doi: 10.1177/0898010120903167
+  pmid: '32008417'
+  paper_title: 'Traditional Chinese Medicine: A Qualitative Study for Reconsidering Nursing Care in the United States'
+  authors:
+  - Shelley F Conroy
+  - Marie Hastings-Tolsma
+  - Kathryn Voreis
+  - Hannah Deboskey
+  first_author: Shelley F Conroy
+  year: 2020
+  venue: J Holist Nurs
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '38'
+  issue: '4'
+  pages: 336-349
+  date: 2020.02.02
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-27056584
+  - paper-the-relationship-between-traditional-chinese-med-2013-cc5abbd8
+  - surv-what-has-traditional-chinese-medicine-delivered-2018-b95a4235
+  - paper-pmid-41242889
+- id: paper-pmid-33163357
+  type: resource
+  name: 'Professionals'' experiences and attitudes toward use of Traditional Chinese Medicine in hospice palliative inpatient care units: A multicenter survey in Taiwan'
+  title_zh: 台湾安宁病房团队如何看待中医协作
+  summary_zh: 251 名缓和医疗工作人员回答问卷，内容涵盖预期帮助、顾虑和实际协作经验。研究可用于设计跨专业讨论题。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2020.100642
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33163357/
+    Europe PMC: https://europepmc.org/article/MED/33163357
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7607421/
+  doi: 10.1016/j.imr.2020.100642
+  pmid: '33163357'
+  paper_title: 'Professionals'' experiences and attitudes toward use of Traditional Chinese Medicine in hospice palliative inpatient care units: A multicenter survey in Taiwan'
+  authors:
+  - Yu-Jia Lin
+  - Hsiao-Ting Chang
+  - Ming-Hwai Lin
+  - Ru-Yih Chen
+  - Ping-Jen Chen
+  - Wen-Yuan Lin
+  - Jyh-Gang Hsieh
+  - Ying-Wei Wang
+  - Chung-Chieh Hu
+  - Yi-Sheng Liou
+  - Tai-Yuan Chiu
+  - Chun-Yi Tu
+  - Yi-Jen Wang
+  - Bo-Ren Cheng
+  - Tzeng-Ji Chen
+  - Fang-Pey Chen
+  - Shinn-Jang Hwang
+  first_author: Yu-Jia Lin
+  year: 2021
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '10'
+  issue: '2'
+  article_number: '100642'
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-from-traditional-chinese-medicine-to-rational-ca-2007-ef4919f0
+  - paper-traditional-chinese-medicine-2008-e0652043
+  - paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba
+  - paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565
+  - paper-pmid-41242889
+- id: paper-pmid-35361171
+  type: resource
+  name: 'The changing clinical landscape in acupuncture for women''s health: a cross-sectional online survey in New Zealand and Australia'
+  title_zh: 从业者调查如何记录女性健康相关的针灸服务
+  summary_zh: 170 名注册从业者参加在线调查。问卷把过去一年接诊情况、培训背景和同时使用的服务分开，约六成受访者来自澳大利亚。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1186/s12906-022-03576-3
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35361171/
+    Europe PMC: https://europepmc.org/article/MED/35361171
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8973511/
+    预印本: https://doi.org/10.21203/rs.3.rs-869442/v1
+  doi: 10.1186/s12906-022-03576-3
+  pmid: '35361171'
+  paper_title: 'The changing clinical landscape in acupuncture for women''s health: a cross-sectional online survey in New Zealand and Australia'
+  authors:
+  - Sandro Graca
+  - Debra Betts
+  - Kate Roberts
+  - Caroline A Smith
+  - Mike Armour
+  first_author: Sandro Graca
+  year: 2022
+  venue: BMC Complement Med Ther
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '22'
+  issue: '1'
+  article_number: '94'
+  date: 2022.03.31
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-32345028
+  - ds-uk-acupuncture-delphi
+- id: paper-pmid-37924090
+  type: resource
+  name: 'Continuing medical education in China: evidence from primary health workers'' preferences for continuing traditional Chinese medicine education'
+  title_zh: 基层医务人员怎样选择中医继续教育课程
+  summary_zh: 研究用离散选择实验比较七项课程属性。1,063 人参加，1,001 人通过一致性检查并进入分析。作者归纳了三类学习偏好。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1186/s12913-023-10153-y
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37924090/
+    Europe PMC: https://europepmc.org/article/MED/37924090
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10623727/
+    补充材料: https://doi.org/10.6084/m9.figshare.24499378.v1
+  doi: 10.1186/s12913-023-10153-y
+  pmid: '37924090'
+  paper_title: 'Continuing medical education in China: evidence from primary health workers'' preferences for continuing traditional Chinese medicine education'
+  authors:
+  - Hao Yan
+  - Zhaoran Han
+  - Hanlin Nie
+  - Wanjin Yang
+  - Stephen Nicholas
+  - Elizabeth Maitland
+  - Weihan Zhao
+  - Yong Yang
+  - Xuefeng Shi
+  first_author: Hao Yan
+  year: 2023
+  venue: BMC Health Serv Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '23'
+  issue: '1'
+  article_number: '1200'
+  date: 2023.11.03
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - expert-tcm-cme-2023-supplement
+  - ds-uk-acupuncture-delphi
+- id: paper-pmid-39792346
+  type: resource
+  name: 'Similar but Different Three Major Traditional Medicines in East Asia: A Bibliometric Analysis'
+  title_zh: 中医、韩医与日本汉方研究如何比较主题
+  summary_zh: 作者检索 2014 至 2023 年的 MEDLINE 题录，分别绘制中医、韩医和日本汉方的关键词共现图，比较主题规模与变化。
+  tags:
+  - education
+  - acupuncture
+  links:
+    DOI: https://doi.org/10.1007/s11655-025-4110-8
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39792346/
+    Europe PMC: https://europepmc.org/article/MED/39792346
+  doi: 10.1007/s11655-025-4110-8
+  pmid: '39792346'
+  paper_title: 'Similar but Different Three Major Traditional Medicines in East Asia: A Bibliometric Analysis'
+  authors:
+  - Chan-Young Kwon
+  first_author: Chan-Young Kwon
+  year: 2025
+  venue: Chin J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '31'
+  issue: '4'
+  pages: 372-378
+  date: 2025.01.10
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-pmid-27280045
+  - paper-pmid-31828010
+  - surv-traditional-chinese-medicine-in-covid-19-2021-f067988c
+  - who-wpro-tm-2007
+- id: paper-pmid-41242889
+  type: survey
+  name: 跨专业医疗团队如何分配中医师的工作
+  title_zh: 跨专业医疗团队如何分配中医师的工作
+  summary_zh: 范围综述纳入 31 篇文献，归纳出八类工作，涵盖症状管理、康复支持等。阅读时可以按场景追问谁负责评估、谁跟进。
+  tags:
+  - education
+  - acupuncture
+  - survey
+  links:
+    DOI: https://doi.org/10.1016/j.joim.2025.11.004
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41242889/
+    Europe PMC: https://europepmc.org/article/MED/41242889
+  doi: 10.1016/j.joim.2025.11.004
+  pmid: '41242889'
+  paper_title: 'The roles of traditional Chinese medicine within an interdisciplinary team in predominantly Western medical settings: A scoping review'
+  authors:
+  - Arkers Kwan Ching Wong
+  - Nuo Shi
+  - Annie Ho
+  - Janice Yuen Shan Ho
+  first_author: Arkers Kwan Ching Wong
+  year: 2026
+  venue: J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '24'
+  issue: '1'
+  pages: 65-80
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73
+  - paper-pmid-32008417
+  - paper-pmid-33163357
+  - expert-who-tcm-training-2010
+- id: paper-pmid-43162199
+  type: resource
+  name: '[Development and application prospects of a research methodology system for intelligent anatomical analysis of acupoints in children based on CNC cryogenic milling and three-dimensional visualization technology]'
+  title_zh: 儿童穴位解剖如何从断层影像做成三维教学模型
+  summary_zh: 研究以一例儿童遗体标本建立连续断层资料，再把结构标注、三维重建与模拟显示串起来，用于讨论数字解剖教学。
+  tags:
+  - acupuncture
+  - anatomy
+  links:
+    DOI: https://doi.org/10.13703/j.0255-2930.20251209-k0003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43162199/
+    Europe PMC: https://europepmc.org/article/MED/43162199
+  doi: 10.13703/j.0255-2930.20251209-k0003
+  pmid: '43162199'
+  paper_title: '[Development and application prospects of a research methodology system for intelligent anatomical analysis of acupoints in children based on CNC cryogenic milling and three-dimensional visualization technology]'
+  authors:
+  - Kun Li
+  - Zhijun Li
+  - Xiaojing Ao
+  - Yang Yang
+  - Hailong Zhao
+  - Yunteng Hao
+  - Yuan Ma
+  - Peng Wu
+  - Xing Wang
+  - Shaojie Zhang
+  first_author: Kun Li
+  year: 2026
+  venue: Zhongguo Zhen Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '46'
+  issue: '12'
+  pages: 1945-1950
+  date: 2026.07.24
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37186204
+  - paper-pmid-16404043
+- id: paper-pmid-29634741
+  type: resource
+  name: 'Trends in use of acupuncture among adults in Taiwan from 2002 to 2011: A nationwide population-based study'
+  title_zh: 怎样用医保记录看十年间的针灸就诊变化
+  summary_zh: 研究取自台湾百万投保人抽样库，按年比较 2002 至 2011 年成年人的针灸就诊情况，报告了使用比例的变化。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0195490
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29634741/
+    Europe PMC: https://europepmc.org/article/MED/29634741
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5892919/
+  doi: 10.1371/journal.pone.0195490
+  pmid: '29634741'
+  paper_title: 'Trends in use of acupuncture among adults in Taiwan from 2002 to 2011: A nationwide population-based study'
+  authors:
+  - Mei-Yao Wu
+  - Yu-Chen Lee
+  - Cheng-Li Lin
+  - Ming-Cheng Huang
+  - Mao-Feng Sun
+  - Hung-Rong Yen
+  first_author: Mei-Yao Wu
+  year: 2018
+  venue: PLoS One
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '13'
+  issue: '4'
+  article_number: e0195490
+  date: 2018.04.10
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-28245860
+  - paper-pmid-26481605
+  - paper-pmid-34764650
+  - paper-pmid-38351113
+  - paper-pmid-39399823
+  - paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba
+  - person-cmu-lee-yu-chen
+  - person-cmu-huang-ming-cheng
+  - person-cmu-hung-rong-yen
+  - paper-pmid-30037150
+- id: paper-pmid-35063355
+  type: resource
+  name: 'Preserving residual renal function: Is interdialytic acupuncture an add-on option? A case series report'
+  title_zh: 透析间期针灸病例系列记录了哪些变化
+  summary_zh: 作者记录了血液透析患者在八次观察期间的残余尿量和肾功能估算值，列出基线、峰值以及后续变化。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1016/j.explore.2022.01.001
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35063355/
+    Europe PMC: https://europepmc.org/article/MED/35063355
+  doi: 10.1016/j.explore.2022.01.001
+  pmid: '35063355'
+  paper_title: 'Preserving residual renal function: Is interdialytic acupuncture an add-on option? A case series report'
+  authors:
+  - Hsuan-Kuang Jung
+  - Tzu-Hsuan Lai
+  - Jung-Nien Lai
+  - Jaung-Geng Lin
+  - Shung-Te Kao
+  first_author: Hsuan-Kuang Jung
+  year: 2022
+  venue: Explore (NY)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '18'
+  issue: '6'
+  pages: 710-713
+  date: 2022.01.10
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  document_type: Case series
+  status: published
+  related_ids:
+  - person-cmu-lin-jaung-geng
+  - person-cmu-kao-shung-te
+  - paper-pmid-33612432
+- id: paper-pmid-39460372
+  type: survey
+  name: 针灸安全综述如何区分不同的不良事件
+  title_zh: 针灸安全综述如何区分不同的不良事件
+  summary_zh: 作者整理了文献报告的轻微与严重事件，讨论如何描述事件类型、可能原因和风险控制。可用来检查教学案例是否记录了风险。
+  tags:
+  - acupuncture
+  - literature
+  - survey
+  links:
+    DOI: https://doi.org/10.1142/s0192415x24500617
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39460372/
+    Europe PMC: https://europepmc.org/article/MED/39460372
+  doi: 10.1142/s0192415x24500617
+  pmid: '39460372'
+  paper_title: 'Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention'
+  authors:
+  - Chien-Chen Huang
+  - Peddanna Kotha
+  - Cheng-Hao Tu
+  - Ming-Cheng Huang
+  - Yi-Hung Chen
+  - Jaung-Geng Lin
+  first_author: Chien-Chen Huang
+  year: 2024
+  venue: Am J Chin Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '52'
+  issue: '6'
+  pages: 1555-1587
+  date: 2024.10.26
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - person-cmu-huang-ming-cheng
+  - person-cmu-lin-jaung-geng
+  - expert-who-acupuncture-practice-2020
+  - paper-pmid-26587390
+- id: paper-pmid-39399823
+  type: resource
+  name: 'Acupuncture treatment is associated with a decreased risk of dementia in patients with rheumatoid arthritis in Taiwan: A propensity-score matched cohort study'
+  title_zh: 类风湿关节炎队列如何比较后续失智记录
+  summary_zh: 研究利用台湾医保资料，对有无针灸就诊记录的类风湿关节炎患者做倾向评分匹配，比较后续失智诊断。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1016/j.imr.2024.101086
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39399823/
+    Europe PMC: https://europepmc.org/article/MED/39399823
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC11465145/
+  doi: 10.1016/j.imr.2024.101086
+  pmid: '39399823'
+  paper_title: 'Acupuncture treatment is associated with a decreased risk of dementia in patients with rheumatoid arthritis in Taiwan: A propensity-score matched cohort study'
+  authors:
+  - Hou-Hsun Liao
+  - Ming-Cheng Huang
+  - Yu-Chen Lee
+  - Cheng-Li Lin
+  - Mei-Yao Wu
+  - Peter Karl Mayer
+  - Hung-Rong Yen
+  first_author: Hou-Hsun Liao
+  year: 2024
+  venue: Integr Med Res
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '13'
+  issue: '4'
+  article_number: '101086'
+  date: 2024.09.08
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-26481605
+  - paper-pmid-30577824
+  - paper-pmid-29634741
+  - person-cmu-huang-ming-cheng
+  - person-cmu-lee-yu-chen
+  - person-cmu-hung-rong-yen
+  - paper-pmid-34764650
+  - paper-pmid-38351113
+- id: paper-pmid-38351113
+  type: resource
+  name: 'Effect of acupuncture on ischaemic stroke in patients with rheumatoid arthritis: a nationwide propensity score-matched study'
+  title_zh: 类风湿关节炎队列如何比较缺血性卒中记录
+  summary_zh: 研究以新诊断的类风湿关节炎患者为起点，按针灸使用情况一对一匹配，最终纳入 23,226 人，追踪缺血性卒中。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1136/bmjopen-2023-075218
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38351113/
+    Europe PMC: https://europepmc.org/article/MED/38351113
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10868250/
+  doi: 10.1136/bmjopen-2023-075218
+  pmid: '38351113'
+  paper_title: 'Effect of acupuncture on ischaemic stroke in patients with rheumatoid arthritis: a nationwide propensity score-matched study'
+  authors:
+  - Chia-Yu Huang
+  - Ming-Cheng Huang
+  - Hou-Hsun Liao
+  - Cheng-Li Lin
+  - Yu-Chen Lee
+  - Gregory Zimmerman
+  - Mei-Yao Wu
+  - Hung-Rong Yen
+  first_author: Chia-Yu Huang
+  year: 2024
+  venue: BMJ Open
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '14'
+  issue: '2'
+  article_number: e075218
+  date: 2024.02.13
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30577824
+  - paper-pmid-26481605
+  - paper-pmid-29634741
+  - person-cmu-huang-ming-cheng
+  - person-cmu-lee-yu-chen
+  - person-cmu-hung-rong-yen
+  - paper-pmid-39399823
+  - paper-pmid-33002009
+- id: paper-pmid-33002009
+  type: resource
+  name: 'Acupuncture decreased the risk of stroke among patients with fibromyalgia in Taiwan: A nationwide matched cohort study'
+  title_zh: 纤维肌痛与卒中研究为什么要看更正后的流程图
+  summary_zh: 研究用台湾医保记录比较两组纤维肌痛患者后续出现卒中的情况。2024 年出版方更正了图 1 的研究对象筛选流程。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0239703
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33002009/
+    Europe PMC: https://europepmc.org/article/MED/33002009
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC7529290/
+    更正图 1: https://doi.org/10.1371/journal.pone.0314221
+  doi: 10.1371/journal.pone.0239703
+  pmid: '33002009'
+  paper_title: 'Acupuncture decreased the risk of stroke among patients with fibromyalgia in Taiwan: A nationwide matched cohort study'
+  authors:
+  - Ming-Cheng Huang
+  - Hung-Rong Yen
+  - Cheng-Li Lin
+  - Yu-Chen Lee
+  - Mao-Feng Sun
+  - Mei-Yao Wu
+  first_author: Ming-Cheng Huang
+  year: 2020
+  venue: PLoS One
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '15'
+  issue: '10'
+  article_number: e0239703
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34764650
+  - person-cmu-huang-ming-cheng
+  - person-cmu-hung-rong-yen
+  - person-cmu-lee-yu-chen
+  - paper-pmid-28245860
+  - paper-pmid-38351113
+- id: paper-pmid-37186204
+  type: resource
+  name: '[Anatomical observation and CT three-dimensional reconstruction of Five-shu acupoints of Shaoyin Heart Meridian in rabbit''s forelimb]'
+  title_zh: 兔前肢穴位的解剖观察和 CT 重建如何对应
+  summary_zh: 作者比较兔前肢五个心经穴位的解剖观察与 CT 三维重建，记录附近组织结构，用于核对实验动物图谱。
+  tags:
+  - acupuncture
+  - anatomy
+  links:
+    DOI: https://doi.org/10.13702/j.1000-0607.20220283
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37186204/
+    Europe PMC: https://europepmc.org/article/MED/37186204
+  doi: 10.13702/j.1000-0607.20220283
+  pmid: '37186204'
+  paper_title: '[Anatomical observation and CT three-dimensional reconstruction of Five-shu acupoints of Shaoyin Heart Meridian in rabbit''s forelimb]'
+  authors:
+  - Zai-Jie He
+  - Ya-Fei Luo
+  - Hui Ding
+  - Xin Chen
+  - Xiao-Jiang Liang
+  - Jia-Jia Peng
+  - Shuang-Shuang Yang
+  - Chuang Lu
+  - Ying Lu
+  first_author: Zai-Jie He
+  year: 2023
+  venue: Zhen Ci Yan Jiu
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '48'
+  issue: '4'
+  pages: 385-391
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-43162199
+- id: paper-pmid-21785620
+  type: resource
+  name: Locating the Acupoint Baihui (GV20) Beneath the Cerebral Cortex with MRI Reconstructed 3D Neuroimages
+  title_zh: 如何用磁共振比较头皮标记与脑部结构
+  summary_zh: 研究通过磁共振和图像处理，对照百会穴的体表标记与颅内解剖参照，报告距离的分布。
+  tags:
+  - acupuncture
+  - anatomy
+  links:
+    DOI: https://doi.org/10.1093/ecam/neq047
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21785620/
+    Europe PMC: https://europepmc.org/article/MED/21785620
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3135375/
+  doi: 10.1093/ecam/neq047
+  pmid: '21785620'
+  paper_title: Locating the Acupoint Baihui (GV20) Beneath the Cerebral Cortex with MRI Reconstructed 3D Neuroimages
+  authors:
+  - Ein-Yiao Shen
+  - Fun-Jou Chen
+  - Yun-Yin Chen
+  - Ming-Fan Lin
+  first_author: Ein-Yiao Shen
+  year: 2011
+  venue: Evid Based Complement Alternat Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '2011'
+  article_number: '362494'
+  date: 2011.02.14
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-17425796
+- id: paper-pmid-17425796
+  type: resource
+  name: '3D-MRI rendering of the anatomical structures related to acupuncture points of the Dai mai, Yin qiao mai and Yang qiao mai meridians within the context of the WOMED concept of lateral tension: implications for musculoskeletal disease'
+  title_zh: 三维磁共振如何显示体表标记附近的解剖结构
+  summary_zh: 作者在一例受试者的磁共振图像上重建体表标记及附近组织，比较带脉、阴跷脉和阳跷脉相关点位。
+  tags:
+  - acupuncture
+  - anatomy
+  links:
+    DOI: https://doi.org/10.1186/1471-2474-8-33
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17425796/
+    Europe PMC: https://europepmc.org/article/MED/17425796
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC1854901/
+  doi: 10.1186/1471-2474-8-33
+  pmid: '17425796'
+  paper_title: '3D-MRI rendering of the anatomical structures related to acupuncture points of the Dai mai, Yin qiao mai and Yang qiao mai meridians within the context of the WOMED concept of lateral tension: implications for musculoskeletal disease'
+  authors:
+  - Roy Moncayo
+  - Ansgar Rudisch
+  - Christian Kremser
+  - Helga Moncayo
+  first_author: Roy Moncayo
+  year: 2007
+  venue: BMC Musculoskelet Disord
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '8'
+  article_number: '33'
+  date: 2007.04.10
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-17359521
+  - paper-pmid-21785620
+  - paper-pmid-24761187
+- id: paper-pmid-17359521
+  type: resource
+  name: 'In-vivo visualisation of the anatomical structures related to the acupuncture points Dai mai and Shen mai by MRI: a single-case pilot study'
+  title_zh: 单例磁共振试验如何判断穴位成像是否可行
+  summary_zh: 研究先评估材料引起的成像干扰，再用单例影像观察带脉与申脉相关的解剖结构。
+  tags:
+  - acupuncture
+  - anatomy
+  links:
+    DOI: https://doi.org/10.1186/1471-2342-7-4
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17359521/
+    Europe PMC: https://europepmc.org/article/MED/17359521
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC1838416/
+  doi: 10.1186/1471-2342-7-4
+  pmid: '17359521'
+  paper_title: 'In-vivo visualisation of the anatomical structures related to the acupuncture points Dai mai and Shen mai by MRI: a single-case pilot study'
+  authors:
+  - Roy Moncayo
+  - Ansgar Rudisch
+  - Markus Diemling
+  - Christian Kremser
+  first_author: Roy Moncayo
+  year: 2007
+  venue: BMC Med Imaging
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '7'
+  article_number: '4'
+  date: 2007.03.14
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  document_type: Case report
+  status: published
+  related_ids:
+  - paper-pmid-17425796
+- id: paper-pmid-33612432
+  type: resource
+  name: 'Intradialytic hypotension: Is intradialytic acupuncture a complementary option? A case report'
+  title_zh: 怎样看透析期间低血压的单例观察
+  summary_zh: 研究按透析场次记录一名患者的血压变化和低血压事件，比较不同场次的情况。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1016/j.explore.2021.02.002
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/33612432/
+    Europe PMC: https://europepmc.org/article/MED/33612432
+  doi: 10.1016/j.explore.2021.02.002
+  pmid: '33612432'
+  paper_title: 'Intradialytic hypotension: Is intradialytic acupuncture a complementary option? A case report'
+  authors:
+  - Hsuan-Kuang Jung
+  - Jung-Nien Lai
+  - Jaung-Geng Lin
+  - Huo-Ju Chiang
+  - Yu-Chi Wang
+  - Shung-Te Kao
+  first_author: Hsuan-Kuang Jung
+  year: 2022
+  venue: Explore (NY)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '18'
+  issue: '1'
+  pages: 31-35
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  document_type: Case report
+  status: published
+  related_ids:
+  - person-cmu-lin-jaung-geng
+  - person-cmu-kao-shung-te
+  - paper-pmid-35063355
+- id: paper-pmid-34764650
+  type: resource
+  name: 'Acupuncture Treatment is Associated with a Decreased Risk of Dementia in Patients with Depression: A Propensity Score-Matched Cohort Study'
+  title_zh: 抑郁症队列如何追踪后续失智诊断
+  summary_zh: 研究以新诊断抑郁症的成年人为对象，按针灸就诊记录分组匹配，用随访中的失智诊断作为结局。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.2147/ndt.s331026
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/34764650/
+    Europe PMC: https://europepmc.org/article/MED/34764650
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC8575370/
+  doi: 10.2147/ndt.s331026
+  pmid: '34764650'
+  paper_title: 'Acupuncture Treatment is Associated with a Decreased Risk of Dementia in Patients with Depression: A Propensity Score-Matched Cohort Study'
+  authors:
+  - Kuan-Yu Chen
+  - Ming-Cheng Huang
+  - Cheng-Li Lin
+  - Yu-Chen Lee
+  - Mei-Yao Wu
+  - Hung-Rong Yen
+  first_author: Kuan-Yu Chen
+  year: 2021
+  venue: Neuropsychiatr Dis Treat
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '17'
+  pages: 3255-3266
+  date: 2021.11.04
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29634741
+  - paper-pmid-28245860
+  - paper-pmid-30577824
+  - paper-pmid-33002009
+  - person-cmu-huang-ming-cheng
+  - person-cmu-lee-yu-chen
+  - person-cmu-hung-rong-yen
+  - paper-pmid-39399823
+- id: paper-pmid-30577824
+  type: resource
+  name: 'Acupuncture decreased the risk of coronary heart disease in patients with rheumatoid arthritis in Taiwan: a Nationwide propensity score-matched study'
+  title_zh: 类风湿关节炎研究怎样设定冠心病随访起点
+  summary_zh: 作者先从理赔库识别出 29,741 名新诊断类风湿关节炎患者，再按是否有针灸记录比较冠心病发生情况。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1186/s12906-018-2384-5
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30577824/
+    Europe PMC: https://europepmc.org/article/MED/30577824
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC6303917/
+  doi: 10.1186/s12906-018-2384-5
+  pmid: '30577824'
+  paper_title: 'Acupuncture decreased the risk of coronary heart disease in patients with rheumatoid arthritis in Taiwan: a Nationwide propensity score-matched study'
+  authors:
+  - Mei-Yao Wu
+  - Ming-Cheng Huang
+  - Hou-Hsun Liao
+  - Jen-Huai Chiang
+  - Yu-Chen Lee
+  - Chung-Y Hsu
+  - Mao-Feng Sun
+  - Hung-Rong Yen
+  first_author: Mei-Yao Wu
+  year: 2018
+  venue: BMC Complement Altern Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '18'
+  issue: '1'
+  article_number: '341'
+  date: 2018.12.22
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-26481605
+  - paper-pmid-34764650
+  - paper-pmid-38351113
+  - paper-pmid-39399823
+  - person-cmu-huang-ming-cheng
+  - person-cmu-lee-yu-chen
+  - person-cmu-hung-rong-yen
+  - paper-pmid-28245860
+- id: paper-pmid-28245860
+  type: resource
+  name: 'Acupuncture decreased the risk of coronary heart disease in patients with fibromyalgia in Taiwan: a nationwide matched cohort study'
+  title_zh: 纤维肌痛队列如何追踪冠心病记录
+  summary_zh: 研究从台湾医保资料构建一对一匹配队列，比较有无针灸记录的纤维肌痛患者之后的冠心病诊断。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1186/s13075-017-1239-7
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28245860/
+    Europe PMC: https://europepmc.org/article/MED/28245860
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5331677/
+  doi: 10.1186/s13075-017-1239-7
+  pmid: '28245860'
+  paper_title: 'Acupuncture decreased the risk of coronary heart disease in patients with fibromyalgia in Taiwan: a nationwide matched cohort study'
+  authors:
+  - Mei-Yao Wu
+  - Ming-Cheng Huang
+  - Jen-Huai Chiang
+  - Mao-Feng Sun
+  - Yu-Chen Lee
+  - Hung-Rong Yen
+  first_author: Mei-Yao Wu
+  year: 2017
+  venue: Arthritis Res Ther
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '19'
+  issue: '1'
+  article_number: '37'
+  date: 2017.02.28
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29634741
+  - paper-pmid-34764650
+  - person-cmu-huang-ming-cheng
+  - person-cmu-lee-yu-chen
+  - person-cmu-hung-rong-yen
+  - paper-pmid-33002009
+  - paper-pmid-30577824
+- id: paper-pmid-26481605
+  type: resource
+  name: 'Characteristics of traditional Chinese medicine use in patients with rheumatoid arthritis in Taiwan: A nationwide population-based study'
+  title_zh: 哪些类风湿关节炎患者更常使用中医服务
+  summary_zh: 研究按有无中医就诊记录比较人群特征。使用者平均年龄较低、女性占比较高，也更常住在城市地区。
+  tags:
+  - clinical
+  - literature
+  links:
+    DOI: https://doi.org/10.1016/j.jep.2015.10.024
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26481605/
+    Europe PMC: https://europepmc.org/article/MED/26481605
+  doi: 10.1016/j.jep.2015.10.024
+  pmid: '26481605'
+  paper_title: 'Characteristics of traditional Chinese medicine use in patients with rheumatoid arthritis in Taiwan: A nationwide population-based study'
+  authors:
+  - Ming-Cheng Huang
+  - Fu-Tzu Pai
+  - Che-Chen Lin
+  - Ching-Mao Chang
+  - Hen-Hong Chang
+  - Yu-Chen Lee
+  - Mao-Feng Sun
+  - Hung-Rong Yen
+  first_author: Ming-Cheng Huang
+  year: 2015
+  venue: J Ethnopharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '176'
+  pages: 9-16
+  date: 2015.10.23
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-29634741
+  - paper-pmid-30577824
+  - paper-pmid-38351113
+  - paper-pmid-39399823
+  - person-cmu-huang-ming-cheng
+  - person-cmu-lee-yu-chen
+  - person-cmu-hung-rong-yen
+- id: pat-twm622486u
+  type: patent
+  name: 动态三维人体经络系统的台湾新型专利
+  original_title: 動態三維人體經絡系統
+  venue: TWM622486U
+  year: 2022
+  date: 2022.01.21
+  orgs:
+  - 中国医药大学（台湾）
+  inventors:
+  - 林昭庚
+  - 高尚德
+  - 李育臣
+  - 黃明正
+  application_number: TW110209996U
+  priority_date: '2021-08-24'
+  filing_date: '2021-08-24'
+  publication_date: '2022-01-21'
+  patent_family_id: '80785890'
+  summary_zh: 研发团队把经络循行、穴位信息和解剖图像放在同一套互动装置里，方便在课堂上对照观察。
+  tags:
+  - patent
+  - east-asian-tm
+  - education
+  links:
+    专利: https://patents.google.com/patent/TWM622486U/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - person-cmu-lin-jaung-geng
+  - person-cmu-kao-shung-te
+  - person-cmu-lee-yu-chen
+  - person-cmu-huang-ming-cheng
+  - pat-jp7588425b2
+  - expert-cmu-3d-meridian-system
+- id: pat-cn112581817b
+  type: patent
+  name: 师承教学如何让学生回看诊察信息和脉象
+  original_title: 一种中医师承医教辅助系统及使用方法
+  venue: CN112581817B
+  year: 2021
+  date: 2021.05.18
+  orgs:
+  - 江苏省捷达软件工程有限公司
+  inventors:
+  - 金桂兰
+  - 汪悦
+  - 徐桂华
+  - 张爱萍
+  application_number: CN202110206825.9A
+  priority_date: '2021-02-25'
+  filing_date: '2021-02-25'
+  publication_date: '2021-05-18'
+  patent_family_id: '75113959'
+  summary_zh: 系统把教师端采集的资料传到学生端，并配有脉象还原设备，便于学生在教学中对照观察。
+  tags:
+  - patent
+  - east-asian-tm
+  - education
+  links:
+    专利: https://patents.google.com/patent/CN112581817B/zh
+    CN112581817A: https://patents.google.com/patent/CN112581817A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  family_members:
+  - publication: CN112581817A
+    date: '2021-03-30'
+    application_number: CN202110206825.9A
+    source: https://patents.google.com/patent/CN112581817A/zh
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-shutcm-longhua-training
+  - expert-ahtcm-osce-2023
+- id: pat-cn208156892u
+  type: patent
+  name: 中医技能训练如何记录动作和用力
+  original_title: 智能精准中医技能培训考核系统
+  venue: CN208156892U
+  year: 2018
+  date: 2018.11.27
+  orgs:
+  - 北京天蔚中医药发展促进中心
+  inventors:
+  - 不公告发明人
+  application_number: CN201721153408.8U
+  priority_date: '2017-09-11'
+  filing_date: '2017-09-11'
+  publication_date: '2018-11-27'
+  patent_family_id: '64412213'
+  summary_zh: 模拟人体、动作捕捉和传感设备记录练习中的动作与受力变化，用于针灸、推拿等技能训练和考核。
+  tags:
+  - patent
+  - east-asian-tm
+  - education
+  links:
+    专利: https://patents.google.com/patent/CN208156892U/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - ds-tcm-aqa61
+  - paper-pmid-17432116
+  - paper-pmid-16445247
+  - ds-acupuncture-motion-cfa
+- id: person-cmu-kao-shung-te
+  name: 高尚德
+  type: person
+  section: 高校
+  orgs:
+  - 中国医药大学（台湾）
+  venue: 中国医药大学（台湾）
+  year: 2026
+  year_basis: 校方履历核对年
+  links:
+    机构主页: https://webap.cmu.edu.tw/TchEportfolio/index_1/stkao
+    项目介绍: https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1
+    发明人记录: https://patents.google.com/patent/TWM622486U/zh
+  summary_zh: 高尚德在台中中国医药大学任教，研究涉及气喘、免疫和肝病。公开履历还列出中医学和中医研究所的学习经历。
+  tags:
+  - researcher
+  - education
+  - acupuncture
+  license_note: Public university profile. Verify current appointments, supervision and admissions separately.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-35063355
+  - paper-pmid-33612432
+  - pat-twm622486u
+  - pat-jp7588425b2
+  - expert-cmu-3d-meridian-system
+- id: person-cmu-lee-yu-chen
+  name: 李育臣
+  type: person
+  section: 高校
+  orgs:
+  - 中国医药大学（台湾）
+  venue: 中国医药大学（台湾）
+  year: 2026
+  year_basis: 校方履历核对年
+  links:
+    机构主页: https://webap.cmu.edu.tw/TchEportfolio/index_1/yclee
+    项目介绍: https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1
+    发明人记录: https://patents.google.com/patent/TWM622486U/zh
+    ORCID: https://orcid.org/0000-0002-9510-3146
+  summary_zh: 李育臣在台中中国医药大学针灸研究所任教，研究方向包括针灸临床试验。校方列有中医学和中国医学研究所的教育经历。
+  tags:
+  - researcher
+  - education
+  - acupuncture
+  license_note: Public university profile. Verify current appointments, supervision and admissions separately.
+  orcid: 0000-0002-9510-3146
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-29634741
+  - paper-pmid-39399823
+  - paper-pmid-38351113
+  - paper-pmid-33002009
+  - paper-pmid-34764650
+  - paper-pmid-30577824
+  - paper-pmid-28245860
+  - paper-pmid-26481605
+  - paper-pmid-40151443
+  - paper-pmid-36045656
+  - pat-twm622486u
+  - pat-jp7588425b2
+  - expert-cmu-3d-meridian-system
+- id: person-cmu-huang-ming-cheng
+  name: 黄明正
+  type: person
+  section: 高校
+  orgs:
+  - 中国医药大学（台湾）
+  venue: 中国医药大学（台湾）
+  year: 2026
+  year_basis: 校方履历核对年
+  links:
+    机构主页: https://webap.cmu.edu.tw/TchEportfolio/index_1/mingchenghuang
+    项目介绍: https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1
+    发明人记录: https://patents.google.com/patent/TWM622486U/zh
+    ORCID: https://orcid.org/0000-0003-0830-7093
+  summary_zh: 黃明正任职于中国医药大学针灸研究所。校方列有学士后中医学和中医学博士教育经历，研究涉及针灸和整合医学。
+  tags:
+  - researcher
+  - education
+  - acupuncture
+  license_note: Public university profile. Verify current appointments, supervision and admissions separately.
+  orcid: 0000-0003-0830-7093
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-29634741
+  - paper-pmid-39460372
+  - paper-pmid-39399823
+  - paper-pmid-38351113
+  - paper-pmid-33002009
+  - paper-pmid-34764650
+  - paper-pmid-30577824
+  - paper-pmid-28245860
+  - paper-pmid-26481605
+  - pat-twm622486u
+  - pat-jp7588425b2
+  - expert-cmu-3d-meridian-system
+- id: expert-who-acupuncture-training-2020
+  type: expert
+  name: 世界卫生组织针灸培训基准
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2020
+  year_basis: WHO IRIS 出版年
+  original_title: WHO benchmarks for the training of acupuncture
+  isbn: '9789240017962'
+  pages: ix, 15 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/341723
+    出版页: https://www.who.int/publications/i/item/9789240017962
+  license_note: CC BY-NC-SA 3.0 IGO
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 设计课程时，先按学习者已有的专业背景区分培训路径，再把知识和技能目标对应到教学内容。
+  tags:
+  - education
+  - standard
+  print_isbn: '9789240017979'
+  publication_page_date: '2021-06-11'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-acupuncture-practice-2020
+  - course-cdutcm-acupuncture
+  - paper-pmid-42116770
+  - paper-pmid-41074512
+  - paper-pmid-18234119
+  - paper-pmid-22989942
+- id: expert-who-acupuncture-practice-2020
+  type: expert
+  name: 世界卫生组织针灸实践基准
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2020
+  year_basis: WHO IRIS 出版年
+  original_title: WHO benchmarks for the practice of acupuncture
+  isbn: '9789240016880'
+  pages: xi, 17 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/340838
+    出版页: https://www.who.int/publications/i/item/978-92-4-001688-0
+  license_note: CC BY-NC-SA 3.0 IGO
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 这份技术文件从服务提供与管理角度讨论实践条件。评估教学场景时，可把工作环境和人员职责与个人技能分开。
+  tags:
+  - education
+  - standard
+  print_isbn: '9789240016897'
+  publication_page_date: '2021-05-16'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-39460372
+  - expert-who-acupuncture-training-2020
+- id: expert-who-tuina-practice-2020
+  type: expert
+  name: 世界卫生组织推拿实践基准
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2020
+  year_basis: WHO IRIS 出版年
+  original_title: WHO benchmarks for the practice of tuina
+  isbn: '9789240016903'
+  pages: x, 18 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/340839
+    出版页: https://www.who.int/publications/i/item/9789240016903
+  license_note: CC BY-NC-SA 3.0 IGO
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 从服务场所、人员和实践管理理解推拿服务的要求，适合与培训文件对读，梳理哪些内容可在模拟环境中观察。
+  tags:
+  - education
+  - standard
+  print_isbn: '9789240016910'
+  publication_page_date: '2021-05-16'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-tuina-training-2020
+  - ds-tcm-aqa61
+- id: expert-who-tuina-training-2020
+  type: expert
+  name: 世界卫生组织推拿培训基准（2020 年馆藏版）
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2020
+  year_basis: WHO IRIS 出版年
+  original_title: WHO benchmarks for the training of tuina
+  isbn: '9789240017986'
+  pages: ix, 14 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/341724
+    出版页: https://www.who.int/publications/i/item/9789240017986
+  license_note: CC BY-NC-SA 3.0 IGO
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 比较推拿课程时，可按学习者背景、学习内容和能力要求对照。新版有独立书号，可据此追踪与 2010 年文件的差异。
+  tags:
+  - education
+  - standard
+  print_isbn: '9789240017993'
+  publication_page_date: '2021-06-11'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-tuina-training-2010
+  - expert-who-tuina-practice-2020
+  - course-cdutcm-tuina
+  - course-njutcm-tuina-manipulation-mooc
+- id: expert-who-cupping-training-2026
+  type: expert
+  name: 世界卫生组织拔罐培训情况综述
+  section: 传承与人才
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2026
+  year_basis: WHO IRIS 出版年
+  original_title: 'Cupping therapy: descriptive synthesis of training'
+  isbn: '9789240125964'
+  pages: vii, 30 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/387901
+    出版页: https://www.who.int/publications/i/item/9789240125964
+  license_note: CC BY-NC-SA 3.0 IGO
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 报告汇总不同地区如何描述和组织拔罐培训，适合查找培训背景、课程安排和监管情境的差异。
+  tags:
+  - education
+  - literature
+  print_isbn: '9789240125971'
+  publication_page_date: '2026-10-21'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-iso-ts-16843-5-2019
+- id: expert-who-tuina-training-2010
+  type: expert
+  name: 世界卫生组织推拿培训基准（2010 年版）
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2010
+  year_basis: WHO IRIS 出版年
+  original_title: 'Benchmarks for training in traditional / complementary and alternative medicine: benchmarks for training in tuina'
+  isbn: '9789241599689'
+  pages: xii, 23 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/44358
+    出版页: https://www.who.int/publications/i/item/9789241599689
+  license_note: Check rights with WHO before reuse.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 早期推拿培训文件可作为历史参照。比较课程时，记录所用版本，再核对后续文件对培训对象和内容的划分。
+  tags:
+  - education
+  - standard
+  publication_page_date: '2010-06-05'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-tcm-training-2010
+  - expert-who-tuina-training-2020
+- id: expert-who-tcm-training-2010
+  type: expert
+  name: 世界卫生组织中医培训基准（2010 年版）
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2010
+  year_basis: WHO IRIS 出版年
+  original_title: 'Benchmarks for training in traditional / complementary and alternative medicine: benchmarks for training in traditional Chinese medicine'
+  isbn: '9789241599634'
+  pages: xii, 30 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/44353
+    出版页: https://qualityhealthservices.who.int/quality-toolkit/qt-catalog-item/benchmarks-for-training-in-traditional-complementary-and-alternative-medicine-benchmarks-for-training-in-traditional-chinese-medicine
+  license_note: Check rights with WHO before reuse.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 这份文件分别讨论中医从业者、中药调配人员和流通人员的培训。设计知识问答时，可先按岗位筛选题目。
+  tags:
+  - education
+  - standard
+  publication_page_date: '2010'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-41242889
+  - expert-who-tuina-training-2010
+  - paper-pmid-39844187
+- id: expert-who-acupuncture-names-1993
+  type: expert
+  name: 世界卫生组织 361 个经典穴名多语对照
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 1993
+  year_basis: WHO IRIS 出版年
+  original_title: 'Standard acupuncture nomenclature : a brief explanation of 361 classical acupuncture point names and their multilingual comparative list'
+  isbn: '9290611057'
+  pages: 266 p.
+  links:
+    馆藏: https://iris.who.int/handle/10665/207716
+    出版页: https://www.who.int/publications/i/item/9290611057
+  license_note: Check rights with WHO before reuse.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  summary_zh: 这份西太区出版物解释 361 个经典穴名并列出多语对照，适合核对不同语言下的名称和同一穴位的标识。
+  tags:
+  - education
+  - standard
+  publication_page_date: '2014-02-20'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - ds-who-acupoint
+  - ds-meridian-bridge-acupoints
+  - expert-iso-ts-16843-4-2017
+  - course-cdutcm-meridians-acupoints
+  - ds-who-pulse-alignment
+  - who-tcm-terms-2022
+- id: expert-tcm-cme-2023-supplement
+  name: 中医继续教育偏好调查的补充材料
+  type: expert
+  section: 传承与人才
+  orgs:
+  - Springer Nature
+  venue: Springer Nature Figshare
+  year: 2023
+  doi: 10.6084/m9.figshare.24499378.v1
+  original_title: 'Additional file 1 of Continuing medical education in China: evidence from primary health workers’ preferences for continuing traditional Chinese medicine education'
+  links:
+    DOI: https://doi.org/10.6084/m9.figshare.24499378.v1
+    材料集合: https://doi.org/10.6084/m9.figshare.c.6914242.v1
+    期刊论文: https://doi.org/10.1186/s12913-023-10153-y
+  summary_zh: 论文配套的存档列出一份 PDF，大小为 125,973 字节。按论文、材料集合和具体文件三个层次可以分别核对出处。
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  tags:
+  - education
+  - supplement
+  license_note: The record labels this item CC BY + CC0. Check the licence for each component.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-37924090
+- id: expert-cmu-3d-meridian-system
+  name: 三维经络教学装置由谁开发，课堂能看什么
+  type: expert
+  section: 传承与人才
+  orgs:
+  - 中国医药大学附设医院（台湾）
+  venue: 中国医药大学附设医院
+  year: 2026
+  year_basis: 公开介绍复核年，非研发年份
+  links:
+    项目介绍: https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1
+    台湾新型: https://patents.google.com/patent/TWM622486U/zh
+    台湾发明: https://patents.google.com/patent/TWI799964B/ja
+  summary_zh: 中国医药大学附设医院介绍了一套互动教学装置。课堂上可以切换三维解剖图与经络循行画面，并用中英文语音配合讲解。
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  tags:
+  - education
+  - acupuncture
+  license_note: Public description. The software, images and textbook require separate permission.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - person-cmu-lin-jaung-geng
+  - person-cmu-kao-shung-te
+  - person-cmu-lee-yu-chen
+  - person-cmu-huang-ming-cheng
+  - pat-twm622486u
+  - pat-jp7588425b2
+  - pat-twi910531b
+  - patent-kr102110442b1
+  - paper-pmid-42905943
+  - paper-pmid-32869599
+  - paper-pmid-39331086
+  - paper-pmid-36045656
+  - paper-pmid-40151443

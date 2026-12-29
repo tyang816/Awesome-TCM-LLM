@@ -212,6 +212,27 @@ def validate_kyoto_records(items: list[dict], errors: list[str]) -> None:
             errors.append(f"{key}: check deposited file names and count")
 
 
+def valid_isbn(value: str) -> bool:
+    """Validate the recorded digits without inventing a corrected identifier."""
+    if not isinstance(value, str):
+        return False
+    digits = re.sub(r"[ -]", "", value).upper()
+    if re.fullmatch(r"[0-9]{9}[0-9X]", digits):
+        return sum((10 - i) * (10 if c == "X" else int(c))
+                   for i, c in enumerate(digits)) % 11 == 0
+    if re.fullmatch(r"97[89][0-9]{10}", digits):
+        return sum(int(c) * (1 if i % 2 == 0 else 3)
+                   for i, c in enumerate(digits)) % 10 == 0
+    return False
+
+
+def validate_book_identifiers(items: list[dict], errors: list[str]) -> None:
+    for item in items:
+        for key in ("isbn", "print_isbn", "paperback_isbn", "hardbound_isbn"):
+            if key in item and not valid_isbn(item[key]):
+                errors.append(f"{item.get('id')}: check {key} against the publisher or library")
+
+
 def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
     """A publication can appear under only one record, including cross-border variants."""
     owners = {}
@@ -455,6 +476,7 @@ def main() -> int:
 
     patents = [x for x in items if x.get("type") == "patent" and x.get("status") == "published"]
     validate_patent_links(patents, errors)
+    validate_book_identifiers(items, errors)
     for field in ("venue", "patent_family_id"):
         numbers = Counter(x.get(field) for x in patents if x.get(field))
         for value, count in numbers.items():

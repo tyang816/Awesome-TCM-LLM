@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 675 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
+共 678 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -1265,17 +1265,20 @@
 
 <a name="catalog-topic-34"></a>
 
-## 台湾（11）
+## 台湾（14）
 
-### 中国医药大学（7）
+### 中国医药大学（10）
 
 - **罗纶谦** 中国医药大学中医诊断学科教授、台湾中医诊断学会理事长。做中医诊断。 [中国医药大学中医学系] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/lclo)]
 - **张恒鸿** 中国医药大学中医诊断学科教授。做中医诊断辅助仪器。 [中国医药大学中医学系] [[主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/tcmchh55)]
 - **黄升腾** 中国医药大学中医学系教授兼系主任、附设医院中医部主任。研发人工智能中医临床教学。 [中国医药大学中医学系] [[校方报道](https://www.cmu.edu.tw/news_detail.php?id=5387)] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/sthuang)] [[新闻](https://chmed.cmu.edu.tw/news/293/)] [[研究记录 2023](https://www.cmu.edu.tw/news_detail.php?id=5387)] [[智能处方系统](https://www.cmu.edu.tw/news_detail.php?id=4687)]
-- **林昭庚** 校方履历列有针刺穴位深度研究、针灸教学著作及针灸研究中心经历。虚拟现实针灸系统的发明人名单中也有林昭庚。 [中国医药大学] [[校方档案](https://webap.cmu.edu.tw/TchEportfolio/index_1/jglin)] [[发明人记录](https://patents.google.com/patent/TWI910531B/zh)]
+- **林昭庚** 校方履历列有针刺穴位深度研究、针灸教学著作及针灸研究中心经历。虚拟现实针灸系统的发明人名单中也有林昭庚。 [中国医药大学] [[校方档案](https://webap.cmu.edu.tw/TchEportfolio/index_1/jglin)] [[发明人记录](https://patents.google.com/patent/TWI910531B/zh)] [[三维经络项目](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[新型专利](https://patents.google.com/patent/TWM622486U/zh)]
 - **孙茂峰** 校方档案以孫茂峰和 Mao-Feng Sun 列名，记录中医学训练和高校教学经历。参与虚拟现实针灸系统发明。 [中国医药大学] [[校方档案](https://webap.cmu.edu.tw/TchEportfolio/index_1/maofeng)] [[发明人记录](https://patents.google.com/patent/TWI910531B/zh)]
 - [*中国医药大学（台湾）*] **侯甫苇** 侯甫葦在台中中国医药大学任教。校方记录了他在附设医院中医伤科的临床工作，也列出物理治疗与中医两方面的教育经历。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/gsuresearch)] [[考核报道](https://www.cmu.edu.tw/news_detail.php?id=5165)] [[ORCID](https://orcid.org/0000-0002-4496-5870)]
 - [*中国医药大学（台湾）*] **颜宏融** 顏宏融的校方履历列出中医儿科和中西医结合工作。研究可从免疫学、转化医学以及使用台湾医保资料的服务利用分析三个方向查找。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/hungrongyen)] [[考核报道](https://www.cmu.edu.tw/news_detail.php?id=5165)] [[ORCID](https://orcid.org/0000-0002-0131-1658)] [[学院](https://cchimed.cmu.edu.tw/teacher-dept/5)]
+- [*中国医药大学（台湾）*] **高尚德** 高尚德在台中中国医药大学任教，研究涉及气喘、免疫和肝病。公开履历还列出中医学和中医研究所的学习经历。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/stkao)] [[项目介绍](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[发明人记录](https://patents.google.com/patent/TWM622486U/zh)]
+- [*中国医药大学（台湾）*] **李育臣** 李育臣在台中中国医药大学针灸研究所任教，研究方向包括针灸临床试验。校方列有中医学和中国医学研究所的教育经历。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/yclee)] [[项目介绍](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[发明人记录](https://patents.google.com/patent/TWM622486U/zh)] [[ORCID](https://orcid.org/0000-0002-9510-3146)]
+- [*中国医药大学（台湾）*] **黄明正** 黃明正任职于中国医药大学针灸研究所。校方列有学士后中医学和中医学博士教育经历，研究涉及针灸和整合医学。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/mingchenghuang)] [[项目介绍](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[发明人记录](https://patents.google.com/patent/TWM622486U/zh)] [[ORCID](https://orcid.org/0000-0003-0830-7093)]
 
 ### 长庚大学（3）
 

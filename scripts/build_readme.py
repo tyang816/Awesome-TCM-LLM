@@ -1606,6 +1606,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[{t('灵兰代码', 'LingLan code')}]({index['tool-linglanmedbench']['links']['固定版本']}) | "
                      f"[{t('六站考核', 'Six-station OSCE')}]({index['expert-ahtcm-osce-2023']['links']['校方报道']}) · "
                      f"[{t('选题与评分指南', 'Choosing tasks and scores')}]({guide}) |")
+    if {"expert-who-acupuncture-names-1993", "expert-who-acupuncture-training-2020", "pat-twm622486u"} <= index.keys():
+        guide = "data/research/2026-12-29-acupuncture-training.md" + ("" if zh else "#english")
+        lines.append(f"| {t('建立针灸教学检索库', 'Build an acupuncture teaching index')} | "
+                     f"[{t('多语穴名', 'Point names')}]({index['expert-who-acupuncture-names-1993']['links']['馆藏']}) · "
+                     f"[{t('培训基准', 'Training')}]({index['expert-who-acupuncture-training-2020']['links']['馆藏']}) | "
+                     f"[{t('三维装置', '3D system')}]({index['pat-twm622486u']['links']['专利']}) · "
+                     f"[{t('选版本、查证据', 'Editions and model files')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "

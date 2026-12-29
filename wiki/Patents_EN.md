@@ -4,11 +4,11 @@
 
 [中文](Patents.md)
 
-528 records by year of publication or grant. Verified family IDs　526 · Awaiting verification　2
+531 records by year of publication or grant. Verified family IDs　529 · Awaiting verification　2
 
-Main records　CN 380 · KR 75 · JP 35 · US 17 · WO 12 · TW 7 · AU 1 · PL 1
+Main records　CN 382 · KR 75 · JP 35 · US 17 · WO 12 · TW 8 · AU 1 · PL 1
 
-854 publication numbers including related documents　CN 551 · KR 127 · JP 66 · US 48 · WO 32 · TW 15 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
+863 publication numbers including related documents　CN 555 · KR 127 · JP 66 · US 49 · WO 33 · TW 18 · EP 6 · AU 2 · DE 2 · NL 2 · PL 2 · CA 1
 
 Search by publication, application or family number. Each family counts once. WO indicates an international publication. English headings describe the work. Check the original documents for titles, claims and legal status.
 
@@ -219,7 +219,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN119049664A*] **Tracking vitality in a TCM health management system** Converts wearable signals into TCM terms and passes them to a TCM large model (published; deemed withdrawn on 6 February 2026). Family 93574226 [[CN119049664A](https://patents.google.com/patent/CN119049664A/zh)] · Application CN202411276402.4A
 - [*CN119049665A*] **Six-channel pattern dialogue using a body area network** A six-meridian TCM dialogue system over a body-area network and a large model (published; deemed withdrawn on 6 February 2026). Family 93573720 [[CN119049665A](https://patents.google.com/patent/CN119049665A/zh)] · Application CN202411350368.0A
 - [*KR102734993B1*] **An infrared image measure for abdominal cold sensation** The device selects an infrared image region and compares its mean edge magnitude with a threshold. [Korea Institute of Oriental Medicine] Family 74126914 [[KR102734993B1](https://patents.google.com/patent/KR102734993B1/en)] [[KR20210001271A](https://patents.google.com/patent/KR20210001271A/ko)] · Application KR1020190077122A
-- [*JP7588425B2*] **Interactive three-dimensional meridian display** The design combines three-dimensional anatomy, point information and videos of meridian pathways in an interactive display. [China Medical University, Taiwan] Family 85287945 [[JP7588425B2](https://patents.google.com/patent/JP7588425B2/ja)] [[JP2023031308A](https://patents.google.com/patent/JP2023031308A/ja)] · Application JP2022132789A
+- [*JP7588425B2*] **Interactive three-dimensional meridian display** The display combines anatomy and meridian paths. Seven publications from Japan, Taiwan, the US, mainland China and the international filing are grouped as one invention family. [China Medical University, Taiwan] Family 85287945 [[JP7588425B2](https://patents.google.com/patent/JP7588425B2/ja)] [[JP2023031308A](https://patents.google.com/patent/JP2023031308A/ja)] [[TWI799964B](https://patents.google.com/patent/TWI799964B/ja)] [[TW202308581A](https://patents.google.com/patent/TW202308581A/zh)] [[US20230065958A1](https://patents.google.com/patent/US20230065958A1/en)] [[CN115937401A](https://patents.google.com/patent/CN115937401A/en)] [[WO2023028065A1](https://patents.google.com/patent/WO2023028065A1/ja)] · Application JP2022132789A / TW110131309A / US17/893,322 / CN202211000887.5A / PCT/US2022/041236
 - [*KR20240164277A*] **A diagnostic support device based on Korean medicine** The application describes a model trained on Korean medicine information to analyse user inputs. This entry covers an application publication. [채호진, 이상덕] Family 93670477 [[KR20240164277A](https://patents.google.com/patent/KR20240164277A/ko)] · Application KR1020230061981A
 - [*US20240374154A1*] **Radial pulse measurement during pressurisation** The device tracks radial pulse amplitude as sensor pressure changes, addressing acquisition at different palpation depths. Family 89888145 [[US20240374154A1](https://patents.google.com/patent/US20240374154A1/en)] [[CN117562513A](https://patents.google.com/patent/CN117562513A/zh)] [[TWI833648B](https://patents.google.com/patent/TWI833648B/zh)] · Application US18/453,278 / CN202311684671.XA / TW112117709A
 - [*CN118942638A*] **Multimodal tongue analysis with images and diagnostic text** Separate image and text feature extraction precedes pairing and fusion. The document helps identify where the text enters training compared with image-only methods. [Peking University First Hospital] Family 93347904 [[CN118942638A](https://patents.google.com/patent/CN118942638A/en)] · Application CN202411084715.XA
@@ -323,7 +323,7 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 33</summary>
+<summary>2022 · 34</summary>
 
 - [*CN115510242A*] **Joint entity and relation extraction from case notes** Character and word representations, dictionary entries and graph convolutions contribute to joint prediction of terms and relations. [Henan University of Science and Technology] Family 84508552 [[CN115510242A](https://patents.google.com/patent/CN115510242A/zh)] · Application CN202211217451.1A
 - [*CN109918644B*] **Transferring entity recognition to TCM consultations** Training combines labels from another field with unlabelled consultation text. Labelled TCM examples are used for fine-tuning. [South China University of Technology] Family 66960757 [[CN109918644B](https://patents.google.com/patent/CN109918644B/zh)] [[CN109918644A](https://patents.google.com/patent/CN109918644A/zh)] · Application CN201910076463.9A
@@ -358,13 +358,14 @@ Search by publication, application or family number. Each family counts once. WO
 - [*CN113080853B*] **Recognising manual acupuncture movements from tactile signals** A sensor records contact signals at the fingers and the system classifies movements from extracted features. [Beijing University of Chemical Technology] Family 76670677 [[CN113080853B](https://patents.google.com/patent/CN113080853B/en)] [[CN113080853A](https://patents.google.com/patent/CN113080853A/zh)] · Application CN202110336396.7A
 - [*CN114067625A*] **Pressure and camera data in back-point localisation training** A back simulator uses pressure sensors and a camera to record site selection and movement. [Beijing Tianwei Traditional Chinese Medicine Development Promotion Center] Family 80231395 [[CN114067625A](https://patents.google.com/patent/CN114067625A/zh)] · Application CN202010764227.9A
 - [*CN113989525A*] **Patch-based hyperspectral classification of medicinal materials** The method selects informative bands and derives convolution kernels from local image patches to classify medicinal materials. [Hunan University] Family 79734180 [[CN113989525A](https://patents.google.com/patent/CN113989525A/zh)] [[CN113989525B](https://patents.google.com/patent/CN113989525B/zh)] · Application CN202111593705.5A
+- [*TWM622486U*] **Taiwan utility model for a dynamic 3D meridian display** The team combined meridian paths, point information and anatomical views in an interactive teaching device. [China Medical University, Taiwan] Family 80785890 [[TWM622486U](https://patents.google.com/patent/TWM622486U/zh)] · Application TW110209996U
 
 </details>
 
 <a name="catalog-year-2021"></a>
 
 <details>
-<summary>2021 · 31</summary>
+<summary>2021 · 32</summary>
 
 - [*CN113837986A*] **Combining handcrafted and learned tongue features** The method extracts conventional features and learned neural features from the same image and combines them for recognition. [Jingdong Technology Holding Co Ltd] Family 78962520 [[CN113837986A](https://patents.google.com/patent/CN113837986A/zh)] [[CN113837986B](https://patents.google.com/patent/CN113837986B/zh)] · Application CN202011473756.XA
 - [*CN110929511B*] **Semantic matching between observations and herbal records** The method extracts symptoms, signs and syndrome mentions to retrieve related herbal records by meaning. [Tsinghua University] Family 69855821 [[CN110929511B](https://patents.google.com/patent/CN110929511B/zh)] [[CN110929511A](https://patents.google.com/patent/CN110929511A/zh)] · Application CN201811027747.0A
@@ -387,6 +388,7 @@ Search by publication, application or family number. Each family counts once. WO
 - [*JP2021096687A*] **A Japanese device and program for selecting crude drugs** The Japanese filing describes a selection device and its program. The application and grant can be matched by their application number. [SHINMEIWA KK] Family 76431441 [[JP2021096687A](https://patents.google.com/patent/JP2021096687A/en)] [[JP7418795B2](https://patents.google.com/patent/JP7418795B2/ja)] · Application JP2019228177A
 - [*CN112992344A*] **Separating syndrome analysis from formula rules** The design separates case collection, syndrome analysis, a formula library and modification rules. [Hangzhou Congbao Technology Co ltd] Family 76332996 [[CN112992344A](https://patents.google.com/patent/CN112992344A/zh)] · Application CN202110306251.2A
 - [*CN112820375A*] **Herb selection with two graph networks** Two graph networks aggregate symptom and pattern information. A classifier returns a set of herbs that can be evaluated without assuming an order. [Minjiang University] Family 75861504 [[CN112820375A](https://patents.google.com/patent/CN112820375A/zh)] [[CN112820375B](https://patents.google.com/patent/CN112820375B/zh)] · Application CN202110156972.XA
+- [*CN112581817B*] **Replaying pulse information in apprenticeship teaching** The system sends observations from the teacher to a student terminal equipped with a device that reproduces pulse signals. [Jiangsu Jeda Software Engineering Co Ltd] Family 75113959 [[CN112581817B](https://patents.google.com/patent/CN112581817B/zh)] [[CN112581817A](https://patents.google.com/patent/CN112581817A/zh)] · Application CN202110206825.9A
 - [*CN112735583A*] **A voice interface for health knowledge retrieval** A device receives spoken queries, locates relevant information and displays the results. [Shandong Msunhealth Technology Group Co Ltd] Family 75616890 [[CN112735583A](https://patents.google.com/patent/CN112735583A/zh)] · Application CN202011564317.XA
 - [*CN111916169B*] **Structuring TCM health records** BERT and a conditional random field locate terms in a record. A reference vocabulary helps structure the extracted text. [Nanjing Dajing Tcm Information Technology Co ltd] Family 73228033 [[CN111916169B](https://patents.google.com/patent/CN111916169B/zh)] [[CN111916169A](https://patents.google.com/patent/CN111916169A/zh)] · Application CN202010605691.3A
 - [*JP6857333B2*] **Kampo selection support incorporating taste and smell preferences** After selection based on symptoms or constitution, the system uses taste and odour preferences to explain palatability. [Takizawa Kampo, as listed in Japanese] Family 71890808 [[JP6857333B2](https://patents.google.com/patent/JP6857333B2/ja)] [[JP2020119144A](https://patents.google.com/patent/JP2020119144A/ja)] · Application JP2019008570A
@@ -485,10 +487,11 @@ Search by publication, application or family number. Each family counts once. WO
 <a name="catalog-year-2018"></a>
 
 <details>
-<summary>2018 · 15</summary>
+<summary>2018 · 16</summary>
 
 - [*CN109102899A*] **Normalizing symptom phrases before pattern matching** The method separates clinical descriptions into phrases, matches standard symptom terms and estimates their weights from previous cases. [Sichuan Gooddoctor Cloud Clinic Technology Co ltd] Family 64846994 [[CN109102899A](https://patents.google.com/patent/CN109102899A/zh)] · Application CN201810805208.9A
 - [*CN108926327A*] **Desktop imaging for tongue and facial photographs** The desktop design places a camera, light source and curved reflector inside a hood. [Shanghai University of Traditional Chinese Medicine] Family 64447393 [[CN108926327A](https://patents.google.com/patent/CN108926327A/zh)] · Application CN201810759953.4A
+- [*CN208156892U*] **Recording movement and force in Chinese medicine skills training** A simulator with motion tracking and force sensors records movements during acupuncture and tuina practice for later assessment. [Beijing Tian Wei Chinese Medicine Development Promotion Center] Family 64412213 [[CN208156892U](https://patents.google.com/patent/CN208156892U/zh)] · Application CN201721153408.8U
 - [*CN108814565A*] **Sensor fusion in a health monitoring station** A dresser integrates several sensors and models pulse sequences alongside other measurements. [Chongqing University of Posts and Telecommunications] Family 64135412 [[CN108814565A](https://patents.google.com/patent/CN108814565A/zh)] · Application CN201810724230.0A
 - [*WO2018205739A1*] **Building and querying a Chinese medicine knowledge graph** The proposal turns medical records into entities and relations for queries organized around user interests. [BOE Technology Group Co Ltd] Family 59812707 [[WO2018205739A1](https://patents.google.com/patent/WO2018205739A1/en)] [[US10929440B2](https://patents.google.com/patent/US10929440B2/en)] [[CN107169078A](https://patents.google.com/patent/CN107169078A/zh)] · Application PCT/CN2018/078875 / US16/313,837 / CN201710326041.3A
 - [*CN108597587A*] **Making expert case experience searchable** The proposal links the organization of expert case experience to retrieval from clinical records. [Nanjing Da Jing Traditional Chinese Medicine Information Technology Co Ltd] Family 63610063 [[CN108597587A](https://patents.google.com/patent/CN108597587A/zh)] · Application CN201810384529.6A
