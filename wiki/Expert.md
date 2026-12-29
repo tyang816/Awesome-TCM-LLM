@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 179 条，包括 170 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
+共 196 条，包括 187 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
 
 [临床规范](#catalog-topic-1) · [标准](#catalog-topic-2) · [药典与质量规范](#catalog-topic-3) · [医保与药品目录](#catalog-topic-4) · [经典名方与制剂](#catalog-topic-5) · [古籍与医案](#catalog-topic-6) · [传承与人才](#catalog-topic-7) · [科研与项目](#catalog-topic-8) · [民族医药与国际化](#catalog-topic-9) · [药材与产业](#catalog-topic-10)
 
@@ -34,7 +34,7 @@
 
 ## 标准
 
-66 条。
+83 条。
 
 - **国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第4部分：痛风》等9项中医药行业标准（ZY/T 1.4—2026 等）** (2026) — 国家中医药管理局政策法规与监督司于2026年12月18日发布通告，正式发布并施行9项中医药行业标准：ZY/T 1.4—2026（内科·痛风）、ZY/T 2.1—2026（外科·肠痈）、ZY/T 4.2—2026（儿科·小儿感冒）、ZY/T 4.3—2026（儿科·小儿水肿）、ZY/T 6.1—2026（耳鼻喉科·暴聋）、ZY/T 7。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-18/39413.html)]
 - **国家中医药管理局关于征求《中医内科病证诊断与疗效评价规范 第5部分：喘病（征求意见稿）》等5项中医药行业标准意见的通知** (2026) — 国家中医药管理局政策法规与监督司2026年12月14日发布公开征求意见通知，涵盖喘病、痫病、不孕症、颈椎病、腰椎间盘突出症5项修订中医药行业标准征求意见稿及编制说明（征求意见截止2027年1月13日）。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-14/39349.html)]
@@ -52,6 +52,12 @@
 - **ISO/TS 16601:2026 中医临床研究的 PICO 信息模型** (2026) — 按研究对象、干预、比较和结局整理中医临床研究。用模型抽取文献证据时，可据此检查漏掉了哪一类字段。 [[ISO](https://www.iso.org/standard/84649.html)]
 - **GB/Z 112-2026 中医药 中西医结合临床术语系统分类框架** (2026) — 国家标准化指导性技术文件。用于参考中西医结合临床术语的类别设置，具体词义和对应关系仍须逐项核对。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FD1825357CDE255B6247162D58D2D4A4)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=48438D1A4CEA5363E06397BE0A0AD12F)]
 - **GB/T 46940-2025 中医药 中医临床术语系统分类框架** (2025) — 关注临床术语系统如何分类。用于跨库对齐时，可先比较类别边界，再逐词核对。2026 年 4 月实施。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=422C459E72161A195B68B2DAF45EC791)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=473EBB99D72A455EE06397BE0A0ABB9A)]
+- **T/CIATCM 133—2025 中医临床诊疗数据知识图谱本体模型** (2025) — 从诊疗事件出发，给知识图谱里的对象和关系划分类型，适合检查一条关系连接了谁、发生在哪一次就诊。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4ODA0)]
+- **T/CIATCM 132—2025 名老中医经验传承信息系统基本功能规范** (2025) — 说明临床资料采集、跟师教学等功能如何在传承系统中组织，可用于核对案例来源和教学记录的区别。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4ODAz)]
+- **T/CIATCM 128—2025 中医特色治疗信息管理系统功能规范** (2025) — 介绍记录中医特色治疗所需的系统框架和功能单元，便于区分软件能提供的功能与数据库实际保留的内容。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk5)]
+- **T/CIATCM 127—2025 中医病案数据知识化技术操作规范** (2025) — 说明如何把病例中的症状、诊断和处方等信息转成可查的知识条目，适合追踪原始表述与编码之间的关系。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk4)] [[登记页](https://www.ttbz.org.cn/standardDetail.html?id=gh5623y3s7w1s5fql31er698txtycqs)]
+- **T/CIATCM 126—2025 中医专家门诊病例数据采集技术规范** (2025) — 把门诊病例采集内容、操作流程、质量控制与隐私保护放在同一份规范里。可对照检查研究资料从哪里来。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk3)]
+- **T/CIATCM 125—2025 国家区域医疗中心（中医）信息平台基本数据集** (2025) — 给信息平台采集和共享基础信息时使用的主数据列出统一说明，便于核对各系统里的基础记录能否对应。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk2)]
 - **中医药标准体系表（2025年版）** (2025) — 国家中医药管理局综合司印发《中医药标准体系表（2025年版）》（国中医药综法监函〔2025〕269号，成文2025年11月26日），用于指导中医药国家标准、行业标准制修订，按基础、技术、管理、工作四类标准子体系定位紧缺度与优先级。 [[四川省中医药管理局](https://sctcm.sc.gov.cn/sctcm/gjxwj/2025/12/2/af789446ecb24138a5147ce233c0799e.shtml)] [[中国中医药科技发展中心](https://cstdccm.cn/?m=home&c=View&a=index&aid=267)]
 - **《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准** (2025) — 国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准（通告成文2025年11月11日，官网发布2025年11月26日），包括 ZY/T 1.1—2025 中医内科病证诊断与疗效评价规范 第1部分：哮病、ZY/T 1.2—2025 第2部分：中风、ZY/T 1.3—2025 第3部分：眩晕、ZY/T 3。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-26/37324.html)]
 - **《中医药国家（行业）标准管理办法》** (2025) — 国家中医药管理局印发《中医药国家（行业）标准管理办法》（国中医药法监发〔2025〕8号，成文2025年10月25日，官网发布2025年11月5日），系对《中医药标准管理办法》的修订，适用于中医药国家标准、行业标准的制定、实施和监督，规范立项、起草、审查、批准发布、复审等环节。国家中医药管理局官网政策文件页可打开通知及办法全文。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-05/37194.html)]
@@ -59,7 +65,18 @@
 - **ISO 16843-2:2025 针灸术语分类结构 · 针刺操作** (2025) — 同一个穴位可以对应不同的操作记录。做信息抽取时，可用本部分核对哪些词语描述操作，穴位名称另查第 1 部分。 已撤销的 ISO/TS 16843-2:2015 可供核对旧文献。 [[ISO](https://www.iso.org/standard/88569.html)] [[旧版 ISO/TS 16843-2:2015](https://www.iso.org/standard/69409.html)]
 - **国家中医药管理局关于印发《中医医院信息与数字化建设规范（2024版）》的通知** (2024) — 国家中医药管理局于2024年12月13日印发《中医医院信息与数字化建设规范（2024版）》，明确中医医院电子病历、数据标准、智慧医疗与人工智能辅助应用建设要求。 [[国家中医药管理局](http://www.natcm.gov.cn/guicaisi/zhengcewenjian/2024-12-13/35452.html)]
 - **《中医药标准化行动计划（2024—2026年）》** (2024) — 国家中医药管理局印发《中医药标准化行动计划（2024—2026年）》（国中医药法监函〔2024〕116号，成文2024年6月17日，官网发布2024年7月31日），部署中医药标准化工作的总体要求与重点任务。国家中医药管理局官网政策文件页可打开通知及计划全文。此前目录已收《中医药标准体系表（2025年版）》，未收本行动计划。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2024-07-30/34574.html)]
+- **T/CIATCM 118—2024 中医药古籍影印出版数字化技术规范** (2024) — 说明从古籍原件到可用于影印出版的数字图像要经过哪些环节。适合追溯后续文字识别的图像来源。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTYw)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
+- **T/CIATCM 116—2024 中医药古籍定级标准** (2024) — 规定特定历史范围内纸质中医古籍的定级方法。封面年代、纸张载体与适用范围都要分别核对。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTM1)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
+- **T/CIATCM 115—2024 中医药古籍著录规则** (2024) — 说明古籍书目该记哪些项目、按什么顺序记录、信息从哪里取得。可用于区分同名著作的不同版本。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTM0)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
+- **T/CIATCM 113—2024 中医药多媒体资源分类与代码** (2024) — 给图片、音频和视频资料分门别类，方便图书馆、研究机构和课程网站采用相近的检索名称。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTMw)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
+- **T/CIATCM 111—2024 中医四诊合参病案数据处理和融合规范** (2024) — 从各类检查资料的处理讲到不同特征如何合并。适合与采集规范配读，核对模型到底用了哪些输入。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTI4)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
+- **T/CIATCM 110—2024 中医四诊合参病案数据采集规范** (2024) — 说明望、闻、问、切资料采集的流程、格式与质量要求，适合检查文字、图像和声音等资料的来源。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTI3)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
 - **GB/T 42465-2023 人类生物样本中医信息基本数据集** (2023) — 这项标准说明人类生物样本的中医信息应记录哪些元数据、数据元属性和代码，适合查字段含义和交换规则。ScienceDB 第 3 版对应标准说明，不计为患者样本库。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2000B8A8FBE1738FB42933E5485ECFEF)] [[ScienceDB](https://www.scidb.cn/detail?dataSetId=8f89203acd13463ba9dbcff56ef4ed68)] [[资料登记](https://doi.org/10.57760/sciencedb.nbsdc.00023)]
+- **T/CIATCM 102—2023 中医药信息基本数据集编制规则** (2023) — 把整套数据的说明与每个字段的定义分开，涵盖数据元属性、索引和表示方法，方便跨机构比较字段。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxOTk%28eq%29)]
+- **T/CIATCM 100—2023 中医药文本挖掘数据集构建规范** (2023) — 从确定研究任务开始，说明如何标注、审核和修改数据。可据此检查一篇论文有没有交代初标方式与复核过程。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODg%28eq%29)]
+- **T/CIATCM 099—2023 中医药文本数据关系信息分类与代码** (2023) — 规定两类词之间怎样连线。方名与证候、方名与组成药物分别有自己的关系代码和方向。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODY%28eq%29)]
+- **T/CIATCM 098—2023 中医药文本数据命名实体信息分类与代码** (2023) — 给病历、古籍和文献里的词语分类。例如，明确记载的症状、否定的症状和证候有不同的标注位置。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODQ%28eq%29)]
+- **T/CIATCM 097—2023 中医药科学数据汇交信息基本数据集** (2023) — 整理科研项目交付数据时应保留的说明信息。适合核对一项研究提交了哪些材料，以及将来怎样找到对应版本。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODM%28eq%29)]
 - **GB/T 42467.9-2023 中医临床名词术语 第9部分：耳鼻喉科学** (2023) — 耳鼻喉科学分册。用于整理耳、鼻、咽喉部位与症状时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA2B223E05397BE0A0AE533)]
 - **GB/T 42467.8-2023 中医临床名词术语 第8部分：眼科学** (2023) — 眼科学分册。用于整理眼部体征与病名时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9DB223E05397BE0A0AE533)]
 - **GB/T 42467.7-2023 中医临床名词术语 第7部分：儿科学** (2023) — 儿科学分册。用于整理儿科病证与年龄表述时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA0B223E05397BE0A0AE533)]

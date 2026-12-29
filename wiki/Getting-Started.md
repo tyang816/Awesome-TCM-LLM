@@ -1,40 +1,35 @@
-# Getting Started
+# 从一个研究问题开始
 
-README 首屏「先看这里」是结论；本页把理由写全。
+[English](Getting-Started_EN.md) · [分类总览](Home.md) · [速查权重、代码和版本](QuickFind.md) · [主站检索](https://tcmlm.cn/catalog/)
 
-## 1. 先确认任务
+如果你只知道研究问题，先走下表的第一列。已经有论文题名、DOI、仓库名或专利公开号，可以直接在 GitHub 题录里查出处。需要对照一篇论文用过哪些数据、和其他模型怎么比，打开同一行的 TCMLM 导读。
 
-| 你的任务 | 下一步 |
-| --- | --- |
-| 本地跑一个中医问答 / 辨证模型 | 先看 **MedChatZH**（问诊）或扁仓 / 仲景；[Models](Models.md) 开源权重表里优先 **代码 + 权重 + 数据** 三件套 |
-| 做舌诊、面诊、多模态 | 模型标签含 `multimodal`；数据看 TCM-Ladder、舌象集、ZhongJing-OMNI |
-| 搭问诊 / 处方 Agent | [论文](Papers.md)中的智能体与知识检索研究，核对工具调用方式 |
-| 报数字、做对比实验 | [Benchmarks](Benchmarks.md)，先分清「考试回忆」和「辨证/临床」 |
-| 写相关工作 / 开题 | [综述](Surveys.md)，按发表年份选择 |
-| 查相关专利 | [专利](Patents.md)（只收模型 / KG-QA / RAG 问诊等相关件） |
-| 继续预训练 | 数据集「原始书籍 / 预训练语料」 |
-| 找中医药人工智能导师 | [People](People.md)（完整名单；README「导师」栏仅概述和人数），先按地区，再按高校、医院或公司 |
-| 找公开课或系列讲座 | README「学习资料」，按平台和高校点开 |
+| 研究问题 | 在这里核对来源 | 在 TCMLM 阅读 |
+| --- | --- | --- |
+| MedChatZH 如何学习中医问诊？ | [期刊论文](https://doi.org/10.1016/j.compbiomed.2024.108290) · [代码](https://github.com/tyang816/MedChatZH) · [训练数据](https://huggingface.co/datasets/tyang816/MedChatZH) · [权重](https://huggingface.co/tyang816/MedChatZH) | [两步训练、文件、评测与许可](https://tcmlm.cn/topics/medchatzh/) |
+| 如何从医案中识别术语？ | [12 篇研究](../data/research/2026-12-29-tcm-entity-recognition.md) · [RIS](../data/citations/tcm-entity-recognition.ris) · [BibTeX](../data/citations/tcm-entity-recognition.bib) | [从标注到检索问答](https://tcmlm.cn/topics/entity-recognition/) |
+| 中医模型能否复现？ | [模型与权重](Models.md) · [配套代码](QuickFind.md#catalog-topic-2) | [选模型](https://tcmlm.cn/topics/model-selection/) · [辨认模型文件](https://tcmlm.cn/topics/model-files/) |
+| 怎样构建术语识别或检索系统？ | [术语与关系提取](Papers-extract.md) · [知识图谱](Papers-rag-kg.md) | [从病历找证据](https://tcmlm.cn/topics/clinical-text/) · [古籍与图谱](https://tcmlm.cn/topics/classics/) |
+| 舌照和脉搏波要看什么？ | [多模态论文](Papers-multimodal.md) · [数据集](Datasets.md) | [核对采集条件](https://tcmlm.cn/topics/diagnostic-evidence/) · [对照舌象数据](https://tcmlm.cn/topics/tongue-datasets/) |
+| 两个问答成绩能否直接比较？ | [评测题和基准](Benchmarks.md) · [评测论文](Papers-eval.md) | [对照题库](https://tcmlm.cn/topics/tcm-qa-benchmarks/) · [核对复现条件](https://tcmlm.cn/topics/benchmark-reproduction/) |
+| 中药研究从哪里找依据？ | [组方与推荐](Papers-prescription.md) · [工具与数据库](Papers-tool.md) | [中药数据库](https://tcmlm.cn/topics/herbal-databases/) · [读懂联用风险证据](https://tcmlm.cn/topics/herb-drug-evidence/) |
+| 怎样查专利和研究团队？ | [公开号与同族](Patents.md) · [导师资料](People.md) | [由专利找团队](https://tcmlm.cn/topics/patent-teams/) · [研究关系图](https://tcmlm.cn/topics/research-network/) |
+| 想写综述，怎么做记录？ | [按研究方向查论文](Papers.md) · [综述](Surveys.md) · [检索方法](Discovery.md) | [检索导读](https://tcmlm.cn/topics/literature-search/) · [固定版本的综述配套页](https://tcmlm.cn/review/) |
+| 怎样查政策、标准、教学资源？ | [参考资料](Expert.md) · [课程](Courses.md) | [标准与数据](https://tcmlm.cn/topics/standards/) · [教学评测](https://tcmlm.cn/topics/clinical-training/) |
 
-## 2. 开源权重怎么挑（经验规则）
+## 用 MedChatZH 做一份能复核的阅读记录
 
-1. **能复现再谈效果。** 只有新闻稿、没有权重的条目在开源模型表下方的折叠区，不适合当实验底座。
-2. **看配套数据是否公开。** ChatTCM、ShizhenGPT、神农、白泽、TCMChat 这类「模型+语料」组合，后续微调成本更低。
-3. **参数量先对齐硬件。** 7B–14B 适合单卡试验；32B / Omni 先确认推理栈（vLLM / GGUF）。
-4. **中医专用 ≠ 一定更强。** 通用中文医疗模型（华佗、孙思邈等）常被用作对照，不要漏掉。
-5. **同名可能不同源。** 例如「仲景」存在 ZhongJingGPT 与 AAAI CMtMedQA 两条线，以 catalog 的 `id` 和作者机构为准。
+1. 从 [PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) 核对题名、作者、期刊和 DOI。记录你读的是 2024 年期刊版还是早期预印本。
+2. 在[作者数据目录](https://huggingface.co/datasets/tyang816/MedChatZH/tree/c3ec8b78a39f103e8b608a44d092baea00485769)核对文件。医学对话和混合对话可能重合，先查去重方法，再计算样本总数。
+3. 在[作者权重目录](https://huggingface.co/tyang816/MedChatZH/tree/7f285beb0fdceb2c7358e1a27d43b1277c35d2ab)选择一种文件格式，记录版本、配置和分词器。第三方量化文件需另列。
+4. 查清测试集来源、输入模板和生成参数。记录模型回答在哪些条件下得到，区分原论文报告和自己的复核结果。作者说明限制为非商业研究，其他用途请向作者确认。
+5. [查看完整复现笔记及后续引用](../data/research/2026-12-27-medchatzh.md) · [BibTeX](../data/citations/medchatzh.bib) · [RIS](../data/citations/medchatzh.ris)
 
-## 3. 推荐阅读顺序
+## 哪一份版本应该写进论文？
 
-1. 一篇 2025–2026 的 scoping review（README 综述栏前几条）
-2. 一个开源模型的论文 + 其评测协议（Qibo / BianCang / ShizhenGPT / 仲景 任选）
-3. 一个基准的任务定义（TCM-Ladder 或 LingLanMedBench / MTCMB）
-4. 再回到项目页用标签扫 `agent` / `rag` / `multimodal`
+- 使用单项成果时，优先引原文和原发布版本。项目名称相同也要核对发布者、机构和仓库地址。
+- 使用这一份 GitHub 题录做分析时，记录仓库提交、检索式、筛选条件和日期。纸面记录与独立研究的数量需要分开计算。
+- 使用主站关联资料或图表时，另记[网站版本](https://tcmlm.cn/about/versions/)、是否免登录、筛选范围及访问日期。[下载数据库引文](https://tcmlm.cn/about/cite/)
+- 模型、数据、论文和代码可以分别有许可。[使用与许可](https://tcmlm.cn/about/reuse/) · [贡献资料与纠错](https://tcmlm.cn/about/contribute/) · [覆盖与缺口](Coverage.md)
 
-## 4. 不建议一上来就做的事
-
-- 把「新闻里的医院大模型」当成可复现基线
-- 只用执业考试准确率论证临床能力
-- 在 README 里手改一条（下次生成会被覆盖）
-
-接下来：[Models](Models.md) · [Datasets](Datasets.md) · [Contributing](Contributing.md)
+本站供科研与学习。避免上传病历、账号凭据和未公开文件。

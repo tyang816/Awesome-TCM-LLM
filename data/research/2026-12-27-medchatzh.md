@@ -1,6 +1,6 @@
 # MedChatZH 论文与复现实验
 
-[English](#english) · [主站解读（需登录）](https://tcmlm.cn/items/medchatzh/) · [BibTeX](../citations/medchatzh.bib) · [RIS](../citations/medchatzh.ris)
+[English](#english) · [免登录论文导读](https://tcmlm.cn/topics/medchatzh/) · [模型档案（需登录）](https://tcmlm.cn/items/medchatzh/) · [BibTeX](../citations/medchatzh.bib) · [RIS](../citations/medchatzh.ris)
 
 **[MedChatZH: A tuning LLM for traditional Chinese medicine consultations](https://doi.org/10.1016/j.compbiomed.2024.108290)**
 
@@ -54,6 +54,8 @@ Yang Tan et al. · *Computers in Biology and Medicine* 172 (2024), 108290 · [Pu
 | 中药研究与应用综述 | [中药研发](https://pubmed.ncbi.nlm.nih.gov/41508020/) · [中风研究](https://pubmed.ncbi.nlm.nih.gov/40953761/) · [应用场景](https://pubmed.ncbi.nlm.nih.gov/40582721/) · [研究与教学](https://pubmed.ncbi.nlm.nih.gov/40099393/) · [研发展望](https://pubmed.ncbi.nlm.nih.gov/38974044/) |
 
 ## English
+
+[Read the bilingual guide on TCMLM](https://tcmlm.cn/en/topics/medchatzh/) · [Model record (sign-in)](https://tcmlm.cn/items/medchatzh/)
 
 ### Which version should I cite?
 

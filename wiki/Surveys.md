@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 324 篇，按年份排列。
+共 327 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -168,7 +168,7 @@
 <a name="catalog-year-2025"></a>
 
 <details>
-<summary>2025 · 49</summary>
+<summary>2025 · 51</summary>
 
 - [*Chinese Journal of Natural Medicines*] **Yan等：Artificial intelligence in traditional Chinese medicine: from systems biological mechanism discovery, real-world clinical evidence inference to personalized clinical decision support** Dengying Yan、Qiguang Zheng等在《中国天然药物》（Chinese Journal of Natural Medicines）2025年第23卷第11期（1342—1357页）发表的综述，通讯作者包括王文佳、刘保延和周雪忠。 [北京交通大学，湖北省中医院，天津天士力数智中药科技有限公司，河南中医药大学第一附属医院，中国中医科学院广安门医院，中国中医科学院] [[DOI](https://doi.org/10.1016/S1875-5364(25)60983-6)] [[论文](https://journal.hep.com.cn/cjnm/EN/10.1016/S1875-5364(25)60983-6)]
 - [*Chin Med*] **从舌面到舌下静脉的图像分析综述** 综述梳理舌面和舌下静脉图像在筛查研究中的用途。阅读时先区分拍摄部位，再看模型学习的是哪种特征。 [[DOI](https://doi.org/10.1186/s13020-025-01242-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41267018/)] [[Europe PMC](https://europepmc.org/article/MED/41267018)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12636213/)] [[参考文献的撤稿通知](https://doi.org/10.1007/s10586-022-03939-y)]
@@ -202,10 +202,12 @@
 - [*中华中医药学刊*] **杨乐乐 et al. 2025: 大语言模型在中医药领域的应用展望思考** 梳理医学大语言模型发展脉络，展望其在中医药研究、知识挖掘与辅助诊疗中的应用，并讨论风险、对策与发展方向。 [中国中医科学院中医药信息研究所，Leipzig University] [[DOI](https://doi.org/10.13193/j.issn.1673-7717.2025.02.004)]
 - [*Phytomedicine*] **怎样读中医药网络分析研究** 综述梳理节点连接、聚类、路径、模块和功能注释等方法，说明它们在中医药研究中各自回答什么问题。 [[DOI](https://doi.org/10.1016/j.phymed.2024.156256)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39615211/)] [[Europe PMC](https://europepmc.org/article/MED/39615211)]
 - [*中华中医药学刊*] **叶桦 et al. 2025: 大语言模型赋能中医药传承：前沿进展与应用展望** 2025年11月11日网络首发的中文综述，系统梳理大语言模型在中医药数据挖掘、临床辅助决策与文化传承中的研究进展、挑战与展望。期刊页未提供DOI。 [成都中医药大学智能医学学院，成都中医药大学基础医学院] [[论文](https://zyhs.cbpt.cnki.net/portal/journal/portal/client/paper/3e19461f3fb08c22b2659ea83eb41d5a)]
+- [*Medicine (Baltimore)*] **古籍中多寐的针灸选穴记录** 作者以多寐等词检索中医古籍，整理文献与穴位字段，再分析频次和共同出现的规律。 [[DOI](https://doi.org/10.1097/md.0000000000041676)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40101083/)] [[Europe PMC](https://europepmc.org/article/MED/40101083)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11922414/)]
 - [*智能系统学报*] **医疗领域的大型语言模型综述（智能系统学报，邻近）** 中文医疗LLM通用综述（训练流程/策略/场景/挑战），与中医LLM综述圈属母子集关系（邻近） [[DOI](https://doi.org/10.11992/tis.202405003)]
 - [*智能系统学报*] **医学大语言模型的研发与应用系统综述（智能系统学报，邻近）** 系统综述129个医学专用LLM（截至2024-06）+4类临床应用研究；系统检索协议方法学可比（邻近） [[DOI](https://doi.org/10.11992/tis.202410020)]
 - [*上海中医药杂志*] **刘嘉艺 et al. 2025: 生成式人工智能在中医药标准化研究中的应用前景与挑战** 综述生成式人工智能在中医药健康服务、质量提升、信息管理与智能诊疗等标准化相关场景中的应用现状、前景与挑战。 [兰州大学，中国中医科学院中医临床基础医学研究所，广东省中医院] [[DOI](https://doi.org/10.16305/j.1007-1334.2025.z20241121005)] [[论文](https://shzyyzz.shzyyzz.com/zh/article/doi/10.16305/j.1007-1334.2025.z20241121005/)]
 - [*中华中医药学刊*] **人工智能实现中医四诊的发展现状、问题及解决路径（中华中医药学刊）** 从望、闻、问、切看人工智能做中医四诊走到哪。望诊用摄像头拍面、舌、舌下、唇和眼睛，结合分割和颜色模型做量化；闻诊采集异常声音和气味，用神经网络和电子鼻做分析。刊在《中华中医药学刊》2025年第43卷第11期。 [[论文](https://www.sinomed.ac.cn/article.do?ui=2026106036)]
+- [*世界科学技术·中医药现代化*] **中医古籍知识抽取研究综述** 作者按术语识别和关系抽取梳理已有方法，并讨论统一标注、扩充实体类别和记录操作过程的难点。 [[DOI](https://doi.org/10.11842/wst.20250408002)] [[期刊全文](https://www.sciengine.com/doi/pdf/3423739F51904781AE7E448E342DFF27)] [[SinoMed](https://www.sinomed.ac.cn/article.do?ui=2026122709)]
 - [*AI Medicine*] **Zhang et al. 2025: 中医 LLM 短综述与展望** 短 survey+展望，TCM LLM 模型与任务速览 [Northeastern University] [[DOI](https://doi.org/10.53941/aim.2025.100003)]
 - [*Journal of Evidence-Based Medicine*] **Yip et al. 2025: 中西医结合 LLM 进展与挑战** 综述：LLM 在整合医学（中西医结合）中的进展、挑战与机遇 [Hong Kong Baptist University，Guangdong-Hongkong-Macau Joint Laboratory of Collaborative Innovation for Environmental Quality] [[DOI](https://doi.org/10.1111/jebm.70031)]
 - [*Acta Materia Medica*] **Yin et al. 2025: 数据挖掘、大模型与多模态融合的中医AI综述** 从数据挖掘、大语言模型和多模态融合三条线综述人工智能如何解析中药复方的多成分、多靶点机制 [浙江大学] [[DOI](https://doi.org/10.15212/amm-2025-0045)]
@@ -256,7 +258,7 @@
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 10</summary>
+<summary>2023 · 11</summary>
 
 - [*Front Pharmacol*] **六十年来中医系统药理学数据库怎样组织知识** 综述沿方剂、中药、成分、靶点、表型和证候六个层次梳理数据库的发展，讨论资源重复建设问题。 [[DOI](https://doi.org/10.3389/fphar.2023.1289901)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38035021/)] [[Europe PMC](https://europepmc.org/article/MED/38035021)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10682728/)]
 - [*Brief Bioinform*] **从网络关系到模型解释的三类研究问题** 综述把中药网络药理学中的人工智能研究分为三类，讨论如何发现关系、定位网络中的对象和追踪联系。 [[DOI](https://doi.org/10.1093/bib/bbad518)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38197310/)] [[Europe PMC](https://europepmc.org/article/MED/38197310)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10777171/)]
@@ -267,6 +269,7 @@
 - [*J Ethnopharmacol*] **草药安全监测怎样记录产品和联用信息** 综述梳理草药安全监测的发展、报告方式及草药与其他药物联用时的识别难点。 [[DOI](https://doi.org/10.1016/j.jep.2023.116383)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36918049/)] [[Europe PMC](https://europepmc.org/article/MED/36918049)]
 - [*Annals of Translational Medicine*] **中医四诊人工智能研究现状与趋势的科学计量研究** Tian、Hongwu Wang 通讯等。发表于 Annals of Translational Medicine 2023 年 11 卷第 3 期的科学计量研究，用 Web of Science、VOSviewer 和 CiteSpace 分析中医四诊人工智能文献。正文写 2007–2022 年 136 篇有效研究，不是系统评价，也没有 PRISMA。 [天津中医药大学健康科学与工程学院，华北理工大学中医学院，南京中医药大学研究生院，南京中医药大学附属医院高血压研究所] [[DOI](https://doi.org/10.21037/atm-22-6431)] [[论文](https://atm.amegroups.org/article/view/109099)]
 - [*Digit Health*] **从校色到辨证的舌像 AI 方法综述** 按颜色校正、检测和分割等环节回顾舌像分析，帮助读者区分图像预处理的改进和后续任务的表现。 [[DOI](https://doi.org/10.1177/20552076231191044)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37559828/)] [[Europe PMC](https://europepmc.org/article/MED/37559828)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10408356/)]
+- [*Altern Ther Health Med*] **古籍怎样记载乳腺增生相关表现** 综述对照历史病名和相关论述，整理古籍中对病因、病机和治法的描述。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37235489/)] [[Europe PMC](https://europepmc.org/article/MED/37235489)]
 - [*Current Opinion in Structural Biology*] **中药计算毒性研究小综述** 综述用计算方法研究中药毒性的工作。 [[DOI](https://doi.org/10.1016/j.sbi.2023.102588)]
 
 </details>

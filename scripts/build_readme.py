@@ -285,9 +285,9 @@ PAPER_CATEGORY_RULES = [
     ("eval", lambda tags: "benchmark" in tags or "evaluation" in tags),
     ("agent", lambda tags: "agent" in tags),
     ("multimodal", lambda tags: "multimodal" in tags),
-    ("rag_kg", lambda tags: "rag" in tags or "kg" in tags),
+    ("rag_kg", lambda tags: bool({"rag", "kg", "knowledge-graph"}.intersection(tags))),
     ("prescription", lambda tags: "prescription" in tags or "herbal" in tags),
-    ("extract", lambda tags: "extract" in tags or "plm" in tags),
+    ("extract", lambda tags: "tool" not in tags and bool({"extract", "ner", "extraction", "plm"}.intersection(tags))),
     ("tool", lambda tags: "tool" in tags),
 ]
 
@@ -1274,7 +1274,11 @@ def consultation_paper(entry: dict, lang: str, portal: str = DEFAULT_PORTAL) -> 
     resources.append("[BibTeX](data/citations/medchatzh.bib)")
     resources.append("[RIS](data/citations/medchatzh.ris)")
     resources.extend(f"[{label}]({links[key]})" for label, key in zip(labels, ("代码", "数据集", "模型")))
-    notes = "主站解读（需登录）" if zh else "Research notes (sign-in)"
+    notes = "模型档案（需登录）" if zh else "Model record (sign-in)"
+    public_notes = "读论文导读与文件说明" if zh else "Read the paper and file guide"
+    lang_prefix = "" if zh else "/en"
+    guide_url = f"{portal.rstrip('/')}{lang_prefix}/topics/medchatzh/"
+    resources.insert(0, f"[{public_notes}]({guide_url})")
     guide = "复现实验" if zh else "Replication guide"
     guide_path = "data/research/2026-12-27-medchatzh.md"
     if not zh:
@@ -1303,6 +1307,151 @@ def consultation_paper(entry: dict, lang: str, portal: str = DEFAULT_PORTAL) -> 
     ]
 
 
+# The question, not the position of a table row, determines the section.
+# Accepting either language lets the same taxonomy serve both README editions.
+TASK_AREAS = (
+    ("models", "中医问诊与大模型", "Consultations and models"),
+    ("clinical", "病历、四诊与辨证", "Clinical text, signals and patterns"),
+    ("evaluate", "评测与临床教学", "Evaluation and teaching"),
+    ("start", "文献、术语与数据标准", "Papers, terminology and data standards"),
+    ("herbs", "中药与方剂", "Herbs and formulas"),
+    ("acupuncture", "针灸与穴位", "Acupuncture and acupoints"),
+    ("teams", "研究团队与专利", "Teams and patents"),
+)
+TASK_LABELS = {
+    "运行文本模型": "models",
+    "Run a text model": "models",
+    "比较推理训练阶段": "models",
+    "Compare training stages": "models",
+    "选中医大模型和训练数据": "models",
+    "Match models to training data": "models",
+    "分析图像与四诊信号": "clinical",
+    "Study images and signals": "clinical",
+    "选择舌照数据": "clinical",
+    "Choose tongue images": "clinical",
+    "怎么比较中医 AI 实验": "clinical",
+    "Compare TCM AI studies": "clinical",
+    "从病历找证据": "clinical",
+    "Find evidence in notes": "clinical",
+    "复现呼吸系统辨证实验": "clinical",
+    "Replicate respiratory syndrome classification": "clinical",
+    "看懂证候分组": "clinical",
+    "Understand pattern grouping": "clinical",
+    "追溯舌照、脉搏波和腹诊数据": "clinical",
+    "Trace tongue images, pulse and palpation data": "clinical",
+    "评测多模态问答": "evaluate",
+    "Evaluate multimodal QA": "evaluate",
+    "评测多轮问诊": "evaluate",
+    "Evaluate clinical interviews": "evaluate",
+    "评估 AI 模拟问诊": "evaluate",
+    "Evaluate AI patient interviews": "evaluate",
+    "从考题到临床技能，怎样评测中医 AI": "evaluate",
+    "Assess TCM AI from exam questions to clinical skills": "evaluate",
+    "复核中医大模型成绩": "evaluate",
+    "Reproduce TCM evaluations": "evaluate",
+    "统一研究数据的标注": "start",
+    "Align research labels": "start",
+    "比较汉越医籍翻译": "start",
+    "Compare Han–Viet translation": "start",
+    "核对数据与代码版本": "start",
+    "Verify data and code versions": "start",
+    "从古籍与处方中提取信息": "start",
+    "Mine classical texts and formulas": "start",
+    "核对中医英译": "start",
+    "Compare TCM translations": "start",
+    "从论文提取关系": "start",
+    "Extract relations from papers": "start",
+    "从病历中找出术语": "start",
+    "Recognise clinical terms": "start",
+    "核对东亚医籍与模型数据": "start",
+    "Check East Asian sources and model data": "start",
+    "核对古医书转录": "start",
+    "Check a historical transcription": "start",
+    "识别中药材": "herbs",
+    "Identify herbal materials": "herbs",
+    "复查图谱、处方数据与古籍底本": "herbs",
+    "Trace graphs, prescriptions and editions": "herbs",
+    "比较方剂分类与中药推荐": "herbs",
+    "Compare formula classification and herb ranking": "herbs",
+    "追查食药问答的证据": "herbs",
+    "Trace food and medicine evidence": "herbs",
+    "选择中药数据库": "herbs",
+    "Choose a herbal database": "herbs",
+    "比较中药处方推荐方法": "herbs",
+    "Compare herb recommenders": "herbs",
+    "追溯方剂推荐的资料来源": "herbs",
+    "Trace formula data and evidence": "herbs",
+    "核对中西药联用提醒": "herbs",
+    "Check interaction alerts": "herbs",
+    "用照片识别药用植物和饮片": "herbs",
+    "Identify medicinal plants and herbal slices": "herbs",
+    "比较辨证与药名预测": "herbs",
+    "Compare pattern and herb prediction": "herbs",
+    "选择针灸 AI 数据": "acupuncture",
+    "Choose acupuncture AI data": "acupuncture",
+    "评估针灸与推拿训练": "acupuncture",
+    "Assess acupuncture and Tuina training": "acupuncture",
+    "比较针刺动作与脑信号": "acupuncture",
+    "Compare needling and brain signals": "acupuncture",
+    "建立针灸教学检索库": "acupuncture",
+    "Build an acupuncture teaching index": "acupuncture",
+    "怎样读四诊专利": "teams",
+    "Read examination patents": "teams",
+    "从专利找研究团队": "teams",
+    "Trace patents to teams": "teams",
+    "按同族查专利": "teams",
+    "Trace patent families": "teams",
+    "从医案识别中医术语": "start",
+    "Find TCM terms in case narratives": "start",
+}
+
+
+def grouped_reading_paths(lines: list[str], lang: str, portal: str) -> list[str]:
+    zh = lang == "zh"
+    root = portal.rstrip("/") + ("" if zh else "/en")
+    mark = "| 想做什么 |" if zh else "| Task | Model or benchmark |"
+    first = next((i for i, line in enumerate(lines) if line.startswith(mark)), None)
+    if first is None:
+        return lines
+    areas = {key: [] for key, _, _ in TASK_AREAS}
+    for row in lines[first + 2:]:
+        if not row.strip():
+            continue
+        if not row.startswith("|") or row.count("|") < 4:
+            raise ValueError("Unexpected reading-path row " + row[:65])
+        question = row.split("|", 2)[1].strip()
+        area = TASK_LABELS.get(question)
+        if area is None:
+            raise ValueError("Add both labels to TASK_LABELS for " + question)
+        areas[area].append(row)
+    out = lines[:first]
+    if zh:
+        out += [
+            "选择一个方向查看论文、代码和实验材料。每组都附有 [TCMLM 专题导读](" + root + "/topics/#guides)，可查研究背景、版本差异和复现条件。",
+            "",
+        ]
+    else:
+        out += [
+            "Open a group for papers, code and experimental materials. [TCMLM guides](" + root + "/topics/#guides) explain the methods, release differences and requirements for replication.",
+            "",
+        ]
+    for key, cn, en in TASK_AREAS:
+        rows = areas[key]
+        if not rows:
+            continue
+        title = f"{cn} · {len(rows)} 个问题" if zh else f"{en} · {len(rows)} questions"
+        link = ("在主站按这一方向选读" if zh else "Browse related guides on TCMLM")
+        out.extend(["<details>", f"<summary>{title}</summary>", "",
+                    f"[{link}]({root}/topics/#{key})", "",
+                    "| 研究问题 | 原始资料 | 版本、方法与解读 |" if zh else "| Question | Primary resources | Versions, methods and guides |",
+                    "| --- | --- | --- |", *rows, "", "</details>", ""])
+    out.append(("[如何引用数据库]" if zh else "[Cite the catalogue]") + f"({root}/about/cite/) · " +
+               ("[版本记录]" if zh else "[Versions]") + f"({root}/about/versions/) · " +
+               ("[使用与许可]" if zh else "[Reuse]") + f"({root}/about/reuse/) · " +
+               ("[贡献与纠错]" if zh else "[Corrections]") + f"({root}/about/contribute/)")
+    return out
+
+
 def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> list[str]:
     zh = lang == "zh"
     def t(cn, en):
@@ -1314,7 +1463,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         return f"[{t(cn, en)} {len(quick[index])}](wiki/QuickFind.md#catalog-topic-{index+1})"
 
     paths = [
-        (t("查论文", "Research"), f"[{t('论文与工具', 'Papers and tools')} {n['papers']}](wiki/Papers.md) · "
+        (t("查论文", "Research"), f"[{t('论文与工具', 'Papers and tools')} {n['papers']}](wiki/Papers{t('', '_EN')}.md) · "
          f"[{t('综述', 'Surveys')} {n['surveys']}](wiki/Surveys.md) · " + jump(1, "附代码", "With code"), "papers"),
         (t("找数据", "Datasets"), f"[{t('完整目录', 'All datasets')} {n['datasets']}]({t(WIKI_DATASETS, WIKI_DATASETS_EN)}) · "
          + jump(2, "版本与访问", "Versions and access"), "datasets"),
@@ -1325,22 +1474,22 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         (t("找导师", "People"), f"[{t('按地区与机构', 'By region and institution')} {n['people']}](wiki/People.md) · "
          f"[{t('专家与规范', 'Experts and standards')}](wiki/Expert.md)", "people"),
         (t("学中医", "Learn"), f"[{t('公开课', 'Courses')} {n['courses']}](wiki/Courses.md) · "
-         f"[{t('入门指南', 'Getting started')}](wiki/Getting-Started.md)", "materials"),
+         f"[{t('入门指南', 'Getting started')}](wiki/Getting-Started{t('', '_EN')}.md)", "materials"),
         (t("追踪进展", "Updates"), f"[{t('专利', 'Patents')} {n['patents']}]({t(WIKI_PATENTS, WIKI_PATENTS_EN)}) · "
          f"[{t('新闻', 'News')} {n['news']}](wiki/News.md) · " + jump(3, "期刊更正", "Corrections"), "news"),
     ]
     lines = [t("| 目标 | GitHub 目录 | 官网 |", "| Task | GitHub collections | Website |"),
              "| --- | --- | --- |"]
     for label, links, path in paths:
-        site = f"[{t('筛选', 'Browse')}]({portal}/{path}/)"
+        site = f"[{t('筛选', 'Browse')}]({portal}/{path}/{t('', '?lang=en')})"
         if path == "news":
             site = f"[{t('专利', 'Patents')}]({portal}/patents/) · [{t('新闻', 'News')}]({portal}/news/)"
         lines.append(f"| **{label}** | {links} | {site} |")
     jumps = [f"[{t(cn, en)} {len(group)}](wiki/Topics.md#catalog-topic-{i})"
              for i, ((_, cn, en), group) in enumerate(zip(RESEARCH_TOPICS, topic_groups(buckets)), 1)]
     lines += ["", t("**按研究方向**", "**Topics**") + " · " + " · ".join(jumps)]
-    lines.extend(["", t("GitHub 方便核对原始题录、版本和出处。主站提供中文解读、英文介绍和相关研究，分批更新，部分详情需登录。",
-                         "Use GitHub for citations, versions and original sources. The website adds bilingual explanations and related research in separate releases. Some details require sign-in."),
+    lines.extend(["", t("在这里核对题录和原始出处。在 [TCMLM](https://tcmlm.cn/) 读中英文解读、追踪论文与模型的关系、比较数据版本。两端分批更新，部分详情需登录。",
+                         "Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in."),
                   "", t("## 从研究任务入手", "## Start with a research task"), ""])
     index = catalog_index(buckets)
     if featured := index.get("medchatzh"):
@@ -1656,7 +1805,17 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
             f"| [{t('馆藏原书', 'Library copy')}]({chart['馆藏原书']}) · "
             f"[{t('原图与转录对照', 'Compare scans and transcriptions')}]({guide}) |"
         )
-    return lines + [""]
+    if "paper-doi-9e6fa7e045d9" in index:
+        guide = "data/research/2026-12-29-tcm-entity-recognition.md"
+        root = portal.rstrip("/") + ("" if zh else "/en")
+        lines.append(
+            f"| {t('从医案识别中医术语', 'Find TCM terms in case narratives')} "
+            f"| [{t('新安医案标注', 'Xin’an annotations')}](https://www.sinomed.ac.cn/article.do?ui=2025441516) · "
+            f"[{t('12 篇论文', '12 papers')}]({guide}) "
+            f"| [{t('标注、评测与问答', 'Labels, evaluation and QA')}]({root}/topics/entity-recognition/) · "
+            "[RIS](data/citations/tcm-entity-recognition.ris) · [BibTeX](data/citations/tcm-entity-recognition.bib) |"
+        )
+    return grouped_reading_paths(lines, lang, portal) + [""]
 
 
 def model_table(entries: list[dict], lang: str) -> list[str]:
@@ -1692,7 +1851,7 @@ def build_model_section(buckets: dict[str, list[dict]], lang: str) -> list[str]:
     open_tcm = [e for e in tcm if is_open_weights(e)]
     paper_tcm = [e for e in tcm if not is_open_weights(e)]
 
-    title = "## 开源模型" if lang == "zh" else "## Open models"
+    title = "## 中医模型与权重" if lang == "zh" else "## Models and weights"
     hint = (
         "按发布形式分组。模型卡、权重、代码和训练数据的使用条件可能不同。"
         if lang == "zh"
@@ -2319,7 +2478,7 @@ def build_paper_section(buckets: dict[str, list[dict]], lang: str) -> list[str]:
     title = "## 论文" if lang == "zh" else "## Papers"
     total = sum(len(buckets.get(k) or []) for k, *_ in PAPER_SPECS)
     intro = (
-        f"收方法、评测、系统与重要中医药论文（领域大模型在「开源模型」）。完整列表共 {total} 篇，写在 [Wiki · 论文]({WIKI_PAPERS})，也可在 [项目页]({PORTAL_ZH}) 按标签筛选。"
+        f"收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 {total} 篇，写在 [Wiki · 论文]({WIKI_PAPERS})，也可在 [项目页]({PORTAL_ZH}) 按标签筛选。"
         if lang == "zh"
         else f"Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of {total} papers is on [Wiki · Papers]({WIKI_PAPERS}) and searchable on the [project page]({PORTAL_ZH})."
     )
@@ -2404,8 +2563,8 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
         "# 中医药 AI 研究资料库 · Awesome TCM LLM" if zh else "# Traditional Chinese Medicine & AI · Awesome TCM LLM",
         "",
         ("中文 · [English](README_EN.md)" if zh else "[中文](README.md) · English") +
-        (f" ｜ [站内搜索]({portal}/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)"
-         if zh else f" ｜ [Search]({portal}/catalog/) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)"),
+        (f" ｜ [主站阅读]({portal}/) · [按任务查找]({portal}/topics/#guides) · [新手指南](wiki/Getting-Started.md) · [站内搜索]({portal}/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)"
+         if zh else f" ｜ [TCMLM]({portal}/en/) · [Browse guides]({portal}/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search]({portal}/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)"),
         "",
         (f"**{total:,} 条资料** · 更新于 {day} · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)"
          if zh else f"**{total:,} entries** · Updated {day} · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)"),
@@ -2816,6 +2975,72 @@ def is_terminology_article(entry: dict) -> bool:
     return isinstance(series, dict) and series.get("id") == TERMINOLOGY_SERIES
 
 
+# A short, fixed reading list. Preserve original titles and author order on export.
+ENTITY_READING_IDS = (
+    "paper-doi-9e6fa7e045d9",
+    "paper-sinomed-2025441516",
+    "paper-doi-7499716fe94e",
+    "paper-doi-9f050f366688",
+    "paper-doi-19a277db58b0",
+    "paper-doi-3de01ac5d546",
+    "paper-doi-22b20ed16abf",
+    "paper-doi-06659af53077",
+    "paper-doi-ae8eb837194c",
+    "paper-doi-a9bc4ed86181",
+    "paper-doi-49d20163928c",
+    "paper-doi-27e8ae053d61",
+)
+
+
+def entity_bibliography(index: dict[str, dict]) -> tuple[str, str]:
+    """RIS and UTF-8 BibTeX for the case-text guide. Skip unknown fields."""
+    ris, bib, seen = [], [], set()
+    def literal(value):
+        return re.sub(r"([%&#_$])", r"\\\1", str(value))
+
+    for key in ENTITY_READING_IDS:
+        x = index[key]
+        doi = x.get("doi")
+        url = x["links"]["DOI" if doi else "SinoMed"]
+        identity = (doi or url).lower()
+        if identity in seen or not x["authors"]:
+            raise ValueError("Missing byline or duplicate citation: " + key)
+        seen.add(identity)
+        accession = "" if doi else url.split("ui=")[1]
+        authors = []
+        ris.extend(["TY  - JOUR", "TI  - " + x["paper_title"]])
+        for name in x["authors"]:
+            if " " in name and name.isascii():
+                given, family = name.rsplit(" ", 1)
+                name = family + ", " + given
+                authors.append(literal(name))
+            else:
+                authors.append("{" + literal(name) + "}")
+            ris.append("AU  - " + name)
+        pages = x.get("pages", "").replace("–", "-")
+        start, _, end = pages.partition("-")
+        journal = x.get("journal_title") or x["venue"]
+        for tag, value in [
+            ("JO", journal), ("PY", x["year"]), ("VL", x.get("volume")),
+            ("IS", x.get("issue")), ("SP", start), ("EP", end), ("DO", doi),
+            ("AN", accession), ("DB", "SinoMed" if accession else ""), ("UR", url),
+        ]:
+            if value:
+                ris.append(f"{tag}  - {value}")
+        ris.extend(["ER  -", ""])
+        bib.extend(["@article{" + key + ",", "  author = {" + " and ".join(authors) + "},"])
+        for field, value in [
+            ("title", "{" + x["paper_title"] + "}"), ("journal", journal),
+            ("year", x["year"]), ("volume", x.get("volume")), ("number", x.get("issue")),
+            ("pages", pages.replace("-", "--")), ("doi", doi),
+            ("note", "SinoMed " + accession if accession else ""), ("url", url),
+        ]:
+            if value:
+                bib.append(f"  {field} = " + "{" + literal(value) + "},")
+        bib.extend(["}", ""])
+    return "\n".join(ris), "\n".join(bib)
+
+
 def terminology_papers(index: dict[str, dict]) -> list[dict]:
     """Use the curated byline links, never a surname search."""
     author = index.get("person-li-zhaoguo-shnu", {})
@@ -2996,29 +3221,96 @@ def build_terminology(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
     return render_catalog_page(lines, lang)
 
 
-def build_wiki_papers(buckets: dict[str, list[dict]]) -> str:
-    total = sum(len(buckets.get(k) or []) for k, *_ in PAPER_SPECS)
+PAPER_PATHS = {
+    "agent": ("问诊与智能体", "Consultation and agents", "consult"),
+    "multimodal": ("舌、面、脉与多模态", "Multimodal signals", "diagnostic-signals"),
+    "rag_kg": ("检索与知识图谱", "Retrieval and knowledge graphs", "graph-versions"),
+    "prescription": ("中药与方剂推荐", "Herbs and formula recommendation", "prescription-ranking"),
+    "extract": ("术语识别与信息提取", "Entity and relation extraction", "entity-recognition"),
+    "eval": ("基准与能力评测", "Benchmarks and evaluation", "tcm-assessment"),
+    "tool": ("数据库与研究工具", "Databases and research tools", "source-map"),
+    "method": ("训练方法与专科任务", "Training and specialist tasks", "model-selection"),
+    "history": ("早期研究与术语", "Earlier work and terminology", "text-mining"),
+}
+
+
+def paper_filename(key: str, lang: str = "zh") -> str:
+    if key not in PAPER_PATHS:
+        raise KeyError(key)
+    return "Papers-" + key.replace("_", "-") + ("_EN" if lang == "en" else "") + ".md"
+
+
+def paper_guide(key: str, lang: str) -> str:
+    topic = PAPER_PATHS[key][2]
+    if lang == "en":
+        return DEFAULT_PORTAL.rstrip("/") + (f"/topics/{topic}/?lang=en" if topic == "consult" else f"/en/topics/{topic}/")
+    return DEFAULT_PORTAL.rstrip("/") + f"/topics/{topic}/"
+
+
+def build_wiki_papers(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
+    zh = lang == "zh"
+    total = sum(len(buckets.get(key, [])) for key in PAPER_PATHS)
+    root = DEFAULT_PORTAL.rstrip("/") + ("" if zh else "/en")
     lines = [
-        "# 论文",
+        "# 论文与研究工具" if zh else "# Papers and research tools",
         "",
-        f"共 {total} 篇，按研究方向与年份排列。领域大模型请查[模型目录](Models.md)。",
+        ("中文 · [English](Papers_EN.md) · [综述](Surveys.md) · [模型](Models.md)"
+         if zh else "[中文](Papers.md) · English · [Reviews](Surveys.md) · [Models](Models.md)"),
         "",
+        (f"目录有 {total:,} 条论文和工具记录。先选方向，再按年份查看题名、出处与链接。综述单列，论文和配套代码可能各有一条记录。"
+         if zh else f"Browse {total:,} paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records."),
+        "",
+        (f"[主站检索](https://tcmlm.cn/papers/) · [免登录论文趋势]({root}/topics/paper-trends/) · [核对检索范围]({root}/about/methodology/)"
+         if zh else f"[Search papers](https://tcmlm.cn/papers/?lang=en) · [Public subset trends]({root}/topics/paper-trends/) · [Coverage and methods]({root}/about/methodology/)"),
+        "",
+        "| 方向 | 记录数 | 年份范围 | 主站导读 |" if zh else "| Topic | Records | Years | On TCMLM |",
+        "| --- | ---: | --- | --- |",
     ]
-    for key, zh, _en, hint in PAPER_SPECS:
-        items = buckets.get(key) or []
-        if not items:
+    for key, _cn, _en, _hint in PAPER_SPECS:
+        rows = buckets.get(key, [])
+        if not rows:
             continue
-        lines += [f"## {zh}（{len(items)}）", "", hint, ""]
-        if key == "history":
-            series_count = sum(is_terminology_article(x) for x in items)
-            if series_count:
-                lines += [f"[WHO 西太区与世界中联术语系列 · {series_count} 篇按主题查阅](Terminology.md)", ""]
-                items = [x for x in items if not is_terminology_article(x)]
-            lines += emit_decades(items, "zh", format_resource_line)
-        else:
-            lines += emit_list(items, "zh", format_resource_line)
+        title = PAPER_PATHS[key][0 if zh else 1]
+        years = sorted(set(year_of(row) for row in rows) - {0})
+        span = (str(years[0]) if len(years) == 1 else f"{years[0]}–{years[-1]}") if years else "—"
+        guide = "按案例读" if zh else "Read a guide"
+        lines.append(f"| [{title}]({paper_filename(key, lang)}) | {len(rows):,} | {span} | [{guide}]({paper_guide(key, lang)}) |")
+    lines += ["",
+              ("**术语系列** · [原文与年份对照](Terminology.md) · [核对中医问诊论文 MedChatZH](" + root + "/topics/medchatzh/)"
+               if zh else "**Terminology series** · [Sources by year](Terminology_EN.md) · [A worked example with MedChatZH](" + root + "/topics/medchatzh/)"),
+              ""]
+    for key, _cn, _en, _hint in PAPER_SPECS:
+        rows = buckets.get(key, [])
+        if not rows:
+            continue
+        title = PAPER_PATHS[key][0 if zh else 1]
+        years = group_by_year(rows)
+        link = paper_filename(key, lang)
+        labels = [f"[{y} · {len(ys):,}]({link}#year-{y})" for y, ys in sorted(years.items(), reverse=True)]
+        lines.extend([f"## {title}", "", " · ".join(labels), ""])
+    return render_catalog_page(lines, lang)
+
+
+def paper_topic_page(key: str, entries: list[dict], lang: str, i18n: dict | None = None) -> str:
+    zh = lang == "zh"
+    title = PAPER_PATHS[key][0 if zh else 1]
+    switch = (f"[English]({paper_filename(key, 'en')})" if zh else f"[中文]({paper_filename(key, 'zh')})")
+    back = "[全部方向](Papers.md)" if zh else "[All topics](Papers_EN.md)"
+    rows = entries if zh else [apply_i18n(row, i18n or {}) for row in entries]
+    link = "主站案例" if zh else "Research guide"
+    lines = [f"# {title}", "", f"{back} · {switch} · [{link}]({paper_guide(key, lang)})", "",
+             (f"{len(rows):,} 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。" if zh
+              else f"{len(rows):,} records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors."), ""]
+    if key == "history":
+        lines.extend(["[世界卫生组织与世界中联术语系列](Terminology.md)" if zh else "[Terminology series](Terminology_EN.md)", ""])
+    yearly = group_by_year(rows)
+    lines.append(" · ".join(f"[{y} · {len(ys):,}](#year-{y})" for y, ys in sorted(yearly.items(), reverse=True)))
+    lines.append("")
+    for year, items in sorted(yearly.items(), reverse=True):
+        lines.extend([f'<a name="year-{year}"></a>', ""])
+        lines += details_block(f"{year} · {len(items)}", [format_resource_line(item, lang) for item in items])
         lines.append("")
-    return render_catalog_page(lines)
+    return "\n".join(lines).rstrip()+"\n"
 
 
 def build_wiki_courses(buckets: dict[str, list[dict]]) -> str:
@@ -3068,10 +3360,14 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "Patents.md": build_wiki_patents(buckets),
         "Patents_EN.md": build_wiki_patents(buckets, "en", i18n),
         "Papers.md": build_wiki_papers(buckets),
+        "Papers_EN.md": build_wiki_papers(buckets, "en"),
         "Terminology.md": build_terminology(buckets),
         "Terminology_EN.md": build_terminology(buckets, "en"),
         "Courses.md": build_wiki_courses(buckets),
     }
+    for key in PAPER_PATHS:
+        for lang in ("zh", "en"):
+            mapping[paper_filename(key, lang)] = paper_topic_page(key, buckets.get(key, []), lang, i18n)
     for name, text in mapping.items():
         (WIKI_DIR / name).write_text(text, encoding="utf-8")
     return len(mapping)
@@ -3095,7 +3391,11 @@ def main() -> None:
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    bibliography = terminology_papers({item["id"]: item for item in payload["items"]})
+    index = {item["id"]: item for item in payload["items"]}
+    for extension, content in zip(("ris", "bib"), entity_bibliography(index)):
+        path = ROOT / f"data/citations/tcm-entity-recognition.{extension}"
+        path.write_text(content, encoding="utf-8", newline="\n")
+    bibliography = terminology_papers(index)
     (ROOT / "data/citations/tcm-translation.ris").write_text(terminology_ris(bibliography), encoding="utf-8", newline="\n")
     zh_items = catalog.get("items") or []
     page_count = write_wiki_generated(classify_items(zh_items), zh_items, i18n_en)

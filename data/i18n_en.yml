@@ -1827,7 +1827,7 @@ ds-tricmdf-acupuncture:
 ds-tcm-classics-clauses:
   summary_en: 'Clause-level corpus of five classical TCM texts totaling 3,569 clauses with sentence-BERT embeddings: Song-edition Shanghan Lun, Guilin Shanghan Zabing Lun, Jingui Yuhan Jing, Jingui Yaolue, and Fu Qingzhu Nüke.'
 ds-famous-old-tcm-cases:
-  summary_en: Outpatient cases from Contemporary Famous Old Chinese Medicine Doctors' Typical Cases Collection; the card says each case includes the illness description, syndrome differentiation, and prescriptions.
+  summary_en: The card describes cases with history, reasoning and formulas from a published collection. The same spreadsheet identifier appears in three other directories.
 ds-tcmle:
   summary_en: 'Chinese TCM practitioner licensing question bank with 7,956 items: 2,700 assistant-practitioner and 5,256 practitioner questions, including past papers and mocks.'
 ds-pharmacist-tcm-2023:
@@ -1844,7 +1844,7 @@ ds-tcm-drug-name-overrely:
 ds-tongue-color-cls:
   summary_en: TongueProjectTCM tongue-image set whose card lists images and integer labels, with 807 training and 121 validation examples.
 ds-tcm19w-sft-part:
-  summary_en: The card describes a partial non-web TCM instruction-tuning set, released as TCM19W_Part1.json.
+  summary_en: This release covers TCM19W_Part1.json only. Two other locations match the same file identity and are excluded from separate counts.
 ds-tw-tcm-cot:
   summary_en: Earlier descriptions report 8,145 training examples. The public metadata request now returns HTTP 401. Current contents and access remain unverified.
 ds-tcm-humanities-mcq:
@@ -3232,7 +3232,7 @@ person-guo-peixin:
   - Yunnan University of Chinese Medicine
 person-shen-shaowu:
   name_en: Shaowu Shen
-  summary_en: Researcher, doctoral supervisor, and executive dean of the TCM Big Data and Knowledge Engineering Institute, Hubei University of Chinese Medicine. The university describes work in Chinese medicine informatics, the provincial information research center and the institute for data and knowledge engineering.
+  summary_en: Researcher, doctoral supervisor, and executive dean of the TCM Big Data and Knowledge Engineering Institute, Hubei University of Chinese Medicine. The university describes work in Chinese medicine informatics, the provincial information research center and the institute for data and knowledge engineering. His work also covers data services and layered knowledge structures for cases.
   orgs_en:
   - Hubei University of Chinese Medicine
 person-yan-junfeng:
@@ -3846,7 +3846,7 @@ person-ding-changsong:
   - School of Informatics, Hunan University of Chinese Medicine
 person-xiao-xiaoxia:
   name_en: Xiaoxia Xiao
-  summary_en: Professor and master's supervisor at Hunan University of Chinese Medicine. Works on machine vision and intelligent Chinese diagnostic devices.
+  summary_en: Professor and master’s supervisor at Hunan University of Chinese Medicine. Research includes machine vision, diagnostic devices and identifying terms in case records with Chinese radical features.
   orgs_en:
   - School of Informatics, Hunan University of Chinese Medicine
 person-liu-qingping:
@@ -4622,7 +4622,7 @@ person-yu-lei:
   - Anhui University of Chinese Medicine
 person-kan-hongxing:
   name_en: Hongxing Kan
-  summary_en: Hefei. Dean, professor, and doctoral supervisor at Anhui University of Chinese Medicine. Works on Chinese-medicine data mining and medical big data and artificial intelligence.
+  summary_en: Hefei. Dean, professor, and doctoral supervisor at Anhui University of Chinese Medicine. Works on Chinese-medicine data mining and medical big data and artificial intelligence. Publications include Xin’an case tagging and knowledge-based retrieval.
   orgs_en:
   - School of Medical Information Engineering, Anhui University of Chinese Medicine
 person-li-guoxin:
@@ -4632,7 +4632,7 @@ person-li-guoxin:
   - Second Affiliated Hospital of Liaoning University of Traditional Chinese Medicine
 person-shu-jianhua:
   name_en: Jianhua Shu
-  summary_en: Hefei. Professor and master's supervisor at Anhui University of Chinese Medicine. Leads a knowledge-graph and large-model system for intelligent diagnosis based on Xin'an physicians.
+  summary_en: Hefei. Professor and master's supervisor at Anhui University of Chinese Medicine. Leads a knowledge-graph and large-model system for intelligent diagnosis based on Xin'an physicians. Publications cover case tagging and practitioner question answering.
   orgs_en:
   - Anhui University of Chinese Medicine
 person-zhang-helin:
@@ -8680,7 +8680,7 @@ ds-chiba-shokan-kinki-measures:
   summary_en: This 1812 work explores historical measures through illustrations and Japanese reading marks. The AI-assisted text needs human proofreading against 69 source frames. 0.2.1 records 1 correction against scans.
 ds-tcmner2026:
   title_en: TCMNER2026
-  summary_en: Authors report 221,318 annotations across 11 entity types in 6,819 case records, with independent labelling and adjudication. File access remains unverified.
+  summary_en: The IEEE record reports 6,819 cases, 221,318 mentions and 11 classes. A namesake directory lists train, development and test files. Version equivalence is unconfirmed.
 ds-tcm-fd-ffhq:
   title_en: TCM Facial Diagnosis (TCM-FD)
   summary_en: The 11 labels on 20,182 FFHQ images support classification. They do not establish clinical diagnoses. Check image rights and file access separately.
@@ -17896,3 +17896,380 @@ expert-umc-vigiaccess:
   summary_en: The monitoring centre compares substance searches on the public site with product and event queries through its service.
   orgs_en:
   - Uppsala Monitoring Centre
+expert-ciatcm-097-2023:
+  name_en: T/CIATCM 097-2023 · Metadata for depositing TCM research data
+  summary_en: Describes what to record when a TCM project deposits research data and how to identify the submission later.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-098-2023:
+  name_en: T/CIATCM 098-2023 · Entity categories and codes in TCM texts
+  summary_en: Defines categories for mentions in cases, classics and papers, distinguishing present and absent symptoms from syndromes.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-099-2023:
+  name_en: T/CIATCM 099-2023 · Relation categories and codes in TCM texts
+  summary_en: Defines directed links. A formula linked to a syndrome is distinct from a formula linked to one of its ingredients.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-100-2023:
+  name_en: T/CIATCM 100-2023 · Building datasets for text mining in TCM
+  summary_en: Covers task definition, annotation, review and revision. Use it to check how initial labels were produced and verified.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-102-2023:
+  name_en: T/CIATCM 102-2023 · How to specify a basic TCM information dataset
+  summary_en: Separates dataset metadata from the attributes, index and representation of each data element.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-110-2024:
+  name_en: T/CIATCM 110-2024 · Collecting records across the four TCM examinations
+  summary_en: Documents collection procedures, formats and quality considerations for the four examinations, including text, image and audio records.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-111-2024:
+  name_en: T/CIATCM 111-2024 · Processing and combining records from the four examinations
+  summary_en: Follows the processing of individual examination records through feature fusion. Read with the collection standard to identify actual model inputs.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-113-2024:
+  name_en: T/CIATCM 113-2024 · Categories and codes for TCM multimedia resources
+  summary_en: Supplies a classification for images, audio and video so that research and teaching collections can be searched consistently.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-115-2024:
+  name_en: T/CIATCM 115-2024 · Describing editions of historical Chinese medical works
+  summary_en: Specifies catalogue elements, their order and sources of information for distinguishing editions with a shared title.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-116-2024:
+  name_en: T/CIATCM 116-2024 · Grading historical Chinese medical books
+  summary_en: Sets out grading for historical Chinese medical works on paper, with limits on period and medium.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-118-2024:
+  name_en: T/CIATCM 118-2024 · Digitising Chinese medical books for facsimile publication
+  summary_en: Describes the production of digital images for facsimile publication. It helps establish image provenance before transcription.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-125-2025:
+  name_en: T/CIATCM 125-2025 · Core platform data for national regional TCM medical centres
+  summary_en: Specifies basic master data used by regional TCM medical centre platforms for information collection and exchange.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-126-2025:
+  name_en: T/CIATCM 126-2025 · Collecting TCM specialist outpatient case data
+  summary_en: Covers outpatient case content, procedures, quality checks and privacy considerations for specialist TCM clinics.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-127-2025:
+  name_en: T/CIATCM 127-2025 · Turning TCM case records into structured knowledge
+  summary_en: Describes how case information such as symptoms, diagnoses and prescriptions is transformed into coded knowledge.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-128-2025:
+  name_en: T/CIATCM 128-2025 · Information systems for specialised TCM services
+  summary_en: Defines functional units for systems that manage specialised TCM services. Compare available functions with the data actually retained.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-132-2025:
+  name_en: T/CIATCM 132-2025 · Information systems for documenting senior practitioners’ experience
+  summary_en: Describes case capture and supervised teaching functions for systems documenting the work of senior practitioners.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-133-2025:
+  name_en: T/CIATCM 133-2025 · An ontology for knowledge graphs of TCM clinical events
+  summary_en: Defines entity and relation types for graphs of clinical events. Check which objects a link joins and which encounter it describes.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+person-hnucm-liu-wei:
+  name_en: Wei Liu
+  summary_en: Professor and master’s supervisor at Hunan University of Chinese Medicine. Listed projects cover damaged text, Mawangdui manuscripts, parallel corpora and herbal property classification.
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+person-jxutcm-cheng-chunlei:
+  name_en: Chunlei Cheng
+  summary_en: Associate professor and master’s supervisor at Jiangxi University of Chinese Medicine. His work spans medical language processing, knowledge graphs and record quality, including supervised work on correcting clinical text.
+  orgs_en:
+  - School of Intelligent Medicine and Information Engineering, Jiangxi University of Chinese Medicine
+thesis-hnucm-shengwei-ocr:
+  name_en: Restoring missing text and recognising handwriting in Chinese medical classics
+  summary_en: Hunan University of Chinese Medicine listed Wei Sheng and supervisor Wei Liu in its 2024 master’s defence notice. Separate characters read from an image from those proposed to fill a gap.
+thesis-hnucm-luyanjie-mawangdui:
+  name_en: A knowledge graph of the Mawangdui medical manuscripts
+  summary_en: Hunan University of Chinese Medicine listed Yanjie Lu and supervisor Wei Liu in its 2024 master’s defence notice. Identify the transcription and trace a graph edge to its passage, original character or editorial note.
+thesis-hnucm-songxiyue-parallel:
+  name_en: Building a parallel corpus for translating Chinese medical classics
+  summary_en: Hunan University of Chinese Medicine listed Xiyue Song and supervisor Wei Liu in its 2025 master’s defence notice. Check the source edition, translation, sentence alignment and treatment of omissions before reuse.
+thesis-hnucm-yangmengling-herbs:
+  name_en: Graph neural networks for classifying medicinal properties of Chinese herbs
+  summary_en: Hunan University of Chinese Medicine listed Mengling Yang and supervisor Wei Liu in its 2025 master’s defence notice. Check label sources and whether aliases of the same herb occur on both sides of the split.
+thesis-jxutcm-shenyouzhi-text:
+  name_en: Correcting text in Chinese medicine electronic records
+  summary_en: Jiangxi University of Chinese Medicine listed Youzhi Shen and supervisor Chunlei Cheng in its 2025 master’s defence notice. Retain the original and edited spans when assessing whether corrections preserve negation and medical terms.
+thesis-hnucm-zhanglunlun-chest:
+  name_en: Knowledge extraction from TCM records of chest impediment
+  summary_en: Hunan University of Chinese Medicine listed Lunlun Zhang and supervisor Qingping Liu in its 2024 master’s defence notice. Check whether targets are symptoms, syndromes or their links before comparing annotation counts or scores.
+thesis-hnucm-rengao-sleep:
+  name_en: A TCM knowledge graph for insomnia
+  summary_en: Hunan University of Chinese Medicine listed Gao Ren and supervisor Qingping Liu in its 2024 master’s defence notice. Distinguish explicitly documented links from inferred edges and check whether cases can be traced.
+thesis-hnucm-chenying-literature:
+  name_en: Mining literature on Chinese medicine and lung cancer
+  summary_en: Hunan University of Chinese Medicine listed Ying Chen and supervisor Junfeng Yan in its 2024 master’s defence notice. Look for inclusion criteria and duplicate reports. Mentions in the literature are not counts of treated patients.
+thesis-hnucm-liaoyating-integration:
+  name_en: Representing and merging knowledge of mental disorders in a TCM graph
+  summary_en: Hunan University of Chinese Medicine listed Yating Liao and supervisor Junfeng Yan in its 2025 master’s defence notice. Check how different senses of the same term are retained or reconciled across sources.
+thesis-hnucm-dongyunchun-pattern:
+  name_en: Classifying TCM patterns through multiscale feature fusion
+  summary_en: Hunan University of Chinese Medicine listed Yunchun Dong and supervisor Junfeng Yan in its 2025 master’s defence notice. Check how reference patterns were assigned, whether classes overlap and whether cases cross evaluation splits.
+thesis-hnucm-yangxiaoyan-gat:
+  name_en: Formula recommendation using graph attention networks
+  summary_en: Hunan University of Chinese Medicine listed Xiaoyan Yang and supervisor Changsong Ding · Hunan University of Chinese Medicine in its 2024 master’s defence notice. Inspect graph nodes and edges, especially whether target combinations are already visible during training.
+thesis-hnucm-zhaoziyi-contrastive:
+  name_en: Formula recommendation with graph contrastive learning
+  summary_en: Hunan University of Chinese Medicine listed Ziyi Zhao and supervisor Changsong Ding · Hunan University of Chinese Medicine in its 2025 master’s defence notice. Compare data sources, contrastive examples and candidate sets before comparing ranking metrics.
+thesis-hnucm-chengning-stroke:
+  name_en: Graph neural networks for formula combinations in ischaemic stroke research
+  summary_en: Hunan University of Chinese Medicine listed Ning Cheng and supervisor Changsong Ding · Hunan University of Chinese Medicine in its 2025 master’s defence notice. Separate recorded co-occurrence, graph predictions and independent evidence. The notice establishes the research topic alone.
+thesis-hnucm-dengyuanyuan-clusters:
+  name_en: Deep clustering of prescribing patterns in stroke records
+  summary_en: Hunan University of Chinese Medicine listed Yuanyuan Deng and supervisor Changsong Ding · Hunan University of Chinese Medicine in its 2025 master’s defence notice. Interpret a cluster only after identifying whether rows represent prescriptions, visits or people.
+thesis-hnucm-houmenghan-graph:
+  name_en: Constructing a knowledge graph of the TCM category yu bing
+  summary_en: Hunan University of Chinese Medicine listed Menghan Hou and supervisor Changfa Wei in its 2025 master’s defence notice. Use the author’s definition of yu bing. A mapping to a modern diagnosis needs separate support.
+thesis-hnucm-tanjiancong-tongue:
+  name_en: Tongue segmentation and feature extraction with deep learning
+  summary_en: Hunan University of Chinese Medicine listed Jiancong Tan and supervisor Xiaoxia Xiao in its 2024 master’s defence notice. Check how the tongue boundary was annotated and which part of the image later supplied features.
+pat-cn110134766b:
+  name_en: Word segmentation with a correction pass for historical TCM texts
+  summary_en: A language model learns from classical texts. A second pass checks its word boundaries against parts of speech and recurring phrases.
+  orgs_en:
+  - University of Science and Technology Beijing
+pat-cn110879831a:
+  name_en: Segmenting TCM phrases with entity labels
+  summary_en: Frequent phrases are grouped into categories and used to label sequences for contextual word segmentation with BERT.
+  orgs_en:
+  - Hangzhou Normal University
+pat-cn120611717b:
+  name_en: Matching contextual meaning to explicit terms in TCM classics
+  summary_en: The proposal pairs contextual representations of classical passages with explicit terms identified by a large language model.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn115688780b:
+  name_en: Character and word features for entity recognition in warm disease classics
+  summary_en: The method combines BERT character and word representations with positional cues to identify labeled spans in texts on warm diseases.
+  orgs_en:
+  - Zhejiang University
+pat-cn116701665a:
+  name_en: From scans of TCM classics to a knowledge graph
+  summary_en: The workflow turns scanned pages into text and extracts pairs of entities and their relations, addressing rare characters and classical syntax.
+  orgs_en:
+  - Binzhou Medical University
+  - Yantai Zhongke Institute of Network Technology
+pat-cn119294501a:
+  name_en: Splitting and merging nodes in a TCM knowledge graph
+  summary_en: The method labels entities and relations in classical passages and then splits or contracts graph nodes to refine how names map to concepts.
+  orgs_en:
+  - Hangzhou Normal University
+pat-cn120124733b:
+  name_en: Aligning TCM classics across periods for graph construction
+  summary_en: OCR and multimodal features align material from different periods. The system then extracts relations and proposes further links by inference.
+  orgs_en:
+  - Beijing Weihe Health Technology Co., Ltd.
+pat-cn108986911a:
+  name_en: Encoding symptoms and attributes for pattern analysis
+  summary_en: The method assigns codes for cause, location, nature and course to symptom names, then aggregates them into a comparable representation.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn106599583b:
+  name_en: A circular index for pattern attributes in TCM records
+  summary_en: A circular structure assigns record attributes to storage locations and resolves collisions when multiple entries share a location.
+  orgs_en:
+  - Nantong University
+pat-cn113744886a:
+  name_en: Mining patterns in medical cases after term normalization
+  summary_en: The method normalizes symptoms, diseases, patterns, formulas and drug names before looking for recurring combinations in case records.
+  orgs_en:
+  - Institute of Software, Chinese Academy of Sciences
+pat-kr20120108179a:
+  name_en: Reference numbers for materia medica in the Donguibogam
+  summary_en: The index uses section and category numbers to locate 1,403 entries in the Tang'aek section of the Korean classic Donguibogam.
+  orgs_en:
+  - 양승엽
+pat-kr101462317b1:
+  name_en: Graph modeling of disease progression in Korean medicine
+  summary_en: The proposal organizes information on disease courses in a database and represents transitions between states as a graph.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-us10089391b2:
+  name_en: Retrieving symptoms and concepts with a TCM ontology
+  summary_en: A parser locates symptoms in a structured document and follows relations in a TCM ontology to infer query results.
+  orgs_en:
+  - HERBMINERS INFORMATICS Ltd
+tool-ecke-zenodo:
+  name_en: ECKE extraction and offline scoring for classical Chinese medicine
+  summary_en: The archive lists corpus preparation, expert labels, saved predictions and offline scoring scripts. Rerunning every baseline requires additional implementations and weights.
+tool-stroke-ner-zenodo:
+  name_en: Materials for entity recognition in stroke cases
+  summary_en: The title lists code, data and weights for a study of augmentation and loss weighting. The public file list shows a single ZIP of about 3.13 GB.
+ds-tced-zenodo:
+  name_en: TCED clinical entity fragment database
+  summary_en: The record describes manually curated fragments of TCM clinical elements. Files are restricted. Neither the accessible sample count nor a label inventory is verified.
+ds-tcm-dxagent-record:
+  name_en: TCM-DxAgent outpatient data record
+  summary_en: The depositor describes anonymized outpatient material. The directory lists one spreadsheet although the registry marks it as a figure. A graph schema cannot be confirmed.
+ds-figshare-30816972:
+  name_en: Supplement to the fine-grained TCM symptom extraction study
+  summary_en: The version DOI resolves to one 47,450-byte DOCX file. The listing does not identify a downloadable training corpus.
+ds-lowryyyy-tcm-ner:
+  name_en: Classical text and case files for TCM entity recognition
+  summary_en: The listing includes Bencao Gangmu, Waitai Miyao and medical cases. The README identifies train5, dev5 and test5 as the entity recognition splits.
+tool-llm-chinesemedicine-ner:
+  name_en: Training and evaluation scripts for LLM-based TCM tagging
+  summary_en: The authors describe about 6,000 labeled examples across three splits. The repository lists preprocessing, training, evaluation and a fine-tuning weight file.
+tool-zhongyi-ner2:
+  name_en: GuwenBERT span extraction for medical classics
+  summary_en: The project describes a GuwenBERT encoder with a pointer network. The listing includes conversion, splitting, annotation examples and test code.
+tool-xiaomile-bencao:
+  name_en: A Bencao Gangmu question answering project
+  summary_en: The project turns Bencao Gangmu entries into questions and answers. The listing includes table conversion, train/test splitting and two InternLM training configurations.
+hf-croaker3-hwtcm-shennong:
+  name_en: Croaker3/Qwen3-4B-hwtcm-shennong
+  summary_en: The listing contains one Q4_K_M GGUF file of about 2.50 GB. Metadata identifies the Qwen3 architecture. Training data, evaluation and license remain unverified.
+hf-sijiasijia-tcm-rag:
+  name_en: sijiasijia/TCM-rag-qwen2.5-7b
+  summary_en: The model card specifies Qwen2.5-7B-Instruct as the base. The roughly 323 MB weight update requires a matching copy of that base model.
+hf-elonyi-qwen-zhongyi:
+  name_en: ElonYi/Qwen2.5-7B-zhongyi
+  summary_en: This revision lists one weight update and four GGUF variants at BF16, Q4_K_M, Q5_K_M and Q8_0. The declared base is an Unsloth four-bit Qwen2.5-7B release.
+hf-zyc-tcm-grpo:
+  name_en: zyc-zju/TCM-1.5B-GRPO
+  summary_en: The card names Qwen2.5-1.5B-Instruct as the base and includes a GRPO training tag. The listing has one weight file of about 3.09 GB.
+hf-danielli-tcm-sft:
+  name_en: danielli2003/llama3.2-3b-tcm-sft
+  summary_en: The card names an Unsloth Llama-3.2-3B-Instruct base. Two weight shards totaling about 6.43 GB form a single checkpoint.
+ds-ksh-tcm-herbs:
+  name_en: ksh-nyp/tcm-qna
+  summary_en: The pinned release lists one CSV, TCMHerbsKnowledgeBase.csv, of about 268 KB. Entry counts, provenance and the presence of question-answer pairs remain unverified.
+ds-aunaun-tcm-sft:
+  name_en: aunaun/TCM_SFT_dataset
+  summary_en: One merged JSONL file of about 17.24 MB is listed. The author tags the release as traditional Chinese medicine. Separate training, validation and test files are not listed.
+ds-aireduces-tcm:
+  name_en: aireduces/tcm_data
+  summary_en: The listing contains train.json and test.json. Matching file identifiers for both also appear in another collection of Chinese medicine materials.
+paper-doi-fcd567d678ef:
+  name_en: Research on entity recognition of Chinese medical case text for stroke disease by integrating data enhancement and loss weighting
+  summary_en: The preprint compares 16 variants for extraction in stroke cases. The authors report a best macro F1 of 87.88% with augmentation and loss reweighting.
+paper-doi-12e7ef4f31c9:
+  name_en: Automatic Recognition of Special Language Phenomena in Shanghan Lun (Treatise on Febrile Diseases)—Part-of-Speech and Syntax Analysis of Inverted Sentences and Omitted Sentences
+  summary_en: The paper considers inversion and ellipsis in Shanghan Lun, tracing sources of segmentation and parsing errors and discussing the limits of rule-based analysis.
+paper-doi-5e2678e49c7f:
+  name_en: Translating TCM terms into English with evidence from an industry corpus
+  summary_en: A company terminology corpus illustrates inconsistent English renderings. The paper discusses term classification and a maintained translation resource.
+paper-doi-d75eff4d823b:
+  name_en: 'Traditional Chinese Medicine, Translation, and Technology: A Framework for the Development of a Chinese-English Parallel Corpus of Medical Manuscripts in Dunhuang'
+  summary_en: This paper proposes an online Chinese–English parallel corpus of medical manuscripts from Dunhuang. Downloadable files and alignment granularity remain unverified.
+paper-doi-89419307f3d0:
+  name_en: 'Searching for a New Path to Research on Basic Theory of Korean Medicine: Metaphorical Understanding of Korean Medicine Theories and Terminologies'
+  summary_en: The paper uses conceptual metaphor to examine how Korean medicine draws on observations of nature to describe the body and illness.
+paper-doi-3de01ac5d546:
+  name_en: 'ANeTCM: A Novel MRC Framework for Traditional Chinese Medicine Named Entity Recognition'
+  summary_en: ANeTCM continues RoBERTa pretraining on TCM cases, formulates tagging as reading comprehension and evaluates class imbalance on two datasets.
+paper-doi-6a877053b432:
+  name_en: Research on Named Entity Recognition of Traditional Chinese Medicine Text Based on RoBERTa-BiLSTM-CRF
+  summary_en: The study combines RoBERTa, a bidirectional sequence model and a conditional random field to extract terms from medicine instructions. The reported F1 is 86.25%.
+paper-doi-19a277db58b0:
+  name_en: A Dynamic Optimization-Based Ensemble Learning Method for Traditional Chinese Medicine Named Entity Recognition
+  summary_en: The ensemble assigns greater attention to difficult examples. The authors report an F1 increase of 0.56 over BERT-BiLSTM-CRF.
+paper-doi-22b20ed16abf:
+  name_en: Improving Distantly-Supervised Named Entity Recognition for Traditional Chinese Medicine Text via a Novel Back-Labeling Approach
+  summary_en: Dictionary supervision can leave real terms unlabeled. The paper examines a back-labeling strategy to recover some missing mentions.
+paper-doi-43d6ca4ed1ad:
+  name_en: Research on Named Entity Recognition in Traditional Chinese Medicine Herbal Texts
+  summary_en: The team built a BIO-tagged herbal corpus and evaluated BERT. Reported precision was 71.49%, recall 72.33% and F1 71.91%.
+paper-doi-ad043bf9dfd2:
+  name_en: Research on Entity Recognition in Traditional Chinese Medicine Diet
+  summary_en: The study tests conditional random fields on a diet therapy corpus, examining sentence structure and corpus expansion when identifying manifestations and pattern information.
+paper-doi-f637ebbcd113:
+  name_en: Research on Named Entity Recognition of Traditional Chinese Medicine Electronic Medical Records
+  summary_en: This proceedings chapter concerns named entity recognition in TCM electronic records. Publication details are available. Corpus size and per-class results still need verification.
+paper-doi-3ad8d1ca4724:
+  name_en: A NLP Application of Automated Symptom Information Extraction from TCM Medical Cases
+  summary_en: The authors compare TF-IDF and Word2vec with a case dictionary and report better symptom extraction with Word2vec for the heart-related cases studied.
+paper-doi-7442248f585b:
+  name_en: Few-Shot Joint Extraction of Entity-Relation Triples in the Domain of Ancient Chinese Medical Texts
+  summary_en: A prototype network combines entity and relation cues at multiple levels to extract several triples from a passage in a purpose-built classical medicine corpus.
+paper-doi-41d9098a9ad0:
+  name_en: Automatic Extraction of Clinical Symptoms in Traditional Chinese Medicine for Electronic Medical Records
+  summary_en: The authors separate symptom cores, acquisition methods and attributes in records on tympanites from one hospital. They report separate F1 values by stage.
+paper-doi-64f3f65b4225:
+  name_en: Traditional Chinese medicine entity relation extraction based on CNN with segment attention
+  summary_en: The paper studies relation extraction with convolution and segment attention. Bibliographic details are verified. Splits and numerical results require the full report.
+paper-doi-41af3f4c0c10:
+  name_en: Enhancing Traditional Chinese Medicine Information Extraction Using Instruction-Tuned Large Models
+  summary_en: This proceedings chapter studies instruction tuning for TCM information extraction. The base model, training data and scores remain to be checked against the full text.
+paper-pmid-17631797:
+  name_en: Study on knowledge discovery in traditional Chinese medical case records
+  summary_en: This editorial discusses knowledge discovery from medical case records and how the way they are written affects study design.
+paper-pmid-40350856:
+  name_en: Medication rules of Astragali Radix in ancient Chinese medical books based on "disease-medicine-dose" pattern
+  summary_en: The authors organize 2,297 formulas containing Astragali Radix to examine historical indications, co-occurring ingredients and recorded amounts.
+paper-pmid-41396966:
+  name_en: 'AnnoTCM: An Annotation Tool for Multimodal Metabolite-Phenotype Integration in Decoding Bioactive Compounds of Traditional Chinese Medicine'
+  summary_en: AnnoTCM connects high-content cellular phenotyping with untargeted metabolomics to annotate candidate signals in TCM research.
+paper-pmid-40057235:
+  name_en: NLP-driven integration of electrophysiology and traditional Chinese medicine for enhanced diagnostics and management of postpartum pain
+  summary_en: The paper combines patient descriptions, medical records and TCM notes with electrophysiological features and reports regression errors in postpartum pain research.
+paper-pmid-40101083:
+  name_en: 'Analysis of acupoint selection rules of acupuncture and moxibustion in ancient medical books for the treatment of somnolence: A review'
+  summary_en: This review searches historical texts for somnolence, structures bibliographic and acupoint fields and examines frequency and co-occurrence.
+paper-pmid-37235489:
+  name_en: Review of Mammary Gland Hyperplasia in Classical Chinese Medical Literature
+  summary_en: The review compares historical disease labels and accounts of causes, mechanisms and approaches in classical medical writing on mammary gland hyperplasia.
+paper-pmid-32705838:
+  name_en: Exploration on the rules of acupoints selection for phlegm disorder treated with acupuncture and moxibustion based on ancient literature study
+  summary_en: The study organizes points, channels and combinations in historical acupuncture passages on phlegm patterns and summarizes their frequencies.
+paper-pmid-26964186:
+  name_en: Acupoints selection rules analysis of ancient acupuncture for urinary incontinence based on data mining technology
+  summary_en: The authors compiled 356 historical entries involving 41 acupoints with 364 mentions in total, then explored patterns in the records.
+paper-pmid-26571908:
+  name_en: Rules of acupoints combination of ancient acupuncture for Xiaoke based on data mining technology
+  summary_en: The authors compile historical acupuncture material on Xiaoke and apply association analysis across grouped subsets.
+paper-pmid-19213353:
+  name_en: English translation of the title of ancient Chinese medical books and documents
+  summary_en: The paper discusses how English titles of classical Chinese medical works can convey subject matter, key terms and cultural meaning for cross-language discovery.
+paper-pmid-41508219:
+  name_en: Study on law of syndrome differentiation and treatment of epilepsy and discovery of effective prescriptions based on ancient medical records
+  summary_en: The study separates 77 historical accounts during seizures from 29 between seizures, extracting attributes such as nature, location and emotional factors.
+paper-doi-ae8eb837194c:
+  name_en: Indexing the case records of Wang Xugao for a knowledge graph
+  summary_en: The team converts indexed material into structured records and builds a Neo4j graph. The authors report 5,153 knowledge elements and 510 semantic associations.
+paper-doi-7499716fe94e:
+  name_en: Recognizing entities in Shanghan Lun with relative position attention
+  summary_en: The model incorporates relative positions when finding entities in Shanghan Lun. Reported precision was 88.48%, recall 88.00% and F1 88.24% on the study corpus.
+paper-doi-06659af53077:
+  name_en: A review of knowledge extraction from classical Chinese medical texts
+  summary_en: The review organizes work on identifying terms and their relations. It considers consistent annotation, broader entity types and knowledge about procedures.
+paper-doi-b2c07f305103:
+  name_en: A layered representation of knowledge in TCM case records
+  summary_en: The paper applies a five-level knowledge structure to case material and discusses how different layers could support practice, teaching and research.
+paper-doi-28c4d7880901:
+  name_en: Designing a management and service platform for clinical TCM data
+  summary_en: The authors describe architecture, services and data safeguards for integrating clinical material across hospital systems.
+paper-sinomed-2025441516:
+  name_en: Structured annotation of historical cases from the Xin’an medical tradition
+  summary_en: The paper covers 7,621 Xin’an cases. Independent annotation and iterative review of machine suggestions led to 19 entity types and 17 relation types.
+paper-doi-a9bc4ed86181:
+  name_en: AI-assisted organization and retrieval of Xin’an medical cases
+  summary_en: The team structures Xin’an medical cases, extracts relations, builds a graph and uses LangChain to connect a language model to the local collection.
+paper-doi-9e6fa7e045d9:
+  name_en: Dictionary and rule features in entity recognition for classical cases
+  summary_en: The team annotated 2,384 Xin’an cases and combined dictionary and rule features with RoBERTa-BiLSTM-CRF for boundary and type recognition.
+paper-doi-9f050f366688:
+  name_en: Radical features for BERT-BiLSTM-CRF in TCM cases
+  summary_en: The model adds Chinese radical information to BERT-BiLSTM-CRF. The paper reports test F1 of 84.81% and compares variants without radical features.
+paper-doi-49d20163928c:
+  name_en: Graph-backed question answering about Xin’an medical practitioners
+  summary_en: The graph covers 1,028 Xin’an practitioners. A first prompt generates a Cypher query and a second prompt turns the retrieved facts into an answer.
+paper-doi-27e8ae053d61:
+  name_en: Combining graph retrieval with a language model for questions on TCM literature about Parkinson’s disease
+  summary_en: The study organizes 674 case texts into a graph of 2,188 nodes and 6,506 relations, combining retrieval with a tuned ChatGLM4 model.

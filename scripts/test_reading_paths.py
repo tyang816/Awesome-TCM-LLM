@@ -1,0 +1,64 @@
+"""Regression checks on generated views of the public catalogue."""
+import json
+import re
+import unittest
+
+import build_readme as build
+
+
+class TopicGuides(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        rows = json.loads(build.CATALOG_JSON.read_text(encoding="utf-8"))["items"]
+        cls.index = {x["id"]: x for x in rows}
+        cls.buckets = build.classify_items(rows)
+
+    def test_two_language_topic_views_cover_one_partition(self):
+        ids = []
+        for key, _name, _label, _hint in build.PAPER_SPECS:
+            expected = self.buckets[key]
+            ids.extend(x["id"] for x in expected)
+            for lang in ("zh", "en"):
+                name = build.paper_filename(key, lang)
+                root = build.ROOT / "wiki"
+                index = (root / ("Papers.md" if lang == "zh" else "Papers_EN.md")).read_text(encoding="utf-8")
+                self.assertIn(f"]({name})", index)
+                page = (root / name).read_text(encoding="utf-8")
+                self.assertEqual(len(re.findall(r"^- ", page, re.M)), len(expected), name)
+                self.assertIn(build.paper_guide(key, lang), page)
+                self.assertEqual(page.count("<details>"), page.count("</details>"))
+                self.assertCountEqual(re.findall(r'#year-([^)]+)\)', page), re.findall(r'name="year-([^"]+)"', page))
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertGreater(len(ids), 2000)
+
+    def test_task_groups_match_and_include_both_walkthroughs(self):
+        counts = []
+        for name, word in (("README.md", "个问题"), ("README_EN.md", "questions")):
+            text = (build.ROOT / name).read_text(encoding="utf-8")
+            groups = re.findall(r"<summary>.*?· (\d+) " + word + "</summary>", text)
+            self.assertEqual(len(groups), len(build.TASK_AREAS))
+            counts.append(groups)
+            self.assertIn("/topics/medchatzh/", text)
+            self.assertIn("/topics/entity-recognition/", text)
+        self.assertEqual(*counts)
+
+    def test_entity_citation_export(self):
+        ris, bib = build.entity_bibliography(self.index)
+        for suffix, body in (("ris", ris), ("bib", bib)):
+            path = build.ROOT / f"data/citations/tcm-entity-recognition.{suffix}"
+            self.assertEqual(path.read_text(encoding="utf-8"), body)
+        self.assertEqual(len(build.ENTITY_READING_IDS), 12)
+        self.assertEqual(ris.count("TY  - JOUR"), 12)
+        self.assertEqual(ris.count("DO  - "), 11)
+        self.assertIn("AN  - 2025441516", ris)
+        self.assertEqual(bib.count("@article{"), 12)
+        for key in build.ENTITY_READING_IDS:
+            paper = self.index[key]
+            self.assertIn("TI  - " + paper["paper_title"], ris)
+            self.assertIn("@article{" + key + ",", bib)
+        self.assertIn("{{张璐瑶} and {束建华}", bib)
+
+    def test_missing_bylines_fail_before_publication(self):
+        k = build.ENTITY_READING_IDS[0]
+        with self.assertRaises(ValueError):
+            build.entity_bibliography({**self.index, k: dict(self.index[k], authors=[])})

@@ -1,27 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this curated list, please cite it as below."
+message: "Cite this catalogue with the commit and access date. Cite the original creators separately for works used in your research."
 title: "Awesome-TCM-LLM"
 authors:
   - family-names: Tan
     given-names: Yang
+    website: "https://tyang816.github.io/"
     orcid: "https://orcid.org/0009-0004-7261-1705"
 url: "https://github.com/tyang816/Awesome-TCM-LLM"
 repository-code: "https://github.com/tyang816/Awesome-TCM-LLM"
-related-identifiers:
+identifiers:
   - type: url
     value: "https://tcmlm.cn/"
-    description: "TCM models, data, papers, and patents (official site)"
-  - type: url
-    value: "https://tyang816.github.io/zh/"
-    description: "Author homepage (Chinese)"
-  - type: url
-    value: "https://tyang816.github.io/"
-    description: "Author homepage (English)"
+    description: "Companion research portal with cross-references and versioned coverage reports."
 license: MIT
 type: dataset
 abstract: >-
-  A curated list of open Traditional Chinese Medicine models, datasets,
-  papers, and patents, plus a few related Chinese medical resources.
+  A bilingual catalogue of Traditional Chinese Medicine research on AI,
+  including models, datasets, articles, patents and standards. Access and
+  reuse conditions vary by source. The repository license does not extend
+  to linked third-party work.
 keywords:
   - 中医大模型
   - 开源中医

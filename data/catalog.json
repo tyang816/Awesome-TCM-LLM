@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Awesome-TCM-LLM",
-    "title_zh": "开源中医模型、数据、论文、专利",
-    "description_zh": "开源中医模型、数据、论文、专利精选，并收录中医药人工智能导师与专家常查资料。",
-    "description_en": "Curated open TCM models, datasets, papers, and patents, plus TCM–AI supervisors and expert reference materials.",
+    "title_zh": "中医药人工智能研究资料库",
+    "description_zh": "汇集中医药 AI 论文、数据、模型、专利、导师和标准的公开题录。访问条件和使用许可依原始来源而定。",
+    "description_en": "Public references for TCM AI papers, datasets, models, patents, supervisors and standards. Access and reuse terms vary by source.",
     "repo_url": "https://github.com/tyang816/Awesome-TCM-LLM",
     "portal_url": "https://tcmlm.cn/",
     "updated_at": "2026-12-29",
@@ -4107,13 +4107,14 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "related_ids": [
         "paper-aiad-syndrome",
         "chen2021-herbal-group-hann",
         "hist-2010-text-mining-for-traditional-",
         "paper-pmid-40997298",
-        "paper-pmid-38101119"
+        "paper-pmid-38101119",
+        "paper-doi-41d9098a9ad0"
       ]
     },
     {
@@ -5569,7 +5570,7 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "related_ids": [
         "surv-qu2024",
         "surv-sun2026-generative",
@@ -5588,7 +5589,8 @@
         "paper-pmid-40168944",
         "paper-pmid-36777631",
         "paper-doi-5736c449f5c0",
-        "paper-doi-264b9ae72ca2"
+        "paper-doi-264b9ae72ca2",
+        "paper-doi-64f3f65b4225"
       ]
     },
     {
@@ -5691,7 +5693,7 @@
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "paper_title": "Constructing fine-grained entity recognition corpora based on clinical records of traditional Chinese medicine",
       "doi": "10.1186/s12911-020-1079-2",
       "pmid": "32252745",
@@ -5726,7 +5728,9 @@
         "paper-doi-9b551364d0a0",
         "paper-pmid-25159995",
         "hf-hwtcmner",
-        "patent-cn117708338a"
+        "patent-cn117708338a",
+        "paper-doi-19a277db58b0",
+        "paper-doi-f637ebbcd113"
       ]
     },
     {
@@ -8681,7 +8685,8 @@
       "links": {
         "数据集": "https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset",
         "生成方法": "https://huggingface.co/michaelwzhu/ShenNong-TCM-LLM",
-        "知识图谱": "https://github.com/ywjawmw/TCM_KG"
+        "知识图谱": "https://github.com/ywjawmw/TCM_KG",
+        "原版目录": "https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset/tree/7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718"
       },
       "type": "dataset",
       "year": 2023,
@@ -8691,7 +8696,7 @@
         {
           "repo": "michaelwzhu/ShenNong_TCM_Dataset",
           "revision": "7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718",
-          "checked_at": "2026-12-27",
+          "checked_at": "2026-12-29",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "data-files"
@@ -8700,7 +8705,7 @@
       "source_revision": "7356f4f786b87c6bcb3c38d8b6d4b5e75aadb718",
       "license_note": "The original dataset card lists Apache-2.0. A mirror lists AFL-3.0 for the same data file. Use the original source to check terms and verify underlying rights separately.",
       "access": "public-files",
-      "access_checked_at": "2026-12-27",
+      "access_checked_at": "2026-12-29",
       "source_file": {
         "filename": "ChatMed_TCM-v0.2.json",
         "size_bytes": 110482165,
@@ -8762,7 +8767,8 @@
         "shennong-tcm-llm",
         "hf-deepseek-r1-qwen-tcm-jasonxt",
         "ds-baize-corpus",
-        "hf-cptlight-shennong"
+        "hf-cptlight-shennong",
+        "ds-aunaun-tcm-sft"
       ]
     },
     {
@@ -20057,17 +20063,18 @@
       "type": "dataset",
       "year": 2024,
       "section": "临床结构化 / 处方",
-      "summary_zh": "来源于《当代名老中医典型医案集》的当代名老中医门诊病案，数据卡写明每案含病情描述、辨证论治思路和治疗方药。",
+      "summary_zh": "项目说明资料来自《当代名老中医典型医案集》，含病情、辨证思路和方药。另有三个目录列出与原版指纹相同的表格。",
       "tags": [
         "clinical",
         "cases",
         "prescription"
       ],
       "links": {
-        "数据集": "https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors"
+        "数据集": "https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors",
+        "原版目录": "https://huggingface.co/datasets/TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors/tree/57d088e30e780ba76b651a6807e23a15fd418027"
       },
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "venue": "Hugging Face",
       "orgs": [
         "TCMLM"
@@ -20076,7 +20083,7 @@
         {
           "repo": "TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors",
           "revision": "57d088e30e780ba76b651a6807e23a15fd418027",
-          "checked_at": "2026-12-28",
+          "checked_at": "2026-12-29",
           "gated": false,
           "listing": "data-files"
         }
@@ -20084,7 +20091,10 @@
       "source_revision": "57d088e30e780ba76b651a6807e23a15fd418027",
       "license_note": "HF metadata for TCMLM/real_clinical_cases_of_Famous_Old_TCM_Doctors has no specific licence tag. Check upstream terms separately.",
       "access": "public-files",
-      "access_checked_at": "2026-12-28"
+      "access_checked_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-127-2025"
+      ]
     },
     {
       "id": "ds-tcmle",
@@ -20375,15 +20385,16 @@
       "type": "dataset",
       "year": 2024,
       "section": "指令/对话数据集",
-      "summary_zh": "数据卡写明这是非网络来源的高质量中医指令微调数据的一部分，仓库文件为 TCM19W_Part1.json。",
+      "summary_zh": "登记的是中医微调资料的第一部分，文件名 TCM19W_Part1.json。另两处相同文件已按指纹核对，不计作新数据。",
       "tags": [
         "sft"
       ],
       "links": {
-        "数据集": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT"
+        "数据集": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT",
+        "原版目录": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT/tree/ce24eb8819aa86316ae70e398864fd16d7c8a817"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "venue": "Hugging Face",
       "orgs": [
         "cduoduo"
@@ -20392,7 +20403,7 @@
         {
           "repo": "cduoduo/TCM_19W_DataSet-SFT",
           "revision": "ce24eb8819aa86316ae70e398864fd16d7c8a817",
-          "checked_at": "2026-12-27",
+          "checked_at": "2026-12-29",
           "gated": false,
           "declared_license": "apache-2.0",
           "listing": "data-files"
@@ -20401,11 +20412,12 @@
       "source_revision": "ce24eb8819aa86316ae70e398864fd16d7c8a817",
       "license_note": "HF metadata for cduoduo/TCM_19W_DataSet-SFT lists apache-2.0. Check upstream terms separately.",
       "access": "sample",
-      "access_checked_at": "2026-12-27",
+      "access_checked_at": "2026-12-29",
       "related_ids": [
         "hf-tcmconverse-4b-sft",
         "hf-tcmconverse-7b-sft",
-        "hf-tcmconverse-14b-sft"
+        "hf-tcmconverse-14b-sft",
+        "ds-aireduces-tcm"
       ]
     },
     {
@@ -24303,7 +24315,7 @@
         "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40946676/"
       },
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "doi": "10.1016/j.compbiomed.2025.111081",
       "paper_title": "Understanding clinical decision-making in traditional East Asian medicine through dimensionality reduction: An empirical investigation",
       "authors": [
@@ -24320,7 +24332,8 @@
       "volume": "197",
       "article_number": "111081",
       "related_ids": [
-        "paper-pmid-41286823"
+        "paper-pmid-41286823",
+        "paper-doi-12e7ef4f31c9"
       ]
     },
     {
@@ -24618,7 +24631,10 @@
         "DOI": "https://doi.org/10.1186/s12911-025-03257-4"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "ds-figshare-30816972"
+      ]
     },
     {
       "id": "icd11-tm-snomed",
@@ -26780,7 +26796,7 @@
         "数据": "https://zenodo.org/records/21889089"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "source_revision": "10.5281/zenodo.21889089",
       "access": "public-files",
       "license_note": "cc-by-4.0 per deposit metadata. Check individual components and upstream terms separately.",
@@ -26788,7 +26804,10 @@
       "declared_licenses": [
         "cc-by-4.0"
       ],
-      "listed_files": 1
+      "listed_files": 1,
+      "related_ids": [
+        "paper-doi-7499716fe94e"
+      ]
     },
     {
       "id": "ds-shanghan-five-kg",
@@ -32200,7 +32219,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "湖北中医药大学研究员、博士生导师，中医药大数据知识工程研究院执行院长。做中医药信息学和临床大数据知识工程。院校简介分别列出中医药信息学学科建设、湖北省中医药信息研究中心和大数据知识工程研究院的工作。",
+      "summary_zh": "湖北中医药大学研究员、博士生导师，中医药大数据知识工程研究院执行院长。做中医药信息学和临床大数据知识工程。院校简介分别列出中医药信息学学科建设、湖北省中医药信息研究中心和大数据知识工程研究院的工作。参与临床数据平台与病案知识结构研究。",
       "orgs": [
         "湖北中医药大学"
       ],
@@ -32212,10 +32231,14 @@
         "主页": "https://xxy.hbucm.edu.cn/info/1491/11342.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "supervision_level": "doctoral",
       "supervision_source": "https://xxy.hbucm.edu.cn/info/1491/11342.htm",
-      "supervision_checked_at": "2026-12-27"
+      "supervision_checked_at": "2026-12-27",
+      "related_ids": [
+        "paper-doi-b2c07f305103",
+        "paper-doi-28c4d7880901"
+      ]
     },
     {
       "id": "person-yan-junfeng",
@@ -32232,16 +32255,21 @@
         "university"
       ],
       "links": {
-        "主页": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm"
+        "主页": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm",
+        "2024 答辩": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm",
+        "2025 答辩": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "supervision_level": "doctoral",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm",
       "supervision_checked_at": "2026-12-28",
       "related_ids": [
         "patent-cn117591655a",
-        "patent-cn114996477a"
+        "patent-cn114996477a",
+        "thesis-hnucm-chenying-literature",
+        "thesis-hnucm-liaoyating-integration",
+        "thesis-hnucm-dongyunchun-pattern"
       ]
     },
     {
@@ -32259,15 +32287,17 @@
         "university"
       ],
       "links": {
-        "主页": "https://xxgc.hnucm.edu.cn/info/1036/3990.htm"
+        "主页": "https://xxgc.hnucm.edu.cn/info/1036/3990.htm",
+        "2025 答辩": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "supervision_level": "masters",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3990.htm",
       "supervision_checked_at": "2026-12-28",
       "related_ids": [
-        "patent-cn114996477a"
+        "patent-cn114996477a",
+        "thesis-hnucm-houmenghan-graph"
       ]
     },
     {
@@ -35112,10 +35142,11 @@
         "2024 答辩": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm",
         "方剂表示研究": "https://doi.org/10.1007/s11042-023-14701-w",
         "补益方分类": "https://pubmed.ncbi.nlm.nih.gov/35597515/",
-        "中药推荐": "https://pubmed.ncbi.nlm.nih.gov/37257707/"
+        "中药推荐": "https://pubmed.ncbi.nlm.nih.gov/37257707/",
+        "2025 答辩": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "supervision_level": "doctoral",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1012/6209.htm",
       "supervision_checked_at": "2026-12-27",
@@ -35172,7 +35203,11 @@
         "paper-pmid-35003231",
         "paper-pmid-29600663",
         "patent-cn115050481b",
-        "patent-cn119517319b"
+        "patent-cn119517319b",
+        "thesis-hnucm-yangxiaoyan-gat",
+        "thesis-hnucm-zhaoziyi-contrastive",
+        "thesis-hnucm-chengning-stroke",
+        "thesis-hnucm-dengyuanyuan-clusters"
       ]
     },
     {
@@ -35181,7 +35216,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "湖南中医药大学信息科学与工程学院教授、硕士生导师。做机器视觉和中医智能诊断设备。",
+      "summary_zh": "湖南中医药大学信息科学与工程学院教授、硕士生导师。研究机器视觉与智能诊断设备，也参与利用汉字部首识别医案术语的研究。",
       "orgs": [
         "湖南中医药大学信息科学与工程学院"
       ],
@@ -35190,13 +35225,18 @@
         "university"
       ],
       "links": {
-        "主页": "https://xxgc.hnucm.edu.cn/info/1036/3987.htm"
+        "主页": "https://xxgc.hnucm.edu.cn/info/1036/3987.htm",
+        "2024 答辩": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "supervision_level": "masters",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3987.htm",
-      "supervision_checked_at": "2026-12-26"
+      "supervision_checked_at": "2026-12-26",
+      "related_ids": [
+        "thesis-hnucm-tanjiancong-tongue",
+        "paper-doi-9f050f366688"
+      ]
     },
     {
       "id": "person-liu-qingping",
@@ -35213,15 +35253,18 @@
         "university"
       ],
       "links": {
-        "主页": "https://xxgc.hnucm.edu.cn/info/1036/3985.htm"
+        "主页": "https://xxgc.hnucm.edu.cn/info/1036/3985.htm",
+        "2024 答辩": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
       },
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "supervision_level": "masters",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3985.htm",
       "supervision_checked_at": "2026-12-28",
       "related_ids": [
-        "patent-cn117591655a"
+        "patent-cn117591655a",
+        "thesis-hnucm-zhanglunlun-chest",
+        "thesis-hnucm-rengao-sleep"
       ]
     },
     {
@@ -38665,7 +38708,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "合肥。安徽中医药大学医药信息工程学院院长、教授、博士生导师。做中医药数据挖掘和医药大数据与人工智能。",
+      "summary_zh": "合肥。安徽中医药大学医药信息工程学院院长、教授、博士生导师。做中医药数据挖掘和医药大数据与人工智能。参与新安医案实体识别和知识库问答研究。",
       "orgs": [
         "安徽中医药大学医药信息工程学院"
       ],
@@ -38677,7 +38720,11 @@
         "主页": "https://xxgc.ahtcm.edu.cn/info/1821/53623.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-9e6fa7e045d9",
+        "paper-doi-a9bc4ed86181"
+      ]
     },
     {
       "id": "person-li-guoxin",
@@ -38705,7 +38752,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "合肥。安徽中医药大学教授、硕士生导师。主持知识图谱和大模型驱动的新安医家智能辅助诊疗系统。",
+      "summary_zh": "合肥。安徽中医药大学教授、硕士生导师。主持知识图谱和大模型驱动的新安医家智能辅助诊疗系统。论文涉及医案标注和医家问答。",
       "orgs": [
         "安徽中医药大学"
       ],
@@ -38714,10 +38761,16 @@
         "university"
       ],
       "links": {
-        "主页": "https://yjsb.ahtcm.edu.cn/info/2071/41961.htm"
+        "主页": "https://yjsb.ahtcm.edu.cn/info/2071/41961.htm",
+        "学院简介": "https://xxgc.ahtcm.edu.cn/info/1821/53793.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-9e6fa7e045d9",
+        "paper-doi-49d20163928c",
+        "paper-doi-a9bc4ed86181"
+      ]
     },
     {
       "id": "person-zhang-helin",
@@ -85954,15 +86007,16 @@
       ],
       "venue": "IEEE DataPort",
       "year": 2026,
-      "summary_zh": "作者报告从 6,819 份医案中标出 221,318 个实体，分为 11 类。适合研究中医术语抽取和专家标注分歧。已核对项目页和 DOI，完整文件的访问条件待核。",
-      "verified_at": "2026-12-28",
+      "summary_zh": "IEEE 项目报告 6,819 份医案、221,318 个实体和 11 类标签。另一个同名目录列出训练、验证和测试文本，尚未核实两者是否是同一版本。",
+      "verified_at": "2026-12-29",
       "links": {
         "DOI": "https://doi.org/10.21227/s6sh-nc79",
-        "数据集": "https://ieee-dataport.org/documents/tcmner2026"
+        "数据集": "https://ieee-dataport.org/documents/tcmner2026",
+        "同名目录（对应待核）": "https://huggingface.co/datasets/TCMNER/TCMNER2026/tree/b05ff09ef12303c5e3d546af5324ceeb889e3c1d"
       },
       "access": "project-catalogue",
       "license_note": "The DOI record lists CC BY 4.0. Verify file access, casebook rights, consent and privacy requirements separately.",
-      "access_checked_at": "2026-12-27",
+      "access_checked_at": "2026-12-29",
       "doi": "10.21227/s6sh-nc79",
       "declared_licenses": [
         "cc-by-4.0"
@@ -85974,7 +86028,8 @@
         "Chuipu Cai"
       ],
       "related_ids": [
-        "hf-hwtcmner"
+        "hf-hwtcmner",
+        "expert-ciatcm-100-2023"
       ]
     },
     {
@@ -98204,7 +98259,7 @@
       "priority_date": "2022-04-28",
       "filing_date": "2023-03-23",
       "publication_date": "2026-01-28",
-      "family_checked_at": "2026-12-27",
+      "family_checked_at": "2026-12-29",
       "original_title": "脈波情報処理装置、脈波情報処理方法および脈波情報処理プログラム",
       "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
       "inventors": [
@@ -98231,8 +98286,11 @@
           "source": "https://patents.google.com/patent/WO2023210217A1/en"
         }
       ],
-      "verified_at": "2026-12-27",
-      "status": "published"
+      "verified_at": "2026-12-29",
+      "status": "published",
+      "related_ids": [
+        "patent-jp7807837b2"
+      ]
     },
     {
       "id": "patent-jp7807837b2",
@@ -98256,7 +98314,7 @@
       "priority_date": "2022-04-28",
       "filing_date": "2023-03-23",
       "publication_date": "2026-01-28",
-      "family_checked_at": "2026-12-27",
+      "family_checked_at": "2026-12-29",
       "original_title": "脈波情報処理装置、脈波情報処理方法および脈波情報処理プログラム",
       "license_note": "Bibliographic records and original notes only. Check the applicable register for current status and claims. A publication does not establish permission to use the invention or clinical performance.",
       "inventors": [
@@ -98283,8 +98341,11 @@
           "source": "https://patents.google.com/patent/WO2023210219A1/en"
         }
       ],
-      "verified_at": "2026-12-27",
-      "status": "published"
+      "verified_at": "2026-12-29",
+      "status": "published",
+      "related_ids": [
+        "patent-jp7807836b2"
+      ]
     },
     {
       "id": "paper-pmid-22101128",
@@ -152473,14 +152534,14 @@
         "模型配置": "https://huggingface.co/Monor/hwtcmner/blob/d61d95ac41ef68d455a0571ac7d6b96dbb6f7299/config.json"
       },
       "access": "public-weights",
-      "access_checked_at": "2026-12-28",
+      "access_checked_at": "2026-12-29",
       "license_note": "The card lists Apache-2.0. Check the training corpus separately.",
       "source_revision": "d61d95ac41ef68d455a0571ac7d6b96dbb6f7299",
       "hf_releases": [
         {
           "repo": "Monor/hwtcmner",
           "revision": "d61d95ac41ef68d455a0571ac7d6b96dbb6f7299",
-          "checked_at": "2026-12-28",
+          "checked_at": "2026-12-29",
           "gated": false,
           "listing": "weights",
           "short_label": "模型",
@@ -152489,11 +152550,19 @@
         }
       ],
       "status": "published",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "related_ids": [
         "tcm-clinical-ner",
         "ds-tcmner2026",
-        "paper-pmid-41649195"
+        "paper-pmid-41649195",
+        "expert-ciatcm-098-2023"
+      ],
+      "file_manifest": [
+        {
+          "name": "pytorch_model.bin",
+          "bytes": 422766001,
+          "lfs_sha256": "0845ff75b9c5688d857049660691bca57fd8c5e67559f294b0e307a539115717"
+        }
       ]
     },
     {
@@ -203578,6 +203647,4253 @@
       "verified_at": "2026-12-29",
       "related_ids": [
         "expert-openfda-drug-events"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-097-2023",
+      "name": "T/CIATCM 097—2023 中医药科学数据汇交信息基本数据集",
+      "original_title": "中医药科学数据汇交信息基本数据集",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2023,
+      "date": "2023.07.15",
+      "standard_number": "T/CIATCM 097—2023",
+      "publication_date": "2023-07-15",
+      "effective_date": "2023-08-01",
+      "summary_zh": "整理科研项目交付数据时应保留的说明信息。适合核对一项研究提交了哪些材料，以及将来怎样找到对应版本。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODM%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-102-2023",
+        "paper-doi-28c4d7880901"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-098-2023",
+      "name": "T/CIATCM 098—2023 中医药文本数据命名实体信息分类与代码",
+      "original_title": "中医药文本数据命名实体信息分类与代码",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2023,
+      "date": "2023.07.15",
+      "standard_number": "T/CIATCM 098—2023",
+      "publication_date": "2023-07-15",
+      "effective_date": "2023-08-01",
+      "summary_zh": "给病历、古籍和文献里的词语分类。例如，明确记载的症状、否定的症状和证候有不同的标注位置。",
+      "tags": [
+        "standard",
+        "informatics",
+        "text-mining"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODQ%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-099-2023",
+        "expert-ciatcm-100-2023",
+        "pat-cn110879831a",
+        "pat-cn115688780b",
+        "ds-tced-zenodo",
+        "tool-llm-chinesemedicine-ner",
+        "hf-hwtcmner",
+        "paper-doi-22b20ed16abf",
+        "paper-doi-3de01ac5d546",
+        "paper-doi-7499716fe94e"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-099-2023",
+      "name": "T/CIATCM 099—2023 中医药文本数据关系信息分类与代码",
+      "original_title": "中医药文本数据关系信息分类与代码",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2023,
+      "date": "2023.07.15",
+      "standard_number": "T/CIATCM 099—2023",
+      "publication_date": "2023-07-15",
+      "effective_date": "2023-08-01",
+      "summary_zh": "规定两类词之间怎样连线。方名与证候、方名与组成药物分别有自己的关系代码和方向。",
+      "tags": [
+        "standard",
+        "informatics",
+        "text-mining"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODY%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-098-2023",
+        "expert-ciatcm-100-2023",
+        "expert-ciatcm-133-2025",
+        "pat-cn120611717b",
+        "pat-cn119294501a",
+        "paper-doi-7442248f585b",
+        "paper-doi-64f3f65b4225",
+        "paper-doi-06659af53077"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-100-2023",
+      "name": "T/CIATCM 100—2023 中医药文本挖掘数据集构建规范",
+      "original_title": "中医药文本挖掘数据集构建规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2023,
+      "date": "2023.07.15",
+      "standard_number": "T/CIATCM 100—2023",
+      "publication_date": "2023-07-15",
+      "effective_date": "2023-08-01",
+      "summary_zh": "从确定研究任务开始，说明如何标注、审核和修改数据。可据此检查一篇论文有没有交代初标方式与复核过程。",
+      "tags": [
+        "standard",
+        "informatics",
+        "text-mining"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODg%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-099-2023",
+        "expert-ciatcm-098-2023",
+        "expert-ciatcm-102-2023",
+        "expert-ciatcm-115-2024",
+        "pat-cn110134766b",
+        "tool-ecke-zenodo",
+        "tool-stroke-ner-zenodo",
+        "ds-lowryyyy-tcm-ner",
+        "ds-tcmner2026",
+        "paper-doi-19a277db58b0",
+        "paper-sinomed-2025441516",
+        "paper-doi-9e6fa7e045d9"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-102-2023",
+      "name": "T/CIATCM 102—2023 中医药信息基本数据集编制规则",
+      "original_title": "中医药信息基本数据集编制规则",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2023,
+      "date": "2023.07.15",
+      "standard_number": "T/CIATCM 102—2023",
+      "publication_date": "2023-07-15",
+      "effective_date": "2023-08-01",
+      "summary_zh": "把整套数据的说明与每个字段的定义分开，涵盖数据元属性、索引和表示方法，方便跨机构比较字段。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxOTk%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-097-2023",
+        "expert-ciatcm-125-2025",
+        "expert-ciatcm-100-2023"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-110-2024",
+      "name": "T/CIATCM 110—2024 中医四诊合参病案数据采集规范",
+      "original_title": "中医四诊合参病案数据采集规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2024,
+      "date": "2024.07.01",
+      "standard_number": "T/CIATCM 110—2024",
+      "publication_date": "2024-07-01",
+      "effective_date": "2024-08-01",
+      "summary_zh": "说明望、闻、问、切资料采集的流程、格式与质量要求，适合检查文字、图像和声音等资料的来源。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTI3",
+        "同批目录": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-111-2024",
+        "expert-ciatcm-113-2024",
+        "expert-ciatcm-126-2025",
+        "thesis-hnucm-tanjiancong-tongue"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-111-2024",
+      "name": "T/CIATCM 111—2024 中医四诊合参病案数据处理和融合规范",
+      "original_title": "中医四诊合参病案数据处理和融合规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2024,
+      "date": "2024.07.01",
+      "standard_number": "T/CIATCM 111—2024",
+      "publication_date": "2024-07-01",
+      "effective_date": "2024-08-01",
+      "summary_zh": "从各类检查资料的处理讲到不同特征如何合并。适合与采集规范配读，核对模型到底用了哪些输入。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTI4",
+        "同批目录": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-110-2024",
+        "paper-pmid-40057235"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-113-2024",
+      "name": "T/CIATCM 113—2024 中医药多媒体资源分类与代码",
+      "original_title": "中医药多媒体资源分类与代码",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2024,
+      "date": "2024.07.01",
+      "standard_number": "T/CIATCM 113—2024",
+      "publication_date": "2024-07-01",
+      "effective_date": "2024-08-01",
+      "summary_zh": "给图片、音频和视频资料分门别类，方便图书馆、研究机构和课程网站采用相近的检索名称。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTMw",
+        "同批目录": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-110-2024",
+        "paper-pmid-41396966"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-115-2024",
+      "name": "T/CIATCM 115—2024 中医药古籍著录规则",
+      "original_title": "中医药古籍著录规则",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2024,
+      "date": "2024.07.01",
+      "standard_number": "T/CIATCM 115—2024",
+      "publication_date": "2024-07-01",
+      "effective_date": "2024-08-01",
+      "summary_zh": "说明古籍书目该记哪些项目、按什么顺序记录、信息从哪里取得。可用于区分同名著作的不同版本。",
+      "tags": [
+        "standard",
+        "informatics",
+        "literature"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTM0",
+        "同批目录": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-116-2024",
+        "expert-ciatcm-118-2024",
+        "expert-ciatcm-100-2023",
+        "pat-cn120124733b",
+        "pat-kr20120108179a",
+        "tool-xiaomile-bencao"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-116-2024",
+      "name": "T/CIATCM 116—2024 中医药古籍定级标准",
+      "original_title": "中医药古籍定级标准",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2024,
+      "date": "2024.07.01",
+      "standard_number": "T/CIATCM 116—2024",
+      "publication_date": "2024-07-01",
+      "effective_date": "2024-08-01",
+      "summary_zh": "规定特定历史范围内纸质中医古籍的定级方法。封面年代、纸张载体与适用范围都要分别核对。",
+      "tags": [
+        "standard",
+        "informatics",
+        "literature"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTM1",
+        "同批目录": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-115-2024"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-118-2024",
+      "name": "T/CIATCM 118—2024 中医药古籍影印出版数字化技术规范",
+      "original_title": "中医药古籍影印出版数字化技术规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2024,
+      "date": "2024.07.01",
+      "standard_number": "T/CIATCM 118—2024",
+      "publication_date": "2024-07-01",
+      "effective_date": "2024-08-01",
+      "summary_zh": "说明从古籍原件到可用于影印出版的数字图像要经过哪些环节。适合追溯后续文字识别的图像来源。",
+      "tags": [
+        "standard",
+        "informatics",
+        "literature"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTYw",
+        "同批目录": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-115-2024",
+        "thesis-hnucm-shengwei-ocr",
+        "pat-cn116701665a"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-125-2025",
+      "name": "T/CIATCM 125—2025 国家区域医疗中心（中医）信息平台基本数据集",
+      "original_title": "国家区域医疗中心（中医）信息平台基本数据集",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2025,
+      "date": "2025.12.26",
+      "standard_number": "T/CIATCM 125—2025",
+      "publication_date": "2025-12-26",
+      "effective_date": "2026-01-26",
+      "summary_zh": "给信息平台采集和共享基础信息时使用的主数据列出统一说明，便于核对各系统里的基础记录能否对应。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk2"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-102-2023"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-126-2025",
+      "name": "T/CIATCM 126—2025 中医专家门诊病例数据采集技术规范",
+      "original_title": "中医专家门诊病例数据采集技术规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2025,
+      "date": "2025.12.26",
+      "standard_number": "T/CIATCM 126—2025",
+      "publication_date": "2025-12-26",
+      "effective_date": "2026-01-26",
+      "summary_zh": "把门诊病例采集内容、操作流程、质量控制与隐私保护放在同一份规范里。可对照检查研究资料从哪里来。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk3"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-110-2024",
+        "expert-ciatcm-127-2025",
+        "ds-tcm-dxagent-record",
+        "paper-doi-41d9098a9ad0"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-127-2025",
+      "name": "T/CIATCM 127—2025 中医病案数据知识化技术操作规范",
+      "original_title": "中医病案数据知识化技术操作规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2025,
+      "date": "2025.12.26",
+      "standard_number": "T/CIATCM 127—2025",
+      "publication_date": "2025-12-26",
+      "effective_date": "2026-01-26",
+      "summary_zh": "说明如何把病例中的症状、诊断和处方等信息转成可查的知识条目，适合追踪原始表述与编码之间的关系。",
+      "tags": [
+        "standard",
+        "informatics",
+        "text-mining"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk4",
+        "登记页": "https://www.ttbz.org.cn/standardDetail.html?id=gh5623y3s7w1s5fql31er698txtycqs"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "catalogue_date": "2026-01-12",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-126-2025",
+        "expert-ciatcm-133-2025",
+        "expert-ciatcm-132-2025",
+        "thesis-jxutcm-shenyouzhi-text",
+        "pat-cn108986911a",
+        "pat-cn106599583b",
+        "pat-cn113744886a",
+        "ds-famous-old-tcm-cases",
+        "paper-doi-b2c07f305103"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-128-2025",
+      "name": "T/CIATCM 128—2025 中医特色治疗信息管理系统功能规范",
+      "original_title": "中医特色治疗信息管理系统功能规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2025,
+      "date": "2025.12.26",
+      "standard_number": "T/CIATCM 128—2025",
+      "publication_date": "2025-12-26",
+      "effective_date": "2026-01-26",
+      "summary_zh": "介绍记录中医特色治疗所需的系统框架和功能单元，便于区分软件能提供的功能与数据库实际保留的内容。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk5"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-132-2025"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-132-2025",
+      "name": "T/CIATCM 132—2025 名老中医经验传承信息系统基本功能规范",
+      "original_title": "名老中医经验传承信息系统基本功能规范",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2025,
+      "date": "2025.12.26",
+      "standard_number": "T/CIATCM 132—2025",
+      "publication_date": "2025-12-26",
+      "effective_date": "2026-01-26",
+      "summary_zh": "说明临床资料采集、跟师教学等功能如何在传承系统中组织，可用于核对案例来源和教学记录的区别。",
+      "tags": [
+        "standard",
+        "informatics",
+        "data"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4ODAz"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-127-2025",
+        "expert-ciatcm-128-2025"
+      ]
+    },
+    {
+      "id": "expert-ciatcm-133-2025",
+      "name": "T/CIATCM 133—2025 中医临床诊疗数据知识图谱本体模型",
+      "original_title": "中医临床诊疗数据知识图谱本体模型",
+      "type": "expert",
+      "section": "标准",
+      "venue": "中国中医药信息学会",
+      "orgs": [
+        "中国中医药信息学会"
+      ],
+      "year": 2025,
+      "date": "2025.12.26",
+      "standard_number": "T/CIATCM 133—2025",
+      "publication_date": "2025-12-26",
+      "effective_date": "2026-01-26",
+      "summary_zh": "从诊疗事件出发，给知识图谱里的对象和关系划分类型，适合检查一条关系连接了谁、发生在哪一次就诊。",
+      "tags": [
+        "standard",
+        "informatics",
+        "text-mining"
+      ],
+      "links": {
+        "标准原文": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4ODA0"
+      },
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "license_note": "Public association standard. Refer to the issuer for reuse rights. Only bibliographic details and a link are indexed.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-127-2025",
+        "expert-ciatcm-099-2023",
+        "pat-kr101462317b1",
+        "pat-us10089391b2",
+        "paper-doi-49d20163928c"
+      ]
+    },
+    {
+      "id": "person-hnucm-liu-wei",
+      "name": "刘伟",
+      "type": "person",
+      "section": "高校",
+      "year": 2025,
+      "year_basis": "latest verified supervision notice",
+      "orgs": [
+        "湖南中医药大学信息科学与工程学院"
+      ],
+      "venue": "湖南中医药大学",
+      "summary_zh": "湖南中医药大学教授、硕士生导师。研究人工智能、医药信息学和复杂网络。学院的答辩公告列出他指导的古籍缺字修复、马王堆医书知识图谱、平行语料库与药性分类课题。",
+      "tags": [
+        "mentor",
+        "university",
+        "informatics"
+      ],
+      "links": {
+        "导师简介": "https://xxgc.hnucm.edu.cn/info/1036/3984.htm",
+        "2024 答辩": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm",
+        "2025 答辩": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "supervision_level": "masters",
+      "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/3984.htm",
+      "supervision_checked_at": "2026-12-29",
+      "license_note": "Public academic profile and university announcements. No personal contact information or inferred outcomes.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "thesis-hnucm-shengwei-ocr",
+        "thesis-hnucm-luyanjie-mawangdui",
+        "thesis-hnucm-songxiyue-parallel",
+        "thesis-hnucm-yangmengling-herbs"
+      ]
+    },
+    {
+      "id": "person-jxutcm-cheng-chunlei",
+      "name": "程春雷",
+      "type": "person",
+      "section": "高校",
+      "year": 2025,
+      "year_basis": "latest verified supervision notice",
+      "orgs": [
+        "江西中医药大学智能医学与信息工程学院"
+      ],
+      "venue": "江西中医药大学",
+      "summary_zh": "江西中医药大学副教授、硕士生导师。研究医学自然语言处理、中医药知识图谱和病历质量检查，学院列出的指导课题包括中医电子病历文本纠错。",
+      "tags": [
+        "mentor",
+        "university",
+        "informatics"
+      ],
+      "links": {
+        "导师简介": "https://yjsy.jxutcm.edu.cn/__local/E/1E/3C/2DFF16CBFC98EF67BBCB56F5766_B4F56A35_2C2A4.pdf",
+        "学院教研室": "https://jsj.jxutcm.edu.cn/info/1026/1245.htm",
+        "2025 答辩": "https://jsj.jxutcm.edu.cn/info/1049/9435.htm",
+        "学术报告": "https://www.jxutcm.edu.cn/info/1323/98850.htm"
+      },
+      "supervision_level": "masters",
+      "supervision_source": "https://yjsy.jxutcm.edu.cn/__local/E/1E/3C/2DFF16CBFC98EF67BBCB56F5766_B4F56A35_2C2A4.pdf",
+      "supervision_checked_at": "2026-12-29",
+      "license_note": "Public academic profile and university announcements. No personal contact information or inferred outcomes.",
+      "supervision_source_page": 1,
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "thesis-jxutcm-shenyouzhi-text"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-shengwei-ocr",
+      "name": "基于深度学习的中医古籍缺失文本修复和手写文字识别研究",
+      "title_zh": "基于深度学习的中医古籍缺失文本修复和手写文字识别研究",
+      "type": "resource",
+      "year": 2024,
+      "date": "2024.06.06",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于深度学习的中医古籍缺失文本修复和手写文字识别研究",
+      "paper_title": "基于深度学习的中医古籍缺失文本修复和手写文字识别研究",
+      "authors": [
+        "盛威"
+      ],
+      "first_author": "盛威",
+      "supervisor": "刘伟",
+      "summary_zh": "湖南中医药大学 2024 年硕士答辩公告列出盛威的课题，指导教师为刘伟。修复缺字与识别手迹是两项任务。查结果时要分清哪些文字来自原图，哪些由模型推测补出。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-hnucm-liu-wei",
+        "expert-ciatcm-118-2024",
+        "thesis-hnucm-luyanjie-mawangdui"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-luyanjie-mawangdui",
+      "name": "马王堆医书知识图谱构建与应用研究",
+      "title_zh": "马王堆医书知识图谱构建与应用研究",
+      "type": "resource",
+      "year": 2024,
+      "date": "2024.06.06",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "马王堆医书知识图谱构建与应用研究",
+      "paper_title": "马王堆医书知识图谱构建与应用研究",
+      "authors": [
+        "卢彦杰"
+      ],
+      "first_author": "卢彦杰",
+      "supervisor": "刘伟",
+      "summary_zh": "湖南中医药大学 2024 年硕士答辩公告列出卢彦杰的课题，指导教师为刘伟。先查采用哪种释文，再追踪图中一条关系能否定位到具体篇章、原字或校勘说明。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-hnucm-liu-wei",
+        "thesis-hnucm-shengwei-ocr",
+        "paper-doi-ae8eb837194c"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-songxiyue-parallel",
+      "name": "中医古籍翻译平行语料库的构建与应用研究",
+      "title_zh": "中医古籍翻译平行语料库的构建与应用研究",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "中医古籍翻译平行语料库的构建与应用研究",
+      "paper_title": "中医古籍翻译平行语料库的构建与应用研究",
+      "authors": [
+        "宋熹玥"
+      ],
+      "first_author": "宋熹玥",
+      "supervisor": "刘伟",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出宋熹玥的课题，指导教师为刘伟。平行语料需要将原文与译文对齐。复用前要核对底本、译本、分句和缺译的处理方法。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-hnucm-liu-wei",
+        "paper-doi-d75eff4d823b"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-yangmengling-herbs",
+      "name": "基于图神经网络的中药药性分类研究",
+      "title_zh": "基于图神经网络的中药药性分类研究",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于图神经网络的中药药性分类研究",
+      "paper_title": "基于图神经网络的中药药性分类研究",
+      "authors": [
+        "杨梦玲"
+      ],
+      "first_author": "杨梦玲",
+      "supervisor": "刘伟",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出杨梦玲的课题，指导教师为刘伟。先看药性标签取自哪里，再问测试中是否含训练时已经出现的同物异名。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-hnucm-liu-wei"
+      ]
+    },
+    {
+      "id": "thesis-jxutcm-shenyouzhi-text",
+      "name": "中医电子病历文本纠错技术研究及应用",
+      "title_zh": "中医电子病历文本纠错技术研究及应用",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.11.26",
+      "year_basis": "university defence notice",
+      "venue": "江西中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "中医电子病历文本纠错技术研究及应用",
+      "paper_title": "中医电子病历文本纠错技术研究及应用",
+      "authors": [
+        "沈友志"
+      ],
+      "first_author": "沈友志",
+      "supervisor": "程春雷",
+      "summary_zh": "江西中医药大学 2025 年硕士答辩公告列出沈友志的课题，指导教师为程春雷。病历纠错可能涉及错字、术语或上下文。复核时应保留原句与修改痕迹，检查否定词是否被误改。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://jsj.jxutcm.edu.cn/info/1049/9435.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-jxutcm-cheng-chunlei",
+        "expert-ciatcm-127-2025"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-zhanglunlun-chest",
+      "name": "面向中医胸痹医案的知识抽取研究",
+      "title_zh": "面向中医胸痹医案的知识抽取研究",
+      "type": "resource",
+      "year": 2024,
+      "date": "2024.06.06",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "面向中医胸痹医案的知识抽取研究",
+      "paper_title": "面向中医胸痹医案的知识抽取研究",
+      "authors": [
+        "张伦伦"
+      ],
+      "first_author": "张伦伦",
+      "supervisor": "刘青萍",
+      "summary_zh": "湖南中医药大学 2024 年硕士答辩公告列出张伦伦的课题，指导教师为刘青萍。核查抽取范围是症状、证候还是它们之间的联系。不同目标对应的标注量和评价方式并不相同。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-liu-qingping",
+        "thesis-hnucm-rengao-sleep",
+        "paper-doi-41d9098a9ad0"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-rengao-sleep",
+      "name": "中医不寐知识图谱构建及应用研究",
+      "title_zh": "中医不寐知识图谱构建及应用研究",
+      "type": "resource",
+      "year": 2024,
+      "date": "2024.06.06",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "中医不寐知识图谱构建及应用研究",
+      "paper_title": "中医不寐知识图谱构建及应用研究",
+      "authors": [
+        "任高"
+      ],
+      "first_author": "任高",
+      "supervisor": "刘青萍",
+      "summary_zh": "湖南中医药大学 2024 年硕士答辩公告列出任高的课题，指导教师为刘青萍。对照来源时，区分原文中直接记载的关系和图谱推断出的关系，并检查是否保留病例出处。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-liu-qingping",
+        "thesis-hnucm-zhanglunlun-chest",
+        "paper-doi-27e8ae053d61"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-chenying-literature",
+      "name": "中医药治疗肺癌文献知识挖掘研究",
+      "title_zh": "中医药治疗肺癌文献知识挖掘研究",
+      "type": "resource",
+      "year": 2024,
+      "date": "2024.06.06",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "中医药治疗肺癌文献知识挖掘研究",
+      "paper_title": "中医药治疗肺癌文献知识挖掘研究",
+      "authors": [
+        "陈颖"
+      ],
+      "first_author": "陈颖",
+      "supervisor": "晏峻峰",
+      "summary_zh": "湖南中医药大学 2024 年硕士答辩公告列出陈颖的课题，指导教师为晏峻峰。文献中的提及次数按论文统计。阅读研究时还要检查纳入范围、重复报道和资料来源。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-yan-junfeng"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-liaoyating-integration",
+      "name": "基于知识图谱的中医诊疗神志病多元知识表征与融合研究",
+      "title_zh": "基于知识图谱的中医诊疗神志病多元知识表征与融合研究",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于知识图谱的中医诊疗神志病多元知识表征与融合研究",
+      "paper_title": "基于知识图谱的中医诊疗神志病多元知识表征与融合研究",
+      "authors": [
+        "廖亚婷"
+      ],
+      "first_author": "廖亚婷",
+      "supervisor": "晏峻峰",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出廖亚婷的课题，指导教师为晏峻峰。同一个词在古籍、指南和医案中可能指代不同对象。核对各来源怎样保留和合并这些差异。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-yan-junfeng",
+        "thesis-hnucm-houmenghan-graph"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-dongyunchun-pattern",
+      "name": "基于多尺度特征融合的中医证型分类方法研究",
+      "title_zh": "基于多尺度特征融合的中医证型分类方法研究",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于多尺度特征融合的中医证型分类方法研究",
+      "paper_title": "基于多尺度特征融合的中医证型分类方法研究",
+      "authors": [
+        "董云春"
+      ],
+      "first_author": "董云春",
+      "supervisor": "晏峻峰",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出董云春的课题，指导教师为晏峻峰。比较分类效果时先看证型由谁标定、类别是否互斥，以及相同病例能否跨集合出现。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-yan-junfeng"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-yangxiaoyan-gat",
+      "name": "基于图注意力神经网络的方剂推荐研究",
+      "title_zh": "基于图注意力神经网络的方剂推荐研究",
+      "type": "resource",
+      "year": 2024,
+      "date": "2024.06.06",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于图注意力神经网络的方剂推荐研究",
+      "paper_title": "基于图注意力神经网络的方剂推荐研究",
+      "authors": [
+        "杨晓艳"
+      ],
+      "first_author": "杨晓艳",
+      "supervisor": "丁长松",
+      "summary_zh": "湖南中医药大学 2024 年硕士答辩公告列出杨晓艳的课题，指导教师为丁长松。核对图的节点、连线和测试划分，特别留意要预测的搭配是否已在图中出现。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-ding-changsong",
+        "thesis-hnucm-zhaoziyi-contrastive"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-zhaoziyi-contrastive",
+      "name": "基于图对比学习的方剂推荐研究",
+      "title_zh": "基于图对比学习的方剂推荐研究",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于图对比学习的方剂推荐研究",
+      "paper_title": "基于图对比学习的方剂推荐研究",
+      "authors": [
+        "赵紫一"
+      ],
+      "first_author": "赵紫一",
+      "supervisor": "丁长松",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出赵紫一的课题，指导教师为丁长松。和图注意力研究对读，先核对数据来源、正负样本定义和候选范围，再比较排序指标。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-ding-changsong",
+        "thesis-hnucm-yangxiaoyan-gat"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-chengning-stroke",
+      "name": "基于图神经网络的缺血性脑卒中方剂配伍机制研究",
+      "title_zh": "基于图神经网络的缺血性脑卒中方剂配伍机制研究",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于图神经网络的缺血性脑卒中方剂配伍机制研究",
+      "paper_title": "基于图神经网络的缺血性脑卒中方剂配伍机制研究",
+      "authors": [
+        "程宁"
+      ],
+      "first_author": "程宁",
+      "supervisor": "丁长松",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出程宁的课题，指导教师为丁长松。区分处方共现、图模型预测和独立实验支持的结论。题录只说明研究方向。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-ding-changsong",
+        "thesis-hnucm-dengyuanyuan-clusters"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-dengyuanyuan-clusters",
+      "name": "基于深度聚类的中医临床用药规律挖掘研究——以临床脑卒中为例",
+      "title_zh": "基于深度聚类的中医临床用药规律挖掘研究——以临床脑卒中为例",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于深度聚类的中医临床用药规律挖掘研究——以临床脑卒中为例",
+      "paper_title": "基于深度聚类的中医临床用药规律挖掘研究——以临床脑卒中为例",
+      "authors": [
+        "邓媛媛"
+      ],
+      "first_author": "邓媛媛",
+      "supervisor": "丁长松",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出邓媛媛的课题，指导教师为丁长松。分析聚类结果要先知道一行数据是一张处方、一次就诊还是一名患者。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-ding-changsong",
+        "thesis-hnucm-chengning-stroke"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-houmenghan-graph",
+      "name": "面向智能辅助诊疗的郁病知识图谱构建及应用研究",
+      "title_zh": "面向智能辅助诊疗的郁病知识图谱构建及应用研究",
+      "type": "resource",
+      "year": 2025,
+      "date": "2025.05.22",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "面向智能辅助诊疗的郁病知识图谱构建及应用研究",
+      "paper_title": "面向智能辅助诊疗的郁病知识图谱构建及应用研究",
+      "authors": [
+        "侯梦晗"
+      ],
+      "first_author": "侯梦晗",
+      "supervisor": "韦昌法",
+      "summary_zh": "湖南中医药大学 2025 年硕士答辩公告列出侯梦晗的课题，指导教师为韦昌法。核对图谱对“郁病”的定义和纳入范围。遇到现代病名时，应另查作者给出的对应依据。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1011/6115.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-wei-changfa",
+        "thesis-hnucm-liaoyating-integration"
+      ]
+    },
+    {
+      "id": "thesis-hnucm-tanjiancong-tongue",
+      "name": "基于深度学习的舌体图像分割算法研究及特征提取",
+      "title_zh": "基于深度学习的舌体图像分割算法研究及特征提取",
+      "type": "resource",
+      "year": 2024,
+      "date": "2024.06.06",
+      "year_basis": "university defence notice",
+      "venue": "湖南中医药大学",
+      "document_type": "Master’s thesis defence notice",
+      "original_title": "基于深度学习的舌体图像分割算法研究及特征提取",
+      "paper_title": "基于深度学习的舌体图像分割算法研究及特征提取",
+      "authors": [
+        "谭建聪"
+      ],
+      "first_author": "谭建聪",
+      "supervisor": "肖晓霞",
+      "summary_zh": "湖南中医药大学 2024 年硕士答辩公告列出谭建聪的课题，指导教师为肖晓霞。舌体轮廓标注和图像特征提取有不同的评价目标。核对分割标注的来源，再看后续特征使用了哪一块图像。",
+      "tags": [
+        "research",
+        "literature",
+        "education"
+      ],
+      "links": {
+        "答辩公告": "https://xxgc.hnucm.edu.cn/info/1020/5813.htm"
+      },
+      "access": "bibliographic",
+      "access_checked_at": "2026-12-29",
+      "license_note": "University defence notice. Public metadata only. No thesis file, model or clinical data included.",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-xiao-xiaoxia",
+        "expert-ciatcm-110-2024"
+      ]
+    },
+    {
+      "id": "pat-cn110134766b",
+      "type": "patent",
+      "name": "先切词再校正的中医古籍分词方案",
+      "original_title": "一种面向中医古籍文献的分词方法和装置",
+      "venue": "CN110134766B",
+      "year": 2021,
+      "date": "2021.06.25",
+      "orgs": [
+        "北京科技大学"
+      ],
+      "inventors": [
+        "谢永红",
+        "周越",
+        "张德政",
+        "阿孜古丽",
+        "栗辉",
+        "贾麒"
+      ],
+      "application_number": "CN201910384880.XA",
+      "priority_date": "2019-05-09",
+      "filing_date": "2019-05-09",
+      "publication_date": "2021-06-25",
+      "patent_family_id": "67576958",
+      "summary_zh": "先用古籍训练语言模型，初步切词后再利用词性和固定搭配检查边界。",
+      "tags": [
+        "patent",
+        "text-mining"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN110134766B/zh",
+        "CN110134766A": "https://patents.google.com/patent/CN110134766A/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "CN110134766A",
+          "date": "2019-08-16",
+          "application_number": "CN201910384880.XA",
+          "source": "https://patents.google.com/patent/CN110134766A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-100-2023",
+        "pat-cn110879831a"
+      ]
+    },
+    {
+      "id": "pat-cn110879831a",
+      "type": "patent",
+      "name": "用实体标注划分中医药词语",
+      "original_title": "基于实体识别技术的中医药语句分词方法",
+      "venue": "CN110879831A",
+      "year": 2020,
+      "date": "2020.03.13",
+      "orgs": [
+        "杭州师范大学"
+      ],
+      "inventors": [
+        "崔智颖",
+        "佘莉",
+        "黄剑平"
+      ],
+      "application_number": "CN201910967537.8A",
+      "priority_date": "2019-10-12",
+      "filing_date": "2019-10-12",
+      "publication_date": "2020-03-13",
+      "patent_family_id": "69728110",
+      "summary_zh": "先找出常用词组并分类，再用这些类别标注语句，借助 BERT 学习上下文中的词语边界。",
+      "tags": [
+        "patent",
+        "ner"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN110879831A/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-098-2023",
+        "pat-cn110134766b"
+      ]
+    },
+    {
+      "id": "pat-cn120611717b",
+      "type": "patent",
+      "name": "把古文里的隐含含义对应到中医术语",
+      "original_title": "中医古籍隐含语义与显式术语的关联方法、系统和介质",
+      "venue": "CN120611717B",
+      "year": 2025,
+      "date": "2025.10.17",
+      "orgs": [
+        "成都中医药大学"
+      ],
+      "inventors": [
+        "温川飙",
+        "徐鑫垚",
+        "杨静",
+        "张婷婷",
+        "周帅",
+        "付勇智"
+      ],
+      "application_number": "CN202511099064.6A",
+      "priority_date": "2025-08-06",
+      "filing_date": "2025-08-06",
+      "publication_date": "2025-10-17",
+      "patent_family_id": "96924724",
+      "summary_zh": "用预训练模型表示古文的上下文，再用大语言模型找出明示的术语，建立两种表示之间的联系。",
+      "tags": [
+        "patent",
+        "llm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120611717B/zh",
+        "CN120611717A": "https://patents.google.com/patent/CN120611717A/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "CN120611717A",
+          "date": "2025-09-09",
+          "application_number": "CN202511099064.6A",
+          "source": "https://patents.google.com/patent/CN120611717A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-099-2023",
+        "pat-cn115688780b"
+      ]
+    },
+    {
+      "id": "pat-cn115688780b",
+      "type": "patent",
+      "name": "温病古籍的字词联合实体识别",
+      "original_title": "一种用于温病古籍的命名实体识别方法",
+      "venue": "CN115688780B",
+      "year": 2026,
+      "date": "2026.04.14",
+      "orgs": [
+        "浙江大学"
+      ],
+      "inventors": [
+        "刘之涛",
+        "焦阅阳",
+        "许雯",
+        "苏宏业"
+      ],
+      "application_number": "CN202211241226.1A",
+      "priority_date": "2022-10-11",
+      "filing_date": "2022-10-11",
+      "publication_date": "2026-04-14",
+      "patent_family_id": "85063789",
+      "summary_zh": "对温病古籍标注词语的起止位置和类型，把 BERT 的字、词表示与位置线索结合用于识别实体。",
+      "tags": [
+        "patent",
+        "ner"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN115688780B/zh",
+        "CN115688780A": "https://patents.google.com/patent/CN115688780A/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "CN115688780A",
+          "date": "2023-02-03",
+          "application_number": "CN202211241226.1A",
+          "source": "https://patents.google.com/patent/CN115688780A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-098-2023",
+        "pat-cn120611717b",
+        "tool-zhongyi-ner2"
+      ]
+    },
+    {
+      "id": "pat-cn116701665a",
+      "type": "patent",
+      "name": "从古籍影像到中医知识图谱",
+      "original_title": "基于深度学习的中医古籍知识图谱构建方法",
+      "venue": "CN116701665A",
+      "year": 2023,
+      "date": "2023.09.05",
+      "orgs": [
+        "滨州医学院",
+        "烟台中科网络技术研究所"
+      ],
+      "inventors": [
+        "许雯",
+        "王海洋",
+        "隋明爽",
+        "王海涛",
+        "李真真",
+        "王慎强"
+      ],
+      "application_number": "CN202310988524.5A",
+      "priority_date": "2023-08-08",
+      "filing_date": "2023-08-08",
+      "publication_date": "2023-09-05",
+      "patent_family_id": "87843750",
+      "summary_zh": "先识别古籍图像中的文字，再提取成对实体及其关系。方案还讨论生僻字和古文语法带来的困难。",
+      "tags": [
+        "patent",
+        "ocr"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN116701665A/zh",
+        "扉页核对": "https://patentimages.storage.googleapis.com/7e/4c/e5/f00de1cc3dd930/CN116701665A.pdf"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-118-2024",
+        "pat-cn119294501a"
+      ]
+    },
+    {
+      "id": "pat-cn119294501a",
+      "type": "patent",
+      "name": "古籍知识图谱中的同名拆分与异名合并",
+      "original_title": "一种基于节点分裂和节点收缩的中医知识图谱自动化构建方法",
+      "venue": "CN119294501A",
+      "year": 2025,
+      "date": "2025.01.10",
+      "orgs": [
+        "杭州师范大学"
+      ],
+      "inventors": [
+        "李军",
+        "谢恬",
+        "许家佗"
+      ],
+      "application_number": "CN202411814895.2A",
+      "priority_date": "2024-12-11",
+      "filing_date": "2024-12-11",
+      "publication_date": "2025-01-10",
+      "patent_family_id": "94161399",
+      "summary_zh": "把古籍语句中的术语与关系标出来，再用分裂、收缩规则调整图谱节点，处理名称与概念对应不稳的问题。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN119294501A/zh",
+        "CN119294501B": "https://patents.google.com/patent/CN119294501B/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "CN119294501B",
+          "date": "2025-06-03",
+          "application_number": "CN202411814895.2A",
+          "source": "https://patents.google.com/patent/CN119294501B/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-099-2023",
+        "pat-cn116701665a",
+        "paper-doi-ae8eb837194c"
+      ]
+    },
+    {
+      "id": "pat-cn120124733b",
+      "type": "patent",
+      "name": "跨时代对齐中医典籍并建立知识图谱",
+      "original_title": "一种基于中医典籍的知识图谱构建方法及系统",
+      "venue": "CN120124733B",
+      "year": 2025,
+      "date": "2025.08.22",
+      "orgs": [
+        "北京卫和健康科技有限公司"
+      ],
+      "inventors": [
+        "吴群励",
+        "张倩",
+        "肖俊",
+        "赵海珠",
+        "刘东生",
+        "周佳"
+      ],
+      "application_number": "CN202510608712.XA",
+      "priority_date": "2025-05-13",
+      "filing_date": "2025-05-13",
+      "publication_date": "2025-08-22",
+      "patent_family_id": "95928506",
+      "summary_zh": "把不同年代和来源的图文转成可比较的语料，再提取实体关系。阅读时应区分典籍原句和系统推断。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN120124733B/zh",
+        "机构说明": "https://www.aiweihe.com/news/%E5%96%9C%E6%8A%A5%E6%90%BA%E6%89%8B%E5%8C%97%E4%BA%AC%E5%8D%8F%E5%92%8C%E5%8C%BB%E9%99%A2%E5%8D%AB%E5%92%8C%E5%81%A5%E5%BA%B7%E8%8E%B7%E9%A2%81%E5%9B%BD%E5%AE%B6%E7%BA%A7%E4%B8%93%E5%88%A9-%E5%BC%95%E9%A2%86%E4%B8%AD%E5%8C%BB%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E6%8A%80%E6%9C%AF%E5%8F%96%E5%BE%97%E9%87%8D%E5%A4%A7%E7%AA%81%E7%A0%B4.html",
+        "CN120124733A": "https://patents.google.com/patent/CN120124733A/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "CN120124733A",
+          "date": "2025-06-10",
+          "application_number": "CN202510608712.XA",
+          "source": "https://patents.google.com/patent/CN120124733A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-115-2024",
+        "pat-kr20120108179a"
+      ]
+    },
+    {
+      "id": "pat-cn108986911a",
+      "type": "patent",
+      "name": "用编码整理症状与辨证属性",
+      "original_title": "一种中医辩证论治数据处理方法",
+      "venue": "CN108986911A",
+      "year": 2018,
+      "date": "2018.12.11",
+      "orgs": [
+        "成都中医药大学"
+      ],
+      "inventors": [
+        "温川飙",
+        "陈菊",
+        "杨超",
+        "朱甫建",
+        "许强",
+        "赵姝婷",
+        "高园",
+        "施明毅",
+        "吴莉"
+      ],
+      "application_number": "CN201810737909.3A",
+      "priority_date": "2018-07-06",
+      "filing_date": "2018-07-06",
+      "publication_date": "2018-12-11",
+      "patent_family_id": "64537165",
+      "summary_zh": "为症状名称预设病因、病位、病性和病势等代码，再合并各项信息，形成可供比较的表示。",
+      "tags": [
+        "patent",
+        "informatics"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN108986911A/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-127-2025",
+        "pat-cn106599583b",
+        "paper-pmid-41508219"
+      ]
+    },
+    {
+      "id": "pat-cn106599583b",
+      "type": "patent",
+      "name": "用圆盘式索引存取病历辨证属性",
+      "original_title": "一种用于中医病历辨证诊断的属性圆盘轮转方法",
+      "venue": "CN106599583B",
+      "year": 2018,
+      "date": "2018.11.16",
+      "orgs": [
+        "南通大学"
+      ],
+      "inventors": [
+        "丁卫平",
+        "管致锦",
+        "王杰华",
+        "陈森博",
+        "董建成",
+        "程学云",
+        "张晓峰",
+        "胡彬"
+      ],
+      "application_number": "CN201611169445.8A",
+      "priority_date": "2016-12-16",
+      "filing_date": "2016-12-16",
+      "publication_date": "2018-11-16",
+      "patent_family_id": "58599721",
+      "summary_zh": "将病历里的辨证属性映射到一组位置，并设计两个属性落到同一位置时的处理方式。",
+      "tags": [
+        "patent",
+        "informatics"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN106599583B/zh",
+        "CN106599583A": "https://patents.google.com/patent/CN106599583A/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "CN106599583A",
+          "date": "2017-04-26",
+          "application_number": "CN201611169445.8A",
+          "source": "https://patents.google.com/patent/CN106599583A/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-127-2025",
+        "pat-cn108986911a"
+      ]
+    },
+    {
+      "id": "pat-cn113744886a",
+      "type": "patent",
+      "name": "统一医案术语后寻找辨证论治模式",
+      "original_title": "一种基于中医医案挖掘的中医辨证论治模式挖掘方法及系统",
+      "venue": "CN113744886A",
+      "year": 2021,
+      "date": "2021.12.03",
+      "orgs": [
+        "中国科学院软件研究所"
+      ],
+      "inventors": [
+        "白琳",
+        "任晋宇",
+        "周志阳",
+        "钟华",
+        "刘杰",
+        "叶丹"
+      ],
+      "application_number": "CN202010461494.9A",
+      "priority_date": "2020-05-27",
+      "filing_date": "2020-05-27",
+      "publication_date": "2021-12-03",
+      "patent_family_id": "78723965",
+      "summary_zh": "先统一症状、疾病、证候、方名和药名，再从医案中寻找经常一起出现的组合。",
+      "tags": [
+        "patent",
+        "text-mining"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/CN113744886A/zh",
+        "扉页核对": "https://patentimages.storage.googleapis.com/d3/fb/c7/0a6234107d6637/CN113744886B.pdf",
+        "CN113744886B": "https://patents.google.com/patent/CN113744886B/zh"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "CN113744886B",
+          "date": "2024-03-19",
+          "application_number": "CN202010461494.9A",
+          "source": "https://patents.google.com/patent/CN113744886B/zh"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-127-2025",
+        "pat-us10089391b2"
+      ]
+    },
+    {
+      "id": "pat-kr20120108179a",
+      "type": "patent",
+      "name": "韩国《东医宝鉴》汤液篇的药材编号检索",
+      "original_title": "부문별 검색번호를 이용한 동의보감 탕액편의 약재검색방법",
+      "venue": "KR20120108179A",
+      "year": 2012,
+      "date": "2012.10.05",
+      "orgs": [
+        "양승엽"
+      ],
+      "inventors": [
+        "양승엽"
+      ],
+      "application_number": "KR1020110025783A",
+      "priority_date": "2011-03-23",
+      "filing_date": "2011-03-23",
+      "publication_date": "2012-10-05",
+      "patent_family_id": "47279817",
+      "summary_zh": "按篇章和药材类别为汤液篇所列的 1,403 条药材编序，读者可以通过编号查回条目。",
+      "tags": [
+        "patent",
+        "east-asian-tm"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR20120108179A/ko",
+        "KR101244767B1": "https://patents.google.com/patent/KR101244767B1/ko"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "KR101244767B1",
+          "date": "2013-03-18",
+          "application_number": "KR1020110025783A",
+          "source": "https://patents.google.com/patent/KR101244767B1/ko"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-115-2024",
+        "pat-cn120124733b"
+      ]
+    },
+    {
+      "id": "pat-kr101462317b1",
+      "type": "patent",
+      "name": "把韩医文献中的疾病演变整理成图",
+      "original_title": "한의학 예후 모델을 생성하는 장치 및 그의 한의학 예후 모델 생성 방법",
+      "venue": "KR101462317B1",
+      "year": 2014,
+      "date": "2014.11.20",
+      "orgs": [
+        "韩国韩医学研究院"
+      ],
+      "inventors": [
+        "김상균",
+        "김안나"
+      ],
+      "application_number": "KR1020120125027A",
+      "priority_date": "2012-11-06",
+      "filing_date": "2012-11-06",
+      "publication_date": "2014-11-20",
+      "patent_family_id": "50888696",
+      "summary_zh": "把多种疾病的预后资料整理进数据库，用图表示不同状态之间可能的演变路径。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/KR101462317B1/ko",
+        "KR20140058247A": "https://patents.google.com/patent/KR20140058247A/ko"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "KR20140058247A",
+          "date": "2014-05-14",
+          "application_number": "KR1020120125027A",
+          "source": "https://patents.google.com/patent/KR20140058247A/ko"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-133-2025"
+      ]
+    },
+    {
+      "id": "pat-us10089391b2",
+      "type": "patent",
+      "name": "用中医本体检索症状与概念关系",
+      "original_title": "Ontological information retrieval system",
+      "venue": "US10089391B2",
+      "year": 2018,
+      "date": "2018.10.02",
+      "orgs": [
+        "HERBMINERS INFORMATICS Ltd"
+      ],
+      "inventors": [
+        "Wilfred Wan Kei Lin",
+        "Allan Kang Ying Wong",
+        "Jackei Ho Kei Wong",
+        "Jewels Chun Wing Kong"
+      ],
+      "application_number": "US13/318,849",
+      "priority_date": "2009-07-29",
+      "filing_date": "2010-07-29",
+      "publication_date": "2018-10-02",
+      "patent_family_id": "43529771",
+      "summary_zh": "用户输入症状后，系统在结构化文档中查找对应条目，再沿概念关系推断相关结果。",
+      "tags": [
+        "patent",
+        "knowledge-graph"
+      ],
+      "links": {
+        "专利": "https://patents.google.com/patent/US10089391B2/en",
+        "US20120124051A1": "https://patents.google.com/patent/US20120124051A1/en",
+        "WO2011013007A2": "https://patents.google.com/patent/WO2011013007A2/en",
+        "WO2011013007A3": "https://patents.google.com/patent/WO2011013007A3/en"
+      },
+      "license_note": "Bibliographic metadata and original commentary. Consult the issuing office for claims and current status.",
+      "family_checked_at": "2026-12-29",
+      "family_members": [
+        {
+          "publication": "US20120124051A1",
+          "date": "2012-05-17",
+          "application_number": "US13/318,849",
+          "source": "https://patents.google.com/patent/US20120124051A1/en"
+        },
+        {
+          "publication": "WO2011013007A2",
+          "date": "2011-02-03",
+          "application_number": "PCT/IB2010/002237",
+          "source": "https://patents.google.com/patent/WO2011013007A2/en"
+        },
+        {
+          "publication": "WO2011013007A3",
+          "date": "2011-04-07",
+          "application_number": "PCT/IB2010/002237",
+          "source": "https://patents.google.com/patent/WO2011013007A3/en"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-133-2025",
+        "pat-cn113744886a"
+      ]
+    },
+    {
+      "id": "tool-ecke-zenodo",
+      "type": "resource",
+      "name": "ECKE 中医古籍知识抽取与离线评分",
+      "year": 2026,
+      "date": "2026.11.23",
+      "venue": "Zenodo",
+      "summary_zh": "作者把语料整理、专家标注、固定预测和离线评分脚本放进同一份压缩包。可以核对分数，复跑所有基线还需要另找实现与权重。",
+      "tags": [
+        "tool",
+        "extraction",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.24460517",
+        "登记页": "https://zenodo.org/records/24460517",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.24460516"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The authors specify MIT for their code and CC BY 4.0 for their own lexicon and annotations. Other rights remain with their owners.",
+      "doi": "10.5281/zenodo.24460517",
+      "concept_doi": "10.5281/zenodo.24460516",
+      "deposit_title": "ECKE: Evidence-constrained knowledge extraction with LLMs for ancient Chinese medical texts",
+      "deposit_creators": [
+        "Zhou, Yang",
+        "Sun, Yu",
+        "Zheng, Wenjie",
+        "Li, Jie",
+        "Shao, Yumeng"
+      ],
+      "access": "public-files",
+      "listed_files": 1,
+      "file_manifest": [
+        {
+          "name": "ECKE_v1.0.0_submission.zip",
+          "bytes": 145630779,
+          "checksum": "md5:2a5cedcc03838b0e7c35c51de033d1b3"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-100-2023",
+        "paper-doi-7442248f585b"
+      ]
+    },
+    {
+      "id": "tool-stroke-ner-zenodo",
+      "type": "resource",
+      "name": "中风医案实体识别实验材料",
+      "year": 2026,
+      "date": "2026.01.23",
+      "venue": "Zenodo",
+      "summary_zh": "存档题名列出代码、数据和模型权重，目录显示一个约 3.13 GB 的 ZIP。研究比较了扩充训练样本和调整损失权重的做法。",
+      "tags": [
+        "tool",
+        "ner",
+        "stroke"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.18344763",
+        "登记页": "https://zenodo.org/records/18344763",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.18344762"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The Zenodo record declares CC BY 4.0. Check source and model terms separately before reuse.",
+      "doi": "10.5281/zenodo.18344763",
+      "concept_doi": "10.5281/zenodo.18344762",
+      "deposit_title": "Research on entity recognition of Chinese medical case text for stroke disease by integrating data enhancement and loss weighting_Code&Data&Model weights",
+      "deposit_creators": [
+        "Zhou, jiawei",
+        "Liang, Leran",
+        "Yan, Yuhao",
+        "Lian, Yitong",
+        "Yang, Meng",
+        "Chen, Zhenhu",
+        "Liu, Xiufeng"
+      ],
+      "access": "public-files",
+      "listed_files": 1,
+      "file_manifest": [
+        {
+          "name": "Research on entity recognition of Chinese medical case text for stroke disease by integrating data enhancement and loss weighting_Code&Data&Model weights.zip",
+          "bytes": 3134370491,
+          "checksum": "md5:4745647336e6cf5883240637e733c1a9"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-100-2023",
+        "paper-doi-fcd567d678ef"
+      ]
+    },
+    {
+      "id": "ds-tced-zenodo",
+      "type": "dataset",
+      "name": "TCED 中医临床实体片段库",
+      "year": 2026,
+      "date": "2026.09.30",
+      "venue": "Zenodo",
+      "summary_zh": "题名说明这个库由人工整理中医临床要素片段。登记信息可查，文件访问受限，未核实可取得的条数和标注类别。",
+      "tags": [
+        "corpus",
+        "ner",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.23053128",
+        "登记页": "https://zenodo.org/records/23053128",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.23053127"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "Restricted files. The record displays CC BY 4.0, which does not grant access to the restricted files. Confirm terms with the depositor.",
+      "doi": "10.5281/zenodo.23053128",
+      "concept_doi": "10.5281/zenodo.23053127",
+      "deposit_title": "TCED: a TCM clinical entity database of manually curated clinical element fragments",
+      "deposit_creators": [
+        "Zhao, Kaijie"
+      ],
+      "access": "restricted",
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-098-2023"
+      ]
+    },
+    {
+      "id": "ds-tcm-dxagent-record",
+      "type": "dataset",
+      "name": "TCM-DxAgent 门诊资料登记",
+      "year": 2026,
+      "date": "2026.03.05",
+      "venue": "Zenodo",
+      "summary_zh": "发布者将资料描述为经过匿名处理的门诊数据。目录列出一份表格，平台类型却标为图像。现有信息不足以确认图谱的节点和关系结构。",
+      "tags": [
+        "clinical",
+        "knowledge-graph",
+        "metadata"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.5281/zenodo.18881558",
+        "登记页": "https://zenodo.org/records/18881558",
+        "系列 DOI": "https://doi.org/10.5281/zenodo.18881557"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The deposit declares CC BY 4.0. Record-level privacy and authorizations have not been independently verified.",
+      "doi": "10.5281/zenodo.18881558",
+      "concept_doi": "10.5281/zenodo.18881557",
+      "deposit_title": "TCM-DxAgent Knowledge Graph: Anonymized Raw Data",
+      "deposit_creators": [
+        "huisi, hong"
+      ],
+      "access": "public-files",
+      "listed_files": 1,
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-126-2025"
+      ]
+    },
+    {
+      "id": "ds-figshare-30816972",
+      "type": "dataset",
+      "name": "中医症状细粒度抽取论文的补充材料",
+      "year": 2025,
+      "date": "2025.12.08",
+      "venue": "Figshare",
+      "summary_zh": "配套页列出一份 47,450 字节的 DOCX。可按附件 DOI 找到同一版本。目录并未列出可直接用于训练的病例库。",
+      "tags": [
+        "supplement",
+        "ner",
+        "clinical"
+      ],
+      "links": {
+        "附件 DOI": "https://doi.org/10.6084/m9.figshare.30816972.v1",
+        "集合": "https://doi.org/10.6084/m9.figshare.c.8189172.v1",
+        "论文": "https://doi.org/10.1186/s12911-025-03257-4"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "CC BY as recorded on Figshare. Applies to the supplement as indicated on the record.",
+      "doi": "10.6084/m9.figshare.30816972.v1",
+      "concept_doi": "10.6084/m9.figshare.30816972",
+      "version": "1",
+      "section": "公开资料整理",
+      "deposit_title": "Additional file 1 of A framework for normalized extraction of fine-grained traditional Chinese medicine symptom entities and relations",
+      "deposit_creators": [
+        "Xingyue Gou",
+        "Junyu Yao",
+        "Wei Lai",
+        "Yuzhu Gao",
+        "Siqi Wang",
+        "Chuangan Zhou",
+        "Hui Ye",
+        "Jing Tian",
+        "Jun Yi",
+        "Dong Cao"
+      ],
+      "access": "public-record",
+      "listed_files": 1,
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tcm-symptom-fine"
+      ]
+    },
+    {
+      "id": "ds-lowryyyy-tcm-ner",
+      "type": "dataset",
+      "name": "中医古籍与医案的分组标注文件",
+      "year": 2025,
+      "date": "2025.05.09",
+      "venue": "GitHub",
+      "summary_zh": "版本目录包含《本草纲目》《外台秘要》和医案等文本。作者列出 train5、dev5、test5 三份命名实体识别文件。",
+      "tags": [
+        "corpus",
+        "ner",
+        "classical"
+      ],
+      "links": {
+        "GitHub": "https://github.com/Lowryyyy/-",
+        "固定版本": "https://github.com/Lowryyyy/-/tree/f9e6807f4f7d897ad752e78bdcb9902a25ac7bae",
+        "项目说明": "https://github.com/Lowryyyy/-/blob/f9e6807f4f7d897ad752e78bdcb9902a25ac7bae/README.md"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "No repository license was identified at this revision. Public visibility alone does not grant permission to redistribute.",
+      "source_revision": "f9e6807f4f7d897ad752e78bdcb9902a25ac7bae",
+      "access": "public-files",
+      "year_basis": "所引提交的日期",
+      "source_title": "Lowryyyy/-",
+      "section": "公开资料整理",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-100-2023",
+        "paper-doi-43d6ca4ed1ad"
+      ]
+    },
+    {
+      "id": "tool-llm-chinesemedicine-ner",
+      "type": "resource",
+      "name": "中医药实体识别的训练和评测脚本",
+      "year": 2025,
+      "date": "2025.01.10",
+      "venue": "GitHub",
+      "summary_zh": "作者称训练、验证和测试共约六千条标注数据。项目列出数据处理、训练、评测脚本和一份微调增量文件。",
+      "tags": [
+        "tool",
+        "ner",
+        "llm"
+      ],
+      "links": {
+        "GitHub": "https://github.com/nur1225/LLM-ChineseMedicine-NER",
+        "固定版本": "https://github.com/nur1225/LLM-ChineseMedicine-NER/tree/14a288d5625e35115f7d019676bf8c27b13bb3fe",
+        "项目说明": "https://github.com/nur1225/LLM-ChineseMedicine-NER/blob/14a288d5625e35115f7d019676bf8c27b13bb3fe/README.md",
+        "许可": "https://github.com/nur1225/LLM-ChineseMedicine-NER/blob/14a288d5625e35115f7d019676bf8c27b13bb3fe/LICENSE"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "Repository license: Apache-2.0. Check rights to individual datasets and models separately.",
+      "source_revision": "14a288d5625e35115f7d019676bf8c27b13bb3fe",
+      "access": "public-files",
+      "year_basis": "所引提交的日期",
+      "source_title": "nur1225/LLM-ChineseMedicine-NER",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tool-zhongyi-ner2",
+        "expert-ciatcm-098-2023",
+        "paper-doi-41af3f4c0c10"
+      ]
+    },
+    {
+      "id": "tool-zhongyi-ner2",
+      "type": "resource",
+      "name": "用古文模型标出古籍术语的起止位置",
+      "year": 2026,
+      "date": "2026.09.24",
+      "venue": "GitHub",
+      "summary_zh": "项目说明用 GuwenBERT 编码古文，再用指针网络定位术语。目录包含格式转换、划分、标注示例和测试代码。",
+      "tags": [
+        "tool",
+        "ner",
+        "classical"
+      ],
+      "links": {
+        "GitHub": "https://github.com/KuoChing-cmd/ZhongYi-NER2",
+        "固定版本": "https://github.com/KuoChing-cmd/ZhongYi-NER2/tree/e0cbb6184dcf49a769e9865452edb0d81618e362",
+        "项目说明": "https://github.com/KuoChing-cmd/ZhongYi-NER2/blob/e0cbb6184dcf49a769e9865452edb0d81618e362/README.md"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "No repository license was identified at this revision. Public visibility alone does not grant permission to redistribute.",
+      "source_revision": "e0cbb6184dcf49a769e9865452edb0d81618e362",
+      "access": "public-files",
+      "year_basis": "所引提交的日期",
+      "source_title": "KuoChing-cmd/ZhongYi-NER2",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tool-llm-chinesemedicine-ner",
+        "pat-cn115688780b"
+      ]
+    },
+    {
+      "id": "tool-xiaomile-bencao",
+      "type": "resource",
+      "name": "以《本草纲目》做问答微调的项目",
+      "year": 2024,
+      "date": "2024.03.13",
+      "venue": "GitHub",
+      "summary_zh": "项目从《本草纲目》条目组织问答，目录列出表格转换、数据划分和两套 InternLM 系列微调配置。",
+      "tags": [
+        "tool",
+        "llm",
+        "herbs"
+      ],
+      "links": {
+        "GitHub": "https://github.com/xiaomile/ChineseMedicalAssistant",
+        "固定版本": "https://github.com/xiaomile/ChineseMedicalAssistant/tree/5ae5805ccabe0378e60ffd71d90baa99b4435b37",
+        "项目说明": "https://github.com/xiaomile/ChineseMedicalAssistant/blob/5ae5805ccabe0378e60ffd71d90baa99b4435b37/README.md"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "No repository license was identified at this revision. Public visibility alone does not grant permission to redistribute.",
+      "source_revision": "5ae5805ccabe0378e60ffd71d90baa99b4435b37",
+      "access": "public-files",
+      "year_basis": "所引提交的日期",
+      "source_title": "xiaomile/ChineseMedicalAssistant",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-115-2024",
+        "ds-ksh-tcm-herbs"
+      ]
+    },
+    {
+      "id": "hf-croaker3-hwtcm-shennong",
+      "type": "model_hf",
+      "name": "Croaker3/Qwen3-4B-hwtcm-shennong",
+      "year": 2025,
+      "date": "2025.05.12",
+      "venue": "Hugging Face",
+      "summary_zh": "目录列出一个约 2.50 GB 的 Q4_K_M 格式文件。元数据标识为 Qwen3 架构。没有找到能确认训练语料、评测结果或许可的模型卡。",
+      "tags": [
+        "model",
+        "gguf",
+        "quantization"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/Croaker3/Qwen3-4B-hwtcm-shennong",
+        "固定版本": "https://huggingface.co/Croaker3/Qwen3-4B-hwtcm-shennong/tree/fb4624cc1831a2a362dc43a8f2f8cda4018a49f8"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "No license was specified in the metadata checked. Verify reuse rights with the publisher.",
+      "title_zh": "Qwen3 中医主题的 Q4_K_M 文件",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-weights",
+      "section": "Hugging Face 开源模型（精选）",
+      "source_revision": "fb4624cc1831a2a362dc43a8f2f8cda4018a49f8",
+      "hf_releases": [
+        {
+          "repo": "Croaker3/Qwen3-4B-hwtcm-shennong",
+          "revision": "fb4624cc1831a2a362dc43a8f2f8cda4018a49f8",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "unsloth.Q4_K_M.gguf",
+          "bytes": 2497280768,
+          "lfs_sha256": "c2b15a7713a015282127f583376d2abe6fb98ba6fae9ddb743a13820dd6742d8"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "hf-elonyi-qwen-zhongyi"
+      ]
+    },
+    {
+      "id": "hf-sijiasijia-tcm-rag",
+      "type": "model_hf",
+      "name": "sijiasijia/TCM-rag-qwen2.5-7b",
+      "year": 2025,
+      "date": "2025.11.07",
+      "venue": "Hugging Face",
+      "summary_zh": "模型卡指定 Qwen2.5-7B-Instruct 为底座。约 323 MB 的文件只记录微调带来的变化，使用时还要准备匹配的原模型。",
+      "tags": [
+        "model",
+        "lora",
+        "retrieval"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/sijiasijia/TCM-rag-qwen2.5-7b",
+        "固定版本": "https://huggingface.co/sijiasijia/TCM-rag-qwen2.5-7b/tree/e939814d9f0cceda69c9650974f03ae381c2857f"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "No license was specified in the metadata checked. Verify reuse rights with the publisher.",
+      "title_zh": "TCM-rag 的 Qwen2.5 微调增量",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-files",
+      "section": "Hugging Face 开源模型（精选）",
+      "source_revision": "e939814d9f0cceda69c9650974f03ae381c2857f",
+      "hf_releases": [
+        {
+          "repo": "sijiasijia/TCM-rag-qwen2.5-7b",
+          "revision": "e939814d9f0cceda69c9650974f03ae381c2857f",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "adapter",
+          "weight_files": 1
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "adapter_model.safetensors",
+          "bytes": 323014168,
+          "lfs_sha256": "c4a20db41c14aa390b2389b376d1f7b5d62a8d200abcf03ff3f7f40343c8792e"
+        }
+      ],
+      "base_model": "Qwen/Qwen2.5-7B-Instruct",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "hf-elonyi-qwen-zhongyi"
+      ]
+    },
+    {
+      "id": "hf-elonyi-qwen-zhongyi",
+      "type": "model_hf",
+      "name": "ElonYi/Qwen2.5-7B-zhongyi",
+      "year": 2024,
+      "date": "2024.10.10",
+      "venue": "Hugging Face",
+      "summary_zh": "同一版本列出微调增量和 BF16、Q4_K_M、Q5_K_M、Q8_0 四种 GGUF 文件。模型卡给出的底座是 unsloth 的 Qwen2.5-7B 四位版本。",
+      "tags": [
+        "model",
+        "gguf",
+        "lora"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/ElonYi/Qwen2.5-7B-zhongyi",
+        "固定版本": "https://huggingface.co/ElonYi/Qwen2.5-7B-zhongyi/tree/1acb0083f65016ce8109747dc2ae4cb895dadc2c"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The repository declares apache-2.0. Check underlying data and model terms separately.",
+      "title_zh": "Qwen2.5 中医微调与四档 GGUF 文件",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-weights",
+      "section": "Hugging Face 开源模型（精选）",
+      "source_revision": "1acb0083f65016ce8109747dc2ae4cb895dadc2c",
+      "hf_releases": [
+        {
+          "repo": "ElonYi/Qwen2.5-7B-zhongyi",
+          "revision": "1acb0083f65016ce8109747dc2ae4cb895dadc2c",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 5,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "adapter_model.safetensors",
+          "bytes": 161533192,
+          "lfs_sha256": "6e0e13385da772770bdffcf83fb00283a391f8e4946933a3604ef9aa892829a2"
+        },
+        {
+          "name": "unsloth.BF16.gguf",
+          "bytes": 15237850592,
+          "lfs_sha256": "8c7bfdcad8b02905742e948404f69897070bc779f950459a3e6ccd081426610d"
+        },
+        {
+          "name": "unsloth.Q4_K_M.gguf",
+          "bytes": 4683070944,
+          "lfs_sha256": "d869018a82fcd9e0dc8283fdf853d59052965a9c41cec47972fe637cc7c1545a"
+        },
+        {
+          "name": "unsloth.Q5_K_M.gguf",
+          "bytes": 5444828640,
+          "lfs_sha256": "f01d2ef62db9717767049de68577ededc68d6e2f8955076be4555467b503c09b"
+        },
+        {
+          "name": "unsloth.Q8_0.gguf",
+          "bytes": 8098522592,
+          "lfs_sha256": "0105a7ea2033886f1184196bdc2cc30064ad9ae915ed3b84079e120b0f9109d7"
+        }
+      ],
+      "base_model": "unsloth/qwen2.5-7b-bnb-4bit",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "hf-croaker3-hwtcm-shennong",
+        "hf-sijiasijia-tcm-rag",
+        "hf-danielli-tcm-sft"
+      ]
+    },
+    {
+      "id": "hf-zyc-tcm-grpo",
+      "type": "model_hf",
+      "name": "zyc-zju/TCM-1.5B-GRPO",
+      "year": 2025,
+      "date": "2025.02.28",
+      "venue": "Hugging Face",
+      "summary_zh": "模型卡标注底座为 Qwen2.5-1.5B-Instruct，训练方法标签为 GRPO。目录列出一份约 3.09 GB 的模型权重。",
+      "tags": [
+        "model",
+        "grpo"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/zyc-zju/TCM-1.5B-GRPO",
+        "固定版本": "https://huggingface.co/zyc-zju/TCM-1.5B-GRPO/tree/a8cae73b84f978b1779691edba9649ce321cc642"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "No license was specified in the metadata checked. Verify reuse rights with the publisher.",
+      "title_zh": "TCM-1.5B-GRPO 权重",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-weights",
+      "section": "Hugging Face 开源模型（精选）",
+      "source_revision": "a8cae73b84f978b1779691edba9649ce321cc642",
+      "hf_releases": [
+        {
+          "repo": "zyc-zju/TCM-1.5B-GRPO",
+          "revision": "a8cae73b84f978b1779691edba9649ce321cc642",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 1
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "model.safetensors",
+          "bytes": 3087467144,
+          "lfs_sha256": "c0c709f6e09f540c2ac19099d91f46662ac85baf61838a76bd16ca349d16414f"
+        }
+      ],
+      "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "hf-danielli-tcm-sft"
+      ]
+    },
+    {
+      "id": "hf-danielli-tcm-sft",
+      "type": "model_hf",
+      "name": "danielli2003/llama3.2-3b-tcm-sft",
+      "year": 2025,
+      "date": "2025.11.28",
+      "venue": "Hugging Face",
+      "summary_zh": "模型卡列出 Llama-3.2-3B-Instruct 的 Unsloth 版本。目录把同一个模型的权重分成两份，合计约 6.43 GB。",
+      "tags": [
+        "model",
+        "sft"
+      ],
+      "links": {
+        "模型": "https://huggingface.co/danielli2003/llama3.2-3b-tcm-sft",
+        "固定版本": "https://huggingface.co/danielli2003/llama3.2-3b-tcm-sft/tree/78b81cc5ad6c494f8216eef8d167fdba500bd2ae"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The repository declares apache-2.0. Check underlying data and model terms separately.",
+      "title_zh": "Llama 3.2 中医主题微调权重",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-weights",
+      "section": "Hugging Face 开源模型（精选）",
+      "source_revision": "78b81cc5ad6c494f8216eef8d167fdba500bd2ae",
+      "hf_releases": [
+        {
+          "repo": "danielli2003/llama3.2-3b-tcm-sft",
+          "revision": "78b81cc5ad6c494f8216eef8d167fdba500bd2ae",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "weights",
+          "weight_files": 2,
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "model-00001-of-00002.safetensors",
+          "bytes": 4965799096,
+          "lfs_sha256": "2cd5546801ef96c649d3fb2163b9d497cc3f029cbc831ac9bfa7908b56daf946"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors",
+          "bytes": 1459729952,
+          "lfs_sha256": "bd8b587eb757700e150950e07ade017ad7408af6b392edd628eca8ebf1aa35a1"
+        }
+      ],
+      "base_model": "unsloth/Llama-3.2-3B-Instruct",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "hf-zyc-tcm-grpo",
+        "hf-elonyi-qwen-zhongyi"
+      ]
+    },
+    {
+      "id": "ds-ksh-tcm-herbs",
+      "type": "dataset",
+      "name": "ksh-nyp/tcm-qna",
+      "year": 2024,
+      "date": "2024.02.18",
+      "venue": "Hugging Face",
+      "summary_zh": "固定版本仅列出一份约 268 KB 的 TCMHerbsKnowledgeBase.csv。现有目录无法核实药材条目数、出处或是否包含问答对。",
+      "tags": [
+        "herbs",
+        "knowledge-base"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/ksh-nyp/tcm-qna",
+        "固定版本": "https://huggingface.co/datasets/ksh-nyp/tcm-qna/tree/7418ab3f7afac89aedb620cf1507d485205aac34"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The repository declares apache-2.0. Check underlying data and model terms separately.",
+      "title_zh": "中药问答项目中的药材知识表",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-files",
+      "section": "公开资料整理",
+      "source_revision": "7418ab3f7afac89aedb620cf1507d485205aac34",
+      "hf_releases": [
+        {
+          "repo": "ksh-nyp/tcm-qna",
+          "revision": "7418ab3f7afac89aedb620cf1507d485205aac34",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "data-files",
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "TCMHerbsKnowledgeBase.csv",
+          "bytes": 267874,
+          "git_blob": "f92c2799ece105cec76464d010fd58971d5af475"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tool-xiaomile-bencao"
+      ]
+    },
+    {
+      "id": "ds-aunaun-tcm-sft",
+      "type": "dataset",
+      "name": "aunaun/TCM_SFT_dataset",
+      "year": 2026,
+      "date": "2026.01.28",
+      "venue": "Hugging Face",
+      "summary_zh": "版本页列出一份约 17.24 MB 的 JSONL 合并文件。作者将项目标为中医主题，没有分别列出训练、验证和测试文件。",
+      "tags": [
+        "instruction",
+        "sft"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/aunaun/TCM_SFT_dataset",
+        "固定版本": "https://huggingface.co/datasets/aunaun/TCM_SFT_dataset/tree/801099c1cfb743d652538ab652c5e51de8ba6eaa"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The repository declares mit. Check underlying data and model terms separately.",
+      "title_zh": "中医指令微调合并文件",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-files",
+      "section": "公开资料整理",
+      "source_revision": "801099c1cfb743d652538ab652c5e51de8ba6eaa",
+      "hf_releases": [
+        {
+          "repo": "aunaun/TCM_SFT_dataset",
+          "revision": "801099c1cfb743d652538ab652c5e51de8ba6eaa",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "data-files",
+          "declared_license": "mit"
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "merged_sft_data.jsonl",
+          "bytes": 17238325,
+          "lfs_sha256": "0c99dd4d58b26ba06847ff1afaf8c3635d3e41a9812669c0135e8d19c10cd574"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "ds-aireduces-tcm",
+        "ds-shennong"
+      ]
+    },
+    {
+      "id": "ds-aireduces-tcm",
+      "type": "dataset",
+      "name": "aireduces/tcm_data",
+      "year": 2025,
+      "date": "2025.03.06",
+      "venue": "Hugging Face",
+      "summary_zh": "目录列出 train.json 和 test.json。另一份中医资料汇编也包含这两个文件，公开清单中的文件指纹分别一致。",
+      "tags": [
+        "corpus",
+        "training"
+      ],
+      "links": {
+        "数据集": "https://huggingface.co/datasets/aireduces/tcm_data",
+        "固定版本": "https://huggingface.co/datasets/aireduces/tcm_data/tree/c3751d9596953c7c39bae9334ff3cf13232405d4",
+        "汇编目录": "https://huggingface.co/datasets/chozzc/Chinese-Medicine-dataset/tree/26465feb6c4972fdb4bea65c21b0ecc4bd0abccc"
+      },
+      "access_checked_at": "2026-12-29",
+      "license_note": "The repository declares apache-2.0. Check underlying data and model terms separately.",
+      "title_zh": "中医训练与测试 JSON 文件",
+      "year_basis": "所引版本在 Hugging Face 的更新日",
+      "access": "public-files",
+      "section": "公开资料整理",
+      "source_revision": "c3751d9596953c7c39bae9334ff3cf13232405d4",
+      "hf_releases": [
+        {
+          "repo": "aireduces/tcm_data",
+          "revision": "c3751d9596953c7c39bae9334ff3cf13232405d4",
+          "checked_at": "2026-12-29",
+          "gated": false,
+          "listing": "data-files",
+          "declared_license": "apache-2.0"
+        }
+      ],
+      "file_manifest": [
+        {
+          "name": "test.json",
+          "bytes": 331912,
+          "git_blob": "5d140beaf3724d10b67026d8ec051d44a63d4bce"
+        },
+        {
+          "name": "train.json",
+          "bytes": 2930043,
+          "git_blob": "58202e35f32522f6308ed198021bc81cc183ffe9"
+        }
+      ],
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "ds-aunaun-tcm-sft",
+        "ds-tcm19w-sft-part"
+      ]
+    },
+    {
+      "id": "paper-doi-fcd567d678ef",
+      "type": "resource",
+      "name": "Research on entity recognition of Chinese medical case text for stroke disease by integrating data enhancement and loss weighting",
+      "title_zh": "中风医案中少数类别的实体识别",
+      "summary_zh": "预印本比较了 16 种组合。作者报告，扩充样本并提高少数类别权重后，最佳组合的宏平均 F1 为 87.88%。",
+      "tags": [
+        "ner",
+        "preprint",
+        "stroke"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2139/ssrn.5940882",
+        "SSRN": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5940882"
+      },
+      "paper_title": "Research on entity recognition of Chinese medical case text for stroke disease by integrating data enhancement and loss weighting",
+      "authors": [
+        "Jiawei Zhou",
+        "Leran LIANG",
+        "Yuhao Yan",
+        "Yitong Lian",
+        "Meng Yang",
+        "Zhenhu Chen",
+        "Xiufeng Lu"
+      ],
+      "first_author": "Jiawei Zhou",
+      "year": 2026,
+      "venue": "SSRN",
+      "year_basis": "公开稿题录所列年份",
+      "publication_type": "preprint",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.2139/ssrn.5940882",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-19a277db58b0",
+        "tool-stroke-ner-zenodo"
+      ]
+    },
+    {
+      "id": "paper-doi-12e7ef4f31c9",
+      "type": "resource",
+      "name": "Automatic Recognition of Special Language Phenomena in Shanghan Lun (Treatise on Febrile Diseases)—Part-of-Speech and Syntax Analysis of Inverted Sentences and Omitted Sentences",
+      "title_zh": "《伤寒论》的倒装、省略与自动分析",
+      "summary_zh": "论文从倒装、省略等句式出发，讨论分词和句法分析为什么容易出错，并梳理规则方法的适用范围。",
+      "tags": [
+        "classical",
+        "segmentation",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.12677/ml.2026.148878"
+      },
+      "paper_title": "Automatic Recognition of Special Language Phenomena in Shanghan Lun (Treatise on Febrile Diseases)—Part-of-Speech and Syntax Analysis of Inverted Sentences and Omitted Sentences",
+      "authors": [
+        "徐红"
+      ],
+      "first_author": "徐红",
+      "year": 2026,
+      "venue": "Modern Linguistics",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.12677/ml.2026.148878",
+      "volume": "14",
+      "issue": "08",
+      "pages": "1103-1110",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "shanghan-eppi",
+        "paper-doi-7499716fe94e"
+      ]
+    },
+    {
+      "id": "paper-doi-5e2678e49c7f",
+      "type": "resource",
+      "name": "中医药术语英译规范化研究——基于步长制药术语语料库的实证分析",
+      "title_zh": "中医药术语英译怎样保持前后一致",
+      "summary_zh": "以一家企业的术语语料为例，分析同一词在不同语境中出现多种译法的原因，提出分层分类和持续维护译词的办法。",
+      "tags": [
+        "translation",
+        "corpus",
+        "terminology"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.61369/eti.2025050031"
+      },
+      "paper_title": "中医药术语英译规范化研究——基于步长制药术语语料库的实证分析",
+      "authors": [
+        "李婷"
+      ],
+      "first_author": "李婷",
+      "year": 2025,
+      "venue": "Education and Teaching Innovation",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.61369/eti.2025050031",
+      "volume": "3",
+      "issue": "5",
+      "article_number": "62",
+      "date": "2025.05.20",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-d75eff4d823b",
+        "paper-doi-89419307f3d0"
+      ]
+    },
+    {
+      "id": "paper-doi-d75eff4d823b",
+      "type": "resource",
+      "name": "中醫、翻譯與科技：漢英雙語敦煌醫藥文獻線上語料庫之建置框架 (Traditional Chinese Medicine, Translation, and Technology: A Framework for the Development of a Chinese-English Parallel Corpus of Medical Manuscripts in Dunhuang)",
+      "title_zh": "敦煌医药文献的汉英对照语料库框架",
+      "summary_zh": "这篇论文提出把敦煌医药文献与英文译文对应起来的在线语料库框架。题录可查，可下载语料和对齐粒度仍待核实。",
+      "tags": [
+        "translation",
+        "corpus",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.2139/ssrn.4141433",
+        "SSRN": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4141433"
+      },
+      "paper_title": "中醫、翻譯與科技：漢英雙語敦煌醫藥文獻線上語料庫之建置框架 (Traditional Chinese Medicine, Translation, and Technology: A Framework for the Development of a Chinese-English Parallel Corpus of Medical Manuscripts in Dunhuang)",
+      "authors": [
+        "Sai Yau Siu"
+      ],
+      "first_author": "Sai Yau Siu",
+      "year": 2018,
+      "venue": "SSRN",
+      "year_basis": "公开稿题录所列年份",
+      "publication_type": "working-paper",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "verification_scope": "bibliographic",
+      "doi": "10.2139/ssrn.4141433",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-5e2678e49c7f",
+        "paper-pmid-19213353",
+        "thesis-hnucm-songxiyue-parallel"
+      ]
+    },
+    {
+      "id": "paper-doi-89419307f3d0",
+      "type": "resource",
+      "name": "Searching for a New Path to Research on Basic Theory of Korean Medicine: Metaphorical Understanding of Korean Medicine Theories and Terminologies",
+      "title_zh": "从隐喻理解韩医理论和术语",
+      "summary_zh": "作者用概念隐喻讨论韩医术语，分析人们怎样借用自然现象来描述身体和疾病。",
+      "tags": [
+        "terminology",
+        "east-asian-tm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.15188/kjopp.2021.10.35.5.139"
+      },
+      "paper_title": "Searching for a New Path to Research on Basic Theory of Korean Medicine: Metaphorical Understanding of Korean Medicine Theories and Terminologies",
+      "authors": [
+        "Choong-Yeol Lee"
+      ],
+      "first_author": "Choong-Yeol Lee",
+      "year": 2021,
+      "venue": "Journal of Physiology & Pathology in Korean Medicine",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.15188/kjopp.2021.10.35.5.139",
+      "volume": "35",
+      "issue": "5",
+      "pages": "139-150",
+      "date": "2021.10.25",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-5e2678e49c7f"
+      ]
+    },
+    {
+      "id": "paper-doi-3de01ac5d546",
+      "type": "resource",
+      "name": "ANeTCM: A Novel MRC Framework for Traditional Chinese Medicine Named Entity Recognition",
+      "title_zh": "ANeTCM 把标注术语改成阅读理解问题",
+      "summary_zh": "研究用中医医案继续训练 RoBERTa，再通过提问寻找不同类别的实体，并在两套数据上考察类别不均衡问题。",
+      "tags": [
+        "ner",
+        "nlp",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/access.2024.3444772"
+      },
+      "paper_title": "ANeTCM: A Novel MRC Framework for Traditional Chinese Medicine Named Entity Recognition",
+      "authors": [
+        "Yuanyu Feng",
+        "Yan Zhou"
+      ],
+      "first_author": "Yuanyu Feng",
+      "year": 2024,
+      "venue": "IEEE Access",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/access.2024.3444772",
+      "volume": "12",
+      "pages": "113235-113243",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-22b20ed16abf",
+        "paper-doi-19a277db58b0",
+        "expert-ciatcm-098-2023"
+      ]
+    },
+    {
+      "id": "paper-doi-6a877053b432",
+      "type": "resource",
+      "name": "Research on Named Entity Recognition of Traditional Chinese Medicine Text Based on RoBERTa-BiLSTM-CRF",
+      "title_zh": "从中药说明书中识别实体",
+      "summary_zh": "研究用 RoBERTa 获取上下文，再结合双向序列模型和条件随机场识别说明书术语，报告 F1 为 86.25%。",
+      "tags": [
+        "ner",
+        "herbs"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/iciibms62405.2024.10792716"
+      },
+      "paper_title": "Research on Named Entity Recognition of Traditional Chinese Medicine Text Based on RoBERTa-BiLSTM-CRF",
+      "authors": [
+        "Yunxiang Liu",
+        "Mengtian Liu"
+      ],
+      "first_author": "Yunxiang Liu",
+      "year": 2024,
+      "venue": "2024 9th International Conference on Intelligent Informatics and Biomedical Sciences (ICIIBMS)",
+      "year_basis": "出版题录年份",
+      "publication_type": "proceedings-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/iciibms62405.2024.10792716",
+      "pages": "130-135",
+      "date": "2024.11.21",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-43d6ca4ed1ad",
+        "paper-doi-ad043bf9dfd2"
+      ]
+    },
+    {
+      "id": "paper-doi-19a277db58b0",
+      "type": "resource",
+      "name": "A Dynamic Optimization-Based Ensemble Learning Method for Traditional Chinese Medicine Named Entity Recognition",
+      "title_zh": "动态调整样本权重的中医实体识别",
+      "summary_zh": "作者把多个模型的结果结合起来，在训练时更关注难例。相对 BERT-BiLSTM-CRF，论文报告 F1 提高 0.56。",
+      "tags": [
+        "ner",
+        "evaluation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/access.2023.3313608"
+      },
+      "paper_title": "A Dynamic Optimization-Based Ensemble Learning Method for Traditional Chinese Medicine Named Entity Recognition",
+      "authors": [
+        "Zongyao Zhao",
+        "Yue Qian",
+        "Qirui Liu",
+        "Jiaxu Chen",
+        "Yueyun Liu"
+      ],
+      "first_author": "Zongyao Zhao",
+      "year": 2023,
+      "venue": "IEEE Access",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/access.2023.3313608",
+      "volume": "11",
+      "pages": "99101-99110",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-3de01ac5d546",
+        "paper-doi-22b20ed16abf",
+        "tcm-clinical-ner",
+        "expert-ciatcm-100-2023",
+        "paper-doi-fcd567d678ef"
+      ]
+    },
+    {
+      "id": "paper-doi-22b20ed16abf",
+      "type": "resource",
+      "name": "Improving Distantly-Supervised Named Entity Recognition for Traditional Chinese Medicine Text via a Novel Back-Labeling Approach",
+      "title_zh": "词典没收录的中医术语怎样补标",
+      "summary_zh": "从词典自动生成的标签会漏掉新词。研究讨论怎样补回这类标签，减少将实体误作普通文本的情况。",
+      "tags": [
+        "ner",
+        "annotation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/access.2020.3015056"
+      },
+      "paper_title": "Improving Distantly-Supervised Named Entity Recognition for Traditional Chinese Medicine Text via a Novel Back-Labeling Approach",
+      "authors": [
+        "Dezheng Zhang",
+        "Chao Xia",
+        "Cong Xu",
+        "Qi Jia",
+        "Shibing Yang",
+        "Xiong Luo",
+        "Yonghong Xie"
+      ],
+      "first_author": "Dezheng Zhang",
+      "year": 2020,
+      "venue": "IEEE Access",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/access.2020.3015056",
+      "volume": "8",
+      "pages": "145413-145421",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-3de01ac5d546",
+        "paper-doi-19a277db58b0",
+        "expert-ciatcm-098-2023"
+      ]
+    },
+    {
+      "id": "paper-doi-43d6ca4ed1ad",
+      "type": "resource",
+      "name": "Research on Named Entity Recognition in Traditional Chinese Medicine Herbal Texts",
+      "title_zh": "本草文献里的实体怎样标注和识别",
+      "summary_zh": "团队用 BIO 方式标注本草文献，再用 BERT 识别实体。论文报告精确率 71.49%、召回率 72.33%、F1 为 71.91%。",
+      "tags": [
+        "ner",
+        "herbs",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bibm58861.2023.10385768"
+      },
+      "paper_title": "Research on Named Entity Recognition in Traditional Chinese Medicine Herbal Texts",
+      "authors": [
+        "Lin Tong",
+        "Sihong Liu",
+        "Ziling Zeng",
+        "Guangkun Chen",
+        "Yu Zhang",
+        "Qikai Niu",
+        "Danping Zheng",
+        "Hongtao Li",
+        "Huamin Zhang",
+        "Lei Zhang"
+      ],
+      "first_author": "Lin Tong",
+      "year": 2023,
+      "venue": "2023 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "year_basis": "出版题录年份",
+      "publication_type": "proceedings-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/bibm58861.2023.10385768",
+      "pages": "4636-4639",
+      "date": "2023.12.05",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-6a877053b432",
+        "ds-lowryyyy-tcm-ner"
+      ]
+    },
+    {
+      "id": "paper-doi-ad043bf9dfd2",
+      "type": "resource",
+      "name": "Research on Entity Recognition in Traditional Chinese Medicine Diet",
+      "title_zh": "中医食疗文本里的实体与句式线索",
+      "summary_zh": "研究在自建食疗语料中使用条件随机场，考察句子结构和语料扩充对识别局部表现及辨证信息的影响。",
+      "tags": [
+        "ner",
+        "text-mining"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/ihmsc.2017.72"
+      },
+      "paper_title": "Research on Entity Recognition in Traditional Chinese Medicine Diet",
+      "authors": [
+        "Yingying Zhao"
+      ],
+      "first_author": "Yingying Zhao",
+      "year": 2017,
+      "venue": "2017 9th International Conference on Intelligent Human-Machine Systems and Cybernetics (IHMSC)",
+      "year_basis": "出版题录年份",
+      "publication_type": "proceedings-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/ihmsc.2017.72",
+      "pages": "284-287",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-6a877053b432"
+      ]
+    },
+    {
+      "id": "paper-doi-f637ebbcd113",
+      "type": "resource",
+      "name": "Research on Named Entity Recognition of Traditional Chinese Medicine Electronic Medical Records",
+      "title_zh": "中医电子病历的命名实体识别",
+      "summary_zh": "这是研究中医电子病历实体识别的会议论文章节。目前可核对章节题录与出版信息，具体语料规模和类别结果待查。",
+      "tags": [
+        "ner",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/978-3-030-61951-0_6"
+      },
+      "paper_title": "Research on Named Entity Recognition of Traditional Chinese Medicine Electronic Medical Records",
+      "authors": [
+        "Feng Lin",
+        "Dan Xie"
+      ],
+      "first_author": "Feng Lin",
+      "year": 2020,
+      "venue": "Lecture Notes in Computer Science",
+      "year_basis": "出版题录年份",
+      "publication_type": "book-chapter",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "verification_scope": "bibliographic",
+      "doi": "10.1007/978-3-030-61951-0_6",
+      "pages": "61-67",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tcm-clinical-ner"
+      ]
+    },
+    {
+      "id": "paper-doi-3ad8d1ca4724",
+      "type": "resource",
+      "name": "A NLP Application of Automated Symptom Information Extraction from TCM Medical Cases",
+      "title_zh": "从中医心系医案里提取症状",
+      "summary_zh": "团队在自建词典基础上比较 TF-IDF 和 Word2vec 提取症状的表现，作者在所用医案中观察到后者更好。",
+      "tags": [
+        "extraction",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/iccs56273.2022.9988199"
+      },
+      "paper_title": "A NLP Application of Automated Symptom Information Extraction from TCM Medical Cases",
+      "authors": [
+        "Cheng Qiang",
+        "Du Zhong-min"
+      ],
+      "first_author": "Cheng Qiang",
+      "year": 2022,
+      "venue": "2022 IEEE 2nd International Conference on Computer Systems (ICCS)",
+      "year_basis": "出版题录年份",
+      "publication_type": "proceedings-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/iccs56273.2022.9988199",
+      "pages": "35-39",
+      "date": "2022.09.23",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-41d9098a9ad0"
+      ]
+    },
+    {
+      "id": "paper-doi-7442248f585b",
+      "type": "resource",
+      "name": "Few-Shot Joint Extraction of Entity-Relation Triples in the Domain of Ancient Chinese Medical Texts",
+      "title_zh": "少量标注下同时找出古籍术语及其关系",
+      "summary_zh": "研究把多种粒度的实体和关系信息放在一起，尝试从一句古文中提取多组三元组，在自建语料上检验方法。",
+      "tags": [
+        "extraction",
+        "relation",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.63313/ebm.9056"
+      },
+      "paper_title": "Few-Shot Joint Extraction of Entity-Relation Triples in the Domain of Ancient Chinese Medical Texts",
+      "authors": [
+        "Chaofan Wang",
+        "Jun Pan"
+      ],
+      "first_author": "Chaofan Wang",
+      "year": 2025,
+      "venue": "Economics & Business Management",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.63313/ebm.9056",
+      "volume": "1",
+      "issue": "3",
+      "article_number": "55",
+      "date": "2025.05.20",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-099-2023",
+        "tool-ecke-zenodo"
+      ]
+    },
+    {
+      "id": "paper-doi-41d9098a9ad0",
+      "type": "resource",
+      "name": "Automatic Extraction of Clinical Symptoms in Traditional Chinese Medicine for Electronic Medical Records",
+      "title_zh": "从电子病历分开提取症状和属性",
+      "summary_zh": "研究在一家医院的鼓胀病历上区分症状主体、获取方式和属性。论文在不同环节分别报告 F1，便于查错。",
+      "tags": [
+        "extraction",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1109/bibm52615.2021.9669345"
+      },
+      "paper_title": "Automatic Extraction of Clinical Symptoms in Traditional Chinese Medicine for Electronic Medical Records",
+      "authors": [
+        "Zengzhen Du",
+        "Dongxin Tang",
+        "Dan Xie"
+      ],
+      "first_author": "Zengzhen Du",
+      "year": 2021,
+      "venue": "2021 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "year_basis": "出版题录年份",
+      "publication_type": "proceedings-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.1109/bibm52615.2021.9669345",
+      "pages": "3784-3790",
+      "date": "2021.12.09",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tcm-bert",
+        "expert-ciatcm-126-2025",
+        "paper-doi-3ad8d1ca4724",
+        "thesis-hnucm-zhanglunlun-chest"
+      ]
+    },
+    {
+      "id": "paper-doi-64f3f65b4225",
+      "type": "resource",
+      "name": "Traditional Chinese medicine entity relation extraction based on CNN with segment attention",
+      "title_zh": "按文本片段判断中医实体关系",
+      "summary_zh": "这篇论文研究怎样用卷积网络和分段注意力识别中医实体间的关系。可核对出版题录，数据划分和具体分数待查。",
+      "tags": [
+        "extraction",
+        "relation"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/s00521-021-05897-9"
+      },
+      "paper_title": "Traditional Chinese medicine entity relation extraction based on CNN with segment attention",
+      "authors": [
+        "Tian Bai",
+        "Haotian Guan",
+        "Shang Wang",
+        "Ye Wang",
+        "Lan Huang"
+      ],
+      "first_author": "Tian Bai",
+      "year": 2022,
+      "venue": "Neural Computing and Applications",
+      "year_basis": "纸本卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "first_publication_date": "2021-03-20",
+      "verification_scope": "bibliographic",
+      "doi": "10.1007/s00521-021-05897-9",
+      "volume": "34",
+      "issue": "4",
+      "pages": "2739-2748",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "kg-tcm-health-2017",
+        "expert-ciatcm-099-2023"
+      ]
+    },
+    {
+      "id": "paper-doi-41af3f4c0c10",
+      "type": "resource",
+      "name": "Enhancing Traditional Chinese Medicine Information Extraction Using Instruction-Tuned Large Models",
+      "title_zh": "用指令微调的大模型提取中医文本信息",
+      "summary_zh": "这篇会议论文章节研究指令微调与中医文本抽取。题录可查，具体基座、训练数据和实验指标仍需核对原文。",
+      "tags": [
+        "llm",
+        "extraction"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1007/978-981-96-1809-5_25"
+      },
+      "paper_title": "Enhancing Traditional Chinese Medicine Information Extraction Using Instruction-Tuned Large Models",
+      "authors": [
+        "Jingyao Chen",
+        "Shuqi Xia",
+        "Jinghua Li",
+        "Tong Yu"
+      ],
+      "first_author": "Jingyao Chen",
+      "year": 2025,
+      "venue": "Communications in Computer and Information Science",
+      "year_basis": "出版题录年份",
+      "publication_type": "book-chapter",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "verification_scope": "bibliographic",
+      "doi": "10.1007/978-981-96-1809-5_25",
+      "pages": "331-336",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tool-llm-chinesemedicine-ner"
+      ]
+    },
+    {
+      "id": "paper-pmid-17631797",
+      "type": "resource",
+      "name": "Study on knowledge discovery in traditional Chinese medical case records",
+      "title_zh": "从名医医案中发现知识的方法讨论",
+      "summary_zh": "这篇述评讨论怎样利用医案资料开展知识发现，提出研究应结合医案的记录特点来选择分析方法。",
+      "tags": [
+        "text-mining",
+        "case-records"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3736/jcim20070402",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/17631797/",
+        "Europe PMC": "https://europepmc.org/article/MED/17631797"
+      },
+      "paper_title": "Study on knowledge discovery in traditional Chinese medical case records",
+      "authors": [
+        "You-hua Wang",
+        "Jin-gen Lu",
+        "Tao Liu",
+        "Guang Ji",
+        "Duan Zhou",
+        "Pei-yong Zheng"
+      ],
+      "first_author": "You-hua Wang",
+      "year": 2007,
+      "venue": "Zhong Xi Yi Jie He Xue Bao",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "editorial",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "17631797",
+      "doi": "10.3736/jcim20070402",
+      "volume": "5",
+      "issue": "4",
+      "pages": "368-372",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-b2c07f305103"
+      ]
+    },
+    {
+      "id": "paper-pmid-40350856",
+      "type": "resource",
+      "name": "Medication rules of Astragali Radix in ancient Chinese medical books based on \"disease-medicine-dose\" pattern",
+      "title_zh": "围绕黄芪整理古方中的病、药与剂量",
+      "summary_zh": "作者汇总 2,297 首含黄芪的方剂，把适应证、配伍和用量放回同一份记录中分析。",
+      "tags": [
+        "herbs",
+        "prescription",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.19540/j.cnki.cjcmm.20241114.501",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40350856/",
+        "Europe PMC": "https://europepmc.org/article/MED/40350856"
+      },
+      "paper_title": "Medication rules of Astragali Radix in ancient Chinese medical books based on \"disease-medicine-dose\" pattern",
+      "authors": [
+        "Jia-Lei Cao",
+        "Lü-Yuan Liang",
+        "Yi-Hang Liu",
+        "Zi-Ming Xu",
+        "Xuan Wang",
+        "Wen-Xi Wei",
+        "He-Jia Wan",
+        "Xing-Hang Lyu",
+        "Wei-Xiao Li",
+        "Yu-Xin Zhang",
+        "Bing-Qi Wei",
+        "Xian-Qing Ren"
+      ],
+      "first_author": "Jia-Lei Cao",
+      "year": 2025,
+      "venue": "Zhongguo Zhong Yao Za Zhi",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "40350856",
+      "doi": "10.19540/j.cnki.cjcmm.20241114.501",
+      "volume": "50",
+      "issue": "3",
+      "pages": "798-811",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-41508219"
+      ]
+    },
+    {
+      "id": "paper-pmid-41396966",
+      "type": "resource",
+      "name": "AnnoTCM: An Annotation Tool for Multimodal Metabolite-Phenotype Integration in Decoding Bioactive Compounds of Traditional Chinese Medicine",
+      "title_zh": "AnnoTCM 怎样把代谢物与细胞表型对应起来",
+      "summary_zh": "研究把高内涵细胞表型筛选与非靶向代谢组数据联系起来，用于给候选信号提供注释。",
+      "tags": [
+        "annotation",
+        "herbs",
+        "multimodal"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1021/acs.analchem.5c04126",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41396966/",
+        "Europe PMC": "https://europepmc.org/article/MED/41396966"
+      },
+      "paper_title": "AnnoTCM: An Annotation Tool for Multimodal Metabolite-Phenotype Integration in Decoding Bioactive Compounds of Traditional Chinese Medicine",
+      "authors": [
+        "Xingyi Liang",
+        "Yixin Cui",
+        "Yanwei Tan",
+        "Yang Zhou",
+        "Xingzu Cao",
+        "Zhe Wu",
+        "Chunling Feng",
+        "Xiaodong Wen",
+        "Xudong Xing",
+        "Hua Yang"
+      ],
+      "first_author": "Xingyi Liang",
+      "year": 2026,
+      "venue": "Anal Chem",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "41396966",
+      "first_publication_date": "2025-12-15",
+      "doi": "10.1021/acs.analchem.5c04126",
+      "volume": "98",
+      "issue": "1",
+      "pages": "235-248",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-113-2024"
+      ]
+    },
+    {
+      "id": "paper-pmid-40057235",
+      "type": "resource",
+      "name": "NLP-driven integration of electrophysiology and traditional Chinese medicine for enhanced diagnostics and management of postpartum pain",
+      "title_zh": "产后疼痛研究中的中医文字记录与电生理信息",
+      "summary_zh": "论文尝试把患者自述、病历和中医诊断记录与电生理特征一起建模，并报告回归误差。",
+      "tags": [
+        "clinical",
+        "multimodal",
+        "nlp"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1016/j.slast.2025.100267",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40057235/",
+        "Europe PMC": "https://europepmc.org/article/MED/40057235"
+      },
+      "paper_title": "NLP-driven integration of electrophysiology and traditional Chinese medicine for enhanced diagnostics and management of postpartum pain",
+      "authors": [
+        "Yaning Wang"
+      ],
+      "first_author": "Yaning Wang",
+      "year": 2025,
+      "venue": "SLAS Technol",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "40057235",
+      "first_publication_date": "2025-03-06",
+      "doi": "10.1016/j.slast.2025.100267",
+      "volume": "32",
+      "article_number": "100267",
+      "date": "2025.03.06",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-111-2024"
+      ]
+    },
+    {
+      "id": "paper-pmid-40101083",
+      "type": "survey",
+      "name": "古籍中多寐的针灸选穴记录",
+      "title_zh": "古籍中多寐的针灸选穴记录",
+      "summary_zh": "作者以多寐等词检索中医古籍，整理文献与穴位字段，再分析频次和共同出现的规律。",
+      "tags": [
+        "acupuncture",
+        "classical",
+        "survey"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.1097/md.0000000000041676",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/40101083/",
+        "Europe PMC": "https://europepmc.org/article/MED/40101083",
+        "全文": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922414/"
+      },
+      "paper_title": "Analysis of acupoint selection rules of acupuncture and moxibustion in ancient medical books for the treatment of somnolence: A review",
+      "authors": [
+        "Hai-Qing Zeng",
+        "Ze-Dong-Fang Yuan",
+        "Run-Tian Wu",
+        "A-Ling Tang",
+        "Zhi-Sheng Huang"
+      ],
+      "first_author": "Hai-Qing Zeng",
+      "year": 2025,
+      "venue": "Medicine (Baltimore)",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "review",
+      "license_note": "Europe PMC lists CC BY for the article. Check associated data and code separately.",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "pmid": "40101083",
+      "pmcid": "PMC11922414",
+      "doi": "10.1097/md.0000000000041676",
+      "volume": "104",
+      "issue": "11",
+      "article_number": "e41676",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-32705838"
+      ]
+    },
+    {
+      "id": "paper-pmid-37235489",
+      "type": "survey",
+      "name": "古籍怎样记载乳腺增生相关表现",
+      "title_zh": "古籍怎样记载乳腺增生相关表现",
+      "summary_zh": "综述对照历史病名和相关论述，整理古籍中对病因、病机和治法的描述。",
+      "tags": [
+        "classical",
+        "terminology",
+        "survey"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/37235489/",
+        "Europe PMC": "https://europepmc.org/article/MED/37235489"
+      },
+      "paper_title": "Review of Mammary Gland Hyperplasia in Classical Chinese Medical Literature",
+      "authors": [
+        "Yang Xujie",
+        "Pei Xiaohua"
+      ],
+      "first_author": "Yang Xujie",
+      "year": 2023,
+      "venue": "Altern Ther Health Med",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "review",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "37235489",
+      "volume": "29",
+      "issue": "6",
+      "pages": "97-105",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-19213353"
+      ]
+    },
+    {
+      "id": "paper-pmid-32705838",
+      "type": "resource",
+      "name": "Exploration on the rules of acupoints selection for phlegm disorder treated with acupuncture and moxibustion based on ancient literature study",
+      "title_zh": "古籍痰证针灸记录的选穴与组合",
+      "summary_zh": "研究从古籍整理与痰证相关的穴名、经脉和配伍记录，用频次和组合分析描述历史文献。",
+      "tags": [
+        "acupuncture",
+        "text-mining"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.13702/j.1000-0607.190669",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/32705838/",
+        "Europe PMC": "https://europepmc.org/article/MED/32705838"
+      },
+      "paper_title": "Exploration on the rules of acupoints selection for phlegm disorder treated with acupuncture and moxibustion based on ancient literature study",
+      "authors": [
+        "Fang-Yu Liu",
+        "Min Yang",
+        "Xin-Yi Liu",
+        "Meng-Yao Ma",
+        "Wei Wu",
+        "Mei Han",
+        "Hui-Fang Ma"
+      ],
+      "first_author": "Fang-Yu Liu",
+      "year": 2020,
+      "venue": "Zhen Ci Yan Jiu",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "32705838",
+      "doi": "10.13702/j.1000-0607.190669",
+      "volume": "45",
+      "issue": "7",
+      "pages": "599-603",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-40101083",
+        "paper-pmid-26571908"
+      ]
+    },
+    {
+      "id": "paper-pmid-26964186",
+      "type": "resource",
+      "name": "Acupoints selection rules analysis of ancient acupuncture for urinary incontinence based on data mining technology",
+      "title_zh": "从古代针灸文献整理尿失禁相关穴名",
+      "summary_zh": "作者汇集 356 条古籍文献记录，涉及 41 个穴位，累计记载 364 次。研究用数据挖掘分析这些记录。",
+      "tags": [
+        "acupuncture",
+        "text-mining"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26964186/",
+        "Europe PMC": "https://europepmc.org/article/MED/26964186"
+      },
+      "paper_title": "Acupoints selection rules analysis of ancient acupuncture for urinary incontinence based on data mining technology",
+      "authors": [
+        "Wei Zhang",
+        "Zhigao Tan",
+        "Juanshu Cao",
+        "Houwu Gong",
+        "Zuoai Qin",
+        "Feng Zhong",
+        "Yue Cao",
+        "Yanrong Wei"
+      ],
+      "first_author": "Wei Zhang",
+      "year": 2015,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "26964186",
+      "volume": "35",
+      "issue": "12",
+      "pages": "1299-1303",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-26571908"
+      ]
+    },
+    {
+      "id": "paper-pmid-26571908",
+      "type": "resource",
+      "name": "Rules of acupoints combination of ancient acupuncture for Xiaoke based on data mining technology",
+      "title_zh": "用关联分析研究古籍消渴选穴",
+      "summary_zh": "作者建立消渴相关针灸资料库，分组分析不同记录中穴位一起出现的情况。",
+      "tags": [
+        "acupuncture",
+        "text-mining"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/26571908/",
+        "Europe PMC": "https://europepmc.org/article/MED/26571908"
+      },
+      "paper_title": "Rules of acupoints combination of ancient acupuncture for Xiaoke based on data mining technology",
+      "authors": [
+        "LinLing Xu",
+        "Tianshu Xu",
+        "Jianbin Zhang"
+      ],
+      "first_author": "LinLing Xu",
+      "year": 2015,
+      "venue": "Zhongguo Zhen Jiu",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "26571908",
+      "volume": "35",
+      "issue": "8",
+      "pages": "841-843",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-26964186",
+        "paper-pmid-32705838"
+      ]
+    },
+    {
+      "id": "paper-pmid-19213353",
+      "type": "resource",
+      "name": "English translation of the title of ancient Chinese medical books and documents",
+      "title_zh": "中医古籍书名怎样译成英文",
+      "summary_zh": "文章讨论如何在英文书名中兼顾原书主题、关键术语与文化含义，适合为跨语种检索整理别名。",
+      "tags": [
+        "translation",
+        "classical"
+      ],
+      "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/19213353/",
+        "Europe PMC": "https://europepmc.org/article/MED/19213353"
+      },
+      "paper_title": "English translation of the title of ancient Chinese medical books and documents",
+      "authors": [
+        "Fang Zeng",
+        "Xin Shao",
+        "Pei-Hai Zhang"
+      ],
+      "first_author": "Fang Zeng",
+      "year": 2008,
+      "venue": "Zhongguo Zhong Xi Yi Jie He Za Zhi",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "19213353",
+      "volume": "28",
+      "issue": "11",
+      "pages": "1038-1039",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-37235489",
+        "paper-doi-d75eff4d823b"
+      ]
+    },
+    {
+      "id": "paper-pmid-41508219",
+      "type": "resource",
+      "name": "Study on law of syndrome differentiation and treatment of epilepsy and discovery of effective prescriptions based on ancient medical records",
+      "title_zh": "分阶段整理古籍癫痫医案的证候要素",
+      "summary_zh": "研究分别纳入发作期 77 则、间歇期 29 则古代医案，抽取病性、病位和情志等要素，比较组合规律。",
+      "tags": [
+        "clinical",
+        "classical",
+        "text-mining"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.19540/j.cnki.cjcmm.20250708.501",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/41508219/",
+        "Europe PMC": "https://europepmc.org/article/MED/41508219"
+      },
+      "paper_title": "Study on law of syndrome differentiation and treatment of epilepsy and discovery of effective prescriptions based on ancient medical records",
+      "authors": [
+        "Yuan Yao",
+        "Xue-Pin Wang",
+        "Qi Xie",
+        "Hong-Wei Zhou"
+      ],
+      "first_author": "Yuan Yao",
+      "year": 2025,
+      "venue": "Zhongguo Zhong Yao Za Zhi",
+      "year_basis": "期刊卷期年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "pmid": "41508219",
+      "doi": "10.19540/j.cnki.cjcmm.20250708.501",
+      "volume": "50",
+      "issue": "20",
+      "pages": "5882-5895",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-pmid-40350856",
+        "pat-cn108986911a"
+      ]
+    },
+    {
+      "id": "paper-doi-ae8eb837194c",
+      "type": "resource",
+      "name": "基于知识元标引的《王旭高医案》逻辑数据及知识图谱探析",
+      "title_zh": "《王旭高医案》里的知识单元与语义关联",
+      "summary_zh": "研究先把标引结果转成可查询的记录，再用 Neo4j 建图。作者报告 5,153 个知识元和 510 个语义关联。",
+      "tags": [
+        "knowledge-graph",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.14148/j.issn.1672-0482.2021.0592",
+        "来源": "https://xb.njucm.edu.cn/article/doi/10.14148/j.issn.1672-0482.2021.0592?viewType=HTML"
+      },
+      "paper_title": "基于知识元标引的《王旭高医案》逻辑数据及知识图谱探析",
+      "authors": [
+        "张泠杉",
+        "王凤兰",
+        "邢琛林",
+        "王琨翎子"
+      ],
+      "first_author": "张泠杉",
+      "year": 2021,
+      "venue": "南京中医药大学学报",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.14148/j.issn.1672-0482.2021.0592",
+      "volume": "37",
+      "issue": "4",
+      "pages": "592-596",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "pat-cn119294501a",
+        "thesis-hnucm-luyanjie-mawangdui"
+      ]
+    },
+    {
+      "id": "paper-doi-7499716fe94e",
+      "type": "resource",
+      "name": "基于相对位置自注意力机制的《伤寒论》实体识别",
+      "title_zh": "怎样从《伤寒论》里认出术语",
+      "summary_zh": "模型用相对位置表示字词之间的距离。论文在所用《伤寒论》数据上报告精确率 88.48%、召回率 88.00%、F1 为 88.24%。",
+      "tags": [
+        "ner",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.14148/j.issn.1672-0482.2024.1357",
+        "来源": "https://xb.njucm.edu.cn/cn/article/id/324d4aac-fd43-467b-a9b5-febb11602576",
+        "期刊": "https://xb.njucm.edu.cn/article/doi/10.14148/j.issn.1672-0482.2024.1357"
+      },
+      "paper_title": "基于相对位置自注意力机制的《伤寒论》实体识别",
+      "authors": [
+        "徐弘民",
+        "李红岩",
+        "郎许锋",
+        "周作建",
+        "凌云",
+        "王子琰"
+      ],
+      "first_author": "徐弘民",
+      "year": 2024,
+      "venue": "南京中医药大学学报",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.14148/j.issn.1672-0482.2024.1357",
+      "volume": "40",
+      "issue": "12",
+      "pages": "1357-1365",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-098-2023",
+        "paper-doi-12e7ef4f31c9",
+        "ds-tao-shanghan",
+        "paper-doi-06659af53077"
+      ]
+    },
+    {
+      "id": "paper-doi-06659af53077",
+      "type": "survey",
+      "name": "中医古籍知识抽取研究综述",
+      "title_zh": "中医古籍知识抽取研究综述",
+      "summary_zh": "作者按术语识别和关系抽取梳理已有方法，并讨论统一标注、扩充实体类别和记录操作过程的难点。",
+      "tags": [
+        "survey",
+        "extraction",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.11842/wst.20250408002",
+        "期刊全文": "https://www.sciengine.com/doi/pdf/3423739F51904781AE7E448E342DFF27",
+        "SinoMed": "https://www.sinomed.ac.cn/article.do?ui=2026122709"
+      },
+      "paper_title": "面向中医古籍的知识抽取研究进展",
+      "authors": [
+        "朱可",
+        "李义凯",
+        "李炜弘",
+        "赵智慧",
+        "许强"
+      ],
+      "first_author": "朱可",
+      "year": 2025,
+      "venue": "世界科学技术·中医药现代化",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.11842/wst.20250408002",
+      "volume": "27",
+      "issue": "11",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-099-2023",
+        "paper-doi-7499716fe94e"
+      ]
+    },
+    {
+      "id": "paper-doi-b2c07f305103",
+      "type": "resource",
+      "name": "中医病案知识结构模型构建及应用价值探讨",
+      "title_zh": "怎样分层组织中医病案里的知识",
+      "summary_zh": "文章借助五层知识结构，将原始病案要素和进一步整理出的知识分开，讨论临床、教学和研究场景中的组织方式。",
+      "tags": [
+        "clinical",
+        "informatics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3969/j.issn.1673-6036.2025.08.008",
+        "期刊全文": "https://yxxxx.ac.cn/yxxxx/article/pdf/20250808"
+      },
+      "paper_title": "中医病案知识结构模型构建及应用价值探讨",
+      "authors": [
+        "林玲",
+        "沈绍武",
+        "肖勇",
+        "乔凌雪",
+        "田双桂",
+        "付文娇"
+      ],
+      "first_author": "林玲",
+      "year": 2025,
+      "venue": "医学信息学杂志",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.3969/j.issn.1673-6036.2025.08.008",
+      "volume": "46",
+      "issue": "8",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-127-2025",
+        "paper-pmid-17631797",
+        "paper-doi-28c4d7880901",
+        "person-shen-shaowu"
+      ]
+    },
+    {
+      "id": "paper-doi-28c4d7880901",
+      "type": "resource",
+      "name": "中医临床数据资源管理与服务平台构建研究",
+      "title_zh": "临床数据平台怎样管理多种来源",
+      "summary_zh": "作者从临床数据管理需求出发，讨论系统架构、服务功能和数据安全，分析怎样把医院不同系统中的记录组织起来。",
+      "tags": [
+        "clinical",
+        "informatics"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3969/j.issn.1673-6036.2023.08.015",
+        "期刊全文": "https://yxxxx.ac.cn/yxxxx/article/pdf/20230815"
+      },
+      "paper_title": "中医临床数据资源管理与服务平台构建研究",
+      "authors": [
+        "白文斌",
+        "肖勇",
+        "田双桂",
+        "沈绍武"
+      ],
+      "first_author": "白文斌",
+      "year": 2023,
+      "venue": "医学信息学杂志",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.3969/j.issn.1673-6036.2023.08.015",
+      "volume": "44",
+      "issue": "8",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-097-2023",
+        "paper-doi-b2c07f305103",
+        "person-shen-shaowu"
+      ]
+    },
+    {
+      "id": "paper-sinomed-2025441516",
+      "type": "resource",
+      "name": "基于新安医案的中医药古籍医案文本结构化标注研究",
+      "title_zh": "新安医案如何标出实体和关系",
+      "summary_zh": "研究以 7,621 则新安医案为对象，结合多人独立标注和机器预标、人工复核，整理出 19 类实体与 17 类关系。",
+      "tags": [
+        "annotation",
+        "relation",
+        "classical"
+      ],
+      "links": {
+        "SinoMed": "https://www.sinomed.ac.cn/article.do?ui=2025441516"
+      },
+      "paper_title": "基于新安医案的中医药古籍医案文本结构化标注研究",
+      "authors": [
+        "周洁",
+        "张璐瑶",
+        "束建华",
+        "徐永祥",
+        "唐书宣",
+        "王鹏"
+      ],
+      "first_author": "周洁",
+      "year": 2025,
+      "venue": "中国数字医学",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "volume": "20",
+      "issue": "7",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-100-2023",
+        "paper-doi-9e6fa7e045d9"
+      ]
+    },
+    {
+      "id": "paper-doi-a9bc4ed86181",
+      "type": "resource",
+      "name": "基于人工智能的新安医学智能辅助诊疗系统研究",
+      "title_zh": "新安医案怎样进入本地知识库问答",
+      "summary_zh": "作者先把新安医案整理成标准字段并提取关系，再建图，用 LangChain 把本地知识库接入大语言模型。",
+      "tags": [
+        "llm",
+        "rag",
+        "knowledge-graph"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.14148/j.issn.1672-0482.2024.1348",
+        "来源": "https://xb.njucm.edu.cn/article/doi/10.14148/j.issn.1672-0482.2024.1348",
+        "期刊全文": "https://xb.njucm.edu.cn/cn/article/pdf/preview/10.14148/j.issn.1672-0482.2024.1348.pdf"
+      },
+      "paper_title": "基于人工智能的新安医学智能辅助诊疗系统研究",
+      "authors": [
+        "唐书宣",
+        "徐永祥",
+        "周洁",
+        "张璐瑶",
+        "王鹏",
+        "阚红星",
+        "年福东",
+        "束建华"
+      ],
+      "first_author": "唐书宣",
+      "year": 2024,
+      "venue": "南京中医药大学学报",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-reading",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.14148/j.issn.1672-0482.2024.1348",
+      "volume": "40",
+      "issue": "12",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-9e6fa7e045d9",
+        "paper-doi-49d20163928c",
+        "person-kan-hongxing",
+        "person-shu-jianhua"
+      ]
+    },
+    {
+      "id": "paper-doi-9e6fa7e045d9",
+      "type": "resource",
+      "name": "多特征融合的中医古籍医案命名实体识别研究",
+      "title_zh": "词典和规则能否帮模型圈出医案术语",
+      "summary_zh": "研究人工标注 2,384 则新安医案，在 RoBERTa-BiLSTM-CRF 中增加词典与规则线索，帮助判断术语边界和类型。",
+      "tags": [
+        "ner",
+        "classical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3969/j.issn.1673-6036.2024.11.008",
+        "期刊": "https://www.yxxxx.ac.cn/yxxxx/article/abstract/20241108"
+      },
+      "paper_title": "多特征融合的中医古籍医案命名实体识别研究",
+      "authors": [
+        "张璐瑶",
+        "束建华",
+        "王鹏",
+        "阚红星",
+        "徐永祥",
+        "周洁"
+      ],
+      "first_author": "张璐瑶",
+      "year": 2024,
+      "venue": "医学信息学杂志",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.3969/j.issn.1673-6036.2024.11.008",
+      "volume": "45",
+      "issue": "11",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-100-2023",
+        "paper-sinomed-2025441516",
+        "paper-doi-a9bc4ed86181",
+        "paper-doi-9f050f366688",
+        "person-shu-jianhua",
+        "person-kan-hongxing"
+      ]
+    },
+    {
+      "id": "paper-doi-9f050f366688",
+      "type": "resource",
+      "name": "融合汉字部首的BERT-BiLSTM-CRF中医医案命名实体识别模型",
+      "title_zh": "给医案实体识别模型加上汉字部首",
+      "summary_zh": "研究把部首信息加入 BERT-BiLSTM-CRF，报告测试集 F1 为 84.81%。可与纯文本特征的模型对照阅读。",
+      "tags": [
+        "ner",
+        "clinical"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3969/j.issn.1673-6036.2023.06.008",
+        "期刊": "https://www.yxxxx.ac.cn/yxxxx/article/abstract/20230608"
+      },
+      "paper_title": "融合汉字部首的BERT-BiLSTM-CRF中医医案命名实体识别模型",
+      "authors": [
+        "刘彬",
+        "肖晓霞",
+        "邹北骥",
+        "周展",
+        "郑立瑞",
+        "谭建聪"
+      ],
+      "first_author": "刘彬",
+      "year": 2023,
+      "venue": "医学信息学杂志",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.3969/j.issn.1673-6036.2023.06.008",
+      "volume": "44",
+      "issue": "6",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-9e6fa7e045d9",
+        "person-xiao-xiaoxia"
+      ]
+    },
+    {
+      "id": "paper-doi-49d20163928c",
+      "type": "resource",
+      "name": "基于知识图谱与大语言模型协同的新安医家问答系统研究",
+      "title_zh": "向知识图谱提问，查新安医家的资料",
+      "summary_zh": "系统用 1,028 位新安医家的资料建图。第一步把问题转为 Cypher 查询，第二步让语言模型整理查到的内容。",
+      "tags": [
+        "rag",
+        "knowledge-graph",
+        "llm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3969/j.issn.1673-6036.2026.04.014",
+        "期刊": "https://yxxxx.ac.cn/yxxxx/article/abstract/20260414?st=search"
+      },
+      "paper_title": "基于知识图谱与大语言模型协同的新安医家问答系统研究",
+      "authors": [
+        "徐永祥",
+        "束建华",
+        "阚峻岭",
+        "张璐瑶",
+        "张文力",
+        "王鹏"
+      ],
+      "first_author": "徐永祥",
+      "year": 2026,
+      "venue": "医学信息学杂志",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.3969/j.issn.1673-6036.2026.04.014",
+      "volume": "47",
+      "issue": "4",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "expert-ciatcm-133-2025",
+        "paper-doi-a9bc4ed86181",
+        "paper-doi-27e8ae053d61",
+        "person-shu-jianhua"
+      ]
+    },
+    {
+      "id": "paper-doi-27e8ae053d61",
+      "type": "resource",
+      "name": "基于知识图谱和大语言模型的中医药治疗帕金森病智能问答研究",
+      "title_zh": "用医案图谱检索帕金森病相关文献",
+      "summary_zh": "研究整理 674 篇中医医案，建成含 2,188 个节点、6,506 条关系的图谱，并结合 ChatGLM4 微调与检索生成回答。",
+      "tags": [
+        "rag",
+        "knowledge-graph",
+        "llm"
+      ],
+      "links": {
+        "DOI": "https://doi.org/10.3969/j.issn.1673-6036.2026.04.015",
+        "期刊": "https://yxxxx.ac.cn/yxxxx/article/abstract/20260415"
+      },
+      "paper_title": "基于知识图谱和大语言模型的中医药治疗帕金森病智能问答研究",
+      "authors": [
+        "梁乐然",
+        "阎誉豪",
+        "唐跃豪",
+        "练洢彤",
+        "徐倩",
+        "杨猛",
+        "伍家亨",
+        "陈振虎"
+      ],
+      "first_author": "梁乐然",
+      "year": 2026,
+      "venue": "医学信息学杂志",
+      "year_basis": "出版题录年份",
+      "publication_type": "journal-article",
+      "license_note": "Bibliographic details and original notes. Consult the publisher for access and reuse conditions.",
+      "access": "public-record",
+      "access_checked_at": "2026-12-29",
+      "doi": "10.3969/j.issn.1673-6036.2026.04.015",
+      "volume": "47",
+      "issue": "4",
+      "status": "published",
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "paper-doi-49d20163928c",
+        "thesis-hnucm-rengao-sleep"
       ]
     }
   ]
