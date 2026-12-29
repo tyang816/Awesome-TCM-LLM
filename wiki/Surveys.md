@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 319 篇，按年份排列。
+共 324 篇，按年份排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -256,7 +256,7 @@
 <a name="catalog-year-2023"></a>
 
 <details>
-<summary>2023 · 9</summary>
+<summary>2023 · 10</summary>
 
 - [*Front Pharmacol*] **六十年来中医系统药理学数据库怎样组织知识** 综述沿方剂、中药、成分、靶点、表型和证候六个层次梳理数据库的发展，讨论资源重复建设问题。 [[DOI](https://doi.org/10.3389/fphar.2023.1289901)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38035021/)] [[Europe PMC](https://europepmc.org/article/MED/38035021)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10682728/)]
 - [*Brief Bioinform*] **从网络关系到模型解释的三类研究问题** 综述把中药网络药理学中的人工智能研究分为三类，讨论如何发现关系、定位网络中的对象和追踪联系。 [[DOI](https://doi.org/10.1093/bib/bbad518)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38197310/)] [[Europe PMC](https://europepmc.org/article/MED/38197310)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10777171/)]
@@ -264,6 +264,7 @@
 - [*Chin J Nat Med*] **中医药网络药理学研究如何选择证据** 综述按研究问题整理网络药理学在中医药安全性、有效性和机制研究中的用途。 [[DOI](https://doi.org/10.1016/s1875-5364(23)60429-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37245871/)] [[Europe PMC](https://europepmc.org/article/MED/37245871)]
 - [*Chinese Medicine*] **中医药与天然产物中的机器学习：现状与展望** Ma、Liu、Li 共同第一，Li 与 Wang 通讯。这是发表于 Chinese Medicine 的叙述性综述，回顾中医药与天然产物研究中的机器学习，介绍团队的冠心病证素模型，并提出把机器学习、中医理论和计算生物学结合起来的展望。不是系统评价，表中准确率来自被引文献。未见新代码或新数据。许可为 CC BY 4.0。 [中国中医科学院广安门医院，天津中医药大学] [[DOI](https://doi.org/10.1186/s13020-023-00741-9)] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-023-00741-9)]
 - [*J Integr Complement Med*] **日本汉方怎样进入常规医疗服务** 叙述性综述从人口老龄化、医师培养和药房服务几个角度，介绍日本汉方与现代医疗的衔接。 [[DOI](https://doi.org/10.1089/jicm.2022.0643)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36961400/)] [[Europe PMC](https://europepmc.org/article/MED/36961400)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10280171/)]
+- [*J Ethnopharmacol*] **草药安全监测怎样记录产品和联用信息** 综述梳理草药安全监测的发展、报告方式及草药与其他药物联用时的识别难点。 [[DOI](https://doi.org/10.1016/j.jep.2023.116383)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36918049/)] [[Europe PMC](https://europepmc.org/article/MED/36918049)]
 - [*Annals of Translational Medicine*] **中医四诊人工智能研究现状与趋势的科学计量研究** Tian、Hongwu Wang 通讯等。发表于 Annals of Translational Medicine 2023 年 11 卷第 3 期的科学计量研究，用 Web of Science、VOSviewer 和 CiteSpace 分析中医四诊人工智能文献。正文写 2007–2022 年 136 篇有效研究，不是系统评价，也没有 PRISMA。 [天津中医药大学健康科学与工程学院，华北理工大学中医学院，南京中医药大学研究生院，南京中医药大学附属医院高血压研究所] [[DOI](https://doi.org/10.21037/atm-22-6431)] [[论文](https://atm.amegroups.org/article/view/109099)]
 - [*Digit Health*] **从校色到辨证的舌像 AI 方法综述** 按颜色校正、检测和分割等环节回顾舌像分析，帮助读者区分图像预处理的改进和后续任务的表现。 [[DOI](https://doi.org/10.1177/20552076231191044)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37559828/)] [[Europe PMC](https://europepmc.org/article/MED/37559828)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10408356/)]
 - [*Current Opinion in Structural Biology*] **中药计算毒性研究小综述** 综述用计算方法研究中药毒性的工作。 [[DOI](https://doi.org/10.1016/j.sbi.2023.102588)]
@@ -273,13 +274,14 @@
 <a name="catalog-year-2022"></a>
 
 <details>
-<summary>2022 · 13</summary>
+<summary>2022 · 14</summary>
 
 - [*Phytomedicine*] **中药虚拟筛选和分子设计的计算方法综述** 系统综述归纳计算方法和人工智能如何用于筛选中药候选成分与分子设计，讨论不同方法适用的问题。 [[DOI](https://doi.org/10.1016/j.phymed.2022.154481)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36215788/)] [[Europe PMC](https://europepmc.org/article/MED/36215788)]
 - [*Chin J Integr Med*] **体质研究怎样把四诊信息变成可比较的数据？** 这篇综述梳理四诊信息在体质识别中的用法，涉及传感器采集、数据处理和分类。 [[DOI](https://doi.org/10.1007/s11655-022-3585-9)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36169875/)] [[Europe PMC](https://europepmc.org/article/MED/36169875)]
 - [*Eur J Pharmacol*] **深度学习如何研究中药复方的多成分作用** 综述从复方中成分多、作用环节多的问题切入，讨论机器学习在成分分析和靶点研究中的应用。 [[DOI](https://doi.org/10.1016/j.ejphar.2022.175260)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36116517/)] [[Europe PMC](https://europepmc.org/article/MED/36116517)]
 - [*Front Neurosci*] **把十五项疼痛影像研究的坐标放在一起看** 研究汇总 15 项肌肉骨骼疼痛影像研究的 183 个激活位置，分析不同研究的坐标是否聚集。 [[DOI](https://doi.org/10.3389/fnins.2022.906875)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35937886/)] [[Europe PMC](https://europepmc.org/article/MED/35937886)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9354890/)]
 - [*Chin Med*] **人工智能与针灸交叉研究的早期综述** 这篇综述梳理截至发表时的研究方向，适合作为了解后续定位、机器人和决策支持研究的起点。 [[DOI](https://doi.org/10.1186/s13020-022-00636-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35765020/)] [[Europe PMC](https://europepmc.org/article/MED/35765020)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9237974/)]
+- [*J Integr Med*] **用关联规则整理儿童肿瘤研究中的中药使用模式** 研究汇总 54 项临床研究，结合关联规则分析常见用药组合，并区分随机试验和观察性研究。 [[DOI](https://doi.org/10.1016/j.joim.2022.06.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35750623/)] [[Europe PMC](https://europepmc.org/article/MED/35750623)]
 - [*BMJ Open*] **针灸证据地图包含哪些系统综述？** 研究找到 120 篇系统综述，梳理研究主题，并在加入新研究后重新分析部分结果。 [[DOI](https://doi.org/10.1136/bmjopen-2021-056803)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35667716/)] [[Europe PMC](https://europepmc.org/article/MED/35667716)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9171228/)]
 - [*Clin Pharmacokinet*] **HDI Highlighter 怎样从文献里找出可能的相互作用** 作者用关键词突出论文中涉及草药与药物相互作用的段落，在 120 篇已发表文章上试用这一工具。 [[DOI](https://doi.org/10.1007/s40262-022-01131-4)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35637377/)] [[Europe PMC](https://europepmc.org/article/MED/35637377)]
 - [*Frontiers in Pharmacology*] **人工智能在补充替代医学中的应用：系统性范围综述** Chu、Youn 通讯等按 JBI 和 PRISMA-ScR 梳理人工智能在补充替代医学中的应用，检索三个英文库，终选 32 篇，主要涉及针灸、舌唇诊和草药。这是系统性范围综述，不是元分析。正文、流程图和表 1 的计数不完全一致。未见新代码或新数据。许可为 CC BY。 [仁川 Daecheong Public Health Subcenter，庆熙大学研究生院，圆光大学韩医学院，韩国韩医药振兴院，庆熙大学韩医学院预防医学科] [[DOI](https://doi.org/10.3389/fphar.2022.826044)] [[论文](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.826044/full)]
@@ -403,10 +405,11 @@
 <a name="catalog-year-2013"></a>
 
 <details>
-<summary>2013 · 7</summary>
+<summary>2013 · 8</summary>
 
 - [*J Tradit Chin Med*] **中医案例教学的研究证据有多扎实？** 系统综述纳入 22 篇研究，其中一篇被评为高质量，两篇为低质量，其余为中等质量。 [[DOI](https://doi.org/10.1016/s0254-6272(14)60044-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24660598/)] [[Europe PMC](https://europepmc.org/article/MED/24660598)]
 - [*BMC Complementary and Alternative Medicine*] **The quest for modernisation of traditional Chinese medicine** Qihe Xu、Rudolf Bauer、Bruce M. Hendry、Tai‐Ping Fan、Zhongzhen Zhao、Pierre Duez等 等于 2013.06.13 发表在 BMC Complementary and Alternative Medicine 的中医药综述论文（开放获取），围绕“The quest for modernisa… [King's College London，University of Graz，University of Cambridge，Hong Kong Baptist University，Université libre de Bruxelles] [[DOI](https://doi.org/10.1186/1472-6882-13-132)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23763836/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3689083/)] [[PDF](https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132)]
+- [*PLoS One*] **抗凝药或抗血小板药与单味中药联用的文献核查** 研究综合教材、网站和中英文论文，找到涉及 90 味中药的 306 条相互作用记录，其中 194 条可进一步核对机制和严重程度。 [[DOI](https://doi.org/10.1371/journal.pone.0064255)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23671711/)] [[Europe PMC](https://europepmc.org/article/MED/23671711)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3650066/)]
 - [*J Acupunct Meridian Stud*] **当代中医脉诊体系的由来与概念** 文章回顾一种脉诊体系的形成过程及其术语，适合核对概念来源。该文没有提供分类模型的验证数据。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24139459/)] [[DOI](https://doi.org/10.1016/j.jams.2013.04.002)] [[Europe PMC](https://europepmc.org/article/MED/24139459)]
 - [*Chinese Journal of Natural Medicines*] **Traditional Chinese medicine network pharmacology: theory, methodology and application** 李梢和 Bo Zhang 用清络饮、六味地黄丸等例子介绍网络药理学。先看如何从处方中找常见配伍，再看怎样把成分、靶点和疾病联系起来，提出可供验证的解释。 [Tsinghua University] [[DOI](https://doi.org/10.1016/s1875-5364(13)60037-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23787177/)]
 - [*Integr Med Res*] **韩国脉诊设备如何演变** 综述回顾韩国四十多年的机电脉诊设备发展，梳理不同设备如何记录传统脉诊观察。 [[DOI](https://doi.org/10.1016/j.imr.2013.01.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28664048/)] [[Europe PMC](https://europepmc.org/article/MED/28664048)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5481688/)]
@@ -418,11 +421,13 @@
 <a name="catalog-year-2012"></a>
 
 <details>
-<summary>2012 · 4</summary>
+<summary>2012 · 6</summary>
 
 - [*Integr Med Res*] **舌诊设备与成像技术综述** 综述讨论传统二维图像的局限，以及其他成像方式能提供哪些信息，可用于梳理设备和研究方法的发展。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28664042/)] [[DOI](https://doi.org/10.1016/j.imr.2012.09.001)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5481686/)] [[Europe PMC](https://europepmc.org/article/MED/28664042)]
 - [*Clinical Reviews in Allergy & Immunology*] **Traditional Chinese Medicine and Immune Regulation** Hongdi Ma、Yanru Deng、Zhigang Tian、Zhe-Xiong Lian 等于 2012.07.24 发表在 Clinical Reviews in Allergy & Immunology 的中医药综述论文，围绕“Traditional Chinese Medicine and Immune Regulation”展开系统研究与分析… [University of Science and Technology of China] [[DOI](https://doi.org/10.1007/s12016-012-8332-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22826112/)]
+- [*J Ethnopharmacol*] **中国中药安全监测与风险管理的早期实践** 这篇 2012 年的文章回顾当时的报告体系和监管处置，讨论如何从中药制剂的报告中提取风险线索。 [[DOI](https://doi.org/10.1016/j.jep.2012.01.058)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22374080/)] [[Europe PMC](https://europepmc.org/article/MED/22374080)]
 - [*Journal of Ethnopharmacology*] **Syndrome differentiation in modern research of traditional Chinese medicine** Miao Jiang、Cheng Chang Lu、Chi Zhang、Jing Yang、Yong Tan、Aiping Lü等 等于 2012.02.01 发表在 Journal of Ethnopharmacology 的中医药综述论文，围绕“Syndrome differentiation in modern research of traditio… [China Academy of Chinese Medical Sciences，The University of Sydney，Western Sydney University] [[DOI](https://doi.org/10.1016/j.jep.2012.01.033)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22322251/)]
+- [*Int J Clin Pract*] **草药及膳食补充剂与药物联用的证据综述** 研究从 85 篇原始文献、6 本书及 2 个网站整理出 1,491 对联用记录，涉及 213 种草药或补充剂和 509 种药物。 [[DOI](https://doi.org/10.1111/j.1742-1241.2012.03008.x)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23067030/)] [[Europe PMC](https://europepmc.org/article/MED/23067030)] [[同期评论](https://doi.org/10.1111/ijcp.12007)]
 - [*J Ethnopharmacol*] **如何在同一份研究里记录疾病和证候？** 作者回顾证候分类与疾病诊断的关系，讨论如何从同一疾病中进一步区分不同证候。 [[DOI](https://doi.org/10.1016/j.jep.2011.08.045)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21896324/)] [[Europe PMC](https://europepmc.org/article/MED/21896324)]
 
 </details>

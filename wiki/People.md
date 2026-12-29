@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 678 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
+共 685 份人物档案。已单列 293 份校方导师依据，其中博士生导师 177 份、硕士生导师 116 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
@@ -1265,9 +1265,9 @@
 
 <a name="catalog-topic-34"></a>
 
-## 台湾（14）
+## 台湾（20）
 
-### 中国医药大学（10）
+### 中国医药大学（12）
 
 - **罗纶谦** 中国医药大学中医诊断学科教授、台湾中医诊断学会理事长。做中医诊断。 [中国医药大学中医学系] [[主页](http://webap.cmu.edu.tw/TchEportfolio/index_1/lclo)]
 - **张恒鸿** 中国医药大学中医诊断学科教授。做中医诊断辅助仪器。 [中国医药大学中医学系] [[主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/tcmchh55)]
@@ -1279,6 +1279,15 @@
 - [*中国医药大学（台湾）*] **高尚德** 高尚德在台中中国医药大学任教，研究涉及气喘、免疫和肝病。公开履历还列出中医学和中医研究所的学习经历。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/stkao)] [[项目介绍](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[发明人记录](https://patents.google.com/patent/TWM622486U/zh)]
 - [*中国医药大学（台湾）*] **李育臣** 李育臣在台中中国医药大学针灸研究所任教，研究方向包括针灸临床试验。校方列有中医学和中国医学研究所的教育经历。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/yclee)] [[项目介绍](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[发明人记录](https://patents.google.com/patent/TWM622486U/zh)] [[ORCID](https://orcid.org/0000-0002-9510-3146)]
 - [*中国医药大学（台湾）*] **黄明正** 黃明正任职于中国医药大学针灸研究所。校方列有学士后中医学和中医学博士教育经历，研究涉及针灸和整合医学。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_1/mingchenghuang)] [[项目介绍](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[发明人记录](https://patents.google.com/patent/TWM622486U/zh)] [[ORCID](https://orcid.org/0000-0003-0830-7093)]
+- [*中国医药大学（台湾）*] **林香汶** 林香汶在中国医药大学药学系任教，获伊利诺伊大学芝加哥分校药事管理博士学位，研究药物流行病学、药物经济和卫生服务。 [中国医药大学（台湾）] [[机构主页](https://webap.cmu.edu.tw/TchEportfolio/index_3/hsiangwl)] [[论文记录](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic)] [[成果目录](https://webap.cmu.edu.tw/TchEportfolio/journal_1/hsiangwl)] [[ORCID](https://orcid.org/0000-0002-6771-6746)]
+- [*中国医药大学（台湾）*] **蔡馨慧** 蔡馨慧的博士论文利用医保资料研究中药与高风险西药同时使用的情况，相关期刊研究也整理了抗凝和抗血小板药物的文献。 [中国医药大学（台湾）] [[学位库](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22101CMCH5551015%22.&searchmode=basic)] [[院方资料](https://www.cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=M5744)] [[医院论文目录](https://www.cmuh.cmu.edu.tw/Doctor/Paper/3057)]
+
+### 中国医药大学附设医院（台湾）（4）
+
+- [*中国医药大学附设医院（台湾）*] **林圣兴** 林圣兴在中国医药大学附设医院从事儿童神经科诊疗，接受过中医学与中西医结合训练，也参与中西药联用提示系统研发。 [中国医药大学附设医院（台湾）] [[机构主页](https://cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=D3900)] [[论文记录](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic)] [[研究项目](https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020)]
+- [*中国医药大学附设医院（台湾）*] **谢庆良** 谢庆良获日本九州大学博士学位，曾在中国医药大学中西医结合及针灸相关研究所任职。院方列出中医神经科等专长。 [中国医药大学附设医院（台湾）] [[机构主页](https://cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=D7196)] [[论文记录](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic)] [[研究项目](https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020)]
+- [*中国医药大学附设医院（台湾）*] **蔡邱辚** 附设医院列蔡邱轔为中药科副主任，专长涉及中药鉴别和药房智能化。其研究涉及处方提示和医保处方分析。 [中国医药大学附设医院（台湾）] [[机构主页](https://www.cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=M5744)] [[医院论文目录](https://www.cmuh.cmu.edu.tw/Doctor/Paper/3057)]
+- [*中国医药大学附设医院（台湾）*] **涂庆业** 涂庆业在附设医院从事中药调剂和药物信息服务，参与中西药联用提示系统的临床研究。 [中国医药大学附设医院（台湾）] [[机构主页](https://www.cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=M3912)] [[医院论文目录](https://www.cmuh.cmu.edu.tw/Doctor/Paper/3088)]
 
 ### 长庚大学（3）
 
@@ -1406,7 +1415,7 @@
 
 <a name="catalog-topic-40"></a>
 
-## 其他（42）
+## 其他（43）
 
 ### Western Sydney University（6）
 
@@ -1456,6 +1465,10 @@
 ### 九州工业大学（1）
 
 - **岩田通夫** 岩田通夫参与 KampoDB 论文。实验室用基因和药物反应数据建立模型，研究如何筛选候选分子。 [九州工业大学] [[实验室](https://www.iizuka.kyutech.ac.jp/bio/m-iwata)] [[项目发布](https://www.kyutech.ac.jp/whats-new/press/entry-5698.html)]
+
+### 亚洲大学（台湾）（1）
+
+- [*亚洲大学（台湾）*] **王经笃** 王经笃任教于亚洲大学资讯工程系，个人作品目录和学位库均可查到中西药交互作用知识管理系统的研究。 [亚洲大学（台湾）] [[机构主页](https://csie.asia.edu.tw/en/associate_professors_2)] [[论文记录](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22097THMU8112002%22.&searchmode=basic)] [[成果目录](https://pweb.asia.edu.tw/jdwang/PaperList.htm)]
 
 ### 利物浦大学（1）
 

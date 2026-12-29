@@ -2661,6 +2661,8 @@ items:
   - preprint-tcm-multi-turn-prompts
   - paper-cmedqa-2017
   - hf-tcm-rm-qwen3-8b
+  - pat-cn115691751a
+  - pat-jp2026068548a
   authors:
   - Yang Tan
   - Zhixing Zhang
@@ -6995,7 +6997,7 @@ items:
   name: MedChatZH
   section: 指令/对话数据集
   title_zh: MedChatZH 中医问诊数据集
-  summary_zh: 项目分别列出约 76.4 万条医学指令对话和 200 万条医学与通用混合对话。两组可能重合。项目声明限非商业研究使用。
+  summary_zh: MedChatZH 分别列出约 76.4 万条医学指令对话和 200 万条混合对话，两组可能重合。另一仓库有三份相同文件，不重复计数。项目声明限非商业研究使用。
   tags:
   - sft
   links:
@@ -7003,6 +7005,7 @@ items:
     数据集: https://huggingface.co/datasets/tyang816/MedChatZH
     配套论文: https://pubmed.ncbi.nlm.nih.gov/38503097/
     版本 c3ec8b78: https://huggingface.co/datasets/tyang816/MedChatZH/tree/c3ec8b78a39f103e8b608a44d092baea00485769
+    相同文件的镜像: https://huggingface.co/datasets/Awwsomes/MedChatZH/tree/24697b92a73c9fc18c5458dcbdd944ea3b06ba72
   type: dataset
   year: 2023
   status: published
@@ -7023,7 +7026,7 @@ items:
   - ds-meddialog
   - hf-tain-medchatzh-distill
   - ds-baize-corpus
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-29'
 - id: ds-shennong
   name: ShenNong_TCM_Dataset
   section: 指令/对话数据集
@@ -19172,9 +19175,10 @@ items:
   links:
     DOI: https://doi.org/10.1145/3760269.3760325
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-35637377
+  - tool-hdi-faers-refinement
 - id: surv-tcm-safety-outlook
   name: 中药安全性研究：方法、应用与展望
   type: survey
@@ -20934,10 +20938,11 @@ items:
   links:
     DOI: https://doi.org/10.1038/s41598-021-00704-w
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-37442993
   - surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b
+  - paper-pmid-22374080
 - id: unitcm
   name: UniTCM
   type: resource
@@ -21113,7 +21118,9 @@ items:
     论文: https://zgywjj.magtechjournal.com/EN/10.19803/j.1672-8629.20230779
     PDF: https://zgywjj.magtechjournal.com/EN/article/downloadArticleFile.do?attachType=PDF&id=3442
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-32495586
 - id: sasang-fusion
   name: 面像、体型、声音和问卷融合的四象体质辨识
   type: resource
@@ -21824,9 +21831,10 @@ items:
   links:
     DOI: https://doi.org/10.1186/s12911-018-0599-5
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-33757181
+  - paper-pmid-36691200
 - id: msat-cmm-adr
   name: MSAT：中药物不良反应预测
   type: resource
@@ -44048,6 +44056,7 @@ items:
   - paper-pmid-26256132
   - paper-pmid-23122050
   - paper-pmid-41242889
+  - paper-pmid-22875040
 - id: surv-artemisinin-a-miracle-of-traditional-chinese-med-2015-1e264fdd
   name: Artemisinin, a miracle of traditional Chinese medicine
   type: survey
@@ -44344,6 +44353,9 @@ items:
   - paper-pmid-39844187
   - paper-pmid-33163357
   - paper-pmid-29634741
+  - paper-pmid-20438302
+  - paper-pmid-40604744
+  - paper-pmid-22875040
 - id: surv-traditional-chinese-medicine-and-immune-regulati-2012-1d895828
   name: Traditional Chinese Medicine and Immune Regulation
   type: survey
@@ -44590,7 +44602,7 @@ items:
     DOI: https://doi.org/10.1016/j.jep.2012.01.033
     PubMed: https://pubmed.ncbi.nlm.nih.gov/22322251/
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   date: 2012.02.01
   doi: 10.1016/j.jep.2012.01.033
   venue: Journal of Ethnopharmacology
@@ -44647,6 +44659,7 @@ items:
   - paper-pmid-43223736
   - zhongjing
   - paper-pmid-25172790
+  - paper-pmid-22374080
 - id: paper-toxicities-by-herbal-medicines-with-emphasis-to-2011-7aa21565
   name: Toxicities by Herbal Medicines with Emphasis to Traditional Chinese Medicine
   type: resource
@@ -44680,7 +44693,7 @@ items:
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4348117/
     PDF: https://pmc.ncbi.nlm.nih.gov/articles/PMC4348117/pdf/nihms660655.pdf
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   date: 2015.02.01
   doi: 10.1007/s40264-014-0250-z
   venue: Drug Safety
@@ -44689,6 +44702,7 @@ items:
   summary_zh: 'Shwu-Huey Liu、Wu‐Chang Chuang、Wing Lam、Zaoli Jiang、Yung‐Chi Cheng 等于 2015.02.01 发表在 Drug Safety 的中医药综述论文（开放获取），围绕“Safety Surveillance of Traditional Chinese Medicine: Current and Future”展开系统研究与分析。'
   related_ids:
   - taiwan-herb-adr
+  - paper-pmid-36691200
 - id: surv-network-pharmacology-databases-for-traditional-c-2019-a96faed8
   name: 'Network Pharmacology Databases for Traditional Chinese Medicine: Review and Assessment'
   type: survey
@@ -58712,11 +58726,11 @@ items:
   doi: 10.5281/zenodo.25513132
   source_revision: 10.5281/zenodo.25513132
   access: restricted
-  access_checked_at: '2026-12-26'
+  access_checked_at: '2026-12-29'
   license_note: DataCite record lists cc-by-4.0. Verify scope with the provider. Zenodo restricts file access. No underlying JADER reports redistributed.
   declared_licenses:
   - cc-by-4.0
-  summary_zh: 研究整理日本自发报告库中的共同报告信号，涉及分析代码、词表和补充表。两个版本同属一项，文件均受限。共同报告频次不能用作发生率或因果证据。
+  summary_zh: 这套研究资料追踪日本汉方制剂与其他用药共同出现的报告。登记页列出代码、词表和结果表，文件受限。同一项目的版本按 DOI 区分。
   tags:
   - east-asian-tm
   - safety
@@ -58726,10 +58740,14 @@ items:
     发布页: https://zenodo.org/records/25513132
     前一版: https://doi.org/10.5281/zenodo.25476631
     各版记录: https://doi.org/10.5281/zenodo.25218755
+    后续记录: https://doi.org/10.5281/zenodo.25521494
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   related_ids:
   - paper-pmid-40648644
+  - ds-kampo-jader-screen
+  - expert-pmda-jader-guide
+  concept_doi: 10.5281/zenodo.25218755
 - id: expert-usc-don-baker-korean-medicine
   name: Don Baker 讲座《韩医的过去与现在》
   type: expert
@@ -69684,7 +69702,7 @@ items:
   venue: Zenodo
   year: 2026
   summary_zh: 按利尿剂类别整理 2,538 份符合研究标准的自发报告。存档含汇总计数和核验脚本。共同报告情况不能用来计算用药者的实际风险或证明因果关系。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   links:
     版本 DOI: https://doi.org/10.5281/zenodo.25384209
   access: public-files
@@ -69697,6 +69715,8 @@ items:
   - cc-by-4.0
   version: '1.0'
   listed_files: 1
+  related_ids:
+  - expert-pmda-jader-guide
 - id: ds-sc-dhg-reproduction
   type: dataset
   status: published
@@ -74687,7 +74707,7 @@ items:
   - glossary
   - history
   summary_zh: 香港浸会大学团队讨论中医病类进入 ICD-11 后对统计、研究和报告方式的影响。章节实际使用范围请核对 WHO 最新说明。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   license_note: Bibliographic information only. Consult the provider for text and reuse terms.
   status: published
   paper_title: 'ICD-11: Impact on Traditional Chinese Medicine and World Healthcare Systems'
@@ -74710,6 +74730,7 @@ items:
   - surv-tian2024
   - surv-yip2025
   - paper-pmid-39000825
+  - paper-pmid-40604744
 - id: paper-pmid-35773641
   type: resource
   name: Incorporation of complementary and traditional medicine in ICD-11
@@ -91985,12 +92006,14 @@ items:
   - Byungwoong Yoo
   first_author: Byungwoong Yoo
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   license_note: Zenodo lists CC BY 4.0 for the deposit. Check separately for underlying material.
   access_checked_at: '2026-12-27'
   access: public-files
   concept_doi: 10.5281/zenodo.21297571
   source_revision: 1.2.0
+  related_ids:
+  - expert-pmda-jader-guide
 - id: patent-jp5454791b2
   type: patent
   name: 切换照明拍摄舌面光泽和纹理
@@ -108901,7 +108924,7 @@ items:
   year: 2012
   venue: Chin J Integr Med
   year_basis: 2012 年首次发表，2013 年卷期。
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
   volume: '19'
   issue: '8'
   pages: 621-628
@@ -108913,6 +108936,7 @@ items:
   related_ids:
   - chen2021-herbal-group-hann
   - paper-pmid-33363710
+  - paper-pmid-35750623
 - id: paper-pmid-33794580
   type: resource
   name: '[Textual research on lost ancient Chinese medical books in Bencao Tujing ]'
@@ -115952,7 +115976,7 @@ items:
   type: dataset
   year: 2026
   venue: Zenodo
-  summary_zh: 研究以日本不良事件报告库为来源，列出 1,800 个成分层面组合和 2,448 个方剂层面组合。登记范围包括分析代码、术语字典和结果表。
+  summary_zh: 研究列出 1,800 个成分层面组合和 2,448 个方剂层面组合。这是同一日本汉方报告项目的后续存档，文件受限。
   tags:
   - kampo
   - pharmacovigilance
@@ -115961,8 +115985,10 @@ items:
     DOI: https://doi.org/10.5281/zenodo.25521494
     登记详情: https://api.datacite.org/dois/10.5281/zenodo.25521494
     发布页: https://zenodo.org/doi/10.5281/zenodo.25521494
+    各版记录: https://doi.org/10.5281/zenodo.25218755
+    前一版: https://doi.org/10.5281/zenodo.25513132
   access: bibliographic
-  access_checked_at: '2026-12-27'
+  access_checked_at: '2026-12-29'
   deposit_title: 'Analysis code, frozen dictionaries, supplementary workbook, and robustness triage of Kampo–conventional medicine co-reporting signals in JADER: a matrix-wide additive-interaction screen and open no-signal resource across 4,248 combinations'
   deposit_creators:
   - Yunsong, Peng
@@ -115973,7 +115999,10 @@ items:
   reported_n: 4248
   reported_unit: combinations
   status: published
-  verified_at: '2026-12-27'
+  verified_at: '2026-12-29'
+  related_ids:
+  - ds-kampo-jader-reporting
+  - expert-pmda-jader-guide
 - id: paper-doi-dcf1a64777c1
   type: resource
   name: A preliminary Research on Analysis of Pulse Diagnosis
@@ -138882,7 +138911,7 @@ items:
   year: 2017
   venue: Ann Intern Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '167'
   issue: '2'
   pages: 112-121
@@ -138897,6 +138926,7 @@ items:
   - paper-pmid-31694626
   - paper-pmid-42118131
   - paper-pmid-38464724
+  - paper-pmid-35750623
 - id: paper-pmid-38464724
   type: resource
   name: 'Evaluation of compliance of CONSORT-CHM formula 2017 in randomized controlled trials of Chinese herbal medicine formulas: protocol of a five-year review'
@@ -153531,6 +153561,9 @@ items:
   - pat-twm622486u
   - pat-jp7588425b2
   - expert-cmu-3d-meridian-system
+  - paper-pmid-40604744
+  - person-cmuh-sheng-shing-lin
+  - thesis-lin-hdi-alerts
 - id: person-cmu-sun-mao-feng
   type: person
   name: 孙茂峰
@@ -159171,7 +159204,7 @@ items:
   year: 2022
   venue: Clin Pharmacokinet
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '61'
   issue: '6'
   pages: 761-788
@@ -159184,6 +159217,8 @@ items:
   - tembed-ddi
   - biobert-hdi
   - paper-pmid-34697080
+  - paper-pmid-22374080
+  - paper-pmid-27570662
 - id: paper-pmid-37264453
   type: resource
   name: Expanding potential targets of herbal chemicals by node2vec based on herb-drug interactions
@@ -159255,7 +159290,7 @@ items:
   year: 2022
   venue: Drug Metab Dispos
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '50'
   issue: '1'
   pages: 86-94
@@ -159269,6 +159304,7 @@ items:
   - paper-pmid-35637377
   - paper-pmid-32288885
   - paper-pmid-42536629
+  - paper-pmid-31154477
 - id: paper-pmid-32497719
   type: survey
   name: 抗血栓相关草药与心血管药物的证据从哪里来
@@ -163149,7 +163185,7 @@ items:
   year: 2012
   venue: J Transl Med
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: 10 Suppl 1
   article_number: S12
   date: 2012.09.19
@@ -163159,6 +163195,7 @@ items:
   status: published
   related_ids:
   - paper-pmid-33658066
+  - paper-pmid-35750623
 - id: paper-pmid-18481335
   type: resource
   name: 'The prescribing of Chinese herbal products in Taiwan: a cross-sectional analysis of the national health insurance reimbursement database'
@@ -163185,7 +163222,7 @@ items:
   year: 2008
   venue: Pharmacoepidemiol Drug Saf
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-29'
   volume: '17'
   issue: '6'
   pages: 609-619
@@ -163198,6 +163235,9 @@ items:
   - paper-pmid-23093986
   - paper-pmid-26048045
   - paper-pmid-32829446
+  - paper-pmid-22875040
+  - paper-pmid-23671711
+  - paper-pmid-40604744
 - id: paper-pmid-23297551
   type: resource
   name: Herbal compatibility of traditional Chinese medical formulas for acquired immunodeficiency syndrome
@@ -168063,6 +168103,7 @@ items:
   - paper-pmid-17432116
   - paper-pmid-16445247
   - ds-acupuncture-motion-cfa
+  - pat-cn107369352a
 - id: person-cmu-kao-shung-te
   name: 高尚德
   type: person
@@ -168463,3 +168504,1840 @@ items:
   - paper-pmid-39331086
   - paper-pmid-36045656
   - paper-pmid-40151443
+- id: paper-pmid-25733840
+  type: resource
+  name: Reducing drug-herb interaction risk with a computerized reminder system
+  title_zh: 中西药联用提示系统在医院如何运行
+  summary_zh: 2011 至 2013 年，系统在 256 名患者的 891 张中药处方中标出了潜在联用问题。研究还追踪了部分患者的检验结果。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.2147/tcrm.s78124
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25733840/
+    Europe PMC: https://europepmc.org/article/MED/25733840
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC4337713/
+  doi: 10.2147/tcrm.s78124
+  pmid: '25733840'
+  paper_title: Reducing drug-herb interaction risk with a computerized reminder system
+  authors:
+  - Sheng-Shing Lin
+  - Chiu-Lin Tsai
+  - Ching-Yeh Tu
+  - Ching-Liang Hsieh
+  first_author: Sheng-Shing Lin
+  year: 2015
+  venue: Ther Clin Risk Manag
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '11'
+  pages: 247-253
+  date: 2015.02.16
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-23671711
+  - person-cmuh-sheng-shing-lin
+  - person-cmuh-chiu-lin-tsai
+  - person-cmuh-ching-yeh-tu
+  - person-cmu-ching-liang-hsieh
+  - thesis-lin-hdi-alerts
+  - expert-cmu-ccmp96-rd-020
+- id: paper-pmid-27570662
+  type: resource
+  name: An automated system for retrieving herb-drug interaction related articles from MEDLINE
+  title_zh: 自动检索草药与药物相互作用文献
+  summary_zh: 作者将检索条件分层组合，让使用者输入药名后直接筛选 PubMed 论文。初步测试的灵敏度为 92%，精确率为 93%。
+  tags:
+  - safety
+  - literature
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27570662/
+    Europe PMC: https://europepmc.org/article/MED/27570662
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC5001778/
+  pmid: '27570662'
+  paper_title: An automated system for retrieving herb-drug interaction related articles from MEDLINE
+  authors:
+  - Kuo Lin
+  - Carol Friedman
+  - Joseph Finkelstein
+  first_author: Kuo Lin
+  year: 2016
+  venue: AMIA Jt Summits Transl Sci Proc
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '2016'
+  pages: 140-149
+  date: 2016.07.20
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-35637377
+- id: paper-pmid-23067030
+  type: survey
+  name: 草药及膳食补充剂与药物联用的证据综述
+  title_zh: 草药及膳食补充剂与药物联用的证据综述
+  summary_zh: 研究从 85 篇原始文献、6 本书及 2 个网站整理出 1,491 对联用记录，涉及 213 种草药或补充剂和 509 种药物。
+  tags:
+  - safety
+  - literature
+  - survey
+  links:
+    DOI: https://doi.org/10.1111/j.1742-1241.2012.03008.x
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23067030/
+    Europe PMC: https://europepmc.org/article/MED/23067030
+    同期评论: https://doi.org/10.1111/ijcp.12007
+  doi: 10.1111/j.1742-1241.2012.03008.x
+  pmid: '23067030'
+  paper_title: 'Evaluation of documented drug interactions and contraindications associated with herbs and dietary supplements: a systematic literature review'
+  authors:
+  - H-H Tsai
+  - H-W Lin
+  - A Simon Pickard
+  - H-Y Tsai
+  - G B Mahady
+  first_author: H-H Tsai
+  year: 2012
+  venue: Int J Clin Pract
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '66'
+  issue: '11'
+  pages: 1056-1078
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-23671711
+- id: paper-pmid-26470816
+  type: resource
+  name: 'Interactions between traditional Chinese medicine and western drugs in Taiwan: A population-based study'
+  title_zh: 把复方拆成单味药后怎样查联用线索
+  summary_zh: 研究先把中药复方还原为单味药，再逐项检索与西药联用的资料，最后把命中结果映射回复方处方。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1016/j.cmpb.2015.09.006
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26470816/
+    Europe PMC: https://europepmc.org/article/MED/26470816
+  doi: 10.1016/j.cmpb.2015.09.006
+  pmid: '26470816'
+  paper_title: 'Interactions between traditional Chinese medicine and western drugs in Taiwan: A population-based study'
+  authors:
+  - Kuan Chen Chen
+  - Richard Lu
+  - Usman Iqbal
+  - Ko-Ching Hsu
+  - Bi-Li Chen
+  - Phung-Anh Nguyen
+  - Hsuan-Chia Yang
+  - Chih-Wei Huang
+  - Yu-Chuan Jack Li
+  - Wen-Shan Jian
+  - Shin-Han Tsai
+  first_author: Kuan Chen Chen
+  year: 2015
+  venue: Comput Methods Programs Biomed
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '122'
+  issue: '3'
+  pages: 462-470
+  date: 2015.09.10
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - ds-herbally-en-fr
+- id: paper-pmid-23285911
+  type: resource
+  name: '[Research and implementation of adverse reaction automatic warning algorithm on Chinese medicine injection]'
+  title_zh: 中药注射剂不良反应自动预警系统
+  summary_zh: 系统整合多种信号挖掘算法，从不良反应报告中筛出需要专家查看的组合，并自动生成分析结果。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.4268/cjcmm20121805
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23285911/
+    Europe PMC: https://europepmc.org/article/MED/23285911
+  doi: 10.4268/cjcmm20121805
+  pmid: '23285911'
+  paper_title: '[Research and implementation of adverse reaction automatic warning algorithm on Chinese medicine injection]'
+  authors:
+  - Yan Zhuang
+  - Bang-Tie Xie
+  - Yan-Ming Xie
+  - Sheng-Xin Weng
+  first_author: Yan Zhuang
+  year: 2012
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '37'
+  issue: '18'
+  pages: 2695-2697
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - pat-cn114999673a
+- id: paper-pmid-32008241
+  type: resource
+  name: Development of a Computer-Assisted Adverse Drug Events Alarm and Assessment System for Hospital Inpatients in China
+  title_zh: 医院怎样筛查和复核用药事件
+  summary_zh: 医院把自动筛查、辅助评估、风险特征分析、报告生成和术语词典分成五个模块，记录从触发提醒到提交报告的流程。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1007/s43441-019-00027-z
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32008241/
+    Europe PMC: https://europepmc.org/article/MED/32008241
+  doi: 10.1007/s43441-019-00027-z
+  pmid: '32008241'
+  paper_title: Development of a Computer-Assisted Adverse Drug Events Alarm and Assessment System for Hospital Inpatients in China
+  authors:
+  - Chao Chen
+  - Wangping Jia
+  - Daihong Guo
+  - Man Zhu
+  - Yuanjie Xu
+  - Xiaoyu Wang
+  - Dongxiao Wang
+  - Weilan Wang
+  - Zhihui Tang
+  first_author: Chao Chen
+  year: 2020
+  venue: Ther Innov Regul Sci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '54'
+  issue: '1'
+  pages: 32-41
+  date: 2020.01.06
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-42523996
+- id: paper-pmid-31154477
+  type: resource
+  name: 'Herb-drug interactions: a novel algorithm-assisted information system for pharmacokinetic drug interactions with herbal supplements in cancer treatment'
+  title_zh: 怎样把草药联用论文整理成风险等级
+  summary_zh: 研究团队从 882 篇检索结果中选出 154 项研究，整理 529 组数据，结合专家意见设计算法并分级展示。
+  tags:
+  - safety
+  - literature
+  links:
+    DOI: https://doi.org/10.1007/s00228-019-02700-6
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31154477/
+    Europe PMC: https://europepmc.org/article/MED/31154477
+  doi: 10.1007/s00228-019-02700-6
+  pmid: '31154477'
+  paper_title: 'Herb-drug interactions: a novel algorithm-assisted information system for pharmacokinetic drug interactions with herbal supplements in cancer treatment'
+  authors:
+  - Janine Ziemann
+  - Annette Lendeckel
+  - Susann Müller
+  - Markus Horneber
+  - Christoph A Ritter
+  first_author: Janine Ziemann
+  year: 2019
+  venue: Eur J Clin Pharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '75'
+  issue: '9'
+  pages: 1237-1248
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-34697080
+- id: paper-pmid-36691200
+  type: resource
+  name: 'Develop an ADR prediction system of Chinese herbal injections containing Panax notoginseng saponin: a nested case-control study using machine learning'
+  title_zh: 含三七成分的中药注射剂不良反应预测
+  summary_zh: 五家医疗机构共纳入 530 名患者。研究比较了 1,080 个候选模型，表现最好的模型在文中报告的曲线下面积为 0.9141。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1136/bmjopen-2022-061457
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36691200/
+    Europe PMC: https://europepmc.org/article/MED/36691200
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC9462100/
+  doi: 10.1136/bmjopen-2022-061457
+  pmid: '36691200'
+  paper_title: 'Develop an ADR prediction system of Chinese herbal injections containing Panax notoginseng saponin: a nested case-control study using machine learning'
+  authors:
+  - Xing-Wei Wu
+  - Jia-Ying Zhang
+  - Huan Chang
+  - Xue-Wu Song
+  - Ya-Lin Wen
+  - En-Wu Long
+  - Rong-Sheng Tong
+  first_author: Xing-Wei Wu
+  year: 2022
+  venue: BMJ Open
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '12'
+  issue: '9'
+  article_number: e061457
+  date: 2022.09.08
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - surv-safety-surveillance-of-traditional-chinese-medic-2015-3f83248b
+  - tcm-adr-tree
+- id: paper-pmid-43178529
+  type: resource
+  name: 'Data mining and safety analysis of Astragalus injection: a real-world adverse drug reaction study based on a spontaneous reporting system in Sichuan Province, China, 2019-2024'
+  title_zh: 黄芪注射液的 441 份不良反应报告
+  summary_zh: 研究整理黄芪注射液相关报告，比较年龄、发生时间和严重程度。441 份报告中有 89 份被归为严重报告。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.3389/fphar.2026.2007496
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/43178529/
+    Europe PMC: https://europepmc.org/article/MED/43178529
+  doi: 10.3389/fphar.2026.2007496
+  pmid: '43178529'
+  paper_title: 'Data mining and safety analysis of Astragalus injection: a real-world adverse drug reaction study based on a spontaneous reporting system in Sichuan Province, China, 2019-2024'
+  authors:
+  - Xiaoyan Hu
+  - Hailang Zhang
+  - Xiaoying Chen
+  - Chen Zhao
+  - Siyun Yang
+  first_author: Xiaoyan Hu
+  year: 2026
+  venue: Front Pharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '17'
+  article_number: '2007496'
+  date: 2026.11.27
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30536076
+- id: paper-pmid-38009292
+  type: resource
+  name: 'New exploration of signal detection of Regional Risks from the perspective of data mining: a pharmacovigilance analysis based on spontaneous reporting data in Zhenjiang, China'
+  title_zh: 镇江地区用药事件报告如何筛选风险信号
+  summary_zh: 研究分析 2012 至 2022 年镇江报告系统的 41,473 起用药事件，筛出 12 个信号，再逐项评估。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1080/14740338.2023.2288143
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38009292/
+    Europe PMC: https://europepmc.org/article/MED/38009292
+  doi: 10.1080/14740338.2023.2288143
+  pmid: '38009292'
+  paper_title: 'New exploration of signal detection of Regional Risks from the perspective of data mining: a pharmacovigilance analysis based on spontaneous reporting data in Zhenjiang, China'
+  authors:
+  - Yuan Liu
+  - Xiaoli Xu
+  - Jingfei Yang
+  - Yuwei Zhang
+  - Mengjiao He
+  - Wenzhi Liao
+  - Na Wang
+  - Pengcheng Liu
+  first_author: Yuan Liu
+  year: 2024
+  venue: Expert Opin Drug Saf
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '23'
+  issue: '7'
+  pages: 893-904
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30536076
+  - paper-pmid-30051226
+  - paper-pmid-39929668
+- id: paper-pmid-32495586
+  type: resource
+  name: '[Analysis of adverse reactions risk signal of Xinyuan Capsules based on national ADR monitoring spontaneous reporting system]'
+  title_zh: 从自发报告中识别心元胶囊相关信号
+  summary_zh: 作者用贝叶斯置信传播神经网络筛查心元胶囊的报告，列出需要复核的事件组合，并讨论何首乌相关背景。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20200221.501
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/32495586/
+    Europe PMC: https://europepmc.org/article/MED/32495586
+  doi: 10.19540/j.cnki.cjcmm.20200221.501
+  pmid: '32495586'
+  paper_title: '[Analysis of adverse reactions risk signal of Xinyuan Capsules based on national ADR monitoring spontaneous reporting system]'
+  authors:
+  - Lian-Xin Wang
+  - Yan-Ming Xie
+  - Wen-Xiu Cheng
+  - Rou Zhong
+  - Yun-Ni Zhuang
+  - Qi Wang
+  first_author: Lian-Xin Wang
+  year: 2020
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '45'
+  issue: '10'
+  pages: 2310-2315
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - tcm-dili-signals
+- id: paper-pmid-22374080
+  type: survey
+  name: 中国中药安全监测与风险管理的早期实践
+  title_zh: 中国中药安全监测与风险管理的早期实践
+  summary_zh: 这篇 2012 年的文章回顾当时的报告体系和监管处置，讨论如何从中药制剂的报告中提取风险线索。
+  tags:
+  - safety
+  - literature
+  - survey
+  links:
+    DOI: https://doi.org/10.1016/j.jep.2012.01.058
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22374080/
+    Europe PMC: https://europepmc.org/article/MED/22374080
+  doi: 10.1016/j.jep.2012.01.058
+  pmid: '22374080'
+  paper_title: 'Pharmacovigilance practice and risk control of Traditional Chinese Medicine drugs in China: current status and future perspective'
+  authors:
+  - Li Zhang
+  - Jingbo Yan
+  - Xinmin Liu
+  - Zuguang Ye
+  - Xiaohui Yang
+  - Ronald Meyboom
+  - Kelvin Chan
+  - Debbie Shaw
+  - Pierre Duez
+  first_author: Li Zhang
+  year: 2012
+  venue: J Ethnopharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '140'
+  issue: '3'
+  pages: 519-525
+  date: 2012.02.21
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC-ND for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30051226
+  - paper-pmid-35637377
+  - surv-syndrome-differentiation-in-modern-research-of-t-2012-142d0da9
+  - taiwan-herb-adr
+- id: paper-pmid-37857794
+  type: resource
+  name: 'Signal Detection and Assessment of Herb-Drug Interactions: Saudi Food and Drug Authority Experience'
+  title_zh: 沙特如何评估草药与药物的潜在相互作用
+  summary_zh: 研究筛出 566 条潜在线索，其中 41 条有已发表的依据，进入药物相互作用概率量表评估。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1007/s40801-023-00388-w
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37857794/
+    Europe PMC: https://europepmc.org/article/MED/37857794
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC10730488/
+    题名更正: https://doi.org/10.1007/s40801-023-00409-8
+  doi: 10.1007/s40801-023-00388-w
+  pmid: '37857794'
+  paper_title: 'Signal Detection and Assessment of Herb-Drug Interactions: Saudi Food and Drug Authority Experience'
+  authors:
+  - Waad Alghamdi
+  - Nouf Al-Fadel
+  - Eman A Alghamdi
+  - Maha Alghamdi
+  - Fawaz Alharbi
+  first_author: Waad Alghamdi
+  year: 2023
+  venue: Drugs Real World Outcomes
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '10'
+  issue: '4'
+  pages: 577-585
+  date: 2023.10.19
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY-NC for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - expert-who-herbal-interactions
+  - paper-pmid-39929668
+- id: paper-pmid-30051226
+  type: resource
+  name: 'Traditional Chinese medicine and drug-induced anaphylaxis: data from the Beijing pharmacovigilance database'
+  title_zh: 北京药物过敏报告中的中药相关病例
+  summary_zh: 在 9,074 例药物过敏报告中，研究者将 1,651 例归到中药相关组，其中 141 例符合研究采用的严重过敏反应定义。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1007/s11096-018-0699-4
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30051226/
+    Europe PMC: https://europepmc.org/article/MED/30051226
+  doi: 10.1007/s11096-018-0699-4
+  pmid: '30051226'
+  paper_title: 'Traditional Chinese medicine and drug-induced anaphylaxis: data from the Beijing pharmacovigilance database'
+  authors:
+  - Xiaotong Li
+  - Sydney Thai
+  - Wenchao Lu
+  - Shusen Sun
+  - Huilin Tang
+  - Suodi Zhai
+  - Tiansheng Wang
+  first_author: Xiaotong Li
+  year: 2018
+  venue: Int J Clin Pharm
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '40'
+  issue: '4'
+  pages: 921-927
+  date: 2018.07.26
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-22374080
+  - paper-pmid-38009292
+  - paper-pmid-22738039
+- id: paper-pmid-39476880
+  type: resource
+  name: 'Ginkgo biloba extract safety: Insights from a real-world pharmacovigilance study of FDA adverse event reporting system (FAERS) events'
+  title_zh: 用四种算法筛查银杏叶提取物报告
+  summary_zh: 研究在美国 FAERS 系统中找到 700 份相关报告，按器官系统归类，再用四种算法查找报告比例异常的事件。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1016/j.jep.2024.119010
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39476880/
+    Europe PMC: https://europepmc.org/article/MED/39476880
+  doi: 10.1016/j.jep.2024.119010
+  pmid: '39476880'
+  paper_title: 'Ginkgo biloba extract safety: Insights from a real-world pharmacovigilance study of FDA adverse event reporting system (FAERS) events'
+  authors:
+  - Yinhui Yao
+  - Jingyi Zhao
+  - Chen Li
+  - Yan Chen
+  - Tianci Zhang
+  - Xianhui Dong
+  - Weijuan Gao
+  - Yazhen Shang
+  first_author: Yinhui Yao
+  year: 2025
+  venue: J Ethnopharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '337'
+  issue: Pt 3
+  article_number: '119010'
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - expert-openfda-drug-events
+- id: paper-pmid-22738039
+  type: resource
+  name: 'Adverse events associated with the use of complementary medicine and health supplements: an analysis of reports in the Singapore Pharmacovigilance database from 1998 to 2009'
+  title_zh: 新加坡补充医学产品的不良事件报告
+  summary_zh: 1998 至 2009 年间，新加坡收到 627 份相关报告。研究按产品类型、使用目的和严重程度整理，其中涉及中成药。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.3109/15563650.2012.700402
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22738039/
+    Europe PMC: https://europepmc.org/article/MED/22738039
+  doi: 10.3109/15563650.2012.700402
+  pmid: '22738039'
+  paper_title: 'Adverse events associated with the use of complementary medicine and health supplements: an analysis of reports in the Singapore Pharmacovigilance database from 1998 to 2009'
+  authors:
+  - Dhavalkumar Narendrabhai Patel
+  - Wai-Ling Low
+  - Libei Liesbet Tan
+  - Mui-Mui Belinda Tan
+  - Qian Zhang
+  - Min-Yong Low
+  - Cheng-Leng Chan
+  - Hwee-Ling Koh
+  first_author: Dhavalkumar Narendrabhai Patel
+  year: 2012
+  venue: Clin Toxicol (Phila)
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '50'
+  issue: '6'
+  pages: 481-489
+  date: 2012.06.27
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-30051226
+- id: paper-pmid-30536076
+  type: resource
+  name: 'A Retrospective Analysis on 1330 Adverse Event Reports of Qingkailing in China: Further Perception of Its Risks and Rational Use'
+  title_zh: 湖北清开灵相关的 1,330 份用药事件报告
+  summary_zh: 研究回顾湖北 2012 至 2014 年间的报告，整理患者特征、事件发生时间和合并用药情况。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1007/s11596-018-1990-2
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30536076/
+    Europe PMC: https://europepmc.org/article/MED/30536076
+  doi: 10.1007/s11596-018-1990-2
+  pmid: '30536076'
+  paper_title: 'A Retrospective Analysis on 1330 Adverse Event Reports of Qingkailing in China: Further Perception of Its Risks and Rational Use'
+  authors:
+  - Bi-Li Wu
+  - Wen-Xi He
+  - Meng Ke
+  - Xiao-Fang Shang-Guan
+  - Guo-Fang He
+  - Rui Huang
+  first_author: Bi-Li Wu
+  year: 2018
+  venue: Curr Med Sci
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '38'
+  issue: '6'
+  pages: 1103-1108
+  date: 2018.12.07
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-38009292
+  - paper-pmid-43178529
+- id: paper-pmid-36918049
+  type: survey
+  name: 草药安全监测怎样记录产品和联用信息
+  title_zh: 草药安全监测怎样记录产品和联用信息
+  summary_zh: 综述梳理草药安全监测的发展、报告方式及草药与其他药物联用时的识别难点。
+  tags:
+  - safety
+  - literature
+  - survey
+  links:
+    DOI: https://doi.org/10.1016/j.jep.2023.116383
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36918049/
+    Europe PMC: https://europepmc.org/article/MED/36918049
+  doi: 10.1016/j.jep.2023.116383
+  pmid: '36918049'
+  paper_title: 'Pharmacovigilance of herbal medicines: Concerns and future prospects'
+  authors:
+  - Abinash Choudhury
+  - Preet Amol Singh
+  - Neha Bajwa
+  - Subhransu Dash
+  - Preeti Bisht
+  first_author: Abinash Choudhury
+  year: 2023
+  venue: J Ethnopharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '309'
+  article_number: '116383'
+  date: 2023.03.12
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - expert-who-herbal-monitoring
+- id: paper-pmid-20438302
+  type: resource
+  name: 'Concurrent use of corticosteroids with licorice-containing TCM preparations in Taiwan: a National Health Insurance Database study'
+  title_zh: 从医保处方识别含甘草制剂与糖皮质激素的重叠使用
+  summary_zh: 研究利用台湾地区 1997 至 2003 年的医保资料，查找中西医师分别开具、处方日期存在重叠的记录。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1089/acm.2009.0267
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/20438302/
+    Europe PMC: https://europepmc.org/article/MED/20438302
+  doi: 10.1089/acm.2009.0267
+  pmid: '20438302'
+  paper_title: 'Concurrent use of corticosteroids with licorice-containing TCM preparations in Taiwan: a National Health Insurance Database study'
+  authors:
+  - Hui-Ling Liao
+  - Tso-Chiang Ma
+  - Yi-Chun Li
+  - Jin-Tang Chen
+  - Yuan-Shiun Chang
+  first_author: Hui-Ling Liao
+  year: 2010
+  venue: J Altern Complement Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '16'
+  issue: '5'
+  pages: 539-544
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-22875040
+  - paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba
+- id: paper-pmid-35750623
+  type: survey
+  name: 用关联规则整理儿童肿瘤研究中的中药使用模式
+  title_zh: 用关联规则整理儿童肿瘤研究中的中药使用模式
+  summary_zh: 研究汇总 54 项临床研究，结合关联规则分析常见用药组合，并区分随机试验和观察性研究。
+  tags:
+  - safety
+  - literature
+  - survey
+  links:
+    DOI: https://doi.org/10.1016/j.joim.2022.06.003
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/35750623/
+    Europe PMC: https://europepmc.org/article/MED/35750623
+  doi: 10.1016/j.joim.2022.06.003
+  pmid: '35750623'
+  paper_title: 'Examining patterns of traditional Chinese medicine use in pediatric oncology: A systematic review, meta-analysis and data-mining study'
+  authors:
+  - Chun Sing Lam
+  - Li Wen Peng
+  - Lok Sum Yang
+  - Ho Wing Janessa Chou
+  - Chi-Kong Li
+  - Zhong Zuo
+  - Ho-Kee Koon
+  - Yin Ting Cheung
+  first_author: Chun Sing Lam
+  year: 2022
+  venue: J Integr Med
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '20'
+  issue: '5'
+  pages: 402-415
+  date: 2022.06.10
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-22610955
+  - paper-pmid-23046537
+  - paper-pmid-28654980
+  - ds-vietnam-herb-pair-evidence
+- id: paper-pmid-39929668
+  type: resource
+  name: '[International risk signal prioritization principles: comparison and implications for scientific regulation of traditional Chinese medicine]'
+  title_zh: 药物安全信号应该先复核哪一条
+  summary_zh: 文章对照多个国家和国际组织的信号排序原则，讨论怎样结合多来源证据及中药特点安排复核顺序。
+  tags:
+  - safety
+  - literature
+  links:
+    DOI: https://doi.org/10.19540/j.cnki.cjcmm.20240905.601
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39929668/
+    Europe PMC: https://europepmc.org/article/MED/39929668
+  doi: 10.19540/j.cnki.cjcmm.20240905.601
+  pmid: '39929668'
+  paper_title: '[International risk signal prioritization principles: comparison and implications for scientific regulation of traditional Chinese medicine]'
+  authors:
+  - Rui Zheng
+  - Shuo Liu
+  - Shi-Jia Wang
+  - He-Rong Cui
+  - Hai-Bo Song
+  - Hong-Cai Shang
+  first_author: Rui Zheng
+  year: 2025
+  venue: Zhongguo Zhong Yao Za Zhi
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '50'
+  issue: '1'
+  pages: 273-277
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-37857794
+  - paper-pmid-38009292
+- id: paper-pmid-40604744
+  type: resource
+  name: 'Prescription patterns of traditional Chinese medications and potential consequences in patients with new-onset cardiac or vascular-related diseases: a nationwide cohort study'
+  title_zh: 心血管疾病患者的中药处方与潜在联用研究
+  summary_zh: 在 191,025 名新诊断患者中，39,341 人有中药处方。研究还按既往中药使用情况匹配人群并比较处方模式。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1186/s12906-025-04945-4
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40604744/
+    Europe PMC: https://europepmc.org/article/MED/40604744
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC12217369/
+  doi: 10.1186/s12906-025-04945-4
+  pmid: '40604744'
+  paper_title: 'Prescription patterns of traditional Chinese medications and potential consequences in patients with new-onset cardiac or vascular-related diseases: a nationwide cohort study'
+  authors:
+  - Sheng-Shing Lin
+  - Hsin-Hui Tsai
+  - Daniel Hsiang-Te Tsai
+  - Chiu-Lin Tsai
+  - Nanae Itokazu
+  - Jaung-Geng Lin
+  - Edward Chia-Cheng Lai
+  - Hsiang-Wen Lin
+  - Yu-Chang Hou
+  first_author: Sheng-Shing Lin
+  year: 2025
+  venue: BMC Complement Med Ther
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '25'
+  issue: '1'
+  article_number: '216'
+  date: 2025.07.02
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-18481335
+  - paper-pmid-22875040
+  - paper-pmid-31933225
+  - paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba
+  - person-cmuh-sheng-shing-lin
+  - person-cmu-hsin-hui-tsai
+  - person-cmuh-chiu-lin-tsai
+  - person-cmu-lin-jaung-geng
+  - person-cmu-hsiang-wen-lin
+- id: paper-pmid-22875040
+  type: resource
+  name: 'Concurrent use of antiplatelets, anticoagulants, or digoxin with Chinese medications: a population-based cohort study'
+  title_zh: 高风险西药与中药的处方重叠如何统计
+  summary_zh: 研究筛出 70,698 名符合条件的用药者，其中 13.2% 符合研究的中西药同时使用定义。另按既往用药记录识别新发生的联用。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.1007/s00228-012-1359-6
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22875040/
+    Europe PMC: https://europepmc.org/article/MED/22875040
+  doi: 10.1007/s00228-012-1359-6
+  pmid: '22875040'
+  paper_title: 'Concurrent use of antiplatelets, anticoagulants, or digoxin with Chinese medications: a population-based cohort study'
+  authors:
+  - Hsin-Hui Tsai
+  - Hsiang-Wen Lin
+  - Chun-Ru Chien
+  - Tsai-Chung Li
+  first_author: Hsin-Hui Tsai
+  year: 2013
+  venue: Eur J Clin Pharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '69'
+  issue: '3'
+  pages: 629-639
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Article reuse licence not verified. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-18481335
+  - paper-pmid-20438302
+  - paper-pmid-23671711
+  - paper-pmid-40604744
+  - paper-use-frequency-of-traditional-chinese-medicine-in-2007-d7199dba
+  - paper-traditional-chinese-medicine-in-the-chinese-heal-2008-992ebb73
+  - person-cmu-hsin-hui-tsai
+  - person-cmu-hsiang-wen-lin
+  - thesis-tsai-concurrent-use
+- id: paper-pmid-23671711
+  type: survey
+  name: 抗凝药或抗血小板药与单味中药联用的文献核查
+  title_zh: 抗凝药或抗血小板药与单味中药联用的文献核查
+  summary_zh: 研究综合教材、网站和中英文论文，找到涉及 90 味中药的 306 条相互作用记录，其中 194 条可进一步核对机制和严重程度。
+  tags:
+  - safety
+  - literature
+  - survey
+  links:
+    DOI: https://doi.org/10.1371/journal.pone.0064255
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23671711/
+    Europe PMC: https://europepmc.org/article/MED/23671711
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3650066/
+  doi: 10.1371/journal.pone.0064255
+  pmid: '23671711'
+  paper_title: A review of potential harmful interactions between anticoagulant/antiplatelet agents and Chinese herbal medicines
+  authors:
+  - Hsin-Hui Tsai
+  - Hsiang-Wen Lin
+  - Ying-Hung Lu
+  - Yi-Ling Chen
+  - Gail B Mahady
+  first_author: Hsin-Hui Tsai
+  year: 2013
+  venue: PLoS One
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '8'
+  issue: '5'
+  article_number: e64255
+  date: 2013.05.09
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - paper-pmid-18481335
+  - paper-pmid-22875040
+  - paper-pmid-25733840
+  - person-cmu-hsin-hui-tsai
+  - person-cmu-hsiang-wen-lin
+  - thesis-kuo-warfarin
+  - paper-pmid-23067030
+- id: paper-pmid-42523996
+  type: resource
+  name: 'Descriptive analysis of prescription interception patterns: characterizing medication safety risks in an outpatient setting'
+  title_zh: 医院强制拦截处方的原因有哪些
+  summary_zh: 研究回顾医院电子处方系统拦截的记录，按疗程、剂量和药物类别等因素分组，其中包含中药处方。
+  tags:
+  - safety
+  - clinical
+  links:
+    DOI: https://doi.org/10.3389/fphar.2026.1826012
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42523996/
+    Europe PMC: https://europepmc.org/article/MED/42523996
+    全文: https://pmc.ncbi.nlm.nih.gov/articles/PMC13408375/
+  doi: 10.3389/fphar.2026.1826012
+  pmid: '42523996'
+  paper_title: 'Descriptive analysis of prescription interception patterns: characterizing medication safety risks in an outpatient setting'
+  authors:
+  - Ning Li
+  - Weiwei Tang
+  - Nan Li
+  - Chang Gong
+  - Qiuhong Wei
+  - Jiawei Gong
+  - Jinghui Zhai
+  - Sixi Zhang
+  first_author: Ning Li
+  year: 2026
+  venue: Front Pharmacol
+  year_basis: 期刊题录年。首发时间另查出版方。
+  verified_at: '2026-12-29'
+  volume: '17'
+  article_number: '1826012'
+  date: 2026.07.14
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
+  status: published
+  related_ids:
+  - pat-cn120305134a
+  - paper-pmid-32008241
+- id: pat-cn107369352a
+  type: patent
+  name: 中医技能训练的动作判定与考核
+  original_title: 智能精准中医技能培训考核系统
+  venue: CN107369352A
+  year: 2017
+  date: 2017.11.21
+  orgs:
+  - 北京天蔚中医药发展促进中心
+  inventors:
+  - 不公告发明人
+  application_number: CN201710810075.XA
+  priority_date: '2017-09-11'
+  filing_date: '2017-09-11'
+  publication_date: '2017-11-21'
+  patent_family_id: '60311171'
+  summary_zh: 系统把虚拟场景、操作引导和动作判定结合起来，记录学习者的操作过程。
+  tags:
+  - patent
+  - east-asian-tm
+  - education
+  links:
+    专利: https://patents.google.com/patent/CN107369352A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - pat-cn208156892u
+- id: pat-cn115691751a
+  type: patent
+  name: 利用诊疗经验筛选中药组方
+  original_title: 一种基于诊疗经验和智能学习的中药组方筛选方法及系统
+  venue: CN115691751A
+  year: 2023
+  date: 2023.02.03
+  orgs:
+  - 中国中医科学院中药研究所
+  inventors:
+  - 牛琪锴
+  - 李兵
+  - 张华敏
+  application_number: CN202211439736.XA
+  priority_date: '2022-11-17'
+  filing_date: '2022-11-17'
+  publication_date: '2023-02-03'
+  patent_family_id: '85053529'
+  summary_zh: 申请将诊疗经验转成组方筛选的依据，用学习算法对候选方剂进行评分。
+  tags:
+  - patent
+  - east-asian-tm
+  - decision-support
+  links:
+    专利: https://patents.google.com/patent/CN115691751A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - medchatzh
+- id: pat-jp2026068548a
+  type: patent
+  name: 按回答调整问题的日本汉方问诊系统
+  original_title: パーソナライズ人工知能問診システム
+  venue: JP2026068548A
+  year: 2026
+  date: 2026.04.22
+  orgs:
+  - Ha Ppy Co Ltd
+  inventors:
+  - 小山昭則
+  application_number: JP2024178278A
+  priority_date: '2024-10-10'
+  filing_date: '2024-10-10'
+  publication_date: '2026-04-22'
+  patent_family_id: '99515949'
+  summary_zh: 这项日本申请按受访者的回答安排后续问题，并展示基于汉方医学的分析结果。
+  tags:
+  - patent
+  - east-asian-tm
+  - decision-support
+  links:
+    专利: https://patents.google.com/patent/JP2026068548A/ja
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - medchatzh
+- id: pat-cn113161011a
+  type: patent
+  name: 用知识库检查中西药联用的潜在问题
+  original_title: 药物间不良反应预警方法、预警装置及预警系统
+  venue: CN113161011A
+  year: 2021
+  date: 2021.07.23
+  orgs:
+  - 中国中医科学院中医药信息研究所
+  inventors:
+  - 刘丽红
+  - 龙海
+  - 贾李蓉
+  - 朱彦
+  - 杨硕
+  - 高博
+  - 刘静
+  - 陈超
+  - 聂莹
+  application_number: CN202110191002.3A
+  priority_date: '2021-02-19'
+  filing_date: '2021-02-19'
+  publication_date: '2021-07-23'
+  patent_family_id: '76883246'
+  summary_zh: 申请把中药、西药及其相互作用组织成可查询的知识，利用药物之间的关系生成预警。
+  tags:
+  - patent
+  - east-asian-tm
+  - decision-support
+  links:
+    专利: https://patents.google.com/patent/CN113161011A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - tool-dhfi-checker
+  - pat-cn104794341a
+- id: pat-cn120305134a
+  type: patent
+  name: 从调剂到清洗的中药自动煎煮设备
+  original_title: 一种中药自动煎煮系统
+  venue: CN120305134A
+  year: 2025
+  date: 2025.07.15
+  orgs:
+  - 北京东华原医疗设备有限责任公司
+  inventors:
+  - 南原
+  - 陈化祥
+  application_number: CN202510404596.XA
+  priority_date: '2025-04-01'
+  filing_date: '2025-04-01'
+  publication_date: '2025-07-15'
+  patent_family_id: '96334960'
+  summary_zh: 设备以煎药锅的转运为主线，将调剂、煎煮、挤压、包装和清洗连成一个流程。
+  tags:
+  - patent
+  - east-asian-tm
+  - automation
+  links:
+    专利: https://patents.google.com/patent/CN120305134A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-42523996
+- id: pat-cn114999673a
+  type: patent
+  name: 从中药不良反应报告中查找新信号
+  original_title: 一种中药大数据药物警戒方法、系统、设备及存储介质
+  venue: CN114999673A
+  year: 2022
+  date: 2022.09.02
+  orgs:
+  - Changsha Farmark Data Technology Co Ltd
+  inventors:
+  - 首智慧
+  - 王登
+  - 郑园园
+  - 肖博文
+  - 谭敏慧
+  application_number: CN202210585843.7A
+  priority_date: '2022-05-27'
+  filing_date: '2022-05-27'
+  publication_date: '2022-09-02'
+  patent_family_id: '83030031'
+  summary_zh: 申请将企业或医院提交的报告分类汇总，再检索新出现的中药安全信号。
+  tags:
+  - patent
+  - east-asian-tm
+  - decision-support
+  links:
+    专利: https://patents.google.com/patent/CN114999673A/en
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-23285911
+- id: pat-cn104794341a
+  type: patent
+  name: 中西药联用禁忌的查询与提示
+  original_title: 一种中西医联合用药禁忌预警系统
+  venue: CN104794341A
+  year: 2015
+  date: 2015.07.22
+  orgs:
+  - 南京大学
+  inventors:
+  - 张雷
+  - 李茹
+  - 资帅
+  - 李红
+  - 王茜
+  - 王崇骏
+  application_number: CN201510187174.8A
+  priority_date: '2015-04-20'
+  filing_date: '2015-04-20'
+  publication_date: '2015-07-22'
+  patent_family_id: '53559132'
+  summary_zh: 方案将古籍、现代文献及实验信息汇集到一起，既能查单味药，也能检索多种药物的组合。
+  tags:
+  - patent
+  - east-asian-tm
+  - decision-support
+  links:
+    专利: https://patents.google.com/patent/CN104794341A/en
+    CN104794341B: https://patents.google.com/patent/CN104794341B/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  family_checked_at: '2026-12-29'
+  family_members:
+  - publication: CN104794341B
+    date: '2018-02-23'
+    application_number: CN201510187174.8A
+    source: https://patents.google.com/patent/CN104794341B/zh
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - pat-cn113161011a
+- id: thesis-lin-hdi-alerts
+  name: Development of a Clinical Decision Support System for Concomitant Use of Traditional Chinese and Western Medicines
+  type: resource
+  year: 2026
+  document_type: Doctoral thesis
+  title_zh: 林圣兴的中西药联用提示系统研究
+  original_title: 中西藥併用提示系統建構
+  paper_title: Development of a Clinical Decision Support System for Concomitant Use of Traditional Chinese and Western Medicines
+  authors:
+  - Sheng-Shing Lin
+  first_author: Sheng-Shing Lin
+  supervisor: 林昭庚、謝慶良、林香汶
+  venue: China Medical University
+  pages: '108'
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic
+  tags:
+  - research
+  - safety
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Thesis catalogue record. Check full-text access and reuse with the institution.
+  summary_zh: 林圣兴的博士论文追踪 2011 至 2025 年的医院处方提示。在 5,425 人的记录中有 27,611 次提示未被采纳，论文还讨论药师复核流程。
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - person-cmuh-sheng-shing-lin
+  - person-cmu-lin-jaung-geng
+  - person-cmu-ching-liang-hsieh
+  - person-cmu-hsiang-wen-lin
+  - paper-pmid-25733840
+- id: thesis-tsai-concurrent-use
+  name: Pharmacoepidemiology research on concurrent use of high risk Western medications and Chinese Medications
+  type: resource
+  year: 2013
+  document_type: Doctoral thesis
+  title_zh: 蔡馨慧的高风险西药与中药联用研究
+  original_title: 台灣地區高風險藥物與中藥併用之藥物流行病學研究
+  paper_title: Pharmacoepidemiology research on concurrent use of high risk Western medications and Chinese Medications
+  authors:
+  - Hsin-Hui Tsai
+  first_author: Hsin-Hui Tsai
+  supervisor: 吳介信
+  venue: China Medical University
+  pages: '173'
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22101CMCH5551015%22.&searchmode=basic
+  tags:
+  - research
+  - safety
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Thesis catalogue record. Check full-text access and reuse with the institution.
+  summary_zh: 蔡馨慧分析 2005 至 2009 年医保记录，按用药时间和药品类别考察高风险西药与中药的处方重叠。
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - person-cmu-hsin-hui-tsai
+  - paper-pmid-22875040
+- id: thesis-kuo-warfarin
+  name: Monitoring and Evaluation of Herb-Drug Interactions in Outpatient Service - A Pilot Study of taking Warfarin with Traditional Chinese Medicine
+  type: resource
+  year: 2012
+  document_type: Master’s thesis
+  title_zh: 中医门诊怎样追踪华法林与中药联用
+  original_title: 中醫門診中西藥交互作用監測與評估-Warfarin 併用中藥之先導性研究
+  paper_title: Monitoring and Evaluation of Herb-Drug Interactions in Outpatient Service - A Pilot Study of taking Warfarin with Traditional Chinese Medicine
+  authors:
+  - Yung Te Kuo
+  first_author: Yung Te Kuo
+  supervisor: 張禾坤
+  venue: Chang Gung University
+  pages: '88'
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22100CGU05396032%22.&searchmode=basic
+  tags:
+  - research
+  - safety
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Thesis catalogue record. Check full-text access and reuse with the institution.
+  summary_zh: 郭永德的硕士论文以门诊为场景，研究如何识别华法林与中药同时使用的记录并进行复核。
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-23671711
+- id: thesis-lai-hdi-mining
+  name: Construct a Knowledge Management Information System of Chinese Herb and Drug Interaction-Utilizing Data Mining Technique
+  type: resource
+  year: 2009
+  document_type: Master’s thesis
+  title_zh: 用数据挖掘组织中西药联用知识
+  original_title: 中西藥交互作用知識管理資訊系統架構之研究－利用資料探勘技術建置
+  paper_title: Construct a Knowledge Management Information System of Chinese Herb and Drug Interaction-Utilizing Data Mining Technique
+  authors:
+  - Jian-Long Lai
+  first_author: Jian-Long Lai
+  supervisor: 李明明、林聖興、王經篤
+  venue: Asia University
+  pages: '89'
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22097THMU8112002%22.&searchmode=basic
+    导师作品目录: https://pweb.asia.edu.tw/jdwang/PaperList.htm
+  tags:
+  - research
+  - safety
+  access: bibliographic
+  access_checked_at: '2026-12-29'
+  license_note: Thesis catalogue record. Check full-text access and reuse with the institution.
+  summary_zh: 赖建龙的生物信息学硕士论文研究怎样把中西药联用资料整理为可检索的知识管理系统。
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - person-asia-jing-doo-wang
+  - expert-cmu-dhi
+- id: person-cmuh-sheng-shing-lin
+  name: 林圣兴
+  type: person
+  section: 医院
+  orgs:
+  - 中国医药大学附设医院（台湾）
+  venue: 中国医药大学附设医院（台湾）
+  year: 2026
+  year_basis: 机构履历核对年
+  links:
+    机构主页: https://cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=D3900
+    论文记录: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic
+    研究项目: https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020
+  summary_zh: 林圣兴在中国医药大学附设医院从事儿童神经科诊疗，接受过中医学与中西医结合训练，也参与中西药联用提示系统研发。
+  tags:
+  - researcher
+  - safety
+  license_note: Public academic records. Verify current roles and admissions with the institution.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-25733840
+  - paper-pmid-40604744
+  - thesis-lin-hdi-alerts
+  - person-cmu-lin-jaung-geng
+  - person-cmu-ching-liang-hsieh
+  - person-cmu-hsiang-wen-lin
+  - expert-cmu-ccmp96-rd-020
+- id: person-cmu-ching-liang-hsieh
+  name: 谢庆良
+  type: person
+  section: 医院
+  orgs:
+  - 中国医药大学附设医院（台湾）
+  venue: 中国医药大学附设医院（台湾）
+  year: 2026
+  year_basis: 机构履历核对年
+  links:
+    机构主页: https://cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=D7196
+    论文记录: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic
+    研究项目: https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020
+  summary_zh: 谢庆良获日本九州大学博士学位，曾在中国医药大学中西医结合及针灸相关研究所任职。院方列出中医神经科等专长。
+  tags:
+  - researcher
+  - safety
+  license_note: Public academic records. Verify current roles and admissions with the institution.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-25733840
+  - person-cmuh-sheng-shing-lin
+  - thesis-lin-hdi-alerts
+  - expert-cmu-ccmp96-rd-020
+- id: person-cmu-hsiang-wen-lin
+  name: 林香汶
+  type: person
+  section: 高校
+  orgs:
+  - 中国医药大学（台湾）
+  venue: 中国医药大学（台湾）
+  year: 2026
+  year_basis: 机构履历核对年
+  links:
+    机构主页: https://webap.cmu.edu.tw/TchEportfolio/index_3/hsiangwl
+    论文记录: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic
+    成果目录: https://webap.cmu.edu.tw/TchEportfolio/journal_1/hsiangwl
+    ORCID: https://orcid.org/0000-0002-6771-6746
+  summary_zh: 林香汶在中国医药大学药学系任教，获伊利诺伊大学芝加哥分校药事管理博士学位，研究药物流行病学、药物经济和卫生服务。
+  tags:
+  - researcher
+  - safety
+  license_note: Public academic records. Verify current roles and admissions with the institution.
+  orcid: 0000-0002-6771-6746
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-40604744
+  - paper-pmid-22875040
+  - paper-pmid-23671711
+  - person-cmuh-sheng-shing-lin
+  - thesis-lin-hdi-alerts
+- id: person-cmu-hsin-hui-tsai
+  name: 蔡馨慧
+  type: person
+  section: 高校
+  orgs:
+  - 中国医药大学（台湾）
+  venue: 中国医药大学（台湾）
+  year: 2013
+  year_basis: 论文年
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22101CMCH5551015%22.&searchmode=basic
+    院方资料: https://www.cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=M5744
+    医院论文目录: https://www.cmuh.cmu.edu.tw/Doctor/Paper/3057
+  summary_zh: 蔡馨慧的博士论文利用医保资料研究中药与高风险西药同时使用的情况，相关期刊研究也整理了抗凝和抗血小板药物的文献。
+  tags:
+  - researcher
+  - safety
+  license_note: Public academic records. Verify current roles and admissions with the institution.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-40604744
+  - paper-pmid-22875040
+  - paper-pmid-23671711
+  - thesis-tsai-concurrent-use
+- id: person-cmuh-chiu-lin-tsai
+  name: 蔡邱辚
+  type: person
+  section: 医院
+  orgs:
+  - 中国医药大学附设医院（台湾）
+  venue: 中国医药大学附设医院（台湾）
+  year: 2026
+  year_basis: 机构履历核对年
+  links:
+    机构主页: https://www.cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=M5744
+    医院论文目录: https://www.cmuh.cmu.edu.tw/Doctor/Paper/3057
+  summary_zh: 附设医院列蔡邱轔为中药科副主任，专长涉及中药鉴别和药房智能化。其研究涉及处方提示和医保处方分析。
+  tags:
+  - researcher
+  - safety
+  license_note: Public academic records. Verify current roles and admissions with the institution.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-25733840
+  - paper-pmid-40604744
+- id: person-cmuh-ching-yeh-tu
+  name: 涂庆业
+  type: person
+  section: 医院
+  orgs:
+  - 中国医药大学附设医院（台湾）
+  venue: 中国医药大学附设医院（台湾）
+  year: 2026
+  year_basis: 机构履历核对年
+  links:
+    机构主页: https://www.cmuh.cmu.edu.tw/Doctor/DoctorInfo?docId=M3912
+    医院论文目录: https://www.cmuh.cmu.edu.tw/Doctor/Paper/3088
+  summary_zh: 涂庆业在附设医院从事中药调剂和药物信息服务，参与中西药联用提示系统的临床研究。
+  tags:
+  - researcher
+  - safety
+  license_note: Public academic records. Verify current roles and admissions with the institution.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-25733840
+- id: person-asia-jing-doo-wang
+  name: 王经笃
+  type: person
+  section: 高校
+  orgs:
+  - 亚洲大学（台湾）
+  venue: 亚洲大学（台湾）
+  year: 2026
+  year_basis: 机构履历核对年
+  links:
+    机构主页: https://csie.asia.edu.tw/en/associate_professors_2
+    论文记录: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22097THMU8112002%22.&searchmode=basic
+    成果目录: https://pweb.asia.edu.tw/jdwang/PaperList.htm
+  summary_zh: 王经笃任教于亚洲大学资讯工程系，个人作品目录和学位库均可查到中西药交互作用知识管理系统的研究。
+  tags:
+  - researcher
+  - safety
+  license_note: Public academic records. Verify current roles and admissions with the institution.
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - thesis-lai-hdi-mining
+- id: tool-hdi-faers-refinement
+  name: FAERS herb interaction screening and classifiers
+  title_zh: 草药联用信号筛查代码与分类模型
+  type: resource
+  year: 2026
+  date: 2026.07.07
+  venue: Zenodo
+  doi: 10.5281/zenodo.21249900
+  concept_doi: 10.5281/zenodo.21249849
+  links:
+    DOI: https://doi.org/10.5281/zenodo.21249900
+    存档: https://zenodo.org/records/21249900
+  summary_zh: 发布包包含分析代码、训练好的酶与转运蛋白抑制分类器，以及美国不良事件报告系统的分析结果。
+  tags:
+  - herbal
+  - safety
+  license_note: Zenodo lists MIT. Check rights for underlying sources separately.
+  access_checked_at: '2026-12-29'
+  access: public-files
+  source_title: Machine-learning– and mechanism-refined disproportionality analysis of herb–drug interactions involving CYP450 and P-glycoprotein substrates (FAERS)
+  source_revision: v1.0.1
+  authors:
+  - Zipan Lyu
+  - Zhongyu Huang
+  first_author: Zipan Lyu
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-openfda-drug-events
+  - biobert-hdi
+- id: tool-faers-jader-arrhythmia
+  name: Comparing herbal arrhythmia reporting in FAERS and JADER
+  title_zh: 比较美日两套报告库的草药心律失常信号
+  type: resource
+  year: 2026
+  date: 2026.12.01
+  venue: Zenodo
+  doi: 10.5281/zenodo.24720370
+  concept_doi: 10.5281/zenodo.24720369
+  links:
+    DOI: https://doi.org/10.5281/zenodo.24720370
+    存档: https://zenodo.org/records/24720370
+  summary_zh: 存档提供 R 代码和汇总结果，用于比较美国和日本报告库中与草药相关的心律失常报告。
+  tags:
+  - herbal
+  - safety
+  license_note: Zenodo lists CC BY 4.0. Check rights for underlying sources separately.
+  access_checked_at: '2026-12-29'
+  access: public-files
+  source_title: Code and aggregate outputs for a dual-database pharmacovigilance assessment of arrhythmia-related reporting signals for herbal medicines
+  source_revision: '24720370'
+  authors:
+  - Lu Liu
+  first_author: Lu Liu
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-openfda-drug-events
+  - expert-pmda-jader-guide
+- id: ds-vietnam-herb-pair-evidence
+  name: Mapping research on herb combinations, 1991–2025
+  title_zh: 越南团队的草药配伍研究证据图谱
+  type: dataset
+  year: 2026
+  date: 2026.12.15
+  venue: Zenodo
+  doi: 10.5281/zenodo.25236329
+  concept_doi: 10.5281/zenodo.25236328
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25236329
+    存档: https://zenodo.org/records/25236329
+  summary_zh: 研究团队筛查 2,284 条题录，纳入 1,679 条，并对其中 387 条进行摘要编码。存档提供筛选记录、编码说明和分析代码。
+  tags:
+  - herbal
+  - safety
+  license_note: Zenodo lists CC BY 4.0. Check rights for underlying sources separately.
+  access_checked_at: '2026-12-29'
+  access: public-files
+  section: 公开资料整理
+  deposit_title: 'Data and code for: Herb–herb interactions in traditional medicine, 1991–2025: a bibliometric analysis with an abstract-based evidence map'
+  deposit_creators:
+  - Trong Nhan Nguyen
+  - Thi Thuy Ngan Dang
+  - Cuong To Ly
+  source_version: 1.0.0
+  source_file_count: 1
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-35750623
+- id: ds-herbally-en-fr
+  name: HerbAlly bilingual botanical and interaction records
+  title_zh: HerbAlly 英法双语植物资料与联用记录
+  type: dataset
+  year: 2026
+  date: 2026.12.17
+  venue: Zenodo
+  doi: 10.5281/zenodo.25345309
+  concept_doi: 10.5281/zenodo.25345308
+  links:
+    DOI: https://doi.org/10.5281/zenodo.25345309
+    存档: https://zenodo.org/records/25345309
+  summary_zh: 3.16.0 版列出 3,103 篇植物专论，其中 3,071 篇已核对英法双语来源。另有 655 对联用资料，涉及 183 种药品或类别。
+  tags:
+  - herbal
+  - safety
+  license_note: Zenodo lists CC BY 4.0. Check rights for underlying sources separately.
+  access_checked_at: '2026-12-29'
+  access: public-files
+  section: 公开资料整理
+  deposit_title: 'HerbAlly: Bilingual Open Botanical Safety & Herb-Drug Interaction Reference (v3.16.0)'
+  deposit_creators:
+  - Yasser Bheekun
+  source_version: 3.16.0
+  source_file_count: 12
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - paper-pmid-26470816
+- id: tool-dhfi-checker
+  name: DHFI-C drug, herb and food interaction checker
+  title_zh: 泰国 DHFI-C 药物、草药与食物关系查询工具
+  type: resource
+  year: 2026
+  date: 2026.06.22
+  venue: Zenodo
+  doi: 10.5281/zenodo.20795205
+  concept_doi: 10.5281/zenodo.18861729
+  links:
+    DOI: https://doi.org/10.5281/zenodo.20795205
+    存档: https://zenodo.org/records/20795205
+  summary_zh: 朱拉隆功大学团队利用本体和知识图谱，把药物、草药、食物与健康状况放在一起检索。
+  tags:
+  - herbal
+  - safety
+  license_note: Zenodo lists Apache-2.0. Check rights for underlying sources separately.
+  access_checked_at: '2026-12-29'
+  access: public-files
+  source_title: 'DHFI-C: Drug–Herb–Food Interaction Checker (Version 1.0.0)'
+  source_revision: 1.0.0
+  authors:
+  - Nitchamon Kriengkraisuk
+  - Natapol Pornputtapong
+  first_author: Nitchamon Kriengkraisuk
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - pat-cn113161011a
+- id: expert-who-herbal-monitoring
+  name: 世界卫生组织草药安全监测指南
+  type: expert
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2004
+  original_title: WHO guidelines on safety monitoring of herbal medicines in pharmacovigilance systems
+  isbn: '9241592214'
+  pages: '82'
+  links:
+    出版页: https://www.who.int/publications/i/item/9241592214
+  summary_zh: 这份 2004 年指南讨论怎样在药物警戒系统中记录草药产品、收集报告并开展调查。
+  tags:
+  - safety
+  - literature
+  license_note: Check the applicable edition and rights with WHO.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-herbal-interactions
+  - paper-pmid-36918049
+- id: expert-who-herbal-interactions
+  name: 世界卫生组织草药联用研究技术报告
+  type: expert
+  section: 标准
+  venue: 世界卫生组织
+  orgs:
+  - 世界卫生组织
+  year: 2021
+  original_title: Key technical issues of herbal medicines with reference to interaction with other medicines
+  isbn: '9789240019140'
+  pages: '70'
+  links:
+    出版页: https://www.who.int/publications/i/item/9789240019140
+  summary_zh: 报告梳理研究草药与其他药物联用时的技术问题，适合查阅证据评价和信息收集方法。
+  tags:
+  - safety
+  - literature
+  license_note: Check the applicable edition and rights with WHO.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  print_isbn: '9789240019157'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-who-herbal-monitoring
+  - paper-pmid-37857794
+- id: expert-cmu-dhi
+  name: 中西药交互作用资讯网
+  type: expert
+  section: 科研与项目
+  venue: 中国医药大学（台湾）
+  orgs:
+  - 中国医药大学（台湾）
+  year: 2004
+  year_basis: 项目始年
+  links:
+    机构说明: https://dhi.cmu.edu.tw/info/
+  summary_zh: 校方介绍了从 2004 年起整理中西药联用文献的历程，记录 2008 年和 2011 年的扩充及专业人员参与的讨论。
+  tags:
+  - safety
+  - research
+  license_note: Public documentation only. Data access and reuse are subject to provider terms.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - thesis-lai-hdi-mining
+  - expert-mohw-herb-consultation
+- id: expert-cmu-ccmp96-rd-020
+  name: 中西药联用警示系统项目 CCMP96-RD-020
+  type: expert
+  section: 科研与项目
+  venue: 中国医药大学（台湾）
+  orgs:
+  - 中国医药大学（台湾）
+  year: 2007
+  year_basis: 项目始年
+  links:
+    机构说明: https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020
+  summary_zh: 项目登记列出医院如何建设中西药联用提示机制，记录林圣兴、谢庆良等参与者。
+  tags:
+  - safety
+  - research
+  license_note: Public documentation only. Data access and reuse are subject to provider terms.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - person-cmuh-sheng-shing-lin
+  - person-cmu-ching-liang-hsieh
+  - paper-pmid-25733840
+- id: expert-mohw-herb-consultation
+  name: 中西药联用咨询网站上线公告
+  type: expert
+  section: 科研与项目
+  venue: 台湾地区卫生福利部门
+  orgs:
+  - 台湾地区卫生福利部门
+  year: 2018
+  year_basis: 公告年
+  links:
+    机构说明: https://www.mohw.gov.tw/cp-2704-43040-1.html
+  summary_zh: 2018 年的公告说明咨询网站怎样整理中西药联用资料，并提供传统用药禁忌的查询入口。
+  tags:
+  - safety
+  - research
+  license_note: Public documentation only. Data access and reuse are subject to provider terms.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-cmu-dhi
+- id: expert-pmda-jader-guide
+  name: 日本 JADER 不良事件报告库的字段与使用说明
+  type: expert
+  section: 科研与项目
+  venue: 日本医药品医疗器械综合机构
+  orgs:
+  - 日本医药品医疗器械综合机构
+  year: 2026
+  year_basis: 查阅年
+  links:
+    机构说明: https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html
+    使用条件: https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0006.html
+    数据结构: https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0004.html
+  summary_zh: 从官方说明可以核对报告、药品和事件等表之间的关系。分析汉方制剂前，要先确定每一步按什么编号去重。
+  tags:
+  - safety
+  - research
+  license_note: Public documentation only. Data access and reuse are subject to provider terms.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - ds-kampo-jader-reporting
+  - ds-kampo-jader-screen
+  - tool-kampo-jader-encoding
+  - ds-kampo-jader-diuretic-aggregate
+  - tool-faers-jader-arrhythmia
+- id: expert-openfda-drug-events
+  name: openFDA 用药事件查询接口
+  type: expert
+  section: 科研与项目
+  venue: 美国食品药品监督管理局
+  orgs:
+  - 美国食品药品监督管理局
+  year: 2026
+  year_basis: 查阅年
+  links:
+    机构说明: https://open.fda.gov/apis/drug/event/
+    机构公告: https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/fda-adverse-event-monitoring-system-aems-latest-quarterly-data-files
+  summary_zh: 接口说明给出报告字段和查询方式。检索草药记录时，需要保留产品原名、报告编号及版本信息。
+  tags:
+  - safety
+  - research
+  license_note: Public documentation only. Data access and reuse are subject to provider terms.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - tool-hdi-faers-refinement
+  - tool-faers-jader-arrhythmia
+  - paper-pmid-39476880
+  - expert-umc-vigiaccess
+- id: expert-umc-vigiaccess
+  name: VigiAccess 网页与接口的查询范围
+  type: expert
+  section: 科研与项目
+  venue: 乌普萨拉监测中心
+  orgs:
+  - 乌普萨拉监测中心
+  year: 2026
+  year_basis: 查阅年
+  links:
+    机构说明: https://who-umc.org/vigibase-data-access/vigiaccess-api/
+  summary_zh: 乌普萨拉监测中心解释了公开网页与接口在药物和事件组合查询上的差别，也说明了服务的申请方式。
+  tags:
+  - safety
+  - research
+  license_note: Public documentation only. Data access and reuse are subject to provider terms.
+  access: public-reading
+  access_checked_at: '2026-12-29'
+  status: published
+  verified_at: '2026-12-29'
+  related_ids:
+  - expert-openfda-drug-events

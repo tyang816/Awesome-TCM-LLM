@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 171 条，包括 162 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
+共 179 条，包括 170 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
 
 [临床规范](#catalog-topic-1) · [标准](#catalog-topic-2) · [药典与质量规范](#catalog-topic-3) · [医保与药品目录](#catalog-topic-4) · [经典名方与制剂](#catalog-topic-5) · [古籍与医案](#catalog-topic-6) · [传承与人才](#catalog-topic-7) · [科研与项目](#catalog-topic-8) · [民族医药与国际化](#catalog-topic-9) · [药材与产业](#catalog-topic-10)
 
@@ -34,7 +34,7 @@
 
 ## 标准
 
-64 条。
+66 条。
 
 - **国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第4部分：痛风》等9项中医药行业标准（ZY/T 1.4—2026 等）** (2026) — 国家中医药管理局政策法规与监督司于2026年12月18日发布通告，正式发布并施行9项中医药行业标准：ZY/T 1.4—2026（内科·痛风）、ZY/T 2.1—2026（外科·肠痈）、ZY/T 4.2—2026（儿科·小儿感冒）、ZY/T 4.3—2026（儿科·小儿水肿）、ZY/T 6.1—2026（耳鼻喉科·暴聋）、ZY/T 7。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-18/39413.html)]
 - **国家中医药管理局关于征求《中医内科病证诊断与疗效评价规范 第5部分：喘病（征求意见稿）》等5项中医药行业标准意见的通知** (2026) — 国家中医药管理局政策法规与监督司2026年12月14日发布公开征求意见通知，涵盖喘病、痫病、不孕症、颈椎病、腰椎间盘突出症5项修订中医药行业标准征求意见稿及编制说明（征求意见截止2027年1月13日）。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-14/39349.html)]
@@ -75,6 +75,7 @@
 - **ISO 23961-2:2021 中医诊断词汇中的脉象** (2021) — 用于核对脉诊术语的名称和含义。波形文件的存储、传感器的性能另有对应标准。 [[ISO](https://www.iso.org/standard/77470.html)]
 - **ISO 23961-1:2021 中医诊断词汇中的舌象** (2021) — 覆盖舌诊术语和分类。用来查英文名称、对应汉字和定义，适合比较舌像数据集中的标注用语。 [[ISO](https://www.iso.org/standard/77468.html)]
 - **GB/T 40670-2021 中医药学主题词表编制规则** (2021) — 供编制主题词表和整理检索词使用。检索论文时，可区分规范主题词、作者关键词与研究者自拟的同义表达。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DD15D9D892C32A7665A9396D870FD308)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=CE1E6A1DD56258F6E05397BE0A0A68DF)]
+- **世界卫生组织草药联用研究技术报告** (2021) — 报告梳理研究草药与其他药物联用时的技术问题，适合查阅证据评价和信息收集方法。 [[出版页](https://www.who.int/publications/i/item/9789240019140)]
 - **ISO 22894:2020 中医脉搏波形记录格式** (2020) — 给出医学波形编码规则在中医脉搏信号上的应用范围。比较不同设备的数据时，可先核对记录格式，再讨论信号处理。ISO 于 2026 年确认这一版。 [[ISO](https://www.iso.org/standard/74088.html)]
 - **世界卫生组织针灸实践基准** (2020) — 这份技术文件从服务提供与管理角度讨论实践条件。评估教学场景时，可把工作环境和人员职责与个人技能分开。 [[馆藏](https://iris.who.int/handle/10665/340838)] [[出版页](https://www.who.int/publications/i/item/978-92-4-001688-0)]
 - **世界卫生组织针灸培训基准** (2020) — 设计课程时，先按学习者已有的专业背景区分培训路径，再把知识和技能目标对应到教学内容。 [[馆藏](https://iris.who.int/handle/10665/341723)] [[出版页](https://www.who.int/publications/i/item/9789240017962)]
@@ -99,6 +100,7 @@
 - **ISO/TS 17938:2014 中医药语言系统的语义网络框架** (2014) — 用来区分中医药概念的类别和类别之间的关系。ISO 另有修订项目，引用已发布的技术规范时请保留 2014 年版号。 [[ISO](https://www.iso.org/standard/61071.html)] [[修订项目](https://www.iso.org/standard/92403.html)]
 - **世界卫生组织推拿培训基准（2010 年版）** (2010) — 早期推拿培训文件可作为历史参照。比较课程时，记录所用版本，再核对后续文件对培训对象和内容的划分。 [[馆藏](https://iris.who.int/handle/10665/44358)] [[出版页](https://www.who.int/publications/i/item/9789241599689)]
 - **世界卫生组织中医培训基准（2010 年版）** (2010) — 这份文件分别讨论中医从业者、中药调配人员和流通人员的培训。设计知识问答时，可先按岗位筛选题目。 [[馆藏](https://iris.who.int/handle/10665/44353)] [[出版页](https://qualityhealthservices.who.int/quality-toolkit/qt-catalog-item/benchmarks-for-training-in-traditional-complementary-and-alternative-medicine-benchmarks-for-training-in-traditional-chinese-medicine)]
+- **世界卫生组织草药安全监测指南** (2004) — 这份 2004 年指南讨论怎样在药物警戒系统中记录草药产品、收集报告并开展调查。 [[出版页](https://www.who.int/publications/i/item/9241592214)]
 - **世界卫生组织 361 个经典穴名多语对照** (1993) — 这份西太区出版物解释 361 个经典穴名并列出多语对照，适合核对不同语言下的名称和同一穴位的标识。 [[馆藏](https://iris.who.int/handle/10665/207716)] [[出版页](https://www.who.int/publications/i/item/9290611057)]
 
 <a name="catalog-topic-3"></a>
@@ -188,7 +190,7 @@
 
 ## 科研与项目
 
-28 条。
+34 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
 - **国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南征求意见** (2026) — 国家中医药管理局主责的国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南（征求意见稿）于2026年12月初在国家科技管理信息系统公共服务平台公开征求意见，相关高校科研通知页面（中国科学技术大学2026-12-01）可核验公开公示渠道与征求意见要求。此前目录未收录。 [[中国科学技术大学通知](http://jcyx.ustc.edu.cn/2026/1202/c27507a761486/page.htm)]
@@ -196,6 +198,9 @@
 - **国家药监局药审中心发布《培植牛黄研究技术指导原则》（2026年第56号）** (2026)（原在新闻栏） — 国家药品监督管理局药品审评中心发布《培植牛黄研究技术指导原则》（2026年第56号）。通告写明：为支持珍稀濒危中药材替代品的研究和开发利用，指导申请人开展培植牛黄的研究和注册，药审中心组织制定该指导原则，经国家药品监督管理局审查同意后发布，自发布之日起施行；通告落款日期为2026年11月19日。药审中心官网首页将该通告列为2026年11月24日发布。 [[中国食品药品网](https://www.cnpharm.com/c/2026-11-24/1111275.shtml)] [[指导原则PDF](https://www.cnpharm.com/upload/resources/file/2026/11/24/197098.pdf)] [[药审中心首页](https://www.cde.org.cn/)] [[药审中心通告页](https://www.cde.org.cn/main/news/viewInfoCommon/69c8f33ed4f5976c55f519a67340fce4)]
 - **中华中医药学会中药炮制分会2026年学术年会征文通知** (2026) — 中华中医药学会发布《关于中华中医药学会中药炮制分会2026年学术年会的征文通知》（中会学术发〔2026〕237号，发布日期2026年8月21日）。会议拟定2026年11月13日—15日在昆明召开，征文涵盖特色炮制技术、民族炮制、人工智能在炮制装备中的应用、饮片产业创新等，仅收摘要。学会官网可打开通知全文。 [[中华中医药学会](https://www.cacm.org.cn/2026/08/21/40803/)]
 - **2026年度国家自然科学基金项目指南** (2026) — 国家自然科学基金委员会发布《2026年度国家自然科学基金项目指南》专题页（项目指南栏目标注日期2026-01-19），含改革举措、申请规定、各科学部资助领域、面上/青年/地区/重点等项目类型说明及申请代码。基金委官网可打开该指南导航页。 [[国家自然科学基金委员会](https://www.nsfc.gov.cn/p1/2931/3971/3972/qy2026.html)] [[项目指南栏目](https://www.nsfc.gov.cn/p1/3381/2824/zntg.html)]
+- **日本 JADER 不良事件报告库的字段与使用说明** (2026) — 从官方说明可以核对报告、药品和事件等表之间的关系。分析汉方制剂前，要先确定每一步按什么编号去重。 [[机构说明](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html)] [[使用条件](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0006.html)] [[数据结构](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0004.html)]
+- **openFDA 用药事件查询接口** (2026) — 接口说明给出报告字段和查询方式。检索草药记录时，需要保留产品原名、报告编号及版本信息。 [[机构说明](https://open.fda.gov/apis/drug/event/)] [[机构公告](https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/fda-adverse-event-monitoring-system-aems-latest-quarterly-data-files)]
+- **VigiAccess 网页与接口的查询范围** (2026) — 乌普萨拉监测中心解释了公开网页与接口在药物和事件组合查询上的差别，也说明了服务的申请方式。 [[机构说明](https://who-umc.org/vigibase-data-access/vigiaccess-api/)]
 - **《医疗卫生机构开展研究者发起的中医药临床研究管理办法》** (2025) — 国家中医药管理局印发《医疗卫生机构开展研究者发起的中医药临床研究管理办法》（国中医药科技函〔2025〕261号，成文2025年11月17日，官网发布2025年11月24日），旨在规范医疗卫生机构开展的研究者发起的中医药临床研究，完善中医药临床研究管理体系，提高研究质量。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-11-24/37303.html)] [[办法附件](http://www.natcm.gov.cn/d/file/p/2025/12-10/3f0ef0c66b3472c0c665351cdd488b2e.docx)]
 - **Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured in Summer"（NCT06777472）** (2025) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06777472，登记/启动时间 2025.07），研究主题为“Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06777472)]
 - **《国家中医药管理局关于进一步加强中医药科研诚信建设的通知》** (2025) — 国家中医药管理局印发《关于进一步加强中医药科研诚信建设的通知》（国中医药科技函〔2025〕46号，官网发布2025年4月15日），依据《关于进一步加强科研诚信建设的若干意见》和《医学科研诚信和相关行为规范》，提出建立国家中医药管理局统筹、省级中医药主管部门负责、各类中医药科研单位共同参与的科研诚信共治机制，明确单位主体责任。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-04-15/36129.html)]
@@ -210,6 +215,7 @@
 - **The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis（NCT06173882）** (2022) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06173882，登记/启动时间 2022.08.01），研究主题为“The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06173882)]
 - **The Construction of Precision Medicine in Chinese Medicine（NCT04434924）** (2020) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT04434924，登记/启动时间 2020.06.24），研究主题为“The Construction of Precision Medicine in Chinese Medicine”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04434924)]
 - **西贡大学越南药用植物叶片识别项目** (2019) — VINIF.2019.DA13 计划建设药用植物叶片图像和物种资料库，研究专业设备与普通相机在不同背景下的识别问题。 [[校方](https://en.sgu.edu.vn/vi/du-an-khoa-hoc-cong-nghe-cua-truong-dai-hoc-sai-gon-duoc-tai-tro-boi-vinif/)] [[基金项目](https://vinif.org/annual/vinif-2019-da13-xay-dung-mo-hinh-loai-cay-duoc-lieu-vn-dua-vao-la-cay-va-bo-co-so-du-lieu-ve-tinh-nang-cua-cac-cay-duoc-lieu/)] [[English](https://vinif.org/en/annual/vinif-2019-da13-constructing-a-database-and-developing-platforms-to-recognize-vietnamese-medicinal-plants-based-on-morphological-image/)]
+- **中西药联用咨询网站上线公告** (2018) — 2018 年的公告说明咨询网站怎样整理中西药联用资料，并提供传统用药禁忌的查询入口。 [[机构说明](https://www.mohw.gov.tw/cp-2704-43040-1.html)]
 - **The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial（NCT03091634）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03091634，登记/启动时间 2017.05.06），研究主题为“The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a M… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03091634)]
 - **Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial（NCT03169504）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03169504，登记/启动时间 2017.05），研究主题为“Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Contro… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03169504)]
 - **Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study（NCT02996604）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02996604，登记/启动时间 2017.01），研究主题为“Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02996604)]
@@ -218,6 +224,8 @@
 - **Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement（NCT02087462）** (2012) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02087462，登记/启动时间 2012.01），研究主题为“Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02087462)]
 - **Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicine Treatment and Application（NCT01486186）** (2011) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT01486186，登记/启动时间 2011.12），研究主题为“Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicin… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT01486186)]
 - **Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life in Patients With Advanced Cancer（NCT00964314）** (2009) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT00964314，登记/启动时间 2009.02），研究主题为“Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT00964314)]
+- **中西药联用警示系统项目 CCMP96-RD-020** (2007) — 项目登记列出医院如何建设中西药联用提示机制，记录林圣兴、谢庆良等参与者。 [[机构说明](https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020)]
+- **中西药交互作用资讯网** (2004) — 校方介绍了从 2004 年起整理中西药联用文献的历程，记录 2008 年和 2011 年的扩充及专业人员参与的讨论。 [[机构说明](https://dhi.cmu.edu.tw/info/)]
 
 <a name="catalog-topic-9"></a>
 

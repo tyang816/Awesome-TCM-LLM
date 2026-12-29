@@ -584,7 +584,7 @@ ds-chatmed-consult:
   summary_en: Chinese online-consultation set of 110,113 pairs. The questions come from consultation sites and the answers were written by GPT-3.5.
 ds-medchatzh:
   title_en: MedChatZH
-  summary_en: The authors describe 764k medical instruction dialogues and a 2M mixed set. The sets may overlap. The project notice limits use to non-commercial research.
+  summary_en: MedChatZH lists about 764,000 medical instruction conversations and two million mixed conversations. They may overlap. Three matching mirror files are counted once. The authors limit use to non-commercial research.
 ds-shennong:
   title_en: ShenNong_TCM_Dataset
   summary_en: The authors report over 110,000 instructions generated from a TCM knowledge graph. Seven listings share the same v0.2 file identifier. One carries a conflicting licence tag.
@@ -7641,7 +7641,7 @@ ds-korean-pattern-pain-alignment:
   summary_en: Knowledge graphs, alignment results and audit files accompany a semantic comparison of pain scale domains and Korean medicine patterns. Matches are hypotheses, not evidence of clinical equivalence.
 ds-kampo-jader-reporting:
   name_en: Kampo co-reporting analysis in JADER
-  summary_en: Two releases share a concept DOI. The restricted deposits describe dictionaries, code and summaries for Japanese adverse event co-reports. Reporting patterns cannot establish causation or incidence.
+  summary_en: This Japanese study covers co-reporting of Kampo products with other medicines. The code, dictionaries and tables are restricted. Each version has its own DOI.
 expert-usc-don-baker-korean-medicine:
   name_en: Don Baker on Korean medicine past and present
   summary_en: A 2014 lecture on the history and contemporary practice of Korean medicine. The catalogue uses the USC Digital Library deposit year of 2018. Playback access is unverified.
@@ -12810,7 +12810,7 @@ ds-tongue-screening-review-supplement:
   summary_en: The publisher registered the first supplement to the tongue screening review on Figshare. Version 1 lists one archive linked to the review DOI.
 ds-kampo-jader-screen:
   name_en: Kampo and conventional medicine co-reporting in JADER
-  summary_en: This JADER research record describes 1,800 ingredient-level and 2,448 formula-level combinations, with code, frozen dictionaries and result tables.
+  summary_en: This later deposit for the same Japanese Kampo project lists 1,800 ingredient-level and 2,448 formula-level combinations. Files are restricted.
 paper-doi-dcf1a64777c1:
   name_en: A preliminary Research on Analysis of Pulse Diagnosis
   summary_en: An early instrument study asks how to turn the sensation of a radial pulse under the fingers into a measurement that different operators can compare.
@@ -17684,3 +17684,215 @@ expert-cmu-3d-meridian-system:
   summary_en: China Medical University Hospital describes a teaching device with 3D anatomical views, animated meridian paths and narration in Chinese and English.
   orgs_en:
   - China Medical University Hospital, Taiwan
+paper-pmid-25733840:
+  name_en: Reducing drug-herb interaction risk with a computerized reminder system
+  summary_en: From 2011 to 2013, the system flagged 891 herbal prescriptions in 256 patients. Investigators also reviewed laboratory results in a subgroup.
+paper-pmid-27570662:
+  name_en: An automated system for retrieving herb-drug interaction related articles from MEDLINE
+  summary_en: A multilayer query builder retrieved PubMed papers by herb and drug name. Preliminary retrieval sensitivity was 92% and precision 93%.
+paper-pmid-23067030:
+  name_en: 'Evaluation of documented drug interactions and contraindications associated with herbs and dietary supplements: a systematic literature review'
+  summary_en: The review identified 1,491 distinct pairs across 85 primary papers, six books and two websites, covering 213 herbs or supplements and 509 drugs.
+paper-pmid-26470816:
+  name_en: 'Interactions between traditional Chinese medicine and western drugs in Taiwan: A population-based study'
+  summary_en: The authors decomposed formulas into individual herbs, looked each one up in an interaction database and mapped the findings back to prescriptions.
+paper-pmid-23285911:
+  name_en: '[Research and implementation of adverse reaction automatic warning algorithm on Chinese medicine injection]'
+  summary_en: Several signal detection algorithms screened reports involving Chinese medicine injections and generated summaries for expert review.
+paper-pmid-32008241:
+  name_en: Development of a Computer-Assisted Adverse Drug Events Alarm and Assessment System for Hospital Inpatients in China
+  summary_en: A hospital platform separated screening, assisted assessment, risk analysis, reporting and dictionary management into five modules.
+paper-pmid-31154477:
+  name_en: 'Herb-drug interactions: a novel algorithm-assisted information system for pharmacokinetic drug interactions with herbal supplements in cancer treatment'
+  summary_en: Of 882 publications retrieved, 154 studies contributed 529 data sets. Expert consensus informed the categorization algorithm.
+paper-pmid-36691200:
+  name_en: 'Develop an ADR prediction system of Chinese herbal injections containing Panax notoginseng saponin: a nested case-control study using machine learning'
+  summary_en: Five institutions contributed 530 patients. The best of 1,080 candidate models had a reported area under the curve of 0.9141.
+paper-pmid-43178529:
+  name_en: 'Data mining and safety analysis of Astragalus injection: a real-world adverse drug reaction study based on a spontaneous reporting system in Sichuan Province, China, 2019-2024'
+  summary_en: Investigators examined age, timing and severity in 441 reports involving Astragalus injection. They classified 89 as serious.
+paper-pmid-38009292:
+  name_en: 'New exploration of signal detection of Regional Risks from the perspective of data mining: a pharmacovigilance analysis based on spontaneous reporting data in Zhenjiang, China'
+  summary_en: A regional analysis of 41,473 events reported in Zhenjiang from 2012 to 2022 selected 12 signals for assessment.
+paper-pmid-32495586:
+  name_en: '[Analysis of adverse reactions risk signal of Xinyuan Capsules based on national ADR monitoring spontaneous reporting system]'
+  summary_en: The authors used a Bayesian confidence propagation neural network to screen reports on Xinyuan Capsules and discussed the role of Polygonum multiflorum in the formulation.
+paper-pmid-22374080:
+  name_en: 'Pharmacovigilance practice and risk control of Traditional Chinese Medicine drugs in China: current status and future perspective'
+  summary_en: This 2012 paper describes the reporting infrastructure and regulatory responses then used to assess safety signals involving Chinese medicinal products.
+paper-pmid-37857794:
+  name_en: 'Signal Detection and Assessment of Herb-Drug Interactions: Saudi Food and Drug Authority Experience'
+  summary_en: Saudi investigators identified 566 initial signals and assessed 41 with published evidence using the Drug Interaction Probability Scale.
+paper-pmid-30051226:
+  name_en: 'Traditional Chinese medicine and drug-induced anaphylaxis: data from the Beijing pharmacovigilance database'
+  summary_en: Among 9,074 reported allergic reactions, 1,651 involved Chinese medicines and 141 of those met the study definition of anaphylaxis.
+paper-pmid-39476880:
+  name_en: 'Ginkgo biloba extract safety: Insights from a real-world pharmacovigilance study of FDA adverse event reporting system (FAERS) events'
+  summary_en: Four algorithms screened 700 FAERS reports involving Ginkgo biloba extract for unusually frequent product and event combinations across organ systems.
+paper-pmid-22738039:
+  name_en: 'Adverse events associated with the use of complementary medicine and health supplements: an analysis of reports in the Singapore Pharmacovigilance database from 1998 to 2009'
+  summary_en: Singapore received 627 reports involving complementary products between 1998 and 2009. The analysis covers product groups, uses and severity, including Chinese proprietary medicines.
+paper-pmid-30536076:
+  name_en: 'A Retrospective Analysis on 1330 Adverse Event Reports of Qingkailing in China: Further Perception of Its Risks and Rational Use'
+  summary_en: A review of 1,330 Qingkailing reports from Hubei in 2012–2014 examined patient characteristics, event timing and concomitant medication.
+paper-pmid-36918049:
+  name_en: 'Pharmacovigilance of herbal medicines: Concerns and future prospects'
+  summary_en: The review traces the development of herbal pharmacovigilance, reporting methods and challenges in identifying potential interactions.
+paper-pmid-20438302:
+  name_en: 'Concurrent use of corticosteroids with licorice-containing TCM preparations in Taiwan: a National Health Insurance Database study'
+  summary_en: Taiwan insurance data from 1997 to 2003 were used to identify overlapping prescriptions of licorice-containing preparations and systemic corticosteroids.
+paper-pmid-35750623:
+  name_en: 'Examining patterns of traditional Chinese medicine use in pediatric oncology: A systematic review, meta-analysis and data-mining study'
+  summary_en: A synthesis of 54 clinical studies used association rules to examine patterns of Chinese medicine use in pediatric oncology and distinguished trials from observational studies.
+paper-pmid-39929668:
+  name_en: '[International risk signal prioritization principles: comparison and implications for scientific regulation of traditional Chinese medicine]'
+  summary_en: The paper compares international approaches to prioritizing safety signals and considers how multiple sources might inform review of Chinese medicines.
+paper-pmid-40604744:
+  name_en: 'Prescription patterns of traditional Chinese medications and potential consequences in patients with new-onset cardiac or vascular-related diseases: a nationwide cohort study'
+  summary_en: Of 191,025 newly diagnosed patients, 39,341 received Chinese medicine prescriptions. Matched groups were also compared by prior use.
+paper-pmid-22875040:
+  name_en: 'Concurrent use of antiplatelets, anticoagulants, or digoxin with Chinese medications: a population-based cohort study'
+  summary_en: Among 70,698 eligible medication users, 13.2% met the study definition of concurrent use. A separate analysis excluded recent prior users.
+paper-pmid-23671711:
+  name_en: A review of potential harmful interactions between anticoagulant/antiplatelet agents and Chinese herbal medicines
+  summary_en: Textbooks, websites and bilingual literature yielded 306 interaction records involving 90 individual Chinese herbs. For 194 records the authors examined mechanisms and severity.
+paper-pmid-42523996:
+  name_en: 'Descriptive analysis of prescription interception patterns: characterizing medication safety risks in an outpatient setting'
+  summary_en: The authors reviewed prescriptions blocked by an electronic hospital system and grouped reasons by duration, dosage and drug category, including Chinese medicines.
+pat-cn107369352a:
+  name_en: Assessing movements during Chinese medicine skills training
+  summary_en: The proposed system combines virtual scenarios, guided practice and movement assessment.
+  orgs_en:
+  - Beijing Tian Wei Chinese Medicine Development Promotion Center
+pat-cn115691751a:
+  name_en: Screening herbal formulas with clinical experience and machine learning
+  summary_en: The application describes scoring candidate formulas with information derived from clinical experience.
+  orgs_en:
+  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences
+pat-jp2026068548a:
+  name_en: Adaptive AI interviews in Japanese Kampo medicine
+  summary_en: A Japanese application describes adapting follow-up questions to responses and displaying a Kampo analysis.
+  orgs_en:
+  - Ha Ppy Co Ltd
+pat-cn113161011a:
+  name_en: Ontology-based alerts for Chinese and Western medicines
+  summary_en: The application organizes medicines and their interactions into an ontology that can be queried for alerts.
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
+pat-cn120305134a:
+  name_en: Automated decoction from dispensing to cleaning
+  summary_en: The equipment moves a pot between dispensing, decoction, pressing, packaging and cleaning stations.
+  orgs_en:
+  - Beijing Donghuayuan Medical Equipment Co Ltd
+pat-cn114999673a:
+  name_en: Detecting new safety signals in Chinese medicine reports
+  summary_en: The method groups reports from manufacturers or hospitals and searches summaries for emerging signals.
+  orgs_en:
+  - Changsha Farmark Data Technology Co Ltd
+pat-cn104794341a:
+  name_en: Looking up potential contraindications across Chinese and Western medicines
+  summary_en: The design combines historical texts, modern literature and experimental information for single-product and combination searches.
+  orgs_en:
+  - Nanjing University
+thesis-lin-hdi-alerts:
+  name_en: Development of a Clinical Decision Support System for Concomitant Use of Traditional Chinese and Western Medicines
+  summary_en: Sheng-Shing Lin studied 27,611 overridden alerts in 5,425 patients from 2011 to 2025 and examined pharmacist review.
+thesis-tsai-concurrent-use:
+  name_en: Pharmacoepidemiology research on concurrent use of high risk Western medications and Chinese Medications
+  summary_en: Hsin-Hui Tsai examined concurrent use of selected Western and Chinese medicines in 2005–2009 insurance data by drug group and time window.
+thesis-kuo-warfarin:
+  name_en: Monitoring and Evaluation of Herb-Drug Interactions in Outpatient Service - A Pilot Study of taking Warfarin with Traditional Chinese Medicine
+  summary_en: Yung Te Kuo designed a pilot study of monitoring and assessing concurrent prescriptions of warfarin and Chinese medicines in outpatient care.
+thesis-lai-hdi-mining:
+  name_en: Construct a Knowledge Management Information System of Chinese Herb and Drug Interaction-Utilizing Data Mining Technique
+  summary_en: Jian-Long Lai explored how data mining could support a searchable knowledge management system for herb and drug interactions.
+person-cmuh-sheng-shing-lin:
+  name_en: Sheng-Shing Lin
+  summary_en: Sheng-Shing Lin works in pediatric neurology at China Medical University Hospital. His research combines training in Chinese and integrated medicine with work on prescribing alerts.
+  orgs_en:
+  - China Medical University Hospital, Taiwan
+person-cmu-ching-liang-hsieh:
+  name_en: Ching-Liang Hsieh
+  summary_en: Ching-Liang Hsieh holds a doctorate from Kyushu University and has held institute roles in integrated medicine and acupuncture. The hospital lists neurological care among his specialties.
+  orgs_en:
+  - China Medical University Hospital, Taiwan
+person-cmu-hsiang-wen-lin:
+  name_en: Hsiang-Wen Lin
+  summary_en: Hsiang-Wen Lin teaches pharmacy at China Medical University. She holds a doctorate in pharmacy administration from the University of Illinois Chicago and studies pharmacoepidemiology, economics and health services.
+  orgs_en:
+  - China Medical University, Taiwan
+person-cmu-hsin-hui-tsai:
+  name_en: Hsin-Hui Tsai
+  summary_en: Hsin-Hui Tsai studied concurrent medication use in insurance data for a pharmacy doctorate and coauthored a review of antithrombotic drugs and herbs.
+  orgs_en:
+  - China Medical University, Taiwan
+person-cmuh-chiu-lin-tsai:
+  name_en: Chiu-Lin Tsai
+  summary_en: China Medical University Hospital lists Chiu-Lin Tsai as a deputy director in Chinese pharmacy with interests in identification and pharmacy automation.
+  orgs_en:
+  - China Medical University Hospital, Taiwan
+person-cmuh-ching-yeh-tu:
+  name_en: Ching-Yeh Tu
+  summary_en: Ching-Yeh Tu works in dispensing and medicine information at the hospital and contributed to a clinical study of computerized interaction reminders.
+  orgs_en:
+  - China Medical University Hospital, Taiwan
+person-asia-jing-doo-wang:
+  name_en: Jing-Doo Wang
+  summary_en: Jing-Doo Wang teaches computer science at Asia University. His publication list and the thesis catalogue document work on managing herb and drug interaction knowledge.
+  orgs_en:
+  - Asia University, Taiwan
+tool-hdi-faers-refinement:
+  name_en: FAERS herb interaction screening and classifiers
+  summary_en: The release includes analysis code, trained enzyme and transporter inhibition classifiers and summaries derived from FAERS.
+tool-faers-jader-arrhythmia:
+  name_en: Comparing herbal arrhythmia reporting in FAERS and JADER
+  summary_en: R code and aggregate results support a comparison of arrhythmia reporting involving herbal medicines in US and Japanese systems.
+ds-vietnam-herb-pair-evidence:
+  name_en: Mapping research on herb combinations, 1991–2025
+  summary_en: The team screened 2,284 records, included 1,679 and coded 387 abstracts. The deposit documents screening decisions, coding rules and analysis code.
+ds-herbally-en-fr:
+  name_en: HerbAlly bilingual botanical and interaction records
+  summary_en: Version 3.16.0 lists 3,103 monographs, 3,071 with checked English and French sources, and 655 pairs spanning 183 medicines or classes.
+tool-dhfi-checker:
+  name_en: DHFI-C drug, herb and food interaction checker
+  summary_en: A Chulalongkorn University team used an ontology and knowledge graph to query relationships across medicines, herbs, foods and health conditions.
+expert-who-herbal-monitoring:
+  name_en: WHO guidance on monitoring herbal medicines
+  summary_en: The 2004 guide explains how monitoring programmes can identify herbal products, collect reports and investigate suspected events.
+  orgs_en:
+  - World Health Organization
+expert-who-herbal-interactions:
+  name_en: WHO technical report on herb and drug interactions
+  summary_en: This report discusses methods of collecting and evaluating evidence on herb and drug interactions.
+  orgs_en:
+  - World Health Organization
+expert-cmu-dhi:
+  name_en: China Medical University herb and drug interaction resource
+  summary_en: The university documents literature review from 2004 onward, updates in 2008 and 2011 and expert involvement.
+  orgs_en:
+  - China Medical University, Taiwan
+expert-cmu-ccmp96-rd-020:
+  name_en: Hospital alert project CCMP96-RD-020
+  summary_en: The project register describes a hospital reminder system and lists participants including Sheng-Shing Lin and Ching-Liang Hsieh.
+  orgs_en:
+  - China Medical University, Taiwan
+expert-mohw-herb-consultation:
+  name_en: Launch of a herb and drug consultation service
+  summary_en: The 2018 announcement describes a consultation service covering herb and drug combinations and traditional contraindications.
+  orgs_en:
+  - Ministry of Health and Welfare, Taiwan
+expert-pmda-jader-guide:
+  name_en: PMDA documentation for JADER reports
+  summary_en: The documentation describes links between reports, products and events. Choose the deduplication key before analyzing Kampo products.
+  orgs_en:
+  - PMDA, Japan
+expert-openfda-drug-events:
+  name_en: openFDA drug event API
+  summary_en: The reference describes report fields and query methods. Preserve product labels, report identifiers and versions in herbal searches.
+  orgs_en:
+  - US Food and Drug Administration
+expert-umc-vigiaccess:
+  name_en: Query options in VigiAccess
+  summary_en: The monitoring centre compares substance searches on the public site with product and event queries through its service.
+  orgs_en:
+  - Uppsala Monitoring Centre

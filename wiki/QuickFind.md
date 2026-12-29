@@ -195,7 +195,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（658）
+## 数据版本与访问（660）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -301,6 +301,7 @@
 | 2026 | 失眠中药试验 · 研究设计与偏倚评估资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25295682>) |
 | 2026 | 中药功效图谱推断关系与专家复核 · v2.0 · 文件可见 | [记录](<https://zenodo.org/records/25444495>) · [出处](<https://doi.org/10.5281/zenodo.25444495>) |
 | 2026 | 药材横切面图像与专家标注的形成层位置 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23913572>) |
+| 2026 | HerbAlly 英法双语植物资料与联用记录 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25345309>) |
 | 2026 | HerbLens-VN 药用植物增量与未知类别评测 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25017102>) |
 | 2026 | HerbPairIAM · 10.5281/zenodo.20821998 · 文件可见 | [记录](<https://zenodo.org/records/19326537>) |
 | 2026 | 印度药用植物图像分类版 DIMPSAR · eb460a4f37 · 核对发布页 | [记录](<https://huggingface.co/datasets/Project-AgML/DIMPSAR_medicinal_plant_classification>) |
@@ -556,6 +557,7 @@
 | 2026 | 英国针灸师培训需求调查 · 10.5258/soton/d3948 · 访问受限 | [记录](<https://eprints.soton.ac.uk/511722/>) · [出处](<https://doi.org/10.1016/j.eujim.2026.102670>) |
 | 2026 | 支持地区用词差异的中医术语翻译资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22712269>) |
 | 2026 | 越南药用生物图像库 Viet Medi Species 2026 · V1 · 文件可见 | [记录](<https://doi.org/10.57760/sciencedb.013q9>) |
+| 2026 | 越南团队的草药配伍研究证据图谱 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25236329>) |
 | 2026 | 越南语中医药继续预训练文本 · 仓库题录 · 6462dc12 · 核对发布页 | [记录](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM>) · [版本](<https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM/tree/6462dc12867195463f92be4307875b7bb86e07ea>) |
 | 2026 | VTM-TDA Benchmark · v1.0.0 · 文件可见 | [记录](<https://zenodo.org/records/23075405>) |
 | 2026 | 两版 WHO 标准中的 49 个脉诊术语中英对照 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.21858469>) |

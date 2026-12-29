@@ -1613,6 +1613,13 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
                      f"[{t('培训基准', 'Training')}]({index['expert-who-acupuncture-training-2020']['links']['馆藏']}) | "
                      f"[{t('三维装置', '3D system')}]({index['pat-twm622486u']['links']['专利']}) · "
                      f"[{t('选版本、查证据', 'Editions and model files')}]({guide}) |")
+    if {"expert-who-herbal-interactions", "paper-pmid-25733840", "tool-hdi-faers-refinement"} <= index.keys():
+        guide = "data/research/2026-12-29-herb-drug-evidence.md" + ("" if zh else "#english")
+        lines.append(f"| {t('核对中西药联用提醒', 'Check interaction alerts')} | "
+                     f"[{t('医院研究', 'Hospital study')}]({index['paper-pmid-25733840']['links']['PubMed']}) · "
+                     f"[WHO]({index['expert-who-herbal-interactions']['links']['出版页']}) | "
+                     f"[{t('分类模型', 'Classifiers')}]({index['tool-hdi-faers-refinement']['links']['DOI']}) · "
+                     f"[{t('读懂提示与报告', 'Alerts and reports')}]({guide}) |")
     if {"ds-herblens-vn","hf-duoclieu-vit","ds-viet-medi-species-2026"} <= index.keys():
         guide = "data/research/2026-12-28-herbal-images.md" + ("" if zh else "#english")
         lines.append(f"| {t('用照片识别药用植物和饮片', 'Identify medicinal plants and herbal slices')} | "
