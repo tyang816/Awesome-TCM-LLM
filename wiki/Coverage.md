@@ -16,7 +16,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 | [数据 · Data](Datasets.md) | 691 | 获取条件 Access 691 · 许可备注 Licence notes 691 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 191 | HF 目录 84 条，84 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 571 | 同族号 571 | 族号待查 0 |
-| [人物 · People](People.md) | 701 | 单列校方导师依据 307 | 按年度核招生目录及团队变动 |
+| [人物 · People](People.md) | 701 | 单列校方导师依据 315 | 按年度核招生目录及团队变动 |
 | [论文与工具 · Studies and tools](Papers.md) | 2719 | 附代码 83 | 补正式版、撤稿与更正 |
 | [综述 · Reviews](Surveys.md) | 349 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程 · Courses](Courses.md) | 196 | 课程来源 | 核开课期与登录限制 |
@@ -25,7 +25,7 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 571 patents. 307 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 571 patents. 315 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -38,7 +38,7 @@ Family IDs are recorded for 571 patents. 307 profiles have separate supervision 
 
 ## 来源与下一批 · Sources and next searches
 
-[评测样本与指标 · Evaluation units](../data/research/2026-12-29-evaluation-units.md) · [16 篇选读 · RIS](../data/citations/evaluation-units.ris) · [BibTeX](../data/citations/evaluation-units.bib) · [18 份数据库登记 · Database sources](../data/research/2026-12-29-database-sources.md)
+[题录与计数 · Checking sources](../data/research/2026-12-29-source-checks.md) · [评测样本与指标 · Evaluation units](../data/research/2026-12-29-evaluation-units.md) · [16 篇选读 · RIS](../data/citations/evaluation-units.ris) · [BibTeX](../data/citations/evaluation-units.bib) · [18 份数据库登记 · Database sources](../data/research/2026-12-29-database-sources.md)
 
 [四诊、电子鼻与药材图像 · Signals and herbal identification](../data/research/2026-12-29-four-examinations.md) · [14 篇选读 · RIS](../data/citations/four-examinations.ris) · [BibTeX](../data/citations/four-examinations.bib)
 

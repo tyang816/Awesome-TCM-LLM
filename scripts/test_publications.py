@@ -3,8 +3,41 @@
 import unittest
 
 import build_readme
-from validate_catalog import valid_isbn, validate_book_identifiers
+from validate_catalog import valid_isbn, validate_book_identifiers, validate_source_status
 from validate_catalog import validate_kyoto_records, validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
+
+
+class SourceStatus(unittest.TestCase):
+    def test_registration_keeps_its_own_doi_parent_and_license(self):
+        doi = "10.17605/osf.io/2hyeq"
+        parent = "https://osf.io/bph3q"
+        entry = dict(type="survey", tags=["survey", "preregistration"], venue="OSF Registries",
+                     status="published", publication_stage="preregistration", doi=doi,
+                     registration_parent=parent, authors=["Cai Rui"], year=2026,
+                     registered_at="2026-04-03", registration_license="EPL-1.0",
+                     links={"OSF": parent, "DOI": "https://doi.org/" + doi,
+                            "DataCite": "https://api.datacite.org/dois/" + doi})
+        errors = []
+        validate_source_status(entry, errors)
+        self.assertFalse(errors)
+        for patch in [{"tags": ["survey"]}, {"registration_license": ""}, {"year": 2025},
+                      {"registration_parent": "https://osf.io/2hyeq"}, {"links": {}},
+                      {"doi": "10.17605/osf.io/bph3q"}]:
+            with self.subTest(patch=patch):
+                errors = []
+                validate_source_status(dict(entry, **patch), errors)
+                self.assertTrue(errors)
+
+    def test_unresolved_doi_and_issue_year(self):
+        entry = dict(type="resource", verification_scope="doi-conflict", pmid="18990336")
+        errors = []
+        validate_source_status(entry, errors)
+        validate_source_status(dict(type="survey", online_first="2025-11-11", year=2026), errors)
+        self.assertFalse(errors)
+        for patch in [{"doi": "10.1234/example"}, {"pmid": ""}, {"year": 2025, "online_first": "2026-01-01"}]:
+            errors = []
+            validate_source_status(dict(entry, **patch), errors)
+            self.assertTrue(errors)
 
 
 class BibliographicIdentifiers(unittest.TestCase):

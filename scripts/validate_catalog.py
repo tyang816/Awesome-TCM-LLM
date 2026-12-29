@@ -332,6 +332,35 @@ def person_alias_matches(item: dict, target: dict | None) -> bool:
     return bool(name) and name == " ".join(str(target.get("name") or "").split()).casefold()
 
 
+def validate_source_status(item: dict, errors: list[str]) -> None:
+    """Keep a study plan distinct from results and an early release from an issue."""
+    label = item.get("id", "?")
+    doi = publication_doi(item)
+    tags = item.get("tags") or []
+    links = item.get("links") or {}
+    if not isinstance(links, dict) or not isinstance(tags, list):
+        return  # Type errors are reported against the schema.
+    protocol = item.get("publication_stage") == "preregistration"
+    if protocol != ("preregistration" in tags):
+        errors.append(f"{label}: registration stage and tag must agree")
+    if protocol:
+        if (item.get("venue") != "OSF Registries" or not re.fullmatch(r"10[.]17605/osf[.]io/[a-z0-9]+", doi)
+                or links.get("DataCite") != f"https://api.datacite.org/dois/{doi}"
+                or f"https://doi.org/{doi}" not in links.values()):
+            errors.append(f"{label}: check the OSF registration DOI and DataCite record")
+        parent = item.get("registration_parent")
+        if not isinstance(parent, str) or parent not in links.values() or (
+                parent.rstrip("/").rsplit("/", 1)[-1] == doi.rsplit("/", 1)[-1]):
+            errors.append(f"{label}: link to the distinct parent project")
+        if (str(item.get("registered_at", ""))[:4] != str(item.get("year"))
+                or not item.get("registration_license") or not item.get("authors")):
+            errors.append(f"{label}: verify registration year, license label and creators")
+    if item.get("verification_scope") == "doi-conflict" and (doi or not item.get("pmid")):
+        errors.append(f"{label}: locate this conflict by PMID and leave the primary DOI unresolved")
+    if item.get("online_first") and str(item["online_first"])[:4] > str(item.get("year")):
+        errors.append(f"{label}: check the online-first and issue dates")
+
+
 def validate_publications(items: list[dict], errors: list[str]) -> None:
     """Keep old IDs resolvable, but require one public listing per paper DOI."""
     # An archived withdrawal remains a guard against adding the paper again under a new ID.
@@ -355,6 +384,7 @@ def validate_publications(items: list[dict], errors: list[str]) -> None:
     for item in public:
         item_id = item.get("id")
         doi = publication_doi(item)
+        validate_source_status(item, errors)
         if doi in blocked:
             errors.append(f"{item_id}: retracted DOI {doi} already archived as {blocked[doi]}")
         if "same_person_as" in item:

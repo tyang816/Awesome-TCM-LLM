@@ -61,6 +61,57 @@ SECTION_EN = {
 }
 
 LINK_LABEL_EN = {
+    "DOI解析": "DOI resolver",
+    "个人简历": "CV",
+    "主讲人简介": "Speaker bio",
+    "产品页": "Product",
+    "会议记录": "Conference",
+    "初次发布": "Online first",
+    "医院报道": "Hospital report",
+    "医院资料": "Hospital",
+    "原刊": "Journal page",
+    "原刊旧址": "Legacy journal link",
+    "发布报道": "Launch coverage",
+    "发布记录": "Release",
+    "发明人": "Inventors",
+    "国家科技期刊平台": "National journal portal",
+    "天池条目": "Tianchi entry",
+    "学位点报告": "Program report",
+    "学术活动": "Academic event",
+    "学者档案": "Researcher profile",
+    "学院名录": "School directory",
+    "官方PDF": "Official PDF",
+    "官方全文": "Publisher full text",
+    "实验室": "Laboratory",
+    "导师页": "Supervisor profile",
+    "引文定位": "Citing paper",
+    "当期目录": "Issue contents",
+    "教师资料": "Faculty profile",
+    "教师页": "Faculty profile",
+    "数据库": "Database",
+    "旧入口": "Legacy link",
+    "旧链接": "Legacy link",
+    "期刊题录": "Journal record",
+    "机构库": "Repository",
+    "机构报道": "Institution",
+    "机构简介": "Institutional profile",
+    "正式卷期": "Issue of record",
+    "研究一": "Study 1",
+    "研究二": "Study 2",
+    "研究生院": "Graduate school",
+    "程序": "Code",
+    "结构化摘要": "Structured abstracts",
+    "英文页": "English page",
+    "论文首页": "First page",
+    "课程记录": "Course",
+    "课题表": "Project list",
+    "院系名录": "Department",
+    "院系报道": "Department news",
+    "项目报道": "Project report",
+    "项目记录": "Project record",
+    "预注册": "Registration",
+    "高校报道": "University report",
+    "高校简介": "University profile",
     "同族记录": "Patent family",
     "国家中医药管理局": "NATCM",
     "期刊": "Journal",
@@ -1239,6 +1290,7 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         "",
         "## 来源与下一批 · Sources and next searches",
         "",
+        "[题录与计数 · Checking sources](../data/research/2026-12-29-source-checks.md) · "
         "[评测样本与指标 · Evaluation units](../data/research/2026-12-29-evaluation-units.md) · "
         "[16 篇选读 · RIS](../data/citations/evaluation-units.ris) · [BibTeX](../data/citations/evaluation-units.bib) · "
         "[18 份数据库登记 · Database sources](../data/research/2026-12-29-database-sources.md)",
@@ -1845,6 +1897,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
             f"| {t('核对评测样本与指标', 'Check samples and metrics')} "
             f"| [{t('5,120 道题来自多少张图？', 'How many images underlie 5,120 questions?')}]({guide}) "
             f"| [{t('看懂评测数字', 'Reading the numbers')}]({root}/topics/evaluation-units/) · "
+            f"[{t('题录与计数', 'Checking sources')}](data/research/2026-12-29-source-checks.md) · "
             "[RIS](data/citations/evaluation-units.ris) · [BibTeX](data/citations/evaluation-units.bib) |"
         )
     return grouped_reading_paths(lines, lang, portal) + [""]

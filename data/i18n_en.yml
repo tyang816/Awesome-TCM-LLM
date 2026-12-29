@@ -138,9 +138,10 @@ tcm-kllama:
 tcm-ladder:
   summary_en: Multimodal TCM benchmark with 52,169 question-answer pairs and image, audio, and video data (NeurIPS 2025).
 tcm-r1:
-  summary_en: TCM LLM with GRPO-enhanced reasoning.
+  summary_en: TCM-R1 studies group relative policy optimization for Chinese medicine tasks. APWeb-WAIM took place in 2025. The proceedings chapter appeared in 2026 on pages 322–337.
   orgs_en:
   - Southwest University
+  name_en: TCM-R1
 tcmchat:
   summary_en: TCMChat studies herbal knowledge questions and recommendation tasks across pretraining and instruction tuning. ZJUFanLab lists the data separately from model checkpoints.
 vitcm-llm:
@@ -627,10 +628,12 @@ ds-tcm-pd:
   summary_en: The prescription topic model uses symptom and herb identifiers. The source distinguishes 98,334 original formulas from 33,765 processed entries and specifies research-only use.
 ds-acuiq:
   title_en: AcuiQ
-  summary_en: Search acupuncture reports by symptom and trace each citation. AcuiQ prose is CC BY 4.0. Its terms restrict republication of all or most of the protocol collection.
+  summary_en: AcuiQ indexes the points used in published acupuncture studies. A symptom search leads back to the reports. The project distinguishes its original text from the compiled database in its terms.
+  name_en: AcuiQ acupuncture literature index
 ds-tcm-qg:
   title_en: TCM-QG
-  summary_en: A question generation collection. The earlier listing reported 3,500 documents with one to four QA pairs each. These counts remain unconfirmed. The Tianchi landing page was identified. File access and terms remain unconfirmed.
+  summary_en: Alibaba Cloud Tianchi lists a question-generation dataset for Chinese medical literature. The earlier directory link failed. File counts, version and reuse terms still need confirmation.
+  name_en: TCM-QG question generation catalogue
 hf-xinghe:
   title_en: Xinghe
   summary_en: Xinghe 1.2 merges fine-tuned parameters into Qwen3.5-9B. The publisher also lists five GGUF files for different inference environments.
@@ -896,9 +899,10 @@ hengqin-ra:
   name_en: Hengqin-RA-v1 · Withdrawal notice
   title_en: Hengqin-RA-v1 · Withdrawal notice
 tcm-std-rag-qa:
-  summary_en: Retrieval-augmented QA system for TCM standards knowledge, built and evaluated in practice.
+  summary_en: Hai Jiali and colleagues study how to retrieve clauses from Chinese medicine standards and use them to support generated answers. Their system links questions to source material.
   orgs_en:
-  - China Academy of Chinese Medical Sciences et al.
+  - China Academy of Chinese Medical Sciences and partners
+  name_en: Retrieval-based question answering over Chinese medicine standards
 dual-channel-ka-sdt:
   summary_en: Dual-channel knowledge-attention NLP model for TCM syndrome differentiation, addressing rare characters and terminology extraction.
 gpt-tcm-tw-exam:
@@ -952,17 +956,23 @@ bsg-qa:
 acubert:
   summary_en: The study drew 54,593 distinct entities from 82 acupuncture books for meridian classification and compared ACUBERT with support vector machines and random forests.
 fcst-tcm-aug:
-  summary_en: Knowledge augmentation for TCM LLMs — a graph built from ~100k classical formulas preserving prescription structure.
+  summary_en: Ji Xiangyu and colleagues built a graph from roughly 100,000 classical formulas to study how a language model can retain the structure of each formula when using external knowledge.
   orgs_en:
   - Tianjin University
+  - Tianjin University of Traditional Chinese Medicine
+  - First Teaching Hospital of Tianjin University of Traditional Chinese Medicine
+  - Tianda Zhitu (Tianjin) Technology
+  name_en: Representing formula structure in Chinese medicine language models
 njucm-tcm-eval:
-  summary_en: Standardized TCM evaluation benchmark of 29,506 questions across 13 subjects; tests 3 general and 5 Chinese medical LLMs.
+  summary_en: Cao Lu and colleagues assembled 29,506 questions across 13 subjects from examinations and textbooks and compared three general models with five Chinese medical models.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
+  name_en: A standardized examination benchmark for Chinese medicine language models
 njucm-rag-qa:
-  summary_en: TCM QA LLM combining RAG with P-Tuning v2 fine-tuning on ChatGLM2-6B.
+  summary_en: Zhang Yuming and colleagues combined external retrieval with ChatGLM2-6B and P-Tuning v2 for Chinese medicine question answering.
   orgs_en:
   - Nanjing University of Chinese Medicine
+  name_en: A retrieval-augmented Chinese medicine question-answering model
 gpt4-tcm-postgrad:
   summary_en: This preprint compares GPT-4 and Chinese models on postgraduate TCM exam questions. It reports subject scores and evaluates reasoning and the use of internal and external information.
 rag-tcm-confidence:
@@ -1034,11 +1044,11 @@ surv-wangl2025:
 surv-yip2025:
   summary_en: Review of LLMs in integrative medicine — progress, challenges, and opportunities.
 surv-li2024:
-  name_en: 'Li et al. 2024: Research progress and application prospects of large language models in TCM'
-  summary_en: Chinese-language review of TCM LLM pipelines, frontier techniques (prompting/RAG/RLHF), and application prospects.
+  name_en: Language models in Chinese medicine research and practice
+  summary_en: Li Xintong and colleagues review language models in Chinese medicine, including prompting, external retrieval and training with human feedback.
 surv-su2024:
-  name_en: Su et al. 2024 — Review of AI in TCM diagnosis and treatment (Chinese)
-  summary_en: Chinese-language review of three AI stages in TCM care — expert systems, ML, and deep learning — with challenges.
+  name_en: From rule-based systems to deep learning in Chinese medicine
+  summary_en: Su Youli and colleagues trace expert systems, machine learning and deep learning in Chinese medicine, focusing on how knowledge is represented and on the data each method requires.
 surv-song2024:
   summary_en: Strategic-study review of key issues in AI-assisted TCM syndrome differentiation — multimodal fusion, symptom association, pattern quantification and reasoning, and TCM LLMs.
 surv-qu2024:
@@ -1062,7 +1072,8 @@ ebitv-tcm:
 tcmiies:
   summary_en: 'TCMIIES: a browser-based, zero-installation LLM system for structured information extraction from academic literature, aimed at TCM and other specialty researchers.'
 survey-agentic-tcm-osf:
-  summary_en: A review plan registered on OSF in July 2026. It will look at agentic and knowledge-grounded language models in TCM through evidence maps, text mining, and whether they are ready for clinical use. The review is still underway.
+  summary_en: This OSF protocol proposes an evidence map and text mining of Chinese medicine agents and knowledge-grounded language models, with attention to validation before use. The registration documents the intended scope. Check a completed report for study counts, readiness assessments and changes to the protocol.
+  name_en: Protocol for an evidence map of knowledge-grounded agents in Chinese medicine
 ds-tcm-robustsdt:
   summary_en: TCM-RobustSDT reports four single-visit conditions of 700 each, covering original, reduced, colloquial and conflicting information. A separate longitudinal set has 150 records and 501 visits.
   name_en: TCM-RobustSDT
@@ -1098,9 +1109,11 @@ ai-tcm-translation-limits:
 rag-lora-tcm-exam:
   summary_en: RAG+LoRA generative architecture with an 11,476-item Taiwan TCM licensing-exam dataset (2005-2025), raising accuracy from 61.0% to 89.0%+ (Future Internet, MDPI).
 surv-pan2026-agent:
-  summary_en: Chinese-language systematic review organized around the LLM-to-agent transition for TCM clinical assisted diagnosis and treatment (J. Lanzhou Univ. Med. Sci. 2026;52(4):49-57).
+  summary_en: Pan Geyan and colleagues review the move from question answering to clinical support agents in Chinese medicine, including multistep tasks, external resources and human review.
+  name_en: From language models to clinical support agents in Chinese medicine
 surv-wang2026-shanghai:
-  summary_en: Chinese review structured on the six-step TCM diagnosis-treatment chain (four diagnoses, pattern differentiation, prescription, outcome prediction), contrasting supervised/unsupervised/RL/deep-learning paradigms (Shanghai J. TCM 2026;60(1)).
+  summary_en: Wang Yanhong and colleagues organize AI research by task, from examination data and pattern identification to prescription modelling and outcome prediction.
+  name_en: AI across the Chinese medicine diagnostic workflow
 surv-an2026-mllm:
   summary_en: The only review text dedicated to multimodal-LLM-driven tongue, pulse, and facial diagnosis in TCM (Springer CCIS book chapter; weaker peer review than journals).
 surv-he2026-herbal-mech:
@@ -1119,15 +1132,19 @@ surv-chen2026-standardization:
 surv-duan2025-spleen-kg:
   summary_en: Single-disease-area (spleen-stomach) review of KG plus intelligent diagnosis/treatment with a symptom-syndrome-disease-formula framework (Curr. Med. Sci. 2025;45(6)).
 surv-wang2026-zhfyx:
-  summary_en: A short essay on what AI can do for digital TCM diagnosis, and on data quality, explanations, and joining the models to TCM theory. Published in Chinese Archives of Traditional Chinese Medicine.
+  summary_en: The article reviews data quality, interpretability and the role of Chinese medicine concepts in digital diagnosis. It links the collection of observations to their validation.
+  name_en: Digital diagnostic data in Chinese medicine
 surv-jiao2025-sizhen:
-  summary_en: Reviews where AI stands across the four TCM examinations. Inspection photographs the face, tongue, sublingual vessels, lips, and eyes and quantifies them with segmentation and color models; auscultation and olfaction capture abnormal sounds and odors and analyze them with neural networks and electronic noses. Published in Chinese Archives of Traditional Chinese Medicine, 2025, 43(11).
+  summary_en: Jiao Yi and colleagues review the collection and analysis of images, sounds, odors, interviews and pulse signals across the four examinations, including challenges in standardization.
+  name_en: AI for the four examinations of Chinese medicine
 surv-lei2025-healthcare-qa:
   summary_en: 'Adjacent review (not TCM-specific): 2018-2025 healthcare QA survey with CiteSpace bibliometrics, explicitly covering TCM formula-development scenarios (Healthcare 2025).'
 surv-xiao2025-med-llm-zh:
-  summary_en: Adjacent Chinese general survey of medical LLMs (training pipeline, strategies, scenarios, challenges), a superset-context reference for TCM LLM surveys.
+  summary_en: Xiao Jianli and colleagues review training, adaptation and uses of medical language models. The article offers a broader healthcare comparison for Chinese medicine research.
+  name_en: A review of large language models in healthcare
 surv-wang2025-med-llm-sys:
-  summary_en: Adjacent systematic review of 129 medical-domain LLMs (to 2024-06) and four clinical application categories; methodologically comparable search protocol.
+  summary_en: This review covers 129 medical language models through June 2024 and examines development and clinical uses. Its search approach is relevant to reviews of Chinese medicine models.
+  name_en: A systematic review of medical language model development and use
 surv-yao2026-ai-hospitals:
   summary_en: Adjacent ACL 2026 survey of workflow-level multi-agent clinical systems with a four-layer evaluation stack; no TCM coverage but methodologically isomorphic process-evaluation claims.
 zhongjing-cmtmedqa:
@@ -1160,19 +1177,23 @@ hist-2025-mathematical-modeling-of-chi:
 hist-1973-an-artificial-intelligence-p:
   summary_en: 'Historical anchor: An artificial intelligence program to advise physicians regarding antimicrobial therapy.'
 hist-1979-:
-  name_en: Guan Youbo liver-disease diagnosis and treatment program
+  name_en: A hospital history of Guan Youbo’s liver disease expert system
   venue_en: Hospital historical archive
-  summary_en: 'Historical anchor: an early computer-based expert system encoding renowned TCM physician Guan Youbo''s approach to liver disease.'
+  summary_en: Beijing Hospital of Traditional Chinese Medicine recounts how Guan Youbo’s liver disease program was developed and how clinical expertise was represented in an early computer system.
 hist-1985-fuzzy-match-and-floating-thr:
   summary_en: 'Historical anchor: Fuzzy match and floating threshold strategy for expert systems in traditional Chinese medicine.'
 hist-2008-establishment-of-a-fuzzy-mat:
-  summary_en: 'Historical anchor: Establishment of a fuzzy mathematical model for syndrome differentiation of gastric cancer.'
+  summary_en: Liu and colleagues used 769 cases to study fuzzy mathematical modelling for pattern identification in gastric cancer. Bibliographic services disagree on the DOI. Match the paper by title, authors, 2008 volume and pages, and PMID. PMID 18990336, volume 6, issue 11, pages 1117–1121 (2008). OpenAlex W4243228711 matches the title and pagination. The DOI shown by PubMed also appears on a different 2009 article. Keep these papers separate pending publisher confirmation.
+  name_en: A fuzzy mathematical model for identifying patterns in gastric cancer
 hist-2008-traditional-chinese-medical-:
   summary_en: 'Historical anchor: Traditional Chinese medical diagnosis based on fuzzy and certainty reasoning.'
 hist-2009-syndrome-differentiation-in-:
   summary_en: 'Historical anchor: Syndrome Differentiation in Intelligent TCM Diagnosis System.'
 hist-2023-historical-analysis-of-medic:
-  summary_en: 'Historical anchor: Historical Analysis of Medical Artificial Intelligence Development in China: Research Cent.'
+  summary_en: Ling Qin traces early medical AI in China through expert systems for Chinese medicine. The article’s references provide a path back to the institutions, programs and researchers involved.
+  name_en: Historical analysis of medical AI in China through Chinese medicine expert systems
+  orgs_en:
+  - Okayama University
 hist-2004-ontology-development-for-uni:
   summary_en: 'Historical anchor: Ontology development for unified traditional Chinese medical language system.'
 hist-2006-knowledge-discovery-in-tradi:
@@ -1231,9 +1252,11 @@ hist-2023-tcmbank:
 surv-mahaswetha2026-prmcm:
   summary_en: An English review that runs from multimodal data and pharmacology to clinical decisions. Pharmacological Research - Modern Chinese Medicine, 2026.
 surv-cai-osf:
-  summary_en: A scoping-review plan registered on OSF on 3 April 2026. It will map how large language models do TCM syndrome differentiation, syndrome elements, and syndrome reasoning, and will be written to PRISMA-ScR. The review is still underway.
+  summary_en: This OSF registration dated 3 April 2026 outlines a scoping review of language models for pattern identification, classification and reasoning in Chinese medicine. This record establishes a plan. Cite study counts, model results or conclusions only from a completed review with a stated search cutoff.
+  name_en: Protocol for a scoping review of language models in Chinese medicine pattern identification
 surv-cong-osf:
-  summary_en: A scoping-review plan registered on OSF on 15 April 2026. It will map how knowledge graphs, large language models, and the two together are used to draw knowledge out of TCM classics, following PRISMA-ScR. The review is still underway.
+  summary_en: This scoping review protocol, registered on 15 April 2026, proposes to map knowledge graphs, language models and hybrid approaches to classical Chinese medical texts. Compare later papers with the registered criteria, editions and search scope. The planned task list does not establish review findings.
+  name_en: Protocol for mapping knowledge extraction from classical Chinese medical texts
 pat-cn122529089:
   name_en: TCM dialogue generation with a large language model and long-term memory
   orgs_en:
@@ -1418,41 +1441,96 @@ ds-tm-mc:
   title_en: TM-MC
   summary_en: TM-MC 2.0 covers constituents of materials in Korean, Chinese and Japanese pharmacopoeias. The 15 June 2026 page lists separate tables. The latest connection timed out.
 model-guangyi-qizhi:
-  summary_en: Guangyi Qizhi is Guang'anmen Hospital's TCM service model for triage, pre-consultation, charting, and syndrome-formula advice; version 2.0 adds an agent doctor and the system has completed algorithm filing.
+  summary_en: Guang’anmen Hospital describes Guangyi Qizhi as a tool for intake, triage and drafting records. A separate 2.0 release describes agents participating in the consultation workflow.
+  name_en: Guangyi Qizhi
+  orgs_en:
+  - Guang’anmen Hospital, China Academy of Chinese Medical Sciences
 model-shuzhi-qihuang:
   summary_en: Shuzhi Qihuang is a TCM model from East China Normal University and partner institutes; version 1.0 offers QA and knowledge-graph interaction, and version 2.0 extends it to multimodal Chinese and Western medicine data.
 model-shuzhi-bencao:
-  summary_en: Shuzhi Bencao is Tasly and Huawei Cloud's dual language-and-molecule TCM model, built on Pangu, for classic-text QA, molecular computation, and herbal R&D screening.
+  summary_en: Tasly and Huawei Cloud presented Shuzhi Bencao as a project combining language tasks with molecular computation for Chinese medicine literature and drug research.
+  name_en: Shuzhi Bencao
+  orgs_en:
+  - Tasly
+  - Huawei Cloud
 model-tianhe-lingshu:
-  summary_en: Tianhe Lingshu is a TCM model from the National Supercomputing Center in Tianjin and Tianjin University of Traditional Chinese Medicine; version 1.0 targets acupuncture with a 3D acupoint avatar, and version 2.0 covers more than 20 clinical specialties.
+  summary_en: The National Supercomputer Center in Tianjin and Tianjin University of Traditional Chinese Medicine describe an acupuncture-focused first release of Tianhe Lingshu and a later version spanning multiple specialties.
+  name_en: Tianhe Lingshu
+  orgs_en:
+  - National Supercomputer Center in Tianjin
+  - Tianjin University of Traditional Chinese Medicine
+  - Haihe Laboratory of Modern Chinese Medicine
 model-rendu-suwen:
-  summary_en: Rendu Suwen is Transn's TCM model on its Rendu base and moH architecture, offering proactive consultation, syndrome analysis, and formula suggestions, and it passed CAICT's TCM large-model evaluation at level 4+.
+  summary_en: Transn’s announcement uses Rendu Suwen, while its product page uses Transn Suwen. Both describe an interactive medical history workflow and services for different users.
+  name_en: Rendu Suwen
+  orgs_en:
+  - Transn
 model-dayi-jingui:
-  summary_en: Dayi Jingui is a TCM model jointly built by Wenge and the China Academy of Chinese Medical Sciences for syndrome reasoning, treatment planning, and four-diagnostic health management.
+  summary_en: Wenge and the China Academy of Chinese Medical Sciences describe Dayi Jingui as both a Chinese medicine model and the basis of a health management platform. Their announcements distinguish the model from its user interface.
+  name_en: Dayi Jingui
+  orgs_en:
+  - Zhongke Wenge
+  - China Academy of Chinese Medical Sciences
 model-zhongsi:
-  summary_en: Zhongsi is a vertical TCM model released by Merchants Union Consumer Finance with Sun Yat-sen University and Shenzhen Hospital of Guangzhou University of Chinese Medicine for QA, consultation notes, and formula suggestions in community clinics.
+  summary_en: Zhongsi is a collaboration between Zhaolian, academic partners and a hospital. Its public account describes question answering and consultation notes in Shenzhen community care.
+  name_en: Zhongsi
+  orgs_en:
+  - Merchants Union Consumer Finance (Zhaolian)
+  - Sun Yat-sen University
+  - Shenzhen Hospital of Guangzhou University of Chinese Medicine
 model-xinhuo-zhongguoyao:
-  summary_en: Xinhuo Zhongguoyao is an education TCM model led by Beijing University of Chinese Medicine for study, teaching, research, administration, and international communication, and it received generative-AI service filing in 2026.
+  summary_en: Beijing University of Chinese Medicine describes Xinhuo Zhongguoyao as an education and research service. University notices distinguish classroom uses from the service filing.
+  name_en: Xinhuo Zhongguoyao
+  orgs_en:
+  - Beijing University of Chinese Medicine
+  - iFLYTEK
+  - China Press of Traditional Chinese Medicine
 model-qiyuan:
   summary_en: Qiyuan is the Seventh People's Hospital of Shanghai's TCM model, trained with pretraining, domain fine-tuning, and expert reinforcement learning, for generative records and famous-doctor agent twins.
 model-huazu-bencao:
-  summary_en: Huazu Bencao is an ethnic-medicine model led by Guizhou Medical University, using Shuzhi Qihuang and Qwen to connect multi-ethnic classics and a knowledge graph across ingredient screening, formulation, quality control, and teaching.
+  summary_en: Huazu Bencao is an ethnic medicine model led by a Guizhou Medical University team. It draws on historical texts and knowledge graphs for constituent searches, quality research and teaching.
+  name_en: Huazu Bencao
+  orgs_en:
+  - Guizhou Medical University
+  - State Key Laboratory for the Discovery and Utilization of Functional Constituents in Chinese Medicine
 model-bianshi-yunzhongyi:
   summary_en: Bianshi Yun Zhongyi is Wisdom Eye's TCM application on its filed multimodal Bianshi model, using a symptom-to-formula knowledge graph for four-diagnostic capture and decision support.
 model-zhongxing-changbai:
-  summary_en: Zhongxing Changbai Qihuang is a multimodal reasoning TCM model from Changchun University of Chinese Medicine and partner universities, with a family health assistant and a Jipai doctor assistant.
+  summary_en: Jilin Business and Technology College, Changchun University of Chinese Medicine and partners report two interfaces for Zhongxing Changbai Qihuang, one for households and one for clinicians.
+  name_en: Zhongxing Changbai Qihuang
+  orgs_en:
+  - Changchun University of Chinese Medicine
+  - Jilin Business and Technology College
+  - Changchun Institute of Technology
 model-yiyin:
-  summary_en: The Yiyin classic TCM model from Zhongyi Online is trained on medical canons and classical prescriptions, shows its syndrome-reasoning steps, and supports primary-care clinics in Song County.
+  summary_en: The Yiyin model from Zhongyi Online draws on Chinese medical classics and traditional formulas. A report on the project describes use at primary care facilities in Song County.
+  name_en: Yiyin model for Chinese medical classics
+  orgs_en:
+  - Zhongyi Online
+  - Zhongyuan Pharmaceutical Valley
 model-gushengtang-brain:
-  summary_en: Gushengtang TCM Brain connects national-physician AI avatars to the hospital information system for history taking, record drafting, syndrome support, and prescription support with traceable rationale.
+  summary_en: Gushengtang describes a clinic system that collects patient histories, drafts notes and retrieves material based on clinicians’ experience.
+  name_en: Gushengtang TCM Brain
+  orgs_en:
+  - Gushengtang
 model-qihuang-wendao:
-  summary_en: Qihuang Wendao is Nanjing Dajing TCM's vertical model, using a large TCM knowledge graph and clinical data for syndrome diagnosis, prescriptions, and regimen advice in medical institutions.
+  summary_en: Dajing’s Qihuang Wendao combines a Chinese medicine knowledge graph with question answering and pattern identification support. The launch report describes training and intended uses.
+  name_en: Qihuang Wendao
+  orgs_en:
+  - Nanjing Dajing Chinese Medicine Information Technology
 model-zhifu-qihuang-tiangong:
-  summary_en: Zhifu Qihuang Tiangong is a TCM model from Zhifu Qihuang and Harbin Institute of Technology, trained on cases and famous-doctor formulas for several syndrome systems, and it backs four-diagnostic constitution reports under algorithm filing.
+  summary_en: Zhifu Qihuang’s Tiangong page describes case records, examination devices and constitution classification. Its company profile gives the development context.
+  name_en: Tiangong by Zhifu Qihuang
+  orgs_en:
+  - Zhifu Qihuang
+  - Harbin Institute of Technology
 model-zhangzhongjing-tcm:
   summary_en: The Zhang Zhongjing TCM model, released by Henan University of Chinese Medicine and the University of Science and Technology Beijing, covers syndrome differentiation, syndrome-element recommendation, classical formulas, and formula analysis for clinical decision support.
 model-hengqin-r1:
-  summary_en: Hengqin-R1 is the Guangdong Provincial Laboratory of TCM's vertical reasoning model, combining fine-tuning, reinforcement learning, and a knowledge graph for syndrome reasoning, combined Chinese-Western medication agents, and objective four diagnostics.
+  summary_en: Guangzhou University of Chinese Medicine reports that the Guangdong laboratory built three agents on Hengqin-R1 for Chinese medicine, Western medicine and combined medication review.
+  name_en: Hengqin-R1
+  orgs_en:
+  - Guangdong Laboratory of Chinese Medicine (Hengqin Laboratory)
 ds-yiankb:
   name_en: Cloud platform for historical and modern Chinese medical cases
   summary_en: Search historical and modern case records to compare language and structure. Case totals, analysis records and users are different measures. Library instructions describe user access. Verify institutional sign-in and permissions for searching and exporting records separately.
@@ -1467,7 +1545,9 @@ ds-zhonghuayidian:
   summary_en: The publisher describes a collection of 1,156 works and about 450 million Chinese characters. Check the edition purchased. The acupuncture study used the fifth edition. Current sales figures may refer to another release.
 ds-ntcm-ancient-lib:
   name_en: National Digital Library of Chinese Medical Classics
-  summary_en: A portal to historical medical texts, Republican-era holdings and edition catalogues maintained by the Chinese medical information institute. The portal leads to separate collections. Check each holding for access to images and full text.
+  summary_en: The Institute of Information on Traditional Chinese Medicine at the China Academy of Chinese Medical Sciences organizes classical books, Republican-era works and edition catalogues in separate collections.
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 ds-icd11-tm:
   name_en: ICD-11 traditional medicine chapter
   summary_en: WHO describes optional dual coding for morbidity. Module I covers traditional medicine conditions used in China, Japan, Korea and elsewhere. The chapter excludes mortality reporting and does not assess efficacy.
@@ -1513,22 +1593,37 @@ ds-tradmpd:
 ds-kampodb:
   summary_en: KampoDB lists 298 formulas, 180 crude drugs and 3,002 compounds. Separate published observations from predictions. CC BY-SA 4.0 covers original data only.
 ds-mpdb-nibn:
-  name_en: Medicinal Plant Database (MPDB)
-  summary_en: A Japanese reference for medicinal plants, crude drugs and constituents. It distinguishes general reference entries from measurements for selected materials.
+  name_en: Medicinal Plant Database (MPDB), Japan
+  summary_en: Japan’s Research Center for Medicinal Plant Resources links plants, crude drugs and Kampo formulas in MPDB. Its project description identifies an initial focus on about 75 commonly used crude drugs. A plant species, a crude drug and a measurement are different units. Preserve the tested material, measured property and source. The current database total is unconfirmed.
+  orgs_en:
+  - National Institutes of Biomedical Innovation, Health and Nutrition
+  - Research Center for Medicinal Plant Resources
 ds-ekat:
-  summary_en: The Japanese society provides structured summaries of Kampo trials and meta-analyses. Check study design, outcomes, safety reporting and reviewer comments. Formulation and date criteria limit coverage.
+  summary_en: The Japan Society for Oriental Medicine updated EKAT 2025 in February 2026. Its 594 entries comprise 577 randomized trials and 17 meta-analyses. Trace trials by identifier and citation before counting. A meta-analysis can include trials that have their own entries in this catalogue.
+  name_en: Evidence Reports of Kampo Treatment (EKAT)
+  orgs_en:
+  - Japan Society for Oriental Medicine
 ds-ethmedmmm:
   summary_en: Toyama lists 461 kinds and 8,942 specimens in the Japanese and Chinese collection. Museum permission is required for image reuse and changes of purpose.
 ds-ktkp-tm:
   summary_en: The Korean Traditional Knowledge Portal indexes medicinal materials, formulas and conditions. The search service launched in 2007. The Korean intellectual property office documented a public search service. Certificate validation failed for the portal on this check.
 ds-nikom-kmmb:
-  name_en: Korean Medicine Material Bank catalogue (KMMB)
-  summary_en: NIKOM lists 691 records searchable by name and index, with synonyms, scientific names and source plants. Check its terms before copying or sharing records.
+  name_en: Korean Medicine Materials Bank herb catalogue (KMMB)
+  summary_en: The Korean Medicine Materials Bank lists 691 herb records at the time of review, with fields for names, scientific names and biological origins. Several materials can come from one species. Match the scientific name and plant part before counting species. Check specimen access and redistribution separately.
+  orgs_en:
+  - National Institute for Korean Medicine Development
 ds-kmcric:
-  summary_en: KMCRIC separates evidence reviews, interaction records and acupoints. Its evidence section lists reviews, trials and experimental studies from 2010. Bulk rights are unverified.
+  summary_en: Kyung Hee University’s KMCRIC provides separate searches for evidence in Korean medicine, drug interactions and standard acupuncture points. The evidence collection describes coverage from 2010.
+  name_en: Korean Medicine Convergence Research Information Center (KMCRIC)
+  orgs_en:
+  - Kyung Hee University
+  - Chungbuk National University
 ds-nwipb-tibetan-mm:
   name_en: Tibetan medicinal materials database
-  summary_en: This Tibetan medicine catalogue links species, Latin names, material names and plant parts. Bulk export and reuse rights remain unverified.
+  summary_en: The Northwest Institute of Plateau Biology, Chinese Academy of Sciences, lists Tibetan medicinal materials with botanical names, Latin names and plant parts.
+  orgs_en:
+  - Northwest Institute of Plateau Biology, Chinese Academy of Sciences
+  - Key Laboratory of Tibetan Medicine Research
 ds-sowa-rigpa-mm:
   summary_en: The Sowa Rigpa tables align Tibetan names, Wylie transliteration and Latin names for nearly 700 materials. Check source notes for ambiguous mappings. The paper points to Table 1 and raw tabulations in its supplementary materials. Retain the Tibetan, Wylie and Latin name mappings.
 ds-dai-medicinal-plants:
@@ -1538,27 +1633,66 @@ ds-nmg-ethnic-drug-list:
   name_en: Inner Mongolia catalogue of ethnic medicines
   summary_en: A 2023 regional insurance list that includes Mongolian formulas. Preserve the release year when comparing coverage over time. Consult the regional insurance authority’s PDF, including its notes. Cite the year and region and check for revisions.
 wst-kg-imhre:
-  summary_en: KG-IMHRE guides an LLM with subgraph mining and dynamic retrieval queries over the Zhao Bingnan dermatology school graph. On that benchmark it scores 85.2 on multiple choice, 45.78 on open questions, and 73.38 overall.
+  summary_en: Chen Jingyao and colleagues use a graph of Zhao Bingnan’s dermatology tradition to retrieve evidence along linked paths before answering multistep questions.
+  name_en: KG-IMHRE for interpretable question answering on Zhao Bingnan’s medical tradition
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 wst-tcm-classic-translator:
-  summary_en: TCM Classic-Translator is a LoRA model for classical-to-modern TCM translation, trained on Huangdi Neijing and Shanghan Lun parallels with commentary augmentation. BLEU-4, ROUGE-1, ROUGE-2, and ROUGE-L are 39.3534, 55.0474, 35.8099, and 54.6551.
+  summary_en: He Jiayi and colleagues study translation from classical to contemporary Chinese using supervised fine-tuning and annotations. The 2026 article appears in volume 28, issue 6, pages 2043–2051.
+  name_en: TCM Classic-Translator
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
 wst-xinglin-ner:
-  summary_en: XingLin-NER is a generative NER framework that instruction-tunes structured and reasoning prompts for variable TCM clinical terms, scored with TCM-BERT semantic similarity. It is an extraction method, not a general TCM chat model.
+  summary_en: Xia Shuqi and colleagues compare structured and reasoning-based instructions for identifying entities in clinical text. They use TCM-BERT to evaluate semantic similarity.
+  name_en: XingLin-NER for finding clinical terms in Chinese medicine records
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 wst-kd-sdt-llm:
-  summary_en: GPT-4o distills TCM case records into syndrome-differentiation instructions, then LoRA-tunes Qwen2.5-7B. The paper reports more readable reasoning while keeping prescription accuracy. No brand name or public weights.
+  summary_en: Wang Xinyu and colleagues converted cases into examples with explanations and fine-tuned Qwen2.5-7B with LoRA. The study examines the reasoning text and prescription recommendations.
+  name_en: Knowledge distillation for pattern identification and treatment reasoning
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  - School of Information Management, Nanjing University
+  - Jiangsu Institute of Chinese Medicine Schools of Thought
 wst-sft-rag-qa:
-  summary_en: ChatGLM3 is supervised-fine-tuned with PissA and then wrapped in RAG. Reported scores are BLEU 14.5830 and ROUGE-1 34.6730; with RAG the TCM item-bank F rises to 0.6398 from a 0.2654 ChatGLM3 baseline.
+  summary_en: Wang Xinyu and colleagues fine-tuned ChatGLM3 and added external retrieval. The study separates text overlap with reference answers from performance on a Chinese medicine reasoning task.
+  name_en: Supervised fine-tuning and retrieval for Chinese medicine questions
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  - School of Information Management, Nanjing University
+  - Jiangsu Institute of Chinese Medicine Schools of Thought
 wst-lora-guji-llm:
-  summary_en: Shanghan Lun QA pairs from GPT-4, plus ShenNong and cMedQA2, are used to LoRA-tune five base models and to compare full LoRA with 8-bit and 4-bit QLoRA on Qwen-7B-Chat. That model gains 17.61 BLEU and 21.4 ROUGE-L over its base. No separate model name.
+  summary_en: The study uses questions on editions of the Shanghan Lun, including examples generated by GPT-4, together with other Chinese medicine collections to compare LoRA tuning across base models.
+  name_en: Lightweight fine-tuning for questions on classical medical texts
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  - Chinese Medicine Innovation Engineering Center, Liaoning University of Traditional Chinese Medicine
 wst-ad-rag-qa:
-  summary_en: LangChain grounds ChatGLM3-6B on a local library of Alzheimer guidelines and textbooks endorsed by the Chinese Association of Integrative Medicine and the Chinese Medical Association. Against bare ChatGLM3-6B, factual-accuracy wins are 88.09% and completeness wins 85.71%.
+  summary_en: Wang Wenhu and Wei Changfa connected ChatGLM3-6B to a local collection of guidelines and textbooks and compared factual accuracy and completeness on Alzheimer’s disease questions.
+  name_en: Guideline-based question answering for Alzheimer’s disease
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
 wst-mmkgqa:
-  summary_en: MMKGQA answers marine Chinese materia medica questions from the MMKG graph using Aho-Corasick and Word2Vec. On a questionnaire corpus, mean precision, recall, and F1 are 97.93%, 83.41%, and 89.10%. It is not an LLM system.
+  summary_en: Hong Hailan and colleagues developed MMKGQA on a marine materia medica knowledge graph. Entity recognition and question classification turn a question into a graph query.
+  name_en: MMKGQA for questions about marine materia medica
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
 bucm-syndrome-element-llm:
   summary_en: Instr-MT-TCM, an instruction-tuned TCM embedding model, is paired with an LLM for syndrome-element differentiation. On 1,793 real cases the joint method reaches mean F1 0.927 versus 0.512 for manual labels, and is applied to 48 prostate-cancer cases.
 cdm-pico-tcm-qa:
-  summary_en: Cui et al. use ERNIE Bot to extract PICO triples from a polycystic-ovary guideline, store 248 nodes and 337 relations in Neo4j, and draft 12 question classes with 24 templates for a guideline QA system.
+  summary_en: Cui Tangming and colleagues studied how population, intervention, comparator and outcome information from Chinese medicine guidelines could support a question-answering graph. The original journal link failed during review. Reference 15 in the linked Qufu Normal University journal article cites China Digital Medicine, volume 19, issue 5, pages 20–27 (2024).
+  name_en: PICO-based knowledge graph and question answering for evidence-based Chinese medicine guidelines
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 jtcm-yayi-preconsult:
-  summary_en: Liu et al. fine-tune YAYI 2-30B with DeepSpeed ZeRO-3 and couple it to a weighted symptom-graph agent. On the simulated tests, practitioner-exam accuracy is 94.09%, licensed Chinese-pharmacy exam accuracy 78.00%, symptom-term recognition 87.50%, and meridian recognition 68.80%. In the clinical test, syndrome accuracy is 88.33%, with fewer turns and less time than attending physicians.
+  summary_en: Liu Yiqing and colleagues combined YAYI 2-30B with a symptom graph for a Chinese medicine intake system. The study separates exam questions, symptom terminology and simulated consultations.
+  name_en: Building and testing an AI intake system for Chinese medicine with YAYI
+  orgs_en:
+  - Medical Experiment Center, China Academy of Chinese Medical Sciences
+  - Institute of Automation, Chinese Academy of Sciences
+  - Tianjin Zhongke Wenge Technology
+  - Institute of Basic Theory for Chinese Medicine, China Academy of Chinese Medical Sciences
 smgcn:
   summary_en: SMGCN models symptom–herb links and co-occurrence within symptoms and herbs. The ICDE 2020 paper and the authors’ Set2Set directory are linked.
 mgcn-jep:
@@ -1882,7 +2016,11 @@ evaluating-large-language:
 development-llm-based-cpx:
   summary_en: The authors wrote three practice chats at different performance levels to compare GPT-4 and Claude-3.5-Sonnet on scoring and feedback.
 knowledge-graphs-combined:
-  summary_en: The study built a depression-specific acupuncture knowledge graph and used large language models to optimize knowledge integration for researchers and clinicians.
+  summary_en: Xi Wang and colleagues describe how a knowledge graph and ChatGPT can organize information on acupuncture in a depression case study. The paper appears in the 2025 IC4e proceedings.
+  name_en: Combining acupuncture knowledge graphs with ChatGPT in a depression case study
+  orgs_en:
+  - Nanjing University
+  - Nanjing University of Chinese Medicine
 study-intelligent-diagnosis:
   summary_en: Using large language models plus manual annotation on 82 acupuncture texts and clinical data, the authors built a graph of 16,558 entities and 80,084 relations; on 90 patients with diminished ovarian reserve, diagnostic agreement with experts was 86.7%.
 supporting-chinese:
@@ -2207,9 +2345,11 @@ chest-bi-fhir:
   summary_en: For chest bi syndrome and coronary heart disease, a FHIR and SNOMED CT data system with 9 subsets and 352 elements, 42.6% of them TCM-specific, plus a 128-rule trigger engine. A prospective controlled study enrolled 972 people.
   name_en: 'Intelligent data governance and quality control for chest Bi syndrome/coronary heart disease across the prevention-treatment-rehabilitation continuum: integrating a standardized framework, adversarially-optimized trigger engine, and domain-adaptive AI'
 gbt-iso-18668:
-  summary_en: Compares the Chinese national coding standard GB/T 31774-2015 with ISO 18668 parts 1–4 for Chinese medicines.
+  summary_en: The authors compare Chinese standard GB/T 31774-2015 with the ISO 18668 series for coding Chinese medicines. The paper helps readers identify which entity a code denotes.
+  name_en: Comparing GB/T 31774 and ISO 18668 codes for Chinese medicines
 gbt-12346-interpret:
-  summary_en: Explains what changed in GB/T 12346-2021, Nomenclature and Location of Meridian Points, relative to the 2006 edition, including terms, definitions, body regions, and bone-proportional cun.
+  summary_en: This article interprets the 2021 revision of GB/T 12346 against the 2006 edition, covering terminology, anatomical descriptions and proportional measurements for locating points.
+  name_en: Changes to the national standard for naming and locating acupuncture points
 kampo-icd-modules:
   summary_en: At a Kampo clinic, relates ICD-10 diagnoses of patients aged 20 or older, seen from October 2014 through June 2019, to ICD-11 traditional-medicine modules such as heat–cold and excess–deficiency.
 icd11-ch26-supplement:
@@ -2297,7 +2437,8 @@ face-spirit-video:
 pulse-chd-param:
   summary_en: 'Pressure-sensor pulse recordings from 251 people: 102 with coronary heart disease, 94 with other cardiovascular disease, and 55 healthy people. The recordings are not public.'
 pulse-fasting-cgc:
-  summary_en: Records Left Cun, Right Cun, and Right Guan pulses in 51 healthy adults before fasting (day 0), during fasting (day 4), and after fasting (day 7).
+  summary_en: The study followed 51 healthy adults before, during and after fasting (days 0, 4 and 7). Each recording covered six wrist positions. Quality control left 151 sessions. Left Cun, right Cun and right Guan contributed most to distinguishing the stages. People, sessions and wrist positions are different units. In a predictive experiment, check whether repeated recordings from the same person cross the train and test split.
+  name_en: Pulse recordings at Cun, Guan and Chi across three fasting stages
 pulse-multichannel-cnn:
   summary_en: A convolutional network reads common pulse patterns from multichannel radial-artery signals after denoising and feature extraction. The sample size and the recordings are not public.
 pulse-cnn9:
@@ -2429,7 +2570,8 @@ who-wpro-tm-2007:
   summary_en: The 2007 Western Pacific terminology volume has 356 numbered pages. Use IRIS handle 10665/206952 for the digital copy. Compare languages, regions and scope before aligning editions.
   name_en: WHO international standard terminologies on traditional medicine in the Western Pacific Region
 syndrome-element-term-map:
-  summary_en: Maps clinical wordings of TCM syndromes onto standard syndrome names with syndrome-element knowledge. Information Science, 2025, volume 43, issue 7.
+  summary_en: Mou Dongmei and colleagues combine pattern elements with features of the written terms to map clinical expressions to standardized Chinese medicine terminology.
+  name_en: Mapping Chinese medicine pattern terms using their constituent elements
 ds-tcm-diagcommit:
   summary_en: TCM-DiagCommit derives 23,842 task records from 1,834 source cases and provides clues in three stages. Compare when the model commits or revises its answer.
   name_en: TCM-DiagCommit
@@ -2467,8 +2609,8 @@ ds-cmeta:
   name_en: CMETA · Digital collation of Chinese medical classics
   summary_en: Compare scans and text for editions of the Shanghan Lun and Jingui Yaolüe. The interface requires Google sign-in. Export permissions remain unverified.
 ds-jicheng:
-  name_en: Zhongyi Jicheng · Chinese medical classics
-  summary_en: Browse by genre and check source versions. The project releases edits to public-domain texts under CC0 and its own introductions under CC BY 4.0. Check images separately.
+  name_en: Zhongyi Jicheng digital collection
+  summary_en: Zhongyi Jicheng organizes classics, formularies and case records by work and edition. Its copyright notice distinguishes edited text, original notes and images.
 ds-aeam-classics:
   name_en: Association of East Asian Medicine collection of classical texts
   summary_en: A Japanese association index to classical texts including Suwen, Lingshu and Nanjing. Verify the source edition and transcription before citing.
@@ -2488,8 +2630,8 @@ ds-fujikawa-digital:
   name_en: Kyoto University Fujikawa Collection of medical books
   summary_en: Kyoto reports over 4,340 works in more than 9,000 volumes. Use the RB identifier for a record, the shelfmark for retrieval and the image number for a passage. Check transcriptions against scans and follow library reuse terms.
 ds-shutcm-rare-classics:
-  name_en: Shanghai University of Traditional Chinese Medicine rare books
-  summary_en: The university describes high-resolution rare-book scans, including images above 600 dpi. Campus or VPN access applies. Verify image permissions separately.
+  name_en: Rare medical books at Shanghai University of Traditional Chinese Medicine
+  summary_en: Shanghai University of Traditional Chinese Medicine Library describes its rare-book scans and access arrangements. Some images exceed 600 DPI. The library explains access via the campus network or VPN.
 patent-cn121281871a:
   summary_en: One agent interprets the task and another uses processing tools to organise clinical records. The workflow maps free text to fields that can be compared across records.
   name_en: Automating clinical data processing with medical language model agents
@@ -2587,7 +2729,7 @@ person-wang-wenjia:
   - Tasly
 person-wang-lei:
   name_en: Lei Wang
-  summary_en: Researcher at the Institute of Automation, Chinese Academy of Sciences, and chairman of Zhongke Wenge. Co-developed the TCM model Dayi Jinkui with the China Academy of Chinese Medical Sciences.
+  summary_en: Wenge’s biography describes Lei Wang’s roles at the company and the Institute of Automation, Chinese Academy of Sciences. Coverage of the model evaluation standard also discusses Dayi Jingui.
   orgs_en:
   - Zhongke Wenge
   - Institute of Automation, Chinese Academy of Sciences
@@ -2681,7 +2823,7 @@ person-lyu-aiping:
   - School of Chinese Medicine, Hong Kong Baptist University
 person-he-enpei:
   name_en: Enpei He
-  summary_en: Founder, chairman, and CEO of Transn. The company released the Rendu model and the Chuanshen Suwen TCM model.
+  summary_en: Transn’s corporate profile identifies its founder Enpei He. A separate product release describes the Rendu Suwen model for Chinese medicine consultations.
   orgs_en:
   - Transn
 person-li-wenyou:
@@ -2697,9 +2839,9 @@ person-zhao-jing:
   - Nanjing University of Chinese Medicine
 person-qiu-jianhua:
   name_en: Jianhua Qiu
-  summary_en: Founder and chairman of AthenaEyes. The company released the multimodal Bianshi model for inquiry, tongue and face diagnosis, and the four TCM examinations.
+  summary_en: A company announcement identifies Jianhua Qiu as founder and chair of Zhihuiyan and presents Bianshi, a multimodal model for medical interviews and data collection.
   orgs_en:
-  - AthenaEyes
+  - Zhihuiyan (AthenaEyes)
 person-zhou-jiafeng:
   name_en: Jiafeng Zhou
   summary_en: Vice president of iFlytek. Works with Beijing University of Chinese Medicine on the Xinhuo Zhongguoyao education model.
@@ -2843,12 +2985,12 @@ person-deng-xin:
   - Ruikang Clinical Medical College, Guangxi University of Chinese Medicine
 person-feng-disheng:
   name_en: Disheng Feng
-  summary_en: Master’s supervisor in the School of Pharmacy, Fujian University of Traditional Chinese Medicine. Works on artificial intelligence and metabolomics.
+  summary_en: The School of Pharmacy at Fujian University of Traditional Chinese Medicine lists Disheng Feng on a project combining metabolomic profiles with deep learning for pharmacological prediction. The table establishes a research topic. Check the annual graduate directory for supervision, eligible programmes and openings.
   orgs_en:
   - School of Pharmacy, Fujian University of Traditional Chinese Medicine
 person-liu-yongjing:
   name_en: Yongjing Liu
-  summary_en: Master’s supervisor in the School of Pharmacy, Fujian University of Traditional Chinese Medicine. Works on artificial intelligence and metabolomics.
+  summary_en: Fujian University of Traditional Chinese Medicine lists Yongjing Liu as an associate professor and master’s supervisor in the School of Pharmacy. Her research concerns new methods and technologies for pharmaceutical analysis. Compare the research interests and projects in Liu’s faculty profile with the departmental project list under her name.
   orgs_en:
   - School of Pharmacy, Fujian University of Traditional Chinese Medicine
 person-yu-tong:
@@ -2933,7 +3075,7 @@ person-xu-hao:
   - Xiyuan Hospital, China Academy of Chinese Medical Sciences
 person-cheng-yongzhong:
   name_en: Yongzhong Cheng
-  summary_en: Chief physician and doctoral supervisor at Wangjing Hospital. Leads an intelligent bone-setting surgical robot for TCM orthopedics.
+  summary_en: Yongzhong Cheng at Wangjing Hospital, China Academy of Chinese Medical Sciences, works on robotic assistance for fracture reduction. A municipal project list and hospital account both identify the CO robot project.
   orgs_en:
   - Wangjing Hospital, China Academy of Chinese Medical Sciences
 person-aziguli:
@@ -3033,22 +3175,22 @@ person-jia-xiaobin:
   - School of Traditional Chinese Pharmacy, China Pharmaceutical University
 person-bai-weimin:
   name_en: Weimin Bai
-  summary_en: Founder and chairman of Andun Health. Released the seven-diagnosis TCM robot and a TCM language model.
+  summary_en: Weimin Bai, founder of Andun Health, discussed how a Chinese medicine robot combines observations from several examinations. The report documents a product presentation. Track the functions described at launch, the signals actually recorded and results of independent tests as separate evidence.
   orgs_en:
   - Andun Health
 person-li-kun:
   name_en: Kun Li
-  summary_en: Founder and chairman of Zhifu Qihuang. Leads four-diagnosis devices and the Tiangong TCM model.
+  summary_en: Reporting on Zhifu Qihuang identifies chair Kun Li and describes examination devices. The company’s Tiangong page explains how case information and devices inform constitution classification.
   orgs_en:
   - Zhifu Qihuang
 person-yan-kaijing:
   name_en: Kaijing Yan
-  summary_en: Chairman of Tasly Pharmaceutical Group. Released the Shuzhi Bencao language model and the digital-Chinese-medicine program.
+  summary_en: Kaijing Yan of Tasly discussed digital research on Chinese medicines at the Shuzhi Bencao launch, a joint project with Huawei.
   orgs_en:
   - Tasly
 person-zhou-shuiping:
   name_en: Shuiping Zhou
-  summary_en: Executive dean of the Tasly Research Institute. Uses Shuzhi Bencao to generate new formulas and screen natural products.
+  summary_en: In coverage of Shuzhi Bencao, Tasly’s Shuiping Zhou discusses computational approaches to candidate selection and natural product research.
   orgs_en:
   - Tasly
 person-su-jing:
@@ -3058,34 +3200,34 @@ person-su-jing:
   - Tasly
 person-qiao-nan:
   name_en: Nan Qiao
-  summary_en: General manager of Huawei Cloud AI scientific computing. Presented question answering, generation, and natural-product calculation for Shuzhi Bencao.
+  summary_en: Nanchang University hosted a talk by Nan Qiao on Huawei Cloud’s biomedical AI work. Reporting on Shuzhi Bencao also attributes an account of language processing and scientific computing to Qiao.
   orgs_en:
   - Huawei Cloud
 person-yang-pengcheng:
   name_en: Pengcheng Yang
-  summary_en: Leads application development for the Shuzhi Bencao model. Uses the language and computation models for formula screening.
+  summary_en: A Huawei Cloud developer account identifies Pengcheng Yang in application development for Shuzhi Bencao, combining language and computational models. Distinguish language retrieval, candidate ranking and validation. Each has different inputs, outputs and evaluation criteria.
   orgs_en:
   - Huawei Cloud
 person-fei-yicheng:
   name_en: Yicheng Fei
-  summary_en: Deputy director of advanced manufacturing research at China Resources Jiangzhong. Builds industrial agents that digitize Chinese-medicine production experience.
+  summary_en: Yicheng Fei is listed as an inventor on a Jiangzhong Pharmaceutical publication about quality control in tablet compression. It provides a traceable lead on digital manufacturing work. The publication documents joint inventorship. It does not specify an employment title, division of work or application to a particular Chinese medicine product.
   orgs_en:
   - China Resources Jiangzhong
 person-he-jian:
   name_en: Jian He
-  summary_en: Founder and CEO of TCM Online. Built the Yiyin TCM model from a decade of master-physician course data.
+  summary_en: An interview with Zhongyi Online identifies Jian He as CEO and describes the team’s plans to use teaching material and clinical experience in AI services.
   orgs_en:
-  - TCM Online
+  - Zhongyi Online
 person-ren-yi:
   name_en: Yi Ren
-  summary_en: Chief technology officer of TCM Online. Leads deployment and fine-tuning of the TCM model.
+  summary_en: A VBData interview identifies Yi Ren as chief technology officer of Zhongyi Online and discusses the team’s model deployment and fine-tuning work.
   orgs_en:
-  - TCM Online
+  - Zhongyi Online
 person-zhang-yangqing:
   name_en: Yangqing Zhang
-  summary_en: General manager of Merchants Union Consumer Finance. Initiated the Zhongsi TCM model.
+  summary_en: Yangqing Zhang is associated with Zhaolian’s Zhongsi model initiative. Shenzhen University’s School of Economics separately lists him in a professional master’s programme.
   orgs_en:
-  - Merchants Union Consumer Finance
+  - Merchants Union Consumer Finance (Zhaolian)
 person-wang-ke:
   name_en: Ke Wang
   summary_en: Vice president of iFlytek. Took part in the release and later development of the Xinhuo Zhongguoyao education model.
@@ -3098,17 +3240,17 @@ person-li-li:
   - iFlytek
 person-yan-peng:
   name_en: Peng Yan
-  summary_en: Vice president of Tencent Health. Partners with Jinyao Darentang on large-model delivery of TCM services and integrated question answering.
+  summary_en: Tencent Health records Peng Yan’s company role. A separate account of its work with Darentang describes digital services and question answering in Chinese medicine.
   orgs_en:
   - Tencent Health
 person-liao-jieyuan:
   name_en: Jieyuan Liao
-  summary_en: Founder and chairman of WeDoctor. Built an AI Chinese-medicine platform that turns master-physician experience into granule prescriptions.
+  summary_en: WeDoctor founder Jieyuan Liao describes the use of AI in a Chinese medicine service platform, including organizing clinical experience and dispensing granules.
   orgs_en:
   - WeDoctor
 person-wang-qi:
   name_en: Qi Wang
-  summary_en: Technical director of Dajing TCM. Leads the Qihuang Wendao training path and pulse, tongue, and face devices.
+  summary_en: Xinhua’s Jiangsu coverage identifies Qi Wang as technical director at Dajing and reports on his presentation at the Qihuang Wendao launch.
   orgs_en:
   - Dajing TCM
 person-men-shaoyang:
@@ -3350,7 +3492,7 @@ person-zhang-peng-thu:
   - Tsinghua University
 person-wang-guangyu:
   name_en: Guangyu Wang
-  summary_en: Researcher at Beijing University of Posts and Telecommunications. Corresponding author of TCM-GPT, a domain-adaptive TCM pretraining model.
+  summary_en: Guangyu Wang appears on the TCM-GPT paper. A separate account of Wang’s group identifies Beijing University of Posts and Telecommunications. Track the preprint and journal article as versions of the same work. Author order alone cannot establish correspondence or supervision.
   orgs_en:
   - Beijing University of Posts and Telecommunications
 person-zhuang-yi:
@@ -3415,7 +3557,7 @@ person-zuo-xianbo:
   - China-Japan Friendship Hospital
 person-zhang-yonghua:
   name_en: Yonghua Zhang
-  summary_en: Chief physician and doctoral supervisor at Hangzhou Hospital of Traditional Chinese Medicine. His team built the Zhang Yonghua sleep agent.
+  summary_en: Hangzhou Hospital of Traditional Chinese Medicine is listed on a project to organize Yonghua Zhang’s experience in sleep medicine. A public project list and an earlier clinical report provide separate context.
   orgs_en:
   - Hangzhou Hospital of Traditional Chinese Medicine
 person-sun-miao:
@@ -3445,7 +3587,7 @@ person-chen-xinlin-longhua:
   - Longhua Hospital, Shanghai University of Traditional Chinese Medicine
 person-jia-yongzhe:
   name_en: Yongzhe Jia
-  summary_en: Founder and general manager of Tianda Zhitu. Leads industrial deployment of the Haihe Qibo TCM model.
+  summary_en: Tianjin Daily discusses Yongzhe Jia’s work on knowledge graphs at Tianda Zhitu. Jia is also a named author on a study of knowledge enhancement for Chinese medicine models.
   orgs_en:
   - Tianda Zhitu
 person-xu-dawei:
@@ -3455,7 +3597,7 @@ person-xu-dawei:
   - Tianda Zhitu
 person-zhuang-pengwei:
   name_en: Pengwei Zhuang
-  summary_en: Faculty member at Tianjin University of Traditional Chinese Medicine. Works on knowledge-graph enhancement for the Haihe Qibo formula model.
+  summary_en: Tianjin University of Traditional Chinese Medicine identifies Pengwei Zhuang as a professor in its school of Chinese materia medica. He coauthored a study on preserving formula structure in model knowledge enhancement.
   orgs_en:
   - Tianjin University of Traditional Chinese Medicine
 person-meng-xiangfei:
@@ -3465,9 +3607,9 @@ person-meng-xiangfei:
   - National Supercomputing Center in Tianjin
 person-fu-hao:
   name_en: Hao Fu
-  summary_en: Head of data intelligence at the National Supercomputing Center in Tianjin. Presented Tianhe Lingshu 2.0 for TCM reasoning across specialties.
+  summary_en: Tianjin Daily quotes Hao Fu of the National Supercomputer Center in Tianjin on the expansion of Tianhe Lingshu 2.0 from acupuncture to a wider range of clinical tasks.
   orgs_en:
-  - National Supercomputing Center in Tianjin
+  - National Supercomputer Center in Tianjin
 person-xu-yulong:
   name_en: Yulong Xu
   summary_en: Associate professor and master's supervisor at Henan University of Chinese Medicine. Uses latent structure models and machine learning for syndrome rules.
@@ -3510,7 +3652,7 @@ person-leng-xiangyang:
   - Changchun University of Chinese Medicine
 person-zhao-jia:
   name_en: Jia Zhao
-  summary_en: Vice president and professor at Jilin Business and Technology College. Led development of the multimodal TCM model Zhongxing Changbai Qihuang.
+  summary_en: Jilin Business and Technology College identifies Professor Jia Zhao as lead of a multi-institutional team developing Zhongxing Changbai Qihuang for households and clinicians.
   orgs_en:
   - Jilin Business and Technology College
 person-yan-chaosheng:
@@ -3585,7 +3727,7 @@ person-kawanabe-tadaaki:
   - Kitasato University Kitasato Institute Hospital
 person-park-yeoncheol:
   name_en: Yeon-Cheol Park
-  summary_en: Associate professor of acupuncture at Kyung Hee University College of Korean Medicine. Leads a Korean-medicine omics and AI lab using big data and machine learning for diagnosis.
+  summary_en: Kyung Hee University lists Yeon-Cheol Park in acupuncture and moxibustion at the College of Korean Medicine. The research group’s publication list provides English bylines. Use both the Korean name and the hyphenated English spelling. Confirm department, hospital and coauthors before matching a publication.
   orgs_en:
   - College of Korean Medicine, Kyung Hee University
 person-kim-yeonhak:
@@ -3726,7 +3868,7 @@ person-zhang-dapeng:
   - School of Computer Science and Technology, Harbin Institute of Technology, Shenzhen
 person-lu-xiaozuo:
   name_en: Xiaozuo Lu
-  summary_en: Professor and doctoral supervisor at Tianjin University of Traditional Chinese Medicine. Studies how pulse graphs form and builds Chinese diagnostic instruments.
+  summary_en: Xiaozuo Lu’s publications in Tianjin Journal of Traditional Chinese Medicine cover pulse simulation and pulse recording. The papers distinguish a simulator from an instrument used to collect observations.
   orgs_en:
   - Tianjin University of Traditional Chinese Medicine
 person-wang-xuemin:
@@ -3736,7 +3878,7 @@ person-wang-xuemin:
   - School of Precision Instruments and Optoelectronics Engineering, Tianjin University
 person-niu-xin:
   name_en: Xin Niu
-  summary_en: Second-class professor and doctoral supervisor at Beijing University of Chinese Medicine. Digitizes the four examinations and developed pulse and combined-examination devices.
+  summary_en: Beijing University of Chinese Medicine lists Xin Niu as a professor and doctoral supervisor working on quantitative examination data, pulse instruments and integration of the four examinations. Page 1 of the faculty profile lists research interests and instruments. A university project report covers the collection of human diagnostic information.
   orgs_en:
   - School of Traditional Chinese Medicine, Beijing University of Chinese Medicine
 person-yang-xuezhi:
@@ -3766,7 +3908,7 @@ person-li-chunqing:
   - Shanghai Daosheng Medical Technology
 person-ma-junang:
   name_en: Junang Ma
-  summary_en: Chair of Maijing. Builds a vertical Chinese-medicine model, prescription assistance, and a tongue-and-face image library.
+  summary_en: A 2021 interview with Junang Ma of Maijing describes how the team organized knowledge from Chinese medicine practice for software use.
   orgs_en:
   - Maijing
 person-zhou-peng-yimai:
@@ -3781,7 +3923,7 @@ person-cheng-jing:
   - CapitalBio
 person-yang-yue-capitalbio:
   name_en: Yue Yang
-  summary_en: Chair of CapitalBio Jingfang. Leads the Molecular Herbalism model and uses pathway data to screen Chinese formulas and evaluate activity.
+  summary_en: An interview carried by CapitalBio describes Yue Yang’s work at its Jingfang business on the molecular study of Chinese medicines, pathway information and computational methods.
   orgs_en:
   - CapitalBio Jingfang
 person-xiao-wei-kanion:
@@ -3791,27 +3933,27 @@ person-xiao-wei-kanion:
   - Kanion Pharmaceutical
 person-li-xiaojun:
   name_en: Xiaojun Li
-  summary_en: Chair of Guangzhou Pharmaceutical Holdings. Advances an AI Chinese-medicine model that starts from medicinal-plant cultivation.
+  summary_en: A published interview with Xiaojun Li of Guangzhou Pharmaceutical Holdings describes specialized AI models and digital work across medicinal material production.
   orgs_en:
   - Guangzhou Pharmaceutical Holdings
 person-liang-haifeng:
   name_en: Haifeng Liang
-  summary_en: Chief information officer of Guangzhou Pharmaceutical Holdings and vice president of its digital-economy institute. Covers drug traceability, intelligent manufacturing, and artificial intelligence.
+  summary_en: Guangzhou Pharmaceutical Holdings names Haifeng Liang as head of its digital innovation department and a signatory to a collaboration with Guangdong Unicom. Event materials also cover pharmaceutical information systems.
   orgs_en:
   - Guangzhou Pharmaceutical Holdings
 person-wan-wuzhou:
   name_en: Wuzhou Wan
-  summary_en: President of the central research institute at Yunnan Baiyao. Speaks on AI-enabled research from innovative drugs to intelligent Chinese medicine.
+  summary_en: A Yunnan Baiyao collaboration notice identifies Wuzhou Wan as president of its central research institute. Academic and industry events also document his participation in discussions of AI for drug research. The agreement records collaborators and attendees. Check project credits, authorship or inventorship for an individual technical contribution.
   orgs_en:
   - Yunnan Baiyao Group
 person-li-shaochun:
   name_en: Shaochun Li
-  summary_en: Digital strategy scientist, general manager of the digital-technology company, and chief information officer at Yunnan Baiyao. Leads the Leigong Chinese-medicine model.
+  summary_en: Yunnan Baiyao’s report on a digital industry meeting describes Shaochun Li’s work in digital strategy and information systems. An industry profile also mentions the Leigong model.
   orgs_en:
   - Yunnan Baiyao Group
 person-ding-fengli:
   name_en: Fengli Ding
-  summary_en: Chief information officer of China Resources Dong-E-E-Jiao. Builds a tonic-domain AI model and uses digital terminals for TCM constitution identification.
+  summary_en: A 2026 Digital Silk Road forum report identifies Fengli Ding as chief information officer at Dong-E-E-Jiao and covers AI and digital services in the traditional tonics sector.
   orgs_en:
   - China Resources Dong-E-E-Jiao
 person-wang-zhibin:
@@ -3938,7 +4080,7 @@ person-wu-zhenfeng:
   - Jiangxi University of Chinese Medicine
 person-wu-chunjie:
   name_en: Chunjie Wu
-  summary_en: Researcher and doctoral supervisor at Chengdu University of Traditional Chinese Medicine. Digitally evaluates decoction-piece appearance and built an intelligent sensory-analysis platform.
+  summary_en: Chengdu University of Traditional Chinese Medicine lists Chunjie Wu as a doctoral supervisor studying the characteristics and quality of prepared herbal materials, including instrument-based sensory analysis. The graduate school profile gives the discipline and research areas. A university report describes the work on prepared herbal materials.
   orgs_en:
   - School of Pharmacy, Chengdu University of Traditional Chinese Medicine
 person-li-zheng-tjutcm:
@@ -3988,12 +4130,12 @@ person-zang-hengchang:
   - School of Pharmaceutical Sciences, Shandong University
 person-zhong-zhijian:
   name_en: Zhijian Zhong
-  summary_en: General manager of the Wanli manufacturing base at China Resources Jiangzhong. Runs an intelligent solid-dosage line, online granulation detection, and AI visual inspection.
+  summary_en: Jiangxi University of Chinese Medicine identifies Zhijian Zhong as general manager of Jiangzhong’s Wanli manufacturing site. Teaching and patent records cover pharmaceutical processes and quality management. Keep teaching, management and inventorship distinct. An inventor list does not establish individual contributions or supervision.
   orgs_en:
   - China Resources Jiangzhong
 person-xiong-haoshu:
   name_en: Haoshu Xiong
-  summary_en: Advanced-manufacturing technology manager at Tasly. Works on Chinese-medicine process detection, quality digitization, and intelligent production lines.
+  summary_en: A Banyuetan report on Tasly’s production line describes Haoshu Xiong’s work on process monitoring and quality management in Chinese medicine manufacturing.
   orgs_en:
   - Tasly
 person-zhang-shunnan:
@@ -4003,12 +4145,12 @@ person-zhang-shunnan:
   - Tasly
 person-fan-qiqiang:
   name_en: Qiqiang Fan
-  summary_en: Lead at Yunnan Baiyao Digital Technology. Works on lighthouse-factory digitization and Industry 4.0 upgrades.
+  summary_en: Yunnan Baiyao’s accounts of industry visits identify Qiqiang Fan in discussions of factory operations, manufacturing data and digital transformation.
   orgs_en:
   - Yunnan Baiyao Group
 person-shu-lian:
-  name_en: Lian Shu
-  summary_en: General manager of information construction at Buchang Pharmaceuticals. Covers business-finance integration, warehouse execution, and production-line robots for Chinese-medicine manufacturing.
+  name_en: Shu Lian
+  summary_en: An e-works profile describes Shu Lian’s work on information systems at Shandong Buchang Pharmaceuticals, including production data, warehousing and business operations.
   orgs_en:
   - Buchang Pharmaceuticals
 person-chen-hongbo:
@@ -4159,7 +4301,7 @@ person-zhang-yi-cdutcm:
   - Chengdu University of Traditional Chinese Medicine
 person-bao-hashen:
   name_en: Bao Hashen
-  summary_en: Hohhot. Doctoral and master's supervisor at Inner Mongolia Medical University. Built databases of classical Mongolian medical literature, formulas, and clinical cases.
+  summary_en: Bao Hashen works on the documentation and digitization of Mongolian medicine at Inner Mongolia Medical University. Public accounts describe work on historical texts and structured databases. The regional social sciences profile lists the research institute and master’s supervision. A university hospital report records an institutional role at a different date.
   orgs_en:
   - Institute of Mongolian Medicine, Inner Mongolia Medical University
 person-gao-guanglai:
@@ -4174,12 +4316,12 @@ person-zhang-hui-imu:
   - College of Computer Science, Inner Mongolia University
 person-zhang-chunsheng:
   name_en: Chunsheng Zhang
-  summary_en: Tongliao. Master's supervisor at Inner Mongolia Minzu University. Leads data mining of Mongolian formulas with association rules, decision trees, and clustering.
+  summary_en: Chunsheng Zhang’s publication trail includes association-rule methods and data mining of Mongolian medical formulas. Journal records identify the computer science affiliation at Inner Mongolia Minzu University.
   orgs_en:
   - Inner Mongolia Minzu University
 person-zhang-suyalatu:
   name_en: Suyalatu Zhang
-  summary_en: Tongliao. Master's supervisor at Inner Mongolia Minzu University. Uses laser-induced breakdown spectroscopy with machine learning and deep networks to distinguish Mongolian medicinal materials.
+  summary_en: An Inner Mongolia Minzu University degree programme report lists Suyalatu Zhang as a professor and master’s supervisor. Academic profiles provide leads on spectroscopy and Mongolian medicinal materials. The university programme report includes a faculty profile on page 7. The older directory gives research context on Mongolian medicine.
   orgs_en:
   - Inner Mongolia Minzu University
 person-agula:
@@ -4509,7 +4651,7 @@ person-hou-ying:
   - Shaanxi University of Chinese Medicine
 person-zhang-zhiming:
   name_en: Zhiming Zhang
-  summary_en: Lanzhou. President and doctoral supervisor at Gansu Provincial Hospital of Traditional Chinese Medicine. Advances digital tongue diagnosis and AI-assisted inspection.
+  summary_en: A Xuzhou Medical University seminar notice identifies Zhiming Zhang as a professor and doctoral supervisor. His talk discusses digital tongue assessment in integrative medicine. The university’s 297th development forum notice gives the topic and speaker biography. Gansu Provincial Hospital of Chinese Medicine reports a related presentation.
   orgs_en:
   - Gansu Provincial Hospital of Traditional Chinese Medicine
 person-jin-xiaojie:
@@ -4787,11 +4929,22 @@ tcm-evidence-kg-llm:
 surv-chen2025-pumch:
   summary_en: A 2025 review in Medical Journal of Peking Union Medical College Hospital on LLM applications in TCM diagnosis, consultation, and formula research, together with challenges in values and misuse, interpretability, technical gaps, and regulatory access.
 surv-yang2025-outlook:
-  summary_en: Yang, Zhu, and colleagues review medical LLMs and discuss potential TCM uses in research, knowledge mining, and assisted diagnosis, along with risks, countermeasures, and future directions.
+  summary_en: Yang Lele and colleagues discuss knowledge mining and clinical support with language models and identify open questions about data and evaluation.
+  name_en: Prospects for language models in Chinese medicine research
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
+  - Leipzig University
 surv-ye2025-inheritance:
-  summary_en: A November 2025 online-first Chinese review of LLMs for TCM inheritance, covering data mining, clinical decision support, and cultural transmission, plus challenges and outlook. The journal page does not provide a DOI.
+  summary_en: Ye Hua and colleagues review knowledge mining, clinical support and transmission of Chinese medicine knowledge. The article appeared online on 11 November 2025 and was assigned to the December 2026 issue.
+  name_en: Language models and the transmission of Chinese medical knowledge
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  - School of Basic Medical Sciences, Chengdu University of Traditional Chinese Medicine
 surv-xiao2024-zcy:
-  summary_en: A 2024 monograph-style review in Chinese Traditional and Herbal Drugs on data handling, RAG, mixture of experts, RLHF, distillation, and training or evaluation methods for TCM LLMs, with construction strategies and application scenarios.
+  summary_en: Xiao Wenke and colleagues relate Chinese medicine data preparation to retrieval, mixture-of-experts models, knowledge distillation and evaluation.
+  name_en: Building language models for Chinese medicine
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
 surv-liu2025-std-gai:
   summary_en: A 2025 review in Shanghai Journal of Traditional Chinese Medicine on generative AI for TCM standardization, covering health services, quality improvement, information management, and intelligent diagnosis, plus prospects and challenges.
 ds-dragontcm:
@@ -4919,7 +5072,13 @@ tan2025-depression-kg-qa:
 xue2023-tcm-strategy:
   summary_en: Xue Xiaojuan and colleagues, with corresponding author Zhang Boli, publish a 2023 strategic review and policy recommendations in Strategic Study of CAE (25(5)), based on the CAE consulting project on TCM development strategy in the new era. The paper reviews theory, clinical evaluation, resources, intelligent manufacturing, and international promotion, and offers six recommendations. This is not a systematic review and not a new algorithm or clinical trial. Unpaywall records the license as CC BY-NC-ND.
 li2023-transformer-chd:
-  summary_en: Li Hongzheng, corresponding author Wang Jie and colleagues publish a methods paper in Chinese Journal of Experimental Traditional Medical Formulae (2023, 29(1)) that uses syndrome elements as an intermediary and builds a modified Transformer with multi-head attention, compound embeddings, and dropout, trained on 8,030 Wang Jie case records, with a qualitative comparison of 100 real prescriptions. The abstract gives no numeric accuracy for those 100 cases; the 93% and 96.46% figures cited in the text belong to earlier work. A Song et al. review once misprinted the volume as 9(1); the official pagination is 29(1):148–154. The official journal PDF can be downloaded; no printed Creative Commons license was seen.
+  summary_en: Li Hongzheng and colleagues trained a modified Transformer on 8,030 cases and tested it on 100 sampled cases, comparing its proposed prescriptions with clinicians’ records.
+  name_en: A Transformer model for pattern elements and prescriptions in coronary heart disease records
+  orgs_en:
+  - Guang’anmen Hospital, China Academy of Chinese Medical Sciences
+  - School of Information Science and Technology, Tsinghua University
+  - Tsinghua Shenzhen International Graduate School
+  - Imperial College London
 surv-zeng2024-sfdm:
   summary_en: Zeng Jingqi and corresponding author Jia Xiaobin publish a framework review in Engineering (2024, 40(9)) proposing a System Function Decoding Model (SFDM) that connects AI to holistic material-basis research in TCM. It organizes five top-down dimensions and a bottom-up element–structure–function path, and it looks ahead to an end-to-end component-syndrome model and an oral-formulation IVIVC mechanism model. This is not a systematic review; neither technical scheme is implemented or quantitatively evaluated here. The license is CC BY-NC-ND 4.0. The official Chinese version is 25 pages.
 chen2023-gpt4-prescription:
@@ -4927,7 +5086,11 @@ chen2023-gpt4-prescription:
 wang2022-syndrome-element-ai:
   summary_en: Wang Jie, Duan Lian, Li Hongzheng, Liu Jinlei, and Chen Hengwen publish a Views & Comments piece in Engineering (2022, 8(1)) arguing that syndrome elements can serve as a hub for TCM AI diagnostic models that combine rule ensembles, guideline symptom scores, graph-convolution knowledge graphs, and small-sample data, using eight coronary syndrome elements as an example. This is not a systematic review and reports neither training-set size nor test accuracy. The license is CC BY-NC-ND 4.0. It is not the same paper as the later modified-Transformer article by the same group in Chinese Journal of Experimental Traditional Medical Formulae.
 he2024-gpts-kg-extract:
-  summary_en: He Yuhao, corresponding author Li Ming and colleagues publish a methods paper in Shanghai Journal of Traditional Chinese Medicine (2024, 58(8)) that uses custom GPTs on ChatGPT 4.0 to extract entities and relations from 351 formulas in Zhonghua Yifang, loads them into Neo4j, and compares the result with CasRel and GPLinker based on bert-Chinese. Total P, R, and F1 for the GPTs are 97.44%, 98.09%, and 97.48%. The experiment was completed by overseas collaborators; no open GPT, prompts, or annotations are provided. The official version is 58(8):1–6, DOI 10.16305/j.1007-1334.2024.2401070. The official journal PDF can be downloaded; no printed Creative Commons license was seen.
+  summary_en: He Yuhao and colleagues studied entity and relation extraction from Chinese medicine formulas using GPTs. The journal entry was unavailable during review. A citing paper confirms the title and pages. Reference 19 in the linked Chinese University Science and Technology article cites Shanghai Journal of Traditional Chinese Medicine, volume 58, issue 8, pages 1–6 (2024).
+  name_en: Extracting entities and relations for a Chinese medicine knowledge graph with GPTs
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+  - Pepperdine University
 surv-tian2023-atm-four-dx:
   summary_en: Tian, corresponding author Hongwu Wang and colleagues publish a scientometric study in Annals of Translational Medicine (2023, 11(3)) that uses Web of Science, VOSviewer, and CiteSpace to analyze AI literature on the four TCM diagnostic methods. The text reports 136 eligible studies from 2007–2022. This is not a systematic review and has no PRISMA. The license is CC BY-NC-ND 4.0. The official version is 16 pages, DOI 10.21037/atm-22-6431. It is not the same paper as the existing catalog entry surv-tian2024.
 huang2020-pulse-highdim:
@@ -5052,7 +5215,12 @@ tcm-hplc-llm:
 acusimnet:
   summary_en: The model estimates whether head and neck points are visible across views. Validation accuracy for visibility does not measure localisation error on people.
 retcm:
-  summary_en: 'ReTCM, a TCM consultation model that combines a knowledge graph, a three-level external knowledge base aligned with theory–syndrome–treatment, retrieval-augmented generation, and an evidence-driven reflection mechanism, by Xiang Yang, Li Li, Han Dongxuan, and Yuan Zhongxu of Southwest University of Science and Technology, with co-authors at a Sichuan provincial AI engineering center and the University of Science and Technology of China. The authors report gains over several baselines on ROUGE-L, METEOR, FactScore, and CMB, including 5.8 and 6.9 percentage-point improvements on CMB over HuangDI and GPT-4o. The official journal page lists received 8 January 2026, revised 2 April 2026, online 1 November 2026, and published 30 October 2026, in Computer Engineering and Applications 62(21): 114–125. The official article page was opened. Metrics are author-reported.'
+  summary_en: ReTCM uses a knowledge graph and a layered collection of sources to check an answer against Chinese medicine theory, patterns and treatment references after generation. On CMB the authors report gains of 5.8 percentage points over HuangDI and 6.9 over GPT-4o.
+  name_en: ReTCM for evidence checking in Chinese medicine consultations
+  orgs_en:
+  - Southwest University of Science and Technology
+  - Sichuan Engineering Research Center for Independent Industrial AI
+  - University of Science and Technology of China
 surv-deng2026-tcm-cancer-ai:
   summary_en: A narrative review in Frontiers in Pharmacology by Yongkang Deng, Zongze Lou, Guozheng Li, Miao Huang, and Guihua Wu of Ganzhou People's Hospital, synthesizing recent AI work on decoding anti-cancer mechanisms of TCM formulas, with a focus on multi-herb prescriptions. The review covers machine-learning screening, deep-learning bioactivity prediction, literature mining, network pharmacology, docking and virtual screening, and multi-omics integration, and it discusses bottlenecks such as non-standardized data, limited interpretability, weak external validation, and difficulty integrating TCM theory with biomedical computational frameworks. The journal page lists 19 August 2026 and 4 November 2026. The official full-text page was opened in this pass. This is a review, not a newly released model.
 course-bucm-gynecology:
@@ -5141,8 +5309,11 @@ surv-li2025-multi-metabolite:
 surv-hanss2026-tcm-synthbio:
   summary_en: Shanshan Han, Tao Qin, and Zhizhen Feng, of the Shaanxi Key Laboratory of Qinling Ecological Security / Enzyme Engineering Research Center of Shaanxi Province and the Bio-Agriculture Institute of Shaanxi Province, Shaanxi Academy of Sciences, publish a review in Frontiers in Plant Science on artificial intelligence and synthetic biology in traditional Chinese medicine for public-health applications. The article notes the historical public-health role of TCM and discusses challenges including unsustainable medicinal resources. The journal page labels the article a Review, with online publication on 19 March 2026 and publication on 13 April 2026, in volume 17, article 1789960. The official Frontiers full-text page was opened, and the official PDF was confirmed (HTTP 206, %PDF-1.4 header). This is a review, not a new model release.
 surv-lijh2026-piwei-ai:
-  summary_en: 'Li Jinghua, Zu Yaqi, and Liu Zhangyi of the Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences, and Tang Xudong of the Institute of Spleen and Stomach Diseases, Xiyuan Hospital, China Academy of Chinese Medical Sciences, publish a paper in Journal of Traditional Chinese Medicine (中医杂志) on applications of artificial intelligence and large-model algorithms in research on TCM spleen-stomach diseases. The authors argue that natural language processing and deep learning can improve intelligent processing of the literature, knowledge mining, and clinical-evidence integration, and can support clinical decision-making, personalized treatment plans, and efficacy prediction. They also call for multimodal data fusion, interdisciplinary collaboration, and attention to ethics. The official journal page gives the bibliographic record as Journal of Traditional Chinese Medicine, 2026, 67(2): 149-152+158, DOI 10.13288/j.11-2166/r.2026.02.006,
-    with a publication timestamp of 14 January 2026. The official journal article page was opened and the Chinese and English abstracts were read. This is a review-style article, not a new model release.'
+  summary_en: Li Jinghua and colleagues review natural language processing, deep learning and language models for clinical records and research on spleen and stomach disorders in Chinese medicine.
+  name_en: AI and large language models in spleen and stomach research in Chinese medicine
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
+  - Institute of Spleen and Stomach Diseases, Xiyuan Hospital, China Academy of Chinese Medical Sciences
 dynamic-tongue-phenotyping:
   summary_en: Tianhao Wang and Jian Ren of the Department of Traditional Chinese Medicine Diagnostics, Shandong University of Traditional Chinese Medicine, publish a Perspective in Frontiers in Medicine proposing a conceptual framework for dynamic tongue diagnosis and temporal phenotyping. They argue that digital tongue diagnosis has advanced in image-based feature extraction and machine learning, but that the dominant paradigm still relies on static, single-frame examination and therefore discards temporal information generated during the examination. The journal page labels the article a Perspective, with online publication on 10 August 2026 and publication on 25 August 2026, in volume 13, article 1888509. The official Frontiers full-text page was opened, and the official PDF was confirmed (HTTP 206, %PDF-1.6 header). This is a conceptual framework, not a new model or benchmark release.
 hu2026-tongue-microbiome-masld:
@@ -5154,8 +5325,8 @@ kan2026-mm-att-qa:
 song2026-gatmi:
   summary_en: Dan Song, Yadong Li, and Bin Yang (corresponding), of the School of Information Science and Engineering, Zaozhuang University, publish a paper in Current Bioinformatics proposing GATMI, a graph-attention-network module for identifying disease-related active compounds in traditional Chinese medicine. Molecules are represented as graphs, and graph attention networks are used to extract deep spatial-structure features. The authors constructed datasets related to COVID-19, diabetes, and urticaria, and report that GATMI outperformed GCN, Weave, and MPNN on all three datasets, and that the deep structural features improved traditional machine-learning accuracy relative to classical representations such as ECFP and MACCS. The official Bentham/EurekaSelect page lists publication on 14 July 2026, in volume 21, pages 1-14. The official article page was opened and the abstract was read; no official PDF was opened. These results are author-reported.
 songguo-consult-agent:
-  summary_en: World Science and Technology-Modernization of Traditional Chinese Medicine published a study that takes the authors' Songguo Diagnosis (松果问诊) model as its subject and proposes an agent-based two-stage pre- and post-processing method intended to reduce hallucination in large TCM consultation models and to improve syndrome-differentiation accuracy and interpretability in diabetes. The official abstract page states that pre-processing uses knowledge distillation (LLaMA2-70B as teacher, DeepSeek-LLM-7B as student) together with the TCM Ten Questions Song to capture symptoms, and that post-processing uses graph retrieval-augmented generation combining a dynamic knowledge graph built from 1,047 diabetes electronic medical records (3,637 entities and 16,939 relations) with a vector database of medical guidelines, with the agent applying closed-loop control across the pipeline. The authors report that, on a test set of 500 complex cases, the optimized model reached 91.3% syndrome-differentiation
-    accuracy (a 12.7 percentage-point increase), a hallucination rate of 7.2%, knowledge coverage of 85.6%, and a symptom-recognition F1 of 93%, with expert scores of 8.7/10 for logical consistency and 8.9/10 for theoretical fit. The official abstract page lists the publication date as 22 October 2026 and the article identifier 20260103001. The official journal abstract page was opened and the Chinese and English abstracts were read. The extracted official abstract page did not give author names, so authors and organizations are not recorded. These metrics are author-reported.
+  summary_en: The Songguo study separates symptom processing from evidence checking. The team used 1,047 diabetes records for its graph and reports an evaluation on 500 complex cases. The graph contains 3,637 entities and 16,939 relations. Under the paper’s criteria, pattern identification accuracy reached 91.3% and the hallucination rate was 7.2%.
+  name_en: Checking unsupported claims in the Songguo consultation model
 course-lnutcm-yaoshi:
   summary_en: A China University MOOC course on Pharmacy Administration, taught by Xie Ming, Xu Meiling, Zhang Xue and Sun Ting of Liaoning University of Traditional Chinese Medicine. It covers drug regulation, national medicines policy, pharmacists and professional ethics, legislation, special-controlled drugs, registration, manufacturing and distribution, hospital pharmacy administration, and pharmaceutical intellectual property. The official course page notes a master's and doctoral programme in Chinese materia medica (pharmacy administration) and a university-level first-class course designation. The official course page was opened in this pass. The current term runs from 31 August 2026 to 3 January 2027; the platform also records an earlier offering from 30 December 2020. This is a formal university open course, not a marketing clip.
 course-lnutcm-yiguwen:
@@ -5318,15 +5489,39 @@ liu2026-imcs-colorectal:
 lu2026-tongue-mafld-fusion:
   summary_en: 'Lu, Tian (equal first authors) and colleagues, with corresponding authors Khoo and Li, report a multimodal deep-learning model that fuses CIE L*a*b tongue-image features (ConvNeXt-Tiny) with clinical variables for non-invasive MAFLD screening, in Journal of Clinical and Translational Hepatology. The official Xia & He Publishing article page (HTTP 200) states that 477 of 904 screened subjects were included (157 healthy, 320 MAFLD) and split 8:1:1; on an independent test set (n=48) the authors report 97.92% accuracy, quadratic weighted kappa 0.9538, 96.88% sensitivity and 100% specificity. Bibliographic line: 2026;14(4):416-429; received 24 November 2025, accepted 2 March 2026, published 8 April 2026. Test-set size is small; metrics are author-reported. This is not the same work as the already-pending tongue-microbiome MASLD paper.'
 li2026-bingzheng-intelligent:
-  summary_en: Li Xinlong, Wang Sulin, Yan Dongning, Zhao Xinran and Zhang Genming published in Journal of Traditional Chinese Medicine a methodological essay on intelligent syndrome differentiation under the disease-syndrome combination model. The official journal page (HTTP 200) argues that unconstrained symptom-to-syndrome inference amplifies ambiguity, and proposes using modern-medicine disease entities as structural priors, together with multimodal AI and knowledge graphs, to constrain reasoning. The page records 2026, volume 67, issue 07, pages 705-709, DOI 10.13288/j.11-2166/r.2026.07.001, and both release and publication dates 2 April 2026.
+  summary_en: Li Xinlong and colleagues discuss why the same symptoms can suggest several patterns. They propose narrowing the possibilities using disease context before selecting the most informative observations.
+  name_en: How disease context may narrow the search for a Chinese medicine pattern
+  orgs_en:
+  - Dongzhimen Hospital, Beijing University of Chinese Medicine
+  - Chinese Medicine Physician Qualification Center, National Administration of Traditional Chinese Medicine
+  - Dongfang Hospital, Beijing University of Chinese Medicine
 wu2026-chd-ai-cds:
-  summary_en: Wu Wenjun, Wang Xinlu, Yu Rui, Li Yizhuo, Wei Jingjing, Li Bin, Xu Yulong and Zhu Mingjun published in Journal of Traditional Chinese Medicine a framework and implementation path for an integrative intelligent clinical-decision-support system for coronary heart disease. The official journal page (HTTP 200) describes a pipeline of Western-medicine diagnostic gating, TCM syndrome-element identification, an integrative knowledge graph, a guideline rule engine and physician confirmation, organised around a disease-syndrome-symptom-diagnosis-treatment-rehabilitation-outcome data frame. The page records 2026, volume 67, issue 22, pages 2386-2396, DOI 10.13288/j.11-2166/r.2026.22.005, and release/publication dates 16 November 2026. This is a methodological framework, not an outcome evaluation of a deployed system.
+  summary_en: Wu Wenjun and colleagues propose a framework for combining coronary disease classification, changing risks, Chinese medicine patterns and follow-up in a decision support workflow.
+  name_en: Designing clinical decision support for coronary heart disease in integrative care
+  orgs_en:
+  - Heart Center, First Affiliated Hospital of Henan University of Chinese Medicine
+  - Institute of Cardiovascular Diseases, Henan Academy of Chinese Medicine
+  - Henan Collaborative Innovation Center for Integrative Prevention and Treatment of Major Diseases
+  - First Clinical Medical School, Henan University of Chinese Medicine
+  - School of Information Technology, Henan University of Chinese Medicine
 zhou2026-guideline-agent:
-  summary_en: Zhou Feng, Chen Tengfei, Zhang Wandie, Li Haoyuan, Zong Xingyu, Lin Jiahao, Liu Qingquan and Zhao Guozhen published in Journal of Traditional Chinese Medicine a methodological discussion of building an integrated Chinese-Western medicine diagnosis-and-treatment agent from clinical practice guidelines as the sole knowledge-base source. The official journal page (HTTP 200) outlines five methodological problems and proposed responses, including an ontology that distinguishes Chinese and Western concepts, an extract-and-expert-review loop, expert consensus for missing decision nodes, a multi-stage standardised output process intended to reduce hallucination, and clinically oriented evaluation criteria. The page records 2026, volume 67, issue 17, pages 1853-1857, DOI 10.13288/j.11-2166/r.2026.17.009, and release, publication and online dates 12 August 2026.
+  summary_en: Zhou Feng and colleagues propose building a knowledge base from guidelines, extracting clauses and asking experts to review them. They discuss terminology alignment and gaps in guideline coverage.
+  name_en: Building an integrative care agent from clinical practice guidelines
+  orgs_en:
+  - Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences
+  - Beijing Hospital of Traditional Chinese Medicine, Capital Medical University
 zhangyr2026-ai-syndrome-threshold:
-  summary_en: Zhang Yingren, Nan Nan, Hao Wenzhi and Chen Jiaxu published in Journal of Traditional Chinese Medicine a theoretical paper on a proposed 'syndrome-differentiation capability threshold' of AI TCM diagnostic systems, arising from the subjectivity and experiential nature of TCM diagnosis, and a human-AI collaboration path (auxiliary positioning, algorithm adaptation, clinician literacy and interdisciplinary work). The official journal page (HTTP 200) records 2026, volume 67, issue 20, pages 2155-2160, DOI 10.13288/j.11-2166/r.2026.20.002, and release/publication dates 14 October 2026. This is a theoretical discussion, not a system benchmark.
+  summary_en: Zhang Yingren and colleagues discuss which observations a model can use from a written case and which decisions depend on a clinician’s direct observation, experience and communication.
+  name_en: Where AI needs clinical judgment in Chinese medicine pattern identification
+  orgs_en:
+  - School of Traditional Chinese Medicine, Jinan University
+  - Beijing University of Chinese Medicine
 liangjx2026-ai-tcm-heritage:
-  summary_en: Liang Jinxiao, Li Rui, Zhao Ruixia, Cui Hongyan, Yang Xing, Wang Xuehan, Ren Rui, Jiang Zhongqi and Shao Mingyi published in Journal of Traditional Chinese Medicine a theoretical paper on conflicts between current AI reasoning paradigms and TCM image-based, syndrome-differentiation thinking in academic inheritance, and on repositioning AI as a clinical 'interlocutor' rather than a knowledge substitute. The official journal page (HTTP 200) records 2026, volume 67, issue 19, pages 2037-2041, DOI 10.13288/j.11-2166/r.2026.19.001, and release/publication dates 29 September 2026. This is a theoretical discussion, not a new model evaluation.
+  summary_en: Liang Jinxiao and colleagues examine what may be lost when clinical reasoning is converted into structured data and how experts can review the resulting representation.
+  name_en: AI and the transmission of clinical reasoning in Chinese medicine
+  orgs_en:
+  - Henan University of Chinese Medicine
+  - First Affiliated Hospital of Henan University of Chinese Medicine
 zhoucy2026-tcm-plan-equity:
   summary_en: Zhou Chongyun, Wang Yifan, Zhang Chuchu, Bai Yichen, Liu Yang and Li Haiyan published a policy brief in Frontiers in Public Health on evidence and equity in implementing China's traditional Chinese medicine plan for 2026-2030. The official article page (HTTP 200) compares capacity expansion, broad reimbursement, and staged integration tied to evidence, safety and equity, and recommends the third approach, with targeted investment in underserved counties, intervention-specific eligibility, shared clinical pathways and independent evaluation of pilots. The abstract states that the proposed measures supplement national indicators and are not existing mandates or demonstrated effects of the plan. Publication date on the page is 27 November 2026 (online 17 November 2026). This is a journal policy brief, not the official government plan text.
 course-cdutcm-tcm-overview:
@@ -5764,13 +5959,16 @@ person-cheng-shaomin:
   orgs_en: '[''School of Traditional Chinese Medicine and Preventive Medicine, Jiangxi University of Chinese Medicine'']'
 person-chen-huanwen:
   name_en: Chen Huanwen
-  summary_en: Nanchang. Professor, doctoral supervisor and vice-president of Jiangxi University of Chinese Medicine, listed on the official faculty pages of the School of Traditional Chinese Medicine and Preventive Medicine. The official personal page states that Chen Huanwen is a locally trained scholar holding national honours including the National Science Fund for Distinguished Young Scholars and Changjiang and Ten-Thousand Talents titles, and was first awardee of three Jiangxi natural-science first-class prizes and one invention first-class prize. Research areas listed include analytical chemistry and direct mass spectrometry, pharmaceutical preparations, and pharmacology such as toxicity reduction and efficacy enhancement of Shenfu decoction. The page records more than 140 SCI papers, more than 2,700 SCI citations, 23 authorised patents including nine invention patents, and more than 20 national or provincial grants. The page is dated 18 May 2024. The official personal page was opened
-    in this pass.
-  orgs_en: '[''School of Traditional Chinese Medicine and Preventive Medicine, Jiangxi University of Chinese Medicine'', ''Jiangxi University of Chinese Medicine'']'
+  summary_en: Jiangxi University of Chinese Medicine lists Chen Huanwen as a professor and doctoral supervisor. His profile covers mass spectrometry and applications in Chinese medicine research. The joint faculty profile at Jiangxi University of Chinese Medicine lists appointments, supervision and research interests.
+  orgs_en:
+  - School of Traditional Chinese Medicine and Preventive Medicine, Jiangxi University of Chinese Medicine
+  - Jiangxi University of Chinese Medicine
 person-jiang-xiaomin:
   name_en: Jiang Xiaomin
-  summary_en: Nanchang. Professor, chief TCM physician and doctoral supervisor at the Qihuang Academy of Traditional Chinese Medicine, Jiangxi University of Chinese Medicine, and director of the National Physicians’ Hall at Jiangxi Provincial Hospital of Traditional Chinese Medicine. The official personal page states that Jiang Xiaomin is a fifth-batch national academic-experience guiding teacher, a Jiangxi Famous TCM Doctor, lead of a NATCM key construction discipline in Shanghan studies, and a first-cohort national outstanding woman TCM doctor and national teaching master of TCM higher education. It records 34 years of front-line teaching, provincial quality undergraduate and master’s courses, completed provincial teaching-research projects, and ongoing clinical work and national TCM science-culture outreach since 2011. The page is dated 15 September 2022. The official personal page was opened in this pass.
-  orgs_en: '[''Qihuang Academy of Traditional Chinese Medicine, Jiangxi University of Chinese Medicine'', ''Jiangxi Provincial Hospital of Traditional Chinese Medicine'']'
+  summary_en: Jiangxi University of Chinese Medicine’s Qihuang Academy lists Jiang Xiaomin as a professor, senior Chinese medicine physician and doctoral supervisor. It also describes mentorship in the transmission of clinical experience. The academy biography identifies clinical rank, graduate supervision and mentorship in traditional practice.
+  orgs_en:
+  - Qihuang Academy of Traditional Chinese Medicine, Jiangxi University of Chinese Medicine
+  - Jiangxi Provincial Hospital of Traditional Chinese Medicine
 person-yang-haiyan-jxutcm:
   name_en: Yang Haiyan
   summary_en: Nanchang. Associate professor and master’s supervisor at the School of Traditional Chinese Medicine and Preventive Medicine, Jiangxi University of Chinese Medicine. The official personal faculty page states that Yang Haiyan was selected for the third Jiangxi young and middle-aged TCM backbone training programme. The research focus is the nature of TCM disease-patterns and mechanisms of classical formulae. The page records one NSFC grant, six provincial projects including a provincial natural-science grant, three books including a dictionary of clinical TCM disease-patterns, one diagnostics textbook as co-editor, and more than 30 papers. The identifier is school-disambiguated because the name is common. The page is dated 18 May 2024. The official personal page was opened in this pass.
@@ -5808,8 +6006,11 @@ surv-he2026-four-diagnostic-intelligence:
   summary_en: He Zhiyuan, Yang Xi, Bao Tingting, Lu Chenxia and colleagues, with corresponding authors including Yan Xiaoyu, Li Xiaodong, Wang Zhenyu, Zhao Linhua and Tong Xiaolin, published this review in Engineering (received 18 May 2026, accepted 13 October 2026, published online 30 November 2026; DOI 10.1016/j.eng.2026.10.014). The article treats digital characterization of the TCM Four Diagnostics as a system-level engineering problem of moving from signals to evidence. It reviews multimodal acquisition, semantic anchoring and quality validation, representation learning, knowledge representation and dynamic phenotyping, then surveys machine learning, knowledge graphs, large language models and clinical decision-support systems for syndrome identification, prescription recommendation and risk prediction, distinguishing reported model performance from evidence obtained in clinical workflows. This update opened the official Engineering journal page. A downloadable open-access PDF was not
     obtained tonight, although the journal page lists a 5,228 KB PDF.
 surv-chen2026-veteran-tcm-ai-models:
-  summary_en: 'Chen Zhiqian, Deng Shimin, Fu Haoyang, Wang Guo, Xu Feilong, Zhong Tao and Zeng Yuping (Guangzhou University of Chinese Medicine; Guangdong Provincial Hospital of Chinese Medicine) published this article in World Science and Technology—Modernization of Traditional Chinese Medicine, 2026, 26(8): 2562–2569 (DOI 10.11842/wst.20250626002). It reviews difficulties in building large-model systems for renowned veteran TCM physicians—multimodal data integration, terminology standardization, conflicts between technical and theoretical logic, methodological gaps, and barriers to clinical use—and proposes pathways including multimodal data governance, computable syndrome-differentiation logic, few-shot learning, theoretical reconstruction, and human–AI collaborative care. This update opened the official National Science and Technology Journal Platform record, which marks the article as open access. The journal’s own full-text page and a verifiable official PDF could not be retrieved
-    tonight.'
+  summary_en: Chen Zhiqian and colleagues examine the alignment of examination data, terminology and clinical context when modelling the reasoning of experienced practitioners.
+  name_en: Challenges in modelling the clinical reasoning of senior Chinese medicine practitioners
+  orgs_en:
+  - Guangzhou University of Chinese Medicine
+  - Guangdong Provincial Hospital of Chinese Medicine
 news-202606-qingjian-liver-tcm-model:
   summary_en: Shenzhen Traditional Chinese Medicine Hospital posted an official news article on 2 June 2026 on the debut of Qingjian, a multimodal TCM liver-disease model led by the hospital, at the 27th Academic Conference on TCM Hepatobiliary Diseases of the China Association of Chinese Medicine (22–24 May 2026). Vice-president He Jinsong presented the model in the main session on 23 May. The hospital says the project began in 2024 with Shenzhen University and others, uses syndrome rather than disease-name nodes as the reasoning hub, and builds a specialty knowledge graph (more than 100 disease subtypes, 500+ syndrome nodes, 240+ treatment methods, 1,000+ formulae, 3,000+ herb nodes and hundreds of thousands of relations), with a traceable chain from symptoms to herbs. The hospital states that Qingjian ranked first on the Shanghai AI Laboratory TCM-5CEval benchmark with a composite score of 73 (herbal formulae 87.1, clinical care 76.1, non-drug therapies 72.1). A liver-disease AI clinic
     at the Guangming campus has embedded digital-human triage, multimodal collection (tongue, face, eye images and 96-channel pulse data), visualized differentiation, draft notes and physician sign-off into the outpatient workflow. This update opened the hospital’s official news page. The item fills a gap from earlier in 2026.
@@ -5824,8 +6025,11 @@ surv-yan2025-cjnm-ai-tcm:
   summary_en: 'Dengying Yan, Qiguang Zheng and colleagues, with corresponding authors including Wenjia Wang, Baoyan Liu and Xuezhong Zhou, published this survey in Chinese Journal of Natural Medicines 2025, Vol. 23(11): 1342–1357 (received 12 February 2025, accepted 29 May 2025, published online 25 January 2026; DOI 10.1016/S1875-5364(25)60983-6). The review organises TCM AI research around systems-level biological mechanism elucidation, real-world clinical evidence inference and personalised clinical decision support, discusses representative methods, and argues that progress will depend on large high-quality data resources, domain knowledge graphs, biological insight into clinical efficacy, causal inference and intelligent personalised decision support. This update opened the official Higher Education Press journal page. A downloadable open-access PDF was not confirmed tonight, although the journal page lists a 5,188 KB PDF. The article, online since January 2026, is added now as a previously
     missed survey.'
 fcst-tcm-kc-lora:
-  summary_en: Wang Bing, Li Yi and Zhang Xinpeng published “Knowledge-Enhanced Fine-Tuning of Large Language Models for Traditional Chinese Medicine” in the Journal of Frontiers of Computer Science and Technology (DOI 10.3778/j.issn.1673-9418.2604012). To improve structured-knowledge coverage in TCM question answering, they automatically convert QA text into triple-annotated instruction data, then apply a knowledge-coverage-constrained LoRA method that maps triple entities and relations to keyword token sets and adds a coverage loss, together with a matching knowledge-coverage (KC) metric alongside BLEU-4, ROUGE-L and BERTScore. They report roughly a 10.0% KC gain over the base model and a further 2.0% over unconstrained LoRA, with better BLEU-4, ROUGE-L and KC than a RAG baseline. This update opened the official Chinese and English journal pages, which provide full author names, affiliations and abstracts but no verifiable online or issue date; only the year 2026 is catalogued. A downloadable
-    open-access PDF was not obtained tonight.
+  summary_en: Wang Bing, Li Yi and Zhang Xingpeng study omissions in Chinese medicine answers and incorporate knowledge coverage into parameter-efficient fine-tuning.
+  name_en: Knowledge-enhanced fine-tuning of language models for Chinese medicine
+  orgs_en:
+  - Southwest Petroleum University
+  - Lidu Subdistrict Office, Fuling District, Chongqing
 news-202610-shandong-formula-granule-rules:
   summary_en: The Shandong Medical Products Administration, the Shandong Health Commission and the Shandong Healthcare Security Administration jointly issued the Shandong Administrative Rules on TCM Formula Granules (Lu Yaojian Gui [2026] No. 11), signed 15 October 2026 and effective 1 December 2026. The rules cover standard-setting, manufacturing, filing, clinical use, medical-insurance payment and supervision in Shandong, keep herbal pieces in the leading role, and place formula-granule quality management under the herbal-piece framework. Manufacturers must hold both herbal-piece and granule (formula granule) production scopes, process the herbal pieces themselves and produce the granules themselves; purchased pieces and contract manufacturing are not allowed, and sales outside medical institutions are prohibited. Varieties are managed by filing, not approval numbers. This update opened the full notice and rules on the Shandong Provincial People’s Government Gazette website (dated 9 November
     2026). The document, already public in October–November 2026, is added now as a previously missed policy item.
@@ -5864,26 +6068,45 @@ spie-zhao2026-tcm-consult-llm:
   summary_en: Jingru Zhao published this SPIE proceedings paper in the International Conference on Smart Healthcare and Digital Health (SHDH 2026) (DOI 10.1117/12.3134739, page 27; Crossref publication date 11 November 2026). The abstract states that, to address limited domain knowledge and low question-answering accuracy of general-purpose language models in TCM, the author compiled TCM literature and diagnostic knowledge into a domain question-answering dataset, instruction-tuned a pre-trained language model for TCM QA, and compared it with the non-fine-tuned model in TCM consultation and knowledge-based QA settings, reporting improved accuracy and professionalism and potential value for intelligent TCM consultation. The conference was held in Shanghai on 14–16 August 2026. This update opened the official Crossref bibliographic record and full abstract, and confirmed that the DOI resolves to the official SPIE Digital Library article URL. Crossref currently lists a single author and no
     affiliation.
 surv-shi2026-ai-tcm-clinical-research:
-  summary_en: 'Qiao Shi, Meixia Wang, Yanxin Wang, Zhifeng Hou, Nannan Qian, Ningshu Shao and Wenming Yang (corresponding author) published this article in Chinese Archives of Traditional Chinese Medicine 2026, 44(9): 14–18 (DOI 10.13193/j.issn.1673-7717.2026.09.003). The official journal pages describe it as a discussion of the value of artificial intelligence for ideas and methods in TCM clinical research, covering the background, feasibility and advantages of combining AI with TCM clinical research, and applications in clinical data collection and organization, assisted diagnosis and treatment-plan optimization. The authors are affiliated with the First Affiliated Hospital of Anhui University of Chinese Medicine and the Graduate School of Anhui University of Chinese Medicine. The article appears in the Digital Traditional Chinese Medicine section, with a publication date of 10 September 2026 and an online date of 20 October 2026. This update opened the official CAST journal platform pages,
-    which include the full author list, abstract, DOI, volume, issue, pages and dates.'
+  summary_en: Shi Qiao and colleagues review AI applications in clinical research on Chinese medicine. The article can guide readers through data preparation, analysis and evaluation.
+  name_en: Applications of AI in clinical research on Chinese medicine
+  orgs_en:
+  - First Affiliated Hospital of Anhui University of Chinese Medicine
+  - Anhui University of Chinese Medicine
 consensus-csco2026-mpe-tcm-wm:
-  summary_en: 'The Chinese Society of Clinical Oncology (CSCO) Committee on Integrated Traditional Chinese and Western Medicine published the Expert Consensus on the Diagnosis and Treatment of Malignant Pleural Effusion with Integrated Traditional Chinese and Western Medicine in Chinese Archives of Traditional Chinese Medicine 2026, 44(9): 251–258 (DOI 10.13193/j.issn.1673-7717.2026.09.047). The official journal abstract states that malignant pleural effusion (MPE) is a common complication of advanced cancers such as lung, breast and ovarian cancer and malignant lymphoma, with median survival of about 3–12 months, and that current modern-medical interventions are mostly palliative, with high recurrence and unstable efficacy. The consensus aims to standardize integrated care by combining standard modern medical management with TCM pattern differentiation and holistic regulation, in order to improve clinical outcomes. It appears in the Expert Consensus and Guidelines section, with a publication
-    date of 10 September 2026 and an online date of 20 October 2026. This update opened the official CAST journal platform pages, which include the responsible body, abstract, DOI, volume, issue, pages and dates.'
+  summary_en: An expert committee of the Chinese Society of Clinical Oncology published this consensus on malignant pleural effusion. For question-answering research, it offers passages whose scope and attribution can be checked.
+  name_en: Expert consensus on integrative care for malignant pleural effusion
+  orgs_en:
+  - Integrative Medicine Expert Committee, Chinese Society of Clinical Oncology
 zzyz-wu2026-pattern-hallucination:
-  summary_en: 'Qinwei Wu, Yuzhu Gao, Xingyue Gou, Junyu Yao, Chuangan Zhou, Zhengchun Xue, Zhirong Xu, Xinlin Chen and Dong Cao published this study in Journal of Traditional Chinese Medicine 2026, 67(17): 1845–1852 (DOI 10.13288/j.11-2166/r.2026.17.008), comparing automatic methods for detecting pattern hallucinations of large language models in TCM syndrome differentiation. The official National Science and Technology Journal Platform page (marked OA) states that the authors built 598 standardized cases from published core-journal medical records, obtained 2,990 pattern outputs from five Chinese LLMs, and used two licensed TCM physicians, with a senior adjudicator, to annotate the 598 outputs of Qwen3-Next-80B-A3B-Thinking. They compared semantic similarity of pattern texts (Method A), a weighted Jaccard threshold on syndrome elements (Method B), and a machine-learning classifier combining syndrome-element differences and semantic features (Method C). The multilayer perceptron in Method
-    C performed best (AUROC 0.933, PR-AUC 0.951, F1 0.871, sensitivity 0.857, specificity 0.846). Under a unified DeepSeek-R1 element-extraction plus MLP framework, estimated pattern-hallucination rates of the five LLMs ranged from 56.0% to 77.4%. Funding includes the National Key R&D Program (2023YFC3503002). This update opened the official platform record and the DOI resolver page, which include the author list, bilingual abstracts, volume, issue, pages and DOI. The platform page does not list a precise publication day, so only the year 2026 is recorded.'
+  summary_en: Wu Qinwei and colleagues sent 598 cases to five models, yielding 2,990 outputs. For comparison with automated checks, clinicians assessed 598 outputs from Qwen3-Next-80B-A3B-Thinking. Name the model that supplied the human reference set when comparing semantic similarity, rules and classification. The same annotations cannot stand in for the other four models.
+  name_en: Comparing automated checks for unsupported Chinese medicine pattern labels
+  orgs_en:
+  - Guangzhou University of Chinese Medicine
 news-202606-four-tcm-national-standards:
   summary_en: 'On 30 June 2026 the State Administration for Market Regulation (SAMR) announced that four national TCM standards, proposed and administered by the National Administration of Traditional Chinese Medicine and approved by SAMR (Standardization Administration of China), would take effect on 1 July 2026: Basic Theory Terminology of Traditional Chinese Medicine (GB/T 20348-2026); TCM Diagnostic Vocabulary Part 1: Tongue Manifestations (GB/T 47335.1-2026); TCM Diagnostic Vocabulary Part 2: Pulse Manifestations (GB/T 47335.2-2026); and Specification for Quality Control in Traditional Chinese Medicine Clinical Trials (GB/T 47336-2026). The official notice states that the terminology standard updates the term framework and English translations; the two diagnostic-vocabulary standards define tongue and pulse terms with Chinese and English names, definitions and schematic figures; and GB/T 47336-2026 is the first national standard for quality control of TCM clinical research, covering
     the full trial process, a three-level quality-control mechanism, differentiated responsibilities for registration and non-registration studies, and TCM-specific requirements such as consistency of syndrome diagnosis and standardized collection of the four examinations. This update opened the first-party SAMR news page and the official national standard pages for GB/T 47336-2026, which record issuance on 31 March 2026, implementation on 1 July 2026, and current status. The other three standards are cited from the SAMR notice; their individual standard-detail pages were not opened tonight.'
 surv-guo2026-llm-tcm-diagnosis:
-  summary_en: 'Guo Yi, Zhao Shuang, Chen Jing, Shi Yan and Li Jing published this review in Chinese Archives of Traditional Chinese Medicine, 2026, 44(11): 10-13 (DOI 10.13193/j.issn.1673-7717.2026.11.003). The authors are affiliated with Shenyang Polytechnic College, Liaoning University of Traditional Chinese Medicine and its affiliated hospital (corresponding emails shiyan@lnutcm.edu.cn and lijing86826@163.com). The paper surveys the status, prospects, challenges and outlook of large AI models in TCM diagnosis and treatment, arguing that such models can mine knowledge from large, complex TCM data, support precise syndrome differentiation and personalized medication, and show promise for the four examinations, pattern differentiation and preventive treatment, while being constrained by data quality, annotation heterogeneity, ethics and privacy, and the difficulty of integrating technology with humanistic care. The authors call for better knowledge representation in TCM-specific models,
-    a big-data standards system and an interpretability framework. This update opened the journal’s official editorial platform page, including the full author list, affiliations, Chinese and English abstracts and DOI, and the official China DOI resolution page, whose title, authors and DOI match and which records registration on 20 November 2026. The editorial platform also displayed “published / online” dates of 6 November 2025, which is inconsistent with the formal 2026, 44(11) citation and the DOI registration date; that discrepancy is recorded here, and the catalog date follows the formal issue (2026.11). The CAST society journal platform returned HTTP 504 tonight and was not opened.'
+  summary_en: Guo Yi and colleagues review the use of large models in Chinese medicine consultations and diagnosis. The article first appeared online in 2025 and was assigned to the November 2026 issue.
+  name_en: Large language models in Chinese medicine consultations and diagnosis
+  orgs_en:
+  - Shenyang Polytechnic College
+  - Liaoning University of Traditional Chinese Medicine
+  - Affiliated Hospital of Liaoning University of Traditional Chinese Medicine
 zzyz-cui2026-efficacy-eval-path:
-  summary_en: 'Cui Hongyan, Feng Yuhan, Li Rui, Liu Yanan, Zhao Ruixia and Shao Mingyi published this methodological paper in Journal of Traditional Chinese Medicine, 2026, 67(20): 2149-2154 (DOI 10.13288/j.11-2166/r.2026.20.001), from the First Affiliated Hospital of Henan University of Chinese Medicine and Henan University of Chinese Medicine. Addressing limits of current TCM efficacy evaluation in capturing individualization, holism and complexity, the authors propose a path that integrates big data, artificial intelligence, omics and bioinformatics: a high-dimensional dynamic data foundation from real-world data, multi-omics and smart-device monitoring; dynamic, self-referenced efficacy evaluation using digital twins, symptom networks and reinforcement learning; systems-biology analysis of herbal-formula synergy with dynamic omics and deep learning; and stronger real-world evidence through target-trial emulation, causal inference and incremental model updating. This update opened the
-    official National Science and Technology Journal Platform page, including title, authors, affiliations, the full English abstract, keywords and DOI; the Chinese abstract was not expanded on the static page. The official China DOI resolution page matches the title, authors and DOI and records registration on 14 October 2026, consistent with the already catalogued paper in the same issue (DOI 2026.20.002). Crossref did not index this DOI tonight.'
+  summary_en: Cui Hongyan and colleagues consider longitudinal records, device measurements and molecular data in outcome research, distinguishing individual trajectories from group averages.
+  name_en: Linking longitudinal data to outcomes research in Chinese medicine
+  orgs_en:
+  - First Affiliated Hospital of Henan University of Chinese Medicine
+  - Henan University of Chinese Medicine
 zzyz-zhanghl2026-gbt47336-interpret:
-  summary_en: 'Zhang Haoling, Wang Leping, Gao Rui, Gao Yanling, Ren Guanhua, Qiu Panbo, Wang Yiming, Li Qingna, Qian Zhenzhen, Zhang Guoai and Dai Xinyue published this commentary in Journal of Traditional Chinese Medicine, 2026, 67(20): 2173-2178 (DOI 10.13288/j.11-2166/r.2026.20.005). Affiliations include the China Academy of Chinese Medical Sciences and its Xiyuan Hospital, a technology firm, the National Center for Standards Evaluation, the China National Institute of Standardization, China Beijing Tongrentang Group and China Resources Sanjiu. The paper treats GB/T 47336-2026, Specification for Quality Control in Traditional Chinese Medicine Clinical Trials, as the first national standard in this field, interpreting its scope, graded quality-control system, TCM-specific requirements, responsible entities, personnel duties, quality-control plans, critical nodes and archive management, and discussing implementation paths such as institutional pilots, training, multi-party supervision
-    and feedback, as well as challenges including resource costs, difficulty in applying TCM-specific controls, and shortages of interdisciplinary talent. This update opened the official National Science and Technology Journal Platform page, including title, authors, affiliations, the full English abstract, keywords and DOI; the Chinese abstract was not expanded on the static page. The official China DOI resolution page matches the title and DOI and records registration on 14 October 2026. Crossref did not index this DOI tonight. This article complements the catalogued news item on the four national standards and does not duplicate the standard text itself.'
+  summary_en: Zhang Haoling and colleagues interpret GB/T 47336–2026, covering review responsibilities, checkpoints, documentation, archiving and preparations for institutional pilots.
+  name_en: Reading the Chinese medicine clinical research quality control standard
+  orgs_en:
+  - China Academy of Chinese Medical Sciences
+  - Xiyuan Hospital, China Academy of Chinese Medical Sciences
+  - National Center for Technical Review of Standards
+  - China National Institute of Standardization
 course-gzucm-tcm-english-advanced:
   summary_en: Guangzhou University of Chinese Medicine offers the MOOC Advanced English for Traditional Chinese Medicine, taught by Su Hong, Liu Shuai shuai, Zhang Xiaohu, Pan Jiejing and Shi Guoqi, on both the National Smart Education Platform for Higher Education and XuetangX. The national platform page lists XuetangX as the offering platform, a term from 1 September 2026 to 1 January 2027, and a page update date of 5 December 2026. The course description says it builds on Introductory English for TCM and covers Chinese materia medica, formulas, the four examinations, syndrome differentiation, case studies of treatment principles and methods, and health-preservation topics, in six chapters and 17 units, with required reading and platform Q&A in addition to the videos. The XuetangX page title is “中医英语进阶 - 广州中医药大学 - 学堂在线” and describes the course as using English to teach TCM theory, diagnosis, herbs and formulas for learners in China and abroad. This update opened both official course pages,
     whose titles and school names match. This is a formal university course, not a promotional short video. No video files were downloaded.
@@ -6100,9 +6323,15 @@ surv-song2026-llm-traditional-medicine:
 surv-honghuisi2026-multimodal-kg:
   summary_en: 'Hong Huisi et al., Lishizhen Medicine and Materia Medica Research 2026, 37(17): review of multimodal deep learning applied to TCM academic knowledge graphs for intelligent inheritance (2015–2025).'
 surv-zhaoxinyan2026-ai-tcm-paradigm:
-  summary_en: 'Zhao Xinyan et al., Global Traditional Chinese Medicine 2026, 19(6): review of AI in TCM, covering LLMs, knowledge graphs and a layered path from data-driven to human–machine collaborative paradigms.'
+  summary_en: Zhao Xinyan and colleagues review the shift from data-driven AI to collaboration with clinicians and examine where professional review is needed in Chinese medicine workflows.
+  name_en: From data-driven AI to collaboration with clinicians in Chinese medicine
+  orgs_en:
+  - Dongzhimen Hospital, Beijing University of Chinese Medicine
 surv-mengqingqi2026-digital-syndrome:
-  summary_en: 'Meng Qingqi et al., Journal of Instrumental Analysis 2026, 45(6): review of AI in the TCM syndrome differentiation and treatment system, from multimodal four-diagnosis fusion to prescription recommendation and generation.'
+  summary_en: Meng Qingqi and colleagues review methods for integrating examination data, tracking patterns over time and studying relationships between patterns and formulas.
+  name_en: Modelling changes in Chinese medicine patterns over time
+  orgs_en:
+  - Northeastern University, China
 course-gzucm-internal:
   summary_en: Guangzhou University of Chinese Medicine 《中医内科学》 open course on XuetangX, mirrored on chinaooc.com.cn (Wu Wei et al.); current term 23 Jul 2026 – 12 Jan 2027.
 course-lnutcm-acupuncture:
@@ -6285,7 +6514,8 @@ paper-zhangz2026-foundation-tongue-diagnosis:
 paper-xiongw2026-classical-formula-screening:
   summary_en: 'Xiong W et al. (J Tradit Chin Med, 5 Dec 2026, PMC13878434): Intelligent screening model for new drug development from classical TCM formulas based on a triple-chain and triple-integration framework.'
 surv-pangeyan2026-tcm-llm-to-agent-lzu:
-  summary_en: 'Pan G, Zhou X et al. (J Lanzhou Univ Med Sci, Aug 2026): Chinese review on TCM clinical decision support evolving from large language models to intelligent agents.'
+  summary_en: Pan Geyan and colleagues review the move from question answering to clinical support agents in Chinese medicine, including multistep tasks, external resources and human review. Log the input, tool call, tool response and final answer. An acceptable answer can conceal errors earlier in the process.
+  name_en: From language models to clinical support agents in Chinese medicine
 surv-zhaoj2026-tcm-new-drugs-regulatory-apsb:
   summary_en: 'Zhao J et al. (Acta Pharm Sin B, 29 May 2026, OA, PMC13366319): Critical review of registration and regulation of TCM and natural medicine new drugs in China (2021–2025).'
 surv-dus2026-biosensors-tcm-chinmed:

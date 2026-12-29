@@ -33,7 +33,7 @@
 | 2026 | 研究 | xli-025/SushanAIDD | [代码](<https://github.com/xli-025/SushanAIDD>) |
 | 2026 | 综述 | 潘格言、周雪忠等 2026：中医临床辅助诊疗技术发展与展望：从大语言模型到智能体（兰州大学学报·医学版） | [论文](<https://cjournal.hep.com.cn/1000-2812/CN/10.13885/j.issn.2097-681X.T20260032>) · [DOI](<https://doi.org/10.13885/j.issn.2097-681X.T20260032>) |
 | 2026 | 综述 | LLM-Based Multi-Agent Systems for Clinical Workflows（ACL 2026，邻近） | [DOI](<https://doi.org/10.18653/v1/2026.acl-long.2123>) |
-| 2026 | 综述 | Agentic and Knowledge-Grounded LLMs in TCM（预注册） | [来源](<https://doi.org/10.17605/osf.io/kq8jx>) |
+| 2026 | 综述 | 中医智能体与知识增强大模型（OSF 证据图谱预注册） | [来源](<https://api.datacite.org/dois/10.17605/osf.io/kq8jx>) |
 | 2026 | 研究 | TCM-Agent | [论文](<https://doi.org/10.1016/j.jpha.2026.101581>) · [代码](<https://github.com/AITCM/TCM-Agent>) |
 | 2026 | 研究 | 证伪导向的可审计辨证协议 | [论文](<https://arxiv.org/abs/2610.18298>) |
 | 2026 | 研究 | Learning from Expert-Corrected Misdiagnoses: A Self-Evolving Consultation Agent for Traditional Chinese Medicine after Failed Treatment | [论文](<https://arxiv.org/abs/2610.40663>) |

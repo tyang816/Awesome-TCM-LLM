@@ -1889,7 +1889,7 @@
       "name": "TCM-R1",
       "year": 2026,
       "venue": "APWeb-WAIM 2025",
-      "summary_zh": "通过GRPO增强中医推理能力的大模型",
+      "summary_zh": "TCM-R1 研究如何用组相对策略优化（GRPO）改进中医任务表现。会议在 2025 年举行，正式论文章节在 2026 年出版，页码为 322–337。",
       "orgs": [
         "西南大学"
       ],
@@ -1897,11 +1897,24 @@
         "model"
       ],
       "links": {
-        "论文": "https://link.springer.com/chapter/10.1007/978-981-95-5640-3_21"
+        "会议记录": "https://apweb2025.sau.edu.cn/Research_Papers.html",
+        "Crossref": "https://api.crossref.org/works/10.1007/978-981-95-5640-3_21",
+        "论文": "https://link.springer.com/chapter/10.1007/978-981-95-5640-3_21",
+        "DOI": "https://doi.org/10.1007/978-981-95-5640-3_21"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-29",
+      "paper_title": "TCM-R1: Enhancing the Traditional Chinese Medicine Capabilities of Large Language Models Through Group Relative Policy Optimization",
+      "authors": [
+        "Weiwei He",
+        "Song Yu",
+        "Li Li",
+        "Shiyi Lin",
+        "Qi Zhang"
+      ],
+      "doi": "10.1007/978-981-95-5640-3_21",
+      "pages": "322-337"
     },
     {
       "id": "tcmchat",
@@ -3181,7 +3194,7 @@
       "name": "中医药标准知识问答系统",
       "year": 2025,
       "venue": "数据分析与知识发现",
-      "summary_zh": "检索增强技术构建中医药标准知识问答系统的探索与实践",
+      "summary_zh": "海佳丽等研究怎样从中医药标准中检索相关条文，再让模型据此回答问题。文章提供了检查标准版本与回答依据的思路。",
       "orgs": [
         "中国中医科学院等"
       ],
@@ -3189,11 +3202,24 @@
         "rag"
       ],
       "links": {
+        "原刊": "https://manu44.magtech.com.cn/Jwk_infotech_wk3/CN/10.11925/infotech.2096-3467.2024.0747",
         "DOI": "https://doi.org/10.11925/infotech.2096-3467.2024.0747"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于检索增强的中医药标准知识问答系统构建探索与实践",
+      "authors": [
+        "海佳丽",
+        "汪润",
+        "袁良志",
+        "张凯睿",
+        "邓文萍",
+        "肖勇",
+        "周涛",
+        "常凯"
+      ],
+      "doi": "10.11925/infotech.2096-3467.2024.0747"
     },
     {
       "id": "dual-channel-ka-sdt",
@@ -3771,7 +3797,8 @@
         "paper-pmid-40176367",
         "paper-pmid-39253696",
         "paper-cfhr-tcm",
-        "tcm-ds"
+        "tcm-ds",
+        "person-wang-guangyu"
       ]
     },
     {
@@ -4366,26 +4393,50 @@
       "name": "中医药大模型知识增强方法",
       "year": 2024,
       "venue": "计算机科学与探索",
-      "summary_zh": "面向中医药大模型的知识增强方法，基于约十万首经典方剂构建图谱并保持方剂结构性",
+      "summary_zh": "吉祥宇等用约十万首经典方剂构建知识图谱，研究怎样在给语言模型补充知识时保留一首方剂内部的结构。",
       "orgs": [
-        "天津大学"
+        "天津大学",
+        "天津中医药大学",
+        "天津中医药大学第一附属医院",
+        "天大智图（天津）科技有限公司"
       ],
       "tags": [
         "kg"
       ],
       "links": {
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120241002466389",
+        "原刊": "http://fcst.ceaj.org/CN/10.3778/j.issn.1673-9418.2407082",
         "DOI": "https://doi.org/10.3778/j.issn.1673-9418.2407082"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-29",
+      "paper_title": "面向中医药大模型的知识增强方法研究",
+      "authors": [
+        "吉祥宇",
+        "王鑫",
+        "张鹤译",
+        "孟昭鹏",
+        "张俊华",
+        "庄朋伟",
+        "贾勇哲",
+        "徐大为"
+      ],
+      "doi": "10.3778/j.issn.1673-9418.2407082",
+      "pages": "2616-2629",
+      "volume": "18",
+      "issue": "10",
+      "related_ids": [
+        "person-jia-yongzhe",
+        "person-zhuang-pengwei"
+      ]
     },
     {
       "id": "njucm-tcm-eval",
       "name": "中医标准化评估基准",
       "year": 2024,
       "venue": "南京中医药大学学报",
-      "summary_zh": "覆盖13个学科共29506道题的中医测评基准，系统评测3个通用模型与5个中文医疗模型",
+      "summary_zh": "曹露等从标准化考试与教材中整理出 13 个学科的 29,506 道题，比较 3 个通用模型和 5 个中文医疗模型。",
       "orgs": [
         "成都中医药大学"
       ],
@@ -4393,18 +4444,22 @@
         "benchmark"
       ],
       "links": {
+        "原刊": "https://xb.njucm.edu.cn/cn/article/doi/10.14148/j.issn.1672-0482.2024.1383",
+        "论文首页": "https://xb.njucm.edu.cn/cn/article/pdf/preview/10.14148/j.issn.1672-0482.2024.1383.pdf#page=1",
         "DOI": "https://doi.org/10.14148/j.issn.1672-0482.2024.1383"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-29",
+      "paper_title": "大语言模型在中医领域的标准化评估",
+      "doi": "10.14148/j.issn.1672-0482.2024.1383"
     },
     {
       "id": "njucm-rag-qa",
       "name": "中医药问答大语言模型",
       "year": 2024,
       "venue": "南京中医药大学学报",
-      "summary_zh": "RAG 结合 P-Tuning v2 微调的中医药问答大模型（ChatGLM2-6B）",
+      "summary_zh": "张玉铭等将外部文献检索与 ChatGLM2-6B 结合，用 P-Tuning v2 调整回答中医药问题的方式。",
       "orgs": [
         "南京中医药大学"
       ],
@@ -4412,11 +4467,22 @@
         "rag"
       ],
       "links": {
+        "原刊": "https://xb.njucm.edu.cn/article/doi/10.14148/j.issn.1672-0482.2024.1375",
         "DOI": "https://doi.org/10.14148/j.issn.1672-0482.2024.1375"
       },
       "type": "resource",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于检索增强生成技术的中医药问答大语言模型的构建",
+      "authors": [
+        "张玉铭",
+        "李红岩",
+        "郎许锋",
+        "周作建",
+        "凌云",
+        "王子琰"
+      ],
+      "doi": "10.14148/j.issn.1672-0482.2024.1375"
     },
     {
       "id": "gpt4-tcm-postgrad",
@@ -6631,32 +6697,46 @@
       "name": "李欣桐 et al. 2024: 中医药领域大语言模型的研究进展与应用前景",
       "year": 2024,
       "venue": "南京中医药大学学报",
-      "summary_zh": "中文综述：中医药 LLM 研究过程、前沿技术（提示工程/RAG/RLHF）与应用前景",
+      "summary_zh": "李欣桐等梳理中医药大语言模型的研究路径，讨论提示设计、外部知识检索和基于人类反馈的训练怎样用于不同任务。",
       "tags": [
         "survey"
       ],
       "links": {
+        "原刊": "https://xb.njucm.edu.cn/cn/article/doi/10.14148/j.issn.1672-0482.2024.1393",
         "DOI": "https://doi.org/10.14148/j.issn.1672-0482.2024.1393"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "中医药领域大语言模型的研究进展与应用前景",
+      "doi": "10.14148/j.issn.1672-0482.2024.1393"
     },
     {
       "id": "surv-su2024",
       "name": "苏尤丽 et al. 2024: 人工智能在中医诊疗领域的研究综述",
       "year": 2024,
       "venue": "计算机工程与应用",
-      "summary_zh": "中文综述：专家系统→机器学习→深度学习三阶段中医 AI 诊疗发展与挑战",
+      "summary_zh": "苏尤丽等沿专家系统、机器学习与深度学习三条技术路线回顾中医诊疗研究，讨论知识表达和数据质量的变化。",
       "tags": [
         "survey"
       ],
       "links": {
+        "原刊": "http://cea.ceaj.org/CN/10.3778/j.issn.1002-8331.2312-0400",
         "DOI": "https://doi.org/10.3778/j.issn.1002-8331.2312-0400"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-02"
+      "verified_at": "2026-12-29",
+      "paper_title": "人工智能在中医诊疗领域的研究综述",
+      "authors": [
+        "苏尤丽",
+        "胡宣宇",
+        "马世杰",
+        "张雨宁",
+        "阿布都克力木·阿布力孜",
+        "哈里旦木·阿布都克里木"
+      ],
+      "doi": "10.3778/j.issn.1002-8331.2312-0400"
     },
     {
       "id": "surv-song2024",
@@ -9582,21 +9662,21 @@
       "type": "dataset",
       "year": 2025,
       "section": "临床结构化 / 处方",
-      "summary_zh": "按症状找针灸文献中的选穴记录，可回查出处和证据类型。AcuiQ 原创说明标注 CC BY 4.0。协议汇编可署名分析，但条款限制整库或大部分记录再发布，引用文献的权利另核。",
+      "summary_zh": "AcuiQ 可按症状查找针灸研究中的选穴记录，再回到各篇文献核对研究人群与证据类型。项目对原创说明和整库汇编规定了不同的使用方式。",
       "tags": [
         "tool",
         "prescription",
         "product"
       ],
       "links": {
+        "条款": "https://acuiq.com/terms",
         "网站": "https://acuiq.com",
-        "MCP": "https://acuiq.com/api/mcp",
-        "API": "https://acuiq.com/openapi.json",
         "数据": "https://acuiq.com/wiki/research/conformance",
-        "条款": "https://acuiq.com/terms"
+        "MCP": "https://acuiq.com/api/mcp",
+        "API": "https://acuiq.com/openapi.json"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "access": "public-portal",
       "license_note": "AcuiQ terms dated 2026-12-03 distinguish original prose, compilation and cited sources. Do not apply the prose licence to the whole database.",
       "access_checked_at": "2026-12-26"
@@ -9608,18 +9688,18 @@
       "year": 2022,
       "section": "知识图谱",
       "title_zh": "TCM-QG 中医文献问题生成（CHIP2020）",
-      "summary_zh": "用于从中医文献生成问题。旧目录列出 3,500 篇文献，每篇 1 至 4 对问答，本次未能复核数量。天池有目录入口，文件和许可待核。",
+      "summary_zh": "阿里云天池保留了“中医文献问题生成数据集”的目录页。旧目录链接已失效，文件规模、版本与许可尚待核对。",
       "tags": [
         "kg",
         "corpus"
       ],
       "links": {
+        "天池条目": "https://tianchi.aliyun.com/dataset/86895",
         "数据": "https://tianchi.aliyun.com/dataset/dataDetail?dataId=86895",
-        "资料": "http://openkg.cn/dataset/tcm-qg",
-        "天池条目": "https://tianchi.aliyun.com/dataset/86895"
+        "资料": "http://openkg.cn/dataset/tcm-qg"
       },
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "access": "catalog-public-fulltext-unverified",
       "license_note": "The legacy listing reported CC BY-NC 2.0. The OpenKG certificate check failed. Verify current terms with the provider.",
       "access_checked_at": "2026-12-27"
@@ -10532,20 +10612,34 @@
     },
     {
       "id": "survey-agentic-tcm-osf",
-      "name": "Agentic and Knowledge-Grounded LLMs in TCM（预注册）",
+      "name": "中医智能体与知识增强大模型（OSF 证据图谱预注册）",
       "year": 2026,
       "date": "2026.07",
-      "summary_zh": "2026 年 7 月在 OSF 登记的综述计划，准备从证据图谱、文本挖掘和能不能用到临床上，看中医里的智能体和带知识的大模型。综述还在做。",
+      "summary_zh": "这项 OSF 预注册计划结合证据图谱与文本挖掘，梳理中医智能体和利用外部知识的大模型，并考察它们离实际应用还有哪些验证环节。计划里写明的研究范围可以核对。论文数量、应用成熟度和评价结论要等完成版报告，并确认是否沿用同一方案。",
       "tags": [
         "survey",
-        "agent"
+        "agent",
+        "preregistration"
       ],
       "links": {
-        "预注册": "https://doi.org/10.17605/osf.io/kq8jx"
+        "DataCite": "https://api.datacite.org/dois/10.17605/osf.io/kq8jx",
+        "预注册": "https://doi.org/10.17605/osf.io/kq8jx",
+        "OSF": "https://osf.io/u2nbr"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-03"
+      "verified_at": "2026-12-29",
+      "paper_title": "Agentic and Knowledge-Grounded Large Language Models in Traditional Chinese Medicine: A Systematic Evidence Map, Text-Mining Analysis, and Translational Readiness Review",
+      "authors": [
+        "Sun Yueli"
+      ],
+      "doi": "10.17605/osf.io/kq8jx",
+      "venue": "OSF Registries",
+      "publication_stage": "preregistration",
+      "registered_at": "2026-07-30",
+      "registration_parent": "https://osf.io/u2nbr",
+      "registration_license": "CC0-1.0",
+      "verification_scope": "registry-metadata"
     },
     {
       "id": "ds-tcm-robustsdt",
@@ -12470,38 +12564,69 @@
     {
       "id": "surv-pan2026-agent",
       "same_publication_as": "surv-pangeyan2026-tcm-llm-to-agent-lzu",
-      "name": "从大语言模型到智能体（兰州大学学报医学版综述）",
+      "name": "中医临床辅助诊疗技术发展与展望：从大语言模型到智能体",
       "year": 2026,
       "date": "2026.08",
-      "summary_zh": "以「大模型→智能体」演进为主线的中医临床辅助诊疗中文系统综述，梳理研究进展、关键问题与方向（兰州大学学报(医学版) 2026;52(4):49-57）",
+      "summary_zh": "潘格言等梳理中医临床辅助系统从问答模型到智能体的变化，讨论系统如何组织多步任务、调用外部资料和交回医生复核。",
       "tags": [
         "survey",
         "agent"
       ],
       "links": {
+        "原刊": "https://lzyx.cbpt.cnki.net/portal/journal/portal/client/paper/06def77c2c2bc1c13ede0d420916beb3",
         "DOI": "https://doi.org/10.13885/j.issn.2097-681X.T20260032"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-03",
-      "venue": "兰州大学学报(医学版)"
+      "verified_at": "2026-12-29",
+      "venue": "兰州大学学报(医学版)",
+      "paper_title": "中医临床辅助诊疗技术发展与展望：从大语言模型到智能体",
+      "authors": [
+        "潘格言",
+        "董鑫",
+        "唐聚贤",
+        "张润顺",
+        "张磊",
+        "刘保延",
+        "郭伟",
+        "曲志成",
+        "诸强",
+        "王瑞平",
+        "林威",
+        "周雪忠"
+      ],
+      "doi": "10.13885/j.issn.2097-681X.T20260032",
+      "pages": "49-57",
+      "volume": "52",
+      "issue": "4"
     },
     {
       "id": "surv-wang2026-shanghai",
       "name": "人工智能驱动下的中医智能诊疗研究进展与挑战",
       "year": 2026,
       "date": "2026.01",
-      "summary_zh": "以中医辨治六步程式为骨架的全链路（四诊-辨证-处方-疗效预测）中文综述，对照监督/无监督/强化/深度学习范式（上海中医药杂志 2026;60(1)）",
+      "summary_zh": "王衍鸿等按中医诊疗流程梳理四诊信息处理、辨证、处方与疗效预测，比较不同学习方法适合回答的问题。",
       "tags": [
         "survey"
       ],
       "links": {
+        "原刊": "https://shzyyzz.shzyyzz.com/zh/article/doi/10.16305/j.1007-1334.2026.z20250609004/",
         "DOI": "https://doi.org/10.16305/j.1007-1334.2026.z20250609004"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-03",
-      "venue": "上海中医药杂志"
+      "verified_at": "2026-12-29",
+      "venue": "上海中医药杂志",
+      "paper_title": "人工智能驱动下的中医智能诊疗研究进展与挑战",
+      "authors": [
+        "王衍鸿",
+        "杨新",
+        "杨蕴",
+        "崔骥",
+        "张戈",
+        "田建辉"
+      ],
+      "doi": "10.16305/j.1007-1334.2026.z20250609004"
     },
     {
       "id": "surv-an2026-mllm",
@@ -12766,34 +12891,58 @@
       "id": "surv-wang2026-zhfyx",
       "name": "人工智能赋能中医数字化诊断：现状与挑战（中华中医药学刊）",
       "year": 2026,
-      "summary_zh": "短文，写人工智能在中医数字化诊断里能做什么，也写了数据质量、说得清说不清、以及和中医理论怎么接上。刊在《中华中医药学刊》。",
+      "summary_zh": "文章讨论中医数字化诊断中的数据质量、模型解释和理论衔接问题，适合用来梳理数据采集与验证之间的关系。",
       "tags": [
         "survey"
       ],
       "links": {
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120260300387172",
         "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.01.004"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-03",
-      "venue": "中华中医药学刊"
+      "verified_at": "2026-12-29",
+      "venue": "中华中医药学刊",
+      "paper_title": "人工智能赋能中医数字化诊断：现状与挑战",
+      "authors": [
+        "王玉曼",
+        "孙润雪",
+        "刘晓雨",
+        "李花",
+        "薛滨清",
+        "张心千",
+        "李京璠",
+        "李润泽",
+        "杜艳茹"
+      ],
+      "doi": "10.13193/j.issn.1673-7717.2026.01.004"
     },
     {
       "id": "surv-jiao2025-sizhen",
       "name": "人工智能实现中医四诊的发展现状、问题及解决路径（中华中医药学刊）",
       "year": 2025,
-      "summary_zh": "从望、闻、问、切看人工智能做中医四诊走到哪。望诊用摄像头拍面、舌、舌下、唇和眼睛，结合分割和颜色模型做量化；闻诊采集异常声音和气味，用神经网络和电子鼻做分析。刊在《中华中医药学刊》2025年第43卷第11期。",
+      "summary_zh": "焦逸等从望、闻、问、切四类信息出发，比较图像、声音、气味、问诊记录和脉象如何采集与分析，并讨论标准不统一带来的困难。",
       "tags": [
         "survey",
         "multimodal"
       ],
       "links": {
-        "论文": "https://www.sinomed.ac.cn/article.do?ui=2026106036"
+        "原刊": "https://zyhs.cbpt.cnki.net/portal/journal/portal/client/paper/02480ab8353e44b7f9fe91ea6b15b59b",
+        "论文": "https://www.sinomed.ac.cn/article.do?ui=2026106036",
+        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2025.11.004"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-10-25",
-      "venue": "中华中医药学刊"
+      "verified_at": "2026-12-29",
+      "venue": "中华中医药学刊",
+      "paper_title": "人工智能实现中医四诊的发展现状、问题及解决路径",
+      "authors": [
+        "焦逸",
+        "何庆勇",
+        "曾凤",
+        "段晓华"
+      ],
+      "doi": "10.13193/j.issn.1673-7717.2025.11.004"
     },
     {
       "id": "surv-lei2025-healthcare-qa",
@@ -12818,33 +12967,55 @@
       "id": "surv-xiao2025-med-llm-zh",
       "name": "医疗领域的大型语言模型综述（智能系统学报，邻近）",
       "year": 2025,
-      "summary_zh": "中文医疗LLM通用综述（训练流程/策略/场景/挑战），与中医LLM综述圈属母子集关系（邻近）",
+      "summary_zh": "肖建力等综述医疗语言模型的训练、适配与应用。文章面向整个医疗领域，可用于对照中医药研究采用的技术与评测方式。",
       "tags": [
         "survey"
       ],
       "links": {
+        "原刊": "https://html.rhhz.net/tis/html/202405003.htm",
         "DOI": "https://doi.org/10.11992/tis.202405003"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-03",
-      "venue": "智能系统学报"
+      "verified_at": "2026-12-29",
+      "venue": "智能系统学报",
+      "paper_title": "医疗领域的大型语言模型综述",
+      "authors": [
+        "肖建力",
+        "许东舟",
+        "王浩",
+        "刘敏",
+        "周雷",
+        "朱林",
+        "顾松"
+      ],
+      "doi": "10.11992/tis.202405003"
     },
     {
       "id": "surv-wang2025-med-llm-sys",
       "name": "医学大语言模型的研发与应用系统综述（智能系统学报，邻近）",
       "year": 2025,
-      "summary_zh": "系统综述129个医学专用LLM（截至2024-06）+4类临床应用研究；系统检索协议方法学可比（邻近）",
+      "summary_zh": "这篇综述整理了截至 2024 年 6 月的 129 个医学专用语言模型，讨论研发与临床应用。其检索方法可用于设计中医药模型综述。",
       "tags": [
         "survey"
       ],
       "links": {
+        "原刊": "https://html.rhhz.net/tis/html/202410020.htm",
         "DOI": "https://doi.org/10.11992/tis.202410020"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-08-03",
-      "venue": "智能系统学报"
+      "verified_at": "2026-12-29",
+      "venue": "智能系统学报",
+      "paper_title": "医学大语言模型的研发与应用系统综述",
+      "authors": [
+        "王璐",
+        "丁慕菲",
+        "周鹤",
+        "何倩倩",
+        "宋江典"
+      ],
+      "doi": "10.11992/tis.202410020"
     },
     {
       "id": "surv-yao2026-ai-hospitals",
@@ -13223,13 +13394,13 @@
       },
       "name": "关幼波肝病诊疗程序（肝病专家系统）",
       "status": "published",
-      "summary_zh": "国内公认最早投入使用的中医名老中医经验计算机诊疗程序（1979.1）。",
+      "summary_zh": "北京中医医院的回顾文章介绍了关幼波肝病诊疗程序的由来，记录了早期研究者怎样把临床专家经验整理成计算机可执行的规则。",
       "tags": [
         "history"
       ],
       "type": "resource",
       "venue": "医院史料：",
-      "verified_at": "2026-08-08",
+      "verified_at": "2026-12-29",
       "year": 1979
     },
     {
@@ -13254,18 +13425,26 @@
     {
       "id": "hist-2008-establishment-of-a-fuzzy-mat",
       "links": {
-        "链接": "http://www.jcimjournal.com/EN/10.3736/jcim20081104"
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/18990336/",
+        "OpenAlex": "https://openalex.org/W4243228711",
+        "原刊旧址": "http://www.jcimjournal.com/EN/10.3736/jcim20081104"
       },
       "name": "Establishment of a fuzzy mathematical model for syndrome differentiation of gastric cancer",
       "status": "published",
-      "summary_zh": "基于临床大样本的胃癌证候模糊数学模型，服务辨证客观化。",
+      "summary_zh": "研究用 769 例胃癌资料建立症状与证型之间的模糊数学关系。不同索引给出的 DOI 有出入，检索时先按题名、作者、卷页和 PMID 核对。PubMed 编号 18990336，2008 年 6 卷 11 期，1117–1121 页。OpenAlex 条目 W4243228711 的题名和卷页与之相符。PubMed 所列 DOI 也出现在另一篇 2009 年论文的记录中。此处仅给题录定位，待原刊确认后再按 DOI 合并。",
       "tags": [
         "history"
       ],
       "type": "resource",
       "venue": "Journal of Chinese Integrative Medicine",
-      "verified_at": "2026-08-08",
-      "year": 2008
+      "verified_at": "2026-12-29",
+      "year": 2008,
+      "paper_title": "Establishment of a fuzzy mathematical model for syndrome differentiation of gastric cancer",
+      "pmid": "18990336",
+      "pages": "1117-1121",
+      "volume": "6",
+      "issue": "11",
+      "verification_scope": "doi-conflict"
     },
     {
       "id": "hist-2008-traditional-chinese-medical-",
@@ -13308,22 +13487,30 @@
     {
       "id": "hist-2023-historical-analysis-of-medic",
       "links": {
-        "DOI": "https://doi.org/10.18926/interdisciplinary/65464"
+        "DOI": "https://doi.org/10.18926/interdisciplinary/65464",
+        "机构库": "https://ousar.lib.okayama-u.ac.jp/en/list/nii_types/Departmental%20Bulletin%20Paper/item/65464",
+        "OpenAlex": "https://openalex.org/W7110850078"
       },
-      "name": "Historical Analysis of Medical Artificial Intelligence Development in China: Research Cent",
+      "name": "从中医专家系统看中国医学人工智能的发展史",
       "status": "published",
-      "summary_zh": "以中医专家系统为中心的中国医学 AI 发展史梳理（二次文献锚点；作者以 DOI 页为准）。",
+      "summary_zh": "秦嶺以中医专家系统为线索，梳理中国医学人工智能的早期发展。查阅时可沿文章引文回到医院、程序和研发人员的历史资料。",
       "tags": [
         "history"
       ],
       "type": "resource",
       "venue": "Interdisciplinary",
       "orgs": [
-        "Okayama University of Science",
         "Okayama University"
       ],
-      "verified_at": "2026-08-08",
-      "year": 2023
+      "verified_at": "2026-12-29",
+      "year": 2023,
+      "paper_title": "Historical Analysis of Medical Artificial Intelligence Development in China: Research Centered on the expert system of traditional Chinese medicine",
+      "authors": [
+        "Ling Qin"
+      ],
+      "doi": "10.18926/interdisciplinary/65464",
+      "pages": "51-60",
+      "volume": "3"
     },
     {
       "id": "hist-2004-ontology-development-for-uni",
@@ -14561,35 +14748,62 @@
     },
     {
       "id": "surv-cai-osf",
-      "name": "Cai R et al. 中医辨证分类范围综述（OSF 预注册）",
+      "name": "中医辨证与分类的大语言模型研究（OSF 范围综述预注册）",
       "year": 2026,
-      "summary_zh": "2026 年 4 月 3 日在 OSF 登记的一份范围综述计划，准备梳理大模型怎样做中医辨证、证素和辨证推理，并按 PRISMA-ScR 来写。综述还在做。",
+      "summary_zh": "这是 2026 年 4 月 3 日在 OSF 登记的范围综述计划，拟梳理大模型如何处理辨证、证型分类和相关推理。这里只能核对研究计划。要引用纳入文献数量、模型表现或结论，还需找到完成版及其检索截止日。",
       "tags": [
-        "survey"
+        "survey",
+        "preregistration"
       ],
       "links": {
-        "DOI": "https://doi.org/10.17605/osf.io/2hyeq"
+        "DataCite": "https://api.datacite.org/dois/10.17605/osf.io/2hyeq",
+        "DOI": "https://doi.org/10.17605/osf.io/2hyeq",
+        "OSF": "https://osf.io/bph3q"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-10-24",
-      "venue": "OSF Registries"
+      "verified_at": "2026-12-29",
+      "venue": "OSF Registries",
+      "paper_title": "A Scoping Review of Intelligent Traditional Chinese Medicine Syndrome Differentiation and Classification Research Based on Large Language Models",
+      "authors": [
+        "Cai Rui"
+      ],
+      "doi": "10.17605/osf.io/2hyeq",
+      "publication_stage": "preregistration",
+      "registered_at": "2026-04-03",
+      "registration_parent": "https://osf.io/bph3q",
+      "registration_license": "EPL-1.0",
+      "verification_scope": "registry-metadata"
     },
     {
       "id": "surv-cong-osf",
-      "name": "Cong H et al. 中医古籍知识挖掘范围综述（OSF 预注册）",
+      "name": "从知识图谱到大语言模型的中医古籍知识挖掘（OSF 范围综述预注册）",
       "year": 2026,
-      "summary_zh": "2026 年 4 月 15 日在 OSF 登记的一份范围综述计划，准备梳理知识图谱、大模型和两者结合的框架怎样从中医古籍里整理知识。综述还在做。",
+      "summary_zh": "2026 年 4 月 15 日登记的范围综述计划，拟比较知识图谱、大语言模型和混合方法在中医古籍知识整理中的用途。核对后续论文时，比较它与登记计划的纳入标准、古籍版本和检索范围。计划中的任务清单不能当作综述结果。",
       "tags": [
-        "survey"
+        "survey",
+        "preregistration"
       ],
       "links": {
-        "DOI": "https://doi.org/10.17605/osf.io/5z367"
+        "DataCite": "https://api.datacite.org/dois/10.17605/osf.io/5z367",
+        "DOI": "https://doi.org/10.17605/osf.io/5z367",
+        "OSF": "https://osf.io/ys38r"
       },
       "type": "survey",
       "status": "published",
-      "verified_at": "2026-10-24",
-      "venue": "OSF Registries"
+      "verified_at": "2026-12-29",
+      "venue": "OSF Registries",
+      "paper_title": "From Knowledge Graphs to Large Language Models: Mapping Intelligent Knowledge Mining in Traditional Chinese Medicine Ancient Texts—A Scoping Review",
+      "authors": [
+        "Huiyuan Cong",
+        "张帆"
+      ],
+      "doi": "10.17605/osf.io/5z367",
+      "publication_stage": "preregistration",
+      "registered_at": "2026-04-15",
+      "registration_parent": "https://osf.io/ys38r",
+      "registration_license": "CC-BY-4.0",
+      "verification_scope": "registry-metadata"
     },
     {
       "id": "pat-cn122529089",
@@ -15482,22 +15696,22 @@
       "name": "广医·岐智",
       "type": "resource",
       "year": 2025,
-      "summary_zh": "**广医·岐智**是中国中医科学院广安门医院的中医医疗服务大模型，支持导诊、预问诊、病历生成和辨证方剂建议，2.0增加智能体医生，并已完成算法备案。",
+      "summary_zh": "广安门医院发布的“广医·岐智”面向导诊、预问诊和病历整理。院方另有 2.0 版本介绍，说明了智能体怎样参与就诊流程。",
       "tags": [
         "model",
         "multimodal",
         "agent"
       ],
       "links": {
+        "新闻": "https://www.gamyy.cn/gzb/news/big/113898.html",
         "官网": "https://www.gamyy.cn/gzb/news/big/110133.html",
-        "网站": "https://www.gamyy.cn/gzb/news/big/114632.html",
-        "新闻": "https://www.gamyy.cn/gzb/news/big/113898.html"
+        "网站": "https://www.gamyy.cn/gzb/news/big/114632.html"
       },
       "orgs": [
         "中国中医科学院广安门医院"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-shuzhi-qihuang",
@@ -15532,37 +15746,42 @@
       "name": "数智本草",
       "type": "resource",
       "year": 2024,
-      "summary_zh": "**数智本草**是天士力与华为云基于盘古语言大模型和盘古药物分子大模型开发的中医药双模态模型，用古籍、方剂和文献支持问答、分子计算与中药研发筛选。",
+      "summary_zh": "天士力和华为云发布的“数智本草”将语言问答与分子计算放在同一项目中，面向中药文献检索、知识整理和药物研发研究。",
       "tags": [
         "model",
         "multimodal",
         "rag"
       ],
       "links": {
-        "官网": "https://www.huawei.com/cn/huaweitech/publication/202503/pioneer-developers-of-huaweicloud",
+        "新闻": "https://www.news.cn/politics/20240509/be28f085474b45fd9d6829766195568d/c.html",
         "网站": "https://tjdsj.tjcac.gov.cn/tjsg/hyzx/202405/t20240523_6632807.html",
-        "新闻": "https://www.news.cn/politics/20240509/be28f085474b45fd9d6829766195568d/c.html"
+        "官网": "https://www.huawei.com/cn/huaweitech/publication/202503/pioneer-developers-of-huaweicloud"
       },
       "orgs": [
         "天士力",
         "华为云"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-yan-kaijing",
+        "person-yang-pengcheng",
+        "person-zhou-shuiping"
+      ]
     },
     {
       "id": "model-tianhe-lingshu",
       "name": "天河·灵枢",
       "type": "resource",
       "year": 2024,
-      "summary_zh": "**天河·灵枢**由国家超算天津中心联合天津中医药大学等研发，1.0面向针灸并配三维穴位数字人，2.0把覆盖范围扩到20余个临床学科。",
+      "summary_zh": "国家超级计算天津中心与天津中医药大学等单位合作开发“天河·灵枢”。院校发布资料区分以针灸为起点的 1.0 和拓展到多个科室的 2.0。",
       "tags": [
         "model",
         "multimodal"
       ],
       "links": {
-        "官网": "https://www.nscc-tj.cn/xwxq.php?id=628",
         "网站": "https://www.tjutcm.edu.cn/info/1047/2084.htm",
+        "官网": "https://www.nscc-tj.cn/xwxq.php?id=628",
         "新闻": "https://www.tjlgbj.gov.cn/tjlgb/system/2025/08/09/030003838.shtml"
       },
       "orgs": [
@@ -15571,38 +15790,45 @@
         "现代中医药海河实验室"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-fu-hao"
+      ]
     },
     {
       "id": "model-rendu-suwen",
       "name": "任度·素问",
       "type": "resource",
       "year": 2025,
-      "summary_zh": "**任度·素问**是传神语联基于任度大模型和自研 moH 混合熵架构的中医模型，提供主动问诊、辨证和方剂建议，并通过信通院中医药大模型 4+ 级评估。",
+      "summary_zh": "传神语联的早期发布稿使用“任度·素问”，现有产品页用“传神素问”。两处都介绍了主动问诊和面向不同用户的服务。",
       "tags": [
         "model"
       ],
       "links": {
+        "发布记录": "https://www.transn.com/mobile/about_us/consult/article/1924766101036437505",
+        "产品页": "https://www.transn.com/ai/suwen",
         "网站": "https://www.transn.com/about_us/consult/article/1965645664716955649"
       },
       "orgs": [
         "传神语联"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-dayi-jingui",
       "name": "大医金匮",
       "type": "resource",
       "year": 2024,
-      "summary_zh": "**大医金匮**是中科闻歌与中国中医科学院联合打造的中医大模型，学习典籍与临床医案，用于辨证推理、治疗方案生成和四诊健康管理。",
+      "summary_zh": "中科闻歌与中国中医科学院合作的“大医金匮”把中医问答、医案和健康管理接在一起。公开材料分别介绍了中医模型和可交互的健康管理平台。",
       "tags": [
         "model",
         "multimodal",
         "kg"
       ],
       "links": {
+        "项目介绍": "https://www.wenge.com/cityMini/site/a/202511/19/details_53_4793.html",
+        "发布报道": "https://www.wenge.com/cityMini/site/a/202511/19/details_53_4862.html",
         "网站": "https://tcm.wenge.com/"
       },
       "orgs": [
@@ -15610,14 +15836,14 @@
         "中国中医科学院"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-zhongsi",
       "name": "仲思",
       "type": "resource",
       "year": 2024,
-      "summary_zh": "**仲思**是招联消费金融联合中山大学、广州中医药大学深圳医院发布的中医垂直大模型，覆盖知识问答、问诊病历生成和方剂推荐，并在深圳社康场景使用。",
+      "summary_zh": "招联的“仲思”与高校和医院合作，面向知识问答和问诊病历生成。发布报道介绍了深圳基层医疗场景中的使用方式。",
       "tags": [
         "model"
       ],
@@ -15630,14 +15856,14 @@
         "广州中医药大学深圳医院"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-xinhuo-zhongguoyao",
       "name": "薪火中国药",
       "type": "resource",
       "year": 2025,
-      "summary_zh": "**薪火中国药**是北京中医药大学牵头建设的中医药教育大模型，覆盖助学、助教、助研、助管和对外传播，并于2026年通过生成式人工智能服务备案。",
+      "summary_zh": "北京中医药大学的“薪火中国药”用于中医药教学和科研。校方发布了教学应用和服务备案资料，可分开核对产品名称、使用场景与时间。",
       "tags": [
         "model"
       ],
@@ -15652,7 +15878,7 @@
         "中国中医药出版社"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-qiyuan",
@@ -15678,21 +15904,21 @@
       "name": "华族本草",
       "type": "resource",
       "year": 2026,
-      "summary_zh": "**华族本草**是贵州医科大学中药全国重点实验室牵头的民族药大模型，以数智岐黄和 Qwen 为底座，融合多民族医药古籍与知识图谱，覆盖成分筛选、配伍、质控和教学。",
+      "summary_zh": "贵州医科大学团队牵头的“华族本草”面向民族药资料，结合古籍与知识图谱，探索成分检索、药材质量研究和教学等用途。",
       "tags": [
         "model",
         "kg"
       ],
       "links": {
-        "官网": "https://www.gmc.edu.cn/info/1059/30300.htm",
-        "新闻": "https://www.news.cn/tech/20260804/f973d6fa9de640328fec0194c63335a3/c.html"
+        "新闻": "https://www.news.cn/tech/20260804/f973d6fa9de640328fec0194c63335a3/c.html",
+        "官网": "https://www.gmc.edu.cn/info/1059/30300.htm"
       },
       "orgs": [
         "贵州医科大学",
         "中药功效成分发掘与利用全国重点实验室"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-bianshi-yunzhongyi",
@@ -15720,7 +15946,7 @@
       "name": "众星·长白岐黄",
       "type": "resource",
       "year": 2025,
-      "summary_zh": "**众星·长白岐黄**是长春中医药大学、吉林工商学院等联合研发的多模态中医药推理大模型，设有家庭健康助手和吉派中医医生助手两个入口。",
+      "summary_zh": "吉林工商学院与长春中医药大学等单位合作研发“众星·长白岐黄”。校方介绍了面向家庭用户和医生的两个使用入口。",
       "tags": [
         "model",
         "multimodal",
@@ -15736,14 +15962,17 @@
         "长春工程学院"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-zhao-jia"
+      ]
     },
     {
       "id": "model-yiyin",
       "name": "伊尹中医经典大模型",
       "type": "resource",
       "year": 2025,
-      "summary_zh": "**伊尹中医经典大模型**由中医在线用医典和经方经验训练，在问诊中展示辨证思路，并在嵩县基层医疗机构提供辅助诊疗。",
+      "summary_zh": "中医在线的伊尹模型以医典和经方经验为主要知识来源。中国中医药网报道了它在嵩县基层医疗机构的使用场景。",
       "tags": [
         "model"
       ],
@@ -15755,34 +15984,34 @@
         "中原药谷"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-gushengtang-brain",
       "name": "固生堂中医大脑",
       "type": "resource",
       "year": 2025,
-      "summary_zh": "**固生堂中医大脑**把国医 AI 分身接入医院信息系统，在病情采集、病历生成、辅助辨证和开方环节给出可溯源的名医思路。",
+      "summary_zh": "固生堂介绍了“中医大脑”怎样接入门诊系统，把病情采集、病历生成和名医经验检索连接起来。",
       "tags": [
         "model",
         "agent"
       ],
       "links": {
-        "官网": "https://www.gstzy.cn/news/detail/10/14076.html",
-        "网站": "https://www.gstzy.cn/news/detail/10/14125.html"
+        "网站": "https://www.gstzy.cn/news/detail/10/14125.html",
+        "官网": "https://www.gstzy.cn/news/detail/10/14076.html"
       },
       "orgs": [
         "固生堂"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-qihuang-wendao",
       "name": "岐黄问道",
       "type": "resource",
       "year": 2023,
-      "summary_zh": "**岐黄问道**是南京大经中医发布的中医垂直大模型，基于千万级知识图谱和临床数据，面向医疗机构做辨证、处方和养生建议。",
+      "summary_zh": "南京大经中医发布的“岐黄问道”把中医知识图谱用于问答和辨证辅助。发布会上还介绍了模型的训练过程和应用场景。",
       "tags": [
         "model",
         "kg"
@@ -15794,14 +16023,17 @@
         "南京大经中医药信息技术有限公司"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-wang-qi"
+      ]
     },
     {
       "id": "model-zhifu-qihuang-tiangong",
       "name": "智赋岐黄天功",
       "type": "resource",
       "year": 2024,
-      "summary_zh": "**智赋岐黄天功**是智赋岐黄与哈尔滨工业大学联合研发的中医大模型，用医案和名医验方训练多种辨证体系，作为四诊仪体质辨识的算法底座并已完成算法备案。",
+      "summary_zh": "智赋岐黄的“天功”产品页介绍了医案、四诊设备和体质辨识之间的关系，另有团队与技术合作说明。",
       "tags": [
         "model",
         "multimodal"
@@ -15815,7 +16047,7 @@
         "哈尔滨工业大学"
       ],
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "model-zhangzhongjing-tcm",
@@ -15846,21 +16078,21 @@
       "name": "中医横琴 (Hengqin-R1)",
       "type": "resource",
       "year": 2025,
-      "summary_zh": "**中医横琴（Hengqin-R1）**是中医药广东省实验室的垂类推理大模型，融合精调、强化学习与知识图谱，支撑辨证、中西药联用智能体和四诊客观化。",
+      "summary_zh": "广州中医药大学的发布会记录介绍了中医药广东省实验室的 Hengqin-R1，以及团队在其上开发的中医、西医和中西药联用三个智能体。",
       "tags": [
         "model",
         "agent",
         "kg"
       ],
       "links": {
-        "官网": "https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3807664.html",
-        "网站": "https://www.gzucm.edu.cn/info/1621/109561.htm"
+        "网站": "https://www.gzucm.edu.cn/info/1621/109561.htm",
+        "官网": "https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3807664.html"
       },
       "orgs": [
         "中医药广东省实验室（横琴实验室）"
       ],
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "ds-yiankb",
@@ -15973,7 +16205,7 @@
       "year": 2022,
       "section": "原始书籍 / 预训练语料",
       "title_zh": "国家中医药古籍数字图书馆",
-      "summary_zh": "中国中医科学院中医药信息研究所建设的古籍门户，按古典医籍、民国文献和版本目录等分馆组织。门户提供分馆入口，目录、影像和全文的使用范围需到对应分馆核对。",
+      "summary_zh": "中国中医科学院中医药信息研究所建设的古籍门户，按古典医籍、民国文献和版本目录等分馆组织，可用书名和版本查找馆藏。",
       "tags": [
         "dataset",
         "ancient-books"
@@ -15985,7 +16217,7 @@
         "中国中医科学院中医药信息研究所"
       ],
       "status": "published",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "access": "public-portal",
       "license_note": "Consult the holding collection for text and image permissions.",
       "access_checked_at": "2026-12-27"
@@ -16581,13 +16813,15 @@
       "type": "dataset",
       "year": 2012,
       "section": "东亚传统医学",
-      "summary_zh": "日本药用植物综合图鉴，提供植物、生药和成分等信息的检索入口。可区分常规图鉴记录与馆方另列的代表性生药测量资料。",
+      "summary_zh": "日本药用植物资源研究中心建设的 MPDB 将药用植物、生药和汉方处方联系起来。项目说明介绍了以约 75 种常用生药为起点的建设范围。植物种、药材和测量记录的数量会不同。引用实测结果时要保留材料、测量项目和出处，当前全库规模需另查。",
       "tags": [
         "dataset",
         "herbal",
         "east-asian-tm"
       ],
       "links": {
+        "项目说明": "https://mpdb.nibn.go.jp/readme.html",
+        "数据库": "https://mpdb.nibn.go.jp/mpdb-bin/top.cgi?lang=ja",
         "网站": "https://mpdb.nibn.go.jp/",
         "汉方列表": "https://mpdb.nibn.go.jp/mpdb-bin/list_data.cgi?category=syohou&lang=",
         "药局方生药": "https://mpdb.nibn.go.jp/mpdb-bin/list_data.cgi?category=jplist&lang=ja"
@@ -16597,7 +16831,7 @@
         "Research Center for Medicinal Plant Resources"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "access_checked_at": "2026-12-26",
       "access": "public-portal",
       "license_note": "Public search portal. Confirm conditions for images and data separately."
@@ -16608,20 +16842,22 @@
       "type": "dataset",
       "year": 2007,
       "section": "东亚传统医学",
-      "summary_zh": "日本东洋医学会整理汉方随机对照试验和荟萃分析。结构化摘要通常一项试验一页，可查研究设计、结局、安全性记录及摘录者评论。收录范围有制剂和年代限制。",
+      "summary_zh": "日本东洋医学会的 EKAT 2025 版于 2026 年 2 月更新。目录列 594 条结构化摘要，其中 577 条来自随机对照试验，17 条来自荟萃分析。做证据统计时先查试验编号和引文。荟萃分析可能纳入同一目录里的试验，合计时容易重复计算。",
       "tags": [
         "dataset",
         "corpus",
         "east-asian-tm"
       ],
       "links": {
+        "版本记录": "https://www.jsom.or.jp/ebm/er/list.html",
+        "结构化摘要": "https://www.jsom.or.jp/ebm/er/about.html",
         "网站": "https://www.jsom.or.jp/ebm/ekat/"
       },
       "orgs": [
         "Japan Society for Oriental Medicine"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "access_checked_at": "2026-12-26",
       "access": "public-reading",
       "license_note": "The society describes free public access. This does not confirm bulk redistribution rights."
@@ -16695,7 +16931,7 @@
       "type": "dataset",
       "year": 2016,
       "section": "东亚传统医学",
-      "summary_zh": "韩国韩医药振兴院的材料目录列出 691 条药材记录，支持按名称和索引检索，可查看异名、学名与基原植物。复制发布或向第三方提供资料前应核对机构许可。",
+      "summary_zh": "韩国韩医药振兴院的素材银行在“보유 한약재”页面列出 691 条药材记录，可查药材名、学名与基原。同一原植物可对应不同药材。比较时同时核对学名和用药部位，目录条数不等于物种数。样品申请和批量转载各需查明条件。",
       "tags": [
         "dataset",
         "herbal",
@@ -16709,7 +16945,7 @@
         "National Institute for Korean Medicine Development"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "access": "public-portal",
       "license_note": "The NIKOM service terms restrict copying for other purposes, publication and third-party provision without prior permission.",
       "access_checked_at": "2026-12-26"
@@ -16720,7 +16956,7 @@
       "type": "dataset",
       "year": 2013,
       "section": "东亚传统医学",
-      "summary_zh": "庆熙大学 KMCRIC 将循证韩医文献、药物相互作用和标准经穴分开检索。循证库介绍列出 2010 年起的系统综述、随机对照试验和机制研究。批量获取权限待核。",
+      "summary_zh": "庆熙大学 KMCRIC 将循证韩医文献、药物相互作用和标准经穴分成不同的检索入口。循证库介绍以 2010 年为收录起点。",
       "tags": [
         "dataset",
         "corpus",
@@ -16736,7 +16972,7 @@
         "Chungbuk National University"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "access": "public-portal",
       "license_note": "The public overview and terms entry were checked. No blanket permission for bulk or third-party database reuse was verified.",
       "access_checked_at": "2026-12-26"
@@ -16747,7 +16983,7 @@
       "type": "dataset",
       "year": 2022,
       "section": "中药组方 / 提取物",
-      "summary_zh": "中国科学院西北高原生物研究所按学名、拉丁名、药材名和药用部位列出藏药材。可以用来核对同名异物与基原，批量导出和复用许可待核。",
+      "summary_zh": "中国科学院西北高原生物研究所的藏药材目录列出药材名、植物学名、拉丁名和药用部位，为核对同名异物与基原提供线索。",
       "tags": [
         "dataset",
         "herbal"
@@ -16760,7 +16996,7 @@
         "Key Laboratory of Tibetan Medicine Research"
       ],
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "access": "public-portal",
       "license_note": "The institute provides a public listing. No general redistribution licence was verified.",
       "access_checked_at": "2026-12-26"
@@ -16851,16 +17087,25 @@
       "orgs": [
         "中国中医科学院中医药信息研究所"
       ],
-      "summary_zh": "以赵炳南皮肤科流派知识图谱为库，用子图挖掘和动态检索语句引导大模型做可解释多跳问答。流派测试基准上选择题 85.2、问答题 45.78、总分 73.38，问答题专家评分 4.2。",
+      "summary_zh": "陈靖耀等以赵炳南皮肤科流派知识图谱为基础，让系统沿多条关系查找依据，再回答需要多步检索的问题。",
       "tags": [
         "rag",
         "kg"
       ],
       "links": {
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120260702240156",
         "DOI": "https://doi.org/10.11842/wst.20250706001"
       },
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于赵炳南流派知识图谱的可解释多跳检索增强问答方法研究",
+      "authors": [
+        "陈靖耀",
+        "夏舒淇",
+        "李敬华",
+        "于彤"
+      ],
+      "doi": "10.11842/wst.20250706001"
     },
     {
       "id": "wst-tcm-classic-translator",
@@ -16872,15 +17117,29 @@
         "中国中医科学院中医药信息研究所",
         "南京中医药大学人工智能与信息技术学院"
       ],
-      "summary_zh": "用《黄帝内经》《伤寒论》等文言—白话平行语料，对 DeepSeek、Qwen、Baichuan 做 LoRA 微调并融合注释，得到 TCM Classic-Translator。BLEU-4、ROUGE-1、ROUGE-2、ROUGE-L 分别为 39.3534、55.0474、35.8099、54.6551。",
+      "summary_zh": "何佳怡等研究中医古籍今译，用监督微调和注释信息辅助文言文转为白话文。文章刊于《世界科学技术－中医药现代化》2026 年第 6 期，2043–2051 页。",
       "tags": [
         "model"
       ],
       "links": {
+        "当期目录": "https://coaa.istic.ac.cn/openjournal/periodical/sjkxjs-zyxdh?activeIssue=006&activeYear=2026&page=2&prePage=1&titleAuthor=",
+        "引文定位": "https://sc.cipsc.org.cn/mt/conference/2026/files/accepted-papers/paper-005.pdf#page=9",
         "DOI": "https://doi.org/10.11842/wst.20250916005"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "融合监督微调和知识增强的中医古籍今译方法研究",
+      "authors": [
+        "何佳怡",
+        "谢佳东",
+        "李芹",
+        "胡孔法",
+        "李海燕"
+      ],
+      "doi": "10.11842/wst.20250916005",
+      "pages": "2043-2051",
+      "volume": "28",
+      "issue": "6"
     },
     {
       "id": "wst-xinglin-ner",
@@ -16891,15 +17150,28 @@
       "orgs": [
         "中国中医科学院中医药信息研究所"
       ],
-      "summary_zh": "面向中医临床文本术语多变的问题，用结构化指令和推理式指令做生成式命名实体识别，得到杏林-NER 系列，并用 TCM-BERT 语义相似度作评估。属抽取方法，不是通用领域对话大模型。",
+      "summary_zh": "夏舒淇等比较结构化指令和带推理的指令，让模型在临床文本中找出指定实体，并引入 TCM-BERT 评估语义相似度。",
       "tags": [
         "extract"
       ],
       "links": {
-        "DOI": "https://doi.org/10.11842/wst.20250327010"
+        "论文首页": "https://www.sciengine.com/cfs/files/pdfs/view/1674-3849/FD6B29B0BCBA4D56AB5FAAA4D31E3ADD.pdf#page=1",
+        "DOI": "https://doi.org/10.11842/wst.20250327010",
+        "当期目录": "https://coaa.istic.ac.cn/openjournal/periodical/sjkxjs-zyxdh?activeIssue=004&activeYear=2026&page=4&prePage=1&titleAuthor="
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "面向中医药复杂文本的生成式命名实体识别框架与指令微调机制研究",
+      "authors": [
+        "夏舒淇",
+        "陈靖耀",
+        "李敬华",
+        "于彤"
+      ],
+      "doi": "10.11842/wst.20250327010",
+      "pages": "1264-1273",
+      "volume": "28",
+      "issue": "4"
     },
     {
       "id": "wst-kd-sdt-llm",
@@ -16912,15 +17184,28 @@
         "南京大学信息管理学院",
         "江苏省中医流派研究院"
       ],
-      "summary_zh": "以 GPT-4o 为教师，从中医医案蒸馏辨证论治指令，再对 Qwen2.5-7B 做 LoRA 监督微调。论文报告推理过程更可读，同时保住处方推荐精度。未给独立品牌名，也未见公开权重。",
+      "summary_zh": "王欣宇等把中医医案整理成带推理说明的训练示例，再用 LoRA 微调 Qwen2.5-7B，考察推理过程和处方推荐两个方面。",
       "tags": [
         "prescription"
       ],
       "links": {
+        "论文首页": "https://www.sciengine.com/cfs/files/pdfs/view/1674-3849/62D685DA30F74BE988FDC489C3B5EB86.pdf#page=1",
         "DOI": "https://doi.org/10.11842/wst.20250422007"
       },
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于知识蒸馏的中医辨证论治大模型的构建和应用",
+      "authors": [
+        "王欣宇",
+        "杨涛",
+        "孙晓荷",
+        "谢佳东",
+        "章益烔",
+        "胡孔法"
+      ],
+      "doi": "10.11842/wst.20250422007",
+      "volume": "28",
+      "issue": "1"
     },
     {
       "id": "wst-sft-rag-qa",
@@ -16933,15 +17218,25 @@
         "南京大学信息管理学院",
         "江苏省中医流派研究院"
       ],
-      "summary_zh": "以 ChatGLM3 为基座，用 PissA 做监督微调并接 RAG。文中模型 BLEU 14.5830、ROUGE-1 34.6730；接入 RAG 后中医题库推理 F 值 0.6398，高于 ChatGLM3 基线 0.2654。",
+      "summary_zh": "王欣宇等先微调 ChatGLM3，再引入外部资料检索。论文分别考察生成文本与参考答案的相似度，以及中医题库中的推理表现。",
       "tags": [
         "rag"
       ],
       "links": {
+        "SinoMed": "https://www.sinomed.ac.cn/article.do?ui=2025460463",
         "DOI": "https://doi.org/10.11842/wst.20241121002"
       },
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "融合监督微调和检索增强的中医知识问答模型研究",
+      "authors": [
+        "王欣宇",
+        "杨涛",
+        "王松",
+        "徐忆初",
+        "胡孔法"
+      ],
+      "doi": "10.11842/wst.20241121002"
     },
     {
       "id": "wst-lora-guji-llm",
@@ -16953,13 +17248,26 @@
         "南京中医药大学人工智能与信息技术学院",
         "辽宁中医药大学中医药创新工程技术中心"
       ],
-      "summary_zh": "用 GPT-4 生成历代《伤寒论》问答，并入神农与 cMedQA2，对 Baichuan、ChatGLM3、Xverse、Qwen 等五个基座做 LoRA，再比较 Qwen-7B-Chat 的全量 LoRA 与 8bit/4bit QLoRA。微调后 Qwen-7B-Chat 的 BLEU、ROUGE-1、ROUGE-2、ROUGE-L 较基座提高 17.61、19.63、14.3、21.4。未命名独立模型。",
+      "summary_zh": "研究以历代《伤寒论》为中心，使用 GPT-4 生成部分问答，并加入其他中医问答资料，比较在不同基础模型上做 LoRA 微调的效果。",
       "tags": [],
       "links": {
+        "论文首页": "https://www.sciengine.com/doi/pdf/1B3A3B4168CB492AB2F63F67C145A5ED#page=1",
         "DOI": "https://doi.org/10.11842/wst.20241014001"
       },
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于Lora微调的轻量化中医药古籍大语言模型研究",
+      "authors": [
+        "柴景贤",
+        "邱许锋",
+        "李红岩",
+        "周作建",
+        "凌云",
+        "战丽彤",
+        "胡孔法",
+        "乔学斌"
+      ],
+      "doi": "10.11842/wst.20241014001"
     },
     {
       "id": "wst-ad-rag-qa",
@@ -16970,15 +17278,26 @@
       "orgs": [
         "湖南中医药大学信息科学与工程学院"
       ],
-      "summary_zh": "用 LangChain 把 ChatGLM3-6B 接到本地库，库含中国中西医结合学会、中华医学会认证的阿尔茨海默病诊疗指南、规范和教科书。相对裸 ChatGLM3-6B，事实准确性 Win 88.09%、完整性 Win 85.71%。",
+      "summary_zh": "王文湖和韦昌法将 ChatGLM3-6B 接入本地指南和教科书资料库，比较不同系统回答阿尔茨海默病问题时的事实准确性和完整性。",
       "tags": [
         "rag"
       ],
       "links": {
-        "DOI": "https://doi.org/10.11842/wst.20240329007"
+        "论文首页": "https://cdn.sciengine.com/doi/pdf/A73C278C45584F2CB9CD49662792D172#page=1",
+        "DOI": "https://doi.org/10.11842/wst.20240329007",
+        "SinoMed": "https://www.sinomed.ac.cn/article.do?ui=2025423850"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于大语言模型和知识库的阿尔茨海默病智能问答系统构建研究",
+      "authors": [
+        "王文湖",
+        "韦昌法"
+      ],
+      "doi": "10.11842/wst.20240329007",
+      "pages": "856-866",
+      "volume": "27",
+      "issue": "3"
     },
     {
       "id": "wst-mmkgqa",
@@ -16989,15 +17308,28 @@
       "orgs": [
         "南京中医药大学人工智能与信息技术学院"
       ],
-      "summary_zh": "以细粒度海洋中药图谱 MMKG 为库，用 Aho-Corasick 与 Word2Vec 做实体识别和问题分类，建成 MMKGQA。问卷调查语料上平均精确率 97.93%、召回率 83.41%、F1 89.10%。不是大语言模型系统。",
+      "summary_zh": "洪海蓝等以海洋中药知识图谱为基础构建 MMKGQA，用实体识别和问题分类把用户问句转换成图谱查询。",
       "tags": [
         "kg"
       ],
       "links": {
+        "当期目录": "https://opaj.napstic.cn/periodical/sjkxjs-zyxdh?activeIssue=006&activeYear=2023&prePage=1",
         "DOI": "https://doi.org/10.11842/wst.20220514002"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于知识图谱的海洋中药智能问答系统的设计与实现",
+      "authors": [
+        "洪海蓝",
+        "李文林",
+        "杨涛",
+        "李玥",
+        "梅文静"
+      ],
+      "doi": "10.11842/wst.20220514002",
+      "pages": "1935-1941",
+      "volume": "25",
+      "issue": "6"
     },
     {
       "id": "bucm-syndrome-element-llm",
@@ -17029,15 +17361,22 @@
       "orgs": [
         "中国中医科学院中医药信息研究所"
       ],
-      "summary_zh": "崔唐明、孙美玲、孙华君、李海燕以多囊卵巢综合征指南为例，用文心一言抽取 PICO 知识，Neo4j 存成 13 类、248 节点、337 条关系的指南图谱，并预设 12 类临床问题、24 个问句模板。2024 年第 19 卷第 5 期 20–27 页。",
+      "summary_zh": "崔唐明等研究如何把循证指南中的人群、干预、对照与结局整理成知识图谱，用于回答临床问题。可核对题名、期刊及卷页，原刊旧链接本次未能打开。曲阜师范大学学报论文的参考文献第 15 条著录《中国数字医学》2024 年 19 卷 5 期，20–27 页。",
       "tags": [
-        "kg"
+        "kg",
+        "site-issue"
       ],
       "links": {
-        "论文": "https://www.zgszyx.org.cn/CN/Y2024/V19/I5/20"
+        "引文定位": "https://qfsf.cbpt.cnki.net/portal/journal/portal/client/paper/faad47c1f89aea4d082e16c8b06b4831",
+        "原刊旧址": "https://www.zgszyx.org.cn/CN/Y2024/V19/I5/20"
       },
       "status": "published",
-      "verified_at": "2026-10-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于PICO模型的中医药循证指南知识图谱构建与智能问答系统研究",
+      "pages": "20-27",
+      "volume": "19",
+      "issue": "5",
+      "verification_scope": "citation-only"
     },
     {
       "id": "jtcm-yayi-preconsult",
@@ -17051,16 +17390,32 @@
         "天津中科闻歌科技有限公司",
         "中国中医科学院中医基础理论研究所"
       ],
-      "summary_zh": "刘奕清、李迎、杨洪军等用 DeepSpeed ZeRO-3 微调 YAYI 2-30B，并用症状关系带权无向图做智能体辨证。模拟测试里，执业医师题正确率 94.09%，执业中药师 78.00%，症状术语 87.50%，经络 68.80%。临床测试辨证准确率 88.33%，问诊轮次和时间少于主治医师。2025年第 66 卷第 9 期 895–900 页。",
+      "summary_zh": "刘奕清等用 YAYI 2-30B 和症状关系图构建预问诊系统。研究分别测试了考试答题、症状术语处理和模拟问诊。",
       "tags": [
         "agent"
       ],
       "links": {
+        "原刊": "https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/0903b8355b50df5b50d1258134c02ad1",
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2025.09.005",
         "论文": "https://link.cnki.net/doi/10.13288/j.11-2166/r.2025.09.005"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于大语言模型的中医智能预问诊系统的构建与验证",
+      "authors": [
+        "刘奕清",
+        "李迎",
+        "杨洪军",
+        "彭麟景",
+        "咸楠星",
+        "李坤宁",
+        "石启伟",
+        "田恒屹",
+        "董立峰",
+        "王林",
+        "赵宇平"
+      ],
+      "doi": "10.13288/j.11-2166/r.2025.09.005"
     },
     {
       "id": "smgcn",
@@ -21528,19 +21883,28 @@
       "type": "resource",
       "year": 2025,
       "venue": "International Conference on e-Education, e-Business, e-Management and e-Learning",
-      "summary_zh": "该研究把针灸原理做成抑郁症知识图谱，并用大语言模型优化知识整合，供研究者和临床医生使用。",
+      "summary_zh": "这篇会议论文以针灸与抑郁症相关知识为例，研究怎样结合知识图谱和 ChatGPT。会议论文收录在 2025 年 IC4e 论文集。",
       "tags": [
         "kg"
       ],
       "links": {
-        "DOI": "https://doi.org/10.1109/ic4e65071.2025.11075342"
+        "DOI": "https://doi.org/10.1109/ic4e65071.2025.11075342",
+        "Crossref": "https://api.crossref.org/works/10.1109/ic4e65071.2025.11075342"
       },
       "status": "published",
-      "verified_at": "2026-10-21",
+      "verified_at": "2026-12-29",
       "orgs": [
         "Nanjing University",
         "Nanjing University of Chinese Medicine"
-      ]
+      ],
+      "paper_title": "Knowledge Graphs Combined with ChatGPT in the Field of Acupuncture: A Case Study on the Treatment of Depression <sup>1</sup>",
+      "authors": [
+        "Xi Wang",
+        "Tian Shen",
+        "Xi Chen",
+        "Jundong Zhang"
+      ],
+      "doi": "10.1109/ic4e65071.2025.11075342"
     },
     {
       "id": "study-intelligent-diagnosis",
@@ -25788,15 +26152,25 @@
       "type": "resource",
       "year": 2017,
       "venue": "China Journal of Chinese Materia Medica",
-      "summary_zh": "对照中国国家标准 GB/T 31774-2015 和国际标准 ISO 18668 第 1 至第 4 部分的中药编码，说明相同和不同之处。",
+      "summary_zh": "作者对照中国国家标准 GB/T 31774-2015 与 ISO 18668 的中药编码。文章可帮助研究者判断两个数据库的代码指向哪一层对象。",
       "tags": [
         "evaluation"
       ],
       "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/29098844/",
         "DOI": "https://doi.org/10.19540/j.cnki.cjcmm.20170426.003"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-29",
+      "paper_title": "Comparison of national standard GB/T 31774 and international standard ISO 18668 for Chinese medicines coding system",
+      "authors": [
+        "Wu PK",
+        "Liao LP",
+        "Xu MQ",
+        "Yi BX"
+      ],
+      "doi": "10.19540/j.cnki.cjcmm.20170426.003",
+      "pmid": "29098844"
     },
     {
       "id": "gbt-12346-interpret",
@@ -25804,15 +26178,24 @@
       "type": "resource",
       "year": 2022,
       "venue": "Chinese Acupuncture & Moxibustion",
-      "summary_zh": "解释国家标准《经穴名称与定位》（GB/T 12346-2021）相对 2006 版的变化，包括标准名称、术语、定义、部位表述，以及部分穴位骨度分寸和定位。",
+      "summary_zh": "这篇解读比较 GB/T 12346 的 2021 版与 2006 版，涉及经穴名称、定位术语、部位描述和部分骨度分寸的变化。",
       "tags": [
         "evaluation"
       ],
       "links": {
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/35543953/",
         "DOI": "https://doi.org/10.13703/j.0255-2930.20220117-k0001"
       },
       "status": "published",
-      "verified_at": "2026-10-22"
+      "verified_at": "2026-12-29",
+      "paper_title": "Interpretation of China national standard Nomenclature and Location of Meridian Points (GB/T 12346-2021)",
+      "authors": [
+        "Wu XD",
+        "Huang LX",
+        "Zhao JS"
+      ],
+      "doi": "10.13703/j.0255-2930.20220117-k0001",
+      "pmid": "35543953"
     },
     {
       "id": "kampo-icd-modules",
@@ -26761,19 +27144,37 @@
     },
     {
       "id": "pulse-fasting-cgc",
-      "name": "空腹过程的寸关尺脉图定量",
+      "name": "禁食前后双手寸关尺脉象的定量研究",
       "type": "resource",
       "year": 2026,
       "venue": "Journal of Traditional Chinese Medicine",
-      "summary_zh": "51 名健康人在空腹前（第 0 天）、空腹中（第 4 天）和空腹后（第 7 天）采集左寸、右寸和右关脉图，比较与胃肠虚实有关的脉象参数。",
+      "summary_zh": "研究记录了 51 名健康参与者在禁食前、中、后（第 0、4、7 天）的脉象。每次记录覆盖左右手的寸、关、尺六个位置。质控后留下 151 次记录，其中左寸、右寸和右关对区分阶段的贡献较大。人数、记录次数和测量位置是三种统计单位。评估识别模型时应检查同一人的多次记录有没有分到训练集和测试集两边。",
       "tags": [
         "multimodal"
       ],
       "links": {
+        "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13077120/",
+        "PubMed": "https://pubmed.ncbi.nlm.nih.gov/42015785/",
         "DOI": "https://doi.org/10.19852/j.cnki.jtcm.2026.02.019"
       },
       "status": "published",
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "Quantifying fasting-related changes in pulse patterns at Cun, Guan, and Chi using a modern Traditional Chinese Medicine pulse-diagnostic platform",
+      "authors": [
+        "Wang Meng",
+        "Xu Shijie",
+        "Lu Yu",
+        "Zhao Kaiwei",
+        "Wu Qiong",
+        "Wang Chao"
+      ],
+      "doi": "10.19852/j.cnki.jtcm.2026.02.019",
+      "pmid": "42015785",
+      "pmcid": "PMC13077120",
+      "date": "2026.04.04",
+      "pages": "470-479",
+      "volume": "46",
+      "issue": "2"
     },
     {
       "id": "pulse-multichannel-cnn",
@@ -28323,16 +28724,25 @@
       "type": "resource",
       "year": 2025,
       "venue": "情报科学",
-      "summary_zh": "用证素知识，把临床里的证候说法映射到标准证候名。刊在《情报科学》2025 年第 43 卷第 7 期。",
+      "summary_zh": "牟冬梅等把证候名称拆成可比的证素，再结合词语本身的特征，将临床常用表达与标准术语相匹配。",
       "tags": [
         "syndrome",
         "glossary"
       ],
       "links": {
+        "SinoMed": "https://www.sinomed.ac.cn/article.do?ui=2025549692",
         "论文": "https://journal12.magtechjournal.com/jwk3_qbkx/CN/Y2025/V43/I7/48"
       },
       "status": "published",
-      "verified_at": "2026-10-24"
+      "verified_at": "2026-12-29",
+      "paper_title": "融合证素知识的中医证候术语映射研究",
+      "authors": [
+        "牟冬梅",
+        "张保锐",
+        "王书童",
+        "王长聪",
+        "王萍"
+      ]
     },
     {
       "id": "ds-tcm-diagcommit",
@@ -28737,19 +29147,19 @@
       "name": "中医笈成",
       "type": "dataset",
       "year": 2009,
-      "summary_zh": "可按医经、方书和医案等分类检索并追溯版本。项目对公有领域古籍所做的编排、标点和附注采用 CC0，自撰介绍等用 CC BY 4.0。图片和个别资料须另查。",
+      "summary_zh": "中医笈成把古籍按医经、方书、医案等分类，提供版本线索和部分下载。古籍文字、整理成果、自撰说明和图像各有使用条件。",
       "tags": [
         "corpus",
         "classics",
         "website"
       ],
       "links": {
+        "许可": "https://jicheng.tw/tcm/copyright.html",
         "网站": "https://jicheng.tw/tcm/book/",
-        "下载": "https://jicheng.tw/tcm/download.html",
-        "许可": "https://jicheng.tw/tcm/copyright.html"
+        "下载": "https://jicheng.tw/tcm/download.html"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "section": "原始书籍 / 预训练语料",
       "access": "public-source-downloads",
       "year_basis": "来源页面明确的项目或数字化年份",
@@ -28912,7 +29322,7 @@
       "name": "上海中医药大学馆藏古籍库",
       "type": "dataset",
       "year": 2026,
-      "summary_zh": "上海中医药大学图书馆介绍的馆藏古籍库提供善本高清影像，部分扫描分辨率超过 600 DPI。需按校方要求通过校园网或 VPN 访问，引用影像还要核对馆方条件。",
+      "summary_zh": "上海中医药大学图书馆介绍了馆藏古籍的影像质量和访问方式。部分善本影像超过 600 DPI，校方列出校园网及 VPN 的访问条件。",
       "tags": [
         "classics",
         "multimodal",
@@ -28922,7 +29332,7 @@
         "说明": "https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96"
       },
       "status": "published",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-29",
       "section": "原始书籍 / 预训练语料",
       "access": "campus-or-vpn",
       "year_basis": "本轮核验年；页面未明确数字资源首发年",
@@ -29607,7 +30017,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "中国科学院自动化研究所研究员，中科闻歌董事长。与中国中医科学院联合研发大医金匮，并任中医药智能科学与工程技术研究中心学术指导委员会委员。",
+      "summary_zh": "中科闻歌的介绍列出王磊在公司和中国科学院自动化研究所的工作。中医药大模型评测标准发布报道还提到大医金匮项目。",
       "orgs": [
         "中科闻歌",
         "中国科学院自动化研究所"
@@ -29617,11 +30027,13 @@
         "industry"
       ],
       "links": {
+        "机构简介": "https://www.wenge.com/site/a/202409/04/1293520260329215350.html",
         "新闻": "https://news.sciencenet.cn/htmlnews/2025/5/544108.shtm",
+        "发布报道": "https://www.wenge.com/cityMini/site/a/202511/19/details_53_4862.html",
         "网站": "https://tcm.wenge.com/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-zheng-xiang",
@@ -30048,7 +30460,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "传神语联创始人、董事长兼首席执行官。公司发布任度大模型和传神素问中医大模型。",
+      "summary_zh": "传神语联官网介绍了创始人何恩培及公司的模型业务。另有产品发布资料介绍任度·素问在中医问诊中的应用。",
       "orgs": [
         "传神语联"
       ],
@@ -30057,10 +30469,11 @@
         "industry"
       ],
       "links": {
-        "主页": "https://www.transn.com/mobile/about_us/intro"
+        "主页": "https://www.transn.com/mobile/about_us/intro",
+        "发布记录": "https://www.transn.com/mobile/about_us/consult/article/1924766101036437505"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-li-wenyou",
@@ -30117,7 +30530,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "智慧眼创始人、董事长。公司发布多模态大模型砭石，用于问诊、舌面诊和中医四诊。",
+      "summary_zh": "智慧眼的发布稿将邱建华列为公司创始人、董事长，介绍了多模态医疗模型“砭石”的问诊和信息采集场景。",
       "orgs": [
         "智慧眼"
       ],
@@ -30130,7 +30543,7 @@
         "网站": "https://www.a-eye.cn/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-zhou-jiafeng",
@@ -31013,7 +31426,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "福建中医药大学药学院硕士生导师。方向是人工智能与代谢组学。",
+      "summary_zh": "福建中医药大学药学院的科研项目表列有丰迪生参与的代谢组学与深度学习研究，关注怎样用代谢表型预测药效。项目表说明了在研方向。申请研究生时，需要另查相应年度的导师目录、招生专业和可报考方向。",
       "orgs": [
         "福建中医药大学药学院"
       ],
@@ -31022,10 +31435,13 @@
         "university"
       ],
       "links": {
+        "课题表": "https://yx.fjtcm.edu.cn/2025/0925/c1996a107950/page.htm",
+        "院系名录": "https://yx.fjtcm.edu.cn/hxyspgcx_3411/list.htm",
+        "个人简历": "https://yuzhounaut.github.io/cv/",
         "招生": "https://static.kaoyan.cn/file/2025/09/22/681e4fb4056d67fff4ae7ff9501397da.pdf"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-liu-yongjing",
@@ -31033,7 +31449,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "福建中医药大学药学院硕士生导师。方向是人工智能与代谢组学。",
+      "summary_zh": "福建中医药大学药学院的刘永静为副教授、硕士生导师。教师页将研究方向概括为药物分析新方法与新技术。教师个人页的“主要研究方向”与主持、参与项目部分可相互核对。学院项目表可按姓名查找具体课题。",
       "orgs": [
         "福建中医药大学药学院"
       ],
@@ -31042,10 +31458,15 @@
         "university"
       ],
       "links": {
+        "教师页": "https://yx.fjtcm.edu.cn/2019/0408/c3260a28642/page.htm",
+        "课题表": "https://yx.fjtcm.edu.cn/2025/0925/c1996a107950/page.htm",
         "招生": "https://static.kaoyan.cn/file/2025/09/22/681e4fb4056d67fff4ae7ff9501397da.pdf"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "supervision_level": "masters",
+      "supervision_source": "https://yx.fjtcm.edu.cn/2019/0408/c3260a28642/page.htm",
+      "supervision_checked_at": "2026-12-29"
     },
     {
       "id": "person-yu-tong",
@@ -31412,7 +31833,7 @@
       "type": "person",
       "year": 2026,
       "section": "医院",
-      "summary_zh": "中国中医科学院望京医院主任医师、博士生导师。主持中医正骨智能接骨手术机器人。",
+      "summary_zh": "中国中医科学院望京医院的成永忠参与中医正骨与手术机器人研究。北京市项目材料和医院报道都提及 CO 接骨机器人。",
       "orgs": [
         "中国中医科学院望京医院"
       ],
@@ -31421,10 +31842,12 @@
         "hospital"
       ],
       "links": {
+        "项目记录": "https://zyj.beijing.gov.cn/sy/tzgg/202501/P020250124625181340715.pdf#page=2",
+        "医院资料": "https://yl.wjhospital.com.cn/Html/News/Articles/20006713.html",
         "新闻": "https://zyj.beijing.gov.cn/sy/rdzt/bjyyjkxtzyygzlyfgc/202501/P020250124625181340715.pdf"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-aziguli",
@@ -31934,7 +32357,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "安顿健康创始人、董事长。发布七诊合参中医机器人和中医大模型。",
+      "summary_zh": "安顿健康创始人白伟民在中医机器人发布活动中介绍了设备如何汇集多种诊察信息。资料可用于了解企业的产品路线。追踪这款设备时，把发布会介绍的功能、仪器实际采集的信号和独立测试报告分开核对。",
       "orgs": [
         "安顿健康"
       ],
@@ -31946,7 +32369,7 @@
         "新闻": "https://www.xinhuanet.com/finance/20260720/f6a8625c1be4412d9c311a232c7a35fa/c.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-li-kun",
@@ -31954,7 +32377,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "智赋岐黄创始人、董事长。负责四诊仪和天功中医人工智能大模型。",
+      "summary_zh": "公开报道介绍了智赋岐黄董事长李坤和团队的四诊设备。公司的天功模型页另有医案整理、体质辨识与设备配合的说明。",
       "orgs": [
         "智赋岐黄"
       ],
@@ -31963,10 +32386,11 @@
         "industry"
       ],
       "links": {
-        "新闻": "http://business.china.com.cn/2025-12/16/content_43307776.shtml"
+        "新闻": "http://business.china.com.cn/2025-12/16/content_43307776.shtml",
+        "产品页": "https://qihuang-ai.com/ai-platform/tiangong"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-yan-kaijing",
@@ -31974,7 +32398,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "天士力医药集团董事长。发布数智本草语言大模型和数智中药路线。",
+      "summary_zh": "天士力的闫凯境在“数智本草”发布活动中介绍了中药研发数字化的思路。项目由天士力与华为合作推进。",
       "orgs": [
         "天士力"
       ],
@@ -31983,10 +32407,14 @@
         "industry"
       ],
       "links": {
-        "新闻": "http://www.news.cn/20240509/a76f15aae0544defad943093214cd38b/c.html"
+        "新闻": "http://www.news.cn/20240509/a76f15aae0544defad943093214cd38b/c.html",
+        "发布报道": "https://www.news.cn/politics/20240509/be28f085474b45fd9d6829766195568d/c.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "model-shuzhi-bencao"
+      ]
     },
     {
       "id": "person-zhou-shuiping",
@@ -31994,7 +32422,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "天士力研究院执行院长。用数智本草生成创新方，并做天然产物筛选。",
+      "summary_zh": "天士力的周水平在数智本草相关报道中介绍了中药研究如何使用计算模型，涉及候选物筛选与天然产物研究。",
       "orgs": [
         "天士力"
       ],
@@ -32003,10 +32431,14 @@
         "industry"
       ],
       "links": {
-        "新闻": "https://www.yicai.com/news/102185086.html"
+        "新闻": "https://www.yicai.com/news/102185086.html",
+        "发布报道": "https://www.news.cn/politics/20240509/be28f085474b45fd9d6829766195568d/c.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "model-shuzhi-bencao"
+      ]
     },
     {
       "id": "person-su-jing",
@@ -32034,7 +32466,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "华为云人工智能科学计算总经理。在数智本草发布会上讲解问答、生成和天然产物分子计算。",
+      "summary_zh": "南昌大学曾邀请乔楠介绍华为云在生物医药人工智能方面的工作。数智本草发布报道中，他也介绍了语言处理与科学计算的应用。",
       "orgs": [
         "华为云"
       ],
@@ -32043,10 +32475,11 @@
         "industry"
       ],
       "links": {
+        "院系报道": "https://bms.ncu.edu.cn/xkyky/xsjl/801c55d71e4d4272be108bf6fe36d6b2.htm",
         "新闻": "https://news.qq.com/rain/a/20240515A04TAH00"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-yang-pengcheng",
@@ -32054,7 +32487,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "数智本草大模型应用开发负责人。做语言与计算双模型筛方。",
+      "summary_zh": "华为云开发者报道介绍了杨鹏程在数智本草应用开发中的工作，涉及语言模型和计算模型的协同。区分自然语言检索、候选排序和后续验证。各步骤的输入、输出与评价指标不同。",
       "orgs": [
         "华为云"
       ],
@@ -32063,10 +32496,14 @@
         "industry"
       ],
       "links": {
-        "新闻": "https://bbs.huaweicloud.com/blogs/448824"
+        "新闻": "https://bbs.huaweicloud.com/blogs/448824",
+        "发布报道": "https://www.news.cn/politics/20240509/be28f085474b45fd9d6829766195568d/c.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "model-shuzhi-bencao"
+      ]
     },
     {
       "id": "person-fei-yicheng",
@@ -32074,7 +32511,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "华润江中先进制造研究室副主任。做中药工业智能体，把生产经验数字化。",
+      "summary_zh": "费翼城列名于江中药业一件压片工艺质量控制专利的发明人名单。该公开记录提供了追踪其制药智能制造工作的线索。发明人名单可核查共同署名。职务、个人分工以及是否用于特定中药制剂仍待其他材料确认。",
       "orgs": [
         "华润江中"
       ],
@@ -32083,10 +32520,14 @@
         "industry"
       ],
       "links": {
+        "发明人": "https://patents.google.com/patent/CN120630921A/zh",
         "新闻": "https://www.jinantimes.com.cn/news-99-11066075.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-zhong-zhijian"
+      ]
     },
     {
       "id": "person-he-jian",
@@ -32094,7 +32535,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "中医在线创始人、首席执行官。用名老中医课程数据推动伊尹中医大模型。",
+      "summary_zh": "动脉网对中医在线的采访将何剑列为首席执行官，记录了团队利用中医课程和经验资料开展人工智能服务的思路。",
       "orgs": [
         "中医在线"
       ],
@@ -32103,10 +32544,11 @@
         "industry"
       ],
       "links": {
-        "新闻": "https://www.vbdata.cn/1519007974"
+        "新闻": "https://www.vbdata.cn/1519007974",
+        "项目报道": "https://www.cntcm.com.cn/content/202509/17/c284139.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-ren-yi",
@@ -32114,7 +32556,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "中医在线首席技术官。带领团队部署并微调中医大模型。",
+      "summary_zh": "动脉网采访将任毅列为中医在线首席技术官，报道了团队在模型部署和微调方面的工作。",
       "orgs": [
         "中医在线"
       ],
@@ -32126,7 +32568,7 @@
         "新闻": "https://www.vbdata.cn/1519007974"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-zhang-yangqing",
@@ -32134,7 +32576,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "招联消费金融总经理。发起中医大模型仲思。",
+      "summary_zh": "章杨清参与招联“仲思”中医大模型相关工作。深圳大学经济学院另有其专业硕士导师资料。",
       "orgs": [
         "招联消费金融"
       ],
@@ -32143,10 +32585,12 @@
         "industry"
       ],
       "links": {
-        "新闻": "http://finance.people.com.cn/n1/2025/0430/c1004-40471496.html"
+        "新闻": "http://finance.people.com.cn/n1/2025/0430/c1004-40471496.html",
+        "学院名录": "https://eco.szu.edu.cn/zyssjyzx/info/1232/3119.htm",
+        "机构报道": "https://www.cmhk.com/main/xwzx/jtjx/content/1793244931100901378_1793244931176398850.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-wang-ke",
@@ -32194,7 +32638,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "腾讯健康副总裁。与津药达仁堂合作，用大模型做中医药服务和中西医结合问答。",
+      "summary_zh": "腾讯健康的活动记录列出闫鹏的企业职务。津药达仁堂与腾讯健康的合作报道另有中医药数字服务和问答场景。",
       "orgs": [
         "腾讯健康"
       ],
@@ -32203,10 +32647,11 @@
         "industry"
       ],
       "links": {
+        "机构报道": "https://healthcare.tencent.com/news/1631",
         "新闻": "https://www.pharm.com.cn/content/details59_1561.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-liao-jieyuan",
@@ -32214,7 +32659,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "微医创始人、董事长。做人工智能中药平台，把老中医经验转成可调配颗粒。",
+      "summary_zh": "微医创始人廖杰远在公开采访中介绍了人工智能与中药服务平台的结合，谈到名医经验整理和颗粒调配。",
       "orgs": [
         "微医"
       ],
@@ -32226,7 +32671,7 @@
         "新闻": "https://www.cls.cn/detail/1661807"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-wang-qi",
@@ -32234,7 +32679,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "大经中医技术总监。负责岐黄问道从预训练到强化学习的技术路径，并做脉诊仪和舌面诊仪。",
+      "summary_zh": "新华网江苏报道将王祺列为大经中医技术总监，记录了他在“岐黄问道”发布会上的技术介绍。",
       "orgs": [
         "大经中医"
       ],
@@ -32243,10 +32688,14 @@
         "industry"
       ],
       "links": {
-        "新闻": "http://js.news.cn/20230729/fa034db71a00487b819a4ad95b44673e/c.html"
+        "新闻": "http://js.news.cn/20230729/fa034db71a00487b819a4ad95b44673e/c.html",
+        "项目报道": "https://js.cnr.cn/rdzt/qnjs/qnjsgdxw/20230801/t20230801_526358407.shtml"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "model-qihuang-wendao"
+      ]
     },
     {
       "id": "person-men-shaoyang",
@@ -33452,7 +33901,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "北京邮电大学研究员。中医领域自适应预训练模型 TCM-GPT 通讯作者。",
+      "summary_zh": "TCM-GPT 论文作者名单包含 Guangyu Wang。王光宇团队的报道可用于核对北京邮电大学这一机构线索。同一研究的预印本和期刊版应合并追踪。作者顺序本身不足以确定通讯作者或师生关系。",
       "orgs": [
         "北京邮电大学"
       ],
@@ -33461,10 +33910,14 @@
         "university"
       ],
       "links": {
+        "arXiv": "https://arxiv.org/abs/2311.01786",
         "新闻": "https://news.qq.com/rain/a/20250110A03RJT00"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "tcm-gpt"
+      ]
     },
     {
       "id": "person-zhuang-yi",
@@ -33749,7 +34202,7 @@
       "type": "person",
       "year": 2026,
       "section": "医院",
-      "summary_zh": "杭州市中医院主任医师、博士生导师。团队打造张永华睡眠智能体。",
+      "summary_zh": "杭州市中医院以张永华的睡眠诊疗经验为基础开展数智传承项目。公开项目名单和医院活动报道可分别查项目与临床背景。",
       "orgs": [
         "杭州市中医院"
       ],
@@ -33758,10 +34211,11 @@
         "hospital"
       ],
       "links": {
+        "项目记录": "https://njsj.nanjing.gov.cn/xwdt/202609/t20260923_5916534.html",
         "主页": "https://zyy.lanews.com.cn/content/2022-02/17/content_9341799.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-sun-miao",
@@ -33872,7 +34326,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "天大智图创始人、总经理。负责海河·岐伯中医药大模型的产业落地。",
+      "summary_zh": "《天津日报》介绍了贾勇哲在天大智图推动大模型和知识图谱应用的工作。他也在一篇中医药大模型知识增强论文中署名。",
       "orgs": [
         "天大智图"
       ],
@@ -33881,10 +34335,14 @@
         "industry"
       ],
       "links": {
-        "新闻": "https://epaper.tianjinwe.com/tjrb/h5/html5/2024-05/27/content_143078_848091.htm"
+        "新闻": "https://epaper.tianjinwe.com/tjrb/h5/html5/2024-05/27/content_143078_848091.htm",
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120241002466389"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "fcst-tcm-aug"
+      ]
     },
     {
       "id": "person-xu-dawei",
@@ -33912,7 +34370,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "天津中医药大学教师。参与海河·岐伯的方剂知识图谱增强。",
+      "summary_zh": "天津中医药大学的报道列出庄朋伟为中药学院教授。他参与署名的中医药大模型知识增强论文讨论了怎样保留方剂中的结构信息。",
       "orgs": [
         "天津中医药大学"
       ],
@@ -33921,10 +34379,15 @@
         "university"
       ],
       "links": {
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120241002466389",
+        "高校报道": "https://tongzhan.tjutcm.edu.cn/info/1995/3531.htm",
         "论文": "http://fcst.ceaj.org/CN/10.3778/j.issn.1673-9418.2407082"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "fcst-tcm-aug"
+      ]
     },
     {
       "id": "person-meng-xiangfei",
@@ -33952,7 +34415,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "国家超级计算天津中心数据智能部部长。介绍天河·灵枢 2.0 的中医全科推理。",
+      "summary_zh": "《天津日报》报道中，国家超级计算天津中心的傅浩介绍了“天河·灵枢”2.0 从针灸场景向全科任务扩展的情况。",
       "orgs": [
         "国家超级计算天津中心"
       ],
@@ -33961,10 +34424,14 @@
         "industry"
       ],
       "links": {
-        "新闻": "https://epaper.tianjinwe.com/tjrb/h5/html5/2025-08/28/content_143090_2563267.htm"
+        "新闻": "https://epaper.tianjinwe.com/tjrb/h5/html5/2025-08/28/content_143090_2563267.htm",
+        "高校报道": "https://www.tjutcm.edu.cn/info/1047/2084.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "model-tianhe-lingshu"
+      ]
     },
     {
       "id": "person-xu-yulong",
@@ -34158,7 +34625,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "吉林工商学院副校长、教授。领衔研发众星·长白岐黄多模态中医药推理大模型。",
+      "summary_zh": "吉林工商学院介绍赵佳教授牵头多校团队研发“众星·长白岐黄”，面向家庭和医生设计了两种中医药应用。",
       "orgs": [
         "吉林工商学院"
       ],
@@ -34167,10 +34634,15 @@
         "university"
       ],
       "links": {
+        "项目报道": "https://www.jlbtc.edu.cn/info/1042/93113.htm",
+        "高校简介": "https://www.jlbtc.edu.cn/info/1080/43440.htm",
         "新闻": "https://jl.chinadaily.com.cn/a/202512/21/WS6947b1c2a310942cc4997b6e.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "model-zhongxing-changbai"
+      ]
     },
     {
       "id": "person-yan-chaosheng",
@@ -34527,7 +34999,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "庆熙大学韩医科大学针灸科副教授。主持韩医组学与人工智能实验室，用大数据和机器学习研究韩医诊断。",
+      "summary_zh": "朴延澈（박연철，Yeon-Cheol Park）在庆熙大学韩医科大学针灸学教研室任教。查英文论文时可从该校研究团队的成果目录核对署名。检索可同时用韩文姓名和英文连字符拼写。核对团队归属时再比对院系、医院和共同作者。",
       "orgs": [
         "庆熙大学韩医科大学"
       ],
@@ -34536,10 +35008,13 @@
         "university"
       ],
       "links": {
+        "学院名录": "https://kmc.khu.ac.kr/kmc_kor/user/bbs/BMSR00047/list.do?menuNo=4200173",
+        "研究生院": "https://gskh.khu.ac.kr/gskh_eng/user/contents/view.do?menuNo=13200190",
+        "实验室": "https://kmoa.khu.ac.kr/publications",
         "主页": "https://kmoa.khu.ac.kr/members"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-kim-yeonhak",
@@ -35227,7 +35702,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "天津中医药大学教授、博士生导师。做脉图形成机制和中医诊疗仪器。",
+      "summary_zh": "陆小左在《天津中医药》署名的研究涉及脉象模拟和脉图信息采集。两篇文章可用来区分模拟装置与实测数据。",
       "orgs": [
         "天津中医药大学"
       ],
@@ -35236,10 +35711,12 @@
         "university"
       ],
       "links": {
+        "研究一": "https://tjzhongyiyao.tjutcm.edu.cn/tjzyy/ch/reader/view_abstract.aspx?file_no=20060223&flag=1",
+        "研究二": "https://tjzhongyiyao.tjutcm.edu.cn/tjzyy/ch/reader/view_abstract.aspx?file_no=20120304&flag=1",
         "主页": "http://www.tjlnrdx.cn/system/2019/08/22/012340534.shtml"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-wang-xuemin",
@@ -35267,7 +35744,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "北京中医药大学中医学院二级教授、博士生导师。做四诊合参数字化，研发脉诊仪和四诊合参辅助诊疗仪。",
+      "summary_zh": "北京中医药大学资料列明牛欣为教授、博士生导师，研究方向包括中医四诊信息量化、脉诊仪器和四诊合参。学院教师资料第 1 页列有研究方向与仪器，学校项目报道另有“人体诊断信息”相关工作。",
       "orgs": [
         "北京中医药大学中医学院"
       ],
@@ -35276,10 +35753,16 @@
         "university"
       ],
       "links": {
+        "教师资料": "https://jichu.bucm.edu.cn/docs/2024-10/8f2f1fcf4ddf422e9ad1420106f4353a.pdf",
+        "项目报道": "https://xww.bucm.edu.cn/zhxw/6545.htm",
         "主页": "https://www.ais.cn/mentor/mentorDetail/e9bed53e-5e3b-11ec-b045-a85e45a23623"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://jichu.bucm.edu.cn/docs/2024-10/8f2f1fcf4ddf422e9ad1420106f4353a.pdf",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_source_page": 1
     },
     {
       "id": "person-yang-xuezhi",
@@ -35390,7 +35873,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "脉景董事长。做中医垂直模型、辅助开方和舌面诊图像库。",
+      "summary_zh": "2021 年的行业采访介绍了马峻昂在脉景的工作，以及团队怎样把中医经验整理成可供软件使用的资料。",
       "orgs": [
         "脉景"
       ],
@@ -35402,7 +35885,7 @@
         "新闻": "https://www.vbdata.cn/51488"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-zhou-peng-yimai",
@@ -35457,7 +35940,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "北京博奥晶方董事长。主持分子本草大模型，用通路数据做中药组方筛选和活性评价。",
+      "summary_zh": "博奥生物转载的采访介绍了博奥晶方杨越的工作，涉及分子本草、通路信息和中药研究中的计算方法。",
       "orgs": [
         "北京博奥晶方"
       ],
@@ -35466,10 +35949,11 @@
         "industry"
       ],
       "links": {
+        "机构报道": "https://www.capitalbio.com/news/132.html",
         "新闻": "http://www.zj.chinanews.com.cn/jzkzj/2025-12-24/detail-iheyfaae0556576.shtml"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-xiao-wei-kanion",
@@ -35497,7 +35981,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "广药集团董事长。推动从药材种植介入的人工智能中药模型。",
+      "summary_zh": "公开采访中，广药集团李小军谈到中医药垂直模型和药材生产环节的数字化工作。",
       "orgs": [
         "广药集团"
       ],
@@ -35509,7 +35993,7 @@
         "新闻": "https://news.dayoo.com/guangzhou/202609/22/139995_55006504.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-liang-haifeng",
@@ -35517,7 +36001,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "广药集团首席信息官、数字经济研究院副院长。负责药品溯源、智能制造和人工智能。",
+      "summary_zh": "广药集团在与广东联通的合作报道中，将梁海峰列为集团数智科创部部长及签约代表。其公开活动还涉及医药企业信息化。",
       "orgs": [
         "广药集团"
       ],
@@ -35526,10 +36010,11 @@
         "industry"
       ],
       "links": {
+        "机构报道": "https://www.gpc.com.cn/article/13755.html",
         "新闻": "http://event.d1net.com/cioyy2024/"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-wan-wuzhou",
@@ -35537,7 +36022,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "云南白药集团中央研究院院长。讲人工智能赋能下从创新药到智慧中药的研发。",
+      "summary_zh": "云南白药的合作公告将万五洲列为中央研究院院长。校企活动中，他参与了人工智能与药物研发的交流。签约报道记录合作方向与出席人员。确认个人技术贡献时，应另查课题分工、论文或专利署名。",
       "orgs": [
         "云南白药集团"
       ],
@@ -35546,10 +36031,12 @@
         "industry"
       ],
       "links": {
-        "主页": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/92/view/9201.html"
+        "项目记录": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/92/view/7170.html",
+        "主页": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/92/view/9201.html",
+        "机构报道": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/393/view/5966.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-li-shaochun",
@@ -35557,7 +36044,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "云南白药集团数字战略科学家、数智科技公司总经理、首席信息官。领衔中医药雷公大模型。",
+      "summary_zh": "云南白药集团有关数字化年会的报道介绍了李少春的数字战略和信息化工作。行业会议资料还提到雷公大模型。",
       "orgs": [
         "云南白药集团"
       ],
@@ -35566,10 +36053,12 @@
         "industry"
       ],
       "links": {
-        "新闻": "http://www.datayuan.cn/article/22489.htm"
+        "机构报道": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/17/view/7077.html",
+        "新闻": "http://www.datayuan.cn/article/22489.htm",
+        "项目记录": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/92/view/7170.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-ding-fengli",
@@ -35577,7 +36066,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "华润东阿阿胶首席信息官。布局滋补领域人工智能大模型，并用数字终端做中医体质辨识。",
+      "summary_zh": "2026 年数字丝路发展论坛的报道介绍了华润东阿阿胶首席信息官丁丰俐的发言，内容涉及滋补领域的人工智能和数字化服务。",
       "orgs": [
         "华润东阿阿胶"
       ],
@@ -35589,7 +36078,7 @@
         "新闻": "https://cn.chinadaily.com.cn/a/202607/23/WS6a61a78ca310d709c2fbf393.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-wang-zhibin",
@@ -36212,7 +36701,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "成都中医药大学药学院研究员、博士生导师。做中药饮片性状数字化评价，建有智能感官分析平台。",
+      "summary_zh": "成都中医药大学研究生院列出吴纯洁为博士研究生导师，研究涉及中药饮片的性状、质量评价和智能感官分析。研究生院的博士生导师页给出学科与研究方向。学校的研究员报道补充了中药饮片研究背景。",
       "orgs": [
         "成都中医药大学药学院"
       ],
@@ -36221,10 +36710,15 @@
         "university"
       ],
       "links": {
+        "导师页": "https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds/content_89740",
+        "高校报道": "https://www.cdutcm.edu.cn/info/1074/15711.htm",
         "主页": "https://www.cscsh.com/kj/198805.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds/content_89740",
+      "supervision_checked_at": "2026-12-29"
     },
     {
       "id": "person-li-zheng-tjutcm",
@@ -36429,7 +36923,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "华润江中湾里制造基地总经理。做固体制剂智能产线、制粒在线检测和人工智能视觉质检。",
+      "summary_zh": "江西中医药大学的活动记录把钟志坚列为华润江中湾里制造基地总经理。其公开授课和专利署名涉及制药工艺与生产质量管理。课程讲授、企业管理和发明署名分别记录。联合发明人名单不说明各自的具体贡献或指导关系。",
       "orgs": [
         "华润江中"
       ],
@@ -36438,10 +36932,16 @@
         "industry"
       ],
       "links": {
+        "高校报道": "https://kyc.jxutcm.edu.cn/info/1218/12964.htm",
+        "课程记录": "https://cxcyxy.jxutcm.edu.cn/info/1117/2931.htm",
+        "发明人": "https://patents.google.com/patent/CN120630921A/zh",
         "新闻": "https://www.jinantimes.com.cn/news-99-11066075.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "related_ids": [
+        "person-fei-yicheng"
+      ]
     },
     {
       "id": "person-xiong-haoshu",
@@ -36449,7 +36949,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "天士力先进制造技术经理。做中药过程检测、质量数字化和智能制造产线。",
+      "summary_zh": "半月谈关于天士力生产线的报道介绍了熊皓舒参与的中药制造数字化工作，涉及过程检测和质量管理。",
       "orgs": [
         "天士力"
       ],
@@ -36461,7 +36961,7 @@
         "新闻": "http://www.banyuetan.org/ppgs/detail/20190508/1000200033137571557301637982839273_1.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-zhang-shunnan",
@@ -36489,7 +36989,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "云南白药集团数智科技有限公司相关负责人。做灯塔工厂数智化和工业智能工厂升级。",
+      "summary_zh": "云南白药集团的调研和交流报道提到范启强参与数智化工厂建设，涉及制造流程、数据应用和工厂管理。",
       "orgs": [
         "云南白药集团"
       ],
@@ -36498,10 +36998,11 @@
         "industry"
       ],
       "links": {
+        "机构报道": "https://www.yunnanbaiyao.com.cn/view/ynbyM/1/176/view/9789.html",
         "主页": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/92/view/8368.html"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-shu-lian",
@@ -36509,7 +37010,7 @@
       "type": "person",
       "year": 2026,
       "section": "产业",
-      "summary_zh": "步长制药信息化建设与管理中心总经理。做中药制造板块的业财一体、仓储执行和产线机器人。",
+      "summary_zh": "e-works 的人物资料介绍了束炼在山东步长制药的信息化工作，涉及生产数据、仓储和业务系统之间的协同。",
       "orgs": [
         "步长制药"
       ],
@@ -36521,7 +37022,7 @@
         "新闻": "https://articles.e-works.net.cn/700/article153015.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-chen-hongbo",
@@ -37224,7 +37725,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "呼和浩特。内蒙古医科大学蒙医药研究院博士生导师、硕士生导师。建成蒙医药古文献数据库、方剂库和医案知识库。",
+      "summary_zh": "包哈申在内蒙古医科大学从事蒙医药文献整理和数字化研究。公开资料涉及古籍加工、结构化数据库和蒙医药知识整理。内蒙古社科联的学者资料列有蒙医药研究院和硕士生导师信息。附属医院的活动报道记录了另一时期的校内职务。",
       "orgs": [
         "内蒙古医科大学蒙医药研究院"
       ],
@@ -37233,10 +37734,16 @@
         "university"
       ],
       "links": {
+        "学者档案": "https://nmgsklwk.nmgskdata.org.cn/nmgsklInfoPublController/toScholarDetail?scholarId=20065",
+        "医院报道": "https://www.nmgfy.com/tpxw/info/2527.html",
+        "学术活动": "https://szb.northnews.cn/bfxb/resfile/2021-07-16/09/bfxb2021071609.pdf#page=1",
         "主页": "https://www.ais.cn/mentor/mentorDetail/3f3173ff-5e3c-11ec-b045-a85e45a23623"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "supervision_level": "masters",
+      "supervision_source": "https://nmgsklwk.nmgskdata.org.cn/nmgsklInfoPublController/toScholarDetail?scholarId=20065",
+      "supervision_checked_at": "2026-12-29"
     },
     {
       "id": "person-gao-guanglai",
@@ -37284,7 +37791,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "通辽。内蒙古民族大学硕士生导师。主持蒙医方剂数据挖掘，并用关联规则、决策树和聚类分析蒙药。",
+      "summary_zh": "张春生的研究线索包括关联规则算法和蒙医方剂数据挖掘。期刊题录将其与内蒙古民族大学计算机科学与技术学院联系起来。",
       "orgs": [
         "内蒙古民族大学"
       ],
@@ -37293,10 +37800,12 @@
         "university"
       ],
       "links": {
+        "期刊题录": "https://journal.yuanpingjia.com.cn/Journal/ArticleDetails/1407683",
+        "原刊": "https://www.joca.cn/EN/abstract/abstract16738.shtml",
         "主页": "http://school.freekaoyan.com/neimenggu/imun/daoshi/2021/06-24/16245408291512706.shtml"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29"
     },
     {
       "id": "person-zhang-suyalatu",
@@ -37304,7 +37813,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "通辽。内蒙古民族大学硕士生导师。用激光诱导击穿光谱结合机器学习和深度学习区分蒙药材。",
+      "summary_zh": "内蒙古民族大学的学位点报告列出张苏雅拉吐为教授、硕士生导师。院系资料和历史导师介绍可用于追踪光谱分析与蒙药研究线索。校方学位点年度报告第 7 页列有教师简介。蒙药方向另见历史导师目录，二者的发布时间不同。",
       "orgs": [
         "内蒙古民族大学"
       ],
@@ -37313,10 +37822,15 @@
         "university"
       ],
       "links": {
+        "学位点报告": "https://physics.imun.edu.cn/upload/files/2024/12/2ad0bbaf4a93e5e6.pdf",
         "主页": "http://school.freekaoyan.com/neimenggu/imun/daoshi/2021/06-24/16245398151512483.shtml"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "supervision_level": "masters",
+      "supervision_source": "https://physics.imun.edu.cn/upload/files/2024/12/2ad0bbaf4a93e5e6.pdf",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_source_page": 7
     },
     {
       "id": "person-agula",
@@ -38794,7 +39308,7 @@
       "type": "person",
       "year": 2026,
       "section": "医院",
-      "summary_zh": "兰州。甘肃省中医院院长、博士生导师。推动数字化舌诊和人工智能辅助望诊。",
+      "summary_zh": "徐州医科大学的学术活动介绍列出甘肃中医药领域的张志明为教授、博士研究生导师，报告围绕数字化舌诊及中西医结合展开。徐州医科大学“大学发展论坛第 297 讲”含报告摘要与主讲人简介。甘肃省中医院另有学术活动记录。",
       "orgs": [
         "甘肃省中医院"
       ],
@@ -38803,10 +39317,15 @@
         "hospital"
       ],
       "links": {
+        "主讲人简介": "https://kjc.xzhmu.edu.cn/info/1013/3544.htm",
+        "医院报道": "https://www.gszyy.com/xwzx/yydt/content_40614",
         "主页": "https://xxxy.xzhmu.edu.cn/info/1005/2985.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-06"
+      "verified_at": "2026-12-29",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://kjc.xzhmu.edu.cn/info/1013/3544.htm",
+      "supervision_checked_at": "2026-12-29"
     },
     {
       "id": "person-jin-xiaojie",
@@ -40304,35 +40823,61 @@
         "中国中医科学院中医药信息研究所",
         "Leipzig University"
       ],
-      "summary_zh": "梳理医学大语言模型发展脉络，展望其在中医药研究、知识挖掘与辅助诊疗中的应用，并讨论风险、对策与发展方向。",
+      "summary_zh": "杨乐乐等讨论大语言模型如何支持知识挖掘和诊疗辅助，并梳理应用前需解决的数据与评价问题。",
       "tags": [
         "survey"
       ],
       "links": {
+        "原刊": "https://zyhs.cbpt.cnki.net/portal/journal/portal/client/paper/bc2b2fa47fbbd0144ab6efd7a05d4319",
+        "英文页": "https://castjournals.cast.org.cn/joweb/zhzyyxk/EN/10.13193/j.issn.1673-7717.2025.02.004",
         "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2025.02.004"
       },
       "status": "published",
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "大语言模型在中医药领域的应用展望思考",
+      "authors": [
+        "杨乐乐",
+        "王哲",
+        "姚克宇",
+        "刘丽红",
+        "朱彦"
+      ]
     },
     {
       "id": "surv-ye2025-inheritance",
-      "name": "叶桦 et al. 2025: 大语言模型赋能中医药传承：前沿进展与应用展望",
+      "name": "叶桦等 2026：大语言模型赋能中医药传承：前沿进展与应用展望",
       "type": "survey",
-      "year": 2025,
+      "year": 2026,
       "venue": "中华中医药学刊",
       "orgs": [
         "成都中医药大学智能医学学院",
         "成都中医药大学基础医学院"
       ],
-      "summary_zh": "2025年11月11日网络首发的中文综述，系统梳理大语言模型在中医药数据挖掘、临床辅助决策与文化传承中的研究进展、挑战与展望。期刊页未提供DOI。",
+      "summary_zh": "叶桦等梳理大语言模型在知识挖掘、临床辅助与中医药文化传承中的应用。文章于 2025 年 11 月 11 日网络首发，编入《中华中医药学刊》2026 年第 12 期。",
       "tags": [
         "survey"
       ],
       "links": {
-        "论文": "https://zyhs.cbpt.cnki.net/portal/journal/portal/client/paper/3e19461f3fb08c22b2659ea83eb41d5a"
+        "正式卷期": "https://zyhs.cbpt.cnki.net/portal/journal/portal/client/paper/0f09033955895702ddf283d406f60885",
+        "初次发布": "https://zyhs.cbpt.cnki.net/portal/journal/portal/client/paper/3e19461f3fb08c22b2659ea83eb41d5a",
+        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.12.003"
       },
       "status": "published",
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "大语言模型赋能中医药传承：前沿进展与应用展望",
+      "authors": [
+        "叶桦",
+        "常颢玉",
+        "周玲艳",
+        "袁萍",
+        "刘毅",
+        "刘文平"
+      ],
+      "doi": "10.13193/j.issn.1673-7717.2026.12.003",
+      "online_first": "2025-11-11",
+      "volume": "44",
+      "issue": "12",
+      "pages": "13-18, 276"
     },
     {
       "id": "surv-xiao2024-zcy",
@@ -40344,16 +40889,25 @@
       "orgs": [
         "成都中医药大学"
       ],
-      "summary_zh": "专论梳理中医药大模型的数据存储与处理、RAG、MoE、RLHF、知识蒸馏及训练评测方法，并提出面向中医药数据特点的构建策略与应用场景。",
+      "summary_zh": "萧文科等从中医药数据的存储、整理和调用讲起，讨论检索增强、专家混合、知识蒸馏与模型评测如何衔接。",
       "tags": [
         "survey"
       ],
       "links": {
+        "原刊": "https://www.tiprpress.com/zcy/article/abstract/20241701",
+        "当期目录": "https://www.tiprpress.com/zcy/article/issue/2024_55_17",
         "DOI": "https://doi.org/10.7501/j.issn.0253-2670.2024.17.001",
         "论文": "http://www.tiprpress.com/zcy/article/pdf/20241701"
       },
       "status": "published",
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-29",
+      "paper_title": "中医药大语言模型的关键技术与构建策略",
+      "authors": [
+        "萧文科",
+        "宋驰",
+        "陈士林",
+        "陈伟"
+      ]
     },
     {
       "id": "surv-liu2025-std-gai",
@@ -42193,20 +42747,33 @@
         "清华大学深圳国际研究生院",
         "帝国理工学院"
       ],
-      "summary_zh": "李洪峥、王阶通讯等。发表于《中国实验方剂学杂志》2023 年 29 卷第 1 期的方法论文，以证候要素为中介，用多头注意力、复合词向量和随机失活构建改良 Transformer，在 8030 例王阶医案上训练，并对 100 例真实开方做定性比较。摘要未给出这 100 例的数值准确率；正文引用的 93% 和 96.46% 属于前期工作。Song 等综述曾把卷期误印为 9(1)，正式本为 29(1):148–154。官方期刊 PDF 可下载，未见印刷 Creative Commons 许可。",
+      "summary_zh": "李洪峥等用 8,030 例资料训练改良的 Transformer，另从真实病例中抽取 100 例测试，比较模型给出的方药与医师记录。",
       "tags": [
         "method",
         "herbal",
         "clinical"
       ],
       "links": {
-        "DOI": "https://doi.org/10.13422/j.cnki.syfjx.20221347",
         "论文": "https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20221347",
+        "DOI": "https://doi.org/10.13422/j.cnki.syfjx.20221347",
         "程序": "https://aipresc.xiaobaishiji.com/"
       },
       "doi": "10.13422/j.cnki.syfjx.20221347",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于改良Transformer算法的冠心病证候要素诊断处方模型分析",
+      "authors": [
+        "李洪峥",
+        "王阶",
+        "郭雨晨",
+        "张振鹏",
+        "李剑楠",
+        "李谦一",
+        "董艳",
+        "杜强"
+      ],
+      "volume": "29",
+      "issue": "1"
     },
     {
       "id": "surv-zeng2024-sfdm",
@@ -42336,19 +42903,26 @@
         "上海中医药大学",
         "佩珀代因大学"
       ],
-      "summary_zh": "何宇浩、李明通讯等。发表于《上海中医药杂志》2024 年 58 卷第 8 期的方法论文，用 ChatGPT 4.0 的自定义 GPTs 从《中华医方》351 首方剂抽取实体与关系并导入 neo4j，再与基于 bert-Chinese 的 CasRel、GPLinker 比较。GPTs 总计 P、R、F1 为 97.44%、98.09%、97.48%。实验由海外合作者完成，未见开放 GPTs、提示词或标注数据。正式本为 58(8):1–6，DOI 10.16305/j.1007-1334.2024.2401070。官方期刊 PDF 可下载，未见印刷 Creative Commons 许可。",
+      "summary_zh": "何宇浩等研究用 GPTs 从中医方剂文本里抽取实体和关系。原刊入口本次未能稳定打开，文章题名与页码可通过另一篇论文的参考文献核对。《中国高校科技》所链接论文的参考文献第 19 条著录《上海中医药杂志》2024 年 58 卷 8 期，1–6 页。",
       "tags": [
         "kg",
         "method",
-        "herbal"
+        "herbal",
+        "site-issue"
       ],
       "links": {
-        "DOI": "https://doi.org/10.16305/j.1007-1334.2024.2401070",
-        "论文": "https://shzyyzz.shzyyzz.com/zh/article/doi/10.16305/j.1007-1334.2024.2401070/"
+        "引文定位": "https://zgkc.cbpt.cnki.net/portal/journal/portal/client/paper/62dce40a1dadadd2a16ccfda56109648",
+        "旧入口": "https://doi.org/10.16305/j.1007-1334.2024.2401070",
+        "原刊旧址": "https://shzyyzz.shzyyzz.com/zh/article/doi/10.16305/j.1007-1334.2024.2401070/"
       },
       "doi": "10.16305/j.1007-1334.2024.2401070",
       "status": "published",
-      "verified_at": "2026-11-12"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于GPTs的中医知识图谱实体和关系抽取研究",
+      "pages": "1-6",
+      "volume": "58",
+      "issue": "8",
+      "verification_scope": "citation-only"
     },
     {
       "id": "surv-tian2023-atm-four-dx",
@@ -43637,7 +44211,7 @@
         "四川省工业自主可控人工智能工程技术研究中心",
         "中国科学技术大学"
       ],
-      "summary_zh": "西南科技大学向洋、李理、韩东轩、苑中旭在《计算机工程与应用》发表ReTCM。论文提出融合中医知识图谱、对齐理论–证候–治疗过程的三层外部知识库、检索增强生成与证据驱动反思机制，用于中医问诊，以减少幻觉与推理偏差。作者报告其在ROUGE-L、METEOR、FactScore和CMB上优于多种基线，并称在CMB上较HuangDI和GPT-4o分别提高5.8和6.9个百分点。期刊页标注接收2026年1月8日、修回2026年4月2日、在线2026年11月1日、出版2026年10月30日，刊于2026年62卷21期114–125页。本次打开了期刊官方页面。指标为作者自报。",
+      "summary_zh": "ReTCM 在回答后加入证据复查步骤，通过中医知识图谱和分层知识库再次检查理论、证候与治疗依据。作者报告，在 CMB 测试中，ReTCM 比 HuangDI 和 GPT-4o 分别高 5.8 和 6.9 个百分点。",
       "tags": [
         "rag",
         "kg"
@@ -43647,7 +44221,17 @@
         "DOI": "https://doi.org/10.3778/j.issn.1002-8331.2601-0109"
       },
       "status": "published",
-      "verified_at": "2026-11-19"
+      "verified_at": "2026-12-29",
+      "paper_title": "融合反思机制与检索增强生成技术的中医问诊模型",
+      "authors": [
+        "向洋",
+        "李理",
+        "韩东轩",
+        "苑中旭"
+      ],
+      "pages": "114-125",
+      "volume": "62",
+      "issue": "21"
     },
     {
       "id": "surv-deng2026-tcm-cancer-ai",
@@ -44458,7 +45042,7 @@
         "中国中医科学院中医药信息研究所",
         "中国中医科学院西苑医院脾胃病研究所"
       ],
-      "summary_zh": "中国中医科学院中医药信息研究所李敬华、祖雅琪、刘张怡与西苑医院脾胃病研究所唐旭东在《中医杂志》发表文章，系统讨论人工智能与大模型算法在中医脾胃病研究中的应用路径，认为自然语言处理和深度学习可提高文献处理、知识挖掘与临床证据整合效率，并支持诊疗决策、个性化方案生成和疗效预测；同时提出应加强多模态数据融合、跨学科协作和伦理规范。期刊页给出基本信息为《中医杂志》2026年67卷2期149–152、158页，DOI 为 10.13288/j.11-2166/r.2026.02.006，发布时间 2026-01-14。本次打开了期刊官方论文页并读到中英文摘要。这是综述性文章，不是新模型发布。",
+      "summary_zh": "李敬华等讨论怎样将自然语言处理、深度学习和大模型用于中医脾胃病研究，重点涉及病历信息整理与临床研究任务。",
       "tags": [
         "survey"
       ],
@@ -44467,7 +45051,14 @@
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.02.006"
       },
       "status": "published",
-      "verified_at": "2026-11-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "人工智能与大模型算法在中医脾胃病研究中的应用",
+      "authors": [
+        "李敬华",
+        "祖雅琪",
+        "刘张怡",
+        "唐旭东"
+      ]
     },
     {
       "id": "dynamic-tongue-phenotyping",
@@ -44580,7 +45171,7 @@
       "year": 2026,
       "date": "2026.10.22",
       "venue": "世界科学技术-中医药现代化",
-      "summary_zh": "《世界科学技术-中医药现代化》刊发研究，以团队自研“松果问诊”模型为对象，构建基于 Agent 的前后双阶段方法，试图降低中医智能问诊大模型的幻觉并提高糖尿病领域的辨证准确性与可解释性。官方摘要页写明：前处理用知识蒸馏（教师模型 LLaMA2-70B、学生模型 DeepSeek-LLM-7B）结合中医十问歌采集症状；后处理用中西医融合的图检索增强生成，整合基于 1047 例糖尿病电子病历构建的动态知识图谱（3637 个实体、16939 条关系）与医学指南向量库；Agent 以闭环控制贯穿流程。作者报告在 500 例复杂病例测试集上，优化后辨证准确率 91.3%（提升 12.7%），幻觉率降至 7.2%，知识覆盖率 85.6%，症状识别 F1 为 93%，专家评分逻辑一致性 8.7/10、理论契合度 8.9/10。期刊官方摘要页标注发布日期 2026-10-22，稿件号 20260103001。本次打开了期刊官方摘要页并读到中英文摘要；该页摘录未给出作者姓名，故不编写作者与单位。指标均为作者自报。",
+      "summary_zh": "研究把松果问诊的处理分成症状整理和证据复查两步。团队用 1,047 份糖尿病电子病历建图，另报告了 500 个复杂病例的测试结果。知识图谱含 3,637 个实体、16,939 条关系。按论文的判定方法，测试中辨证准确率为 91.3%，幻觉率为 7.2%。",
       "tags": [
         "rag",
         "kg"
@@ -44589,7 +45180,8 @@
         "论文": "http://author.wst.ac.cn/zyyxdh/article/abstract/20260103001"
       },
       "status": "published",
-      "verified_at": "2026-11-25"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于 Agent 前后处理技术中医问诊模型幻觉的研究"
     },
     {
       "id": "course-lnutcm-yaoshi",
@@ -46146,7 +46738,7 @@
         "国家中医药管理局中医师资格认证中心",
         "北京中医药大学东方医院"
       ],
-      "summary_zh": "李新龙、王速临、闫东宁、赵欣然与张根明（邮箱 zhanggenming@163.com）在《中医杂志》发表论文，讨论病证结合模式下中医智能辨证的思路。期刊官方文章页摘要提出：症状信息的模糊性在缺乏约束的症证直接推理中易被放大，传统中医疾病概念难以作为高稳定性先验；作者主张以现代医学疾病作为结构性先验变量，重构病、症、证三层信息关系，通过疾病约束实现四诊信息筛选与推理空间压缩，并结合人工智能多模态融合、知识图谱等技术，构建先验知识与临床数据联合驱动的智能辨证模式。官方页标注 2026 年 67 卷 07 期，页码 705-709，DOI 10.13288/j.11-2166/r.2026.07.001，发布时间与出版时间均为 2026-04-02。基金项目包括国家自然科学基金（82305058）等。本次打开了《中医杂志》官方门户文章页（HTTP 200）并读到中英文关键词、摘要、作者、单位、DOI 与日期。",
+      "summary_zh": "李新龙等讨论同一组症状为何会支持多种辨证解释，并提出先用疾病信息缩小推理范围，再识别最有区分力的症状。",
       "tags": [
         "kg"
       ],
@@ -46155,7 +46747,15 @@
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.07.001"
       },
       "status": "published",
-      "verified_at": "2026-11-27"
+      "verified_at": "2026-12-29",
+      "paper_title": "从疾病“模糊性与精确性”再议病证结合模式下中医智能辨证的思路",
+      "authors": [
+        "李新龙",
+        "王速临",
+        "闫东宁",
+        "赵欣然",
+        "张根明"
+      ]
     },
     {
       "id": "wu2026-chd-ai-cds",
@@ -46172,7 +46772,7 @@
         "河南中医药大学第一临床医学院",
         "河南中医药大学信息技术学院"
       ],
-      "summary_zh": "吴文俊、王新陆、于瑞、李一卓、卫靖靖、李彬、许玉龙与朱明军（邮箱 zhumingjun317@163.com）在《中医杂志》发表论文，提出冠心病中西医结合智能辅助诊疗系统的构建框架与实施路径。期刊官方文章页摘要写明：针对诊断分型、危险分层、中医辨证、治疗推荐与随访管理协同不足，依据国内外冠心病诊疗指南、中医临床诊疗指南、专家共识及相关循证证据重构流程，系统设计包括西医诊断门控、中医证素辨识与证型候选生成、中西医融合知识图谱、指南规则引擎、模型研发与人机协同确认机制；数据框架以“病-证-症-诊-治-康-效”为核心，流程为“指南规则门控-证素辨识与证型候选生成-知识图谱推理-个体化推荐-医师确认-随访反馈”，并设定可解释性、安全性、临床可用性及分阶段验证路径。官方页标注 2026 年 67 卷 22 期，页码 2386-2396，DOI 10.13288/j.11-2166/r.2026.22.005，发布时间与出版时间均为 2026-11-16。基金包括国家科技重大专项（2024ZD0522000）和河南省中医药科研专项课题（2025ZKY009）。本次打开了《中医杂志》官方门户文章页（HTTP 200）并读到摘要、作者、单位、DOI 与日期。这是框架与方法学论文，不是已部署系统的效果评价。",
+      "summary_zh": "吴文俊等讨论怎样把冠心病分型、风险变化、中医辨证和随访资料组织在同一套辅助诊疗流程里，并给出系统设计建议。",
       "tags": [
         "kg"
       ],
@@ -46181,7 +46781,18 @@
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.22.005"
       },
       "status": "published",
-      "verified_at": "2026-11-27"
+      "verified_at": "2026-12-29",
+      "paper_title": "冠心病中西医结合智能辅助诊疗系统的构建框架与实施路径",
+      "authors": [
+        "吴文俊",
+        "王新陆",
+        "于瑞",
+        "李一卓",
+        "卫靖靖",
+        "李彬",
+        "许玉龙",
+        "朱明军"
+      ]
     },
     {
       "id": "zhou2026-guideline-agent",
@@ -46195,16 +46806,28 @@
         "中国中医科学院中医临床基础医学研究所",
         "首都医科大学附属北京中医医院"
       ],
-      "summary_zh": "周峰、陈腾飞、张婉迪、李浩源、宗星煜、林甲昊、刘清泉与赵国桢在《中医杂志》发表论文，讨论基于临床实践指南构建中西医诊疗智能体的方法学问题。期刊官方文章页摘要提出：以指南为唯一数据源构建知识库，并梳理全流程五大核心方法学难题及对应方案，包括设计可区分中西医概念的本体框架、采用“算法提取-专家审核”闭环减少提取误差、依托专家共识弥补指南细分场景决策缺失、建立多阶段标准化智能体输出流程以减少幻觉，以及构建体现临床适用性的模型评价标准。作者还强调多学科专家全程参与、指南遴选与质量评价、智能体验证与迭代，并指出知识同步更新机制仍有局限，需大规模真实世界研究验证。官方页标注 2026 年 67 卷 17 期，页码 1853-1857，DOI 10.13288/j.11-2166/r.2026.17.009，发布时间、出版时间与网络发布时间均为 2026-08-12。基金项目包括国家自然科学基金（82505374）等。页面列有邮箱 dazhen2123@126.com，但未在摘录中明确标注对应哪一位作者。本次打开了《中医杂志》官方门户文章页（HTTP 200）。",
+      "summary_zh": "周峰等提出从临床指南建立知识库，用算法提取条目并交给专家复核，重点讨论中西医术语对应和指南覆盖不足时的处理方式。",
       "tags": [
         "agent"
       ],
       "links": {
         "论文": "https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/866cab845ebe6bf994dbec8596283d57",
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120261000824769",
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.17.009"
       },
       "status": "published",
-      "verified_at": "2026-11-27"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于临床实践指南的中西医诊疗智能体构建的方法学思考",
+      "authors": [
+        "周峰",
+        "陈腾飞",
+        "张婉迪",
+        "李浩源",
+        "宗星煜",
+        "林甲昊",
+        "刘清泉",
+        "赵国桢"
+      ]
     },
     {
       "id": "zhangyr2026-ai-syndrome-threshold",
@@ -46218,17 +46841,25 @@
         "暨南大学中医学院",
         "北京中医药大学"
       ],
-      "summary_zh": "张瀛仁、南楠、郝闻致与陈家旭（邮箱 chenjiaxu@hotmail.com）在《中医杂志》发表论文，讨论人工智能中医诊断系统的辨证能力阈值与人机协同路径。期刊官方文章页摘要提出：中医诊断的主体性与经验性决定 AI 中医诊断系统的辨证能力存在阈值，包括技术阈值和理论阈值，即系统因无法复刻医者主体认知、临证感知与人文关怀而形成的临界能力点；并据此提出人机协同实践路径，包括明确 AI 的辅助诊疗定位、优化算法以实现技术适配、强化医者主体素养培育、推进跨学科交叉协作。官方页标注 2026 年 67 卷 20 期，页码 2155-2160，DOI 10.13288/j.11-2166/r.2026.20.002，发布时间与出版时间均为 2026-10-14。基金项目包括国家重点研发计划（2023YFE0209500）、国家自然科学基金（82430126）等。本次打开了《中医杂志》官方门户文章页（HTTP 200）并读到摘要、作者、单位、DOI 与日期。这是理论与方法学讨论，不是新系统评测。",
+      "summary_zh": "张瀛仁等讨论模型从病例文字中能获得哪些线索，以及哪些判断依赖临床观察、经验和沟通，并据此提出人机分工。",
       "tags": [
         "syndrome",
         "method"
       ],
       "links": {
         "论文": "https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/b48bd0ddad3a85e5983c44cb07e79658",
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120261101843731",
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.20.002"
       },
       "status": "published",
-      "verified_at": "2026-11-27"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于认知主体性的人工智能中医诊断系统辨证能力阈值阐释与人机协同路径构建",
+      "authors": [
+        "张瀛仁",
+        "南楠",
+        "郝闻致",
+        "陈家旭"
+      ]
     },
     {
       "id": "liangjx2026-ai-tcm-heritage",
@@ -46242,16 +46873,29 @@
         "河南中医药大学",
         "河南中医药大学第一附属医院"
       ],
-      "summary_zh": "梁锦晓、栗蕊、赵瑞霞、崔鸿雁、杨星、王雪寒、任蕤、姜中旗与邵明义（邮箱 shmy1016@163.com）在《中医杂志》发表论文，讨论人工智能应用与中医学术思想传承的冲突及策略。期刊官方文章页摘要提出：现有 AI 模型基于形式逻辑与统计概率的“经典推理”模式，难以适配中医学以象思维、辨证论治为核心的非线性、整体性认知逻辑，可能导致数字化传承中核心精髓被误读；作者主张构建面向中医语境、基于语义映射与关系推理的辅助理解框架，将 AI 角色从知识“替代者”重构为临床“对话者”，并明确其在中医智慧传承中的应用边界。官方页标注 2026 年 67 卷 19 期，页码 2037-2041，DOI 10.13288/j.11-2166/r.2026.19.001，发布时间与出版时间均为 2026-09-29。基金项目包括国家自然科学基金（82474681）等。本次打开了《中医杂志》官方门户文章页（HTTP 200）。这是理论讨论，不是新模型或系统评测。",
+      "summary_zh": "梁锦晓等讨论用人工智能整理名医经验时，哪些判断容易在结构化过程中丢失，以及怎样让临床专家参与核对。",
       "tags": [
         "perspective"
       ],
       "links": {
         "论文": "https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/d36ef091dbf01c59fb077fe6ce4817c0",
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120261101843537",
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.19.001"
       },
       "status": "published",
-      "verified_at": "2026-11-27"
+      "verified_at": "2026-12-29",
+      "paper_title": "人工智能应用与中医学术思想传承的冲突及策略研究",
+      "authors": [
+        "梁锦晓",
+        "栗蕊",
+        "赵瑞霞",
+        "崔鸿雁",
+        "杨星",
+        "王雪寒",
+        "任蕤",
+        "姜中旗",
+        "邵明义"
+      ]
     },
     {
       "id": "zhoucy2026-tcm-plan-equity",
@@ -46715,7 +47359,7 @@
         "University of California, Los Angeles"
       ],
       "section": "高校",
-      "summary_zh": "洛杉矶。加州大学洛杉矶分校官方 UCLA Profiles 人员页写明：Kakit P. Hui 的职务为 Professor of Clinical, Medicine，所属医学院（School Medicine），邮箱为 khui@mednet.ucla.edu。页面概述写明：Dr. Kakit P. Hui holds the Wallis Annenberg Endowed Chair in Integrative East-West Medicine。出版物列表由 MEDLINE/PubMed 等来源自动汇总，可见其参与耳针与针刺、东西方整合安宁疗护，以及中药相关论文。本次打开了 UCLA Profiles 官方个人页。页面未见中文姓名，故条目沿用该页所用英文名。",
+      "summary_zh": "洛杉矶。加州大学洛杉矶分校官方 UCLA Profiles 人员页写明：Kakit P. Hui 的职务为 Professor of Clinical, Medicine，所属医学院（School Medicine）。页面概述写明：Dr. Kakit P. Hui holds the Wallis Annenberg Endowed Chair in Integrative East-West Medicine。出版物列表由 MEDLINE/PubMed 等来源自动汇总，可见其参与耳针与针刺、东西方整合安宁疗护，以及中药相关论文。本次打开了 UCLA Profiles 官方个人页。页面未见中文姓名，故条目沿用该页所用英文名。",
       "tags": [
         "mentor",
         "university"
@@ -48946,7 +49590,7 @@
         "江西中医药大学"
       ],
       "section": "高校",
-      "summary_zh": "南昌。江西中医药大学中医学院•中医治未病学院官方个人页写明：陈焕文，江西中医药大学副校长，教授，博士生导师。页面写明其为江西省第一位本土培养的集国家杰青、长江、万人等多个国家级人才荣誉于一身的学者，曾经以第一获奖人荣获江西省自然科学一等奖3项、发明奖一等奖1项，并转化新冠肺炎呼气快检技术等专利。研究领域涉及分析化学（直接质谱分析、穿戴式设备研制）、质谱制备（药物合成）、药物制剂及药理研究（参附汤减毒增效等）。发表SCI论文140余篇，被SCI他引2700余次；已获授权专利23项，其中发明专利9项；主持国家科技部专项基金、国家自然科学基金、瑞士自然科学基金及其它省部级项目20余项。页面日期为2024-05-18。本次打开了该学院官方个人主页。",
+      "summary_zh": "江西中医药大学的教师资料列明陈焕文为教授、博士生导师，介绍了质谱技术及其在中医药研究中的应用。中医学院、治未病学院的个人页可核对任职、导师身份和研究方向。",
       "tags": [
         "mentor",
         "university"
@@ -48955,7 +49599,10 @@
         "主页": "https://jcyxy.jxutcm.edu.cn/info/5161/23481.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-29",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://jcyxy.jxutcm.edu.cn/info/5161/23481.htm",
+      "supervision_checked_at": "2026-12-29"
     },
     {
       "id": "person-jiang-xiaomin",
@@ -48968,7 +49615,7 @@
         "江西省中医院"
       ],
       "section": "高校",
-      "summary_zh": "南昌。江西中医药大学岐黄国医书院官方个人简介页写明：蒋小敏，女，教授，主任中医师，博士生导师，国家第5批中医药学术经验继承指导老师，江西省名中医。现任江西省中医院国医堂主任，兼任江西中医药大学临床医学院中医临床基础学科组组长，国家中医药管理局重点建设学科伤寒学学科带头人。荣获全国首批杰出女中医、全国优秀中医临床人才、国家首届中医药高等学校教学名师、江西省教学名师等称号。页面写明其坚持一线教学34年，主讲课程为江西省本科精品课程、硕士生优质课程；主持完成多件省部级教研课题，并坚持临床一线，用大量时间和精力开展中医治未病与科普工作，2011年以来一直是国家中医药科学文化宣讲团专家。页面日期为2022-09-15。本次打开了该书院官方个人主页。",
+      "summary_zh": "江西中医药大学岐黄国医书院介绍蒋小敏为教授、主任中医师、博士生导师，并列出名老中医药专家学术经验继承指导工作。书院网站的“蒋小敏简介”分别记载临床职称、研究生指导及经验传承工作。",
       "tags": [
         "mentor",
         "university"
@@ -48977,7 +49624,10 @@
         "主页": "https://qhsy.jxutcm.edu.cn/info/1030/1073.htm"
       },
       "status": "published",
-      "verified_at": "2026-11-29"
+      "verified_at": "2026-12-29",
+      "supervision_level": "doctoral",
+      "supervision_source": "https://qhsy.jxutcm.edu.cn/info/1030/1073.htm",
+      "supervision_checked_at": "2026-12-29"
     },
     {
       "id": "person-yang-haiyan-jxutcm",
@@ -49220,7 +49870,7 @@
         "Dongfang Hospital, Beijing University of Chinese Medicine",
         "Monitoring and Statistical Research Center, National Administration of Traditional Chinese Medicine"
       ],
-      "summary_zh": "Chongyun Zhou（周崇云）、Yifan Wang、Chuchu Zhang、Yichen Bai、Huajun Sun、Yang Liu 与 Haiyan Li 在 Frontiers in Digital Health 发表观点文章，讨论如何对中医大模型做有临床依据的评价。官方全文页与开放获取 PDF（8页，HTTP 200，application/pdf，许可为 CC BY）将文章类型标为 Perspective，收稿日期 2026-09-24，修回日期 2026-10-17，接受日期 2026-10-21，发表日期 2026-11-03，卷号 8，论文识别号 2009170。摘要指出，医师资格考试题因其标准化和可及性，已成为评价中医大模型的常用基准，但考试成绩本身不能证明模型能够支持临床推理或改善患者照护。文章分析了这一评价范式兴起的原因，以及临床知识表征、职业能力覆盖、评价数据完整性和计分方式与中医实践相容性等四类潜在偏倚，并强调这些限制针对的是对基准结果的解释和适用范围，而不是否定标准化知识评价本身。作者提出有临床依据的评价框架，将动态临床情景、开放生成、多模态评估、纵向复测和临床验证结合起来：可用逐步披露信息的多轮问诊测试不确定性下的推理，用处方生成和多模态任务考察个体化治疗与诊察结果整合；专家评审与自动指标应评估适当性、一致性和安全性，并在模拟决策和人机协作中继续评价；推荐质量、决策效率和患者结局应作为不同终点。通信作者为李海燕（中国中医科学院中医药信息研究所，lihy@mail.cintcm.ac.cn）与刘洋（国家中医药管理局监测统计研究中心）。第一作者单位还包括北京中医药大学东方医院。本次打开了官方全文页、PMC 页（PMC13774122）和官方 PDF。",
+      "summary_zh": "Chongyun Zhou（周崇云）、Yifan Wang、Chuchu Zhang、Yichen Bai、Huajun Sun、Yang Liu 与 Haiyan Li 在 Frontiers in Digital Health 发表观点文章，讨论如何对中医大模型做有临床依据的评价。官方全文页与开放获取 PDF（8页，HTTP 200，application/pdf，许可为 CC BY）将文章类型标为 Perspective，收稿日期 2026-09-24，修回日期 2026-10-17，接受日期 2026-10-21，发表日期 2026-11-03，卷号 8，论文识别号 2009170。摘要指出，医师资格考试题因其标准化和可及性，已成为评价中医大模型的常用基准，但考试成绩本身不能证明模型能够支持临床推理或改善患者照护。文章分析了这一评价范式兴起的原因，以及临床知识表征、职业能力覆盖、评价数据完整性和计分方式与中医实践相容性等四类潜在偏倚，并强调这些限制针对的是对基准结果的解释和适用范围，而不是否定标准化知识评价本身。作者提出有临床依据的评价框架，将动态临床情景、开放生成、多模态评估、纵向复测和临床验证结合起来：可用逐步披露信息的多轮问诊测试不确定性下的推理，用处方生成和多模态任务考察个体化治疗与诊察结果整合；专家评审与自动指标应评估适当性、一致性和安全性，并在模拟决策和人机协作中继续评价；推荐质量、决策效率和患者结局应作为不同终点。通信作者为李海燕（中国中医科学院中医药信息研究所）与刘洋（国家中医药管理局监测统计研究中心）。第一作者单位还包括北京中医药大学东方医院。本次打开了官方全文页、PMC 页（PMC13774122）和官方 PDF。",
       "tags": [
         "evaluation"
       ],
@@ -49290,7 +49940,7 @@
       ],
       "venue": "世界科学技术-中医药现代化",
       "doi": "10.11842/wst.20250626002",
-      "summary_zh": "陈芷芊、邓诗敏、傅昊阳、王国、徐飞龙、钟涛、曾宇平在《世界科学技术-中医药现代化》2026年第8期（2562—2569页）发表的论文，讨论基于大模型构建名老中医诊疗算法时面临的主要问题，包括多模态数据整合难、术语标准化不足、技术逻辑冲突、理论方法隔阂以及应用落地障碍，并提出多模态数据治理、中医辨证逻辑可计算化、小样本学习、理论范式重构及人机协同诊疗体系优化等突破路径。国家科技期刊平台页面标注该文为OA。本次打开了国家科技期刊平台官方文献页。期刊官网全文页和可核验的原文PDF今夜未能打开或下载。",
+      "summary_zh": "陈芷芊等讨论将名老中医经验转化为模型时的难点，包括多种诊察资料怎样对齐、如何整理术语，以及怎样保留临床判断的背景。",
       "tags": [
         "survey"
       ],
@@ -49299,7 +49949,8 @@
         "国家科技期刊平台": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120261000469739"
       },
       "status": "published",
-      "verified_at": "2026-12-01"
+      "verified_at": "2026-12-29",
+      "paper_title": "基于人工智能构建名老中医诊疗模型的困点堵点和突破路径"
     },
     {
       "id": "news-202606-qingjian-liver-tcm-model",
@@ -49422,17 +50073,23 @@
       ],
       "venue": "计算机科学与探索",
       "doi": "10.3778/j.issn.1673-9418.2604012",
-      "summary_zh": "王兵、李一、张兴鹏在《计算机科学与探索》发表的论文（DOI 10.3778/j.issn.1673-9418.2604012），针对中医药问答生成中通用大模型关键知识覆盖不足、语义表达不稳定的问题，提出基于知识覆盖约束（Knowledge Coverage, KC）的参数高效微调方法。作者构建基于本地大模型的自动化数据处理流程，通过实体与关系抽取将问答文本转化为含三元组标注的指令微调数据；再将三元组中的实体与关系映射为关键词token集合，引入覆盖损失，引导模型在生成过程中覆盖关键知识点，并设计与训练目标一致的知识覆盖评价指标，以补充BLEU-4、ROUGE-L、BERTScore等通用指标。实验结果显示，相较基础模型，该方法在KC指标上提升约10.0%；相较无知识覆盖约束的普通LoRA微调，KC指标再提升约2.0%；与检索增强生成基线相比，在BLEU-4、ROUGE-L和KC上亦更优。本次打开了《计算机科学与探索》官网中英文论文页。打开的页面给出了完整作者署名、单位和摘要，但未列出可核验的在线发表或卷期日期，故仅著录年份2026，不以推测日期作为著录依据。期刊页提供PDF入口，今夜未能下载到可核验的开放获取原文PDF。",
+      "summary_zh": "王兵、李一和张兴鹏研究中医问答中遗漏关键知识的问题，将知识覆盖要求纳入参数高效微调流程。",
       "tags": [
         "paper"
       ],
       "links": {
-        "DOI": "https://doi.org/10.3778/j.issn.1673-9418.2604012",
         "论文": "http://fcst.ceaj.org/CN/10.3778/j.issn.1673-9418.2604012",
-        "英文页": "http://fcst.ceaj.org/EN/10.3778/j.issn.1673-9418.2604012"
+        "英文页": "http://fcst.ceaj.org/EN/10.3778/j.issn.1673-9418.2604012",
+        "DOI": "https://doi.org/10.3778/j.issn.1673-9418.2604012"
       },
       "status": "published",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-29",
+      "paper_title": "面向大模型的中医药知识增强微调研究",
+      "authors": [
+        "王兵",
+        "李一",
+        "张兴鹏"
+      ]
     },
     {
       "id": "news-202610-shandong-formula-granule-rules",
@@ -49720,17 +50377,27 @@
       ],
       "venue": "中华中医药学刊",
       "doi": "10.13193/j.issn.1673-7717.2026.09.003",
-      "summary_zh": "石桥、汪美霞、王艳昕、侯志峰、钱南南、邵宁书、杨文明在《中华中医药学刊》2026年第44卷第9期（14—18页）发表的文章（DOI 10.13193/j.issn.1673-7717.2026.09.003），讨论人工智能在中医临床科研思路与方法中的应用价值。官方期刊平台英中文论文页写明：文章阐述人工智能与中医临床科研结合的背景、意义、可行性与优势，并分析其在中医临床数据收集与整理、中医诊断辅助和治疗方案优化等方面的应用方式，旨在为中医临床科研现代化提供理论支持和技术指导。作者单位为安徽中医药大学第一附属医院和安徽中医药大学研究生院，通讯作者为杨文明。栏目为“数字中医药”；出版日期 2026-09-10，网络出版/上线日期 2026-10-20。本次打开了全国学会期刊平台（castjournals.cast.org.cn）官方论文页，作者署名、摘要、DOI、卷期页码和日期齐全。",
+      "summary_zh": "石桥等按临床科研任务介绍人工智能的用法，帮助读者梳理资料处理、研究分析和结果评价分别需要什么证据。",
       "tags": [
         "survey"
       ],
       "links": {
-        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.09.003",
         "论文": "https://castjournals.cast.org.cn/joweb/zhzyyxk/CN/10.13193/j.issn.1673-7717.2026.09.003",
-        "英文页": "https://castjournals.cast.org.cn/joweb/zhzyyxk/EN/10.13193/j.issn.1673-7717.2026.09.003"
+        "英文页": "https://castjournals.cast.org.cn/joweb/zhzyyxk/EN/10.13193/j.issn.1673-7717.2026.09.003",
+        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.09.003"
       },
       "status": "published",
-      "verified_at": "2026-12-04"
+      "verified_at": "2026-12-29",
+      "paper_title": "人工智能在中医临床科研中的应用实践与展望",
+      "authors": [
+        "石桥",
+        "汪美霞",
+        "王艳昕",
+        "侯志峰",
+        "钱南南",
+        "邵宁书",
+        "杨文明"
+      ]
     },
     {
       "id": "consensus-csco2026-mpe-tcm-wm",
@@ -49743,17 +50410,18 @@
       ],
       "venue": "中华中医药学刊",
       "doi": "10.13193/j.issn.1673-7717.2026.09.047",
-      "summary_zh": "中国临床肿瘤学会（CSCO）中西医结合专家委员会在《中华中医药学刊》2026年第44卷第9期（251—258页）发布《恶性胸腔积液中西医结合诊治专家共识》（DOI 10.13193/j.issn.1673-7717.2026.09.047）。官方期刊平台论文页摘要写明：恶性胸腔积液（MPE）是肺癌、乳腺癌、卵巢癌及恶性淋巴瘤等晚期恶性肿瘤的常见并发症，中位生存期多为3～12个月；现有西医措施多为姑息性干预，复发率高、疗效不稳定。共识强调在现代医学规范诊治基础上，发挥中医辨证论治和整体调节优势，形成系统、个体化的综合干预模式，以规范中西医结合诊治、提高临床疗效。栏目为“专家共识与指南”；出版日期 2026-09-10，网络出版/上线日期 2026-10-20。本次打开了全国学会期刊平台官方中英文论文页，责任者、摘要、DOI、卷期页码和日期齐全。",
+      "summary_zh": "中国临床肿瘤学会中西医结合专家委员会发布的共识，梳理恶性胸腔积液的诊治问题。用于医学问答研究时，可据此观察模型能否找到对应条文并交代适用范围。",
       "tags": [
         "paper"
       ],
       "links": {
-        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.09.047",
         "论文": "https://castjournals.cast.org.cn/joweb/zhzyyxk/CN/10.13193/j.issn.1673-7717.2026.09.047",
-        "英文页": "https://castjournals.cast.org.cn/joweb/zhzyyxk/EN/10.13193/j.issn.1673-7717.2026.09.047"
+        "英文页": "https://castjournals.cast.org.cn/joweb/zhzyyxk/EN/10.13193/j.issn.1673-7717.2026.09.047",
+        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.09.047"
       },
       "status": "published",
-      "verified_at": "2026-12-04"
+      "verified_at": "2026-12-29",
+      "paper_title": "恶性胸腔积液中西医结合诊治专家共识"
     },
     {
       "id": "zzyz-wu2026-pattern-hallucination",
@@ -49765,16 +50433,32 @@
       ],
       "venue": "中医杂志",
       "doi": "10.13288/j.11-2166/r.2026.17.008",
-      "summary_zh": "吴沁蔚、高雨竹、苟兴悦、姚俊宇、周川淦、薛正淳、徐志荣、陈新林、曹东在《中医杂志》2026年第67卷第17期（1845—1852页）发表的研究（DOI 10.13288/j.11-2166/r.2026.17.008），比较不同自动评测方法判定大语言模型中医证型幻觉的效能。国家科技期刊平台官方文献页（标注 OA）写明：作者从中文核心/CSCD 期刊公开医案构建 598 例标准化辨证试题，分别输入 5 种中文大模型，得到 2990 条证型输出；以 Qwen3-Next-80B-A3B-Thinking 的 598 条输出为对象，由两名中级以上职称执业中医师独立标注、第三名副高职称医师裁决。比较了证型文本语义相似度（方法A）、证素加权 Jaccard 规则阈值（方法B）和融合证素差异与语义特征的机器学习分类（方法C）。方法C中多层感知机综合表现较优，AUROC、PR-AUC、F1、灵敏度和特异度分别为 0.933、0.951、0.871、0.857 和 0.846；在“DeepSeek-R1 证素抽取与 MLP 分类器”框架下，5 种大模型证型幻觉率的探索性估计为 56.0%–77.4%。基金项目包括国家重点研发计划（2023YFC3503002）等。本次打开了国家科技期刊平台官方文献页和 DOI 解析页，作者署名、中英文摘要、卷期页码和 DOI 齐全；期刊官方门户页的具体发布日未在该平台页列出，故只著录年份 2026。",
+      "summary_zh": "吴沁蔚等将 598 个医案分别交给 5 个模型，得到 2,990 条证型输出。人工判定集中在Qwen3-Next-80B-A3B-Thinking 的 598 条输出，用于比较自动评测方法。比较语义相似度、证素规则和分类器时，应标明人工参照来自哪个模型。不能把这一组人工判定推广到另外四个模型。",
       "tags": [
         "paper"
       ],
       "links": {
+        "国家科技期刊平台": "https://opaj.napstic.cn/periodicalArticle/0120261000824750",
         "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.17.008",
-        "国家科技期刊平台": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120261000824750"
+        "旧链接": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120261000824750"
       },
       "status": "published",
-      "verified_at": "2026-12-04"
+      "verified_at": "2026-12-29",
+      "paper_title": "面向中医辨证任务的大语言模型证型幻觉自动评测方法比较研究",
+      "authors": [
+        "吴沁蔚",
+        "高雨竹",
+        "苟兴悦",
+        "姚俊宇",
+        "周川淦",
+        "薛正淳",
+        "徐志荣",
+        "陈新林",
+        "曹东"
+      ],
+      "pages": "1845-1852",
+      "volume": "67",
+      "issue": "17"
     },
     {
       "id": "news-202606-four-tcm-national-standards",
@@ -49812,17 +50496,25 @@
       ],
       "venue": "中华中医药学刊",
       "doi": "10.13193/j.issn.1673-7717.2026.11.003",
-      "summary_zh": "郭仪、赵爽、陈靖、石岩、李京在《中华中医药学刊》2026年第44卷第11期发表的综述（DOI 10.13193/j.issn.1673-7717.2026.11.003，页码10—13）。作者单位分别为沈阳职业技术学院、辽宁中医药大学和辽宁中医药大学附属医院，通讯邮箱为shiyan@lnutcm.edu.cn、lijing86826@163.com。文章梳理人工智能大模型在中医诊疗中的研究现状、应用前景、挑战与走向，认为大模型可从海量中医药数据中挖掘知识、构建多维模型，助力精准辨证与个性化用药，并在四诊合参、辨证论治和治未病等方面展现潜力；同时指出数据质量欠佳、标注异质性、数据伦理隐私及技术与人文融合等制约，提出应突破中医专属大模型知识表征瓶颈，完善大数据标准体系并构建可解释性框架。关键词包括人工智能大模型、智能交互、中医药诊疗、辨证论治和数据挖掘。本次打开了期刊编辑部官方平台论文页，获得完整中英文题名、作者署名与单位、中英文摘要、栏目信息和DOI；并打开中国DOI官方解析页，题名、作者与DOI一致，注册时间为2026-11-20。期刊平台同时显示“发布时间/出版时间/网络发布时间”为2025-11-06，与正式引文“2026,44(11):10-13”及DOI注册时间不一致，摘要中如实记录，条目日期按正式年期写作2026.11。全国学会期刊平台（castjournals.cast.org.cn）今夜返回504，未打开。",
+      "summary_zh": "郭仪等从中医诊疗流程讨论大模型的研究进展和可用场景。文章在 2025 年网络首发，正式编入 2026 年第 11 期。",
       "tags": [
         "survey"
       ],
       "links": {
-        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.11.003",
         "论文": "https://zyhs.cbpt.cnki.net/portal/journal/portal/client/paper/6b7cdfb8a36b85c114cc3a87a33735c9",
+        "DOI": "https://doi.org/10.13193/j.issn.1673-7717.2026.11.003",
         "DOI解析": "https://www.chndoi.org/Resolution/Handler?doi=10.13193/j.issn.1673-7717.2026.11.003"
       },
       "status": "published",
-      "verified_at": "2026-12-05"
+      "verified_at": "2026-12-29",
+      "paper_title": "人工智能大模型在中医诊疗领域的研究现状及应用前景",
+      "authors": [
+        "郭仪",
+        "赵爽",
+        "陈靖",
+        "石岩",
+        "李京"
+      ]
     },
     {
       "id": "zzyz-cui2026-efficacy-eval-path",
@@ -49836,17 +50528,26 @@
       ],
       "venue": "中医杂志",
       "doi": "10.13288/j.11-2166/r.2026.20.001",
-      "summary_zh": "崔鸿雁、冯雨菡、栗蕊、刘亚楠、赵瑞霞、邵明义在《中医杂志》2026年第67卷第20期发表的方法学论文（DOI 10.13288/j.11-2166/r.2026.20.001，页码2149—2154）。作者单位为河南中医药大学第一附属医院和河南中医药大学，基金项目包括国家自然科学基金（82474681）等。文章针对现行中医药疗效评价在个体化、整体性和复杂性表征上的不足，借鉴循证医学与系统生物学方法，提出融合大数据、人工智能、组学和生物信息学的评价路径：整合真实世界数据、多组学和智能设备动态监测以构建高维动态数据基础；结合数字孪生、动态症状网络和强化学习，建立以个体自身为参照的动态疗效评价，推动从组别均数比较转向个体潜在结局比较；再用动态组学监测和深度学习从网络调控、涌现效应和动态演化等维度解析中药复方协同机制；最后通过目标试验模拟和因果推断增强真实世界证据，并以增量学习迭代模型。本次打开了国家科技期刊平台官方论文页（题名、作者、单位、英文摘要、关键词和DOI齐全）；中文摘要在该页静态展示中未展开。同时打开了中国DOI官方解析页，题名、作者与DOI一致，注册时间为2026-10-14，与同刊同期已收录的张瀛仁等文（DOI 2026.20.002）日期一致。Crossref今夜未检索到该DOI。",
+      "summary_zh": "崔鸿雁等讨论怎样用连续随访、设备监测和组学资料评价疗效，尤其关注个体随时间的变化与组别平均值之间的差别。",
       "tags": [
         "method"
       ],
       "links": {
-        "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.20.001",
         "论文": "https://opaj.napstic.cn/periodicalArticle/0120261101843722",
+        "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.20.001",
         "DOI解析": "https://www.chndoi.org/Resolution/Handler?doi=10.13288/j.11-2166/r.2026.20.001"
       },
       "status": "published",
-      "verified_at": "2026-12-05"
+      "verified_at": "2026-12-29",
+      "paper_title": "大数据与多学科技术融合驱动下中医药疗效评价路径的构建",
+      "authors": [
+        "崔鸿雁",
+        "冯雨菡",
+        "栗蕊",
+        "刘亚楠",
+        "赵瑞霞",
+        "邵明义"
+      ]
     },
     {
       "id": "zzyz-zhanghl2026-gbt47336-interpret",
@@ -49862,17 +50563,32 @@
       ],
       "venue": "中医杂志",
       "doi": "10.13288/j.11-2166/r.2026.20.005",
-      "summary_zh": "张颢龄、王乐平、高蕊、高艳玲、任冠华、邱攀博、王一名、李庆娜、钱真真、张国瑗、代欣玥在《中医杂志》2026年第67卷第20期发表的解读文章（DOI 10.13288/j.11-2166/r.2026.20.005，页码2173—2178）。作者单位包括中国中医科学院博士后科研流动站与西苑医院、湖南春播万象科技有限公司、国家标准技术评审中心、中国标准化研究院、中国北京同仁堂（集团）有限责任公司和华润三九医药股份有限公司。文章将GB/T 47336—2026《中医药临床研究质量控制规范》定位为中医药临床研究领域首个国家标准，解读其适用范围、分级质控体系、中医药特色质控要求、实施与责任主体、质控人员职责、质控计划、关键质控节点和档案管理，并讨论在机构开展试点、宣传培训、多方协同监督和实施反馈等落地路径，以及资源投入、特色质控落地难和复合型人才不足等挑战。本次打开了国家科技期刊平台官方论文页（题名、作者、单位、英文摘要、关键词和DOI齐全）；中文摘要在该页静态展示中未展开。同时打开了中国DOI官方解析页，题名与DOI一致，注册时间为2026-10-14。Crossref今夜未检索到该DOI。该文与今夜收录的4项中医药国家标准新闻条目互补，不重复著录标准文本本身。",
+      "summary_zh": "张颢龄等解读 GB/T 47336—2026，讨论研究各阶段由谁检查质量、关键节点要记什么、资料怎样归档，以及机构试行时的准备工作。",
       "tags": [
         "method"
       ],
       "links": {
-        "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.20.005",
+        "原刊": "https://www.jtcm.net.cn/zh/article/doi/10.13288/j.11-2166/r.2026.20.005/",
         "论文": "https://opaj.napstic.cn/periodicalArticle/0120261101843768",
+        "DOI": "https://doi.org/10.13288/j.11-2166/r.2026.20.005",
         "DOI解析": "https://www.chndoi.org/Resolution/Handler?doi=10.13288/j.11-2166/r.2026.20.005"
       },
       "status": "published",
-      "verified_at": "2026-12-05"
+      "verified_at": "2026-12-29",
+      "paper_title": "《中医药临床研究质量控制规范》解读与实施路径探讨",
+      "authors": [
+        "张颢龄",
+        "高艳玲",
+        "任冠华",
+        "邱攀博",
+        "王一名",
+        "李庆娜",
+        "钱真真",
+        "张国瑗",
+        "代欣玥",
+        "王乐平",
+        "高蕊"
+      ]
     },
     {
       "id": "course-gzucm-tcm-english-advanced",
@@ -51918,7 +52634,7 @@
       "orgs": [
         "北京中医药大学东直门医院"
       ],
-      "summary_zh": "赵新妍、张秉睿、沈洋在《环球中医药》2026年第19卷第6期第1150—1157页发表《人工智能在中医领域的发展及挑战:从数据驱动到人机协同的数智化新范式》（英文题名 The development and challenges of artificial intelligence in the field of traditional Chinese medicine: a new digital-intelligent paradigm from data-driven to human-machine collaboration，DOI 10.3969/j.issn.1674-1749.2026.06.002）。作者单位为北京中医药大学东直门医院。英文摘要称，文章探讨人工智能在中医领域的应用、挑战与发展方向，分析大语言模型、知识图谱等技术与中医整体观念和辨证论治的结合，重点关注中医垂类大模型构建、中医思维计算化和诊疗设备客观化，分析数据标准化、算法可解释性、人机协同机制缺失等核心问题，并提出基础层、技术层、应用层、支撑层的分层实施路径。国家科技期刊平台官方论文页可打开。此前目录未收录。",
+      "summary_zh": "赵新妍等回顾从数据驱动到人机协作的变化，讨论模型在中医研究与诊疗流程中能承担哪些任务，以及哪些判断需要专业复核。",
       "tags": [
         "survey",
         "ai",
@@ -51929,7 +52645,13 @@
         "DOI": "https://doi.org/10.3969/j.issn.1674-1749.2026.06.002"
       },
       "status": "published",
-      "verified_at": "2026-12-12"
+      "verified_at": "2026-12-29",
+      "paper_title": "人工智能在中医领域的发展及挑战:从数据驱动到人机协同的数智化新范式",
+      "authors": [
+        "赵新妍",
+        "张秉睿",
+        "沈洋"
+      ]
     },
     {
       "id": "surv-mengqingqi2026-digital-syndrome",
@@ -51941,7 +52663,7 @@
       "orgs": [
         "东北大学"
       ],
-      "summary_zh": "孟庆琦、王丰、何大阔、侯悦在《分析测试学报》2026年第45卷第6期第1151—1160页发表综述《数智融合:人工智能在中医辨证论治体系中的应用现状与展望》（英文题名 Digital-Intellectual Integration: Current Application Status and Prospects of Artificial Intelligence in the Traditional Chinese Medicine Syndrome Differentiation and Treatment System，DOI 10.12452/j.fxcsxb.26012203）。作者来自东北大学。英文摘要称，该综述系统梳理人工智能推动中医辨证论治从经验传承走向数据与知识双驱动的核心路径：通过多模态技术实现四诊信息客观融合，利用时序建模与知识增强捕捉证候动态演变，基于“方证对应”智能计算实现处方推荐、生成与优化，并结合网络药理学分析配伍机制；同时指出数据质量、模型可解释性和临床验证方面的局限。国家科技期刊平台官方论文页可打开。此前目录未收录。",
+      "summary_zh": "孟庆琦等梳理人工智能怎样整合四诊信息、追踪证候变化，以及研究方剂与证候之间的关系。",
       "tags": [
         "survey",
         "ai",
@@ -51952,7 +52674,14 @@
         "DOI": "https://doi.org/10.12452/j.fxcsxb.26012203"
       },
       "status": "published",
-      "verified_at": "2026-12-12"
+      "verified_at": "2026-12-29",
+      "paper_title": "数智融合:人工智能在中医辨证论治体系中的应用现状与展望",
+      "authors": [
+        "孟庆琦",
+        "王丰",
+        "何大阔",
+        "侯悦"
+      ]
     },
     {
       "id": "course-gzucm-internal",
@@ -54117,10 +54846,29 @@
       ],
       "links": {
         "论文": "https://cjournal.hep.com.cn/1000-2812/CN/10.13885/j.issn.2097-681X.T20260032",
-        "DOI": "https://doi.org/10.13885/j.issn.2097-681X.T20260032"
+        "DOI": "https://doi.org/10.13885/j.issn.2097-681X.T20260032",
+        "原刊": "https://lzyx.cbpt.cnki.net/portal/journal/portal/client/paper/06def77c2c2bc1c13ede0d420916beb3"
       },
       "status": "published",
-      "verified_at": "2026-12-18"
+      "verified_at": "2026-12-29",
+      "paper_title": "中医临床辅助诊疗技术发展与展望：从大语言模型到智能体",
+      "authors": [
+        "潘格言",
+        "董鑫",
+        "唐聚贤",
+        "张润顺",
+        "张磊",
+        "刘保延",
+        "郭伟",
+        "曲志成",
+        "诸强",
+        "王瑞平",
+        "林威",
+        "周雪忠"
+      ],
+      "volume": "52",
+      "issue": "4",
+      "pages": "49-57"
     },
     {
       "id": "surv-zhaoj2026-tcm-new-drugs-regulatory-apsb",

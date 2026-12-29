@@ -12,7 +12,7 @@
 <summary>2026 · 8</summary>
 
 - [*J Vis Exp*] **门诊医案整理时怎样回查原始记录** 作者用 555 次符合条件的处方就诊演示数据清理和可视化流程，保留原文与规范术语的对应关系，并核查统计数字的来源。 [[DOI](https://doi.org/10.3791/73716)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42813671/)] [[Europe PMC](https://europepmc.org/article/MED/42813671)]
-- [*世界科学技术-中医药现代化*] **杏林-NER (XingLin-NER)** 面向中医临床文本术语多变的问题，用结构化指令和推理式指令做生成式命名实体识别，得到杏林-NER 系列，并用 TCM-BERT 语义相似度作评估。属抽取方法，不是通用领域对话大模型。 [中国中医科学院中医药信息研究所] [[DOI](https://doi.org/10.11842/wst.20250327010)]
+- [*世界科学技术-中医药现代化*] **杏林-NER (XingLin-NER)** 夏舒淇等比较结构化指令和带推理的指令，让模型在临床文本中找出指定实体，并引入 TCM-BERT 评估语义相似度。 [中国中医科学院中医药信息研究所] [[论文首页](https://www.sciengine.com/cfs/files/pdfs/view/1674-3849/FD6B29B0BCBA4D56AB5FAAA4D31E3ADD.pdf#page=1)] [[DOI](https://doi.org/10.11842/wst.20250327010)] [[当期目录](https://coaa.istic.ac.cn/openjournal/periodical/sjkxjs-zyxdh?activeIssue=004&activeYear=2026&page=4&prePage=1&titleAuthor=)]
 - [*Scientific Reports*] **中医命名实体识别的知识蒸馏** 研究把教师模型学到的术语信息传给较小的模型。在作者构建的 StudentDataset 上，TBTC 的 F1 达到 77.01%，比未蒸馏的同一模型高 6.67 个百分点。 [[DOI](https://doi.org/10.1038/s41598-026-56313-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42259864/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13490540/)]
 - [*Artificial Intelligence in Medicine*] **中医临床命名实体与关系联合识别** 模型一边标出四诊记录里的术语，一边判断术语间的关系。论文分别用了 NYT 和 TCM-cases 两套数据，只有后一套对应中医医案。 [[DOI](https://doi.org/10.1016/j.artmed.2026.103372)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41707487/)]
 - [*SSRN*] **中风医案中少数类别的实体识别** 预印本比较了 16 种组合。作者报告，扩充样本并提高少数类别权重后，最佳组合的宏平均 F1 为 87.88%。 [[DOI](https://doi.org/10.2139/ssrn.5940882)] [[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5940882)]

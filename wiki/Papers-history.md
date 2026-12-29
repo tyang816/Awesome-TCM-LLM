@@ -51,8 +51,8 @@
 
 - [*Zhonghua Yi Shi Za Zhi*] **民国藏书家的《伤寒论》注本手抄本** 研究通过民国藏书家的手抄本考察藏书、过录及批注，讨论抄本保留了哪些版本线索。 [[DOI](https://doi.org/10.3760/cma.j.cn112155-20220915-00125)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39069509/)] [[Europe PMC](https://europepmc.org/article/MED/39069509)]
 - [*Medicina (Kaunas)*] **怎样把中医经典中的情志术语整理成概念图** 文章利用自然语言处理和可视化，探索把中医典籍中的情志相关术语及关系组织为本体。 [[DOI](https://doi.org/10.3390/medicina59020196)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36837398/)] [[Europe PMC](https://europepmc.org/article/MED/36837398)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9962524/)]
+- [*Interdisciplinary*] **从中医专家系统看中国医学人工智能的发展史** 秦嶺以中医专家系统为线索，梳理中国医学人工智能的早期发展。查阅时可沿文章引文回到医院、程序和研发人员的历史资料。 [Okayama University] [[DOI](https://doi.org/10.18926/interdisciplinary/65464)] [[机构库](https://ousar.lib.okayama-u.ac.jp/en/list/nii_types/Departmental%20Bulletin%20Paper/item/65464)] [[OpenAlex](https://openalex.org/W7110850078)]
 - [*Lv Q et al., *Signal Transduct Target Ther* 8(1):127*] **TCMBank** TCMBank（platform阶段历史锚点） [中山大学，澳门科技大学] [[DOI](https://doi.org/10.1038/s41392-023-01339-1)]
-- [*Interdisciplinary*] **Historical Analysis of Medical Artificial Intelligence Development in China: Research Cent** 以中医专家系统为中心的中国医学 AI 发展史梳理（二次文献锚点；作者以 DOI 页为准）。 [Okayama University of Science，Okayama University] [[DOI](https://doi.org/10.18926/interdisciplinary/65464)]
 - [*Zhang Y et al., *Acta Pharm Sin B* 13(6):2559-2571*] **ETCM v2.0** ETCM v2.0（platform阶段历史锚点） [中国医学科学院，中国科学院，Shanghai Institute of Materia Medica，Guiyang Medical University] [[DOI](https://doi.org/10.1016/j.apsb.2023.03.012)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37425046/)]
 - [*Scientific Reports*] **Discovering golden ratio in the world’s first five-agent network in ancient China** 用多智能体网络理论量化五行和谐稳态，并给出电路/编队实验验证。 [National Cheng Kung University] [[DOI](https://doi.org/10.1038/s41598-023-46071-6)]
 
@@ -226,7 +226,7 @@
 - [*BMC medical informatics and decision making*] **Incorporation of complementary and traditional medicine in ICD-11** 文章举例说明传统医学病类与常规医学病类怎样并列记录，适合了解双重编码的用意。具体规则查 WHO 指南。 [[DOI](https://doi.org/10.1186/s12911-022-01913-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35773641/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9248085/)]
 - [*Nucleic Acids Research*] **HIT 2.0: an enhanced platform for Herbal Ingredients' Targets** HIT 2.0 把文献筛选与人工审核结合起来，记录中药成分与靶点的关系。引用时可沿每条记录查原始文献，核对实验和预测的区别。 [[DOI](https://doi.org/10.1093/nar/gkab1011)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34986599/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728248/)]
 - [*Sci China Life Sci*] **全球药典基因组数据库如何统一序列资料** 项目按物种整理基因组、细胞器序列、转录组和 DNA 条形码，统一输入格式以便检索。 [[DOI](https://doi.org/10.1007/s11427-021-1968-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34378141/)] [[Europe PMC](https://europepmc.org/article/MED/34378141)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8354779/)]
-- [*Chinese Acupuncture & Moxibustion*] **GB/T 12346-2021 经穴名称与定位解读** 解释国家标准《经穴名称与定位》（GB/T 12346-2021）相对 2006 版的变化，包括标准名称、术语、定义、部位表述，以及部分穴位骨度分寸和定位。 [[DOI](https://doi.org/10.13703/j.0255-2930.20220117-k0001)]
+- [*Chinese Acupuncture & Moxibustion*] **GB/T 12346-2021 经穴名称与定位解读** 这篇解读比较 GB/T 12346 的 2021 版与 2006 版，涉及经穴名称、定位术语、部位描述和部分骨度分寸的变化。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/35543953/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20220117-k0001)]
 - [*J Nat Med*] **汉方虚实分类与方剂特征的相关性分析** 研究比较方剂特征与传统虚实分类之间的关系。论文在 2021 年在线发表，期刊卷期为 2022 年。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34661849/)] [[DOI](https://doi.org/10.1007/s11418-021-01577-z)] [[Europe PMC](https://europepmc.org/article/MED/34661849)]
 - [*Acupunct Med*] **线上与线下针灸课的学习体验有何差别？** 研究用 DREEM 量表比较两种教学环境，线上组对学习环境的总体评分较高。 [[DOI](https://doi.org/10.1177/09645284211056657)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34886699/)] [[Europe PMC](https://europepmc.org/article/MED/34886699)]
 - [*Healthcare*] **用网络和信息熵看四象体质特征如何聚集** 研究分别建立特征网络和患者网络。先用统计量和信息熵排列特征，再观察不同人群的分离程度。网络聚集属于探索性结果。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36360589/)] [[DOI](https://doi.org/10.3390/healthcare10112248)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9690606/)]
@@ -757,7 +757,7 @@
 - [*Chin J Integr Med*] **慢性乙肝两种证候如何筛选关键症状** 研究用改进的信息增益方法挑选症状，再用五种分类器检验这些症状对区分两类证候的帮助。 [[DOI](https://doi.org/10.1007/s11655-016-2253-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27225292/)] [[Europe PMC](https://europepmc.org/article/MED/27225292)]
 - [*Chin J Integr Med*] **统一判断流程能否减少医生间的分歧** 研究比较两个年度的判断记录，分析加入诊断流程图后，观察指标和辨证结论的一致程度。 [[DOI](https://doi.org/10.1007/s11655-016-2580-4)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27170350/)] [[Europe PMC](https://europepmc.org/article/MED/27170350)]
 - [*IEEE J Biomed Health Inform*] **把一维腕脉序列改写成二维特征** 研究把腕脉序列转为二维矩阵，尝试同时表示重复周期与不规则变化。 [[DOI](https://doi.org/10.1109/jbhi.2016.2628238)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28113961/)] [[Europe PMC](https://europepmc.org/article/MED/28113961)]
-- [*China Journal of Chinese Materia Medica*] **GB/T 31774 与 ISO 18668 中药编码对照** 对照中国国家标准 GB/T 31774-2015 和国际标准 ISO 18668 第 1 至第 4 部分的中药编码，说明相同和不同之处。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20170426.003)]
+- [*China Journal of Chinese Materia Medica*] **GB/T 31774 与 ISO 18668 中药编码对照** 作者对照中国国家标准 GB/T 31774-2015 与 ISO 18668 的中药编码。文章可帮助研究者判断两个数据库的代码指向哪一层对象。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29098844/)] [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20170426.003)]
 - [*Stud Health Technol Inform*] **Expert2OWL 如何将专家表格转为中药本体** 专家按模板填表，工具将表格转为 OWL 本体。作者以中药为例，用 SPARQL 和描述逻辑查询检验能否找出某个方剂含有哪些物质。 [[DOI](https://doi.org/10.3233/978-1-61499-808-2-165)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28883193/)] [[Europe PMC](https://europepmc.org/article/MED/28883193)]
 - [*J Ginseng Res*] **人参与西洋参除了看外观，还能比较什么** 对照电子鼻和气相色谱质谱的分组结果，再看能否从气味信号估计所选成分的含量。 [[DOI](https://doi.org/10.1016/j.jgr.2016.01.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28123326/)] [[Europe PMC](https://europepmc.org/article/MED/28123326)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5223081/)]
 - [*BioMed Research International*] **Diagnostic Method of Diabetes Based on Support Vector Machine and Tongue Images** 标准化舌象+SVM/PCA/GA 的糖尿病筛查模型。 [上海中医药大学] [[DOI](https://doi.org/10.1155/2017/7961494)]
@@ -1355,7 +1355,7 @@
 - [*WWW* (demo/industrial)*] **Information retrieval and knowledge discovery on the semantic web of traditional Chinese m** 大规模中医语义网与草药—药物相互作用图谱挖掘。 [浙江大学] [[DOI](https://doi.org/10.1145/1367497.1367668)]
 - [*J Altern Complement Med*] **统一诊断标准后，中医师的判断更接近吗** 美国研究让三名针灸师参与诊断标准培训，考察对 42 名类风湿关节炎患者的判断一致性。 [[DOI](https://doi.org/10.1089/acm.2007.0712)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18576921/)] [[Europe PMC](https://europepmc.org/article/MED/18576921)]
 - [*Kampo Medicine*] **汉方腹诊模拟器如何重现按压反馈** 团队改造腹部模型，用不同阻力、声音和压力开关重现触诊时的反馈。 [[DOI](https://doi.org/10.3937/kampomed.59.595)] [[OpenAlex](https://api.openalex.org/works/https://doi.org/10.3937/kampomed.59.595)]
-- [*Journal of Chinese Integrative Medicine*] **Establishment of a fuzzy mathematical model for syndrome differentiation of gastric cancer** 基于临床大样本的胃癌证候模糊数学模型，服务辨证客观化。 [[链接](http://www.jcimjournal.com/EN/10.3736/jcim20081104)]
+- [*Journal of Chinese Integrative Medicine*] **Establishment of a fuzzy mathematical model for syndrome differentiation of gastric cancer** 研究用 769 例胃癌资料建立症状与证型之间的模糊数学关系。不同索引给出的 DOI 有出入，检索时先按题名、作者、卷页和 PMID 核对。PubMed 编号 18990336，2008 年 6 卷 11 期，1117–1121 页。OpenAlex 条目 W4243228711 的题名和卷页与之相符。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18990336/)] [[OpenAlex](https://openalex.org/W4243228711)] [[原刊旧址](http://www.jcimjournal.com/EN/10.3736/jcim20081104)]
 - [*Zhongguo Zhong Xi Yi Jie He Za Zhi*] **中医古籍书名怎样译成英文** 文章讨论如何在英文书名中兼顾原书主题、关键术语与文化含义，适合为跨语种检索整理别名。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19213353/)] [[Europe PMC](https://europepmc.org/article/MED/19213353)]
 - [*IEEE BMEI*] **Building Clinical Data Warehouse for Traditional Chinese Medicine Knowledge Discovery** 结构化病历驱动的中医临床数据仓库与 OLAP/挖掘平台。 [北京交通大学，中国医学科学院，Guang’anmen Hospital，北京中医药大学] [[DOI](https://doi.org/10.1109/bmei.2008.83)]
 - [*HIC 2008*] **面向中医学生和从业者的智能学习环境** 2008 年澳大利亚健康信息学会议论文以关节炎为例，介绍如何把专家知识、病例和学习任务放进同一个系统。 [[DOI](https://doi.org/10.25955/35386882.v1)] [[会议论文](https://cdn.ymaws.com/hisa.site-ym.com/resource/resmgr/hic2008/27-Chapter22.pdf#page=1)] [[演示稿](https://cdn.ymaws.com/hisa.site-ym.com/resource/resmgr/hic2008/L_Jia.pdf#page=1)]
@@ -1585,7 +1585,7 @@
 <details>
 <summary>1979 · 1</summary>
 
-- [*医院史料：*] **关幼波肝病诊疗程序（肝病专家系统）** 国内公认最早投入使用的中医名老中医经验计算机诊疗程序（1979.1）。 [[链接](https://www.bjzhongyi.com/gzb_mygs_detail/4656.html)]
+- [*医院史料：*] **关幼波肝病诊疗程序（肝病专家系统）** 北京中医医院的回顾文章介绍了关幼波肝病诊疗程序的由来，记录了早期研究者怎样把临床专家经验整理成计算机可执行的规则。 [[链接](https://www.bjzhongyi.com/gzb_mygs_detail/4656.html)]
 
 </details>
 

@@ -57,6 +57,10 @@
         "verified_at"
       ],
       "dependentRequired": {
+        "publication_stage": ["registered_at", "registration_parent", "registration_license", "doi", "paper_title", "authors"],
+        "registration_parent": ["publication_stage"],
+        "registered_at": ["publication_stage"],
+        "registration_license": ["publication_stage"],
         "supervision_level": ["supervision_source", "supervision_checked_at"],
         "supervision_source_page": ["supervision_level"],
         "supervision_source_year": ["supervision_level"]
@@ -65,6 +69,28 @@
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "publication_stage": {
+          "description": "Stage of the study, separate from the catalogue entry's visibility.",
+          "enum": ["preregistration"]
+        },
+        "registered_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "registration_parent": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://osf[.]io/[a-z0-9]+/?$"
+        },
+        "registration_license": {
+          "description": "The SPDX identifier declared for this registration only.",
+          "type": "string",
+          "minLength": 1
+        },
+        "online_first": {
+          "type": "string",
+          "format": "date"
         },
         "supervision_level": {
           "enum": ["masters", "doctoral"]
