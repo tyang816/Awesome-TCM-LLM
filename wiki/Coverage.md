@@ -13,19 +13,19 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 667 | 获取条件 Access 667 · 许可备注 Licence notes 667 | 缺访问说明 0 · 缺许可备注 0 |
-| [模型与产品 · Models](Models.md) | 187 | HF 目录 81 条，81 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 551 | 同族号 549 | 族号待查 2 |
-| [人物 · People](People.md) | 687 | 单列校方导师依据 295 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2561 | 附代码 82 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 327 | 保留来源与年份 | 查更新版本与检索截止日 |
-| [课程 · Courses](Courses.md) | 194 | 课程来源 | 核开课期与登录限制 |
-| [专业资料 · References](Expert.md) | 187 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
+| [数据 · Data](Datasets.md) | 683 | 获取条件 Access 683 · 许可备注 Licence notes 683 | 缺访问说明 0 · 缺许可备注 0 |
+| [模型与产品 · Models](Models.md) | 190 | HF 目录 84 条，84 条有版本号 | 核实底座、分片和独立评测 |
+| [专利 · Patents](Patents.md) | 571 | 同族号 569 | 族号待查 2 |
+| [人物 · People](People.md) | 695 | 单列校方导师依据 299 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2640 | 附代码 82 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 335 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [课程 · Courses](Courses.md) | 196 | 课程来源 | 核开课期与登录限制 |
+| [专业资料 · References](Expert.md) | 193 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 549 patents. 295 profiles have separate supervision evidence. 81 of 81 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 569 patents. 299 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -38,6 +38,8 @@ Family IDs are recorded for 549 patents. 295 profiles have separate supervision 
 <a name="catalog-topic-3"></a>
 
 ## 来源与下一批 · Sources and next searches
+
+[四诊、电子鼻与药材图像 · Signals and herbal identification](../data/research/2026-12-29-four-examinations.md) · [14 篇选读 · RIS](../data/citations/four-examinations.ris) · [BibTeX](../data/citations/four-examinations.bib)
 
 - **AI**　补查中文与日韩本地模型平台，区分原版、量化版、增量权重和仅有说明的页面。
 - **论文与资料**　对照 PubMed、Europe PMC、J-STAGE 和国内期刊。补查国立国会图书馆、韩国古典文献和各标准发布机构。
@@ -70,7 +72,7 @@ Each entry has access and rights notes. Some require an application or have only
 | YaTCM 中药方剂–成分–靶点库 | 2026-12-27 |  [[原网站](http://cadd.pharmacy.nankai.edu.cn/yatcm/home)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6280608/)] [[DOI](https://doi.org/10.1016/j.csbj.2018.11.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30546860/)] |
 | TCM-Mesh 中药网络药理学分析库 | 2026-12-27 |  [[原网站](http://mesh.tcm.microbioinformatics.org/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5460194/)] [[DOI](https://doi.org/10.1038/s41598-017-03039-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28588237/)] |
 | CEMTDD 中国少数民族传统药物数据库 | 2026-12-27 |  [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/)] [[DOI](https://doi.org/10.18632/oncotarget.3789)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25970778/)] |
-| 韩国多中心四象体质资料库 | 2026-12-27 |  [[建库论文](https://doi.org/10.1186/s12906-015-0553-3)] [[融合研究](https://link.springer.com/article/10.1186/1472-6882-12-85)] |
+| 韩国多中心四象体质资料库 | 2026-12-27 |  [[建库论文](https://doi.org/10.1186/s12906-015-0553-3)] [[融合研究](https://link.springer.com/article/10.1186/1472-6882-12-85)] [[2012 年建库概述](https://doi.org/10.7730/jscm.2012.24.2.047)] |
 | PharmDB-K | 2026-12-27 |  [[论文](https://doi.org/10.1371/journal.pone.0142624)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640719/)] [[原网站](http://pharmdb-k.org/)] |
 | CVDHD 心血管病本草数据库 | 2026-12-27 |  [[原网站](http://pkuxxj.pku.edu.cn/CVDHD)] [[DOI](https://doi.org/10.1186/1758-2946-5-51)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24344970/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3878363/)] |
 | TCM Database@Taiwan 中药三维结构库 | 2026-12-27 |  [[原网站](http://tcm.cmu.edu.tw/)] [[论文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015939)] [[DOI](https://doi.org/10.1371/journal.pone.0015939)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21253603/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3017089/)] [[应用研究撤稿公告](https://doi.org/10.1371/journal.pcbi.1014363)] |

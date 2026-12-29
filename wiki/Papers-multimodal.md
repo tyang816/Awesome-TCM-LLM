@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-multimodal_EN.md) · [主站案例](https://tcmlm.cn/topics/diagnostic-signals/)
 
-171 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+173 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 63](#year-2026) · [2025 · 50](#year-2025) · [2024 · 37](#year-2024) · [2023 · 21](#year-2023)
+[2026 · 63](#year-2026) · [2025 · 51](#year-2025) · [2024 · 38](#year-2024) · [2023 · 21](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -81,7 +81,7 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 50</summary>
+<summary>2025 · 51</summary>
 
 - [*Transl Pediatr*] **儿童过敏性鼻炎的寒热证分类** 391 名儿童中，寒证 92 名、热证 299 名。研究用 176 名训练，另外 215 名测试多模态分类模型。 [[DOI](https://doi.org/10.21037/tp-2025-397)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41502884/)] [[Europe PMC](https://europepmc.org/article/MED/41502884)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12771228/)]
 - [*NPJ Digit Med*] **TongVMoe 如何同时识别舌象和肝纤维化** 研究用 1,601 名患者的 2,202 张图训练多任务模型，同时处理肝纤维化分类和七项舌象识别。 [[DOI](https://doi.org/10.1038/s41746-025-02246-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41419633/)] [[Europe PMC](https://europepmc.org/article/MED/41419633)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12827268/)]
@@ -103,6 +103,7 @@
 - [*Zhongguo Zhen Jiu*] **用深度相机和超声记录研究手法差异** 深度相机记录操作者手部动作，超声记录相应组织运动。研究把两路数据转成可解释特征，适合查阅多设备数据如何配对。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41074510/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20250117-0002)] [[Europe PMC](https://europepmc.org/article/MED/41074510)]
 - [*IEEE J Biomed Health Inform*] **背部图像特征不明显时如何评估定位** 作者用自注意力网络提取整体图像特征，研究背部可见标志较少时的定位问题。 [[DOI](https://doi.org/10.1109/jbhi.2024.3511128)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40030421/)] [[Europe PMC](https://europepmc.org/article/MED/40030421)]
 - [*Front Physiol*] **GA-TongueNet 的复杂背景舌体分割** 研究如何从带有嘴唇、面部和环境背景的图像中分出舌体，比较多种卷积与 Transformer 分割网络。应按分割指标理解结果。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40630393/)] [[DOI](https://doi.org/10.3389/fphys.2025.1617647)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12234555/)] [[Europe PMC](https://europepmc.org/article/MED/40630393)]
+- [*GitHub*] **XianAI 望、闻、问诊演示笔记本** 三个笔记本分别演示图像微调、音频处理和多模态检索问答。切诊出现在项目说明中，未见对应的第四个笔记本。 [[仓库](https://github.com/OctopusNO1/XianAI)] [[固定版本](https://github.com/OctopusNO1/XianAI/tree/f43310900a78f9fb34a8c0190eeec04555cb13c0)] [[许可](https://github.com/OctopusNO1/XianAI/blob/f43310900a78f9fb34a8c0190eeec04555cb13c0/LICENSE)]
 - [*Chinese Medicine*] **Liu 等：双中心舌象深度学习中医体质识别模型** Liu、Fan 共同第一、Zhang 通讯在东直门医院与广安门医院前瞻采集 1374 例舌象，融合传统特征与深度特征识别五种体质。摘要与表 5 的准确率印刷不一致，AUC 两处均为 0.948／0.898，须并记。正文未见代码仓库。须与本站 tonguenet、chen2025-tongue-analysis 及其他体质条目区分。 [北京中医药大学生命科学学院，清华大学天津高端装备研究院] [[DOI](https://doi.org/10.1186/s13020-025-01126-w)] [[论文](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-025-01126-w)]
 - [*Front Physiol*] **面、唇、舌、脉信息与冠脉狭窄分级** 研究采集 488 名冠心病患者的多种图像、脉搏和压力波幅及实验室指标，联合建模评估狭窄程度。 [[DOI](https://doi.org/10.3389/fphys.2025.1592593)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40529992/)] [[Europe PMC](https://europepmc.org/article/MED/40529992)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12171179/)]
 - [*Chin Med*] **舌照和口腔微生物能提供哪些不同信息** 研究纳入 34 名健康志愿者和 66 名代谢相关脂肪性肝病患者。患者中 36 人属湿热证、30 人属气虚证，研究比较两组的舌象与口腔微生物特征。 [[DOI](https://doi.org/10.1186/s13020-025-01118-w)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40442807/)] [[Europe PMC](https://europepmc.org/article/MED/40442807)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12121174/)] [[预印本](https://doi.org/10.21203/rs.3.rs-5802522/v1)]
@@ -140,7 +141,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 37</summary>
+<summary>2024 · 38</summary>
 
 - [*Front Plant Sci*] **A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification** 研究处理的是中药显微图像。作者用分割和重组来补充样本较少的类别，再结合深浅层注意力识别细小、模糊或不完整的特征。 [[DOI](https://doi.org/10.3389/fpls.2024.1442968)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39678011/)] [[Europe PMC](https://europepmc.org/article/MED/39678011)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11637872/)]
 - [*IEEE Trans Neural Syst Rehabil Eng*] **脑电频谱中的节律和背景怎样分开** 研究分别估计有明显周期的脑电活动和没有固定周期的背景变化，比较两者在不同区域的分布。 [[DOI](https://doi.org/10.1109/tnsre.2024.3492014)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39499594/)] [[Europe PMC](https://europepmc.org/article/MED/39499594)]
@@ -150,6 +151,7 @@
 - [*Neuroscience*] **腹针研究怎样用脑网络预测症状变化** 46 名女性参与者分两组，均接受相同的药物背景治疗，另分别接受真实或模拟针刺。研究分析网络内和网络间的联系。 [[DOI](https://doi.org/10.1016/j.neuroscience.2024.10.002)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39368604/)] [[Europe PMC](https://europepmc.org/article/MED/39368604)]
 - [*Front Cardiovasc Med*] **舌色参数与冠脉造影分组的回顾性研究** 研究回顾 282 名接受冠脉造影者的记录，按狭窄程度分成四组，再比较舌色参数。 [[DOI](https://doi.org/10.3389/fcvm.2024.1436278)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39280030/)] [[Europe PMC](https://europepmc.org/article/MED/39280030)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11392741/)]
 - [*Biomed Chromatogr*] **Identification of Euphorbiae pekinensis Radix and its counterfeit and adulterated products based on DNA barcode, UPLC-Q-TOF-MS, UPLC fingerprint, and chemometrics** 研究比较京大戟及其易混品，结合条形码和多种质量评价信息。复用时先确认各组样品名称和来源是否一致。 [[DOI](https://doi.org/10.1002/bmc.5978)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39109414/)] [[Europe PMC](https://europepmc.org/article/MED/39109414)]
+- [*Chin Med*] **2,791 段录音能否区分平和体质与偏颇体质？** 研究把语音转成一组描述频谱形状的特征，比较一维卷积、二维卷积和长短期记忆网络。三者的验证准确率依次为 84.19%、84.93% 和 87.13%。 [[DOI](https://doi.org/10.1186/s13020-024-00973-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39049005/)] [[Europe PMC](https://europepmc.org/article/MED/39049005)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11267751/)]
 - [*Chin Med*] **胃镜前筛查研究中的舌像与问诊** 福建一项研究同时收集 1,034 名参与者的舌像和问诊信息，考察胃癌前病变的筛查模型。 [[DOI](https://doi.org/10.1186/s13020-024-00963-5)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38951913/)] [[Europe PMC](https://europepmc.org/article/MED/38951913)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11218324/)] [[引用题录](https://api.crossref.org/works/10.1186/s13020-024-00963-5)]
 - [*Sci Rep*] **热成像与可见光舌像如何融合** 研究在糖尿病组与对照组之间比较多种小波融合方案，把热成像与可见光舌像的信息放在一起分析。 [[DOI](https://doi.org/10.1038/s41598-024-64150-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38914599/)] [[Europe PMC](https://europepmc.org/article/MED/38914599)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11196274/)]
 - [*Sensors (Basel)*] **S5Utis 不同拍摄条件下的舌体分割** 研究同时利用浅层纹理和深层语义信息，在患者与医务人员拍摄的不同来源图像上检查分割效果。适合查找真实场景的图像质量问题。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39000825/)] [[DOI](https://doi.org/10.3390/s24134046)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11244372/)] [[Europe PMC](https://europepmc.org/article/MED/39000825)]

@@ -2,9 +2,9 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-rag-kg.md) · [Research guide](https://tcmlm.cn/en/topics/graph-versions/)
 
-136 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+138 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 27](#year-2024) · [2023 · 11](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 27](#year-2024) · [2023 · 13](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -161,7 +161,7 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 11</summary>
+<summary>2023 · 13</summary>
 
 - [*Chem Sci*] **TCMBank: bridges between the largest herbal medicines, chemical ingredients, target proteins, and associated diseases with intelligence text mining** This Chemical Science paper describes TCMBank and reports 9,192 herbs, 61,966 distinct ingredients, 15,179 targets and 32,529 diseases. [[DOI](https://doi.org/10.1039/d3sc02139d)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37829020/)] [[Europe PMC](https://europepmc.org/article/MED/37829020)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10566508/)]
 - [*Front Pharmacol*] **The construction of a TCM knowledge graph and application of potential knowledge discovery in diabetic kidney disease by integrating diagnosis and treatment guidelines and real-world clinical data** A knowledge graph connects guidance documents and routine clinical records for knowledge discovery in diabetic kidney disease. [[DOI](https://doi.org/10.3389/fphar.2023.1147677)] [[Europe PMC](https://europepmc.org/article/MED/37324451)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37324451/)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10264574/)]
@@ -172,6 +172,8 @@
 - [*Frontiers of Information Technology & Electronic Engineering*] **知识引导的中医荐药（FITEE）** Graph-attention herb recommendation guided by a knowledge graph mined from TCM literature and prescriptions, with formula-theory signals added in the prediction layer. [[DOI](https://doi.org/10.1631/FITEE.2200662)]
 - [*IEEE ICIEA*] **温病文献的 BERT 命名实体识别** BERT named-entity recognition for warm-disease texts in traditional Chinese medicine. [[DOI](https://doi.org/10.1109/iciea58696.2023.10241595)]
 - [*计算机科学与探索*] **大模型融合知识图谱问答系统** Vertical-domain QA system deeply integrating LLMs with knowledge graphs for TCM formulas. [Tianjin University] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2308070)]
+- [*中国实验方剂学杂志*] **Knowledge-graph reasoning in an integrative study of acute abdominal conditions** The team converted expert accounts and guidelines into a graph of 1,320 nodes and 2,464 relations. Table 7 compares three methods for predicting missing links. [[Link](https://www.syfjxzz.com/zh/article/doi/10.13422/j.cnki.syfjx.20230512/)] [[DOI](https://doi.org/10.13422/j.cnki.syfjx.20230512)] [[Link](https://mstu.tju.edu.cn/info/1194/2996.htm)]
+- [*中国中医药信息杂志*] **Multiple routes of link prediction for organ-pattern differentiation in Chinese medicine** A Tianjin University bibliography identifies a study of link prediction for reasoning about organ patterns in Chinese medicine. [[Link](https://mstu.tju.edu.cn/info/1194/2996.htm)]
 - [*Computers in Biology and Medicine*] **Intent classification for questions on the Treatise on Febrile Diseases** The study uses TinyBERT and a convolutional network to classify questions about the text. Read it with the December 2026 corrigendum. [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107075)] [[Correction](https://doi.org/10.1016/j.compbiomed.2026.112150)]
 - [*世界科学技术-中医药现代化*] **MMKGQA（海洋中药知识图谱问答）** MMKGQA answers marine Chinese materia medica questions from the MMKG graph using Aho-Corasick and Word2Vec. On a questionnaire corpus, mean precision, recall, and F1 are 97. [[DOI](https://doi.org/10.11842/wst.20220514002)]
 

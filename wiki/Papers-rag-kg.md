@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-rag-kg_EN.md) · [主站案例](https://tcmlm.cn/topics/graph-versions/)
 
-136 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+138 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 27](#year-2024) · [2023 · 11](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 27](#year-2024) · [2023 · 13](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -161,7 +161,7 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 11</summary>
+<summary>2023 · 13</summary>
 
 - [*Chem Sci*] **TCMBank 中的药物、成分、靶点和疾病怎样连接** 这篇 Chemical Science 论文描述 TCMBank 的数据整合，报告 9,192 种药材、61,966 个去重成分、15,179 个靶点和 32,529 种疾病。 [[DOI](https://doi.org/10.1039/d3sc02139d)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37829020/)] [[Europe PMC](https://europepmc.org/article/MED/37829020)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10566508/)]
 - [*Front Pharmacol*] **糖尿病肾病中医知识图谱如何对照指南与临床记录** 研究合并诊疗指南和真实世界临床资料，从图谱中查找已有知识与临床记录之间的联系。 [[DOI](https://doi.org/10.3389/fphar.2023.1147677)] [[Europe PMC](https://europepmc.org/article/MED/37324451)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37324451/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10264574/)]
@@ -172,6 +172,8 @@
 - [*Frontiers of Information Technology & Electronic Engineering*] **知识引导的中医荐药（FITEE）** 用典籍和处方抽出的症状–草药知识图谱做图注意力表示，并在预测层加入方剂学信息。 [[DOI](https://doi.org/10.1631/FITEE.2200662)]
 - [*IEEE ICIEA*] **温病文献的 BERT 命名实体识别** 用 BERT 识别中医温病文献中的命名实体。 [[DOI](https://doi.org/10.1109/iciea58696.2023.10241595)]
 - [*计算机科学与探索*] **大模型融合知识图谱问答系统** LLM 与知识图谱深度融合的中医药方剂垂直领域问答系统 [天津大学] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2308070)]
+- [*中国实验方剂学杂志*] **基于知识图谱的中西医结合急腹症诊疗推理分析** 研究者把专家经验和指南整理成含 1,320 个节点、2,464 条关系的图谱，比较三种补全缺失关系的方法。表 7 评价的是链接预测。 [[期刊原文](https://www.syfjxzz.com/zh/article/doi/10.13422/j.cnki.syfjx.20230512/)] [[DOI](https://doi.org/10.13422/j.cnki.syfjx.20230512)] [[校方题录](https://mstu.tju.edu.cn/info/1194/2996.htm)]
+- [*中国中医药信息杂志*] **基于多路链接预测推理的中医脏腑辨证研究** 天津大学列出的论文以脏腑辨证为任务，研究如何用多路链接预测进行推理。 [[校方题录](https://mstu.tju.edu.cn/info/1194/2996.htm)]
 - [*Computers in Biology and Medicine*] **《伤寒论》问题意图分类（TinyBERT-CNN）** 研究用 TinyBERT 和卷积网络判断读者对《伤寒论》提出的问题属于哪一类。期刊于 2026 年 12 月发布勘误，引用时请一并核对。 [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107075)] [[更正](https://doi.org/10.1016/j.compbiomed.2026.112150)]
 - [*世界科学技术-中医药现代化*] **MMKGQA（海洋中药知识图谱问答）** 以细粒度海洋中药图谱 MMKG 为库，用 Aho-Corasick 与 Word2Vec 做实体识别和问题分类，建成 MMKGQA。问卷调查语料上平均精确率 97.93%、召回率 83.41%、F1 89.10%。不是大语言模型系统。 [南京中医药大学人工智能与信息技术学院] [[DOI](https://doi.org/10.11842/wst.20220514002)]
 

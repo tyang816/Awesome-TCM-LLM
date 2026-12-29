@@ -2,14 +2,14 @@
 
 [全部方向](Papers.md) · [English](Papers-tool_EN.md) · [主站案例](https://tcmlm.cn/topics/source-map/)
 
-42 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+45 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 31](#year-2026) · [2025 · 6](#year-2025) · [2024 · 2](#year-2024) · [2023 · 3](#year-2023)
+[2026 · 33](#year-2026) · [2025 · 7](#year-2025) · [2024 · 2](#year-2024) · [2023 · 3](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 31</summary>
+<summary>2026 · 33</summary>
 
 - [*Zenodo*] **SafeKG 如何统计知识图谱遗漏的信息** 这份代码用越南传统医学知识图谱研究已导出的排序和分数，复算不同阅读量下可能遗漏多少信息。 [[DOI](https://doi.org/10.5281/zenodo.25538938)] [[文件目录](https://zenodo.org/records/25538938)] [[系列 DOI](https://doi.org/10.5281/zenodo.25538937)]
 - [*Zenodo*] **怎样评估医学模型知道何时暂不回答？** 作者公开了医学大模型拒答与置信度校准研究的代码和逐次实验记录，并在中医任务上检验。可对照见过与未见过的题目，检查模型选择回答时的正确率。 [[DOI](https://doi.org/10.5281/zenodo.25619480)] [[发布目录](https://zenodo.org/records/25619480)] [[系列 DOI](https://doi.org/10.5281/zenodo.25619479)] [[前版核对](https://doi.org/10.5281/zenodo.25205084)]
@@ -21,8 +21,10 @@
 - [*Zenodo*] **三个注册平台如何统一检索眩晕针灸试验？** v2.0 在三个平台按疾病或病种字段检索同样的六组概念。作者报告取得 705 条登记，筛出 38 项试验。 [[DOI](https://doi.org/10.5281/zenodo.23044710)] [[发布目录](https://zenodo.org/records/23044710)] [[系列 DOI](https://doi.org/10.5281/zenodo.21110650)] [[代码](https://github.com/1947314628-ui/acupuncture-vertigo-clinicaltrials-registry)] [[v1.0](https://doi.org/10.5281/zenodo.21110651)] [[代码快照](https://github.com/1947314628-ui/acupuncture-vertigo-clinicaltrials-registry/tree/c69ce2c58321182d85b5f7da4fd6c087b4239376)]
 - [*GitHub*] **用古文模型标出古籍术语的起止位置** 项目说明用 GuwenBERT 编码古文，再用指针网络定位术语。目录包含格式转换、划分、标注示例和测试代码。 [[GitHub](https://github.com/KuoChing-cmd/ZhongYi-NER2)] [[固定版本](https://github.com/KuoChing-cmd/ZhongYi-NER2/tree/e0cbb6184dcf49a769e9865452edb0d81618e362)] [[项目说明](https://github.com/KuoChing-cmd/ZhongYi-NER2/blob/e0cbb6184dcf49a769e9865452edb0d81618e362/README.md)]
 - [*Zenodo*] **MSyn-GCN 语言模型弱标注与多图学习代码** MSyn-GCN 把大模型产生的证候标签用于多图学习。论文配套仓库存有固定的输入说明、弱标签和配置，另有通用代码仓库。 [[DOI](https://doi.org/10.5281/zenodo.22710750)] [[代码版本](https://github.com/MPULiXin/MSyn-GCN-Submission/tree/v1.0.0)] [[项目 DOI](https://doi.org/10.5281/zenodo.22710749)] [[通用仓库 v1.1.0](https://github.com/MPULiXin/MSyn-GCN/tree/v1.1.0)] [[通用仓库 DOI](https://doi.org/10.5281/zenodo.22700753)] [[通用仓库初版](https://doi.org/10.5281/zenodo.19708454)]
+- [*Zenodo*] **中药制剂不良反应记录与说明书对照代码** 分析代码比较地区报告和药品说明书中的记录情况。登记页明确说明，个人层面的报告数据没有随程序发布。 [[DOI](https://doi.org/10.5281/zenodo.22262722)] [[登记页](https://zenodo.org/records/22262722)] [[系列 DOI](https://doi.org/10.5281/zenodo.22253822)]
 - [*Zenodo*] **穴位注射研究的文献计量复算脚本** 这份 R 语言资料包围绕 440 条文献记录，帮助复查检索后怎样整理题录和生成统计图。 [[DOI](https://doi.org/10.5281/zenodo.22094154)] [[文件目录](https://zenodo.org/records/22094154)] [[系列 DOI](https://doi.org/10.5281/zenodo.22094153)]
 - [*Zenodo*] **用日本 JADER 汇总结果比较两种汉方表示方法** 研究代码比较用方剂名称和用 122 个药材变量表示一张方剂的差别。提供汇总结果与合成测试，原始报告需另查。 [[DOI](https://doi.org/10.5281/zenodo.21501482)] [[Zenodo](https://zenodo.org/records/21501482)] [[早期版本](https://doi.org/10.5281/zenodo.21297572)]
+- [*PeerJ Computer Science*] **中药名听错后，怎样用拼音找回正确写法？** HPFS 从 6,541 个中医术语出发，为自动转写结果寻找读音相近的词，再按口音选择纠错方式。论文报告启用热词时词错率为 10.98%。 [[DOI](https://doi.org/10.7717/peerj-cs.4006)] [[期刊全文](https://peerj.com/articles/cs-4006)]
 - [*Zenodo*] **TCM-SD 证候标签与国标对照工具** 项目把 164 个高频标签对照 GB/T 16751.2-2021，记录匹配方式、标准名称和层级路径，并提供分类实验代码。 [[DOI](https://doi.org/10.5281/zenodo.20588337)] [[版本页面](https://zenodo.org/records/20588337)] [[系列 DOI](https://doi.org/10.5281/zenodo.20588336)] [[代码版本](https://github.com/Nicholas15915/tcm-syndrome-gbt-alignment/tree/v1.0)] [[项目说明](https://github.com/Nicholas15915/tcm-syndrome-gbt-alignment/blob/v1.0/README.md)] [[登记信息](https://api.datacite.org/dois/10.5281/zenodo.20588337)]
 - [*Front Public Health*] **深圳市中医院如何把大模型接入免陪照护病房** 深圳市中医院光明院区把本地运行的 DeepSeek 与病房设备连接，用于入出院管理、中医宣教、安全监测和延续护理等场景。文章记录单院建设过程，难以单独判断模型带来的效果。 [[DOI](https://doi.org/10.3389/fpubh.2026.1799247)] [[Europe PMC](https://europepmc.org/article/MED/42311993)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42311993/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13269425/)]
 - [*arXiv*] **TCMIIES** 浏览器端零安装的LLM学术文献结构化信息抽取系统，面向中医等专科领域研究者 [[论文](https://arxiv.org/abs/2605.07507)]
@@ -49,8 +51,9 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 6</summary>
+<summary>2025 · 7</summary>
 
+- [*Zenodo*] **HPFS 中医术语语音转写纠错代码** 把已识别的文字转换成拼音候选，再结合口音选择纠错路径。当前归档列出项目压缩包、说明和许可文件。 [[DOI](https://doi.org/10.5281/zenodo.17809304)] [[登记页](https://zenodo.org/records/17809304)] [[系列 DOI](https://doi.org/10.5281/zenodo.17797073)] [[早期版本](https://doi.org/10.5281/zenodo.17797074)]
 - [*Integr Med Res*] **如何用 AI 持续更新韩医药针研究证据图** 论文介绍如何把文献筛选和整理工作接入持续更新的证据图，供追踪韩医药针研究。 [[DOI](https://doi.org/10.1016/j.imr.2025.101217)] [[Europe PMC](https://europepmc.org/article/MED/40896349)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40896349/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12395373/)]
 - [*Zenodo*] **AcuGRL 异构图学习代码存档** AcuGRL 把穴位与疾病表型放在同一张图里。固定版本列出 5 个 Python 脚本和 3 个关系文件，可查节点分类、链接预测和推荐的实现。 [[DOI](https://doi.org/10.5281/zenodo.16037103)] [[发布目录](https://zenodo.org/records/16037103)] [[系列 DOI](https://doi.org/10.5281/zenodo.16037102)] [[代码](https://github.com/8-K/AcuGRL/tree/AcuGRL)] [[代码清单](https://github.com/Gao-Zoya/AcuGRL/tree/cb3bf812fa8ad3b68d28554c1b64c9a7fa7e5b96/code)] [[关系文件清单](https://github.com/Gao-Zoya/AcuGRL/tree/cb3bf812fa8ad3b68d28554c1b64c9a7fa7e5b96/data)]
 - [*GitHub*] **中医药实体识别的训练和评测脚本** 作者称训练、验证和测试共约六千条标注数据。项目列出数据处理、训练、评测脚本和一份微调增量文件。 [[GitHub](https://github.com/nur1225/LLM-ChineseMedicine-NER)] [[固定版本](https://github.com/nur1225/LLM-ChineseMedicine-NER/tree/14a288d5625e35115f7d019676bf8c27b13bb3fe)] [[项目说明](https://github.com/nur1225/LLM-ChineseMedicine-NER/blob/14a288d5625e35115f7d019676bf8c27b13bb3fe/README.md)] [[许可](https://github.com/nur1225/LLM-ChineseMedicine-NER/blob/14a288d5625e35115f7d019676bf8c27b13bb3fe/LICENSE)]

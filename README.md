@@ -2,19 +2,19 @@
 
 中文 · [English](README_EN.md) ｜ [主站阅读](https://tcmlm.cn/) · [按任务查找](https://tcmlm.cn/topics/#guides) · [新手指南](wiki/Getting-Started.md) · [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**5,522 条资料** · 更新于 2026-12-29 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**5,664 条资料** · 更新于 2026-12-29 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 2561](wiki/Papers.md) · [综述 327](wiki/Surveys.md) · [附代码 82](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
-| **找数据** | [完整目录 667](wiki/Datasets.md) · [版本与访问 667](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
-| **选模型** | [模型与产品 187](wiki/Models.md) · [中医权重入口 92](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
+| **查论文** | [论文与工具 2640](wiki/Papers.md) · [综述 335](wiki/Surveys.md) · [附代码 82](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **找数据** | [完整目录 683](wiki/Datasets.md) · [版本与访问 683](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **选模型** | [模型与产品 190](wiki/Models.md) · [中医权重入口 95](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
-| **找导师** | [按地区与机构 687](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
-| **学中医** | [公开课 194](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 551](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **找导师** | [按地区与机构 695](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
+| **学中医** | [公开课 196](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
+| **追踪进展** | [专利 571](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 281](wiki/Topics.md#catalog-topic-2) · [脉象 82](wiki/Topics.md#catalog-topic-3) · [针灸 266](wiki/Topics.md#catalog-topic-4) · [安全评价 100](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 282](wiki/Topics.md#catalog-topic-2) · [脉象 83](wiki/Topics.md#catalog-topic-3) · [针灸 266](wiki/Topics.md#catalog-topic-4) · [安全评价 100](wiki/Topics.md#catalog-topic-5)
 
 在这里核对题录和原始出处。在 [TCMLM](https://tcmlm.cn/) 读中英文解读、追踪论文与模型的关系、比较数据版本。两端分批更新，部分详情需登录。
 
@@ -50,7 +50,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 </details>
 
 <details>
-<summary>病历、四诊与辨证 · 7 个问题</summary>
+<summary>病历、四诊与辨证 · 8 个问题</summary>
 
 [在主站按这一方向选读](https://tcmlm.cn/topics/#clinical)
 
@@ -63,6 +63,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 复现呼吸系统辨证实验 | [LEAF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full) · [脚本和特征表](https://zenodo.org/records/22994254) | [从 54,152 条病历中选出 3,253 条](data/research/2026-12-27-leaf-replication.md) |
 | 看懂证候分组 | [隐树分析六步](https://doi.org/10.1016/j.phymed.2022.154392) · [Lantern](https://cse.hkust.edu.hk/~lzhang/tcm/resource.html) | [从症状清单到隐树与计分](data/research/2026-12-28-syndrome-patterns.md) |
 | 追溯舌照、脉搏波和腹诊数据 | [舌色标准](https://www.iso.org/standard/70523.html) · [腕脉与心电](https://pubmed.ncbi.nlm.nih.gov/40800731/) | [设备、数据、师承和论文](data/research/2026-12-28-diagnostic-evidence.md) |
+| 读懂四诊和药材感知实验 | [96 次录音来自几个人？](data/research/2026-12-29-four-examinations.md) | [从采集到评价](https://tcmlm.cn/topics/four-examinations/) · [RIS](data/citations/four-examinations.ris) · [BibTeX](data/citations/four-examinations.bib) |
 
 </details>
 
@@ -346,7 +347,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 </details>
 
 <details>
-<summary>Hugging Face 上的其他尺寸和 GGUF（81）</summary>
+<summary>Hugging Face 上的其他尺寸和 GGUF（84）</summary>
 
 - **知微 ZhiWei-TCM 0.8B** · `权重可见` — 面向轻量部署的中医模型，基于 Qwen3.5-0.8B。仓库列有单个完整权重文件，也说明了它作为草稿模型的用法。 模型卡标注 CC BY-NC-SA 4.0，含非商业限制。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **知微 ZhiWei-TCM 27B** · `权重可见` — 知微 27B 基于 Qwen3.5-27B。可选择原版权重、量化版 GGUF，或需搭配底座使用的 LoRA 增量文件。模型卡限制商业使用。 [[模型](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
@@ -387,11 +388,13 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **中药植物图像分类 · 300 类 ResNet** · `权重可见` — 两个仓库列出的模型文件标识相同。在线演示加载另一份检查点，先把短边缩放到 256 像素，再从中心裁出 224 像素的正方形，最后用 ResNet-50 区分 300 类植物。尚未比对加载后的参数。 [[TCMP CLS](https://huggingface.co/winycg/TCMP_CLS_MODEL)] [[TCM ResNet50d](https://huggingface.co/winycg/TCM-resnet50d)] [[识别演示](https://huggingface.co/spaces/winycg/TCMPRecognition)] [[项目说明](https://github.com/winycg/TCMP-300)] [[配套资料](https://doi.org/10.6084/m9.figshare.29432726.v2)] [[演示源码](https://huggingface.co/spaces/winycg/TCMPRecognition/blob/204d8c4fdf8eb75b2456b1ec23b017d059b9d354/app.py)]
 - **TCMquestion 中医问答微调 · Q8_0** · `权重可见` — 发布者称使用 DeepSeek 8B 和中医指令数据微调。目录列出一个 Q8_0 文件。未指明底座的精确版本、数据发布者或独立评测结果。 [[GGUF](https://huggingface.co/Jingfenglin/TCMquestion)]
 - **zhongyi315 中医问答与辨证分析微调权重** · `仅增量权重` — 主目录提供约 168 MB 的微调参数文件，需配合 DeepSeek-R1-Distill-Llama-8B。另查同一账号的三个相近入口，均未列出可用的权重文件。 [[模型](https://huggingface.co/yyxa9/zhongyi315)] [[LoRA](https://huggingface.co/yyxa9/zhongyi315/blob/6a2fa3df4c286fb4ac1936bb2d3af826b6d428ce/adapter_config.json)] [[zhongyi315-4 文件表](https://huggingface.co/yyxa9/zhongyi315-4/tree/a5b70fa5ad6db3091714b0ba7e0276303358b34c)] [[zhongyi315-3 文件表](https://huggingface.co/yyxa9/zhongyi315-3/tree/d2ecbf20619fdd643114cd86680393a3c9ec5c18)] [[zhongyi315-gguf 文件表](https://huggingface.co/yyxa9/zhongyi315-gguf/tree/815121557a17a7cc7f3741a527021c9c0569c784)]
+- **同一 TAIDE 底座的三份中医微调文件** · `文件可见` — 三份发布都要配合 TAIDE-LX-8B-Chat 使用。每份约 168 MB，文件大小一样，内容校验值各不相同。 [[ALL](https://huggingface.co/AlinaTsai/taide_Llama-3.1-TAIDE-LX-8B-Chat_TCM_ALL)] [[ALL 版本](https://huggingface.co/AlinaTsai/taide_Llama-3.1-TAIDE-LX-8B-Chat_TCM_ALL/tree/19bc0ed0989f3ca16e44a865b1de08b45848cc07)] [[3 月试验版](https://huggingface.co/AlinaTsai/Llama-3.1_8b_TCM_LLM_1000_TEST)] [[3 月试验版 版本](https://huggingface.co/AlinaTsai/Llama-3.1_8b_TCM_LLM_1000_TEST/tree/f77047418e785a2a58bc91bcceb853c4f8976a85)] [[2 月试验版](https://huggingface.co/AlinaTsai/TCM_LLM_1000_TEST_model)] [[2 月试验版 版本](https://huggingface.co/AlinaTsai/TCM_LLM_1000_TEST_model/tree/cd7aaabe99e1bc716feee9b758c384ef76c17bcc)]
 - **中医正理 · Qwen2.5-3B 增量权重** · `仅增量权重` — 仓库根目录提供一份约 240 MB 的增量权重，配置指向 Qwen2.5-3B-Instruct，运行时还需原模型。另有训练中间文件，不能按多个独立模型计数。 [[模型](https://huggingface.co/yyxa9/zhongyizhengliu)] [[版本目录](https://huggingface.co/yyxa9/zhongyizhengliu/tree/244db96c908f1e1aaa86f175c57983fa67594e32)]
 - **中医正理 · Qwen2.5-3B 两分片版** · `文件可见` — 发布页说明以 Qwen2.5-3B-Instruct 做中医知识微调。目录中有两份模型分片和索引，合计约 6.17 GB。和同作者的增量权重分开记录，尚未验证两者输出是否相同。 [[模型](https://huggingface.co/yyxa9/zhongyizhengliu2)] [[版本目录](https://huggingface.co/yyxa9/zhongyizhengliu2/tree/305e08518fafceca93e3842490de253f54df73f2)]
 - **AttenUNet 舌体分割** · `权重可见` — 从照片中分出舌体区域。两个版本都列出网络结构与权重。YC split 示例写的是 29 号文件，目录里只有 25 号，复现时需先核对。 [[AttenUNet](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet)] [[YC split](https://huggingface.co/Jiahao123/tongue_segmentation_attenunet_YC_split)]
 - **TCM-1.5B-GRPO 权重** · `权重可见` — 模型卡标注底座为 Qwen2.5-1.5B-Instruct，训练方法标签为 GRPO。目录列出一份约 3.09 GB 的模型权重。 [[模型](https://huggingface.co/zyc-zju/TCM-1.5B-GRPO)] [[固定版本](https://huggingface.co/zyc-zju/TCM-1.5B-GRPO/tree/a8cae73b84f978b1779691edba9649ce321cc642)]
 - **DeepSeek-R1 蒸馏版 Qwen 7B 中医问答微调** · `权重可见` — 主版本注明使用神农指令数据。另有同作者的 -50 版本，两者各列增量权重与 4 个完整模型分片，文件并不完全相同。第三方另列 12 个 GGUF 文件。 [[模型](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM)] [[训练数据](https://huggingface.co/datasets/michaelwzhu/ShenNong_TCM_Dataset)] [[7B -50](https://huggingface.co/jasonXT/DeepSeek-R1-Qwen-7B-TCM-50)] [[GGUF](https://huggingface.co/mradermacher/DeepSeek-R1-Qwen-7B-TCM-GGUF)]
+- **中医问题该查哪一类数据库** · `权重可见` — 作者称用中文 BERT 把中医问题分给相应数据库。目录列出约 409 MB 的权重，尚未给出可复核的分类清单或评测结果。 [[模型](https://huggingface.co/XiaoEnn/tcm_RouterModel)] [[固定版本](https://huggingface.co/XiaoEnn/tcm_RouterModel/tree/f1c43e569dfaa789e91f455eca0baa2ff11f179c)]
 - **仲景 GPT1 13B · CMLL 合并版** · `需确认访问条件` — CMLL 列出 15 份 BF16 权重分片，配置指向百川。它与 CMLM 的 13B 版使用相同的分词文件。没有公开合并记录能证明两者使用同一份微调权重。 [[13B merge](https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge)] [[CMLM LoRA](https://huggingface.co/CMLM/ZhongjingGPT1_13B)] [[版本 a96f8540](https://huggingface.co/CMLL/ZhongjingGPT1_13B_merge/tree/a96f8540b7d23a7c72e66ded2b534a065577864c)] [[版本 305d040d](https://huggingface.co/CMLM/ZhongjingGPT1_13B/tree/305d040d71bb401682c3464339f3d2bed8733d91)]
 - **第三方 DeepSeek-R1-MedChatZH 的 GGUF 转换** · `权重可见` — mradermacher 列出 12 个 GGUF 文件，来源为 tain198127 发布的模型。文件包含多种量化精度和 F16。 [[资料页](https://huggingface.co/mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF)] [[固定版本](https://huggingface.co/mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF/tree/caa90a4cf961361075affb8ae569c2cde3fd22ac)] [[模型说明](https://huggingface.co/mradermacher/DeepSeek-R1-DeepSeek-R1-MedChatZH-GGUF/blob/caa90a4cf961361075affb8ae569c2cde3fd22ac/README.md)]
 - **tain198127 发布的 DeepSeek-R1-DeepSeek-R1-MedChatZH** · `权重可见` — 第三方发布页列出的基础模型是 DeepSeek-R1-Distill-Llama-8B 的四位版本。目录包括四个 PyTorch 分片和一份微调参数。 [[资料页](https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH)] [[固定版本](https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH/tree/d245e58af8028d2ca3a6530e92dc04e1242c5b9a)] [[模型说明](https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH/blob/d245e58af8028d2ca3a6530e92dc04e1242c5b9a/README.md)] [[配置](https://huggingface.co/tain198127/DeepSeek-R1-DeepSeek-R1-MedChatZH/blob/d245e58af8028d2ca3a6530e92dc04e1242c5b9a/config.json)]
@@ -409,6 +412,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 - **Qwen2.5 中医微调与四档 GGUF 文件** · `权重可见` — 同一版本列出微调增量和 BF16、Q4_K_M、Q5_K_M、Q8_0 四种 GGUF 文件。模型卡给出的底座是 unsloth 的 Qwen2.5-7B 四位版本。 [[模型](https://huggingface.co/ElonYi/Qwen2.5-7B-zhongyi)] [[固定版本](https://huggingface.co/ElonYi/Qwen2.5-7B-zhongyi/tree/1acb0083f65016ce8109747dc2ae4cb895dadc2c)]
 - **Laimaimai 越南语药材图像分类（78 类）** · `权重可见` — 这份 78 类模型的第 74 号输出为 78_Cam_thao_day。与 77 类表相比，后面三个标签的位置都向后移动了一位。 [[资料页](https://huggingface.co/Laimaimai/herbal_identification)] [[固定版本](https://huggingface.co/Laimaimai/herbal_identification/tree/d96f404b9cedeb227af3eb4215ce5c2a464c4313)] [[类别表](https://huggingface.co/Laimaimai/herbal_identification/blob/d96f404b9cedeb227af3eb4215ce5c2a464c4313/config.json)] [[图像处理](https://huggingface.co/Laimaimai/herbal_identification/blob/d96f404b9cedeb227af3eb4215ce5c2a464c4313/preprocessor_config.json)] [[文件清单](https://huggingface.co/Laimaimai/herbal_identification/tree/d96f404b9cedeb227af3eb4215ce5c2a464c4313)]
 - **ShangHanLun · Llama 3.1 微调与两种 GGUF 文件** · `权重可见` — 同一项目同时列出秩为 16 的 LoRA 权重、F16 和 Q4_K_M 两种 GGUF 文件。配置指向 Llama 3.1 8B Instruct 的四位版本。 [[模型](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun)] [[版本 f3461c2e](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/tree/f3461c2ec4810797e560de94f37df7277e92ae4d)] [[微调配置 1](https://huggingface.co/Huanghaonan88/Llama-3.1-8B-bnb-4bit-ShangHanLun/blob/f3461c2ec4810797e560de94f37df7277e92ae4d/adapter_config.json)]
+- **中医问答与分阶段微调文件** · `文件可见` — 一组中医问答相关文件分别依赖 Qwen1.5 和 Llama 3.1。作者另列分阶段版本。选择时先核对底座和指令版本。 [[Qwen 问答版](https://huggingface.co/soaring0616/tcm_faq_data_ZJmodel1)] [[Qwen 问答版 版本](https://huggingface.co/soaring0616/tcm_faq_data_ZJmodel1/tree/5b215b0a71c59b07dd1675df4d62f3f1790b1f10)] [[Llama 问答版](https://huggingface.co/soaring0616/tcm_faq_data_model1)] [[Llama 问答版 版本](https://huggingface.co/soaring0616/tcm_faq_data_model1/tree/2a1df8359006cf1d271b88223c85383705a8178c)] [[分阶段版](https://huggingface.co/soaring0616/tcm_ft_model_unsloth_multistage2)] [[分阶段版 版本](https://huggingface.co/soaring0616/tcm_ft_model_unsloth_multistage2/tree/8c9695545bce076881015b9ff4324a3e4fd9a280)]
 - **LongLe3102000 v3 越南语药材图像分类（77 类）** · `权重可见` — v3 与同一账号的另一份分类器使用相同的 77 项标签顺序，权重文件标识不同。两份均按 224 × 224 输入。 [[资料页](https://huggingface.co/LongLe3102000/herbal_identification_v3)] [[固定版本](https://huggingface.co/LongLe3102000/herbal_identification_v3/tree/9cda562f92798c6772db41681baaab13cf9f8b4d)] [[类别表](https://huggingface.co/LongLe3102000/herbal_identification_v3/blob/9cda562f92798c6772db41681baaab13cf9f8b4d/config.json)] [[图像处理](https://huggingface.co/LongLe3102000/herbal_identification_v3/blob/9cda562f92798c6772db41681baaab13cf9f8b4d/preprocessor_config.json)] [[文件清单](https://huggingface.co/LongLe3102000/herbal_identification_v3/tree/9cda562f92798c6772db41681baaab13cf9f8b4d)]
 - **LongLe3102000 越南语药材图像分类（77 类）** · `权重可见` — 模型按 77 个越南语药材标签分类。图像处理器把输入缩放到 224 × 224。编号从零计数时，第 74 号输出对应 7_Can_khuong。 [[资料页](https://huggingface.co/LongLe3102000/herbal_identification)] [[固定版本](https://huggingface.co/LongLe3102000/herbal_identification/tree/3a00bc5f6cec0226f180409c9dcb6a46fd8f5928)] [[类别表](https://huggingface.co/LongLe3102000/herbal_identification/blob/3a00bc5f6cec0226f180409c9dcb6a46fd8f5928/config.json)] [[图像处理](https://huggingface.co/LongLe3102000/herbal_identification/blob/3a00bc5f6cec0226f180409c9dcb6a46fd8f5928/preprocessor_config.json)] [[文件清单](https://huggingface.co/LongLe3102000/herbal_identification/tree/3a00bc5f6cec0226f180409c9dcb6a46fd8f5928)]
 - **funkepal 药用植物图像分类与非植物标签** · `权重可见` — 模型有 41 个输出，第 32 号是 Not_a_plant。统计植物类别时要把这个标签单独列出。 [[资料页](https://huggingface.co/funkepal/vit-medicinal-plant-finetune)] [[固定版本](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/tree/fdefbffedb6798b982684e8a67d55a87957c13e6)] [[模型说明](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/README.md)] [[配置](https://huggingface.co/funkepal/vit-medicinal-plant-finetune/blob/fdefbffedb6798b982684e8a67d55a87957c13e6/config.json)]
@@ -442,17 +446,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 2561 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 2640 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（30）：问诊流程、多智能体
-- **多模态 / 四诊**（171）：舌、面、脉
-- **RAG / 知识图谱**（136）：检索和医案、方剂图谱
+- **多模态 / 四诊**（173）：舌、面、脉
+- **RAG / 知识图谱**（138）：检索和医案、方剂图谱
 - **处方 / 组方**（259）：荐药、组方、药对
 - **抽取 / 编码器**（33）：NER、关系抽取、BERT 类编码器
-- **评测论文**（174）：基准和考试；要下载评测集走「数据集」
-- **平台 / 工具**（42）：编目、门户、可运行工具
-- **其他方法**（537）：对齐、提示、专科任务
-- **更早的工作**（1179）：专家系统、舌脉、本体、早期编码器
+- **评测论文**（175）：基准和考试；要下载评测集走「数据集」
+- **平台 / 工具**（45）：编目、门户、可运行工具
+- **其他方法**（554）：对齐、提示、专科任务
+- **更早的工作**（1233）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -462,9 +466,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 667 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 683 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（166） · 中药组方 / 提取物（64） · 临床结构化 / 处方（30） · 通用中文医疗（15） · 东亚传统医学（218） · 原始书籍 / 预训练语料（28） · 评测基准（60） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（181） · 中药组方 / 提取物（64） · 临床结构化 / 处方（30） · 通用中文医疗（15） · 东亚传统医学（218） · 原始书籍 / 预训练语料（29） · 评测基准（60） · 考试数据集（13） · 指令/对话数据集（25） · 知识图谱（41） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -474,7 +478,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>综述</summary>
 
 
-完整列表共 327 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 335 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Wang Y、Sun C、Dong S、Yuan S、Chen Q、Su Y 等于 2026.12.18 发表在 Frontiers in medicine 的中医药综述论文（开放获取），围绕“A bibliometric and visualization analysis of traditional Chinese medicine for bacil… [[论文](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
@@ -490,14 +494,14 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 687 份人物档案，其中 295 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 695 份人物档案，其中 299 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 
 | 分类 | 人数 |
 | --- | ---: |
-| 高校 | 565 |
-| 科研院所 | 20 |
+| 高校 | 572 |
+| 科研院所 | 21 |
 | 产业 | 47 |
 | 医院 | 55 |
 
@@ -513,9 +517,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 辽宁 | 10 |
 | 吉林 | 4 |
 | 黑龙江 | 4 |
-| 上海 | 57 |
-| 江苏 | 27 |
-| 浙江 | 17 |
+| 上海 | 58 |
+| 江苏 | 29 |
+| 浙江 | 18 |
 | 安徽 | 12 |
 | 福建 | 13 |
 | 江西 | 18 |
@@ -526,7 +530,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 广东 | 30 |
 | 广西 | 12 |
 | 海南 | 16 |
-| 重庆 | 8 |
+| 重庆 | 9 |
 | 四川 | 15 |
 | 贵州 | 14 |
 | 云南 | 9 |
@@ -540,11 +544,11 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 | 澳门 | 25 |
 | 台湾 | 20 |
 | 日本 | 12 |
-| 韩国 | 29 |
+| 韩国 | 30 |
 | 新加坡 | 3 |
 | 美国 | 1 |
 | 澳大利亚 | 1 |
-| 其他 | 43 |
+| 其他 | 45 |
 
 
 </details>
@@ -554,9 +558,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>学习资料</summary>
 
 
-本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 194 门，写在 [Wiki · 学习资料](wiki/Courses.md)，按平台与高校分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 196 门，写在 [Wiki · 学习资料](wiki/Courses.md)，按平台与高校分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **平台分布**：中国大学 MOOC（82） · Coursera（3） · 智慧树（11） · 学堂在线（11） · 中国高校在线开放课程（35） · 其他平台（52）
+- **平台分布**：中国大学 MOOC（82） · Coursera（3） · 智慧树（11） · 学堂在线（11） · 中国高校在线开放课程（35） · 其他平台（54）
 
 
 </details>
@@ -566,12 +570,12 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专家资料</summary>
 
 
-完整列表共 196 条（含已在新闻栏收录、并在专家资料中交叉列出的条目），写在 [Wiki · 专家资料](wiki/Expert.md)。这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。已在新闻栏的防治方案、共识、护理方案与药审指导原则等，在 Wiki 中按类列出并标注原在新闻栏，不重复建档。
+完整列表共 202 条（含已在新闻栏收录、并在专家资料中交叉列出的条目），写在 [Wiki · 专家资料](wiki/Expert.md)。这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。已在新闻栏的防治方案、共识、护理方案与药审指导原则等，在 Wiki 中按类列出并标注原在新闻栏，不重复建档。
 
 | 分类 | 数量 |
 | --- | ---: |
 | 临床规范 | 17 |
-| 标准 | 83 |
+| 标准 | 89 |
 | 药典与质量规范 | 5 |
 | 医保与药品目录 | 6 |
 | 经典名方与制剂 | 6 |
@@ -589,7 +593,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专利</summary>
 
 
-[查看 551 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
+[查看 571 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。已核对申请号、申请日和公开号，来源页的同族号仍为空。 [北京大学，北京博雅全健智算科技有限公司] [[公开](https://patents.google.com/patent/CN123299704A/zh)] [[公开记录核对](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 将证候拆成可以比较的要素，结合药材属性筛选候选组合。可沿记录追查筛选依据。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]

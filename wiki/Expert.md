@@ -2,7 +2,7 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 196 条，包括 187 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
+共 202 条，包括 193 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
 
 [临床规范](#catalog-topic-1) · [标准](#catalog-topic-2) · [药典与质量规范](#catalog-topic-3) · [医保与药品目录](#catalog-topic-4) · [经典名方与制剂](#catalog-topic-5) · [古籍与医案](#catalog-topic-6) · [传承与人才](#catalog-topic-7) · [科研与项目](#catalog-topic-8) · [民族医药与国际化](#catalog-topic-9) · [药材与产业](#catalog-topic-10)
 
@@ -34,7 +34,7 @@
 
 ## 标准
 
-83 条。
+89 条。
 
 - **国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第4部分：痛风》等9项中医药行业标准（ZY/T 1.4—2026 等）** (2026) — 国家中医药管理局政策法规与监督司于2026年12月18日发布通告，正式发布并施行9项中医药行业标准：ZY/T 1.4—2026（内科·痛风）、ZY/T 2.1—2026（外科·肠痈）、ZY/T 4.2—2026（儿科·小儿感冒）、ZY/T 4.3—2026（儿科·小儿水肿）、ZY/T 6.1—2026（耳鼻喉科·暴聋）、ZY/T 7。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-18/39413.html)]
 - **国家中医药管理局关于征求《中医内科病证诊断与疗效评价规范 第5部分：喘病（征求意见稿）》等5项中医药行业标准意见的通知** (2026) — 国家中医药管理局政策法规与监督司2026年12月14日发布公开征求意见通知，涵盖喘病、痫病、不孕症、颈椎病、腰椎间盘突出症5项修订中医药行业标准征求意见稿及编制说明（征求意见截止2027年1月13日）。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/gongzuodongtai/2026-12-14/39349.html)]
@@ -71,6 +71,7 @@
 - **T/CIATCM 113—2024 中医药多媒体资源分类与代码** (2024) — 给图片、音频和视频资料分门别类，方便图书馆、研究机构和课程网站采用相近的检索名称。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTMw)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
 - **T/CIATCM 111—2024 中医四诊合参病案数据处理和融合规范** (2024) — 从各类检查资料的处理讲到不同特征如何合并。适合与采集规范配读，核对模型到底用了哪些输入。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTI4)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
 - **T/CIATCM 110—2024 中医四诊合参病案数据采集规范** (2024) — 说明望、闻、问、切资料采集的流程、格式与质量要求，适合检查文字、图像和声音等资料的来源。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTI3)] [[同批目录](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29)]
+- **GB/T 44036-2024 中药饮片自动调剂系统技术规范** (2024) — 规定对象是饮片自动调剂系统。2024 年 5 月 28 日发布，12 月 1 日实施，归口单位为全国中药标准化技术委员会。 [[国家标准目录](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=60361410C589F6932A9A07D4B7F168F1)] [[标准信息平台](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=19B8508AED974286E06397BE0A0A616D)]
 - **GB/T 42465-2023 人类生物样本中医信息基本数据集** (2023) — 这项标准说明人类生物样本的中医信息应记录哪些元数据、数据元属性和代码，适合查字段含义和交换规则。ScienceDB 第 3 版对应标准说明，不计为患者样本库。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2000B8A8FBE1738FB42933E5485ECFEF)] [[ScienceDB](https://www.scidb.cn/detail?dataSetId=8f89203acd13463ba9dbcff56ef4ed68)] [[资料登记](https://doi.org/10.57760/sciencedb.nbsdc.00023)]
 - **T/CIATCM 102—2023 中医药信息基本数据集编制规则** (2023) — 把整套数据的说明与每个字段的定义分开，涵盖数据元属性、索引和表示方法，方便跨机构比较字段。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxOTk%28eq%29)]
 - **T/CIATCM 100—2023 中医药文本挖掘数据集构建规范** (2023) — 从确定研究任务开始，说明如何标注、审核和修改数据。可据此检查一篇论文有没有交代初标方式与复核过程。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODg%28eq%29)]
@@ -89,6 +90,11 @@
 - **GB/T 42410-2023 健康信息学 中医药信息标准特征描述框架** (2023) — 用于整理信息标准本身的特征。制作可搜索的标准目录时，可对照检查不同来源的描述字段。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FE3F4BFC45142B6B23411649F507D56D)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F789206610A7B223E05397BE0A0AE533)]
 - **ISO/TS 5346:2022 中医临床决策支持系统的概念关系** (2022) — 说明临床决策支持中的概念类别及关系约束。适合校对知识表示。ISO 明确排除 AI 诊疗系统的设计与管理，不能据此评价模型安全性。 [[ISO](https://www.iso.org/standard/81136.html)]
 - **ISO/TS 16843-6:2022 针灸术语分类结构 · 针刺效应** (2022) — 研究中记录了什么效应、如何表达这些概念，可查本部分。下方论文用它构建本体，区分实验对象、过程和结果。 修订项目另列，引用时请确认版次。 [[ISO](https://www.iso.org/standard/81368.html)] [[修订项目](https://www.iso.org/standard/93587.html)]
+- **ISO 18665:2022 中药煎煮设备** (2022) — ISO 第 2 版目录界定了煎煮设备的适用范围，也说明了一体机中哪个部分属于这一范围。 [[ISO](https://www.iso.org/standard/83597.html)]
+- **GB/T 40665.4-2021 中医四诊操作规范 第4部分：切诊** (2021) — 切诊操作与电子波形的保存格式分别有资料可查。做跨设备比较时，需要同时说明信号如何取得、如何保存。 [[国家标准目录](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CFC4EA711AD306093A5F560DE8907F84)] [[标准信息平台](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73A38430EE05397BE0A0A206B)]
+- **GB/T 40665.3-2021 中医四诊操作规范 第3部分：问诊** (2021) — 整理问诊语料时，把问了哪些问题、得到哪些回答和后续如何标注分开看。 [[国家标准目录](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F7AF912FA574074FA78A0223A00F1200)]
+- **GB/T 40665.2-2021 中医四诊操作规范 第2部分：闻诊** (2021) — 闻诊同时涉及听声音和辨气味。检索时要区分录音、气味信号和文字描述。 [[国家标准目录](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73A3B430EE05397BE0A0A206B)]
+- **GB/T 40665.1-2021 中医四诊操作规范 第1部分：望诊** (2021) — 望诊涉及眼睛能观察到的特征。读舌象、面象研究时，可先查操作规范，再查图像采集方案。 [[国家标准目录](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E60CECA79B629F47FBF355262B03D212)]
 - **ISO 23961-2:2021 中医诊断词汇中的脉象** (2021) — 用于核对脉诊术语的名称和含义。波形文件的存储、传感器的性能另有对应标准。 [[ISO](https://www.iso.org/standard/77470.html)]
 - **ISO 23961-1:2021 中医诊断词汇中的舌象** (2021) — 覆盖舌诊术语和分类。用来查英文名称、对应汉字和定义，适合比较舌像数据集中的标注用语。 [[ISO](https://www.iso.org/standard/77468.html)]
 - **GB/T 40670-2021 中医药学主题词表编制规则** (2021) — 供编制主题词表和整理检索词使用。检索论文时，可区分规范主题词、作者关键词与研究者自拟的同义表达。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DD15D9D892C32A7665A9396D870FD308)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=CE1E6A1DD56258F6E05397BE0A0A68DF)]
@@ -127,7 +133,7 @@
 5 条。
 
 - **辽宁省药品监督管理局发布实施《辽宁省海洋中药饮片炮制规范》（首批25个品种）** (2026) — 辽宁省人民政府网2026年12月11日刊发辽宁日报报道：12月10日，由辽宁省药监局主办、大连医科大学和大连大学承办的辽宁省海洋中药饮片炮制规范发布会在大连召开，正式发布实施辽宁省海洋中药饮片炮制规范，海参等首批25个品种规范从即日起实施。报道称该规范是全国首部省级海洋中药饮片炮制规范，填补了辽宁海洋中药饮片标准空白。 [[辽宁省人民政府网](https://www.ln.gov.cn/web/ywdt/tjdt/2026121113133989624/index.shtml)] [[中国食品药品网](https://www.cnpharm.com/c/2026-12-11/1112430.shtml)]
-- **国家中医药局 国家卫生健康委关于印发《医院中药饮片管理规范（2026版）》的通知** (2026) — 国家中医药局与国家卫生健康委于2026年4月16日联合印发《医院中药饮片管理规范（2026版）》，对医疗机构中药饮片采购、验收、储存、调剂与煎煮质量管理作出系统规范。 [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-16/37948.html)]
+- **国家中医药局 国家卫生健康委关于印发《医院中药饮片管理规范（2026版）》的通知** (2026) — 国中医药医政发〔2026〕3 号落款为 4 月 8 日。原网页日期为 4 月 16 日。第六章集中说明调剂过程中的审核、复核与质量抽查。 [[辽宁省卫生健康委全文](https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026042809553322479/index.shtml)] [[福建省卫生健康委全文](https://wjw.fj.gov.cn/jggk/csxx/zyyglcszyyglj/yzgl/202604/t20260422_7129912.htm)] [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-16/37948.html)]
 - **国家药监局关于实施2025年版《中华人民共和国药典》有关事宜的公告（2025年第32号）** (2025) — 国家药监局公告（2025年第32号，成文2025年3月25日）明确2025年版《中国药典》自2025年10月1日起实施，并就凡例、品种正文、通用技术要求与指导原则的执行要求作出安排。中国政府网可打开全文。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202503/content_7015673.htm)]
 - **国家药监局 国家卫生健康委关于颁布2025年版《中华人民共和国药典》的公告（2025年第29号）** (2025) — 国家药监局、国家卫生健康委发布公告（2025年第29号，成文2025年3月20日），颁布2025年版《中华人民共和国药典》。中国政府网国务院部门文件库可打开该公告页面。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202503/content_7015682.htm)]
 - **中药标准管理专门规定（国家药监局2024年第93号公告）** (2024) — 国家药监局2024年第93号公告发布《中药标准管理专门规定》，自2025年1月1日起施行，对中药标准制定、修订与实施管理作出专门安排。中国政府网国务院公报刊有公告及规定全文。 [[中国政府网国务院公报](https://www.gov.cn/gongbao/2024/issue_11566/202409/content_6973169.html)]

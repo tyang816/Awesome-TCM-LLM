@@ -2175,7 +2175,7 @@ tcm-ocular-moe:
 tcm-drl-course:
   summary_en: The 2023 preprint investigates planning across repeated visits with PrescDRL. A 2024 journal study uses the same framework name but has a different title and byline. Specify the version when reproducing the work.
 tcm-constitution-aaai:
-  summary_en: End-to-end TCM constitution assessment from face and tongue images, pulse and voice, and inquiry text.
+  summary_en: TCM-CAS combines face, tongue, pulse, voice and interview text. The linked demonstration project contains only a README at the checked revision.
 tcm-inquiry-philosophy:
   summary_en: Syndrome differentiation that follows TCM inquiry, aimed at consultation systems that ask too little and ignore inquiry principles.
 kampo-virtual-patient:
@@ -6570,7 +6570,9 @@ expert-trial-the-construction-of-precision-medicine-in-chines-2020-5b697d6c: 'Cl
 expert-trial-the-efficacy-and-safety-of-the-xue-fu-zhu-yu-cap-2017-fb5ae78d: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT03091634, 2017.05.06): The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial.'
 expert-trial-effectiveness-of-tai-chi-and-acupuncture-in-the-2025-01fe6267: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT06967909, 2025.01.01): Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women and the Analysis of Microstructural White Matter Alterations: a Non-inferiority Single-blind Randomized Controlled Trial.'
 expert-trial-clinical-study-on-reducing-exacerbations-of-asth-2025-0f9ac01c: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT06777472, 2025.07): Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured in Summer".'
-expert-2026-2026-93187431: NATCM and NHC joint notice issuing the Hospital Chinese Herbal Decoction Pieces Management Standards (2026 Edition) (Apr 2026).
+expert-2026-2026-93187431:
+  summary_en: The joint notice is dated 8 April 2026. The original web listing is dated 16 April. Chapter 6 covers review, verification and spot checks in dispensing.
+  name_en: Hospital management of Chinese herbal pieces, 2026 edition
 expert-zcwj-36037-2025-86069b51: General Office of the State Council opinion on improving Chinese materia medica quality and high-quality TCM industry development (Mar 2025).
 expert-2024-2024-bf2ceb9c: NATCM notice issuing the Standards for Information and Digital Construction of TCM Hospitals (2024 Edition) (Dec 2024).
 expert-zcwj-35436-2024-42c247b5: NATCM opinion on accelerating the construction and clinical capability of dominant TCM specialties (Dec 2024).
@@ -6795,7 +6797,7 @@ ds-shizhengpt-derived-kb:
   summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
 ds-tcmindex-hub:
   name_en: TCM Index multilingual topic directory
-  summary_en: The publisher reports 30,324 topics. Sixteen have individually checked entries here. Cite the topic, unit and release. Records may overlap across topics.
+  summary_en: The publisher reports 30,324 topics. This catalogue provides separate version and unit checks for 21. Records can overlap across topics.
 repo-lingshu-smart-link:
   name_en: LingshuSmartLink
   summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
@@ -10070,7 +10072,7 @@ paper-pmid-29317897:
   summary_en: The revision of the 2012 approach changes variable selection and accounts for age and class balance in data splitting. Reported gains concern sensitivity in specific subgroups.
   name_en: Modification of the Integrated Sasang Constitutional Diagnostic Model
 ds-kiom-kcmb:
-  summary_en: The KCMB report describes 3,711 people at 24 sites. An earlier fusion study documents storage in KCMB and reports 2,973 people at 23 sites. The populations must be counted separately. Individual records were not verified as public.
+  summary_en: The 2012 overview reports 10,412 people at 28 institutions. The 2015 paper describes 3,711 at 24, and the fusion study 2,973 at 23. Scopes differ. Participant-level access is unverified.
   name_en: Korea Constitutional Multicenter Bank (KCMB)
 ds-kdc-formula-study:
   summary_en: This study selected 973 patients and 54 symptoms from a 2013–2015 observational study at ten clinics. The paper requires KDC and KIOM committee permission. Current intake is unverified.
@@ -18273,3 +18275,512 @@ paper-doi-49d20163928c:
 paper-doi-27e8ae053d61:
   name_en: Combining graph retrieval with a language model for questions on TCM literature about Parkinson’s disease
   summary_en: The study organizes 674 case texts into a graph of 2,188 nodes and 6,506 relations, combining retrieval with a tuned ChatGLM4 model.
+pat-cn102342858a:
+  name_en: A reading task for recording voices in Chinese medicine
+  summary_en: The system prompts participants to repeat vowels, poetry and selected characters. It records the response for later acoustic analysis.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn107910019b:
+  name_en: Scoring five frequency bands in a fixed reading
+  summary_en: The method computes each frequency band's share of spectral power and combines the ratios using weights for the reading prompts.
+  orgs_en:
+  - Institute of Microelectronics, Chinese Academy of Sciences
+pat-cn112603266a:
+  name_en: Linking characters in a conversation to the five tones
+  summary_en: The method separates speakers, transcribes their speech and applies a character lookup table. A transcription error can change the resulting counts.
+  orgs_en:
+  - Ennova Health Technology Co ltd
+pat-kr100427243b1:
+  name_en: Pitch and formant analysis for Sasang classification
+  summary_en: The Korean patent separates waveform, pitch, formant and spectral analysis. It documents an early set of acoustic features used in Sasang research.
+  orgs_en:
+  - Human Think (휴먼씽크)
+pat-cn112036482b:
+  name_en: Classifying herbal materials when sensor readings drift
+  summary_en: The pipeline aligns sampling phases, reduces noise and corrects unusual feature values before an extremely randomized tree classifier separates herbal materials.
+  orgs_en:
+  - Chongqing University
+pat-cn117030934a:
+  name_en: Estimating growth years of Dictamnus from sensor responses
+  summary_en: A PEN3 sensor array records samples grouped by growing year. The method examines group structure with principal components and compares groups by discriminant analysis.
+  orgs_en:
+  - Liaoning University of Traditional Chinese Medicine
+pat-cn114894944a:
+  name_en: Comparing taste profiles of introduced medicinal materials with an electronic tongue
+  summary_en: Reference materials with a single dominant taste provide examples for a neural network. Its input is the electronic tongue's response to sample solutions.
+  orgs_en:
+  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences
+pat-cn107088529a:
+  name_en: An inspection sequence for grading processed herbs
+  summary_en: The proposal screens for mould and excess residues before grading by smell, shape and size. It also describes storage after sorting.
+  orgs_en:
+  - Bozhou Yonggang Pieces Factory Co Ltd
+pat-cn103063815a:
+  name_en: Matching odour patterns of pungent herbs to reference origins
+  summary_en: Known origins provide a library of reference odour patterns. New samples are compared with these groups to assign an origin.
+  orgs_en:
+  - Guangdong University of Technology
+pat-cn110244003a:
+  name_en: Two-grade discrimination of Gentiana macrophylla by electronic nose
+  summary_en: Samples of two commercial grades provide the reference groups. An electronic nose measures headspace responses for the comparison.
+  orgs_en:
+  - Ningxia Polytechnic (Ningxia Radio and TV University)
+pat-cn103344672a:
+  name_en: Gas sensor screening for signs of sulfur fumigation
+  summary_en: The patent compares gas responses of fumigated and untreated materials, focusing on channels sensitive to sulfur compounds.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
+pat-cn109087702a:
+  name_en: Combining decisions across four diagnostic channels
+  summary_en: Each diagnostic channel produces its own decision. A fusion model then looks for agreement across the four sources.
+  orgs_en:
+  - Xiamen University
+pat-cn108956966a:
+  name_en: A portable device for collecting and transferring breath signals
+  summary_en: Multiple sensors record exhaled air and send readings to a phone over Bluetooth. The patent also describes communication with a remote service.
+  orgs_en:
+  - Tianjin Medvalley Technology Co Ltd
+pat-cn108597621b:
+  name_en: A device that records face and tongue images, sound, odour and responses
+  summary_en: The design combines a camera, odour and sound sensors and touchscreen responses. It lists the information recorded during an assessment.
+  orgs_en:
+  - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
+paper-pmid-10764936:
+  name_en: Objective auscultation for traditional chinese medical diagnosis using novel acoustic parameters
+  summary_en: The authors compare three groups. Zero crossings and local extrema help separate deficiency from its absence, while spectral energy ratios are examined for two deficiency patterns.
+paper-pmid-16409960:
+  name_en: Relationship between female ages and the theory of five tones correlated with five zang viscera in Huangdi Neijing
+  summary_en: The authors compare pitch distributions across age groups in 84 healthy women and map the recordings to five traditional tone categories.
+paper-doi-66a270108b8d:
+  name_en: Digital technology for objective auscultation in traditional Chinese medical diagnosis
+  summary_en: This conference review compares conventional and nonlinear signal processing by parameter, algorithm and target. It also distinguishes speech recordings from stethoscope signals.
+paper-doi-6e34c158de36:
+  name_en: Analysis of 903 voice signals of patients with five organs illness and normal persons in traditional Chinese medicine auscultation
+  summary_en: The study compares sample entropy across six groups using 803 patient recordings and 100 control recordings. The measure describes regularity in a signal.
+paper-doi-0a0e2b54ac64:
+  name_en: A multi-instance multi-label learning approach to objective auscultation analysis of traditional Chinese medicine
+  summary_en: Five vowel recordings are grouped per speaker. The method allows qi deficiency and yin deficiency to co-occur, combining multiple recordings with multiple possible labels.
+paper-pmid-39049005:
+  name_en: 'Sound as a bell: a deep learning approach for health status classification through speech acoustic biomarkers'
+  summary_en: The study compares one-dimensional and two-dimensional convolutional networks with an LSTM on speech features. Reported validation accuracies are 84.19%, 84.93% and 87.13%, respectively.
+paper-doi-4bdc85596757:
+  name_en: A learnable, pinyin-aware post-ASR correction method with accent routing for domain-specific Chinese speech recognition
+  summary_en: HPFS searches a 6,541-term Chinese medicine lexicon for phonetic matches to speech transcripts and routes correction by accent. The paper reports a 10.98% word error rate with hotwords.
+paper-doi-429328cdced8:
+  name_en: Classification of Sasang Constitution Taeumin by Comparative of Speech Signals Analysis
+  summary_en: The study compares speech characteristics across Sasang groups to explore the identification of Taeumin.
+paper-doi-03874f81ed0b:
+  name_en: A Proposal of Sasang Constitution Classification in Middle-aged Women Using Image and Voice Signals Process
+  summary_en: The study compares images and speech across Sasang groups in middle-aged women from Seoul. Restricting the sample helps control variation in age, sex and region.
+paper-doi-2ad358c5d78e:
+  name_en: A Study about Reliability of Sasang Constitutional Voice Diagnosis according to Operator Presence
+  summary_en: One man and one woman provided 96 recordings over four days. The study compares voice variables and Sasang classification probabilities with and without an operator present.
+paper-doi-5f3cc99056de:
+  name_en: The Web Application of Integrated Sasang Constitutional Diagnosis β-version
+  summary_en: The ISCD beta application combines face, body shape, voice and questionnaire inputs. The design separates work by participants, staff and practitioners.
+paper-doi-af78f46d180c:
+  name_en: The Web Application of Constitution Analysis System - SCAT (Sasang Constitution Analysis Tool) -
+  summary_en: The SCAT web application organizes constitution data entry and presents each participant's status in a table for practitioners.
+paper-doi-b83651779f4c:
+  name_en: The Preliminary Study on the Coincidence between Sasang Constitutional Analysis Tool β-version and Expert of Sasang Constitution
+  summary_en: Across 371 participants from six clinics, the SCAT beta tool agreed with experts in 69.3% of cases. Chance-adjusted agreement, measured by kappa, was 0.510.
+paper-doi-d0f42477912e:
+  name_en: Comparison between Diagnostic Results of the Sasang Constitutional Analysis Tool (SCAT) and a Sasang Constitution Expert
+  summary_en: For 108 patients, agreement with expert classification was 65.9% in men and 59.4% in women. Agreement rose in selected cases with larger probability differences.
+paper-doi-ec65f3bc4e7b:
+  name_en: The Preliminary Study on the Possibility of Applying Sasang Constitutional Analysis Tool to Foreign Site based on Yanbian Chinese
+  summary_en: A cross-sectional study in Yanbian compared SCAT with expert judgment. Overall agreement was 61.1%, with a kappa of 0.408.
+paper-pmid-29984175:
+  name_en: Test-retest reliability of the questionnaire in the Sasang constitutional analysis tool (SCAT)
+  summary_en: In 176 university students in their twenties, the same questionnaire was repeated four weeks later. The authors evaluate internal consistency and agreement in rank over time.
+paper-doi-dfe8ce6456c2:
+  name_en: The Methodological Review on the Accuracy Study of Questionnaire for Sasang Constitution Diagnosis
+  summary_en: A review of 28 studies identifies gaps in reference standards, reporting of uninterpretable results and explanations of withdrawals.
+paper-doi-a5347587d544:
+  name_en: A Preliminary Study on the Repeatability of Facial Feature Variables Used in the Sasang Constitutional Diagnosis
+  summary_en: Each of two participants was photographed 24 times over two days. The paper examines variation in individual measurements and identifies ambiguous landmarks.
+paper-doi-2134e076bbbf:
+  name_en: The Concordance and Validity Assessment of Diagnosis for the Expert in Sasang Constitution
+  summary_en: Three experienced practitioners classified Sasang types independently. Agreement between practitioners ranged from 52.5% to 68.4%. The paper separately compares each practitioner with the study reference.
+paper-doi-d9766199a790:
+  name_en: Patent Analysis of Sasang Constitution Medicine
+  summary_en: The authors examined 151 patent records retrieved through Wintelips and grouped them by year, contributor and subject. Diagnostic technology accounted for the largest group.
+paper-doi-8aaba015720b:
+  name_en: 'Analysis of the Statistical Techniques and Errors in the Field of Sasang Constitution Researches: from 2011 to 2015'
+  summary_en: The authors review the selection and reporting of statistical methods in 118 original studies retrieved from OASIS and PubMed.
+paper-pmid-28486407:
+  name_en: 'Identification of Chinese Herbal Medicines with Electronic Nose Technology: Applications and Challenges'
+  summary_en: A review of electronic noses for identifying herbs by origin, identity, processing and storage, with attention to odor standards and reproducibility.
+paper-pmid-30181445:
+  name_en: Discrimination between Alternative Herbal Medicines from Different Categories with the Electronic Nose
+  summary_en: Seven classifiers separate twelve herbal categories. Nearest-neighbor conformal predictors also describe the reliability of individual decisions.
+paper-doi-ad0e8b7a06ef:
+  name_en: Feature Engineering in Discrimination of Herbal Medicines from Different Geographical Origins with Electronic Nose
+  summary_en: A five-herb study compares eight classifiers and examines normalization, added noise and feature selection for origin recognition.
+paper-pmid-27420074:
+  name_en: Valid Probabilistic Predictions for Ginseng with Venn Machines Using Electronic Nose
+  summary_en: Nine ginseng groups recorded with 16 sensors let the authors compare classification accuracy against the validity of predicted probabilities.
+paper-doi-870cd51e763e:
+  name_en: Genuineness Classification and Identification of Traditional Chinese Medicine Materials Based on an Electronic Nose
+  summary_en: A 50-sample conference study compares discriminant methods and clustering for five groups of Amomi Fructus and tests two distance measures.
+paper-doi-68056016e2a0:
+  name_en: 'Boost AI Power: Data Augmentation Strategies With Unlabeled Data and Conformal Prediction, a Case in Alternative Herbal Medicine Discrimination With Electronic Nose'
+  summary_en: Five augmentation strategies for herb classification are tested under label scarcity and simulated drift, including ensemble inductive conformal prediction.
+paper-doi-374a5ba449ef:
+  name_en: 'CPSC: Conformal Prediction With Shrunken Centroids for Efficient Prediction Reliability Quantification and Data Augmentation, a Case in Alternative Herbal Medicine Classification With Electronic Nose'
+  summary_en: CPSC shrinks class centroids and uses conformal scores to select examples. The paper compares fixed training with online augmentation for electronic-nose data.
+paper-pmid-32237383:
+  name_en: Identification of Curcuma herbs using XGBoost algorithm in electronic nose odor fingerprint
+  summary_en: An electronic-nose comparison of XGBoost and three alternatives distinguishes four Curcuma medicines and ranks individual sensors.
+paper-pmid-38268760:
+  name_en: 'Identification of Bletilla striata and related decoction pieces: a data fusion method combining electronic nose, electronic tongue, electronic eye, and high-performance liquid chromatography data'
+  summary_en: Four look-alike slices are compared with visual, taste, odor and chromatographic data. Binary authentication and four-way identification are evaluated separately.
+paper-pmid-37188096:
+  name_en: 'Authenticity and species identification of Fritillariae cirrhosae: a data fusion method combining electronic nose, electronic tongue, electronic eye and near infrared spectroscopy'
+  summary_en: On 80 Fritillaria batches, combining four sources improved authentication but gave no corresponding gain for species identification.
+paper-pmid-26366185:
+  name_en: A Novel Method for the Discrimination of Semen Arecae and Its Processed Products by Using Computer Vision, Electronic Nose, and Electronic Tongue
+  summary_en: Raw areca nut and three roasting stages are examined through images, odor, taste and two chromatographic measurements.
+paper-pmid-23672034:
+  name_en: Optimization method of MOS sensor array for identification of traditional Chinese medicine based on electronic nose
+  summary_en: A study of 100 samples across ten medicines uses discriminant and cluster analyses to select a six-channel gas sensor array.
+paper-pmid-25350503:
+  name_en: A rapid discrimination of authentic and unauthentic Radix Angelicae Sinensis growth regions by electronic nose coupled with multivariate statistical analyses
+  summary_en: A two-region Angelica sinensis study examines odor features on 19 samples, then projects two held-out examples into a class model.
+paper-pmid-25993794:
+  name_en: Discrimination of Coptidis Rhizoma and its processed products by odor objectify
+  summary_en: Odor profiles distinguish processed Coptidis Rhizoma. The paper reports both apparent accuracy and cross-validation for linear discrimination.
+paper-pmid-22742921:
+  name_en: Rapid discrimination of Chinese red ginseng and Korean ginseng using an electronic nose coupled with chemometrics
+  summary_en: A two-group comparison uses 30 Chinese red ginseng samples and 26 from the Korean Peninsula to assess origin discrimination.
+paper-pmid-19894507:
+  name_en: Discriminating processed betel nut's degree of stir-frying and quantizing empirical index based on color difference meter and electronic nose fingerprint analyzer
+  summary_en: A study of areca nut processing relates instrument readings to roasting grades and reports reference intervals for color measurements.
+paper-pmid-20845774:
+  name_en: Analysis odor of Rhizoma Aatractylodis Macrocephalae based on electronic nose
+  summary_en: Electronic-nose analyses compare wild, cultivated and transplanted Atractylodes samples and note similarities across locations.
+paper-pmid-23973758:
+  name_en: Comparative analysis of two species of Asari Radix et Rhizoma by electronic nose, headspace GC-MS and chemometrics
+  summary_en: The authors compare two Asarum sources by odor and examine volatile compounds with headspace GC–MS to interpret the separation.
+paper-pmid-36203902:
+  name_en: Determination of the geographical origin of Tetrastigma hemsleyanum Diels & Gilg using an electronic nose technique with multiple algorithms
+  summary_en: A ten-sensor system measures leaf volatiles of Tetrastigma hemsleyanum. Clustering and a radial basis network explore geographic origin.
+paper-pmid-30704021:
+  name_en: Discrimination of Two Cultivars of Alpinia Officinarum Hance Using an Electronic Nose and Gas Chromatography-Mass Spectrometry Coupled with Chemometrics
+  summary_en: Two galangal cultivars are compared by electronic nose and GC–MS to connect sensor differences with volatile constituents.
+paper-pmid-28123326:
+  name_en: Discrimination of American ginseng and Asian ginseng using electronic nose and gas chromatography-mass spectrometry coupled with chemometrics
+  summary_en: Electronic-nose and GC–MS patterns for Asian and American ginseng are compared, followed by prediction of selected constituents.
+paper-pmid-25244512:
+  name_en: Qualitative and quantitative analysis on aroma characteristics of ginseng at different ages using E-nose and GC-MS combined with chemometrics
+  summary_en: The authors compare ginseng ages, relate sensor readings to terpenes and test age prediction with electronic-nose versus GC–MS inputs.
+paper-pmid-32237349:
+  name_en: Identification of honeysuckle powder quality by Heracles Ⅱ ultra-fast gas phase electronic nose
+  summary_en: Prepared blends of buds and open honeysuckle flowers test whether odor chromatograms can recover differences lost after grinding.
+paper-pmid-22779371:
+  name_en: Detection method and pattern recognition of ginseng and American ginseng pieces by electronic nose
+  summary_en: An early electronic-nose study of ginseng slices examines measurement conditions before using normalized fingerprints and PCA.
+paper-pmid-24914293:
+  name_en: Identification of sulfur fumed Pinelliae Rhizoma using an electronic nose
+  summary_en: An electronic nose is tested on naturally dried and sulfur-treated Pinellia, including samples held for identification.
+paper-pmid-25114708:
+  name_en: Identification of chinese herbal medicines from zingiberaceae family using feature extraction and cascade classifier based on response signals from e-nose
+  summary_en: A ten-herb study selects six features for two-stage classification after PCA leaves two ginger-family materials partly overlapping.
+paper-pmid-37282958:
+  name_en: Establishment of a fast discriminant model with electronic nose for Polygonati Rhizoma mildew based on odor variation
+  summary_en: A study of Polygonatum quality compares four classifiers for odor-based grading and examines how much individual sensors contribute.
+paper-pmid-36558097:
+  name_en: Comparative Analysis of Acanthopanacis Cortex and Periplocae Cortex Using an Electronic Nose and Gas Chromatography-Mass Spectrometry Coupled with Multivariate Statistical Analysis
+  summary_en: Odor patterns for Acanthopanacis Cortex and Periplocae Cortex are compared with GC–MS data to examine shared and distinguishing compounds.
+paper-pmid-43176892:
+  name_en: A Multi-Source Data Fusion and Machine Learning Strategy for Objective Discrimination of the Processing Degree of Bran-Fried Atractylodis macrocephalae Rhizoma
+  summary_en: A batch-grouped study of bran-fried Atractylodes compares four processing stages. Color plus near-infrared features tied the best three-source model in cross-validation.
+paper-pmid-35850835:
+  name_en: Rapid identification of raw and sulfur-fumigated Paeoniae Radix Alba based on Heracles NEO ultra-fast gas phase electronic nose
+  summary_en: Fast gas chromatography with an electronic nose compares untreated and sulfur-treated white peony roots across several classification methods.
+paper-pmid-38621899:
+  name_en: Application and development of electronic sensing technologies represented by electronic nose in modern traditional Chinese medicine preparations
+  summary_en: A review of odor assessment, instruments and potential uses of electronic noses during the production of Chinese medicine preparations.
+paper-pmid-40151037:
+  name_en: Rapid Evaluation of Qingpi Products Using E-Eye, Fast GC e-Nose, and FT-NIR
+  summary_en: Color, fast gas chromatography and near-infrared spectra distinguish raw and vinegar-processed Qingpi. Four of 18 odor components are proposed as markers.
+paper-pmid-39519632:
+  name_en: Geographical Origin Traceability of Atractylodis Macrocephalae Rhizoma Based on Chemical Composition, Chromaticity, and Electronic Nose
+  summary_en: Chemical measures, color and odor are compared for tracing Atractylodes origins. Differences between groups do not always translate into accurate classification.
+paper-pmid-39108034:
+  name_en: An integrated approach for discrimination of Magnoliae officinalis cortex before and after being processed by ginger juice combining LC/MS, GC/MS, intelligent sensors, and chemometrics
+  summary_en: A combined sensor and mass spectrometry study compares color, taste, odor and chemical profiles of raw and ginger-processed magnolia bark.
+paper-pmid-35318753:
+  name_en: Discrimination between raw and ginger juice processed Magnoliae officinalis cortex based on HPLC and Heracles NEO ultra-fast gas phase electronic nose
+  summary_en: HPLC fingerprints and fast GC odor profiles offer separate views of nonvolatile and volatile changes in ginger-processed magnolia bark.
+paper-pmid-40034274:
+  name_en: Multidimensional comparative analysis of wild and cultivated Gentiana macrophylla based on electronic intelligent sensory technology and chemical composition
+  summary_en: Color, odor and chemical profiles of wild and cultivated Gentiana macrophylla are compared to examine the basis for sensor-based separation.
+paper-pmid-37802842:
+  name_en: Discrimination of different processing degrees and quantitative study of processing end point of vinegar-processing Cyperi Rhizoma pieces based on electronic sensory technology
+  summary_en: A study of vinegar-processed Cyperi Rhizoma compares color and odor signals across stages to assess the processing endpoint.
+paper-pmid-38758151:
+  name_en: 'Intelligent Fusion of Multi-Source Senses Information for Identifying the Nature of Five Flavors in Chinese Medicine: A Comprehensive Study of Five Classifications'
+  summary_en: A five-class study of 122 single-flavor medicines and 14 foods compares information from an electronic nose and two electronic tongues.
+paper-pmid-41496713:
+  name_en: E-Eye, Flash GC E-Nose, and HS-GC-MS Combined With Chemometrics to Identify the Different Processed Products of Cyperus rotundus
+  summary_en: Four preparations of Cyperus rotundus, each represented by 11 batches, are compared using color, odor and volatile profiles.
+paper-pmid-39245569:
+  name_en: Development of an Odor Evaluation Method for Citrus Unshiu Peel Using an Electronic Nose Based on the Intensity of Per Unit Length (INPULTH)
+  summary_en: A Japanese study normalizes odor readings of Citrus unshiu peel by cut length, then compares the resulting INPULTH measure with volatile emissions.
+paper-doi-21e3b6cefb52:
+  name_en: The Concept of Traditional Chinese Medicine and the Use of Herbal Medicine’s Fragrance
+  summary_en: A Japanese feature article describes aromatic crude drugs in Chinese medicine and Kampo, offering context for instrumental studies of smell.
+paper-doi-57b1d7508100:
+  name_en: An Overview on the Construction of Korea Constitutional Multicenter Bank for Sasang Constitutional Medicine
+  summary_en: A 2012 account of the Korea Constitutional Multicenter Bank describes 28 collaborating institutions and 10,412 people across clinical, measurement and biological records.
+paper-doi-8f4c3b75939d:
+  name_en: The Characteristics of Taeyangin on Body Shape, Face, Voice and Temperament
+  summary_en: A Taeyangin comparison examines body shape, face, voice and temperament, checking which differences persist after adjusting for age and body mass index.
+paper-doi-da2132b9cf77:
+  name_en: Classification of Pungent Chinese Herbals by Using Electronic Nose
+  summary_en: A ten-channel PEN3 electronic nose is paired with locally linear embedding and Fisher discrimination for classifying pungent herbs.
+pat-kr20160053101a:
+  name_en: Combining two measurements to trace commercial red ginseng concentrate
+  summary_en: The patent compares Chinese and Korean red ginseng concentrates using chemical markers and electronic-nose patterns.
+  orgs_en:
+  - Seoul Women's University Industry-Academic Cooperation Foundation
+  - Republic of Korea (Rural Development Administration)
+pat-kr100905414b1:
+  name_en: Using metabolic profiles to compare medicinal herb origins
+  summary_en: A Korean patent proposes statistical comparison of NMR profiles against groups of materials with known geographic origins.
+  orgs_en:
+  - Republic of Korea
+pat-cn114913961a:
+  name_en: Weighted Bayesian classification from four examinations
+  summary_en: The proposal links recorded features to prior assessments and weights them in a Bayesian syndrome classifier for new records.
+  orgs_en:
+  - Wuxi Boao Maya Medical Technology Co ltd
+pat-wo2019061941a1:
+  name_en: A consultation terminal for hand images, speech and pulse data
+  summary_en: A PCT publication describes a single terminal that links a scanner, camera, pulse instrument and microphone to a processing unit.
+  orgs_en:
+  - E Techno Information Technologies Co Ltd
+pat-us20170049389a1:
+  name_en: Sharing four-examination records between client and server
+  summary_en: A US publication describes a client for face and tongue images, audio, questionnaires and pulse signals linked to a server.
+  orgs_en:
+  - Zhiyi (Shanghai) Health Technology
+pat-wo2014181467a1:
+  name_en: Comparing pressure and pulse waves at several observation sites
+  summary_en: A Fujitsu PCT publication describes an array that locates observation sites and scores each by the pressure at peak pulse-wave amplitude.
+  orgs_en:
+  - Fujitsu Limited
+ds-herbal-origin-enose:
+  name_en: Electronic-nose origin data for Baizhi, Danggui and Gegen
+  summary_en: Three herbs, each with four origins and 40 examples per origin, give 480 samples by the README count. Three feature files are listed. The 134-byte ZIP entry does not verify the underlying archive.
+paper-arxiv-2104-06640:
+  name_en: Classifying herbal medicine origins by temporal and spectral data mining of electronic nose
+  summary_en: An arXiv preprint compares manual, spectral and learned features for predicting the origins of three herbal materials. The linked revision is v3.
+tool-symnormhs:
+  name_en: symNormHS for normalizing Chinese medicine symptoms
+  summary_en: Hierarchical categories narrow the symptom candidates before text matching. The tree lists two checkpoints and an example input. Some training inputs and word vectors are external.
+tool-xianai-four-exams:
+  name_en: XianAI notebooks for inspection, listening and inquiry
+  summary_en: Three notebooks cover visual fine-tuning, audio and multimodal retrieval. Palpation is described in the project text without a fourth notebook in the checked version.
+ds-hpfs-herbal-audio:
+  name_en: HPFS herbal speech archive
+  summary_en: Audio for a Chinese herbal speech correction project. Zenodo lists a single 13.22 GB archive with an identifier separate from the implementation.
+tool-hpfs-correction:
+  name_en: HPFS post-transcription correction software
+  summary_en: HPFS uses phonetic candidates and accent routing after speech recognition. The current deposit lists a project ZIP, README and license file.
+ds-stressqa-shanghan:
+  name_en: STRESSQA reasoning benchmark for the Shanghan Lun
+  summary_en: A rule-based benchmark on formula modifications in the Shanghan Lun includes traceability tables and a frozen test. The depositor explicitly excludes the items from training.
+ds-daodi-place-names:
+  name_en: Georeferenced place names in Chinese herbal medicine
+  summary_en: A geospatial collection links 111 localities to elevation, climate variables for 2015–2024, place-name checks and translation examples.
+ds-netaudit-reporting:
+  name_en: NETAUDIT reporting audit for Chinese medicine network pharmacology
+  summary_en: A reproducibility collection asks whether a paper specifies its ranking rule clearly enough to recover the reported list when network size is held consistent.
+tool-tcm-vad-reporting:
+  name_en: Comparison code for a Chinese medicine reporting audit
+  summary_en: A two-cohort audit of Chinese medicine network pharmacology distinguishes planned analyses from later checks and figure preparation.
+tool-tcm-adr-documentation:
+  name_en: Code comparing reported events with product documentation
+  summary_en: A regional reporting study compares recorded events with product documentation. The deposit explicitly excludes the underlying individual reports.
+ds-korean-insomnia-registry-validation:
+  name_en: Supporting archive for Korean medicine insomnia registry research
+  summary_en: A cross-registry study of Korean medicine insomnia trials examines an index derived from registration records. The public inventory lists one package.
+ds-dataverse-tcm-text-bert:
+  name_en: BERT classification and tokenization for Chinese medicine education
+  summary_en: A Harvard Dataverse record describes term boundaries and classification in Chinese medicine education, with a focus on oncology texts.
+ds-hku-evidence-education:
+  name_en: HKU supporting data on evidence-informed Chinese medicine education
+  summary_en: A four-study project examines undergraduate Chinese medicine education at HKU. The record is public and the files are under embargo.
+ds-sciencedb-tcm-cardiovascular:
+  name_en: TCM-related diabetic cardiovascular disease database
+  summary_en: Science Data Bank describes Chinese medicine features, laboratory indicators and lifestyle variables. This entry points to the public registration only.
+ds-formula-granules-innovation:
+  name_en: Innovation inputs and outputs of formula granule enterprises
+  summary_en: A restricted panel covers R&D, patent grants and business measures for 13 listed formula-granule companies during 2018–2025.
+paper-doi-a8ec6549011e:
+  name_en: Effects of Kampo Medicines and their Fragrances
+  summary_en: Tadaaki Satou discusses the background to fragrance research in Kampo, including the smell of decoctions and the meaning of a compound preparation.
+paper-doi-4184a6233844:
+  name_en: Identification of Toxic Herbs Using Deep Learning with Focus on the Sinomenium Acutum, Aristolochiae Manshuriensis Caulis, Akebiae Caulis
+  summary_en: A Korean study compares three networks for distinguishing three similar herbal materials using smartphone and web images. Human readers also assessed the images.
+paper-pmid-42345877:
+  name_en: CNN-Based Classification of Ziziphus Seeds with Focal Loss for Overcoming Size-Based Shortcut Learning
+  summary_en: Internal and external images of two Ziziphus seed types test whether a network relies on size rather than shape.
+paper-pmid-38241985:
+  name_en: Optimizing BP neural network algorithm for Pericarpium Citri Reticulatae (Chenpi) origin traceability based on computer vision and ultra-fast gas-phase electronic nose data fusion
+  summary_en: A Chenpi origin study screens 57 candidate traits from 118 color, texture and odor features before fitting a neural network.
+paper-pmid-42011581:
+  name_en: Analysis of dynamic changes in odor and material basis of Magnoliae Officinalis Cortex during "sweating" process based on electronic nose and GC-MS
+  summary_en: A study of Magnolia bark tracks odor during postharvest sweating and uses chromatographic profiles to investigate the changes.
+paper-pmid-35745013:
+  name_en: Application of Multiple-Source Data Fusion for the Discrimination of Two Botanical Origins of Magnolia Officinalis Cortex Based on E-Nose Measurements, E-Tongue Measurements, and Chemical Analysis
+  summary_en: Electronic nose, electronic tongue and chemical measurements are compared for bark from two botanical sources of Magnoliae Officinalis Cortex.
+paper-pmid-38806285:
+  name_en: Discrimination between raw and ginger juice processed Fructus Gardeniae based on UHPLC-Q-TOF-MS and Heracles NEO ultra-fast gas phase electronic nose
+  summary_en: Chromatography and an electronic nose compare untreated and ginger-processed Gardenia fruit across nonvolatile and volatile components.
+paper-pmid-36825249:
+  name_en: Study of the suitable climate factors and geographical origins traceability of Panax notoginseng based on correlation analysis and spectral images combined with machine learning
+  summary_en: A study of Panax notoginseng separates climate correlations from two geographic classification tasks at district and town levels.
+paper-doi-a078677f735c:
+  name_en: Research principle and application of modernization of four diagnosis
+  summary_en: A review of four examinations distinguishes images, sound, smell, interviews and pulse measurements across acquisition and analysis.
+paper-doi-07df877ed004:
+  name_en: Methods and principles of information collection in four diagnosis of traditional Chinese medicine
+  summary_en: A methods article separates four ways of observing clinical information and examines completeness, consistency and accuracy of recording.
+paper-cn-4dc29c48bced:
+  name_en: Multi-label modeling of Chinese medicine patterns in 1,331 people with hypertension
+  summary_en: A Shanghai university bibliography identifies a 1,331-person study using label-specific features for multi-label pattern modeling.
+paper-cn-3e633214d094:
+  name_en: Tongue and facial features in 487 cases spanning three Chinese medicine patterns
+  summary_en: The university lists a 487-case study of tongue and facial features in three pattern groups. Compare its scope with the team's multi-label work.
+paper-cn-d5fb251d76e9:
+  name_en: Multiple routes of link prediction for organ-pattern differentiation in Chinese medicine
+  summary_en: A Tianjin University bibliography identifies a study of link prediction for reasoning about organ patterns in Chinese medicine.
+paper-cn-fe11554c7a13:
+  name_en: Knowledge-graph reasoning in an integrative study of acute abdominal conditions
+  summary_en: The team converted expert accounts and guidelines into a graph of 1,320 nodes and 2,464 relations. Table 7 compares three methods for predicting missing links.
+person-cqu-tian-fengchun:
+  name_en: Fengchun Tian
+  summary_en: Studies machine olfaction, gas sensing and biomedical instruments. A Chongqing University patent on classifying herbs addresses sensor drift.
+  orgs_en:
+  - School of Microelectronics and Communication Engineering, Chongqing University
+person-njucm-lu-tulin:
+  name_en: Tulin Lu
+  summary_en: Studies the quality of prepared herbal materials across origins, plant parts and processing methods. The university lists a doctorate supervisor and course lead in herbal processing.
+  orgs_en:
+  - School of Pharmacy, Nanjing University of Chinese Medicine
+person-njucm-xu-fei:
+  name_en: Fei Xu
+  summary_en: Combines laboratory work, computation and AI to study herbal materials and formulations. Listed in the university's master's directory for resource studies and identification.
+  orgs_en:
+  - School of Pharmacy, Nanjing University of Chinese Medicine
+person-zju-li-guang:
+  name_en: Guang Li
+  summary_en: A control engineering researcher whose electronic nose papers examine both material identification and uncertainty in classification.
+  orgs_en:
+  - College of Control Science and Engineering, Zhejiang University
+person-shutcm-xu-jin:
+  name_en: Jin Xu
+  summary_en: Studies measurement in the four examinations and respiratory research, and teaches TCM diagnostics. The school lists work on tongue and facial features and multi-label modelling.
+  orgs_en:
+  - School of Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine
+person-iuhw-tadaaki-satou:
+  name_en: Tadaaki Satou
+  summary_en: Professor at the Narita campus, with interests in pharmacognosy and Kampo medicine. A review introduces research questions about the fragrances of Kampo medicines.
+  orgs_en:
+  - School of Pharmacy at Narita, International University of Health and Welfare
+person-kiom-goya-choi:
+  name_en: Goya Choi
+  summary_en: Research on herbal identification extends to image classification with Dongshin University. The institute lists the joint deep learning paper.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+person-dsu-soongin-lee:
+  name_en: Soongin Lee
+  summary_en: Teaches formula studies, practical classes and the Shanghan Lun at Dongshin University. Coauthored a study on visually similar herbal materials.
+  orgs_en:
+  - College of Korean Medicine, Dongshin University
+project-shutcm-vr-pulse-2026:
+  name_en: Pulse and history-taking practice with VR and a language model at Shanghai University of Traditional Chinese Medicine
+  summary_en: A university report describes simulated pulse practice paired with a language model for follow-up questions.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+expert-gbt-40665-1-2021:
+  name_en: GB/T 40665.1-2021 Four examinations in Chinese medicine, part 1 — Inspection
+  summary_en: Start with visual observation before reviewing how a tongue or facial image was acquired.
+expert-gbt-40665-2-2021:
+  name_en: GB/T 40665.2-2021 Four examinations in Chinese medicine, part 2 — Listening and smelling
+  summary_en: Listening and smelling are distinct sources of observations. Check whether a study uses recordings, sensor responses or text.
+expert-gbt-40665-3-2021:
+  name_en: GB/T 40665.3-2021 Four examinations in Chinese medicine, part 3 — Inquiry
+  summary_en: For an interview corpus, separate what was asked, what was answered and how responses were labelled.
+expert-gbt-40665-4-2021:
+  name_en: GB/T 40665.4-2021 Four examinations in Chinese medicine, part 4 — Pulse palpation
+  summary_en: Pulse examination and digital waveform storage are documented separately. Cross-device studies need to describe acquisition and encoding.
+expert-gbt-44036-2024:
+  name_en: GB/T 44036-2024 Technical specification for automatic dispensing of Chinese herbal pieces
+  summary_en: A Chinese standard for automatic dispensing systems for herbal pieces, published on 28 May 2024 and effective from 1 December 2024.
+expert-iso-18665-2022:
+  name_en: ISO 18665:2022 Herbal decoction apparatus
+  summary_en: The ISO entry for edition 2 identifies which apparatus and which part of an integrated unit are covered.
+course-gxtcmu-diagnostics-exam:
+  name_en: TCM diagnostics exam outline at Guangxi University of Chinese Medicine
+  summary_en: The outline for an 88-hour, 5.5-credit foundation course in diagnostics sets out its assessment scope.
+  orgs_en:
+  - Guangxi University of Chinese Medicine
+course-shutcm-diagnostics-syllabus:
+  name_en: TCM diagnostics syllabus at Shanghai University of Traditional Chinese Medicine
+  summary_en: A first-year syllabus for the integrated 5+3 programme describes teaching, case discussions and assessment.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+book-kiom-boncho-identification:
+  name_en: KIOM illustrated guide to herbal identification, volumes 1–3
+  summary_en: The Korean series 본초감별도감 compares source plants, dried materials and cut surfaces. Three volumes are indexed as one series.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+ds-tcmindex-syn1-09:
+  name_en: TCM Index · Spleen-related patterns in spleen and stomach disorders
+  summary_en: The publisher reports 1,419 syndrome entries. Compare the selection of spleen-related entries with topic 11, which selects entries involving the stomach.
+  orgs_en:
+  - TCMINDEX
+ds-tcmindex-syn1-10:
+  name_en: TCM Index · Cold-deficiency patterns involving the spleen
+  summary_en: The publisher reports 1,410 syndrome entries. The topic selects cold-deficiency entries and tabulates symptoms, formulas and herbs.
+  orgs_en:
+  - TCMINDEX
+ds-tcmindex-syn1-11:
+  name_en: TCM Index · Stomach-related patterns in spleen and stomach disorders
+  summary_en: The publisher reports 1,400 syndrome entries. The companion to topic 9 selects entries involving the stomach. Match the same columns when comparing aggregates.
+  orgs_en:
+  - TCMINDEX
+ds-tcmindex-syn1-12:
+  name_en: TCM Index · Spleen-related patterns across internal medicine
+  summary_en: The publisher reports 1,398 syndrome entries. This topic covers symptoms and formulas across internal medicine, a different scope from the digestive disorder topics.
+  orgs_en:
+  - TCMINDEX
+ds-tcmindex-syn1-13:
+  name_en: TCM Index · Postpartum patterns involving the uterus
+  summary_en: The publisher reports 1,392 syndrome entries. Summarises symptoms, formulas and herbal mentions for a postpartum topic, with multilingual descriptions.
+  orgs_en:
+  - TCMINDEX
+ds-sukaii1-huangdineijing:
+  name_en: Huangdi Neijing JSON file listing
+  summary_en: The repository lists a 315,773-byte JSON file. Its source edition, collation and chapter count remain unverified.
+  orgs_en:
+  - Sukaii1
+hf-xiaoenn-tcm-router:
+  name_en: BERT classifier for routing Chinese medicine questions
+  summary_en: The author describes routing Chinese medicine questions to databases with Chinese BERT. About 409 MB of weights are listed. A complete label list and test results remain unverified.
+  orgs_en:
+  - XiaoEnn
+hf-alinatsai-taide-tcm:
+  name_en: Three TCM fine-tuning releases for TAIDE
+  summary_en: Three releases require TAIDE-LX-8B-Chat. All are about 168 MB and have distinct file hashes.
+  orgs_en:
+  - AlinaTsai
+hf-soaring0616-tcm-faq:
+  name_en: TCM FAQ releases and a multistage fine-tune
+  summary_en: The FAQ releases rely on Qwen1.5 and Llama 3.1. A third release is labelled multistage. Check the exact base and instruction variant.
+  orgs_en:
+  - soaring0616

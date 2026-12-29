@@ -40,6 +40,8 @@ class TopicGuides(unittest.TestCase):
             counts.append(groups)
             self.assertIn("/topics/medchatzh/", text)
             self.assertIn("/topics/entity-recognition/", text)
+            self.assertIn("/topics/four-examinations/", text)
+            self.assertLess(text.index("/topics/medchatzh/"), text.index("/topics/four-examinations/"))
         self.assertEqual(*counts)
 
     def test_entity_citation_export(self):
@@ -62,3 +64,21 @@ class TopicGuides(unittest.TestCase):
         k = build.ENTITY_READING_IDS[0]
         with self.assertRaises(ValueError):
             build.entity_bibliography({**self.index, k: dict(self.index[k], authors=[])})
+
+    def test_signal_guide_sources(self):
+        keys = build.FOUR_EXAM_READING_IDS
+        ris, bib = build.journal_bibliography(self.index, keys)
+        guide = (build.ROOT / "data/research/2026-12-29-four-examinations.md").read_text(encoding="utf-8")
+        self.assertEqual(len(keys), 14)
+        self.assertEqual(ris.count("TY  - JOUR"), len(keys))
+        self.assertEqual(bib.count("@article{"), len(keys))
+        for suffix, text in (("ris", ris), ("bib", bib)):
+            file = build.ROOT / f"data/citations/four-examinations.{suffix}"
+            self.assertEqual(file.read_text(encoding="utf-8"), text)
+        for k in keys:
+            row = self.index[k]
+            self.assertIn(row["links"]["DOI"], guide)
+            self.assertIn("DO  - " + row["doi"], ris)
+            self.assertIn("doi = {" + row["doi"] + "}", bib)
+        with self.assertRaises(ValueError):
+            build.journal_bibliography(self.index, keys + keys[:1])

@@ -2,18 +2,19 @@
 
 [全部方向](Papers.md) · [English](Papers-eval_EN.md) · [主站案例](https://tcmlm.cn/topics/tcm-assessment/)
 
-174 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+175 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 111](#year-2026) · [2025 · 34](#year-2025) · [2024 · 19](#year-2024) · [2023 · 10](#year-2023)
+[2026 · 112](#year-2026) · [2025 · 34](#year-2025) · [2024 · 19](#year-2024) · [2023 · 10](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 111</summary>
+<summary>2026 · 112</summary>
 
 - [*Zenodo*] **TCM-SD · group-controlled evaluation** 评估少见证型能否被识别。脚本按组划分样本，分开做置信度校准和拒答策略选择，附合成测试。原数据、编码器和训练后的权重需另行取得。 [[DOI](https://doi.org/10.5281/zenodo.25367336)] [[登记页](https://zenodo.org/doi/10.5281/zenodo.25367336)] [[配套数据](https://arxiv.org/abs/2203.10839)] [[版本目录](https://zenodo.org/records/25367336)]
 - [*Technol Health Care*] **背部穴位定位的视觉投影系统如何验证** 系统先定位背部区域，再通过视觉投影和激光引导显示位置。研究区分模型定位误差和设备整体误差。 [[DOI](https://doi.org/10.1177/09287329261515559)] [[Europe PMC](https://europepmc.org/article/MED/43208884)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43208884/)]
 - [*Curr Pharm Teach Learn*] **聊天模型怎样回答草药和药物能否同用的问题** 研究把 ChatGPT 4.0 和 Bard PaLM 2 的回答按风险分级，用混淆矩阵与参考资料逐项对照。两种模型都常给出不确定的回答。 [[DOI](https://doi.org/10.1016/j.cptl.2026.102842)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43211277/)] [[Europe PMC](https://europepmc.org/article/MED/43211277)]
+- [*Zenodo*] **网络药理学结果核查与对照分析代码** 研究用两组资料检查中药网络药理学结果，代码说明把事先约定的分析与看到结果后补做的分析分开。 [[DOI](https://doi.org/10.5281/zenodo.25316419)] [[登记页](https://zenodo.org/records/25316419)] [[系列 DOI](https://doi.org/10.5281/zenodo.25316418)]
 - [*arXiv*] **Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv）** Chi-Sheng Chen、Yi-Wei Liao、Kang-Lin Hsieh、Wei-An Hou、Sheng-Chieh Huang 在 arXiv 提交《Does the Pulse Know Your Age? A Subject-Level, Covariate-Controlled Re-analysis of a Public TCM Pu… [Chi-Sheng Chen 等] [[arXiv](https://arxiv.org/abs/2612.27769)] [[PDF](https://arxiv.org/pdf/2612.27769.pdf)]
 - [*JMIR Medical Informatics*] **Wu Q 等 2026：面向中医临床医案相似病例检索的结构感知临床证据检索框架（JMIR Med Inform）** Wu Q、Lu Y、Tong X、Tang Z、Xu S（中国中医科学院中医基础理论研究所等）在 JMIR Medical Informatics 发表《A Structure-Aware Clinical Evidence Retrieval Framework for Similar-Case Search in Traditional Chinese… [中国中医科学院中医基础理论研究所，中国中医科学院中医药信息研究所] [[DOI](https://doi.org/10.2196/99934)] [[PMC](https://europepmc.org/articles/PMC13876305)]
 - **ONANAONA/provenance-tcm-graphrag** 可溯源多源 GraphRAG 中医透明问诊研究的官方代码、评测基准与实验产物仓库。 [ONANAONA] [[代码](https://github.com/ONANAONA/provenance-tcm-graphrag)]

@@ -2,18 +2,19 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-eval.md) · [Research guide](https://tcmlm.cn/en/topics/tcm-assessment/)
 
-174 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+175 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 111](#year-2026) · [2025 · 34](#year-2025) · [2024 · 19](#year-2024) · [2023 · 10](#year-2023)
+[2026 · 112](#year-2026) · [2025 · 34](#year-2025) · [2024 · 19](#year-2024) · [2023 · 10](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 111</summary>
+<summary>2026 · 112</summary>
 
 - [*Zenodo*] **TCM-SD · group-controlled evaluation** Tests how well classifiers handle rare labels. Grouped evaluation separates calibration and abstention fitting. Synthetic checks are included. [[DOI](https://doi.org/10.5281/zenodo.25367336)] [[Link](https://zenodo.org/doi/10.5281/zenodo.25367336)] [[Companion data](https://arxiv.org/abs/2203.10839)] [[Link](https://zenodo.org/records/25367336)]
 - [*Technol Health Care*] **A vision-based projection and laser guidance system for back acupoint localization: system design and evaluation** The study evaluates back acupoint localization at both the image model and integrated projection system levels. [[DOI](https://doi.org/10.1177/09287329261515559)] [[Europe PMC](https://europepmc.org/article/MED/43208884)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43208884/)]
 - [*Curr Pharm Teach Learn*] **"Artificial natural intelligence"? Testing the ability of generative AI platforms to provide accurate medical advice about drug-herb interactions in a natural medicines course** Researchers compared ChatGPT 4.0 and Bard PaLM 2 with reference sources using risk categories and confusion matrices. Both often returned tentative answers. [[DOI](https://doi.org/10.1016/j.cptl.2026.102842)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43211277/)] [[Europe PMC](https://europepmc.org/article/MED/43211277)]
+- [*Zenodo*] **Comparison code for a Chinese medicine reporting audit** A two-cohort audit of Chinese medicine network pharmacology distinguishes planned analyses from later checks and figure preparation. [[DOI](https://doi.org/10.5281/zenodo.25316419)] [[Link](https://zenodo.org/records/25316419)] [[DOI](https://doi.org/10.5281/zenodo.25316418)]
 - [*arXiv*] **Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv）** Chen C et al. (arXiv:2612.27769, 17 Dec 2026): Subject-level, covariate-controlled re-analysis of a public TCM radial pulse-diagnosis dataset for vascular-age estimation. [[arXiv](https://arxiv.org/abs/2612.27769)] [[PDF](https://arxiv.org/pdf/2612.27769.pdf)]
 - [*JMIR Medical Informatics*] **Wu Q 等 2026：面向中医临床医案相似病例检索的结构感知临床证据检索框架（JMIR Med Inform）** Wu Q et al. (JMIR Med Inform, 16 Dec 2026, OA, PMC13876305): Structure-aware clinical evidence retrieval framework for similar-case search in TCM clinical case records. [[DOI](https://doi.org/10.2196/99934)] [[PMC](https://europepmc.org/articles/PMC13876305)]
 - **ONANAONA/provenance-tcm-graphrag** Official code, benchmarks, and evaluation artifacts for provenance-aware multi-source GraphRAG in transparent TCM consultation. [ONANAONA] [[Code](https://github.com/ONANAONA/provenance-tcm-graphrag)]

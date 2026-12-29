@@ -1236,6 +1236,9 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         "",
         "## 来源与下一批 · Sources and next searches",
         "",
+        "[四诊、电子鼻与药材图像 · Signals and herbal identification](../data/research/2026-12-29-four-examinations.md) · "
+        "[14 篇选读 · RIS](../data/citations/four-examinations.ris) · [BibTeX](../data/citations/four-examinations.bib)",
+        "",
         "- **AI**　补查中文与日韩本地模型平台，区分原版、量化版、增量权重和仅有说明的页面。",
         "- **论文与资料**　对照 PubMed、Europe PMC、J-STAGE 和国内期刊。补查国立国会图书馆、韩国古典文献和各标准发布机构。",
         "- **专利**　补查 WIPO、EPO、J-PlatPat 与 KIPRIS 的独立申请，重点关注多模态四诊、智能体与评测。",
@@ -1319,6 +1322,8 @@ TASK_AREAS = (
     ("teams", "研究团队与专利", "Teams and patents"),
 )
 TASK_LABELS = {
+    "读懂四诊和药材感知实验": "clinical",
+    "Interpret TCM signal studies": "clinical",
     "运行文本模型": "models",
     "Run a text model": "models",
     "比较推理训练阶段": "models",
@@ -1814,6 +1819,15 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
             f"[{t('12 篇论文', '12 papers')}]({guide}) "
             f"| [{t('标注、评测与问答', 'Labels, evaluation and QA')}]({root}/topics/entity-recognition/) · "
             "[RIS](data/citations/tcm-entity-recognition.ris) · [BibTeX](data/citations/tcm-entity-recognition.bib) |"
+        )
+    if all(key in index for key in FOUR_EXAM_READING_IDS):
+        guide = "data/research/2026-12-29-four-examinations.md"
+        root = portal.rstrip("/") + ("" if zh else "/en")
+        lines.append(
+            f"| {t('读懂四诊和药材感知实验', 'Interpret TCM signal studies')} "
+            f"| [{t('96 次录音来自几个人？', 'Who made the 96 recordings?')}]({guide}) "
+            f"| [{t('从采集到评价', 'From collection to evaluation')}]({root}/topics/four-examinations/) · "
+            "[RIS](data/citations/four-examinations.ris) · [BibTeX](data/citations/four-examinations.bib) |"
         )
     return grouped_reading_paths(lines, lang, portal) + [""]
 
@@ -2976,6 +2990,24 @@ def is_terminology_article(entry: dict) -> bool:
 
 
 # A short, fixed reading list. Preserve original titles and author order on export.
+FOUR_EXAM_READING_IDS = (
+    "paper-doi-a078677f735c",
+    "paper-doi-07df877ed004",
+    "paper-doi-a5347587d544",
+    "paper-doi-2ad358c5d78e",
+    "paper-doi-2134e076bbbf",
+    "paper-pmid-39049005",
+    "paper-pmid-29984175",
+    "paper-cn-fe11554c7a13",
+    "paper-pmid-27420074",
+    "paper-pmid-30181445",
+    "paper-pmid-39245569",
+    "paper-pmid-42345877",
+    "paper-doi-4184a6233844",
+    "paper-doi-a8ec6549011e",
+)
+
+
 ENTITY_READING_IDS = (
     "paper-doi-9e6fa7e045d9",
     "paper-sinomed-2025441516",
@@ -2993,12 +3025,17 @@ ENTITY_READING_IDS = (
 
 
 def entity_bibliography(index: dict[str, dict]) -> tuple[str, str]:
-    """RIS and UTF-8 BibTeX for the case-text guide. Skip unknown fields."""
+    """RIS and UTF-8 BibTeX for studies on clinical text."""
+    return journal_bibliography(index, ENTITY_READING_IDS)
+
+
+def journal_bibliography(index: dict[str, dict], keys: tuple[str, ...]) -> tuple[str, str]:
+    """Export checked journal sources. Keep page ranges and article numbers separate."""
     ris, bib, seen = [], [], set()
     def literal(value):
         return re.sub(r"([%&#_$])", r"\\\1", str(value))
 
-    for key in ENTITY_READING_IDS:
+    for key in keys:
         x = index[key]
         doi = x.get("doi")
         url = x["links"]["DOI" if doi else "SinoMed"]
@@ -3020,9 +3057,10 @@ def entity_bibliography(index: dict[str, dict]) -> tuple[str, str]:
         pages = x.get("pages", "").replace("–", "-")
         start, _, end = pages.partition("-")
         journal = x.get("journal_title") or x["venue"]
+        article_number = x.get("article_number") if not pages else None
         for tag, value in [
             ("JO", journal), ("PY", x["year"]), ("VL", x.get("volume")),
-            ("IS", x.get("issue")), ("SP", start), ("EP", end), ("DO", doi),
+            ("IS", x.get("issue")), ("SP", start or article_number), ("EP", end), ("DO", doi),
             ("AN", accession), ("DB", "SinoMed" if accession else ""), ("UR", url),
         ]:
             if value:
@@ -3032,7 +3070,7 @@ def entity_bibliography(index: dict[str, dict]) -> tuple[str, str]:
         for field, value in [
             ("title", "{" + x["paper_title"] + "}"), ("journal", journal),
             ("year", x["year"]), ("volume", x.get("volume")), ("number", x.get("issue")),
-            ("pages", pages.replace("-", "--")), ("doi", doi),
+            ("pages", pages.replace("-", "--")), ("eid", article_number), ("doi", doi),
             ("note", "SinoMed " + accession if accession else ""), ("url", url),
         ]:
             if value:
@@ -3392,6 +3430,10 @@ def main() -> None:
         encoding="utf-8",
     )
     index = {item["id"]: item for item in payload["items"]}
+    refs = journal_bibliography(index, FOUR_EXAM_READING_IDS)
+    for extension, content in zip(("ris", "bib"), refs):
+        path = ROOT / f"data/citations/four-examinations.{extension}"
+        path.write_text(content, encoding="utf-8", newline="\n")
     for extension, content in zip(("ris", "bib"), entity_bibliography(index)):
         path = ROOT / f"data/citations/tcm-entity-recognition.{extension}"
         path.write_text(content, encoding="utf-8", newline="\n")
