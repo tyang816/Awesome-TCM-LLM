@@ -2,18 +2,19 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 701 份人物档案。已单列 301 份校方导师依据，其中博士生导师 182 份、硕士生导师 119 份。每人只列一个核到的层次，可能还具备其他资格。
+共 701 份人物档案。已单列 307 份校方导师依据，其中博士生导师 187 份、硕士生导师 120 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 301 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 307 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
-| 北京 | 中国中医科学院 | [张彦琼](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm) · [杨洪军](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13) · [汪南玥](https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13) · [王俊文](https://www.ibtcm.ac.cn/zjds-detail.thtml?contentId=8342) · [荣培晶](https://www.acuworld.ac.cn/info_content.jsp?id=1583) · [袁媛](https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm) · [许海玉](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) · [高俊虹](https://www.acuworld.ac.cn/info_content_ds.jsp?id=922) | — |
+| 北京 | 中国中医科学院 | [张彦琼](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm) · [李敬华](http://www.cintcm.ac.cn/tutor.thtml?id=8351) · [李海燕](http://www.cintcm.ac.cn/tutor.thtml?id=8065) · [杨洪军](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13) · [汪南玥](https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13) · [王俊文](https://www.ibtcm.ac.cn/zjds-detail.thtml?contentId=8342) · [荣培晶](https://www.acuworld.ac.cn/info_content.jsp?id=1583) · [袁媛](https://www.nrc.ac.cn/rcyjy/rcdw/yjy/6c76223ab0574c35a0e8e0e35ab67249.htm) · [许海玉](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) · [高俊虹](https://www.acuworld.ac.cn/info_content_ds.jsp?id=922) | — |
 | 北京 | 中国中医科学院望京医院 | [冯敏山](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=35) | — |
 | 北京 | 北京中医药大学 | [乔延江](https://infopharm.bucm.edu.cn/kxyj/yjdw/31864.htm) · [卢涛](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=8) · [史新元](https://infopharm.bucm.edu.cn/kxyj/yjdw/31867.htm) · [吴志生](https://infopharm.bucm.edu.cn/kxyj/yjdw/44025.htm) · [孙燕](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=2) · [张晓晴](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=6) · [张燕玲](https://zhongyao.bucm.edu.cn/szdw/bssds/szzyx_20220622170829152708/a2c5cdca5e504f91b7f702a883bdd762.htm) · [张玫](https://zhongyao.bucm.edu.cn/szdw/bssds/zyfxxbsds_20220622170729411401/d86a8ba8fa764445b796a6f218c2a79d.htm) · [徐冰](https://infopharm.bucm.edu.cn/kxyj/yjdw/31874.htm) · [李春权](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=3) · [王耘](https://zhongyao.bucm.edu.cn/szdw/sssds/szzyxssds/f55f7fd12b174137b01a59dd3d256dd1.htm) · [穆晓红](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=10) · [谷晓红](https://jichu.bucm.edu.cn/xygk/jxkyjg/jys/wbjys/szdw6/220d8b80aef84862a6355b25dfef5f29.htm) · [赵岩松](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=2) · [郭津丞](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=5) · [郭淑贞](https://jichu.bucm.edu.cn/xygk/jxkyjg/syzx/kysyzx/szdw28/9c337b804aed4160aaa36a33703db7da.htm) · [闫聪](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=6) · [陈乃宏](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=30) · [陈卫衡](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=18) · [陈建新](https://yanjiusheng.bucm.edu.cn/docs/2026-12/315c4265b3fb44829bc3eb9cc5196b8e.pdf#page=8) · [韩东燃](https://yanjiusheng.bucm.edu.cn/docs/2026-12/059a7ca4319d491aa0cdeac8911156a3.pdf#page=5) | [关静](https://jichu.bucm.edu.cn/yjsjy/dsjs/zyzdx/78a37699a21e462bad60e04054b85890.htm) · [李楠](https://infopharm.bucm.edu.cn/kxyj/yjdw/index.htm) · [王旭](https://shengming.bucm.edu.cn/jyjx/yjs/dsfc/ede8719994ab4d14904fd1e3f67bc5cd.htm) |
+| 北京 | 北京中医药大学东方医院 | — | [骆长永](https://www.dongfangyy.com.cn/Html/News/Articles/13293.html) |
 | 北京 | 北京交通大学 | [周雪忠](https://faculty.bjtu.edu.cn/8029/) | — |
 | 北京 | 北京化工大学 | — | [宿翀](https://cist.buct.edu.cn/_s11/2026/0603/c15683a220213/page.psp) |
 | 北京 | 北京同仁堂研究院 | — | [王志斌](https://zhongyao.bucm.edu.cn/szdw/sssds/zyylx_20220622164850036668/75851.htm) |
@@ -24,6 +25,7 @@
 | 天津 | 天津中医药大学 | [于志峰](https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm) · [周鹏](https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm) · [张俊华](https://institute.tjutcm.edu.cn/info/1049/2127.htm) · [王益民](https://institute.tjutcm.edu.cn/info/1049/2124.htm) | [任海燕](https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm) |
 | 天津 | 天津大学 | [于海涛](https://seea.tju.edu.cn/info/1013/1594.htm) · [司霄鹏](https://mstu.tju.edu.cn/info/1221/3371.htm) · [王江](https://seie.tju.edu.cn/info/1032/25102.htm) · [王煜](https://faculty.tju.edu.cn/wangyu_ai/zh_CN/index.htm) · [王鑫](https://cic.tju.edu.cn/info/1114/2744.htm) · [邓斌](https://seea.tju.edu.cn/info/1384/4881.htm) · [魏熙乐](https://seea.tju.edu.cn/info/1013/1514.htm) | — |
 | 河北 | 河北大学 | — | [赵汉青](https://zyxy.hbu.edu.cn/info/1037/2368.htm) |
+| 山西 | 山西中医药大学 | [杨继红](https://yjsb.sxtcm.edu.cn/info/1708/4743.htm) | — |
 | 辽宁 | 东北大学 | [覃文军](https://faculty.neu.edu.cn/tanwenjun/zh_CN/index.htm) | — |
 | 辽宁 | 辽宁中医药大学 | [冷锦红](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaoheboshiyanjiushengzhaoshengzhuanyemuluzhuanyexuewei.pdf#page=1) · [赵相轩](https://gjhzjlc.lnutcm.edu.cn/liaoningzhongyiyaodaxue2026nianshenqing-kaohejishuobolianduboshiyanjiushengzhaoshengzhuanyemuluxueshuxuewei.pdf#page=1) | — |
 | 辽宁 | 辽宁科技大学 | [赵琪](https://www.ustl.edu.cn/dxxy/info/1029/4134.htm) | — |
@@ -53,7 +55,7 @@
 | 河南 | 河南中医药大学 | [冯素香](https://kxy.hactcm.edu.cn/kytd/zyzlpjyxyyfsys.htm) · [吴嘉瑞](https://yjsy.hactcm.edu.cn/images/Userfiles/file_20250506_6388212460132763432631524.pdf#page=1) · [车志英](https://zyxy.hactcm.edu.cn/info/2008/27315.htm) | [王常海](https://zyxy.hactcm.edu.cn/info/1110/2735.htm) · [许玉龙](https://glxy.hactcm.edu.cn/info/1062/10540.htm) |
 | 河南 | 河南工业大学 | — | [杨宇](https://computer.haut.edu.cn/info/1343/21792.htm) |
 | 湖北 | 湖北中医药大学 | [沈绍武](https://xxy.hbucm.edu.cn/info/1491/11342.htm) | [付文娇](https://xxy.hbucm.edu.cn/info/1491/11792.htm) · [常健](https://xxy.hbucm.edu.cn/info/1491/14162.htm) · [常凯](https://xxy.hbucm.edu.cn/info/1491/11312.htm) · [王艳](https://xxy.hbucm.edu.cn/info/1491/11332.htm) · [管华](https://xxy.hbucm.edu.cn/info/1491/11322.htm) · [肖勇](https://xxy.hbucm.edu.cn/info/1491/11282.htm) · [肖瑞](https://xxy.hbucm.edu.cn/info/1491/11802.htm) · [胡芳](https://xxy.hbucm.edu.cn/info/1491/11352.htm) · [蔡晓鸿](https://xxy.hbucm.edu.cn/info/1491/11302.htm) · [解丹](https://xxy.hbucm.edu.cn/info/1491/11262.htm) · [马利](https://xxy.hbucm.edu.cn/info/1491/11252.htm) |
-| 湖南 | 湖南中医药大学 | [丁长松](https://xxgc.hnucm.edu.cn/info/1012/6209.htm) · [严承](https://xxgc.hnucm.edu.cn/info/1036/3989.htm) · [刘密](https://zjtn.hnucm.edu.cn/info/1101/2793.htm) · [周小青](https://zyxy.hnucm.edu.cn/info/1124/4872.htm) · [晏峻峰](https://xxgc.hnucm.edu.cn/info/1036/2517.htm) | [刘伟](https://xxgc.hnucm.edu.cn/info/1036/3984.htm) · [刘青萍](https://xxgc.hnucm.edu.cn/info/1036/3985.htm) · [李阳](https://xxgc.hnucm.edu.cn/info/1036/6061.htm) · [肖晓霞](https://xxgc.hnucm.edu.cn/info/1036/3987.htm) · [韦昌法](https://xxgc.hnucm.edu.cn/info/1036/3990.htm) |
+| 湖南 | 湖南中医药大学 | [丁长松](https://xxgc.hnucm.edu.cn/info/1012/6209.htm) · [严承](https://xxgc.hnucm.edu.cn/info/1036/3989.htm) · [刘密](https://zjtn.hnucm.edu.cn/info/1101/2793.htm) · [周小青](https://zyxy.hnucm.edu.cn/info/1124/4872.htm) · [晏峻峰](https://xxgc.hnucm.edu.cn/info/1036/2517.htm) · [胡志希](https://dfzyxk.hnucm.edu.cn/info/1027/1351.htm) | [刘伟](https://xxgc.hnucm.edu.cn/info/1036/3984.htm) · [刘青萍](https://xxgc.hnucm.edu.cn/info/1036/3985.htm) · [李阳](https://xxgc.hnucm.edu.cn/info/1036/6061.htm) · [肖晓霞](https://xxgc.hnucm.edu.cn/info/1036/3987.htm) · [韦昌法](https://xxgc.hnucm.edu.cn/info/1036/3990.htm) |
 | 广东 | 中医药广东省实验室 | [梁勇](https://yjsy.gzucm.edu.cn/info/1005/17376.htm) | — |
 | 广东 | 广东工业大学 | — | [郭靖](https://teacher.gdut.edu.cn/guojing1/zh_CN/index.htm) |
 | 广东 | 广州中医药大学 | [周武](https://yjsy.gzucm.edu.cn/info/1005/17376.htm) · [曹东](https://yjsy.gzucm.edu.cn/info/1005/17376.htm) · [林传权](https://yjsy.gzucm.edu.cn/info/1005/17376.htm) · [许能贵](https://scrcam.gzucm.edu.cn/info/1101/1488.htm) · [赵屹](https://yjsy.gzucm.edu.cn/info/1005/17376.htm) · [陈新林](https://yjsy.gzucm.edu.cn/info/1005/17376.htm) · [黎晖](https://yjsy.gzucm.edu.cn/info/1005/17376.htm) | — |
@@ -69,7 +71,7 @@
 | 四川 | 成都中医药大学 | [曾芳](https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1/content_143805) · [梁繁荣](https://zyd.cdutcm.edu.cn/zjtnxydsfsyy/szdw/bssds/content_60082) · [赵凌](https://zyd.cdutcm.edu.cn/zjtnxydsfsyy/szdw/bssds/content_59928) | [叶莹](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347) · [张鹏飞](https://dzy.cmc.edu.cn/info/1061/2697.htm) · [王德贤](https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm) · [谭超群](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550) |
 | 贵州 | 贵州中医药大学 | — | [杨教童](https://yaoxue.gzy.edu.cn/info/1458/3700.htm) · [江洪](https://yaoxue.gzy.edu.cn/info/1383/3020.htm) · [肖巧巧](https://yaoxue.gzy.edu.cn/info/1458/3695.htm) · [胡成刚](https://yaoxue.gzy.edu.cn/info/1458/3599.htm) · [郭正红](https://yaoxue.gzy.edu.cn/info/1458/3571.htm) |
 | 贵州 | 贵阳道生健康产业有限公司 | — | [张建锋](https://yaoxue.gzy.edu.cn/info/1458/3562.htm) |
-| 云南 | 云南中医药大学 | [张超](https://dym.ynucm.edu.cn/info/1011/1049.htm) · [钱子刚](https://dym.ynucm.edu.cn/info/1011/1049.htm) | — |
+| 云南 | 云南中医药大学 | [张超](https://dym.ynucm.edu.cn/info/1011/1049.htm) · [温伟波](https://mbfzsys.ynucm.edu.cn/info/1020/1049.htm) · [钱子刚](https://dym.ynucm.edu.cn/info/1011/1049.htm) | — |
 | 甘肃 | 甘肃中医药大学药学院 | [任远](https://yxx.gszy.edu.cn/show/id/1315.html) · [晋玲](https://yxx.gszy.edu.cn/show/id/1339.html) · [李成义](https://yxx.gszy.edu.cn/show/id/1376.html) · [李越峰](https://yxx.gszy.edu.cn/show/id/1292.html) · [王引权](https://yxx.gszy.edu.cn/show/id/1362.html) · [邓毅](https://yxx.gszy.edu.cn/show/id/1279.html) · [邵晶](https://yxx.gszy.edu.cn/show/id/2612.html) · [邸多隆](https://yxx.gszy.edu.cn/show/id/1561.html) · [郭玫](https://yxx.gszy.edu.cn/show/id/1393.html) · [靳晓杰](https://yxx.gszy.edu.cn/html/cid/83.html?page=1) · [魏舒畅](https://yxx.gszy.edu.cn/show/id/1568.html) | — |
 | 青海 | 青海大学 | [仁青东主](https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm) · [李先加](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm) · [贡却坚赞](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm) | [普措多杰](https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm) · [索南才旦](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm) |
 | 宁夏 | 宁夏医科大学 | — | [张文学](https://www.nxmu.edu.cn/lxy/info/1051/1123.htm) · [杨德仁](https://www.nxmu.edu.cn/lxy/info/1051/1122.htm) · [陈耀庚](https://www.nxmu.edu.cn/lxy/info/1051/1120.htm) |
@@ -134,11 +136,11 @@
 - **刘保延** 中国中医科学院首席研究员。做中医临床疗效评价与中医药大数据，参与灵丹-V2，并与固生堂合作中医药大模型和真实世界数据。 [中国中医科学院] [[简介](https://www.ch-s.wtcmaw.events/%E5%8F%82%E4%BC%9A%E5%8D%95%E4%BD%8D/%E4%B8%BB%E5%B8%AD%E5%9B%A2/speaker-bio-%E5%88%98%E4%BF%9D%E5%BB%B6)] [[论文](https://arxiv.org/abs/2610.14705)] [[新闻](https://www.gstzy.cn/news/detail/10/14073.html)]
 - **于彤** 中国中医科学院中医药信息研究所研究员、硕士生导师。做中医药知识图谱、术语系统和垂直领域大模型。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8370)]
 - **于琦** 中国中医科学院中医药信息研究所研究员、硕士生导师。做名医传承信息化、临床知识库和中医药人工智能。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8272)]
-- **李敬华** 中国中医科学院中医药信息研究所研究员、博士生导师，大健康智能研发中心主任。做中医临床辅助决策、古今医案平台和四诊机器人。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8351)]
-- **李海燕** 中国中医科学院中医药信息研究所研究员、博士生导师。做大模型中成药推荐，并用于医源中医大模型。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8065)]
+- **李敬华** 中国中医科学院中医药信息研究所研究员、博士生导师，研究中医临床信息处理。主持开发古今医案云平台和中医临床辅助决策系统。 [中国中医科学院中医药信息研究所] [博导 · 核查 2026-12-29](http://www.cintcm.ac.cn/tutor.thtml?id=8351) [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8351)]
+- **李海燕** 中国中医科学院中医药信息研究所研究员、博士生导师。关注中医药信息标准和临床决策支持，研究怎样用统一字段记录临床问题。 [中国中医科学院中医药信息研究所] [博导 · 核查 2026-12-29](http://www.cintcm.ac.cn/tutor.thtml?id=8065) [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8065)] [[研究所学术周与标准发布](https://www.cacms.ac.cn/comprehensive_news/detail/5293.html)]
 - **李兵** 中国中医科学院中药研究所研究员，本草数智中心副主任。做中医典籍知识图谱、古籍大模型和临床辅助决策。 [中国中医科学院中药研究所] [[主页](https://wenxian.sdutcm.edu.cn/info/1040/2352.htm)]
 - **张彦琼** 中国中医科学院中药研究所研究员、博士生导师，中药药性理论研究中心主任。用组学大数据和生物网络解析中药作用与合理用药。个人页介绍如何把组学数据与生物网络结合，研究中医药理论和中成药使用。资料由高校导师栏目发布，任职单位见研究所署名。 [中国中医科学院中药研究所] [博导 · 核查 2026-12-28](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm) [[主页](https://zhongyao.bucm.edu.cn/szdw/bssds/lczyxbsds_20220622170829152708/a055bcd9f9a04c558a83f4a9c8c28ede.htm)] [[ETCM 2.0 论文](https://doi.org/10.1016/j.apsb.2023.03.012)]
-- **杨洪军** 中国中医科学院副院长，研究员、博士生导师。做整合药理学和中医传承辅助平台，并提出 AI4TCM。 [中国中医科学院] [博导 · 核查 2026-12-26](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13) [[主页](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13)]
+- **杨洪军** 中国中医科学院副院长、研究员、博士生导师，研究中药药理学与复杂作用机制。曾主持开发中医传承辅助平台。 [中国中医科学院] [博导 · 核查 2026-12-29](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13) [[主页](https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13)]
 - **汪南玥** 中国中医科学院医学实验中心研究员、博士生导师。做四诊设备和人工智能四诊合参。研究从医院和家庭使用的四诊设备延伸到综合分析多路信息的证候模型。 [中国中医科学院医学实验中心] [博导 · 核查 2026-12-28](https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13) [[主页](https://www.merc.ac.cn/zykx/detail.html?contentId=11&id=13)]
 - **朱彦** 中国中医科学院中医药信息研究所副研究员、硕士生导师。代表工作涵盖中医术语和本体、方剂检索、处方审核及辨证评测。可从 AMFormulaS 和 TCMEval 两个项目查到配套论文。 [中国中医科学院中医药信息研究所] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8343)] [[研究者编号](https://orcid.org/0000-0002-5592-8258)] [[机构署名](https://pubmed.ncbi.nlm.nih.gov/41436487/)]
 - **文天才** 中国中医科学院中医药数据中心正高级工程师、博士生导师。做真实世界病历挖掘和辅助决策。 [中国中医科学院中医药数据中心] [[主页](http://www.cintcm.ac.cn/tutor.thtml?id=8372)]
@@ -184,7 +186,7 @@
 
 ### 北京中医药大学东方医院（2）
 
-- **骆长永** 北京中医药大学东方医院硕士研究生导师。做中医人工智能及疫病、慢病智能化防治，发表中医大模型天医。 [北京中医药大学东方医院] [[主页](https://www.dongfangyy.com.cn/Html/News/Articles/13293.html)] [[论文](https://doi.org/10.1016/j.inffus.2025.103663)]
+- **骆长永** 北京中医药大学东方医院硕士生导师，研究中医人工智能，以及疫病和慢性病的智能防治。医院 2026 年报道列其入选学校特聘副研究员。 [北京中医药大学东方医院] [硕导 · 核查 2026-12-29](https://www.dongfangyy.com.cn/Html/News/Articles/13293.html) [[主页](https://www.dongfangyy.com.cn/Html/News/Articles/13293.html)] [[论文](https://doi.org/10.1016/j.inffus.2025.103663)]
 - **商洪才** 北京中医药大学东方医院院长，研究员、博士生导师。做广义望诊智能采集和中医临床辅助决策。 [北京中医药大学东方医院] [[主页](https://dongfangyy.com.cn/Html/News/Articles/12504.html)]
 
 ### 北京交通大学（2）
@@ -275,7 +277,7 @@
 
 - **张俊华** 天津中医药大学教授、博士生导师，现代中医药海河实验室常务副主任。做循证中医药与组分中药，团队发布中医药循证评价智能体 AireviewAgent。研究院介绍列出在现代中医药海河实验室和循证评价重点实验室的工作。临床研究方案生成专利可用于了解研究问题如何拆成证据要素。 [天津中医药大学中医药研究院，现代中医药海河实验室] [博导 · 核查 2026-12-28](https://institute.tjutcm.edu.cn/info/1049/2127.htm) [[主页](https://institute.tjutcm.edu.cn/info/1049/2127.htm)] [[新闻](https://www.tjutcm.edu.cn/info/1047/1971.htm)]
 - **孟昭鹏** 天津大学教授、博士生导师，原天津中医药大学副校长。做人工智能与中医药，包括中医药大模型、智能问答和四诊设备。 [天津大学，天津中医药大学] [[主页](https://kjc.gyu.edu.cn/info/1008/2020.htm)] [[新闻](https://yuyanwenhua.tjutcm.edu.cn/info/1036/1916.htm)]
-- **周鹏** 天津大学副教授、博士生导师。做智能中医诊断装备和中医大数据，并创办依脉人工智能。天津中医药大学把页面放在硕导栏目。2026 年 10 月的个人简介写明天津大学博士生导师，另列中医诊断学招生专业。两校的招生计划需分别核对。 [天津大学，天津中医药大学] [博导 · 核查 2026-12-28](https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm) [[主页](https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm)] [[天津大学医学院](https://mstu.tju.edu.cn/info/1194/2996.htm)] [[企业资料](https://www.tianzhongyimai.com/NewsStd_739.html)]
+- **周鹏** 天津大学副教授、博士生导师，研究中医智能诊断装备。天津中医药大学的导师简介同时列出他在依脉的职务和中医诊断学招生专业。 [天津大学，天津中医药大学] [博导 · 核查 2026-12-29](https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm) [[主页](https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm)] [[天津大学医学院](https://mstu.tju.edu.cn/info/1194/2996.htm)] [[企业资料](https://www.tianzhongyimai.com/NewsStd_739.html)]
 - **庄朋伟** 天津中医药大学教师。参与海河·岐伯的方剂知识图谱增强。 [天津中医药大学] [[论文](http://fcst.ceaj.org/CN/10.3778/j.issn.1673-9418.2407082)]
 - **于志峰** 天津中医药大学中医学院教授、博士生导师，中医诊断教研室主任。用舌象采集系统分析失眠舌色、舌形和舌质。学院介绍列出面向本科生、研究生和留学生的中医诊断学教学。研究关注四诊记录的客观测量和证候标准。 [天津中医药大学中医学院] [博导 · 核查 2026-12-28](https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm) [[主页](https://zhongyi.tjutcm.edu.cn/info/1106/1262.htm)]
 - **王益民** 天津中医药大学中医工程教授、博士生导师、硕士生导师。用图像采集做舌诊规范分析。研究院资料分别介绍舌象采集规范和脉象测量方法。前者关注图像记录能否比较，后者关注不同测量技术与证候的对应。 [天津中医药大学] [博导 · 核查 2026-12-28](https://institute.tjutcm.edu.cn/info/1049/2124.htm) [[主页](https://institute.tjutcm.edu.cn/info/1049/2124.htm)]
@@ -284,7 +286,7 @@
 - **李文龙** 天津中医药大学中药制药工程学院博士生导师。做近红外过程分析，覆盖煎煮、醇沉、柱层析和制剂单元。 [天津中医药大学中药制药工程学院] [[主页](https://zygc.tjutcm.edu.cn/info/1107/2597.htm)] [[研究记录 2024 · 39147491](https://doi.org/10.1016/j.foodres.2024.114758)]
 - **于洋** 天津中医药大学中药制药工程学院助理研究员。与李正共同指导干燥过程机器视觉建模和数字孪生。 [天津中医药大学中药制药工程学院] [[主页](https://zygc.tjutcm.edu.cn/info/1276/2593.htm)]
 - **潘兴芳** 天津中医药大学教授。国家重点研发计划针灸机器人技术与系统课题负责人。 [天津中医药大学] [[主页](https://www.tjutcm.edu.cn/info/1039/1393.htm)]
-- **任海燕** 天津中医药大学中医学院教师、硕士生项目导师。方向含智慧中医和计算针灸，并做针灸机器人手法采集和得气分析。 [天津中医药大学中医学院] [硕导 · 核查 2026-12-26](https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm) [[主页](https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm)]
+- **任海燕** 天津中医药大学中医学院教师、硕士生项目导师。研究智慧中医和计算针灸，关注针刺手法采集、得气分析和诊断知识的表示。 [天津中医药大学中医学院] [硕导 · 核查 2026-12-29](https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm) [[主页](https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm)]
 - **高秀梅** 天津中医药大学校长、教授。做方剂多组分、多靶点和组分配伍。 [天津中医药大学] [[主页](https://institute.tjutcm.edu.cn/szdw/gxmjs.htm)]
 
 ### 天津大学（9）
@@ -349,7 +351,7 @@
 
 ### 山西中医药大学（3）
 
-- **杨继红** 太原。山西中医药大学教授、博士生导师。做中医药古籍数字化和机器学习智能辨证。 [山西中医药大学] [[主页](https://yjsb.sxtcm.edu.cn/info/1708/4743.htm)]
+- **杨继红** 山西中医药大学研究馆员、博士生和硕士生导师。整理中医古籍版本，研究医药文献数字化、临床知识组织和生物医学数据挖掘。 [山西中医药大学] [博导 · 核查 2026-12-29](https://yjsb.sxtcm.edu.cn/info/1708/4743.htm) [[主页](https://yjsb.sxtcm.edu.cn/info/1708/4743.htm)]
 - **杜晨晖** 太原。山西中医药大学教授、博士生导师。用代谢组学和网络药理学研究晋药药效物质。 [山西中医药大学] [[主页](https://yjsb.sxtcm.edu.cn/info/1708/4736.htm)]
 - **秦雪梅** 太原。山西中医药大学教授、博士生导师。用代谢组学、化学计量和网络药理学做中药质量评价。 [山西中医药大学] [[主页](https://yjsb.sxtcm.edu.cn/info/1708/4741.htm)]
 
@@ -451,8 +453,8 @@
 ### 上海中医药大学（31）
 
 - **李颉** 上海中医药大学中医药人工智能学院教授。带队做中医药大模型、多模态智能体和中药研发数字化。2027 年目录第 8 页（1005Z5）。学院的方向 02 侧重人工智能和大数据，另列信息分析与装备方向。 [上海中医药大学中医药人工智能学院] [博导 · 2027 年资料 · 第 8 页 · 核查 2026-12-28](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf#page=8) [[主页](https://aishutcm.shutcm.edu.cn/2026/0327/c7887a172347/page.htm)] [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/f9/d9/0c9d59b941d3b1bb03c93fc8aa1c/a33367af-8441-476a-9ca6-74e1abc59992.pdf)] [[2027 招生目录](https://yjsy.shutcm.edu.cn/_upload/article/files/97/6e/e23697294f0bbff3305f2def8c51/151087dd-1f62-4920-8b46-a6e8f83fb160.pdf)] [[2026 博士目录](https://yjsy.shutcm.edu.cn/_upload/article/files/02/f6/70eda58f4b08b330edf6d82ad03d/5ae3d6fe-4a61-4f1b-8398-71753380cea9.pdf)]
-- **胡晓娟** 上海中医药大学中医药人工智能学院硕士生导师。方向是中医智能诊疗技术。2026 年目录第 39 页（1005Z5）。中医药人工智能方向关注智能诊疗技术，目录还列有中医健康协同创新中心。 [上海中医药大学中医药人工智能学院] [硕导 · 2026 年资料 · 第 39 页 · 核查 2026-12-28](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf)] [[台式舌面采集装置](https://patents.google.com/patent/CN108926327A/zh)] [[CN224206817U](https://patents.google.com/patent/CN224206817U/en)] [[2023 年校方目录](https://xxgk.shutcm.edu.cn/_t89/2023/1010/c1342a155648/page.htm)]
-- **屠立平** 上海中医药大学中医药人工智能学院硕士生导师。方向是中医诊断信息化与智能化。2026 年目录第 39 页（1005Z5）。人工智能学院将诊断信息的数字化和智能分析列为同一方向。 [上海中医药大学中医药人工智能学院] [硕导 · 2026 年资料 · 第 39 页 · 核查 2026-12-28](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf)] [[台式舌面采集装置](https://patents.google.com/patent/CN108926327A/zh)] [[CN224206817U](https://patents.google.com/patent/CN224206817U/en)]
+- **胡晓娟** 上海中医药大学副研究员、硕士生导师，研究中医智能诊疗和舌面信息采集。2026 年硕士导师目录第 39 页列有中医药人工智能专业（1005Z5）。 [上海中医药大学中医药人工智能学院] [硕导 · 2026 年资料 · 第 39 页 · 核查 2026-12-29](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf)] [[台式舌面采集装置](https://patents.google.com/patent/CN108926327A/zh)] [[CN224206817U](https://patents.google.com/patent/CN224206817U/en)] [[2023 年校方目录](https://xxgk.shutcm.edu.cn/_t89/2023/1010/c1342a155648/page.htm)] [[教师履历](https://faculty.shutcm.edu.cn/HXJ/zh_CN/index.htm)]
+- **屠立平** 上海中医药大学副研究员、硕士生导师，研究舌图、脉图等诊断信息的采集和分析。2026 年硕士导师目录第 39 页列有中医药人工智能专业（1005Z5）。 [上海中医药大学中医药人工智能学院] [硕导 · 2026 年资料 · 第 39 页 · 核查 2026-12-29](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf)] [[台式舌面采集装置](https://patents.google.com/patent/CN108926327A/zh)] [[CN224206817U](https://patents.google.com/patent/CN224206817U/en)] [[教师履历](https://zhongyi.shutcm.edu.cn/2024/0117/c7205a158151/page.htm)]
 - **孙继佳** 上海中医药大学中医药人工智能学院硕士生导师。方向是基于人工智能的计算药物发现。2026 年目录第 39 页（086000）。学院将计算药物发现列在生物与医药专业下，适合从算法与药物发现的结合入手。 [上海中医药大学中医药人工智能学院] [硕导 · 2026 年资料 · 第 39 页 · 核查 2026-12-28](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf)]
 - **李少雄** 上海中医药大学中医药人工智能学院硕士生导师。方向是医学智能算法与智能硬件。2026 年目录第 39 页（086000）。生物与医药专业把医学算法和智能硬件列为同一方向。 [上海中医药大学中医药人工智能学院] [硕导 · 2026 年资料 · 第 39 页 · 核查 2026-12-28](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=39) [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf)]
 - **郑广勇** 上海中医药大学交叉科学研究院硕士生导师。方向是基于人工智能的中药药理。2026 年目录第 7 页（105600）、第 33 页（100800）。同一研究方向分别列在中药学院和交叉科学研究院的不同专业下，查阅时应分别核对。 [上海中医药大学交叉科学研究院] [硕导 · 2026 年资料 · 第 33 页 · 核查 2026-12-28](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf#page=33) [[招生](https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf)]
@@ -857,7 +859,7 @@
 ### 湖南中医药大学（15）
 
 - **彭绍亮** 湖南中医药大学中医学院博士生导师。方向是生物信息与人工智能。 [湖南中医药大学中医学院] [[招生](http://static.hhkaobo.com/upload/editor/7a445106-62d0-4b9e-86b1-25e9fed5229f.pdf)]
-- **晏峻峰** 湖南中医药大学教授、博士生导师。做中医人工智能与计算中医学。学院同时列出硕士与博士指导资格，研究方向包括中医人工智能和计算中医学。招生专业和计划人数需按入学年份另查。 [湖南中医药大学] [博导 · 核查 2026-12-28](https://xxgc.hnucm.edu.cn/info/1036/2517.htm) [[主页](https://xxgc.hnucm.edu.cn/info/1036/2517.htm)] [[2024 答辩](https://xxgc.hnucm.edu.cn/info/1020/5813.htm)] [[2025 答辩](https://xxgc.hnucm.edu.cn/info/1011/6115.htm)]
+- **晏峻峰** 湖南中医药大学信息科学与工程学院教授，指导硕士和博士研究生。研究中医人工智能与计算中医学，关注如何把目诊等观察转成可比较的数据。 [湖南中医药大学] [博导 · 核查 2026-12-29](https://xxgc.hnucm.edu.cn/info/1036/2517.htm) [[主页](https://xxgc.hnucm.edu.cn/info/1036/2517.htm)] [[2024 答辩](https://xxgc.hnucm.edu.cn/info/1020/5813.htm)] [[2025 答辩](https://xxgc.hnucm.edu.cn/info/1011/6115.htm)]
 - **韦昌法** 湖南中医药大学教授、硕士生导师。做中医智能辅助诊疗，以及大模型与知识图谱问答。学院列出的硕士方向包括中医药信息学和电子信息。研究涉及中医辅助诊疗、医学数据挖掘与网络信息安全。 [湖南中医药大学信息科学与工程学院] [硕导 · 核查 2026-12-28](https://xxgc.hnucm.edu.cn/info/1036/3990.htm) [[主页](https://xxgc.hnucm.edu.cn/info/1036/3990.htm)] [[2025 答辩](https://xxgc.hnucm.edu.cn/info/1011/6115.htm)]
 - **梁昊** 湖南中医药大学副教授、博士生导师。带学生做智能望诊，识别染苔并降低舌诊仪成本。 [湖南中医药大学] [[主页](https://kczx.hnucm.edu.cn/info/1005/2198.htm)]
 - **丁长松** 湖南中医药大学教授、中医药信息学博士生导师。研究如何从中医药数据解释方剂功效。学院开题和答辩公告还列出他指导的药物向量、方剂推荐、影像分割等硕士课题，历年记录可按课题回查。 [湖南中医药大学信息科学与工程学院] [博导 · 核查 2026-12-27](https://xxgc.hnucm.edu.cn/info/1012/6209.htm) [[学院简介](https://xxgc.hnucm.edu.cn/info/1012/6209.htm)] [[导师介绍](https://xxgc.hnucm.edu.cn/info/1036/2522.htm)] [[2021 开题](https://xxgc.hnucm.edu.cn/info/1011/3541.htm)] [[2024 答辩](https://xxgc.hnucm.edu.cn/info/1020/5813.htm)] [[方剂表示研究](https://doi.org/10.1007/s11042-023-14701-w)] [[补益方分类](https://pubmed.ncbi.nlm.nih.gov/35597515/)] [[中药推荐](https://pubmed.ncbi.nlm.nih.gov/37257707/)] [[2025 答辩](https://xxgc.hnucm.edu.cn/info/1011/6115.htm)]
@@ -868,7 +870,7 @@
 - **刘旺华** 湖南中医药大学中医学院博士生导师。招生方向为四诊信息数字化与辨证智能化。 [湖南中医药大学中医学院] [[招生](http://static.hhkaobo.com/upload/editor/7a445106-62d0-4b9e-86b1-25e9fed5229f.pdf)]
 - **谢梦洲** 湖南中医药大学中医学院博士生导师。招生方向为中医诊断四诊客观化。 [湖南中医药大学中医学院] [[招生](https://static.kaoyan.cn/file/2025/01/22/a5b4ec5e68ea0f116b85c64554c9f6a0.pdf)]
 - **刘密** 长沙。湖南中医药大学针灸推拿与康复学院副院长、教授、博士生导师。做中医智能康复装备和针灸数智化教学。 [湖南中医药大学针灸推拿与康复学院] [博导 · 核查 2026-12-26](https://zjtn.hnucm.edu.cn/info/1101/2793.htm) [[主页](https://zjtn.hnucm.edu.cn/info/1101/2793.htm)]
-- **胡志希** 长沙。湖南中医药大学教授、博士生导师，中医诊断学学科带头人。做中医诊疗仪器，并有脉象监测和康复穿戴设备专利。 [湖南中医药大学] [[主页](https://dfzyxk.hnucm.edu.cn/info/1027/1351.htm)]
+- **胡志希** 湖南中医药大学教授、博士生导师和博士后合作导师，中医诊断学学科带头人。研究舌象、脉象等四诊信息的测量与诊断仪器。 [湖南中医药大学] [博导 · 核查 2026-12-29](https://dfzyxk.hnucm.edu.cn/info/1027/1351.htm) [[主页](https://dfzyxk.hnucm.edu.cn/info/1027/1351.htm)]
 - **周小青** 长沙。湖南中医药大学中医学院二级教授、博士生导师。做数字中医诊断和舌苔计量诊断。 [湖南中医药大学中医学院] [博导 · 核查 2026-12-26](https://zyxy.hnucm.edu.cn/info/1124/4872.htm) [[主页](https://zyxy.hnucm.edu.cn/info/1124/4872.htm)]
 - [*湖南中医药大学*] **刘伟** 湖南中医药大学教授、硕士生导师。研究人工智能、医药信息学和复杂网络。学院的答辩公告列出他指导的古籍缺字修复、马王堆医书知识图谱、平行语料库与药性分类课题。 [湖南中医药大学信息科学与工程学院] [硕导 · 核查 2026-12-29](https://xxgc.hnucm.edu.cn/info/1036/3984.htm) [[导师简介](https://xxgc.hnucm.edu.cn/info/1036/3984.htm)] [[2024 答辩](https://xxgc.hnucm.edu.cn/info/1020/5813.htm)] [[2025 答辩](https://xxgc.hnucm.edu.cn/info/1011/6115.htm)]
 
@@ -1097,7 +1099,7 @@
 - **郭沛鑫** 云南中医药大学教授、博士生导师。用人工智能、科学计算和多组学做经典名方二次开发。 [云南中医药大学] [[主页](https://www.ynucm.edu.cn/info/1045/178391.htm)]
 - **张超** 昆明。云南中医药大学博士生导师。在云南省傣医药与彝医药重点实验室负责傣医、彝医文献库、单验方库和院内制剂库。 [云南中医药大学] [博导 · 核查 2026-12-26](https://dym.ynucm.edu.cn/info/1011/1049.htm) [[主页](https://dym.ynucm.edu.cn/info/1011/1049.htm)]
 - **钱子刚** 云南中医药大学教授、博士生导师，负责傣医药与彝医药重点实验室民族药材及饮片标准研究方向。 [云南中医药大学] [博导 · 核查 2026-12-26](https://dym.ynucm.edu.cn/info/1011/1049.htm) [[主页](https://dym.ynucm.edu.cn/info/1011/1049.htm)] [[培养与项目](https://dym.ynucm.edu.cn/info/1013/1167.htm)]
-- **温伟波** 昆明。云南中医药大学教授、博士生导师、硕士生导师。用数据挖掘做中医药临床队列，并做民族医药研发。 [云南中医药大学] [[主页](https://mbfzsys.ynucm.edu.cn/info/1020/1049.htm)]
+- **温伟波** 云南中医药大学教授、主任医师、博士生和硕士生导师，研究慢性病的中西医结合防治、临床队列分析与民族医药研发。 [云南中医药大学] [博导 · 核查 2026-12-29](https://mbfzsys.ynucm.edu.cn/info/1020/1049.htm) [[主页](https://mbfzsys.ynucm.edu.cn/info/1020/1049.htm)]
 - **罗艳秋** 昆明。云南中医药大学硕士生导师。编纂彝族、傣族医药古籍总目，并做彝医药古籍抢救。 [云南中医药大学] [[主页](https://dym.ynucm.edu.cn/info/1013/1167.htm)]
 - **陈清华** 昆明。云南中医药大学硕士生导师、傣医学后备学科带头人。参与制定傣医病证分类代码和临床诊疗术语。 [云南中医药大学] [[主页](https://dym.ynucm.edu.cn/info/1013/1167.htm)]
 

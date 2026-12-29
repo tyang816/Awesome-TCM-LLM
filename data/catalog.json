@@ -29669,7 +29669,7 @@
       "type": "person",
       "year": 2026,
       "section": "医院",
-      "summary_zh": "北京中医药大学东方医院硕士研究生导师。做中医人工智能及疫病、慢病智能化防治，发表中医大模型天医。",
+      "summary_zh": "北京中医药大学东方医院硕士生导师，研究中医人工智能，以及疫病和慢性病的智能防治。医院 2026 年报道列其入选学校特聘副研究员。",
       "orgs": [
         "北京中医药大学东方医院"
       ],
@@ -29685,7 +29685,10 @@
       "verified_at": "2026-12-29",
       "related_ids": [
         "paper-doi-29796c97c490"
-      ]
+      ],
+      "supervision_source": "https://www.dongfangyy.com.cn/Html/News/Articles/13293.html",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_level": "masters"
     },
     {
       "id": "person-hu-dan",
@@ -30246,7 +30249,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "上海中医药大学中医药人工智能学院硕士生导师。方向是中医智能诊疗技术。2026 年目录第 39 页（1005Z5）。中医药人工智能方向关注智能诊疗技术，目录还列有中医健康协同创新中心。",
+      "summary_zh": "上海中医药大学副研究员、硕士生导师，研究中医智能诊疗和舌面信息采集。2026 年硕士导师目录第 39 页列有中医药人工智能专业（1005Z5）。",
       "orgs": [
         "上海中医药大学中医药人工智能学院"
       ],
@@ -30258,13 +30261,14 @@
         "招生": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
         "台式舌面采集装置": "https://patents.google.com/patent/CN108926327A/zh",
         "CN224206817U": "https://patents.google.com/patent/CN224206817U/en",
-        "2023 年校方目录": "https://xxgk.shutcm.edu.cn/_t89/2023/1010/c1342a155648/page.htm"
+        "2023 年校方目录": "https://xxgk.shutcm.edu.cn/_t89/2023/1010/c1342a155648/page.htm",
+        "教师履历": "https://faculty.shutcm.edu.cn/HXJ/zh_CN/index.htm"
       },
       "status": "published",
       "verified_at": "2026-12-29",
       "supervision_level": "masters",
       "supervision_source": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
-      "supervision_checked_at": "2026-12-28",
+      "supervision_checked_at": "2026-12-29",
       "supervision_source_year": 2026,
       "supervision_source_page": 39,
       "programme_evidence": [
@@ -30304,7 +30308,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "上海中医药大学中医药人工智能学院硕士生导师。方向是中医诊断信息化与智能化。2026 年目录第 39 页（1005Z5）。人工智能学院将诊断信息的数字化和智能分析列为同一方向。",
+      "summary_zh": "上海中医药大学副研究员、硕士生导师，研究舌图、脉图等诊断信息的采集和分析。2026 年硕士导师目录第 39 页列有中医药人工智能专业（1005Z5）。",
       "orgs": [
         "上海中医药大学中医药人工智能学院"
       ],
@@ -30315,13 +30319,14 @@
       "links": {
         "招生": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
         "台式舌面采集装置": "https://patents.google.com/patent/CN108926327A/zh",
-        "CN224206817U": "https://patents.google.com/patent/CN224206817U/en"
+        "CN224206817U": "https://patents.google.com/patent/CN224206817U/en",
+        "教师履历": "https://zhongyi.shutcm.edu.cn/2024/0117/c7205a158151/page.htm"
       },
       "status": "published",
       "verified_at": "2026-12-29",
       "supervision_level": "masters",
       "supervision_source": "https://yjsy.shutcm.edu.cn/_upload/article/files/ac/da/f6a12cc64203bf845f45303b5326/4198283c-0059-4715-8008-103bbf3ef6fa.pdf",
-      "supervision_checked_at": "2026-12-28",
+      "supervision_checked_at": "2026-12-29",
       "supervision_source_year": 2026,
       "supervision_source_page": 39,
       "programme_evidence": [
@@ -31088,7 +31093,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "中国中医科学院中医药信息研究所研究员、博士生导师，大健康智能研发中心主任。做中医临床辅助决策、古今医案平台和四诊机器人。",
+      "summary_zh": "中国中医科学院中医药信息研究所研究员、博士生导师，研究中医临床信息处理。主持开发古今医案云平台和中医临床辅助决策系统。",
       "orgs": [
         "中国中医科学院中医药信息研究所"
       ],
@@ -31103,7 +31108,10 @@
       "verified_at": "2026-12-29",
       "related_ids": [
         "paper-doi-adbe05dd6992"
-      ]
+      ],
+      "supervision_source": "http://www.cintcm.ac.cn/tutor.thtml?id=8351",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_level": "doctoral"
     },
     {
       "id": "person-li-haiyan-cintcm",
@@ -31111,7 +31119,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "中国中医科学院中医药信息研究所研究员、博士生导师。做大模型中成药推荐，并用于医源中医大模型。",
+      "summary_zh": "中国中医科学院中医药信息研究所研究员、博士生导师。关注中医药信息标准和临床决策支持，研究怎样用统一字段记录临床问题。",
       "orgs": [
         "中国中医科学院中医药信息研究所"
       ],
@@ -31120,14 +31128,18 @@
         "university"
       ],
       "links": {
-        "主页": "http://www.cintcm.ac.cn/tutor.thtml?id=8065"
+        "主页": "http://www.cintcm.ac.cn/tutor.thtml?id=8065",
+        "研究所学术周与标准发布": "https://www.cacms.ac.cn/comprehensive_news/detail/5293.html"
       },
       "status": "published",
       "verified_at": "2026-12-29",
       "related_ids": [
         "patent-cn119479985a",
         "paper-doi-d8f0d86c6767"
-      ]
+      ],
+      "supervision_source": "http://www.cintcm.ac.cn/tutor.thtml?id=8065",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_level": "doctoral"
     },
     {
       "id": "person-li-bing",
@@ -31182,7 +31194,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "中国中医科学院副院长，研究员、博士生导师。做整合药理学和中医传承辅助平台，并提出 AI4TCM。",
+      "summary_zh": "中国中医科学院副院长、研究员、博士生导师，研究中药药理学与复杂作用机制。曾主持开发中医传承辅助平台。",
       "orgs": [
         "中国中医科学院"
       ],
@@ -31197,7 +31209,7 @@
       "verified_at": "2026-12-29",
       "supervision_level": "doctoral",
       "supervision_source": "https://www.merc.ac.cn/zykx/detail.html?contentId=89&id=13",
-      "supervision_checked_at": "2026-12-26",
+      "supervision_checked_at": "2026-12-29",
       "related_ids": [
         "paper-doi-2e32e703f556"
       ]
@@ -32776,7 +32788,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "湖南中医药大学教授、博士生导师。做中医人工智能与计算中医学。学院同时列出硕士与博士指导资格，研究方向包括中医人工智能和计算中医学。招生专业和计划人数需按入学年份另查。",
+      "summary_zh": "湖南中医药大学信息科学与工程学院教授，指导硕士和博士研究生。研究中医人工智能与计算中医学，关注如何把目诊等观察转成可比较的数据。",
       "orgs": [
         "湖南中医药大学"
       ],
@@ -32793,7 +32805,7 @@
       "verified_at": "2026-12-29",
       "supervision_level": "doctoral",
       "supervision_source": "https://xxgc.hnucm.edu.cn/info/1036/2517.htm",
-      "supervision_checked_at": "2026-12-28",
+      "supervision_checked_at": "2026-12-29",
       "related_ids": [
         "patent-cn117591655a",
         "patent-cn114996477a",
@@ -33190,7 +33202,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "天津大学副教授、博士生导师。做智能中医诊断装备和中医大数据，并创办依脉人工智能。天津中医药大学把页面放在硕导栏目。2026 年 10 月的个人简介写明天津大学博士生导师，另列中医诊断学招生专业。两校的招生计划需分别核对。",
+      "summary_zh": "天津大学副教授、博士生导师，研究中医智能诊断装备。天津中医药大学的导师简介同时列出他在依脉的职务和中医诊断学招生专业。",
       "orgs": [
         "天津大学",
         "天津中医药大学"
@@ -33208,7 +33220,7 @@
       "verified_at": "2026-12-29",
       "supervision_level": "doctoral",
       "supervision_source": "https://zhongyi.tjutcm.edu.cn/info/1105/1456.htm",
-      "supervision_checked_at": "2026-12-28",
+      "supervision_checked_at": "2026-12-29",
       "related_ids": [
         "paper-cn-d5fb251d76e9",
         "paper-cn-fe11554c7a13",
@@ -36817,7 +36829,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "天津中医药大学中医学院教师、硕士生项目导师。方向含智慧中医和计算针灸，并做针灸机器人手法采集和得气分析。",
+      "summary_zh": "天津中医药大学中医学院教师、硕士生项目导师。研究智慧中医和计算针灸，关注针刺手法采集、得气分析和诊断知识的表示。",
       "orgs": [
         "天津中医药大学中医学院"
       ],
@@ -36832,7 +36844,7 @@
       "verified_at": "2026-12-29",
       "supervision_level": "masters",
       "supervision_source": "https://zhongyi.tjutcm.edu.cn/info/1105/1243.htm",
-      "supervision_checked_at": "2026-12-26",
+      "supervision_checked_at": "2026-12-29",
       "related_ids": [
         "paper-pmid-39658389",
         "acupuncturebench",
@@ -38588,7 +38600,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "长沙。湖南中医药大学教授、博士生导师，中医诊断学学科带头人。做中医诊疗仪器，并有脉象监测和康复穿戴设备专利。",
+      "summary_zh": "湖南中医药大学教授、博士生导师和博士后合作导师，中医诊断学学科带头人。研究舌象、脉象等四诊信息的测量与诊断仪器。",
       "orgs": [
         "湖南中医药大学"
       ],
@@ -38603,7 +38615,10 @@
       "verified_at": "2026-12-29",
       "related_ids": [
         "paper-doi-717a4e4a9254"
-      ]
+      ],
+      "supervision_source": "https://dfzyxk.hnucm.edu.cn/info/1027/1351.htm",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_level": "doctoral"
     },
     {
       "id": "person-li-candong",
@@ -38891,7 +38906,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "太原。山西中医药大学教授、博士生导师。做中医药古籍数字化和机器学习智能辨证。",
+      "summary_zh": "山西中医药大学研究馆员、博士生和硕士生导师。整理中医古籍版本，研究医药文献数字化、临床知识组织和生物医学数据挖掘。",
       "orgs": [
         "山西中医药大学"
       ],
@@ -38906,7 +38921,10 @@
       "verified_at": "2026-12-29",
       "related_ids": [
         "paper-doi-3c14316643b0"
-      ]
+      ],
+      "supervision_source": "https://yjsb.sxtcm.edu.cn/info/1708/4743.htm",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_level": "doctoral"
     },
     {
       "id": "person-du-chenhui",
@@ -39155,7 +39173,7 @@
       "type": "person",
       "year": 2026,
       "section": "高校",
-      "summary_zh": "昆明。云南中医药大学教授、博士生导师、硕士生导师。用数据挖掘做中医药临床队列，并做民族医药研发。",
+      "summary_zh": "云南中医药大学教授、主任医师、博士生和硕士生导师，研究慢性病的中西医结合防治、临床队列分析与民族医药研发。",
       "orgs": [
         "云南中医药大学"
       ],
@@ -39170,7 +39188,10 @@
       "verified_at": "2026-12-29",
       "related_ids": [
         "paper-doi-58468f7995a9"
-      ]
+      ],
+      "supervision_source": "https://mbfzsys.ynucm.edu.cn/info/1020/1049.htm",
+      "supervision_checked_at": "2026-12-29",
+      "supervision_level": "doctoral"
     },
     {
       "id": "person-yang-ningxian",

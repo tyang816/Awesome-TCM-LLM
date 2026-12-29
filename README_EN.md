@@ -496,7 +496,7 @@ Full list of 349 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 701 faculty and researcher profiles](wiki/People.md) by region and institution. 301 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 701 faculty and researcher profiles](wiki/People.md) by region and institution. 307 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 

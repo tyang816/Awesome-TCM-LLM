@@ -496,7 +496,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>导师</summary>
 
 
-[按地区和机构找导师与研究人员](wiki/People.md)。共 701 份人物档案，其中 301 份已单列校方导师资格依据。招生名额请查当年简章。
+[按地区和机构找导师与研究人员](wiki/People.md)。共 701 份人物档案，其中 307 份已单列校方导师资格依据。招生名额请查当年简章。
 
 **按单位类型**
 

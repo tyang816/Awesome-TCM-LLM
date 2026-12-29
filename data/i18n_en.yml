@@ -2603,7 +2603,7 @@ person-hu-zhongkai:
   - Gushengtang
 person-luo-changyong:
   name_en: Changyong Luo
-  summary_en: Master’s supervisor at Dongfang Hospital, Beijing University of Chinese Medicine. Works on TCM AI for epidemic and chronic disease and led the Tianyi TCM model.
+  summary_en: Master’s supervisor at Dongfang Hospital, Beijing University of Chinese Medicine. Studies AI methods for infectious and chronic disease research. A 2026 hospital notice lists Luo’s selection as a specially appointed associate research fellow.
   orgs_en:
   - Dongfang Hospital, Beijing University of Chinese Medicine
 person-hu-dan:
@@ -2722,12 +2722,12 @@ person-li-jie:
   - School of TCM Artificial Intelligence, Shanghai University of Traditional Chinese Medicine
 person-hu-xiaojuan:
   name_en: Xiaojuan Hu
-  summary_en: Master’s supervisor in the School of TCM Artificial Intelligence, Shanghai University of Traditional Chinese Medicine. Works on intelligent TCM diagnosis and treatment. 2026 catalogue, p. 39 (1005Z5). The AI program highlights diagnostic technology and names the university’s collaborative innovation center for Chinese medicine health.
+  summary_en: Associate research fellow and master’s supervisor at Shanghai University of Traditional Chinese Medicine. Studies automated diagnostic methods and tongue and face imaging. The 2026 list includes programme 1005Z5 on page 39.
   orgs_en:
   - School of TCM Artificial Intelligence, Shanghai University of Traditional Chinese Medicine
 person-tu-liping:
   name_en: Liping Tu
-  summary_en: Master’s supervisor in the School of TCM Artificial Intelligence, Shanghai University of Traditional Chinese Medicine. Works on informatization and intelligent TCM diagnosis. 2026 catalogue, p. 39 (1005Z5). The AI school combines digitization and intelligent analysis of diagnostic information.
+  summary_en: Associate research fellow and master’s supervisor at Shanghai University of Traditional Chinese Medicine. Studies the collection and analysis of tongue images and pulse signals. Programme 1005Z5 appears on page 39 of the 2026 directory.
   orgs_en:
   - School of TCM Artificial Intelligence, Shanghai University of Traditional Chinese Medicine
 person-sun-jijia:
@@ -2863,12 +2863,12 @@ person-yu-qi:
   - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 person-li-jinghua:
   name_en: Jinghua Li
-  summary_en: Researcher, doctoral supervisor, and director of the Intelligent R&D Center for Great Health at the Institute of Information on Traditional Chinese Medicine. Works on clinical decision support, medical-case platforms, and four-diagnosis robots.
+  summary_en: Researcher and doctoral supervisor at the Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences. Works on clinical informatics, case records and decision support.
   orgs_en:
   - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 person-li-haiyan-cintcm:
   name_en: Haiyan Li
-  summary_en: Researcher and doctoral supervisor at the Institute of Information on Traditional Chinese Medicine. Works on large-model recommendation of Chinese patent medicines and the Yiyuan TCM model.
+  summary_en: Researcher and doctoral supervisor at the Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences. Works on information standards and clinical decision support.
   orgs_en:
   - Institute of Information on Traditional Chinese Medicine, China Academy of Chinese Medical Sciences
 person-li-bing:
@@ -2883,7 +2883,7 @@ person-zhang-yanqiong:
   - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences
 person-yang-hongjun:
   name_en: Hongjun Yang
-  summary_en: Vice president, researcher, and doctoral supervisor at the China Academy of Chinese Medical Sciences. Works on integrative pharmacology, the TCM inheritance platform, and AI4TCM.
+  summary_en: Vice president, researcher and doctoral supervisor at the China Academy of Chinese Medical Sciences. Studies herbal pharmacology and the mechanisms of multi-component medicines. Led development of a platform for studying traditional medical practice.
   orgs_en:
   - China Academy of Chinese Medical Sciences
 person-wu-zhisheng:
@@ -3239,7 +3239,7 @@ person-shen-shaowu:
   - Hubei University of Chinese Medicine
 person-yan-junfeng:
   name_en: Junfeng Yan
-  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine. Works on TCM artificial intelligence and computational Chinese medicine. The faculty page lists master’s and doctoral supervision in AI and computational Chinese medicine. Check the relevant intake notice for program and capacity.
+  summary_en: Professor and master’s and doctoral supervisor at Hunan University of Chinese Medicine. Studies AI and computational methods for Chinese medicine, including ways to measure findings from eye inspection.
   orgs_en:
   - Hunan University of Chinese Medicine
 person-wei-changfa:
@@ -3299,7 +3299,7 @@ person-qiao-yanjiang:
   - Beijing University of Chinese Medicine
 person-zhou-peng:
   name_en: Peng Zhou
-  summary_en: Associate professor and doctoral supervisor at Tianjin University. Builds intelligent TCM diagnostic devices and TCM big-data systems, and founded Yimai AI. The host university files this page under master’s supervision. Its October 2026 biography reports doctoral supervision at Tianjin University and lists Chinese medicine diagnostics. Verify intake plans at each institution.
+  summary_en: Associate professor and doctoral supervisor at Tianjin University. Works on diagnostic equipment and medical data. A separate profile at Tianjin University of Traditional Chinese Medicine records Zhou’s industry role and lists Chinese medicine diagnostics.
   orgs_en:
   - Tianjin University
   - Tianjin University of Traditional Chinese Medicine
@@ -4073,7 +4073,7 @@ person-pan-xingfang:
   - Tianjin University of Traditional Chinese Medicine
 person-ren-haiyan:
   name_en: Haiyan Ren
-  summary_en: Faculty member and master's project supervisor at Tianjin University of Traditional Chinese Medicine. Works on intelligent Chinese medicine, computational acupuncture, and robot capture of needling techniques.
+  summary_en: Faculty member and master’s project supervisor at Tianjin University of Traditional Chinese Medicine. Works on computational acupuncture, recording needling techniques and representing diagnostic knowledge.
   orgs_en:
   - School of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-xia-youbing:
@@ -4464,7 +4464,7 @@ person-liu-mi:
   - School of Acupuncture, Tuina and Rehabilitation, Hunan University of Chinese Medicine
 person-hu-zhixi:
   name_en: Zhixi Hu
-  summary_en: Changsha. Professor, doctoral supervisor, and discipline lead in Chinese diagnostics at Hunan University of Chinese Medicine. Works on diagnostic instruments and holds patents on pulse monitoring and rehabilitation wearables.
+  summary_en: Professor, doctoral supervisor and postdoctoral mentor at Hunan University of Chinese Medicine. Leads work in Chinese medicine diagnostics, including instruments for recording tongue and pulse features.
   orgs_en:
   - Hunan University of Chinese Medicine
 person-li-candong:
@@ -4534,7 +4534,7 @@ person-chen-yaogeng:
   - Ningxia Medical University
 person-yang-jihong:
   name_en: Jihong Yang
-  summary_en: Taiyuan. Professor and doctoral supervisor at Shanxi University of Chinese Medicine. Digitizes classical texts and builds machine-learning syndrome models.
+  summary_en: Research librarian and supervisor of doctoral and master’s students at Shanxi University of Chinese Medicine. Studies editions of medical classics, digitisation, clinical knowledge and biomedical data mining.
   orgs_en:
   - Shanxi University of Chinese Medicine
 person-du-chenhui:
@@ -4594,7 +4594,7 @@ person-gong-aimin:
   - Hainan Medical University
 person-wen-weibo:
   name_en: Weibo Wen
-  summary_en: Kunming. Professor and doctoral and master's supervisor at Yunnan University of Chinese Medicine. Uses data mining for clinical cohorts and develops ethnic medicines.
+  summary_en: Professor, chief physician and doctoral and master’s supervisor at Yunnan University of Chinese Medicine. Studies chronic disease, clinical cohorts and medicines from regional traditions.
   orgs_en:
   - Yunnan University of Chinese Medicine
 person-yang-ningxian:
