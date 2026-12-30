@@ -44,6 +44,44 @@
         "pattern": "^https?://"
       }
     },
+    "course_info": {
+      "type": "object",
+      "required": ["title", "category", "format", "provider", "provider_en", "source", "date_basis"],
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "category": {"enum": ["digital", "start", "diagnosis", "classic", "writing", "clinic", "materia", "pharm", "movement"]},
+        "format": {"enum": ["program", "research", "syllabus", "series", "lecture", "mooc", "general", "training"]},
+        "provider": {"type": "string", "minLength": 1},
+        "provider_en": {"type": "string", "minLength": 1},
+        "source": {"type": "string", "format": "uri", "pattern": "^https?://"},
+        "date_basis": {"enum": ["term", "announced", "document", "checked", "launch", "listing", "meeting", "cohort", "academic"]},
+        "original_title": {"type": "string", "minLength": 1},
+        "institutions_en": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1, "uniqueItems": true},
+        "listed_names": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1, "uniqueItems": true},
+        "name_basis": {"enum": ["teaching", "series-sept", "team-lead", "speaker"]},
+        "code": {"type": "string", "minLength": 1},
+        "platform_listing": {"type": "string", "minLength": 1},
+        "offering_id": {"type": "string", "minLength": 1},
+        "term_code": {"type": "string", "minLength": 1},
+        "section": {"type": "string", "minLength": 1},
+        "credits": {"type": "number", "exclusiveMinimum": 0},
+        "credits_basis": {"enum": ["sum", "listed"]},
+        "completion_credits": {"type": "number", "exclusiveMinimum": 0},
+        "units": {"type": "integer", "minimum": 1},
+        "teaching_hours": {"type": "integer", "minimum": 1},
+        "hours_basis": {"enum": ["sum", "listed"]},
+        "parts": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 1},
+        "lab_hours": {"type": "integer", "minimum": 0},
+        "weeks": {"type": "integer", "minimum": 1},
+        "periods": {"type": "integer", "minimum": 1},
+        "duration_minutes": {"type": "integer", "minimum": 1},
+        "first_listed": {"type": "string", "format": "date"},
+        "end": {"type": "string", "format": "date"},
+        "discrepancy": {"enum": ["required-credit-subtotal", "notice-after-first-term"]},
+        "estimated_hours": {"type": "number", "exclusiveMinimum": 0}
+      },
+      "additionalProperties": false
+    },
     "study_date": {
       "type": ["object", "null"],
       "required": ["date"],
@@ -172,6 +210,7 @@
             "minLength": 1
           }
         },
+        "course_info": {"$ref": "#/$defs/course_info"},
         "clinical_registry": {
           "type": "object",
           "required": ["nct", "study_type", "allocation", "overall_status", "first_posted", "last_update_posted", "study_start", "study_completion", "enrollment", "results_posted", "ipd_sharing", "topic", "scope", "ai_mention", "api_data_timestamp"],

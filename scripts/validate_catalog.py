@@ -43,6 +43,7 @@ GENERATED_FILES = (
     ROOT / "wiki" / "Patents_EN.md",
     ROOT / "wiki" / "Papers.md",
     ROOT / "wiki" / "Courses.md",
+    ROOT / "wiki" / "Courses_EN.md",
 )
 
 ALLOWED_SECTIONS = {
@@ -336,6 +337,60 @@ def person_alias_matches(item: dict, target: dict | None) -> bool:
     return bool(name) and name == " ".join(str(target.get("name") or "").split()).casefold()
 
 
+def validate_courses(items: list[dict], errors: list[str]) -> None:
+    """Check source roles, dates and hour breakdowns without inferring missing values."""
+    for item in items:
+        meta = item.get("course_info")
+        if not isinstance(meta, dict):
+            continue
+        prefix = f"{item.get('id')}: course_info "
+        if item.get("type") != "resource" or "course" not in (item.get("tags") or []):
+            errors.append(prefix + "requires a course resource")
+        links = item.get("links")
+        if not isinstance(links, dict) or meta.get("source") not in links.values():
+            errors.append(prefix + "source is missing from links")
+        if bool(meta.get("listed_names")) != bool(meta.get("name_basis")):
+            errors.append(prefix + "give the role of the listed names")
+        roles = {"series-sept": "series", "team-lead": "syllabus", "speaker": "lecture"}
+        for role, form in roles.items():
+            if (meta.get("name_basis") == role) != (meta.get("format") == form and bool(meta.get("listed_names"))):
+                errors.append(prefix + "name role does not match the document")
+        basis = meta.get("date_basis")
+        if basis in ("term", "launch", "announced", "document", "meeting"):
+            try:
+                start = date.fromisoformat(str(item.get("date")).replace(".", "-"))
+                if start.year != item.get("year"):
+                    errors.append(prefix + "date and year differ")
+                if "first_listed" in meta and date.fromisoformat(str(meta["first_listed"])) > start:
+                    errors.append(prefix + "earliest listing follows the selected run")
+                if "end" in meta and date.fromisoformat(str(meta["end"])) < start:
+                    errors.append(prefix + "end before start")
+            except ValueError:
+                errors.append(prefix + "invalid or missing date")
+        elif item.get("date"):
+            errors.append(prefix + "a cohort, catalogue year or term code does not establish a date")
+        if basis != "term" and ("end" in meta or "first_listed" in meta):
+            errors.append(prefix + "only course runs can have end dates or earlier runs")
+        if basis == "academic" and not meta.get("term_code"):
+            errors.append(prefix + "academic term requires its original code")
+        if meta.get("section") and not meta.get("code"):
+            errors.append(prefix + "section requires a course code")
+        if "parts" in meta:
+            parts = meta["parts"]
+            if (not isinstance(parts, list) or not all(isinstance(x, (int, float)) for x in parts)
+                    or len(parts) != meta.get("units") or sum(parts) != meta.get("teaching_hours")):
+                errors.append(prefix + "hour breakdown is inconsistent")
+        elif meta.get("hours_basis") == "sum":
+            errors.append(prefix + "calculated hours require the individual rows")
+        if "hours_basis" in meta and "teaching_hours" not in meta:
+            errors.append(prefix + "specify the teaching hours")
+        if "credits_basis" in meta and "credits" not in meta:
+            errors.append(prefix + "specify the credits")
+        earned, total = meta.get("completion_credits"), meta.get("credits")
+        if isinstance(earned, (int, float)) and isinstance(total, (int, float)) and earned > total:
+            errors.append(prefix + "completion credits exceed the total offered")
+
+
 def validate_study_references(items: list[dict], errors: list[str]) -> None:
     """Validate provenance and both directions of each registration citation."""
     active = build_readme.published(items)
@@ -574,6 +629,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Patents_EN.md": build_readme.build_wiki_patents(buckets, "en", i18n),
         ROOT / "wiki" / "Papers.md": build_readme.build_wiki_papers(buckets),
         ROOT / "wiki" / "Courses.md": build_readme.build_wiki_courses(buckets),
+        ROOT / "wiki" / "Courses_EN.md": build_readme.build_wiki_courses(buckets, "en", i18n),
         ROOT / "wiki" / "ClinicalStudies.md": build_readme.study_guide(buckets),
         ROOT / "wiki" / "ClinicalStudies_EN.md": build_readme.study_guide(buckets, "en", i18n),
     }
@@ -632,6 +688,7 @@ def main() -> int:
     validate_publications(items, errors)
     validate_related_ids(items, errors)
     validate_study_references(items, errors)
+    validate_courses(items, errors)
     validate_kyoto_records(items, errors)
     item_ids = set(ids)
     missing_i18n = sorted(

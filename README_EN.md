@@ -2,7 +2,7 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**5,917 entries** · Updated 2026-12-30 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**5,932 entries** · Updated 2026-12-30 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | **Models** | [Models and products 191](wiki/Models.md) · [TCM checkpoints 95](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
 | **People** | [By region and institution 701](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
-| **Learn** | [Courses 196](wiki/Courses.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
+| **Learn** | [Courses 211](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
 | **Updates** | [Patents 571](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 300](wiki/Topics.md#catalog-topic-2) · [Pulse signals 91](wiki/Topics.md#catalog-topic-3) · [Acupuncture 275](wiki/Topics.md#catalog-topic-4) · [Safety 100](wiki/Topics.md#catalog-topic-5)
@@ -561,10 +561,9 @@ Full list of 349 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Learning Materials</summary>
 
 
-Open courses and lecture series with verifiable first-hand links (no videos downloaded). Full list of 196 courses is on [Wiki · Learning Materials](wiki/Courses.md) and searchable on the [project page](https://tcmlm.cn/).
+[Courses and syllabi · 211](wiki/Courses_EN.md) · [AI and data science · 20](wiki/Courses_EN.md#catalog-topic-1) · [Compare curricula on TCMLM](https://tcmlm.cn/en/topics/ai-courses/)
 
-- **By platform**: China University MOOC (82) · Coursera (3) · Zhihuishu (11) · XuetangX (11) · ChinaOOC (35) · Other platforms (54)
-
+Start with a task. Compare how universities teach language models, how a clinical record becomes data, or how to check an annotation against a classic. Each title links to the provider. A syllabus may be public even when course access is restricted.
 
 </details>
 

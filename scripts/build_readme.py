@@ -349,78 +349,128 @@ WEIGHT_LINK_KEYS = ("模型", "Model", "GGUF")
 # Lists longer than this nest by year inside a section fold.
 FLAT_LIMIT = 12
 
-COURSE_PLATFORM_RULES = [
-    ("icourse163.org", "中国大学 MOOC", "China University MOOC"),
-    ("coursera.org", "Coursera", "Coursera"),
-    ("zhihuishu.com", "智慧树", "Zhihuishu"),
-    ("xuetangx.com", "学堂在线", "XuetangX"),
-    ("bilibili.com", "B站", "Bilibili"),
-    ("zhihu.com", "知乎", "Zhihu"),
-    ("youtube.com", "YouTube", "YouTube"),
-    ("youtu.be", "YouTube", "YouTube"),
-    ("chinaooc.com.cn", "中国高校在线开放课程", "ChinaOOC"),
-]
-
-ORG_EN = {
-    "北京中医药大学": "Beijing University of Chinese Medicine",
-    "河南中医药大学": "Henan University of Chinese Medicine",
-    "南京中医药大学": "Nanjing University of Chinese Medicine",
-    "广州中医药大学": "Guangzhou University of Chinese Medicine",
-    "福建中医药大学": "Fujian University of Traditional Chinese Medicine",
-    "香港中文大学": "The Chinese University of Hong Kong",
-    "南方医科大学": "Southern Medical University",
-    "安徽中医药大学": "Anhui University of Chinese Medicine",
-    "山东中医药大学": "Shandong University of Traditional Chinese Medicine",
-    "成都中医药大学": "Chengdu University of Traditional Chinese Medicine",
-    "暨南大学": "Jinan University",
-    "长春中医药大学": "Changchun University of Chinese Medicine",
-    "香港科技大学": "The Hong Kong University of Science and Technology",
+COURSE_TOPICS = {
+    "digital": ("人工智能与数据科学", "AI and data science"),
+    "start": ("入门与健康教育", "Introductions and health education"),
+    "diagnosis": ("四诊、辨证与研究方法", "Examination, patterns and research methods"),
+    "classic": ("经典与医古文", "Classics and medical Chinese"),
+    "writing": ("历史、地域与语言", "History, regions and languages"),
+    "clinic": ("临床课程与护理", "Clinical subjects and nursing"),
+    "materia": ("药材、方剂与用药安全", "Materia medica, formulas and safety"),
+    "pharm": ("炮制、药剂与化学", "Processing, pharmaceutics and chemistry"),
+    "movement": ("针灸、推拿与导引", "Acupuncture, tuina and movement"),
+}
+COURSE_FORMS = {
+    "program": ("微专业培养方案", "Microprogramme"),
+    "research": ("独立研究课", "Independent research"),
+    "syllabus": ("教学大纲", "Syllabus"),
+    "series": ("系列慕课", "MOOC series"),
+    "lecture": ("讲座预告", "Lecture notice"),
+    "mooc": ("在线课程", "Online course"),
+    "general": ("通识课介绍", "Course announcement"),
+    "training": ("专题培训", "Training course"),
+}
+COURSE_DATES = {
+    "term": ("所列学期", "Listed term"),
+    "announced": ("校方报道", "University report"),
+    "document": ("文件发布", "Document date"),
+    "checked": ("核查年份", "Year checked"),
+    "launch": ("平台上线", "Platform launch"),
+    "listing": ("目录年份", "Catalogue year"),
+    "meeting": ("讲座安排", "Scheduled lecture"),
+    "cohort": ("适用年级", "Cohort"),
+    "academic": ("学年学期", "Academic term"),
 }
 
 
-def course_platform(entry: dict) -> tuple[str, str]:
-    urls = [u for u in (entry.get("links") or {}).values() if u]
-    for host, zh, en in COURSE_PLATFORM_RULES:
-        if any(host in u for u in urls):
-            return zh, en
-    return "其他平台", "Other platforms"
+def course_guide_url(lang: str) -> str:
+    return PORTAL_ZH + ("en/" if lang == "en" else "") + "topics/ai-courses/"
 
 
-def course_org_key(entry: dict) -> str:
-    orgs = entry.get("_orgs_zh") or entry.get("orgs") or []
-    return orgs[0] if orgs else ""
+def course_topic(entry: dict) -> str:
+    """Earlier teaching outlines predate the course_info record."""
+    meta = entry.get("course_info")
+    if meta:
+        return meta["category"]
+    tags = set(entry.get("tags", ()))
+    if tags.intersection({"acupuncture", "tuina", "meridian"}) or any(t in entry["name"] for t in ("针灸", "推拿")):
+        return "movement"
+    if "炮制" in entry["name"]:
+        return "pharm"
+    if "汉方" in entry["name"]:
+        return "clinic"
+    if entry["id"] == "lecture-gu-multimodal-discourse":
+        return "digital"
+    return "diagnosis" if "诊断" in entry["name"] else "other"
 
 
-def course_org_label(org_zh: str, lang: str) -> str:
-    if not org_zh:
-        return "其他机构" if lang == "zh" else "Other"
-    if lang == "zh":
-        return org_zh
-    return ORG_EN.get(org_zh, org_zh)
+def course_cell(value: str) -> str:
+    return " ".join(str(value).split()).replace("|", "&#124;").replace("<", "&lt;")
 
 
-def emit_courses_by_org(items: list[dict], lang: str) -> list[str]:
-    by_org: dict[str, list[dict]] = defaultdict(list)
-    for entry in items:
-        by_org[course_org_key(entry)].append(entry)
-    keys = sorted(by_org.keys(), key=lambda k: (-len(by_org[k]), k))
-    lines: list[str] = []
-    show_headings = len(keys) > 1 or (keys and keys[0])
-    for org in keys:
-        group = by_org[org]
-        group = sorted(group, key=lambda e: (display_name(e, lang), e.get("id") or ""))
-        if show_headings:
-            label = course_org_label(org, lang)
-            heading = (
-                f"**{label}（{len(group)}）**"
-                if lang == "zh"
-                else f"**{label} ({len(group)})**"
-            )
-            if lines:
-                lines.append("")
-            lines.append(heading)
-        lines.extend(format_resource_line(e, lang) for e in group)
-    return lines
+def course_date(entry: dict, lang: str) -> str:
+    info = entry.get("course_info") or {}
+    en = lang == "en"
+    if not info:
+        return ("Index year" if en else "原索引年份") + " " + str(entry["year"])
+    label = COURSE_DATES[info["date_basis"]][int(en)]
+    if info.get("term_code"):
+        return f"{label} {info['term_code']} · {entry['year']}"
+    when = str(entry.get("date") or entry["year"]).replace(".", "-")
+    if info.get("end"):
+        when += (" to " if en else " 至 ") + info["end"]
+    if info["date_basis"] == "term" and not info.get("end"):
+        when += " (end unconfirmed)" if en else " 起，结束日期待核"
+    return f"{label} {when}"
+
+
+def course_line(entry: dict, lang: str, i18n: dict) -> str:
+    en = lang == "en"
+    info = entry.get("course_info") or {}
+    entry = apply_i18n(entry, i18n) if en else entry
+    title = display_name(entry, lang) if en else info.get("title", entry["name"])
+    summary = entry["summary_en" if en else "summary_zh"]
+    primary = info.get("source") or next(iter(entry["links"].values()))
+    url = primary.replace("(", "%28").replace(")", "%29")
+    label = course_cell(title).replace("[", "&#91;").replace("]", "&#93;")
+    source = [f"[{label}]({url})"]
+    details = []
+    if info:
+        schools = info.get("institutions_en") if en else entry.get("orgs")
+        if schools:
+            source.append(course_cell((" · " if en else "、").join(schools)))
+        if info.get("original_title") and info["original_title"] not in title:
+            source.append(course_cell(info["original_title"]))
+        platform = info["provider_en" if en else "provider"]
+        label = COURSE_FORMS[info["format"]][int(en)]
+        details.append(course_cell(platform if info["format"] == "mooc" else label))
+        if info.get("code"):
+            code = info["code"] + (" " + info["section"] if info.get("section") else "")
+            details.append(course_cell(code))
+        if info.get("platform_listing") and "国家平台 " in entry["name"]:
+            details.append(("Listing " if en else "目录编号 ") + course_cell(info["platform_listing"]))
+        if info.get("offering_id"):
+            details.append(("Offering " if en else "班次 ") + course_cell(info["offering_id"]))
+        if info.get("name_basis") in ("speaker", "team-lead"):
+            role = {"speaker": ("主讲", "Speaker"), "team-lead": ("课程负责人", "Team lead")}
+            source.append(role[info["name_basis"]][int(en)] + " " + course_cell(info["listed_names"][0]))
+        if info.get("name_basis") == "teaching":
+            teachers = info["listed_names"]
+            if len(teachers) <= 3:
+                source.append(course_cell((" · " if en else "、").join(teachers)))
+            else:
+                source.append(course_cell(teachers[0]) + (" et al." if en else "等"))
+    details.append(course_date(entry, lang))
+    if info.get("first_listed") and info["first_listed"] != str(entry.get("date", "")).replace(".", "-"):
+        details.append(("Earliest run found " if en else "最早查到 ") + info["first_listed"])
+    if info.get("hours_basis") == "sum":
+        note = " hours, added from rows" if en else " 学时，按分项相加"
+        details.append(str(info["teaching_hours"]) + note)
+    if info.get("discrepancy") == "required-credit-subtotal":
+        details.append("Required credits differ in the table" if en else "必修课明细与小计不符")
+    if info.get("discrepancy") == "notice-after-first-term":
+        details.append("The listed schedule predates the notice" if en else "课程表首学期早于简章发布日期")
+    return f"| {'<br>'.join(source)} | {'<br>'.join(details)} | {course_cell(summary)} |"
 
 
 WIKI_NEWS = "wiki/News.md"
@@ -431,46 +481,28 @@ WIKI_PAPERS = "wiki/Papers.md"
 WIKI_DATASETS = "wiki/Datasets.md"
 WIKI_DATASETS_EN = "wiki/Datasets_EN.md"
 WIKI_COURSES = "wiki/Courses.md"
+WIKI_COURSES_EN = "wiki/Courses_EN.md"
 
 
 def build_course_section(courses: list[dict], lang: str) -> list[str]:
-    title = "## 学习资料" if lang == "zh" else "## Learning Materials"
-    intro = (
-        f"本栏收公开课、系列讲座等可核验的一手链接，不下载视频。完整列表共 {len(courses)} 门，写在 [Wiki · 学习资料]({WIKI_COURSES})，按平台与高校分组；也可在 [项目页]({PORTAL_ZH}) 检索。"
-        if lang == "zh"
-        else f"Open courses and lecture series with verifiable first-hand links (no videos downloaded). Full list of {len(courses)} courses is on [Wiki · Learning Materials]({WIKI_COURSES}) and searchable on the [project page]({PORTAL_ZH})."
-    )
-    lines = [title, "", intro, ""]
-    if not courses:
-        return lines
-
-    by_platform: dict[str, list[dict]] = defaultdict(list)
-    platform_en: dict[str, str] = {}
-    for entry in courses:
-        zh, en = course_platform(entry)
-        by_platform[zh].append(entry)
-        platform_en[zh] = en
-
-    known: list[str] = []
-    seen: set[str] = set()
-    for _host, zh, _en in COURSE_PLATFORM_RULES:
-        if zh not in seen:
-            seen.add(zh)
-            known.append(zh)
-    known.append("其他平台")
-
-    parts = []
-    for zh in known + [k for k in by_platform if k not in known]:
-        items = by_platform.get(zh) or []
-        if not items:
-            continue
-        heading = zh if lang == "zh" else platform_en.get(zh, zh)
-        parts.append(f"{heading}（{len(items)}）" if lang == "zh" else f"{heading} ({len(items)})")
-    if parts:
-        sep = " · "
-        lines += [f"- **平台分布**：{sep.join(parts)}" if lang == "zh" else f"- **By platform**: {sep.join(parts)}", ""]
-    return lines
-
+    en = lang == "en"
+    target = WIKI_COURSES_EN if en else WIKI_COURSES
+    guide = course_guide_url(lang)
+    digital = sum(course_topic(c) == "digital" for c in courses)
+    total = len(courses)
+    if en:
+        return [
+            "## Learning Materials", "",
+            f"[Courses and syllabi · {total}]({target}) · [AI and data science · {digital}]({target}#catalog-topic-1) · [Compare curricula on TCMLM]({guide})",
+            "",
+            "Start with a task. Compare how universities teach language models, how a clinical record becomes data, or how to check an annotation against a classic. Each title links to the provider. A syllabus may be public even when course access is restricted.",
+        ]
+    return [
+        "## 学习资料", "",
+        f"[课程与大纲 · {total}]({target}) · [人工智能与数据科学 · {digital}]({target}#catalog-topic-1) · [到 TCMLM 对照教学方案]({guide})",
+        "",
+        "想做大模型，先比较各校的课程表。想给医案或古籍做标注，可以从辨证、医古文和原文出处查起。点击课程名直达校方或平台，能看到大纲的课程也可能需要注册或选课。",
+    ]
 
 
 def strip_md_bold(text: str) -> str:
@@ -1263,7 +1295,7 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         f"| [人物 · People](People.md) | {len(people)} | 单列校方导师依据 {checked} | 按年度核招生目录及团队变动 |",
         f"| [论文与工具 · Studies and tools](Papers.md) | {counts['papers']} | 附代码 {len(quick[1])} | 补正式版、撤稿与更正 |",
         f"| [综述 · Reviews](Surveys.md) | {counts['surveys']} | 保留来源与年份 | 查更新版本与检索截止日 |",
-        f"| [课程 · Courses](Courses.md) | {counts['courses']} | 课程来源 | 核开课期与登录限制 |",
+        f"| [课程](Courses.md) · [Courses](Courses_EN.md) | {counts['courses']} | 日期含义 {sum(bool(x.get('course_info')) for x in buckets['course'])} · 所列学期 {sum((x.get('course_info') or dict()).get('date_basis') == 'term' for x in buckets['course'])} | [核课程版本与访问条件](../data/research/2026-12-30-course-catalogue.md) |",
         f"| [专业资料 · References](Expert.md) | {counts['experts']} | 专业资料单独计数 | 复核标准替代关系和古籍版次 |",
         "",
         "许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。",
@@ -1539,7 +1571,7 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
          f"[{t('评测论文', 'Evaluation papers')}](wiki/Benchmarks.md#catalog-topic-2)", "benchmarks"),
         (t("找导师", "People"), f"[{t('按地区与机构', 'By region and institution')} {n['people']}](wiki/People.md) · "
          f"[{t('专家与规范', 'Experts and standards')}](wiki/Expert.md)", "people"),
-        (t("学中医", "Learn"), f"[{t('公开课', 'Courses')} {n['courses']}](wiki/Courses.md) · "
+        (t("学中医", "Learn"), f"[{t('课程与大纲', 'Courses')} {n['courses']}](wiki/Courses{t('', '_EN')}.md) · "
          f"[{t('入门指南', 'Getting started')}](wiki/Getting-Started{t('', '_EN')}.md)", "materials"),
         (t("追踪进展", "Updates"), f"[{t('专利', 'Patents')} {n['patents']}]({t(WIKI_PATENTS, WIKI_PATENTS_EN)}) · "
          f"[{t('新闻', 'News')} {n['news']}](wiki/News.md) · " + jump(3, "期刊更正", "Corrections"), "news"),
@@ -3602,33 +3634,61 @@ def paper_topic_page(key: str, entries: list[dict], lang: str, i18n: dict | None
     return "\n".join(lines).rstrip()+"\n"
 
 
-def build_wiki_courses(buckets: dict[str, list[dict]]) -> str:
+def build_wiki_courses(buckets: dict[str, list[dict]], lang: str = "zh",
+                       i18n: dict | None = None) -> str:
+    en = lang == "en"
+    t = lambda zh, english: english if en else zh
     courses = buckets.get("course") or []
+    by_topic: dict[str, list[dict]] = defaultdict(list)
+    for entry in courses:
+        by_topic[course_topic(entry)].append(entry)
+    info_count = sum(bool(x.get("course_info")) for x in courses)
+    terms = sum((x.get("course_info") or {}).get("date_basis") == "term" for x in courses)
+    guide = course_guide_url(lang)
     lines = [
-        "# 学习资料",
+        t("# 中医药课程与教学大纲", "# Chinese medicine courses and syllabi"), "",
+        t("[English](Courses_EN.md)", "[中文](Courses.md)") + " · " +
+        t(f"[中医 AI 课程怎么选]({guide})", f"[Compare AI courses]({guide})") + " · " +
+        t("[入门指南](Getting-Started.md)", "[Getting started](Getting-Started_EN.md)"),
         "",
-        f"共 {len(courses)} 门公开课与教学资料（仅收一手公开页面，不下载视频）。",
+        t(f"共 {len(courses)} 条公开来源。{info_count} 条标注了日期的含义，其中 {terms} 条标出了具体学期。课程、培养方案、讲座和考试大纲分别收录，同名同校的不同编号可能对应同一门课。",
+          f"{len(courses)} source records. The date is qualified for {info_count} records, including {terms} with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course."),
+        "",
+        t("[来源核对与待查事项](../data/research/2026-12-30-course-catalogue.md) · 姓名按公开来源原文显示。",
+          "[Source notes and open questions](../data/research/2026-12-30-course-catalogue.md) · Names retain their original spelling."),
+        "",
+        t("点击课程名回到原始页面。校方报道日、文件日期和核查年份均不能当作开课日。教师姓名按公开名单节选，招生请另查当年简章。能在线阅读简介不代表可以转载课件、录制视频或用于训练。",
+          "Select a title to open its source. Publication and verification dates do not establish when teaching began. Teaching lists are selective. Check the current admissions notice separately. Public descriptions do not grant rights to copy teaching materials, record videos or train models."),
+        "",
+        t("课程日期、学校、平台、教师名单和课时明细见[公开目录](../data/catalog.json)。查找字段 <code>course_info</code>。",
+          "For dates, providers, named staff and available hour breakdowns, look for <code>course_info</code> in the [public catalogue](../data/catalog.json)."),
         "",
     ]
-    by_platform: dict[str, list[dict]] = defaultdict(list)
-    for entry in courses:
-        zh, _en = course_platform(entry)
-        by_platform[zh].append(entry)
-    known = []
-    seen = set()
-    for _host, zh, _en in COURSE_PLATFORM_RULES:
-        if zh not in seen:
-            seen.add(zh)
-            known.append(zh)
-    known.append("其他平台")
-    for zh in known + [k for k in by_platform if k not in known]:
-        items = by_platform.get(zh) or []
-        if not items:
+    topics = {**COURSE_TOPICS, "other": ("其他教学资料", "Other teaching materials")}
+    order = ["course-ahtcm-tcm-llm-development", "course-njucm-ai-applications", "course-ahtcm-smart-tcm",
+             "course-hbucm-ai-tcm-curriculum", "course-dhu-kmooc-clinical-data-cdss"]
+    for key, labels in topics.items():
+        group = by_topic.get(key)
+        if not group:
             continue
-        lines += [f"## {zh}（{len(items)}）", ""]
-        lines += emit_courses_by_org(items, "zh")
+        suffix = f" ({len(group)})"
+        lines += ["## " + labels[int(en)] + suffix, ""]
+        if key == "digital":
+            lines += [
+                t("**想看大模型的教学安排**，先比较安徽两份课程表，再看南京如何把视觉和文本任务放进综合实践。**想学数据处理**，可按 SQL、Python、临床决策支持的顺序查韩国系列课程。韩医和中医课程保留各自的术语与数据背景。",
+                  "**To compare LLM curricula**, start with the two Anhui programmes and the Nanjing project combining language and vision. **For data skills**, follow the Korean series from SQL to Python to decision support. The terminology and data settings of Korean and Chinese medicine differ."),
+                "",
+            ]
+        lines += [t("| 课程与来源 | 版本与时间 | 重点 |", "| Course and source | Edition and date | What to look for |"),
+                  "| --- | --- | --- |"]
+        def rank(x):
+            priority = order.index(x["id"]) if x["id"] in order else len(order)
+            info = x.get("course_info") or {}
+            return (priority, info.get("format", "~"), (x.get("orgs") or [""])[0], x["id"])
+        for entry in sorted(group, key=rank):
+            lines.append(course_line(entry, lang, i18n or {}))
         lines.append("")
-    return render_catalog_page(lines)
+    return render_catalog_page(lines, lang)
 
 
 def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] | None = None,
@@ -3655,6 +3715,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "Terminology.md": build_terminology(buckets),
         "Terminology_EN.md": build_terminology(buckets, "en"),
         "Courses.md": build_wiki_courses(buckets),
+        "Courses_EN.md": build_wiki_courses(buckets, "en", i18n),
     }
     for key in PAPER_PATHS:
         for lang in ("zh", "en"):
