@@ -2,11 +2,12 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**5,772 entries** · Updated 2026-12-29 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**5,917 entries** · Updated 2026-12-30 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 2719](wiki/Papers_EN.md) · [Surveys 349](wiki/Surveys.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 2751](wiki/Papers_EN.md) · [Surveys 349](wiki/Surveys.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
 | **Datasets** | [All datasets 691](wiki/Datasets_EN.md) · [Versions and access 691](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 191](wiki/Models.md) · [TCM checkpoints 95](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
@@ -14,7 +15,7 @@
 | **Learn** | [Courses 196](wiki/Courses.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
 | **Updates** | [Patents 571](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 296](wiki/Topics.md#catalog-topic-2) · [Pulse signals 86](wiki/Topics.md#catalog-topic-3) · [Acupuncture 269](wiki/Topics.md#catalog-topic-4) · [Safety 100](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 300](wiki/Topics.md#catalog-topic-2) · [Pulse signals 91](wiki/Topics.md#catalog-topic-3) · [Acupuncture 275](wiki/Topics.md#catalog-topic-4) · [Safety 100](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -448,7 +449,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2719 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2751 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (176)
@@ -457,8 +458,8 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 - **Extraction / PLM** (33)
 - **Evaluation** (187)
 - **Platforms / tools** (45)
-- **Other methods** (570)
-- **Before LLMs** (1277)
+- **Other methods** (585)
+- **Before LLMs** (1294)
 
 
 </details>
@@ -572,7 +573,7 @@ Open courses and lecture series with verifiable first-hand links (no videos down
 <summary>Expert references</summary>
 
 
-The full list of 202 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
+The full list of 315 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
 
 | Category | Count |
 | --- | ---: |
@@ -583,7 +584,7 @@ The full list of 202 items (including selected News entries cross-listed here) i
 | Classic formulas & preparations | 6 |
 | Ancient texts & cases | 15 |
 | Inheritance & talent | 16 |
-| Research & programs | 34 |
+| Research & programs | 147 |
 | Ethnic medicine & international | 9 |
 | Materia medica & industry | 5 |
 

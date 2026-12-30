@@ -44,6 +44,15 @@
         "pattern": "^https?://"
       }
     },
+    "study_date": {
+      "type": ["object", "null"],
+      "required": ["date"],
+      "properties": {
+        "date": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])(-[0-9]{2})?$"},
+        "type": {"enum": ["ACTUAL", "ESTIMATED"]}
+      },
+      "additionalProperties": false
+    },
     "item": {
       "type": "object",
       "required": [
@@ -162,6 +171,50 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "clinical_registry": {
+          "type": "object",
+          "required": ["nct", "study_type", "allocation", "overall_status", "first_posted", "last_update_posted", "study_start", "study_completion", "enrollment", "results_posted", "ipd_sharing", "topic", "scope", "ai_mention", "api_data_timestamp"],
+          "properties": {
+            "nct": {"type": "string", "pattern": "^NCT[0-9]{8}$"},
+            "study_type": {"enum": ["OBSERVATIONAL", "INTERVENTIONAL"]},
+            "allocation": {"enum": ["RANDOMIZED", "NON_RANDOMIZED", "NA", null]},
+            "overall_status": {"enum": ["COMPLETED", "RECRUITING", "NOT_YET_RECRUITING", "UNKNOWN", "ACTIVE_NOT_RECRUITING", "WITHDRAWN", "TERMINATED", "SUSPENDED", "ENROLLING_BY_INVITATION"]},
+            "first_posted": {"type": "string", "format": "date"},
+            "last_update_posted": {"type": "string", "format": "date"},
+            "study_start": {"$ref": "#/$defs/study_date"},
+            "study_completion": {"$ref": "#/$defs/study_date"},
+            "enrollment": {
+              "type": ["object", "null"],
+              "required": ["count", "type"],
+              "properties": {
+                "count": {"type": "integer", "minimum": 0},
+                "type": {"enum": ["ESTIMATED", "ACTUAL"]}
+              },
+              "additionalProperties": false
+            },
+            "results_posted": {"type": "boolean"},
+            "ipd_sharing": {"enum": ["YES", "NO", "UNDECIDED", null]},
+            "topic": {"type": "string", "minLength": 1},
+            "scope": {"enum": ["ai-described", "prediction-association", "digital-measurement", "study-design"]},
+            "ai_mention": {"enum": ["title", "description", "intervention", "outcome", "keywords", null]},
+            "api_data_timestamp": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$"}
+          },
+          "additionalProperties": false
+        },
+        "study_citation": {
+          "type": "object",
+          "required": ["nct", "role", "location", "evidence_url"],
+          "properties": {
+            "nct": {"type": "string", "pattern": "^NCT[0-9]{8}$"},
+            "role": {"enum": ["plan", "model", "device", "trial", "obs", "nested", "qual", "prognosis"]},
+            "location": {"enum": ["abstract", "ethics", "trial-registration", "methods", "study-design", "parent-study", "publisher-methods"]},
+            "evidence_url": {"type": "string", "format": "uri", "pattern": "^https://"},
+            "link_scope": {"const": "identifier-only"},
+            "additional_ncts": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^NCT[0-9]{8}$"}},
+            "other_id": {"type": "string", "pattern": "^[A-Z]+[0-9]+$"}
+          },
+          "additionalProperties": false
         },
         "registry_record": {
           "type": "object",

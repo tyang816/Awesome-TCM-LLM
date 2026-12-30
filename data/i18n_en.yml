@@ -6438,7 +6438,12 @@ patent-cn123244192a:
 news-202612-qinghai-ethnic-medicine-insurance:
   summary_en: 'Qinghai Provincial Healthcare Security Administration press conference (reported 14 Dec 2026 on the Qinghai government site): 324 of 360 ethnic-medicine service items, 156 ethnic medicines and a Tibetan/Mongolian hospital-preparation insurance list are covered by medical insurance.'
 paper-panlibin2026-crm-tongue-coating-metabolites-gc:
-  summary_en: 'Pan Libin et al. (Zhejiang Cancer Hospital; Beijing and Nanjing Universities of Chinese Medicine), Cell Reports Medicine 2026, 7(12): 103195, DOI 10.1016/j.xcrm.2026.103195, online 4 Dec 2026: multicenter prospective study using tongue-coating metabolites and machine learning for non-invasive gastric cancer diagnosis.'
+  summary_en: The metabolite model analysis covered 1,648 people across eight centres. Five centres contributed 1,224 for training and internal validation. The other three supplied an independent set of 424.
+  name_en: 'Tongue coating metabolites as a tool for the diagnosis of gastric cancer: A large-scale, multicenter prospective study'
+  orgs_en:
+  - Zhejiang Cancer Hospital
+  - Beijing University of Chinese Medicine
+  - Nanjing University of Chinese Medicine
 surv-zhaoyanan2026-tcm-equipment-clinical-translation:
   summary_en: 'Zhao Yanan et al. (Institute of Acupuncture and Moxibustion, CACMS), 《科学通报》 2026, 71(35): 7976-7984, DOI 10.1360/CSB-2026-0998: review of policy drivers and a four-step path (evidence, standards, scenarios, insurance) for clinical translation of TCM diagnostic and therapeutic devices.'
 surv-sunlan2026-acupuncture-physical-biomedicine:
@@ -6788,20 +6793,34 @@ repo-dataclinictcm-zhongyaochat-2026-2871641f: ZhongyaoChat, an open-source prov
 repo-pinellia7ternata-tcm-symptom-ontology-v4-10-2026-d92753b6:
   summary_en: An early 4.5.2 deposit lists 1,758 symptom classes. Later editions have a separate registration series. Release 4.14 reclassified 243 items and noted 92 pending adjudication. State the version and mapping type.
   name_en: TCM-SO bilingual symptom ontology
-expert-trial-lu-acupuncture-and-moxibustion-treatment-on-isch-2013-55876d7e: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT01806233, 2013.03): Lu'' Acupuncture and Moxibustion Treatment on Ischemic Stroke.'
-expert-trial-effect-of-acupuncture-on-patients-with-chronic-o-2017-0d3aba46: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT03169504, 2017.05): Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial.'
-expert-trial-clinical-study-on-the-effect-of-brucea-javanica-2023-479cacf7: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT05897749, 2023.06.16): Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advanced Colorectal Cancer Who Failed to Receive Multi-line Treatment.'
-expert-trial-prospective-study-with-rct-designed-for-evaluati-2009-a780326e: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT00964314, 2009.02): Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life in Patients With Advanced Cancer.'
-expert-trial-detection-and-intervention-on-mild-moderate-chro-2011-6ba26904: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT01486186, 2011.12): Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicine Treatment and Application.'
-expert-trial-acupuncture-for-functional-dyspepsia-a-functiona-2017-59dccf5b: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT02996604, 2017.01): Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study.'
-expert-trial-the-therapeutic-effect-and-standardization-of-mo-2022-32faa5b3: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT06173882, 2022.08.01): The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis.'
-expert-trial-traditional-chinese-medicine-health-preservation-2023-0d120f6c: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT05799586, 2023.08.01): Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled Trial.'
-expert-trial-acupuncture-for-diabetic-gastroparalysis-a-rando-2015-9ee19ba8: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT02594397, 2015.12): Acupuncture for Diabetic Gastroparalysis: a Randomized Controlled Trial.'
-expert-trial-electroacupuncture-for-sciatica-due-to-intervert-2012-0cde8ee4: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT02087462, 2012.01): Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement.'
-expert-trial-the-construction-of-precision-medicine-in-chines-2020-5b697d6c: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT04434924, 2020.06.24): The Construction of Precision Medicine in Chinese Medicine.'
-expert-trial-the-efficacy-and-safety-of-the-xue-fu-zhu-yu-cap-2017-fb5ae78d: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT03091634, 2017.05.06): The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial.'
-expert-trial-effectiveness-of-tai-chi-and-acupuncture-in-the-2025-01fe6267: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT06967909, 2025.01.01): Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women and the Analysis of Microstructural White Matter Alterations: a Non-inferiority Single-blind Randomized Controlled Trial.'
-expert-trial-clinical-study-on-reducing-exacerbations-of-asth-2025-0f9ac01c: 'ClinicalTrials.gov registered TCM/acupuncture clinical study (NCT06777472, 2025.07): Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured in Summer".'
+expert-trial-lu-acupuncture-and-moxibustion-treatment-on-isch-2013-55876d7e:
+  summary_en: The study examines motor recovery after ischaemic stroke using a simplified Fugl-Meyer assessment at eight weeks.
+expert-trial-effect-of-acupuncture-on-patients-with-chronic-o-2017-0d3aba46:
+  summary_en: An acupuncture study tracks six-minute walking distance at several follow-up points in chronic obstructive pulmonary disease.
+expert-trial-clinical-study-on-the-effect-of-brucea-javanica-2023-479cacf7:
+  summary_en: This advanced colorectal cancer study tracks progression-free survival from randomisation after previous lines of care.
+expert-trial-prospective-study-with-rct-designed-for-evaluati-2009-a780326e:
+  summary_en: A five-element music study compares quality of life, functional status and diary records in advanced cancer.
+expert-trial-detection-and-intervention-on-mild-moderate-chro-2011-6ba26904:
+  summary_en: A study in mild to moderate chronic obstructive pulmonary disease tracks changes in lung function, including FEV1.
+expert-trial-acupuncture-for-functional-dyspepsia-a-functiona-2017-59dccf5b:
+  summary_en: The functional dyspepsia study includes fMRI and lists the Nepean Dyspepsia Index four weeks after allocation as a primary outcome.
+expert-trial-the-therapeutic-effect-and-standardization-of-mo-2022-32faa5b3:
+  summary_en: A moxibustion study in allergic rhinitis tracks symptom ratings and addresses quality of life.
+expert-trial-traditional-chinese-medicine-health-preservation-2023-0d120f6c:
+  summary_en: The registration tracks PHQ-9 scores over time. Related reporting also examines how participants experienced the programme.
+expert-trial-acupuncture-for-diabetic-gastroparalysis-a-rando-2015-9ee19ba8:
+  summary_en: This acupuncture study specifies the Gastroparesis Cardinal Symptom Index at four weeks.
+expert-trial-electroacupuncture-for-sciatica-due-to-intervert-2012-0cde8ee4:
+  summary_en: The electroacupuncture registration tracks change in leg pain from baseline in disc-related sciatica.
+expert-trial-the-construction-of-precision-medicine-in-chines-2020-5b697d6c:
+  summary_en: The cross-sectional study describes using AI to explore associations between Chinese medicine patterns, constitution and genetic variation.
+expert-trial-the-efficacy-and-safety-of-the-xue-fu-zhu-yu-cap-2017-fb5ae78d:
+  summary_en: A multicentre placebo-controlled study of Xue-Fu-Zhu-Yu capsules uses a patient-reported outcome scale.
+expert-trial-effectiveness-of-tai-chi-and-acupuncture-in-the-2025-01fe6267:
+  summary_en: The project examines migraine attack frequency and white matter changes in a study of tai chi and acupuncture.
+expert-trial-clinical-study-on-reducing-exacerbations-of-asth-2025-0f9ac01c:
+  summary_en: The asthma moxibustion registration specifies the annual count of exacerbations as its main outcome.
 expert-2026-2026-93187431:
   summary_en: The joint notice is dated 8 April 2026. The original web listing is dated 16 April. Chapter 6 covers review, verification and spot checks in dispensing.
   name_en: Hospital management of Chinese herbal pieces, 2026 edition
@@ -8539,7 +8558,7 @@ paper-pmid-39834879:
 paper-pmid-41054419:
   summary_en: A cross-sectional study combines images and clinical variables in 1,073 participants with metabolic fatty liver disease. Only 131 were in the coronary disease group, making class balance important.
 paper-pmid-39831189:
-  summary_en: A cross-sectional analysis compares coating thickness, colour, spots and saliva measures across kidney function groups. It does not track changes within individuals over time.
+  summary_en: Participants were grouped by estimated glomerular filtration rate. Ordinal regression examined how features including tongue colour, coating, spots and saliva varied with the groups.
 paper-pmid-39281508:
   summary_en: Simultaneous recordings at three positions on each wrist were used to compare waveform measures between sites. The paper illustrates the importance of recording measurement location.
 paper-pmid-39262664:
@@ -8577,7 +8596,7 @@ paper-pmid-30839409:
 paper-pmid-22924055:
   summary_en: Two image sets from 20 participants were taken an hour apart. The study distinguishes system repeatability, within-reader agreement and agreement across readers.
 paper-pmid-32702810:
-  summary_en: A cross-sectional case-control study examined nine tongue features in relation to reflux disease. A separate protocol on upper gastrointestinal disorders provides a methodological comparison.
+  summary_en: The study compared 67 cases with 67 controls. The areas under the ROC curve were 0.606 for saliva amount and 0.615 for the fraction of coating in one tongue region.
 paper-pmid-26543494:
   summary_en: Starting with 27 image features, this study compares the subsets selected for different group contrasts by ROC-Boosting.
 paper-pmid-24146488:
@@ -8593,7 +8612,7 @@ paper-pmid-30369958:
 paper-pmid-25060159:
   summary_en: Readers assessed tongue body and coating colour. The study used agreement beyond chance to evaluate reproduction by a digital imaging device.
 paper-pmid-29480863:
-  summary_en: Protocol describing planned recruitment, imaging and nine tongue features in a study of upper gastrointestinal disorders. No completed results are reported here.
+  summary_en: The authors proposed four endoscopy-based groups covering gastritis, peptic ulcer, reflux and healthy controls. They planned to compare nine tongue features.
 paper-pmid-22474492:
   summary_en: Two observers independently assessed tongue signs in 658 stroke patients across nine Korean medicine hospitals. The paper compares agreement by feature.
 paper-pmid-30105076:
@@ -8609,7 +8628,7 @@ paper-pmid-23662140:
 paper-pmid-23384544:
   summary_en: Compares waveform and pressure measures under different recording conditions in a study of standardisation in pulse assessment.
 paper-pmid-24159343:
-  summary_en: The protocol planned to recruit 60 participants and compare instrument readings with human ratings of tongue coating thickness. The results paper cites the same registration, NCT01864837.
+  summary_en: A Korean team planned two images 30 minutes apart for 60 people with functional dyspepsia. Five clinicians would repeat their readings after two weeks using shuffled images.
 survey-pmid-28664042:
   summary_en: Reviews tongue imaging systems and the limitations of two-dimensional visible-light images, with a discussion of alternative imaging approaches.
 survey-pmid-27314975:
@@ -14012,7 +14031,7 @@ paper-pmid-36081755:
   summary_en: A parallel FP-Growth approach on Hadoop explored associations between symptoms and nine constitution categories.
 paper-pmid-41089742:
   name_en: 'Predicting Individual Response to Acupuncture in Sensorineural Tinnitus Using Integrated Functional Near-Infrared Spectroscopy and Machine Learning: Protocol for a Model Development and Validation Study'
-  summary_en: The protocol plans to enroll 500 people and use a 70:30 train–test split. It gives registration NCT06364670.
+  summary_en: The protocol proposes combining functional near-infrared spectroscopy with clinical data from 500 participants, using a 70/30 training and test split.
 paper-pmid-36299271:
   name_en: 'Efficacy prediction of acupuncture treatment for migraine without aura based on multimodal MRI: A study protocol'
   summary_en: The protocol plans 72 participants with migraine without aura and 72 healthy controls for a multimodal MRI study of response prediction.
@@ -15354,10 +15373,10 @@ paper-pmid-32186141:
   summary_en: The study analyzes 813 male infertility records with a latent tree to identify symptom groupings relevant to pattern elements.
 paper-pmid-41576380:
   name_en: 'Traditional Chinese Medicine Syndrome Differentiation of Adult Patients With Type 2 Diabetes and Metabolic Syndrome: Protocol for a Cross-Sectional Study'
-  summary_en: The protocol sets a recruitment target of 470 participants and describes latent class analysis for pattern identification in adults with type 2 diabetes and comorbidities.
+  summary_en: The protocol specifies latent class, factor and cluster analyses. It reports data collection from over 450 eligible participants by October 2025.
 paper-pmid-42388871:
   name_en: 'Traditional Chinese medicine syndrome patterns and associated factors in adults with type 2 diabetes and metabolic syndrome: a data-driven analysis'
-  summary_en: The study examines 505 adults with type 2 diabetes and comorbidities. Principal component analysis groups symptoms and latent class analysis groups people.
+  summary_en: This paper analysed 505 adults in Hong Kong. A component and clustering approach and a latent class model each produced five groups, with different labels and proportions.
 paper-pmid-24387737:
   name_en: Identifying the Zheng in psoriatic patients based on latent class analysis of traditional Chinese medicine symptoms and signs
   summary_en: Sixteen experts developed a psoriasis checklist by Delphi consensus. Latent class analysis then grouped participants using the recorded signs and symptoms.
@@ -19198,7 +19217,7 @@ paper-pmid-35851136:
   summary_en: The paper describes an early knowledge base for Chinese medicine manufacturing. It combines information from publications and process records with case-based reasoning and prediction.
 paper-pmid-24933221:
   name_en: 'Tongue diagnosis system for quantitative assessment of tongue coating in patients with functional dyspepsia: a clinical trial'
-  summary_en: Sixty participants had two imaging sessions within 30 minutes. Weighted kappa was 0.840 against a reference formed by five assessors and 0.851 for repeat measurements by the imaging system.
+  summary_en: In 60 people, weighted kappa was 0.840 for agreement with a reference from five readers and 0.851 for repeat device measurements within 30 minutes.
 paper-pmid-22863646:
   name_en: Development of differential criteria on tongue coating thickness in tongue diagnosis
   summary_en: Sixty doctors graded 50 tongue photographs. The researchers retained 24 assessors whose ratings matched a decision standard at least 80% of the time. Kappa was 0.56 in this selected group.
@@ -19361,3 +19380,638 @@ ds-kiom-kdc:
   summary_en: KIOM lists KDC as a clinical data resource. A 2022 study describes access and approvals for one cohort. Full coverage and current application routes require confirmation.
   orgs_en:
   - Korea Institute of Oriental Medicine
+expert-trial-nct07985380:
+  name_en: A TCM-Western Model to Predict Ulcerative Colitis Extent
+  summary_en: A machine learning study uses the Montreal classification to distinguish the extent of ulcerative colitis and specifies a multiclass evaluation.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+expert-trial-nct07976761:
+  name_en: 'Traditional Chinese Medicine Formula for Alzheimer''s Disease: Investigator-Initiated Trial'
+  summary_en: A clinical comparison in Alzheimer disease incorporates AI-assisted individualisation of a herbal formula and tracks cognitive scores.
+  orgs_en:
+  - Xuanwu Hospital, Beijing
+expert-trial-nct07962760:
+  name_en: Digital Intelligent Traditional Chinese Medicine Olfactory Diagnosis Common Technology and Demonstration for Cardiovascular Diseases Based on "Odor Capture-Mass Spectrometry Detection-Multimodal Fusion Analysis
+  summary_en: This registration studies multimodal recognition of coronary heart disease and heart failure using signals from a portable odour measurement device.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+expert-trial-nct07901764:
+  name_en: MYTP01 for Immune-Mediated Diseases
+  summary_en: MYTP01 is a basket study of a formula developed by clinical experts with AI assistance across immune-mediated conditions.
+  orgs_en:
+  - Zhejiang Provincial People's Hospital
+expert-trial-nct07891325:
+  name_en: Generative AI-Assisted Teaching and Clinical Reasoning Among TCM Interns
+  summary_en: Interns were grouped by training site to compare generative AI support with conventional teaching. The main outcome was change in clinical reasoning score over three months.
+  orgs_en:
+  - Taipei City Hospital
+expert-trial-nct07815093:
+  name_en: Multimodal Artificial Intelligence for Non-Invasive Colorectal Cancer Screening Based on Holographic Biology
+  summary_en: A multimodal model combines facial, tongue and breath features for a study of colorectal lesions.
+expert-trial-nct07778537:
+  name_en: AI-Guided Ultrasound Needling of Xinwu Point for Allergic Rhinitis
+  summary_en: An allergic rhinitis study compares AI-assisted ultrasound with conventional needling and records first-pass and overall success at Xinwu point.
+  orgs_en:
+  - Daxing Teaching Hospital, Capital Medical University
+expert-trial-nct07613060:
+  name_en: Establishment of Disease Characteristics and a Chinese Medicine Prognosis Risk Model Based on a Large-Scale Database After Coronary Revascularization
+  summary_en: The study proposes an AI model combining Chinese medicine features with clinical data to estimate cardiovascular risk after coronary revascularisation.
+expert-trial-nct07459946:
+  name_en: Research on Innovative Traditional Chinese Medicine Diagnosis and Treatment Technologies for Diabetic Nephropathy Driven by Multi-Omics and Artificial Intelligence
+  summary_en: A multicentre diabetic kidney disease project pairs research on prediction with clinical outcomes related to urinary protein.
+expert-trial-nct07434076:
+  name_en: Cross-Sectional Study for an Ocular Imaging-Based Predictive Model of Inflammatory Skin Diseases Grounded in Traditional Chinese Medicine
+  summary_en: Computer vision is used to study eye features across psoriasis, atopic dermatitis and urticaria.
+  orgs_en:
+  - Shanghai Yueyang Integrated Medicine Hospital
+expert-trial-nct07376993:
+  name_en: Pulse Signal Acquisition in Patients With Heart Failure
+  summary_en: A Singapore project collects signals informed by Chinese medicine pulse assessment to study an AI algorithm for heart failure detection.
+  orgs_en:
+  - National Heart Centre Singapore
+expert-trial-nct07335237:
+  name_en: Clinical Study on the Prevention and Treatment of Postoperative Gastrointestinal Dysfunction by Acupuncture Under ERAS Management Based on Artificial Intelligence Monitoring
+  summary_en: A postoperative acupoint study uses AI-assisted heart rate variability monitoring and tracks time to first flatus.
+  orgs_en:
+  - Jiangsu Province Hospital of Traditional Chinese Medicine
+expert-trial-nct07307040:
+  name_en: 'Precision Diabetes Management: Integrated East-West Approach'
+  summary_en: The project combines continuous glucose data, laboratory tests and Chinese medicine findings in a deep learning study of diabetes management.
+  orgs_en:
+  - Peking Union Medical College Hospital
+expert-trial-nct07308366:
+  name_en: Research on an Intelligent Health Recommendation System for Chronic Disease Comorbidity Integrating TCM
+  summary_en: AI-HEALS studies how a constitution database could support personalised recommendations for people with multiple chronic conditions.
+  orgs_en:
+  - The Fourth Affiliated Hospital of Zhejiang University School of Medicine
+expert-trial-nct07208019:
+  name_en: Electroacupuncture Treatment for Post-stroke Cognitive Impairment
+  summary_en: The registration describes a multimodal AI analysis following stroke. The main clinical assessment relies on participants’ performance on cognitive tests.
+expert-trial-nct07127939:
+  name_en: Diagnostic Performance of an AI-based Model for TCM Constitution Classification Using Ophthalmic Imaging
+  summary_en: A multimodal deep learning project evaluates classification of Chinese medicine constitution types from eye images.
+  orgs_en:
+  - Second Affiliated Hospital of Nanchang University
+expert-trial-nct06918353:
+  name_en: The Severity Assessment Model for AECOPD With Combination of Disease and Syndrome
+  summary_en: The team plans to grade acute COPD exacerbations using machine learning with clinical measures and syndrome features.
+  orgs_en:
+  - Henan University of Traditional Chinese Medicine
+expert-trial-nct06899490:
+  name_en: Machine Learning Analysis of Lingual Colorimetry and MADRS Anxiety-Depression Score in Acupuncture Patients
+  summary_en: The study examines how colour features from standardised tongue photographs relate to MADRS scores among acupuncture patients.
+expert-trial-nct06828679:
+  name_en: Using AI Systems to Optimize the Clinical Outcome of Stroke Patients
+  summary_en: Stroke rehabilitation research includes acupuncture as one option and uses machine learning features to study treatment pathways.
+  orgs_en:
+  - Chinese University of Hong Kong
+expert-trial-nct06754020:
+  name_en: TCM Tongue Diagnosis and Syndrome Differentiation in Myasthenia Gravis Compared to Healthy Controls
+  summary_en: The official title mentions AI. The study compares tongue features and pattern assessments in patients with myasthenia gravis and healthy participants.
+expert-trial-nct06738667:
+  name_en: Acupuncture for Painful Temporomandibular Disorder
+  summary_en: The team combines imaging and machine learning to predict response to acupuncture for painful temporomandibular disorder.
+  orgs_en:
+  - Beijing Hospital of Traditional Chinese Medicine
+expert-trial-nct06605495:
+  name_en: Using Dry Eye As a Disease Model, Investigators Demonstrated the Optimal Selection of Individualized Clinical Interventions and the Superiority of Dynamic Treatment Discrimination in Chinese Medicine.
+  summary_en: The project uses dry eye to examine AI-supported selection of individual care and tracks pattern and ocular outcomes.
+expert-trial-nct06525025:
+  name_en: Building a Traditional Chinese Medicine Clinical Diagnosis and Treatment Database
+  summary_en: The registration combines clinical dialogue, tongue and facial observations, and constitution data in a database project.
+  orgs_en:
+  - Fifth Affiliated Hospital, Sun Yat-Sen University
+expert-trial-nct06364670:
+  name_en: Application of Machine Learning Based on fNIRS in Predicting Acupuncture's Efficacy in Treating Tinnitus
+  summary_en: The study uses functional near-infrared signals to predict individual response to acupuncture for tinnitus.
+  orgs_en:
+  - The Third Affiliated hospital of Zhejiang Chinese Medical University
+expert-trial-nct06352164:
+  name_en: Efficacy Classification Prediction of the Effects of Acupuncture on Abdominal Pain in Patients With Crohn's Disease
+  summary_en: The study explores microbial features as predictors of abdominal pain response to acupuncture in Crohn disease.
+  orgs_en:
+  - Shanghai Institute of Acupuncture, Moxibustion and Meridian
+expert-trial-nct06129201:
+  name_en: Development of a Machine Learning Model for Nasopharyngeal Carcinoma Screening Based on Tongue Imaging
+  summary_en: A tongue image study specifies area under the curve for nasopharyngeal cancer screening.
+  orgs_en:
+  - Fifth Affiliated Hospital, Sun Yat-Sen University
+expert-trial-nct06078930:
+  name_en: Development of Novel Gastric Cancer Screening and Diagnosis Technologies Using Tongue Imaging and Study of Tongue Image Changes Mechanisms
+  summary_en: A multicentre study plans to compare tongue images across participants with and without gastric cancer.
+  orgs_en:
+  - Zhejiang Cancer Hospital
+expert-trial-nct05979935:
+  name_en: A Digital Tongue Diagnosis Model for High- and Low-risk Esophagogastroduodenal Varices in Cirrhosis
+  summary_en: The study evaluates discrimination of high-risk varices in cirrhosis from tongue images using area under the curve.
+  orgs_en:
+  - Qilu Hospital of Shandong University
+expert-trial-nct05819151:
+  name_en: 'Diabetes Screening and Monitoring Using Tongue Images and Self-reported Symptoms: a Machine Learning Approach'
+  summary_en: The project combines smartphone tongue images and reported symptoms to estimate HbA1c with machine learning.
+  orgs_en:
+  - Hong Kong Baptist University
+expert-trial-nct05630248:
+  name_en: Visualization Engineering Platform for TCM Pulse Diagnosis - Pulse Diagnosis Based on Federated Learning to Diagnose Slippery and Choppy and Other Pulses Waveform Image Features to Assist in the Study of TCM Pathological Logic Analysis
+  summary_en: A pulse study proposes federated learning to discriminate pulse patterns including slippery and choppy pulses.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct05402410:
+  name_en: An AI Model Based on Smartphone-derived Multimodality Images to Evaluate Portal Hypertension in Patients With Cirrhosis (CHESS2203)
+  summary_en: CHESS2203 combines smartphone images and clinical measurements to study portal hypertension in cirrhosis.
+  orgs_en:
+  - Hepatopancreatobiliary Surgery Institute of Gansu Province
+expert-trial-nct05369572:
+  name_en: Connection Between Tongue Signs and Bile Reflux Analysed With Artificial Intelligence
+  summary_en: This project studies how tongue features relate to bile reflux and measures of anxiety.
+  orgs_en:
+  - Shandong University
+expert-trial-nct05368636:
+  name_en: Combining Tongue and Gastric Cancer Cascade With Artificial Intelligence
+  summary_en: The study compares tongue images with endoscopic findings and histological stages of gastric disease.
+  orgs_en:
+  - Shandong University
+expert-trial-nct05182983:
+  name_en: Tongue Image Database and Diagnostic Model for Digestive Tract Disease Diagnosis
+  summary_en: A tongue image collection supports model development for digestive tract conditions and healthy controls.
+  orgs_en:
+  - First Affiliated Hospital of Wenzhou Medical University
+expert-trial-nct04811599:
+  name_en: Deep Learning Algorithm for the Diagnosis of Gastrointestinal Diseases Depending on Tongue Images
+  summary_en: A deep learning project uses tongue photographs to distinguish gastrointestinal conditions.
+  orgs_en:
+  - Shandong University
+expert-trial-nct04806256:
+  name_en: CDSS of Traditional Chinese Medicine Intervention for Dry Eye Syndrome
+  summary_en: An AI decision support study tracks ocular surface symptoms and meibomian gland scores in dry eye care.
+  orgs_en:
+  - Peking University Third Hospital
+expert-trial-nct04799756:
+  name_en: Pulse Diagnosis of Traditional Chinese Medicine
+  summary_en: This registration combines time and frequency analysis of pulse signals with deep learning and names the Skylark system.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+expert-trial-nct04793672:
+  name_en: Establishment of Tongue Image Database and Machine Learning Model for Malignant Tumors Diagnosis
+  summary_en: The study collects tongue images from people with cancer and healthy controls for deep learning.
+  orgs_en:
+  - Zhejiang Cancer Hospital
+expert-trial-nct04675424:
+  name_en: Using Artificial Intelligence (AI)-Assisted Pulse Diagnosis Analysis on Precision Critical Medicine.
+  summary_en: The ICU study relates AI-assisted pulse features to clinical measurements and lists 28-day mortality among the outcomes.
+  orgs_en:
+  - Chang Gung Memorial Hospital
+expert-trial-nct04661605:
+  name_en: Visualization Engineering Platform for Pulse Diagnosis of Traditional Chinese Medicine-The Research of Similar Moiré Feature Analyzing Approach Based on Recurrent Neural Network to Process the Measured Slip Pulse Wave-Images With Chun, Guan and Chy
+  summary_en: A recurrent neural network extracts features from successive pulse images recorded at different wrist positions.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct04296500:
+  name_en: A Development of Inflammatory Bowel Disease Pattern Identification Algorithm Using Case Series Data
+  summary_en: A Korean case series uses TF-IDF to represent symptoms and decision trees to explore pattern classification in inflammatory bowel disease.
+expert-trial-nct04224298:
+  name_en: Preliminary Study on Eye Features of Patients With Malignant Tumors
+  summary_en: The team uses image analysis to classify features of the eye white in an oncology cohort.
+  orgs_en:
+  - Peking University Cancer Hospital & Institute
+expert-trial-nct03274908:
+  name_en: Real-world Clinical Study and Medical Machine Intelligence Study for Traditional Chinese Internal Medicine
+  summary_en: An electronic record study uses AI to explore links between Chinese medicine patterns and internal diseases.
+  orgs_en:
+  - Shanghai Tongji Hospital, Tongji University School of Medicine
+expert-trial-nct07973290:
+  name_en: Spectrum Pulse Analysis, Treatment Outcome and Survival in Cancer Patients
+  summary_en: This registration examines changes in pulse spectra and their relationship with outcomes in an oncology cohort.
+expert-trial-nct07839975:
+  name_en: A Study on the Evaluation of College Students' Athletic Fitness Using a Data Model Integrating Traditional Chinese Medicine Constitution Classification and Wrist Wearable Devices
+  summary_en: The project combines wearable motion and optical pulse signals with constitution types to study athletic fitness among students.
+  orgs_en:
+  - Nanfang Hospital, Southern Medical University
+expert-trial-nct07784114:
+  name_en: Incremental Value of Traditional Chinese Medicine Features in Two-Stage Pre-Endoscopic Prediction
+  summary_en: This study compares two-stage models with and without structured Chinese medicine features using the change in external-validation AUC.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+expert-trial-nct07611266:
+  name_en: Prediction Model of Colorectal Adenoma Recurrence-Carcinogenesis Risk With TCM-WM Multimodal Feature Fusion
+  summary_en: The study combines Chinese medicine features and other clinical information to predict recurrence of advanced colorectal adenomas.
+  orgs_en:
+  - Beijing Friendship Hospital
+expert-trial-nct07382986:
+  name_en: IMPACT COPD Cohort (China)
+  summary_en: The IMPACT COPD cohort includes tongue, pulse and facial measurements in studies of comorbidities and exacerbations.
+  orgs_en:
+  - Beijing Chao Yang Hospital
+expert-trial-nct07383883:
+  name_en: Multimodal Tongue-Pulse Information Fusion for Syndrome Diagnosis and Cohort Study in Children With Asthma
+  summary_en: A paediatric asthma cohort pairs tongue photographs with pulse waves to examine relationships with lung function.
+  orgs_en:
+  - Shanghai Children's Medical Center
+expert-trial-nct07321795:
+  name_en: Osteoporotic Vertebral Compression Fracture Cohort Study
+  summary_en: A vertebral fracture study proposes a prediction model using pattern information and clinical factors. Baseline bone density is a registered measure.
+  orgs_en:
+  - Wangjing Hospital, China Academy of Chinese Medical Sciences
+expert-trial-nct06902935:
+  name_en: Establishment and Clinical Application of Breast Cancer Risk Prediction Model Based on Traditional Chinese Medicine Four Diagnostic Instruments and Ultrasound
+  summary_en: The registration combines observations from the four examinations with ultrasound images in a breast cancer risk study.
+  orgs_en:
+  - Taizhou Hospital
+expert-trial-nct06489132:
+  name_en: Objective Study on Tongue Diagnosis of Chronic Atrophic Gastritis
+  summary_en: The study examines tongue features alongside gastric precancerous lesions in chronic atrophic gastritis.
+  orgs_en:
+  - Peking University First Hospital
+expert-trial-nct05924308:
+  name_en: 'Acupuncture Therapy for Post-stroke Mild Cognitive Impairment: a Randomized Controlled Trial'
+  summary_en: An acupuncture study tracks repeated MMSE scores after stroke and describes work on predicting Chinese medicine patterns.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+expert-trial-nct05862597:
+  name_en: Post COVID-19 Syndrome Study With Questionnaires and Instruments Measurements
+  summary_en: A post-COVID study combines symptom questionnaires, pulse wave measurements and heart rhythm data for prediction.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+expert-trial-nct05666531:
+  name_en: Research on Innovative Diagnosis and Treatment System of Syndrome Differentiation of Zang-fu Viscera and Effectiveness Evaluation Based on Inter-Arm Blood Pressure Measured Simultaneously
+  summary_en: The project adds blood pressure from both arms to the four examinations to develop a pattern assessment model.
+expert-trial-nct04180514:
+  name_en: Applying Pulse Wave Analysis to Predict Intradialytic Hypotension
+  summary_en: The project studies pulse waves before dialysis as predictors of blood pressure drops during dialysis sessions.
+  orgs_en:
+  - China Medical University, Taiwan
+expert-trial-nct02547545:
+  name_en: Breast Cancer Chemotherapy Risk Prediction Mathematical Model
+  summary_en: A chemotherapy risk study uses baseline information to predict events such as myelosuppression. The official title specifies pattern assessment.
+  orgs_en:
+  - First Affiliated Hospital Xi'an Jiaotong University
+expert-trial-nct07891585:
+  name_en: 'Laser Acupuncture for Chronic Migraine: Clinical Response, Traditional Chinese Medicine Syndrome Patterns, and Brain Function'
+  summary_en: PRISM-CM studies headache frequency, pattern assessments and brain function, with a primary comparison of monthly migraine days at week 12.
+  orgs_en:
+  - Taichung Veterans General Hospital
+expert-trial-nct07809503:
+  name_en: Multimodal Ocular Diagnosis-Guided Precision Acupuncture and Lifestyle Intervention for PCOS
+  summary_en: The study incorporates ocular assessment into acupuncture and lifestyle care for polycystic ovary syndrome and measures HOMA-IR at week 12.
+  orgs_en:
+  - Peking University Third Hospital
+expert-trial-nct07695103:
+  name_en: Electronic Six-Image Pulse Diagnosis for TCM Syndrome Identification in Sleep Disorders
+  summary_en: An electronic pulse study compares amplitudes at different wrist positions with expert pattern labels in sleep disorders.
+  orgs_en:
+  - Southern Medical University Hospital of Integrated Traditional Chinese and Western Medicine
+expert-trial-nct07351448:
+  name_en: Research on the Extraction of Tongue and Facial Diagnosis Features of Psoriasis Vulgaris in Traditional Chinese Medicine and Its Correlation With Laboratory Indicators
+  summary_en: A psoriasis study collects tongue and facial images and examines associations with laboratory measurements.
+  orgs_en:
+  - Shanghai Yueyang Integrated Medicine Hospital
+expert-trial-nct07314151:
+  name_en: Study on the Use of Traditional Chinese Medicine Diagnostic Tools to Assist in Identifying the Clinical Characteristics of Inflammatory Bowel Disease and Research on Metabolic Plastids of Tongue Coating
+  summary_en: The project combines instrument-based examination with tongue coating profiles in inflammatory bowel disease.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct07265037:
+  name_en: Integrated TCM - Western Medicine Strategy for Long - Distance Diabetes Management
+  summary_en: A remote diabetes management study tracks HbA1c and time in range under an integrated care strategy.
+  orgs_en:
+  - Shanxi Bethune Hospital
+expert-trial-nct07107958:
+  name_en: Electroacupuncture-Induced Changes in Tongue Features in Early Stroke Patients Using ZMT-1A Imaging System
+  summary_en: The ZMT-1A imaging system records tongue features around electroacupuncture in early stroke.
+expert-trial-nct07048938:
+  name_en: Clinical Effect and Mechanism Study of Five Elements Music Therapy(FEMT) on Depression Disorder
+  summary_en: A five-element music study combines depression scores with EEG, eye movements and pulse characteristics.
+  orgs_en:
+  - Shanghai Mental Health Center
+expert-trial-nct06997289:
+  name_en: Intelligent Approach to Traditional Chinese Medicine for Insomnia
+  summary_en: The registration describes tongue and pulse assessment in insomnia and names a questionnaire as the primary evaluation.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+expert-trial-nct06974227:
+  name_en: Validation Study of an Assistive Pulse Data Collection Device
+  summary_en: An assistive pulse recording device is evaluated for agreement on pulse features in healthy participants.
+  orgs_en:
+  - The Hong Kong Polytechnic University
+expert-trial-nct06952959:
+  name_en: The Effects of Cosmetic Acupuncture
+  summary_en: A skin analyser records facial texture in a cosmetic acupuncture study with an intervention group and a waiting group.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct06703684:
+  name_en: TCM Syndrome Differentiation of T2DM & MetS
+  summary_en: The registration records baseline pattern assessments in type 2 diabetes with metabolic syndrome and connects reports using different analyses.
+  orgs_en:
+  - Hong Kong Baptist University
+expert-trial-nct06418191:
+  name_en: Mobile Apps Enhancing Acupressure Therapy Compliance and Efficacy for Asthenopia
+  summary_en: A mobile application study tracks adherence to acupressure for eye strain through daily reporting.
+  orgs_en:
+  - Universitas Indonesia
+expert-trial-nct06342206:
+  name_en: The Assessment of Acute /Chronic Phase in Patients With Ischemic Cerebral Stroke Using TCM Diagnostic Tools
+  summary_en: The study compares tongue and pulse findings between acute and chronic phases of ischaemic stroke.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct05943483:
+  name_en: To Establish the Traditional Chinese Medicine Based Intelligent Personal Health Care System
+  summary_en: The registration identifies a revised constitution questionnaire that underpins classification in a personal health project.
+expert-trial-nct05872906:
+  name_en: Using Ultrasound and Acupuncture to Explore the De-qi Location and Reaction of Specific Acupoints
+  summary_en: An exploratory study pairs ultrasound images with subjective reports and pulse waves to examine de qi.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct05745519:
+  name_en: Discussion on Pulse Diagnosis and Heart Rhythm Variability of Patients With Chronic Insomnia
+  summary_en: The registration examines pulse findings and heart rate variability alongside the Pittsburgh Sleep Quality Index in chronic insomnia.
+  orgs_en:
+  - National Cheng-Kung University Hospital
+expert-trial-nct05704127:
+  name_en: Intelligent Moxibustion Robot in the Treatment of Low Back Pain
+  summary_en: A moxibustion robot study records pain scores over time in participants with low back pain.
+  orgs_en:
+  - Shanxi Acupuncture and Moxibustion Hospital
+expert-trial-nct05641480:
+  name_en: Technical R&D and Demonstration of Intelligent Medical Care in Alzheimer's Disease's Management
+  summary_en: A home care study combines connected equipment, music and pattern-informed acupoint stimulation for people with Alzheimer disease.
+  orgs_en:
+  - Shaanxi Hospital of Traditional Chinese Medicine
+expert-trial-nct05563090:
+  name_en: Investigating the Syndrome Differentiation of Diabetic and Pre-diabetic Using Digitalized TCM Diagnostic Tools
+  summary_en: The Singapore study combines digital tongue and pulse records with a constitution questionnaire across glycaemic groups.
+  orgs_en:
+  - Singapore Chung Hwa Medical Institution
+expert-trial-nct05522413:
+  name_en: Pulse Momentum Research in Pulse Diagnosis
+  summary_en: The project studies how pulse momentum is measured and how it relates to suboptimal health status.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+expert-trial-nct05462197:
+  name_en: The Influence of Qigong Wuqinxi on Health Status of the Community-Dwelling Older Adults
+  summary_en: This community study of older adults records tongue features alongside chronic pain and health status in a Five Animal Exercises programme.
+  orgs_en:
+  - Kaohsiung Medical University
+expert-trial-nct05434793:
+  name_en: The Effect of Laser Acupuncture Stimuli at ZUSANLI(ST36) on Pulse Spectrum Variations
+  summary_en: The study compares harmonic amplitudes of pulse waves under different conditions including a sham comparison.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct04923763:
+  name_en: The Establishment of Tongue Examination Analysis From the Video Recording
+  summary_en: A tongue video study extracts features from individual frames and tracks how they change over time.
+  orgs_en:
+  - China Medical University, Taiwan
+expert-trial-nct04909632:
+  name_en: Tongue Fur and Metabolites in Diabetes Mellitus
+  summary_en: The project examines tongue features and metabolic measurements in diabetes and prediabetes.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct04861883:
+  name_en: A Diagnostic Test Study of Characteristic Sound Waves in the Middle and Third Trimester of Pregnancy Women
+  summary_en: This project examines radial artery sound features in the second and third trimesters.
+  orgs_en:
+  - Qianfoshan Hospital
+expert-trial-nct04857736:
+  name_en: A Diagnostic Test Study of Characteristic Sound Waves in Radial Artery During Menstruation in Healthy Female College Students
+  summary_en: This study describes radial acoustic frequencies during menstruation among healthy university students.
+  orgs_en:
+  - Qianfoshan Hospital
+expert-trial-nct04845360:
+  name_en: Pulse Spectrum Analysis of Pregnant Women
+  summary_en: The study compares radial pulse frequency components between pregnant and nonpregnant participants using a Fourier transform.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct04802252:
+  name_en: A Diagnostic Study of Abnormal Acoustic Waves in Modern Pulse in Benign Prostatic Hyperplasia
+  summary_en: A diagnostic study examines acoustic features from the radial artery in benign prostatic hyperplasia.
+  orgs_en:
+  - Qianfoshan Hospital
+expert-trial-nct04747288:
+  name_en: Objective Measurement With TCM Pattern for AIDDES
+  summary_en: The study records pattern labels, tongue assessments, heart rate variability and dry eye measurements.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+expert-trial-nct04717661:
+  name_en: A Diagnostic Test Study of Characteristic Sound Waves in Radial Artery of Early Pregnant Women
+  summary_en: This study examines frequency features of acoustic signals recorded over the radial artery during early pregnancy.
+  orgs_en:
+  - Qianfoshan Hospital
+expert-trial-nct04708743:
+  name_en: The Tongue Features Associated With Chronic Kidney Disease
+  summary_en: China Medical University researchers registered a study of automatically measured tongue features in chronic kidney disease.
+  orgs_en:
+  - China Medical University, Taiwan
+expert-trial-nct04559958:
+  name_en: Tongue Diagnosis in Chronic Kidney Disease
+  summary_en: The Chang Gung registration uses automated tongue imaging to study features in chronic kidney disease.
+  orgs_en:
+  - Chang Gung Memorial Hospital
+expert-trial-nct04516629:
+  name_en: Using the Objective Physiological Parameters to Test TCM Syndrome in Sub-health Subjects
+  summary_en: The study relates physiological recordings and pulse patterns to a subhealth questionnaire and Chinese medicine patterns.
+  orgs_en:
+  - National Yang Ming Chiao Tung University
+expert-trial-nct04392687:
+  name_en: The Study of Slip Pulse Feature Extraction Method Based on the Image Processing Technology for Traditional Chinese Medicine
+  summary_en: An image processing study explores measurable features of the slippery pulse.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct04030611:
+  name_en: The Sensitivity of Traditional Chinese Medical Diagnostic Tools for Diabetic Retinopathy Diabetic retinopathy-a Pilot Study
+  summary_en: A pilot study brings together automated tongue assessment, pulse analysis and constitution questionnaires in diabetic retinopathy.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct03937271:
+  name_en: Objective Measurement Methods for Autoimmune Disease and Dry Eye Syndrome
+  summary_en: A withdrawn study planned to compare tongue, pulse, pattern and heart rate measures in dry eye and autoimmune disease. The record reports zero enrolled.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+expert-trial-nct03925467:
+  name_en: 'Immediate Effects of Proximal and Distal Acupoints on the RPPW in Patients With KOA: a Randomized Controlled Trial'
+  summary_en: The study compares immediate radial pulse responses after proximal and distal point selection in knee osteoarthritis.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct03791983:
+  name_en: Precision Medical Diagnosis and Acupuncture Treatment for Parkinson's Disease
+  summary_en: A Parkinson disease study combines pattern assessment, pulse examination and vibration measurement with clinical and imaging assessments.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+expert-trial-nct03653182:
+  name_en: The Relation Between Constitutional Types and Indices of Tongue, Pulse,and Ausculative Diagnosis
+  summary_en: The project compares tongue, pulse and auscultation measures across constitution types and lists tongue imaging as a primary measure.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct03501771:
+  name_en: Effects of Acupuncture on the Radial Pressure Pulse-wave at Cunkou in Low Back Pain
+  summary_en: A low back pain study records radial pulse waves repeatedly before and after acupuncture.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct03258216:
+  name_en: TCM Tongue Diagnosis Indices of UGI Disorders
+  summary_en: The study uses an automated tongue diagnosis system to examine features in upper gastrointestinal disorders.
+  orgs_en:
+  - Chang Gung Memorial Hospital
+expert-trial-nct03199495:
+  name_en: Efficacy of Electroacupuncture on Acute Abdomen Emergency Care
+  summary_en: An emergency care study of electroacupuncture tracks pain alongside tongue, pulse and heart rate variability measurements.
+  orgs_en:
+  - Changhua Christian Hospital
+expert-trial-nct03187782:
+  name_en: Pulse Diagnoses in Patients While Dysmenorrhea is Attacking
+  summary_en: This study records radial pulses during episodes of menstrual pain to examine changes in pulse characteristics.
+  orgs_en:
+  - Taipei Hospital, Taiwan
+expert-trial-nct03005301:
+  name_en: The CX-DZ-Ⅱ Intelligent Electroacupuncture Instrument for Neck Pain
+  summary_en: The device study tracks change in neck pain on a visual analogue scale over two weeks.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+expert-trial-nct02564913:
+  name_en: Integrated Clinical Evaluation of Traditional Chinese Medicine (TCM) and Conventional Medicine on Diabetic Patients
+  summary_en: A diabetes study records tongue assessments, heart rate variability and nailfold video imaging.
+  orgs_en:
+  - Changhua Christian Hospital
+expert-trial-nct02442076:
+  name_en: Skin and Acupuncture Needle Vibration Behaviors Through Observation
+  summary_en: Video recordings support frequency analysis of needle and skin vibrations.
+  orgs_en:
+  - Chang Gung Memorial Hospital
+expert-trial-nct02346682:
+  name_en: Neurochemical, Metabonomics and Neuroimaging Characterization of TCM Diagnostic Subtypes of Major Depression Disorder
+  summary_en: The project relates Chinese medicine subtypes of depression to brain imaging and other measurements.
+  orgs_en:
+  - Zhejiang Provincial Tongde Hospital
+expert-trial-nct01864837:
+  name_en: Evaluation on the Availability of Tongue Diagnosis System
+  summary_en: The study compares tongue coating thickness measured by a device with practitioner assessment.
+  orgs_en:
+  - Korea Health Industry Development Institute
+expert-trial-nct00357838:
+  name_en: Pulse Waves and Tongue Diagnosis Differences Between Follicular and Luteal Phase in Normal Healthy Women
+  summary_en: An early record proposes comparing radial pulse waves and tongue findings between follicular and luteal phases.
+  orgs_en:
+  - China Medical University Hospital
+expert-trial-nct07338396:
+  name_en: A Prospective Multicenter Study of the Association Between TCM Syndromes and EGFR-TKI Efficacy in Lung Cancer Patients
+  summary_en: A multicentre observational study follows Chinese medicine patterns alongside outcomes of targeted treatment for lung cancer.
+  orgs_en:
+  - Guangzhou University of Traditional Chinese Medicine
+expert-trial-nct06760351:
+  name_en: 'Pulse Diagnosis and Anemia: Exploring Integrated Traditional Chinese and Western Medicine Approaches'
+  summary_en: An observational anaemia study incorporates pulse assessment and follows monthly changes in haemoglobin.
+expert-trial-nct06730282:
+  name_en: A Preliminary Study on the Efficacy of Danggui Shaoyao San and Cuscuta Chinensis in Patients With Primary Dysmenorrhea
+  summary_en: This registration of a herbal intervention for primary dysmenorrhoea has a terminated status and a reported actual enrolment.
+  orgs_en:
+  - Taichung Tzu Chi Hospital
+expert-trial-nct05690737:
+  name_en: 'Tai Chi for the Prophylaxis of Episodic Migraine: the Efficacy Examination and Mechanism Exploration'
+  summary_en: A Hong Kong trial compares tai chi with preventive medication, tracking migraine episodes and changes on white matter imaging.
+  orgs_en:
+  - The Hong Kong Polytechnic University
+expert-trial-nct05102253:
+  name_en: Acupuncture for Women Victims of Domestic Violence With Psychiatric Sequelae
+  summary_en: This registration examines symptom and quality-of-life outcomes following acupoint stimulation among women exposed to domestic violence.
+  orgs_en:
+  - The University of Hong Kong
+expert-trial-nct04877483:
+  name_en: To Evaluate the Short-term and Long Term Efficacy of Acupuncture in Ocular and Oral Dryness Symptoms of Dry Eye Syndrome
+  summary_en: A dry eye acupuncture study combines pattern and tongue-pulse assessment with Schirmer testing and symptom scores.
+  orgs_en:
+  - Taipei Veterans General Hospital, Taiwan
+paper-pmid-22799753:
+  name_en: 'Effect of traditional Chinese medicine on outcomes in patients with mild/moderate chronic obstructive pulmonary disease: study protocol for a randomized placebo-controlled trial'
+  summary_en: The protocol targeted 504 people in two groups of 252. It specified forced expiratory volume in one second and exacerbations as primary outcomes.
+paper-pmid-28033273:
+  name_en: Nailfold capillary abnormalities are associated with type 2 diabetes progression and correlated with peripheral neuropathy
+  summary_en: The capillary imaging analysis compared 115 people with type 2 diabetes, 41 with prediabetes and 37 controls, for a total of 193.
+paper-pmid-30241562:
+  name_en: 'Xue-Fu-Zhu-Yu capsule in the treatment of qi stagnation and blood stasis syndrome: a study protocol for a randomised controlled pilot and feasibility trial'
+  summary_en: Three hospitals proposed a pilot with 120 people. Planned measures include patient reports, individual signs and symptoms, and pain.
+paper-pmid-30386416:
+  name_en: Blood and urinary metabolomic evidence validating traditional Chinese medicine diagnostic classification of major depressive disorder
+  summary_en: The investigators examined serum and urine from 50 patients with depression and 28 controls. The two patient groups included 30 and 20 people respectively.
+paper-pmid-31044001:
+  name_en: 'Brain connectomic associations with traditional Chinese medicine diagnostic classification of major depressive disorder: a diffusion tensor imaging study'
+  summary_en: Diffusion imaging was available for 44 patients and 28 controls. The study compares brain connectivity in two pattern groups of 26 and 18 patients.
+paper-pmid-31198880:
+  name_en: 'An investigation into the effects of acupuncture on radial pressure pulse waves in patients with low back pain: A protocol for a quasi-experimental study'
+  summary_en: The study planned to recruit 80 people with low back pain and compare pulse measures, reported pain and movement before and after acupuncture.
+paper-pmid-31305393:
+  name_en: 'Association between tongue coating thickness and ultraviolet fluorescence in patients with functional dyspepsia: A prospective observational study'
+  summary_en: In 60 people with functional dyspepsia, the team compared coating area and fluorescence measurements with wet weight. The correlation for modified lightness was 0.785.
+paper-pmid-31372917:
+  name_en: 'Effect and Safety of CX-DZ-II Intelligent Electroacupuncture Therapeutic Instrument for Neck Pain Caused by Cervical Spondylos: Study Protocol for A Randomized Controlled Trial'
+  summary_en: The two centres planned to randomise 160 people to two devices and compare changes in pain scores over two weeks.
+paper-pmid-31827557:
+  name_en: 'Sensitive Biomarker Analysis of Xue-Fu-Zhu-Yu Capsule for Patients with Qi Stagnation and Blood Stasis Pattern: A Nested Case-Control Study'
+  summary_en: The nested study selected 15 people from an earlier randomised trial. Five were responders, five were nonresponders and five received placebo.
+paper-pmid-31871481:
+  name_en: Acupuncture Differentially Affects the High-Frequency Spectral Energy in Radial Pulse Positions Depending on Type of Lower Back Pain
+  summary_en: The article compares radial pulse spectra before and after one session in 41 people with low back pain. It also explores subgroups defined by pain descriptors.
+paper-pmid-32093785:
+  name_en: 'Efficacy of electroacupuncture on acute abdomen emergency care: study protocol for a randomized controlled trial'
+  summary_en: The protocol planned to randomise 500 people and compare pain, time in emergency observation and repeat visits.
+paper-pmid-32399130:
+  name_en: A Clinical Randomized Controlled Trial of Acupuncture Treatment of Gastroparesis Using Different Acupoints
+  summary_en: Three centres enrolled 99 people and assigned 33 to each arm. Assessments included symptoms, quality of life and gastric emptying.
+paper-pmid-32733577:
+  name_en: 'The Prognostic Value of Traditional Chinese Medicine Symptoms in Acute Ischemic Stroke: A Pilot Study'
+  summary_en: The authors reviewed 315 patient records and related early symptoms to motor function and daily activities at one year. The paper cites NCT01806233.
+paper-pmid-33346740:
+  name_en: 'Model-Based Reasoning of Clinical Diagnosis in Integrative Medicine: Real-World Methodological Study of Electronic Medical Records and Natural Language Processing Methods'
+  summary_en: The team developed its models on 14,075 records and tested on 1,000 independent records. The Word2Vec and convolutional network model reached 95.86% accuracy on the reported test set.
+paper-pmid-33655979:
+  name_en: The tongue features associated with chronic kidney disease
+  summary_en: This protocol lists nine features, including tongue shape, colour, tooth marks and fissures, for comparison between people with chronic kidney disease and healthy volunteers.
+paper-pmid-34457022:
+  name_en: 'Distal Acupoints Outperform Proximal Acupoints in Treating Knee Osteoarthritis: A Randomized Controlled Trial'
+  summary_en: The paper reports 92 participants randomised to three arms. It compares pain and knee movement after a single session alongside radial pulse measurements.
+paper-pmid-35158075:
+  name_en: Tongue diagnosis index of chronic kidney disease
+  summary_en: Eight tongue features were examined in 117 people. There were 16 controls, 38 people with non-dialysis chronic kidney disease and 63 with end-stage disease.
+paper-pmid-35968361:
+  name_en: 'The CX-DZ-II intelligent electronic stimulator for neck pain caused by cervical spondylosis: A two-center, randomized, controlled, and non-inferiority trial'
+  summary_en: The report says 164 participants were randomised. The difference in pain score changes between the two devices was 0.17 points (95% CI −0.36 to 0.69).
+paper-pmid-37723467:
+  name_en: 'Tai Chi for the prophylaxis of episodic migraine: protocol of a non-inferiority randomized controlled trial with mechanism exploration'
+  summary_en: The protocol planned two randomised groups totalling 220 women. Diaries capture migraine frequency. MRI tracks the volume and number of white matter hyperintensities.
+paper-pmid-39265161:
+  name_en: 'Objective Analysis of Traditional Chinese Medicine Syndrome Differentiation of Patients With Diabetes and Prediabetes: Protocol for a Nonrandomized, Exploratory, Observational Case-Control Study Using Digitalized Traditional Chinese Medicine Diagnostic Tools'
+  summary_en: The team planned a single visit for questionnaires, radial pulse assessment and tongue imaging. Recruitment had reached 140 by 15 July 2024 when described in the protocol.
+paper-pmid-39593225:
+  name_en: Influence of Qigong Wuqinxi on Pain, Sleep, and Tongue Features in Older Adults
+  summary_en: Two community centres contributed 63 older adults to this cluster trial. Investigators measured pain, sleep, constitution and tongue features at baseline and week 12.
+paper-pmid-39898556:
+  name_en: 'Nailfold capillary abnormalities as indicators of diabetic nephropathy progression: a cross-sectional study in type 2 diabetes'
+  summary_en: A cross-sectional analysis of 453 people with type 2 diabetes compared nailfold vascular features across kidney function and albuminuria groups.
+paper-pmid-39956529:
+  name_en: 'Effect of acupuncture on patients with chronic obstructive pulmonary disease: A multicenter randomized controlled trial'
+  summary_en: The authors randomised 150 people to three groups. They report a 12-week intervention and 12 weeks of follow-up, with walking distance and respiratory quality of life as primary outcomes.
+paper-pmid-40207428:
+  name_en: A Randomized, Double-Blinded, Placebo-Controlled Study of the Use of Traditional Chinese Medicine for Treating Patients With Mild/Moderate Chronic Obstructive Pulmonary Disease
+  summary_en: The multicentre blinded trial randomised 502 people and 432 completed it. The paper describes a year of treatment followed by a further year of follow-up.
+paper-pmid-40761400:
+  name_en: 'Brucea javanica oil emulsion plus supportive care for refractory advanced colorectal cancer: a pilot RCT protocol'
+  summary_en: This protocol plans two randomised groups totalling 60 participants. Progression-free survival is primary, with quality of life, overall survival and adverse events also tracked.
+paper-pmid-40890795:
+  name_en: 'Electrical acupoint stimulation for psychiatric sequelae in women victims of domestic violence: study protocol for an assessor-blind randomized controlled trial'
+  summary_en: The protocol planned to enrol 110 women who had experienced domestic violence. Both groups would receive usual care, with changes in depression scores compared at week 12.
+paper-pmid-41540402:
+  name_en: 'Perceptions and experiences of a multicomponent traditional Chinese medicine lifestyle medicine program for depression: a qualitative study'
+  summary_en: Interviews with 31 adults in Hong Kong explored their experiences of the lifestyle programme and obstacles to continuing activities in the community.
+paper-pmid-41813224:
+  name_en: 'Assistive Technologies for Pulse-Based Tele-Practice in Traditional Chinese Medicine: Two-Phase, Dual-Method Feasibility and Pilot Study'
+  summary_en: In the pilot, ten practitioners assessed pulses from 42 participants. On a five-point scale, ratings for frequency and rhythm were higher than those for width and force.
+paper-pmid-42415722:
+  name_en: 'Combining electroacupuncture and transcutaneous electrical acupoint stimulation for psychiatric disorders in women victims of domestic violence: An assessor-blinded, randomised controlled trial'
+  summary_en: Of 110 randomised participants, 101 completed the study. At week 12 the between-group difference in change on the BDI-II was −10.9 points (95% CI −16.5 to −5.4) for combined treatment versus usual care.
+paper-pmid-42425737:
+  name_en: 'Development and validation of a disease-syndrome integrated assessment model for AECOPD severity: protocol for a nationwide multicentre cross-sectional study'
+  summary_en: The authors plan a multicentre survey and will compare decision trees and neural networks using syndrome features alongside clinical measures to grade exacerbations of COPD.
+paper-pmid-42963542:
+  name_en: Explainable machine learning reveals threshold associations and distinct phenotypes linking migraine features to white matter hyperintensities in women with episodic migraine
+  summary_en: The team pooled baseline observations from two trials for 171 women. The reported R² for continuous lesion volume was 0.221 and AUC for classifying high burden was 0.801.
+paper-pmid-43162541:
+  name_en: 'Electroacupuncture for post-stroke cognitive impairment: study protocol for a multicenter randomized sham-controlled trial'
+  summary_en: Five hospitals planned to recruit 340 participants. Both arms receive needling and differ in electrical output. Three cognitive measures are compared at week 24.

@@ -2,7 +2,9 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 202 条，包括 193 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
+共 315 条，包括 306 份专业资料和 9 份在新闻栏同步列出的文件。同一文件只建一条记录。
+
+[按研究设计与入组人数查登记和关联论文](ClinicalStudies.md) · [English](ClinicalStudies_EN.md)
 
 [临床规范](#catalog-topic-1) · [标准](#catalog-topic-2) · [药典与质量规范](#catalog-topic-3) · [医保与药品目录](#catalog-topic-4) · [经典名方与制剂](#catalog-topic-5) · [古籍与医案](#catalog-topic-6) · [传承与人才](#catalog-topic-7) · [科研与项目](#catalog-topic-8) · [民族医药与国际化](#catalog-topic-9) · [药材与产业](#catalog-topic-10)
 
@@ -213,41 +215,154 @@
 
 ## 科研与项目
 
-34 条。
+147 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
+- [NCT07985380](https://clinicaltrials.gov/study/NCT07985380) · **用中西医信息预测溃疡性结肠炎病变范围** (2026) · 实际 704
+- [NCT07976761](https://clinicaltrials.gov/study/NCT07976761) · **阿尔茨海默病研究中的 AI 辅助个体化用方** (2026) · 预计 24
+- [NCT07973290](https://clinicaltrials.gov/study/NCT07973290) · **癌症随访中的脉波频谱与结局** (2026) · 实际 33
 - **国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南征求意见** (2026) — 国家中医药管理局主责的国家重点研发计划“中医药传承创新研究”重点专项2026年度项目申报指南（征求意见稿）于2026年12月初在国家科技管理信息系统公共服务平台公开征求意见，相关高校科研通知页面（中国科学技术大学2026-12-01）可核验公开公示渠道与征求意见要求。此前目录未收录。 [[中国科学技术大学通知](http://jcyx.ustc.edu.cn/2026/1202/c27507a761486/page.htm)]
+- [NCT07962760](https://clinicaltrials.gov/study/NCT07962760) · **呼气气味与心血管疾病的多模态识别** (2026) · 预计 800
 - **国家药监局药审中心发布《中药注射剂上市后研究和评价基本技术要求》和《中药注射剂上市后研究和评价申报资料要求》（2026年第58号）** (2026)（原在新闻栏） — 国家药品监督管理局药品审评中心发布《中药注射剂上市后研究和评价基本技术要求》和《中药注射剂上市后研究和评价申报资料要求》的通告（2026年第58号）。通告写明：为贯彻落实《国家药监局 国家卫生健康委 国家中医药局关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告》（2026年第112号），按照国家药监局部署，药审中心组织制定上述两份文件，… [[中国食品药品网](https://www.cnpharm.com/c/2026-11-27/1111465.shtml)] [[基本技术要求PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197188.pdf)] [[申报资料要求PDF](https://www.cnpharm.com/upload/resources/file/2026/11/27/197189.pdf)]
 - **国家药监局药审中心发布《培植牛黄研究技术指导原则》（2026年第56号）** (2026)（原在新闻栏） — 国家药品监督管理局药品审评中心发布《培植牛黄研究技术指导原则》（2026年第56号）。通告写明：为支持珍稀濒危中药材替代品的研究和开发利用，指导申请人开展培植牛黄的研究和注册，药审中心组织制定该指导原则，经国家药品监督管理局审查同意后发布，自发布之日起施行；通告落款日期为2026年11月19日。药审中心官网首页将该通告列为2026年11月24日发布。 [[中国食品药品网](https://www.cnpharm.com/c/2026-11-24/1111275.shtml)] [[指导原则PDF](https://www.cnpharm.com/upload/resources/file/2026/11/24/197098.pdf)] [[药审中心首页](https://www.cde.org.cn/)] [[药审中心通告页](https://www.cde.org.cn/main/news/viewInfoCommon/69c8f33ed4f5976c55f519a67340fce4)]
+- [NCT07901764](https://clinicaltrials.gov/study/NCT07901764) · **AI 辅助选方与多病种研究设计** (2026) · 预计 160
+- [NCT07891585](https://clinicaltrials.gov/study/NCT07891585) · **偏头痛、激光针灸与脑功能随访** (2026) · 预计 300
+- [NCT07891325](https://clinicaltrials.gov/study/NCT07891325) · **生成式 AI 辅助中医实习生临床推理教学** (2026) · 实际 38
+- [NCT07839975](https://clinicaltrials.gov/study/NCT07839975) · **腕部可穿戴设备与大学生体能评估** (2026) · 预计 120
+- [NCT07815093](https://clinicaltrials.gov/study/NCT07815093) · **结直肠筛查中的面部、舌图与呼气信息** (2026) · 预计 11,000
+- [NCT07809503](https://clinicaltrials.gov/study/NCT07809503) · **目诊信息与多囊卵巢综合征的干预评估** (2026) · 预计 210
+- [NCT07784114](https://clinicaltrials.gov/study/NCT07784114) · **中医特征能给内镜前风险评估增加多少信息** (2026) · 实际 1,500
 - **中华中医药学会中药炮制分会2026年学术年会征文通知** (2026) — 中华中医药学会发布《关于中华中医药学会中药炮制分会2026年学术年会的征文通知》（中会学术发〔2026〕237号，发布日期2026年8月21日）。会议拟定2026年11月13日—15日在昆明召开，征文涵盖特色炮制技术、民族炮制、人工智能在炮制装备中的应用、饮片产业创新等，仅收摘要。学会官网可打开通知全文。 [[中华中医药学会](https://www.cacm.org.cn/2026/08/21/40803/)]
+- [NCT07778537](https://clinicaltrials.gov/study/NCT07778537) · **过敏性鼻炎研究中的 AI 辅助超声定位** (2026) · 实际 60
+- [NCT07695103](https://clinicaltrials.gov/study/NCT07695103) · **睡眠障碍的电子脉诊与专家辨证** (2026) · 实际 201
+- [NCT07613060](https://clinicaltrials.gov/study/NCT07613060) · **冠脉血运重建后的风险模型** (2026) · 预计 600
+- [NCT07611266](https://clinicaltrials.gov/study/NCT07611266) · **结直肠腺瘤复发的多模态风险预测** (2026) · 预计 3,000
+- [NCT07459946](https://clinicaltrials.gov/study/NCT07459946) · **糖尿病肾病的多中心研究数据库** (2026) · 预计 198
+- [NCT07434076](https://clinicaltrials.gov/study/NCT07434076) · **从目诊影像研究炎症性皮肤病** (2026) · 预计 950
+- [NCT07383883](https://clinicaltrials.gov/study/NCT07383883) · **儿童哮喘的舌脉融合与肺功能** (2026) · 预计 1,000
+- [NCT07382986](https://clinicaltrials.gov/study/NCT07382986) · **慢阻肺队列中的舌、脉、面部特征** (2026) · 预计 10,000
+- [NCT07376993](https://clinicaltrials.gov/study/NCT07376993) · **新加坡的心力衰竭脉波识别研究** (2026) · 实际 60
+- [NCT07351448](https://clinicaltrials.gov/study/NCT07351448) · **银屑病的舌面图像与化验指标** (2026) · 预计 450
 - **2026年度国家自然科学基金项目指南** (2026) — 国家自然科学基金委员会发布《2026年度国家自然科学基金项目指南》专题页（项目指南栏目标注日期2026-01-19），含改革举措、申请规定、各科学部资助领域、面上/青年/地区/重点等项目类型说明及申请代码。基金委官网可打开该指南导航页。 [[国家自然科学基金委员会](https://www.nsfc.gov.cn/p1/2931/3971/3972/qy2026.html)] [[项目指南栏目](https://www.nsfc.gov.cn/p1/3381/2824/zntg.html)]
+- [NCT07335237](https://clinicaltrials.gov/study/NCT07335237) · **术后穴位干预研究中的心率变异监测** (2026) · 实际 70
+- [NCT07338396](https://clinicaltrials.gov/study/NCT07338396) · **肺癌随访中的中医证候及结局** (2026) · 预计 3,000
+- [NCT07321795](https://clinicaltrials.gov/study/NCT07321795) · **从证候和临床因素预测椎体压缩骨折** (2026) · 预计 200
+- [NCT07314151](https://clinicaltrials.gov/study/NCT07314151) · **炎症性肠病的舌诊与舌苔代谢资料** (2026) · 预计 200
 - **日本 JADER 不良事件报告库的字段与使用说明** (2026) — 从官方说明可以核对报告、药品和事件等表之间的关系。分析汉方制剂前，要先确定每一步按什么编号去重。 [[机构说明](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html)] [[使用条件](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0006.html)] [[数据结构](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0004.html)]
 - **openFDA 用药事件查询接口** (2026) — 接口说明给出报告字段和查询方式。检索草药记录时，需要保留产品原名、报告编号及版本信息。 [[机构说明](https://open.fda.gov/apis/drug/event/)] [[机构公告](https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/fda-adverse-event-monitoring-system-aems-latest-quarterly-data-files)]
 - **VigiAccess 网页与接口的查询范围** (2026) — 乌普萨拉监测中心解释了公开网页与接口在药物和事件组合查询上的差别，也说明了服务的申请方式。 [[机构说明](https://who-umc.org/vigibase-data-access/vigiaccess-api/)]
+- [NCT07308366](https://clinicaltrials.gov/study/NCT07308366) · **慢病共病人群的体质数据库与推荐系统** (2025) · 预计 195
+- [NCT07307040](https://clinicaltrials.gov/study/NCT07307040) · **融合连续血糖和中医诊断信息的管理模型** (2025) · 预计 2,000
+- [NCT07265037](https://clinicaltrials.gov/study/NCT07265037) · **中西医结合的糖尿病远程管理** (2025) · 预计 10,000
 - **《医疗卫生机构开展研究者发起的中医药临床研究管理办法》** (2025) — 国家中医药管理局印发《医疗卫生机构开展研究者发起的中医药临床研究管理办法》（国中医药科技函〔2025〕261号，成文2025年11月17日，官网发布2025年11月24日），旨在规范医疗卫生机构开展的研究者发起的中医药临床研究，完善中医药临床研究管理体系，提高研究质量。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-11-24/37303.html)] [[办法附件](http://www.natcm.gov.cn/d/file/p/2025/12-10/3f0ef0c66b3472c0c665351cdd488b2e.docx)]
-- **Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured in Summer"（NCT06777472）** (2025) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06777472，登记/启动时间 2025.07），研究主题为“Clinical Study on Reducing Exacerbations of Asthma by Lung-benefiting Moxibustion Based on "Winter Disease Cured… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06777472)]
+- [NCT07208019](https://clinicaltrials.gov/study/NCT07208019) · **卒中后认知障碍的电针研究** (2025) · 预计 340
+- [NCT07127939](https://clinicaltrials.gov/study/NCT07127939) · **眼部影像能否辅助中医体质分类** (2025) · 预计 1,024
+- [NCT07107958](https://clinicaltrials.gov/study/NCT07107958) · **电针研究中用影像系统记录舌象变化** (2025) · 实际 200
+- [NCT07048938](https://clinicaltrials.gov/study/NCT07048938) · **五行音乐研究如何记录脑电、眼动与脉象** (2025) · 预计 120
+- [NCT06997289](https://clinicaltrials.gov/study/NCT06997289) · **失眠评估中的舌脉与问卷** (2025) · 预计 120
+- [NCT06974227](https://clinicaltrials.gov/study/NCT06974227) · **辅助脉诊采集设备的一致性验证** (2025) · 实际 45
+- [NCT06967909](https://clinicaltrials.gov/study/NCT06967909) · **偏头痛预防研究中的太极、针灸与脑白质影像** (2025) · 预计 132
+- [NCT06952959](https://clinicaltrials.gov/study/NCT06952959) · **面部针刺前后的皮肤图像测量** (2025) · 实际 40
 - **《国家中医药管理局关于进一步加强中医药科研诚信建设的通知》** (2025) — 国家中医药管理局印发《关于进一步加强中医药科研诚信建设的通知》（国中医药科技函〔2025〕46号，官网发布2025年4月15日），依据《关于进一步加强科研诚信建设的若干意见》和《医学科研诚信和相关行为规范》，提出建立国家中医药管理局统筹、省级中医药主管部门负责、各类中医药科研单位共同参与的科研诚信共治机制，明确单位主体责任。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-04-15/36129.html)]
+- [NCT06918353](https://clinicaltrials.gov/study/NCT06918353) · **慢阻肺急性加重的病证结合评估** (2025) · 预计 1,500
+- [NCT06902935](https://clinicaltrials.gov/study/NCT06902935) · **四诊仪与超声图像联合评估乳腺癌风险** (2025) · 预计 1,500
+- [NCT06899490](https://clinicaltrials.gov/study/NCT06899490) · **针灸就诊人群的舌色与情绪量表** (2025) · 实际 466
+- [NCT06828679](https://clinicaltrials.gov/study/NCT06828679) · **卒中康复方案中的针灸与机器学习** (2025) · 预计 400
 - **《国家中医药管理局重点实验室管理办法》** (2025) — 国家中医药管理局印发《国家中医药管理局重点实验室管理办法》（国中医药科技函〔2024〕249号，成文2024年11月22日，官网发布2025年2月13日），为落实《中医药振兴发展重大工程实施方案》、加强中医药科技创新体系建设而制定。国家中医药管理局官网可打开通知，办法全文以附件 docx 提供。此前目录未收录。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-02-13/35839.html)]
 - **国家重点研发计划“中医药现代化”重点专项2025年度项目建议征集通知** (2025) — 国家中医药管理局科技司印发公开征集国家重点研发计划“中医药现代化”重点专项2025年度项目建议的通知（国中医药科技中医便函〔2025〕15号，成文2025年2月10日，官网2025-02-13发布）。项目建议围绕中医原创理论诠释与创新、经典与经验传承、防治疾病临床价值提升、产业关键技术攻关四大任务。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/gongzuodongtai/2025-02-13/35832.html)]
-- **Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women and the Analysis of Microstructural White Matter Alterations: a Non-inferiority Single-blind Randomized Controlled Trial（NCT06967909）** (2025) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06967909，登记/启动时间 2025.01.01），研究主题为“Effectiveness of Tai Chi and Acupuncture in the Prophylaxes of Episodic Migraine in Hong Kong Chinese Women a… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06967909)]
+- [NCT06777472](https://clinicaltrials.gov/study/NCT06777472) · **哮喘灸法研究中的年度急性发作次数** (2025) · 预计 384
+- [NCT06760351](https://clinicaltrials.gov/study/NCT06760351) · **贫血研究中的脉象与血红蛋白随访** (2025) · 实际 28
+- [NCT06754020](https://clinicaltrials.gov/study/NCT06754020) · **重症肌无力患者与对照组的舌象比较** (2024) · 预计 100
+- [NCT06738667](https://clinicaltrials.gov/study/NCT06738667) · **颞下颌关节疼痛的针灸反应预测** (2024) · 预计 48
+- [NCT06730282](https://clinicaltrials.gov/study/NCT06730282) · **已提前终止的原发性痛经研究** (2024) · 实际 200
+- [NCT06703684](https://clinicaltrials.gov/study/NCT06703684) · **糖尿病合并代谢综合征的证候分布** (2024) · 实际 470
 - **卫生健康行业人工智能应用场景参考指引** (2024) — 中医药部分列举中药审方、病案质控和名医学术传承等任务，可供设计应用调研清单。具体项目的效果需另查评估报告。 [[链接](https://www.nhc.gov.cn/guihuaxxs/c100133/202411/3dee425b8dc34f739d63483c4e5c334c/files/1733227133524_47343.pdf)]
+- [NCT06605495](https://clinicaltrials.gov/study/NCT06605495) · **用干眼研究比较个体化干预选择** (2024) · 预计 4,000
+- [NCT06525025](https://clinicaltrials.gov/study/NCT06525025) · **把医患对话、舌象和体质信息连起来** (2024) · 预计 80,000
+- [NCT06489132](https://clinicaltrials.gov/study/NCT06489132) · **慢性萎缩性胃炎的舌象特征研究** (2024) · 预计 498
 - **国家中医药管理局关于印发《中医药科技成果登记管理办法（修订）》的通知** (2024) — 国家中医药管理局于2024年5月27日印发修订后的《中医药科技成果登记管理办法》，规范中医药科研成果登记范围、审核流程、信息共享与转化应用。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2024-05-27/34152.html)]
-- **Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled Trial（NCT05799586）** (2023) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05799586，登记/启动时间 2023.08.01），研究主题为“Traditional Chinese Medicine Health Preservation Intervention for Depression: A Pilot Randomized Controlled T… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT05799586)]
-- **Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advanced Colorectal Cancer Who Failed to Receive Multi-line Treatment（NCT05897749）** (2023) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT05897749，登记/启动时间 2023.06.16），研究主题为“Clinical Study on the Effect of Brucea Javanica Oil Emulsion Injection on the Survival of Patients With Advan… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT05897749)]
+- [NCT06418191](https://clinicaltrials.gov/study/NCT06418191) · **手机应用如何记录眼疲劳人群的按压依从性** (2024) · 实际 57
+- [NCT06364670](https://clinicaltrials.gov/study/NCT06364670) · **用近红外脑成像预测耳鸣针灸反应** (2024) · 预计 500
+- [NCT06352164](https://clinicaltrials.gov/study/NCT06352164) · **克罗恩病腹痛的针灸反应预测** (2024) · 实际 55
+- [NCT06342206](https://clinicaltrials.gov/study/NCT06342206) · **缺血性脑卒中不同阶段的舌脉变化** (2024) · 预计 24
+- [NCT06173882](https://clinicaltrials.gov/study/NCT06173882) · **过敏性鼻炎灸法研究的症状和生活质量** (2023) · 预计 90
+- [NCT06129201](https://clinicaltrials.gov/study/NCT06129201) · **面向鼻咽癌筛查的舌图机器学习** (2023) · 预计 5,000
+- [NCT06078930](https://clinicaltrials.gov/study/NCT06078930) · **多中心胃癌筛查中的舌图分析** (2023) · 预计 100,000
+- [NCT05979935](https://clinicaltrials.gov/study/NCT05979935) · **用舌图区分食管胃静脉曲张风险** (2023) · 预计 1,300
+- [NCT05943483](https://clinicaltrials.gov/study/NCT05943483) · **新一代中医体质量表的研制** (2023) · 实际 1,918
+- [NCT05924308](https://clinicaltrials.gov/study/NCT05924308) · **卒中后认知障碍研究中的证候预测** (2023) · 预计 60
+- [NCT05897749](https://clinicaltrials.gov/study/NCT05897749) · **晚期结直肠癌研究中的无进展生存** (2023) · 预计 60
+- [NCT05872906](https://clinicaltrials.gov/study/NCT05872906) · **用超声影像、主观感受和脉波研究得气** (2023) · 预计 6
+- [NCT05862597](https://clinicaltrials.gov/study/NCT05862597) · **新冠后症状问卷与脉波分析** (2023) · 预计 120
+- [NCT05819151](https://clinicaltrials.gov/study/NCT05819151) · **手机舌图、自报症状与血糖指标** (2023) · 预计 4,000
+- [NCT05799586](https://clinicaltrials.gov/study/NCT05799586) · **中医养生干预与抑郁症状量表** (2023) · 实际 31
+- [NCT05745519](https://clinicaltrials.gov/study/NCT05745519) · **慢性失眠的脉诊与心率变异性** (2023) · 实际 72
+- [NCT05704127](https://clinicaltrials.gov/study/NCT05704127) · **艾灸机器人与腰痛评估** (2023) · 预计 160
+- [NCT05690737](https://clinicaltrials.gov/study/NCT05690737) · **太极训练与偏头痛的 48 周随访** (2023) · 实际 220
+- [NCT05666531](https://clinicaltrials.gov/study/NCT05666531) · **双臂血压与四诊信息的联合建模** (2022) · 预计 750
+- [NCT05641480](https://clinicaltrials.gov/study/NCT05641480) · **失智照护中的智能设备与穴位刺激** (2022) · 预计 150
+- [NCT05630248](https://clinicaltrials.gov/study/NCT05630248) · **联邦学习与滑脉、涩脉识别** (2022) · 预计 240
 - **广岛大学汉方舌诊教学研究计划** (2022) — 研究计划以专家标记和舌像训练教学系统。日期采用公告所列的研究许可日期，材料没有发布可下载的病例数据或完成后的模型。 [[链接](https://med.ethics-system.hiroshima-u.ac.jp/rinri/publish_document.aspx?ID=2375)]
-- **The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis（NCT06173882）** (2022) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT06173882，登记/启动时间 2022.08.01），研究主题为“The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06173882)]
-- **The Construction of Precision Medicine in Chinese Medicine（NCT04434924）** (2020) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT04434924，登记/启动时间 2020.06.24），研究主题为“The Construction of Precision Medicine in Chinese Medicine”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT04434924)]
+- [NCT05563090](https://clinicaltrials.gov/study/NCT05563090) · **新加坡糖尿病与糖尿病前期的数字化辨证** (2022) · 实际 171
+- [NCT05522413](https://clinicaltrials.gov/study/NCT05522413) · **脉势如何转化为可比较的数据** (2022) · 预计 100
+- [NCT05462197](https://clinicaltrials.gov/study/NCT05462197) · **五禽戏研究中的舌象与健康指标** (2022) · 实际 63
+- [NCT05434793](https://clinicaltrials.gov/study/NCT05434793) · **激光针刺研究中的脉波谐波** (2022) · 实际 199
+- [NCT05402410](https://clinicaltrials.gov/study/NCT05402410) · **手机多模态影像与门静脉高压评估** (2022) · 预计 1,000
+- [NCT05369572](https://clinicaltrials.gov/study/NCT05369572) · **舌象、胆汁反流与焦虑指标** (2022) · 预计 1,500
+- [NCT05368636](https://clinicaltrials.gov/study/NCT05368636) · **对照胃镜和病理资料研究舌象** (2022) · 预计 4,000
+- [NCT05182983](https://clinicaltrials.gov/study/NCT05182983) · **用消化道疾病舌图库建立模型** (2022) · 实际 10,690
+- [NCT05102253](https://clinicaltrials.gov/study/NCT05102253) · **经皮穴位刺激与心理症状研究** (2021) · 实际 110
+- [NCT04923763](https://clinicaltrials.gov/study/NCT04923763) · **从伸舌视频测量动态特征** (2021) · 预计 300
+- [NCT04909632](https://clinicaltrials.gov/study/NCT04909632) · **糖尿病与糖尿病前期的舌苔特征** (2021) · 实际 160
+- [NCT04877483](https://clinicaltrials.gov/study/NCT04877483) · **干眼针灸研究中的证候与泪液测量** (2021) · 预计 120
+- [NCT04861883](https://clinicaltrials.gov/study/NCT04861883) · **妊娠中晚期的桡动脉声信号** (2021) · 预计 152
+- [NCT04857736](https://clinicaltrials.gov/study/NCT04857736) · **月经期桡动脉声信号的测量** (2021) · 预计 62
+- [NCT04845360](https://clinicaltrials.gov/study/NCT04845360) · **妊娠与非妊娠人群的脉波频谱比较** (2021) · 实际 86
+- [NCT04811599](https://clinicaltrials.gov/study/NCT04811599) · **舌图与消化系统疾病识别** (2021) · 预计 2,000
+- [NCT04806256](https://clinicaltrials.gov/study/NCT04806256) · **干眼中医干预的决策支持系统** (2021) · 预计 120
+- [NCT04802252](https://clinicaltrials.gov/study/NCT04802252) · **前列腺增生研究中的桡动脉声波特征** (2021) · 预计 124
+- [NCT04799756](https://clinicaltrials.gov/study/NCT04799756) · **脉波时频特征与深度学习** (2021) · 预计 100
+- [NCT04793672](https://clinicaltrials.gov/study/NCT04793672) · **恶性肿瘤研究中的舌图数据库** (2021) · 实际 4,100
+- [NCT04747288](https://clinicaltrials.gov/study/NCT04747288) · **干眼与自身免疫病的证候和舌象观察** (2021) · 预计 1,800
+- [NCT04717661](https://clinicaltrials.gov/study/NCT04717661) · **早孕人群桡动脉声音信号研究** (2021) · 预计 152
+- [NCT04708743](https://clinicaltrials.gov/study/NCT04708743) · **中国医药大学的慢性肾病舌象研究** (2021) · 预计 400
+- [NCT04675424](https://clinicaltrials.gov/study/NCT04675424) · **重症监护中的脉象分析** (2020) · 实际 45
+- [NCT04661605](https://clinicaltrials.gov/study/NCT04661605) · **用循环神经网络分析滑脉波形** (2020) · 预计 80
+- [NCT04559958](https://clinicaltrials.gov/study/NCT04559958) · **长庚医院的慢性肾病自动舌诊研究** (2020) · 实际 120
+- [NCT04516629](https://clinicaltrials.gov/study/NCT04516629) · **生理参数与亚健康人群的中医证候** (2020) · 实际 100
+- [NCT04434924](https://clinicaltrials.gov/study/NCT04434924) · **中医体质与遗传差异的横断面研究** (2020) · 实际 600
+- [NCT04392687](https://clinicaltrials.gov/study/NCT04392687) · **从脉波图像提取滑脉特征** (2020) · 预计 60
+- [NCT04296500](https://clinicaltrials.gov/study/NCT04296500) · **韩国炎症性肠病病例的辨证决策树** (2020) · 实际 67
+- [NCT04224298](https://clinicaltrials.gov/study/NCT04224298) · **从眼白图像提取肿瘤相关特征** (2020) · 实际 1,000
+- [NCT04180514](https://clinicaltrials.gov/study/NCT04180514) · **从透析前的脉波预测低血压** (2019) · 实际 70
+- [NCT04030611](https://clinicaltrials.gov/study/NCT04030611) · **糖尿病视网膜病变研究的舌诊、脉波和问卷** (2019) · 预计 100
+- [NCT03937271](https://clinicaltrials.gov/study/NCT03937271) · **已撤回的干眼与自身免疫病舌脉研究** (2019) · 实际 0
+- [NCT03925467](https://clinicaltrials.gov/study/NCT03925467) · **膝骨关节炎研究中的即时脉波变化** (2019) · 预计 120
+- [NCT03791983](https://clinicaltrials.gov/study/NCT03791983) · **帕金森病的脉诊与运动评估** (2019) · 预计 200
 - **西贡大学越南药用植物叶片识别项目** (2019) — VINIF.2019.DA13 计划建设药用植物叶片图像和物种资料库，研究专业设备与普通相机在不同背景下的识别问题。 [[校方](https://en.sgu.edu.vn/vi/du-an-khoa-hoc-cong-nghe-cua-truong-dai-hoc-sai-gon-duoc-tai-tro-boi-vinif/)] [[基金项目](https://vinif.org/annual/vinif-2019-da13-xay-dung-mo-hinh-loai-cay-duoc-lieu-vn-dua-vao-la-cay-va-bo-co-so-du-lieu-ve-tinh-nang-cua-cac-cay-duoc-lieu/)] [[English](https://vinif.org/en/annual/vinif-2019-da13-constructing-a-database-and-developing-platforms-to-recognize-vietnamese-medicinal-plants-based-on-morphological-image/)]
+- [NCT03653182](https://clinicaltrials.gov/study/NCT03653182) · **用舌象、脉象和声音研究体质** (2018) · 实际 281
+- [NCT03501771](https://clinicaltrials.gov/study/NCT03501771) · **腰痛针灸前后的寸口脉波** (2018) · 实际 42
 - **中西药联用咨询网站上线公告** (2018) — 2018 年的公告说明咨询网站怎样整理中西药联用资料，并提供传统用药禁忌的查询入口。 [[机构说明](https://www.mohw.gov.tw/cp-2704-43040-1.html)]
-- **The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a Multicenter, Double-blind, Randomized and Placebo-controlled Trial（NCT03091634）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03091634，登记/启动时间 2017.05.06），研究主题为“The Efficacy and Safety of the Xue-Fu-Zhu-Yu Capsule in Treating qi Stagnation and Blood Stasis Syndrome: a M… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03091634)]
-- **Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Controlled Trial（NCT03169504）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT03169504，登记/启动时间 2017.05），研究主题为“Effect of Acupuncture on Patients With Chronic Obstructive Pulmonary Disease: a Multi-center, Randomized, Contro… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT03169504)]
-- **Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study（NCT02996604）** (2017) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02996604，登记/启动时间 2017.01），研究主题为“Acupuncture for Functional Dyspepsia: a Functional Magnetic Resonance Imaging (fMRI) Study”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02996604)]
-- **Acupuncture for Diabetic Gastroparalysis: a Randomized Controlled Trial（NCT02594397）** (2015) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02594397，登记/启动时间 2015.12），研究主题为“Acupuncture for Diabetic Gastroparalysis: a Randomized Controlled Trial”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02594397)]
-- **Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke（NCT01806233）** (2013) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT01806233，登记/启动时间 2013.03），研究主题为“Lu' Acupuncture and Moxibustion Treatment on Ischemic Stroke”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT01806233)]
-- **Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement（NCT02087462）** (2012) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT02087462，登记/启动时间 2012.01），研究主题为“Electroacupuncture for Sciatica Due to Intervertebral Disc Displacement”。 [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT02087462)]
-- **Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicine Treatment and Application（NCT01486186）** (2011) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT01486186，登记/启动时间 2011.12），研究主题为“Detection and Intervention on Mild/Moderate Chronic Obstructive Pulmonary Disease by Traditional Chinese Medicin… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT01486186)]
-- **Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life in Patients With Advanced Cancer（NCT00964314）** (2009) — ClinicalTrials.gov 注册的中医药/针灸临床试验（NCT00964314，登记/启动时间 2009.02），研究主题为“Prospective Study With RCT Designed for Evaluation of TCM Five Elements Music Therapy Improving Quality of Life… [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT00964314)]
+- [NCT03274908](https://clinicaltrials.gov/study/NCT03274908) · **用电子病历研究中医内科证候** (2017) · 预计 2,000,000
+- [NCT03258216](https://clinicaltrials.gov/study/NCT03258216) · **上消化道疾病的自动舌诊指标** (2017) · 实际 134
+- [NCT03199495](https://clinicaltrials.gov/study/NCT03199495) · **急腹症电针研究的舌脉记录** (2017) · 实际 60
+- [NCT03187782](https://clinicaltrials.gov/study/NCT03187782) · **痛经期间的桡动脉脉波测量** (2017) · 实际 15
+- [NCT03169504](https://clinicaltrials.gov/study/NCT03169504) · **慢阻肺针灸研究中的步行距离** (2017) · 预计 150
+- [NCT03091634](https://clinicaltrials.gov/study/NCT03091634) · **气滞血瘀证的多中心安慰剂对照研究** (2017) · 实际 120
+- [NCT03005301](https://clinicaltrials.gov/study/NCT03005301) · **智能电针仪与颈痛评分** (2016) · 实际 160
+- [NCT02996604](https://clinicaltrials.gov/study/NCT02996604) · **功能性消化不良针灸研究的症状与影像** (2016) · 实际 105
+- [NCT02594397](https://clinicaltrials.gov/study/NCT02594397) · **糖尿病胃轻瘫的针灸研究** (2015) · 预计 210
+- [NCT02564913](https://clinicaltrials.gov/study/NCT02564913) · **糖尿病人群的舌诊与微循环影像** (2015) · 实际 250
+- [NCT02547545](https://clinicaltrials.gov/study/NCT02547545) · **乳腺癌化疗后风险预测中的辨证信息** (2015) · 预计 795
+- [NCT02442076](https://clinicaltrials.gov/study/NCT02442076) · **用影像观察皮肤与针体振动** (2015) · 预计 10
+- [NCT02346682](https://clinicaltrials.gov/study/NCT02346682) · **抑郁症的中医分型与脑影像** (2015) · 预计 75
+- [NCT02087462](https://clinicaltrials.gov/study/NCT02087462) · **椎间盘相关坐骨神经痛的电针研究** (2014) · 预计 324
+- [NCT01864837](https://clinicaltrials.gov/study/NCT01864837) · **舌诊仪对舌苔厚度的测量** (2013) · 预计 60
+- [NCT01806233](https://clinicaltrials.gov/study/NCT01806233) · **陆氏针灸与缺血性脑卒中康复** (2013) · 预计 120
+- [NCT01486186](https://clinicaltrials.gov/study/NCT01486186) · **轻中度慢阻肺的中医药研究登记** (2011) · 预计 504
+- [NCT00964314](https://clinicaltrials.gov/study/NCT00964314) · **五行音乐与晚期肿瘤患者生活质量** (2009) · 实际 146
 - **中西药联用警示系统项目 CCMP96-RD-020** (2007) — 项目登记列出医院如何建设中西药联用提示机制，记录林圣兴、谢庆良等参与者。 [[机构说明](https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020)]
+- [NCT00357838](https://clinicaltrials.gov/study/NCT00357838) · **月经周期不同阶段的舌象与脉波记录** (2006) · 入组数未填
 - **中西药交互作用资讯网** (2004) — 校方介绍了从 2004 年起整理中西药联用文献的历程，记录 2008 年和 2011 年的扩充及专业人员参与的讨论。 [[机构说明](https://dhi.cmu.edu.tw/info/)]
 
 <a name="catalog-topic-9"></a>

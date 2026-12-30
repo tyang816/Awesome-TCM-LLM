@@ -33,6 +33,10 @@ GENERATED_FILES = (
     ROOT / "wiki" / "Benchmarks.md",
     ROOT / "wiki" / "People.md",
     ROOT / "wiki" / "Expert.md",
+    ROOT / "wiki" / "ClinicalStudies.md",
+    ROOT / "wiki" / "ClinicalStudies_EN.md",
+    ROOT / "data" / "citations" / "registered-studies.ris",
+    ROOT / "data" / "citations" / "registered-studies.bib",
     ROOT / "wiki" / "News.md",
     ROOT / "wiki" / "Surveys.md",
     ROOT / "wiki" / "Patents.md",
@@ -332,6 +336,98 @@ def person_alias_matches(item: dict, target: dict | None) -> bool:
     return bool(name) and name == " ".join(str(target.get("name") or "").split()).casefold()
 
 
+def validate_study_references(items: list[dict], errors: list[str]) -> None:
+    """Validate provenance and both directions of each registration citation."""
+    active = build_readme.published(items)
+    by_nct = {}
+    for x in active:
+        key = x.get("id")
+        reg = x.get("clinical_registry")
+        if reg is None:
+            if "study-registry" in (x.get("tags") or []) or (
+                    x.get("type") == "expert" and x.get("venue") == "ClinicalTrials.gov"):
+                errors.append(f"{key}: missing study registration")
+            continue
+        if not isinstance(reg, dict):
+            errors.append(f"{key}: invalid study registration")
+            continue
+        nct = reg.get("nct")
+        if not isinstance(nct, str) or not re.fullmatch(r"NCT[0-9]{8}", nct) or nct in by_nct:
+            errors.append(f"{key}: invalid or duplicate NCT")
+            continue
+        by_nct[nct] = x
+        url = "https://clinicaltrials.gov/study/" + nct
+        if (x.get("venue") != "ClinicalTrials.gov" or x.get("type") != "expert"
+                or (x.get("links") or {}).get("ClinicalTrials.gov") != url):
+            errors.append(f"{key}: study source must match NCT")
+        first, last = reg.get("first_posted"), reg.get("last_update_posted")
+        try:
+            if (date.fromisoformat(first) > date.fromisoformat(last)
+                    or date.fromisoformat(last) > date.fromisoformat(x["verified_at"])
+                    or first.replace("-", ".") != x.get("date") or str(x.get("year")) != first[:4]):
+                errors.append(f"{key}: use first posting as the catalogue date")
+        except (ValueError, KeyError, TypeError):
+            errors.append(f"{key}: invalid posting history")
+        tags = x.get("tags") or []
+        obs = reg.get("study_type") == "OBSERVATIONAL"
+        allocation = reg.get("allocation")
+        if (reg.get("study_type") not in ("OBSERVATIONAL", "INTERVENTIONAL")
+                or allocation not in ((None,) if obs else ("RANDOMIZED", "NON_RANDOMIZED", "NA"))
+                or ("rct" in tags) != (allocation == "RANDOMIZED")
+                or ("clinical-trial" in tags) == obs or ("observational-study" in tags) != obs):
+            errors.append(f"{key}: design, allocation and tags must agree")
+        ai = reg.get("ai_mention")
+        if ((reg.get("scope") == "ai-described") != (ai in ("title", "description", "intervention", "outcome"))
+                or ("ai-keyword" in tags) != (ai == "keywords") or reg.get("scope") not in tags):
+            errors.append(f"{key}: check method description and tags")
+        n = reg.get("enrollment")
+        if n is not None and (not isinstance(n, dict) or type(n.get("count")) is not int
+                              or n["count"] < 0 or n.get("type") not in ("ESTIMATED", "ACTUAL")):
+            errors.append(f"{key}: mark enrolment actual or estimated, or use null for missing")
+    for x in active:
+        link = x.get("study_citation")
+        key = x.get("id")
+        if link is None:
+            if "registered-study" in (x.get("tags") or []):
+                errors.append(f"{key}: missing citation locator")
+            continue
+        if not isinstance(link, dict) or not isinstance(link.get("nct"), str):
+            errors.append(f"{key}: malformed study citation")
+            continue
+        target = by_nct.get(link["nct"])
+        if (not target or target["id"] not in (x.get("related_ids") or [])
+                or key not in (target.get("related_ids") or [])
+                or (x.get("links") or {}).get("ClinicalTrials.gov") != "https://clinicaltrials.gov/study/" + link["nct"]):
+            errors.append(f"{key}: study citation requires reciprocal links to the same registration")
+        links = x.get("links") or {}
+        more = link.get("additional_ncts", [])
+        if not isinstance(more, list) or not all(isinstance(k, str) for k in more):
+            errors.append(f"{key}: invalid list of additional registrations")
+            continue
+        for nct in more:
+            other = by_nct.get(nct)
+            if (not other or nct == link["nct"] or more.count(nct) > 1
+                    or "https://clinicaltrials.gov/study/" + nct not in links.values()
+                    or other["id"] not in (x.get("related_ids") or [])
+                    or key not in (other.get("related_ids") or [])):
+                errors.append(f"{key}: additional study requires a distinct reciprocal registration")
+        if (not x.get("pmid") or not x.get("doi") or not links.get("DOI")
+                or links.get("PubMed") != f"https://pubmed.ncbi.nlm.nih.gov/{x.get('pmid')}/"
+                or not link.get("evidence_url") or link.get("evidence_url") not in links.values()):
+            errors.append(f"{key}: give the paper and a source for the NCT")
+        if link.get("location") in ("abstract", "trial-registration"):
+            if link.get("evidence_url") != links.get("PubMed"):
+                errors.append(f"{key}: cite the PubMed record for its abstract or registration field")
+        elif link.get("location") == "publisher-methods":
+            if not re.fullmatch(r"https://www\.sciencedirect\.com/science/article/pii/[A-Za-z0-9]+", str(link.get("evidence_url"))):
+                errors.append(f"{key}: expected the publisher article containing the identifier")
+        elif not re.fullmatch(r"https://pmc\.ncbi\.nlm\.nih\.gov/articles/PMC[0-9]+/", str(link.get("evidence_url"))):
+            errors.append(f"{key}: full text locator requires the article")
+        if ((link.get("role") == "plan") != ("protocol" in (x.get("tags") or []))
+                or (link.get("role") == "plan") != (x.get("document_type") == "Study protocol")):
+            errors.append(f"{key}: keep protocols separate from analyses")
+
+
 def validate_source_status(item: dict, errors: list[str]) -> None:
     """Keep a study plan distinct from results and an early release from an issue."""
     label = item.get("id", "?")
@@ -478,7 +574,13 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         ROOT / "wiki" / "Patents_EN.md": build_readme.build_wiki_patents(buckets, "en", i18n),
         ROOT / "wiki" / "Papers.md": build_readme.build_wiki_papers(buckets),
         ROOT / "wiki" / "Courses.md": build_readme.build_wiki_courses(buckets),
+        ROOT / "wiki" / "ClinicalStudies.md": build_readme.study_guide(buckets),
+        ROOT / "wiki" / "ClinicalStudies_EN.md": build_readme.study_guide(buckets, "en", i18n),
     }
+    index = build_readme.catalog_index(buckets)
+    keys = build_readme.study_paper_ids(index)
+    for ext, content in zip(("ris", "bib"), build_readme.journal_bibliography(index, keys)):
+        expected[ROOT / "data" / "citations" / f"registered-studies.{ext}"] = content
     for page in (ROOT / "wiki" / "QuickFind.md", ROOT / "wiki" / "Topics.md"):
         width = 0
         for number, line in enumerate(expected[page].splitlines(), 1):
@@ -529,6 +631,7 @@ def main() -> int:
 
     validate_publications(items, errors)
     validate_related_ids(items, errors)
+    validate_study_references(items, errors)
     validate_kyoto_records(items, errors)
     item_ids = set(ids)
     missing_i18n = sorted(
@@ -591,7 +694,8 @@ def main() -> int:
             f"meta.updated_at is {actual_updated!r}; expected latest verified_at {expected_updated!r}"
         )
 
-    validate_generated_outputs(catalog, i18n, errors)
+    if not errors:
+        validate_generated_outputs(catalog, i18n, errors)
 
     if errors:
         print("Catalog validation failed:", file=sys.stderr)

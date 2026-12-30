@@ -5,6 +5,60 @@ import unittest
 import build_readme
 from validate_catalog import valid_isbn, validate_book_identifiers, validate_source_status
 from validate_catalog import validate_kyoto_records, validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
+from validate_catalog import validate_study_references
+
+
+class RegistrationLinks(unittest.TestCase):
+    def setUp(self):
+        self.reg = dict(nct="NCT00000123", study_type="OBSERVATIONAL", allocation=None,
+                        first_posted="2022-01-05", last_update_posted="2023-01-05",
+                        enrollment={"count": 0, "type": "ACTUAL"}, ai_mention="keywords",
+                        scope="digital-measurement")
+        self.url = "https://clinicaltrials.gov/study/NCT00000123"
+        self.record = dict(id="study", type="expert", venue="ClinicalTrials.gov", year=2022,
+                           verified_at="2024-01-01", date="2022.01.05", status="published",
+                           tags=["study-registry", "observational-study", "digital-measurement", "ai-keyword"],
+                           links={"ClinicalTrials.gov": self.url}, clinical_registry=self.reg,
+                           related_ids=["article"])
+        abstract = "https://pubmed.ncbi.nlm.nih.gov/1234/"
+        self.article = dict(id="article", type="resource", status="published", verified_at="2024-01-01",
+                            tags=["registered-study", "protocol"], document_type="Study protocol",
+                            doi="10.1234/paper", pmid="1234", related_ids=["study"],
+                            study_citation=dict(nct=self.reg["nct"], role="plan",
+                                                evidence_url=abstract, location="abstract"),
+                            links={"DOI": "https://doi.org/10.1234/paper", "PubMed": abstract,
+                                   "ClinicalTrials.gov": self.url})
+
+    def problems(self, *items):
+        errors = []
+        validate_study_references(list(items), errors)
+        return errors
+
+    def test_missing_and_zero_are_distinct(self):
+        self.assertFalse(self.problems(self.record, self.article))
+        self.assertEqual(build_readme.study_size(self.reg, "zh"), "实际 0")
+        self.assertEqual(build_readme.study_size({"enrollment": None}, "en"), "Enrolment missing")
+        self.assertIn("预计", build_readme.study_size({"enrollment": {"type": "ESTIMATED", "count": 75}}, "zh"))
+
+    def test_design_and_dates(self):
+        self.assertTrue(self.problems(self.record, dict(self.record, id="other")))
+        for patch in [{"allocation": "RANDOMIZED"}, {"scope": "ai-described"},
+                      {"ai_mention": "title"}, {"enrollment": {"count": 10}},
+                      {"enrollment": {"type": "ACTUAL", "count": -2}},
+                      {"first_posted": "2022-01-06"}, {"last_update_posted": "2024-01-02"}]:
+            with self.subTest(patch=patch):
+                self.assertTrue(self.problems(dict(self.record, clinical_registry=dict(self.reg, **patch))))
+        self.assertTrue(self.problems(dict(self.record, tags=self.record["tags"] + ["rct"])))
+
+    def test_citations_need_source_and_reciprocal_links(self):
+        self.assertTrue(self.problems(self.record, dict(self.article, related_ids=[])))
+        self.assertTrue(self.problems(dict(self.record, related_ids=[]), self.article))
+        for patch in [{"nct": "NCT12345678"}, {"role": "trial"}, {"location": "ethics"},
+                      {"evidence_url": self.url}, {"additional_ncts": ["NCT00000123"]},
+                      {"additional_ncts": ["NCT00000988"]}]:
+            with self.subTest(patch=patch):
+                citation = dict(self.article["study_citation"], **patch)
+                self.assertTrue(self.problems(self.record, dict(self.article, study_citation=citation)))
 
 
 class SourceStatus(unittest.TestCase):

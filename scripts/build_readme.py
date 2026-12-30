@@ -1551,6 +1551,11 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
         if path == "news":
             site = f"[{t('专利', 'Patents')}]({portal}/patents/) · [{t('新闻', 'News')}]({portal}/news/)"
         lines.append(f"| **{label}** | {links} | {site} |")
+    if any(x.get("clinical_registry") for x in buckets.get("expert", [])):
+        guide = f"{portal}/{t('', 'en/')}topics/study-registrations/"
+        title = t("核查临床研究", "Check studies")
+        links = f"[{t('登记号、方案与论文', 'Registrations and papers')}](wiki/ClinicalStudies{t('', '_EN')}.md)"
+        lines.insert(3, f"| **{title}** | {links} | [{t('对读样本与时间', 'Compare samples and dates')}]({guide}) |")
     jumps = [f"[{t(cn, en)} {len(group)}](wiki/Topics.md#catalog-topic-{i})"
              for i, ((_, cn, en), group) in enumerate(zip(RESEARCH_TOPICS, topic_groups(buckets)), 1)]
     lines += ["", t("**按研究方向**", "**Topics**") + " · " + " · ".join(jumps)]
@@ -2385,6 +2390,12 @@ def build_person_section(people: list[dict], lang: str) -> list[str]:
 
 def format_expert_line(entry: dict, lang: str) -> str:
     year = entry.get("year", "")
+    if registration := entry.get("clinical_registry"):
+        number = registration["nct"]
+        label = display_name(entry, lang)
+        url = entry["links"]["ClinicalTrials.gov"]
+        size = study_size(registration, lang)
+        return f"- [{number}]({url}) · **{label}** ({year}) · {size}"
     if entry.get("holding_ids"):
         year = f"馆藏核查 {year}" if lang == "zh" else f"Catalogue checked {year}"
     if lang == "en":
@@ -2472,6 +2483,153 @@ def render_catalog_page(lines: list[str], lang: str = "zh") -> str:
     return "\n".join(output).rstrip() + "\n\n" + navigation + "\n"
 
 
+STUDY_SCOPES = {
+    "ai-described": ("AI 方法与应用", "AI methods and applications"),
+    "prediction-association": ("预测与关联分析", "Prediction and association"),
+    "digital-measurement": ("数字采集与测量", "Digital measurement"),
+    "study-design": ("研究设计对照", "Study design comparisons"),
+}
+STUDY_ROLES = {
+    "plan": ("方案", "Protocol"), "model": ("模型评估", "Model evaluation"),
+    "device": ("设备验证", "Device evaluation"), "trial": ("试验报告", "Trial report"),
+    "obs": ("观察分析", "Observational analysis"), "nested": ("巢式分析", "Nested study"),
+    "qual": ("访谈", "Interviews"), "prognosis": ("预后分析", "Prognosis"),
+}
+STUDY_STATES = {
+    "COMPLETED": "已完成", "RECRUITING": "招募中", "NOT_YET_RECRUITING": "尚未招募",
+    "UNKNOWN": "状态不明", "ACTIVE_NOT_RECRUITING": "进行中，停止招募", "WITHDRAWN": "入组前撤回",
+    "TERMINATED": "提前终止", "SUSPENDED": "已暂停", "ENROLLING_BY_INVITATION": "邀请入组",
+}
+STUDY_LOCATIONS = {
+    "publisher-methods": ("期刊正文方法", "Publisher methods"),
+    "abstract": ("摘要", "Abstract"), "ethics": ("伦理声明", "Ethics"),
+    "trial-registration": ("登记栏", "Registration"), "methods": ("方法", "Methods"),
+    "study-design": ("研究设计", "Study design"), "parent-study": ("原试验出处", "Parent study"),
+}
+
+
+def study_paper_ids(index: dict[str, dict]) -> tuple[str, ...]:
+    def order(key):
+        row = index[key]
+        link = row["study_citation"]
+        return link["nct"], link["role"] != "plan", row["year"], key
+
+    return tuple(sorted((k for k, x in index.items() if x.get("study_citation")), key=order))
+
+
+def study_size(info: dict, lang: str) -> str:
+    value = info.get("enrollment") or {}
+    if value.get("count") is None:
+        return "入组数未填" if lang == "zh" else "Enrolment missing"
+    label = {"ACTUAL": ("实际", "Actual"), "ESTIMATED": ("预计", "Target")}[value["type"]]
+    return f"{label[lang == 'en']} {value['count']:,}"
+
+
+def study_guide(buckets: dict, lang: str = "zh", i18n: dict | None = None) -> str:
+    """Keep each NCT in one section. A paper citing an NCT need not report its main results."""
+    zh = lang == "zh"
+    def t(cn, en):
+        return cn if zh else en
+
+    index = catalog_index(buckets)
+    studies = [x for x in index.values() if x.get("clinical_registry")]
+    papers = study_paper_ids(index)
+    by_study = defaultdict(list)
+    for key in papers:
+        paper = index[key]
+        link = paper["study_citation"]
+        for nct in [link["nct"]] + link.get("additional_ncts", []):
+            by_study[nct].append(paper)
+    data = [x["clinical_registry"] for x in studies]
+    plans = sum(index[k]["study_citation"]["role"] == "plan" for k in papers)
+    obs = sum(c["study_type"] == "OBSERVATIONAL" for c in data)
+    rct = sum(c["allocation"] == "RANDOMIZED" for c in data)
+    checked = max((row["verified_at"] for row in studies), default="")
+    root = DEFAULT_PORTAL.rstrip("/") + t("", "/en")
+    lines = [
+        t("# 从临床研究登记查到论文", "# From study registrations to papers"),
+        "",
+        t("中文 · [English](ClinicalStudies_EN.md) · [论文](Papers.md)", "[中文](ClinicalStudies.md) · English · [Papers](Papers_EN.md)")
+        + f" · [{t('站内对读', 'Compare on TCMLM')}]({root}/topics/study-registrations/)"
+        + " · [RIS](../data/citations/registered-studies.ris) · [BibTeX](../data/citations/registered-studies.bib)",
+        "",
+        t(f"**{len(data)} 个登记号**，包括 {obs} 项观察性研究和 {len(data) - obs} 项干预性研究，其中 {rct} 项标明随机分组。"
+          f"已核实 {len(by_study)} 个登记号对应的 {len(papers)} 篇论文，其中 {plans} 篇为方案。最近核查于 {checked}。",
+          f"**{len(data)} registrations** covering {obs} observational and {len(data) - obs} interventional studies, "
+          f"with {rct} marked randomised. We checked {len(papers)} papers citing {len(by_study)} identifiers, including {plans} protocols. Latest check on {checked}."),
+        "",
+        t("按登记号查方案和分析。首列给出首次公开日，状态取自该记录最近一次更新。预计数、实际入组数和论文分析人数分别记录。"
+          "论文栏中的横线表示暂未核实关联。研究计划、设备测量或 AI 应用说明都不能单独证明临床效果。",
+          "Find a protocol and its analyses by NCT. Each row gives the first public posting and status at the last registry update. "
+          "Separate targets, reported enrolment and samples analysed. A dash means no link has been verified. A plan or AI mention alone cannot establish clinical benefit."),
+        "",
+        t("只有题名、研究说明、干预或结局直接提到 AI 方法的登记才列入第一组。仅在关键词出现的另作标记。"
+          "点击登记号看最新记录，点击文献类型查论文。只引用编号且样本关系不清的另行提示。",
+          "The first group requires AI or a method named in the title, description, intervention or outcomes. "
+          "Keyword-only mentions are marked separately. Choose an NCT for the current record and a publication type for the paper. Identifier-only matches are flagged."),
+        "",
+    ]
+    for scope, heading in STUDY_SCOPES.items():
+        section = [x for x in studies if x["clinical_registry"]["scope"] == scope]
+        if not section:
+            continue
+        section.sort(key=lambda x: x["clinical_registry"]["nct"], reverse=True)
+        lines += [
+            f"## {t(*heading)} ({len(section)})", "",
+            t("| 首次公开 | 研究内容 | 设计与入组 | 登记状态 | 关联论文 |",
+              "| First posted | Study | Design and enrolment | Registry status | Linked papers |"),
+            "| --- | --- | --- | --- | --- |",
+        ]
+        for x in section:
+            row = x if zh else apply_i18n(x, i18n or {})
+            c = row["clinical_registry"]
+            nct = c["nct"]
+            first = f"[{nct}]({row['links']['ClinicalTrials.gov']})<br>{c['first_posted']}"
+            title = row["title_zh"] if zh else row["summary_en"]
+            if c.get("ai_mention") == "keywords":
+                title += t("（AI 仅见关键词）", " (AI keyword only)")
+            design = {
+                None: ("观察", "Observational"), "NA": ("干预，分组不适用", "Intervention, allocation N/A"),
+                "RANDOMIZED": ("随机干预", "Randomised"), "NON_RANDOMIZED": ("非随机干预", "Nonrandomised"),
+            }[c["allocation"]]
+            subject = t(*design) + "<br>" + study_size(c, lang)
+            state = c["overall_status"]
+            status = t(STUDY_STATES[state], state.replace("_", " ").capitalize())
+            cells = []
+            for paper in by_study[nct]:
+                citation = paper["study_citation"]
+                role = t(*STUDY_ROLES[citation["role"]])
+                if citation.get("link_scope") == "identifier-only":
+                    role = t("仅引用编号", "Identifier only")
+                cells.append(f"[{role} {paper['year']}]({citation['evidence_url']})")
+            refs = "<br>".join(cells) or "—"
+            lines.append(f"| {first} | {title.replace('|', '&#124;')} | {subject} | {status}<br>{c['last_update_posted']} | {refs} |")
+        lines.append("")
+    lines += [t("## 论文和原文位置", "## Papers and source locations"), "",
+              t("按登记号排列。同一登记号可能对应多篇论文，一篇论文也可合用多项研究。导出时每篇只保留一次。可从上方导出期刊题录。",
+                "Grouped by NCT. Check for overlapping samples before pooling. Papers combining several studies appear once in the exports. Citation downloads above contain the journal records."), ""]
+    for key in papers:
+        row = index[key] if zh else apply_i18n(index[key], i18n or {})
+        link = row["study_citation"]
+        role = t(*STUDY_ROLES[link["role"]])
+        name = display_name(row, lang)
+        locate = t(*STUDY_LOCATIONS[link["location"]])
+        note = t(" · 样本关系待核", " · Cohort link unresolved") if link.get("link_scope") else ""
+        text = row["summary_zh" if zh else "summary_en"]
+        identifiers = " / ".join([link["nct"]] + link.get("additional_ncts", []))
+        lines += [f"- **{identifiers} · {role} · {row['year']}** [{name}]({row['links']['DOI']})"
+                  f" · [{locate}]({link['evidence_url']}) · [PMID {row['pmid']}]({row['links']['PubMed']}){note}"
+                  + (f" · {link['other_id']}" if link.get("other_id") else ""), f"  {text}", ""]
+    lines += [t("## 来源和范围", "## Sources and scope"), "",
+              t("选录涉及中医药研究的公开登记，不覆盖所有注册平台。个人数据共享意向不等同于获取许可。"
+                "查看[检索记录与入选条件](../data/research/2026-12-30-study-registrations.md)。",
+                "Selected public records across topics in Chinese medicine. Registry coverage is partial. A sharing plan does not grant access. "
+                "See [searches and inclusion criteria](../data/research/2026-12-30-study-registrations.md)."),
+              "", "[ClinicalTrials.gov](https://clinicaltrials.gov/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/) · "
+              "[Europe PMC](https://europepmc.org/) · [Crossref](https://www.crossref.org/)", ""]
+    return render_catalog_page(lines, lang)
+
+
 def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> str:
     experts = list(buckets.get("expert") or [])
     related = related_news_by_expert_section(all_items or [])
@@ -2492,6 +2650,8 @@ def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | No
         "同一文件只建一条记录。",
         "",
     ]
+    if any(x.get("clinical_registry") for x in experts):
+        lines.extend(["[按研究设计与入组人数查登记和关联论文](ClinicalStudies.md) · [English](ClinicalStudies_EN.md)", ""])
     for sec in sections:
         rows = by_section[sec]
         rows.sort(
@@ -3383,8 +3543,8 @@ def build_wiki_papers(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
     lines = [
         "# 论文与研究工具" if zh else "# Papers and research tools",
         "",
-        ("中文 · [English](Papers_EN.md) · [综述](Surveys.md) · [模型](Models.md)"
-         if zh else "[中文](Papers.md) · English · [Reviews](Surveys.md) · [Models](Models.md)"),
+        ("中文 · [English](Papers_EN.md) · [综述](Surveys.md) · [模型](Models.md) · [登记与论文](ClinicalStudies.md)"
+         if zh else "[中文](Papers.md) · English · [Reviews](Surveys.md) · [Models](Models.md) · [Study registrations](ClinicalStudies_EN.md)"),
         "",
         (f"目录有 {total:,} 条论文和工具记录。先选方向，再按年份查看题名、出处与链接。综述单列，论文和配套代码可能各有一条记录。"
          if zh else f"Browse {total:,} paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records."),
@@ -3484,6 +3644,8 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "Benchmarks.md": build_wiki_benchmarks(buckets),
         "People.md": build_wiki_people(buckets),
         "Expert.md": build_wiki_expert(buckets, all_items),
+        "ClinicalStudies.md": study_guide(buckets),
+        "ClinicalStudies_EN.md": study_guide(buckets, "en", i18n),
         "News.md": build_wiki_news(buckets),
         "Surveys.md": build_wiki_surveys(buckets),
         "Patents.md": build_wiki_patents(buckets),
@@ -3523,6 +3685,10 @@ def main() -> None:
     index = {item["id"]: item for item in payload["items"]}
     for extension, content in zip(("ris", "bib"), journal_bibliography(index, EVALUATION_READING_IDS)):
         path = ROOT / f"data/citations/evaluation-units.{extension}"
+        path.write_text(content, encoding="utf-8", newline="\n")
+    study_refs = journal_bibliography(index, study_paper_ids(index))
+    for extension, content in zip(("ris", "bib"), study_refs):
+        path = ROOT / f"data/citations/registered-studies.{extension}"
         path.write_text(content, encoding="utf-8", newline="\n")
     refs = journal_bibliography(index, FOUR_EXAM_READING_IDS)
     for extension, content in zip(("ris", "bib"), refs):
