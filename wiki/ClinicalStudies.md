@@ -240,7 +240,7 @@
   作者报告 92 人随机分入三组，比较一次干预前后的疼痛与膝关节活动范围，同时测量寸口脉波。
 
 - **NCT04559958 · 观察分析 · 2023** [Tongue diagnosis index of chronic kidney disease](https://doi.org/10.1016/j.bj.2022.02.001) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC10104955/) · [PMID 35158075](https://pubmed.ncbi.nlm.nih.gov/35158075/)
-  这项横断面研究分析 117 人的八项舌象特征。对照组 16 人，非透析慢性肾病组 38 人，终末期肾病组 63 人。
+  研究用自动舌诊系统分析 117 人的八项舌象特征，分别比较对照、非透析慢性肾病和终末期肾病三组。横断面资料只能说明当时的组间差异。
 
 - **NCT04708743 · 方案 · 2021** [The tongue features associated with chronic kidney disease](https://doi.org/10.1097/md.0000000000025037) · [摘要](https://pubmed.ncbi.nlm.nih.gov/33655979/) · [PMID 33655979](https://pubmed.ncbi.nlm.nih.gov/33655979/)
   这份方案把舌形、舌色、齿痕、裂纹等九项特征列为比较对象，拟分析慢性肾病组与健康组的差异。

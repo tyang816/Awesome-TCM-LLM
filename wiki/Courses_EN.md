@@ -4,7 +4,7 @@
 
 [中文](Courses.md) · [Compare AI courses](https://tcmlm.cn/en/topics/ai-courses/) · [Getting started](Getting-Started_EN.md)
 
-222 source records. The date is qualified for 196 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
+223 source records. The date is qualified for 197 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
 
 [Source notes and open questions](../data/research/2026-12-30-course-catalogue.md) · Names retain their original spelling.
 
@@ -12,11 +12,11 @@ Select a title to open its source. Publication and verification dates do not est
 
 For dates, providers, named staff and available hour breakdowns, look for <code>course_info</code> in the [public catalogue](../data/catalog.json).
 
-[AI and data science (20)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (32)](#catalog-topic-9) · [Other teaching materials (9)](#catalog-topic-10)
+[AI and data science (21)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (32)](#catalog-topic-9) · [Other teaching materials (9)](#catalog-topic-10)
 
 <a name="catalog-topic-1"></a>
 
-## AI and data science (20)
+## AI and data science (21)
 
 **To compare LLM curricula**, start with the two Anhui programmes and the Nanjing project combining language and vision. **For data skills**, follow the Korean series from SQL to Python to decision support. The terminology and data settings of Korean and Chinese medicine differ.
 
@@ -27,6 +27,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 | [2026 admissions guide to the microprogramme in intelligent Chinese medicine](https://xxgc.ahtcm.edu.cn/info/1571/57553.htm)<br>Anhui University of Chinese Medicine | Microprogramme<br>Document date 2026-03-11<br>240 hours, added from rows | Five courses span three terms. The second covers data processing and Python, followed by medical imaging and a 64-hour course on using large models in Chinese medicine. |
 | [AI for Chinese medicine](https://xxy.hbucm.edu.cn/info/1431/13322.htm)<br>Hubei University of Chinese Medicine | Microprogramme<br>Document date 2025-07-02 | The plan pairs machine learning for Chinese medicine with sensing, medical knowledge graphs and a practical project. Five subjects total 176 hours and 11 credits across the two terms shown for 2026. |
 | [Specialized Korean Medicine Data Analysis and Clinical Decision Support System Applications](https://www.kmooc.kr/view/course/detail/21471)<br>Daegu Haany University<br>한의학 특화 데이터 분석 및 임상 의사결정 시스템 응용 | MOOC series<br>21471<br>Listed term 2026-11-01 to 2026-12-31 | Week 2 covers Sasang constitution and pattern data, week 5 symptom narratives and week 6 clinical decision support. Compare structured fields, free text and the output of a decision support system. |
+| [Plans for AI-assisted Chinese medicine research at Shanghai University of Traditional Chinese Medicine (slides 39–40)](https://www.shutcm.edu.cn/xxgcxjpxsd/2023/0629/c6987a154091/page.htm)<br>以中医药传承创新发展，推进健康中国建设<br>Speaker 葛广波 | Lecture notice<br>Scheduled lecture 2023-06-16 | Pages 39–40 introduce a 2023 research team and its plans to combine diagnostic data, build a knowledge graph and develop a research platform for Chinese medicine. |
 | [Language models and their applications in Chinese medicine](https://www.jxutcm.edu.cn/info/1323/98850.htm)<br>Jiangxi University of Chinese Medicine<br>Speaker 程春雷 | Lecture notice<br>Scheduled lecture 2025-05-29 | The two-hour lecture notice names Chunlei Cheng and covers attention, local models, agents and question answering with a Chinese medicine knowledge graph. |
 | [Introduction to intelligent medicine](https://higher.smartedu.cn/course/687eb3f716c43a09c0e582ae)<br>Inner Mongolia University of Science and Technology<br>刘亮 et al. | XuetangX<br>Listed term 2026-07-23 to 2027-01-12 | Chapter 3 considers regional studies of Chinese and Mongolian medicinal materials. Chapter 6 introduces data science and chapter 7 turns to regional healthcare. Compare the unit of analysis for a place, a material and a service. |
 | [Fu Qingzhu’s gynaecology, theories and formulas](https://www.xuetangx.com/course/sxtcmP10051015795)<br>Shanxi University of Chinese Medicine<br>宗惠 | XuetangX<br>University report 2026-11-11 | The university describes three modules, seven chapters, 29 videos and 19 formulas. Follow a passage through the four-level knowledge graph to a formula and check the AI tutor's explanation against the source. |

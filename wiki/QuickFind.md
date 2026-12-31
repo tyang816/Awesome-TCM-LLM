@@ -120,7 +120,7 @@
 
 | 年份 | 资料 | 直接打开 |
 | --- | --- | --- |
-| 2026 | DeepRoot | [代码](<https://github.com/CarlisleMa/deeprootv1>) · [论文](<https://arxiv.org/abs/2606.15931>) |
+| 2026 | DeepRoot: A KG-Coordinated Multi-Agent System for Therapeutic Reasoning over Historical Medical Texts | [代码](<https://github.com/CarlisleMa/deeprootv1>) · [论文](<https://arxiv.org/abs/2606.15931>) |
 | 2026 | Precious3GPT 用于中药来源抗衰老配方的筛选与设计 | [代码](<https://github.com/Insilico-org/TCMxPlore>) · [论文](<https://www.aginganddisease.org/EN/10.14336/AD.2024.1697>) |
 | 2026 | KM-Agent | [代码](<https://github.com/wonyung-lee/km-agent>) · [论文](<https://www.mdpi.com/2076-3417/16/7/3377>) |
 | 2026 | LingLanMedBench: A Unified Benchmark for Evaluating Large Language Models in Traditional Chinese Medicine | [代码](<https://github.com/TCMAI-BJTU/LingLan>) · [论文](<https://arxiv.org/abs/2602.01779v2>) |
@@ -206,7 +206,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（783）
+## 数据版本与访问（787）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -733,6 +733,7 @@
 | 2025 | TonguExpert 舌象数据库与在线分析平台 · 在线阅读 | [记录](<https://www.biosino.org/TonguExpert/index>) |
 | 2025 | 富山大学和汉药 Wiki 与《本草通串》 · 公开入口 | [记录](<https://www.inm.u-toyama.ac.jp/wiki/>) |
 | 2025 | tw-tcm · 核对发布页 | [记录](<https://huggingface.co/datasets/minyichen/tw-tcm>) |
+| 2025 | 世界卫生组织传统医学全球图书馆（TMGL） · 在线阅读 | [记录](<https://tmgl.org/>) |
 | 2025 | xihao1/Traditional-Chinese-Medicine-Knowledge · 4cb67c9a · 文件可见 | [记录](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge>) · [版本](<https://huggingface.co/datasets/xihao1/Traditional-Chinese-Medicine-Knowledge/tree/4cb67c9a1fa825d4d16b3c3a2e51afb69bb1f173>) |
 | 2025 | 模拟舌象特征 · 乳腺癌六种证候分类 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.17066415>) |
 | 2025 | 中医医案 · 12,366 条记录的两种格式 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.17097284>) |
@@ -790,6 +791,7 @@
 | 2024 | TCM Humanities MCQ · 3bfda762 · 文件可见 | [记录](<https://huggingface.co/datasets/TCMLM/TCM_Humanities>) · [版本](<https://huggingface.co/datasets/TCMLM/TCM_Humanities/tree/3bfda762865f4e93d3f1aa3cd9d3c8bd16c5776a>) |
 | 2024 | TCM-Lung 肺系病辨证处方编码集 · 仅样本或子集 | [记录](<https://github.com/2020MEAI/PresRecST>) · [出处](<https://doi.org/10.1093/jamia/ocae066>) |
 | 2024 | 中医药知识问答实验数据 · V2 · 访问受限 | [记录](<https://doi.org/10.57760/sciencedb.j00133.00319>) |
+| 2024 | 中医病证与诊疗术语映射表（湖南 2024 年度附件 5） · 湖南 2024 年度资料附件 5 · 在线阅读 | [记录](<https://tcm.hunan.gov.cn/tcm/bsfw/ggfw/xzfq/202401/t20240104_32618733.html>) |
 | 2024 | TCM_19W_DataSet-SFT (part) · ce24eb88 · 仅样本或子集 | [记录](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT>) · [版本](<https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT/tree/ce24eb8819aa86316ae70e398864fd16d7c8a817>) |
 | 2024 | TCMBench 中医药大模型全面评测基准 · 2.0 · 仅样本或子集 | [记录](<https://github.com/ywjawmw/TCMBench>) · [出处](<https://arxiv.org/abs/2406.01126>) |
 | 2024 | TCMChat-dataset-600k 中药知识问答与推荐指令数据 · c65f284f · 文件可见 | [记录](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k>) · [版本](<https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k/tree/c65f284fc43d7de94ecc83e58dac0db281d73295>) |
@@ -906,6 +908,7 @@
 | 2020 | 成都中医临床实体标注指南与证候示例 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.c.4930026.v1>) · [出处](<https://doi.org/10.1186/s12911-020-1079-2>) |
 | 2020 | CMID 中文医疗问题意图标注 · 核对发布页 | [记录](<https://github.com/IMU-MachineLearningSXD/CMID>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7346345/>) |
 | 2020 | 中药材图像集，95 类 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.13073087.v1>) |
+| 2020 | 加拿大天然健康产品成分库（NHPID） · 在线阅读 | [记录](<https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/applications-submissions/online-solution/ingredients-database.html>) |
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
 | 2020 | 韩医古籍中的食材功效与出处表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002001>) |
 | 2020 | 韩国药材炮制和加工术语表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002201>) |
@@ -982,6 +985,7 @@
 | 2011 | 日本汉方制剂英文报告资料库 STORK · 门户 ver. 6.0，项目说明 ver. 6.1 · 公开入口 | [记录](<https://mpdb.nibn.go.jp/stork/>) |
 | 2011 | TCM Database@Taiwan 中药三维结构库 · 仅核到论文 | [记录](<https://doi.org/10.1371/journal.pone.0015939>) · [出处](<https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015939>) |
 | 2010 | RDF-TCM 中医药关联数据 · 仅核到论文 | [记录](<https://ngdc.cncb.ac.cn/databasecommons/database/id/4801>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC2936390/>) |
+| 2009 | 加拿大天然健康产品许可库（LNHPD） · 在线阅读 | [记录](<https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/applications-submissions/product-licensing/licensed-natural-health-products-database.html>) |
 | 2009 | 香港浸会大学药用植物图像数据库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/mpd/>) |
 | 2009 | 中医笈成 · 公开下载 | [记录](<https://jicheng.tw/tcm/book/>) |
 | 2009 | 东邦大学额田文库数字古医书 · 逐件核权 | [记录](<https://www.toho-u.ac.jp/archives/nukada_bunko/index.html>) |

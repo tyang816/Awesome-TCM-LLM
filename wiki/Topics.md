@@ -15,7 +15,7 @@
 | 2026 | 研究 | AcuModel / AcuAgent | [DOI](<https://doi.org/10.1016/j.engappai.2026.116139>) |
 | 2026 | 研究 | ATCMD-Bench | [DOI](<https://doi.org/10.1016/j.patcog.2026.113679>) |
 | 2026 | 研究 | CORE-Acu | [论文](<https://arxiv.org/abs/2603.08321>) |
-| 2026 | 研究 | DeepRoot | [论文](<https://arxiv.org/abs/2606.15931>) · [代码](<https://github.com/CarlisleMa/deeprootv1>) |
+| 2026 | 研究 | DeepRoot: A KG-Coordinated Multi-Agent System for Therapeutic Reasoning over Historical Medical Texts | [论文](<https://arxiv.org/abs/2606.15931>) · [DOI](<https://doi.org/10.48550/arXiv.2606.15931>) · [代码](<https://github.com/CarlisleMa/deeprootv1>) |
 | 2026 | 研究 | DeepTCM1.0 | [论文](<https://arxiv.org/abs/2608.18103>) |
 | 2026 | 研究 | DERM-3R | [论文](<https://arxiv.org/abs/2604.09596>) |
 | 2026 | 数据 | 灵枢症状中心上下文知识图谱 | [论文](<https://arxiv.org/abs/2608.20402>) · [原站](<https://www.tcmkg.com/>) |
@@ -577,7 +577,7 @@
 | 2026 | 研究 | PHÂN TÍCH ĐẶC ĐIỂM ỨNG DỤNG MỘT SỐ PHƯƠNG PHÁP ĐIỀU TRỊ KHÔNG DÙNG THUỐC Y HỌC CỔ TRUYỀN TRONG ĐIỀU TRỊ HỘI CHỨNG CỔ VAI CÁNH TAY TRÊN LÂM SÀNG | [DOI](<https://doi.org/10.52163/yhc.v67i10.6964>) |
 | 2026 | 研究 | KHÁM PHÁ QUY LUẬT PHỐI HỢP HUYỆT VỊ TRONG ĐIỀU TRỊ ĐAU THẮT LƯNG MẠN TÍNH THEO HỘI CHỨNG Y HỌC CỔ TRUYỀN BẰNG DATA MINING | [DOI](<https://doi.org/10.52163/yhc.v67i12.7608>) |
 | 2026 | 研究 | Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine） | [DOI](<https://doi.org/10.1186/s13020-026-01482-1>) |
-| 2026 | 研究 | Registration Scale and Results Reporting Completeness of Acupuncture Trials | [DOI](<https://doi.org/10.5281/zenodo.24665966>) |
+| 2026 | 研究 | Registration Scale and Results Reporting Completeness of Acupuncture Trials: A cross-sectional analysis of 2,350 interventional trials on ClinicalTrials.gov, with 13,133 physiotherapy trials as a comparator cohort | [DOI](<https://doi.org/10.5281/zenodo.24665966>) |
 | 2026 | 研究 | Reporting of outcome measures in randomized controlled trials of acupuncture for frozen shoulder and applicability of the core outcome set: a cross-sectional methodological survey | [DOI](<https://doi.org/10.17605/osf.io/xnjd4>) |
 | 2026 | 研究 | Attribution of Zusanli (ST36) evidence and reporting of stimulation parameters in randomized trials of acupoint stimulation for breast cancer: protocol for a scoping review | [DOI](<https://doi.org/10.17605/osf.io/3gjht>) |
 | 2026 | 研究 | Reporting bedside delivery, safety monitoring, and nursing collaboration in studies of acupoint interventions in adult intensive care units: a systematic methodological review | [DOI](<https://doi.org/10.17605/osf.io/ah6my>) |
@@ -620,7 +620,7 @@
 | 2025 | 研究 | 人工智能与神经影像学在针灸脑效应机制研究中的应用与思考 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241124-0001>) |
 | 2025 | 研究 | AcuSim: A Synthetic Dataset for Cervicocranial Acupuncture Points Localisation | [DOI](<https://doi.org/10.1038/s41597-025-04934-9>) |
 | 2025 | 研究 | The Evolution of Acupuncture in Brazil: History, Regulation, and Professional Education | [DOI](<https://doi.org/10.1089/acu.2024.0109>) |
-| 2025 | 研究 | "Digital Intelligence Application, Three Abilities Improvement": Modernizing Acupuncture Education with Big Data and Virtual Reality at Chengdu University of Traditional Chinese Medicine | [DOI](<https://doi.org/10.1089/acu.2024.0124>) |
+| 2025 | 研究 | “Digital Intelligence Application, Three Abilities Improvement”: Modernizing Acupuncture Education with Big Data and Virtual Reality at Chengdu University of Traditional Chinese Medicine | [DOI](<https://doi.org/10.1089/acu.2024.0124>) |
 | 2025 | 研究 | 腧穴解剖本体构建路径探析 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241223-k0004>) |
 | 2025 | 研究 | 针刺手法量化研究的技术革新与未来发展方向 | [DOI](<https://doi.org/10.13702/j.1000-0607.20250319>) |
 | 2025 | 研究 | 基于数据挖掘和知识图谱技术探析名老中医周楣声灸法治疗腰痛规律 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240418-k0004>) |

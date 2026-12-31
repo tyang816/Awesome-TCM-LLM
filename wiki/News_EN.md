@@ -4,7 +4,7 @@
 
 [中文](News.md) · English
 
-161 items, newest first.
+162 items, newest first.
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2021](#catalog-year-2021)
 
@@ -139,7 +139,7 @@
 <a name="catalog-year-2025"></a>
 
 <details>
-<summary>2025 · 34</summary>
+<summary>2025 · 35</summary>
 
 - [2025.12.20] Jilin releases **ZhongXing·Changbai Qihuang 1.0**, an AI-native multimodal TCM LLM. [[Link](https://www.chinanews.com.cn/cj/2025/12-20/10537422.shtml)]
 - [2025.12.18] On 18 December 2025, the Government of the Hong Kong Special Administrative Region released its first Chinese Medicine Development Blueprint, issued by the Health Bureau. [[Link](https://www.info.gov.hk/gia/general/202512/18/P2025121800499.htm)] [[PDF（）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_sc.pdf)] [[PDF（）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_tc.pdf)] [[Link](https://www.healthbureau.gov.hk/CMDevBlueprint/sc/blueprint.html)]
@@ -168,6 +168,7 @@
 - [2025.05.17] Sichuan Online reported on 17 May 2025 that Chengdu Sport University and Zhongke Shiyu released the Huanshu sports-medicine TCM model and agent, aimed at competitive sport, public… [[Link](https://sichuan.scol.com.cn/ggxw/202505/82968100.html)]
 - [2025.05.10] Beijing University of Chinese Medicine said that on 10 May 2025 it released Xinhuo Zhongguoyao Zhisiti 1. [[Link](https://www.bucm.edu.cn/bzyyw/1c0b0fe535764fcc886c87b560caa0ee.htm)]
 - [2025.05.10] China Academy of Chinese Medical Sciences releases evaluation standards for TCM large models. [[Link](https://www.news.cn/politics/20250510/5e6a0b4978b44b69b67dbfb7282fd220/c.html)]
+- [2025.04.28] The university describes a version 1.0 trial that uses symptoms and onset timing to illustrate the reasoning steps of the Taishan Shanghan Qianfa method. [[University report](https://www.cqctcm.edu.cn/dzb/2025/0428/c374a6341/page.htm)]
 - [2025.04.11] Ifeng reported that on 11 April 2025, at the Huawei Cloud ecosystem conference, Jiuwei Health released the Jiuwei Shennong TCM agent on the Pangu model for drug R&D, formula optimi… [[Link](https://biz.ifeng.com/c/8iTNRXVw44k)]
 - [2025.04] Transn releases **RenDu·SuWen** TCM LLM (mixture-of-entropy architecture) for inquiry, pattern differentiation, and formula recommendation. [[Link](https://www.transn.com/about_us/consult/article/1924766101036437505)]
 - [2025.03.28] Guang'anmen Hospital releases **GuangYi·QiZhi**, described as the first TCM hospital with integrated local compute + model + application deployment. [[Link](https://www.xinhuanet.com/tech/20250328/8b1685ad8c6f48c9bdc2add1658edac3/c.html)]

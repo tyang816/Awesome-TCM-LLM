@@ -4,7 +4,7 @@
 
 中文 · [English](News_EN.md)
 
-共 161 条，按时间倒序排列。
+共 162 条，按时间倒序排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2021](#catalog-year-2021)
 
@@ -139,7 +139,7 @@
 <a name="catalog-year-2025"></a>
 
 <details>
-<summary>2025 · 34</summary>
+<summary>2025 · 35</summary>
 
 - [2025.12.20] 吉林发布**众星·长白岐黄1.0** AI原生多模态中医药大模型 [[链接](https://www.chinanews.com.cn/cj/2025/12-20/10537422.shtml)]
 - [2025.12.18] 香港特别行政区政府于2025年12月18日公布首份《中医药发展蓝图》。政府新闻公报（HTTP 200）载明，蓝图由医务卫生局发布，勾划香港中医药发展愿景：传承中医药智慧，背靠国家发展经验和资源，利用中医药让市民享有更优质及更全面的医疗服务，同时建设香港成为中医及中药走向世界的桥头堡。 [[政府新闻公报](https://www.info.gov.hk/gia/general/202512/18/P2025121800499.htm)] [[蓝图PDF（简体）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_sc.pdf)] [[蓝图PDF（繁体）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_tc.pdf)] [[专题网站](https://www.healthbureau.gov.hk/CMDevBlueprint/sc/blueprint.html)]
@@ -168,6 +168,7 @@
 - [2025.05.17] 四川在线5月17日报道，成都体育学院联合中科视语发布中医运动医学**寰枢**大模型与智能体，定位竞技体育、大众健康和科教场景，可生成运动处方和节气养生方案。这是2025年的发布报道，本页未核验权重或对外接口是否公开。 [[链接](https://sichuan.scol.com.cn/ggxw/202505/82968100.html)]
 - [2025.05.10] 北京中医药大学官网称，2025年5月10日发布薪火中国药智思体1.0，依托讯飞星火与DeepSeek，参数超700亿，面向助学、助教、助研、助管和国际合作。 [[链接](https://www.bucm.edu.cn/bzyyw/1c0b0fe535764fcc886c87b560caa0ee.htm)]
 - [2025.05.10] 中国中医科学院发布中医药大模型评测标准 [[链接](https://www.news.cn/politics/20250510/5e6a0b4978b44b69b67dbfb7282fd220/c.html)]
+- [2025.04.28] 校方介绍 1.0 试用版怎样利用症状、发病时间等信息，演示伤寒钤法的推演过程。页面说明开发团队和教学用途，未提供公开试用入口。 [[校方报道](https://www.cqctcm.edu.cn/dzb/2025/0428/c374a6341/page.htm)]
 - [2025.04.11] 凤凰网报道，2025年4月11日华为云生态大会上，九为健康发布基于盘古大模型的九为神农中医大模型智能体，覆盖药物研发、复方优化和辅助诊疗。 [[链接](https://biz.ifeng.com/c/8iTNRXVw44k)]
 - [2025.04] 传神语联发布**任度·素问**中医大模型，基于全自研混合熵(moH)技术架构，支持智能问诊、辨证分析、方剂推荐 [[链接](https://www.transn.com/about_us/consult/article/1924766101036437505)]
 - [2025.03.28] 中国中医科学院广安门医院28日正式发布**广医·岐智**中医大模型，成为国内首家本地化部署”算力+模型+应用”一体化服务的中医医院 [[链接](https://www.xinhuanet.com/tech/20250328/8b1685ad8c6f48c9bdc2add1658edac3/c.html)]

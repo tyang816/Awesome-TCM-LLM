@@ -240,7 +240,7 @@ Grouped by NCT. Check for overlapping samples before pooling. Papers combining s
   The paper reports 92 participants randomised to three arms. It compares pain and knee movement after a single session alongside radial pulse measurements.
 
 - **NCT04559958 · Observational analysis · 2023** [Tongue diagnosis index of chronic kidney disease](https://doi.org/10.1016/j.bj.2022.02.001) · [Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC10104955/) · [PMID 35158075](https://pubmed.ncbi.nlm.nih.gov/35158075/)
-  Eight tongue features were examined in 117 people. There were 16 controls, 38 people with non-dialysis chronic kidney disease and 63 with end-stage disease.
+  An automated system compared eight tongue features among 117 participants in three groups. The cross-sectional data describe differences at the time of observation.
 
 - **NCT04708743 · Protocol · 2021** [The tongue features associated with chronic kidney disease](https://doi.org/10.1097/md.0000000000025037) · [Abstract](https://pubmed.ncbi.nlm.nih.gov/33655979/) · [PMID 33655979](https://pubmed.ncbi.nlm.nih.gov/33655979/)
   This protocol lists nine features, including tongue shape, colour, tooth marks and fissures, for comparison between people with chronic kidney disease and healthy volunteers.

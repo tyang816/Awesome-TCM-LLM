@@ -2,18 +2,18 @@
 
 中文 · [English](README_EN.md) ｜ [主站阅读](https://tcmlm.cn/) · [按任务查找](https://tcmlm.cn/topics/#guides) · [新手指南](wiki/Getting-Started.md) · [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**7,232 条资料** · 更新于 2026-12-31 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**7,272 条资料** · 更新于 2026-12-31 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
 | **查论文** | [论文与工具 3037](wiki/Papers.md) · [综述 395](wiki/Surveys.md) · [附代码 83](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **核查临床研究** | [登记号、方案与论文](wiki/ClinicalStudies.md) | [对读样本与时间](https://tcmlm.cn/topics/study-registrations/) |
-| **找数据** | [完整目录 783](wiki/Datasets.md) · [版本与访问 783](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **找数据** | [完整目录 787](wiki/Datasets.md) · [版本与访问 787](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 196](wiki/Models.md) · [中医权重入口 97](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 808](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
-| **学中医** | [课程与大纲 222](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 1056](wiki/Patents.md) · [新闻 161](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **学中医** | [课程与大纲 223](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
+| **追踪进展** | [专利 1056](wiki/Patents.md) · [新闻 162](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
 **按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 323](wiki/Topics.md#catalog-topic-2) · [脉象 98](wiki/Topics.md#catalog-topic-3) · [针灸 334](wiki/Topics.md#catalog-topic-4) · [安全评价 103](wiki/Topics.md#catalog-topic-5)
 
@@ -474,9 +474,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 783 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 787 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（211） · 中药组方 / 提取物（73） · 临床结构化 / 处方（30） · 通用中文医疗（19） · 东亚传统医学（263） · 原始书籍 / 预训练语料（31） · 评测基准（62） · 考试数据集（14） · 指令/对话数据集（25） · 知识图谱（48） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（214） · 中药组方 / 提取物（73） · 临床结构化 / 处方（30） · 通用中文医疗（19） · 东亚传统医学（263） · 原始书籍 / 预训练语料（31） · 评测基准（62） · 考试数据集（14） · 指令/对话数据集（25） · 知识图谱（49） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -574,7 +574,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>学习资料</summary>
 
 
-[课程与大纲 · 222](wiki/Courses.md) · [人工智能与数据科学 · 20](wiki/Courses.md#catalog-topic-1) · [到 TCMLM 对照教学方案](https://tcmlm.cn/topics/ai-courses/)
+[课程与大纲 · 223](wiki/Courses.md) · [人工智能与数据科学 · 21](wiki/Courses.md#catalog-topic-1) · [到 TCMLM 对照教学方案](https://tcmlm.cn/topics/ai-courses/)
 
 想做大模型，先比较各校的课程表。想给医案或古籍做标注，可以从辨证、医古文和原文出处查起。点击课程名直达校方或平台，能看到大纲的课程也可能需要注册或选课。
 
@@ -585,19 +585,19 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专家资料</summary>
 
 
-[专业资料与标准](wiki/Expert.md) 共 583 条。按术语与数据模型、仪器、药材和检测等主题查标准，也可查药典、古籍与项目。相关新闻指向原有记录。
+[专业资料与标准](wiki/Expert.md) 共 617 条。按术语与数据模型、仪器、药材和检测等主题查标准，也可查药典、古籍与项目。相关新闻指向原有记录。
 
 | 分类 | 数量 |
 | --- | ---: |
 | 临床规范 | 28 |
-| 标准 | 285 |
-| 药典与质量规范 | 29 |
+| 标准 | 310 |
+| 药典与质量规范 | 31 |
 | 医保与药品目录 | 7 |
 | 经典名方与制剂 | 6 |
 | 古籍与医案 | 30 |
 | 传承与人才 | 16 |
 | 科研与项目 | 155 |
-| 民族医药与国际化 | 20 |
+| 民族医药与国际化 | 27 |
 | 药材与产业 | 7 |
 
 
@@ -624,7 +624,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>新闻</summary>
 
 
-完整列表共 161 条，写在 [Wiki · 新闻](wiki/News.md)，按时间倒序收着；这里列最近 5 条。
+完整列表共 162 条，写在 [Wiki · 新闻](wiki/News.md)，按时间倒序收着；这里列最近 5 条。
 
 - [2026.12.21] 新华社2026年12月21日金边报道，2026澜湄地区传统医药合作大会在柬埔寨金边举行，柬埔寨卫生部大臣及澜湄六国传统医药专家齐聚一堂，深化区域传统医药交流合作与临床实践互鉴。 [[链接](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
 - [2026.12.20] 新华社2026年12月20日报道，自1996年首批中国援纳米比亚医疗队协助卡图图拉医院建立中医针灸科室以来，30年间累计派出17批医疗队，以中医针灸诊疗服务当地患者、促进中纳传统医学交流。 [[链接](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]
