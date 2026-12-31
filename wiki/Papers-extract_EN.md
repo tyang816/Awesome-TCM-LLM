@@ -2,9 +2,9 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-extract.md) · [Research guide](https://tcmlm.cn/en/topics/entity-recognition/)
 
-33 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+34 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 8](#year-2026) · [2025 · 10](#year-2025) · [2024 · 11](#year-2024) · [2023 · 4](#year-2023)
+[2026 · 8](#year-2026) · [2025 · 11](#year-2025) · [2024 · 11](#year-2024) · [2023 · 4](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -26,10 +26,11 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 10</summary>
+<summary>2025 · 11</summary>
 
 - [*J Evid Based Med*] **Developing the Artificial Intelligence Method and System for "Multiple Diseases Holistic Differentiation" in Traditional Chinese Medicine and Its Interpretability to Clinical Decision** The TCM-MDHD system uses a BERT and CNN model for syndrome elements and combines them with structured rules. [[DOI](https://doi.org/10.1111/jebm.70016)] [[Europe PMC](https://europepmc.org/article/MED/40176367)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40176367/)]
 - [*Economics & Business Management*] **Few-Shot Joint Extraction of Entity-Relation Triples in the Domain of Ancient Chinese Medical Texts** A prototype network combines entity and relation cues at multiple levels to extract several triples from a passage in a purpose-built classical medicine corpus. [[DOI](https://doi.org/10.63313/ebm.9056)]
+- [*JMIR Form Res*] **Synthetic Data-Driven Approaches for Chinese Medical Abstract Sentence Classification: Computational Study** The paper compares three training sets of 15,000 sentences each for Chinese medical abstract classification. One uses translated PubMed text and two use GPT-3. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40106267/)] [[Europe PMC](https://europepmc.org/article/MED/40106267)] [[DOI](https://doi.org/10.2196/54803)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11939029/)]
 - [*npj Digital Medicine*] **LM extraction for complementary medicine** Language models for data extraction and risk-of-bias assessment in complementary medicine literature. [Lanzhou University] [[DOI](https://doi.org/10.1038/s41746-025-01457-w)]
 - [*Scientific Reports*] **双通道知识注意力辨证模型** Dual-channel knowledge-attention NLP model for TCM syndrome differentiation, addressing rare characters and terminology extraction. [[DOI](https://doi.org/10.1038/s41598-025-96404-w)]
 - [*Lecture Notes on Data Engineering and Communications Technologies*] **中医药专利关系抽取** Relation extraction over TCM patents with a large language model and diversified semantic interaction. [[DOI](https://doi.org/10.1007/978-3-032-10344-4_1)]

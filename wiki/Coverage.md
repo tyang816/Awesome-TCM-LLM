@@ -15,17 +15,17 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 | --- | ---: | --- | --- |
 | [数据 · Data](Datasets.md) | 691 | 获取条件 Access 691 · 许可备注 Licence notes 691 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 191 | HF 目录 84 条，84 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 571 | 同族号 571 | 族号待查 0 |
-| [人物 · People](People.md) | 701 | 单列校方导师依据 315 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2751 | 附代码 83 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 349 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [专利 · Patents](Patents.md) | 631 | 同族号 631 | 族号待查 0 |
+| [人物 · People](People.md) | 722 | 单列校方导师依据 323 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2824 | 附代码 83 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 360 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程](Courses.md) · [Courses](Courses_EN.md) | 211 | 日期含义 196 · 所列学期 173 | [核课程版本与访问条件](../data/research/2026-12-30-course-catalogue.md) |
 | [专业资料 · References](Expert.md) | 306 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 571 patents. 315 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 631 patents. 323 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 

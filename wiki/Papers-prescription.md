@@ -2,15 +2,19 @@
 
 [全部方向](Papers.md) · [English](Papers-prescription_EN.md) · [主站案例](https://tcmlm.cn/topics/prescription-ranking/)
 
-259 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+269 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2027 · 6](#year-2027) · [2026 · 102](#year-2026) · [2025 · 66](#year-2025) · [2024 · 45](#year-2024) · [2023 · 40](#year-2023)
+[2027 · 10](#year-2027) · [2026 · 105](#year-2026) · [2025 · 69](#year-2025) · [2024 · 45](#year-2024) · [2023 · 40](#year-2023)
 
 <a name="year-2027"></a>
 
 <details>
-<summary>2027 · 6</summary>
+<summary>2027 · 10</summary>
 
+- [*J Ethnopharmacol*] **Machine learning-assisted prioritization of candidate quality markers for Shaoyao-Gancao Tang and exploratory QbD-informed localization of process-related quality risks** 作者从文献整理 339 个化合物，比较四种算法并做分组交叉验证，再给芍药甘草汤的候选质量标志物排序，探索生产环节的质量差异。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43160456/)] [[Europe PMC](https://europepmc.org/article/MED/43160456)] [[DOI](https://doi.org/10.1016/j.jep.2026.122775)]
+- [*J Chromatogr B Analyt Technol Biomed Life Sci*] **A fixed-feature machine learning validation strategy for serum Pharmacochemistry and metabolomics: Deciphering the metabolic regulatory network of Bupleuri Radix-Paeoniae Radix Alba** 研究柴胡与白芍配伍时，作者先按独立标准选定 12 个代谢物，再用随机森林、XGBoost 和支持向量机验证，借助 SHAP 查看各特征的贡献。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43160163/)] [[Europe PMC](https://europepmc.org/article/MED/43160163)] [[DOI](https://doi.org/10.1016/j.jchromb.2026.125402)]
+- [*J Ethnopharmacol*] **Graph-based virtual screening workflow integrating deep learning and high throughput screening discovers ursolic acid alleviates inflammatory skin disorder** 作者围绕颗粒酶 K 构建基于图的虚拟筛选流程，再结合表面等离子体共振和酶学实验检查候选物，研究场景是炎症性皮肤病。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43110066/)] [[Europe PMC](https://europepmc.org/article/MED/43110066)] [[DOI](https://doi.org/10.1016/j.jep.2026.122673)]
+- [*J Chromatogr B Analyt Technol Biomed Life Sci*] **Hierarchical identification of volatile features in traditional Chinese medicine decoctions based on GC-IMS and machine learning** 研究以苓桂术甘汤为基础，制备 178 份不同配伍的煎液，按挥发性指纹建立分层模型，分别识别药味、配伍差异和桂皮醛含量等级。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43033513/)] [[Europe PMC](https://europepmc.org/article/MED/43033513)] [[DOI](https://doi.org/10.1016/j.jchromb.2026.125359)]
 - [*Talanta*] **101 批菊花怎样区分七个品种** 研究比较不同检测信息单独使用和合并使用时的分类结果，样品来自七个菊花品种，共 101 批。 [[DOI](https://doi.org/10.1016/j.talanta.2026.130215)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42424879/)] [[Europe PMC](https://europepmc.org/article/MED/42424879)]
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **三七粉掺混识别怎样比较分类模型** 研究把近红外光谱与化学计量学结合，比较多种预处理、特征选择和分类方法。 [[DOI](https://doi.org/10.1016/j.saa.2026.129176)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43068610/)] [[Europe PMC](https://europepmc.org/article/MED/43068610)]
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **酸枣仁真伪鉴别与质量估计分别怎么做** 研究把正品、掺杂品和伪品分开，再用多种检测信息估计质量指标。前一项回答属于哪类，后一项要看预测值离实测值有多远。 [[DOI](https://doi.org/10.1016/j.saa.2026.129137)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43035050/)] [[Europe PMC](https://europepmc.org/article/MED/43035050)]
@@ -24,7 +28,7 @@
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 102</summary>
+<summary>2026 · 105</summary>
 
 - [*Journal of Pain Research*] **Li H 等 2026：基于君臣佐使启发的网络药理学框架解析胃肠癌术后多模式镇痛与逆向筛选中药成分（Journal of Pain Research）** Li H、Wang G、Ge M、Jiang Z 等（南京中医药大学附属医院药学部）在 Journal of Pain Research 2026年第19卷发表《A Jun-Chen-Zuo-Shi-Inspired Network Pharmacology Framework for Interpreting Multimodal Analgesia an… [南京中医药大学附属医院] [[DOI](https://doi.org/10.2147/jpr.s659305)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13863318/)]
 - [*Zenodo*] **TCM-QM data processing tools** 用于整理计算输出、核对表格和重现论文中的分析。Zenodo 条目版本为 1.0.0，说明提到的研究脚本为 1.1.2。条目标注 MIT，文件当前受限。 [[版本记录](https://doi.org/10.5281/zenodo.25030799)] [[配套数据](https://doi.org/10.5281/zenodo.25010167)] [[版本页面](https://zenodo.org/records/25030799)]
@@ -59,6 +63,7 @@
 - [*Front Bioinform*] **FloraMediX 如何从照片查到物种资料** 系统用 Swin Transformer 分类，再按物种查已有资料。75 种印度药用植物的测试集有 20,880 张图，首选类别准确率为 93.70%。 [[DOI](https://doi.org/10.3389/fbinf.2026.1864201)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42482972/)] [[Europe PMC](https://europepmc.org/article/MED/42482972)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13384943/)]
 - [*Zenodo*] **草药联用信号筛查代码与分类模型** 发布包包含分析代码、训练好的酶与转运蛋白抑制分类器，以及美国不良事件报告系统的分析结果。 [[DOI](https://doi.org/10.5281/zenodo.21249900)] [[存档](https://zenodo.org/records/21249900)]
 - [*arXiv*] **Patient-Conditioned Dual Hypergraph Reasoning** 患者条件化双超图推理实现可审计的中医处方支持，将症状/舌/脉证据围绕证型与治则组织（天津大学） [[论文](https://arxiv.org/abs/2607.04025)]
+- [*J Pharm Biomed Anal*] **Untargeted metabolomics, GC-MS and intelligent sensory analysis reveal wine-thermal induced alterations in chemical, sensory and metabolic bioactivities of Curculigo rhizome** 作者用电子鼻、电子舌和质谱等技术比较仙茅酒制前后的成分与感官变化，展示怎样把化学分析和气味、滋味测量放在一起看。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42378912/)] [[Europe PMC](https://europepmc.org/article/MED/42378912)] [[DOI](https://doi.org/10.1016/j.jpba.2026.117635)]
 - [*Zenodo*] **泰国 DHFI-C 药物、草药与食物关系查询工具** 朱拉隆功大学团队利用本体和知识图谱，把药物、草药、食物与健康状况放在一起检索。 [[DOI](https://doi.org/10.5281/zenodo.20795205)] [[存档](https://zenodo.org/records/20795205)]
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **用八个波段研究冬虫夏草的来源鉴别** 论文以野生和培育冬虫夏草的区分为例，通过光谱重建模拟从高光谱系统简化为八个波段的方案。 [[DOI](https://doi.org/10.1016/j.saa.2026.128296)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42361651/)] [[Europe PMC](https://europepmc.org/article/MED/42361651)]
 - [*Phytomedicine*] **从相互作用预测到交叉试验，研究验证了哪一对？** 研究把药物之间已有的相互作用知识迁移到草药与药物组合，再选取具体组合，开展 18 人交叉试验和体外实验。 [[DOI](https://doi.org/10.1016/j.phymed.2026.158421)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42335642/)] [[Europe PMC](https://europepmc.org/article/MED/42335642)]
@@ -72,6 +77,7 @@
 - [*KSII Transactions on Internet and Information Systems*] **GAT+LLM TCM Prescription Generation** 图注意力网络与LLM结合的中医处方智能生成模型（KSII TIIS正式发表） [[DOI](https://doi.org/10.3837/tiis.2026.05.006)]
 - [*Front Artif Intell*] **把叶片颜色和叶脉走向分开学** 研究把 7 种植物的 14,344 对彩色图和叶脉骨架图交给两个分支处理，再合并特征。论文报告总体准确率为 97%。 [[DOI](https://doi.org/10.3389/frai.2026.1771431)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42080054/)] [[Europe PMC](https://europepmc.org/article/MED/42080054)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13133058/)]
 - [*Database (Oxford)*] **TCMToxDB 如何区分方剂、药材和成分的安全资料** TCMToxDB 将方剂、单味药和成分分层收录，便于核对毒理研究指向的对象及文献出处。 [[DOI](https://doi.org/10.1093/database/baag019)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41987665/)] [[Europe PMC](https://europepmc.org/article/MED/41987665)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13083690/)]
+- [*BMC Complement Med Ther*] **Hepatotoxicity prediction for traditional Chinese medicine: a two-step in silico framework integrating network and machine learning approaches** 研究把网络分析与机器学习分成两步，在天然产物测试集上评估后筛查了 3,882 个中药化合物。预测对象是化合物潜在风险。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41923057/)] [[Europe PMC](https://europepmc.org/article/MED/41923057)] [[DOI](https://doi.org/10.1186/s12906-026-05369-4)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13170177/)]
 - [*Aging and Disease*] **Precious3GPT 用于中药来源抗衰老配方的筛选与设计** Galkin、Ren、Zhavoronkov 通讯。发表于 Aging and Disease 的计算概念验证，用 Precious3GPT 生成的衰老组学签名与 BATMAN-TCM2 交叉，筛选或设计中药抗衰老配方，并公开多智能体流程与数据集。跨物种分析得到 13 个基因和 34 个多组织化合物，华山五子丹含其中 20 个。 [Insilico Medicine AI Limited（阿布扎比），Insilico Medicine Hong Kong Ltd.（香港科学园），Insilico Medicine Shanghai Ltd.（上海）] [[DOI](https://doi.org/10.14336/AD.2024.1697)] [[论文](https://www.aginganddisease.org/EN/10.14336/AD.2024.1697)] [[代码](https://github.com/Insilico-org/TCMxPlore)]
 - [*Anal Chim Acta*] **GAN-FixMatch 怎样利用没有标签的光谱** 作者把生成式增强与半监督学习结合，研究标注有限时的近红外成分预测。 [[DOI](https://doi.org/10.1016/j.aca.2026.345451)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41997678/)] [[Europe PMC](https://europepmc.org/article/MED/41997678)]
 - [*Chin Med*] **OptiSyn 如何分析方剂中成分的协同关系** 研究将网络拓扑、分子对接与既有用药资料放入多层图卷积模型，考察成分组合及其可能的分工。 [[DOI](https://doi.org/10.1186/s13020-026-01385-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41877167/)] [[Europe PMC](https://europepmc.org/article/MED/41877167)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13011277/)]
@@ -87,6 +93,7 @@
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **用高光谱图像区分僵蚕及混伪品** 研究融合图像和光谱特征识别僵蚕真伪。改进的 ResNeXt50-KS 在融合特征数据上报告 98.58% 的分类准确率。 [[DOI](https://doi.org/10.1016/j.saa.2026.127526)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41628526/)] [[Europe PMC](https://europepmc.org/article/MED/41628526)]
 - [*J Ethnopharmacol*] **MAGED 如何对照症状、药性和基因表达** 研究把药性、分层的症状信息与干预后的基因表达变化放到同一个模型里，探索不同层面的资料如何互相补充。 [[DOI](https://doi.org/10.1016/j.jep.2026.121218)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41547391/)] [[Europe PMC](https://europepmc.org/article/MED/41547391)]
 - [*J Ethnopharmacol*] **日本自发报告中含甘草药物与假性醛固酮增多症的关联** 作者从日本药物不良事件自发报告中筛选含甘草制剂的相关报告，分析两者的关联。 [[DOI](https://doi.org/10.1016/j.jep.2026.121202)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41534754/)] [[Europe PMC](https://europepmc.org/article/MED/41534754)]
+- [*Naunyn Schmiedebergs Arch Pharmacol*] **Data mining and experimental validation identify a core herb combination as a therapeutic agent for malignant lymphoma** 研究从多个数据库收集淋巴瘤中药处方，用关联规则找出常见药物组合，再开展动物实验。处方共现频率和实验观察属于两类证据。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41384954/)] [[Europe PMC](https://europepmc.org/article/MED/41384954)] [[DOI](https://doi.org/10.1007/s00210-025-04839-9)]
 - [*世界科学技术-中医药现代化*] **知识蒸馏中医辨证论治模型** 王欣宇等把中医医案整理成带推理说明的训练示例，再用 LoRA 微调 Qwen2.5-7B，考察推理过程和处方推荐两个方面。 [南京中医药大学人工智能与信息技术学院，南京大学信息管理学院，江苏省中医流派研究院] [[论文首页](https://www.sciengine.com/cfs/files/pdfs/view/1674-3849/62D685DA30F74BE988FDC489C3B5EB86.pdf#page=1)] [[DOI](https://doi.org/10.11842/wst.20250422007)]
 - [*arXiv*] **理法方药对齐的中医处方生成** 论文把处方生成拆成可检查的推理步骤，分别考查随访时如何调整方案和模型能否识别配伍冲突。文中的模型测试不能替代临床验证。 [清华大学] [[论文](https://arxiv.org/abs/2609.25755)] [[DOI](https://doi.org/10.48550/arXiv.2609.25755)]
 - [*Expert Systems with Applications*] **异构网络预测中药毒性** 用异构网络预测中药毒性。 [[DOI](https://doi.org/10.1016/j.eswa.2025.129969)]
@@ -135,7 +142,7 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 66</summary>
+<summary>2025 · 69</summary>
 
 - [*Br J Pharmacol*] **DA-TCMPO 如何用生成样本优化处方预测** 作者建立疾病与中药处方数据集，使用扩散模型扩充样本，并设计去噪环节减少生成误差。 [[DOI](https://doi.org/10.1111/bph.70319)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41456610/)] [[Europe PMC](https://europepmc.org/article/MED/41456610)]
 - [*J Pharm Health Care Sci*] **日本医院十年的孕期汉方处方记录** 研究分析 2014 至 2023 年日本急性期医院的行政资料，描述处方比例随时间的变化。处方记录无法说明实际服药情况。 [[DOI](https://doi.org/10.1186/s40780-025-00515-5)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41445003/)] [[Europe PMC](https://europepmc.org/article/MED/41445003)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12729618/)]
@@ -154,6 +161,7 @@
 - [*Phytomedicine*] **rweChemScreener 如何从真实世界研究中筛选成分** 研究把药材映射到知识图谱中的成分，用梯度提升树构造中介变量，再估计各成分对模型输出的贡献。 [[DOI](https://doi.org/10.1016/j.phymed.2025.157225)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40945250/)] [[Europe PMC](https://europepmc.org/article/MED/40945250)]
 - [*Sensors (Basel)*] **在野外照片中辨认新疆药用植物** FewMedical-XJAU 保留不同背景、光照与角度的图像，作者提出 BDCC 方法，研究外观相近的药用植物如何区分。 [[DOI](https://doi.org/10.3390/s25175499)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40942928/)] [[Europe PMC](https://europepmc.org/article/MED/40942928)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12431608/)]
 - [*Brief Bioinform*] **TCM-navigator 如何筛选计算机生成的分子** 研究将分子生成、结构质控和物理计算分成不同步骤，用于筛选具有中药成分特征的候选分子。 [[DOI](https://doi.org/10.1093/bib/bbaf498)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41004131/)] [[Europe PMC](https://europepmc.org/article/MED/41004131)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12466116/)]
+- [*Sci Total Environ*] **Machine learning and network toxicology reveal arsenic as a key driver of non-carcinogenic health risks from heavy metal residues in Chinese medicinal plants** 研究把中药材重金属残留数据与人类活动相关指标结合，用 28,550 条含量记录训练 XGBoost 预测风险指数，再用 SHAP 分析变量贡献。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40737776/)] [[Europe PMC](https://europepmc.org/article/MED/40737776)] [[DOI](https://doi.org/10.1016/j.scitotenv.2025.180143)]
 - [*Phytomedicine*] **100 种根及根茎类中药的质谱鉴别库** 团队把 100 种药材的质谱整理成数据库和特征离子库，比较近邻分类、谱图相似度和二进制编码三种识别方法。 [[DOI](https://doi.org/10.1016/j.phymed.2025.157114)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40774009/)] [[Europe PMC](https://europepmc.org/article/MED/40774009)]
 - [*Quant Imaging Med Surg*] **24 类中药的图像分类实验** 团队在自建的 24 类中药图像资料上评估基于 ResNet50 的分类方法，考察不同类别的可辨识性。 [[DOI](https://doi.org/10.21037/qims-24-1354)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40785942/)] [[Europe PMC](https://europepmc.org/article/MED/40785942)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12332726/)]
 - [*Healthcare (Basel)*] **韩医师知道怎样报告药物不良事件吗** 1,021 名韩医师完成问卷，只有约 5% 表示自己曾提交不良事件报告。研究还调查了报告流程中的困难。 [[DOI](https://doi.org/10.3390/healthcare13131620)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40648644/)] [[Europe PMC](https://europepmc.org/article/MED/40648644)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12250134/)] [[第一版预印本](https://doi.org/10.20944/preprints202505.2133.v1)]
@@ -165,8 +173,9 @@
 - [*Sci Rep*] **石菖蒲与水菖蒲饮片的分类和混合检测** 单张饮片照片交给 ResNet50 分类，混放的饮片则由 YOLOv8 找出位置。论文分别报告 92.8% 的分类准确率和 98.6% 的检测准确率。 [[DOI](https://doi.org/10.1038/s41598-025-00038-x)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40325052/)] [[Europe PMC](https://europepmc.org/article/MED/40325052)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12052821/)]
 - [*J Chromatogr B Analyt Technol Biomed Life Sci*] **用光谱与机器学习鉴别 53 种根及根茎类中药** 研究比较外形近似的药材如何借助红外光谱区分。看结果时要区分药材种类数与实际送检样本数。 [[DOI](https://doi.org/10.1016/j.jchromb.2025.124630)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40328017/)] [[Europe PMC](https://europepmc.org/article/MED/40328017)]
 - [*Front Pharmacol*] **怎样用神经网络研究湿疹合剂的配伍** 研究先以色谱和质谱鉴定 136 种化合物，再结合反向传播神经网络研究配伍优化。 [[DOI](https://doi.org/10.3389/fphar.2025.1593783)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40385480/)] [[Europe PMC](https://europepmc.org/article/MED/40385480)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12082046/)]
-- [*Sichuan Da Xue Xue Bao Yi Xue Ban*] **从抑郁症方剂文献归纳证候与用药模式** 研究从 3,537 篇文献汇集 4,434 首处方，用聚类与隐结构分析归纳九组。类别来源于文献样本和分析方法。 [[DOI](https://doi.org/10.12182/20250460202)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40964125/)] [[Europe PMC](https://europepmc.org/article/MED/40964125)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12439651/)]
+- [*Sichuan Da Xue Xue Bao Yi Xue Ban*] **无监督聚类结合隐结构双重分析抑郁症症候分型及用药规律** 研究从 3,537 篇文献汇集 4,434 首处方，用聚类与隐结构分析归纳九组。类别来源于文献样本和分析方法。 [[DOI](https://doi.org/10.12182/20250460202)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40964125/)] [[Europe PMC](https://europepmc.org/article/MED/40964125)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12439651/)]
 - [*Biochem Pharmacol*] **酶实验和网络分析如何研究柯里拉京与西格列汀** 研究用网络分析筛选候选联系，并在酶抑制实验中比较两种成分单独和合并时的结果。 [[DOI](https://doi.org/10.1016/j.bcp.2025.116960)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40287102/)] [[Europe PMC](https://europepmc.org/article/MED/40287102)]
+- [*Chin Med*] **Revolutionizing Chinese medicine granule placebo with a machine learning four-color model** 为让颗粒安慰剂的颜色更接近试验用中药，作者收集 52 种市售颗粒并制备 320 多份模拟样品，用四色模型预测配色。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40170087/)] [[Europe PMC](https://europepmc.org/article/MED/40170087)] [[DOI](https://doi.org/10.1186/s13020-024-01055-0)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11963323/)] [[预印本](https://doi.org/10.21203/rs.3.rs-5301635/v1)]
 - [*Sci Rep*] **少样本中药显微图像怎样补足稀有特征** 研究用条件扩散模型生成少见的显微特征，再配合半监督学习，缓解不同药材可用图像数量相差过大的问题。 [[DOI](https://doi.org/10.1038/s41598-025-93954-x)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40133431/)] [[Europe PMC](https://europepmc.org/article/MED/40133431)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11937266/)]
 - [*IEEE J Biomed Health Inform*] **RTGN 如何从中医病历中找相似患者** 研究把广安门医院 719 名患者的多维资料整理成图，考察症状表述不一致时如何衡量患者之间的相似度。 [[DOI](https://doi.org/10.1109/jbhi.2024.3510884)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40030577/)] [[Europe PMC](https://europepmc.org/article/MED/40030577)]
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **一份西洋参光谱怎样同时回答产地和成分问题** 同一模型设置分类和回归两个输出，分别预测西洋参产地和人参皂苷含量。 [[DOI](https://doi.org/10.1016/j.saa.2025.125913)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39987608/)] [[Europe PMC](https://europepmc.org/article/MED/39987608)]
@@ -174,6 +183,7 @@
 - [*Food Res Int*] **林下三七混合样的比例怎样预测** 研究对模拟混合样采集近红外光谱，把光谱序列和时频图提供的信息放在一起分析。 [[DOI](https://doi.org/10.1016/j.foodres.2025.115879)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40032453/)] [[Europe PMC](https://europepmc.org/article/MED/40032453)]
 - [*Phytochem Anal*] **用颜色、纹理和光谱估计栀子中西红花苷 I 含量** 研究以栀子果实中的西红花苷 I 为目标，比较仅用光谱与加入颜色、纹理特征后的含量预测效果。 [[DOI](https://doi.org/10.1002/pca.3490)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39777925/)] [[Europe PMC](https://europepmc.org/article/MED/39777925)]
 - [*Food Res Int*] **国产西红花的产地、存放时间与等级如何区分** 研究结合可见近红外高光谱图像与机器学习，分别判断西红花来源、年份和等级。 [[DOI](https://doi.org/10.1016/j.foodres.2024.115585)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39967086/)] [[Europe PMC](https://europepmc.org/article/MED/39967086)]
+- [*Brief Bioinform*] **Revealing the antimicrobial potential of traditional Chinese medicine through text mining and molecular computation** 研究从古代方药文字中提取线索，再把文献分析与分子层面的抗菌活性预测结合，用于筛选值得进一步实验的候选物。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40007160/)] [[Europe PMC](https://europepmc.org/article/MED/40007160)] [[DOI](https://doi.org/10.1093/bib/bbaf077)] [[期刊目录](https://academic.oup.com/bib/issue/26/1?page=2)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11859959/)]
 - [*IEEE Journal of Biomedical and Health Informatics*] **草药-药物相互作用预测** LLM增强的草药-药物相互作用预测 [深圳大学] [[DOI](https://doi.org/10.1109/jbhi.2025.3558667)]
 - [*IEEE BIBM*] **方剂推荐中的剂量预测** 在推荐中药方剂的同时预测剂量，用了扩散模型和异构层次网络。2025 年 IEEE BIBM。 [[DOI](https://doi.org/10.1109/bibm66473.2025.11357222)]
 - [*Chinese Medicine*] **强化学习的可解释中医处方推荐** 用强化学习做可解释的中医处方推荐，并把较小语言模型里的隐含偏好用上。2025 年发表在 Chinese Medicine。 [[DOI](https://doi.org/10.1186/s13020-025-01250-7)]
@@ -266,7 +276,7 @@
 <details>
 <summary>2023 · 40</summary>
 
-- [*中国药房*] **生成式人工智能 GPT-4 驱动的中药处方生成研究** 陈祺焘、夏丽珍通讯等。发表于《中国药房》2023 年 34 卷第 23 期的短篇方法论文，把药典和《中药学》文本发送给 GPT-4 及联网模型并生成 30 张中药处方，由同院 3 名专家盲评。表 2 平均分为专家共识 3.756、GPT-4 3.622、联网模型 3.501，两两比较均 P＞0.05；图灵测试按 138/270 记为 51.11%。 [三明市中西医结合医院药学部] [[DOI](https://doi.org/10.6039/j.issn.1001-0408.2023.23.02)] [[论文](https://journal.china-pharmacy.com/zh/article/doi/10.6039/j.issn.1001-0408.2023.23.02/)]
+- [*中国药房*] **生成式人工智能GPT-4驱动的中药处方生成研究** 研究比较专家共识、GPT-4 与联网模型生成的中药处方，由三名专家盲评。评分来自小样本处方评阅，未检验患者结局。 [三明市中西医结合医院药学部] [[DOI](https://doi.org/10.6039/j.issn.1001-0408.2023.23.02)] [[论文](https://journal.china-pharmacy.com/zh/article/doi/10.6039/j.issn.1001-0408.2023.23.02/)] [[期刊PDF](https://wap.china-pharmacy.com/attached/wenjian/14/202323/20231210_202918_2_519.pdf)]
 - [*Sci Rep*] **用 3,915 张照片区分三类川贝母样品** 论文用三类贝母图片训练识别网络，每类随机抽取 160 张做验证。 [[DOI](https://doi.org/10.1038/s41598-023-46191-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37945637/)] [[Europe PMC](https://europepmc.org/article/MED/37945637)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10636039/)] [[预印本匹配线索](https://europepmc.org/article/PPR/PPR652369)]
 - [*Electronics*] **EDKSANet 如何区分外观相似的藏药材** 作者用双卷积核和注意力机制识别藏药材。研究使用自行整理的 300 种药材图像，论文声明发表时未公开该图像集。 [[期刊](https://www.mdpi.com/2079-9292/12/20/4330)] [[同题预印本](https://doi.org/10.21203/rs.3.rs-3138650/v1)] [[DOI](https://doi.org/10.3390/electronics12204330)]
 - [*Biomolecules*] **平胃散研究如何从成分库找到候选靶点** 研究从 TM-MC 筛选候选成分，再结合 ChEMBL 和疾病数据库构建网络，列出 26 个与炎症性肠病相关的核心候选靶点。 [[DOI](https://doi.org/10.3390/biom13091322)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37759722/)] [[Europe PMC](https://europepmc.org/article/MED/37759722)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10526905/)]

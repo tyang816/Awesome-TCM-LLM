@@ -2,14 +2,25 @@
 
 [全部方向](Papers.md) · [English](Papers-multimodal_EN.md) · [主站案例](https://tcmlm.cn/topics/diagnostic-signals/)
 
-176 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+180 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 64](#year-2026) · [2025 · 52](#year-2025) · [2024 · 39](#year-2024) · [2023 · 21](#year-2023)
+[2027 · 2](#year-2027) · [2026 · 65](#year-2026) · [2025 · 52](#year-2025) · [2024 · 40](#year-2024) · [2023 · 21](#year-2023)
+
+<a name="year-2027"></a>
+
+<details>
+<summary>2027 · 2</summary>
+
+- [*Spectrochim Acta A Mol Biomol Spectrosc*] **A complementary machine-learning framework using RGB imaging and near- and mid-infrared spectroscopy for species authentication and geographical-origin classification of Dilong (Pheretima)** 研究用 206 批经鉴定的地龙比较图像和红外光谱方法，分开评估物种鉴定与产地分类。文中还报告了融合模型与单独使用中红外光谱的比较。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43258397/)] [[Europe PMC](https://europepmc.org/article/MED/43258397)] [[DOI](https://doi.org/10.1016/j.saa.2026.129440)]
+- [*Talanta*] **DeepHPLC: multimodal deep learning for identification of geographical origins of medicinal plants via chromatography** DeepHPLC 用色谱信息识别药材产地。研究覆盖五省九个产区的 234 批原料，另比较截取前 50 分钟和使用完整 70 分钟色谱的表现。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43253922/)] [[Europe PMC](https://europepmc.org/article/MED/43253922)] [[DOI](https://doi.org/10.1016/j.talanta.2026.131161)]
+
+</details>
+
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 64</summary>
+<summary>2026 · 65</summary>
 
 - [*Journal of Ethnopharmacology*] **Ruan YQ 等 2026：融合多模态分析与表面等离子体共振精准筛选中药复方活性成分——以心可舒为例（Journal of Ethnopharmacology）** Ruan YQ、Li JR、Bao SM、Zhong MQ 等（中国医学科学院药用植物研究所等）在 Journal of Ethnopharmacology 发表《Integrating Multimodal Analysis and Surface Plasmon Resonance for Precise Screening of Functional… [中国医学科学院药用植物研究所] [[DOI](https://doi.org/10.1016/j.jep.2026.122818)]
 - [*Chinese Medicine*] **Zhang B 等 2026：针灸促进脑卒中后非流利性失语康复与语言网络重组的多中心RCT与多模态MRI研究（Chinese Medicine）** Zhang B、Chang J、Li X、Huang X 等（北京中医药大学东直门医院神经内科等）在 Chinese Medicine 2026年第21卷发表《Acupuncture improves the recovery and language network reorganization in post-stroke non-fluent apha… [北京中医药大学东直门医院] [[DOI](https://doi.org/10.1186/s13020-026-01482-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878932/)]
@@ -32,6 +43,7 @@
 - [*Expert Systems with Applications*] **AVDD-TCMI 结合面部区域特征和声音的多模态研究** 研究把中医面诊关注的区域与音频、视频特征放在一起分析。读结果时要分开看医院样本和学生样本的来源及划分方法，研究结果不能用于个人诊断。 [[DOI](https://doi.org/10.1016/j.eswa.2026.132655)] [[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S095741742601568X)] [[代码](https://github.com/Mar-rill3/AVDD-TCMI)] [[数据集](https://github.com/Mar-rill3/AVDD-TCMI-dataset)] [[代码版本](https://github.com/Mar-rill3/AVDD-TCMI/tree/046e97949d691d7c71f91a1b61235efea8187fe6)]
 - [*Front Med (Lausanne)*] **舌照与临床变量联合分析多囊卵巢综合征** 研究先提取舌色、纹理和舌苔等特征，再与临床变量合并，比较不同输入下的分类表现。 [[DOI](https://doi.org/10.3389/fmed.2026.1858582)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42740897/)] [[Europe PMC](https://europepmc.org/article/MED/42740897)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13572109/)]
 - [*Frontiers in Medicine*] **Wang and Ren 2026: Toward dynamic tongue diagnosis: a conceptual framework for temporal phenotyping** 山东中医药大学中医诊断学教研室王天浩与任健在 Frontiers in Medicine 发表 Perspective，认为数字舌诊虽已在图像特征提取和机器学习上取得进展，但主流分析仍依赖静态单帧，丢掉了诊察过程中的时间信息，并据此提出面向时间表型的动态舌诊概念框架。 [Shandong University of Traditional Chinese Medicine] [[论文](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1888509/full)] [[PDF](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1888509/pdf)] [[DOI](https://doi.org/10.3389/fmed.2026.1888509)]
+- [*Front Microbiol*] **Integrating tongue coating microbiome, tongue coating metabolomics, and exhaled breath metabolomics via machine learning to identify chronic atrophic gastritis** 作者将舌苔微生物、舌苔代谢物和呼气特征放在一起研究，比较 99 名慢性萎缩性胃炎患者与 40 名慢性非萎缩性胃炎患者。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42609388/)] [[Europe PMC](https://europepmc.org/article/MED/42609388)] [[DOI](https://doi.org/10.3389/fmicb.2026.1910978)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13478248/)]
 - [*IEEE J Biomed Health Inform*] **结直肠癌舌像模型的多中心验证** 研究收集 1,389 张结直肠癌组舌像和 1,543 张对照组舌像，将颜色、纹理和形状与深度特征结合。 [[DOI](https://doi.org/10.1109/jbhi.2025.3585552)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40601462/)] [[Europe PMC](https://europepmc.org/article/MED/40601462)]
 - [*Zhongguo Zhen Jiu*] **用计算机视觉比较不同经验组的艾灸动作** 研究纳入 30 名操作者，按经验分为三组。借助动作采集比较组间差异，关注的是操作评价方法。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42744631/)] [[DOI](https://doi.org/10.13703/j.0255-2930.20260311-k0003)] [[Europe PMC](https://europepmc.org/article/MED/42744631)]
 - [*iScience*] **用八个关节的运动读懂拇指与食指如何协作** 视频追踪结合非线性动力学分析，研究食指节律、拇指幅度和操作者之间的动作差异。 [[DOI](https://doi.org/10.1016/j.isci.2026.116585)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42491821/)] [[Europe PMC](https://europepmc.org/article/MED/42491821)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13378296/)]
@@ -143,7 +155,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 39</summary>
+<summary>2024 · 40</summary>
 
 - [*Front Plant Sci*] **A segmentation-combination data augmentation strategy and dual attention mechanism for accurate Chinese herbal medicine microscopic identification** 研究处理的是中药显微图像。作者用分割和重组来补充样本较少的类别，再结合深浅层注意力识别细小、模糊或不完整的特征。 [[DOI](https://doi.org/10.3389/fpls.2024.1442968)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39678011/)] [[Europe PMC](https://europepmc.org/article/MED/39678011)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11637872/)]
 - [*IEEE Trans Neural Syst Rehabil Eng*] **脑电频谱中的节律和背景怎样分开** 研究分别估计有明显周期的脑电活动和没有固定周期的背景变化，比较两者在不同区域的分布。 [[DOI](https://doi.org/10.1109/tnsre.2024.3492014)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39499594/)] [[Europe PMC](https://europepmc.org/article/MED/39499594)]
@@ -160,6 +172,7 @@
 - [*Sci Data*] **CSXA 颈椎 X 线影像和标注是怎样整理的** 数据论文介绍 4,963 张颈椎 X 线图像及逐图配套的 JSON 标注，另有像素换算关系和脊柱曲度等信息。 [[DOI](https://doi.org/10.1038/s41597-024-03383-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38871800/)] [[Europe PMC](https://europepmc.org/article/MED/38871800)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11176335/)]
 - [*Applied Sciences*] **手机舌照的多标签分类实验** 研究用卷积神经网络分析手机拍摄的舌照，允许一张照片对应多个疾病标签。 [[DOI](https://doi.org/10.3390/app14104208)]
 - [*RSC Adv*] **Application of PLS-NN model based on mid-infrared spectroscopy in the origin identification of Cornus officinalis ** 研究用山茱萸的中红外光谱比较 11 个产地，将偏最小二乘和神经网络结合。论文报告产地识别准确率为 91.9%。 [[DOI](https://doi.org/10.1039/d4ra00953c)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38737973/)] [[Europe PMC](https://europepmc.org/article/MED/38737973)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11082643/)]
+- [*Front Neurosci*] **A novel acupuncture technique at the Zusanli point based on virtual reality and EEG: a pilot study** 作者围绕足三里设计虚拟现实刺激实验，记录 24 名受试者的脑电活动。这项先导研究主要考察刺激方式与脑电变化。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38784100/)] [[Europe PMC](https://europepmc.org/article/MED/38784100)] [[DOI](https://doi.org/10.3389/fnins.2024.1269903)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11114168/)]
 - [*IEEE J Biomed Health Inform*] **皮肤电导信号能否区分穴位与非穴位** 研究使用机器学习比较两类采样位置的皮肤电导信号，考察分类表现及其适用范围。 [[DOI](https://doi.org/10.1109/jbhi.2024.3378211)] [[Europe PMC](https://europepmc.org/article/MED/38498747)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38498747/)]
 - [*J Asthma Allergy*] **皮炎识别与针刺反应分组是两道题** 研究纳入 41 名特应性皮炎患者和 40 名健康对照，分析瘙痒相关脑区的影像特征。 [[DOI](https://doi.org/10.2147/jaa.s454807)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38651018/)] [[Europe PMC](https://europepmc.org/article/MED/38651018)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11034564/)]
 - [*Heliyon*] **舌象和口腔微生物信息怎样一起用于分类** 研究对照 92 名代谢相关脂肪性肝病患者和 74 名健康参与者，比较舌图与口腔微生物特征的分类结果。 [[DOI](https://doi.org/10.1016/j.heliyon.2024.e29269)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38617943/)] [[Europe PMC](https://europepmc.org/article/MED/38617943)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11015139/)]
@@ -193,7 +206,7 @@
 <details>
 <summary>2023 · 21</summary>
 
-- [*Zhen Ci Yan Jiu*] **结合视频与姿态传感器识别针刺动作** 研究比较两名资深人员和三名青年人员的操作记录，融合视频动作特征与传感器信号。评估时要留意操作者人数。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38146251/)] [[DOI](https://doi.org/10.13702/j.1000-0607.20221145)] [[Europe PMC](https://europepmc.org/article/MED/38146251)] [[期刊原文](https://www.zhenciyanjiu.cn/zh/article/doi/10.13702/j.1000-0607.20221145/)]
+- [*Zhen Ci Yan Jiu*] **一种基于三轴姿态传感器和计算机视觉的针刺手法分类系统** 研究比较两名资深人员和三名青年人员的操作记录，融合视频动作特征与传感器信号。评估时要留意操作者人数。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38146251/)] [[DOI](https://doi.org/10.13702/j.1000-0607.20221145)] [[Europe PMC](https://europepmc.org/article/MED/38146251)] [[期刊原文](https://www.zhenciyanjiu.cn/zh/article/doi/10.13702/j.1000-0607.20221145/)]
 - [*Biomed Opt Express*] **用双注意力网络研究手部图像定位** 论文将手部检测与热图定位结合。比较模型时可以分别考察手部区域检测和区域内点位识别的误差。 [[DOI](https://doi.org/10.1364/boe.501663)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38021119/)] [[Europe PMC](https://europepmc.org/article/MED/38021119)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10659787/)]
 - [*Chin Med*] **老年人中医体质量表怎样改成粤语版本** 研究从普通话问卷出发，先征求中医师和长者的意见，再由 270 名长者参与验证。附件列出不同版本如何改写和拆分问题。 [[DOI](https://doi.org/10.1186/s13020-023-00805-w)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37821975/)] [[Europe PMC](https://europepmc.org/article/MED/37821975)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10566140/)]
 - [*Int J Numer Method Biomed Eng*] **背部定位怎样结合先验信息和图像特征** 研究以 Keypoint R-CNN 为基础，引入通道与空间注意力，考察先验信息对定位结果的影响。 [[DOI](https://doi.org/10.1002/cnm.3776)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37776042/)] [[Europe PMC](https://europepmc.org/article/MED/37776042)]

@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**5,932 entries** · Updated 2026-12-30 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**6,097 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 2751](wiki/Papers_EN.md) · [Surveys 349](wiki/Surveys.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 2824](wiki/Papers_EN.md) · [Surveys 360](wiki/Surveys.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
 | **Datasets** | [All datasets 691](wiki/Datasets_EN.md) · [Versions and access 691](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 191](wiki/Models.md) · [TCM checkpoints 95](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
-| **People** | [By region and institution 701](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
+| **People** | [By region and institution 722](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 211](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 571](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 631](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 300](wiki/Topics.md#catalog-topic-2) · [Pulse signals 91](wiki/Topics.md#catalog-topic-3) · [Acupuncture 275](wiki/Topics.md#catalog-topic-4) · [Safety 100](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 308](wiki/Topics.md#catalog-topic-2) · [Pulse signals 93](wiki/Topics.md#catalog-topic-3) · [Acupuncture 306](wiki/Topics.md#catalog-topic-4) · [Safety 102](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -449,17 +449,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2751 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2824 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
-- **Multimodal** (176)
-- **RAG / knowledge graphs** (142)
-- **Prescription** (259)
-- **Extraction / PLM** (33)
+- **Multimodal** (180)
+- **RAG / knowledge graphs** (143)
+- **Prescription** (269)
+- **Extraction / PLM** (34)
 - **Evaluation** (187)
 - **Platforms / tools** (45)
-- **Other methods** (585)
-- **Before LLMs** (1294)
+- **Other methods** (626)
+- **Before LLMs** (1310)
 
 
 </details>
@@ -481,13 +481,13 @@ Full list of 691 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 349 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 360 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
+- [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
 - [*Frontiers in medicine*] **A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends** Frontiers in medicine (2026.12.18, OA) TCM review: A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research… [[Paper](https://europepmc.org/article/PMC/PMC13878575)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13878575/)] [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13878575/pdf/?tool=EBI)]
 - [*Phytotherapy Research*] **Zou Z 等 2026：中药防治放射性肠损伤的肠道菌群-代谢物-宿主轴机制综述（Phytotherapy Research）** Phytotherapy Research (2026-12-17) review on traditional Chinese herbal medicine for radiation-induced intestinal injury via the gut microbiota-metabolite-host axis. [[DOI](https://doi.org/10.1002/ptr.70577)]
 - [*Chinese Medicine*] **Liu H 等 2026：中药配体垂钓：策略、应用与未来展望（Chinese Medicine）** Liu H et al., Chinese Medicine (17 Dec 2026, OA): review of ligand fishing strategies and applications for bioactive constituent discovery in Chinese herbal medicines. [[Paper](https://cmjournal.biomedcentral.com/articles/10.1186/s13020-026-01555-1)] [[DOI](https://doi.org/10.1186/s13020-026-01555-1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879177/)]
-- [*iMetaOmics*] **Jin L 等 2026：炭药来源碳点：连接中药与先进纳米诊疗的桥梁（iMetaOmics）** Jin L et al., iMetaOmics (17 Dec 2026, OA): review of carbon dots derived from charcoal drugs as a bridge between Chinese herbal medicine and nanotheranostics. [[DOI](https://doi.org/10.1002/imo2.70162)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13879725/)]
 
 
 </details>
@@ -497,22 +497,22 @@ Full list of 349 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 701 faculty and researcher profiles](wiki/People.md) by region and institution. 315 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 722 faculty and researcher profiles](wiki/People.md) by region and institution. 323 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 578 |
+| Universities | 597 |
 | Research institutes | 22 |
 | Industry | 46 |
-| Hospitals | 55 |
+| Hospitals | 57 |
 
 **By region**
 
 | Category | Count |
 | --- | ---: |
-| Beijing | 94 |
+| Beijing | 97 |
 | Tianjin | 33 |
 | Hebei | 5 |
 | Shanxi | 4 |
@@ -520,13 +520,13 @@ Full list of 349 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Liaoning | 10 |
 | Jilin | 4 |
 | Heilongjiang | 4 |
-| Shanghai | 59 |
-| Jiangsu | 29 |
+| Shanghai | 60 |
+| Jiangsu | 31 |
 | Zhejiang | 18 |
 | Anhui | 12 |
 | Fujian | 14 |
 | Jiangxi | 18 |
-| Shandong | 32 |
+| Shandong | 33 |
 | Henan | 13 |
 | Hubei | 16 |
 | Hunan | 18 |
@@ -534,7 +534,7 @@ Full list of 349 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Guangxi | 12 |
 | Hainan | 16 |
 | Chongqing | 9 |
-| Sichuan | 15 |
+| Sichuan | 16 |
 | Guizhou | 14 |
 | Yunnan | 9 |
 | Tibet | 3 |
@@ -543,15 +543,15 @@ Full list of 349 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Qinghai | 15 |
 | Ningxia | 6 |
 | Xinjiang | 3 |
-| Hong Kong | 22 |
+| Hong Kong | 26 |
 | Macao | 25 |
 | Taiwan | 20 |
-| Japan | 12 |
-| Korea | 30 |
+| Japan | 15 |
+| Korea | 32 |
 | Singapore | 3 |
 | United States | 1 |
-| Australia | 1 |
-| Other | 49 |
+| Australia | 2 |
+| Other | 52 |
 
 
 </details>
@@ -595,7 +595,7 @@ The full list of 315 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 571 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 631 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543. Family 102385543 [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

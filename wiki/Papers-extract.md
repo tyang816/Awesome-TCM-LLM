@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-extract_EN.md) · [主站案例](https://tcmlm.cn/topics/entity-recognition/)
 
-33 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+34 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 8](#year-2026) · [2025 · 10](#year-2025) · [2024 · 11](#year-2024) · [2023 · 4](#year-2023)
+[2026 · 8](#year-2026) · [2025 · 11](#year-2025) · [2024 · 11](#year-2024) · [2023 · 4](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -26,10 +26,11 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 10</summary>
+<summary>2025 · 11</summary>
 
 - [*J Evid Based Med*] **怎样把辨证规则和神经网络放在同一套系统里** 研究将辨证拆成多个层次，用 TCM-BERT-CNN 从文本识别证素，再用已有规则和疾病、证候之间的关系组织预测。读者可以沿着这些步骤查看系统的判断依据。 [[DOI](https://doi.org/10.1111/jebm.70016)] [[Europe PMC](https://europepmc.org/article/MED/40176367)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40176367/)]
 - [*Economics & Business Management*] **少量标注下同时找出古籍术语及其关系** 研究把多种粒度的实体和关系信息放在一起，尝试从一句古文中提取多组三元组，在自建语料上检验方法。 [[DOI](https://doi.org/10.63313/ebm.9056)]
+- [*JMIR Form Res*] **Synthetic Data-Driven Approaches for Chinese Medical Abstract Sentence Classification: Computational Study** 论文比较三种中文医学摘要句子分类训练集，每组 1.5 万句。第一组译自 PubMed，另两组借助 GPT-3.5 和中文摘要构建，可用于研究合成数据的影响。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40106267/)] [[Europe PMC](https://europepmc.org/article/MED/40106267)] [[DOI](https://doi.org/10.2196/54803)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11939029/)]
 - [*npj Digital Medicine*] **补充替代医学文献抽取语言模型** 用于补充替代医学文献数据抽取与偏倚风险评估的语言模型 [兰州大学] [[DOI](https://doi.org/10.1038/s41746-025-01457-w)]
 - [*Scientific Reports*] **双通道知识注意力辨证模型** 双通道知识注意力的中医辨证NLP模型，缓解生僻字与术语抽取难题 [[DOI](https://doi.org/10.1038/s41598-025-96404-w)]
 - [*Lecture Notes on Data Engineering and Communications Technologies*] **中医药专利关系抽取** 用大语言模型和多样化语义交互抽取中医药专利中的关系 [湖北工业大学] [[DOI](https://doi.org/10.1007/978-3-032-10344-4_1)]
